@@ -1,58 +1,57 @@
 /**
- * The History Portal Chess Club Data Registry
- * Configured for Period 6 Thursdays
- * School Houses: Warrior, Dreadnought, Victory, Invincible
- * Year Groups: Years 7–11 (KS3 & KS4)
+ * The History Revision Hub — Chess Club Data Registry
+ * Neutral 4-Team League: Knights (Blue), Rooks (Red), Bishops (Green), Queens (Gold)
+ * Year Groups: Years 6–11 (KS3 & KS4)
  */
 
 export const HOUSES = {
   victory: {
     id: 'victory',
-    name: 'Victory',
+    name: 'Knights',
     color: '#2563eb',
     colorDark: '#1e40af',
     bgLight: '#eff6ff',
     borderColor: '#bfdbfe',
-    ship: 'HMS Victory (1765)',
-    motto: 'England Expects',
-    style: 'Tactical harmony & coordinated pieces',
-    icon: 'fa-anchor',
+    ship: 'Blue Division',
+    motto: 'Tactical Harmony',
+    style: 'Tactical forks, leaps & coordinated pieces',
+    icon: 'fa-chess-knight',
   },
   warrior: {
     id: 'warrior',
-    name: 'Warrior',
+    name: 'Rooks',
     color: '#dc2626',
     colorDark: '#991b1b',
     bgLight: '#fef2f2',
     borderColor: '#fecaca',
-    ship: 'HMS Warrior (1860)',
+    ship: 'Red Division',
     motto: 'Strength & Fortitude',
-    style: 'Unbreakable pawn structures & fortress endgames',
-    icon: 'fa-shield-halved',
+    style: 'Open files, pawn structures & fortress endgames',
+    icon: 'fa-chess-rook',
   },
   dreadnought: {
     id: 'dreadnought',
-    name: 'Dreadnought',
+    name: 'Bishops',
     color: '#16a34a',
     colorDark: '#166534',
     bgLight: '#f0fdf4',
     borderColor: '#bbf7d0',
-    ship: 'HMS Dreadnought (1906)',
-    motto: 'Fear Nought',
-    style: 'Bold attacks & rapid piece mobility',
-    icon: 'fa-bolt',
+    ship: 'Green Division',
+    motto: 'Bold & Fearless',
+    style: 'Long diagonals & rapid piece mobility',
+    icon: 'fa-chess-bishop',
   },
   invincible: {
     id: 'invincible',
-    name: 'Invincible',
+    name: 'Queens',
     color: '#ca8a04',
     colorDark: '#854d0e',
     bgLight: '#fefce8',
     borderColor: '#fef08a',
-    ship: 'HMS Invincible (1907)',
+    ship: 'Gold Division',
     motto: 'Speed & Precision',
     style: 'Counter-attacking skirmishes & sharp tactics',
-    icon: 'fa-chess-knight',
+    icon: 'fa-chess-queen',
   },
 };
 

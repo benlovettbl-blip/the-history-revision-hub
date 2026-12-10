@@ -404,7 +404,7 @@ export function renderClubHighlightsFeedTab(chessState, helpers) {
       headlineHtml = `${renderCallsignLink(ev.callsign, ev.house)} defeated <strong>${bot.icon} ${escapeHtml(bot.name)} (${bot.elo} ELO)</strong> in ${Math.ceil((ev.moves || 12) / 2)} moves!`;
       pillsHtml = `
         ${ev.accuracyPct ? `<span style="background: #ecfdf5; color: #065f46; border: 1px solid #6ee7b7; border-radius: 999px; padding: 2px 8px; font-size: 0.7rem; font-weight: 800;">🎯 ${ev.accuracyPct}% Accuracy</span>` : ''}
-        ${ev.xp ? `<span style="background: #eff6ff; color: #0369a1; border: 1px solid #bae6fd; border-radius: 999px; padding: 2px 8px; font-size: 0.7rem; font-weight: 800;">⚡ +${ev.xp} XP → House Pts</span>` : ''}
+        ${ev.xp ? `<span style="background: #eff6ff; color: #0369a1; border: 1px solid #bae6fd; border-radius: 999px; padding: 2px 8px; font-size: 0.7rem; font-weight: 800;">⚡ +${ev.xp} XP → Team Pts</span>` : ''}
       `;
     } else if (ev.type === 'online_duel') {
       tagBg = '#e0f2fe';
@@ -413,7 +413,7 @@ export function renderClubHighlightsFeedTab(chessState, helpers) {
       avatar = '⚔️';
       headlineHtml = `${renderCallsignLink(ev.callsign, ev.house)} battled ${renderCallsignLink(ev.opponentCallsign || 'Classmate', ev.opponentHouse)} live across the school network${ev.roomCode ? ` (Room <code>${escapeHtml(ev.roomCode)}</code>)` : ''}!`;
       pillsHtml = `
-        ${ev.bonusHousePts ? `<span style="background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; border-radius: 999px; padding: 2px 8px; font-size: 0.7rem; font-weight: 900;">🏆 +${ev.bonusHousePts} Extra House Point!</span>` : ''}
+        ${ev.bonusHousePts ? `<span style="background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; border-radius: 999px; padding: 2px 8px; font-size: 0.7rem; font-weight: 900;">🏆 +${ev.bonusHousePts} Extra Team Point!</span>` : ''}
         ${ev.accuracyPct ? `<span style="background: #ecfdf5; color: #065f46; border: 1px solid #6ee7b7; border-radius: 999px; padding: 2px 8px; font-size: 0.7rem; font-weight: 800;">🎯 ${ev.accuracyPct}% Accuracy</span>` : ''}
         ${ev.xp ? `<span style="background: #eff6ff; color: #0369a1; border: 1px solid #bae6fd; border-radius: 999px; padding: 2px 8px; font-size: 0.7rem; font-weight: 800;">⚡ +${ev.xp} XP</span>` : ''}
       `;
@@ -440,7 +440,7 @@ export function renderClubHighlightsFeedTab(chessState, helpers) {
       tagColor = '#6b21a8';
       tagLabel = '🏆 HOUSE POINT UNLOCKED';
       avatar = '⚡';
-      headlineHtml = `${renderCallsignLink(ev.callsign, ev.house)} hit a 100-XP Practice Milestone and unlocked <strong>+${ev.bonusHousePts || 1} Bonus House Point</strong>!`;
+      headlineHtml = `${renderCallsignLink(ev.callsign, ev.house)} hit a 100-XP Practice Milestone and unlocked <strong>+${ev.bonusHousePts || 1} Bonus Team Point</strong>!`;
       pillsHtml = `<span style="background: #faf5ff; color: #6b21a8; border: 1px solid #d8b4fe; border-radius: 999px; padding: 2px 8px; font-size: 0.7rem; font-weight: 800;">${escapeHtml(ev.roundLabel || '100 XP Bonus')}</span>`;
     } else {
       tagBg = '#f1f5f9';
@@ -448,8 +448,8 @@ export function renderClubHighlightsFeedTab(chessState, helpers) {
       tagLabel = `⚔️ ${escapeHtml((ev.roundLabel || 'CLUB MATCH').toUpperCase())}`;
       avatar = ev.isDraw ? '🤝' : '♟️';
       headlineHtml = ev.isDraw
-        ? `${renderCallsignLink(ev.callsign, ev.house)} drew a hard-fought battle with ${renderCallsignLink(ev.opponentCallsign, ev.opponentHouse)} (+2 House Pts each).`
-        : `${renderCallsignLink(ev.callsign, ev.house)} defeated ${renderCallsignLink(ev.opponentCallsign, ev.opponentHouse)} on the Club Ladder (+3 House Pts)!`;
+        ? `${renderCallsignLink(ev.callsign, ev.house)} drew a hard-fought battle with ${renderCallsignLink(ev.opponentCallsign, ev.opponentHouse)} (+2 Team Pts each).`
+        : `${renderCallsignLink(ev.callsign, ev.house)} defeated ${renderCallsignLink(ev.opponentCallsign, ev.opponentHouse)} on the Club Ladder (+3 Team Pts)!`;
       pillsHtml = ev.opening
         ? `<span style="background: #f8fafc; color: #475569; border: 1px solid #cbd5e1; border-radius: 999px; padding: 2px 8px; font-size: 0.68rem; font-weight: 700;">📖 ${escapeHtml(ev.opening)}</span>`
         : '';
@@ -547,13 +547,13 @@ export function renderClubHighlightsFeedTab(chessState, helpers) {
           <div style="background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14); border-radius: 10px; padding: 9px 11px;">
             <div style="font-size: 0.65rem; font-weight: 800; color: #94a3b8; text-transform: uppercase;">🌐 Live Laptop Duels</div>
             <div style="font-size: 0.9rem; font-weight: 900; color: #7dd3fc; margin-top: 2px;">${latestDuelEvt ? escapeHtml(latestDuelEvt.callsign) : `${onlineDuelsPlayed} Duels Logged`}</div>
-            <div style="font-size: 0.68rem; color: #cbd5e1;">+1 Extra House Pt per live duel!</div>
+            <div style="font-size: 0.68rem; color: #cbd5e1;">+1 Extra Team Pt per live duel!</div>
           </div>
 
           <div style="background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14); border-radius: 10px; padding: 9px 11px;">
             <div style="font-size: 0.65rem; font-weight: 800; color: #94a3b8; text-transform: uppercase;">🏰 Leading House</div>
             <div style="font-size: 0.9rem; font-weight: 900; color: #ffffff; margin-top: 2px;">${topHouseMeta.name} · ${topHouseObj ? topHouseObj.points : 0} pts</div>
-            <div style="font-size: 0.68rem; color: #cbd5e1;">Every 100 XP = +1 House Point</div>
+            <div style="font-size: 0.68rem; color: #cbd5e1;">Every 100 XP = +1 Team Point</div>
           </div>
         </div>
       </div>
@@ -649,7 +649,7 @@ export function renderBotRankingsAndConquestsTab(chessState, helpers) {
       name: p.name,
       house: p.house,
       elo: p.rating || 1000,
-      sub: `${HOUSES[p.house]?.name || p.house} · ${p.won}W/${p.drawn}D/${p.lost}L · ${helpers.calculatePlayerPoints(p)} House Pts`,
+      sub: `${HOUSES[p.house]?.name || p.house} · ${p.won}W/${p.drawn}D/${p.lost}L · ${helpers.calculatePlayerPoints(p)} Team Pts`,
     })),
   ].sort((a, b) => b.elo - a.elo);
 
@@ -908,7 +908,7 @@ export function renderPlayerProfileModalHtml(playerId, chessState, helpers) {
             <div style="font-size: 1.1rem; font-weight: 900; font-family: monospace; color: #0f172a;">${player.rating}</div>
           </div>
           <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 9px; padding: 8px; text-align: center;">
-            <div style="font-size: 0.65rem; font-weight: 800; color: #64748b; text-transform: uppercase;">House Pts</div>
+            <div style="font-size: 0.65rem; font-weight: 800; color: #64748b; text-transform: uppercase;">Team Pts</div>
             <div style="font-size: 1.1rem; font-weight: 900; font-family: monospace; color: ${h.color};">${totalPts}</div>
           </div>
           <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 9px; padding: 8px; text-align: center;">

@@ -152,7 +152,7 @@ export const CHAOS_WHEEL_TWISTS = [
     badge: 'Double Bonus',
     color: '#059669',
     pupilRule:
-      'Normal rules, EXCEPT Knights are royal heroes today: if you deliver Checkmate with a Knight (or capture the enemy Queen with a Knight), your House wins DOUBLE POINTS!',
+      'Normal rules, EXCEPT Knights are royal heroes today: if you deliver Checkmate with a Knight (or capture the enemy Queen with a Knight), your Team wins DOUBLE POINTS!',
     tip: 'Tip: Keep your jumping Knights alive — nobody sees the L-shape coming!',
   },
   {
@@ -634,12 +634,12 @@ export function executeRelayMove(game, move, isPanicAutoMove = false) {
       game.winnerSide = game.turn === 'w' ? 'b' : 'w';
       const wHouseId = game.winnerSide === 'w' ? game.whiteHouse : game.blackHouse;
       const wHouseName = HOUSES[wHouseId]?.name || wHouseId;
-      game.bannerMsg = `🏆 CHECKMATE!! ${wHouseName.toUpperCase()} WINS THE RELAY! Tap "Award +5 House Points" below!`;
+      game.bannerMsg = `🏆 CHECKMATE!! ${wHouseName.toUpperCase()} WINS THE RELAY! Tap "Award +5 Team Points" below!`;
       playClubSound('win');
     } else {
       game.status = 'stalemate';
       game.winnerSide = 'draw';
-      game.bannerMsg = `🤝 STALEMATE DRAW! Tap "Award +2 House Points Each" below!`;
+      game.bannerMsg = `🤝 STALEMATE DRAW! Tap "Award +2 Team Points Each" below!`;
       playClubSound('win');
     }
     return;
@@ -698,7 +698,7 @@ export function createDefaultClubModesState() {
     throneQueueIds: [],
     throneHistory: [],
 
-    // 4. House Civil War (Tug of War)
+    // 4. Team Tug-of-War (Tug of War)
     civilWarTeamA: ['victory', 'dreadnought'], // Fleet Alliance
     civilWarTeamB: ['warrior', 'invincible'], // Iron Alliance
     civilWarScoreA: 0,
@@ -708,7 +708,7 @@ export function createDefaultClubModesState() {
     // 5. 5-Second Touch-TV Relay Chess
     relayGame: createInitialRelayGame('victory', 'warrior', 8),
 
-    // 6. House Puzzle Storm
+    // 6. Team Puzzle Storm
     stormHouse: 'victory',
     stormTier: 'standard', // 'standard' | 'grandmaster'
     stormRunning: false,
@@ -955,11 +955,11 @@ function renderClubModesHub(cms) {
     {
       id: 'civilwar',
       icon: '⚔️',
-      title: 'House Civil War (Tug-of-War)',
+      title: 'Team Tug-of-War (Tug-of-War)',
       where: '♟️ + 💻 BOTH Together',
       whereBg: '#dcfce7',
       whereColor: '#166534',
-      desc: 'Splits the 4 Houses into 2 giant alliances! Every physical board win tapped on the projector AND every laptop win pulls the live rope automatically.',
+      desc: 'Splits the 4 Teams into 2 giant alliances! Every physical board win tapped on the projector AND every laptop win pulls the live rope automatically.',
       bg: '#eff6ff',
       border: '#93c5fd',
       btnBg: '#2563eb',
@@ -967,7 +967,7 @@ function renderClubModesHub(cms) {
     {
       id: 'storm',
       icon: '⚡',
-      title: '2-Min House Puzzle Storm (90 Puzzles!)',
+      title: '2-Min Team Puzzle Storm (90 Puzzles!)',
       where: '♟️ + 💻 BOTH Together',
       whereBg: '#dcfce7',
       whereColor: '#166534',
@@ -983,7 +983,7 @@ function renderClubModesHub(cms) {
       where: '♟️ + 💻 BOTH Together',
       whereBg: '#dcfce7',
       whereColor: '#166534',
-      desc: 'Bonus House Points + XP for cool tricks (Pawn Checkmate, Knight Fork, Coaching). Tap on the TV or claim straight from a pupil laptop!',
+      desc: 'Bonus Team Points + XP for cool tricks (Pawn Checkmate, Knight Fork, Coaching). Tap on the TV or claim straight from a pupil laptop!',
       bg: '#fdf2f8',
       border: '#f9a8d4',
       btnBg: '#db2777',
@@ -1166,7 +1166,7 @@ function renderClubModesHub(cms) {
     <div>
       <div style="background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); color: #ffffff; border-radius: 12px; padding: 14px 18px; margin-bottom: 16px; border: 1.5px solid #334155;">
         <div style="font-size: 1.02rem; font-weight: 900; color: #fbbf24; margin-bottom: 4px;">
-          👋 Zero Prep Needed! Every Mode Banks Both House Points &amp; Chess XP Automatically
+          👋 Zero Prep Needed! Every Mode Banks Both Team Points &amp; Chess XP Automatically
         </div>
         <div style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.45;">
           Pick a mode below. Each one opens with <strong>simple step-by-step instructions</strong> for you, physical-board pupils, and laptop pupils—plus big touch buttons for the projector and <strong>↩️ Undo</strong> at the top if anyone mis-taps.
@@ -1219,7 +1219,7 @@ function renderChaosWheelMode(cms, chessState, getShortName) {
         'When games finish, tap the winner below (or let laptop/board players log their own result).',
       ],
       physicalSteps: 'Set up your real chessboard using the rule shown on the big screen. When you finish, tap your winner on the board OR tap "🤝 Log Board Match" on a laptop.',
-      laptopSteps: 'Check the rule banner at the top of your screen, then play a Live Online Duel or Bot using that fun rule (where possible)—your XP and House Points bank automatically!',
+      laptopSteps: 'Check the rule banner at the top of your screen, then play a Live Online Duel or Bot using that fun rule (where possible)—your XP and Team Points bank automatically!',
       accent: twist.color,
     })}
 
@@ -1313,7 +1313,7 @@ function renderChaosWheelMode(cms, chessState, getShortName) {
     <div style="background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 14px; padding: 16px 18px;">
       <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px;">
         <h3 style="margin: 0; font-size: 1.05rem; font-weight: 900; color: #0f172a;">
-          ⚔️ Chaos Round Boards (Tap Winner on TV to Award House Points!)
+          ⚔️ Chaos Round Boards (Tap Winner on TV to Award Team Points!)
         </h3>
         <button type="button" onclick="window.pairChaosRoundBoards()" style="background: #0284c7; color: #ffffff; border: none; border-radius: 8px; padding: 10px 16px; font-size: 0.88rem; font-weight: 900; cursor: pointer;">
           🔀 Shuffle &amp; Pair New Chaos Boards
@@ -1509,7 +1509,7 @@ function renderHoldTheThroneMode(cms, chessState) {
         'When the Board 1 game finishes, tap who won—the next challenger steps straight up.',
       ],
       physicalSteps: 'Board 1 is The Throne! Watch the handicap banner (the longer the Monarch wins, the more pieces they lose at the start). Waiting pupils play friendly games on spare boards.',
-      laptopSteps: 'Play Bots, Daily Puzzles, or Online Duels while waiting for your turn on Board 1—all your wins still bank live XP and House Points!',
+      laptopSteps: 'Play Bots, Daily Puzzles, or Online Duels while waiting for your turn on Board 1—all your wins still bank live XP and Team Points!',
       accent: '#d97706',
     })}
 
@@ -1605,7 +1605,7 @@ function renderHoldTheThroneMode(cms, chessState) {
   `;
 }
 
-// MODE 4: HOUSE CIVIL WAR (TUG-OF-WAR)
+// MODE 4: TEAM TUG-OF-WAR (TUG-OF-WAR)
 function renderCivilWarMode(cms, getShortName, chessState) {
   const sA = cms.civilWarScoreA || 0;
   const sB = cms.civilWarScoreB || 0;
@@ -1630,14 +1630,14 @@ function renderCivilWarMode(cms, getShortName, chessState) {
       }
     </style>
     ${renderHybridModeGuideCard({
-      title: 'How House Civil War Works',
+      title: 'How Team Tug-of-War Works',
       modeType: 'both',
       staffSteps: [
-        'All 4 Houses are split into 2 giant alliances: <strong>' + teamANames + '</strong> vs <strong>' + teamBNames + '</strong>.',
+        'All 4 Teams are split into 2 giant alliances: <strong>' + teamANames + '</strong> vs <strong>' + teamBNames + '</strong>.',
         'Optional: tap <strong>⚔️ Pair New Alliance Clashes!</strong> to pair physical boards—or just tap the giant <strong>+3 Win</strong> buttons below when any board finishes!',
         'Leave this up on the board: every laptop win AND every physical board win pulls the rope live automatically!',
       ],
-      physicalSteps: 'Play anyone from the other Alliance on a real board. When you finish, tap your Alliance button below on the big screen OR tap "🤝 Log Board Match" on a laptop (gives +3 House Pts & +30 XP)!',
+      physicalSteps: 'Play anyone from the other Alliance on a real board. When you finish, tap your Alliance button below on the big screen OR tap "🤝 Log Board Match" on a laptop (gives +3 Team Pts & +30 XP)!',
       laptopSteps: 'Play a Live Online Duel, beat a History Bot, or claim a Bounty—every win pulls the Tug-of-War rope live on the projector automatically!',
       accent: '#2563eb',
     })}
@@ -1651,7 +1651,7 @@ function renderCivilWarMode(cms, getShortName, chessState) {
         </div>
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
           <button type="button" onclick="window.rotateCivilWarAlliances()" style="background: #1e293b; color: #cbd5e1; border: 1px solid #475569; border-radius: 7px; padding: 7px 12px; font-size: 0.76rem; font-weight: 800; cursor: pointer;">
-            🔄 Swap House Alliances
+            🔄 Swap Team Alliances
           </button>
           <button type="button" onclick="window.pairCivilWarBoards()" style="background: #f59e0b; color: #0f172a; border: none; border-radius: 7px; padding: 8px 16px; font-size: 0.85rem; font-weight: 900; cursor: pointer;">
             ⚔️ Pair New Alliance Clashes!
@@ -1820,8 +1820,8 @@ function renderRelayChessMode(cms) {
       title: 'How 5-Second Touch-TV Relay Works',
       modeType: 'physical',
       staffSteps: [
-        'Pick the 2 Houses at top-left, then tap <strong>▶ START RELAY CLOCK!</strong>',
-        'When checkmate happens (or time runs out), tap <strong>🏆 Award House Points!</strong>',
+        'Pick the 2 Teams at top-left, then tap <strong>▶ START RELAY CLOCK!</strong>',
+        'When checkmate happens (or time runs out), tap <strong>🏆 Award Team Points!</strong>',
       ],
       physicalSteps: 'Stand in 2 silent lines in front of the big Touch TV (White on the left, Black on the right). Tap 1 legal move before the shot clock hits 0, then sprint to the back of your line!',
       laptopSteps: 'This is a whole-class Touch TV relay! Join one of the 2 lines at the front of the room.',
@@ -1832,7 +1832,7 @@ function renderRelayChessMode(cms) {
     <div style="display: grid; grid-template-columns: minmax(235px, 295px) minmax(280px, min(520px, calc(100vh - 235px))); gap: 18px; justify-content: center; align-items: start;">
       <!-- Left Control & Shot Clock Panel -->
       <div style="background: #1e1b4b; color: #ffffff; border-radius: 16px; padding: 16px; border: 2px solid #6366f1; display: flex; flex-direction: column; gap: 12px;">
-        <!-- House Selectors -->
+        <!-- Team Selectors -->
         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
           <div>
             <label style="font-size: 0.7rem; font-weight: 900; color: #cbd5e1;">♔ WHITE LINE</label>
@@ -1891,7 +1891,7 @@ function renderRelayChessMode(cms) {
             g.status === 'checkmate' || g.status === 'stalemate'
               ? `
             <button type="button" onclick="window.awardRelayWinnerPoints()" style="background: #16a34a; color: #ffffff; border: 2px solid #86efac; border-radius: 10px; padding: 13px; font-size: 0.98rem; font-weight: 900; cursor: pointer;">
-              🏆 Award House Points!
+              🏆 Award Team Points!
             </button>
           `
               : `
@@ -1933,7 +1933,7 @@ function renderRelayChessMode(cms) {
   `;
 }
 
-// MODE 6: HOUSE PUZZLE STORM (2-MIN HYBRID TOUCH-TV + LIVE LAPTOP RACE)
+// MODE 6: TEAM PUZZLE STORM (2-MIN HYBRID TOUCH-TV + LIVE LAPTOP RACE)
 function renderPuzzleStormMode(cms, chessState) {
   const curPuzzle =
     PUZZLE_STORM_DECK[cms.stormDeckOrder?.[cms.stormDeckPos] ?? 0] || PUZZLE_STORM_DECK[0];
@@ -2004,14 +2004,14 @@ function renderPuzzleStormMode(cms, chessState) {
     </style>
     ${renderClubRecordConfettiBanner(cms.stormRecordBanner, 'window.dismissStormRecordBanner()')}
     ${renderHybridModeGuideCard({
-      title: 'How 2-Min House Puzzle Storm Works',
+      title: 'How 2-Min Team Puzzle Storm Works',
       modeType: 'both',
       staffSteps: [
         'For <strong>laptops + projector together</strong>, tap <strong>🚀 START LIVE 2-MIN LAPTOP + TV STORM!</strong>',
         'For a <strong>single House taking turns on the big TV</strong>, pick their House and tap <strong>Start Touch-TV Run</strong>.',
-        'Every puzzle solved banks <strong>+10 XP</strong>, and every 3 puzzles banks <strong>+1 House Point</strong> automatically!',
+        'Every puzzle solved banks <strong>+10 XP</strong>, and every 3 puzzles banks <strong>+1 Team Point</strong> automatically!',
       ],
-      physicalSteps: 'Step up to the Touch TV when your House is called (or play on a spare laptop): tap the winning piece, then tap the target square!',
+      physicalSteps: 'Step up to the Touch TV when your Team is called (or play on a spare laptop): tap the winning piece, then tap the target square!',
       laptopSteps: 'Watch the green banner at the top of your Chess screen—tap <strong>▶ Play Puzzle Storm on My Laptop</strong> as soon as the 2-minute round starts!',
       accent: '#0891b2',
       compact: true,
@@ -2076,7 +2076,7 @@ function renderPuzzleStormMode(cms, chessState) {
     </div>
 
     <div style="display: grid; grid-template-columns: minmax(235px, 295px) minmax(280px, min(520px, calc(100vh - 235px))); gap: 18px; justify-content: center; align-items: start;">
-      <!-- Left Score & House Leaderboard -->
+      <!-- Left Score & Team Leaderboard -->
       <div style="background: #0f172a; color: #ffffff; border-radius: 16px; padding: 16px; border: 2px solid #06b6d4; display: flex; flex-direction: column; gap: 12px;">
         <div>
           <div style="font-size: 0.72rem; font-weight: 900; color: #67e8f9; margin-bottom: 6px;">TOUCH-TV SOLO SQUAD HOUSE:</div>
@@ -2189,7 +2189,7 @@ function renderBountyBoardMode(cms, chessState) {
       modeType: 'both',
       staffSteps: [
         'Leave this screen up on the big board while everyone plays (it stays open on pupil laptops too!).',
-        'For physical boards, pupils tap their name in Step A, then tap the trick card in Step B—both House Points &amp; XP bank automatically!',
+        'For physical boards, pupils tap their name in Step A, then tap the trick card in Step B—both Team Points &amp; XP bank automatically!',
       ],
       physicalSteps: 'Pulled off a trick below? Bring your opponent up as a witness, tap your Callsign in Step A, then tap the Bounty Card in Step B!',
       laptopSteps: 'Spot a trick in your game? Tap <strong>🎉 Claim a Bounty</strong> on the pink banner at the top of your laptop screen—it pops straight onto the big screen!',
@@ -2280,9 +2280,9 @@ export function renderClubGameModesView(chessState, helpers) {
     chaos: ['Chaos Wheel & Secret Chair-Swap Gong', '🎡'],
     bughouse: ['2v2 "Bughouse" Pass-the-Piece Arena', '🤝'],
     throne: ['Hold the Throne (Board 1 Boss Gauntlet)', '👑'],
-    civilwar: ['House Civil War (Live Tug-of-War)', '⚔️'],
+    civilwar: ['Team Tug-of-War (Live Tug-of-War)', '⚔️'],
     relay: ['5-Second Touch-TV Relay Chess', '🏃‍♂️'],
-    storm: ['House Puzzle Storm (90 Puzzles · 2-Min Blitz)', '⚡'],
+    storm: ['Team Puzzle Storm (90 Puzzles · 2-Min Blitz)', '⚡'],
     bounties: ['Live Bounty Hunter Board', '🎯'],
     survival: ['Puzzle Survival (No Clock · Tier 1 → Mate-in-2)', '💀'],
     sniper_sq: ['Square Sniper (60s Board-Vision Blitz)', '🎯'],
@@ -2828,7 +2828,7 @@ export function registerClubGameModeHandlers(ctx) {
     playClubSound('win');
     ctx.saveChessState();
     ctx.renderChessHubView();
-    ctx.showChessToast('🏆 2v2 Bughouse House Points + XP awarded to all 4 players!', 'success');
+    ctx.showChessToast('🏆 2v2 Bughouse Team Points + XP awarded to all 4 players!', 'success');
   };
 
   // --- MODE 3: HOLD THE THRONE ---
@@ -2901,7 +2901,7 @@ export function registerClubGameModeHandlers(ctx) {
       cms.throneQueueIds = [...cms.throneQueueIds.slice(1), challenger.id];
       playClubSound('win');
       ctx.showChessToast(
-        `👑 ${monarch.name} holds The Throne! (+3 House Pts · +30 XP, Streak: ${cms.throneStreak})`,
+        `👑 ${monarch.name} holds The Throne! (+3 Team Pts · +30 XP, Streak: ${cms.throneStreak})`,
         'success',
       );
     } else {
@@ -2941,7 +2941,7 @@ export function registerClubGameModeHandlers(ctx) {
     ctx.renderChessHubView();
   };
 
-  // --- MODE 4: HOUSE CIVIL WAR ---
+  // --- MODE 4: TEAM TUG-OF-WAR ---
   window.rotateCivilWarAlliances = function () {
     const cms = getCms();
     const curA = JSON.stringify(cms.civilWarTeamA);
@@ -2988,7 +2988,7 @@ export function registerClubGameModeHandlers(ctx) {
         id: 'cw_touch_' + Date.now(),
         date: 'Thursday Period 6 Civil War',
         timestamp: Date.now(),
-        round: 'House Civil War',
+        round: 'Team Tug-of-War',
         white: `${HOUSES[teamA[0]]?.name || teamA[0]} Alliance Board`,
         black: 'Physical Board Clash',
         whiteHouse: teamA[0],
@@ -3005,7 +3005,7 @@ export function registerClubGameModeHandlers(ctx) {
         id: 'cw_touch_' + Date.now(),
         date: 'Thursday Period 6 Civil War',
         timestamp: Date.now(),
-        round: 'House Civil War',
+        round: 'Team Tug-of-War',
         white: `${HOUSES[teamB[0]]?.name || teamB[0]} Alliance Board`,
         black: 'Physical Board Clash',
         whiteHouse: teamB[0],
@@ -3035,8 +3035,8 @@ export function registerClubGameModeHandlers(ctx) {
     ctx.renderChessHubView();
     ctx.showChessToast(
       outcome === 'draw'
-        ? '🤝 +1 Tug-of-War & House Pt for both Alliances!'
-        : `⚔️ ${label} (+3 Tug-of-War & House Pts)!`,
+        ? '🤝 +1 Tug-of-War & Team Pt for both Alliances!'
+        : `⚔️ ${label} (+3 Tug-of-War & Team Pts)!`,
       'success',
     );
   };
@@ -3094,7 +3094,7 @@ export function registerClubGameModeHandlers(ctx) {
         id: 'cw_m_' + Date.now(),
         date: 'Thursday Period 6 Civil War',
         timestamp: Date.now(),
-        round: 'House Civil War',
+        round: 'Team Tug-of-War',
         white: b.pA.name,
         black: b.pB.name,
         whiteId: b.pA.id,
@@ -3119,7 +3119,7 @@ export function registerClubGameModeHandlers(ctx) {
         id: 'cw_m_' + Date.now(),
         date: 'Thursday Period 6 Civil War',
         timestamp: Date.now(),
-        round: 'House Civil War',
+        round: 'Team Tug-of-War',
         white: b.pA.name,
         black: b.pB.name,
         whiteId: b.pA.id,
@@ -3145,7 +3145,7 @@ export function registerClubGameModeHandlers(ctx) {
         id: 'cw_m_' + Date.now(),
         date: 'Thursday Period 6 Civil War',
         timestamp: Date.now(),
-        round: 'House Civil War',
+        round: 'Team Tug-of-War',
         white: b.pA.name,
         black: b.pB.name,
         whiteId: b.pA.id,
@@ -3268,15 +3268,15 @@ export function registerClubGameModeHandlers(ctx) {
     if (mat.w > mat.b) {
       g.status = 'checkmate';
       g.winnerSide = 'w';
-      g.bannerMsg = `⚖️ White leads Material (${mat.w} to ${mat.b})! Tap "Award House Points" below!`;
+      g.bannerMsg = `⚖️ White leads Material (${mat.w} to ${mat.b})! Tap "Award Team Points" below!`;
     } else if (mat.b > mat.w) {
       g.status = 'checkmate';
       g.winnerSide = 'b';
-      g.bannerMsg = `⚖️ Black leads Material (${mat.b} to ${mat.w})! Tap "Award House Points" below!`;
+      g.bannerMsg = `⚖️ Black leads Material (${mat.b} to ${mat.w})! Tap "Award Team Points" below!`;
     } else {
       g.status = 'stalemate';
       g.winnerSide = 'draw';
-      g.bannerMsg = `⚖️ Dead Even Material (${mat.w} each) — Relay Draw! Tap "Award House Points"!`;
+      g.bannerMsg = `⚖️ Dead Even Material (${mat.w} each) — Relay Draw! Tap "Award Team Points"!`;
     }
     playClubSound('win');
     ctx.renderChessHubView();
@@ -3288,7 +3288,7 @@ export function registerClubGameModeHandlers(ctx) {
     const g = getCms().relayGame;
     if (g.status === 'awarded') return;
 
-    ctx.pushChessUndoSnapshot('Award Relay Chess House Points');
+    ctx.pushChessUndoSnapshot('Award Relay Chess Team Points');
     if (g.winnerSide === 'w' || g.winnerSide === 'b') {
       const winHouse = g.winnerSide === 'w' ? g.whiteHouse : g.blackHouse;
       st.matches.unshift({
@@ -3305,7 +3305,7 @@ export function registerClubGameModeHandlers(ctx) {
         opening: '5-Second Relay Chess',
       });
       creditPlayersXpAndHouse([], [{ house: winHouse, housePts: 5 }]);
-      ctx.showChessToast(`🏆 +5 House Points awarded to ${HOUSES[winHouse]?.name || winHouse}!`, 'success');
+      ctx.showChessToast(`🏆 +5 Team Points awarded to ${HOUSES[winHouse]?.name || winHouse}!`, 'success');
     } else {
       [g.whiteHouse, g.blackHouse].forEach((hId) => {
         st.matches.unshift({
@@ -3326,17 +3326,17 @@ export function registerClubGameModeHandlers(ctx) {
         { house: g.whiteHouse, housePts: 2 },
         { house: g.blackHouse, housePts: 2 },
       ]);
-      ctx.showChessToast('🤝 +2 House Points awarded to both Relay Houses!', 'info');
+      ctx.showChessToast('🤝 +2 Team Points awarded to both Relay Teams!', 'info');
     }
 
     g.status = 'awarded';
-    g.bannerMsg = '🎉 House Points Banked! Tap "🔄 New Game" for a rematch!';
+    g.bannerMsg = '🎉 Team Points Banked! Tap "🔄 New Game" for a rematch!';
     playClubSound('win');
     ctx.saveChessState();
     ctx.renderChessHubView();
   };
 
-  // --- MODE 6: HOUSE PUZZLE STORM ---
+  // --- MODE 6: TEAM PUZZLE STORM ---
   window.startLiveClubPuzzleStorm = function () {
     if (!ensureClassroomTvUnlocked()) return;
     const st = ctx.getState();
@@ -3362,7 +3362,7 @@ export function registerClubGameModeHandlers(ctx) {
     ctx.showChessToast('🚀 LIVE 2-MIN PUZZLE STORM STARTED! Pupils can tap Play on their laptops now!', 'success');
   };
 
-  // --- MODE 6: HOUSE PUZZLE STORM (90 PUZZLES, TIERS, STREAK COMBOS & RECORD BANNER) ---
+  // --- MODE 6: TEAM PUZZLE STORM (90 PUZZLES, TIERS, STREAK COMBOS & RECORD BANNER) ---
   function buildStormDeckOrder(tierMode = 'standard') {
     const idMap = new Map();
     PUZZLE_STORM_DECK.forEach((p, idx) => idMap.set(p.id, idx));
@@ -3463,7 +3463,7 @@ export function registerClubGameModeHandlers(ctx) {
         id: 'storm_' + Date.now(),
         date: 'Thursday Period 6 Puzzle Storm',
         timestamp: Date.now(),
-        round: 'House Puzzle Storm',
+        round: 'Team Puzzle Storm',
         white: `${hName} Storm Squad (${cms.stormScore} solved)`,
         black: 'Puzzle Storm',
         whiteHouse: hId,
@@ -3475,7 +3475,7 @@ export function registerClubGameModeHandlers(ctx) {
       creditPlayersXpAndHouse([], [{ house: hId, housePts: housePtsEarned }]);
     }
 
-    cms.stormFeedback = `${reason} ${hName} solved ${cms.stormScore} puzzles${housePtsEarned > 0 ? ` → +${housePtsEarned} House Points Banked!` : '!'}`;
+    cms.stormFeedback = `${reason} ${hName} solved ${cms.stormScore} puzzles${housePtsEarned > 0 ? ` → +${housePtsEarned} Team Points Banked!` : '!'}`;
     playClubSound('win');
     ctx.saveChessState();
     ctx.renderChessHubView();
@@ -3646,7 +3646,7 @@ export function registerClubGameModeHandlers(ctx) {
     ctx.saveChessState();
     ctx.renderChessHubView();
     ctx.showChessToast(
-      `🎉 BOUNTY CLAIMED! ${player.name} earned +${bounty.pts} House Pts & +${xpEarned} XP for ${hName}!`,
+      `🎉 BOUNTY CLAIMED! ${player.name} earned +${bounty.pts} Team Pts & +${xpEarned} XP for ${hName}!`,
       'success',
     );
   };

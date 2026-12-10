@@ -1,5 +1,5 @@
 /**
- * The History Portal Chess Club & House League Zone
+ * The History Portal Chess Club & Team League Zone
  * Interactive module for Period 6 Thursdays
  */
 
@@ -1308,7 +1308,7 @@ function initChessState(forceClean = false) {
             if (Date.now() - Number(newestBounty.createdAt || 0) < 25000 && isChessViewActive()) {
               playClubSound('bounty');
               showChessToast(
-                `🎉 LIVE BOUNTY! ${newestBounty.playerName} claimed ${newestBounty.title} (+${newestBounty.pts} House Pts · +${newestBounty.xpAwarded || newestBounty.pts * 15} XP)!`,
+                `🎉 LIVE BOUNTY! ${newestBounty.playerName} claimed ${newestBounty.title} (+${newestBounty.pts} Team Pts · +${newestBounty.xpAwarded || newestBounty.pts * 15} XP)!`,
                 'success',
               );
             }
@@ -1770,7 +1770,7 @@ export function renderChessHubView() {
       ${
         !isPlayFsFocus
           ? `
-      <!-- Calm Single-Row Header: Title + House Standings + Discrete Staff Drawer Toggle -->
+      <!-- Calm Single-Row Header: Title + Team Standings + Discrete Staff Drawer Toggle -->
       <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 10px 14px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
         
         <div style="display: flex; align-items: center; gap: 10px;">
@@ -1787,7 +1787,7 @@ export function renderChessHubView() {
           </div>
         </div>
 
-        <!-- House Score Pills -->
+        <!-- Team Score Pills -->
         <div style="display: flex; gap: 6px; align-items: center; flex-wrap: wrap;">
           ${sortedHouses
             .map((hStats) => {
@@ -1967,7 +1967,7 @@ function renderActiveTabContent(filteredPlayers) {
               ${tab === 'table' ? '📋 Standings List' : '📊 Cross-Table'}
             </button>
             <select onchange="window.setChessHouseFilter(this.value)" style="background: #f8fafc; border: 1px solid #cbd5e1; color: #334155; border-radius: 7px; padding: 5px 9px; font-size: 16px; font-weight: 700; cursor: pointer;">
-              <option value="all" ${chessState.filterHouse === 'all' ? 'selected' : ''}>All Houses (${chessState.players.length})</option>
+              <option value="all" ${chessState.filterHouse === 'all' ? 'selected' : ''}>All Teams (${chessState.players.length})</option>
               ${Object.values(HOUSES)
                 .map(
                   (h) =>
@@ -2225,7 +2225,7 @@ function renderTeacherQuickDeskSection(players) {
               Quick Match Logger · Tap Who Won!
             </h3>
             <div style="font-size: 0.72rem; color: #cbd5e1; font-weight: 600;">
-              Banks House Points + Individual Chess XP straight into Club Ladder &amp; School Rankings.
+              Banks Team Points + Individual Chess XP straight into Club Ladder &amp; School Rankings.
             </div>
           </div>
         </div>
@@ -2533,7 +2533,7 @@ function renderTournamentCrossTableGrid(sortedPlayers) {
             <tr style="background: #f1f5f9; border-bottom: 2px solid #cbd5e1; color: #334155; font-size: 0.76rem; font-weight: 800; text-transform: uppercase;">
               <th style="padding: 10px 12px; width: 40px; text-align: center;">#</th>
               <th style="padding: 10px 14px; text-align: left; min-width: 140px;">Pupil</th>
-              <th style="padding: 10px 10px; text-align: left; min-width: 90px;">House</th>
+              <th style="padding: 10px 10px; text-align: left; min-width: 90px;">Team</th>
               ${sortedPlayers
                 .map(
                   (p, idx) => `
@@ -2674,13 +2674,13 @@ function renderLeagueTableTab(players) {
                   <th style="padding: 12px 14px;">Rank</th>
                   <th style="padding: 12px 14px;">Pupil</th>
                   
-                  <th style="padding: 12px 14px;">House</th>
+                  <th style="padding: 12px 14px;">Team</th>
                   <th style="padding: 12px 14px; text-align: center;">Played</th>
                   <th style="padding: 12px 14px; text-align: center;">Won</th>
                   <th style="padding: 12px 14px; text-align: center;">Drawn</th>
                   <th style="padding: 12px 14px; text-align: center;">Lost</th>
                   <th style="padding: 12px 14px; text-align: center;">Rating</th>
-                  <th style="padding: 12px 14px; text-align: right;">House Points</th>
+                  <th style="padding: 12px 14px; text-align: right;">Team Points</th>
                 </tr>
               </thead>
               <tbody>
@@ -3905,7 +3905,7 @@ function renderActiveBoardPairingsGrid() {
                     ${byeName} <span style="font-size: 0.8rem; font-weight: 700; color: ${h.color || '#64748b'};">(${h.name})</span>
                   </div>
                   <div style="font-size: 0.78rem; color: #64748b; margin-top: 2px;">
-                    +1 House Point awarded · <strong>Guaranteed first priority</strong> when a board finishes or next round pairs!
+                    +1 Team Point awarded · <strong>Guaranteed first priority</strong> when a board finishes or next round pairs!
                   </div>
                 </div>
               </div>
@@ -4096,10 +4096,10 @@ function renderQuickDeskTab(players = []) {
                   School House:
                 </label>
                 <select id="quickdesk-reg-house" style="width: 100%; box-sizing: border-box; padding: 10px 12px; border-radius: 6px; border: 1.5px solid #cbd5e1; font-size: 0.92rem; font-weight: 700; color: #0f172a; background: #ffffff;">
-                  <option value="victory">Victory (Blue · Trafalgar / Nelson)</option>
-                  <option value="warrior" selected>Warrior (Red · Ironclad / Fortitude)</option>
-                  <option value="dreadnought">Dreadnought (Green · Grand Fleet / Fisher)</option>
-                  <option value="invincible">Invincible (Yellow · Battlecruiser / Speed)</option>
+                  <option value="victory">Knights (Blue Division)</option>
+                  <option value="warrior" selected>Rooks (Red Division)</option>
+                  <option value="dreadnought">Bishops (Green Division)</option>
+                  <option value="invincible">Queens (Gold Division)</option>
                 </select>
               </div>
 
@@ -4324,10 +4324,10 @@ function renderSignInTab(players = []) {
             <div style="margin-bottom: 16px;">
               <label for="reg-house" style="display: block; font-size: 0.8rem; font-weight: 700; color: #334155; margin-bottom: 5px;">School House:</label>
               <select id="reg-house" required style="width: 100%; box-sizing: border-box; padding: 10px 12px; border-radius: 8px; border: 1.5px solid #cbd5e1; font-size: 0.88rem; font-family: inherit; background: #fff;">
-                <option value="victory" selected>Victory (Blue)</option>
-                <option value="warrior">Warrior (Red)</option>
-                <option value="dreadnought">Dreadnought (Green)</option>
-                <option value="invincible">Invincible (Yellow)</option>
+                <option value="victory" selected>Knights (Blue)</option>
+                <option value="warrior">Rooks (Red)</option>
+                <option value="dreadnought">Bishops (Green)</option>
+                <option value="invincible">Queens (Gold)</option>
               </select>
             </div>
 
@@ -4531,7 +4531,7 @@ function renderSignInTab(players = []) {
                   <th style="padding: 10px 12px; width: 45px; text-align: center;">POS</th>
                   <th style="padding: 10px 12px; font-family: 'Playfair Display', Georgia, serif;">Player</th>
                   
-                  <th style="padding: 10px 12px;">House</th>
+                  <th style="padding: 10px 12px;">Team</th>
                   <th style="padding: 10px 12px; text-align: center;">Session</th>
                   <th style="padding: 10px 12px; text-align: center;">P</th>
                   <th style="padding: 10px 12px; text-align: center;">W</th>
@@ -5345,7 +5345,7 @@ function renderKnockoutBracketStagesHTML(bracket, options = {}) {
                 🏆 TOURNAMENT CHAMPION: ${grandWinner.name}!
               </h3>
               <div style="font-size: 0.98rem; font-weight: 800; color: ${HOUSES[grandWinner.house]?.color || '#78350f'}; text-transform: uppercase;">
-                ${HOUSES[grandWinner.house]?.name || grandWinner.house} House (+3 House Points Awarded)
+                ${HOUSES[grandWinner.house]?.name || grandWinner.house} House (+3 Team Points Awarded)
               </div>
               <div style="font-size: 0.84rem; color: #92400e; margin-top: 4px;">
                 Brilliant strategic mastery throughout all rounds of Period 6!
@@ -5543,7 +5543,7 @@ function renderKnockoutBracketStagesHTML(bracket, options = {}) {
                   CHALLENGER PLATE CHAMPION: ${plateWinner.name}!
                 </h3>
                 <div style="font-size: 0.92rem; font-weight: 800; color: ${HOUSES[plateWinner.house]?.color || '#475569'}; text-transform: uppercase;">
-                  ${HOUSES[plateWinner.house]?.name || plateWinner.house} House (+3 House Points Awarded)
+                  ${HOUSES[plateWinner.house]?.name || plateWinner.house} House (+3 Team Points Awarded)
                 </div>
               </div>
             `
@@ -7225,7 +7225,7 @@ window.recordDirectTeacherMatch = function (outcome) {
     p2.rating = Math.max(800, (p2.rating || 1000) - 15);
     const h1 = HOUSES[p1.house]?.name || p1.house;
     const h2 = HOUSES[p2.house]?.name || p2.house;
-    toastMsg = `🏆 ${p1.name} (${h1}) won vs ${p2.name} (${h2})! +3 House Pts · +30 XP`;
+    toastMsg = `🏆 ${p1.name} (${h1}) won vs ${p2.name} (${h2})! +3 Team Pts · +30 XP`;
   } else if (outcome === 'p2') {
     resultStr = '0-1';
     p2.won = (p2.won || 0) + 1;
@@ -7234,14 +7234,14 @@ window.recordDirectTeacherMatch = function (outcome) {
     p1.rating = Math.max(800, (p1.rating || 1000) - 15);
     const h1 = HOUSES[p1.house]?.name || p1.house;
     const h2 = HOUSES[p2.house]?.name || p2.house;
-    toastMsg = `🏆 ${p2.name} (${h2}) won vs ${p1.name} (${h1})! +3 House Pts · +30 XP`;
+    toastMsg = `🏆 ${p2.name} (${h2}) won vs ${p1.name} (${h1})! +3 Team Pts · +30 XP`;
   } else {
     resultStr = '½-½';
     p1.drawn = (p1.drawn || 0) + 1;
     p2.drawn = (p2.drawn || 0) + 1;
     const h1 = HOUSES[p1.house]?.name || p1.house;
     const h2 = HOUSES[p2.house]?.name || p2.house;
-    toastMsg = `🤝 Draw: ${p1.name} (${h1}) ½–½ ${p2.name} (${h2})! +2 House Pts · +20 XP each`;
+    toastMsg = `🤝 Draw: ${p1.name} (${h1}) ½–½ ${p2.name} (${h2})! +2 Team Pts · +20 XP each`;
   }
 
   creditTeacherMatchAndSyncRankings(p1, p2, resultStr, false);
@@ -7439,7 +7439,7 @@ window.recordQuickMatchResult = function (boardNum, resultWinner) {
       pBlack.rating = Math.max(800, (pBlack.rating || 1000) - 15);
     }
     const hName = HOUSES[pWhite.house]?.name || pWhite.house;
-    showChessToast(`🏆 Board ${boardNum}: ${pWhite.name} (${hName}) won! +3 House Pts · +30 XP`, 'success');
+    showChessToast(`🏆 Board ${boardNum}: ${pWhite.name} (${hName}) won! +3 Team Pts · +30 XP`, 'success');
   } else if (resultWinner === 'black') {
     resultStr = '0-1';
     winnerName = pBlack.name;
@@ -7451,7 +7451,7 @@ window.recordQuickMatchResult = function (boardNum, resultWinner) {
       pBlack.rating = (pBlack.rating || 1000) + 15;
     }
     const hName = isCoachMatch ? 'Coach' : HOUSES[pBlack.house]?.name || pBlack.house;
-    showChessToast(`🏆 Board ${boardNum}: ${pBlack.name} (${hName}) won! +3 House Pts · +30 XP`, 'success');
+    showChessToast(`🏆 Board ${boardNum}: ${pBlack.name} (${hName}) won! +3 Team Pts · +30 XP`, 'success');
   } else {
     resultStr = '½-½';
     winnerName = 'Draw';
@@ -7459,7 +7459,7 @@ window.recordQuickMatchResult = function (boardNum, resultWinner) {
     pWhite.drawn = (pWhite.drawn || 0) + 1;
     if (!isCoachMatch) pBlack.drawn = (pBlack.drawn || 0) + 1;
     const wH = HOUSES[pWhite.house]?.name || pWhite.house;
-    showChessToast(`🤝 Board ${boardNum}: Draw! +2 House Pts · +20 XP for ${wH}`, 'info');
+    showChessToast(`🤝 Board ${boardNum}: Draw! +2 Team Pts · +20 XP for ${wH}`, 'info');
   }
 
   creditTeacherMatchAndSyncRankings(pWhite, pBlack, resultStr, isCoachMatch);
@@ -8557,7 +8557,7 @@ window.advanceWoodenSpoonWinner = function (winnerId) {
   saveChessState();
   renderChessHubView();
   showChessToast(
-    `🥄 Wooden Spoon Shield won by ${winner.name} (+3 House Points)! Fantastic fighting spirit!`,
+    `🥄 Wooden Spoon Shield won by ${winner.name} (+3 Team Points)! Fantastic fighting spirit!`,
     'success',
   );
   if (chessState.autoRePairEnabled && chessState.sessionActive) {
@@ -8607,7 +8607,7 @@ window.advanceCupBronzeWinner = function (winnerId) {
   reconcileKnockoutProgression(bracket);
   saveChessState();
   renderChessHubView();
-  showChessToast(`🥉 3rd Place Bronze Medal won by ${winner.name} (+3 House Points)!`, 'success');
+  showChessToast(`🥉 3rd Place Bronze Medal won by ${winner.name} (+3 Team Points)!`, 'success');
   if (chessState.autoRePairEnabled && chessState.sessionActive) {
     setTimeout(() => {
       window.checkAndAutoPairFreePupils();
@@ -9927,7 +9927,7 @@ export function renderWhiteboardModeView(sortedHouses) {
           : ''
       }
 
-      <!-- Subtle Single-Line House Standings & Wit Ticker at Bottom -->
+      <!-- Subtle Single-Line Team Standings & Wit Ticker at Bottom -->
       <div style="flex-shrink: 0; background: rgba(0, 0, 0, 0.4); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 6px; padding: 5px 12px; margin-top: 6px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 0.74rem; color: #64748b; font-family: monospace;">
         <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
           <span style="color: #cbd5e1; font-weight: 700; text-transform: uppercase;">House Trophy Standings:</span>
@@ -10315,7 +10315,7 @@ window.openLogMatchModal = function (
           <div style="display: flex; justify-content: flex-end; gap: 10px; margin-top: 18px; border-top: 1.5px solid #e7e2d7; padding-top: 14px;">
             <button type="button" onclick="window.closeChessModal()" style="background: #e7e2d7; color: #44403c; border: 1px solid #d6d3d1; padding: 9px 16px; border-radius: 6px; font-weight: 700; font-family: monospace; font-size: 0.8rem; cursor: pointer;">CANCEL</button>
             <button type="submit" style="background: #1c1917; color: #fafaf9; border: 1.5px solid #1c1917; padding: 9px 22px; border-radius: 6px; font-weight: 700; font-size: 0.88rem; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
-              <span>✓</span> Save Match &amp; House Points
+              <span>✓</span> Save Match &amp; Team Points
             </button>
           </div>
 
@@ -10444,7 +10444,7 @@ window.openAssemblySlideModal = function () {
 
   const houseTotals = calculateHouseTotals();
   const sorted = Object.values(houseTotals).sort((a, b) => b.points - a.points);
-  const leadingHouse = HOUSES[sorted[0].id] || { name: 'Victory', color: '#f59e0b' };
+  const leadingHouse = HOUSES[sorted[0].id] || { name: 'Knights', color: '#f59e0b' };
 
   // Individual Grandmaster Champion (#1 on Master Ladder or highest points)
   const sortedByPoints = [...chessState.players].sort((a, b) => {
@@ -10494,7 +10494,7 @@ window.openAssemblySlideModal = function () {
             <h2 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.35rem; color: #0f172a; display: flex; align-items: center; gap: 8px;">
               <span style="color: #f59e0b;">👑</span> Export Friday Assembly Presentation Slide (16:9)
             </h2>
-            <div style="font-size: 0.8rem; color: #64748b;">Featuring the #1 School Champion & House Standings for morning assembly notices!</div>
+            <div style="font-size: 0.8rem; color: #64748b;">Featuring the #1 School Champion & Team Standings for morning assembly notices!</div>
           </div>
           <button onclick="window.closeChessModal()" style="background: none; border: none; font-size: 1.2rem; color: #64748b; cursor: pointer;">&times;</button>
         </div>
@@ -10509,7 +10509,7 @@ window.openAssemblySlideModal = function () {
                 The History Portal · PERIOD 6 CHESS CLUB
               </div>
               <h1 style="font-family: 'Playfair Display', serif; font-size: 1.65rem; margin: 3px 0 0 0; color: #ffffff; font-weight: 900; letter-spacing: -0.01em;">
-                Weekly House Championship & Grandmaster Honours
+                Weekly Team Championship & Grandmaster Honours
               </h1>
             </div>
             <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
@@ -10581,7 +10581,7 @@ window.openAssemblySlideModal = function () {
                   </div>
                   <div style="font-size: 0.95rem; font-weight: 800; color: #ffffff; margin: 1px 0;">${house.name}</div>
                   <div style="font-size: 1.7rem; font-weight: 900; color: ${house.color}; line-height: 1.1;">${h.points}</div>
-                  <div style="font-size: 0.6rem; color: #cbd5e1; text-transform: uppercase; font-weight: 700;">House Points</div>
+                  <div style="font-size: 0.6rem; color: #cbd5e1; text-transform: uppercase; font-weight: 700;">Team Points</div>
                   <div style="font-size: 0.64rem; color: #94a3b8; margin-top: 2px;">${h.wins}W · ${h.draws}D · ${h.losses}L</div>
                 </div>
               `;
@@ -10663,7 +10663,7 @@ ${champ ? champ.name : 'They'} currently sit at RANK #1 on The History Portal Ma
 3rd Place: ${HOUSES[sorted[2].id].name} — ${sorted[2].points} pts (${sorted[2].wins}W, ${sorted[2].draws}D, ${sorted[2].losses}L)
 4th Place: ${HOUSES[sorted[3].id].name} — ${sorted[3].points} pts (${sorted[3].wins}W, ${sorted[3].draws}D, ${sorted[3].losses}L)
 
-Every game played earns points for your House (+3 for Win, +2 for Draw, +1 for Participation)! See you next Thursday in Period 6!`;
+Every game played earns points for your Team (+3 for Win, +2 for Draw, +1 for Participation)! See you next Thursday in Period 6!`;
 
   navigator.clipboard.writeText(text).then(() => {
     alert(
@@ -10675,7 +10675,7 @@ Every game played earns points for your House (+3 for Win, +2 for Draw, +1 for P
 window.downloadAssemblySlidePNG = function () {
   const houseTotals = calculateHouseTotals();
   const sorted = Object.values(houseTotals).sort((a, b) => b.points - a.points);
-  const leadingHouse = HOUSES[sorted[0].id] || { name: 'Victory', color: '#f59e0b' };
+  const leadingHouse = HOUSES[sorted[0].id] || { name: 'Knights', color: '#f59e0b' };
 
   // Individual Grandmaster Champion
   // Grandmaster Tag
@@ -10768,7 +10768,7 @@ window.downloadAssemblySlidePNG = function () {
 
     ctx.fillStyle = '#cbd5e1';
     ctx.font = 'bold 24px sans-serif';
-    ctx.fillText('HOUSE POINTS', x + boxWidth / 2, startY + 285);
+    ctx.fillText('TEAM POINTS', x + boxWidth / 2, startY + 285);
 
     // Stats
     ctx.fillStyle = '#94a3b8';
@@ -10828,19 +10828,19 @@ window.generateFridayBulletinText = function () {
   const leaderHouseName = leader ? HOUSES[leader.house]?.name || leader.house : '—';
 
   const h1 = sortedHouses[0]
-    ? `${HOUSES[sortedHouses[0].id]?.name || 'Victory'} (${sortedHouses[0].points} pts)`
-    : 'Victory (0 pts)';
+    ? `${HOUSES[sortedHouses[0].id]?.name || 'Knights'} (${sortedHouses[0].points} pts)`
+    : 'Knights (0 pts)';
   const h2 = sortedHouses[1]
-    ? `${HOUSES[sortedHouses[1].id]?.name || 'Warrior'} (${sortedHouses[1].points} pts)`
-    : 'Warrior (0 pts)';
+    ? `${HOUSES[sortedHouses[1].id]?.name || 'Rooks'} (${sortedHouses[1].points} pts)`
+    : 'Rooks (0 pts)';
   const h3 = sortedHouses[2]
-    ? `${HOUSES[sortedHouses[2].id]?.name || 'Dreadnought'} (${sortedHouses[2].points} pts)`
-    : 'Dreadnought (0 pts)';
+    ? `${HOUSES[sortedHouses[2].id]?.name || 'Bishops'} (${sortedHouses[2].points} pts)`
+    : 'Bishops (0 pts)';
   const h4 = sortedHouses[3]
-    ? `${HOUSES[sortedHouses[3].id]?.name || 'Invincible'} (${sortedHouses[3].points} pts)`
-    : 'Invincible (0 pts)';
+    ? `${HOUSES[sortedHouses[3].id]?.name || 'Queens'} (${sortedHouses[3].points} pts)`
+    : 'Queens (0 pts)';
 
-  return `♟️ HISTORY REVISION HUB CHESS CLUB & HOUSE LEAGUE — FRIDAY BULLETIN ♟️\n🏆 House Championship Standings:\n   1st: ${h1}  ·  2nd: ${h2}  ·  3rd: ${h3}  ·  4th: ${h4}\n👑 Master Ladder Leader: ${leader ? `${leader.name} (${leaderHouseName} · Rating ${leader.rating || 1000})` : 'Autumn Season Underway'}\n⚔ Total Games Completed: ${chessState.matches.length} tournament matches logged this term\n📅 Next Club: Thursday Period 6 in the Senior Block History Room!`;
+  return `♟️ HISTORY REVISION HUB CHESS CLUB & TEAM LEAGUE — FRIDAY BULLETIN ♟️\n🏆 Team Championship Standings:\n   1st: ${h1}  ·  2nd: ${h2}  ·  3rd: ${h3}  ·  4th: ${h4}\n👑 Master Ladder Leader: ${leader ? `${leader.name} (${leaderHouseName} · Rating ${leader.rating || 1000})` : 'Autumn Season Underway'}\n⚔ Total Games Completed: ${chessState.matches.length} tournament matches logged this term\n📅 Next Club: Thursday Period 6 in the Senior Block History Room!`;
 };
 
 window.copyFridayBulletinNotice = function () {
@@ -11587,7 +11587,7 @@ window.printWeeklyChessSheet = function () {
             <th style="width: 35px;">Rank</th>
             <th>Pupil Name</th>
             
-            <th style="width: 90px;">House</th>
+            <th style="width: 90px;">Team</th>
             <th>Present</th>
             <th style="width: 50px;">Played</th>
             <th style="width: 90px;">Record</th>
@@ -12016,10 +12016,10 @@ window.openAddPlayerModal = function () {
           <div style="margin-bottom: 16px;">
             <label style="display: block; font-weight: 800; font-size: 0.82rem; color: #334155; margin-bottom: 5px;">School House:</label>
             <select id="new-player-house" required style="width: 100%; padding: 9px 10px; border-radius: 7px; border: 1.5px solid #cbd5e1; font-size: 16px; font-weight: 700;">
-              <option value="victory">Victory (Blue)</option>
-              <option value="warrior">Warrior (Red)</option>
-              <option value="dreadnought">Dreadnought (Green)</option>
-              <option value="invincible">Invincible (Yellow)</option>
+              <option value="victory">Knights (Blue)</option>
+              <option value="warrior">Rooks (Red)</option>
+              <option value="dreadnought">Bishops (Green)</option>
+              <option value="invincible">Queens (Gold)</option>
             </select>
           </div>
 
@@ -12135,10 +12135,10 @@ window.openPupilJoinRequestModal = function () {
           <div style="margin-bottom: 14px;">
             <label style="display: block; font-weight: 800; font-size: 0.83rem; color: #0f172a; margin-bottom: 5px;">2. Choose Your School House:</label>
             <select id="pupil-join-house" required style="width: 100%; padding: 10px; border-radius: 8px; border: 1.5px solid #cbd5e1; font-size: 16px; font-weight: 700; color: #0f172a;">
-              <option value="victory">Victory (Blue)</option>
-              <option value="warrior">Warrior (Red)</option>
-              <option value="dreadnought">Dreadnought (Green)</option>
-              <option value="invincible">Invincible (Yellow)</option>
+              <option value="victory">Knights (Blue)</option>
+              <option value="warrior">Rooks (Red)</option>
+              <option value="dreadnought">Bishops (Green)</option>
+              <option value="invincible">Queens (Gold)</option>
             </select>
           </div>
 
@@ -12542,7 +12542,7 @@ function renderLiveClubSessionBanner() {
       <div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #ffffff; border: 2px solid #38bdf8; border-radius: 12px; padding: 10px 14px; margin-bottom: 12px;">
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 6px;">
           <div style="font-size: 0.82rem; font-weight: 900; color: #7dd3fc;">
-            ⚔️ LIVE HOUSE CIVIL WAR · Every Win Pulls the Rope! (⚓ ${tA}: ${sA} vs 🔥 ${tB}: ${sB})
+            ⚔️ LIVE TEAM TUG-OF-WAR · Every Win Pulls the Rope! (⚓ ${tA}: ${sA} vs 🔥 ${tB}: ${sB})
           </div>
           ${
             chessState.userRole !== 'teacher'
@@ -12563,8 +12563,8 @@ function renderLiveClubSessionBanner() {
     return `
       <div style="background: linear-gradient(135deg, #ecfeff 0%, #cffafe 100%); border: 2px solid #06b6d4; color: #0e7490; border-radius: 12px; padding: 10px 14px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
         <div>
-          <div style="font-size: 0.74rem; font-weight: 900; text-transform: uppercase;">⚡ LIVE 2-MIN HOUSE PUZZLE STORM · ${Math.floor(secsLeft / 60)}:${String(secsLeft % 60).padStart(2, '0')} LEFT</div>
-          <div style="font-size: 0.88rem; font-weight: 800; color: #0f172a;">Solve 1-move checkmates &amp; forks on your laptop! (+10 XP each · 3 solved = +1 House Point)</div>
+          <div style="font-size: 0.74rem; font-weight: 900; text-transform: uppercase;">⚡ LIVE 2-MIN TEAM PUZZLE STORM · ${Math.floor(secsLeft / 60)}:${String(secsLeft % 60).padStart(2, '0')} LEFT</div>
+          <div style="font-size: 0.88rem; font-weight: 800; color: #0f172a;">Solve 1-move checkmates &amp; forks on your laptop! (+10 XP each · 3 solved = +1 Team Point)</div>
         </div>
         <button type="button" onclick="window.openLaptopPuzzleStormModal()" style="background: linear-gradient(135deg, #0891b2 0%, #0284c7 100%); color: #ffffff; border: none; border-radius: 8px; padding: 9px 16px; font-size: 0.84rem; font-weight: 900; cursor: pointer; box-shadow: 0 3px 10px rgba(8,145,178,0.3);">
           ⚡ Play on My Laptop Now!
@@ -12578,7 +12578,7 @@ function renderLiveClubSessionBanner() {
       <div style="background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 100%); border: 2px solid #ec4899; color: #831843; border-radius: 12px; padding: 10px 14px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
         <div>
           <div style="font-size: 0.74rem; font-weight: 900; text-transform: uppercase;">🎯 LIVE BOUNTY HUNTER BOARD IS OPEN!</div>
-          <div style="font-size: 0.86rem; font-weight: 800; color: #0f172a;">Pulled off a Pawn Checkmate, Knight Fork, or Coaching match? Claim bonus House Points + XP!</div>
+          <div style="font-size: 0.86rem; font-weight: 800; color: #0f172a;">Pulled off a Pawn Checkmate, Knight Fork, or Coaching match? Claim bonus Team Points + XP!</div>
         </div>
         <button type="button" onclick="window.openPupilBountyClaimModal()" style="background: linear-gradient(135deg, #db2777 0%, #be185d 100%); color: #ffffff; border: none; border-radius: 8px; padding: 8px 15px; font-size: 0.82rem; font-weight: 900; cursor: pointer;">
           🎉 Claim a Bounty Trick
@@ -12620,7 +12620,7 @@ window.openOtbSelfLogModal = function () {
         </div>
 
         <p style="margin: 0 0 14px 0; font-size: 0.84rem; color: #475569; line-height: 1.4;">
-          Played on a wooden board? Log your result here—<strong>both players</strong> immediately earn live <strong>House Points + Chess XP</strong>!
+          Played on a wooden board? Log your result here—<strong>both players</strong> immediately earn live <strong>Team Points + Chess XP</strong>!
         </p>
 
         <div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px;">
@@ -12649,10 +12649,10 @@ window.openOtbSelfLogModal = function () {
         <div style="font-size: 0.76rem; font-weight: 800; color: #334155; margin-bottom: 6px;">3. Tap Your Result:</div>
         <div style="display: grid; grid-template-columns: 1fr; gap: 8px;">
           <button type="button" onclick="window.submitOtbSelfLog('win')" style="min-height: 46px; background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: #ffffff; border: none; border-radius: 9px; padding: 10px; font-size: 0.92rem; font-weight: 900; cursor: pointer;">
-            🏆 I Won (+3 House Pts · +30 XP)
+            🏆 I Won (+3 Team Pts · +30 XP)
           </button>
           <button type="button" onclick="window.submitOtbSelfLog('draw')" style="min-height: 44px; background: #f59e0b; color: #0f172a; border: none; border-radius: 9px; padding: 10px; font-size: 0.9rem; font-weight: 900; cursor: pointer;">
-            🤝 We Drew (+2 House Pts · +20 XP each)
+            🤝 We Drew (+2 Team Pts · +20 XP each)
           </button>
           <button type="button" onclick="window.submitOtbSelfLog('loss')" style="min-height: 44px; background: #334155; color: #ffffff; border: none; border-radius: 9px; padding: 10px; font-size: 0.88rem; font-weight: 800; cursor: pointer;">
             ♟️ I Lost (+1 Participation Pt · +15 XP)
@@ -12717,7 +12717,7 @@ window.submitOtbSelfLog = async function (outcome) {
   window.closeChessModal();
   renderChessHubView();
   showChessToast(
-    `✅ Logged! ${p1.name}: +${res.housePtsAwarded} House Pts · +${res.xpAwarded} XP (Opponent: +${res.oppHousePtsAwarded} Pt · +${res.oppXpAwarded} XP)`,
+    `✅ Logged! ${p1.name}: +${res.housePtsAwarded} Team Pts · +${res.xpAwarded} XP (Opponent: +${res.oppHousePtsAwarded} Pt · +${res.oppXpAwarded} XP)`,
     'success',
   );
 };
@@ -12807,7 +12807,7 @@ window.submitPupilBountyClaim = async function (bountyId) {
   window.closeChessModal();
   renderChessHubView();
   showChessToast(
-    `🎉 BOUNTY CLAIMED! +${res.housePtsAwarded} House Pts & +${res.xpAwarded} XP banked live!`,
+    `🎉 BOUNTY CLAIMED! +${res.housePtsAwarded} Team Pts & +${res.xpAwarded} XP banked live!`,
     'success',
   );
 };
@@ -12967,7 +12967,7 @@ window.handleLaptopStormSquareTap = async function (r, c) {
         if (res.housePtsAwarded > 0) {
           me.bonusPoints = (Number(me.bonusPoints) || 0) + res.housePtsAwarded;
           autoSortPlayersByPoints();
-          showChessToast(`🏆 3 Puzzles Solved! +10 XP & +1 Bonus House Point!`, 'success');
+          showChessToast(`🏆 3 Puzzles Solved! +10 XP & +1 Bonus Team Point!`, 'success');
         }
       }
     }
@@ -12979,7 +12979,7 @@ window.handleLaptopStormSquareTap = async function (r, c) {
 };
 
 // ============================================================================
-// PRACTICE XP -> HOUSE POINTS ENGINE & TEACHER 1-CLICK APPROVAL INBOX
+// PRACTICE XP -> TEAM POINTS ENGINE & TEACHER 1-CLICK APPROVAL INBOX
 // ============================================================================
 function applyPracticeXpToCanonicalPlayer(playerId, xpToAdd, claimMeta = {}) {
   const player = (chessState.players || []).find((p) => p.id === playerId);

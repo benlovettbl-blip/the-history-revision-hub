@@ -2401,7 +2401,7 @@ function renderVirtualChessInner(chessState) {
         `
               : `
           <div style="font-size: 0.71rem; color: #64748b; font-weight: 700;">
-            ⚡ Tap in to earn XP (<strong style="color: #0f172a;">100 XP = +1 House Pt</strong>)
+            ⚡ Tap in to earn XP (<strong style="color: #0f172a;">100 XP = +1 Team Pt</strong>)
           </div>
         `
         }
@@ -2683,7 +2683,7 @@ function renderVirtualChessInner(chessState) {
                     </div>
                   </div>
                   <button id="btn-create-online-duel" type="button" onclick="window.createLiveOnlineDuel()" style="background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%); color: #ffffff; border: none; border-radius: 8px; padding: 8px 12px; font-size: 0.8rem; font-weight: 800; cursor: pointer;">
-                    ⚡ Create Room Code (+1 Bonus House Pt)
+                    ⚡ Create Room Code (+1 Bonus Team Pt)
                   </button>
 
                   <div style="border-top: 1px dashed #cbd5e1; padding-top: 8px;">
@@ -3289,7 +3289,7 @@ export function registerVirtualChessHandlers(ctx) {
         type: 'earned',
         text:
           bankRes.housePtsAwarded > 0
-            ? `🌐 Online Duel Complete! +${bankRes.grantedXp} XP & 🏆 +${bankRes.housePtsAwarded} ${hName} House Point${bankRes.housePtsAwarded === 1 ? '' : 's'} Banked Live!`
+            ? `🌐 Online Duel Complete! +${bankRes.grantedXp} XP & 🏆 +${bankRes.housePtsAwarded} ${hName} Team Point${bankRes.housePtsAwarded === 1 ? '' : 's'} Banked Live!`
             : `🌐 Online Duel Complete! +${bankRes.grantedXp} XP Banked Live!`,
       };
       return bankRes.housePtsAwarded > 0;
@@ -3375,7 +3375,7 @@ export function registerVirtualChessHandlers(ctx) {
     const accTag = accBonus > 0 ? ` (incl. +${accBonus} Accuracy Bonus!)` : '';
     vc.lastXpNotice = {
       type: 'earned',
-      text: `⚡ +${bankRes.grantedXp} XP banked live for ${pupil.name}${accTag}${hintCapNote}!${bankRes.housePtsAwarded > 0 ? ` · 🏆 +${bankRes.housePtsAwarded} ${hName} House Pt!` : ''}`,
+      text: `⚡ +${bankRes.grantedXp} XP banked live for ${pupil.name}${accTag}${hintCapNote}!${bankRes.housePtsAwarded > 0 ? ` · 🏆 +${bankRes.housePtsAwarded} ${hName} Team Pt!` : ''}`,
     };
     return bankRes.housePtsAwarded > 0;
   };
@@ -4818,7 +4818,7 @@ export function registerVirtualChessHandlers(ctx) {
       const p = (ctx.getState().players || []).find((x) => x.id === vc.tappedInPlayerId);
       if (p)
         ctx.showChessToast(
-          `👤 Tapped in as ${p.name}! Earn XP & House Points across Bots, Puzzles & Live Duels.`,
+          `👤 Tapped in as ${p.name}! Earn XP & Team Points across Bots, Puzzles & Live Duels.`,
           'success',
         );
     }

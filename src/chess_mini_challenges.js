@@ -401,7 +401,7 @@ export function renderPuzzleSurvivalMode(cms) {
       'How to Play Puzzle Survival',
       'No clock! Take your time and solve as many puzzles in a row as possible.',
       'Difficulty ramps automatically: Tier 1 Mates → Tier 2 Tactics → Tier 3 Blunders → Tier 4 Mate-in-2s!',
-      '3 Strikes = Run Over! Every 3 puzzles solved banks +1 House Point!',
+      '3 Strikes = Run Over! Every 3 puzzles solved banks +1 Team Point!',
       '#dc2626',
     )}
     <div style="display: grid; grid-template-columns: minmax(235px, 295px) minmax(280px, min(520px, calc(100vh - 235px))); gap: 18px; justify-content: center; align-items: start;">
@@ -487,9 +487,9 @@ export function renderSquareSniperMode(cms) {
     ${renderClubRecordConfettiBanner(mc.recordBanner)}
     ${renderMiniRulesStrip(
       'How to Play Square Sniper',
-      'Pick your House, choose Coordinates On/Off & Board Side, then tap START!',
+      'Pick your Team, choose Coordinates On/Off & Board Side, then tap START!',
       'A coordinate flashes huge above the board (like "f6") — tap that exact square as fast as you can!',
-      '10 in a row adds +3 bonus seconds! Every 5 squares = +1 House Point!',
+      '10 in a row adds +3 bonus seconds! Every 5 squares = +1 Team Point!',
       '#0284c7',
     )}
     <div style="display: grid; grid-template-columns: minmax(235px, 295px) minmax(280px, min(520px, calc(100vh - 235px))); gap: 18px; justify-content: center; align-items: start;">
@@ -597,7 +597,7 @@ export function renderKnightSprintMode(cms) {
       "How to Play Knight's Tour Sprint",
       'Tap any green dot in an L-shape to hop your Knight onto every gold ⭐ Star!',
       'Watch out for red 🚫 Trap squares on Wave 3+ — you cannot land on them!',
-      'Clear a wave in PAR moves or fewer for +5 bonus seconds! Every 4 Stars = +1 House Point!',
+      'Clear a wave in PAR moves or fewer for +5 bonus seconds! Every 4 Stars = +1 Team Point!',
       '#059669',
     )}
     <div style="display: grid; grid-template-columns: minmax(235px, 295px) minmax(280px, min(520px, calc(100vh - 235px))); gap: 18px; justify-content: center; align-items: start;">
@@ -684,7 +684,7 @@ export function renderSpotBlunderMode(cms) {
       'How to Play Spot the Blunder',
       'Your opponent just made a terrible ?? blunder (highlighted in RED)!',
       'Play the exact winning punishment move before the 90-second timer runs out!',
-      '10-Streak = +5 bonus seconds! Every 3 blunders punished = +1 House Point!',
+      '10-Streak = +5 bonus seconds! Every 3 blunders punished = +1 Team Point!',
       '#e11d48',
     )}
     <div style="display: grid; grid-template-columns: minmax(235px, 295px) minmax(280px, min(520px, calc(100vh - 235px))); gap: 18px; justify-content: center; align-items: start;">
@@ -814,7 +814,7 @@ export function renderSoloChessMode(cms) {
           <button type="button" onclick="window.hintSoloChess()" style="background: #d97706; color: #ffffff; border: none; border-radius: 8px; padding: 9px 4px; font-weight: 800; font-size: 0.78rem; cursor: pointer;">💡 Hint</button>
         </div>
         <div style="font-size: 0.78rem; color: #cbd5e1; text-align: center;">
-          Cleared this session: <strong style="color:#fbbf24;">${(sc.solvedIds || []).length} / 20</strong> (+1 House Pt per 2 cleared!)
+          Cleared this session: <strong style="color:#fbbf24;">${(sc.solvedIds || []).length} / 20</strong> (+1 Team Pt per 2 cleared!)
         </div>
         ${renderHouseRecordBoard(mc.highScores.solo_chess, 'cleared')}
       </div>
@@ -877,7 +877,7 @@ export function renderDodgeSnipersMode(cms) {
       'How to Play Dodge the Snipers',
       'Your White King (♔) is surrounded by enemy Rooks, Bishops, Knights & Queens!',
       'Out of all squares around your King, ONLY ONE SQUARE IS SAFE — tap it fast!',
-      'Survive 60 seconds with 3 Lives! Every 4 dodges = +1 House Point!',
+      'Survive 60 seconds with 3 Lives! Every 4 dodges = +1 Team Point!',
       '#ea580c',
     )}
     <div style="display: grid; grid-template-columns: minmax(235px, 295px) minmax(280px, min(520px, calc(100vh - 235px))); gap: 18px; justify-content: center; align-items: start;">
@@ -1019,7 +1019,7 @@ export function renderMemoryBoardMode(cms) {
             ➡ NEXT ROUND (HARDER!)
           </button>
           <button type="button" onclick="window.finishMemoryBoardGame()" style="background: #f59e0b; color: #0f172a; border: none; border-radius: 10px; padding: 10px; font-size: 0.92rem; font-weight: 900; cursor: pointer;">
-            🏁 FINISH & BANK HOUSE POINTS
+            🏁 FINISH & BANK TEAM POINTS
           </button>
         `
               : `
@@ -1107,7 +1107,7 @@ export function renderPawnBreakoutMode(cms) {
       'How to Play Pawn Breakout',
       'You play WHITE! Push a single pawn all the way to the GOLD 8th RANK to promote & WIN!',
       'The smart Black Mini-Bot will try to blockade or capture every pawn you advance!',
-      'Every 2 Endgames won automatically banks +1 House Point!',
+      'Every 2 Endgames won automatically banks +1 Team Point!',
       '#b45309',
     )}
     <div style="display: grid; grid-template-columns: minmax(245px, 310px) minmax(280px, min(520px, calc(100vh - 235px))); gap: 18px; justify-content: center; align-items: start;">
@@ -1330,7 +1330,7 @@ export function registerMiniChallengeHandlers(
 
     const pts = Math.floor(s.score / 3);
     bankHousePoints(hId, pts, 'Puzzle Survival', `${s.score} solved`);
-    s.feedback = `${reason} ${hName} solved ${s.score} puzzles${pts > 0 ? ` → +${pts} House Points Banked!` : '!'}`;
+    s.feedback = `${reason} ${hName} solved ${s.score} puzzles${pts > 0 ? ` → +${pts} Team Points Banked!` : '!'}`;
     playClubSound('win');
     ctx.saveChessState();
     ctx.renderChessHubView();
@@ -1518,7 +1518,7 @@ export function registerMiniChallengeHandlers(
 
     const pts = Math.floor(sq.score / 5);
     bankHousePoints(hId, pts, 'Square Sniper', `${sq.score} hits`);
-    sq.feedback = `${reason} ${hName} sniped ${sq.score} squares${pts > 0 ? ` → +${pts} House Points Banked!` : '!'}`;
+    sq.feedback = `${reason} ${hName} sniped ${sq.score} squares${pts > 0 ? ` → +${pts} Team Points Banked!` : '!'}`;
     playClubSound('win');
     ctx.saveChessState();
     ctx.renderChessHubView();
@@ -1600,7 +1600,7 @@ export function registerMiniChallengeHandlers(
 
     const pts = Math.floor(ks.score / 4);
     bankHousePoints(hId, pts, "Knight's Tour Sprint", `${ks.score} stars`);
-    ks.feedback = `${reason} ${hName} captured ${ks.score} stars across ${ks.wavesCleared} waves${pts > 0 ? ` → +${pts} House Points Banked!` : '!'}`;
+    ks.feedback = `${reason} ${hName} captured ${ks.score} stars across ${ks.wavesCleared} waves${pts > 0 ? ` → +${pts} Team Points Banked!` : '!'}`;
     playClubSound('win');
     ctx.saveChessState();
     ctx.renderChessHubView();
@@ -1685,7 +1685,7 @@ export function registerMiniChallengeHandlers(
 
     const pts = Math.floor(bl.score / 3);
     bankHousePoints(hId, pts, 'Spot the Blunder', `${bl.score} punished`);
-    bl.feedback = `${reason} ${hName} punished ${bl.score} blunders${pts > 0 ? ` → +${pts} House Points Banked!` : '!'}`;
+    bl.feedback = `${reason} ${hName} punished ${bl.score} blunders${pts > 0 ? ` → +${pts} Team Points Banked!` : '!'}`;
     playClubSound('win');
     ctx.saveChessState();
     ctx.renderChessHubView();
@@ -1958,7 +1958,7 @@ export function registerMiniChallengeHandlers(
 
     const pts = Math.floor(ds.score / 4);
     bankHousePoints(hId, pts, 'Dodge the Snipers', `${ds.score} dodges`);
-    ds.feedback = `${reason} ${hName} dodged ${ds.score} crossfires${pts > 0 ? ` → +${pts} House Points Banked!` : '!'}`;
+    ds.feedback = `${reason} ${hName} dodged ${ds.score} crossfires${pts > 0 ? ` → +${pts} Team Points Banked!` : '!'}`;
     playClubSound('win');
     ctx.saveChessState();
     ctx.renderChessHubView();
@@ -2123,7 +2123,7 @@ export function registerMiniChallengeHandlers(
     const pts = Math.floor(mb.totalScore / 5);
     bankHousePoints(hId, pts, '5-Second Memory Board', `${mb.totalScore} pts`);
     mb.phase = 'idle';
-    mb.lastRoundSummary = `${hName} finished with ${mb.totalScore} memory pts${pts > 0 ? ` → +${pts} House Points Banked!` : '!'}`;
+    mb.lastRoundSummary = `${hName} finished with ${mb.totalScore} memory pts${pts > 0 ? ` → +${pts} Team Points Banked!` : '!'}`;
     playClubSound('win');
     ctx.saveChessState();
     ctx.renderChessHubView();
