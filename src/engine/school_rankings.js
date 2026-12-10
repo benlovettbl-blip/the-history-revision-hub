@@ -2077,7 +2077,7 @@ function buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium = tr
               : 0;
             const museumPillHtml =
               exhibitCount > 0 && rankingsState.pillar !== 'alumni'
-                ? `<button type="button" class="wsr-clue-pill wsr-clue-museum ${exhibitCount >= ALL_PILOT_UNIT_IDS.length * 6 ? 'is-complete' : ''}" onclick="event.stopPropagation(); window.wsrOpenScholarMuseum('${safeHandleAttr}');" title="Inspect ${displayHandle}'s Unit Museum Exhibition Archive">🏛️ ${exhibitCount}</button>`
+                ? `<button type="button" class="wsr-clue-pill wsr-clue-museum ${exhibitCount >= ALL_PILOT_UNIT_IDS.length * 6 ? 'is-complete' : ''}" onclick="event.stopPropagation(); window.wsrOpenScholarMuseum('${safeAttr}');" title="Inspect ${displayName}'s Unit Museum Exhibition Archive">🏛️ ${exhibitCount}</button>`
                 : '';
             const staffStealthBadge =
               fullStaff && e.stealth
