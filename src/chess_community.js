@@ -130,7 +130,7 @@ function formatMiniClock(secs) {
 const miniBoardSeqTracker = new Map();
 
 /**
- * Renders a Lichess-TV / Chess.com-style Live Mini-Board Card for Spectators & Classroom Projector
+ * Renders a Live TV-style Mini-Board Card for Spectators & Classroom Projector
  * Strictly Fair-Play: zero evaluation bar, zero engine hints.
  */
 export function renderMiniLiveBoardCard(duel, darkTheme = false) {
@@ -809,7 +809,7 @@ export function renderBotRankingsAndConquestsTab(chessState, helpers) {
 }
 
 // ============================================================================
-// 3. CLICKABLE CALLSIGN MEMBER PROFILE CARD MODAL (CHESS.COM STYLE)
+// 3. CLICKABLE CALLSIGN MEMBER PROFILE CARD MODAL
 // ============================================================================
 export function renderPlayerProfileModalHtml(playerId, chessState, helpers) {
   const player = (chessState.players || []).find((p) => p.id === playerId);

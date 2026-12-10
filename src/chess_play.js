@@ -2049,7 +2049,7 @@ function renderVirtualChessInner(chessState) {
             <div style="font-size: 0.85rem; line-height: 1.2; font-weight: 800; color: #0f172a; white-space: normal; overflow-wrap: break-word;">
               ${name}${isActiveTurn ? `<span style="display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #16a34a; margin-left: 5px; vertical-align: middle;"></span>` : ''}
             </div>
-            ${botSubline ? `<div style="font-size: 0.69rem; color: #475569; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 1px;" title="${botSubline.replace(/"/g, '&quot;')}">${vc.botQuip ? `<em>${botSubline}</em>` : botSubline}</div>` : ''}
+            ${botSubline ? `<div class="vc-bot-subline" title="${botSubline.replace(/"/g, '&quot;')}">${vc.botQuip ? `<em>${botSubline}</em>` : botSubline}</div>` : ''}
             ${renderCapturedRow(captured, adv, isWhite)}
           </div>
         </div>
@@ -2355,6 +2355,44 @@ function renderVirtualChessInner(chessState) {
         animation: vcKingCheckPulse 1.1s infinite ease-in-out;
         z-index: 6;
       }
+      .vc-card-shell {
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 100%;
+        overflow-x: clip;
+      }
+      .vc-board-col,
+      .vc-controls-col {
+        min-width: 0;
+        max-width: 100%;
+        box-sizing: border-box;
+      }
+      .vc-board-toolbar {
+        display: flex;
+        align-items: stretch;
+        gap: 5px;
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+      }
+      .vc-board-tools {
+        display: inline-flex;
+        align-items: stretch;
+        gap: 4px;
+        flex-shrink: 0;
+        flex-wrap: wrap;
+        min-width: 0;
+        max-width: 100%;
+      }
+      .vc-bot-subline {
+        font-size: 0.69rem;
+        color: #475569;
+        line-height: 1.25;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        margin-top: 1px;
+      }
       .vc-layout-grid {
         display: grid;
         grid-template-columns: ${isClubFs ? 'clamp(340px, calc(100dvh - 155px), 780px) minmax(280px, 355px)' : 'clamp(310px, calc(100vh - 330px), 520px) minmax(275px, 355px)'};
@@ -2364,9 +2402,48 @@ function renderVirtualChessInner(chessState) {
       }
       @media (max-width: 820px) {
         .vc-layout-grid {
-          grid-template-columns: 1fr;
-          max-width: ${isClubFs ? '560px' : '480px'};
+          grid-template-columns: minmax(0, 1fr);
+          width: 100%;
+          max-width: min(480px, 100%);
+          justify-content: stretch;
           margin: 0 auto;
+        }
+        .vc-card-shell {
+          padding: 8px !important;
+        }
+        .vc-board-toolbar {
+          flex-direction: column;
+          gap: 6px;
+        }
+        .vc-board-tools {
+          display: flex;
+          width: 100%;
+          flex-wrap: nowrap;
+          align-items: stretch;
+          gap: 5px;
+        }
+        .vc-board-tools .vc-piece-style-label {
+          flex: 1 1 0;
+          min-width: 0;
+          max-width: 100%;
+          padding: 3px 6px !important;
+        }
+        .vc-board-tools .vc-piece-style-select {
+          flex: 1 1 0;
+          min-width: 0;
+          width: 100%;
+          max-width: 100%;
+          padding: 3px 6px !important;
+        }
+        .vc-board-tools button {
+          flex: 0 0 auto;
+          min-height: 36px;
+          min-width: 36px;
+        }
+        .vc-bot-subline {
+          white-space: normal;
+          overflow: visible;
+          text-overflow: clip;
         }
         .vc-select-input {
           font-size: 16px !important;
@@ -2374,9 +2451,14 @@ function renderVirtualChessInner(chessState) {
           box-sizing: border-box !important;
         }
       }
+      @media (max-width: 480px) {
+        .vc-fs-btn-label {
+          display: none;
+        }
+      }
     </style>
 
-    <div style="background: #ffffff; border: ${isClubFs ? 'none' : '1.5px solid #e2e8f0'}; border-radius: ${isClubFs ? '12px' : '14px'}; padding: ${isClubFs ? '10px 14px' : '10px 14px'}; box-shadow: ${isClubFs ? '0 8px 30px rgba(15, 23, 42, 0.1)' : '0 4px 16px rgba(15, 23, 42, 0.04)'};">
+    <div class="vc-card-shell" style="background: #ffffff; border: ${isClubFs ? 'none' : '1.5px solid #e2e8f0'}; border-radius: ${isClubFs ? '12px' : '14px'}; padding: ${isClubFs ? '10px 14px' : '10px 14px'}; box-shadow: ${isClubFs ? '0 8px 30px rgba(15, 23, 42, 0.1)' : '0 4px 16px rgba(15, 23, 42, 0.04)'};">
       
       ${
         !isClubFs && !isPupilMode
@@ -2437,10 +2519,10 @@ function renderVirtualChessInner(chessState) {
       <div class="vc-layout-grid">
         
         <!-- LEFT COLUMN: Board Toolbar + Playable Staunton Chessboard + Top/Bottom Player Bars -->
-        <div style="display: flex; flex-direction: column; gap: 5px; width: 100%;">
+        <div class="vc-board-col" style="display: flex; flex-direction: column; gap: 5px; width: 100%; min-width: 0; max-width: 100%;">
           
           <!-- Compact Status Banner + Board-Adjacent Utility Icons (Flip, Theme, Full Screen) -->
-          <div style="display: flex; align-items: stretch; gap: 5px;">
+          <div class="vc-board-toolbar">
             <div style="flex: 1; min-width: 0; background: ${banner.bg}; border: 1.5px solid ${banner.border}; color: ${banner.color}; border-radius: 8px; padding: 4px 9px; min-height: 36px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 6px; font-size: 0.74rem; line-height: 1.2; font-weight: 800;">
               <span style="white-space: normal; overflow-wrap: break-word; flex: 1;">${banner.text}</span>
               ${
@@ -2467,7 +2549,7 @@ function renderVirtualChessInner(chessState) {
             </div>
 
             <!-- Board-Adjacent Quick Icons: Piece Style, Flip, Board Theme, and Prominent Full Screen -->
-            <div style="display: inline-flex; align-items: stretch; gap: 4px; flex-shrink: 0; flex-wrap: wrap;">
+            <div class="vc-board-tools">
               ${renderPieceStyleDropdown({ variant: 'light', compact: true })}
               <button type="button" onclick="window.flipVirtualBoard()" title="Flip Board" aria-label="Flip Board" style="background: #ffffff; color: #334155; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 0 9px; font-size: 0.85rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; justify-content: center;">
                 🔃
@@ -2475,9 +2557,9 @@ function renderVirtualChessInner(chessState) {
               <button type="button" onclick="window.toggleVirtualThemePicker()" title="Board Colour" aria-label="Board Colour" style="background: ${vc.showThemePicker ? '#0f172a' : '#ffffff'}; color: ${vc.showThemePicker ? '#ffffff' : '#334155'}; border: 1.5px solid ${vc.showThemePicker ? '#0f172a' : '#cbd5e1'}; border-radius: 8px; padding: 0 9px; font-size: 0.82rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; justify-content: center;">
                 🎨
               </button>
-              <button type="button" onclick="window.toggleChessClubFullscreen && window.toggleChessClubFullscreen()" title="${isClubFs ? 'Exit Full Screen (F or Esc)' : 'Full Screen Board (F)'}" style="background: ${isClubFs ? '#dc2626' : '#0f172a'}; color: #ffffff; border: 1.5px solid ${isClubFs ? '#ef4444' : '#0f172a'}; border-radius: 8px; padding: 0 10px; font-size: 0.73rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; box-shadow: 0 1px 4px rgba(15,23,42,0.16);">
+              <button type="button" onclick="window.toggleChessClubFullscreen && window.toggleChessClubFullscreen()" title="${isClubFs ? 'Exit Full Screen (F or Esc)' : 'Full Screen Board (F)'}" aria-label="${isClubFs ? 'Exit Full Screen' : 'Full Screen Board'}" style="background: ${isClubFs ? '#dc2626' : '#0f172a'}; color: #ffffff; border: 1.5px solid ${isClubFs ? '#ef4444' : '#0f172a'}; border-radius: 8px; padding: 0 10px; font-size: 0.73rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 5px; white-space: nowrap; box-shadow: 0 1px 4px rgba(15,23,42,0.16);">
                 <i class="fa-solid ${isClubFs ? 'fa-compress' : 'fa-expand'}"></i>
-                <span>${isClubFs ? 'Exit' : 'Full Screen'}</span>
+                <span class="vc-fs-btn-label">${isClubFs ? 'Exit' : 'Full Screen'}</span>
               </button>
             </div>
           </div>
@@ -2510,7 +2592,7 @@ function renderVirtualChessInner(chessState) {
           ${renderPlayerStrip(topSide)}
 
           <!-- 8x8 Board Frame + Optional Fair-Play Eval Bar -->
-          <div style="display: flex; align-items: stretch; gap: 6px; width: 100%;">
+          <div style="display: flex; align-items: stretch; gap: 6px; width: 100%; min-width: 0; max-width: 100%; box-sizing: border-box;">
             ${
               showEvalBar
                 ? `
@@ -2521,7 +2603,7 @@ function renderVirtualChessInner(chessState) {
             `
                 : ''
             }
-            <div oncontextmenu="event.preventDefault()" style="position: relative; flex: 1; aspect-ratio: 1 / 1; border: 4px solid ${checkSide && vc.status === 'playing' && !isReplaying ? '#dc2626' : '#1e293b'}; border-radius: 10px; overflow: hidden; box-shadow: 0 12px 28px rgba(15, 23, 42, 0.18); display: grid; grid-template-columns: repeat(8, 1fr); grid-template-rows: repeat(8, 1fr);">
+            <div oncontextmenu="event.preventDefault()" style="position: relative; flex: 1; min-width: 0; max-width: 100%; box-sizing: border-box; aspect-ratio: 1 / 1; border: 4px solid ${checkSide && vc.status === 'playing' && !isReplaying ? '#dc2626' : '#1e293b'}; border-radius: 10px; overflow: hidden; box-shadow: 0 12px 28px rgba(15, 23, 42, 0.18); display: grid; grid-template-columns: repeat(8, 1fr); grid-template-rows: repeat(8, 1fr);">
             ${squaresHtml}
             ${arrowsSvgHtml}
             ${checkFloatingToastHtml}
@@ -2590,7 +2672,7 @@ function renderVirtualChessInner(chessState) {
         </div>
 
         <!-- RIGHT COLUMN: 4-Mode Selector, Smart Setup / In-Game Controls & Move Sheet -->
-        <div style="display: flex; flex-direction: column; gap: 10px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 11px;">
+        <div class="vc-controls-col" style="display: flex; flex-direction: column; gap: 10px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 11px; min-width: 0; max-width: 100%; box-sizing: border-box;">
           
           <!-- 1. Clean 4-Way Play Mode Selector -->
           <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; background: #e2e8f0; padding: 3px; border-radius: 9px;">

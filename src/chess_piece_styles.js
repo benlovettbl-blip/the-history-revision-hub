@@ -1,13 +1,13 @@
 // ============================================================================
 // SHARED CHESS PIECE STYLES ENGINE (All Boards, Puzzles & Mini-Challenges)
-// Supports Chess.com-inspired Neo (Default), Classic Staunton, Tournament Wood,
+// Supports Modern Neo (Default), Classic Staunton, Tournament Wood,
 // and Simple Unicode Glyphs with instant dropdown switching + localStorage sync.
 // ============================================================================
 
 const PIECE_STYLE_STORAGE_KEY = 'chess_piece_style_v1';
 
 export const CHESS_PIECE_STYLES = [
-  { id: 'neo', label: 'Chess.com Style (Neo)' },
+  { id: 'neo', label: 'Modern Neo' },
   { id: 'staunton', label: 'Classic Staunton' },
   { id: 'wood', label: 'Tournament Wood' },
   { id: 'unicode', label: 'Simple Glyphs' },
@@ -76,7 +76,7 @@ export function registerPieceStyleGlobalHandler(onChange) {
 }
 
 // ----------------------------------------------------------------------------
-// 1. CHESS.COM-INSPIRED "NEO" SET (Bold, ultra-clean flat-shaded silhouettes)
+// 1. MODERN "NEO" SET (Bold, ultra-clean flat-shaded silhouettes)
 //    Also powers "Tournament Wood" via palette swap.
 // ----------------------------------------------------------------------------
 function renderNeoSvg(pieceChar, palette = 'neo', sizeCss = '88%', extraStyle = '') {
@@ -191,7 +191,7 @@ function renderNeoSvg(pieceChar, palette = 'neo', sizeCss = '88%', extraStyle = 
 }
 
 // ----------------------------------------------------------------------------
-// 2. CLASSIC STAUNTON SET (Traditional Lichess / Cburnett-style inline SVGs)
+// 2. CLASSIC STAUNTON SET (Traditional Staunton-style inline SVGs)
 // ----------------------------------------------------------------------------
 function renderClassicStauntonSvg(pieceChar, sizeCss = '84%', extraStyle = '') {
   const isWhite = pieceChar >= 'A' && pieceChar <= 'Z';
@@ -313,10 +313,10 @@ export function renderPieceStyleDropdown({ variant = 'dark', compact = false } =
   ).join('');
 
   return `
-    <label style="display: inline-flex; align-items: center; gap: 5px; background: ${wrapBg}; border: 1.5px solid ${wrapBorder}; border-radius: 8px; padding: ${padWrap}; font-size: ${fontSize}; font-weight: 800; color: ${labelColor}; white-space: nowrap;">
+    <label class="vc-piece-style-label" style="display: inline-flex; align-items: center; gap: 5px; background: ${wrapBg}; border: 1.5px solid ${wrapBorder}; border-radius: 8px; padding: ${padWrap}; font-size: ${fontSize}; font-weight: 800; color: ${labelColor}; white-space: nowrap; max-width: 100%; min-width: 0; box-sizing: border-box;">
       <span aria-hidden="true">♟️</span>
       ${compact ? '' : '<span>Pieces:</span>'}
-      <select aria-label="Choose chess piece style" onchange="window.setChessPieceStyle && window.setChessPieceStyle(this.value)" style="background: ${selectBg}; color: ${selectColor}; border: 1px solid ${selectBorder}; border-radius: 6px; padding: ${padSel}; font-size: ${fontSize}; font-weight: 800; cursor: pointer; font-family: inherit; outline: none;">
+      <select class="vc-piece-style-select" aria-label="Choose chess piece style" onchange="window.setChessPieceStyle && window.setChessPieceStyle(this.value)" style="background: ${selectBg}; color: ${selectColor}; border: 1px solid ${selectBorder}; border-radius: 6px; padding: ${padSel}; font-size: ${fontSize}; font-weight: 800; cursor: pointer; font-family: inherit; outline: none; min-width: 0; max-width: 100%; text-overflow: ellipsis; box-sizing: border-box;">
         ${optionsHtml}
       </select>
     </label>
