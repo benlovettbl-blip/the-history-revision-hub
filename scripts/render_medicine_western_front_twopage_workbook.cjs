@@ -86,20 +86,20 @@ const quipList = [
   'Western Front Spec Complete: 16 marks in the bag, zero gangrene, and not a single complaint to the War Office.', // Page 16
 ];
 
-// FOOTER STRIP HELPER
-function renderFooterStrip(pageNum, quipText, totalPages = 28) {
+// FOOTER STRIP HELPER (Commercial Standard — Matches Thematic Workbooks)
+function renderFooterStrip(pageNum, _quipText, totalPages = 28) {
   const isEven = pageNum % 2 === 0;
   if (isEven) {
     return `
       <div class="page-footer-strip">
-        <span class="footer-page-num" style="margin-right: 8px;">${pageNum}/${totalPages}</span>
-        <span class="footer-quip" style="text-align: right; flex: 1;"><em>${quipText}</em></span>
+        <span class="footer-page-num" style="margin-right: 8px;">Page ${pageNum} of ${totalPages}</span>
+        <span class="footer-quip" style="text-align: right; flex: 1; font-style: normal;">Key Topic 5: The British Sector of the Western Front (1914&ndash;1918) &bull; Edexcel GCSE (1HI0/11)</span>
       </div>`;
   } else {
     return `
       <div class="page-footer-strip">
-        <span class="footer-quip" style="text-align: left; flex: 1; margin-right: 8px;"><em>${quipText}</em></span>
-        <span class="footer-page-num">${pageNum}/${totalPages}</span>
+        <span class="footer-quip" style="text-align: left; flex: 1; margin-right: 8px; font-style: normal;">The History Department &bull; The History Revision Hub &bull; Retain for GCSE Revision</span>
+        <span class="footer-page-num">Page ${pageNum} of ${totalPages}</span>
       </div>`;
   }
 }
@@ -1679,7 +1679,7 @@ function buildWesternFrontTwoPageWorkbook(unitData, period) {
       <!-- Top Department & Specification Header Strip -->
       <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f284e; padding-bottom: 4px; margin-bottom: 6px;">
         <span data-department-name="The History Department" style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; color: #0f284e;">
-          <span class="school-brand-target">The History Department</span> &bull; GCSE Revision Hub
+          <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
         </span>
         <span style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 800; text-transform: uppercase; color: #0f284e;">
           Edexcel GCSE (9-1) History &bull; Paper 1 Section A

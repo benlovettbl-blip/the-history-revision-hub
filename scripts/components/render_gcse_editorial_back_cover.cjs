@@ -30,13 +30,13 @@ const GCSE_EXAM_GUIDES = {
       },
       {
         q: 'Q4',
-        tariff: '12 marks &bull; 15 mins',
+        tariff: '12 marks &bull; 18 mins',
         title: 'Explain Why&hellip; (3 PEELs)',
         tip: 'Write three analytical paragraphs using both stimulus points plus own knowledge.',
       },
       {
         q: 'Q5 / Q6',
-        tariff: '16 + 4 SPaG &bull; 25 mins',
+        tariff: '16 + 4 SPaG &bull; 30 mins',
         title: 'How Far Do You Agree?',
         tip: 'Weigh both sides using own knowledge beyond stimuli, then reach a judgement.',
       },
@@ -59,7 +59,7 @@ const GCSE_EXAM_GUIDES = {
       },
       {
         q: 'Q2(b)',
-        tariff: '4 marks &bull; 5 mins',
+        tariff: '4 marks &bull; 8 mins',
         title: 'Enquiry Follow-Up',
         tip: 'Quote a detail, frame a question, name a specific archive source, and explain why.',
       },
