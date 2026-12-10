@@ -96,6 +96,12 @@ async function runApiSecurityChecks() {
     assert.equal(res.status, 401, `Unauthenticated POST action="${act}" must return 401 (got ${res.status})`);
   }
 
+  // 1b. Public rankings & callsign write actions MUST be blocked (403) on default portal without staff passkey
+  for (const pubAct of ['passport_claim', 'siege_submit', 'recall_submit', 'xp_claim', 'join_request']) {
+    const res = await postChess(pubAct, { callsign: 'The Tudor Spymaster', claimPin: '1234' });
+    assert.equal(res.status, 403, `Public POST action="${pubAct}" on default portal must return 403 (got ${res.status})`);
+  }
+
   // Raw Chess ladder overwrite / intentional reset without auth MUST fail 401
   {
     const res = await chessWorker.fetch(

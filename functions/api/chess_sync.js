@@ -2488,6 +2488,35 @@ Return ONLY the spoken script text with no quotes or markdown.`;
 
     const effectiveAction = String(actionParam || parsedPayload?.action || '').trim();
 
+    // Disable public rankings / callsign write endpoints on the public default portal
+    // (enforces true backend privacy-by-default rather than UI-only hiding)
+    const PUBLIC_RANKINGS_WRITE_ACTIONS = new Set([
+      'passport_claim',
+      'passport_migrate',
+      'passport_stealth',
+      'passport_sync_relics',
+      'siege_submit',
+      'recall_submit',
+      'xp_claim',
+      'study_xp_sync',
+      'join_request',
+    ]);
+    if (PUBLIC_RANKINGS_WRITE_ACTIONS.has(effectiveAction)) {
+      const normalizedRoomSlug = slugifyRoom(roomParam);
+      if (!normalizedRoomSlug || normalizedRoomSlug === 'default') {
+        const staffAuthorized = await isAuthorizedHeader(request.headers.get('x-teacher-passkey'), env);
+        if (!staffAuthorized) {
+          return new Response(
+            JSON.stringify({
+              ok: false,
+              error: 'Public rankings and callsign submissions are disabled on this portal.',
+            }),
+            { status: 403, headers: secHeaders },
+          );
+        }
+      }
+    }
+
     // =========================================================================
     // A00. LIVE WORKBOOK THINKING LAB (7 Disciplinary Recto Archetypes, Zero Free-Text)
     // =========================================================================

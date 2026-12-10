@@ -170,8 +170,9 @@ function seoCoursePagesPlugin() {
               <a href="/research-labs/cross-archive/" style="margin-right: 12px;">Cross-Archive Explorer</a>
               <a href="/research-labs/historians-cut/" style="margin-right: 12px;">The Historian’s Cut</a>
               <a href="/escape-rooms/" style="font-weight: 700; margin-right: 12px;">History Escape Rooms</a>
-              <a href="/privacy.html" style="margin-right: 12px;">Privacy &amp; Cookies</a>
-              <a href="/terms.html">Terms of Use</a>
+              <a href="/privacy" style="margin-right: 12px;">Privacy &amp; Cookies</a>
+              <a href="/terms" style="margin-right: 12px;">Terms of Use</a>
+              <a href="/copyright">Copyright &amp; Sources</a>
             </nav>
             <nav aria-label="History Courses Directory">
               <ul style="line-height: 1.8; padding-left: 20px;">
@@ -483,7 +484,7 @@ function seoCoursePagesPlugin() {
               ${nextLessonLink}
               <a href="/${escapeHtml(route.slug)}/" style="font-weight: 700; margin-right: 14px;">Course Overview</a>
               <a href="/" style="margin-right: 14px;">All Courses</a>
-              <a href="/privacy.html">Privacy &amp; Cookies</a>
+              <a href="/privacy">Privacy &amp; Cookies</a>
             </nav>
           </article>`;
 
@@ -617,7 +618,7 @@ function seoCoursePagesPlugin() {
               ${pairedLessonSlug ? `<a href="/${escapeHtml(route.slug)}/${escapeHtml(pairedLessonSlug)}/" style="font-weight: 700; margin-right: 14px;">&larr; Paired Enquiry Lesson</a>` : ''}
               <a href="/${escapeHtml(route.slug)}/" style="margin-right: 14px;">Course Overview</a>
               <a href="/" style="margin-right: 14px;">All Courses</a>
-              <a href="/privacy.html">Privacy &amp; Cookies</a>
+              <a href="/privacy">Privacy &amp; Cookies</a>
             </nav>
           </article>`;
 
@@ -734,7 +735,7 @@ function seoCoursePagesPlugin() {
             <nav aria-label="Related Navigation" style="font-size: 0.88rem; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
               <a href="/" style="font-weight: 700; margin-right: 14px;">&larr; All Courses Home</a>
               <a href="/research-labs/" style="font-weight: 700; margin-right: 14px;">History Research Labs</a>
-              <a href="/privacy.html">Privacy &amp; Cookies</a>
+              <a href="/privacy">Privacy &amp; Cookies</a>
             </nav>
           </article>`;
       const escapeGalleryHtml = baseHtml
@@ -907,7 +908,7 @@ function seoCoursePagesPlugin() {
             <nav aria-label="Related Navigation" style="font-size: 0.88rem; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
               <a href="/" style="font-weight: 700; margin-right: 14px;">&larr; All Courses Home</a>
               <a href="/escape-rooms/" style="font-weight: 700; margin-right: 14px;">History Escape Rooms</a>
-              <a href="/privacy.html">Privacy &amp; Cookies</a>
+              <a href="/privacy">Privacy &amp; Cookies</a>
             </nav>
           </article>`;
       const researchLabsHubHtml = baseHtml
@@ -1004,7 +1005,7 @@ function seoCoursePagesPlugin() {
             <nav aria-label="Research Labs Navigation" style="font-size: 0.88rem; line-height: 1.8; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
               <a href="/research-labs/" style="font-weight: 700; margin-right: 14px;">&larr; All History Research Labs</a>
               ${otherLabsNav}
-              <a href="/privacy.html">Privacy &amp; Cookies</a>
+              <a href="/privacy">Privacy &amp; Cookies</a>
             </nav>
           </article>`;
         const labHtml = baseHtml
@@ -1047,8 +1048,9 @@ function seoCoursePagesPlugin() {
       const buildDateIso = new Date().toISOString().slice(0, 10);
       const sitemapEntries = [
         `  <url>\n    <loc>${SITE_ORIGIN}/</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>`,
-        `  <url>\n    <loc>${SITE_ORIGIN}/privacy.html</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>`,
-        `  <url>\n    <loc>${SITE_ORIGIN}/terms.html</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>`,
+        `  <url>\n    <loc>${SITE_ORIGIN}/privacy</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>`,
+        `  <url>\n    <loc>${SITE_ORIGIN}/terms</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>`,
+        `  <url>\n    <loc>${SITE_ORIGIN}/copyright</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>`,
         ...researchLabSitemapUrls.map(
           (u, idx) =>
             `  <url>\n    <loc>${escapeHtml(u)}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${idx === 0 ? RESEARCH_LABS_HUB_SEO.priority : '0.88'}</priority>\n  </url>`,

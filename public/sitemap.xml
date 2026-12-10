@@ -7,13 +7,19 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://historyrevisionhub.co.uk/privacy.html</loc>
+    <loc>https://historyrevisionhub.co.uk/privacy</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://historyrevisionhub.co.uk/terms.html</loc>
+    <loc>https://historyrevisionhub.co.uk/terms</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://historyrevisionhub.co.uk/copyright</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>

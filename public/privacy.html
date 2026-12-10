@@ -362,17 +362,18 @@
       </section>
 
       <section class="policy-card" aria-labelledby="cookies-heading">
-        <h2 id="cookies-heading">3. Cookies, Local Storage &amp; Offline Caching (PECR)</h2>
+        <h2 id="cookies-heading">3. Cookies, Local Storage &amp; Offline Caching (PECR Regulation 6)</h2>
         <p>
-          Under the UK Privacy and Electronic Communications Regulations (PECR), we set
-          <strong>zero advertising, marketing, or analytics cookies</strong>. Because no non-essential
-          tracking cookies are placed on your device, no intrusive cookie-tracking consent pop-up is
-          required.
+          Under Regulation 6 of the UK Privacy and Electronic Communications Regulations (PECR), rules on
+          storing or accessing information on a user&rsquo;s device apply to <code>localStorage</code> and
+          <code>sessionStorage</code> as well as HTTP cookies. We set <strong>zero advertising, marketing,
+          or analytics cookies</strong>.
         </p>
         <p>
-          Instead, the site uses strictly necessary browser storage (<code>localStorage</code>,
-          <code>sessionStorage</code>, and the Service Worker Cache API) <strong>solely on your own
-          device</strong> to make educational preferences work without an account:
+          We use browser storage (<code>localStorage</code>, <code>sessionStorage</code>, and the Service
+          Worker Cache API) <strong>solely on your own device</strong> strictly to deliver features you
+          explicitly request or appearance/accessibility preferences (exempt under PECR&rsquo;s strictly
+          necessary and appearance/functionality provisions):
         </p>
         <ul>
           <li><strong>Accessibility &amp; Reading Preferences:</strong> Coloured visual-stress overlays, dark/light theme, font sizing, and audio playback settings.</li>
@@ -402,10 +403,14 @@
         <h2 id="infra-heading">4. Hosting Infrastructure, Third-Party Media &amp; Classroom Features</h2>
         <ul>
           <li>
-            <strong>Web Hosting &amp; Security (Cloudflare):</strong> This website and its static audio/PDF
-            assets are delivered over HTTPS via Cloudflare Pages and Cloudflare R2. As with any standard
-            website, Cloudflare transiently processes technical connection metadata (such as IP address and
-            HTTP request headers) strictly for network routing, security, and DDoS protection under
+            <strong>Web Hosting, Security &amp; International Transfers (Cloudflare):</strong> This website
+            and its static audio/PDF assets are delivered over HTTPS via Cloudflare Pages and Cloudflare R2.
+            Cloudflare transiently processes standard technical connection metadata (such as IP address and
+            HTTP request headers) strictly for network routing, security, and DDoS protection under UK GDPR
+            Article 6(1)(f) (legitimate interests in keeping the service secure and available). Cloudflare
+            retains standard edge security logs only for short operational periods and supports UK/EEA
+            international transfer safeguards (including the UK International Data Transfer Addendum and
+            EU&ndash;US / UK Extension Data Privacy Framework) under
             <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare&rsquo;s Privacy Policy</a>.
           </li>
           <li>
@@ -429,10 +434,12 @@
             identifiers are stored. This feature is disabled in Key Stage 2 mode and mobile apps.
           </li>
           <li>
-            <strong>Teacher-Led Ephemeral Classroom Rooms:</strong> When a teacher starts a live in-class
-            activity using a temporary room code (e.g. <em>Join Code</em>), pupils join without an account
-            using only an anonymous preset historical callsign (zero real names, zero emails, zero free-text
-            chat). Room state is short-lived and expires automatically.
+            <strong>Teacher-Led Ephemeral Classroom Rooms (<em>Join Code</em>):</strong> When a teacher
+            starts a live in-class activity using a temporary room code, pupils join without an account using
+            only an anonymous preset historical callsign (zero real names, zero emails, zero free-text chat).
+            No pupil IP addresses are written into room storage, and all ephemeral room state expires and is
+            automatically deleted within 24 hours via Cloudflare KV TTL. Public student leaderboards and
+            account submission endpoints are disabled on this public portal.
           </li>
         </ul>
       </section>
@@ -458,7 +465,8 @@
           (for example, with a curriculum question or copyright enquiry), we process your email address and
           message solely to respond to your enquiry under UK GDPR Article 6(1)(f) (legitimate interests in
           answering direct correspondence). We never sell, share, or use correspondence emails for
-          marketing, and emails are deleted once no longer needed.
+          marketing, and correspondence is deleted within 12 months of resolution unless a longer period is
+          required to handle an ongoing query.
         </p>
         <p>
           Under the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018, where
@@ -523,9 +531,9 @@
     <footer>
       &copy; The History Revision Hub &bull;
       <a href="/">Return to Learning Portal</a> &bull;
-      <a href="/privacy.html">Privacy &amp; Cookies</a> &bull;
-      <a href="/terms.html">Terms of Use</a> &bull;
-      <a href="/master_rights_register.html">Copyright &amp; Sources</a>
+      <a href="/privacy">Privacy &amp; Cookies</a> &bull;
+      <a href="/terms">Terms of Use</a> &bull;
+      <a href="/copyright">Copyright &amp; Sources</a>
     </footer>
 
     <script>
