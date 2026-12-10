@@ -394,20 +394,23 @@ export function initLessonExamPractice(unitId, lesson) {
   }
   window.examQuestionTimers = {};
 
-  // Expand / Collapse all thin strips inside a Workbook & Exam Practice station
+  // Expand / Collapse all visible thin strips inside a Workbook & Exam Practice station
   window.toggleAllWorkbookStrips = function (btn) {
     const container = btn ? btn.closest('.wb-unified-station') : document.querySelector('.wb-unified-station');
     if (!container) return;
-    const strips = Array.from(container.querySelectorAll('details.wb-question-strip'));
+    const strips = Array.from(container.querySelectorAll('details.wb-question-strip')).filter(
+      (d) => !d.closest('[hidden]'),
+    );
     if (strips.length === 0) return;
     const anyClosed = strips.some((d) => !d.open);
     strips.forEach((d) => {
       d.open = anyClosed;
     });
     if (btn) {
+      btn.setAttribute('aria-expanded', anyClosed ? 'true' : 'false');
       btn.innerHTML = anyClosed
-        ? '<i class="fa-solid fa-compress"></i> Collapse All'
-        : '<i class="fa-solid fa-expand"></i> Expand All';
+        ? '<i class="fa-solid fa-compress" aria-hidden="true"></i> Collapse All'
+        : '<i class="fa-solid fa-expand" aria-hidden="true"></i> Expand All';
     }
   };
 

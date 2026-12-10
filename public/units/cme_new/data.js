@@ -8771,6 +8771,34 @@ export default {
                 "text": "<p>One consequence of Israel passing the Law of Return on 5 July 1950 was a rapid demographic surge that secured its Jewish majority and strengthened national defence. By granting every Jewish person worldwide citizenship and organising airlifts like Operation Magic Carpet from Yemen and Iraq, Israel’s population doubled from 650,000 to over 1.4 million by 1952, expanding manpower for frontier settlements and compulsory IDF reserve service.</p>",
                 "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Clear consequence linked directly to demographic and military strength with precise historical detail."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of Israel passing the Law of Return (1950), explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of Israel passing the Law of Return (1950) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Cairo Conference (1964)",
+                "PLO (Palestine Liberation Organisation)",
+                "Fatah",
+                "National Water Carrier",
+                "Samu Raid (1966)",
+                "7 April 1967 Dogfight"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
@@ -8806,6 +8834,34 @@ export default {
                 "text": "<p>One consequence of Britain handing Palestine to the UN in February 1947 was the UN Partition Plan (Resolution 181, November 1947), which proposed dividing the land into separate Jewish and Arab states. While Zionist leaders accepted the plan as international recognition of statehood, Palestinian Arabs and neighbouring Arab states rejected partition as unfair, sparking fierce communal fighting and the 1948–49 Arab–Israeli War as soon as Britain withdrew.</p>",
                 "verdict": "AO1/AO2 (4/4 marks)."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of Britain’s decision to hand Palestine over to the UN (1947), explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of Britain’s decision to hand Palestine over to the UN (1947) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Cairo Conference (1964)",
+                "PLO (Palestine Liberation Organisation)",
+                "Fatah",
+                "National Water Carrier",
+                "Samu Raid (1966)",
+                "7 April 1967 Dogfight"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
@@ -8841,6 +8897,33 @@ export default {
                 "text": "<p>First, Gamal Abdel Nasser established Egypt’s leadership of the Arab world by defying Western military and economic pressure between 1955 and 1956. After Israel’s February 1955 Gaza raid exposed Egypt’s weakness, Nasser rejected Western Cold War pacts, championed neutralism at Bandung, and broke the Western arms monopoly through the September 1955 Czech arms deal for Soviet MiG-15 jets and heavy tanks. When the USA cancelled Aswan High Dam loans in July 1956, Nasser nationalised the Anglo-French Suez Canal Company and survived the October 1956 invasion after US and Soviet pressure forced Britain, France, and Israel to withdraw. Consequently, Nasser’s defiance turned military defeat into political triumph, making Cairo the undisputed champion of Arab independence and leadership between 1955 and 1963.</p><p>Second, Nasser converted that Suez prestige into formal Pan-Arab political leadership, shown above all by uniting Egypt and Syria into the United Arab Republic (UAR) in February 1958. Inspired by Nasser’s stand against European empires, Syrian leaders merged their state under Nasser’s presidency, demonstrating Egypt’s unrivalled authority across Arab politics. Even after Syria withdrew in 1961, Nasser remained the Arab world’s dominant diplomatic leader ahead of the 1964 Cairo Conference. Therefore, Nasser proved central to Egypt’s leadership of the Arab world in 1955–63 by turning Pan-Arabism into real political unity.</p>",
                 "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Analytical explanation of what difference Nasser made for Egypt’s Arab leadership, grounded in accurate detail and explicit paragraph-end links."
               }
+            },
+            "examiner_tip": "Paper 2P Q3 (8 marks): Explain why Nasser for Egypt’s leadership of the Arab world in the years 1955–63 mattered—covering short-term impact and wider consequences for relations or control—with two developed paragraphs (around 190–230 words).",
+            "scaffolding": {
+              "acronym": "Two Developed Impact Paragraphs (Immediate + Longer-Term) • 12 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "Nasser for Egypt’s leadership of the Arab world in the years 1955–63 was important first because it immediately led to...",
+                "Secondly, it had lasting significance because it changed..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a result",
+                "Consequently",
+                "Longer term"
+              ],
+              "vocab_bank": [
+                "Cairo Conference (1964)",
+                "PLO (Palestine Liberation Organisation)",
+                "Fatah",
+                "National Water Carrier",
+                "Samu Raid (1966)",
+                "7 April 1967 Dogfight"
+              ],
+              "steps": [
+                "Write 2 clear PEEL paragraphs (~95–115w each) focusing strictly on importance/impact rather than retelling the whole event."
+              ]
             }
           }
         ]
@@ -15898,6 +15981,34 @@ export default {
                 "text": "<p>One consequence of the PFLP airplane hijacks on 6 September 1970 was King Hussein’s military crackdown and the expulsion of the PLO from Jordan. When George Habash’s PFLP blew up three hijacked Western airliners at Dawson’s Field on world television, Hussein feared losing his throne and ordered his Bedouin army to shell Amman camps on 16 September 1970, driving PLO forces to Lebanon by 1971.</p>",
                 "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Clear consequence linking PFLP defiance directly to King Hussein’s crackdown and PLO relocation to Lebanon."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of the PFLP airplane hijacks of 1970, explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the PFLP airplane hijacks of 1970 was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "War of Attrition",
+                "Bar-Lev Line",
+                "Anwar Sadat",
+                "Yom Kippur",
+                "OPEC Oil Embargo",
+                "Shuttle Diplomacy"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
@@ -15933,6 +16044,34 @@ export default {
                 "text": "<p>One consequence of the 1973 oil crisis (the October 1973 OAPEC oil embargo) was quadrupling global oil prices from $3 to $12 a barrel, triggering severe fuel shortages and inflation across Western economies. Shocked by this economic crisis, US Secretary of State Henry Kissinger intervened actively through 1974–75 \"shuttle diplomacy\", brokering the Sinai I and Sinai II pullbacks and drawing Egypt into diplomatic partnership with Washington.</p>",
                 "verdict": "AO1/AO2 (4/4 marks)."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of the oil crisis following the Yom Kippur War (1973), explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the oil crisis following the Yom Kippur War (1973) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "War of Attrition",
+                "Bar-Lev Line",
+                "Anwar Sadat",
+                "Yom Kippur",
+                "OPEC Oil Embargo",
+                "Shuttle Diplomacy"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
@@ -15968,6 +16107,33 @@ export default {
                 "text": "<p>First, Israel’s consolidation of control over territories captured in June 1967 entrenched diplomatic deadlock with Egypt and Syria and helped provoke renewed warfare by 1973. By formally annexing East Jerusalem, building the 20-metre sand Bar-Lev Line along the closed Suez Canal, and establishing Allon Plan settlements and Gush Emunim campaigns in the West Bank while brushing aside Sadat’s 1971 Sinai offer, Israel convinced Arab leaders that UN Resolution 242 would never bring peaceful withdrawal. Consequently, Israel’s entrenchment directly shaped Arab-Israeli relations in 1967–73 by driving Egypt and Syria into the 1969–70 War of Attrition and the October 1973 Yom Kippur War.</p><p>Second, military occupation over more than one million Palestinians alongside 300,000–350,000 new 1967 refugees fuelled armed Palestinian resistance that destabilised the region. Denied self-determination under Israeli military rule, recruits joined Yasser Arafat’s Fatah after the 1968 Battle of Karameh and radical groups such as the PFLP and Black September, leading to the 1970 Dawson’s Field hijackings, Jordan’s civil war, and the 1972 Munich massacre. Therefore, Israeli consolidation transformed Arab-Israeli relations by turning Palestinian guerrilla violence and Israeli reprisals into a permanent regional barrier to peace.</p>",
                 "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Clear two-strand analysis showing how consolidation locked in both state warfare and militant resistance across 1967–73."
               }
+            },
+            "examiner_tip": "Paper 2P Q3 (8 marks): Explain why Israel’s consolidation of control of the occupied territories for Arab-Isra… mattered—covering short-term impact and wider consequences for relations or control—with two developed paragraphs (around 190–230 words).",
+            "scaffolding": {
+              "acronym": "Two Developed Impact Paragraphs (Immediate + Longer-Term) • 12 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "Israel’s consolidation of control of the occupied territories for Arab-Isra… was important first because it immediately led to...",
+                "Secondly, it had lasting significance because it changed..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a result",
+                "Consequently",
+                "Longer term"
+              ],
+              "vocab_bank": [
+                "War of Attrition",
+                "Bar-Lev Line",
+                "Anwar Sadat",
+                "Yom Kippur",
+                "OPEC Oil Embargo",
+                "Shuttle Diplomacy"
+              ],
+              "steps": [
+                "Write 2 clear PEEL paragraphs (~95–115w each) focusing strictly on importance/impact rather than retelling the whole event."
+              ]
             }
           }
         ]
@@ -19775,6 +19941,34 @@ export default {
                 "text": "One major consequence of Yasser Arafat’s November 1974 speech to the UN General Assembly was that the PLO won official UN observer status. Building on Arab League backing, Arafat’s \"olive branch and gun\" address gave Palestinians a recognised voice on the world stage and a single leader for the UN to deal with, even though Israel still refused talks.",
                 "verdict": "Full marks: precise factual knowledge linked directly to a developed diplomatic consequence."
               }
+            },
+            "inWorkbook": true,
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of Arafat’s speech to the UN (1974) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "UN Observer Status",
+                "Fatahland",
+                "Operation Litani",
+                "Operation Peace for Galilee",
+                "Sabra and Shatila",
+                "Hezbollah"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
@@ -19808,6 +20002,33 @@ export default {
                 "text": "<p>First, Israel’s June 1982 invasion of Lebanon (Operation Peace for Galilee) severely damaged Israel’s moral standing among Western allies because of its scale and heavy civilian toll. Advancing far beyond southern Lebanon after the London shooting of Israel’s ambassador, Defence Minister Ariel Sharon’s forces bombed towns and besieged PLO headquarters in West Beirut for two months, cutting off food, water, and electricity to a crowded capital and killing thousands of civilians. Consequently, Israel’s 1982 invasion shifted international attitudes towards the Palestinian issue by eroding uncritical Western sympathy and drawing sharp criticism even from the United States.</p><p>Second, the September 1982 Sabra and Shatila massacres shocked global television audiences and transformed international sympathy for stateless Palestinians. After US envoy Philip Habib oversaw the PLO’s evacuation to Tunis, Israeli forces sealed off the Sabra and Shatila refugee camps and allowed allied Lebanese Christian Phalange militiamen inside, who murdered between 800 and 3,500 mostly unarmed Palestinian civilians over two nights. Israel’s own 1983 Kahan Commission forced Sharon to resign after huge protests in Tel Aviv. Therefore, the Lebanon invasion reshaped international attitudes towards the Palestinian issue by exposing Palestinian vulnerability and increasing global pressure for a lasting political settlement.</p>",
                 "verdict": "Full marks: two sustained analytical paragraphs directly explaining shifts in international attitudes with precise detail."
               }
+            },
+            "inWorkbook": true,
+            "scaffolding": {
+              "acronym": "Two Developed Impact Paragraphs (Immediate + Longer-Term) • 12 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "Israel’s invasion of Lebanon (1982) for international attitudes towards the… was important first because it immediately led to...",
+                "Secondly, it had lasting significance because it changed..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a result",
+                "Consequently",
+                "Longer term"
+              ],
+              "vocab_bank": [
+                "UN Observer Status",
+                "Fatahland",
+                "Operation Litani",
+                "Operation Peace for Galilee",
+                "Sabra and Shatila",
+                "Hezbollah"
+              ],
+              "steps": [
+                "Write 2 clear PEEL paragraphs (~95–115w each) focusing strictly on importance/impact rather than retelling the whole event."
+              ]
             }
           }
         ]
@@ -23171,6 +23392,34 @@ export default {
                 "text": "<p>One major consequence of the 1973–74 OAPEC oil crisis — which quadrupled world oil prices and caused Western fuel shortages — was that the USA took decisive charge of Middle Eastern peace diplomacy while sidelining the USSR. Determined to persuade Arab states to lift the oil embargo, US Secretary of State Henry Kissinger launched step-by-step shuttle diplomacy that brokered Sinai I and II and reopened the Suez Canal in 1975.</p>",
                 "verdict": "AO1/AO2 (4/4 marks)."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of the 1973–74 oil crisis for superpower involvement in the Middle East, explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the 1973–74 oil crisis for superpower involvement in the Middle East was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Two-State Solution",
+                "Madrid Conference",
+                "Oslo I Accords",
+                "Oslo II Accords",
+                "Area A, B, C",
+                "Yigal Amir"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
@@ -23206,6 +23455,34 @@ export default {
                 "text": "<p>One major consequence of Israel’s June 1982 invasion of Lebanon (Operation Peace for Galilee) was the exile of the PLO leadership from Beirut to Tunis, halting PLO rocket attacks on northern Israel. However, the Sabra and Shatila massacres damaged Israel’s international standing, forced Defence Minister Ariel Sharon to resign after the 1983 Kahan Commission, and led to the rise of Iranian-backed Hezbollah in southern Lebanon.</p>",
                 "verdict": "AO1/AO2 (4/4 marks)."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of the 1982 Israeli invasion of Lebanon, explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the 1982 Israeli invasion of Lebanon was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Two-State Solution",
+                "Madrid Conference",
+                "Oslo I Accords",
+                "Oslo II Accords",
+                "Area A, B, C",
+                "Yigal Amir"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
@@ -23241,6 +23518,34 @@ export default {
                 "text": "<p>One consequence of the October 1994 Israel–Jordan peace treaty signed by Prime Minister Yitzhak Rabin and King Hussein was full diplomatic normalisation and secure Eastern borders between the two neighbours. Unlocked by the 1993 Oslo I breakthrough with the PLO, the treaty ended forty-six years of formal war, settled border and Jordan River water-sharing disputes, and opened tourism, trade, and US debt relief for Jordan.</p>",
                 "verdict": "AO1/AO2 (4/4 marks)."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of the Israel–Jordan peace treaty (1994), explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the Israel–Jordan peace treaty (1994) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Two-State Solution",
+                "Madrid Conference",
+                "Oslo I Accords",
+                "Oslo II Accords",
+                "Area A, B, C",
+                "Yigal Amir"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
@@ -23276,6 +23581,34 @@ export default {
                 "text": "<p>One consequence of US involvement in the 1991 Gulf War to liberate Kuwait was the financial and diplomatic isolation of Yasser Arafat and the PLO. Because Arafat publicly backed Iraq’s Saddam Hussein against the US-led coalition, wealthy Gulf states cut off millions of dollars in funding to the PLO, leaving a weakened Arafat needing a diplomatic breakthrough at Madrid and Oslo.</p>",
                 "verdict": "AO1/AO2 (4/4 marks)."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of US involvement in the Gulf War (1991), explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of US involvement in the Gulf War (1991) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Two-State Solution",
+                "Madrid Conference",
+                "Oslo I Accords",
+                "Oslo II Accords",
+                "Area A, B, C",
+                "Yigal Amir"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
@@ -23311,6 +23644,33 @@ export default {
                 "text": "<p>First, the end of the Cold War and the collapse of the Soviet Union between 1989 and 1991 removed the military and diplomatic shield that had sustained Arab opposition to compromise. For decades, Moscow had armed and backed Arab confrontation states and the PLO; once the USSR collapsed, Arab hardliners and Yasser Arafat lost their superpower sponsor. At the same time, Arafat’s decision to back Saddam Hussein against the US-led coalition in the 1991 Gulf War cost the PLO vital financial backing from wealthy Gulf states. Consequently, changing superpower policies proved crucial for attempts to find a solution in the Middle East by stripping Arab leaders and the PLO of a viable military option and pushing them towards negotiation.</p><p>Second, the Cold War’s end left the United States with unrivalled post-war leverage to drive peace diplomacy forward without Soviet obstruction. Using that position after the 1991 Gulf War, President George H. W. Bush co-sponsored the October 1991 Madrid Peace Conference, bringing Israeli, Jordanian, Syrian, Lebanese, and Palestinian delegates face to face for the first time. That diplomatic momentum helped pave the way for the secret Oslo backchannel, the 1993 Oslo I White House handshake under President Bill Clinton, the 1994 Israel–Jordan Peace Treaty, and 1995 Oslo II. Therefore, shifting superpower policies and the Cold War’s end transformed attempts to find a solution in the Middle East by enabling US-backed peace agreements.</p>",
                 "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Clear two-factor analysis of Soviet collapse and US post-Cold War leverage, tied explicitly to Middle East peace efforts."
               }
+            },
+            "examiner_tip": "Paper 2P Q3 (8 marks): Explain why changing superpower policies and the end of the Cold War for attempts to fi… mattered—covering short-term impact and wider consequences for relations or control—with two developed paragraphs (around 190–230 words).",
+            "scaffolding": {
+              "acronym": "Two Developed Impact Paragraphs (Immediate + Longer-Term) • 12 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "changing superpower policies and the end of the Cold War for attempts to fi… was important first because it immediately led to...",
+                "Secondly, it had lasting significance because it changed..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a result",
+                "Consequently",
+                "Longer term"
+              ],
+              "vocab_bank": [
+                "Two-State Solution",
+                "Madrid Conference",
+                "Oslo I Accords",
+                "Oslo II Accords",
+                "Area A, B, C",
+                "Yigal Amir"
+              ],
+              "steps": [
+                "Write 2 clear PEEL paragraphs (~95–115w each) focusing strictly on importance/impact rather than retelling the whole event."
+              ]
             }
           }
         ]

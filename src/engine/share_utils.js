@@ -498,15 +498,21 @@ export function runPendingQuestionDeepLink() {
     } else if (qRaw) {
       const qNum = parseInt(qRaw, 10);
       if (!isNaN(qNum) && qNum >= 1) {
-        const examCards = Array.from(
-          document.querySelectorAll('.met-question-card, #ocr-exam-practice-station details'),
-        );
+        const examCards = Array.from(document.querySelectorAll('.met-question-card'));
         const allStrips =
           examCards.length > 0
             ? examCards
             : Array.from(document.querySelectorAll('details.wb-question-strip'));
         const targetStrip = allStrips[qNum - 1] || allStrips[0];
         if (targetStrip) {
+          const extraStack = targetStrip.closest?.('.hh-s5-extra-stack');
+          if (extraStack && extraStack.hasAttribute('hidden')) {
+            extraStack.removeAttribute('hidden');
+            const toggleBtn = extraStack
+              .closest('.hh-s5-extra-section')
+              ?.querySelector('.hh-s5-extra-toggle');
+            if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'true');
+          }
           highlightTarget(targetStrip);
           handled = true;
         }

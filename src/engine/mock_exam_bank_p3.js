@@ -114,7 +114,9 @@ export const MOCK_BANK_P3 = {
             "studio_audio": "/audio/sources/usa/usa_mock_1_i2.mp3",
             "studio_voice_label": "Historian 2 · Contrasting View"
           }
-        }
+        },
+        "spag_marks": 4,
+        "tariff": "16 Marks + 4 SPaG"
       }
     ],
     "lesson_1_2": [
@@ -254,7 +256,9 @@ export const MOCK_BANK_P3 = {
             "studio_audio": "/audio/sources/usa/usa_mock_11_i2.mp3",
             "studio_voice_label": "Historian 2 · Contrasting View"
           }
-        }
+        },
+        "spag_marks": 4,
+        "tariff": "16 Marks + 4 SPaG"
       }
     ],
     "lesson_1_3": [
@@ -489,7 +493,9 @@ export const MOCK_BANK_P3 = {
             "studio_audio": "/audio/sources/usa/usa_mock_5_i2.mp3",
             "studio_voice_label": "Historian 2 · Contrasting View"
           }
-        }
+        },
+        "spag_marks": 4,
+        "tariff": "16 Marks + 4 SPaG"
       }
     ],
     "lesson_2_2": [
@@ -602,7 +608,9 @@ export const MOCK_BANK_P3 = {
             "studio_audio": "/audio/sources/usa/usa_mock_2_i2.mp3",
             "studio_voice_label": "Historian 2 · Contrasting View"
           }
-        }
+        },
+        "spag_marks": 4,
+        "tariff": "16 Marks + 4 SPaG"
       }
     ],
     "lesson_2_3": [
@@ -699,7 +707,9 @@ export const MOCK_BANK_P3 = {
             "studio_audio": "/audio/sources/usa/usa_mock_4_i2.mp3",
             "studio_voice_label": "Historian 2 · Contrasting View"
           }
-        }
+        },
+        "spag_marks": 4,
+        "tariff": "16 Marks + 4 SPaG"
       }
     ],
     "lesson_2_4": [
@@ -891,7 +901,9 @@ export const MOCK_BANK_P3 = {
             "studio_audio": "/audio/sources/usa/usa_mock_7_i2.mp3",
             "studio_voice_label": "Historian 2 · Contrasting View"
           }
-        }
+        },
+        "spag_marks": 4,
+        "tariff": "16 Marks + 4 SPaG"
       }
     ],
     "lesson_3_3": [
@@ -1245,7 +1257,9 @@ export const MOCK_BANK_P3 = {
             "studio_audio": "/audio/sources/usa/usa_mock_3_i2.mp3",
             "studio_voice_label": "Historian 2 · Contrasting View"
           }
-        }
+        },
+        "spag_marks": 4,
+        "tariff": "16 Marks + 4 SPaG"
       }
     ]
   },
@@ -1834,7 +1848,9 @@ export const MOCK_BANK_P3 = {
             "studio_audio": "/audio/sources/weimar_nazi_germany/mock_notebook_2_i2.mp3",
             "studio_voice_label": "Historian 2 · Contrasting View"
           }
-        }
+        },
+        "spag_marks": 4,
+        "tariff": "16 Marks + 4 SPaG"
       }
     ],
     "lesson_3_3": [
@@ -2028,7 +2044,9 @@ export const MOCK_BANK_P3 = {
             "studio_audio": "/audio/sources/weimar_nazi_germany/mock_notebook_3_i2.mp3",
             "studio_voice_label": "Historian 2 · Contrasting View"
           }
-        }
+        },
+        "spag_marks": 4,
+        "tariff": "16 Marks + 4 SPaG"
       }
     ],
     "lesson_4_3": [
@@ -2143,7 +2161,9 @@ export const MOCK_BANK_P3 = {
             "studio_audio": "/audio/sources/weimar_nazi_germany/mock_notebook_1_i2.mp3",
             "studio_voice_label": "Historian 2 · Contrasting View"
           }
-        }
+        },
+        "spag_marks": 4,
+        "tariff": "16 Marks + 4 SPaG"
       }
     ]
   }

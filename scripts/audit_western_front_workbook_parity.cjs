@@ -63,14 +63,19 @@ for (const cfg of wfConfigs) {
     errors++;
   }
 
-  // 1. Check Q1 Features (1a, 1b, 1c)
-  const q1Obj = epQuestions.find((q) => /features/i.test(q.type || ''));
+  // 1. Check Q1 Features (1a, 1b, 1c — supports post-2024 split 4m features_4m + 2m feature_2m or legacy 3-part Q1)
+  const q1Objs = epQuestions.filter((q) => /feature/i.test(q.type || ''));
   const expectedQ1s = [cfg.q1Features?.a?.q, cfg.q1Features?.b?.q, cfg.q1Features?.c?.q].filter(Boolean);
-  if (!q1Obj || expectedQ1s.length !== 3) {
-    console.error(`❌ ${cfg.id}: Missing 3-part Q1 features block (expected 3, got ${expectedQ1s.length})`);
+  if (q1Objs.length === 0 || expectedQ1s.length !== 3) {
+    console.error(`❌ ${cfg.id}: Missing Q1 features block (expected 3 feature stems, got ${expectedQ1s.length})`);
     errors++;
   } else {
-    const q1Norm = norm(q1Obj.question);
+    const q1Norm = norm(
+      q1Objs
+        .map((q) => [q.question, ...(q.features || []).map((f) => f.question || '')].join(' '))
+        .join(' '),
+    );
+    const allFeatures = q1Objs.flatMap((q) => (Array.isArray(q.features) ? q.features : []));
     const seenKeys = new Set();
     for (let idx = 0; idx < expectedQ1s.length; idx++) {
       const part = expectedQ1s[idx];
@@ -83,7 +88,7 @@ for (const cfg of wfConfigs) {
       seenKeys.add(coreKey);
 
       if (!q1Norm.includes(partNorm)) {
-        console.error(`❌ ${cfg.id}: Q1(${['a', 'b', 'c'][idx]}) mismatch!\n   WB : ${part}\n   APP: ${q1Obj.question}`);
+        console.error(`❌ ${cfg.id}: Q1(${['a', 'b', 'c'][idx]}) mismatch!\n   WB : ${part}\n   APP: ${q1Objs.map((q) => q.question).join(' | ')}`);
         errors++;
       }
       if (compiledHtml && !compiledHtml.includes(partNorm)) {
@@ -91,8 +96,8 @@ for (const cfg of wfConfigs) {
         errors++;
       }
     }
-    if (!Array.isArray(q1Obj.features) || q1Obj.features.length < 3) {
-      console.error(`❌ ${cfg.id}: Q1 features model array must have 3 entries (found ${q1Obj.features?.length || 0})`);
+    if (allFeatures.length < 3) {
+      console.error(`❌ ${cfg.id}: Q1 features model array must have 3 entries across split Q1 parts (found ${allFeatures.length})`);
       errors++;
     } else {
       console.log(`✅ ${cfg.id}: Q1(a), 1(b), 1(c) matched 3/3`);
@@ -105,7 +110,7 @@ for (const cfg of wfConfigs) {
     console.error(`❌ ${cfg.id}: Missing Q2(a) utility_8m in digital exam_practice.`);
     errors++;
   } else {
-    if (!norm(q2aObj.question).includes(norm(cfg.examStem))) {
+    if (!norm(`${q2aObj.question || ''} ${q2aObj.title || ''}`).includes(norm(cfg.examStem))) {
       console.error(`❌ ${cfg.id}: Q2(a) stem drift!\n   WB : ${cfg.examStem}\n   APP: ${q2aObj.question}`);
       errors++;
     }

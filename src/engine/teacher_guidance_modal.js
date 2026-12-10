@@ -14,6 +14,7 @@
 import { appStore } from './store.js';
 import { getUnitCatalogEntry } from '../data/unit_resources_catalog.js';
 import { getCanonicalGcsePaperCode } from './lesson_exam_practice_panel.js';
+import { normalizeLessonExamPractice } from './exam_practice_adapter.js';
 import { openKs2TeacherGuidanceModal } from './ks2_guidance.js';
 
 const GCSE_UNIT_IDS = new Set([
@@ -515,29 +516,28 @@ function renderPrintableLinksBarHTML(unitId) {
   `;
 }
 
-function collectUnifiedTasks(lesson) {
+function collectUnifiedTasks(lesson, unitId = '') {
   const results = [];
+  const normEp = normalizeLessonExamPractice(lesson, unitId);
   if (Array.isArray(lesson?.tasks)) {
     lesson.tasks.forEach((t) => {
-      if (t) results.push({ ...t, _origin: 'workbook_task' });
+      if (!t) return;
+      // Skip non-question Verso/Recto layout metadata descriptors when canonical exam_practice exists
+      const hasTaskQuestion = Boolean(t.question || t.prompt || t.text || t.stem || t.synthesis_prompt);
+      if (normEp.hasQuestions && !hasTaskQuestion) return;
+      results.push({ ...t, _origin: 'workbook_task' });
     });
   }
   if (lesson?.right_page_task && typeof lesson.right_page_task === 'object') {
     results.push({ ...lesson.right_page_task, _origin: 'right_page_task' });
   }
-  if (
-    lesson?.exam_practice &&
-    Array.isArray(lesson.exam_practice.questions) &&
-    lesson.exam_practice.questions.length > 0
-  ) {
-    lesson.exam_practice.questions.forEach((q) => {
-      if (q) {
-        results.push({
-          ...q,
-          _origin: 'exam_practice',
-          _sectionTitle: lesson.exam_practice.title || '',
-        });
-      }
+  if (normEp.questions.length > 0) {
+    normEp.questions.forEach((q) => {
+      results.push({
+        ...q,
+        _origin: 'exam_practice',
+        _sectionTitle: normEp.title || '',
+      });
     });
   } else if (lesson?.gcse_task && Array.isArray(lesson.gcse_task.tasks)) {
     lesson.gcse_task.tasks.forEach((gt) => {
@@ -662,7 +662,7 @@ function renderWorkbookAndExamKeyHTML(lesson, isGcse) {
     `);
   }
 
-  const allTasks = collectUnifiedTasks(lesson);
+  const allTasks = collectUnifiedTasks(lesson, unitId);
   const tasksHtml = allTasks.length
     ? allTasks
         .map((t, idx) => {

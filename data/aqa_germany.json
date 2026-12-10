@@ -18143,13 +18143,13 @@
             "paperCode": "AQA Paper 1A (8145/1A/B)",
             "inWorkbook": false,
             "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-            "question": "Q6. Which of the following was the more important reason why opposition failed to overthrow Hitler between 1933 and 1945: • the Nazi police state (SS, Gestapo, camps, and courts) • the weaknesses and divisions within German opposition groups? Explain your answer with reference to both bullet points. [12 marks]",
+            "question": "Q6. Which of the following was the more important reason why opposition failed to overthrow Hitler between 1933 and 1945: • the Nazi police state, including the SS, Gestapo, camps, and courts • the weaknesses and divisions within German opposition groups? Explain your answer with reference to both bullet points. [12 marks]",
             "stimulus": [
               "the Nazi police state (SS, Gestapo, camps, and courts)",
               "the weaknesses and divisions within German opposition groups"
             ],
             "bullet_points": [
-              "the Nazi police state (SS, Gestapo, camps, and courts)",
+              "the Nazi police state, including the SS, Gestapo, camps, and courts",
               "the weaknesses and divisions within German opposition groups"
             ],
             "prompt": "Analyse Bullet 1 in depth → Analyse Bullet 2 in depth → Explain how the two factors interacted → Reach a decisive, sustained judgement on which was MORE important (0 SPaG marks on Paper 1A).",
@@ -18255,6 +18255,41 @@
                 "text": "<p>Interpretation A claims Hitler’s appointment was unavoidable once six million Germans were unemployed, leaving conservatives \"no realistic choice\" except to bring the largest party into government. By contrast, Interpretation B denies the Depression handed Hitler office automatically—noting Nazi support dropped by two million votes in November 1932—and blames Franz von Papen’s backstairs intrigue for fooling Hindenburg.</p>",
                 "verdict": "Level 2 Top (4/4) — Sharp, synthesised content comparison using brief quotations with zero wasted provenance."
               }
+            },
+            "examiner_tip": "AQA Paper 1A Q1 (4m) rewards CONTENT difference only! Compare what Interpretations A and B actually say about January 1933—save author, date, and purpose strictly for Q2 (0 provenance marks here; target 50–70 words).",
+            "scaffolding": {
+              "acronym": "Content Contrast Only • Both Views + Short Quotes • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "A",
+                  "name": "Interpretation A View (AO4)",
+                  "prompt": "State clearly what Interpretation A argues about the enquiry, backed by one brief quote."
+                },
+                {
+                  "letter": "B",
+                  "name": "Direct Contrast with B (AO4)",
+                  "prompt": "Contrast directly with what Interpretation B claims instead (0 marks for provenance or own knowledge; target 50–70 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Interpretation A argues that... as shown by the phrase \"...\"",
+                "By contrast, Interpretation B differs sharply by claiming that..."
+              ],
+              "connectives_label": "Contrast Connectives",
+              "connectives_bank": [
+                "By contrast",
+                "Whereas",
+                "On the other hand",
+                "Directly contradicting this"
+              ],
+              "vocab_bank": [
+                "Backstairs intrigue",
+                "Franz von Papen",
+                "Paul von Hindenburg",
+                "November 1932 setback",
+                "Great Depression"
+              ]
             }
           },
           {
@@ -18306,6 +18341,39 @@
                 "text": "<p>Their views differ because of personal motive, timing, and evidence. A conservative cabinet politician writing memoirs in 1947 after Nazi ruin had a strong self-justifying motive to claim the Depression left leaders helpless rather than admit fatal miscalculation in 1933. Conversely, the 2019 historian had no reputation to protect and used private 1932–33 cabinet records to expose Papen’s intrigue.</p>",
                 "verdict": "Level 2 Top (4/4) — Explicitly links author, time, audience, and motive of BOTH A and B to their contrasting interpretations."
               }
+            },
+            "examiner_tip": "AQA Paper 1A Q2 (4m) is 100% about PROVENANCE! Explain WHY each author’s background, date, audience, or purpose led to their view on Hitler becoming Chancellor (target 50–70 words).",
+            "scaffolding": {
+              "acronym": "Provenance Only • Author, Date, Audience & Purpose (Both A & B) • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "P1",
+                  "name": "Author A Provenance (AO4)",
+                  "prompt": "Link Author A’s role, date, audience, or purpose directly to their viewpoint."
+                },
+                {
+                  "letter": "P2",
+                  "name": "Author B Provenance Contrast",
+                  "prompt": "Contrast with Author B’s distinct background, time, or purpose (do not repeat content differences; target 50–70 words)."
+                }
+              ],
+              "sentence_starters": [
+                "The author of Interpretation A held this view because they were writing in... with the purpose of...",
+                "By contrast, the author of Interpretation B reached a different view because..."
+              ],
+              "connectives_label": "Provenance Phrases",
+              "connectives_bank": [
+                "Writing as",
+                "Given their audience",
+                "Their clear purpose was",
+                "Conversely"
+              ],
+              "vocab_bank": [
+                "Backstairs intrigue",
+                "Franz von Papen",
+                "Great Depression"
+              ]
             }
           },
           {
@@ -18345,7 +18413,51 @@
                 "text": "<p>The Great Depression after October 1929 was indispensable because it lifted the Nazis from 12 seats in 1928 to Germany’s largest party. US loan recalls cut industrial production by over 40 per cent, the Danat Bank failed in July 1931, and six million workers were jobless by early 1932. Desperate middle-class savers, indebted northern farmers, and industrialists fearing the 100-seat Communist KPD responded to Hitler’s “Work and Bread” message and Goebbels’s campaigns, lifting Nazi seats to 107 in 1930 and 230 (37.3 per cent) in July 1932. Yet economic slump never won Hitler a majority.</p><p>By contrast, backstairs intrigue and conservative weaknesses unlocked the Chancellery just as Nazi momentum faded. Brüning’s “Hunger Chancellor” cuts and 66 Article 48 decrees in 1932 broke parliamentary government, concentrating power in President Hindenburg’s circle. When November 1932 elections cut Nazi support by two million votes to 196 seats—leaving the party bankrupt—ousted Franz von Papen met Hitler in Cologne on 4 January 1933 to topple General Schleicher, promising Hindenburg that nine non-Nazi ministers out of twelve would “box Hitler in”.</p><p>These causes interacted directly: the Depression created the mass Nazi vote that paralysed the Reichstag, while elite plotting rescued Hitler from decline. Therefore, backstairs intrigue was the more decisive immediate cause of 30 January 1933, because without Papen’s deal and Hindenburg’s miscalculation, a shrinking, cash-strapped Nazi Party could not have taken power.</p>",
                 "verdict": "Level 4 (12/12) — Deep factual analysis of both bullets, explicit explanation of their interaction, and a sustained comparative verdict."
               }
-            }
+            },
+            "examiner_tip": "AQA Paper 1A Q6 (12m, 0 SPaG) requires evaluating BOTH printed bullets in depth—do NOT add a 3rd bullet! Analyse how the Great Depression and backstairs intrigue interacted to reach Level 4 (target 210–280 words).",
+            "scaffolding": {
+              "acronym": "Bullet 1 Deep Dive → Bullet 2 Deep Dive → Interaction + Verdict • 18 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "B1",
+                  "name": "Bullet 1 Analysis (AO1 + AO2)",
+                  "prompt": "Evaluate the first printed bullet in depth with precise facts, dates, and causal explanation."
+                },
+                {
+                  "letter": "B2",
+                  "name": "Bullet 2 Comparison (AO1 + AO2)",
+                  "prompt": "Analyse the second printed bullet in equal depth and compare it directly against Bullet 1 (ignoring either bullet caps at Level 2)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Interaction & Verdict (0 SPaG)",
+                  "prompt": "Explain how the two bullets interacted and deliver a sustained comparative judgement (target 210–280 words)."
+                }
+              ],
+              "sentence_starters": [
+                "The first factor was highly significant because...",
+                "However, the second factor was equally or more important because...",
+                "Overall, while both factors interacted closely, the decisive factor was..."
+              ],
+              "connectives_label": "Judgement Connectives",
+              "connectives_bank": [
+                "More fundamentally",
+                "Without this catalyst",
+                "Directly linking both factors",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Backstairs intrigue",
+                "Franz von Papen",
+                "Kurt von Schleicher",
+                "Paul von Hindenburg",
+                "November 1932 setback",
+                "Great Depression",
+                "Article 48"
+              ]
+            },
+            "spag_marks": 0
           }
         ]
       },

@@ -87,7 +87,9 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
           }
         },
         "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
+        "spag_marks": 4,
+        "tariff": "16 Marks + 4 SPaG"
       }
     ],
     "lesson_3": [
@@ -373,7 +375,9 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
           }
         },
         "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
+        "spag_marks": 4,
+        "tariff": "16 Marks + 4 SPaG"
       }
     ],
     "lesson_10": [
@@ -544,7 +548,9 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
           }
         },
         "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
+        "spag_marks": 4,
+        "tariff": "16 Marks + 4 SPaG"
       }
     ],
     "lesson_14": [
@@ -682,7 +688,7 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
         "type": "4-Mark Two Features (Section A)",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Describe two features of Portobello Road market in Notting Hill in the 1950s and 1960s.",
+        "questionText": "1(a) Describe one feature of Portobello Road market in Notting Hill in the 1950s and 1960s. [2 marks] 1(b) Describe one feature of Portobello Road market in Notting Hill in the 1950s and 1960s. [2 marks]",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "One feature of Portobello Road market was the adaptation of its central fruit-and-vegetable stalls and shops to serve Caribbean households. Traders imported tropical staples such as yams, green bananas, plantain, sweet potatoes, dasheen, and saltfish so families in nearby Colville HMOs could cook island meals.<br><br>A second feature was the rise of fashionable ‘Swinging Sixties’ antique arcades and vintage boutiques at its southern end toward Chepstow Villas. Every Saturday affluent collectors, photographers, and musicians mingled minutes away from overcrowded North Kensington tenements.",
@@ -704,7 +710,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
           }
         },
         "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
+        "tariff": "4 Marks (2 × 2 Marks)"
       }
     ],
     "lesson_18": [
@@ -717,7 +724,7 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
         "type": "4-Mark Two Features (Section A)",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Describe two features of basement shebeens and blues parties in Notting Hill, c1948–c1970.",
+        "questionText": "1(a) Describe one feature of basement shebeens and blues parties in Notting Hill, c1948–c1970. [2 marks] 1(b) Describe one feature of basement shebeens and blues parties in Notting Hill, c1948–c1970. [2 marks]",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "One feature of basement shebeens was that they provided welcoming late-night music, dancing, and island food when West End clubs enforced colour bars and pubs shut at 11 p.m. Hosts cleared basement rooms around Powis Terrace and Talbot Road, serving rum punch, Red Stripe, and curried goat.<br><br>A second feature was custom-built amplified sound systems—pioneered in W11 by Duke Vin (1955) and Count Suckle—playing imported Jamaican ska and R&B, which attracted Swinging Sixties youth yet triggered frequent Notting Hill police raids.",
@@ -739,7 +746,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
           }
         },
         "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
+        "tariff": "4 Marks (2 × 2 Marks)"
       }
     ],
     "lesson_19": [
@@ -752,7 +760,7 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
         "type": "4-Mark Two Features (Section A)",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Describe two features of Oswald Mosley’s Union Movement and his 1959 election campaign in Notting Hill.",
+        "questionText": "1(a) Describe one feature of Oswald Mosley’s Union Movement and his 1959 election campaign in Notting Hill. [2 marks] 1(b) Describe one feature of Oswald Mosley’s Union Movement and his 1959 election campaign in Notting Hill. [2 marks]",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "One feature of Mosley’s October 1959 campaign was his Union Movement’s attempt to exploit the 1958 Notting Hill Riots and HMO housing shortages through racist propaganda. Standing on a platform of halting non-white entry and compulsory repatriation, Mosley sent loudspeaker vans and smear leaflets around Latimer and Golborne Road.<br><br>A second feature was his humiliating ballot-box rejection by North Kensington’s Black and white voters. On 8 October 1959 Mosley finished dead last out of four candidates with just 2,821 votes (8.1 per cent), forfeiting his £150 deposit.",
@@ -774,7 +782,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
           }
         },
         "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
+        "tariff": "4 Marks (2 × 2 Marks)"
       }
     ],
     "lesson_20": [
@@ -787,7 +796,7 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
         "type": "4-Mark Two Features (Section A)",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Describe two features of Claudia Jones’s West Indian Gazette (founded 1958).",
+        "questionText": "1(a) Describe one feature of Claudia Jones’s West Indian Gazette (founded 1958). [2 marks] 1(b) Describe one feature of Claudia Jones’s West Indian Gazette (founded 1958). [2 marks]",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "One feature of the West Indian Gazette was that it served as Britain’s first major commercial monthly Black newspaper, reaching around 15,000 readers. Founded in March 1958 by Trinidad-born journalist Claudia Jones with Amy Ashwood Garvey, it fostered pan-Caribbean unity across islanders.<br><br>A second feature was its active civil-rights campaigning in Notting Hill—exposing police denials after Kelso Cochrane’s May 1959 murder, lobbying against the 1962 Commonwealth Immigrants Act, and organising the televised January 1959 indoor Caribbean Carnival.",
@@ -809,7 +818,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
           }
         },
         "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
+        "tariff": "4 Marks (2 × 2 Marks)"
       }
     ]
   }

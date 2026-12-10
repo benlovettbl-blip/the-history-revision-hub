@@ -9,6 +9,7 @@ import { isUnitAllowedForSchool } from './engine/school_config.js';
 import { isVerifiedPdf } from './verified_pdf_manifest.js';
 import { isKs2ActiveContext, isKs2UnitId } from './utils/ks2_mode.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
+import { getNormalizedExamQuestions } from './engine/exam_practice_adapter.js';
 
 let searchIndex = [];
 let isInitialized = false;
@@ -573,18 +574,22 @@ export function buildKeywordSearchIndex(db) {
         });
       }
 
-      // Index Edexcel GCSE Exam Questions (lesson.exam_practice)
-      if (Array.isArray(l.exam_practice)) {
-        l.exam_practice.forEach((eq, eqIdx) => {
-          const qPrompt = String(eq.question || eq.prompt || '').trim();
+      // Index All GCSE Exam Questions (lesson.exam_practice across both ARRAY and OBJECT units)
+      const normalizedExamQs = getNormalizedExamQuestions(l, unitId, {
+        lessonIndex: idx,
+        excludeNonExaminedBackground: true,
+      });
+      if (normalizedExamQs.length > 0) {
+        normalizedExamQs.forEach((eq, eqIdx) => {
+          const qPrompt = String(eq.question || '').trim();
           if (!qPrompt) return;
-          const marks = eq.marks ? `${eq.marks} Marks` : 'Exam Question';
+          const marks = eq.projectorMarksLabel || (eq.marks ? `${eq.marks} Marks` : 'Exam Question');
           index.push({
             type: 'exam',
             term: qPrompt,
             title: qPrompt,
             subtitle: `${marks} • ${lessonTitle}`,
-            definition: `${marks} GCSE Exam Question & Grade 9 Model Answer in ${lessonTitle}`,
+            definition: `${marks} GCSE Exam Question & Tiered Model Answers in ${lessonTitle}`,
             marks: eq.marks || '',
             examQIndex: eqIdx,
             unitId,

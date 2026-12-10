@@ -1186,7 +1186,44 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 1 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 1 Booklet)",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Exact Verified Facts",
+                  "prompt": "Give one crisp, accurate classical fact per available mark across parts (a)–(c)."
+                },
+                {
+                  "letter": "!",
+                  "name": "Stop Without Speculating",
+                  "prompt": "Adding a guessed wrong detail cancels an earned mark — stop cleanly once answered (target 25–55 words; 0 SPaG)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact classical fact]",
+                "(b) [Exact name, date, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Ptolemaic Dynasty",
+                "Diadem",
+                "Mouseion",
+                "Client State",
+                "Ptolemy XII Auletes",
+                "Aulus Gabinius",
+                "Gabinians"
+              ]
+            }
           },
           {
             "id": "cleo_l1_q12",
@@ -1230,7 +1267,43 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2–3 Supported Inferences From Passage A Only (Zero Reliability) • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I1",
+                  "name": "Quote → Inference (AO3)",
+                  "prompt": "Lift a short direct quote from Passage A and explain what historical inference historians draw from it."
+                },
+                {
+                  "letter": "I2",
+                  "name": "Multiple Parts of Passage",
+                  "prompt": "Draw 1–2 further inferences from other parts of Passage A (pure AO3 Limb 1 — do not evaluate reliability here; target 75–100 words)."
+                }
+              ],
+              "sentence_starters": [
+                "From Passage A, the phrase \"...\" reveals that...",
+                "Further on, Passage A states \"...\" which suggests that..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This suggests that",
+                "From this detail we learn",
+                "In addition",
+                "Which reveals"
+              ],
+              "vocab_bank": [
+                "Ptolemaic Dynasty",
+                "Diadem",
+                "Mouseion",
+                "Client State",
+                "Ptolemy XII Auletes",
+                "Aulus Gabinius",
+                "Gabinians"
+              ]
+            }
           },
           {
             "id": "cleo_l1_q13",
@@ -1274,7 +1347,44 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Strengths + Limitations (Genre/Date/Purpose + Cross-Check) + Verdict • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Accuracy Strengths (AO3)",
+                  "prompt": "Quote specific claims in Passage A and verify what is accurate by cross-checking against prescribed ancient evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Genre, Purpose & Sources Limits",
+                  "prompt": "Weigh how the writer’s genre, date, purpose, and earlier sources shape reliability (never dismiss an author simply for \"not being there\"), ending with a 1-sentence verdict (target 85–115 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Passage A is accurate in claiming \"...\" because other prescribed evidence confirms...",
+                "However, the author’s genre, purpose, and selection of sources limit reliability because...",
+                "Overall, Passage A gives a partially/largely accurate account because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Given the author’s purpose",
+                "However, this genre omits",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Ptolemaic Dynasty",
+                "Diadem",
+                "Mouseion",
+                "Client State",
+                "Ptolemy XII Auletes",
+                "Aulus Gabinius",
+                "Gabinians"
+              ]
+            }
           },
           {
             "id": "cleo_l1_q14",
@@ -1308,7 +1418,49 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 1 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 1 Booklet)",
+            "scaffolding": {
+              "acronym": "3 Tight Analytical Paragraphs (AO1 + AO2 Only) • 11 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Reason 1 (AO1 + AO2)",
+                  "prompt": "Explain the first major reason or factor with exact names, dates, and causal impact tied to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Reason 2",
+                  "prompt": "Develop a second clear reason with equal factual depth and explicit impact."
+                },
+                {
+                  "letter": "3",
+                  "name": "Reason 3 (Zero AO3)",
+                  "prompt": "Complete a third developed point directly tied to the prompt wording (0 marks for AO3 reliability; stop at 11 mins; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central reason why... was... Specifically, ...",
+                "Second, ... was equally significant because...",
+                "Finally, ... reinforced this by..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "As a result",
+                "Consequently",
+                "Directly leading to"
+              ],
+              "vocab_bank": [
+                "Ptolemaic Dynasty",
+                "Diadem",
+                "Mouseion",
+                "Client State",
+                "Ptolemy XII Auletes",
+                "Aulus Gabinius",
+                "Gabinians"
+              ]
+            }
           },
           {
             "id": "cleo_l1_q15",
@@ -1342,7 +1494,55 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet"
+            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "scaffolding": {
+              "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Line of Argument Intro",
+                  "prompt": "Set out your argument in 2–3 sentences defining how you will weigh both the view and the prescribed ancient sources."
+                },
+                {
+                  "letter": "1",
+                  "name": "Case For + Prescribed Sources (AO3:10)",
+                  "prompt": "Support the view using exact AO1 facts AND compare at least two prescribed ancient sources from memory (weighing genre, purpose, and earlier eyewitness sources)."
+                },
+                {
+                  "letter": "2",
+                  "name": "Counter-Argument + Source Evaluation",
+                  "prompt": "Weigh rival factors or opposing evidence across both literary writers and archaeological sources (coins, reliefs, or inscriptions)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Verdict (0 SPaG)",
+                  "prompt": "Deliver a 3–4 sentence judgement weighing which ancient sources and historical arguments are most persuasive (10/20 marks are AO3; 0 SPaG; target 300–400 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To assess how far..., historians must weigh the testimony of... against...",
+                "Supporting the statement, ... records that... However, evaluating this source’s genre and purpose reveals...",
+                "By contrast, cross-checking... against contemporary coins, inscriptions, or rival writers suggests... Overall, ..."
+              ],
+              "connectives_label": "Source & Essay Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Yet evaluating genre and purpose",
+                "By contrast",
+                "Cross-checking against",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Ptolemaic Dynasty",
+                "Diadem",
+                "Mouseion",
+                "Client State",
+                "Ptolemy XII Auletes",
+                "Aulus Gabinius",
+                "Gabinians"
+              ]
+            }
           }
         ]
       },
@@ -2428,7 +2628,44 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Exact Verified Facts",
+                  "prompt": "Give one crisp, accurate classical fact per available mark across parts (a)–(c)."
+                },
+                {
+                  "letter": "!",
+                  "name": "Stop Without Speculating",
+                  "prompt": "Adding a guessed wrong detail cancels an earned mark — stop cleanly once answered (target 25–55 words; 0 SPaG)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact classical fact]",
+                "(b) [Exact name, date, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Thea Philopator",
+                "Ptolemy XIII",
+                "Pothinus",
+                "Achillas",
+                "Pelusium",
+                "Pompey the Great",
+                "Arsinoe IV"
+              ]
+            }
           },
           {
             "id": "cleo_l2_q12",
@@ -2472,7 +2709,43 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 1 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 1 Booklet)",
+            "scaffolding": {
+              "acronym": "2–3 Supported Inferences From Passage A Only (Zero Reliability) • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I1",
+                  "name": "Quote → Inference (AO3)",
+                  "prompt": "Lift a short direct quote from Passage A and explain what historical inference historians draw from it."
+                },
+                {
+                  "letter": "I2",
+                  "name": "Multiple Parts of Passage",
+                  "prompt": "Draw 1–2 further inferences from other parts of Passage A (pure AO3 Limb 1 — do not evaluate reliability here; target 75–100 words)."
+                }
+              ],
+              "sentence_starters": [
+                "From Passage A, the phrase \"...\" reveals that...",
+                "Further on, Passage A states \"...\" which suggests that..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This suggests that",
+                "From this detail we learn",
+                "In addition",
+                "Which reveals"
+              ],
+              "vocab_bank": [
+                "Thea Philopator",
+                "Ptolemy XIII",
+                "Pothinus",
+                "Achillas",
+                "Pelusium",
+                "Pompey the Great",
+                "Arsinoe IV"
+              ]
+            }
           },
           {
             "id": "cleo_l2_q13",
@@ -2516,7 +2789,44 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 1 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 1 Booklet)",
+            "scaffolding": {
+              "acronym": "Strengths + Limitations (Genre/Date/Purpose + Cross-Check) + Verdict • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Accuracy Strengths (AO3)",
+                  "prompt": "Quote specific claims in Passage A and verify what is accurate by cross-checking against prescribed ancient evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Genre, Purpose & Sources Limits",
+                  "prompt": "Weigh how the writer’s genre, date, purpose, and earlier sources shape reliability (never dismiss an author simply for \"not being there\"), ending with a 1-sentence verdict (target 85–115 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Passage A is accurate in claiming \"...\" because other prescribed evidence confirms...",
+                "However, the author’s genre, purpose, and selection of sources limit reliability because...",
+                "Overall, Passage A gives a partially/largely accurate account because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Given the author’s purpose",
+                "However, this genre omits",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Thea Philopator",
+                "Ptolemy XIII",
+                "Pothinus",
+                "Achillas",
+                "Pelusium",
+                "Pompey the Great",
+                "Arsinoe IV"
+              ]
+            }
           },
           {
             "id": "cleo_l2_q14",
@@ -2550,7 +2860,49 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "3 Tight Analytical Paragraphs (AO1 + AO2 Only) • 11 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Reason 1 (AO1 + AO2)",
+                  "prompt": "Explain the first major reason or factor with exact names, dates, and causal impact tied to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Reason 2",
+                  "prompt": "Develop a second clear reason with equal factual depth and explicit impact."
+                },
+                {
+                  "letter": "3",
+                  "name": "Reason 3 (Zero AO3)",
+                  "prompt": "Complete a third developed point directly tied to the prompt wording (0 marks for AO3 reliability; stop at 11 mins; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central reason why... was... Specifically, ...",
+                "Second, ... was equally significant because...",
+                "Finally, ... reinforced this by..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "As a result",
+                "Consequently",
+                "Directly leading to"
+              ],
+              "vocab_bank": [
+                "Thea Philopator",
+                "Ptolemy XIII",
+                "Pothinus",
+                "Achillas",
+                "Pelusium",
+                "Pompey the Great",
+                "Arsinoe IV"
+              ]
+            }
           },
           {
             "id": "cleo_l2_q15",
@@ -2584,7 +2936,55 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Line of Argument Intro",
+                  "prompt": "Set out your argument in 2–3 sentences defining how you will weigh both the view and the prescribed ancient sources."
+                },
+                {
+                  "letter": "1",
+                  "name": "Case For + Prescribed Sources (AO3:10)",
+                  "prompt": "Support the view using exact AO1 facts AND compare at least two prescribed ancient sources from memory (weighing genre, purpose, and earlier eyewitness sources)."
+                },
+                {
+                  "letter": "2",
+                  "name": "Counter-Argument + Source Evaluation",
+                  "prompt": "Weigh rival factors or opposing evidence across both literary writers and archaeological sources (coins, reliefs, or inscriptions)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Verdict (0 SPaG)",
+                  "prompt": "Deliver a 3–4 sentence judgement weighing which ancient sources and historical arguments are most persuasive (10/20 marks are AO3; 0 SPaG; target 300–400 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To assess how far..., historians must weigh the testimony of... against...",
+                "Supporting the statement, ... records that... However, evaluating this source’s genre and purpose reveals...",
+                "By contrast, cross-checking... against contemporary coins, inscriptions, or rival writers suggests... Overall, ..."
+              ],
+              "connectives_label": "Source & Essay Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Yet evaluating genre and purpose",
+                "By contrast",
+                "Cross-checking against",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Thea Philopator",
+                "Ptolemy XIII",
+                "Pothinus",
+                "Achillas",
+                "Pelusium",
+                "Pompey the Great",
+                "Arsinoe IV"
+              ]
+            }
           }
         ]
       },
@@ -3689,7 +4089,44 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Exact Verified Facts",
+                  "prompt": "Give one crisp, accurate classical fact per available mark across parts (a)–(c)."
+                },
+                {
+                  "letter": "!",
+                  "name": "Stop Without Speculating",
+                  "prompt": "Adding a guessed wrong detail cancels an earned mark — stop cleanly once answered (target 25–55 words; 0 SPaG)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact classical fact]",
+                "(b) [Exact name, date, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Apollodorus of Sicily",
+                "Alexandrian War",
+                "Battle of the Nile",
+                "Cyprus",
+                "Thalamegos",
+                "Ptolemy XV Caesarion",
+                "Gaius Oppius"
+              ]
+            }
           },
           {
             "id": "cleo_l3_q12",
@@ -3733,7 +4170,43 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2–3 Supported Inferences From Passage A Only (Zero Reliability) • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I1",
+                  "name": "Quote → Inference (AO3)",
+                  "prompt": "Lift a short direct quote from Passage A and explain what historical inference historians draw from it."
+                },
+                {
+                  "letter": "I2",
+                  "name": "Multiple Parts of Passage",
+                  "prompt": "Draw 1–2 further inferences from other parts of Passage A (pure AO3 Limb 1 — do not evaluate reliability here; target 75–100 words)."
+                }
+              ],
+              "sentence_starters": [
+                "From Passage A, the phrase \"...\" reveals that...",
+                "Further on, Passage A states \"...\" which suggests that..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This suggests that",
+                "From this detail we learn",
+                "In addition",
+                "Which reveals"
+              ],
+              "vocab_bank": [
+                "Apollodorus of Sicily",
+                "Alexandrian War",
+                "Battle of the Nile",
+                "Cyprus",
+                "Thalamegos",
+                "Ptolemy XV Caesarion",
+                "Gaius Oppius"
+              ]
+            }
           },
           {
             "id": "cleo_l3_q13",
@@ -3777,7 +4250,44 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 1 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 1 Booklet)",
+            "scaffolding": {
+              "acronym": "Strengths + Limitations (Genre/Date/Purpose + Cross-Check) + Verdict • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Accuracy Strengths (AO3)",
+                  "prompt": "Quote specific claims in Passage A and verify what is accurate by cross-checking against prescribed ancient evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Genre, Purpose & Sources Limits",
+                  "prompt": "Weigh how the writer’s genre, date, purpose, and earlier sources shape reliability (never dismiss an author simply for \"not being there\"), ending with a 1-sentence verdict (target 85–115 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Passage A is accurate in claiming \"...\" because other prescribed evidence confirms...",
+                "However, the author’s genre, purpose, and selection of sources limit reliability because...",
+                "Overall, Passage A gives a partially/largely accurate account because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Given the author’s purpose",
+                "However, this genre omits",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Apollodorus of Sicily",
+                "Alexandrian War",
+                "Battle of the Nile",
+                "Cyprus",
+                "Thalamegos",
+                "Ptolemy XV Caesarion",
+                "Gaius Oppius"
+              ]
+            }
           },
           {
             "id": "cleo_l3_q14",
@@ -3811,7 +4321,49 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 1 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 1 Booklet)",
+            "scaffolding": {
+              "acronym": "3 Tight Analytical Paragraphs (AO1 + AO2 Only) • 11 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Reason 1 (AO1 + AO2)",
+                  "prompt": "Explain the first major reason or factor with exact names, dates, and causal impact tied to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Reason 2",
+                  "prompt": "Develop a second clear reason with equal factual depth and explicit impact."
+                },
+                {
+                  "letter": "3",
+                  "name": "Reason 3 (Zero AO3)",
+                  "prompt": "Complete a third developed point directly tied to the prompt wording (0 marks for AO3 reliability; stop at 11 mins; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central reason why... was... Specifically, ...",
+                "Second, ... was equally significant because...",
+                "Finally, ... reinforced this by..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "As a result",
+                "Consequently",
+                "Directly leading to"
+              ],
+              "vocab_bank": [
+                "Apollodorus of Sicily",
+                "Alexandrian War",
+                "Battle of the Nile",
+                "Cyprus",
+                "Thalamegos",
+                "Ptolemy XV Caesarion",
+                "Gaius Oppius"
+              ]
+            }
           },
           {
             "id": "cleo_l3_q15",
@@ -3845,7 +4397,55 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Key Topic 1 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 11 (Key Topic 1 Booklet)",
+            "scaffolding": {
+              "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Line of Argument Intro",
+                  "prompt": "Set out your argument in 2–3 sentences defining how you will weigh both the view and the prescribed ancient sources."
+                },
+                {
+                  "letter": "1",
+                  "name": "Case For + Prescribed Sources (AO3:10)",
+                  "prompt": "Support the view using exact AO1 facts AND compare at least two prescribed ancient sources from memory (weighing genre, purpose, and earlier eyewitness sources)."
+                },
+                {
+                  "letter": "2",
+                  "name": "Counter-Argument + Source Evaluation",
+                  "prompt": "Weigh rival factors or opposing evidence across both literary writers and archaeological sources (coins, reliefs, or inscriptions)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Verdict (0 SPaG)",
+                  "prompt": "Deliver a 3–4 sentence judgement weighing which ancient sources and historical arguments are most persuasive (10/20 marks are AO3; 0 SPaG; target 300–400 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To assess how far..., historians must weigh the testimony of... against...",
+                "Supporting the statement, ... records that... However, evaluating this source’s genre and purpose reveals...",
+                "By contrast, cross-checking... against contemporary coins, inscriptions, or rival writers suggests... Overall, ..."
+              ],
+              "connectives_label": "Source & Essay Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Yet evaluating genre and purpose",
+                "By contrast",
+                "Cross-checking against",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Apollodorus of Sicily",
+                "Alexandrian War",
+                "Battle of the Nile",
+                "Cyprus",
+                "Thalamegos",
+                "Ptolemy XV Caesarion",
+                "Gaius Oppius"
+              ]
+            }
           }
         ]
       },
@@ -4986,7 +5586,44 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 2 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 2 Booklet)",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Exact Verified Facts",
+                  "prompt": "Give one crisp, accurate classical fact per available mark across parts (a)–(c)."
+                },
+                {
+                  "letter": "!",
+                  "name": "Stop Without Speculating",
+                  "prompt": "Adding a guessed wrong detail cancels an earned mark — stop cleanly once answered (target 25–55 words; 0 SPaG)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact classical fact]",
+                "(b) [Exact name, date, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Graeco-Egyptian Persona",
+                "Isis",
+                "Nea Isis",
+                "Uraeus",
+                "Cornucopia",
+                "Sistrum",
+                "Dendera"
+              ]
+            }
           },
           {
             "id": "cleo_l4_q12",
@@ -5028,7 +5665,43 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2–3 Supported Inferences From Source A Only (Zero Reliability) • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I1",
+                  "name": "Visual Detail → Inference (AO3)",
+                  "prompt": "Identify a specific visual detail on Source A and infer what it tells historians rather than merely describing the image."
+                },
+                {
+                  "letter": "I2",
+                  "name": "Multiple Clues Across Artefact",
+                  "prompt": "Draw 1–2 additional inferences from inscriptions, symbols, or figures (pure AO3 Limb 1 — save reliability for Q8/13/18; target 75–100 words)."
+                }
+              ],
+              "sentence_starters": [
+                "One clear detail visible on Source A is... From this, historians can infer that...",
+                "Another significant feature on Source A is... which suggests that..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This suggests that",
+                "From this detail we learn",
+                "In addition",
+                "Which reveals"
+              ],
+              "vocab_bank": [
+                "Graeco-Egyptian Persona",
+                "Isis",
+                "Nea Isis",
+                "Uraeus",
+                "Cornucopia",
+                "Sistrum",
+                "Dendera"
+              ]
+            }
           },
           {
             "id": "cleo_l4_q13",
@@ -5070,7 +5743,44 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet"
+            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "scaffolding": {
+              "acronym": "Strengths + Limitations (Genre/Date/Purpose + Cross-Check) + Verdict • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Visual Accuracy Strengths (AO3)",
+                  "prompt": "Explain what details on Source A accurately reflect contemporary rulers, propaganda, or events when cross-checked against prescribed sources."
+                },
+                {
+                  "letter": "2",
+                  "name": "Medium, Patron & Purpose Limits",
+                  "prompt": "Weigh how artistic medium, patron, date, and political purpose limit accuracy (zero reductive clichés), ending with a 1-sentence verdict (target 85–115 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Source A gives an accurate impression where it depicts... which aligns with ancient evidence because...",
+                "However, its accuracy is shaped by its medium and political purpose because...",
+                "Overall, Source A is partially/largely accurate for understanding..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Given the author’s purpose",
+                "However, this genre omits",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Graeco-Egyptian Persona",
+                "Isis",
+                "Nea Isis",
+                "Uraeus",
+                "Cornucopia",
+                "Sistrum",
+                "Dendera"
+              ]
+            }
           },
           {
             "id": "cleo_l4_q14",
@@ -5104,7 +5814,49 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 2 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 2 Booklet)",
+            "scaffolding": {
+              "acronym": "3 Tight Analytical Paragraphs (AO1 + AO2 Only) • 11 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Reason 1 (AO1 + AO2)",
+                  "prompt": "Explain the first major reason or factor with exact names, dates, and causal impact tied to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Reason 2",
+                  "prompt": "Develop a second clear reason with equal factual depth and explicit impact."
+                },
+                {
+                  "letter": "3",
+                  "name": "Reason 3 (Zero AO3)",
+                  "prompt": "Complete a third developed point directly tied to the prompt wording (0 marks for AO3 reliability; stop at 11 mins; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central reason why... was... Specifically, ...",
+                "Second, ... was equally significant because...",
+                "Finally, ... reinforced this by..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "As a result",
+                "Consequently",
+                "Directly leading to"
+              ],
+              "vocab_bank": [
+                "Graeco-Egyptian Persona",
+                "Isis",
+                "Nea Isis",
+                "Uraeus",
+                "Cornucopia",
+                "Sistrum",
+                "Dendera"
+              ]
+            }
           },
           {
             "id": "cleo_l4_q15",
@@ -5138,7 +5890,55 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet"
+            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "scaffolding": {
+              "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Line of Argument Intro",
+                  "prompt": "Set out your argument in 2–3 sentences defining how you will weigh both the view and the prescribed ancient sources."
+                },
+                {
+                  "letter": "1",
+                  "name": "Case For + Prescribed Sources (AO3:10)",
+                  "prompt": "Support the view using exact AO1 facts AND compare at least two prescribed ancient sources from memory (weighing genre, purpose, and earlier eyewitness sources)."
+                },
+                {
+                  "letter": "2",
+                  "name": "Counter-Argument + Source Evaluation",
+                  "prompt": "Weigh rival factors or opposing evidence across both literary writers and archaeological sources (coins, reliefs, or inscriptions)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Verdict (0 SPaG)",
+                  "prompt": "Deliver a 3–4 sentence judgement weighing which ancient sources and historical arguments are most persuasive (10/20 marks are AO3; 0 SPaG; target 300–400 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To assess how far..., historians must weigh the testimony of... against...",
+                "Supporting the statement, ... records that... However, evaluating this source’s genre and purpose reveals...",
+                "By contrast, cross-checking... against contemporary coins, inscriptions, or rival writers suggests... Overall, ..."
+              ],
+              "connectives_label": "Source & Essay Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Yet evaluating genre and purpose",
+                "By contrast",
+                "Cross-checking against",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Graeco-Egyptian Persona",
+                "Isis",
+                "Nea Isis",
+                "Uraeus",
+                "Cornucopia",
+                "Sistrum",
+                "Dendera"
+              ]
+            }
           }
         ]
       },
@@ -6218,7 +7018,44 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Exact Verified Facts",
+                  "prompt": "Give one crisp, accurate classical fact per available mark across parts (a)–(c)."
+                },
+                {
+                  "letter": "!",
+                  "name": "Stop Without Speculating",
+                  "prompt": "Adding a guessed wrong detail cancels an earned mark — stop cleanly once answered (target 25–55 words; 0 SPaG)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact classical fact]",
+                "(b) [Exact name, date, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Chora",
+                "Hermonthis",
+                "Royal Granaries",
+                "Coele-Syria",
+                "Rough Cilicia",
+                "Jericho Balsam",
+                "Ptolemy XIV"
+              ]
+            }
           },
           {
             "id": "cleo_l5_q12",
@@ -6262,7 +7099,43 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 2 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 2 Booklet)",
+            "scaffolding": {
+              "acronym": "2–3 Supported Inferences From Passage A Only (Zero Reliability) • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I1",
+                  "name": "Quote → Inference (AO3)",
+                  "prompt": "Lift a short direct quote from Passage A and explain what historical inference historians draw from it."
+                },
+                {
+                  "letter": "I2",
+                  "name": "Multiple Parts of Passage",
+                  "prompt": "Draw 1–2 further inferences from other parts of Passage A (pure AO3 Limb 1 — do not evaluate reliability here; target 75–100 words)."
+                }
+              ],
+              "sentence_starters": [
+                "From Passage A, the phrase \"...\" reveals that...",
+                "Further on, Passage A states \"...\" which suggests that..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This suggests that",
+                "From this detail we learn",
+                "In addition",
+                "Which reveals"
+              ],
+              "vocab_bank": [
+                "Chora",
+                "Hermonthis",
+                "Royal Granaries",
+                "Coele-Syria",
+                "Rough Cilicia",
+                "Jericho Balsam",
+                "Ptolemy XIV"
+              ]
+            }
           },
           {
             "id": "cleo_l5_q13",
@@ -6306,7 +7179,44 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 2 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 2 Booklet)",
+            "scaffolding": {
+              "acronym": "Strengths + Limitations (Genre/Date/Purpose + Cross-Check) + Verdict • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Accuracy Strengths (AO3)",
+                  "prompt": "Quote specific claims in Passage A and verify what is accurate by cross-checking against prescribed ancient evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Genre, Purpose & Sources Limits",
+                  "prompt": "Weigh how the writer’s genre, date, purpose, and earlier sources shape reliability (never dismiss an author simply for \"not being there\"), ending with a 1-sentence verdict (target 85–115 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Passage A is accurate in claiming \"...\" because other prescribed evidence confirms...",
+                "However, the author’s genre, purpose, and selection of sources limit reliability because...",
+                "Overall, Passage A gives a partially/largely accurate account because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Given the author’s purpose",
+                "However, this genre omits",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Chora",
+                "Hermonthis",
+                "Royal Granaries",
+                "Coele-Syria",
+                "Rough Cilicia",
+                "Jericho Balsam",
+                "Ptolemy XIV"
+              ]
+            }
           },
           {
             "id": "cleo_l5_q14",
@@ -6340,7 +7250,49 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "3 Tight Analytical Paragraphs (AO1 + AO2 Only) • 11 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Reason 1 (AO1 + AO2)",
+                  "prompt": "Explain the first major reason or factor with exact names, dates, and causal impact tied to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Reason 2",
+                  "prompt": "Develop a second clear reason with equal factual depth and explicit impact."
+                },
+                {
+                  "letter": "3",
+                  "name": "Reason 3 (Zero AO3)",
+                  "prompt": "Complete a third developed point directly tied to the prompt wording (0 marks for AO3 reliability; stop at 11 mins; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central reason why... was... Specifically, ...",
+                "Second, ... was equally significant because...",
+                "Finally, ... reinforced this by..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "As a result",
+                "Consequently",
+                "Directly leading to"
+              ],
+              "vocab_bank": [
+                "Chora",
+                "Hermonthis",
+                "Royal Granaries",
+                "Coele-Syria",
+                "Rough Cilicia",
+                "Jericho Balsam",
+                "Ptolemy XIV"
+              ]
+            }
           },
           {
             "id": "cleo_l5_q15",
@@ -6374,7 +7326,55 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Line of Argument Intro",
+                  "prompt": "Set out your argument in 2–3 sentences defining how you will weigh both the view and the prescribed ancient sources."
+                },
+                {
+                  "letter": "1",
+                  "name": "Case For + Prescribed Sources (AO3:10)",
+                  "prompt": "Support the view using exact AO1 facts AND compare at least two prescribed ancient sources from memory (weighing genre, purpose, and earlier eyewitness sources)."
+                },
+                {
+                  "letter": "2",
+                  "name": "Counter-Argument + Source Evaluation",
+                  "prompt": "Weigh rival factors or opposing evidence across both literary writers and archaeological sources (coins, reliefs, or inscriptions)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Verdict (0 SPaG)",
+                  "prompt": "Deliver a 3–4 sentence judgement weighing which ancient sources and historical arguments are most persuasive (10/20 marks are AO3; 0 SPaG; target 300–400 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To assess how far..., historians must weigh the testimony of... against...",
+                "Supporting the statement, ... records that... However, evaluating this source’s genre and purpose reveals...",
+                "By contrast, cross-checking... against contemporary coins, inscriptions, or rival writers suggests... Overall, ..."
+              ],
+              "connectives_label": "Source & Essay Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Yet evaluating genre and purpose",
+                "By contrast",
+                "Cross-checking against",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Chora",
+                "Hermonthis",
+                "Royal Granaries",
+                "Coele-Syria",
+                "Rough Cilicia",
+                "Jericho Balsam",
+                "Ptolemy XIV"
+              ]
+            }
           }
         ]
       },
@@ -7441,7 +8441,44 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet"
+            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Exact Verified Facts",
+                  "prompt": "Give one crisp, accurate classical fact per available mark across parts (a)–(c)."
+                },
+                {
+                  "letter": "!",
+                  "name": "Stop Without Speculating",
+                  "prompt": "Adding a guessed wrong detail cancels an earned mark — stop cleanly once answered (target 25–55 words; 0 SPaG)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact classical fact]",
+                "(b) [Exact name, date, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Quadruple Triumph",
+                "Horti Caesaris",
+                "Temple of Venus Genetrix",
+                "Cicero",
+                "Ammonius",
+                "Dictator Perpetuo",
+                "Ides of March"
+              ]
+            }
           },
           {
             "id": "cleo_l6_q12",
@@ -7485,7 +8522,43 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2–3 Supported Inferences From Passage A Only (Zero Reliability) • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I1",
+                  "name": "Quote → Inference (AO3)",
+                  "prompt": "Lift a short direct quote from Passage A and explain what historical inference historians draw from it."
+                },
+                {
+                  "letter": "I2",
+                  "name": "Multiple Parts of Passage",
+                  "prompt": "Draw 1–2 further inferences from other parts of Passage A (pure AO3 Limb 1 — do not evaluate reliability here; target 75–100 words)."
+                }
+              ],
+              "sentence_starters": [
+                "From Passage A, the phrase \"...\" reveals that...",
+                "Further on, Passage A states \"...\" which suggests that..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This suggests that",
+                "From this detail we learn",
+                "In addition",
+                "Which reveals"
+              ],
+              "vocab_bank": [
+                "Quadruple Triumph",
+                "Horti Caesaris",
+                "Temple of Venus Genetrix",
+                "Cicero",
+                "Ammonius",
+                "Dictator Perpetuo",
+                "Ides of March"
+              ]
+            }
           },
           {
             "id": "cleo_l6_q13",
@@ -7529,7 +8602,44 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 2 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 2 Booklet)",
+            "scaffolding": {
+              "acronym": "Strengths + Limitations (Genre/Date/Purpose + Cross-Check) + Verdict • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Accuracy Strengths (AO3)",
+                  "prompt": "Quote specific claims in Passage A and verify what is accurate by cross-checking against prescribed ancient evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Genre, Purpose & Sources Limits",
+                  "prompt": "Weigh how the writer’s genre, date, purpose, and earlier sources shape reliability (never dismiss an author simply for \"not being there\"), ending with a 1-sentence verdict (target 85–115 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Passage A is accurate in claiming \"...\" because other prescribed evidence confirms...",
+                "However, the author’s genre, purpose, and selection of sources limit reliability because...",
+                "Overall, Passage A gives a partially/largely accurate account because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Given the author’s purpose",
+                "However, this genre omits",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Quadruple Triumph",
+                "Horti Caesaris",
+                "Temple of Venus Genetrix",
+                "Cicero",
+                "Ammonius",
+                "Dictator Perpetuo",
+                "Ides of March"
+              ]
+            }
           },
           {
             "id": "cleo_l6_q14",
@@ -7563,7 +8673,49 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 2 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 2 Booklet)",
+            "scaffolding": {
+              "acronym": "3 Tight Analytical Paragraphs (AO1 + AO2 Only) • 11 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Reason 1 (AO1 + AO2)",
+                  "prompt": "Explain the first major reason or factor with exact names, dates, and causal impact tied to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Reason 2",
+                  "prompt": "Develop a second clear reason with equal factual depth and explicit impact."
+                },
+                {
+                  "letter": "3",
+                  "name": "Reason 3 (Zero AO3)",
+                  "prompt": "Complete a third developed point directly tied to the prompt wording (0 marks for AO3 reliability; stop at 11 mins; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central reason why... was... Specifically, ...",
+                "Second, ... was equally significant because...",
+                "Finally, ... reinforced this by..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "As a result",
+                "Consequently",
+                "Directly leading to"
+              ],
+              "vocab_bank": [
+                "Quadruple Triumph",
+                "Horti Caesaris",
+                "Temple of Venus Genetrix",
+                "Cicero",
+                "Ammonius",
+                "Dictator Perpetuo",
+                "Ides of March"
+              ]
+            }
           },
           {
             "id": "cleo_l6_q15",
@@ -7597,7 +8749,55 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Key Topic 2 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 11 (Key Topic 2 Booklet)",
+            "scaffolding": {
+              "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Line of Argument Intro",
+                  "prompt": "Set out your argument in 2–3 sentences defining how you will weigh both the view and the prescribed ancient sources."
+                },
+                {
+                  "letter": "1",
+                  "name": "Case For + Prescribed Sources (AO3:10)",
+                  "prompt": "Support the view using exact AO1 facts AND compare at least two prescribed ancient sources from memory (weighing genre, purpose, and earlier eyewitness sources)."
+                },
+                {
+                  "letter": "2",
+                  "name": "Counter-Argument + Source Evaluation",
+                  "prompt": "Weigh rival factors or opposing evidence across both literary writers and archaeological sources (coins, reliefs, or inscriptions)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Verdict (0 SPaG)",
+                  "prompt": "Deliver a 3–4 sentence judgement weighing which ancient sources and historical arguments are most persuasive (10/20 marks are AO3; 0 SPaG; target 300–400 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To assess how far..., historians must weigh the testimony of... against...",
+                "Supporting the statement, ... records that... However, evaluating this source’s genre and purpose reveals...",
+                "By contrast, cross-checking... against contemporary coins, inscriptions, or rival writers suggests... Overall, ..."
+              ],
+              "connectives_label": "Source & Essay Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Yet evaluating genre and purpose",
+                "By contrast",
+                "Cross-checking against",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Quadruple Triumph",
+                "Horti Caesaris",
+                "Temple of Venus Genetrix",
+                "Cicero",
+                "Ammonius",
+                "Dictator Perpetuo",
+                "Ides of March"
+              ]
+            }
           }
         ]
       },
@@ -8699,7 +9899,44 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 3 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 3 Booklet)",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Exact Verified Facts",
+                  "prompt": "Give one crisp, accurate classical fact per available mark across parts (a)–(c)."
+                },
+                {
+                  "letter": "!",
+                  "name": "Stop Without Speculating",
+                  "prompt": "Adding a guessed wrong detail cancels an earned mark — stop cleanly once answered (target 25–55 words; 0 SPaG)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact classical fact]",
+                "(b) [Exact name, date, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Consul",
+                "Second Triumvirate",
+                "Battle of Philippi",
+                "Quintus Dellius",
+                "Tarsus",
+                "Dionysus",
+                "Inimitable Livers"
+              ]
+            }
           },
           {
             "id": "cleo_l7_q12",
@@ -8743,7 +9980,43 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet"
+            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "scaffolding": {
+              "acronym": "2–3 Supported Inferences From Passage A Only (Zero Reliability) • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I1",
+                  "name": "Quote → Inference (AO3)",
+                  "prompt": "Lift a short direct quote from Passage A and explain what historical inference historians draw from it."
+                },
+                {
+                  "letter": "I2",
+                  "name": "Multiple Parts of Passage",
+                  "prompt": "Draw 1–2 further inferences from other parts of Passage A (pure AO3 Limb 1 — do not evaluate reliability here; target 75–100 words)."
+                }
+              ],
+              "sentence_starters": [
+                "From Passage A, the phrase \"...\" reveals that...",
+                "Further on, Passage A states \"...\" which suggests that..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This suggests that",
+                "From this detail we learn",
+                "In addition",
+                "Which reveals"
+              ],
+              "vocab_bank": [
+                "Consul",
+                "Second Triumvirate",
+                "Battle of Philippi",
+                "Quintus Dellius",
+                "Tarsus",
+                "Dionysus",
+                "Inimitable Livers"
+              ]
+            }
           },
           {
             "id": "cleo_l7_q13",
@@ -8787,7 +10060,44 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Strengths + Limitations (Genre/Date/Purpose + Cross-Check) + Verdict • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Accuracy Strengths (AO3)",
+                  "prompt": "Quote specific claims in Passage A and verify what is accurate by cross-checking against prescribed ancient evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Genre, Purpose & Sources Limits",
+                  "prompt": "Weigh how the writer’s genre, date, purpose, and earlier sources shape reliability (never dismiss an author simply for \"not being there\"), ending with a 1-sentence verdict (target 85–115 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Passage A is accurate in claiming \"...\" because other prescribed evidence confirms...",
+                "However, the author’s genre, purpose, and selection of sources limit reliability because...",
+                "Overall, Passage A gives a partially/largely accurate account because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Given the author’s purpose",
+                "However, this genre omits",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Consul",
+                "Second Triumvirate",
+                "Battle of Philippi",
+                "Quintus Dellius",
+                "Tarsus",
+                "Dionysus",
+                "Inimitable Livers"
+              ]
+            }
           },
           {
             "id": "cleo_l7_q14",
@@ -8821,7 +10131,49 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 3 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 3 Booklet)",
+            "scaffolding": {
+              "acronym": "3 Tight Analytical Paragraphs (AO1 + AO2 Only) • 11 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Reason 1 (AO1 + AO2)",
+                  "prompt": "Explain the first major reason or factor with exact names, dates, and causal impact tied to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Reason 2",
+                  "prompt": "Develop a second clear reason with equal factual depth and explicit impact."
+                },
+                {
+                  "letter": "3",
+                  "name": "Reason 3 (Zero AO3)",
+                  "prompt": "Complete a third developed point directly tied to the prompt wording (0 marks for AO3 reliability; stop at 11 mins; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central reason why... was... Specifically, ...",
+                "Second, ... was equally significant because...",
+                "Finally, ... reinforced this by..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "As a result",
+                "Consequently",
+                "Directly leading to"
+              ],
+              "vocab_bank": [
+                "Consul",
+                "Second Triumvirate",
+                "Battle of Philippi",
+                "Quintus Dellius",
+                "Tarsus",
+                "Dionysus",
+                "Inimitable Livers"
+              ]
+            }
           },
           {
             "id": "cleo_l7_q15",
@@ -8855,7 +10207,55 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet"
+            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "scaffolding": {
+              "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Line of Argument Intro",
+                  "prompt": "Set out your argument in 2–3 sentences defining how you will weigh both the view and the prescribed ancient sources."
+                },
+                {
+                  "letter": "1",
+                  "name": "Case For + Prescribed Sources (AO3:10)",
+                  "prompt": "Support the view using exact AO1 facts AND compare at least two prescribed ancient sources from memory (weighing genre, purpose, and earlier eyewitness sources)."
+                },
+                {
+                  "letter": "2",
+                  "name": "Counter-Argument + Source Evaluation",
+                  "prompt": "Weigh rival factors or opposing evidence across both literary writers and archaeological sources (coins, reliefs, or inscriptions)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Verdict (0 SPaG)",
+                  "prompt": "Deliver a 3–4 sentence judgement weighing which ancient sources and historical arguments are most persuasive (10/20 marks are AO3; 0 SPaG; target 300–400 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To assess how far..., historians must weigh the testimony of... against...",
+                "Supporting the statement, ... records that... However, evaluating this source’s genre and purpose reveals...",
+                "By contrast, cross-checking... against contemporary coins, inscriptions, or rival writers suggests... Overall, ..."
+              ],
+              "connectives_label": "Source & Essay Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Yet evaluating genre and purpose",
+                "By contrast",
+                "Cross-checking against",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Consul",
+                "Second Triumvirate",
+                "Battle of Philippi",
+                "Quintus Dellius",
+                "Tarsus",
+                "Dionysus",
+                "Inimitable Livers"
+              ]
+            }
           }
         ]
       },
@@ -9968,7 +11368,44 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Exact Verified Facts",
+                  "prompt": "Give one crisp, accurate classical fact per available mark across parts (a)–(c)."
+                },
+                {
+                  "letter": "!",
+                  "name": "Stop Without Speculating",
+                  "prompt": "Adding a guessed wrong detail cancels an earned mark — stop cleanly once answered (target 25–55 words; 0 SPaG)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact classical fact]",
+                "(b) [Exact name, date, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Pact of Brundisium",
+                "Octavia Minor",
+                "Treaty of Tarentum",
+                "Alexander Helios & Cleopatra Selene",
+                "Parthian Campaign (36 BC)",
+                "Leucocome",
+                "Sextus Pompeius"
+              ]
+            }
           },
           {
             "id": "cleo_l8_q12",
@@ -10012,7 +11449,43 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 3 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 3 Booklet)",
+            "scaffolding": {
+              "acronym": "2–3 Supported Inferences From Passage A Only (Zero Reliability) • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I1",
+                  "name": "Quote → Inference (AO3)",
+                  "prompt": "Lift a short direct quote from Passage A and explain what historical inference historians draw from it."
+                },
+                {
+                  "letter": "I2",
+                  "name": "Multiple Parts of Passage",
+                  "prompt": "Draw 1–2 further inferences from other parts of Passage A (pure AO3 Limb 1 — do not evaluate reliability here; target 75–100 words)."
+                }
+              ],
+              "sentence_starters": [
+                "From Passage A, the phrase \"...\" reveals that...",
+                "Further on, Passage A states \"...\" which suggests that..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This suggests that",
+                "From this detail we learn",
+                "In addition",
+                "Which reveals"
+              ],
+              "vocab_bank": [
+                "Pact of Brundisium",
+                "Octavia Minor",
+                "Treaty of Tarentum",
+                "Alexander Helios & Cleopatra Selene",
+                "Parthian Campaign (36 BC)",
+                "Leucocome",
+                "Sextus Pompeius"
+              ]
+            }
           },
           {
             "id": "cleo_l8_q13",
@@ -10056,7 +11529,44 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 3 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 3 Booklet)",
+            "scaffolding": {
+              "acronym": "Strengths + Limitations (Genre/Date/Purpose + Cross-Check) + Verdict • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Accuracy Strengths (AO3)",
+                  "prompt": "Quote specific claims in Passage A and verify what is accurate by cross-checking against prescribed ancient evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Genre, Purpose & Sources Limits",
+                  "prompt": "Weigh how the writer’s genre, date, purpose, and earlier sources shape reliability (never dismiss an author simply for \"not being there\"), ending with a 1-sentence verdict (target 85–115 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Passage A is accurate in claiming \"...\" because other prescribed evidence confirms...",
+                "However, the author’s genre, purpose, and selection of sources limit reliability because...",
+                "Overall, Passage A gives a partially/largely accurate account because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Given the author’s purpose",
+                "However, this genre omits",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Pact of Brundisium",
+                "Octavia Minor",
+                "Treaty of Tarentum",
+                "Alexander Helios & Cleopatra Selene",
+                "Parthian Campaign (36 BC)",
+                "Leucocome",
+                "Sextus Pompeius"
+              ]
+            }
           },
           {
             "id": "cleo_l8_q14",
@@ -10090,7 +11600,49 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet"
+            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "scaffolding": {
+              "acronym": "3 Tight Analytical Paragraphs (AO1 + AO2 Only) • 11 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Reason 1 (AO1 + AO2)",
+                  "prompt": "Explain the first major reason or factor with exact names, dates, and causal impact tied to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Reason 2",
+                  "prompt": "Develop a second clear reason with equal factual depth and explicit impact."
+                },
+                {
+                  "letter": "3",
+                  "name": "Reason 3 (Zero AO3)",
+                  "prompt": "Complete a third developed point directly tied to the prompt wording (0 marks for AO3 reliability; stop at 11 mins; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central reason why... was... Specifically, ...",
+                "Second, ... was equally significant because...",
+                "Finally, ... reinforced this by..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "As a result",
+                "Consequently",
+                "Directly leading to"
+              ],
+              "vocab_bank": [
+                "Pact of Brundisium",
+                "Octavia Minor",
+                "Treaty of Tarentum",
+                "Alexander Helios & Cleopatra Selene",
+                "Parthian Campaign (36 BC)",
+                "Leucocome",
+                "Sextus Pompeius"
+              ]
+            }
           },
           {
             "id": "cleo_l8_q15",
@@ -10124,7 +11676,55 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Line of Argument Intro",
+                  "prompt": "Set out your argument in 2–3 sentences defining how you will weigh both the view and the prescribed ancient sources."
+                },
+                {
+                  "letter": "1",
+                  "name": "Case For + Prescribed Sources (AO3:10)",
+                  "prompt": "Support the view using exact AO1 facts AND compare at least two prescribed ancient sources from memory (weighing genre, purpose, and earlier eyewitness sources)."
+                },
+                {
+                  "letter": "2",
+                  "name": "Counter-Argument + Source Evaluation",
+                  "prompt": "Weigh rival factors or opposing evidence across both literary writers and archaeological sources (coins, reliefs, or inscriptions)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Verdict (0 SPaG)",
+                  "prompt": "Deliver a 3–4 sentence judgement weighing which ancient sources and historical arguments are most persuasive (10/20 marks are AO3; 0 SPaG; target 300–400 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To assess how far..., historians must weigh the testimony of... against...",
+                "Supporting the statement, ... records that... However, evaluating this source’s genre and purpose reveals...",
+                "By contrast, cross-checking... against contemporary coins, inscriptions, or rival writers suggests... Overall, ..."
+              ],
+              "connectives_label": "Source & Essay Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Yet evaluating genre and purpose",
+                "By contrast",
+                "Cross-checking against",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Pact of Brundisium",
+                "Octavia Minor",
+                "Treaty of Tarentum",
+                "Alexander Helios & Cleopatra Selene",
+                "Parthian Campaign (36 BC)",
+                "Leucocome",
+                "Sextus Pompeius"
+              ]
+            }
           }
         ]
       },
@@ -11248,7 +12848,44 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Exact Verified Facts",
+                  "prompt": "Give one crisp, accurate classical fact per available mark across parts (a)–(c)."
+                },
+                {
+                  "letter": "!",
+                  "name": "Stop Without Speculating",
+                  "prompt": "Adding a guessed wrong detail cancels an earned mark — stop cleanly once answered (target 25–55 words; 0 SPaG)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact classical fact]",
+                "(b) [Exact name, date, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Armenian Triumph (34 BC)",
+                "Donations of Alexandria",
+                "Regina Regum",
+                "Divorce of Octavia (32 BC)",
+                "Munatius Plancus",
+                "Vestal Virgins",
+                "Calvisius"
+              ]
+            }
           },
           {
             "id": "cleo_l9_q12",
@@ -11290,7 +12927,43 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2–3 Supported Inferences From Source A Only (Zero Reliability) • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I1",
+                  "name": "Visual Detail → Inference (AO3)",
+                  "prompt": "Identify a specific visual detail on Source A and infer what it tells historians rather than merely describing the image."
+                },
+                {
+                  "letter": "I2",
+                  "name": "Multiple Clues Across Artefact",
+                  "prompt": "Draw 1–2 additional inferences from inscriptions, symbols, or figures (pure AO3 Limb 1 — save reliability for Q8/13/18; target 75–100 words)."
+                }
+              ],
+              "sentence_starters": [
+                "One clear detail visible on Source A is... From this, historians can infer that...",
+                "Another significant feature on Source A is... which suggests that..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This suggests that",
+                "From this detail we learn",
+                "In addition",
+                "Which reveals"
+              ],
+              "vocab_bank": [
+                "Armenian Triumph (34 BC)",
+                "Donations of Alexandria",
+                "Regina Regum",
+                "Divorce of Octavia (32 BC)",
+                "Munatius Plancus",
+                "Vestal Virgins",
+                "Calvisius"
+              ]
+            }
           },
           {
             "id": "cleo_l9_q13",
@@ -11332,7 +13005,44 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 3 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 3 Booklet)",
+            "scaffolding": {
+              "acronym": "Strengths + Limitations (Genre/Date/Purpose + Cross-Check) + Verdict • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Visual Accuracy Strengths (AO3)",
+                  "prompt": "Explain what details on Source A accurately reflect contemporary rulers, propaganda, or events when cross-checked against prescribed sources."
+                },
+                {
+                  "letter": "2",
+                  "name": "Medium, Patron & Purpose Limits",
+                  "prompt": "Weigh how artistic medium, patron, date, and political purpose limit accuracy (zero reductive clichés), ending with a 1-sentence verdict (target 85–115 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Source A gives an accurate impression where it depicts... which aligns with ancient evidence because...",
+                "However, its accuracy is shaped by its medium and political purpose because...",
+                "Overall, Source A is partially/largely accurate for understanding..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Given the author’s purpose",
+                "However, this genre omits",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Armenian Triumph (34 BC)",
+                "Donations of Alexandria",
+                "Regina Regum",
+                "Divorce of Octavia (32 BC)",
+                "Munatius Plancus",
+                "Vestal Virgins",
+                "Calvisius"
+              ]
+            }
           },
           {
             "id": "cleo_l9_q14",
@@ -11366,7 +13076,49 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 3 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 3 Booklet)",
+            "scaffolding": {
+              "acronym": "3 Tight Analytical Paragraphs (AO1 + AO2 Only) • 11 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Reason 1 (AO1 + AO2)",
+                  "prompt": "Explain the first major reason or factor with exact names, dates, and causal impact tied to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Reason 2",
+                  "prompt": "Develop a second clear reason with equal factual depth and explicit impact."
+                },
+                {
+                  "letter": "3",
+                  "name": "Reason 3 (Zero AO3)",
+                  "prompt": "Complete a third developed point directly tied to the prompt wording (0 marks for AO3 reliability; stop at 11 mins; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central reason why... was... Specifically, ...",
+                "Second, ... was equally significant because...",
+                "Finally, ... reinforced this by..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "As a result",
+                "Consequently",
+                "Directly leading to"
+              ],
+              "vocab_bank": [
+                "Armenian Triumph (34 BC)",
+                "Donations of Alexandria",
+                "Regina Regum",
+                "Divorce of Octavia (32 BC)",
+                "Munatius Plancus",
+                "Vestal Virgins",
+                "Calvisius"
+              ]
+            }
           },
           {
             "id": "cleo_l9_q15",
@@ -11400,7 +13152,55 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Key Topic 3 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 11 (Key Topic 3 Booklet)",
+            "scaffolding": {
+              "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Line of Argument Intro",
+                  "prompt": "Set out your argument in 2–3 sentences defining how you will weigh both the view and the prescribed ancient sources."
+                },
+                {
+                  "letter": "1",
+                  "name": "Case For + Prescribed Sources (AO3:10)",
+                  "prompt": "Support the view using exact AO1 facts AND compare at least two prescribed ancient sources from memory (weighing genre, purpose, and earlier eyewitness sources)."
+                },
+                {
+                  "letter": "2",
+                  "name": "Counter-Argument + Source Evaluation",
+                  "prompt": "Weigh rival factors or opposing evidence across both literary writers and archaeological sources (coins, reliefs, or inscriptions)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Verdict (0 SPaG)",
+                  "prompt": "Deliver a 3–4 sentence judgement weighing which ancient sources and historical arguments are most persuasive (10/20 marks are AO3; 0 SPaG; target 300–400 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To assess how far..., historians must weigh the testimony of... against...",
+                "Supporting the statement, ... records that... However, evaluating this source’s genre and purpose reveals...",
+                "By contrast, cross-checking... against contemporary coins, inscriptions, or rival writers suggests... Overall, ..."
+              ],
+              "connectives_label": "Source & Essay Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Yet evaluating genre and purpose",
+                "By contrast",
+                "Cross-checking against",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Armenian Triumph (34 BC)",
+                "Donations of Alexandria",
+                "Regina Regum",
+                "Divorce of Octavia (32 BC)",
+                "Munatius Plancus",
+                "Vestal Virgins",
+                "Calvisius"
+              ]
+            }
           }
         ]
       },
@@ -12465,7 +14265,44 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 4 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 4 Booklet)",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Exact Verified Facts",
+                  "prompt": "Give one crisp, accurate classical fact per available mark across parts (a)–(c)."
+                },
+                {
+                  "letter": "!",
+                  "name": "Stop Without Speculating",
+                  "prompt": "Adding a guessed wrong detail cancels an earned mark — stop cleanly once answered (target 25–55 words; 0 SPaG)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact classical fact]",
+                "(b) [Exact name, date, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Oath of Italy",
+                "Marcus Agrippa",
+                "Methone",
+                "Ambracian Gulf",
+                "Domitius Ahenobarbus",
+                "Canidius Crassus",
+                "Liburnians"
+              ]
+            }
           },
           {
             "id": "cleo_l10_q12",
@@ -12509,7 +14346,43 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2–3 Supported Inferences From Passage A Only (Zero Reliability) • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I1",
+                  "name": "Quote → Inference (AO3)",
+                  "prompt": "Lift a short direct quote from Passage A and explain what historical inference historians draw from it."
+                },
+                {
+                  "letter": "I2",
+                  "name": "Multiple Parts of Passage",
+                  "prompt": "Draw 1–2 further inferences from other parts of Passage A (pure AO3 Limb 1 — do not evaluate reliability here; target 75–100 words)."
+                }
+              ],
+              "sentence_starters": [
+                "From Passage A, the phrase \"...\" reveals that...",
+                "Further on, Passage A states \"...\" which suggests that..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This suggests that",
+                "From this detail we learn",
+                "In addition",
+                "Which reveals"
+              ],
+              "vocab_bank": [
+                "Oath of Italy",
+                "Marcus Agrippa",
+                "Methone",
+                "Ambracian Gulf",
+                "Domitius Ahenobarbus",
+                "Canidius Crassus",
+                "Liburnians"
+              ]
+            }
           },
           {
             "id": "cleo_l10_q13",
@@ -12553,7 +14426,44 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Strengths + Limitations (Genre/Date/Purpose + Cross-Check) + Verdict • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Accuracy Strengths (AO3)",
+                  "prompt": "Quote specific claims in Passage A and verify what is accurate by cross-checking against prescribed ancient evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Genre, Purpose & Sources Limits",
+                  "prompt": "Weigh how the writer’s genre, date, purpose, and earlier sources shape reliability (never dismiss an author simply for \"not being there\"), ending with a 1-sentence verdict (target 85–115 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Passage A is accurate in claiming \"...\" because other prescribed evidence confirms...",
+                "However, the author’s genre, purpose, and selection of sources limit reliability because...",
+                "Overall, Passage A gives a partially/largely accurate account because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Given the author’s purpose",
+                "However, this genre omits",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Oath of Italy",
+                "Marcus Agrippa",
+                "Methone",
+                "Ambracian Gulf",
+                "Domitius Ahenobarbus",
+                "Canidius Crassus",
+                "Liburnians"
+              ]
+            }
           },
           {
             "id": "cleo_l10_q14",
@@ -12587,7 +14497,49 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 4 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 4 Booklet)",
+            "scaffolding": {
+              "acronym": "3 Tight Analytical Paragraphs (AO1 + AO2 Only) • 11 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Reason 1 (AO1 + AO2)",
+                  "prompt": "Explain the first major reason or factor with exact names, dates, and causal impact tied to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Reason 2",
+                  "prompt": "Develop a second clear reason with equal factual depth and explicit impact."
+                },
+                {
+                  "letter": "3",
+                  "name": "Reason 3 (Zero AO3)",
+                  "prompt": "Complete a third developed point directly tied to the prompt wording (0 marks for AO3 reliability; stop at 11 mins; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central reason why... was... Specifically, ...",
+                "Second, ... was equally significant because...",
+                "Finally, ... reinforced this by..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "As a result",
+                "Consequently",
+                "Directly leading to"
+              ],
+              "vocab_bank": [
+                "Oath of Italy",
+                "Marcus Agrippa",
+                "Methone",
+                "Ambracian Gulf",
+                "Domitius Ahenobarbus",
+                "Canidius Crassus",
+                "Liburnians"
+              ]
+            }
           },
           {
             "id": "cleo_l10_q15",
@@ -12621,7 +14573,55 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet"
+            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "scaffolding": {
+              "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Line of Argument Intro",
+                  "prompt": "Set out your argument in 2–3 sentences defining how you will weigh both the view and the prescribed ancient sources."
+                },
+                {
+                  "letter": "1",
+                  "name": "Case For + Prescribed Sources (AO3:10)",
+                  "prompt": "Support the view using exact AO1 facts AND compare at least two prescribed ancient sources from memory (weighing genre, purpose, and earlier eyewitness sources)."
+                },
+                {
+                  "letter": "2",
+                  "name": "Counter-Argument + Source Evaluation",
+                  "prompt": "Weigh rival factors or opposing evidence across both literary writers and archaeological sources (coins, reliefs, or inscriptions)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Verdict (0 SPaG)",
+                  "prompt": "Deliver a 3–4 sentence judgement weighing which ancient sources and historical arguments are most persuasive (10/20 marks are AO3; 0 SPaG; target 300–400 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To assess how far..., historians must weigh the testimony of... against...",
+                "Supporting the statement, ... records that... However, evaluating this source’s genre and purpose reveals...",
+                "By contrast, cross-checking... against contemporary coins, inscriptions, or rival writers suggests... Overall, ..."
+              ],
+              "connectives_label": "Source & Essay Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Yet evaluating genre and purpose",
+                "By contrast",
+                "Cross-checking against",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Oath of Italy",
+                "Marcus Agrippa",
+                "Methone",
+                "Ambracian Gulf",
+                "Domitius Ahenobarbus",
+                "Canidius Crassus",
+                "Liburnians"
+              ]
+            }
           }
         ]
       },
@@ -13720,7 +15720,44 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Exact Verified Facts",
+                  "prompt": "Give one crisp, accurate classical fact per available mark across parts (a)–(c)."
+                },
+                {
+                  "letter": "!",
+                  "name": "Stop Without Speculating",
+                  "prompt": "Adding a guessed wrong detail cancels an earned mark — stop cleanly once answered (target 25–55 words; 0 SPaG)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact classical fact]",
+                "(b) [Exact name, date, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "2 September 31 BC",
+                "Publicola",
+                "Breakout Hypothesis",
+                "Shield of Aeneas",
+                "Actian Apollo",
+                "Anubis",
+                "Triple Triumph (29 BC)"
+              ]
+            }
           },
           {
             "id": "cleo_l11_q12",
@@ -13764,7 +15801,43 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 4 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 4 Booklet)",
+            "scaffolding": {
+              "acronym": "2–3 Supported Inferences From Passage A Only (Zero Reliability) • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I1",
+                  "name": "Quote → Inference (AO3)",
+                  "prompt": "Lift a short direct quote from Passage A and explain what historical inference historians draw from it."
+                },
+                {
+                  "letter": "I2",
+                  "name": "Multiple Parts of Passage",
+                  "prompt": "Draw 1–2 further inferences from other parts of Passage A (pure AO3 Limb 1 — do not evaluate reliability here; target 75–100 words)."
+                }
+              ],
+              "sentence_starters": [
+                "From Passage A, the phrase \"...\" reveals that...",
+                "Further on, Passage A states \"...\" which suggests that..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This suggests that",
+                "From this detail we learn",
+                "In addition",
+                "Which reveals"
+              ],
+              "vocab_bank": [
+                "2 September 31 BC",
+                "Publicola",
+                "Breakout Hypothesis",
+                "Shield of Aeneas",
+                "Actian Apollo",
+                "Anubis",
+                "Triple Triumph (29 BC)"
+              ]
+            }
           },
           {
             "id": "cleo_l11_q13",
@@ -13808,7 +15881,44 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 4 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 4 Booklet)",
+            "scaffolding": {
+              "acronym": "Strengths + Limitations (Genre/Date/Purpose + Cross-Check) + Verdict • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Accuracy Strengths (AO3)",
+                  "prompt": "Quote specific claims in Passage A and verify what is accurate by cross-checking against prescribed ancient evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Genre, Purpose & Sources Limits",
+                  "prompt": "Weigh how the writer’s genre, date, purpose, and earlier sources shape reliability (never dismiss an author simply for \"not being there\"), ending with a 1-sentence verdict (target 85–115 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Passage A is accurate in claiming \"...\" because other prescribed evidence confirms...",
+                "However, the author’s genre, purpose, and selection of sources limit reliability because...",
+                "Overall, Passage A gives a partially/largely accurate account because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Given the author’s purpose",
+                "However, this genre omits",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "2 September 31 BC",
+                "Publicola",
+                "Breakout Hypothesis",
+                "Shield of Aeneas",
+                "Actian Apollo",
+                "Anubis",
+                "Triple Triumph (29 BC)"
+              ]
+            }
           },
           {
             "id": "cleo_l11_q14",
@@ -13842,7 +15952,49 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "3 Tight Analytical Paragraphs (AO1 + AO2 Only) • 11 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Reason 1 (AO1 + AO2)",
+                  "prompt": "Explain the first major reason or factor with exact names, dates, and causal impact tied to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Reason 2",
+                  "prompt": "Develop a second clear reason with equal factual depth and explicit impact."
+                },
+                {
+                  "letter": "3",
+                  "name": "Reason 3 (Zero AO3)",
+                  "prompt": "Complete a third developed point directly tied to the prompt wording (0 marks for AO3 reliability; stop at 11 mins; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central reason why... was... Specifically, ...",
+                "Second, ... was equally significant because...",
+                "Finally, ... reinforced this by..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "As a result",
+                "Consequently",
+                "Directly leading to"
+              ],
+              "vocab_bank": [
+                "2 September 31 BC",
+                "Publicola",
+                "Breakout Hypothesis",
+                "Shield of Aeneas",
+                "Actian Apollo",
+                "Anubis",
+                "Triple Triumph (29 BC)"
+              ]
+            }
           },
           {
             "id": "cleo_l11_q15",
@@ -13877,7 +16029,55 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Line of Argument Intro",
+                  "prompt": "Set out your argument in 2–3 sentences defining how you will weigh both the view and the prescribed ancient sources."
+                },
+                {
+                  "letter": "1",
+                  "name": "Case For + Prescribed Sources (AO3:10)",
+                  "prompt": "Support the view using exact AO1 facts AND compare at least two prescribed ancient sources from memory (weighing genre, purpose, and earlier eyewitness sources)."
+                },
+                {
+                  "letter": "2",
+                  "name": "Counter-Argument + Source Evaluation",
+                  "prompt": "Weigh rival factors or opposing evidence across both literary writers and archaeological sources (coins, reliefs, or inscriptions)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Verdict (0 SPaG)",
+                  "prompt": "Deliver a 3–4 sentence judgement weighing which ancient sources and historical arguments are most persuasive (10/20 marks are AO3; 0 SPaG; target 300–400 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To assess how far..., historians must weigh the testimony of... against...",
+                "Supporting the statement, ... records that... However, evaluating this source’s genre and purpose reveals...",
+                "By contrast, cross-checking... against contemporary coins, inscriptions, or rival writers suggests... Overall, ..."
+              ],
+              "connectives_label": "Source & Essay Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Yet evaluating genre and purpose",
+                "By contrast",
+                "Cross-checking against",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "2 September 31 BC",
+                "Publicola",
+                "Breakout Hypothesis",
+                "Shield of Aeneas",
+                "Actian Apollo",
+                "Anubis",
+                "Triple Triumph (29 BC)"
+              ]
+            }
           }
         ]
       },
@@ -14979,7 +17179,44 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Exact Verified Facts",
+                  "prompt": "Give one crisp, accurate classical fact per available mark across parts (a)–(c)."
+                },
+                {
+                  "letter": "!",
+                  "name": "Stop Without Speculating",
+                  "prompt": "Adding a guessed wrong detail cancels an earned mark — stop cleanly once answered (target 25–55 words; 0 SPaG)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact classical fact]",
+                "(b) [Exact name, date, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Companions in Death",
+                "Mausoleum",
+                "Gaius Proculeius",
+                "Cornelius Dolabella",
+                "Asp (Uraeus Cobra)",
+                "Areius of Alexandria",
+                "Aegypto Capta"
+              ]
+            }
           },
           {
             "id": "cleo_l12_q12",
@@ -15023,7 +17260,43 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2–3 Supported Inferences From Passage A Only (Zero Reliability) • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I1",
+                  "name": "Quote → Inference (AO3)",
+                  "prompt": "Lift a short direct quote from Passage A and explain what historical inference historians draw from it."
+                },
+                {
+                  "letter": "I2",
+                  "name": "Multiple Parts of Passage",
+                  "prompt": "Draw 1–2 further inferences from other parts of Passage A (pure AO3 Limb 1 — do not evaluate reliability here; target 75–100 words)."
+                }
+              ],
+              "sentence_starters": [
+                "From Passage A, the phrase \"...\" reveals that...",
+                "Further on, Passage A states \"...\" which suggests that..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This suggests that",
+                "From this detail we learn",
+                "In addition",
+                "Which reveals"
+              ],
+              "vocab_bank": [
+                "Companions in Death",
+                "Mausoleum",
+                "Gaius Proculeius",
+                "Cornelius Dolabella",
+                "Asp (Uraeus Cobra)",
+                "Areius of Alexandria",
+                "Aegypto Capta"
+              ]
+            }
           },
           {
             "id": "cleo_l12_q13",
@@ -15067,7 +17340,44 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 4 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 4 Booklet)",
+            "scaffolding": {
+              "acronym": "Strengths + Limitations (Genre/Date/Purpose + Cross-Check) + Verdict • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Accuracy Strengths (AO3)",
+                  "prompt": "Quote specific claims in Passage A and verify what is accurate by cross-checking against prescribed ancient evidence."
+                },
+                {
+                  "letter": "2",
+                  "name": "Genre, Purpose & Sources Limits",
+                  "prompt": "Weigh how the writer’s genre, date, purpose, and earlier sources shape reliability (never dismiss an author simply for \"not being there\"), ending with a 1-sentence verdict (target 85–115 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Passage A is accurate in claiming \"...\" because other prescribed evidence confirms...",
+                "However, the author’s genre, purpose, and selection of sources limit reliability because...",
+                "Overall, Passage A gives a partially/largely accurate account because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Given the author’s purpose",
+                "However, this genre omits",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Companions in Death",
+                "Mausoleum",
+                "Gaius Proculeius",
+                "Cornelius Dolabella",
+                "Asp (Uraeus Cobra)",
+                "Areius of Alexandria",
+                "Aegypto Capta"
+              ]
+            }
           },
           {
             "id": "cleo_l12_q14",
@@ -15101,7 +17411,49 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 4 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 4 Booklet)",
+            "scaffolding": {
+              "acronym": "3 Tight Analytical Paragraphs (AO1 + AO2 Only) • 11 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Reason 1 (AO1 + AO2)",
+                  "prompt": "Explain the first major reason or factor with exact names, dates, and causal impact tied to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Reason 2",
+                  "prompt": "Develop a second clear reason with equal factual depth and explicit impact."
+                },
+                {
+                  "letter": "3",
+                  "name": "Reason 3 (Zero AO3)",
+                  "prompt": "Complete a third developed point directly tied to the prompt wording (0 marks for AO3 reliability; stop at 11 mins; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central reason why... was... Specifically, ...",
+                "Second, ... was equally significant because...",
+                "Finally, ... reinforced this by..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "As a result",
+                "Consequently",
+                "Directly leading to"
+              ],
+              "vocab_bank": [
+                "Companions in Death",
+                "Mausoleum",
+                "Gaius Proculeius",
+                "Cornelius Dolabella",
+                "Asp (Uraeus Cobra)",
+                "Areius of Alexandria",
+                "Aegypto Capta"
+              ]
+            }
           },
           {
             "id": "cleo_l12_q15",
@@ -15135,7 +17487,55 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Key Topic 4 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 11 (Key Topic 4 Booklet)",
+            "scaffolding": {
+              "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Line of Argument Intro",
+                  "prompt": "Set out your argument in 2–3 sentences defining how you will weigh both the view and the prescribed ancient sources."
+                },
+                {
+                  "letter": "1",
+                  "name": "Case For + Prescribed Sources (AO3:10)",
+                  "prompt": "Support the view using exact AO1 facts AND compare at least two prescribed ancient sources from memory (weighing genre, purpose, and earlier eyewitness sources)."
+                },
+                {
+                  "letter": "2",
+                  "name": "Counter-Argument + Source Evaluation",
+                  "prompt": "Weigh rival factors or opposing evidence across both literary writers and archaeological sources (coins, reliefs, or inscriptions)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Verdict (0 SPaG)",
+                  "prompt": "Deliver a 3–4 sentence judgement weighing which ancient sources and historical arguments are most persuasive (10/20 marks are AO3; 0 SPaG; target 300–400 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To assess how far..., historians must weigh the testimony of... against...",
+                "Supporting the statement, ... records that... However, evaluating this source’s genre and purpose reveals...",
+                "By contrast, cross-checking... against contemporary coins, inscriptions, or rival writers suggests... Overall, ..."
+              ],
+              "connectives_label": "Source & Essay Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "Yet evaluating genre and purpose",
+                "By contrast",
+                "Cross-checking against",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Companions in Death",
+                "Mausoleum",
+                "Gaius Proculeius",
+                "Cornelius Dolabella",
+                "Asp (Uraeus Cobra)",
+                "Areius of Alexandria",
+                "Aegypto Capta"
+              ]
+            }
           }
         ]
       },

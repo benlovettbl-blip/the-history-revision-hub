@@ -5975,6 +5975,34 @@
                 "text": "<p>One consequence of the Long and Novikov telegrams in 1946 was a sharp hardening of mutual superpower distrust that ended wartime cooperation. Kennan’s Long Telegram (February 1946) convinced President Truman that the USSR sought to destroy rival capitalist power and had to be met with firm containment, while Novikov’s September 1946 telegram convinced Stalin that America sought \"world supremacy\", accelerating Moscow’s creation of Eastern European satellite states.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence with concrete factual precision."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of the Long and Novikov telegrams (1946), explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the Long and Novikov telegrams (1946) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "De-Stalinisation",
+                "ÁVH",
+                "Imre Nagy",
+                "Operation Whirlwind",
+                "János Kádár",
+                "Suez Crisis"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
@@ -6010,41 +6038,97 @@
                 "text": "<p>One consequence of establishing Cominform (September 1947) and Comecon (January 1949) was the strict political and economic binding of Eastern Europe’s satellite states to Moscow. Stalin used Cominform to enforce ideological obedience—expelling Tito’s independent Yugoslavia in 1948—while Comecon barred satellite governments from accepting American Marshall Aid and redirected their trade exclusively around Soviet industrial priorities.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence with concrete factual precision."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of Cominform (1947) and Comecon (1949), explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of Cominform (1947) and Comecon (1949) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "De-Stalinisation",
+                "ÁVH",
+                "Imre Nagy",
+                "Operation Whirlwind",
+                "János Kádár",
+                "Suez Crisis"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
-            "tariff": "8 marks (2 × 4m)",
-            "marks": 8,
+            "tariff": "4 Marks (5 Mins)",
+            "marks": 4,
             "qCode": "Q1 (Mini-Mock)",
             "type": "4-mark",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
-            "question": "Explain two consequences of the formation of the Warsaw Pact (1955). [8 marks]",
-            "model": "<p>One consequence of the formation of the Warsaw Pact in May 1955 was the permanent division of Europe into two armed military blocs facing each other across the Iron Curtain. Formed in direct response to West Germany joining NATO, the treaty placed the armed forces of seven Eastern European satellite states under unified Soviet military command, increasing tension and accelerating the conventional and nuclear arms race.</p><p>A second consequence was that the Warsaw Pact gave Moscow a legal and military mechanism to enforce Communist control inside Eastern Europe itself. When Hungarian Prime Minister Imre Nagy announced on 1 November 1956 that Hungary would withdraw from the Warsaw Pact and become neutral, Khrushchev used the alliance’s strategic security to justify sending over 1,000 tanks into Budapest on 4 November to crush the uprising.</p>",
+            "question": "Explain one consequence of the formation of the Warsaw Pact (1955). [4 marks]",
+            "model": "<p>One consequence of forming the Warsaw Pact in May 1955 was permanently dividing Europe into two rival armed military blocs across the Iron Curtain. Created directly after West Germany joined NATO, the treaty placed seven Eastern European satellite armies under unified Soviet command. This meant Cold War rivalry became militarised, intensifying nuclear and conventional arms races across central Europe.</p>",
             "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Simple Consequence",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom",
+                "text": "<p>One consequence was that Europe became permanently split into two rival military alliances facing each other.</p>",
+                "verdict": "AO1/AO2 Level 1 (1/4). States one generalised consequence without specific detail or causal link."
+              },
               "tier_2m": {
-                "title": "2/8 Assertion",
-                "score": "2 / 8 Marks",
-                "level": "Level 1 Bottom (Two Assertions)",
-                "text": "<p>One consequence of the Warsaw Pact in 1955 was that the Soviet Union and Eastern Europe formed a military alliance against NATO.</p><p>A second consequence was that Moscow could send troops into Eastern European countries to keep them Communist.</p>",
-                "verdict": "AO2 Level 1 (2/8). Two valid general consequences without specific dates, member states, or examples."
+                "title": "2/4 Supported Statement",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top",
+                "text": "<p>One consequence of forming the Warsaw Pact in 1955 was that seven Eastern European countries joined a military alliance led by Moscow in direct response to West Germany joining NATO.</p>",
+                "verdict": "AO1/AO2 Level 1–2 (2/4). Accurate factual detail, though the explicit causal link needs sharper explanation."
               },
               "tier_4m": {
-                "title": "4/8 Basic Knowledge",
-                "score": "4 / 8 Marks",
-                "level": "Level 1 Top (Supported Statements)",
-                "text": "<p>One consequence of forming the Warsaw Pact in May 1955 was that the USSR and seven Eastern European satellite states joined under unified Soviet military command after West Germany entered NATO.</p><p>A second consequence was that Khrushchev used the Warsaw Pact in November 1956 to justify sending tanks into Hungary when Prime Minister Imre Nagy tried to leave the alliance.</p>",
-                "verdict": "AO2 Level 1 / AO1 Level 1 (4/8). Accurate knowledge on both consequences (May 1955, seven states, West Germany, Hungary 1956), though causal explanation of wider impact is brief."
-              },
-              "tier_8m": {
-                "title": "8/8 Grade 9 Exam ★",
-                "score": "8 / 8 Marks",
-                "level": "Two Developed Consequences (4+4m)",
+                "title": "4/4 Developed Consequence ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Full Marks",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One consequence of the formation of the Warsaw Pact in May 1955 was the permanent division of Europe into two armed military blocs facing each other across the Iron Curtain. Formed in direct response to West Germany joining NATO, the treaty placed the armed forces of seven Eastern European satellite states under unified Soviet military command, increasing tension and accelerating the conventional and nuclear arms race.</p><p>A second consequence was that the Warsaw Pact gave Moscow a legal and military mechanism to enforce Communist control inside Eastern Europe itself. When Hungarian Prime Minister Imre Nagy announced on 1 November 1956 that Hungary would withdraw from the Warsaw Pact and become neutral, Khrushchev used the alliance’s strategic security to justify sending over 1,000 tanks into Budapest on 4 November to crush the uprising.</p>",
-                "verdict": "AO1/AO2 (8/8 marks). Two distinct, factually supported consequences."
+                "text": "<p>One consequence of forming the Warsaw Pact in May 1955 was permanently dividing Europe into two rival armed military blocs across the Iron Curtain. Created directly after West Germany joined NATO, the treaty placed seven Eastern European satellite armies under unified Soviet command. This meant Cold War rivalry became militarised, intensifying nuclear and conventional arms races across central Europe.</p>",
+                "verdict": "AO1/AO2 Level 2 (4/4). One clear consequence explained with explicit causal link and precise factual knowledge."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of the formation of the Warsaw Pact (1955), explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the formation of the Warsaw Pact (1955) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "De-Stalinisation",
+                "ÁVH",
+                "Imre Nagy",
+                "Operation Whirlwind",
+                "János Kádár",
+                "Suez Crisis"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           }
         ]
@@ -12258,6 +12342,35 @@
                 "text": "<p>One consequence of Khrushchev’s November 1958 Berlin ultimatum was a three-year series of high-stakes superpower summit meetings between 1959 and 1961. Because neither Eisenhower nor Khrushchev wanted nuclear war over West Berlin, foreign ministers met at Geneva (May 1959) and the two leaders met personally at Camp David (September 1959), where Khrushchev temporarily withdrew his six-month deadline ahead of the 1960 Paris and 1961 Vienna summits.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence with concrete factual precision."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of Khrushchev’s Berlin ultimatum (1958), explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of Khrushchev’s Berlin ultimatum (1958) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Passive Resistance",
+                "Jan Palach",
+                "Moscow Protocol",
+                "Gustáv Husák",
+                "Normalisation",
+                "Brezhnev Doctrine",
+                "Eurocommunism"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
@@ -12293,41 +12406,99 @@
                 "text": "<p>One consequence of Kennedy’s June 1963 visit to West Berlin was a major Cold War propaganda triumph for the West alongside reassurance for West Berliners. Addressing hundreds of thousands of cheering citizens with the words \"Ich bin ein Berliner\", Kennedy contrasted democratic freedom with a Communist system that had to build a concrete wall to keep its own people in, reaffirming that the USA would permanently defend West Berlin.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence with concrete factual precision."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of Kennedy’s visit to West Berlin in 1963, explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of Kennedy’s visit to West Berlin in 1963 was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Passive Resistance",
+                "Jan Palach",
+                "Moscow Protocol",
+                "Gustáv Husák",
+                "Normalisation",
+                "Brezhnev Doctrine",
+                "Eurocommunism"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
-            "tariff": "8 marks (2 × 4m)",
-            "marks": 8,
+            "tariff": "4 Marks (5 Mins)",
+            "marks": 4,
             "qCode": "Q1 (Mini-Mock)",
             "type": "4-mark",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
-            "question": "Explain two consequences of the construction of the Berlin Wall in 1961. [8 marks]",
-            "model": "<p>One consequence of the construction of the Berlin Wall from 13 August 1961 was an immediate end to East Germany’s crippling refugee \"brain drain\" at terrible human cost. By sealing the 43km border through Berlin with barbed wire, concrete slabs, watchtowers, and armed guards, the GDR stopped the exodus that had cost nearly three million citizens since 1949, stabilising East Germany’s economy while splitting families and killing over 130 escapees.</p><p>A second consequence was that the Wall paradoxically reduced the immediate danger of superpower war over Berlin while handing the West a lasting propaganda victory. As President Kennedy remarked that \"a wall is a hell of a lot better than a war\", Khrushchev abandoned his ultimatum to expel Western troops from West Berlin, while Kennedy’s June 1963 speech used the Wall worldwide as proof of Communist failure.</p>",
+            "question": "Explain one consequence of the construction of the Berlin Wall (1961). [4 marks]",
+            "model": "<p>One consequence of building the Berlin Wall from August 1961 was abruptly ending East Germany’s crippling refugee exodus at severe human cost. Sealing the 43km Berlin border with concrete slabs, barbed wire, and armed watchtowers stopped the drain of nearly three million East Germans since 1949. This meant Walter Ulbricht’s Communist economy stabilised while dividing families and killing over 130 escapees.</p>",
             "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Simple Consequence",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom",
+                "text": "<p>One consequence was that skilled East German workers could no longer escape easily into West Berlin.</p>",
+                "verdict": "AO1/AO2 Level 1 (1/4). States one generalised consequence without specific detail or causal link."
+              },
               "tier_2m": {
-                "title": "2/8 Assertion",
-                "score": "2 / 8 Marks",
-                "level": "Level 1 Bottom (Two Assertions)",
-                "text": "<p>One consequence of building the Berlin Wall in 1961 was that East Germans could no longer escape easily into West Berlin.</p><p>A second consequence was that the Wall reduced the chance of the USA and USSR fighting a war over Berlin.</p>",
-                "verdict": "AO2 Level 1 (2/8). Two valid general consequences without specific facts, numbers, or leaders."
+                "title": "2/4 Supported Statement",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top",
+                "text": "<p>One consequence of building the Berlin Wall from August 1961 was sealing off East Berlin with concrete walls and guards, stopping the massive refugee exodus of skilled workers into West Germany.</p>",
+                "verdict": "AO1/AO2 Level 1–2 (2/4). Accurate factual detail, though the explicit causal link needs sharper explanation."
               },
               "tier_4m": {
-                "title": "4/8 Basic Knowledge",
-                "score": "4 / 8 Marks",
-                "level": "Level 1 Top (Supported Statements)",
-                "text": "<p>One consequence of building the Berlin Wall from 13 August 1961 was that East German troops sealed the border, stopping the refugee brain drain of nearly three million citizens under Walter Ulbricht.</p><p>A second consequence was that Khrushchev dropped his 1958 Berlin ultimatum after Checkpoint Charlie, while President Kennedy later gave his 1963 \"Ich bin ein Berliner\" speech.</p>",
-                "verdict": "AO2 Level 1 / AO1 Level 1 (4/8). Accurate knowledge on both consequences, though causal explanation of long-term stability vs propaganda is brief."
-              },
-              "tier_8m": {
-                "title": "8/8 Grade 9 Exam ★",
-                "score": "8 / 8 Marks",
-                "level": "Two Developed Consequences (4+4m)",
+                "title": "4/4 Developed Consequence ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Full Marks",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One consequence of the construction of the Berlin Wall from 13 August 1961 was an immediate end to East Germany’s crippling refugee \"brain drain\" at terrible human cost. By sealing the 43km border through Berlin with barbed wire, concrete slabs, watchtowers, and armed guards, the GDR stopped the exodus that had cost nearly three million citizens since 1949, stabilising East Germany’s economy while splitting families and killing over 130 escapees.</p><p>A second consequence was that the Wall paradoxically reduced the immediate danger of superpower war over Berlin while handing the West a lasting propaganda victory. As President Kennedy remarked that \"a wall is a hell of a lot better than a war\", Khrushchev abandoned his ultimatum to expel Western troops from West Berlin, while Kennedy’s June 1963 speech used the Wall worldwide as proof of Communist failure.</p>",
-                "verdict": "AO1/AO2 (8/8 marks). Two distinct, factually supported consequences."
+                "text": "<p>One consequence of building the Berlin Wall from August 1961 was abruptly ending East Germany’s crippling refugee exodus at severe human cost. Sealing the 43km Berlin border with concrete slabs, barbed wire, and armed watchtowers stopped the drain of nearly three million East Germans since 1949. This meant Walter Ulbricht’s Communist economy stabilised while dividing families and killing over 130 escapees.</p>",
+                "verdict": "AO1/AO2 Level 2 (4/4). One clear consequence explained with explicit causal link and precise factual knowledge."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of the construction of the Berlin Wall (1961), explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the construction of the Berlin Wall (1961) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Passive Resistance",
+                "Jan Palach",
+                "Moscow Protocol",
+                "Gustáv Husák",
+                "Normalisation",
+                "Brezhnev Doctrine",
+                "Eurocommunism"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
@@ -12367,6 +12538,37 @@
                 "text": "<p>Following Fidel Castro’s overthrow of US-backed dictator Batista in the January 1959 Cuban Revolution, Castro nationalised American-owned land and sugar refineries, prompting President Eisenhower to impose a sugar embargo and sever diplomatic ties. Pushed toward Moscow for Soviet oil, trade, and weapons, Castro defeated 1,400 CIA-trained Cuban exiles at the Bay of Pigs in April 1961—humiliating President Kennedy and leading Castro to declare Cuba Communist and request Soviet military protection.</p><p>To deter a full-scale US invasion and counter American Jupiter missiles in Turkey, Nikita Khrushchev secretly shipped medium-range nuclear missiles to Cuba in 1962. When an American U-2 spy plane photographed the launch sites on 14 October 1962, triggering the Cuban Missile Crisis, Kennedy convened ExComm and announced a 500-mile US naval quarantine on 22 October while placing US nuclear forces on DEFCON 2; at the brink of war on 24 October, Soviet ships turned back before the blockade line.</p><p>Following urgent back-channel diplomacy between Robert Kennedy and Soviet Ambassador Dobrynin alongside Khrushchev’s two letters, Khrushchev agreed on 28 October 1962 to dismantle and withdraw all Soviet missiles from Cuba. In return, Kennedy publicly pledged not to invade Cuba and secretly agreed to remove US Jupiter missiles from Turkey, leading directly to the 1963 Moscow–Washington \"hotline\" and Limited Test Ban Treaty.</p>",
                 "verdict": "AO1/AO2 (8/8 marks). Analytical narrative sequencing trigger, process, and consequence with own knowledge."
               }
+            },
+            "examiner_tip": "Paper 2P Q2 (8 marks): Write three chronological stages analysing superpower relations over Cuba in the years 1959–62, using causal link words (\"this led to\", \"as a result\") to show how each step caused the next.",
+            "scaffolding": {
+              "acronym": "Beginning Trigger → Escalation → Outcome (Chronological Causal Chain) • 12 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "At the start, tensions over superpower relations over Cuba in the years 1959–62 began when...",
+                "This led directly to...",
+                "As a result, the crisis reached its climax / concluded when..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This led to",
+                "Consequently",
+                "Triggered by",
+                "As a result",
+                "Meanwhile"
+              ],
+              "vocab_bank": [
+                "Passive Resistance",
+                "Jan Palach",
+                "Moscow Protocol",
+                "Gustáv Husák",
+                "Normalisation",
+                "Brezhnev Doctrine",
+                "Eurocommunism"
+              ],
+              "steps": [
+                "Sequence 3 clear chronological phases in strict order.",
+                "Use explicit causal link phrases between stages so every event drives the next."
+              ]
             }
           }
         ]
@@ -18601,6 +18803,35 @@
                 "text": "<p>One consequence of SALT 1 in May 1972 was the first formal superpower cap on strategic nuclear launchers alongside major symbolic momentum for détente. By restricting both the USA and USSR to two Anti-Ballistic Missile (ABM) sites each and freezing ICBM and submarine launcher numbers for five years, Nixon and Brezhnev slowed the strategic arms race and paved the way for reciprocal Moscow–Washington summits (though MIRV warheads remained unrestricted).</p>",
                 "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence with concrete factual precision."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of SALT 1 (1972), explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of SALT 1 (1972) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Sinatra Doctrine",
+                "Solidarity",
+                "Velvet Revolution",
+                "German Reunification",
+                "Gang of Eight",
+                "Boris Yeltsin",
+                "Commonwealth of Independent States"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
@@ -18611,7 +18842,7 @@
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT3 Exam Workout (p. 13)",
             "workbook_source": "capstone",
-            "question": "Explain one consequence of the Olympic boycotts (1980 and 1984). [4 marks]",
+            "question": "Explain one consequence of the Olympic boycotts of 1980 and 1984. [4 marks]",
             "model": "<p>One consequence of the 1980 Moscow and 1984 Los Angeles Olympic boycotts was the public politicisation of global sport that symbolised the deep freeze of the \"Second Cold War\". After the USA led over 60 nations in boycotting the 1980 Moscow Games over the Soviet invasion of Afghanistan—denying Moscow a global propaganda showcase—the USSR led 14 Eastern Bloc states in a retaliatory boycott of the 1984 Los Angeles Olympics, underscoring collapsed superpower diplomacy.</p>",
             "model_tiers": {
               "tier_1m": {
@@ -18636,41 +18867,99 @@
                 "text": "<p>One consequence of the 1980 Moscow and 1984 Los Angeles Olympic boycotts was the public politicisation of global sport that symbolised the deep freeze of the \"Second Cold War\". After the USA led over 60 nations in boycotting the 1980 Moscow Games over the Soviet invasion of Afghanistan—denying Moscow a global propaganda showcase—the USSR led 14 Eastern Bloc states in a retaliatory boycott of the 1984 Los Angeles Olympics, underscoring collapsed superpower diplomacy.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence with concrete factual precision."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of the Olympic boycotts (1980 and 1984), explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the Olympic boycotts (1980 and 1984) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Sinatra Doctrine",
+                "Solidarity",
+                "Velvet Revolution",
+                "German Reunification",
+                "Gang of Eight",
+                "Boris Yeltsin",
+                "Commonwealth of Independent States"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
-            "tariff": "8 marks (2 × 4m)",
-            "marks": 8,
+            "tariff": "4 Marks (5 Mins)",
+            "marks": 4,
             "qCode": "Q1 (Mini-Mock)",
             "type": "4-mark",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
-            "question": "Explain two consequences of the Soviet invasion of Afghanistan (1979). [8 marks]",
-            "model": "<p>One consequence of the Soviet invasion of Afghanistan in December 1979 was the immediate collapse of 1970s détente and severe American diplomatic and economic retaliation. Outraged by Soviet intervention to install Babrak Karmal, President Jimmy Carter withdrew SALT 2 from the US Senate, proclaimed the January 1980 Carter Doctrine pledging military force to defend the Persian Gulf, imposed a US grain embargo, and led over 60 countries in boycotting the 1980 Moscow Olympics.</p><p>A second consequence was a costly decade-long guerrilla war (\"the USSR’s Vietnam\") that drained the stagnant Soviet economy and weakened Red Army morale. Backed by CIA funds and Stinger anti-aircraft missiles under Operation Cyclone, Islamic Mujahideen fighters inflicted ~15,000 Soviet deaths and cost Moscow billions of roubles a year—convincing Mikhail Gorbachev that the USSR had to withdraw by 1989 and cut Cold War arms spending.</p>",
+            "question": "Explain one consequence of the Soviet invasion of Afghanistan (1979). [4 marks]",
+            "model": "<p>One consequence of the December 1979 Soviet invasion of Afghanistan was the immediate collapse of 1970s détente and fierce American retaliation. Outraged by Moscow installing Babrak Karmal, President Carter withdrew SALT 2 from Senate ratification, imposed a grain embargo, issued the Carter Doctrine for the Persian Gulf, and led 60 nations in boycotting the 1980 Moscow Olympics, ushering in the Second Cold War.</p>",
             "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Simple Consequence",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom",
+                "text": "<p>One consequence was that 1970s détente collapsed and superpower tensions rose sharply once more.</p>",
+                "verdict": "AO1/AO2 Level 1 (1/4). States one generalised consequence without specific detail or causal link."
+              },
               "tier_2m": {
-                "title": "2/8 Assertion",
-                "score": "2 / 8 Marks",
-                "level": "Level 1 Bottom (Two Assertions)",
-                "text": "<p>One consequence of the Soviet invasion of Afghanistan in 1979 was that détente ended and the USA got very angry with the USSR.</p><p>A second consequence was that the Soviet army got stuck in a long, expensive war against Afghan fighters.</p>",
-                "verdict": "AO2 Level 1 (2/8). Two valid general consequences without specific policies, treaties, or casualty figures."
+                "title": "2/4 Supported Statement",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top",
+                "text": "<p>One consequence of the December 1979 invasion was that President Carter withdrew the SALT 2 treaty from the US Senate, stopped American grain exports, and boycotted the Moscow Olympics.</p>",
+                "verdict": "AO1/AO2 Level 1–2 (2/4). Accurate factual detail, though the explicit causal link needs sharper explanation."
               },
               "tier_4m": {
-                "title": "4/8 Basic Knowledge",
-                "score": "4 / 8 Marks",
-                "level": "Level 1 Top (Supported Statements)",
-                "text": "<p>One consequence of the December 1979 Soviet invasion of Afghanistan was that President Carter withdrew SALT 2 from the US Senate, stopped grain exports, and led a boycott of the 1980 Moscow Olympics.</p><p>A second consequence was that Red Army troops fought a ten-year war against the Mujahideen that cost $8 billion a year and killed around 15,000 Soviet soldiers.</p>",
-                "verdict": "AO2 Level 1 / AO1 Level 1 (4/8). Accurate factual detail on both consequences (SALT 2, Olympics, Mujahideen, 15,000 deaths), though causal explanation of the Second Cold War and withdrawal is brief."
-              },
-              "tier_8m": {
-                "title": "8/8 Grade 9 Exam ★",
-                "score": "8 / 8 Marks",
-                "level": "Two Developed Consequences (4+4m)",
+                "title": "4/4 Developed Consequence ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Full Marks",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One consequence of the Soviet invasion of Afghanistan in December 1979 was the immediate collapse of 1970s détente and severe American diplomatic and economic retaliation. Outraged by Soviet intervention to install Babrak Karmal, President Jimmy Carter withdrew SALT 2 from the US Senate, proclaimed the January 1980 Carter Doctrine pledging military force to defend the Persian Gulf, imposed a US grain embargo, and led over 60 countries in boycotting the 1980 Moscow Olympics.</p><p>A second consequence was a costly decade-long guerrilla war (\"the USSR’s Vietnam\") that drained the stagnant Soviet economy and weakened Red Army morale. Backed by CIA funds and Stinger anti-aircraft missiles under Operation Cyclone, Islamic Mujahideen fighters inflicted ~15,000 Soviet deaths and cost Moscow billions of roubles a year—convincing Mikhail Gorbachev that the USSR had to withdraw by 1989 and cut Cold War arms spending.</p>",
-                "verdict": "AO1/AO2 (8/8 marks). Two distinct, factually supported consequences."
+                "text": "<p>One consequence of the December 1979 Soviet invasion of Afghanistan was the immediate collapse of 1970s détente and fierce American retaliation. Outraged by Moscow installing Babrak Karmal, President Carter withdrew SALT 2 from Senate ratification, imposed a grain embargo, issued the Carter Doctrine for the Persian Gulf, and led 60 nations in boycotting the 1980 Moscow Olympics, ushering in the Second Cold War.</p>",
+                "verdict": "AO1/AO2 Level 2 (4/4). One clear consequence explained with explicit causal link and precise factual knowledge."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of the Soviet invasion of Afghanistan (1979), explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the Soviet invasion of Afghanistan (1979) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Sinatra Doctrine",
+                "Solidarity",
+                "Velvet Revolution",
+                "German Reunification",
+                "Gang of Eight",
+                "Boris Yeltsin",
+                "Commonwealth of Independent States"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           }
         ]

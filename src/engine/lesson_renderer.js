@@ -43,6 +43,7 @@ import {
   renderInlineTaskTimerBarHTML,
 } from './lesson_exam_practice_panel.js';
 import { renderLessonExamPracticeSection, renderLessonPostExamTasksSection } from './lesson_renderer_exam_section.js';
+import { getNormalizedExamQuestions, hasLessonExamPractice } from './exam_practice_adapter.js';
 import { buildComprehensiveVocabDict, highlightGlossaryInProse } from './disciplinary_glossary.js';
 import {
   createLessonNarrativeAnnotator,
@@ -637,7 +638,7 @@ export function renderLesson(lesson) {
       }
     });
   }
-  if (!isKs3 && lesson.tasks) {
+  if (!isKs3 && !(isGCSE && hasLessonExamPractice(lesson)) && lesson.tasks) {
     const eTasks = lesson.tasks.filter(
       (t) => !isSpecialTaskType(t) && (t.text || t.question || '').includes('marks)'),
     );
@@ -7331,7 +7332,7 @@ export function renderLesson(lesson) {
     }
 
     if (!isTrip) {
-      if (lesson.tasks && lesson.tasks.length > 0) {
+      if (lesson.tasks && lesson.tasks.length > 0 && !(isGCSE && hasLessonExamPractice(lesson))) {
         const hasModels = lesson.tasks.some(
           (t) =>
             !!(
@@ -8695,16 +8696,17 @@ export function renderLesson(lesson) {
   }
 
   // In KS3 units, lesson.tasks already renders the canonical Pupil Workbook Activity (Recto) accordion.
-  // We only render htmlExamPractice for KS3 if lesson.tasks is absent or empty as a fallback.
-  const hasRenderableTasks = Array.isArray(lesson.tasks) && lesson.tasks.length > 0;
+  // On GCSE units with canonical exam_practice, legacy lesson.tasks Verso/Recto metadata descriptors are suppressed.
+  const hasRenderableTasks =
+    !(isGCSE && hasLessonExamPractice(lesson)) &&
+    Array.isArray(lesson.tasks) &&
+    lesson.tasks.length > 0;
   const preFetchedExtraMocks =
     isGCSE && (!isKs3 || !hasRenderableTasks)
       ? getNonDuplicateExtraMockQuestions(
           unitId,
           lesson,
-          Array.isArray(lesson.exam_practice)
-            ? lesson.exam_practice
-            : lesson.exam_practice?.questions || [],
+          getNormalizedExamQuestions(lesson, unitId),
         )
       : [];
 
@@ -8938,13 +8940,7 @@ export function renderLesson(lesson) {
       htmlPairShare +
       htmlHistorian;
   }
-  const hasExamPractice = !!(
-    lesson.exam_practice &&
-    (Array.isArray(lesson.exam_practice)
-      ? lesson.exam_practice.length > 0
-      : (lesson.exam_practice.questions && lesson.exam_practice.questions.length > 0) ||
-      (lesson.exam_practice.stimulus && lesson.exam_practice.stimulus.length > 0))
-  );
+  const hasExamPractice = hasLessonExamPractice(lesson);
   const shouldRenderGcseTask = !!(lesson.gcse_task && !hasExamPractice);
 
   const hasUnrenderedExtendedQuestion = Boolean(

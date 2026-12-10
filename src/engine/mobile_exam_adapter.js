@@ -13,6 +13,7 @@ import {
   getCanonicalGcsePaperCode,
   getNonDuplicateExtraMockQuestions,
 } from './lesson_exam_practice_panel.js';
+import { normalizeLessonExamPractice } from './exam_practice_adapter.js';
 import { buildBoardExaminerDrillOverride } from './examiner_cap_rules.js';
 import { formatMultiPartExamStemPlain } from './exam_stem_formatter.js';
 
@@ -2584,36 +2585,16 @@ export async function buildUnitExamDirectory(rawUnitId, { forceRefresh = false }
       lessonIndex,
     };
 
+    const normEp = normalizeLessonExamPractice(lesson, unitId, {
+      lessonIndex,
+      includeExtraMocks: true,
+      excludeNonExaminedBackground: true,
+    });
     const epContainer =
-      lesson?.exam_practice && !Array.isArray(lesson.exam_practice) ? lesson.exam_practice : null;
-
-    // Exclude pre-1945 background-only Lesson 0 (KT 1.0: 1915–39) on CME Option P5
-    // so pupils never practise non-examined pre-specification exam questions.
-    const isNonExaminedCmeBackground =
-      unitId === 'cme_new' &&
-      (lessonIndex === 0 || lesson?.id === 'lesson_0' || /^KT\s*1\.0\b/i.test(lesson?.title || ''));
-
-    let rawPrimaryQs = isNonExaminedCmeBackground
-      ? []
-      : Array.isArray(lesson?.exam_practice)
+      normEp.rawShape === 'object' && lesson?.exam_practice && !Array.isArray(lesson.exam_practice)
         ? lesson.exam_practice
-        : Array.isArray(lesson?.exam_practice?.questions)
-          ? lesson.exam_practice.questions
-          : [];
-
-    const extraMocks = isNonExaminedCmeBackground
-      ? []
-      : getNonDuplicateExtraMockQuestions(unitId, lesson, rawPrimaryQs) || [];
-    const combinedRaw = [
-      ...rawPrimaryQs.map((q) => ({ ...q, _sourceOrigin: 'canonical' })),
-      ...extraMocks.map((mq) => ({
-        ...mq,
-        _sourceOrigin: 'mock_bank',
-        _isExtraMock: true,
-        question: mq.questionText || mq.question || '',
-        model: mq.modelAnswer || mq.model || '',
-      })),
-    ];
+        : null;
+    const combinedRaw = normEp.allQuestions;
 
     const vocabChips = Array.isArray(lesson?.vocab)
       ? lesson.vocab

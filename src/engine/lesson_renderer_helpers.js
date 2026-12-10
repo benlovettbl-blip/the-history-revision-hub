@@ -774,6 +774,669 @@ export function getWbThinStripStylesHTML() {
           display: none;
         }
       }
+
+      /* === Stage 5 Unified Calm Museum UX (Edexcel, AQA & OCR J198) === */
+      .hh-s5-station {
+        --hh-s5-accent: #1e3a8a;
+        --hh-s5-accent-soft: #eff6ff;
+        --hh-s5-accent-border: #bfdbfe;
+        border: 1.5px solid #cbd5e1 !important;
+        border-radius: 14px !important;
+        background: #ffffff !important;
+        box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04) !important;
+      }
+      .hh-s5-station .wb-station-header {
+        background: #ffffff;
+        border-bottom: 1.5px solid #e2e8f0;
+        padding: 13px 18px;
+      }
+      .hh-s5-station-icon {
+        width: 34px;
+        height: 34px;
+        border-radius: 9px;
+        background: var(--hh-s5-accent, #1e3a8a);
+        color: #ffffff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.96rem;
+        flex-shrink: 0;
+      }
+      .hh-s5-station-title {
+        margin: 0;
+        font-family: 'Playfair Display', Georgia, serif;
+        font-size: 1.08rem;
+        font-weight: 800;
+        color: #0f172a;
+        line-height: 1.22;
+      }
+      .hh-s5-station-sub {
+        font-size: 0.74rem;
+        color: #64748b;
+        font-weight: 600;
+        margin-top: 2px;
+      }
+      .hh-s5-count-badge {
+        font-size: 0.72rem;
+        font-weight: 700;
+        color: #475569;
+        background: #f1f5f9;
+        border: 1px solid #cbd5e1;
+        padding: 4px 9px;
+        border-radius: 999px;
+        white-space: nowrap;
+      }
+      .hh-s5-header-btn {
+        background: #ffffff;
+        color: #334155;
+        border: 1px solid #cbd5e1;
+        border-radius: 7px;
+        padding: 5px 10px;
+        font-size: 0.77rem;
+        font-weight: 700;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        transition: background 0.14s ease, border-color 0.14s ease;
+      }
+      .hh-s5-header-btn:hover {
+        background: #f8fafc;
+        border-color: #94a3b8;
+      }
+      .hh-s5-viva-btn {
+        background: #eef2ff;
+        color: #312e81;
+        border-color: #a5b4fc;
+      }
+      .hh-s5-ocr-quote-key {
+        background: #ecfdf5;
+        color: #065f46;
+        border: 1px solid #a7f3d0;
+        font-size: 0.73rem;
+        font-weight: 800;
+        padding: 4px 9px;
+        border-radius: 7px;
+        white-space: nowrap;
+      }
+      .hh-s5-ocr-period-rule {
+        display: flex;
+        align-items: flex-start;
+        gap: 9px;
+        background: #f8fafc;
+        border: 1px solid #cbd5e1;
+        border-left: 3.5px solid #0d9488;
+        border-radius: 8px;
+        padding: 9px 13px;
+        font-size: 0.84rem;
+        line-height: 1.48;
+        color: #0f172a;
+        margin-bottom: 4px;
+      }
+      .hh-s5-ocr-period-rule > i {
+        color: #0d9488;
+        margin-top: 2px;
+      }
+      .hh-s5-station .wb-strips-stack {
+        background: #f8fafc;
+        padding: 12px 14px;
+        gap: 9px;
+      }
+      /* Neutralise green/blue rainbow strip backgrounds into calm museum cards */
+      details.hh-s5-strip.wb-strip-green,
+      details.hh-s5-strip.wb-strip-blue {
+        border: 1px solid #cbd5e1;
+        border-left: 3.5px solid var(--hh-s5-accent, #1e3a8a);
+        border-radius: 10px;
+        background: #ffffff;
+        box-shadow: 0 1px 3px rgba(15, 23, 42, 0.03);
+      }
+      details.hh-s5-strip.hh-s5-strip-extra {
+        border-left-color: #64748b;
+      }
+      details.hh-s5-strip.wb-strip-green > summary,
+      details.hh-s5-strip.wb-strip-blue > summary {
+        background: #ffffff;
+        padding: 11px 14px;
+        align-items: flex-start;
+      }
+      details.hh-s5-strip.wb-strip-green > summary:hover,
+      details.hh-s5-strip.wb-strip-blue > summary:hover {
+        background: #f8fafc;
+      }
+      details.hh-s5-strip.wb-strip-green[open] > summary,
+      details.hh-s5-strip.wb-strip-blue[open] > summary {
+        background: #f8fafc;
+        border-bottom: 1px solid #e2e8f0;
+      }
+      .hh-s5-summary-grid {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        flex: 1 1 auto;
+        min-width: 0;
+      }
+      .hh-s5-summary-meta {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 7px;
+      }
+      .hh-s5-chevron {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 16px;
+        height: 16px;
+        font-size: 0.7rem;
+        color: #475569;
+        flex-shrink: 0;
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .hh-s5-chevron {
+          transition: transform 0.18s ease;
+        }
+      }
+      details.hh-s5-strip[open] > summary .hh-s5-chevron {
+        transform: rotate(90deg);
+        color: var(--hh-s5-accent, #1e3a8a);
+      }
+      details.hh-s5-strip .wb-origin-pill.wb-origin-green,
+      details.hh-s5-strip .wb-origin-pill.wb-origin-blue {
+        background: #f1f5f9;
+        color: #475569;
+        border: 1px solid #cbd5e1;
+        font-weight: 700;
+        font-size: 0.69rem;
+        text-transform: none;
+        letter-spacing: 0.1px;
+        padding: 2px 8px;
+      }
+      details.hh-s5-strip .wb-stem-preview,
+      details.hh-s5-strip .wb-strip-stem {
+        font-size: 0.94rem;
+        font-weight: 650;
+        color: #0f172a;
+        line-height: 1.46;
+        padding-left: 23px;
+        width: 100%;
+        box-sizing: border-box;
+      }
+      details.hh-s5-strip[open] .wb-stem-preview,
+      details.hh-s5-strip[open] .wb-strip-stem {
+        font-size: 0.97rem;
+        font-weight: 700;
+      }
+      .hh-s5-bullet-box {
+        background: #f8fafc;
+        border: 1px solid #cbd5e1;
+        border-left: 3.5px solid var(--hh-s5-accent, #1e3a8a);
+        border-radius: 8px;
+        padding: 10px 14px;
+        margin: 4px 0 12px 0;
+      }
+      .hh-s5-bullet-head {
+        font-size: 0.77rem;
+        font-weight: 800;
+        color: #334155;
+        text-transform: uppercase;
+        letter-spacing: 0.4px;
+        margin-bottom: 5px;
+      }
+      .hh-s5-bullet-list {
+        margin: 0;
+        padding-left: 20px;
+        font-size: 0.91rem;
+        color: #0f172a;
+        font-weight: 600;
+        line-height: 1.48;
+      }
+      .hh-s5-bullet-foot {
+        font-size: 0.79rem;
+        color: #475569;
+        font-style: italic;
+        margin-top: 5px;
+      }
+      .hh-s5-toolbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 6px;
+        padding-top: 4px;
+      }
+      .hh-s5-toolbar-group {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .hh-s5-toolbar-right {
+        margin-left: auto;
+      }
+      .hh-s5-pill-btn {
+        background: #ffffff;
+        color: #1e293b;
+        border: 1px solid #cbd5e1;
+        border-radius: 7px;
+        padding: 5px 10px;
+        font-size: 0.79rem;
+        font-weight: 650;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        transition: background 0.14s ease, border-color 0.14s ease;
+      }
+      .hh-s5-pill-btn:hover {
+        background: #f8fafc;
+        border-color: #94a3b8;
+      }
+      .hh-s5-pill-btn .wb-dd-chevron {
+        font-size: 0.63rem;
+        opacity: 0.7;
+      }
+      .hh-s5-pill-btn-model {
+        background: #f8fafc;
+        border-color: #94a3b8;
+        font-weight: 700;
+      }
+      .hh-s5-panel {
+        background: #f8fafc;
+        border: 1px solid #cbd5e1;
+        border-radius: 9px;
+        padding: 12px 14px;
+        margin-top: 10px;
+      }
+      .hh-s5-drawer-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 8px;
+      }
+      .hh-s5-drawer-kicker {
+        font-size: 0.77rem;
+        font-weight: 800;
+        color: #1e293b;
+        text-transform: uppercase;
+        letter-spacing: 0.45px;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .hh-s5-drawer-hint {
+        font-size: 0.73rem;
+        font-weight: 600;
+        color: #64748b;
+      }
+      .hh-s5-chip-wrap {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        align-items: center;
+      }
+      .hh-s5-conn-chip {
+        background: #ffffff;
+        border: 1px solid #cbd5e1;
+        color: #1e293b;
+        font-size: 0.79rem;
+        font-weight: 600;
+        padding: 2px 9px;
+        border-radius: 999px;
+      }
+      .hh-s5-tip-callout {
+        display: flex;
+        align-items: flex-start;
+        gap: 8px;
+        background: #ffffff;
+        border: 1px solid #cbd5e1;
+        border-left: 3px solid var(--hh-s5-accent, #2563eb);
+        border-radius: 7px;
+        padding: 8px 12px;
+        font-size: 0.85rem;
+        line-height: 1.48;
+        color: #1e293b;
+        margin-bottom: 10px;
+      }
+      .hh-s5-tip-callout > i {
+        color: var(--hh-s5-accent, #2563eb);
+        margin-top: 2px;
+      }
+      .hh-s5-guidance-line {
+        font-size: 0.85rem;
+        color: #475569;
+        margin: 0 0 10px 0;
+        font-style: italic;
+      }
+      .hh-s5-steps-list {
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+      }
+      .hh-s5-step-row {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 9px;
+        align-items: start;
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 7px;
+        padding: 8px 11px;
+        font-size: 0.86rem;
+        line-height: 1.46;
+        color: #1e293b;
+      }
+      .hh-s5-step-tag {
+        background: #0f172a;
+        color: #ffffff;
+        font-family: monospace;
+        font-size: 0.74rem;
+        font-weight: 800;
+        padding: 2px 7px;
+        border-radius: 4px;
+      }
+      .hh-s5-step-starter {
+        margin-top: 4px;
+        font-size: 0.82rem;
+        color: #1e40af;
+        font-style: italic;
+      }
+      .hh-s5-rule-note {
+        margin-top: 8px;
+        padding: 7px 11px;
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-left: 3px solid #64748b;
+        border-radius: 6px;
+        font-size: 0.81rem;
+        color: #334155;
+        line-height: 1.45;
+      }
+      .hh-s5-subblock {
+        margin-top: 10px;
+      }
+      .hh-s5-subkicker {
+        font-size: 0.76rem;
+        font-weight: 800;
+        color: #475569;
+        text-transform: uppercase;
+        letter-spacing: 0.4px;
+        margin-bottom: 5px;
+      }
+      .hh-s5-starter-list {
+        margin: 0;
+        padding-left: 18px;
+        font-size: 0.87rem;
+        color: #334155;
+        line-height: 1.48;
+      }
+      .hh-s5-alert-box {
+        border-radius: 7px;
+        padding: 8px 11px;
+        margin-top: 10px;
+        font-size: 0.83rem;
+        line-height: 1.44;
+      }
+      .hh-s5-alert-box ul {
+        margin: 5px 0 0 0;
+        padding-left: 18px;
+      }
+      .hh-s5-alert-red {
+        background: #fef2f2;
+        border: 1px solid #fecaca;
+        color: #991b1b;
+      }
+      .hh-s5-alert-green {
+        background: #f0fdf4;
+        border: 1px solid #bbf7d0;
+        color: #166534;
+      }
+      .hh-s5-draft-textarea {
+        width: 100%;
+        box-sizing: border-box;
+        border: 1.5px solid #cbd5e1;
+        border-radius: 8px;
+        padding: 10px 12px;
+        font-size: 16px;
+        font-family: inherit;
+        line-height: 1.52;
+        background: #ffffff;
+        color: #0f172a;
+        resize: vertical;
+      }
+      .hh-s5-trap-alert {
+        margin-top: 8px;
+        background: #fef2f2;
+        border: 1.5px solid #f87171;
+        border-radius: 8px;
+        padding: 9px 12px;
+        font-size: 0.85rem;
+        color: #991b1b;
+      }
+      .hh-s5-model-panel {
+        margin-top: 12px;
+        background: #ffffff;
+        border: 1.5px solid #cbd5e1;
+        border-top: 3px solid #10b981;
+        border-radius: 10px;
+        padding: 14px 16px;
+      }
+      .hh-s5-markscheme-band {
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-left: 3px solid #475569;
+        border-radius: 6px;
+        padding: 8px 11px;
+        margin-bottom: 11px;
+        font-size: 0.82rem;
+        line-height: 1.46;
+        color: #334155;
+      }
+      .hh-s5-tier-tabs {
+        display: flex;
+        gap: 6px;
+        flex-wrap: wrap;
+        margin-bottom: 12px;
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        padding: 5px;
+        border-radius: 8px;
+      }
+      .hh-s5-model-prose {
+        font-family: 'Lora', Georgia, serif;
+        font-size: 0.96rem;
+        line-height: 1.66;
+        color: #0f172a;
+      }
+      .hh-s5-model-prose p {
+        margin: 0 0 12px 0;
+      }
+      .hh-s5-model-prose p:last-child {
+        margin-bottom: 0;
+      }
+      .hh-s5-wordcount-pill {
+        font-size: 0.74rem;
+        font-weight: 700;
+        color: #475569;
+        background: #f8fafc;
+        padding: 2px 8px;
+        border-radius: 999px;
+        border: 1px solid #cbd5e1;
+        white-space: nowrap;
+      }
+      .hh-s5-dual-options-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 12px;
+        margin-bottom: 8px;
+      }
+      .hh-s5-dual-option-card {
+        background: #f8fafc;
+        border: 1px solid #cbd5e1;
+        border-top: 3px solid #10b981;
+        border-radius: 8px;
+        padding: 11px 13px;
+      }
+      .hh-s5-dual-option-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 6px;
+        margin-bottom: 7px;
+        padding-bottom: 5px;
+        border-bottom: 1px solid #e2e8f0;
+        font-size: 0.75rem;
+        font-weight: 800;
+        color: #065f46;
+        text-transform: uppercase;
+      }
+      /* OCR Passage Card & Green Direct-Quote + AO1/AO2/AO3 Breakdown */
+      .hh-s5-ocr-passage {
+        background: #fffbeb;
+        border: 1px solid #fcd34d;
+        border-left: 3.5px solid #d97706;
+        border-radius: 9px;
+        padding: 12px 14px;
+        margin: 2px 0 12px 0;
+      }
+      .hh-s5-ocr-passage-kicker {
+        font-size: 0.73rem;
+        font-weight: 800;
+        color: #92400e;
+        text-transform: uppercase;
+        letter-spacing: 0.4px;
+        margin-bottom: 3px;
+      }
+      .hh-s5-ocr-passage-prov {
+        font-size: 0.81rem;
+        color: #78350f;
+        font-style: italic;
+        margin-bottom: 7px;
+      }
+      .hh-s5-ocr-passage-img {
+        max-height: 210px;
+        object-fit: contain;
+        border-radius: 7px;
+        margin-bottom: 8px;
+        display: block;
+        background: #0f172a;
+        padding: 6px;
+        cursor: zoom-in;
+      }
+      .hh-s5-ocr-passage-prose {
+        font-family: 'Lora', Georgia, serif;
+        font-size: 0.95rem;
+        line-height: 1.62;
+        color: #1e293b;
+      }
+      mark.ocr-quote-green {
+        background: #dcfce7;
+        color: #065f46;
+        border-bottom: 2px solid #22c55e;
+        border-radius: 3px;
+        padding: 0 3px;
+        font-weight: 600;
+      }
+      .hh-s5-ao-legend {
+        display: none;
+        margin: 0 0 6px 0;
+        padding: 8px 12px;
+        background: #ffffff;
+        border: 1px solid #cbd5e1;
+        border-radius: 8px;
+        font-size: 0.8rem;
+        gap: 8px;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+      .ocr-ao-mode-active .hh-s5-ao-legend {
+        display: flex;
+      }
+      .ocr-ao-mode-active .ocr-ao1-span {
+        background: #dbeafe;
+        color: #1e3a8a;
+        border-radius: 4px;
+        padding: 1px 4px;
+      }
+      .ocr-ao-mode-active .ocr-ao2-span {
+        background: #fef3c7;
+        color: #92400e;
+        border-radius: 4px;
+        padding: 1px 4px;
+      }
+      .ocr-ao-mode-active .ocr-ao3-span {
+        background: #f3e8ff;
+        color: #6b21a8;
+        border-radius: 4px;
+        padding: 1px 4px;
+      }
+      /* Extra Unseen Exam Practice Divider & Stack */
+      .hh-s5-extra-section {
+        margin-top: 4px;
+      }
+      .hh-s5-extra-toggle {
+        width: 100%;
+        background: #ffffff;
+        border: 1px dashed #94a3b8;
+        border-radius: 9px;
+        padding: 9px 14px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        color: #334155;
+        font-size: 0.82rem;
+        font-weight: 700;
+        transition: background 0.14s ease, border-color 0.14s ease;
+      }
+      .hh-s5-extra-toggle:hover {
+        background: #f1f5f9;
+        border-color: #64748b;
+      }
+      .hh-s5-extra-toggle-left {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+      }
+      .hh-s5-extra-caret {
+        font-size: 0.7rem;
+        transition: transform 0.18s ease;
+      }
+      .hh-s5-extra-toggle[aria-expanded="true"] .hh-s5-extra-caret {
+        transform: rotate(90deg);
+      }
+      .hh-s5-extra-toggle[aria-expanded="true"] .hh-s5-extra-toggle-hint {
+        display: none;
+      }
+      .hh-s5-extra-toggle-hint {
+        font-size: 0.74rem;
+        font-weight: 600;
+        color: #64748b;
+      }
+      .hh-s5-extra-stack {
+        margin-top: 8px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .hh-s5-extra-stack[hidden] {
+        display: none !important;
+      }
+      @media (max-width: 760px) {
+        details.hh-s5-strip .wb-stem-preview,
+        details.hh-s5-strip .wb-strip-stem {
+          padding-left: 0;
+        }
+        .hh-s5-toolbar-right {
+          margin-left: 0;
+        }
+      }
     </style>
   `;
 }
@@ -7727,24 +8390,24 @@ export const renderSingleStimulus = (stim, sIdx, uidSuffix = '') => {
         } else if (stim && typeof stim === 'object') {
           stimTitle =
             stim.title || stim.label || stim.id || `Source ${String.fromCharCode(65 + sIdx)}`;
-          stimContent = stim.content || stim.text || stim.extract || '';
+          stimContent = stim.content || stim.text || stim.extract || stim.quote || '';
         }
 
         const isInterp = Boolean(
-          (typeof stim === 'object' && stim?.isInterp) ||
-            /Interpretation\s+([0-9]+)/i.test(stimTitle) ||
-            (typeof stim === 'object' && /^interp[_-\s]*[0-9]+$/i.test(String(stim?.id || ''))),
+          (typeof stim === 'object' && (stim?.isInterp || stim?.type === 'interpretation')) ||
+            /Interpretation\s+([0-9A-D]+)/i.test(stimTitle) ||
+            (typeof stim === 'object' && /^interp[_-\s]*[0-9A-D]+$/i.test(String(stim?.id || ''))),
         );
         const interpMatch =
-          stimTitle.match(/Interpretation\s+([0-9]+)/i) ||
-          String((typeof stim === 'object' && stim?.id) || '').match(/interp[_-\s]*([0-9]+)/i);
+          stimTitle.match(/Interpretation\s+([0-9A-D]+)/i) ||
+          String((typeof stim === 'object' && stim?.id) || '').match(/interp[_-\s]*([0-9A-D]+)/i);
         const interpNum =
           (typeof stim === 'object' && stim?.interpNum) ||
-          (interpMatch ? interpMatch[1] : `${sIdx + 1}`);
+          (interpMatch ? interpMatch[1].toUpperCase() : `${sIdx + 1}`);
 
         const srcMatch =
-          stimTitle.match(/Source\s+([A-Z0-9]+)/i) ||
-          String((typeof stim === 'object' && stim?.id) || '').match(/^source[_-\s]*([A-Z0-9]+)$/i);
+          stimTitle.match(/(?:Source|Passage)\s+([A-Z0-9]+)/i) ||
+          String((typeof stim === 'object' && stim?.id) || '').match(/^(?:source|passage)[_-\s]*([A-Z0-9]+)$/i);
         const srcLetter =
           (typeof stim === 'object' && stim?.letter
             ? String(stim.letter).trim().toUpperCase()
@@ -7752,15 +8415,15 @@ export const renderSingleStimulus = (stim, sIdx, uidSuffix = '') => {
 
         if (isInterp) {
           const cleanInterpTitle = stimTitle
-            .replace(/^Interpretation\s+[0-9]+[:\s-]*/i, '')
-            .replace(/^interp[_-\s]*[0-9]+[:\s-]*/i, '')
+            .replace(/^Interpretation\s+[0-9A-D]+[:\s-]*/i, '')
+            .replace(/^interp[_-\s]*[0-9A-D]+[:\s-]*/i, '')
             .replace(/^\(([^)]+)\)[:\s-]*/i, '$1')
             .replace(/:$/, '')
             .trim();
           const rawInterpProv =
             typeof stim === 'object' && stim !== null
               ? String(stim.provenance || stim.attribution || stim.citation || '')
-                  .replace(/^Interpretation\s+[0-9]+[:\s-]*/i, '')
+                  .replace(/^Interpretation\s+[0-9A-D]+[:\s-]*/i, '')
                   .trim()
               : '';
           const interpHeaderText =
@@ -7924,24 +8587,24 @@ export const renderProjectorPane = (stim, idx) => {
         } else if (stim && typeof stim === 'object') {
           stimTitle =
             stim.title || stim.label || stim.id || `Source ${String.fromCharCode(65 + idx)}`;
-          stimContent = stim.content || stim.text || stim.extract || '';
+          stimContent = stim.content || stim.text || stim.extract || stim.quote || '';
         }
 
         const isInterp = Boolean(
-          (typeof stim === 'object' && stim?.isInterp) ||
-            /Interpretation\s+([0-9]+)/i.test(stimTitle) ||
-            (typeof stim === 'object' && /^interp[_-\s]*[0-9]+$/i.test(String(stim?.id || ''))),
+          (typeof stim === 'object' && (stim?.isInterp || stim?.type === 'interpretation')) ||
+            /Interpretation\s+([0-9A-D]+)/i.test(stimTitle) ||
+            (typeof stim === 'object' && /^interp[_-\s]*[0-9A-D]+$/i.test(String(stim?.id || ''))),
         );
         const interpMatch =
-          stimTitle.match(/Interpretation\s+([0-9]+)/i) ||
-          String((typeof stim === 'object' && stim?.id) || '').match(/interp[_-\s]*([0-9]+)/i);
+          stimTitle.match(/Interpretation\s+([0-9A-D]+)/i) ||
+          String((typeof stim === 'object' && stim?.id) || '').match(/interp[_-\s]*([0-9A-D]+)/i);
         const interpNum =
           (typeof stim === 'object' && stim?.interpNum) ||
-          (interpMatch ? interpMatch[1] : `${idx + 1}`);
+          (interpMatch ? interpMatch[1].toUpperCase() : `${idx + 1}`);
 
         const srcMatch =
-          stimTitle.match(/Source\s+([A-Z0-9]+)/i) ||
-          String((typeof stim === 'object' && stim?.id) || '').match(/^source[_-\s]*([A-Z0-9]+)$/i);
+          stimTitle.match(/(?:Source|Passage)\s+([A-Z0-9]+)/i) ||
+          String((typeof stim === 'object' && stim?.id) || '').match(/^(?:source|passage)[_-\s]*([A-Z0-9]+)$/i);
         const srcLetter =
           (typeof stim === 'object' && stim?.letter
             ? String(stim.letter).trim().toUpperCase()
@@ -7949,15 +8612,15 @@ export const renderProjectorPane = (stim, idx) => {
 
         if (isInterp) {
           const cleanInterpTitle = stimTitle
-            .replace(/^Interpretation\s+[0-9]+[:\s-]*/i, '')
-            .replace(/^interp[_-\s]*[0-9]+[:\s-]*/i, '')
+            .replace(/^Interpretation\s+[0-9A-D]+[:\s-]*/i, '')
+            .replace(/^interp[_-\s]*[0-9A-D]+[:\s-]*/i, '')
             .replace(/^\(([^)]+)\)[:\s-]*/i, '$1')
             .replace(/:$/, '')
             .trim();
           const rawInterpProv =
             typeof stim === 'object' && stim !== null
               ? String(stim.provenance || stim.attribution || stim.citation || '')
-                  .replace(/^Interpretation\s+[0-9]+[:\s-]*/i, '')
+                  .replace(/^Interpretation\s+[0-9A-D]+[:\s-]*/i, '')
                   .trim()
               : '';
           const interpHeaderText =

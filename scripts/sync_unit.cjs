@@ -118,6 +118,7 @@ const unitId = process.argv[2];
 const isWatch = process.argv.includes('--watch') || process.argv.includes('-w');
 const withAudio = process.argv.includes('--audio');
 const skipPdfs = process.argv.includes('--skip-pdfs');
+const skipCrossArchive = process.argv.includes('--skip-cross-archive');
 
 if (!unitId || unitId.startsWith('-')) {
   console.error('❌ Error: Please provide a unit ID.');
@@ -450,10 +451,12 @@ async function runSync(preferDataJs = false) {
   if (unitId !== 'trip_ypres' && !unitId.startsWith('ks2_')) {
     console.log(`\n[Step 2d/6] 🧭 Syncing Cross-Archive Explorer & Auditing Catch the AI source links for ${unitId}...`);
     try {
-      execSync(`node scripts/build_cross_archive_index.mjs --if-key`, {
-        stdio: 'inherit',
-        cwd: ROOT_DIR,
-      });
+      if (!skipCrossArchive) {
+        execSync(`node scripts/build_cross_archive_index.mjs --if-key`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+      }
       execSync(`node scripts/audit_catch_the_ai.cjs ${unitId}`, {
         stdio: 'inherit',
         cwd: ROOT_DIR,

@@ -4,6 +4,7 @@ import { getAssetUrl, resolvePdfUrl } from './assets.js';
 import { WORKBOOK_PAGE_MAP, getWorkbookPageAnchor } from './workbook_page_map.js';
 import { verifyStaffPasskeySync } from './staff_auth.js';
 import { resolveCanonicalPdfUrl, isStaffModeActive } from '../data/unit_resources_catalog.js';
+import { getNormalizedExamQuestions, hasLessonExamPractice } from './exam_practice_adapter.js';
 
 window.WORKBOOK_PAGE_MAP = WORKBOOK_PAGE_MAP;
 window.getWorkbookPageAnchor = getWorkbookPageAnchor;
@@ -290,11 +291,13 @@ export async function openTaskWhiteboard() {
 
   // Suppressed Think-Pair-Share
 
-  if (activeLesson.tasks) {
+  if (activeLesson.tasks && !hasLessonExamPractice(activeLesson)) {
     activeLesson.tasks.forEach((task) => {
+      const qStr = task.text || task.question || '';
+      if (!qStr) return;
       addQuestionCard(
         task.qNum,
-        task.text || task.question || '',
+        qStr,
         task.model || task.model_answer || '',
       );
     });
@@ -308,7 +311,21 @@ export async function openTaskWhiteboard() {
     );
   }
 
-  if (
+  const activeWbUnitId =
+    activeLesson.unitId ||
+    (typeof window !== 'undefined' && window.currentUnitId) ||
+    appStore?.state?.selectedUnitId ||
+    '';
+  const normWhiteboardEp = getNormalizedExamQuestions(activeLesson, activeWbUnitId);
+  if (normWhiteboardEp.length > 0) {
+    normWhiteboardEp.forEach((eq) => {
+      addQuestionCard(
+        eq.pillLabel || 'Exam',
+        eq.question,
+        eq.model || '',
+      );
+    });
+  } else if (
     activeLesson.gcse_task &&
     (activeLesson.gcse_task.question || activeLesson.gcse_task.prompt)
   ) {

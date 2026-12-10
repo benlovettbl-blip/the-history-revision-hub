@@ -10,6 +10,7 @@
  */
 
 import { cancelSpeech, getBestVoice, getSpeechRate } from './speech.js';
+import { normalizeLessonExamPractice } from './exam_practice_adapter.js';
 
 const stageAnswersCache = new Map();
 const feedbackResultCache = new Map();
@@ -147,15 +148,18 @@ export function findMatchingExamQuestion(meta) {
   if (!lesson) return null;
   const qTextNorm = stripHtml(meta.questionText || '').toLowerCase();
 
-  const candidates = [];
-  if (Array.isArray(lesson.exam_practice)) {
-    candidates.push(...lesson.exam_practice);
-  } else if (Array.isArray(lesson.exam_practice?.questions)) {
-    candidates.push(...lesson.exam_practice.questions);
-  } else if (lesson.exam_practice && typeof lesson.exam_practice === 'object') {
-    candidates.push(lesson.exam_practice);
+  const normEp = normalizeLessonExamPractice(lesson, meta?.unitId || '', {
+    unitData: meta?.unitData,
+    includeExtraMocks: true,
+  });
+  const candidates = [...normEp.allQuestions];
+  if (Array.isArray(lesson.tasks)) {
+    lesson.tasks.forEach((t) => {
+      if (t && (t.question || t.prompt || t.text || t.stem || t.synthesis_prompt)) {
+        candidates.push(t);
+      }
+    });
   }
-  if (Array.isArray(lesson.tasks)) candidates.push(...lesson.tasks);
   if (lesson.gcse_task) {
     if (Array.isArray(lesson.gcse_task.tasks)) candidates.push(...lesson.gcse_task.tasks);
     else candidates.push(lesson.gcse_task);
@@ -375,8 +379,16 @@ export async function buildCoachRequestPayload(meta, pupilAnswer) {
       .map(stripHtml)
       .join(' | ');
   }
-  if (!sourceExtract && lesson.exam_practice?.stimulus && Array.isArray(lesson.exam_practice.stimulus)) {
-    sourceExtract = lesson.exam_practice.stimulus
+  const normLessonEp = normalizeLessonExamPractice(lesson, meta?.unitId || '', {
+    unitData,
+  });
+  if (!sourceExtract && Array.isArray(matched.interpretations) && matched.interpretations.length > 0) {
+    sourceExtract = matched.interpretations
+      .map((it) => stripHtml(typeof it === 'string' ? it : `${it.title || ''} (${it.provenance || ''}): ${it.content || it.quote || ''}`))
+      .join(' | ');
+  }
+  if (!sourceExtract && normLessonEp.stimulus.length > 0) {
+    sourceExtract = normLessonEp.stimulus
       .map((s) => stripHtml(typeof s === 'string' ? s : `${s.title || ''} ${s.provenance || s.caption || ''} ${s.content || ''}`))
       .join(' | ');
   }
@@ -384,7 +396,7 @@ export async function buildCoachRequestPayload(meta, pupilAnswer) {
   const provenanceClue = [
     matched.provenance_clue,
     lesson.extended?.provenance_clue,
-    lesson.exam_practice?.provenance_clue,
+    normLessonEp.provenanceClue,
     ...(Array.isArray(matched.sources) ? matched.sources.map((s) => s?.provenance_clue) : []),
   ]
     .map((x) => stripHtml(x || ''))

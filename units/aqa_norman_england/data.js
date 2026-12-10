@@ -1293,7 +1293,45 @@ const unitData = {
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge."
+          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+          "scaffolding": {
+            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "C1",
+                "name": "Test Convincing Claims (AO4)",
+                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+              },
+              {
+                "letter": "C2",
+                "name": "Test Limits & Verdict (AO4)",
+                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              }
+            ],
+            "sentence_starters": [
+              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+              "Overall, Interpretation A is partially/largely convincing because..."
+            ],
+            "connectives_label": "Evaluation Connectives",
+            "connectives_bank": [
+              "Tested against own knowledge",
+              "This is supported by",
+              "However, it exaggerates",
+              "Overall"
+            ],
+            "vocab_bank": [
+              "Succession crisis",
+              "Edward the Confessor",
+              "Witan",
+              "Harold Godwinson",
+              "Edgar Ætheling",
+              "Harald Hardrada",
+              "William of Normandy",
+              "Papal banner"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l01_q2",
@@ -1333,7 +1371,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
           "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+          "scaffolding": {
+            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "First Consequence (AO1 + AO2)",
+                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+              },
+              {
+                "letter": "2",
+                "name": "Second Consequence & Wider Context",
+                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "First, this was important because it immediately changed...",
+              "Second, it had wider consequences across the reign because...",
+              "Taken together, its overall importance lay in how it..."
+            ],
+            "connectives_label": "Consequence Connectives",
+            "connectives_bank": [
+              "This mattered because",
+              "As a direct result",
+              "More widely",
+              "Consequently"
+            ],
+            "vocab_bank": [
+              "Succession crisis",
+              "Edward the Confessor",
+              "Witan",
+              "Harold Godwinson",
+              "Edgar Ætheling",
+              "Harald Hardrada",
+              "William of Normandy",
+              "Papal banner"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l01_q3",
@@ -1373,7 +1449,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
           "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+          "scaffolding": {
+            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+              },
+              {
+                "letter": "2",
+                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "This development began when... which created immediate pressure because...",
+              "As a direct consequence, this escalated into... forcing...",
+              "Ultimately, these connected stages reshaped the wider situation because..."
+            ],
+            "connectives_label": "Causal Connectives",
+            "connectives_bank": [
+              "As a direct consequence",
+              "This triggered",
+              "Which in turn forced",
+              "Escalating into"
+            ],
+            "vocab_bank": [
+              "Succession crisis",
+              "Edward the Confessor",
+              "Witan",
+              "Harold Godwinson",
+              "Edgar Ætheling",
+              "Harald Hardrada",
+              "William of Normandy",
+              "Papal banner"
+            ]
+          }
         }
       ],
       "teacher_notes": {
@@ -2520,7 +2634,45 @@ const unitData = {
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge."
+          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+          "scaffolding": {
+            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "C1",
+                "name": "Test Convincing Claims (AO4)",
+                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+              },
+              {
+                "letter": "C2",
+                "name": "Test Limits & Verdict (AO4)",
+                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              }
+            ],
+            "sentence_starters": [
+              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+              "Overall, Interpretation A is partially/largely convincing because..."
+            ],
+            "connectives_label": "Evaluation Connectives",
+            "connectives_bank": [
+              "Tested against own knowledge",
+              "This is supported by",
+              "However, it exaggerates",
+              "Overall"
+            ],
+            "vocab_bank": [
+              "Stamford Bridge",
+              "Housecarls",
+              "The fyrd",
+              "Shieldwall",
+              "Cavalry",
+              "Archers",
+              "Feigned retreat",
+              "Motte-and-bailey"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l02_q2",
@@ -2560,7 +2712,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
           "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 2 (p. 5)"
+          "workbook_badge": "In Printed Workbook • Lesson 2 (p. 5)",
+          "scaffolding": {
+            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "First Consequence (AO1 + AO2)",
+                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+              },
+              {
+                "letter": "2",
+                "name": "Second Consequence & Wider Context",
+                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "First, this was important because it immediately changed...",
+              "Second, it had wider consequences across the reign because...",
+              "Taken together, its overall importance lay in how it..."
+            ],
+            "connectives_label": "Consequence Connectives",
+            "connectives_bank": [
+              "This mattered because",
+              "As a direct result",
+              "More widely",
+              "Consequently"
+            ],
+            "vocab_bank": [
+              "Stamford Bridge",
+              "Housecarls",
+              "The fyrd",
+              "Shieldwall",
+              "Cavalry",
+              "Archers",
+              "Feigned retreat",
+              "Motte-and-bailey"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l02_q3",
@@ -2600,7 +2790,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
           "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+          "scaffolding": {
+            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+              },
+              {
+                "letter": "2",
+                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "This development began when... which created immediate pressure because...",
+              "As a direct consequence, this escalated into... forcing...",
+              "Ultimately, these connected stages reshaped the wider situation because..."
+            ],
+            "connectives_label": "Causal Connectives",
+            "connectives_bank": [
+              "As a direct consequence",
+              "This triggered",
+              "Which in turn forced",
+              "Escalating into"
+            ],
+            "vocab_bank": [
+              "Stamford Bridge",
+              "Housecarls",
+              "The fyrd",
+              "Shieldwall",
+              "Cavalry",
+              "Archers",
+              "Feigned retreat",
+              "Motte-and-bailey"
+            ]
+          }
         }
       ],
       "teacher_notes": {
@@ -3744,7 +3972,45 @@ const unitData = {
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge."
+          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+          "scaffolding": {
+            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "C1",
+                "name": "Test Convincing Claims (AO4)",
+                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+              },
+              {
+                "letter": "C2",
+                "name": "Test Limits & Verdict (AO4)",
+                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              }
+            ],
+            "sentence_starters": [
+              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+              "Overall, Interpretation A is partially/largely convincing because..."
+            ],
+            "connectives_label": "Evaluation Connectives",
+            "connectives_bank": [
+              "Tested against own knowledge",
+              "This is supported by",
+              "However, it exaggerates",
+              "Overall"
+            ],
+            "vocab_bank": [
+              "Harrying of the North",
+              "Marcher earldoms",
+              "Exeter",
+              "Edwin and Morcar",
+              "Hereward the Wake",
+              "Ely",
+              "Revolt of the Earls",
+              "Earl Waltheof"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l03_q2",
@@ -3784,7 +4050,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
           "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+          "scaffolding": {
+            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "First Consequence (AO1 + AO2)",
+                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+              },
+              {
+                "letter": "2",
+                "name": "Second Consequence & Wider Context",
+                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "First, this was important because it immediately changed...",
+              "Second, it had wider consequences across the reign because...",
+              "Taken together, its overall importance lay in how it..."
+            ],
+            "connectives_label": "Consequence Connectives",
+            "connectives_bank": [
+              "This mattered because",
+              "As a direct result",
+              "More widely",
+              "Consequently"
+            ],
+            "vocab_bank": [
+              "Harrying of the North",
+              "Marcher earldoms",
+              "Exeter",
+              "Edwin and Morcar",
+              "Hereward the Wake",
+              "Ely",
+              "Revolt of the Earls",
+              "Earl Waltheof"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l03_q3",
@@ -3824,7 +4128,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
           "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 3 (p. 7)"
+          "workbook_badge": "In Printed Workbook • Lesson 3 (p. 7)",
+          "scaffolding": {
+            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+              },
+              {
+                "letter": "2",
+                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "This development began when... which created immediate pressure because...",
+              "As a direct consequence, this escalated into... forcing...",
+              "Ultimately, these connected stages reshaped the wider situation because..."
+            ],
+            "connectives_label": "Causal Connectives",
+            "connectives_bank": [
+              "As a direct consequence",
+              "This triggered",
+              "Which in turn forced",
+              "Escalating into"
+            ],
+            "vocab_bank": [
+              "Harrying of the North",
+              "Marcher earldoms",
+              "Exeter",
+              "Edwin and Morcar",
+              "Hereward the Wake",
+              "Ely",
+              "Revolt of the Earls",
+              "Earl Waltheof"
+            ]
+          }
         }
       ],
       "teacher_notes": {
@@ -4971,7 +5313,45 @@ const unitData = {
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge."
+          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+          "scaffolding": {
+            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "C1",
+                "name": "Test Convincing Claims (AO4)",
+                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+              },
+              {
+                "letter": "C2",
+                "name": "Test Limits & Verdict (AO4)",
+                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              }
+            ],
+            "sentence_starters": [
+              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+              "Overall, Interpretation A is partially/largely convincing because..."
+            ],
+            "connectives_label": "Evaluation Connectives",
+            "connectives_bank": [
+              "Tested against own knowledge",
+              "This is supported by",
+              "However, it exaggerates",
+              "Overall"
+            ],
+            "vocab_bank": [
+              "Royal writs",
+              "Royal treasury",
+              "Patronage",
+              "William II Rufus",
+              "Robert Curthose",
+              "Odo’s 1088 rebellion",
+              "Ranulf Flambard",
+              "New Forest"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l04_q2",
@@ -5011,7 +5391,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
           "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+          "scaffolding": {
+            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "First Consequence (AO1 + AO2)",
+                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+              },
+              {
+                "letter": "2",
+                "name": "Second Consequence & Wider Context",
+                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "First, this was important because it immediately changed...",
+              "Second, it had wider consequences across the reign because...",
+              "Taken together, its overall importance lay in how it..."
+            ],
+            "connectives_label": "Consequence Connectives",
+            "connectives_bank": [
+              "This mattered because",
+              "As a direct result",
+              "More widely",
+              "Consequently"
+            ],
+            "vocab_bank": [
+              "Royal writs",
+              "Royal treasury",
+              "Patronage",
+              "William II Rufus",
+              "Robert Curthose",
+              "Odo’s 1088 rebellion",
+              "Ranulf Flambard",
+              "New Forest"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l04_q3",
@@ -5051,7 +5469,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
           "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+          "scaffolding": {
+            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+              },
+              {
+                "letter": "2",
+                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "This development began when... which created immediate pressure because...",
+              "As a direct consequence, this escalated into... forcing...",
+              "Ultimately, these connected stages reshaped the wider situation because..."
+            ],
+            "connectives_label": "Causal Connectives",
+            "connectives_bank": [
+              "As a direct consequence",
+              "This triggered",
+              "Which in turn forced",
+              "Escalating into"
+            ],
+            "vocab_bank": [
+              "Royal writs",
+              "Royal treasury",
+              "Patronage",
+              "William II Rufus",
+              "Robert Curthose",
+              "Odo’s 1088 rebellion",
+              "Ranulf Flambard",
+              "New Forest"
+            ]
+          }
         }
       ],
       "teacher_notes": {
@@ -6198,7 +6654,45 @@ const unitData = {
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge."
+          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+          "scaffolding": {
+            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "C1",
+                "name": "Test Convincing Claims (AO4)",
+                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+              },
+              {
+                "letter": "C2",
+                "name": "Test Limits & Verdict (AO4)",
+                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              }
+            ],
+            "sentence_starters": [
+              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+              "Overall, Interpretation A is partially/largely convincing because..."
+            ],
+            "connectives_label": "Evaluation Connectives",
+            "connectives_bank": [
+              "Tested against own knowledge",
+              "This is supported by",
+              "However, it exaggerates",
+              "Overall"
+            ],
+            "vocab_bank": [
+              "Feudal system",
+              "Tenants-in-chief",
+              "Knight service",
+              "Homage",
+              "Villeins",
+              "Primogeniture",
+              "Feudal relief",
+              "Forfeiture"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l05_q2",
@@ -6238,7 +6732,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
           "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 5 (p. 11)"
+          "workbook_badge": "In Printed Workbook • Lesson 5 (p. 11)",
+          "scaffolding": {
+            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "First Consequence (AO1 + AO2)",
+                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+              },
+              {
+                "letter": "2",
+                "name": "Second Consequence & Wider Context",
+                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "First, this was important because it immediately changed...",
+              "Second, it had wider consequences across the reign because...",
+              "Taken together, its overall importance lay in how it..."
+            ],
+            "connectives_label": "Consequence Connectives",
+            "connectives_bank": [
+              "This mattered because",
+              "As a direct result",
+              "More widely",
+              "Consequently"
+            ],
+            "vocab_bank": [
+              "Feudal system",
+              "Tenants-in-chief",
+              "Knight service",
+              "Homage",
+              "Villeins",
+              "Primogeniture",
+              "Feudal relief",
+              "Forfeiture"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l05_q3",
@@ -6278,7 +6810,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
           "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+          "scaffolding": {
+            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+              },
+              {
+                "letter": "2",
+                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "This development began when... which created immediate pressure because...",
+              "As a direct consequence, this escalated into... forcing...",
+              "Ultimately, these connected stages reshaped the wider situation because..."
+            ],
+            "connectives_label": "Causal Connectives",
+            "connectives_bank": [
+              "As a direct consequence",
+              "This triggered",
+              "Which in turn forced",
+              "Escalating into"
+            ],
+            "vocab_bank": [
+              "Feudal system",
+              "Tenants-in-chief",
+              "Knight service",
+              "Homage",
+              "Villeins",
+              "Primogeniture",
+              "Feudal relief",
+              "Forfeiture"
+            ]
+          }
         }
       ],
       "teacher_notes": {
@@ -7420,7 +7990,45 @@ const unitData = {
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge."
+          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+          "scaffolding": {
+            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "C1",
+                "name": "Test Convincing Claims (AO4)",
+                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+              },
+              {
+                "letter": "C2",
+                "name": "Test Limits & Verdict (AO4)",
+                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              }
+            ],
+            "sentence_starters": [
+              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+              "Overall, Interpretation A is partially/largely convincing because..."
+            ],
+            "connectives_label": "Evaluation Connectives",
+            "connectives_bank": [
+              "Tested against own knowledge",
+              "This is supported by",
+              "However, it exaggerates",
+              "Overall"
+            ],
+            "vocab_bank": [
+              "Trial by ordeal",
+              "Trial by battle",
+              "Murdrum fine",
+              "Forest laws",
+              "New Forest",
+              "Domesday Book",
+              "Oath of Salisbury",
+              "Tithing"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l06_q2",
@@ -7460,7 +8068,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
           "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+          "scaffolding": {
+            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "First Consequence (AO1 + AO2)",
+                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+              },
+              {
+                "letter": "2",
+                "name": "Second Consequence & Wider Context",
+                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "First, this was important because it immediately changed...",
+              "Second, it had wider consequences across the reign because...",
+              "Taken together, its overall importance lay in how it..."
+            ],
+            "connectives_label": "Consequence Connectives",
+            "connectives_bank": [
+              "This mattered because",
+              "As a direct result",
+              "More widely",
+              "Consequently"
+            ],
+            "vocab_bank": [
+              "Trial by ordeal",
+              "Trial by battle",
+              "Murdrum fine",
+              "Forest laws",
+              "New Forest",
+              "Domesday Book",
+              "Oath of Salisbury",
+              "Tithing"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l06_q3",
@@ -7500,7 +8146,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
           "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 6 (p. 13)"
+          "workbook_badge": "In Printed Workbook • Lesson 6 (p. 13)",
+          "scaffolding": {
+            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+              },
+              {
+                "letter": "2",
+                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "This development began when... which created immediate pressure because...",
+              "As a direct consequence, this escalated into... forcing...",
+              "Ultimately, these connected stages reshaped the wider situation because..."
+            ],
+            "connectives_label": "Causal Connectives",
+            "connectives_bank": [
+              "As a direct consequence",
+              "This triggered",
+              "Which in turn forced",
+              "Escalating into"
+            ],
+            "vocab_bank": [
+              "Trial by ordeal",
+              "Trial by battle",
+              "Murdrum fine",
+              "Forest laws",
+              "New Forest",
+              "Domesday Book",
+              "Oath of Salisbury",
+              "Tithing"
+            ]
+          }
         }
       ],
       "teacher_notes": {
@@ -8636,7 +9320,45 @@ const unitData = {
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge."
+          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+          "scaffolding": {
+            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "C1",
+                "name": "Test Convincing Claims (AO4)",
+                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+              },
+              {
+                "letter": "C2",
+                "name": "Test Limits & Verdict (AO4)",
+                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              }
+            ],
+            "sentence_starters": [
+              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+              "Overall, Interpretation A is partially/largely convincing because..."
+            ],
+            "connectives_label": "Evaluation Connectives",
+            "connectives_bank": [
+              "Tested against own knowledge",
+              "This is supported by",
+              "However, it exaggerates",
+              "Overall"
+            ],
+            "vocab_bank": [
+              "Open-field system",
+              "Reeve",
+              "Pottage",
+              "Wattle and daub",
+              "Cottars and bordars",
+              "Regional devastation",
+              "Domesday waste",
+              "Mill monopoly"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l07_q2",
@@ -8676,7 +9398,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
           "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+          "scaffolding": {
+            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "First Consequence (AO1 + AO2)",
+                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+              },
+              {
+                "letter": "2",
+                "name": "Second Consequence & Wider Context",
+                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "First, this was important because it immediately changed...",
+              "Second, it had wider consequences across the reign because...",
+              "Taken together, its overall importance lay in how it..."
+            ],
+            "connectives_label": "Consequence Connectives",
+            "connectives_bank": [
+              "This mattered because",
+              "As a direct result",
+              "More widely",
+              "Consequently"
+            ],
+            "vocab_bank": [
+              "Open-field system",
+              "Reeve",
+              "Pottage",
+              "Wattle and daub",
+              "Cottars and bordars",
+              "Regional devastation",
+              "Domesday waste",
+              "Mill monopoly"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l07_q3",
@@ -8716,7 +9476,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
           "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+          "scaffolding": {
+            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+              },
+              {
+                "letter": "2",
+                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "This development began when... which created immediate pressure because...",
+              "As a direct consequence, this escalated into... forcing...",
+              "Ultimately, these connected stages reshaped the wider situation because..."
+            ],
+            "connectives_label": "Causal Connectives",
+            "connectives_bank": [
+              "As a direct consequence",
+              "This triggered",
+              "Which in turn forced",
+              "Escalating into"
+            ],
+            "vocab_bank": [
+              "Open-field system",
+              "Reeve",
+              "Pottage",
+              "Wattle and daub",
+              "Cottars and bordars",
+              "Regional devastation",
+              "Domesday waste",
+              "Mill monopoly"
+            ]
+          }
         }
       ],
       "teacher_notes": {
@@ -9852,7 +10650,45 @@ const unitData = {
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge."
+          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+          "scaffolding": {
+            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "C1",
+                "name": "Test Convincing Claims (AO4)",
+                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+              },
+              {
+                "letter": "C2",
+                "name": "Test Limits & Verdict (AO4)",
+                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              }
+            ],
+            "sentence_starters": [
+              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+              "Overall, Interpretation A is partially/largely convincing because..."
+            ],
+            "connectives_label": "Evaluation Connectives",
+            "connectives_bank": [
+              "Tested against own knowledge",
+              "This is supported by",
+              "However, it exaggerates",
+              "Overall"
+            ],
+            "vocab_bank": [
+              "Burgess",
+              "Burgage tenure",
+              "Guild",
+              "French borough",
+              "Stone buildings",
+              "Jewish financiers",
+              "Anglo-Norman French",
+              "Wool trade"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l08_q2",
@@ -9892,7 +10728,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
           "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 8 (p. 17)"
+          "workbook_badge": "In Printed Workbook • Lesson 8 (p. 17)",
+          "scaffolding": {
+            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "First Consequence (AO1 + AO2)",
+                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+              },
+              {
+                "letter": "2",
+                "name": "Second Consequence & Wider Context",
+                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "First, this was important because it immediately changed...",
+              "Second, it had wider consequences across the reign because...",
+              "Taken together, its overall importance lay in how it..."
+            ],
+            "connectives_label": "Consequence Connectives",
+            "connectives_bank": [
+              "This mattered because",
+              "As a direct result",
+              "More widely",
+              "Consequently"
+            ],
+            "vocab_bank": [
+              "Burgess",
+              "Burgage tenure",
+              "Guild",
+              "French borough",
+              "Stone buildings",
+              "Jewish financiers",
+              "Anglo-Norman French",
+              "Wool trade"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l08_q3",
@@ -9932,7 +10806,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
           "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+          "scaffolding": {
+            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+              },
+              {
+                "letter": "2",
+                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "This development began when... which created immediate pressure because...",
+              "As a direct consequence, this escalated into... forcing...",
+              "Ultimately, these connected stages reshaped the wider situation because..."
+            ],
+            "connectives_label": "Causal Connectives",
+            "connectives_bank": [
+              "As a direct consequence",
+              "This triggered",
+              "Which in turn forced",
+              "Escalating into"
+            ],
+            "vocab_bank": [
+              "Burgess",
+              "Burgage tenure",
+              "Guild",
+              "French borough",
+              "Stone buildings",
+              "Jewish financiers",
+              "Anglo-Norman French",
+              "Wool trade"
+            ]
+          }
         }
       ],
       "teacher_notes": {
@@ -11073,7 +11985,45 @@ const unitData = {
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge."
+          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+          "scaffolding": {
+            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "C1",
+                "name": "Test Convincing Claims (AO4)",
+                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+              },
+              {
+                "letter": "C2",
+                "name": "Test Limits & Verdict (AO4)",
+                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              }
+            ],
+            "sentence_starters": [
+              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+              "Overall, Interpretation A is partially/largely convincing because..."
+            ],
+            "connectives_label": "Evaluation Connectives",
+            "connectives_bank": [
+              "Tested against own knowledge",
+              "This is supported by",
+              "However, it exaggerates",
+              "Overall"
+            ],
+            "vocab_bank": [
+              "Archbishop Stigand",
+              "Normanisation",
+              "Archbishop Lanfranc",
+              "Simony",
+              "Pluralism",
+              "Nepotism",
+              "Clerical celibacy",
+              "Church courts"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l09_q2",
@@ -11113,7 +12063,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
           "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+          "scaffolding": {
+            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "First Consequence (AO1 + AO2)",
+                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+              },
+              {
+                "letter": "2",
+                "name": "Second Consequence & Wider Context",
+                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "First, this was important because it immediately changed...",
+              "Second, it had wider consequences across the reign because...",
+              "Taken together, its overall importance lay in how it..."
+            ],
+            "connectives_label": "Consequence Connectives",
+            "connectives_bank": [
+              "This mattered because",
+              "As a direct result",
+              "More widely",
+              "Consequently"
+            ],
+            "vocab_bank": [
+              "Archbishop Stigand",
+              "Normanisation",
+              "Archbishop Lanfranc",
+              "Simony",
+              "Pluralism",
+              "Nepotism",
+              "Clerical celibacy",
+              "Church courts"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l09_q3",
@@ -11153,7 +12141,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
           "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 9 (p. 19)"
+          "workbook_badge": "In Printed Workbook • Lesson 9 (p. 19)",
+          "scaffolding": {
+            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+              },
+              {
+                "letter": "2",
+                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "This development began when... which created immediate pressure because...",
+              "As a direct consequence, this escalated into... forcing...",
+              "Ultimately, these connected stages reshaped the wider situation because..."
+            ],
+            "connectives_label": "Causal Connectives",
+            "connectives_bank": [
+              "As a direct consequence",
+              "This triggered",
+              "Which in turn forced",
+              "Escalating into"
+            ],
+            "vocab_bank": [
+              "Archbishop Stigand",
+              "Normanisation",
+              "Archbishop Lanfranc",
+              "Simony",
+              "Pluralism",
+              "Nepotism",
+              "Clerical celibacy",
+              "Church courts"
+            ]
+          }
         }
       ],
       "teacher_notes": {
@@ -12300,7 +13326,45 @@ const unitData = {
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge."
+          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+          "scaffolding": {
+            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "C1",
+                "name": "Test Convincing Claims (AO4)",
+                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+              },
+              {
+                "letter": "C2",
+                "name": "Test Limits & Verdict (AO4)",
+                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              }
+            ],
+            "sentence_starters": [
+              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+              "Overall, Interpretation A is partially/largely convincing because..."
+            ],
+            "connectives_label": "Evaluation Connectives",
+            "connectives_bank": [
+              "Tested against own knowledge",
+              "This is supported by",
+              "However, it exaggerates",
+              "Overall"
+            ],
+            "vocab_bank": [
+              "Tithes",
+              "Romanesque architecture",
+              "Chevron carving",
+              "Archdeacon",
+              "Parish priest",
+              "Cathedral school",
+              "Rib vault",
+              "Diocese"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l10_q2",
@@ -12340,7 +13404,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
           "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+          "scaffolding": {
+            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "First Consequence (AO1 + AO2)",
+                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+              },
+              {
+                "letter": "2",
+                "name": "Second Consequence & Wider Context",
+                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "First, this was important because it immediately changed...",
+              "Second, it had wider consequences across the reign because...",
+              "Taken together, its overall importance lay in how it..."
+            ],
+            "connectives_label": "Consequence Connectives",
+            "connectives_bank": [
+              "This mattered because",
+              "As a direct result",
+              "More widely",
+              "Consequently"
+            ],
+            "vocab_bank": [
+              "Tithes",
+              "Romanesque architecture",
+              "Chevron carving",
+              "Archdeacon",
+              "Parish priest",
+              "Cathedral school",
+              "Rib vault",
+              "Diocese"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l10_q3",
@@ -12380,7 +13482,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
           "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+          "scaffolding": {
+            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+              },
+              {
+                "letter": "2",
+                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "This development began when... which created immediate pressure because...",
+              "As a direct consequence, this escalated into... forcing...",
+              "Ultimately, these connected stages reshaped the wider situation because..."
+            ],
+            "connectives_label": "Causal Connectives",
+            "connectives_bank": [
+              "As a direct consequence",
+              "This triggered",
+              "Which in turn forced",
+              "Escalating into"
+            ],
+            "vocab_bank": [
+              "Tithes",
+              "Romanesque architecture",
+              "Chevron carving",
+              "Archdeacon",
+              "Parish priest",
+              "Cathedral school",
+              "Rib vault",
+              "Diocese"
+            ]
+          }
         }
       ],
       "teacher_notes": {
@@ -13521,7 +14661,45 @@ const unitData = {
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge."
+          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+          "scaffolding": {
+            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "C1",
+                "name": "Test Convincing Claims (AO4)",
+                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+              },
+              {
+                "letter": "C2",
+                "name": "Test Limits & Verdict (AO4)",
+                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              }
+            ],
+            "sentence_starters": [
+              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+              "Overall, Interpretation A is partially/largely convincing because..."
+            ],
+            "connectives_label": "Evaluation Connectives",
+            "connectives_bank": [
+              "Tested against own knowledge",
+              "This is supported by",
+              "However, it exaggerates",
+              "Overall"
+            ],
+            "vocab_bank": [
+              "Pope Gregory VII",
+              "Peter’s Pence",
+              "Church vacancies",
+              "Ranulf Flambard",
+              "Archbishop Anselm",
+              "Pallium",
+              "Council of Rockingham",
+              "Investiture Controversy"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l11_q2",
@@ -13561,7 +14739,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
           "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 11 (p. 23)"
+          "workbook_badge": "In Printed Workbook • Lesson 11 (p. 23)",
+          "scaffolding": {
+            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "First Consequence (AO1 + AO2)",
+                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+              },
+              {
+                "letter": "2",
+                "name": "Second Consequence & Wider Context",
+                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "First, this was important because it immediately changed...",
+              "Second, it had wider consequences across the reign because...",
+              "Taken together, its overall importance lay in how it..."
+            ],
+            "connectives_label": "Consequence Connectives",
+            "connectives_bank": [
+              "This mattered because",
+              "As a direct result",
+              "More widely",
+              "Consequently"
+            ],
+            "vocab_bank": [
+              "Pope Gregory VII",
+              "Peter’s Pence",
+              "Church vacancies",
+              "Ranulf Flambard",
+              "Archbishop Anselm",
+              "Pallium",
+              "Council of Rockingham",
+              "Investiture Controversy"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l11_q3",
@@ -13601,7 +14817,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
           "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+          "scaffolding": {
+            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+              },
+              {
+                "letter": "2",
+                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "This development began when... which created immediate pressure because...",
+              "As a direct consequence, this escalated into... forcing...",
+              "Ultimately, these connected stages reshaped the wider situation because..."
+            ],
+            "connectives_label": "Causal Connectives",
+            "connectives_bank": [
+              "As a direct consequence",
+              "This triggered",
+              "Which in turn forced",
+              "Escalating into"
+            ],
+            "vocab_bank": [
+              "Pope Gregory VII",
+              "Peter’s Pence",
+              "Church vacancies",
+              "Ranulf Flambard",
+              "Archbishop Anselm",
+              "Pallium",
+              "Council of Rockingham",
+              "Investiture Controversy"
+            ]
+          }
         }
       ],
       "teacher_notes": {
@@ -14743,7 +15997,45 @@ const unitData = {
               "verdict": "Level 4 sustained analytical response using crisp 1066–c1100 contextual precision directly tied to the AQA Paper 2B command word."
             }
           },
-          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge."
+          "mark_scheme": "Level 1 (1–2m): Simple agreement/disagreement or basic fact check. Level 2 (3–4m cap): Paraphrases or explains one point using basic own knowledge. Level 3 (5–6m): Weighs both convincing strengths and limits/exaggerations. Level 4 (7–8m): Complex, sustained evaluation judging overall convincingness purely via contextual knowledge.",
+          "scaffolding": {
+            "acronym": "Test 2+ Claims vs Own Knowledge + Limits + Verdict (0 Provenance) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "C1",
+                "name": "Test Convincing Claims (AO4)",
+                "prompt": "Select two specific claims from Interpretation A and validate them with exact contextual knowledge."
+              },
+              {
+                "letter": "C2",
+                "name": "Test Limits & Verdict (AO4)",
+                "prompt": "Explain what Interpretation A exaggerates or omits using own knowledge, then judge how convincing it is overall (0 marks for provenance; target 100–140 words)."
+              }
+            ],
+            "sentence_starters": [
+              "Interpretation A is convincing where it claims \"...\" because from my own knowledge...",
+              "However, Interpretation A is less convincing where it overlooks or exaggerates... since contextual evidence shows...",
+              "Overall, Interpretation A is partially/largely convincing because..."
+            ],
+            "connectives_label": "Evaluation Connectives",
+            "connectives_bank": [
+              "Tested against own knowledge",
+              "This is supported by",
+              "However, it exaggerates",
+              "Overall"
+            ],
+            "vocab_bank": [
+              "Monasticism",
+              "Benedictine houses",
+              "Cluniac orders",
+              "Monastic Constitutions",
+              "Chapter house",
+              "Scriptorium",
+              "Almoner",
+              "Latin usage"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l12_q2",
@@ -14783,7 +16075,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Simple descriptive facts. Level 2 (3–4m cap): Descriptive story or explains one basic reason for importance. Level 3 (5–6m): Explains two developed reasons with precise Norman details. Level 4 (7–8m): Analyses immediate and broader structural importance across Norman England.",
           "inWorkbook": false,
-          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+          "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+          "scaffolding": {
+            "acronym": "2+ Concrete Consequences (Immediate + Wider Context) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "First Consequence (AO1 + AO2)",
+                "prompt": "Explain one major consequence (\"what difference it made\") with exact factual evidence."
+              },
+              {
+                "letter": "2",
+                "name": "Second Consequence & Wider Context",
+                "prompt": "Explain a second distinct consequence and link both to wider stability, control, or society (target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "First, this was important because it immediately changed...",
+              "Second, it had wider consequences across the reign because...",
+              "Taken together, its overall importance lay in how it..."
+            ],
+            "connectives_label": "Consequence Connectives",
+            "connectives_bank": [
+              "This mattered because",
+              "As a direct result",
+              "More widely",
+              "Consequently"
+            ],
+            "vocab_bank": [
+              "Monasticism",
+              "Benedictine houses",
+              "Cluniac orders",
+              "Monastic Constitutions",
+              "Chapter house",
+              "Scriptorium",
+              "Almoner",
+              "Latin usage"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l12_q3",
@@ -14823,7 +16153,45 @@ const unitData = {
           },
           "mark_scheme": "Level 1 (1–2m): Basic chronological description. Level 2 (3–4m cap): Descriptive sequence or one cause/change without wider causal links. Level 3 (5–6m): Analytical account showing connected causation across multiple stages. Level 4 (7–8m): Coherent, complex sequence evaluating cause, consequence, and long-term impact.",
           "inWorkbook": true,
-          "workbook_badge": "In Printed Workbook • Lesson 12 (p. 25)"
+          "workbook_badge": "In Printed Workbook • Lesson 12 (p. 25)",
+          "scaffolding": {
+            "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+              },
+              {
+                "letter": "2",
+                "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "This development began when... which created immediate pressure because...",
+              "As a direct consequence, this escalated into... forcing...",
+              "Ultimately, these connected stages reshaped the wider situation because..."
+            ],
+            "connectives_label": "Causal Connectives",
+            "connectives_bank": [
+              "As a direct consequence",
+              "This triggered",
+              "Which in turn forced",
+              "Escalating into"
+            ],
+            "vocab_bank": [
+              "Monasticism",
+              "Benedictine houses",
+              "Cluniac orders",
+              "Monastic Constitutions",
+              "Chapter house",
+              "Scriptorium",
+              "Almoner",
+              "Latin usage"
+            ]
+          }
         }
       ],
       "teacher_notes": {
@@ -15966,7 +17334,55 @@ const unitData = {
               "verdict": "Level 4 sustained evaluation weighing the stated factor against two rivals using precise physical site evidence—zero tour-guide padding and zero provenance (0 SPaG)."
             }
           },
-          "mark_scheme": "Level 1 (1–4m): Simple assertions / descriptive tour. Level 2 (5–8m): Basic explanation linking one site aspect. Level 3 (9–12m): Structured multi-factor analysis with named site features. Level 4 (13–16m): Sustained comparative evaluation weighing site evidence against wider Norman context (0 SPaG)."
+          "mark_scheme": "Level 1 (1–4m): Simple assertions / descriptive tour. Level 2 (5–8m): Basic explanation linking one site aspect. Level 3 (9–12m): Structured multi-factor analysis with named site features. Level 4 (13–16m): Sustained comparative evaluation weighing site evidence against wider Norman context (0 SPaG).",
+          "scaffolding": {
+            "acronym": "Site Features + Named Factor + 2 Rival Factors + Verdict (0 SPaG) • 24 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "S1",
+                "name": "Named Factor + Site Evidence",
+                "prompt": "Test the named factor directly against specific physical features of the site (design, location, function, or people)."
+              },
+              {
+                "letter": "S2",
+                "name": "Rival Factor 1 + Site Evidence",
+                "prompt": "Analyse a second key factor revealed by the site’s physical layout, events, or patronage."
+              },
+              {
+                "letter": "S3",
+                "name": "Rival Factor 2 + Wider Context",
+                "prompt": "Examine a third factor linking physical evidence directly to wider politics, religion, or culture."
+              },
+              {
+                "letter": "V",
+                "name": "Substantiated Verdict (0 SPaG)",
+                "prompt": "Reach a balanced judgement growing directly out of your site-integrated points (target 290–370 words)."
+              }
+            ],
+            "sentence_starters": [
+              "Physical features at the site strongly support the statement because...",
+              "However, other aspects of the site’s design and history reveal that... was equally important because...",
+              "Overall, while the named factor shaped..., the site as a whole demonstrates that..."
+            ],
+            "connectives_label": "Site-Analysis Connectives",
+            "connectives_bank": [
+              "Reflected physically by",
+              "Beyond this single purpose",
+              "Combined with wider context",
+              "Overall"
+            ],
+            "vocab_bank": [
+              "Historic environment",
+              "Paper 2B Question 4",
+              "Battle of Hastings (2027)",
+              "The White Tower (2028)",
+              "Castle Acre Priory (2029)",
+              "Bishop Gundulf",
+              "Caen limestone",
+              "Tour-guide trap"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l13_q2",
@@ -16006,7 +17422,55 @@ const unitData = {
             }
           },
           "mark_scheme": "Level 1 (1–4m): Simple assertions / descriptive tour. Level 2 (5–8m): Basic explanation linking one site aspect. Level 3 (9–12m): Structured multi-factor analysis with named site features. Level 4 (13–16m): Sustained comparative evaluation weighing site evidence against wider Norman context (0 SPaG).",
-          "workbook_badge": "2028 Prescribed Site • 8p Pack Available"
+          "workbook_badge": "2028 Prescribed Site • 8p Pack Available",
+          "scaffolding": {
+            "acronym": "Site Features + Named Factor + 2 Rival Factors + Verdict (0 SPaG) • 24 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "S1",
+                "name": "Named Factor + Site Evidence",
+                "prompt": "Test the named factor directly against specific physical features of the site (design, location, function, or people)."
+              },
+              {
+                "letter": "S2",
+                "name": "Rival Factor 1 + Site Evidence",
+                "prompt": "Analyse a second key factor revealed by the site’s physical layout, events, or patronage."
+              },
+              {
+                "letter": "S3",
+                "name": "Rival Factor 2 + Wider Context",
+                "prompt": "Examine a third factor linking physical evidence directly to wider politics, religion, or culture."
+              },
+              {
+                "letter": "V",
+                "name": "Substantiated Verdict (0 SPaG)",
+                "prompt": "Reach a balanced judgement growing directly out of your site-integrated points (target 290–370 words)."
+              }
+            ],
+            "sentence_starters": [
+              "Physical features at the site strongly support the statement because...",
+              "However, other aspects of the site’s design and history reveal that... was equally important because...",
+              "Overall, while the named factor shaped..., the site as a whole demonstrates that..."
+            ],
+            "connectives_label": "Site-Analysis Connectives",
+            "connectives_bank": [
+              "Reflected physically by",
+              "Beyond this single purpose",
+              "Combined with wider context",
+              "Overall"
+            ],
+            "vocab_bank": [
+              "Historic environment",
+              "Paper 2B Question 4",
+              "Battle of Hastings (2027)",
+              "The White Tower (2028)",
+              "Castle Acre Priory (2029)",
+              "Bishop Gundulf",
+              "Caen limestone",
+              "Tour-guide trap"
+            ]
+          }
         },
         {
           "id": "aqa_norman_england_l13_q3",
@@ -16046,7 +17510,55 @@ const unitData = {
             }
           },
           "mark_scheme": "Level 1 (1–4m): Simple assertions / descriptive tour. Level 2 (5–8m): Basic explanation linking one site aspect. Level 3 (9–12m): Structured multi-factor analysis with named site features. Level 4 (13–16m): Sustained comparative evaluation weighing site evidence against wider Norman context (0 SPaG).",
-          "workbook_badge": "2029 Prescribed Site • 8p Pack Available"
+          "workbook_badge": "2029 Prescribed Site • 8p Pack Available",
+          "scaffolding": {
+            "acronym": "Site Features + Named Factor + 2 Rival Factors + Verdict (0 SPaG) • 24 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "S1",
+                "name": "Named Factor + Site Evidence",
+                "prompt": "Test the named factor directly against specific physical features of the site (design, location, function, or people)."
+              },
+              {
+                "letter": "S2",
+                "name": "Rival Factor 1 + Site Evidence",
+                "prompt": "Analyse a second key factor revealed by the site’s physical layout, events, or patronage."
+              },
+              {
+                "letter": "S3",
+                "name": "Rival Factor 2 + Wider Context",
+                "prompt": "Examine a third factor linking physical evidence directly to wider politics, religion, or culture."
+              },
+              {
+                "letter": "V",
+                "name": "Substantiated Verdict (0 SPaG)",
+                "prompt": "Reach a balanced judgement growing directly out of your site-integrated points (target 290–370 words)."
+              }
+            ],
+            "sentence_starters": [
+              "Physical features at the site strongly support the statement because...",
+              "However, other aspects of the site’s design and history reveal that... was equally important because...",
+              "Overall, while the named factor shaped..., the site as a whole demonstrates that..."
+            ],
+            "connectives_label": "Site-Analysis Connectives",
+            "connectives_bank": [
+              "Reflected physically by",
+              "Beyond this single purpose",
+              "Combined with wider context",
+              "Overall"
+            ],
+            "vocab_bank": [
+              "Historic environment",
+              "Paper 2B Question 4",
+              "Battle of Hastings (2027)",
+              "The White Tower (2028)",
+              "Castle Acre Priory (2029)",
+              "Bishop Gundulf",
+              "Caen limestone",
+              "Tour-guide trap"
+            ]
+          }
         }
       ],
       "teacher_notes": {

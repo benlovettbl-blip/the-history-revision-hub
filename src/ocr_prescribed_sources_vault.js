@@ -37,15 +37,26 @@ export function highlightGreenQuotesHtml(rawHtmlOrText, goldenQuotes = []) {
         for (const gq of goldenQuotes) {
           const clean = String(gq || '').trim();
           if (!clean || clean.length < 4) continue;
-          const escaped = clean.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-          const subTokens = textNode.split(/(<mark\b[^>]*>[\s\S]*?<\/mark>)/gi);
-          textNode = subTokens
-            .map((st) => {
-              if (!st || st.startsWith('<mark')) return st;
-              const rx = new RegExp(`(${escaped})`, 'i');
-              return st.replace(rx, '<mark class="ocr-quote-green">“$1”</mark>');
-            })
-            .join('');
+          const variants = Array.from(new Set([escHtml(clean), clean]));
+          for (const candidate of variants) {
+            const escaped = candidate.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+            const subTokens = textNode.split(/(<mark\b[^>]*>[\s\S]*?<\/mark>)/gi);
+            textNode = subTokens
+              .map((st) => {
+                if (!st || st.startsWith('<mark')) return st;
+                const dblRx = new RegExp(`(?:&quot;|"|“)(${escaped})(?:&quot;|"|”)`, 'i');
+                if (dblRx.test(st)) {
+                  return st.replace(dblRx, '<mark class="ocr-quote-green">“$1”</mark>');
+                }
+                const sglRx = new RegExp(`(?:&#39;|'|‘)(${escaped})(?:&#39;|'|’)`, 'i');
+                if (sglRx.test(st)) {
+                  return st.replace(sglRx, '<mark class="ocr-quote-green">‘$1’</mark>');
+                }
+                const bareRx = new RegExp(`(${escaped})`, 'i');
+                return st.replace(bareRx, '<mark class="ocr-quote-green">$1</mark>');
+              })
+              .join('');
+          }
         }
       }
       return textNode;

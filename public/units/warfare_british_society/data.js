@@ -5339,7 +5339,8 @@ export default {
                 "text": "<p>Medieval recruitment shifted from short unpaid feudal duty to professional paid contracts between c1250–1320 and 1415. In c1250–1320, barons owed only forty-day feudal service, which expired mid-campaign, while reluctant villagers bribed Commissioners of Array to stay home. By 1415, Henry V raised his Agincourt army using written indentures with noble captains, paying archers six pence a day—double a carpenter’s wage—plus ransom shares so disciplined retinues stayed on campaign.</p>",
                 "verdict": "4/4 marks — One clear similarity or difference supported with accurate, specific historical detail from both periods."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding recruitment of medieval armies (c1250–1320) changed by 1415 supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "4 marks",
@@ -5385,7 +5386,8 @@ export default {
                 "text": "<p>Both Edward I at Falkirk (1298) and Henry V at Agincourt (1415) relied on combined-arms discipline and sustained longbow firepower to defeat determined enemies. At Falkirk, Edward I halted reckless knights and ordered Welsh bowmen to break William Wallace’s dense schiltrons before launching his decisive assault. Similarly, at Agincourt, Henry V positioned 6,000 archers between woods behind six-foot oak stakes, coordinating arrow volleys with dismounted men-at-arms fighting shoulder to shoulder.</p>",
                 "verdict": "4/4 marks — One clear similarity or difference supported with accurate, specific historical detail from both periods."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding Edward I’s tactics at Falkirk (1298) were similar to Henry V’s tactics at A… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "4 marks",
@@ -5431,7 +5433,8 @@ export default {
                 "text": "<p>Pitched battles shifted from noble cavalry dominance in c1250 to dismounted combined-arms defence by 1415. In c1250, mounted knights in linked chainmail expected heavy lance charges to settle battles quickly against peasant spearmen. At Agincourt in 1415, however, archers made up four-fifths of Henry V’s army behind sharpened stakes, while dismounted English and French men-at-arms wore 60 to 80 pounds of full steel plate and fought in dense mud.</p>",
                 "verdict": "4/4 marks — One clear similarity or difference supported with accurate, specific historical detail from both periods."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding fighting a pitched battle in c1250 was different from fighting at Agincourt… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "12 marks",
@@ -5481,7 +5484,8 @@ export default {
                 "text": "<p>One crucial reason why English armies won decisive victories against larger forces at Falkirk (1298) and Agincourt (1415) was the lethal firepower of <strong>Welsh and English longbowmen</strong>. Firing 100-pound yew bows at 10 to 15 arrows per minute, Welsh archers from Gwent and Glamorgan tore open William Wallace’s static twelve-foot spear schiltrons at Falkirk after heavy cavalry stalled. At Agincourt, Henry V’s 6,000 archers formed four-fifths of his army, loosing over 60,000 arrows a minute from 250 yards into French warhorses. Therefore, massed longbowmen explain why English armies won decisive victories against larger forces in both battles.</p><p>A second reason why English armies won decisive victories against larger forces at Falkirk (1298) and Agincourt (1415) was <strong>commander leadership and terrain</strong>. Although Wallace used a boggy stream well, Edward I regained command grip and combined bowmen with regrouped cavalry. Even better, Henry V anchored ~7,000 sick English troops between Agincourt and Tramecourt woods behind rain-soaked ploughed clay and angled six-foot oak stakes, advancing boldly under Sir Thomas Erpingham and fighting in his crowned helm to steady morale. Consequently, decisive leadership and smart ground enabled outnumbered English armies to defeat larger forces.</p><p>A third and final reason why English armies won decisive victories against larger forces at Falkirk (1298) and Agincourt (1415) was <strong>enemy divisions and tactical errors</strong>. At Falkirk, jealous Scottish nobles deserted the field with Wallace’s 500 horsemen, exposing Ettrick bowmen. At Agincourt, proud French nobles sidelined crossbowmen and crowded men-at-arms wearing 60 to 80 pounds of steel plate so tightly in mud that fallen knights suffocated. As a result, enemy blunders combined with English bows and terrain to seal decisive victories.</p>",
                 "verdict": "12/12 marks — Three richly developed PEEL paragraphs (two stimulus points + own knowledge) with unmistakable bookend links to the question."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on English armies won decisive victories against larger forces at Falkirk (129… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -10601,7 +10605,8 @@ export default {
                 "text": "<p>Recruitment and training shifted from temporary retinues in c1250–1500 to a national standing force by 1645. Medieval kings relied on feudal levies, Commissioners of Array, or temporary indenture contracts, with villagers learning archery individually on Sundays. By contrast, Parliament’s 1645 New Model Army created a 22,000-man national force in Venetian red coats paid 8 pence daily from Westminster taxes, led by officers promoted on merit and drilled daily using printed manuals.</p>",
                 "verdict": "4/4 marks — One clear similarity or difference supported with accurate, specific historical detail from both periods."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding recruiting and training the New Model Army (1645) differed from medieval ar… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "4 marks",
@@ -10647,7 +10652,8 @@ export default {
                 "text": "<p>In both periods, ordinary civilians carried heavy financial burdens and suffered from forced seizures of food and property. Between c1250 and 1500, villagers faced poll taxes and royal purveyance seizing carts and grain at low prices, alongside northern and coastal raids. Similarly, during the 1642–51 Civil Wars, weekly Assessment levies and daily Excise duties hit households tenfold harder, while free quarter and requisitioning sparked 20,000 armed Clubmen to resist looting.</p>",
                 "verdict": "4/4 marks — One clear similarity or difference supported with accurate, specific historical detail from both periods."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding civilians suffered similarly during Medieval (c1250–1500) and Civil War cam… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "4 marks",
@@ -10693,7 +10699,8 @@ export default {
                 "text": "<p>Infantry combat shifted from mixed pike-and-shot blocks in 1645 to uniform firepower by 1700. At Naseby in 1645, slow matchlock musketeers firing once a minute with glowing cords relied on sixteen-foot pikemen to protect them from cavalry, and infantry clashed in push-of-pike melees. By 1700, reliable flintlock muskets using paper cartridges tripled fire rates, and socket bayonets let every redcoat defend against cavalry without needing pikes.</p>",
                 "verdict": "4/4 marks — One clear similarity or difference supported with accurate, specific historical detail from both periods."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding infantry combat in 1645 differed from infantry combat by 1700 supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "12 marks",
@@ -10743,7 +10750,8 @@ export default {
                 "text": "<p>One decisive reason why Parliament’s New Model Army won a decisive victory at the Battle of Naseby (14 June 1645) was <strong>Oliver Cromwell and his disciplined Ironsides</strong>. While Charles I’s veteran footmen pushed Parliament’s green front line backward in the centre, Cromwell’s tightly drilled Ironsides crushed Sir Marmaduke Langdale’s northern Royalist horse on the eastern slope within twenty minutes. Unlike reckless noble riders, Cromwell halted half his troopers cleanly and wheeled them left into the bare flanks of Royalist infantry. Therefore, Cromwell’s disciplined Ironsides explain why the New Model Army won a decisive victory at Naseby.</p><p>A second reason why Parliament’s New Model Army won a decisive victory at the Battle of Naseby (14 June 1645) was <strong>Prince Rupert’s cavalry indiscipline</strong>. After charging through musket fire to scatter Henry Ireton’s Parliamentary left wing and wound Ireton, Rupert wildly disobeyed discipline by letting his troopers ride off to plunder Parliament’s baggage train. Losing Charles’s best cavalry for at least one critical hour left outnumbered Royalist infantry without horsemen to shield their flanks. Consequently, Rupert’s indiscipline handed the New Model Army a decisive victory at Naseby.</p><p>A third and final reason why Parliament’s New Model Army won a decisive victory at the Battle of Naseby (14 June 1645) was <strong>numerical superiority, smart terrain use, and Fairfax’s leadership</strong>. Outnumbering Charles 14,000 to 9,000, Parliament placed Colonel John Okey’s 1,000 dismounted dragoons behind Sulby Hedges to rake Rupert’s flank and hid foot reserves behind the ridge, while bareheaded Sir Thomas Fairfax rallied second-line troops until cavalry closed in. As a result, numbers, terrain, and teamwork ensured a decisive victory at Naseby.</p>",
                 "verdict": "12/12 marks — Three richly developed PEEL paragraphs (two stimulus points + own knowledge) with unmistakable bookend links to the question."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on Parliament’s New Model Army won a decisive victory at the Battle of Naseby… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -15849,7 +15857,8 @@ export default {
                 "text": "<p>War reporting changed from slow official dispatches in 1815 to rapid, independent journalism during the 1854–56 Crimean War. During Waterloo (1815), London learned of victory days later from official military dispatches carried by courier and private letters without press reporters present. By contrast, during the Crimean War, electric telegraphs carried The Times journalist William Howard Russell’s uncensored criticisms of Balaclava blunders and starving Scutari hospitals straight to British readers, toppling Aberdeen’s government.</p>",
                 "verdict": "4/4 marks — One clear similarity or difference supported with accurate, specific historical detail from both periods."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding reporting of British wars changed between Waterloo (1815) and the Crimean W… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "4 marks",
@@ -15895,7 +15904,8 @@ export default {
                 "text": "<p>Officer recruitment shifted from aristocratic wealth before 1871 to professional merit under Cardwell’s post-1871 reforms. Before 1871, rich peers bought ranks openly—producing amateur commanders like feuding brothers-in-law Lord Lucan and Lord Cardigan, whose confusion ruined the Light Brigade at Balaclava. In 1871, War Secretary Edward Cardwell bypassed the Lords by Royal Warrant to abolish commission purchase, requiring officer cadets to qualify through merit examinations at Sandhurst.</p>",
                 "verdict": "4/4 marks — One clear similarity or difference supported with accurate, specific historical detail from both periods."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding officer recruitment before 1871 differed from Cardwell’s post-1871 British… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "4 marks",
@@ -15941,7 +15951,8 @@ export default {
                 "text": "<p>Infantry weapons advanced from short-range smoothbore muskets in 1815 to long-range breech-loading rifles by 1871. At Waterloo (1815), Wellington’s soldiers used muzzle-loading Brown Bess flintlocks limited to roughly eighty yards and three shots a minute. By 1871, mass-produced steel barrels, Claude-Étienne Minié’s spinning bullets (lethal past 600 yards in the 1853 Enfield), and brass-cartridge breech-loading Snider rifles let troops reload lying hidden and fire ten aimed rounds per minute.</p>",
                 "verdict": "4/4 marks — One clear similarity or difference supported with accurate, specific historical detail from both periods."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding infantry weapons by 1871 differed from those used by Wellington’s soldiers… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "12 marks",
@@ -15991,7 +16002,8 @@ export default {
                 "text": "<p>One central reason why Edward Cardwell’s army reforms (1868–74) transformed recruitment and training in the British army was abolishing the <strong>purchase of officer commissions</strong>. Wealthy peers had bought senior ranks regardless of competence, seen catastrophically at Balaclava on 25 October 1854 when feuding brothers-in-law Lord Lucan and Lord Cardigan misread Lord Raglan’s vague fourth order and sent ~670 Light Brigade riders down North Valley into crossfire. When Cardwell bypassed the Lords in 1871, cadets had to earn places through Sandhurst exams. Therefore, ending commission purchase transformed recruitment and training in the British army by grounding command in merit.</p><p>A second reason why Edward Cardwell’s army reforms (1868–74) transformed recruitment and training in the British army was <strong>Crimean war reporting by W.H. Russell</strong>. Using electric telegraphs, The Times correspondent sent uncensored dispatches exposing starving troops in ragged trousers at Balaclava, Scutari neglect, and aristocratic blunders directly to British voters. Outrage forced Lord Aberdeen’s government to resign and discredited amateurism so Parliament backed army reform. Consequently, Russell’s Crimean war reporting pushed Cardwell’s reforms to transform recruitment and training.</p><p>A third and final reason why Edward Cardwell’s army reforms (1868–74) transformed recruitment and training in the British army was <strong>short enlistment and humane discipline</strong>. Banning peacetime flogging in 1868, ending unfair ration stoppages, introducing six active plus six Reserve years in the 1870 Army Enlistment Act, and linking county twin battalions drew steadier volunteers into structured depot training. As a result, modernised service conditions ensured Cardwell’s reforms transformed recruitment and training permanently.</p>",
                 "verdict": "12/12 marks — Three richly developed PEEL paragraphs (two stimulus points + own knowledge) with unmistakable bookend links to the question."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on Edward Cardwell’s army reforms (1868–74) transformed recruitment and traini… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -21086,7 +21098,8 @@ export default {
                 "text": "<p>Battlefield warfare shifted from brief open-field engagements in 1815 and 1854 to prolonged trench attrition on the Somme in 1916. At Waterloo (1815) and Balaclava (1854), visible regiments fought one-day actions where cavalry charges and infantry muskets or Minié rifles settled outcomes quickly. On the Somme in 1916, however, Vickers machine guns and heavy shells forced 420,000 British casualties across five months of static trenches, creeping barrages, and Mark I tanks.</p>",
                 "verdict": "4/4 marks — One clear similarity or difference supported with accurate, specific historical detail from both periods."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding fighting at Waterloo (1815) or Balaclava (1854) differed from fighting on t… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "4 marks",
@@ -21132,7 +21145,8 @@ export default {
                 "text": "<p>Treatment of Conscientious Objectors became far more tolerant between 1916 and 1939–45. In 1916, ~16,500 objectors faced public hostility with white feathers, aggressive army-dominated tribunals, and hard labour at Dartmoor or Dyce Camp while losing the vote until 1926. In 1939–45, memories of WWI harshness and Winston Churchill’s insistence on tolerating sincere beliefs meant calm civilian judges placed most of ~60,000 objectors into ambulance, hospital, or farm work.</p>",
                 "verdict": "4/4 marks — One clear similarity or difference supported with accurate, specific historical detail from both periods."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding attitudes toward Conscientious Objectors changed between 1916 and 1939–45 supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "4 marks",
@@ -21178,7 +21192,8 @@ export default {
                 "text": "<p>British army recruitment and composition shifted from mass wartime conscripts in 1916 to a smaller, all-professional force by 2003. In 1916, heavy casualties forced Parliament into conscription alongside Kitchener’s Pals volunteers, producing a huge citizen army where Britain lost 57,470 casualties on 1 July alone. By contrast, during Operation Telic in 2003, all 46,000 British troops were full-time career professionals backed by Challenger 2 tanks, precision airpower, and specialist logistics.</p>",
                 "verdict": "4/4 marks — One clear similarity or difference supported with accurate, specific historical detail from both periods."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding the recruitment and role of British armies in 1916 was different from in th… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "12 marks",
@@ -21228,7 +21243,8 @@ export default {
                 "text": "<p>One major reason why British society was impacted so profoundly by warfare between 1914 and 1945 was the large-scale <strong>recruitment of women</strong>. Male frontline shortages drew over 900,000 WWI \"munitionettes\" into dangerous TNT shell factories alongside ~100,000 WAAC, WRNS, and WRAF auxiliaries, before Parliament conscripted unmarried women in December 1941—putting ~640,000 into ATS, WAAF, and WRNS radar and anti-aircraft duties. Earning independent wages and working technical jobs permanently reshaped social expectations. Therefore, the recruitment of women explains why British society was impacted so profoundly between 1914 and 1945.</p><p>A second reason why British society was impacted so profoundly by warfare between 1914 and 1945 was <strong>rationing and enemy air raids</strong>. Because German U-boats sank vital Atlantic wheat and sugar ships, government food rationing touched every household, while WWI airships and the 1940–41 Blitz turned civilian streets into war zones—damaging over one million London homes, killing over 30,000 Londoners, and driving ~600,000 evacuees away and families into shelters. Consequently, rationing and enemy air raids meant British society was impacted profoundly by warfare.</p><p>A third and final reason why British society was impacted so profoundly by warfare between 1914 and 1945 was <strong>mass conscription and Home Front state controls</strong>. Military Service Acts (January 1916 and 1939) pulled millions of ordinary civilians—such as hometown Pals battalions decimated on the Somme—out of daily communities, while the 1914 Defence of the Realm Act (DORA) enforced blackouts, evacuation, and strict press censorship across the country. As a result, total mobilisation transformed everyday British society deeply between 1914 and 1945.</p>",
                 "verdict": "12/12 marks — Three richly developed PEEL paragraphs (two stimulus points + own knowledge) with unmistakable bookend links to the question."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on British society was impacted so profoundly by warfare between 1914 and 1945 (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -22337,15 +22353,26 @@ export default {
         "tariff": "Q1 Two Features [4m] + Q2(a) Source Utility [8m] + Q2(b) Follow-Up [4m]",
         "questions": [
           {
-            "tariff": "6 marks",
-            "type": "features_6m",
-            "marks": 6,
+            "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+            "marks": 4,
+            "qCode": "1(a)–(b)",
+            "type": "features_4m",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 6",
-            "question": "1. Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of plans for evacuation from London in 1939. [2 marks] (b) Describe one feature of Anderson shelters and civil precautions issued before bombing hit London. [2 marks] (c) Describe one feature that made East London docks especially vulnerable to air attack in 1940. [2 marks]",
-            "prompt": "Give ONE clear feature (1m) + 1 supporting factual detail (1m), then repeat cleanly for Feature 2 (total 4 marks).",
+            "question": "1(a) Describe one feature of plans for evacuation from London in 1939. [2 marks] 1(b) Describe one feature of Anderson shelters and civil precautions issued before bombing hit London. [2 marks]",
+            "features": [
+              {
+                "name": "Evacuation (Operation Pied Piper)",
+                "answer": "One feature was that from 1 September 1939 government rails evacuated ~600,000 London children, expectant mothers, and teachers with luggage tags and gas masks to Devon, Norfolk, and Wales—yet half drifted home during the quiet Phoney War winter."
+              },
+              {
+                "name": "Anderson Shelters & ARP Preparations",
+                "answer": "One feature was issuing corrugated steel Anderson garden shelters and 38 million civilian gas masks across households earning under £250—yet in low-lying clay around Poplar and Bermondsey gardens flooded knee-deep or did not exist beside flats."
+              }
+            ],
+            "prompt": "Identify one valid feature for 1(a) and one for 1(b), adding one exact supporting historical fact to each.",
             "examiner_tip": "Aim for two crisp, distinct paragraphs citing specific London places, institutions, or dates from this Historic Environment enquiry. 2025+ Paper 1 Format: Q1 splits into 1(a) Describe one feature [2m] + 1(b) Describe one feature [2m]. Give 1 named feature + 1 specific London Blitz detail per part.",
-            "model": "<p><strong>1(a) [2/2]:</strong> One feature was that from 1 September 1939 government rails evacuated ~600,000 London children, expectant mothers, and teachers with luggage tags and gas masks to Devon, Norfolk, and Wales—yet half drifted home during the quiet Phoney War winter.</p><p><strong>1(b) [2/2]:</strong> One feature was issuing corrugated steel Anderson garden shelters and 38 million civilian gas masks across households earning under £250—yet in low-lying clay around Poplar and Bermondsey gardens flooded knee-deep or did not exist beside flats.</p><p><strong>1(c) [2/2]:</strong> One feature was that docks across Stepney, Poplar, and West Ham handled over 40% of UK seaborne food and fuel beside unmistakable shining moonlit loops of the River Thames just 30 minutes from occupied Pas-de-Calais airfields.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> Under Operation Pied Piper from 1 September 1939, trains evacuated roughly 600,000 London children, expectant mothers, and teachers with gas masks to rural counties, though half returned by winter.</p><p><strong>1(b) [2/2]:</strong> Authorities issued 38 million gas masks and corrugated steel Anderson shelters to households under £250, yet Poplar and Bermondsey’s clay gardens flooded knee-deep or flats lacked gardens.</p>",
             "scaffolding": {
               "acronym": "Feature 1 (+ Specific Fact) + Feature 2 (+ Specific Fact) • 5 mins",
               "button_label": "Feature Starters",
@@ -22372,37 +22399,81 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/6 Features Only (1+1+1)",
-                "score": "3 / 6 Marks",
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
                 "level": "1 Mark per Sub-Question (Feature Identified Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> One feature was the government evacuating children out of London by train in 1939.</p><p><strong>1(b) [1/2]:</strong> One feature was giving households Anderson garden shelters and gas masks.</p><p><strong>1(c) [1/2]:</strong> One feature was that East End docks lay beside the wide River Thames.</p>",
-                "verdict": "3/6 marks — Correctly identifies one valid feature for each part (1+1+1), needing a specific historical fact in each to reach 6/6."
+                "text": "<p><strong>1(a) [1/2]:</strong> The government evacuated London schoolchildren by train in September 1939.</p><p><strong>1(b) [1/2]:</strong> Families received corrugated steel Anderson shelters and gas masks.</p>",
+                "verdict": "AO1 (2/4 marks: 1m each). Identifies one valid feature per part without supporting factual detail."
               },
-              "tier_6m": {
-                "title": "6/6 Full Marks ★",
-                "score": "6 / 6 Marks",
-                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature was that from 1 September 1939 government rails evacuated ~600,000 London children, expectant mothers, and teachers with luggage tags and gas masks to Devon, Norfolk, and Wales—yet half drifted home during the quiet Phoney War winter.</p><p><strong>1(b) [2/2]:</strong> One feature was issuing corrugated steel Anderson garden shelters and 38 million civilian gas masks across households earning under £250—yet in low-lying clay around Poplar and Bermondsey gardens flooded knee-deep or did not exist beside flats.</p><p><strong>1(c) [2/2]:</strong> One feature was that docks across Stepney, Poplar, and West Ham handled over 40% of UK seaborne food and fuel beside unmistakable shining moonlit loops of the River Thames just 30 minutes from occupied Pas-de-Calais airfields.</p>",
-                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise London WWII detail."
+                "text": "<p><strong>1(a) [2/2]:</strong> Under Operation Pied Piper from 1 September 1939, trains evacuated roughly 600,000 London children, expectant mothers, and teachers with gas masks to rural counties, though half returned by winter.</p><p><strong>1(b) [2/2]:</strong> Authorities issued 38 million gas masks and corrugated steel Anderson shelters to households under £250, yet Poplar and Bermondsey’s clay gardens flooded knee-deep or flats lacked gardens.</p>",
+                "verdict": "AO1 (4/4 marks: 2m each across 1a and 1b). Each part pairs one clear feature with one precise supporting detail."
               }
-            },
-            "qCode": "1(a)–(c)",
+            }
+          },
+          {
+            "tariff": "2 Marks (3 Mins)",
+            "marks": 2,
+            "qCode": "1(c)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 6",
+            "question": "1(a) Describe one feature that made East London docks especially vulnerable to air attack in 1940. [2 marks]",
             "features": [
-              {
-                "name": "Evacuation (Operation Pied Piper)",
-                "answer": "One feature was that from 1 September 1939 government rails evacuated ~600,000 London children, expectant mothers, and teachers with luggage tags and gas masks to Devon, Norfolk, and Wales—yet half drifted home during the quiet Phoney War winter."
-              },
-              {
-                "name": "Anderson Shelters & ARP Preparations",
-                "answer": "One feature was issuing corrugated steel Anderson garden shelters and 38 million civilian gas masks across households earning under £250—yet in low-lying clay around Poplar and Bermondsey gardens flooded knee-deep or did not exist beside flats."
-              },
               {
                 "name": "Window Blackout & Thames Port Target Risks",
                 "answer": "One feature was that docks across Stepney, Poplar, and West Ham handled over 40% of UK seaborne food and fuel beside unmistakable shining moonlit loops of the River Thames just 30 minutes from occupied Pas-de-Calais airfields."
               }
-            ]
+            ],
+            "examiner_tip": "Name one geographic or economic vulnerability of the East London docks in 1940 and back it up with one specific London detail.",
+            "model": "<p>One feature making East End docks vulnerable was that Stepney and West Ham docks handled over 40% of seaborne supplies beside unmistakable moonlit loops of the River Thames.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 (+ Specific Fact) + Feature 2 (+ Specific Fact) • 5 mins",
+              "button_label": "Feature Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One key feature was... For example, ...",
+                "A second distinct feature was... Specifically, ..."
+              ],
+              "connectives_label": "Detail Phrases",
+              "connectives_bank": [
+                "For example",
+                "Specifically",
+                "For instance",
+                "As a result"
+              ],
+              "vocab_bank": [
+                "Evacuation",
+                "Phoney War",
+                "Anderson shelters",
+                "Gas masks",
+                "Port & industrial centre",
+                "Blackout"
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/2 Feature Only",
+                "score": "1 / 2 Marks",
+                "level": "Feature Identified Only",
+                "text": "<p>The East London docks lay beside the wide River Thames, making them easy for bombers to spot.</p>",
+                "verdict": "AO1 (1/2 marks). Identifies a valid feature without supporting historical detail."
+              },
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature making East End docks vulnerable was that Stepney and West Ham docks handled over 40% of seaborne supplies beside unmistakable moonlit loops of the River Thames.</p>",
+                "verdict": "AO1 (2/2 marks). Pairs one clear feature with one precise supporting historical detail."
+              }
+            }
           },
           {
             "tariff": "8 marks",
@@ -22630,7 +22701,8 @@ export default {
                 },
                 "source_context": "Contemporary primary extract from Stepney Borough Council ARP Shelter Construction Inspection Log (Tower Hamlets Archive) (August 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
               }
-            ]
+            ],
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source C. How could you follow up Source C to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           }
         ]
       },
@@ -23765,15 +23837,26 @@ export default {
         "tariff": "Q1 Two Features [4m] + Q2(a) Source Utility [8m] + Q2(b) Follow-Up [4m]",
         "questions": [
           {
-            "tariff": "6 marks",
-            "type": "features_6m",
-            "marks": 6,
+            "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+            "marks": 4,
+            "qCode": "1(a)–(b)",
+            "type": "features_4m",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 10",
-            "question": "1. Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of the Black Saturday air raid on London (1940). [2 marks] (b) Describe one feature of the problems civilians faced dealing with incendiaries in London (1940–41). [2 marks] (c) Describe one feature of the V2 attack on Deptford (1944). [2 marks]",
-            "prompt": "Give ONE clear feature (1m) + 1 supporting factual detail (1m), then repeat cleanly for Feature 2 (total 4 marks).",
+            "question": "1(a) Describe one feature of the Black Saturday air raid on London (1940). [2 marks] 1(b) Describe one feature of the problems civilians faced dealing with incendiaries in London (1940–41). [2 marks]",
+            "features": [
+              {
+                "name": "Black Saturday (7 September 1940)",
+                "answer": "One feature of Black Saturday was Hermann Göring switching 348 German bombers and 600 fighters onto East London docks, lighting vast burning timber and oil infernos at Surrey Commercial and Victoria Docks visible miles away and beginning 57 straight nights of bombing."
+              },
+              {
+                "name": "Problems Dealing With Incendiaries",
+                "answer": "One feature was that pouring bucket water onto blazing 1,300°C magnesium firesticks triggered violent flare explosions; combined with shattered mains and a low Thames tide on 29 December 1940, Britain ordered compulsory civilian rooftop fire-watching with sandbags and stirrup pumps."
+              }
+            ],
+            "prompt": "Identify one valid feature for 1(a) and one for 1(b), adding one exact supporting historical fact to each.",
             "examiner_tip": "Aim for two crisp, distinct paragraphs citing specific London places, institutions, or dates from this Historic Environment enquiry. 2025+ Paper 1 Format: Q1 splits into 1(a) Describe one feature [2m] + 1(b) Describe one feature [2m]. Give 1 named feature + 1 specific London Blitz detail per part.",
-            "model": "<p><strong>1(a) [2/2]:</strong> One feature of Black Saturday was Hermann Göring switching 348 German bombers and 600 fighters onto East London docks, lighting vast burning timber and oil infernos at Surrey Commercial and Victoria Docks visible miles away and beginning 57 straight nights of bombing.</p><p><strong>1(b) [2/2]:</strong> One feature was that pouring bucket water onto blazing 1,300°C magnesium firesticks triggered violent flare explosions; combined with shattered mains and a low Thames tide on 29 December 1940, Britain ordered compulsory civilian rooftop fire-watching with sandbags and stirrup pumps.</p><p><strong>1(c) [2/2]:</strong> One feature was that at 12:26pm on Saturday 25 November 1944, a 3,500-mph supersonic V2 missile plunged down faster than sound with zero siren warning onto Woolworths on New Cross Road, Deptford—killing 168 shoppers instantaneously and injuring 121 more.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> On 7 September 1940, Göring sent 348 German bombers onto East London’s Surrey Commercial and Victoria Docks, sparking timber and oil infernos and 57 straight nights of bombing.</p><p><strong>1(b) [2/2]:</strong> Water flared explosively on burning 1,300°C magnesium bombs, while shattered water mains and a low Thames tide in December 1940 forced compulsory rooftop fire-watching with sandbags.</p>",
             "scaffolding": {
               "acronym": "Feature 1 (+ Specific Fact) + Feature 2 (+ Specific Fact) • 5 mins",
               "button_label": "Feature Starters",
@@ -23800,37 +23883,81 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/6 Features Only (1+1+1)",
-                "score": "3 / 6 Marks",
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
                 "level": "1 Mark per Sub-Question (Feature Identified Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> One feature was German bombers attacking London docks heavily on Black Saturday.</p><p><strong>1(b) [1/2]:</strong> One feature was magnesium firebombs being hard for Londoners to put out with water.</p><p><strong>1(c) [1/2]:</strong> One feature was a German V2 rocket hitting Woolworths shop in Deptford.</p>",
-                "verdict": "3/6 marks — Correctly identifies one valid feature for each part (1+1+1), needing a specific historical fact in each to reach 6/6."
+                "text": "<p><strong>1(a) [1/2]:</strong> On Black Saturday, German bombers launched a massive raid on London’s docks.</p><p><strong>1(b) [1/2]:</strong> Magnesium incendiary bombs burned fiercely and were dangerous to put out.</p>",
+                "verdict": "AO1 (2/4 marks: 1m each). Identifies one valid feature per part without supporting factual detail."
               },
-              "tier_6m": {
-                "title": "6/6 Full Marks ★",
-                "score": "6 / 6 Marks",
-                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of Black Saturday was Hermann Göring switching 348 German bombers and 600 fighters onto East London docks, lighting vast burning timber and oil infernos at Surrey Commercial and Victoria Docks visible miles away and beginning 57 straight nights of bombing.</p><p><strong>1(b) [2/2]:</strong> One feature was that pouring bucket water onto blazing 1,300°C magnesium firesticks triggered violent flare explosions; combined with shattered mains and a low Thames tide on 29 December 1940, Britain ordered compulsory civilian rooftop fire-watching with sandbags and stirrup pumps.</p><p><strong>1(c) [2/2]:</strong> One feature was that at 12:26pm on Saturday 25 November 1944, a 3,500-mph supersonic V2 missile plunged down faster than sound with zero siren warning onto Woolworths on New Cross Road, Deptford—killing 168 shoppers instantaneously and injuring 121 more.</p>",
-                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise London WWII detail."
+                "text": "<p><strong>1(a) [2/2]:</strong> On 7 September 1940, Göring sent 348 German bombers onto East London’s Surrey Commercial and Victoria Docks, sparking timber and oil infernos and 57 straight nights of bombing.</p><p><strong>1(b) [2/2]:</strong> Water flared explosively on burning 1,300°C magnesium bombs, while shattered water mains and a low Thames tide in December 1940 forced compulsory rooftop fire-watching with sandbags.</p>",
+                "verdict": "AO1 (4/4 marks: 2m each across 1a and 1b). Each part pairs one clear feature with one precise supporting detail."
               }
-            },
-            "qCode": "1(a)–(c)",
+            }
+          },
+          {
+            "tariff": "2 Marks (3 Mins)",
+            "marks": 2,
+            "qCode": "1(c)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 10",
+            "question": "1(a) Describe one feature of the V2 attack on Deptford (1944). [2 marks]",
             "features": [
-              {
-                "name": "Black Saturday (7 September 1940)",
-                "answer": "One feature of Black Saturday was Hermann Göring switching 348 German bombers and 600 fighters onto East London docks, lighting vast burning timber and oil infernos at Surrey Commercial and Victoria Docks visible miles away and beginning 57 straight nights of bombing."
-              },
-              {
-                "name": "Problems Dealing With Incendiaries",
-                "answer": "One feature was that pouring bucket water onto blazing 1,300°C magnesium firesticks triggered violent flare explosions; combined with shattered mains and a low Thames tide on 29 December 1940, Britain ordered compulsory civilian rooftop fire-watching with sandbags and stirrup pumps."
-              },
               {
                 "name": "V1 \"Doodlebug\" & Supersonic V2 Rockets (Deptford 1944)",
                 "answer": "One feature was that at 12:26pm on Saturday 25 November 1944, a 3,500-mph supersonic V2 missile plunged down faster than sound with zero siren warning onto Woolworths on New Cross Road, Deptford—killing 168 shoppers instantaneously and injuring 121 more."
               }
-            ]
+            ],
+            "examiner_tip": "State one defining characteristic of the 1944 V2 strike on Deptford and include one exact supporting fact (speed, zero warning, target, or casualties).",
+            "model": "<p>One feature of the 25 November 1944 Deptford strike was a supersonic 3,500-mph V2 missile plunging without any siren warning onto Woolworths on New Cross Road, killing 168 people.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 (+ Specific Fact) + Feature 2 (+ Specific Fact) • 5 mins",
+              "button_label": "Feature Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One key feature was... For example, ...",
+                "A second distinct feature was... Specifically, ..."
+              ],
+              "connectives_label": "Detail Phrases",
+              "connectives_bank": [
+                "For example",
+                "Specifically",
+                "For instance",
+                "As a result"
+              ],
+              "vocab_bank": [
+                "Black Saturday (7 September 1940)",
+                "Incendiaries",
+                "Second Great Fire of London",
+                "V1 flying bomb",
+                "V2 rocket",
+                "Deptford V2 attack (1944)"
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/2 Feature Only",
+                "score": "1 / 2 Marks",
+                "level": "Feature Identified Only",
+                "text": "<p>A German V2 rocket struck Deptford without warning and destroyed a busy shop.</p>",
+                "verdict": "AO1 (1/2 marks). Identifies a valid feature without supporting historical detail."
+              },
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the 25 November 1944 Deptford strike was a supersonic 3,500-mph V2 missile plunging without any siren warning onto Woolworths on New Cross Road, killing 168 people.</p>",
+                "verdict": "AO1 (2/2 marks). Pairs one clear feature with one precise supporting historical detail."
+              }
+            }
           },
           {
             "tariff": "8 marks",
@@ -24061,7 +24188,8 @@ export default {
                 },
                 "source_context": "Contemporary primary extract from Auxiliary Fire Service Sub-Officer Diary on Surrey Commercial Docks (\"Black Saturday Night\") (8 September 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
               }
-            ]
+            ],
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source C. How could you follow up Source C to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           }
         ]
       },
@@ -25191,15 +25319,26 @@ export default {
         "tariff": "Q1 Two Features [4m] + Q2(a) Source Utility [8m] + Q2(b) Follow-Up [4m]",
         "questions": [
           {
-            "tariff": "6 marks",
-            "type": "features_6m",
-            "marks": 6,
+            "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+            "marks": 4,
+            "qCode": "1(a)–(b)",
+            "type": "features_4m",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 14",
-            "question": "1. Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of how underground stations were adapted as air-raid shelters in London during the Blitz. [2 marks] (b) Describe one feature of ‘Mickey’s shelter’ during the Blitz in London. [2 marks] (c) Describe one feature of the Bethnal Green Underground shelter disaster (1943). [2 marks]",
-            "prompt": "Give ONE clear feature (1m) + 1 supporting factual detail (1m), then repeat cleanly for Feature 2 (total 4 marks).",
+            "question": "1(a) Describe one feature of how underground stations were adapted as air-raid shelters in London during the Blitz. [2 marks] 1(b) Describe one feature of ‘Mickey’s shelter’ during the Blitz in London. [2 marks]",
+            "features": [
+              {
+                "name": "Use of Tube Stations & Stepney Campaigns",
+                "answer": "One feature was that after East Enders bought penny platform tickets in September 1940 to force Whitehall’s hand, 79 deep Underground stations gained tiered metal bunks, medical posts, bucket latrines, and WVS refreshment trolleys housing up to 177,000 nightly sleepers."
+              },
+              {
+                "name": "Tilbury Arches (\"Mickey’s Shelter\")",
+                "answer": "One feature was that after communist tenant activists led local demands beneath Stepney wine vaults housing up to 14,000 crowded residents, shelter marshal \"Mickey\" Davis organised toilets, clean floor hygiene, whitewash, and quiet medical sickbays backed by Lord Horder’s reforms."
+              }
+            ],
+            "prompt": "Identify one valid feature for 1(a) and one for 1(b), adding one exact supporting historical fact to each.",
             "examiner_tip": "Aim for two crisp, distinct paragraphs citing specific London places, institutions, or dates from this Historic Environment enquiry. 2025+ Paper 1 Format: Q1 splits into 1(a) Describe one feature [2m] + 1(b) Describe one feature [2m]. Give 1 named feature + 1 specific London Blitz detail per part.",
-            "model": "<p><strong>1(a) [2/2]:</strong> One feature was that after East Enders bought penny platform tickets in September 1940 to force Whitehall’s hand, 79 deep Underground stations gained tiered metal bunks, medical posts, bucket latrines, and WVS refreshment trolleys housing up to 177,000 nightly sleepers.</p><p><strong>1(b) [2/2]:</strong> One feature was that after communist tenant activists led local demands beneath Stepney wine vaults housing up to 14,000 crowded residents, shelter marshal \"Mickey\" Davis organised toilets, clean floor hygiene, whitewash, and quiet medical sickbays backed by Lord Horder’s reforms.</p><p><strong>1(c) [2/2]:</strong> One feature was that when nearby Z-battery anti-aircraft rockets roared unexpectedly in darkness, panicked crowds surging down Bethnal Green station stairs stumbled over a fallen woman holding a child—crushing 173 civilians to death inside minutes without a single bomb hitting.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> After residents bought penny tickets in September 1940 to force access, 79 deep Tube stations gained metal bunks, medical posts, bucket latrines, and WVS canteens for 177,000 sleepers.</p><p><strong>1(b) [2/2]:</strong> Beneath Tilbury wine arches in Stepney housing up to 14,000 residents, marshal \"Mickey\" Davis and tenant activists organised clean toilets, whitewashed walls, sickbays, and orderly rules.</p>",
             "scaffolding": {
               "acronym": "Feature 1 (+ Specific Fact) + Feature 2 (+ Specific Fact) • 5 mins",
               "button_label": "Feature Starters",
@@ -25226,37 +25365,81 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/6 Features Only (1+1+1)",
-                "score": "3 / 6 Marks",
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
                 "level": "1 Mark per Sub-Question (Feature Identified Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> One feature was Londoners sleeping overnight on Tube station platforms during raids.</p><p><strong>1(b) [1/2]:</strong> One feature was Mickey’s Shelter being organised by local Stepney residents underground.</p><p><strong>1(c) [1/2]:</strong> One feature was a deadly crowd crush happening on Bethnal Green station stairs.</p>",
-                "verdict": "3/6 marks — Correctly identifies one valid feature for each part (1+1+1), needing a specific historical fact in each to reach 6/6."
+                "text": "<p><strong>1(a) [1/2]:</strong> Londoners slept nightly on Underground station platforms during bombing raids.</p><p><strong>1(b) [1/2]:</strong> Mickey’s Shelter was run by local Stepney residents inside railway vaults.</p>",
+                "verdict": "AO1 (2/4 marks: 1m each). Identifies one valid feature per part without supporting factual detail."
               },
-              "tier_6m": {
-                "title": "6/6 Full Marks ★",
-                "score": "6 / 6 Marks",
-                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature was that after East Enders bought penny platform tickets in September 1940 to force Whitehall’s hand, 79 deep Underground stations gained tiered metal bunks, medical posts, bucket latrines, and WVS refreshment trolleys housing up to 177,000 nightly sleepers.</p><p><strong>1(b) [2/2]:</strong> One feature was that after communist tenant activists led local demands beneath Stepney wine vaults housing up to 14,000 crowded residents, shelter marshal \"Mickey\" Davis organised toilets, clean floor hygiene, whitewash, and quiet medical sickbays backed by Lord Horder’s reforms.</p><p><strong>1(c) [2/2]:</strong> One feature was that when nearby Z-battery anti-aircraft rockets roared unexpectedly in darkness, panicked crowds surging down Bethnal Green station stairs stumbled over a fallen woman holding a child—crushing 173 civilians to death inside minutes without a single bomb hitting.</p>",
-                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise London WWII detail."
+                "text": "<p><strong>1(a) [2/2]:</strong> After residents bought penny tickets in September 1940 to force access, 79 deep Tube stations gained metal bunks, medical posts, bucket latrines, and WVS canteens for 177,000 sleepers.</p><p><strong>1(b) [2/2]:</strong> Beneath Tilbury wine arches in Stepney housing up to 14,000 residents, marshal \"Mickey\" Davis and tenant activists organised clean toilets, whitewashed walls, sickbays, and orderly rules.</p>",
+                "verdict": "AO1 (4/4 marks: 2m each across 1a and 1b). Each part pairs one clear feature with one precise supporting detail."
               }
-            },
-            "qCode": "1(a)–(c)",
+            }
+          },
+          {
+            "tariff": "2 Marks (3 Mins)",
+            "marks": 2,
+            "qCode": "1(c)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 14",
+            "question": "1(a) Describe one feature of the Bethnal Green Underground shelter disaster (1943). [2 marks]",
             "features": [
-              {
-                "name": "Use of Tube Stations & Stepney Campaigns",
-                "answer": "One feature was that after East Enders bought penny platform tickets in September 1940 to force Whitehall’s hand, 79 deep Underground stations gained tiered metal bunks, medical posts, bucket latrines, and WVS refreshment trolleys housing up to 177,000 nightly sleepers."
-              },
-              {
-                "name": "Tilbury Arches (\"Mickey’s Shelter\")",
-                "answer": "One feature was that after communist tenant activists led local demands beneath Stepney wine vaults housing up to 14,000 crowded residents, shelter marshal \"Mickey\" Davis organised toilets, clean floor hygiene, whitewash, and quiet medical sickbays backed by Lord Horder’s reforms."
-              },
               {
                 "name": "South Hallsville (1940) & Bethnal Green (1943)",
                 "answer": "One feature was that when nearby Z-battery anti-aircraft rockets roared unexpectedly in darkness, panicked crowds surging down Bethnal Green station stairs stumbled over a fallen woman holding a child—crushing 173 civilians to death inside minutes without a single bomb hitting."
               }
-            ]
+            ],
+            "examiner_tip": "Identify what triggered the March 1943 Bethnal Green stairway crush and add one exact supporting fact.",
+            "model": "<p>One feature of the 3 March 1943 Bethnal Green disaster was panic after nearby anti-aircraft rockets fired in darkness, causing a stairway crush that killed 173 civilians without any bomb hitting.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 (+ Specific Fact) + Feature 2 (+ Specific Fact) • 5 mins",
+              "button_label": "Feature Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One key feature was... For example, ...",
+                "A second distinct feature was... Specifically, ..."
+              ],
+              "connectives_label": "Detail Phrases",
+              "connectives_bank": [
+                "For example",
+                "Specifically",
+                "For instance",
+                "As a result"
+              ],
+              "vocab_bank": [
+                "Underground stations",
+                "‘Mickey’s shelter’",
+                "South Hallsville School (1940)",
+                "Bethnal Green (1943)",
+                "Morrison shelter",
+                "Mass Observation reports"
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/2 Feature Only",
+                "score": "1 / 2 Marks",
+                "level": "Feature Identified Only",
+                "text": "<p>A deadly crowd crush happened on dark Bethnal Green station stairs during an air-raid alert.</p>",
+                "verdict": "AO1 (1/2 marks). Identifies a valid feature without supporting historical detail."
+              },
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the 3 March 1943 Bethnal Green disaster was panic after nearby anti-aircraft rockets fired in darkness, causing a stairway crush that killed 173 civilians without any bomb hitting.</p>",
+                "verdict": "AO1 (2/2 marks). Pairs one clear feature with one precise supporting historical detail."
+              }
+            }
           },
           {
             "tariff": "8 marks",
@@ -25484,7 +25667,8 @@ export default {
                 },
                 "source_context": "Contemporary primary extract from Report of Lord Horder’s Ministerial Committee on Air Raid Shelter Health (HMSO Cmd. 6234) (November 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
               }
-            ]
+            ],
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source C. How could you follow up Source C to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           }
         ]
       },
@@ -26615,15 +26799,26 @@ export default {
         "tariff": "Q1 Two Features [4m] + Q2(a) Source Utility [8m] + Q2(b) Follow-Up [4m]",
         "questions": [
           {
-            "tariff": "6 marks",
-            "type": "features_6m",
-            "marks": 6,
+            "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+            "marks": 4,
+            "qCode": "1(a)–(b)",
+            "type": "features_4m",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 18",
-            "question": "1. Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of everyday dangers and disruption in wartime London (1939–45). [2 marks] (b) Describe one feature of leisure activities in London continuing despite air raids (1939–45). [2 marks] (c) Describe one feature of how work and sport continued in bombed London neighbourhoods. [2 marks]",
-            "prompt": "Give ONE clear feature (1m) + 1 supporting factual detail (1m), then repeat cleanly for Feature 2 (total 4 marks).",
+            "question": "1(a) Describe one feature of everyday dangers and disruption in wartime London (1939–45). [2 marks] 1(b) Describe one feature of leisure activities in London continuing despite air raids (1939–45). [2 marks]",
+            "features": [
+              {
+                "name": "Window Blackout Hazards & Wapping Workers",
+                "answer": "One feature was that thick blackout paper and zero street lighting plunged London streets into pitch blackness at dusk, pushing UK road fatalities up to ~9,169 in 1940 and forcing kerbs, bus bumpers, and coats to be painted white."
+              },
+              {
+                "name": "Continuance of Cinemas, Theatres & Dancehalls",
+                "answer": "One feature was that cinemas, Myra Hess’s National Gallery piano recitals, Noël Coward plays like Blithe Spirit, and Windmill revues (\"We Never Closed\") reopened swiftly after 12 Sept 1939—though a March 1941 bomb killed 34 dancers at Café de Paris."
+              }
+            ],
+            "prompt": "Identify one valid feature for 1(a) and one for 1(b), adding one exact supporting historical fact to each.",
             "examiner_tip": "Aim for two crisp, distinct paragraphs citing specific London places, institutions, or dates from this Historic Environment enquiry. 2025+ Paper 1 Format: Q1 splits into 1(a) Describe one feature [2m] + 1(b) Describe one feature [2m]. Give 1 named feature + 1 specific London Blitz detail per part.",
-            "model": "<p><strong>1(a) [2/2]:</strong> One feature was that thick blackout paper and zero street lighting plunged London streets into pitch blackness at dusk, pushing UK road fatalities up to ~9,169 in 1940 and forcing kerbs, bus bumpers, and coats to be painted white.</p><p><strong>1(b) [2/2]:</strong> One feature was that cinemas, Myra Hess’s National Gallery piano recitals, Noël Coward plays like Blithe Spirit, and Windmill revues (\"We Never Closed\") reopened swiftly after 12 Sept 1939—though a March 1941 bomb killed 34 dancers at Café de Paris.</p><p><strong>1(c) [2/2]:</strong> One feature was dogged daily adaptation—such as East End shopkeepers nailing \"More Open Than Usual\" boards onto shattered frames, Wapping’s Duggan children foraging pig food or fighting fires, and Lord’s Cricket Ground staging matches paused only when sirens sounded.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> Heavy blackout paper and switched-off streetlamps plunged London into darkness at dusk, driving UK road deaths up to ~9,169 in 1940 until kerbs and buses were painted white.</p><p><strong>1(b) [2/2]:</strong> Cinemas, Myra Hess’s National Gallery recitals, and Windmill revues (\"We Never Closed\") kept running after September 1939, even though a 1941 bomb killed 34 at Café de Paris.</p>",
             "scaffolding": {
               "acronym": "Feature 1 (+ Specific Fact) + Feature 2 (+ Specific Fact) • 5 mins",
               "button_label": "Feature Starters",
@@ -26650,37 +26845,81 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/6 Features Only (1+1+1)",
-                "score": "3 / 6 Marks",
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
                 "level": "1 Mark per Sub-Question (Feature Identified Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> One feature was London streets being kept completely dark during the wartime blackout.</p><p><strong>1(b) [1/2]:</strong> One feature was London cinemas and theatres staying open during the Blitz.</p><p><strong>1(c) [1/2]:</strong> One feature was bombed local shops trying to keep trading during air raids.</p>",
-                "verdict": "3/6 marks — Correctly identifies one valid feature for each part (1+1+1), needing a specific historical fact in each to reach 6/6."
+                "text": "<p><strong>1(a) [1/2]:</strong> Strict wartime blackouts left London streets completely dark at night.</p><p><strong>1(b) [1/2]:</strong> London cinemas, theatres, and dancehalls kept opening during the Blitz.</p>",
+                "verdict": "AO1 (2/4 marks: 1m each). Identifies one valid feature per part without supporting factual detail."
               },
-              "tier_6m": {
-                "title": "6/6 Full Marks ★",
-                "score": "6 / 6 Marks",
-                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature was that thick blackout paper and zero street lighting plunged London streets into pitch blackness at dusk, pushing UK road fatalities up to ~9,169 in 1940 and forcing kerbs, bus bumpers, and coats to be painted white.</p><p><strong>1(b) [2/2]:</strong> One feature was that cinemas, Myra Hess’s National Gallery piano recitals, Noël Coward plays like Blithe Spirit, and Windmill revues (\"We Never Closed\") reopened swiftly after 12 Sept 1939—though a March 1941 bomb killed 34 dancers at Café de Paris.</p><p><strong>1(c) [2/2]:</strong> One feature was dogged daily adaptation—such as East End shopkeepers nailing \"More Open Than Usual\" boards onto shattered frames, Wapping’s Duggan children foraging pig food or fighting fires, and Lord’s Cricket Ground staging matches paused only when sirens sounded.</p>",
-                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise London WWII detail."
+                "text": "<p><strong>1(a) [2/2]:</strong> Heavy blackout paper and switched-off streetlamps plunged London into darkness at dusk, driving UK road deaths up to ~9,169 in 1940 until kerbs and buses were painted white.</p><p><strong>1(b) [2/2]:</strong> Cinemas, Myra Hess’s National Gallery recitals, and Windmill revues (\"We Never Closed\") kept running after September 1939, even though a 1941 bomb killed 34 at Café de Paris.</p>",
+                "verdict": "AO1 (4/4 marks: 2m each across 1a and 1b). Each part pairs one clear feature with one precise supporting detail."
               }
-            },
-            "qCode": "1(a)–(c)",
+            }
+          },
+          {
+            "tariff": "2 Marks (3 Mins)",
+            "marks": 2,
+            "qCode": "1(c)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 18",
+            "question": "1(a) Describe one feature of how work and sport continued in bombed London neighbourhoods. [2 marks]",
             "features": [
-              {
-                "name": "Window Blackout Hazards & Wapping Workers",
-                "answer": "One feature was that thick blackout paper and zero street lighting plunged London streets into pitch blackness at dusk, pushing UK road fatalities up to ~9,169 in 1940 and forcing kerbs, bus bumpers, and coats to be painted white."
-              },
-              {
-                "name": "Continuance of Cinemas, Theatres & Dancehalls",
-                "answer": "One feature was that cinemas, Myra Hess’s National Gallery piano recitals, Noël Coward plays like Blithe Spirit, and Windmill revues (\"We Never Closed\") reopened swiftly after 12 Sept 1939—though a March 1941 bomb killed 34 dancers at Café de Paris."
-              },
               {
                 "name": "Sporting Continuity & Informal Community Resilience",
                 "answer": "One feature was dogged daily adaptation—such as East End shopkeepers nailing \"More Open Than Usual\" boards onto shattered frames, Wapping’s Duggan children foraging pig food or fighting fires, and Lord’s Cricket Ground staging matches paused only when sirens sounded."
               }
-            ]
+            ],
+            "examiner_tip": "Give one concrete example of London businesses or sporting fixtures adapting around air raids, supported by one specific wartime detail.",
+            "model": "<p>One feature of wartime continuity was adaptation, with East End shopkeepers pinning \"More Open Than Usual\" boards onto shattered windows while Lord’s staged cricket paused only during sirens.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 (+ Specific Fact) + Feature 2 (+ Specific Fact) • 5 mins",
+              "button_label": "Feature Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One key feature was... For example, ...",
+                "A second distinct feature was... Specifically, ..."
+              ],
+              "connectives_label": "Detail Phrases",
+              "connectives_bank": [
+                "For example",
+                "Specifically",
+                "For instance",
+                "As a result"
+              ],
+              "vocab_bank": [
+                "Disruption to daily life & work",
+                "Balham Tube disaster (14 Oct 1940)",
+                "Leisure activities",
+                "Café de Paris (8 March 1941)",
+                "Morale",
+                "Home Intelligence"
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/2 Feature Only",
+                "score": "1 / 2 Marks",
+                "level": "Feature Identified Only",
+                "text": "<p>Bombed London shops put up signs and kept serving customers between air raids.</p>",
+                "verdict": "AO1 (1/2 marks). Identifies a valid feature without supporting historical detail."
+              },
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of wartime continuity was adaptation, with East End shopkeepers pinning \"More Open Than Usual\" boards onto shattered windows while Lord’s staged cricket paused only during sirens.</p>",
+                "verdict": "AO1 (2/2 marks). Pairs one clear feature with one precise supporting historical detail."
+              }
+            }
           },
           {
             "tariff": "8 marks",
@@ -26911,7 +27150,8 @@ export default {
                 },
                 "source_context": "Contemporary primary extract from National Gallery Trustees’ Concert Attendance Ledger (Trafalgar Square Lunchtime Recitals) (Autumn 1940). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
               }
-            ]
+            ],
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source C. How could you follow up Source C to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           }
         ]
       },
@@ -28048,15 +28288,26 @@ export default {
         "tariff": "Q1 Two Features [4m] + Q2(a) Source Utility [8m] + Q2(b) Follow-Up [4m]",
         "questions": [
           {
-            "tariff": "6 marks",
-            "type": "features_6m",
-            "marks": 6,
+            "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+            "marks": 4,
+            "qCode": "1(a)–(b)",
+            "type": "features_4m",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 22",
-            "question": "1. Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of how the Royal Family and ministers responded to the London Blitz. [2 marks] (b) Describe one feature of London’s underground command or volunteer street defence (1940–45). [2 marks] (c) Describe one feature of the Dig for Victory campaign inside wartime London. [2 marks]",
-            "prompt": "Give ONE clear feature (1m) + 1 supporting factual detail (1m), then repeat cleanly for Feature 2 (total 4 marks).",
+            "question": "1(a) Describe one feature of how the Royal Family and ministers responded to the London Blitz. [2 marks] 1(b) Describe one feature of London’s underground command or volunteer street defence (1940–45). [2 marks]",
+            "features": [
+              {
+                "name": "Continued Presence of Royal Family & Ministers",
+                "answer": "One feature was refusing overseas evacuation: King George VI and Queen Elizabeth remained at bombed Buckingham Palace (hit nine times in 1940–41), while MPs moved smoothly next door to Church House after May 1941 bombs wrecked the Commons."
+              },
+              {
+                "name": "Whitehall Cabinet War Rooms & Fire Crews",
+                "answer": "One feature was protecting Britain’s global direction inside Whitehall’s Cabinet War Rooms beneath a five-foot steel-concrete slab and 24-hour Map Room, while 150,000+ fire-watchers and AFS crews battled fires around St Paul’s."
+              }
+            ],
+            "prompt": "Identify one valid feature for 1(a) and one for 1(b), adding one exact supporting historical fact to each.",
             "examiner_tip": "Aim for two crisp, distinct paragraphs citing specific London places, institutions, or dates from this Historic Environment enquiry. 2025+ Paper 1 Format: Q1 splits into 1(a) Describe one feature [2m] + 1(b) Describe one feature [2m]. Give 1 named feature + 1 specific London Blitz detail per part.",
-            "model": "<p><strong>1(a) [2/2]:</strong> One feature was refusing overseas evacuation: King George VI and Queen Elizabeth remained at bombed Buckingham Palace (hit nine times in 1940–41), while MPs moved smoothly next door to Church House after May 1941 bombs wrecked the Commons.</p><p><strong>1(b) [2/2]:</strong> One feature was protecting Britain’s global direction inside Whitehall’s Cabinet War Rooms beneath a five-foot steel-concrete slab and 24-hour Map Room, while 150,000+ fire-watchers and AFS crews battled fires around St Paul’s.</p><p><strong>1(c) [2/2]:</strong> One feature was turning royal parks, schoolyards, cleared bomb rubble, Victoria Park’s pig farm, Hyde Park onion strips, and the Tower of London’s moat into vegetable allotments—freeing precious railway wagons and ships for weapons and tanks.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> Refusing evacuation, King George VI and Queen Elizabeth stayed at bombed Buckingham Palace (hit nine times), while MPs moved into Church House after May 1941 bombs wrecked the Commons.</p><p><strong>1(b) [2/2]:</strong> Churchill’s staff operated inside Whitehall’s Cabinet War Rooms beneath a five-foot steel-concrete slab, while over 150,000 fire-watchers and AFS crews saved landmarks like St Paul’s Cathedral.</p>",
             "scaffolding": {
               "acronym": "Feature 1 (+ Specific Fact) + Feature 2 (+ Specific Fact) • 5 mins",
               "button_label": "Feature Starters",
@@ -28083,37 +28334,81 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/6 Features Only (1+1+1)",
-                "score": "3 / 6 Marks",
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
                 "level": "1 Mark per Sub-Question (Feature Identified Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> One feature was the Royal Family and ministers staying in London during bombing.</p><p><strong>1(b) [1/2]:</strong> One feature was ministers running the war from underground rooms in Whitehall.</p><p><strong>1(c) [1/2]:</strong> One feature was turning London parks and public spaces into vegetable allotments.</p>",
-                "verdict": "3/6 marks — Correctly identifies one valid feature for each part (1+1+1), needing a specific historical fact in each to reach 6/6."
+                "text": "<p><strong>1(a) [1/2]:</strong> The Royal Family and government ministers stayed in London during bombing.</p><p><strong>1(b) [1/2]:</strong> Ministers directed the war from concrete underground rooms in Whitehall.</p>",
+                "verdict": "AO1 (2/4 marks: 1m each). Identifies one valid feature per part without supporting factual detail."
               },
-              "tier_6m": {
-                "title": "6/6 Full Marks ★",
-                "score": "6 / 6 Marks",
-                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature was refusing overseas evacuation: King George VI and Queen Elizabeth remained at bombed Buckingham Palace (hit nine times in 1940–41), while MPs moved smoothly next door to Church House after May 1941 bombs wrecked the Commons.</p><p><strong>1(b) [2/2]:</strong> One feature was protecting Britain’s global direction inside Whitehall’s Cabinet War Rooms beneath a five-foot steel-concrete slab and 24-hour Map Room, while 150,000+ fire-watchers and AFS crews battled fires around St Paul’s.</p><p><strong>1(c) [2/2]:</strong> One feature was turning royal parks, schoolyards, cleared bomb rubble, Victoria Park’s pig farm, Hyde Park onion strips, and the Tower of London’s moat into vegetable allotments—freeing precious railway wagons and ships for weapons and tanks.</p>",
-                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise London WWII detail."
+                "text": "<p><strong>1(a) [2/2]:</strong> Refusing evacuation, King George VI and Queen Elizabeth stayed at bombed Buckingham Palace (hit nine times), while MPs moved into Church House after May 1941 bombs wrecked the Commons.</p><p><strong>1(b) [2/2]:</strong> Churchill’s staff operated inside Whitehall’s Cabinet War Rooms beneath a five-foot steel-concrete slab, while over 150,000 fire-watchers and AFS crews saved landmarks like St Paul’s Cathedral.</p>",
+                "verdict": "AO1 (4/4 marks: 2m each across 1a and 1b). Each part pairs one clear feature with one precise supporting detail."
               }
-            },
-            "qCode": "1(a)–(c)",
+            }
+          },
+          {
+            "tariff": "2 Marks (3 Mins)",
+            "marks": 2,
+            "qCode": "1(c)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 22",
+            "question": "1(a) Describe one feature of the Dig for Victory campaign inside wartime London. [2 marks]",
             "features": [
-              {
-                "name": "Continued Presence of Royal Family & Ministers",
-                "answer": "One feature was refusing overseas evacuation: King George VI and Queen Elizabeth remained at bombed Buckingham Palace (hit nine times in 1940–41), while MPs moved smoothly next door to Church House after May 1941 bombs wrecked the Commons."
-              },
-              {
-                "name": "Whitehall Cabinet War Rooms & Fire Crews",
-                "answer": "One feature was protecting Britain’s global direction inside Whitehall’s Cabinet War Rooms beneath a five-foot steel-concrete slab and 24-hour Map Room, while 150,000+ fire-watchers and AFS crews battled fires around St Paul’s."
-              },
               {
                 "name": "Dig for Victory Allotments in Public Spaces",
                 "answer": "One feature was turning royal parks, schoolyards, cleared bomb rubble, Victoria Park’s pig farm, Hyde Park onion strips, and the Tower of London’s moat into vegetable allotments—freeing precious railway wagons and ships for weapons and tanks."
               }
-            ]
+            ],
+            "examiner_tip": "State how London parks and landmarks were adapted for food production and why this mattered for Britain’s war effort.",
+            "model": "<p>One feature of London’s Dig for Victory was digging Hyde Park flowerbeds, Victoria Park, and the Tower of London’s moat into allotments, freeing shipping space for weapons and tanks.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 (+ Specific Fact) + Feature 2 (+ Specific Fact) • 5 mins",
+              "button_label": "Feature Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One key feature was... For example, ...",
+                "A second distinct feature was... Specifically, ..."
+              ],
+              "connectives_label": "Detail Phrases",
+              "connectives_bank": [
+                "For example",
+                "Specifically",
+                "For instance",
+                "As a result"
+              ],
+              "vocab_bank": [
+                "Cabinet War Rooms",
+                "Buckingham Palace",
+                "‘Dig for Victory’",
+                "Victoria Park",
+                "Tower of London moat",
+                "Church House"
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/2 Feature Only",
+                "score": "1 / 2 Marks",
+                "level": "Feature Identified Only",
+                "text": "<p>London parks, lawns, and bomb sites were dug up to grow vegetables for food.</p>",
+                "verdict": "AO1 (1/2 marks). Identifies a valid feature without supporting historical detail."
+              },
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of London’s Dig for Victory was digging Hyde Park flowerbeds, Victoria Park, and the Tower of London’s moat into allotments, freeing shipping space for weapons and tanks.</p>",
+                "verdict": "AO1 (2/2 marks). Pairs one clear feature with one precise supporting historical detail."
+              }
+            }
           },
           {
             "tariff": "8 marks",
@@ -28344,7 +28639,8 @@ export default {
                 },
                 "source_context": "Contemporary primary extract from H.M. Office of Works Memorandum on Royal Parks Allotment Plots & Victoria Park Pig Club (March 1942). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
               }
-            ]
+            ],
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source C. How could you follow up Source C to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           }
         ]
       },
@@ -29475,15 +29771,26 @@ export default {
         "tariff": "Q1 Two Features [4m] + Q2(a) Source Utility [8m] + Q2(b) Follow-Up [4m]",
         "questions": [
           {
-            "tariff": "6 marks",
-            "type": "features_6m",
-            "marks": 6,
+            "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+            "marks": 4,
+            "qCode": "1(a)–(b)",
+            "type": "features_4m",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 26",
-            "question": "1. Describe one feature of each aspect of London and the Second World War, 1939–45: (a) Describe one feature of how the British government used propaganda during the Blitz. [2 marks] (b) Describe one feature of wartime censorship and how it affected civilians in London. [2 marks] (c) Describe one feature that makes local council records or Mass Observation reports valuable for an enquiry into London during the Blitz. [2 marks]",
-            "prompt": "Give ONE clear feature (1m) + 1 supporting factual detail (1m), then repeat cleanly for Feature 2 (total 4 marks).",
+            "question": "1(a) Describe one feature of how the British government used propaganda during the Blitz. [2 marks] 1(b) Describe one feature of wartime censorship and how it affected civilians in London. [2 marks]",
+            "features": [
+              {
+                "name": "Ministry of Information (MOI) Propaganda",
+                "answer": "One feature was Britain’s Ministry of Information (MOI) issuing uplifting posters (\"Keep Calm and Carry On\", \"Carry On London\"), upbeat cinema newsreels celebrating firemen and St Paul’s, and Fred Morley’s staged 1940 smiling milkman photo stepping past rubble."
+              },
+              {
+                "name": "Press Self-Censorship & Voluntary D-Notices",
+                "answer": "One feature was avoiding crude arrests via confidential \"D-Notices\" and voluntary press self-censorship hiding South Hallsville’s school toll, Bethnal Green’s 173 deaths, and 1944 V2 coordinates—though secrecy bred bitter street rumours inside tubes."
+              }
+            ],
+            "prompt": "Identify one valid feature for 1(a) and one for 1(b), adding one exact supporting historical fact to each.",
             "examiner_tip": "Aim for two crisp, distinct paragraphs citing specific London places, institutions, or dates from this Historic Environment enquiry. 2025+ Paper 1 Format: Q1 splits into 1(a) Describe one feature [2m] + 1(b) Describe one feature [2m]. Give 1 named feature + 1 specific London Blitz detail per part.",
-            "model": "<p><strong>1(a) [2/2]:</strong> One feature was Britain’s Ministry of Information (MOI) issuing uplifting posters (\"Keep Calm and Carry On\", \"Carry On London\"), upbeat cinema newsreels celebrating firemen and St Paul’s, and Fred Morley’s staged 1940 smiling milkman photo stepping past rubble.</p><p><strong>1(b) [2/2]:</strong> One feature was avoiding crude arrests via confidential \"D-Notices\" and voluntary press self-censorship hiding South Hallsville’s school toll, Bethnal Green’s 173 deaths, and 1944 V2 coordinates—though secrecy bred bitter street rumours inside tubes.</p><p><strong>1(c) [2/2]:</strong> One feature of LCC Bomb Damage Maps (local council records) is that borough surveyors mapped every high-explosive and V1/V2 blast colour-coded strictly for practical repairs rather than propaganda, complementing anonymous volunteer Mass Observation diaries.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> The Ministry of Information issued morale posters like \"Carry On London\", cinema newsreels praising firefighters, and Fred Morley’s staged 1940 photograph of a smiling milkman amidst rubble.</p><p><strong>1(b) [2/2]:</strong> Confidential D-Notices and voluntary press self-censorship hid South Hallsville, Bethnal Green’s 173 deaths, and V2 impact sites, though secrecy sparked damaging rumours in London shelters.</p>",
             "scaffolding": {
               "acronym": "Feature 1 (+ Specific Fact) + Feature 2 (+ Specific Fact) • 5 mins",
               "button_label": "Feature Starters",
@@ -29510,37 +29817,81 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/6 Features Only (1+1+1)",
-                "score": "3 / 6 Marks",
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
                 "level": "1 Mark per Sub-Question (Feature Identified Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> One feature was the government using posters and newsreels to keep morale high.</p><p><strong>1(b) [1/2]:</strong> One feature was newspapers hiding bad bombing tolls from London readers.</p><p><strong>1(c) [1/2]:</strong> One feature was council surveyors drawing bomb damage maps of London streets.</p>",
-                "verdict": "3/6 marks — Correctly identifies one valid feature for each part (1+1+1), needing a specific historical fact in each to reach 6/6."
+                "text": "<p><strong>1(a) [1/2]:</strong> The government used uplifting posters and newsreels to boost London morale.</p><p><strong>1(b) [1/2]:</strong> Wartime censorship kept major disasters and bomb locations out of newspapers.</p>",
+                "verdict": "AO1 (2/4 marks: 1m each). Identifies one valid feature per part without supporting factual detail."
               },
-              "tier_6m": {
-                "title": "6/6 Full Marks ★",
-                "score": "6 / 6 Marks",
-                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature was Britain’s Ministry of Information (MOI) issuing uplifting posters (\"Keep Calm and Carry On\", \"Carry On London\"), upbeat cinema newsreels celebrating firemen and St Paul’s, and Fred Morley’s staged 1940 smiling milkman photo stepping past rubble.</p><p><strong>1(b) [2/2]:</strong> One feature was avoiding crude arrests via confidential \"D-Notices\" and voluntary press self-censorship hiding South Hallsville’s school toll, Bethnal Green’s 173 deaths, and 1944 V2 coordinates—though secrecy bred bitter street rumours inside tubes.</p><p><strong>1(c) [2/2]:</strong> One feature of LCC Bomb Damage Maps (local council records) is that borough surveyors mapped every high-explosive and V1/V2 blast colour-coded strictly for practical repairs rather than propaganda, complementing anonymous volunteer Mass Observation diaries.</p>",
-                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise London WWII detail."
+                "text": "<p><strong>1(a) [2/2]:</strong> The Ministry of Information issued morale posters like \"Carry On London\", cinema newsreels praising firefighters, and Fred Morley’s staged 1940 photograph of a smiling milkman amidst rubble.</p><p><strong>1(b) [2/2]:</strong> Confidential D-Notices and voluntary press self-censorship hid South Hallsville, Bethnal Green’s 173 deaths, and V2 impact sites, though secrecy sparked damaging rumours in London shelters.</p>",
+                "verdict": "AO1 (4/4 marks: 2m each across 1a and 1b). Each part pairs one clear feature with one precise supporting detail."
               }
-            },
-            "qCode": "1(a)–(c)",
+            }
+          },
+          {
+            "tariff": "2 Marks (3 Mins)",
+            "marks": 2,
+            "qCode": "1(c)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 26",
+            "question": "1(a) Describe one feature that makes local council records or Mass Observation reports valuable for an enquiry into London during the Blitz. [2 marks]",
             "features": [
-              {
-                "name": "Ministry of Information (MOI) Propaganda",
-                "answer": "One feature was Britain’s Ministry of Information (MOI) issuing uplifting posters (\"Keep Calm and Carry On\", \"Carry On London\"), upbeat cinema newsreels celebrating firemen and St Paul’s, and Fred Morley’s staged 1940 smiling milkman photo stepping past rubble."
-              },
-              {
-                "name": "Press Self-Censorship & Voluntary D-Notices",
-                "answer": "One feature was avoiding crude arrests via confidential \"D-Notices\" and voluntary press self-censorship hiding South Hallsville’s school toll, Bethnal Green’s 173 deaths, and 1944 V2 coordinates—though secrecy bred bitter street rumours inside tubes."
-              },
               {
                 "name": "KT 5.2 Local vs National Primary Archives",
                 "answer": "One feature of LCC Bomb Damage Maps (local council records) is that borough surveyors mapped every high-explosive and V1/V2 blast colour-coded strictly for practical repairs rather than propaganda, complementing anonymous volunteer Mass Observation diaries."
               }
-            ]
+            ],
+            "examiner_tip": "Focus on either LCC Bomb Damage Maps or Mass Observation diaries, explaining one specific feature that makes them accurate or revealing.",
+            "model": "<p>One valuable feature of LCC Bomb Damage Maps is that borough surveyors colour-coded every blast strictly to guide practical repairs rather than wartime propaganda.</p>",
+            "scaffolding": {
+              "acronym": "Feature 1 (+ Specific Fact) + Feature 2 (+ Specific Fact) • 5 mins",
+              "button_label": "Feature Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One key feature was... For example, ...",
+                "A second distinct feature was... Specifically, ..."
+              ],
+              "connectives_label": "Detail Phrases",
+              "connectives_bank": [
+                "For example",
+                "Specifically",
+                "For instance",
+                "As a result"
+              ],
+              "vocab_bank": [
+                "Nature & purpose of the Blitz",
+                "Ministry of Information (MOI)",
+                "Newsreels",
+                "Local council records",
+                "Memoirs",
+                "Self-censorship"
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/2 Feature Only",
+                "score": "1 / 2 Marks",
+                "level": "Feature Identified Only",
+                "text": "<p>London council surveyors drew colour-coded maps showing where wartime bombs fell.</p>",
+                "verdict": "AO1 (1/2 marks). Identifies a valid feature without supporting historical detail."
+              },
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One valuable feature of LCC Bomb Damage Maps is that borough surveyors colour-coded every blast strictly to guide practical repairs rather than wartime propaganda.</p>",
+                "verdict": "AO1 (2/2 marks). Pairs one clear feature with one precise supporting historical detail."
+              }
+            }
           },
           {
             "tariff": "8 marks",
@@ -29768,7 +30119,8 @@ export default {
                 },
                 "source_context": "Contemporary primary extract from Chief Press Censor’s Confidential D-Notice Circular to London Newspaper Editors (HMSO / TNA INF 1) (November 1944). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
               }
-            ]
+            ],
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source C. How could you follow up Source C to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           }
         ]
       },

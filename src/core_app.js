@@ -19,6 +19,7 @@ import {
 import { renderCoverSourcesHTML } from './cover_sources.js';
 import { renderKeyTopicLessonsHTML } from './lesson_cards.js';
 import { resolveAudioUrl } from './engine/assets.js';
+import { getNormalizedExamQuestions, hasLessonExamPractice } from './engine/exam_practice_adapter.js';
 
 window.examTimers = {};
 
@@ -1311,11 +1312,13 @@ function openTaskWhiteboard() {
 
   // Suppressed Think-Pair-Share
 
-  if (activeLesson.tasks) {
+  if (activeLesson.tasks && !hasLessonExamPractice(activeLesson)) {
     activeLesson.tasks.forEach((task) => {
+      const qStr = task.text || task.question || '';
+      if (!qStr) return;
       addQuestionCard(
         task.qNum,
-        task.text || task.question || '',
+        qStr,
         task.model || task.model_answer || '',
       );
     });
@@ -1337,7 +1340,16 @@ function openTaskWhiteboard() {
     );
   }
 
-  if (
+  const normWhiteboardEp = getNormalizedExamQuestions(activeLesson, unitId);
+  if (normWhiteboardEp.length > 0) {
+    normWhiteboardEp.forEach((eq) => {
+      addQuestionCard(
+        eq.pillLabel || 'Exam',
+        eq.question,
+        eq.model || '',
+      );
+    });
+  } else if (
     activeLesson.gcse_task &&
     (activeLesson.gcse_task.question || activeLesson.gcse_task.prompt)
   ) {

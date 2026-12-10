@@ -46,6 +46,9 @@ import {
   renderVisualOrganiserDrawerHTML,
   bindVisualOrganiser,
 } from './visual_organiser_engine.js';
+import { initLessonExamPractice } from './lesson_exam_practice_panel.js';
+import { ensureOcrMockBank, isOcrMockBankLoaded } from './mock_exam_bank_data.js';
+import { renderStage5ExamSection } from './stage5_exam_renderer.js';
 
 export const OCR_GCSE_CANONICAL_UNITS = [
   'ocr_persian_empire',
@@ -112,29 +115,6 @@ function formatNarrativeProseHtml(rawText, vocabList = []) {
     })
     .join('');
 }
-
-const REDUCTIVE_TRAPS = [
-  {
-    rx: /\b(?:wasn'?t\s+there|was\s+not\s+there|not\s+an?\s+eyewitness|never\s+met\s+him|never\s+met\s+her)\b/i,
-    bad: '“He wasn’t there / not an eyewitness”',
-    fix: 'OCR Examiners penalise dismissing ancient historians just for writing later! Name the earlier lost eyewitness sources they DID use (e.g. Arrian used King Ptolemy and Aristobulus; Plutarch cited royal letters and court diarists; Herodotus gathered Persian/Lydian oral traditions).',
-  },
-  {
-    rx: /\b(?:bestseller|make\s+money|sell\s+books|sell\s+copies)\b/i,
-    bad: '“Writing a bestseller / to make money”',
-    fix: 'Anachronism trap! Ancient writers like Plutarch, Livy, and Herodotus did NOT earn royalties from book sales—explain their moral, philosophical, or political purpose instead.',
-  },
-  {
-    rx: /\barmchair\s+historian\b/i,
-    bad: '“Armchair historian”',
-    fix: '2025 Examiner Report warning: avoid calling Livy or Virgil an “armchair historian”. Discuss Livy’s patriotic moral exempla or Virgil’s Augustan epic genre instead.',
-  },
-  {
-    rx: /\b(?:gaslight\w*|love\s*bomb\w*|gold\s*digger|toxic\s+relationship|social\s+media)\b/i,
-    bad: 'Modern relationship slang (“gaslighter / toxic / gold digger”)',
-    fix: '2025 Examiner Report warning: never judge ancient rulers with modern TikTok/relationship slang—use Hellenistic dynastic politics, Roman client-kingship, and patriarchal norms.',
-  },
-];
 
 function ensureAncientLessonStyles() {
   if (typeof document === 'undefined' || document.getElementById('ocr-ancient-lesson-styles')) return;
@@ -424,6 +404,51 @@ function ensureAncientLessonStyles() {
       border-color: #ffffff;
       box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.35), 0 1px 5px rgba(0,0,0,0.5);
     }
+    .ocr-artefact-grid {
+      display: grid;
+      grid-template-columns: minmax(240px, 360px) minmax(0, 1fr);
+      gap: 16px;
+      align-items: start;
+    }
+    .ocr-collapsible-summary {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      cursor: pointer;
+      list-style: none;
+    }
+    .ocr-collapsible-summary::-webkit-details-marker {
+      display: none;
+    }
+    .ocr-summary-question {
+      flex: 1 1 220px;
+      min-width: 0;
+      line-height: 1.48;
+      overflow-wrap: break-word;
+    }
+    .ocr-summary-cta {
+      flex: 0 0 auto;
+      white-space: nowrap;
+      align-self: center;
+      font-size: 0.76rem;
+      font-weight: 800;
+    }
+    .ocr-q-badge-pill {
+      display: inline-block;
+      vertical-align: middle;
+      background: #ecfdf5;
+      color: #047857;
+      border: 1px solid #6ee7b7;
+      font-size: 0.68rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-right: 7px;
+      margin-bottom: 2px;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
     .ocr-artefact-lab.ocr-pins-hidden .ocr-hotspot-pin {
       opacity: 0;
       pointer-events: none;
@@ -435,10 +460,17 @@ function ensureAncientLessonStyles() {
       .ocr-beat-station {
         padding: 14px 14px;
       }
+      .ocr-witness-card {
+        padding: 13px 13px;
+      }
+      .ocr-artefact-lab {
+        padding: 11px !important;
+      }
       .ocr-beat-grid,
       .ocr-beat-grid.is-reversed,
+      .ocr-artefact-grid,
       .ocr-passage-split {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 14px;
       }
       .ocr-passage-sticky {
@@ -450,6 +482,19 @@ function ensureAncientLessonStyles() {
       .ocr-beat-para {
         font-size: 1rem;
         line-height: 1.62;
+      }
+    }
+    @media (max-width: 640px) {
+      .ocr-collapsible-summary {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 6px;
+      }
+      .ocr-summary-question {
+        flex: 1 1 auto;
+      }
+      .ocr-summary-cta {
+        align-self: flex-end;
       }
     }
   `;
@@ -561,10 +606,10 @@ function renderWitnessStationHtml(src, sIdx, unitId, isDepth) {
               <i class="fa-solid fa-crosshairs"></i> <span>Test Me Cold (Hide Clues)</span>
             </button>
           </div>
-          <span style="font-size:0.74rem;font-weight:700;color:#64748b;">Tap pinpoint dots on source (or 1–${hotspots.length} beside it) • Click image to zoom</span>
+          <span style="font-size:0.74rem;font-weight:700;color:#64748b;">Tap pinpoint dots on source (or 1–${hotspots.length}) • Tap image to zoom</span>
         </div>
 
-        <div style="display:grid;grid-template-columns:minmax(240px,380px) minmax(0,1fr);gap:16px;align-items:center;" class="ocr-beat-grid" id="${domId}-main-grid">
+        <div class="ocr-artefact-grid" id="${domId}-main-grid">
           <div>
             <div class="ocr-coin-stage" id="${domId}-3d-stage">
               <div class="ocr-coin-inner" id="${domId}-coin-inner">
@@ -663,7 +708,7 @@ function renderWitnessStationHtml(src, sIdx, unitId, isDepth) {
                     <span style="display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:#059669;color:#fff;font-size:0.7rem;margin-right:7px;">${hIdx + 1}</span>
                     <span class="ocr-hs-title">${esc(h.label)}</span>
                   </span>
-                  <span style="font-size:0.7rem;font-weight:800;text-transform:uppercase;color:#065f46;background:#d1fae5;padding:2px 7px;border-radius:999px;">${esc(h.side === 'reverse' ? 'Reverse' : 'Obverse')}</span>
+                  ${hasReverse ? `<span style="font-size:0.7rem;font-weight:800;text-transform:uppercase;color:#065f46;background:#d1fae5;padding:2px 7px;border-radius:999px;flex-shrink:0;">${esc(h.side === 'reverse' ? 'Reverse' : 'Obverse')}</span>` : ''}
                 </div>
                 <div class="ocr-hs-detail" style="margin-top:7px;font-size:0.95rem;line-height:1.58;color:#1e293b;">
                   ${highlightGreenQuotesHtml(esc(h.detail), [h.microQuote].filter(Boolean))}
@@ -759,9 +804,9 @@ function renderWitnessStationHtml(src, sIdx, unitId, isDepth) {
         src.question
           ? `
         <details style="background:#ffffff;border:1.5px solid #cbd5e1;border-radius:10px;overflow:hidden;">
-          <summary style="padding:10px 14px;cursor:pointer;font-weight:700;font-size:0.9rem;color:#0f172a;display:flex;align-items:center;justify-content:space-between;gap:10px;list-style:none;">
-            <span><span style="background:#ecfdf5;color:#047857;border:1px solid #6ee7b7;font-size:0.68rem;font-weight:800;padding:2px 7px;border-radius:999px;margin-right:7px;text-transform:uppercase;">${esc(src.question_badge || 'Quick Source Check')}</span>${esc(src.question)}</span>
-            <span style="font-size:0.76rem;font-weight:800;color:#9a3412;white-space:nowrap;">Reveal Green-Quoted Model ▾</span>
+          <summary class="ocr-collapsible-summary" style="padding:10px 14px;font-weight:700;font-size:0.9rem;color:#0f172a;">
+            <span class="ocr-summary-question"><span class="ocr-q-badge-pill">${esc(src.question_badge || 'Quick Source Check')}</span>${esc(src.question)}</span>
+            <span class="ocr-summary-cta" style="color:#9a3412;">Reveal Green-Quoted Model ▾</span>
           </summary>
           <div style="padding:12px 14px;border-top:1px solid #e2e8f0;background:#f8fafc;font-size:0.9rem;line-height:1.6;color:#1e293b;">
             ${highlightGreenQuotesHtml(esc(src.model_answer || ''), src.golden_quotes)}
@@ -774,157 +819,6 @@ function renderWitnessStationHtml(src, sIdx, unitId, isDepth) {
   `;
 }
 
-function renderOcrExamPracticeStationHtml(lesson, unitId, isDepth) {
-  const questions = Array.isArray(lesson?.exam_practice)
-    ? lesson.exam_practice
-    : Array.isArray(lesson?.exam_practice?.questions)
-      ? lesson.exam_practice.questions
-      : [];
-  if (questions.length === 0) return '';
-
-  return `
-    <section id="ocr-exam-practice-station" style="background:#ffffff;border:1.5px solid #cbd5e1;border-radius:16px;padding:22px;margin:24px 0;box-shadow:0 4px 16px rgba(15,23,42,0.04);">
-      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-bottom:14px;border-bottom:1.5px solid #e2e8f0;margin-bottom:16px;">
-        <div>
-          <span style="background:#fff7ed;color:#9a3412;border:1px solid #fdba74;font-size:0.7rem;font-weight:800;padding:3px 9px;border-radius:999px;text-transform:uppercase;letter-spacing:0.05em;">
-            Cambridge OCR J198 • ${isDepth ? 'Depth Study Tariffs (5m • 5m • 10m • 20m)' : 'Period Study Tariffs (4m • 6m • 10m • 15m • 20m + 5 SPaG)'}
-          </span>
-          <h3 style="margin:6px 0 0 0;font-family:'Playfair Display',serif;font-size:1.3rem;color:#0f172a;">
-            Exam Practice &amp; Green-Quoted Full-Mark WAGOLLs
-          </h3>
-        </div>
-        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-          <span style="background:#dcfce7;color:#065f46;border:1px solid #86efac;font-size:0.8rem;font-weight:800;padding:5px 10px;border-radius:8px;">
-            Green = “Direct Source Quote / Artefact Detail”
-          </span>
-          <button type="button" class="ocr-dock-btn" id="ocr-toggle-ao-colours-btn" onclick="window.ocrToggleAoBreakdown()">
-            <i class="fa-solid fa-palette"></i> <span>Optional: Show AO1/AO2/AO3 Breakdown</span>
-          </button>
-        </div>
-      </div>
-
-      ${
-        !isDepth
-          ? `<div style="background:#f0fdfa;border:1px solid #99f6e4;border-left:4px solid #0d9488;border-radius:9px;padding:10px 14px;font-size:0.88rem;line-height:1.5;color:#115e59;margin-bottom:14px;">
-              <strong><i class="fa-solid fa-bolt"></i> Period-Study Exam Rule (Q3 10m &amp; Q4 15m):</strong> Lift 2–3 short <strong>"direct quotes"</strong> from Passage A and test them with your own knowledge—<strong>no author-provenance evaluation</strong> is required, and you may reuse Q3 quotes in Q4.
-            </div>`
-          : ''
-      }
-
-      <div class="ocr-ao-legend">
-        <strong style="color:#0f172a;">AO Colour Key:</strong>
-        <span style="background:#dcfce7;color:#065f46;border:1px solid #86efac;padding:2px 8px;border-radius:5px;font-weight:700;">Green = Source Quotes / Artefacts (AO3)</span>
-        <span style="background:#dbeafe;color:#1e3a8a;padding:2px 8px;border-radius:5px;font-weight:700;">Blue = Own Historical Knowledge (AO1)</span>
-        <span style="background:#fef3c7;color:#92400e;padding:2px 8px;border-radius:5px;font-weight:700;">Amber = Explanation &amp; Verdict (AO2)</span>
-      </div>
-
-      <div style="display:flex;flex-direction:column;gap:12px;">
-        ${questions
-          .map((q, qIdx) => {
-            const qId = `${unitId}_${lesson.id || 'l1'}_eq_${qIdx}`;
-            const wagollRaw = String(q.model_answer || q.wagoll || '');
-            const hasRichHtml = /<(?:p|mark|strong)\b/i.test(wagollRaw);
-            const wagollSafe = hasRichHtml
-              ? highlightGreenQuotesHtml(wagollRaw, q.golden_quotes)
-              : `<p style="margin:0 0 10px 0;">${highlightGreenQuotesHtml(esc(wagollRaw).replace(/\n\n/g, '</p><p style="margin:0 0 10px 0;">'), q.golden_quotes)}</p>`;
-            const firstSrc = Array.isArray(q.sources) && q.sources[0] ? q.sources[0] : null;
-            const passageText = q.passage_extract || firstSrc?.content || firstSrc?.extract || '';
-            const passageImg = firstSrc?.image ? getAssetUrl(firstSrc.image, unitId) : '';
-            const passageLabel = q.passage_label || firstSrc?.title || 'Exam Passage / Source Stimulus';
-            const tipText = q.examiner_tip || q.exam_tip || '';
-            const badgeLbl =
-              q.q_type_badge ||
-              `${q.q_number ? `${q.q_number} • ` : ''}${q.marks || 5} Marks${q.spag_marks ? ` (+${q.spag_marks} SPaG)` : ''}`;
-            const wbTitle = String(
-              q.workbook_badge ||
-                (q.inWorkbook === true
-                  ? 'In Printed Workbook'
-                  : 'Digital Interactive Extension • Not in Printed Workbook'),
-            );
-            const isPrintedWb = q.inWorkbook === true;
-            const pgMatch = wbTitle.match(/Page\s+(\d+)/i);
-            const ktMatch = wbTitle.match(/Key Topic\s+(\d+)/i);
-            const originShort = isPrintedWb
-              ? ktMatch && pgMatch
-                ? `KT ${ktMatch[1]} • p. ${pgMatch[1]}`
-                : pgMatch
-                  ? `Workbook • p. ${pgMatch[1]}`
-                  : 'In Printed Workbook'
-              : /Mastery Exam Pack/i.test(wbTitle)
-                ? 'Mastery Pack + Extension'
-                : 'Digital Extension';
-            const originStyle = isPrintedWb
-              ? 'background:#dcfce7;color:#065f46;border:1px solid #86efac;'
-              : 'background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;';
-
-            return `
-              <details style="border:1.5px solid #cbd5e1;border-left:5px solid #9a3412;border-radius:12px;background:#ffffff;overflow:hidden;">
-                <summary style="padding:13px 16px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none;background:#f8fafc;">
-                  <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
-                    <span title="${esc(wbTitle)}" style="${originStyle}font-size:0.72rem;font-weight:800;padding:4px 9px;border-radius:6px;white-space:nowrap;">
-                      ${esc(originShort)}
-                    </span>
-                    <span style="background:#9a3412;color:#ffffff;font-size:0.74rem;font-weight:800;padding:4px 9px;border-radius:6px;white-space:nowrap;">
-                      ${esc(badgeLbl)}
-                    </span>
-                    <span style="font-weight:800;font-size:0.95rem;color:#0f172a;white-space:pre-line;">${esc(q.question)}</span>
-                  </div>
-                  <span style="font-size:0.76rem;font-weight:800;color:#9a3412;white-space:nowrap;">Practise &amp; WAGOLL ▾</span>
-                </summary>
-
-                <div style="padding:16px;">
-                  ${
-                    tipText
-                      ? `<div style="background:#eff6ff;border-left:3.5px solid #2563eb;padding:9px 13px;border-radius:0 8px 8px 0;font-size:0.88rem;line-height:1.5;color:#1e3a8a;margin-bottom:14px;">
-                      <strong><i class="fa-solid fa-compass"></i> OCR Examiner Strategy:</strong> ${esc(tipText)}
-                    </div>`
-                      : ''
-                  }
-
-                  <div class="${passageText || passageImg ? 'ocr-passage-split' : ''}">
-                    ${
-                      passageText || passageImg
-                        ? `<div class="ocr-passage-sticky" style="background:#fffbeb;border:1.5px solid #fcd34d;border-radius:10px;padding:13px 15px;">
-                        <div style="font-size:0.74rem;font-weight:800;color:#92400e;text-transform:uppercase;margin-bottom:5px;">${esc(passageLabel)}</div>
-                        ${firstSrc?.provenance ? `<div style="font-size:0.82rem;color:#78350f;font-style:italic;margin-bottom:7px;">${esc(firstSrc.provenance)}</div>` : ''}
-                        ${passageImg ? `<img src="${esc(passageImg)}" alt="${esc(passageLabel)}" style="max-height:200px;object-fit:contain;border-radius:8px;margin-bottom:8px;display:block;background:#0f172a;padding:6px;" />` : ''}
-                        ${passageText ? `<div style="font-family:'Lora',Georgia,serif;font-size:0.97rem;line-height:1.65;color:#1e293b;">${highlightGreenQuotesHtml(esc(passageText))}</div>` : ''}
-                      </div>`
-                        : ''
-                    }
-
-                    <div>
-                      <details style="margin-bottom:10px;background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:10px 14px;">
-                        <summary style="cursor:pointer;font-weight:800;font-size:0.86rem;color:#334155;display:flex;align-items:center;justify-content:space-between;gap:8px;list-style:none;">
-                          <span><i class="fa-solid fa-laptop" style="color:#475569;margin-right:6px;"></i> Draft Your Answer on Screen (Optional — Laptop / Revision)</span>
-                          <span style="font-size:0.74rem;color:#64748b;font-weight:700;">Open Typing Box ▾</span>
-                        </summary>
-                        <div style="margin-top:10px;">
-                          <textarea id="${esc(qId)}_input" rows="5" oninput="window.ocrCheckExaminerTraps('${esc(qId)}')" placeholder="Draft your answer here — put short direct quotes from the source inside &quot;quotation marks&quot;..." style="width:100%;box-sizing:border-box;border:1.5px solid #cbd5e1;border-radius:10px;padding:10px 12px;font-size:16px;font-family:inherit;line-height:1.5;background:#ffffff;"></textarea>
-                          <div id="${esc(qId)}_trap_alert" style="display:none;margin-top:8px;background:#fef2f2;border:1.5px solid #f87171;border-radius:8px;padding:9px 12px;font-size:0.86rem;color:#991b1b;"></div>
-                        </div>
-                      </details>
-
-                      <details style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:11px 14px;">
-                        <summary style="cursor:pointer;font-weight:800;font-size:0.88rem;color:#065f46;">
-                          <i class="fa-solid fa-award"></i> Reveal Full-Mark Level 5 / Level 3 WAGOLL (Green = Source Support)
-                        </summary>
-                        <div class="ocr-wagoll-prose" style="margin-top:10px;font-family:'Lora',Georgia,serif;font-size:0.98rem;line-height:1.7;color:#0f172a;">
-                          ${wagollSafe}
-                        </div>
-                      </details>
-                    </div>
-                  </div>
-                </div>
-              </details>
-            `;
-          })
-          .join('')}
-      </div>
-    </section>
-  `;
-}
-
 export function renderAncientLesson(lesson, unitData, unitId) {
   ensureAncientLessonStyles();
   const contentArea = document.getElementById('content-area') || document.getElementById('main-content');
@@ -933,6 +827,13 @@ export function renderAncientLesson(lesson, unitData, unitId) {
   if (unitId && !isUnitSourceToursLoaded(unitId)) {
     preloadUnitSourceTours(unitId).then((loaded) => {
       if (loaded) renderAncientLesson(lesson, unitData, unitId);
+    });
+  }
+  if (!isOcrMockBankLoaded()) {
+    ensureOcrMockBank().then(() => {
+      if (window._ocrActiveUnitId === unitId) {
+        renderAncientLesson(lesson, unitData, unitId);
+      }
     });
   }
 
@@ -1182,7 +1083,7 @@ export function renderAncientLesson(lesson, unitData, unitId) {
             </button>`
               : ''
           }
-          <a href="#ocr-exam-practice-station" class="ocr-dock-btn" style="text-decoration:none;">
+          <a href="#lesson-wb-station" class="ocr-dock-btn" style="text-decoration:none;">
             <i class="fa-solid fa-pen-nib"></i> <span>Exam Qs ↓</span>
           </a>
           <button type="button" class="ocr-dock-btn hh-hw-trigger-btn" onclick="window.openLessonHomeworkDrawer && window.openLessonHomeworkDrawer({ unitId: '${esc(unitId)}', lessonIndex: ${currentLessonIdx} })" title="Set Homework or Revision Guide for VLE (Firefly, ClassCharts, Teams, Google Classroom)" style="border-color:#93c5fd;color:#1d4ed8;background:#eff6ff;">
@@ -1347,9 +1248,9 @@ export function renderAncientLesson(lesson, unitData, unitId) {
                 stg.question
                   ? `
                 <details style="margin-top:14px;background:#f8fafc;border:1.5px solid #cbd5e1;border-left:4px solid #2563eb;border-radius:10px;overflow:hidden;">
-                  <summary style="padding:9px 13px;cursor:pointer;font-size:0.89rem;font-weight:700;color:#0f172a;display:flex;align-items:center;justify-content:space-between;gap:10px;list-style:none;">
-                    <span><strong style="color:#1d4ed8;margin-right:6px;">Check Beat ${beatNum}:</strong> ${esc(stg.question)}</span>
-                    <span style="font-size:0.75rem;font-weight:800;color:#1d4ed8;white-space:nowrap;">Check Answer ▾</span>
+                  <summary class="ocr-collapsible-summary" style="padding:9px 13px;font-size:0.89rem;font-weight:700;color:#0f172a;">
+                    <span class="ocr-summary-question"><strong style="color:#1d4ed8;margin-right:6px;">Check Beat ${beatNum}:</strong> ${esc(stg.question)}</span>
+                    <span class="ocr-summary-cta" style="font-size:0.75rem;color:#1d4ed8;">Check Answer ▾</span>
                   </summary>
                   <div style="padding:10px 13px;border-top:1px solid #e2e8f0;background:#ffffff;font-size:0.88rem;line-height:1.55;color:#1e293b;">
                     ${esc(stg.model_sentence || stg.summary || '')}
@@ -1383,8 +1284,16 @@ export function renderAncientLesson(lesson, unitData, unitId) {
           : ''
       }
 
-      <!-- OCR J198 Exam Station -->
-      ${renderOcrExamPracticeStationHtml(lesson, unitId, isDepth)}
+      <!-- Unified Stage-5 Written & Exam Practice Station (OCR J198 Board Config) -->
+      ${renderStage5ExamSection({
+        lesson,
+        unitId,
+        activeUnit: unitData,
+        currentIndex: currentLessonIdx,
+        isGCSE: true,
+        isKs2: false,
+        isKs3: false,
+      })}
 
       <!-- Consolidate Station (Vocab Cloze, Flashcards & 20-Question Retrieval Quiz) -->
       ${renderConsolidateStationHTML(lesson)}
@@ -1401,6 +1310,9 @@ export function renderAncientLesson(lesson, unitData, unitId) {
   });
 
   // Bind interactive controllers
+  try {
+    initLessonExamPractice(unitId, lesson);
+  } catch (_) {}
   try {
     initGcseDoNowEngine({ activeUnit: unitData, lesson, unitId });
   } catch (_) {}
@@ -1751,38 +1663,6 @@ if (typeof window !== 'undefined') {
       btn.style.background = nextAll ? '#0f172a' : '#f8fafc';
       btn.style.color = nextAll ? '#ffffff' : '#0f172a';
     }
-  };
-
-  window.ocrToggleAoBreakdown = function () {
-    const st = document.getElementById('ocr-exam-practice-station');
-    if (!st) return;
-    const on = st.classList.toggle('ocr-ao-mode-active');
-    const btn = document.getElementById('ocr-toggle-ao-colours-btn');
-    if (btn) {
-      btn.innerHTML = on
-        ? '<i class="fa-solid fa-eye-slash"></i> <span>Hide AO1/AO2/AO3 Breakdown (Green Quotes Only)</span>'
-        : '<i class="fa-solid fa-palette"></i> <span>Optional: Show AO1/AO2/AO3 Breakdown</span>';
-    }
-  };
-
-  window.ocrCheckExaminerTraps = function (qId) {
-    const inp = document.getElementById(`${qId}_input`);
-    const alertEl = document.getElementById(`${qId}_trap_alert`);
-    if (!inp || !alertEl) return;
-    const val = inp.value || '';
-    const hits = REDUCTIVE_TRAPS.filter((t) => t.rx.test(val));
-    if (hits.length === 0) {
-      alertEl.style.display = 'none';
-      alertEl.innerHTML = '';
-      return;
-    }
-    alertEl.style.display = 'block';
-    alertEl.innerHTML = hits
-      .map(
-        (h) =>
-          `<div style="margin-bottom:4px;"><strong>⚠️ OCR Examiner Trap Detected (${esc(h.bad)}):</strong> ${esc(h.fix)}</div>`,
-      )
-      .join('');
   };
 
   window.openOcrVaultFromLesson = function (focusVaultId = '') {

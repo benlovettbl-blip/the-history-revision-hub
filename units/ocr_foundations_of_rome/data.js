@@ -927,7 +927,43 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 1 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 1 Booklet)",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 4 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Crisp Classical Recall",
+                  "prompt": "Give exact classical names, dates, places, or numbers across (a)–(c) — full sentences are not required."
+                },
+                {
+                  "letter": "!",
+                  "name": "Avoid Contradictory Guesses",
+                  "prompt": "Never tack on an unverified guess that could cancel an earned mark (target 20–45 words total)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact name, place, or number]",
+                "(b) [Exact name, place, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Aeneas",
+                "Alba Longa",
+                "Augury",
+                "Fabius Pictor",
+                "Villanovan Culture",
+                "Tiber Island",
+                "Via Salaria"
+              ]
+            }
           },
           {
             "id": "rome_l1_q2",
@@ -961,7 +997,45 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 1 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 1 Booklet)",
+            "scaffolding": {
+              "acronym": "Continuous Prose • 3 Developed Features + Classical Detail • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Three Clear Features (AO1)",
+                  "prompt": "Write continuous prose (never bullet-point lists) covering three distinct features tied directly to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Exact Supporting Detail",
+                  "prompt": "Support each feature with precise names, places, and dates (0 marks for source evaluation; target 90–120 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central feature was... Specifically, ...",
+                "Second, another major development was... which involved...",
+                "Third, ... was equally important because..."
+              ],
+              "connectives_label": "Outline Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "In particular",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Aeneas",
+                "Alba Longa",
+                "Augury",
+                "Fabius Pictor",
+                "Villanovan Culture",
+                "Tiber Island",
+                "Via Salaria"
+              ]
+            }
           },
           {
             "id": "rome_l1_q3",
@@ -1005,7 +1079,49 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Weave Passage A Quotes (Start/Middle/End) + Exact AO1 • Zero Reliability • 12 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Start of Passage A (AO3 + AO1)",
+                  "prompt": "Lift a short direct quote from the opening of Passage A and expand or test it immediately with exact own knowledge."
+                },
+                {
+                  "letter": "2",
+                  "name": "Middle of Passage A (Woven)",
+                  "prompt": "Weave a second short quote from the middle of Passage A directly into your historical explanation (never separate source vs knowledge paragraphs)."
+                },
+                {
+                  "letter": "3",
+                  "name": "End of Passage A (Zero Provenance)",
+                  "prompt": "Test a final quote from the end of Passage A against wider period knowledge (no author-reliability critique required on Period Study Q3; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "At the start of Passage A, the account states \"...\" which is supported/challenged by own knowledge because...",
+                "Later in Passage A, the claim \"...\" reflects wider historical events, shown by...",
+                "Finally, Passage A notes \"...\" although it omits/simplifies... as own knowledge shows through..."
+              ],
+              "connectives_label": "Passage-Weaving Connectives",
+              "connectives_bank": [
+                "At the start of Passage A",
+                "This aligns with",
+                "Own knowledge confirms",
+                "However, Passage A omits"
+              ],
+              "vocab_bank": [
+                "Aeneas",
+                "Alba Longa",
+                "Augury",
+                "Fabius Pictor",
+                "Villanovan Culture",
+                "Tiber Island",
+                "Via Salaria"
+              ]
+            }
           },
           {
             "id": "rome_l1_q4",
@@ -1049,7 +1165,50 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "3 Thematic Paragraphs (Passage A + AO1 + AO2 Mini-Judgement) + Verdict • 17 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Theme 1 (Passage A + AO1 + AO2)",
+                  "prompt": "Weave a short detail from Passage A with exact own knowledge and finish with a mini-judgement on similarity, change, or causation."
+                },
+                {
+                  "letter": "2",
+                  "name": "Theme 2 (Passage A + Wider Context)",
+                  "prompt": "Develop a second theme integrating Passage A (you may reuse relevant details from Q3) alongside wider period knowledge."
+                },
+                {
+                  "letter": "3",
+                  "name": "Theme 3 & Verdict (Zero Provenance)",
+                  "prompt": "Weigh a third theme or counter-argument and end with a 2–3 sentence verdict (Period Study Q4 carries NO reliability/provenance marks; target 220–280 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, Passage A highlights \"...\" which matches/differs from wider period evidence because...",
+                "Second, looking beyond Passage A, another decisive factor or continuity was...",
+                "Overall, while Passage A captures..., wider historical context proves that..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Passage A reveals",
+                "Beyond the extract",
+                "By contrast",
+                "More significantly",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Aeneas",
+                "Alba Longa",
+                "Augury",
+                "Fabius Pictor",
+                "Villanovan Culture",
+                "Tiber Island",
+                "Via Salaria"
+              ]
+            }
           },
           {
             "id": "rome_l1_q5",
@@ -1084,7 +1243,50 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet"
+            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "scaffolding": {
+              "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Criteria Introduction",
+                  "prompt": "State your line of argument in 2–3 sentences and set out clear criteria across the full period."
+                },
+                {
+                  "letter": "1",
+                  "name": "Cross-Reign Themes (AO1 + AO2)",
+                  "prompt": "Write three two-sided thematic paragraphs comparing rulers or periods directly side-by-side (never king-by-king biographies)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Substantiated Verdict (+5 SPaG)",
+                  "prompt": "Conclude in 3–4 sentences weighing the strongest pattern and check classical spellings for +5 SPaG (target 320–420 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To evaluate how far..., historians must weigh... against...",
+                "On the one hand, the statement holds weight across the period because...",
+                "On the other hand, comparing rulers directly shows that... Ultimately, ..."
+              ],
+              "connectives_label": "Essay & Comparison Connectives",
+              "connectives_bank": [
+                "Comparing rulers directly",
+                "By contrast",
+                "More fundamentally",
+                "Across the period",
+                "Ultimately"
+              ],
+              "vocab_bank": [
+                "Aeneas",
+                "Alba Longa",
+                "Augury",
+                "Fabius Pictor",
+                "Villanovan Culture",
+                "Tiber Island",
+                "Via Salaria"
+              ]
+            }
           }
         ]
       },
@@ -2073,7 +2275,7 @@ export default {
             "q_number": "Q1(a)–(c)",
             "type": "ocr_discrete_4",
             "marks": 4,
-            "question": "(a) How many senators (patres) did Romulus originally appoint to advise him? [1]\n(b) Name the Sabine king who ruled jointly with Romulus after the Sabine women intervened. [1]\n(c) Identify two Etruscan communities north of Rome defeated by Romulus later in his reign. [2]",
+            "question": "(a) How many senators, known as patres, did Romulus originally appoint to advise him? [1]\n(b) Name the Sabine king who ruled jointly with Romulus after the Sabine women intervened. [1]\n(c) Identify two Etruscan communities north of Rome defeated by Romulus later in his reign. [2]",
             "examiner_tip": "Distinguish early Latin rivals (Caenina, Antemnae, Crustumerium) from the two northern Etruscan rivals (Fidenae and Veii).",
             "model_answer": "<p><strong>(a)</strong> One hundred (100) <em>patres</em>. [1]</p><p><strong>(b)</strong> King Titus Tatius. [1]</p><p><strong>(c)</strong> Etruscan Fidenae [1] and Veii [1], both lying north of Rome along the Tiber.</p>",
             "model_tiers": {
@@ -2100,7 +2302,43 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 4 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Crisp Classical Recall",
+                  "prompt": "Give exact classical names, dates, places, or numbers across (a)–(c) — full sentences are not required."
+                },
+                {
+                  "letter": "!",
+                  "name": "Avoid Contradictory Guesses",
+                  "prompt": "Never tack on an unverified guess that could cancel an earned mark (target 20–45 words total)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact name, place, or number]",
+                "(b) [Exact name, place, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Asylum",
+                "Patres (Patricians)",
+                "Lictors",
+                "Spolia Opima",
+                "Curiae",
+                "Celeres",
+                "Quirinus"
+              ]
+            }
           },
           {
             "id": "rome_l2_q2",
@@ -2134,7 +2372,45 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet"
+            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "scaffolding": {
+              "acronym": "Continuous Prose • 3 Developed Features + Classical Detail • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Three Clear Features (AO1)",
+                  "prompt": "Write continuous prose (never bullet-point lists) covering three distinct features tied directly to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Exact Supporting Detail",
+                  "prompt": "Support each feature with precise names, places, and dates (0 marks for source evaluation; target 90–120 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central feature was... Specifically, ...",
+                "Second, another major development was... which involved...",
+                "Third, ... was equally important because..."
+              ],
+              "connectives_label": "Outline Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "In particular",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Asylum",
+                "Patres (Patricians)",
+                "Lictors",
+                "Spolia Opima",
+                "Curiae",
+                "Celeres",
+                "Quirinus"
+              ]
+            }
           },
           {
             "id": "rome_l2_q3",
@@ -2178,7 +2454,49 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 1 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 1 Booklet)",
+            "scaffolding": {
+              "acronym": "Weave Passage A Quotes (Start/Middle/End) + Exact AO1 • Zero Reliability • 12 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Start of Passage A (AO3 + AO1)",
+                  "prompt": "Lift a short direct quote from the opening of Passage A and expand or test it immediately with exact own knowledge."
+                },
+                {
+                  "letter": "2",
+                  "name": "Middle of Passage A (Woven)",
+                  "prompt": "Weave a second short quote from the middle of Passage A directly into your historical explanation (never separate source vs knowledge paragraphs)."
+                },
+                {
+                  "letter": "3",
+                  "name": "End of Passage A (Zero Provenance)",
+                  "prompt": "Test a final quote from the end of Passage A against wider period knowledge (no author-reliability critique required on Period Study Q3; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "At the start of Passage A, the account states \"...\" which is supported/challenged by own knowledge because...",
+                "Later in Passage A, the claim \"...\" reflects wider historical events, shown by...",
+                "Finally, Passage A notes \"...\" although it omits/simplifies... as own knowledge shows through..."
+              ],
+              "connectives_label": "Passage-Weaving Connectives",
+              "connectives_bank": [
+                "At the start of Passage A",
+                "This aligns with",
+                "Own knowledge confirms",
+                "However, Passage A omits"
+              ],
+              "vocab_bank": [
+                "Asylum",
+                "Patres (Patricians)",
+                "Lictors",
+                "Spolia Opima",
+                "Curiae",
+                "Celeres",
+                "Quirinus"
+              ]
+            }
           },
           {
             "id": "rome_l2_q4",
@@ -2222,7 +2540,50 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "3 Thematic Paragraphs (Passage A + AO1 + AO2 Mini-Judgement) + Verdict • 17 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Theme 1 (Passage A + AO1 + AO2)",
+                  "prompt": "Weave a short detail from Passage A with exact own knowledge and finish with a mini-judgement on similarity, change, or causation."
+                },
+                {
+                  "letter": "2",
+                  "name": "Theme 2 (Passage A + Wider Context)",
+                  "prompt": "Develop a second theme integrating Passage A (you may reuse relevant details from Q3) alongside wider period knowledge."
+                },
+                {
+                  "letter": "3",
+                  "name": "Theme 3 & Verdict (Zero Provenance)",
+                  "prompt": "Weigh a third theme or counter-argument and end with a 2–3 sentence verdict (Period Study Q4 carries NO reliability/provenance marks; target 220–280 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, Passage A highlights \"...\" which matches/differs from wider period evidence because...",
+                "Second, looking beyond Passage A, another decisive factor or continuity was...",
+                "Overall, while Passage A captures..., wider historical context proves that..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Passage A reveals",
+                "Beyond the extract",
+                "By contrast",
+                "More significantly",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Asylum",
+                "Patres (Patricians)",
+                "Lictors",
+                "Spolia Opima",
+                "Curiae",
+                "Celeres",
+                "Quirinus"
+              ]
+            }
           },
           {
             "id": "rome_l2_q5",
@@ -2257,7 +2618,50 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Criteria Introduction",
+                  "prompt": "State your line of argument in 2–3 sentences and set out clear criteria across the full period."
+                },
+                {
+                  "letter": "1",
+                  "name": "Cross-Reign Themes (AO1 + AO2)",
+                  "prompt": "Write three two-sided thematic paragraphs comparing rulers or periods directly side-by-side (never king-by-king biographies)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Substantiated Verdict (+5 SPaG)",
+                  "prompt": "Conclude in 3–4 sentences weighing the strongest pattern and check classical spellings for +5 SPaG (target 320–420 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To evaluate how far..., historians must weigh... against...",
+                "On the one hand, the statement holds weight across the period because...",
+                "On the other hand, comparing rulers directly shows that... Ultimately, ..."
+              ],
+              "connectives_label": "Essay & Comparison Connectives",
+              "connectives_bank": [
+                "Comparing rulers directly",
+                "By contrast",
+                "More fundamentally",
+                "Across the period",
+                "Ultimately"
+              ],
+              "vocab_bank": [
+                "Asylum",
+                "Patres (Patricians)",
+                "Lictors",
+                "Spolia Opima",
+                "Curiae",
+                "Celeres",
+                "Quirinus"
+              ]
+            }
           }
         ]
       },
@@ -3258,7 +3662,43 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 4 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Crisp Classical Recall",
+                  "prompt": "Give exact classical names, dates, places, or numbers across (a)–(c) — full sentences are not required."
+                },
+                {
+                  "letter": "!",
+                  "name": "Avoid Contradictory Guesses",
+                  "prompt": "Never tack on an unverified guess that could cancel an earned mark (target 20–45 words total)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact name, place, or number]",
+                "(b) [Exact name, place, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Numa Pompilius",
+                "Pontifex Maximus",
+                "Temple of Janus",
+                "Horatii and Curiatii",
+                "Provocatio",
+                "Fetiales (Fetial Priests)",
+                "Pons Sublicius"
+              ]
+            }
           },
           {
             "id": "rome_l3_q2",
@@ -3292,7 +3732,45 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Continuous Prose • 3 Developed Features + Classical Detail • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Three Clear Features (AO1)",
+                  "prompt": "Write continuous prose (never bullet-point lists) covering three distinct features tied directly to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Exact Supporting Detail",
+                  "prompt": "Support each feature with precise names, places, and dates (0 marks for source evaluation; target 90–120 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central feature was... Specifically, ...",
+                "Second, another major development was... which involved...",
+                "Third, ... was equally important because..."
+              ],
+              "connectives_label": "Outline Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "In particular",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Numa Pompilius",
+                "Pontifex Maximus",
+                "Temple of Janus",
+                "Horatii and Curiatii",
+                "Provocatio",
+                "Fetiales (Fetial Priests)",
+                "Pons Sublicius"
+              ]
+            }
           },
           {
             "id": "rome_l3_q3",
@@ -3336,7 +3814,49 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Weave Passage A Quotes (Start/Middle/End) + Exact AO1 • Zero Reliability • 12 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Start of Passage A (AO3 + AO1)",
+                  "prompt": "Lift a short direct quote from the opening of Passage A and expand or test it immediately with exact own knowledge."
+                },
+                {
+                  "letter": "2",
+                  "name": "Middle of Passage A (Woven)",
+                  "prompt": "Weave a second short quote from the middle of Passage A directly into your historical explanation (never separate source vs knowledge paragraphs)."
+                },
+                {
+                  "letter": "3",
+                  "name": "End of Passage A (Zero Provenance)",
+                  "prompt": "Test a final quote from the end of Passage A against wider period knowledge (no author-reliability critique required on Period Study Q3; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "At the start of Passage A, the account states \"...\" which is supported/challenged by own knowledge because...",
+                "Later in Passage A, the claim \"...\" reflects wider historical events, shown by...",
+                "Finally, Passage A notes \"...\" although it omits/simplifies... as own knowledge shows through..."
+              ],
+              "connectives_label": "Passage-Weaving Connectives",
+              "connectives_bank": [
+                "At the start of Passage A",
+                "This aligns with",
+                "Own knowledge confirms",
+                "However, Passage A omits"
+              ],
+              "vocab_bank": [
+                "Numa Pompilius",
+                "Pontifex Maximus",
+                "Temple of Janus",
+                "Horatii and Curiatii",
+                "Provocatio",
+                "Fetiales (Fetial Priests)",
+                "Pons Sublicius"
+              ]
+            }
           },
           {
             "id": "rome_l3_q4",
@@ -3380,7 +3900,50 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 1 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 1 Booklet)",
+            "scaffolding": {
+              "acronym": "3 Thematic Paragraphs (Passage A + AO1 + AO2 Mini-Judgement) + Verdict • 17 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Theme 1 (Passage A + AO1 + AO2)",
+                  "prompt": "Weave a short detail from Passage A with exact own knowledge and finish with a mini-judgement on similarity, change, or causation."
+                },
+                {
+                  "letter": "2",
+                  "name": "Theme 2 (Passage A + Wider Context)",
+                  "prompt": "Develop a second theme integrating Passage A (you may reuse relevant details from Q3) alongside wider period knowledge."
+                },
+                {
+                  "letter": "3",
+                  "name": "Theme 3 & Verdict (Zero Provenance)",
+                  "prompt": "Weigh a third theme or counter-argument and end with a 2–3 sentence verdict (Period Study Q4 carries NO reliability/provenance marks; target 220–280 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, Passage A highlights \"...\" which matches/differs from wider period evidence because...",
+                "Second, looking beyond Passage A, another decisive factor or continuity was...",
+                "Overall, while Passage A captures..., wider historical context proves that..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Passage A reveals",
+                "Beyond the extract",
+                "By contrast",
+                "More significantly",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Numa Pompilius",
+                "Pontifex Maximus",
+                "Temple of Janus",
+                "Horatii and Curiatii",
+                "Provocatio",
+                "Fetiales (Fetial Priests)",
+                "Pons Sublicius"
+              ]
+            }
           },
           {
             "id": "rome_l3_q5",
@@ -3415,7 +3978,50 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Key Topic 1 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 11 (Key Topic 1 Booklet)",
+            "scaffolding": {
+              "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Criteria Introduction",
+                  "prompt": "State your line of argument in 2–3 sentences and set out clear criteria across the full period."
+                },
+                {
+                  "letter": "1",
+                  "name": "Cross-Reign Themes (AO1 + AO2)",
+                  "prompt": "Write three two-sided thematic paragraphs comparing rulers or periods directly side-by-side (never king-by-king biographies)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Substantiated Verdict (+5 SPaG)",
+                  "prompt": "Conclude in 3–4 sentences weighing the strongest pattern and check classical spellings for +5 SPaG (target 320–420 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To evaluate how far..., historians must weigh... against...",
+                "On the one hand, the statement holds weight across the period because...",
+                "On the other hand, comparing rulers directly shows that... Ultimately, ..."
+              ],
+              "connectives_label": "Essay & Comparison Connectives",
+              "connectives_bank": [
+                "Comparing rulers directly",
+                "By contrast",
+                "More fundamentally",
+                "Across the period",
+                "Ultimately"
+              ],
+              "vocab_bank": [
+                "Numa Pompilius",
+                "Pontifex Maximus",
+                "Temple of Janus",
+                "Horatii and Curiatii",
+                "Provocatio",
+                "Fetiales (Fetial Priests)",
+                "Pons Sublicius"
+              ]
+            }
           }
         ]
       },
@@ -4414,7 +5020,43 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 2 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 2 Booklet)",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 4 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Crisp Classical Recall",
+                  "prompt": "Give exact classical names, dates, places, or numbers across (a)–(c) — full sentences are not required."
+                },
+                {
+                  "letter": "!",
+                  "name": "Avoid Contradictory Guesses",
+                  "prompt": "Never tack on an unverified guess that could cancel an earned mark (target 20–45 words total)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact name, place, or number]",
+                "(b) [Exact name, place, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Demaratus of Corinth",
+                "Tanaquil",
+                "Ambitus",
+                "Patres Minores",
+                "Cloaca Maxima",
+                "Circus Maximus",
+                "Attus Navius"
+              ]
+            }
           },
           {
             "id": "rome_l4_q2",
@@ -4448,7 +5090,45 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 2 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 2 Booklet)",
+            "scaffolding": {
+              "acronym": "Continuous Prose • 3 Developed Features + Classical Detail • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Three Clear Features (AO1)",
+                  "prompt": "Write continuous prose (never bullet-point lists) covering three distinct features tied directly to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Exact Supporting Detail",
+                  "prompt": "Support each feature with precise names, places, and dates (0 marks for source evaluation; target 90–120 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central feature was... Specifically, ...",
+                "Second, another major development was... which involved...",
+                "Third, ... was equally important because..."
+              ],
+              "connectives_label": "Outline Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "In particular",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Demaratus of Corinth",
+                "Tanaquil",
+                "Ambitus",
+                "Patres Minores",
+                "Cloaca Maxima",
+                "Circus Maximus",
+                "Attus Navius"
+              ]
+            }
           },
           {
             "id": "rome_l4_q3",
@@ -4492,7 +5172,49 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet"
+            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "scaffolding": {
+              "acronym": "Weave Passage A Quotes (Start/Middle/End) + Exact AO1 • Zero Reliability • 12 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Start of Passage A (AO3 + AO1)",
+                  "prompt": "Lift a short direct quote from the opening of Passage A and expand or test it immediately with exact own knowledge."
+                },
+                {
+                  "letter": "2",
+                  "name": "Middle of Passage A (Woven)",
+                  "prompt": "Weave a second short quote from the middle of Passage A directly into your historical explanation (never separate source vs knowledge paragraphs)."
+                },
+                {
+                  "letter": "3",
+                  "name": "End of Passage A (Zero Provenance)",
+                  "prompt": "Test a final quote from the end of Passage A against wider period knowledge (no author-reliability critique required on Period Study Q3; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "At the start of Passage A, the account states \"...\" which is supported/challenged by own knowledge because...",
+                "Later in Passage A, the claim \"...\" reflects wider historical events, shown by...",
+                "Finally, Passage A notes \"...\" although it omits/simplifies... as own knowledge shows through..."
+              ],
+              "connectives_label": "Passage-Weaving Connectives",
+              "connectives_bank": [
+                "At the start of Passage A",
+                "This aligns with",
+                "Own knowledge confirms",
+                "However, Passage A omits"
+              ],
+              "vocab_bank": [
+                "Demaratus of Corinth",
+                "Tanaquil",
+                "Ambitus",
+                "Patres Minores",
+                "Cloaca Maxima",
+                "Circus Maximus",
+                "Attus Navius"
+              ]
+            }
           },
           {
             "id": "rome_l4_q4",
@@ -4536,7 +5258,50 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet"
+            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "scaffolding": {
+              "acronym": "3 Thematic Paragraphs (Passage A + AO1 + AO2 Mini-Judgement) + Verdict • 17 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Theme 1 (Passage A + AO1 + AO2)",
+                  "prompt": "Weave a short detail from Passage A with exact own knowledge and finish with a mini-judgement on similarity, change, or causation."
+                },
+                {
+                  "letter": "2",
+                  "name": "Theme 2 (Passage A + Wider Context)",
+                  "prompt": "Develop a second theme integrating Passage A (you may reuse relevant details from Q3) alongside wider period knowledge."
+                },
+                {
+                  "letter": "3",
+                  "name": "Theme 3 & Verdict (Zero Provenance)",
+                  "prompt": "Weigh a third theme or counter-argument and end with a 2–3 sentence verdict (Period Study Q4 carries NO reliability/provenance marks; target 220–280 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, Passage A highlights \"...\" which matches/differs from wider period evidence because...",
+                "Second, looking beyond Passage A, another decisive factor or continuity was...",
+                "Overall, while Passage A captures..., wider historical context proves that..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Passage A reveals",
+                "Beyond the extract",
+                "By contrast",
+                "More significantly",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Demaratus of Corinth",
+                "Tanaquil",
+                "Ambitus",
+                "Patres Minores",
+                "Cloaca Maxima",
+                "Circus Maximus",
+                "Attus Navius"
+              ]
+            }
           },
           {
             "id": "rome_l4_q5",
@@ -4571,7 +5336,50 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet"
+            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "scaffolding": {
+              "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Criteria Introduction",
+                  "prompt": "State your line of argument in 2–3 sentences and set out clear criteria across the full period."
+                },
+                {
+                  "letter": "1",
+                  "name": "Cross-Reign Themes (AO1 + AO2)",
+                  "prompt": "Write three two-sided thematic paragraphs comparing rulers or periods directly side-by-side (never king-by-king biographies)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Substantiated Verdict (+5 SPaG)",
+                  "prompt": "Conclude in 3–4 sentences weighing the strongest pattern and check classical spellings for +5 SPaG (target 320–420 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To evaluate how far..., historians must weigh... against...",
+                "On the one hand, the statement holds weight across the period because...",
+                "On the other hand, comparing rulers directly shows that... Ultimately, ..."
+              ],
+              "connectives_label": "Essay & Comparison Connectives",
+              "connectives_bank": [
+                "Comparing rulers directly",
+                "By contrast",
+                "More fundamentally",
+                "Across the period",
+                "Ultimately"
+              ],
+              "vocab_bank": [
+                "Demaratus of Corinth",
+                "Tanaquil",
+                "Ambitus",
+                "Patres Minores",
+                "Cloaca Maxima",
+                "Circus Maximus",
+                "Attus Navius"
+              ]
+            }
           }
         ]
       },
@@ -5582,7 +6390,43 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 4 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Crisp Classical Recall",
+                  "prompt": "Give exact classical names, dates, places, or numbers across (a)–(c) — full sentences are not required."
+                },
+                {
+                  "letter": "!",
+                  "name": "Avoid Contradictory Guesses",
+                  "prompt": "Never tack on an unverified guess that could cancel an earned mark (target 20–45 words total)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact name, place, or number]",
+                "(b) [Exact name, place, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Census",
+                "Hoplite Phalanx",
+                "Comitia Centuriata",
+                "Capite Censi (Proletarii)",
+                "Agger (Servian Wall)",
+                "Temple of Diana",
+                "Mastarna (Macstrna)"
+              ]
+            }
           },
           {
             "id": "rome_l5_q2",
@@ -5616,7 +6460,45 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Continuous Prose • 3 Developed Features + Classical Detail • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Three Clear Features (AO1)",
+                  "prompt": "Write continuous prose (never bullet-point lists) covering three distinct features tied directly to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Exact Supporting Detail",
+                  "prompt": "Support each feature with precise names, places, and dates (0 marks for source evaluation; target 90–120 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central feature was... Specifically, ...",
+                "Second, another major development was... which involved...",
+                "Third, ... was equally important because..."
+              ],
+              "connectives_label": "Outline Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "In particular",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Census",
+                "Hoplite Phalanx",
+                "Comitia Centuriata",
+                "Capite Censi (Proletarii)",
+                "Agger (Servian Wall)",
+                "Temple of Diana",
+                "Mastarna (Macstrna)"
+              ]
+            }
           },
           {
             "id": "rome_l5_q3",
@@ -5633,7 +6515,7 @@ export default {
                 "studio_voice_label": "Passage A"
               }
             ],
-            "question": "Using details from Passage A, evaluate how convincing Passage A’s interpretation of Servius Tullius' reforms is. [10 marks]",
+            "question": "Using details from Passage A, evaluate how accurate Passage A’s account of Servius Tullius' reforms is. [10 marks]",
             "examiner_tip": "Weigh Dionysius' sharp arithmetic insight (98/193 rich majority) against archaeological anachronisms (coined cash tiers) and Servius' real populist policies (Veientine land grants, debt relief). Section A Period Study Q3: Zero provenance/reliability evaluation marks—test Passage A quotes strictly against historical and archaeological context.",
             "model_answer": "<p><span class=\"ocr-ao2-span\">From the start of Passage A, we learn that Servius' voting system tied political power directly to military cost.</span> Grouping <mark class=\"ocr-quote-green\">\"eighteen centuries of cavalry and eighty centuries of heavily armed First Class infantry\"</mark> produced <mark class=\"ocr-quote-green\">\"ninety-eight centuries in all out of one hundred and ninety-three\"</mark> because rich men faced <mark class=\"ocr-quote-green\">\"the most frequent front-rank dangers in war\"</mark>. <span class=\"ocr-ao1-span\">This matches sixth-century Mediterranean hoplite armies where wealthy landowners funded bronze helmets, shields, and breastplates.</span></p><p><span class=\"ocr-ao2-span\">In the middle, however, Dionysius' verdict that Servius</span> <mark class=\"ocr-quote-green\">\"outwitted the poor without their noticing it\"</mark> <span class=\"ocr-ao2-span\">needs historical correction.</span> <span class=\"ocr-ao1-span\">Sixth-century Rome lacked coined bronze <em>asses</em>, meaning the detailed 193-century system matured later, while Livy records Servius winning popular loyalty by relieving debts and granting confiscated Veientine farmland.</span></p><p><span class=\"ocr-ao2-span\">Finally, the ending highlights a practical trade-off:</span> the poor held <mark class=\"ocr-quote-green\">\"only one final vote\"</mark> yet were <mark class=\"ocr-quote-green\">\"relieved of war-taxes and military service\"</mark>. <span class=\"ocr-ao1-span\">Four urban tribes also registered migrants fairly, proving Servius was not simply deceiving commoners.</span></p>",
             "model_tiers": {
@@ -5660,7 +6542,49 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 2 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 2 Booklet)",
+            "scaffolding": {
+              "acronym": "Weave Passage A Quotes (Start/Middle/End) + Exact AO1 • Zero Reliability • 12 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Start of Passage A (AO3 + AO1)",
+                  "prompt": "Lift a short direct quote from the opening of Passage A and expand or test it immediately with exact own knowledge."
+                },
+                {
+                  "letter": "2",
+                  "name": "Middle of Passage A (Woven)",
+                  "prompt": "Weave a second short quote from the middle of Passage A directly into your historical explanation (never separate source vs knowledge paragraphs)."
+                },
+                {
+                  "letter": "3",
+                  "name": "End of Passage A (Zero Provenance)",
+                  "prompt": "Test a final quote from the end of Passage A against wider period knowledge (no author-reliability critique required on Period Study Q3; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "At the start of Passage A, the account states \"...\" which is supported/challenged by own knowledge because...",
+                "Later in Passage A, the claim \"...\" reflects wider historical events, shown by...",
+                "Finally, Passage A notes \"...\" although it omits/simplifies... as own knowledge shows through..."
+              ],
+              "connectives_label": "Passage-Weaving Connectives",
+              "connectives_bank": [
+                "At the start of Passage A",
+                "This aligns with",
+                "Own knowledge confirms",
+                "However, Passage A omits"
+              ],
+              "vocab_bank": [
+                "Census",
+                "Hoplite Phalanx",
+                "Comitia Centuriata",
+                "Capite Censi (Proletarii)",
+                "Agger (Servian Wall)",
+                "Temple of Diana",
+                "Mastarna (Macstrna)"
+              ]
+            }
           },
           {
             "id": "rome_l5_q4",
@@ -5704,7 +6628,50 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "3 Thematic Paragraphs (Passage A + AO1 + AO2 Mini-Judgement) + Verdict • 17 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Theme 1 (Passage A + AO1 + AO2)",
+                  "prompt": "Weave a short detail from Passage A with exact own knowledge and finish with a mini-judgement on similarity, change, or causation."
+                },
+                {
+                  "letter": "2",
+                  "name": "Theme 2 (Passage A + Wider Context)",
+                  "prompt": "Develop a second theme integrating Passage A (you may reuse relevant details from Q3) alongside wider period knowledge."
+                },
+                {
+                  "letter": "3",
+                  "name": "Theme 3 & Verdict (Zero Provenance)",
+                  "prompt": "Weigh a third theme or counter-argument and end with a 2–3 sentence verdict (Period Study Q4 carries NO reliability/provenance marks; target 220–280 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, Passage A highlights \"...\" which matches/differs from wider period evidence because...",
+                "Second, looking beyond Passage A, another decisive factor or continuity was...",
+                "Overall, while Passage A captures..., wider historical context proves that..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Passage A reveals",
+                "Beyond the extract",
+                "By contrast",
+                "More significantly",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Census",
+                "Hoplite Phalanx",
+                "Comitia Centuriata",
+                "Capite Censi (Proletarii)",
+                "Agger (Servian Wall)",
+                "Temple of Diana",
+                "Mastarna (Macstrna)"
+              ]
+            }
           },
           {
             "id": "rome_l5_q5",
@@ -5739,7 +6706,50 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Criteria Introduction",
+                  "prompt": "State your line of argument in 2–3 sentences and set out clear criteria across the full period."
+                },
+                {
+                  "letter": "1",
+                  "name": "Cross-Reign Themes (AO1 + AO2)",
+                  "prompt": "Write three two-sided thematic paragraphs comparing rulers or periods directly side-by-side (never king-by-king biographies)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Substantiated Verdict (+5 SPaG)",
+                  "prompt": "Conclude in 3–4 sentences weighing the strongest pattern and check classical spellings for +5 SPaG (target 320–420 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To evaluate how far..., historians must weigh... against...",
+                "On the one hand, the statement holds weight across the period because...",
+                "On the other hand, comparing rulers directly shows that... Ultimately, ..."
+              ],
+              "connectives_label": "Essay & Comparison Connectives",
+              "connectives_bank": [
+                "Comparing rulers directly",
+                "By contrast",
+                "More fundamentally",
+                "Across the period",
+                "Ultimately"
+              ],
+              "vocab_bank": [
+                "Census",
+                "Hoplite Phalanx",
+                "Comitia Centuriata",
+                "Capite Censi (Proletarii)",
+                "Agger (Servian Wall)",
+                "Temple of Diana",
+                "Mastarna (Macstrna)"
+              ]
+            }
           }
         ]
       },
@@ -6755,7 +7765,43 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet"
+            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 4 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Crisp Classical Recall",
+                  "prompt": "Give exact classical names, dates, places, or numbers across (a)–(c) — full sentences are not required."
+                },
+                {
+                  "letter": "!",
+                  "name": "Avoid Contradictory Guesses",
+                  "prompt": "Never tack on an unverified guess that could cancel an earned mark (target 20–45 words total)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact name, place, or number]",
+                "(b) [Exact name, place, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Tullia",
+                "Vicus Sceleratus",
+                "Turnus Herdonius",
+                "Gabii",
+                "Sibylline Books",
+                "Lapis Niger",
+                "Pyrgi Gold Tablets"
+              ]
+            }
           },
           {
             "id": "rome_l6_q2",
@@ -6789,7 +7835,45 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Continuous Prose • 3 Developed Features + Classical Detail • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Three Clear Features (AO1)",
+                  "prompt": "Write continuous prose (never bullet-point lists) covering three distinct features tied directly to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Exact Supporting Detail",
+                  "prompt": "Support each feature with precise names, places, and dates (0 marks for source evaluation; target 90–120 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central feature was... Specifically, ...",
+                "Second, another major development was... which involved...",
+                "Third, ... was equally important because..."
+              ],
+              "connectives_label": "Outline Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "In particular",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Tullia",
+                "Vicus Sceleratus",
+                "Turnus Herdonius",
+                "Gabii",
+                "Sibylline Books",
+                "Lapis Niger",
+                "Pyrgi Gold Tablets"
+              ]
+            }
           },
           {
             "id": "rome_l6_q3",
@@ -6833,7 +7917,49 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Weave Passage A Quotes (Start/Middle/End) + Exact AO1 • Zero Reliability • 12 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Start of Passage A (AO3 + AO1)",
+                  "prompt": "Lift a short direct quote from the opening of Passage A and expand or test it immediately with exact own knowledge."
+                },
+                {
+                  "letter": "2",
+                  "name": "Middle of Passage A (Woven)",
+                  "prompt": "Weave a second short quote from the middle of Passage A directly into your historical explanation (never separate source vs knowledge paragraphs)."
+                },
+                {
+                  "letter": "3",
+                  "name": "End of Passage A (Zero Provenance)",
+                  "prompt": "Test a final quote from the end of Passage A against wider period knowledge (no author-reliability critique required on Period Study Q3; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "At the start of Passage A, the account states \"...\" which is supported/challenged by own knowledge because...",
+                "Later in Passage A, the claim \"...\" reflects wider historical events, shown by...",
+                "Finally, Passage A notes \"...\" although it omits/simplifies... as own knowledge shows through..."
+              ],
+              "connectives_label": "Passage-Weaving Connectives",
+              "connectives_bank": [
+                "At the start of Passage A",
+                "This aligns with",
+                "Own knowledge confirms",
+                "However, Passage A omits"
+              ],
+              "vocab_bank": [
+                "Tullia",
+                "Vicus Sceleratus",
+                "Turnus Herdonius",
+                "Gabii",
+                "Sibylline Books",
+                "Lapis Niger",
+                "Pyrgi Gold Tablets"
+              ]
+            }
           },
           {
             "id": "rome_l6_q4",
@@ -6877,7 +8003,50 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 2 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 2 Booklet)",
+            "scaffolding": {
+              "acronym": "3 Thematic Paragraphs (Passage A + AO1 + AO2 Mini-Judgement) + Verdict • 17 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Theme 1 (Passage A + AO1 + AO2)",
+                  "prompt": "Weave a short detail from Passage A with exact own knowledge and finish with a mini-judgement on similarity, change, or causation."
+                },
+                {
+                  "letter": "2",
+                  "name": "Theme 2 (Passage A + Wider Context)",
+                  "prompt": "Develop a second theme integrating Passage A (you may reuse relevant details from Q3) alongside wider period knowledge."
+                },
+                {
+                  "letter": "3",
+                  "name": "Theme 3 & Verdict (Zero Provenance)",
+                  "prompt": "Weigh a third theme or counter-argument and end with a 2–3 sentence verdict (Period Study Q4 carries NO reliability/provenance marks; target 220–280 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, Passage A highlights \"...\" which matches/differs from wider period evidence because...",
+                "Second, looking beyond Passage A, another decisive factor or continuity was...",
+                "Overall, while Passage A captures..., wider historical context proves that..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Passage A reveals",
+                "Beyond the extract",
+                "By contrast",
+                "More significantly",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Tullia",
+                "Vicus Sceleratus",
+                "Turnus Herdonius",
+                "Gabii",
+                "Sibylline Books",
+                "Lapis Niger",
+                "Pyrgi Gold Tablets"
+              ]
+            }
           },
           {
             "id": "rome_l6_q5",
@@ -6912,7 +8081,50 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Key Topic 2 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 11 (Key Topic 2 Booklet)",
+            "scaffolding": {
+              "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Criteria Introduction",
+                  "prompt": "State your line of argument in 2–3 sentences and set out clear criteria across the full period."
+                },
+                {
+                  "letter": "1",
+                  "name": "Cross-Reign Themes (AO1 + AO2)",
+                  "prompt": "Write three two-sided thematic paragraphs comparing rulers or periods directly side-by-side (never king-by-king biographies)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Substantiated Verdict (+5 SPaG)",
+                  "prompt": "Conclude in 3–4 sentences weighing the strongest pattern and check classical spellings for +5 SPaG (target 320–420 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To evaluate how far..., historians must weigh... against...",
+                "On the one hand, the statement holds weight across the period because...",
+                "On the other hand, comparing rulers directly shows that... Ultimately, ..."
+              ],
+              "connectives_label": "Essay & Comparison Connectives",
+              "connectives_bank": [
+                "Comparing rulers directly",
+                "By contrast",
+                "More fundamentally",
+                "Across the period",
+                "Ultimately"
+              ],
+              "vocab_bank": [
+                "Tullia",
+                "Vicus Sceleratus",
+                "Turnus Herdonius",
+                "Gabii",
+                "Sibylline Books",
+                "Lapis Niger",
+                "Pyrgi Gold Tablets"
+              ]
+            }
           }
         ]
       },
@@ -7902,7 +9114,43 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 3 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 3 Booklet)",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 4 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Crisp Classical Recall",
+                  "prompt": "Give exact classical names, dates, places, or numbers across (a)–(c) — full sentences are not required."
+                },
+                {
+                  "letter": "!",
+                  "name": "Avoid Contradictory Guesses",
+                  "prompt": "Never tack on an unverified guess that could cancel an earned mark (target 20–45 words total)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact name, place, or number]",
+                "(b) [Exact name, place, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Lucretia",
+                "Lucius Junius Brutus",
+                "Regnum",
+                "Consuls",
+                "Rex Sacrorum",
+                "Conscripti",
+                "Provocatio"
+              ]
+            }
           },
           {
             "id": "rome_l7_q2",
@@ -7936,7 +9184,45 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 3 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 3 Booklet)",
+            "scaffolding": {
+              "acronym": "Continuous Prose • 3 Developed Features + Classical Detail • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Three Clear Features (AO1)",
+                  "prompt": "Write continuous prose (never bullet-point lists) covering three distinct features tied directly to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Exact Supporting Detail",
+                  "prompt": "Support each feature with precise names, places, and dates (0 marks for source evaluation; target 90–120 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central feature was... Specifically, ...",
+                "Second, another major development was... which involved...",
+                "Third, ... was equally important because..."
+              ],
+              "connectives_label": "Outline Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "In particular",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Lucretia",
+                "Lucius Junius Brutus",
+                "Regnum",
+                "Consuls",
+                "Rex Sacrorum",
+                "Conscripti",
+                "Provocatio"
+              ]
+            }
           },
           {
             "id": "rome_l7_q3",
@@ -7980,7 +9266,49 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Weave Passage A Quotes (Start/Middle/End) + Exact AO1 • Zero Reliability • 12 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Start of Passage A (AO3 + AO1)",
+                  "prompt": "Lift a short direct quote from the opening of Passage A and expand or test it immediately with exact own knowledge."
+                },
+                {
+                  "letter": "2",
+                  "name": "Middle of Passage A (Woven)",
+                  "prompt": "Weave a second short quote from the middle of Passage A directly into your historical explanation (never separate source vs knowledge paragraphs)."
+                },
+                {
+                  "letter": "3",
+                  "name": "End of Passage A (Zero Provenance)",
+                  "prompt": "Test a final quote from the end of Passage A against wider period knowledge (no author-reliability critique required on Period Study Q3; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "At the start of Passage A, the account states \"...\" which is supported/challenged by own knowledge because...",
+                "Later in Passage A, the claim \"...\" reflects wider historical events, shown by...",
+                "Finally, Passage A notes \"...\" although it omits/simplifies... as own knowledge shows through..."
+              ],
+              "connectives_label": "Passage-Weaving Connectives",
+              "connectives_bank": [
+                "At the start of Passage A",
+                "This aligns with",
+                "Own knowledge confirms",
+                "However, Passage A omits"
+              ],
+              "vocab_bank": [
+                "Lucretia",
+                "Lucius Junius Brutus",
+                "Regnum",
+                "Consuls",
+                "Rex Sacrorum",
+                "Conscripti",
+                "Provocatio"
+              ]
+            }
           },
           {
             "id": "rome_l7_q4",
@@ -8024,7 +9352,50 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "3 Thematic Paragraphs (Passage A + AO1 + AO2 Mini-Judgement) + Verdict • 17 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Theme 1 (Passage A + AO1 + AO2)",
+                  "prompt": "Weave a short detail from Passage A with exact own knowledge and finish with a mini-judgement on similarity, change, or causation."
+                },
+                {
+                  "letter": "2",
+                  "name": "Theme 2 (Passage A + Wider Context)",
+                  "prompt": "Develop a second theme integrating Passage A (you may reuse relevant details from Q3) alongside wider period knowledge."
+                },
+                {
+                  "letter": "3",
+                  "name": "Theme 3 & Verdict (Zero Provenance)",
+                  "prompt": "Weigh a third theme or counter-argument and end with a 2–3 sentence verdict (Period Study Q4 carries NO reliability/provenance marks; target 220–280 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, Passage A highlights \"...\" which matches/differs from wider period evidence because...",
+                "Second, looking beyond Passage A, another decisive factor or continuity was...",
+                "Overall, while Passage A captures..., wider historical context proves that..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Passage A reveals",
+                "Beyond the extract",
+                "By contrast",
+                "More significantly",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Lucretia",
+                "Lucius Junius Brutus",
+                "Regnum",
+                "Consuls",
+                "Rex Sacrorum",
+                "Conscripti",
+                "Provocatio"
+              ]
+            }
           },
           {
             "id": "rome_l7_q5",
@@ -8060,7 +9431,50 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet"
+            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "scaffolding": {
+              "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Criteria Introduction",
+                  "prompt": "State your line of argument in 2–3 sentences and set out clear criteria across the full period."
+                },
+                {
+                  "letter": "1",
+                  "name": "Cross-Reign Themes (AO1 + AO2)",
+                  "prompt": "Write three two-sided thematic paragraphs comparing rulers or periods directly side-by-side (never king-by-king biographies)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Substantiated Verdict (+5 SPaG)",
+                  "prompt": "Conclude in 3–4 sentences weighing the strongest pattern and check classical spellings for +5 SPaG (target 320–420 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To evaluate how far..., historians must weigh... against...",
+                "On the one hand, the statement holds weight across the period because...",
+                "On the other hand, comparing rulers directly shows that... Ultimately, ..."
+              ],
+              "connectives_label": "Essay & Comparison Connectives",
+              "connectives_bank": [
+                "Comparing rulers directly",
+                "By contrast",
+                "More fundamentally",
+                "Across the period",
+                "Ultimately"
+              ],
+              "vocab_bank": [
+                "Lucretia",
+                "Lucius Junius Brutus",
+                "Regnum",
+                "Consuls",
+                "Rex Sacrorum",
+                "Conscripti",
+                "Provocatio"
+              ]
+            }
           }
         ]
       },
@@ -9046,7 +10460,43 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 4 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Crisp Classical Recall",
+                  "prompt": "Give exact classical names, dates, places, or numbers across (a)–(c) — full sentences are not required."
+                },
+                {
+                  "letter": "!",
+                  "name": "Avoid Contradictory Guesses",
+                  "prompt": "Never tack on an unverified guess that could cancel an earned mark (target 20–45 words total)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact name, place, or number]",
+                "(b) [Exact name, place, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Silva Arsia",
+                "Lars Porsena",
+                "Horatius Cocles",
+                "Gaius Mucius Scaevola",
+                "Cloelia",
+                "Dictator",
+                "Foedus Cassianum"
+              ]
+            }
           },
           {
             "id": "rome_l8_q2",
@@ -9080,7 +10530,45 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Continuous Prose • 3 Developed Features + Classical Detail • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Three Clear Features (AO1)",
+                  "prompt": "Write continuous prose (never bullet-point lists) covering three distinct features tied directly to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Exact Supporting Detail",
+                  "prompt": "Support each feature with precise names, places, and dates (0 marks for source evaluation; target 90–120 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central feature was... Specifically, ...",
+                "Second, another major development was... which involved...",
+                "Third, ... was equally important because..."
+              ],
+              "connectives_label": "Outline Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "In particular",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Silva Arsia",
+                "Lars Porsena",
+                "Horatius Cocles",
+                "Gaius Mucius Scaevola",
+                "Cloelia",
+                "Dictator",
+                "Foedus Cassianum"
+              ]
+            }
           },
           {
             "id": "rome_l8_q3",
@@ -9124,7 +10612,49 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 3 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 3 Booklet)",
+            "scaffolding": {
+              "acronym": "Weave Passage A Quotes (Start/Middle/End) + Exact AO1 • Zero Reliability • 12 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Start of Passage A (AO3 + AO1)",
+                  "prompt": "Lift a short direct quote from the opening of Passage A and expand or test it immediately with exact own knowledge."
+                },
+                {
+                  "letter": "2",
+                  "name": "Middle of Passage A (Woven)",
+                  "prompt": "Weave a second short quote from the middle of Passage A directly into your historical explanation (never separate source vs knowledge paragraphs)."
+                },
+                {
+                  "letter": "3",
+                  "name": "End of Passage A (Zero Provenance)",
+                  "prompt": "Test a final quote from the end of Passage A against wider period knowledge (no author-reliability critique required on Period Study Q3; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "At the start of Passage A, the account states \"...\" which is supported/challenged by own knowledge because...",
+                "Later in Passage A, the claim \"...\" reflects wider historical events, shown by...",
+                "Finally, Passage A notes \"...\" although it omits/simplifies... as own knowledge shows through..."
+              ],
+              "connectives_label": "Passage-Weaving Connectives",
+              "connectives_bank": [
+                "At the start of Passage A",
+                "This aligns with",
+                "Own knowledge confirms",
+                "However, Passage A omits"
+              ],
+              "vocab_bank": [
+                "Silva Arsia",
+                "Lars Porsena",
+                "Horatius Cocles",
+                "Gaius Mucius Scaevola",
+                "Cloelia",
+                "Dictator",
+                "Foedus Cassianum"
+              ]
+            }
           },
           {
             "id": "rome_l8_q4",
@@ -9168,7 +10698,50 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet"
+            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "scaffolding": {
+              "acronym": "3 Thematic Paragraphs (Passage A + AO1 + AO2 Mini-Judgement) + Verdict • 17 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Theme 1 (Passage A + AO1 + AO2)",
+                  "prompt": "Weave a short detail from Passage A with exact own knowledge and finish with a mini-judgement on similarity, change, or causation."
+                },
+                {
+                  "letter": "2",
+                  "name": "Theme 2 (Passage A + Wider Context)",
+                  "prompt": "Develop a second theme integrating Passage A (you may reuse relevant details from Q3) alongside wider period knowledge."
+                },
+                {
+                  "letter": "3",
+                  "name": "Theme 3 & Verdict (Zero Provenance)",
+                  "prompt": "Weigh a third theme or counter-argument and end with a 2–3 sentence verdict (Period Study Q4 carries NO reliability/provenance marks; target 220–280 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, Passage A highlights \"...\" which matches/differs from wider period evidence because...",
+                "Second, looking beyond Passage A, another decisive factor or continuity was...",
+                "Overall, while Passage A captures..., wider historical context proves that..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Passage A reveals",
+                "Beyond the extract",
+                "By contrast",
+                "More significantly",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Silva Arsia",
+                "Lars Porsena",
+                "Horatius Cocles",
+                "Gaius Mucius Scaevola",
+                "Cloelia",
+                "Dictator",
+                "Foedus Cassianum"
+              ]
+            }
           },
           {
             "id": "rome_l8_q5",
@@ -9204,7 +10777,50 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Criteria Introduction",
+                  "prompt": "State your line of argument in 2–3 sentences and set out clear criteria across the full period."
+                },
+                {
+                  "letter": "1",
+                  "name": "Cross-Reign Themes (AO1 + AO2)",
+                  "prompt": "Write three two-sided thematic paragraphs comparing rulers or periods directly side-by-side (never king-by-king biographies)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Substantiated Verdict (+5 SPaG)",
+                  "prompt": "Conclude in 3–4 sentences weighing the strongest pattern and check classical spellings for +5 SPaG (target 320–420 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To evaluate how far..., historians must weigh... against...",
+                "On the one hand, the statement holds weight across the period because...",
+                "On the other hand, comparing rulers directly shows that... Ultimately, ..."
+              ],
+              "connectives_label": "Essay & Comparison Connectives",
+              "connectives_bank": [
+                "Comparing rulers directly",
+                "By contrast",
+                "More fundamentally",
+                "Across the period",
+                "Ultimately"
+              ],
+              "vocab_bank": [
+                "Silva Arsia",
+                "Lars Porsena",
+                "Horatius Cocles",
+                "Gaius Mucius Scaevola",
+                "Cloelia",
+                "Dictator",
+                "Foedus Cassianum"
+              ]
+            }
           }
         ]
       },
@@ -10206,7 +11822,43 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 4 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Crisp Classical Recall",
+                  "prompt": "Give exact classical names, dates, places, or numbers across (a)–(c) — full sentences are not required."
+                },
+                {
+                  "letter": "!",
+                  "name": "Avoid Contradictory Guesses",
+                  "prompt": "Never tack on an unverified guess that could cancel an earned mark (target 20–45 words total)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact name, place, or number]",
+                "(b) [Exact name, place, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Patricians",
+                "Plebeians",
+                "Nexum",
+                "Tributum",
+                "Appius Claudius Sabinus",
+                "Annalists",
+                "Lapis Satricanus"
+              ]
+            }
           },
           {
             "id": "rome_l9_q2",
@@ -10240,7 +11892,45 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Continuous Prose • 3 Developed Features + Classical Detail • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Three Clear Features (AO1)",
+                  "prompt": "Write continuous prose (never bullet-point lists) covering three distinct features tied directly to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Exact Supporting Detail",
+                  "prompt": "Support each feature with precise names, places, and dates (0 marks for source evaluation; target 90–120 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central feature was... Specifically, ...",
+                "Second, another major development was... which involved...",
+                "Third, ... was equally important because..."
+              ],
+              "connectives_label": "Outline Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "In particular",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Patricians",
+                "Plebeians",
+                "Nexum",
+                "Tributum",
+                "Appius Claudius Sabinus",
+                "Annalists",
+                "Lapis Satricanus"
+              ]
+            }
           },
           {
             "id": "rome_l9_q3",
@@ -10257,7 +11947,7 @@ export default {
                 "studio_voice_label": "Passage A"
               }
             ],
-            "question": "Using details from Passage A, evaluate how convincing an explanation Passage A gives for the tensions developing between the patrician and plebeian classes in 495 BC. [10 marks]",
+            "question": "Using details from Passage A, evaluate how accurate an explanation Passage A gives for the tensions developing between the patrician and plebeian classes in 495 BC. [10 marks]",
             "examiner_tip": "Weigh plausible structural triggers (end of Tarquin threat, raided smallholdings, nexum) against Gracchan literary retrojection! Section A Period Study Q3: Zero provenance/reliability evaluation marks—test Passage A quotes strictly against historical and archaeological context.",
             "model_answer": "<p><span class=\"ocr-ao2-span\">At the start of Passage A, we learn that external royal danger had restrained patrician harshness until 495 BC.</span> While Superbus threatened return, nobles <mark class=\"ocr-quote-green\">\"courted with utmost gentleness\"</mark> the plebs, yet once <mark class=\"ocr-quote-green\">\"Tarquinius had died at Cumae\"</mark>, commoners faced <mark class=\"ocr-quote-green\">\"insults and injustice\"</mark>. <span class=\"ocr-ao1-span\">Earlier concessions like Publicola's <em>provocatio</em> and subsidised salt confirm nobles feared plebeian soldiers welcoming Tarquin back.</span></p><p><span class=\"ocr-ao2-span\">In the middle, the Sabine-war veteran reveals how unpaid hoplite service caused rural ruin.</span> With <mark class=\"ocr-quote-green\">\"crops had been ruined, his cottage burned\"</mark> and <mark class=\"ocr-quote-green\">\"wartime tributum extorted at an evil hour\"</mark>, citizen-farmers borrowed heavily. <span class=\"ocr-ao1-span\">Declining Greek pottery imports and building the grain-linked Aventine Temple of Ceres (493 BC) support genuine fifth-century hardship.</span></p><p><span class=\"ocr-ao2-span\">Finally, losing his</span> <mark class=\"ocr-quote-green\">\"ancestral farm\"</mark> <span class=\"ocr-ao2-span\">into a</span> <mark class=\"ocr-quote-green\">\"creditor's prison workhouse\"</mark> <span class=\"ocr-ao2-span\">reflects real <em>nexum</em> bondage mixed with later drama.</span> <span class=\"ocr-ao1-span\">Twelve Tables clauses prove archaic debt chains existed, though Gracchan-era annalists polished the centurion's speech and Livy admits exact dates were tangled.</span></p>",
             "model_tiers": {
@@ -10284,7 +11974,49 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Weave Passage A Quotes (Start/Middle/End) + Exact AO1 • Zero Reliability • 12 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Start of Passage A (AO3 + AO1)",
+                  "prompt": "Lift a short direct quote from the opening of Passage A and expand or test it immediately with exact own knowledge."
+                },
+                {
+                  "letter": "2",
+                  "name": "Middle of Passage A (Woven)",
+                  "prompt": "Weave a second short quote from the middle of Passage A directly into your historical explanation (never separate source vs knowledge paragraphs)."
+                },
+                {
+                  "letter": "3",
+                  "name": "End of Passage A (Zero Provenance)",
+                  "prompt": "Test a final quote from the end of Passage A against wider period knowledge (no author-reliability critique required on Period Study Q3; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "At the start of Passage A, the account states \"...\" which is supported/challenged by own knowledge because...",
+                "Later in Passage A, the claim \"...\" reflects wider historical events, shown by...",
+                "Finally, Passage A notes \"...\" although it omits/simplifies... as own knowledge shows through..."
+              ],
+              "connectives_label": "Passage-Weaving Connectives",
+              "connectives_bank": [
+                "At the start of Passage A",
+                "This aligns with",
+                "Own knowledge confirms",
+                "However, Passage A omits"
+              ],
+              "vocab_bank": [
+                "Patricians",
+                "Plebeians",
+                "Nexum",
+                "Tributum",
+                "Appius Claudius Sabinus",
+                "Annalists",
+                "Lapis Satricanus"
+              ]
+            }
           },
           {
             "id": "rome_l9_q4",
@@ -10328,7 +12060,50 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 3 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 3 Booklet)",
+            "scaffolding": {
+              "acronym": "3 Thematic Paragraphs (Passage A + AO1 + AO2 Mini-Judgement) + Verdict • 17 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Theme 1 (Passage A + AO1 + AO2)",
+                  "prompt": "Weave a short detail from Passage A with exact own knowledge and finish with a mini-judgement on similarity, change, or causation."
+                },
+                {
+                  "letter": "2",
+                  "name": "Theme 2 (Passage A + Wider Context)",
+                  "prompt": "Develop a second theme integrating Passage A (you may reuse relevant details from Q3) alongside wider period knowledge."
+                },
+                {
+                  "letter": "3",
+                  "name": "Theme 3 & Verdict (Zero Provenance)",
+                  "prompt": "Weigh a third theme or counter-argument and end with a 2–3 sentence verdict (Period Study Q4 carries NO reliability/provenance marks; target 220–280 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, Passage A highlights \"...\" which matches/differs from wider period evidence because...",
+                "Second, looking beyond Passage A, another decisive factor or continuity was...",
+                "Overall, while Passage A captures..., wider historical context proves that..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Passage A reveals",
+                "Beyond the extract",
+                "By contrast",
+                "More significantly",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Patricians",
+                "Plebeians",
+                "Nexum",
+                "Tributum",
+                "Appius Claudius Sabinus",
+                "Annalists",
+                "Lapis Satricanus"
+              ]
+            }
           },
           {
             "id": "rome_l9_q5",
@@ -10364,7 +12139,50 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Key Topic 3 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 11 (Key Topic 3 Booklet)",
+            "scaffolding": {
+              "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Criteria Introduction",
+                  "prompt": "State your line of argument in 2–3 sentences and set out clear criteria across the full period."
+                },
+                {
+                  "letter": "1",
+                  "name": "Cross-Reign Themes (AO1 + AO2)",
+                  "prompt": "Write three two-sided thematic paragraphs comparing rulers or periods directly side-by-side (never king-by-king biographies)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Substantiated Verdict (+5 SPaG)",
+                  "prompt": "Conclude in 3–4 sentences weighing the strongest pattern and check classical spellings for +5 SPaG (target 320–420 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To evaluate how far..., historians must weigh... against...",
+                "On the one hand, the statement holds weight across the period because...",
+                "On the other hand, comparing rulers directly shows that... Ultimately, ..."
+              ],
+              "connectives_label": "Essay & Comparison Connectives",
+              "connectives_bank": [
+                "Comparing rulers directly",
+                "By contrast",
+                "More fundamentally",
+                "Across the period",
+                "Ultimately"
+              ],
+              "vocab_bank": [
+                "Patricians",
+                "Plebeians",
+                "Nexum",
+                "Tributum",
+                "Appius Claudius Sabinus",
+                "Annalists",
+                "Lapis Satricanus"
+              ]
+            }
           }
         ]
       },
@@ -11345,7 +13163,43 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 4 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 4 Booklet)",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 4 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Crisp Classical Recall",
+                  "prompt": "Give exact classical names, dates, places, or numbers across (a)–(c) — full sentences are not required."
+                },
+                {
+                  "letter": "!",
+                  "name": "Avoid Contradictory Guesses",
+                  "prompt": "Never tack on an unverified guess that could cancel an earned mark (target 20–45 words total)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact name, place, or number]",
+                "(b) [Exact name, place, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Secessio",
+                "Lucius Sicinius Vellutus",
+                "Mons Sacer",
+                "Menenius Agrippa",
+                "Tribunes of the Plebs",
+                "Lex Sacrata",
+                "Ager Publicus"
+              ]
+            }
           },
           {
             "id": "rome_l10_q2",
@@ -11379,7 +13233,45 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 4 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 3 (Key Topic 4 Booklet)",
+            "scaffolding": {
+              "acronym": "Continuous Prose • 3 Developed Features + Classical Detail • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Three Clear Features (AO1)",
+                  "prompt": "Write continuous prose (never bullet-point lists) covering three distinct features tied directly to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Exact Supporting Detail",
+                  "prompt": "Support each feature with precise names, places, and dates (0 marks for source evaluation; target 90–120 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central feature was... Specifically, ...",
+                "Second, another major development was... which involved...",
+                "Third, ... was equally important because..."
+              ],
+              "connectives_label": "Outline Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "In particular",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Secessio",
+                "Lucius Sicinius Vellutus",
+                "Mons Sacer",
+                "Menenius Agrippa",
+                "Tribunes of the Plebs",
+                "Lex Sacrata",
+                "Ager Publicus"
+              ]
+            }
           },
           {
             "id": "rome_l10_q3",
@@ -11423,7 +13315,49 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Weave Passage A Quotes (Start/Middle/End) + Exact AO1 • Zero Reliability • 12 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Start of Passage A (AO3 + AO1)",
+                  "prompt": "Lift a short direct quote from the opening of Passage A and expand or test it immediately with exact own knowledge."
+                },
+                {
+                  "letter": "2",
+                  "name": "Middle of Passage A (Woven)",
+                  "prompt": "Weave a second short quote from the middle of Passage A directly into your historical explanation (never separate source vs knowledge paragraphs)."
+                },
+                {
+                  "letter": "3",
+                  "name": "End of Passage A (Zero Provenance)",
+                  "prompt": "Test a final quote from the end of Passage A against wider period knowledge (no author-reliability critique required on Period Study Q3; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "At the start of Passage A, the account states \"...\" which is supported/challenged by own knowledge because...",
+                "Later in Passage A, the claim \"...\" reflects wider historical events, shown by...",
+                "Finally, Passage A notes \"...\" although it omits/simplifies... as own knowledge shows through..."
+              ],
+              "connectives_label": "Passage-Weaving Connectives",
+              "connectives_bank": [
+                "At the start of Passage A",
+                "This aligns with",
+                "Own knowledge confirms",
+                "However, Passage A omits"
+              ],
+              "vocab_bank": [
+                "Secessio",
+                "Lucius Sicinius Vellutus",
+                "Mons Sacer",
+                "Menenius Agrippa",
+                "Tribunes of the Plebs",
+                "Lex Sacrata",
+                "Ager Publicus"
+              ]
+            }
           },
           {
             "id": "rome_l10_q4",
@@ -11467,7 +13401,50 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "3 Thematic Paragraphs (Passage A + AO1 + AO2 Mini-Judgement) + Verdict • 17 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Theme 1 (Passage A + AO1 + AO2)",
+                  "prompt": "Weave a short detail from Passage A with exact own knowledge and finish with a mini-judgement on similarity, change, or causation."
+                },
+                {
+                  "letter": "2",
+                  "name": "Theme 2 (Passage A + Wider Context)",
+                  "prompt": "Develop a second theme integrating Passage A (you may reuse relevant details from Q3) alongside wider period knowledge."
+                },
+                {
+                  "letter": "3",
+                  "name": "Theme 3 & Verdict (Zero Provenance)",
+                  "prompt": "Weigh a third theme or counter-argument and end with a 2–3 sentence verdict (Period Study Q4 carries NO reliability/provenance marks; target 220–280 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, Passage A highlights \"...\" which matches/differs from wider period evidence because...",
+                "Second, looking beyond Passage A, another decisive factor or continuity was...",
+                "Overall, while Passage A captures..., wider historical context proves that..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Passage A reveals",
+                "Beyond the extract",
+                "By contrast",
+                "More significantly",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Secessio",
+                "Lucius Sicinius Vellutus",
+                "Mons Sacer",
+                "Menenius Agrippa",
+                "Tribunes of the Plebs",
+                "Lex Sacrata",
+                "Ager Publicus"
+              ]
+            }
           },
           {
             "id": "rome_l10_q5",
@@ -11503,7 +13480,50 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet"
+            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "scaffolding": {
+              "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Criteria Introduction",
+                  "prompt": "State your line of argument in 2–3 sentences and set out clear criteria across the full period."
+                },
+                {
+                  "letter": "1",
+                  "name": "Cross-Reign Themes (AO1 + AO2)",
+                  "prompt": "Write three two-sided thematic paragraphs comparing rulers or periods directly side-by-side (never king-by-king biographies)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Substantiated Verdict (+5 SPaG)",
+                  "prompt": "Conclude in 3–4 sentences weighing the strongest pattern and check classical spellings for +5 SPaG (target 320–420 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To evaluate how far..., historians must weigh... against...",
+                "On the one hand, the statement holds weight across the period because...",
+                "On the other hand, comparing rulers directly shows that... Ultimately, ..."
+              ],
+              "connectives_label": "Essay & Comparison Connectives",
+              "connectives_bank": [
+                "Comparing rulers directly",
+                "By contrast",
+                "More fundamentally",
+                "Across the period",
+                "Ultimately"
+              ],
+              "vocab_bank": [
+                "Secessio",
+                "Lucius Sicinius Vellutus",
+                "Mons Sacer",
+                "Menenius Agrippa",
+                "Tribunes of the Plebs",
+                "Lex Sacrata",
+                "Ager Publicus"
+              ]
+            }
           }
         ]
       },
@@ -12483,7 +14503,43 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 4 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Crisp Classical Recall",
+                  "prompt": "Give exact classical names, dates, places, or numbers across (a)–(c) — full sentences are not required."
+                },
+                {
+                  "letter": "!",
+                  "name": "Avoid Contradictory Guesses",
+                  "prompt": "Never tack on an unverified guess that could cancel an earned mark (target 20–45 words total)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact name, place, or number]",
+                "(b) [Exact name, place, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Spurius Cassius",
+                "Gnaeus Genucius",
+                "Volero Publilius",
+                "Lex Publilia (471 BC)",
+                "Concilium Plebis",
+                "Clientes",
+                "Decimation"
+              ]
+            }
           },
           {
             "id": "rome_l11_q2",
@@ -12517,7 +14573,45 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet"
+            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "scaffolding": {
+              "acronym": "Continuous Prose • 3 Developed Features + Classical Detail • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Three Clear Features (AO1)",
+                  "prompt": "Write continuous prose (never bullet-point lists) covering three distinct features tied directly to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Exact Supporting Detail",
+                  "prompt": "Support each feature with precise names, places, and dates (0 marks for source evaluation; target 90–120 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central feature was... Specifically, ...",
+                "Second, another major development was... which involved...",
+                "Third, ... was equally important because..."
+              ],
+              "connectives_label": "Outline Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "In particular",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Spurius Cassius",
+                "Gnaeus Genucius",
+                "Volero Publilius",
+                "Lex Publilia (471 BC)",
+                "Concilium Plebis",
+                "Clientes",
+                "Decimation"
+              ]
+            }
           },
           {
             "id": "rome_l11_q3",
@@ -12561,7 +14655,49 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 4 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 5 (Key Topic 4 Booklet)",
+            "scaffolding": {
+              "acronym": "Weave Passage A Quotes (Start/Middle/End) + Exact AO1 • Zero Reliability • 12 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Start of Passage A (AO3 + AO1)",
+                  "prompt": "Lift a short direct quote from the opening of Passage A and expand or test it immediately with exact own knowledge."
+                },
+                {
+                  "letter": "2",
+                  "name": "Middle of Passage A (Woven)",
+                  "prompt": "Weave a second short quote from the middle of Passage A directly into your historical explanation (never separate source vs knowledge paragraphs)."
+                },
+                {
+                  "letter": "3",
+                  "name": "End of Passage A (Zero Provenance)",
+                  "prompt": "Test a final quote from the end of Passage A against wider period knowledge (no author-reliability critique required on Period Study Q3; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "At the start of Passage A, the account states \"...\" which is supported/challenged by own knowledge because...",
+                "Later in Passage A, the claim \"...\" reflects wider historical events, shown by...",
+                "Finally, Passage A notes \"...\" although it omits/simplifies... as own knowledge shows through..."
+              ],
+              "connectives_label": "Passage-Weaving Connectives",
+              "connectives_bank": [
+                "At the start of Passage A",
+                "This aligns with",
+                "Own knowledge confirms",
+                "However, Passage A omits"
+              ],
+              "vocab_bank": [
+                "Spurius Cassius",
+                "Gnaeus Genucius",
+                "Volero Publilius",
+                "Lex Publilia (471 BC)",
+                "Concilium Plebis",
+                "Clientes",
+                "Decimation"
+              ]
+            }
           },
           {
             "id": "rome_l11_q4",
@@ -12605,7 +14741,50 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "3 Thematic Paragraphs (Passage A + AO1 + AO2 Mini-Judgement) + Verdict • 17 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Theme 1 (Passage A + AO1 + AO2)",
+                  "prompt": "Weave a short detail from Passage A with exact own knowledge and finish with a mini-judgement on similarity, change, or causation."
+                },
+                {
+                  "letter": "2",
+                  "name": "Theme 2 (Passage A + Wider Context)",
+                  "prompt": "Develop a second theme integrating Passage A (you may reuse relevant details from Q3) alongside wider period knowledge."
+                },
+                {
+                  "letter": "3",
+                  "name": "Theme 3 & Verdict (Zero Provenance)",
+                  "prompt": "Weigh a third theme or counter-argument and end with a 2–3 sentence verdict (Period Study Q4 carries NO reliability/provenance marks; target 220–280 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, Passage A highlights \"...\" which matches/differs from wider period evidence because...",
+                "Second, looking beyond Passage A, another decisive factor or continuity was...",
+                "Overall, while Passage A captures..., wider historical context proves that..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Passage A reveals",
+                "Beyond the extract",
+                "By contrast",
+                "More significantly",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Spurius Cassius",
+                "Gnaeus Genucius",
+                "Volero Publilius",
+                "Lex Publilia (471 BC)",
+                "Concilium Plebis",
+                "Clientes",
+                "Decimation"
+              ]
+            }
           },
           {
             "id": "rome_l11_q5",
@@ -12641,7 +14820,50 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Criteria Introduction",
+                  "prompt": "State your line of argument in 2–3 sentences and set out clear criteria across the full period."
+                },
+                {
+                  "letter": "1",
+                  "name": "Cross-Reign Themes (AO1 + AO2)",
+                  "prompt": "Write three two-sided thematic paragraphs comparing rulers or periods directly side-by-side (never king-by-king biographies)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Substantiated Verdict (+5 SPaG)",
+                  "prompt": "Conclude in 3–4 sentences weighing the strongest pattern and check classical spellings for +5 SPaG (target 320–420 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To evaluate how far..., historians must weigh... against...",
+                "On the one hand, the statement holds weight across the period because...",
+                "On the other hand, comparing rulers directly shows that... Ultimately, ..."
+              ],
+              "connectives_label": "Essay & Comparison Connectives",
+              "connectives_bank": [
+                "Comparing rulers directly",
+                "By contrast",
+                "More fundamentally",
+                "Across the period",
+                "Ultimately"
+              ],
+              "vocab_bank": [
+                "Spurius Cassius",
+                "Gnaeus Genucius",
+                "Volero Publilius",
+                "Lex Publilia (471 BC)",
+                "Concilium Plebis",
+                "Clientes",
+                "Decimation"
+              ]
+            }
           }
         ]
       },
@@ -13632,7 +15854,43 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 4 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "AO1",
+                  "name": "Crisp Classical Recall",
+                  "prompt": "Give exact classical names, dates, places, or numbers across (a)–(c) — full sentences are not required."
+                },
+                {
+                  "letter": "!",
+                  "name": "Avoid Contradictory Guesses",
+                  "prompt": "Never tack on an unverified guess that could cancel an earned mark (target 20–45 words total)."
+                }
+              ],
+              "sentence_starters": [
+                "(a) [Exact name, place, or number]",
+                "(b) [Exact name, place, or term]",
+                "(c) First, ... Second, ..."
+              ],
+              "connectives_label": "Recall Structure",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Gaius Terentilius Harsa",
+                "Decemvirate",
+                "Twelve Tables",
+                "Verginia",
+                "Valerio-Horatian Laws (449 BC)",
+                "Lex Canuleia (445 BC)",
+                "Military Tribunes with Consular Power"
+              ]
+            }
           },
           {
             "id": "rome_l12_q2",
@@ -13666,7 +15924,45 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Continuous Prose • 3 Developed Features + Classical Detail • 7 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Three Clear Features (AO1)",
+                  "prompt": "Write continuous prose (never bullet-point lists) covering three distinct features tied directly to the prompt."
+                },
+                {
+                  "letter": "2",
+                  "name": "Exact Supporting Detail",
+                  "prompt": "Support each feature with precise names, places, and dates (0 marks for source evaluation; target 90–120 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, a central feature was... Specifically, ...",
+                "Second, another major development was... which involved...",
+                "Third, ... was equally important because..."
+              ],
+              "connectives_label": "Outline Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "Third",
+                "In particular",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Gaius Terentilius Harsa",
+                "Decemvirate",
+                "Twelve Tables",
+                "Verginia",
+                "Valerio-Horatian Laws (449 BC)",
+                "Lex Canuleia (445 BC)",
+                "Military Tribunes with Consular Power"
+              ]
+            }
           },
           {
             "id": "rome_l12_q3",
@@ -13710,7 +16006,49 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet"
+            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "scaffolding": {
+              "acronym": "Weave Passage A Quotes (Start/Middle/End) + Exact AO1 • Zero Reliability • 12 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Start of Passage A (AO3 + AO1)",
+                  "prompt": "Lift a short direct quote from the opening of Passage A and expand or test it immediately with exact own knowledge."
+                },
+                {
+                  "letter": "2",
+                  "name": "Middle of Passage A (Woven)",
+                  "prompt": "Weave a second short quote from the middle of Passage A directly into your historical explanation (never separate source vs knowledge paragraphs)."
+                },
+                {
+                  "letter": "3",
+                  "name": "End of Passage A (Zero Provenance)",
+                  "prompt": "Test a final quote from the end of Passage A against wider period knowledge (no author-reliability critique required on Period Study Q3; target 150–190 words)."
+                }
+              ],
+              "sentence_starters": [
+                "At the start of Passage A, the account states \"...\" which is supported/challenged by own knowledge because...",
+                "Later in Passage A, the claim \"...\" reflects wider historical events, shown by...",
+                "Finally, Passage A notes \"...\" although it omits/simplifies... as own knowledge shows through..."
+              ],
+              "connectives_label": "Passage-Weaving Connectives",
+              "connectives_bank": [
+                "At the start of Passage A",
+                "This aligns with",
+                "Own knowledge confirms",
+                "However, Passage A omits"
+              ],
+              "vocab_bank": [
+                "Gaius Terentilius Harsa",
+                "Decemvirate",
+                "Twelve Tables",
+                "Verginia",
+                "Valerio-Horatian Laws (449 BC)",
+                "Lex Canuleia (445 BC)",
+                "Military Tribunes with Consular Power"
+              ]
+            }
           },
           {
             "id": "rome_l12_q4",
@@ -13754,7 +16092,50 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 4 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 9 (Key Topic 4 Booklet)",
+            "scaffolding": {
+              "acronym": "3 Thematic Paragraphs (Passage A + AO1 + AO2 Mini-Judgement) + Verdict • 17 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Theme 1 (Passage A + AO1 + AO2)",
+                  "prompt": "Weave a short detail from Passage A with exact own knowledge and finish with a mini-judgement on similarity, change, or causation."
+                },
+                {
+                  "letter": "2",
+                  "name": "Theme 2 (Passage A + Wider Context)",
+                  "prompt": "Develop a second theme integrating Passage A (you may reuse relevant details from Q3) alongside wider period knowledge."
+                },
+                {
+                  "letter": "3",
+                  "name": "Theme 3 & Verdict (Zero Provenance)",
+                  "prompt": "Weigh a third theme or counter-argument and end with a 2–3 sentence verdict (Period Study Q4 carries NO reliability/provenance marks; target 220–280 words)."
+                }
+              ],
+              "sentence_starters": [
+                "First, Passage A highlights \"...\" which matches/differs from wider period evidence because...",
+                "Second, looking beyond Passage A, another decisive factor or continuity was...",
+                "Overall, while Passage A captures..., wider historical context proves that..."
+              ],
+              "connectives_label": "Analytical Connectives",
+              "connectives_bank": [
+                "Passage A reveals",
+                "Beyond the extract",
+                "By contrast",
+                "More significantly",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Gaius Terentilius Harsa",
+                "Decemvirate",
+                "Twelve Tables",
+                "Verginia",
+                "Valerio-Horatian Laws (449 BC)",
+                "Lex Canuleia (445 BC)",
+                "Military Tribunes with Consular Power"
+              ]
+            }
           },
           {
             "id": "rome_l12_q5",
@@ -13790,7 +16171,50 @@ export default {
               }
             },
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Key Topic 4 Booklet)"
+            "workbook_badge": "In Printed Workbook • Page 11 (Key Topic 4 Booklet)",
+            "scaffolding": {
+              "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "I",
+                  "name": "Criteria Introduction",
+                  "prompt": "State your line of argument in 2–3 sentences and set out clear criteria across the full period."
+                },
+                {
+                  "letter": "1",
+                  "name": "Cross-Reign Themes (AO1 + AO2)",
+                  "prompt": "Write three two-sided thematic paragraphs comparing rulers or periods directly side-by-side (never king-by-king biographies)."
+                },
+                {
+                  "letter": "V",
+                  "name": "Substantiated Verdict (+5 SPaG)",
+                  "prompt": "Conclude in 3–4 sentences weighing the strongest pattern and check classical spellings for +5 SPaG (target 320–420 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To evaluate how far..., historians must weigh... against...",
+                "On the one hand, the statement holds weight across the period because...",
+                "On the other hand, comparing rulers directly shows that... Ultimately, ..."
+              ],
+              "connectives_label": "Essay & Comparison Connectives",
+              "connectives_bank": [
+                "Comparing rulers directly",
+                "By contrast",
+                "More fundamentally",
+                "Across the period",
+                "Ultimately"
+              ],
+              "vocab_bank": [
+                "Gaius Terentilius Harsa",
+                "Decemvirate",
+                "Twelve Tables",
+                "Verginia",
+                "Valerio-Horatian Laws (449 BC)",
+                "Lex Canuleia (445 BC)",
+                "Military Tribunes with Consular Power"
+              ]
+            }
           }
         ]
       },

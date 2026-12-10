@@ -1,4 +1,5 @@
 import { formatMultiPartExamStemHtml } from './engine/exam_stem_formatter.js';
+import { getNormalizedExamQuestions } from './engine/exam_practice_adapter.js';
 
 export function getStructureStrip(questionObj, marks, unitId = '') {
   const qText =
@@ -606,47 +607,31 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
     });
   }
 
-  // Modern support for 'exam_practice' within lessons
+  // Modern support for 'exam_practice' within lessons via shared runtime adapter
+  const activeUnitIdForZone = String((unitData && unitData.id) || (typeof window !== 'undefined' && window.currentUnitId) || '');
   if (unitData.lessons) {
-    unitData.lessons.forEach((l) => {
-      if (l.exam_practice) {
-        let practices = [];
-        if (Array.isArray(l.exam_practice)) {
-          practices = l.exam_practice;
-        } else if (l.exam_practice.questions) {
-          // New structure: object with questions and stimulus
-          practices = l.exam_practice.questions.map((q) => {
-            return {
-              ...q,
-              stimulus: q.stimulus || l.exam_practice.stimulus, // inherit global stimulus if question doesn't have its own
-              interpretations: q.interpretations || l.exam_practice.interpretations,
-            };
-          });
-        } else {
-          // Single question object
-          practices = [l.exam_practice];
-        }
-
+    unitData.lessons.forEach((l, lIdx) => {
+      const practices = getNormalizedExamQuestions(l, activeUnitIdForZone, {
+        unitData,
+        lessonIndex: lIdx,
+        excludeNonExaminedBackground: true,
+      });
+      if (practices.length > 0) {
         practices.forEach((ep) => {
           let qText = ep.question || ep.text;
-          if (!qText) return; // Skip if no question text
+          if (!qText) return;
           let type = ep.type;
           if (!type) {
-            if (qText.includes('12 marks')) type = '12-mark';
-            else if (qText.includes('16 marks')) type = '16-mark';
-            else if (
-              qText.includes('2 marks') ||
-              qText.includes('4 marks') ||
-              qText.includes('8 marks')
-            ) {
+            if (ep.marks === 12 || qText.includes('12 marks')) type = '12-mark';
+            else if (ep.marks >= 16 || qText.includes('16 marks')) type = `${ep.marks || 16}-mark`;
+            else if (ep.marks) type = `${ep.marks}-mark`;
+            else {
               let m = qText.match(/\((\d+) marks?\)/);
-              type = m ? `${m[1]}-mark` : '4-mark';
-            } else {
-              type = 'Exam';
+              type = m ? `${m[1]}-mark` : 'Exam';
             }
           }
           let blockTitle = l.title || '';
-          let ktPrefix = blockTitle.split(':')[0]; // e.g. "KT1.1"
+          let ktPrefix = blockTitle.split(':')[0];
 
           examBank.push({
             ...ep,

@@ -9,11 +9,18 @@
 
 let activeCleanup = null;
 
+function isOcrDockStuckAtTop() {
+  const hero = document.querySelector('.ocr-hero-card');
+  if (!hero) return true;
+  return hero.getBoundingClientRect().bottom <= 10;
+}
+
 function syncScrollHiddenClass(hide, isOcr) {
   const bar = document.querySelector(
     isOcr ? '.ocr-sticky-dock' : '.sticky-lesson-header.hh-lesson-bar-v2',
   );
-  if (bar) bar.classList.toggle('is-scroll-hidden', Boolean(hide));
+  const shouldHideTopBar = Boolean(hide) && (!isOcr || isOcrDockStuckAtTop());
+  if (bar) bar.classList.toggle('is-scroll-hidden', shouldHideTopBar);
   document.body.classList.toggle('hh-mobile-chrome-hidden', Boolean(hide));
 }
 
@@ -27,7 +34,9 @@ function buildStageAnchors(container) {
   }
 
   const stageBanners = Array.from(
-    container.querySelectorAll('[id^="stage-banner-"], .ocr-stage-card[id], .ocr-beat-card[id]'),
+    container.querySelectorAll(
+      '[id^="stage-banner-"], .ocr-stage-card[id], .ocr-beat-card[id], .ocr-beat-station[id]',
+    ),
   );
   if (stageBanners.length > 0) {
     stageBanners.forEach((el, idx) => {
@@ -45,9 +54,7 @@ function buildStageAnchors(container) {
     });
   }
 
-  const wbStation =
-    container.querySelector('.wb-unified-station') ||
-    container.querySelector('#ocr-exam-practice-station');
+  const wbStation = container.querySelector('.wb-unified-station');
   if (wbStation) {
     if (!wbStation.id) wbStation.id = 'lesson-wb-station';
     if (!wbStation.hasAttribute('tabindex')) wbStation.setAttribute('tabindex', '-1');
@@ -255,6 +262,10 @@ export function initLessonChromeV2({ container, isOcr = false } = {}) {
 
     // Mobile hide-on-scroll-down / reveal-on-scroll-up (top + bottom bar in lockstep)
     if (window.innerWidth <= 932.98 && window.innerHeight > 500) {
+      if (isOcr && !isOcrDockStuckAtTop()) {
+        const ocrBar = document.querySelector('.ocr-sticky-dock');
+        if (ocrBar) ocrBar.classList.remove('is-scroll-hidden');
+      }
       const delta = y - lastY;
       if (y <= 56) {
         syncScrollHiddenClass(false, isOcr);

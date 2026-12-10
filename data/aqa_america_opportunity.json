@@ -1315,7 +1315,7 @@
           },
           {
             "id": "aqa_america_opportunity_l1_q6",
-            "tariff": "12 marks (0 SPaG)",
+            "tariff": "12 marks",
             "type": "aqa_two_bullets_12",
             "marks": 12,
             "spag_marks": 0,
@@ -2654,7 +2654,7 @@
           },
           {
             "id": "aqa_america_opportunity_l2_q6",
-            "tariff": "12 marks (0 SPaG)",
+            "tariff": "12 marks",
             "type": "aqa_two_bullets_12",
             "marks": 12,
             "spag_marks": 0,
@@ -3879,7 +3879,7 @@
           },
           {
             "id": "aqa_america_opportunity_l3_q6",
-            "tariff": "12 marks (0 SPaG)",
+            "tariff": "12 marks",
             "type": "aqa_two_bullets_12",
             "marks": 12,
             "spag_marks": 0,
@@ -5212,21 +5212,21 @@
           },
           {
             "id": "aqa_america_opportunity_l4_q6",
-            "tariff": "12 marks (0 SPaG)",
+            "tariff": "12 marks",
             "type": "aqa_two_bullets_12",
             "marks": 12,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/D)",
             "inWorkbook": false,
             "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-            "question": "Q6. Which of the following was the more important cause of intolerance in 1920s America: • fear of communism and immigration (the Red Scare) • racism and white supremacy (Jim Crow and the Ku Klux Klan)? Explain your answer with reference to both bullet points. [12 marks]",
+            "question": "Q6. Which of the following was the more important cause of intolerance in 1920s America: • fear of communism and immigration during the Red Scare • racism and white supremacy through Jim Crow laws and the Ku Klux Klan? Explain your answer with reference to both bullet points. [12 marks]",
             "stimulus": [
               "fear of communism and immigration (the Red Scare)",
               "racism and white supremacy (Jim Crow and the Ku Klux Klan)"
             ],
             "bullet_points": [
-              "fear of communism and immigration (the Red Scare)",
-              "racism and white supremacy (Jim Crow and the Ku Klux Klan)"
+              "fear of communism and immigration during the Red Scare",
+              "racism and white supremacy through Jim Crow laws and the Ku Klux Klan"
             ],
             "prompt": "Substantiate BOTH printed bullet points in depth (ignoring either bullet caps at Level 2, max 6/12). Explain how they interacted and reach a comparative verdict.",
             "examiner_tip": "AQA Paper 1A Q6 (12m • 0 SPaG): substantiating only ONE printed bullet caps your mark at Level 2 (max 6/12)! Evaluate both bullets, link them, and deliver a verdict.",
@@ -6555,7 +6555,7 @@
           },
           {
             "id": "aqa_america_opportunity_l5_q6",
-            "tariff": "12 marks (0 SPaG)",
+            "tariff": "12 marks",
             "type": "aqa_two_bullets_12",
             "marks": 12,
             "spag_marks": 0,
@@ -7759,21 +7759,21 @@
           },
           {
             "id": "aqa_america_opportunity_l6_q6",
-            "tariff": "12 marks (0 SPaG)",
+            "tariff": "12 marks",
             "type": "aqa_two_bullets_12",
             "marks": 12,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/D)",
             "inWorkbook": false,
             "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-            "question": "Q6. Which of the following was the more important achievement of FDR’s New Deal: • restoring confidence in banks and creating relief jobs (Hundred Days & Alphabet Agencies) • passing permanent social reforms (the Wagner Act and Social Security Act)? Explain your answer with reference to both bullet points. [12 marks]",
+            "question": "Q6. Which of the following was the more important achievement of FDR’s New Deal: • restoring confidence in banks and creating relief jobs through the Hundred Days and Alphabet Agencies • passing permanent social reforms including the Wagner Act and Social Security Act? Explain your answer with reference to both bullet points. [12 marks]",
             "stimulus": [
               "restoring confidence in banks and creating relief jobs (Hundred Days & Alphabet Agencies)",
               "passing permanent social reforms (the Wagner Act and Social Security Act)"
             ],
             "bullet_points": [
-              "restoring confidence in banks and creating relief jobs (Hundred Days & Alphabet Agencies)",
-              "passing permanent social reforms (the Wagner Act and Social Security Act)"
+              "restoring confidence in banks and creating relief jobs through the Hundred Days and Alphabet Agencies",
+              "passing permanent social reforms including the Wagner Act and Social Security Act"
             ],
             "prompt": "Substantiate BOTH printed bullet points in depth (ignoring either bullet caps at Level 2, max 6/12). Explain how they interacted and reach a comparative verdict.",
             "examiner_tip": "AQA Paper 1A Q6 (12m • 0 SPaG): substantiating only ONE printed bullet caps your mark at Level 2 (max 6/12)! Evaluate both bullets, link them, and deliver a verdict.",
@@ -10323,7 +10323,7 @@
           },
           {
             "id": "aqa_america_opportunity_l8_q6",
-            "tariff": "12 marks (0 SPaG)",
+            "tariff": "12 marks",
             "type": "aqa_two_bullets_12",
             "marks": 12,
             "spag_marks": 0,
@@ -11529,20 +11529,20 @@
           },
           {
             "id": "aqa_america_opportunity_l9_q6",
-            "tariff": "12 marks (0 SPaG)",
+            "tariff": "12 marks",
             "type": "aqa_two_bullets_12",
             "marks": 12,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/D)",
             "inWorkbook": false,
             "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-            "question": "Q6. Which of the following was the more important reason why McCarthyism gained such power in America (1947–1954): • fear of Communism and spy cases (Soviet bomb, Alger Hiss, the Rosenbergs) • the methods and personality of Senator Joseph McCarthy? Explain your answer with reference to both bullet points. [12 marks]",
+            "question": "Q6. Which of the following was the more important reason why McCarthyism gained such power in America (1947–1954): • fear of Communism and spy cases involving the Soviet bomb, Alger Hiss, and the Rosenbergs • the methods and personality of Senator Joseph McCarthy? Explain your answer with reference to both bullet points. [12 marks]",
             "stimulus": [
               "fear of Communism and spy cases (Soviet bomb, Alger Hiss, the Rosenbergs)",
               "the methods and personality of Senator Joseph McCarthy"
             ],
             "bullet_points": [
-              "fear of Communism and spy cases (Soviet bomb, Alger Hiss, the Rosenbergs)",
+              "fear of Communism and spy cases involving the Soviet bomb, Alger Hiss, and the Rosenbergs",
               "the methods and personality of Senator Joseph McCarthy"
             ],
             "prompt": "Substantiate BOTH printed bullet points in depth (ignoring either bullet caps at Level 2, max 6/12). Explain how they interacted and reach a comparative verdict.",
@@ -12865,7 +12865,7 @@
           },
           {
             "id": "aqa_america_opportunity_l10_q6",
-            "tariff": "12 marks (0 SPaG)",
+            "tariff": "12 marks",
             "type": "aqa_two_bullets_12",
             "marks": 12,
             "spag_marks": 0,
@@ -14101,7 +14101,7 @@
           },
           {
             "id": "aqa_america_opportunity_l11_q6",
-            "tariff": "12 marks (0 SPaG)",
+            "tariff": "12 marks",
             "type": "aqa_two_bullets_12",
             "marks": 12,
             "spag_marks": 0,
@@ -15439,21 +15439,21 @@
           },
           {
             "id": "aqa_america_opportunity_l12_q6",
-            "tariff": "12 marks (0 SPaG)",
+            "tariff": "12 marks",
             "type": "aqa_two_bullets_12",
             "marks": 12,
             "spag_marks": 0,
             "paperCode": "AQA Paper 1A (8145/1A/D)",
             "inWorkbook": false,
             "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
-            "question": "Q6. Which of the following was the more important reason why women’s lives changed in America (1963–1973): • federal laws and court rulings (Equal Pay Act, Title IX, Roe v. Wade) • campaigning groups and writers (Betty Friedan, NOW, the Women’s Liberation Movement)? Explain your answer with reference to both bullet points. [12 marks]",
+            "question": "Q6. Which of the following was the more important reason why women’s lives changed in America (1963–1973): • federal laws and court rulings such as the Equal Pay Act, Title IX, and Roe v. Wade • campaigning groups and writers including Betty Friedan, NOW, and the Women’s Liberation Movement? Explain your answer with reference to both bullet points. [12 marks]",
             "stimulus": [
               "federal laws and court rulings (Equal Pay Act, Title IX, Roe v. Wade)",
               "campaigning groups and writers (Betty Friedan, NOW, the Women’s Liberation Movement)"
             ],
             "bullet_points": [
-              "federal laws and court rulings (Equal Pay Act, Title IX, Roe v. Wade)",
-              "campaigning groups and writers (Betty Friedan, NOW, the Women’s Liberation Movement)"
+              "federal laws and court rulings such as the Equal Pay Act, Title IX, and Roe v. Wade",
+              "campaigning groups and writers including Betty Friedan, NOW, and the Women’s Liberation Movement"
             ],
             "prompt": "Substantiate BOTH printed bullet points in depth (ignoring either bullet caps at Level 2, max 6/12). Explain how they interacted and reach a comparative verdict.",
             "examiner_tip": "AQA Paper 1A Q6 (12m • 0 SPaG): substantiating only ONE printed bullet caps your mark at Level 2 (max 6/12)! Evaluate both bullets, link them, and deliver a verdict.",

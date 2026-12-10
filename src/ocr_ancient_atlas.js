@@ -710,6 +710,37 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all') {
     activeAtlasMap = null;
   }
 
+  if (!document.getElementById('ocr-ancient-atlas-styles')) {
+    const atlasStyle = document.createElement('style');
+    atlasStyle.id = 'ocr-ancient-atlas-styles';
+    atlasStyle.textContent = `
+      .ocr-atlas-body-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.65fr) minmax(280px, 360px);
+        flex: 1;
+        min-height: 0;
+        overflow: hidden;
+      }
+      .ocr-atlas-site-pane {
+        background: #f8fafc;
+        border-left: 1.5px solid #e2e8f0;
+        overflow-y: auto;
+        padding: 12px;
+      }
+      @media (max-width: 820px) {
+        .ocr-atlas-body-grid {
+          grid-template-columns: minmax(0, 1fr);
+          grid-template-rows: minmax(210px, 46%) minmax(0, 1fr);
+        }
+        .ocr-atlas-site-pane {
+          border-left: none;
+          border-top: 1.5px solid #e2e8f0;
+        }
+      }
+    `;
+    document.head.appendChild(atlasStyle);
+  }
+
   const modal = document.createElement('div');
   modal.id = 'ocr-ancient-atlas-modal';
   modal.style.cssText =
@@ -742,11 +773,11 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all') {
       </div>
 
       <!-- Split Body: Real Physical Terrain Map + Site Directory -->
-      <div style="display:grid;grid-template-columns:minmax(0,1.65fr) minmax(280px,360px);flex:1;min-height:0;overflow:hidden;" class="ocr-atlas-body-grid">
+      <div class="ocr-atlas-body-grid">
         <div id="ocr-atlas-map-canvas" style="width:100%;height:100%;background:#dbeafe;position:relative;">
           <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:700;color:#334155;">Loading Classical Terrain Atlas…</div>
         </div>
-        <div id="ocr-atlas-site-list" style="background:#f8fafc;border-left:1.5px solid #e2e8f0;overflow-y:auto;padding:12px;"></div>
+        <div id="ocr-atlas-site-list" class="ocr-atlas-site-pane"></div>
       </div>
     </div>
   `;

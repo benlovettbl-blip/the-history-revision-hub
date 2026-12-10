@@ -942,7 +942,7 @@ export function initSmartPaperLensForLesson({ container, activeContext }) {
   const questions = buildFallbackQuestionsFromContext(activeContext);
   if (questions.length === 0) return;
 
-  // 1. Canonical Workbook / OCR Exam Practice button right where pen-and-paper pupils finish writing
+  // 1. Canonical Stage-5 Workbook & Exam Practice button (Edexcel, AQA, OCR, & KS3)
   const firstExamQ = questions.find((q) => q.questionType === 'exam')?.questionId;
   const wbActions = container.querySelector('.wb-unified-station .wb-station-actions');
   if (wbActions && !wbActions.querySelector('.hh-smart-paper-wb-btn')) {
@@ -955,20 +955,6 @@ export function initSmartPaperLensForLesson({ container, activeContext }) {
       openSmartPaperLensModal({ activeContext, preselectedQuestionId: firstExamQ }),
     );
     wbActions.prepend(wbBtn);
-  }
-
-  const ocrStation = container.querySelector('#ocr-exam-practice-station');
-  const ocrBtnRow = ocrStation?.querySelector('#ocr-toggle-ao-colours-btn')?.parentElement;
-  if (ocrBtnRow && !ocrBtnRow.querySelector('.hh-smart-paper-wb-btn')) {
-    const ocrBtn = document.createElement('button');
-    ocrBtn.type = 'button';
-    ocrBtn.className = 'hh-smart-paper-wb-btn no-print';
-    ocrBtn.title = 'Take a photo of your handwritten exam answer for instant coaching';
-    ocrBtn.innerHTML = '<i class="fa-solid fa-camera" aria-hidden="true"></i> <span>Snap Handwritten Answer</span>';
-    ocrBtn.addEventListener('click', () =>
-      openSmartPaperLensModal({ activeContext, preselectedQuestionId: firstExamQ }),
-    );
-    ocrBtnRow.prepend(ocrBtn);
   }
 
   // 2. Fallback inside Resources popover ONLY on special lessons without a Workbook/OCR station

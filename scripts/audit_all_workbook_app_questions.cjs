@@ -66,8 +66,9 @@ function extractGenuineExamStems(html) {
   const patterns = [
     /(?:1\([a-z]\)\s*)?Describe (?:one|two) features? of [^.?\[\n]{8,180}[.?]/gi,
     /Study Sources? [A-Z](?: and [A-Z])?\.\s*How useful (?:are|is) Sources? [^?\n]{15,240}\?/gi,
+    /How useful (?:is|are) Sources? [A-Z](?: and [A-Z])? to a historian studying [^?\n]{15,240}\?/gi,
     /(?:2\(b\)\([iv]+\)\s*)?Study Source [A-Z]\.\s*How could you follow up Source [A-Z] [^?\n]{15,220}\?/gi,
-    /Explain (?:one way in which|two consequences of|the importance of) [^.?\[\n]{15,240}[.?]/gi,
+    /Explain (?:one way in which|two consequences of|the importance of|the significance of|two ways in which) [^.?\[\n]{15,240}[.?]/gi,
     /(?:Question\s+\d+[^:]*:\s*|Mark:\s*\/\s*12\s*\d*\s*)?Explain why [^.?:\[\n]{15,200}\./gi,
     /Write a narrative account analysing [^.?\[\n]{15,240}\./gi,
     /Give two things you can infer from Source [A-Z] [^.?\[\n]{10,200}[.?]/gi,
@@ -81,13 +82,16 @@ function extractGenuineExamStems(html) {
     /Using (?:details from )?(?:Passage|Source)\s+[A-Z][^?\n.]{15,260}[?.]/gi,
     /What can we learn from (?:Passage|Source)\s+[A-Z][^?\n]{15,240}\?/gi,
     /Explain (?:why|how) [^.?:\[\n]{15,220}[.?]\s*\[\d+\s*marks?(?:\s*\+\s*\d+\s*SPaG)?\]/gi,
+    /Has [a-z ]+ been the main factor [^?\n]{15,240}\?/gi,
   ];
 
   pages.forEach((p, idx) => {
     const pNum = idx + 1;
     // Skip cover (1) and back cover (last page)
     if (pNum === 1 || pNum === pages.length) return;
-    const text = stripHtml(p);
+    // Strip Plan & Technique scaffold guidance boxes so examiner-tip advice is not misread as an exam stem
+    const pWithoutPlanBoxes = p.replace(/<div[^>]*>\s*<strong>Plan\s*&amp;\s*Technique:<\/strong>[\s\S]*?<\/div>/gi, ' ');
+    const text = stripHtml(pWithoutPlanBoxes);
 
     // Skip Key Topic Chronology & Causation table pages (contain historical summary statements, not exam stems)
     const isChronologyConsolidation = /Sequencing\s+[\s\S]*?TASK A\s+Number Events/i.test(text);

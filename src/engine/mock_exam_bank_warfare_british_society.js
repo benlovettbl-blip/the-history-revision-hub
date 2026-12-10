@@ -177,7 +177,9 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
           }
         },
         "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
+        "spag_marks": 4,
+        "tariff": "16 Marks + 4 SPaG"
       }
     ],
     "lesson_5": [
@@ -303,7 +305,9 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
           }
         },
         "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
+        "spag_marks": 4,
+        "tariff": "16 Marks + 4 SPaG"
       }
     ],
     "lesson_8": [
@@ -474,7 +478,9 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
           }
         },
         "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
+        "spag_marks": 4,
+        "tariff": "16 Marks + 4 SPaG"
       }
     ],
     "lesson_12": [
@@ -645,7 +651,9 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
           }
         },
         "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
+        "spag_marks": 4,
+        "tariff": "16 Marks + 4 SPaG"
       }
     ],
     "lesson_16": [
@@ -703,7 +711,7 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
         "type": "4-Mark Two Features (Section A)",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Describe two features of London’s civil defence preparations in 1939.",
+        "questionText": "1(a) Describe one feature of London’s civil defence preparations in 1939. [2 marks] 1(b) Describe one feature of London’s civil defence preparations in 1939. [2 marks]",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "One feature was mass child evacuation under Operation Pied Piper from 1 September 1939. Over 600,000 London schoolchildren, mothers, and teachers left main rail terminals for safer rural billets.<br><br>A second feature was household blackout and shelter distribution run by ARP wardens. Families received 38 million gas masks, taped windows against shatter, covered every chink of light after dusk, and assembled corrugated-iron Anderson shelters in gardens.",
@@ -725,7 +733,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
           }
         },
         "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
+        "tariff": "4 Marks (2 × 2 Marks)"
       }
     ],
     "lesson_18": [
@@ -738,7 +747,7 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
         "type": "4-Mark Two Features (Section A)",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Describe two features of the V1 and V2 attacks on London in 1944–45.",
+        "questionText": "1(a) Describe one feature of the V1 and V2 attacks on London in 1944–45. [2 marks] 1(b) Describe one feature of the V1 and V2 attacks on London in 1944–45. [2 marks]",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "One feature was that both weapons were unmanned German vengeance missiles launched after D-Day. V1 flying bombs carried a loud pulse-jet engine whose sudden silence gave civilians seconds to dive for cover before detonation.<br><br>A second feature was the supersonic speed of V2 ballistic rockets, which arrived faster than sound with zero siren warning. On 25 November 1944, a single V2 obliterated the Woolworths store on New Cross Road in Deptford, killing 168 people.",
@@ -760,7 +769,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
           }
         },
         "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
+        "tariff": "4 Marks (2 × 2 Marks)"
       }
     ],
     "lesson_19": [
@@ -773,7 +783,7 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
         "type": "4-Mark Two Features (Section A)",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Describe two features of communal air-raid sheltering in wartime London.",
+        "questionText": "1(a) Describe one feature of communal air-raid sheltering in wartime London. [2 marks] 1(b) Describe one feature of communal air-raid sheltering in wartime London. [2 marks]",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "One feature was the improvised conversion of Underground stations once East Enders pushed past initial government bans in September 1940. Authorities installed three-tier metal bunks, medical posts, and ticket passes for thousands nightly.<br><br>A second feature was extreme overcrowding in large basement depots such as Stepney’s Fruit and Wool Exchange (\"Mickey’s Shelter\"), where up to 5,000 residents gathered beneath Michael Davies’s voluntary canteen and safety marshals.",
@@ -795,7 +805,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
           }
         },
         "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
+        "tariff": "4 Marks (2 × 2 Marks)"
       }
     ],
     "lesson_20": [
@@ -808,7 +819,7 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
         "type": "4-Mark Two Features (Section A)",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Describe two features of London’s leisure and workplace survival during the Blitz.",
+        "questionText": "1(a) Describe one feature of London’s leisure and workplace survival during the Blitz. [2 marks] 1(b) Describe one feature of London’s leisure and workplace survival during the Blitz. [2 marks]",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "One feature was stubborn continuation of daily work and late-night entertainment despite sirens. Docks unloaded convoys, underground workshops ran shifts, and cramped dancehalls like the Café de Paris drew couples until a March 1941 bomb killed 34 inside.<br><br>A second feature was official cultural support to steady civic resolve without silencing anxiety. Pianist Dame Myra Hess staged daily lunchtime concerts inside the emptied National Gallery while ENSA troupes toured factories and Underground stations.",
@@ -830,7 +841,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
           }
         },
         "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
+        "tariff": "4 Marks (2 × 2 Marks)"
       }
     ],
     "lesson_21": [
@@ -843,7 +855,7 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
         "type": "4-Mark Two Features (Section A)",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Describe two features of London’s home-front leadership response during the Second World War.",
+        "questionText": "1(a) Describe one feature of London’s home-front leadership response during the Second World War. [2 marks] 1(b) Describe one feature of London’s home-front leadership response during the Second World War. [2 marks]",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "One feature was visible royal solidarity after Buckingham Palace took nine bomb hits between 1940 and 1941. Touring bombed Stepney terraces, Queen Elizabeth remarked that she could \"look the East End in the face\", boosting public respect.<br><br>A second feature was secret subterranean command paired with civic self-sufficiency. Winston Churchill directed military chiefs beneath reinforced concrete in the Cabinet War Rooms, while Londoners grew potatoes and raised pigs inside Victoria Park and the Tower of London dry moat.",
@@ -865,7 +877,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
           }
         },
         "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
+        "tariff": "4 Marks (2 × 2 Marks)"
       }
     ],
     "lesson_22": [
@@ -878,7 +891,7 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
         "type": "4-Mark Two Features (Section A)",
         "marks": 4,
         "targetMins": 5,
-        "questionText": "Describe two features of wartime censorship and propaganda in London, 1939–45.",
+        "questionText": "1(a) Describe one feature of wartime censorship and propaganda in London, 1939–45. [2 marks] 1(b) Describe one feature of wartime censorship and propaganda in London, 1939–45. [2 marks]",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "One feature was tight Ministry of Information control over photography, newspapers, and newsreels to preserve morale and hide intelligence. Official releases highlighted St Paul’s standing amid smoke while suppressing panic or exact V2 landing locations.<br><br>A second feature was sharp private contrast preserved in Mass Observation diaries and local borough files. While propaganda posters proclaimed \"London Can Take It\", secret home intelligence reports recorded bitter working-class anger over West End shelter inequality and looting.",
@@ -900,7 +913,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
           }
         },
         "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
+        "tariff": "4 Marks (2 × 2 Marks)"
       }
     ]
   }

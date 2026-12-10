@@ -505,11 +505,17 @@ body.hh-lesson-route-active .lesson-hero-inline-pills {
   color: #ffffff;
 }
 
-body.hh-mobile-pupil-mode:not(.staff-mode-active) .hh-hw-trigger-btn {
+body.hh-mobile-pupil-mode:not(.staff-mode-active) .hh-hw-trigger-btn,
+body.hh-mobile-pupil-mode:not(.staff-mode-active) .ocr-dock-btn[onclick*='openClassroomSpotlight'],
+body.hh-mobile-pupil-mode:not(.staff-mode-active) .ocr-beat-station .btn-stage-spotlight,
+body.hh-mobile-pupil-mode:not(.staff-mode-active) .ocr-beat-station [data-action='open-stage-spotlight'] {
   display: none !important;
 }
 @media (max-width: 932px) {
-  body:not(.staff-mode-active) .hh-hw-trigger-btn {
+  body:not(.staff-mode-active) .hh-hw-trigger-btn,
+  body:not(.staff-mode-active) .ocr-dock-btn[onclick*='openClassroomSpotlight'],
+  body:not(.staff-mode-active) .ocr-beat-station .btn-stage-spotlight,
+  body:not(.staff-mode-active) .ocr-beat-station [data-action='open-stage-spotlight'] {
     display: none !important;
   }
 }
@@ -913,6 +919,34 @@ body.hh-lesson-route-active .ocr-sticky-dock {
   padding: 6px 12px;
   min-height: 44px;
   transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (max-width: 768px) {
+  body.hh-lesson-route-active .ocr-sticky-dock {
+    padding: 6px 10px;
+    margin-bottom: 12px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    flex-wrap: nowrap !important;
+  }
+
+  body.hh-lesson-route-active .ocr-sticky-dock::-webkit-scrollbar {
+    display: none;
+  }
+
+  body.hh-lesson-route-active .ocr-sticky-dock > div {
+    flex-wrap: nowrap !important;
+    width: max-content;
+  }
+
+  body.hh-lesson-route-active .ocr-sticky-dock .ocr-dock-btn {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    padding: 6px 10px;
+    min-height: 34px;
+  }
 }
 
 :root[data-theme='space'] body.hh-lesson-route-active .ocr-sticky-dock,

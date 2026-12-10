@@ -5616,7 +5616,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT1 Exam Workout (p. 13)",
             "workbook_source": "capstone",
-            "question": "Explain one way in which the reasons for Viking migration (c800–c1066) were similar to the reasons for Norman migration (1066–c1100). [4 marks]",
+            "question": "Explain one way in which the reasons for Viking migration (c800–c1066) were similar to the reasons for Norman migration in the years 1066–c1100. [4 marks]",
             "model": "<p>One clear similarity was the pursuit of wealth, landownership, and political power through armed military conquest. From 865 onward, Viking armies invaded Anglo-Saxon kingdoms to carve out fertile arable estates and tribute across the Danelaw and Jorvik. Similarly, in 1066 Duke William led Norman, Breton, and Flemish soldiers across the Channel to seize the English Crown and redistribute over 90 per cent of English estates as feudal fiefs.</p>",
             "scaffolding": {
               "acronym": "Point of Similarity/Difference + Period 1 Evidence + Period 2 Evidence • 5m",
@@ -5652,7 +5652,8 @@ export default {
                 "text": "<p>One clear similarity was the pursuit of wealth, landownership, and political power through armed military conquest. From 865 onward, Viking armies invaded Anglo-Saxon kingdoms to carve out fertile arable estates and tribute across the Danelaw and Jorvik. Similarly, in 1066 Duke William led Norman, Breton, and Flemish soldiers across the Channel to seize the English Crown and redistribute over 90 per cent of English estates as feudal fiefs.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding the reasons for Viking migration (c800–c1066) were similar to the reasons f… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "4 marks",
@@ -5698,7 +5699,8 @@ export default {
                 "text": "<p>One major difference was their religious status and long-term treatment by the Crown. Thirteenth-century Jews were non-Christian royal possessions forced to wear yellow badges, barred from moneylending under the 1275 Statute of Jewry, and expelled completely by Edward I in 1290. By contrast, other European merchants and bankers—such as fourteenth-century Italian Lombard financiers— shared England’s Catholic faith, received royal posts collecting wool customs duties, and settled permanently around Lombard Street through Letters of Denization.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding the experience of Jewish migrants in the thirteenth century was different f… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "4 marks",
@@ -5744,7 +5746,8 @@ export default {
                 "text": "<p>One major difference lay between transforming regional governance and everyday language versus revolutionising export manufacturing. Across the Danelaw (c800–1066), Viking settlers reshaped English law, county administration (ridings and wapentakes), and everyday speech—leaving over 1,000 Old Norse words such as ‘sky’ and ‘law’ plus hundreds of -by and -thorpe village names. By contrast, fourteenth-century Flemish weavers invited in 1337 primarily transformed urban craft production, shifting England from exporting raw fleeces to manufacturing finished woollen cloth.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding the impact of Viking settlers on medieval England (c800–1066) was different… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "12 marks",
@@ -5794,7 +5797,8 @@ export default {
                 "text": "<p>First, York’s strategic river position at the meeting of the Rivers Ouse and Foss made Jorvik a natural centre for migration and North Sea trade. After seizing Eoforwic on 1 November 866 during a Northumbrian civil war between rival kings Osberht and Aella, Viking commanders gained deep tidal access via the Humber alongside Roman roads into fertile Yorkshire valleys. Shallow-draught merchant ships linked Jorvik directly with Dublin, Norway, Rhineland wine ports, Baltic amber coasts, and even Silk Road goods such as Byzantine silk and a Samarkand coin. Therefore, Jorvik’s river crossroads and sea links explain why it grew into such an important centre of migration and trade.</p><p>Second, productive agriculture and specialist craft workshops along Coppergate attracted thousands of permanent settlers. Once Halfdan shared out surrounding Yorkshire farmland in 876, steady food surpluses supported 10,000 to 15,000 residents along planned ‘-gate’ streets. Excavations at Coppergate uncovered timber workshops where iron-smiths, cobblers, wood-turners, coin-makers, and antler comb-carvers produced high-value goods for regional and international markets. Consequently, busy craft workshops and reliable food supplies turned Jorvik into a thriving magnet for Viking migrants and traders.</p><p>Finally, shrewd religious and political cooperation under Viking kings kept Jorvik stable enough for families to settle long-term. Rather than destroying churches, King Guthfrith converted around 883, worked with the Archbishop of York, minted Christian ‘St Peter’ pennies alongside Thor’s hammer symbols, and local leaders later accepted English kings in 954 to protect trade. As a result, pragmatic cooperation and Christian integration ensured Jorvik grew into a lasting centre of migration and trade under the Vikings.</p>",
                 "verdict": "AO1/AO2 (12/12 marks). Sustained analytical causation across three distinct factors (including own knowledge beyond the stimulus), each backed by crisp factual evidence."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on the city of York grew into such an important centre of migration and trade… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -11394,7 +11398,8 @@ export default {
                 "text": "<p>One clear similarity was active royal protection combined with freedom to worship in their own Protestant congregations. In 1561 Queen Elizabeth I issued Letters Patent granting Sandwich’s Flemish Strangers dedicated churches and rights to weave ‘new draperies’ like bays and says. Similarly, after 1685 Charles II, James II, and William III issued Royal Briefs raising over £40,000 and licensing over thirty French Huguenot churches across Spitalfields and Soho.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding the treatment of Flemish weavers in Sandwich (1561–1600) was similar to the… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "4 marks",
@@ -11440,7 +11445,8 @@ export default {
                 "text": "<p>One sharp difference was their legal acceptance inside English courts, parishes, and waged trades. Migrants from Africa in sixteenth-century England—such as royal trumpeter John Blanke, Mary Rose salvage diver Jacques Francis, and silk-weaver Reasonable Blackman—worked freely for wages, testified in courts, and received Christian parish baptisms. By contrast, Parliament singled out nomadic Romani Gypsies under the Egyptians Acts of 1530 and 1554 for banishment or execution.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding the experience of migrants from Africa in sixteenth-century England was dif… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "4 marks",
@@ -11486,7 +11492,8 @@ export default {
                 "text": "<p>One fundamental difference lay between state persecution ending in total expulsion versus growing religious toleration and commercial security. Between 1275 and 1290, Edward I barred Jews from moneylending under the Statute of Jewry, taxed them heavily, and expelled the entire community of ~3,000. By contrast, after Oliver Cromwell’s informal 1656 readmission, Sephardic Jews openly opened Creechurch Lane synagogue in London, acquired a burial ground, and kept royal protection under Charles II and William III.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding the experience of Jewish communities in England in the 1650s–1690s was diff… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "12 marks",
@@ -11536,7 +11543,8 @@ export default {
                 "text": "<p>First, Huguenots made a major impact on English industry because 40,000 to 50,000 refugees carried France’s finest luxury craft skills across the Channel after 1685. Settling heavily in Spitalfields around Fournier Street and in Canterbury, master weavers like James Leman and the 1692 Royal Lustring Company broke France’s silk monopoly and multiplied English silk exports twentyfold. Simultaneously, Soho master Paul de Lamerie transformed Rococo silverwork, Wandsworth hatters led European markets, and Henri de Portal supplied watermarked Bank of England banknote paper from 1724. Therefore, exceptional craft expertise explains why Huguenots made such a major impact on late-seventeenth-century English industry.</p><p>Second, Huguenot merchants and investors transformed English finance and state power through their international networks and capital. Following William III’s arrival in 1688, Huguenot financiers poured money into London’s stock market, subscribed £104,000 to launch the Bank of England in 1694, and saw refugee grandson Sir John Houblon serve as its first Governor—alongside Huguenot regiments fighting Louis XIV and Abraham de Moivre joining the Royal Society. Consequently, deep capital and international Protestant networks explain why Huguenots had such a major impact on English finance.</p><p>Finally, generous royal and parish support paired with self-funded church institutions allowed Huguenots to integrate smoothly into English society. Charles II’s 1681 free denization, £40,000 to £64,000 in Royal Bounty parish collections, La Soupe kitchens, and over thirty French churches kept families off parish poor rates while giving English the word ‘refugee’. As a result, industrial talent, financial capital, and strong community institutions explain why Huguenots made such a major impact on English industry, finance, and society.</p>",
                 "verdict": "AO1/AO2 (12/12 marks). Sustained analytical causation across three distinct factors (including own knowledge beyond the stimulus), each backed by crisp factual evidence."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on Huguenot migrants made such a major impact on English industry, finance, an… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -17110,7 +17118,8 @@ export default {
                 "text": "<p>One clear similarity was severe urban overcrowding paired with scapegoating for housing and job pressures. In Liverpool after 1845, impoverished Irish families crowded damp Scotland Road cellar dwellings and competed for casual dock shifts amid hostile press stereotypes. Similarly, in Whitechapel and Spitalfields after 1881, Russian Jewish families packed subdivided rookeries and tailoring workshops while the British Brothers’ League blamed them for high ‘key-money’ rents.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding the experience of Irish migrants in nineteenth-century Liverpool (c1845–190… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "4 marks",
@@ -17156,7 +17165,8 @@ export default {
                 "text": "<p>One major difference lay between active royal regulation versus laissez-faire open borders. Between 1550 and 1700, English monarchs directly intervened through Sandwich’s 1561 Letters Patent, Royal Bounty collections for Huguenots, and the Egyptians Acts targeting Gypsies. By contrast, between 1826 and 1900 Victorian governments enforced zero peacetime passport checks or entry permits, neither granting state refugee subsidies nor deporting political exiles such as Karl Marx or Giuseppe Mazzini.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding the role of the government toward migration in c1826–1900 was different fro… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "4 marks",
@@ -17202,7 +17212,8 @@ export default {
                 "text": "<p>One striking similarity was how both refugee communities transformed Spitalfields and East London’s clothing and textile trades. After 1685, 15,000 to 20,000 French Huguenot weavers settled in Spitalfields and multiplied English luxury silk exports twentyfold through the Royal Lustring Company. Similarly, after 1881 Russian and Polish Jewish tailors settled in those same Spitalfields and Whitechapel streets, subdividing coat-making and bootmaking in workshops to supply Britain with affordable ready-to-wear clothes.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding the economic contribution of Huguenot migrants (c1685–1700) was similar to… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "12 marks",
@@ -17252,7 +17263,8 @@ export default {
                 "text": "<p>First, geographical proximity across the Irish Sea and the 1845–52 Great Famine explain why Liverpool grew into such a major centre of Irish migration. Cheap steamship deck tickets from Dublin and Cork landed nearly 300,000 starving refugees at Clarence Dock during ‘Black ’47’ alone. Although families with savings re-embarked from Pier Head for New York or Quebec, penniless survivors settled permanently in Vauxhall and Scotland Road, so by the 1851 Census 83,813 residents—22.3 per cent of the city—were Irish-born. Therefore, Famine push factors and cheap Irish Sea steamers made Liverpool a huge centre of migration.</p><p>Second, Liverpool’s expanding granite docks and Atlantic trade generated relentless demand for migrant labour. Engineer Jesse Hartley built over seven miles of enclosed wet docks including Albert Dock (1846), handling forty per cent of world trade and lifting Liverpool’s population from 78,000 in 1801 to 685,000 by 1901. Dock construction, warehouses, and building suburbs drew tens of thousands of Scottish engineers, European transmigrants, and over 50,000 Welsh settlers with seventy chapels. Consequently, rapid maritime expansion drew massive regional and European migration to the Mersey.</p><p>Finally, Liverpool’s global imperial shipping lines anchored diverse Black, South Asian, and Chinese communities around its southern docks. Elder Dempster’s palm-oil steamers hired Liberian and Sierra Leonean Kru sailors who settled around Parliament Street, Indian lascars helped inspire William Quilliam’s 1889 mosque, and Alfred Holt’s Blue Funnel Line to Shanghai and Hong Kong founded Pitt Street’s Chinatown. As a result, Famine migration, dock employment, and imperial shipping explain why Liverpool became such a major and diverse centre of migration.</p>",
                 "verdict": "AO1/AO2 (12/12 marks). Sustained analytical causation across three distinct factors (including own knowledge beyond the stimulus), each backed by crisp factual evidence."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on Liverpool grew into such a major and diverse centre of migration during the… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -19849,7 +19861,7 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (Modern Booklet)",
-            "question": "3. Explain one way in which migrant campaigns for equal rights in modern Britain (c1945–present) were similar to migrant political campaigns in eighteenth- and nineteenth-century Britain (c1700–c1900). [4 marks]",
+            "question": "3. Explain one way in which migrant campaigns for equal rights in modern Britain in the period c1945–present were similar to migrant political campaigns in eighteenth- and nineteenth-century Britain (c1700–c1900). [4 marks]",
             "prompt": "Identify ONE clear similarity and support it with specific historical evidence from BOTH periods.",
             "examiner_tip": "Never list multiple vague points: 1 valid similarity + specific factual detail from Period 1 + specific factual detail from Period 2 = full 4/4 marks.",
             "model": "<p>One strong similarity was how migrants combined grassroots public mobilisation, print, and white working-class alliances to challenge legal injustice. In c1700–c1900, Olaudah Equiano toured British industrial cities publishing his 1789 narrative against slavery while Black tailor William Cuffay led cross-racial Chartist rallies in 1848. Similarly, after 1945 Paul Stephenson’s 1963 Bristol Bus Boycott, Claudia Jones’s West Indian Gazette, and Jayaben Desai’s 1976–78 Grunwick Strike mobilised public boycotts and 20,000 trade unionists to win anti-discrimination reforms like the Race Relations Acts (1965–76).</p>",
@@ -19912,7 +19924,7 @@ export default {
             "spag_marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (Modern Booklet)",
-            "question": "5. ‘The passing of the Race Relations Acts (1965, 1968 and 1976) solved the problem of racism for migrants in modern Britain.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+            "question": "5. ‘The passing of the Race Relations Acts of 1965, 1968 and 1976 solved the problem of racism for migrants in modern Britain.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
             "stimulus": [
               "ending the legal colour bar in public places, housing and employment",
               "policing, institutional racism and the Windrush Scandal"
@@ -22771,7 +22783,8 @@ export default {
                 "text": "<p>One sharp difference lay between state-funded settlement legislation and emergency legislation restricting entry. Under the 1947 Polish Resettlement Act, Parliament actively helped around 160,000 Polish veterans and families settle permanently in Britain when Soviet rule took over Poland. By contrast, when Kenyan Asians holding UK passports fled Africanisation policies in 1968, Parliament rushed through the Commonwealth Immigrants Act 1968 to strip citizens without a UK-born grandparent of automatic entry.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding the government’s response to refugees from Europe after the Second World Wa… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "4 marks",
@@ -22817,7 +22830,8 @@ export default {
                 "text": "<p>One clear similarity was how skilled refugee families revitalised a struggling local urban economy through textile and commercial enterprise. After 1561, Flemish Protestant refugees rescued Sandwich’s silted port economy by introducing lucrative ‘new draperies’ like bays and says alongside commercial market gardening. Similarly, after 1972 East African Asian families bought declining knitwear factories in Leicester, renovated run-down terraces, and turned Belgrave Road into the thriving ‘Golden Mile’.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding the impact of Flemish weavers on sixteenth-century Sandwich was similar to… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "4 marks",
@@ -22863,7 +22877,8 @@ export default {
                 "text": "<p>One powerful similarity was flight as refugees escaping state-backed antisemitic violence and persecution in mainland Europe. Between 1881 and 1905, over 120,000 Russian and Polish Jews fled Tsarist pogroms and the restrictive 1882 May Laws across the Pale of Settlement. Similarly, in 1938–39 following Nazi Germany’s November Pogrom (Kristallnacht) and Nuremberg persecution, nearly 10,000 Jewish children were sent to Britain via the Kindertransport for physical survival.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). States a crisp conceptual similarity/difference and anchors BOTH eras with precise, specific factual evidence."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding the reasons for Jewish migration to Britain in 1938–39 were similar to the… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "12 marks",
@@ -22913,7 +22928,8 @@ export default {
                 "text": "<p>First, post-war labour demand in Leicester’s hosiery, knitwear, and foundry industries explain why Asian migrants established durable community foundations between 1945 and 1967. Early workers from Punjab, Gujarat, and Kashmir rented affordable Victorian terraces in Highfields and Spinney Hills, and after the 1962 Commonwealth Immigrants Act prompted family reunification, they opened Leicester’s first Sikh gurdwara, Hindu temple, mosque, and spice grocers—creating a 12,000-strong settled community before East African arrivals surged. Therefore, early industrial recruitment and family networks explain how Asian migrants established strong foundations in Leicester.</p><p>Second, the 1968–72 arrival of Kenyan and Ugandan Asian ‘twice migrants’ injected fluent English, commercial expertise, and family enterprise into the city. Stripped of savings by Idi Amin’s August 1972 expulsion order, thousands learned of Leicester’s established community partly because Labour-led Leicester City Council’s 15 September 1972 advert in the <em>Uganda Argus</em> backfired, drawing around 10,000 Ugandan Asians by 1978 who brought accounting skills and retail experience. Consequently, East African commercial experience and unexpected chain migration explain why Leicester’s Asian community grew into such an influential force.</p><p>Finally, pooled family earnings alongside anti-racist and political activism turned initial hostility into lasting civic influence. Excluded from council flats, extended families worked night shifts to renovate terraces doomed for demolition into Belgrave Road’s ‘Golden Mile’ and knitwear firms, while striking at Imperial Typewriters (1974), joining 5,000 Anti-Nazi League marchers to defeat the National Front by 1979, and electing Lord Mayor Gordhan Parmar and MP Keith Vaz in 1987. As a result, enterprise, anti-racist solidarity, and local politics explain why Asian migrants established a thriving, influential community in Leicester.</p>",
                 "verdict": "AO1/AO2 (12/12 marks). Sustained analytical causation across three distinct factors (including own knowledge beyond the stimulus), each backed by crisp factual evidence."
               }
-            }
+            },
+            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on Asian migrants were able to establish a thriving, influential community in… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -24164,27 +24180,26 @@ export default {
         "tariff": "Q1 Two Features [4m] + Q2(a) Source Utility [8m] + Q2(b) Follow-Up [4m]",
         "questions": [
           {
-            "tariff": "6 marks",
-            "type": "features_6m",
-            "marks": 6,
+            "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+            "marks": 4,
+            "qCode": "1(a)–(b)",
+            "type": "features_4m",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 6",
-            "question": "1. Describe one feature of each aspect of Notting Hill, c1948–c1970: (a) Describe one feature of Houses in Multiple Occupation (HMOs) in Notting Hill. [2 marks] (b) Describe one feature of the Notting Hill Housing Trust. [2 marks] (c) Describe one feature of Portobello Road market in Notting Hill during the 1950s and 1960s. [2 marks]",
+            "question": "1(a) Describe one feature of Houses in Multiple Occupation (HMOs) in Notting Hill. [2 marks] 1(b) Describe one feature of the Notting Hill Housing Trust. [2 marks]",
             "features": [
               {
                 "name": "Houses in Multiple Occupation (HMOs) in Notting Hill",
-                "answer": "One feature of HMOs in Notting Hill was severe overcrowding inside subdivided Victorian townhouses around Colville and Golborne. Fifteen to twenty-five tenants often shared a single cold-water tap, landing slot-meter gas stoves, and one broken toilet while paying £4–£6 weekly for a single room."
+                "answer": "One feature of HMOs in Notting Hill was severe overcrowding inside subdivided Victorian townhouses around Colville and Golborne. Fifteen to twenty-five tenants often shared a single cold-water tap, landing slot-meter gas stoves, and one broken toilet while paying £4–£6 weekly for a single room.",
+                "question": "Describe one feature of each aspect of Notting Hill, c1948–c1970: 1(a) Describe one feature of Houses in Multiple Occupation (HMOs) in Notting Hill."
               },
               {
                 "name": "the Notting Hill Housing Trust (NHHT)",
                 "answer": "One feature of the Notting Hill Housing Trust was that it was founded in 1963 by minister Bruce Kenrick to tackle Rachman-style slum housing. Using charitable gifts and council loans, it bought decaying multi-occupied houses, converted them into clean self-contained flats at fair rents, and rehoused nearly 1,000 people within five years."
-              },
-              {
-                "name": "Portobello Road Market in Notting Hill",
-                "answer": "One feature of Portobello Road market was becoming a vibrant multicultural supply line where Caribbean food stalls selling yams, green bananas, plantains, and saltfish traded alongside Irish, Jewish, and English traders, turning the street into a daily meeting hub."
               }
             ],
-            "model": "<p><strong>1(a) [2/2]:</strong> One feature of HMOs in Notting Hill was severe overcrowding inside subdivided Victorian townhouses around Powis Square and Talbot Road. Pearl Jephcott’s 1964 survey found fifteen to twenty-five tenants queuing for one cold basement tap and sharing one broken yard toilet.</p><p><strong>1(b) [2/2]:</strong> One feature of the Notting Hill Housing Trust was that minister Bruce Kenrick launched it in December 1963 with a £10 loan. Using donations and council mortgages, it converted decaying Colville houses into clean flats and rehoused nearly 1,000 residents within five years.</p><p><strong>1(c) [2/2]:</strong> One feature of Portobello Road market was adapting to serve Caribbean families with yams, green bananas, plantains, okra, and salted cod, while its southern antique arcades drew Swinging Sixties shoppers.</p>",
+            "examiner_tip": "Q1(a)/(b) (2m + 2m): Give 1 clear Notting Hill feature (1m) plus 1 specific W11 supporting detail (1m) per part.",
+            "model": "<p><strong>1(a) [2/2]:</strong> Subdivided HMOs around Colville cramped 15 to 25 tenants sharing one cold tap, landing gas stoves, and a broken toilet while landlords charged £4–£6 weekly per room.</p><p><strong>1(b) [2/2]:</strong> Founded by minister Bruce Kenrick in 1963, the Notting Hill Housing Trust used donations and council loans to buy slums, convert fair-rent flats, and rehouse nearly 1,000 people.</p>",
             "scaffolding": {
               "acronym": "2 Features × (1 Identified Feature + 1 Specific W11 Supporting Detail) • 5 mins",
               "button_label": "Sentence Starters",
@@ -24212,24 +24227,82 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/6 Features Only (1+1+1)",
-                "score": "3 / 6 Marks",
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
                 "level": "1 Mark per Sub-Question (Feature Identified Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> One feature of HMOs in Notting Hill was severe overcrowding in subdivided houses.</p><p><strong>1(b) [1/2]:</strong> One feature of the Notting Hill Housing Trust was buying decaying houses to create fair-rent flats.</p><p><strong>1(c) [1/2]:</strong> One feature of Portobello Road market was selling fresh Caribbean food alongside traditional stalls.</p>",
-                "verdict": "AO1 (3/6 marks: 1m each). Names one valid feature per part, but omits the supporting factual detail required for full 2/2 marks."
+                "text": "<p><strong>1(a) [1/2]:</strong> HMOs packed many tenants into subdivided Victorian houses with poor facilities.</p><p><strong>1(b) [1/2]:</strong> The Notting Hill Housing Trust bought poor housing to rent out decent flats.</p>",
+                "verdict": "AO1 (2/4 marks: 1m each). Identifies one valid feature per part without supporting factual detail."
               },
-              "tier_6m": {
-                "title": "6/6 Full Marks ★",
-                "score": "6 / 6 Marks",
-                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of HMOs in Notting Hill was severe overcrowding inside subdivided Victorian townhouses around Powis Square and Talbot Road. Pearl Jephcott’s 1964 survey found fifteen to twenty-five tenants queuing for one cold basement tap and sharing one broken yard toilet.</p><p><strong>1(b) [2/2]:</strong> One feature of the Notting Hill Housing Trust was that minister Bruce Kenrick launched it in December 1963 with a £10 loan. Using donations and council mortgages, it converted decaying Colville houses into clean flats and rehoused nearly 1,000 residents within five years.</p><p><strong>1(c) [2/2]:</strong> One feature of Portobello Road market was adapting to serve Caribbean families with yams, green bananas, plantains, okra, and salted cod, while its southern antique arcades drew Swinging Sixties shoppers.</p>",
-                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise historical detail."
+                "text": "<p><strong>1(a) [2/2]:</strong> Subdivided HMOs around Colville cramped 15 to 25 tenants sharing one cold tap, landing gas stoves, and a broken toilet while landlords charged £4–£6 weekly per room.</p><p><strong>1(b) [2/2]:</strong> Founded by minister Bruce Kenrick in 1963, the Notting Hill Housing Trust used donations and council loans to buy slums, convert fair-rent flats, and rehouse nearly 1,000 people.</p>",
+                "verdict": "AO1 (4/4 marks: 2m each across 1a and 1b). Each part pairs one clear feature with one precise supporting detail."
               }
+            }
+          },
+          {
+            "tariff": "2 Marks (3 Mins)",
+            "marks": 2,
+            "qCode": "1(c)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 6",
+            "question": "1(a) Describe one feature of Portobello Road market in Notting Hill during the 1950s and 1960s. [2 marks]",
+            "features": [
+              {
+                "name": "Portobello Road Market in Notting Hill",
+                "answer": "One feature of Portobello Road market was becoming a vibrant multicultural supply line where Caribbean food stalls selling yams, green bananas, plantains, and saltfish traded alongside Irish, Jewish, and English traders, turning the street into a daily meeting hub."
+              }
+            ],
+            "examiner_tip": "Identify how Portobello Road market served Notting Hill’s Caribbean community, backed by specific items sold or community traders.",
+            "model": "<p>One feature of Portobello Road market was serving as a multicultural supply hub where stalls selling yams, plantains, and saltfish traded alongside Irish, Jewish, and English vendors.</p>",
+            "scaffolding": {
+              "acronym": "2 Features × (1 Identified Feature + 1 Specific W11 Supporting Detail) • 5 mins",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One key feature of Houses in Multiple Occupation (HMOs) in Notting Hill was... For example, ...",
+                "One key feature of the Notting Hill Housing Trust (NHHT) was... Specifically, ..."
+              ],
+              "connectives_label": "Supporting Phrases",
+              "connectives_bank": [
+                "Specifically",
+                "For example",
+                "In particular",
+                "This meant that"
+              ],
+              "vocab_bank": [
+                "Houses in Multiple Occupation (HMOs)",
+                "Rent Act (1957)",
+                "Peter Rachman",
+                "Bruce Kenrick",
+                "Notting Hill Housing Trust (NHHT)",
+                "Portobello Road market",
+                "Colville & Golborne"
+              ]
             },
-            "examiner_tip": "Q1(a)/(b) (2m + 2m): Give 1 clear Notting Hill feature (1m) plus 1 specific W11 supporting detail (1m) per part.",
-            "qCode": "1(a)–(c)"
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/2 Feature Only",
+                "score": "1 / 2 Marks",
+                "level": "Feature Identified Only",
+                "text": "<p>Portobello Road market sold traditional Caribbean food alongside local English market stalls.</p>",
+                "verdict": "AO1 (1/2 marks). Identifies a valid feature without supporting historical detail."
+              },
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Portobello Road market was serving as a multicultural supply hub where stalls selling yams, plantains, and saltfish traded alongside Irish, Jewish, and English vendors.</p>",
+                "verdict": "AO1 (2/2 marks). Pairs one clear feature with one precise supporting historical detail."
+              }
+            }
           },
           {
             "tariff": "8 marks",
@@ -24398,7 +24471,8 @@ export default {
                 },
                 "source_context": "Contemporary primary extract from Pearl Jephcott, A Troubled Area: Notes on Notting Hill (LSE Study) (1964). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
               }
-            ]
+            ],
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (i) Study Source C. How could you follow up Source C to find out more about…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           },
           {
             "tariff": "4 marks",
@@ -24468,7 +24542,8 @@ export default {
                 },
                 "source_context": "Contemporary primary extract from Oral Memoir of a Trinidadian Railway Worker in St Stephen’s Gardens & Reverend Bruce Kenrick’s NHHT Appeal (1958 / 1963). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
               }
-            ]
+            ],
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source D. How could you follow up Source D to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           }
         ]
       },
@@ -25717,12 +25792,13 @@ export default {
         "tariff": "Q1 Two Features [4m] + Q2(a) Source Utility [8m] + Q2(b) Follow-Up [4m]",
         "questions": [
           {
-            "tariff": "6 marks",
-            "type": "features_6m",
-            "marks": 6,
+            "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+            "marks": 4,
+            "qCode": "1(a)–(b)",
+            "type": "features_4m",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 10",
-            "question": "1. Describe one feature of each aspect of Notting Hill, c1948–c1970: (a) Describe one feature of All Saints Road in Notting Hill during the 1960s. [2 marks] (b) Describe one feature of ‘pardner’ schemes in the Caribbean community. [2 marks] (c) Describe one feature of Caribbean cafes, social clubs, or barbershops in Notting Hill during the 1960s. [2 marks]",
+            "question": "1(a) Describe one feature of All Saints Road in Notting Hill during the 1960s. [2 marks] 1(b) Describe one feature of ‘pardner’ schemes in the Caribbean community. [2 marks]",
             "features": [
               {
                 "name": "All Saints Road in Notting Hill during the 1960s",
@@ -25731,13 +25807,10 @@ export default {
               {
                 "name": "‘pardner’ schemes in the Caribbean community",
                 "answer": "One feature of ‘pardner’ (or sou-sou) schemes was that ten to thirty trusted earners paid a fixed weekly cash ‘hand’ to an honest community ‘banker’ with zero interest charged. Each week one member received the entire lump-sum ‘draw’ (£100–£300+), enabling Black workers refused bank mortgages to fund house deposits in W11."
-              },
-              {
-                "name": "Caribbean Cafes, Clubs & Barbershops",
-                "answer": "One feature of W11’s Caribbean cafes and barbershops—such as Frank Crichlow’s El Rio on Westbourne Park Road and Mangrove on All Saints Road—was acting as warm, colour-bar-free daytime community hubs offering familiar food, job leads, housing warnings, and Domino club camaraderie."
               }
             ],
-            "model": "<p><strong>1(a) [2/2]:</strong> One feature of All Saints Road was growing into W11’s ‘Frontline’ hub lined with Black-owned barbershops, island travel agents, and ska record stalls. From March 1968 Frank Crichlow’s Mangrove Restaurant at No. 8 served Trinidadian food and gave tenants informal housing and legal advice.</p><p><strong>1(b) [2/2]:</strong> One feature of ‘pardner’ schemes was ten to thirty trusted earners paying a fixed £5 Friday ‘hand’ to an honest community ‘banker’. Each week one member collected the £100–£150 lump-sum ‘draw’ interest-free to fund W11 house deposits when banks refused loans.</p><p><strong>1(c) [2/2]:</strong> One feature of cafes like Frank Crichlow’s El Rio on Westbourne Park Road was serving as warm living rooms where shift workers shared letters, job tips, and curried goat.</p>",
+            "examiner_tip": "Q1(a)/(b) (2m + 2m): Give 1 clear Notting Hill feature (1m) plus 1 specific W11 supporting detail (1m) per part.",
+            "model": "<p><strong>1(a) [2/2]:</strong> Known as \"the Frontline\", All Saints Road housed Black-owned barbershops, ska record stalls, and Frank Crichlow’s Mangrove Restaurant from 1968, which offered Trinidadian food and housing advice.</p><p><strong>1(b) [2/2]:</strong> In pardner schemes, ten to thirty trusted earners paid a weekly cash \"hand\" to a community banker so each received a lump-sum £100–£300 \"draw\" for house deposits.</p>",
             "scaffolding": {
               "acronym": "2 Features × (1 Identified Feature + 1 Specific W11 Supporting Detail) • 5 mins",
               "button_label": "Sentence Starters",
@@ -25765,24 +25838,82 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/6 Features Only (1+1+1)",
-                "score": "3 / 6 Marks",
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
                 "level": "1 Mark per Sub-Question (Feature Identified Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> One feature of All Saints Road was being the main centre for Caribbean shops and music.</p><p><strong>1(b) [1/2]:</strong> One feature of ‘pardner’ schemes was community members saving money together without using banks.</p><p><strong>1(c) [1/2]:</strong> One feature of Caribbean cafes and barbershops was giving residents welcoming social spaces without colour bars.</p>",
-                "verdict": "AO1 (3/6 marks: 1m each). Names one valid feature per part, but omits the supporting factual detail required for full 2/2 marks."
+                "text": "<p><strong>1(a) [1/2]:</strong> All Saints Road became a busy hub of Caribbean shops, cafes, and clubs.</p><p><strong>1(b) [1/2]:</strong> Pardner schemes let community members save money together without using banks.</p>",
+                "verdict": "AO1 (2/4 marks: 1m each). Identifies one valid feature per part without supporting factual detail."
               },
-              "tier_6m": {
-                "title": "6/6 Full Marks ★",
-                "score": "6 / 6 Marks",
-                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of All Saints Road was growing into W11’s ‘Frontline’ hub lined with Black-owned barbershops, island travel agents, and ska record stalls. From March 1968 Frank Crichlow’s Mangrove Restaurant at No. 8 served Trinidadian food and gave tenants informal housing and legal advice.</p><p><strong>1(b) [2/2]:</strong> One feature of ‘pardner’ schemes was ten to thirty trusted earners paying a fixed £5 Friday ‘hand’ to an honest community ‘banker’. Each week one member collected the £100–£150 lump-sum ‘draw’ interest-free to fund W11 house deposits when banks refused loans.</p><p><strong>1(c) [2/2]:</strong> One feature of cafes like Frank Crichlow’s El Rio on Westbourne Park Road was serving as warm living rooms where shift workers shared letters, job tips, and curried goat.</p>",
-                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise historical detail."
+                "text": "<p><strong>1(a) [2/2]:</strong> Known as \"the Frontline\", All Saints Road housed Black-owned barbershops, ska record stalls, and Frank Crichlow’s Mangrove Restaurant from 1968, which offered Trinidadian food and housing advice.</p><p><strong>1(b) [2/2]:</strong> In pardner schemes, ten to thirty trusted earners paid a weekly cash \"hand\" to a community banker so each received a lump-sum £100–£300 \"draw\" for house deposits.</p>",
+                "verdict": "AO1 (4/4 marks: 2m each across 1a and 1b). Each part pairs one clear feature with one precise supporting detail."
               }
+            }
+          },
+          {
+            "tariff": "2 Marks (3 Mins)",
+            "marks": 2,
+            "qCode": "1(c)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 10",
+            "question": "1(a) Describe one feature of Caribbean cafes, social clubs, or barbershops in Notting Hill during the 1960s. [2 marks]",
+            "features": [
+              {
+                "name": "Caribbean Cafes, Clubs & Barbershops",
+                "answer": "One feature of W11’s Caribbean cafes and barbershops—such as Frank Crichlow’s El Rio on Westbourne Park Road and Mangrove on All Saints Road—was acting as warm, colour-bar-free daytime community hubs offering familiar food, job leads, housing warnings, and Domino club camaraderie."
+              }
+            ],
+            "examiner_tip": "Name one real Notting Hill venue (like El Rio or Mangrove) and explain the vital social or practical role it played.",
+            "model": "<p>One feature of W11 Caribbean cafes like Frank Crichlow’s El Rio and Mangrove was serving as welcoming community hubs offering hot meals, job leads, housing warnings, and dominoes.</p>",
+            "scaffolding": {
+              "acronym": "2 Features × (1 Identified Feature + 1 Specific W11 Supporting Detail) • 5 mins",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One key feature of All Saints Road in Notting Hill during the 1960s was... For example, ...",
+                "One key feature of ‘pardner’ schemes in the Caribbean community was... Specifically, ..."
+              ],
+              "connectives_label": "Supporting Phrases",
+              "connectives_bank": [
+                "Specifically",
+                "For example",
+                "In particular",
+                "This meant that"
+              ],
+              "vocab_bank": [
+                "All Saints Road",
+                "shebeens",
+                "pardner schemes",
+                "Lord Kitchener (Aldwyn Roberts)",
+                "Russ Henderson",
+                "Count Suckle (Wilbert Campbell)",
+                "El Rio & Mangrove"
+              ]
             },
-            "examiner_tip": "Q1(a)/(b) (2m + 2m): Give 1 clear Notting Hill feature (1m) plus 1 specific W11 supporting detail (1m) per part.",
-            "qCode": "1(a)–(c)"
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/2 Feature Only",
+                "score": "1 / 2 Marks",
+                "level": "Feature Identified Only",
+                "text": "<p>Caribbean cafes and barbershops offered welcoming community meeting places free from racism.</p>",
+                "verdict": "AO1 (1/2 marks). Identifies a valid feature without supporting historical detail."
+              },
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of W11 Caribbean cafes like Frank Crichlow’s El Rio and Mangrove was serving as welcoming community hubs offering hot meals, job leads, housing warnings, and dominoes.</p>",
+                "verdict": "AO1 (2/2 marks). Pairs one clear feature with one precise supporting historical detail."
+              }
+            }
           },
           {
             "tariff": "8 marks",
@@ -25951,7 +26082,8 @@ export default {
                 },
                 "source_context": "Contemporary primary extract from Internal Metropolitan Police F Division Report on Basement ‘Blues Parties’ (TNA MEPO 2) (1961). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
               }
-            ]
+            ],
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (i) Study Source C. How could you follow up Source C to find out more about…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           },
           {
             "tariff": "4 marks",
@@ -26021,7 +26153,8 @@ export default {
                 },
                 "source_context": "Contemporary primary extract from Jamaican Bus Conductor at Westbourne Park Garage Recalling ‘Pardner’ Savings (c1962 (1998 Archive)). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
               }
-            ]
+            ],
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source D. How could you follow up Source D to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           }
         ]
       },
@@ -27266,12 +27399,13 @@ export default {
         "tariff": "Q1 Two Features [4m] + Q2(a) Source Utility [8m] + Q2(b) Follow-Up [4m]",
         "questions": [
           {
-            "tariff": "6 marks",
-            "type": "features_6m",
-            "marks": 6,
+            "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+            "marks": 4,
+            "qCode": "1(a)–(b)",
+            "type": "features_4m",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 14",
-            "question": "1. Describe one feature of each aspect of Notting Hill, c1948–c1970: (a) Describe one feature of the Notting Hill Riots (1958). [2 marks] (b) Describe one feature of the murder of Kelso Cochrane and the reaction of the local community (1959). [2 marks] (c) Describe one feature of Oswald Mosley’s 1959 election campaign in Notting Hill. [2 marks]",
+            "question": "1(a) Describe one feature of the Notting Hill Riots (1958). [2 marks] 1(b) Describe one feature of the murder of Kelso Cochrane and the reaction of the local community (1959). [2 marks]",
             "features": [
               {
                 "name": "the Notting Hill Riots (August–September 1958)",
@@ -27280,13 +27414,10 @@ export default {
               {
                 "name": "the community reaction to the murder of Kelso Cochrane (May–June 1959)",
                 "answer": "One feature of the community reaction to Antiguan carpenter Kelso Cochrane’s unsolved fatal stabbing on 17 May 1959 was dignified interracial solidarity rather than violent retaliation. Activists including Claudia Jones and Dr David Pitt formed the Interracial Committee to press the Home Office, and on 6 June 1959 over 1,200 Black and white neighbours marched silently up Ladbroke Grove to Kensal Green Cemetery."
-              },
-              {
-                "name": "Oswald Mosley’s 1959 Election Defeat",
-                "answer": "One feature was that fascist leader Oswald Mosley stood for Kensington North in October 1959 on a forced-repatriation Union Movement platform, but multi-racial anti-racist campaigning and local outrage over Kelso Cochrane’s murder crushed him to bottom of the poll with 2,821 votes (8.1%)."
               }
             ],
-            "model": "<p><strong>1(a) [2/2]:</strong> One feature of the 1958 Notting Hill Riots was seven nights of racist attacks (29 August–5 September) outside Latimer Road. Mobs of 300–400 white youths threw bricks and petrol bombs along Bramley Road until police made 140 arrests and Justice Salmon jailed nine attackers.</p><p><strong>1(b) [2/2]:</strong> One feature of the reaction to Kelso Cochrane’s fatal stabbing on 17 May 1959 was dignified unity over revenge. Claudia Jones and Dr David Pitt formed the Interracial Committee, and over 1,200 Black and white mourners marched to Kensal Green Cemetery on 6 June.</p><p><strong>1(c) [2/2]:</strong> One feature of Mosley’s October 1959 campaign was demanding forced repatriation, only for multi-racial voter registration to crush him with 2,821 votes (8.1%).</p>",
+            "examiner_tip": "Q1(a)/(b) (2m + 2m): Give 1 clear Notting Hill feature (1m) plus 1 specific W11 supporting detail (1m) per part.",
+            "model": "<p><strong>1(a) [2/2]:</strong> From 29 August 1958, 300–400 Teddy Boys armed with iron bars and petrol bombs attacked Caribbean homes around Bramley Road until residents defended Blenheim Crescent and nine attackers were jailed.</p><p><strong>1(b) [2/2]:</strong> After Antiguan carpenter Kelso Cochrane’s fatal stabbing in May 1959, Claudia Jones and Dr David Pitt led over 1,200 Black and white mourners marching silently to Kensal Green.</p>",
             "scaffolding": {
               "acronym": "2 Features × (1 Identified Feature + 1 Specific W11 Supporting Detail) • 5 mins",
               "button_label": "Sentence Starters",
@@ -27314,24 +27445,82 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/6 Features Only (1+1+1)",
-                "score": "3 / 6 Marks",
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
                 "level": "1 Mark per Sub-Question (Feature Identified Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> One feature of the 1958 Notting Hill Riots was violent racist mob attacks lasting seven nights.</p><p><strong>1(b) [1/2]:</strong> One feature of the reaction to Kelso Cochrane’s murder was peaceful anti-racist unity in the community.</p><p><strong>1(c) [1/2]:</strong> One feature of Oswald Mosley’s 1959 campaign was demanding forced repatriation before losing heavily.</p>",
-                "verdict": "AO1 (3/6 marks: 1m each). Names one valid feature per part, but omits the supporting factual detail required for full 2/2 marks."
+                "text": "<p><strong>1(a) [1/2]:</strong> Racist mobs attacked Black homes in Notting Hill during August 1958.</p><p><strong>1(b) [1/2]:</strong> Locals held peaceful united protests after Kelso Cochrane’s 1959 murder.</p>",
+                "verdict": "AO1 (2/4 marks: 1m each). Identifies one valid feature per part without supporting factual detail."
               },
-              "tier_6m": {
-                "title": "6/6 Full Marks ★",
-                "score": "6 / 6 Marks",
-                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of the 1958 Notting Hill Riots was seven nights of racist attacks (29 August–5 September) outside Latimer Road. Mobs of 300–400 white youths threw bricks and petrol bombs along Bramley Road until police made 140 arrests and Justice Salmon jailed nine attackers.</p><p><strong>1(b) [2/2]:</strong> One feature of the reaction to Kelso Cochrane’s fatal stabbing on 17 May 1959 was dignified unity over revenge. Claudia Jones and Dr David Pitt formed the Interracial Committee, and over 1,200 Black and white mourners marched to Kensal Green Cemetery on 6 June.</p><p><strong>1(c) [2/2]:</strong> One feature of Mosley’s October 1959 campaign was demanding forced repatriation, only for multi-racial voter registration to crush him with 2,821 votes (8.1%).</p>",
-                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise historical detail."
+                "text": "<p><strong>1(a) [2/2]:</strong> From 29 August 1958, 300–400 Teddy Boys armed with iron bars and petrol bombs attacked Caribbean homes around Bramley Road until residents defended Blenheim Crescent and nine attackers were jailed.</p><p><strong>1(b) [2/2]:</strong> After Antiguan carpenter Kelso Cochrane’s fatal stabbing in May 1959, Claudia Jones and Dr David Pitt led over 1,200 Black and white mourners marching silently to Kensal Green.</p>",
+                "verdict": "AO1 (4/4 marks: 2m each across 1a and 1b). Each part pairs one clear feature with one precise supporting detail."
               }
+            }
+          },
+          {
+            "tariff": "2 Marks (3 Mins)",
+            "marks": 2,
+            "qCode": "1(c)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 14",
+            "question": "1(a) Describe one feature of Oswald Mosley’s 1959 election campaign in Notting Hill. [2 marks]",
+            "features": [
+              {
+                "name": "Oswald Mosley’s 1959 Election Defeat",
+                "answer": "One feature was that fascist leader Oswald Mosley stood for Kensington North in October 1959 on a forced-repatriation Union Movement platform, but multi-racial anti-racist campaigning and local outrage over Kelso Cochrane’s murder crushed him to bottom of the poll with 2,821 votes (8.1%)."
+              }
+            ],
+            "examiner_tip": "Give one clear feature of Oswald Mosley’s October 1959 Union Movement campaign in Kensington North and back it up with the election result.",
+            "model": "<p>One feature of Oswald Mosley’s October 1959 Kensington North campaign was running on forced repatriation under the Union Movement before local anti-racist unity pushed him bottom with 8.1%.</p>",
+            "scaffolding": {
+              "acronym": "2 Features × (1 Identified Feature + 1 Specific W11 Supporting Detail) • 5 mins",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One key feature of the Notting Hill Riots (August–September 1958) was... For example, ...",
+                "One key feature of the community reaction to the murder of Kelso Cochrane (May–June 1959) was... Specifically, ..."
+              ],
+              "connectives_label": "Supporting Phrases",
+              "connectives_bank": [
+                "Specifically",
+                "For example",
+                "In particular",
+                "This meant that"
+              ],
+              "vocab_bank": [
+                "‘sus’ law (1824 Vagrancy Act)",
+                "Teddy Boys",
+                "Notting Hill Riots (1958)",
+                "Mr Justice Cyril Salmon",
+                "Kelso Cochrane",
+                "White Defence League",
+                "Oswald Mosley’s Union Movement"
+              ]
             },
-            "examiner_tip": "Q1(a)/(b) (2m + 2m): Give 1 clear Notting Hill feature (1m) plus 1 specific W11 supporting detail (1m) per part.",
-            "qCode": "1(a)–(c)"
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/2 Feature Only",
+                "score": "1 / 2 Marks",
+                "level": "Feature Identified Only",
+                "text": "<p>Oswald Mosley stood in North Kensington campaigning for forced repatriation of Black residents.</p>",
+                "verdict": "AO1 (1/2 marks). Identifies a valid feature without supporting historical detail."
+              },
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Oswald Mosley’s October 1959 Kensington North campaign was running on forced repatriation under the Union Movement before local anti-racist unity pushed him bottom with 8.1%.</p>",
+                "verdict": "AO1 (2/2 marks). Pairs one clear feature with one precise supporting historical detail."
+              }
+            }
           },
           {
             "tariff": "8 marks",
@@ -27500,7 +27689,8 @@ export default {
                 },
                 "source_context": "Contemporary primary extract from West Indian Gazette Editorial on Kelso Cochrane’s Murder (Claudia Jones) (June 1959). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
               }
-            ]
+            ],
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (i) Study Source C. How could you follow up Source C to find out more about…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           },
           {
             "tariff": "4 marks",
@@ -27570,7 +27760,8 @@ export default {
                 },
                 "source_context": "Contemporary primary extract from Kensington News and West London Times Report on Kelso Cochrane’s Funeral (6 June 1959). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
               }
-            ]
+            ],
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source D. How could you follow up Source D to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           }
         ]
       },
@@ -28810,12 +29001,13 @@ export default {
         "tariff": "Q1 Two Features [4m] + Q2(a) Source Utility [8m] + Q2(b) Follow-Up [4m]",
         "questions": [
           {
-            "tariff": "6 marks",
-            "type": "features_6m",
-            "marks": 6,
+            "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+            "marks": 4,
+            "qCode": "1(a)–(b)",
+            "type": "features_4m",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 18",
-            "question": "1. Describe one feature of each aspect of Notting Hill, c1948–c1970: (a) Describe one feature of Claudia Jones and the 1959 Caribbean Carnival. [2 marks] (b) Describe one feature of the trial of the ‘Mangrove Nine’ (1971). [2 marks] (c) Describe one feature of the later development of the Notting Hill Carnival in the 1960s. [2 marks]",
+            "question": "1(a) Describe one feature of Claudia Jones and the 1959 Caribbean Carnival. [2 marks] 1(b) Describe one feature of the trial of the ‘Mangrove Nine’ (1971). [2 marks]",
             "features": [
               {
                 "name": "Claudia Jones and the 1959 Caribbean Carnival",
@@ -28824,13 +29016,10 @@ export default {
               {
                 "name": "the trial of the ‘Mangrove Nine’ (1971)",
                 "answer": "One feature of the 1970 Mangrove Nine trial at the Old Bailey was that Darcus Howe and Altheia Jones-LeCointe defended themselves and challenged 63 jurors to seat two Black Londoners. After 55 days exposing twelve fruitless police raids on 8 All Saints Road, all nine were acquitted of incitement to riot and Judge Edward Clarke made the first judicial acknowledgement of racial hatred inside London policing."
-              },
-              {
-                "name": "1966 Outdoor Fayre & Steelband Parade",
-                "answer": "One feature of the September 1966 Notting Hill Fayre organised by community worker Rhaune Laslett was bringing Irish, Caribbean, Asian, and English residents together outdoors in Tavistock Square before Trinidadian musician Russell Henderson spontaneously led his steelband parading through Portobello Road."
               }
             ],
-            "model": "<p><strong>1(a) [2/2]:</strong> One feature of Claudia Jones’s 1959 Caribbean Carnival was staging it indoors at St Pancras Town Hall on 30 January 1959, partly broadcast on BBC TV. Featuring steelbands and calypso star Mighty Sparrow, it rebuilt community morale after the 1958 riots and helped pay arrested youths’ fines.</p><p><strong>1(b) [2/2]:</strong> One feature of the 1971 Mangrove Nine trial was Darcus Howe and Altheia Jones-LeCointe defending themselves across 55 days at the Old Bailey. Exposing twelve fruitless police raids on the Mangrove Restaurant, all nine were acquitted of incitement to riot and Judge Clarke admitted racial hatred existed.</p><p><strong>1(c) [2/2]:</strong> One feature of the later development of the Notting Hill Carnival was Rhaune Laslett’s 1966 Notting Hill Fayre, where Russ Henderson’s steelband trio led a thousand revellers down Portobello Road.</p>",
+            "examiner_tip": "Q1(a)/(b) (2m + 2m): Give 1 clear Notting Hill feature (1m) plus 1 specific W11 supporting detail (1m) per part.",
+            "model": "<p><strong>1(a) [2/2]:</strong> Staged indoors at St Pancras Town Hall on 30 January 1959 and partly broadcast on BBC TV, Claudia Jones’s Carnival featured calypso and steelbands and paid youths’ legal fines.</p><p><strong>1(b) [2/2]:</strong> Defending themselves across 55 days after twelve fruitless raids on 8 All Saints Road, all nine defendants were acquitted of incitement and Judge Clarke acknowledged police racial hatred.</p>",
             "scaffolding": {
               "acronym": "2 Features × (1 Identified Feature + 1 Specific W11 Supporting Detail) • 5 mins",
               "button_label": "Sentence Starters",
@@ -28858,24 +29047,82 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/6 Features Only (1+1+1)",
-                "score": "3 / 6 Marks",
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
                 "level": "1 Mark per Sub-Question (Feature Identified Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> One feature of Claudia Jones’s 1959 Caribbean Carnival was holding an indoor show to boost morale.</p><p><strong>1(b) [1/2]:</strong> One feature of the Mangrove Nine trial was the defendants defending themselves in court and winning acquittal.</p><p><strong>1(c) [1/2]:</strong> One feature of the 1966 Notting Hill Fayre was a steelband leading neighbours through local streets.</p>",
-                "verdict": "AO1 (3/6 marks: 1m each). Names one valid feature per part, but omits the supporting factual detail required for full 2/2 marks."
+                "text": "<p><strong>1(a) [1/2]:</strong> Claudia Jones organised an indoor Caribbean Carnival at St Pancras Town Hall.</p><p><strong>1(b) [1/2]:</strong> The Mangrove Nine defended themselves at the Old Bailey and won acquittal.</p>",
+                "verdict": "AO1 (2/4 marks: 1m each). Identifies one valid feature per part without supporting factual detail."
               },
-              "tier_6m": {
-                "title": "6/6 Full Marks ★",
-                "score": "6 / 6 Marks",
-                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+              "tier_4m": {
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of Claudia Jones’s 1959 Caribbean Carnival was staging it indoors at St Pancras Town Hall on 30 January 1959, partly broadcast on BBC TV. Featuring steelbands and calypso star Mighty Sparrow, it rebuilt community morale after the 1958 riots and helped pay arrested youths’ fines.</p><p><strong>1(b) [2/2]:</strong> One feature of the 1971 Mangrove Nine trial was Darcus Howe and Altheia Jones-LeCointe defending themselves across 55 days at the Old Bailey. Exposing twelve fruitless police raids on the Mangrove Restaurant, all nine were acquitted of incitement to riot and Judge Clarke admitted racial hatred existed.</p><p><strong>1(c) [2/2]:</strong> One feature of the later development of the Notting Hill Carnival was Rhaune Laslett’s 1966 Notting Hill Fayre, where Russ Henderson’s steelband trio led a thousand revellers down Portobello Road.</p>",
-                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Every sub-question pairs one clear feature with precise historical detail."
+                "text": "<p><strong>1(a) [2/2]:</strong> Staged indoors at St Pancras Town Hall on 30 January 1959 and partly broadcast on BBC TV, Claudia Jones’s Carnival featured calypso and steelbands and paid youths’ legal fines.</p><p><strong>1(b) [2/2]:</strong> Defending themselves across 55 days after twelve fruitless raids on 8 All Saints Road, all nine defendants were acquitted of incitement and Judge Clarke acknowledged police racial hatred.</p>",
+                "verdict": "AO1 (4/4 marks: 2m each across 1a and 1b). Each part pairs one clear feature with one precise supporting detail."
               }
+            }
+          },
+          {
+            "tariff": "2 Marks (3 Mins)",
+            "marks": 2,
+            "qCode": "1(c)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 18",
+            "question": "1(a) Describe one feature of the later development of the Notting Hill Carnival in the 1960s. [2 marks]",
+            "features": [
+              {
+                "name": "1966 Outdoor Fayre & Steelband Parade",
+                "answer": "One feature of the September 1966 Notting Hill Fayre organised by community worker Rhaune Laslett was bringing Irish, Caribbean, Asian, and English residents together outdoors in Tavistock Square before Trinidadian musician Russell Henderson spontaneously led his steelband parading through Portobello Road."
+              }
+            ],
+            "examiner_tip": "Name Rhaune Laslett’s 1966 Notting Hill Fayre and support it with Russell Henderson’s steelband street parade.",
+            "model": "<p>One feature of the Carnival’s development was Rhaune Laslett’s September 1966 Notting Hill Fayre, where Russell Henderson’s steelband trio led a thousand revellers parading down Portobello Road.</p>",
+            "scaffolding": {
+              "acronym": "2 Features × (1 Identified Feature + 1 Specific W11 Supporting Detail) • 5 mins",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One key feature of Claudia Jones and the 1959 Caribbean Carnival was... For example, ...",
+                "One key feature of the trial of the ‘Mangrove Nine’ (1971) was... Specifically, ..."
+              ],
+              "connectives_label": "Supporting Phrases",
+              "connectives_bank": [
+                "Specifically",
+                "For example",
+                "In particular",
+                "This meant that"
+              ],
+              "vocab_bank": [
+                "Claudia Jones",
+                "West Indian Gazette",
+                "Notting Hill Carnival",
+                "British Black Panthers",
+                "Mangrove Nine",
+                "Altheia Jones-LeCointe & Darcus Howe",
+                "local and national source types"
+              ]
             },
-            "examiner_tip": "Q1(a)/(b) (2m + 2m): Give 1 clear Notting Hill feature (1m) plus 1 specific W11 supporting detail (1m) per part.",
-            "qCode": "1(a)–(c)"
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/2 Feature Only",
+                "score": "1 / 2 Marks",
+                "level": "Feature Identified Only",
+                "text": "<p>A steelband led local residents through Portobello Road during the 1966 Fayre.</p>",
+                "verdict": "AO1 (1/2 marks). Identifies a valid feature without supporting historical detail."
+              },
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the Carnival’s development was Rhaune Laslett’s September 1966 Notting Hill Fayre, where Russell Henderson’s steelband trio led a thousand revellers parading down Portobello Road.</p>",
+                "verdict": "AO1 (2/2 marks). Pairs one clear feature with one precise supporting historical detail."
+              }
+            }
           },
           {
             "tariff": "8 marks",
@@ -29044,7 +29291,8 @@ export default {
                 },
                 "source_context": "Contemporary primary extract from Confidential Home Office / Metropolitan Police Memo on Mangrove Nine Verdict (TNA HO 325 / MEPO 31) (December 1970). Class Discussion: Which specific claim or statistic in Source C would you test first using an official archival record?"
               }
-            ]
+            ],
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (i) Study Source C. How could you follow up Source C to find out more about…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           },
           {
             "tariff": "4 marks",
@@ -29114,7 +29362,8 @@ export default {
                 },
                 "source_context": "Contemporary primary extract from Claudia Jones’s Foreword to the 1959 Caribbean Carnival Souvenir Brochure (St Pancras Town Hall) (January 1959). Class Discussion: Which specific claim or statistic in Source D would you test first using an official archival record?"
               }
-            ]
+            ],
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source D. How could you follow up Source D to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           }
         ]
       },

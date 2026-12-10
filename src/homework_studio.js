@@ -12,6 +12,7 @@
 
 import { state } from './state.js';
 import { ensureUnitLoaded } from './storage.js';
+import { getNormalizedExamQuestions } from './engine/exam_practice_adapter.js';
 import {
   UNIT_RESOURCES_CATALOG,
   getUnitCatalogEntry,
@@ -858,32 +859,16 @@ export function extractLessonHomeworkModel(unitId, lessonIndex = 0, unitData = n
     : Array.isArray(lesson.written_tasks)
       ? lesson.written_tasks
       : [];
-  const rawExamPractice = Array.isArray(lesson.exam_practice)
-    ? lesson.exam_practice
-    : Array.isArray(lesson.exam_practice?.questions)
-      ? lesson.exam_practice.questions
-      : Array.isArray(lesson.exam_questions)
-        ? lesson.exam_questions
-        : [];
+  const rawExamPractice =
+    Array.isArray(lesson.exam_questions) && !lesson.exam_practice
+      ? lesson.exam_questions
+      : getNormalizedExamQuestions(lesson, canonUnitId, {
+          unitData: resolvedUnit,
+          lessonIndex: safeIdx,
+        });
 
   const tasks = [];
-  if (isOcr) {
-    rawExamPractice.forEach((q, idx) => {
-      const num = idx + 1;
-      const marksStr = q.marks ? `${q.marks} marks${q.spag_marks ? ` (+${q.spag_marks} SPaG)` : ''}` : '';
-      const qNumStr = q.q_number ? `${q.q_number}: ` : `Exam Q${num}: `;
-      const prompt = truncateText(q.question || q.prompt || q.title || `Exam Practice ${num}`, 92);
-      tasks.push({
-        id: `eq_${num}`,
-        kind: 'exam',
-        index: num,
-        label: `${qNumStr}${prompt}`,
-        shortLabel: `${q.q_number || `Exam Q${num}`}${marksStr ? ` (${marksStr})` : ''}`,
-        marks: marksStr,
-        url: buildPublicShareUrl({ unitId: canonUnitId, lessonIndex: safeIdx, examQuestionNum: num }),
-      });
-    });
-  } else if (isKs3 && rawTasks.length > 0) {
+  if (isKs3 && rawTasks.length > 0) {
     rawTasks.forEach((t, idx) => {
       const num = idx + 1;
       const title = stripHtmlTags(t.title || t.topic || t.tariff || `Written Task ${num}`);
@@ -903,38 +888,49 @@ export function extractLessonHomeworkModel(unitId, lessonIndex = 0, unitData = n
   } else {
     rawExamPractice.forEach((q, idx) => {
       const num = idx + 1;
-      const marksVal = q.marks || q.mark_value || '';
-      const marksStr = marksVal ? `${marksVal}m` : extractCompactTaskBadge(q.type || q.q_type_badge || '', '');
-      const prompt = truncateText(q.question || q.prompt || q.title || `Exam Question ${num}`, 110);
+      const marksStr =
+        q.marksDisplay ||
+        (q.marks ? `${q.marks}m` : extractCompactTaskBadge(q.type || q.q_type_badge || '', ''));
+      const qCodePrefix = q.qCode ? `Q${q.qCode}: ` : isOcr && q.q_number ? `${q.q_number}: ` : '';
+      const prompt = truncateText(q.question || q.title || `Exam Question ${num}`, 110);
       tasks.push({
         id: `eq_${num}`,
         kind: 'exam',
         index: num,
-        label: prompt,
+        label: qCodePrefix && !prompt.startsWith('Q') ? `${qCodePrefix}${prompt}` : prompt,
         prompt,
-        shortLabel: `Exam Q${num}${marksStr ? ` (${marksStr})` : ''}`,
+        shortLabel: `${q.qCode ? `Q${q.qCode}` : `Exam Q${num}`}${marksStr ? ` (${marksStr})` : ''}`,
         marks: marksStr,
         url: buildPublicShareUrl({ unitId: canonUnitId, lessonIndex: safeIdx, examQuestionNum: num }),
       });
     });
 
-    const filteredWritten = rawTasks.filter((t) => t && (t.question || t.prompt || t.title || t.instruction));
-    filteredWritten.forEach((t, idx) => {
-      const num = idx + 1;
-      const title = stripHtmlTags(t.title || t.topic || (isKs2 ? `Historian Challenge ${num}` : `Written Task ${num}`));
-      const prompt = truncateText(t.question || t.prompt || t.instruction || title, 110);
-      const badge = extractCompactTaskBadge(t.tariff || t.marks || '', title);
-      tasks.push({
-        id: `task_${num}`,
-        kind: 'task',
-        index: num,
-        label: title && !prompt.toLowerCase().includes(title.toLowerCase()) ? `${title} — ${prompt}` : prompt,
-        prompt: prompt.toLowerCase() === title.toLowerCase() ? '' : prompt,
-        shortLabel: title || `Written Task ${num}`,
-        marks: badge,
-        url: buildPublicShareUrl({ unitId: canonUnitId, lessonIndex: safeIdx, taskNum: num }),
+    if (isKs2 || rawExamPractice.length === 0) {
+      const filteredWritten = rawTasks.filter(
+        (t) => t && (t.question || t.prompt || t.title || t.instruction),
+      );
+      filteredWritten.forEach((t, idx) => {
+        const num = idx + 1;
+        const title = stripHtmlTags(
+          t.title || t.topic || (isKs2 ? `Historian Challenge ${num}` : `Written Task ${num}`),
+        );
+        const prompt = truncateText(t.question || t.prompt || t.instruction || title, 110);
+        const badge = extractCompactTaskBadge(t.tariff || t.marks || '', title);
+        tasks.push({
+          id: `task_${num}`,
+          kind: 'task',
+          index: num,
+          label:
+            title && !prompt.toLowerCase().includes(title.toLowerCase())
+              ? `${title} — ${prompt}`
+              : prompt,
+          prompt: prompt.toLowerCase() === title.toLowerCase() ? '' : prompt,
+          shortLabel: title || `Written Task ${num}`,
+          marks: badge,
+          url: buildPublicShareUrl({ unitId: canonUnitId, lessonIndex: safeIdx, taskNum: num }),
+        });
       });
-    });
+    }
   }
 
   const rawQuiz = lesson.quiz || lesson.quick_quiz || lesson.quiz_questions || [];

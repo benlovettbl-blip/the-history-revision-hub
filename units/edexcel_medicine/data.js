@@ -1589,7 +1589,9 @@ export default {
               }
             },
             "marks": 4,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding ideas about the cause of disease in the Medieval period (c1250–c1500) were… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "16+4 marks",
@@ -1664,7 +1666,9 @@ export default {
               "miasma"
             ],
             "marks": 16,
-            "spag_marks": 4
+            "spag_marks": 4,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Evaluative Essay (16 + 4 SPaG): Test \"In the medieval period (c1250–c1500), ideas about the cause of illness were…\" directly against two alternative factors across the named period, weighing relative importance throughout before giving a decisive final judgement."
           }
         ]
       },
@@ -3410,7 +3414,9 @@ export default {
               }
             },
             "marks": 4,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding ideas about the cause of disease in the Medieval period (c1250–c1500) were… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "12 marks",
@@ -3485,7 +3491,9 @@ export default {
               "monastery hospitals"
             ],
             "marks": 12,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on there was little change in medicine in England during the medieval period (… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -5203,7 +5211,9 @@ export default {
               }
             },
             "marks": 4,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding ideas about the prevention of illness in the medieval period (c1250–c1500)… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "16+4 marks",
@@ -5278,7 +5288,9 @@ export default {
               "hospitals"
             ],
             "marks": 16,
-            "spag_marks": 4
+            "spag_marks": 4,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Evaluative Essay (16 + 4 SPaG): Test \"‘The main reason why medical care and treatment was ineffective during the…\" directly against two alternative factors across the named period, weighing relative importance throughout before giving a decisive final judgement."
           }
         ]
       },
@@ -7027,7 +7039,9 @@ export default {
               }
             },
             "marks": 4,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding the work of hospitals in the Medieval period (c1250–c1500) was different fr… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "12 marks",
@@ -7101,7 +7115,9 @@ export default {
               "lack of medical knowledge"
             ],
             "marks": 12,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on care rather than cure (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -8913,7 +8929,9 @@ export default {
               }
             },
             "marks": 4,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding responses to the Black Death (1348–49) were similar to responses to the Gre… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "16+4 marks",
@@ -8988,7 +9006,9 @@ export default {
               "Thomas Sydenham"
             ],
             "marks": 16,
-            "spag_marks": 4
+            "spag_marks": 4,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Evaluative Essay (16 + 4 SPaG): Test \"There was little progress in understanding the cause of disease in the year…\" directly against two alternative factors across the named period, weighing relative importance throughout before giving a decisive final judgement."
           }
         ]
       },
@@ -11041,7 +11061,9 @@ export default {
               }
             },
             "marks": 4,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding ideas about the cause of disease in the Renaissance (c1500–c1700) were simi… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "12 marks",
@@ -11115,7 +11137,9 @@ export default {
               "The Royal Society (1660)"
             ],
             "marks": 12,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on new ideas in medicine were able to spread more rapidly in the period c1500–… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -12849,7 +12873,9 @@ export default {
               }
             },
             "marks": 4,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding ideas about the treatment of disease in the Renaissance (c1500–c1700) were… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "12 marks",
@@ -12923,7 +12949,9 @@ export default {
               "Treatments for smallpox and malaria (cinchona bark)"
             ],
             "marks": 12,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on Thomas Sydenham was an important figure in the development of medicine in t… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -14692,7 +14720,9 @@ export default {
               }
             },
             "marks": 4,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding methods of anatomical training in the Renaissance (c1500–c1700) were simila… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "12 marks",
@@ -14766,7 +14796,9 @@ export default {
               "Dissection of human corpses rather than animals"
             ],
             "marks": 12,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on Vesalius made significant breakthroughs in the understanding of human anato… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -16497,7 +16529,9 @@ export default {
               }
             },
             "marks": 4,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding ideas about the human body in the Renaissance (c1500–c1700) were different… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "12 marks",
@@ -16571,7 +16605,9 @@ export default {
               "Mechanical pump calculations and vein experiments"
             ],
             "marks": 12,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on William Harvey’s discovery of the circulation of the blood was a major brea… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -18403,7 +18439,9 @@ export default {
               }
             },
             "marks": 4,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding government responses to the Great Plague of London (1665) were different fr… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "16+4 marks",
@@ -18477,7 +18515,9 @@ export default {
               "Beliefs in miasma, astrology, and supernatural causes"
             ],
             "marks": 16,
-            "spag_marks": 4
+            "spag_marks": 4,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Evaluative Essay (16 + 4 SPaG): Test \"Approaches to dealing with the Great Plague in 1665 were completely differe…\" directly against two alternative factors across the named period, weighing relative importance throughout before giving a decisive final judgement."
           }
         ]
       },
@@ -19975,7 +20015,9 @@ export default {
               }
             },
             "marks": 4,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding ideas about the cause of disease in the late nineteenth century (c1860–c189… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "12 marks",
@@ -20050,7 +20092,9 @@ export default {
               "Robert Koch's work on bacteria"
             ],
             "marks": 12,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on there was rapid progress in understanding the causes of disease in the peri… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -21805,7 +21849,9 @@ export default {
               }
             },
             "marks": 4,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding methods of preventing smallpox in the late eighteenth century were differen… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "16+4 marks",
@@ -21879,7 +21925,9 @@ export default {
               "The Public Health Act (1875)"
             ],
             "marks": 16,
-            "spag_marks": 4
+            "spag_marks": 4,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Evaluative Essay (16 + 4 SPaG): Test \"‘Jenner’s development of vaccination was the most significant breakthrough…\" directly against two alternative factors across the named period, weighing relative importance throughout before giving a decisive final judgement."
           }
         ]
       },
@@ -23610,7 +23658,9 @@ export default {
               }
             },
             "marks": 4,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding hospital care in the late nineteenth century was different from hospital ca… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "12 marks",
@@ -23684,7 +23734,9 @@ export default {
               "The pavilion hospital design"
             ],
             "marks": 12,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on the standard of hospital care and nursing improved so significantly in the… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -25415,7 +25467,7 @@ export default {
           {
             "tariff": "4 marks",
             "type": "similarity_4m",
-            "question": "Explain one way in which surgical operations in the early nineteenth century (before 1846) were similar to surgery in the Medieval period. [4 marks]",
+            "question": "Explain one way in which surgical operations in the early nineteenth century before 1846 were similar to surgery in the Medieval period. [4 marks]",
             "model": "<p>One way in which surgical operations were similar was the critical constraint of <strong>pain and surgical shock</strong>. In both the Medieval period and the early nineteenth century (prior to Simpson's 1847 use of chloroform), surgeons had no effective anaesthetics. Patients had to be physically held down while surgeons amputated limbs within seconds to prevent fatal cardiac shock. Therefore, speed and endurance remained the defining requirements of surgery in both periods because pain could not be controlled.</p>",
             "scaffolding": {
               "acronym": "1 Point + Specific Detail from BOTH Periods • 5m",
@@ -25453,7 +25505,9 @@ export default {
               }
             },
             "marks": 4,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding surgical operations in the early nineteenth century (before 1846) were simi… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "12 marks",
@@ -25527,7 +25581,9 @@ export default {
               "Joseph Lister's use of carbolic acid (1865)"
             ],
             "marks": 12,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on surgery became significantly safer in the period c1800–c1900 (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -27398,7 +27454,9 @@ export default {
               }
             },
             "marks": 4,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding government action on public health in the late nineteenth century was diffe… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "16+4 marks",
@@ -27472,7 +27530,9 @@ export default {
               "The Public Health Act (1875)"
             ],
             "marks": 16,
-            "spag_marks": 4
+            "spag_marks": 4,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Evaluative Essay (16 + 4 SPaG): Test \"The work of Snow was the main reason for improvements in public health in t…\" directly against two alternative factors across the named period, weighing relative importance throughout before giving a decisive final judgement."
           }
         ]
       },
@@ -29194,7 +29254,9 @@ export default {
               }
             },
             "marks": 4,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding scientific methods for investigating disease causes in the late twentieth c… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "12 marks",
@@ -29268,7 +29330,9 @@ export default {
               "The Human Genome Project (1990–2003)"
             ],
             "marks": 12,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on there was rapid progress in understanding the causes of disease in the peri… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -30960,7 +31024,7 @@ export default {
           {
             "tariff": "4 marks",
             "type": "difference_4m",
-            "question": "Explain one way in which methods of diagnosing illness in the late twentieth century (c1970–present) were different from methods used in the nineteenth century (c1800–c1900). [4 marks]",
+            "question": "Explain one way in which methods of diagnosing illness in the late twentieth century in the period c1970–present were different from methods used in the nineteenth century (c1800–c1900). [4 marks]",
             "model": "<p>One way in which diagnosing illness was different was the use of <strong>non-invasive internal imaging</strong> rather than external observation. For almost the entire nineteenth century—before Wilhelm Röntgen discovered X-rays in 1895—doctors could not see inside living bodies and relied on stethoscopes, pulse checks, and urine tests. In contrast, from the 1970s onward, Godfrey Hounsfield’s <strong>CT scanner (1971)</strong> and <strong>MRI scanners</strong> used computers, rotating X-ray beams, or magnetic fields to produce detailed 3D internal scans painlessly.</p>",
             "scaffolding": {
               "acronym": "1 Point + Specific Detail from BOTH Periods • 5m",
@@ -30998,7 +31062,9 @@ export default {
               }
             },
             "marks": 4,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding methods of diagnosing illness in the late twentieth century (c1970–present)… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "16+4 marks",
@@ -31072,7 +31138,9 @@ export default {
               "The 2007 smoking ban in public places"
             ],
             "marks": 16,
-            "spag_marks": 4
+            "spag_marks": 4,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Evaluative Essay (16 + 4 SPaG): Test \"‘Advances in science and technology in diagnosis were more important than g…\" directly against two alternative factors across the named period, weighing relative importance throughout before giving a decisive final judgement."
           }
         ]
       },
@@ -32835,7 +32903,9 @@ export default {
               }
             },
             "marks": 4,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding healthcare access in Britain after 1948 was different from healthcare acces… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "16+4 marks",
@@ -32909,7 +32979,9 @@ export default {
               "The discovery of Salvarsan 606 (1909)"
             ],
             "marks": 16,
-            "spag_marks": 4
+            "spag_marks": 4,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Evaluative Essay (16 + 4 SPaG): Test \"The establishment of the NHS in 1948 was the most significant turning point…\" directly against two alternative factors across the named period, weighing relative importance throughout before giving a decisive final judgement."
           }
         ]
       },
@@ -34653,7 +34725,9 @@ export default {
               }
             },
             "marks": 4,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding Fleming’s discovery of penicillin in 1928 was similar to Jenner’s developme… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "12 marks",
@@ -34727,7 +34801,9 @@ export default {
               "The impact of the Second World War"
             ],
             "marks": 12,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on penicillin was successfully developed and mass-produced in the period 1928–… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -36455,7 +36531,9 @@ export default {
               }
             },
             "marks": 4,
-            "spag_marks": 0
+            "spag_marks": 0,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q3 (4 marks): Give ONE clear similarity or difference regarding the diagnosis of lung cancer was different in the twenty-first century from… supported by a specific named example from both time periods—never list vague points."
           },
           {
             "tariff": "16+4 marks",
@@ -36529,7 +36607,9 @@ export default {
               "High-tech diagnostic scans and treatments"
             ],
             "marks": 16,
-            "spag_marks": 4
+            "spag_marks": 4,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Evaluative Essay (16 + 4 SPaG): Test \"Government action was the main reason for progress in combating lung cancer…\" directly against two alternative factors across the named period, weighing relative importance throughout before giving a decisive final judgement."
           }
         ]
       },
@@ -38223,11 +38303,12 @@ export default {
         "tariff": "Paper 1 Section A Full Practice • Q1 [6m] + Q2(a) [8m] + 2×Q2(b) [8m]",
         "questions": [
           {
-            "tariff": "6 marks",
-            "marks": 6,
-            "qCode": "1(a)–(c)",
-            "type": "features_6m",
-            "question": "1(a) Describe one feature of the system of communication trenches on the Western Front. [2 marks] 1(b) Describe one feature of the underground hospital at Arras. [2 marks] 1(c) Describe one feature of the terrain and mud in the Ypres Salient. [2 marks]",
+            "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+            "marks": 4,
+            "qCode": "1(a)–(b)",
+            "type": "features_4m",
+            "inWorkbook": true,
+            "question": "1(a) Describe one feature of the system of communication trenches on the Western Front. [2 marks] 1(b) Describe one feature of the underground hospital at Arras. [2 marks]",
             "features": [
               {
                 "name": "Communication Trenches",
@@ -38236,13 +38317,9 @@ export default {
               {
                 "name": "Thompson’s Cave (Arras)",
                 "answer": "One feature of Thompson’s Cave was that it was carved deep into chalk tunnels beneath Arras, protecting 700 hospital beds from German artillery."
-              },
-              {
-                "name": "Terrain & Mud in the Ypres Salient",
-                "answer": "One feature of the terrain in the Ypres Salient was its low-lying clay soil and high water table, which meant heavy shelling destroyed drainage ditches and turned shell craters into deep pools of liquid mud."
               }
             ],
-            "model": "<p><strong>1(a) [2/2]:</strong> One feature of communication trenches was that they were dug in zig-zags, which prevented enemy shell blasts or rifle fire from travelling down the whole trench.</p><p><strong>1(b) [2/2]:</strong> One feature of Thompson’s Cave was that it was carved deep into chalk tunnels beneath Arras, protecting 700 hospital beds from German artillery.</p><p><strong>1(c) [2/2]:</strong> One feature of the terrain in the Ypres Salient was its low-lying clay soil and high water table, which meant heavy shelling destroyed drainage ditches and turned shell craters into deep pools of liquid mud.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> Communication trenches were dug in zig-zags at right angles to the front line, stopping enemy shell blasts and rifle fire from sweeping along the whole trench.</p><p><strong>1(b) [2/2]:</strong> Deep in chalk tunnels beneath Arras, Thompson’s Cave held 700 hospital beds with electric lighting and running water, keeping wounded soldiers safe from German artillery bombardment.</p>",
             "scaffolding": {
               "acronym": "Q1(a) [2m] + Q1(b) [2m] + Q1(c) [2m] • 1 Feature + 1 Specific Fact Each • 7m",
               "button_label": "Sentence Starters",
@@ -38255,27 +38332,65 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/6 Features Only (1+1+1)",
-                "score": "3 / 6 Marks",
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
                 "level": "1 Mark per Sub-Question (Feature Identified Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> Communication trenches connected the frontline and rear trenches.</p><p><strong>1(b) [1/2]:</strong> Thompson’s Cave was an underground hospital beneath Arras.</p><p><strong>1(c) [1/2]:</strong> The ground in the Ypres Salient was very muddy and waterlogged.</p>",
-                "verdict": "AO1 (3/6 marks: 1m each). Correctly identifies one valid historical feature per part, but stops before adding the supporting Western Front factual detail needed for the second mark."
+                "text": "<p><strong>1(a) [1/2]:</strong> Communication trenches safely connected front and reserve trenches.</p><p><strong>1(b) [1/2]:</strong> Thompson’s Cave was an underground hospital dug beneath Arras.</p>",
+                "verdict": "AO1 (2/4 marks: 1m each). Identifies one valid feature per part without supporting factual detail."
               },
               "tier_4m": {
-                "title": "4/6 Partially Developed (2+1+1)",
-                "score": "4 / 6 Marks",
-                "level": "Full 2/2 on 1(a) + 1/2 on 1(b) & 1(c)",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of communication trenches was that they were dug in zig-zags, which prevented enemy shell blasts or rifle fire from travelling down the whole trench.</p><p><strong>1(b) [1/2]:</strong> Thompson’s Cave was an underground hospital beneath Arras.</p><p><strong>1(c) [1/2]:</strong> The ground in the Ypres Salient was very muddy and waterlogged.</p>",
-                "verdict": "AO1 (4/6 marks). Secures full 2/2 on 1(a) by backing the feature with a specific fact, while 1(b) and 1(c) still need one supporting historical detail each."
-              },
-              "tier_6m": {
-                "title": "6/6 Full Marks ★",
-                "score": "6 / 6 Marks",
-                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of communication trenches was that they were dug in zig-zags, which prevented enemy shell blasts or rifle fire from travelling down the whole trench.</p><p><strong>1(b) [2/2]:</strong> One feature of Thompson’s Cave was that it was carved deep into chalk tunnels beneath Arras, protecting 700 hospital beds from German artillery.</p><p><strong>1(c) [2/2]:</strong> One feature of the terrain in the Ypres Salient was its low-lying clay soil and high water table, which meant heavy shelling destroyed drainage ditches and turned shell craters into deep pools of liquid mud.</p>",
-                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Full marks—every sub-question pairs one clear feature with one precise Western Front supporting detail.<br><br><strong>Alternative 2/2 answers you could use instead:</strong><br>• <strong>1(a):</strong> They ran perpendicular to the frontline trench, allowing stretcher-bearers to carry wounded men back under cover.<br>• <strong>1(b):</strong> It was fitted with electric lighting and running water, allowing surgeons to operate safely underground.<br>• <strong>1(c):</strong> British troops were overlooked on three sides by German artillery on higher ground such as Messines Ridge, forcing stretcher teams to carry casualties across exposed, cratered mud."
+                "text": "<p><strong>1(a) [2/2]:</strong> Communication trenches were dug in zig-zags at right angles to the front line, stopping enemy shell blasts and rifle fire from sweeping along the whole trench.</p><p><strong>1(b) [2/2]:</strong> Deep in chalk tunnels beneath Arras, Thompson’s Cave held 700 hospital beds with electric lighting and running water, keeping wounded soldiers safe from German artillery bombardment.</p>",
+                "verdict": "AO1 (4/4 marks: 2m each across 1a and 1b). Each part pairs one clear feature with one precise supporting detail."
+              }
+            },
+            "examiner_tip": "Paper 1 Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of the system of communication trenches on the Western Front. plus one specific historical fact (around 55–70 words total)."
+          },
+          {
+            "tariff": "2 Marks (3 Mins)",
+            "marks": 2,
+            "qCode": "1(c)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "question": "1(a) Describe one feature of the terrain and mud in the Ypres Salient. [2 marks]",
+            "features": [
+              {
+                "name": "Terrain & Mud in the Ypres Salient",
+                "answer": "One feature of the terrain in the Ypres Salient was its low-lying clay soil and high water table, which meant heavy shelling destroyed drainage ditches and turned shell craters into deep pools of liquid mud."
+              }
+            ],
+            "examiner_tip": "Name one clear physical feature of the Ypres Salient terrain, then add one specific Western Front detail explaining why it hindered movement or caused flooding.",
+            "model": "<p>One feature of the Ypres Salient was its low-lying clay soil and high water table, so artillery shells shattered drainage ditches and turned craters into deep pools of liquid mud.</p>",
+            "scaffolding": {
+              "acronym": "Q1(a) [2m] + Q1(b) [2m] + Q1(c) [2m] • 1 Feature + 1 Specific Fact Each • 7m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "1(a) One feature of communication trenches was... Specifically, ...",
+                "1(b) One feature of Thompson’s Cave (Arras) was... Specifically, ...",
+                "1(c) One feature of the terrain and mud in the Ypres Salient was... Specifically, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/2 Feature Only",
+                "score": "1 / 2 Marks",
+                "level": "Feature Identified Only",
+                "text": "<p>The Ypres Salient ground was low-lying clay that turned deeply waterlogged after heavy rain.</p>",
+                "verdict": "AO1 (1/2 marks). Identifies a valid feature without supporting historical detail."
+              },
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of the Ypres Salient was its low-lying clay soil and high water table, so artillery shells shattered drainage ditches and turned craters into deep pools of liquid mud.</p>",
+                "verdict": "AO1 (2/2 marks). Pairs one clear feature with one precise supporting historical detail."
               }
             }
           },
@@ -38395,7 +38510,9 @@ export default {
               }
             ],
             "qCode": "2(a)",
-            "marks": 8
+            "marks": 8,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Source Utility (8 marks): Evaluate both sources separately on the challenges of trench terrain and medical evacuation on the Western Fron…—combining source content, specific provenance (nature, origin, purpose), and own knowledge. Do not compare which source is more useful."
           },
           {
             "tariff": "4 marks",
@@ -38464,7 +38581,9 @@ export default {
                 },
                 "source_context": "Frank Hurley photographed this single-file duckboard track across flooded shell craters at Chateau Wood during Third Ypres in October 1917. Class Discussion: What would happen if a four-man stretcher team met advancing infantry coming the opposite way on this narrow track?"
               }
-            ]
+            ],
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (i) Study Source C. How could you follow up Source C to find out more about…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           },
           {
             "tariff": "4 marks",
@@ -38534,7 +38653,9 @@ export default {
                 },
                 "source_context": "Carved 30 feet beneath Arras in dry chalk quarries, Thompson’s Cave housed 700 beds, piped water, and electric operating theatres before shell damage severed its water supply in 1917. Class Discussion: Why could the British build a 700-bed underground hospital at Arras but never at Ypres?"
               }
-            ]
+            ],
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source D. How could you follow up Source D to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           }
         ]
       },
@@ -40142,26 +40263,25 @@ export default {
         "tariff": "Paper 1 Section A Full Practice • Q1 [6m] + Q2(a) [8m] + 2×Q2(b) [8m]",
         "questions": [
           {
-            "tariff": "6 marks",
-            "marks": 6,
-            "qCode": "1(a)–(c)",
-            "type": "features_6m",
-            "question": "1(a) Describe one feature of the methods used to prevent trench foot on the Western Front. [2 marks] 1(b) Describe one feature of the causes of trench fever among British troops. [2 marks] 1(c) Describe one feature of the ill health arising from the trench environment (including shell shock) on the Western Front. [2 marks]",
+            "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+            "marks": 4,
+            "qCode": "1(a)–(b)",
+            "type": "features_4m",
+            "inWorkbook": true,
+            "question": "1(a) Describe one feature of the problem of trench foot on the Western Front. [2 marks] 1(b) Describe one feature of the problem of trench fever on the Western Front. [2 marks]",
             "features": [
               {
                 "name": "Prevention of Trench Foot",
-                "answer": "One method used to prevent trench foot was rubbing whale oil onto soldiers’ feet, which formed a waterproof barrier against cold mud."
+                "answer": "One method used to prevent trench foot was rubbing whale oil onto soldiers’ feet, which formed a waterproof barrier against cold mud.",
+                "question": "1(a) Describe one feature of the methods used to prevent trench foot on the Western Front."
               },
               {
                 "name": "Causes of Trench Fever",
-                "answer": "One cause of trench fever was body lice living in uniform seams, which passed infection into the bloodstream when soldiers scratched their bites."
-              },
-              {
-                "name": "Shell Shock (NYDN)",
-                "answer": "One feature of shell shock was severe neurological symptoms caused by prolonged artillery bombardment, including violent tremors, speech loss, and inability to follow orders, initially recorded as NYDN (Not Yet Diagnosed, Nervous)."
+                "answer": "One cause of trench fever was body lice living in uniform seams, which passed infection into the bloodstream when soldiers scratched their bites.",
+                "question": "1(b) Describe one feature of the causes of trench fever among British troops."
               }
             ],
-            "model": "<p><strong>1(a) [2/2]:</strong> One method used to prevent trench foot was rubbing whale oil onto soldiers’ feet, which formed a waterproof barrier against cold mud.</p><p><strong>1(b) [2/2]:</strong> One cause of trench fever was body lice living in uniform seams, which passed infection into the bloodstream when soldiers scratched their bites.</p><p><strong>1(c) [2/2]:</strong> One feature of shell shock was severe neurological symptoms caused by prolonged artillery bombardment, including violent tremors, speech loss, and inability to follow orders, initially recorded as NYDN (Not Yet Diagnosed, Nervous).</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> Soldiers standing in freezing waterlogged trenches developed numb, swollen feet that sometimes turned gangrenous, so officers ordered daily foot inspections, dry socks, and whale oil rubbing.</p><p><strong>1(b) [2/2]:</strong> Body lice living in uniform seams passed infection into soldiers’ blood, causing high fevers and severe aches until steam delousing stations cut cases.</p>",
             "scaffolding": {
               "acronym": "Q1(a) [2m] + Q1(b) [2m] + Q1(c) [2m] • 1 Feature + 1 Specific Fact Each • 7m",
               "button_label": "Sentence Starters",
@@ -40174,27 +40294,65 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/6 Features Only (1+1+1)",
-                "score": "3 / 6 Marks",
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
                 "level": "1 Mark per Sub-Question (Feature Identified Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> Soldiers rubbed whale oil into their feet to prevent trench foot.</p><p><strong>1(b) [1/2]:</strong> Trench fever was spread by body lice in the trenches.</p><p><strong>1(c) [1/2]:</strong> Shell shock caused soldiers to suffer tremors and breakdown under shellfire.</p>",
-                "verdict": "AO1 (3/6 marks: 1m each). Correctly identifies one valid historical feature per part, but stops before adding the supporting Western Front factual detail needed for the second mark."
+                "text": "<p><strong>1(a) [1/2]:</strong> Trench foot caused painful swelling from standing in waterlogged mud.</p><p><strong>1(b) [1/2]:</strong> Trench fever spread through body lice in overcrowded dugouts.</p>",
+                "verdict": "AO1 (2/4 marks: 1m each). Identifies one valid feature per part without supporting factual detail."
               },
               "tier_4m": {
-                "title": "4/6 Partially Developed (2+1+1)",
-                "score": "4 / 6 Marks",
-                "level": "Full 2/2 on 1(a) + 1/2 on 1(b) & 1(c)",
-                "text": "<p><strong>1(a) [2/2]:</strong> One method used to prevent trench foot was rubbing whale oil onto soldiers’ feet, which formed a waterproof barrier against cold mud.</p><p><strong>1(b) [1/2]:</strong> Trench fever was spread by body lice in the trenches.</p><p><strong>1(c) [1/2]:</strong> Shell shock caused soldiers to suffer tremors and breakdown under shellfire.</p>",
-                "verdict": "AO1 (4/6 marks). Secures full 2/2 on 1(a) by backing the feature with a specific fact, while 1(b) and 1(c) still need one supporting historical detail each."
-              },
-              "tier_6m": {
-                "title": "6/6 Full Marks ★",
-                "score": "6 / 6 Marks",
-                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One method used to prevent trench foot was rubbing whale oil onto soldiers’ feet, which formed a waterproof barrier against cold mud.</p><p><strong>1(b) [2/2]:</strong> One cause of trench fever was body lice living in uniform seams, which passed infection into the bloodstream when soldiers scratched their bites.</p><p><strong>1(c) [2/2]:</strong> One feature of shell shock was severe neurological symptoms caused by prolonged artillery bombardment, including violent tremors, speech loss, and inability to follow orders, initially recorded as NYDN (Not Yet Diagnosed, Nervous).</p>",
-                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Full marks—every sub-question pairs one clear feature with one precise Western Front supporting detail.<br><br><strong>Alternative 2/2 answers you could use instead:</strong><br>• <strong>1(a):</strong> Officers carried out mandatory daily foot inspections and ordered soldiers to carry two pairs of dry socks to change every 24 hours.<br>• <strong>1(b):</strong> Overcrowded, unwashed dugouts allowed body lice (Pediculus humanus) to spread rapidly between men until steam delousing stations and Serbian barrels were introduced.<br>• <strong>1(c):</strong> Although early military authorities often dismissed sufferers as cowards, medical officers later treated severe cases with rest away from the front or specialist psychological care at hospitals such as Craiglockhart."
+                "text": "<p><strong>1(a) [2/2]:</strong> Soldiers standing in freezing waterlogged trenches developed numb, swollen feet that sometimes turned gangrenous, so officers ordered daily foot inspections, dry socks, and whale oil rubbing.</p><p><strong>1(b) [2/2]:</strong> Body lice living in uniform seams passed infection into soldiers’ blood, causing high fevers and severe aches until steam delousing stations cut cases.</p>",
+                "verdict": "AO1 (4/4 marks: 2m each across 1a and 1b). Each part pairs one clear feature with one precise supporting detail."
+              }
+            },
+            "examiner_tip": "Paper 1 Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of the problem of trench foot on the Western Front. plus one specific historical fact (around 55–70 words total)."
+          },
+          {
+            "tariff": "2 Marks (3 Mins)",
+            "marks": 2,
+            "qCode": "1(c)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "question": "1(a) Describe one feature of ill health arising from the trench environment on the Western Front. [2 marks]",
+            "features": [
+              {
+                "name": "Shell Shock (NYDN)",
+                "answer": "One feature of shell shock was severe neurological symptoms caused by prolonged artillery bombardment, including violent tremors, speech loss, and inability to follow orders, initially recorded as NYDN (Not Yet Diagnosed, Nervous)."
+              }
+            ],
+            "examiner_tip": "Give one specific illness linked to trench conditions (such as shell shock, dysentery, or exposure) and support it with one concrete symptom or official response.",
+            "model": "<p>One feature of trench ill health was shell shock, where relentless artillery fire caused tremors, speech loss, and panic, first recorded as NYDN before specialist rest centres like Craiglockhart treated sufferers.</p>",
+            "scaffolding": {
+              "acronym": "Q1(a) [2m] + Q1(b) [2m] + Q1(c) [2m] • 1 Feature + 1 Specific Fact Each • 7m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "1(a) One method used to prevent trench foot was... Specifically, ...",
+                "1(b) One cause of trench fever was... Specifically, ...",
+                "1(c) One feature of shell shock (NYDN) was... Specifically, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/2 Feature Only",
+                "score": "1 / 2 Marks",
+                "level": "Feature Identified Only",
+                "text": "<p>Shell shock caused trembling and breakdown among soldiers under prolonged artillery bombardment.</p>",
+                "verdict": "AO1 (1/2 marks). Identifies a valid feature without supporting historical detail."
+              },
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of trench ill health was shell shock, where relentless artillery fire caused tremors, speech loss, and panic, first recorded as NYDN before specialist rest centres like Craiglockhart treated sufferers.</p>",
+                "verdict": "AO1 (2/2 marks). Pairs one clear feature with one precise supporting historical detail."
               }
             }
           },
@@ -40274,7 +40432,9 @@ export default {
                 },
                 "source_context": "Official battalion standing orders from December 1915 requiring whale oil, dry socks, and officer-supervised foot inspections. Class Discussion: Why did the British Army make foot care a strict military order supervised by officers rather than leaving it to individual soldiers?"
               }
-            ]
+            ],
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Source Utility (8 marks): Evaluate both sources separately on the causes and prevention of trench illnesses on the Western Front? Explain…—combining source content, specific provenance (nature, origin, purpose), and own knowledge. Do not compare which source is more useful."
           },
           {
             "tariff": "4 marks",
@@ -40344,7 +40504,9 @@ export default {
                 },
                 "source_context": "In February 1918 the War Office Trench Fever Committee proved that body lice transmitted trench fever, which caused over 15% of all non-combat hospital admissions. Class Discussion: Why did it take almost four years of trench warfare to prove the link between body lice and trench fever?"
               }
-            ]
+            ],
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (i) Study Source C. How could you follow up Source C to find out more about…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           },
           {
             "tariff": "4 marks",
@@ -40414,7 +40576,9 @@ export default {
                 },
                 "source_context": "Clinical admission notes recording a 21-year-old private classified as NYDN after 48 hours of heavy bombardment near Sanctuary Wood. Class Discussion: Why did the army introduce the clinical label NYDN instead of immediately using the term \"shell shock\"?"
               }
-            ]
+            ],
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source D. How could you follow up Source D to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           }
         ]
       },
@@ -42032,11 +42196,12 @@ export default {
         "tariff": "Paper 1 Section A Full Practice • Q1 [6m] + Q2(a) [8m] + 2×Q2(b) [8m]",
         "questions": [
           {
-            "tariff": "6 marks",
-            "marks": 6,
-            "qCode": "1(a)–(c)",
-            "type": "features_6m",
-            "question": "1(a) Describe one feature of the effects of poison gas attacks on soldiers on the Western Front. [2 marks] 1(b) Describe one feature of the measures used to reduce head injuries on the Western Front. [2 marks] 1(c) Describe one feature of the causes of gas gangrene in battlefield wounds on the Western Front. [2 marks]",
+            "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+            "marks": 4,
+            "qCode": "1(a)–(b)",
+            "type": "features_4m",
+            "inWorkbook": true,
+            "question": "1(a) Describe one feature of the effects of gas attacks on soldiers on the Western Front. [2 marks] 1(b) Describe one feature of the measures used to reduce head injuries on the Western Front. [2 marks]",
             "features": [
               {
                 "name": "Effects of Poison Gas",
@@ -42045,13 +42210,9 @@ export default {
               {
                 "name": "Design of the Brodie Helmet",
                 "answer": "One feature of the Brodie helmet was its wide, shallow steel brim, designed to deflect falling shrapnel fragments away from the head and neck."
-              },
-              {
-                "name": "Causes of Gas Gangrene",
-                "answer": "One cause of gas gangrene was anaerobic Clostridium bacteria living in heavily manured Flanders farmland, carried deep into torn muscle on dirty scraps of uniform dragged in by jagged shell splinters."
               }
             ],
-            "model": "<p><strong>1(a) [2/2]:</strong> One effect of poison gas was internal suffocation, as chlorine gas reacted with moisture in the lungs and filled them with fluid.</p><p><strong>1(b) [2/2]:</strong> One feature of the Brodie helmet was its wide, shallow steel brim, designed to deflect falling shrapnel fragments away from the head and neck.</p><p><strong>1(c) [2/2]:</strong> One cause of gas gangrene was anaerobic Clostridium bacteria living in heavily manured Flanders farmland, carried deep into torn muscle on dirty scraps of uniform dragged in by jagged shell splinters.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> Chlorine gas filled soldiers’ lungs with fluid, causing agonising suffocation from 1915, while mustard gas in 1917 burned skin and caused temporary blindness.</p><p><strong>1(b) [2/2]:</strong> Issued from late 1915, the wide steel-brimmed Brodie helmet replaced soft cloth caps and deflected falling shell splinters, cutting fatal battlefield head wounds by around 80 per cent.</p>",
             "scaffolding": {
               "acronym": "Q1(a) [2m] + Q1(b) [2m] + Q1(c) [2m] • 1 Feature + 1 Specific Fact Each • 7m",
               "button_label": "Sentence Starters",
@@ -42064,27 +42225,66 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/6 Features Only (1+1+1)",
-                "score": "3 / 6 Marks",
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
                 "level": "1 Mark per Sub-Question (Feature Identified Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> Chlorine gas attacked soldiers’ lungs and caused suffocation.</p><p><strong>1(b) [1/2]:</strong> The Brodie helmet was made of steel to protect soldiers’ heads.</p><p><strong>1(c) [1/2]:</strong> Gas gangrene was caused by bacteria from muddy soil entering wounds.</p>",
-                "verdict": "AO1 (3/6 marks: 1m each). Correctly identifies one valid historical feature per part, but stops before adding the supporting Western Front factual detail needed for the second mark."
+                "text": "<p><strong>1(a) [1/2]:</strong> Poison gas burned soldiers’ lungs and caused severe choking.</p><p><strong>1(b) [1/2]:</strong> The steel Brodie helmet was issued to protect soldiers’ heads.</p>",
+                "verdict": "AO1 (2/4 marks: 1m each). Identifies one valid feature per part without supporting factual detail."
               },
               "tier_4m": {
-                "title": "4/6 Partially Developed (2+1+1)",
-                "score": "4 / 6 Marks",
-                "level": "Full 2/2 on 1(a) + 1/2 on 1(b) & 1(c)",
-                "text": "<p><strong>1(a) [2/2]:</strong> One effect of poison gas was internal suffocation, as chlorine gas reacted with moisture in the lungs and filled them with fluid.</p><p><strong>1(b) [1/2]:</strong> The Brodie helmet was made of steel to protect soldiers’ heads.</p><p><strong>1(c) [1/2]:</strong> Gas gangrene was caused by bacteria from muddy soil entering wounds.</p>",
-                "verdict": "AO1 (4/6 marks). Secures full 2/2 on 1(a) by backing the feature with a specific fact, while 1(b) and 1(c) still need one supporting historical detail each."
-              },
-              "tier_6m": {
-                "title": "6/6 Full Marks ★",
-                "score": "6 / 6 Marks",
-                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One effect of poison gas was internal suffocation, as chlorine gas reacted with moisture in the lungs and filled them with fluid.</p><p><strong>1(b) [2/2]:</strong> One feature of the Brodie helmet was its wide, shallow steel brim, designed to deflect falling shrapnel fragments away from the head and neck.</p><p><strong>1(c) [2/2]:</strong> One cause of gas gangrene was anaerobic Clostridium bacteria living in heavily manured Flanders farmland, carried deep into torn muscle on dirty scraps of uniform dragged in by jagged shell splinters.</p>",
-                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Full marks—every sub-question pairs one clear feature with one precise Western Front supporting detail.<br><br><strong>Alternative 2/2 answers you could use instead:</strong><br>• <strong>1(a):</strong> Mustard gas (introduced in July 1917) burned through clothing to cause painful external blisters, temporary blindness, and severe internal burns.<br>• <strong>1(b):</strong> Issued widely from late 1915 to replace soft cloth service caps, its steel shell cut fatal head wounds by around 80%.<br>• <strong>1(c):</strong> Because jagged high-explosive shell fragments created deep, airless pockets of dead muscle tissue, anaerobic bacilli multiplied rapidly and produced toxic gas."
+                "text": "<p><strong>1(a) [2/2]:</strong> Chlorine gas filled soldiers’ lungs with fluid, causing agonising suffocation from 1915, while mustard gas in 1917 burned skin and caused temporary blindness.</p><p><strong>1(b) [2/2]:</strong> Issued from late 1915, the wide steel-brimmed Brodie helmet replaced soft cloth caps and deflected falling shell splinters, cutting fatal battlefield head wounds by around 80 per cent.</p>",
+                "verdict": "AO1 (4/4 marks: 2m each across 1a and 1b). Each part pairs one clear feature with one precise supporting detail."
+              }
+            },
+            "examiner_tip": "Paper 1 Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of the effects of gas attacks on soldiers on the Western Front. plus one specific historical fact (around 55–70 words total)."
+          },
+          {
+            "tariff": "2 Marks (3 Mins)",
+            "marks": 2,
+            "qCode": "1(c)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "question": "1(a) Describe one feature of wound infection on the Western Front. [2 marks]",
+            "features": [
+              {
+                "name": "Causes of Gas Gangrene",
+                "answer": "One cause of gas gangrene was anaerobic Clostridium bacteria living in heavily manured Flanders farmland, carried deep into torn muscle on dirty scraps of uniform dragged in by jagged shell splinters.",
+                "question": "1(c) Describe one feature of the causes of gas gangrene in battlefield wounds on the Western Front."
+              }
+            ],
+            "examiner_tip": "Identify one feature of wound infection (such as gas gangrene or shrapnel contamination) and add a specific supporting fact about soil bacteria or torn uniform cloth.",
+            "model": "<p>One feature of wound infection was gas gangrene, caused when bacteria in heavily manured Flanders soil entered deep torn muscle on dirty scraps of uniform carried by jagged shell splinters.</p>",
+            "scaffolding": {
+              "acronym": "Q1(a) [2m] + Q1(b) [2m] + Q1(c) [2m] • 1 Feature + 1 Specific Fact Each • 7m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "1(a) One effect of poison gas attacks was... Specifically, ...",
+                "1(b) One feature of the design of the Brodie steel helmet was... Specifically, ...",
+                "1(c) One cause of gas gangrene in battlefield wounds was... Specifically, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/2 Feature Only",
+                "score": "1 / 2 Marks",
+                "level": "Feature Identified Only",
+                "text": "<p>Bacteria from muddy Flanders soil infected deep wounds caused by artillery shells.</p>",
+                "verdict": "AO1 (1/2 marks). Identifies a valid feature without supporting historical detail."
+              },
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of wound infection was gas gangrene, caused when bacteria in heavily manured Flanders soil entered deep torn muscle on dirty scraps of uniform carried by jagged shell splinters.</p>",
+                "verdict": "AO1 (2/2 marks). Pairs one clear feature with one precise supporting historical detail."
               }
             }
           },
@@ -42202,7 +42402,9 @@ export default {
               }
             ],
             "qCode": "2(a)",
-            "marks": 8
+            "marks": 8,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Source Utility (8 marks): Evaluate both sources separately on the impact of poison gas attacks and British anti-gas protection on the Wes…—combining source content, specific provenance (nature, origin, purpose), and own knowledge. Do not compare which source is more useful."
           },
           {
             "tariff": "4 marks",
@@ -42272,7 +42474,9 @@ export default {
                 },
                 "source_context": "Official RAMC surgical analysis explaining how manured Flanders soil and mud-caked uniform cloth seeded deep shrapnel wounds with anaerobic gas gangrene spores. Class Discussion: Why did pre-1914 aseptic theatre techniques fail to stop wounds arriving already infected with gas gangrene?"
               }
-            ]
+            ],
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (i) Study Source C. How could you follow up Source C to find out more about…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           },
           {
             "tariff": "4 marks",
@@ -42342,7 +42546,9 @@ export default {
                 },
                 "source_context": "Consulting surgeons reported to the War Office in 1916 that replacing soft cloth caps with Brodie steel helmets sharply cut fatal head injuries. Class Discussion: Why did hospitals actually see MORE surviving head-wound patients after the Brodie helmet was issued?"
               }
-            ]
+            ],
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source D. How could you follow up Source D to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           }
         ]
       },
@@ -44121,11 +44327,12 @@ export default {
         "tariff": "Paper 1 Section A Full Practice • Q1 [6m] + Q2(a) [8m] + 2×Q2(b) [8m]",
         "questions": [
           {
-            "tariff": "6 marks",
-            "marks": 6,
-            "qCode": "1(a)–(c)",
-            "type": "features_6m",
-            "question": "1(a) Describe one feature of a casualty clearing station on the Western Front. [2 marks] 1(b) Describe one feature of the work of the RAMC and nurses on the Western Front. [2 marks] 1(c) Describe one feature of transport in the chain of evacuation (including motor ambulances) on the Western Front. [2 marks]",
+            "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+            "marks": 4,
+            "qCode": "1(a)–(b)",
+            "type": "features_4m",
+            "inWorkbook": true,
+            "question": "1(a) Describe one feature of a casualty clearing station on the Western Front. [2 marks] 1(b) Describe one feature of the work of the RAMC and nurses on the Western Front. [2 marks]",
             "features": [
               {
                 "name": "CCS Triage System",
@@ -44134,13 +44341,9 @@ export default {
               {
                 "name": "Work of Nurses (QAIMNS & VADs)",
                 "answer": "One feature of the work of nurses such as QAIMNS sisters and VAD volunteers was providing round-the-clock ward care at Casualty Clearing Stations and Base Hospitals, dressing wounds, monitoring surgical shock, and tending patients on ambulance trains."
-              },
-              {
-                "name": "FANY Women Ambulance Drivers",
-                "answer": "One feature of the work of FANY volunteers was driving heavy motor ambulances along dark, shell-damaged roads without headlights to transport casualties from Casualty Clearing Stations and railheads to coastal Base Hospitals."
               }
             ],
-            "model": "<p><strong>1(a) [2/2]:</strong> One feature of the triage system at Casualty Clearing Stations was sorting casualties into three categories: walking wounded who could return to duty, urgent cases needing immediate surgery, and hopeless cases given pain relief such as morphine.</p><p><strong>1(b) [2/2]:</strong> One feature of the work of nurses such as QAIMNS sisters and VAD volunteers was providing round-the-clock ward care at Casualty Clearing Stations and Base Hospitals, dressing wounds, monitoring surgical shock, and tending patients on ambulance trains.</p><p><strong>1(c) [2/2]:</strong> One feature of the work of FANY volunteers was driving heavy motor ambulances along dark, shell-damaged roads without headlights to transport casualties from Casualty Clearing Stations and railheads to coastal Base Hospitals.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> Casualty Clearing Stations used a three-group triage system on arrival, separating walking wounded, urgent surgical cases, and hopeless cases given pain relief such as morphine.</p><p><strong>1(b) [2/2]:</strong> Trained QAIMNS sisters assisted in forward operating theatres while VAD volunteers dressed wounds, monitored shock, and nursed casualties aboard ambulance trains to Base Hospitals.</p>",
             "scaffolding": {
               "acronym": "Q1(a) [2m] + Q1(b) [2m] + Q1(c) [2m] • 1 Feature + 1 Specific Fact Each • 7m",
               "button_label": "Sentence Starters",
@@ -44153,27 +44356,66 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/6 Features Only (1+1+1)",
-                "score": "3 / 6 Marks",
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
                 "level": "1 Mark per Sub-Question (Feature Identified Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> Triage sorted wounded soldiers into three groups based on how badly they were hurt.</p><p><strong>1(b) [1/2]:</strong> QAIMNS and VAD nurses cared for wounded soldiers in hospitals behind the lines.</p><p><strong>1(c) [1/2]:</strong> FANY volunteers drove motor ambulances carrying wounded soldiers in France.</p>",
-                "verdict": "AO1 (3/6 marks: 1m each). Correctly identifies one valid historical feature per part, but stops before adding the supporting Western Front factual detail needed for the second mark."
+                "text": "<p><strong>1(a) [1/2]:</strong> Casualty Clearing Stations sorted incoming wounded soldiers using triage.</p><p><strong>1(b) [1/2]:</strong> Nurses cared for wounded men behind the front line.</p>",
+                "verdict": "AO1 (2/4 marks: 1m each). Identifies one valid feature per part without supporting factual detail."
               },
               "tier_4m": {
-                "title": "4/6 Partially Developed (2+1+1)",
-                "score": "4 / 6 Marks",
-                "level": "Full 2/2 on 1(a) + 1/2 on 1(b) & 1(c)",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of the triage system at Casualty Clearing Stations was sorting casualties into three categories: walking wounded who could return to duty, urgent cases needing immediate surgery, and hopeless cases given pain relief such as morphine.</p><p><strong>1(b) [1/2]:</strong> QAIMNS and VAD nurses cared for wounded soldiers in hospitals behind the lines.</p><p><strong>1(c) [1/2]:</strong> FANY volunteers drove motor ambulances carrying wounded soldiers in France.</p>",
-                "verdict": "AO1 (4/6 marks). Secures full 2/2 on 1(a) by backing the feature with a specific fact, while 1(b) and 1(c) still need one supporting historical detail each."
-              },
-              "tier_6m": {
-                "title": "6/6 Full Marks ★",
-                "score": "6 / 6 Marks",
-                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of the triage system at Casualty Clearing Stations was sorting casualties into three categories: walking wounded who could return to duty, urgent cases needing immediate surgery, and hopeless cases given pain relief such as morphine.</p><p><strong>1(b) [2/2]:</strong> One feature of the work of nurses such as QAIMNS sisters and VAD volunteers was providing round-the-clock ward care at Casualty Clearing Stations and Base Hospitals, dressing wounds, monitoring surgical shock, and tending patients on ambulance trains.</p><p><strong>1(c) [2/2]:</strong> One feature of the work of FANY volunteers was driving heavy motor ambulances along dark, shell-damaged roads without headlights to transport casualties from Casualty Clearing Stations and railheads to coastal Base Hospitals.</p>",
-                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Full marks—every sub-question pairs one clear feature with one precise Western Front supporting detail.<br><br><strong>Alternative 2/2 answers you could use instead:</strong><br>• <strong>1(a):</strong> Triage was carried out in the reception marquee immediately upon ambulance arrival so surgeons prioritised men whose lives could be saved by rapid abdominal or limb surgery.<br>• <strong>1(b):</strong> Trained QAIMNS military nursing sisters assisted directly in CCS operating theatres near the front, whereas VAD volunteers often handled cleaning, feeding, and basic wound dressing.<br>• <strong>1(c):</strong> Although initially rejected by the British Army, FANY proved their worth working with Belgian and French forces before taking over British ambulance convoys around Calais in 1916 and running mobile bath and cinema units."
+                "text": "<p><strong>1(a) [2/2]:</strong> Casualty Clearing Stations used a three-group triage system on arrival, separating walking wounded, urgent surgical cases, and hopeless cases given pain relief such as morphine.</p><p><strong>1(b) [2/2]:</strong> Trained QAIMNS sisters assisted in forward operating theatres while VAD volunteers dressed wounds, monitored shock, and nursed casualties aboard ambulance trains to Base Hospitals.</p>",
+                "verdict": "AO1 (4/4 marks: 2m each across 1a and 1b). Each part pairs one clear feature with one precise supporting detail."
+              }
+            },
+            "examiner_tip": "Paper 1 Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of a casualty clearing station on the Western Front. plus one specific historical fact (around 55–70 words total)."
+          },
+          {
+            "tariff": "2 Marks (3 Mins)",
+            "marks": 2,
+            "qCode": "1(c)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "question": "1(a) Describe one feature of transport in the chain of evacuation on the Western Front. [2 marks]",
+            "features": [
+              {
+                "name": "FANY Women Ambulance Drivers",
+                "answer": "One feature of the work of FANY volunteers was driving heavy motor ambulances along dark, shell-damaged roads without headlights to transport casualties from Casualty Clearing Stations and railheads to coastal Base Hospitals.",
+                "question": "1(c) Describe one feature of transport in the chain of evacuation (including motor ambulances) on the Western Front."
+              }
+            ],
+            "examiner_tip": "Describe one specific transport stage or unit (e.g. stretcher-bearers, FANY motor ambulances, canal barges, or ambulance trains) with one supporting detail.",
+            "model": "<p>One feature of evacuation transport was FANY women volunteers driving heavy motor ambulances along dark, cratered roads without headlights to carry wounded men from Casualty Clearing Stations to Base Hospitals.</p>",
+            "scaffolding": {
+              "acronym": "Q1(a) [2m] + Q1(b) [2m] + Q1(c) [2m] • 1 Feature + 1 Specific Fact Each • 7m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "1(a) One feature of the triage system at Casualty Clearing Stations was... Specifically, ...",
+                "1(b) One feature of the work of QAIMNS or VAD nurses was... Specifically, ...",
+                "1(c) One feature of the role played by FANY women ambulance drivers was... Specifically, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/2 Feature Only",
+                "score": "1 / 2 Marks",
+                "level": "Feature Identified Only",
+                "text": "<p>Volunteer drivers drove motor ambulances carrying casualties from the front.</p>",
+                "verdict": "AO1 (1/2 marks). Identifies a valid feature without supporting historical detail."
+              },
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of evacuation transport was FANY women volunteers driving heavy motor ambulances along dark, cratered roads without headlights to carry wounded men from Casualty Clearing Stations to Base Hospitals.</p>",
+                "verdict": "AO1 (2/2 marks). Pairs one clear feature with one precise supporting historical detail."
               }
             }
           },
@@ -44261,7 +44503,9 @@ export default {
                 },
                 "source_context": "Captain J. C. Dunn describes running an RAP in a collapsed dugout 200 yards behind the line, focused on tourniquets, dressings, anti-tetanus serum, and morphine rather than surgery. Class Discussion: Why would attempting surgery inside an RAP actually have cost more lives than rapid triage?"
               }
-            ]
+            ],
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Source Utility (8 marks): Evaluate both sources separately on the work of stretcher bearers and aid posts in the chain of evacuation? Exp…—combining source content, specific provenance (nature, origin, purpose), and own knowledge. Do not compare which source is more useful."
           },
           {
             "tariff": "4 marks",
@@ -44331,7 +44575,9 @@ export default {
                 },
                 "source_context": "A QAIMNS Surgical Sister at Remy Siding CCS describes three-stream triage sorting urgent abdominal, chest, and compound-fracture wounds straight into warmed resuscitation wards and operating theatres. Class Discussion: Why were Casualty Clearing Stations expanded into major surgical centres by 1917 instead of acting merely as transit tents?"
               }
-            ]
+            ],
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (i) Study Source C. How could you follow up Source C to find out more about…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           },
           {
             "tariff": "4 marks",
@@ -44399,7 +44645,9 @@ export default {
                 },
                 "source_context": "Memoir of a FANY driver in Calais describing how women ambulance drivers overcame initial War Office resistance and drove heavy ambulances at night without headlights. Class Discussion: Why did the British military authorities change their minds and accept FANY motor ambulance convoys by 1916?"
               }
-            ]
+            ],
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source D. How could you follow up Source D to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           }
         ]
       },
@@ -46027,11 +46275,12 @@ export default {
         "tariff": "Paper 1 Section A Full Practice • Q1 [6m] + Q2(a) [8m] + 2×Q2(b) [8m]",
         "questions": [
           {
-            "tariff": "6 marks",
-            "marks": 6,
-            "qCode": "1(a)–(c)",
-            "type": "features_6m",
-            "question": "1(a) Describe one feature of the Thomas splint used on the Western Front. [2 marks] 1(b) Describe one feature of new techniques in the treatment of wounds and infection on the Western Front. [2 marks] 1(c) Describe one feature of the mobile x-ray units used on the Western Front. [2 marks]",
+            "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+            "marks": 4,
+            "qCode": "1(a)–(b)",
+            "type": "features_4m",
+            "inWorkbook": true,
+            "question": "1(a) Describe one feature of the Thomas splint used on the Western Front. [2 marks] 1(b) Describe one feature of new techniques in the treatment of wounds and infection on the Western Front. [2 marks]",
             "features": [
               {
                 "name": "The Thomas Splint",
@@ -46040,13 +46289,9 @@ export default {
               {
                 "name": "The Carrel-Dakin Method",
                 "answer": "One feature of the Carrel-Dakin method was flushing deep wounds through thin rubber tubes, using sterilised sodium hypochlorite to kill gas gangrene bacteria."
-              },
-              {
-                "name": "Mobile X-Ray Units",
-                "answer": "One feature of mobile X-ray units was that petrol-engine dynamos inside adapted lorries powered portable X-ray tubes near Casualty Clearing Stations, helping surgeons locate hidden shrapnel before operating."
               }
             ],
-            "model": "<p><strong>1(a) [2/2]:</strong> One feature of the Thomas Splint was its rigid metal frame, which pulled a broken thigh bone straight so sharp bone ends could not sever the femoral artery.</p><p><strong>1(b) [2/2]:</strong> One feature of the Carrel-Dakin method was flushing deep wounds through thin rubber tubes, using sterilised sodium hypochlorite to kill gas gangrene bacteria.</p><p><strong>1(c) [2/2]:</strong> One feature of mobile X-ray units was that petrol-engine dynamos inside adapted lorries powered portable X-ray tubes near Casualty Clearing Stations, helping surgeons locate hidden shrapnel before operating.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> Robert Jones’s Thomas splint pulled broken thigh bones rigid with a metal frame so sharp bone ends would not sever the femoral artery, cutting death rates from 80% to under 20%.</p><p><strong>1(b) [2/2]:</strong> After excising dead tissue, surgeons used thin rubber tubes in the Carrel-Dakin method to flush freshly prepared sodium hypochlorite through deep wounds and destroy gas gangrene bacteria.</p>",
             "scaffolding": {
               "acronym": "Q1(a) [2m] + Q1(b) [2m] + Q1(c) [2m] • 1 Feature + 1 Specific Fact Each • 7m",
               "button_label": "Sentence Starters",
@@ -46059,34 +46304,72 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/6 Features Only (1+1+1)",
-                "score": "3 / 6 Marks",
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
                 "level": "1 Mark per Sub-Question (Feature Identified Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> The Thomas Splint was a metal frame used to hold broken legs still.</p><p><strong>1(b) [1/2]:</strong> The Carrel-Dakin method used a chemical liquid to clean infected wounds.</p><p><strong>1(c) [1/2]:</strong> Mobile X-ray vans brought X-ray machines closer to the front line.</p>",
-                "verdict": "AO1 (3/6 marks: 1m each). Correctly identifies one valid historical feature per part, but stops before adding the supporting Western Front factual detail needed for the second mark."
+                "text": "<p><strong>1(a) [1/2]:</strong> The Thomas splint was a rigid metal frame for broken legs.</p><p><strong>1(b) [1/2]:</strong> The Carrel-Dakin method flushed infected wounds with chemical fluid.</p>",
+                "verdict": "AO1 (2/4 marks: 1m each). Identifies one valid feature per part without supporting factual detail."
               },
               "tier_4m": {
-                "title": "4/6 Partially Developed (2+1+1)",
-                "score": "4 / 6 Marks",
-                "level": "Full 2/2 on 1(a) + 1/2 on 1(b) & 1(c)",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of the Thomas Splint was its rigid metal frame, which pulled a broken thigh bone straight so sharp bone ends could not sever the femoral artery.</p><p><strong>1(b) [1/2]:</strong> The Carrel-Dakin method used a chemical liquid to clean infected wounds.</p><p><strong>1(c) [1/2]:</strong> Mobile X-ray vans brought X-ray machines closer to the front line.</p>",
-                "verdict": "AO1 (4/6 marks). Secures full 2/2 on 1(a) by backing the feature with a specific fact, while 1(b) and 1(c) still need one supporting historical detail each."
-              },
-              "tier_6m": {
-                "title": "6/6 Full Marks ★",
-                "score": "6 / 6 Marks",
-                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of the Thomas Splint was its rigid metal frame, which pulled a broken thigh bone straight so sharp bone ends could not sever the femoral artery.</p><p><strong>1(b) [2/2]:</strong> One feature of the Carrel-Dakin method was flushing deep wounds through thin rubber tubes, using sterilised sodium hypochlorite to kill gas gangrene bacteria.</p><p><strong>1(c) [2/2]:</strong> One feature of mobile X-ray units was that petrol-engine dynamos inside adapted lorries powered portable X-ray tubes near Casualty Clearing Stations, helping surgeons locate hidden shrapnel before operating.</p>",
-                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Full marks—every sub-question pairs one clear feature with one precise Western Front supporting detail.<br><br><strong>Alternative 2/2 answers you could use instead:</strong><br>• <strong>1(a):</strong> Introduced across British field ambulances from December 1915 by Robert Jones, it cut the death rate from compound femur fractures from 80% to under 20%.<br>• <strong>1(b):</strong> Because the solution lost strength after six hours, it had to be freshly prepared on site and pumped continuously after dead tissue had been cut away.<br>• <strong>1(c):</strong> Although the British sector operated six mobile X-ray lorries, fragile glass vacuum tubes overheated quickly and X-rays could not detect buried cloth fragments."
+                "text": "<p><strong>1(a) [2/2]:</strong> Robert Jones’s Thomas splint pulled broken thigh bones rigid with a metal frame so sharp bone ends would not sever the femoral artery, cutting death rates from 80% to under 20%.</p><p><strong>1(b) [2/2]:</strong> After excising dead tissue, surgeons used thin rubber tubes in the Carrel-Dakin method to flush freshly prepared sodium hypochlorite through deep wounds and destroy gas gangrene bacteria.</p>",
+                "verdict": "AO1 (4/4 marks: 2m each across 1a and 1b). Each part pairs one clear feature with one precise supporting detail."
+              }
+            },
+            "examiner_tip": "Paper 1 Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of the Thomas splint used on the Western Front. plus one specific historical fact (around 55–70 words total)."
+          },
+          {
+            "tariff": "2 Marks (3 Mins)",
+            "marks": 2,
+            "qCode": "1(c)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "question": "1(a) Describe one feature of the mobile x-ray units used on the Western Front. [2 marks]",
+            "features": [
+              {
+                "name": "Mobile X-Ray Units",
+                "answer": "One feature of mobile X-ray units was that petrol-engine dynamos inside adapted lorries powered portable X-ray tubes near Casualty Clearing Stations, helping surgeons locate hidden shrapnel before operating."
+              }
+            ],
+            "examiner_tip": "Explain one practical feature of mobile X-ray lorries near Casualty Clearing Stations and include a supporting detail about how they worked or their limits.",
+            "model": "<p>One feature of mobile X-ray units was using petrol-engine dynamos inside adapted lorries to power X-ray tubes near Casualty Clearing Stations, helping surgeons pinpoint buried shrapnel before operating.</p>",
+            "scaffolding": {
+              "acronym": "Q1(a) [2m] + Q1(b) [2m] + Q1(c) [2m] • 1 Feature + 1 Specific Fact Each • 7m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "1(a) One feature of the Thomas Splint was... Specifically, ...",
+                "1(b) One feature of the Carrel-Dakin method was... Specifically, ...",
+                "1(c) One feature of mobile X-ray units was... Specifically, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/2 Feature Only",
+                "score": "1 / 2 Marks",
+                "level": "Feature Identified Only",
+                "text": "<p>Adapted lorries brought portable X-ray machines closer to the front line.</p>",
+                "verdict": "AO1 (1/2 marks). Identifies a valid feature without supporting historical detail."
+              },
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of mobile X-ray units was using petrol-engine dynamos inside adapted lorries to power X-ray tubes near Casualty Clearing Stations, helping surgeons pinpoint buried shrapnel before operating.</p>",
+                "verdict": "AO1 (2/2 marks). Pairs one clear feature with one precise supporting historical detail."
               }
             }
           },
           {
             "tariff": "8 marks",
             "type": "utility_8m",
-            "question": "Study Sources A and B. How useful are Sources A and B for an enquiry into the methods used to treat wounded soldiers with fractured limbs on the Western Front? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
+            "question": "Study Sources A and B. How useful are Sources A and B for an enquiry into the treatment of wounds and fractured limbs using the Thomas splint on the Western Front? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
             "sourceBadge": "SOURCES A & B",
             "sourceSubtitle": "RAMC Surgical Training Manual Diagram (c.1916) + Sir Robert Jones Official Report (1917)",
             "provenanceClue": "Evaluate BOTH sources: compare the clean RAMC surgical training diagram showing how the Thomas Splint applied mechanical traction (Source A, c.1916) with Sir Robert Jones’s official 1917 orthopaedic report on femur fracture mortality rates (Source B).",
@@ -46189,7 +46472,10 @@ export default {
               }
             ],
             "qCode": "2(a)",
-            "marks": 8
+            "marks": 8,
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Source Utility (8 marks): Evaluate both sources separately on the methods used to treat wounded soldiers with fractured limbs on the West…—combining source content, specific provenance (nature, origin, purpose), and own knowledge. Do not compare which source is more useful.",
+            "title": "Study Sources A and B. How useful are Sources A and B for an enquiry into the methods used to treat wounded soldiers with fractured limbs on the Western Front? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]"
           },
           {
             "tariff": "4 marks",
@@ -46258,7 +46544,9 @@ export default {
                 },
                 "source_context": "Photograph of a wartime Voiture Radiologique mobile X-ray vehicle marked with a Red Cross and \"RADIOLOGIE\", carrying a portable darkroom and dynamo-powered X-ray equipment. Class Discussion: Why was bringing X-ray vans directly to Casualty Clearing Stations a major advance over waiting until patients reached Base Hospitals?"
               }
-            ]
+            ],
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (i) Study Source C. How could you follow up Source C to find out more about…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           },
           {
             "tariff": "4 marks",
@@ -46328,7 +46616,9 @@ export default {
                 },
                 "source_context": "Carrel and Dakin explain why traditional carbolic acid failed in deep battlefield wounds and set out their two-stage debridement and continuous sodium hypochlorite irrigation method. Class Discussion: Why might a paper written by the inventors themselves need cross-checking against independent hospital records?"
               }
-            ]
+            ],
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source D. How could you follow up Source D to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           }
         ]
       },
@@ -47989,11 +48279,12 @@ export default {
         "tariff": "Paper 1 Section A Full Practice • Q1 [6m] + Q2(a) [8m] + 2×Q2(b) [8m]",
         "questions": [
           {
-            "tariff": "6 marks",
-            "marks": 6,
-            "qCode": "1(a)–(c)",
-            "type": "features_6m",
-            "question": "1(a) Describe one feature of new surgical techniques in treating head injuries on the Western Front. [2 marks] 1(b) Describe one feature of experiments in surgery and medicine for facial injuries on the Western Front. [2 marks] 1(c) Describe one feature of the creation of a blood bank for the Battle of Cambrai (1917). [2 marks]",
+            "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+            "marks": 4,
+            "qCode": "1(a)–(b)",
+            "type": "features_4m",
+            "inWorkbook": true,
+            "question": "1(a) Describe one feature of new surgical techniques in treating head injuries on the Western Front. [2 marks] 1(b) Describe one feature of experiments in surgery and medicine for facial injuries on the Western Front. [2 marks]",
             "features": [
               {
                 "name": "Harvey Cushing’s Head Surgery",
@@ -48002,13 +48293,9 @@ export default {
               {
                 "name": "Harold Gillies’s Plastic Surgery",
                 "answer": "One feature of Harold Gillies’s facial surgery was the tubed pedicle graft, which kept a flap of skin attached to its own blood supply while rebuilding jaws or noses."
-              },
-              {
-                "name": "Cambrai Blood Bank & Blood Storage (1917)",
-                "answer": "One feature of Captain Oswald Robertson’s blood bank at the Battle of Cambrai (1917) was storing 22 units of universal Group O blood mixed with sodium citrate and glucose in insulated ice chests, keeping blood ready to transfuse for up to 28 days."
               }
             ],
-            "model": "<p><strong>1(a) [2/2]:</strong> One feature of Harvey Cushing’s brain surgery was using an electromagnet, which gently drew deep metal shrapnel fragments out of fragile brain tissue.</p><p><strong>1(b) [2/2]:</strong> One feature of Harold Gillies’s facial surgery was the tubed pedicle graft, which kept a flap of skin attached to its own blood supply while rebuilding jaws or noses.</p><p><strong>1(c) [2/2]:</strong> One feature of Captain Oswald Robertson’s blood bank at the Battle of Cambrai (1917) was storing 22 units of universal Group O blood mixed with sodium citrate and glucose in insulated ice chests, keeping blood ready to transfuse for up to 28 days.</p>",
+            "model": "<p><strong>1(a) [2/2]:</strong> Surgeon Harvey Cushing extracted metal fragments gently from fragile brain tissue using electromagnets and operated under local anaesthetic to prevent fatal brain swelling.</p><p><strong>1(b) [2/2]:</strong> At Queen’s Hospital in Sidcup from 1917, Harold Gillies pioneered tubed pedicle grafts that kept skin attached to its blood supply while rebuilding shattered jaws and noses.</p>",
             "scaffolding": {
               "acronym": "Q1(a) [2m] + Q1(b) [2m] + Q1(c) [2m] • 1 Feature + 1 Specific Fact Each • 7m",
               "button_label": "Sentence Starters",
@@ -48021,27 +48308,65 @@ export default {
               ]
             },
             "model_tiers": {
-              "tier_3m": {
-                "title": "3/6 Features Only (1+1+1)",
-                "score": "3 / 6 Marks",
+              "tier_2m": {
+                "title": "2/4 Features Only (1+1)",
+                "score": "2 / 4 Marks",
                 "level": "1 Mark per Sub-Question (Feature Identified Only)",
-                "text": "<p><strong>1(a) [1/2]:</strong> Harvey Cushing used an electromagnet to remove shrapnel from the brain.</p><p><strong>1(b) [1/2]:</strong> Harold Gillies developed the tubed pedicle skin graft at Queen’s Hospital, Sidcup.</p><p><strong>1(c) [1/2]:</strong> Oswald Robertson stored universal Group O blood on ice at the Battle of Cambrai in 1917.</p>",
-                "verdict": "AO1 (3/6 marks: 1m each). Correctly identifies one valid historical feature per part, but stops before adding the supporting Western Front factual detail needed for the second mark."
+                "text": "<p><strong>1(a) [1/2]:</strong> Harvey Cushing used an electromagnet to remove brain shrapnel.</p><p><strong>1(b) [1/2]:</strong> Harold Gillies developed pedicle skin grafts for facial wounds.</p>",
+                "verdict": "AO1 (2/4 marks: 1m each). Identifies one valid feature per part without supporting factual detail."
               },
               "tier_4m": {
-                "title": "4/6 Partially Developed (2+1+1)",
-                "score": "4 / 6 Marks",
-                "level": "Full 2/2 on 1(a) + 1/2 on 1(b) & 1(c)",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of Harvey Cushing’s brain surgery was using an electromagnet, which gently drew deep metal shrapnel fragments out of fragile brain tissue.</p><p><strong>1(b) [1/2]:</strong> Harold Gillies developed the tubed pedicle skin graft at Queen’s Hospital, Sidcup.</p><p><strong>1(c) [1/2]:</strong> Oswald Robertson stored universal Group O blood on ice at the Battle of Cambrai in 1917.</p>",
-                "verdict": "AO1 (4/6 marks). Secures full 2/2 on 1(a) by backing the feature with a specific fact, while 1(b) and 1(c) still need one supporting historical detail each."
-              },
-              "tier_6m": {
-                "title": "6/6 Full Marks ★",
-                "score": "6 / 6 Marks",
-                "level": "Edexcel Full Marks (2+2+2 • 1 Feature + 1 Fact Each)",
+                "title": "4/4 Full Marks ★",
+                "score": "4 / 4 Marks",
+                "level": "Edexcel Full Marks (2+2 • 1 Feature + 1 Fact Each)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p><strong>1(a) [2/2]:</strong> One feature of Harvey Cushing’s brain surgery was using an electromagnet, which gently drew deep metal shrapnel fragments out of fragile brain tissue.</p><p><strong>1(b) [2/2]:</strong> One feature of Harold Gillies’s facial surgery was the tubed pedicle graft, which kept a flap of skin attached to its own blood supply while rebuilding jaws or noses.</p><p><strong>1(c) [2/2]:</strong> One feature of Captain Oswald Robertson’s blood bank at the Battle of Cambrai (1917) was storing 22 units of universal Group O blood mixed with sodium citrate and glucose in insulated ice chests, keeping blood ready to transfuse for up to 28 days.</p>",
-                "verdict": "AO1 (6/6 marks: 2m each across 1a, 1b, and 1c). Full marks—every sub-question pairs one clear feature with one precise Western Front supporting detail.<br><br><strong>Alternative 2/2 answers you could use instead:</strong><br>• <strong>1(a):</strong> Cushing operated under local anaesthetic instead of general anaesthetic, preventing dangerous brain swelling and sharply cutting mortality in head-wound operations.<br>• <strong>1(b):</strong> Opened in 1917, Queen’s Hospital at Sidcup treated over 5,000 facial-injury patients with dedicated dentists, sculptors, and surgeons performing multi-stage reconstruction.<br>• <strong>1(c):</strong> Because the blood had been collected in advance from healthy donors and treated with citrate-glucose (Rous & Turner, 1916), surgeons could treat severely shocked casualties immediately without waiting for a live donor beside the operating table."
+                "text": "<p><strong>1(a) [2/2]:</strong> Surgeon Harvey Cushing extracted metal fragments gently from fragile brain tissue using electromagnets and operated under local anaesthetic to prevent fatal brain swelling.</p><p><strong>1(b) [2/2]:</strong> At Queen’s Hospital in Sidcup from 1917, Harold Gillies pioneered tubed pedicle grafts that kept skin attached to its blood supply while rebuilding shattered jaws and noses.</p>",
+                "verdict": "AO1 (4/4 marks: 2m each across 1a and 1b). Each part pairs one clear feature with one precise supporting detail."
+              }
+            },
+            "examiner_tip": "Paper 1 Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of new surgical techniques in treating head injuries on the Western Front. plus one specific historical fact (around 55–70 words total)."
+          },
+          {
+            "tariff": "2 Marks (3 Mins)",
+            "marks": 2,
+            "qCode": "1(c)",
+            "type": "feature_2m",
+            "inWorkbook": true,
+            "question": "1(a) Describe one feature of the creation of a blood bank for the Battle of Cambrai (1917). [2 marks]",
+            "features": [
+              {
+                "name": "Cambrai Blood Bank & Blood Storage (1917)",
+                "answer": "One feature of Captain Oswald Robertson’s blood bank at the Battle of Cambrai (1917) was storing 22 units of universal Group O blood mixed with sodium citrate and glucose in insulated ice chests, keeping blood ready to transfuse for up to 28 days."
+              }
+            ],
+            "examiner_tip": "Name Oswald Robertson’s storage innovation at Cambrai (1917) and support it with one fact about sodium citrate, glucose, ice chests, or 28-day storage.",
+            "model": "<p>One feature of Oswald Robertson’s 1917 Cambrai blood bank was storing 22 units of universal Group O blood in citrate-glucose solution inside insulated ice chests for up to 28 days.</p>",
+            "scaffolding": {
+              "acronym": "Q1(a) [2m] + Q1(b) [2m] + Q1(c) [2m] • 1 Feature + 1 Specific Fact Each • 7m",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "1(a) One feature of Harvey Cushing’s head surgery was... Specifically, ...",
+                "1(b) One feature of Harold Gillies’s methods at Sidcup was... Specifically, ...",
+                "1(c) One feature of blood storage at the Battle of Cambrai (1917) was... Specifically, ..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/2 Feature Only",
+                "score": "1 / 2 Marks",
+                "level": "Feature Identified Only",
+                "text": "<p>Oswald Robertson stored universal Group O blood on ice before the Battle of Cambrai.</p>",
+                "verdict": "AO1 (1/2 marks). Identifies a valid feature without supporting historical detail."
+              },
+              "tier_2m": {
+                "title": "2/2 Full Marks ★",
+                "score": "2 / 2 Marks",
+                "level": "Edexcel Full Marks (1 Feature + 1 Fact)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>One feature of Oswald Robertson’s 1917 Cambrai blood bank was storing 22 units of universal Group O blood in citrate-glucose solution inside insulated ice chests for up to 28 days.</p>",
+                "verdict": "AO1 (2/2 marks). Pairs one clear feature with one precise supporting historical detail."
               }
             }
           },
@@ -48121,7 +48446,9 @@ export default {
                 },
                 "source_context": "Captain Oswald Robertson’s June 1918 BMJ report detailing the first wartime blood depot at Cambrai (Nov 1917), storing 22 units of universal Group O blood in citrate-dextrose ice chests. Class Discussion: Why was collecting blood in advance before an offensive a turning point compared with direct donor-to-patient transfusions?"
               }
-            ]
+            ],
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Source Utility (8 marks): Evaluate both sources separately on the development of blood transfusions and blood storage on the Western Fron…—combining source content, specific provenance (nature, origin, purpose), and own knowledge. Do not compare which source is more useful."
           },
           {
             "tariff": "4 marks",
@@ -48191,7 +48518,9 @@ export default {
                 },
                 "source_context": "Major Harvey Cushing’s Passchendaele journal describes replacing rough surgical probing with electromagnets and local anaesthetic at CCS No. 46. Class Discussion: Why was local anaesthetic safer than general anaesthetic like chloroform or ether when operating on a damaged brain?"
               }
-            ]
+            ],
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (i) Study Source C. How could you follow up Source C to find out more about…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           },
           {
             "tariff": "4 marks",
@@ -48261,7 +48590,9 @@ export default {
                 },
                 "source_context": "Sir Harold Gillies describes opening Queen’s Hospital, Sidcup in 1917 and pioneering the tubed pedicle skin graft to rebuild faces shattered by bullets, shrapnel, and gas. Class Discussion: Why did facial reconstruction require surgeons, dentists, and artists working together rather than a single surgeon operating alone?"
               }
-            ]
+            ],
+            "inWorkbook": true,
+            "examiner_tip": "Paper 1 Q2(b) (4 marks): Pick a concrete detail from the source on (ii) Study Source D. How could you follow up Source D to find out more abou…, write a focused question that stays inside the period, select a matching archive record type, and explain how it helps answer that question."
           }
         ]
       },

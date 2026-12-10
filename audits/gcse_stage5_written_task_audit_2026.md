@@ -1,0 +1,414 @@
+# GCSE Stage-5 Written Task Audit Report (2026)
+
+- **Scope:** All **28 active GCSE units** (1395 lesson questions) + **Mock Exam Banks** (594 extra questions)
+- **Mode:** Strictly Read-Only Diagnostic (zero edits to `data/`, `src/`, `public/`, or PDFs)
+
+## 1. Executive Summary
+
+- **Schema Split (`ARRAY` vs `OBJECT`):** **5 units** use `ARRAY` (`maos_china`, `aqa_health_people`, `aqa_elizabethan_england`, `aqa_norman_england`, `aqa_power_people`), while **23 units** use `OBJECT`. This breaks `src/keyword_search.js` (ARRAY-only) and `src/infographic_viewer.js` (OBJECT-only).
+- **Dual Stage-5 Renderers:** **4 OCR units** run on `ancient_lesson_renderer.js` (missing timers, Projector Mode, scaffolding drawers, and tiered model tabs), while **24 Edexcel/AQA units** run on the 3,217-line `lesson_renderer_exam_section.js`.
+- **Legacy Double-Renderer (`lesson.tasks`):** **3 units** (`richard_and_john`, `russia_soviet_union`, `maos_china`) also carry `lesson.tasks`, triggering a second post-exam section.
+- **Missing Pupil Scaffolding:** **0 units** lack full `scaffolding` coverage: .
+- **Missing Examiner Tips:** **0 units** lack full `examiner_tip` coverage: .
+- **Hardcoded Workbook Badge Fallback:** **0 units** omit explicit `inWorkbook` flags: .
+- **Tariff / Command-Stem / SPaG Drift:** **0 units** have explicit tariff, SPaG, or legacy-stem flags; **0 units** are missing at least one official paper question family in `lesson.exam_practice`.
+- **Upgraded Outward Spec-Lock (Lowercase Loophole Closed):**
+  - Capitalised off-spec terms: **1 units**
+  - Off-spec parenthetical sub-constraints (e.g. `(including shell shock)`): **0 units**
+  - Lowercase off-spec historical noun phrases: **27 units**
+  - Over-narrowed sub-focus stems: **1 units**
+
+## 2. Cross-Board Uniformity Matrix
+
+| Unit ID | Code | Renderer | Shape | Qs | Legacy `tasks` | `scaff` | `tip` | `tiers` | `ms` | `inWb` | Marks Present | Tariff/Stem Flags | Lowercase Spec Hits |
+| :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- | ---: | ---: |
+| `cme_new` | P5 | Shared | OBJECT | 40 | 0 | 40/40 | 40/40 | 40/40 | 0/40 | 40/40 | 4m×25, 8m×15 | 0 | 1 |
+| `gcse_cold_war` | P4 | Shared | OBJECT | 46 | 0 | 46/46 | 46/46 | 46/46 | 0/46 | 46/46 | 4m×21, 8m×25 | 0 | 2 |
+| `edexcel_medicine` | 11 | Shared | OBJECT | 70 | 0 | 70/70 | 70/70 | 70/70 | 0/70 | 70/70 | 2m×6, 4m×38, 8m×6, 12m×11, 16m×9 | 0 | 27 |
+| `eee` | B4 | Shared | OBJECT | 64 | 0 | 64/64 | 64/64 | 64/64 | 0/64 | 64/64 | 2m×44, 12m×10, 16m×10 | 0 | 0 |
+| `weimar_nazi_germany` | 31 | Shared | OBJECT | 72 | 0 | 72/72 | 72/72 | 72/72 | 0/72 | 72/72 | 4m×32, 8m×16, 12m×16, 16m×8 | 0 | 6 |
+| `usa` | 33 | Shared | OBJECT | 69 | 0 | 69/69 | 69/69 | 69/69 | 0/69 | 69/69 | 4m×30, 8m×16, 12m×16, 16m×7 | 0 | 16 |
+| `crime_punishment` | 10 | Shared | OBJECT | 52 | 0 | 52/52 | 52/52 | 52/52 | 0/52 | 52/52 | 2m×4, 4m×26, 8m×4, 12m×12, 16m×6 | 0 | 21 |
+| `warfare_british_society` | 12 | Shared | OBJECT | 78 | 0 | 78/78 | 78/78 | 78/78 | 0/78 | 78/78 | 2m×6, 4m×46, 8m×6, 12m×11, 16m×9 | 0 | 37 |
+| `migrants_britain` | 13 | Shared | OBJECT | 68 | 0 | 68/68 | 68/68 | 68/68 | 0/68 | 68/68 | 2m×4, 4m×40, 8m×4, 12m×12, 16m×8 | 0 | 17 |
+| `anglo_saxon_norman` | B1 | Shared | OBJECT | 35 | 0 | 35/35 | 35/35 | 35/35 | 0/35 | 35/35 | 4m×21, 12m×8, 16m×6 | 0 | 5 |
+| `richard_and_john` | B2 | Shared | OBJECT | 35 | 12 | 35/35 | 35/35 | 35/35 | 0/35 | 35/35 | 4m×20, 12m×11, 16m×4 | 0 | 5 |
+| `henry_viii_ministers` | B3 | Shared | OBJECT | 36 | 0 | 36/36 | 36/36 | 36/36 | 0/36 | 36/36 | 4m×21, 12m×9, 16m×6 | 0 | 2 |
+| `american_west` | P3 | Shared | OBJECT | 38 | 0 | 38/38 | 38/38 | 38/38 | 0/38 | 38/38 | 4m×21, 8m×17 | 0 | 8 |
+| `russia_soviet_union` | 30 | Shared | OBJECT | 48 | 16 | 48/48 | 48/48 | 48/48 | 0/48 | 48/48 | 4m×24, 8m×4, 12m×16, 16m×4 | 0 | 5 |
+| `maos_china` | 32 | Shared | ARRAY | 48 | 16 | 48/48 | 48/48 | 48/48 | 0/48 | 48/48 | 4m×24, 8m×4, 12m×16, 16m×4 | 0 | 14 |
+| `ocr_persian_empire` | J198/01-A | OCR-only | OBJECT | 60 | 0 | 60/60 | 60/60 | 60/60 | 0/60 | 60/60 | 4m×12, 6m×12, 10m×12, 15m×12, 20m×12 | 0 | 15 |
+| `ocr_alexander` | J198/01-D | OCR-only | OBJECT | 60 | 0 | 60/60 | 60/60 | 60/60 | 0/60 | 60/60 | 5m×36, 10m×12, 20m×12 | 0 | 21 |
+| `ocr_foundations_of_rome` | J198/02-A | OCR-only | OBJECT | 60 | 0 | 60/60 | 60/60 | 60/60 | 0/60 | 60/60 | 4m×12, 6m×12, 10m×12, 15m×12, 20m×12 | 0 | 12 |
+| `ocr_cleopatra` | J198/02-C | OCR-only | OBJECT | 60 | 0 | 60/60 | 60/60 | 60/60 | 0/60 | 60/60 | 5m×36, 10m×12, 20m×12 | 0 | 7 |
+| `aqa_germany` | 8145/1A/B | Shared | OBJECT | 51 | 0 | 51/51 | 51/51 | 51/51 | 0/51 | 51/51 | 4m×26, 8m×12, 12m×13 | 0 | 3 |
+| `aqa_conflict_interwar` | 8145/1B/B | Shared | OBJECT | 36 | 0 | 36/36 | 36/36 | 36/36 | 0/36 | 36/36 | 4m×12, 8m×6, 12m×6, 16m×12 | 0 | 7 |
+| `aqa_conflict_ww1` | 8145/1B/A | Shared | OBJECT | 36 | 0 | 36/36 | 36/36 | 36/36 | 0/36 | 36/36 | 4m×12, 8m×6, 12m×6, 16m×12 | 0 | 8 |
+| `aqa_cold_war` | 8145/1B/C | Shared | OBJECT | 33 | 0 | 33/33 | 33/33 | 33/33 | 0/33 | 33/33 | 4m×6, 8m×10, 12m×5, 16m×12 | 0 | 1 |
+| `aqa_health_people` | 8145/2A/A | Shared | ARRAY | 34 | 0 | 34/34 | 34/34 | 34/34 | 0/34 | 34/34 | 8m×29, 16m×5 | 0 | 2 |
+| `aqa_elizabethan_england` | 8145/2B/C | Shared | ARRAY | 35 | 0 | 35/35 | 35/35 | 35/35 | 35/35 | 35/35 | 8m×32, 16m×3 | 0 | 3 |
+| `aqa_america_opportunity` | 8145/1A/D | Shared | OBJECT | 48 | 0 | 48/48 | 48/48 | 48/48 | 0/48 | 48/48 | 4m×24, 8m×13, 12m×11 | 0 | 14 |
+| `aqa_norman_england` | 8145/2B/A | Shared | ARRAY | 39 | 0 | 39/39 | 39/39 | 39/39 | 39/39 | 39/39 | 8m×36, 16m×3 | 0 | 6 |
+| `aqa_power_people` | 8145/2A/B | Shared | ARRAY | 44 | 0 | 44/44 | 44/44 | 44/44 | 0/44 | 44/44 | 8m×40, 16m×4 | 0 | 4 |
+
+## 3. Pearson Edexcel (`1HI0`, 15 Units)
+
+### `cme_new` (P5) — 40 lesson Qs | 28 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (1 questions flagged):**
+  - `lesson_12`: `superpower involvement` — _Explain one consequence of the 1973–74 oil crisis for superpower involvement in the Middle East. [4 marks]_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 5 spec-alignment hits
+  - Mock `lesson_1`: `conflicting demands` — _Explain one consequence of conflicting demands over immigration within the British Mandate (1945–47)._
+  - Mock `lesson_6`: `immediately following` — _Explain one consequence of Israel's consolidation of control of the occupied territories in the years immediately follow_
+  - Mock `lesson_11`: `diplomatic shift` — _Write a narrative account analysing the key events of the First Palestinian Intifada and Arafat’s diplomatic shift in 19_
+  - Mock `lesson_12`: `back channel`, `channel negotiations` — _Explain one consequence of the secret Oslo back-channel negotiations in 1993._
+
+### `gcse_cold_war` (P4) — 46 lesson Qs | 12 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (2 questions flagged):**
+  - `lesson_11`: `reduced superpower` — _2. Write a narrative account analysing the key events in how Reagan and Gorbachev reduced superpower tensions in the years 1985–89. [8 marks_
+  - `lesson_11`: `reducing superpower` — _3. Explain the importance of Reagan and Gorbachev for reducing superpower tensions in the years 1985–89. [8 marks]_
+
+### `edexcel_medicine` (11) — 70 lesson Qs | 52 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (27 questions flagged):**
+  - `lesson_2_3`: `anatomical training` — _Explain one way in which methods of anatomical training in the Renaissance (c1500–c1700) were similar to anatomical training in the nineteen_
+  - `lesson_2_3`: `human anatomy` — _Explain why Vesalius made significant breakthroughs in the understanding of human anatomy in the period c1500–c1700. [12 marks]_
+  - `lesson_2_4`: `human body` — _Explain one way in which ideas about the human body in the Renaissance (c1500–c1700) were different from the Medieval period (c1250–c1500). _
+  - `lesson_3_4`: `surgical operations` — _Explain one way in which surgical operations in the early nineteenth century before 1846 were similar to surgery in the Medieval period. [4 _
+  - `lesson_4_1`: `investigating disease` — _Explain one way in which scientific methods for investigating disease causes in the late twentieth century (c1950–c2000) were different from_
+  - `lesson_4_2`: `diagnosing illness` — _Explain one way in which methods of diagnosing illness in the late twentieth century in the period c1970–present were different from methods_
+  - `lesson_4_3`: `healthcare access` — _Explain one way in which healthcare access in Britain after 1948 was different from healthcare access in the 1930s. [4 marks]_
+  - `lesson_4_4`: `mass produced` — _Explain why penicillin was successfully developed and mass-produced in the period 1928–1945. [12 marks]_
+  - _...and 19 more (see JSON for full list)_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 26 spec-alignment hits
+  - Mock `lesson_1_3`: `disease focused`, `restoring humoural`, `humoural balance` — _Explain why medieval treatments for disease focused primarily on restoring humoural balance in the period c1250–c1500._
+  - Mock `lesson_1_4`: `hindered medical` — _‘Religious beliefs helped rather than hindered medical care and knowledge in medieval England (c1250–c1500).’ How far do_
+  - Mock `lesson_1_5`: `epidemic disease` — _Explain why responses to epidemic disease, including the Black Death (1348–49), were largely ineffective in the period c_
+  - Mock `lesson_2_1`: `medical communication` — _Explain why medical communication and anatomical enquiry improved during the Medical Renaissance in England (c1500–c1700_
+
+### `eee` (B4) — 64 lesson Qs | 24 mock bank Qs
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 4 spec-alignment hits
+  - Mock `lesson_1_2`: `settlement settled` — _‘Elizabeth’s religious settlement (1559) settled religious divisions in England.’ How far do you agree? Explain your ans_
+  - Mock `lesson_1_3`: `settlement posed` — _Explain why challenges to the religious settlement posed only a limited threat to Elizabeth in the years 1559–69._
+  - Mock `lesson_3_3`: `prompting voyages` — _(a) Describe one feature of factors prompting voyages of discovery, 1558–88. [2 marks] (b) Describe one feature of the d_
+  - Mock `lesson_3_4`: `causes of the attempted colonisation of Virginia.`, `prompting voyages` — _(a) Describe one feature of factors prompting voyages of discovery, 1558–88. [2 marks] (b) Describe one feature of the c_
+
+### `weimar_nazi_germany` (31) — 72 lesson Qs | 33 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (6 questions flagged):**
+  - `lesson_1_3`: `standing recovered` — _Explain why the German economy and international standing recovered in the years 1924–1929. [12 marks]_
+  - `lesson_1_3`: `diplomatic recovery` — _Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the economic and diplomatic recovery of the Weimar _
+  - `lesson_3_1`: `dismantled democracy`, `party dictatorship` — _Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into how Hitler dismantled democracy and established a o_
+  - `lesson_4_1`: `propaganda aimed` — _Give two things you can infer from Source A about Nazi propaganda aimed at German mothers._
+  - `lesson_4_2`: `physical training` — _Give two things you can infer from Source B about physical training in the Hitler Youth._
+  - `lesson_4_2`: `training young` — _Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into Nazi aims and methods in training young people in t_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 3 spec-alignment hits
+  - Mock `lesson_1_2`: `economy collapsed` — _Explain why the German economy collapsed into hyperinflation in 1923._
+  - Mock `lesson_2_4`: `conservative elites` — _Give two things you can infer from Source A about why conservative elites supported appointing Hitler as Chancellor in 1_
+  - Mock `lesson_3_3`: `radio propaganda` — _Give two things you can infer from Source A about the purpose of Nazi use of media and radio propaganda in Nazi Germany._
+
+### `usa` (33) — 69 lesson Qs | 47 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (16 questions flagged):**
+  - `lesson_1_1`: `legal segregation` — _1. Give two things you can infer from Source A about legal segregation in the American South in the early 1950s. [4 marks]_
+  - `lesson_1_2`: `students attempting` — _1. Give two things you can infer from Source A about the opposition faced by Black students attempting to desegregate Southern schools in 19_
+  - `lesson_1_2`: `school desegregation` — _Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into white opposition to school desegregation in the Sou_
+  - `lesson_1_4`: `racial violence`, `terror inflicted` — _1. Give two things you can infer from Source A about the racial violence and terror inflicted on Black Americans in the South in 1955. [4 ma_
+  - `lesson_1_4`: `rights slowed` — _Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons why opposition to civil rights slowed p_
+  - `lesson_1_4`: `rights slowed` — _Question 3(b): Study Interpretations 1 and 2. They give different views about the reasons why opposition to civil rights slowed progress in _
+  - `lesson_1_4`: `rights slowed` — _Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the reasons why opposition to civil rights slowed p_
+  - `lesson_2_1`: `rights demonstrators`, `lunch counter`, `counter sit`, `sit ins` — _1. Give two things you can infer from Source A about the discipline of civil rights demonstrators during the lunch counter sit-ins (1960). [_
+  - _...and 8 more (see JSON for full list)_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 11 spec-alignment hits
+  - Mock `lesson_1_2`: `school desegregation`, `desegregation met` — _Explain why school desegregation met with significant opposition in the years 1954–57._
+  - Mock `lesson_1_4`: `oppose civil` — _Give two things you can infer from Source A about the methods used by White Citizens' Councils to oppose civil rights in_
+  - Mock `lesson_2_1`: `rights volunteers` — _Give two things you can infer from Source A about the dangers faced by civil rights volunteers during the Freedom Summer_
+  - Mock `lesson_2_2`: `rights demonstrators` — _Give two things you can infer from Source A about the response of the police to civil rights demonstrators in Birmingham_
+
+### `crime_punishment` (10) — 52 lesson Qs | 44 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (21 questions flagged):**
+  - `lesson_1_1`: `community involvement` — _Q3. Explain one way in which community involvement in law enforcement in Anglo-Saxon England (c1000–1066) was similar to community involveme_
+  - `lesson_1_1`: `religion played` — _Q4. Explain why local communities and religion played such a central role in Anglo-Saxon law enforcement and trials, c1000–1066. You may use_
+  - `lesson_2_1`: `shielding criminals` — _Q3. Explain one way in which attitudes towards the Church’s role in shielding criminals in early modern England (c1500–c1700) differed from _
+  - `lesson_2_1`: `prominent crimes` — _Q4. Explain why heresy and treason became such prominent crimes against authority in sixteenth- and early seventeenth-century England. You m_
+  - `lesson_2_2`: `poor offenders` — _Q3. Explain one way in which the treatment of vagabondage in sixteenth-century England was similar to the treatment of poor offenders in nin_
+  - `lesson_2_2`: `crime concern` — _Q4. Explain why vagabondage became such a major crime concern for authorities and communities in sixteenth-century England. You may use the _
+  - `lesson_2_3`: `punishments like`, `like transportation` — _Q4. Explain why the Gunpowder Plotters of 1605 were punished so harshly and why new punishments like transportation were introduced in the s_
+  - `lesson_2_4`: `swimming test`, `cold water` — _Q3. Explain one way in which the swimming test used during the 1645–47 witch-hunts was similar to trial by cold water in medieval England be_
+  - _...and 13 more (see JSON for full list)_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 24 spec-alignment hits
+  - Mock `lesson_1_1`: `violent crimes` — _Explain one way in which the Saxon Wergild in Anglo-Saxon England (c1000–1066) was different from how violent crimes and_
+  - Mock `lesson_1_1`: `village communities`, `communities mattered`, `enforcing law` — _‘Local village communities mattered far more than royal authority in enforcing law and order in Anglo-Saxon England, c10_
+  - Mock `lesson_1_2`: `smuggling tobacco` — _Explain one way in which public attitudes towards breaking William I’s Forest Laws in Norman England were similar to att_
+  - Mock `lesson_1_3`: `royal courts` — _Explain one way in which royal courts in later medieval England (1154–1500) were different from courts in Anglo-Saxon En_
+
+### `warfare_british_society` (12) — 78 lesson Qs | 22 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (37 questions flagged):**
+  - `lesson_2`: `civilian militia`, `militia readiness` — _3. Explain one way in which the training of ordinary combatants in c1350 was similar to civilian militia readiness in c1500. [4 marks]_
+  - `lesson_2`: `recruitment shifted`, `shifted away` — _4. Explain why medieval recruitment shifted away from the feudal army after 1300. [12 marks]_
+  - `lesson_4`: `decisive victories` — _Explain why English armies won decisive victories against larger forces at Falkirk (1298) and Agincourt (1415). [12 marks]_
+  - `lesson_5`: `infantry weapons` — _3. Explain one way in which infantry weapons changed between c1500 and c1700. [4 marks]_
+  - `lesson_7`: `civilian hardship` — _3. Explain one way in which the impact of war on civilians in c1350 was similar to civilian hardship in the 1640s. [4 marks]_
+  - `lesson_7`: `free quarter` — _5. ‘Requisitioning and free quarter caused greater suffering for English civilians in the years 1642–51 than recruitment did.’ How far do yo_
+  - `lesson_8`: `infantry combat` — _Explain one way in which infantry combat in 1645 differed from infantry combat by 1700. [4 marks]_
+  - `lesson_8`: `decisive victory` — _Explain why Parliament’s New Model Army won a decisive victory at the Battle of Naseby (1645). [12 marks]_
+  - _...and 29 more (see JSON for full list)_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 7 spec-alignment hits
+  - Mock `lesson_7`: `worst hardship`, `hardship experienced` — _‘Requisitioning was the worst hardship experienced by English civilians during the Civil Wars (1642–51).’ How far do you_
+  - Mock `lesson_12`: `heavy cavalry`, `cavalry losses`, `losses occurred` — _Explain why heavy cavalry losses occurred at the Battle of Balaclava in 1854._
+  - Mock `lesson_16`: `maintain peace` — _Explain why British forces found it difficult to maintain peace in Iraq after the swift 2003 invasion._
+  - Mock `lesson_17`: `civil defence`, `defence preparations` — _1(a) Describe one feature of London’s civil defence preparations in 1939. [2 marks] 1(b) Describe one feature of London’_
+
+### `migrants_britain` (13) — 68 lesson Qs | 20 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (17 questions flagged):**
+  - `lesson_2`: `monarchs welcomed` — _3. Explain one way in which the reasons why monarchs welcomed Jewish migrants (c1070–1200) were similar to the reasons why monarchs welcomed_
+  - `lesson_2`: `craftsmen migrated` — _4. Explain why European traders, bankers, and craftsmen migrated to England in the period c1070–c1500. [12 marks]_
+  - `lesson_4`: `weaver settlement` — _3. Explain one way in which Viking settlement in ninth- and tenth-century York was similar to Flemish weaver settlement in fourteenth-centur_
+  - `lesson_4`: `migrants settled` — _5. ‘Economic opportunity was the main reason why Viking migrants settled in the city of York between 866 and 1066.’ How far do you agree? Ex_
+  - `lesson_8`: `minority migrant` — _Explain one way in which the experience of migrants from Africa in sixteenth-century England was different from the experience of other mino_
+  - `lesson_12`: `toward migration` — _Explain one way in which the role of the government toward migration in c1826–1900 was different from the role of the monarchy in c1550–1700_
+  - `lesson_12`: `diverse centre` — _Explain why Liverpool grew into such a major and diverse centre of migration during the nineteenth century. [12 marks]_
+  - `lesson_15`: `colour bar` — _4. Explain why the equal rights campaign in Bristol in the mid-twentieth century (1963) succeeded in ending the colour bar. [12 marks]_
+  - _...and 9 more (see JSON for full list)_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 13 spec-alignment hits
+  - Mock `lesson_1`: `causes of Viking migration in`, `causes of Norman migration in` — _Explain one way in which the causes of Viking migration in the ninth century were similar to the causes of Norman migrat_
+  - Mock `lesson_2`: `migrants settled` — _‘The need for royal finance was the main reason why European migrants settled in medieval England between c1070 and c150_
+  - Mock `lesson_3`: `migrant communities`, `communities sometimes`, `sometimes experienced`, `experienced hostility` — _Explain why medieval Jewish and European migrant communities sometimes experienced hostility in England between c1190 an_
+  - Mock `lesson_5`: `migrants arrived` — _Explain why new groups of migrants arrived in England in the period c1500–c1700._
+
+### `anglo_saxon_norman` (B1) — 35 lesson Qs | 12 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (5 questions flagged):**
+  - `lesson_1`: `maintain law` — _2. Explain why Anglo-Saxon communities were largely able to maintain law and order around c1060. [12 marks]_
+  - `lesson_8`: `bailey castles` — _1(a) Describe one feature of motte-and-bailey castles in Norman England. [2 marks] 1(b) Describe one feature of motte-and-bailey castles in _
+  - `lesson_9`: `feudal knight` — _1(a) Describe one feature of feudal knight service in Norman England. [2 marks] 1(b) Describe one feature of feudal knight service in Norman_
+  - `lesson_12`: `feudal knight` — _1(a) Describe one feature of feudal knight service in Norman England. [2 marks] 1(b) Describe one feature of feudal knight service in Norman_
+  - `lesson_12`: `aristocratic culture` — _1(a) Describe one feature of Norman aristocratic culture and language after 1066. [2 marks] 1(b) Describe one feature of Norman aristocratic_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 5 spec-alignment hits
+  - Mock `lesson_1`: `law enforcement` — _Describe two features of Anglo-Saxon local law enforcement in c1060._
+  - Mock `lesson_3`: `papal backing`, `strong position` — _‘William of Normandy’s preparations and papal backing were the main reason why he was in such a strong position when he _
+  - Mock `lesson_4`: `earls submitted` — _Explain why the English earls submitted to William of Normandy in 1066 after the Battle of Hastings._
+  - Mock `lesson_5`: `bailey castles` — _Describe two features of Norman motte-and-bailey castles built after 1066._
+
+### `richard_and_john` (B2) — 35 lesson Qs | 12 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (5 questions flagged):**
+  - `lesson_2`: `deeper distrust` — _2. Explain why King John faced far deeper distrust from English and French nobles than Richard I had done. [12 marks]_
+  - `lesson_3`: `governed while` — _1(a) Describe one feature of how England was governed while King Richard I was absent, 1189–99. [2 marks] 1(b) Describe one feature of how E_
+  - `lesson_4`: `antisemitic pogroms` — _2. Explain why antisemitic pogroms broke out across England between 1189 and 1190. [12 marks]_
+  - `lesson_4`: `raised revenue` — _1(a) Describe one feature of how King John raised revenue from his subjects between 1199 and 1214. [2 marks] 1(b) Describe one feature of ho_
+  - `lesson_7`: `releasing him` — _2. Explain why King Richard I was captured in 1192 and why releasing him placed such a severe burden on England. [12 marks]_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 1 spec-alignment hits
+  - Mock `lesson_7`: `ransom terms` — _Describe two features of the ransom terms for releasing King Richard I in 1193–94._
+
+### `henry_viii_ministers` (B3) — 36 lesson Qs | 12 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (2 questions flagged):**
+  - `lesson_4`: `enclosure commissions` — _1(a) Describe one feature of Wolsey’s enclosure commissions (1517). [2 marks] 1(b) Describe one feature of Wolsey’s enclosure commissions (1_
+  - `lesson_6`: `living male`, `male heir` — _3. ‘Anne Boleyn’s failure to produce a living male heir was the main reason for her fall in May 1536.’ How far do you agree? Explain your an_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 2 spec-alignment hits
+  - Mock `lesson_3`: `greater diplomatic` — _‘The Treaty of London (1518) was a far greater diplomatic success for Wolsey and Henry VIII than the Field of the Cloth _
+  - Mock `lesson_11`: `gentry benefited` — _‘The gentry benefited more than any other group from the Dissolution of the Monasteries.’ How far do you agree? Explain _
+
+### `american_west` (P3) — 38 lesson Qs | 12 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (8 questions flagged):**
+  - `lesson_1`: `white settlers` — _3. Explain the importance of Indigenous beliefs about land and nature for relations with white settlers. [8 marks]_
+  - `lesson_3`: `mining towns` — _1(a). Explain one consequence of rapid population growth in early California mining towns. [4 marks]_
+  - `lesson_3`: `vigilance committees` — _1(b). Explain one consequence of setting up vigilance committees in the 1850s. [4 marks]_
+  - `lesson_3`: `vigilance committees` — _Write a narrative account analysing the key events in the growth of lawlessness and vigilance committees in California in the years 1848–56._
+  - `lesson_6`: `railhead cow`, `cow town` — _Explain one consequence of McCoy’s establishment of Abilene as a railhead cow town in 1867. [4 marks]_
+  - `lesson_7`: `cow towns` — _1(a). Explain one consequence of the growth of cow towns such as Abilene in the years 1867–72. [4 marks]_
+  - `lesson_7`: `establish law` — _Write a narrative account analysing the key events in attempts to establish law and order in Abilene in the years 1870–72. [8 marks]_
+  - `lesson_12`: `reservation boarding`, `boarding schools`, `reservation courts` — _Explain one consequence of off-reservation boarding schools and reservation courts in the 1880s for Indigenous peoples. [4 marks]_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 4 spec-alignment hits
+  - Mock `lesson_3`: `mining camps` — _Explain one consequence of rapid population growth in California mining camps after 1849 for law and order._
+  - Mock `lesson_6`: `range ranching` — _Explain one consequence of Iliff’s development of open-range ranching on the Plains from 1866._
+  - Mock `lesson_7`: `cowboys arriving`, `cattle towns` — _Explain one consequence of cowboys arriving in cattle towns such as Abilene for law and order in settlements._
+  - Mock `lesson_8`: `immediate aftermath` — _Write a narrative account analysing the key events of the Sand Creek Massacre (1864) and its immediate aftermath._
+
+### `russia_soviet_union` (30) — 48 lesson Qs | 48 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (5 questions flagged):**
+  - `lesson_3_4`: `school pupils` — _Give two things you can infer from Source D about life for school pupils under the Cult of Stalin during the 1930s. [4 marks]_
+  - `lesson_3_4`: `youth organisations`, `history books` — _Explain why control over schools, youth organisations and history books was vital to maintaining Stalin’s dictatorship. [12 marks]_
+  - `lesson_4_1`: `catastrophic famine`, `livestock losses` — _Explain why collectivisation led to catastrophic famine and livestock losses between 1929 and 1933. [12 marks]_
+  - `lesson_4_3`: `urban housing` — _Give two things you can infer from Source D about urban housing in 1930s Soviet cities. [4 marks]_
+  - `lesson_4_3`: `urban gains` — _Explain why living and working conditions worsened for many ordinary Soviet citizens during the 1930s despite some urban gains. [12 marks]_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 5 spec-alignment hits
+  - Mock `lesson_3_4`: `school pupils` — _Give two things you can infer from Source D about life for school pupils under the Cult of Stalin during the 1930s._
+  - Mock `lesson_3_4`: `youth organisations`, `history books` — _Explain why control over schools, youth organisations and history books was vital to maintaining Stalin’s dictatorship._
+  - Mock `lesson_4_1`: `catastrophic famine`, `livestock losses` — _Explain why collectivisation led to catastrophic famine and livestock losses between 1929 and 1933._
+  - Mock `lesson_4_3`: `urban housing` — _Give two things you can infer from Source D about urban housing in 1930s Soviet cities._
+
+### `maos_china` (32) — 48 lesson Qs | 48 mock bank Qs
+- **Over-Narrowed Sub-Focus Stems (3):**
+  - `lesson_4`: `causes of success of Mao and the CCP in` — _Study Sources B and C. How useful are Sources B and C for an enquiry into the causes of success of Mao and the CCP in the Civil War, 1945–49_
+  - `lesson_4`: `causes of success of Mao and the CCP in` — _Study Interpretations 1 and 2. They give different views about the causes of success of Mao and the CCP in the Civil War, 1945–49. What is t_
+  - `lesson_4`: `causes of success of Mao and the CCP in` — _Suggest one reason why Interpretations 1 and 2 give different views about the causes of success of Mao and the CCP in the Civil War, 1945–49_
+- **Lowercase Off-Spec Noun Phrases (11 questions flagged):**
+  - `lesson_1`: `entering towns` — _Give two things you can infer from Source A about how the PLA behaved when entering towns and cities in 1949._
+  - `lesson_2`: `establish strong` — _Explain why the CCP was able to establish strong government control across China between 1949 and 1954._
+  - `lesson_3`: `alleged opponents` — _Give two things you can infer from Source A about how the CCP treated alleged opponents in 1951._
+  - `lesson_5`: `trials worked` — _Give two things you can infer from Source C about how land-reform trials worked during attacks on landlordism._
+  - `lesson_5`: `land redistribution` — _Explain why agriculture changed from land redistribution (1950) to enforced collectivisation by 1957._
+  - `lesson_6`: `rapid industrial` — _Explain why the first Five-Year Plan achieved rapid industrial growth between 1953 and 1957._
+  - `lesson_8`: `industrial recovery` — _Give two things you can infer from Source A about China’s industrial recovery in the 1960s._
+  - `lesson_9`: `supporters justified`, `justified attacking` — _Give two things you can infer from Source A about how Mao’s supporters justified attacking Liu Shaoqi and Deng Xiaoping._
+  - _...and 3 more (see JSON for full list)_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 14 spec-alignment hits
+  - Mock `lesson_1`: `entering towns` — _Give two things you can infer from Source A about how the PLA behaved when entering towns and cities in 1949._
+  - Mock `lesson_2`: `establish strong` — _Explain why the CCP was able to establish strong government control across China between 1949 and 1954._
+  - Mock `lesson_3`: `alleged opponents` — _Give two things you can infer from Source A about how the CCP treated alleged opponents in 1951._
+  - Mock `lesson_4`: `causes of success of Mao and the CCP in` — _Study Sources B and C. How useful are Sources B and C for an enquiry into the causes of success of Mao and the CCP in th_
+
+## 4. AQA GCSE History (`8145`, 9 Units)
+
+### `aqa_germany` (8145/1A/B) — 51 lesson Qs | 12 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (3 questions flagged):**
+  - `lesson_9`: `reduced unemployment` — _Q4. Describe two ways in which Nazi economic policies reduced unemployment between 1933 and 1939. [4 marks]_
+  - `lesson_11`: `racial persecution` — _Q4. Describe two ways in which Nazi racial persecution affected disabled people, Roma and Sinti, and gay men between 1933 and 1945. [4 marks_
+  - `lesson_12`: `students opposed` — _Q4. Describe two ways in which German young people or students opposed the Nazi regime. [4 marks]_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 1 spec-alignment hits
+  - Mock `lesson_8`: `consolidated dictatorship` — _Which of the following was the more important reason why Hitler consolidated dictatorship by 1934: • the Reichstag Fire _
+
+### `aqa_conflict_interwar` (8145/1B/B) — 36 lesson Qs | 12 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (7 questions flagged):**
+  - `lesson_3`: `peace settlement` — _"The main weakness of the 1919–1920 Paris peace settlement was that it failed to satisfy the victorious Allies." How far do you agree with t_
+  - `lesson_4`: `workable peace` — _"In the context of 1919, the Treaty of Versailles was the fairest and most workable peace the Big Three could achieve." How far do you agree_
+  - `lesson_6`: `preferred domestic`, `domestic distractions` — _Source B suggests the USA preferred domestic distractions over joining the League of Nations. How do you know? Explain your answer using Sou_
+  - `lesson_6`: `peacekeeping record` — _How useful are Sources C and E to a historian studying the peacekeeping record of the League of Nations in the early 1920s? Explain your ans_
+  - `lesson_7`: `cooperation collapsed` — _"The Great Depression was the main reason international cooperation collapsed by 1933." How far do you agree with this statement? Explain yo_
+  - `lesson_11`: `complete mistake` — _"Neville Chamberlain’s policy of Appeasement was a complete mistake." How far do you agree with this statement? Explain your answer. [16 mar_
+  - `lesson_12`: `last long` — _Source A suggests the Nazi-Soviet Pact will not last long. How do you know? Explain your answer using Source A and your contextual knowledge_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 1 spec-alignment hits
+  - Mock `lesson_3`: `wider peace` — _Write an account of how the wider peace treaties of 1919–1920 reshaped central Europe and created new sources of instabi_
+
+### `aqa_conflict_ww1` (8145/1B/A) — 36 lesson Qs | 12 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (8 questions flagged):**
+  - `lesson_1`: `rival camps` — _Write an account of how the Alliance System divided Europe into rival camps between 1894 and 1914. [8 marks]_
+  - `lesson_2`: `pre 1914`, `1914 naval`, `naval arms`, `arms race` — _Source C criticises the pre-1914 naval arms race. How do you know? Explain your answer using Source C and your contextual knowledge. [4 mark_
+  - `lesson_6`: `technological dangers` — _Source C shows that soldiers faced new technological dangers on the Western Front. How do you know? Explain your answer using Source C and y_
+  - `lesson_6`: `break trench` — _"New weapons such as poison gas and tanks failed to break trench stalemate between 1914 and 1917." How far do you agree with this statement?_
+  - `lesson_7`: `costly struggles` — _Write an account of how the Battles of Verdun and the Somme became costly struggles of attrition in 1916. [8 marks]_
+  - `lesson_7`: `poor commander`, `needless slaughter` — _"General Haig was a poor commander whose tactics caused needless slaughter at the Somme and Passchendaele." How far do you agree with this s_
+  - `lesson_10`: `desperate emergency` — _Source A shows Britain faced a desperate emergency during the 1918 German Spring Offensive. How do you know? Explain your answer using Sourc_
+  - `lesson_12`: `collapsed suddenly` — _Source B shows that Kaiser Wilhelm II’s power collapsed suddenly during the German Revolution in November 1918. How do you know? Explain you_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 1 spec-alignment hits
+  - Mock `lesson_7`: `pointless disaster` — _"The Battle of the Somme (1916) was a pointless disaster for Britain." How far do you agree with this statement? Explain_
+
+### `aqa_cold_war` (8145/1B/C) — 33 lesson Qs | 12 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (1 questions flagged):**
+  - `lesson_12`: `shifted toward` — _Q3. Write an account of how Cold War tension after 1968 shifted toward Détente and the SALT I Treaty in May 1972. [8 marks]_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 5 spec-alignment hits
+  - Mock `lesson_1`: `wartime allies` — _Write an account of how ideological differences and events in 1945 turned wartime allies into Cold War rivals._
+  - Mock `lesson_4`: `permanent division` — _Write an account of how the 1948–1949 Berlin Crisis led to the permanent division of Germany and formation of NATO._
+  - Mock `lesson_6`: `involvement there` — _"The rise of the Vietcong in South Vietnam was the main reason for growing US involvement there between 1954 and 1963." _
+  - Mock `lesson_7`: `technological advances`, `spaceflight intensified` — _Write an account of how technological advances in weapons and spaceflight intensified Cold War rivalry between 1949 and _
+
+### `aqa_health_people` (8145/2A/A) — 34 lesson Qs | 16 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (2 questions flagged):**
+  - `lesson_7`: `medical thinking` — _Q1. How useful is Source A to a historian studying changes in eighteenth-century medical thinking? Explain your answer using Source A and yo_
+  - `lesson_12`: `industrial nineteenth` — _Q3. Compare medieval urban public health and industrial nineteenth-century public health before 1875. In what ways were they similar? [8 mar_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 3 spec-alignment hits
+  - Mock `lesson_3`: `industrial towns` — _Explain two ways in which public health in medieval towns and public health in early nineteenth-century industrial towns_
+  - Mock `lesson_9`: `antiseptic surgery` — _Explain two ways in which nineteenth-century antiseptic surgery under Joseph Lister and late nineteenth-century aseptic _
+  - Mock `lesson_13`: `smallpox vaccination` — _Explain two ways in which the discovery and development of penicillin (1928–1944) and Edward Jenner’s smallpox vaccinati_
+
+### `aqa_elizabethan_england` (8145/2B/C) — 35 lesson Qs | 13 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (3 questions flagged):**
+  - `lesson_12`: `naval tactics` — _Q2. Explain what was important about naval tactics and technology in the defeat of the Spanish Armada (1588). [8 marks]_
+  - `lesson_13`: `royal favourite` — _Q4 (2028). 2028 Historic Environment (Q4): "The main reason for building changes at Kenilworth Castle was to display Robert Dudley’s wealth _
+  - `lesson_13`: `deserving poor` — _Q4 (2029). 2029 Historic Environment (Q4): "Lord Burghley’s Almshouses were built mainly out of genuine religious concern for the deserving _
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 3 spec-alignment hits
+  - Mock `lesson_3`: `marriage diplomacy` — _Explain what was important about Queen Elizabeth I’s ‘Virgin Queen’ image and marriage diplomacy._
+  - Mock `lesson_8`: `overseas trade` — _Write an account of how English voyages and overseas trade changed between the 1560s and 1600._
+  - Mock `lesson_13`: `court patronage` — _2027 Historic Environment (Q4): "Political ambition and court patronage were the main reasons for the defeat of the Span_
+
+### `aqa_america_opportunity` (8145/1A/D) — 48 lesson Qs | 12 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (14 questions flagged):**
+  - `aqa_america_opportunity_l02`: `flapper lifestyle` — _Q6. Which of the following was more important in changing the lives of American women in the 1920s: • new jobs and the vote • the ‘flapper’ _
+  - `aqa_america_opportunity_l03`: `drinking alcohol` — _Q4. Describe two reasons why Prohibition failed to stop Americans from drinking alcohol in the 1920s. [4 marks]_
+  - `aqa_america_opportunity_l03`: `weak enforcement` — _Q6. Which of the following was the more important reason why Prohibition failed in America: • the rise of organised crime and corruption • t_
+  - `aqa_america_opportunity_l04`: `experienced racism` — _Q4. Describe two ways in which African Americans experienced racism or racial tension during the 1920s. [4 marks]_
+  - `aqa_america_opportunity_l04`: `white supremacy` — _Q6. Which of the following was the more important cause of intolerance in 1920s America: • fear of communism and immigration during the Red _
+  - `aqa_america_opportunity_l05`: `presidential election` — _Q6. Which of the following was the more important reason why Herbert Hoover lost the 1932 presidential election: • his belief in ‘rugged ind_
+  - `aqa_america_opportunity_l06`: `restoring confidence`, `relief jobs`, `passing permanent` — _Q6. Which of the following was the more important achievement of FDR’s New Deal: • restoring confidence in banks and creating relief jobs th_
+  - `aqa_america_opportunity_l08`: `wartime mobilisation` — _Q5. In what ways were the lives of Americans affected by popular culture and wartime mobilisation between 1930 and 1945? Explain your answer_
+  - _...and 6 more (see JSON for full list)_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 5 spec-alignment hits
+  - Mock `aqa_america_opportunity_l01`: `encourage business` — _Describe two Republican economic policies used to encourage business growth during the 1920s._
+  - Mock `aqa_america_opportunity_l03`: `crime gangs`, `gangs profited` — _Describe two ways in which organised crime gangs profited from Prohibition between 1920 and 1933._
+  - Mock `aqa_america_opportunity_l04`: `minority communities` — _In what ways were immigrants and minority communities affected by prejudice in 1920s America?_
+  - Mock `aqa_america_opportunity_l08`: `saw greater`, `greater lasting` — _Which of the following groups saw greater lasting change during the Second World War (1941–1945): • American women on th_
+
+### `aqa_norman_england` (8145/2B/A) — 39 lesson Qs | 15 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (6 questions flagged):**
+  - `lesson_5`: `feudal landholding`, `inheritance laws` — _Explain what was important about feudal landholding and inheritance laws for Norman kings. [8 marks]_
+  - `lesson_7`: `rural villages` — _Explain what was important about social and economic changes in rural villages under Norman rule. [8 marks]_
+  - `lesson_10`: `parish churches` — _How convincing is Interpretation A about the impact of Norman rule on English cathedrals, parish churches, and education? Explain your answe_
+  - `lesson_13`: `superior tactics` — _2027 Historic Environment (Q4): "The main reason William of Normandy won the Battle of Hastings was his superior tactics and leadership." Ho_
+  - `lesson_13`: `crush rebellions` — _2028 Historic Environment (Q4): "The main reason for building the White Tower was to intimidate London and crush rebellions." How far does a_
+  - `lesson_13`: `feudal status` — _2029 Historic Environment (Q4): "The main reason for founding and building Castle Acre Priory was to show the wealth and feudal status of th_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 2 spec-alignment hits
+  - Mock `lesson_7`: `daily village` — _How convincing is Interpretation A about how much daily village life changed for English peasants after 1066? Explain yo_
+  - Mock `lesson_13`: `aristocratic display` — _2029 Historic Environment (Q4): "Religious devotion and Cluniac monastic reform mattered more than aristocratic display _
+
+### `aqa_power_people` (8145/2A/B) — 44 lesson Qs | 16 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (4 questions flagged):**
+  - `lesson_2`: `reissued charters` — _Explain two ways in which Magna Carta (1215) and Henry III’s reissued charters (1217–1225) were different._
+  - `lesson_9`: `parliamentary democracy` — _Explain the significance of the Great Reform Act (1832) in the development of parliamentary democracy in Britain._
+  - `lesson_12`: `dockers strikes` — _Explain the significance of New Unionism, including the match girls’ and dockers’ strikes, in the development of workers’ rights._
+  - `lesson_15`: `union disputes` — _Compare the 1926 General Strike with late 20th-century trade union disputes. In what ways were they similar?_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 4 spec-alignment hits
+  - Mock `lesson_1`: `baronial constraints` — _Explain the significance of religious and baronial constraints on medieval kingship before Magna Carta (c1170–1215)._
+  - Mock `lesson_7`: `radicalism inside` — _Explain the significance of political radicalism inside the New Model Army during the Civil War era (1647–1649)._
+  - Mock `lesson_9`: `parliamentary democracy` — _Explain the significance of radical protest before 1832 for the Great Reform Act and parliamentary democracy in Britain._
+  - Mock `lesson_15`: `union strikes` — _In what ways were the outcomes of the 1926 General Strike and late 20th-century trade union strikes similar?_
+
+## 5. OCR GCSE Ancient History (`J198`, 4 Units)
+
+### `ocr_persian_empire` (J198/01-A) — 60 lesson Qs | 12 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (15 questions flagged):**
+  - `lesson_1_2`: `him govern` — _Using details from Passage A and your own knowledge, explain how Cyrus’ attitude towards conquered peoples helped him govern and expand the _
+  - `lesson_1_2`: `genuine respect` — _‘Cyrus’ policy of religious toleration was motivated purely by political calculation rather than genuine respect for other cultures.’ How fa_
+  - `lesson_1_3`: `building programme` — _Outline the main features of Cyrus’ building programme at Pasargadae. [6 marks]_
+  - `lesson_1_3`: `royal monuments`, `monuments reveal` — _Using details from Passage A and your own knowledge, explain what Cyrus’ military campaigns and royal monuments reveal about his priorities _
+  - `lesson_1_3`: `brilliant battlefield`, `battlefield conqueror` — _‘Cyrus the Great was little more than a brilliant battlefield conqueror.’ How far do you agree with this view of Cyrus’ reign between 559 an_
+  - `lesson_2_1`: `diplomatic skill` — _‘Egyptian weaknesses mattered more than Cambyses’ own military and diplomatic skill in explaining the Persian conquest of Egypt in 525 BC.’ _
+  - `lesson_2_2`: `archaeological evidence` — _Outline what contemporary Egyptian archaeological evidence reveals about Cambyses’ treatment of Egyptian religion. [6 marks]_
+  - `lesson_2_2`: `evidence gives`, `conflicting pictures` — _Using details from Passage A and your own knowledge, explain why ancient Greek and Egyptian evidence gives such conflicting pictures of Camb_
+  - _...and 7 more (see JSON for full list)_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 2 spec-alignment hits
+  - Mock `lesson_1_1`: `c. 547–546 BC` — _Outline the main events of Cyrus’ conquest of Lydia (c. 547–546 BC). [6 marks]_
+  - Mock `lesson_4_1`: `well prepared` — _Using Passage A and your own knowledge, explain how far Xerxes’ invasion of Greece was well prepared. [15 marks]_
+
+### `ocr_alexander` (J198/01-D) — 60 lesson Qs | 12 mock bank Qs
+- **Capitalised Off-Spec Terms (2):**
+  - `lesson_3_2`: `Great` — _(a) What was the Greek name for the Persian court custom of bowing low or blowing a kiss to the Great King? [1] (b) Name the noblewoman from_
+  - `lesson_3_3`: `River` — _(a) Which mythical hero did local legend claim had failed to capture the Aornus Rock before Alexander? [1] (b) Name the king whose war eleph_
+- **Lowercase Off-Spec Noun Phrases (21 questions flagged):**
+  - `lesson_1_1`: `greater influence` — _‘Olympias had a far greater influence than Philip II on shaping Alexander’s character and ambitions during his youth.’ How far do you agree _
+  - `lesson_1_3`: `heroic ideals` — _What can we learn from Passage A about Alexander’s religious beliefs and heroic ideals? [5 marks]_
+  - `lesson_1_3`: `sided uncritical`, `uncritical portrait` — _‘Arrian presents a completely one-sided, uncritical portrait of Alexander’s character and beliefs.’ How far do you agree with this view? You_
+  - `lesson_2_1`: `mistakes mattered`, `own tactical`, `tactical brilliance` — _‘Persian mistakes mattered more than Alexander’s own tactical brilliance in winning the Battle of the Granicus.’ How far do you agree with t_
+  - `lesson_2_2`: `enabled him` — _Explain how Alexander’s use of siege warfare and naval power enabled him to capture Tyre in 332 BC. [10 marks]_
+  - `lesson_2_2`: `constructive statecraft`, `best explains` — _‘Siege terror, rather than constructive statecraft or military skill, best explains Alexander’s success between Issus and Egypt (333–331 BC)_
+  - `lesson_2_3`: `tactical decisions` — _Explain how Alexander’s tactical decisions won both the Battle of Gaugamela (331 BC) and the Battle of the Persian Gates (330 BC). [10 marks_
+  - `lesson_2_3`: `drunken loss` — _‘The burning of Persepolis in 330 BC was a drunken loss of self-control rather than a calculated political decision.’ How far do you agree w_
+  - _...and 13 more (see JSON for full list)_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 1 spec-alignment hits
+  - Mock `lesson_3_3`: `reckless ambition`, `careful generalship` — _‘Alexander’s eastern campaigns showed reckless ambition rather than careful generalship.’ How far do you agree? In your _
+
+### `ocr_foundations_of_rome` (J198/02-A) — 60 lesson Qs | 12 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (12 questions flagged):**
+  - `lesson_1_1`: `geographical evidence`, `literary tradition` — _'Archaeological and geographical evidence tells us far more than the literary tradition about how Rome developed from its foundation to the _
+  - `lesson_1_2`: `literary tradition`, `flawed despots`, `constructive builders` — _'In the Roman literary tradition, early kings such as Romulus and Tarquinius Superbus are presented purely as flawed despots rather than con_
+  - `lesson_2_2`: `citizen voting` — _Outline how Servius Tullius' reforms reorganised both the Roman army and citizen voting. [6 marks]_
+  - `lesson_2_3`: `building achievements` — _Using details from Passage A, evaluate how accurate you think Passage A’s account of Tarquinius Superbus' military record and building achie_
+  - `lesson_2_3`: `tyrannical reputation` — _Using details from Passage A and your own knowledge, how far was Tarquinius Superbus a successful ruler for Rome despite his tyrannical repu_
+  - `lesson_2_3`: `evidence makes` — _'Archaeological evidence makes our knowledge of the Etruscan kings (616–509 BC) far more reliable than our knowledge of the legendary kings _
+  - `lesson_3_1`: `long term`, `term tyranny`, `immediate outrage`, `royal abuses` — _‘Tarquinius Superbus’ long-term tyranny was far more important than immediate outrage over royal abuses in causing the removal of Tarquinius_
+  - `lesson_3_3`: `discoveries prove` — _‘Archaeological discoveries prove that Roman literary historians invented almost everything about early Rome.’ How far do you agree with thi_
+  - _...and 4 more (see JSON for full list)_
+
+### `ocr_cleopatra` (J198/02-C) — 60 lesson Qs | 12 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (7 questions flagged):**
+  - `lesson_1_1`: `remarkable intelligence`, `mere seductress` — _‘The ancient sources present Cleopatra primarily as a woman of remarkable intelligence and courage rather than a mere seductress.’ How far d_
+  - `lesson_2_2`: `territorial grants` — _Using details from Passage A, evaluate how accurate you think Plutarch’s presentation of these territorial grants is. [5 marks]_
+  - `lesson_2_2`: `maintain secure` — _Explain why Cleopatra was able to maintain secure control over Egypt and her subjects after 47 BC. [10 marks]_
+  - `lesson_2_3`: `strong hostility` — _Explain why Cleopatra’s visit to Rome between 46 and 44 BC provoked such strong hostility in Rome. [10 marks]_
+  - `lesson_3_1`: `luxury loving` — _‘At Tarsus and in Alexandria in 41–40 BC, Cleopatra completely manipulated a weak and luxury-loving Mark Antony.’ How far do you agree with _
+  - `lesson_3_2`: `driven entirely`, `personal passion` — _‘Antony’s relationship with Cleopatra between 41 and 35 BC was driven entirely by political and military necessity rather than personal pass_
+  - `lesson_4_2`: `greatly exaggerate` — _‘The ancient sources greatly exaggerate both the scale of the fighting at Actium and Cleopatra’s cowardice during the battle.’ How far do yo_

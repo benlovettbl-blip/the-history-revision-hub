@@ -15168,7 +15168,7 @@
             "tariff": "4 marks",
             "type": "inference_4m",
             "marks": 4,
-            "question": "1. Give two things you can infer from Source A about the causes of urban riots in American cities between 1965 and 1968. [4 marks]",
+            "question": "1. Give two things you can infer from Source A about the riots in American cities between 1965 and 1967. [4 marks]",
             "prompt": "Give two distinct, valid inferences from Source A, supporting each inference with an exact quotation from the source.",
             "model": "<p><strong>(i) What I can infer:</strong> Rioters targeted businesses and landlords accused of exploiting residents rather than destroying at random.<br><strong>Details in the source that tell me this:</strong> \"burned the property of white slumlords and merchants who bled our people dry\".</p><p><strong>(ii) What I can infer:</strong> Routine police abuse and squalid housing drove young Black residents into violent rebellion.<br><strong>Details in the source that tell me this:</strong> \"tired of being brutalized by the Los Angeles Police Department, tired of living in rat-infested tenements\".</p>",
             "scaffolding": {
@@ -15212,7 +15212,8 @@
                 "verdict": "AO3 (4 marks). Full marks awarded: two distinct, valid historical inferences directly addressing the question focus, each supported by an exact verbatim quotation from Source A."
               }
             },
-            "inWorkbook": true
+            "inWorkbook": true,
+            "title": "1. Give two things you can infer from Source A about the causes of urban riots in American cities between 1965 and 1968. [4 marks]"
           },
           {
             "tariff": "12 marks",

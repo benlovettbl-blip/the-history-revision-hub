@@ -1142,10 +1142,10 @@ export function initEventDelegation() {
         if (!cardContainer) break;
         const modelBoxes = Array.from(
           cardContainer.querySelectorAll('.model-box, .answer, .bbs-model-box'),
-        );
+        ).filter((el) => !el.closest('[hidden]'));
         const modelDetails = Array.from(
           cardContainer.querySelectorAll('details.model-paragraph-reveal, details.two-features-model'),
-        );
+        ).filter((el) => !el.closest('[hidden]'));
         const anyHidden =
           modelBoxes.some(
             (c) => window.getComputedStyle(c).display === 'none' || c.style.display === 'none',
@@ -1153,14 +1153,15 @@ export function initEventDelegation() {
 
         if (anyHidden) {
           cardContainer.querySelectorAll('details.wb-question-strip').forEach((d) => {
-            d.open = true;
+            if (!d.closest('[hidden]')) d.open = true;
           });
           modelDetails.forEach((d) => {
             d.open = true;
           });
           const expandBtn = cardContainer.querySelector('[onclick*="toggleAllWorkbookStrips"]');
           if (expandBtn) {
-            expandBtn.innerHTML = '<i class="fa-solid fa-compress"></i> Collapse All';
+            expandBtn.setAttribute('aria-expanded', 'true');
+            expandBtn.innerHTML = '<i class="fa-solid fa-compress" aria-hidden="true"></i> Collapse All';
           }
         } else {
           modelDetails.forEach((d) => {

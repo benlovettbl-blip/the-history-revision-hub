@@ -1357,7 +1357,44 @@
             "model_answer": "<p>Source B supports British cooperation with France and Russia because Foreign Office official Sir Eyre Crowe warns in January 1907 that allowing Germany to dominate France would leave British independence and its maritime empire \"at Berlin’s mercy\". After diplomatic isolation during the 1899–1902 Boer War and rising German naval power, Britain had already signed the 1904 Entente Cordiale and completed the Triple Entente in August 1907.</p>",
             "model": "<p>Source B supports British cooperation with France and Russia because Foreign Office official Sir Eyre Crowe warns in January 1907 that allowing Germany to dominate France would leave British independence and its maritime empire \"at Berlin’s mercy\". After diplomatic isolation during the 1899–1902 Boer War and rising German naval power, Britain had already signed the 1904 Entente Cordiale and completed the Triple Entente in August 1907.</p>",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Part 1)"
+            "workbook_badge": "In Printed Workbook • Page 3 (Part 1)",
+            "scaffolding": {
+              "acronym": "Source Detail + Contextual Knowledge • 1 Crisp Paragraph • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "S",
+                  "name": "Concrete Source Detail (AO3)",
+                  "prompt": "Select 1–2 specific visual or written clues directly from Source B that match the attitude named in the question."
+                },
+                {
+                  "letter": "K",
+                  "name": "Exact Contextual Proof (AO3 + AO1)",
+                  "prompt": "Explain what those details refer to using precise historical knowledge from the period (target 50–70 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Source B clearly supports this view because it shows/states \"...\"",
+                "From contextual knowledge of this period, this directly reflects..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This clearly reveals",
+                "Combined with",
+                "From historical context",
+                "Which confirms"
+              ],
+              "vocab_bank": [
+                "Alliance System",
+                "Triple Alliance",
+                "Franco-Russian Alliance",
+                "Splendid Isolation",
+                "Entente Cordiale",
+                "Triple Entente",
+                "Encirclement",
+                "Two-front war"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l1_q3",
@@ -1395,7 +1432,45 @@
             "model_answer": "<p>Between 1894 and 1907, defensive treaties hardened Europe into two suspicious blocs. First, France ended the isolation imposed by the 1882 Triple Alliance of Germany, Austria-Hungary, and Italy by signing the 1894 Franco-Russian Alliance. Backed by French loans for Russian railways, both powers pledged mutual aid if Germany attacked, forcing Berlin to plan for a two-front war. Britain then abandoned Splendid Isolation after Boer War loneliness and German naval building, settling colonial disputes through the 1904 Entente Cordiale and 1907 Anglo-Russian Agreement to form the Triple Entente.</p><p>Consequently, mutual suspicion poisoned diplomacy between 1907 and 1914. Convinced the Triple Entente formed an iron ring of encirclement while Italy's loyalty wavered, Germany backed Austria-Hungary recklessly. Meanwhile, the 1912 Anglo-French naval agreement and strict railway mobilisation timetables ensured local disputes could drag every great power into war.</p>",
             "model": "<p>Between 1894 and 1907, defensive treaties hardened Europe into two suspicious blocs. First, France ended the isolation imposed by the 1882 Triple Alliance of Germany, Austria-Hungary, and Italy by signing the 1894 Franco-Russian Alliance. Backed by French loans for Russian railways, both powers pledged mutual aid if Germany attacked, forcing Berlin to plan for a two-front war. Britain then abandoned Splendid Isolation after Boer War loneliness and German naval building, settling colonial disputes through the 1904 Entente Cordiale and 1907 Anglo-Russian Agreement to form the Triple Entente.</p><p>Consequently, mutual suspicion poisoned diplomacy between 1907 and 1914. Convinced the Triple Entente formed an iron ring of encirclement while Italy's loyalty wavered, Germany backed Austria-Hungary recklessly. Meanwhile, the 1912 Anglo-French naval agreement and strict railway mobilisation timetables ensured local disputes could drag every great power into war.</p>",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 3 (Part 1)"
+            "workbook_badge": "In Printed Workbook • Page 3 (Part 1)",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Alliance System",
+                "Triple Alliance",
+                "Franco-Russian Alliance",
+                "Splendid Isolation",
+                "Entente Cordiale",
+                "Triple Entente",
+                "Encirclement",
+                "Two-front war"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l1_q4",
@@ -1435,7 +1510,55 @@
             "model_answer": "<p>The Alliance System was a central driver of pre-1914 tension because it locked Europe's great powers into rigid, suspicious blocs. Once the 1894 Franco-Russian Alliance countered the 1882 Triple Alliance of Germany, Austria-Hungary, and Italy, Berlin faced the strategic nightmare of fighting a two-front war against France and Russia. Britain's exit from Splendid Isolation via the 1904 Entente Cordiale and 1907 Anglo-Russian Agreement completed the Triple Entente, convincing Kaiser Wilhelm II of deliberate encirclement. Yet alliances were defensive on paper and maintained peace for decades; alone, they cannot explain why hostility intensified so sharply after 1897.</p><p>Aggressive imperial and military competition did much to generate that hostility. Under Weltpolitik, Kaiser Wilhelm II demanded overseas colonies and global equality, alarming Britain during the Boer War and over the Berlin-Baghdad Railway. More critically, Admiral Tirpitz's 1898 and 1900 German Naval Laws built a North Sea battle fleet threatening Britain's vital food imports. Launching HMS Dreadnought in 1906 reset the contest, sparking Britain's 1909 panic and a 29–17 dreadnought race, while soaring army spending and Russia's 1913 Great Programme bred a dangerous \"now or never\" mindset among German commanders.</p><p>Regional crises in Morocco and the Balkans then interacted directly with these alliances and arms races to push Europe towards war. Germany's 1905 Tangier visit and 1911 Agadir gunboat crisis backfired, cementing secret Anglo-French army staff talks and the 1912 naval agreement guarding France's northern coast. Meanwhile, Austria-Hungary's 1908 annexation of Bosnia humiliated Russia and enraged Serbia, and the 1912–13 Balkan Wars doubled Serbia's territory and population. Fearful of losing its sole reliable partner, Berlin clung ever closer to Vienna, while generals built inflexible railway mobilisation timetables.</p><p>Overall, while Weltpolitik, naval competition, and Balkan nationalism created the hatreds and flashpoints, the Alliance System was the decisive multiplier of European tension. Without the Triple Alliance and Triple Entente binding six rival powers together, colonial and Balkan quarrels would have stayed local rather than threatening general war.</p>",
             "model": "<p>The Alliance System was a central driver of pre-1914 tension because it locked Europe's great powers into rigid, suspicious blocs. Once the 1894 Franco-Russian Alliance countered the 1882 Triple Alliance of Germany, Austria-Hungary, and Italy, Berlin faced the strategic nightmare of fighting a two-front war against France and Russia. Britain's exit from Splendid Isolation via the 1904 Entente Cordiale and 1907 Anglo-Russian Agreement completed the Triple Entente, convincing Kaiser Wilhelm II of deliberate encirclement. Yet alliances were defensive on paper and maintained peace for decades; alone, they cannot explain why hostility intensified so sharply after 1897.</p><p>Aggressive imperial and military competition did much to generate that hostility. Under Weltpolitik, Kaiser Wilhelm II demanded overseas colonies and global equality, alarming Britain during the Boer War and over the Berlin-Baghdad Railway. More critically, Admiral Tirpitz's 1898 and 1900 German Naval Laws built a North Sea battle fleet threatening Britain's vital food imports. Launching HMS Dreadnought in 1906 reset the contest, sparking Britain's 1909 panic and a 29–17 dreadnought race, while soaring army spending and Russia's 1913 Great Programme bred a dangerous \"now or never\" mindset among German commanders.</p><p>Regional crises in Morocco and the Balkans then interacted directly with these alliances and arms races to push Europe towards war. Germany's 1905 Tangier visit and 1911 Agadir gunboat crisis backfired, cementing secret Anglo-French army staff talks and the 1912 naval agreement guarding France's northern coast. Meanwhile, Austria-Hungary's 1908 annexation of Bosnia humiliated Russia and enraged Serbia, and the 1912–13 Balkan Wars doubled Serbia's territory and population. Fearful of losing its sole reliable partner, Berlin clung ever closer to Vienna, while generals built inflexible railway mobilisation timetables.</p><p>Overall, while Weltpolitik, naval competition, and Balkan nationalism created the hatreds and flashpoints, the Alliance System was the decisive multiplier of European tension. Without the Triple Alliance and Triple Entente binding six rival powers together, colonial and Balkan quarrels would have stayed local rather than threatening general war.</p>",
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Named Factor + 2 Alternative Factors + Links + Verdict (+4 SPaG) • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Named Factor & Limits",
+                  "prompt": "Evaluate the named factor in depth with exact factual detail and explain what it could not explain alone."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Alternative Factor 1",
+                  "prompt": "Develop a second major factor with concrete evidence and trace how it interacted with the named factor."
+                },
+                {
+                  "letter": "F3",
+                  "name": "Alternative Factor 2 / Bridge",
+                  "prompt": "Analyse a third distinct factor and show how multiple causes overlapped or triggered one another."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Judgement (+4 SPaG)",
+                  "prompt": "Deliver a clear, weighed verdict across causes while maintaining accurate specialist vocabulary (target 300–380 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To a significant extent, the named factor was crucial because... However, it cannot explain the outcome alone since...",
+                "A second decisive factor was... which interacted directly with the first factor by...",
+                "Overall, while these causes overlapped closely, the most decisive driver was... because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "More decisively",
+                "While this was necessary",
+                "Working in combination with",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Alliance System",
+                "Triple Alliance",
+                "Franco-Russian Alliance",
+                "Splendid Isolation",
+                "Entente Cordiale",
+                "Triple Entente",
+                "Encirclement",
+                "Two-front war"
+              ]
+            }
           }
         ]
       },
@@ -2737,7 +2860,44 @@
             "model_answer": "<p>Source C criticises the naval race by mocking leaders as reckless gamblers in <em>Puck</em> (September 1909). Kaiser Wilhelm II, John Bull, Uncle Sam, and Japan play poker with warships under the caption \"No Limit\" and \"raise you a Dreadnought!\". This reflects Admiral Tirpitz's Naval Laws and Britain's 1906 HMS Dreadnought sparking a panic in 1909 when Britain ordered eight dreadnoughts.</p>",
             "model": "<p>Source C criticises the naval race by mocking leaders as reckless gamblers in <em>Puck</em> (September 1909). Kaiser Wilhelm II, John Bull, Uncle Sam, and Japan play poker with warships under the caption \"No Limit\" and \"raise you a Dreadnought!\". This reflects Admiral Tirpitz's Naval Laws and Britain's 1906 HMS Dreadnought sparking a panic in 1909 when Britain ordered eight dreadnoughts.</p>",
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Source Detail + Contextual Knowledge • 1 Crisp Paragraph • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "S",
+                  "name": "Concrete Source Detail (AO3)",
+                  "prompt": "Select 1–2 specific visual or written clues directly from Source C that match the attitude named in the question."
+                },
+                {
+                  "letter": "K",
+                  "name": "Exact Contextual Proof (AO3 + AO1)",
+                  "prompt": "Explain what those details refer to using precise historical knowledge from the period (target 50–70 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Source C clearly supports this view because it shows/states \"...\"",
+                "From contextual knowledge of this period, this directly reflects..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This clearly reveals",
+                "Combined with",
+                "From historical context",
+                "Which confirms"
+              ],
+              "vocab_bank": [
+                "Weltpolitik",
+                "German Naval Laws",
+                "Admiral Tirpitz",
+                "HMS Dreadnought",
+                "Anglo-German naval race",
+                "Rearmament",
+                "Risk Theory",
+                "Krupp"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l2_q2",
@@ -2796,7 +2956,50 @@
             "model_answer": "<p>Source C is highly useful for revealing international alarm at the nature of the naval race by September 1909. Showing Kaiser Wilhelm II, John Bull, Japan, and Uncle Sam raising stakes with dreadnoughts under \"No Limit\" accurately reflects how Britain's 1906 launch of HMS Dreadnought wiped out older fleets and triggered Britain's 1909 \"We want eight!\" panic. As an American <em>Puck</em> magazine cover, it avoids European wartime bias, though its satire treats Britain's vital protection of island food imports as mere gambling.</p><p>Source E is equally valuable because Grand Admiral Tirpitz authored the 1898 and 1900 German Naval Laws. His explanation of a \"Risk Fleet\" accurately captures Germany's strategy of deterring a Royal Navy blockade to force equal respect. Published in 1919 after German defeat, his memoirs clearly seek to deflect war blame and disguise <em>Weltpolitik</em> ambitions, yet they remain indispensable for understanding Berlin's own strategic mindset—which ultimately drove Britain out of Splendid Isolation.</p><p>Together, Sources C and E are strongly complementary: Source C captures the spiralling global arms race of 1909, while Source E exposes the self-justifying naval doctrine that provoked British fear.</p>",
             "model": "<p>Source C is highly useful for revealing international alarm at the nature of the naval race by September 1909. Showing Kaiser Wilhelm II, John Bull, Japan, and Uncle Sam raising stakes with dreadnoughts under \"No Limit\" accurately reflects how Britain's 1906 launch of HMS Dreadnought wiped out older fleets and triggered Britain's 1909 \"We want eight!\" panic. As an American <em>Puck</em> magazine cover, it avoids European wartime bias, though its satire treats Britain's vital protection of island food imports as mere gambling.</p><p>Source E is equally valuable because Grand Admiral Tirpitz authored the 1898 and 1900 German Naval Laws. His explanation of a \"Risk Fleet\" accurately captures Germany's strategy of deterring a Royal Navy blockade to force equal respect. Published in 1919 after German defeat, his memoirs clearly seek to deflect war blame and disguise <em>Weltpolitik</em> ambitions, yet they remain indispensable for understanding Berlin's own strategic mindset—which ultimately drove Britain out of Splendid Isolation.</p><p>Together, Sources C and E are strongly complementary: Source C captures the spiralling global arms race of 1909, while Source E exposes the self-justifying naval doctrine that provoked British fear.</p>",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 5 (Part 1)"
+            "workbook_badge": "In Printed Workbook • Page 5 (Part 1)",
+            "scaffolding": {
+              "acronym": "Source C (Content + Context + Provenance) → Source E → Pair Judgement • 15 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Source C Analysis (AO3)",
+                  "prompt": "Evaluate what Source C reveals (content), test it with exact own knowledge, and explain how its author, date, and purpose affect its value."
+                },
+                {
+                  "letter": "2",
+                  "name": "Source E Analysis (AO3)",
+                  "prompt": "Evaluate Source E across content, own contextual knowledge, and specific provenance/motive at its exact date."
+                },
+                {
+                  "letter": "V",
+                  "name": "Pair Evaluation (Level 4 Lock)",
+                  "prompt": "Weigh how both sources complement each other as a pair for this enquiry (target 160–200 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Source C is valuable to a historian because its content reveals... which contextual knowledge confirms through...",
+                "Evaluating provenance at its exact date, Source C was produced to... making it useful despite...",
+                "Source E adds a vital perspective because... Taken together, both sources complement each other by..."
+              ],
+              "connectives_label": "Utility Connectives",
+              "connectives_bank": [
+                "Writing at that exact moment",
+                "Tested against context",
+                "Taken together",
+                "Complements this by"
+              ],
+              "vocab_bank": [
+                "Weltpolitik",
+                "German Naval Laws",
+                "Admiral Tirpitz",
+                "HMS Dreadnought",
+                "Anglo-German naval race",
+                "Rearmament",
+                "Risk Theory",
+                "Krupp"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l2_q4",
@@ -2836,7 +3039,55 @@
             "model_answer": "<p>The Anglo-German naval race was arguably the single most decisive reason relations deteriorated between 1897 and 1912 because it struck directly at Britain's island security. As an island importing most of its food and raw materials, Britain relied entirely on Royal Navy supremacy. Yet Admiral Tirpitz's 1898 and 1900 German Naval Laws built a modern High Seas Fleet concentrated in the North Sea—an unmistakable danger to English ports. When Britain launched HMS Dreadnought in 1906, older warships became obsolete, turning naval competition into a fierce public contest marked by Britain's 1909 \"We want eight!\" panic and a 29–17 lead by 1914. Even so, ships were built to serve political ambitions rather than in a vacuum.</p><p>Kaiser Wilhelm II's broader policy of Weltpolitik from 1897 generated the underlying distrust that made Tirpitz's fleet appear so menacing. Seeking \"a place in the sun\" equal to Britain's empire, the Kaiser's boastful 1896 telegram congratulating Boer rebels shocked London and exposed British isolation during the Boer War. Germany's late colonial push in Africa and the Pacific, alongside the Berlin-Baghdad Railway, raised British fears over the Suez Canal and India, convincing ministers that Germany was an aggressive, unpredictable rival.</p><p>Diplomatic realignments and Moroccan crises then interacted with naval fear to lock both powers into opposition. Alarmed by Germany's navy, Britain abandoned Splendid Isolation through the 1904 Entente Cordiale and 1907 Anglo-Russian Agreement. Berlin viewed the resulting Triple Entente as deliberate encirclement, prompting German probes at Tangier in 1905 and Agadir in 1911. When Germany sent <em>SMS Panther</em> to Agadir, David Lloyd George's Mansion House warning and the 1912 naval agreement guarding France's northern coast confirmed that naval and diplomatic rivalry had fused.</p><p>Overall, while Weltpolitik and colonial friction bred initial suspicion and pushed Britain towards France, the Anglo-German naval race was the primary cause of irreparable breakdown. Only a North Sea battle fleet directly threatened British survival, turning colonial rivals into likely wartime enemies by 1912.</p>",
             "model": "<p>The Anglo-German naval race was arguably the single most decisive reason relations deteriorated between 1897 and 1912 because it struck directly at Britain's island security. As an island importing most of its food and raw materials, Britain relied entirely on Royal Navy supremacy. Yet Admiral Tirpitz's 1898 and 1900 German Naval Laws built a modern High Seas Fleet concentrated in the North Sea—an unmistakable danger to English ports. When Britain launched HMS Dreadnought in 1906, older warships became obsolete, turning naval competition into a fierce public contest marked by Britain's 1909 \"We want eight!\" panic and a 29–17 lead by 1914. Even so, ships were built to serve political ambitions rather than in a vacuum.</p><p>Kaiser Wilhelm II's broader policy of Weltpolitik from 1897 generated the underlying distrust that made Tirpitz's fleet appear so menacing. Seeking \"a place in the sun\" equal to Britain's empire, the Kaiser's boastful 1896 telegram congratulating Boer rebels shocked London and exposed British isolation during the Boer War. Germany's late colonial push in Africa and the Pacific, alongside the Berlin-Baghdad Railway, raised British fears over the Suez Canal and India, convincing ministers that Germany was an aggressive, unpredictable rival.</p><p>Diplomatic realignments and Moroccan crises then interacted with naval fear to lock both powers into opposition. Alarmed by Germany's navy, Britain abandoned Splendid Isolation through the 1904 Entente Cordiale and 1907 Anglo-Russian Agreement. Berlin viewed the resulting Triple Entente as deliberate encirclement, prompting German probes at Tangier in 1905 and Agadir in 1911. When Germany sent <em>SMS Panther</em> to Agadir, David Lloyd George's Mansion House warning and the 1912 naval agreement guarding France's northern coast confirmed that naval and diplomatic rivalry had fused.</p><p>Overall, while Weltpolitik and colonial friction bred initial suspicion and pushed Britain towards France, the Anglo-German naval race was the primary cause of irreparable breakdown. Only a North Sea battle fleet directly threatened British survival, turning colonial rivals into likely wartime enemies by 1912.</p>",
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Named Factor + 2 Alternative Factors + Links + Verdict (+4 SPaG) • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Named Factor & Limits",
+                  "prompt": "Evaluate the named factor in depth with exact factual detail and explain what it could not explain alone."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Alternative Factor 1",
+                  "prompt": "Develop a second major factor with concrete evidence and trace how it interacted with the named factor."
+                },
+                {
+                  "letter": "F3",
+                  "name": "Alternative Factor 2 / Bridge",
+                  "prompt": "Analyse a third distinct factor and show how multiple causes overlapped or triggered one another."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Judgement (+4 SPaG)",
+                  "prompt": "Deliver a clear, weighed verdict across causes while maintaining accurate specialist vocabulary (target 300–380 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To a significant extent, the named factor was crucial because... However, it cannot explain the outcome alone since...",
+                "A second decisive factor was... which interacted directly with the first factor by...",
+                "Overall, while these causes overlapped closely, the most decisive driver was... because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "More decisively",
+                "While this was necessary",
+                "Working in combination with",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Weltpolitik",
+                "German Naval Laws",
+                "Admiral Tirpitz",
+                "HMS Dreadnought",
+                "Anglo-German naval race",
+                "Rearmament",
+                "Risk Theory",
+                "Krupp"
+              ]
+            }
           }
         ]
       },
@@ -4108,7 +4359,44 @@
             "model_answer": "<p>Source B shows leaders feared the Balkans could explode into European war by depicting five great powers—including Britain, Germany, and Austria—pressing nervously on the lid of a steaming cauldron labelled \"Balkan Troubles\". Published in <em>Punch</em> on 2 October 1912 as the First Balkan War began, it reflects genuine dread that Slav nationalism and Austro-Russian rivalry since the 1908 Bosnian Crisis could pull rival alliances into conflict.</p>",
             "model": "<p>Source B shows leaders feared the Balkans could explode into European war by depicting five great powers—including Britain, Germany, and Austria—pressing nervously on the lid of a steaming cauldron labelled \"Balkan Troubles\". Published in <em>Punch</em> on 2 October 1912 as the First Balkan War began, it reflects genuine dread that Slav nationalism and Austro-Russian rivalry since the 1908 Bosnian Crisis could pull rival alliances into conflict.</p>",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (Part 1)"
+            "workbook_badge": "In Printed Workbook • Page 7 (Part 1)",
+            "scaffolding": {
+              "acronym": "Source Detail + Contextual Knowledge • 1 Crisp Paragraph • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "S",
+                  "name": "Concrete Source Detail (AO3)",
+                  "prompt": "Select 1–2 specific visual or written clues directly from Source B that match the attitude named in the question."
+                },
+                {
+                  "letter": "K",
+                  "name": "Exact Contextual Proof (AO3 + AO1)",
+                  "prompt": "Explain what those details refer to using precise historical knowledge from the period (target 50–70 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Source B clearly supports this view because it shows/states \"...\"",
+                "From contextual knowledge of this period, this directly reflects..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This clearly reveals",
+                "Combined with",
+                "From historical context",
+                "Which confirms"
+              ],
+              "vocab_bank": [
+                "Moroccan Crises",
+                "Tangier",
+                "Algeciras",
+                "Agadir",
+                "Bosnian Crisis",
+                "Balkan Wars",
+                "Slav nationalism",
+                "Mansion House speech"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l3_q3",
@@ -4146,7 +4434,45 @@
             "model_answer": "<p>Between 1905 and 1911, two German challenges in Morocco backfired, hardening Europe's rival camps. First, in March 1905 Kaiser Wilhelm II visited Tangier to champion Moroccan independence and test the 1904 Entente Cordiale. Rather than breaking Anglo-French friendship, German pressure united Britain, Russia, Spain, and Italy behind France at the 1906 Algeciras Conference. Left with only Austria-Hungary's support, Berlin felt encircled while London and Paris began secret army staff talks.</p><p>Suspicion escalated sharply in July 1911 when French troops entered Fez and Germany sent the gunboat <em>SMS Panther</em> to Agadir, demanding French Congo land. Fearing Germany sought an Atlantic naval base threatening shipping lanes, David Lloyd George warned in his Mansion House speech that Britain would fight. Settling for small Congo swamps, Germany grew more resentful while Britain and France sealed the 1912 naval agreement.</p>",
             "model": "<p>Between 1905 and 1911, two German challenges in Morocco backfired, hardening Europe's rival camps. First, in March 1905 Kaiser Wilhelm II visited Tangier to champion Moroccan independence and test the 1904 Entente Cordiale. Rather than breaking Anglo-French friendship, German pressure united Britain, Russia, Spain, and Italy behind France at the 1906 Algeciras Conference. Left with only Austria-Hungary's support, Berlin felt encircled while London and Paris began secret army staff talks.</p><p>Suspicion escalated sharply in July 1911 when French troops entered Fez and Germany sent the gunboat <em>SMS Panther</em> to Agadir, demanding French Congo land. Fearing Germany sought an Atlantic naval base threatening shipping lanes, David Lloyd George warned in his Mansion House speech that Britain would fight. Settling for small Congo swamps, Germany grew more resentful while Britain and France sealed the 1912 naval agreement.</p>",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 7 (Part 1)"
+            "workbook_badge": "In Printed Workbook • Page 7 (Part 1)",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Moroccan Crises",
+                "Tangier",
+                "Algeciras",
+                "Agadir",
+                "Bosnian Crisis",
+                "Balkan Wars",
+                "Slav nationalism",
+                "Mansion House speech"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l3_q4",
@@ -4186,7 +4512,55 @@
             "model_answer": "<p>There is a compelling case that the Balkan Crises of 1908–13 posed the greatest danger to European peace because they threatened the survival of a great power directly. When Austria-Hungary formally annexed Bosnia-Herzegovina in October 1908, it crushed Serbian ambitions for a Greater Serbia and inflicted a bitter diplomatic humiliation on Russia under German war threats, leaving Tsar Nicholas II's ministers determined never to retreat again. Worse followed in the 1912–13 Balkan Wars: Serbia nearly doubled its territory and population, emerging battle-hardened even after Austria blocked its Adriatic port by backing Albania. Unlike colonial bargaining over African swamps, neither Vienna nor Belgrade could compromise over Slav nationalism without risking collapse—yet even these Balkan wars stayed localised until 1914.</p><p>By contrast, the Moroccan Crises of 1905 and 1911 were uniquely dangerous because they locked Western Europe's strongest powers into confrontation. Kaiser Wilhelm II's 1905 Tangier visit backfired at the 1906 Algeciras Conference, where Britain and Russia backed France and launched secret Anglo-French army talks. When Germany sent the gunboat <em>SMS Panther</em> to Agadir in 1911 demanding French Congo land, British fears of an Atlantic naval base prompted David Lloyd George's Mansion House speech warning of war, leading straight to the 1912 Anglo-French naval agreement.</p><p>Crucially, both crises interacted with the Alliance System and European rearmament to create a hair-trigger continent by 1914. Moroccan humiliations convinced Germany of deliberate encirclement, forcing Berlin to back Austria-Hungary—its only dependable partner—at almost any cost. Simultaneously, Balkan volatility drove Russia's 1913 Great Programme and Serbian weapons smuggling across the Bosnian border, convincing German generals that waiting past 1914 would leave them outnumbered.</p><p>Overall, while the Moroccan Crises built the Western alignment that ensured Britain would stand beside France, the Balkan Crises were ultimately more dangerous to peace. Colonial disputes could still be settled with Congo territory, whereas Austro-Serbian hatred and Russian prestige turned the Balkans into an unresolvable powder keg waiting for a spark.</p>",
             "model": "<p>There is a compelling case that the Balkan Crises of 1908–13 posed the greatest danger to European peace because they threatened the survival of a great power directly. When Austria-Hungary formally annexed Bosnia-Herzegovina in October 1908, it crushed Serbian ambitions for a Greater Serbia and inflicted a bitter diplomatic humiliation on Russia under German war threats, leaving Tsar Nicholas II's ministers determined never to retreat again. Worse followed in the 1912–13 Balkan Wars: Serbia nearly doubled its territory and population, emerging battle-hardened even after Austria blocked its Adriatic port by backing Albania. Unlike colonial bargaining over African swamps, neither Vienna nor Belgrade could compromise over Slav nationalism without risking collapse—yet even these Balkan wars stayed localised until 1914.</p><p>By contrast, the Moroccan Crises of 1905 and 1911 were uniquely dangerous because they locked Western Europe's strongest powers into confrontation. Kaiser Wilhelm II's 1905 Tangier visit backfired at the 1906 Algeciras Conference, where Britain and Russia backed France and launched secret Anglo-French army talks. When Germany sent the gunboat <em>SMS Panther</em> to Agadir in 1911 demanding French Congo land, British fears of an Atlantic naval base prompted David Lloyd George's Mansion House speech warning of war, leading straight to the 1912 Anglo-French naval agreement.</p><p>Crucially, both crises interacted with the Alliance System and European rearmament to create a hair-trigger continent by 1914. Moroccan humiliations convinced Germany of deliberate encirclement, forcing Berlin to back Austria-Hungary—its only dependable partner—at almost any cost. Simultaneously, Balkan volatility drove Russia's 1913 Great Programme and Serbian weapons smuggling across the Bosnian border, convincing German generals that waiting past 1914 would leave them outnumbered.</p><p>Overall, while the Moroccan Crises built the Western alignment that ensured Britain would stand beside France, the Balkan Crises were ultimately more dangerous to peace. Colonial disputes could still be settled with Congo territory, whereas Austro-Serbian hatred and Russian prestige turned the Balkans into an unresolvable powder keg waiting for a spark.</p>",
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Named Factor + 2 Alternative Factors + Links + Verdict (+4 SPaG) • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Named Factor & Limits",
+                  "prompt": "Evaluate the named factor in depth with exact factual detail and explain what it could not explain alone."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Alternative Factor 1",
+                  "prompt": "Develop a second major factor with concrete evidence and trace how it interacted with the named factor."
+                },
+                {
+                  "letter": "F3",
+                  "name": "Alternative Factor 2 / Bridge",
+                  "prompt": "Analyse a third distinct factor and show how multiple causes overlapped or triggered one another."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Judgement (+4 SPaG)",
+                  "prompt": "Deliver a clear, weighed verdict across causes while maintaining accurate specialist vocabulary (target 300–380 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To a significant extent, the named factor was crucial because... However, it cannot explain the outcome alone since...",
+                "A second decisive factor was... which interacted directly with the first factor by...",
+                "Overall, while these causes overlapped closely, the most decisive driver was... because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "More decisively",
+                "While this was necessary",
+                "Working in combination with",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Moroccan Crises",
+                "Tangier",
+                "Algeciras",
+                "Agadir",
+                "Bosnian Crisis",
+                "Balkan Wars",
+                "Slav nationalism",
+                "Mansion House speech"
+              ]
+            }
           }
         ]
       },
@@ -5462,7 +5836,44 @@
             "model_answer": "<p>Source B supports Britain's war decision by framing it as defending a small nation from bullying. F. H. Townsend draws a young boy capped \"Belgium\" guarding a gate marked \"No Thoroughfare\" against a large, club-wielding \"Germany\". Published in <em>Punch</em> on 12 August 1914, it reflects British outrage after Germany's 4 August Schlieffen Plan invasion broke the 1839 Treaty of London.</p>",
             "model": "<p>Source B supports Britain's war decision by framing it as defending a small nation from bullying. F. H. Townsend draws a young boy capped \"Belgium\" guarding a gate marked \"No Thoroughfare\" against a large, club-wielding \"Germany\". Published in <em>Punch</em> on 12 August 1914, it reflects British outrage after Germany's 4 August Schlieffen Plan invasion broke the 1839 Treaty of London.</p>",
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Source Detail + Contextual Knowledge • 1 Crisp Paragraph • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "S",
+                  "name": "Concrete Source Detail (AO3)",
+                  "prompt": "Select 1–2 specific visual or written clues directly from Source B that match the attitude named in the question."
+                },
+                {
+                  "letter": "K",
+                  "name": "Exact Contextual Proof (AO3 + AO1)",
+                  "prompt": "Explain what those details refer to using precise historical knowledge from the period (target 50–70 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Source B clearly supports this view because it shows/states \"...\"",
+                "From contextual knowledge of this period, this directly reflects..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This clearly reveals",
+                "Combined with",
+                "From historical context",
+                "Which confirms"
+              ],
+              "vocab_bank": [
+                "Black Hand",
+                "Gavrilo Princip",
+                "July Crisis",
+                "Blank Cheque",
+                "Ultimatum",
+                "Mobilisation",
+                "Schlieffen Plan",
+                "1839 Treaty of London"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l4_q2",
@@ -5521,7 +5932,50 @@
             "model_answer": "<p>Source C is highly useful for exposing Austro-Hungarian determination to fight after Sarajevo. Dated 25 July 1914, Serbia's official reply condemns anti-Austrian propaganda and accepts nine of ten demands, refusing only Austrian officials inside Serbian courts. This confirms Vienna used the 23 July ultimatum as a pretext, emboldened by Germany's 5 July Blank Cheque, to declare war on 28 July. Yet as an official Belgrade diplomatic note, it deliberately conceals how Serbian intelligence officers secretly funded the Black Hand before 28 June.</p><p>Source D is equally valuable for explaining why a Balkan crisis pulled Britain into war on 4 August 1914. British Ambassador Sir Edward Goschen's dispatch preserves Bethmann-Hollweg's genuine disbelief that Britain would fight over \"a scrap of paper\", revealing Berlin's fatal miscalculation while executing the Schlieffen Plan through Belgium. Naturally, Goschen spotlights German violation of the 1839 Treaty of London to justify Britain's ultimatum, omitting Britain's 1912 naval obligations to France and Channel security fears.</p><p>Together, Sources C and D complement each other powerfully: Source C reveals Vienna's refusal of Serbian compromise in Belgrade, while Source D exposes Berlin's reckless gamble over Belgian neutrality.</p>",
             "model": "<p>Source C is highly useful for exposing Austro-Hungarian determination to fight after Sarajevo. Dated 25 July 1914, Serbia's official reply condemns anti-Austrian propaganda and accepts nine of ten demands, refusing only Austrian officials inside Serbian courts. This confirms Vienna used the 23 July ultimatum as a pretext, emboldened by Germany's 5 July Blank Cheque, to declare war on 28 July. Yet as an official Belgrade diplomatic note, it deliberately conceals how Serbian intelligence officers secretly funded the Black Hand before 28 June.</p><p>Source D is equally valuable for explaining why a Balkan crisis pulled Britain into war on 4 August 1914. British Ambassador Sir Edward Goschen's dispatch preserves Bethmann-Hollweg's genuine disbelief that Britain would fight over \"a scrap of paper\", revealing Berlin's fatal miscalculation while executing the Schlieffen Plan through Belgium. Naturally, Goschen spotlights German violation of the 1839 Treaty of London to justify Britain's ultimatum, omitting Britain's 1912 naval obligations to France and Channel security fears.</p><p>Together, Sources C and D complement each other powerfully: Source C reveals Vienna's refusal of Serbian compromise in Belgrade, while Source D exposes Berlin's reckless gamble over Belgian neutrality.</p>",
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Source C (Content + Context + Provenance) → Source D → Pair Judgement • 15 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Source C Analysis (AO3)",
+                  "prompt": "Evaluate what Source C reveals (content), test it with exact own knowledge, and explain how its author, date, and purpose affect its value."
+                },
+                {
+                  "letter": "2",
+                  "name": "Source D Analysis (AO3)",
+                  "prompt": "Evaluate Source D across content, own contextual knowledge, and specific provenance/motive at its exact date."
+                },
+                {
+                  "letter": "V",
+                  "name": "Pair Evaluation (Level 4 Lock)",
+                  "prompt": "Weigh how both sources complement each other as a pair for this enquiry (target 160–200 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Source C is valuable to a historian because its content reveals... which contextual knowledge confirms through...",
+                "Evaluating provenance at its exact date, Source C was produced to... making it useful despite...",
+                "Source D adds a vital perspective because... Taken together, both sources complement each other by..."
+              ],
+              "connectives_label": "Utility Connectives",
+              "connectives_bank": [
+                "Writing at that exact moment",
+                "Tested against context",
+                "Taken together",
+                "Complements this by"
+              ],
+              "vocab_bank": [
+                "Black Hand",
+                "Gavrilo Princip",
+                "July Crisis",
+                "Blank Cheque",
+                "Ultimatum",
+                "Mobilisation",
+                "Schlieffen Plan",
+                "1839 Treaty of London"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l4_q4",
@@ -5561,7 +6015,55 @@
             "model_answer": "<p>Germany's 5 July 1914 Blank Cheque was arguably the decisive escalator that turned a Balkan assassination into a European war. Without Kaiser Wilhelm II's unconditional pledge of military backing even if Russia intervened, a cautious Austria-Hungary could scarcely have risked war against Russia's vast army. Emboldened by Berlin, Vienna waited nearly a month before delivering an intentionally humiliating 48-hour ultimatum on 23 July—demanding Austrian police inside Serbia—and declared war on 28 July even after Belgrade accepted nine of ten demands. Yet the Blank Cheque did not create the Austro-Serbian conflict itself, nor alone force Britain and France to fight.</p><p>Deep-rooted Slav nationalism and Austrian imperial fear provided both the spark and Vienna's determination to strike. After the 1908 Bosnian Crisis and 1912–13 Balkan Wars nearly doubled Serbia's territory and population, Serbian intelligence officers secretly funded the Black Hand, enabling nineteen-year-old Gavrilo Princip to shoot Archduke Franz Ferdinand and his wife Sophie in Sarajevo on 28 June 1914. Austrian leaders chose war on 28 July and shelled Belgrade on 29 July because they believed sparing Serbia would tear apart their multi-ethnic empire.</p><p>Once fighting began, Russian mobilisation and Germany's inflexible Schlieffen Plan chained Europe's alliances into general war. Remembering its 1908 Bosnian humiliation, Russia ordered full mobilisation on 30 July to protect Serbia. Because Berlin's generals insisted mobilisation meant war—needing to knock out France in six weeks before slow Russian railways gathered troops—Germany declared war on Russia (1 August) and France (3 August). Invading neutral Belgium on 4 August after King Albert I refused passage violated the 1839 Treaty of London, dismissed as a \"scrap of paper\", uniting Britain behind war alongside Channel coast security and 1912 Entente obligations.</p><p>Overall, Europe \"sleepwalked\" through multiple miscalculations by Belgrade, Vienna, St Petersburg, and London, yet Germany's Blank Cheque was the single most critical turning point. It unlocked Austria's war against Serbia, triggering Russian mobilisation and the Schlieffen Plan timetable that dragged all five great powers into August 1914.</p>",
             "model": "<p>Germany's 5 July 1914 Blank Cheque was arguably the decisive escalator that turned a Balkan assassination into a European war. Without Kaiser Wilhelm II's unconditional pledge of military backing even if Russia intervened, a cautious Austria-Hungary could scarcely have risked war against Russia's vast army. Emboldened by Berlin, Vienna waited nearly a month before delivering an intentionally humiliating 48-hour ultimatum on 23 July—demanding Austrian police inside Serbia—and declared war on 28 July even after Belgrade accepted nine of ten demands. Yet the Blank Cheque did not create the Austro-Serbian conflict itself, nor alone force Britain and France to fight.</p><p>Deep-rooted Slav nationalism and Austrian imperial fear provided both the spark and Vienna's determination to strike. After the 1908 Bosnian Crisis and 1912–13 Balkan Wars nearly doubled Serbia's territory and population, Serbian intelligence officers secretly funded the Black Hand, enabling nineteen-year-old Gavrilo Princip to shoot Archduke Franz Ferdinand and his wife Sophie in Sarajevo on 28 June 1914. Austrian leaders chose war on 28 July and shelled Belgrade on 29 July because they believed sparing Serbia would tear apart their multi-ethnic empire.</p><p>Once fighting began, Russian mobilisation and Germany's inflexible Schlieffen Plan chained Europe's alliances into general war. Remembering its 1908 Bosnian humiliation, Russia ordered full mobilisation on 30 July to protect Serbia. Because Berlin's generals insisted mobilisation meant war—needing to knock out France in six weeks before slow Russian railways gathered troops—Germany declared war on Russia (1 August) and France (3 August). Invading neutral Belgium on 4 August after King Albert I refused passage violated the 1839 Treaty of London, dismissed as a \"scrap of paper\", uniting Britain behind war alongside Channel coast security and 1912 Entente obligations.</p><p>Overall, Europe \"sleepwalked\" through multiple miscalculations by Belgrade, Vienna, St Petersburg, and London, yet Germany's Blank Cheque was the single most critical turning point. It unlocked Austria's war against Serbia, triggering Russian mobilisation and the Schlieffen Plan timetable that dragged all five great powers into August 1914.</p>",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 9 (Part 1)"
+            "workbook_badge": "In Printed Workbook • Page 9 (Part 1)",
+            "scaffolding": {
+              "acronym": "Named Factor + 2 Alternative Factors + Links + Verdict (+4 SPaG) • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Named Factor & Limits",
+                  "prompt": "Evaluate the named factor in depth with exact factual detail and explain what it could not explain alone."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Alternative Factor 1",
+                  "prompt": "Develop a second major factor with concrete evidence and trace how it interacted with the named factor."
+                },
+                {
+                  "letter": "F3",
+                  "name": "Alternative Factor 2 / Bridge",
+                  "prompt": "Analyse a third distinct factor and show how multiple causes overlapped or triggered one another."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Judgement (+4 SPaG)",
+                  "prompt": "Deliver a clear, weighed verdict across causes while maintaining accurate specialist vocabulary (target 300–380 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To a significant extent, the named factor was crucial because... However, it cannot explain the outcome alone since...",
+                "A second decisive factor was... which interacted directly with the first factor by...",
+                "Overall, while these causes overlapped closely, the most decisive driver was... because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "More decisively",
+                "While this was necessary",
+                "Working in combination with",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Black Hand",
+                "Gavrilo Princip",
+                "July Crisis",
+                "Blank Cheque",
+                "Ultimatum",
+                "Mobilisation",
+                "Schlieffen Plan",
+                "1839 Treaty of London"
+              ]
+            }
           }
         ]
       },
@@ -6844,7 +7346,44 @@
             "model_answer": "<p>Source B demonstrates the severe destruction caused by Germany’s August 1914 invasion of Belgium. The photograph reveals the roofless stone arches, bent beams, and deep mounds of masonry rubble inside Louvain University Library after German troops burned its medieval manuscripts. Contextually, Germany’s Schlieffen Plan gambled on crossing neutral Belgium rapidly, so eleven days of resistance at Liège and wrecked railways provoked fierce German reprisals.</p>",
             "model": "<p>Source B demonstrates the severe destruction caused by Germany’s August 1914 invasion of Belgium. The photograph reveals the roofless stone arches, bent beams, and deep mounds of masonry rubble inside Louvain University Library after German troops burned its medieval manuscripts. Contextually, Germany’s Schlieffen Plan gambled on crossing neutral Belgium rapidly, so eleven days of resistance at Liège and wrecked railways provoked fierce German reprisals.</p>",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Part 2)"
+            "workbook_badge": "In Printed Workbook • Page 11 (Part 2)",
+            "scaffolding": {
+              "acronym": "Source Detail + Contextual Knowledge • 1 Crisp Paragraph • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "S",
+                  "name": "Concrete Source Detail (AO3)",
+                  "prompt": "Select 1–2 specific visual or written clues directly from Source B that match the attitude named in the question."
+                },
+                {
+                  "letter": "K",
+                  "name": "Exact Contextual Proof (AO3 + AO1)",
+                  "prompt": "Explain what those details refer to using precise historical knowledge from the period (target 50–70 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Source B clearly supports this view because it shows/states \"...\"",
+                "From contextual knowledge of this period, this directly reflects..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This clearly reveals",
+                "Combined with",
+                "From historical context",
+                "Which confirms"
+              ],
+              "vocab_bank": [
+                "Schlieffen Plan",
+                "Moltke",
+                "Liège",
+                "BEF",
+                "Battle of the Marne",
+                "Race to the Sea",
+                "Trench stalemate",
+                "Western Front"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l5_q3",
@@ -6882,7 +7421,45 @@
             "model_answer": "<p>Between August and November 1914, the Schlieffen Plan’s collapse transformed a hoped-for six-week victory into permanent stalemate. First, Helmuth von Moltke had weakened the vital Belgian right wing and avoided Dutch territory, funnelling armies through a narrow bottleneck. Belgian resistance at Liège delayed Germany for eleven days behind blown bridges, while rapid BEF rifle fire at Mons (23 August) slowed their advance. Simultaneously, Russia mobilised in just ten days, panicking Moltke into pulling two corps eastwards.</p><p>Consequently, starving German armies failed to encircle Paris and opened a 30-mile gap at the Battle of the Marne (5–12 September). French forces and the BEF counter-attacked, driving Germany back 40 miles to dig trenches along the River Aisne. During the autumn Race to the Sea, Allied defenders held Ypres, locking 475 miles of trenches from Belgium to Switzerland.</p>",
             "model": "<p>Between August and November 1914, the Schlieffen Plan’s collapse transformed a hoped-for six-week victory into permanent stalemate. First, Helmuth von Moltke had weakened the vital Belgian right wing and avoided Dutch territory, funnelling armies through a narrow bottleneck. Belgian resistance at Liège delayed Germany for eleven days behind blown bridges, while rapid BEF rifle fire at Mons (23 August) slowed their advance. Simultaneously, Russia mobilised in just ten days, panicking Moltke into pulling two corps eastwards.</p><p>Consequently, starving German armies failed to encircle Paris and opened a 30-mile gap at the Battle of the Marne (5–12 September). French forces and the BEF counter-attacked, driving Germany back 40 miles to dig trenches along the River Aisne. During the autumn Race to the Sea, Allied defenders held Ypres, locking 475 miles of trenches from Belgium to Switzerland.</p>",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 11 (Part 2)"
+            "workbook_badge": "In Printed Workbook • Page 11 (Part 2)",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Schlieffen Plan",
+                "Moltke",
+                "Liège",
+                "BEF",
+                "Battle of the Marne",
+                "Race to the Sea",
+                "Trench stalemate",
+                "Western Front"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l5_q4",
@@ -6922,7 +7499,55 @@
             "model_answer": "<p>Belgian resistance dealt the Schlieffen Plan its first damaging blow because Count Schlieffen’s 1905 timetable left almost no margin for delay. Expecting Belgium to step aside, Germany instead met fierce defence around Liège, where forts held out for eleven days until Krupp 42 cm siege guns arrived. Belgian engineers also blew up bridges and tore up railways, forcing German soldiers to march exhausted miles on foot far ahead of supplies, while invading neutral Belgium immediately brought Britain and its professional BEF into the war. Yet Belgium alone could not defeat Germany’s vast army once Liège fell.</p><p>Equally decisive were flaws built into German leadership under Helmuth von Moltke and Schlieffen’s miscalculation of Russia. Before 1914, Moltke weakened the critical Belgian right wing by shifting divisions toward Alsace-Lorraine and East Prussia, and respected Dutch neutrality, funnelling forces through a narrow Belgian bottleneck. Meanwhile, Schlieffen’s assumption that Russia needed six weeks to mobilise collapsed when two Russian armies entered East Prussia in just ten days. Panicking, Moltke stripped two army corps and a cavalry division from the Western Front just before the decisive clash near Paris.</p><p>Those accumulated weaknesses proved fatal only because Allied forces exploited them on the battlefield. On 23 August at Mons, outnumbered BEF riflemen fired fifteen aimed rounds per minute, delaying Germany’s right flank for a vital day. By early September, hungry, depleted German columns lacked the strength to loop west around Paris; General Kluck swung east instead, opening a 30-mile gap between Germany’s First and Second Armies. Allied pilots spotted the breach, enabling French reserves—some rushed in six hundred Paris taxis—and the BEF to strike at the Battle of the Marne (5–12 September), driving Germany 40 miles back to the Aisne.</p><p>Overall, Belgian resistance cannot stand alone as the primary cause because each factor directly compounded the next. Belgian destruction slowed German supply lines and drew Britain into battle, Moltke’s troop cuts and rapid Russian mobilisation denied Germany the manpower needed to encircle Paris, and Allied commanders turned that resulting exhaustion and 30-mile gap into defeat at the Marne.</p>",
             "model": "<p>Belgian resistance dealt the Schlieffen Plan its first damaging blow because Count Schlieffen’s 1905 timetable left almost no margin for delay. Expecting Belgium to step aside, Germany instead met fierce defence around Liège, where forts held out for eleven days until Krupp 42 cm siege guns arrived. Belgian engineers also blew up bridges and tore up railways, forcing German soldiers to march exhausted miles on foot far ahead of supplies, while invading neutral Belgium immediately brought Britain and its professional BEF into the war. Yet Belgium alone could not defeat Germany’s vast army once Liège fell.</p><p>Equally decisive were flaws built into German leadership under Helmuth von Moltke and Schlieffen’s miscalculation of Russia. Before 1914, Moltke weakened the critical Belgian right wing by shifting divisions toward Alsace-Lorraine and East Prussia, and respected Dutch neutrality, funnelling forces through a narrow Belgian bottleneck. Meanwhile, Schlieffen’s assumption that Russia needed six weeks to mobilise collapsed when two Russian armies entered East Prussia in just ten days. Panicking, Moltke stripped two army corps and a cavalry division from the Western Front just before the decisive clash near Paris.</p><p>Those accumulated weaknesses proved fatal only because Allied forces exploited them on the battlefield. On 23 August at Mons, outnumbered BEF riflemen fired fifteen aimed rounds per minute, delaying Germany’s right flank for a vital day. By early September, hungry, depleted German columns lacked the strength to loop west around Paris; General Kluck swung east instead, opening a 30-mile gap between Germany’s First and Second Armies. Allied pilots spotted the breach, enabling French reserves—some rushed in six hundred Paris taxis—and the BEF to strike at the Battle of the Marne (5–12 September), driving Germany 40 miles back to the Aisne.</p><p>Overall, Belgian resistance cannot stand alone as the primary cause because each factor directly compounded the next. Belgian destruction slowed German supply lines and drew Britain into battle, Moltke’s troop cuts and rapid Russian mobilisation denied Germany the manpower needed to encircle Paris, and Allied commanders turned that resulting exhaustion and 30-mile gap into defeat at the Marne.</p>",
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Named Factor + 2 Alternative Factors + Links + Verdict (+4 SPaG) • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Named Factor & Limits",
+                  "prompt": "Evaluate the named factor in depth with exact factual detail and explain what it could not explain alone."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Alternative Factor 1",
+                  "prompt": "Develop a second major factor with concrete evidence and trace how it interacted with the named factor."
+                },
+                {
+                  "letter": "F3",
+                  "name": "Alternative Factor 2 / Bridge",
+                  "prompt": "Analyse a third distinct factor and show how multiple causes overlapped or triggered one another."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Judgement (+4 SPaG)",
+                  "prompt": "Deliver a clear, weighed verdict across causes while maintaining accurate specialist vocabulary (target 300–380 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To a significant extent, the named factor was crucial because... However, it cannot explain the outcome alone since...",
+                "A second decisive factor was... which interacted directly with the first factor by...",
+                "Overall, while these causes overlapped closely, the most decisive driver was... because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "More decisively",
+                "While this was necessary",
+                "Working in combination with",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Schlieffen Plan",
+                "Moltke",
+                "Liège",
+                "BEF",
+                "Battle of the Marne",
+                "Race to the Sea",
+                "Trench stalemate",
+                "Western Front"
+              ]
+            }
           }
         ]
       },
@@ -8190,7 +8815,44 @@
             "model_answer": "<p>Source C reveals two deadly technological dangers of trench warfare. The July 1916 photograph depicts a two-man British crew wearing cloth PH anti-gas hoods while firing a water-cooled Vickers machine gun from a shallow pit. Contextually, Germany’s chlorine gas attack at Ypres in April 1915 forced armies to issue respirators, while machine guns firing 500–600 rounds per minute mowed down attackers across barbed wire.</p>",
             "model": "<p>Source C reveals two deadly technological dangers of trench warfare. The July 1916 photograph depicts a two-man British crew wearing cloth PH anti-gas hoods while firing a water-cooled Vickers machine gun from a shallow pit. Contextually, Germany’s chlorine gas attack at Ypres in April 1915 forced armies to issue respirators, while machine guns firing 500–600 rounds per minute mowed down attackers across barbed wire.</p>",
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Source Detail + Contextual Knowledge • 1 Crisp Paragraph • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "S",
+                  "name": "Concrete Source Detail (AO3)",
+                  "prompt": "Select 1–2 specific visual or written clues directly from Source C that match the attitude named in the question."
+                },
+                {
+                  "letter": "K",
+                  "name": "Exact Contextual Proof (AO3 + AO1)",
+                  "prompt": "Explain what those details refer to using precise historical knowledge from the period (target 50–70 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Source C clearly supports this view because it shows/states \"...\"",
+                "From contextual knowledge of this period, this directly reflects..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This clearly reveals",
+                "Combined with",
+                "From historical context",
+                "Which confirms"
+              ],
+              "vocab_bank": [
+                "No man’s land",
+                "Dugouts",
+                "Trench foot",
+                "War of attrition",
+                "Creeping barrage",
+                "Poison gas",
+                "Mark I tank",
+                "Aircraft reconnaissance"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l6_q2",
@@ -8249,7 +8911,50 @@
             "model_answer": "<p>Source A is highly useful for uncovering everyday trench conditions in 1915–1916. Private Shephard’s diary describes ankle-deep water on duckboards, mud-soaked coats, and bold rats—confirming wider evidence of trench foot, body lice, and exhausting four-day front-line rotations. As an infantryman’s private diary rather than wartime propaganda, it candidly reveals daily misery, though focusing on routine mud omits heavy artillery—which caused over 60% of casualties—and shell shock.</p><p>Source E is equally valuable for evaluating early tank technology during its Flers debut on 15 September 1916. The commander balances severe mechanical flaws—110-degree heat, choking fumes, and half the Mark I tanks ditching—against real tactical shock when tanks crushed barbed wire and forced German surrenders. Written by a Tank Corps participant, it explains why generals refined armour until 476 tanks advanced four miles at Cambrai in 1917, though it omits poison gas, creeping barrages, and aircraft spotting.</p><p>Together, Sources A and E work powerfully as a pair: Source A reveals the gruelling trench environment soldiers endured, while Source E demonstrates how experimental weapons gradually challenged defensive deadlock.</p>",
             "model": "<p>Source A is highly useful for uncovering everyday trench conditions in 1915–1916. Private Shephard’s diary describes ankle-deep water on duckboards, mud-soaked coats, and bold rats—confirming wider evidence of trench foot, body lice, and exhausting four-day front-line rotations. As an infantryman’s private diary rather than wartime propaganda, it candidly reveals daily misery, though focusing on routine mud omits heavy artillery—which caused over 60% of casualties—and shell shock.</p><p>Source E is equally valuable for evaluating early tank technology during its Flers debut on 15 September 1916. The commander balances severe mechanical flaws—110-degree heat, choking fumes, and half the Mark I tanks ditching—against real tactical shock when tanks crushed barbed wire and forced German surrenders. Written by a Tank Corps participant, it explains why generals refined armour until 476 tanks advanced four miles at Cambrai in 1917, though it omits poison gas, creeping barrages, and aircraft spotting.</p><p>Together, Sources A and E work powerfully as a pair: Source A reveals the gruelling trench environment soldiers endured, while Source E demonstrates how experimental weapons gradually challenged defensive deadlock.</p>",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 13 (Part 2)"
+            "workbook_badge": "In Printed Workbook • Page 13 (Part 2)",
+            "scaffolding": {
+              "acronym": "Source A (Content + Context + Provenance) → Source E → Pair Judgement • 15 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Source A Analysis (AO3)",
+                  "prompt": "Evaluate what Source A reveals (content), test it with exact own knowledge, and explain how its author, date, and purpose affect its value."
+                },
+                {
+                  "letter": "2",
+                  "name": "Source E Analysis (AO3)",
+                  "prompt": "Evaluate Source E across content, own contextual knowledge, and specific provenance/motive at its exact date."
+                },
+                {
+                  "letter": "V",
+                  "name": "Pair Evaluation (Level 4 Lock)",
+                  "prompt": "Weigh how both sources complement each other as a pair for this enquiry (target 160–200 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Source A is valuable to a historian because its content reveals... which contextual knowledge confirms through...",
+                "Evaluating provenance at its exact date, Source A was produced to... making it useful despite...",
+                "Source E adds a vital perspective because... Taken together, both sources complement each other by..."
+              ],
+              "connectives_label": "Utility Connectives",
+              "connectives_bank": [
+                "Writing at that exact moment",
+                "Tested against context",
+                "Taken together",
+                "Complements this by"
+              ],
+              "vocab_bank": [
+                "No man’s land",
+                "Dugouts",
+                "Trench foot",
+                "War of attrition",
+                "Creeping barrage",
+                "Poison gas",
+                "Mark I tank",
+                "Aircraft reconnaissance"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l6_q4",
@@ -8289,7 +8994,55 @@
             "model_answer": "<p>Between 1914 and 1917, new weapons such as poison gas and early tanks largely failed to break the trench stalemate, even though they altered battlefield tactics. Germany’s release of green chlorine gas at Ypres in April 1915—later joined by phosgene and mustard gas—caused panic and agony, yet unpredictable winds threatened attackers and rapid deployment of cloth anti-gas hoods and respirators blunted its strategic impact. Similarly, Mark I tanks deployed at Flers on the Somme in September 1916 moved at walking pace, choked crews in 110-degree heat, and ditched in shell holes. Even when 476 tanks smashed four miles through German lines at Cambrai in November 1917, gains could not be exploited permanently.</p><p>Headline inventions struggled primarily because layered defensive technology remained superior throughout 1914–1917. Across cratered no man’s land, thirty-yard belts of barbed wire slowed attacking waves in front of two-man Vickers and Maxim machine guns firing 500 to 600 bullets per minute. Deep thirty-foot dugouts shielded defenders from preliminary shellfire, while support and reserve trenches rushed fresh troops forward through communication trenches. Because attackers lacked portable radios once shells snapped telephone wires, generals were trapped in a grinding war of attrition.</p><p>Yet dismissing all technological change before 1918 overlooks quieter, decisive advances in heavy artillery and aircraft reconnaissance. Responsible for over 60% of casualties, artillery shifted from week-long bombardments—which churned mud and warned defenders—to the 1916–1917 creeping barrage, firing a moving shell curtain just ahead of walking infantry. Simultaneously, fragile biplanes photographed enemy trenches, spotted hidden artillery batteries, and fought in Sopwith Camels for air superiority, turning sky and guns into effective partners.</p><p>Ultimately, the statement holds true for 1914–1917 because individual weapons could not defeat a deep trench network on their own. Poison gas was neutralised by respirators and early tanks broke down in mud created by heavy shelling, yet combining creeping barrages, aerial spotting, and massed armour by Cambrai in late 1917 forged the exact methods that later broke stalemate in 1918.</p>",
             "model": "<p>Between 1914 and 1917, new weapons such as poison gas and early tanks largely failed to break the trench stalemate, even though they altered battlefield tactics. Germany’s release of green chlorine gas at Ypres in April 1915—later joined by phosgene and mustard gas—caused panic and agony, yet unpredictable winds threatened attackers and rapid deployment of cloth anti-gas hoods and respirators blunted its strategic impact. Similarly, Mark I tanks deployed at Flers on the Somme in September 1916 moved at walking pace, choked crews in 110-degree heat, and ditched in shell holes. Even when 476 tanks smashed four miles through German lines at Cambrai in November 1917, gains could not be exploited permanently.</p><p>Headline inventions struggled primarily because layered defensive technology remained superior throughout 1914–1917. Across cratered no man’s land, thirty-yard belts of barbed wire slowed attacking waves in front of two-man Vickers and Maxim machine guns firing 500 to 600 bullets per minute. Deep thirty-foot dugouts shielded defenders from preliminary shellfire, while support and reserve trenches rushed fresh troops forward through communication trenches. Because attackers lacked portable radios once shells snapped telephone wires, generals were trapped in a grinding war of attrition.</p><p>Yet dismissing all technological change before 1918 overlooks quieter, decisive advances in heavy artillery and aircraft reconnaissance. Responsible for over 60% of casualties, artillery shifted from week-long bombardments—which churned mud and warned defenders—to the 1916–1917 creeping barrage, firing a moving shell curtain just ahead of walking infantry. Simultaneously, fragile biplanes photographed enemy trenches, spotted hidden artillery batteries, and fought in Sopwith Camels for air superiority, turning sky and guns into effective partners.</p><p>Ultimately, the statement holds true for 1914–1917 because individual weapons could not defeat a deep trench network on their own. Poison gas was neutralised by respirators and early tanks broke down in mud created by heavy shelling, yet combining creeping barrages, aerial spotting, and massed armour by Cambrai in late 1917 forged the exact methods that later broke stalemate in 1918.</p>",
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Named Factor + 2 Alternative Factors + Links + Verdict (+4 SPaG) • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Named Factor & Limits",
+                  "prompt": "Evaluate the named factor in depth with exact factual detail and explain what it could not explain alone."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Alternative Factor 1",
+                  "prompt": "Develop a second major factor with concrete evidence and trace how it interacted with the named factor."
+                },
+                {
+                  "letter": "F3",
+                  "name": "Alternative Factor 2 / Bridge",
+                  "prompt": "Analyse a third distinct factor and show how multiple causes overlapped or triggered one another."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Judgement (+4 SPaG)",
+                  "prompt": "Deliver a clear, weighed verdict across causes while maintaining accurate specialist vocabulary (target 300–380 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To a significant extent, the named factor was crucial because... However, it cannot explain the outcome alone since...",
+                "A second decisive factor was... which interacted directly with the first factor by...",
+                "Overall, while these causes overlapped closely, the most decisive driver was... because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "More decisively",
+                "While this was necessary",
+                "Working in combination with",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "No man’s land",
+                "Dugouts",
+                "Trench foot",
+                "War of attrition",
+                "Creeping barrage",
+                "Poison gas",
+                "Mark I tank",
+                "Aircraft reconnaissance"
+              ]
+            }
           }
         ]
       },
@@ -9571,7 +10324,44 @@
             "model_answer": "<p>Source B vividly shows how terrible conditions hindered fighting at Passchendaele in autumn 1917. The October photograph shows around twenty British gunners hauling a single 18-pounder field gun through deep churned mud beside shattered wooden duckboards at Langemarck. Contextually, four million preliminary shells smashed Flanders’ drainage pipes before the wettest August in decades struck, sinking tanks and costing 245,000 Allied casualties.</p>",
             "model": "<p>Source B vividly shows how terrible conditions hindered fighting at Passchendaele in autumn 1917. The October photograph shows around twenty British gunners hauling a single 18-pounder field gun through deep churned mud beside shattered wooden duckboards at Langemarck. Contextually, four million preliminary shells smashed Flanders’ drainage pipes before the wettest August in decades struck, sinking tanks and costing 245,000 Allied casualties.</p>",
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Source Detail + Contextual Knowledge • 1 Crisp Paragraph • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "S",
+                  "name": "Concrete Source Detail (AO3)",
+                  "prompt": "Select 1–2 specific visual or written clues directly from Source B that match the attitude named in the question."
+                },
+                {
+                  "letter": "K",
+                  "name": "Exact Contextual Proof (AO3 + AO1)",
+                  "prompt": "Explain what those details refer to using precise historical knowledge from the period (target 50–70 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Source B clearly supports this view because it shows/states \"...\"",
+                "From contextual knowledge of this period, this directly reflects..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This clearly reveals",
+                "Combined with",
+                "From historical context",
+                "Which confirms"
+              ],
+              "vocab_bank": [
+                "Battle of Verdun",
+                "Falkenhayn",
+                "Pétain",
+                "Battle of the Somme",
+                "General Haig",
+                "Pals Battalions",
+                "Passchendaele",
+                "British West Indies Regiment"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l7_q3",
@@ -9609,7 +10399,45 @@
             "model_answer": "<p>In 1916, Verdun and the Somme turned the Western Front into deliberate attrition. First, in February German commander Erich von Falkenhayn attacked Verdun to \"bleed France white\", assuming French pride would feed every reserve regiment into German artillery. However, General Philippe Pétain rotated fresh troops and shells continuously along the narrow Sacred Way, locking both armies in a ten-month battle that cost 377,000 French and 337,000 German casualties for almost no ground.</p><p>Second, France’s crisis forced General Haig to launch the Battle of the Somme on 1 July 1916 to relieve Verdun. Because a third of Britain’s 1.5 million shells failed to explode, German wire stayed intact and deep chalk dugouts protected machine-gunners, causing 57,470 British casualties on Day 1. Fighting until November cost 420,000 British, 200,000 French, and 465,000 German casualties for seven miles.</p>",
             "model": "<p>In 1916, Verdun and the Somme turned the Western Front into deliberate attrition. First, in February German commander Erich von Falkenhayn attacked Verdun to \"bleed France white\", assuming French pride would feed every reserve regiment into German artillery. However, General Philippe Pétain rotated fresh troops and shells continuously along the narrow Sacred Way, locking both armies in a ten-month battle that cost 377,000 French and 337,000 German casualties for almost no ground.</p><p>Second, France’s crisis forced General Haig to launch the Battle of the Somme on 1 July 1916 to relieve Verdun. Because a third of Britain’s 1.5 million shells failed to explode, German wire stayed intact and deep chalk dugouts protected machine-gunners, causing 57,470 British casualties on Day 1. Fighting until November cost 420,000 British, 200,000 French, and 465,000 German casualties for seven miles.</p>",
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Battle of Verdun",
+                "Falkenhayn",
+                "Pétain",
+                "Battle of the Somme",
+                "General Haig",
+                "Pals Battalions",
+                "Passchendaele",
+                "British West Indies Regiment"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l7_q4",
@@ -9649,7 +10477,55 @@
             "model_answer": "<p>Critics have compelling evidence that General Sir Douglas Haig’s tactical decisions produced needless slaughter at the Somme (1916) and Passchendaele (1917). Before 1 July 1916, Haig trusted a seven-day bombardment of 1.5 million shells to clear no man’s land; in reality, a third were duds, leaving barbed wire intact and German gunners safe in forty-foot chalk dugouts. Sending citizen Pals Battalions walking slowly under 66-pound packs led to 57,470 British casualties on Day 1 alone. Worse, Haig refused to halt failing attacks, bleeding 420,000 British casualties for seven miles at the Somme and pushing through flooded Flanders mud at Passchendaele—after four million shells destroyed drainage pipes—for 245,000 Allied losses.</p><p>Yet condemning Haig solely as an incompetent butcher ignores the severe strategic pressures dictating Allied timing. Britain could not wait passively while Germany crushed its allies: in 1916, France faced collapse at Verdun under Falkenhayn’s attrition offensive, compelling Haig to attack on the Somme to relieve French armies. By summer 1917, French troops had mutinied after bloody spring setbacks, leaving Britain to shoulder Western Front attacks, while German U-boats based at Belgian ports Ostend and Zeebrugge were bringing Britain close to starvation.</p><p>Equally important, military historians note a real tactical learning curve beneath Haig’s command between 1916 and 1917. After 1 July, British forces pioneered precision creeping barrages, air-spotted counter-battery fire, and Mark I tanks at Flers in September 1916—methods refined by Canadian divisions capturing Vimy Ridge in April 1917 and by 476 tanks at Cambrai. Simultaneously, Somme and Passchendaele attrition inflicted roughly 465,000 and 220,000 German casualties respectively, steadily hollowing out Germany’s veteran army.</p><p>Ultimately, Haig’s record combines real strategic necessity with stubborn tactical error. Allied survival forced Britain onto the offensive in both 1916 and 1917, and his forces eventually mastered combined-arms fighting while exhausting Germany’s reserves; nevertheless, over-optimistic Day-1 orders at the Somme and persisting through liquid Flanders mud at Passchendaele caused heavy, avoidable human loss.</p>",
             "model": "<p>Critics have compelling evidence that General Sir Douglas Haig’s tactical decisions produced needless slaughter at the Somme (1916) and Passchendaele (1917). Before 1 July 1916, Haig trusted a seven-day bombardment of 1.5 million shells to clear no man’s land; in reality, a third were duds, leaving barbed wire intact and German gunners safe in forty-foot chalk dugouts. Sending citizen Pals Battalions walking slowly under 66-pound packs led to 57,470 British casualties on Day 1 alone. Worse, Haig refused to halt failing attacks, bleeding 420,000 British casualties for seven miles at the Somme and pushing through flooded Flanders mud at Passchendaele—after four million shells destroyed drainage pipes—for 245,000 Allied losses.</p><p>Yet condemning Haig solely as an incompetent butcher ignores the severe strategic pressures dictating Allied timing. Britain could not wait passively while Germany crushed its allies: in 1916, France faced collapse at Verdun under Falkenhayn’s attrition offensive, compelling Haig to attack on the Somme to relieve French armies. By summer 1917, French troops had mutinied after bloody spring setbacks, leaving Britain to shoulder Western Front attacks, while German U-boats based at Belgian ports Ostend and Zeebrugge were bringing Britain close to starvation.</p><p>Equally important, military historians note a real tactical learning curve beneath Haig’s command between 1916 and 1917. After 1 July, British forces pioneered precision creeping barrages, air-spotted counter-battery fire, and Mark I tanks at Flers in September 1916—methods refined by Canadian divisions capturing Vimy Ridge in April 1917 and by 476 tanks at Cambrai. Simultaneously, Somme and Passchendaele attrition inflicted roughly 465,000 and 220,000 German casualties respectively, steadily hollowing out Germany’s veteran army.</p><p>Ultimately, Haig’s record combines real strategic necessity with stubborn tactical error. Allied survival forced Britain onto the offensive in both 1916 and 1917, and his forces eventually mastered combined-arms fighting while exhausting Germany’s reserves; nevertheless, over-optimistic Day-1 orders at the Somme and persisting through liquid Flanders mud at Passchendaele caused heavy, avoidable human loss.</p>",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 15 (Part 2)"
+            "workbook_badge": "In Printed Workbook • Page 15 (Part 2)",
+            "scaffolding": {
+              "acronym": "Named Factor + 2 Alternative Factors + Links + Verdict (+4 SPaG) • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Named Factor & Limits",
+                  "prompt": "Evaluate the named factor in depth with exact factual detail and explain what it could not explain alone."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Alternative Factor 1",
+                  "prompt": "Develop a second major factor with concrete evidence and trace how it interacted with the named factor."
+                },
+                {
+                  "letter": "F3",
+                  "name": "Alternative Factor 2 / Bridge",
+                  "prompt": "Analyse a third distinct factor and show how multiple causes overlapped or triggered one another."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Judgement (+4 SPaG)",
+                  "prompt": "Deliver a clear, weighed verdict across causes while maintaining accurate specialist vocabulary (target 300–380 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To a significant extent, the named factor was crucial because... However, it cannot explain the outcome alone since...",
+                "A second decisive factor was... which interacted directly with the first factor by...",
+                "Overall, while these causes overlapped closely, the most decisive driver was... because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "More decisively",
+                "While this was necessary",
+                "Working in combination with",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Battle of Verdun",
+                "Falkenhayn",
+                "Pétain",
+                "Battle of the Somme",
+                "General Haig",
+                "Pals Battalions",
+                "Passchendaele",
+                "British West Indies Regiment"
+              ]
+            }
           }
         ]
       },
@@ -10918,7 +11794,44 @@
             "model_answer": "<p>Source D explains why German U-boats posed a deadly invisible threat to Britain. The cutaway illustration shows a submerged commander peering through a raised periscope to stalk surface steamships and sailing vessels unseen. Contextually, trapped in port after Jutland (1916), Germany launched unrestricted submarine warfare in February 1917, sinking 860,000 tons in April and leaving Britain six weeks of wheat.</p>",
             "model": "<p>Source D explains why German U-boats posed a deadly invisible threat to Britain. The cutaway illustration shows a submerged commander peering through a raised periscope to stalk surface steamships and sailing vessels unseen. Contextually, trapped in port after Jutland (1916), Germany launched unrestricted submarine warfare in February 1917, sinking 860,000 tons in April and leaving Britain six weeks of wheat.</p>",
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Source Detail + Contextual Knowledge • 1 Crisp Paragraph • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "S",
+                  "name": "Concrete Source Detail (AO3)",
+                  "prompt": "Select 1–2 specific visual or written clues directly from Source D that match the attitude named in the question."
+                },
+                {
+                  "letter": "K",
+                  "name": "Exact Contextual Proof (AO3 + AO1)",
+                  "prompt": "Explain what those details refer to using precise historical knowledge from the period (target 50–70 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Source D clearly supports this view because it shows/states \"...\"",
+                "From contextual knowledge of this period, this directly reflects..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This clearly reveals",
+                "Combined with",
+                "From historical context",
+                "Which confirms"
+              ],
+              "vocab_bank": [
+                "Gallipoli Campaign",
+                "ANZAC",
+                "Mustafa Kemal",
+                "British naval blockade",
+                "Battle of Jutland",
+                "Lusitania",
+                "Unrestricted submarine warfare",
+                "Convoys"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l8_q2",
@@ -10977,7 +11890,50 @@
             "model_answer": "<p>Source A is highly useful for exposing the terrain and planning blunders crippling Allied landings on 25 April 1915. The ANZAC corporal’s diary describes troops climbing sheer cliffs without maps or water beneath entrenched Turkish machine guns. Contextually, failed March naval attacks in the Dardanelles had forfeited surprise, letting Ottoman troops fortify beaches. Written by a frontline participant, Source A avoids official optimism, though focusing on one landing omits summer heat and dysentery.</p><p>Source C is equally valuable for showing why Ottoman resistance halted the invasion on Day 1. Mustafa Kemal’s command to his 57th Regiment—\"I order you to die!\"—explains how fierce Turkish resolve held the ridges until reinforcements arrived. As a real-time 25 April battle order rather than a later memoir, it reveals Ottoman determination to defend Constantinople, though it omits Churchill’s flawed naval strategy and the January 1916 withdrawal after 250,000 casualties.</p><p>Taken together, Sources A and C form an insightful opposing pair: Source A exposes Allied logistical chaos below the cliffs, while Source C explains the Turkish leadership that sealed failure above them.</p>",
             "model": "<p>Source A is highly useful for exposing the terrain and planning blunders crippling Allied landings on 25 April 1915. The ANZAC corporal’s diary describes troops climbing sheer cliffs without maps or water beneath entrenched Turkish machine guns. Contextually, failed March naval attacks in the Dardanelles had forfeited surprise, letting Ottoman troops fortify beaches. Written by a frontline participant, Source A avoids official optimism, though focusing on one landing omits summer heat and dysentery.</p><p>Source C is equally valuable for showing why Ottoman resistance halted the invasion on Day 1. Mustafa Kemal’s command to his 57th Regiment—\"I order you to die!\"—explains how fierce Turkish resolve held the ridges until reinforcements arrived. As a real-time 25 April battle order rather than a later memoir, it reveals Ottoman determination to defend Constantinople, though it omits Churchill’s flawed naval strategy and the January 1916 withdrawal after 250,000 casualties.</p><p>Taken together, Sources A and C form an insightful opposing pair: Source A exposes Allied logistical chaos below the cliffs, while Source C explains the Turkish leadership that sealed failure above them.</p>",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 17 (Part 2)"
+            "workbook_badge": "In Printed Workbook • Page 17 (Part 2)",
+            "scaffolding": {
+              "acronym": "Source A (Content + Context + Provenance) → Source C → Pair Judgement • 15 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Source A Analysis (AO3)",
+                  "prompt": "Evaluate what Source A reveals (content), test it with exact own knowledge, and explain how its author, date, and purpose affect its value."
+                },
+                {
+                  "letter": "2",
+                  "name": "Source C Analysis (AO3)",
+                  "prompt": "Evaluate Source C across content, own contextual knowledge, and specific provenance/motive at its exact date."
+                },
+                {
+                  "letter": "V",
+                  "name": "Pair Evaluation (Level 4 Lock)",
+                  "prompt": "Weigh how both sources complement each other as a pair for this enquiry (target 160–200 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Source A is valuable to a historian because its content reveals... which contextual knowledge confirms through...",
+                "Evaluating provenance at its exact date, Source A was produced to... making it useful despite...",
+                "Source C adds a vital perspective because... Taken together, both sources complement each other by..."
+              ],
+              "connectives_label": "Utility Connectives",
+              "connectives_bank": [
+                "Writing at that exact moment",
+                "Tested against context",
+                "Taken together",
+                "Complements this by"
+              ],
+              "vocab_bank": [
+                "Gallipoli Campaign",
+                "ANZAC",
+                "Mustafa Kemal",
+                "British naval blockade",
+                "Battle of Jutland",
+                "Lusitania",
+                "Unrestricted submarine warfare",
+                "Convoys"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l8_q4",
@@ -11017,7 +11973,55 @@
             "model_answer": "<p>Britain’s naval blockade was undeniably the quiet, relentless engine of Allied sea power between 1914 and 1917. Imposed across the North Sea from August 1914, the Royal Navy cut Germany off from vital imports of food, oil, rubber, and nitrates required for shell explosives. Unlike isolated surface clashes, this blockade tightened continuously for over three years, inflicting severe shortages on German civilians and war industries by 1916. Yet a blockade works slowly: without surviving Germany’s surface and underwater counter-attacks, Britain risked losing the war before shortages broke Berlin.</p><p>Crucially, the blockade could only continue because Britain won strategic control at the Battle of Jutland in 1916. When Germany’s High Seas Fleet sailed out to break the North Sea stranglehold, German gunners sank fourteen British ships—including three battlecruisers—against eleven German losses. However, Admiral Jellicoe’s Grand Fleet twice forced the German fleet to retreat, and Germany never risked its capital ships in a major battle again. Jutland therefore kept Germany’s surface fleet rusting in port while Britain’s blockade held firm.</p><p>Just as decisive was Germany’s U-boat campaign and Britain’s May 1917 convoy response. Bottled up on the surface, Germany turned to submarines, torpedoing the <em>Lusitania</em> in May 1915 (killing 1,198 civilians including 128 Americans) before gambling on unrestricted submarine warfare in February 1917 to starve Britain quickly. By April 1917, U-boats sank 860,000 tons in a month and left Britain with six weeks of wheat. Overruling cautious admirals, Prime Minister David Lloyd George introduced protected convoys of merchant ships guarded by British and newly arrived American destroyers with depth charges—slashing losses below 1% while US entry turned the tide.</p><p>Ultimately, the War at Sea between 1914 and 1917 operated as one tightly connected struggle rather than isolated events. Jutland protected the Royal Navy’s North Sea blockade; that blockade drove German leaders into reckless unrestricted U-boat warfare; and protected convoys defeated the submarines, ensuring Britain’s slow blockade outlasted Germany’s home front while American troops crossed safely.</p>",
             "model": "<p>Britain’s naval blockade was undeniably the quiet, relentless engine of Allied sea power between 1914 and 1917. Imposed across the North Sea from August 1914, the Royal Navy cut Germany off from vital imports of food, oil, rubber, and nitrates required for shell explosives. Unlike isolated surface clashes, this blockade tightened continuously for over three years, inflicting severe shortages on German civilians and war industries by 1916. Yet a blockade works slowly: without surviving Germany’s surface and underwater counter-attacks, Britain risked losing the war before shortages broke Berlin.</p><p>Crucially, the blockade could only continue because Britain won strategic control at the Battle of Jutland in 1916. When Germany’s High Seas Fleet sailed out to break the North Sea stranglehold, German gunners sank fourteen British ships—including three battlecruisers—against eleven German losses. However, Admiral Jellicoe’s Grand Fleet twice forced the German fleet to retreat, and Germany never risked its capital ships in a major battle again. Jutland therefore kept Germany’s surface fleet rusting in port while Britain’s blockade held firm.</p><p>Just as decisive was Germany’s U-boat campaign and Britain’s May 1917 convoy response. Bottled up on the surface, Germany turned to submarines, torpedoing the <em>Lusitania</em> in May 1915 (killing 1,198 civilians including 128 Americans) before gambling on unrestricted submarine warfare in February 1917 to starve Britain quickly. By April 1917, U-boats sank 860,000 tons in a month and left Britain with six weeks of wheat. Overruling cautious admirals, Prime Minister David Lloyd George introduced protected convoys of merchant ships guarded by British and newly arrived American destroyers with depth charges—slashing losses below 1% while US entry turned the tide.</p><p>Ultimately, the War at Sea between 1914 and 1917 operated as one tightly connected struggle rather than isolated events. Jutland protected the Royal Navy’s North Sea blockade; that blockade drove German leaders into reckless unrestricted U-boat warfare; and protected convoys defeated the submarines, ensuring Britain’s slow blockade outlasted Germany’s home front while American troops crossed safely.</p>",
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Named Factor + 2 Alternative Factors + Links + Verdict (+4 SPaG) • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Named Factor & Limits",
+                  "prompt": "Evaluate the named factor in depth with exact factual detail and explain what it could not explain alone."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Alternative Factor 1",
+                  "prompt": "Develop a second major factor with concrete evidence and trace how it interacted with the named factor."
+                },
+                {
+                  "letter": "F3",
+                  "name": "Alternative Factor 2 / Bridge",
+                  "prompt": "Analyse a third distinct factor and show how multiple causes overlapped or triggered one another."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Judgement (+4 SPaG)",
+                  "prompt": "Deliver a clear, weighed verdict across causes while maintaining accurate specialist vocabulary (target 300–380 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To a significant extent, the named factor was crucial because... However, it cannot explain the outcome alone since...",
+                "A second decisive factor was... which interacted directly with the first factor by...",
+                "Overall, while these causes overlapped closely, the most decisive driver was... because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "More decisively",
+                "While this was necessary",
+                "Working in combination with",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Gallipoli Campaign",
+                "ANZAC",
+                "Mustafa Kemal",
+                "British naval blockade",
+                "Battle of Jutland",
+                "Lusitania",
+                "Unrestricted submarine warfare",
+                "Convoys"
+              ]
+            }
           }
         ]
       },
@@ -12295,7 +13299,44 @@
             "model_answer": "<p>Source C shows this major national moment because President Woodrow Wilson stands beneath a large American flag addressing a packed Joint Session of Congress, with both floor and upper galleries full. Although Wilson had won re-election in 1916 promising neutrality, Germany’s February 1917 unrestricted submarine warfare and the decoded Zimmermann Telegram offering Mexico US territory united Congress to declare war on 6 April 1917.</p>",
             "model": "<p>Source C shows this major national moment because President Woodrow Wilson stands beneath a large American flag addressing a packed Joint Session of Congress, with both floor and upper galleries full. Although Wilson had won re-election in 1916 promising neutrality, Germany’s February 1917 unrestricted submarine warfare and the decoded Zimmermann Telegram offering Mexico US territory united Congress to declare war on 6 April 1917.</p>",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 19 (Part 3)"
+            "workbook_badge": "In Printed Workbook • Page 19 (Part 3)",
+            "scaffolding": {
+              "acronym": "Source Detail + Contextual Knowledge • 1 Crisp Paragraph • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "S",
+                  "name": "Concrete Source Detail (AO3)",
+                  "prompt": "Select 1–2 specific visual or written clues directly from Source C that match the attitude named in the question."
+                },
+                {
+                  "letter": "K",
+                  "name": "Exact Contextual Proof (AO3 + AO1)",
+                  "prompt": "Explain what those details refer to using precise historical knowledge from the period (target 50–70 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Source C clearly supports this view because it shows/states \"...\"",
+                "From contextual knowledge of this period, this directly reflects..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This clearly reveals",
+                "Combined with",
+                "From historical context",
+                "Which confirms"
+              ],
+              "vocab_bank": [
+                "Bolshevik Revolution",
+                "Treaty of Brest-Litovsk",
+                "Unrestricted submarine warfare",
+                "Zimmermann Telegram",
+                "Woodrow Wilson",
+                "Doughboys",
+                "Allied morale",
+                "Manpower"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l9_q3",
@@ -12333,7 +13374,45 @@
             "model_answer": "<p>During 1917, internal collapse in the east and German miscalculation in the west transformed the strategic balance. Three years of casualties and hunger triggered the November 1917 Bolshevik Revolution under Vladimir Lenin, whose ceasefire and punishing March 1918 Treaty of Brest-Litovsk stripped Russia of Ukraine, Poland, and the Baltic states. Escaping a two-front war for the first time since 1914, Germany transferred over fifty divisions westwards, creating a temporary 192-to-178 division edge by early 1918.</p><p>Yet Germany’s February 1917 resumption of unrestricted submarine warfare and the British-decoded Zimmermann Telegram had already provoked Congress into declaring war on 6 April 1917. Billions in American loans, grain, oil, and convoy destroyers rescued cash-strapped Britain immediately, while two million fresh doughboys arriving throughout 1918 electrified Allied morale and trapped Germany in a desperate race to win before American strength became unbeatable.</p>",
             "model": "<p>During 1917, internal collapse in the east and German miscalculation in the west transformed the strategic balance. Three years of casualties and hunger triggered the November 1917 Bolshevik Revolution under Vladimir Lenin, whose ceasefire and punishing March 1918 Treaty of Brest-Litovsk stripped Russia of Ukraine, Poland, and the Baltic states. Escaping a two-front war for the first time since 1914, Germany transferred over fifty divisions westwards, creating a temporary 192-to-178 division edge by early 1918.</p><p>Yet Germany’s February 1917 resumption of unrestricted submarine warfare and the British-decoded Zimmermann Telegram had already provoked Congress into declaring war on 6 April 1917. Billions in American loans, grain, oil, and convoy destroyers rescued cash-strapped Britain immediately, while two million fresh doughboys arriving throughout 1918 electrified Allied morale and trapped Germany in a desperate race to win before American strength became unbeatable.</p>",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 19 (Part 3)"
+            "workbook_badge": "In Printed Workbook • Page 19 (Part 3)",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Bolshevik Revolution",
+                "Treaty of Brest-Litovsk",
+                "Unrestricted submarine warfare",
+                "Zimmermann Telegram",
+                "Woodrow Wilson",
+                "Doughboys",
+                "Allied morale",
+                "Manpower"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l9_q4",
@@ -12373,7 +13452,55 @@
             "model_answer": "<p>There is a compelling case that American entry on 6 April 1917 proved far more decisive than Russia’s withdrawal in sealing the war’s outcome. Provoked by unrestricted submarine warfare and the Zimmermann Telegram, Washington rescued Britain just as its dollars ran out, extending billions in loans alongside grain, oil, trucks, and convoy destroyers. Combined with Woodrow Wilson’s Fourteen Points, this material lifeline shattered German civilian morale. Admittedly, US entry had initial military limits: raising an army took time, leaving only 200,000 American soldiers in France by late 1917. Yet by summer 1918, 10,000 fresh doughboys landed daily—reaching two million by November—and made Allied defeat almost mathematically impossible.</p><p>By contrast, Russia’s exit after the November 1917 Bolshevik Revolution gave Germany a dramatic but fleeting opportunity. Under the March 1918 Treaty of Brest-Litovsk, Lenin surrendered Ukraine, Poland, Finland, and the Baltic states, freeing over fifty German divisions for the Western Front and handing Berlin a brief 192-to-178 division edge. Paradoxically, however, Brest-Litovsk hardened British and French determination never to accept a punitive German peace, while forcing Ludendorff into a reckless spring gamble before American numbers arrived.</p><p>Yet American entry did not operate in isolation; its impact interacted directly with Britain’s naval blockade and Allied military adaptation in 1918. Four years of blockade had already starved Germany of nitrates, petrol, rubber, and food, hollowing out both home-front morale and German transport during the 1918 Spring Offensive. Once Marshal Ferdinand Foch unified Allied command, combined-arms offensives at Amiens and across the Hindenburg Line exploited Germany’s exhaustion—powered by American oil, lorries, and fresh divisions fighting in the Meuse-Argonne.</p><p>Ultimately, Russia’s collapse and US entry worked as opportunity and countdown, but American intervention was unmistakably more decisive. Brest-Litovsk merely bought Germany one desperate spring offensive whose failure left it exposed, whereas American finance, convoy protection, industrial supplies, and two million fresh troops interacted with the blockade and Allied combined-arms warfare to make German surrender in 1918 unavoidable.</p>",
             "model": "<p>There is a compelling case that American entry on 6 April 1917 proved far more decisive than Russia’s withdrawal in sealing the war’s outcome. Provoked by unrestricted submarine warfare and the Zimmermann Telegram, Washington rescued Britain just as its dollars ran out, extending billions in loans alongside grain, oil, trucks, and convoy destroyers. Combined with Woodrow Wilson’s Fourteen Points, this material lifeline shattered German civilian morale. Admittedly, US entry had initial military limits: raising an army took time, leaving only 200,000 American soldiers in France by late 1917. Yet by summer 1918, 10,000 fresh doughboys landed daily—reaching two million by November—and made Allied defeat almost mathematically impossible.</p><p>By contrast, Russia’s exit after the November 1917 Bolshevik Revolution gave Germany a dramatic but fleeting opportunity. Under the March 1918 Treaty of Brest-Litovsk, Lenin surrendered Ukraine, Poland, Finland, and the Baltic states, freeing over fifty German divisions for the Western Front and handing Berlin a brief 192-to-178 division edge. Paradoxically, however, Brest-Litovsk hardened British and French determination never to accept a punitive German peace, while forcing Ludendorff into a reckless spring gamble before American numbers arrived.</p><p>Yet American entry did not operate in isolation; its impact interacted directly with Britain’s naval blockade and Allied military adaptation in 1918. Four years of blockade had already starved Germany of nitrates, petrol, rubber, and food, hollowing out both home-front morale and German transport during the 1918 Spring Offensive. Once Marshal Ferdinand Foch unified Allied command, combined-arms offensives at Amiens and across the Hindenburg Line exploited Germany’s exhaustion—powered by American oil, lorries, and fresh divisions fighting in the Meuse-Argonne.</p><p>Ultimately, Russia’s collapse and US entry worked as opportunity and countdown, but American intervention was unmistakably more decisive. Brest-Litovsk merely bought Germany one desperate spring offensive whose failure left it exposed, whereas American finance, convoy protection, industrial supplies, and two million fresh troops interacted with the blockade and Allied combined-arms warfare to make German surrender in 1918 unavoidable.</p>",
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Named Factor + 2 Alternative Factors + Links + Verdict (+4 SPaG) • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Named Factor & Limits",
+                  "prompt": "Evaluate the named factor in depth with exact factual detail and explain what it could not explain alone."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Alternative Factor 1",
+                  "prompt": "Develop a second major factor with concrete evidence and trace how it interacted with the named factor."
+                },
+                {
+                  "letter": "F3",
+                  "name": "Alternative Factor 2 / Bridge",
+                  "prompt": "Analyse a third distinct factor and show how multiple causes overlapped or triggered one another."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Judgement (+4 SPaG)",
+                  "prompt": "Deliver a clear, weighed verdict across causes while maintaining accurate specialist vocabulary (target 300–380 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To a significant extent, the named factor was crucial because... However, it cannot explain the outcome alone since...",
+                "A second decisive factor was... which interacted directly with the first factor by...",
+                "Overall, while these causes overlapped closely, the most decisive driver was... because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "More decisively",
+                "While this was necessary",
+                "Working in combination with",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Bolshevik Revolution",
+                "Treaty of Brest-Litovsk",
+                "Unrestricted submarine warfare",
+                "Zimmermann Telegram",
+                "Woodrow Wilson",
+                "Doughboys",
+                "Allied morale",
+                "Manpower"
+              ]
+            }
           }
         ]
       },
@@ -13643,7 +14770,44 @@
             "model_answer": "<p>Source A reveals Britain’s desperate plight because Field Marshal Sir Douglas Haig’s 11 April 1918 Special Order forbade retreat—demanding \"no retirement\" and urging soldiers with their \"backs to the wall\" to fight \"to the last man\". Following Russia’s exit at Brest-Litovsk, Ludendorff had unleashed Operation Michael using five-hour hurricane barrages and stormtroopers, driving forty miles across the Somme toward Amiens and the Channel ports.</p>",
             "model": "<p>Source A reveals Britain’s desperate plight because Field Marshal Sir Douglas Haig’s 11 April 1918 Special Order forbade retreat—demanding \"no retirement\" and urging soldiers with their \"backs to the wall\" to fight \"to the last man\". Following Russia’s exit at Brest-Litovsk, Ludendorff had unleashed Operation Michael using five-hour hurricane barrages and stormtroopers, driving forty miles across the Somme toward Amiens and the Channel ports.</p>",
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Source Detail + Contextual Knowledge • 1 Crisp Paragraph • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "S",
+                  "name": "Concrete Source Detail (AO3)",
+                  "prompt": "Select 1–2 specific visual or written clues directly from Source A that match the attitude named in the question."
+                },
+                {
+                  "letter": "K",
+                  "name": "Exact Contextual Proof (AO3 + AO1)",
+                  "prompt": "Explain what those details refer to using precise historical knowledge from the period (target 50–70 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Source A clearly supports this view because it shows/states \"...\"",
+                "From contextual knowledge of this period, this directly reflects..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This clearly reveals",
+                "Combined with",
+                "From historical context",
+                "Which confirms"
+              ],
+              "vocab_bank": [
+                "Ludendorff",
+                "Spring Offensive",
+                "Operation Michael",
+                "Stormtrooper tactics",
+                "Overstretched supply lines",
+                "Marshal Ferdinand Foch",
+                "Second Battle of the Marne",
+                "Salient"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l10_q2",
@@ -13702,7 +14866,50 @@
             "model_answer": "<p>Source B offers priceless bottom-up evidence on logistics and morale during Operation Michael. Herbert Sulzbach’s diary describes starving stormtroopers staring at British depots stacked with white flour, corned beef, and woollen boots while German wives queued for turnips. In context, Britain’s blockade starved Germany of petrol lorries and horses, leaving troops outrunning artillery across Somme craters and halting to loot. Written at the front in spring 1918, it records candid shock free from post-war excuses, though one sector omits Ludendorff’s failure to seize rail hubs like Amiens.</p><p>Source D provides indispensable top-down proof after the Second Battle of the Marne. The General Staff admits assault divisions were drained by influenza and 800,000 casualties since March, while 250,000 fresh US troops and 350 Renault tanks shattered their Marne salient. As a private July 1918 assessment, its frankness contrasts sharply with upbeat German propaganda, even though commanders blamed numbers rather than their own piecemeal shifts.</p><p>Taken together, Sources B and D reinforce each other powerfully: Sulzbach reveals how blockade hunger stalled stormtroopers on the ground, while High Command confirms how 800,000 losses and Allied counter-attacks broke offensive power.</p>",
             "model": "<p>Source B offers priceless bottom-up evidence on logistics and morale during Operation Michael. Herbert Sulzbach’s diary describes starving stormtroopers staring at British depots stacked with white flour, corned beef, and woollen boots while German wives queued for turnips. In context, Britain’s blockade starved Germany of petrol lorries and horses, leaving troops outrunning artillery across Somme craters and halting to loot. Written at the front in spring 1918, it records candid shock free from post-war excuses, though one sector omits Ludendorff’s failure to seize rail hubs like Amiens.</p><p>Source D provides indispensable top-down proof after the Second Battle of the Marne. The General Staff admits assault divisions were drained by influenza and 800,000 casualties since March, while 250,000 fresh US troops and 350 Renault tanks shattered their Marne salient. As a private July 1918 assessment, its frankness contrasts sharply with upbeat German propaganda, even though commanders blamed numbers rather than their own piecemeal shifts.</p><p>Taken together, Sources B and D reinforce each other powerfully: Sulzbach reveals how blockade hunger stalled stormtroopers on the ground, while High Command confirms how 800,000 losses and Allied counter-attacks broke offensive power.</p>",
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Source B (Content + Context + Provenance) → Source D → Pair Judgement • 15 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Source B Analysis (AO3)",
+                  "prompt": "Evaluate what Source B reveals (content), test it with exact own knowledge, and explain how its author, date, and purpose affect its value."
+                },
+                {
+                  "letter": "2",
+                  "name": "Source D Analysis (AO3)",
+                  "prompt": "Evaluate Source D across content, own contextual knowledge, and specific provenance/motive at its exact date."
+                },
+                {
+                  "letter": "V",
+                  "name": "Pair Evaluation (Level 4 Lock)",
+                  "prompt": "Weigh how both sources complement each other as a pair for this enquiry (target 160–200 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Source B is valuable to a historian because its content reveals... which contextual knowledge confirms through...",
+                "Evaluating provenance at its exact date, Source B was produced to... making it useful despite...",
+                "Source D adds a vital perspective because... Taken together, both sources complement each other by..."
+              ],
+              "connectives_label": "Utility Connectives",
+              "connectives_bank": [
+                "Writing at that exact moment",
+                "Tested against context",
+                "Taken together",
+                "Complements this by"
+              ],
+              "vocab_bank": [
+                "Ludendorff",
+                "Spring Offensive",
+                "Operation Michael",
+                "Stormtrooper tactics",
+                "Overstretched supply lines",
+                "Marshal Ferdinand Foch",
+                "Second Battle of the Marne",
+                "Salient"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l10_q4",
@@ -13742,7 +14949,55 @@
             "model_answer": "<p>Overstretched supply lines were certainly a critical flaw that prevented Ludendorff from converting early tactical breakthroughs into strategic victory. Using over fifty divisions freed by Brest-Litovsk, Operation Michael launched on 21 March 1918 behind five-hour hurricane bombardments of high explosive, smoke, and gas in thick spring fog. Elite stormtroopers carrying flamethrowers and light machine guns cut phone lines and swept forty miles across the Somme, bringing Paris under shellfire. Yet Britain’s naval blockade had left Germany desperately short of petrol lorries and healthy horses. Advancing across the cratered 1916 Somme wasteland outran artillery, shells, and kitchens, while starving soldiers broke discipline to raid British dumps stacked with white bread, jam, and boots. Nevertheless, logistics alone cannot explain complete defeat, as supply difficulties stalled forward momentum rather than destroying the German army by themselves.</p><p>Equally damaging were Germany’s crippling human losses and Ludendorff’s erratic strategy. Fighting in open ground exposed Germany’s finest stormtroopers to machine guns and aircraft, inflicting roughly 800,000 casualties between March and July 1918. With veteran assault squads wiped out, stretched salients were left to exhausted teenagers and elderly reservists weakened by influenza. Furthermore, Ludendorff switched attacks piecemeal without seizing vital rail junctions like Amiens.</p><p>Above all, Allied resilience, unified leadership, and fresh American troops exploited Germany’s burnout. Shocked into fixing divided command at Doullens on 26 March, the Allies appointed Marshal Ferdinand Foch as Supreme Commander while Sir Douglas Haig rallied British defenders. Crucially, supply failures and 800,000 losses left German lines vulnerable by mid-July, when French intelligence spotted Ludendorff’s final drive across the Marne thirty-five miles from Paris, allowing Foch to counter-attack with French and British divisions, 350 Renault tanks, and over 250,000 fresh American doughboys—inflicting 168,000 further losses.</p><p>Ultimately, Germany’s offensive failed through interacting pressures rather than logistics alone. Overstretched supply lines checked stormtrooper speed and morale, yet it was the combination of 800,000 irreplaceable casualties, Ludendorff’s lack of strategic focus, and Foch’s unified, American-backed counter-stroke at the Marne that permanently broke Germany’s power to attack.</p>",
             "model": "<p>Overstretched supply lines were certainly a critical flaw that prevented Ludendorff from converting early tactical breakthroughs into strategic victory. Using over fifty divisions freed by Brest-Litovsk, Operation Michael launched on 21 March 1918 behind five-hour hurricane bombardments of high explosive, smoke, and gas in thick spring fog. Elite stormtroopers carrying flamethrowers and light machine guns cut phone lines and swept forty miles across the Somme, bringing Paris under shellfire. Yet Britain’s naval blockade had left Germany desperately short of petrol lorries and healthy horses. Advancing across the cratered 1916 Somme wasteland outran artillery, shells, and kitchens, while starving soldiers broke discipline to raid British dumps stacked with white bread, jam, and boots. Nevertheless, logistics alone cannot explain complete defeat, as supply difficulties stalled forward momentum rather than destroying the German army by themselves.</p><p>Equally damaging were Germany’s crippling human losses and Ludendorff’s erratic strategy. Fighting in open ground exposed Germany’s finest stormtroopers to machine guns and aircraft, inflicting roughly 800,000 casualties between March and July 1918. With veteran assault squads wiped out, stretched salients were left to exhausted teenagers and elderly reservists weakened by influenza. Furthermore, Ludendorff switched attacks piecemeal without seizing vital rail junctions like Amiens.</p><p>Above all, Allied resilience, unified leadership, and fresh American troops exploited Germany’s burnout. Shocked into fixing divided command at Doullens on 26 March, the Allies appointed Marshal Ferdinand Foch as Supreme Commander while Sir Douglas Haig rallied British defenders. Crucially, supply failures and 800,000 losses left German lines vulnerable by mid-July, when French intelligence spotted Ludendorff’s final drive across the Marne thirty-five miles from Paris, allowing Foch to counter-attack with French and British divisions, 350 Renault tanks, and over 250,000 fresh American doughboys—inflicting 168,000 further losses.</p><p>Ultimately, Germany’s offensive failed through interacting pressures rather than logistics alone. Overstretched supply lines checked stormtrooper speed and morale, yet it was the combination of 800,000 irreplaceable casualties, Ludendorff’s lack of strategic focus, and Foch’s unified, American-backed counter-stroke at the Marne that permanently broke Germany’s power to attack.</p>",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 21 (Part 3)"
+            "workbook_badge": "In Printed Workbook • Page 21 (Part 3)",
+            "scaffolding": {
+              "acronym": "Named Factor + 2 Alternative Factors + Links + Verdict (+4 SPaG) • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Named Factor & Limits",
+                  "prompt": "Evaluate the named factor in depth with exact factual detail and explain what it could not explain alone."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Alternative Factor 1",
+                  "prompt": "Develop a second major factor with concrete evidence and trace how it interacted with the named factor."
+                },
+                {
+                  "letter": "F3",
+                  "name": "Alternative Factor 2 / Bridge",
+                  "prompt": "Analyse a third distinct factor and show how multiple causes overlapped or triggered one another."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Judgement (+4 SPaG)",
+                  "prompt": "Deliver a clear, weighed verdict across causes while maintaining accurate specialist vocabulary (target 300–380 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To a significant extent, the named factor was crucial because... However, it cannot explain the outcome alone since...",
+                "A second decisive factor was... which interacted directly with the first factor by...",
+                "Overall, while these causes overlapped closely, the most decisive driver was... because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "More decisively",
+                "While this was necessary",
+                "Working in combination with",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Ludendorff",
+                "Spring Offensive",
+                "Operation Michael",
+                "Stormtrooper tactics",
+                "Overstretched supply lines",
+                "Marshal Ferdinand Foch",
+                "Second Battle of the Marne",
+                "Salient"
+              ]
+            }
           }
         ]
       },
@@ -15010,7 +16265,44 @@
             "model_answer": "<p>Source B demonstrates expanded Allied methods because Lt Sydney Carline’s 1918 official RAF drawing depicts a Sopwith Camel biplane banking high above the steep ridges of the Italian Alps. By 1918, the newly merged Royal Air Force operated across both Western and Italian fronts—spotting anti-tank guns, dropping ammunition by parachute, and bombing retreating Germans within mature combined-arms offensives at Amiens and Vittorio Veneto.</p>",
             "model": "<p>Source B demonstrates expanded Allied methods because Lt Sydney Carline’s 1918 official RAF drawing depicts a Sopwith Camel biplane banking high above the steep ridges of the Italian Alps. By 1918, the newly merged Royal Air Force operated across both Western and Italian fronts—spotting anti-tank guns, dropping ammunition by parachute, and bombing retreating Germans within mature combined-arms offensives at Amiens and Vittorio Veneto.</p>",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 23 (Part 3)"
+            "workbook_badge": "In Printed Workbook • Page 23 (Part 3)",
+            "scaffolding": {
+              "acronym": "Source Detail + Contextual Knowledge • 1 Crisp Paragraph • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "S",
+                  "name": "Concrete Source Detail (AO3)",
+                  "prompt": "Select 1–2 specific visual or written clues directly from Source B that match the attitude named in the question."
+                },
+                {
+                  "letter": "K",
+                  "name": "Exact Contextual Proof (AO3 + AO1)",
+                  "prompt": "Explain what those details refer to using precise historical knowledge from the period (target 50–70 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Source B clearly supports this view because it shows/states \"...\"",
+                "From contextual knowledge of this period, this directly reflects..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This clearly reveals",
+                "Combined with",
+                "From historical context",
+                "Which confirms"
+              ],
+              "vocab_bank": [
+                "Battle of Amiens",
+                "Combined-arms",
+                "Hundred Days Offensive",
+                "Hindenburg Line",
+                "Sir Douglas Haig",
+                "Marshal Ferdinand Foch",
+                "Whippet tanks",
+                "Vittorio Veneto"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l11_q3",
@@ -15048,7 +16340,45 @@
             "model_answer": "<p>Between August and November 1918, unified Allied command and combined-arms tactics turned German retreat into total collapse. On 8 August, Sir Douglas Haig opened the surprise Battle of Amiens without a warning bombardment, using sound-ranging to silence enemy guns before 2,000 Allied pieces fired a creeping barrage. Australian, Canadian, British, and French troops advanced alongside 500 Mark V and Whippet tanks and RAF aircraft, advancing seven miles and capturing 16,000 prisoners in Ludendorff’s \"black day of the German army\".</p><p>Rather than stalling, Marshal Ferdinand Foch unleashed staggered rolling attacks across the Hundred Days, pausing where resistance stiffened while striking elsewhere so exhausted German reserves could never recover. Backed by Royal Engineers, American-fuelled petrol lorries, and imperial labour, Allied forces breached the Hindenburg Line at the St Quentin Canal on 29 September while Bulgaria, Turkey, and Austria-Hungary surrendered, leaving Germany completely exposed.</p>",
             "model": "<p>Between August and November 1918, unified Allied command and combined-arms tactics turned German retreat into total collapse. On 8 August, Sir Douglas Haig opened the surprise Battle of Amiens without a warning bombardment, using sound-ranging to silence enemy guns before 2,000 Allied pieces fired a creeping barrage. Australian, Canadian, British, and French troops advanced alongside 500 Mark V and Whippet tanks and RAF aircraft, advancing seven miles and capturing 16,000 prisoners in Ludendorff’s \"black day of the German army\".</p><p>Rather than stalling, Marshal Ferdinand Foch unleashed staggered rolling attacks across the Hundred Days, pausing where resistance stiffened while striking elsewhere so exhausted German reserves could never recover. Backed by Royal Engineers, American-fuelled petrol lorries, and imperial labour, Allied forces breached the Hindenburg Line at the St Quentin Canal on 29 September while Bulgaria, Turkey, and Austria-Hungary surrendered, leaving Germany completely exposed.</p>",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 23 (Part 3)"
+            "workbook_badge": "In Printed Workbook • Page 23 (Part 3)",
+            "scaffolding": {
+              "acronym": "2+ Linked Analytical Stages (Cause → Escalation → Outcome) • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Opening Cause / Stage 1 (AO1 + AO2)",
+                  "prompt": "Explain how the crisis or development began using precise names, dates, and events."
+                },
+                {
+                  "letter": "2",
+                  "name": "Causal Escalation / Stage 2 (AO1 + AO2)",
+                  "prompt": "Explain directly how Stage 1 triggered Stage 2 and changed the wider situation (never write flat storytelling; target 120–150 words)."
+                }
+              ],
+              "sentence_starters": [
+                "This development began when... which created immediate pressure because...",
+                "As a direct consequence, this escalated into... forcing...",
+                "Ultimately, these connected stages reshaped the wider situation because..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "As a direct consequence",
+                "This triggered",
+                "Which in turn forced",
+                "Escalating into"
+              ],
+              "vocab_bank": [
+                "Battle of Amiens",
+                "Combined-arms",
+                "Hundred Days Offensive",
+                "Hindenburg Line",
+                "Sir Douglas Haig",
+                "Marshal Ferdinand Foch",
+                "Whippet tanks",
+                "Vittorio Veneto"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l11_q4",
@@ -15088,7 +16418,55 @@
             "model_answer": "<p>Unified Allied leadership and mature combined-arms tactics formed the decisive cutting edge that shattered German resistance in autumn 1918. Appointed Supreme Commander in March, Marshal Ferdinand Foch replaced disjointed national attacks with staggered rolling blows across the Hundred Days, pausing whenever resistance stiffened while striking elsewhere so depleted German reserves could never recover. Meanwhile, Sir Douglas Haig’s armies perfected combined-arms warfare: at Amiens on 8 August, scientific sound-ranging silenced enemy artillery without warning before 2,000 guns laid a creeping barrage for Australian, Canadian, British, and French troops backed by 500 Mark V and Whippet tanks, Lewis guns, and RAF aircraft dropping ammunition and bombing retreats—gaining seven miles and 16,000 prisoners before British Midlanders wearing lifebelts swam the St Quentin Canal on 29 September to breach the concrete Hindenburg Line. Yet tactical brilliance alone could not sustain a hundred-day mobile advance across ruined terrain without overwhelming material backing and a weakened enemy.</p><p>Allied breakthroughs succeeded so swiftly because Ludendorff’s failed Spring Offensive and Britain’s naval blockade had already hollowed out Germany. Losing 800,000 elite stormtroopers between March and July, plus 168,000 more at the Second Marne, left German trenches held by exhausted teenagers and elderly reservists, while blockade shortages deprived Germany of shell brass, lorry tyres, and horses.</p><p>Simultaneously, industrial logistics and collapsing allies multiplied Allied tactical gains. Royal Engineers built narrow-gauge railways and bridged blown canals, thousands of petrol lorries ran on American oil, and imperial forces—including the British West Indies Regiment, Indian muleteers, and 140,000 Chinese Labour Corps workers—kept shells flowing while a million Americans attacked the Meuse-Argonne. As Bulgaria (29 September), Ottoman Turkey after General Allenby’s Syrian advance (30 October), and Austria-Hungary (3 November) surrendered, Germany stood isolated from north, west, and south.</p><p>Ultimately, unified leadership and combined-arms tactics were the decisive military instrument of victory, yet they interacted inseparably with Germany’s prior exhaustion and Allied logistical weight: Foch’s tactics broke the front because spring attrition had weakened its defenders and American-backed logistics kept the Hundred Days rolling nonstop.</p>",
             "model": "<p>Unified Allied leadership and mature combined-arms tactics formed the decisive cutting edge that shattered German resistance in autumn 1918. Appointed Supreme Commander in March, Marshal Ferdinand Foch replaced disjointed national attacks with staggered rolling blows across the Hundred Days, pausing whenever resistance stiffened while striking elsewhere so depleted German reserves could never recover. Meanwhile, Sir Douglas Haig’s armies perfected combined-arms warfare: at Amiens on 8 August, scientific sound-ranging silenced enemy artillery without warning before 2,000 guns laid a creeping barrage for Australian, Canadian, British, and French troops backed by 500 Mark V and Whippet tanks, Lewis guns, and RAF aircraft dropping ammunition and bombing retreats—gaining seven miles and 16,000 prisoners before British Midlanders wearing lifebelts swam the St Quentin Canal on 29 September to breach the concrete Hindenburg Line. Yet tactical brilliance alone could not sustain a hundred-day mobile advance across ruined terrain without overwhelming material backing and a weakened enemy.</p><p>Allied breakthroughs succeeded so swiftly because Ludendorff’s failed Spring Offensive and Britain’s naval blockade had already hollowed out Germany. Losing 800,000 elite stormtroopers between March and July, plus 168,000 more at the Second Marne, left German trenches held by exhausted teenagers and elderly reservists, while blockade shortages deprived Germany of shell brass, lorry tyres, and horses.</p><p>Simultaneously, industrial logistics and collapsing allies multiplied Allied tactical gains. Royal Engineers built narrow-gauge railways and bridged blown canals, thousands of petrol lorries ran on American oil, and imperial forces—including the British West Indies Regiment, Indian muleteers, and 140,000 Chinese Labour Corps workers—kept shells flowing while a million Americans attacked the Meuse-Argonne. As Bulgaria (29 September), Ottoman Turkey after General Allenby’s Syrian advance (30 October), and Austria-Hungary (3 November) surrendered, Germany stood isolated from north, west, and south.</p><p>Ultimately, unified leadership and combined-arms tactics were the decisive military instrument of victory, yet they interacted inseparably with Germany’s prior exhaustion and Allied logistical weight: Foch’s tactics broke the front because spring attrition had weakened its defenders and American-backed logistics kept the Hundred Days rolling nonstop.</p>",
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Named Factor + 2 Alternative Factors + Links + Verdict (+4 SPaG) • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Named Factor & Limits",
+                  "prompt": "Evaluate the named factor in depth with exact factual detail and explain what it could not explain alone."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Alternative Factor 1",
+                  "prompt": "Develop a second major factor with concrete evidence and trace how it interacted with the named factor."
+                },
+                {
+                  "letter": "F3",
+                  "name": "Alternative Factor 2 / Bridge",
+                  "prompt": "Analyse a third distinct factor and show how multiple causes overlapped or triggered one another."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Judgement (+4 SPaG)",
+                  "prompt": "Deliver a clear, weighed verdict across causes while maintaining accurate specialist vocabulary (target 300–380 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To a significant extent, the named factor was crucial because... However, it cannot explain the outcome alone since...",
+                "A second decisive factor was... which interacted directly with the first factor by...",
+                "Overall, while these causes overlapped closely, the most decisive driver was... because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "More decisively",
+                "While this was necessary",
+                "Working in combination with",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Battle of Amiens",
+                "Combined-arms",
+                "Hundred Days Offensive",
+                "Hindenburg Line",
+                "Sir Douglas Haig",
+                "Marshal Ferdinand Foch",
+                "Whippet tanks",
+                "Vittorio Veneto"
+              ]
+            }
           }
         ]
       },
@@ -16371,7 +17749,44 @@
             "model_answer": "<p>Source B proves sudden Imperial collapse because the evening <em>Deutscher Reichsanzeiger</em> of 9 November 1918 prints Prince Max of Baden’s decree announcing Kaiser Wilhelm II’s abdication and handing power to Friedrich Ebert for national elections. Following the 3 November Kiel Mutiny, revolution swept Berlin, Woodrow Wilson refused to negotiate with the Kaiser, and generals admitted troops would no longer defend his throne.</p>",
             "model": "<p>Source B proves sudden Imperial collapse because the evening <em>Deutscher Reichsanzeiger</em> of 9 November 1918 prints Prince Max of Baden’s decree announcing Kaiser Wilhelm II’s abdication and handing power to Friedrich Ebert for national elections. Following the 3 November Kiel Mutiny, revolution swept Berlin, Woodrow Wilson refused to negotiate with the Kaiser, and generals admitted troops would no longer defend his throne.</p>",
             "inWorkbook": false,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "Source Detail + Contextual Knowledge • 1 Crisp Paragraph • 5 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "S",
+                  "name": "Concrete Source Detail (AO3)",
+                  "prompt": "Select 1–2 specific visual or written clues directly from Source B that match the attitude named in the question."
+                },
+                {
+                  "letter": "K",
+                  "name": "Exact Contextual Proof (AO3 + AO1)",
+                  "prompt": "Explain what those details refer to using precise historical knowledge from the period (target 50–70 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Source B clearly supports this view because it shows/states \"...\"",
+                "From contextual knowledge of this period, this directly reflects..."
+              ],
+              "connectives_label": "Inference Connectives",
+              "connectives_bank": [
+                "This clearly reveals",
+                "Combined with",
+                "From historical context",
+                "Which confirms"
+              ],
+              "vocab_bank": [
+                "Turnip Winter",
+                "Home-front collapse",
+                "Kiel Mutiny",
+                "German Revolution",
+                "Abdication",
+                "Armistice",
+                "Philipp Scheidemann",
+                "Matthias Erzberger"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l12_q2",
@@ -16430,7 +17845,50 @@
             "model_answer": "<p>Source A vividly illuminates home-front collapse caused by Britain’s naval blockade. Describing freezing four-in-the-morning queues for sawdust-stretched turnip bread, starving children’s visible ribs, and missing coal or soap, it reflects the 1916–17 Turnip Winter and the malnutrition and Spanish flu that killed over 750,000 German civilians by 1918. Drawn from contemporary Berlin municipal relief records, it reveals the everyday desperation behind January 1918 strikes and the Kiel Mutiny, though domestic evidence omits frontline defeats.</p><p>Source E offers decisive insider proof from Field Marshal Paul von Hindenburg on 3 October 1918. Admitting Macedonia’s collapse (Bulgaria’s 29 September armistice) and irreplaceable Western Front losses after Amiens and the Hindenburg Line breach left no prospect of forcing peace, Hindenburg privately urged civilians to seek an armistice immediately. Written confidentially before any German revolution, its unwilling candour demolishes later \"stab in the back\" myths, though Hindenburg shifted blame onto civilians and hid Spring Offensive miscalculations.</p><p>Together, Sources A and E are extraordinarily useful: Source A explains why blockaded civilians rose in revolt, while Source E proves military chiefs knew defeat was inescapable first.</p>",
             "model": "<p>Source A vividly illuminates home-front collapse caused by Britain’s naval blockade. Describing freezing four-in-the-morning queues for sawdust-stretched turnip bread, starving children’s visible ribs, and missing coal or soap, it reflects the 1916–17 Turnip Winter and the malnutrition and Spanish flu that killed over 750,000 German civilians by 1918. Drawn from contemporary Berlin municipal relief records, it reveals the everyday desperation behind January 1918 strikes and the Kiel Mutiny, though domestic evidence omits frontline defeats.</p><p>Source E offers decisive insider proof from Field Marshal Paul von Hindenburg on 3 October 1918. Admitting Macedonia’s collapse (Bulgaria’s 29 September armistice) and irreplaceable Western Front losses after Amiens and the Hindenburg Line breach left no prospect of forcing peace, Hindenburg privately urged civilians to seek an armistice immediately. Written confidentially before any German revolution, its unwilling candour demolishes later \"stab in the back\" myths, though Hindenburg shifted blame onto civilians and hid Spring Offensive miscalculations.</p><p>Together, Sources A and E are extraordinarily useful: Source A explains why blockaded civilians rose in revolt, while Source E proves military chiefs knew defeat was inescapable first.</p>",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 25 (Part 3)"
+            "workbook_badge": "In Printed Workbook • Page 25 (Part 3)",
+            "scaffolding": {
+              "acronym": "Source A (Content + Context + Provenance) → Source E → Pair Judgement • 15 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Source A Analysis (AO3)",
+                  "prompt": "Evaluate what Source A reveals (content), test it with exact own knowledge, and explain how its author, date, and purpose affect its value."
+                },
+                {
+                  "letter": "2",
+                  "name": "Source E Analysis (AO3)",
+                  "prompt": "Evaluate Source E across content, own contextual knowledge, and specific provenance/motive at its exact date."
+                },
+                {
+                  "letter": "V",
+                  "name": "Pair Evaluation (Level 4 Lock)",
+                  "prompt": "Weigh how both sources complement each other as a pair for this enquiry (target 160–200 words)."
+                }
+              ],
+              "sentence_starters": [
+                "Source A is valuable to a historian because its content reveals... which contextual knowledge confirms through...",
+                "Evaluating provenance at its exact date, Source A was produced to... making it useful despite...",
+                "Source E adds a vital perspective because... Taken together, both sources complement each other by..."
+              ],
+              "connectives_label": "Utility Connectives",
+              "connectives_bank": [
+                "Writing at that exact moment",
+                "Tested against context",
+                "Taken together",
+                "Complements this by"
+              ],
+              "vocab_bank": [
+                "Turnip Winter",
+                "Home-front collapse",
+                "Kiel Mutiny",
+                "German Revolution",
+                "Abdication",
+                "Armistice",
+                "Philipp Scheidemann",
+                "Matthias Erzberger"
+              ]
+            }
           },
           {
             "id": "aqa_conflict_ww1_l12_q4",
@@ -16470,7 +17928,55 @@
             "model_answer": "<p>There is a strong case that Britain’s naval blockade was the underlying structural reason Germany lost the First World War. Imposed from August 1914, the Royal Navy choked off imported grain, meat, nitrates for explosives, oil, rubber, and fertilisers. By the 1916–17 Turnip Winter, civilians ate sawdust-stretched bread; by 1918, malnutrition, tuberculosis, and Spanish flu had claimed over 750,000 lives, sparking million-strong strikes in January 1918. Blockade shortages of petrol lorries and horses also stalled Ludendorff’s Spring Offensive, while starving stormtroopers lost discipline looting British depots, and sailors’ revolt in the Kiel Mutiny ignited the revolution that forced Kaiser Wilhelm II to abdicate on 9 November. However, a naval blockade alone could not expel fortified German armies holding France and Belgium.</p><p>Allied battlefield breakthroughs in 1918 were therefore equally decisive and demolished later \"stab in the back\" claims that the army fell unbeaten. After Ludendorff lost 800,000 veteran stormtroopers in his Spring Offensive and suffered defeat at the Second Marne, Marshal Ferdinand Foch and Sir Douglas Haig unleashed mature combined-arms tactics. At Amiens on 8 August—\"the black day of the German army\"—sound-ranging, creeping barrages, 500 Mark V and Whippet tanks, and RAF aircraft triggered mass surrenders before Hundred Days attacks breached the Hindenburg Line across the St Quentin Canal on 29 September.</p><p>Crucially, US entry and crumbling allies interacted with both blockade pressure and Allied offensives. Provoked by unrestricted U-boats and the Zimmermann Telegram, Washington rescued Britain with billions in loans, guarded convoys with destroyers, and delivered two million fresh doughboys alongside American oil. Meanwhile, the autumn surrenders of Bulgaria (29 September), Turkey (30 October), and Austria-Hungary (3 November) exposed Germany’s southern border and had already forced Hindenburg to demand an armistice on 3 October.</p><p>Overall, Germany lost through total industrial and military overstretch rather than any single factor. Britain’s blockade hollowed out Germany’s economy, transport, and home front, yet it was the interaction of blockade exhaustion with American resources, collapsing allies, and Foch’s Hundred Days breakthroughs that forced civilian delegate Matthias Erzberger to sign the Armistice on 11 November 1918.</p>",
             "model": "<p>There is a strong case that Britain’s naval blockade was the underlying structural reason Germany lost the First World War. Imposed from August 1914, the Royal Navy choked off imported grain, meat, nitrates for explosives, oil, rubber, and fertilisers. By the 1916–17 Turnip Winter, civilians ate sawdust-stretched bread; by 1918, malnutrition, tuberculosis, and Spanish flu had claimed over 750,000 lives, sparking million-strong strikes in January 1918. Blockade shortages of petrol lorries and horses also stalled Ludendorff’s Spring Offensive, while starving stormtroopers lost discipline looting British depots, and sailors’ revolt in the Kiel Mutiny ignited the revolution that forced Kaiser Wilhelm II to abdicate on 9 November. However, a naval blockade alone could not expel fortified German armies holding France and Belgium.</p><p>Allied battlefield breakthroughs in 1918 were therefore equally decisive and demolished later \"stab in the back\" claims that the army fell unbeaten. After Ludendorff lost 800,000 veteran stormtroopers in his Spring Offensive and suffered defeat at the Second Marne, Marshal Ferdinand Foch and Sir Douglas Haig unleashed mature combined-arms tactics. At Amiens on 8 August—\"the black day of the German army\"—sound-ranging, creeping barrages, 500 Mark V and Whippet tanks, and RAF aircraft triggered mass surrenders before Hundred Days attacks breached the Hindenburg Line across the St Quentin Canal on 29 September.</p><p>Crucially, US entry and crumbling allies interacted with both blockade pressure and Allied offensives. Provoked by unrestricted U-boats and the Zimmermann Telegram, Washington rescued Britain with billions in loans, guarded convoys with destroyers, and delivered two million fresh doughboys alongside American oil. Meanwhile, the autumn surrenders of Bulgaria (29 September), Turkey (30 October), and Austria-Hungary (3 November) exposed Germany’s southern border and had already forced Hindenburg to demand an armistice on 3 October.</p><p>Overall, Germany lost through total industrial and military overstretch rather than any single factor. Britain’s blockade hollowed out Germany’s economy, transport, and home front, yet it was the interaction of blockade exhaustion with American resources, collapsing allies, and Foch’s Hundred Days breakthroughs that forced civilian delegate Matthias Erzberger to sign the Armistice on 11 November 1918.</p>",
             "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Mini-Mock (p. 31)"
+            "workbook_badge": "In Printed Workbook • Mini-Mock (p. 31)",
+            "scaffolding": {
+              "acronym": "Named Factor + 2 Alternative Factors + Links + Verdict (+4 SPaG) • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Named Factor & Limits",
+                  "prompt": "Evaluate the named factor in depth with exact factual detail and explain what it could not explain alone."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Alternative Factor 1",
+                  "prompt": "Develop a second major factor with concrete evidence and trace how it interacted with the named factor."
+                },
+                {
+                  "letter": "F3",
+                  "name": "Alternative Factor 2 / Bridge",
+                  "prompt": "Analyse a third distinct factor and show how multiple causes overlapped or triggered one another."
+                },
+                {
+                  "letter": "V",
+                  "name": "Sustained Judgement (+4 SPaG)",
+                  "prompt": "Deliver a clear, weighed verdict across causes while maintaining accurate specialist vocabulary (target 300–380 words)."
+                }
+              ],
+              "sentence_starters": [
+                "To a significant extent, the named factor was crucial because... However, it cannot explain the outcome alone since...",
+                "A second decisive factor was... which interacted directly with the first factor by...",
+                "Overall, while these causes overlapped closely, the most decisive driver was... because..."
+              ],
+              "connectives_label": "Evaluation Connectives",
+              "connectives_bank": [
+                "More decisively",
+                "While this was necessary",
+                "Working in combination with",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Turnip Winter",
+                "Home-front collapse",
+                "Kiel Mutiny",
+                "German Revolution",
+                "Abdication",
+                "Armistice",
+                "Philipp Scheidemann",
+                "Matthias Erzberger"
+              ]
+            }
           }
         ]
       },

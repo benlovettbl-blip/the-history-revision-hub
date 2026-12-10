@@ -23066,13 +23066,30 @@ dialog.hh-vo-presenter-dialog::backdrop {
     flex: 1 1 auto;
     min-width: 0;
   }
+  .vo-domino-node,
+  .hh-vo-presenter-dialog .vo-domino-node {
+    width: 100%;
+    min-width: 0;
+    flex: 1 1 auto;
+    box-sizing: border-box;
+  }
   .vo-domino-connector,
   .hh-vo-presenter-dialog .vo-domino-connector {
-    width: auto;
-    max-width: none;
+    width: 100%;
+    max-width: 100%;
     flex: 0 0 auto;
-    transform: rotate(90deg);
+    transform: none;
     padding: 4px 0;
+    gap: 4px;
+  }
+  .vo-domino-connector .vo-hinge-chip,
+  .hh-vo-presenter-dialog .vo-domino-connector .vo-hinge-chip {
+    max-width: min(100%, 420px);
+    overflow-wrap: break-word;
+  }
+  .vo-domino-connector .vo-domino-arrow-svg,
+  .hh-vo-presenter-dialog .vo-domino-connector .vo-domino-arrow-svg {
+    transform: rotate(90deg);
   }
   .vo-pyramid-shell {
     grid-template-columns: 1fr;

@@ -8,6 +8,8 @@
  */
 
 import { resolveAudioUrl } from './engine/assets.js';
+import { getNormalizedExamQuestions, hasLessonExamPractice } from './engine/exam_practice_adapter.js';
+import { resolveBoardStructureGuide } from './engine/stage5_board_configs.js';
 
 let manifestCache = (typeof window !== 'undefined' && window.__INFOGRAPHICS_MANIFEST__) || null;
 let manifestLoadPromise = null;
@@ -1978,8 +1980,8 @@ function extractTopicExamQuestions(lesson, unitId, item) {
     return [];
   }
 
-  const ep = lesson?.exam_practice;
-  const rawQuestions = ep && Array.isArray(ep.questions) ? ep.questions : [];
+  const hasEp = hasLessonExamPractice(lesson);
+  const rawQuestions = getNormalizedExamQuestions(lesson, unitId);
   const results = [];
 
   if (unitId === 'cme_new' || unitId === 'american_west' || unitId === 'gcse_cold_war') {
@@ -2466,7 +2468,26 @@ function extractTopicExamQuestions(lesson, unitId, item) {
     'water_and_sanitation',
     'australia',
     'ks2_ww2',
-  ].includes(unitId) || (!ep && Array.isArray(lesson?.tasks) && lesson.tasks.length > 0);
+  ].includes(unitId) || (!hasEp && Array.isArray(lesson?.tasks) && lesson.tasks.length > 0);
+
+  // Universal GCSE adapter fallback for ARRAY units, AQA 8145, OCR J198, and remaining Edexcel units
+  if (results.length === 0 && !isKS3Unit && rawQuestions.length > 0) {
+    rawQuestions.forEach((q, idx) => {
+      const guide = resolveBoardStructureGuide(q, unitId);
+      results.push({
+        id: `q${idx + 1}`,
+        pillLabel: q.pillLabel || `Q${idx + 1} [${q.marksDisplay || `${q.marks}m`}]`,
+        badge: `${q.paperCode || 'GCSE Exam Practice'} • ${q.projectorMarksLabel || `${q.marks} Marks`}`,
+        tariff: `${q.projectorMarksLabel || `${q.marks} Marks`} • ${q.targetMins || 10} Mins`,
+        prompt: q.question,
+        stimulus: Array.isArray(q.bullet_points) && q.bullet_points.length ? q.bullet_points.join(' • ') : q.prompt || null,
+        formulaTitle: guide?.title || 'Examiner Structure Formula',
+        formula: guide?.steps ? guide.steps.map((s) => s.text).join(' ') : 'Support every point with precise historical evidence and causal explanation.',
+        tip: q.examiner_tip || guide?.rule || 'Match paragraph count and timing strictly to the mark tariff.',
+        model: q.model || null,
+      });
+    });
+  }
 
   if (isKS3Unit && Array.isArray(lesson?.tasks) && lesson.tasks.length > 0) {
     lesson.tasks.forEach((t, idx) => {

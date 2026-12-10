@@ -1227,7 +1227,7 @@
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 3 (KT1 Booklet)",
-            "question": "1(a)/(b). Describe two features of English government in 1509. [4 marks]",
+            "question": "1(a) Describe one feature of English government in 1509. [2 marks] 1(b) Describe one feature of English government in 1509. [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Give 1 accurate feature (1m) + 1 paired specific detail (1m). In 1509 Parliament met briefly mainly to vote extraordinary taxation; everyday government belonged to Henry VIII and his Royal Council. Always balance Henry’s strengths and weaknesses.",
             "model": "<p>One feature of English government in 1509 was the central role of the Royal Council and Privy Chamber. Nobles, senior churchmen, and lawyers advised Henry VIII daily, while high-born Privy Chamber companions controlled private access and competed for royal favour.</p><p>A second feature was Crown reliance on unpaid Justices of the Peace. Without a standing army or paid police, local gentry enforced royal statutes across the shires.</p>",
@@ -2582,7 +2582,7 @@
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (KT1 Booklet)",
-            "question": "1(a)/(b). Describe two features of the Eltham Ordinances (1526). [4 marks]",
+            "question": "1(a) Describe one feature of the Eltham Ordinances (1526). [2 marks] 1(b) Describe one feature of the Eltham Ordinances (1526). [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Give 1 accurate feature (1m) + 1 paired specific detail (1m). Keep a strict 1529 boundary: Wolsey ruled through Star Chamber, Eltham Ordinances (1526), and the Amicable Grant (1525), before Cromwell’s bureaucratic revolution in the 1530s.",
             "model": "<p>One feature of the Eltham Ordinances was cutting chaotic spending inside royal palaces. Issued as seventy-nine regulations in January 1526, they dismissed spare servants, banned courtiers’ hunting dogs, and stopped hangers-on carrying off leftover food.</p><p>A second feature was Wolsey’s purge of Privy Chamber rivals. He halved the Gentlemen from twelve to six and replaced Groom of the Stool Sir William Compton with friendlier Henry Norris.</p>",
@@ -3920,7 +3920,7 @@
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 7 (KT1 Booklet)",
-            "question": "1(a)/(b). Describe two features of the Treaty of London (1518). [4 marks]",
+            "question": "1(a) Describe one feature of the Treaty of London (1518). [2 marks] 1(b) Describe one feature of the Treaty of London (1518). [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Give 1 accurate feature (1m) + 1 paired specific detail (1m). Explain Wolsey’s diplomatic pivot from the 1518 Treaty of London to Charles V’s 1525 Pavia betrayal and England’s lack of funds or diplomatic leverage.",
             "model": "<p>One feature of the Treaty of London was its pledge of ‘universal peace’ across Europe. Signed by twenty European rulers in October 1518, every member promised collective military aid if any signatory suffered attack.</p><p>A second feature was putting England centre-stage. Foreign ambassadors travelled to St Paul’s Cathedral to sign bilateral pacts with Henry, while France bought back Tournai and betrothed the Dauphin to Princess Mary.</p>",
@@ -5254,7 +5254,7 @@
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (KT1 Booklet)",
-            "question": "1(a)/(b). Describe two features of opposition to Henry VIII’s attempts to gain an annulment between 1527 and 1529. [4 marks]",
+            "question": "1(a) Describe one feature of opposition to Henry VIII’s attempts to gain an annulment between 1527 and 1529. [2 marks] 1(b) Describe one feature of opposition to Henry VIII’s attempts to gain an annulment between 1527 and 1529. [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Give 1 accurate feature (1m) + 1 paired specific detail (1m). Link Catherine’s appeals directly to Pope Clement VII’s captivity under her nephew Emperor Charles V and Campeggio’s adjournment of Blackfriars (1529).",
             "model": "<p>One feature of opposition was Queen Catherine of Aragon’s legal and religious defence. Refusing a nunnery, she swore her marriage to Prince Arthur was unconsummated, cited Deuteronomy 25:5, and appealed directly to Rome at Blackfriars on 21 June 1529.</p><p>A second feature was pressure from Emperor Charles V over Pope Clement VII. After Imperial troops sacked Rome in May 1527, Charles forced Clement to make Cardinal Campeggio stall.</p>",
@@ -5370,7 +5370,7 @@
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT1 Exam Workout (p. 13)",
             "workbook_source": "capstone",
-            "question": "Describe two features of Wolsey’s financial reforms. [4 marks]",
+            "question": "1(a) Describe one feature of Wolsey’s financial reforms. [2 marks] 1(b) Describe one feature of Wolsey’s financial reforms. [2 marks]",
             "model": "<p>One feature of the Tudor subsidy was replacing frozen fourteenth-century valuations with direct income assessments. Royal commissioners assessed taxpayers on real annual income from land, goods, or wages, raising over £320,000 between 1513 and 1529.</p><p>A second feature was the 1522 national wealth survey used to raise forced loans. It extracted £260,000 in unpaid loans, provoking angry pushback from gentry MPs in 1523.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -5398,7 +5398,8 @@
                 "text": "<p>One feature of the Tudor subsidy was replacing frozen fourteenth-century valuations with direct income assessments. Royal commissioners assessed taxpayers on real annual income from land, goods, or wages, raising over £320,000 between 1513 and 1529.</p><p>A second feature was the 1522 national wealth survey used to raise forced loans. It extracted £260,000 in unpaid loans, provoking angry pushback from gentry MPs in 1523.</p>",
                 "verdict": "4/4 marks — Two distinct features, each developed with precise Option B3 supporting detail."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of Wolsey’s financial reforms. plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "4 marks",
@@ -5408,7 +5409,7 @@
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT1 Exam Workout (p. 13)",
             "workbook_source": "capstone",
-            "question": "Describe two features of the divorce proceedings in London (1529). [4 marks]",
+            "question": "1(a) Describe one feature of the divorce proceedings in London (1529). [2 marks] 1(b) Describe one feature of the divorce proceedings in London (1529). [2 marks]",
             "model": "<p>One feature of the divorce proceedings in London was at Blackfriars, including Queen Catherine’s dramatic intervention on 21 June 1529. Kneeling before Henry VIII, she reminded him of twenty years of wifely obedience, rejected biased English judges, and appealed directly to Rome.</p><p>A second feature was Cardinal Campeggio’s sudden adjournment on 30 July 1529. Secretly obeying Pope Clement VII after the Treaty of Barcelona, Campeggio suspended hearings until October before Rome recalled the case.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -5436,7 +5437,8 @@
                 "text": "<p>One feature of the divorce proceedings in London was at Blackfriars, including Queen Catherine’s dramatic intervention on 21 June 1529. Kneeling before Henry VIII, she reminded him of twenty years of wifely obedience, rejected biased English judges, and appealed directly to Rome.</p><p>A second feature was Cardinal Campeggio’s sudden adjournment on 30 July 1529. Secretly obeying Pope Clement VII after the Treaty of Barcelona, Campeggio suspended hearings until October before Rome recalled the case.</p>",
                 "verdict": "4/4 marks — Two distinct features, each developed with precise Option B3 supporting detail."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of the divorce proceedings in London (1529). plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "4 marks",
@@ -5446,7 +5448,7 @@
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
-            "question": "Describe two features of Wolsey’s enclosure commissions (1517). [4 marks]",
+            "question": "1(a) Describe one feature of Wolsey’s enclosure commissions (1517). [2 marks] 1(b) Describe one feature of Wolsey’s enclosure commissions (1517). [2 marks]",
             "model": "<p>One feature of the 1517 enclosure commissions was sending royal commissioners across thirty-five counties to investigate landlords who had illegally fenced off common village ploughland to graze profitable sheep and evicted peasant families.</p><p>A second feature was prosecuting 264 enclosing landowners, including peers and knights, and ordering fences pulled down, which caused temporary demolition while leaving landlords nursing deep grudges.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -5474,7 +5476,8 @@
                 "text": "<p>One feature of the 1517 enclosure commissions was sending royal commissioners across thirty-five counties to investigate landlords who had illegally fenced off common village ploughland to graze profitable sheep and evicted peasant families.</p><p>A second feature was prosecuting 264 enclosing landowners, including peers and knights, and ordering fences pulled down, which caused temporary demolition while leaving landlords nursing deep grudges.</p>",
                 "verdict": "4/4 marks — Two distinct features, each developed with precise Option B3 supporting detail."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of Wolsey’s enclosure commissions (1517). plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "12 marks",
@@ -5524,7 +5527,8 @@
                 "text": "<p>First, Cardinal Wolsey fell from power in October 1529 because the failure of the divorce proceedings at Blackfriars shattered his sole remaining value to Henry VIII. For two years, Henry had depended on Wolsey’s authority as Papal Legate to annul his marriage to Catherine of Aragon. Yet at Blackfriars on 21 June 1529, Catherine publicly rejected biased English judges and appealed to Rome, and on 30 July Cardinal Campeggio abruptly adjourned the court before Pope Clement VII recalled the case to Rome. Therefore, Wolsey fell from power in October 1529 because Blackfriars proved his papal diplomacy could never deliver the annulment Henry demanded.</p><p>Second, Cardinal Wolsey fell from power in October 1529 because Anne Boleyn and hostile court nobles seized the crisis to poison Henry’s trust. Anne’s faction and her uncle, the Duke of Norfolk, whispered that Papal Legate Wolsey secretly placed Rome’s interests above his King’s marriage. Simultaneously, angry nobles united to take revenge for Wolsey’s Star Chamber humiliations, his 1517 enclosure prosecutions of 264 landowners, and the 1525 Amicable Grant fiasco, leaving the low-born Cardinal without a single defender at court. Consequently, Wolsey fell from power in October 1529 because Boleyn hostility and aristocratic resentment turned royal frustration into political ruin.</p><p>A third reason why Wolsey fell from power in October 1529 was his complete diplomatic isolation following the August 1529 Peace of Cambrai. Because Charles V dominated Pope Clement VII after the 1527 Sack of Rome and signed peace directly with France at Cambrai behind England’s back, Wolsey lost all foreign leverage to rescue either England’s standing or the annulment. As a result, Wolsey fell from power in October 1529 because diplomatic failure stripped away his last shield, leaving him defenceless against Praemunire charges.</p>",
                 "verdict": "12/12 marks — Three distinct analytical PEEL causes with wide-ranging specific detail and unmistakable bookend links back to the question."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B 12-Mark Causation: Write three focused causal paragraphs on Wolsey fell from power in 1529 (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -6756,7 +6760,7 @@
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 3 (KT2 Booklet)",
-            "question": "1(a)/(b). Describe two features of Thomas Cromwell’s role as Henry VIII’s Chief Minister by 1534–36. [4 marks]",
+            "question": "1(a) Describe one feature of Thomas Cromwell’s role as Henry VIII’s Chief Minister by 1534–36. [2 marks] 1(b) Describe one feature of Thomas Cromwell’s role as Henry VIII’s Chief Minister by 1534–36. [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Give 1 accurate feature (1m) + 1 paired specific detail (1m). Trace Cromwell’s step-by-step rise (1531 Privy Council, 1532 Supplication/Bishops, 1533 Act in Restraint of Appeals, 1534 Supremacy) via his legal & Parliamentary mastery.",
             "model": "<p>One feature of Cromwell’s role was transforming the Principal Secretaryship from 1534 into the centre of administration. Avoiding Wolsey’s Lord Chancellorship, Cromwell supervised foreign dispatches, treason reports, parliamentary bills, and bishops’ licences from his Austin Friars house.</p><p>A second feature was wielding lay authority over the Church as Vicegerent in Spirituals in 1535, alongside Chancellor of the Exchequer, Master of the Rolls, and Lord Privy Seal.</p>",
@@ -8091,7 +8095,7 @@
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (KT2 Booklet)",
-            "question": "1(a)/(b). Describe two features of Jane Seymour’s importance as queen (1536–37). [4 marks]",
+            "question": "1(a) Describe one feature of Jane Seymour’s importance as queen (1536–37). [2 marks] 1(b) Describe one feature of Jane Seymour’s importance as queen (1536–37). [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Give 1 accurate feature (1m) + 1 paired specific detail (1m). Weigh multi-causal triggers on 16m essays across 3+ separated paragraphs: lack of a surviving son (Jan 1536 miscarriage), Catherine of Aragon’s death freeing Henry to remarry, and Cromwell/Seymour court faction.",
             "model": "<p>One feature of Jane Seymour’s importance was restoring family harmony after marrying Henry on 30 May 1536. Adopting the motto ‘Bound to obey and serve’, she wore traditional English hoods and persuaded Henry to welcome reconciled Lady Mary back to court.</p><p>A second feature was bearing an undisputed male heir, Prince Edward, at Hampton Court on 12 October 1537 after Catherine and Anne had died.</p>",
@@ -9466,7 +9470,7 @@
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 7 (KT2 Booklet)",
-            "question": "1(a)/(b). Describe two features of Thomas Cromwell’s reforms of royal finance between 1534 and 1540. [4 marks]",
+            "question": "1(a) Describe one feature of Thomas Cromwell’s reforms of royal finance between 1534 and 1540. [2 marks] 1(b) Describe one feature of Thomas Cromwell’s reforms of royal finance between 1534 and 1540. [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Give 1 accurate feature (1m) + 1 paired specific detail (1m). Paper 2 Option B3 ends in July 1540: distinguish Cromwell’s 1530s financial courts (Augmentations 1536, First Fruits & Tenths) and keep all essay evidence inside 1509–40.",
             "model": "<p>One feature was taxing the Church through the November 1534 Act of First Fruits and Tenths and the 1535 Valor Ecclesiasticus, adding £40,000 yearly while exposing £160,000 in monastic income.</p><p>A second feature was creating permanent bureaucratic courts run by salaried lawyers and auditors, led by Sir Richard Rich’s April 1536 Court of Augmentations and the 1540 Court of Wards, managing over £250,000 annually.</p>",
@@ -10801,7 +10805,7 @@
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (KT2 Booklet)",
-            "question": "1(a)/(b). Describe two features of Henry VIII’s marriage to Anne of Cleves in 1540. [4 marks]",
+            "question": "1(a) Describe one feature of Henry VIII’s marriage to Anne of Cleves in 1540. [2 marks] 1(b) Describe one feature of Henry VIII’s marriage to Anne of Cleves in 1540. [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Give 1 accurate feature (1m) + 1 paired specific detail (1m). Edexcel B3 ends with Cromwell’s execution on 28 July 1540: explain the Anne of Cleves diplomatic failure, Norfolk & Gardiner’s Calais heresy accusations, and Cromwell’s Act of Attainder.",
             "model": "<p>One feature was its diplomatic origin during the 1538–39 invasion scare. After France and Charles V signed the Truce of Nice in June 1538, Cromwell sent Hans Holbein to paint Anne and agreed an October 1539 alliance with Duke William of Cleves.</p><p>A second feature was its swift collapse: after Henry disliked Anne at Rochester on 1 January 1540, the unconsummated 6 January wedding was annulled on 9 July.</p>",
@@ -10917,7 +10921,7 @@
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT2 Exam Workout (p. 13)",
             "workbook_source": "capstone",
-            "question": "Describe two features of Cromwell’s reforms to central and regional government (1534–40). [4 marks]",
+            "question": "1(a) Describe one feature of Cromwell’s reforms to central and regional government (1534–40). [2 marks] 1(b) Describe one feature of Cromwell’s reforms to central and regional government (1534–40). [2 marks]",
             "model": "<p>One feature was streamlining the sprawling 50-man Royal Council into a compact Privy Council of roughly twenty professional administrators equipped with a dedicated clerk and formal minute book.</p><p>A second feature was unifying outlying jurisdictions under royal law via the 1536 Act Resuming Liberties, the 1536 Laws in Wales Act introducing shires and Welsh MPs, and York’s permanent Council of the North.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -10945,7 +10949,8 @@
                 "text": "<p>One feature was streamlining the sprawling 50-man Royal Council into a compact Privy Council of roughly twenty professional administrators equipped with a dedicated clerk and formal minute book.</p><p>A second feature was unifying outlying jurisdictions under royal law via the 1536 Act Resuming Liberties, the 1536 Laws in Wales Act introducing shires and Welsh MPs, and York’s permanent Council of the North.</p>",
                 "verdict": "4/4 marks — Two distinct features, each developed with precise Option B3 supporting detail."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of Cromwell’s reforms to central and regional government (1534–40). plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "4 marks",
@@ -10955,7 +10960,7 @@
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT2 Exam Workout (p. 13)",
             "workbook_source": "capstone",
-            "question": "Describe two features of Thomas Cromwell’s role in the fall of Anne Boleyn (1536). [4 marks]",
+            "question": "1(a) Describe one feature of Thomas Cromwell’s role in the fall of Anne Boleyn (1536). [2 marks] 1(b) Describe one feature of Thomas Cromwell’s role in the fall of Anne Boleyn (1536). [2 marks]",
             "model": "<p>One feature of Cromwell’s role was turning court flirtation into high treason after clashing with Anne over monastic funds and foreign talks. On 30 April 1536 he interrogated musician Mark Smeaton until he confessed to adultery.</p><p>A second feature was destroying the Boleyn faction swiftly: Cromwell arrested Privy Chamber courtiers Norris, Brereton, Weston, and Anne’s brother George before Anne was beheaded on 19 May.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -10983,7 +10988,8 @@
                 "text": "<p>One feature of Cromwell’s role was turning court flirtation into high treason after clashing with Anne over monastic funds and foreign talks. On 30 April 1536 he interrogated musician Mark Smeaton until he confessed to adultery.</p><p>A second feature was destroying the Boleyn faction swiftly: Cromwell arrested Privy Chamber courtiers Norris, Brereton, Weston, and Anne’s brother George before Anne was beheaded on 19 May.</p>",
                 "verdict": "4/4 marks — Two distinct features, each developed with precise Option B3 supporting detail."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of Thomas Cromwell’s role in the fall of Anne Boleyn (1536). plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "4 marks",
@@ -10993,7 +10999,7 @@
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
-            "question": "Describe two features of Thomas Cromwell’s management and use of Parliament between 1529 and 1540. [4 marks]",
+            "question": "1(a) Describe one feature of Thomas Cromwell’s management and use of Parliament between 1529 and 1540. [2 marks] 1(b) Describe one feature of Thomas Cromwell’s management and use of Parliament between 1529 and 1540. [2 marks]",
             "model": "<p>One feature was elevating statute law passed by King-in-Parliament into England’s highest constitutional authority across seven sessions of the Reformation Parliament (1529–36), passing 137 statutes reshaping marriage, Supremacy, treason, and Church property.</p><p>A second feature was hands-on Commons management: printing pamphlets, guiding Commons debates, packing committees, monitoring by-elections, and compromising when MPs resisted the 1539 Act of Proclamations.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -11021,7 +11027,8 @@
                 "text": "<p>One feature was elevating statute law passed by King-in-Parliament into England’s highest constitutional authority across seven sessions of the Reformation Parliament (1529–36), passing 137 statutes reshaping marriage, Supremacy, treason, and Church property.</p><p>A second feature was hands-on Commons management: printing pamphlets, guiding Commons debates, packing committees, monitoring by-elections, and compromising when MPs resisted the 1539 Act of Proclamations.</p>",
                 "verdict": "4/4 marks — Two distinct features, each developed with precise Option B3 supporting detail."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of Thomas Cromwell’s management and use of Parliament between 1529 and 1540. plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "12 marks",
@@ -11071,7 +11078,8 @@
                 "text": "<p>First, Thomas Cromwell fell from power in summer 1540 because Henry VIII’s marriage to Anne of Cleves collapsed humiliatingly. After the June 1538 Truce of Nice united France and Charles V, Cromwell used Holbein’s portrait to arrange the October 1539 Cleves treaty. Yet when disguised Henry burst into Anne’s Rochester chamber on 1 January 1540 and received a blank stare, mortified Henry declared ‘I like her not!’ Forced into an unconsummated 6 January wedding—only for France and Charles to quarrel again by spring, making the German alliance pointless—Henry blamed Cromwell. Therefore, Cromwell fell from power in summer 1540 because the Cleves fiasco cost him Henry’s goodwill.</p><p>Second, Thomas Cromwell fell from power in summer 1540 because the Duke of Norfolk and Bishop Stephen Gardiner weaponised conservative religion and a new bride against him. Since June 1539’s fierce Act of Six Articles made denying transubstantiation punishable by burning, court conservatives sensed opportunity. Repeating the 1529 Boleyn playbook, Norfolk dangled his teenage niece Catherine Howard at quiet court suppers while Gardiner fed Henry dossiers alleging Cromwell sheltered Calais heretics and stalled the Cleves divorce. Consequently, Cromwell fell from power in summer 1540 because Norfolk and Gardiner turned religious suspicion and royal infatuation into treason charges.</p><p>A third reason why Thomas Cromwell fell from power in summer 1540 was Henry’s impatience and rivals’ use of an Act of Attainder. Fearing Cromwell’s legal skill would shred thin charges in court, enemies arrested him on 10 June 1540 and condemned him unheard by Attainder, keeping him alive solely until 9 July’s annulment before beheading him on 28 July—the day Henry wed Catherine Howard. As a result, Cromwell fell in summer 1540 because Attainder denied him any defence.</p>",
                 "verdict": "12/12 marks — Three distinct analytical PEEL causes with wide-ranging specific detail and unmistakable bookend links back to the question."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B 12-Mark Causation: Write three focused causal paragraphs on Thomas Cromwell fell from power in summer 1540 (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -12336,7 +12344,7 @@
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 3 (KT3 Booklet)",
-            "question": "1(a)/(b). Describe two features of the 1534 Treason Act. [4 marks]",
+            "question": "1(a) Describe one feature of the 1534 Treason Act. [2 marks] 1(b) Describe one feature of the 1534 Treason Act. [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Give 1 accurate feature (1m) + 1 paired specific detail (1m). Remember Henry was 1521 Defender of the Faith and kept Catholic doctrine in the 1539 Act of Six Articles—the Break with Rome was political, jurisdictional, and dynastic.",
             "model": "<p>One feature of the November 1534 Treason Act was making malicious spoken words high treason alongside violent plots, carrying execution by hanging, drawing, and quartering.</p><p>A second feature was criminalising opposition to the Royal Supremacy: calling Henry VIII a ‘heretic, schismatic, tyrant, infidel, or usurper’ became capital treason, enforced alongside scratching the Pope’s name out of parish prayer books.</p>",
@@ -13701,7 +13709,7 @@
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (KT3 Booklet)",
-            "question": "1(a)/(b). Describe two features of opposition to the Reformation from Elizabeth Barton (the Nun of Kent). [4 marks]",
+            "question": "1(a) Describe one feature of opposition to the Reformation from Elizabeth Barton, the Nun of Kent. [2 marks] 1(b) Describe one feature of opposition to the Reformation from Elizabeth Barton, the Nun of Kent. [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Give 1 accurate feature (1m) + 1 paired specific detail (1m). Pair named individuals (Barton’s prophecy/1534 attainder; Fisher’s refusal of the Supremacy oath) with specific facts, and balance English Bible injunctions (1538) against conservative continuity (1539 Six Articles).",
             "model": "<p>One feature of Elizabeth Barton’s opposition was her public prophecies in Kent. Entering trances, she warned Henry directly that divorcing Catherine for Anne Boleyn would cost him his crown within a month.</p><p>A second feature was her clerical network: friars printed her visions and she contacted Bishop John Fisher before Cromwell forced her St Paul’s Cross confession and hanged her at Tyburn via Attainder in April 1534.</p>",
@@ -15085,7 +15093,7 @@
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 7 (KT3 Booklet)",
-            "question": "1(a)/(b). Describe two features of the role of religious houses in local communities before 1536. [4 marks]",
+            "question": "1(a) Describe one feature of the role of religious houses in local communities before 1536. [2 marks] 1(b) Describe one feature of the role of religious houses in local communities before 1536. [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Give 1 accurate feature (1m) + 1 paired specific detail (1m). Map the distinct phases (1535 Valor/Compendium -> 1536 Lesser <£200 Act -> 1536 Pilgrimage backlash -> 1537–40 Greater houses), stopping strictly at 1540 (never 1547).",
             "model": "<p>One feature was their central spiritual role praying for souls in purgatory. Across over 800 houses, ten thousand monks, nuns, and friars sang daily Masses to speed benefactors’ souls through purgatory.</p><p>A second feature was providing vital local welfare where no state system existed: distributing food and cash alms, nursing the sick in infirmaries, educating children, sheltering debtors, and lodging northern travellers.</p>",
@@ -16420,7 +16428,7 @@
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (KT3 Booklet)",
-            "question": "1(a)/(b). Describe two features of Robert Aske’s leadership during the Pilgrimage of Grace (1536). [4 marks]",
+            "question": "1(a) Describe one feature of Robert Aske’s leadership during the Pilgrimage of Grace (1536). [2 marks] 1(b) Describe one feature of Robert Aske’s leadership during the Pilgrimage of Grace (1536). [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Give 1 accurate feature (1m) + 1 paired specific detail (1m). Show multi-causality (religious fears + 1534 Subsidy tax + harvests/enclosures + conservative northern nobles) alongside why Aske’s trust at Doncaster and Norfolk’s stalling broke the rising.",
             "model": "<p>One feature of Robert Aske’s leadership was imposing strict religious discipline on his 30,000-strong Yorkshire host. Marching under banners of the Five Wounds of Christ, sworn Pilgrims forbade looting, paid cash for food, and peacefully restored evicted monks in York.</p><p>A second feature was preferring negotiation over marching south: at Doncaster on 6 December 1536, Aske presented the Twenty-Four Pontefract Articles and disbanded his army on Norfolk’s promises.</p>",
@@ -16536,7 +16544,7 @@
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT3 Exam Workout (p. 13)",
             "workbook_source": "capstone",
-            "question": "Describe two features of opposition to the Reformation from Elizabeth Barton and John Fisher. [4 marks]",
+            "question": "1(a) Describe one feature of opposition to the Reformation from Elizabeth Barton and John Fisher. [2 marks] 1(b) Describe one feature of opposition to the Reformation from Elizabeth Barton and John Fisher. [2 marks]",
             "model": "<p>One feature was visionary prophecy by Kentish servant Elizabeth Barton (‘the Nun of Kent’), who warned Henry he would lose his crown within a month of divorcing Catherine before Cromwell hanged her via Attainder in April 1534.</p><p>A second feature was defiance by Bishop John Fisher of Rochester—the sole bishop among twenty-six to refuse the 1534 Oath—beheaded on 22 June 1535 after becoming a Cardinal.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -16564,7 +16572,8 @@
                 "text": "<p>One feature was visionary prophecy by Kentish servant Elizabeth Barton (‘the Nun of Kent’), who warned Henry he would lose his crown within a month of divorcing Catherine before Cromwell hanged her via Attainder in April 1534.</p><p>A second feature was defiance by Bishop John Fisher of Rochester—the sole bishop among twenty-six to refuse the 1534 Oath—beheaded on 22 June 1535 after becoming a Cardinal.</p>",
                 "verdict": "4/4 marks — Two distinct features, each developed with precise Option B3 supporting detail."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of opposition to the Reformation from Elizabeth Barton and John Fisher. plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "4 marks",
@@ -16574,7 +16583,7 @@
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT3 Exam Workout (p. 13)",
             "workbook_source": "capstone",
-            "question": "Describe two features of the demands made by rebels in the Pilgrimage of Grace (1536). [4 marks]",
+            "question": "1(a) Describe one feature of the demands made by rebels in the Pilgrimage of Grace (1536). [2 marks] 1(b) Describe one feature of the demands made by rebels in the Pilgrimage of Grace (1536). [2 marks]",
             "model": "<p>One feature of the rebels’ demands in the Pilgrimage of Grace (the Pontefract Articles) was defending traditional Catholic faith and dynastic legitimacy, demanding the restoration of dissolved monasteries, papal spiritual authority, destruction of Lutheran books, and restoring Lady Mary’s legitimacy.</p><p>A second feature was combining elite political anger with northern peasant grievances—demanding Thomas Cromwell’s dismissal alongside pulling down sheep enclosures and curbing high tenant entry fines (gressums).</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -16602,7 +16611,8 @@
                 "text": "<p>One feature of the rebels’ demands in the Pilgrimage of Grace (the Pontefract Articles) was defending traditional Catholic faith and dynastic legitimacy, demanding the restoration of dissolved monasteries, papal spiritual authority, destruction of Lutheran books, and restoring Lady Mary’s legitimacy.</p><p>A second feature was combining elite political anger with northern peasant grievances—demanding Thomas Cromwell’s dismissal alongside pulling down sheep enclosures and curbing high tenant entry fines (gressums).</p>",
                 "verdict": "4/4 marks — Two distinct features, each developed with precise Option B3 supporting detail."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of the demands made by rebels in the Pilgrimage of Grace (1536). plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "4 marks",
@@ -16612,7 +16622,7 @@
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
-            "question": "Describe two features of the Act of Supremacy (1534). [4 marks]",
+            "question": "1(a) Describe one feature of the Act of Supremacy (1534). [2 marks] 1(b) Describe one feature of the Act of Supremacy (1534). [2 marks]",
             "model": "<p>One feature of the November 1534 Act of Supremacy was unconditionally recognising Henry VIII and his successors as ‘only Supreme Head in earth of the Church of England’, dropping the clergy’s 1531 loophole ‘so far as Christ’s law allows’.</p><p>A second feature was transferring full papal powers to inspect clergy, discipline bishops, and punish heresy permanently from the downgraded ‘Bishop of Rome’ to the English Crown.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -16640,7 +16650,8 @@
                 "text": "<p>One feature of the November 1534 Act of Supremacy was unconditionally recognising Henry VIII and his successors as ‘only Supreme Head in earth of the Church of England’, dropping the clergy’s 1531 loophole ‘so far as Christ’s law allows’.</p><p>A second feature was transferring full papal powers to inspect clergy, discipline bishops, and punish heresy permanently from the downgraded ‘Bishop of Rome’ to the English Crown.</p>",
                 "verdict": "4/4 marks — Two distinct features, each developed with precise Option B3 supporting detail."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of the Act of Supremacy (1534). plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "12 marks",
@@ -16690,7 +16701,8 @@
                 "text": "<p>First, the Pilgrimage of Grace failed in 1536–37 because the Duke of Norfolk’s calculated deception at Doncaster Bridge disarmed an undefeated rebel army without battle. Outnumbered nearly four-to-one with barely 8,000 troops facing over 30,000 well-armed northern bowmen and billmen on the River Don, Norfolk obeyed Henry VIII’s secret orders to stall with false promises. On 6 December 1536, Norfolk received the Twenty-Four Pontefract Articles and pledged a full pardon, a free York Parliament, and untouched abbeys—leading trusting Aske to rip off his Pilgrim badge and disperse his host. Therefore, the Pilgrimage of Grace failed because Norfolk’s tactical truce bought Henry time to rearm while dissolving rebel military strength.</p><p>Second, the Pilgrimage of Grace failed in 1536–37 because Robert Aske’s naive royalism and Sir Francis Bigod’s January 1537 rising destroyed unity and handed Henry a legal pretext. Conservative Pilgrims blamed ‘evil councillors’ like Cromwell rather than Henry, so Aske never aimed to depose the King, avoided marching on London, and felt flattered by a crimson satin jacket at Whitehall over Christmas 1536. When Sir Francis Bigod rejected the truce and raised 1,000 men in January 1537—which Aske himself helped oppose—Henry tore up the pardon and executed 178 rebels under martial law, hanging Aske in chains in July 1537. Consequently, the Pilgrimage of Grace failed because loyalist restraint and Bigod’s split enabled brutal royal retaliation.</p><p>A third reason why the Pilgrimage of Grace failed in 1536–37 was poor coordination between Lincolnshire and Yorkshire alongside southern loyalty. Although 10,000 rebels occupied Lincoln in early October 1536, gentry panicked and dispersed by 18 October before Yorkshire’s 30,000 Pilgrims mobilised to march south together while London stood undefended. As a result, the Pilgrimage of Grace failed because regional division prevented a unified strike before the Crown recovered control.</p>",
                 "verdict": "12/12 marks — Three distinct analytical PEEL causes with wide-ranging specific detail and unmistakable bookend links back to the question."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B 12-Mark Causation: Write three focused causal paragraphs on the Pilgrimage of Grace failed in 1536–37 (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },

@@ -1,0 +1,4535 @@
+{
+  "generatedAt": "2026-12-10T13:09:56.359Z",
+  "loadErrors": [],
+  "results": [
+    {
+      "unitId": "cme_new",
+      "code": "P5",
+      "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+      "boardFamily": "EDEXCEL_P2P",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 13,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "type",
+        "title",
+        "tariff",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 40,
+      "fieldCoverage": {
+        "type": 40,
+        "marks": 40,
+        "inWorkbook": 40,
+        "workbook_badge": 16,
+        "scaffolding": 40,
+        "examiner_tip": 40,
+        "model_tiers": 40,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "4": 25,
+        "8": 15
+      },
+      "familiesPresent": [
+        "consequence_4",
+        "importance_8",
+        "narrative_8"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_12",
+            "phrases": [
+              "superpower involvement"
+            ],
+            "stem": "Explain one consequence of the 1973–74 oil crisis for superpower involvement in the Middle East. [4 marks]"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 28,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 5,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_1",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "conflicting demands"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain one consequence of conflicting demands over immigration within the British Mandate (1945–47)."
+          },
+          {
+            "lessonId": "lesson_6",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "immediately following"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain one consequence of Israel's consolidation of control of the occupied territories in the years immediately follow"
+          },
+          {
+            "lessonId": "lesson_11",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "diplomatic shift"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Write a narrative account analysing the key events of the First Palestinian Intifada and Arafat’s diplomatic shift in 19"
+          },
+          {
+            "lessonId": "lesson_12",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "back channel",
+              "channel negotiations"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain one consequence of the secret Oslo back-channel negotiations in 1993."
+          },
+          {
+            "lessonId": "lesson_12",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "superpower peace"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain the importance of the end of the Cold War and the Gulf War (1991) for superpower peace efforts in the Middle Eas"
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "gcse_cold_war",
+      "code": "P4",
+      "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+      "boardFamily": "EDEXCEL_P2P",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 12,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "type",
+        "title",
+        "tariff",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 46,
+      "fieldCoverage": {
+        "type": 46,
+        "marks": 46,
+        "inWorkbook": 46,
+        "workbook_badge": 22,
+        "scaffolding": 46,
+        "examiner_tip": 46,
+        "model_tiers": 46,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "4": 21,
+        "8": 25
+      },
+      "familiesPresent": [
+        "consequence_4",
+        "narrative_8",
+        "importance_8"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_11",
+            "phrases": [
+              "reduced superpower"
+            ],
+            "stem": "2. Write a narrative account analysing the key events in how Reagan and Gorbachev reduced superpower tensions in the years 1985–89. [8 marks"
+          },
+          {
+            "lessonId": "lesson_11",
+            "phrases": [
+              "reducing superpower"
+            ],
+            "stem": "3. Explain the importance of Reagan and Gorbachev for reducing superpower tensions in the years 1985–89. [8 marks]"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 12,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 0,
+        "sampleSpecIssues": []
+      }
+    },
+    {
+      "unitId": "edexcel_medicine",
+      "code": "11",
+      "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+      "boardFamily": "EDEXCEL_P1",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 26,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "title",
+        "tariff",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 70,
+      "fieldCoverage": {
+        "type": 70,
+        "marks": 70,
+        "inWorkbook": 70,
+        "workbook_badge": 0,
+        "scaffolding": 70,
+        "examiner_tip": 70,
+        "model_tiers": 70,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "2": 6,
+        "4": 38,
+        "8": 6,
+        "12": 11,
+        "16": 9
+      },
+      "familiesPresent": [
+        "comparison_4",
+        "agree_16",
+        "explain_12",
+        "features",
+        "utility_8",
+        "followup_4"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_2_3",
+            "phrases": [
+              "anatomical training"
+            ],
+            "stem": "Explain one way in which methods of anatomical training in the Renaissance (c1500–c1700) were similar to anatomical training in the nineteen"
+          },
+          {
+            "lessonId": "lesson_2_3",
+            "phrases": [
+              "human anatomy"
+            ],
+            "stem": "Explain why Vesalius made significant breakthroughs in the understanding of human anatomy in the period c1500–c1700. [12 marks]"
+          },
+          {
+            "lessonId": "lesson_2_4",
+            "phrases": [
+              "human body"
+            ],
+            "stem": "Explain one way in which ideas about the human body in the Renaissance (c1500–c1700) were different from the Medieval period (c1250–c1500). "
+          },
+          {
+            "lessonId": "lesson_3_4",
+            "phrases": [
+              "surgical operations"
+            ],
+            "stem": "Explain one way in which surgical operations in the early nineteenth century before 1846 were similar to surgery in the Medieval period. [4 "
+          },
+          {
+            "lessonId": "lesson_4_1",
+            "phrases": [
+              "investigating disease"
+            ],
+            "stem": "Explain one way in which scientific methods for investigating disease causes in the late twentieth century (c1950–c2000) were different from"
+          },
+          {
+            "lessonId": "lesson_4_2",
+            "phrases": [
+              "diagnosing illness"
+            ],
+            "stem": "Explain one way in which methods of diagnosing illness in the late twentieth century in the period c1970–present were different from methods"
+          },
+          {
+            "lessonId": "lesson_4_3",
+            "phrases": [
+              "healthcare access"
+            ],
+            "stem": "Explain one way in which healthcare access in Britain after 1948 was different from healthcare access in the 1930s. [4 marks]"
+          },
+          {
+            "lessonId": "lesson_4_4",
+            "phrases": [
+              "mass produced"
+            ],
+            "stem": "Explain why penicillin was successfully developed and mass-produced in the period 1928–1945. [12 marks]"
+          },
+          {
+            "lessonId": "lesson_4_5",
+            "phrases": [
+              "combating lung"
+            ],
+            "stem": "‘Government action was the main reason for progress in combating lung cancer in the period c1900–present.’ How far do you agree? [16+4 marks"
+          },
+          {
+            "lessonId": "lesson_5_1",
+            "phrases": [
+              "communication trenches"
+            ],
+            "stem": "1(a) Describe one feature of the system of communication trenches on the Western Front. [2 marks] 1(b) Describe one feature of the undergrou"
+          },
+          {
+            "lessonId": "lesson_5_1",
+            "phrases": [
+              "trench terrain",
+              "medical evacuation"
+            ],
+            "stem": "Study Sources A and B. How useful are Sources A and B for an enquiry into the challenges of trench terrain and medical evacuation on the Wes"
+          },
+          {
+            "lessonId": "lesson_5_1",
+            "phrases": [
+              "waterlogged terrain"
+            ],
+            "stem": "2(b)(i) Study Source C. How could you follow up Source C to find out more about how waterlogged terrain affected the movement of troops and "
+          },
+          {
+            "lessonId": "lesson_5_2",
+            "phrases": [
+              "trench foot",
+              "trench fever"
+            ],
+            "stem": "1(a) Describe one feature of the problem of trench foot on the Western Front. [2 marks] 1(b) Describe one feature of the problem of trench f"
+          },
+          {
+            "lessonId": "lesson_5_2",
+            "phrases": [
+              "trench illnesses"
+            ],
+            "stem": "Study Sources A and B. How useful are Sources A and B for an enquiry into the causes and prevention of trench illnesses on the Western Front"
+          },
+          {
+            "lessonId": "lesson_5_2",
+            "phrases": [
+              "trench fever",
+              "body lice"
+            ],
+            "stem": "2(b)(i) Study Source C. How could you follow up Source C to find out more about how the British Army tackled trench fever and body lice? [4 "
+          },
+          {
+            "lessonId": "lesson_5_2",
+            "phrases": [
+              "shell shock"
+            ],
+            "stem": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about how British army doctors treated soldiers suffering from sh"
+          },
+          {
+            "lessonId": "lesson_5_3",
+            "phrases": [
+              "reduce head"
+            ],
+            "stem": "1(a) Describe one feature of the effects of gas attacks on soldiers on the Western Front. [2 marks] 1(b) Describe one feature of the measure"
+          },
+          {
+            "lessonId": "lesson_5_3",
+            "phrases": [
+              "poison gas",
+              "anti gas",
+              "gas protection"
+            ],
+            "stem": "Study Sources A and B. How useful are Sources A and B for an enquiry into the impact of poison gas attacks and British anti-gas protection o"
+          },
+          {
+            "lessonId": "lesson_5_3",
+            "phrases": [
+              "gas gangrene"
+            ],
+            "stem": "2(b)(i) Study Source C. How could you follow up Source C to find out more about why gas gangrene was so difficult for RAMC surgeons to preve"
+          },
+          {
+            "lessonId": "lesson_5_3",
+            "phrases": [
+              "reduce head"
+            ],
+            "stem": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about attempts to reduce head injuries on the Western Front? [4 m"
+          },
+          {
+            "lessonId": "lesson_5_4",
+            "phrases": [
+              "ambulance volunteers",
+              "medical transport"
+            ],
+            "stem": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about the work of nurses and women ambulance volunteers in medica"
+          },
+          {
+            "lessonId": "lesson_5_5",
+            "phrases": [
+              "fractured limbs"
+            ],
+            "stem": "Study Sources A and B. How useful are Sources A and B for an enquiry into the treatment of wounds and fractured limbs using the Thomas splin"
+          },
+          {
+            "lessonId": "lesson_5_5",
+            "phrases": [
+              "surgeons locate",
+              "locate shrapnel"
+            ],
+            "stem": "2(b)(i) Study Source C. How could you follow up Source C to find out more about how mobile X-ray units helped surgeons locate shrapnel befor"
+          },
+          {
+            "lessonId": "lesson_5_5",
+            "phrases": [
+              "infection reduced",
+              "reduced fatal",
+              "fatal wound"
+            ],
+            "stem": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about how effectively new techniques in the treatment of wounds a"
+          },
+          {
+            "lessonId": "lesson_5_6",
+            "phrases": [
+              "surgical techniques",
+              "facial injuries"
+            ],
+            "stem": "1(a) Describe one feature of new surgical techniques in treating head injuries on the Western Front. [2 marks] 1(b) Describe one feature of "
+          },
+          {
+            "lessonId": "lesson_5_6",
+            "phrases": [
+              "blood storage"
+            ],
+            "stem": "Study Sources A and B. How useful are Sources A and B for an enquiry into the development of blood transfusions and blood storage on the Wes"
+          },
+          {
+            "lessonId": "lesson_5_6",
+            "phrases": [
+              "surgical techniques",
+              "survival rates",
+              "brain injuries"
+            ],
+            "stem": "2(b)(i) Study Source C. How could you follow up Source C to find out more about how new surgical techniques improved survival rates for brai"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 52,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 26,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_1_3",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "disease focused",
+              "restoring humoural",
+              "humoural balance"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain why medieval treatments for disease focused primarily on restoring humoural balance in the period c1250–c1500."
+          },
+          {
+            "lessonId": "lesson_1_4",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "hindered medical"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘Religious beliefs helped rather than hindered medical care and knowledge in medieval England (c1250–c1500).’ How far do"
+          },
+          {
+            "lessonId": "lesson_1_5",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "epidemic disease"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain why responses to epidemic disease, including the Black Death (1348–49), were largely ineffective in the period c"
+          },
+          {
+            "lessonId": "lesson_2_1",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "medical communication"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain why medical communication and anatomical enquiry improved during the Medical Renaissance in England (c1500–c1700"
+          },
+          {
+            "lessonId": "lesson_2_2",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "bedside observation",
+              "observation transformed"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘Thomas Sydenham’s emphasis on bedside observation transformed the diagnosis and treatment of illness in seventeenth-cen"
+          },
+          {
+            "lessonId": "lesson_2_3",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "human body"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain one way in which methods of investigating the human body in the Renaissance were different from methods in the M"
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "eee",
+      "code": "B4",
+      "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+      "boardFamily": "EDEXCEL_P2B",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 12,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "type",
+        "title",
+        "tariff",
+        "questions",
+        "examiner_tip"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 64,
+      "fieldCoverage": {
+        "type": 64,
+        "marks": 64,
+        "inWorkbook": 64,
+        "workbook_badge": 64,
+        "scaffolding": 64,
+        "examiner_tip": 64,
+        "model_tiers": 64,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "2": 44,
+        "12": 10,
+        "16": 10
+      },
+      "familiesPresent": [
+        "features",
+        "explain_12",
+        "agree_16"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 24,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 4,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_1_2",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "settlement settled"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘Elizabeth’s religious settlement (1559) settled religious divisions in England.’ How far do you agree? Explain your ans"
+          },
+          {
+            "lessonId": "lesson_1_3",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "settlement posed"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain why challenges to the religious settlement posed only a limited threat to Elizabeth in the years 1559–69."
+          },
+          {
+            "lessonId": "lesson_3_3",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "prompting voyages"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "(a) Describe one feature of factors prompting voyages of discovery, 1558–88. [2 marks] (b) Describe one feature of the d"
+          },
+          {
+            "lessonId": "lesson_3_4",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "prompting voyages"
+            ],
+            "narrowedSubFocus": [
+              "causes of the attempted colonisation of Virginia."
+            ],
+            "stem": "(a) Describe one feature of factors prompting voyages of discovery, 1558–88. [2 marks] (b) Describe one feature of the c"
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "weimar_nazi_germany",
+      "code": "31",
+      "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+      "boardFamily": "EDEXCEL_P3",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 16,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "title",
+        "tariff",
+        "questions",
+        "stimulus",
+        "interpretations",
+        "supporting_sources"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 72,
+      "fieldCoverage": {
+        "type": 72,
+        "marks": 72,
+        "inWorkbook": 72,
+        "workbook_badge": 16,
+        "scaffolding": 72,
+        "examiner_tip": 72,
+        "model_tiers": 72,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "4": 32,
+        "8": 16,
+        "12": 16,
+        "16": 8
+      },
+      "familiesPresent": [
+        "inference_4",
+        "explain_12",
+        "utility_8",
+        "interp_diff_4",
+        "interp_why_4",
+        "interp_verdict_16"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_1_3",
+            "phrases": [
+              "standing recovered"
+            ],
+            "stem": "Explain why the German economy and international standing recovered in the years 1924–1929. [12 marks]"
+          },
+          {
+            "lessonId": "lesson_1_3",
+            "phrases": [
+              "diplomatic recovery"
+            ],
+            "stem": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the economic and diplomatic recovery of the Weimar "
+          },
+          {
+            "lessonId": "lesson_3_1",
+            "phrases": [
+              "dismantled democracy",
+              "party dictatorship"
+            ],
+            "stem": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into how Hitler dismantled democracy and established a o"
+          },
+          {
+            "lessonId": "lesson_4_1",
+            "phrases": [
+              "propaganda aimed"
+            ],
+            "stem": "Give two things you can infer from Source A about Nazi propaganda aimed at German mothers."
+          },
+          {
+            "lessonId": "lesson_4_2",
+            "phrases": [
+              "physical training"
+            ],
+            "stem": "Give two things you can infer from Source B about physical training in the Hitler Youth."
+          },
+          {
+            "lessonId": "lesson_4_2",
+            "phrases": [
+              "training young"
+            ],
+            "stem": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into Nazi aims and methods in training young people in t"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 33,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 3,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_1_2",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "economy collapsed"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain why the German economy collapsed into hyperinflation in 1923."
+          },
+          {
+            "lessonId": "lesson_2_4",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "conservative elites"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Give two things you can infer from Source A about why conservative elites supported appointing Hitler as Chancellor in 1"
+          },
+          {
+            "lessonId": "lesson_3_3",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "radio propaganda"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Give two things you can infer from Source A about the purpose of Nazi use of media and radio propaganda in Nazi Germany."
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "usa",
+      "code": "33",
+      "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+      "boardFamily": "EDEXCEL_P3",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 16,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "title",
+        "tariff",
+        "questions",
+        "stimulus",
+        "supporting_sources",
+        "interpretations"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 69,
+      "fieldCoverage": {
+        "type": 69,
+        "marks": 69,
+        "inWorkbook": 69,
+        "workbook_badge": 0,
+        "scaffolding": 69,
+        "examiner_tip": 69,
+        "model_tiers": 69,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "4": 30,
+        "8": 16,
+        "12": 16,
+        "16": 7
+      },
+      "familiesPresent": [
+        "inference_4",
+        "explain_12",
+        "utility_8",
+        "interp_diff_4",
+        "interp_why_4",
+        "interp_verdict_16"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_1_1",
+            "phrases": [
+              "legal segregation"
+            ],
+            "stem": "1. Give two things you can infer from Source A about legal segregation in the American South in the early 1950s. [4 marks]"
+          },
+          {
+            "lessonId": "lesson_1_2",
+            "phrases": [
+              "students attempting"
+            ],
+            "stem": "1. Give two things you can infer from Source A about the opposition faced by Black students attempting to desegregate Southern schools in 19"
+          },
+          {
+            "lessonId": "lesson_1_2",
+            "phrases": [
+              "school desegregation"
+            ],
+            "stem": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into white opposition to school desegregation in the Sou"
+          },
+          {
+            "lessonId": "lesson_1_4",
+            "phrases": [
+              "racial violence",
+              "terror inflicted"
+            ],
+            "stem": "1. Give two things you can infer from Source A about the racial violence and terror inflicted on Black Americans in the South in 1955. [4 ma"
+          },
+          {
+            "lessonId": "lesson_1_4",
+            "phrases": [
+              "rights slowed"
+            ],
+            "stem": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons why opposition to civil rights slowed p"
+          },
+          {
+            "lessonId": "lesson_1_4",
+            "phrases": [
+              "rights slowed"
+            ],
+            "stem": "Question 3(b): Study Interpretations 1 and 2. They give different views about the reasons why opposition to civil rights slowed progress in "
+          },
+          {
+            "lessonId": "lesson_1_4",
+            "phrases": [
+              "rights slowed"
+            ],
+            "stem": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the reasons why opposition to civil rights slowed p"
+          },
+          {
+            "lessonId": "lesson_2_1",
+            "phrases": [
+              "rights demonstrators",
+              "lunch counter",
+              "counter sit",
+              "sit ins"
+            ],
+            "stem": "1. Give two things you can infer from Source A about the discipline of civil rights demonstrators during the lunch counter sit-ins (1960). ["
+          },
+          {
+            "lessonId": "lesson_2_1",
+            "phrases": [
+              "non violent",
+              "violent direct"
+            ],
+            "stem": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into how non-violent direct action challenged segregatio"
+          },
+          {
+            "lessonId": "lesson_3_1",
+            "phrases": [
+              "fears regarding"
+            ],
+            "stem": "1. Give two things you can infer from Source A about American fears regarding the spread of communism in Vietnam (1954). [4 marks]"
+          },
+          {
+            "lessonId": "lesson_3_3",
+            "phrases": [
+              "combat operations"
+            ],
+            "stem": "1. Give two things you can infer from Source A about the role of helicopters in US combat operations in Vietnam. [4 marks]"
+          },
+          {
+            "lessonId": "lesson_3_4",
+            "phrases": [
+              "achieve peace"
+            ],
+            "stem": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons why President Nixon's 'Vietnamisation' "
+          },
+          {
+            "lessonId": "lesson_3_4",
+            "phrases": [
+              "achieve peace"
+            ],
+            "stem": "Question 3(b): Study Interpretations 1 and 2. They give different views about the reasons why President Nixon's 'Vietnamisation' policy fail"
+          },
+          {
+            "lessonId": "lesson_3_4",
+            "phrases": [
+              "achieve peace"
+            ],
+            "stem": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the reasons why President Nixon's 'Vietnamisation' "
+          },
+          {
+            "lessonId": "lesson_4_1",
+            "phrases": [
+              "draft lottery"
+            ],
+            "stem": "1. Give two things you can infer from Source A about the introduction of the military draft lottery in 1969. [4 marks]"
+          },
+          {
+            "lessonId": "lesson_4_4",
+            "phrases": [
+              "psychological toll"
+            ],
+            "stem": "1. Give two things you can infer from Source A about the physical and psychological toll on US combat soldiers in Vietnam. [4 marks]"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 47,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 11,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_1_2",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "school desegregation",
+              "desegregation met"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain why school desegregation met with significant opposition in the years 1954–57."
+          },
+          {
+            "lessonId": "lesson_1_4",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "oppose civil"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Give two things you can infer from Source A about the methods used by White Citizens' Councils to oppose civil rights in"
+          },
+          {
+            "lessonId": "lesson_2_1",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "rights volunteers"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Give two things you can infer from Source A about the dangers faced by civil rights volunteers during the Freedom Summer"
+          },
+          {
+            "lessonId": "lesson_2_2",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "rights demonstrators"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Give two things you can infer from Source A about the response of the police to civil rights demonstrators in Birmingham"
+          },
+          {
+            "lessonId": "lesson_2_4",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "racial divisions"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Give two things you can infer from Source A about racial divisions and inequalities in American cities in 1968."
+          },
+          {
+            "lessonId": "lesson_3_2",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "communist supply",
+              "supply lines",
+              "lines along"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Give two things you can infer from Source A about communist supply lines along the Ho Chi Minh Trail in 1965."
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "crime_punishment",
+      "code": "10",
+      "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+      "boardFamily": "EDEXCEL_P1",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 20,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "type",
+        "title",
+        "tariff",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 52,
+      "fieldCoverage": {
+        "type": 52,
+        "marks": 52,
+        "inWorkbook": 52,
+        "workbook_badge": 36,
+        "scaffolding": 52,
+        "examiner_tip": 52,
+        "model_tiers": 52,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "2": 4,
+        "4": 26,
+        "8": 4,
+        "12": 12,
+        "16": 6
+      },
+      "familiesPresent": [
+        "comparison_4",
+        "explain_12",
+        "agree_16",
+        "features",
+        "utility_8",
+        "followup_4"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_1_1",
+            "phrases": [
+              "community involvement"
+            ],
+            "stem": "Q3. Explain one way in which community involvement in law enforcement in Anglo-Saxon England (c1000–1066) was similar to community involveme"
+          },
+          {
+            "lessonId": "lesson_1_1",
+            "phrases": [
+              "religion played"
+            ],
+            "stem": "Q4. Explain why local communities and religion played such a central role in Anglo-Saxon law enforcement and trials, c1000–1066. You may use"
+          },
+          {
+            "lessonId": "lesson_2_1",
+            "phrases": [
+              "shielding criminals"
+            ],
+            "stem": "Q3. Explain one way in which attitudes towards the Church’s role in shielding criminals in early modern England (c1500–c1700) differed from "
+          },
+          {
+            "lessonId": "lesson_2_1",
+            "phrases": [
+              "prominent crimes"
+            ],
+            "stem": "Q4. Explain why heresy and treason became such prominent crimes against authority in sixteenth- and early seventeenth-century England. You m"
+          },
+          {
+            "lessonId": "lesson_2_2",
+            "phrases": [
+              "poor offenders"
+            ],
+            "stem": "Q3. Explain one way in which the treatment of vagabondage in sixteenth-century England was similar to the treatment of poor offenders in nin"
+          },
+          {
+            "lessonId": "lesson_2_2",
+            "phrases": [
+              "crime concern"
+            ],
+            "stem": "Q4. Explain why vagabondage became such a major crime concern for authorities and communities in sixteenth-century England. You may use the "
+          },
+          {
+            "lessonId": "lesson_2_3",
+            "phrases": [
+              "punishments like",
+              "like transportation"
+            ],
+            "stem": "Q4. Explain why the Gunpowder Plotters of 1605 were punished so harshly and why new punishments like transportation were introduced in the s"
+          },
+          {
+            "lessonId": "lesson_2_4",
+            "phrases": [
+              "swimming test",
+              "cold water"
+            ],
+            "stem": "Q3. Explain one way in which the swimming test used during the 1645–47 witch-hunts was similar to trial by cold water in medieval England be"
+          },
+          {
+            "lessonId": "lesson_3_1",
+            "phrases": [
+              "declined rapidly"
+            ],
+            "stem": "Q4. Explain why highway robbery increased in the eighteenth century and then declined rapidly in the early nineteenth century. You may use t"
+          },
+          {
+            "lessonId": "lesson_3_4",
+            "phrases": [
+              "convict transportation"
+            ],
+            "stem": "Q3. Explain one way in which convict transportation in the late eighteenth and nineteenth centuries (1787–1868) differed from transportation"
+          },
+          {
+            "lessonId": "lesson_4_2",
+            "phrases": [
+              "catching criminals"
+            ],
+            "stem": "Q4. Explain why police methods of catching criminals and preventing crime changed so rapidly in the period c1900–present. You may use the fo"
+          },
+          {
+            "lessonId": "lesson_4_3",
+            "phrases": [
+              "prison regimes"
+            ],
+            "stem": "Q3. Explain one way in which prison regimes in twentieth-century Britain were different from prison regimes in late nineteenth-century Brita"
+          },
+          {
+            "lessonId": "lesson_5_1",
+            "phrases": [
+              "sweated trades"
+            ],
+            "stem": "1(a) Describe one feature of sweated trades and low-paid work in Whitechapel, c1870–c1900. [2 marks]"
+          },
+          {
+            "lessonId": "lesson_5_1",
+            "phrases": [
+              "slum rookeries"
+            ],
+            "stem": "2(b)(i) Study Source C. How could you follow up Source C to find out more about public concern over Whitechapel’s slum rookeries and crime i"
+          },
+          {
+            "lessonId": "lesson_5_1",
+            "phrases": [
+              "destitute residents",
+              "residents avoided",
+              "casual wards"
+            ],
+            "stem": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about why destitute residents avoided Whitechapel’s workhouses an"
+          },
+          {
+            "lessonId": "lesson_5_2",
+            "phrases": [
+              "anti jewish"
+            ],
+            "stem": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about anti-Jewish tensions and attacks in Whitechapel in 1888? [4"
+          },
+          {
+            "lessonId": "lesson_5_3",
+            "phrases": [
+              "disciplined constables",
+              "organised night",
+              "night beats"
+            ],
+            "stem": "2(b)(i) Study Source C. How could you follow up Source C to find out more about how H Division disciplined constables or organised night bea"
+          },
+          {
+            "lessonId": "lesson_5_3",
+            "phrases": [
+              "street crowding"
+            ],
+            "stem": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about street crowding and crime in Whitechapel’s alleys and court"
+          },
+          {
+            "lessonId": "lesson_5_4",
+            "phrases": [
+              "policing techniques"
+            ],
+            "stem": "1(a) Describe one feature of CID investigative policing techniques in Whitechapel in 1888. [2 marks] 1(b) Describe one feature of the Whitec"
+          },
+          {
+            "lessonId": "lesson_5_4",
+            "phrases": [
+              "medical evidence",
+              "evidence recorded"
+            ],
+            "stem": "2(b)(i) Study Source C. How could you follow up Source C to find out more about the medical evidence recorded at Whitechapel inquests in 188"
+          },
+          {
+            "lessonId": "lesson_5_4",
+            "phrases": [
+              "funded private",
+              "private patrols"
+            ],
+            "stem": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about how local citizens challenged police leadership and funded "
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 44,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 24,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_1_1",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "violent crimes"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain one way in which the Saxon Wergild in Anglo-Saxon England (c1000–1066) was different from how violent crimes and"
+          },
+          {
+            "lessonId": "lesson_1_1",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "village communities",
+              "communities mattered",
+              "enforcing law"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘Local village communities mattered far more than royal authority in enforcing law and order in Anglo-Saxon England, c10"
+          },
+          {
+            "lessonId": "lesson_1_2",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "smuggling tobacco"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain one way in which public attitudes towards breaking William I’s Forest Laws in Norman England were similar to att"
+          },
+          {
+            "lessonId": "lesson_1_3",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "royal courts"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain one way in which royal courts in later medieval England (1154–1500) were different from courts in Anglo-Saxon En"
+          },
+          {
+            "lessonId": "lesson_1_4",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "deciding guilt"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain one way in which deciding guilt or innocence in English courts after 1215 was different from deciding guilt or i"
+          },
+          {
+            "lessonId": "lesson_1_4",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "guilty criminals",
+              "escape royal",
+              "royal punishment"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘The main impact of the Church on English justice in the early thirteenth century was allowing guilty criminals to escap"
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "warfare_british_society",
+      "code": "12",
+      "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+      "boardFamily": "EDEXCEL_P1",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 22,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "type",
+        "title",
+        "tariff",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 78,
+      "fieldCoverage": {
+        "type": 78,
+        "marks": 78,
+        "inWorkbook": 78,
+        "workbook_badge": 78,
+        "scaffolding": 78,
+        "examiner_tip": 78,
+        "model_tiers": 78,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "2": 6,
+        "4": 46,
+        "8": 6,
+        "12": 11,
+        "16": 9
+      },
+      "familiesPresent": [
+        "comparison_4",
+        "agree_16",
+        "explain_12",
+        "features",
+        "utility_8",
+        "followup_4"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_2",
+            "phrases": [
+              "civilian militia",
+              "militia readiness"
+            ],
+            "stem": "3. Explain one way in which the training of ordinary combatants in c1350 was similar to civilian militia readiness in c1500. [4 marks]"
+          },
+          {
+            "lessonId": "lesson_2",
+            "phrases": [
+              "recruitment shifted",
+              "shifted away"
+            ],
+            "stem": "4. Explain why medieval recruitment shifted away from the feudal army after 1300. [12 marks]"
+          },
+          {
+            "lessonId": "lesson_4",
+            "phrases": [
+              "decisive victories"
+            ],
+            "stem": "Explain why English armies won decisive victories against larger forces at Falkirk (1298) and Agincourt (1415). [12 marks]"
+          },
+          {
+            "lessonId": "lesson_5",
+            "phrases": [
+              "infantry weapons"
+            ],
+            "stem": "3. Explain one way in which infantry weapons changed between c1500 and c1700. [4 marks]"
+          },
+          {
+            "lessonId": "lesson_7",
+            "phrases": [
+              "civilian hardship"
+            ],
+            "stem": "3. Explain one way in which the impact of war on civilians in c1350 was similar to civilian hardship in the 1640s. [4 marks]"
+          },
+          {
+            "lessonId": "lesson_7",
+            "phrases": [
+              "free quarter"
+            ],
+            "stem": "5. ‘Requisitioning and free quarter caused greater suffering for English civilians in the years 1642–51 than recruitment did.’ How far do yo"
+          },
+          {
+            "lessonId": "lesson_8",
+            "phrases": [
+              "infantry combat"
+            ],
+            "stem": "Explain one way in which infantry combat in 1645 differed from infantry combat by 1700. [4 marks]"
+          },
+          {
+            "lessonId": "lesson_8",
+            "phrases": [
+              "decisive victory"
+            ],
+            "stem": "Explain why Parliament’s New Model Army won a decisive victory at the Battle of Naseby (1645). [12 marks]"
+          },
+          {
+            "lessonId": "lesson_11",
+            "phrases": [
+              "defensive terrain",
+              "terrain tactics"
+            ],
+            "stem": "3. Explain one way in which defensive terrain tactics at Agincourt (1415) were similar to defensive terrain tactics at Waterloo (1815). [4 m"
+          },
+          {
+            "lessonId": "lesson_12",
+            "phrases": [
+              "cavalry fared",
+              "fared differently"
+            ],
+            "stem": "3. Explain one way in which cavalry fared differently at Naseby (1645) compared with the Battle of Balaclava (1854). [4 marks]"
+          },
+          {
+            "lessonId": "lesson_12",
+            "phrases": [
+              "poor command"
+            ],
+            "stem": "5. ‘Lord Raglan’s poor command was the main reason for the outcome of the Battle of Balaclava (1854).’ How far do you agree? Explain your an"
+          },
+          {
+            "lessonId": "lesson_12",
+            "phrases": [
+              "officer recruitment",
+              "post 1871"
+            ],
+            "stem": "Explain one way in which officer recruitment before 1871 differed from Cardwell’s post-1871 British army. [4 marks]"
+          },
+          {
+            "lessonId": "lesson_12",
+            "phrases": [
+              "infantry weapons"
+            ],
+            "stem": "Explain one way in which infantry weapons by 1871 differed from those used by Wellington’s soldiers in 1815. [4 marks]"
+          },
+          {
+            "lessonId": "lesson_12",
+            "phrases": [
+              "transformed recruitment"
+            ],
+            "stem": "Explain why Edward Cardwell’s army reforms (1868–74) transformed recruitment and training in the British army. [12 marks]"
+          },
+          {
+            "lessonId": "lesson_13",
+            "phrases": [
+              "weaponry transformed"
+            ],
+            "stem": "5. ‘High-tech weaponry transformed warfare completely between 1900 and the present day.’ How far do you agree? Explain your answer. [16 mark"
+          },
+          {
+            "lessonId": "lesson_14",
+            "phrases": [
+              "civilians felt"
+            ],
+            "stem": "4. Explain why British civilians felt the impact of warfare so strongly during the years c1900–present. [12 marks]"
+          },
+          {
+            "lessonId": "lesson_15",
+            "phrases": [
+              "barbed wire"
+            ],
+            "stem": "5. ‘Failure to cut German barbed wire and dugouts was the main reason for the high British casualties on the first day of the Somme (1916).’"
+          },
+          {
+            "lessonId": "lesson_17",
+            "phrases": [
+              "civil precautions",
+              "precautions issued",
+              "bombing hit"
+            ],
+            "stem": "1(a) Describe one feature of plans for evacuation from London in 1939. [2 marks] 1(b) Describe one feature of Anderson shelters and civil pr"
+          },
+          {
+            "lessonId": "lesson_17",
+            "phrases": [
+              "air attack"
+            ],
+            "stem": "1(a) Describe one feature that made East London docks especially vulnerable to air attack in 1940. [2 marks]"
+          },
+          {
+            "lessonId": "lesson_17",
+            "phrases": [
+              "raid shelter"
+            ],
+            "stem": "2(b). Study Source C. How could you follow up Source C to find out more about air-raid shelter difficulties facing civilians in the East End"
+          },
+          {
+            "lessonId": "lesson_17",
+            "phrases": [
+              "pre blitz",
+              "blitz structural",
+              "structural flaws",
+              "private shelters"
+            ],
+            "stem": "2(b)(ii) Study Source C. How could you follow up Source C to find out more about pre-Blitz structural flaws in East London surface and priva"
+          },
+          {
+            "lessonId": "lesson_18",
+            "phrases": [
+              "bomb attacks"
+            ],
+            "stem": "2(a). Study Sources A and C. How useful are Sources A and C for an enquiry into the scale of devastation and public reaction to London bomb "
+          },
+          {
+            "lessonId": "lesson_18",
+            "phrases": [
+              "dockland bomb",
+              "bomb damage"
+            ],
+            "stem": "2(b). Study Source A. How could you follow up Source A to find out more about the extent of housing and dockland bomb damage across specific"
+          },
+          {
+            "lessonId": "lesson_18",
+            "phrases": [
+              "fire services",
+              "services coped",
+              "water supplies"
+            ],
+            "stem": "2(b)(ii) Study Source C. How could you follow up Source C to find out more about how London fire services coped with failing water supplies "
+          },
+          {
+            "lessonId": "lesson_19",
+            "phrases": [
+              "raid shelters"
+            ],
+            "stem": "1(a) Describe one feature of how underground stations were adapted as air-raid shelters in London during the Blitz. [2 marks] 1(b) Describe "
+          },
+          {
+            "lessonId": "lesson_19",
+            "phrases": [
+              "shelter disaster"
+            ],
+            "stem": "1(a) Describe one feature of the Bethnal Green Underground shelter disaster (1943). [2 marks]"
+          },
+          {
+            "lessonId": "lesson_19",
+            "phrases": [
+              "shelter tragedies",
+              "tragedies happened"
+            ],
+            "stem": "2(a). Study Sources C and E. How useful are Sources C and E for an enquiry into why shelter tragedies happened in East London and how govern"
+          },
+          {
+            "lessonId": "lesson_19",
+            "phrases": [
+              "shelter disaster"
+            ],
+            "stem": "2(b). Study Source E. How could you follow up Source E to find out more about the causes and public reaction to the Bethnal Green shelter di"
+          },
+          {
+            "lessonId": "lesson_20",
+            "phrases": [
+              "civilian morale"
+            ],
+            "stem": "2(a). Study Sources A and C. How useful are Sources A and C for an enquiry into civilian morale and everyday life in London during the Blitz"
+          },
+          {
+            "lessonId": "lesson_21",
+            "phrases": [
+              "ministers responded",
+              "underground command",
+              "volunteer street",
+              "street defence"
+            ],
+            "stem": "1(a) Describe one feature of how the Royal Family and ministers responded to the London Blitz. [2 marks] 1(b) Describe one feature of London"
+          },
+          {
+            "lessonId": "lesson_21",
+            "phrases": [
+              "inside wartime"
+            ],
+            "stem": "1(a) Describe one feature of the Dig for Victory campaign inside wartime London. [2 marks]"
+          },
+          {
+            "lessonId": "lesson_21",
+            "phrases": [
+              "gardens adopted"
+            ],
+            "stem": "2(b). Study Source C. How could you follow up Source C to find out more about how successfully working-class East London boroughs without ga"
+          },
+          {
+            "lessonId": "lesson_21",
+            "phrases": [
+              "food production"
+            ],
+            "stem": "2(b)(ii) Study Source C. How could you follow up Source C to find out more about how public spaces in London were used for food production d"
+          },
+          {
+            "lessonId": "lesson_22",
+            "phrases": [
+              "wartime censorship"
+            ],
+            "stem": "1(a) Describe one feature of how the British government used propaganda during the Blitz. [2 marks] 1(b) Describe one feature of wartime cen"
+          },
+          {
+            "lessonId": "lesson_22",
+            "phrases": [
+              "reports valuable"
+            ],
+            "stem": "1(a) Describe one feature that makes local council records or Mass Observation reports valuable for an enquiry into London during the Blitz."
+          },
+          {
+            "lessonId": "lesson_22",
+            "phrases": [
+              "censored news",
+              "shelter disasters",
+              "bombing raids"
+            ],
+            "stem": "2(b). Study Source C. How could you follow up Source C to find out more about how civilians in London reacted to censored news of shelter di"
+          },
+          {
+            "lessonId": "lesson_22",
+            "phrases": [
+              "press censorship",
+              "censorship operated",
+              "citizens reacted"
+            ],
+            "stem": "2(b)(ii) Study Source C. How could you follow up Source C to find out more about how press censorship operated during the 1944–45 V2 attacks"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 22,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 7,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_7",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "worst hardship",
+              "hardship experienced"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘Requisitioning was the worst hardship experienced by English civilians during the Civil Wars (1642–51).’ How far do you"
+          },
+          {
+            "lessonId": "lesson_12",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "heavy cavalry",
+              "cavalry losses",
+              "losses occurred"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain why heavy cavalry losses occurred at the Battle of Balaclava in 1854."
+          },
+          {
+            "lessonId": "lesson_16",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "maintain peace"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain why British forces found it difficult to maintain peace in Iraq after the swift 2003 invasion."
+          },
+          {
+            "lessonId": "lesson_17",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "civil defence",
+              "defence preparations"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "1(a) Describe one feature of London’s civil defence preparations in 1939. [2 marks] 1(b) Describe one feature of London’"
+          },
+          {
+            "lessonId": "lesson_19",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "communal air",
+              "raid sheltering"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "1(a) Describe one feature of communal air-raid sheltering in wartime London. [2 marks] 1(b) Describe one feature of comm"
+          },
+          {
+            "lessonId": "lesson_20",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "workplace survival"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "1(a) Describe one feature of London’s leisure and workplace survival during the Blitz. [2 marks] 1(b) Describe one featu"
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "migrants_britain",
+      "code": "13",
+      "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+      "boardFamily": "EDEXCEL_P1",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 20,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "type",
+        "title",
+        "tariff",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 68,
+      "fieldCoverage": {
+        "type": 68,
+        "marks": 68,
+        "inWorkbook": 68,
+        "workbook_badge": 68,
+        "scaffolding": 68,
+        "examiner_tip": 68,
+        "model_tiers": 68,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "2": 4,
+        "4": 40,
+        "8": 4,
+        "12": 12,
+        "16": 8
+      },
+      "familiesPresent": [
+        "comparison_4",
+        "explain_12",
+        "agree_16",
+        "features",
+        "utility_8",
+        "followup_4"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_2",
+            "phrases": [
+              "monarchs welcomed"
+            ],
+            "stem": "3. Explain one way in which the reasons why monarchs welcomed Jewish migrants (c1070–1200) were similar to the reasons why monarchs welcomed"
+          },
+          {
+            "lessonId": "lesson_2",
+            "phrases": [
+              "craftsmen migrated"
+            ],
+            "stem": "4. Explain why European traders, bankers, and craftsmen migrated to England in the period c1070–c1500. [12 marks]"
+          },
+          {
+            "lessonId": "lesson_4",
+            "phrases": [
+              "weaver settlement"
+            ],
+            "stem": "3. Explain one way in which Viking settlement in ninth- and tenth-century York was similar to Flemish weaver settlement in fourteenth-centur"
+          },
+          {
+            "lessonId": "lesson_4",
+            "phrases": [
+              "migrants settled"
+            ],
+            "stem": "5. ‘Economic opportunity was the main reason why Viking migrants settled in the city of York between 866 and 1066.’ How far do you agree? Ex"
+          },
+          {
+            "lessonId": "lesson_8",
+            "phrases": [
+              "minority migrant"
+            ],
+            "stem": "Explain one way in which the experience of migrants from Africa in sixteenth-century England was different from the experience of other mino"
+          },
+          {
+            "lessonId": "lesson_12",
+            "phrases": [
+              "toward migration"
+            ],
+            "stem": "Explain one way in which the role of the government toward migration in c1826–1900 was different from the role of the monarchy in c1550–1700"
+          },
+          {
+            "lessonId": "lesson_12",
+            "phrases": [
+              "diverse centre"
+            ],
+            "stem": "Explain why Liverpool grew into such a major and diverse centre of migration during the nineteenth century. [12 marks]"
+          },
+          {
+            "lessonId": "lesson_15",
+            "phrases": [
+              "colour bar"
+            ],
+            "stem": "4. Explain why the equal rights campaign in Bristol in the mid-twentieth century (1963) succeeded in ending the colour bar. [12 marks]"
+          },
+          {
+            "lessonId": "lesson_16",
+            "phrases": [
+              "overcame hostility"
+            ],
+            "stem": "5. ‘Asian migrants in Leicester after 1945 overcame hostility primarily through their own economic enterprise.’ How far do you agree? Explai"
+          },
+          {
+            "lessonId": "lesson_16",
+            "phrases": [
+              "influential community"
+            ],
+            "stem": "Explain why Asian migrants were able to establish a thriving, influential community in Leicester from 1945 onward. [12 marks]"
+          },
+          {
+            "lessonId": "lesson_17",
+            "phrases": [
+              "slum property",
+              "residents fought",
+              "fought back"
+            ],
+            "stem": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about how Peter Rachman operated his slum property empire and how"
+          },
+          {
+            "lessonId": "lesson_18",
+            "phrases": [
+              "pardner schemes"
+            ],
+            "stem": "1(a) Describe one feature of All Saints Road in Notting Hill during the 1960s. [2 marks] 1(b) Describe one feature of ‘pardner’ schemes in t"
+          },
+          {
+            "lessonId": "lesson_18",
+            "phrases": [
+              "mutual aid",
+              "aid saving",
+              "saving networks",
+              "overcome mortgage",
+              "mortgage exclusion"
+            ],
+            "stem": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about how Caribbean migrants used mutual-aid saving networks to o"
+          },
+          {
+            "lessonId": "lesson_19",
+            "phrases": [
+              "police investigated",
+              "investigated racial",
+              "racial violence"
+            ],
+            "stem": "2(b)(i) Study Source C. How could you follow up Source C to find out more about how police investigated racial violence and the murder of Ke"
+          },
+          {
+            "lessonId": "lesson_19",
+            "phrases": [
+              "cross racial",
+              "racial community",
+              "anti fascist",
+              "fascist organising"
+            ],
+            "stem": "2(b)(ii) Study Source D. How could you follow up Source D to find out more about cross-racial community responses and anti-fascist organisin"
+          },
+          {
+            "lessonId": "lesson_20",
+            "phrases": [
+              "police harassment"
+            ],
+            "stem": "2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into Black activism against racism and police harassment in Notti"
+          },
+          {
+            "lessonId": "lesson_20",
+            "phrases": [
+              "police harassment"
+            ],
+            "stem": "2(b)(i) Study Source C. How could you follow up Source C to find out more about Black activism and police harassment of the Mangrove Restaur"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 20,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 13,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_1",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [],
+            "narrowedSubFocus": [
+              "causes of Viking migration in",
+              "causes of Norman migration in"
+            ],
+            "stem": "Explain one way in which the causes of Viking migration in the ninth century were similar to the causes of Norman migrat"
+          },
+          {
+            "lessonId": "lesson_2",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "migrants settled"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘The need for royal finance was the main reason why European migrants settled in medieval England between c1070 and c150"
+          },
+          {
+            "lessonId": "lesson_3",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "migrant communities",
+              "communities sometimes",
+              "sometimes experienced",
+              "experienced hostility"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain why medieval Jewish and European migrant communities sometimes experienced hostility in England between c1190 an"
+          },
+          {
+            "lessonId": "lesson_5",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "migrants arrived"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain why new groups of migrants arrived in England in the period c1500–c1700."
+          },
+          {
+            "lessonId": "lesson_6",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "anti migrant",
+              "migrant riots",
+              "anti flemish",
+              "flemish violence"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain one way in which anti-migrant riots in sixteenth-century London (1517) were similar to anti-Flemish violence in "
+          },
+          {
+            "lessonId": "lesson_8",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "nomadic migrant"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain one way in which the reception of Huguenots in seventeenth-century England was different from the reception of n"
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "anglo_saxon_norman",
+      "code": "B1",
+      "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+      "boardFamily": "EDEXCEL_P2B",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 12,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "type",
+        "title",
+        "tariff",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 35,
+      "fieldCoverage": {
+        "type": 35,
+        "marks": 35,
+        "inWorkbook": 35,
+        "workbook_badge": 35,
+        "scaffolding": 35,
+        "examiner_tip": 35,
+        "model_tiers": 35,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "4": 21,
+        "12": 8,
+        "16": 6
+      },
+      "familiesPresent": [
+        "features",
+        "explain_12",
+        "agree_16"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_1",
+            "phrases": [
+              "maintain law"
+            ],
+            "stem": "2. Explain why Anglo-Saxon communities were largely able to maintain law and order around c1060. [12 marks]"
+          },
+          {
+            "lessonId": "lesson_8",
+            "phrases": [
+              "bailey castles"
+            ],
+            "stem": "1(a) Describe one feature of motte-and-bailey castles in Norman England. [2 marks] 1(b) Describe one feature of motte-and-bailey castles in "
+          },
+          {
+            "lessonId": "lesson_9",
+            "phrases": [
+              "feudal knight"
+            ],
+            "stem": "1(a) Describe one feature of feudal knight service in Norman England. [2 marks] 1(b) Describe one feature of feudal knight service in Norman"
+          },
+          {
+            "lessonId": "lesson_12",
+            "phrases": [
+              "feudal knight"
+            ],
+            "stem": "1(a) Describe one feature of feudal knight service in Norman England. [2 marks] 1(b) Describe one feature of feudal knight service in Norman"
+          },
+          {
+            "lessonId": "lesson_12",
+            "phrases": [
+              "aristocratic culture"
+            ],
+            "stem": "1(a) Describe one feature of Norman aristocratic culture and language after 1066. [2 marks] 1(b) Describe one feature of Norman aristocratic"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 12,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 5,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_1",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "law enforcement"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Describe two features of Anglo-Saxon local law enforcement in c1060."
+          },
+          {
+            "lessonId": "lesson_3",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "papal backing",
+              "strong position"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘William of Normandy’s preparations and papal backing were the main reason why he was in such a strong position when he "
+          },
+          {
+            "lessonId": "lesson_4",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "earls submitted"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain why the English earls submitted to William of Normandy in 1066 after the Battle of Hastings."
+          },
+          {
+            "lessonId": "lesson_5",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "bailey castles"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Describe two features of Norman motte-and-bailey castles built after 1066."
+          },
+          {
+            "lessonId": "lesson_7",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "secured long"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘The Harrying of the North (1069–70) was the most important way in which William I secured long-term control over Englan"
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "richard_and_john",
+      "code": "B2",
+      "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+      "boardFamily": "EDEXCEL_P2B",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 12,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "type",
+        "title",
+        "tariff",
+        "questions"
+      ],
+      "legacyTasksLessons": 12,
+      "totalQuestions": 35,
+      "fieldCoverage": {
+        "type": 35,
+        "marks": 35,
+        "inWorkbook": 35,
+        "workbook_badge": 35,
+        "scaffolding": 35,
+        "examiner_tip": 35,
+        "model_tiers": 35,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "4": 20,
+        "12": 11,
+        "16": 4
+      },
+      "familiesPresent": [
+        "features",
+        "explain_12",
+        "agree_16"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_2",
+            "phrases": [
+              "deeper distrust"
+            ],
+            "stem": "2. Explain why King John faced far deeper distrust from English and French nobles than Richard I had done. [12 marks]"
+          },
+          {
+            "lessonId": "lesson_3",
+            "phrases": [
+              "governed while"
+            ],
+            "stem": "1(a) Describe one feature of how England was governed while King Richard I was absent, 1189–99. [2 marks] 1(b) Describe one feature of how E"
+          },
+          {
+            "lessonId": "lesson_4",
+            "phrases": [
+              "antisemitic pogroms"
+            ],
+            "stem": "2. Explain why antisemitic pogroms broke out across England between 1189 and 1190. [12 marks]"
+          },
+          {
+            "lessonId": "lesson_4",
+            "phrases": [
+              "raised revenue"
+            ],
+            "stem": "1(a) Describe one feature of how King John raised revenue from his subjects between 1199 and 1214. [2 marks] 1(b) Describe one feature of ho"
+          },
+          {
+            "lessonId": "lesson_7",
+            "phrases": [
+              "releasing him"
+            ],
+            "stem": "2. Explain why King Richard I was captured in 1192 and why releasing him placed such a severe burden on England. [12 marks]"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 12,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 1,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_7",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "ransom terms"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Describe two features of the ransom terms for releasing King Richard I in 1193–94."
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "henry_viii_ministers",
+      "code": "B3",
+      "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+      "boardFamily": "EDEXCEL_P2B",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 12,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "type",
+        "title",
+        "tariff",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 36,
+      "fieldCoverage": {
+        "type": 36,
+        "marks": 36,
+        "inWorkbook": 36,
+        "workbook_badge": 36,
+        "scaffolding": 36,
+        "examiner_tip": 36,
+        "model_tiers": 36,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "4": 21,
+        "12": 9,
+        "16": 6
+      },
+      "familiesPresent": [
+        "features",
+        "explain_12",
+        "agree_16"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_4",
+            "phrases": [
+              "enclosure commissions"
+            ],
+            "stem": "1(a) Describe one feature of Wolsey’s enclosure commissions (1517). [2 marks] 1(b) Describe one feature of Wolsey’s enclosure commissions (1"
+          },
+          {
+            "lessonId": "lesson_6",
+            "phrases": [
+              "living male",
+              "male heir"
+            ],
+            "stem": "3. ‘Anne Boleyn’s failure to produce a living male heir was the main reason for her fall in May 1536.’ How far do you agree? Explain your an"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 12,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 2,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_3",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "greater diplomatic"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘The Treaty of London (1518) was a far greater diplomatic success for Wolsey and Henry VIII than the Field of the Cloth "
+          },
+          {
+            "lessonId": "lesson_11",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "gentry benefited"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘The gentry benefited more than any other group from the Dissolution of the Monasteries.’ How far do you agree? Explain "
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "american_west",
+      "code": "P3",
+      "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+      "boardFamily": "EDEXCEL_P2P",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 12,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "type",
+        "title",
+        "tariff",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 38,
+      "fieldCoverage": {
+        "type": 38,
+        "marks": 38,
+        "inWorkbook": 38,
+        "workbook_badge": 26,
+        "scaffolding": 38,
+        "examiner_tip": 38,
+        "model_tiers": 38,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "4": 21,
+        "8": 17
+      },
+      "familiesPresent": [
+        "consequence_4",
+        "importance_8",
+        "narrative_8"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_1",
+            "phrases": [
+              "white settlers"
+            ],
+            "stem": "3. Explain the importance of Indigenous beliefs about land and nature for relations with white settlers. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_3",
+            "phrases": [
+              "mining towns"
+            ],
+            "stem": "1(a). Explain one consequence of rapid population growth in early California mining towns. [4 marks]"
+          },
+          {
+            "lessonId": "lesson_3",
+            "phrases": [
+              "vigilance committees"
+            ],
+            "stem": "1(b). Explain one consequence of setting up vigilance committees in the 1850s. [4 marks]"
+          },
+          {
+            "lessonId": "lesson_3",
+            "phrases": [
+              "vigilance committees"
+            ],
+            "stem": "Write a narrative account analysing the key events in the growth of lawlessness and vigilance committees in California in the years 1848–56."
+          },
+          {
+            "lessonId": "lesson_6",
+            "phrases": [
+              "railhead cow",
+              "cow town"
+            ],
+            "stem": "Explain one consequence of McCoy’s establishment of Abilene as a railhead cow town in 1867. [4 marks]"
+          },
+          {
+            "lessonId": "lesson_7",
+            "phrases": [
+              "cow towns"
+            ],
+            "stem": "1(a). Explain one consequence of the growth of cow towns such as Abilene in the years 1867–72. [4 marks]"
+          },
+          {
+            "lessonId": "lesson_7",
+            "phrases": [
+              "establish law"
+            ],
+            "stem": "Write a narrative account analysing the key events in attempts to establish law and order in Abilene in the years 1870–72. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_12",
+            "phrases": [
+              "reservation boarding",
+              "boarding schools",
+              "reservation courts"
+            ],
+            "stem": "Explain one consequence of off-reservation boarding schools and reservation courts in the 1880s for Indigenous peoples. [4 marks]"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 12,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 4,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_3",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "mining camps"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain one consequence of rapid population growth in California mining camps after 1849 for law and order."
+          },
+          {
+            "lessonId": "lesson_6",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "range ranching"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain one consequence of Iliff’s development of open-range ranching on the Plains from 1866."
+          },
+          {
+            "lessonId": "lesson_7",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "cowboys arriving",
+              "cattle towns"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain one consequence of cowboys arriving in cattle towns such as Abilene for law and order in settlements."
+          },
+          {
+            "lessonId": "lesson_8",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "immediate aftermath"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Write a narrative account analysing the key events of the Sand Creek Massacre (1864) and its immediate aftermath."
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "russia_soviet_union",
+      "code": "30",
+      "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+      "boardFamily": "EDEXCEL_P3",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 16,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "title",
+        "tariff",
+        "section_b_key",
+        "questions",
+        "section_b_link"
+      ],
+      "legacyTasksLessons": 16,
+      "totalQuestions": 48,
+      "fieldCoverage": {
+        "type": 48,
+        "marks": 48,
+        "inWorkbook": 48,
+        "workbook_badge": 16,
+        "scaffolding": 48,
+        "examiner_tip": 48,
+        "model_tiers": 48,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "4": 24,
+        "8": 4,
+        "12": 16,
+        "16": 4
+      },
+      "familiesPresent": [
+        "inference_4",
+        "explain_12",
+        "utility_8",
+        "interp_diff_4",
+        "interp_why_4",
+        "interp_verdict_16"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_3_4",
+            "phrases": [
+              "school pupils"
+            ],
+            "stem": "Give two things you can infer from Source D about life for school pupils under the Cult of Stalin during the 1930s. [4 marks]"
+          },
+          {
+            "lessonId": "lesson_3_4",
+            "phrases": [
+              "youth organisations",
+              "history books"
+            ],
+            "stem": "Explain why control over schools, youth organisations and history books was vital to maintaining Stalin’s dictatorship. [12 marks]"
+          },
+          {
+            "lessonId": "lesson_4_1",
+            "phrases": [
+              "catastrophic famine",
+              "livestock losses"
+            ],
+            "stem": "Explain why collectivisation led to catastrophic famine and livestock losses between 1929 and 1933. [12 marks]"
+          },
+          {
+            "lessonId": "lesson_4_3",
+            "phrases": [
+              "urban housing"
+            ],
+            "stem": "Give two things you can infer from Source D about urban housing in 1930s Soviet cities. [4 marks]"
+          },
+          {
+            "lessonId": "lesson_4_3",
+            "phrases": [
+              "urban gains"
+            ],
+            "stem": "Explain why living and working conditions worsened for many ordinary Soviet citizens during the 1930s despite some urban gains. [12 marks]"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 48,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 5,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_3_4",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "school pupils"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Give two things you can infer from Source D about life for school pupils under the Cult of Stalin during the 1930s."
+          },
+          {
+            "lessonId": "lesson_3_4",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "youth organisations",
+              "history books"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain why control over schools, youth organisations and history books was vital to maintaining Stalin’s dictatorship."
+          },
+          {
+            "lessonId": "lesson_4_1",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "catastrophic famine",
+              "livestock losses"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain why collectivisation led to catastrophic famine and livestock losses between 1929 and 1933."
+          },
+          {
+            "lessonId": "lesson_4_3",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "urban housing"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Give two things you can infer from Source D about urban housing in 1930s Soviet cities."
+          },
+          {
+            "lessonId": "lesson_4_3",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "urban gains"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain why living and working conditions worsened for many ordinary Soviet citizens during the 1930s despite some urban"
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "maos_china",
+      "code": "32",
+      "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
+      "boardFamily": "EDEXCEL_P3",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 16,
+      "epShape": "ARRAY",
+      "epWrapperKeys": [],
+      "legacyTasksLessons": 16,
+      "totalQuestions": 48,
+      "fieldCoverage": {
+        "type": 48,
+        "marks": 48,
+        "inWorkbook": 48,
+        "workbook_badge": 48,
+        "scaffolding": 48,
+        "examiner_tip": 48,
+        "model_tiers": 48,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "4": 24,
+        "8": 4,
+        "12": 16,
+        "16": 4
+      },
+      "familiesPresent": [
+        "inference_4",
+        "explain_12",
+        "utility_8",
+        "interp_diff_4",
+        "interp_why_4",
+        "interp_verdict_16"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_1",
+            "phrases": [
+              "entering towns"
+            ],
+            "stem": "Give two things you can infer from Source A about how the PLA behaved when entering towns and cities in 1949."
+          },
+          {
+            "lessonId": "lesson_2",
+            "phrases": [
+              "establish strong"
+            ],
+            "stem": "Explain why the CCP was able to establish strong government control across China between 1949 and 1954."
+          },
+          {
+            "lessonId": "lesson_3",
+            "phrases": [
+              "alleged opponents"
+            ],
+            "stem": "Give two things you can infer from Source A about how the CCP treated alleged opponents in 1951."
+          },
+          {
+            "lessonId": "lesson_5",
+            "phrases": [
+              "trials worked"
+            ],
+            "stem": "Give two things you can infer from Source C about how land-reform trials worked during attacks on landlordism."
+          },
+          {
+            "lessonId": "lesson_5",
+            "phrases": [
+              "land redistribution"
+            ],
+            "stem": "Explain why agriculture changed from land redistribution (1950) to enforced collectivisation by 1957."
+          },
+          {
+            "lessonId": "lesson_6",
+            "phrases": [
+              "rapid industrial"
+            ],
+            "stem": "Explain why the first Five-Year Plan achieved rapid industrial growth between 1953 and 1957."
+          },
+          {
+            "lessonId": "lesson_8",
+            "phrases": [
+              "industrial recovery"
+            ],
+            "stem": "Give two things you can infer from Source A about China’s industrial recovery in the 1960s."
+          },
+          {
+            "lessonId": "lesson_9",
+            "phrases": [
+              "supporters justified",
+              "justified attacking"
+            ],
+            "stem": "Give two things you can infer from Source A about how Mao’s supporters justified attacking Liu Shaoqi and Deng Xiaoping."
+          },
+          {
+            "lessonId": "lesson_11",
+            "phrases": [
+              "toward industrial",
+              "industrial wages"
+            ],
+            "stem": "Give two things you can infer from Source A about Cultural Revolution attitudes toward industrial wages and bonuses."
+          },
+          {
+            "lessonId": "lesson_15",
+            "phrases": [
+              "encouraged reading"
+            ],
+            "stem": "Give two things you can infer from Source A about how the CCP encouraged reading in the early 1950s."
+          },
+          {
+            "lessonId": "lesson_16",
+            "phrases": [
+              "attacked traditional"
+            ],
+            "stem": "Explain why the CCP attacked traditional culture and religion in China between 1949 and 1976."
+          }
+        ],
+        "narrowedSubFocus": [
+          {
+            "lessonId": "lesson_4",
+            "matches": [
+              "causes of success of Mao and the CCP in"
+            ],
+            "stem": "Study Sources B and C. How useful are Sources B and C for an enquiry into the causes of success of Mao and the CCP in the Civil War, 1945–49"
+          },
+          {
+            "lessonId": "lesson_4",
+            "matches": [
+              "causes of success of Mao and the CCP in"
+            ],
+            "stem": "Study Interpretations 1 and 2. They give different views about the causes of success of Mao and the CCP in the Civil War, 1945–49. What is t"
+          },
+          {
+            "lessonId": "lesson_4",
+            "matches": [
+              "causes of success of Mao and the CCP in"
+            ],
+            "stem": "Suggest one reason why Interpretations 1 and 2 give different views about the causes of success of Mao and the CCP in the Civil War, 1945–49"
+          }
+        ]
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 48,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 14,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_1",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "entering towns"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Give two things you can infer from Source A about how the PLA behaved when entering towns and cities in 1949."
+          },
+          {
+            "lessonId": "lesson_2",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "establish strong"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain why the CCP was able to establish strong government control across China between 1949 and 1954."
+          },
+          {
+            "lessonId": "lesson_3",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "alleged opponents"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Give two things you can infer from Source A about how the CCP treated alleged opponents in 1951."
+          },
+          {
+            "lessonId": "lesson_4",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [],
+            "narrowedSubFocus": [
+              "causes of success of Mao and the CCP in"
+            ],
+            "stem": "Study Sources B and C. How useful are Sources B and C for an enquiry into the causes of success of Mao and the CCP in th"
+          },
+          {
+            "lessonId": "lesson_4",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [],
+            "narrowedSubFocus": [
+              "causes of success of Mao and the CCP in"
+            ],
+            "stem": "Study Interpretations 1 and 2. They give different views about the causes of success of Mao and the CCP in the Civil War"
+          },
+          {
+            "lessonId": "lesson_4",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [],
+            "narrowedSubFocus": [
+              "causes of success of Mao and the CCP in"
+            ],
+            "stem": "Suggest one reason why Interpretations 1 and 2 give different views about the causes of success of Mao and the CCP in th"
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "ocr_persian_empire",
+      "code": "J198/01-A",
+      "examBoard": "Cambridge OCR GCSE (9-1) Ancient History (J198)",
+      "boardFamily": "OCR_PERIOD",
+      "renderer": "ancient_lesson_renderer.js",
+      "lessonCount": 12,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "paper_code",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 60,
+      "fieldCoverage": {
+        "type": 60,
+        "marks": 60,
+        "inWorkbook": 60,
+        "workbook_badge": 60,
+        "scaffolding": 60,
+        "examiner_tip": 60,
+        "model_tiers": 60,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "4": 12,
+        "6": 12,
+        "10": 12,
+        "15": 12,
+        "20": 12
+      },
+      "familiesPresent": [
+        "ocr_discrete_4",
+        "ocr_outline_6",
+        "ocr_passage_10",
+        "ocr_passage_15",
+        "ocr_period_essay_20"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_1_2",
+            "phrases": [
+              "him govern"
+            ],
+            "stem": "Using details from Passage A and your own knowledge, explain how Cyrus’ attitude towards conquered peoples helped him govern and expand the "
+          },
+          {
+            "lessonId": "lesson_1_2",
+            "phrases": [
+              "genuine respect"
+            ],
+            "stem": "‘Cyrus’ policy of religious toleration was motivated purely by political calculation rather than genuine respect for other cultures.’ How fa"
+          },
+          {
+            "lessonId": "lesson_1_3",
+            "phrases": [
+              "building programme"
+            ],
+            "stem": "Outline the main features of Cyrus’ building programme at Pasargadae. [6 marks]"
+          },
+          {
+            "lessonId": "lesson_1_3",
+            "phrases": [
+              "royal monuments",
+              "monuments reveal"
+            ],
+            "stem": "Using details from Passage A and your own knowledge, explain what Cyrus’ military campaigns and royal monuments reveal about his priorities "
+          },
+          {
+            "lessonId": "lesson_1_3",
+            "phrases": [
+              "brilliant battlefield",
+              "battlefield conqueror"
+            ],
+            "stem": "‘Cyrus the Great was little more than a brilliant battlefield conqueror.’ How far do you agree with this view of Cyrus’ reign between 559 an"
+          },
+          {
+            "lessonId": "lesson_2_1",
+            "phrases": [
+              "diplomatic skill"
+            ],
+            "stem": "‘Egyptian weaknesses mattered more than Cambyses’ own military and diplomatic skill in explaining the Persian conquest of Egypt in 525 BC.’ "
+          },
+          {
+            "lessonId": "lesson_2_2",
+            "phrases": [
+              "archaeological evidence"
+            ],
+            "stem": "Outline what contemporary Egyptian archaeological evidence reveals about Cambyses’ treatment of Egyptian religion. [6 marks]"
+          },
+          {
+            "lessonId": "lesson_2_2",
+            "phrases": [
+              "evidence gives",
+              "conflicting pictures"
+            ],
+            "stem": "Using details from Passage A and your own knowledge, explain why ancient Greek and Egyptian evidence gives such conflicting pictures of Camb"
+          },
+          {
+            "lessonId": "lesson_3_1",
+            "phrases": [
+              "inscription gives"
+            ],
+            "stem": "Using details from Passage A, evaluate how accurate an impression this inscription gives of how Darius ruled the Persian Empire. [10 marks]"
+          },
+          {
+            "lessonId": "lesson_3_1",
+            "phrases": [
+              "greatest achievement"
+            ],
+            "stem": "‘Darius I’s greatest achievement as king was his organisation and administration of the empire rather than his military campaigns.’ How far "
+          },
+          {
+            "lessonId": "lesson_4_1",
+            "phrases": [
+              "inscription gives"
+            ],
+            "stem": "Using details from Passage A, evaluate how accurate an impression this inscription gives of Xerxes’ actions and religious attitude early in "
+          },
+          {
+            "lessonId": "lesson_4_1",
+            "phrases": [
+              "revolts proves",
+              "capable ruler",
+              "reckless tyrant"
+            ],
+            "stem": "‘Xerxes’ handling of his accession and early revolts (486–481 BC) proves he was a shrewd and capable ruler rather than the reckless tyrant o"
+          },
+          {
+            "lessonId": "lesson_4_2",
+            "phrases": [
+              "extract explains"
+            ],
+            "stem": "Using details from Passage A, evaluate how fully this extract explains the course and outcome of the Battle of Thermopylae. [10 marks]"
+          },
+          {
+            "lessonId": "lesson_4_2",
+            "phrases": [
+              "planning mattered"
+            ],
+            "stem": "‘Persian preparation and planning mattered more than battlefield fighting in bringing Xerxes’ forces into Athens in 480 BC.’ How far do you "
+          },
+          {
+            "lessonId": "lesson_4_3",
+            "phrases": [
+              "builders whereas"
+            ],
+            "stem": "‘Across the period 559–465 BC, Cyrus the Great and Darius I were great empire-builders, whereas Cambyses II and Xerxes I were failures.’ How"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 12,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 2,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_1_1",
+            "capTerms": [],
+            "parentheticals": [
+              "c. 547–546 BC"
+            ],
+            "lowercasePhrases": [],
+            "narrowedSubFocus": [],
+            "stem": "Outline the main events of Cyrus’ conquest of Lydia (c. 547–546 BC). [6 marks]"
+          },
+          {
+            "lessonId": "lesson_4_1",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "well prepared"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Using Passage A and your own knowledge, explain how far Xerxes’ invasion of Greece was well prepared. [15 marks]"
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "ocr_alexander",
+      "code": "J198/01-D",
+      "examBoard": "Cambridge OCR GCSE (9-1) Ancient History (J198)",
+      "boardFamily": "OCR_DEPTH",
+      "renderer": "ancient_lesson_renderer.js",
+      "lessonCount": 12,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "paper_code",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 60,
+      "fieldCoverage": {
+        "type": 60,
+        "marks": 60,
+        "inWorkbook": 60,
+        "workbook_badge": 60,
+        "scaffolding": 60,
+        "examiner_tip": 60,
+        "model_tiers": 60,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "5": 36,
+        "10": 12,
+        "20": 12
+      },
+      "familiesPresent": [
+        "ocr_discrete_5",
+        "ocr_source_learn_5",
+        "ocr_source_accuracy_5",
+        "ocr_depth_explain_10",
+        "ocr_depth_essay_20"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [
+          {
+            "lessonId": "lesson_3_2",
+            "terms": [
+              "Great"
+            ],
+            "stem": "(a) What was the Greek name for the Persian court custom of bowing low or blowing a kiss to the Great King? [1] (b) Name the noblewoman from"
+          },
+          {
+            "lessonId": "lesson_3_3",
+            "terms": [
+              "River"
+            ],
+            "stem": "(a) Which mythical hero did local legend claim had failed to capture the Aornus Rock before Alexander? [1] (b) Name the king whose war eleph"
+          }
+        ],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_1_1",
+            "phrases": [
+              "greater influence"
+            ],
+            "stem": "‘Olympias had a far greater influence than Philip II on shaping Alexander’s character and ambitions during his youth.’ How far do you agree "
+          },
+          {
+            "lessonId": "lesson_1_3",
+            "phrases": [
+              "heroic ideals"
+            ],
+            "stem": "What can we learn from Passage A about Alexander’s religious beliefs and heroic ideals? [5 marks]"
+          },
+          {
+            "lessonId": "lesson_1_3",
+            "phrases": [
+              "sided uncritical",
+              "uncritical portrait"
+            ],
+            "stem": "‘Arrian presents a completely one-sided, uncritical portrait of Alexander’s character and beliefs.’ How far do you agree with this view? You"
+          },
+          {
+            "lessonId": "lesson_2_1",
+            "phrases": [
+              "mistakes mattered",
+              "own tactical",
+              "tactical brilliance"
+            ],
+            "stem": "‘Persian mistakes mattered more than Alexander’s own tactical brilliance in winning the Battle of the Granicus.’ How far do you agree with t"
+          },
+          {
+            "lessonId": "lesson_2_2",
+            "phrases": [
+              "enabled him"
+            ],
+            "stem": "Explain how Alexander’s use of siege warfare and naval power enabled him to capture Tyre in 332 BC. [10 marks]"
+          },
+          {
+            "lessonId": "lesson_2_2",
+            "phrases": [
+              "constructive statecraft",
+              "best explains"
+            ],
+            "stem": "‘Siege terror, rather than constructive statecraft or military skill, best explains Alexander’s success between Issus and Egypt (333–331 BC)"
+          },
+          {
+            "lessonId": "lesson_2_3",
+            "phrases": [
+              "tactical decisions"
+            ],
+            "stem": "Explain how Alexander’s tactical decisions won both the Battle of Gaugamela (331 BC) and the Battle of the Persian Gates (330 BC). [10 marks"
+          },
+          {
+            "lessonId": "lesson_2_3",
+            "phrases": [
+              "drunken loss"
+            ],
+            "stem": "‘The burning of Persepolis in 330 BC was a drunken loss of self-control rather than a calculated political decision.’ How far do you agree w"
+          },
+          {
+            "lessonId": "lesson_3_1",
+            "phrases": [
+              "officers grew",
+              "grew resentful"
+            ],
+            "stem": "What can we learn from Passage A about why veteran Macedonian officers grew resentful of Alexander by 328 BC? [5 marks]"
+          },
+          {
+            "lessonId": "lesson_3_1",
+            "phrases": [
+              "companions deteriorated"
+            ],
+            "stem": "Explain why Alexander’s relationships with senior Macedonian companions deteriorated between 330 and 328 BC. [10 marks]"
+          },
+          {
+            "lessonId": "lesson_3_2",
+            "phrases": [
+              "introduce proskynesis"
+            ],
+            "stem": "What can we learn from Passage B about opposition at court to Alexander’s attempt to introduce proskynesis? [5 marks]"
+          },
+          {
+            "lessonId": "lesson_3_2",
+            "phrases": [
+              "proskynesis dispute"
+            ],
+            "stem": "Using details from Passage A, evaluate how accurate you think Arrian’s presentation of the proskynesis dispute is. [5 marks]"
+          },
+          {
+            "lessonId": "lesson_3_2",
+            "phrases": [
+              "personal arrogance"
+            ],
+            "stem": "‘Alexander’s adoption of Persian dress and customs was shrewd political statecraft rather than personal arrogance.’ How far do you agree wit"
+          },
+          {
+            "lessonId": "lesson_3_3",
+            "phrases": [
+              "coin presentation"
+            ],
+            "stem": "Using details from Source B, evaluate how accurate you think this coin’s presentation of Alexander’s Indus Valley campaign is. [5 marks]"
+          },
+          {
+            "lessonId": "lesson_3_3",
+            "phrases": [
+              "reckless personal",
+              "personal obsession"
+            ],
+            "stem": "‘Alexander’s campaign in India (327–325 BC) was a reckless personal obsession rather than a strategic success.’ How far do you agree with th"
+          },
+          {
+            "lessonId": "lesson_4_1",
+            "phrases": [
+              "unshakeably strong"
+            ],
+            "stem": "‘Alexander maintained an unshakeably strong and positive relationship with his Macedonian army across his campaigns.’ How far do you agree w"
+          },
+          {
+            "lessonId": "lesson_4_2",
+            "phrases": [
+              "closest companions",
+              "companions show",
+              "show him",
+              "destructive tyrant"
+            ],
+            "stem": "‘Alexander’s relationships with his closest companions show him becoming an increasingly paranoid and destructive tyrant.’ How far do you ag"
+          },
+          {
+            "lessonId": "lesson_4_3",
+            "phrases": [
+              "final hours"
+            ],
+            "stem": "What can we learn from Passage B about Alexander’s final hours and the crisis created by his death? [5 marks]"
+          },
+          {
+            "lessonId": "lesson_4_3",
+            "phrases": [
+              "poison rumour"
+            ],
+            "stem": "Using details from Passage A, evaluate how accurate and convincing Plutarch’s rejection of the poison rumour is. [5 marks]"
+          },
+          {
+            "lessonId": "lesson_4_3",
+            "phrases": [
+              "explanations emerged",
+              "emerged surrounding"
+            ],
+            "stem": "Explain why differing explanations emerged surrounding Alexander’s death in Babylon in 323 BC. [10 marks]"
+          },
+          {
+            "lessonId": "lesson_4_3",
+            "phrases": [
+              "natural illness"
+            ],
+            "stem": "‘Alexander’s death in 323 BC was caused by natural illness rather than poison or assassination.’ How far do you agree with this view? You mu"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 12,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 1,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_3_3",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "reckless ambition",
+              "careful generalship"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘Alexander’s eastern campaigns showed reckless ambition rather than careful generalship.’ How far do you agree? In your "
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "ocr_foundations_of_rome",
+      "code": "J198/02-A",
+      "examBoard": "Cambridge OCR GCSE (9-1) Ancient History (J198)",
+      "boardFamily": "OCR_PERIOD",
+      "renderer": "ancient_lesson_renderer.js",
+      "lessonCount": 12,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "paper_code",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 60,
+      "fieldCoverage": {
+        "type": 60,
+        "marks": 60,
+        "inWorkbook": 60,
+        "workbook_badge": 60,
+        "scaffolding": 60,
+        "examiner_tip": 60,
+        "model_tiers": 60,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "4": 12,
+        "6": 12,
+        "10": 12,
+        "15": 12,
+        "20": 12
+      },
+      "familiesPresent": [
+        "ocr_discrete_4",
+        "ocr_outline_6",
+        "ocr_passage_10",
+        "ocr_passage_15",
+        "ocr_period_essay_20"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_1_1",
+            "phrases": [
+              "geographical evidence",
+              "literary tradition"
+            ],
+            "stem": "'Archaeological and geographical evidence tells us far more than the literary tradition about how Rome developed from its foundation to the "
+          },
+          {
+            "lessonId": "lesson_1_2",
+            "phrases": [
+              "literary tradition",
+              "flawed despots",
+              "constructive builders"
+            ],
+            "stem": "'In the Roman literary tradition, early kings such as Romulus and Tarquinius Superbus are presented purely as flawed despots rather than con"
+          },
+          {
+            "lessonId": "lesson_2_2",
+            "phrases": [
+              "citizen voting"
+            ],
+            "stem": "Outline how Servius Tullius' reforms reorganised both the Roman army and citizen voting. [6 marks]"
+          },
+          {
+            "lessonId": "lesson_2_3",
+            "phrases": [
+              "building achievements"
+            ],
+            "stem": "Using details from Passage A, evaluate how accurate you think Passage A’s account of Tarquinius Superbus' military record and building achie"
+          },
+          {
+            "lessonId": "lesson_2_3",
+            "phrases": [
+              "tyrannical reputation"
+            ],
+            "stem": "Using details from Passage A and your own knowledge, how far was Tarquinius Superbus a successful ruler for Rome despite his tyrannical repu"
+          },
+          {
+            "lessonId": "lesson_2_3",
+            "phrases": [
+              "evidence makes"
+            ],
+            "stem": "'Archaeological evidence makes our knowledge of the Etruscan kings (616–509 BC) far more reliable than our knowledge of the legendary kings "
+          },
+          {
+            "lessonId": "lesson_3_1",
+            "phrases": [
+              "long term",
+              "term tyranny",
+              "immediate outrage",
+              "royal abuses"
+            ],
+            "stem": "‘Tarquinius Superbus’ long-term tyranny was far more important than immediate outrage over royal abuses in causing the removal of Tarquinius"
+          },
+          {
+            "lessonId": "lesson_3_3",
+            "phrases": [
+              "discoveries prove"
+            ],
+            "stem": "‘Archaeological discoveries prove that Roman literary historians invented almost everything about early Rome.’ How far do you agree with thi"
+          },
+          {
+            "lessonId": "lesson_4_1",
+            "phrases": [
+              "granted concessions"
+            ],
+            "stem": "Using details from Passage A, evaluate how accurate you think Passage A’s account of why the Senate granted concessions during the First Sec"
+          },
+          {
+            "lessonId": "lesson_4_1",
+            "phrases": [
+              "decisive force"
+            ],
+            "stem": "‘Roman soldiers were the decisive force shaping political change in Rome between 509 and 490 BC.’ How far do you agree with this view? [20 m"
+          },
+          {
+            "lessonId": "lesson_4_2",
+            "phrases": [
+              "constitutional results"
+            ],
+            "stem": "Outline the causes, main events, and constitutional results of the Volero Publilius uprising between 473 and 471 BC. [6 marks]"
+          },
+          {
+            "lessonId": "lesson_4_3",
+            "phrases": [
+              "while real",
+              "tiny elite"
+            ],
+            "stem": "‘Across the entire period from 753 to 440 BC, Roman government changed only in name while real power stayed in the hands of a tiny elite.’ H"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 12,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 0,
+        "sampleSpecIssues": []
+      }
+    },
+    {
+      "unitId": "ocr_cleopatra",
+      "code": "J198/02-C",
+      "examBoard": "Cambridge OCR GCSE (9-1) Ancient History (J198)",
+      "boardFamily": "OCR_DEPTH",
+      "renderer": "ancient_lesson_renderer.js",
+      "lessonCount": 12,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "paper_code",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 60,
+      "fieldCoverage": {
+        "type": 60,
+        "marks": 60,
+        "inWorkbook": 60,
+        "workbook_badge": 60,
+        "scaffolding": 60,
+        "examiner_tip": 60,
+        "model_tiers": 60,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "5": 36,
+        "10": 12,
+        "20": 12
+      },
+      "familiesPresent": [
+        "ocr_discrete_5",
+        "ocr_source_learn_5",
+        "ocr_source_accuracy_5",
+        "ocr_depth_explain_10",
+        "ocr_depth_essay_20"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_1_1",
+            "phrases": [
+              "remarkable intelligence",
+              "mere seductress"
+            ],
+            "stem": "‘The ancient sources present Cleopatra primarily as a woman of remarkable intelligence and courage rather than a mere seductress.’ How far d"
+          },
+          {
+            "lessonId": "lesson_2_2",
+            "phrases": [
+              "territorial grants"
+            ],
+            "stem": "Using details from Passage A, evaluate how accurate you think Plutarch’s presentation of these territorial grants is. [5 marks]"
+          },
+          {
+            "lessonId": "lesson_2_2",
+            "phrases": [
+              "maintain secure"
+            ],
+            "stem": "Explain why Cleopatra was able to maintain secure control over Egypt and her subjects after 47 BC. [10 marks]"
+          },
+          {
+            "lessonId": "lesson_2_3",
+            "phrases": [
+              "strong hostility"
+            ],
+            "stem": "Explain why Cleopatra’s visit to Rome between 46 and 44 BC provoked such strong hostility in Rome. [10 marks]"
+          },
+          {
+            "lessonId": "lesson_3_1",
+            "phrases": [
+              "luxury loving"
+            ],
+            "stem": "‘At Tarsus and in Alexandria in 41–40 BC, Cleopatra completely manipulated a weak and luxury-loving Mark Antony.’ How far do you agree with "
+          },
+          {
+            "lessonId": "lesson_3_2",
+            "phrases": [
+              "driven entirely",
+              "personal passion"
+            ],
+            "stem": "‘Antony’s relationship with Cleopatra between 41 and 35 BC was driven entirely by political and military necessity rather than personal pass"
+          },
+          {
+            "lessonId": "lesson_4_2",
+            "phrases": [
+              "greatly exaggerate"
+            ],
+            "stem": "‘The ancient sources greatly exaggerate both the scale of the fighting at Actium and Cleopatra’s cowardice during the battle.’ How far do yo"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 12,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 0,
+        "sampleSpecIssues": []
+      }
+    },
+    {
+      "unitId": "aqa_germany",
+      "code": "8145/1A/B",
+      "examBoard": "AQA GCSE (9-1) History (8145)",
+      "boardFamily": "AQA_1A",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 12,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "type",
+        "title",
+        "tariff",
+        "interpretations",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 51,
+      "fieldCoverage": {
+        "type": 51,
+        "marks": 51,
+        "inWorkbook": 51,
+        "workbook_badge": 51,
+        "scaffolding": 51,
+        "examiner_tip": 51,
+        "model_tiers": 51,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "4": 26,
+        "8": 12,
+        "12": 13
+      },
+      "familiesPresent": [
+        "aqa_describe_4",
+        "aqa_in_what_ways_8",
+        "aqa_two_bullets_12",
+        "aqa_interp_diff_4",
+        "aqa_interp_why_4",
+        "aqa_convincing_8"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_9",
+            "phrases": [
+              "reduced unemployment"
+            ],
+            "stem": "Q4. Describe two ways in which Nazi economic policies reduced unemployment between 1933 and 1939. [4 marks]"
+          },
+          {
+            "lessonId": "lesson_11",
+            "phrases": [
+              "racial persecution"
+            ],
+            "stem": "Q4. Describe two ways in which Nazi racial persecution affected disabled people, Roma and Sinti, and gay men between 1933 and 1945. [4 marks"
+          },
+          {
+            "lessonId": "lesson_12",
+            "phrases": [
+              "students opposed"
+            ],
+            "stem": "Q4. Describe two ways in which German young people or students opposed the Nazi regime. [4 marks]"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 12,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 1,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_8",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "consolidated dictatorship"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Which of the following was the more important reason why Hitler consolidated dictatorship by 1934: • the Reichstag Fire "
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "aqa_conflict_interwar",
+      "code": "8145/1B/B",
+      "examBoard": "AQA GCSE (9-1) History (8145)",
+      "boardFamily": "AQA_1B",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 12,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "board",
+        "tariff_summary",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 36,
+      "fieldCoverage": {
+        "type": 36,
+        "marks": 36,
+        "inWorkbook": 36,
+        "workbook_badge": 36,
+        "scaffolding": 36,
+        "examiner_tip": 36,
+        "model_tiers": 36,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "4": 12,
+        "8": 6,
+        "12": 6,
+        "16": 12
+      },
+      "familiesPresent": [
+        "aqa_source_know_4",
+        "aqa_account_8",
+        "aqa_essay_16",
+        "aqa_utility_12"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_3",
+            "phrases": [
+              "peace settlement"
+            ],
+            "stem": "\"The main weakness of the 1919–1920 Paris peace settlement was that it failed to satisfy the victorious Allies.\" How far do you agree with t"
+          },
+          {
+            "lessonId": "lesson_4",
+            "phrases": [
+              "workable peace"
+            ],
+            "stem": "\"In the context of 1919, the Treaty of Versailles was the fairest and most workable peace the Big Three could achieve.\" How far do you agree"
+          },
+          {
+            "lessonId": "lesson_6",
+            "phrases": [
+              "preferred domestic",
+              "domestic distractions"
+            ],
+            "stem": "Source B suggests the USA preferred domestic distractions over joining the League of Nations. How do you know? Explain your answer using Sou"
+          },
+          {
+            "lessonId": "lesson_6",
+            "phrases": [
+              "peacekeeping record"
+            ],
+            "stem": "How useful are Sources C and E to a historian studying the peacekeeping record of the League of Nations in the early 1920s? Explain your ans"
+          },
+          {
+            "lessonId": "lesson_7",
+            "phrases": [
+              "cooperation collapsed"
+            ],
+            "stem": "\"The Great Depression was the main reason international cooperation collapsed by 1933.\" How far do you agree with this statement? Explain yo"
+          },
+          {
+            "lessonId": "lesson_11",
+            "phrases": [
+              "complete mistake"
+            ],
+            "stem": "\"Neville Chamberlain’s policy of Appeasement was a complete mistake.\" How far do you agree with this statement? Explain your answer. [16 mar"
+          },
+          {
+            "lessonId": "lesson_12",
+            "phrases": [
+              "last long"
+            ],
+            "stem": "Source A suggests the Nazi-Soviet Pact will not last long. How do you know? Explain your answer using Source A and your contextual knowledge"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 12,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 1,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_3",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "wider peace"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Write an account of how the wider peace treaties of 1919–1920 reshaped central Europe and created new sources of instabi"
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "aqa_conflict_ww1",
+      "code": "8145/1B/A",
+      "examBoard": "AQA GCSE (9-1) History (8145)",
+      "boardFamily": "AQA_1B",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 12,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "board",
+        "tariff_summary",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 36,
+      "fieldCoverage": {
+        "type": 36,
+        "marks": 36,
+        "inWorkbook": 36,
+        "workbook_badge": 36,
+        "scaffolding": 36,
+        "examiner_tip": 36,
+        "model_tiers": 36,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "4": 12,
+        "8": 6,
+        "12": 6,
+        "16": 12
+      },
+      "familiesPresent": [
+        "aqa_source_know_4",
+        "aqa_account_8",
+        "aqa_essay_16",
+        "aqa_utility_12"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_1",
+            "phrases": [
+              "rival camps"
+            ],
+            "stem": "Write an account of how the Alliance System divided Europe into rival camps between 1894 and 1914. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_2",
+            "phrases": [
+              "pre 1914",
+              "1914 naval",
+              "naval arms",
+              "arms race"
+            ],
+            "stem": "Source C criticises the pre-1914 naval arms race. How do you know? Explain your answer using Source C and your contextual knowledge. [4 mark"
+          },
+          {
+            "lessonId": "lesson_6",
+            "phrases": [
+              "technological dangers"
+            ],
+            "stem": "Source C shows that soldiers faced new technological dangers on the Western Front. How do you know? Explain your answer using Source C and y"
+          },
+          {
+            "lessonId": "lesson_6",
+            "phrases": [
+              "break trench"
+            ],
+            "stem": "\"New weapons such as poison gas and tanks failed to break trench stalemate between 1914 and 1917.\" How far do you agree with this statement?"
+          },
+          {
+            "lessonId": "lesson_7",
+            "phrases": [
+              "costly struggles"
+            ],
+            "stem": "Write an account of how the Battles of Verdun and the Somme became costly struggles of attrition in 1916. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_7",
+            "phrases": [
+              "poor commander",
+              "needless slaughter"
+            ],
+            "stem": "\"General Haig was a poor commander whose tactics caused needless slaughter at the Somme and Passchendaele.\" How far do you agree with this s"
+          },
+          {
+            "lessonId": "lesson_10",
+            "phrases": [
+              "desperate emergency"
+            ],
+            "stem": "Source A shows Britain faced a desperate emergency during the 1918 German Spring Offensive. How do you know? Explain your answer using Sourc"
+          },
+          {
+            "lessonId": "lesson_12",
+            "phrases": [
+              "collapsed suddenly"
+            ],
+            "stem": "Source B shows that Kaiser Wilhelm II’s power collapsed suddenly during the German Revolution in November 1918. How do you know? Explain you"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 12,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 1,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_7",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "pointless disaster"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "\"The Battle of the Somme (1916) was a pointless disaster for Britain.\" How far do you agree with this statement? Explain"
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "aqa_cold_war",
+      "code": "8145/1B/C",
+      "examBoard": "AQA GCSE (9-1) History (8145)",
+      "boardFamily": "AQA_1B",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 12,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "board",
+        "tariff_summary",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 33,
+      "fieldCoverage": {
+        "type": 33,
+        "marks": 33,
+        "inWorkbook": 33,
+        "workbook_badge": 33,
+        "scaffolding": 33,
+        "examiner_tip": 33,
+        "model_tiers": 33,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "4": 6,
+        "8": 10,
+        "12": 5,
+        "16": 12
+      },
+      "familiesPresent": [
+        "aqa_source_know_4",
+        "aqa_account_8",
+        "aqa_essay_16",
+        "aqa_utility_12"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_12",
+            "phrases": [
+              "shifted toward"
+            ],
+            "stem": "Q3. Write an account of how Cold War tension after 1968 shifted toward Détente and the SALT I Treaty in May 1972. [8 marks]"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 12,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 5,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_1",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "wartime allies"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Write an account of how ideological differences and events in 1945 turned wartime allies into Cold War rivals."
+          },
+          {
+            "lessonId": "lesson_4",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "permanent division"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Write an account of how the 1948–1949 Berlin Crisis led to the permanent division of Germany and formation of NATO."
+          },
+          {
+            "lessonId": "lesson_6",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "involvement there"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "\"The rise of the Vietcong in South Vietnam was the main reason for growing US involvement there between 1954 and 1963.\" "
+          },
+          {
+            "lessonId": "lesson_7",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "technological advances",
+              "spaceflight intensified"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Write an account of how technological advances in weapons and spaceflight intensified Cold War rivalry between 1949 and "
+          },
+          {
+            "lessonId": "lesson_12",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "evident alongside"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Write an account of how Cold War tensions between East and West were still evident alongside Détente between 1968 and 19"
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "aqa_health_people",
+      "code": "8145/2A/A",
+      "examBoard": "AQA GCSE (9-1) History (8145)",
+      "boardFamily": "AQA_2A",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 16,
+      "epShape": "ARRAY",
+      "epWrapperKeys": [],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 34,
+      "fieldCoverage": {
+        "type": 34,
+        "marks": 34,
+        "inWorkbook": 34,
+        "workbook_badge": 34,
+        "scaffolding": 34,
+        "examiner_tip": 34,
+        "model_tiers": 34,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "8": 29,
+        "16": 5
+      },
+      "familiesPresent": [
+        "aqa_utility_8",
+        "aqa_significance_8",
+        "aqa_compare_8",
+        "aqa_factors_16",
+        "aqa_in_what_ways_8"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_7",
+            "phrases": [
+              "medical thinking"
+            ],
+            "stem": "Q1. How useful is Source A to a historian studying changes in eighteenth-century medical thinking? Explain your answer using Source A and yo"
+          },
+          {
+            "lessonId": "lesson_12",
+            "phrases": [
+              "industrial nineteenth"
+            ],
+            "stem": "Q3. Compare medieval urban public health and industrial nineteenth-century public health before 1875. In what ways were they similar? [8 mar"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 16,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 3,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_3",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "industrial towns"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain two ways in which public health in medieval towns and public health in early nineteenth-century industrial towns"
+          },
+          {
+            "lessonId": "lesson_9",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "antiseptic surgery"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain two ways in which nineteenth-century antiseptic surgery under Joseph Lister and late nineteenth-century aseptic "
+          },
+          {
+            "lessonId": "lesson_13",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "smallpox vaccination"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain two ways in which the discovery and development of penicillin (1928–1944) and Edward Jenner’s smallpox vaccinati"
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "aqa_elizabethan_england",
+      "code": "8145/2B/C",
+      "examBoard": "AQA GCSE (9-1) History (8145)",
+      "boardFamily": "AQA_2B",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 13,
+      "epShape": "ARRAY",
+      "epWrapperKeys": [],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 35,
+      "fieldCoverage": {
+        "type": 35,
+        "marks": 35,
+        "inWorkbook": 35,
+        "workbook_badge": 35,
+        "scaffolding": 35,
+        "examiner_tip": 35,
+        "model_tiers": 35,
+        "mark_scheme": 35
+      },
+      "marksDistribution": {
+        "8": 32,
+        "16": 3
+      },
+      "familiesPresent": [
+        "aqa_convincing_8",
+        "aqa_importance_8",
+        "aqa_account_8",
+        "aqa_historic_env_16"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_12",
+            "phrases": [
+              "naval tactics"
+            ],
+            "stem": "Q2. Explain what was important about naval tactics and technology in the defeat of the Spanish Armada (1588). [8 marks]"
+          },
+          {
+            "lessonId": "lesson_13",
+            "phrases": [
+              "royal favourite"
+            ],
+            "stem": "Q4 (2028). 2028 Historic Environment (Q4): \"The main reason for building changes at Kenilworth Castle was to display Robert Dudley’s wealth "
+          },
+          {
+            "lessonId": "lesson_13",
+            "phrases": [
+              "deserving poor"
+            ],
+            "stem": "Q4 (2029). 2029 Historic Environment (Q4): \"Lord Burghley’s Almshouses were built mainly out of genuine religious concern for the deserving "
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 13,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 3,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_3",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "marriage diplomacy"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain what was important about Queen Elizabeth I’s ‘Virgin Queen’ image and marriage diplomacy."
+          },
+          {
+            "lessonId": "lesson_8",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "overseas trade"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Write an account of how English voyages and overseas trade changed between the 1560s and 1600."
+          },
+          {
+            "lessonId": "lesson_13",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "court patronage"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "2027 Historic Environment (Q4): \"Political ambition and court patronage were the main reasons for the defeat of the Span"
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "aqa_america_opportunity",
+      "code": "8145/1A/D",
+      "examBoard": "AQA GCSE (9-1) History (8145)",
+      "boardFamily": "AQA_1A",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 12,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "type",
+        "title",
+        "tariff",
+        "interpretations",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 48,
+      "fieldCoverage": {
+        "type": 48,
+        "marks": 48,
+        "inWorkbook": 48,
+        "workbook_badge": 48,
+        "scaffolding": 48,
+        "examiner_tip": 48,
+        "model_tiers": 48,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "4": 24,
+        "8": 13,
+        "12": 11
+      },
+      "familiesPresent": [
+        "aqa_describe_4",
+        "aqa_in_what_ways_8",
+        "aqa_two_bullets_12",
+        "aqa_interp_diff_4",
+        "aqa_interp_why_4",
+        "aqa_convincing_8"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "aqa_america_opportunity_l02",
+            "phrases": [
+              "flapper lifestyle"
+            ],
+            "stem": "Q6. Which of the following was more important in changing the lives of American women in the 1920s: • new jobs and the vote • the ‘flapper’ "
+          },
+          {
+            "lessonId": "aqa_america_opportunity_l03",
+            "phrases": [
+              "drinking alcohol"
+            ],
+            "stem": "Q4. Describe two reasons why Prohibition failed to stop Americans from drinking alcohol in the 1920s. [4 marks]"
+          },
+          {
+            "lessonId": "aqa_america_opportunity_l03",
+            "phrases": [
+              "weak enforcement"
+            ],
+            "stem": "Q6. Which of the following was the more important reason why Prohibition failed in America: • the rise of organised crime and corruption • t"
+          },
+          {
+            "lessonId": "aqa_america_opportunity_l04",
+            "phrases": [
+              "experienced racism"
+            ],
+            "stem": "Q4. Describe two ways in which African Americans experienced racism or racial tension during the 1920s. [4 marks]"
+          },
+          {
+            "lessonId": "aqa_america_opportunity_l04",
+            "phrases": [
+              "white supremacy"
+            ],
+            "stem": "Q6. Which of the following was the more important cause of intolerance in 1920s America: • fear of communism and immigration during the Red "
+          },
+          {
+            "lessonId": "aqa_america_opportunity_l05",
+            "phrases": [
+              "presidential election"
+            ],
+            "stem": "Q6. Which of the following was the more important reason why Herbert Hoover lost the 1932 presidential election: • his belief in ‘rugged ind"
+          },
+          {
+            "lessonId": "aqa_america_opportunity_l06",
+            "phrases": [
+              "restoring confidence",
+              "relief jobs",
+              "passing permanent"
+            ],
+            "stem": "Q6. Which of the following was the more important achievement of FDR’s New Deal: • restoring confidence in banks and creating relief jobs th"
+          },
+          {
+            "lessonId": "aqa_america_opportunity_l08",
+            "phrases": [
+              "wartime mobilisation"
+            ],
+            "stem": "Q5. In what ways were the lives of Americans affected by popular culture and wartime mobilisation between 1930 and 1945? Explain your answer"
+          },
+          {
+            "lessonId": "aqa_america_opportunity_l08",
+            "phrases": [
+              "recovered economically"
+            ],
+            "stem": "Q6. Which of the following was the more important reason why America recovered economically and changed socially by 1945: • FDR’s New Deal a"
+          },
+          {
+            "lessonId": "aqa_america_opportunity_l09",
+            "phrases": [
+              "suburban consumer"
+            ],
+            "stem": "Q4. Describe two features of America’s post-war economic boom or suburban consumer society (1945–1960). [4 marks]"
+          },
+          {
+            "lessonId": "aqa_america_opportunity_l09",
+            "phrases": [
+              "spy cases"
+            ],
+            "stem": "Q6. Which of the following was the more important reason why McCarthyism gained such power in America (1947–1954): • fear of Communism and s"
+          },
+          {
+            "lessonId": "aqa_america_opportunity_l10",
+            "phrases": [
+              "non violent",
+              "violent direct"
+            ],
+            "stem": "Q4. Describe two ways in which non-violent direct action challenged segregation between 1955 and 1965. [4 marks]"
+          },
+          {
+            "lessonId": "aqa_america_opportunity_l11",
+            "phrases": [
+              "non violent"
+            ],
+            "stem": "Q4. Describe two ways in which the Black Power movement (1965–1970) differed from Martin Luther King Jr.’s non-violent campaigns. [4 marks]"
+          },
+          {
+            "lessonId": "aqa_america_opportunity_l12",
+            "phrases": [
+              "court rulings"
+            ],
+            "stem": "Q6. Which of the following was the more important reason why women’s lives changed in America (1963–1973): • federal laws and court rulings "
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 12,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 5,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "aqa_america_opportunity_l01",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "encourage business"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Describe two Republican economic policies used to encourage business growth during the 1920s."
+          },
+          {
+            "lessonId": "aqa_america_opportunity_l03",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "crime gangs",
+              "gangs profited"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Describe two ways in which organised crime gangs profited from Prohibition between 1920 and 1933."
+          },
+          {
+            "lessonId": "aqa_america_opportunity_l04",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "minority communities"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "In what ways were immigrants and minority communities affected by prejudice in 1920s America?"
+          },
+          {
+            "lessonId": "aqa_america_opportunity_l08",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "saw greater",
+              "greater lasting"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Which of the following groups saw greater lasting change during the Second World War (1941–1945): • American women on th"
+          },
+          {
+            "lessonId": "aqa_america_opportunity_l12",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "expand opportunity",
+              "healthcare laws",
+              "court rulings"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Which of the following did more to expand opportunity in America (1960–1973): • LBJ’s Great Society welfare and healthca"
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "aqa_norman_england",
+      "code": "8145/2B/A",
+      "examBoard": "AQA GCSE (9-1) History (8145)",
+      "boardFamily": "AQA_2B",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 13,
+      "epShape": "ARRAY",
+      "epWrapperKeys": [],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 39,
+      "fieldCoverage": {
+        "type": 39,
+        "marks": 39,
+        "inWorkbook": 39,
+        "workbook_badge": 39,
+        "scaffolding": 39,
+        "examiner_tip": 39,
+        "model_tiers": 39,
+        "mark_scheme": 39
+      },
+      "marksDistribution": {
+        "8": 36,
+        "16": 3
+      },
+      "familiesPresent": [
+        "aqa_convincing_8",
+        "aqa_importance_8",
+        "aqa_account_8",
+        "aqa_historic_env_16"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_5",
+            "phrases": [
+              "feudal landholding",
+              "inheritance laws"
+            ],
+            "stem": "Explain what was important about feudal landholding and inheritance laws for Norman kings. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_7",
+            "phrases": [
+              "rural villages"
+            ],
+            "stem": "Explain what was important about social and economic changes in rural villages under Norman rule. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_10",
+            "phrases": [
+              "parish churches"
+            ],
+            "stem": "How convincing is Interpretation A about the impact of Norman rule on English cathedrals, parish churches, and education? Explain your answe"
+          },
+          {
+            "lessonId": "lesson_13",
+            "phrases": [
+              "superior tactics"
+            ],
+            "stem": "2027 Historic Environment (Q4): \"The main reason William of Normandy won the Battle of Hastings was his superior tactics and leadership.\" Ho"
+          },
+          {
+            "lessonId": "lesson_13",
+            "phrases": [
+              "crush rebellions"
+            ],
+            "stem": "2028 Historic Environment (Q4): \"The main reason for building the White Tower was to intimidate London and crush rebellions.\" How far does a"
+          },
+          {
+            "lessonId": "lesson_13",
+            "phrases": [
+              "feudal status"
+            ],
+            "stem": "2029 Historic Environment (Q4): \"The main reason for founding and building Castle Acre Priory was to show the wealth and feudal status of th"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 15,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 2,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_7",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "daily village"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "How convincing is Interpretation A about how much daily village life changed for English peasants after 1066? Explain yo"
+          },
+          {
+            "lessonId": "lesson_13",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "aristocratic display"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "2029 Historic Environment (Q4): \"Religious devotion and Cluniac monastic reform mattered more than aristocratic display "
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "aqa_power_people",
+      "code": "8145/2A/B",
+      "examBoard": "AQA GCSE (9-1) History (8145)",
+      "boardFamily": "AQA_2A",
+      "renderer": "lesson_renderer_exam_section.js",
+      "lessonCount": 16,
+      "epShape": "ARRAY",
+      "epWrapperKeys": [],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 44,
+      "fieldCoverage": {
+        "type": 44,
+        "marks": 44,
+        "inWorkbook": 44,
+        "workbook_badge": 23,
+        "scaffolding": 44,
+        "examiner_tip": 44,
+        "model_tiers": 44,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "8": 40,
+        "16": 4
+      },
+      "familiesPresent": [
+        "aqa_utility_8",
+        "aqa_significance_8",
+        "aqa_compare_8",
+        "aqa_in_what_ways_8",
+        "aqa_factors_16"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_2",
+            "phrases": [
+              "reissued charters"
+            ],
+            "stem": "Explain two ways in which Magna Carta (1215) and Henry III’s reissued charters (1217–1225) were different."
+          },
+          {
+            "lessonId": "lesson_9",
+            "phrases": [
+              "parliamentary democracy"
+            ],
+            "stem": "Explain the significance of the Great Reform Act (1832) in the development of parliamentary democracy in Britain."
+          },
+          {
+            "lessonId": "lesson_12",
+            "phrases": [
+              "dockers strikes"
+            ],
+            "stem": "Explain the significance of New Unionism, including the match girls’ and dockers’ strikes, in the development of workers’ rights."
+          },
+          {
+            "lessonId": "lesson_15",
+            "phrases": [
+              "union disputes"
+            ],
+            "stem": "Compare the 1926 General Strike with late 20th-century trade union disputes. In what ways were they similar?"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 16,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 4,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_1",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "baronial constraints"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain the significance of religious and baronial constraints on medieval kingship before Magna Carta (c1170–1215)."
+          },
+          {
+            "lessonId": "lesson_7",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "radicalism inside"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain the significance of political radicalism inside the New Model Army during the Civil War era (1647–1649)."
+          },
+          {
+            "lessonId": "lesson_9",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "parliamentary democracy"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Explain the significance of radical protest before 1832 for the Great Reform Act and parliamentary democracy in Britain."
+          },
+          {
+            "lessonId": "lesson_15",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "union strikes"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "In what ways were the outcomes of the 1926 General Strike and late 20th-century trade union strikes similar?"
+          }
+        ]
+      }
+    }
+  ]
+}

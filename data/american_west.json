@@ -1282,7 +1282,35 @@
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Precise factual knowledge (30–50 family bands, 10-minute tipi, travois) explicitly linked to nomadic adaptation."
               }
             },
-            "spag_marks": 0
+            "spag_marks": 0,
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the reliance of Indigenous peoples of the Plains on the buffalo was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Indigenous peoples of the Plains",
+                "Band",
+                "Tipi",
+                "Travois",
+                "Wakan Tanka",
+                "Pahá Sápa",
+                "Counting coup"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
+            }
           },
           {
             "tariff": "8 marks",
@@ -2601,7 +2629,34 @@
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Substantiated and fully explained consequence."
               }
             },
-            "spag_marks": 0
+            "spag_marks": 0,
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the California Gold Rush (1849) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Manifest Destiny",
+                "Oregon Trail",
+                "Donner Party",
+                "Brigham Young",
+                "Perpetual Emigrating Fund",
+                "Forty-Niners"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
+            }
           },
           {
             "tariff": "8 marks",
@@ -3991,7 +4046,34 @@
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Specific factual detail (100,000 Forty-Niners, 1 Marshal, 3 judges) explicitly linked to claim jumping, miners’ courts, and anti-immigrant violence."
               }
             },
-            "spag_marks": 0
+            "spag_marks": 0,
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of rapid population growth in early California mining towns was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Claim jumping",
+                "Road agents",
+                "US Marshal",
+                "Miners’ courts",
+                "Vigilance Committee",
+                "Sydney Ducks"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
+            }
           },
           {
             "tariff": "4 marks",
@@ -4027,7 +4109,34 @@
               }
             },
             "spag_marks": 0,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of setting up vigilance committees in the 1850s was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Claim jumping",
+                "Road agents",
+                "US Marshal",
+                "Miners’ courts",
+                "Vigilance Committee",
+                "Sydney Ducks"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
+            }
           },
           {
             "tariff": "8 marks",
@@ -4066,6 +4175,36 @@
                 "text": "<p>Lawlessness erupted in California after James Marshall’s January 1848 gold strike at Sutter’s Mill drew 100,000 Forty-Niners into isolated mining camps without families, churches, or jails. Heavy drinking in saloons, fierce rivalry over creek beds, and declining surface gold by 1851–52 sparked widespread claim jumping, shootings, road-agent stagecoach robberies, and racist mob violence against Chinese and Mexican miners.</p><p>This disorder deepened because federal law enforcement could not cope with vast distances and rapid growth. Washington appointed just three federal judges and one US Marshal to cover immense territories, while poorly paid sheriffs sometimes took bribes and slow horseback communication let criminals escape before posses formed. As a result, remote prospectors improvised open-air miners’ courts that imposed swift banishment, whipping, or hanging, though verdicts routinely discriminated against Chinese, Mexican, and Indigenous defendants.</p><p>Meanwhile, in San Francisco—whose population surged from 1,000 in 1848 to 36,000 by 1852—arson and dockside robberies by the Sydney Ducks gang convinced citizens that corrupt officials would never protect trade. Consequently, two hundred wealthy merchants formed the San Francisco Vigilance Committee in June 1851, arresting around ninety suspects, hanging four publicly, and banishing twenty-eight. When political violence surged again in 1856, 6,000 armed volunteers revived the committee at Fort Gunnybags, executing four more men. This meant vigilante justice temporarily crushed urban gangs yet bypassed due process and inspired copycat lynchings across Rocky Mountain mining towns.</p>",
                 "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Three linked chronological phases connecting Gold Rush boom, weak federal courts, and the 1851/1856 San Francisco Vigilance Committees."
               }
+            },
+            "examiner_tip": "Paper 2P Q2 (8 marks): Write three chronological stages analysing the growth of lawlessness and vigilance committees in California in the yea…, using causal link words (\"this led to\", \"as a result\") to show how each step caused the next.",
+            "scaffolding": {
+              "acronym": "Beginning Trigger → Escalation → Outcome (Chronological Causal Chain) • 12 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "At the start, tensions over the growth of lawlessness and vigilance committees in California in the yea… began when...",
+                "This led directly to...",
+                "As a result, the crisis reached its climax / concluded when..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This led to",
+                "Consequently",
+                "Triggered by",
+                "As a result",
+                "Meanwhile"
+              ],
+              "vocab_bank": [
+                "Claim jumping",
+                "Road agents",
+                "US Marshal",
+                "Miners’ courts",
+                "Vigilance Committee",
+                "Sydney Ducks"
+              ],
+              "steps": [
+                "Sequence 3 clear chronological phases in strict order.",
+                "Use explicit causal link phrases between stages so every event drives the next."
+              ]
             }
           }
         ]
@@ -5332,7 +5471,34 @@
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Clear distinction from Fort Laramie and full causal explanation."
               }
             },
-            "spag_marks": 0
+            "spag_marks": 0,
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the Indian Appropriations Act (1851) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Permanent Indian Frontier",
+                "Indian Appropriations Act (1851)",
+                "Reservation",
+                "First Fort Laramie Treaty (1851)",
+                "Annuities",
+                "Assimilation"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
+            }
           },
           {
             "tariff": "8 marks",
@@ -5429,6 +5595,34 @@
                 "text": "<p>One consequence of the belief in Manifest Destiny—coined by John O’Sullivan in 1845—was that tens of thousands of white pioneers felt morally and religiously justified in migrating across Indigenous lands to settle Oregon and California. Convinced God intended Americans to populate and Christianise the continent from coast to coast, settlers and politicians dismissed Plains hunting grounds as unused wilderness and dismantled the 1834 Permanent Indian Frontier.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence with concrete factual precision."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of the belief in Manifest Destiny in the 1840s, explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the belief in Manifest Destiny in the 1840s was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Permanent Indian Frontier",
+                "Indian Appropriations Act (1851)",
+                "Reservation",
+                "First Fort Laramie Treaty (1851)",
+                "Annuities",
+                "Assimilation"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
@@ -5464,6 +5658,34 @@
                 "text": "<p>One consequence of the Donner Party disaster in 1846–47—when eighty-one migrants took the unverified Hastings Cutoff and became trapped in Sierra Nevada blizzards at Donner Pass, where nearly half died—was a stark warning to future pioneers about preparation. Subsequent wagon trains avoided untested shortcuts, left Independence, Missouri promptly in April for spring grass, and made sure to cross western mountains before November snows hit.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence grounded in exact details from the Donner Party crossing."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of the Donner Party disaster (1846–47), explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the Donner Party disaster (1846–47) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Permanent Indian Frontier",
+                "Indian Appropriations Act (1851)",
+                "Reservation",
+                "First Fort Laramie Treaty (1851)",
+                "Annuities",
+                "Assimilation"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
@@ -5503,6 +5725,36 @@
                 "text": "<p>The Mormon migration began in 1846 because fierce eastern persecution convinced new church leader Brigham Young that his followers could only live safely outside US jurisdiction. Hostility toward Mormon communal economics, rapid growth, and polygamy culminated in an Illinois mob murdering founder Joseph Smith at Nauvoo in 1844. Seeing no future in the East, Young resolved to lead the community west across the Rockies to the isolated Great Salt Lake Valley, then part of Mexican territory.</p><p>To prevent the chaos that doomed poorly led wagon trains, Young spent the winter of 1846–47 preparing meticulously at Winter Quarters in Nebraska. He drilled families into disciplined wagon companies under captains of ten, fifty, and a hundred, enforcing strict rest stops and hygiene rules. This careful organisation meant his 1847 Pioneer Band could travel ahead along the Mormon Trail to build river ferries, log water sources, and plant crops so thousands of following families reached Utah safely.</p><p>Consequently, when Mormons settled beside the arid Great Salt Lake from 1847, strong religious authority turned desert survival into lasting success. Young abolished private water rights, organised communal irrigation ditches from mountain streams, allocated farm plots by family size, and launched the Perpetual Emigrating Fund to bring poor European converts west—ensuring Utah thrived even after the 1848 Mexican Cession placed it inside the USA.</p>",
                 "verdict": "AO1/AO2 (8/8 marks). Analytical 3-phase narrative sequencing eastern persecution, Winter Quarters/Pioneer Band preparation, and Salt Lake settlement with explicit causal links."
               }
+            },
+            "examiner_tip": "Paper 2P Q2 (8 marks): Write three chronological stages analysing the Mormon migration in the years 1846–47, using causal link words (\"this led to\", \"as a result\") to show how each step caused the next.",
+            "scaffolding": {
+              "acronym": "Beginning Trigger → Escalation → Outcome (Chronological Causal Chain) • 12 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "At the start, tensions over the Mormon migration in the years 1846–47 began when...",
+                "This led directly to...",
+                "As a result, the crisis reached its climax / concluded when..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This led to",
+                "Consequently",
+                "Triggered by",
+                "As a result",
+                "Meanwhile"
+              ],
+              "vocab_bank": [
+                "Permanent Indian Frontier",
+                "Indian Appropriations Act (1851)",
+                "Reservation",
+                "First Fort Laramie Treaty (1851)",
+                "Annuities",
+                "Assimilation"
+              ],
+              "steps": [
+                "Sequence 3 clear chronological phases in strict order.",
+                "Use explicit causal link phrases between stages so every event drives the next."
+              ]
             }
           }
         ]
@@ -6767,7 +7019,34 @@
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Precise detail (160 to 320 acres, 40 acres of trees, windbreaks) linked clearly to farm viability."
               }
             },
-            "spag_marks": 0
+            "spag_marks": 0,
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the Timber Culture Act (1873) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Pacific Railroad Act (1862)",
+                "Homestead Act (1862)",
+                "Timber Culture Act (1873)",
+                "Sod house",
+                "Barbed wire",
+                "Dry farming"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
+            }
           },
           {
             "tariff": "8 marks",
@@ -8160,7 +8439,34 @@
                 "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Two distinct analytical paragraphs."
               }
             },
-            "spag_marks": 0
+            "spag_marks": 0,
+            "scaffolding": {
+              "acronym": "Two Developed Impact Paragraphs (Immediate + Longer-Term) • 12 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "McCoy for the development of the cattle industry was important first because it immediately led to...",
+                "Secondly, it had lasting significance because it changed..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a result",
+                "Consequently",
+                "Longer term"
+              ],
+              "vocab_bank": [
+                "Texas Longhorn",
+                "Texas fever",
+                "Goodnight-Loving Trail",
+                "Chisholm Trail",
+                "Chuckwagon",
+                "Open range",
+                "Cattle barons"
+              ],
+              "steps": [
+                "Write 2 clear PEEL paragraphs (~95–115w each) focusing strictly on importance/impact rather than retelling the whole event."
+              ]
+            }
           },
           {
             "tariff": "4 marks",
@@ -8195,6 +8501,35 @@
                 "text": "<p>One consequence of Joseph McCoy building 3,000-head stockyards and the Drovers Hotel beside the Kansas Pacific Railroad at Abilene in 1867—just west of the Texas fever quarantine line—was the launch of the Long Drive boom along the Chisholm Trail. By giving Texas ranchers safe rail access to Chicago meatpackers where $4 Longhorns sold for $40, Abilene shipped over 1.5 million cattle east between 1867 and 1872 and sparked the Beef Bonanza.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence grounded in exact figures and rail geography."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of McCoy’s establishment of Abilene as a railhead cow town in 1867, explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of McCoy’s establishment of Abilene as a railhead cow town in 1867 was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Texas Longhorn",
+                "Texas fever",
+                "Goodnight-Loving Trail",
+                "Chisholm Trail",
+                "Chuckwagon",
+                "Open range",
+                "Cattle barons"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           }
         ]
@@ -9518,7 +9853,35 @@
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Specific detail on Abilene gun ordinances, Smith, Hickok, and the 1872 cattle ban clearly linked to cowboy violence."
               }
             },
-            "spag_marks": 0
+            "spag_marks": 0,
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the growth of cow towns such as Abilene in the years 1867–72 was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Hell on Wheels",
+                "Cow towns",
+                "Gun-control ordinances",
+                "Thomas \"Bear River\" Smith",
+                "Wild Bill Hickok",
+                "Pinkerton Detective Agency",
+                "Bass Reeves"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
+            }
           },
           {
             "tariff": "4 marks",
@@ -9554,7 +9917,35 @@
               }
             },
             "spag_marks": 0,
-            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook"
+            "workbook_badge": "Digital Interactive Extension • Not in Printed Workbook",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of increases in federal government influence on law and order in the West by 1876 was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Hell on Wheels",
+                "Cow towns",
+                "Gun-control ordinances",
+                "Thomas \"Bear River\" Smith",
+                "Wild Bill Hickok",
+                "Pinkerton Detective Agency",
+                "Bass Reeves"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
+            }
           },
           {
             "tariff": "8 marks",
@@ -9593,6 +9984,37 @@
                 "text": "<p>Attempts to establish law and order in Abilene began in 1870 because booming autumn cattle drives threatened to destroy the town’s respectability and trade. After anarchic seasons in 1867–69 when thousands of armed Texas cowboys rode off the Chisholm Trail with full wages, Colt revolvers, and lingering Civil War bitterness against Northerners, cow-town saloons erupted in frequent shootings. Determined to curb this chaos, Mayor Joseph McCoy built a stone jail, passed gun-control ordinances banning firearms inside town limits, and hired former New York policeman Thomas \"Bear River\" Smith as town marshal in 1870.</p><p>Smith’s firm, non-lethal policing initially succeeded, as he patrolled unarmed and used his fists rather than gunplay to enforce the firearm ban. However, when Smith was murdered while serving a warrant in November 1870, town leaders panicked that violence would return and shifted toward hiring a feared gunfighter. Consequently, in April 1871 Abilene appointed James Butler \"Wild Bill\" Hickok at $150 a month plus a share of arrest fines.</p><p>Yet relying on a celebrity gunfighter backfired badly. Hickok spent hours gambling in the Alamo Saloon and, during an October 1871 gunfight with Texas gambler Phil Coe, accidentally shot dead his own deputy, Mike Williams. This fatal blunder convinced growing numbers of settled homesteader families, shopkeepers, churches, and temperance groups that cattle-drive profits were not worth constant bloodshed. As a result, taxpaying voters backed a council that dismissed Hickok and banned Texas cattle drives from Abilene in 1872, pushing the cattle trade westward.</p>",
                 "verdict": "AO1/AO2 (8/8 marks). Three linked chronological phases connecting cowboy disorder, Smith’s arrest-ban policing, Hickok’s failure, and demographic voter pressure ending cattle drives."
               }
+            },
+            "examiner_tip": "Paper 2P Q2 (8 marks): Write three chronological stages analysing attempts to establish law and order in Abilene in the years 1870–72, using causal link words (\"this led to\", \"as a result\") to show how each step caused the next.",
+            "scaffolding": {
+              "acronym": "Beginning Trigger → Escalation → Outcome (Chronological Causal Chain) • 12 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "At the start, tensions over attempts to establish law and order in Abilene in the years 1870–72 began when...",
+                "This led directly to...",
+                "As a result, the crisis reached its climax / concluded when..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This led to",
+                "Consequently",
+                "Triggered by",
+                "As a result",
+                "Meanwhile"
+              ],
+              "vocab_bank": [
+                "Hell on Wheels",
+                "Cow towns",
+                "Gun-control ordinances",
+                "Thomas \"Bear River\" Smith",
+                "Wild Bill Hickok",
+                "Pinkerton Detective Agency",
+                "Bass Reeves"
+              ],
+              "steps": [
+                "Sequence 3 clear chronological phases in strict order.",
+                "Use explicit causal link phrases between stages so every event drives the next."
+              ]
             }
           }
         ]
@@ -10974,7 +11396,33 @@
                 "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Strong dual-impact analysis."
               }
             },
-            "spag_marks": 0
+            "spag_marks": 0,
+            "scaffolding": {
+              "acronym": "Two Developed Impact Paragraphs (Immediate + Longer-Term) • 12 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "the Sand Creek Massacre (1864) for relations between the US government and… was important first because it immediately led to...",
+                "Secondly, it had lasting significance because it changed..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a result",
+                "Consequently",
+                "Longer term"
+              ],
+              "vocab_bank": [
+                "Little Crow’s War (1862)",
+                "Sand Creek Massacre (1864)",
+                "Bozeman Trail",
+                "Red Cloud’s War (1866–68)",
+                "Second Fort Laramie Treaty (1868)",
+                "Grant’s Peace Policy (1869)"
+              ],
+              "steps": [
+                "Write 2 clear PEEL paragraphs (~95–115w each) focusing strictly on importance/impact rather than retelling the whole event."
+              ]
+            }
           },
           {
             "tariff": "4 marks",
@@ -11009,6 +11457,34 @@
                 "text": "<p>One consequence of gold prospecting following Lt-Col. George Armstrong Custer’s 1874 military expedition confirming gold in sacred Pahá Sápa (the Black Hills) was an illegal gold rush that shattered the 1868 second Fort Laramie Treaty. Within months thousands of white miners invaded Lakota treaty land, and after Sioux leaders rejected Washington’s $6 million buyout offer, the government ordered all off-reservation bands in by 31 January 1876 or face military attack.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence linking Custer’s 1874 expedition to the 1875–76 ultimatum."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of gold prospecting in 1874 for Indigenous peoples of the Plains, explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of gold prospecting in 1874 for Indigenous peoples of the Plains was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Little Crow’s War (1862)",
+                "Sand Creek Massacre (1864)",
+                "Bozeman Trail",
+                "Red Cloud’s War (1866–68)",
+                "Second Fort Laramie Treaty (1868)",
+                "Grant’s Peace Policy (1869)"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
@@ -11044,6 +11520,34 @@
                 "text": "<p>One consequence of the Timber Culture Act (1873) was that Plains homesteaders could double their holdings from 160 to 320 acres free of charge if they planted 40 acres of trees (later reduced to ten) as windbreaks. Although drought killed millions of saplings and speculators abused claims, larger 320-acre plots made dry farming far more viable for struggling prairie families.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence with concrete factual precision."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of the Timber Culture Act (1873), explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the Timber Culture Act (1873) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Little Crow’s War (1862)",
+                "Sand Creek Massacre (1864)",
+                "Bozeman Trail",
+                "Red Cloud’s War (1866–68)",
+                "Second Fort Laramie Treaty (1868)",
+                "Grant’s Peace Policy (1869)"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
@@ -11079,41 +11583,97 @@
                 "text": "<p>One consequence of Little Crow’s War in Minnesota in 1862—after over 600 settlers and soldiers died in clashes sparked by starvation and withheld annuities—was harsh federal retribution and forced expulsion of the Santee Dakota. Although President Lincoln commuted 265 death sentences, he approved hanging 38 Dakota men at Mankato before surviving families were expelled from Minnesota onto the barren Crow Creek reservation.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence with concrete factual precision grounded in lesson_8."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of Little Crow’s War (1862), explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of Little Crow’s War (1862) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Little Crow’s War (1862)",
+                "Sand Creek Massacre (1864)",
+                "Bozeman Trail",
+                "Red Cloud’s War (1866–68)",
+                "Second Fort Laramie Treaty (1868)",
+                "Grant’s Peace Policy (1869)"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
-            "tariff": "8 marks (2 × 4m)",
-            "marks": 8,
+            "tariff": "4 Marks (5 Mins)",
+            "marks": 4,
             "qCode": "Q1 (Mini-Mock)",
             "type": "4-mark",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
-            "question": "Explain two consequences of the Homestead Act (1862). [8 marks]",
-            "model": "<p>One consequence of the 1862 Homestead Act was a major surge in diverse family settlement that populated the central Great Plains with independent farms. Offering 160 acres of public land for a $10 filing fee to any citizen or intended citizen—including single women, European immigrants, and formerly enslaved African Americans after 1865—the Act settled six million acres in Nebraska and Kansas by 1876, turning open prairie into fenced farm counties.</p><p>A second consequence was widespread land speculation alongside high early failure rates on arid western plots. Because 160 dry acres was too small to support a family and starting a farm still cost nearly $1,000, over half of early homesteaders abandoned their plots before proving up five years’ residence. Consequently, wealthy land speculators and cattlemen exploited dummy claimants to snap up prime riverfront land cheaply.</p>",
+            "question": "Explain one consequence of the Homestead Act (1862). [4 marks]",
+            "model": "<p>One consequence of the 1862 Homestead Act was rapid agricultural settlement across the central Great Plains. Offering 160 acres of public land for a $10 filing fee after five years of farming—open to women, European immigrants, and formerly enslaved African Americans—it settled six million acres in Nebraska and Kansas by 1876. This turned open Indigenous hunting grounds into fenced family farm counties.</p>",
             "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Simple Consequence",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom",
+                "text": "<p>One consequence was that thousands of families moved onto the Great Plains to claim cheap 160-acre farms.</p>",
+                "verdict": "AO1/AO2 Level 1 (1/4). States one generalised consequence without specific detail or causal link."
+              },
               "tier_2m": {
-                "title": "2/8 Simple Statements",
-                "score": "2 / 8 Marks",
+                "title": "2/4 Supported Statement",
+                "score": "2 / 4 Marks",
                 "level": "Level 1 Top",
-                "text": "<p>One consequence of the Homestead Act was that lots of families moved west to claim 160-acre farms on the Plains.</p><p>A second consequence was that many poor settlers could not survive on dry land and gave up their claims.</p>",
-                "verdict": "AO1 (2 marks) • AO2 (0 marks). Two valid general consequences without supporting detail or causal explanation."
+                "text": "<p>One consequence of the 1862 Homestead Act was that families, European immigrants, and freed African Americans filed 160-acre claims for a $10 fee, settling six million acres across Kansas and Nebraska.</p>",
+                "verdict": "AO1/AO2 Level 1–2 (2/4). Accurate factual detail, though the explicit causal link needs sharper explanation."
               },
               "tier_4m": {
-                "title": "4/8 Supported Points",
-                "score": "4 / 8 Marks",
-                "level": "Level 1–2",
-                "text": "<p>One consequence of the 1862 Homestead Act was that families, single women, European immigrants, and formerly enslaved African Americans claimed 160 acres for a $10 fee, settling six million acres in Nebraska and Kansas by 1876.</p><p>A second consequence was that over half of early homesteaders abandoned dry plots before five years, while wealthy land speculators paid dummy claimants to buy prime riverfront land.</p>",
-                "verdict": "AO1 (2 marks) • AO2 (2 marks). Accurate factual detail across two consequences, needing fuller development of why these mattered."
-              },
-              "tier_8m": {
-                "title": "8/8 Grade 9 Exam ★",
-                "score": "8 / 8 Marks",
-                "level": "Two Developed Consequences (4+4m)",
+                "title": "4/4 Developed Consequence ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Full Marks",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One consequence of the 1862 Homestead Act was a major surge in diverse family settlement that populated the central Great Plains with independent farms. Offering 160 acres of public land for a $10 filing fee to any citizen or intended citizen—including single women, European immigrants, and formerly enslaved African Americans after 1865—the Act settled six million acres in Nebraska and Kansas by 1876, turning open prairie into fenced farm counties.</p><p>A second consequence was widespread land speculation alongside high early failure rates on arid western plots. Because 160 dry acres was too small to support a family and starting a farm still cost nearly $1,000, over half of early homesteaders abandoned their plots before proving up five years’ residence. Consequently, wealthy land speculators and cattlemen exploited dummy claimants to snap up prime riverfront land cheaply.</p>",
-                "verdict": "AO1/AO2 (8/8 marks). Two distinct, factually supported consequences grounded in the 1862 Homestead Act."
+                "text": "<p>One consequence of the 1862 Homestead Act was rapid agricultural settlement across the central Great Plains. Offering 160 acres of public land for a $10 filing fee after five years of farming—open to women, European immigrants, and formerly enslaved African Americans—it settled six million acres in Nebraska and Kansas by 1876. This turned open Indigenous hunting grounds into fenced family farm counties.</p>",
+                "verdict": "AO1/AO2 Level 2 (4/4). One clear consequence explained with explicit causal link and precise factual knowledge."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of the Homestead Act (1862), explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the Homestead Act (1862) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Little Crow’s War (1862)",
+                "Sand Creek Massacre (1864)",
+                "Bozeman Trail",
+                "Red Cloud’s War (1866–68)",
+                "Second Fort Laramie Treaty (1868)",
+                "Grant’s Peace Policy (1869)"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           }
         ]
@@ -12374,7 +12934,34 @@
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Precise detail (Singleton, Nicodemus, 40,000 Exodusters, Freedmen’s Relief Association) linked to lasting Black settlement."
               }
             },
-            "spag_marks": 0
+            "spag_marks": 0,
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the Exoduster movement (1879) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "All-metal wind pump",
+                "Winter of 1886–87 (\"Great Die-Up\")",
+                "End of the open range",
+                "Exoduster movement (1879)",
+                "Benjamin \"Pap\" Singleton",
+                "Oklahoma Land Rush (1893)"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
+            }
           },
           {
             "tariff": "8 marks",
@@ -13694,7 +14281,34 @@
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Specific detail on the October 1881 gunfight, Clantons/McLaurys, and Earp’s vendetta ride clearly linked to breakdown of law."
               }
             },
-            "spag_marks": 0
+            "spag_marks": 0,
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the gunfight at the OK Corral (1881) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Billy the Kid",
+                "OK Corral (1881)",
+                "Vendetta ride",
+                "Wyoming Stock Growers Association (WSGA)",
+                "Ella \"Cattle Kate\" Watson",
+                "Johnson County War (1892)"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
+            }
           },
           {
             "tariff": "8 marks",
@@ -15051,7 +15665,32 @@
                 "verdict": "AO1 (2 marks) • AO2 (2 marks). Specific detail on the 7th Cavalry, Hotchkiss cannon, Spotted Elk, and 250–300 deaths linked to the end of resistance."
               }
             },
-            "spag_marks": 0
+            "spag_marks": 0,
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the Wounded Knee Massacre (1890) was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Battle of the Rosebud (1876)",
+                "Ghost Dance",
+                "Spotted Elk (Big Foot)",
+                "Čhaŋkpé Ópi / Wounded Knee Massacre (1890)"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
+            }
           },
           {
             "tariff": "8 marks",
@@ -16437,7 +17076,33 @@
                 "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Strong dual analysis of cultural breakup + territorial loss."
               }
             },
-            "spag_marks": 0
+            "spag_marks": 0,
+            "scaffolding": {
+              "acronym": "Two Developed Impact Paragraphs (Immediate + Longer-Term) • 12 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "the Dawes Act (1887) for Indigenous peoples of the Plains was important first because it immediately led to...",
+                "Secondly, it had lasting significance because it changed..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This mattered because",
+                "As a result",
+                "Consequently",
+                "Longer term"
+              ],
+              "vocab_bank": [
+                "Extermination of the buffalo",
+                "Indian Agency Police",
+                "Courts of Indian Offences",
+                "Carlisle Indian Industrial School",
+                "Dawes Act (1887)",
+                "Surplus land"
+              ],
+              "steps": [
+                "Write 2 clear PEEL paragraphs (~95–115w each) focusing strictly on importance/impact rather than retelling the whole event."
+              ]
+            }
           },
           {
             "tariff": "4 marks",
@@ -16472,6 +17137,34 @@
                 "text": "<p>One consequence of off-reservation boarding schools like Carlisle (from 1879) and the 1883 Courts of Indian Offences was systematic forced assimilation aimed at erasing Indigenous identity. Under Captain Pratt’s slogan \"Kill the Indian in him, and save the man\", staff cut pupils’ braids, assigned English names, and beat anyone speaking Lakota or Cheyenne, while Indian Agency Police and courts outlawed medicine men, vision quests, and the Sun Dance.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence grounded in exact details from lesson_12."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of off-reservation boarding schools and reservation courts in the 1880s for In…, explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of off-reservation boarding schools and reservation courts in the 1880s for In… was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Extermination of the buffalo",
+                "Indian Agency Police",
+                "Courts of Indian Offences",
+                "Carlisle Indian Industrial School",
+                "Dawes Act (1887)",
+                "Surplus land"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
@@ -16507,41 +17200,97 @@
                 "text": "<p>One consequence of the Oklahoma Land Rush on 16 September 1893 was the rapid loss of eight million acres of the Cherokee Outlet inside Indian Territory to white settlement. As 100,000 settlers stampeded across land stripped from Native nations and prepared for allotment, new farms and towns filled the last major unassigned tract—confirming the US Census Bureau’s 1890 verdict that the \"Indian Frontier\" had permanently closed.</p>",
                 "verdict": "AO1/AO2 (4/4 marks). Explains a direct consequence grounded in exact figures and dates from lesson_9."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of the Oklahoma Land Rush of 1893, explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the Oklahoma Land Rush of 1893 was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Extermination of the buffalo",
+                "Indian Agency Police",
+                "Courts of Indian Offences",
+                "Carlisle Indian Industrial School",
+                "Dawes Act (1887)",
+                "Surplus land"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
-            "tariff": "8 marks (2 × 4m)",
-            "marks": 8,
+            "tariff": "4 Marks (5 Mins)",
+            "marks": 4,
             "qCode": "Q1 (Mini-Mock)",
             "type": "4-mark",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
-            "question": "Explain two consequences of the winter of 1886–87 for the cattle industry. [8 marks]",
-            "model": "<p>One consequence of the catastrophic winter of 1886–87 (\"the Great Die-Up\")—in which -55°C blizzards followed summer drought on overstocked pastures—was widespread bankruptcy that ended open-range ranching. With 15% to 50% of northern herds freezing to death piled against barbed-wire drift fences, eastern and British investors pulled their money out and giant speculative cattle companies collapsed.</p><p>A second consequence was a permanent shift to smaller, fenced ranches raising higher-quality pedigree cattle alongside transformed cowboy work. Surviving ranchers enclosed pastures with barbed wire, installed steel windmills, and harvested winter hay for Hereford and Aberdeen Angus stock, turning former trail cowboys into salaried ranch hands who mended fences, mowed hayfields, and patrolled boundaries.</p>",
+            "question": "Explain one consequence of the winter of 1886–87 for the cattle industry. [4 marks]",
+            "model": "<p>One consequence of the harsh winter of 1886–87 was widespread bankruptcy that ended open-range ranching across the Plains. After summer drought overgrazed pastures, minus 55°C blizzards killed 15% to 50% of northern herds against drift fences. As a result, British and eastern investors withdrew capital and cattle barons collapsed, forcing survivors onto smaller fenced ranches growing winter hay.</p>",
             "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Simple Consequence",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom",
+                "text": "<p>One consequence was that millions of cattle froze to death, ruining large open-range ranching companies.</p>",
+                "verdict": "AO1/AO2 Level 1 (1/4). States one generalised consequence without specific detail or causal link."
+              },
               "tier_2m": {
-                "title": "2/8 Simple Statements",
-                "score": "2 / 8 Marks",
+                "title": "2/4 Supported Statement",
+                "score": "2 / 4 Marks",
                 "level": "Level 1 Top",
-                "text": "<p>One consequence of the winter of 1886–87 was that huge numbers of cattle died and the open range ended.</p><p>A second consequence was that surviving ranchers fenced smaller ranches and cowboys did different work.</p>",
-                "verdict": "AO1 (2 marks) • AO2 (0 marks). Two simple general statements without supporting historical detail."
+                "text": "<p>One consequence of the 1886–87 winter blizzards was that 15% to 50% of northern herds perished in the Great Die-Up, bankrupting British and eastern investors and ending open-range ranching.</p>",
+                "verdict": "AO1/AO2 Level 1–2 (2/4). Accurate factual detail, though the explicit causal link needs sharper explanation."
               },
               "tier_4m": {
-                "title": "4/8 Supported Points",
-                "score": "4 / 8 Marks",
-                "level": "Level 1–2",
-                "text": "<p>One consequence of the winter of 1886–87 was that -55°C blizzards killed 15% to 50% of northern herds in the Great Die-Up, bankrupting cattle barons and ending the open range.</p><p>A second consequence was that surviving ranchers fenced smaller pastures with barbed wire, built steel windmills, and raised Hereford and Aberdeen Angus cattle while cowboys mended fences.</p>",
-                "verdict": "AO1 (2 marks) • AO2 (2 marks). Accurate factual detail across two consequences, needing fuller causal explanation."
-              },
-              "tier_8m": {
-                "title": "8/8 Grade 9 Exam ★",
-                "score": "8 / 8 Marks",
-                "level": "Two Developed Consequences (4+4m)",
+                "title": "4/4 Developed Consequence ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Full Marks",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One consequence of the catastrophic winter of 1886–87 (\"the Great Die-Up\")—in which -55°C blizzards followed summer drought on overstocked pastures—was widespread bankruptcy that ended open-range ranching. With 15% to 50% of northern herds freezing to death piled against barbed-wire drift fences, eastern and British investors pulled their money out and giant speculative cattle companies collapsed.</p><p>A second consequence was a permanent shift to smaller, fenced ranches raising higher-quality pedigree cattle alongside transformed cowboy work. Surviving ranchers enclosed pastures with barbed wire, installed steel windmills, and harvested winter hay for Hereford and Aberdeen Angus stock, turning former trail cowboys into salaried ranch hands who mended fences, mowed hayfields, and patrolled boundaries.</p>",
-                "verdict": "AO1/AO2 (8/8 marks). Two distinct, factually supported consequences grounded in lesson_9."
+                "text": "<p>One consequence of the harsh winter of 1886–87 was widespread bankruptcy that ended open-range ranching across the Plains. After summer drought overgrazed pastures, minus 55°C blizzards killed 15% to 50% of northern herds against drift fences. As a result, British and eastern investors withdrew capital and cattle barons collapsed, forcing survivors onto smaller fenced ranches growing winter hay.</p>",
+                "verdict": "AO1/AO2 Level 2 (4/4). One clear consequence explained with explicit causal link and precise factual knowledge."
               }
+            },
+            "examiner_tip": "Paper 2P Q1 (4 marks): Develop ONE clear outcome AFTER and AS A RESULT of the winter of 1886–87 for the cattle industry, explaining the causal link (\"this meant that...\") with exact historical detail (around 50–70 words).",
+            "scaffolding": {
+              "acronym": "1 Clear Outcome AFTER + Causal Link + Specific Fact • 5 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the winter of 1886–87 for the cattle industry was that...",
+                "Specifically, ... This meant that / As a result, ..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This meant that",
+                "As a result",
+                "Consequently",
+                "For example"
+              ],
+              "vocab_bank": [
+                "Extermination of the buffalo",
+                "Indian Agency Police",
+                "Courts of Indian Offences",
+                "Carlisle Indian Industrial School",
+                "Dawes Act (1887)",
+                "Surplus land"
+              ],
+              "steps": [
+                "Identify one specific consequence occurring AFTER the event.",
+                "Support it with exact facts and show how it led to wider impact (50–70 words)."
+              ]
             }
           },
           {
@@ -16581,6 +17330,36 @@
                 "text": "<p>The Johnson County War grew out of bitter range conflict in Wyoming after the 1886–87 Great Die-Up left cattle barons in the Wyoming Stock Growers Association (WSGA) desperate to protect grazing and profits. Blaming Johnson County smallholders for cattle rustling while local juries refused to convict, cattlemen lynched independent homesteaders Ella \"Cattle Kate\" Watson and Jim Averell without trial in July 1889. Instead of intimidating settlers, this murder led Buffalo’s small ranchers to form a rival association and announce an early spring 1892 roundup. As a result, WSGA barons raised a $100,000 war chest and hired twenty-two Texas gunmen at $5 a day plus a $50 kill bonus, armed with a seventy-name death list.</p><p>In April 1892, fifty WSGA \"Invaders\" travelled north from Cheyenne aboard a secret Union Pacific train, cutting telegraph wires along the route. However, their surprise attack stalled at the KC Ranch on 9 April when small rancher Nate Champion and Nick Ray held off all fifty gunmen all day inside a splintered cabin before being burned out and shot dead. This crucial delay allowed a passing rider to gallop ahead and warn Buffalo.</p><p>Consequently, Sheriff Red Angus rapidly raised a 300-man citizen posse that trapped the Invaders inside the TA Ranch until Wyoming politicians persuaded President Benjamin Harrison to send the US Cavalry to rescue them. Although WSGA lawyers moved the murder trial to Cheyenne, bribed Texas witnesses to leave, and dragged out proceedings until Johnson County ran out of money so all Invaders walked free, public outrage over Watson and Champion broke the cattle barons’ political grip by 1895.</p>",
                 "verdict": "AO1/AO2 (8/8 marks). Three linked chronological phases connecting post-1887 range tension, KC Ranch/TA Ranch siege, and the bought acquittals that ruined WSGA authority."
               }
+            },
+            "examiner_tip": "Paper 2P Q2 (8 marks): Write three chronological stages analysing the Johnson County War in 1892, using causal link words (\"this led to\", \"as a result\") to show how each step caused the next.",
+            "scaffolding": {
+              "acronym": "Beginning Trigger → Escalation → Outcome (Chronological Causal Chain) • 12 mins",
+              "button_label": "Sentence Starters & Word Bank",
+              "sentence_starters": [
+                "At the start, tensions over the Johnson County War in 1892 began when...",
+                "This led directly to...",
+                "As a result, the crisis reached its climax / concluded when..."
+              ],
+              "connectives_label": "Key Exam Connectives",
+              "connectives_bank": [
+                "This led to",
+                "Consequently",
+                "Triggered by",
+                "As a result",
+                "Meanwhile"
+              ],
+              "vocab_bank": [
+                "Extermination of the buffalo",
+                "Indian Agency Police",
+                "Courts of Indian Offences",
+                "Carlisle Indian Industrial School",
+                "Dawes Act (1887)",
+                "Surplus land"
+              ],
+              "steps": [
+                "Sequence 3 clear chronological phases in strict order.",
+                "Use explicit causal link phrases between stages so every event drives the next."
+              ]
             }
           }
         ]

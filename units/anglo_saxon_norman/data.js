@@ -1198,7 +1198,7 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 3 (KT1 Booklet)",
-            "question": "1(a)/(b). Describe two features of Anglo-Saxon burhs around c1060. [4 marks]",
+            "question": "1(a) Describe one feature of Anglo-Saxon burhs around c1060. [2 marks] 1(b) Describe one feature of Anglo-Saxon burhs around c1060. [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Keep each feature sharp: 1m identifying a valid feature + 1m specific factual support.",
             "model": "<p>One feature of Anglo-Saxon burhs was their strong defensive fortification. Fortified towns such as London, York, and Winchester housed roughly ten per cent of England’s population so local people could shelter safely behind defensive walls during raids.</p><p>A second feature was their role as centres of trade and royal minting. Goods like cloth, wine, salt, and iron were traded in burh markets, while sixty royal mints struck silver pennies.</p>",
@@ -2560,7 +2560,7 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (KT1 Booklet)",
-            "question": "1(a)/(b). Describe two features of the power of the House of Godwin by 1065. [4 marks]",
+            "question": "1(a) Describe one feature of the power of the House of Godwin by 1065. [2 marks] 1(b) Describe one feature of the power of the House of Godwin by 1065. [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Keep each feature sharp: 1m identifying a valid feature + 1m specific factual support.",
             "model": "<p>One feature of Godwin power was immense landed wealth across England’s earldoms. By 1060, Harold held Wessex while Tostig, Gyrth, and Leofwine governed Northumbria, East Anglia, and the south-east Midlands, yielding £7,500 yearly compared with King Edward’s £6,000.</p><p>A second feature was military prestige and royal marriage ties. Queen Edith married Edward the Confessor, and Harold’s 1063 victory over Welsh prince Gruffudd ap Llywelyn earned him the title sub-regulus.</p>",
@@ -3922,7 +3922,7 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 7 (KT1 Booklet)",
-            "question": "1(a)/(b). Describe two features of Harald Hardrada’s claim and invasion of England in 1066. [4 marks]",
+            "question": "1(a) Describe one feature of Harald Hardrada’s claim and invasion of England in 1066. [2 marks] 1(b) Describe one feature of Harald Hardrada’s claim and invasion of England in 1066. [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Keep each feature sharp: 1m identifying a valid feature + 1m specific factual support.",
             "model": "<p>One feature was Hardrada’s claim rooted in a Scandinavian treaty. As King of Norway, he claimed England through a 1038 agreement between Magnus and Harthacnut that if either died childless, the other would inherit.</p><p>A second feature was his northern amphibious invasion alongside exiled Tostig. Sailing 300 warships with 9,000 warriors up the Humber and Ouse, Hardrada won Gate Fulford before dying at Stamford Bridge.</p>",
@@ -5284,7 +5284,7 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (KT1 Booklet)",
-            "question": "1(a)/(b). Describe two features of William of Normandy’s campaign leading to the submission of the earls in 1066. [4 marks]",
+            "question": "1(a) Describe one feature of William of Normandy’s campaign leading to the submission of the earls in 1066. [2 marks] 1(b) Describe one feature of William of Normandy’s campaign leading to the submission of the earls in 1066. [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Keep each feature sharp: 1m identifying a valid feature + 1m specific factual support.",
             "model": "<p>One feature of William’s campaign to force submission was seizing southern ports and the royal treasury before approaching the city. William punished Romney, took Dover and Canterbury, and secured England’s royal treasury at Winchester.</p><p>A second feature was encircling London to force surrender without storming London Bridge. Burning Southwark, crossing the Thames at Wallingford, and ravaging north to Berkhamsted cut food supplies until Edgar Aethling, Edwin, Morcar, and Ealdred submitted.</p>",
@@ -5399,7 +5399,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT1 Exam Workout (p. 13)",
             "workbook_source": "capstone",
-            "question": "Describe two features of the power of the House of Godwin by 1065. [4 marks]",
+            "question": "1(a) Describe one feature of the power of the House of Godwin by 1065. [2 marks] 1(b) Describe one feature of the power of the House of Godwin by 1065. [2 marks]",
             "model": "<p>One feature of Godwin power was immense landed wealth across key earldoms. By 1060, Harold held Wessex while Tostig, Gyrth, and Leofwine governed Northumbria, East Anglia, and the south-east Midlands, earning £7,500 yearly against King Edward’s £6,000.</p><p>A second feature was military prestige and royal marriage ties. Harold’s sister Edith was Queen, and his 1063 victory over Welsh prince Gruffudd ap Llywelyn earned him the title sub-regulus.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -5427,7 +5427,8 @@ export default {
                 "text": "<p>One feature of Godwin power was immense landed wealth across key earldoms. By 1060, Harold held Wessex while Tostig, Gyrth, and Leofwine governed Northumbria, East Anglia, and the south-east Midlands, earning £7,500 yearly against King Edward’s £6,000.</p><p>A second feature was military prestige and royal marriage ties. Harold’s sister Edith was Queen, and his 1063 victory over Welsh prince Gruffudd ap Llywelyn earned him the title sub-regulus.</p>",
                 "verdict": "AO1 (4/4 marks) — Two distinct features, each backed by exact Anglo-Saxon names, dates, and figures."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of the power of the House of Godwin by 1065. plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "4 marks",
@@ -5437,7 +5438,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT1 Exam Workout (p. 13)",
             "workbook_source": "capstone",
-            "question": "Describe two features of the Battle of Stamford Bridge (1066). [4 marks]",
+            "question": "1(a) Describe one feature of the Battle of Stamford Bridge (1066). [2 marks] 1(b) Describe one feature of the Battle of Stamford Bridge (1066). [2 marks]",
             "model": "<p>One feature of Stamford Bridge was Harold’s surprise forced march. Covering 185 miles from London to Yorkshire in five days, he caught Hardrada and Tostig lightly armed at the River Derwent without their heavy chainmail shirts.</p><p>A second feature was the destruction of the Viking force at steep English cost. Hardrada and Tostig were slain, barely 24 ships sailed home, yet scores of elite housecarls fell.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -5465,7 +5466,8 @@ export default {
                 "text": "<p>One feature of Stamford Bridge was Harold’s surprise forced march. Covering 185 miles from London to Yorkshire in five days, he caught Hardrada and Tostig lightly armed at the River Derwent without their heavy chainmail shirts.</p><p>A second feature was the destruction of the Viking force at steep English cost. Hardrada and Tostig were slain, barely 24 ships sailed home, yet scores of elite housecarls fell.</p>",
                 "verdict": "AO1 (4/4 marks) — Two distinct features, each backed by crisp factual precision from 25 September 1066."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of the Battle of Stamford Bridge (1066). plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "4 marks",
@@ -5475,7 +5477,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
-            "question": "Describe two features of the role of the Witan in Anglo-Saxon England. [4 marks]",
+            "question": "1(a) Describe one feature of the role of the Witan in Anglo-Saxon England. [2 marks] 1(b) Describe one feature of the role of the Witan in Anglo-Saxon England. [2 marks]",
             "model": "<p>One feature of the Witan was advising the king on war, rebellion, and royal succession. Composed of leading earls, archbishops, and bishops, it could not force a king’s hand, yet wise rulers needed its consent so nobles obeyed orders.</p><p>A second feature was electing a new king when crisis loomed. When Edward died childless, the Witan passed over fourteen-year-old Edgar Aethling and crowned Harold Godwinson on 6 January 1066.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -5503,7 +5505,8 @@ export default {
                 "text": "<p>One feature of the Witan was advising the king on war, rebellion, and royal succession. Composed of leading earls, archbishops, and bishops, it could not force a king’s hand, yet wise rulers needed its consent so nobles obeyed orders.</p><p>A second feature was electing a new king when crisis loomed. When Edward died childless, the Witan passed over fourteen-year-old Edgar Aethling and crowned Harold Godwinson on 6 January 1066.</p>",
                 "verdict": "AO1 (4/4 marks) — Two distinct features, each backed by exact Anglo-Saxon constitutional detail."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of the role of the Witan in Anglo-Saxon England. plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "12 marks",
@@ -5553,7 +5556,8 @@ export default {
                 "text": "<p>First, Duke William’s tactical leadership explained why William of Normandy won the Battle of Hastings on 14 October 1066. After fortifying Pevensey and burning Sussex manors to provoke Harold, William rescued midday panic when his Breton left wing fled by pushing back his iron nasal helmet to prove he lived. In the afternoon, he ordered two deliberate feigned retreats, luring fyrdmen off Senlac ridge while high-angled arrows forced defenders to raise their shields. Consequently, William’s composure and cunning tactics shattered the shield wall, explaining why he won the Battle of Hastings on 14 October 1066.</p><p>Second, superior Norman troops and military equipment also help explain why William of Normandy won the Battle of Hastings on 14 October 1066. Although Harold’s 7,000 infantry fought bravely behind overlapping limewood shields with two-handed Danish axes, the English fielded almost no archers and zero cavalry. By contrast, William deployed archers, armoured infantry, and 2,000 knights riding stallions with deep saddles, stirrups, and couched lances capable of wheeling rapidly against scattered pursuers. Therefore, Norman combined-arms strength outmatched Harold’s infantry and secured victory on 14 October 1066.</p><p>Finally, English exhaustion and Harold’s rushed command explain why William of Normandy won the Battle of Hastings on 14 October 1066. Marching 190 miles back from Stamford Bridge, Harold paused barely five days in London, rejecting Gyrth’s advice to wait for archers and fresh levies while leaving northern troops behind. As a result, fighting under-strength until Gyrth, Leofwine, and Harold fell at dusk doomed English resistance on 14 October 1066.</p>",
                 "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs covering distinct causes with exact 1066 evidence and clear bookend links."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B 12-Mark Causation: Write three focused causal paragraphs on William of Normandy won the Battle of Hastings (1066) (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -6821,7 +6825,7 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 3 (KT2 Booklet)",
-            "question": "1(a)/(b). Describe two features of the Marcher earldoms created by William I. [4 marks]",
+            "question": "1(a) Describe one feature of the Marcher earldoms created by William I. [2 marks] 1(b) Describe one feature of the Marcher earldoms created by William I. [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Keep each feature sharp: 1m identifying a valid feature + 1m specific factual support.",
             "model": "<p>One feature of the Marcher earldoms was their compact position along the Welsh borderlands. Centred on Hereford, Shrewsbury, and Chester under trusted companions William FitzOsbern, Roger de Montgomery, and Hugh d’Avranches, each earl held every hide as sole lord.</p><p>A second feature was sweeping legal and military autonomy. Marcher earls paid no geld tax so revenues funded border troops, ran their own courts, and built castles without royal licence.</p>",
@@ -8176,7 +8180,7 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (KT2 Booklet)",
-            "question": "1(a)/(b). Describe two features of Hereward the Wake’s rebellion at Ely in 1070–71. [4 marks]",
+            "question": "1(a) Describe one feature of Hereward the Wake’s rebellion at Ely in 1070–71. [2 marks] 1(b) Describe one feature of Hereward the Wake’s rebellion at Ely in 1070–71. [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Keep each feature sharp: 1m identifying a valid feature + 1m specific factual support.",
             "model": "<p>One feature was guerrilla resistance from the marshy Isle of Ely. Dispossessed Lincolnshire thegn Hereward was joined by Earl Morcar, sinking William’s wooden siege causeways in the peat Fens across 1070–71.</p><p>A second feature was brief Danish aid followed by monastic betrayal. Hereward and King Sweyn’s Danes raided Peterborough Abbey against Norman Abbot Turold before Sweyn took William’s silver, and Ely’s monks showed Normans secret marsh paths.</p>",
@@ -9542,7 +9546,7 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 7 (KT2 Booklet)",
-            "question": "1(a)/(b). Describe two features of the Harrying of the North (1069–70). [4 marks]",
+            "question": "1(a) Describe one feature of the Harrying of the North (1069–70). [2 marks] 1(b) Describe one feature of the Harrying of the North (1069–70). [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Keep each feature sharp: 1m identifying a valid feature + 1m specific factual support.",
             "model": "<p>One feature was systematic winter destruction from the Humber to the Tees in 1069–70. Norman bands burned villages and grain barns, smashed farm tools, slaughtered plough-oxen, and destroyed spring seed-corn to deny rebels food.</p><p>A second feature was severe famine and long-term devastation. Orderic Vitalis estimated over 100,000 starved, and in 1086 Domesday Book still recorded roughly sixty per cent of Yorkshire holdings as uncultivated wasta.</p>",
@@ -10894,7 +10898,7 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (KT2 Booklet)",
-            "question": "1(a)/(b). Describe two features of the defeat of the Revolt of the Earls in 1075. [4 marks]",
+            "question": "1(a) Describe one feature of the defeat of the Revolt of the Earls in 1075. [2 marks] 1(b) Describe one feature of the defeat of the Revolt of the Earls in 1075. [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Keep each feature sharp: 1m identifying a valid feature + 1m specific factual support.",
             "model": "<p>One feature was decisive coordination by Regent Archbishop Lanfranc without King William needing to leave Normandy. Alerted by Earl Waltheof’s confession, Lanfranc excommunicated Roger de Breteuil and directed garrisons to contain both earls separately.</p><p>A second feature was active military support from Anglo-Saxon leaders and fyrd troops. English Bishop Wulfstan of Worcester and Abbot Aethelwig helped Sheriff Urse block the River Severn bridges in Herefordshire while Bishop Odo besieged Countess Emma in Norwich Castle.</p>",
@@ -11009,7 +11013,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT2 Exam Workout (p. 13)",
             "workbook_source": "capstone",
-            "question": "Describe two features of motte-and-bailey castles in Norman England. [4 marks]",
+            "question": "1(a) Describe one feature of motte-and-bailey castles in Norman England. [2 marks] 1(b) Describe one feature of motte-and-bailey castles in Norman England. [2 marks]",
             "model": "<p>One feature of motte-and-bailey castles was their rapid twin-part design. Conscripted villagers dug a ditch and piled a five-to-ten-metre motte topped by a timber keep, connected by a removable bridge to a fenced bailey holding barracks and stables.</p><p>A second feature was strategic siting to dominate towns. Unlike communal burhs, castles cleared 166 houses in Lincoln and 113 in Norwich so thirty mounted knights could patrol twenty miles.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -11037,7 +11041,8 @@ export default {
                 "text": "<p>One feature of motte-and-bailey castles was their rapid twin-part design. Conscripted villagers dug a ditch and piled a five-to-ten-metre motte topped by a timber keep, connected by a removable bridge to a fenced bailey holding barracks and stables.</p><p>A second feature was strategic siting to dominate towns. Unlike communal burhs, castles cleared 166 houses in Lincoln and 113 in Norwich so thirty mounted knights could patrol twenty miles.</p>",
                 "verdict": "AO1 (4/4 marks) — Two distinct features, each backed by crisp factual precision."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of motte-and-bailey castles in Norman England. plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "4 marks",
@@ -11047,7 +11052,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT2 Exam Workout (p. 13)",
             "workbook_source": "capstone",
-            "question": "Describe two features of Hereward the Wake’s rebellion at Ely (1070–71). [4 marks]",
+            "question": "1(a) Describe one feature of Hereward the Wake’s rebellion at Ely (1070–71). [2 marks] 1(b) Describe one feature of Hereward the Wake’s rebellion at Ely (1070–71). [2 marks]",
             "model": "<p>One feature of the Ely rebellion was Fenland guerrilla resistance. Dispossessed Lincolnshire thegn Hereward joined Danish raiders to sack Peterborough Abbey against incoming Abbot Turold, then held the marshy Isle of Ely alongside Earl Morcar.</p><p>A second feature was defeat once Danish aid ended. After King Sweyn accepted peace and sailed home, Ely’s monks showed William secret marsh paths after siege causeways sank, leaving Morcar jailed for life.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -11075,7 +11080,8 @@ export default {
                 "text": "<p>One feature of the Ely rebellion was Fenland guerrilla resistance. Dispossessed Lincolnshire thegn Hereward joined Danish raiders to sack Peterborough Abbey against incoming Abbot Turold, then held the marshy Isle of Ely alongside Earl Morcar.</p><p>A second feature was defeat once Danish aid ended. After King Sweyn accepted peace and sailed home, Ely’s monks showed William secret marsh paths after siege causeways sank, leaving Morcar jailed for life.</p>",
                 "verdict": "AO1 (4/4 marks) — Two distinct features, each backed by exact 1070–71 names and events."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of Hereward the Wake’s rebellion at Ely (1070–71). plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "4 marks",
@@ -11085,7 +11091,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
-            "question": "Describe two features of the Marcher earldoms created by William I. [4 marks]",
+            "question": "1(a) Describe one feature of the Marcher earldoms created by William I. [2 marks] 1(b) Describe one feature of the Marcher earldoms created by William I. [2 marks]",
             "model": "<p>One feature of the Marcher earldoms—Chester, Shrewsbury, and Hereford—was their compact border location granted to trusted companions Hugh d’Avranches, Roger de Montgomery, and William FitzOsbern to block Welsh raids and anchor western shires.</p><p>A second feature was their exceptional military and tax autonomy. Marcher earls controlled their own sheriffs and shire courts, paid zero royal geld tax so revenues funded defence, and could build castles without seeking prior royal permission.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -11113,7 +11119,8 @@ export default {
                 "text": "<p>One feature of the Marcher earldoms—Chester, Shrewsbury, and Hereford—was their compact border location granted to trusted companions Hugh d’Avranches, Roger de Montgomery, and William FitzOsbern to block Welsh raids and anchor western shires.</p><p>A second feature was their exceptional military and tax autonomy. Marcher earls controlled their own sheriffs and shire courts, paid zero royal geld tax so revenues funded defence, and could build castles without seeking prior royal permission.</p>",
                 "verdict": "AO1 (4/4 marks) — Two distinct features, each backed by exact post-1066 names and powers."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of the Marcher earldoms created by William I. plus one specific historical fact (around 55–70 words total)."
           }
         ]
       },
@@ -12372,7 +12379,7 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 3 (KT3 Booklet)",
-            "question": "1(a)/(b). Describe two features of feudal knight service in Norman England. [4 marks]",
+            "question": "1(a) Describe one feature of feudal knight service in Norman England. [2 marks] 1(b) Describe one feature of feudal knight service in Norman England. [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Keep each feature sharp: 1m identifying a valid feature + 1m specific factual support.",
             "model": "<p>One feature of knight service was the fixed military quota owed by tenants-in-chief. Roughly 190 barons and abbots sub-let manors to supply around 5,000 knights equipped at personal cost with warhorses, chainmail hauberks, helms, and lances.</p><p>A second feature was forty days of unpaid annual duty. After kneeling in homage, knights owed forty days of campaign or castle-guard service each year, facing instant forfeiture for breaking their oath.</p>",
@@ -13732,7 +13739,7 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (KT3 Booklet)",
-            "question": "1(a)/(b). Describe two features of Lanfranc’s reforms of the English Church after 1070. [4 marks]",
+            "question": "1(a) Describe one feature of Lanfranc’s reforms of the English Church after 1070. [2 marks] 1(b) Describe one feature of Lanfranc’s reforms of the English Church after 1070. [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Keep each feature sharp: 1m identifying a valid feature + 1m specific factual support.",
             "model": "<p>One feature of Lanfranc’s reforms was enforcing continental hierarchy and discipline. Replacing Stigand in 1070, Lanfranc asserted Canterbury’s primacy over York, banned simony, nepotism, and new clerical marriages, and appointed archdeacons beneath bishops.</p><p>A second feature was reorganising bishoprics and courts. The 1075 Council of London moved rural sees to fortified cities like Lincoln and Old Sarum, while 1076 reforms created separate Church courts.</p>",
@@ -15096,7 +15103,7 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 7 (KT3 Booklet)",
-            "question": "1(a)/(b). Describe two features of the Forest laws under William I. [4 marks]",
+            "question": "1(a) Describe one feature of the Forest laws under William I. [2 marks] 1(b) Describe one feature of the Forest laws under William I. [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Keep each feature sharp: 1m identifying a valid feature + 1m specific factual support.",
             "model": "<p>One feature of the Forest laws was strict protection of venison and vert across areas like Hampshire’s New Forest, created around 1079 by clearing thirty settlements. Villagers could not hunt deer or boar, carry bows, fell timber, or keep unclipped hunting dogs.</p><p>A second feature was brutal punishments and royal fines. Enforced by special royal foresters, killing a stag brought blinding or castration, while Forest fines and licences enriched Winchester’s treasury.</p>",
@@ -16458,7 +16465,7 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (KT3 Booklet)",
-            "question": "1(a)/(b). Describe two features of Robert’s revolt against William I in Normandy (1077–80). [4 marks]",
+            "question": "1(a) Describe one feature of Robert’s revolt against William I in Normandy (1077–80). [2 marks] 1(b) Describe one feature of Robert’s revolt against William I in Normandy (1077–80). [2 marks]",
             "prompt": "Identify Feature 1 (1m) + supporting historical detail (1m); then identify Feature 2 (1m) + supporting historical detail (1m).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). Keep each feature sharp: 1m identifying a valid feature + 1m specific factual support.",
             "model": "<p>One feature was Robert’s anger over being denied power, sparked at L’Aigle in 1077. Recognised as Normandy’s heir yet given zero castles or income, he rebelled after William Rufus and Henry dumped foul water on him.</p><p>A second feature was French support and battle at Gerberoy in 1079. Sheltered by King Philip I and funded by Queen Matilda, Robert wounded and unhorsed William before peace in 1080.</p>",
@@ -16573,7 +16580,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT3 Exam Workout (p. 13)",
             "workbook_source": "capstone",
-            "question": "Describe two features of feudal knight service in Norman England. [4 marks]",
+            "question": "1(a) Describe one feature of feudal knight service in Norman England. [2 marks] 1(b) Describe one feature of feudal knight service in Norman England. [2 marks]",
             "model": "<p>One feature of knight service was fixed quotas owed by tenants-in-chief. Roughly 190 barons and abbots sub-let manors to supply around 5,000 knights equipped at personal expense with warhorses, chainmail hauberks, helms, and lances.</p><p>A second feature was forty days of unpaid annual duty. After kneeling in homage, knights served forty days on campaign or castle guard each year, risking forfeiture if they failed.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -16601,7 +16608,8 @@ export default {
                 "text": "<p>One feature of knight service was fixed quotas owed by tenants-in-chief. Roughly 190 barons and abbots sub-let manors to supply around 5,000 knights equipped at personal expense with warhorses, chainmail hauberks, helms, and lances.</p><p>A second feature was forty days of unpaid annual duty. After kneeling in homage, knights served forty days on campaign or castle guard each year, risking forfeiture if they failed.</p>",
                 "verdict": "AO1 (4/4 marks) — Two distinct features, each backed by crisp feudal precision."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of feudal knight service in Norman England. plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "4 marks",
@@ -16611,7 +16619,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT3 Exam Workout (p. 13)",
             "workbook_source": "capstone",
-            "question": "Describe two features of the career of Bishop Odo in Norman England. [4 marks]",
+            "question": "1(a) Describe one feature of the career of Bishop Odo in Norman England. [2 marks] 1(b) Describe one feature of the career of Bishop Odo in Norman England. [2 marks]",
             "model": "<p>One feature of Odo’s career was immense wealth and patronage. After supplying 100 ships for 1066, William’s half-brother became Earl of Kent across twenty-two shires, earning over £3,000 yearly and commissioning the Bayeux Tapestry, though Lanfranc forced him at Penenden Heath in 1076 to return Canterbury estates.</p><p>A second feature was his 1082 arrest for recruiting royal knights without permission and his 1088 banishment after leading rebellion against William Rufus.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -16639,7 +16647,8 @@ export default {
                 "text": "<p>One feature of Odo’s career was immense wealth and patronage. After supplying 100 ships for 1066, William’s half-brother became Earl of Kent across twenty-two shires, earning over £3,000 yearly and commissioning the Bayeux Tapestry, though Lanfranc forced him at Penenden Heath in 1076 to return Canterbury estates.</p><p>A second feature was his 1082 arrest for recruiting royal knights without permission and his 1088 banishment after leading rebellion against William Rufus.</p>",
                 "verdict": "AO1 (4/4 marks) — Two distinct features, each backed by exact names, dates, and events."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of the career of Bishop Odo in Norman England. plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "4 marks",
@@ -16649,7 +16658,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
-            "question": "Describe two features of Norman aristocratic culture and language after 1066. [4 marks]",
+            "question": "1(a) Describe one feature of Norman aristocratic culture and language after 1066. [2 marks] 1(b) Describe one feature of Norman aristocratic culture and language after 1066. [2 marks]",
             "model": "<p>One feature of Norman aristocratic culture was chivalric display paired with pious penance. Barons flaunted stone keeps, falconry, deer hunting, and primogeniture keeping fiefs undivided, while ransoming noble captives and founding penance churches for battlefield sins.</p><p>A second feature was linguistic separation. After 1070, Latin replaced Old English in writs and Church courts while Anglo-Norman French ruled castles, pushing English into an unwritten peasant tongue.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -16677,7 +16686,8 @@ export default {
                 "text": "<p>One feature of Norman aristocratic culture was chivalric display paired with pious penance. Barons flaunted stone keeps, falconry, deer hunting, and primogeniture keeping fiefs undivided, while ransoming noble captives and founding penance churches for battlefield sins.</p><p>A second feature was linguistic separation. After 1070, Latin replaced Old English in writs and Church courts while Anglo-Norman French ruled castles, pushing English into an unwritten peasant tongue.</p>",
                 "verdict": "AO1 (4/4 marks) — Two distinct, factually supported features from post-1066 aristocratic life."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of Norman aristocratic culture and language after 1066. plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "12 marks",
@@ -16727,7 +16737,8 @@ export default {
                 "text": "<p>First, William I’s refusal to share power explains why relations between King William I and his eldest son Robert Curthose broke down between 1077 and 1080. Although barons had sworn oaths naming Robert Curthose (‘Short-Boots’) heir to Normandy, William gave him zero castles or independent income, snapping that he would not undress before bedtime. Keeping an erratic, generous eldest son dependent on handouts humiliated Robert before young nobles. Consequently, William’s tight grip on authority poisoned trust, explaining why relations between William and Robert Curthose broke down between 1077 and 1080.</p><p>Second, sibling rivalry sparked open conflict in 1077 and explains why relations between King William I and Robert Curthose broke down between 1077 and 1080. At L’Aigle in 1077, younger brothers William Rufus and Henry dumped foul water onto Robert, humiliating him publicly. When William refused to punish his younger sons harshly enough, insulted Robert abandoned court and launched open revolt in Normandy across 1077–80. Therefore, the L’Aigle prank and William’s perceived favouritism turned simmering tension into armed rebellion between 1077 and 1080.</p><p>Finally, French royal backing and Queen Matilda’s secret support widened the breach, showing why relations between King William I and Robert Curthose broke down between 1077 and 1080. Sheltered at Gerberoy by rival King Philip I of France and secretly funded by Matilda, Robert faced William in January 1079 and wounded and unhorsed his own father before Matilda mediated peace in 1080. As a result, foreign intervention and maternal division deepened the feud between 1077 and 1080.</p>",
                 "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise 1077–80 evidence with unmistakable bookend links."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B 12-Mark Causation: Write three focused causal paragraphs on relations between King William I and his son Robert broke down between 1077… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },

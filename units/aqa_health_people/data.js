@@ -16505,7 +16505,46 @@ const unitData = {
               "text": "<p>One major similarity between medieval urban public health and industrial public health before 1875 lay in <strong>overcrowded slums, sewage-polluted wells, and false miasma beliefs</strong>. In both cramped medieval towns (London, York) and Victorian factory cities (Manchester, 1854 Soho), rapid growth overwhelmed drains so cesspits seeped straight into drinking wells. Both eras lacked accepted Germ Theory and blamed foul smells (<em>miasma</em>)—seen in Edward III’s 1349 writ, Edwin Chadwick’s 1842 Sanitary Report, and the Board of Health rejecting John Snow’s 1854 proof.</p><p>A second clear similarity was <strong>weak national enforcement and resistance to sanitary taxes</strong>. Medieval councils lacked regular local taxes or inspectors, so laws like the 1388 Statute of Cambridge faded; likewise, Victorian MPs defended <em>laissez-faire</em>, leaving the 1848 Act voluntary and sacking Chadwick in 1854 when \"Dirty Party\" ratepayers resisted taxes until after 1867 and 1875.</p>"
             }
           },
-          "spag_marks": 0
+          "spag_marks": 0,
+          "examiner_tip": "AQA Paper 2A Q3 (8m): Compare BOTH periods side-by-side inside thematic paragraphs on two distinct aspects (causes, action, or impact), tying each to broader historical context (target 120–150 words).",
+          "scaffolding": {
+            "acronym": "2 Developed Direct Comparisons (Similarities) • Both Eras • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "First Paired Comparison (AO1 + AO2)",
+                "prompt": "Compare both periods directly inside Paragraph 1 on one clear similarity, using named evidence from both eras."
+              },
+              {
+                "letter": "2",
+                "name": "Second Paired Comparison & Context",
+                "prompt": "Develop a second distinct similarity pairing both periods side-by-side and link to wider historical context (target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "One clear similarity between both periods lay in..., shown in the earlier period by...",
+              "Similarly, in the later period evidence demonstrates that...",
+              "A second clear similarity across both periods was..., driven by..."
+            ],
+            "connectives_label": "Comparison Connectives",
+            "connectives_bank": [
+              "Similarly",
+              "Just as in the earlier period",
+              "Both eras shared",
+              "In the wider context of"
+            ],
+            "vocab_bank": [
+              "Great Stink",
+              "Joseph Bazalgette",
+              "Interceptor sewers",
+              "1867 Reform Act",
+              "1875 Public Health Act",
+              "Medical Officer of Health",
+              "Artisans’ Dwellings Act",
+              "End of laissez-faire"
+            ]
+          }
         }
       ],
       "teacher_notes": {
@@ -21932,7 +21971,46 @@ const unitData = {
               "text": "<p>One fundamental difference between the 1911 National Insurance Act and the 1948 NHS lay in <strong>who was eligible for free care</strong>. Shaped by Victorian <em>laissez-faire</em> resistance, Lloyd George’s 1911 Act (\"ninepence for fourpence\": 4d worker, 3d employer, 2d state) covered only insured wage-earners under £160 a year—mostly working men—leaving wives, children, and elderly relatives paying doctors’ bills. By contrast, propelled by WWII unity and the 1942 Beveridge Report, Aneurin Bevan’s <strong>1948 NHS</strong> guaranteed universal care free at the point of use for everyone.</p><p>A second clear difference lay in <strong>hospital and specialist provision</strong>. Whereas 1911 funded only local \"panel\" GP visits and ten shillings weekly sick pay for twenty-six weeks—excluding hospitals, dentists, and glasses—the 1948 NHS nationalised over 2,600 hospitals and funded GPs, surgery, maternity care, dentistry, and over five million free pairs of spectacles in year one.</p>"
             }
           },
-          "spag_marks": 0
+          "spag_marks": 0,
+          "examiner_tip": "AQA Paper 2A Q3 (8m): Compare BOTH periods side-by-side inside thematic paragraphs on two distinct aspects (causes, action, or impact), tying each to broader historical context (target 120–150 words).",
+          "scaffolding": {
+            "acronym": "2 Developed Direct Comparisons (Differences) • Both Eras • 10 mins",
+            "button_label": "Starters & Connectives",
+            "steps": [
+              {
+                "letter": "1",
+                "name": "First Paired Comparison (AO1 + AO2)",
+                "prompt": "Compare both periods directly inside Paragraph 1 on one clear difference, using named evidence from both eras."
+              },
+              {
+                "letter": "2",
+                "name": "Second Paired Comparison & Context",
+                "prompt": "Develop a second distinct difference pairing both periods side-by-side and link to wider historical context (target 120–150 words)."
+              }
+            ],
+            "sentence_starters": [
+              "One clear difference between the two periods lay in..., shown in the earlier period by...",
+              "By contrast, in the later period evidence shows that...",
+              "A second major difference was..., reflecting wider changes in..."
+            ],
+            "connectives_label": "Comparison Connectives",
+            "connectives_bank": [
+              "By contrast",
+              "Whereas",
+              "Unlike the earlier system",
+              "In the wider context of"
+            ],
+            "vocab_bank": [
+              "National Health Service",
+              "Aneurin Bevan",
+              "British Medical Association",
+              "Ageing population",
+              "Rising healthcare costs",
+              "Smoking ban",
+              "Sugar tax",
+              "Seven AQA factors"
+            ]
+          }
         }
       ],
       "teacher_notes": {

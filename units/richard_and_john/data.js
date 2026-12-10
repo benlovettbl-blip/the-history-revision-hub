@@ -1278,7 +1278,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 3 (KT1 Booklet)",
-            "question": "1(a)/(b). Describe two features of the English feudal system between 1189 and 1216. [4 marks]",
+            "question": "1(a) Describe one feature of the English feudal system between 1189 and 1216. [2 marks] 1(b) Describe one feature of the English feudal system between 1189 and 1216. [2 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Teach the Church as a major feudal landowner (~20% of land), literacy monopoly, and political force; explain forfeiture as legal confiscation when vassals broke feudal homage.",
             "model": "<p>One feature of the feudal system was the personal ceremony of homage. Roughly two hundred tenants-in-chief knelt bareheaded, placed their clasped hands inside the king’s palms, and swore lifelong loyalty in return for vast estates.</p><p>A second feature was reciprocal service across every rank. Knights owed forty days of unpaid military service or castle guard each year, while unfree villeins owed weekly unpaid labour service on the lord’s land.</p>",
@@ -2604,7 +2604,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (KT1 Booklet)",
-            "question": "1(a)/(b). Describe two features of medieval English kingship between 1189 and 1216. [4 marks]",
+            "question": "1(a) Describe one feature of medieval English kingship between 1189 and 1216. [2 marks] 1(b) Describe one feature of medieval English kingship between 1189 and 1216. [2 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Contrast Richard’s charismatic absenteeism (raising money chiefly for war/ransom) with John’s peacetime taxation and deep baronial distrust.",
             "model": "<p>One feature was the sacred coronation ritual at Westminster Abbey. Archbishops anointed the new king with holy chrism oil before crowning him, marking him as God’s chosen ruler above secular earls.</p><p>A second feature was the monarch’s threefold coronation oath of duty. Every king promised to protect the Church, deliver fair justice, and defend the realm from enemies in exchange for royal taxes and baronial loyalty.</p>",
@@ -3928,7 +3928,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 7 (KT1 Booklet)",
-            "question": "1(a)/(b). Describe two features of how England was governed while King Richard I was absent, 1189–99. [4 marks]",
+            "question": "1(a) Describe one feature of how England was governed while King Richard I was absent, 1189–99. [2 marks] 1(b) Describe one feature of how England was governed while King Richard I was absent, 1189–99. [2 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Distinguish William Longchamp’s brief 1191 crisis from Hubert Walter’s steady 1193–98 justiciarship (coroners, keepers of the peace, stable taxation).",
             "model": "<p>One feature was delegation to strong Chief Justiciars after Longchamp’s fall. From 1193, Archbishop Hubert Walter—followed by Geoffrey fitz Peter in 1198—exercised full royal authority through sealed writs and county courts.</p><p>A second feature was the steady twice-yearly accounting of the Westminster Exchequer. Sheriffs answered before Treasury barons over Pipe Rolls and tally sticks, raising steady revenues and Richard’s ransom without England collapsing.</p>",
@@ -5252,7 +5252,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (KT1 Booklet)",
-            "question": "1(a)/(b). Describe two features of peasant life in the English countryside between 1189 and 1216. [4 marks]",
+            "question": "1(a) Describe one feature of peasant life in the English countryside between 1189 and 1216. [2 marks] 1(b) Describe one feature of peasant life in the English countryside between 1189 and 1216. [2 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Explain the interlocking triggers: crusading zeal, Jewish Crown wardship, royal debts (Lincoln/York bonds), and weak regency control after Henry II died.",
             "model": "<p>One feature was farming scattered village strips under the open-field system. Using three-field crop rotation—winter wheat, spring barley, and rested fallow—villagers worked together with wooden ploughs pulled by oxen.</p><p>A second feature was unfree villeins performing heavy labour service and estate monopolies. Peasants worked unpaid days on the lord’s fields and paid fines to grind flour at the manor watermill or bake in his oven.</p>",
@@ -5382,7 +5382,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT1 Exam Workout (p. 13)",
             "workbook_source": "capstone",
-            "question": "Describe two features of the role of sheriffs in English government, 1189–1216. [4 marks]",
+            "question": "1(a) Describe one feature of the role of sheriffs in English government, 1189–1216. [2 marks] 1(b) Describe one feature of the role of sheriffs in English government, 1189–1216. [2 marks]",
             "model": "<p>One feature was financial collection: county sheriffs gathered royal demesne rents, forest court fines, and scutages, answering twice yearly at Easter and Michaelmas before the Westminster Exchequer with tally sticks and coin bags.</p><p>A second feature was local law enforcement and castle custody: sheriffs held shire courts, seized rebel estates under royal forfeiture, and guarded strategic Crown fortresses, though kings increasingly sold sheriffdoms to greedy captains.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -5410,7 +5410,8 @@ export default {
                 "text": "<p>One feature was financial collection: county sheriffs gathered royal demesne rents, forest court fines, and scutages, answering twice yearly at Easter and Michaelmas before the Westminster Exchequer with tally sticks and coin bags.</p><p>A second feature was local law enforcement and castle custody: sheriffs held shire courts, seized rebel estates under royal forfeiture, and guarded strategic Crown fortresses, though kings increasingly sold sheriffdoms to greedy captains.</p>",
                 "verdict": "AO1 (4/4) — Two distinct features each backed by crisp factual precision."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of the role of sheriffs in English government, 1189–1216. plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "4 marks",
@@ -5420,7 +5421,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT1 Exam Workout (p. 13)",
             "workbook_source": "capstone",
-            "question": "Describe two features of medieval towns and their role in England, 1189–1216. [4 marks]",
+            "question": "1(a) Describe one feature of medieval towns and their role in England, 1189–1216. [2 marks] 1(b) Describe one feature of medieval towns and their role in England, 1189–1216. [2 marks]",
             "model": "<p>One feature was chartered self-government: towns such as London and Lincoln paid cash sums to Richard I and John for royal charters granting local courts and freedom from outside sheriffs.</p><p>A second feature was regulated economic trade via merchant and craft guilds, which fixed weights and wages while turning English wool exports into silver—and freeing runaway villeins who lived inside towns for a year and a day.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -5448,7 +5449,8 @@ export default {
                 "text": "<p>One feature was chartered self-government: towns such as London and Lincoln paid cash sums to Richard I and John for royal charters granting local courts and freedom from outside sheriffs.</p><p>A second feature was regulated economic trade via merchant and craft guilds, which fixed weights and wages while turning English wool exports into silver—and freeing runaway villeins who lived inside towns for a year and a day.</p>",
                 "verdict": "AO1 (4/4) — Two distinct features each backed by crisp factual precision."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of medieval towns and their role in England, 1189–1216. plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "4 marks",
@@ -5458,7 +5460,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT1 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
-            "question": "Describe two features of how King John raised revenue from his subjects between 1199 and 1214. [4 marks]",
+            "question": "1(a) Describe one feature of how King John raised revenue from his subjects between 1199 and 1214. [2 marks] 1(b) Describe one feature of how King John raised revenue from his subjects between 1199 and 1214. [2 marks]",
             "model": "<p>One feature was the aggressive use of feudal incidents and scutage: John demanded eleven scutages, sold wardships and heiresses, and charged massive inheritance fines such as 7,000 marks from Nicholas de Stuteville.</p><p>A second feature was national taxation on moveable wealth and income, notably the 1207 Thirteenth, which took one shilling in thirteen on lay goods and wages to raise £60,000.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -5486,7 +5488,8 @@ export default {
                 "text": "<p>One feature was the aggressive use of feudal incidents and scutage: John demanded eleven scutages, sold wardships and heiresses, and charged massive inheritance fines such as 7,000 marks from Nicholas de Stuteville.</p><p>A second feature was national taxation on moveable wealth and income, notably the 1207 Thirteenth, which took one shilling in thirteen on lay goods and wages to raise £60,000.</p>",
                 "verdict": "AO1 (4/4) — Two distinct, factually supported features."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of how King John raised revenue from his subjects between 1199 and 1214. plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "12 marks",
@@ -5536,7 +5539,8 @@ export default {
                 "text": "<p>First, Hubert Walter was successful in governing England during Richard I’s absence because of his unmatched experience in law, the Church, and royal administration. Appointed Archbishop of Canterbury, Papal Legate, and Chief Justiciar in 1193, he possessed far higher prestige than fallen chancellor William Longchamp, uniting English bishops and Anglo-Norman earls behind royal writs, travelling judges, and twice-yearly Westminster Exchequer audits. Therefore, holding combined spiritual and legal authority allowed Hubert Walter to govern England smoothly while Richard was away.</p><p>Second, Hubert Walter was successful because his reforms to local policing and taxation kept the Crown solvent and the shires steady. After debtors burned Jewish bonds at York in 1190, he ordered judicial Eyres and established the 1194 Exchequer of the Jews with locked town archae to protect Crown revenues, before empowering local gentry knights as keepers of the peace in 1195. Alongside Queen Eleanor, he also organised four tax waves across 1193–94—including 25% income levies, melted cathedral plate, and Cistercian wool—to gather Richard’s 150,000-mark ransom without kingdom-wide collapse. Consequently, effective policing and financial reforms made his government successful during 1193–98.</p><p>Finally, Hubert Walter was successful because he held Richard I’s total personal trust and crushed internal opposition swiftly. Having served loyally beside Richard at Acre and helped negotiate his release from Emperor Henry VI, Walter enjoyed full royal backing, enabling him to defeat Prince John’s 1193–94 revolt and suppress William FitzOsbert’s 1196 London tax riot before retiring undefeated in 1198. As a result, unwavering royal trust ensured Hubert Walter governed England successfully throughout Richard’s absence.</p>",
                 "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 facts with unmistakable PEEL bookend links."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B 12-Mark Causation: Write three focused causal paragraphs on England was governed successfully during King Richard I’s absence, 1189–99 (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -6767,7 +6771,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 3 (KT2 Booklet)",
-            "question": "1(a)/(b). Describe two features of the English crusading army that left for the Third Crusade in 1190. [4 marks]",
+            "question": "1(a) Describe one feature of the English crusading army that left for the Third Crusade in 1190. [2 marks] 1(b) Describe one feature of the English crusading army that left for the Third Crusade in 1190. [2 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Balance sincere spiritual remission of sins with feudal loyalty, glory/adventure, and escape from debt or domestic disputes.",
             "model": "<p>One feature was its wide social diversity beyond mounted knights. Alongside nobles and bishops like Baldwin of Canterbury sailed thousands of English archers, crossbowmen, siege miners, coastal mariners manning over a hundred ships, and camp laundresses.</p><p>A second feature was strict naval discipline enforced under Richard I’s Chinon ordinances. To prevent sea mutinies, murderers were lashed to corpses and thrown overboard while thieves were shaved, tarred, and feathered.</p>",
@@ -7111,7 +7115,7 @@ export default {
           },
           {
             "badge": "Stage 3",
-            "heading": "Composition of the English Crusadi",
+            "heading": "Composition of the English Crusading Army",
             "date": "1189–1190",
             "img": "/images/richard_and_john/l05_b3_crusaders_embarking_ms.jpg",
             "mode": "contain",
@@ -8084,7 +8088,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (KT2 Booklet)",
-            "question": "1(a)/(b). Describe two features of Richard I’s military victory at Arsuf (1191). [4 marks]",
+            "question": "1(a) Describe one feature of Richard I’s military victory at Arsuf (1191). [2 marks] 1(b) Describe one feature of Richard I’s military victory at Arsuf (1191). [2 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Warn against narrative listing: link every fact directly to Saladin’s scorched-earth logistics, long supply lines, and Crusader council fears of overextension.",
             "model": "<p>One feature was tight defensive march discipline beside the coastal fleet. Crossbowmen wearing arrow-stopping felt armour shielded knights from Saladin’s horse-archers while supply ships kept troops fed.</p><p>A second feature was Richard’s decisive counter-charge when Hospitallers broke rank early on 7 September 1191. Sounding trumpets immediately, Richard unleashed his heavy cavalry line to break Saladin’s tired centre and secure Jaffa.</p>",
@@ -9447,7 +9451,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 7 (KT2 Booklet)",
-            "question": "1(a)/(b). Describe two features of how England raised the 150,000-mark ransom for Richard I in 1193–94. [4 marks]",
+            "question": "1(a) Describe one feature of how England raised the 150,000-mark ransom for Richard I in 1193–94. [2 marks] 1(b) Describe one feature of how England raised the 150,000-mark ransom for Richard I in 1193–94. [2 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Make clear England owed 150,000 silver marks (~£100,000), raising an extraordinary 100,000-mark first instalment through 25% taxes, church plate, and wool.",
             "model": "<p>One feature was an unprecedented 25% (one-quarter) tax charged across every layman’s goods and annual revenue, paired with 20-shilling scutage on every knight’s fee and heavy town tallages.</p><p>A second feature was sacrificing Church treasure: bishops and abbots melted down sacred gold and silver altar plate while Cistercian monasteries gave an entire year’s sheep wool harvest for European sale.</p>",
@@ -10771,7 +10775,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (KT2 Booklet)",
-            "question": "1(a)/(b). Describe two features of Richard I’s fortress of Chateau Gaillard (1196–98). [4 marks]",
+            "question": "1(a) Describe one feature of Richard I’s fortress of Chateau Gaillard (1196–98). [2 marks] 1(b) Describe one feature of Richard I’s fortress of Chateau Gaillard (1196–98). [2 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Compare Philip Augustus’s superior French revenues and artillery siege of Chateau Gaillard against John’s alienation of Norman barons (Arthur of Brittany) and loss of Richard’s cash reserves.",
             "model": "<p>One feature was its pioneering concentric stone design overlooking the Seine at Les Andelys. Built for roughly £12,000 in two years, curved scalloped towers deflected catapult missiles while eliminating blind spots for miners.</p><p>A second feature was its strategic blockade protecting Rouen. Overhanging stone machicolations rained stones downward while river stakes and chains stopped French warships forty miles outside Paris.</p>",
@@ -10903,7 +10907,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT2 Exam Workout (p. 13)",
             "workbook_source": "capstone",
-            "question": "Describe two features of how England raised Richard I’s ransom in 1193–94. [4 marks]",
+            "question": "1(a) Describe one feature of how England raised Richard I’s ransom in 1193–94. [2 marks] 1(b) Describe one feature of how England raised Richard I’s ransom in 1193–94. [2 marks]",
             "model": "<p>One feature was emergency national income and wool taxation organised by Queen Eleanor and Hubert Walter, imposing a quarter (25%) tax on every layperson’s income and goods alongside taking a year’s sheep wool from Cistercian monasteries.</p><p>A second feature was stripping Church treasures and royal scutage: cathedrals surrendered golden plate and chalices while knights paid 20 shillings per fee toward the 150,000-mark ransom sent to Germany in 1194.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -10931,7 +10935,8 @@ export default {
                 "text": "<p>One feature was emergency national income and wool taxation organised by Queen Eleanor and Hubert Walter, imposing a quarter (25%) tax on every layperson’s income and goods alongside taking a year’s sheep wool from Cistercian monasteries.</p><p>A second feature was stripping Church treasures and royal scutage: cathedrals surrendered golden plate and chalices while knights paid 20 shillings per fee toward the 150,000-mark ransom sent to Germany in 1194.</p>",
                 "verdict": "AO1 (4/4) — Two distinct features each backed by crisp factual precision."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of how England raised Richard I’s ransom in 1193–94. plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "4 marks",
@@ -10941,7 +10946,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT2 Exam Workout (p. 13)",
             "workbook_source": "capstone",
-            "question": "Describe two features of how Chateau Gaillard was defended during the siege of 1203–04. [4 marks]",
+            "question": "1(a) Describe one feature of how Chateau Gaillard was defended during the siege of 1203–04. [2 marks] 1(b) Describe one feature of how Chateau Gaillard was defended during the siege of 1203–04. [2 marks]",
             "model": "<p>One feature was its concentric stone design and steep cliff position under Constable Roger de Lacy, combining a three-hundred-foot drop to the River Seine, curved scalloped towers deflecting stones, and overhanging stone galleries.</p><p>A second feature was de Lacy’s ruthless endurance across a six-month winter French blockade: expelling starving non-combatants to save rations until climbers breached a chapel latrine chute in March 1204.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -10969,7 +10974,8 @@ export default {
                 "text": "<p>One feature was its concentric stone design and steep cliff position under Constable Roger de Lacy, combining a three-hundred-foot drop to the River Seine, curved scalloped towers deflecting stones, and overhanging stone galleries.</p><p>A second feature was de Lacy’s ruthless endurance across a six-month winter French blockade: expelling starving non-combatants to save rations until climbers breached a chapel latrine chute in March 1204.</p>",
                 "verdict": "AO1 (4/4) — Two distinct features each backed by crisp factual precision."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of how Chateau Gaillard was defended during the siege of 1203–04. plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "4 marks",
@@ -10979,7 +10985,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT2 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
-            "question": "Describe two features of the English crusading army that fought in the Third Crusade, 1189–92. [4 marks]",
+            "question": "1(a) Describe one feature of the English crusading army that fought in the Third Crusade, 1189–92. [2 marks] 1(b) Describe one feature of the English crusading army that fought in the Third Crusade, 1189–92. [2 marks]",
             "model": "<p>One feature was its broad social composition: household knights marched alongside thousands of English archers, crossbowmen, siege miners, carpenters, and camp laundresses financed partly by the 1188 Saladin Tithe.</p><p>A second feature was strict royal discipline and dedicated fleet support: over a hundred supply ships carried salted pork, water, and padded armour while Knights Templar guarded the army’s operations.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -11007,7 +11013,8 @@ export default {
                 "text": "<p>One feature was its broad social composition: household knights marched alongside thousands of English archers, crossbowmen, siege miners, carpenters, and camp laundresses financed partly by the 1188 Saladin Tithe.</p><p>A second feature was strict royal discipline and dedicated fleet support: over a hundred supply ships carried salted pork, water, and padded armour while Knights Templar guarded the army’s operations.</p>",
                 "verdict": "AO1 (4/4) — Two distinct, factually supported features."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of the English crusading army that fought in the Third Crusade, 1189–92. plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "12 marks",
@@ -11057,7 +11064,8 @@ export default {
                 "text": "<p>First, King Richard I failed to recapture Jerusalem during the Third Crusade because of Saladin’s scorched-earth tactics and strong defensive leadership. Twice—at Beit Nuba in January and June 1192—Richard marched within twelve miles of Jerusalem’s golden domes, yet Saladin had deliberately poisoned rural wells, burned pastures, and fortified the city’s walls. Meanwhile, freezing winter rain rotted English biscuits and rusted armour along long supply lines stretched thirty-five miles inland from coastal supply ships at Jaffa. Therefore, Saladin’s water blockade and harsh inland logistics caused Richard to fail to recapture Jerusalem.</p><p>Second, Richard failed to recapture Jerusalem because bitter divisions among the crusading leaders drained Christian manpower and unity. Furious over Richard’s twenty-year engagement break with Alice to marry Berengaria, his solo conquest of Cyprus, backing Guy of Lusignan, and tearing down Duke Leopold’s banner at Acre, King Philip II sailed home to France in July 1191 alongside departing Austrians, leaving surviving French knights under the Duke of Burgundy resentful and uncooperative. Consequently, fractured Christian leadership weakened the army and contributed to Richard’s failure to recapture Jerusalem.</p><p>Finally, Richard failed to recapture Jerusalem because of long-term strategic reality and urgent political danger back home. Experienced Knights Templar and Hospitaller advisers warned bluntly that once homesick pilgrim knights sailed back to Europe by winter, too few defenders would remain against Saladin’s intact field army, while alarming news that Prince John and Philip II threatened Normandy forced Richard to sign the three-year Treaty of Jaffa in September 1192. As a result, strategic survival forced Richard to retreat and fail to recapture Jerusalem.</p>",
                 "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 facts with unmistakable PEEL bookend links."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B 12-Mark Causation: Write three focused causal paragraphs on King Richard I failed to recapture Jerusalem during the Third Crusade (1191… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },
@@ -12260,7 +12268,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 3 (KT3 Booklet)",
-            "question": "1(a)/(b). Describe two features of the Interdict imposed on England between 1208 and 1213. [4 marks]",
+            "question": "1(a) Describe one feature of the Interdict imposed on England between 1208 and 1213. [2 marks] 1(b) Describe one feature of the Interdict imposed on England between 1208 and 1213. [2 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Stress that the Interdict suspended church services, bells, and sacraments across England while leaving individuals un-excommunicated (only John was excommunicated in 1209).",
             "model": "<p>One feature was the suspension of regular public worship across parishes. Church bells stayed silent, altar Mass stopped, and priests could no longer perform normal public weddings.</p><p>A second feature was the restriction of burials and sacraments. Only dying confession and emergency infant baptism remained permitted, while ordinary corpses were buried silently outside consecrated churchyards.</p>",
@@ -13614,7 +13622,7 @@ export default {
             "spag_marks": 0,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 5 (KT3 Booklet)",
-            "question": "1(a)/(b). Describe two features of King John’s arbitrary power that angered English barons before 1215. [4 marks]",
+            "question": "1(a) Describe one feature of King John’s arbitrary power that angered English barons before 1215. [2 marks] 1(b) Describe one feature of King John’s arbitrary power that angered English barons before 1215. [2 marks]",
             "prompt": "Identify Feature 1 + supporting historical detail (2 marks), then Feature 2 + supporting historical detail (2 marks). Keep it concise (~5 mins).",
             "examiner_tip": "From 2025, Edexcel Paper 2 splits Q1 into 1(a) [2m] + 1(b) [2m] (\"Describe one feature of...\"). State 1 accurate feature (1m) + 1 paired factual detail (1m). Evidence John’s arbitrary rule precisely: Peter des Roches and mercenary captains (‘new men’), inflated feudal fines/reliefs, and starving Matilda & William de Braose in 1210.",
             "model": "<p>One feature was arbitrary punishment without trial by peers. When William de Braose fell into royal debt, John hunted his family down and starved his wife Maud and son to death inside royal prisons in 1210.</p><p>A second feature was taking noble children as hostages and favouring foreign captains. John forced suspicious lords to hand over sons and appointed Poitevin mercenaries like Gerard d’Athée as powerful local sheriffs.</p>",
@@ -16396,7 +16404,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT3 Exam Workout (p. 13)",
             "workbook_source": "capstone",
-            "question": "Describe two features of how King John’s quarrels with the barons escalated between 1204 and 1214. [4 marks]",
+            "question": "1(a) Describe one feature of how King John’s quarrels with the barons escalated between 1204 and 1214. [2 marks] 1(b) Describe one feature of how King John’s quarrels with the barons escalated between 1204 and 1214. [2 marks]",
             "model": "<p>One feature was relentless arbitrary taxation without baronial consent: John demanded eleven scutages in sixteen years, charged crippling inheritance reliefs and marriage fines up to 20,000 marks, and rewarded loyal Poitevin captains over English peers.</p><p>A second feature was deep personal terror and distrust: seizing baronial sons as hostages and starving Maud de Braose and her son inside dungeon cells in 1210 convinced lords by the 1212 Plot that no noble family was safe.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -16424,7 +16432,8 @@ export default {
                 "text": "<p>One feature was relentless arbitrary taxation without baronial consent: John demanded eleven scutages in sixteen years, charged crippling inheritance reliefs and marriage fines up to 20,000 marks, and rewarded loyal Poitevin captains over English peers.</p><p>A second feature was deep personal terror and distrust: seizing baronial sons as hostages and starving Maud de Braose and her son inside dungeon cells in 1210 convinced lords by the 1212 Plot that no noble family was safe.</p>",
                 "verdict": "AO1 (4/4) — Two distinct features each backed by crisp factual precision."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of how King John’s quarrels with the barons escalated between 1204 and 1214. plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "4 marks",
@@ -16434,7 +16443,7 @@ export default {
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • KT3 Mini-Mock (p. 14)",
             "workbook_source": "capstone",
-            "question": "Describe two features of Magna Carta sealed at Runnymede in 1215. [4 marks]",
+            "question": "1(a) Describe one feature of Magna Carta sealed at Runnymede in 1215. [2 marks] 1(b) Describe one feature of Magna Carta sealed at Runnymede in 1215. [2 marks]",
             "model": "<p>One feature was protecting free people and barons against arbitrary royal justice and extortion: Clause 2 capped feudal inheritance reliefs at £100 per barony, while Clauses 39 and 40 barred unlawful imprisonment and promised never to sell or delay justice.</p><p>A second feature was creating an enforcement mechanism under Clause 61: twenty-five elected barons were authorised to monitor John’s compliance and legally seize royal castles and lands if the king broke his promises.</p>",
             "scaffolding": {
               "acronym": "Feature 1 + Specific Detail [2m] • Feature 2 + Specific Detail [2m] • 5m",
@@ -16462,7 +16471,8 @@ export default {
                 "text": "<p>One feature was protecting free people and barons against arbitrary royal justice and extortion: Clause 2 capped feudal inheritance reliefs at £100 per barony, while Clauses 39 and 40 barred unlawful imprisonment and promised never to sell or delay justice.</p><p>A second feature was creating an enforcement mechanism under Clause 61: twenty-five elected barons were authorised to monitor John’s compliance and legally seize royal castles and lands if the king broke his promises.</p>",
                 "verdict": "AO1 (4/4) — Two distinct, factually supported features."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of Magna Carta sealed at Runnymede in 1215. plus one specific historical fact (around 55–70 words total)."
           },
           {
             "tariff": "12 marks",
@@ -16512,7 +16522,8 @@ export default {
                 "text": "<p>First, English barons rebelled against King John in 1215 because of his relentless financial exactions and heavy scutages. Trapped inside England after losing Normandy in 1204, John forced English nobles to fund his wars alone, demanding eleven scutages in sixteen years alongside the £60,000 1207 Thirteenth and crushing arbitrary fines—including 20,000 marks from Geoffrey de Mandeville and 7,000 marks from Nicholas de Stuteville. Keeping barons permanently trapped in Crown debt bred deep anger. Therefore, crushing financial exactions and scutage pushed English barons to rebel in 1215.</p><p>Second, barons rebelled against John in 1215 because of his humiliating defeat at the Battle of Bouvines in 1214. After pouring roughly £40,000 into a failed pincer plan—deserted at La Roche-aux-Moines while Philip II crushed Emperor Otto IV and Earl William Longespée at Bouvines on 27 July 1214—ten years of heavy taxes had bought nothing. When John immediately demanded a fresh three-mark scutage in October 1214, northern and East Anglian barons refused to pay. Consequently, defeat at Bouvines directly triggered why English barons rebelled in 1215.</p><p>Finally, English barons rebelled in 1215 because John’s arbitrary cruelty made peaceful cooperation seem impossible. Seizing noble sons as court hostages, promoting foreign Poitevin captains, and starving Maud de Braose and her son in dungeon cells in 1210 convinced peers no family was safe, leading Robert FitzWalter’s Army of God to renounce homage on 5 May 1215 and enter London on 17 May. As a result, arbitrary tyranny left English barons no choice except to rebel in 1215.</p>",
                 "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 facts with unmistakable PEEL bookend links."
               }
-            }
+            },
+            "examiner_tip": "Paper 2B 12-Mark Causation: Write three focused causal paragraphs on English barons rebelled against King John in 1215 (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
           }
         ]
       },

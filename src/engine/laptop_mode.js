@@ -2515,49 +2515,10 @@ function injectTypingBoxes(container, ctx) {
         station.firstElementChild;
       if (headerActions) headerActions.appendChild(pill);
     });
-
-    // Bind OCR Exam Practice strips cleanly with docked Write triggers
-    const ocrExamStation = container.querySelector('#ocr-exam-practice-station');
-    if (ocrExamStation) {
-      const examTextareas = ocrExamStation.querySelectorAll('textarea[id$="_input"]');
-      examTextareas.forEach((ta, idx) => {
-        const detailsEl = ta.closest('details');
-        const summaryEl = detailsEl?.querySelector('summary');
-        const summaryText = summaryEl?.innerText || `Exam Task ${idx + 1}`;
-        const cleanQ = summaryText
-          .replace(/Practise\s*&\s*WAGOLL\s*▾?/i, '')
-          .replace(/\s+/g, ' ')
-          .trim();
-
-        const qMeta = {
-          ...ctx,
-          questionId: `exam_${idx + 1}`,
-          questionType: 'exam',
-          questionLabel: `Exam Task ${idx + 1}`,
-          questionText: cleanQ,
-          stripIndex: idx,
-          unitData: ctx.unitData,
-          required: true,
-          anchorEl: detailsEl || ta.parentElement,
-        };
-        registerQ(qMeta);
-        const pill = createWriteTriggerPill(qMeta);
-        if (summaryEl) {
-          summaryEl.appendChild(pill);
-        } else if (detailsEl) {
-          detailsEl.prepend(pill);
-        }
-      });
-    }
-    ctx.questions = registeredQuestions;
-    saveLessonSchema(ctx, registeredQuestions);
-    injectStickyBarTypingPill(container);
-    ws.syncTriggerPills();
-    return;
   }
 
   // B. Standard GCSE / KS3 / KS2 Narrative Check Questions (.workbook-stage-question-banner)
-  const stageBanners = container.querySelectorAll('.workbook-stage-question-banner');
+  const stageBanners = ocrStations.length > 0 ? [] : container.querySelectorAll('.workbook-stage-question-banner');
   stageBanners.forEach((banner, idx) => {
     const idMatch = String(banner.id || '').match(/(\d+)/);
     const stageNum = idMatch ? Number(idMatch[1]) : idx + 1;
@@ -2609,9 +2570,12 @@ function injectTypingBoxes(container, ctx) {
       anchorEl: strip,
     };
     registerQ(qMeta);
+    const summaryRightEl = strip.querySelector(':scope > summary > .wb-strip-right');
     const summaryEl = strip.querySelector(':scope > summary');
     const pill = createWriteTriggerPill(qMeta);
-    if (summaryEl) {
+    if (summaryRightEl) {
+      summaryRightEl.appendChild(pill);
+    } else if (summaryEl) {
       summaryEl.appendChild(pill);
     } else {
       workspace.prepend(pill);
