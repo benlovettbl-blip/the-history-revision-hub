@@ -12,6 +12,7 @@ STRICT RULE: NEVER use the user's school name ("Meoncross", "Meoncross School") 
 4. **White-Label Cover & Grading Customizer:** Wrap `<span class="school-brand-target">The History Department</span>` inside `data-department-name="The History Department"` (`?school=` / `SCHOOL_NAME`) and tag KS3 back-cover band columns with `data-ks3-scale` (`?grading=5-band|9-1|mastery|blank`).
 5. **Sanitization & Staff Security Gate:** Run `npm run audit:security` and `node scripts/verify_sanitization.cjs` before finishing/committing. Never gate destructive controls (Rankings/Chess reset, delete, PIN unlock, config) on `staff-mode-active` or accept client `digest:` headers—require `hasVerifiedStaffSession()` (`sessionStorage`) + server-hashed passkey.
 6. **Production Hosting (Cloudflare Only):** Hosted on **Cloudflare** (Pages/Workers), NOT Netlify—never propose Netlify Functions or Netlify deploys.
+7. **Proactive UK GDPR, PECR & Commercial-Launch Watchdog:** Run `npm run audit:privacy` (wired into pre-commit + `audit:security`) on every push. Before adding ANY user input, server storage, third-party script/embed/API, or re-enabling `/schools/` pricing or public Rankings, proactively pause and warn the user of UK GDPR/PECR/Children's Code impacts and walk through the 4-item Commercial Launch Checklist in `.agents/skills/production-release-gate/SKILL.md`. Never claim "Zero GDPR" if any server-side student/callsign data exists.
 
 ---
 

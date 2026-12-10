@@ -6,7 +6,7 @@ description: Pre-deployment security, bundle weight, static asset hygiene, prove
 # Production Release & Deployment Hygiene Gate
 
 ## Trigger
-Activate this skill before executing production deployments, large multi-unit merges, static asset cleanups, Vite/Service Worker modifications, or Netlify configuration updates.
+Activate this skill before executing production deployments, large multi-unit merges, static asset cleanups, Vite/Service Worker modifications, adding any user inputs/third-party embeds/APIs, or re-enabling commercial `/schools/` licensing.
 
 ---
 
@@ -18,8 +18,17 @@ Activate this skill before executing production deployments, large multi-unit me
    - Run `npm run audit:security` (`node scripts/audit_staff_security_gate.mjs && node scripts/test_school_config_api.mjs`) before every push.
 2. **Strict Institutional Neutrality (`0` Leaks):**
    - Run `node scripts/verify_sanitization.cjs` and confirm `0` prohibited school or personal identifiers across the repository.
-3. **GDPR Student Data Protection:**
-   - Never persist pupil surnames, academic years (`p.year`), or identifiable cohort records in Netlify Blobs, `localStorage`, or static JSON files.
+3. **UK GDPR, PECR & Zero-Ping Privacy Gate (`npm run audit:privacy`):**
+   - Never persist pupil surnames, real names, emails, or identifiable cohort records in Cloudflare KV, `localStorage`, or static JSON files.
+   - Zero external Google Fonts (`fonts.googleapis.com`/`fonts.gstatic.com`), zero YouTube thumbnail pings (`img.youtube.com` — use local posters + click-to-load `youtube-nocookie.com`), and zero third-party ad/analytics scripts.
+   - Keep `/privacy`, `/terms`, and `/copyright` live and linked in the global footer (`index.html`), keep `/privacy` accurate on PECR Regulation 6 (`localStorage`), Art. 21(4) Right to Object, and Art. 13(1)(f) Cloudflare DPA safeguards, and keep public Rankings write endpoints returning `403` on the default portal.
+   - **Proactive Warning Rule:** Whenever the user proposes ANY new form/input, server-side student feature, third-party embed/API, or classroom prize on the public site, proactively warn them of UK GDPR / PECR / ICO Children's Code impacts *before* coding.
+4. **Commercial Launch Checklist (Mandatory Before Re-Enabling `/schools/` Pricing or Taking Payments):**
+   - **Legal Entity & Footer Identity:** Register a Ltd company (or Sole Trader with a virtual business correspondence address — never a home address) and display the legal name, company number, and registered office in the footer, `/privacy` (as legal Data Controller), and `/terms`.
+   - **ICO Data Protection Fee:** Check/register with the ICO (~£52/yr tier 1) before collecting B2B teacher/school billing emails and invoices.
+   - **B2B Terms of Sale & Licensing:** Add clear annual licence scope, school Purchase Order invoicing, renewal, and refund clauses to `/terms` before enabling Stripe or PO checkouts.
+   - **1-Page School DPO Pack:** Publish a concise printable *Privacy & Safeguarding Summary* PDF for MAT DPOs (highlighting zero student accounts for core study, self-hosted assets, and KS2 safeguarding).
+   - **Post-Deploy Live Check:** After pushing to `origin main`, wait ~6 minutes for Cloudflare Pages to finish deploying, then verify live URLs directly in incognito (including HTTP status codes & raw HTML).
 
 ---
 
@@ -47,6 +56,7 @@ Before overwriting any `pupil_workbook.html` or `public/pdfs/*.pdf` on `main`:
 ```bash
 npm run sync:pdfs:r2
 npm run audit:security
+npm run audit:privacy
 node scripts/verify_sanitization.cjs
 node scripts/verify_images.cjs
 npm run audit:stages

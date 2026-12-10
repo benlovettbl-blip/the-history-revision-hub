@@ -1,1 +1,1 @@
-node scripts/audit_staff_security_gate.mjs && node scripts/verify_images.cjs && node scripts/verify_sanitization.cjs
+node scripts/audit_staff_security_gate.mjs && node scripts/audit_privacy_compliance.cjs && node scripts/verify_images.cjs && node scripts/verify_sanitization.cjs
