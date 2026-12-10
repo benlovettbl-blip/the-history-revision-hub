@@ -2090,6 +2090,8 @@ body.hh-mobile-pupil-mode .hh-unpinned-passport-cta {
 
 /* Calm Native Right Rail Cards */
 .hh-rail-card {
+  min-width: 0;
+  box-sizing: border-box;
   background: var(--bg-card, #ffffff);
   border: 1px solid var(--border-glass, #e2e8f0);
   border-radius: 12px;
@@ -2143,20 +2145,24 @@ body.hh-mobile-pupil-mode .hh-unpinned-passport-cta {
 
 .hh-rail-mini-actions {
   display: flex;
-  align-items: center;
-  gap: 8px;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 6px;
   margin-top: 10px;
   padding-top: 9px;
   border-top: 1px solid var(--border-glass, #e2e8f0);
 }
 
 .hh-rail-link-btn {
-  flex: 1 1 0;
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
   background: #f8fafc;
   color: #334155;
   border: 1px solid #e2e8f0;
   border-radius: 7px;
-  padding: 5px 8px;
+  padding: 6px 8px;
   font-size: 0.71rem;
   font-weight: 700;
   cursor: pointer;
@@ -2165,11 +2171,17 @@ body.hh-mobile-pupil-mode .hh-unpinned-passport-cta {
   justify-content: center;
   gap: 5px;
   white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .hh-rail-link-btn:hover {
   background: #f1f5f9;
   border-color: #cbd5e1;
+}
+
+.hh-rail-mini-actions > .hh-rail-link-btn.hh-util-streak-std {
+  flex: 1 1 100%;
 }
 
 .hh-rail-drill-list {
