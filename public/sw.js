@@ -1,5 +1,5 @@
-const CACHE_NAME = 'history-hub-cache-v22-gdpr-privacy';
-const DYNAMIC_CACHE = 'history-hub-dynamic-v22-gdpr-privacy';
+const CACHE_NAME = 'history-hub-cache-v23-stage5-unified';
+const DYNAMIC_CACHE = 'history-hub-dynamic-v23-stage5-unified';
 
 const CORE_ASSETS = [
   '/',

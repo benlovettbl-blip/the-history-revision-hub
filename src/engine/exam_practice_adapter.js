@@ -677,7 +677,42 @@ export function normalizeSingleExamQuestion(rawQ, qIdx = 0, ctx = {}) {
       : wrapper.stimulus || [];
 
   // Normalize scaffolding + top-level wordBank alias
-  let scaffolding = rawQ.scaffolding ? { ...rawQ.scaffolding } : null;
+  let scaffolding = null;
+  if (Array.isArray(rawQ.scaffolding)) {
+    const items = rawQ.scaffolding.filter(
+      (s) => s !== null && s !== undefined && String(s).trim().length > 0,
+    );
+    if (items.length > 0) {
+      scaffolding = {
+        steps: items.map((item, idx) => {
+          if (typeof item === 'object' && item !== null) {
+            return {
+              letter: item.letter || String(idx + 1),
+              name: item.name || `Step ${idx + 1}`,
+              prompt: item.prompt || item.text || '',
+              ...(item.starter ? { starter: item.starter } : {}),
+            };
+          }
+          const str = String(item).trim();
+          const splitMatch = str.match(/^([^:]{2,55}):\s+(.+)$/);
+          if (splitMatch) {
+            return {
+              letter: String(idx + 1),
+              name: splitMatch[1].trim(),
+              prompt: splitMatch[2].trim(),
+            };
+          }
+          return {
+            letter: String(idx + 1),
+            name: `Step ${idx + 1}`,
+            prompt: str,
+          };
+        }),
+      };
+    }
+  } else if (rawQ.scaffolding && typeof rawQ.scaffolding === 'object') {
+    scaffolding = { ...rawQ.scaffolding };
+  }
   if (Array.isArray(rawQ.wordBank) && rawQ.wordBank.length > 0) {
     if (!scaffolding) scaffolding = {};
     if (!Array.isArray(scaffolding.vocab_bank) && !Array.isArray(scaffolding.word_bank)) {
