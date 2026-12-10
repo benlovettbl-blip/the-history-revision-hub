@@ -108,7 +108,7 @@ function getLayoutMeta(layout, { isKs2 = false, count = 0 } = {}) {
     ? {
         clash: 'Compare Both Sides',
         domino: 'How It Happened',
-        matrix: 'Who Was Who',
+        matrix: 'Key Parts',
         pyramid: 'Power Ladder',
         continuity: 'What Changed',
         ripple: 'What Happened Next',
