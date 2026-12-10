@@ -28,6 +28,13 @@ import {
   upsertLocalSchoolMirror,
   loadUnifiedPupilPassport,
 } from './school_rankings.js';
+import { getUnitRelicCollection, isMuseumExcludedUnit } from '../data/unit_relics.js';
+import {
+  recordUnitRetrievalProgress,
+  getAllSyncedRelicIds,
+  getUnitCabinetProgress,
+  renderUnitMuseumGridHTML,
+} from './museum_archive.js';
 
 const RELICS_STORAGE_KEY = 'hh_blitz_relics_v1';
 const LOCAL_RECALL_BOARD_KEY = 'hh_recall_leaderboard_v1';
@@ -326,6 +333,7 @@ export async function submitRecallBlitzScore({
   maxCombo,
   accuracy,
   relicsCount,
+  relicIds = null,
   unitId,
   allowLegacy = false,
 }) {
@@ -362,6 +370,12 @@ export async function submitRecallBlitzScore({
   const grantedHousePts = dailyCapped ? 0 : rewards.housePts;
 
   const stats = loadBlitzStats();
+  const syncedRelicIds = Array.isArray(relicIds) && relicIds.length > 0 ? relicIds : getAllSyncedRelicIds();
+  const effectiveRelicCount = Math.max(
+    Number(relicsCount) || 0,
+    syncedRelicIds.length,
+    Object.keys(stats.unlockedRelics || {}).length,
+  );
 
   if (!isLocalDevWithoutFunctions()) {
     try {
@@ -377,7 +391,8 @@ export async function submitRecallBlitzScore({
           cardsMastered,
           maxCombo,
           accuracy,
-          relicsCount: Object.keys(stats.unlockedRelics || {}).length,
+          relicsCount: effectiveRelicCount,
+          relicIds: syncedRelicIds,
           unitId,
         }),
       });
@@ -397,6 +412,8 @@ export async function submitRecallBlitzScore({
           grantedPts: remote.grantedLadderPts ?? grantedLadderPts,
           grantedHousePts: remote.grantedHousePts ?? grantedHousePts,
           maxCombo,
+          relicIds: syncedRelicIds,
+          relicsCount: effectiveRelicCount,
         });
         return {
           ok: true,
@@ -467,6 +484,8 @@ export async function submitRecallBlitzScore({
     grantedPts: grantedLadderPts,
     grantedHousePts,
     maxCombo,
+    relicIds: syncedRelicIds,
+    relicsCount: effectiveRelicCount,
   });
 
   return {
@@ -798,6 +817,7 @@ export function initSoloBlitzSession({ questions, activeUnit, unitId, subtitle, 
     startedAt: Date.now(),
     finishedAt: null,
     newlyUnlockedRelics: [],
+    newlyUnlockedExhibits: [],
     runRecorded: false,
     lbTimeframe: 'weekly', // 'weekly' | 'season'
     lbYearFilter: 'ALL',
@@ -878,21 +898,37 @@ function finalizeBlitzRunIfNeeded() {
   } catch (_) {}
 
   const hubSummary = getGamificationSummary();
+  const isExcludedUnit = isMuseumExcludedUnit(blitzState.unitId);
   const stats = loadBlitzStats();
-  stats.totalRuns += 1;
-  stats.totalCardsMastered += blitzState.masteredOrigIndices.size;
-  stats.bestCombo = Math.max(stats.bestCombo, blitzState.maxCombo);
-  stats.bestStreakDays = Math.max(stats.bestStreakDays, Number(hubSummary?.streak) || 1);
+  if (!isExcludedUnit) {
+    stats.totalRuns += 1;
+    stats.totalCardsMastered += blitzState.masteredOrigIndices.size;
+    stats.bestCombo = Math.max(stats.bestCombo, blitzState.maxCombo);
+    stats.bestStreakDays = Math.max(stats.bestStreakDays, Number(hubSummary?.streak) || 1);
+  }
 
-  const unlocked = evaluateNewRelics(stats, {
-    accuracy,
-    totalCards,
-    elapsedSec,
-    recoveredCount: blitzState.recoveredCount,
-    completedCleanly,
-  });
+  const unlocked = isExcludedUnit
+    ? []
+    : evaluateNewRelics(stats, {
+        accuracy,
+        totalCards,
+        elapsedSec,
+        recoveredCount: blitzState.recoveredCount,
+        completedCleanly,
+      });
   blitzState.newlyUnlockedRelics = unlocked;
-  if (unlocked.length > 0) {
+
+  const museumRes = recordUnitRetrievalProgress({
+    unitId: blitzState.unitId,
+    cardsAnswered: blitzState.masteredOrigIndices.size,
+    accuracy,
+    maxCombo: blitzState.maxCombo,
+    totalCards,
+    source: 'blitz',
+  });
+  blitzState.newlyUnlockedExhibits = museumRes.newlyUnlocked || [];
+
+  if (blitzState.newlyUnlockedExhibits.length > 0 || unlocked.length > 0) {
     playBlitzTone('relic');
   } else {
     playBlitzTone('combo');
@@ -901,6 +937,7 @@ function finalizeBlitzRunIfNeeded() {
   // Auto-bank eligible 60%+ runs immediately for pupils already logged in with their Callsign & PIN (zero extra clicks!)
   // (Desktop/laptop/Chromebook screens >= 933px have staff-mode-active by default, so gate on logged-in Callsign+PIN.)
   if (willAutoBankBlitzLadder) {
+    const allSyncedIds = getAllSyncedRelicIds();
     submitRecallBlitzScore({
       callsign: activeCallsign,
       yearGroup: savedPassport.yearGroup,
@@ -909,7 +946,8 @@ function finalizeBlitzRunIfNeeded() {
       cardsMastered: Math.max(1, blitzState.masteredOrigIndices.size),
       accuracy,
       maxCombo: blitzState.maxCombo,
-      relicsCount: Object.keys(stats.unlockedRelics || {}).length,
+      relicsCount: allSyncedIds.length,
+      relicIds: allSyncedIds,
       unitId: blitzState.unitId,
       allowLegacy: isLegacy,
     }).then((res) => {
@@ -945,6 +983,11 @@ function finalizeBlitzRunIfNeeded() {
 }
 
 function renderRelicsTabHTML() {
+  const unitId = blitzState?.unitId || '';
+  if (isMuseumExcludedUnit(unitId) || getUnitRelicCollection(unitId)) {
+    return `<div class="rfb-summary-card">${renderUnitMuseumGridHTML(unitId, { showBackToBlitz: true })}</div>`;
+  }
+
   const stats = loadBlitzStats();
   const unlockedCount = Object.keys(stats.unlockedRelics || {}).length;
 
@@ -1127,9 +1170,36 @@ function renderEndSummaryHTML() {
   const validYears = blitzState.isKs2 ? ['Y3', 'Y4', 'Y5', 'Y6'] : ['Y6', 'Y7', 'Y8', 'Y9', 'Y10', 'Y11'];
   const unlockedCount = getUnlockedRelicCount();
 
-  const relicBannerHtml = (blitzState.newlyUnlockedRelics || [])
-    .map(
-      (r) => `
+  const isExcluded = isMuseumExcludedUnit(blitzState.unitId);
+  const unitMuseumCol = !isExcluded ? getUnitRelicCollection(blitzState.unitId) : null;
+  const unitMuseumProg = unitMuseumCol ? getUnitCabinetProgress(blitzState.unitId) : null;
+
+  const exhibitBannerHtml = !isExcluded
+    ? (blitzState.newlyUnlockedExhibits || [])
+        .map((ex) => {
+          const safeId = escapeHtml(ex.id).replace(/'/g, "\\'");
+          return `
+          <div class="rfb-relic-unlock-toast" style="cursor:pointer;" onclick="window.hhOpenMuseumExhibit && window.hhOpenMuseumExhibit('${safeId}', true);">
+            <img src="/${escapeHtml(ex.image.replace(/^\/+/, ''))}" alt="${escapeHtml(ex.name)}" style="width:58px;height:44px;object-fit:cover;border-radius:8px;border:1px solid rgba(251,191,36,0.7);flex-shrink:0;" />
+            <div style="flex:1;min-width:0;">
+              <div style="font-size:0.7rem;font-weight:900;color:#fbbf24;text-transform:uppercase;letter-spacing:0.05em;">
+                🏛️ Added to ${escapeHtml(ex.unitTitle || 'Unit')} Museum Archive!
+              </div>
+              <div style="font-size:0.98rem;font-weight:800;color:#ffffff;">${escapeHtml(ex.name)} <span style="font-size:0.74rem;font-weight:700;color:#fde68a;">(${escapeHtml(ex.date)})</span></div>
+              <div style="font-size:0.76rem;color:#fde68a;">Click to inspect full photograph &amp; museum placard &rarr;</div>
+            </div>
+          </div>
+        `;
+        })
+        .join('')
+    : '';
+
+  const relicBannerHtml =
+    isExcluded || unitMuseumCol
+      ? exhibitBannerHtml
+      : (blitzState.newlyUnlockedRelics || [])
+          .map(
+            (r) => `
       <div class="rfb-relic-unlock-toast">
         <span class="rfb-relic-unlock-icon">${r.emoji}</span>
         <div>
@@ -1141,8 +1211,8 @@ function renderEndSummaryHTML() {
         </div>
       </div>
     `,
-    )
-    .join('');
+          )
+          .join('');
 
   let submitBlockHtml = '';
   if (blitzState.lastSubmitStatus?.ok) {
@@ -1231,9 +1301,17 @@ function renderEndSummaryHTML() {
           <div style="font-size:0.82rem;color:#94a3b8;margin-top:2px;">${escapeHtml(blitzState.subtitle)}</div>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button type="button" class="rfb-top-pill-btn" onclick="window.rfbSwitchSubTab('relics');">
-            🏛️ Relics (${unlockedCount}/${HISTORICAL_RELICS.length})
-          </button>
+          ${
+            isExcluded
+              ? ''
+              : unitMuseumProg
+                ? `<button type="button" class="rfb-top-pill-btn" onclick="window.rfbSwitchSubTab('relics');">
+                    🏛️ Museum (${unitMuseumProg.unlockedCount}/${unitMuseumProg.total})
+                  </button>`
+                : `<button type="button" class="rfb-top-pill-btn" onclick="window.rfbSwitchSubTab('relics');">
+                    🏛️ Relics (${unlockedCount}/${HISTORICAL_RELICS.length})
+                  </button>`
+          }
           <button type="button" class="rfb-post-btn" style="background:linear-gradient(135deg,#0284c7,#2563eb);" onclick="window.startDoNowSpeedRun(true, 'blitz');">
             <i class="fa-solid fa-shuffle"></i> Play Shuffled Blitz
           </button>
@@ -1433,10 +1511,16 @@ export function renderSoloBlitzIntoStage() {
   if (!stage) return;
   if (bottomBar) bottomBar.style.display = 'none';
 
-  // Sync top-bar Relic counter if present
+  // Sync top-bar Relic / Museum counter if present
   const relicCountEl = document.getElementById('rfb-top-relic-count');
   if (relicCountEl) {
-    relicCountEl.textContent = `${getUnlockedRelicCount()}/${HISTORICAL_RELICS.length}`;
+    const unitMuseumCol = getUnitRelicCollection(blitzState.unitId);
+    if (unitMuseumCol) {
+      const mProg = getUnitCabinetProgress(blitzState.unitId);
+      relicCountEl.textContent = `${mProg.unlockedCount}/${mProg.total}`;
+    } else {
+      relicCountEl.textContent = `${getUnlockedRelicCount()}/${HISTORICAL_RELICS.length}`;
+    }
   }
 
   let innerHtml = '';
@@ -1451,7 +1535,7 @@ export function renderSoloBlitzIntoStage() {
   }
 
   stage.style.justifyContent = 'flex-start';
-  stage.style.overflowY = 'auto';
+  stage.style.overflowY = 'visible';
   stage.innerHTML = `<div class="rfb-shell">${innerHtml}</div>`;
 
   if (blitzState.tab === 'play' && blitzState.typeModeEnabled && !blitzState.answeredCurrent) {
@@ -1613,6 +1697,7 @@ if (typeof window !== 'undefined') {
     const mastered = Math.max(1, blitzState.masteredOrigIndices.size);
     const accuracy = Math.round((blitzState.firstTryCorrect / totalCards) * 100);
 
+    const allSyncedIds = getAllSyncedRelicIds();
     const res = await submitRecallBlitzScore({
       callsign,
       house,
@@ -1621,7 +1706,8 @@ if (typeof window !== 'undefined') {
       cardsMastered: mastered,
       maxCombo: Math.max(1, blitzState.maxCombo),
       accuracy,
-      relicsCount: getUnlockedRelicCount(),
+      relicsCount: allSyncedIds.length,
+      relicIds: allSyncedIds,
       unitId: blitzState.unitId,
     });
 

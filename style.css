@@ -12340,15 +12340,17 @@ dialog.search-modal-backdrop::backdrop {
   position: fixed !important;
   inset: 0 !important;
   width: 100vw !important;
-  height: 100vh !important;
+  height: 100dvh !important;
   z-index: 1000000 !important;
   background: radial-gradient(circle at 50% 20%, #1e293b 0%, #0f172a 100%) !important;
   color: #f8fafc !important;
   display: flex !important;
   flex-direction: column !important;
-  justify-content: space-between !important;
+  justify-content: flex-start !important;
   box-sizing: border-box !important;
   overflow-y: auto !important;
+  overflow-x: hidden !important;
+  overscroll-behavior: contain !important;
   animation: speedrunFadeIn 0.2s ease-out forwards;
 }
 
@@ -12359,21 +12361,38 @@ dialog.search-modal-backdrop::backdrop {
 
 /* Speedrun Top Command Bar */
 .speedrun-top-bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 14px 28px;
-  background: rgba(15, 23, 42, 0.85);
+  padding: 10px 20px;
+  background: rgba(15, 23, 42, 0.92);
   border-bottom: 1.5px solid #334155;
   backdrop-filter: blur(8px);
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 10px;
 }
 
 .speedrun-brand {
   display: flex;
   align-items: center;
   gap: 10px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+@media (min-width: 961px) {
+  .speedrun-top-bar {
+    flex-wrap: nowrap !important;
+  }
+  .speedrun-unit-title {
+    max-width: 280px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
 }
 
 .speedrun-bolt-badge {
@@ -12462,16 +12481,17 @@ dialog.search-modal-backdrop::backdrop {
 
 /* Speedrun Central Stage */
 .speedrun-stage {
-  flex: 1;
+  flex: 1 0 auto;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   max-width: 1000px;
-  width: 90%;
+  width: 92%;
   margin: 0 auto;
-  padding: 20px 0;
+  padding: 18px 0 28px;
   text-align: center;
+  overflow: visible !important;
 }
 
 /* Question Header Meta */

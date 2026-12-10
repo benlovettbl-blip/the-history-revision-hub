@@ -80,6 +80,14 @@ if (typeof window !== 'undefined') {
     }
     return window.openSchoolRankingsModal(opts?.year || 'ALL');
   };
+  window.hhOpenMuseumCabinet = async (...args) => {
+    const mod = await import('./engine/museum_archive.js');
+    return mod.openMuseumCabinetModal(...args);
+  };
+  window.hhOpenMuseumExhibit = async (...args) => {
+    const mod = await import('./engine/museum_archive.js');
+    return mod.openMuseumExhibitLightbox(...args);
+  };
 
   const escapePillHtml = (val) =>
     String(val ?? '')

@@ -26,6 +26,14 @@ import {
   clearStaffSyncAuthDigest,
 } from './staff_auth.js';
 import { SIEGE_HOUSES, checkSafeThreeInitials } from '../arcade/games/siege_leaderboard.js';
+import { ALL_PILOT_UNIT_IDS } from '../data/unit_relics.js';
+import {
+  countUnitExhibitsInIds,
+  getAllSyncedRelicIds,
+  getUnitCabinetProgress,
+  mergeCloudRelicIds,
+  openMuseumCabinetModal,
+} from './museum_archive.js';
 
 const PASSPORT_STORAGE_KEY = 'hh_pupil_passport_v1';
 const LEGACY_SIEGE_PROFILE_KEY = 'hh_siege_pupil_profile_v2';
@@ -301,6 +309,17 @@ export function readLocalSchoolBoard() {
 export function writeLocalSchoolBoard(board) {
   try {
     localStorage.setItem(LOCAL_SCHOOL_BOARD_KEY, JSON.stringify(board));
+    // Cross-device Museum Archive sync for the signed-in scholar
+    const passport = loadUnifiedPupilPassport();
+    const myCs = String(passport?.callsign || passport?.legacyCallsign || '').trim().toLowerCase();
+    if (myCs && Array.isArray(board?.entries)) {
+      const myEntry = board.entries.find(
+        (e) => e && e.callsign && String(e.callsign).trim().toLowerCase() === myCs,
+      );
+      if (myEntry && Array.isArray(myEntry.relicIds) && myEntry.relicIds.length > 0) {
+        mergeCloudRelicIds(myEntry.relicIds);
+      }
+    }
     if (typeof window !== 'undefined') {
       window.dispatchEvent(new CustomEvent('hh-rankings-updated'));
     }
@@ -321,6 +340,8 @@ export function upsertLocalSchoolMirror({
   stealth = undefined,
   maxCombo = 0,
   wave = 0,
+  relicIds = null,
+  relicsCount = 0,
 }) {
   const board = readLocalSchoolBoard();
   const entries = Array.isArray(board.entries) ? [...board.entries] : [];
@@ -358,6 +379,17 @@ export function upsertLocalSchoolMirror({
       stealth: typeof stealth === 'boolean' ? stealth : Boolean(prev.stealth),
       maxCombo: Math.max(Number(prev.maxCombo) || 0, maxCombo),
       bestWave: Math.max(Number(prev.bestWave) || 0, wave),
+      relicIds: Array.from(
+        new Set([
+          ...(Array.isArray(prev.relicIds) ? prev.relicIds : []),
+          ...(Array.isArray(relicIds) ? relicIds : []),
+        ]),
+      ).slice(0, 80),
+      relicsCount: Math.max(
+        Number(prev.relicsCount) || 0,
+        Number(relicsCount) || 0,
+        Array.isArray(relicIds) ? relicIds.length : 0,
+      ),
       pinLocked: true,
       updatedAt: Date.now(),
     };
@@ -388,6 +420,8 @@ export function upsertLocalSchoolMirror({
       chessPts: 0,
       maxCombo,
       bestWave: wave,
+      relicIds: Array.isArray(relicIds) ? relicIds.slice(0, 80) : [],
+      relicsCount: Math.max(Number(relicsCount) || 0, Array.isArray(relicIds) ? relicIds.length : 0),
       pinLocked: true,
       updatedAt: Date.now(),
     });
@@ -464,6 +498,7 @@ export async function claimPupilPassportOnCloud(
       stealth: mode === 'login' ? Boolean(existing?.stealth) : Boolean(passport?.stealth),
     });
     const welcomePts = !existing ? 10 : 0;
+    const localRelicIds = getAllSyncedRelicIds();
     const localBoard = upsertLocalSchoolMirror({
       callsign: saved.callsign,
       yearGroup: saved.yearGroup,
@@ -471,11 +506,14 @@ export async function claimPupilPassportOnCloud(
       source: welcomePts > 0 ? 'study' : 'passport',
       grantedPts: welcomePts,
       stealth: saved.stealth,
+      relicIds: localRelicIds,
+      relicsCount: localRelicIds.length,
     });
     return { ok: true, welcomePts, board: localBoard, passport: saved };
   }
 
   try {
+    const localRelicIds = getAllSyncedRelicIds();
     const res = await fetch(getScopedChessEndpoint('/api/chess_sync', 'action=passport_claim'), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -486,6 +524,7 @@ export async function claimPupilPassportOnCloud(
         yearGroup: cleanYear,
         house: cleanHouse,
         claimPin: cleanPin,
+        relicIds: localRelicIds,
         ...(allowFreshDuplicate ? { allowFreshDuplicate: true } : {}),
         ...(mode === 'new' && typeof passport?.stealth === 'boolean' ? { stealth: passport.stealth } : {}),
       }),
@@ -1304,6 +1343,14 @@ function buildPassportStandingSummaryHtml(board, passport, staffOn) {
         >
           <span>🕵️ Stealth: ${isMyStealth ? 'ON' : 'OFF'}</span>
         </button>
+        <button
+          type="button"
+          class="wsr-action-btn"
+          onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: 'ALL' });"
+          title="Inspect all Museum Objects collected across your units"
+        >
+          <span>🏛️ My Museum (${countUnitExhibitsInIds(getAllSyncedRelicIds())}/${ALL_PILOT_UNIT_IDS.length * 6})</span>
+        </button>
         ${
           getSavedPinnedCourseCount() === 0
             ? `<button type="button" class="wsr-action-btn wsr-course-cta" onclick="window.wsrOpenCoursePicker();">
@@ -2025,6 +2072,13 @@ function buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium = tr
             const displayName = masked ? 'Mystery Scholar' : escapeHtml(rawName);
             const speakBtn = !masked && e.callsign ? buildCallsignQuickSpeakBtnHtml(rawName) : '';
             const trophyBadge = !masked ? buildHalfTermTrophyBadgeHtml(e) : '';
+            const exhibitCount = !masked
+              ? countUnitExhibitsInIds(e.relicIds) || Number(e.relicsCount) || 0
+              : 0;
+            const museumPillHtml =
+              exhibitCount > 0 && rankingsState.pillar !== 'alumni'
+                ? `<button type="button" class="wsr-clue-pill wsr-clue-museum ${exhibitCount >= ALL_PILOT_UNIT_IDS.length * 6 ? 'is-complete' : ''}" onclick="event.stopPropagation(); window.wsrOpenScholarMuseum('${safeHandleAttr}');" title="Inspect ${displayHandle}'s Unit Museum Exhibition Archive">🏛️ ${exhibitCount}</button>`
+                : '';
             const staffStealthBadge =
               fullStaff && e.stealth
                 ? '<span class="wsr-stealth-staff-badge" title="Stealth Mode ON — do not announce Callsign aloud in class">🕵️</span>'
@@ -2239,6 +2293,13 @@ function buildResultsRegionHtml(
                 : '';
 
             const trophyBadge = !masked ? buildHalfTermTrophyBadgeHtml(e) : '';
+            const exhibitCount = !masked
+              ? countUnitExhibitsInIds(e.relicIds) || Number(e.relicsCount) || 0
+              : 0;
+            const museumPillHtml =
+              exhibitCount > 0 && rankingsState.pillar !== 'alumni'
+                ? `<button type="button" class="wsr-clue-pill wsr-clue-museum ${exhibitCount >= ALL_PILOT_UNIT_IDS.length * 6 ? 'is-complete' : ''}" onclick="event.stopPropagation(); window.wsrOpenScholarMuseum('${safeHandleAttr}');" title="Inspect ${displayHandle}'s Unit Museum Exhibition Archive">🏛️ ${exhibitCount}</button>`
+                : '';
             const speakBtn = !masked && e.callsign ? buildCallsignQuickSpeakBtnHtml(rawHandle) : '';
             const quickLoginBtn =
               !passport?.callsign && !isMe && !masked && e.callsign && rankingsState.pillar !== 'alumni'
@@ -2302,6 +2363,7 @@ function buildResultsRegionHtml(
                   <div class="wsr-rank-meta-line">
                     <span class="wsr-row-yr">${escapeHtml(e.yearGroup || '—')}</span>
                     <span class="wsr-house-badge is-compact" data-house="${escapeHtml(h.id)}">${h.icon} ${h.name}</span>
+                    ${museumPillHtml}
                     ${buildBreakdownHtml(e, rankingsState.pillar, 3)}
                   </div>
                   ${
@@ -3602,6 +3664,48 @@ async function openCallsignProfileDialog(callsign) {
               : ''
           }
 
+          ${(() => {
+            const b = rankingsState?.board || readLocalSchoolBoard();
+            const matchedRow = (Array.isArray(b?.entries) ? b.entries : []).find(
+              (row) => row && row.callsign && String(row.callsign).trim().toLowerCase() === cleanName.toLowerCase(),
+            );
+            const rowIds = Array.isArray(matchedRow?.relicIds) ? matchedRow.relicIds : [];
+            const totalUnlocked = countUnitExhibitsInIds(rowIds);
+            if (!matchedRow || (totalUnlocked === 0 && !isStaffActive())) return '';
+            const rowsHtml = ALL_PILOT_UNIT_IDS.map((uid) => {
+              const prog = getUnitCabinetProgress(uid, rowIds);
+              const pct = prog.total > 0 ? Math.round((prog.unlockedCount / prog.total) * 100) : 0;
+              const thumbsHtml = prog.collection.exhibits
+                .map((ex) => {
+                  const unlocked = prog.unlockedSet.has(ex.id);
+                  const safeExId = escapeHtml(ex.id).replace(/'/g, "\\'");
+                  const imgSrc = escapeHtml(getAssetUrl(`/${ex.image.replace(/^\/+/, '')}`));
+                  return `<button type="button" class="wsr-prof-museum-thumb-btn ${unlocked ? 'unlocked' : 'locked'}" title="${escapeHtml(ex.name)}" onclick="window.hhOpenMuseumExhibit && window.hhOpenMuseumExhibit('${safeExId}', ${unlocked ? 'true' : 'false'});"><img src="${imgSrc}" alt="${escapeHtml(ex.name)}" loading="lazy" /></button>`;
+                })
+                .join('');
+              return `
+                <div class="wsr-prof-museum-row">
+                  <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:0.78rem;font-weight:800;color:#0f172a;">
+                    <span>${escapeHtml(prog.collection.title)}</span>
+                    <span style="color:#92400e;">${prog.unlockedCount}/${prog.total} (${pct}%)</span>
+                  </div>
+                  <div class="wsr-prof-museum-thumbs">${thumbsHtml}</div>
+                </div>
+              `;
+            }).join('');
+            return `
+              <section class="wsr-prof-museum-box" aria-label="Unit Museum Archive">
+                <div class="wsr-prof-museum-head">
+                  <strong style="font-size:0.86rem;color:#0f172a;">🏛️ Unit Museum Archive (${totalUnlocked}/${ALL_PILOT_UNIT_IDS.length * 6})</strong>
+                  <button type="button" class="wsr-teaser-link" onclick="window.wsrOpenScholarMuseum('${safeCallsignAttr}');">
+                    Open Full Museum &rarr;
+                  </button>
+                </div>
+                ${rowsHtml}
+              </section>
+            `;
+          })()}
+
           <div class="wsr-prof-actions">
             ${
               allowCourseLink
@@ -3839,6 +3943,19 @@ if (typeof window !== 'undefined') {
   window.wsrOpenCallsignProfile = function (callsign) {
     stopInlineIntroAudio();
     openCallsignProfileDialog(callsign);
+  };
+
+  window.wsrOpenScholarMuseum = function (callsign) {
+    const cleanName = String(callsign || '').trim();
+    const b = rankingsState?.board || readLocalSchoolBoard();
+    const entry = (Array.isArray(b?.entries) ? b.entries : []).find(
+      (e) => e && e.callsign && String(e.callsign).trim().toLowerCase() === cleanName.toLowerCase(),
+    );
+    openMuseumCabinetModal({
+      unitId: 'ALL',
+      callsign: cleanName,
+      externalIds: Array.isArray(entry?.relicIds) ? entry.relicIds : [],
+    });
   };
 
   window.wsrToggleInlineIntro = async function (_btnEl, callsign) {

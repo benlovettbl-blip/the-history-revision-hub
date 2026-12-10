@@ -30,6 +30,8 @@ import {
   isSoloBlitzActive,
 } from './rapid_fire_blitz.js';
 import { selectNonOverlappingRetrieval } from './retrieval_selector.js';
+import { getUnitRelicCollection, isMuseumExcludedUnit } from '../data/unit_relics.js';
+import { getUnitCabinetProgress } from './museum_archive.js';
 
 export const GCSE_RETRIEVAL_UNITS = [
   { id: 'cme_new', label: 'Middle East', title: 'Conflict in the Middle East, 1945–1995', bg: '#f0f9ff', border: '#bae6fd', text: '#0369a1' },
@@ -1924,10 +1926,25 @@ export function renderGcseDoNowPanelHTML({
           <button type="button"
             class="hh-donow-blitz-launch-btn"
             onclick="event.stopPropagation(); window.startDoNowSpeedRun(false, 'blitz');"
-            title="Play Gizmo-style active recall with Hearts, Combos, Relics &amp; Term Prize Rankings">
+            title="Play Gizmo-style active recall with Hearts, Combos, Museum Objects &amp; Term Prize Rankings">
             <i class="fa-solid fa-fire-flame-curved" style="color: #ea580c;"></i>
             <span>Rapid Blitz</span>
           </button>
+
+          ${
+            !isMuseumExcludedUnit(currentUnitId) && getUnitRelicCollection(currentUnitId)
+              ? (() => {
+                  const mProg = getUnitCabinetProgress(currentUnitId);
+                  return `<button type="button"
+                    class="hh-donow-blitz-launch-btn"
+                    style="border-color: #d97706; background: #fffbeb; color: #78350f; box-shadow: none;"
+                    onclick="event.stopPropagation(); window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: '${currentUnitId}' });"
+                    title="View your ${mProg.collection.title} Museum Exhibition Archive">
+                    <span>🏛️ Museum (<span class="hh-donow-museum-pill-count" data-museum-unit="${currentUnitId}">${mProg.unlockedCount}/${mProg.total}</span>)</span>
+                  </button>`;
+                })()
+              : ''
+          }
 
           <button type="button"
             class="hh-donow-blitz-launch-btn"
@@ -3072,8 +3089,21 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
 
   function renderSpeedRunTopBarHTML(mode, subtitle) {
     const isBlitz = mode === 'blitz';
+    const activeUnitId = window.currentDoNowUnitMeta?.unitId || window.currentUnitId || '';
+    const isExcluded = isMuseumExcludedUnit(activeUnitId);
+    const unitMuseumCol = !isExcluded ? getUnitRelicCollection(activeUnitId) : null;
+    const unitMuseumProg = unitMuseumCol ? getUnitCabinetProgress(activeUnitId) : null;
     const unlockedRelics = getUnlockedRelicCount();
     const safeTitleAttr = String(subtitle || '').replace(/"/g, '&quot;');
+    const museumPillHtml = isExcluded
+      ? ''
+      : unitMuseumProg
+        ? `<button type="button" class="rfb-top-pill-btn" onclick="window.rfbSwitchSubTab('relics');" title="View your Unit Museum Exhibition Archive">
+             🏛️ Museum (<span id="rfb-top-relic-count" data-museum-unit="${activeUnitId}">${unitMuseumProg.unlockedCount}/${unitMuseumProg.total}</span>)
+           </button>`
+        : `<button type="button" class="rfb-top-pill-btn" onclick="window.rfbSwitchSubTab('relics');" title="View your unlocked Historical Relics">
+             🏛️ Relics (<span id="rfb-top-relic-count">${unlockedRelics}/${HISTORICAL_RELICS.length}</span>)
+           </button>`;
     return `
       <div class="speedrun-top-bar">
         <div class="speedrun-brand">
@@ -3102,9 +3132,7 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
           `
               : `
             <div class="rfb-top-pills-group">
-              <button type="button" class="rfb-top-pill-btn" onclick="window.rfbSwitchSubTab('relics');" title="View your unlocked Historical Relics">
-                🏛️ Relics (<span id="rfb-top-relic-count">${unlockedRelics}/${HISTORICAL_RELICS.length}</span>)
-              </button>
+              ${museumPillHtml}
               <button type="button" class="rfb-top-pill-btn" onclick="window.rfbSwitchSubTab('leaderboard');" title="View Year-Group &amp; House Rankings">
                 🍫 Rankings
               </button>
@@ -3228,13 +3256,19 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
     speedRunIsPaused = false;
     window._speedRunIsActive = true;
 
-    // Create or reset overlay
+    // Create or reset overlay and lock background body scroll
     let overlay = document.getElementById('donow-speedrun-overlay');
     if (!overlay) {
       overlay = document.createElement('div');
       overlay.id = 'donow-speedrun-overlay';
       overlay.className = 'donow-speedrun-overlay';
       document.body.appendChild(overlay);
+    }
+    if (typeof document !== 'undefined' && document.body) {
+      if (window._hhPrevBodyOverflowForBlitz === undefined) {
+        window._hhPrevBodyOverflowForBlitz = document.body.style.overflow || '';
+      }
+      document.body.style.overflow = 'hidden';
     }
 
     const activeMode = resolveDefaultSpeedRunMode(requestedMode);
@@ -3392,6 +3426,10 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
       const overlay = document.getElementById('donow-speedrun-overlay');
       if (overlay) {
         overlay.remove();
+      }
+      if (document.body && window._hhPrevBodyOverflowForBlitz !== undefined) {
+        document.body.style.overflow = window._hhPrevBodyOverflowForBlitz;
+        delete window._hhPrevBodyOverflowForBlitz;
       }
     }
   };

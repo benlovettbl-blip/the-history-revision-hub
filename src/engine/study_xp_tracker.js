@@ -25,6 +25,11 @@ import {
   upsertLocalSchoolMirror,
   writeLocalSchoolBoard,
 } from './school_rankings.js';
+import {
+  getAllSyncedRelicIds,
+  recordUnitRetrievalProgress,
+  showExhibitUnlockToast,
+} from './museum_archive.js';
 
 const DAILY_RETRIEVAL_KEY = 'hh_retrieval_xp_daily_v1';
 const DAILY_STUDY_KEY = 'hh_study_xp_daily_v1';
@@ -247,6 +252,7 @@ async function postRetrievalSessionToCloud(passport, session) {
     if (grantedPts > 0) log.lastSubmitAt = nowMs;
     writeDailyRetrievalLog(log);
     if (grantedPts > 0) {
+      const syncedIds = getAllSyncedRelicIds();
       upsertLocalSchoolMirror({
         callsign: passport.callsign,
         yearGroup: passport.yearGroup,
@@ -255,6 +261,8 @@ async function postRetrievalSessionToCloud(passport, session) {
         grantedPts,
         grantedHousePts,
         quizzesIncrement: 1,
+        relicIds: syncedIds,
+        relicsCount: syncedIds.length,
       });
     }
     return {
@@ -274,6 +282,7 @@ async function postRetrievalSessionToCloud(passport, session) {
   }
 
   try {
+    const syncedIds = getAllSyncedRelicIds();
     const res = await fetch(getScopedChessEndpoint('/api/chess_sync', 'action=quiz_submit'), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -289,6 +298,8 @@ async function postRetrievalSessionToCloud(passport, session) {
         requestedPts: Math.round(Number(session.requestedPts) || 0),
         unitId: session.unitId || '',
         sessionId: session.sessionId || '',
+        relicIds: syncedIds,
+        relicsCount: syncedIds.length,
       }),
     });
     const data = await res.json().catch(() => null);
@@ -306,6 +317,8 @@ async function postRetrievalSessionToCloud(passport, session) {
         grantedPts: data.grantedPts,
         grantedHousePts: data.grantedHousePts || 0,
         quizzesIncrement: 1,
+        relicIds: syncedIds,
+        relicsCount: syncedIds.length,
       });
     }
     const log = readDailyRetrievalLog();
@@ -804,6 +817,25 @@ export async function recordRetrievalXp({
     cleanTotal,
     cleanReqPts,
   );
+
+  // Progress Unit Museum Exhibition Archive on genuine unit retrieval rounds (Blitz, Quiz, Cloze, Match, Do Now)
+  if (
+    session.unitId &&
+    session.mode !== 'local_catchup' &&
+    !flashcardMode &&
+    !isArcadeRetrievalMode(session.mode)
+  ) {
+    const museumRes = recordUnitRetrievalProgress({
+      unitId: session.unitId,
+      cardsAnswered: Math.max(1, Math.round(Number(session.score) || cleanTotal)),
+      accuracy: cleanAcc,
+      totalCards: cleanTotal,
+      source: session.mode,
+    });
+    if (Array.isArray(museumRes?.newlyUnlocked) && museumRes.newlyUnlocked.length > 0) {
+      showExhibitUnlockToast(museumRes.newlyUnlocked);
+    }
+  }
 
   // Client-side pre-flight anti-spam guard for cooldowns & daily flashcard cap
   const preLog = readDailyRetrievalLog();

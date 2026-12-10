@@ -1109,6 +1109,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         seasonPts: e._finalYearPts,
         careerPts: (Number(e.bankedCareerPts) || 0) + Math.max(0, (Number(e.seasonPts) || 0)),
         halfTermWins: Number(e.halfTermWins) || 0,
+        relicsCount: Number(e.relicsCount) || 0,
         stealth: Boolean(e.stealth),
         graduatedYear: board.academicYear || targetAcademicYear,
       }));
@@ -1149,6 +1150,8 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         storiesCompleted: 0,
         chessPts: 0,
         stealth: Boolean(item.stealth),
+        relicIds: [],
+        relicsCount: 0,
         updatedAt: Date.now(),
       });
     }
@@ -1693,6 +1696,8 @@ Return ONLY the spoken script text with no quotes or markdown.`;
           yearGroupWins: Number(rest.yearGroupWins) || 0,
           lastActiveAt: Number(rest.lastActiveAt || (curPts > 0 ? rest.updatedAt : 0)) || 0,
           stealth: Boolean(rest.stealth),
+          relicIds: Array.isArray(rest.relicIds) ? rest.relicIds : [],
+          relicsCount: Math.max(Number(rest.relicsCount) || 0, Array.isArray(rest.relicIds) ? rest.relicIds.length : 0),
           pinLocked: Boolean(pinHash),
         };
       });
@@ -1723,6 +1728,25 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     return false;
   }
 
+  function sanitizeRelicIds(raw) {
+    if (!Array.isArray(raw)) return [];
+    const seen = new Set();
+    const out = [];
+    for (const item of raw) {
+      const id = String(item || '').trim();
+      if (/^[a-z0-9_]{3,36}$/.test(id) && !seen.has(id)) {
+        seen.add(id);
+        out.push(id);
+        if (out.length >= 80) break;
+      }
+    }
+    return out;
+  }
+
+  function mergeRelicIdArrays(prevIds, nextIds) {
+    return sanitizeRelicIds([...(Array.isArray(prevIds) ? prevIds : []), ...(Array.isArray(nextIds) ? nextIds : [])]);
+  }
+
   async function upsertUnifiedSchoolEntry({
     callsign = '',
     yearGroup,
@@ -1740,6 +1764,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     wave = 0,
     accuracy = 0,
     relicsCount = 0,
+    relicIds = [],
     unitId = '',
     multiDeviceFlagAt = 0,
     extraBoardUpdates = null,
@@ -1864,7 +1889,12 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         maxCombo: Math.max(Number(prev.maxCombo) || 0, maxCombo),
         bestWave: Math.max(Number(prev.bestWave) || 0, wave),
         accuracy: Math.max(Number(prev.accuracy) || 0, accuracy),
-        relicsCount: Math.max(Number(prev.relicsCount) || 0, relicsCount),
+        relicIds: mergeRelicIdArrays(prev.relicIds, relicIds),
+        relicsCount: Math.max(
+          Number(prev.relicsCount) || 0,
+          Number(relicsCount) || 0,
+          mergeRelicIdArrays(prev.relicIds, relicIds).length,
+        ),
         runs: (Number(prev.runs) || 0) + (source === 'passport' || source === 'study' ? 0 : 1),
         unitId: unitId || prev.unitId || '',
         multiDeviceFlagAt: Math.max(Number(prev.multiDeviceFlagAt) || 0, Number(multiDeviceFlagAt) || 0),
@@ -1899,7 +1929,8 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         maxCombo,
         bestWave: wave,
         accuracy,
-        relicsCount,
+        relicIds: sanitizeRelicIds(relicIds),
+        relicsCount: Math.max(Number(relicsCount) || 0, sanitizeRelicIds(relicIds).length),
         runs: source === 'passport' || source === 'study' ? 0 : 1,
         unitId,
         createdAt: Date.now(),
@@ -4365,6 +4396,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         extraBoardUpdates = { studyDailyLedger: rawStudyLedger };
       }
 
+      const incomingRelicIds = sanitizeRelicIds(parsedPayload.relicIds);
       const claimRes = await upsertUnifiedSchoolEntry({
         callsign,
         yearGroup,
@@ -4374,6 +4406,8 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         source: welcomePts > 0 ? 'study' : 'passport',
         grantedPts: welcomePts,
         grantedHousePts: 0,
+        relicIds: incomingRelicIds,
+        relicsCount: incomingRelicIds.length,
         stealth: typeof parsedPayload.stealth === 'boolean' ? parsedPayload.stealth : undefined,
         extraBoardUpdates,
       });
@@ -5069,6 +5103,12 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         recentDevices: recentDevices.slice(-5),
       };
 
+      const incomingQuizRelicIds = sanitizeRelicIds(parsedPayload.relicIds);
+      const incomingQuizRelicsCount = Math.max(
+        Math.round(Number(parsedPayload.relicsCount) || 0),
+        incomingQuizRelicIds.length,
+      );
+
       const syncRes = await upsertUnifiedSchoolEntry({
         callsign,
         yearGroup,
@@ -5079,6 +5119,8 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         grantedHousePts,
         quizzesIncrement: grantedPts > 0 ? 1 : 0,
         accuracy,
+        relicIds: incomingQuizRelicIds,
+        relicsCount: incomingQuizRelicsCount,
         unitId,
         multiDeviceFlagAt,
         extraBoardUpdates: { quizDailyLedger: rawLedger },
@@ -5312,7 +5354,12 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       const cardsMastered = Math.max(1, Math.min(40, Math.round(Number(parsedPayload.cardsMastered) || 1)));
       const maxCombo = Math.max(1, Math.min(40, Math.round(Number(parsedPayload.maxCombo) || 1)));
       const accuracy = Math.max(0, Math.min(100, Math.round(Number(parsedPayload.accuracy) || 0)));
-      const relicsCount = Math.max(0, Math.min(20, Math.round(Number(parsedPayload.relicsCount) || 0)));
+      const relicIds = sanitizeRelicIds(parsedPayload.relicIds);
+      const relicsCount = Math.max(
+        0,
+        Math.min(80, Math.round(Number(parsedPayload.relicsCount) || 0)),
+        relicIds.length,
+      );
       const unitId = sanitizeLabel(parsedPayload.unitId || '', 36);
 
       if (!callsign) {
@@ -5420,6 +5467,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
           runs: (Number(prev.runs) || 1) + 1,
           cardsTotal: (Number(prev.cardsTotal) || 0) + cardsMastered,
           accuracy: Math.max(Number(prev.accuracy) || 0, accuracy),
+          relicIds: mergeRelicIdArrays(prev.relicIds, relicIds),
           relicsCount: Math.max(Number(prev.relicsCount) || 0, relicsCount),
           unitId,
           updatedAt: Date.now(),
@@ -5437,6 +5485,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
           runs: 1,
           cardsTotal: cardsMastered,
           accuracy,
+          relicIds,
           relicsCount,
           unitId,
           createdAt: Date.now(),
@@ -5455,6 +5504,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         grantedHousePts: grantedHousePts,
         maxCombo,
         accuracy,
+        relicIds,
         relicsCount,
         unitId,
       });
@@ -5897,6 +5947,8 @@ Return ONLY the spoken script text with no quotes or markdown.`;
           readingPts: 0,
           storiesCompleted: 0,
           chessPts: 0,
+          relicIds: Array.isArray(e.relicIds) ? e.relicIds : [],
+          relicsCount: Number(e.relicsCount) || 0,
           stealth: Boolean(e.stealth),
           updatedAt: Date.now(),
         };
