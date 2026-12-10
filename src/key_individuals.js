@@ -656,9 +656,9 @@ export function generateKeyIndividualCardHTML(person) {
               </span>
               ${buildEntityPortraitAudioBtnHTML(person, true)}
             </div>
-            <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 0 0 4px 0;">
-              <h3 style="margin: 0; color: var(--primary); font-family: var(--font-heading); font-size: 1.2rem; line-height: 1.28;">${person.name}</h3>
-              ${buildEntityPronounceBtnHTML(person, false)}
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; flex-wrap: nowrap; margin: 0 0 4px 0;">
+              <h3 style="margin: 0; color: var(--primary); font-family: var(--font-heading); font-size: ${String(person.name || '').length > 17 ? '1.08rem' : '1.18rem'}; line-height: 1.26; min-width: 0; flex: 1;">${person.name}</h3>
+              <span style="flex-shrink: 0;">${buildEntityPronounceBtnHTML(person, false)}</span>
             </div>
             ${lifespanHtml}
             <p style="margin: 0 0 10px 0; color: var(--text-muted); font-size: 0.81rem; font-weight: 700; text-transform: ${isKs2 ? 'none' : 'uppercase'}; letter-spacing: ${isKs2 ? '0.01em' : '0.06em'}; line-height: 1.35;">${isKs2 ? String(person.role || person.group || '').split(/[—;]/)[0].trim() : person.role || person.group || ''}</p>

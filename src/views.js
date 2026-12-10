@@ -2264,18 +2264,6 @@ export function renderIndividualsView() {
     return;
   }
 
-  const topBar = document.createElement('div');
-  topBar.style.maxWidth = '1220px';
-  topBar.style.margin = '0 auto';
-  topBar.style.padding = '16px 20px 0 20px';
-  topBar.innerHTML = `
-    <button type="button" id="individuals-return-btn" onclick="if(window.returnToSavedOrigin){window.returnToSavedOrigin('${unitId || ''}');}else if(window.switchView){window.switchView('lessons', '${unitId || ''}');}" style="background: #f8fafc; border: 1.5px solid #cbd5e1; color: #0f172a; border-radius: 8px; padding: 7px 14px; font-size: 0.84rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 7px;">
-      <i class="fa-solid fa-arrow-left"></i>
-      <span>${returnBtnLabel}</span>
-    </button>
-  `;
-  container.appendChild(topBar);
-
   import('./key_individuals.js').then(({ initKeyIndividualsTask }) => {
     initKeyIndividualsTask(container, agents);
   });
