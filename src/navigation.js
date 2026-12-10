@@ -2141,7 +2141,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
               : viewName === 'competitions'
                 ? 'nav-competitions'
                 : viewName === 'chess'
-                  ? 'nav-chess'
+                  ? 'nav-global-games-hub'
                   : 'nav-dashboard';
 
     const activeGlobalEl = document.getElementById(activeGlobalId);

@@ -890,13 +890,9 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
           </span>
         </div>
         <div class="hh-util-right">
-          <button type="button" class="hh-util-btn primary" id="hh-util-pin-btn" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Pin the courses you're studying for 1-tap access">
+          <button type="button" class="hh-util-btn" id="hh-util-pin-btn" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Pin the courses you're studying for 1-tap access">
             <i class="fa-solid fa-thumbtack"></i>
             <span id="hh-util-pin-count"><span class="lbl-desk">${pinnedIds.length > 0 ? `Pin Courses (${pinnedIds.length})` : 'Pin Courses'}</span><span class="lbl-mob">${pinnedIds.length > 0 ? `Pin (${pinnedIds.length})` : 'Pin'}</span></span>
-          </button>
-          <button type="button" class="hh-util-btn" onclick="window.hhOpenProgressBackupModal && window.hhOpenProgressBackupModal()" title="Copy or restore your progress backup code">
-            <i class="fa-solid fa-cloud-arrow-up"></i>
-            <span>Backup</span>
           </button>
         </div>
       </div>

@@ -368,11 +368,6 @@ export function syncStaffUiState() {
   const staffSection = document.getElementById('sidebar-staff-section');
   if (staffSection) staffSection.style.display = active && !inUnit ? 'flex' : 'none';
 
-  const unitShortcut = document.getElementById('nav-staff-portal-shortcut');
-  if (unitShortcut) {
-    unitShortcut.style.display = active && inUnit ? 'flex' : 'none';
-  }
-
   const headerBtn = document.getElementById('btn-cover-modal');
   if (headerBtn) headerBtn.style.display = active ? 'inline-flex' : 'none';
   const copyClassBtn = document.getElementById('btn-copy-class-link');
@@ -427,16 +422,26 @@ export function syncStaffUiState() {
       staffAuthBtn.style.borderColor = 'rgba(16, 185, 129, 0.5)';
       staffAuthBtn.style.color = '#047857';
       staffAuthBtn.style.background = 'rgba(236, 253, 245, 0.9)';
+      staffAuthBtn.style.opacity = '1';
+      staffAuthBtn.style.padding = '';
       if (staffAuthIcon) staffAuthIcon.className = 'fa-solid fa-lock-open';
-      if (staffAuthLabel) staffAuthLabel.textContent = 'Staff';
+      if (staffAuthLabel) {
+        staffAuthLabel.style.display = '';
+        staffAuthLabel.textContent = 'Staff';
+      }
     } else {
       staffAuthBtn.title = 'Staff Login — Unlock Homework Studio & Teacher Diary';
       staffAuthBtn.setAttribute('aria-label', 'Staff Login');
-      staffAuthBtn.style.borderColor = 'rgba(148, 163, 184, 0.45)';
-      staffAuthBtn.style.color = '#64748b';
-      staffAuthBtn.style.background = '';
+      staffAuthBtn.style.borderColor = 'transparent';
+      staffAuthBtn.style.color = '#94a3b8';
+      staffAuthBtn.style.background = 'transparent';
+      staffAuthBtn.style.opacity = '0.65';
+      staffAuthBtn.style.padding = '6px 8px';
       if (staffAuthIcon) staffAuthIcon.className = 'fa-solid fa-lock';
-      if (staffAuthLabel) staffAuthLabel.textContent = 'Staff';
+      if (staffAuthLabel) {
+        staffAuthLabel.style.display = 'none';
+        staffAuthLabel.textContent = 'Staff';
+      }
     }
   }
   if (typeof document !== 'undefined') {

@@ -28,6 +28,7 @@ import {
   isGamesHubEnabledForSchool,
   isArcadeGameAllowedForSchool,
   isEscapeRoomsEnabledForSchool,
+  isChessClubEnabledForSchool,
 } from './engine/school_config.js';
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
 import { stopAllEscapeCinemaVoices } from './interactive_labs/escape_room_brand.js';
@@ -1282,6 +1283,40 @@ export async function renderArcadeView(options = {}) {
         })
         .join('');
 
+    const chessClubSectionHtml =
+      !isKs2Context && isChessClubEnabledForSchool()
+        ? `
+        <section aria-labelledby="gh-club-heading" style="margin-top: 24px;">
+          <div class="gh-section-head">
+            <h2 id="gh-club-heading">Strategy &amp; Club Arena</h2>
+            <p>Play interactive chess against adaptive historical bots or solve tactical puzzles.</p>
+          </div>
+          <div class="gh-games-grid">
+            <article class="gh-card gh-card--game" style="--card-accent: #7c3aed;">
+              <header class="gh-game-head">
+                <div class="gh-game-icon" aria-hidden="true">
+                  <i class="fa-solid fa-chess-knight"></i>
+                </div>
+                <div class="gh-game-badges">
+                  <span class="gh-skill-pill">Strategy Club</span>
+                </div>
+              </header>
+              <div class="gh-game-body">
+                <h3>
+                  <button type="button" class="gh-card-launch gh-chess-club-launch">History Chess Club</button>
+                </h3>
+                <p>Play interactive chess against adaptive historical bots, solve daily tactical puzzles, or challenge a classmate over the board.</p>
+              </div>
+              <footer class="gh-card-footer">
+                <span class="gh-count-meta">Interactive Board &amp; Bots</span>
+                <span class="gh-play-cue">Open Chess Club <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+              </footer>
+            </article>
+          </div>
+        </section>
+      `
+        : '';
+
     const hasAnyCoreOrSiege = Boolean(lexiconFlagshipHtml || siegeFlagshipHtml || coreGames.length > 0);
     viewport.innerHTML = `
       ${
@@ -1309,10 +1344,18 @@ export async function renderArcadeView(options = {}) {
             ? `<div class="gh-empty-notice">All individual Games Hub activities are currently paused for your school.</div>`
             : ''
       }
+      ${chessClubSectionHtml}
     `;
 
     viewport.querySelectorAll('.gh-card-launch').forEach((btn) => {
       btn.addEventListener('click', () => {
+        if (btn.classList.contains('gh-chess-club-launch')) {
+          arcadeAudio.move();
+          if (typeof window.switchView === 'function') {
+            window.switchView('chess');
+          }
+          return;
+        }
         currentGameId = btn.dataset.launch;
         arcadeAudio.move();
         syncArcadeUrl();

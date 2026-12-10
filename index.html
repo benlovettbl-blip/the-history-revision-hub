@@ -283,7 +283,7 @@
     <link rel="stylesheet" href="style.css?v=20261210b" />
   </head>
   <body>
-    <div id="page-curtain" class="page-transition-curtain">
+    <div id="page-curtain" class="page-transition-curtain" aria-hidden="true">
       <i class="fa-solid fa-graduation-cap curtain-logo"></i>
       <div class="curtain-text">Loading History Hub...</div>
     </div>
@@ -373,14 +373,6 @@
               <i class="fa-solid fa-flask-vial" style="color: #c084fc"></i>
               <span>Research Labs</span>
             </div>
-            <div
-              class="nav-item"
-              id="nav-chess"
-              onclick="window.switchView && window.switchView('chess')"
-            >
-              <i class="fa-solid fa-chess-knight" style="color: #a78bfa"></i>
-              <span>Chess Club</span>
-            </div>
           </div>
 
           <!-- Unit Workspace Mode (Visible when inside a Unit / Scheme of Work) -->
@@ -405,10 +397,11 @@
             <div class="nav-item" id="nav-lessons" style="display: none" aria-expanded="false">
               <i class="fa-solid fa-book-open"></i>
               <span id="nav-lessons-label">Enquiry Lessons</span>
-              <span class="unit-lesson-count-pill" id="nav-lessons-count-pill">--</span>
+              <span class="unit-lesson-count-pill" id="nav-lessons-count-pill" aria-hidden="true">--</span>
               <i
                 class="fa-solid fa-chevron-down"
                 id="nav-lessons-chevron"
+                aria-hidden="true"
                 style="
                   margin-left: auto;
                   font-size: 0.72rem;
@@ -563,15 +556,6 @@
             <i class="fa-solid fa-mobile-screen-button" style="font-size: 0.86rem; color: #38bdf8"></i>
             <span id="nav-sidebar-install-label">Install App</span>
           </button>
-          <div
-            class="nav-item"
-            id="nav-staff-portal-shortcut"
-            onclick="window.switchView('department-portal')"
-            style="display: none; padding: 7px 12px; font-size: 0.78rem; border-radius: 8px; background: rgba(59, 130, 246, 0.12); border: 1px solid rgba(96, 165, 250, 0.25)"
-          >
-            <i class="fa-solid fa-landmark" style="font-size: 0.88rem; color: #60a5fa"></i>
-            <span>Department Portal</span>
-          </div>
           <!-- Staff Mode toggle retired: Teacher Guidance & staff resources are open by default on desktop (>= 933px) -->
           <button
             type="button"
@@ -821,10 +805,10 @@
               onclick="window.toggleVerifiedStaffLogin && window.toggleVerifiedStaffLogin()"
               title="Staff Login — Unlock Homework Studio &amp; Teacher Diary"
               aria-label="Staff Login"
-              style="border-color: rgba(148, 163, 184, 0.45); color: #64748b;"
+              style="border-color: transparent; background: transparent; color: #94a3b8; opacity: 0.65; padding: 6px 8px;"
             >
               <i class="fa-solid fa-lock" id="btn-header-staff-auth-icon"></i>
-              <span class="btn-text" id="btn-header-staff-auth-label">Staff</span>
+              <span class="btn-text" id="btn-header-staff-auth-label" style="display: none">Staff</span>
             </button>
 
             <!-- Staff Mode toggle retired: open by default on desktop (>= 933px) -->
@@ -862,6 +846,8 @@
           <div style="max-width: 850px; margin: 0 auto; display: flex; flex-direction: column; gap: 8px;">
             <div style="font-weight: 600; color: var(--text-main, #334155); letter-spacing: 0.3px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 10px;">
               <span>The History Revision Hub &bull; Free Independent Study Portal</span>
+              <span aria-hidden="true">&bull;</span>
+              <a href="/about" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">About &amp; Standards</a>
               <span aria-hidden="true">&bull;</span>
               <a href="/privacy" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">Privacy &amp; Cookies</a>
               <span aria-hidden="true">&bull;</span>

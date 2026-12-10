@@ -2438,6 +2438,10 @@ body.hh-mobile-pupil-mode .hh-unpinned-passport-cta {
   width: fit-content;
 }
 
+.hh-card-inline-stage-tag::before {
+  content: attr(data-badge);
+}
+
 /* Hide redundant non-pinned browse chrome in returning pinned-focus mode until "All Courses" clicked */
 .homepage-dashboard-container.hh-pinned-only-mode .hh-rail-slot-gallery {
   display: block;

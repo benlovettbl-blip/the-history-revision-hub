@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>About &amp; Editorial Standards | The History Revision Hub</title>
+    <meta
+      name="description"
+      content="Editorial and curriculum standards for The History Revision Hub: written by a practising UK History specialist, mapped verbatim to KS2, KS3, Edexcel, AQA, and OCR specifications, with zero AI-generated historical imagery."
+    />
+    <link rel="canonical" href="https://historyrevisionhub.co.uk/about" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#0f172a" />
+    <style>
+      :root {
+        --navy-900: #0f172a;
+        --gold-400: #fbbf24;
+        --slate-50: #f8fafc;
+        --slate-200: #e2e8f0;
+        --slate-600: #475569;
+        --slate-700: #334155;
+        --slate-900: #0f172a;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        -webkit-text-size-adjust: 100%;
+        overflow-x: hidden;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        font-family:
+          -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        background: var(--slate-50);
+        color: var(--slate-900);
+        line-height: 1.62;
+        hyphens: none;
+        overflow-x: hidden;
+        padding-bottom: calc(48px + env(safe-area-inset-bottom, 0px));
+      }
+
+      .top-banner {
+        background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+        color: #ffffff;
+        padding: calc(16px + env(safe-area-inset-top, 0px)) 20px 28px;
+        border-bottom: 3px solid var(--gold-400);
+      }
+
+      .top-banner-inner {
+        max-width: 800px;
+        margin: 0 auto;
+      }
+
+      .nav-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-bottom: 18px;
+      }
+
+      .brand-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+        color: #ffffff;
+        font-weight: 700;
+        font-size: 0.98rem;
+      }
+
+      .brand-chip img {
+        width: 34px;
+        height: 34px;
+        border-radius: 8px;
+        flex-shrink: 0;
+      }
+
+      .back-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 7px 14px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.12);
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        color: #ffffff;
+        text-decoration: none;
+        font-size: 0.86rem;
+        font-weight: 600;
+      }
+
+      .back-pill:hover {
+        background: rgba(255, 255, 255, 0.2);
+      }
+
+      .eyebrow {
+        display: inline-block;
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--gold-400);
+        margin-bottom: 6px;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: clamp(1.45rem, 4.2vw, 2.05rem);
+        line-height: 1.22;
+        letter-spacing: -0.01em;
+      }
+
+      .subtitle {
+        margin: 0;
+        color: #cbd5e1;
+        font-size: 0.96rem;
+        max-width: 66ch;
+      }
+
+      main {
+        max-width: 800px;
+        margin: 22px auto 0;
+        padding: 0 16px;
+      }
+
+      .policy-card {
+        background: #ffffff;
+        border: 1px solid var(--slate-200);
+        border-radius: 14px;
+        padding: 18px 20px;
+        margin-bottom: 16px;
+        box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+      }
+
+      .policy-card h2 {
+        margin: 0 0 10px;
+        font-size: 1.12rem;
+        color: var(--navy-900);
+      }
+
+      .policy-card p {
+        margin: 0 0 12px;
+        color: var(--slate-700);
+        font-size: 0.95rem;
+      }
+
+      .policy-card p:last-child {
+        margin-bottom: 0;
+      }
+
+      .policy-card ul {
+        margin: 8px 0 12px;
+        padding-left: 20px;
+        color: var(--slate-700);
+        font-size: 0.94rem;
+      }
+
+      .policy-card ul:last-child {
+        margin-bottom: 0;
+      }
+
+      .policy-card li + li {
+        margin-top: 6px;
+      }
+
+      .policy-card a {
+        color: #1d4ed8;
+        font-weight: 600;
+      }
+
+      footer {
+        max-width: 800px;
+        margin: 24px auto 0;
+        padding: 16px;
+        text-align: center;
+        font-size: 0.84rem;
+        color: var(--slate-600);
+      }
+
+      footer a {
+        color: var(--navy-900);
+        font-weight: 600;
+      }
+
+      @media (max-width: 600px) {
+        .top-banner {
+          padding-left: 16px;
+          padding-right: 16px;
+        }
+        main {
+          padding: 0 12px;
+        }
+        .policy-card {
+          padding: 15px 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="top-banner">
+      <div class="top-banner-inner">
+        <div class="nav-row">
+          <a class="brand-chip" href="/">
+            <img src="/icon-192.png" alt="The History Revision Hub app icon" width="34" height="34" />
+            <span>The History Revision Hub</span>
+          </a>
+          <a class="back-pill" href="/">&larr; Back to Hub</a>
+        </div>
+        <span class="eyebrow">Editorial &amp; Curriculum Standards</span>
+        <h1>About &amp; Editorial Standards</h1>
+        <p class="subtitle">
+          How <strong>The History Revision Hub</strong> is authored, mapped to UK History specifications,
+          and verified for historical accuracy, accessibility, and privacy.
+        </p>
+      </div>
+    </header>
+
+    <main>
+      <section class="policy-card" aria-labelledby="authorship-heading">
+        <h2 id="authorship-heading">1. Specialist UK History Authorship</h2>
+        <p>
+          <strong>The History Revision Hub</strong> is independently authored and maintained by a practising
+          UK History specialist. It was created to give pupils, parents, and History departments a free,
+          structured, academically rigorous revision platform without paywalls, pupil accounts, or classroom
+          distractions.
+        </p>
+      </section>
+
+      <section class="policy-card" aria-labelledby="spec-heading">
+        <h2 id="spec-heading">2. Verbatim Specification &amp; National Curriculum Alignment</h2>
+        <p>
+          All <strong>52 courses</strong> across Key Stage 2, Key Stage 3, and GCSE (9&ndash;1) are
+          systematically mapped against official UK curriculum requirements and published awarding-body
+          specifications:
+        </p>
+        <ul>
+          <li><strong>Key Stage 2 &amp; Key Stage 3:</strong> Aligned to the National Curriculum for History in England, emphasising chronological security, substantive concepts, and diverse primary perspectives.</li>
+          <li><strong>Pearson Edexcel GCSE (9&ndash;1) History (1HI0):</strong> Key Topics, named individuals, legislation, and Historic Environment studies mapped directly to specification wording and official Assessment Objectives (AO1&ndash;AO4).</li>
+          <li><strong>AQA GCSE (9&ndash;1) History (8145):</strong> Paper 1 and Paper 2 options aligned to specification bullet points, named historical sites, and AQA question tariffs.</li>
+          <li><strong>OCR GCSE (9&ndash;1) Ancient History (J198):</strong> Period and Depth Studies grounded in prescribed ancient literary and archaeological sources.</li>
+        </ul>
+        <p>
+          <em>Independent Publisher Notice:</em> Pearson Edexcel, AQA, and OCR are registered trademarks of
+          their respective awarding organisations. The History Revision Hub is an independent educational
+          resource and is not affiliated with, endorsed by, or approved by Pearson Education Limited, AQA, or
+          OCR.
+        </p>
+      </section>
+
+      <section class="policy-card" aria-labelledby="pedagogy-heading">
+        <h2 id="pedagogy-heading">3. Evidence-Led 5-Stage Historical Pedagogy</h2>
+        <p>Every enquiry lesson follows a consistent, classroom-tested structure:</p>
+        <ul>
+          <li><strong>Spaced Retrieval Starters:</strong> Opening checks retrieve prior learning rather than testing untaught current-lesson material.</li>
+          <li><strong>5-Stage Chronological Narratives:</strong> Prose is written in clear, age-calibrated English with 1-to-1 alignment between digital lessons, Knowledge Organisers, and printable Pupil Workbooks.</li>
+          <li><strong>Rotated Primary Sources:</strong> Each lesson embeds five curated historical sources across written extracts, archival photographs, official decrees, maps, and material culture, paired with concise model interpretations.</li>
+          <li><strong>Examiner-Calibrated Practice:</strong> GCSE questions and model answers reflect real mark-scheme levels, avoiding unverified facts or generic AI filler.</li>
+        </ul>
+      </section>
+
+      <section class="policy-card" aria-labelledby="imagery-heading">
+        <h2 id="imagery-heading">4. Zero AI-Generated Historical Imagery</h2>
+        <p>
+          We maintain a strict ban on AI-generated historical photographs, portraits, or fabricated archival
+          artefacts. Every historical photograph, painting, manuscript, and documentary plate on the platform
+          is sourced from verified public-domain or open-licence collections (such as the Imperial War
+          Museum, The National Archives, Wikimedia Commons, and national museum archives).
+        </p>
+        <p>
+          Full provenance, archive catalogue references, and licence records are published openly on our
+          <a href="/copyright">Copyright &amp; Sources</a> page and in the
+          <a href="/master_rights_register.html">Master Rights Register</a>.
+        </p>
+      </section>
+
+      <section class="policy-card" aria-labelledby="access-privacy-heading">
+        <h2 id="access-privacy-heading">5. Built-In SEND Accessibility &amp; Zero-Account Privacy</h2>
+        <p>
+          Every page includes one-click <strong>Easy Read</strong> dyslexia-friendly typography, four
+          visual-stress coloured page tints (Blue, Yellow, Mint, Peach), and UK studio-voiced read-aloud
+          narration. The platform requires zero student logins, sets zero advertising or analytics cookies,
+          and stores pupil progress strictly locally on the user&rsquo;s own device. Read full technical
+          details in our <a href="/privacy">Privacy &amp; Cookie Policy</a>.
+        </p>
+      </section>
+
+      <section class="policy-card" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">6. Academic Corrections &amp; Contact</h2>
+        <p>
+          Teachers, historians, and students who spot a historical, specification, or attribution detail
+          that can be improved are warmly encouraged to email
+          <a href="mailto:contact@historyrevisionhub.co.uk">contact@historyrevisionhub.co.uk</a>.
+        </p>
+        <p style="font-size: 0.86rem; color: #64748b;">
+          <strong>Last Reviewed:</strong> December 2026 &bull; Published by The History Revision Hub
+          (<code>historyrevisionhub.co.uk</code>)
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      &copy; The History Revision Hub &bull;
+      <a href="/">Return to Learning Portal</a> &bull;
+      <a href="/about">About &amp; Standards</a> &bull;
+      <a href="/privacy">Privacy &amp; Cookies</a> &bull;
+      <a href="/terms">Terms of Use</a> &bull;
+      <a href="/copyright">Copyright &amp; Sources</a>
+    </footer>
+  </body>
+</html>

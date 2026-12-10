@@ -103,6 +103,42 @@ function collectLessonSeoQA(unitId, lesson) {
   return items;
 }
 
+function collectLessonSeoSources(lesson) {
+  const rawSources = lesson?.sources || lesson?.historical_sources || lesson?.primary_sources || [];
+  if (!Array.isArray(rawSources) || rawSources.length === 0) return [];
+
+  const seen = new Set();
+  const normalized = [];
+
+  rawSources.forEach((s, idx) => {
+    if (!s || typeof s !== 'object') return;
+    const letter = s.letter ? String(s.letter).trim() : '';
+    const rawTitle = stripPlainText(s.title || s.source_label || s.label || (letter ? `Source ${letter}` : `Source ${idx + 1}`));
+    const title = letter && !/^source\s+/i.test(rawTitle) && !/^reference map/i.test(rawTitle)
+      ? `Source ${letter}: ${rawTitle}`
+      : rawTitle;
+    const provenance = stripPlainText(
+      s.provenance || s.citation || s.attribution || [s.author, s.date].filter(Boolean).join(', '),
+    );
+    const rawWritten = stripPlainText(s.quote || s.extract || s.text || s.content || '');
+    const rawVisual = stripPlainText(s.caption || s.context || '');
+    const isMap = /^reference map/i.test(rawTitle) || s.type === 'map';
+    const excerpt = trimAtSentence(rawWritten || rawVisual, 340);
+    if (!excerpt || excerpt.length < 30) return;
+
+    const dedupeKey = `${title.toLowerCase()}::${excerpt.slice(0, 60).toLowerCase()}`;
+    if (seen.has(dedupeKey)) return;
+    seen.add(dedupeKey);
+
+    const question = stripPlainText(s.question || s.enquiry_question || '');
+    const priority = rawWritten.length >= 30 && !isMap ? 0 : !isMap ? 1 : 2;
+    normalized.push({ title, provenance, excerpt, question, priority, idx });
+  });
+
+  normalized.sort((a, b) => a.priority - b.priority || a.idx - b.idx);
+  return normalized.slice(0, 2);
+}
+
 function escapeHtml(str = '') {
   return String(str)
     .replace(/&/g, '&amp;')
@@ -171,6 +207,7 @@ function seoCoursePagesPlugin() {
               <a href="/research-labs/historians-cut/" style="margin-right: 12px;">The Historian’s Cut</a>
               <a href="/research-labs/causal-bridge/" style="margin-right: 12px;">Causal Bridge Lab</a>
               <a href="/escape-rooms/" style="font-weight: 700; margin-right: 12px;">History Escape Rooms</a>
+              <a href="/about" style="margin-right: 12px;">About &amp; Standards</a>
               <a href="/privacy" style="margin-right: 12px;">Privacy &amp; Cookies</a>
               <a href="/terms" style="margin-right: 12px;">Terms of Use</a>
               <a href="/copyright">Copyright &amp; Sources</a>
@@ -191,8 +228,8 @@ function seoCoursePagesPlugin() {
           `    <script type="application/ld+json">${JSON.stringify(homeItemListSchema)}</script>\n  </head>`,
         )
         .replace(
-          /<div class="content-container" id="main-content">[\s\S]*?<\/div>/,
-          `<div class="content-container" id="main-content">${homeDirectoryHtml}\n        </div>`,
+          /<div class="content-container" id="main-content"[^>]*>[\s\S]*?<\/div>/,
+          `<div class="content-container" id="main-content" tabindex="-1">${homeDirectoryHtml}\n        </div>`,
         );
 
       fs.writeFileSync(baseIndexPath, enrichedHomeHtml, 'utf8');
@@ -202,6 +239,7 @@ function seoCoursePagesPlugin() {
       let generatedLessonCount = 0;
       let generatedReadingCount = 0;
       let totalIndexedQuestions = 0;
+      let totalIndexedSources = 0;
       const lessonSitemapUrls = [];
       const readingSitemapUrls = [];
       const globalReadingSlugs = new Set();
@@ -327,8 +365,8 @@ function seoCoursePagesPlugin() {
           )
           .replace('</head>', `${extraMetaTags}\n  </head>`)
           .replace(
-            /<div class="content-container" id="main-content">[\s\S]*?<\/div>/,
-            `<div class="content-container" id="main-content">${courseBodyHtml}\n        </div>`,
+            /<div class="content-container" id="main-content"[^>]*>[\s\S]*?<\/div>/,
+            `<div class="content-container" id="main-content" tabindex="-1">${courseBodyHtml}\n        </div>`,
           );
 
         const outRouteDir = path.join(distDir, route.slug);
@@ -364,6 +402,8 @@ function seoCoursePagesPlugin() {
           // Collect all workbook, past-paper & forecast questions + concise model answer summaries
           const lessonQAItems = collectLessonSeoQA(route.unitId, lesson);
           totalIndexedQuestions += lessonQAItems.length;
+          const lessonSources = collectLessonSeoSources(lesson);
+          totalIndexedSources += lessonSources.length;
           const faqEntities = lessonQAItems
             .filter((item) => item.question && item.answer && item.answer.length >= 25)
             .slice(0, 10)
@@ -468,6 +508,19 @@ function seoCoursePagesPlugin() {
                 : ''
             }
             ${
+              lessonSources.length > 0
+                ? `<section aria-label="Archival Primary Sources" style="margin-bottom: 22px;">
+              <h2 style="font-size: 1.18rem; margin-bottom: 10px;">Archival Primary Sources</h2>
+              ${lessonSources
+                .map(
+                  (src) =>
+                    `<div style="margin-bottom: 14px;"><h3 style="font-size: 1rem; margin: 0 0 4px 0;">${escapeHtml(src.title)}</h3>${src.provenance ? `<p style="margin: 0 0 4px 0; font-size: 0.86rem; opacity: 0.85;">${escapeHtml(src.provenance)}</p>` : ''}<blockquote style="margin: 4px 0 6px 0; padding-left: 12px; border-left: 3px solid rgba(148,163,184,0.45); line-height: 1.6; font-size: 0.93rem;">${escapeHtml(src.excerpt)}</blockquote>${src.question ? `<p style="margin: 0; font-size: 0.9rem;"><strong>Enquiry Question:</strong> ${escapeHtml(src.question)}</p>` : ''}</div>`,
+                )
+                .join('\n              ')}
+            </section>`
+                : ''
+            }
+            ${
               lessonQAItems.length > 0
                 ? `<section aria-label="Exam and Practice Questions" style="margin-bottom: 22px;">
               <h2 style="font-size: 1.18rem; margin-bottom: 10px;">Exam &amp; Practice Questions with Model Answer Summaries</h2>
@@ -485,6 +538,7 @@ function seoCoursePagesPlugin() {
               ${nextLessonLink}
               <a href="/${escapeHtml(route.slug)}/" style="font-weight: 700; margin-right: 14px;">Course Overview</a>
               <a href="/" style="margin-right: 14px;">All Courses</a>
+              <a href="/about" style="margin-right: 14px;">About &amp; Standards</a>
               <a href="/privacy">Privacy &amp; Cookies</a>
             </nav>
           </article>`;
@@ -521,8 +575,8 @@ function seoCoursePagesPlugin() {
             )
             .replace('</head>', `${lessonExtraMeta}\n  </head>`)
             .replace(
-              /<div class="content-container" id="main-content">[\s\S]*?<\/div>/,
-              `<div class="content-container" id="main-content">${lessonBodyHtml}\n        </div>`,
+              /<div class="content-container" id="main-content"[^>]*>[\s\S]*?<\/div>/,
+              `<div class="content-container" id="main-content" tabindex="-1">${lessonBodyHtml}\n        </div>`,
             );
 
           const outLessonDir = path.join(outRouteDir, lessonSlug);
@@ -619,6 +673,7 @@ function seoCoursePagesPlugin() {
               ${pairedLessonSlug ? `<a href="/${escapeHtml(route.slug)}/${escapeHtml(pairedLessonSlug)}/" style="font-weight: 700; margin-right: 14px;">&larr; Paired Enquiry Lesson</a>` : ''}
               <a href="/${escapeHtml(route.slug)}/" style="margin-right: 14px;">Course Overview</a>
               <a href="/" style="margin-right: 14px;">All Courses</a>
+              <a href="/about" style="margin-right: 14px;">About &amp; Standards</a>
               <a href="/privacy">Privacy &amp; Cookies</a>
             </nav>
           </article>`;
@@ -660,8 +715,8 @@ function seoCoursePagesPlugin() {
             )
             .replace('</head>', `${readingExtraMeta}\n  </head>`)
             .replace(
-              /<div class="content-container" id="main-content">[\s\S]*?<\/div>/,
-              `<div class="content-container" id="main-content">${readingBodyHtml}\n        </div>`,
+              /<div class="content-container" id="main-content"[^>]*>[\s\S]*?<\/div>/,
+              `<div class="content-container" id="main-content" tabindex="-1">${readingBodyHtml}\n        </div>`,
             );
 
           const outReadDir = path.join(outReadingBaseDir, readingSlug);
@@ -766,8 +821,8 @@ function seoCoursePagesPlugin() {
           `    <meta property="og:image" content="${escapeHtml(escapeGalleryOgImg)}" />\n    <meta name="twitter:card" content="summary_large_image" />\n    <script type="application/ld+json">${JSON.stringify(escapeGallerySchema)}</script>\n  </head>`,
         )
         .replace(
-          /<div class="content-container" id="main-content">[\s\S]*?<\/div>/,
-          `<div class="content-container" id="main-content">${escapeGalleryBodyHtml}\n        </div>`,
+          /<div class="content-container" id="main-content"[^>]*>[\s\S]*?<\/div>/,
+          `<div class="content-container" id="main-content" tabindex="-1">${escapeGalleryBodyHtml}\n        </div>`,
         );
       const escapeRoomsBaseDir = path.join(distDir, ESCAPE_ROOMS_GALLERY_SEO.slug);
       fs.mkdirSync(escapeRoomsBaseDir, { recursive: true });
@@ -852,8 +907,8 @@ function seoCoursePagesPlugin() {
             `    <meta name="keywords" content="${escapeHtml([...item.boardTags, ...(item.keywords || [])].join(', '))}" />\n    <meta property="og:image" content="${escapeHtml(itemOgImg)}" />\n    <meta name="twitter:card" content="summary_large_image" />\n    <script type="application/ld+json">${JSON.stringify(itemSchema)}</script>\n  </head>`,
           )
           .replace(
-            /<div class="content-container" id="main-content">[\s\S]*?<\/div>/,
-            `<div class="content-container" id="main-content">${itemBodyHtml}\n        </div>`,
+            /<div class="content-container" id="main-content"[^>]*>[\s\S]*?<\/div>/,
+            `<div class="content-container" id="main-content" tabindex="-1">${itemBodyHtml}\n        </div>`,
           );
         const itemOutDir = path.join(escapeRoomsBaseDir, item.slug);
         fs.mkdirSync(itemOutDir, { recursive: true });
@@ -939,8 +994,8 @@ function seoCoursePagesPlugin() {
           `    <meta name="twitter:card" content="summary" />\n    <script type="application/ld+json">${JSON.stringify(researchLabsHubSchema)}</script>\n  </head>`,
         )
         .replace(
-          /<div class="content-container" id="main-content">[\s\S]*?<\/div>/,
-          `<div class="content-container" id="main-content">${researchLabsHubBodyHtml}\n        </div>`,
+          /<div class="content-container" id="main-content"[^>]*>[\s\S]*?<\/div>/,
+          `<div class="content-container" id="main-content" tabindex="-1">${researchLabsHubBodyHtml}\n        </div>`,
         );
       const researchLabsBaseDir = path.join(distDir, RESEARCH_LABS_HUB_SEO.slug);
       fs.mkdirSync(researchLabsBaseDir, { recursive: true });
@@ -1036,8 +1091,8 @@ function seoCoursePagesPlugin() {
             `    <meta name="keywords" content="${escapeHtml((lab.keywords || []).join(', '))}" />\n    <meta name="twitter:card" content="summary" />\n    <script type="application/ld+json">${JSON.stringify(labSchema)}</script>\n  </head>`,
           )
           .replace(
-            /<div class="content-container" id="main-content">[\s\S]*?<\/div>/,
-            `<div class="content-container" id="main-content">${labBodyHtml}\n        </div>`,
+            /<div class="content-container" id="main-content"[^>]*>[\s\S]*?<\/div>/,
+            `<div class="content-container" id="main-content" tabindex="-1">${labBodyHtml}\n        </div>`,
           );
         const labOutDir = path.join(researchLabsBaseDir, lab.labSlug);
         fs.mkdirSync(labOutDir, { recursive: true });
@@ -1049,6 +1104,7 @@ function seoCoursePagesPlugin() {
       const buildDateIso = new Date().toISOString().slice(0, 10);
       const sitemapEntries = [
         `  <url>\n    <loc>${SITE_ORIGIN}/</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>`,
+        `  <url>\n    <loc>${SITE_ORIGIN}/about</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.65</priority>\n  </url>`,
         `  <url>\n    <loc>${SITE_ORIGIN}/privacy</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>`,
         `  <url>\n    <loc>${SITE_ORIGIN}/terms</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>`,
         `  <url>\n    <loc>${SITE_ORIGIN}/copyright</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>`,
@@ -1078,7 +1134,7 @@ function seoCoursePagesPlugin() {
       fs.writeFileSync(path.resolve(process.cwd(), 'public', 'sitemap.xml'), sitemapXml, 'utf8');
 
       console.log(
-        `[seo-course-pages-generator] Generated ${generatedCount} course pages + ${generatedLessonCount} lesson pages + ${generatedReadingCount} literary companion pages (${totalIndexedQuestions} indexed exam/practice Q&As) + /schools/ + ${researchLabSitemapUrls.length} research-labs SEO pages + ${escapeSitemapUrls.length} escape-room SEO pages + sitemap.xml (${SEO_UNIT_ROUTES.length + generatedLessonCount + generatedReadingCount + researchLabSitemapUrls.length + escapeSitemapUrls.length + 2} URLs) in dist/.`,
+        `[seo-course-pages-generator] Generated ${generatedCount} course pages + ${generatedLessonCount} lesson pages + ${generatedReadingCount} literary companion pages (${totalIndexedQuestions} indexed exam/practice Q&As, ${totalIndexedSources} indexed primary sources) + /schools/ + ${researchLabSitemapUrls.length} research-labs SEO pages + ${escapeSitemapUrls.length} escape-room SEO pages + sitemap.xml (${SEO_UNIT_ROUTES.length + generatedLessonCount + generatedReadingCount + researchLabSitemapUrls.length + escapeSitemapUrls.length + 5} URLs) in dist/.`,
       );
     },
   };

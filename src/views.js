@@ -480,7 +480,7 @@ export function renderDashboard() {
       ? `
         <div class="module-card-img" style="position: relative; height: 130px; overflow: hidden; background: #0a101f; margin: -12px -12px 10px -12px; border-bottom: 1px solid var(--border-glass, #e2e8f0); flex-shrink: 0;">
           <img src="${thumbUrl}" width="320" height="180" alt="" aria-hidden="true"${bgLoadingAttr} onerror="this.onerror=null;this.src='${imageUrl}';" style="position: absolute; top: -10px; left: -10px; right: -10px; bottom: -10px; width: calc(100% + 20px); height: calc(100% + 20px); object-fit: cover; object-position: ${bgPos}; filter: blur(12px) brightness(0.35); opacity: 0.7; transform: scale(1.1); pointer-events: none;" />
-          <img src="${thumbUrl}" width="320" height="180" alt="${displayTitle}"${imgLoadingAttr} onerror="this.onerror=null;this.src='${imageUrl}';" onload="if(this.naturalWidth > this.naturalHeight * 1.18){this.style.objectFit='cover';this.style.objectPosition='${bgPos}';}" style="position: relative; z-index: 2; width: 100%; height: 100%; object-fit: contain; object-position: center; display: block; filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)); transition: transform 0.3s ease;" />
+          <img src="${thumbUrl}" width="320" height="180" alt="" aria-hidden="true"${imgLoadingAttr} onerror="this.onerror=null;this.src='${imageUrl}';" onload="if(this.naturalWidth > this.naturalHeight * 1.18){this.style.objectFit='cover';this.style.objectPosition='${bgPos}';}" style="position: relative; z-index: 2; width: 100%; height: 100%; object-fit: contain; object-position: center; display: block; filter: drop-shadow(0 3px 8px rgba(0,0,0,0.5)); transition: transform 0.3s ease;" />
           ${trailerBadgeHtml}
         </div>
       `
@@ -511,7 +511,7 @@ export function renderDashboard() {
         ${cardImgHtml}
         <div class="module-card-body" style="position: relative; z-index: 2; padding: 0; flex-grow: 1; display: flex; flex-direction: column; min-width: 0;">
           <div style="flex-grow: 1; min-width: 0;">
-            <span class="hh-card-inline-stage-tag" style="background: ${cardBadgeBg};">${badgeText}</span>
+            <span class="hh-card-inline-stage-tag" data-badge="${badgeText.replace(/"/g, '&quot;')}" aria-hidden="true" style="background: ${cardBadgeBg};"></span>
             <h4 style="margin: 0 0 5px 0; font-size: 0.94rem; font-weight: 700; line-height: 1.25; color: var(--text-main, #0f172a); font-family: 'Playfair Display', serif; min-height: 2.5em;" title="${displayTitle}">${displayTitle}</h4>
             <p style="margin: 0; font-size: 0.77rem; line-height: 1.38; color: var(--text-muted, #64748b); font-style: italic; min-height: 4.15em;" title="${displayEnquiry}">"${displayEnquiry}"</p>
           </div>
