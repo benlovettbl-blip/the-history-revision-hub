@@ -1189,7 +1189,7 @@ export function renderLesson(lesson) {
           .trim();
 
   const isNarrativeAudioPending = Boolean(lesson.narrative_audio_pending);
-  const heroListenLessonPillHtml = !isTrip && !isNarrativeAudioPending
+  const heroListenLessonPillHtml = !isTrip
     ? `<button type="button" class="lesson-hero-inline-pill hh-hero-listen-pill no-print" onclick="event.stopPropagation(); window.hhPlayFullLessonPodcast && window.hhPlayFullLessonPodcast(this);" title="Listen to the full lesson read aloud hands-free">
         <i class="fa-solid fa-headphones" aria-hidden="true"></i>
         <span>Listen to Lesson</span>
@@ -2252,7 +2252,7 @@ export function renderLesson(lesson) {
             </div>
             <div style="display: inline-flex; align-items: center; gap: 8px;">
               ${prologueVoiceBadge}
-              ${isNarrativeAudioPending ? '' : renderAudioPlaybackBar('Listen to Historical Setting', 'prologue-audio-bar')}
+              ${renderAudioPlaybackBar('Listen to Historical Setting', 'prologue-audio-bar')}
             </div>
           </div>
           <p class="historical-editorial-lede-text">
@@ -5971,7 +5971,7 @@ export function renderLesson(lesson) {
                 `
                     : ''
                 }
-                ${isNarrativeAudioPending || block.audio_pending ? '' : renderAudioPlaybackBar('Read Aloud Paragraph')}
+                ${renderAudioPlaybackBar('Read Aloud Paragraph')}
               </div>
             </div>
           </div>
@@ -5994,7 +5994,7 @@ export function renderLesson(lesson) {
             </div>
             <div class="narrative-chunk-audio" style="flex-shrink: 0; margin-left: 6px; margin-top: 1px; display: inline-flex; align-items: center; gap: 6px;">
               ${renderStageSpotlightBtnHTML(index)}
-              ${isNarrativeAudioPending || block.audio_pending ? '' : renderAudioPlaybackBar('Read Aloud Paragraph')}
+              ${renderAudioPlaybackBar('Read Aloud Paragraph')}
             </div>
           </div>
         `;
@@ -6246,7 +6246,7 @@ export function renderLesson(lesson) {
       const resolvedStudioUnit = String(window.currentUnitId || unitId || '').trim();
       const resolvedStudioLesson = lesson && lesson.id ? String(lesson.id).trim() : '';
       const studioAudioAttr =
-        resolvedStudioUnit && resolvedStudioLesson
+        !isNarrativeAudioPending && !block.audio_pending && resolvedStudioUnit && resolvedStudioLesson
           ? ` data-studio-audio="/audio/lessons/${encodeURIComponent(resolvedStudioUnit)}/${encodeURIComponent(resolvedStudioLesson)}_b${index + 1}.mp3"`
           : '';
 
@@ -6307,7 +6307,7 @@ export function renderLesson(lesson) {
                     <span style="font-family: 'Inter', sans-serif; font-size: 0.68rem; font-weight: 800; background: #d1fae5; color: #047857; padding: 2px 6px; border-radius: 3px; text-transform: uppercase;">Extension Tier</span>
                   </div>
                   <div class="narrative-chunk-audio" style="flex-shrink: 0; margin-left: 6px; margin-top: 1px;">
-                    ${isNarrativeAudioPending || block.audio_pending ? '' : renderAudioPlaybackBar('Read Aloud Paragraph (Level 4)')}
+                    ${renderAudioPlaybackBar('Read Aloud Paragraph (Level 4)')}
                   </div>
                 </div>
                 <div class="narrative-text" style="width: 100%; line-height: 1.65; font-size: 1.15rem; color:#1e293b;">${l4StyledContent}</div>

@@ -463,7 +463,7 @@
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
-      "schemaQuestions": 36,
+      "schemaQuestions": 31,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.4,
       "minAnswerPt": 9.5
@@ -1243,5 +1243,5 @@
       "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-10T18:37:06.590Z"
+  "generatedAt": "2026-12-10T20:35:07.315Z"
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-10T18:37:40.116Z",
+  "updatedAt": "2026-12-10T20:35:21.593Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "dda4c851576d8c4e555340f67c0f014ea17bffae85bcc24b65c181dcb4df8279",
@@ -4106,18 +4106,18 @@
       "uploadedAt": "2026-12-09T23:54:56.649Z"
     },
     "pdfs/gcse_cold_war_pupil_workbook_KT2.pdf": {
-      "sha256": "5c9c9e8163665199c52c8437bf294531d456a1f24e5069fb8502b54cc2847ee9",
-      "md5": "520f4877678af935a63d12641665ca53",
+      "sha256": "35d76ed23fe14d457e18c58f7fc198bb255c9231b85792ca1f9187f62262680b",
+      "md5": "62b8c280c85359a6d8e98b9f18a3cda3",
       "bytes": 2442653,
-      "mtimeMs": 1796907405046,
-      "uploadedAt": "2026-12-10T13:03:20.899Z"
+      "mtimeMs": 1796934799172,
+      "uploadedAt": "2026-12-10T20:35:20.973Z"
     },
     "pdfs/gcse_cold_war_pupil_workbook_KT1.pdf": {
-      "sha256": "5c755556c2a382d54d9ed5a36d81fd4343d9054df102eaf86daaf75ab10e02c9",
-      "md5": "dea49684d22cd5b61fbfd757d1b149e5",
+      "sha256": "5ee23a4720ca6296fe146662e1bec592e818193b14f09d95cda50a348f6ce737",
+      "md5": "75115934116633bbcb0b2791bfaf7712",
       "bytes": 2479781,
-      "mtimeMs": 1796907399626,
-      "uploadedAt": "2026-12-10T13:03:20.950Z"
+      "mtimeMs": 1796934794555,
+      "uploadedAt": "2026-12-10T20:35:20.950Z"
     },
     "pdfs/gcse_cold_war_pupil_workbook_master_markscheme.pdf": {
       "sha256": "8d025d35fe5dbcde72470a3285e61c898a10d44927e530363c029e86521a1fc2",
@@ -4127,39 +4127,39 @@
       "uploadedAt": "2026-12-09T23:54:56.878Z"
     },
     "pdfs/gcse_cold_war_pupil_workbook_KT3.pdf": {
-      "sha256": "bc5e368244802fc4575eceb41b1c3ce0a6ac682e9fd44264229a6f43fbec0047",
-      "md5": "88973857f8600e33fb29dd958a039a4a",
+      "sha256": "193dea8b128dac3f38b961a77b927fdd604ab3aa68c7c5a9fea25fcc500446e5",
+      "md5": "c8801cc149e1008bf8b2d6a1eecce18d",
       "bytes": 2210818,
-      "mtimeMs": 1796907411012,
-      "uploadedAt": "2026-12-10T13:03:21.010Z"
+      "mtimeMs": 1796934803461,
+      "uploadedAt": "2026-12-10T20:35:21.124Z"
     },
     "pdfs/gcse_cold_war_retrieval_companion.pdf": {
-      "sha256": "1ce03e810c1923f0ed2dfd2aa6d40462fbe172d57df01cb4e2b6fad8c13e3daa",
-      "md5": "c4ed25334881b84491b631742c095ca3",
-      "bytes": 1783444,
-      "mtimeMs": 1796858415410,
-      "uploadedAt": "2026-12-09T23:54:57.271Z"
+      "sha256": "07bbb4c376c9f0e6d4aadda181392542a30c9db58d974cb6dd9f53dc211b2383",
+      "md5": "6d7ee5453466c50619eb0d5b9655e3c2",
+      "bytes": 1843825,
+      "mtimeMs": 1796934905726,
+      "uploadedAt": "2026-12-10T20:35:21.030Z"
     },
     "pdfs/gcse_cold_war_retrieval_answer_key.pdf": {
-      "sha256": "e0858901bd80fade27747c67a53662af413a5558c747be9a7f38faeb0e0acdce",
-      "md5": "849706ed15a1ac7755270cd957055b9b",
-      "bytes": 602506,
-      "mtimeMs": 1796858417313,
-      "uploadedAt": "2026-12-09T23:54:57.291Z"
+      "sha256": "a347eeeeea184bd1d43f5c699636b1a8c3c674128525e425505d48d8f1c6da2d",
+      "md5": "898e67fa426416ad57a7f2017f267cbe",
+      "bytes": 604751,
+      "mtimeMs": 1796934907108,
+      "uploadedAt": "2026-12-10T20:35:20.923Z"
     },
     "pdfs/gcse_cold_war_pupil_workbook_master.pdf": {
-      "sha256": "48c8fbfd2466280befa3d711bb58f823a2646e98eee2bb75416349dcf59133a1",
-      "md5": "3e98b723080771902a7ea597191c1484",
-      "bytes": 5935227,
-      "mtimeMs": 1796907418445,
-      "uploadedAt": "2026-12-10T13:03:21.311Z"
+      "sha256": "992514f3c760c2d1bb5e821a555caeea28e98ae35f9979690f308037631d693a",
+      "md5": "add86d72716cb46bdff8301f2c77ab9d",
+      "bytes": 5935228,
+      "mtimeMs": 1796934810106,
+      "uploadedAt": "2026-12-10T20:35:21.137Z"
     },
     "pdfs/gcse_cold_war_textbook_KT1.pdf": {
-      "sha256": "7e6c6dd4d15b9098ffe6e6670bea3b09263c1d433fdf70bdb8a52ea16956e29b",
-      "md5": "621c7cf4117846b6c62e3a7fabd70993",
-      "bytes": 2065792,
-      "mtimeMs": 1796058866191,
-      "uploadedAt": "2026-12-09T23:54:57.356Z"
+      "sha256": "da93369ea93c1fd3780877536ba69a2a3c5e8cc99d73284369bc346175a77610",
+      "md5": "72bdce6d274039115754088bd88d0483",
+      "bytes": 1779499,
+      "mtimeMs": 1796934888222,
+      "uploadedAt": "2026-12-10T20:35:21.009Z"
     },
     "pdfs/gcse_cold_war_scheme_of_work.pdf": {
       "sha256": "0ad48530be923cd3b7046e52ff91c70ccf11711248dca965af525734cdcc5246",
@@ -4169,39 +4169,39 @@
       "uploadedAt": "2026-12-09T23:54:57.383Z"
     },
     "pdfs/gcse_cold_war_textbook_KT3.pdf": {
-      "sha256": "962cdd2cfbe311963b1d4d64cfda2b64e16f2679c2df92cf291dd2d16f88ace6",
-      "md5": "b4e7384e74f4f2eb234d2b70fb47b87f",
-      "bytes": 2100342,
-      "mtimeMs": 1796058866319,
-      "uploadedAt": "2026-12-09T23:54:57.404Z"
+      "sha256": "3decf83b112b8365a18e3668b2986ecb7ee1e9a1bb00191ab646628b1b88ac23",
+      "md5": "dda1b380421a80b61cc8e9e4a3a85097",
+      "bytes": 1814870,
+      "mtimeMs": 1796934900822,
+      "uploadedAt": "2026-12-10T20:35:21.249Z"
     },
     "pdfs/gcse_cold_war_textbook_KT2.pdf": {
-      "sha256": "0f006c45dd9628109a226403edb0f677ec3f77c7ea8ffba52cf55af3ae1ffb09",
-      "md5": "566bf1a750736b10cb47ba0e00cff973",
-      "bytes": 2355295,
-      "mtimeMs": 1796058866218,
-      "uploadedAt": "2026-12-09T23:54:57.423Z"
+      "sha256": "4f726c9a338e94d8f8b7f7ce1a8e0d43da5a55c9fda8605e4ab567b73e9fdd65",
+      "md5": "235f1208e18e547da895285a0e7514e4",
+      "bytes": 1961585,
+      "mtimeMs": 1796934894531,
+      "uploadedAt": "2026-12-10T20:35:21.000Z"
     },
     "pdfs/gcse_cold_war/gcse_cold_war_lesson_01_workbook.pdf": {
-      "sha256": "7c8cf8277168ba63106434ecdf9225ff2d578fb9f20520cf2e470786e5a710fa",
-      "md5": "15be74002d19b6f597f20148b197f0b2",
-      "bytes": 533433,
-      "mtimeMs": 1796591930445,
-      "uploadedAt": "2026-12-09T23:54:57.457Z"
+      "sha256": "474de26e401a54bfe9212694dd74b9f9acdcef4942c64a0ca0c3dfbe9e2ac9ea",
+      "md5": "f13d60f66067009bca4030afbbcdf6ee",
+      "bytes": 574485,
+      "mtimeMs": 1796934908642,
+      "uploadedAt": "2026-12-10T20:35:21.166Z"
     },
     "pdfs/gcse_cold_war/gcse_cold_war_lesson_02_workbook.pdf": {
-      "sha256": "6d75751efe6b01c548fd05e9d88400c7d907a401ed92e125048dad1f8fc342e8",
-      "md5": "54fdd1f0d69edc7d357262653f916bf0",
-      "bytes": 500257,
-      "mtimeMs": 1796591930871,
-      "uploadedAt": "2026-12-09T23:54:57.497Z"
+      "sha256": "0e574b1af770af60d63e31a341071669f1ae22ee2128154ff6a08c285fe06b46",
+      "md5": "89a69336fde49f3275a4231055537cbc",
+      "bytes": 520017,
+      "mtimeMs": 1796934909158,
+      "uploadedAt": "2026-12-10T20:35:21.153Z"
     },
     "pdfs/gcse_cold_war/gcse_cold_war_lesson_03_workbook.pdf": {
-      "sha256": "7cdec6a98eaa02150392b4278d7e54e1df027ac4b8884f24466bd9d9ec9370cc",
-      "md5": "224aa283c8ae465e93f039ab4413f747",
-      "bytes": 535234,
-      "mtimeMs": 1796591931320,
-      "uploadedAt": "2026-12-09T23:54:57.516Z"
+      "sha256": "543690fce3bac5bd5ba8b7806f9f8151be1da96c4af4d4b038f8e705724043c3",
+      "md5": "3c99c5356fbbb305b64b7c0bd252f9ef",
+      "bytes": 555001,
+      "mtimeMs": 1796934909689,
+      "uploadedAt": "2026-12-10T20:35:21.262Z"
     },
     "pdfs/gcse_cold_war/gcse_cold_war_Guided_Quick_Story_Pack.pdf": {
       "sha256": "165743a35a998170552b4dbc19fb893a5391e613ac1df6785b92b846c2358017",
@@ -4211,67 +4211,67 @@
       "uploadedAt": "2026-12-09T23:54:57.538Z"
     },
     "pdfs/gcse_cold_war/gcse_cold_war_lesson_04_workbook.pdf": {
-      "sha256": "699b8792ffc64992cf3a6bd4bf87b01e4900da84fb6b6e09ca3a18fea2a58816",
-      "md5": "bf617c05eebc7d0e9d0edbc17ef02ce4",
-      "bytes": 498301,
-      "mtimeMs": 1796591931722,
-      "uploadedAt": "2026-12-09T23:54:57.554Z"
+      "sha256": "5c008e1342b381efc052e8de90b579f9a586891c0a70d3f625b64b367ec41ebb",
+      "md5": "f76a90bee863b31039bcc6f769cb2338",
+      "bytes": 518118,
+      "mtimeMs": 1796934910232,
+      "uploadedAt": "2026-12-10T20:35:21.276Z"
     },
     "pdfs/gcse_cold_war/gcse_cold_war_lesson_06_workbook.pdf": {
-      "sha256": "b896aa1b6809f522cc859c7ef92dba021373300a7a9e07c1b83cd8be9a4c0869",
-      "md5": "860b1d6d4c58713393a14906b5814bd3",
-      "bytes": 502321,
-      "mtimeMs": 1796591932972,
-      "uploadedAt": "2026-12-09T23:54:57.579Z"
+      "sha256": "3b1af1a7c283ff4c5948bd660ca23255f4c3ed10dce6c59f7df49733adb194db",
+      "md5": "41c1c8c7b79187d3603c822c4ec43044",
+      "bytes": 521157,
+      "mtimeMs": 1796934911865,
+      "uploadedAt": "2026-12-10T20:35:21.437Z"
     },
     "pdfs/gcse_cold_war/gcse_cold_war_lesson_05_workbook.pdf": {
-      "sha256": "506cbdc7f568ed4bda324891ef6619fb1d97152eddcdfede0936b802203dfc6d",
-      "md5": "f48a2705663b16fb3ec2b5727e4f11fb",
-      "bytes": 540108,
-      "mtimeMs": 1796591932639,
-      "uploadedAt": "2026-12-09T23:54:57.652Z"
+      "sha256": "05005e7b32f64d4b84a293db9eb82f3df9a99879e62b3f6e27b34c2b72b5e357",
+      "md5": "d290107759ee2a69433ff16f8c7ff6b5",
+      "bytes": 558611,
+      "mtimeMs": 1796934911291,
+      "uploadedAt": "2026-12-10T20:35:21.289Z"
     },
     "pdfs/gcse_cold_war/gcse_cold_war_lesson_08_workbook.pdf": {
-      "sha256": "1a8e7fe9d62734bda9568a5422f6c2d7fdde5a74e497f53480b86c7af9b7fec1",
-      "md5": "632fcc76fd931f4652c4d0027767aa74",
-      "bytes": 504723,
-      "mtimeMs": 1796591933771,
-      "uploadedAt": "2026-12-09T23:54:57.723Z"
+      "sha256": "6e688470d0317732c654dc1c238670202c05dde769ccbcfda15f4815fb4e07f3",
+      "md5": "9823d6713a76d2afad806a7f3171ffb1",
+      "bytes": 525069,
+      "mtimeMs": 1796934912966,
+      "uploadedAt": "2026-12-10T20:35:21.374Z"
     },
     "pdfs/gcse_cold_war/gcse_cold_war_lesson_09_workbook.pdf": {
-      "sha256": "b50a758bc68ccfbfb88a4ecf0122f05fbad887a94f0f0d96c3c2e37bca593c15",
-      "md5": "c9ec5d8edb6bed0692fd3517d5a04cef",
-      "bytes": 547950,
-      "mtimeMs": 1796591934725,
-      "uploadedAt": "2026-12-09T23:54:57.818Z"
+      "sha256": "7382de2d2c27367098cff37d5e594b86850fdcd963b706a5ba9630daee5aeee8",
+      "md5": "e22c780c21ebd5edd662b9279459b45b",
+      "bytes": 567621,
+      "mtimeMs": 1796934914072,
+      "uploadedAt": "2026-12-10T20:35:21.434Z"
     },
     "pdfs/gcse_cold_war/gcse_cold_war_lesson_07_workbook.pdf": {
-      "sha256": "b7f6257cdbcb199cb80f53105f3aa1db2c8544881af12b38def14b98b0c94bed",
-      "md5": "613c1679703637e1f69f1bc1c411401f",
-      "bytes": 546516,
-      "mtimeMs": 1796591933375,
-      "uploadedAt": "2026-12-09T23:54:57.899Z"
+      "sha256": "282b09c380ba5198c02930ae01822f64fb2b9d1475199c675cdb5c24c12ced47",
+      "md5": "2778dd430a9dfea34ca91e33a8c8ac25",
+      "bytes": 566860,
+      "mtimeMs": 1796934912460,
+      "uploadedAt": "2026-12-10T20:35:21.354Z"
     },
     "pdfs/gcse_cold_war/gcse_cold_war_lesson_10_workbook.pdf": {
-      "sha256": "444efeea95830e2bca051fa0e2b525cf2c3bcc0667e70259a3b30f48b348c831",
-      "md5": "3364c3316dc8368eb243ba096c6cfeb6",
-      "bytes": 513751,
-      "mtimeMs": 1796591935120,
-      "uploadedAt": "2026-12-09T23:54:57.962Z"
+      "sha256": "4c7f60df5c82fa2b6248daf935d0c45daea3fbb632ef837c3484c3c1593e2ba2",
+      "md5": "1aef4ab9a1dc0f94a4fdddfefc512e33",
+      "bytes": 533695,
+      "mtimeMs": 1796934914612,
+      "uploadedAt": "2026-12-10T20:35:21.464Z"
     },
     "pdfs/gcse_cold_war/gcse_cold_war_lesson_11_workbook.pdf": {
-      "sha256": "73779764edbd6f884625698cf255988e58af25b7083c4b41206b5eba23c2fcfe",
-      "md5": "7d8f4141cf451492a4c1701e2d63b76b",
-      "bytes": 550955,
-      "mtimeMs": 1796591935589,
-      "uploadedAt": "2026-12-09T23:54:57.978Z"
+      "sha256": "321cce112d5aead02cf343f7e680504cde0596323765031032ca26f5eb82e96c",
+      "md5": "1ce3de4f852dc81311f178903c13d2af",
+      "bytes": 570804,
+      "mtimeMs": 1796934915205,
+      "uploadedAt": "2026-12-10T20:35:21.504Z"
     },
     "pdfs/gcse_cold_war/gcse_cold_war_lesson_12_workbook.pdf": {
-      "sha256": "d4acfcfb189199e359f4ef937349b27deb340b36d4e20a0a63b88bb409bec766",
-      "md5": "503a8625bb4f67d09391927259649067",
-      "bytes": 517754,
-      "mtimeMs": 1796591935989,
-      "uploadedAt": "2026-12-09T23:54:58.020Z"
+      "sha256": "44b17bbc190ead1197a543d9662df68388e3065b97e9dc5f5ff93eea6461ed29",
+      "md5": "51a412f265925338b7886a9fffcae9ea",
+      "bytes": 537553,
+      "mtimeMs": 1796934915776,
+      "uploadedAt": "2026-12-10T20:35:21.592Z"
     },
     "pdfs/gcse_cold_war/gcse_cold_war_source_bibliography.pdf": {
       "sha256": "ef730d874db3759c485884fc7c12d64430b8dd3fe6c990aa9b29228219fef1e3",
