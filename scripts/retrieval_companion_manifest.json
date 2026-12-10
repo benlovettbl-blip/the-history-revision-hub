@@ -285,9 +285,9 @@
       "lessons": 13,
       "questions": 154,
       "throwbacks": 24,
-      "schemaQuestions": 39,
+      "schemaQuestions": 35,
       "answerBankLessonsPerPage": 2,
-      "minQuestionPt": 9.8,
+      "minQuestionPt": 10,
       "minAnswerPt": 9.8
     },
     "cold_war": {
@@ -507,7 +507,7 @@
       "lessons": 5,
       "questions": 58,
       "throwbacks": 8,
-      "schemaQuestions": 15,
+      "schemaQuestions": 12,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.8,
       "minAnswerPt": 9.8
@@ -834,10 +834,10 @@
       "lessons": 16,
       "questions": 190,
       "throwbacks": 30,
-      "schemaQuestions": 48,
+      "schemaQuestions": 47,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.4,
-      "minAnswerPt": 9.2
+      "minAnswerPt": 9.5
     },
     "medieval_england": {
       "unit": "medieval_england",
@@ -1237,11 +1237,11 @@
       "lessons": 16,
       "questions": 190,
       "throwbacks": 30,
-      "schemaQuestions": 48,
+      "schemaQuestions": 44,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 10,
       "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-10T20:35:07.315Z"
+  "generatedAt": "2026-12-10T21:22:18.664Z"
 }

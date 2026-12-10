@@ -57,7 +57,7 @@ export default {
             "trigger": "With the British Expeditionary Force numbering just 120,000 men and no peacetime conscription, newly appointed War Secretary Lord Kitchener realised Britain needed a massive volunteer army for a long, brutal war.",
             "connective": "Forced the government into an unprecedented national recruitment drive, plastering town halls and streets with iconic appeals.",
             "question": "Why did Lord Kitchener call for 500,000 volunteers in August 1914?",
-            "prose_hash": "7848a9aee0"
+            "prose_hash": "433722ea9b"
           },
           {
             "step": 2,
@@ -68,7 +68,7 @@ export default {
             "trigger": "Germany invaded neutral Belgium to bypass French border fortresses, violating the 1839 Treaty of London and unleashing widespread atrocities and destruction.",
             "connective": "Ignited fierce moral outrage across Britain, transforming enlistment into a righteous patriotic crusade to protect international law and small nations.",
             "question": "How did German actions in Belgium outrage the British public in 1914?",
-            "prose_hash": "e935a5c47a"
+            "prose_hash": "c0ad9fc0c6"
           },
           {
             "step": 3,
@@ -79,7 +79,7 @@ export default {
             "trigger": "Lord Derby established the ‘Pals Battalions’ policy, allowing friends, neighbours, and workmates from the same factories, rugby teams, and towns to enlist and serve together.",
             "connective": "Provoked an avalanche of enlistment among close-knit working-class communities, binding local civic identity directly to military duty.",
             "question": "What were the strengths and dangers of joining a local Pals Battalion?",
-            "prose_hash": "2eabda17e7"
+            "prose_hash": "d9d159eb32"
           },
           {
             "step": 4,
@@ -87,10 +87,11 @@ export default {
             "title": "Poverty, Adventure & The King’s Shilling",
             "actor": "Working-Class British Youths",
             "tag": "💰 ECONOMIC LURE",
-            "trigger": "Impoverished Edwardian youths faced gruelling factory hours and precarious wages, making regular army food, clean uniforms, and steady pay deeply appealing.",
-            "connective": "Combined economic necessity with the naive belief that the war would be an exciting adventure ‘over by Christmas’, speeding recruitment.",
+            "trigger": "Working men faced low pay, cramped rooms, and long hours beside noisy mill looms in back-street slums.",
+            "connective": "Taking the King’s shilling promised steady wages, hot meals, warm wool coats, and sturdy boots families could rarely buy.",
             "question": "Why did taking the \"King’s shilling\" appeal to poor working-class men?",
-            "prose_hash": "70f7dc9686"
+            "prose_hash": "85d157c1b0",
+            "desc": "Working men faced low pay, cramped rooms, and long hours beside noisy mill looms in back-street slums."
           },
           {
             "step": 5,
@@ -101,7 +102,7 @@ export default {
             "trigger": "Visual propaganda posters combined with the civilian White Feather movement to publicly brand able-bodied men out of uniform as cowards and slackers.",
             "connective": "Created overwhelming social stigma that made staying at home psychologically unbearable, driving the final waves of voluntary recruits into uniform.",
             "question": "How did posters and the White Feather Movement pressure men to enlist?",
-            "prose_hash": "d022cb250f"
+            "prose_hash": "268f8f5170"
           }
         ]
       },
@@ -137,7 +138,7 @@ export default {
           "question": "Why did Lord Kitchener call for 500,000 volunteers in August 1914?",
           "questionHeading": "Why did Lord Kitchener call for 500,000 volunteers in August 1914?",
           "focusClue": "Why did Lord Kitchener call for 500,000 volunteers in August 1914?",
-          "prose_hash": "7848a9aee0"
+          "prose_hash": "433722ea9b"
         },
         {
           "step": 2,
@@ -170,7 +171,7 @@ export default {
           "question": "How did German actions in Belgium outrage the British public in 1914?",
           "questionHeading": "How did German actions in Belgium outrage the British public in 1914?",
           "focusClue": "How did German actions in Belgium outrage the British public in 1914?",
-          "prose_hash": "e935a5c47a"
+          "prose_hash": "c0ad9fc0c6"
         },
         {
           "step": 3,
@@ -203,7 +204,7 @@ export default {
           "question": "What were the strengths and dangers of joining a local Pals Battalion?",
           "questionHeading": "What were the strengths and dangers of joining a local Pals Battalion?",
           "focusClue": "What were the strengths and dangers of joining a local Pals Battalion?",
-          "prose_hash": "2eabda17e7"
+          "prose_hash": "d9d159eb32"
         },
         {
           "step": 4,
@@ -236,7 +237,7 @@ export default {
           "question": "Why did taking the \"King’s shilling\" appeal to poor working-class men?",
           "questionHeading": "Why did taking the \"King’s shilling\" appeal to poor working-class men?",
           "focusClue": "Why did taking the \"King’s shilling\" appeal to poor working-class men?",
-          "prose_hash": "70f7dc9686"
+          "prose_hash": "85d157c1b0"
         },
         {
           "step": 5,
@@ -269,7 +270,7 @@ export default {
           "question": "How did posters and the White Feather Movement pressure men to enlist?",
           "questionHeading": "How did posters and the White Feather Movement pressure men to enlist?",
           "focusClue": "How did posters and the White Feather Movement pressure men to enlist?",
-          "prose_hash": "d022cb250f"
+          "prose_hash": "268f8f5170"
         }
       ],
       "learning_objectives": {
@@ -688,12 +689,12 @@ export default {
             "Inside Whitehall’s crowded War Office in August 1914, staff officers confronted an alarming arithmetic crisis. Unlike continental empires that mobilised millions of conscripts overnight, Britain maintained no peacetime conscription laws and relied heavily on naval supremacy. Its small regular British Expeditionary Force (BEF) fielded barely 120,000 professional soldiers.",
             "Newly appointed War Secretary Lord Kitchener rejected Cabinet illusions of a brief campaign. Warning that modern industrial warfare would devour men for at least three years, Kitchener issued an urgent national appeal for 500,000 volunteers. Recruiting halls soon echoed with footsteps as patriotic British citizens rushed to enlist immediately."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Inside Whitehall’s crowded War Office in August 1914, staff officers confronted an alarming arithmetic crisis. Unlike continental empires that mobilised millions of conscripts overnight, Britain maintained no peacetime conscription laws and relied heavily on naval supremacy. Its small regular British Expeditionary Force (BEF) fielded barely 120,000 professional soldiers.</p><p class=\"prose-p\">Newly appointed War Secretary Lord Kitchener rejected Cabinet illusions of a brief campaign. Warning that modern industrial warfare would devour men for at least three years, Kitchener issued an urgent national appeal for 500,000 volunteers. Recruiting halls soon echoed with footsteps as patriotic British citizens rushed to enlist immediately.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Inside London’s crowded War Office in August 1914, generals faced a grim numbers gap. Other great powers kept large armies ready, yet Britain had no conscription laws and leaned on sea power. Its small regular **British Expeditionary Force** (BEF) had barely 120,000 trained soldiers.</p><p class=\"prose-p\">New War Secretary **Lord Kitchener** warned ministers the war would not end fast. Modern war with machines would chew through men for three long years, he said. Kitchener sent out a sharp call for 500,000 men to join at once, and halls soon filled.</p>",
           "image": "/images/great_war_part2/gw2_l1_b0_kitchener_wants_you_leete_1914.jpg",
           "image_alt": "Alfred Leete’s iconic September 1914 recruitment poster reading BRITONS: KITCHENER WANTS YOU — JOIN YOUR COUNTRY’S ARMY! GOD SAVE THE KING with Field Marshal Lord Kitchener pointing directly at the viewer",
           "caption": "Alfred Leete’s iconic September 1914 design \"Britons: [Kitchener] Wants YOU — Join Your Country’s Army!\" (Imperial War Museums Art.IWM PST 2734): Lacking peacetime conscription, War Secretary Lord Kitchener appealed directly for hundreds of thousands of volunteers.",
           "heading": "Kitchener’s Warning & The Urgent Call for Volunteers",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Inside Whitehall’s crowded War Office in August 1914, staff officers confronted an alarming arithmetic crisis. Unlike continental empires that mobilised millions of conscripts overnight, Britain maintained no peacetime conscription laws and relied heavily on naval supremacy. Its small regular British Expeditionary Force (BEF) fielded barely 120,000 professional soldiers.</p><p class=\"prose-p\">Newly appointed War Secretary Lord Kitchener rejected Cabinet illusions of a brief campaign. Warning that modern industrial warfare would devour men for at least three years, Kitchener issued an urgent national appeal for 500,000 volunteers. Recruiting halls soon echoed with footsteps as patriotic British citizens rushed to enlist immediately.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Inside London’s crowded War Office in August 1914, generals faced a grim numbers gap. Other great powers kept large armies ready, yet Britain had no conscription laws and leaned on sea power. Its small regular **British Expeditionary Force** (BEF) had barely 120,000 trained soldiers.</p><p class=\"prose-p\">New War Secretary **Lord Kitchener** warned ministers the war would not end fast. Modern war with machines would chew through men for three long years, he said. Kitchener sent out a sharp call for 500,000 men to join at once, and halls soon filled.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Inside Whitehall’s crowded War Office in August 1914, staff officers confronted an alarming arithmetic crisis. Unlike continental empires that mobilised millions of conscripts overnight, Britain maintained no peacetime conscription laws and relied heavily on naval supremacy. Its small regular British Expeditionary Force (BEF) fielded barely 120,000 professional soldiers.</p><p class=\"prose-p\">Newly appointed War Secretary Lord Kitchener rejected Cabinet illusions of a brief campaign. Warning that modern industrial warfare would devour men for at least three years, Kitchener issued an urgent national appeal for 500,000 volunteers. Recruiting halls soon echoed with footsteps as patriotic British citizens rushed to enlist immediately.</p>"
         },
         {
@@ -704,9 +705,9 @@ export default {
             "Smoke still drifted across Louvain’s burned medieval library when Belgian war news reached Britain in August 1914. On 4 August 1914, Britain declared war after imperial Germany invaded neutral Belgium. Imperial German diplomats dismissed the historic 1839 Treaty of London as a scrap of paper.",
             "Horrifying newspaper reports of brutal German atrocities against Belgian civilians ignited furious outrage across British towns. Editors framed the struggle as a righteous crusade for international law and small nations, inspiring thousands of young volunteers to defend Europe against autocratic aggression."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Smoke still drifted across Louvain’s burned medieval library when Belgian war news reached Britain in August 1914. On 4 August 1914, Britain declared war after imperial Germany invaded neutral Belgium. Imperial German diplomats dismissed the historic 1839 Treaty of London as a scrap of paper.</p><p class=\"prose-p\">Horrifying newspaper reports of brutal German atrocities against Belgian civilians ignited furious outrage across British towns. Editors framed the struggle as a righteous crusade for international law and small nations, inspiring thousands of young volunteers to defend Europe against autocratic aggression.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Smoke still rose from Louvain’s burned library when war news hit British homes in August 1914. On 4 August 1914, Britain entered the war after Germany invaded **neutral Belgium**. German envoys laughed off the old 1839 Treaty of London as a scrap of paper.</p><p class=\"prose-p\">Shocking press tales of German crimes against Belgian towns sparked fierce anger across Britain. Editors framed the fight as a just stand for law and small nations. Thousands of young volunteers stepped forward to fight for Belgium.</p>",
           "heading": "Belgian Neutrality, German Atrocities & The Moral Crusade",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Smoke still drifted across Louvain’s burned medieval library when Belgian war news reached Britain in August 1914. On 4 August 1914, Britain declared war after imperial Germany invaded neutral Belgium. Imperial German diplomats dismissed the historic 1839 Treaty of London as a scrap of paper.</p><p class=\"prose-p\">Horrifying newspaper reports of brutal German atrocities against Belgian civilians ignited furious outrage across British towns. Editors framed the struggle as a righteous crusade for international law and small nations, inspiring thousands of young volunteers to defend Europe against autocratic aggression.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Smoke still rose from Louvain’s burned library when war news hit British homes in August 1914. On 4 August 1914, Britain entered the war after Germany invaded **neutral Belgium**. German envoys laughed off the old 1839 Treaty of London as a scrap of paper.</p><p class=\"prose-p\">Shocking press tales of German crimes against Belgian towns sparked fierce anger across Britain. Editors framed the fight as a just stand for law and small nations. Thousands of young volunteers stepped forward to fight for Belgium.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Smoke still drifted across Louvain’s burned medieval library when Belgian war news reached Britain in August 1914. On 4 August 1914, Britain declared war after imperial Germany invaded neutral Belgium. Imperial German diplomats dismissed the historic 1839 Treaty of London as a scrap of paper.</p><p class=\"prose-p\">Horrifying newspaper reports of brutal German atrocities against Belgian civilians ignited furious outrage across British towns. Editors framed the struggle as a righteous crusade for international law and small nations, inspiring thousands of young volunteers to defend Europe against autocratic aggression.</p>",
           "image": "/images/great_war_part2/gw2_l1_b1_louvain_library_ruins_1914.jpg",
           "image_alt": "Charred stone arches, twisted iron roof beams, and heaps of burned masonry inside the gutted main hall of the Catholic University Library of Louvain in Belgium following the German sack of August 1914",
@@ -720,9 +721,9 @@ export default {
             "Long queues snaked past Portsmouth Guildhall’s oak tables as dockyard apprentices signed enlistment papers together in September 1914. To organise the flood of recruits, the War Office approved local Pals Battalions. Friends, neighbours, and work colleagues could train and fight alongside mates in identical units.",
             "On the south coast, dockers, clerks, and sportsmen proudly formed the 14th and 15th Battalions of the Hampshire Regiment, known as the Pompey Pals. Municipal comradeship boosted unit morale, yet carried terrible risks: one day’s heavy fighting could devastate an entire community."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Long queues snaked past Portsmouth Guildhall’s oak tables as dockyard apprentices signed enlistment papers together in September 1914. To organise the flood of recruits, the War Office approved local Pals Battalions. Friends, neighbours, and work colleagues could train and fight alongside mates in identical units.</p><p class=\"prose-p\">On the south coast, dockers, clerks, and sportsmen proudly formed the 14th and 15th Battalions of the Hampshire Regiment, known as the Pompey Pals. Municipal comradeship boosted unit morale, yet carried terrible risks: one day’s heavy fighting could devastate an entire community.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Long queues wound past Portsmouth Guildhall’s oak desks in September 1914 as shipyard boys signed up together. To handle the rush, army chiefs backed local **Pals Battalions**. Friends, workmates, and neighbours could train and march side by side in the same unit.</p><p class=\"prose-p\">On the south coast, dockers and clerks joined the 14th and 15th Battalions of the Hampshire Regiment, nicknamed the **Pompey Pals**. Marching with mates lifted spirits high, yet it hid a dark trap: one bad day of battle could wipe out a whole town’s youth.</p>",
           "heading": "The Invention of Pals Battalions: Comrades in Arms",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Long queues snaked past Portsmouth Guildhall’s oak tables as dockyard apprentices signed enlistment papers together in September 1914. To organise the flood of recruits, the War Office approved local Pals Battalions. Friends, neighbours, and work colleagues could train and fight alongside mates in identical units.</p><p class=\"prose-p\">On the south coast, dockers, clerks, and sportsmen proudly formed the 14th and 15th Battalions of the Hampshire Regiment, known as the Pompey Pals. Municipal comradeship boosted unit morale, yet carried terrible risks: one day’s heavy fighting could devastate an entire community.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Long queues wound past Portsmouth Guildhall’s oak desks in September 1914 as shipyard boys signed up together. To handle the rush, army chiefs backed local **Pals Battalions**. Friends, workmates, and neighbours could train and march side by side in the same unit.</p><p class=\"prose-p\">On the south coast, dockers and clerks joined the 14th and 15th Battalions of the Hampshire Regiment, nicknamed the **Pompey Pals**. Marching with mates lifted spirits high, yet it hid a dark trap: one bad day of battle could wipe out a whole town’s youth.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Long queues snaked past Portsmouth Guildhall’s oak tables as dockyard apprentices signed enlistment papers together in September 1914. To organise the flood of recruits, the War Office approved local Pals Battalions. Friends, neighbours, and work colleagues could train and fight alongside mates in identical units.</p><p class=\"prose-p\">On the south coast, dockers, clerks, and sportsmen proudly formed the 14th and 15th Battalions of the Hampshire Regiment, known as the Pompey Pals. Municipal comradeship boosted unit morale, yet carried terrible risks: one day’s heavy fighting could devastate an entire community.</p>",
           "image": "/images/gw_recruitment_queue_1914.jpg",
           "caption": "August 1914 recruitment queue of civilian volunteers outside the Central London Recruiting Depot at Whitehall (Imperial War Museums): Comrades from the same offices, factories, and sports clubs enlisted side by side into local Pals Battalions.",
@@ -736,9 +737,9 @@ export default {
             "Beyond patriotic slogans, army recruitment offered an enticing escape from grim Edwardian poverty inside damp city tenements. Many working-class labourers endured low wages, cramped rooms, and exhausting twelve-hour factory shifts beside clattering looms. To weary youths, military life promised a dramatic, healthy improvement.",
             "Taking the King’s shilling guaranteed regular daily pay, hot meals, warm woollen uniforms, and sturdy leather boots that impoverished working-class families struggled to afford. Naive rumours that the adventure would finish by Christmas encouraged thousands to leave factory drudgery before fighting ended."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Beyond patriotic slogans, army recruitment offered an enticing escape from grim Edwardian poverty inside damp city tenements. Many working-class labourers endured low wages, cramped rooms, and exhausting twelve-hour factory shifts beside clattering looms. To weary youths, military life promised a dramatic, healthy improvement.</p><p class=\"prose-p\">Taking the King’s shilling guaranteed regular daily pay, hot meals, warm woollen uniforms, and sturdy leather boots that impoverished working-class families struggled to afford. Naive rumours that the adventure would finish by Christmas encouraged thousands to leave factory drudgery before fighting ended.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Duty was not the only pull: army life offered poor men an escape from damp back-street slums. Across British cities, working men faced low pay, cramped rooms, and long hours beside noisy mill looms. To tired lads, army posters promised a fresh start.</p><p class=\"prose-p\">Taking the **King’s shilling** brought steady daily wages, hot meals, warm wool coats, and sturdy boots. Families at home could rarely buy such gear. Wild rumours that the fighting would finish by Christmas nudged thousands of workers to join before peace came.</p>",
           "heading": "Poverty, Adventure & The Lure of the King’s Shilling",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Beyond patriotic slogans, army recruitment offered an enticing escape from grim Edwardian poverty inside damp city tenements. Many working-class labourers endured low wages, cramped rooms, and exhausting twelve-hour factory shifts beside clattering looms. To weary youths, military life promised a dramatic, healthy improvement.</p><p class=\"prose-p\">Taking the King’s shilling guaranteed regular daily pay, hot meals, warm woollen uniforms, and sturdy leather boots that impoverished working-class families struggled to afford. Naive rumours that the adventure would finish by Christmas encouraged thousands to leave factory drudgery before fighting ended.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Duty was not the only pull: army life offered poor men an escape from damp back-street slums. Across British cities, working men faced low pay, cramped rooms, and long hours beside noisy mill looms. To tired lads, army posters promised a fresh start.</p><p class=\"prose-p\">Taking the **King’s shilling** brought steady daily wages, hot meals, warm wool coats, and sturdy boots. Families at home could rarely buy such gear. Wild rumours that the fighting would finish by Christmas nudged thousands of workers to join before peace came.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Beyond patriotic slogans, army recruitment offered an enticing escape from grim Edwardian poverty inside damp city tenements. Many working-class labourers endured low wages, cramped rooms, and exhausting twelve-hour factory shifts beside clattering looms. To weary youths, military life promised a dramatic, healthy improvement.</p><p class=\"prose-p\">Taking the King’s shilling guaranteed regular daily pay, hot meals, warm woollen uniforms, and sturdy leather boots that impoverished working-class families struggled to afford. Naive rumours that the adventure would finish by Christmas encouraged thousands to leave factory drudgery before fighting ended.</p>",
           "image": "/images/upgraded/ks3-empire-gw/gw2_l1_blk3_uniform_boots_fitting_q30069.jpg",
           "caption": "British recruits being fitted with warm woollen tunics, greatcoats, and regulation nailed leather ankle boots (Imperial War Museums, Q 30069): Taking the \"King’s Shilling\" guaranteed working-class volunteers regular pay, hot meals, and sturdy clothing that many impoverished Edwardian families struggled to afford.",
@@ -752,12 +753,12 @@ export default {
             "Stepping onto a bustling autumn tram, a young London clerk felt eyes narrow before a stranger pressed a white feather into his lapel. Relentless social pressure drove hesitant men toward recruitment desks. Iconic hoardings like the pointing Kitchener finger poster urged every citizen to serve King and country.",
             "Youths who stayed in civilian clothes risked public humiliation from the civilian White Feather Movement. Campaigners handed white feathers to men on streets as shameful badges of cowardice. That public mockery made life out of uniform psychologically unbearable for thousands of anxious young Britons."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Stepping onto a bustling autumn tram, a young London clerk felt eyes narrow before a stranger pressed a white feather into his lapel. Relentless social pressure drove hesitant men toward recruitment desks. Iconic hoardings like the pointing Kitchener finger poster urged every citizen to serve King and country.</p><p class=\"prose-p\">Youths who stayed in civilian clothes risked public humiliation from the civilian White Feather Movement. Campaigners handed white feathers to men on streets as shameful badges of cowardice. That public mockery made life out of uniform psychologically unbearable for thousands of anxious young Britons.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> On a busy autumn tram, a young London clerk froze as a stranger pushed a white feather into his coat. Sharp street shame drove unsure men toward army desks. Bold **Kitchener posters** pointed straight from brick walls, telling every young man his King needed him.</p><p class=\"prose-p\">Men who kept plain street clothes faced open scorn from the **White Feather** movement. Campaigners handed white feathers to men on buses and corners as signs of cowardice. That public shame made staying out of uniform too hard to bear for thousands of youths.</p>",
           "image": "/images/great_war_part2/gw2_l1_b4_women_of_britain_say_go_1915.jpg",
           "image_alt": "Colour Parliamentary Recruiting Committee Poster No. 75 by E. J. Kealey titled WOMEN OF BRITAIN SAY — \"GO!\" showing two women and a young boy standing at an open casement window watching helmeted British infantrymen march away across green hills",
           "caption": "E. J. Kealey, Parliamentary Recruiting Committee Poster No. 75, \"Women of Britain Say—‘GO!’\" (May 1915, IWM Art.IWM PST 2763): Alongside the civilian White Feather campaign, official posters harnessed domestic expectation and social shame to pressure hesitant men into uniform.",
           "heading": "Coercive Patriotism: White Feathers & Social Pressure",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Stepping onto a bustling autumn tram, a young London clerk felt eyes narrow before a stranger pressed a white feather into his lapel. Relentless social pressure drove hesitant men toward recruitment desks. Iconic hoardings like the pointing Kitchener finger poster urged every citizen to serve King and country.</p><p class=\"prose-p\">Youths who stayed in civilian clothes risked public humiliation from the civilian White Feather Movement. Campaigners handed white feathers to men on streets as shameful badges of cowardice. That public mockery made life out of uniform psychologically unbearable for thousands of anxious young Britons.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> On a busy autumn tram, a young London clerk froze as a stranger pushed a white feather into his coat. Sharp street shame drove unsure men toward army desks. Bold **Kitchener posters** pointed straight from brick walls, telling every young man his King needed him.</p><p class=\"prose-p\">Men who kept plain street clothes faced open scorn from the **White Feather** movement. Campaigners handed white feathers to men on buses and corners as signs of cowardice. That public shame made staying out of uniform too hard to bear for thousands of youths.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Stepping onto a bustling autumn tram, a young London clerk felt eyes narrow before a stranger pressed a white feather into his lapel. Relentless social pressure drove hesitant men toward recruitment desks. Iconic hoardings like the pointing Kitchener finger poster urged every citizen to serve King and country.</p><p class=\"prose-p\">Youths who stayed in civilian clothes risked public humiliation from the civilian White Feather Movement. Campaigners handed white feathers to men on streets as shameful badges of cowardice. That public mockery made life out of uniform psychologically unbearable for thousands of anxious young Britons.</p>"
         }
       ],
@@ -781,13 +782,13 @@ export default {
           "question": "Unlike continental empires with huge conscript armies, what military force did Britain rely upon in August 1914?",
           "q": "Unlike continental empires with huge conscript armies, what military force did Britain rely upon in August 1914?",
           "options": [
-            "Naval supremacy",
+            "Sea power",
             "A two-million-man reserve militia",
             "Compulsory conscription laws",
             "Heavy armoured tank divisions"
           ],
-          "answer": "Naval supremacy",
-          "a": "Naval supremacy",
+          "answer": "Sea power",
+          "a": "Sea power",
           "explanation": "Britain maintained no peacetime conscription laws and relied heavily on Royal Navy supremacy while its BEF had just 120,000 regular troops."
         },
         {
@@ -814,13 +815,13 @@ export default {
           "question": "Why did Britain’s War Secretary urgently appeal for mass volunteers in August 1914?",
           "q": "Why did Britain’s War Secretary urgently appeal for mass volunteers in August 1914?",
           "options": [
-            "Britain had no conscription laws and predicted three years of industrial warfare",
+            "Britain had no conscription laws and predicted three long years of war",
             "German U-boats had already sunk the regular British fleet off Belgium",
             "Parliament ordered Portsmouth dockyard apprentices to stay home in factories",
             "Edwardian workers refused regular army wages unless fighting lasted past Christmas"
           ],
-          "answer": "Britain had no conscription laws and predicted three years of industrial warfare",
-          "a": "Britain had no conscription laws and predicted three years of industrial warfare",
+          "answer": "Britain had no conscription laws and predicted three long years of war",
+          "a": "Britain had no conscription laws and predicted three long years of war",
           "explanation": "Unlike continental powers with huge conscript reserves, Britain fielded a tiny regular army and Kitchener foresaw a gruelling multi-year conflict."
         },
         {
@@ -872,11 +873,11 @@ export default {
           "options": [
             "As a routine imperial Scramble to seize German colonies and Belgian gold",
             "As a brief naval blockade in the Baltic Sea lasting only a few weeks",
-            "As a righteous crusade for international law and small nations",
+            "As a just stand for law and small nations",
             "As a dynastic feud between European kings over the French succession"
           ],
-          "answer": "As a righteous crusade for international law and small nations",
-          "a": "As a righteous crusade for international law and small nations",
+          "answer": "As a just stand for law and small nations",
+          "a": "As a just stand for law and small nations",
           "explanation": "Framing the war as a moral crusade defending small neutral Belgium convinced hundreds of thousands to volunteer."
         },
         {
@@ -915,10 +916,10 @@ export default {
             "New recruits often refused to follow orders from officers recruited in rival towns",
             "Local Pals Battalions were sent overseas without standard rifles or winter boots",
             "Home town councils had to pay and feed their own battalion solely from local parish taxes",
-            "A single day's heavy fighting could wipe out an entire community's young generation"
+            "One bad day of battle could wipe out a whole town’s youth"
           ],
-          "answer": "A single day's heavy fighting could wipe out an entire community's young generation",
-          "a": "A single day's heavy fighting could wipe out an entire community's young generation",
+          "answer": "One bad day of battle could wipe out a whole town’s youth",
+          "a": "One bad day of battle could wipe out a whole town’s youth",
           "explanation": "When a Pals Battalion suffered catastrophic losses in an attack, whole streets back home were plunged into mourning on the same day."
         },
         {
@@ -931,13 +932,13 @@ export default {
           "question": "How did army recruitment appeal to both local pride and everyday survival for working-class men?",
           "q": "How did army recruitment appeal to both local pride and everyday survival for working-class men?",
           "options": [
-            "Neighbours fought beside mates while escaping poverty for steady daily army wages",
+            "Neighbours fought beside mates while poor men escaped slums for steady wages",
             "Factory owners forced dockyard apprentices to buy their own uniforms before training",
             "Volunteers received free coastal land grants if they enlisted before autumn 1914",
             "Municipal councils jailed anyone refusing to sign up at Portsmouth Guildhall"
           ],
-          "answer": "Neighbours fought beside mates while escaping poverty for steady daily army wages",
-          "a": "Neighbours fought beside mates while escaping poverty for steady daily army wages",
+          "answer": "Neighbours fought beside mates while poor men escaped slums for steady wages",
+          "a": "Neighbours fought beside mates while poor men escaped slums for steady wages",
           "explanation": "Local comradeship boosted unit morale while military life offered poor labourers reliable pay, hot meals, and sturdy clothing."
         },
         {
@@ -959,13 +960,13 @@ export default {
           "question": "What harsh Edwardian working-class conditions made army life appear attractive to many poor labourers in 1914?",
           "q": "What harsh Edwardian working-class conditions made army life appear attractive to many poor labourers in 1914?",
           "options": [
-            "Low wages, damp tenement housing, and exhausting factory shifts",
+            "Low pay, cramped rooms, and long hours beside noisy mill looms",
             "Compulsory university exams until age twenty-five",
             "Sixteen-hour shifts on underground Tube trains",
             "High income taxes on factory workers"
           ],
-          "answer": "Low wages, damp tenement housing, and exhausting factory shifts",
-          "a": "Low wages, damp tenement housing, and exhausting factory shifts",
+          "answer": "Low pay, cramped rooms, and long hours beside noisy mill looms",
+          "a": "Low pay, cramped rooms, and long hours beside noisy mill looms",
           "explanation": "For labourers trapped in low pay and damp tenements, the army promised regular meals, pay, and outdoor comradeship."
         },
         {
@@ -976,10 +977,10 @@ export default {
             "A private horse, sword, and country cottage",
             "Free passage to emigrate to America",
             "Exemption from frontline combat duties",
-            "Regular pay, food, warm woollen uniforms, and sturdy boots"
+            "Steady daily wages, hot meals, warm wool coats, and sturdy boots"
           ],
-          "answer": "Regular pay, food, warm woollen uniforms, and sturdy boots",
-          "a": "Regular pay, food, warm woollen uniforms, and sturdy boots",
+          "answer": "Steady daily wages, hot meals, warm wool coats, and sturdy boots",
+          "a": "Steady daily wages, hot meals, warm wool coats, and sturdy boots",
           "explanation": "Guaranteed daily pay, hot rations, warm uniforms, and sturdy boots offered real material security to poor families."
         },
         {
@@ -1048,13 +1049,13 @@ export default {
           "question": "Why did social pressure force even reluctant young men into uniform before conscription began?",
           "q": "Why did social pressure force even reluctant young men into uniform before conscription began?",
           "options": [
-            "Posters urged civic duty while street mockers made civilian clothes psychologically unbearable",
+            "Posters urged duty while white feathers made street clothes too hard to bear",
             "Parliament fined employers heavily whenever young clerks boarded morning trams",
             "Factory managers withheld weekly wages from unmarried men who stayed at work",
             "Police arrested men out of uniform under emergency Defence of the Realm laws"
           ],
-          "answer": "Posters urged civic duty while street mockers made civilian clothes psychologically unbearable",
-          "a": "Posters urged civic duty while street mockers made civilian clothes psychologically unbearable",
+          "answer": "Posters urged duty while white feathers made street clothes too hard to bear",
+          "a": "Posters urged duty while white feathers made street clothes too hard to bear",
           "explanation": "Iconic posters and public shaming by campaigners turned staying out of uniform into a painful social stigma."
         }
       ],
@@ -1407,7 +1408,8 @@ export default {
           "publish_at": "2027-01-10T18:00:00Z",
           "channel": "The History Revision Hub"
         }
-      ]
+      ],
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_2_trenches_haig",
@@ -1425,7 +1427,7 @@ export default {
             "trigger": "After mobile manoeuvres collapsed in the ‘Race to the Sea’, deadly Maxim and Vickers machine guns made open infantry movement suicidal, forcing armies underground.",
             "connective": "Created an unbroken 400-mile Western Front from the Swiss border to the North Sea that neither side could outflank.",
             "question": "Why did machine guns and artillery force armies to dig 400 miles of trenches?",
-            "prose_hash": "b00c5de9c7"
+            "prose_hash": "57be5a2f77"
           },
           {
             "step": 2,
@@ -1436,7 +1438,7 @@ export default {
             "trigger": "Armies developed a sophisticated three-tier defence of front-line, support, and reserve trenches, dug in zig-zags with deep concrete dugouts and thick barbed wire belts.",
             "connective": "Made defensive positions virtually impregnable to direct infantry assault, tipping the technological balance entirely toward the defender.",
             "question": "How were Western Front trenches built in zig-zags and three defensive lines?",
-            "prose_hash": "d3abbd3de2"
+            "prose_hash": "1b7ee29493"
           },
           {
             "step": 3,
@@ -1447,7 +1449,7 @@ export default {
             "trigger": "Waterlogged clay trenches, freezing winters, and rotting corpses caused debilitating trench foot, while relentless industrial artillery bombardments induced severe shell shock.",
             "connective": "Physically and mentally degraded frontline soldiers, making survival an ongoing battle against the elements as much as against the enemy.",
             "question": "What physical and mental trauma did soldiers suffer in flooded trenches?",
-            "prose_hash": "55240a1841"
+            "prose_hash": "8cbe71cabd"
           },
           {
             "step": 4,
@@ -1458,7 +1460,7 @@ export default {
             "trigger": "A 7-day British bombardment of 1.5 million shells failed to cut German barbed wire or destroy deep concrete bunkers, leaving advancing infantry exposed to machine guns.",
             "connective": "Inflicted 57,470 British casualties on the first day alone—the bloodiest single day in British military history—and shattered the civilian volunteer Pals Battalions.",
             "question": "Why did the British army suffer 57,470 casualties on 1 July 1916?",
-            "prose_hash": "9562526010"
+            "prose_hash": "71f60e52e7"
           },
           {
             "step": 5,
@@ -1469,7 +1471,7 @@ export default {
             "trigger": "Starting with Mark I tanks at Flers-Courcelette in September 1916, British armies adopted sound-ranging artillery, creeping barrages shielding infantry, and spotter aircraft overhead.",
             "connective": "Forged modern combined-arms tactics that smashed Germany’s fortified Hindenburg Line during the 1918 Hundred Days Offensive.",
             "question": "How did British tactics evolve from the Somme mud to win in 1918?",
-            "prose_hash": "1ee97df5e0"
+            "prose_hash": "2aba8231de"
           }
         ]
       },
@@ -1505,7 +1507,7 @@ export default {
           "question": "Why did machine guns and artillery force armies to dig 400 miles of trenches?",
           "questionHeading": "Why did machine guns and artillery force armies to dig 400 miles of trenches?",
           "focusClue": "Why did machine guns and artillery force armies to dig 400 miles of trenches?",
-          "prose_hash": "b00c5de9c7"
+          "prose_hash": "57be5a2f77"
         },
         {
           "step": 2,
@@ -1538,7 +1540,7 @@ export default {
           "question": "How were Western Front trenches built in zig-zags and three defensive lines?",
           "questionHeading": "How were Western Front trenches built in zig-zags and three defensive lines?",
           "focusClue": "How were Western Front trenches built in zig-zags and three defensive lines?",
-          "prose_hash": "d3abbd3de2"
+          "prose_hash": "1b7ee29493"
         },
         {
           "step": 3,
@@ -1571,7 +1573,7 @@ export default {
           "question": "What physical and mental trauma did soldiers suffer in flooded trenches?",
           "questionHeading": "What physical and mental trauma did soldiers suffer in flooded trenches?",
           "focusClue": "What physical and mental trauma did soldiers suffer in flooded trenches?",
-          "prose_hash": "55240a1841"
+          "prose_hash": "8cbe71cabd"
         },
         {
           "step": 4,
@@ -1604,7 +1606,7 @@ export default {
           "question": "Why did the British army suffer 57,470 casualties on 1 July 1916?",
           "questionHeading": "Why did the British army suffer 57,470 casualties on 1 July 1916?",
           "focusClue": "Why did the British army suffer 57,470 casualties on 1 July 1916?",
-          "prose_hash": "9562526010"
+          "prose_hash": "71f60e52e7"
         },
         {
           "step": 5,
@@ -1637,7 +1639,7 @@ export default {
           "question": "How did British tactics evolve from the Somme mud to win in 1918?",
           "questionHeading": "How did British tactics evolve from the Somme mud to win in 1918?",
           "focusClue": "How did British tactics evolve from the Somme mud to win in 1918?",
-          "prose_hash": "1ee97df5e0"
+          "prose_hash": "2aba8231de"
         }
       ],
       "learning_objectives": {
@@ -1719,7 +1721,7 @@ export default {
           {
             "stage": 1,
             "question": "Unlike continental empires with huge conscript armies, what military force did Britain rely upon in August 1914?",
-            "answer": "Naval supremacy",
+            "answer": "Sea power",
             "explanation": "Britain maintained no peacetime conscription laws and relied heavily on Royal Navy supremacy while its BEF had just 120,000 regular troops."
           },
           {
@@ -1741,6 +1743,12 @@ export default {
             "explanation": "Pals Battalions allowed men from the same town, factory, or club to serve together in the same military units."
           },
           {
+            "stage": 3,
+            "question": "Which Hampshire regiment units were known locally as the 'Pompey Pals'?",
+            "answer": "The 14th and 15th Battalions",
+            "explanation": "The 14th and 15th Battalions of the Hampshire Regiment were popularly known as the Pompey Pals."
+          },
+          {
             "stage": 4,
             "question": "What traditional nickname was given to the cash bounty and regular daily wage offered to British army recruits?",
             "answer": "The King's Shilling",
@@ -1756,22 +1764,15 @@ export default {
             "stage": 1,
             "tier": "schema",
             "question": "Why did Britain’s War Secretary urgently appeal for mass volunteers in August 1914?",
-            "answer": "Britain had no conscription laws and predicted three years of industrial warfare",
+            "answer": "Britain had no conscription laws and predicted three long years of war",
             "explanation": "Unlike continental powers with huge conscript reserves, Britain fielded a tiny regular army and Kitchener foresaw a gruelling multi-year conflict."
           },
           {
             "stage": 3,
             "tier": "schema",
             "question": "How did army recruitment appeal to both local pride and everyday survival for working-class men?",
-            "answer": "Neighbours fought beside mates while escaping poverty for steady daily army wages",
+            "answer": "Neighbours fought beside mates while poor men escaped slums for steady wages",
             "explanation": "Local comradeship boosted unit morale while military life offered poor labourers reliable pay, hot meals, and sturdy clothing."
-          },
-          {
-            "stage": 5,
-            "tier": "schema",
-            "question": "Why did social pressure force even reluctant young men into uniform before conscription began?",
-            "answer": "Posters urged civic duty while street mockers made civilian clothes psychologically unbearable",
-            "explanation": "Iconic posters and public shaming by campaigners turned staying out of uniform into a painful social stigma."
           }
         ]
       },
@@ -2153,12 +2154,12 @@ export default {
             "Autumn rain turned Flanders turnip fields to mud as Maxim bullets pinned British cavalry flat in October 1914. Fluid mobile warfare ended during the Race to the Sea, when rival armies tried repeatedly to outflank each other until reaching the English Channel coast.",
             "Against rapid-firing machine guns and bursting artillery shrapnel sweeping open fields, surface movement became suicidal. Desperate infantrymen immediately dug protective earthen ditches to survive. Soon soldiers carved an unbroken 400-mile fortified front line stretching from the North Sea coast to the Swiss border."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Autumn rain turned Flanders turnip fields to mud as Maxim bullets pinned British cavalry flat in October 1914. Fluid mobile warfare ended during the Race to the Sea, when rival armies tried repeatedly to outflank each other until reaching the English Channel coast.</p><p class=\"prose-p\">Against rapid-firing machine guns and bursting artillery shrapnel sweeping open fields, surface movement became suicidal. Desperate infantrymen immediately dug protective earthen ditches to survive. Soon soldiers carved an unbroken 400-mile fortified front line stretching from the North Sea coast to the Swiss border.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Cold rain turned Belgian farm fields into mud as Maxim guns pinned British horsemen down in October 1914. Fast open war ended in the **Race to the Sea**, as both sides tried to swing round the other until they hit the Channel coast.</p><p class=\"prose-p\">Swept by rapid machine guns and sharp **artillery** shells, walking in the open meant quick death. Scared troops dug deep mud ditches just to stay alive. Soon two linked trench walls ran 400 miles from the sea to the Swiss border.</p>",
           "image": "/images/great_war_part2/maps/gw2_map_l2_western_front_stalemate_somme_1914_18.svg",
           "image_alt": "KS3 Year 9 1:10m historical GIS atlas map of the entire 440-mile Western Front from Nieuwpoort on the Belgian North Sea coast through Ypres, the Somme, Compiègne, the Marne, and Fortress Verdun to the Neutral Swiss border (1914–1918), showing Allied France, SE England, German-occupied Belgium and north-eastern France, the 1914 German Empire including Alsace-Lorraine, Neutral Netherlands, Luxembourg, and Neutral Switzerland",
           "caption": "Reference Map: The unbroken 440-mile Western Front trench stalemate from the Belgian North Sea coast (Nieuwpoort) to the Neutral Swiss border (1914–1918), highlighting the Race to the Sea, the Ypres Salient, Fortress Verdun, the Somme (1 July 1916), and the 1918 Allied Hundred Days breakthrough.",
           "heading": "Firepower Superiority & The Western Front Stalemate",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Autumn rain turned Flanders turnip fields to mud as Maxim bullets pinned British cavalry flat in October 1914. Fluid mobile warfare ended during the Race to the Sea, when rival armies tried repeatedly to outflank each other until reaching the English Channel coast.</p><p class=\"prose-p\">Against rapid-firing machine guns and bursting artillery shrapnel sweeping open fields, surface movement became suicidal. Desperate infantrymen immediately dug protective earthen ditches to survive. Soon soldiers carved an unbroken 400-mile fortified front line stretching from the North Sea coast to the Swiss border.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Cold rain turned Belgian farm fields into mud as Maxim guns pinned British horsemen down in October 1914. Fast open war ended in the **Race to the Sea**, as both sides tried to swing round the other until they hit the Channel coast.</p><p class=\"prose-p\">Swept by rapid machine guns and sharp **artillery** shells, walking in the open meant quick death. Scared troops dug deep mud ditches just to stay alive. Soon two linked trench walls ran 400 miles from the sea to the Swiss border.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Autumn rain turned Flanders turnip fields to mud as Maxim bullets pinned British cavalry flat in October 1914. Fluid mobile warfare ended during the Race to the Sea, when rival armies tried repeatedly to outflank each other until reaching the English Channel coast.</p><p class=\"prose-p\">Against rapid-firing machine guns and bursting artillery shrapnel sweeping open fields, surface movement became suicidal. Desperate infantrymen immediately dug protective earthen ditches to survive. Soon soldiers carved an unbroken 400-mile fortified front line stretching from the North Sea coast to the Swiss border.</p>",
           "stage_hook_map": {
             "id": "gw2-l2-western-front-stalemate-somme-map",
@@ -2309,9 +2310,9 @@ export default {
             "Steel spades bit deep into white Picardy chalk while sappers stacked sandbags high before dawn in 1915. Simple ditches grew into elaborate three-tier defensive systems linking front, support, and reserve positions. Engineers carved zig-zag trench lines with sandbagged traverses to block straight enemy fire.",
             "Those angular bays also contained explosive shell blasts within single sections, keeping neighbouring troops safe. Out before the parapets, working parties strung dense barbed wire belts hundreds of yards deep. Behind them, deep concrete dugouts thirty feet underground safely sheltered German defenders."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Steel spades bit deep into white Picardy chalk while sappers stacked sandbags high before dawn in 1915. Simple ditches grew into elaborate three-tier defensive systems linking front, support, and reserve positions. Engineers carved zig-zag trench lines with sandbagged traverses to block straight enemy fire.</p><p class=\"prose-p\">Those angular bays also contained explosive shell blasts within single sections, keeping neighbouring troops safe. Out before the parapets, working parties strung dense barbed wire belts hundreds of yards deep. Behind them, deep concrete dugouts thirty feet underground safely sheltered German defenders.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Iron spades bit into white French chalk as troops piled sandbags high before dawn in 1915. Simple ditches grew into deep three-line forts linking **front, support, and reserve** trenches. Builders shaped zig-zag paths with earth corners to stop straight enemy shots.</p><p class=\"prose-p\">Each sharp bend also trapped shell blasts in one bay, keeping nearby troops safe. Out in **No Man’s Land**, night teams strung thick barbed wire walls. Behind enemy lines, deep concrete bunkers thirty feet down kept German gunners safe.</p>",
           "heading": "Trench Architecture & The Three-Tier Defensive System",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Steel spades bit deep into white Picardy chalk while sappers stacked sandbags high before dawn in 1915. Simple ditches grew into elaborate three-tier defensive systems linking front, support, and reserve positions. Engineers carved zig-zag trench lines with sandbagged traverses to block straight enemy fire.</p><p class=\"prose-p\">Those angular bays also contained explosive shell blasts within single sections, keeping neighbouring troops safe. Out before the parapets, working parties strung dense barbed wire belts hundreds of yards deep. Behind them, deep concrete dugouts thirty feet underground safely sheltered German defenders.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Iron spades bit into white French chalk as troops piled sandbags high before dawn in 1915. Simple ditches grew into deep three-line forts linking **front, support, and reserve** trenches. Builders shaped zig-zag paths with earth corners to stop straight enemy shots.</p><p class=\"prose-p\">Each sharp bend also trapped shell blasts in one bay, keeping nearby troops safe. Out in **No Man’s Land**, night teams strung thick barbed wire walls. Behind enemy lines, deep concrete bunkers thirty feet down kept German gunners safe.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Steel spades bit deep into white Picardy chalk while sappers stacked sandbags high before dawn in 1915. Simple ditches grew into elaborate three-tier defensive systems linking front, support, and reserve positions. Engineers carved zig-zag trench lines with sandbagged traverses to block straight enemy fire.</p><p class=\"prose-p\">Those angular bays also contained explosive shell blasts within single sections, keeping neighbouring troops safe. Out before the parapets, working parties strung dense barbed wire belts hundreds of yards deep. Behind them, deep concrete dugouts thirty feet underground safely sheltered German defenders.</p>",
           "image": "/images/great_war_part2/gw2_l2_b1_aerial_trench_system_loos_1917.jpg",
           "caption": "Vertical Aerial Reconnaissance Photograph of the Loos–Hulluch Trench Network (July 1917, Imperial War Museums): Clearly visible are the British lines (left), cratered No Man’s Land (centre), and the three-tier German front, support, and reserve trenches dug in right-angled zig-zag bays (\"traverses\") to contain shell blasts.",
@@ -2325,9 +2326,9 @@ export default {
             "Boots squelched endlessly through knee-deep freezing water while bloated rats darted along timber duckboards in winter trenches. Standing for days in flooded clay exposed frontline soldiers to trench foot and freezing mud infections. Agonising fungal rot blackened toes and frequently forced painful medical amputations.",
             "Overhead, massive howitzers fired relentless heavy shelling that churned earth into liquid slush and tore human bodies apart. Weeks of deafening concussive bombardments shattered soldiers’ nervous systems, leaving thousands of traumatised shell shock casualties trembling uncontrollably and unable to speak or stand steadily."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Boots squelched endlessly through knee-deep freezing water while bloated rats darted along timber duckboards in winter trenches. Standing for days in flooded clay exposed frontline soldiers to trench foot and freezing mud infections. Agonising fungal rot blackened toes and frequently forced painful medical amputations.</p><p class=\"prose-p\">Overhead, massive howitzers fired relentless heavy shelling that churned earth into liquid slush and tore human bodies apart. Weeks of deafening concussive bombardments shattered soldiers’ nervous systems, leaving thousands of traumatised shell shock casualties trembling uncontrollably and unable to speak or stand steadily.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Boots squelched through icy knee-deep water while fat rats ran along wet wooden planks in winter trenches. Standing for days in wet clay gave frontline troops **trench foot** and icy mud sores. Painful skin rot turned toes black and forced grim doctors to saw feet off.</p><p class=\"prose-p\">Overhead, huge big guns fired nonstop blasts that churned fields into grey soup and tore bodies apart. Weeks of deafening heavy shelling broke men’s minds, leaving thousands of **shell shock** victims shaking hard and unable to stand or speak.</p>",
           "heading": "Physical and Psychological Trauma in the Mud",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Boots squelched endlessly through knee-deep freezing water while bloated rats darted along timber duckboards in winter trenches. Standing for days in flooded clay exposed frontline soldiers to trench foot and freezing mud infections. Agonising fungal rot blackened toes and frequently forced painful medical amputations.</p><p class=\"prose-p\">Overhead, massive howitzers fired relentless heavy shelling that churned earth into liquid slush and tore human bodies apart. Weeks of deafening concussive bombardments shattered soldiers’ nervous systems, leaving thousands of traumatised shell shock casualties trembling uncontrollably and unable to speak or stand steadily.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Boots squelched through icy knee-deep water while fat rats ran along wet wooden planks in winter trenches. Standing for days in wet clay gave frontline troops **trench foot** and icy mud sores. Painful skin rot turned toes black and forced grim doctors to saw feet off.</p><p class=\"prose-p\">Overhead, huge big guns fired nonstop blasts that churned fields into grey soup and tore bodies apart. Weeks of deafening heavy shelling broke men’s minds, leaving thousands of **shell shock** victims shaking hard and unable to stand or speak.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Boots squelched endlessly through knee-deep freezing water while bloated rats darted along timber duckboards in winter trenches. Standing for days in flooded clay exposed frontline soldiers to trench foot and freezing mud infections. Agonising fungal rot blackened toes and frequently forced painful medical amputations.</p><p class=\"prose-p\">Overhead, massive howitzers fired relentless heavy shelling that churned earth into liquid slush and tore human bodies apart. Weeks of deafening concussive bombardments shattered soldiers’ nervous systems, leaving thousands of traumatised shell shock casualties trembling uncontrollably and unable to speak or stand steadily.</p>",
           "image": "/images/great_war_part2/gw2_l2_b2_flooded_trench_western_front_q4665.jpg",
           "caption": "Waterlogged Frontline Trench on the Western Front (January 1917, John Warwick Brooke, Imperial War Museums Q 4665): Standing for days in freezing, knee-deep Flanders and Somme mud caused agonising trench foot, while ceaseless howitzer shelling inflicted severe psychological shell shock.",
@@ -2341,12 +2342,12 @@ export default {
             "At 7:30 a.m. on 1 July 1916, brass whistles echoed across Picardy ridges as heavily laden battalions climbed into sunshine. General Sir Douglas Haig launched the Somme offensive to relieve French forces at Verdun. A seven-day bombardment fired 1.5 million shells at German lines.",
             "However, shrapnel failed to cut thick barbed wire, while defenders waited safely inside deep reinforced underground shelters. Emerging with Maxim machine guns as British lines crossed No Man’s Land, German gunners inflicted 57,470 casualties, including 19,240 dead, in a single day."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> At 7:30 a.m. on 1 July 1916, brass whistles echoed across Picardy ridges as heavily laden battalions climbed into sunshine. General Sir Douglas Haig launched the Somme offensive to relieve French forces at Verdun. A seven-day bombardment fired 1.5 million shells at German lines.</p><p class=\"prose-p\">However, shrapnel failed to cut thick barbed wire, while defenders waited safely inside deep reinforced underground shelters. Emerging with Maxim machine guns as British lines crossed No Man’s Land, German gunners inflicted 57,470 casualties, including 19,240 dead, in a single day.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> At 7:30 a.m. on 1 July 1916, sharp whistles rang along Picardy hills as packed lines climbed into bright sun. Field Marshal Sir **Douglas Haig** began the Somme fight to help hard-pressed French troops at Verdun. For seven days, British big guns fired 1.5 million shells at German wire.</p><p class=\"prose-p\">Yet weak shrapnel shells failed to cut the thick wire, while German troops waited safely deep underground. German gunners climbed out with Maxim guns as lines crossed **No Man’s Land**, inflicting 57,470 British losses, with 19,240 dead, in one day.</p>",
           "image": "/images/great_war_part2/gw2_l2_b3_thiepval_memorial_somme.jpg",
           "image_alt": "Sir Edwin Lutyens’s towering red-brick and Portland-stone arched Thiepval Memorial to the Missing of the Somme rising above wooded Somme ridges beside a Commonwealth War Graves cemetery Cross of Sacrifice",
           "caption": "Sir Edwin Lutyens’s Thiepval Memorial to the Missing of the Somme, Picardy: Inscribed with the names of over 72,000 British and South African servicemen with no known grave—symbolising the human cost of the Somme offensive that began with 57,470 British casualties on 1 July 1916.",
           "heading": "1 July 1916: The Catastrophe of the Somme",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> At 7:30 a.m. on 1 July 1916, brass whistles echoed across Picardy ridges as heavily laden battalions climbed into sunshine. General Sir Douglas Haig launched the Somme offensive to relieve French forces at Verdun. A seven-day bombardment fired 1.5 million shells at German lines.</p><p class=\"prose-p\">However, shrapnel failed to cut thick barbed wire, while defenders waited safely inside deep reinforced underground shelters. Emerging with Maxim machine guns as British lines crossed No Man’s Land, German gunners inflicted 57,470 casualties, including 19,240 dead, in a single day.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> At 7:30 a.m. on 1 July 1916, sharp whistles rang along Picardy hills as packed lines climbed into bright sun. Field Marshal Sir **Douglas Haig** began the Somme fight to help hard-pressed French troops at Verdun. For seven days, British big guns fired 1.5 million shells at German wire.</p><p class=\"prose-p\">Yet weak shrapnel shells failed to cut the thick wire, while German troops waited safely deep underground. German gunners climbed out with Maxim guns as lines crossed **No Man’s Land**, inflicting 57,470 British losses, with 19,240 dead, in one day.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> At 7:30 a.m. on 1 July 1916, brass whistles echoed across Picardy ridges as heavily laden battalions climbed into sunshine. General Sir Douglas Haig launched the Somme offensive to relieve French forces at Verdun. A seven-day bombardment fired 1.5 million shells at German lines.</p><p class=\"prose-p\">However, shrapnel failed to cut thick barbed wire, while defenders waited safely inside deep reinforced underground shelters. Emerging with Maxim machine guns as British lines crossed No Man’s Land, German gunners inflicted 57,470 casualties, including 19,240 dead, in a single day.</p>"
         },
         {
@@ -2357,9 +2358,9 @@ export default {
             "Steel tracks clanked through Somme craters at Flers-Courcelette in September 1916 as Britain’s first Mark I tanks flattened uncut German wire. Determined to break the bloody stalemate after 1916, British commanders overhauled weapons, artillery science, and small-unit platoon training. Infantry learned flexible tactical movement.",
             "Artillery surveyors used flash-spotting and sound-ranging to pinpoint German guns before assaults began, while timed creeping barrages shielded advancing infantry behind walls of bursting shells. Guided by spotter aircraft overhead, these combined-arms tactics smashed Germany’s fortified Hindenburg Line during the 1918 Hundred Days Offensive."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Steel tracks clanked through Somme craters at Flers-Courcelette in September 1916 as Britain’s first Mark I tanks flattened uncut German wire. Determined to break the bloody stalemate after 1916, British commanders overhauled weapons, artillery science, and small-unit platoon training. Infantry learned flexible tactical movement.</p><p class=\"prose-p\">Artillery surveyors used flash-spotting and sound-ranging to pinpoint German guns before assaults began, while timed creeping barrages shielded advancing infantry behind walls of bursting shells. Guided by spotter aircraft overhead, these combined-arms tactics smashed Germany’s fortified Hindenburg Line during the 1918 Hundred Days Offensive.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Iron treads crunched over mud holes in September 1916 at **Flers-Courcelette**, where Britain’s first Mark I tanks flattened uncut German wire. After the **Somme** mud, British chiefs changed guns, maps, and small-unit tactics. Troops trained to move in quick small teams instead of slow rows.</p><p class=\"prose-p\">Gunners used flash-spotting and sound-ranging to hunt enemy cannons before each attack. Moving **creeping barrages** then shielded advancing foot soldiers behind falling walls of shell bursts, helping Allied armies smash Germany’s Hindenburg Line in 1918.</p>",
           "heading": "Combined-Arms Tactics & 1918 Breakthrough",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Steel tracks clanked through Somme craters at Flers-Courcelette in September 1916 as Britain’s first Mark I tanks flattened uncut German wire. Determined to break the bloody stalemate after 1916, British commanders overhauled weapons, artillery science, and small-unit platoon training. Infantry learned flexible tactical movement.</p><p class=\"prose-p\">Artillery surveyors used flash-spotting and sound-ranging to pinpoint German guns before assaults began, while timed creeping barrages shielded advancing infantry behind walls of bursting shells. Guided by spotter aircraft overhead, these combined-arms tactics smashed Germany’s fortified Hindenburg Line during the 1918 Hundred Days Offensive.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Iron treads crunched over mud holes in September 1916 at **Flers-Courcelette**, where Britain’s first Mark I tanks flattened uncut German wire. After the **Somme** mud, British chiefs changed guns, maps, and small-unit tactics. Troops trained to move in quick small teams instead of slow rows.</p><p class=\"prose-p\">Gunners used flash-spotting and sound-ranging to hunt enemy cannons before each attack. Moving **creeping barrages** then shielded advancing foot soldiers behind falling walls of shell bursts, helping Allied armies smash Germany’s Hindenburg Line in 1918.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Steel tracks clanked through Somme craters at Flers-Courcelette in September 1916 as Britain’s first Mark I tanks flattened uncut German wire. Determined to break the bloody stalemate after 1916, British commanders overhauled weapons, artillery science, and small-unit platoon training. Infantry learned flexible tactical movement.</p><p class=\"prose-p\">Artillery surveyors used flash-spotting and sound-ranging to pinpoint German guns before assaults began, while timed creeping barrages shielded advancing infantry behind walls of bursting shells. Guided by spotter aircraft overhead, these combined-arms tactics smashed Germany’s fortified Hindenburg Line during the 1918 Hundred Days Offensive.</p>",
           "concept_widget": {
             "layout": "domino",
@@ -2392,7 +2393,7 @@ export default {
               }
             ],
             "discussion_prompt": "Why did artillery science matter just as much as tanks in breaking the Western Front stalemate?",
-            "prose_hash": "1ee97df5e0d8"
+            "prose_hash": "1093d5afd06f"
           }
         }
       ],
@@ -2421,13 +2422,13 @@ export default {
           "question": "Why did the Western Front freeze into an unbroken fortified ditch line by late 1914?",
           "q": "Why did the Western Front freeze into an unbroken fortified ditch line by late 1914?",
           "options": [
-            "Rapid gunfire made open movement suicidal after outflanking armies reached the Channel coast",
+            "Rapid machine guns and shells made walking in the open mean quick death",
             "Heavy winter snowstorms buried European railways from Belgium to Switzerland",
             "General Haig ordered British cavalry to dig deep concrete shelters in Flanders",
             "French commanders banned forward attacks until Mark I tanks arrived in 1915"
           ],
-          "answer": "Rapid gunfire made open movement suicidal after outflanking armies reached the Channel coast",
-          "a": "Rapid gunfire made open movement suicidal after outflanking armies reached the Channel coast",
+          "answer": "Rapid machine guns and shells made walking in the open mean quick death",
+          "a": "Rapid machine guns and shells made walking in the open mean quick death",
           "explanation": "Once armies ran out of room to outflank at the coast, deadly machine guns and shelling forced infantry underground into continuous defensive lines."
         },
         {
@@ -2480,10 +2481,10 @@ export default {
             "Coastal, mountain, and river positions",
             "Cavalry, artillery, and naval lines",
             "Officer, sergeant, and private trenches",
-            "Front, support, and reserve positions"
+            "Front, support, and reserve lines"
           ],
-          "answer": "Front, support, and reserve positions",
-          "a": "Front, support, and reserve positions",
+          "answer": "Front, support, and reserve lines",
+          "a": "Front, support, and reserve lines",
           "explanation": "Three-tier networks linked frontline, support, and reserve trenches via communication trenches."
         },
         {
@@ -2493,11 +2494,11 @@ export default {
           "options": [
             "To confuse enemy observation balloons and slow down British patrols",
             "To follow ancient medieval parish field boundaries across northern France",
-            "To block straight enemy fire and contain explosive shell blasts",
+            "To stop straight enemy shots and trap shell blasts in one bay",
             "To drain and collect heavy winter rainwater inside every firing corner"
           ],
-          "answer": "To block straight enemy fire and contain explosive shell blasts",
-          "a": "To block straight enemy fire and contain explosive shell blasts",
+          "answer": "To stop straight enemy shots and trap shell blasts in one bay",
+          "a": "To stop straight enemy shots and trap shell blasts in one bay",
           "explanation": "Zig-zag trench lines with sandbagged traverses blocked straight enemy fire and contained shell explosions within single sections."
         },
         {
@@ -2536,10 +2537,10 @@ export default {
             "Heart transplants",
             "Plastic surgery",
             "Tonsil removal",
-            "Medical amputations"
+            "Doctors sawing feet off"
           ],
-          "answer": "Medical amputations",
-          "a": "Medical amputations",
+          "answer": "Doctors sawing feet off",
+          "a": "Doctors sawing feet off",
           "explanation": "Standing for days in freezing, waterlogged clay trenches caused gangrenous rot that frequently required foot or leg amputation."
         },
         {
@@ -2549,11 +2550,11 @@ export default {
           "options": [
             "Brass culverins",
             "Maxim rifles",
-            "Massive howitzers",
+            "Huge big guns",
             "Stirrup pumps"
           ],
-          "answer": "Massive howitzers",
-          "a": "Massive howitzers",
+          "answer": "Huge big guns",
+          "a": "Huge big guns",
           "explanation": "High-angle heavy howitzers hurled giant explosive shells that pulverised trenches, trees, and drainage ditches into mud."
         },
         {
@@ -2566,13 +2567,13 @@ export default {
           "question": "Why did prolonged life inside flooded chalk trenches damage soldiers both physically and mentally?",
           "q": "Why did prolonged life inside flooded chalk trenches damage soldiers both physically and mentally?",
           "options": [
-            "Freezing mud caused rotting toes while weeks of relentless shelling shattered nerves",
+            "Wet clay rotted toes while weeks of heavy shelling broke men’s minds",
             "Concrete dugouts collapsed under timber duckboards during light autumn showers",
             "Defective gas masks poisoned healthy infantrymen inside quiet reserve trenches",
             "Strict bayonet drills prevented exhausted battalions from sleeping between patrols"
           ],
-          "answer": "Freezing mud caused rotting toes while weeks of relentless shelling shattered nerves",
-          "a": "Freezing mud caused rotting toes while weeks of relentless shelling shattered nerves",
+          "answer": "Wet clay rotted toes while weeks of heavy shelling broke men’s minds",
+          "a": "Wet clay rotted toes while weeks of heavy shelling broke men’s minds",
           "explanation": "Standing in icy water triggered trench foot and amputations, while relentless concussive bombardments left thousands suffering severe psychological trauma."
         },
         {
@@ -2596,11 +2597,11 @@ export default {
           "options": [
             "German forces had already retreated twenty miles behind the Somme river",
             "Heavy snowfall prevented British infantry from leaving their trenches",
-            "Shrapnel failed to cut wire and defenders sheltered safely underground",
+            "Weak shells failed to cut wire and Germans waited safely underground",
             "British artillery ran out of ammunition after only two hours of firing"
           ],
-          "answer": "Shrapnel failed to cut wire and defenders sheltered safely underground",
-          "a": "Shrapnel failed to cut wire and defenders sheltered safely underground",
+          "answer": "Weak shells failed to cut wire and Germans waited safely underground",
+          "a": "Weak shells failed to cut wire and Germans waited safely underground",
           "explanation": "Shrapnel shells left German barbed wire uncut while machine-gunners waited safely inside deep reinforced underground shelters."
         },
         {
@@ -2613,13 +2614,13 @@ export default {
           "question": "How did British battlefield tactics change between the July 1916 Somme disaster and the 1918 breakthrough?",
           "q": "How did British battlefield tactics change between the July 1916 Somme disaster and the 1918 breakthrough?",
           "options": [
-            "Infantry swapped rigid lines for flexible platoons backed by tanks and spotter aircraft",
+            "Foot soldiers moved in quick small teams backed by Mark I tanks and creeping barrages",
             "Commanders doubled seven-day preliminary bombardments while halting all cavalry patrols",
             "British battalions abandoned artillery support and attacked German dugouts purely at night",
             "Generals pulled troops back behind thirty-foot concrete shelters to avoid barbed wire"
           ],
-          "answer": "Infantry swapped rigid lines for flexible platoons backed by tanks and spotter aircraft",
-          "a": "Infantry swapped rigid lines for flexible platoons backed by tanks and spotter aircraft",
+          "answer": "Foot soldiers moved in quick small teams backed by Mark I tanks and creeping barrages",
+          "a": "Foot soldiers moved in quick small teams backed by Mark I tanks and creeping barrages",
           "explanation": "Learning from 1916's catastrophic losses, British forces mastered combined-arms warfare linking accurate counter-battery fire, creeping barrages, tanks, aircraft, and small-unit infantry tactics."
         },
         {
@@ -3046,7 +3047,8 @@ export default {
           "publish_at": "2026-12-13T18:00:00Z",
           "channel": "The History Revision Hub"
         }
-      ]
+      ],
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_3_empire_troops",
@@ -3064,7 +3066,7 @@ export default {
             "trigger": "Britain could not sustain an industrial continental war alone and immediately mobilised over 4 million colonial troops, merchant sailors, and labourers from across five continents.",
             "connective": "Secured the vital manpower, food shipments, and raw materials needed to keep Allied armies in the field and prevent imperial collapse.",
             "question": "Why did Britain’s war effort depend heavily on four million colonial troops?",
-            "prose_hash": "debe5315e8"
+            "prose_hash": "104aa27df2"
           },
           {
             "step": 2,
@@ -3075,7 +3077,7 @@ export default {
             "trigger": "Arriving in freezing autumn mud wearing thin tropical khaki, 1.5 million Indian Army troops plugged critical gaps at First Ypres, where Sepoy Khudadad Khan won the first Asian VC.",
             "connective": "Prevented a catastrophic German breakthrough to the Channel ports, proving the exceptional bravery and operational importance of non-white forces.",
             "question": "How did the Indian Expeditionary Force help hold Flanders in 1914?",
-            "prose_hash": "c1c74b16a1"
+            "prose_hash": "9ab67cacf0"
           },
           {
             "step": 3,
@@ -3086,7 +3088,7 @@ export default {
             "trigger": "Australian and New Zealand troops landed on the rugged, fire-swept cliffs of Anzac Cove, enduring eight months of brutal trench fighting before evacuated in defeat.",
             "connective": "Forged a powerful sense of national identity, sacrifice, and distinct independence separate from British imperial command.",
             "question": "Why did the bloody 1915 Gallipoli campaign shape ANZAC national pride?",
-            "prose_hash": "a9cd21b9cb"
+            "prose_hash": "b18e38c572"
           },
           {
             "step": 4,
@@ -3097,7 +3099,7 @@ export default {
             "trigger": "Over 140,000 Chinese labourers and hundreds of thousands of African carriers cleared unexploded ordnance, dug trenches, and hauled heavy shells under strict curfew.",
             "connective": "Sustained the Allied Western Front logistics through lethal hazards, despite being segregated, poorly fed, and barred from military honours.",
             "question": "How were 140,000 Chinese Labour Corps workers treated behind the lines?",
-            "prose_hash": "c6ba555ffb"
+            "prose_hash": "78699e5c7f"
           },
           {
             "step": 5,
@@ -3108,7 +3110,7 @@ export default {
             "trigger": "Imperial officials and the IWGC left over 100,000 fallen African carriers in East Africa—and many Indian labourers in Mesopotamia—without individual named headstones, leaving wartime mass graves unmarked.",
             "connective": "Whitewashed the multicultural reality of the war from British national memory, leaving colonial contributions marginalised for nearly a century.",
             "question": "How were African and Asian war dead treated unfairly after the war?",
-            "prose_hash": "4090bffeab"
+            "prose_hash": "1e04c3e92c"
           }
         ]
       },
@@ -3144,7 +3146,7 @@ export default {
           "question": "Why did Britain’s war effort depend heavily on four million colonial troops?",
           "questionHeading": "Why did Britain’s war effort depend heavily on four million colonial troops?",
           "focusClue": "Why did Britain’s war effort depend heavily on four million colonial troops?",
-          "prose_hash": "debe5315e8"
+          "prose_hash": "104aa27df2"
         },
         {
           "step": 2,
@@ -3177,7 +3179,7 @@ export default {
           "question": "How did the Indian Expeditionary Force help hold Flanders in 1914?",
           "questionHeading": "How did the Indian Expeditionary Force help hold Flanders in 1914?",
           "focusClue": "How did the Indian Expeditionary Force help hold Flanders in 1914?",
-          "prose_hash": "c1c74b16a1"
+          "prose_hash": "9ab67cacf0"
         },
         {
           "step": 3,
@@ -3210,7 +3212,7 @@ export default {
           "question": "Why did the bloody 1915 Gallipoli campaign shape ANZAC national pride?",
           "questionHeading": "Why did the bloody 1915 Gallipoli campaign shape ANZAC national pride?",
           "focusClue": "Why did the bloody 1915 Gallipoli campaign shape ANZAC national pride?",
-          "prose_hash": "a9cd21b9cb"
+          "prose_hash": "b18e38c572"
         },
         {
           "step": 4,
@@ -3243,7 +3245,7 @@ export default {
           "question": "How were 140,000 Chinese Labour Corps workers treated behind the lines?",
           "questionHeading": "How were 140,000 Chinese Labour Corps workers treated behind the lines?",
           "focusClue": "How were 140,000 Chinese Labour Corps workers treated behind the lines?",
-          "prose_hash": "c6ba555ffb"
+          "prose_hash": "78699e5c7f"
         },
         {
           "step": 5,
@@ -3276,7 +3278,7 @@ export default {
           "question": "How were African and Asian war dead treated unfairly after the war?",
           "questionHeading": "How were African and Asian war dead treated unfairly after the war?",
           "focusClue": "How were African and Asian war dead treated unfairly after the war?",
-          "prose_hash": "4090bffeab"
+          "prose_hash": "1e04c3e92c"
         }
       ],
       "learning_objectives": {
@@ -3364,7 +3366,7 @@ export default {
           {
             "stage": 2,
             "question": "Which three successive trench lines formed the Western Front's three-tier defensive system?",
-            "answer": "Front, support, and reserve positions",
+            "answer": "Front, support, and reserve lines",
             "explanation": "Three-tier networks linked frontline, support, and reserve trenches via communication trenches."
           },
           {
@@ -3376,7 +3378,7 @@ export default {
           {
             "stage": 3,
             "question": "What drastic surgical operation was frequently required when untreated trench foot caused severe rot in flooded trenches?",
-            "answer": "Medical amputations",
+            "answer": "Doctors sawing feet off",
             "explanation": "Standing for days in freezing, waterlogged clay trenches caused gangrenous rot that frequently required foot or leg amputation."
           },
           {
@@ -3395,21 +3397,21 @@ export default {
             "stage": 1,
             "tier": "schema",
             "question": "Why did the Western Front freeze into an unbroken fortified ditch line by late 1914?",
-            "answer": "Rapid gunfire made open movement suicidal after outflanking armies reached the Channel coast",
+            "answer": "Rapid machine guns and shells made walking in the open mean quick death",
             "explanation": "Once armies ran out of room to outflank at the coast, deadly machine guns and shelling forced infantry underground into continuous defensive lines."
           },
           {
             "stage": 3,
             "tier": "schema",
             "question": "Why did prolonged life inside flooded chalk trenches damage soldiers both physically and mentally?",
-            "answer": "Freezing mud caused rotting toes while weeks of relentless shelling shattered nerves",
+            "answer": "Wet clay rotted toes while weeks of heavy shelling broke men’s minds",
             "explanation": "Standing in icy water triggered trench foot and amputations, while relentless concussive bombardments left thousands suffering severe psychological trauma."
           },
           {
             "stage": 4,
             "tier": "schema",
             "question": "How did British battlefield tactics change between the July 1916 Somme disaster and the 1918 breakthrough?",
-            "answer": "Infantry swapped rigid lines for flexible platoons backed by tanks and spotter aircraft",
+            "answer": "Foot soldiers moved in quick small teams backed by Mark I tanks and creeping barrages",
             "explanation": "Learning from 1916's catastrophic losses, British forces mastered combined-arms warfare linking accurate counter-battery fire, creeping barrages, tanks, aircraft, and small-unit infantry tactics."
           }
         ]
@@ -3624,9 +3626,9 @@ export default {
             "Steam winches groaned across bustling wartime docks in Calcutta, Sydney, and Halifax as grain crates and khaki regiments boarded troopships. The Great War was a truly global imperial conflict. Britain mobilised over four million colonial and dominion personnel across five populated continents.",
             "Merchant fleets braved lethal German submarine warfare to haul vital wheat, oil, and raw materials from distant overseas colonies to British ports. That vast imperial supply lifeline fed anxious British cities, fuelled Royal Navy warships, and provided labour that prevented Allied economic collapse."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Steam winches groaned across bustling wartime docks in Calcutta, Sydney, and Halifax as grain crates and khaki regiments boarded troopships. The Great War was a truly global imperial conflict. Britain mobilised over four million colonial and dominion personnel across five populated continents.</p><p class=\"prose-p\">Merchant fleets braved lethal German submarine warfare to haul vital wheat, oil, and raw materials from distant overseas colonies to British ports. That vast imperial supply lifeline fed anxious British cities, fuelled Royal Navy warships, and provided labour that prevented Allied economic collapse.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Iron cranes swung heavy crates over noisy docks in Calcutta, Sydney, and Halifax as ships packed troops and grain. The Great War pulled in the whole **British Empire**. Britain called up over four million colonial troops and workers across five continents.</p><p class=\"prose-p\">Merchant ships braved deadly German U-boats to carry vital wheat, oil, and raw timber to British docks. That vast **supply lifeline** fed worried British cities, kept Royal Navy ships at sea, and gave Britain the labour that saved the Allied war effort.</p>",
           "heading": "Mobilising the Empire: A Truly Global Lifeline",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Steam winches groaned across bustling wartime docks in Calcutta, Sydney, and Halifax as grain crates and khaki regiments boarded troopships. The Great War was a truly global imperial conflict. Britain mobilised over four million colonial and dominion personnel across five populated continents.</p><p class=\"prose-p\">Merchant fleets braved lethal German submarine warfare to haul vital wheat, oil, and raw materials from distant overseas colonies to British ports. That vast imperial supply lifeline fed anxious British cities, fuelled Royal Navy warships, and provided labour that prevented Allied economic collapse.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Iron cranes swung heavy crates over noisy docks in Calcutta, Sydney, and Halifax as ships packed troops and grain. The Great War pulled in the whole **British Empire**. Britain called up over four million colonial troops and workers across five continents.</p><p class=\"prose-p\">Merchant ships braved deadly German U-boats to carry vital wheat, oil, and raw timber to British docks. That vast **supply lifeline** fed worried British cities, kept Royal Navy ships at sea, and gave Britain the labour that saved the Allied war effort.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Steam winches groaned across bustling wartime docks in Calcutta, Sydney, and Halifax as grain crates and khaki regiments boarded troopships. The Great War was a truly global imperial conflict. Britain mobilised over four million colonial and dominion personnel across five populated continents.</p><p class=\"prose-p\">Merchant fleets braved lethal German submarine warfare to haul vital wheat, oil, and raw materials from distant overseas colonies to British ports. That vast imperial supply lifeline fed anxious British cities, fuelled Royal Navy warships, and provided labour that prevented Allied economic collapse.</p>",
           "image": "/images/great_war_part2/maps/gw2_map_l3_global_empire_forgotten_fronts_1914_18.svg",
           "image_alt": "KS3 Year 9 1:50m global GIS historical atlas map of the British Empire in the First World War (1914–1918), charting troop and supply sea-lanes connecting undivided British India (~1.4 million volunteers and Sepoy Khudadad Khan VC), Gallipoli and the Middle East (ANZAC, British, Irish, and Indian troops), the Caribbean and British West Indies Regiment (~15,600 men), East and West Africa (>1 million Carrier Corps porters), Shandong in China (~140,000 Chinese Labour Corps workers), Canada, Australia, and New Zealand to Britain and the Western Front",
@@ -3784,9 +3786,9 @@ export default {
             "Sikh and Baluchi battalions shivered in thin cotton khaki as freezing October sleet swept Flanders trenches in autumn 1914. Rushed to France to reinforce exhausted British regular troops, the Indian Expeditionary Force held First Ypres despite appalling losses inside flooded, freezing frontline ditches.",
             "During desperate fighting at Hollebeke, Sepoy Khudadad Khan kept firing his machine gun alone despite severe wounds. He became the first South Asian soldier to win the Victoria Cross. Over 1.3 million loyal Indian volunteers served across Europe, Mesopotamia, and Palestine throughout the war."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Sikh and Baluchi battalions shivered in thin cotton khaki as freezing October sleet swept Flanders trenches in autumn 1914. Rushed to France to reinforce exhausted British regular troops, the Indian Expeditionary Force held First Ypres despite appalling losses inside flooded, freezing frontline ditches.</p><p class=\"prose-p\">During desperate fighting at Hollebeke, Sepoy Khudadad Khan kept firing his machine gun alone despite severe wounds. He became the first South Asian soldier to win the Victoria Cross. Over 1.3 million loyal Indian volunteers served across Europe, Mesopotamia, and Palestine throughout the war.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Sikh and Baluchi soldiers shivered in thin cotton coats as freezing October sleet hit Flanders ditches in autumn 1914. Rushed to France to back up tired British regular troops, the **Indian Expeditionary Force** held **First Ypres** despite brutal losses in wet mud.</p><p class=\"prose-p\">In fierce fighting at Hollebeke, **Sepoy Khudadad Khan** kept firing his machine gun alone despite bad wounds. He became the first South Asian soldier to win the Victoria Cross. Over 1.3 million Indian troops served across Europe, Palestine, and Egypt.</p>",
           "heading": "The Indian Army in Flanders & Khudadad Khan’s Victoria Cross",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Sikh and Baluchi battalions shivered in thin cotton khaki as freezing October sleet swept Flanders trenches in autumn 1914. Rushed to France to reinforce exhausted British regular troops, the Indian Expeditionary Force held First Ypres despite appalling losses inside flooded, freezing frontline ditches.</p><p class=\"prose-p\">During desperate fighting at Hollebeke, Sepoy Khudadad Khan kept firing his machine gun alone despite severe wounds. He became the first South Asian soldier to win the Victoria Cross. Over 1.3 million loyal Indian volunteers served across Europe, Mesopotamia, and Palestine throughout the war.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Sikh and Baluchi soldiers shivered in thin cotton coats as freezing October sleet hit Flanders ditches in autumn 1914. Rushed to France to back up tired British regular troops, the **Indian Expeditionary Force** held **First Ypres** despite brutal losses in wet mud.</p><p class=\"prose-p\">In fierce fighting at Hollebeke, **Sepoy Khudadad Khan** kept firing his machine gun alone despite bad wounds. He became the first South Asian soldier to win the Victoria Cross. Over 1.3 million Indian troops served across Europe, Palestine, and Egypt.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Sikh and Baluchi battalions shivered in thin cotton khaki as freezing October sleet swept Flanders trenches in autumn 1914. Rushed to France to reinforce exhausted British regular troops, the Indian Expeditionary Force held First Ypres despite appalling losses inside flooded, freezing frontline ditches.</p><p class=\"prose-p\">During desperate fighting at Hollebeke, Sepoy Khudadad Khan kept firing his machine gun alone despite severe wounds. He became the first South Asian soldier to win the Victoria Cross. Over 1.3 million loyal Indian volunteers served across Europe, Mesopotamia, and Palestine throughout the war.</p>",
           "image": "/images/great_war_part2/gw2_l3_b1_indian_mg_crew_flanders_1914.jpg",
           "image_alt": "Three turbaned Indian Army infantrymen crouching behind a mud-and-sandbag parapet in Flanders during winter 1914–1915 firing a belt-fed Maxim machine gun mounted on a tripod across flat fields",
@@ -3800,12 +3802,12 @@ export default {
             "Wooden rowboats scraped shingle below Anzac Cove’s steep cliffs at dawn on 25 April 1915 as Allied troops invaded Gallipoli. Pinned by Ottoman machine guns, Australian and New Zealand Army Corps (ANZAC) troops fought a stalemate ending in total evacuation, forging ANZAC national pride.",
             "Imperial service stretched across many fronts as the global war widened. Meanwhile, 15,600 Caribbean volunteers joined the British West Indies Regiment (BWIR), serving beside ANZACs in Egypt and Palestine. Despite racist War Office combat bans, BWIR troops hauled live shells on the Somme."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Wooden rowboats scraped shingle below Anzac Cove’s steep cliffs at dawn on 25 April 1915 as Allied troops invaded Gallipoli. Pinned by Ottoman machine guns, Australian and New Zealand Army Corps (ANZAC) troops fought a stalemate ending in total evacuation, forging ANZAC national pride.</p><p class=\"prose-p\">Imperial service stretched across many fronts as the global war widened. Meanwhile, 15,600 Caribbean volunteers joined the British West Indies Regiment (BWIR), serving beside ANZACs in Egypt and Palestine. Despite racist War Office combat bans, BWIR troops hauled live shells on the Somme.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Wooden boats scraped stones below Anzac Cove’s steep cliffs at dawn on 25 April 1915 as Allied troops hit Gallipoli. Pinned by Turkish machine guns, Australian and New Zealand (**ANZAC**) forces fought a grim deadlock before pulling out, sparking lasting **national pride**.</p><p class=\"prose-p\">Empire troops fought far beyond France as war spread wide. Meanwhile, 15,600 Caribbean men joined the **British West Indies Regiment** (BWIR), serving beside ANZAC troops in Egypt and Palestine. Kept out of white combat lines by racist War Office rules, BWIR troops hauled live shells on the Somme.</p>",
           "image": "/images/great_war_part2/gw2_l3_b2_bwir_camp_somme_1916_q1202.jpg",
           "image_alt": "Twenty soldiers of the 1st Battalion, British West Indies Regiment in peaked caps, woollen tunics, and puttees seated in front of canvas bell tents holding Lee-Enfield rifles beside the Albert–Amiens road in September 1916",
           "caption": "Soldiers of the British West Indies Regiment in Camp on the Albert–Amiens Road, Somme (September 1916, Ernest Brooks, Imperial War Museums Q 1202): Over 15,600 Caribbean volunteers served across Palestine, Egypt, France, and Italy.",
           "heading": "Gallipoli, ANZAC Identity & The British West Indies Regiment",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Wooden rowboats scraped shingle below Anzac Cove’s steep cliffs at dawn on 25 April 1915 as Allied troops invaded Gallipoli. Pinned by Ottoman machine guns, Australian and New Zealand Army Corps (ANZAC) troops fought a stalemate ending in total evacuation, forging ANZAC national pride.</p><p class=\"prose-p\">Imperial service stretched across many fronts as the global war widened. Meanwhile, 15,600 Caribbean volunteers joined the British West Indies Regiment (BWIR), serving beside ANZACs in Egypt and Palestine. Despite racist War Office combat bans, BWIR troops hauled live shells on the Somme.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Wooden boats scraped stones below Anzac Cove’s steep cliffs at dawn on 25 April 1915 as Allied troops hit Gallipoli. Pinned by Turkish machine guns, Australian and New Zealand (**ANZAC**) forces fought a grim deadlock before pulling out, sparking lasting **national pride**.</p><p class=\"prose-p\">Empire troops fought far beyond France as war spread wide. Meanwhile, 15,600 Caribbean men joined the **British West Indies Regiment** (BWIR), serving beside ANZAC troops in Egypt and Palestine. Kept out of white combat lines by racist War Office rules, BWIR troops hauled live shells on the Somme.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Wooden rowboats scraped shingle below Anzac Cove’s steep cliffs at dawn on 25 April 1915 as Allied troops invaded Gallipoli. Pinned by Ottoman machine guns, Australian and New Zealand Army Corps (ANZAC) troops fought a stalemate ending in total evacuation, forging ANZAC national pride.</p><p class=\"prose-p\">Imperial service stretched across many fronts as the global war widened. Meanwhile, 15,600 Caribbean volunteers joined the British West Indies Regiment (BWIR), serving beside ANZACs in Egypt and Palestine. Despite racist War Office combat bans, BWIR troops hauled live shells on the Somme.</p>"
         },
         {
@@ -3816,9 +3818,9 @@ export default {
             "Beneath overcast skies at Boulogne docks, Chinese Labour Corps crews hoisted heavy 9.2-inch artillery shells from swaying cargo nets. Behind Allied lines, roughly 140,000 Chinese labourers worked alongside African pioneers to dig communication trenches, repair vital railways, and clear lethal unexploded battlefields.",
             "These indispensable workers unloaded heavy shells and toxic chemical munitions under constant bombardment across northern France. Despite their vital sacrifice, British authorities confined Chinese labourers inside guarded curfew camps. Harsh corporal punishment and strict racial segregation barred all contact with local French civilians."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Beneath overcast skies at Boulogne docks, Chinese Labour Corps crews hoisted heavy 9.2-inch artillery shells from swaying cargo nets. Behind Allied lines, roughly 140,000 Chinese labourers worked alongside African pioneers to dig communication trenches, repair vital railways, and clear lethal unexploded battlefields.</p><p class=\"prose-p\">These indispensable workers unloaded heavy shells and toxic chemical munitions under constant bombardment across northern France. Despite their vital sacrifice, British authorities confined Chinese labourers inside guarded curfew camps. Harsh corporal punishment and strict racial segregation barred all contact with local French civilians.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Under grey skies at Boulogne docks, **Chinese Labour Corps** gangs lifted heavy shells out of swaying ship nets. Behind Allied lines, around 140,000 Chinese workers laboured beside African teams to dig trenches, fix rails, and clear live bombs from wrecked fields.</p><p class=\"prose-p\">These vital crews carried heavy crates and poison shells close to enemy fire across northern France. Yet despite their hard graft, British officers locked Chinese workers inside guarded **curfew camps**. Strict beatings and harsh race walls barred them from mixing with local French townspeople.</p>",
           "heading": "Sustaining the Frontlines: The Chinese Labour Corps & African Carriers",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Beneath overcast skies at Boulogne docks, Chinese Labour Corps crews hoisted heavy 9.2-inch artillery shells from swaying cargo nets. Behind Allied lines, roughly 140,000 Chinese labourers worked alongside African pioneers to dig communication trenches, repair vital railways, and clear lethal unexploded battlefields.</p><p class=\"prose-p\">These indispensable workers unloaded heavy shells and toxic chemical munitions under constant bombardment across northern France. Despite their vital sacrifice, British authorities confined Chinese labourers inside guarded curfew camps. Harsh corporal punishment and strict racial segregation barred all contact with local French civilians.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Under grey skies at Boulogne docks, **Chinese Labour Corps** gangs lifted heavy shells out of swaying ship nets. Behind Allied lines, around 140,000 Chinese workers laboured beside African teams to dig trenches, fix rails, and clear live bombs from wrecked fields.</p><p class=\"prose-p\">These vital crews carried heavy crates and poison shells close to enemy fire across northern France. Yet despite their hard graft, British officers locked Chinese workers inside guarded **curfew camps**. Strict beatings and harsh race walls barred them from mixing with local French townspeople.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Beneath overcast skies at Boulogne docks, Chinese Labour Corps crews hoisted heavy 9.2-inch artillery shells from swaying cargo nets. Behind Allied lines, roughly 140,000 Chinese labourers worked alongside African pioneers to dig communication trenches, repair vital railways, and clear lethal unexploded battlefields.</p><p class=\"prose-p\">These indispensable workers unloaded heavy shells and toxic chemical munitions under constant bombardment across northern France. Despite their vital sacrifice, British authorities confined Chinese labourers inside guarded curfew camps. Harsh corporal punishment and strict racial segregation barred all contact with local French civilians.</p>",
           "image": "/images/great_war_part2/gw2_l3_b3_african_porters_cannon_east_africa.jpg",
           "image_alt": "Team of barefoot African military carriers straining shoulder-to-shoulder to haul a dismantled field-gun carriage up a steep grassy hillside during the First World War East African campaign",
@@ -3832,9 +3834,9 @@ export default {
             "Tall elephant grass swayed across former East African battlefields where no stone crosses marked fallen porters. Over one million African porters hauled supplies in East Africa, and over 100,000 died. Many were buried in unmarked field graves and mass pits during wartime epidemics.",
             "Unlike white British soldiers who received named headstones, imperial officials left East African dead and many South Asian labourers in Mesopotamia uncommemorated. While Chinese Labour Corps dead in France received individual graves, those colonial burial sites faded unmarked. Authorities also excluded non-white troops from London’s 1919 Victory Parade, denying loyal veterans equal pensions and remembrance."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Tall elephant grass swayed across former East African battlefields where no stone crosses marked fallen porters. Over one million African porters hauled supplies in East Africa, and over 100,000 died. Many were buried in unmarked field graves and mass pits during wartime epidemics.</p><p class=\"prose-p\">Unlike white British soldiers who received named headstones, imperial officials left East African dead and many South Asian labourers in Mesopotamia uncommemorated. While Chinese Labour Corps dead in France received individual graves, those colonial burial sites faded unmarked. Authorities also excluded non-white troops from London’s 1919 Victory Parade, denying loyal veterans equal pensions and remembrance.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Tall wild grass grew over old East African camps where no stone crosses marked dead carriers. Over one million African porters hauled food in **East Africa**, and over 100,000 died from war and sickness. Most went into **unmarked graves** and mass pits.</p><p class=\"prose-p\">White British troops got named headstones, yet rulers left East African carriers and Indian workers in Iraq without marked graves. Later, officials barred Black and Asian troops from London’s 1919 Victory Parade, denying loyal veterans **equal pensions** and fair thanks.</p>",
           "heading": "Post-War Injustice, Denied Pensions & Unmarked Graves",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Tall elephant grass swayed across former East African battlefields where no stone crosses marked fallen porters. Over one million African porters hauled supplies in East Africa, and over 100,000 died. Many were buried in unmarked field graves and mass pits during wartime epidemics.</p><p class=\"prose-p\">Unlike white British soldiers who received named headstones, imperial officials left East African dead and many South Asian labourers in Mesopotamia uncommemorated. While Chinese Labour Corps dead in France received individual graves, those colonial burial sites faded unmarked. Authorities also excluded non-white troops from London’s 1919 Victory Parade, denying loyal veterans equal pensions and remembrance.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Tall wild grass grew over old East African camps where no stone crosses marked dead carriers. Over one million African porters hauled food in **East Africa**, and over 100,000 died from war and sickness. Most went into **unmarked graves** and mass pits.</p><p class=\"prose-p\">White British troops got named headstones, yet rulers left East African carriers and Indian workers in Iraq without marked graves. Later, officials barred Black and Asian troops from London’s 1919 Victory Parade, denying loyal veterans **equal pensions** and fair thanks.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Tall elephant grass swayed across former East African battlefields where no stone crosses marked fallen porters. Over one million African porters hauled supplies in East Africa, and over 100,000 died. Many were buried in unmarked field graves and mass pits during wartime epidemics.</p><p class=\"prose-p\">Unlike white British soldiers who received named headstones, imperial officials left East African dead and many South Asian labourers in Mesopotamia uncommemorated. While Chinese Labour Corps dead in France received individual graves, those colonial burial sites faded unmarked. Authorities also excluded non-white troops from London’s 1919 Victory Parade, denying loyal veterans equal pensions and remembrance.</p>",
           "image": "/images/great_war_part2/gw2_l3_b4_memorial_plaque_dead_mans_penny.jpg",
           "caption": "Bronze Next of Kin Memorial Plaque (\"Dead Man’s Penny\", 1919): While fallen white British soldiers received individual headstones and commemorative plaques, hundreds of thousands of African carriers and colonial labourers were left in unmarked graves and barred from the July 1919 London Victory Parade.",
@@ -3866,13 +3868,13 @@ export default {
           "question": "What sharp injustice did African and Asian wartime workers face after helping sustain Britain’s victory?",
           "q": "What sharp injustice did African and Asian wartime workers face after helping sustain Britain’s victory?",
           "options": [
-            "Over 100,000 porters received no headstones and loyal veterans lost equal remembrance",
+            "Over 100,000 carriers got no marked graves and veterans lost equal pensions",
             "Colonial ships were banned from unloading wheat crates at London docks after 1918",
             "British courts fined Indian families who demanded medals won at First Ypres",
             "Every Dominion troop unit received free farmland in Palestine instead of cash wages"
           ],
-          "answer": "Over 100,000 porters received no headstones and loyal veterans lost equal remembrance",
-          "a": "Over 100,000 porters received no headstones and loyal veterans lost equal remembrance",
+          "answer": "Over 100,000 carriers got no marked graves and veterans lost equal pensions",
+          "a": "Over 100,000 carriers got no marked graves and veterans lost equal pensions",
           "explanation": "While white British soldiers received engraved individual headstones, fallen African porters lay unmarked and non-white troops were excluded from the 1919 peace parade."
         },
         {
@@ -3941,13 +3943,13 @@ export default {
           "question": "Why were Indian Expeditionary Force troops rushed to Belgium in autumn 1914 despite harsh conditions?",
           "q": "Why were Indian Expeditionary Force troops rushed to Belgium in autumn 1914 despite harsh conditions?",
           "options": [
-            "To reinforce exhausted British regulars and hold the line against German breakthrough",
+            "To back up tired British regulars and hold First Ypres",
             "To guard Mediterranean oil tankers sailing from Alexandria to Portsmouth docks",
             "To build concrete dugouts behind ANZAC trenches at Gallipoli in winter",
             "To replace French artillery crews who mutinied along the Swiss border"
           ],
-          "answer": "To reinforce exhausted British regulars and hold the line against German breakthrough",
-          "a": "To reinforce exhausted British regulars and hold the line against German breakthrough",
+          "answer": "To back up tired British regulars and hold First Ypres",
+          "a": "To back up tired British regulars and hold First Ypres",
           "explanation": "Sikh and Baluchi battalions arrived at a desperate moment in 1914, holding frozen Flanders trenches in thin uniforms to stop a German advance."
         },
         {
@@ -4011,13 +4013,13 @@ export default {
           "question": "How did the eight-month Allied campaign at Gallipoli finally conclude?",
           "q": "How did the eight-month Allied campaign at Gallipoli finally conclude?",
           "options": [
-            "In bloody stalemate and total evacuation",
+            "In grim deadlock before pulling out",
             "With the immediate capture of Constantinople",
             "With an unconditional Ottoman surrender in 1915",
             "With Russian troops marching into Athens"
           ],
-          "answer": "In bloody stalemate and total evacuation",
-          "a": "In bloody stalemate and total evacuation",
+          "answer": "In grim deadlock before pulling out",
+          "a": "In grim deadlock before pulling out",
           "explanation": "After eight months of heavy casualties on rocky hillsides, Allied forces evacuated Gallipoli completely."
         },
         {
@@ -4041,11 +4043,11 @@ export default {
           "options": [
             "Flying reconnaissance biplanes over German industrial cities",
             "Serving as naval stokers aboard Royal Navy dreadnought battleships",
-            "Digging trenches, repairing railways, and unloading shells",
+            "Digging trenches, fixing rails, and lifting heavy shells",
             "Guarding prisoner-of-war camps across southern Britain and Scotland"
           ],
-          "answer": "Digging trenches, repairing railways, and unloading shells",
-          "a": "Digging trenches, repairing railways, and unloading shells",
+          "answer": "Digging trenches, fixing rails, and lifting heavy shells",
+          "a": "Digging trenches, fixing rails, and lifting heavy shells",
           "explanation": "Chinese Labour Corps volunteers dug communication trenches, repaired railways and roads, unloaded munitions, and cleared battlefields."
         },
         {
@@ -4054,12 +4056,12 @@ export default {
           "q": "Under what harsh conditions did imperial authorities house Chinese Labour Corps workers behind the Western Front?",
           "options": [
             "Luxury Parisian hotels with full civil rights",
-            "Guarded curfew camps and strict racial segregation",
+            "Guarded curfew camps and harsh race walls",
             "Private billets inside French farmhouses",
             "Equal officer messes alongside generals"
           ],
-          "answer": "Guarded curfew camps and strict racial segregation",
-          "a": "Guarded curfew camps and strict racial segregation",
+          "answer": "Guarded curfew camps and harsh race walls",
+          "a": "Guarded curfew camps and harsh race walls",
           "explanation": "Despite their vital war work, Chinese labourers were confined to guarded curfew camps under harsh discipline and segregation."
         },
         {
@@ -4072,13 +4074,13 @@ export default {
           "question": "How were Chinese Labour Corps and Caribbean volunteers treated unfairly despite crucial frontline service?",
           "q": "How were Chinese Labour Corps and Caribbean volunteers treated unfairly despite crucial frontline service?",
           "options": [
-            "War Office bans kept troops out of combat while workers faced strict curfews",
+            "Racist rules barred combat while workers faced guarded curfew camps",
             "Colonial regiments received double trench rations while European soldiers dug railways",
             "British generals promoted Caribbean troops into officer posts across northern France",
             "French mayors invited Chinese dock crews to share barracks inside coastal towns"
           ],
-          "answer": "War Office bans kept troops out of combat while workers faced strict curfews",
-          "a": "War Office bans kept troops out of combat while workers faced strict curfews",
+          "answer": "Racist rules barred combat while workers faced guarded curfew camps",
+          "a": "Racist rules barred combat while workers faced guarded curfew camps",
           "explanation": "Even though BWIR soldiers hauled shells on the Somme and 140,000 Chinese workers unloaded munitions under fire, racial bars and curfews restricted them."
         },
         {
@@ -4102,11 +4104,11 @@ export default {
           "options": [
             "Inside marble mausoleums in Nairobi",
             "Shipped back to Westminster Abbey",
-            "In unmarked field graves and mass pits without named headstones",
+            "In unmarked graves and mass pits without named headstones",
             "Given individual bronze statues"
           ],
-          "answer": "In unmarked field graves and mass pits without named headstones",
-          "a": "In unmarked field graves and mass pits without named headstones",
+          "answer": "In unmarked graves and mass pits without named headstones",
+          "a": "In unmarked graves and mass pits without named headstones",
           "explanation": "Over 100,000 African Carrier Corps porters died in East Africa, where wartime field graves and mass pits were left unmarked after 1918."
         },
         {
@@ -4628,7 +4630,8 @@ export default {
       "banner_position": "center 50%",
       "card_image": "/images/great_war_part2/gw2_l3_b1_indian_mg_crew_flanders_1914.jpg",
       "enquiryQuestion": "Why were over four million colonial and dominion troops erased from popular memory?",
-      "banner_caption": "Australian and New Zealand troops coming ashore from packed rowboats onto the narrow pebble beach at ANZAC Cove on the Gallipoli Peninsula (25 April 1915)."
+      "banner_caption": "Australian and New Zealand troops coming ashore from packed rowboats onto the narrow pebble beach at ANZAC Cove on the Gallipoli Peninsula (25 April 1915).",
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_4_home_front_dora",
@@ -4646,7 +4649,7 @@ export default {
             "trigger": "Parliament passed the Defence of the Realm Act (DORA), granting the government sweeping emergency powers to censor newspapers, seize land, restrict pub hours, and enforce blackouts.",
             "connective": "Transformed Britain from a traditional laissez-faire liberal democracy into a strictly regulated wartime command society.",
             "question": "How did the 1914 Defence of the Realm Act control British daily life?",
-            "prose_hash": "6a768e314b"
+            "prose_hash": "fa174cb70f"
           },
           {
             "step": 2,
@@ -4657,7 +4660,7 @@ export default {
             "trigger": "Frontline reports in the Daily Mail exposed a catastrophic shortage of high-explosive artillery shells, forcing the government to create the Ministry of Munitions under David Lloyd George.",
             "connective": "Nationalised private armaments factories and reorganised British industry around state-directed total war production.",
             "question": "Why did the 1915 shell famine force Lloyd George to take over factories?",
-            "prose_hash": "a4f5eabfc9"
+            "prose_hash": "338f36f18a"
           },
           {
             "step": 3,
@@ -4668,7 +4671,7 @@ export default {
             "trigger": "With voluntary enlistment failing to replace horrific Somme-bound casualties, the Military Service Act imposed compulsory conscription for all unmarried men aged 18–41.",
             "connective": "Represented the most radical infringement of individual liberty in British history and sparked the first formal trials of Conscientious Objectors.",
             "question": "Why did Parliament introduce compulsory conscription in January 1916?",
-            "prose_hash": "f2d34b5f9c"
+            "prose_hash": "0adc42c5a9"
           },
           {
             "step": 4,
@@ -4679,7 +4682,7 @@ export default {
             "trigger": "Over 1 million women stepped into factories to manufacture 80% of all British munitions, risking fatal TNT chemical poisoning that turned their skin yellow (‘Canary Girls’).",
             "connective": "Decisively broke traditional Edwardian domestic gender barriers, strengthening the political campaign for women’s suffrage achieved in 1918.",
             "question": "What dangers did female \"Canary Girls\" face while making 80% of shells?",
-            "prose_hash": "68b729aee0"
+            "prose_hash": "474ef6e753"
           },
           {
             "step": 5,
@@ -4690,7 +4693,7 @@ export default {
             "trigger": "Unrestricted German U-boat attacks sank hundreds of Allied merchant ships, reducing British grain and sugar reserves to less than six weeks’ supply.",
             "connective": "Forced the introduction of compulsory ration books for sugar, meat, and butter, ending food panic and guaranteeing fair nutritional distribution until the Armistice.",
             "question": "How did Britain defeat the starvation threat of German U-boats by 1918?",
-            "prose_hash": "eb34700ea6"
+            "prose_hash": "7320283338"
           }
         ]
       },
@@ -4726,7 +4729,7 @@ export default {
           "question": "How did the 1914 Defence of the Realm Act control British daily life?",
           "questionHeading": "How did the 1914 Defence of the Realm Act control British daily life?",
           "focusClue": "How did the 1914 Defence of the Realm Act control British daily life?",
-          "prose_hash": "6a768e314b"
+          "prose_hash": "fa174cb70f"
         },
         {
           "step": 2,
@@ -4759,7 +4762,7 @@ export default {
           "question": "Why did the 1915 shell famine force Lloyd George to take over factories?",
           "questionHeading": "Why did the 1915 shell famine force Lloyd George to take over factories?",
           "focusClue": "Why did the 1915 shell famine force Lloyd George to take over factories?",
-          "prose_hash": "a4f5eabfc9"
+          "prose_hash": "338f36f18a"
         },
         {
           "step": 3,
@@ -4792,7 +4795,7 @@ export default {
           "question": "Why did Parliament introduce compulsory conscription in January 1916?",
           "questionHeading": "Why did Parliament introduce compulsory conscription in January 1916?",
           "focusClue": "Why did Parliament introduce compulsory conscription in January 1916?",
-          "prose_hash": "f2d34b5f9c"
+          "prose_hash": "0adc42c5a9"
         },
         {
           "step": 4,
@@ -4825,7 +4828,7 @@ export default {
           "question": "What dangers did female \"Canary Girls\" face while making 80% of shells?",
           "questionHeading": "What dangers did female \"Canary Girls\" face while making 80% of shells?",
           "focusClue": "What dangers did female \"Canary Girls\" face while making 80% of shells?",
-          "prose_hash": "68b729aee0"
+          "prose_hash": "474ef6e753"
         },
         {
           "step": 5,
@@ -4858,7 +4861,7 @@ export default {
           "question": "How did Britain defeat the starvation threat of German U-boats by 1918?",
           "questionHeading": "How did Britain defeat the starvation threat of German U-boats by 1918?",
           "focusClue": "How did Britain defeat the starvation threat of German U-boats by 1918?",
-          "prose_hash": "eb34700ea6"
+          "prose_hash": "7320283338"
         }
       ],
       "learning_objectives": {
@@ -4974,24 +4977,23 @@ export default {
             "explanation": "Around 140,000 Chinese workers handled munitions, cleared battlefields, and repaired railways on the Western Front."
           },
           {
-            "stage": 2,
-            "tier": "schema",
-            "question": "Why were Indian Expeditionary Force troops rushed to Belgium in autumn 1914 despite harsh conditions?",
-            "answer": "To reinforce exhausted British regulars and hold the line against German breakthrough",
-            "explanation": "Sikh and Baluchi battalions arrived at a desperate moment in 1914, holding frozen Flanders trenches in thin uniforms to stop a German advance."
+            "stage": 4,
+            "question": "What vital logistics and engineering work did the 140,000 workers of the Chinese Labour Corps carry out behind Allied lines?",
+            "answer": "Digging trenches, fixing rails, and lifting heavy shells",
+            "explanation": "Chinese Labour Corps volunteers dug communication trenches, repaired railways and roads, unloaded munitions, and cleared battlefields."
           },
           {
             "stage": 4,
             "tier": "schema",
             "question": "How were Chinese Labour Corps and Caribbean volunteers treated unfairly despite crucial frontline service?",
-            "answer": "War Office bans kept troops out of combat while workers faced strict curfews",
+            "answer": "Racist rules barred combat while workers faced guarded curfew camps",
             "explanation": "Even though BWIR soldiers hauled shells on the Somme and 140,000 Chinese workers unloaded munitions under fire, racial bars and curfews restricted them."
           },
           {
             "stage": 5,
             "tier": "schema",
             "question": "What sharp injustice did African and Asian wartime workers face after helping sustain Britain’s victory?",
-            "answer": "Over 100,000 porters received no headstones and loyal veterans lost equal remembrance",
+            "answer": "Over 100,000 carriers got no marked graves and veterans lost equal pensions",
             "explanation": "While white British soldiers received engraved individual headstones, fallen African porters lay unmarked and non-white troops were excluded from the 1919 peace parade."
           }
         ]
@@ -5205,9 +5207,9 @@ export default {
             "Blackout curtains darkened suburban parlours while newly pasted DORA notices flapped on iron railings in August 1914. Four days after declaring war, Parliament passed the Defence of the Realm Act (DORA). Sweeping emergency powers rapidly transformed everyday British civilian life almost completely overnight.",
             "Under DORA, the government took over private factories and agricultural land to boost war supplies. Strict press censorship hid military setbacks to protect national morale and prevent enemy spying, or espionage. Ministers also cut factory lateness by ordering early pub closures and watering down beer."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Blackout curtains darkened suburban parlours while newly pasted DORA notices flapped on iron railings in August 1914. Four days after declaring war, Parliament passed the Defence of the Realm Act (DORA). Sweeping emergency powers rapidly transformed everyday British civilian life almost completely overnight.</p><p class=\"prose-p\">Under DORA, the government took over private factories and agricultural land to boost war supplies. Strict press censorship hid military setbacks to protect national morale and prevent enemy spying, or espionage. Ministers also cut factory lateness by ordering early pub closures and watering down beer.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Blackout blinds darkened front windows while fresh paper **DORA** posters flapped on iron fences in August 1914. Just four days after war began, Parliament passed the **Defence of the Realm Act**. Strict new rules turned quiet British streets inside out overnight.</p><p class=\"prose-p\">Under DORA, the state took charge of private mills and farm fields to boost war stocks. Tough news bans hid heavy war losses to steady public spirit and stop enemy spies. Ministers even cut pub hours and watered down beer so factory hands showed up on time.</p>",
           "heading": "DORA & The Rise of the Authoritarian State",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Blackout curtains darkened suburban parlours while newly pasted DORA notices flapped on iron railings in August 1914. Four days after declaring war, Parliament passed the Defence of the Realm Act (DORA). Sweeping emergency powers rapidly transformed everyday British civilian life almost completely overnight.</p><p class=\"prose-p\">Under DORA, the government took over private factories and agricultural land to boost war supplies. Strict press censorship hid military setbacks to protect national morale and prevent enemy spying, or espionage. Ministers also cut factory lateness by ordering early pub closures and watering down beer.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Blackout blinds darkened front windows while fresh paper **DORA** posters flapped on iron fences in August 1914. Just four days after war began, Parliament passed the **Defence of the Realm Act**. Strict new rules turned quiet British streets inside out overnight.</p><p class=\"prose-p\">Under DORA, the state took charge of private mills and farm fields to boost war stocks. Tough news bans hid heavy war losses to steady public spirit and stop enemy spies. Ministers even cut pub hours and watered down beer so factory hands showed up on time.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Blackout curtains darkened suburban parlours while newly pasted DORA notices flapped on iron railings in August 1914. Four days after declaring war, Parliament passed the Defence of the Realm Act (DORA). Sweeping emergency powers rapidly transformed everyday British civilian life almost completely overnight.</p><p class=\"prose-p\">Under DORA, the government took over private factories and agricultural land to boost war supplies. Strict press censorship hid military setbacks to protect national morale and prevent enemy spying, or espionage. Ministers also cut factory lateness by ordering early pub closures and watering down beer.</p>",
           "image": "/images/great_war_part2/gw2_l4_b0_dora_zeppelin_poster_1915.jpg",
           "caption": "Wartime Air-Raid & Blackout Poster Over Silhouetted London (1915, Whitehall Publicity Department): Under the August 1914 Defence of the Realm Act (DORA), the British state enforced strict urban blackouts, press and postal censorship, factory requisitioning, and shortened pub hours.",
@@ -5221,9 +5223,9 @@ export default {
             "Frontline artillery officers stared at rationed gun pits holding just four shells per gun in May 1915. Sensational Daily Mail headlines exposed this crippling frontline shell famine. Furious newspapers accused War Secretary Lord Kitchener and ministers of leaving British infantry defenceless through industrial incompetence.",
             "The ensuing political storm forced Liberal Prime Minister Asquith into a wartime coalition and created the Ministry of Munitions under David Lloyd George. Taking direct state control of production, Lloyd George nationalised private workshops, built vast government shell factories, and coordinated engineering."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Frontline artillery officers stared at rationed gun pits holding just four shells per gun in May 1915. Sensational Daily Mail headlines exposed this crippling frontline shell famine. Furious newspapers accused War Secretary Lord Kitchener and ministers of leaving British infantry defenceless through industrial incompetence.</p><p class=\"prose-p\">The ensuing political storm forced Liberal Prime Minister Asquith into a wartime coalition and created the Ministry of Munitions under David Lloyd George. Taking direct state control of production, Lloyd George nationalised private workshops, built vast government shell factories, and coordinated engineering.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Frontline gunners stared at empty racks holding only four shells per gun in May 1915. Loud Daily Mail headlines broke news of this shocking **shell shortage**. Angry papers blamed Lord Kitchener and ministers for leaving British troops exposed at the front.</p><p class=\"prose-p\">The **Shell Crisis** forced Liberal leader Asquith to share power and build a new **Ministry of Munitions** under **David Lloyd George**. Taking tight state control of industry, Lloyd George took over private workshops and built huge state shell plants across Britain.</p>",
           "heading": "The 1915 Shell Crisis & Industrial Mobilisation",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Frontline artillery officers stared at rationed gun pits holding just four shells per gun in May 1915. Sensational Daily Mail headlines exposed this crippling frontline shell famine. Furious newspapers accused War Secretary Lord Kitchener and ministers of leaving British infantry defenceless through industrial incompetence.</p><p class=\"prose-p\">The ensuing political storm forced Liberal Prime Minister Asquith into a wartime coalition and created the Ministry of Munitions under David Lloyd George. Taking direct state control of production, Lloyd George nationalised private workshops, built vast government shell factories, and coordinated engineering.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Frontline gunners stared at empty racks holding only four shells per gun in May 1915. Loud Daily Mail headlines broke news of this shocking **shell shortage**. Angry papers blamed Lord Kitchener and ministers for leaving British troops exposed at the front.</p><p class=\"prose-p\">The **Shell Crisis** forced Liberal leader Asquith to share power and build a new **Ministry of Munitions** under **David Lloyd George**. Taking tight state control of industry, Lloyd George took over private workshops and built huge state shell plants across Britain.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Frontline artillery officers stared at rationed gun pits holding just four shells per gun in May 1915. Sensational Daily Mail headlines exposed this crippling frontline shell famine. Furious newspapers accused War Secretary Lord Kitchener and ministers of leaving British infantry defenceless through industrial incompetence.</p><p class=\"prose-p\">The ensuing political storm forced Liberal Prime Minister Asquith into a wartime coalition and created the Ministry of Munitions under David Lloyd George. Taking direct state control of production, Lloyd George nationalised private workshops, built vast government shell factories, and coordinated engineering.</p>",
           "image": "/images/great_war_part2/gw2_l4_b1_ministry_of_munitions_shells_q30013.jpg",
           "caption": "Mass Shell Stockpiles Inside a National Shell Filling Factory Under the Ministry of Munitions (Horace Nicholls, Imperial War Museums Q 30013): Created under David Lloyd George after the May 1915 Shell Crisis, state-run factories broke Britain’s frontline ammunition famine.",
@@ -5237,9 +5239,9 @@ export default {
             "Printed call-up notices landed on kitchen tables while stern local elders filled crowded tribunal rooms in January 1916. Western Front slaughter had drained Britain’s pool of willing volunteers. Politicians fought fierce parliamentary debates over compulsory state service versus traditional British personal liberty.",
             "In January 1916, Parliament broke with centuries of tradition by passing the Military Service Act, imposing compulsory conscription on unmarried men aged eighteen to forty-one. Around 16,000 conscientious objectors appealed to Military Service Tribunals on moral grounds, often facing harsh prison and hard labour."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Printed call-up notices landed on kitchen tables while stern local elders filled crowded tribunal rooms in January 1916. Western Front slaughter had drained Britain’s pool of willing volunteers. Politicians fought fierce parliamentary debates over compulsory state service versus traditional British personal liberty.</p><p class=\"prose-p\">In January 1916, Parliament broke with centuries of tradition by passing the Military Service Act, imposing compulsory conscription on unmarried men aged eighteen to forty-one. Around 16,000 conscientious objectors appealed to Military Service Tribunals on moral grounds, often facing harsh prison and hard labour.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Brown call-up papers landed on kitchen mats while stern judges filled town halls in January 1916. Terrible trench losses had dried up Britain’s supply of eager volunteers. MPs fought bitter debates over forcing citizens into army service against old British freedoms.</p><p class=\"prose-p\">In January 1916, Parliament passed the **Military Service Act**, bringing in forced **conscription** for single men aged eighteen to forty-one. Around 16,000 **conscientious objectors** faced local courts on moral grounds, with many sent to harsh prison cells and hard stone work.</p>",
           "heading": "Conscription, The Military Service Act & Conscientious Objectors",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Printed call-up notices landed on kitchen tables while stern local elders filled crowded tribunal rooms in January 1916. Western Front slaughter had drained Britain’s pool of willing volunteers. Politicians fought fierce parliamentary debates over compulsory state service versus traditional British personal liberty.</p><p class=\"prose-p\">In January 1916, Parliament broke with centuries of tradition by passing the Military Service Act, imposing compulsory conscription on unmarried men aged eighteen to forty-one. Around 16,000 conscientious objectors appealed to Military Service Tribunals on moral grounds, often facing harsh prison and hard labour.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Brown call-up papers landed on kitchen mats while stern judges filled town halls in January 1916. Terrible trench losses had dried up Britain’s supply of eager volunteers. MPs fought bitter debates over forcing citizens into army service against old British freedoms.</p><p class=\"prose-p\">In January 1916, Parliament passed the **Military Service Act**, bringing in forced **conscription** for single men aged eighteen to forty-one. Around 16,000 **conscientious objectors** faced local courts on moral grounds, with many sent to harsh prison cells and hard stone work.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Printed call-up notices landed on kitchen tables while stern local elders filled crowded tribunal rooms in January 1916. Western Front slaughter had drained Britain’s pool of willing volunteers. Politicians fought fierce parliamentary debates over compulsory state service versus traditional British personal liberty.</p><p class=\"prose-p\">In January 1916, Parliament broke with centuries of tradition by passing the Military Service Act, imposing compulsory conscription on unmarried men aged eighteen to forty-one. Around 16,000 conscientious objectors appealed to Military Service Tribunals on moral grounds, often facing harsh prison and hard labour.</p>",
           "concept_widget": {
             "layout": "matrix",
@@ -5269,7 +5271,7 @@ export default {
               }
             ],
             "discussion_prompt": "Why did local tribunals treat religious and political objectors so differently in 1916?",
-            "prose_hash": "f2d34b5f9c52"
+            "prose_hash": "2236bf4ada75"
           }
         },
         {
@@ -5280,12 +5282,12 @@ export default {
             "Yellow explosive dust coated aprons and scarred hands inside roaring filling sheds where rows of young women packed brass shell casings. With millions of men overseas, nearly one million British women entered heavy munitions factories. Their industrial labour proved indispensable to keeping artillery supplied.",
             "Dubbed Canary Girls, workers handling poisonous TNT and cordite suffered bright yellow skin, green hair, and painful toxic jaundice. They also risked catastrophic blasts such as the 1917 Silvertown explosion, which killed seventy-three people, yet female labourers produced 80% of all British shells."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Yellow explosive dust coated aprons and scarred hands inside roaring filling sheds where rows of young women packed brass shell casings. With millions of men overseas, nearly one million British women entered heavy munitions factories. Their industrial labour proved indispensable to keeping artillery supplied.</p><p class=\"prose-p\">Dubbed Canary Girls, workers handling poisonous TNT and cordite suffered bright yellow skin, green hair, and painful toxic jaundice. They also risked catastrophic blasts such as the 1917 Silvertown explosion, which killed seventy-three people, yet female labourers produced 80% of all British shells.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Bright yellow powder coated aprons and stained raw hands inside noisy sheds where rows of young women packed brass shells. With millions of men away at war, nearly one million British women stepped into heavy **shell factories** to keep guns fed.</p><p class=\"prose-p\">Nicknamed **Canary Girls**, women packing toxic TNT powder got yellow skin, green hair, and painful liver illness. They faced lethal blasts too, like the **1917 Silvertown blast** that killed seventy-three workers—yet women still made 80% of all British shells.</p>",
           "image": "/images/great_war_part2/gw2_l4_b3_forbes_the_munition_girls_1918.jpg",
           "image_alt": "Stanhope Alexander Forbes’s 1918 oil painting The Munition Girls depicting female factory workers in headscarves and overalls rolling red-hot steel artillery shell casings beneath a towering hydraulic forge press",
           "caption": "Stanhope Alexander Forbes, The Munition Girls (1918, oil on canvas): Nearly one million \"munitionettes\" worked twelve-hour shifts forging shells and packing toxic TNT—turning their skin bright yellow (\"Canary Girls\") while producing 80% of Britain’s ammunition.",
           "heading": "Canary Girls & Female Industrial Mobilisation",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Yellow explosive dust coated aprons and scarred hands inside roaring filling sheds where rows of young women packed brass shell casings. With millions of men overseas, nearly one million British women entered heavy munitions factories. Their industrial labour proved indispensable to keeping artillery supplied.</p><p class=\"prose-p\">Dubbed Canary Girls, workers handling poisonous TNT and cordite suffered bright yellow skin, green hair, and painful toxic jaundice. They also risked catastrophic blasts such as the 1917 Silvertown explosion, which killed seventy-three people, yet female labourers produced 80% of all British shells.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Bright yellow powder coated aprons and stained raw hands inside noisy sheds where rows of young women packed brass shells. With millions of men away at war, nearly one million British women stepped into heavy **shell factories** to keep guns fed.</p><p class=\"prose-p\">Nicknamed **Canary Girls**, women packing toxic TNT powder got yellow skin, green hair, and painful liver illness. They faced lethal blasts too, like the **1917 Silvertown blast** that killed seventy-three workers—yet women still made 80% of all British shells.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Yellow explosive dust coated aprons and scarred hands inside roaring filling sheds where rows of young women packed brass shell casings. With millions of men overseas, nearly one million British women entered heavy munitions factories. Their industrial labour proved indispensable to keeping artillery supplied.</p><p class=\"prose-p\">Dubbed Canary Girls, workers handling poisonous TNT and cordite suffered bright yellow skin, green hair, and painful toxic jaundice. They also risked catastrophic blasts such as the 1917 Silvertown explosion, which killed seventy-three people, yet female labourers produced 80% of all British shells.</p>"
         },
         {
@@ -5296,9 +5298,9 @@ export default {
             "Before wintry dawns in 1917, anxious shoppers formed long queues outside empty grocers’ windows across British cities. Germany launched unrestricted submarine warfare in early 1917 as U-boats sank hundreds of Atlantic merchant ships. Those losses left Britain with a precarious six-week reserve of wheat flour.",
             "Soaring food prices and panic buying threatened domestic morale as winter approached across Britain. In early 1918, the government introduced compulsory ration books for sugar, meat, butter, and jam. Fair rationing protected families until Allied naval convoys finally defeated the German submarine blockade."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Before wintry dawns in 1917, anxious shoppers formed long queues outside empty grocers’ windows across British cities. Germany launched unrestricted submarine warfare in early 1917 as U-boats sank hundreds of Atlantic merchant ships. Those losses left Britain with a precarious six-week reserve of wheat flour.</p><p class=\"prose-p\">Soaring food prices and panic buying threatened domestic morale as winter approached across Britain. In early 1918, the government introduced compulsory ration books for sugar, meat, butter, and jam. Fair rationing protected families until Allied naval convoys finally defeated the German submarine blockade.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Before cold dawns in 1917, worried shoppers stood in long lines outside bare food shops across British towns. Germany began **all-out U-boat war** in early 1917, sinking hundreds of Atlantic food ships. Soon Britain held barely six weeks of flour left.</p><p class=\"prose-p\">High food prices and panic buying threatened home morale as winter came on. In early 1918, the state brought in **ration books** for sugar, meat, butter, and jam. Fair shares held families steady until Allied naval convoys beat the German U-boats.</p>",
           "heading": "Unrestricted Submarine Warfare, Food Shortages & Rationing",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Before wintry dawns in 1917, anxious shoppers formed long queues outside empty grocers’ windows across British cities. Germany launched unrestricted submarine warfare in early 1917 as U-boats sank hundreds of Atlantic merchant ships. Those losses left Britain with a precarious six-week reserve of wheat flour.</p><p class=\"prose-p\">Soaring food prices and panic buying threatened domestic morale as winter approached across Britain. In early 1918, the government introduced compulsory ration books for sugar, meat, butter, and jam. Fair rationing protected families until Allied naval convoys finally defeated the German submarine blockade.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Before cold dawns in 1917, worried shoppers stood in long lines outside bare food shops across British towns. Germany began **all-out U-boat war** in early 1917, sinking hundreds of Atlantic food ships. Soon Britain held barely six weeks of flour left.</p><p class=\"prose-p\">High food prices and panic buying threatened home morale as winter came on. In early 1918, the state brought in **ration books** for sugar, meat, butter, and jam. Fair shares held families steady until Allied naval convoys beat the German U-boats.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Before wintry dawns in 1917, anxious shoppers formed long queues outside empty grocers’ windows across British cities. Germany launched unrestricted submarine warfare in early 1917 as U-boats sank hundreds of Atlantic merchant ships. Those losses left Britain with a precarious six-week reserve of wheat flour.</p><p class=\"prose-p\">Soaring food prices and panic buying threatened domestic morale as winter approached across Britain. In early 1918, the government introduced compulsory ration books for sugar, meat, butter, and jam. Fair rationing protected families until Allied naval convoys finally defeated the German submarine blockade.</p>",
           "image": "/images/great_war_part2/gw2_l4_b4_london_food_queue_1918_iwm.jpg",
           "image_alt": "C. R. W. Nevinson’s 1918 pastel artwork The Food Queue showing working-class British women in shawls and hats and a small boy with shopping bags queuing tightly outside urban tea and provision shops",
@@ -5326,12 +5328,12 @@ export default {
           "q": "Why did the British government enforce strict press censorship under DORA from August 1914?",
           "options": [
             "Because newspapers had run out of printing ink",
-            "To protect national morale and prevent espionage",
+            "To steady public spirit and stop enemy spies",
             "To stop citizens reading football results",
             "Because journalists were all conscripted into the Navy"
           ],
-          "answer": "To protect national morale and prevent espionage",
-          "a": "To protect national morale and prevent espionage",
+          "answer": "To steady public spirit and stop enemy spies",
+          "a": "To steady public spirit and stop enemy spies",
           "explanation": "Under DORA, press censorship blacked out military setbacks and casualty details to sustain morale and guard military secrets."
         },
         {
@@ -5339,13 +5341,13 @@ export default {
           "question": "What restrictions did DORA impose on British pubs and beer to reduce drunkenness and boost munitions output?",
           "q": "What restrictions did DORA impose on British pubs and beer to reduce drunkenness and boost munitions output?",
           "options": [
-            "Early pub closures and watering down beer",
+            "Cut pub hours and watered down beer",
             "Shutting every pub permanently until 1930",
             "Replacing all beer with French wine",
             "Opening pubs only on Sundays at midnight"
           ],
-          "answer": "Early pub closures and watering down beer",
-          "a": "Early pub closures and watering down beer",
+          "answer": "Cut pub hours and watered down beer",
+          "a": "Cut pub hours and watered down beer",
           "explanation": "Concerned that drinking slowed munitions production, DORA cut pub opening hours and lowered the strength of beer."
         },
         {
@@ -5356,10 +5358,10 @@ export default {
             "Parish churches and medieval cathedrals",
             "Foreign embassies across central London",
             "Private village primary school playgrounds",
-            "Private factories and agricultural land"
+            "Private mills and farm fields"
           ],
-          "answer": "Private factories and agricultural land",
-          "a": "Private factories and agricultural land",
+          "answer": "Private mills and farm fields",
+          "a": "Private mills and farm fields",
           "explanation": "Suspending peacetime laissez-faire habits, the state commandeered private factories and farmland for total war production."
         },
         {
@@ -5414,13 +5416,13 @@ export default {
           "question": "How did the May 1915 frontline shell shortage transform the British government’s role in industry?",
           "q": "How did the May 1915 frontline shell shortage transform the British government’s role in industry?",
           "options": [
-            "A wartime coalition formed and a new ministry nationalised private engineering workshops",
+            "Asquith shared power and Lloyd George took over private workshops",
             "Parliament ended DORA censorship so newspapers could buy artillery shells abroad",
             "Ministers closed British factories to buy cheaper brass casings from neutral America",
             "War Secretary Kitchener handed shell factories back to town councils without supervision"
           ],
-          "answer": "A wartime coalition formed and a new ministry nationalised private engineering workshops",
-          "a": "A wartime coalition formed and a new ministry nationalised private engineering workshops",
+          "answer": "Asquith shared power and Lloyd George took over private workshops",
+          "a": "Asquith shared power and Lloyd George took over private workshops",
           "explanation": "Newspaper outrage over rationed shells toppled single-party Liberal rule and brought direct state control of munitions manufacturing under Lloyd George."
         },
         {
@@ -5461,13 +5463,13 @@ export default {
           "question": "Why did Parliament break with centuries of British tradition by passing conscription in January 1916?",
           "q": "Why did Parliament break with centuries of British tradition by passing conscription in January 1916?",
           "options": [
-            "Heavy Western Front slaughter had drained Britain’s pool of willing civilian volunteers",
+            "Terrible trench losses had dried up eager volunteers",
             "German troops had landed on eastern British beaches after naval convoys failed",
             "Factory owners demanded conscripts to replace striking miners in Welsh valleys",
             "Local elders voted to close recruitment offices because DORA banned public rallies"
           ],
-          "answer": "Heavy Western Front slaughter had drained Britain’s pool of willing civilian volunteers",
-          "a": "Heavy Western Front slaughter had drained Britain’s pool of willing civilian volunteers",
+          "answer": "Terrible trench losses had dried up eager volunteers",
+          "a": "Terrible trench losses had dried up eager volunteers",
           "explanation": "Sustaining mass casualties across 1915 left voluntary enlistment unable to fill the ranks, overriding deep objections to state compulsion."
         },
         {
@@ -5478,10 +5480,10 @@ export default {
             "Teenagers aged fourteen to seventeen",
             "Men aged forty-five to sixty-five",
             "Only retired army veterans",
-            "Unmarried men aged eighteen to forty-one"
+            "Single men aged eighteen to forty-one"
           ],
-          "answer": "Unmarried men aged eighteen to forty-one",
-          "a": "Unmarried men aged eighteen to forty-one",
+          "answer": "Single men aged eighteen to forty-one",
+          "a": "Single men aged eighteen to forty-one",
           "explanation": "In January 1916, the first Military Service Act introduced compulsory service for unmarried men aged eighteen to forty-one."
         },
         {
@@ -5504,12 +5506,12 @@ export default {
           "q": "Which 1917 London munitions factory explosion killed 73 people and injured over 400 workers?",
           "options": [
             "The Chilwell blast",
-            "The Silvertown explosion",
+            "The 1917 Silvertown blast",
             "The Woolwich Arsenal fire",
             "The Leeds explosion"
           ],
-          "answer": "The Silvertown explosion",
-          "a": "The Silvertown explosion",
+          "answer": "The 1917 Silvertown blast",
+          "a": "The 1917 Silvertown blast",
           "explanation": "The Silvertown explosion in East London on 19 January 1917 destroyed surrounding residential streets and killed 73 people."
         },
         {
@@ -5522,13 +5524,13 @@ export default {
           "question": "Why did women filling artillery shells become vital to Britain’s war effort despite deadly workplace risks?",
           "q": "Why did women filling artillery shells become vital to Britain’s war effort despite deadly workplace risks?",
           "options": [
-            "With millions of men overseas, nearly one million women kept heavy artillery supplied",
+            "With millions away at war, nearly one million women kept heavy guns fed",
             "Parliament banned male factory workers from handling gunpowder or brass shell casings",
             "Munitions sheds offered shorter hours and safer wages than peacetime textile mills",
             "German U-boat blockades stopped all British coal mines from operating after 1916"
           ],
-          "answer": "With millions of men overseas, nearly one million women kept heavy artillery supplied",
-          "a": "With millions of men overseas, nearly one million women kept heavy artillery supplied",
+          "answer": "With millions away at war, nearly one million women kept heavy guns fed",
+          "a": "With millions away at war, nearly one million women kept heavy guns fed",
           "explanation": "Despite chemical poisoning and lethal explosions, women munitions workers produced the vast majority of Britain's shells while men served at the front."
         },
         {
@@ -5552,11 +5554,11 @@ export default {
           "options": [
             "The coastal Race to the Sea",
             "Operation Sea Lion naval raids",
-            "Unrestricted submarine warfare",
+            "All-out U-boat war",
             "The Atlantic Dreadnought Blockade"
           ],
-          "answer": "Unrestricted submarine warfare",
-          "a": "Unrestricted submarine warfare",
+          "answer": "All-out U-boat war",
+          "a": "All-out U-boat war",
           "explanation": "In early 1917, German U-boats sank merchantmen without warning across Atlantic trade lanes."
         },
         {
@@ -5565,12 +5567,12 @@ export default {
           "q": "Down to how many weeks of wheat flour reserves did Britain fall at the height of the 1917 U-boat campaign?",
           "options": [
             "Two days of food reserves",
-            "Barely six weeks of food reserves",
+            "Barely six weeks of flour",
             "Six months of food reserves",
             "Two years of food reserves"
           ],
-          "answer": "Barely six weeks of food reserves",
-          "a": "Barely six weeks of food reserves",
+          "answer": "Barely six weeks of flour",
+          "a": "Barely six weeks of flour",
           "explanation": "Heavy merchant shipping losses in spring 1917 left island Britain with barely six weeks of wheat flour reserves."
         },
         {
@@ -6092,7 +6094,8 @@ export default {
       "banner_position": "center 42%",
       "card_image": "/images/great_war_part2/gw2_l4_b3_forbes_the_munition_girls_1918.jpg",
       "enquiryQuestion": "How far did the First World War transform life on Britain’s Home Front?",
-      "banner_caption": "Horace Nicholls’s photograph of female munitions workers inspecting thousands of high-explosive artillery shells inside National Shell Filling Factory No. 6 at Chilwell, Nottinghamshire (July 1917)."
+      "banner_caption": "Horace Nicholls’s photograph of female munitions workers inspecting thousands of high-explosive artillery shells inside National Shell Filling Factory No. 6 at Chilwell, Nottinghamshire (July 1917).",
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_5_versailles",
@@ -6110,7 +6113,7 @@ export default {
             "trigger": "Strangled by the British naval blockade and beaten back by the Allied Hundred Days Offensive, German sailors mutinied at Kiel and the Kaiser abdicated, forcing Germany to sign the Armistice.",
             "connective": "Ended four years of slaughter on the Western Front, leaving an exhausted Germany facing Allied dictated terms.",
             "question": "Why did naval mutinies force Germany to sign the Armistice in 1918?",
-            "prose_hash": "0dbb82bc64"
+            "prose_hash": "7e2a586440"
           },
           {
             "step": 2,
@@ -6121,7 +6124,7 @@ export default {
             "trigger": "The Paris Peace Conference saw French Premier Clemenceau demand crushing revenge, American President Wilson promote the idealistic 14 Points, and British PM Lloyd George seek imperial trade.",
             "connective": "Produced an uneasy, fragile compromise that satisfied none of the victorious Allies while deeply alienating the defeated powers.",
             "question": "How did Wilson, Clemenceau, and Lloyd George disagree in Paris in 1919?",
-            "prose_hash": "fdea286ff5"
+            "prose_hash": "06bb5064ee"
           },
           {
             "step": 3,
@@ -6132,7 +6135,7 @@ export default {
             "trigger": "German representatives were barred from negotiations and forced under threat of invasion to sign the Treaty of Versailles, accepting Article 231 War Guilt and a £6.6 billion reparations debt.",
             "connective": "Provoked unanimous outrage across all German political parties, branding the settlement an illegitimate ‘Diktat’ and creating the dangerous ‘stab-in-the-back’ myth.",
             "question": "Why did Germans across all parties hate Article 231 and the Diktat?",
-            "prose_hash": "e1286fabd7"
+            "prose_hash": "35a4b906c0"
           },
           {
             "step": 4,
@@ -6143,7 +6146,7 @@ export default {
             "trigger": "British economist John Maynard Keynes resigned in protest, publishing ‘The Economic Consequences of the Peace’, while cartoonist Will Dyson warned Versailles would produce ‘1940 Cannon Fodder’.",
             "connective": "Accurately predicted that economically crippling Germany’s democratic republic would fuel extremist nationalism and trigger a second European war within twenty years.",
             "question": "Why did John Maynard Keynes and Will Dyson warn the peace would fail?",
-            "prose_hash": "ff45ed58d6"
+            "prose_hash": "2033267ec8"
           },
           {
             "step": 5,
@@ -6154,7 +6157,7 @@ export default {
             "trigger": "In summer 1919, furious German crowds protested outside the Reichstag and nationalists branded Weimar democrats traitors, while Marshal Foch warned Versailles was only an armistice for twenty years.",
             "connective": "Exposed deep Allied divisions when the US Senate rejected both the Treaty of Versailles and Wilson’s League of Nations in November 1919.",
             "question": "Why did the 1919 peace spark German fury and Allied doubts?",
-            "prose_hash": "a4594c43d2"
+            "prose_hash": "480e8b9890"
           }
         ]
       },
@@ -6190,7 +6193,7 @@ export default {
           "question": "Why did naval mutinies force Germany to sign the Armistice in 1918?",
           "questionHeading": "Why did naval mutinies force Germany to sign the Armistice in 1918?",
           "focusClue": "Why did naval mutinies force Germany to sign the Armistice in 1918?",
-          "prose_hash": "0dbb82bc64"
+          "prose_hash": "7e2a586440"
         },
         {
           "step": 2,
@@ -6223,7 +6226,7 @@ export default {
           "question": "How did Wilson, Clemenceau, and Lloyd George disagree in Paris in 1919?",
           "questionHeading": "How did Wilson, Clemenceau, and Lloyd George disagree in Paris in 1919?",
           "focusClue": "How did Wilson, Clemenceau, and Lloyd George disagree in Paris in 1919?",
-          "prose_hash": "fdea286ff5"
+          "prose_hash": "06bb5064ee"
         },
         {
           "step": 3,
@@ -6256,7 +6259,7 @@ export default {
           "question": "Why did Germans across all parties hate Article 231 and the Diktat?",
           "questionHeading": "Why did Germans across all parties hate Article 231 and the Diktat?",
           "focusClue": "Why did Germans across all parties hate Article 231 and the Diktat?",
-          "prose_hash": "e1286fabd7"
+          "prose_hash": "35a4b906c0"
         },
         {
           "step": 4,
@@ -6289,7 +6292,7 @@ export default {
           "question": "Why did John Maynard Keynes and Will Dyson warn the peace would fail?",
           "questionHeading": "Why did John Maynard Keynes and Will Dyson warn the peace would fail?",
           "focusClue": "Why did John Maynard Keynes and Will Dyson warn the peace would fail?",
-          "prose_hash": "ff45ed58d6"
+          "prose_hash": "2033267ec8"
         },
         {
           "step": 5,
@@ -6322,7 +6325,7 @@ export default {
           "question": "Why did the 1919 peace spark German fury and Allied doubts?",
           "questionHeading": "Why did the 1919 peace spark German fury and Allied doubts?",
           "focusClue": "Why did the 1919 peace spark German fury and Allied doubts?",
-          "prose_hash": "a4594c43d2"
+          "prose_hash": "480e8b9890"
         }
       ],
       "learning_objectives": {
@@ -6420,6 +6423,12 @@ export default {
             "explanation": "The Military Service Act of January 1916 initially conscripted single men aged 18 to 41."
           },
           {
+            "stage": 3,
+            "question": "Approximately how many British men registered as Conscientious Objectors during the First World War?",
+            "answer": "Approximately 16,000",
+            "explanation": "Around 16,000 men claimed moral, religious, or political exemption from combat under the conscience clause."
+          },
+          {
             "stage": 4,
             "question": "What nickname was given to female munitions workers whose skin and hair turned yellow from exposure to toxic TNT chemicals?",
             "answer": "Canary Girls",
@@ -6428,34 +6437,27 @@ export default {
           {
             "stage": 5,
             "question": "What ruthless naval campaign did Germany launch in early 1917 to sink merchant ships and starve Britain into surrender?",
-            "answer": "Unrestricted submarine warfare",
+            "answer": "All-out U-boat war",
             "explanation": "In early 1917, German U-boats sank merchantmen without warning across Atlantic trade lanes."
           },
           {
             "stage": 1,
             "question": "Why did the British government enforce strict press censorship under DORA from August 1914?",
-            "answer": "To protect national morale and prevent espionage",
+            "answer": "To steady public spirit and stop enemy spies",
             "explanation": "Under DORA, press censorship blacked out military setbacks and casualty details to sustain morale and guard military secrets."
-          },
-          {
-            "stage": 2,
-            "tier": "schema",
-            "question": "How did the May 1915 frontline shell shortage transform the British government’s role in industry?",
-            "answer": "A wartime coalition formed and a new ministry nationalised private engineering workshops",
-            "explanation": "Newspaper outrage over rationed shells toppled single-party Liberal rule and brought direct state control of munitions manufacturing under Lloyd George."
           },
           {
             "stage": 3,
             "tier": "schema",
             "question": "Why did Parliament break with centuries of British tradition by passing conscription in January 1916?",
-            "answer": "Heavy Western Front slaughter had drained Britain’s pool of willing civilian volunteers",
+            "answer": "Terrible trench losses had dried up eager volunteers",
             "explanation": "Sustaining mass casualties across 1915 left voluntary enlistment unable to fill the ranks, overriding deep objections to state compulsion."
           },
           {
             "stage": 4,
             "tier": "schema",
             "question": "Why did women filling artillery shells become vital to Britain’s war effort despite deadly workplace risks?",
-            "answer": "With millions of men overseas, nearly one million women kept heavy artillery supplied",
+            "answer": "With millions away at war, nearly one million women kept heavy guns fed",
             "explanation": "Despite chemical poisoning and lethal explosions, women munitions workers produced the vast majority of Britain's shells while men served at the front."
           }
         ]
@@ -6680,12 +6682,12 @@ export default {
             "At 5:10 a.m. in a misty clearing near Compiègne, exhausted German envoys sat inside Marshal Foch’s railway carriage. Strangled by the British naval blockade and beaten by the Allied Hundred Days Offensive, Germany’s war effort collapsed in autumn 1918.",
             "When admirals ordered a suicidal final sea sortie, Kiel sailors mutinied, sparking workers’ strikes and revolutionary uprisings across German cities. As the monarchy fell, the Kaiser fled to Holland. German delegates signed a formal armistice at Compiègne on 11 November 1918, ending four years of bloodshed."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> At 5:10 a.m. in a misty clearing near Compiègne, exhausted German envoys sat inside Marshal Foch’s railway carriage. Strangled by the British naval blockade and beaten by the Allied Hundred Days Offensive, Germany’s war effort collapsed in autumn 1918.</p><p class=\"prose-p\">When admirals ordered a suicidal final sea sortie, Kiel sailors mutinied, sparking workers’ strikes and revolutionary uprisings across German cities. As the monarchy fell, the Kaiser fled to Holland. German delegates signed a formal armistice at Compiègne on 11 November 1918, ending four years of bloodshed.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> At 5:10 a.m. in a misty French wood near Compiègne, tired German envoys sat inside Marshal Foch’s train car. Starved by Britain’s sea blockade and beaten back in 1918’s Hundred Days attacks, Germany’s army broke in autumn 1918.</p><p class=\"prose-p\">When admirals ordered a hopeless last sea battle, sailors at **Kiel** rose in **mutiny**, sparking workers’ strikes across German cities. As his crown fell, Kaiser Wilhelm II fled to Holland. German envoys signed the **Armistice** at Compiègne on 11 November 1918, ending four years of war.</p>",
           "image": "/images/great_war_part2/gw2_l5_b0_compiegne_armistice_carriage_1918.jpg",
           "image_alt": "Painting depicting German delegates led by Matthias Erzberger standing across a wooden table from Allied Supreme Commander Marshal Ferdinand Foch and British First Sea Lord Admiral Sir Rosslyn Wemyss inside railway dining car 2419 D in the Forest of Compiègne at dawn on 11 November 1918",
           "caption": "Signing the Armistice Inside Marshal Foch’s Railway Carriage at Compiègne (5:10 a.m., 11 November 1918): Following the Allied Hundred Days advance, the Kiel naval mutiny, and Kaiser Wilhelm II’s flight to the Netherlands, German envoys accepted ceasefire terms.",
           "heading": "The German Collapse, Mutiny & The 11 November Armistice",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> At 5:10 a.m. in a misty clearing near Compiègne, exhausted German envoys sat inside Marshal Foch’s railway carriage. Strangled by the British naval blockade and beaten by the Allied Hundred Days Offensive, Germany’s war effort collapsed in autumn 1918.</p><p class=\"prose-p\">When admirals ordered a suicidal final sea sortie, Kiel sailors mutinied, sparking workers’ strikes and revolutionary uprisings across German cities. As the monarchy fell, the Kaiser fled to Holland. German delegates signed a formal armistice at Compiègne on 11 November 1918, ending four years of bloodshed.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> At 5:10 a.m. in a misty French wood near Compiègne, tired German envoys sat inside Marshal Foch’s train car. Starved by Britain’s sea blockade and beaten back in 1918’s Hundred Days attacks, Germany’s army broke in autumn 1918.</p><p class=\"prose-p\">When admirals ordered a hopeless last sea battle, sailors at **Kiel** rose in **mutiny**, sparking workers’ strikes across German cities. As his crown fell, Kaiser Wilhelm II fled to Holland. German envoys signed the **Armistice** at Compiègne on 11 November 1918, ending four years of war.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> At 5:10 a.m. in a misty clearing near Compiègne, exhausted German envoys sat inside Marshal Foch’s railway carriage. Strangled by the British naval blockade and beaten by the Allied Hundred Days Offensive, Germany’s war effort collapsed in autumn 1918.</p><p class=\"prose-p\">When admirals ordered a suicidal final sea sortie, Kiel sailors mutinied, sparking workers’ strikes and revolutionary uprisings across German cities. As the monarchy fell, the Kaiser fled to Holland. German delegates signed a formal armistice at Compiègne on 11 November 1918, ending four years of bloodshed.</p>"
         },
         {
@@ -6696,9 +6698,9 @@ export default {
             "Beneath gilded chandeliers at Paris in January 1919, the Big Three spread maps across polished tables with clashing goals for Europe. American President Woodrow Wilson championed his idealistic Fourteen Points peace plan. He demanded national self-determination and a League of Nations to preserve global peace.",
             "In sharp contrast, French Premier Georges Clemenceau demanded harsh revenge, crushing reparations, and permanent German disarmament to shield twice-invaded France. Caught between them, British Prime Minister David Lloyd George sought compromise, moderating French demands to preserve Germany as an essential European trading partner."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Beneath gilded chandeliers at Paris in January 1919, the Big Three spread maps across polished tables with clashing goals for Europe. American President Woodrow Wilson championed his idealistic Fourteen Points peace plan. He demanded national self-determination and a League of Nations to preserve global peace.</p><p class=\"prose-p\">In sharp contrast, French Premier Georges Clemenceau demanded harsh revenge, crushing reparations, and permanent German disarmament to shield twice-invaded France. Caught between them, British Prime Minister David Lloyd George sought compromise, moderating French demands to preserve Germany as an essential European trading partner.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Beneath bright gold lamps in Paris in January 1919, the **Big Three** spread maps across polished desks with clashing aims. US President **Woodrow Wilson** pushed his idealistic Fourteen Points plan, calling for national self-rule and a **League of Nations** to keep world peace.</p><p class=\"prose-p\">In sharp clash, French leader **Georges Clemenceau** sought harsh payback, heavy war fines, and a disarmed Germany to shield twice-invaded France. Caught between them, British Prime Minister David Lloyd George pushed for middle ground so Germany could stay a useful trading partner.</p>",
           "heading": "The Paris Peace Conference & The Big Three Agendas",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Beneath gilded chandeliers at Paris in January 1919, the Big Three spread maps across polished tables with clashing goals for Europe. American President Woodrow Wilson championed his idealistic Fourteen Points peace plan. He demanded national self-determination and a League of Nations to preserve global peace.</p><p class=\"prose-p\">In sharp contrast, French Premier Georges Clemenceau demanded harsh revenge, crushing reparations, and permanent German disarmament to shield twice-invaded France. Caught between them, British Prime Minister David Lloyd George sought compromise, moderating French demands to preserve Germany as an essential European trading partner.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Beneath bright gold lamps in Paris in January 1919, the **Big Three** spread maps across polished desks with clashing aims. US President **Woodrow Wilson** pushed his idealistic Fourteen Points plan, calling for national self-rule and a **League of Nations** to keep world peace.</p><p class=\"prose-p\">In sharp clash, French leader **Georges Clemenceau** sought harsh payback, heavy war fines, and a disarmed Germany to shield twice-invaded France. Caught between them, British Prime Minister David Lloyd George pushed for middle ground so Germany could stay a useful trading partner.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Beneath gilded chandeliers at Paris in January 1919, the Big Three spread maps across polished tables with clashing goals for Europe. American President Woodrow Wilson championed his idealistic Fourteen Points peace plan. He demanded national self-determination and a League of Nations to preserve global peace.</p><p class=\"prose-p\">In sharp contrast, French Premier Georges Clemenceau demanded harsh revenge, crushing reparations, and permanent German disarmament to shield twice-invaded France. Caught between them, British Prime Minister David Lloyd George sought compromise, moderating French demands to preserve Germany as an essential European trading partner.</p>",
           "concept_widget": {
             "layout": "matrix",
@@ -6723,7 +6725,7 @@ export default {
               }
             ],
             "discussion_prompt": "Why was it almost impossible for Clemenceau and Wilson to agree on punishing Germany?",
-            "prose_hash": "fdea286ff5ed"
+            "prose_hash": "d4b71d0db041"
           }
         },
         {
@@ -6734,12 +6736,12 @@ export default {
             "Inside Versailles’ gleaming Hall of Mirrors on 28 June 1919, trembling German delegates signed the peace treaty under threat of invasion. Imposed on the new Weimar Republic without negotiation, Article 231, the War Guilt clause, blamed Germany solely and justified £6.6bn in financial reparations.",
             "Germany lost all overseas colonies and 13% of its European territory, while the Rhineland was demilitarised. Its army was capped at 100,000 volunteers, conscription was abolished, and combat aircraft were banned. Outraged Germans across every political party united in condemning this intolerable Diktat."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Inside Versailles’ gleaming Hall of Mirrors on 28 June 1919, trembling German delegates signed the peace treaty under threat of invasion. Imposed on the new Weimar Republic without negotiation, Article 231, the War Guilt clause, blamed Germany solely and justified £6.6bn in financial reparations.</p><p class=\"prose-p\">Germany lost all overseas colonies and 13% of its European territory, while the Rhineland was demilitarised. Its army was capped at 100,000 volunteers, conscription was abolished, and combat aircraft were banned. Outraged Germans across every political party united in condemning this intolerable Diktat.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Inside Versailles’ bright Hall of Mirrors on 28 June 1919, shaking German envoys signed peace under threat of fresh invasion. Forced on Germany with zero say, **Article 231** (the War Guilt rule) pinned all blame on Germany and backed £6.6 billion in war **reparations**.</p><p class=\"prose-p\">Germany lost all overseas colonies and 13% of its land in Europe, while the **Rhineland** lost all troops. Its army shrank to 100,000 volunteers, with tanks and warplanes banned. Furious Germans across every party called the treaty an unfair **Diktat**.</p>",
           "image": "/images/great_war_part2/gw2_l5_b2_treaty_of_versailles_english_cover_1919.jpg",
           "image_alt": "Official 1919 British Stationery Office bound cover titled THE TREATY OF PEACE BETWEEN THE ALLIED AND ASSOCIATED POWERS AND GERMANY, Signed at Versailles, June 28th, 1919 bearing the Royal Coat of Arms",
           "caption": "Official British Edition of the Treaty of Peace Signed at Versailles (28 June 1919, HMSO): Imposed without German negotiation (\"Diktat\"), the 440-article treaty enforced Article 231 War Guilt, £6.6 billion reparations, a 100,000-man army cap, and loss of 13% of European territory.",
           "heading": "The Terms of Versailles & The German \"Diktat\" Trauma",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Inside Versailles’ gleaming Hall of Mirrors on 28 June 1919, trembling German delegates signed the peace treaty under threat of invasion. Imposed on the new Weimar Republic without negotiation, Article 231, the War Guilt clause, blamed Germany solely and justified £6.6bn in financial reparations.</p><p class=\"prose-p\">Germany lost all overseas colonies and 13% of its European territory, while the Rhineland was demilitarised. Its army was capped at 100,000 volunteers, conscription was abolished, and combat aircraft were banned. Outraged Germans across every political party united in condemning this intolerable Diktat.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Inside Versailles’ bright Hall of Mirrors on 28 June 1919, shaking German envoys signed peace under threat of fresh invasion. Forced on Germany with zero say, **Article 231** (the War Guilt rule) pinned all blame on Germany and backed £6.6 billion in war **reparations**.</p><p class=\"prose-p\">Germany lost all overseas colonies and 13% of its land in Europe, while the **Rhineland** lost all troops. Its army shrank to 100,000 volunteers, with tanks and warplanes banned. Furious Germans across every party called the treaty an unfair **Diktat**.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Inside Versailles’ gleaming Hall of Mirrors on 28 June 1919, trembling German delegates signed the peace treaty under threat of invasion. Imposed on the new Weimar Republic without negotiation, Article 231, the War Guilt clause, blamed Germany solely and justified £6.6bn in financial reparations.</p><p class=\"prose-p\">Germany lost all overseas colonies and 13% of its European territory, while the Rhineland was demilitarised. Its army was capped at 100,000 volunteers, conscription was abolished, and combat aircraft were banned. Outraged Germans across every political party united in condemning this intolerable Diktat.</p>"
         },
         {
@@ -6750,9 +6752,9 @@ export default {
             "Seated at his Paris desk in spring 1919, British economist John Maynard Keynes drafted his angry resignation from the peace delegation. He condemned Versailles as a destructive \"Carthaginian peace\" that would wreck European trade. Impoverishing German workers, he warned, would breed extremism across Central Europe.",
             "In London that May, Australian artist Will Dyson echoed those fears in his famous \"1940 Class\" cartoon. Dyson depicted Allied leaders leaving Versailles while a weeping toddler labelled \"1940 Class\" stood nearby, grimly predicting a second European conflict twenty years later."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Seated at his Paris desk in spring 1919, British economist John Maynard Keynes drafted his angry resignation from the peace delegation. He condemned Versailles as a destructive \"Carthaginian peace\" that would wreck European trade. Impoverishing German workers, he warned, would breed extremism across Central Europe.</p><p class=\"prose-p\">In London that May, Australian artist Will Dyson echoed those fears in his famous \"1940 Class\" cartoon. Dyson depicted Allied leaders leaving Versailles while a weeping toddler labelled \"1940 Class\" stood nearby, grimly predicting a second European conflict twenty years later.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Sitting at his Paris desk in spring 1919, British thinker **John Maynard Keynes** quit his peace post in anger. He attacked Versailles as a cruel peace that would smash European trade. Pushing German workers into poverty, he warned, would spark angry new politics across Europe.</p><p class=\"prose-p\">That May in London, cartoonist **Will Dyson** drew his famous \"1940 Class\" cartoon. Allied leaders walked out past a crying toddler tagged \"1940 Class\". Dyson guessed a **second European war** would break out twenty years later.</p>",
           "heading": "Keynes’ Carthaginian Peace & Will Dyson’s Prophetic Cartoon",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Seated at his Paris desk in spring 1919, British economist John Maynard Keynes drafted his angry resignation from the peace delegation. He condemned Versailles as a destructive \"Carthaginian peace\" that would wreck European trade. Impoverishing German workers, he warned, would breed extremism across Central Europe.</p><p class=\"prose-p\">In London that May, Australian artist Will Dyson echoed those fears in his famous \"1940 Class\" cartoon. Dyson depicted Allied leaders leaving Versailles while a weeping toddler labelled \"1940 Class\" stood nearby, grimly predicting a second European conflict twenty years later.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Sitting at his Paris desk in spring 1919, British thinker **John Maynard Keynes** quit his peace post in anger. He attacked Versailles as a cruel peace that would smash European trade. Pushing German workers into poverty, he warned, would spark angry new politics across Europe.</p><p class=\"prose-p\">That May in London, cartoonist **Will Dyson** drew his famous \"1940 Class\" cartoon. Allied leaders walked out past a crying toddler tagged \"1940 Class\". Dyson guessed a **second European war** would break out twenty years later.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Seated at his Paris desk in spring 1919, British economist John Maynard Keynes drafted his angry resignation from the peace delegation. He condemned Versailles as a destructive \"Carthaginian peace\" that would wreck European trade. Impoverishing German workers, he warned, would breed extremism across Central Europe.</p><p class=\"prose-p\">In London that May, Australian artist Will Dyson echoed those fears in his famous \"1940 Class\" cartoon. Dyson depicted Allied leaders leaving Versailles while a weeping toddler labelled \"1940 Class\" stood nearby, grimly predicting a second European conflict twenty years later.</p>",
           "image": "/images/great_war_part2/gw2_l5_b3_john_maynard_keynes_1929.jpg",
           "image_alt": "Photographic portrait of British Treasury economist John Maynard Keynes in a three-piece dark suit seated in a wingback armchair holding an open book",
@@ -6766,9 +6768,9 @@ export default {
             "Angry crowds packed Berlin streets outside the Reichstag in summer 1919, waving black banners against the newly signed Treaty of Versailles. Inside the fledgling Weimar Republic, enraged nationalists branded democratic politicians traitors for accepting Allied terms, tainting Germany’s young democracy from its earliest months.",
             "Doubts gripped victorious capitals almost immediately too. French Marshal Ferdinand Foch dismissed Versailles in 1919 as \"not peace\" but \"an armistice for twenty years.\" Across the Atlantic in November 1919, the US Senate rejected both Versailles and Wilson’s League of Nations, dividing the Allies."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Angry crowds packed Berlin streets outside the Reichstag in summer 1919, waving black banners against the newly signed Treaty of Versailles. Inside the fledgling Weimar Republic, enraged nationalists branded democratic politicians traitors for accepting Allied terms, tainting Germany’s young democracy from its earliest months.</p><p class=\"prose-p\">Doubts gripped victorious capitals almost immediately too. French Marshal Ferdinand Foch dismissed Versailles in 1919 as \"not peace\" but \"an armistice for twenty years.\" Across the Atlantic in November 1919, the US Senate rejected both Versailles and Wilson’s League of Nations, dividing the Allies.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Angry crowds jammed Berlin streets outside the **Reichstag** in summer 1919, waving black flags against the **Treaty of Versailles**. Hardliners branded young Weimar politicians traitors for signing Allied terms, staining Germany’s new democracy right from birth.</p><p class=\"prose-p\">Doubts gripped winning capitals just as fast. French Marshal Ferdinand Foch dismissed the 1919 deal as not peace, but a twenty-year truce. Across the ocean in November 1919, the **US Senate** rejected both the treaty and Wilson’s **League of Nations**, splitting the Allies.</p>",
           "heading": "German Protests & A Fragile 1919 Peace",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Angry crowds packed Berlin streets outside the Reichstag in summer 1919, waving black banners against the newly signed Treaty of Versailles. Inside the fledgling Weimar Republic, enraged nationalists branded democratic politicians traitors for accepting Allied terms, tainting Germany’s young democracy from its earliest months.</p><p class=\"prose-p\">Doubts gripped victorious capitals almost immediately too. French Marshal Ferdinand Foch dismissed Versailles in 1919 as \"not peace\" but \"an armistice for twenty years.\" Across the Atlantic in November 1919, the US Senate rejected both Versailles and Wilson’s League of Nations, dividing the Allies.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Angry crowds jammed Berlin streets outside the **Reichstag** in summer 1919, waving black flags against the **Treaty of Versailles**. Hardliners branded young Weimar politicians traitors for signing Allied terms, staining Germany’s new democracy right from birth.</p><p class=\"prose-p\">Doubts gripped winning capitals just as fast. French Marshal Ferdinand Foch dismissed the 1919 deal as not peace, but a twenty-year truce. Across the ocean in November 1919, the **US Senate** rejected both the treaty and Wilson’s **League of Nations**, splitting the Allies.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Angry crowds packed Berlin streets outside the Reichstag in summer 1919, waving black banners against the newly signed Treaty of Versailles. Inside the fledgling Weimar Republic, enraged nationalists branded democratic politicians traitors for accepting Allied terms, tainting Germany’s young democracy from its earliest months.</p><p class=\"prose-p\">Doubts gripped victorious capitals almost immediately too. French Marshal Ferdinand Foch dismissed Versailles in 1919 as \"not peace\" but \"an armistice for twenty years.\" Across the Atlantic in November 1919, the US Senate rejected both Versailles and Wilson’s League of Nations, dividing the Allies.</p>",
           "concept_widget": {
             "layout": "ripple",
@@ -6793,7 +6795,7 @@ export default {
               }
             ],
             "discussion_prompt": "Why did Marshal Foch think Versailles caused only a twenty-year truce instead of lasting peace?",
-            "prose_hash": "a4594c43d263"
+            "prose_hash": "aea08bf2f27e"
           }
         }
       ],
@@ -6806,10 +6808,10 @@ export default {
             "A surprise Russian invasion of Berlin combined with the collapse of the Ottoman Empire",
             "The signing of the Treaty of Versailles before any Allied troops crossed the border",
             "A decision by Kaiser Wilhelm II to surrender Germany's colonies to Britain in 1917",
-            "The Allied Hundred Days Offensive, the naval blockade, and revolutionary mutinies and strikes at home"
+            "Hundred Days attacks, Britain’s sea blockade, and Kiel sailor mutinies"
           ],
-          "answer": "The Allied Hundred Days Offensive, the naval blockade, and revolutionary mutinies and strikes at home",
-          "a": "The Allied Hundred Days Offensive, the naval blockade, and revolutionary mutinies and strikes at home",
+          "answer": "Hundred Days attacks, Britain’s sea blockade, and Kiel sailor mutinies",
+          "a": "Hundred Days attacks, Britain’s sea blockade, and Kiel sailor mutinies",
           "explanation": "Battered by the Allied Hundred Days Offensive and starved by the naval blockade, Germany's war effort broke down completely when the Kiel naval mutiny sparked nationwide strikes and revolution."
         },
         {
@@ -6831,13 +6833,13 @@ export default {
           "question": "What happened to the German monarchy as military defeat and domestic revolution swept Germany in autumn 1918?",
           "q": "What happened to the German monarchy as military defeat and domestic revolution swept Germany in autumn 1918?",
           "options": [
-            "Kaiser Wilhelm II fled into exile in Holland as the German monarchy collapsed",
+            "Kaiser Wilhelm II fled to Holland as his crown fell",
             "Kaiser Wilhelm II personally signed the Armistice inside the railway carriage at Compiègne",
             "The German navy defeated the British blockade and kept the Kaiser on the throne",
             "The Big Three allowed the Kaiser to remain head of the new Weimar Republic"
           ],
-          "answer": "Kaiser Wilhelm II fled into exile in Holland as the German monarchy collapsed",
-          "a": "Kaiser Wilhelm II fled into exile in Holland as the German monarchy collapsed",
+          "answer": "Kaiser Wilhelm II fled to Holland as his crown fell",
+          "a": "Kaiser Wilhelm II fled to Holland as his crown fell",
           "explanation": "Realising total military defeat was unavoidable amid mutiny and revolution, Kaiser Wilhelm II fled to Holland, ending the German monarchy."
         },
         {
@@ -6847,11 +6849,11 @@ export default {
           "options": [
             "The Palace of Versailles Hall of Mirrors",
             "Whitehall Banqueting House",
-            "A railway carriage near Compiègne",
+            "Marshal Foch’s train car near Compiègne",
             "A battleship in Kiel harbour"
           ],
-          "answer": "A railway carriage near Compiègne",
-          "a": "A railway carriage near Compiègne",
+          "answer": "Marshal Foch’s train car near Compiègne",
+          "a": "Marshal Foch’s train car near Compiègne",
           "explanation": "German representatives signed the Armistice inside Marshal Foch's forest railway carriage near Compiègne."
         },
         {
@@ -6892,13 +6894,13 @@ export default {
           "question": "Why did the Big Three clash sharply over Germany’s future at the 1919 Paris Peace Conference?",
           "q": "Why did the Big Three clash sharply over Germany’s future at the 1919 Paris Peace Conference?",
           "options": [
-            "France wanted harsh revenge while Britain sought trade and America wanted self-determination",
+            "France wanted payback, Britain sought trade, and Wilson backed self-rule",
             "Britain demanded total German dismemberment while France backed gentle reconciliation",
             "America insisted on seizing German colonies while Britain rejected global peace leagues",
             "All three leaders agreed secretly to restore the Kaiser inside a smaller republic"
           ],
-          "answer": "France wanted harsh revenge while Britain sought trade and America wanted self-determination",
-          "a": "France wanted harsh revenge while Britain sought trade and America wanted self-determination",
+          "answer": "France wanted payback, Britain sought trade, and Wilson backed self-rule",
+          "a": "France wanted payback, Britain sought trade, and Wilson backed self-rule",
           "explanation": "Twice-invaded France sought permanent security and reparations, whereas Britain wanted economic recovery and Wilson pushed idealistic peace principles."
         },
         {
@@ -6908,11 +6910,11 @@ export default {
           "options": [
             "Because Britain had signed a secret alliance with the Kaiser",
             "To hand Alsace-Lorraine back to Berlin",
-            "To preserve Germany as an essential European trading partner",
+            "So Germany could stay a useful trading partner",
             "Because Britain suffered zero wartime casualties"
           ],
-          "answer": "To preserve Germany as an essential European trading partner",
-          "a": "To preserve Germany as an essential European trading partner",
+          "answer": "So Germany could stay a useful trading partner",
+          "a": "So Germany could stay a useful trading partner",
           "explanation": "While facing voters who wanted Germany to pay, Lloyd George knew British industry needed a recovered Germany for trade."
         },
         {
@@ -6995,13 +6997,13 @@ export default {
           "question": "Why did a resigning British peace delegate warn in 1919 that crushing terms would endanger future peace?",
           "q": "Why did a resigning British peace delegate warn in 1919 that crushing terms would endanger future peace?",
           "options": [
-            "Impoverishing German workers would wreck European trade and breed extremism across Europe",
+            "Pushing German workers into poverty would smash trade and spark angry politics",
             "Capping the German army at 100,000 troops would encourage instant French invasion",
             "Returning overseas colonies would let Weimar factories undercut British naval steel",
             "Rejecting American loans would force European banks to close within twenty months"
           ],
-          "answer": "Impoverishing German workers would wreck European trade and breed extremism across Europe",
-          "a": "Impoverishing German workers would wreck European trade and breed extremism across Europe",
+          "answer": "Pushing German workers into poverty would smash trade and spark angry politics",
+          "a": "Pushing German workers into poverty would smash trade and spark angry politics",
           "explanation": "Keynes argued that ruining Germany's economy would collapse wider European trade and radicalise desperate populations across central Europe."
         },
         {
@@ -7025,11 +7027,11 @@ export default {
           "options": [
             "It predicted universal world disarmament by 1940",
             "It predicted Germany would join the British Empire",
-            "It predicted a second European conflict twenty years later",
+            "It guessed a second European war would break out twenty years later",
             "It predicted the discovery of North Sea oil"
           ],
-          "answer": "It predicted a second European conflict twenty years later",
-          "a": "It predicted a second European conflict twenty years later",
+          "answer": "It guessed a second European war would break out twenty years later",
+          "a": "It guessed a second European war would break out twenty years later",
           "explanation": "Dyson’s May 1919 cartoon showed a weeping toddler labelled \"1940 Class\", warning of another European war twenty years ahead."
         },
         {
@@ -7056,13 +7058,13 @@ export default {
           "question": "Why did the Treaty of Versailles leave both defeated Germany and victorious allies deeply uneasy in 1919?",
           "q": "Why did the Treaty of Versailles leave both defeated Germany and victorious allies deeply uneasy in 1919?",
           "options": [
-            "Nationalists tainted young Weimar democracy while America rejected the treaty and divided allies",
+            "Hardliners stained Weimar democracy while the US Senate rejected the treaty",
             "German sailors mutinied again at Kiel and forced Marshal Foch to rewrite clauses",
             "Lloyd George joined Berlin protesters outside the Reichstag to cancel war guilt",
             "Britain and France immediately disarmed their own armies to satisfy Wilson’s Senate"
           ],
-          "answer": "Nationalists tainted young Weimar democracy while America rejected the treaty and divided allies",
-          "a": "Nationalists tainted young Weimar democracy while America rejected the treaty and divided allies",
+          "answer": "Hardliners stained Weimar democracy while the US Senate rejected the treaty",
+          "a": "Hardliners stained Weimar democracy while the US Senate rejected the treaty",
           "explanation": "Germans united in fury at an imposed Diktat, while US rejection of the settlement and French fears of too soft a peace left Europe fragile."
         },
         {
@@ -7084,13 +7086,13 @@ export default {
           "question": "Who did German nationalists inside the new Weimar Republic brand as traitors during the summer 1919 protests?",
           "q": "Who did German nationalists inside the new Weimar Republic brand as traitors during the summer 1919 protests?",
           "options": [
-            "Democratic politicians who signed the treaty",
+            "Young Weimar politicians who signed Allied terms",
             "American senators in Washington",
             "British artillery gunners in France",
             "Australian cartoonists in London"
           ],
-          "answer": "Democratic politicians who signed the treaty",
-          "a": "Democratic politicians who signed the treaty",
+          "answer": "Young Weimar politicians who signed Allied terms",
+          "a": "Young Weimar politicians who signed Allied terms",
           "explanation": "Enraged German nationalists branded the new Weimar Republic’s democratic leaders traitors for signing Allied terms in June 1919."
         }
       ],
@@ -7528,7 +7530,8 @@ export default {
           "publish_at": "2026-12-27T18:00:00Z",
           "channel": "The History Revision Hub"
         }
-      ]
+      ],
+      "narrative_audio_pending": true
     }
   ],
   "guided_reading": [
