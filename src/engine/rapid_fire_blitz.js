@@ -259,8 +259,8 @@ function mergeRecallBoards(localB, remoteB) {
   if (!remoteB || !Array.isArray(remoteB.entries)) return localB;
   const map = new Map();
   for (const item of [...(localB.entries || []), ...(remoteB.entries || [])]) {
-    if (!item || !item.callsign || !SIEGE_HOUSES[item.house]) continue;
-    const key = `${item.callsign.toLowerCase()}_${item.yearGroup}_${item.house}`;
+    if (!item || !item.callsign) continue;
+    const key = `${item.callsign.toLowerCase()}`;
     const prev = map.get(key);
     const curSeason = Number(item.seasonPts) || 0;
     const prevSeason = prev ? Number(prev.seasonPts) || 0 : -1;
@@ -327,8 +327,8 @@ export async function fetchRecallLeaderboard() {
 
 export async function submitRecallBlitzScore({
   callsign = '',
-  house,
-  yearGroup,
+  house = '',
+  yearGroup = '',
   claimPin,
   cardsMastered,
   maxCombo,
@@ -346,7 +346,6 @@ export async function submitRecallBlitzScore({
       ? rawCs
       : '';
   if (!cleanCallsign) return { ok: false, error: 'Please choose an official Historical Callsign from the list.' };
-  if (!SIEGE_HOUSES[house]) return { ok: false, error: 'Please select your House.' };
   const cleanPin = String(claimPin || '').replace(/\D/g, '');
   if (!/^\d{4}$/.test(cleanPin)) {
     return { ok: false, error: 'Enter a 4-digit Claim PIN (e.g. 4829) so only you can update your score.' };
@@ -1036,37 +1035,11 @@ function renderRelicsTabHTML() {
 function renderLeaderboardSectionHTML(allowBackBtn = false) {
   const board = blitzState?.cachedBoard || readLocalRecallBoard();
   const isKs2 = Boolean(blitzState?.isKs2);
-  const yearTabs = isKs2 ? ['ALL', 'Y6', 'Y5', 'Y4', 'Y3'] : ['ALL', 'Y11', 'Y10', 'Y9', 'Y8', 'Y7', 'Y6'];
-  const activeYear = blitzState?.lbYearFilter || 'ALL';
   const timeframe = blitzState?.lbTimeframe || 'weekly';
   const profile = loadSavedPupilProfile(isKs2);
-  const meKey = profile.initials ? `${profile.initials}_${profile.yearGroup}_${profile.house}` : '';
-
-  const totals = board?.houseTotals || { victory: 0, invincible: 0, warrior: 0, dreadnought: 0 };
-  const houseOrder = ['victory', 'invincible', 'warrior', 'dreadnought'].sort(
-    (a, b) => (totals[b] || 0) - (totals[a] || 0),
-  );
-
-  const houseHtml = houseOrder
-    .map((hId, idx) => {
-      const h = SIEGE_HOUSES[hId];
-      const pts = totals[hId] || 0;
-      return `
-        <div class="rfb-house-card" style="border-color:${h.border};background:${h.badgeBg};color:${h.text};">
-          <div style="display:flex;justify-content:space-between;align-items:center;">
-            <strong>${h.icon} ${h.name}</strong>
-            ${idx === 0 && pts > 0 ? '<span style="font-size:0.65rem;">👑 #1</span>' : ''}
-          </div>
-          <div style="font-size:0.95rem;font-weight:900;color:#ffffff;margin-top:2px;">
-            ${pts.toLocaleString()} <span style="font-size:0.66rem;font-weight:600;color:${h.text};">House Pts</span>
-          </div>
-        </div>
-      `;
-    })
-    .join('');
+  const meCallsignLower = String(profile.callsign || '').trim().toLowerCase();
 
   const filtered = (board?.entries || [])
-    .filter((e) => activeYear === 'ALL' || e.yearGroup === activeYear)
     .filter((e) => (timeframe === 'weekly' ? (Number(e.weeklyPts) || 0) > 0 || (Number(e.seasonPts) || 0) > 0 : true))
     .sort((a, b) => {
       const pa = timeframe === 'weekly' ? Number(a.weeklyPts ?? a.seasonPts) || 0 : Number(a.seasonPts) || 0;
@@ -1078,21 +1051,18 @@ function renderLeaderboardSectionHTML(allowBackBtn = false) {
   const rowsHtml =
     filtered.length === 0
       ? `<div style="padding:18px;text-align:center;font-size:0.84rem;color:#94a3b8;">
-          No scores posted for <strong>${activeYear === 'ALL' ? 'this board' : activeYear}</strong> yet — score 60%+ in Solo Blitz to claim <strong>#1</strong>!
+          No scores posted yet — score 60%+ in Solo Blitz to claim <strong>#1</strong>!
         </div>`
       : filtered
           .map((e, i) => {
-            const h = SIEGE_HOUSES[e.house] || SIEGE_HOUSES.victory;
             const rankStr = i === 0 ? '🥇 #1' : i === 1 ? '🥈 #2' : i === 2 ? '🥉 #3' : `#${i + 1}`;
-            const rowKey = `${e.initials}_${e.yearGroup}_${e.house}`;
-            const isMe = meKey && rowKey === meKey;
+            const isMe = Boolean(meCallsignLower && e.callsign && e.callsign.toLowerCase() === meCallsignLower);
             const pts = timeframe === 'weekly' ? Number(e.weeklyPts ?? e.seasonPts) || 0 : Number(e.seasonPts) || 0;
             const handleHtml = escapeHtml(e.callsign || 'Historical Scholar');
             return `
               <div class="rfb-lb-row ${i === 0 ? 'top-one' : ''} ${isMe ? 'is-me' : ''}">
                 <span style="font-weight:900;">${rankStr}</span>
                 <span style="font-weight:800;color:#ffffff;overflow:hidden;text-overflow:ellipsis;">${handleHtml}</span>
-                <span style="color:#38bdf8;font-weight:800;">${escapeHtml(e.yearGroup)}</span>
                 <span class="rfb-lb-col-combo" style="color:#fde68a;font-weight:800;">🔥 ${Number(e.maxCombo) || 1}x</span>
                 <span style="text-align:right;font-weight:900;color:#ffffff;">${pts.toLocaleString()}</span>
               </div>
@@ -1108,7 +1078,7 @@ function renderLeaderboardSectionHTML(allowBackBtn = false) {
         <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
           <div>
             <h3 style="margin:0;font-size:1.22rem;color:#ffffff;">🏆 Recall Blitz Leaderboard</h3>
-            <p style="margin:3px 0 0;font-size:0.78rem;color:#94a3b8;">Zero logins — enter your 3 initials, Year Group &amp; 4-digit Claim PIN after any 60%+ round.</p>
+            <p style="margin:3px 0 0;font-size:0.78rem;color:#94a3b8;">Zero logins — enter your Historical Callsign &amp; 4-digit Claim PIN after any 60%+ round.</p>
           </div>
           <button type="button" class="rfb-top-pill-btn" onclick="window.rfbSwitchSubTab('play');">
             <i class="fa-solid fa-play"></i> Back to Blitz
@@ -1123,23 +1093,11 @@ function renderLeaderboardSectionHTML(allowBackBtn = false) {
           <button type="button" class="rfb-filter-pill ${timeframe === 'season' ? 'active' : ''}" onclick="window.rfbSetLbTimeframe('season');">🏆 All-Time Season</button>
           ${isRankingsBannerEnabledForSchool() ? `<button type="button" class="rfb-filter-pill" style="border-color:#fbbf24;color:#fde68a;" onclick="window.openSchoolRankingsModal && window.openSchoolRankingsModal();">🌍 Whole-School Board</button>` : ''}
         </div>
-        <div class="rfb-pill-row">
-          ${yearTabs
-            .map(
-              (yg) => `
-            <button type="button" class="rfb-filter-pill ${activeYear === yg ? 'active' : ''}" onclick="window.rfbSetLbYear('${yg}');">
-              ${yg === 'ALL' ? 'All Years' : yg}
-            </button>
-          `,
-            )
-            .join('')}
-        </div>
       </div>
       <div class="rfb-lb-table">
         <div class="rfb-lb-head">
           <span>Rank</span>
           <span>Historical Callsign</span>
-          <span>Year</span>
           <span class="rfb-lb-col-combo">Combo</span>
           <span style="text-align:right;">${timeframe === 'weekly' ? 'Week Pts' : 'Season Pts'}</span>
         </div>
@@ -1251,13 +1209,6 @@ function renderEndSummaryHTML() {
         </div>
         <form class="rfb-form-row" onsubmit="event.preventDefault(); window.rfbSubmitLeaderboardForm();">
           <div class="rfb-field">
-            <label for="rfb-inp-year">Year Group</label>
-            <select id="rfb-inp-year">
-              ${validYears.map((yg) => `<option value="${yg}" ${profile.yearGroup === yg ? 'selected' : ''}>${yg}</option>`).join('')}
-            </select>
-          </div>
-          <input type="hidden" id="rfb-inp-house" value="${escapeHtml(profile.house || 'victory')}" />
-          <div class="rfb-field">
             <label for="rfb-inp-pin">4-Digit PIN</label>
             <input id="rfb-inp-pin" type="text" inputmode="numeric" maxlength="4" pattern="\\d{4}" value="${escapeHtml(profile.claimPin)}" required />
           </div>
@@ -1270,7 +1221,7 @@ function renderEndSummaryHTML() {
   } else {
     submitBlockHtml = `
       <div class="rfb-feedback-box wrong" style="margin:12px 0;">
-        <strong>Almost on the Board!</strong> Score <strong>60%+ first-try accuracy</strong> (you got ${accuracy}%) to post to the Year-Group Leaderboard. Hit <em>Play Shuffled Blitz</em> below to go again!
+        <strong>Almost on the Board!</strong> Score <strong>60%+ first-try accuracy</strong> (you got ${accuracy}%) to post to the Leaderboard. Hit <em>Play Shuffled Blitz</em> below to go again!
       </div>
     `;
   }
@@ -1675,8 +1626,8 @@ if (typeof window !== 'undefined') {
   window.rfbSubmitLeaderboardForm = async function () {
     if (!blitzState) return;
     const callsign = document.getElementById('rfb-inp-callsign')?.value || '';
-    const yearGroup = document.getElementById('rfb-inp-year')?.value || 'Y11';
-    const house = document.getElementById('rfb-inp-house')?.value || 'victory';
+    const yearGroup = '';
+    const house = '';
     const claimPin = document.getElementById('rfb-inp-pin')?.value || '';
     const btn = document.getElementById('rfb-btn-submit-score');
     if (btn) {

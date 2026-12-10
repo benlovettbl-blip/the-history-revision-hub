@@ -83,8 +83,7 @@ function generateClaimPin() {
   return String(1000 + Math.floor(Math.random() * 9000));
 }
 
-export function loadSavedPupilProfile(isKs2 = false) {
-  const defaultYear = isKs2 ? 'Y5' : 'Y10';
+export function loadSavedPupilProfile(_isKs2 = false) {
   try {
     const rawPassport = JSON.parse(localStorage.getItem(UNIFIED_PASSPORT_KEY) || 'null');
     const rawLegacy = JSON.parse(localStorage.getItem(PROFILE_STORAGE_KEY) || 'null');
@@ -94,9 +93,8 @@ export function loadSavedPupilProfile(isKs2 = false) {
     const isPurged = rawCs.toLowerCase() === 'sophie scholl';
     const callsign = !isPurged && MASTER_HISTORICAL_CALLSIGNS.includes(rawCs) ? rawCs : '';
     const legacyCallsign = !isPurged && !callsign && rawCs ? rawCs : '';
-    const house = SIEGE_HOUSES[raw.house] ? raw.house : 'victory';
-    const validYears = isKs2 ? ['Y3', 'Y4', 'Y5', 'Y6'] : ['Y6', 'Y7', 'Y8', 'Y9', 'Y10', 'Y11'];
-    const yearGroup = validYears.includes(raw.yearGroup) ? raw.yearGroup : defaultYear;
+    const house = '';
+    const yearGroup = '';
     const claimPin = /^\d{4}$/.test(String(raw.claimPin || '')) ? String(raw.claimPin) : generateClaimPin();
     return {
       callsign,
@@ -107,7 +105,7 @@ export function loadSavedPupilProfile(isKs2 = false) {
       claimPin,
     };
   } catch (_) {
-    return { callsign: '', legacyCallsign: '', initials: '', house: 'victory', yearGroup: defaultYear, claimPin: generateClaimPin() };
+    return { callsign: '', legacyCallsign: '', initials: '', house: '', yearGroup: '', claimPin: generateClaimPin() };
   }
 }
 
@@ -171,7 +169,7 @@ export function computeRunRewards(score, wave, accuracy) {
 function mergeBoards(localB, remoteB) {
   if (!remoteB || !Array.isArray(remoteB.entries)) return localB;
   const entries = remoteB.entries
-    .filter((item) => item && item.callsign && SIEGE_HOUSES[item.house])
+    .filter((item) => item && item.callsign)
     .map((item) => ({ ...item, seasonPts: Number(item.seasonPts ?? item.score) || 0 }))
     .sort((a, b) => (b.seasonPts || b.score || 0) - (a.seasonPts || a.score || 0) || b.wave - a.wave)
     .slice(0, 20);
@@ -213,8 +211,8 @@ export async function fetchSiegeLeaderboard() {
 
 export async function submitSiegeScore({
   callsign = '',
-  house,
-  yearGroup,
+  house = '',
+  yearGroup = '',
   claimPin,
   score,
   wave,
@@ -230,7 +228,6 @@ export async function submitSiegeScore({
       ? rawCs
       : '';
   if (!cleanCallsign) return { ok: false, error: 'Please choose an official Historical Callsign from the list.' };
-  if (!SIEGE_HOUSES[house]) return { ok: false, error: 'Please pick your House.' };
   const cleanPin = String(claimPin || '').replace(/\D/g, '');
   if (!/^\d{4}$/.test(cleanPin)) {
     return { ok: false, error: 'Enter a 4-digit Claim PIN (e.g. 4829).' };
@@ -362,43 +359,21 @@ export async function submitSiegeScore({
 
 export function renderLeaderboardHTML(board, highlightKey = '') {
   const entries = (board?.entries || []).slice(0, 10);
-  const totals = board?.houseTotals || { victory: 0, invincible: 0, warrior: 0, dreadnought: 0 };
-
-  const houseOrder = ['victory', 'invincible', 'warrior', 'dreadnought'].sort(
-    (a, b) => (totals[b] || 0) - (totals[a] || 0)
-  );
-
-  const houseStrip = houseOrder
-    .map((hId, idx) => {
-      const h = SIEGE_HOUSES[hId];
-      const pts = totals[hId] || 0;
-      return `
-        <div class="sd-house-tally-card" style="border-color:${h.border};background:${h.badgeBg};">
-          <div class="sd-ht-top">
-            <span>${h.icon} <strong>${h.name}</strong></span>
-            ${idx === 0 && pts > 0 ? '<span class="sd-ht-lead">👑 LEADING</span>' : ''}
-          </div>
-          <div class="sd-ht-pts" style="color:${h.text};">${pts.toLocaleString()} <small>House Pts</small></div>
-        </div>
-      `;
-    })
-    .join('');
+  const normHighlight = String(highlightKey || '').trim().toLowerCase();
 
   const rowsHtml =
     entries.length === 0
       ? `<div class="sd-lb-empty">No commanders on the Season Ladder yet — play a round with 60%+ accuracy to claim <strong>#1</strong>!</div>`
       : entries
           .map((e, i) => {
-            const h = SIEGE_HOUSES[e.house] || SIEGE_HOUSES.victory;
             const rankBadge = i === 0 ? '🥇 #1' : i === 1 ? '🥈 #2' : i === 2 ? '🥉 #3' : `#${i + 1}`;
-            const rowKey = `${e.callsign || e.initials}_${e.yearGroup}_${e.house}`;
-            const isMe = highlightKey && rowKey === highlightKey;
+            const rowKey = String(e.callsign || e.initials || '').trim().toLowerCase();
+            const isMe = Boolean(normHighlight && (rowKey === normHighlight || normHighlight.startsWith(`${rowKey}_`)));
             const pts = Number(e.seasonPts ?? e.score) || 0;
             return `
               <div class="sd-lb-row ${i === 0 ? 'top-one' : ''} ${isMe ? 'is-me' : ''}">
                 <span class="sd-lb-rank">${rankBadge}</span>
                 <span class="sd-lb-init" title="${e.callsign || 'Historical Scholar'}">${e.callsign || 'Historical Scholar'}</span>
-                <span class="sd-lb-year">${e.yearGroup}</span>
                 <span class="sd-lb-wave">W${e.wave}</span>
                 <span class="sd-lb-score">${pts.toLocaleString()}</span>
               </div>
@@ -411,7 +386,6 @@ export function renderLeaderboardHTML(board, highlightKey = '') {
       <div class="sd-lb-head">
         <span>Rank</span>
         <span>Callsign</span>
-        <span>Year</span>
         <span>Best</span>
         <span style="text-align:right;">Season Pts</span>
       </div>

@@ -95,9 +95,7 @@ export function renderDashboard() {
   const rawPassportCallsign = String(savedPassport?.callsign || '').trim();
   const hasPassportClaimed = Boolean(rawPassportCallsign && rawPassportCallsign.toLowerCase() !== 'sophie scholl');
   const isLegacyPassport = hasPassportClaimed && !MASTER_HISTORICAL_CALLSIGNS.includes(rawPassportCallsign);
-  const passportLabel = hasPassportClaimed
-    ? `${rawPassportCallsign} • ${savedPassport.yearGroup || ''}`
-    : '';
+  const passportLabel = hasPassportClaimed ? rawPassportCallsign : '';
 
   let isChallengeDismissed = false;
   try {
@@ -132,31 +130,6 @@ export function renderDashboard() {
         </button>
       </div>
   `
-      : '';
-
-  const pinnedUnitsCount = pinnedList.length;
-  const passportYearGroup = String(savedPassport?.yearGroup || '').toUpperCase();
-  const passportStageLabel = /^Y[3-6]$/.test(passportYearGroup)
-    ? 'KS2'
-    : /^Y[7-9]$/.test(passportYearGroup)
-      ? 'KS3'
-      : /^Y1[0-1]$/.test(passportYearGroup)
-        ? 'GCSE'
-        : 'History';
-
-  const unpinnedPassportPromptHtml =
-    hasPassportClaimed && pinnedUnitsCount === 0 && !isLockedKs2Dash
-      ? `
-      <div class="hh-unpinned-passport-cta hh-unpinned-passport-inline no-print">
-        <span class="hh-unpinned-msg">
-          <strong>📌 Step 2 for ${passportLabel}:</strong> Pin your exact <strong>${passportStageLabel}</strong> courses once for 1-tap access.
-        </span>
-        <button type="button" class="hh-util-btn primary" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal({ onCompleteAction: 'dashboard' })">
-          <i class="fa-solid fa-thumbtack"></i>
-          <span>Pick My Courses</span>
-        </button>
-      </div>
-      `
       : '';
 
   const activeSchoolCfg = getActiveSchoolConfig();
@@ -401,7 +374,6 @@ export function renderDashboard() {
           <h1 class="visually-hidden">The History Revision Hub — UK KS2, KS3 &amp; GCSE History Courses</h1>
           <h2 class="visually-hidden">Browse History Courses by Key Stage and Exam Board</h2>
           ${!isLockedKs2Dash ? parts.utilityStripHtml : ''}
-          ${unpinnedPassportPromptHtml}
           ${!isLockedKs2Dash ? parts.resumeStripHtml : ''}
           ${!isLockedKs2Dash ? parts.pinnedShelfHtml : ''}
           ${filterBarHtml}
@@ -1087,18 +1059,7 @@ function attachDashboardStageFilter(container, { isKs2OnlyPinned = false, onKs2M
       }
     } catch (_) {}
 
-    if (!restored && getPinnedUnits().length === 0) {
-      try {
-        const rawPass = JSON.parse(localStorage.getItem('hh_pupil_passport_v1') || 'null');
-        const yg = String(rawPass?.yearGroup || '').toUpperCase();
-        if (/^Y[3-6]$/.test(yg) && container.querySelector('.stage-block-ks2')) applyUnifiedFilter('ks2', { persist: false });
-        else if (/^Y[7-9]$/.test(yg) && container.querySelector('.stage-block-ks3')) applyUnifiedFilter('ks3', { persist: false });
-        else if (/^Y1[0-1]$/.test(yg) && container.querySelector('.stage-block-gcse')) applyUnifiedFilter('gcse-all', { persist: false });
-        else applyUnifiedFilter('all', { persist: false });
-      } catch (_) {
-        applyUnifiedFilter('all', { persist: false });
-      }
-    } else if (!restored) {
+    if (!restored) {
       applyUnifiedFilter('all', { persist: false });
     }
   }

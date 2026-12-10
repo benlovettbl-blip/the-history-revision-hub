@@ -12,6 +12,8 @@ import { isUnitAllowedForSchool, isGamesHubEnabledForSchool } from './engine/sch
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
 import { getAssetUrl } from './engine/assets.js';
+import { getUnlockedUnitExhibitIds } from './engine/museum_archive.js';
+import { getAllExhibitIds } from './data/unit_relics.js';
 
 const STORAGE_PINNED_UNITS = 'hh_pinned_units';
 const STORAGE_LAST_LESSON = 'hh_last_lesson';
@@ -835,11 +837,8 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
     });
   }
 
-  let savedPassport = null;
-  try {
-    savedPassport = JSON.parse(localStorage.getItem('hh_pupil_passport_v1') || 'null');
-  } catch (_) {}
-  const hasPassportClaimed = Boolean(savedPassport && savedPassport.callsign);
+  const museumUnlocked = getUnlockedUnitExhibitIds().length;
+  const museumTotal = getAllExhibitIds().length;
 
   const iosInstallState = !isInstallBannerDismissed() ? getIosInstallState() : null;
   const showIosInstall = Boolean(iosInstallState);
@@ -1053,49 +1052,22 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
     `;
   }
 
-  // Right Rail Card 1 (Returning Only): Streak / Calm Progress Summary
-  let officialRankingsPts = null;
-  if (hasPassportClaimed) {
-    try {
-      const board = JSON.parse(localStorage.getItem('hh_school_rankings_v1') || 'null');
-      const entries = Array.isArray(board?.entries) ? board.entries : [];
-      const rawCs = String(savedPassport.callsign || '').trim().toLowerCase();
-      const match = entries.find((e) => e && e.callsign && e.callsign.toLowerCase() === rawCs);
-      if (match) {
-        officialRankingsPts = Math.max(
-          0,
-          Math.floor(
-            (Number(match.blitzPts) || 0) +
-              (Number(match.siegePts) || 0) +
-              (Number(match.quizPts) || 0) +
-              (Number(match.studyPts) || 0) +
-              (Number(match.readingPts) || 0),
-          ),
-        );
-      }
-    } catch (_) {}
-  }
-  const momentumPtsLabel =
-    officialRankingsPts !== null
-      ? `${officialRankingsPts.toLocaleString()} Rankings pts &bull; ${escapeHtml(gStats.rank)}`
-      : gStats.xp > 0
-        ? `${gStats.xp.toLocaleString()} Device XP &bull; ${escapeHtml(gStats.rank)}`
-        : 'Complete a quick quiz or lesson to build a streak.';
-
-  const progressRailCardHtml = isReturning
-    ? `
+  // Right Rail Card 1 (Returning or Museum Collectors): My Museum & Calm Study Progress
+  const progressRailCardHtml =
+    isReturning || museumUnlocked > 0
+      ? `
       <div class="hh-rail-card hh-rail-progress" id="hh-rail-progress">
         <div class="hh-rail-card-head">
           <span class="hh-rail-eyebrow">
-            <span class="hh-util-streak-std"><i class="fa-solid fa-fire" style="color:#ea580c;"></i> Revision Momentum</span>
+            <span class="hh-util-streak-std"><i class="fa-solid fa-landmark" style="color:#d97706;"></i> My Museum</span>
             <span class="hh-util-streak-ks2"><i class="fa-solid fa-star" style="color:#d97706;"></i> Your Progress</span>
           </span>
           <span class="hh-rail-badge" id="hh-rail-pin-count">${pinnedIds.length} pinned</span>
         </div>
         <div class="hh-rail-progress-metric">
           <div class="hh-util-streak-std">
-            <strong>${gStats.streak > 0 ? `${gStats.streak}-day streak` : 'Ready to start'}</strong>
-            <span>${momentumPtsLabel}</span>
+            <strong>${museumUnlocked > 0 ? `${museumUnlocked} / ${museumTotal} artefacts collected` : 'Start your Museum'}</strong>
+            <span>${gStats.streak > 0 ? `${gStats.streak}-day study streak &bull; ` : ''}Complete quizzes &amp; Blitz rounds to unlock archival exhibits.</span>
           </div>
           <div class="hh-util-streak-ks2">
             <strong>${exploredCount} ${exploredCount === 1 ? 'topic' : 'topics'} explored</strong>
@@ -1103,6 +1075,9 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
           </div>
         </div>
         <div class="hh-rail-mini-actions">
+          <button type="button" class="hh-rail-link-btn hh-util-streak-std" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: 'ALL' })">
+            <i class="fa-solid fa-landmark"></i> Open Museum
+          </button>
           <button type="button" class="hh-rail-link-btn" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()">
             <i class="fa-solid fa-thumbtack"></i> Manage Courses
           </button>
@@ -1112,7 +1087,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
         </div>
       </div>
     `
-    : '';
+      : '';
 
   // Right Rail / Screenful 2 Card: Quick Warm-Ups (zero mobile duplication above fold; swaps 1 Exam Q -> Flashcards cleanly in KS2)
   const hasMistakes = weakSummary.dueCount > 0;
@@ -1190,7 +1165,6 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
     pinnedCount: pinnedIds.length,
     totalCourses,
     exploredCount,
-    hasPassportClaimed,
     utilityStripHtml,
     resumeStripHtml,
     pinnedShelfHtml,
@@ -1239,20 +1213,9 @@ export function openPinUnitsModal(options = {}) {
   const selectedSet = new Set(getPinnedUnits());
   const onCompleteAction = options.onCompleteAction || null;
 
-  // Derive sensible default Key Stage tab from pupil's registered Year Group when unpinned
   let initialStage = options.initialStage || 'all';
-  if (initialStage === 'all' && selectedSet.size === 0) {
-    if (isKs2ActiveContext()) {
-      initialStage = 'ks2';
-    } else {
-      try {
-        const rawPass = JSON.parse(localStorage.getItem('hh_pupil_passport_v1') || 'null');
-        const yg = String(rawPass?.yearGroup || '').toUpperCase();
-        if (/^Y[3-6]$/.test(yg)) initialStage = 'ks2';
-        else if (/^Y[7-9]$/.test(yg)) initialStage = 'ks3';
-        else if (/^Y1[0-1]$/.test(yg)) initialStage = 'gcse';
-      } catch (_) {}
-    }
+  if (initialStage === 'all' && selectedSet.size === 0 && isKs2ActiveContext()) {
+    initialStage = 'ks2';
   }
 
   if (typeof window !== 'undefined' && window.history && typeof window.history.pushState === 'function') {

@@ -23,12 +23,6 @@ export const WARROOM_TEAM_PRESETS = {
     { id: 'mercia', name: 'Mercia', full: 'Earldom of Mercia', icon: '🦅', color: '#7c3aed', bg: 'rgba(124,58,237,0.16)', border: '#a78bfa' },
     { id: 'northumbria', name: 'Northumbria', full: 'Earldom of Northumbria', icon: '🐺', color: '#0d9488', bg: 'rgba(13,148,136,0.16)', border: '#2dd4bf' },
   ],
-  houses: [
-    { id: 'warrior', name: 'Warrior', full: 'Warrior House', icon: '🛡️', color: '#2563eb', bg: 'rgba(37,99,235,0.16)', border: '#60a5fa' },
-    { id: 'invincible', name: 'Invincible', full: 'Invincible House', icon: '⚡', color: '#d97706', bg: 'rgba(217,119,6,0.16)', border: '#fbbf24' },
-    { id: 'dreadnought', name: 'Dreadnought', full: 'Dreadnought House', icon: '⚓', color: '#0d9488', bg: 'rgba(13,148,136,0.16)', border: '#2dd4bf' },
-    { id: 'victory', name: 'Victory', full: 'Victory House', icon: '👑', color: '#7c3aed', bg: 'rgba(124,58,237,0.16)', border: '#a78bfa' },
-  ],
 };
 
 export const WARROOM_SCENARIOS = {
@@ -613,8 +607,8 @@ function getOverlayRoot() {
  * Calm Team Council Overview: evaluates Quick Check accuracy across non-analytical
  * 'check' rounds only (never gamifies open dilemmas or ethicalAnalytical topics).
  */
-function computeTeamStandings(scenario, teamMode, pupils, upToRoundIdx, includeCurrentReveal) {
-  const teams = WARROOM_TEAM_PRESETS[teamMode === 'houses' ? 'houses' : 'realms'];
+function computeTeamStandings(scenario, _teamMode, pupils, upToRoundIdx, includeCurrentReveal) {
+  const teams = WARROOM_TEAM_PRESETS.realms;
   const maxRound = includeCurrentReveal ? upToRoundIdx : upToRoundIdx - 1;
 
   return teams
@@ -722,7 +716,7 @@ function renderHostProjectorHtml() {
   const ctrl = wrState.ctrl;
   if (!ctrl) return '';
   const scenario = WARROOM_SCENARIOS[ctrl.scenarioId] || WARROOM_SCENARIOS.med7_l1;
-  const teams = WARROOM_TEAM_PRESETS[ctrl.teamMode === 'houses' ? 'houses' : 'realms'];
+  const teams = WARROOM_TEAM_PRESETS.realms;
   const pupils = wrState.pupils || [];
   const phase = ctrl.phase || 'lobby';
   const rIdx = ctrl.roundIdx || 0;
@@ -788,28 +782,15 @@ function renderHostProjectorHtml() {
                 </div>
               </div>
 
-              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
-                <div>
-                  <div style="font-size: 0.68rem; font-weight: 800; color: ${pal.textSoft}; text-transform: uppercase; margin-bottom: 5px;">Council Groups:</div>
-                  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5px;">
-                    <button type="button" onclick="window.hostSetWarRoomConfig({ teamMode: 'realms' })" style="background: ${ctrl.teamMode !== 'houses' ? '#2563eb' : pal.cardSubBg}; color: ${ctrl.teamMode !== 'houses' ? '#ffffff' : pal.textMuted}; border: 1px solid ${ctrl.teamMode !== 'houses' ? '#3b82f6' : pal.border}; border-radius: 8px; padding: 6px 8px; font-size: 0.74rem; font-weight: 800; cursor: pointer;">
-                      🛡️ Realms
-                    </button>
-                    <button type="button" onclick="window.hostSetWarRoomConfig({ teamMode: 'houses' })" style="background: ${ctrl.teamMode === 'houses' ? '#2563eb' : pal.cardSubBg}; color: ${ctrl.teamMode === 'houses' ? '#ffffff' : pal.textMuted}; border: 1px solid ${ctrl.teamMode === 'houses' ? '#3b82f6' : pal.border}; border-radius: 8px; padding: 6px 8px; font-size: 0.74rem; font-weight: 800; cursor: pointer;">
-                      ⚓ Houses
-                    </button>
-                  </div>
-                </div>
-                <div>
-                  <div style="font-size: 0.68rem; font-weight: 800; color: ${pal.textSoft}; text-transform: uppercase; margin-bottom: 5px;">📖 Read-First Lock:</div>
-                  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5px;">
-                    <button type="button" onclick="window.hostSetWarRoomConfig({ readLockSecs: 15 })" style="background: ${lockSecsCfg > 0 ? '#0d9488' : pal.cardSubBg}; color: ${lockSecsCfg > 0 ? '#ffffff' : pal.textMuted}; border: 1px solid ${lockSecsCfg > 0 ? '#14b8a6' : pal.border}; border-radius: 8px; padding: 6px 8px; font-size: 0.74rem; font-weight: 800; cursor: pointer;">
-                      15s ON ★
-                    </button>
-                    <button type="button" onclick="window.hostSetWarRoomConfig({ readLockSecs: 0 })" style="background: ${lockSecsCfg === 0 ? '#0d9488' : pal.cardSubBg}; color: ${lockSecsCfg === 0 ? '#ffffff' : pal.textMuted}; border: 1px solid ${lockSecsCfg === 0 ? '#14b8a6' : pal.border}; border-radius: 8px; padding: 6px 8px; font-size: 0.74rem; font-weight: 800; cursor: pointer;">
-                      OFF
-                    </button>
-                  </div>
+              <div>
+                <div style="font-size: 0.68rem; font-weight: 800; color: ${pal.textSoft}; text-transform: uppercase; margin-bottom: 5px;">📖 Read-First Lock:</div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5px;">
+                  <button type="button" onclick="window.hostSetWarRoomConfig({ readLockSecs: 15 })" style="background: ${lockSecsCfg > 0 ? '#0d9488' : pal.cardSubBg}; color: ${lockSecsCfg > 0 ? '#ffffff' : pal.textMuted}; border: 1px solid ${lockSecsCfg > 0 ? '#14b8a6' : pal.border}; border-radius: 8px; padding: 6px 8px; font-size: 0.74rem; font-weight: 800; cursor: pointer;">
+                    15s ON ★
+                  </button>
+                  <button type="button" onclick="window.hostSetWarRoomConfig({ readLockSecs: 0 })" style="background: ${lockSecsCfg === 0 ? '#0d9488' : pal.cardSubBg}; color: ${lockSecsCfg === 0 ? '#ffffff' : pal.textMuted}; border: 1px solid ${lockSecsCfg === 0 ? '#14b8a6' : pal.border}; border-radius: 8px; padding: 6px 8px; font-size: 0.74rem; font-weight: 800; cursor: pointer;">
+                    OFF
+                  </button>
                 </div>
               </div>
 
@@ -1459,7 +1440,7 @@ function renderPupilLaptopHtml() {
   const borderWarm = '#D6CBB8';
 
   if (!ctrl || !me) {
-    const previewTeams = WARROOM_TEAM_PRESETS[ctrl?.teamMode === 'houses' ? 'houses' : 'realms'];
+    const previewTeams = WARROOM_TEAM_PRESETS.realms;
     return `
       <div style="position: fixed; inset: 0; z-index: 99995; background: rgba(15, 23, 42, 0.84); backdrop-filter: blur(6px); display: flex; align-items: center; justify-content: center; padding: 14px; font-family: 'Open Sans', 'Outfit', system-ui, sans-serif; box-sizing: border-box;">
         <div style="background: ${creamCard}; border-radius: 18px; max-width: 500px; width: 100%; padding: 22px 24px; box-shadow: 0 24px 60px rgba(0,0,0,0.45); border: 2px solid #2563eb; color: ${darkInk}; line-height: 1.5; text-align: left;">
@@ -1522,7 +1503,7 @@ function renderPupilLaptopHtml() {
   }
 
   const scenario = WARROOM_SCENARIOS[ctrl.scenarioId] || WARROOM_SCENARIOS.med7_l1;
-  const teams = WARROOM_TEAM_PRESETS[ctrl.teamMode === 'houses' ? 'houses' : 'realms'];
+  const teams = WARROOM_TEAM_PRESETS.realms;
   const myTeam = teams.find((t) => t.id === me.faction) || teams[0];
   const phase = ctrl.phase;
   const rIdx = ctrl.roundIdx || 0;
@@ -2164,13 +2145,7 @@ export function registerLiveWarRoomGlobals() {
       try {
         const pre = await apiPoll(wrState.joinCodeInput);
         if (pre?.ok && pre.ctrl && wrState.role === 'pupil' && !wrState.roomCode) {
-          const prevMode = wrState.ctrl?.teamMode || 'realms';
           wrState.ctrl = pre.ctrl;
-          if (pre.ctrl.teamMode === 'houses' && prevMode !== 'houses') {
-            const validIds = WARROOM_TEAM_PRESETS.houses.map((x) => x.id);
-            if (!validIds.includes(wrState.selectedFaction)) wrState.selectedFaction = 'warrior';
-            renderWarRoomOverlay();
-          }
         }
       } catch {}
     }
@@ -2183,16 +2158,7 @@ export function registerLiveWarRoomGlobals() {
         try {
           const pre = await apiPoll(wrState.joinCodeInput.trim());
           if (pre?.ok && pre.ctrl && !wrState.roomCode) {
-            const prevMode = wrState.ctrl?.teamMode || 'realms';
             wrState.ctrl = pre.ctrl;
-            if (pre.ctrl.teamMode !== prevMode) {
-              const isHouses = pre.ctrl.teamMode === 'houses';
-              const validIds = WARROOM_TEAM_PRESETS[isHouses ? 'houses' : 'realms'].map((x) => x.id);
-              if (!validIds.includes(wrState.selectedFaction)) {
-                wrState.selectedFaction = validIds[0];
-              }
-              renderWarRoomOverlay();
-            }
           }
         } catch {}
       }

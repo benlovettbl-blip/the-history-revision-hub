@@ -1952,10 +1952,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     let pickedCallsign = saved.callsign || '';
     const autoBankCallsign = saved.callsign || saved.legacyCallsign || '';
     const autoBankIsLegacy = !saved.callsign && Boolean(saved.legacyCallsign);
-    let pickedHouse = saved.house;
-    let pickedYear = saved.yearGroup;
     let currentPin = saved.claimPin;
-    const yearOptions = isKs2 ? ['Y3', 'Y4', 'Y5', 'Y6'] : ['Y6', 'Y7', 'Y8', 'Y9', 'Y10', 'Y11'];
 
     cachedBoard = await fetchSiegeLeaderboard();
     if (destroyed) return;
@@ -1990,14 +1987,6 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
               Claim PIN:
               <input type="text" id="sd-pin-inp" class="sd-pin-input" maxlength="4" inputmode="numeric" value="${currentPin}" />
             </label>
-            <div class="sd-year-pick-group" id="sd-year-picks">
-              ${yearOptions
-                .map(
-                  (yr) =>
-                    `<button type="button" class="sd-chip ${pickedYear === yr ? 'active' : ''}" data-yr="${yr}" style="${pickedYear === yr ? 'background:#0284c7;border-color:#38bdf8;' : ''}">${yr}</button>`
-                )
-                .join('')}
-            </div>
           </div>
           <div class="sd-submit-row" style="justify-content:flex-end;">
             <button type="button" class="sd-btn gold-btn" id="sd-post-score-btn">
@@ -2074,20 +2063,6 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
         });
       }
 
-      modalEl.querySelectorAll('#sd-year-picks .sd-chip').forEach((btn) => {
-        btn.onclick = () => {
-          pickedYear = btn.dataset.yr;
-          renderEndModal(highlightKey, postBanner);
-        };
-      });
-
-      modalEl.querySelectorAll('#sd-house-picks .sd-chip').forEach((btn) => {
-        btn.onclick = () => {
-          pickedHouse = btn.dataset.house;
-          renderEndModal(highlightKey, postBanner);
-        };
-      });
-
       const postBtn = modalEl.querySelector('#sd-post-score-btn');
       if (postBtn) {
         postBtn.onclick = async () => {
@@ -2101,8 +2076,8 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
           postBtn.textContent = 'Banking...';
           const res = await submitSiegeScore({
             callsign: pickedCallsign,
-            house: pickedHouse,
-            yearGroup: pickedYear,
+            house: '',
+            yearGroup: '',
             claimPin: currentPin,
             score,
             wave: Math.max(1, wave),
@@ -2124,7 +2099,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
             : res.pointsFrozen
               ? `🔒 Points are frozen at midnight — final standings are locked! (Great practice run!)`
               : `✅ Banked +${res.grantedLadderPts} Season Pts! (PIN: ${currentPin})`;
-          renderEndModal(`${pickedCallsign}_${pickedYear}_${pickedHouse}`, msg);
+          renderEndModal(pickedCallsign, msg);
         };
       }
 
@@ -2137,9 +2112,8 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     renderEndModal();
     updateHud();
 
-    // Auto-bank eligible 60%+ Siege runs automatically if pupil is already logged in with their Callsign & PIN
-    // (Note: desktop/laptop/Chromebook screens >= 933px have staff-mode-active by default, so gate on logged-in Callsign+PIN rather than staff-mode-active.)
     if (
+      isRankingsBannerEnabledForSchool() &&
       rewards.eligible &&
       !hasSubmittedThisRun &&
       autoBankCallsign &&
@@ -2147,8 +2121,8 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     ) {
       const autoRes = await submitSiegeScore({
         callsign: autoBankCallsign,
-        house: pickedHouse,
-        yearGroup: pickedYear,
+        house: '',
+        yearGroup: '',
         claimPin: currentPin,
         score,
         wave: Math.max(1, wave),
@@ -2165,7 +2139,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
           : autoRes.pointsFrozen
             ? `🔒 Points are frozen at midnight — final standings are locked! (Great practice run!)`
             : `✅ Automatically banked +${autoRes.grantedLadderPts} Academic Pts to School Rankings!${legacyNote}`;
-        renderEndModal(`${autoBankCallsign}_${pickedYear}_${pickedHouse}`, msg);
+        renderEndModal(autoBankCallsign, msg);
       }
     }
   }

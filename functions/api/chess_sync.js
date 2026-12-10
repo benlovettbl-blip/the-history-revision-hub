@@ -1091,7 +1091,8 @@ Return ONLY the spoken script text with no quotes or markdown.`;
   }
 
   function computePassportSlotKey(callsign, yearGroup) {
-    return `cs:${String(callsign || '').trim().toLowerCase()}::${yearGroup}`;
+    const base = `cs:${String(callsign || '').trim().toLowerCase()}`;
+    return yearGroup ? `${base}::${yearGroup}` : base;
   }
 
   function performYearUpPromotion(board, targetAcademicYear, currentWeekKey) {
@@ -1630,12 +1631,12 @@ Return ONLY the spoken script text with no quotes or markdown.`;
 
     for (const c of validCredits) {
       const callsign = String(c.callsign || '').trim();
-      const house = String(c.house || '').trim().toLowerCase();
+      const rawCreditHouse = String(c.house || '').trim().toLowerCase();
+      const house = ALLOWED_HOUSES.has(rawCreditHouse) ? rawCreditHouse : '';
       const xp = Math.max(0, Math.min(200, Math.round(Number(c.xp) || 0)));
       const housePts = Math.max(0, Math.min(15, Math.round(Number(c.housePts) || 0)));
-      if (!ALLOWED_HOUSES.has(house)) continue;
 
-      if (housePts > 0) {
+      if (housePts > 0 && house) {
         nextHouseTotals[house] = (nextHouseTotals[house] || 0) + housePts;
       }
 
@@ -1659,7 +1660,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
             callsign: cleanName,
             initials: '',
             house,
-            yearGroup: 'Y9',
+            yearGroup: '',
             seasonPts: 0,
             weeklyPts: 0,
             blitzPts: 0,
@@ -1864,7 +1865,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       const prev = entries[existingIdx];
       const prevYear = prev.yearGroup || '';
       const isPlaceholderUnset = String(prev.slotKey || '').endsWith('::UNSET');
-      const isDifferentYear = Boolean(prevYear && !isPlaceholderUnset && prevYear !== yearGroup);
+      const isDifferentYear = Boolean(yearGroup && prevYear && !isPlaceholderUnset && prevYear !== yearGroup);
 
       // First-Claim Lock: if prev already has a pinHash, reject New Player claims & wrong PINs with plain-English messages
       if (prev.pinHash) {
@@ -1878,6 +1879,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
           };
         }
         if (prev.pinHash !== pinHash) {
+          const yearSuffix = prevYear || yearGroup ? ` (${prevYear || yearGroup})` : '';
           return {
             ok: false,
             alreadyTaken: isDifferentYear,
@@ -1886,7 +1888,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
             takenYear: prevYear,
             error: isDifferentYear
               ? `"${callsign}" is already taken by a scholar in ${prevYear}! Pick a different Historical Callsign — or select ${prevYear} with your 4-digit PIN if that is you.`
-              : `Wrong 4-digit PIN for "${callsign}" (${prevYear || yearGroup}). If this handle belongs to someone else, pick another Historical Callsign — or ask your teacher to unlock the PIN if you forgot it.`,
+              : `Wrong 4-digit PIN for "${callsign}"${yearSuffix}. If this handle belongs to someone else, pick another Historical Callsign — or ask your teacher to unlock the PIN if you forgot it.`,
           };
         }
         // Correct PIN entered in Returning Player login or score sync: preserve their registered Year Group & House
@@ -4354,25 +4356,15 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     if (effectiveAction === 'passport_claim') {
       const rawCallsign = String(parsedPayload.callsign || '').trim();
       const callsign = ALLOWED_JOIN_CALLSIGNS.has(rawCallsign) ? rawCallsign : '';
-      const house = String(parsedPayload.house || '').trim().toLowerCase();
-      const yearGroup = String(parsedPayload.yearGroup || '').trim().toUpperCase();
+      const rawHouse = String(parsedPayload.house || '').trim().toLowerCase();
+      const house = ALLOWED_HOUSES.has(rawHouse) ? rawHouse : '';
+      const rawYear = String(parsedPayload.yearGroup || '').trim().toUpperCase();
+      const yearGroup = ALLOWED_SIEGE_YEARS.has(rawYear) ? rawYear : '';
       const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
 
       if (!callsign) {
         return new Response(
           JSON.stringify({ ok: false, error: 'Please choose an official Historical Callsign from the list.' }),
-          { status: 400, headers: secHeaders },
-        );
-      }
-      if (!ALLOWED_HOUSES.has(house)) {
-        return new Response(
-          JSON.stringify({ ok: false, error: 'Please choose a valid House.' }),
-          { status: 400, headers: secHeaders },
-        );
-      }
-      if (!ALLOWED_SIEGE_YEARS.has(yearGroup)) {
-        return new Response(
-          JSON.stringify({ ok: false, error: 'Please choose a valid Year group (Y6–Y11 or KS2).' }),
           { status: 400, headers: secHeaders },
         );
       }
@@ -4785,13 +4777,15 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     if (effectiveAction === 'study_submit') {
       const rawCallsign = String(parsedPayload.callsign || '').trim();
       const callsign = await resolveAcceptedSubmissionCallsign(rawCallsign);
-      const house = String(parsedPayload.house || '').trim().toLowerCase();
-      const yearGroup = String(parsedPayload.yearGroup || '').trim().toUpperCase();
+      const rawHouse = String(parsedPayload.house || '').trim().toLowerCase();
+      const house = ALLOWED_HOUSES.has(rawHouse) ? rawHouse : '';
+      const rawYear = String(parsedPayload.yearGroup || '').trim().toUpperCase();
+      const yearGroup = ALLOWED_SIEGE_YEARS.has(rawYear) ? rawYear : '';
       const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
       const lessonKey = sanitizeLabel(parsedPayload.lessonKey || '', 72);
       const unitId = sanitizeLabel(parsedPayload.unitId || '', 36);
 
-      if (!callsign || !ALLOWED_HOUSES.has(house) || !ALLOWED_SIEGE_YEARS.has(yearGroup) || !/^\d{4}$/.test(rawPin) || !lessonKey) {
+      if (!callsign || !/^\d{4}$/.test(rawPin) || !lessonKey) {
         return new Response(
           JSON.stringify({ ok: false, error: 'Valid Historical Callsign Passport & lesson key required for Study XP.' }),
           { status: 400, headers: secHeaders },
@@ -4888,13 +4882,15 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     if (effectiveAction === 'reading_submit') {
       const rawCallsign = String(parsedPayload.callsign || '').trim();
       const callsign = await resolveAcceptedSubmissionCallsign(rawCallsign);
-      const house = String(parsedPayload.house || '').trim().toLowerCase();
-      const yearGroup = String(parsedPayload.yearGroup || '').trim().toUpperCase();
+      const rawHouse = String(parsedPayload.house || '').trim().toLowerCase();
+      const house = ALLOWED_HOUSES.has(rawHouse) ? rawHouse : '';
+      const rawYear = String(parsedPayload.yearGroup || '').trim().toUpperCase();
+      const yearGroup = ALLOWED_SIEGE_YEARS.has(rawYear) ? rawYear : '';
       const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
       const storyKey = sanitizeLabel(parsedPayload.storyKey || '', 72);
       const unitId = sanitizeLabel(parsedPayload.unitId || '', 36);
 
-      if (!callsign || !ALLOWED_HOUSES.has(house) || !ALLOWED_SIEGE_YEARS.has(yearGroup) || !/^\d{4}$/.test(rawPin) || !storyKey) {
+      if (!callsign || !/^\d{4}$/.test(rawPin) || !storyKey) {
         return new Response(
           JSON.stringify({ ok: false, error: 'Valid Historical Callsign Passport, 4-digit PIN, and story key required for Reading XP.' }),
           { status: 400, headers: secHeaders },
@@ -4995,8 +4991,10 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     if (effectiveAction === 'quiz_submit') {
       const rawCallsign = String(parsedPayload.callsign || '').trim();
       const callsign = await resolveAcceptedSubmissionCallsign(rawCallsign);
-      const house = String(parsedPayload.house || '').trim().toLowerCase();
-      const yearGroup = String(parsedPayload.yearGroup || '').trim().toUpperCase();
+      const rawHouse = String(parsedPayload.house || '').trim().toLowerCase();
+      const house = ALLOWED_HOUSES.has(rawHouse) ? rawHouse : '';
+      const rawYear = String(parsedPayload.yearGroup || '').trim().toUpperCase();
+      const yearGroup = ALLOWED_SIEGE_YEARS.has(rawYear) ? rawYear : '';
       const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
       const mode = sanitizeLabel(parsedPayload.mode || 'quiz', 24).toLowerCase();
       const accuracy = Math.max(0, Math.min(100, Math.round(Number(parsedPayload.accuracy) || 0)));
@@ -5005,7 +5003,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       const unitId = sanitizeLabel(parsedPayload.unitId || '', 36);
       const sessionId = sanitizeLabel(parsedPayload.sessionId || '', 64);
 
-      if (!callsign || !ALLOWED_HOUSES.has(house) || !ALLOWED_SIEGE_YEARS.has(yearGroup) || !/^\d{4}$/.test(rawPin)) {
+      if (!callsign || !/^\d{4}$/.test(rawPin)) {
         return new Response(
           JSON.stringify({ ok: false, error: 'Valid Historical Callsign Passport & 4-digit PIN required.' }),
           { status: 400, headers: secHeaders },
@@ -5254,8 +5252,9 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       const rawCallsign = String(parsedPayload.callsign || '').trim();
       const callsign = await resolveAcceptedSubmissionCallsign(rawCallsign);
       const rawHouse = String(parsedPayload.house || '').trim().toLowerCase();
-      const house = ALLOWED_HOUSES.has(rawHouse) ? rawHouse : 'victory';
-      const yearGroup = String(parsedPayload.yearGroup || '').trim().toUpperCase();
+      const house = ALLOWED_HOUSES.has(rawHouse) ? rawHouse : '';
+      const rawYear = String(parsedPayload.yearGroup || '').trim().toUpperCase();
+      const yearGroup = ALLOWED_SIEGE_YEARS.has(rawYear) ? rawYear : '';
       const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
       const score = Math.max(0, Math.min(250000, Math.round(Number(parsedPayload.score) || 0)));
       const wave = Math.max(1, Math.min(60, Math.round(Number(parsedPayload.wave) || 1)));
@@ -5265,12 +5264,6 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       if (!callsign) {
         return new Response(
           JSON.stringify({ ok: false, error: 'Please choose an official Historical Callsign from the list.' }),
-          { status: 400, headers: secHeaders },
-        );
-      }
-      if (!ALLOWED_SIEGE_YEARS.has(yearGroup)) {
-        return new Response(
-          JSON.stringify({ ok: false, error: 'Please choose a valid Year group.' }),
           { status: 400, headers: secHeaders },
         );
       }
@@ -5449,8 +5442,9 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       const rawCallsign = String(parsedPayload.callsign || '').trim();
       const callsign = await resolveAcceptedSubmissionCallsign(rawCallsign);
       const rawHouse = String(parsedPayload.house || '').trim().toLowerCase();
-      const house = ALLOWED_HOUSES.has(rawHouse) ? rawHouse : 'victory';
-      const yearGroup = String(parsedPayload.yearGroup || '').trim().toUpperCase();
+      const house = ALLOWED_HOUSES.has(rawHouse) ? rawHouse : '';
+      const rawYear = String(parsedPayload.yearGroup || '').trim().toUpperCase();
+      const yearGroup = ALLOWED_SIEGE_YEARS.has(rawYear) ? rawYear : '';
       const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
       const cardsMastered = Math.max(1, Math.min(40, Math.round(Number(parsedPayload.cardsMastered) || 1)));
       const maxCombo = Math.max(1, Math.min(40, Math.round(Number(parsedPayload.maxCombo) || 1)));
@@ -5466,12 +5460,6 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       if (!callsign) {
         return new Response(
           JSON.stringify({ ok: false, error: 'Please choose an official Historical Callsign from the list.' }),
-          { status: 400, headers: secHeaders },
-        );
-      }
-      if (!ALLOWED_SIEGE_YEARS.has(yearGroup)) {
-        return new Response(
-          JSON.stringify({ ok: false, error: 'Please choose a valid Year group.' }),
           { status: 400, headers: secHeaders },
         );
       }

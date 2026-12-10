@@ -5,6 +5,14 @@
  */
 
 import { state } from './state.js';
+import {
+  loadUnitMuseumState,
+  saveUnitMuseumState,
+  getUnlockedUnitExhibitIds,
+  getUnitCabinetProgress,
+  refreshVisibleMuseumPills,
+} from './engine/museum_archive.js';
+import { getAllExhibitIds, isMuseumExcludedUnit } from './data/unit_relics.js';
 
 const STORAGE_KEY_GAMIFICATION = 'hh_gamification_v1';
 const STORAGE_KEY_LEGACY_STREAK = 'hh_revision_streak_v1';
@@ -906,6 +914,53 @@ export function renderShareableReceiptHTML({
   const freezeNote =
     summary.freezes > 0 ? ` &middot; \uD83E\uDDCA ${summary.freezes}` : '';
 
+  const excludedFromMuseum = isMuseumExcludedUnit(unitId);
+  const unitMuseumProg = !excludedFromMuseum && unitId ? getUnitCabinetProgress(unitId) : null;
+  const allMuseumUnlocked = getUnlockedUnitExhibitIds().length;
+  const allMuseumTotal = Math.max(1, getAllExhibitIds().length);
+
+  const middleStatVal = excludedFromMuseum
+    ? '✓ Saved'
+    : unitMuseumProg?.collection
+      ? `🏛️ ${unitMuseumProg.unlockedCount}/${unitMuseumProg.total}`
+      : `🏛️ ${allMuseumUnlocked}/${allMuseumTotal}`;
+  const middleStatLbl = excludedFromMuseum ? 'Local Progress' : 'Artefacts';
+
+  let museumBoxHtml = '';
+  if (!excludedFromMuseum) {
+    const hasUnitCabinet = Boolean(unitMuseumProg?.collection);
+    const boxTitle = hasUnitCabinet
+      ? `🏛️ ${escapeHtml(unitMuseumProg.collection.title)} Museum`
+      : '🏛️ My Museum Archive';
+    const boxCountLabel = hasUnitCabinet
+      ? `${unitMuseumProg.unlockedCount}/${unitMuseumProg.total} artefacts`
+      : `${allMuseumUnlocked}/${allMuseumTotal} artefacts collected`;
+    const boxPct = hasUnitCabinet
+      ? unitMuseumProg.total > 0
+        ? Math.round((unitMuseumProg.unlockedCount / unitMuseumProg.total) * 100)
+        : 0
+      : Math.round((allMuseumUnlocked / allMuseumTotal) * 100);
+    const safeTargetUnit = hasUnitCabinet
+      ? escapeHtml(unitMuseumProg.collection.unitId).replace(/'/g, "\\'")
+      : 'ALL';
+
+    museumBoxHtml = `
+      <div class="hh-receipt-rank-box">
+        <div class="hh-receipt-rank-row">
+          <span>${boxTitle}</span>
+          <span class="hh-receipt-rank-xp">
+            ${escapeHtml(boxCountLabel)}
+            &middot;
+            <button type="button" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: '${safeTargetUnit}' });" style="border:none;background:none;padding:0;color:#2563eb;font:inherit;font-weight:700;cursor:pointer;text-decoration:underline;">Open Museum &rarr;</button>
+          </span>
+        </div>
+        <div class="hh-receipt-bar-track" role="progressbar" aria-valuenow="${boxPct}" aria-valuemin="0" aria-valuemax="100">
+          <div class="hh-receipt-bar-fill" style="width:${boxPct}%;"></div>
+        </div>
+      </div>
+    `;
+  }
+
   return `
     <div class="hh-receipt-card">
       <div class="hh-receipt-top">
@@ -925,24 +980,16 @@ export function renderShareableReceiptHTML({
           <div class="hh-receipt-stat-lbl">${safeScore}/${safeTotal} Score</div>
         </div>
         <div class="hh-receipt-stat">
-          <div class="hh-receipt-stat-val amber">+${safeXpEarned} XP</div>
-          <div class="hh-receipt-stat-lbl">Earned</div>
+          <div class="hh-receipt-stat-val amber">${middleStatVal}</div>
+          <div class="hh-receipt-stat-lbl">${middleStatLbl}</div>
         </div>
         <div class="hh-receipt-stat">
           <div class="hh-receipt-stat-val flame">\uD83D\uDD25 ${Math.max(1, summary.streak)}d</div>
-          <div class="hh-receipt-stat-lbl">Streak${freezeNote}</div>
+          <div class="hh-receipt-stat-lbl">Study Streak${freezeNote}</div>
         </div>
       </div>
 
-      <div class="hh-receipt-rank-box">
-        <div class="hh-receipt-rank-row">
-          <span><i class="fa-solid fa-shield-halved" style="color:#2563eb;margin-right:5px;"></i>${escapeHtml(summary.rank)}</span>
-          <span class="hh-receipt-rank-xp">${summary.xp}${summary.progressPct < 100 ? ` / ${summary.nextRankXp}` : '+'} XP</span>
-        </div>
-        <div class="hh-receipt-bar-track" role="progressbar" aria-valuenow="${summary.progressPct}" aria-valuemin="0" aria-valuemax="100">
-          <div class="hh-receipt-bar-fill" style="width:${summary.progressPct}%;"></div>
-        </div>
-      </div>
+      ${museumBoxHtml}
 
       <div class="hh-receipt-actions">
         <div class="hh-receipt-btn-row">
@@ -997,6 +1044,7 @@ function buildBackupCodeString() {
     g: sanitizeState(gami),
     w: weak && typeof weak === 'object' ? weak : {},
     l: lastLesson && typeof lastLesson === 'object' ? lastLesson : null,
+    m: loadUnitMuseumState(),
   };
 
   return `${BACKUP_PREFIX}${encodeBase64UrlUtf8(JSON.stringify(payload))}`;
@@ -1057,6 +1105,36 @@ function restoreFromBackupCodeString(rawCode) {
     if (parsed.l && typeof parsed.l === 'object' && parsed.l.unitId) {
       localStorage.setItem(STORAGE_KEY_LAST_LESSON, JSON.stringify(parsed.l));
     }
+
+    if (parsed.m && typeof parsed.m === 'object') {
+      const cleanByUnit = {};
+      if (parsed.m.byUnit && typeof parsed.m.byUnit === 'object') {
+        for (const [uId, st] of Object.entries(parsed.m.byUnit)) {
+          if (!st || typeof st !== 'object' || isMuseumExcludedUnit(uId)) continue;
+          cleanByUnit[uId] = {
+            runs: Math.max(0, Number(st.runs) || 0),
+            cardsAnswered: Math.max(0, Number(st.cardsAnswered) || 0),
+            bestAccuracy: Math.max(0, Math.min(100, Number(st.bestAccuracy) || 0)),
+            bestCombo: Math.max(0, Number(st.bestCombo) || 0),
+            hasPerfectRound: Boolean(st.hasPerfectRound),
+            unlockedIds: Array.isArray(st.unlockedIds)
+              ? Array.from(new Set(st.unlockedIds.map((x) => String(x || '').trim()).filter((id) => /^[a-z0-9_]{3,36}$/.test(id))))
+              : [],
+          };
+        }
+      }
+      const cleanCloudIds = Array.isArray(parsed.m.cloudIds)
+        ? Array.from(
+            new Set(
+              parsed.m.cloudIds
+                .map((x) => String(x || '').trim())
+                .filter((id) => /^[a-z0-9_]{3,36}$/.test(id)),
+            ),
+          ).slice(0, 80)
+        : [];
+      saveUnitMuseumState({ byUnit: cleanByUnit, cloudIds: cleanCloudIds });
+      refreshVisibleMuseumPills();
+    }
   }
 
   return true;
@@ -1073,6 +1151,7 @@ export function openProgressBackupModal() {
   if (existing) existing.remove();
 
   const summary = getGamificationSummary();
+  const museumUnlocked = getUnlockedUnitExhibitIds().length;
   const backupCode = buildBackupCodeString();
 
   const modal = document.createElement('div');
@@ -1087,7 +1166,7 @@ export function openProgressBackupModal() {
           </div>
           <h3 id="hh-bkp-title" style="margin:0;font-size:1.1rem;font-weight:800;">Backup or Move Device</h3>
           <p class="hh-bkp-sub">
-            No login or personal data needed. Copy your private code to move your <strong>${summary.xp} XP</strong>, <strong>${summary.streak}d streak</strong>, pinned courses, and mistake bank to another phone or laptop.
+            No login or personal data needed. Copy your private code to move your <strong>${museumUnlocked} Museum artefacts</strong>, pinned courses, <strong>${summary.streak}d study streak</strong>, and mistake bank to another phone or laptop.
           </p>
         </div>
         <button type="button" id="hh-bkp-close" aria-label="Close backup modal" style="background:rgba(148,163,184,0.18);border:1px solid rgba(148,163,184,0.35);border-radius:50%;width:36px;height:36px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;color:inherit;flex-shrink:0;">

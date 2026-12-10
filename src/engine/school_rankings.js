@@ -237,7 +237,6 @@ export function getYearOptionsForContext(isKs2 = false) {
 }
 
 export function loadUnifiedPupilPassport(isKs2 = false) {
-  const defaultYear = isKs2 ? 'Y6' : 'Y10';
   try {
     const rawPassport = JSON.parse(localStorage.getItem(PASSPORT_STORAGE_KEY) || 'null');
     const rawLegacy = JSON.parse(localStorage.getItem(LEGACY_SIEGE_PROFILE_KEY) || 'null');
@@ -247,8 +246,8 @@ export function loadUnifiedPupilPassport(isKs2 = false) {
     const isPurged = rawCs.toLowerCase() === 'sophie scholl';
     const callsign = !isPurged && MASTER_HISTORICAL_CALLSIGNS.includes(rawCs) ? rawCs : '';
     const legacyCallsign = !isPurged && !callsign && rawCs ? rawCs : '';
-    const house = SIEGE_HOUSES[src.house] ? src.house : 'victory';
-    const yearGroup = ALL_VALID_YEAR_GROUPS.includes(src.yearGroup) ? src.yearGroup : defaultYear;
+    const house = '';
+    const yearGroup = '';
     const claimPin = /^\d{4}$/.test(String(src.claimPin || '')) ? String(src.claimPin) : generateFourDigitPin();
     const stealth = Boolean(src.stealth);
 
@@ -264,8 +263,8 @@ export function loadUnifiedPupilPassport(isKs2 = false) {
     return {
       callsign: '',
       legacyCallsign: '',
-      yearGroup: defaultYear,
-      house: 'victory',
+      yearGroup: '',
+      house: '',
       claimPin: generateFourDigitPin(),
       stealth: false,
     };
@@ -280,8 +279,8 @@ export function getEffectiveBankingCallsign(passport) {
 export function saveUnifiedPupilPassport(passport) {
   const clean = {
     callsign: MASTER_HISTORICAL_CALLSIGNS.includes(passport?.callsign) ? passport.callsign : '',
-    yearGroup: ALL_VALID_YEAR_GROUPS.includes(passport?.yearGroup) ? passport.yearGroup : 'Y10',
-    house: SIEGE_HOUSES[passport?.house] ? passport.house : 'victory',
+    yearGroup: '',
+    house: '',
     claimPin: /^\d{4}$/.test(String(passport?.claimPin || ''))
       ? String(passport.claimPin)
       : generateFourDigitPin(),
@@ -349,8 +348,8 @@ export function writeLocalSchoolBoard(board) {
 export function upsertLocalSchoolMirror({
   callsign = '',
   initials = '',
-  yearGroup = 'Y10',
-  house = 'victory',
+  yearGroup = '',
+  house = '',
   source = 'blitz', // 'blitz' | 'siege' | 'quiz' | 'study' | 'reading' | 'passport'
   grantedPts = 0,
   grantedHousePts = 0,
@@ -368,7 +367,7 @@ export function upsertLocalSchoolMirror({
   }
   const board = readLocalSchoolBoard();
   const entries = Array.isArray(board.entries) ? [...board.entries] : [];
-  const slotKey = callsign ? `cs:${callsign.toLowerCase()}::${yearGroup}` : `in:${initials}::${yearGroup}::${house}`;
+  const slotKey = callsign ? `cs:${callsign.toLowerCase()}` : `in:${initials}`;
   const idx = entries.findIndex((e) => e && e.slotKey === slotKey);
 
   if (idx >= 0) {
@@ -483,8 +482,8 @@ export async function claimPupilPassportOnCloud(
   { mode = 'new', allowFreshDuplicate = false } = {},
 ) {
   const cleanCallsign = MASTER_HISTORICAL_CALLSIGNS.includes(passport?.callsign) ? passport.callsign : '';
-  const cleanYear = ALL_VALID_YEAR_GROUPS.includes(passport?.yearGroup) ? passport.yearGroup : 'Y10';
-  const cleanHouse = SIEGE_HOUSES[passport?.house] ? passport.house : 'victory';
+  const cleanYear = '';
+  const cleanHouse = '';
   const cleanPin = String(passport?.claimPin || '').replace(/\D/g, '');
 
   if (!cleanCallsign) {
@@ -1003,7 +1002,7 @@ export function renderCallsignSelectOptionsHTML(
       `<optgroup label="🔑 Claimed Handles — Select Yours &amp; Enter PIN">${filteredClaimed
         .map(
           (c) =>
-            `<option value="${escapeHtml(c.callsign)}" ${c.callsign === selectedCallsign ? 'selected' : ''}>${escapeHtml(c.callsign)}${c.yearGroup ? ` (${escapeHtml(c.yearGroup)})` : ''}</option>`,
+            `<option value="${escapeHtml(c.callsign)}" ${c.callsign === selectedCallsign ? 'selected' : ''}>${escapeHtml(c.callsign)}</option>`,
         )
         .join('')}</optgroup>`,
     ].join('');
@@ -1176,7 +1175,7 @@ function computeFilteredEntries(board, isKs2, staffOn = false) {
   const actFilter = fullStaff ? rankingsState.activityFilter || 'ALL' : 'ALL';
 
   return sourceList
-    .filter((e) => e && (!isKs2 || ks2AllowedSet.has(e.yearGroup)))
+    .filter((e) => e && (!isKs2 || !e.yearGroup || ks2AllowedSet.has(e.yearGroup)))
     .filter((e) => rankingsState.yearFilter === 'ALL' || e.yearGroup === rankingsState.yearFilter)
     .filter((e) => rankingsState.houseFilter === 'ALL' || (e.house || 'victory') === rankingsState.houseFilter)
     .filter((e) => !q || String(e.callsign || '').toLowerCase().includes(q))
@@ -1328,7 +1327,6 @@ function buildPassportStandingSummaryHtml(board, passport, staffOn) {
             <button type="button" class="wsr-callsign-link" title="Read historical bio for ${escapeHtml(passport.callsign)}" onclick="window.wsrOpenCallsignProfile('${safeMyCallsignAttr}');">${escapeHtml(passport.callsign)}</button>
             ${myTrophyBadge}
             ${buildCallsignQuickSpeakBtnHtml(passport.callsign)}
-            <span class="wsr-year-pill">${escapeHtml(passport.yearGroup)}</span>
           </div>
           <div class="wsr-my-standing-hint">${chaseHint}</div>
           ${mySeason > 0 ? `<div class="wsr-my-effort-line">${effortParts.join(' &bull; ')}</div>` : ''}
@@ -1390,11 +1388,8 @@ function buildPassportStandingSummaryHtml(board, passport, staffOn) {
 }
 
 function buildPassportFormBodyHtml(board, passport, isKs2, { includeStanding = true, staffOn = isStaffActive() } = {}) {
-  const passportYearChoices = isKs2 ? ['Y3', 'Y4', 'Y5', 'Y6'] : ['Y6', 'Y7', 'Y8', 'Y9', 'Y10', 'Y11'];
   const isLoginMode = rankingsState.passportMode === 'login';
   const formCallsign = rankingsState.loginPrefill?.callsign || passport.callsign || '';
-  const formYear = rankingsState.loginPrefill?.yearGroup || passport.yearGroup || passportYearChoices[0];
-  const formHouse = rankingsState.loginPrefill?.house || passport.house || 'victory';
   const formPinValue = isLoginMode ? '' : passport.claimPin;
   const standingHtml = includeStanding ? buildPassportStandingSummaryHtml(board, passport, staffOn) : '';
   const pm = rankingsState.pendingLegacyMatch;
@@ -1438,8 +1433,8 @@ function buildPassportFormBodyHtml(board, passport, isKs2, { includeStanding = t
     <div class="wsr-mode-hint">
       ${
         isLoginMode
-          ? 'Logging in on a new device? Pick your Callsign &amp; Year Group (or tap <strong>Log in</strong> next to your name on the board) and type your 4-digit PIN.'
-          : 'First time? Pick an anonymous Historical Callsign, your Year Group, and a 4-digit PIN you will remember.'
+          ? 'Logging in on a new device? Pick your Callsign (or tap <strong>Log in</strong> next to your name on the board) and type your 4-digit PIN.'
+          : 'First time? Pick an anonymous Historical Callsign and a 4-digit PIN you will remember.'
       }
     </div>
 
@@ -1475,16 +1470,7 @@ function buildPassportFormBodyHtml(board, passport, isKs2, { includeStanding = t
         </div>
         <div id="wsr-login-new-teaser" class="wsr-signup-teaser">${buildSignupTeaserInnerHtml('')}</div>
       </div>
-      <div class="wsr-field">
-        <label for="wsr-inp-year">Year Group</label>
-        <select id="wsr-inp-year">
-          ${passportYearChoices
-            .map((yg) => `<option value="${yg}" ${formYear === yg ? 'selected' : ''}>${yg}</option>`)
-            .join('')}
-        </select>
-      </div>
-      <input type="hidden" id="wsr-inp-house" value="${escapeHtml(formHouse)}" />
-      <div class="wsr-field">
+      <div class="wsr-field wsr-span-full">
         <label for="wsr-inp-pin" title="${isLoginMode ? 'Enter the 4-digit PIN you chose when you first claimed your handle' : 'Pick 4 digits only you know so nobody can pretend to be you!'}">${isLoginMode ? 'Your 4-Digit PIN' : 'My 4-Digit PIN'}</label>
         <input id="wsr-inp-pin" type="text" inputmode="numeric" maxlength="4" pattern="\\d{4}" placeholder="${isLoginMode ? 'Enter 4 digits' : '4829'}" value="${escapeHtml(formPinValue)}" required />
       </div>
@@ -1520,8 +1506,8 @@ function buildPassportFormBodyHtml(board, passport, isKs2, { includeStanding = t
 
 function buildPassportCardHtml(board, passport, isKs2, { includeStanding = false, staffOn = isStaffActive() } = {}) {
   const passportSummaryLabel = passport.callsign
-    ? `${escapeHtml(passport.callsign)} • ${escapeHtml(passport.yearGroup)}${passport.stealth ? ' • 🕵️ Stealth' : ''}`
-    : 'Choose your Anonymous Historical Callsign, Year Group & 4-Digit PIN';
+    ? `${escapeHtml(passport.callsign)}${passport.stealth ? ' • 🕵️ Stealth' : ''}`
+    : 'Choose your Anonymous Historical Callsign & 4-Digit PIN';
 
   return `
     <details class="wsr-passport-box" id="wsr-passport-box" ${rankingsState.passportOpen ? 'open' : ''} ontoggle="window._wsrTogglePassport(this.open);">
@@ -2083,8 +2069,7 @@ function buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium = tr
             const isMe = Boolean(
               passport?.callsign &&
                 e.callsign &&
-                e.callsign.toLowerCase() === passport.callsign.toLowerCase() &&
-                e.yearGroup === passport.yearGroup,
+                e.callsign.toLowerCase() === passport.callsign.toLowerCase(),
             );
             const safeAttr = escapeHtml(rawName).replace(/'/g, "\\'");
             const avatarSize = place === 1 ? 'podium-1' : 'podium-side';
@@ -2148,7 +2133,6 @@ function buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium = tr
                   }
                 </div>
                 <div class="wsr-podium-sub-row">
-                  <span class="wsr-podium-yr">${escapeHtml(e.yearGroup || '—')}</span>
                   ${speakBtn}
                   ${trophyBadge}
                   ${isMe ? '<span class="wsr-me-tag">You</span>' : ''}
@@ -2286,8 +2270,7 @@ function buildResultsRegionHtml(
             const isMe = Boolean(
               passport.callsign &&
                 e.callsign &&
-                e.callsign.toLowerCase() === passport.callsign.toLowerCase() &&
-                e.yearGroup === passport.yearGroup,
+                e.callsign.toLowerCase() === passport.callsign.toLowerCase(),
             );
             const masked = isEntryStealthMasked(e, staffOn);
             const rawHandle = String(e.callsign || 'Historical Scholar');
@@ -2326,7 +2309,7 @@ function buildResultsRegionHtml(
             const speakBtn = !masked && e.callsign ? buildCallsignQuickSpeakBtnHtml(rawHandle) : '';
             const quickLoginBtn =
               !passport?.callsign && !isMe && !masked && e.callsign && rankingsState.pillar !== 'alumni'
-                ? `<button type="button" class="wsr-row-login-btn" title="Log in as ${displayHandle} on this device using your 4-digit PIN" onclick="window.wsrQuickLoginFromRow('${safeHandleAttr}', '${escapeHtml(e.yearGroup || 'Y10')}', '${escapeHtml(e.house || 'victory')}');">Log in</button>`
+                ? `<button type="button" class="wsr-row-login-btn" title="Log in as ${displayHandle} on this device using your 4-digit PIN" onclick="window.wsrQuickLoginFromRow('${safeHandleAttr}', '', '');">Log in</button>`
                 : '';
 
             const metricDisplay =
@@ -2384,7 +2367,6 @@ function buildResultsRegionHtml(
                     }
                   </div>
                   <div class="wsr-rank-meta-line">
-                    <span class="wsr-row-yr">${escapeHtml(e.yearGroup || '—')}</span>
                     ${museumPillHtml}
                     ${buildBreakdownHtml(e, rankingsState.pillar, 3)}
                   </div>
@@ -2524,8 +2506,6 @@ function buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium =
         ${buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium, staffOn, passport })}
       </div>
 
-      ${showPodium ? buildYearGroupLeadersStripHtml(board, isKs2, staffOn, passport) : ''}
-
       <div class="wsr-filter-bar">
         <div class="wsr-seg-group" role="tablist" aria-label="Primary timeframe">
           <button
@@ -2576,19 +2556,6 @@ function buildBoardWorkspaceHtml(board, isKs2, staffOn, passport, { showPodium =
                   rankingsState.pillar === key || (rankingsState.pillar === 'weekly' && key === 'academic');
                 return `<option value="${key}" ${isSel ? 'selected' : ''}>${escapeHtml(mobileShort)}</option>`;
               })
-              .join('')}
-          </select>
-
-          <select
-            id="wsr-year-select"
-            class="wsr-compact-select"
-            aria-label="Filter by Year Group"
-            onchange="window.wsrSetYear(this.value);"
-          >
-            ${yearTabs
-              .map(
-                (yg) => `<option value="${yg}" ${rankingsState.yearFilter === yg ? 'selected' : ''}>${yg === 'ALL' ? 'Years' : yg}</option>`,
-              )
               .join('')}
           </select>
         </div>
@@ -3916,7 +3883,7 @@ if (typeof window !== 'undefined') {
     rankingsState.loginPrefill = null;
     rankingsState.statusMsg = {
       ok: true,
-      text: '🔑 Pick your new Historical Title & Year Group below and enter your 4-digit PIN to sync this device!',
+      text: '🔑 Pick your new Historical Title below and enter your 4-digit PIN to sync this device!',
     };
     if (isModalMounted() && !isPageMounted()) {
       rerenderActiveRankingsSurface();
@@ -3932,17 +3899,17 @@ if (typeof window !== 'undefined') {
     openPassportDialog();
   };
 
-  window.wsrQuickLoginFromRow = function (callsign, yearGroup, house) {
+  window.wsrQuickLoginFromRow = function (callsign, _yearGroup = '', _house = '') {
     rankingsState.passportMode = 'login';
     rankingsState.passportOpen = true;
     rankingsState.loginPrefill = {
       callsign: callsign || '',
-      yearGroup: yearGroup || 'Y10',
-      house: house || 'victory',
+      yearGroup: '',
+      house: '',
     };
     rankingsState.statusMsg = {
       ok: true,
-      text: `🔑 Selected ${callsign} (${yearGroup}) — enter your 4-digit PIN below and press Log In!`,
+      text: `🔑 Selected ${callsign} — enter your 4-digit PIN below and press Log In!`,
     };
     if (isPageMounted() && !isModalMounted()) {
       openPassportDialog();
@@ -4266,18 +4233,6 @@ if (typeof window !== 'undefined') {
       migBox.style.display = isLegacySelected ? '' : 'none';
     }
     if (rankingsState.passportMode !== 'login' || !selectedVal) return;
-    const claimedMap = getClaimedCallsignsMap();
-    const info = claimedMap.get(String(selectedVal).trim().toLowerCase());
-    if (!info) return;
-    const yearEl = document.getElementById('wsr-inp-year');
-    if (yearEl && info.yearGroup) {
-      const hasOption = Array.from(yearEl.options).some((opt) => opt.value === info.yearGroup);
-      if (hasOption) yearEl.value = info.yearGroup;
-    }
-    const houseEl = document.getElementById('wsr-inp-house');
-    if (houseEl && info.house && SIEGE_HOUSES[info.house]) {
-      houseEl.value = info.house;
-    }
   };
 
   window.wsrFilterCallsignSelect = function (query, targetSelectId = 'wsr-inp-callsign') {
@@ -4541,6 +4496,7 @@ if (typeof window !== 'undefined') {
       rerenderActiveRankingsSurface();
       return;
     }
+
     const res = await claimPupilPassportOnCloud(
       {
         callsign: pm.newCallsign,
@@ -4580,8 +4536,8 @@ if (typeof window !== 'undefined') {
 
   window.wsrSaveAndLockPassport = async function () {
     const callsign = document.getElementById('wsr-inp-callsign')?.value || '';
-    const yearGroup = document.getElementById('wsr-inp-year')?.value || 'Y10';
-    let house = document.getElementById('wsr-inp-house')?.value || 'victory';
+    const yearGroup = '';
+    const house = '';
     const claimPin = (document.getElementById('wsr-inp-pin')?.value || '').replace(/\D/g, '');
     const wasLoginMode = rankingsState.passportMode === 'login';
     const startStealth = Boolean(document.getElementById('wsr-inp-stealth')?.checked);
@@ -4673,16 +4629,6 @@ if (typeof window !== 'undefined') {
       return;
     }
 
-    // In Returning Player login mode, automatically inherit their existing House from the board if present
-    if (wasLoginMode && rankingsState.board && Array.isArray(rankingsState.board.entries)) {
-      const existing = rankingsState.board.entries.find(
-        (e) => e && e.callsign && e.callsign.toLowerCase() === callsign.toLowerCase() && e.yearGroup === yearGroup,
-      );
-      if (existing && existing.house && SIEGE_HOUSES[existing.house]) {
-        house = existing.house;
-      }
-    }
-
     const btn = document.getElementById('wsr-btn-lock');
     if (btn) {
       btn.disabled = true;
@@ -4694,7 +4640,6 @@ if (typeof window !== 'undefined') {
       { mode: wasLoginMode ? 'login' : 'new' },
     );
     if (res.ok) {
-      const finalYear = res.passport?.yearGroup || yearGroup;
       rankingsState.loginPrefill = null;
       rankingsState.board = res.board || rankingsState.board;
       if (typeof window.hhFlushPendingStudyXp === 'function') {
@@ -4705,8 +4650,8 @@ if (typeof window !== 'undefined') {
       rankingsState.statusMsg = {
         ok: true,
         text: wasLoginMode
-          ? `✅ Logged in as ${callsign} (${finalYear})${bonusNote}! Your points & handle are now live on this device.`
-          : `✅ Saved & PIN-Locked${bonusNote}! Remember your 4-digit PIN (${claimPin}) — your Quizzes, Read-Alouds, Arcade, Blitz, Siege & Chess scores now bank automatically.`,
+          ? `✅ Logged in as ${callsign}${bonusNote}! Your handle is now live on this device.`
+          : `✅ Saved & PIN-Locked${bonusNote}! Remember your 4-digit PIN (${claimPin}) — your progress now syncs automatically.`,
       };
     } else {
       if (res.board) rankingsState.board = res.board;
