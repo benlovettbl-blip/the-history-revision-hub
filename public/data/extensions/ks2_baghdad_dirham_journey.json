@@ -1,0 +1,84 @@
+{
+  "slug": "ks2_baghdad_dirham_journey",
+  "unitId": "ks2_early_islamic_baghdad",
+  "lessonIndex": 3,
+  "keyStage": "KS2",
+  "keyStageLabel": "Key Stage 2 History Detective",
+  "kickerLabel": "History Detective Sheet",
+  "hookLabel": "01 • The Travelling Coin Mystery",
+  "format": "ks2_postcard_magnifier",
+  "badge": "History Detective • c. AD 774–950",
+  "readingMinutes": 4,
+  "title": "History Detective: How Did a Baghdad Coin End Up in Anglo-Saxon & Viking Britain?",
+  "subtitle": "Tap four clues on King Offa’s mysterious gold coin and Viking silver dirhams linking the River Tigris to York!",
+  "mysteryHook": "Over 1,200 years ago, there were no planes or trains linking Iraq and England. Yet archaeologists dug up shimmering silver coins from Baghdad inside Viking graves near York—and even found a gold coin stamped with Arabic writing for Anglo-Saxon King Offa of Mercia! Tap four spots to trace how far Baghdad’s trade travelled.",
+  "tabletExcerpt": {
+    "eyebrow": "Inspect the Gold Coin Clue",
+    "heading": "King Offa’s Gold Dinar (c. AD 774, British Museum)",
+    "quote": "Front & Back Arabic Legend copied from Caliph al-Mansur’s Baghdad gold dinar—with “OFFA REX” (King Offa) stamped right across the middle!",
+    "caption": "An Anglo-Saxon goldsmith copied a Baghdad coin so closely that Arabic words sit upside-down beside Offa’s Latin name!"
+  },
+  "spotsEyebrow": "Tap All 4 Trade Route Clues",
+  "spotsHeading": "Collect All 4 Silk Road & Viking Trade Stamps",
+  "spotsHelperNote": "Click each clue box below to stamp it and trace how silver and gold linked Baghdad to Britain!",
+  "printSpotsHeading": "Four Trade Clues Linking Baghdad to Britain (AD 774–950)",
+  "magnifierSpots": [
+    {
+      "title": "Pure, Trusted Baghdad Silver",
+      "teaser": "Why did Viking traders love Abbasid silver dirhams?",
+      "discovery": "Baghdad caliphs struck dirhams from super-pure silver mines. Vikings trusted their weight so much that they chopped coins up as ‘hacksilver’ to buy furs, amber, and swords!"
+    },
+    {
+      "title": "The Russian River Highway",
+      "teaser": "How did Baghdad coins sail north without crossing the Atlantic?",
+      "discovery": "Merchants carried dirhams from Iraq across the Caspian Sea, then Viking longships sailed up the Volga and Dnieper rivers to Sweden and across the sea to Jorvik (York)!"
+    },
+    {
+      "title": "Offa’s Upside-Down Arabic Mistake",
+      "teaser": "Could Anglo-Saxon coin makers read Arabic?",
+      "discovery": "Probably not! Offa’s goldsmith copied an AD 774 Baghdad dinar upside-down next to ‘OFFA REX’—proving Baghdad’s gold was the most respected trading coin from the Middle East to Europe."
+    },
+    {
+      "title": "Paper ‘Sakk’ Cheques Too!",
+      "teaser": "What did traders use when silver sacks got too heavy?",
+      "discovery": "Baghdad bankers invented paper payment slips called a sakk so merchants could cash money safely in distant cities—giving English our modern word ‘cheque’!"
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "One-Tap Detective Pick",
+    "heading": "What Does One Coin Teach Us About AD 900?",
+    "question": "After stamping all four clues, which idea surprises you most about Baghdad and early Britain?",
+    "options": [
+      {
+        "label": "The World Was Already Connected",
+        "summary": "Silk, spices, silver dirhams, and gold coins linked Iraq, Sweden, and Anglo-Saxon England.",
+        "insight": "Spot on! AD 900 wasn’t isolated villages—caravans, dhows, and river longships stitched continents together."
+      },
+      {
+        "label": "Baghdad Set the World’s Gold Standard",
+        "summary": "Even an English king copied Abbasid Arabic coins because Mediterranean traders trusted them.",
+        "insight": "King Offa’s gold dinar proves merchants from Mercia to Rome recognised Baghdad’s money!"
+      },
+      {
+        "label": "Tiny Metal Clues Beat Empty Maps",
+        "summary": "One coin hoard near York proves trade links even where written travel diaries didn’t survive.",
+        "insight": "Real History Detectives use coins like GPS trackers showing exactly where people travelled and traded."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Gold Dinar of King Offa (British Museum CM 1913,1213.1)",
+      "archiveOrMuseum": "The British Museum, London",
+      "note": "See the real eighth-century gold coin carrying both Arabic script and ‘OFFA REX’.",
+      "url": "https://www.britishmuseum.org/"
+    },
+    {
+      "title": "JORVIK Viking Centre — Silver Dirham Hoards",
+      "archiveOrMuseum": "York (Jorvik)",
+      "note": "Explore Abbasid silver coins and cowrie shells found in Viking York’s Coppergate digs.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in British Museum Offa gold dinar (CM 1913,1213.1) and Yorkshire Abbasid dirham hoards"
+}

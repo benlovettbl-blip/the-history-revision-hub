@@ -58,7 +58,7 @@ function renderRedPenCensorDialog(data, { escHtml, renderSectionHead }) {
             </div>
             <span class="hh-w2-counter" data-w2-redpen-counter="1">Claims Checked: 0 / ${claims.length}</span>
           </div>
-          <p class="hh-w2-helper-note">Click each published claim below to strike it with a red pen and open Gareth Jones’s secret 1933 diary beside Soviet records.</p>
+          <p class="hh-w2-helper-note">${escHtml(data.paperMeta?.helperNote || 'Click each published claim below to strike it with a red pen and open Gareth Jones’s secret 1933 diary beside Soviet records.')}</p>
           <div class="hh-w2-claim-stack">
             ${claims
               .map(
@@ -70,8 +70,8 @@ function renderRedPenCensorDialog(data, { escHtml, renderSectionHead }) {
                     <span class="hh-w2-claim-cta"><i class="fa-solid fa-pen" aria-hidden="true"></i> Fact-Check</span>
                   </button>
                   <div class="hh-w2-rebuttal" hidden>
-                    <p><strong>Gareth Jones’s 1933 Notebook:</strong> ${escHtml(c.jonesEvidence || '')}</p>
-                    ${c.archiveProof ? `<p><strong>Soviet Archive Proof:</strong> ${escHtml(c.archiveProof)}</p>` : ''}
+                    <p><strong>${escHtml(data.paperMeta?.evidenceLabel || 'Gareth Jones’s 1933 Notebook')}:</strong> ${escHtml(c.jonesEvidence || '')}</p>
+                    ${c.archiveProof ? `<p><strong>${escHtml(data.paperMeta?.archiveProofLabel || 'Soviet Archive Proof')}:</strong> ${escHtml(c.archiveProof)}</p>` : ''}
                   </div>
                 </div>
               `,
@@ -86,7 +86,7 @@ function renderRedPenCensorDialog(data, { escHtml, renderSectionHead }) {
   if (exportData) {
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-w2-export-heading">
-        ${renderSectionHead('03', 'Corroborating the Numbers', exportData.heading || 'Why Did Moscow Hide the Famine?', 'hh-w2-export-heading')}
+        ${renderSectionHead('03', exportData.eyebrow || 'Corroborating the Numbers', exportData.heading || 'Why Did Moscow Hide the Famine?', 'hh-w2-export-heading')}
         <article class="hh-ext-debate-card is-synthesis">
           <div class="hh-ext-debate-prose">
             ${(exportData.paragraphs || []).map((p) => `<p>${escHtml(p)}</p>`).join('')}
@@ -146,7 +146,7 @@ function renderSourceMicroscopeDialog(data, { escHtml, renderSectionHead }) {
   if (myths.length > 0) {
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-w2-myth-heading">
-        ${renderSectionHead('03', 'Click to Flip Tudor Myths', data.mythsHeading || 'Test Three Common Ideas Against the Tudor Record', 'hh-w2-myth-heading')}
+        ${renderSectionHead('03', data.mythsEyebrow || 'Click to Flip Tudor Myths', data.mythsHeading || 'Test Three Common Ideas Against the Tudor Record', 'hh-w2-myth-heading')}
         <div class="hh-ext-three-col">
           ${myths
             .map(
@@ -158,7 +158,7 @@ function renderSourceMicroscopeDialog(data, { escHtml, renderSectionHead }) {
                   <span class="hh-w2-tap-cue"><i class="fa-solid fa-rotate" aria-hidden="true"></i> Click to test the archive</span>
                 </div>
                 <div class="hh-w2-flip-face is-back" hidden>
-                  <span class="hh-ext-clue-badge">Tudor Record</span>
+                  <span class="hh-ext-clue-badge">${escHtml(data.mythBackBadge || 'Tudor Record')}</span>
                   <p>${escHtml(m.reality || '')}</p>
                   <span class="hh-w2-tap-cue"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Show myth again</span>
                 </div>
@@ -182,9 +182,9 @@ function renderCuratorTrayDialog(data, { escHtml, renderSectionHead }) {
   if (items.length > 0) {
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-w2-curator-heading">
-        ${renderSectionHead('02', 'Memorial Museum Display', data.trayHeading || `Choose ${maxPick} Objects From the Milk Can`, 'hh-w2-curator-heading')}
+        ${renderSectionHead('02', data.trayEyebrow || 'Memorial Museum Display', data.trayHeading || `Choose ${maxPick} Objects From the Milk Can`, 'hh-w2-curator-heading')}
         <div class="hh-w2-tray-bar">
-          <p class="hh-w2-helper-note" style="margin:0;">Select ${maxPick} real items recovered beneath 68 Nowolipki Street to explain how Warsaw families preserved their voices.</p>
+          <p class="hh-w2-helper-note" style="margin:0;">${escHtml(data.trayHelperNote || `Select ${maxPick} real items recovered beneath 68 Nowolipki Street to explain how Warsaw families preserved their voices.`)}</p>
           <span class="hh-w2-counter is-solemn" data-w2-curator-counter="1">Case Selection: 0 / ${maxPick}</span>
         </div>
         <div class="hh-w2-artifact-grid">
@@ -209,7 +209,7 @@ function renderCuratorTrayDialog(data, { escHtml, renderSectionHead }) {
         ${
           data.graberTestament
             ? `<div class="hh-w2-graber-quote" data-w2-curator-reveal="1" hidden>
-                <div class="hh-ext-hook-label">August 1942 • Buried Beside the Milk Can</div>
+                <div class="hh-ext-hook-label">${escHtml(data.graberTestament.eyebrow || 'August 1942 • Buried Beside the Milk Can')}</div>
                 <blockquote>&ldquo;${escHtml(data.graberTestament.quote || '')}&rdquo;</blockquote>
                 <p>${escHtml(data.graberTestament.attribution || '')}</p>
               </div>`
@@ -238,7 +238,7 @@ function renderAlibiCrossExamDialog(data, { escHtml, renderSectionHead }) {
   if (qs.length > 0) {
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-w2-alibi-heading">
-        ${renderSectionHead('02', 'Put Darius I on the Witness Stand', data.crossExamHeading || 'Click Each Prosecution Question to Test Darius’s Alibi', 'hh-w2-alibi-heading')}
+        ${renderSectionHead('02', data.crossExamEyebrow || 'Put Darius I on the Witness Stand', data.crossExamHeading || 'Click Each Prosecution Question to Test Darius’s Alibi', 'hh-w2-alibi-heading')}
         <div class="hh-w2-claim-stack">
           ${qs
             .map(
@@ -251,11 +251,11 @@ function renderAlibiCrossExamDialog(data, { escHtml, renderSectionHead }) {
                 </button>
                 <div class="hh-w2-alibi-split" hidden>
                   <div class="hh-w2-alibi-col is-alibi">
-                    <span class="hh-ext-role-pill">Darius’s Cliff Alibi (Bisitun)</span>
+                    <span class="hh-ext-role-pill">${escHtml(data.alibiColLabel || 'Darius’s Cliff Alibi (Bisitun)')}</span>
                     <p>${escHtml(q.dariusClaim || '')}</p>
                   </div>
                   <div class="hh-w2-alibi-col is-clash">
-                    <span class="hh-ext-role-pill">Archival Contradiction</span>
+                    <span class="hh-ext-role-pill">${escHtml(data.contradictionColLabel || 'Archival Contradiction')}</span>
                     <p>${escHtml(q.contradiction || '')}</p>
                   </div>
                 </div>
@@ -271,11 +271,11 @@ function renderAlibiCrossExamDialog(data, { escHtml, renderSectionHead }) {
   if (data.juryScale) {
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-w2-jury-heading">
-        ${renderSectionHead('03', 'Weigh the Evidence', data.juryScale.heading || 'Slide to Record Your Jury Reading', 'hh-w2-jury-heading')}
+        ${renderSectionHead('03', data.juryScale.eyebrow || 'Weigh the Evidence', data.juryScale.heading || 'Slide to Record Your Jury Reading', 'hh-w2-jury-heading')}
         <div class="hh-w2-jury-box">
           <div class="hh-w2-jury-ends">
-            <span>1 = True Royal Avenger</span>
-            <span>5 = Propagandist Usurper</span>
+            <span>${escHtml(data.juryScale.leftLabel || '1 = True Royal Avenger')}</span>
+            <span>${escHtml(data.juryScale.rightLabel || '5 = Propagandist Usurper')}</span>
           </div>
           <input type="range" class="hh-w2-jury-slider" min="1" max="5" step="1" value="3" data-w2-jury="1" aria-label="Jury verdict scale from 1 to 5" />
           <div class="hh-w2-jury-readout" data-w2-jury-readout="1" aria-live="polite">${escHtml(labels[2] || '')}</div>
@@ -294,9 +294,9 @@ function renderCounterfactualLabDialog(data, { escHtml, renderSectionHead }) {
   if (switches.length > 0) {
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-w2-switch-heading">
-        ${renderSectionHead('02', 'Interactive Strategy Switchboard', data.switchHeading || 'Flip Any Pillar OFF to Test What Held the 381-Day Boycott Together', 'hh-w2-switch-heading')}
+        ${renderSectionHead('02', data.switchEyebrow || 'Interactive Strategy Switchboard', data.switchHeading || 'Flip Any Pillar OFF to Test What Held the 381-Day Boycott Together', 'hh-w2-switch-heading')}
         <div class="hh-w2-tray-bar">
-          <p class="hh-w2-helper-note" style="margin:0;">Every switch starts ON (what really happened in 1955–56). Click a switch to remove it and test the historical risk.</p>
+          <p class="hh-w2-helper-note" style="margin:0;">${escHtml(data.switchHelperNote || 'Every switch starts ON (what really happened in 1955–56). Click a switch to remove it and test the historical risk.')}</p>
           <span class="hh-w2-counter" data-w2-resilience="1">Active Pillars: ${switches.length} / ${switches.length}</span>
         </div>
         <div class="hh-ext-two-col">
@@ -336,7 +336,7 @@ function renderInnovationFlipDialog(data, { escHtml, renderSectionHead }) {
   if (cards.length > 0) {
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-w2-inno-heading">
-        ${renderSectionHead('02', 'Click Each Card to Reveal the Solution', data.flipHeading || 'Three Moments When WWI Surgery Needed Artists', 'hh-w2-inno-heading')}
+        ${renderSectionHead('02', data.flipEyebrow || 'Click Each Card to Reveal the Solution', data.flipHeading || 'Three Moments When WWI Surgery Needed Artists', 'hh-w2-inno-heading')}
         <div class="hh-ext-three-col">
           ${cards
             .map(
@@ -346,7 +346,7 @@ function renderInnovationFlipDialog(data, { escHtml, renderSectionHead }) {
                   <span class="hh-ext-clue-badge">${escHtml(c.badge || `Case ${i + 1}`)}</span>
                   <h3>${escHtml(c.problemTitle || '')}</h3>
                   <p>${escHtml(c.problemDetail || '')}</p>
-                  <span class="hh-w2-tap-cue"><i class="fa-solid fa-rotate" aria-hidden="true"></i> Click to see the 1917 breakthrough</span>
+                  <span class="hh-w2-tap-cue"><i class="fa-solid fa-rotate" aria-hidden="true"></i> ${escHtml(data.flipTapCue || 'Click to see the 1917 breakthrough')}</span>
                 </div>
                 <div class="hh-w2-flip-face is-back" hidden>
                   <span class="hh-ext-role-pill">${escHtml(c.innovator || 'Breakthrough')}</span>
@@ -375,9 +375,9 @@ function renderOutlierDetectiveDialog(data, { escHtml, renderSectionHead }) {
     let globalIdx = 0;
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-w2-outlier-heading">
-        ${renderSectionHead('02', 'Click Every Clue Token', data.outlierHeading || 'Solve the Two Anomalies That Nearly Broke Snow’s Map', 'hh-w2-outlier-heading')}
+        ${renderSectionHead('02', data.outlierEyebrow || 'Click Every Clue Token', data.outlierHeading || 'Solve the Two Anomalies That Nearly Broke Snow’s Map', 'hh-w2-outlier-heading')}
         <div class="hh-w2-tray-bar">
-          <p class="hh-w2-helper-note" style="margin:0;">Tap all ${totalClues} evidence tokens below to see why two strange 1854 cases actually proved Snow’s water theory.</p>
+          <p class="hh-w2-helper-note" style="margin:0;">${escHtml(data.outlierHelperNote || `Tap all ${totalClues} evidence tokens below to see why two strange 1854 cases actually proved Snow’s water theory.`)}</p>
           <span class="hh-w2-counter" data-w2-clue-counter="1">Clues Uncovered: 0 / ${totalClues}</span>
         </div>
         <div class="hh-ext-two-col">
@@ -432,7 +432,7 @@ function renderKs2PostcardMagnifierDialog(data, { escHtml, renderSectionHead }) 
   if (data.tabletExcerpt) {
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-w2-ks2-tab-heading">
-        ${renderSectionHead('02', 'Read the Wooden Letter', data.tabletExcerpt.heading || 'Claudia Severa’s Party Invitation (c. AD 100)', 'hh-w2-ks2-tab-heading')}
+        ${renderSectionHead('02', data.tabletExcerpt.eyebrow || 'Read the Wooden Letter', data.tabletExcerpt.heading || 'Claudia Severa’s Party Invitation (c. AD 100)', 'hh-w2-ks2-tab-heading')}
         <div class="hh-w2-ks2-tablet">
           <blockquote class="hh-w2-ks2-quote">&ldquo;${escHtml(data.tabletExcerpt.quote || '')}&rdquo;</blockquote>
           ${data.tabletExcerpt.caption ? `<p class="hh-w2-ks2-cap">${escHtml(data.tabletExcerpt.caption)}</p>` : ''}
@@ -444,9 +444,9 @@ function renderKs2PostcardMagnifierDialog(data, { escHtml, renderSectionHead }) 
   if (spots.length > 0) {
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-w2-ks2-spots-heading">
-        ${renderSectionHead('03', 'Tap All 4 Detective Spots', data.spotsHeading || 'Collect All 4 History Detective Stamps', 'hh-w2-ks2-spots-heading')}
+        ${renderSectionHead('03', data.spotsEyebrow || 'Tap All 4 Detective Spots', data.spotsHeading || 'Collect All 4 History Detective Stamps', 'hh-w2-ks2-spots-heading')}
         <div class="hh-w2-tray-bar">
-          <p class="hh-w2-helper-note" style="margin:0;">Click each clue box to stamp it and see what life was really like on Hadrian’s Wall!</p>
+          <p class="hh-w2-helper-note" style="margin:0;">${escHtml(data.spotsHelperNote || 'Click each clue box to stamp it and see what life was really like on Hadrian’s Wall!')}</p>
           <span class="hh-w2-counter is-ks2" data-w2-stamp-counter="1">Stamps: 0 / ${spots.length}</span>
         </div>
         <div class="hh-ext-quad-grid">
@@ -553,16 +553,16 @@ export function renderWave2BodyPrintHTML(data, { escHtml }) {
     const exp = data.exportContext;
     return `
       <section class="p-sec">
-        <h2 class="sec-title">1933 Press Claims Tested Against Gareth Jones’s Diary</h2>
+        <h2 class="sec-title">${escHtml(data.paperMeta?.printHeading || '1933 Press Claims Tested Against Gareth Jones’s Diary')}</h2>
         <table class="p-table">
-          <thead><tr><th>Published Claim (${escHtml(data.paperMeta?.publication || 'NYT')})</th><th>Gareth Jones’s 1933 Notebook &amp; Soviet Records</th></tr></thead>
+          <thead><tr><th>${escHtml(data.paperMeta?.printClaimCol || `Published Claim (${data.paperMeta?.publication || 'NYT'})`)}</th><th>${escHtml(data.paperMeta?.printEvidenceCol || 'Gareth Jones’s 1933 Notebook & Soviet Records')}</th></tr></thead>
           <tbody>
             ${claims
               .map(
                 (c) => `
                 <tr>
                   <td><span class="p-strike">&ldquo;${escHtml(c.publishedClaim || '')}&rdquo;</span></td>
-                  <td>${escHtml(c.jonesEvidence || '')}${c.archiveProof ? ` <strong>Proof:</strong> ${escHtml(c.archiveProof)}` : ''}</td>
+                  <td>${escHtml(c.jonesEvidence || '')}${c.archiveProof ? ` <strong>${escHtml(data.paperMeta?.printProofLabel || 'Proof')}:</strong> ${escHtml(c.archiveProof)}` : ''}</td>
                 </tr>
               `,
               )
@@ -587,7 +587,7 @@ export function renderWave2BodyPrintHTML(data, { escHtml }) {
     const myths = Array.isArray(data.mythFlipCards) ? data.mythFlipCards.slice(0, 3) : [];
     return `
       <section class="p-sec">
-        <h2 class="sec-title">The 1511 Petition Under the Microscope — ${escHtml(doc?.archiveRef || '')}</h2>
+        <h2 class="sec-title">${escHtml(doc?.printHeading || 'The 1511 Petition Under the Microscope')} — ${escHtml(doc?.archiveRef || '')}</h2>
         ${doc?.introText ? `<article class="p-box" style="margin-bottom:1.8mm;"><p class="p-quote" style="margin-bottom:0 !important;">${escHtml(doc.introText)}</p></article>` : ''}
         <div class="grid-2">
           ${hotspots
@@ -613,7 +613,7 @@ export function renderWave2BodyPrintHTML(data, { escHtml }) {
               (m) => `
               <article class="p-box">
                 <div class="p-box-head"><span class="p-tag">Myth Tested</span><h3>&ldquo;${escHtml(m.myth || '')}&rdquo;</h3></div>
-                <p><strong>Record:</strong> ${escHtml(m.reality || '')}</p>
+                <p><strong>${escHtml(data.mythBackBadge || 'Record')}:</strong> ${escHtml(m.reality || '')}</p>
               </article>
             `,
             )
@@ -627,7 +627,7 @@ export function renderWave2BodyPrintHTML(data, { escHtml }) {
     const items = Array.isArray(data.curatorItems) ? data.curatorItems.slice(0, 6) : [];
     return `
       <section class="p-sec">
-        <h2 class="sec-title">Six Items From the Milk Can — Tick 3 for a Museum Display</h2>
+        <h2 class="sec-title">${escHtml(data.printTrayHeading || 'Six Items From the Milk Can — Tick 3 for a Museum Display')}</h2>
         <div class="grid-3">
           ${items
             .map(
@@ -660,11 +660,22 @@ export function renderWave2BodyPrintHTML(data, { escHtml }) {
 
   if (fmt === 'alibi_crossexam') {
     const qs = Array.isArray(data.crossExamQuestions) ? data.crossExamQuestions.slice(0, 4) : [];
+    const printJuryLabels = Array.isArray(data.juryScale?.printLabels)
+      ? data.juryScale.printLabels
+      : Array.isArray(data.juryScale?.labels)
+        ? data.juryScale.labels
+        : [
+            '1 Rightful Restorer',
+            '2 Mostly Honest',
+            '3 Unproven',
+            '4 Suspicious Coup',
+            '5 Cliff Propaganda',
+          ];
     return `
       <section class="p-sec">
-        <h2 class="sec-title">Prosecution Cross-Examination of Darius I’s Bisitun Alibi</h2>
+        <h2 class="sec-title">${escHtml(data.printCrossExamHeading || 'Prosecution Cross-Examination of Darius I’s Bisitun Alibi')}</h2>
         <table class="p-table">
-          <thead><tr><th style="width:24%;">Prosecution Question</th><th style="width:38%;">Darius’s Cliff Alibi</th><th style="width:38%;">Archival Contradiction</th></tr></thead>
+          <thead><tr><th style="width:24%;">Prosecution Question</th><th style="width:38%;">${escHtml(data.alibiColLabel || 'Darius’s Cliff Alibi')}</th><th style="width:38%;">${escHtml(data.contradictionColLabel || 'Archival Contradiction')}</th></tr></thead>
           <tbody>
             ${qs
               .map(
@@ -683,13 +694,9 @@ export function renderWave2BodyPrintHTML(data, { escHtml }) {
       ${
         data.juryScale
           ? `<section class="p-sec">
-              <h2 class="sec-title">Circle Your Jury Rating of 522 BC</h2>
+              <h2 class="sec-title">${escHtml(data.juryScale.printHeading || 'Circle Your Jury Rating of 522 BC')}</h2>
               <div class="p-jury-scale">
-                <span>&#9744; 1 Rightful Restorer</span>
-                <span>&#9744; 2 Mostly Honest</span>
-                <span>&#9744; 3 Unproven</span>
-                <span>&#9744; 4 Suspicious Coup</span>
-                <span>&#9744; 5 Cliff Propaganda</span>
+                ${printJuryLabels.map((lbl) => `<span>&#9744; ${escHtml(lbl)}</span>`).join('')}
               </div>
             </section>`
           : ''
@@ -701,7 +708,7 @@ export function renderWave2BodyPrintHTML(data, { escHtml }) {
     const switches = Array.isArray(data.strategySwitches) ? data.strategySwitches.slice(0, 4) : [];
     return `
       <section class="p-sec">
-        <h2 class="sec-title">Montgomery 1955–56 — Testing Four Boycott Pillars</h2>
+        <h2 class="sec-title">${escHtml(data.printSwitchHeading || 'Montgomery 1955–56 — Testing Four Boycott Pillars')}</h2>
         <div class="grid-2">
           ${switches
             .map(
@@ -726,9 +733,9 @@ export function renderWave2BodyPrintHTML(data, { escHtml }) {
     const cards = Array.isArray(data.flipCards) ? data.flipCards.slice(0, 3) : [];
     return `
       <section class="p-sec">
-        <h2 class="sec-title">1917 Battlefield Problems &amp; Medical-Art Solutions</h2>
+        <h2 class="sec-title">${escHtml(data.printFlipHeading || '1917 Battlefield Problems & Medical-Art Solutions')}</h2>
         <table class="p-table">
-          <thead><tr><th style="width:45%;">1917 Battlefield Problem</th><th style="width:55%;">Medical-Art Breakthrough</th></tr></thead>
+          <thead><tr><th style="width:45%;">${escHtml(data.printProblemCol || '1917 Battlefield Problem')}</th><th style="width:55%;">${escHtml(data.printSolutionCol || 'Medical-Art Breakthrough')}</th></tr></thead>
           <tbody>
             ${cards
               .map(
@@ -750,7 +757,7 @@ export function renderWave2BodyPrintHTML(data, { escHtml }) {
     const mysteries = Array.isArray(data.outlierMysteries) ? data.outlierMysteries.slice(0, 2) : [];
     return `
       <section class="p-sec">
-        <h2 class="sec-title">Two Anomalies That Tested John Snow’s Map (1854)</h2>
+        <h2 class="sec-title">${escHtml(data.printOutlierHeading || 'Two Anomalies That Tested John Snow’s Map (1854)')}</h2>
         <div class="grid-2">
           ${mysteries
             .map(
@@ -791,7 +798,7 @@ export function renderWave2BodyPrintHTML(data, { escHtml }) {
           : ''
       }
       <section class="p-sec">
-        <h2 class="sec-title">Four History Detective Clues From Hadrian’s Wall</h2>
+        <h2 class="sec-title">${escHtml(data.printSpotsHeading || 'Four History Detective Clues From Hadrian’s Wall')}</h2>
         <div class="grid-2">
           ${spots
             .map(

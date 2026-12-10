@@ -1,0 +1,107 @@
+{
+  "slug": "magna_carta_myth_vs_barons",
+  "unitId": "medieval_england",
+  "lessonIndex": 3,
+  "keyStage": "KS3",
+  "format": "historiography_debate",
+  "badge": "Historiography Debate • 1215–1225",
+  "readingMinutes": 5,
+  "title": "Human Rights Charter or Baronial Cash Grab? Testing Magna Carta (1215)",
+  "subtitle": "Did King John seal a timeless charter of freedom for ordinary people at Runnymede, or a ten-week peace treaty written for angry feudal lords?",
+  "mysteryHook": "Modern speeches call the 1215 Magna Carta the birth of human rights and trial by jury. Yet Pope Innocent III cancelled it after just ten weeks, most of its 63 clauses protected rich barons’ castles and inheritance fees, and the unfree peasants who worked England’s fields got almost nothing from Runnymede.",
+  "debateSections": [
+    {
+      "roleLabel": "The Myth of Liberty",
+      "tone": "traditional",
+      "heading": "Clauses 39 & 40 and the Rule of Law (17th-Century Onwards)",
+      "paragraphs": [
+        "Later lawyers like Sir Edward Coke in the 1600s turned Magna Carta into a shield for parliamentary liberty. They highlighted Clause 39—promising no free man could be imprisoned without lawful judgement—and Clause 40: “To no one will we sell, to no one will we deny or delay right or justice.”",
+        "Because those Latin lines placed even the King beneath the law, later generations in Britain and America celebrated 15 June 1215 as the foundation stone of modern constitutional rights."
+      ]
+    },
+    {
+      "roleLabel": "The Medieval Reality",
+      "tone": "challenge",
+      "heading": "Feudal Tax Relief for Barons, Not Serfs (Holt & Carpenter)",
+      "paragraphs": [
+        "Medievalists like Sir James Holt and David Carpenter remind us that 1215 was a desperate peace treaty between warring elites, not a democratic bill of rights. Most clauses fixed baronial reliefs, blocked Jewish debt interest when heirs were minors, and protected barons’ hunting and fish weirs.",
+        "Crucially, Clause 39 applied only to ‘free men’ (liberi homines). Roughly half of England’s rural population were unfree villeins bound to their lord’s manor court, untouched by royal guarantees."
+      ]
+    },
+    {
+      "roleLabel": "Why Historians Still Argue",
+      "tone": "synthesis",
+      "heading": "How a Failed 1215 Treaty Became Law in 1225",
+      "paragraphs": [
+        "If 1215 failed into civil war within ten weeks, why did Magna Carta survive at all? Historians stress William Marshal’s clever reissues in 1216, 1217, and Henry III’s permanent 1225 Charter in return for a national tax.",
+        "Even though barons wrote Magna Carta to protect their own pockets in 1215, locking the King beneath written law created a principle that later centuries expanded to cover every citizen."
+      ]
+    }
+  ],
+  "primaryClues": [
+    {
+      "label": "Clue 1",
+      "title": "Clause 39 & Clause 40 (Runnymede Text)",
+      "date": "15 June 1215",
+      "sourceAttribution": "British Library Cotton MS Augustus II.106 (Magna Carta)",
+      "quoteOrSummary": "Clause 39: “No free man shall be seized or imprisoned, or stripped of his rights or possessions... except by the lawful judgement of his equals or by the law of the land.” Clause 40: “To no one will we sell, to no one will we deny or delay right or justice.”",
+      "whyItMatters": "Only ‘free men’ held this legal protection in 1215, excluding unfree peasant villeins—yet the wording itself later inspired universal rights.",
+      "rightsTier": "Public Domain medieval manuscript"
+    },
+    {
+      "label": "Clue 2",
+      "title": "Clause 2 & Clause 10 (Baronial Money Clauses)",
+      "date": "15 June 1215",
+      "sourceAttribution": "Magna Carta, Clauses 2 & 10 (1215)",
+      "quoteOrSummary": "Clause 2 capped the inheritance fee (‘relief’) an earl or baron’s heir paid the king at £100, while Clauses 10–11 halted interest payments on debts owed to Jewish moneylenders or the Crown while an heir was underage.",
+      "whyItMatters": "Shows barons’ sharpest anger in 1215 focused on their own family pockets and royal taxes rather than peasant freedom.",
+      "rightsTier": "Public Domain medieval manuscript"
+    },
+    {
+      "label": "Clue 3",
+      "title": "Pope Innocent III’s Bull of Annulment",
+      "date": "24 August 1215",
+      "sourceAttribution": "Etsi Karissimus (British Library Cotton MS Cleopatra E I)",
+      "quoteOrSummary": "Ten weeks after Runnymede, Pope Innocent III declared Magna Carta “null and void of all validity for ever,” calling it a shameful treaty extracted by force that stripped King John of lawful royal authority.",
+      "whyItMatters": "Proves the 1215 charter collapsed almost immediately; only William Marshal and Henry III’s 1225 reissue made it lasting English law.",
+      "rightsTier": "Public Domain papal bull"
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "What Was Magna Carta Really Worth in 1215?",
+    "question": "How should a fair historian describe Magna Carta without falling into modern myth?",
+    "options": [
+      {
+        "label": "Self-Interested Baronial Treaty First",
+        "summary": "It served rich lords’ taxes and excluded villeins, collapsing into civil war within ten weeks.",
+        "insight": "Reading Clauses 2 and 10 alongside the August 1215 annulment keeps our feet firmly in the medieval feudal world."
+      },
+      {
+        "label": "Accidental Seed of Rule of Law",
+        "summary": "Barons wrote it for themselves, yet putting the King beneath written law outlasted 1215.",
+        "insight": "Reissued voluntarily in 1225, Clause 39’s wording gave later generations a legal tool no monarch could erase."
+      },
+      {
+        "label": "Two Different Charters: 1215 vs 1225",
+        "summary": "1215 was a failed rebellion deal; 1225 was the real statute that shaped English law.",
+        "insight": "Distinguishing King John’s 1215 treaty from young Henry III’s 1225 charter clears up centuries of confusion."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Lincoln & Salisbury Magna Carta Manuscripts (1215)",
+      "archiveOrMuseum": "British Library / Lincoln Cathedral / Salisbury Cathedral",
+      "note": "Four original 1215 Latin engrossments survive—two at the British Library, one at Lincoln, and one at Salisbury.",
+      "url": ""
+    },
+    {
+      "title": "UK Parliament — Magna Carta 1215 & 1225",
+      "archiveOrMuseum": "UK Parliament Living Heritage",
+      "note": "See how Clauses 39 and 40 of the 1297 confirmation still remain on the UK statute book today.",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/"
+    }
+  ],
+  "provenanceNote": "Grounded in the 1215 Runnymede text, Pope Innocent III’s 1215 annulment, and J. C. Holt / David Carpenter scholarship"
+}

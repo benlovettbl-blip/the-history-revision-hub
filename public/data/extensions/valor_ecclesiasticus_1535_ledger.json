@@ -1,0 +1,118 @@
+{
+  "slug": "valor_ecclesiasticus_1535_ledger",
+  "unitId": "henry_viii_ministers",
+  "lessonIndex": 10,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Extension • Edexcel Paper 2B",
+  "format": "archival_ledger",
+  "badge": "Archival Ledger Audit • 1535–36",
+  "readingMinutes": 5,
+  "title": "Counting Wealth vs Smearing Monks: Cromwell’s Two 1535 Surveys",
+  "subtitle": "Comparing the calm tax books of the Valor Ecclesiasticus against Richard Layton and Thomas Legh’s rushed scandal sheets.",
+  "mysteryHook": "In 1535, Thomas Cromwell sent out two completely different teams across England’s monasteries. One quietly valued every abbey’s farms and rents at over £160,000 a year in the Valor Ecclesiasticus. Months later, lawyers Richard Layton and Thomas Legh galloped through hundreds of houses in weeks, filling the Compendium Compertorum with lurid tales of fake relics and lazy abbots—just in time for Parliament’s March 1536 vote.",
+  "ledgerExtract": {
+    "eyebrow": "Tudor Survey Comparison",
+    "heading": "Inside Cromwell’s Two Monastic Ledgers (1535–1536)",
+    "documentTitle": "Valor Ecclesiasticus (1535) vs Compendium Compertorum (1535–36)",
+    "archiveRef": "The National Archives (E 344 Valor & SP 1 State Papers)",
+    "helperNote": "Click any row below to compare Cromwell’s careful financial ledger against his commissioners’ scandal dossiers.",
+    "columns": ["Survey Record", "Speed & Method", "What Clerks Recorded", "Hidden Political Use"],
+    "rows": [
+      [
+        "Valor Ecclesiasticus (Jan–Summer 1535)",
+        "Local gentry & clergy panels took months to audit farms and rents",
+        "Total monastic income > £160,000/yr; deducted mandatory alms to the poor",
+        "Showed Henry VIII exactly which rich abbeys could fill Crown coffers"
+      ],
+      [
+        "Compendium Compertorum (Autumn 1535–Feb 1536)",
+        "Layton & Legh visited up to 2 houses a day across northern/southern shires",
+        "Listed broken vows, bogus relics (Virgin’s milk), and monks wanting release",
+        "Gave MPs moral shock to pass the March 1536 First Dissolution Act"
+      ],
+      [
+        "1536 Act Preamble & Pensions",
+        "Parliamentary statute drafted by Cromwell’s clerks in March 1536",
+        "Condemned ‘little’ houses (<£200/yr) while praising ‘great and solemn’ abbeys",
+        "Split opposition: scared small priories while calming rich abbots in the Lords"
+      ]
+    ],
+    "caption": "Historians compare the Valor’s solid tax figures against the rushed Compendium Compertorum to judge whether morality or money drove the Dissolution.",
+    "rowInsights": [
+      {
+        "person": "Valor Ecclesiasticus (1535)",
+        "beyondTheInk": "The Valor proved many small nunneries and northern abbeys ran genuine alms-houses, schools, and traveller hospitality—details Cromwell’s later propaganda conveniently ignored."
+      },
+      {
+        "person": "Compendium Compertorum (1535–36)",
+        "beyondTheInk": "Dr Thomas Legh and Richard Layton rode at breakneck speed, relying heavily on gossip from disgruntled junior monks rather than fair cross-examination."
+      },
+      {
+        "person": "March 1536 Divide-and-Rule Act",
+        "beyondTheInk": "By flattering rich mitred abbots inside the House of Lords in 1536, Cromwell isolated houses under £200—only to force the ‘great and solemn’ abbeys to surrender in 1537–40."
+      }
+    ]
+  },
+  "profilesEyebrow": "Voices From the Visitation",
+  "profilesHeading": "Commissioner vs Monastic Witness (1535–1539)",
+  "aftermathLabel": "After 1536",
+  "parallelProfiles": [
+    {
+      "badge": "Cromwell’s Visitor",
+      "name": "Dr Richard Layton",
+      "origin": "Royal Visitation Commissioner (1535–1536)",
+      "paragraphs": [
+        "Sending breathless letters straight to Cromwell, Layton boasted of exposing wooden relics and worldly monks from Kent to Yorkshire. At Maiden Bradley, he gleefully mailed Cromwell a carved girdle and relics to mock Catholic devotion.",
+        "Modern historians like G. W. Bernard and Diarmaid MacCulloch note that Layton knew his master wanted scandalous ammunition ready before Parliament met in February 1536."
+      ],
+      "aftermathTag": "Rewarded by Cromwell with church deaneries while abbey roofs were stripped of lead."
+    },
+    {
+      "badge": "Local Nunnery Record",
+      "name": "Lacock & Syon’s Sisterhoods",
+      "origin": "English Nuns Facing Closure (1536–1540)",
+      "paragraphs": [
+        "Even Cromwell’s own commissioners had to admit houses like Syon and Lacock Abbey lived devout, orderly lives educating gentry daughters and feeding local poor families.",
+        "Yet when closure came in 1539, Lacock’s nuns were barred from becoming parish priests and left on tiny £2–£4 pensions while courtier William Sharington bought the abbey for £783."
+      ],
+      "aftermathTag": "Two thousand nuns lost their lifelong homes, community infirmaries, and parish alms."
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "Did Reform or Revenue Drive the 1535 Surveys?",
+    "question": "What do the Valor Ecclesiasticus and Compendium Compertorum prove when read side by side?",
+    "options": [
+      {
+        "label": "Money First, Moral Spin Second",
+        "summary": "The £160,000 Valor came first; rushed scandal sheets simply justified seizing monastic land in Parliament.",
+        "insight": "Comparing the calm 1535 tax audit with Layton’s breathless letters shows finance drove policy while scandal persuaded reluctant MPs."
+      },
+      {
+        "label": "Real Flaws Exploited for Profit",
+        "summary": "Some abbeys held doubtful relics and slack discipline, yet Cromwell punished good houses alongside weak ones.",
+        "insight": "If moral reform had been Henry VIII’s true aim, exemplary houses like Lacock would have been reformed rather than sold for £783."
+      },
+      {
+        "label": "Divide-and-Rule Tactics Worked",
+        "summary": "Praising rich abbots in 1536 kept the House of Lords quiet until the 1536 Pilgrimage gave Henry an excuse for 1539.",
+        "insight": "Linking the 1536 Act’s flattery to the 1537–40 ‘voluntary’ surrenders reveals Cromwell’s step-by-step political strategy."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Lacock Abbey (National Trust, Wiltshire)",
+      "archiveOrMuseum": "National Trust",
+      "note": "See how Sir William Sharington converted medieval abbey cloisters into a Tudor manor house after 1539.",
+      "url": "https://www.nationaltrust.org.uk/"
+    },
+    {
+      "title": "The National Archives — Dissolution of the Monasteries (State Papers)",
+      "archiveOrMuseum": "The National Archives (Kew)",
+      "note": "Explore surviving letters from Richard Layton and Thomas Legh to Thomas Cromwell.",
+      "url": "https://www.nationalarchives.gov.uk/"
+    }
+  ],
+  "provenanceNote": "Grounded in TNA Valor Ecclesiasticus (1535), State Papers (SP 1), and Diarmaid MacCulloch / G. W. Bernard scholarship"
+}

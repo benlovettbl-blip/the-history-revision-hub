@@ -1,0 +1,107 @@
+{
+  "slug": "cleopatra_rome_vs_egypt_debate",
+  "unitId": "ocr_cleopatra",
+  "lessonIndex": 3,
+  "keyStage": "GCSE",
+  "format": "historiography_debate",
+  "badge": "OCR J198 Scholarship • 69–30 BC",
+  "readingMinutes": 6,
+  "title": "Roman Monster or Egyptian Pharaoh? Weighing Cleopatra’s Own Evidence",
+  "subtitle": "How Cleopatra’s silver coins, Isis titles, and Dendera stone reliefs challenge hostile Roman poetry and Plutarch’s biography.",
+  "mysteryHook": "Roman poets like Horace called Cleopatra a “deadly monster” drunk on Egyptian luxury, and later writers reduced her to a manipulative seductress. Yet Cleopatra spoke nine languages, rebuilt Egypt’s treasury during drought, and stamped her own stern portrait on silver coins—forcing ancient historians to choose between Roman victor propaganda and Egyptian archaeology.",
+  "debateSections": [
+    {
+      "roleLabel": "The Augustan Roman View",
+      "tone": "traditional",
+      "heading": "Virgil, Horace & Plutarch’s Seductress (30 BC–AD 120)",
+      "paragraphs": [
+        "Octavian defeated Mark Antony and Cleopatra by turning a Roman civil war into a foreign crusade against an Eastern queen. Poets Virgil, Horace, and Propertius painted Cleopatra as an unhinged, power-hungry seductress who wanted to rule Rome with barking Egyptian gods.",
+        "Even Plutarch—writing a century later—admired her wit and nine languages, yet still framed her politics around glamorous romance rather than statecraft."
+      ]
+    },
+    {
+      "roleLabel": "The Archaeological Challenge",
+      "tone": "challenge",
+      "heading": "Coins, Dendera Reliefs & Modern Scholarship (Beard & Tyldesley)",
+      "paragraphs": [
+        "Modern historians such as Joyce Tyldesley and Mary Beard strip away Octavian’s propaganda by putting Cleopatra’s own material evidence first. Silver tetradrachms from Ascalon show a stern ruler with a prominent hooked Ptolemaic nose and royal diadem—projecting royal bloodline, not Hollywood glamour.",
+        "Meanwhile, on the south wall of the Temple of Hathor at Dendera, Cleopatra stands behind young Caesarion in traditional pharaonic regalia as Nea Isis, binding Greek Alexandria to native Upper Egypt."
+      ]
+    },
+    {
+      "roleLabel": "Why Historians Still Argue",
+      "tone": "synthesis",
+      "heading": "Can We Ever Hear Cleopatra Without Rome’s Megaphone?",
+      "paragraphs": [
+        "Because almost no private letters or Egyptian court chronicles by Cleopatra survive, historians must still read Plutarch and Cassius Dio carefully—testing every Roman anecdote against coin hoards, royal decrees, and temple inscriptions.",
+        "Comparing Ascalon and Cyprus coins with Dendera proves Cleopatra switched skilfully between Hellenistic king-image and Egyptian divine motherhood to keep an independent Egypt alive beside expanding Rome."
+      ]
+    }
+  ],
+  "primaryClues": [
+    {
+      "label": "Clue 1",
+      "title": "Ascalon Silver Tetradrachm Portrait",
+      "date": "c. 50–38 BC",
+      "sourceAttribution": "British Museum (OCR Prescribed Source • Silver Tetradrachm)",
+      "quoteOrSummary": "Cleopatra’s Ascalon coin shows her wearing the broad royal Greek diadem and melon hairstyle, engraved with a sharp jaw and her father Ptolemy XII Auletes’s unmistakable hooked nose.",
+      "whyItMatters": "Cleopatra deliberately chose hereditary Ptolemaic authority over idealised beauty to command mercenary troops and Levantine allies.",
+      "rightsTier": "Prescribed museum object summary"
+    },
+    {
+      "label": "Clue 2",
+      "title": "South Wall Relief, Temple of Hathor at Dendera",
+      "date": "c. 44–30 BC",
+      "sourceAttribution": "Temple of Hathor, Dendera (OCR Prescribed Source)",
+      "quoteOrSummary": "Carved in Egyptian temple style, Cleopatra appears behind her son Ptolemy XV Caesarion wearing Isis-Hathor’s cow-horns and sun-disc while shaking the sacred sistrum rattle before Egyptian gods.",
+      "whyItMatters": "Directly contradicts Roman claims that Ptolemies ignored native Egyptian religion; Cleopatra spoke Egyptian and funded major Upper Egyptian temples.",
+      "rightsTier": "Archaeological monument summary"
+    },
+    {
+      "label": "Clue 3",
+      "title": "Horace’s Victory Ode (Odes 1.37)",
+      "date": "c. 30 BC",
+      "sourceAttribution": "Horace, Odes 1.37 (OCR Prescribed Literary Source)",
+      "quoteOrSummary": "Written in Octavian’s Rome just after Actium, Horace calls Cleopatra a “fatale monstrum” (deadly monster) plotting Rome’s ruin with “diseased men”—yet concedes she met death “without trembling” rather than walk in Roman chains.",
+      "whyItMatters": "Shows Octavian’s propaganda turned a rival monarch into an exotic Eastern threat—yet even hostile poetry respected her royal suicide.",
+      "rightsTier": "Public Domain classical translation"
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "OCR J198 Source Evaluation",
+    "heading": "Which Evidence Reveals the Real Cleopatra Best?",
+    "question": "For an OCR Paper 2 essay, how should we balance hostile Roman texts against Egyptian archaeology?",
+    "options": [
+      {
+        "label": "Lead With Cleopatra’s Own Coins & Temples",
+        "summary": "Ascalon coins and Dendera reliefs show how Cleopatra wanted subjects to see her—without Roman spin.",
+        "insight": "Unlike Roman poems written after 31 BC, contemporary coins and temple walls are direct primary broadcasts from Cleopatra’s own reign."
+      },
+      {
+        "label": "Expose Roman Political Purpose First",
+        "summary": "Horace and Plutarch wrote under or after Augustus, turning a war over Roman power into a tale of Eastern seduction.",
+        "insight": "Spotting Octavian’s wartime smear explains why Cleopatra’s strategic navy and grain wealth vanished behind romantic myths."
+      },
+      {
+        "label": "Track Her Dual Persona Across Audiences",
+        "summary": "Greek diadems at Ascalon and Isis horns at Dendera prove she tailored power expertly to two cultures.",
+        "insight": "Pairing Greek-speaking coinage with Egyptian pharaonic reliefs reveals sharp political calculation rather than simple vanity."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "British Museum — Silver Coins of Cleopatra VII",
+      "archiveOrMuseum": "The British Museum (Department of Coins & Medals)",
+      "note": "Compare Cleopatra’s Ascalon portrait coins against Mark Antony’s 32 BC denarius naming her ‘Queen of Kings’.",
+      "url": "https://www.britishmuseum.org/"
+    },
+    {
+      "title": "Joyce Tyldesley, Cleopatra: Last Queen of Egypt (2008)",
+      "archiveOrMuseum": "Basic Books / Profile Books",
+      "note": "Examines Cleopatra through Egyptian temple inscriptions, papyri, and archaeology rather than Roman gossip.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in OCR J198 prescribed sources (Ascalon coin, Dendera relief, Horace Odes 1.37) and Mary Beard / Joyce Tyldesley scholarship"
+}

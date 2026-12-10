@@ -1,0 +1,97 @@
+{
+  "slug": "ks2_maya_lidar_mystery",
+  "unitId": "ks2_maya_civilisation",
+  "lessonIndex": 5,
+  "keyStage": "KS2",
+  "keyStageLabel": "Key Stage 2 History Detective",
+  "kickerLabel": "History Detective Sheet",
+  "hookLabel": "01 • The Hidden Jungle Mystery",
+  "format": "ks2_detective",
+  "badge": "History Detective • AD 900–Today",
+  "readingMinutes": 4,
+  "title": "History Detective: How Laser Planes Uncovered 60,000 Hidden Maya Homes",
+  "subtitle": "Old explorers thought the Maya simply vanished into thin air around AD 900—until forest lasers and living Maya scholars rewrote the story!",
+  "mysteryHook": "For over a century, books showed empty moss-covered pyramids in Guatemala and asked why the Maya disappeared around AD 900. Then in 2018, archaeologists flew planes firing gentle LiDAR laser pulses beneath the dense rainforest leaves—and discovered over 60,000 hidden stone houses, terraces, and raised roads!",
+  "cluesEyebrow": "Four Rainforest & Living Maya Clues",
+  "cluesHeading": "Four Clues That Busted the ‘Vanished Maya’ Myth",
+  "cluesHelperNote": "Tap each clue card below to discover what lasers, lake mud, and living Maya families reveal!",
+  "cluesCounterLabel": "Clues Checked",
+  "printCluesHeading": "Four Clues Solving the AD 900 Maya Mystery",
+  "clueCards": [
+    {
+      "clueNum": "Clue 1",
+      "originTag": "2018 Petén LiDAR Survey",
+      "title": "60,000 Hidden Structures Under Trees",
+      "whatWasFound": "Airborne LiDAR lasers bounced past tree canopies to map stone house mounds, canals, defensive walls, and raised white causeways linking cities.",
+      "detectiveHint": "Millions of Maya farmers lived across busy ‘garden cities’—jungle leaves simply hid their stone foundations for centuries!"
+    },
+    {
+      "clueNum": "Clue 2",
+      "originTag": "Lake-Bed Snail Shells",
+      "title": "Multi-Year Drought & Soil Erosion",
+      "whatWasFound": "Scientists checked tiny shells in ancient lake mud and saw long droughts between AD 800 and 950 after hills were cleared for firewood.",
+      "detectiveHint": "When water reservoirs dried up and kings kept fighting wars, southern families walked away from failing royal cities."
+    },
+    {
+      "clueNum": "Clue 3",
+      "originTag": "Yucatán & Tulum (AD 950–1520)",
+      "title": "Thriving Northern Cities & Sea Canoes",
+      "whatWasFound": "After southern plazas quietened, northern cities like Chichén Itzá and coastal Tulum boomed with sea salt and cacao trade for 600 more years!",
+      "detectiveHint": "People moved house and changed rulers—they did NOT vanish off the Earth!"
+    },
+    {
+      "clueNum": "Clue 4",
+      "originTag": "Guatemala & Mexico Today",
+      "title": "Seven Million Living Maya People",
+      "whatWasFound": "Today, over seven million Maya people speak more than thirty Mayan languages, weave traditional huipil blouses, and help decode ancient stone glyphs.",
+      "detectiveHint": "Never talk about Maya people only in the past tense—Maya culture is alive and thriving right now!"
+    }
+  ],
+  "tickChecklist": {
+    "eyebrow": "Crack the Mystery",
+    "heading": "Tick Every True Answer About AD 900 and Today",
+    "items": [
+      "Southern kings fell after drought, soil loss, and war—not one mystery curse.",
+      "LiDAR lasers revealed busy farming suburbs hidden beneath green jungle trees.",
+      "Northern Maya cities like Tulum and Chichén Itzá thrived for centuries after AD 900.",
+      "Over 7 million Maya people live across Mexico and Central America today."
+    ]
+  },
+  "stancePrompt": {
+    "eyebrow": "One-Tap Detective Pick",
+    "heading": "How Should We Explain AD 900?",
+    "question": "Tap the big detective answer that explains the Maya story best!",
+    "options": [
+      {
+        "label": "Cities Changed, People Survived",
+        "summary": "Southern royal courts collapsed around AD 900, yet northern cities thrived and 7 million Maya live today.",
+        "insight": "Separating the fall of southern kings from the survival of the Maya people busts one of history’s biggest myths!"
+      },
+      {
+        "label": "Three Linked Causes Hit Together",
+        "summary": "Severe drought, cleared hillsides, and rival wars stacked up until farmers left southern plazas.",
+        "insight": "Great multi-causal thinking! Historians test lake mud, stone carvings, and LiDAR maps together."
+      },
+      {
+        "label": "New Tech Uncovers Hidden Stories",
+        "summary": "2018 LiDAR laser planes revealed 60,000 buried homes without chopping down a single rainforest tree.",
+        "insight": "Science and archaeology work hand in hand to protect living forests while finding hidden cities."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Maya Jade, Pottery & Casts Collection",
+      "archiveOrMuseum": "The British Museum, London",
+      "note": "Explore stone lintels from Yaxchilán and learn how modern Maya epigraphers read glyph carvings.",
+      "url": "https://www.britishmuseum.org/"
+    },
+    {
+      "title": "PACUNAM Petén LiDAR Archaeological Survey",
+      "archiveOrMuseum": "Guatemala / National Geographic (2018)",
+      "note": "See how laser mapping revealed linked causeways, reservoirs, and terraces under Guatemala’s canopy.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in 2018 Petén LiDAR findings, lake-core paleoclimate records, and living Mayan scholarship"
+}

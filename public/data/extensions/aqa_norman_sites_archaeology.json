@@ -1,0 +1,102 @@
+{
+  "slug": "aqa_norman_sites_archaeology",
+  "unitId": "aqa_norman_england",
+  "lessonIndex": 12,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Historic Environment • AQA 8145/2B",
+  "format": "object_biography",
+  "badge": "Historic Environment Lab • 2027–2029",
+  "readingMinutes": 5,
+  "title": "Reading Norman Stones vs Chroniclers: AQA’s 2027–2029 Specified Sites",
+  "subtitle": "How to interrogate Senlac Ridge (2027), The White Tower (2028), and Castle Acre Priory (2029) without falling into the Paper 2B ‘tour-guide trap’.",
+  "mysteryHook": "Medieval monks wrote dramatic chronicles praising Duke William or mourning crushed English towns—yet physical Norman monuments reveal secrets chroniclers never wrote down. Whether you sit Paper 2B on Battle of Hastings (2027), The White Tower (2028), or Castle Acre Priory (2029), reading landscape and stone alongside texts unlocks Level 4 marks.",
+  "objectProfile": {
+    "museumRef": "AQA 8145/2B Historic Environment (2027–2029 Rotation)",
+    "date": "c. 1066–c. 1100",
+    "medium": "Ridge terrain, 4.6m Caen-trimmed keep & Barnack stone cloister",
+    "provenanceTrail": "Senlac Ridge (Sussex) • Tower Hill (London) • River Nar Valley (Norfolk)"
+  },
+  "anatomyEyebrow": "Reading Physical Evidence Like an Archaeologist",
+  "anatomyHeading": "Four Analytical Lenses Across AQA’s Three Norman Sites",
+  "anatomyHelperNote": "Click each hotspot below to uncover how stones, soil, and layout answer AQA Paper 2B Q4.",
+  "anatomyCounterLabel": "Site Clues",
+  "anatomyCallouts": [
+    {
+      "code": "2027 • Hastings",
+      "label": "Senlac Slope & Abbey High Altar",
+      "detail": "Senlac’s steep 750-metre ridge explains why Norman cavalry struggled uphill all morning—yet Battle Abbey’s high altar sits right over Harold’s death crest, built as William’s physical penance for bloodshed."
+    },
+    {
+      "code": "2028 • White Tower",
+      "label": "Caen Limestone & Roman Wall Corner",
+      "detail": "Placed over London’s south-east Roman wall corner by Bishop Gundulf (c. 1078), pale imported Normandy Caen stone projected continental wealth while 4.6-metre thick walls guarded Thames shipping."
+    },
+    {
+      "code": "2028 • Interior Plan",
+      "label": "First-Floor Entry & St John’s Chapel",
+      "detail": "Climbing to a removable first-floor timber stair shows siege paranoia—yet inside, St John’s Chapel’s smooth barrel vault proved William and Rufus ruled as God-anointed sacred kings."
+    },
+    {
+      "code": "2029 • Castle Acre",
+      "label": "Cluniac Stonework Half a Mile From Castle",
+      "detail": "Moving monks from William de Warenne’s cramped bailey to a sheltered River Nar meadow—dressed in Barnack chevron arches and piped reredorters—proves Cluniac reform needed peaceful isolation AND baronial wealth."
+    }
+  ],
+  "clashEyebrow": "Two Ways to Read a Monument",
+  "clashHeading": "Why Tour-Guide Lists Lose Marks — and Site Argument Wins",
+  "knowledgeClash": [
+    {
+      "roleLabel": "Low-Mark Habit",
+      "heading": "The ‘Tour-Guide Trap’ (Level 1–2)",
+      "paragraphs": [
+        "Describing a castle keep’s height, spiral stairs, or priory dormitories without linking them to Norman politics earns only basic credit on Paper 2B Question 4.",
+        "Examiners already know what the building looks like—they test why its builders spent silver, chose that exact ground, and changed local lives."
+      ]
+    },
+    {
+      "roleLabel": "Grade 8/9 Method",
+      "heading": "Testing One Factor Against Two Others (Level 4)",
+      "paragraphs": [
+        "Use physical features as proof inside an argument: e.g., Caen stone and St John’s Chapel prove the White Tower blended military intimidation with religious legitimacy and royal display.",
+        "Always weigh the named factor in the question against two rival factors (such as strategy, finance, or reform) for a balanced 16-mark verdict."
+      ]
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "AQA Paper 2B Q4 Strategy",
+    "heading": "Which Single Rule Raises Paper 2B Q4 Marks Fastest?",
+    "question": "When evaluating your 2027, 2028, or 2029 Specified Site, which move unlocks top-band historical argument?",
+    "options": [
+      {
+        "label": "Pair Physical Proof With Wider Norman Rule",
+        "summary": "Explain what a ridge slope, thick keep wall, or Cluniac cloister proves about control, wealth, or faith.",
+        "insight": "Linking one sharp architectural detail directly to royal authority, feudal finance, or monastic reform escapes the tour-guide trap immediately."
+      },
+      {
+        "label": "Test Chroniclers Against Landscape",
+        "summary": "Check monk chroniclers like Orderic Vitalis or William of Poitiers against actual terrain and stonework.",
+        "insight": "Remembering Norman writers flattered Duke William helps you weigh heroic battle tales against Senlac Ridge’s real geography."
+      },
+      {
+        "label": "Balance Stated Factor Against Alternatives",
+        "summary": "Even if the question asks about military power, test economic, religious, and status motives too.",
+        "insight": "All three Norman sites served multiple functions at once—military security, baronial status, and religious legitimacy."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "1066 Battle of Hastings, Abbey & Battlefield",
+      "archiveOrMuseum": "English Heritage (East Sussex)",
+      "note": "Explore Senlac Ridge topography and the abbey high altar spot.",
+      "url": "https://www.english-heritage.org.uk/"
+    },
+    {
+      "title": "The White Tower & Castle Acre Priory",
+      "archiveOrMuseum": "Historic Royal Palaces / English Heritage",
+      "note": "Inspect Romanesque chapel arches at Tower Hill and Cluniac chevron carvings in Norfolk.",
+      "url": "https://www.hrp.org.uk/tower-of-london/"
+    }
+  ],
+  "provenanceNote": "Grounded in AQA 8145/2B Specified Sites (2027 Hastings, 2028 White Tower, 2029 Castle Acre) and Norman archaeology"
+}

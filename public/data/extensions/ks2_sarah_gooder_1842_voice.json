@@ -1,0 +1,84 @@
+{
+  "slug": "ks2_sarah_gooder_1842_voice",
+  "unitId": "ks2_victorian_britain",
+  "lessonIndex": 1,
+  "keyStage": "KS2",
+  "keyStageLabel": "Key Stage 2 History Detective",
+  "kickerLabel": "History Detective Sheet",
+  "hookLabel": "01 • The Real Child’s Voice",
+  "format": "ks2_postcard_magnifier",
+  "badge": "History Detective • May 1842",
+  "readingMinutes": 4,
+  "title": "History Detective: Meet Sarah Gooder, the Eight-Year-Old Who Changed Victorian Law",
+  "subtitle": "Tap four clues inside an 1842 coal-mine interview to hear how real children’s words shocked Britain’s Parliament!",
+  "mysteryHook": "Most Victorian laws were written by rich adult men in Westminster. Yet in 1842, Parliament read a printed report filled with the actual spoken words of eight-year-old coal-mine ‘trapper’ Sarah Gooder from Yorkshire. Tap four clues in Sarah’s real 1842 testimony to see why her voice shocked the country!",
+  "tabletExcerpt": {
+    "eyebrow": "Read Sarah’s Real 1842 Words",
+    "heading": "1842 Children’s Employment Commission (Testimony of Sarah Gooder, Age 8)",
+    "quote": "I’m a trapper in the Gauber pit. I have to trap without a light, and I’m scared. I go at four and sometimes half past three in the morning, and come out at five and half past... I don’t like being in the pit. I am very sleepy when I go sometimes in the morning.",
+    "caption": "Recorded word-for-word by government inspectors at Gauber coal pit, Yorkshire, and printed for MPs in May 1842."
+  },
+  "spotsEyebrow": "Tap All 4 Testimony Clues",
+  "spotsHeading": "Collect All 4 Victorian Detective Stamps",
+  "spotsHelperNote": "Click each clue box below to stamp what Sarah’s own words prove about Victorian child labour!",
+  "printSpotsHeading": "Four Clues Inside Sarah Gooder’s 1842 Testimony",
+  "magnifierSpots": [
+    {
+      "title": "Four O’Clock in the Dark",
+      "teaser": "How long was an eight-year-old’s working day?",
+      "discovery": "Sarah walked to the mine at 3:30 or 4:00 a.m. and climbed out at 5:30 p.m.—over twelve exhausting hours underground in pitch-black air tunnels!"
+    },
+    {
+      "title": "Scared Without a Candle",
+      "teaser": "Why did inspectors ask if trappers got lights?",
+      "discovery": "Mine owners saved money on candles! Children sat alone in total blackness pulling trapdoor ropes unless a friendly hurrier shared a tiny lamp flame passing by."
+    },
+    {
+      "title": "Sketches Showed What Words Hid",
+      "teaser": "What extra evidence sat beside children’s interviews in 1842?",
+      "discovery": "Lord Shaftesbury’s team included bold ink drawings of barefoot children pulling heavy coal carts on belts and chains—shocking readers who had never seen a coal seam!"
+    },
+    {
+      "title": "Why Parliament Acted Within Months",
+      "teaser": "What changed in August 1842 right after the report came out?",
+      "discovery": "Parliament passed the 1842 Mines Act banning all women, girls, and boys under ten from working underground—proving real voices could push MPs to change unfair laws."
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "One-Tap Detective Pick",
+    "heading": "Why Is Sarah Gooder’s Interview So Precious?",
+    "question": "After stamping all four clues, what is the biggest lesson from Sarah Gooder’s 1842 story?",
+    "options": [
+      {
+        "label": "Working Children Rarely Left Letters",
+        "summary": "Most working children had no school time to write diaries, so 1842 interviews keep Sarah’s real voice alive.",
+        "insight": "Exactly! Without the 1842 Commission notes, we would only hear factory and mine owners’ excuses."
+      },
+      {
+        "label": "Truthful Stories Forced Better Laws",
+        "summary": "Hearing an eight-year-old say ‘I’m scared’ pushed Parliament to pass the 1842 Mines Act fast.",
+        "insight": "Lord Shaftesbury used real children’s testimonies and pit drawings together so MPs could no longer look away."
+      },
+      {
+        "label": "1842 Was Only the First Step",
+        "summary": "Stopping under-tens in mines still left older children working long hours in cotton mills until later Factory Acts.",
+        "insight": "Smart observation! Reformers kept campaigning across Victoria’s reign for safer workplaces and free Board Schools."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "The National Archives — 1842 Coal Mines Report",
+      "archiveOrMuseum": "The National Archives (Kew)",
+      "note": "Read original extracts and woodcut illustrations from the 1842 Children’s Employment Commission.",
+      "url": "https://www.nationalarchives.gov.uk/education/resources/1833-factory-act/"
+    },
+    {
+      "title": "National Coal Mining Museum for England",
+      "archiveOrMuseum": "Wakefield, Yorkshire",
+      "note": "Learn how Yorkshire pit families worked and how safety lamps and Shaftesbury’s 1842 Act changed mining.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in Parliamentary Papers (Children’s Employment Commission, Mines Report, May 1842)"
+}

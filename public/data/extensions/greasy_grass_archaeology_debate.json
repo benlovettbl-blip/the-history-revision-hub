@@ -1,0 +1,107 @@
+{
+  "slug": "greasy_grass_archaeology_debate",
+  "unitId": "american_west",
+  "lessonIndex": 10,
+  "keyStage": "GCSE",
+  "format": "historiography_debate",
+  "badge": "Archaeology vs Myth • 1876 & 1983",
+  "readingMinutes": 6,
+  "title": "Custer’s Last Stand or Chaos in the Grass? Testing 1876 Bullet Casings",
+  "subtitle": "How a 1983 prairie wildfire let archaeologists test Victorian hero paintings against forensic cartridge evidence and Lakota-Cheyenne memory.",
+  "mysteryHook": "For a century after June 1876, paintings showed George Armstrong Custer standing calm in buckskins as troopers died neatly in a circle around him—while Lakota and Northern Cheyenne accounts of soldiers panicking and fleeing were dismissed by white writers. Then in August 1983, a grass fire cleared the Little Bighorn ridges, letting archaeologists map every dropped bullet casing.",
+  "debateSections": [
+    {
+      "roleLabel": "The Victorian Myth",
+      "tone": "traditional",
+      "heading": "“Custer’s Last Stand” & Heroic Order (1876–1970s)",
+      "paragraphs": [
+        "Because no soldier in Custer’s immediate five-company wing survived 25 June 1876, nineteenth-century artists and army memoirists filled the silence with legend. Popular lithography like Anheuser-Busch’s ‘Custer’s Last Fight’ pictured brave troopers forming disciplined firing lines to the final bullet.",
+        "For decades, official US battlefield guides treated Plains Indigenous oral accounts as exaggerated or contradictory, insisting Custer’s men held tight formation on Last Stand Hill."
+      ]
+    },
+    {
+      "roleLabel": "The 1983 Forensic Turn",
+      "tone": "challenge",
+      "heading": "Fire, Metal Detectors & Brass Shell Casings (1983–1985)",
+      "paragraphs": [
+        "After a 1983 wildfire burned off thick sagebrush, archaeologists Douglas D. Scott and Richard A. Fox Jr ran systematic metal-detector sweeps across the battlefield. Matching firing-pin marks on spent cartridge cases traced individual rifles across the ridges like crime-scene DNA.",
+        "Their map revealed over 40 distinct types of Plains firearms—including repeating Henry and Winchester rifles—outshooting cavalry single-shot Springfield carbines whose soft copper shells jammed when overheated."
+      ]
+    },
+    {
+      "roleLabel": "Why Historians Still Argue",
+      "tone": "synthesis",
+      "heading": "Validating Indigenous Oral Testimony at Greasy Grass",
+      "paragraphs": [
+        "Crucially, the forensic trail down Deep Ravine matched Lakota and Cheyenne eyewitnesses—such as Wooden Leg, Black Elk, and Red Feather—who had always described soldiers breaking ranks in confusion and fleeing downhill rather than dying in heroic formation.",
+        "Archaeologists still debate exact casualty numbers at Deep Ravine, yet 1983 proved Indigenous oral memory was far more accurate than a century of white Hollywood and painterly myth."
+      ]
+    }
+  ],
+  "primaryClues": [
+    {
+      "label": "Clue 1",
+      "title": "1984 Ballistic Mapping of Cartridge Cases",
+      "date": "1983–1985",
+      "sourceAttribution": "Douglas D. Scott & Richard A. Fox Jr, Archaeological Insights into the Custer Battle",
+      "quoteOrSummary": "Forensic comparison of extractor marks and firing-pin dents proved Lakota and Cheyenne fighters wielded repeating Winchesters and Henrys in close-range waves, while excavated .45-55 cavalry casings showed bent rims where jammed Springfield breechblocks had to be pried open with knives.",
+      "whyItMatters": "Physical ammunition patterns prove tactical breakdown and firepower imbalance—confirming why Custer’s wing collapsed rapidly.",
+      "rightsTier": "Published archaeological findings summary"
+    },
+    {
+      "label": "Clue 2",
+      "title": "Northern Cheyenne Warrior Wooden Leg’s Testimony",
+      "date": "1931 (recalling 25 June 1876)",
+      "sourceAttribution": "Thomas B. Marquis, Wooden Leg: A Warrior Who Fought Custer",
+      "quoteOrSummary": "Wooden Leg recalled seeing panicked cavalrymen throwing down weapons and running down the steep gully toward the river as dust and gunsmoke choked the hillside: “There was no organised stand at the end—men scattered like frightened horses.”",
+      "whyItMatters": "Long dismissed by white military writers, Wooden Leg’s account aligns closely with the scattered cartridge trail excavated in 1984.",
+      "rightsTier": "Historical testimony summary (CDPA s.30)"
+    },
+    {
+      "label": "Clue 3",
+      "title": "The Indian Memorial Rename & Monument Shift",
+      "date": "1991 & 2003",
+      "sourceAttribution": "US National Park Service — Little Bighorn Battlefield National Monument",
+      "quoteOrSummary": "In 1991 Congress renamed ‘Custer Battlefield National Monument’ to ‘Little Bighorn Battlefield National Monument’ and authorised the 2003 Peace Through Unity Indian Memorial honouring Lakota, Northern Cheyenne, Arapaho, Crow, and Arikara participants.",
+      "whyItMatters": "Shows how combining Indigenous oral history with modern archaeology transformed public commemoration at the site itself.",
+      "rightsTier": "Public / US Federal record"
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "Why Did 1983 Archaeology Change the Story of 1876?",
+    "question": "What is the biggest historical lesson from comparing 1876 paintings, Indigenous testimony, and the 1983–85 dig?",
+    "options": [
+      {
+        "label": "Oral History Beat Victorian Myth",
+        "summary": "Spent brass casings proved Lakota and Cheyenne memories of tactical collapse were right all along.",
+        "insight": "Dismissing Indigenous oral tradition blinded historians for a century while romantic ‘Last Stand’ paintings filled the gap."
+      },
+      {
+        "label": "Weaponry & Panic Decided Greasy Grass",
+        "summary": "Repeating Winchesters vs jamming single-shot Springfields explain how 2,000 warriors overwhelmed Custer fast.",
+        "insight": "Pairing physical cartridges with Crazy Horse and Gall’s flanking tactics gives concrete military explanation without hero worship."
+      },
+      {
+        "label": "Forensics Can Test Silent Battlefields",
+        "summary": "When zero cavalrymen survived Last Stand Hill, firing-pin marks acted as unbiased witnesses.",
+        "insight": "Modern archaeology lets historians cross-examine biased written sources against physical evidence left in the soil."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Little Bighorn Battlefield National Monument",
+      "archiveOrMuseum": "US National Park Service (Montana)",
+      "note": "Explore the 1983–85 battlefield archaeology summary and the 2003 Indian Memorial dedicated to Greasy Grass.",
+      "url": "https://www.nps.gov/libi/"
+    },
+    {
+      "title": "Archaeological Insights into the Custer Battle (Scott & Fox)",
+      "archiveOrMuseum": "University of Oklahoma Press (1987)",
+      "note": "Read how modern firearms forensics mapped the exact movement of troopers and warriors on 25 June 1876.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in 1983–1985 Little Bighorn archaeology (Scott & Fox), Wooden Leg’s testimony, and NPS battlefield records"
+}

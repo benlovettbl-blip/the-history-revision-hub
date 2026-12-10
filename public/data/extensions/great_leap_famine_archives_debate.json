@@ -1,0 +1,107 @@
+{
+  "slug": "great_leap_famine_archives_debate",
+  "unitId": "maos_china",
+  "lessonIndex": 6,
+  "keyStage": "GCSE",
+  "format": "historiography_debate",
+  "badge": "Historiography & Archive Debate • 1958–62",
+  "readingMinutes": 6,
+  "title": "Natural Disaster or Man-Made Catastrophe? Counting the 1958–62 Great Famine",
+  "subtitle": "How provincial Chinese archives opened to historians like Yang Jisheng and Frank Dikötter overturned Beijing’s official label of ‘Three Years of Natural Disasters’.",
+  "mysteryHook": "For twenty years after 1962, official Chinese textbooks called the Great Leap famine the “Three Years of Natural Disasters,” blaming droughts and Soviet advisers. Then in 2008 and 2010, journalist Yang Jisheng and historian Frank Dikötter used secret provincial Party files to argue that up to 45 million people starved largely because of state grain seizures and political terror.",
+  "debateSections": [
+    {
+      "roleLabel": "Official CCP Narrative",
+      "tone": "traditional",
+      "heading": "Weather, Khrushchev & “70% Natural, 30% Human” (1961–1981)",
+      "paragraphs": [
+        "Even after Liu Shaoqi privately told the 1962 Seven Thousand Cadres Conference that the famine was “30% natural disaster, 70% human error,” official Party histories blamed freak floods, droughts across northern China, and Nikita Khrushchev’s sudden 1960 withdrawal of Soviet specialists.",
+        "Because national population registers stayed classified until the 1980s, early Western estimates were cautious and often ranged around 15–20 million excess deaths."
+      ]
+    },
+    {
+      "roleLabel": "Provincial Archive Breakthrough",
+      "tone": "challenge",
+      "heading": "Yang Jisheng (Tombstone) & Frank Dikötter (2008–2010)",
+      "paragraphs": [
+        "Working inside provincial archives in Henan, Sichuan, and Anhui, former Xinhua journalist Yang Jisheng documented around 36 million starvation deaths in Tombstone (2008). Historian Frank Dikötter reviewed newly opened local Public Security files in 2010 and argued at least 45 million died prematurely, including 2.5 million beaten or tortured to death.",
+        "Their files showed granaries sometimes stood locked and full of export grain while local militias blocked starving peasants from leaving villages to beg."
+      ]
+    },
+    {
+      "roleLabel": "Why Historians Still Argue",
+      "tone": "synthesis",
+      "heading": "Weighing Numbers, Local Fear & Mao’s Responsibility",
+      "paragraphs": [
+        "Demographers and historians still debate the exact toll—ranging from Judith Banister and Cormac Ó Gráda’s ~30 million demographic reconstructions to Dikötter’s 45 million—because Communist cadres destroyed or falsified county death logs during the 1959–61 anti-rightist panic.",
+        "Yet almost all independent historians now agree on the core cause: bad weather worsened a catastrophe engineered by compulsory People’s Communes, fabricated yields, and Mao’s purge of Peng Dehuai at Lushan."
+      ]
+    }
+  ],
+  "primaryClues": [
+    {
+      "label": "Clue 1",
+      "title": "Peng Dehuai’s Private Letter at Lushan",
+      "date": "14 July 1959",
+      "sourceAttribution": "Lushan Conference Archives (quoted in Roderick MacFarquhar)",
+      "quoteOrSummary": "Defence Minister Peng Dehuai warned Mao respectfully that “petty-bourgeois fanaticism” and false yield reports made leaders mistake paper promises for real grain—before Mao purged Peng and launched a harsher anti-rightist drive.",
+      "whyItMatters": "Proves Mao’s inner circle knew of severe rural hunger by summer 1959; doubling down after Lushan turned shortages into mass famine.",
+      "rightsTier": "Historical archive summary (CDPA s.30)"
+    },
+    {
+      "label": "Clue 2",
+      "title": "Xinyang Prefecture Public Security Report",
+      "date": "1960",
+      "sourceAttribution": "Henan Provincial Archive (cited in Yang Jisheng, Tombstone)",
+      "quoteOrSummary": "Official county investigations into Henan’s Xinyang Incident recorded over one million starvation deaths in a single prefecture after cadres seized seed grain, shut down private kitchens, and sent militia to arrest villagers fleeing for food.",
+      "whyItMatters": "Shows state grain requisitions and movement bans—not drought alone—kept starving families trapped beside guarded granaries.",
+      "rightsTier": "Historical archive summary (CDPA s.30)"
+    },
+    {
+      "label": "Clue 3",
+      "title": "Grain Exports & Weather Station Logs",
+      "date": "1959–1961",
+      "sourceAttribution": "Chinese Statistical Yearbook & Meteorological Records (1983–2010)",
+      "quoteOrSummary": "Meteorological records show 1959–61 weather was uneven rather than an unprecedented national drought, while Beijing continued exporting millions of tonnes of grain to the USSR and Eastern Europe until late 1960 to pay off industrial loans.",
+      "whyItMatters": "Directly undermines the official ‘Three Years of Natural Disasters’ excuse by matching weather data against export ledgers.",
+      "rightsTier": "Historical data summary"
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "Grade 8/9 Causal Judgement",
+    "heading": "Why Did 30–45 Million People Die in 1958–62?",
+    "question": "Which conclusion is strongest for an Edexcel Paper 3 evaluation of the Great Leap famine?",
+    "options": [
+      {
+        "label": "Political Terror Multiplied Bad Harvests",
+        "summary": "Fake quotas, communal canteens, and Mao’s purge of Peng Dehuai turned uneven weather into mass starvation.",
+        "insight": "Distinguishing natural crop dips from human grain seizures explains why Henan and Sichuan suffered far worse than neighbouring regions."
+      },
+      {
+        "label": "Archives Prove Local Coercion & Violence",
+        "summary": "Dikötter and Yang show locked granaries, militia cordons, and grain exports mattered more than Moscow’s split.",
+        "insight": "Citing Xinyang Prefecture and 1959–60 export totals refutes the CCP’s ‘Three Years of Natural Disasters’ myth with precision."
+      },
+      {
+        "label": "Numbers Vary, Core Mechanism Stands",
+        "summary": "Whether demographers count 30 million or 45 million dead, state-enforced collectivisation caused the disaster.",
+        "insight": "Acknowledging archival gaps cleanly while linking Lushan (1959) to starvation shows true Grade 8/9 source awareness."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Yang Jisheng, Tombstone: The Great Chinese Famine (1958–1962)",
+      "archiveOrMuseum": "Farrar, Straus and Giroux / Penguin (2012 English ed.)",
+      "note": "Synthesises years of research inside Chinese provincial Party archives across twelve provinces.",
+      "url": ""
+    },
+    {
+      "title": "Wilson Center Digital Archive — Sino-Soviet Relations & 1958–62",
+      "archiveOrMuseum": "Wilson Center Cold War International History Project",
+      "note": "Browse translated diplomatic cables showing how Mao’s rivalry with Khrushchev shaped Great Leap policies.",
+      "url": "https://digitalarchive.wilsoncenter.org/"
+    }
+  ],
+  "provenanceNote": "Grounded in provincial CCP archive findings (Yang Jisheng 2008; Frank Dikötter 2010), Lushan records (1959), and meteorological data"
+}

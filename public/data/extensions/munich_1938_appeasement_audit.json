@@ -1,0 +1,93 @@
+{
+  "slug": "munich_1938_appeasement_audit",
+  "unitId": "aqa_conflict_interwar",
+  "lessonIndex": 10,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Extension • AQA 8145/1B/B",
+  "format": "diplomatic_crossroads",
+  "badge": "Cabinet & Treaty Audit • 1938–39",
+  "readingMinutes": 5,
+  "title": "‘Guilty Men’ or Buying Radar Time? Auditing the 1938 Munich Agreement",
+  "subtitle": "Putting Chamberlain’s 1938 Heston speech, British Chiefs of Staff warnings, and Eleanor Rathbone’s critique side by side.",
+  "mysteryHook": "When Neville Chamberlain stepped off his aeroplane on 30 September 1938 waving a paper signed by Adolf Hitler, crowds cheered ‘peace for our time’. Just two years later, wartime pamphlet Guilty Men branded him a coward—while 1960s British cabinet files showed his military chiefs warned Britain had zero fighter cover to fight Germany in 1938.",
+  "matrixEyebrow": "Side-by-Side 1938 Evidence Audit",
+  "matrixHeading": "Three Real Pressures on Whitehall During September 1938",
+  "matrixHelperNote": "Read the case behind each 1938 record, then expose the fatal strategic or moral catch.",
+  "catchRevealLabel": "Expose Strategic Catch",
+  "catchHideLabel": "Hide Strategic Catch",
+  "promiseLabel": "Case for this view",
+  "catchLabel": "The historical catch",
+  "printPromiseLabel": "Case",
+  "printCatchLabel": "Catch",
+  "commitmentMatrix": [
+    {
+      "date": "Sept 1938",
+      "recipient": "British Chiefs of Staff & RAF",
+      "document": "1938 Military Readiness Advice",
+      "exactQuote": "Defence chiefs warned Cabinet that Britain lacked Chain Home radar cover and modern Spitfires and Hurricanes—and Dominions like Canada and Australia refused war over Czech borders.",
+      "promiseSummary": "Appeasement bought twelve crucial months so Fighter Command could reach readiness before 1940.",
+      "catchOrAmbiguity": "Germany used those same twelve months to seize Czechoslovakia’s 35 frontier forts and huge Škoda arms factories—equipping three extra Panzer divisions for 1940."
+    },
+    {
+      "date": "30 Sept 1938",
+      "recipient": "Britain, France, Italy & Germany",
+      "document": "The Four-Power Munich Agreement",
+      "exactQuote": "“I believe it is peace for our time... Go home and get a nice quiet sleep.” — Neville Chamberlain at Heston Aerodrome.",
+      "promiseSummary": "Avoided bombing London in 1938 and won Hitler’s signed pledge to settle future disputes peacefully.",
+      "catchOrAmbiguity": "Czechoslovakia and ally the USSR were locked out of the room. Six months later, on 15 March 1939, German tanks rolled into Prague anyway."
+    },
+    {
+      "date": "Oct 1938",
+      "recipient": "Winston Churchill & Eleanor Rathbone",
+      "document": "Commons Debate on Munich",
+      "exactQuote": "“We have sustained a total and unmitigated defeat... you were given the choice between war and dishonour. You chose dishonour and you will have war.” — Winston Churchill.",
+      "promiseSummary": "Warned that feeding small democracies to Hitler only proved Western weakness and alienated Stalin’s USSR.",
+      "catchOrAmbiguity": "In autumn 1938, critics like Churchill and Rathbone were a tiny minority; most British voters and newspapers cheered relief from immediate bombing."
+    }
+  ],
+  "crossroadsContext": {
+    "eyebrow": "How Historical Verdict Shifted",
+    "heading": "1940 ‘Guilty Men’ vs 1960s Cabinet Archive Revisionism",
+    "paragraphs": [
+      "During the 1940 Blitz, journalists Michael Foot, Frank Owen, and Peter Howard wrote Guilty Men under a pen name, blaming Chamberlain’s ‘cowardice’ for leaving Britain isolated. When thirty-year British Cabinet papers opened in 1969, historians such as Donald Cameron Watt noted Chamberlain faced an empire reluctant to fight and an unready RAF.",
+      "Today, leading historians like R. A. C. Parker argue Chamberlain still misread Hitler personally—trusting a dictator’s signature while snubbing Stalin, which pushed Moscow toward the August 1939 Nazi-Soviet Pact."
+    ]
+  },
+  "stancePrompt": {
+    "eyebrow": "AQA Paper 1B/B Evaluation",
+    "heading": "Was Appeasement Pragmatic or Disastrous?",
+    "question": "Which conclusion best weighs Chamberlain’s 1938 dilemmas against March 1939 Prague?",
+    "options": [
+      {
+        "label": "Bought Time, Yet Lost Czech Forts & Stalin",
+        "summary": "Britain gained radar and Spitfires by 1940, yet handed Hitler Škoda factories and alienated the USSR.",
+        "insight": "Balancing RAF readiness gains against military losses in Prague gives a sophisticated AQA Paper 1B verdict."
+      },
+      {
+        "label": "Misjudged Hitler’s Unlimited Ambition",
+        "summary": "Chamberlain treated Hitler like a normal statesman seeking fair borders—until Prague proved Churchill right.",
+        "insight": "Citing March 1939 shows precisely why ‘peace for our time’ collapsed inside six months."
+      },
+      {
+        "label": "1938 Context Explains Public Support",
+        "summary": "WWI grief, Guernica bombing fears, and Dominion reluctance made avoiding war hugely popular in 1938.",
+        "insight": "Judging Chamberlain in 1938—without 1940 hindsight—shows strong historical empathy while still testing his mistakes."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "The National Archives — Appeasement & Munich 1938 (CAB 23)",
+      "archiveOrMuseum": "The National Archives (Kew)",
+      "note": "Read the actual 1938 Cabinet minutes weighing RAF warnings against Czech border concessions.",
+      "url": "https://www.nationalarchives.gov.uk/education/resources/chamberlain-and-hitler/"
+    },
+    {
+      "title": "Imperial War Museums — Path to the Second World War",
+      "archiveOrMuseum": "Imperial War Museums (London)",
+      "note": "See Chamberlain’s signed Munich paper alongside contemporary British reactions.",
+      "url": "https://www.iwm.org.uk/"
+    }
+  ],
+  "provenanceNote": "Grounded in TNA Cabinet Papers (1938), Hansard (Oct 1938), Guilty Men (1940), and R. A. C. Parker scholarship"
+}

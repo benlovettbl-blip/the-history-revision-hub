@@ -1,0 +1,118 @@
+{
+  "slug": "cliffords_tower_1190_exchequer",
+  "unitId": "richard_and_john",
+  "lessonIndex": 3,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Extension • Edexcel Paper 2B",
+  "format": "archival_ledger",
+  "badge": "Archival Ledger Audit • 1190–1210",
+  "readingMinutes": 5,
+  "title": "Burned Bonds & Tallage Rolls: Reading the 1194 Exchequer of the Jews",
+  "subtitle": "How royal debt ledgers created after the 1190 York Massacre reveal why medieval kings protected Jewish communities only as royal treasure.",
+  "mysteryHook": "After around 150 Jewish men, women, and children died inside York Castle’s wooden keep on 16 March 1190, rioters marched straight to York Minster and burned their loan bonds. Four years later, Chief Justiciar Hubert Walter invented a locked two-key town chest system called the Archa—not out of moral remorse, but to make sure burned debt records never cheated the Crown of silver again.",
+  "ledgerExtract": {
+    "eyebrow": "Royal Financial Record Extract",
+    "heading": "Inside the Angevin Pipe Rolls & Jewish Debt Chests (1190–1210)",
+    "documentTitle": "Ordinance of the Jewry (1194) & Bristol Tallage Pipe Roll",
+    "archiveRef": "The National Archives (E 372 Pipe Rolls & E 9 Exchequer of the Jews)",
+    "helperNote": "Click any row in the Angevin record below to look behind royal Latin clerks’ cold silver figures.",
+    "columns": ["Record & Date", "Clerk’s Entry / Rule", "Targeted Group", "Royal Purpose"],
+    "rows": [
+      [
+        "York Pipe Roll (1190–91)",
+        "Fines levied on York citizens & sheriff dismissed; riot leader Richard Malebisse’s lands briefly seized",
+        "York citizens & Malebisse’s knights",
+        "Punish breach of the King’s peace & lost debt taxes"
+      ],
+      [
+        "Archa Chest Rule (1194)",
+        "Every loan written in duplicate: one strip held by creditor, one locked in town chest with 4 keys",
+        "27+ English towns with Jewish communities",
+        "Ensure Crown kept tax records even if bonds burned"
+      ],
+      [
+        "Bristol Tallage (1210)",
+        "66,000-mark emergency tallage; mass arrests & daily tooth extraction of stubborn merchant",
+        "Entire Jewish community of England",
+        "Fund King John’s Irish campaign & royal treasury"
+      ]
+    ],
+    "caption": "By locking copies of every bond inside royal Archa chests under the 1194 Exchequer of the Jews, Angevin clerks turned Jewish moneylending into a taxable Crown monopoly.",
+    "rowInsights": [
+      {
+        "person": "1190–91 York Fines & Richard Malebisse",
+        "beyondTheInk": "Chronicler William of Newburgh wrote that Richard Malebisse owed huge debts to York creditors. Within years, Malebisse paid King John a fine to recover his estates—proving royal outrage stopped once silver arrived."
+      },
+      {
+        "person": "1194 Archa Loan Chests",
+        "beyondTheInk": "Two Christian and two Jewish chirographers held separate keys so no debt could vanish secretly. If a debtor died or a riot occurred, the Crown could still collect unpaid interest."
+      },
+      {
+        "person": "1210 Bristol Tallage",
+        "beyondTheInk": "Chronicler Roger of Wendover recorded how John tortured a wealthy Bristol Jew by pulling one molar a day until he yielded 10,000 marks—showing ‘royal protection’ could turn overnight into extortion."
+      }
+    ]
+  },
+  "profilesEyebrow": "Chroniclers Beyond the Ledger",
+  "profilesHeading": "Two Contrasting Witnesses to 1190",
+  "aftermathLabel": "After 1194",
+  "parallelProfiles": [
+    {
+      "badge": "Yorkshire Monastic Chronicler",
+      "name": "William of Newburgh",
+      "origin": "Augustinian Canon near York (wrote c. 1196–98)",
+      "paragraphs": [
+        "Living just miles from York, Christian monk William of Newburgh condemned the 1190 rioters sharply. He wrote that indebted barons like Richard Malebisse stirred up crusading crowds out of greed rather than genuine Christian zeal.",
+        "Yet William still viewed Jewish lending through medieval Christian prejudice, showing how even sympathetic churchmen accepted the system that trapped Jewish families as Crown property."
+      ],
+      "aftermathTag": "Warned that burning debt bonds in York Minster aimed to rob both Jewish lenders and the King."
+    },
+    {
+      "badge": "Jewish Liturgical Chronicler",
+      "name": "Rabbi Ephraim of Bonn",
+      "origin": "Rhineland Hebrew Chronicle (c. 1196)",
+      "paragraphs": [
+        "Writing in Hebrew within six years of the massacre, Ephraim of Bonn honoured York’s besieged families—including Rabbi Yom Tov of Joigny—who chose martyrdom inside the burning tower rather than forced baptism.",
+        "Ephraim’s chronicle preserves the grief and scholarly dignity of York’s community, completely absent from dry Latin Pipe Roll fines."
+      ],
+      "aftermathTag": "Remembered England’s martyrs in synagogue poetry while survivors rebuilt York’s community under the 1194 Archa."
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "What Does the 1194 Archa Reveal About Medieval Kingship?",
+    "question": "Which historical judgment explains Richard I and John’s policy toward England’s Jewish communities best?",
+    "options": [
+      {
+        "label": "Royal ‘Protection’ Meant Crown Ownership",
+        "summary": "Hubert Walter built the 1194 Exchequer of the Jews to save royal tax revenues, not human lives.",
+        "insight": "Comparing 1190 Pipe Roll fines with John’s 1210 Bristol tallage shows monarchs guarded Jewish wealth as their private cash reserve."
+      },
+      {
+        "label": "Debt & Religion Fuelled Pogroms Together",
+        "summary": "Crusade preaching lit the spark in 1189–90, while indebted knights like Malebisse burned bonds for profit.",
+        "insight": "William of Newburgh’s account proves anti-Jewish violence combined religious hatred with cold financial opportunism."
+      },
+      {
+        "label": "Dry Ledgers Need Hebrew Voices",
+        "summary": "Latin Pipe Rolls count fines in marks, whereas Ephraim of Bonn restores human courage and grief.",
+        "insight": "Reading TNA Exchequer rolls alongside Hebrew chronicles transforms financial victims into remembered individuals."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Clifford’s Tower, York (English Heritage)",
+      "archiveOrMuseum": "English Heritage (York)",
+      "note": "Visit the stone keep later built over the timber motte where York’s Jewish community died in March 1190.",
+      "url": "https://www.english-heritage.org.uk/"
+    },
+    {
+      "title": "The National Archives — Medieval Jewish Exchequer (E 9)",
+      "archiveOrMuseum": "The National Archives (Kew)",
+      "note": "Explore how 1194 Archa chirographs worked across Angevin England.",
+      "url": "https://www.nationalarchives.gov.uk/"
+    }
+  ],
+  "provenanceNote": "Grounded in TNA Pipe Rolls (1190–1210), the 1194 Ordinance of the Jewry, William of Newburgh, and Ephraim of Bonn"
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "ks2_war_memorial_detective",
+  "unitId": "ks2_local_history_detective",
+  "lessonIndex": 4,
+  "keyStage": "KS2",
+  "keyStageLabel": "Key Stage 2 History Detective",
+  "kickerLabel": "History Detective Sheet",
+  "hookLabel": "01 • The Carved Name Mystery",
+  "format": "ks2_postcard_magnifier",
+  "badge": "History Detective • Local Heritage",
+  "readingMinutes": 4,
+  "title": "History Detective: Turn One Name on a War Memorial Into a Real Local Street Story",
+  "subtitle": "Tap four detective steps to link a carved stone name on your high street back to the 1911 Census and Commonwealth War Graves records!",
+  "mysteryHook": "Almost every British town and village has a stone War Memorial listing local surnames from 1914–1918 and 1939–1945. At first, a carved line like ‘PTE. A. SMITH’ looks short and mysterious. Tap four real detective clues to see how historians turn one carved name back into a real neighbour with a home street, a job, and a family!",
+  "tabletExcerpt": {
+    "eyebrow": "Read a Typical Stone Clue",
+    "heading": "Reading a Local War Memorial Line (1914–1918)",
+    "quote": "PTE. ARTHUR E. HAWKINS • HAMPSHIRE REGT. • KILLED IN FLANDERS, OCTOBER 1917",
+    "caption": "Every carved abbreviation—rank, initial, regiment, and date—gives detectives a trail straight into public archives!"
+  },
+  "spotsEyebrow": "Tap All 4 Research Steps",
+  "spotsHeading": "Collect All 4 War Memorial Detective Stamps",
+  "spotsHelperNote": "Click each box below to stamp how local detectives trace one name from stone back to a real street!",
+  "printSpotsHeading": "Four Ways to Trace a Name From Stone to Street",
+  "magnifierSpots": [
+    {
+      "title": "Step 1: Decode the Initials & Regiment",
+      "teaser": "Why do memorials carve ‘PTE.’ or ‘L/CPL’ before a name?",
+      "discovery": "Short ranks like Private (Pte.), Lance Corporal (L/Cpl.), or Able Seaman (AB) plus the regiment name help you tell two people with the same surname apart!"
+    },
+    {
+      "title": "Step 2: Check Sir Fabian Ware’s CWGC Database",
+      "teaser": "What extra facts sit inside Commonwealth War Graves records?",
+      "discovery": "Free CWGC records give exact age at death, parents’ names, cemetery or memorial location, and often the exact street address where the family lived!"
+    },
+    {
+      "title": "Step 3: Open the 1911 UK Census",
+      "teaser": "How can you find out what job that person did before 1914?",
+      "discovery": "Matching the parents’ names and street address on the 1911 Census reveals whether the teenager was a baker’s apprentice, farm carter, or schoolboy with brothers and sisters!"
+    },
+    {
+      "title": "Step 4: Spot the Street Today on OS Maps",
+      "teaser": "Why compare a 1910s Ordnance Survey map with your town today?",
+      "discovery": "Old street maps show if their terraced cottage still stands—turning stone names into real neighbours who walked past your school gate!"
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "One-Tap Detective Pick",
+    "heading": "Why Do Local War Memorials Matter Today?",
+    "question": "After stamping all four steps, what is the most meaningful thing a History Detective learns?",
+    "options": [
+      {
+        "label": "Every Name Was a Real Local Neighbour",
+        "summary": "Linking CWGC records and the 1911 Census gives ages, jobs, and family streets back to carved initials.",
+        "insight": "Remembering a 19-year-old baker’s boy who lived three streets from school makes local history deeply respectful and real."
+      },
+      {
+        "label": "Multiple Clues Solve Matching Surnames",
+        "summary": "Checking rank, regiment, and parents’ names prevents mixing up two local families with the same surname.",
+        "insight": "Cross-checking two sources (memorial + census) is the golden rule of trustworthy local detective work!"
+      },
+      {
+        "label": "Equal White Headstones Abroad",
+        "summary": "Sir Fabian Ware’s 1917 rule meant generals and privates received identical Portland stone graves.",
+        "insight": "Connecting village memorials at home to CWGC headstones abroad shows how communities cared together."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Commonwealth War Graves Commission — Find War Dead",
+      "archiveOrMuseum": "Commonwealth War Graves Commission (CWGC)",
+      "note": "Free public register allowing supervised classes to look up local memorial names and service details.",
+      "url": "https://www.cwgc.org/find-records/find-war-dead/"
+    },
+    {
+      "title": "Imperial War Museums — War Memorials Register",
+      "archiveOrMuseum": "Imperial War Museums (UK)",
+      "note": "Search over 100,000 photographed town, village, and school war memorials across Britain.",
+      "url": "https://www.iwm.org.uk/memorials"
+    }
+  ],
+  "provenanceNote": "Grounded in CWGC public burial registers, 1911 UK Census records, and IWM War Memorials Register"
+}

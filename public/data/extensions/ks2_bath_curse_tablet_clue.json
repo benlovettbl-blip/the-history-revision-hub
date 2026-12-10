@@ -1,0 +1,84 @@
+{
+  "slug": "ks2_bath_curse_tablet_clue",
+  "unitId": "ks2_crime_and_punishment",
+  "lessonIndex": 0,
+  "keyStage": "KS2",
+  "keyStageLabel": "Key Stage 2 History Detective",
+  "kickerLabel": "History Detective Sheet",
+  "hookLabel": "01 • The Folded Lead Clue",
+  "format": "ks2_postcard_magnifier",
+  "badge": "History Detective • AD 200–400",
+  "readingMinutes": 4,
+  "title": "History Detective: Unfold a 1,700-Year-Old Lead Curse Tablet From Roman Bath",
+  "subtitle": "Tap four clues on a real tin-lead scroll dropped into Sulis Minerva’s steaming pool when Roman Britain had no police!",
+  "mysteryHook": "Imagine somebody steals your warm woollen cloak while you are swimming at the Roman baths in Aquae Sulis (Bath). There are no 999 phones, no CCTV, and no police force! What did angry victims do? Over 130 thin metal ‘curse tablets’ scratched in Latin were found at the bottom of the Sacred Spring—tap four clues to read one!",
+  "tabletExcerpt": {
+    "eyebrow": "Read a Real Bath Curse Tablet",
+    "heading": "Tabula Sulis 10 (Roman Baths Museum, Bath)",
+    "quote": "Docilianus son of Brucerus to the most holy goddess Sulis. I curse him who has stolen my hooded cloak, whether man or woman, whether slave or free, that the goddess Sulis inflict death upon... and not allow him sleep or children now and in the future, until he has brought my hooded cloak to the temple of her divinity.",
+    "caption": "Scratched with a sharp stylus onto tin-lead, folded tight, and dropped into the boiling sacred spring!"
+  },
+  "spotsEyebrow": "Tap All 4 Bath Pool Clues",
+  "spotsHeading": "Collect All 4 Roman Justice Detective Stamps",
+  "spotsHelperNote": "Click each box below to stamp what folded lead scrolls tell us about everyday life in Roman Britain!",
+  "printSpotsHeading": "Four Clues From Roman Bath’s Curse Tablets",
+  "magnifierSpots": [
+    {
+      "title": "No Police Force for Everyday Theft",
+      "teaser": "Why didn’t Docilianus dial for Roman town guards?",
+      "discovery": "Roman Britain had no regular police force! Only rich citizens could easily pay to take suspects to a basilica magistrate—so ordinary bathers asked goddess Sulis Minerva for help!"
+    },
+    {
+      "title": "Written Backwards to Keep It Magic!",
+      "teaser": "Why did some victims scratch words from right to left?",
+      "discovery": "Some Bath tablets scrambled letters or wrote lines backwards and folded the lead sheet shut—so only the goddess under the water could read the secret spell!"
+    },
+    {
+      "title": "Stolen Cloaks, Gloves & Bronze Coins",
+      "teaser": "What sorts of things did thieves snatch at the baths?",
+      "discovery": "Not gold crowns—ordinary woollen cloaks, two silver coins, six silver pieces, and even a pair of gloves! Real people felt furious losing hard-earned clothes."
+    },
+    {
+      "title": "‘Whether Slave or Free’",
+      "teaser": "Why did Docilianus list every rank in his curse?",
+      "discovery": "Roman law treated enslaved people much more harshly than rich citizens—yet inside his cloak curse, Docilianus couldn’t tell who stole it, showing anyone used the busy baths!"
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "One-Tap Detective Pick",
+    "heading": "Why Are Bath Curse Tablets Such Amazing Clues?",
+    "question": "After stamping all four clues, what is the best thing Bath’s lead tablets teach historians?",
+    "options": [
+      {
+        "label": "They Preserve Ordinary People’s Anger",
+        "summary": "History books talk about emperors, while Bath tablets let ordinary British villagers speak aloud.",
+        "insight": "Because Docilianus scratched his own cloak prayer, we hear everyday Roman-British worries and names!"
+      },
+      {
+        "label": "No Police Meant DIY Justice",
+        "summary": "Without police detectives, victims hunted thieves themselves—or begged gods to punish unknown suspects.",
+        "insight": "Spot the big change over time: compare Aquae Sulis springs with Anglo-Saxon Hue and Cry and Peel’s 1829 Bobbies!"
+      },
+      {
+        "label": "Religion & Law Worked Side by Side",
+        "summary": "Celtic goddess Sulis and Roman Minerva fused together inside one busy public bathhouse.",
+        "insight": "Even the goddess’s double name—Sulis Minerva—shows Celtic Britons and Romans blending traditions."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "The Roman Baths Museum — Sacred Spring Curse Tablets",
+      "archiveOrMuseum": "Bath, Somerset (UNESCO World Heritage)",
+      "note": "See real folded lead tablets recovered from the steaming waters of Aquae Sulis.",
+      "url": "https://www.romanbaths.co.uk/"
+    },
+    {
+      "title": "UNESCO Memory of the World UK Register",
+      "archiveOrMuseum": "Bath Curse Tablets Collection",
+      "note": "Recognised for preserving unique everyday handwriting from Roman Britain.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in Tabulae Sulis (Roman Baths Museum, Bath — R. S. O. Tomlin excavations)"
+}

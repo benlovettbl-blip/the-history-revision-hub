@@ -1,0 +1,94 @@
+{
+  "slug": "bethnal_green_1943_censorship",
+  "unitId": "warfare_british_society",
+  "lessonIndex": 18,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Historic Environment • London WWII",
+  "format": "red_pen_censor",
+  "printDensity": "spacious",
+  "badge": "Red-Pen Censorship Audit • 1943",
+  "readingMinutes": 5,
+  "title": "The Silenced Staircase (1943): Wartime Censorship vs the Bethnal Green Inquiry",
+  "subtitle": "Click each official 1943 headline or official excuse to test it against Magistrate Laurence Dunne’s secret inquiry and East End testimony.",
+  "mysteryHook": "On 3 March 1943, 173 Londoners—including 62 children—suffocated on the unlit entrance steps of Bethnal Green Tube station without a single German bomb falling. Next morning, British newspapers printed only a short censored bulletin blaming ‘panic’ after an alert—while Magistrate Laurence Dunne’s official inquiry stayed locked away as a state secret until after the war.",
+  "paperMeta": {
+    "eyebrow": "Click to Test Wartime Censorship",
+    "heading": "Strike Out Four Official 1943 Claims Against the Dunne Inquiry",
+    "publication": "Ministry of Information / March 1943 Press Releases",
+    "dateAndByline": "4–6 March 1943 (Defence Regulation Censorship)",
+    "helperNote": "Click each wartime claim below to strike it through and open Magistrate Laurence Dunne’s secret 1943 report beside survivor accounts.",
+    "evidenceLabel": "Dunne Secret Inquiry (1943)",
+    "archiveProofLabel": "Local Council & Survivor Record",
+    "printHeading": "March 1943 Wartime Censorship vs Magistrate Dunne’s Inquiry",
+    "printClaimCol": "Official Press / Ministry Line (1943)",
+    "printEvidenceCol": "Dunne Inquiry & Survivor Evidence",
+    "printProofLabel": "Archive Proof"
+  },
+  "censorClaims": [
+    {
+      "publishedClaim": "An unnamed London shelter suffered an accident after people panicked needlessly during a routine alert.",
+      "jonesEvidence": "Laurence Dunne’s confidential inquiry confirmed the crowd moved calmly until a newly installed Z-rocket battery in Victoria Park fired an unfamiliar deafening salvo right beside the entrance.",
+      "archiveProof": "Bethnal Green Borough Council had begged London Civil Defence for steel crush barriers since 1941; the steps had only one dim bulb and no central handrail."
+    },
+    {
+      "publishedClaim": "Civilian casualties were strictly isolated, and full details must stay unpublished so German radio cannot exploit them.",
+      "jonesEvidence": "173 people died (84 women, 62 children, 27 men)—Britain’s worst single civilian Home Front disaster—inside a poorly lit staircase bottlenecks.",
+      "archiveProof": "Suppressing the truth backfired across the East End: wilder rumours blamed locked ticket barriers, a fascist saboteur, or negligent wardens."
+    },
+    {
+      "publishedClaim": "The underground station entrance met standard wartime safety rules for public air-raid shelters.",
+      "jonesEvidence": "Dunne recorded nineteen unlit, wet steps dropping straight from pavement level with no middle handrail to break a crowd surge.",
+      "archiveProof": "Within months, the Ministry of Home Security quietly installed sturdy tubular steel crush barriers down Tube shelter staircases across London."
+    },
+    {
+      "publishedClaim": "Local ARP wardens and staff had already cleared all obstructions from the lower stairwell.",
+      "jonesEvidence": "While praising individual wardens and nurses who pulled survivors free, Dunne blamed fractured responsibility split between London Transport, the council, and police.",
+      "archiveProof": "Because Dunne’s report was withheld until 1945, bereaved families spent two years believing no official had listened."
+    }
+  ],
+  "exportContext": {
+    "eyebrow": "Weighing Morale vs Truth",
+    "heading": "Why Did Churchill’s Government Lock Away Dunne’s Report Until 1945?",
+    "paragraphs": [
+      "Whitehall genuinely feared that publicising 173 suffocation deaths from a friendly anti-aircraft rocket would hand Joseph Goebbels a propaganda coup and undermine trust in London Tube shelters during the 1943 ‘Little Blitz’.",
+      "Yet historians such as Juliet Gardiner show that censoring domestic disasters bred far darker East End resentment than honest reporting—reminding GCSE Paper 1 students why official censorship files always need testing against local council minutes and survivor testimonies."
+    ]
+  },
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "Was Censorship Justified After Bethnal Green?",
+    "question": "For an Edexcel Paper 1 London WWII source evaluation, what is the sharpest takeaway from March 1943?",
+    "options": [
+      {
+        "label": "Censorship Protected Image, Not People",
+        "summary": "Hiding Dunne’s findings shielded officials from blame for ignored 1941 safety warnings while rumours hurt morale.",
+        "insight": "Comparing 1941 council pleas against 1943 press blackouts exposes how wartime secrecy masked administrative failure."
+      },
+      {
+        "label": "Quiet Safety Reforms Still Followed",
+        "summary": "Even while hiding Dunne’s report publicly, ministers quickly bolted steel centre rails onto Tube shelter stairs.",
+        "insight": "Secret internal accountability worked faster than public transparency—though bereaved East End families paid the emotional price."
+      },
+      {
+        "label": "Test Official Morale Claims Carefully",
+        "summary": "‘Blitz spirit’ headlines hid both class tension and genuine structural neglect in working-class shelters.",
+        "insight": "Cross-referencing Ministry of Information releases with local records prevents taking wartime propaganda at face value."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "The National Archives — Bethnal Green Shelter Disaster (HO 199 / HO 207)",
+      "archiveOrMuseum": "The National Archives (Kew)",
+      "note": "Home Office files preserving Laurence Dunne’s 1943 inquiry and post-war release papers.",
+      "url": "https://www.nationalarchives.gov.uk/"
+    },
+    {
+      "title": "Stairway to Heaven Memorial (Bethnal Green)",
+      "archiveOrMuseum": "Bethnal Green Gardens, London E2",
+      "note": "Explore the community memorial dedicated in 2017 to all 173 civilians who died on 3 March 1943.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in TNA Home Office files (Laurence Dunne Inquiry, 1943) and Juliet Gardiner’s Blitz social history"
+}

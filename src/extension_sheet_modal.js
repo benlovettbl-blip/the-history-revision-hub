@@ -245,11 +245,11 @@ if (typeof window !== 'undefined') {
    DIGITAL DIALOG SECTION RENDERERS (ALL 9 FORMATS)
    ========================================================================= */
 
-function renderDebateSectionsHTML(sections = []) {
+function renderDebateSectionsHTML(sections = [], data = {}) {
   if (!Array.isArray(sections) || sections.length === 0) return '';
   return `
     <section class="hh-ext-section" aria-labelledby="hh-ext-debate-heading">
-      ${renderSectionHead('02', 'The Historical Debate', 'Two Views — and Why Historians Still Argue', 'hh-ext-debate-heading')}
+      ${renderSectionHead('02', data.debateEyebrow || 'The Historical Debate', data.debateHeading || 'Two Views — and Why Historians Still Argue', 'hh-ext-debate-heading')}
       <div class="hh-ext-debate-grid">
         ${sections
           .map((sec, idx) => {
@@ -280,13 +280,13 @@ function renderDebateSectionsHTML(sections = []) {
   `;
 }
 
-function renderPrimaryCluesHTML(clues = [], num = '03', eyebrow = 'Archival Detective Work', title = 'Three Verified Primary Clues') {
+function renderPrimaryCluesHTML(clues = [], num = '03', eyebrow = 'Archival Detective Work', title = 'Three Verified Primary Clues', helperNote = 'Click each archival clue below to run the Detective Check against the record.') {
   if (!Array.isArray(clues) || clues.length === 0) return '';
   return `
     <section class="hh-ext-section" aria-labelledby="hh-ext-clues-heading">
       ${renderSectionHead(num, eyebrow, title, 'hh-ext-clues-heading')}
       <div class="hh-w2-tray-bar">
-        <p class="hh-w2-helper-note" style="margin:0;">Click each archival clue below to run the Detective Check against the record.</p>
+        <p class="hh-w2-helper-note" style="margin:0;">${escHtml(helperNote)}</p>
         <span class="hh-w2-counter" data-w1-clue-counter="1">Clues Checked: 0 / ${clues.length}</span>
       </div>
       <div class="hh-ext-clues-stack">
@@ -341,7 +341,7 @@ function renderArchivalLedgerHTML(data) {
         ${
           rowInsights.length > 0
             ? `<div class="hh-w2-tray-bar">
-                <p class="hh-w2-helper-note" style="margin:0;">Click any passenger row in the 1783 register to look beyond the clerk’s cold ink.</p>
+                <p class="hh-w2-helper-note" style="margin:0;">${escHtml(ledger.helperNote || 'Click any passenger row in the 1783 register to look beyond the clerk’s cold ink.')}</p>
                 <span class="hh-w2-counter" data-w1-ledger-counter="1">Rows Inspected: 0 / ${ledger.rows.length}</span>
               </div>`
             : ''
@@ -390,7 +390,7 @@ function renderArchivalLedgerHTML(data) {
   if (profiles.length > 0) {
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-ext-profiles-heading">
-        ${renderSectionHead('03', 'Forgotten Voices Restored', data.profilesHeading || 'Two Parallel Journeys Beyond the Ledger', 'hh-ext-profiles-heading')}
+        ${renderSectionHead('03', data.profilesEyebrow || 'Forgotten Voices Restored', data.profilesHeading || 'Two Parallel Journeys Beyond the Ledger', 'hh-ext-profiles-heading')}
         <div class="hh-ext-two-col">
           ${profiles
             .map(
@@ -404,7 +404,7 @@ function renderArchivalLedgerHTML(data) {
                 <div class="hh-ext-debate-prose">
                   ${(p.paragraphs || []).map((para) => `<p>${escHtml(para)}</p>`).join('')}
                 </div>
-                ${p.aftermathTag ? `<div class="hh-ext-profile-foot"><strong>After 1783:</strong> ${escHtml(p.aftermathTag)}</div>` : ''}
+                ${p.aftermathTag ? `<div class="hh-ext-profile-foot"><strong>${escHtml(p.aftermathLabel || data.aftermathLabel || 'After 1783')}:</strong> ${escHtml(p.aftermathTag)}</div>` : ''}
               </article>
             `,
             )
@@ -424,9 +424,10 @@ function renderObjectBiographyHTML(data) {
   let html = '';
 
   if (profile || callouts.length > 0) {
+    const objCounterLabel = data.anatomyCounterLabel || 'Chart Clues';
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-ext-obj-heading">
-        ${renderSectionHead('02', 'Anatomy of an Artefact', data.anatomyHeading || 'Four Ways to Read This Historical Object', 'hh-ext-obj-heading')}
+        ${renderSectionHead('02', data.anatomyEyebrow || 'Anatomy of an Artefact', data.anatomyHeading || 'Four Ways to Read This Historical Object', 'hh-ext-obj-heading')}
         ${
           profile
             ? `<div class="hh-ext-obj-strip">
@@ -440,8 +441,8 @@ function renderObjectBiographyHTML(data) {
         ${
           callouts.length > 0
             ? `<div class="hh-w2-tray-bar">
-                <p class="hh-w2-helper-note" style="margin:0;">Click each chart hotspot below to uncover how Tupaia’s Pacific chart actually works.</p>
-                <span class="hh-w2-counter" data-w1-obj-counter="1">Chart Clues: 0 / ${callouts.length}</span>
+                <p class="hh-w2-helper-note" style="margin:0;">${escHtml(data.anatomyHelperNote || 'Click each chart hotspot below to uncover how Tupaia’s Pacific chart actually works.')}</p>
+                <span class="hh-w2-counter" data-w1-obj-counter="1" data-w1-obj-counter-label="${escHtml(objCounterLabel)}">${escHtml(objCounterLabel)}: 0 / ${callouts.length}</span>
               </div>`
             : ''
         }
@@ -468,7 +469,7 @@ function renderObjectBiographyHTML(data) {
   if (clash.length > 0) {
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-ext-clash-heading">
-        ${renderSectionHead('03', 'Two Knowledge Systems on One Sheet', data.clashHeading || 'How Two Navigators Read the Same Ocean Differently', 'hh-ext-clash-heading')}
+        ${renderSectionHead('03', data.clashEyebrow || 'Two Knowledge Systems on One Sheet', data.clashHeading || 'How Two Navigators Read the Same Ocean Differently', 'hh-ext-clash-heading')}
         <div class="hh-ext-two-col">
           ${clash
             .map(
@@ -502,9 +503,9 @@ function renderGlobalLocalBridgeHTML(data) {
   if (nodes.length > 0) {
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-ext-pipeline-heading">
-        ${renderSectionHead('02', 'Global-to-Local Pipeline', data.pipelineHeading || 'From World Forests to Hampshire Steam Power', 'hh-ext-pipeline-heading')}
+        ${renderSectionHead('02', data.pipelineEyebrow || 'Global-to-Local Pipeline', data.pipelineHeading || 'From World Forests to Hampshire Steam Power', 'hh-ext-pipeline-heading')}
         <div class="hh-w2-tray-bar">
-          <p class="hh-w2-helper-note" style="margin:0;">Trace each stage below to uncover how empire timber powered Portsmouth’s 45 machines.</p>
+          <p class="hh-w2-helper-note" style="margin:0;">${escHtml(data.pipelineHelperNote || 'Trace each stage below to uncover how empire timber powered Portsmouth’s 45 machines.')}</p>
           <span class="hh-w2-counter" data-w1-stage-counter="1">Stages Traced: 0 / ${nodes.length}</span>
         </div>
         <div class="hh-ext-pipeline-grid">
@@ -535,14 +536,14 @@ function renderGlobalLocalBridgeHTML(data) {
   if (scale || local) {
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-ext-scale-heading">
-        ${renderSectionHead('03', 'Industrial Scale & Local Evidence', scale?.heading || '100 Years Before Henry Ford', 'hh-ext-scale-heading')}
+        ${renderSectionHead('03', scale?.eyebrow || 'Industrial Scale & Local Evidence', scale?.heading || '100 Years Before Henry Ford', 'hh-ext-scale-heading')}
         <div class="hh-ext-two-col">
           ${
             scale
               ? `<article class="hh-ext-scale-card" data-w1-scale-box="1">
-                  <div class="hh-w1-scale-controls" role="group" aria-label="Compare Portsmouth hand-carving with 1808 steam machines">
-                    <button type="button" class="hh-w1-scale-btn is-active" data-w1-scale-mode="before">1803 Hand-Carving</button>
-                    <button type="button" class="hh-w1-scale-btn" data-w1-scale-mode="after">1808 Steam Mills</button>
+                  <div class="hh-w1-scale-controls" role="group" aria-label="Compare before and after evidence">
+                    <button type="button" class="hh-w1-scale-btn is-active" data-w1-scale-mode="before">${escHtml(scale.beforeBtnLabel || scale.beforeLabel || '1803 Hand-Carving')}</button>
+                    <button type="button" class="hh-w1-scale-btn" data-w1-scale-mode="after">${escHtml(scale.afterBtnLabel || scale.afterLabel || '1808 Steam Mills')}</button>
                     <button type="button" class="hh-w1-scale-btn" data-w1-scale-mode="both">Compare Both</button>
                   </div>
                   <div class="hh-ext-scale-pair">
@@ -586,11 +587,12 @@ function renderForensicCasefileHTML(data) {
   let html = '';
 
   if (exhibits.length > 0) {
+    const exhibitBtnText = data.exhibitRevealLabel || 'Run CID Test';
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-ext-forensic-heading">
-        ${renderSectionHead('02', 'Scotland Yard Evidence Desk', data.exhibitsHeading || 'Testing Three Contested 1888 Exhibits', 'hh-ext-forensic-heading')}
+        ${renderSectionHead('02', data.exhibitsEyebrow || 'Scotland Yard Evidence Desk', data.exhibitsHeading || 'Testing Three Contested 1888 Exhibits', 'hh-ext-forensic-heading')}
         <div class="hh-w2-tray-bar">
-          <p class="hh-w2-helper-note" style="margin:0;">Read the chain of custody, then run the CID test on each 1888 exhibit.</p>
+          <p class="hh-w2-helper-note" style="margin:0;">${escHtml(data.exhibitsHelperNote || 'Read the chain of custody, then run the CID test on each 1888 exhibit.')}</p>
           <span class="hh-w2-counter" data-w1-exhibit-counter="1">Exhibits Tested: 0 / ${exhibits.length}</span>
         </div>
         <div class="hh-ext-three-col">
@@ -605,13 +607,13 @@ function renderForensicCasefileHTML(data) {
                 <h3>${escHtml(ex.title || '')}</h3>
                 ${ex.quoteOrExtract ? `<blockquote class="hh-ext-clue-quote">${escHtml(ex.quoteOrExtract)}</blockquote>` : ''}
                 <div class="hh-ext-exhibit-rows">
-                  ${ex.custodyCheck ? `<p><strong>Chain of custody:</strong> ${escHtml(ex.custodyCheck)}</p>` : ''}
+                  ${ex.custodyCheck ? `<p><strong>${escHtml(ex.custodyLabel || data.custodyLabel || 'Chain of custody')}:</strong> ${escHtml(ex.custodyCheck)}</p>` : ''}
                 </div>
                 <button type="button" class="hh-w1-reveal-btn" data-w1-exhibit-test="${i}" aria-expanded="false">
-                  <i class="fa-solid fa-microscope" aria-hidden="true"></i> Run CID Test
+                  <i class="fa-solid fa-microscope" aria-hidden="true"></i> ${escHtml(exhibitBtnText)}
                 </button>
                 <div class="hh-w1-reveal-panel" hidden>
-                  ${ex.forensicClue ? `<p style="margin:0 0 6px 0;"><strong>Forensic test:</strong> ${escHtml(ex.forensicClue)}</p>` : ''}
+                  ${ex.forensicClue ? `<p style="margin:0 0 6px 0;"><strong>${escHtml(ex.forensicCheckLabel || data.forensicCheckLabel || 'Forensic test')}:</strong> ${escHtml(ex.forensicClue)}</p>` : ''}
                   ${ex.verdictTag ? `<div class="hh-ext-exhibit-verdict">${escHtml(ex.verdictTag)}</div>` : ''}
                 </div>
               </article>
@@ -648,19 +650,19 @@ function renderScholarshipStretchHTML(data) {
   if (ladder.length > 0) {
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-ext-ladder-heading">
-        ${renderSectionHead('02', 'University Analytical Framework', data.ladderHeading || 'The Four-Tier Spectrum of Dissent Under Dictatorship', 'hh-ext-ladder-heading')}
+        ${renderSectionHead('02', data.ladderEyebrow || 'University Analytical Framework', data.ladderHeading || 'The Four-Tier Spectrum of Dissent Under Dictatorship', 'hh-ext-ladder-heading')}
         <div class="hh-ext-ladder-grid">
           ${ladder
             .map(
               (tier, idx) => `
               <article class="hh-ext-ladder-step tier-${idx + 1}">
                 <div class="hh-ext-ladder-top">
-                  <span class="hh-ext-ladder-num">Tier ${escHtml(tier.tierNum || idx + 1)}</span>
+                  <span class="hh-ext-ladder-num">${escHtml(tier.tierBadge || `Tier ${tier.tierNum || idx + 1}`)}</span>
                   ${tier.germanTerm ? `<span class="hh-ext-ladder-term">${escHtml(tier.germanTerm)}</span>` : ''}
                 </div>
                 <h3>${escHtml(tier.label || '')}</h3>
                 <p class="hh-ext-ladder-def">${escHtml(tier.definition || '')}</p>
-                ${tier.examples ? `<div class="hh-ext-ladder-ex"><strong>Examples:</strong> ${escHtml(tier.examples)}</div>` : ''}
+                ${tier.examples ? `<div class="hh-ext-ladder-ex"><strong>${escHtml(tier.examplesLabel || data.examplesLabel || 'Examples')}:</strong> ${escHtml(tier.examples)}</div>` : ''}
               </article>
             `,
             )
@@ -670,7 +672,7 @@ function renderScholarshipStretchHTML(data) {
           quickClassify.length > 0
             ? `<div class="hh-w1-sorter-box">
                 <div class="hh-w2-tray-bar">
-                  <p class="hh-w2-helper-note" style="margin:0;">Test Peukert’s framework: click Tier 1–4 for each real 1933–1939 case.</p>
+                  <p class="hh-w2-helper-note" style="margin:0;">${escHtml(data.classifyHelperNote || 'Test Peukert’s framework: click Tier 1–4 for each real 1933–1939 case.')}</p>
                   <span class="hh-w2-counter" data-w1-sort-counter="1">Cases Classified: 0 / ${quickClassify.length}</span>
                 </div>
                 <div class="hh-w1-sorter-grid">
@@ -683,7 +685,7 @@ function renderScholarshipStretchHTML(data) {
                           ${[1, 2, 3, 4]
                             .map(
                               (t) =>
-                                `<button type="button" class="hh-w1-tier-btn" data-w1-tier-item="${i}" data-w1-tier-val="${t}" aria-pressed="false">Tier ${t}</button>`,
+                                `<button type="button" class="hh-w1-tier-btn" data-w1-tier-item="${i}" data-w1-tier-val="${t}" aria-pressed="false">${escHtml(data.tierBtnPrefix || 'Tier')} ${t}</button>`,
                             )
                             .join('')}
                         </div>
@@ -703,7 +705,7 @@ function renderScholarshipStretchHTML(data) {
   if (scholars.length > 0) {
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-ext-scholars-heading">
-        ${renderSectionHead('03', 'Grade 8/9 Historiography', data.scholarsHeading || 'How Leading Historians Disagree', 'hh-ext-scholars-heading')}
+        ${renderSectionHead('03', data.scholarsEyebrow || 'Grade 8/9 Historiography', data.scholarsHeading || 'How Leading Historians Disagree', 'hh-ext-scholars-heading')}
         <div class="hh-ext-two-col">
           ${scholars
             .map(
@@ -717,7 +719,7 @@ function renderScholarshipStretchHTML(data) {
                 <div class="hh-ext-debate-prose">
                   <p>${escHtml(sc.argument || '')}</p>
                 </div>
-                ${sc.critiqueNote ? `<p class="hh-ext-clue-analysis" style="margin-top:8px;"><strong>Paper 3 Q3(d) edge:</strong> ${escHtml(sc.critiqueNote)}</p>` : ''}
+                ${sc.critiqueNote ? `<p class="hh-ext-clue-analysis" style="margin-top:8px;"><strong>${escHtml(sc.critiqueLabel || data.critiqueLabel || 'Paper 3 Q3(d) edge')}:</strong> ${escHtml(sc.critiqueNote)}</p>` : ''}
               </article>
             `,
             )
@@ -736,11 +738,12 @@ function renderDiplomaticCrossroadsHTML(data) {
   let html = '';
 
   if (matrix.length > 0) {
+    const catchBtnLabel = data.catchRevealLabel || 'Expose Diplomatic Catch';
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-ext-matrix-heading">
-        ${renderSectionHead('02', 'Side-by-Side Clause Audit', data.matrixHeading || 'Three Wartime Commitments on One Strip of Land', 'hh-ext-matrix-heading')}
+        ${renderSectionHead('02', data.matrixEyebrow || 'Side-by-Side Clause Audit', data.matrixHeading || 'Three Wartime Commitments on One Strip of Land', 'hh-ext-matrix-heading')}
         <div class="hh-w2-tray-bar">
-          <p class="hh-w2-helper-note" style="margin:0;">Read what each pledge seemed to say, then expose its hidden diplomatic catch.</p>
+          <p class="hh-w2-helper-note" style="margin:0;">${escHtml(data.matrixHelperNote || 'Read what each pledge seemed to say, then expose its hidden diplomatic catch.')}</p>
           <span class="hh-w2-counter" data-w1-catch-counter="1">Clauses Audited: 0 / ${matrix.length}</span>
         </div>
         <div class="hh-ext-three-col">
@@ -755,15 +758,15 @@ function renderDiplomaticCrossroadsHTML(data) {
                 <h3>${escHtml(m.document || '')}</h3>
                 ${m.exactQuote ? `<blockquote class="hh-ext-clue-quote">${escHtml(m.exactQuote)}</blockquote>` : ''}
                 <div class="hh-ext-exhibit-rows">
-                  ${m.promiseSummary ? `<p><strong>What it appeared to promise:</strong> ${escHtml(m.promiseSummary)}</p>` : ''}
+                  ${m.promiseSummary ? `<p><strong>${escHtml(m.promiseLabel || data.promiseLabel || 'What it appeared to promise')}:</strong> ${escHtml(m.promiseSummary)}</p>` : ''}
                 </div>
                 ${
                   m.catchOrAmbiguity
                     ? `<button type="button" class="hh-w1-reveal-btn" data-w1-catch-toggle="${i}" aria-expanded="false">
-                        <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i> Expose Diplomatic Catch
+                        <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i> ${escHtml(catchBtnLabel)}
                       </button>
                       <div class="hh-w1-reveal-panel is-amber" hidden>
-                        <strong>The diplomatic catch:</strong> ${escHtml(m.catchOrAmbiguity)}
+                        <strong>${escHtml(m.catchLabel || data.catchLabel || 'The diplomatic catch')}:</strong> ${escHtml(m.catchOrAmbiguity)}
                       </div>`
                     : ''
                 }
@@ -800,7 +803,7 @@ function renderCipherDecodeHTML(data) {
   if (puzzle) {
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-ext-cipher-heading">
-        ${renderSectionHead('02', 'Walsingham’s Codebreaking Desk', puzzle.heading || 'Crack the 1586 Beer-Barrel Cipher', 'hh-ext-cipher-heading')}
+        ${renderSectionHead('02', puzzle.eyebrow || 'Walsingham’s Codebreaking Desk', puzzle.heading || 'Crack the 1586 Beer-Barrel Cipher', 'hh-ext-cipher-heading')}
         <div class="hh-ext-cipher-box">
           ${puzzle.contextNote ? `<p class="hh-ext-cipher-intro">${escHtml(puzzle.contextNote)}</p>` : ''}
           <div class="hh-ext-cipher-key">
@@ -832,9 +835,9 @@ function renderCipherDecodeHTML(data) {
   if (options.length > 0) {
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-ext-cabinet-heading">
-        ${renderSectionHead('03', 'Privy Council Crossroads (1586–1587)', data.cabinetHeading || 'Four Impossible Choices on Elizabeth I’s Desk', 'hh-ext-cabinet-heading')}
+        ${renderSectionHead('03', data.cabinetEyebrow || 'Privy Council Crossroads (1586–1587)', data.cabinetHeading || 'Four Impossible Choices on Elizabeth I’s Desk', 'hh-ext-cabinet-heading')}
         <div class="hh-w2-tray-bar">
-          <p class="hh-w2-helper-note" style="margin:0;">Read the upside of each course of action, then click to weigh its fatal risk.</p>
+          <p class="hh-w2-helper-note" style="margin:0;">${escHtml(data.cabinetHelperNote || 'Read the upside of each course of action, then click to weigh its fatal risk.')}</p>
           <span class="hh-w2-counter" data-w1-cabinet-counter="1">Options Weighed: 0 / ${options.length}</span>
         </div>
         <div class="hh-ext-quad-grid">
@@ -876,12 +879,13 @@ function renderKs2DetectiveHTML(data, slug) {
   let html = '';
 
   if (cards.length > 0) {
+    const ks2CounterLabel = data.cluesCounterLabel || 'Treasures Checked';
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-ext-ks2-clues-heading">
-        ${renderSectionHead('02', 'Treasure Clues From Mound 1', data.cluesHeading || 'Four Real Objects Found Inside the Ghost Ship', 'hh-ext-ks2-clues-heading')}
+        ${renderSectionHead('02', data.cluesEyebrow || 'Treasure Clues From Mound 1', data.cluesHeading || 'Four Real Objects Found Inside the Ghost Ship', 'hh-ext-ks2-clues-heading')}
         <div class="hh-w2-tray-bar">
-          <p class="hh-w2-helper-note" style="margin:0;">Tap each treasure card to open the History Detective clue inside!</p>
-          <span class="hh-w2-counter is-ks2" data-w1-ks2-counter="1">Treasures Checked: 0 / ${cards.length}</span>
+          <p class="hh-w2-helper-note" style="margin:0;">${escHtml(data.cluesHelperNote || 'Tap each treasure card to open the History Detective clue inside!')}</p>
+          <span class="hh-w2-counter is-ks2" data-w1-ks2-counter="1" data-w1-ks2-counter-label="${escHtml(ks2CounterLabel)}">${escHtml(ks2CounterLabel)}: 0 / ${cards.length}</span>
         </div>
         <div class="hh-ext-quad-grid">
           ${cards
@@ -890,7 +894,7 @@ function renderKs2DetectiveHTML(data, slug) {
               <button type="button" class="hh-ext-quad-card is-ks2-clue hh-w1-tap-card is-ks2" data-w1-ks2-clue="${i}" aria-pressed="false">
                 <div class="hh-ext-quad-head">
                   <span class="hh-ext-quad-code">${escHtml(c.clueNum || `Clue ${i + 1}`)}</span>
-                  <span class="hh-w2-stamp-pill">Tap for clue</span>
+                  <span class="hh-w2-stamp-pill">${escHtml(data.clueTapPill || 'Tap for clue')}</span>
                   ${c.originTag ? `<span class="hh-ext-clue-origin">${escHtml(c.originTag)}</span>` : ''}
                   <h3>${escHtml(c.title || '')}</h3>
                 </div>
@@ -908,7 +912,7 @@ function renderKs2DetectiveHTML(data, slug) {
   if (checklist && Array.isArray(checklist.items) && checklist.items.length > 0) {
     html += `
       <section class="hh-ext-section" aria-labelledby="hh-ext-ks2-check-heading">
-        ${renderSectionHead('03', 'Crack the Mystery', checklist.heading || 'Tick the Clues That Point to King Raedwald', 'hh-ext-ks2-check-heading')}
+        ${renderSectionHead('03', checklist.eyebrow || 'Crack the Mystery', checklist.heading || 'Tick the Clues That Point to King Raedwald', 'hh-ext-ks2-check-heading')}
         <div class="hh-ext-checklist-box">
           ${checklist.items
             .map((item, idx) => {
@@ -953,7 +957,7 @@ function renderFormatBodyDialogHTML(data, slug) {
       return renderKs2DetectiveHTML(data, slug);
     case 'historiography_debate':
     default:
-      return `${renderDebateSectionsHTML(data.debateSections)}${renderPrimaryCluesHTML(data.primaryClues)}`;
+      return `${renderDebateSectionsHTML(data.debateSections, data)}${renderPrimaryCluesHTML(data.primaryClues, '03', data.cluesEyebrow || 'Archival Detective Work', data.cluesHeading || 'Three Verified Primary Clues', data.cluesHelperNote || 'Click each archival clue below to run the Detective Check against the record.')}`;
   }
 }
 
@@ -1180,7 +1184,7 @@ function renderFormatBodyPrintHTML(data) {
                         ${p.origin ? `<div class="p-sub">${escHtml(p.origin)}</div>` : ''}
                       </div>
                       ${(p.paragraphs || []).map((para) => `<p>${escHtml(para)}</p>`).join('')}
-                      ${p.aftermathTag ? `<p class="p-foot-note"><strong>After 1783:</strong> ${escHtml(p.aftermathTag)}</p>` : ''}
+                      ${p.aftermathTag ? `<p class="p-foot-note"><strong>${escHtml(p.aftermathLabel || data.aftermathLabel || 'After 1783')}:</strong> ${escHtml(p.aftermathTag)}</p>` : ''}
                     </article>
                   `,
                   )
@@ -1304,7 +1308,7 @@ function renderFormatBodyPrintHTML(data) {
     const debrief = data.forensicDebrief;
     return `
       <section class="p-sec">
-        <h2 class="sec-title">${escHtml(data.exhibitsHeading || 'Scotland Yard Evidence Desk — Three Exhibits')}</h2>
+        <h2 class="sec-title">${escHtml(data.printExhibitsHeading || data.exhibitsHeading || 'Scotland Yard Evidence Desk — Three Exhibits')}</h2>
         <div class="grid-3">
           ${exhibits
             .map(
@@ -1315,8 +1319,8 @@ function renderFormatBodyPrintHTML(data) {
                   <h3>${escHtml(ex.title || '')}</h3>
                 </div>
                 ${ex.quoteOrExtract ? `<p class="p-quote">${escHtml(ex.quoteOrExtract)}</p>` : ''}
-                ${ex.custodyCheck ? `<p><strong>Custody:</strong> ${escHtml(ex.custodyCheck)}</p>` : ''}
-                ${ex.forensicClue ? `<p><strong>Test:</strong> ${escHtml(ex.forensicClue)}</p>` : ''}
+                ${ex.custodyCheck ? `<p><strong>${escHtml(ex.custodyLabel || data.custodyLabel || 'Custody')}:</strong> ${escHtml(ex.custodyCheck)}</p>` : ''}
+                ${ex.forensicClue ? `<p><strong>${escHtml(ex.printForensicLabel || data.printForensicLabel || 'Test')}:</strong> ${escHtml(ex.forensicClue)}</p>` : ''}
                 ${ex.verdictTag ? `<div class="p-verdict-pill">${escHtml(ex.verdictTag)}</div>` : ''}
               </article>
             `,
@@ -1370,7 +1374,7 @@ function renderFormatBodyPrintHTML(data) {
                   <h3>${escHtml(sc.scholar || '')}${sc.workAndYear ? ` (${escHtml(sc.workAndYear)})` : ''}</h3>
                 </div>
                 <p>${escHtml(sc.argument || '')}</p>
-                ${sc.critiqueNote ? `<p class="p-foot-note"><strong>Grade 9 edge:</strong> ${escHtml(sc.critiqueNote)}</p>` : ''}
+                ${sc.critiqueNote ? `<p class="p-foot-note"><strong>${escHtml(sc.printCritiqueLabel || data.printCritiqueLabel || 'Grade 9 edge')}:</strong> ${escHtml(sc.critiqueNote)}</p>` : ''}
               </article>
             `,
             )
@@ -1396,8 +1400,8 @@ function renderFormatBodyPrintHTML(data) {
                   <h3>${escHtml(m.document || '')}</h3>
                 </div>
                 ${m.exactQuote ? `<p class="p-quote">${escHtml(m.exactQuote)}</p>` : ''}
-                ${m.promiseSummary ? `<p><strong>Promise:</strong> ${escHtml(m.promiseSummary)}</p>` : ''}
-                ${m.catchOrAmbiguity ? `<p class="p-foot-note"><strong>Catch:</strong> ${escHtml(m.catchOrAmbiguity)}</p>` : ''}
+                ${m.promiseSummary ? `<p><strong>${escHtml(m.printPromiseLabel || data.printPromiseLabel || 'Promise')}:</strong> ${escHtml(m.promiseSummary)}</p>` : ''}
+                ${m.catchOrAmbiguity ? `<p class="p-foot-note"><strong>${escHtml(m.printCatchLabel || data.printCatchLabel || 'Catch')}:</strong> ${escHtml(m.catchOrAmbiguity)}</p>` : ''}
               </article>
             `,
             )
@@ -1463,7 +1467,7 @@ function renderFormatBodyPrintHTML(data) {
     const checklist = data.tickChecklist;
     return `
       <section class="p-sec">
-        <h2 class="sec-title">${escHtml(data.cluesHeading || 'Four Real Treasures Found in Mound 1')}</h2>
+        <h2 class="sec-title">${escHtml(data.printCluesHeading || data.cluesHeading || 'Four Real Treasures Found in Mound 1')}</h2>
         <div class="grid-2">
           ${cards
             .map(
@@ -1501,12 +1505,12 @@ function renderFormatBodyPrintHTML(data) {
   const clues = Array.isArray(data.primaryClues) ? data.primaryClues.slice(0, 3) : [];
   return `
     <section class="p-sec">
-      <h2 class="sec-title">Two Sides of the Debate</h2>
+      <h2 class="sec-title">${escHtml(data.printDebateHeading || 'Two Sides of the Debate')}</h2>
       ${topPair.length > 0 ? `<div class="grid-2">${topPair.map(renderPrintSectionBox).join('')}</div>` : ''}
       ${synthesis ? `<div style="margin-top:1.5mm;">${renderPrintSectionBox(synthesis)}</div>` : ''}
     </section>
     <section class="p-sec">
-      <h2 class="sec-title">Three Verified Primary Clues</h2>
+      <h2 class="sec-title">${escHtml(data.printCluesHeading || data.cluesHeading || 'Three Verified Primary Clues')}</h2>
       <div class="grid-3">
         ${clues
           .map(
@@ -1533,9 +1537,10 @@ export function buildExtensionPrintDocumentHTML(data, savedNote = '') {
   const curiosity = Array.isArray(data.furtherCuriosity) ? data.furtherCuriosity : [];
   const cleanNote = String(savedNote || '').trim();
   const fmt = resolveFormat(data);
-  const isDenseDebate = fmt === 'historiography_debate';
-  const isVeryCompact = ['sidcup_tin_noses_1917', 'john_snow_two_outliers'].includes(String(data?.slug || ''));
-  const isWave2Spacious = isVeryCompact || ['montgomery_strategy_switchboard', 'darius_behistun_alibi', 'stalin_famine_red_pen', 'ks2_vindolanda_birthday_invite'].includes(String(data?.slug || ''));
+  const density = String(data?.printDensity || '').trim().toLowerCase();
+  const isDenseDebate = fmt === 'historiography_debate' || density === 'dense';
+  const isVeryCompact = density === 'compact' || ['sidcup_tin_noses_1917', 'john_snow_two_outliers'].includes(String(data?.slug || ''));
+  const isWave2Spacious = density === 'spacious' || isVeryCompact || ['montgomery_strategy_switchboard', 'darius_behistun_alibi', 'stalin_famine_red_pen', 'ks2_vindolanda_birthday_invite'].includes(String(data?.slug || ''));
   const isKs2 = isKs2ExtensionEntry(data) || isKs2Format(fmt);
   const ksFooter = resolveKeyStageFooterLabel(data);
   const kicker = resolveKickerLabel(data);
@@ -2120,24 +2125,28 @@ export function bindWave1InteractiveHandlers(dialog, data) {
     '<i class="fa-solid fa-eye-slash" aria-hidden="true"></i> Hide Detective Check',
   );
 
-  // 2. Whitechapel 1888 (forensic_casefile)
+  // 2. Whitechapel 1888 / Forensic Casefile
+  const exhibitRevealBtnHtml = `<i class="fa-solid fa-microscope" aria-hidden="true"></i> ${escHtml(data.exhibitRevealLabel || 'Run CID Test')}`;
+  const exhibitHideBtnHtml = `<i class="fa-solid fa-eye-slash" aria-hidden="true"></i> ${escHtml(data.exhibitHideLabel || 'Hide CID Result')}`;
   bindPanelReveal(
     '[data-w1-exhibit-test]',
     '[data-w1-exhibit-wrap]',
     '[data-w1-exhibit-counter]',
     'Exhibits Tested',
-    '<i class="fa-solid fa-microscope" aria-hidden="true"></i> Run CID Test',
-    '<i class="fa-solid fa-eye-slash" aria-hidden="true"></i> Hide CID Result',
+    exhibitRevealBtnHtml,
+    exhibitHideBtnHtml,
   );
 
-  // 3. Mandate Three Letters (diplomatic_crossroads)
+  // 3. Mandate Three Letters / Diplomatic Crossroads
+  const catchRevealBtnHtml = `<i class="fa-solid fa-scale-balanced" aria-hidden="true"></i> ${escHtml(data.catchRevealLabel || 'Expose Diplomatic Catch')}`;
+  const catchHideBtnHtml = `<i class="fa-solid fa-eye-slash" aria-hidden="true"></i> ${escHtml(data.catchHideLabel || 'Hide Diplomatic Catch')}`;
   bindPanelReveal(
     '[data-w1-catch-toggle]',
     '[data-w1-catch-wrap]',
     '[data-w1-catch-counter]',
     'Clauses Audited',
-    '<i class="fa-solid fa-scale-balanced" aria-hidden="true"></i> Expose Diplomatic Catch',
-    '<i class="fa-solid fa-eye-slash" aria-hidden="true"></i> Hide Diplomatic Catch',
+    catchRevealBtnHtml,
+    catchHideBtnHtml,
   );
 
   // 4. Babington Cipher Cabinet Options (cipher_decode)
@@ -2226,10 +2235,11 @@ export function bindWave1InteractiveHandlers(dialog, data) {
     });
   }
 
-  // 7. Tupaia Chart Hotspot Cards (object_biography)
+  // 7. Tupaia Chart / Object Biography Hotspot Cards (object_biography)
   const objCards = dialog.querySelectorAll('[data-w1-obj-card]');
   if (objCards.length > 0) {
     const counter = dialog.querySelector('[data-w1-obj-counter]');
+    const counterLabel = counter?.getAttribute('data-w1-obj-counter-label') || 'Chart Clues';
     const checked = new Set();
     objCards.forEach((card) => {
       card.addEventListener('click', () => {
@@ -2246,7 +2256,7 @@ export function bindWave1InteractiveHandlers(dialog, data) {
         if (pill) pill.textContent = willOpen ? 'Inspected' : 'Tap to inspect';
         if (willOpen) checked.add(idx);
         else checked.delete(idx);
-        if (counter) counter.textContent = `Chart Clues: ${checked.size} / ${objCards.length}`;
+        if (counter) counter.textContent = `${counterLabel}: ${checked.size} / ${objCards.length}`;
       });
     });
   }
@@ -2286,10 +2296,13 @@ export function bindWave1InteractiveHandlers(dialog, data) {
     });
   }
 
-  // 9. KS2 Sutton Hoo Treasure Clues (ks2_detective)
+  // 9. KS2 History Detective Clues (ks2_detective)
   const ks2Cards = dialog.querySelectorAll('[data-w1-ks2-clue]');
   if (ks2Cards.length > 0) {
     const counter = dialog.querySelector('[data-w1-ks2-counter]');
+    const counterLabel = counter?.getAttribute('data-w1-ks2-counter-label') || 'Treasures Checked';
+    const tapLabel = data.clueTapPill || 'Tap for clue';
+    const doneLabel = data.clueDonePill || 'Found!';
     const checked = new Set();
     ks2Cards.forEach((card) => {
       card.addEventListener('click', () => {
@@ -2303,10 +2316,10 @@ export function bindWave1InteractiveHandlers(dialog, data) {
           if (willOpen) hint.removeAttribute('hidden');
           else hint.setAttribute('hidden', '');
         }
-        if (pill) pill.textContent = willOpen ? 'Found!' : 'Tap for clue';
+        if (pill) pill.textContent = willOpen ? doneLabel : tapLabel;
         if (willOpen) checked.add(idx);
         else checked.delete(idx);
-        if (counter) counter.textContent = `Treasures Checked: ${checked.size} / ${ks2Cards.length}`;
+        if (counter) counter.textContent = `${counterLabel}: ${checked.size} / ${ks2Cards.length}`;
       });
     });
   }

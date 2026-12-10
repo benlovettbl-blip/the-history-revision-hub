@@ -1,0 +1,107 @@
+{
+  "slug": "charles_i_trial_putney_debate",
+  "unitId": "monarchy_religion_power",
+  "lessonIndex": 3,
+  "keyStage": "KS3",
+  "format": "historiography_debate",
+  "badge": "Historiography Debate • 1649",
+  "readingMinutes": 5,
+  "title": "People’s Justice or Military Coup? The 1649 Trial of Charles I",
+  "subtitle": "Did Parliament execute a tyrant to win English liberty, or did a radical minority of army officers force regicide on an unwilling nation?",
+  "mysteryHook": "On 30 January 1649, King Charles I walked onto a frost-covered scaffold outside Whitehall Palace and was beheaded in front of a stunned London crowd. For centuries, admirers hailed the trial as the birth of modern democracy—yet less than half of the 135 appointed judges turned up, and only 59 signed the death warrant.",
+  "debateSections": [
+    {
+      "roleLabel": "The Whig Liberty View",
+      "tone": "traditional",
+      "heading": "Putting the Law Above the Crown (19th-Century Tradition)",
+      "paragraphs": [
+        "Traditional ‘Whig’ historians saw Charles I’s trial as a bold step toward parliamentary democracy. After two bloody civil wars, Charles refused to accept limits on his Divine Right rule and secretly invited a Scottish army to invade England in 1648.",
+        "By charging Charles as a “Man of Blood” accountable to the House of Commons, MPs declared that kings were public servants rather than untouchable rulers chosen by God."
+      ]
+    },
+    {
+      "roleLabel": "The Revisionist Challenge",
+      "tone": "challenge",
+      "heading": "Pride’s Purge & A Reluctant Court (Modern Scholarship)",
+      "paragraphs": [
+        "Modern historians such as Conrad Russell and John Morrill argue that almost nobody wanted regicide—even in 1648. Colonel Pride had to bar or arrest over 200 moderate MPs in December 1648 so the tiny Rump Parliament could set up a special court.",
+        "Once inside Westminster Hall, the High Court faced sharp resistance: only 59 of 135 commissioners signed the death warrant, and the House of Lords rejected the trial outright."
+      ]
+    },
+    {
+      "roleLabel": "Why Historians Still Argue",
+      "tone": "synthesis",
+      "heading": "Soldiers, Levellers, and the Crowd’s “Dismal Groan”",
+      "paragraphs": [
+        "Historians also look to the 1647 Putney Debates, where ordinary New Model Army Levellers demanded votes for every free man—only for Cromwell and Ireton to block universal suffrage. Was 1649 a radical revolution or a tightly controlled officers’ coup?",
+        "Eyewitness Philip Henry wrote that when the axe fell, “there was such a groan by the thousands then present, as I never heard before.” Even without popular backing, putting a reigning king on trial forever shattered absolute monarchy in Britain."
+      ]
+    }
+  ],
+  "primaryClues": [
+    {
+      "label": "Clue 1",
+      "title": "Charles I’s Challenge to the Court",
+      "date": "20 January 1649",
+      "sourceAttribution": "State Trials / Parliamentary Archives (HL/PO/JO/10/1/284)",
+      "quoteOrSummary": "Standing before John Bradshaw’s High Court in Westminster Hall, Charles refused to plead: “I would know by what power I am called hither... I see no House of Lords here that may constitute a Parliament, and the King too should be there.”",
+      "whyItMatters": "Charles exposed a real legal problem: no English law existed for trying a king, and the Lords had refused to take part.",
+      "rightsTier": "Public Domain archival record"
+    },
+    {
+      "label": "Clue 2",
+      "title": "The Death Warrant Signatures",
+      "date": "29 January 1649",
+      "sourceAttribution": "Parliamentary Archives (HL/PO/JO/10/1/297)",
+      "quoteOrSummary": "Out of 135 men named as commissioners to judge the King, only 68 attended the sessions consistently and just 59 placed their wax seals and signatures on the parchment death warrant—several only after intense pressure from Cromwell.",
+      "whyItMatters": "The missing 76 names show how deeply divided even the purged Parliament remained over killing an anointed monarch.",
+      "rightsTier": "Public Domain parliamentary record"
+    },
+    {
+      "label": "Clue 3",
+      "title": "Colonel Rainsborough at the Putney Debates",
+      "date": "29 October 1647",
+      "sourceAttribution": "The Clarke Manuscripts (Worcester College, Oxford)",
+      "quoteOrSummary": "During army debates in Putney Church, Leveller Thomas Rainsborough argued: “The poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that government.”",
+      "whyItMatters": "Proves ordinary soldiers pushed far bolder democratic ideas than Cromwell’s officers ever allowed in 1649.",
+      "rightsTier": "Public Domain manuscript transcript"
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "Was January 1649 Justice or a Coup?",
+    "question": "Which interpretation fits the surviving 1647–1649 archival clues best?",
+    "options": [
+      {
+        "label": "A Minority Army Coup",
+        "summary": "Without Pride’s Purge and 76 absent judges, MPs would never have voted to execute Charles I.",
+        "insight": "Revisionist historians point to the 59 signatures and Philip Henry’s “dismal groan” to show regicide lacked national consent."
+      },
+      {
+        "label": "Last Resort Against a Oath-Breaker",
+        "summary": "Charles’s secret 1648 Scottish invasion convinced army leaders he could never be trusted on the throne.",
+        "insight": "Even reluctant judges felt another civil war was inevitable if Charles kept his crown and army."
+      },
+      {
+        "label": "Revolutionary Precedent, Limited Democracy",
+        "summary": "Executing a king changed constitutional law forever, yet officers still blocked the Levellers’ vote.",
+        "insight": "Separating 1649 regicide from 1647 Putney debates avoids pretending Cromwell built modern democracy."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Death Warrant of King Charles I (1649)",
+      "archiveOrMuseum": "UK Parliamentary Archives",
+      "note": "Inspect the original signed parchment showing all 59 commissioners’ seals.",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/collections/deathwarrant/"
+    },
+    {
+      "title": "The Putney Debates Transcripts (1647)",
+      "archiveOrMuseum": "Worcester College, Oxford (Clarke Papers)",
+      "note": "Read the shorthand notes taken by William Clarke as soldiers debated votes for all.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in UK Parliamentary Archives (1649), Clarke Manuscripts (1647), and Conrad Russell / John Morrill scholarship"
+}

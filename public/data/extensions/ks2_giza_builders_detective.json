@@ -1,0 +1,97 @@
+{
+  "slug": "ks2_giza_builders_detective",
+  "unitId": "ks2_ancient_egypt",
+  "lessonIndex": 1,
+  "keyStage": "KS2",
+  "keyStageLabel": "Key Stage 2 History Detective",
+  "kickerLabel": "History Detective Sheet",
+  "hookLabel": "01 • The Pyramid Builders Mystery",
+  "format": "ks2_detective",
+  "badge": "History Detective • c. 2560 BC",
+  "readingMinutes": 4,
+  "title": "History Detective: Did Slaves Build the Great Pyramid — or Paid Egyptian Teams?",
+  "subtitle": "Test ancient Greek rumours against 4,500-year-old papyrus logbooks and Giza’s buried bakeries!",
+  "mysteryHook": "Two thousand years after Pharaoh Khufu’s Great Pyramid rose at Giza, Greek visitor Herodotus wrote that 100,000 forced slaves dragged the stones under whips. Yet modern archaeologists digging right beside the pyramids—and opening a 4,500-year-old Red Sea cave—found proof that tells a completely different story!",
+  "cluesEyebrow": "Four Giza Archaeological Clues",
+  "cluesHeading": "Four Clues That Cracked the Pyramid Builders Myth",
+  "cluesHelperNote": "Tap each clue card below to compare old rumours against real Egyptian archaeology!",
+  "cluesCounterLabel": "Clues Checked",
+  "printCluesHeading": "Four Clues From Giza & the Red Sea (c. 2560 BC)",
+  "clueCards": [
+    {
+      "clueNum": "Clue 1",
+      "originTag": "Wadi al-Jarf Cave (2013 Find)",
+      "title": "Inspector Merer’s Papyrus Diary",
+      "whatWasFound": "In 2013, diggers found the world’s oldest papyrus logbooks—written by boat captain Merer hauling white Tura limestone to Khufu’s pyramid!",
+      "detectiveHint": "Merer listed daily bread, beer, and dates paid to his 200-man boat crew—like a modern team logbook, not a slave chain."
+    },
+    {
+      "clueNum": "Clue 2",
+      "originTag": "Heit el-Ghurab, Giza",
+      "title": "The Builders’ Village & Bakeries",
+      "whatWasFound": "Right beside the pyramids, archaeologists uncovered neat bunkhouses, giant bread ovens, and thousands of prime young cattle and goat bones.",
+      "detectiveHint": "Workers ate prime beef and fish every day! Forced slaves were never fed royal-quality meat feasts."
+    },
+    {
+      "clueNum": "Clue 3",
+      "originTag": "Workers’ Cemetery, Giza",
+      "title": "Honoured Tombs & Set Broken Bones",
+      "whatWasFound": "Skeletons buried respectfully near Khufu’s pyramid showed heavy back wear—plus broken arms cleanly set in splints by skilled doctors.",
+      "detectiveHint": "Builders received real medical care and honourable mud-brick tombs right in the Pharaoh’s shadow!"
+    },
+    {
+      "clueNum": "Clue 4",
+      "originTag": "Graffiti Inside Khufu’s Chambers",
+      "title": "Proud Team Names Painted in Red",
+      "whatWasFound": "Hidden stone blocks inside the Great Pyramid still show red-ochre gang names painted by builders—like ‘Friends of Khufu’!",
+      "detectiveHint": "Teams worked on seasonal rotation when Nile floodwaters covered farms, competing proudly in named crews."
+    }
+  ],
+  "tickChecklist": {
+    "eyebrow": "Crack the Mystery",
+    "heading": "Tick Why Historians Trust Diggers Over Herodotus",
+    "items": [
+      "Herodotus visited Giza 2,000 years AFTER Khufu died and repeated gossip.",
+      "Inspector Merer’s papyrus (c. 2560 BC) was written by a real builder’s boss at the time.",
+      "Cattle bones and giant bakeries prove workers ate nutritious high-protein meals.",
+      "Healed fractures and honoured tombs show builders were respected skilled teams."
+    ]
+  },
+  "stancePrompt": {
+    "eyebrow": "One-Tap Detective Pick",
+    "heading": "How Should Textbooks Describe the Pyramid Builders?",
+    "question": "After testing all four clues, which conclusion fits the evidence best?",
+    "options": [
+      {
+        "label": "Skilled Paid Crews & Flood-Season Farmers",
+        "summary": "Merer’s diary, beef bakeries, and team graffiti prove organised Egyptian teams built Giza.",
+        "insight": "Yes! Permanent master masons worked year-round alongside Nile farmers serving paid tax-work shifts during annual floods."
+      },
+      {
+        "label": "Tough Physical Work, Not Hollywood Slavery",
+        "summary": "Hauling two-tonne stones hurt backs and broke bones, yet workers received doctors and good food.",
+        "insight": "Skeletons show hard physical strain—honest history shows both tough labour and proud, well-fed organisation."
+      },
+      {
+        "label": "Primary Papyrus Beats Late Stories",
+        "summary": "Merer’s 4,500-year-old logbook beats Herodotus’s rumour written two thousand years later.",
+        "insight": "Checking dates of sources is a top History Detective skill: always ask how close a writer lived to the event!"
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Ancient Egypt Collection & Tomb Models",
+      "archiveOrMuseum": "The British Museum, London",
+      "note": "Explore Old Kingdom limestone carvings, wooden boats, and tools used by Egyptian craftworkers.",
+      "url": "https://www.britishmuseum.org/"
+    },
+    {
+      "title": "Wadi al-Jarf Diary of Merer (2013 Discovery)",
+      "archiveOrMuseum": "Egyptian Museum, Cairo",
+      "note": "The oldest surviving inscribed papyrus sheets in the world, dating straight to Pharaoh Khufu’s reign.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in Wadi al-Jarf papyri (Pierre Tallet, 2013) and Giza Workers’ Village digs (Mark Lehner & Zahi Hawass)"
+}

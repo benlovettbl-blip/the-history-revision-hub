@@ -1,0 +1,97 @@
+{
+  "slug": "ks2_benin_bronzes_detective",
+  "unitId": "ks2_kingdom_of_benin",
+  "lessonIndex": 5,
+  "keyStage": "KS2",
+  "keyStageLabel": "Key Stage 2 History Detective",
+  "kickerLabel": "History Detective Sheet",
+  "hookLabel": "01 • The Palace Plaque Mystery",
+  "format": "ks2_detective",
+  "badge": "History Detective • AD 1500s–Present",
+  "readingMinutes": 4,
+  "title": "History Detective: How Brass Plaques Told Benin’s History — and Why Museums Are Returning Them",
+  "subtitle": "Discover how Igun Street master casters turned palace pillars into glowing history books, and trace what happened after 1897.",
+  "mysteryHook": "Inside the Oba’s wooden palace in Benin City, gleaming brass plaques hung along tall verandah pillars like picture chapters in a royal history book. In February 1897, British soldiers took over four thousand artworks and scattered them across 160 world museums. Tap four real clues to explore Benin’s craft skill and living heritage today!",
+  "cluesEyebrow": "Four Royal Craft & Heritage Clues",
+  "cluesHeading": "Four Clues About Benin’s Master Brass Plaques",
+  "cluesHelperNote": "Tap each clue card below to uncover what the Igun Street brass plaques show!",
+  "cluesCounterLabel": "Clues Checked",
+  "printCluesHeading": "Four Clues About Benin’s Royal Brass Plaques",
+  "clueCards": [
+    {
+      "clueNum": "Clue 1",
+      "originTag": "Igun Street, Benin City",
+      "title": "Lost-Wax Brass Casting",
+      "whatWasFound": "Guild artists carved detailed figures in warm beeswax, wrapped them in fine river clay, melted the wax out, and poured glowing molten brass inside.",
+      "detectiveHint": "Because each clay mould cracked open only once, every single Benin plaque is a one-of-a-kind original!"
+    },
+    {
+      "clueNum": "Clue 2",
+      "originTag": "Oba Esigie’s Palace Pillars",
+      "title": "Royal Picture History Books",
+      "whatWasFound": "Plaques showed Oba warriors, coral-beaded chiefs, musicians, leopards, and Portuguese traders holding brass manilla rings.",
+      "detectiveHint": "Even without European-style paper books, Edo palace historians stored royal memories in shiny brass on every pillar!"
+    },
+    {
+      "clueNum": "Clue 3",
+      "originTag": "London & World Museums (1897)",
+      "title": "Stunning Experts Around the World",
+      "whatWasFound": "When British auctions sold Benin’s plaques in 1897, European museum experts refused at first to believe African guilds made them alone.",
+      "detectiveHint": "Careful study proved Edo masters reached Renaissance-level metal skill long before 1897—shattering false colonial myths."
+    },
+    {
+      "clueNum": "Clue 4",
+      "originTag": "2021–Present",
+      "title": "Restitution & Living Igun Street Guilds",
+      "whatWasFound": "Museums in Cambridge, London, Germany, and the USA have begun returning looted bronzes home to Nigeria, while Igun Street families still cast brass today.",
+      "detectiveHint": "History is alive! Oba Ewuare II and Nigerian curators are welcoming royal artworks back to Benin City."
+    }
+  ],
+  "tickChecklist": {
+    "eyebrow": "Crack the Mystery",
+    "heading": "Tick Every True Clue About the Benin Bronzes",
+    "items": [
+      "Igun Street guild families crafted plaques using clever lost-wax casting.",
+      "Palace plaques recorded royal history, coral crowns, and Portuguese trade.",
+      "British forces took over 4,000 artworks in 1897, spreading them to 160+ museums.",
+      "Living Edo brass-casters still practise lost-wax casting on Igun Street today."
+    ]
+  },
+  "stancePrompt": {
+    "eyebrow": "One-Tap Detective Pick",
+    "heading": "What Should Museums Do Today?",
+    "question": "Tap the detective view you think is fairest when museums care for plaques taken in 1897!",
+    "options": [
+      {
+        "label": "Return Looted Plaques Home to Edo",
+        "summary": "Sending taken treasures back to Benin City honours Edo families and living heritage.",
+        "insight": "Since 2021, Cambridge, the Horniman Museum, and German museums have returned bronzes to Nigeria’s royal court and museums."
+      },
+      {
+        "label": "Share & Loan Across Both Countries",
+        "summary": "Return ownership to Nigeria while lending a few pieces so global visitors still learn Benin’s brilliance.",
+        "insight": "Partnership deals let Edo owners decide where their royal history travels and how it is told."
+      },
+      {
+        "label": "Tell the Honest 1897 Story",
+        "summary": "Every museum label must clearly explain how plaques were made and how they were taken in 1897.",
+        "insight": "Honest museum labels stop visitors thinking plaques were simple gifts and honour Igun Street’s master casters."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Horniman Museum Benin Bronzes Restitution",
+      "archiveOrMuseum": "Horniman Museum & Gardens, London",
+      "note": "Read how a London museum transferred ownership of 72 Benin objects back to Nigeria in 2022.",
+      "url": "https://www.horniman.ac.uk/"
+    },
+    {
+      "title": "Igun Street Royal Brass-Casters Guild",
+      "archiveOrMuseum": "Benin City, Edo State, Nigeria",
+      "note": "A UNESCO-listed street where hereditary Edo artists still pour molten brass today.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in Edo oral heritage, British & Horniman Museum records (1897–2022), and Igun Street craft traditions"
+}

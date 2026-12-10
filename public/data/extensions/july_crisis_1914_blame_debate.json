@@ -1,0 +1,126 @@
+{
+  "slug": "july_crisis_1914_blame_debate",
+  "unitId": "great_war",
+  "lessonIndex": 4,
+  "keyStage": "KS3",
+  "format": "scholarship_stretch",
+  "badge": "Historiography Stretch • July 1914",
+  "readingMinutes": 5,
+  "title": "Deliberate German Plot or European Sleepwalk? The July 1914 Blame Debate",
+  "subtitle": "Testing Fritz Fischer’s famous 1961 war-guilt argument against Christopher Clark’s The Sleepwalkers (2012) across four rival explanations.",
+  "mysteryHook": "In June 1914, Archduke Franz Ferdinand was murdered in Sarajevo. Just thirty-seven days later, five European great powers were locked in industrial world war. For over a century, historians have argued fiercely: did Germany deliberately push Europe into war, or did all five capitals blunder blindly into disaster together?",
+  "ladderEyebrow": "Historiographical Spectrum",
+  "ladderHeading": "Four Ways Historians Explain July 1914",
+  "tierBtnPrefix": "View",
+  "examplesLabel": "Key Evidence",
+  "classifyHelperNote": "Test the four schools of thought: match each real July 1914 clue to View 1–4.",
+  "scholarsEyebrow": "Leading Historians in Clash",
+  "scholarsHeading": "Fritz Fischer vs Christopher Clark",
+  "critiqueLabel": "KS3 historian’s edge",
+  "printCritiqueLabel": "Key critique",
+  "spectrumLadder": [
+    {
+      "tierNum": "1",
+      "germanTerm": "Fischer Thesis",
+      "label": "Pre-Planned German Bid for Power",
+      "definition": "Berlin used Sarajevo as a golden excuse for a preventive European war to dominate the continent.",
+      "examples": "5 July ‘Blank Cheque’; Sept 1914 German war-aims memo."
+    },
+    {
+      "tierNum": "2",
+      "germanTerm": "Vienna Hawk",
+      "label": "Austro-Hungarian Gamble",
+      "definition": "Vienna wrote the impossible 48-hour ultimatum specifically to crush Serbia—ignoring Russian warnings.",
+      "examples": "23 July Ultimatum; 28 July shelling of Belgrade."
+    },
+    {
+      "tierNum": "3",
+      "germanTerm": "Entente Risk",
+      "label": "Russian Mobilisation & Alliance Traps",
+      "definition": "Russian general mobilisation and French/British ambiguity turned a local Balkan crisis continental.",
+      "examples": "30 July Russian mobilisation; Grey’s late warning."
+    },
+    {
+      "tierNum": "4",
+      "germanTerm": "Sleepwalkers",
+      "label": "Shared European Miscalculation",
+      "definition": "Every cabinet watched rivals, trusted rigid railway timetables, and misread what the others would dare.",
+      "examples": "Schlieffen timetable panic; ‘scrap of paper’ misstep."
+    }
+  ],
+  "quickClassify": [
+    {
+      "scenario": "On 5 July 1914, Kaiser Wilhelm II promised Austria-Hungary full German backing even if crushing Serbia brought Russia into war.",
+      "correctTier": 1,
+      "feedback": "View 1 (Fischer Thesis): The ‘Blank Cheque’ shows Berlin knowingly accepted continental war risks."
+    },
+    {
+      "scenario": "Ministers in Vienna deliberately added Clause 6 (Austrian police inside Belgrade) hoping Serbia would reject the ultimatum.",
+      "correctTier": 2,
+      "feedback": "View 2 (Vienna Gamble): Austria-Hungary pushed local war first rather than accepting Serbian concessions."
+    },
+    {
+      "scenario": "On 30 July, Tsar Nicholas II ordered general mobilisation—forcing German generals onto their rigid Schlieffen railway clock.",
+      "correctTier": 3,
+      "feedback": "View 3 (Entente Risk): Mobilisation against both Austria and Germany triggered Berlin’s two-front war plan."
+    },
+    {
+      "scenario": "German Chancellor Bethmann-Hollweg was stunned when Britain actually fought over the 1839 Belgian ‘scrap of paper’.",
+      "correctTier": 4,
+      "feedback": "View 4 (Sleepwalkers): Leaders miscalculated each other’s red lines until events outran diplomacy."
+    }
+  ],
+  "historianPerspectives": [
+    {
+      "scholar": "Prof. Fritz Fischer",
+      "workAndYear": "Germany’s Aims in the First World War (1961)",
+      "stanceLabel": "Primary Responsibility Lay in Berlin",
+      "argument": "Using newly uncovered German cabinet files, Fischer shocked West Germany by arguing Kaiser Wilhelm II’s elites backed Austria on 5 July precisely because generals feared Russia’s railways would make Germany unbeatable no longer after 1917.",
+      "critiqueNote": "Explains the ‘Blank Cheque’ clearly, yet underplays Belgrade’s Black Hand links and Russian/French decisions."
+    },
+    {
+      "scholar": "Prof. Christopher Clark",
+      "workAndYear": "The Sleepwalkers: How Europe Went to War in 1914 (2012)",
+      "stanceLabel": "Multipolar Miscalculation — Not One Villain",
+      "argument": "Clark shifts the spotlight from Berlin alone onto Belgrade, Vienna, St Petersburg, Paris, and London—arguing leaders were ‘sleepwalkers, watchful but unseeing’, trapped by secret alliance promises and rigid mobilisation timetables.",
+      "critiqueNote": "Breaks simplistic 1919 ‘War Guilt’ myths, though critics argue Berlin and Vienna still consciously lit the fuse."
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "Who — or What — Started the Great War in July 1914?",
+    "question": "Which historical judgement best balances Fischer, Clark, and the July Crisis timeline?",
+    "options": [
+      {
+        "label": "Berlin & Vienna Lit the Fuse",
+        "summary": "Without the 5 July ‘Blank Cheque’ and 23 July ultimatum, Sarajevo would have stayed a Balkan crisis.",
+        "insight": "Even if all five powers made mistakes later, Austria-Hungary and Germany took the deliberate opening risks."
+      },
+      {
+        "label": "Rigid Timetables & Mutual Miscalculation",
+        "summary": "Once Russia mobilised and Germany triggered the Schlieffen railway plan, diplomacy lost control.",
+        "insight": "Christopher Clark’s ‘Sleepwalkers’ explains why statesmen kept expecting rivals to blink until trains rolled."
+      },
+      {
+        "label": "Long-Term Tensions Needed a Spark",
+        "summary": "Alliances, Dreadnoughts, and Balkan rivalry built the powder keg; July 1914 politics struck the match.",
+        "insight": "Linking Lesson 5 back to Lessons 1–4 shows why 1914 was neither pure accident nor unavoidable fate."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "The National Archives — Outbreak of the First World War (FO 371)",
+      "archiveOrMuseum": "The National Archives (Kew)",
+      "note": "Read British Foreign Office telegrams sent hour-by-hour during the final week of July 1914.",
+      "url": "https://www.nationalarchives.gov.uk/"
+    },
+    {
+      "title": "Imperial War Museums — How the World Went to War in 1914",
+      "archiveOrMuseum": "Imperial War Museums (London)",
+      "note": "Compare telegrams, alliance maps, and mobilisations across all five great powers.",
+      "url": "https://www.iwm.org.uk/"
+    }
+  ],
+  "provenanceNote": "Grounded in July 1914 diplomatic archives, Fritz Fischer (1961), and Christopher Clark (2012)"
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "roanoke_1587_lost_colony_clues",
+  "unitId": "eee",
+  "lessonIndex": 11,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Extension • Edexcel Paper 2B",
+  "format": "forensic_casefile",
+  "badge": "Forensic Casefile • 1587–1590",
+  "readingMinutes": 5,
+  "title": "Cold Case 1590: Testing the ‘CROATOAN’ Clue and Roanoke’s Lost Colony",
+  "subtitle": "How tree-ring climate data, John White’s 1590 logbook, and Hatteras Island digs test competing theories about 115 vanished colonists.",
+  "mysteryHook": "When Governor John White finally sailed back to Roanoke Island in August 1590 after the Spanish Armada delayed his relief fleet, the grass had grown over empty cottages. No bodies lay in the fort—only the letters CROATOAN carved onto a fence post, with no Maltese cross of distress above it. For four centuries, historians have tested what happened to all 115 English settlers.",
+  "exhibitsEyebrow": "Roanoke Evidence Desk",
+  "exhibitsHeading": "Testing Three Clues From the 1587–1590 Mystery",
+  "exhibitsHelperNote": "Read the archival provenance of each clue, then run the forensic check against modern scholarship.",
+  "exhibitRevealLabel": "Run Forensic Check",
+  "exhibitHideLabel": "Hide Forensic Check",
+  "custodyLabel": "Provenance",
+  "forensicCheckLabel": "Forensic check",
+  "printExhibitsHeading": "Roanoke Evidence Desk — Three Clues Tested",
+  "printForensicLabel": "Check",
+  "evidenceExhibits": [
+    {
+      "code": "Exhibit A",
+      "date": "August 1590",
+      "title": "The ‘CROATOAN’ Fence-Post Carving",
+      "quoteOrExtract": "“We found the letters CROATOAN fairely engraved on one of the chiefe trees or postes... without any crosse or signe of distresse, as we had agreed before my departure.”",
+      "custodyCheck": "Recorded firsthand in Governor John White’s 1590 voyage log (printed by Richard Hakluyt, 1600).",
+      "forensicClue": "White had agreed that if settlers moved willingly, they would carve their destination; only forced flight required a cross beneath. Croatoan (modern Hatteras Island) was home to Manteo’s friendly Algonquian community.",
+      "verdictTag": "Points to planned relocation"
+    },
+    {
+      "code": "Exhibit B",
+      "date": "1587–1589",
+      "title": "800-Year Bald Cypress Tree-Ring Study",
+      "quoteOrExtract": "Narrow growth rings in ancient Roanoke-area bald cypresses reveal 1587–1589 as the worst three-year regional drought in eight centuries.",
+      "custodyCheck": "Dendrochronology study published by David Stahle & archaeologists (Science, 1998).",
+      "forensicClue": "Even peaceful Secotan and Croatoan neighbours had scant surplus maize during 1587–89—explaining why 115 stranded colonists could not survive as one isolated English garrison on Roanoke Island.",
+      "verdictTag": "Confirms acute food crisis"
+    },
+    {
+      "code": "Exhibit C",
+      "date": "16th–17th Century Layers",
+      "title": "Tudor Metalwork & Gunflints on Hatteras",
+      "quoteOrExtract": "Excavations at Cape Creek (Hatteras Island) and Site X (Albemarle Sound) uncovered Elizabethan copper aglets, lead shot, and Surrey-Hampshire pottery mixed inside Indigenous middens.",
+      "custodyCheck": "Controlled archaeological trenches (Mark Horton / First Colony Foundation).",
+      "forensicClue": "Shows European goods circulated alongside Algonquian pottery—matching early 1600s Jamestown reports that small groups of Roanoke survivors assimilated into friendly Indigenous towns.",
+      "verdictTag": "Supports split assimilation"
+    }
+  ],
+  "forensicDebrief": {
+    "eyebrow": "Archival Synthesis",
+    "heading": "Why No Single Mass Grave Was Ever Found",
+    "paragraphs": [
+      "Unlike Ralph Lane’s 1585 military fort—which ended when Francis Drake evacuated starving soldiers after Wingina’s killing—John White’s 1587 families arrived with women and children and zero Armada relief until 1590. Stormy weather then stopped White landing on Croatoan itself.",
+      "Modern historians largely reject dramatic ‘alien’ or total-slaughter legends: tree-ring megadrought data and scattered Elizabethan finds suggest the 1587 colonists split into smaller groups, with many likely moving to Hatteras or inland waterways to survive alongside Indigenous neighbours."
+    ]
+  },
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "Which Explanation Fits 1587–1590 Best?",
+    "question": "How should GCSE historians evaluate the fate of Raleigh’s 1587 Virginia colony?",
+    "options": [
+      {
+        "label": "Planned Move & Assimilation With Croatoan",
+        "summary": "No cross of distress, 1587–89 drought pressure, and Hatteras metalwork point to joining friendly Indigenous hosts.",
+        "insight": "Combining White’s pre-arranged signal rules with cypress tree-rings gives a grounded explanation without wild guesswork."
+      },
+      {
+        "label": "Armada Priorities Doomed Roanoke",
+        "summary": "Elizabeth I held relief ships in England from 1588 to 1590, proving Spanish naval defence came before Virginia.",
+        "insight": "Linking Lesson 12 directly to the 1588 Spanish Armada explains why White was trapped at home for three fatal summers."
+      },
+      {
+        "label": "Split Groups Across Carolina Sounds",
+        "summary": "115 people could not feed themselves in one drought-hit village, so families likely dispersed inland and to Hatteras.",
+        "insight": "Archaeological finds at both Hatteras and Site X remind historians that small groups leave quiet traces across multiple sites."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "John White’s Watercolours & 1590 Log",
+      "archiveOrMuseum": "The British Museum (London)",
+      "note": "View John White’s delicate 1585 drawings of Algonquian villages, fishing weirs, and Carolina wildlife.",
+      "url": "https://www.britishmuseum.org/"
+    },
+    {
+      "title": "Fort Raleigh National Historic Site",
+      "archiveOrMuseum": "US National Park Service (Roanoke Island)",
+      "note": "Read ongoing archaeological updates on the 1585 fort and 1587 colony.",
+      "url": "https://www.nps.gov/fora/"
+    }
+  ],
+  "provenanceNote": "Grounded in John White’s 1590 logbook (Hakluyt), 1998 bald cypress dendrochronology, and First Colony Foundation excavations"
+}

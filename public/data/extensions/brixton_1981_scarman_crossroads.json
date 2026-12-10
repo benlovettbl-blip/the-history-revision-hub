@@ -1,0 +1,93 @@
+{
+  "slug": "brixton_1981_scarman_crossroads",
+  "unitId": "aqa_power_people",
+  "lessonIndex": 15,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Extension • AQA 8145/2A/B",
+  "format": "diplomatic_crossroads",
+  "badge": "Public Inquiry Audit • 1981–1999",
+  "readingMinutes": 5,
+  "title": "‘Bad Apples’ or Institutional Racism? Brixton 1981 to Macpherson 1999",
+  "subtitle": "Putting Operation Swamp ’81, Lord Scarman’s 1981 inquiry, and Sir William Macpherson’s 1999 report side by side to trace how official Britain changed its mind.",
+  "mysteryHook": "After three days of furious street conflict in Brixton in April 1981, Judge Lord Scarman produced a landmark report attacking stop-and-search policing—yet refused to call Britain’s police ‘institutionally racist’, blaming only ‘ill-considered, immature’ street officers. Eighteen years later, following Stephen Lawrence’s murder, Sir William Macpherson overturned Scarman’s phrase.",
+  "matrixEyebrow": "Side-by-Side Official Record Audit",
+  "matrixHeading": "Three Turning Points in British Policing & Minority Rights (1981–1999)",
+  "matrixHelperNote": "Read what each 1981–1999 record found, then click to expose what it fixed—and what it left unsolved.",
+  "catchRevealLabel": "Expose Turning-Point Limit",
+  "catchHideLabel": "Hide Turning-Point Limit",
+  "promiseLabel": "What it established",
+  "catchLabel": "What remained unresolved",
+  "printPromiseLabel": "Finding",
+  "printCatchLabel": "Limit",
+  "commitmentMatrix": [
+    {
+      "date": "April 1981",
+      "recipient": "Operation Swamp ’81 (Brixton)",
+      "document": "Metropolitan Police Stop-and-Search Drive",
+      "exactQuote": "Plain-clothes squads stopped over 900 mostly young Black Brixton residents in six days under the 1824 ‘Sus’ powers without consulting local community leaders.",
+      "promiseSummary": "Police leaders claimed intense street stops would cut street robberies across Railton Road.",
+      "catchOrAmbiguity": "Fewer than 10% of stops produced robbery charges—yet humiliating street searches destroyed community trust and ignited the April 1981 Brixton uprising."
+    },
+    {
+      "date": "Nov 1981",
+      "recipient": "Scarman Report & 1984 PACE Act",
+      "document": "Lord Scarman’s Brixton Inquiry",
+      "exactQuote": "“Institutional racism does not exist in Britain... racial prejudice does manifest itself occasionally in the behaviour of a few officers on the streets.”",
+      "promiseSummary": "Scarman condemned Operation Swamp, blamed unemployment and poverty, and sparked the 1984 PACE Act regulating stop-and-search.",
+      "catchOrAmbiguity": "By blaming only individual ‘bad apples’, Scarman shielded senior police structures from binding anti-racism duties for nearly two decades."
+    },
+    {
+      "date": "Feb 1999",
+      "recipient": "Macpherson Inquiry (Stephen Lawrence)",
+      "document": "Macpherson Report & 2000 Amendment Act",
+      "exactQuote": "Defined institutional racism as “the collective failure of an organisation to provide an appropriate and professional service to people because of their colour, culture, or ethnic origin.”",
+      "promiseSummary": "Overturned Scarman’s 1981 denial, forcing the 2000 Race Relations Amendment Act requiring public bodies to promote equality actively.",
+      "catchOrAmbiguity": "Even after 1999 and the 2010 Equality Act, campaigners continue auditing stop-and-search disparities to test whether laws change daily practice."
+    }
+  ],
+  "crossroadsContext": {
+    "eyebrow": "AQA Power & the People Factors",
+    "heading": "Why Grassroots Pressure Mattered More Than Official Goodwill",
+    "paragraphs": [
+      "From the 1971 Mangrove Nine trial—where Darcus Howe and Altheia Jones-LeCointe forced an Old Bailey judge to acknowledge police racial hatred—to Brixton’s Black Women’s Group and Doreen and Neville Lawrence’s six-year campaign, legal reform never came from Whitehall alone.",
+      "Comparing Scarman (1981) against Macpherson (1999) shows AQA Paper 2A students how ‘protest’ and ‘government’ interact: street crisis forced an inquiry in 1981, yet only sustained family and community campaigning cracked the deeper definition of institutional racism in 1999."
+    ]
+  },
+  "stancePrompt": {
+    "eyebrow": "AQA Paper 2A Evaluation",
+    "heading": "How Significant Was the 1981 Scarman Report?",
+    "question": "Which balanced judgment best weighs Scarman (1981) against later minority-rights reforms?",
+    "options": [
+      {
+        "label": "Vital Turning Point With a Blind Spot",
+        "summary": "Scarman discredited heavy policing and brought the 1984 PACE Act, yet missed institutional bias until 1999.",
+        "insight": "Holding both halves together—real 1984 search safeguards AND the 1999 Macpherson correction—earns top AQA marks."
+      },
+      {
+        "label": "Long Struggle From Mangrove to Macpherson",
+        "summary": "Change stretched from Windrush and Bristol (1963) through Brixton (1981) to the 2010 Equality Act.",
+        "insight": "Placing Brixton inside AQA’s longer timeline proves minority rights were won step by step, not overnight."
+      },
+      {
+        "label": "Economic Deprivation Fuelled Policing Crisis",
+        "summary": "Over 50% Black youth unemployment in Brixton turned Operation Swamp into an inevitable spark.",
+        "insight": "Scarman himself stressed housing, jobs, and policing could not be separated when explaining April 1981."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Black Cultural Archives (Brixton, Windrush Square)",
+      "archiveOrMuseum": "Black Cultural Archives, London SW2",
+      "note": "Houses oral histories, flyers, and community records from Brixton’s 1970s–1980s Black Women’s Group and 1981 uprising.",
+      "url": "https://blackculturalarchives.org/"
+    },
+    {
+      "title": "The Scarman Report (1981) & Macpherson Report (1999)",
+      "archiveOrMuseum": "UK Parliamentary Papers / GOV.UK",
+      "note": "Compare the two official inquiries on policing and race in modern Britain.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in the Scarman Report (Cmnd 8427, 1981), Macpherson Report (1999), and Black Cultural Archives"
+}

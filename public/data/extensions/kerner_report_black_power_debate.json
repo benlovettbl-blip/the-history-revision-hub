@@ -1,0 +1,108 @@
+{
+  "slug": "kerner_report_black_power_debate",
+  "unitId": "aqa_america_opportunity",
+  "lessonIndex": 10,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Extension • AQA 8145/1A/D",
+  "format": "historiography_debate",
+  "badge": "Historiography & Report Audit • 1968",
+  "readingMinutes": 5,
+  "title": "Gun Patrols or Free Breakfasts? Testing the Black Panthers & 1968 Kerner Report",
+  "subtitle": "How media images of armed Black Power clashed with FBI memos, Oakland community clinics, and President Johnson’s own riot commission.",
+  "mysteryHook": "In May 1967, TV cameras flashed photos of Black Panthers standing with shotguns outside California’s state capitol—convincing millions of white Americans that Black Power meant pure street violence. Months later, President Johnson’s own Kerner Commission investigated 150 city riots and blamed white racism and poverty—while historians uncovered how the Panthers fed 20,000 children a day.",
+  "debateSections": [
+    {
+      "roleLabel": "The 1960s Media Frame",
+      "tone": "traditional",
+      "heading": "Fear of Rioters, Gun Patrols & Backlash (1966–1970)",
+      "paragraphs": [
+        "Right after the 1965 Voting Rights Act, nightly television coverage of Watts, Newark, and Detroit shocked white suburbs. Politicians often blamed ‘outside agitators’, while images of Malcolm X’s speeches, Stokely Carmichael’s ‘Black Power’ chant, and armed Panther patrols frightened moderate supporters.",
+        "FBI Director J. Edgar Hoover labelled the Black Panthers “the greatest threat to the internal security of the country,” launching secret COINTELPRO surveillance and disruptive raids."
+      ]
+    },
+    {
+      "roleLabel": "The Modern Reassessment",
+      "tone": "challenge",
+      "heading": "Kerner Findings & Survival Programmes (Historians Bloom & Joshua)",
+      "paragraphs": [
+        "Modern historians such as Joshua Bloom and Waldo Martin show Black Power grew directly from northern problems untouched by southern voting laws: segregated slum housing, unequal schools, 30%+ ghetto youth unemployment, and unchecked police brutality.",
+        "Far from guns alone, the Panthers’ community ‘survival programmes’ served free hot breakfasts to over 20,000 schoolchildren across US cities, opened free neighbourhood health clinics, and ran sickle-cell anaemia screening."
+      ]
+    },
+    {
+      "roleLabel": "Why Historians Still Argue",
+      "tone": "synthesis",
+      "heading": "Measuring Gains vs White Political Backlash",
+      "paragraphs": [
+        "Historians still weigh Black Power’s mixed outcomes. On one hand, cultural pride (‘Black is Beautiful’), Afrocentric university courses, and Mexico City’s 1968 Olympic protest reshaped Black identity forever.",
+        "On the other hand, white backlash helped elect Richard Nixon on a ‘law and order’ platform in 1968—stalling President Johnson’s ambitious Kerner Report poverty remedies."
+      ]
+    }
+  ],
+  "primaryClues": [
+    {
+      "label": "Clue 1",
+      "title": "The Kerner Commission Verdict",
+      "date": "29 February 1968",
+      "sourceAttribution": "National Advisory Commission on Civil Disorders (Kerner Report)",
+      "quoteOrSummary": "Appointed by President Lyndon Johnson, the Kerner Report rejected claims of outside communist plots and warned starkly: “Our nation is moving toward two societies, one black, one white—separate and unequal.”",
+      "whyItMatters": "Even an official presidential panel confirmed systemic northern racism—not troublemakers—sparked the 1965–68 urban uprisings.",
+      "rightsTier": "US Federal Public Domain report"
+    },
+    {
+      "label": "Clue 2",
+      "title": "Black Panther Free Breakfast Programme",
+      "date": "1969",
+      "sourceAttribution": "Black Panther Party Community Archives (Oakland & Chicago)",
+      "quoteOrSummary": "Before class each morning, Panthers cooked hot eggs, bacon, and grits inside church basements across over 20 cities, feeding roughly 20,000 hungry children while FBI memos worked secretly to shut programmes down.",
+      "whyItMatters": "Reveals why local families backed the Panthers—and why the US government later copied school breakfast funding nationally.",
+      "rightsTier": "Historical archive summary"
+    },
+    {
+      "label": "Clue 3",
+      "title": "1968 Mexico Olympics Podium Protest",
+      "date": "16 October 1968",
+      "sourceAttribution": "International Olympic Archives / Tommie Smith & John Carlos",
+      "quoteOrSummary": "Standing shoeless in black socks to represent Black poverty, sprinters Tommie Smith and John Carlos raised black-gloved fists during the US anthem while Australian silver medallist Peter Norman wore an Olympic Project for Human Rights badge.",
+      "whyItMatters": "Turned Black Power into a peaceful, unforgettable global human-rights symbol—at the cost of both athletes being expelled from the Games.",
+      "rightsTier": "Historical event summary"
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "AQA Paper 1A/D Evaluation",
+    "heading": "How Should Historians Assess Black Power (1965–70)?",
+    "question": "Which balanced conclusion fits the 1965–1970 archival record best?",
+    "options": [
+      {
+        "label": "Answered Northern Poverty Where Laws Failed",
+        "summary": "Voting laws didn’t fix Detroit jobs or Watts policing, so Black Power demanded economic self-help and pride.",
+        "insight": "Distinguishing southern Jim Crow legal wins from northern structural inequality explains why 1965–68 erupted."
+      },
+      {
+        "label": "Community Care Outlasted Armed Headlines",
+        "summary": "Free breakfasts and sickle-cell clinics served thousands daily, even as TV focused only on shotguns.",
+        "insight": "Testing newspaper headlines against local clinic records reveals the gap between public fear and daily Panther work."
+      },
+      {
+        "label": "Cultural Pride Alongside Political Backlash",
+        "summary": "Black Power transformed Black identity worldwide, yet white voter fear helped stall Johnson’s Great Society.",
+        "insight": "Evaluating both cultural triumph and electoral backlash gives an authoritative AQA top-band conclusion."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "National Museum of African American History & Culture",
+      "archiveOrMuseum": "Smithsonian Institution, Washington DC",
+      "note": "Explore artefacts from the 1968 Mexico Olympics podium protest and Oakland community programmes.",
+      "url": "https://nmaahc.si.edu/"
+    },
+    {
+      "title": "The Kerner Report (1968)",
+      "archiveOrMuseum": "LBJ Presidential Library",
+      "note": "Read how Governor Otto Kerner’s panel diagnosed urban inequality across 1960s America.",
+      "url": "https://www.lbjlibrary.org/"
+    }
+  ],
+  "provenanceNote": "Grounded in the 1968 Kerner Report, Smithsonian NMAAHC collections, and Joshua Bloom / Waldo Martin scholarship"
+}

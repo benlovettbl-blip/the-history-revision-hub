@@ -1,0 +1,108 @@
+{
+  "slug": "haig_somme_donkeys_vs_learning_debate",
+  "unitId": "aqa_conflict_ww1",
+  "lessonIndex": 6,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Extension • AQA 8145/1B/A",
+  "format": "historiography_debate",
+  "badge": "Historiography Debate • 1916–Present",
+  "readingMinutes": 5,
+  "title": "‘Lions Led by Donkeys’ or a Painful ‘Learning Curve’? Debating Haig & the Somme",
+  "subtitle": "Testing 1960s popular condemnation (A. J. P. Taylor & Oh! What a Lovely War) against modern military scholarship by Gary Sheffield.",
+  "mysteryHook": "On 1 July 1916, British armies suffered 57,470 casualties—including 19,240 men killed in a single day. By the 1960s, stage shows and historians mocked General Sir Douglas Haig as an uncaring butcher sending brave ‘lions’ to die under stubborn ‘donkeys’. Yet modern military historians argue the Somme was a brutal ‘learning curve’ that forged the army that defeated Germany in 1918.",
+  "debateSections": [
+    {
+      "roleLabel": "1960s ‘Donkeys’ View",
+      "tone": "traditional",
+      "heading": "Alan Clark, A. J. P. Taylor & Oh! What a Lovely War (1961–1969)",
+      "paragraphs": [
+        "Written during the 1960s Cold War, Alan Clark’s The Donkeys (1961), A. J. P. Taylor’s Illustrated History (1963), and the musical Oh! What a Lovely War (1963) portrayed Haig as an out-of-touch Edwardian cavalryman trapped far behind the lines in a French château.",
+        "Critics condemned Haig’s seven-day bombardment of 1.5 million shells—a third of them duds—and keeping Kitchener’s walking Pals Battalions marching slowly across intact barbed wire into machine-gun fire."
+      ]
+    },
+    {
+      "roleLabel": "‘Learning Curve’ Revision",
+      "tone": "challenge",
+      "heading": "Gary Sheffield & Modern War Diaries (2002–Present)",
+      "paragraphs": [
+        "Military historians such as Gary Sheffield and Gordon Corrigan inspect Haig’s operational orders alongside German war diaries. They point out Haig had to attack on 1 July early—before Kitchener’s raw volunteers finished full training—because French defenders at Verdun were begging Britain for urgent relief.",
+        "Crucially, German officers later called the Somme “the muddy grave of the German field army,” costing Germany ~465,000 irreplaceable veterans while British generals rapidly adopted creeping barrages, light Lewis guns, and Mark I tanks by September 1916."
+      ]
+    },
+    {
+      "roleLabel": "Why Historians Still Argue",
+      "tone": "synthesis",
+      "heading": "Holding Tactical Progress Beside Terrible Human Cost",
+      "paragraphs": [
+        "Even revisionists admit Haig’s 1 July orders were overly rigid—ordering slow walking waves across wide sectors—and that Passchendaele dragged on too long in autumn 1917 mud.",
+        "Yet replacing simple caricatures with the ‘learning curve’ shows how the same British, Canadian, and ANZAC command that blundered on 1 July 1916 mastered combined-arms victory in the 1918 Hundred Days."
+      ]
+    }
+  ],
+  "primaryClues": [
+    {
+      "label": "Clue 1",
+      "title": "General Haig’s Diary on Saving Verdun",
+      "date": "May–June 1916",
+      "sourceAttribution": "Douglas Haig War Diaries (National Library of Scotland)",
+      "quoteOrSummary": "Haig originally wanted to strike in Flanders later in summer 1916, noting French commander Joffre warned him bluntly at Chantilly that if Britain delayed beyond 1 July, “the French Army would cease to exist” at Verdun.",
+      "whyItMatters": "Proves Haig did not pick 1 July 1916 out of blind arrogance alone—Allied coalition survival at Verdun forced his timing.",
+      "rightsTier": "Historical archive summary"
+    },
+    {
+      "label": "Clue 2",
+      "title": "Fourth Army Tactical Notes & Creeping Barrage",
+      "date": "1 July vs September 1916",
+      "sourceAttribution": "Imperial War Museums / General Rawlinson Fourth Army Orders",
+      "quoteOrSummary": "On 1 July 1916, rigid schedules lifted artillery far ahead of overloaded walking soldiers. By Flers-Courcelette in September 1916, commanders paired tight ‘creeping barrages’ advancing 50 yards per minute with Mark I tanks and aerial reconnaissance.",
+      "whyItMatters": "Shows genuine rapid tactical adaptation within ten weeks of the first day disaster.",
+      "rightsTier": "Historical archive summary"
+    },
+    {
+      "label": "Clue 3",
+      "title": "Captain Siegfried Sassoon’s Somme Protest",
+      "date": "July 1917 (recalling 1916)",
+      "sourceAttribution": "Siegfried Sassoon, ‘A Soldier’s Declaration’ (Bradford Pioneer / Times)",
+      "quoteOrSummary": "Decorated for bravery on the Somme, Captain Sassoon publicly warned: “I believe that this War, upon which I entered as a war of defence and liberation, has now become a war of aggression and conquest” prolonged by those who lacked frontline suffering.",
+      "whyItMatters": "Captures why frontline poets and bereaved families struggled to see distant ‘learning curves’ amidst overwhelming grief.",
+      "rightsTier": "Public Domain / CDPA s.30 quotation"
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "AQA Paper 1B/A Evaluation",
+    "heading": "How Should Historians Judge Haig and the Somme?",
+    "question": "Which verdict best answers an AQA essay on Haig’s leadership in 1916–1917?",
+    "options": [
+      {
+        "label": "Painful Learning Curve Under Coalition Strain",
+        "summary": "Verdun forced an early attack; commanders made tragic 1 July mistakes yet evolved combined arms by 1918.",
+        "insight": "Gary Sheffield’s ‘learning curve’ explains both why 1 July failed AND how Britain won the Hundred Days in 1918."
+      },
+      {
+        "label": "Strategic Success Came at Unacceptable Cost",
+        "summary": "Attrition wore down Germany, yet rigid 1 July orders and Passchendaele mud wasted thousands unnecessarily.",
+        "insight": "Testing Haig’s September 1916 gains against 1 July and Third Ypres mud keeps human cost central without cartoons."
+      },
+      {
+        "label": "Compare 1960s Culture With Military Archives",
+        "summary": "Oh! What a Lovely War shaped popular memory, whereas unit diaries show real tactical change.",
+        "insight": "Explaining *why* 1960s writers hated Haig alongside what 1916 diaries show is top-tier historiography."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Imperial War Museums — Battle of the Somme Film & Diaries",
+      "archiveOrMuseum": "Imperial War Museums (London)",
+      "note": "Explore footage shot at the Somme in 1916 alongside soldiers’ and generals’ personal papers.",
+      "url": "https://www.iwm.org.uk/"
+    },
+    {
+      "title": "Gary Sheffield, Forgotten Victory (2001) & The Chief (2011)",
+      "archiveOrMuseum": "Headline / Aurum Press",
+      "note": "Reassesses Haig’s 1916–1918 command using British and German regimental archives.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in Haig’s 1916 diaries, Fourth Army orders, Siegfried Sassoon (1917), and Gary Sheffield scholarship"
+}

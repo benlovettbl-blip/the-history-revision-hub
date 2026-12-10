@@ -1,0 +1,106 @@
+{
+  "slug": "cwgc_commemoration_inequalities_debate",
+  "unitId": "great_war_part2",
+  "lessonIndex": 2,
+  "keyStage": "KS3",
+  "badge": "Archive & Commemoration Audit • 2021",
+  "readingMinutes": 5,
+  "title": "Equal in Death? The 2021 CWGC Commemoration Inquiry",
+  "subtitle": "Why did the Imperial War Graves Commission promise identical headstones for every soldier, yet leave up to 350,000 colonial dead unnamed?",
+  "mysteryHook": "After 1917, Sir Fabian Ware’s Imperial War Graves Commission (IWGC) promised “equality of treatment in death”—identical stone headstones whether a fallen soldier was a general or a private. Yet on 22 April 2021, an independent CWGC Special Committee confirmed that between 45,000 and 54,000 non-European dead were commemorated unequally, while 116,000 to 350,000—mostly East African and Egyptian personnel—received no named memorial at all.",
+  "debateSections": [
+    {
+      "roleLabel": "The Founding Promise",
+      "tone": "traditional",
+      "heading": "Sir Fabian Ware & Uniform Headstones in Flanders (1917–1920s)",
+      "paragraphs": [
+        "When Fabian Ware founded the Imperial War Graves Commission in 1917, he broke Britain’s rigid class barriers. Wealthy aristocratic families were forbidden from building grand private tombs over their sons. Every British and Dominion soldier in France and Belgium received the same Portland stone headstone engraved with name, rank, and regimental badge.",
+        "For over a century, those serene white rows at Tyne Cot and the Somme convinced most Britons that imperial remembrance treated every fallen volunteer equally. In popular memory, the IWGC stood as a colour-blind monument to shared sacrifice across the Empire."
+      ]
+    },
+    {
+      "roleLabel": "The 2021 CWGC Audit",
+      "tone": "challenge",
+      "heading": "The Special Committee Report & “Pervasive Racism” (2019–2021)",
+      "paragraphs": [
+        "In December 2019, the Commonwealth War Graves Commission appointed an independent Special Committee chaired by Sir Tim Hitchens, with researchers Dr George Hay and Dr John Burke alongside historians including Professor Michèle Barrett. Published on 22 April 2021, their report uncovered “pervasive racism” outside Europe.",
+        "Between 45,000 and 54,000 Indian, African, Egyptian, and Somali casualties received unequal commemoration—often grouped by unit totals instead of individual names. Another 116,000, and potentially up to 350,000, mostly East African Carrier Corps porters and Egyptian labourers, were omitted from permanent memorials altogether."
+      ]
+    },
+    {
+      "roleLabel": "Why Historians Still Debate",
+      "tone": "synthesis",
+      "heading": "Wartime Chaos vs Colonial Policy & Active Repair (2021–Present)",
+      "paragraphs": [
+        "Some commentators argued that East African bush warfare, tropical disease, and missing recruitment lists made individual graves impossible. Yet the Special Committee proved racial hierarchy drove post-war choices: officials spent money to name British officers in stone at Basra and Neuve-Chapelle while recording Indian rank-and-file only by aggregate totals.",
+        "In April 2021, Defence Secretary Ben Wallace apologised in Parliament on behalf of the government and Commission. Today, the CWGC Non-Commemoration Programme searches surviving Kenyan, Indian, and Egyptian archives to restore forgotten names to permanent public memory."
+      ]
+    }
+  ],
+  "primaryClues": [
+    {
+      "label": "Clue 1",
+      "title": "The IWGC Royal Charter Founding Principle",
+      "date": "May 1917",
+      "sourceAttribution": "Imperial War Graves Commission Charter (Sir Fabian Ware)",
+      "quoteOrSummary": "Founded in May 1917, the IWGC adopted the strict principle of “equality of treatment in death”—requiring uniform headstones or individual named panels for every fallen member of Imperial forces, with no distinction of military rank, social class, or creed.",
+      "whyItMatters": "Ware’s 1917 charter proved the Commission possessed clear equal standards from day one, making its later failure outside Europe a direct breach of its own founding promise.",
+      "rightsTier": "Public Domain archival record"
+    },
+    {
+      "label": "Clue 2",
+      "title": "Colonial Circular & Gold Coast Governor’s Objection",
+      "date": "June 1921 & May 1923",
+      "sourceAttribution": "CWGC Archives (cited in 2021 Special Committee Report)",
+      "quoteOrSummary": "In June 1921, Colonial Secretary Winston Churchill signed a circular dispatch supporting collective monuments rather than individual graves for African personnel. In May 1923, Gold Coast Governor Sir Gordon Guggisberg told IWGC officials that “the average native of the Gold Coast would not understand or appreciate a headstone.”",
+      "whyItMatters": "These records expose conscious colonial prejudice and cost-cutting: administrators deliberately abandoned individual naming for Black African troops and carriers.",
+      "rightsTier": "Crown / Archival quotation (s.30 criticism & review)"
+    },
+    {
+      "label": "Clue 3",
+      "title": "The Special Committee Statistical & Memorial Audit",
+      "date": "22 April 2021",
+      "sourceAttribution": "Report of the Special Committee to Review Historical Inequalities in Commemoration",
+      "quoteOrSummary": "The Committee audited global registers and memorials—contrasting individual European headstones against the Basra and Neuve-Chapelle memorials (where thousands of Indian rank-and-file appeared only as unit numbers) and confirming 45,000–54,000 unequally commemorated and 116,000–350,000 unnamed casualties.",
+      "whyItMatters": "Combining hard archival tallies with memorial stone evidence proved systemic inequality across Africa, Mesopotamia, and India rather than isolated clerical mistakes.",
+      "rightsTier": "CWGC Official Inquiry Report (2021)"
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "Why Did Equality Stop at Europe’s Borders?",
+    "question": "How should historians best explain the gap between the IWGC’s 1917 founding promise and the treatment of colonial war dead outside Europe?",
+    "options": [
+      {
+        "label": "Racial Policy Overrode the Charter",
+        "summary": "Churchill’s 1921 circular and Guggisberg’s 1923 stance prove colonial racism consciously blocked equal headstones.",
+        "insight": "The 2021 Committee found that while logistics were tough in Africa, deliberate post-1921 racial assumptions decided who got stone names and who got collective totals."
+      },
+      {
+        "label": "Logistical Chaos Plus Colonial Prejudice",
+        "summary": "Poor wartime carrier records in East Africa combined with post-war cost-cutting and racial bias to erase names.",
+        "insight": "Separating wartime battlefield chaos from post-war IWGC decisions explains both why records vanished early and why Britain chose not to trace them until 2021."
+      },
+      {
+        "label": "History as Ongoing Repair (2021–Present)",
+        "summary": "The 2021 apology and Non-Commemoration Programme show archival evidence can still correct century-old injustice.",
+        "insight": "Linking 1918 unmarked graves to active 2021 archival research turns remembrance from passive stone monuments into ongoing historical truth-telling."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Report of the Special Committee to Review Historical Inequalities in Commemoration (2021)",
+      "archiveOrMuseum": "Commonwealth War Graves Commission (CWGC)",
+      "note": "Read the official April 2021 inquiry PDF documenting archival evidence from East Africa, Egypt, India, and Mesopotamia.",
+      "url": "https://www.cwgc.org/media/noantj4i/report-of-the-special-committee-to-review-historical-inequalities-in-commemoration.pdf"
+    },
+    {
+      "title": "CWGC Non-Commemoration Programme",
+      "archiveOrMuseum": "Commonwealth War Graves Commission",
+      "note": "Explore how historians and archivists today are recovering forgotten names from colonial military registers.",
+      "url": "https://www.cwgc.org/non-commemoration/"
+    }
+  ],
+  "provenanceNote": "Grounded in IWGC archival records (1917–1923) and the 22 April 2021 CWGC Special Committee Report"
+}

@@ -3105,10 +3105,10 @@ export default {
             "title": "Imperial Erasure & The Unremembered",
             "actor": "Imperial War Graves Commission",
             "tag": "🕊️ COMMEMORATIVE RACISM",
-            "trigger": "Imperial officials and the IWGC deliberately refused individual marked headstones for over 100,000 black African and Asian war dead, burying them in anonymous mass pits.",
+            "trigger": "Imperial officials and the IWGC left over 100,000 fallen African carriers in East Africa—and many Indian labourers in Mesopotamia—without individual named headstones, leaving wartime mass graves unmarked.",
             "connective": "Whitewashed the multicultural reality of the war from British national memory, leaving colonial contributions marginalised for nearly a century.",
             "question": "How were African and Asian war dead treated unfairly after the war?",
-            "prose_hash": "1c221bf1b6"
+            "prose_hash": "4090bffeab"
           }
         ]
       },
@@ -3167,11 +3167,11 @@ export default {
               "clue": "Arriving in France wearing thin khaki cotton uniforms ill-suited to northern European winters, the Indian Expeditionary Force was rushed into the freezing mud of the First Battle of Ypres."
             },
             {
-              "term": "Khadadad Khan VC",
+              "term": "Khudadad Khan VC",
               "clue": "Sepoy Khudadad Khan of the 129th Duke of Connaught's Own Baluchis, the first South Asian recipient of the Victoria Cross for defending his machine gun at Hollebeke."
             }
           ],
-          "model_sentence": "Deployed to the front, the <strong>Lahore & Meerut Divisions</strong> saved the line during the desperate <strong>First Battle of Ypres</strong>, where <strong>Khadadad Khan VC</strong> became the first South Asian recipient of the Victoria Cross.",
+          "model_sentence": "Deployed to the front, the <strong>Lahore & Meerut Divisions</strong> saved the line during the desperate <strong>First Battle of Ypres</strong>, where <strong>Khudadad Khan VC</strong> became the first South Asian recipient of the Victoria Cross.",
           "title": "Indian Troops Save the Line at Ypres",
           "dates": "1914–1915",
           "question": "How did the Indian Expeditionary Force help hold Flanders in 1914?",
@@ -3230,7 +3230,7 @@ export default {
             },
             {
               "term": "Carrier Corps in East Africa",
-              "clue": "From 1916, Britain recruited approximately 140,000 men for the Chinese Labour Corps (CLC), alongside thousands in the South African Native Labour Corps and Egyptian Labour Corps."
+              "clue": "Over one million African men recruited or conscripted across East Africa to haul ammunition, food, and artillery supplies on foot where tsetse-fly disease killed pack animals."
             },
             {
               "term": "Brutal Racial Segregation",
@@ -3251,8 +3251,8 @@ export default {
           "para_ref": "[5.1–5.2]",
           "heading": "How were African and Asian war dead treated unfairly after the war?",
           "bullets": [
-            "One Million African Porters",
-            "Anonymous Mass Pits",
+            "100,000+ African Porters Died",
+            "Unmarked Colonial Graves",
             "1919 Parade Exclusion"
           ],
           "focus_clue": "How were African and Asian war dead treated unfairly after the war?",
@@ -3263,11 +3263,11 @@ export default {
             },
             {
               "term": "Mass Graves in Africa",
-              "clue": "The Imperial War Graves Commission systematically discriminated against African and Asian dead: while white soldiers received individual engraved headstones, colonial soldiers were buried in anonymous mass pits or left uncommemorated."
+              "clue": "During wartime epidemics in East Africa, thousands of Carrier Corps porters were buried in field graves and mass pits; unlike Chinese Labour Corps dead in France who received headstones, colonial burial sites in East Africa and Mesopotamia were left unmarked after 1918."
             },
             {
               "term": "Deliberate Erasure from Memory",
-              "clue": "The discriminatory post-war Imperial War Graves policy that left hundreds of thousands of African and Indian soldiers without named individual headstones."
+              "clue": "The discriminatory post-war Imperial War Graves policy that left over 100,000 African carriers in East Africa and many Indian labourers in Mesopotamia without named individual headstones."
             }
           ],
           "model_sentence": "Subjected to an institutional <strong>Imperial Colour Bar</strong>, thousands of colonial troops were buried in <strong>Mass Graves in Africa</strong>, suffering an unjust <strong>Deliberate Erasure from Memory</strong>.",
@@ -3276,7 +3276,7 @@ export default {
           "question": "How were African and Asian war dead treated unfairly after the war?",
           "questionHeading": "How were African and Asian war dead treated unfairly after the war?",
           "focusClue": "How were African and Asian war dead treated unfairly after the war?",
-          "prose_hash": "1c221bf1b6"
+          "prose_hash": "4090bffeab"
         }
       ],
       "learning_objectives": {
@@ -3465,7 +3465,7 @@ export default {
         "share": "Be prepared to share your conclusions with the class regarding why colonial soldiers felt deeply betrayed after the war."
       },
       "teacher_notes": {
-        "primer": "This lesson reframes the First World War from a narrow European conflict into a truly global clash of empires. Students must investigate the indispensable contributions of over four million non-white colonial soldiers and labourers (including the Indian Army, British West Indies Regiment, and Chinese Labour Corps) and interrogate the political and racial reasons why their sacrifices were erased from British national memory for nearly a century.",
+        "primer": "This lesson reframes the First World War from a narrow European conflict into a truly global clash of empires. Students must investigate the indispensable contributions of over four million non-white colonial soldiers and labourers (including the Indian Army, British West Indies Regiment, and Chinese Labour Corps) and interrogate the political and racial reasons why their sacrifices were erased from British national memory for nearly a century.<br><br><strong>Extension Bridge (2021 CWGC Inequalities Audit):</strong> After Block [3.5], deploy the <em>Go Deeper</em> sheet (<code>cwgc_commemoration_inequalities_debate</code>) to connect 1918 unmarked graves to living archival scholarship. Students weigh Sir Fabian Ware’s 1917 pledge of equal stone headstones against the April 2021 CWGC Special Committee findings (45,000–54,000 unequally commemorated; 116,000–350,000 omitted by name), using the three primary clues for a 5-minute stretch task or final plenary vote on active archival repair.",
         "objectives": [
           {
             "objective": "Analyse the vital military intervention of the Indian Army in autumn 1914 and evaluate the significance of Sepoy Khudadad Khan VC.",
@@ -3829,13 +3829,13 @@ export default {
           "date": "Post-1918",
           "title": "Post-War Injustice, Denied Pensions & Unmarked Graves",
           "paras": [
-            "Tall elephant grass swayed quietly across former East African battlefields where no stone crosses marked fallen porters. In East Africa alone, over one million African porters died hauling military supplies. Imperial authorities left no marked African graves across any of those colonial battlegrounds.",
-            "While white British soldiers received individual engraved headstones, fallen African and Asian labourers were buried inside anonymous pits without names. Colonial authorities also excluded non-white troops from London’s 1919 Victory Parade, denying loyal imperial veterans equal recognition, war pensions, and remembrance for decades."
+            "Tall elephant grass swayed across former East African battlefields where no stone crosses marked fallen porters. Over one million African porters hauled supplies in East Africa, and over 100,000 died. Many were buried in unmarked field graves and mass pits during wartime epidemics.",
+            "Unlike white British soldiers who received named headstones, imperial officials left East African dead and many South Asian labourers in Mesopotamia uncommemorated. While Chinese Labour Corps dead in France received individual graves, those colonial burial sites faded unmarked. Authorities also excluded non-white troops from London’s 1919 Victory Parade, denying loyal veterans equal pensions and remembrance."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Tall elephant grass swayed quietly across former East African battlefields where no stone crosses marked fallen porters. In East Africa alone, over one million African porters hauled military supplies, and over 100,000 died. Imperial authorities left no marked African graves across any of those colonial battlegrounds.</p><p class=\"prose-p\">While white British soldiers received individual engraved headstones, fallen African and Asian labourers were buried inside anonymous pits without names. Colonial authorities also excluded non-white troops from London’s 1919 Victory Parade, denying loyal imperial veterans equal recognition, war pensions, and remembrance for decades.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Tall elephant grass swayed across former East African battlefields where no stone crosses marked fallen porters. Over one million African porters hauled supplies in East Africa, and over 100,000 died. Many were buried in unmarked field graves and mass pits during wartime epidemics.</p><p class=\"prose-p\">Unlike white British soldiers who received named headstones, imperial officials left East African dead and many South Asian labourers in Mesopotamia uncommemorated. While Chinese Labour Corps dead in France received individual graves, those colonial burial sites faded unmarked. Authorities also excluded non-white troops from London’s 1919 Victory Parade, denying loyal veterans equal pensions and remembrance.</p>",
           "heading": "Post-War Injustice, Denied Pensions & Unmarked Graves",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Tall elephant grass swayed quietly across former East African battlefields where no stone crosses marked fallen porters. In East Africa alone, over one million African porters hauled military supplies, and over 100,000 died. Imperial authorities left no marked African graves across any of those colonial battlegrounds.</p><p class=\"prose-p\">While white British soldiers received individual engraved headstones, fallen African and Asian labourers were buried inside anonymous pits without names. Colonial authorities also excluded non-white troops from London’s 1919 Victory Parade, denying loyal imperial veterans equal recognition, war pensions, and remembrance for decades.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Tall elephant grass swayed quietly across former East African battlefields where no stone crosses marked fallen porters. In East Africa alone, over one million African porters died hauling military supplies. Imperial authorities left no marked African graves across any of those colonial battlegrounds.</p><p class=\"prose-p\">While white British soldiers received individual engraved headstones, fallen African and Asian labourers were buried inside anonymous pits without names. Colonial authorities also excluded non-white troops from London’s 1919 Victory Parade, denying loyal imperial veterans equal recognition, war pensions, and remembrance for decades.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Tall elephant grass swayed across former East African battlefields where no stone crosses marked fallen porters. Over one million African porters hauled supplies in East Africa, and over 100,000 died. Many were buried in unmarked field graves and mass pits during wartime epidemics.</p><p class=\"prose-p\">Unlike white British soldiers who received named headstones, imperial officials left East African dead and many South Asian labourers in Mesopotamia uncommemorated. While Chinese Labour Corps dead in France received individual graves, those colonial burial sites faded unmarked. Authorities also excluded non-white troops from London’s 1919 Victory Parade, denying loyal veterans equal pensions and remembrance.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Tall elephant grass swayed across former East African battlefields where no stone crosses marked fallen porters. Over one million African porters hauled supplies in East Africa, and over 100,000 died. Many were buried in unmarked field graves and mass pits during wartime epidemics.</p><p class=\"prose-p\">Unlike white British soldiers who received named headstones, imperial officials left East African dead and many South Asian labourers in Mesopotamia uncommemorated. While Chinese Labour Corps dead in France received individual graves, those colonial burial sites faded unmarked. Authorities also excluded non-white troops from London’s 1919 Victory Parade, denying loyal veterans equal pensions and remembrance.</p>",
           "image": "/images/great_war_part2/gw2_l3_b4_memorial_plaque_dead_mans_penny.jpg",
           "caption": "Bronze Next of Kin Memorial Plaque (\"Dead Man’s Penny\", 1919): While fallen white British soldiers received individual headstones and commemorative plaques, hundreds of thousands of African carriers and colonial labourers were left in unmarked graves and barred from the July 1919 London Victory Parade.",
           "image_alt": "Circular cast-bronze First World War Next of Kin Memorial Plaque inscribed HE DIED FOR FREEDOM AND HONOVR around Britannia holding a trident and laurel wreath above a striding British lion beside the raised name tablet ROBERT BLAKELEY"
@@ -4093,7 +4093,7 @@ export default {
           ],
           "answer": "East Africa",
           "a": "East Africa",
-          "explanation": "Over one million African porters served in East Africa and over 100,000 died hauling supplies, yet authorities left no marked African graves."
+          "explanation": "Over one million African porters served in East Africa and over 100,000 died hauling supplies, yet authorities left colonial burial sites unmarked without individual named headstones."
         },
         {
           "stage": 5,
@@ -4102,12 +4102,12 @@ export default {
           "options": [
             "Inside marble mausoleums in Nairobi",
             "Shipped back to Westminster Abbey",
-            "In anonymous pits with no marked African graves",
+            "In unmarked field graves and mass pits without named headstones",
             "Given individual bronze statues"
           ],
-          "answer": "In anonymous pits with no marked African graves",
-          "a": "In anonymous pits with no marked African graves",
-          "explanation": "Although over a million African Carrier Corps porters served and vast numbers perished, authorities left unmarked graves and anonymous pits."
+          "answer": "In unmarked field graves and mass pits without named headstones",
+          "a": "In unmarked field graves and mass pits without named headstones",
+          "explanation": "Over 100,000 African Carrier Corps porters died in East Africa, where wartime field graves and mass pits were left unmarked after 1918."
         },
         {
           "stage": 5,
@@ -4550,8 +4550,8 @@ export default {
             "img": "/images/great_war_part2/gw2_l3_b4_memorial_plaque_dead_mans_penny.jpg",
             "mode": "caviglioli_svg",
             "stat": "1919: Non-White Troops Cut From Victory March",
-            "html": "Over <strong>one million African carriers</strong> died without marked headstones, and non-white troops were barred from the <strong>1919 London Victory Parade</strong> and denied <strong>equal pensions</strong>.",
-            "spoken": "When peace arrived, imperial racism erased non-white sacrifice. <short pause> Over one million African carriers died without marked headstones, and non-white troops were barred from the 1919 London Victory Parade and denied equal pensions .",
+            "html": "Over <strong>100,000 African carriers</strong> died without marked headstones in East Africa, while colonial burial sites went uncommemorated and non-white troops were barred from the <strong>1919 London Victory Parade</strong>.",
+            "spoken": "When peace arrived, imperial racism erased non-white sacrifice. <short pause> Over 100,000 African carriers died without marked headstones in East Africa, while colonial burial sites went uncommemorated and non-white troops were barred from the 1919 London Victory Parade.",
             "paired_prose_hash": "e664bedf2b",
             "connective": "When peace arrived, imperial racism erased non-white sacrifice.",
             "prose_hash": "e664bedf2b",
@@ -4560,9 +4560,9 @@ export default {
               "kicker": "POST-1918 • IMPERIAL ERASURE",
               "steps": [
                 {
-                  "label": "1m+ Carriers",
-                  "sub1": "African dead in",
-                  "sub2": "unmarked graves"
+                  "label": "100,000+ Died",
+                  "sub1": "East African carriers",
+                  "sub2": "in unmarked graves"
                 },
                 {
                   "label": "Parade Ban",
@@ -5203,12 +5203,12 @@ export default {
           "title": "DORA & The Rise of the Authoritarian State",
           "paras": [
             "Blackout curtains darkened suburban parlours while newly pasted DORA notices flapped on iron railings in August 1914. Four days after declaring war, Parliament passed the Defence of the Realm Act (DORA). Sweeping emergency powers rapidly transformed everyday British civilian life almost completely overnight.",
-            "The state commandeered private factories, requisitioned agricultural land, and imposed strict press censorship hiding military setbacks to protect national morale and prevent espionage. Ministers also regulated everyday social habits by enforcing early pub closures and watering down beer to curb factory absenteeism."
+            "Under DORA, the government took over private factories and agricultural land to boost war supplies. Strict press censorship hid military setbacks to protect national morale and prevent enemy spying, or espionage. Ministers also cut factory lateness by ordering early pub closures and watering down beer."
           ],
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Blackout curtains darkened suburban parlours while newly pasted DORA notices flapped on iron railings in August 1914. Four days after declaring war, Parliament passed the Defence of the Realm Act (DORA). Sweeping emergency powers rapidly transformed everyday British civilian life almost completely overnight.</p><p class=\"prose-p\">Under DORA, the government took over private factories and agricultural land to boost war supplies. Strict press censorship hid military setbacks to protect national morale and prevent enemy spying, or espionage. Ministers also cut factory lateness by ordering early pub closures and watering down beer.</p>",
           "heading": "DORA & The Rise of the Authoritarian State",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Blackout curtains darkened suburban parlours while newly pasted DORA notices flapped on iron railings in August 1914. Four days after declaring war, Parliament passed the Defence of the Realm Act (DORA). Sweeping emergency powers rapidly transformed everyday British civilian life almost completely overnight.</p><p class=\"prose-p\">Under DORA, the government took over private factories and agricultural land to boost war supplies. Strict press censorship hid military setbacks to protect national morale and prevent enemy spying, or espionage. Ministers also cut factory lateness by ordering early pub closures and watering down beer.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Blackout curtains darkened suburban parlours while newly pasted DORA notices flapped on iron railings in August 1914. Four days after declaring war, Parliament passed the Defence of the Realm Act (DORA). Sweeping emergency powers rapidly transformed everyday British civilian life almost completely overnight.</p><p class=\"prose-p\">The state commandeered private factories, requisitioned agricultural land, and imposed strict press censorship hiding military setbacks to protect national morale and prevent espionage. Ministers also regulated everyday social habits by enforcing early pub closures and watering down beer to curb factory absenteeism.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Blackout curtains darkened suburban parlours while newly pasted DORA notices flapped on iron railings in August 1914. Four days after declaring war, Parliament passed the Defence of the Realm Act (DORA). Sweeping emergency powers rapidly transformed everyday British civilian life almost completely overnight.</p><p class=\"prose-p\">Under DORA, the government took over private factories and agricultural land to boost war supplies. Strict press censorship hid military setbacks to protect national morale and prevent enemy spying, or espionage. Ministers also cut factory lateness by ordering early pub closures and watering down beer.</p>",
           "image": "/images/great_war_part2/gw2_l4_b0_dora_zeppelin_poster_1915.jpg",
           "caption": "Wartime Air-Raid & Blackout Poster Over Silhouetted London (1915, Whitehall Publicity Department): Under the August 1914 Defence of the Realm Act (DORA), the British state enforced strict urban blackouts, press and postal censorship, factory requisitioning, and shortened pub hours.",
           "image_alt": "1915 Whitehall wartime poster showing a German Zeppelin airship caught in a diagonal searchlight beam above the blacked-out silhouette of St Paul’s Cathedral and Big Ben in London"
@@ -6693,13 +6693,13 @@ export default {
           "date": "January 1919",
           "title": "The Paris Peace Conference & The Big Three Agendas",
           "paras": [
-            "Beneath gilded chandeliers at Paris in January 1919, the Big Three spread maps across polished tables with clashing goals for Europe. American President Woodrow Wilson championed his Fourteen Points idealism. He demanded national self-determination and a League of Nations to preserve global peace.",
+            "Beneath gilded chandeliers at Paris in January 1919, the Big Three spread maps across polished tables with clashing goals for Europe. American President Woodrow Wilson championed his idealistic Fourteen Points peace plan. He demanded national self-determination and a League of Nations to preserve global peace.",
             "In sharp contrast, French Premier Georges Clemenceau demanded harsh revenge, crushing reparations, and permanent German disarmament to shield twice-invaded France. Caught between them, British Prime Minister David Lloyd George sought compromise, moderating French demands to preserve Germany as an essential European trading partner."
           ],
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Beneath gilded chandeliers at Paris in January 1919, the Big Three spread maps across polished tables with clashing goals for Europe. American President Woodrow Wilson championed his idealistic Fourteen Points peace plan. He demanded national self-determination and a League of Nations to preserve global peace.</p><p class=\"prose-p\">In sharp contrast, French Premier Georges Clemenceau demanded harsh revenge, crushing reparations, and permanent German disarmament to shield twice-invaded France. Caught between them, British Prime Minister David Lloyd George sought compromise, moderating French demands to preserve Germany as an essential European trading partner.</p>",
           "heading": "The Paris Peace Conference & The Big Three Agendas",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Beneath gilded chandeliers at Paris in January 1919, the Big Three spread maps across polished tables with clashing goals for Europe. American President Woodrow Wilson championed his idealistic Fourteen Points peace plan. He demanded national self-determination and a League of Nations to preserve global peace.</p><p class=\"prose-p\">In sharp contrast, French Premier Georges Clemenceau demanded harsh revenge, crushing reparations, and permanent German disarmament to shield twice-invaded France. Caught between them, British Prime Minister David Lloyd George sought compromise, moderating French demands to preserve Germany as an essential European trading partner.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Beneath gilded chandeliers at Paris in January 1919, the Big Three spread maps across polished tables with clashing goals for Europe. American President Woodrow Wilson championed his Fourteen Points idealism. He demanded national self-determination and a League of Nations to preserve global peace.</p><p class=\"prose-p\">In sharp contrast, French Premier Georges Clemenceau demanded harsh revenge, crushing reparations, and permanent German disarmament to shield twice-invaded France. Caught between them, British Prime Minister David Lloyd George sought compromise, moderating French demands to preserve Germany as an essential European trading partner.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Beneath gilded chandeliers at Paris in January 1919, the Big Three spread maps across polished tables with clashing goals for Europe. American President Woodrow Wilson championed his idealistic Fourteen Points peace plan. He demanded national self-determination and a League of Nations to preserve global peace.</p><p class=\"prose-p\">In sharp contrast, French Premier Georges Clemenceau demanded harsh revenge, crushing reparations, and permanent German disarmament to shield twice-invaded France. Caught between them, British Prime Minister David Lloyd George sought compromise, moderating French demands to preserve Germany as an essential European trading partner.</p>",
           "concept_widget": {
             "layout": "matrix",
             "placement": "stage",

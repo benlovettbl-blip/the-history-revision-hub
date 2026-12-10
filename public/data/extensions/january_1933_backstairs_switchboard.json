@@ -1,0 +1,81 @@
+{
+  "slug": "january_1933_backstairs_switchboard",
+  "unitId": "aqa_germany",
+  "lessonIndex": 6,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Extension • AQA 8145/1A/B",
+  "format": "counterfactual_lab",
+  "printDensity": "spacious",
+  "badge": "Decision Switchboard • Jan 1933",
+  "readingMinutes": 5,
+  "title": "Was Hitler Elected — or Handed the Keys? The January 1933 Switchboard",
+  "subtitle": "Toggle four real political hinges from November 1932 to 30 January 1933 ON or OFF to test why German democracy fell after Nazi votes were already dropping.",
+  "mysteryHook": "In November 1932, the Nazi Party lost two million votes and Goebbels feared total bankruptcy. Just ten weeks later, on 30 January 1933, Adolf Hitler stood at the Chancellery window cheering torchlit SA columns. Hitler never won an absolute election majority—so which backstairs levers handed him power?",
+  "switchEyebrow": "Interactive January 1933 Switchboard",
+  "switchHeading": "Flip Any Pillar OFF to Test What Put Hitler in Office on 30 January 1933",
+  "switchHelperNote": "Every switch starts ON (what really happened in 1932–33). Click any switch to remove it and weigh whether Hitler could still take power.",
+  "printSwitchHeading": "January 1933 — Testing Four Hinges That Made Hitler Chancellor",
+  "strategySwitches": [
+    {
+      "dateTag": "1930–32 • Constitution",
+      "pillarTitle": "Article 48 & Presidential Rule",
+      "whatHappened": "After 1930, President Hindenburg bypassed the deadlocked Reichstag using Article 48 emergency decrees, appointing Chancellors Brüning, Papen, and Schleicher without parliamentary majorities.",
+      "ifRemoved": "If democratic coalitions had passed budgets in the Reichstag without Article 48, power would have stayed in elected parliament rather than Hindenburg’s private palace study."
+    },
+    {
+      "dateTag": "Nov 1932 • Politics",
+      "pillarTitle": "Democratic Parties’ Failure to Unite",
+      "whatHappened": "Even after Nazi seats fell from 230 to 196 in November 1932, moderate Social Democrats (SPD) and Moscow-backed Communists (KPD) refused to cooperate against extremism, leaving anti-democratic parties over 50% of seats.",
+      "ifRemoved": "A united left-centre defensive front in the Reichstag could have starved Hitler’s claim to represent Germany’s only viable anti-chaos government."
+    },
+    {
+      "dateTag": "4 Jan 1933 • Cologne",
+      "pillarTitle": "Franz von Papen’s Cologne Deal",
+      "whatHappened": "Furious at losing office to Schleicher, Franz von Papen met Hitler at banker Kurt von Schröder’s Cologne home on 4 January 1933, clearing Nazi debts and proposing a ‘boxed-in’ coalition with only three Nazis in Cabinet.",
+      "ifRemoved": "Without Papen’s brokered cash and conservative respectability, bankrupt Nazi leaders faced desertion and street frustration after their November 1932 slump."
+    },
+    {
+      "dateTag": "28–30 Jan • Palace",
+      "pillarTitle": "Hindenburg & Landowners Ditch Schleicher",
+      "whatHappened": "East Prussian estate owners panicked over Schleicher’s talk of breaking up bankrupt estates, while Oskar von Hindenburg lobbied his 85-year-old father to refuse Schleicher emergency powers and swear in Hitler instead.",
+      "ifRemoved": "Had Hindenburg stood firm on his earlier refusal to hand the Chancellorship to the ‘Bohemian corporal’, Hitler had zero legal or military path to Berlin power in January 1933."
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "AQA Paper 1A/B Evaluation",
+    "heading": "Why Did Hitler Become Chancellor in January 1933?",
+    "question": "After testing all four switches, which judgement handles AQA’s ‘Popularity vs Elite Intrigue’ debate best?",
+    "options": [
+      {
+        "label": "Mass Votes Built Pressure; Elites Opened the Door",
+        "summary": "196 Nazi seats made Hitler impossible to ignore, yet Papen and Hindenburg actively handed him the keys.",
+        "insight": "Combining structural votes (1930–32 Depression) with elite backstairs intrigue (Jan 1933) earns top marks on AQA causation essays."
+      },
+      {
+        "label": "Papen’s ‘Box Him In’ Boast Was Fatal",
+        "summary": "Giving Nazis only 3 cabinet seats looked safe until Göring took Prussia’s police and Hitler took the Chancellery.",
+        "insight": "Controlling Interior Ministry policing across two-thirds of Germany mattered far more than holding nine conservative ministry titles."
+      },
+      {
+        "label": "Weimar’s Crisis Was Real Before 1933",
+        "summary": "Six million unemployed and Article 48 rule since 1930 had already hollowed out democracy before Cologne.",
+        "insight": "Papen’s intrigue succeeded only because three years of Depression and presidential rule had crippled parliamentary trust."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "German Historical Museum (LeMO) — 30 January 1933",
+      "archiveOrMuseum": "Deutsches Historisches Museum, Berlin",
+      "note": "Inspect primary photos, cabinet lists, and election statistics from July 1932 to March 1933.",
+      "url": "https://www.dhm.de/lemo/"
+    },
+    {
+      "title": "Ian Kershaw, Hitler 1889–1936: Hubris",
+      "archiveOrMuseum": "Penguin / Allen Lane",
+      "note": "Traces week-by-week palace intrigue inside Hindenburg’s circle during December 1932–January 1933.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in Reichstag election records (1930–32), Cologne meeting archives (4 Jan 1933), and Ian Kershaw scholarship"
+}

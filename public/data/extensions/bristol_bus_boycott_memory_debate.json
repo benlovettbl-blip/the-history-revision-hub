@@ -1,0 +1,107 @@
+{
+  "slug": "bristol_bus_boycott_memory_debate",
+  "unitId": "post_war_britain",
+  "lessonIndex": 3,
+  "keyStage": "KS3",
+  "format": "historiography_debate",
+  "badge": "Historiography & Oral History • 1963–68",
+  "readingMinutes": 5,
+  "title": "Who Won the 1963 Bristol Bus Boycott — and Why Did the 1965 Law Leave Jobs Out?",
+  "subtitle": "Testing television hero stories against grassroots Caribbean organisers, women’s solidarity, and the limits of Britain’s first Race Relations Act.",
+  "mysteryHook": "On 28 August 1963, the Bristol Omnibus Company finally dropped its racial hiring ban after a four-month boycott. Decades later, plaques and TV clips often focused on a single charismatic spokesperson or Westminster MPs—yet oral histories and Bristol archives reveal a far messier fight led by local West Indian youth, churchwomen, and union rebels, followed by a 1965 law that initially left workplace colour bars completely legal.",
+  "debateSections": [
+    {
+      "roleLabel": "The Neat Hero Story",
+      "tone": "traditional",
+      "heading": "One Spokesperson, One Boycott, One Instant Law (1963–1965)",
+      "paragraphs": [
+        "Early national coverage often compressed the Bristol Bus Boycott into a neat linear story: youth worker Paul Stephenson tested the bus depot with Guy Bailey, students marched, Tony Benn protested, and Labour’s 1965 Race Relations Act banned racial discrimination across Britain.",
+        "In that tidy version, victory looks almost inevitable once British newspapers and white politicians stepped in. It treats the 1965 Act as the immediate, complete triumph of British fairness."
+      ]
+    },
+    {
+      "roleLabel": "Grassroots Oral History",
+      "tone": "challenge",
+      "heading": "WIDC Organisers, Boycott Costs & The 1965 Loophole",
+      "paragraphs": [
+        "Historian Madge Dresser and Bristol oral-history archives recover the wider West Indian Development Council (WIDC)—Roy Hackett, Owen Henry, Audley Evans, and Clifford Drummond—alongside Black nurses, factory workers, and church networks who walked miles in spring rain while facing abuse and split union votes.",
+        "Crucially, even after Bristol’s bus ban fell, the 1965 Race Relations Act only banned discrimination in public places like pubs and hotels. It deliberately excluded employment and housing, leaving factory and workplace colour bars untouched until the 1968 Act."
+      ]
+    },
+    {
+      "roleLabel": "Why Historians Still Argue",
+      "tone": "synthesis",
+      "heading": "Connecting Street Pressure to Slow Parliamentary Reform",
+      "paragraphs": [
+        "Historians still weigh how far moral embarrassment over US Civil Rights headlines—falling on the exact day of Martin Luther King Jr’s “I Have a Dream” speech—shamed Bristol’s TGWU branch and company bosses into backing down.",
+        "Comparing oral testimony with Whitehall papers shows grassroots Caribbean organising forced race onto Parliament’s agenda in 1963, even though sustained trade-union resistance meant real workplace protection took another five years until 1968."
+      ]
+    }
+  ],
+  "primaryClues": [
+    {
+      "label": "Clue 1",
+      "title": "West Indian Development Council Boycott Call",
+      "date": "30 April 1963",
+      "sourceAttribution": "Bristol Evening Post & WIDC Testimony (Bristol Archives)",
+      "quoteOrSummary": "Roy Hackett, Owen Henry, Audley Evans, and Paul Stephenson called on Bristol’s Caribbean community to boycott red Omnibus buses from 1 May 1963 after 18-year-old Guy Bailey’s conductor interview was cancelled once his race was known.",
+      "whyItMatters": "Shows the boycott was organised collectively by Caribbean Bristolians using careful test-case evidence, not sparked spontaneously by outsiders.",
+      "rightsTier": "Historical archive summary (CDPA s.30)"
+    },
+    {
+      "label": "Clue 2",
+      "title": "TGWU Union Branch & Overtime Resistance",
+      "date": "May–August 1963",
+      "sourceAttribution": "Transport and General Workers’ Union Minutes & Madge Dresser (1986)",
+      "quoteOrSummary": "Even while Transport House national leaders opposed racial bans, local Bristol busmen claimed non-white recruits would dilute overtime earnings and threatened wildcat strikes—until 500 depot workers voted 28 August 1963 to lift the bar.",
+      "whyItMatters": "Exposes the sharp split between national political pledges and local shop-floor union resistance.",
+      "rightsTier": "Archival research summary"
+    },
+    {
+      "label": "Clue 3",
+      "title": "The Race Relations Act 1965 vs 1968",
+      "date": "November 1965 & October 1968",
+      "sourceAttribution": "UK Parliament Statutes (legislation.gov.uk)",
+      "quoteOrSummary": "Section 1 of the Race Relations Act 1965 outlawed discrimination only in “places of public resort” (hotels, restaurants, cinemas, and public transport), omitting jobs and housing until the broader Race Relations Act 1968.",
+      "whyItMatters": "Proves Bristol won a moral breakthrough in 1963, yet Parliament moved slowly on workplace equality.",
+      "rightsTier": "Open Government Licence / Crown Statute"
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "What Changed Bristol — and Britain — Most?",
+    "question": "Which historical judgment captures the real significance of the 1963 Bristol Bus Boycott?",
+    "options": [
+      {
+        "label": "Local Caribbean Organising Forced Change",
+        "summary": "WIDC test-cases and four months of unpaid walking broke the depot ban before Westminster acted.",
+        "insight": "Without Guy Bailey’s test interview and WIDC discipline, neither Tony Benn nor the national press had hard proof to fight."
+      },
+      {
+        "label": "A Crucial Step, Not Instant Equality",
+        "summary": "Bristol ended one company’s ban, yet workplace discrimination stayed legal across Britain until 1968.",
+        "insight": "Checking the 1965 statute stops us confusing one famous victory with complete legal reform."
+      },
+      {
+        "label": "Global Civil Rights Spotlight Worked",
+        "summary": "Links to Martin Luther King Jr and Learie Constantine turned a local bus dispute into national shame.",
+        "insight": "Cold War and Commonwealth diplomacy made open British colour bars politically embarrassing in August 1963."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Bristol Archives — 1963 Bristol Bus Boycott Collection",
+      "archiveOrMuseum": "Bristol Museums & Bristol Archives",
+      "note": "Explore oral histories, leaflets, and photographs preserving Roy Hackett, Owen Henry, Guy Bailey, and Paul Stephenson’s campaign.",
+      "url": "https://museums.bristol.gov.uk/"
+    },
+    {
+      "title": "Race Relations Act 1965",
+      "archiveOrMuseum": "The National Archives / legislation.gov.uk",
+      "note": "See the exact wording of Britain’s first law against racial discrimination—and notice which spaces it left out.",
+      "url": "https://www.legislation.gov.uk/ukpga/1965/73/enacted"
+    }
+  ],
+  "provenanceNote": "Grounded in Bristol Archives oral histories, Madge Dresser (1986), and UK Parliamentary statutes (1965–1968)"
+}

@@ -1,5 +1,5 @@
 {
-  "version": "1.3",
+  "version": "2.0",
   "extensions": [
     {
       "unitId": "industrialisation_and_empire",
@@ -376,6 +376,724 @@
       "personNames": [
         "Claudia Severa",
         "Regina & Barates of Palmyra"
+      ]
+    },
+    {
+      "unitId": "great_war_part2",
+      "lessonIndex": 2,
+      "keyStage": "KS3",
+      "format": "historiography_debate",
+      "slug": "cwgc_commemoration_inequalities_debate",
+      "title": "Equal in Death? The 2021 CWGC Commemoration Inquiry",
+      "pillTitle": "The 2021 CWGC Commemoration Audit",
+      "subtitle": "Why did the Imperial War Graves Commission promise identical headstones for every soldier, yet leave up to 350,000 colonial dead unnamed?",
+      "readingMinutes": 5,
+      "badge": "Archive & Commemoration Audit • 2021",
+      "triggerKeywords": [
+        "unmarked field graves",
+        "named headstones",
+        "East African battlefields",
+        "1919 Victory Parade"
+      ],
+      "personNames": [
+        "British Empire & Colonial Forces (Indian Army, BWIR, ANZAC & CLC)"
+      ]
+    },
+    {
+      "unitId": "post_war_britain",
+      "lessonIndex": 3,
+      "keyStage": "KS3",
+      "slug": "bristol_bus_boycott_memory_debate",
+      "title": "Who Won the 1963 Bristol Bus Boycott — and Why Did the 1965 Law Leave Jobs Out?",
+      "pillTitle": "1963 Bristol Boycott & Race Acts",
+      "subtitle": "Testing television hero stories against grassroots Caribbean organisers, women’s solidarity, and the limits of Britain’s first Race Relations Act.",
+      "readingMinutes": 5,
+      "badge": "Historiography & Oral History • 1963–68",
+      "triggerKeywords": [
+        "Guy Bailey",
+        "West Indian Development Council",
+        "Race Relations Acts"
+      ],
+      "personNames": [
+        "Paul Stephenson OBE"
+      ],
+      "format": "historiography_debate"
+    },
+    {
+      "unitId": "monarchy_religion_power",
+      "lessonIndex": 3,
+      "keyStage": "KS3",
+      "slug": "charles_i_trial_putney_debate",
+      "title": "People’s Justice or Military Coup? The 1649 Trial of Charles I",
+      "pillTitle": "1649 Trial of Charles I Debate",
+      "subtitle": "Did Parliament execute a tyrant to win English liberty, or did a radical minority of army officers force regicide on an unwilling nation?",
+      "readingMinutes": 5,
+      "badge": "Historiography Debate • 1649",
+      "triggerKeywords": [
+        "Pride’s Purge",
+        "High Court of Justice",
+        "Whitehall"
+      ],
+      "personNames": [
+        "King James I & King Charles I",
+        "Oliver Cromwell & The New Model Army"
+      ],
+      "format": "historiography_debate"
+    },
+    {
+      "unitId": "medieval_england",
+      "lessonIndex": 3,
+      "keyStage": "KS3",
+      "slug": "magna_carta_myth_vs_barons",
+      "title": "Human Rights Charter or Baronial Cash Grab? Testing Magna Carta (1215)",
+      "pillTitle": "Magna Carta: Myth vs Barons (1215)",
+      "subtitle": "Did King John seal a timeless charter of freedom for ordinary people at Runnymede, or a ten-week peace treaty written for angry feudal lords?",
+      "readingMinutes": 5,
+      "badge": "Historiography Debate • 1215–1225",
+      "triggerKeywords": [
+        "Clause 39",
+        "Runnymede",
+        "William Marshal"
+      ],
+      "personNames": [
+        "King John",
+        "Pope Innocent III"
+      ],
+      "format": "historiography_debate"
+    },
+    {
+      "unitId": "maos_china",
+      "lessonIndex": 6,
+      "keyStage": "GCSE",
+      "slug": "great_leap_famine_archives_debate",
+      "title": "Natural Disaster or Man-Made Catastrophe? Counting the 1958–62 Great Famine",
+      "pillTitle": "Counting the 1958–62 Great Famine",
+      "subtitle": "How provincial Chinese archives opened to historians like Yang Jisheng and Frank Dikötter overturned Beijing’s official label of ‘Three Years of Natural Disasters’.",
+      "readingMinutes": 6,
+      "badge": "Historiography & Archive Debate • 1958–62",
+      "triggerKeywords": [
+        "thirty and forty-five million",
+        "Great Famine",
+        "Lushan Conference"
+      ],
+      "personNames": [
+        "Mao Zedong",
+        "Marshal Peng Dehuai"
+      ],
+      "format": "historiography_debate"
+    },
+    {
+      "unitId": "american_west",
+      "lessonIndex": 10,
+      "keyStage": "GCSE",
+      "slug": "greasy_grass_archaeology_debate",
+      "title": "Custer’s Last Stand or Chaos in the Grass? Testing 1876 Bullet Casings",
+      "pillTitle": "1876 Little Bighorn Bullet Forensics",
+      "subtitle": "How a 1983 prairie wildfire let archaeologists test Victorian hero paintings against forensic cartridge evidence and Lakota-Cheyenne memory.",
+      "readingMinutes": 6,
+      "badge": "Archaeology vs Myth • 1876 & 1983",
+      "triggerKeywords": [
+        "Greasy Grass",
+        "25 June 1876",
+        "Crazy Horse"
+      ],
+      "personNames": [
+        "Sitting Bull (Tȟatȟáŋka Íyotake)",
+        "Crazy Horse (Tȟašúŋke Witkó)",
+        "Lt-Col. George Armstrong Custer"
+      ],
+      "format": "historiography_debate"
+    },
+    {
+      "unitId": "ocr_cleopatra",
+      "lessonIndex": 3,
+      "keyStage": "GCSE",
+      "slug": "cleopatra_rome_vs_egypt_debate",
+      "title": "Roman Monster or Egyptian Pharaoh? Weighing Cleopatra’s Own Evidence",
+      "pillTitle": "Roman Myth vs Cleopatra’s Archaeology",
+      "subtitle": "How Cleopatra’s silver coins, Isis titles, and Dendera stone reliefs challenge hostile Roman poetry and Plutarch’s biography.",
+      "readingMinutes": 6,
+      "badge": "OCR J198 Scholarship • 69–30 BC",
+      "triggerKeywords": [
+        "Ascalon",
+        "Dendera",
+        "Cyprus"
+      ],
+      "personNames": [
+        "Queen Cleopatra VII Thea Philopator",
+        "King Ptolemy XV Philopator Philometor Caesar (\"Caesarion\")"
+      ],
+      "format": "historiography_debate"
+    },
+    {
+      "unitId": "ocr_alexander",
+      "lessonIndex": 11,
+      "keyStage": "GCSE",
+      "slug": "alexander_babylon_death_debate",
+      "title": "Murder in the Wine Cup or Babylon Fever? Solving June 323 BC",
+      "pillTitle": "Solving Alexander’s Death (323 BC)",
+      "subtitle": "Testing ancient poison conspiracies against Arrian’s Royal Journals and modern medical detective work.",
+      "readingMinutes": 6,
+      "badge": "OCR J198 Scholarship • 323 BC",
+      "triggerKeywords": [
+        "Royal Journals",
+        "cup-bearer Iolaus",
+        "Babylon"
+      ],
+      "personNames": [
+        "Alexander III of Macedon (\"Alexander the Great\")",
+        "Queen Olympias of Epirus"
+      ],
+      "format": "historiography_debate"
+    },
+    {
+      "unitId": "warfare_british_society",
+      "lessonIndex": 18,
+      "keyStage": "GCSE",
+      "format": "red_pen_censor",
+      "slug": "bethnal_green_1943_censorship",
+      "title": "The Silenced Staircase (1943): Wartime Censorship vs the Bethnal Green Inquiry",
+      "pillTitle": "Red Pen: Bethnal Green 1943 Cover-Up",
+      "subtitle": "Click each official 1943 headline or official excuse to test it against Magistrate Laurence Dunne’s secret inquiry and East End testimony.",
+      "readingMinutes": 5,
+      "badge": "Red-Pen Censorship Audit • 1943",
+      "triggerKeywords": [
+        "Bethnal Green",
+        "Z-rocket battery",
+        "173 dead"
+      ],
+      "personNames": [
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "unitId": "richard_and_john",
+      "lessonIndex": 3,
+      "keyStage": "GCSE",
+      "format": "archival_ledger",
+      "slug": "cliffords_tower_1190_exchequer",
+      "title": "Burned Bonds & Tallage Rolls: Reading the 1194 Exchequer of the Jews",
+      "pillTitle": "1194 Exchequer of the Jews Ledger",
+      "subtitle": "How royal debt ledgers created after the 1190 York Massacre reveal why medieval kings protected Jewish communities only as royal treasure.",
+      "readingMinutes": 5,
+      "badge": "Archival Ledger Audit • 1190–1210",
+      "triggerKeywords": [
+        "Exchequer of the Jews",
+        "archae",
+        "Benedict of York"
+      ],
+      "personNames": [
+        "Benedict of York & England’s Jewish Communities",
+        "Archbishop Hubert Walter"
+      ]
+    },
+    {
+      "unitId": "henry_viii_ministers",
+      "lessonIndex": 10,
+      "keyStage": "GCSE",
+      "format": "archival_ledger",
+      "slug": "valor_ecclesiasticus_1535_ledger",
+      "title": "Counting Wealth vs Smearing Monks: Cromwell’s Two 1535 Surveys",
+      "pillTitle": "Cromwell’s Two 1535 Abbey Surveys",
+      "subtitle": "Comparing the calm tax books of the Valor Ecclesiasticus against Richard Layton and Thomas Legh’s rushed scandal sheets.",
+      "readingMinutes": 5,
+      "badge": "Archival Ledger Audit • 1535–36",
+      "triggerKeywords": [
+        "Valor Ecclesiasticus",
+        "Compendium Compertorum",
+        "Lacock Abbey"
+      ],
+      "personNames": [
+        "Thomas Cromwell, Earl of Essex",
+        "Displaced Nuns, Friars & Alms-Poor of the Dissolutions"
+      ]
+    },
+    {
+      "unitId": "anglo_saxon_norman",
+      "lessonIndex": 10,
+      "keyStage": "GCSE",
+      "format": "outlier_detective",
+      "slug": "domesday_book_1086_anomalies",
+      "title": "The Two Weird Clues Inside the 1086 Domesday Book",
+      "pillTitle": "Two Weird Clues in 1086 Domesday",
+      "subtitle": "Click four archival clues to solve why England’s greatest survey left out London and Winchester—and exists in two completely different volumes.",
+      "readingMinutes": 5,
+      "badge": "Archival Puzzle • 1086 Domesday",
+      "triggerKeywords": [
+        "Domesday Book",
+        "seven circuits",
+        "clamores"
+      ],
+      "personNames": [
+        "King William I (‘the Conqueror’)"
+      ]
+    },
+    {
+      "unitId": "eee",
+      "lessonIndex": 11,
+      "keyStage": "GCSE",
+      "format": "forensic_casefile",
+      "slug": "roanoke_1587_lost_colony_clues",
+      "title": "Cold Case 1590: Testing the ‘CROATOAN’ Clue and Roanoke’s Lost Colony",
+      "pillTitle": "Cold Case 1590: Roanoke Clues",
+      "subtitle": "How tree-ring climate data, John White’s 1590 logbook, and Hatteras Island digs test competing theories about 115 vanished colonists.",
+      "readingMinutes": 5,
+      "badge": "Forensic Casefile • 1587–1590",
+      "triggerKeywords": [
+        "CROATOAN",
+        "Lost Colony",
+        "Virginia Dare"
+      ],
+      "personNames": [
+        "Sir Walter Raleigh",
+        "Chief Wingina"
+      ]
+    },
+    {
+      "unitId": "gcse_cold_war",
+      "lessonIndex": 10,
+      "keyStage": "GCSE",
+      "format": "scholarship_stretch",
+      "slug": "who_ended_cold_war_scholarship",
+      "title": "Reagan’s Star Wars, Gorbachev’s Gamble, or People Power? Why the Cold War Ended",
+      "pillTitle": "Why the Cold War Ended (1985–91)",
+      "subtitle": "Testing four rival explanations used by leading historians to weigh 1985–1991 superpower summits against internal Soviet collapse.",
+      "readingMinutes": 6,
+      "badge": "Grade 8/9 Scholarship • 1985–91",
+      "triggerKeywords": [
+        "New Thinking",
+        "Reykjavik Summit",
+        "INF Treaty"
+      ],
+      "personNames": [
+        "Ronald Reagan",
+        "Mikhail Gorbachev"
+      ]
+    },
+    {
+      "unitId": "great_war",
+      "lessonIndex": 4,
+      "keyStage": "KS3",
+      "slug": "july_crisis_1914_blame_debate",
+      "title": "Deliberate German Plot or European Sleepwalk? The July 1914 Blame Debate",
+      "pillTitle": "The July 1914 Blame Debate",
+      "subtitle": "Testing Fritz Fischer’s famous 1961 war-guilt argument against Christopher Clark’s The Sleepwalkers (2012) across four rival explanations.",
+      "readingMinutes": 5,
+      "badge": "Historiography Stretch • July 1914",
+      "triggerKeywords": [
+        "blank cheque",
+        "railway mobilisation timetables",
+        "scrap of paper"
+      ],
+      "personNames": [
+        "Kaiser Wilhelm II",
+        "Archduke Franz Ferdinand",
+        "Tsar Nicholas II"
+      ],
+      "format": "scholarship_stretch"
+    },
+    {
+      "unitId": "cold_war",
+      "lessonIndex": 3,
+      "keyStage": "KS3",
+      "slug": "black_saturday_b59_arkhipov",
+      "title": "Black Saturday (27 October 1962): How Four Brakes Stopped Nuclear War",
+      "pillTitle": "Black Saturday Switchboard (1962)",
+      "subtitle": "Toggle four real decisions from the deadliest 24 hours of the Cuban Missile Crisis ON or OFF to see how close humanity came to catastrophe.",
+      "readingMinutes": 5,
+      "badge": "Crisis Switchboard • 27 Oct 1962",
+      "triggerKeywords": [
+        "Black Saturday",
+        "Vasili Arkhipov",
+        "Anatoly Dobrynin"
+      ],
+      "personNames": [
+        "Vasili Arkhipov",
+        "John F. Kennedy",
+        "Nikita Khrushchev"
+      ],
+      "format": "counterfactual_lab"
+    },
+    {
+      "unitId": "ocr_foundations_of_rome",
+      "lessonIndex": 0,
+      "keyStage": "GCSE",
+      "format": "alibi_crossexam",
+      "slug": "livy_vs_palatine_archaeology",
+      "title": "Cross-Examining Livy: Did Romulus Really Found Rome in One Day (753 BC)?",
+      "pillTitle": "Cross-Examine Livy (753 BC Rome)",
+      "subtitle": "Put Augustan historian Livy’s foundation legend on the witness stand against Palatine post-holes, Villanovan hut urns, and Forum trenches.",
+      "readingMinutes": 5,
+      "badge": "Archaeological Cross-Exam • 753 BC",
+      "triggerKeywords": [
+        "Palatine Hill",
+        "Villanovan",
+        "Casa Romuli"
+      ],
+      "personNames": [
+        "Romulus"
+      ]
+    },
+    {
+      "unitId": "ks2_kingdom_of_benin",
+      "lessonIndex": 5,
+      "keyStage": "KS2",
+      "format": "ks2_detective",
+      "slug": "ks2_benin_bronzes_detective",
+      "title": "History Detective: How Brass Plaques Told Benin’s History — and Why Museums Are Returning Them",
+      "pillTitle": "Benin’s Brass History & Return",
+      "subtitle": "Discover how Igun Street master casters turned palace pillars into glowing history books, and trace what happened after 1897.",
+      "readingMinutes": 4,
+      "badge": "History Detective • AD 1500s–Present",
+      "triggerKeywords": [
+        "Igun Street",
+        "four thousand artworks",
+        "restitution"
+      ],
+      "personNames": [
+        "Oba Ewuare II and Living Edo Restitution Champions (2016–Present)",
+        "The Royal Brass-Casters’ Guild of Igun Street (Igun Eronmwon)"
+      ]
+    },
+    {
+      "unitId": "ks2_stone_to_iron_age",
+      "lessonIndex": 4,
+      "keyStage": "KS2",
+      "format": "ks2_detective",
+      "slug": "ks2_must_farm_fire_detective",
+      "title": "History Detective: How River Mud Saved ‘Britain’s Pompeii’ at Must Farm",
+      "pillTitle": "Must Farm: Britain’s Pompeii",
+      "subtitle": "Normally wood, cloth, and food rot away after 3,000 years—so how did a sudden fire save a Bronze Age family’s dinner?",
+      "readingMinutes": 4,
+      "badge": "History Detective • c. 900 BC",
+      "triggerKeywords": [
+        "Must Farm",
+        "charred porridge",
+        "wooden wheel"
+      ],
+      "personNames": [
+        "The Must Farm Families (c. 900 BC)"
+      ]
+    },
+    {
+      "unitId": "ks2_ancient_egypt",
+      "lessonIndex": 1,
+      "keyStage": "KS2",
+      "format": "ks2_detective",
+      "slug": "ks2_giza_builders_detective",
+      "title": "History Detective: Did Slaves Build the Great Pyramid — or Paid Egyptian Teams?",
+      "pillTitle": "Who Built the Great Pyramid?",
+      "subtitle": "Test ancient Greek rumours against 4,500-year-old papyrus logbooks and Giza’s buried bakeries!",
+      "readingMinutes": 4,
+      "badge": "History Detective • c. 2560 BC",
+      "triggerKeywords": [
+        "Great Pyramid",
+        "sledges",
+        "builders' villages"
+      ],
+      "personNames": [
+        "Pharaoh Khufu & Architect Imhotep (c. 2670–2560 BC)"
+      ]
+    },
+    {
+      "unitId": "ks2_early_islamic_baghdad",
+      "lessonIndex": 3,
+      "keyStage": "KS2",
+      "format": "ks2_postcard_magnifier",
+      "slug": "ks2_baghdad_dirham_journey",
+      "title": "History Detective: How Did a Baghdad Coin End Up in Anglo-Saxon & Viking Britain?",
+      "pillTitle": "Baghdad Coins in Viking Britain",
+      "subtitle": "Tap four clues on King Offa’s mysterious gold coin and Viking silver dirhams linking the River Tigris to York!",
+      "readingMinutes": 4,
+      "badge": "History Detective • c. AD 774–950",
+      "triggerKeywords": [
+        "dirhams",
+        "Jorvik",
+        "King Offa"
+      ],
+      "personNames": []
+    },
+    {
+      "unitId": "ks2_maya_civilisation",
+      "lessonIndex": 5,
+      "keyStage": "KS2",
+      "format": "ks2_detective",
+      "slug": "ks2_maya_lidar_mystery",
+      "title": "History Detective: How Laser Planes Uncovered 60,000 Hidden Maya Homes",
+      "pillTitle": "Maya Lasers & 7 Million Living Maya",
+      "subtitle": "Old explorers thought the Maya simply vanished into thin air around AD 900—until forest lasers and living Maya scholars rewrote the story!",
+      "readingMinutes": 4,
+      "badge": "History Detective • AD 900–Today",
+      "triggerKeywords": [
+        "seven million",
+        "Chichén Itzá",
+        "huipil"
+      ],
+      "personNames": [
+        "Living Maya Weavers, Farmers & Scholars Today"
+      ]
+    },
+    {
+      "unitId": "ks2_ww2",
+      "lessonIndex": 8,
+      "keyStage": "KS2",
+      "format": "ks2_postcard_magnifier",
+      "slug": "ks2_bletchley_secret_clue",
+      "title": "History Detective: How 7,500 Women Kept Britain’s Greatest WWII Secret for 30 Years",
+      "pillTitle": "7,500 Women & Station X Secrets",
+      "subtitle": "Tap four clues inside Bletchley Park’s secret codebreaking huts to see how Station X worked without anyone guessing!",
+      "readingMinutes": 4,
+      "badge": "History Detective • 1941–1945",
+      "triggerKeywords": [
+        "Bletchley Park",
+        "Enigma machine",
+        "Alan Turing"
+      ],
+      "personNames": [
+        "Alan Turing"
+      ]
+    },
+    {
+      "unitId": "ks2_local_history_detective",
+      "lessonIndex": 4,
+      "keyStage": "KS2",
+      "format": "ks2_postcard_magnifier",
+      "slug": "ks2_war_memorial_detective",
+      "title": "History Detective: Turn One Name on a War Memorial Into a Real Local Street Story",
+      "pillTitle": "Trace a Name on a War Memorial",
+      "subtitle": "Tap four detective steps to link a carved stone name on your high street back to the 1911 Census and Commonwealth War Graves records!",
+      "readingMinutes": 4,
+      "badge": "History Detective • Local Heritage",
+      "triggerKeywords": [
+        "Sir Fabian Ware",
+        "Portland limestone",
+        "1911 censuses"
+      ],
+      "personNames": [
+        "Major-General Sir Fabian Ware (1869–1949)"
+      ]
+    },
+    {
+      "unitId": "ks2_victorian_britain",
+      "lessonIndex": 1,
+      "keyStage": "KS2",
+      "format": "ks2_postcard_magnifier",
+      "slug": "ks2_sarah_gooder_1842_voice",
+      "title": "History Detective: Meet Sarah Gooder, the Eight-Year-Old Who Changed Victorian Law",
+      "pillTitle": "Sarah Gooder’s 1842 Mine Voice",
+      "subtitle": "Tap four clues inside an 1842 coal-mine interview to hear how real children’s words shocked Britain’s Parliament!",
+      "readingMinutes": 4,
+      "badge": "History Detective • May 1842",
+      "triggerKeywords": [
+        "Sarah Gooder",
+        "trappers",
+        "hurriers"
+      ],
+      "personNames": []
+    },
+    {
+      "unitId": "ks2_ancient_greece",
+      "lessonIndex": 1,
+      "keyStage": "KS2",
+      "format": "ks2_detective",
+      "slug": "ks2_athens_ostraka_detective",
+      "title": "History Detective: How Broken Pottery ‘Ostraka’ Banished Bossy Politicians in Athens",
+      "pillTitle": "Athens Pottery Voting Mystery",
+      "subtitle": "Test four real clues from the Athenian Agora to see how ancient voting worked—and who was still left out!",
+      "readingMinutes": 4,
+      "badge": "History Detective • 5th Century BC",
+      "triggerKeywords": [
+        "ostrakon",
+        "kleroterion",
+        "Spartan women"
+      ],
+      "personNames": []
+    },
+    {
+      "unitId": "ks2_crime_and_punishment",
+      "lessonIndex": 0,
+      "keyStage": "KS2",
+      "format": "ks2_postcard_magnifier",
+      "slug": "ks2_bath_curse_tablet_clue",
+      "title": "History Detective: Unfold a 1,700-Year-Old Lead Curse Tablet From Roman Bath",
+      "pillTitle": "Roman Bath Lead Curse Tablet",
+      "subtitle": "Tap four clues on a real tin-lead scroll dropped into Sulis Minerva’s steaming pool when Roman Britain had no police!",
+      "readingMinutes": 4,
+      "badge": "History Detective • AD 200–400",
+      "triggerKeywords": [
+        "Aquae Sulis",
+        "curse tablets",
+        "Sulis Minerva"
+      ],
+      "personNames": []
+    },
+    {
+      "unitId": "aqa_norman_england",
+      "lessonIndex": 12,
+      "keyStage": "GCSE",
+      "format": "object_biography",
+      "slug": "aqa_norman_sites_archaeology",
+      "title": "Reading Norman Stones vs Chroniclers: AQA’s 2027–2029 Specified Sites",
+      "pillTitle": "Reading AQA’s 2027–29 Norman Sites",
+      "subtitle": "How to interrogate Senlac Ridge (2027), The White Tower (2028), and Castle Acre Priory (2029) without falling into the Paper 2B ‘tour-guide trap’.",
+      "readingMinutes": 5,
+      "badge": "Historic Environment Lab • 2027–2029",
+      "triggerKeywords": [
+        "Senlac Ridge",
+        "White Tower",
+        "Castle Acre Priory"
+      ],
+      "personNames": [
+        "William I (Duke of Normandy & King)",
+        "William de Warenne II, Gundrada & Domesday Villagers"
+      ]
+    },
+    {
+      "unitId": "aqa_power_people",
+      "lessonIndex": 15,
+      "keyStage": "GCSE",
+      "format": "diplomatic_crossroads",
+      "slug": "brixton_1981_scarman_crossroads",
+      "title": "‘Bad Apples’ or Institutional Racism? Brixton 1981 to Macpherson 1999",
+      "pillTitle": "Brixton 1981 to Macpherson 1999",
+      "subtitle": "Putting Operation Swamp ’81, Lord Scarman’s 1981 inquiry, and Sir William Macpherson’s 1999 report side by side to trace how official Britain changed its mind.",
+      "readingMinutes": 5,
+      "badge": "Public Inquiry Audit • 1981–1999",
+      "triggerKeywords": [
+        "Operation Swamp",
+        "Scarman Report",
+        "Macpherson Report"
+      ],
+      "personNames": [
+        "Olive Morris",
+        "Dr Paul Stephenson OBE"
+      ]
+    },
+    {
+      "unitId": "aqa_health_people",
+      "lessonIndex": 15,
+      "keyStage": "GCSE",
+      "format": "historiography_debate",
+      "slug": "nhs_1948_bevan_bma_debate",
+      "title": "“Stuffed Their Mouths With Gold”? Why 90% of Doctors Fought the 1948 NHS",
+      "pillTitle": "Why 90% of Doctors Fought 1948 NHS",
+      "subtitle": "Testing Labour’s hero narrative of 5 July 1948 against British Medical Association resistance, GP compromises, and the 1951 prescription charges split.",
+      "readingMinutes": 5,
+      "badge": "Policy & Health Debate • 1946–52",
+      "triggerKeywords": [
+        "BMA",
+        "stuffed their mouths with gold",
+        "Park Hospital"
+      ],
+      "personNames": [
+        "Aneurin \"Nye\" Bevan"
+      ]
+    },
+    {
+      "unitId": "aqa_germany",
+      "lessonIndex": 6,
+      "keyStage": "GCSE",
+      "format": "counterfactual_lab",
+      "slug": "january_1933_backstairs_switchboard",
+      "title": "Was Hitler Elected — or Handed the Keys? The January 1933 Switchboard",
+      "pillTitle": "January 1933 Backstairs Switchboard",
+      "subtitle": "Toggle four real political hinges from November 1932 to 30 January 1933 ON or OFF to test why German democracy fell after Nazi votes were already dropping.",
+      "readingMinutes": 5,
+      "badge": "Decision Switchboard • Jan 1933",
+      "triggerKeywords": [
+        "backstairs intrigue",
+        "Kurt von Schröder",
+        "boxing Hitler in"
+      ],
+      "personNames": [
+        "Field Marshal Paul von Hindenburg",
+        "Adolf Hitler"
+      ]
+    },
+    {
+      "unitId": "aqa_america_opportunity",
+      "lessonIndex": 10,
+      "keyStage": "GCSE",
+      "format": "historiography_debate",
+      "slug": "kerner_report_black_power_debate",
+      "title": "Gun Patrols or Free Breakfasts? Testing the Black Panthers & 1968 Kerner Report",
+      "pillTitle": "Black Power & 1968 Kerner Report",
+      "subtitle": "How media images of armed Black Power clashed with FBI memos, Oakland community clinics, and President Johnson’s own riot commission.",
+      "readingMinutes": 5,
+      "badge": "Historiography & Report Audit • 1968",
+      "triggerKeywords": [
+        "Kerner Report",
+        "survival programmes",
+        "Mexico Olympics"
+      ],
+      "personNames": [
+        "Malcolm X"
+      ]
+    },
+    {
+      "unitId": "aqa_conflict_interwar",
+      "lessonIndex": 10,
+      "keyStage": "GCSE",
+      "format": "diplomatic_crossroads",
+      "slug": "munich_1938_appeasement_audit",
+      "title": "‘Guilty Men’ or Buying Radar Time? Auditing the 1938 Munich Agreement",
+      "pillTitle": "Auditing Munich 1938 Appeasement",
+      "subtitle": "Putting Chamberlain’s 1938 Heston speech, British Chiefs of Staff warnings, and Eleanor Rathbone’s critique side by side.",
+      "readingMinutes": 5,
+      "badge": "Cabinet & Treaty Audit • 1938–39",
+      "triggerKeywords": [
+        "Munich Conference",
+        "peace for our time",
+        "Eleanor Rathbone"
+      ],
+      "personNames": [
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Eleanor Rathbone",
+        "Edvard Beneš"
+      ]
+    },
+    {
+      "unitId": "aqa_conflict_ww1",
+      "lessonIndex": 6,
+      "keyStage": "GCSE",
+      "format": "historiography_debate",
+      "slug": "haig_somme_donkeys_vs_learning_debate",
+      "title": "‘Lions Led by Donkeys’ or a Painful ‘Learning Curve’? Debating Haig & the Somme",
+      "pillTitle": "Haig & the Somme Historiography",
+      "subtitle": "Testing 1960s popular condemnation (A. J. P. Taylor & Oh! What a Lovely War) against modern military scholarship by Gary Sheffield.",
+      "readingMinutes": 5,
+      "badge": "Historiography Debate • 1916–Present",
+      "triggerKeywords": [
+        "Pals Battalions",
+        "57,470 casualties",
+        "creeping barrages"
+      ],
+      "personNames": [
+        "Field Marshal Sir Douglas Haig",
+        "Captain Siegfried Sassoon MC"
+      ]
+    },
+    {
+      "unitId": "aqa_cold_war",
+      "lessonIndex": 0,
+      "keyStage": "GCSE",
+      "format": "historiography_debate",
+      "slug": "hiroshima_atomic_diplomacy_debate",
+      "title": "Ending World War II — or Warning Stalin? Debating Potsdam & Hiroshima (1945)",
+      "pillTitle": "Potsdam & Atomic Diplomacy (1945)",
+      "subtitle": "Testing President Truman’s official 1945 explanation against Gar Alperovitz’s ‘Atomic Diplomacy’ thesis and Soviet spy archives.",
+      "readingMinutes": 5,
+      "badge": "Historiography Debate • July–Aug 1945",
+      "triggerKeywords": [
+        "Hiroshima and Nagasaki",
+        "nuclear monopoly",
+        "Cecilienhof Palace"
+      ],
+      "personNames": [
+        "Harry S. Truman",
+        "Joseph Stalin"
       ]
     }
   ]

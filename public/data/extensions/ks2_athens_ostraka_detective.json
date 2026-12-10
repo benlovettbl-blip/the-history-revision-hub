@@ -1,0 +1,97 @@
+{
+  "slug": "ks2_athens_ostraka_detective",
+  "unitId": "ks2_ancient_greece",
+  "lessonIndex": 1,
+  "keyStage": "KS2",
+  "keyStageLabel": "Key Stage 2 History Detective",
+  "kickerLabel": "History Detective Sheet",
+  "hookLabel": "01 • The Broken Pottery Vote",
+  "format": "ks2_detective",
+  "badge": "History Detective • 5th Century BC",
+  "readingMinutes": 4,
+  "title": "History Detective: How Broken Pottery ‘Ostraka’ Banished Bossy Politicians in Athens",
+  "subtitle": "Test four real clues from the Athenian Agora to see how ancient voting worked—and who was still left out!",
+  "mysteryHook": "Around 2,500 years ago, citizens in Athens didn’t drop paper votes into plastic ballot boxes. Instead, archaeologists dug up thousands of broken pottery scraps called ostraka—with politicians’ names scratched right into the clay! Tap four clues to discover how Athens guarded its democracy, and who was still barred from voting.",
+  "cluesEyebrow": "Four Athenian Agora Clues",
+  "cluesHeading": "Four Real Clues From Ancient Athens’s Voting Square",
+  "cluesHelperNote": "Tap each clue card below to uncover what pottery scraps and marble machines reveal!",
+  "cluesCounterLabel": "Clues Checked",
+  "printCluesHeading": "Four Real Clues About Athenian Democracy",
+  "clueCards": [
+    {
+      "clueNum": "Clue 1",
+      "originTag": "Athenian Agora Dig",
+      "title": "Scratched Ostrakon Pottery Sherds",
+      "whatWasFound": "Once a year, citizens could scratch one leader’s name on a broken pot piece; anyone getting 6,000+ votes had to leave Athens for ten years!",
+      "detectiveHint": "This is where our English word ‘ostracise’ (leave someone out) comes from! It stopped one bossy leader becoming king."
+    },
+    {
+      "clueNum": "Clue 2",
+      "originTag": "Pre-Scratched Jar Bundle!",
+      "title": "190 Identical Sherds in One Well",
+      "whatWasFound": "Diggers found 190 pottery pieces all naming Themistocles—scratched in just fourteen identical handwritings!",
+      "detectiveHint": "Cheating or helping? Either helpers wrote votes for citizens who couldn’t write, or rivals pre-wrote spare ballots to hand out!"
+    },
+    {
+      "clueNum": "Clue 3",
+      "originTag": "Law Courts of Athens",
+      "title": "The Marble ‘Kleroterion’ Lottery",
+      "whatWasFound": "Citizens slid bronze name-tickets into marble slots; black and white bronze balls tumbled down a tube to pick 500 jury members fairly.",
+      "detectiveHint": "Picking jurors randomly at the last minute made it almost impossible for rich people to bribe a jury beforehand!"
+    },
+    {
+      "clueNum": "Clue 4",
+      "originTag": "Athens Citizen Roll",
+      "title": "Who Never Got a Bronze Ticket?",
+      "whatWasFound": "Out of roughly 250,000–300,000 people living in Athens and Attica, only around 30,000–40,000 adult free men born to Athenian parents could vote.",
+      "detectiveHint": "Athenian women, enslaved workers, and foreign residents (metics) had zero votes—so democracy was bright but narrow!"
+    }
+  ],
+  "tickChecklist": {
+    "eyebrow": "Crack the Mystery",
+    "heading": "Tick Every True Clue About Athenian Democracy",
+    "items": [
+      "Athenians scratched votes on broken pottery sherds called ostraka.",
+      "190 matching Themistocles sherds show people sometimes pre-wrote ballots.",
+      "The marble kleroterion chose juries by chance to stop bribery.",
+      "Women, enslaved people, and metics were barred from voting on the Pnyx."
+    ]
+  },
+  "stancePrompt": {
+    "eyebrow": "One-Tap Detective Pick",
+    "heading": "How Fair Was Ancient Athenian Democracy?",
+    "question": "After checking all four clues, which answer describes Athens most fairly?",
+    "options": [
+      {
+        "label": "Clever Ideas, Tiny Group of Voters",
+        "summary": "Lotteries and ostraka guarded against tyrants, yet left women and enslaved people completely out.",
+        "insight": "Spotting both Athens’s brilliant anti-bribery ideas AND its unfair exclusions makes you a sharp History Detective!"
+      },
+      {
+        "label": "Broken Pots Catch Real Human Tricks",
+        "summary": "Finding 190 pre-written sherds in one well proves real politics was messy, not tidy.",
+        "insight": "Archaeology lets us catch ancient voters red-handed—even things Greek speech-writers never bragged about!"
+      },
+      {
+        "label": "Compare Athens With Sparta Next",
+        "summary": "Athenian women couldn’t vote, while Spartan women owned land and spoke out publicly.",
+        "insight": "Comparing two Greek city-states shows there was never just one single way to grow up in Ancient Greece."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Ancient Agora Museum (Stoa of Attalos)",
+      "archiveOrMuseum": "Athens, Greece",
+      "note": "Holds real ostraka naming Pericles, Themistocles, and Aristides alongside a surviving marble kleroterion.",
+      "url": ""
+    },
+    {
+      "title": "The British Museum — Ancient Greece Galleries",
+      "archiveOrMuseum": "The British Museum, London",
+      "note": "Explore painted Greek pottery, silver owls, and everyday life objects from Athens and Sparta.",
+      "url": "https://www.britishmuseum.org/"
+    }
+  ],
+  "provenanceNote": "Grounded in Athenian Agora excavations (Ceramicus Themistocles ostraka deposit & kleroterion finds)"
+}

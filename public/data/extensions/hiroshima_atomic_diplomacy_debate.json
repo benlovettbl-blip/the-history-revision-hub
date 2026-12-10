@@ -1,0 +1,108 @@
+{
+  "slug": "hiroshima_atomic_diplomacy_debate",
+  "unitId": "aqa_cold_war",
+  "lessonIndex": 0,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Extension • AQA 8145/1B/C",
+  "format": "historiography_debate",
+  "badge": "Historiography Debate • July–Aug 1945",
+  "readingMinutes": 5,
+  "title": "Ending World War II — or Warning Stalin? Debating Potsdam & Hiroshima (1945)",
+  "subtitle": "Testing President Truman’s official 1945 explanation against Gar Alperovitz’s ‘Atomic Diplomacy’ thesis and Soviet spy archives.",
+  "mysteryHook": "At Cecilienhof Palace near Berlin in July 1945, President Truman casually told Joseph Stalin that America had tested a “new weapon of unusual destructive force.” Weeks later, atomic bombs flattened Hiroshima and Nagasaki—killing over 200,000 people. Did Truman drop the bomb simply to save Allied soldiers from invading Japan, or to intimidate Stalin over Eastern Europe?",
+  "debateSections": [
+    {
+      "roleLabel": "Traditional View",
+      "tone": "traditional",
+      "heading": "Saving Lives & Ending the Pacific War (1945–1960s)",
+      "paragraphs": [
+        "Truman and his advisers maintained the decision was military, not Cold War politics. Bloody island battles at Iwo Jima and Okinawa convinced US planners that invading mainland Japan could cost hundreds of thousands of Allied troops—and far more Japanese lives.",
+        "Truman also argued American taxpayers who spent $2 billion on the secret Manhattan Project expected the weapon used immediately to bring boys home faster."
+      ]
+    },
+    {
+      "roleLabel": "Revisionist Challenge",
+      "tone": "challenge",
+      "heading": "Gar Alperovitz & ‘Atomic Diplomacy’ (1965–Present)",
+      "paragraphs": [
+        "In 1965, historian Gar Alperovitz examined Truman’s Potsdam diary and Secretary of State James Byrnes’s papers, arguing Japan was already blockaded, firebombed, and quietly seeking peace through Moscow.",
+        "Alperovitz contended Truman delayed Potsdam talks specifically to wait for the Alamogordo nuclear test—hoping a terrifying blast in Japan would make Stalin retreat in Poland and Eastern Europe without Soviet help in Asia."
+      ]
+    },
+    {
+      "roleLabel": "Why Historians Still Argue",
+      "tone": "synthesis",
+      "heading": "Post-Revisionism & Soviet Espionage Files (1990s–Present)",
+      "paragraphs": [
+        "Historians like J. Samuel Walker and Tsuyoshi Hasegawa show both motives overlapped: Truman wanted Japan’s surrender fast AND recognised the bomb as a diplomatic ‘hammer’ against Moscow.",
+        "Declassified Soviet archives later added a crucial twist: thanks to nuclear spies like Klaus Fuchs inside the Manhattan Project, Stalin already knew about America’s bomb before Potsdam—making Truman’s casual hint spark an immediate Soviet crash programme instead of submission."
+      ]
+    }
+  ],
+  "primaryClues": [
+    {
+      "label": "Clue 1",
+      "title": "President Truman’s Potsdam Diary",
+      "date": "25 July 1945",
+      "sourceAttribution": "Harry S. Truman Library (Potsdam Diary)",
+      "quoteOrSummary": "Writing in Potsdam right after hearing news of the New Mexico Trinity test, Truman noted: “We have discovered the most terrible bomb in the history of the world... It seems to be the most horrible thing ever discovered, but it can be made the most useful.”",
+      "whyItMatters": "Shows Truman felt invigorated at Potsdam once the nuclear test succeeded—sharpening his tone over Poland and Germany.",
+      "rightsTier": "US Federal Public Domain diary"
+    },
+    {
+      "label": "Clue 2",
+      "title": "James Byrnes’s Diplomatic Note",
+      "date": "May–July 1945",
+      "sourceAttribution": "Secretary of State James F. Byrnes (cited in Alperovitz)",
+      "quoteOrSummary": "Advising Truman before Potsdam, incoming Secretary of State Byrnes argued possessing the atomic bomb “might well put us in a position to dictate our own terms at the end of the war” and make Russia “more manageable in Europe.”",
+      "whyItMatters": "Provides direct evidence that top US leaders viewed nuclear monopoly as Cold War leverage over Stalin—not just a Pacific battlefield tool.",
+      "rightsTier": "Historical archive summary"
+    },
+    {
+      "label": "Clue 3",
+      "title": "Stalin’s Calm Reaction & Immediate Order",
+      "date": "24 July 1945 & August 1945",
+      "sourceAttribution": "Memoirs of Marshal Zhukov & Soviet Nuclear Archive",
+      "quoteOrSummary": "When Truman whispered about a powerful new weapon at Potsdam, Stalin merely smiled and urged using it on Japan—then told Molotov back in his quarters: “We’ll have to talk it over with Kurchatov and get him to speed things up.”",
+      "whyItMatters": "Proves nuclear intimidation backfired: instead of frightening Stalin out of Eastern Europe, Hiroshima triggered the superpower nuclear arms race.",
+      "rightsTier": "Historical archive summary"
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "AQA Paper 1B/C Evaluation",
+    "heading": "How Did Hiroshima Shape the Cold War?",
+    "question": "Which interpretation best links Potsdam (July 1945) to the origins of Cold War mistrust?",
+    "options": [
+      {
+        "label": "Dual Motive: End Japan Fast & Impress Moscow",
+        "summary": "Truman genuinely wanted rapid Japanese surrender, yet Byrnes hoped nuclear monopoly would cow Stalin.",
+        "insight": "Moving past single-cause answers—pairing Pacific military urgency with European diplomatic leverage—wins top AQA grades."
+      },
+      {
+        "label": "Secrecy Backfired Into a Nuclear Race",
+        "summary": "Keeping an ally’s superweapon secret while Stalin’s spies already knew shattered remaining Grand Alliance trust.",
+        "insight": "Marshal Zhukov’s memoir explains why Hiroshima triggered Stalin’s urgent 1945–49 atomic crash programme."
+      },
+      {
+        "label": "Ideology Had Already Split the Allies",
+        "summary": "Even without Hiroshima, clashing Yalta pledges over Poland and German reparations were tearing allies apart.",
+        "insight": "Linking the bomb back to Block [1.2]’s capitalism vs communism divide prevents blaming 1945 on one weapon alone."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Harry S. Truman Library — Potsdam & 1945 Decision Files",
+      "archiveOrMuseum": "Truman Presidential Library (Independence, Missouri)",
+      "note": "Read Truman’s handwritten Potsdam diary entries alongside diplomatic cables.",
+      "url": "https://www.trumanlibrary.gov/"
+    },
+    {
+      "title": "Wilson Center Digital Archive — Soviet Atomic Project",
+      "archiveOrMuseum": "Wilson Center Cold War International History Project",
+      "note": "Explore declassified Soviet documents from August 1945 showing Stalin’s immediate response to Hiroshima.",
+      "url": "https://digitalarchive.wilsoncenter.org/"
+    }
+  ],
+  "provenanceNote": "Grounded in Truman’s 1945 Potsdam diary, Soviet nuclear archives, and Gar Alperovitz / J. Samuel Walker scholarship"
+}

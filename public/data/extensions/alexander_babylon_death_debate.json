@@ -1,0 +1,107 @@
+{
+  "slug": "alexander_babylon_death_debate",
+  "unitId": "ocr_alexander",
+  "lessonIndex": 11,
+  "keyStage": "GCSE",
+  "format": "historiography_debate",
+  "badge": "OCR J198 Scholarship • 323 BC",
+  "readingMinutes": 6,
+  "title": "Murder in the Wine Cup or Babylon Fever? Solving June 323 BC",
+  "subtitle": "Testing ancient poison conspiracies against Arrian’s Royal Journals and modern medical detective work.",
+  "mysteryHook": "At thirty-two years old, undefeated from Macedonia to the Indus, Alexander III collapsed after a twelve-day fever in Babylon in June 323 BC. Within years, his mother Olympias dug up a cup-bearer’s grave claiming Antipater and Aristotle poisoned him with icy Styx water—yet both Arrian and Plutarch doubted murder, leaving doctors and historians arguing over what killed Alexander.",
+  "debateSections": [
+    {
+      "roleLabel": "Ancient Conspiracy View",
+      "tone": "traditional",
+      "heading": "Antipater, Iolaus & The Poison Rumour (323–317 BC)",
+      "paragraphs": [
+        "When Alexander died suddenly after drinking at Medius’s banquet, suspicion fell immediately on Macedonian regent Antipater—who feared recall and execution—and his sons Cassander and cup-bearer Iolaus.",
+        "Later rumours claimed Aristotle sent toxic water from the River Styx inside a mule’s hoof, and sensational writers claimed Alexander shrieked in agony over a giant “cup of Heracles.”"
+      ]
+    },
+    {
+      "roleLabel": "Royal Journals & Medical Diagnosis",
+      "tone": "challenge",
+      "heading": "Arrian’s Ephemerides vs Modern Medicine (20th–21st Century)",
+      "paragraphs": [
+        "Both Arrian (7.25–27) and Plutarch (75–77) quote the court Royal Journals (Ephemerides), showing a steady twelve-day fever with baths, daily sacrifices, and progressive paralysis—far too slow for fast poisons available in antiquity.",
+        "Modern doctors and historians like Paul Cartledge and Eugene Borza point to natural disease in Babylon’s Euphrates marshes—malaria, typhoid fever, or West Nile virus—striking a body scarred by lung puncture at Malli, exhaustion, and heavy drinking."
+      ]
+    },
+    {
+      "roleLabel": "Why Historians Still Argue",
+      "tone": "synthesis",
+      "heading": "Propaganda Wars Among Alexander’s Successors",
+      "paragraphs": [
+        "Historians still debate whether the Royal Journals themselves were partly edited after Alexander’s death to clear his generals of regicide, just as Olympias pushed the poison story in 317 BC to destroy Cassander’s family.",
+        "Because no physical remains survive in Alexandria, June 323 BC teaches a sharp OCR source rule: ask not just which symptom fits modern medicine, but which rival Successor gained by spreading a rumour."
+      ]
+    }
+  ],
+  "primaryClues": [
+    {
+      "label": "Clue 1",
+      "title": "The Royal Journals (Ephemerides) Fever Timeline",
+      "date": "May–June 323 BC",
+      "sourceAttribution": "Arrian 7.25–26 & Plutarch 75–76 (OCR Prescribed Sources)",
+      "quoteOrSummary": "Day-by-day entries describe fever rising steadily from 18 to 28 Daesius: Alexander bathed, slept in the bathhouse, moved across the river to a garden, lost his voice by Day 10, greeted weeping soldiers with his eyes on Day 11, and died the next evening.",
+      "whyItMatters": "A twelve-day escalating fever fits malaria or typhoid much better than sudden courtroom poison—though some scholars ask who edited the Journals.",
+      "rightsTier": "Public Domain classical translation"
+    },
+    {
+      "label": "Clue 2",
+      "title": "Plutarch’s Doubt Over the Poison Story",
+      "date": "c. AD 100 (describing 323–317 BC)",
+      "sourceAttribution": "Plutarch, Life of Alexander 77 (OCR Prescribed Source)",
+      "quoteOrSummary": "Plutarch notes that nobody breathed a word of poison at the time; only six years later did Olympias blame Antipater and have Iolaus’s ashes scattered. Plutarch also remarks that Alexander’s unembalmed body stayed fresh for days in hot Babylon.",
+      "whyItMatters": "Reveals that poison accusations erupted during Successor civil wars rather than in June 323 BC itself.",
+      "rightsTier": "Public Domain classical translation"
+    },
+    {
+      "label": "Clue 3",
+      "title": "Babylonian Astronomical Diary (BM 36761)",
+      "date": "June 323 BC",
+      "sourceAttribution": "British Museum Babylonian Cuneiform Tablet (BM 36761)",
+      "quoteOrSummary": "Inscribed in Babylon itself in 323 BC, a contemporary Babylonian clay diary records simply: “On the 29th [10–11 June 323 BC], the king died; clouds...” with zero mention of assassination or poison.",
+      "whyItMatters": "Unlike Greek authors writing centuries later, this contemporary Babylonian tablet fixes Alexander’s exact death date without conspiracy claims.",
+      "rightsTier": "Archival museum tablet summary"
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "OCR J198 Historiography",
+    "heading": "What Most Likely Killed Alexander in Babylon?",
+    "question": "Which explanation handles Arrian, Plutarch, and contemporary Babylonian evidence most convincingly?",
+    "options": [
+      {
+        "label": "Disease on an Exhausted Body",
+        "summary": "Malaria or typhoid fits the 12-day Royal Journals timeline and Alexander’s scarred, war-worn health.",
+        "insight": "Arrian and Plutarch’s day-by-day fever sequence aligns closely with acute tropical infection in Babylon’s marshlands."
+      },
+      {
+        "label": "Poison Rumour Was Successor Propaganda",
+        "summary": "Olympias invented or weaponised the Antipater story years later during deadly power struggles.",
+        "insight": "Plutarch 77 explicitly links the sudden spread of poison tales to Olympias’s 317 BC revenge against Cassander’s family."
+      },
+      {
+        "label": "Suspicious Motives, Unproven Murder",
+        "summary": "Antipater and Cassander had strong motives to fear Alexander, yet surviving sources offer no hard proof.",
+        "insight": "Separating clear political motive (Cassander’s humiliation at Babylon) from uncorroborated Styx-poison folklore models top OCR critique."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "British Museum — Babylonian Astronomical Diary Recording 323 BC",
+      "archiveOrMuseum": "The British Museum (Department of the Middle East)",
+      "note": "Read how contemporary Babylonian star-watchers recorded the exact day ‘the king died’ on clay.",
+      "url": "https://www.britishmuseum.org/"
+    },
+    {
+      "title": "Paul Cartledge, Alexander the Great: The Hunt for a New Past",
+      "archiveOrMuseum": "Macmillan (2004)",
+      "note": "Weighs Arrian’s Royal Journals against modern medical detective work and Successor propaganda.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in OCR J198 prescribed texts (Arrian 7.25–28, Plutarch 75–77), Babylonian Diary BM 36761, and Paul Cartledge scholarship"
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "nhs_1948_bevan_bma_debate",
+  "unitId": "aqa_health_people",
+  "lessonIndex": 15,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Extension • AQA 8145/2A/A",
+  "format": "historiography_debate",
+  "badge": "Policy & Health Debate • 1946–52",
+  "readingMinutes": 5,
+  "title": "“Stuffed Their Mouths With Gold”? Why 90% of Doctors Fought the 1948 NHS",
+  "subtitle": "Testing Labour’s hero narrative of 5 July 1948 against British Medical Association resistance, GP compromises, and the 1951 prescription charges split.",
+  "mysteryHook": "Today the NHS feels like Britain’s most treasured institution. Yet in February 1948—just five months before launch—nearly 90% of doctors in a British Medical Association ballot voted against Aneurin Bevan’s plan. To get hospitals open on 5 July 1948, Bevan had to strike hard private deals—before resigning himself three years later over charges for false teeth and glasses.",
+  "debateSections": [
+    {
+      "roleLabel": "The Consensus Story",
+      "tone": "traditional",
+      "heading": "War Solidarity & Cradle-to-Grave Victory (5 July 1948)",
+      "paragraphs": [
+        "Popular memory links the 1942 Beveridge Report straight to 5 July 1948, when former Welsh miner Aneurin Bevan launched free healthcare for all at Park Hospital, Manchester. After Blitz bombings had already forced the wartime Emergency Medical Service to link hospitals, universal care felt like the natural reward for victory.",
+        "In year one, the NHS issued five million pairs of spectacles and 187 million prescriptions—transforming health for working-class women and children previously left outside the 1911 National Insurance scheme."
+      ]
+    },
+    {
+      "roleLabel": "The Archival Friction",
+      "tone": "challenge",
+      "heading": "BMA Boycott Threats & Bevan’s Compromises (1946–1948)",
+      "paragraphs": [
+        "Cabinet and BMA records reveal how close the NHS came to collapse before opening day. Conservative MPs and the British Medical Association warned Bevan was turning independent family doctors into salaried civil servants; BMA president Dr Guy Dain rallied doctors to reject the scheme.",
+        "Bevan broke the deadlock by buying off hospital consultants—allowing private pay-beds inside NHS wards and secret merit awards, famously joking he “stuffed their mouths with gold”—while letting GPs stay independent contractors paid per patient."
+      ]
+    },
+    {
+      "roleLabel": "Why Historians Still Argue",
+      "tone": "synthesis",
+      "heading": "Universal Ideal vs Rising Costs (1951–Present)",
+      "paragraphs": [
+        "Historians Charles Webster and Nicholas Timmins point out that pent-up sickness blew past Treasury budgets immediately. When Labour Chancellor Hugh Gaitskell added charges for dentures and spectacles in 1951 to help fund Korean War rearmament, Bevan resigned in fury.",
+        "That 1948–51 clash explains every AQA Factor 7 (Government) debate since: Britain won free care at the point of use only through sharp political bargains, later sustained by Caribbean Windrush nurses and rising tax budgets."
+      ]
+    }
+  ],
+  "primaryClues": [
+    {
+      "label": "Clue 1",
+      "title": "February 1948 BMA Doctors’ Ballot",
+      "date": "February 1948",
+      "sourceAttribution": "British Medical Association (BMA) Archive / Hansard",
+      "quoteOrSummary": "In a BMA plebiscite, roughly 40,814 doctors voted against entering Bevan’s NHS under current terms against just 4,735 in favour—forcing Bevan to guarantee GPs freedom from full-time state salaries.",
+      "whyItMatters": "Proves the 1948 NHS was not greeted with instant universal applause; professional self-interest nearly derailed launch day.",
+      "rightsTier": "Historical archive summary"
+    },
+    {
+      "label": "Clue 2",
+      "title": "Bevan’s ‘Mouths With Gold’ Compromise",
+      "date": "1948 (quoted by Brian Abel-Smith)",
+      "sourceAttribution": "Ministry of Health / Charles Webster, The National Health Service",
+      "quoteOrSummary": "To split senior hospital specialists from angry BMA leaders, Bevan granted consultants private fee-paying beds inside NHS hospitals and handsome distinction awards, later quipping: “I stuffed their mouths with gold.”",
+      "whyItMatters": "Shows how Role of the Individual (Bevan) used tactical bargaining—not pure idealism—to make free healthcare politically workable.",
+      "rightsTier": "Historical quotation summary (CDPA s.30)"
+    },
+    {
+      "label": "Clue 3",
+      "title": "1951 Resignation Speech Over NHS Charges",
+      "date": "23 April 1951",
+      "sourceAttribution": "UK Parliament Hansard (House of Commons)",
+      "quoteOrSummary": "Resigning over 1951 denture and spectacle fees, Bevan warned MPs: “The National Health Service is the first glimpse into the society of the future... once you breach the principle of free treatment, where does it stop?”",
+      "whyItMatters": "Exposes the permanent tension between unlimited medical demand and Treasury budgets that still shapes NHS debates.",
+      "rightsTier": "Public Domain parliamentary record"
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "AQA 7-Factor Evaluation",
+    "heading": "What Made the 1948 NHS Possible — and Fragile?",
+    "question": "Which conclusion best uses 1946–51 evidence for AQA Paper 2A Question 4?",
+    "options": [
+      {
+        "label": "Bevan’s Political Skill Broke the Deadlock",
+        "summary": "Without his pay-bed and GP compromises, 90% BMA opposition could have strangled the NHS at birth.",
+        "insight": "Combining Factor 7 (Government) with Role of the Individual explains why Britain got an NHS in 1948 when the USA did not."
+      },
+      {
+        "label": "Pent-Up Need Shattered Budget Forecasts",
+        "summary": "187 million prescriptions in year one proved pre-NHS working-class health had been deeply neglected.",
+        "insight": "That huge 1948 surge—followed by the 1951 charges crisis—shows why universal healthcare always demands hard tax choices."
+      },
+      {
+        "label": "War & Windrush Sustained the Ideal",
+        "summary": "WWII’s Emergency Medical Service built the blueprint, while Commonwealth nurses kept hospital wards running.",
+        "insight": "Remembering Caribbean Windrush nurses alongside Bevan gives full human depth to post-1948 British public health."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "The National Archives — Birth of the NHS (MH 77 / CAB 129)",
+      "archiveOrMuseum": "The National Archives (Kew)",
+      "note": "Read Bevan’s 1945–48 Cabinet memos arguing to nationalise voluntary and council hospitals.",
+      "url": "https://www.nationalarchives.gov.uk/"
+    },
+    {
+      "title": "People’s History Museum — Bevan & 1948 NHS",
+      "archiveOrMuseum": "Manchester",
+      "note": "Explore original 1948 NHS leaflets distributed to every British household before 5 July.",
+      "url": "https://phm.org.uk/"
+    }
+  ],
+  "provenanceNote": "Grounded in TNA Ministry of Health records (1946–51), Hansard (23 April 1951), and Charles Webster’s NHS history"
+}

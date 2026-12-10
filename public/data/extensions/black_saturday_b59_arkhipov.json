@@ -1,0 +1,80 @@
+{
+  "slug": "black_saturday_b59_arkhipov",
+  "unitId": "cold_war",
+  "lessonIndex": 3,
+  "keyStage": "KS3",
+  "format": "counterfactual_lab",
+  "printDensity": "spacious",
+  "badge": "Crisis Switchboard • 27 Oct 1962",
+  "readingMinutes": 5,
+  "title": "Black Saturday (27 October 1962): How Four Brakes Stopped Nuclear War",
+  "subtitle": "Toggle four real decisions from the deadliest 24 hours of the Cuban Missile Crisis ON or OFF to see how close humanity came to catastrophe.",
+  "mysteryHook": "On Saturday 27 October 1962, US reconnaissance pilot Major Rudolf Anderson was shot down over Cuba while American warships dropped depth charges on Soviet submarine B-59, unaware it carried a nuclear torpedo. Neither Washington nor Moscow knew how close they stood to World War Three—until four real human decisions held the line.",
+  "switchEyebrow": "Interactive Crisis Switchboard",
+  "switchHeading": "Flip Any Safety Brake OFF to Test What Saved the World on 27 October 1962",
+  "switchHelperNote": "Every switch starts ON (what really happened on Black Saturday). Click any switch to remove that brake and trace the nuclear risk.",
+  "printSwitchHeading": "Black Saturday (27 October 1962) — Testing Four Crisis Safety Brakes",
+  "strategySwitches": [
+    {
+      "dateTag": "Sea • B-59",
+      "pillarTitle": "Vasili Arkhipov’s Torpedo Veto",
+      "whatHappened": "Inside stifling, battery-drained submarine B-59 under US warning depth charges, Captain Savitsky wanted to launch a 10-kiloton nuclear torpedo. Flotilla chief Vasili Arkhipov refused his required consent and ordered B-59 to surface.",
+      "ifRemoved": "Firing a nuclear torpedo at the USS Randolph carrier group would have killed thousands of US sailors immediately—making full US–Soviet nuclear escalation almost unstoppable."
+    },
+    {
+      "dateTag": "Air • Cuba",
+      "pillarTitle": "Kennedy Cancels Automatic Retaliation",
+      "whatHappened": "When a Soviet SAM battery in Cuba downed Major Rudolf Anderson’s U-2 plane without Khrushchev’s orders, US military chiefs demanded immediate retaliatory bombing of Cuba. President Kennedy overrode his generals and held fire.",
+      "ifRemoved": "Bombing Soviet missile crews in Cuba on 27 October would have triggered local Soviet tactical nuclear launches or a retaliatory Soviet move on West Berlin."
+    },
+    {
+      "dateTag": "Backchannel • DC",
+      "pillarTitle": "RFK–Dobrynin Secret Turkey Deal",
+      "whatHappened": "That night, Attorney General Robert F. Kennedy met Soviet Ambassador Anatoly Dobrynin privately, promising publicly never to invade Cuba and secretly agreeing to pull ageing US Jupiter missiles from Turkey within months.",
+      "ifRemoved": "Without a face-saving Jupiter missile trade to show Kremlin hardliners, Khrushchev could not back down publicly in Cuba without risking overthrow or military clash."
+    },
+    {
+      "dateTag": "Moscow • 28 Oct",
+      "pillarTitle": "Khrushchev Broadcasts Yes on Radio Moscow",
+      "whatHappened": "Knowing coded diplomatic cables took hours to reach Washington, Khrushchev broadcast his acceptance directly over Radio Moscow on Sunday morning 28 October before the US Monday invasion deadline.",
+      "ifRemoved": "Waiting for slow encrypted embassy telegrams risked missing Washington’s Monday strike window—turning a political deal into an irreversible shooting war."
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "What Really Prevented Nuclear War in October 1962?",
+    "question": "After testing all four Black Saturday switches, which factor mattered most to world survival?",
+    "options": [
+      {
+        "label": "Calm Restraint by Individuals Under Stress",
+        "summary": "Arkhipov on B-59 and Kennedy overriding ExComm hawks stopped accidental triggers firing first.",
+        "insight": "Declassified Russian files revealed in 2002 showed even Washington never knew how close B-59 came to launching nuclear war."
+      },
+      {
+        "label": "Secret Face-Saving Diplomacy",
+        "summary": "The quiet RFK–Dobrynin Turkey missile promise gave Khrushchev an honourable exit route.",
+        "insight": "For decades US pride hid the Jupiter deal—making Kennedy look tougher publicly while diplomacy quietly solved the crisis."
+      },
+      {
+        "label": "Both Sides Feared Losing Control",
+        "summary": "Rogue SAM shots and slow telegrams proved leaders could not control every ship and missile battery.",
+        "insight": "That mutual shock produced the 1963 Moscow–Washington Hotline and Partial Test Ban Treaty."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "National Security Archive — The Submarines of October (B-59)",
+      "archiveOrMuseum": "George Washington University",
+      "note": "Read declassified Soviet and US Navy logs revealing Vasili Arkhipov’s decision aboard B-59.",
+      "url": "https://nsarchive.gwu.edu/"
+    },
+    {
+      "title": "JFK Presidential Library — ExComm Tapes (October 1962)",
+      "archiveOrMuseum": "John F. Kennedy Presidential Library",
+      "note": "Listen to the secret White House audio recordings made inside the Cabinet Room during the Thirteen Days.",
+      "url": "https://www.jfklibrary.org/"
+    }
+  ],
+  "provenanceNote": "Grounded in declassified 2002 B-59 submarine records, ExComm tapes, and RFK–Dobrynin cables (Oct 1962)"
+}

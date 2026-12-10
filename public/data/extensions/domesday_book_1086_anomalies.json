@@ -1,0 +1,88 @@
+{
+  "slug": "domesday_book_1086_anomalies",
+  "unitId": "anglo_saxon_norman",
+  "lessonIndex": 10,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Extension • Edexcel Paper 2B",
+  "format": "outlier_detective",
+  "printDensity": "spacious",
+  "badge": "Archival Puzzle • 1086 Domesday",
+  "readingMinutes": 5,
+  "title": "The Two Weird Clues Inside the 1086 Domesday Book",
+  "subtitle": "Click four archival clues to solve why England’s greatest survey left out London and Winchester—and exists in two completely different volumes.",
+  "mysteryHook": "Historians call the 1086 Domesday Book the most complete tax and land audit in medieval Europe. Yet open its parchment pages and two glaring anomalies jump out: England’s two biggest cities, London and Winchester, are completely missing—and three eastern counties fill a fat separate volume stuffed with sheep and pigs that the rest of England lacks.",
+  "outlierEyebrow": "Click Every Archival Clue",
+  "outlierHeading": "Solve the Two Anomalies That Puzzle Domesday Historians",
+  "outlierHelperNote": "Tap all 4 evidence tokens below to uncover how 1086 crisis deadlines and royal politics explain both Domesday oddities.",
+  "printOutlierHeading": "Two Archival Anomalies in the 1086 Domesday Book",
+  "outlierMysteries": [
+    {
+      "caseBadge": "Anomaly 1",
+      "title": "Why Are London and Winchester Missing?",
+      "puzzle": "William’s commissioners audited rural villages from Kent to Yorkshire—yet left blank spaces or zero entries for England’s capital and royal treasury city.",
+      "clues": [
+        {
+          "label": "Blank Leaves Reserved at the Start",
+          "reveal": "In Great Domesday, clerks left blank parchment pages right at the front of Middlesex and Hampshire—proving scribes expected city surveys that never arrived in time."
+        },
+        {
+          "label": "Independent Royal Charters & Complexity",
+          "reveal": "London and Winchester held crowded guild streets, complex royal charters, and direct tax deals with the King—plus clerks rushed to finish before William’s August 1086 Salisbury assembly."
+        }
+      ]
+    },
+    {
+      "caseBadge": "Anomaly 2",
+      "title": "Why Does ‘Little Domesday’ List Every Pig & Sheep?",
+      "puzzle": "Essex, Norfolk, and Suffolk sit in a separate, longer volume counting every beast on a manor, whereas Great Domesday drops livestock completely.",
+      "clues": [
+        {
+          "label": "The Unabridged Circuit Draft",
+          "reveal": "Little Domesday is an unedited regional circuit return. Clerks first collected detailed farm stock across circuits before one main Winchester scribe edited the other six circuits down."
+        },
+        {
+          "label": "William’s Sudden Autumn Departure (1086)",
+          "reveal": "When King Knut IV of Denmark was murdered in July 1086 and war loomed in France, William took the Oath of Salisbury in August and sailed to Normandy—leaving East Anglia uncondensed."
+        }
+      ]
+    }
+  ],
+  "caseSolvedNote": "Both anomalies prove Domesday Book was not a peaceful modern census—it was a high-speed 1086 military-tax emergency stopped mid-edit when invasion danger ended and Norman war called William back to France.",
+  "stancePrompt": {
+    "eyebrow": "Zero-Essay Plenary Stance",
+    "heading": "What Do Domesday’s Gaps Teach About 1086?",
+    "question": "Which insight sharpens an Edexcel Paper 2B answer on the purpose and limits of Domesday Book?",
+    "options": [
+      {
+        "label": "Speed Under Crisis Shaped the Book",
+        "summary": "Missing cities and unedited Little Domesday show scribes racing against the 1086 Danish invasion threat.",
+        "insight": "Reading blank pages and raw East Anglian livestock tallies proves Domesday was forged in military urgency, not leisurely bureaucracy."
+      },
+      {
+        "label": "Crown Tax Power Outweighed Uniformity",
+        "summary": "William wanted fast geld valuations and Salisbury loyalty oaths more than neat city maps of London.",
+        "insight": "Once Great Domesday fixed rural manor dues and land ownership before August 1086, William had what he needed to sail for Normandy."
+      },
+      {
+        "label": "One Scribe Edited Almost All England",
+        "summary": "Palaeography shows a single lead scribe compressed six circuits into Great Domesday’s crisp Latin.",
+        "insight": "Comparing Great vs Little Domesday lets historians catch the exact editorial filter between local juries and Winchester clerks."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "The National Archives — Domesday Book (E 31)",
+      "archiveOrMuseum": "The National Archives (Kew)",
+      "note": "Explore how both Great Domesday and Little Domesday are preserved in Kew’s medieval vaults.",
+      "url": "https://www.nationalarchives.gov.uk/domesday/"
+    },
+    {
+      "title": "Open Domesday Digital Map",
+      "archiveOrMuseum": "Prof. John Palmer / University of Hull",
+      "note": "Look up manors, hides, and 1066 vs 1086 values in your own county.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in TNA E 31 (Great & Little Domesday, 1086) and David Roffe / Sally Harvey Domesday scholarship"
+}

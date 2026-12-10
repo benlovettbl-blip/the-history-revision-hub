@@ -639,17 +639,17 @@
       },
       {
         "stage": 5,
-        "prose_hash": "295a08d529",
-        "prose_fp": "a7b48e6b",
+        "prose_hash": "d369001e16",
+        "prose_fp": "37042efb",
         "question_hash": "136fee9da5",
         "passage": [
           {
             "hint": "Unmarked African dead",
-            "bullet": "Over 100,000 African porters died hauling supplies in East Africa → officials left zero marked graves"
+            "bullet": "Over 100,000 African porters died hauling supplies in East Africa → wartime field graves and mass pits were left unmarked"
           },
           {
             "hint": "Unequal burial policy",
-            "bullet": "White British dead got named headstones → fallen African and Asian workers lay in unnamed mass pits"
+            "bullet": "Chinese Labour Corps dead in France got individual graves → East African dead and Indian labourers in Mesopotamia went uncommemorated"
           },
           {
             "hint": "Barred from Victory Parade",
@@ -669,11 +669,11 @@
         "stems": [
           {
             "badge": "EAST AFRICAN LOSSES",
-            "stem": "In East Africa, over ____________ African porters died carrying supplies, yet officials left no ____________ graves."
+            "stem": "In East Africa, over ____________ African porters died carrying supplies, and wartime field graves and mass ____________ were left unmarked."
           },
           {
             "badge": "UNEQUAL BURIALS",
-            "stem": "While white soldiers received individual engraved ____________, African and Asian labourers were buried in unnamed ____________."
+            "stem": "While white soldiers received individual engraved ____________, East African dead and Indian labourers in ____________ went uncommemorated."
           },
           {
             "badge": "EXCLUDED VETERANS",

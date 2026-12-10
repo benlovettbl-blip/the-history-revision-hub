@@ -1,0 +1,128 @@
+{
+  "slug": "who_ended_cold_war_scholarship",
+  "unitId": "gcse_cold_war",
+  "lessonIndex": 10,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Scholarship Stretch • Edexcel Paper 2P",
+  "format": "scholarship_stretch",
+  "badge": "Grade 8/9 Scholarship • 1985–91",
+  "readingMinutes": 6,
+  "title": "Reagan’s Star Wars, Gorbachev’s Gamble, or People Power? Why the Cold War Ended",
+  "subtitle": "Testing four rival explanations used by leading historians to weigh 1985–1991 superpower summits against internal Soviet collapse.",
+  "mysteryHook": "For forty years, two nuclear superpowers armed for Armageddon. Then, between 1985 and 1991, the Soviet Union signed away whole classes of missiles, pulled out of Afghanistan, let the Berlin Wall fall peacefully, and dissolved altogether. Historians still clash fiercely over who—or what—broke the Cold War deadlock.",
+  "ladderEyebrow": "Analytical Framework",
+  "ladderHeading": "Four Drivers Behind the 1985–1991 Endgame",
+  "tierBtnPrefix": "Driver",
+  "examplesLabel": "Key Evidence",
+  "classifyHelperNote": "Test the framework: match each 1985–89 turning point to Driver 1–4.",
+  "scholarsEyebrow": "Grade 8/9 Historiography",
+  "scholarsHeading": "How Leading Cold War Historians Disagree",
+  "critiqueLabel": "Paper 2P analytical edge",
+  "printCritiqueLabel": "Grade 9 edge",
+  "spectrumLadder": [
+    {
+      "tierNum": "1",
+      "germanTerm": "US Pressure",
+      "label": "Reagan’s Arms Buildup & SDI",
+      "definition": "Star Wars (SDI) and US defence spending forced a bankrupt Kremlin back to the negotiating table.",
+      "examples": "1983 SDI launch; 1986 Reykjavik impasse; 1987 Brandenburg Gate speech."
+    },
+    {
+      "tierNum": "2",
+      "germanTerm": "Soviet Reform",
+      "label": "Gorbachev’s ‘New Thinking’",
+      "definition": "Gorbachev chose perestroika, glasnost, and unilateral troop cuts rather than clinging to Brezhnev’s force.",
+      "examples": "1987 INF Treaty compromise; Dec 1988 UN 500,000-troop cut; dropping Brezhnev Doctrine."
+    },
+    {
+      "tierNum": "3",
+      "germanTerm": "System Failure",
+      "label": "Soviet Economic Exhaustion",
+      "definition": "Falling oil prices, 25% GDP defence strain, Chernobyl (1986), and the $8bn Afghan quagmire made empire unaffordable.",
+      "examples": "1986 Chernobyl cover-up crisis; acute Soviet food queues; Feb 1989 Afghan pullout."
+    },
+    {
+      "tierNum": "4",
+      "germanTerm": "From Below",
+      "label": "Eastern European People Power",
+      "definition": "Solidarity in Poland, Hungary’s border opening, and Leipzig/Berlin marches tore open the Iron Curtain.",
+      "examples": "1989 Polish elections; 9 Nov 1989 Berlin Wall breach; Velvet Revolution."
+    }
+  ],
+  "quickClassify": [
+    {
+      "scenario": "In February 1987, Soviet scientists convinced Gorbachev that Reagan’s SDI could be countered cheaply, unlocking the INF missile ban.",
+      "correctTier": 2,
+      "feedback": "Driver 2 (Gorbachev’s Choice): Even without matching Star Wars, Gorbachev decoupled talks to rescue domestic Perestroika."
+    },
+    {
+      "scenario": "Falling global oil prices slashed hard-currency earnings while Afghanistan and Eastern Bloc subsidies drained Moscow’s budget.",
+      "correctTier": 3,
+      "feedback": "Driver 3 (Economic Exhaustion): Structural bankruptcy forced Soviet leaders to cut imperial commitments."
+    },
+    {
+      "scenario": "Reagan pushed US military spending up sharply and refused to trade away SDI at the 1986 Reykjavik summit.",
+      "correctTier": 1,
+      "feedback": "Driver 1 (US Pressure): Triumphalist accounts argue Reagan’s firmness kept Moscow from winning cheap concessions."
+    },
+    {
+      "scenario": "Crowds in Leipzig, Warsaw, and East Berlin marched non-violently once Soviet tanks stayed in barracks in autumn 1989.",
+      "correctTier": 4,
+      "feedback": "Driver 4 (People Power): Ordinary citizens turned Gorbachev’s non-intervention pledge into real revolutions."
+    }
+  ],
+  "historianPerspectives": [
+    {
+      "scholar": "Prof. John Lewis Gaddis",
+      "workAndYear": "The Cold War: A New History (2005)",
+      "stanceLabel": "Reagan’s Strength Met Gorbachev’s Realism",
+      "argument": "Gaddis credits Reagan’s refusal to accept nuclear stalemate—including SDI and ‘Mr Gorbachev, tear down this wall!’—with convincing Soviet realists that the USSR could never win an arms race, opening space for Gorbachev’s diplomacy.",
+      "critiqueNote": "Strong on US resolve, yet risks downplaying Soviet scientists who proved SDI unworkable by 1987."
+    },
+    {
+      "scholar": "Prof. Archie Brown & Vladislav Zubok",
+      "workAndYear": "The Gorbachev Factor (1996) / A Failed Empire (2007)",
+      "stanceLabel": "Internal Soviet Ideas & Exhaustion Decided 1989",
+      "argument": "Brown and Zubok argue an older Kremlin hardliner could have dragged out confrontation with repression—just as Beijing did in 1989. It took Gorbachev’s genuine moral refusal to use Red Army tanks in Eastern Europe to end the Cold War peacefully.",
+      "critiqueNote": "Explains why economic strain alone could not produce peaceful collapse without Gorbachev’s personal veto on force."
+    }
+  ],
+  "stancePrompt": {
+    "eyebrow": "Grade 8/9 Analytical Upgrade",
+    "heading": "Upgrade a One-Factor Narrative Claim",
+    "weakClaimToUpgrade": "Ronald Reagan’s Star Wars programme bankrupted the USSR and forced Gorbachev to surrender.",
+    "question": "Which Grade 8/9 judgment best combines structural crisis, leadership, and Eastern European agency?",
+    "options": [
+      {
+        "label": "Economic Crisis Created Pressure; Gorbachev Chose Peace",
+        "summary": "Oil slump and Afghanistan forced cuts, yet Gorbachev’s Dec 1988 non-violence pledge decided how 1989 ended.",
+        "insight": "Pairing structural exhaustion (Driver 3) with human agency (Driver 2) beats simple ‘Reagan won’ or ‘Gorbachev surrendered’ answers."
+      },
+      {
+        "label": "Reagan’s Firmness Unlocked Trust at Geneva & INF",
+        "summary": "Holding firm at Reykjavik while building personal trust enabled the 1987 INF elimination treaty.",
+        "insight": "Even critics admit Reagan’s 1985–88 summit warmth helped convince Kremlin hardliners that cuts would not trigger US attack."
+      },
+      {
+        "label": "Citizens Turned Withdrawal Into Revolution",
+        "summary": "Once Gorbachev withdrew tank backing in 1988, Solidarity and Berlin crowds dismantled communist rule themselves.",
+        "insight": "Remembering Polish voters and Leipzig marchers stops Paper 2P essays treating Eastern Europeans as passive spectators."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Wilson Center Digital Archive — 1985–89 Summit Transcripts",
+      "archiveOrMuseum": "Wilson Center Cold War International History Project",
+      "note": "Read declassified Politburo minutes from Reykjavik (1986) and Malta (1989).",
+      "url": "https://digitalarchive.wilsoncenter.org/"
+    },
+    {
+      "title": "National Security Archive — 1989 Revolutions",
+      "archiveOrMuseum": "George Washington University",
+      "note": "Browse primary US and Soviet cables tracing how Moscow reacted as the Berlin Wall opened.",
+      "url": "https://nsarchive.gwu.edu/"
+    }
+  ],
+  "provenanceNote": "Grounded in declassified Politburo transcripts (1985–89) and John Lewis Gaddis / Archie Brown / Vladislav Zubok scholarship"
+}

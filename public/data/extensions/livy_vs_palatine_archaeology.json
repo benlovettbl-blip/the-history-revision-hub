@@ -1,0 +1,99 @@
+{
+  "slug": "livy_vs_palatine_archaeology",
+  "unitId": "ocr_foundations_of_rome",
+  "lessonIndex": 0,
+  "keyStage": "GCSE",
+  "keyStageLabel": "GCSE Ancient History • OCR J198",
+  "format": "alibi_crossexam",
+  "printDensity": "spacious",
+  "badge": "Archaeological Cross-Exam • 753 BC",
+  "readingMinutes": 5,
+  "title": "Cross-Examining Livy: Did Romulus Really Found Rome in One Day (753 BC)?",
+  "subtitle": "Put Augustan historian Livy’s foundation legend on the witness stand against Palatine post-holes, Villanovan hut urns, and Forum trenches.",
+  "mysteryHook": "Roman writer Livy gave the world a gripping birth story: twin boys raised by a she-wolf, twelve vultures circling the Palatine Hill, and Romulus ploughing Rome’s city boundary on 21 April 753 BC. Yet Livy wrote seven hundred years later under Emperor Augustus—and modern excavations beneath Rome’s Forum tell a very different story.",
+  "crossExamEyebrow": "Put Roman Foundation Myths on Trial",
+  "crossExamHeading": "Click Each Question to Test Livy’s Story Against Roman Archaeology",
+  "alibiColLabel": "Livy’s Literary Account (c. 27 BC)",
+  "contradictionColLabel": "Archaeological Evidence in Rome",
+  "printCrossExamHeading": "Testing Livy’s 753 BC Foundation Account Against Roman Archaeology",
+  "crossExamQuestions": [
+    {
+      "question": "Was Rome founded suddenly on one famous day (21 April 753 BC)?",
+      "dariusClaim": "Livy describes Romulus marking a single sacred wall on the Palatine Hill after reading bird omens and killing Remus.",
+      "contradiction": "Bronze Age pottery shards in the Forum valley date back to c. 1200–1000 BC—proving separate hilltop villages merged slowly over centuries (synoecism)."
+    },
+    {
+      "question": "Did Romulus build stone city palaces from day one?",
+      "dariusClaim": "Literary tradition celebrates Romulus summoning neighbours, building temples, and setting up a 100-man Senate immediately.",
+      "contradiction": "Palatine excavations uncovered modest rock-cut post-holes for eighth-century BC thatched timber huts—matching Iron Age Villanovan clay hut-urns."
+    },
+    {
+      "question": "Why did Rome actually grow rich beside the River Tiber?",
+      "dariusClaim": "Livy credits heroic Trojan descent from Aeneas and divine favour from Mars and Jupiter.",
+      "contradiction": "Geography did the real work: Tiber Island formed the lowest river ford linking Etruria to Latium, while the Via Salaria salt trade paid tolls beneath steep tufa hills."
+    },
+    {
+      "question": "Did Livy himself claim every early legend was literal fact?",
+      "dariusClaim": "Many later readers treated Livy’s Book 1 as strict political history.",
+      "contradiction": "In his own Preface, Livy admits pre-753 BC stories were ‘more suited to poetic tales than reliable records’, mixing gods with human beginnings."
+    }
+  ],
+  "juryScale": {
+    "eyebrow": "Weigh Myth vs Spadework",
+    "heading": "Slide to Rate How Reliable Roman Foundation Legends Are",
+    "leftLabel": "1 = Pure Augustan Poetry",
+    "rightLabel": "5 = Real Iron Age Memory",
+    "printHeading": "Circle Your Source Rating of Livy Book 1",
+    "labels": [
+      "1 — Pure Augustan Poetry (Invented 700 years later)",
+      "2 — Mostly Myth (A few real place-names only)",
+      "3 — Mixed Kernel (Legends preserving genuine Iron Age huts)",
+      "4 — Reliable Outline (Oral ballads kept real kings)",
+      "5 — Literal History (Romulus built Rome in 753 BC)"
+    ],
+    "printLabels": [
+      "1 Pure Poetry",
+      "2 Mostly Myth",
+      "3 Mixed Kernel",
+      "4 Reliable Outline",
+      "5 Literal History"
+    ]
+  },
+  "stancePrompt": {
+    "eyebrow": "OCR J198 Source Judgement",
+    "heading": "How Should Ancient Historians Use Livy Book 1?",
+    "question": "Which evaluation best combines Livy’s Preface with Palatine and Forum archaeology for OCR Paper 2?",
+    "options": [
+      {
+        "label": "Gradual Synoecism, Not One Hero",
+        "summary": "Villanovan urns and Forum graves prove Rome grew from merged Iron Age villages, not one 753 BC founder.",
+        "insight": "Citing Bronze Age Forum pottery alongside 8th-century Palatine post-holes anchors OCR answers in hard physical strata."
+      },
+      {
+        "label": "Myths Reveal Roman Values, Not Dates",
+        "summary": "Writing under Augustus, Livy used Romulus and Aeneas to celebrate piety, grit, and civic unity.",
+        "insight": "Even when a story is unhistorical, asking why Augustan Romans wanted it told earns top marks for source purpose."
+      },
+      {
+        "label": "Eighth-Century Timber Huts Hold a Kernel",
+        "summary": "Real 8th-century Palatine huts (the Casa Romuli) and early walls show legend grew around genuine settlement shifts.",
+        "insight": "Balanced OCR scholarship rejects literal she-wolves while recognising real archaeological changes around 750–700 BC."
+      }
+    ]
+  },
+  "furtherCuriosity": [
+    {
+      "title": "Palatine Hill & Casa Romuli Excavations",
+      "archiveOrMuseum": "Parco Archeologico del Colosseo (Rome)",
+      "note": "See where archaeologists uncovered 8th-century BC rock-cut hut trenches on the southwest Palatine.",
+      "url": ""
+    },
+    {
+      "title": "Livy, History of Rome Book 1 (Preface & 1.4–1.7)",
+      "archiveOrMuseum": "OCR J198 Prescribed Literary Source",
+      "note": "Compare Livy’s own candid warning in his Preface against his vivid narrative of Romulus and Remus.",
+      "url": ""
+    }
+  ],
+  "provenanceNote": "Grounded in OCR J198 prescribed texts (Livy Preface & Book 1, Dionysius) and Palatine / Forum archaeology"
+}
