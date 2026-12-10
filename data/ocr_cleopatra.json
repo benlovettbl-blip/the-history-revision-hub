@@ -1494,7 +1494,7 @@
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
               "button_label": "Starters & Connectives",
@@ -5743,7 +5743,7 @@
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "Strengths + Limitations (Genre/Date/Purpose + Cross-Check) + Verdict • 7 mins",
               "button_label": "Starters & Connectives",
@@ -5890,7 +5890,7 @@
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
               "button_label": "Starters & Connectives",
@@ -8441,7 +8441,7 @@
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 5 mins",
               "button_label": "Starters & Connectives",
@@ -9980,7 +9980,7 @@
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "2–3 Supported Inferences From Passage A Only (Zero Reliability) • 7 mins",
               "button_label": "Starters & Connectives",
@@ -10207,7 +10207,7 @@
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
               "button_label": "Starters & Connectives",
@@ -11600,7 +11600,7 @@
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "3 Tight Analytical Paragraphs (AO1 + AO2 Only) • 11 mins",
               "button_label": "Starters & Connectives",
@@ -14573,7 +14573,7 @@
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
               "button_label": "Starters & Connectives",
@@ -17905,6 +17905,47 @@
           }
         ]
       }
+    }
+  ],
+  "mock_exams": [
+    {
+      "id": "ocr_cleopatra_mock_1_paper",
+      "title": "OCR J198/02 Sec C Mock Paper 1: Accession, Julius Caesar & Rome (69–44 BC)",
+      "url": "/units/ocr_cleopatra/ocr_cleopatra_mock_1_paper.html",
+      "paper_pdf_url": "/pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_1_paper.pdf",
+      "has_mark_scheme": true,
+      "mark_scheme_url": "/units/ocr_cleopatra/ocr_cleopatra_mock_1_markscheme.html",
+      "mark_scheme_pdf_url": "/pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_1_markscheme.pdf",
+      "paper_reference": "J198/02 Sec C",
+      "total_marks": 45,
+      "time_minutes": 45,
+      "spag_marks": 0
+    },
+    {
+      "id": "ocr_cleopatra_mock_2_paper",
+      "title": "OCR J198/02 Sec C Mock Paper 2: Mark Antony, Tarsus & Donations of Alexandria (44–32 BC)",
+      "url": "/units/ocr_cleopatra/ocr_cleopatra_mock_2_paper.html",
+      "paper_pdf_url": "/pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_2_paper.pdf",
+      "has_mark_scheme": true,
+      "mark_scheme_url": "/units/ocr_cleopatra/ocr_cleopatra_mock_2_markscheme.html",
+      "mark_scheme_pdf_url": "/pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_2_markscheme.pdf",
+      "paper_reference": "J198/02 Sec C",
+      "total_marks": 45,
+      "time_minutes": 45,
+      "spag_marks": 0
+    },
+    {
+      "id": "ocr_cleopatra_mock_3_paper",
+      "title": "OCR J198/02 Sec C Mock Paper 3: Propaganda, Actium & Death in Alexandria (32–30 BC)",
+      "url": "/units/ocr_cleopatra/ocr_cleopatra_mock_3_paper.html",
+      "paper_pdf_url": "/pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_3_paper.pdf",
+      "has_mark_scheme": true,
+      "mark_scheme_url": "/units/ocr_cleopatra/ocr_cleopatra_mock_3_markscheme.html",
+      "mark_scheme_pdf_url": "/pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_3_markscheme.pdf",
+      "paper_reference": "J198/02 Sec C",
+      "total_marks": 45,
+      "time_minutes": 45,
+      "spag_marks": 0
     }
   ]
 }

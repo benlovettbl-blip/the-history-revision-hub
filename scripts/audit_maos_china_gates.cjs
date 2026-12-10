@@ -204,18 +204,24 @@ async function main() {
     ['public/pdfs/maos_china_workbook_markscheme_KT3.pdf', null, MAX_ASSET_BYTES],
     ['public/pdfs/maos_china_workbook_markscheme_KT4.pdf', null, MAX_ASSET_BYTES],
     ['public/pdfs/maos_china_workbook_markscheme_MASTER.pdf', null, MAX_LARGE_PACK_BYTES],
-    ['public/pdfs/maos_china_mastery_pack_KT1.pdf', 12, MAX_ASSET_BYTES],
-    ['public/pdfs/maos_china_mastery_pack_KT2.pdf', 12, MAX_ASSET_BYTES],
-    ['public/pdfs/maos_china_mastery_pack_KT3.pdf', 12, MAX_ASSET_BYTES],
-    ['public/pdfs/maos_china_mastery_pack_KT4.pdf', 12, MAX_ASSET_BYTES],
-    ['public/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf', 12, MAX_ASSET_BYTES],
-    ['public/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf', 12, MAX_ASSET_BYTES],
-    ['public/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf', 12, MAX_ASSET_BYTES],
-    ['public/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf', 12, MAX_ASSET_BYTES],
-    ['public/pdfs/maos_china_mastery_pack_FULL.pdf', 48, MAX_LARGE_PACK_BYTES],
-    ['public/pdfs/maos_china/maos_china_mastery_pack_FULL.pdf', 48, MAX_LARGE_PACK_BYTES],
-    ['public/pdfs/maos_china_retrieval_companion.pdf', 24, MAX_ASSET_BYTES],
-    ['public/pdfs/maos_china/maos_china_retrieval_companion.pdf', 24, MAX_ASSET_BYTES],
+    ['public/pdfs/mocks/maos_china/maos_china_mock_a_question_booklet.pdf', 16, MAX_ASSET_BYTES],
+    ['public/pdfs/mocks/maos_china/maos_china_mock_a_sources_booklet.pdf', 4, MAX_ASSET_BYTES],
+    ['public/pdfs/mocks/maos_china/maos_china_mock_a.pdf', 20, MAX_ASSET_BYTES],
+    ['public/pdfs/mocks/maos_china/maos_china_mock_a_mark_scheme.pdf', null, MAX_ASSET_BYTES],
+    ['public/pdfs/mocks/maos_china/maos_china_mock_b_question_booklet.pdf', 16, MAX_ASSET_BYTES],
+    ['public/pdfs/mocks/maos_china/maos_china_mock_b_sources_booklet.pdf', 4, MAX_ASSET_BYTES],
+    ['public/pdfs/mocks/maos_china/maos_china_mock_b.pdf', 20, MAX_ASSET_BYTES],
+    ['public/pdfs/mocks/maos_china/maos_china_mock_b_mark_scheme.pdf', null, MAX_ASSET_BYTES],
+    ['public/pdfs/mocks/maos_china/maos_china_mock_c_question_booklet.pdf', 16, MAX_ASSET_BYTES],
+    ['public/pdfs/mocks/maos_china/maos_china_mock_c_sources_booklet.pdf', 4, MAX_ASSET_BYTES],
+    ['public/pdfs/mocks/maos_china/maos_china_mock_c.pdf', 20, MAX_ASSET_BYTES],
+    ['public/pdfs/mocks/maos_china/maos_china_mock_c_mark_scheme.pdf', null, MAX_ASSET_BYTES],
+    ['public/pdfs/mocks/maos_china/maos_china_mock_radar_question_booklet.pdf', 16, MAX_ASSET_BYTES],
+    ['public/pdfs/mocks/maos_china/maos_china_mock_radar_sources_booklet.pdf', 4, MAX_ASSET_BYTES],
+    ['public/pdfs/mocks/maos_china/maos_china_mock_radar.pdf', 20, MAX_ASSET_BYTES],
+    ['public/pdfs/mocks/maos_china/maos_china_mock_radar_mark_scheme.pdf', null, MAX_ASSET_BYTES],
+    ['public/pdfs/maos_china_retrieval_companion.pdf', 20, MAX_ASSET_BYTES],
+    ['public/pdfs/maos_china/maos_china_retrieval_companion.pdf', 20, MAX_ASSET_BYTES],
     ['public/pdfs/maos_china/maos_china_Guided_Quick_Story_Pack.pdf', 20, MAX_ASSET_BYTES],
     ['public/pdfs/maos_china_scheme_of_work.pdf', 17, MAX_ASSET_BYTES],
     ['public/pdfs/maos_china/maos_china_scheme_of_work.pdf', 17, MAX_ASSET_BYTES],
@@ -246,7 +252,7 @@ async function main() {
     if (forbiddenRegex.test(normPdfText)) {
       throw new Error(`Forbidden exam-board/school term detected inside PDF text: ${rel}`);
     }
-    if (rel.includes('workbook_markscheme_') || rel.includes('mastery_pack_')) {
+    if (rel.includes('workbook_markscheme_') || rel.includes('/mocks/maos_china/')) {
       if (!/(?:not endorsed by pearson|not affiliated with,\s*endorsed by,\s*or approved by pearson)/i.test(normPdfText)) {
         throw new Error(`Missing Pearson non-endorsement disclaimer in PDF: ${rel}`);
       }

@@ -993,7 +993,6 @@ export function getUnitRevisionResources(unitId, { lessonIndex = null, unitData 
       (cfg.stage === 'gcse' ||
         cfg.stage === 'aqa-gcse' ||
         cfg.stage === 'ocr-ancient' ||
-        cfg.masteryExamPack ||
         String(canon).startsWith('aqa_') ||
         String(canon).startsWith('ocr_')),
   );

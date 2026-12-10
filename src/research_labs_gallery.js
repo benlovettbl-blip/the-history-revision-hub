@@ -34,10 +34,30 @@ import {
   getResearchLabCleanPath,
 } from './data/research_labs_registry.js';
 import { hasVerifiedStaffSession, getStaffSyncAuthHeader } from './engine/staff_auth.js';
+import {
+  CAUSAL_BRIDGE_PILOT_COURSES,
+  CAUSAL_BRIDGE_ALL_GCSE_UNITS,
+} from './engine/causal_bridge_engine.js';
 
 const CAI_STORAGE_PREFIX = 'hh_cai_completed_v1_';
 const HCUT_STORAGE_PREFIX = 'hh_hcut_completed_v1_';
 const XARCH_STORAGE_PREFIX = 'hh_xarch_explored_v1_';
+const CBRIDGE_STORAGE_PREFIX = 'hh_cbridge_completed_v1_';
+
+function getCbridgeCompletedCountForUnit(unitId) {
+  try {
+    if (typeof localStorage === 'undefined' || !unitId) return 0;
+    const prefix = `${CBRIDGE_STORAGE_PREFIX}${unitId}::`;
+    let count = 0;
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && k.startsWith(prefix)) count += 1;
+    }
+    return count;
+  } catch (_) {
+    return 0;
+  }
+}
 const XARCH_PAGE_SIZE = 24;
 const SOLEMN_UNITS = new Set([
   'the_shoah',
@@ -418,17 +438,25 @@ export async function renderResearchLabsGallery(options = {}) {
 
   const matchedHcut = requestedCaseId ? allHcutCases.find((c) => c.id === requestedCaseId) : null;
   const matchedAudit = requestedCaseId ? allCases.find((c) => c.id === requestedCaseId) : null;
+  const isCbridgeDeepLink =
+    requestedLabRaw === 'causal-bridge' ||
+    requestedLabRaw === 'causal_bridge' ||
+    requestedLabRaw === 'cbridge' ||
+    requestedLabRaw === 'causal-bridge-lab';
   const isXarchDeepLink =
-    requestedLabRaw === 'cross-archive' ||
-    requestedLabRaw === 'cross_archive' ||
-    requestedLabRaw === 'xarch' ||
-    requestedLabRaw === 'cross-archive-explorer' ||
-    (!matchedHcut && !matchedAudit && requestedCaseId.includes('::'));
+    !isCbridgeDeepLink &&
+    (requestedLabRaw === 'cross-archive' ||
+      requestedLabRaw === 'cross_archive' ||
+      requestedLabRaw === 'xarch' ||
+      requestedLabRaw === 'cross-archive-explorer' ||
+      (!matchedHcut && !matchedAudit && requestedCaseId.includes('::')));
 
   const initialLab = isKs2Fenced
     ? 'escape'
-    : isXarchDeepLink
-      ? 'xarch'
+    : isCbridgeDeepLink
+      ? 'cbridge'
+      : isXarchDeepLink
+        ? 'xarch'
       : matchedHcut
         ? 'hcut'
         : matchedAudit ||
@@ -458,6 +486,7 @@ export async function renderResearchLabsGallery(options = {}) {
     theme: 'ALL',
     voice: 'ALL',
     query: '',
+    cbridgeScope: 'pilot',
     xarchLimit: XARCH_PAGE_SIZE,
     xarchData: null,
     xarchLoading: false,
@@ -552,9 +581,20 @@ export async function renderResearchLabsGallery(options = {}) {
     const isHcutTab = filterState.activeLab === 'hcut';
     const isXarchTab = filterState.activeLab === 'xarch';
     const isEscapeTab = filterState.activeLab === 'escape';
+    const isCbridgeTab = filterState.activeLab === 'cbridge';
     if (isXarchTab && !filterState.xarchData && !filterState.xarchLoading && !filterState.xarchError) {
       ensureXarchLoaded();
     }
+
+    const cbridgePoolRaw =
+      filterState.cbridgeScope === 'all' ? CAUSAL_BRIDGE_ALL_GCSE_UNITS : CAUSAL_BRIDGE_PILOT_COURSES;
+    const cbridgePool = cbridgePoolRaw
+      .filter((u) => isUnitAllowedForSchool(u.unitId))
+      .map((u) => ({
+        ...u,
+        keyStage: 'GCSE',
+        unitLabel: u.title,
+      }));
 
     const auditCompletedCount = allCases.filter((c) => Boolean(getCompletionRecord(c.id, CAI_STORAGE_PREFIX))).length;
     const hcutCompletedCount = allHcutCases.filter((c) => Boolean(getCompletionRecord(c.id, HCUT_STORAGE_PREFIX))).length;
@@ -563,7 +603,13 @@ export async function renderResearchLabsGallery(options = {}) {
     const xarchTax = filterState.xarchData?.voiceTaxonomy || {};
     const xarchUnitsMeta = filterState.xarchData?.units || {};
 
-    const activePool = isXarchTab ? xarchSources : isHcutTab ? allHcutCases : allCases;
+    const activePool = isXarchTab
+      ? xarchSources
+      : isHcutTab
+        ? allHcutCases
+        : isCbridgeTab
+          ? cbridgePool
+          : allCases;
     const ks3Count = activePool.filter((c) => String(c.keyStage || c.ks || '').toUpperCase() === 'KS3').length;
     const gcseCount = activePool.filter((c) => String(c.keyStage || c.ks || '').toUpperCase() === 'GCSE').length;
 
@@ -626,7 +672,7 @@ export async function renderResearchLabsGallery(options = {}) {
       }
       if (filterState.unitId !== 'ALL' && c.unitId !== filterState.unitId) return false;
       if (!q) return true;
-      const hay = `${c.title || ''} ${c.unitLabel || ''} ${c.lessonLabel || ''} ${c.examLink || ''} ${c.viewA?.heading || ''} ${c.viewB?.heading || ''}`.toLowerCase();
+      const hay = `${c.title || ''} ${c.unitLabel || ''} ${c.lessonLabel || ''} ${c.examLink || ''} ${c.examTag || ''} ${c.pathway || ''} ${c.board || ''} ${c.viewA?.heading || ''} ${c.viewB?.heading || ''}`.toLowerCase();
       return hay.includes(q);
     });
 
@@ -796,6 +842,81 @@ export async function renderResearchLabsGallery(options = {}) {
                 </button>
               </div>
             `
+      : isCbridgeTab
+        ? filtered.length
+          ? filtered
+              .map((u) => {
+                const isSolemn = u.sensitivityTier === 'sensitive' || u.sensitivityTier === 'atrocity';
+                const doneCount = getCbridgeCompletedCountForUnit(u.unitId);
+                return `
+                  <article class="hh-rlab-card ${isSolemn ? 'is-solemn' : ''} ${doneCount > 0 ? 'is-completed' : ''}">
+                    <div class="hh-rlab-card-top">
+                      <div class="hh-rlab-card-badges">
+                        <span class="hh-rlab-stage-pill is-gcse">${escHtml(u.board || 'GCSE')}</span>
+                        <span class="hh-rlab-unit-pill">${escHtml(u.pathway || u.examTag)}</span>
+                      </div>
+                      ${
+                        doneCount > 0
+                          ? `<span class="hh-rlab-done-pill">
+                               <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                               ${doneCount} Era${doneCount === 1 ? '' : 's'} Done
+                             </span>`
+                          : isSolemn
+                            ? `<span class="hh-rlab-unit-pill" title="Untimed & unranked Reflective Study Mode">Reflective Mode</span>`
+                            : ''
+                      }
+                    </div>
+
+                    <h3 class="hh-rlab-card-title">${escHtml(u.title)}</h3>
+                    <p class="hh-rlab-card-lesson">
+                      <i class="fa-solid fa-link" aria-hidden="true"></i>
+                      ${escHtml(u.examTag)}
+                    </p>
+                    ${u.summary ? `<p class="hh-rlab-card-link">${escHtml(u.summary)}</p>` : ''}
+
+                    <div class="hh-rlab-card-footer">
+                      <span class="hh-rlab-card-meta">
+                        <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+                        4-Card Chains · 3 Rungs
+                      </span>
+                      <div class="hh-rlab-card-actions">
+                        <button
+                          type="button"
+                          class="hh-rlab-share-btn"
+                          data-icon-only="1"
+                          data-rlab-share-lab="causal-bridge"
+                          data-rlab-share-case="${escHtml(u.defaultRoundId)}"
+                          data-rlab-share-title="${escHtml(u.title)}"
+                          title="Copy direct link to this Causal Bridge round"
+                          aria-label="Copy direct link to ${escHtml(u.title)}"
+                        >
+                          <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
+                        </button>
+                        <button
+                          type="button"
+                          class="hh-rlab-launch-btn"
+                          data-rlab-launch-cbridge="${escHtml(u.defaultRoundId)}"
+                          data-rlab-unit="${escHtml(u.unitId)}"
+                        >
+                          ${doneCount > 0 ? 'Continue Eras' : 'Launch Causal Bridge'}
+                          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </article>
+                `;
+              })
+              .join('')
+          : `
+            <div class="hh-rlab-empty">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+              <h3>No GCSE courses match your filter</h3>
+              <p>Try clearing your search or switching back to Pilot Pathways.</p>
+              <button type="button" class="hh-rlab-btn-secondary" data-rlab-clear-filters>
+                Reset Filters
+              </button>
+            </div>
+          `
       : isHcutTab
       ? filtered.length
         ? filtered
@@ -985,16 +1106,26 @@ export async function renderResearchLabsGallery(options = {}) {
     const heroSubtitle = isOverviewTab
       ? `An open pedagogical testbed where teachers, pupils, and enthusiasts try <strong>experimental ways of teaching history</strong> across three clear R&amp;D stages before they join the core Hub. Zero logins — inspect our research &amp; build logs, tap honest feedback, and vote on what we build next.`
       : activeLabMeta?.heroSubtitle || '';
-    const totalLabsCount = 3 + (escapeRoomsList.length > 0 ? 1 : 0);
+    const visibleRegistryLabs = RESEARCH_LABS_REGISTRY.filter((lab) => {
+      if (lab.tabId === 'escape') return escapeRoomsList.length > 0;
+      return true;
+    });
+    const totalLabsCount = visibleRegistryLabs.length;
+    const cbridgeCompletedTotal = CAUSAL_BRIDGE_ALL_GCSE_UNITS.reduce(
+      (sum, u) => sum + getCbridgeCompletedCountForUnit(u.unitId),
+      0,
+    );
     const heroProgress = isOverviewTab
       ? `${totalLabsCount} Active Labs · 3 R&amp;D Stages`
       : isXarchTab
         ? `${xarchExploredCount} Cross-Era Pair${xarchExploredCount === 1 ? '' : 's'} Explored`
-        : isHcutTab
-          ? `${hcutCompletedCount} / ${allHcutCases.length} Investigations Completed`
-          : isEscapeTab
-            ? `${escapeRoomsList.length} Escape Room${escapeRoomsList.length === 1 ? '' : 's'} in Trial`
-            : `${auditCompletedCount} / ${allCases.length} Audits Completed`;
+        : isCbridgeTab
+          ? `${cbridgeCompletedTotal} Era Chain${cbridgeCompletedTotal === 1 ? '' : 's'} Completed`
+          : isHcutTab
+            ? `${hcutCompletedCount} / ${allHcutCases.length} Investigations Completed`
+            : isEscapeTab
+              ? `${escapeRoomsList.length} Escape Room${escapeRoomsList.length === 1 ? '' : 's'} in Trial`
+              : `${auditCompletedCount} / ${allCases.length} Audits Completed`;
 
     const stageLegendHtml = `
       <div class="hh-rlab-legend-wrap" role="region" aria-label="Research Labs 3-Stage R&amp;D Lifecycle">
@@ -1051,6 +1182,37 @@ export async function renderResearchLabsGallery(options = {}) {
                  </button>`
               : ''
           }
+        </div>
+        ${testingCalloutHtml}
+      `
+        : isCbridgeTab
+          ? `
+        <div class="hh-rlab-cbridge-intro">
+          <i class="fa-solid fa-link" aria-hidden="true"></i>
+          <div>
+            <strong>How Causal Bridge Lab works (3 steps):</strong>
+            1. Anchor &amp; sequence 4 milestones (capped for working memory) &nbsp;·&nbsp;
+            2. Diagnose the true causal bridge against mere "After X, Y happened" sequence distractors &nbsp;·&nbsp;
+            3. Break the 2-stimulus exam ceiling in Rung 3 (with BDA Comfort Spacing &amp; IWB Classroom Mode).
+          </div>
+        </div>
+        <div class="hh-rlab-cbridge-scope-bar">
+          <div class="hh-rlab-cbridge-scope-pills" role="group" aria-label="Course set">
+            <button
+              type="button"
+              class="hh-rlab-stage-tab ${filterState.cbridgeScope === 'pilot' ? 'is-active' : ''}"
+              data-rlab-cbridge-scope="pilot"
+            >
+              4 Pilot Pathways <span class="hh-rlab-count">${CAUSAL_BRIDGE_PILOT_COURSES.length}</span>
+            </button>
+            <button
+              type="button"
+              class="hh-rlab-stage-tab ${filterState.cbridgeScope === 'all' ? 'is-active' : ''}"
+              data-rlab-cbridge-scope="all"
+            >
+              All GCSE Courses <span class="hh-rlab-count">${CAUSAL_BRIDGE_ALL_GCSE_UNITS.length}</span>
+            </button>
+          </div>
         </div>
         ${testingCalloutHtml}
       `
@@ -1201,14 +1363,20 @@ export async function renderResearchLabsGallery(options = {}) {
       xarch: xarchPoolBadge,
       escape: String(escapeRoomsList.length),
       hcut: String(allHcutCases.length),
+      cbridge: `${CAUSAL_BRIDGE_PILOT_COURSES.length} Pilots`,
     };
 
-    const visibleRegistryLabs = RESEARCH_LABS_REGISTRY.filter((lab) => {
-      if (lab.tabId === 'escape') return escapeRoomsList.length > 0;
-      return true;
-    });
-
     const buildOverviewActionsHtml = (lab) => {
+      if (lab.tabId === 'cbridge') {
+        return `
+          <button type="button" class="hh-rlab-launch-btn" data-rlab-launch-cbridge="gcse_cold_war::kt1" data-rlab-unit="gcse_cold_war">
+            Try Cold War KT1 <i class="fa-solid fa-play" aria-hidden="true"></i>
+          </button>
+          <button type="button" class="hh-rlab-btn-secondary" data-rlab-switch-tab="cbridge">
+            6 Pilots (28 GCSE)
+          </button>
+        `;
+      }
       if (lab.tabId === 'audit') {
         return `
           ${
@@ -1525,14 +1693,18 @@ export async function renderResearchLabsGallery(options = {}) {
             ? `<div class="hh-rlab-controls" role="region" aria-label="Filter Research Labs">
           <div class="hh-rlab-stage-tabs" role="group" aria-label="Filter by Key Stage">
             <button type="button" class="hh-rlab-stage-tab ${filterState.stage === 'ALL' ? 'is-active' : ''}" data-rlab-stage="ALL">
-              ${isXarchTab ? 'All Sources' : 'All Labs'} <span class="hh-rlab-count">${activePool.length}</span>
+              ${isXarchTab ? 'All Sources' : isCbridgeTab ? 'GCSE Courses' : 'All Labs'} <span class="hh-rlab-count">${activePool.length}</span>
             </button>
-            <button type="button" class="hh-rlab-stage-tab ${filterState.stage === 'KS3' ? 'is-active' : ''}" data-rlab-stage="KS3">
-              KS3 <span class="hh-rlab-count">${ks3Count}</span>
-            </button>
-            <button type="button" class="hh-rlab-stage-tab ${filterState.stage === 'GCSE' ? 'is-active' : ''}" data-rlab-stage="GCSE">
-              GCSE <span class="hh-rlab-count">${gcseCount}</span>
-            </button>
+            ${
+              !isCbridgeTab
+                ? `<button type="button" class="hh-rlab-stage-tab ${filterState.stage === 'KS3' ? 'is-active' : ''}" data-rlab-stage="KS3">
+                     KS3 <span class="hh-rlab-count">${ks3Count}</span>
+                   </button>
+                   <button type="button" class="hh-rlab-stage-tab ${filterState.stage === 'GCSE' ? 'is-active' : ''}" data-rlab-stage="GCSE">
+                     GCSE <span class="hh-rlab-count">${gcseCount}</span>
+                   </button>`
+                : ''
+            }
           </div>
 
           <div class="hh-rlab-filter-inputs">
@@ -1676,6 +1848,7 @@ export async function renderResearchLabsGallery(options = {}) {
       const nextLab =
         rawTab === 'overview' ||
         rawTab === 'hcut' ||
+        rawTab === 'cbridge' ||
         rawTab === 'xarch' ||
         rawTab === 'escape'
           ? rawTab
@@ -1911,6 +2084,33 @@ export async function renderResearchLabsGallery(options = {}) {
       });
     });
 
+    container.querySelectorAll('[data-rlab-cbridge-scope]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        filterState.cbridgeScope = btn.dataset.rlabCbridgeScope === 'all' ? 'all' : 'pilot';
+        filterState.unitId = 'ALL';
+        renderView();
+      });
+    });
+
+    container.querySelectorAll('[data-rlab-launch-cbridge]').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const roundId = btn.dataset.rlabLaunchCbridge;
+        const unitId = btn.dataset.rlabUnit || '';
+        const { openCausalBridgeRound } = await import('./causal_bridge_modal.js');
+        await openCausalBridgeRound(roundId, { unitId });
+        const dlg = document.getElementById('hh-causal-bridge-dialog');
+        if (dlg) {
+          dlg.addEventListener(
+            'close',
+            () => {
+              renderView();
+            },
+            { once: true },
+          );
+        }
+      });
+    });
+
     container.querySelectorAll('[data-rlab-launch-xarch]').forEach((btn) => {
       btn.addEventListener('click', async () => {
         const sourceUid = btn.dataset.rlabLaunchXarch;
@@ -1934,7 +2134,17 @@ export async function renderResearchLabsGallery(options = {}) {
   renderView();
 
   if (requestedCaseId) {
-    if (filterState.activeLab === 'xarch') {
+    if (filterState.activeLab === 'cbridge') {
+      const { openCausalBridgeRound } = await import('./causal_bridge_modal.js');
+      await openCausalBridgeRound(requestedCaseId, {
+        unitId: requestedCaseId.split('::')[0] || '',
+        fromUrlBoot: true,
+      });
+      const dlg = document.getElementById('hh-causal-bridge-dialog');
+      if (dlg) {
+        dlg.addEventListener('close', () => renderView(), { once: true });
+      }
+    } else if (filterState.activeLab === 'xarch') {
       const { openCrossArchiveExplorer } = await getXarchModule();
       await openCrossArchiveExplorer(requestedCaseId, {
         unitId: requestedCaseId.split('::')[0] || '',

@@ -1555,6 +1555,47 @@ html[data-theme='space'] body.sen-mode .gh-card--siege .gh-play-cue {
   flex-wrap: wrap;
 }
 
+.tlb2-era-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.tlb2-era-pill {
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.32);
+  background: rgba(15, 23, 42, 0.78);
+  color: #cbd5e1;
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tlb2-era-pill.is-active {
+  background: #0ea5e9;
+  border-color: #38bdf8;
+  color: #0f172a;
+}
+
+.tlb2-node-era {
+  font-size: 0.66rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.16);
+  color: #bae6fd;
+}
+
+.tlb2-node-bridge,
+.tlb-banner-bridge {
+  margin-top: 6px;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: #a7f3d0;
+}
+
 .tlb2-lives {
   display: inline-flex;
   align-items: center;

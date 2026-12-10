@@ -429,6 +429,46 @@
   color: #be123c;
 }
 
+.hh-rlab-overview-icon.is-teal {
+  background: #ccfbf1;
+  color: #0f766e;
+}
+
+.hh-rlab-cbridge-intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  background: #f0fdfa;
+  border: 1px solid #99f6e4;
+  color: #134e4a;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.hh-rlab-cbridge-intro i {
+  margin-top: 3px;
+  font-size: 1.1rem;
+  color: #0f766e;
+}
+
+.hh-rlab-cbridge-scope-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.hh-rlab-cbridge-scope-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
 .hh-rlab-overview-title {
   margin: 0 0 6px;
   font-family: 'Playfair Display', Georgia, serif;

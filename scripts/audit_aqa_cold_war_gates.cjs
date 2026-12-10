@@ -187,7 +187,6 @@ async function auditUnit() {
     { rel: 'public/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_2_markscheme.pdf', minPages: 3, isMock: true },
     { rel: 'public/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_3_paper.pdf', pages: 12, isMock: true },
     { rel: 'public/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_3_markscheme.pdf', minPages: 3, isMock: true },
-    { rel: 'public/pdfs/aqa_cold_war_mastery_pack_FULL.pdf', pages: 48, isMock: true },
   ];
 
   const maxBytes = 25 * 1024 * 1024;

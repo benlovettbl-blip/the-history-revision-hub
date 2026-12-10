@@ -707,7 +707,6 @@ export function buildKeywordSearchIndex(db) {
     pushDoc(cat.quickStoryPack, 'Guided Quick Story Pack', 'QUICK_STORY_PACK');
     pushDoc(cat.literaryAnthology, 'Literary Companion Anthology', 'LITERARY_COMPANION');
     pushDoc(cat.revisionGuide, 'Condensed Revision Guide', 'REVISION_GUIDE');
-    pushDoc(cat.masteryExamPack, 'Mastery Exam Pack', 'MASTERY_PACK');
     pushDoc(cat.schemeOfWork, 'Teacher Guide & Scheme of Work', 'SOW', true);
 
     if (Array.isArray(cat.worksheets)) {

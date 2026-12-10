@@ -97,11 +97,6 @@ window.UNIT_DATA = {
   ],
   "mock_exams": [
     {
-      "id": "aqa_america_opportunity_mastery_full",
-      "title": "Mastery Exam Pack (3 × Full 40-Mark AQA 8145/1A/D Mocks + Mark Schemes & Level 4 WAGOLLs)",
-      "url": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf"
-    },
-    {
       "id": "aqa_america_opportunity_mock_1",
       "title": "AQA Paper 1 Sec A (8145/1A/D) Summative Mock Paper 1 (40 Marks)",
       "url": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf",

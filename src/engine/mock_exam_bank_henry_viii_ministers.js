@@ -40,8 +40,8 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "verdict": "4/4 marks — Two distinct features, each developed with precise Option B3 historical detail."
           }
         },
-        "pdfUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf"
       }
     ],
     "lesson_2": [
@@ -85,8 +85,8 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf"
       }
     ],
     "lesson_3": [
@@ -130,8 +130,8 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "verdict": "Level 4 (16/16) — Sustained criteria-based thesis weighing the stated factor against two counter-factors (0 SPaG on B3)."
           }
         },
-        "pdfUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf"
       }
     ],
     "lesson_4": [
@@ -165,8 +165,8 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "verdict": "4/4 marks — Two distinct features, each developed with precise Option B3 historical detail."
           }
         },
-        "pdfUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf"
       }
     ],
     "lesson_5": [
@@ -200,8 +200,8 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "verdict": "4/4 marks — Two distinct features, each developed with precise Option B3 historical detail."
           }
         },
-        "pdfUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf"
       }
     ],
     "lesson_6": [
@@ -245,8 +245,8 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf"
       }
     ],
     "lesson_7": [
@@ -290,8 +290,8 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "verdict": "Level 4 (16/16) — Sustained criteria-based thesis weighing the stated factor against two counter-factors (0 SPaG on B3)."
           }
         },
-        "pdfUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf"
       }
     ],
     "lesson_8": [
@@ -335,8 +335,8 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf"
       }
     ],
     "lesson_9": [
@@ -370,8 +370,8 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "verdict": "4/4 marks — Two distinct features, each developed with precise Option B3 historical detail."
           }
         },
-        "pdfUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf"
       }
     ],
     "lesson_10": [
@@ -415,8 +415,8 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf"
       }
     ],
     "lesson_11": [
@@ -460,8 +460,8 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "verdict": "Level 4 (16/16) — Sustained criteria-based thesis weighing the stated factor against two counter-factors (0 SPaG on B3)."
           }
         },
-        "pdfUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf"
       }
     ],
     "lesson_12": [
@@ -505,8 +505,8 @@ export const MOCK_BANK_HENRY_VIII_MINISTERS = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf"
       }
     ]
   }

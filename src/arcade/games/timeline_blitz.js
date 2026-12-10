@@ -42,7 +42,11 @@ export function mountTimelineBlitz(stageEl, pools, ctx) {
   let destroyed = false;
   let timerInterval = null;
   let dealTimeout = null;
-  let chillMode = false;
+  const isSensitiveUnit = new Set(['weimar_nazi_germany', 'aqa_germany', 'the_shoah']).has(
+    String(ctx.unitId || '').toLowerCase(),
+  );
+  let chillMode = isSensitiveUnit;
+  let activeEraId = 'all';
 
   let score = 0;
   let streak = 0;
@@ -75,10 +79,18 @@ export function mountTimelineBlitz(stageEl, pools, ctx) {
   let panLeftBtn = null;
   let panRightBtn = null;
 
+  const eligibleEras = (pools.timelineEras || []).filter((era) => {
+    const cnt = rawPool.filter((m) => m.eraId === era.id).length;
+    return cnt >= 4;
+  });
+
   function buildFreshDeck() {
     const seenNumeric = new Set();
     const uniqueByYear = [];
-    for (const m of rawPool) {
+    const eraFiltered =
+      activeEraId !== 'all' ? rawPool.filter((m) => m.eraId === activeEraId) : rawPool;
+    const sourceList = eraFiltered.length >= 4 ? eraFiltered : rawPool;
+    for (const m of sourceList) {
       if (!seenNumeric.has(m.baseYear)) {
         seenNumeric.add(m.baseYear);
         uniqueByYear.push(m);
@@ -216,9 +228,10 @@ export function mountTimelineBlitz(stageEl, pools, ctx) {
       }
       <div class="tlb2-node-head">
         <span class="tlb2-date-pill">${escHtml(card.dateDisplay)}</span>
+        ${card.eraLabel ? `<span class="tlb2-node-era">${escHtml(card.eraLabel)}</span>` : ''}
         ${
-          card.detail
-            ? `<button type="button" class="tlb2-node-note-btn" aria-expanded="${isExpanded ? 'true' : 'false'}" title="Toggle event note" aria-label="Toggle event note">
+          card.detail || card.bridgeToNext
+            ? `<button type="button" class="tlb2-node-note-btn" aria-expanded="${isExpanded ? 'true' : 'false'}" title="Toggle event note &amp; causal link" aria-label="Toggle event note">
                  <i class="fa-solid ${isExpanded ? 'fa-chevron-up' : 'fa-circle-info'}" aria-hidden="true"></i>
                </button>`
             : ''
@@ -226,6 +239,7 @@ export function mountTimelineBlitz(stageEl, pools, ctx) {
       </div>
       <h4 class="tlb2-node-title">${escHtml(card.title)}</h4>
       ${card.detail && isExpanded ? `<p class="tlb2-node-detail">${escHtml(card.detail)}</p>` : ''}
+      ${card.bridgeToNext && isExpanded ? `<p class="tlb2-node-bridge"><strong>Leads to &rarr;</strong> ${escHtml(card.bridgeToNext)}</p>` : ''}
     `;
 
     el.querySelector('.tlb2-node-note-btn')?.addEventListener('click', (e) => {
@@ -240,13 +254,23 @@ export function mountTimelineBlitz(stageEl, pools, ctx) {
         icon.className = `fa-solid ${nowOpen ? 'fa-chevron-up' : 'fa-circle-info'}`;
       }
       const existingDetail = el.querySelector('.tlb2-node-detail');
-      if (nowOpen && !existingDetail && card.detail) {
-        const p = document.createElement('p');
-        p.className = 'tlb2-node-detail';
-        p.textContent = card.detail;
-        el.appendChild(p);
-      } else if (!nowOpen && existingDetail) {
-        existingDetail.remove();
+      const existingBridge = el.querySelector('.tlb2-node-bridge');
+      if (nowOpen) {
+        if (!existingDetail && card.detail) {
+          const p = document.createElement('p');
+          p.className = 'tlb2-node-detail';
+          p.textContent = card.detail;
+          el.appendChild(p);
+        }
+        if (!existingBridge && card.bridgeToNext) {
+          const b = document.createElement('p');
+          b.className = 'tlb2-node-bridge';
+          b.innerHTML = `<strong>Leads to &rarr;</strong> ${escHtml(card.bridgeToNext)}`;
+          el.appendChild(b);
+        }
+      } else {
+        existingDetail?.remove();
+        existingBridge?.remove();
       }
     });
 
@@ -619,7 +643,10 @@ export function mountTimelineBlitz(stageEl, pools, ctx) {
       score += bonus;
       popMap.set(inserted.id, `+${bonus}`);
       if (feedbackEl) {
-        feedbackEl.innerHTML = `<div class="tlb-banner ok">✅ Locked in <strong>${escHtml(card.dateDisplay)}</strong> — ${escHtml(card.title)} (+${bonus} pts • ${streak}🔥)</div>`;
+        const bridgeNote = card.bridgeToNext
+          ? `<div class="tlb-banner-bridge"><strong>Leads to &rarr;</strong> ${escHtml(card.bridgeToNext)}</div>`
+          : '';
+        feedbackEl.innerHTML = `<div class="tlb-banner ok">✅ Locked in <strong>${escHtml(card.dateDisplay)}</strong> — ${escHtml(card.title)} (+${bonus} pts • ${streak}🔥)${bridgeNote}</div>`;
       }
       recordQuestionResult(card.id, true, card, ctx.unitId);
     } else {
@@ -628,7 +655,10 @@ export function mountTimelineBlitz(stageEl, pools, ctx) {
       streak = 0;
       popMap.set(inserted.id, timedOut ? 'TIME UP' : 'SLIP!');
       if (feedbackEl) {
-        feedbackEl.innerHTML = `<div class="tlb-banner err">${timedOut ? '⏱️ Time Up!' : '❌ Chronology Slip!'} <strong>${escHtml(card.title)}</strong> belongs in <strong>${escHtml(card.dateDisplay)}</strong> — placed on track.</div>`;
+        const bridgeNote = card.bridgeToNext
+          ? `<div class="tlb-banner-bridge"><strong>Leads to &rarr;</strong> ${escHtml(card.bridgeToNext)}</div>`
+          : '';
+        feedbackEl.innerHTML = `<div class="tlb-banner err">${timedOut ? '⏱️ Time Up!' : '❌ Chronology Slip!'} <strong>${escHtml(card.title)}</strong> belongs in <strong>${escHtml(card.dateDisplay)}</strong> — placed on track.${bridgeNote}</div>`;
       }
       recordQuestionResult(card.id, false, card, ctx.unitId);
 
@@ -696,6 +726,20 @@ export function mountTimelineBlitz(stageEl, pools, ctx) {
           <div class="tlb2-fuse-fill" id="tlb2-fuse-fill"></div>
         </div>
 
+        ${
+          eligibleEras.length >= 2
+            ? `<div class="tlb2-era-bar" role="group" aria-label="Filter timeline by Era">
+                 <button type="button" class="tlb2-era-pill ${activeEraId === 'all' ? 'is-active' : ''}" data-tlb-era="all">All Eras</button>
+                 ${eligibleEras
+                   .map(
+                     (era) =>
+                       `<button type="button" class="tlb2-era-pill ${activeEraId === era.id ? 'is-active' : ''}" data-tlb-era="${escHtml(era.id)}">${escHtml(era.code || era.label)}</button>`,
+                   )
+                   .join('')}
+               </div>`
+            : ''
+        }
+
         <div class="tlb2-deck-zone" id="tlb2-deck-zone"></div>
 
         <div class="tlb2-feedback-slot" id="tlb2-feedback-slot" role="status" aria-live="polite">
@@ -737,6 +781,15 @@ export function mountTimelineBlitz(stageEl, pools, ctx) {
     minimapEl = stageEl.querySelector('#tlb2-minimap-pips');
     panLeftBtn = stageEl.querySelector('#tlb2-pan-left');
     panRightBtn = stageEl.querySelector('#tlb2-pan-right');
+
+    stageEl.querySelectorAll('[data-tlb-era]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const nextEra = btn.dataset.tlbEra || 'all';
+        if (nextEra === activeEraId) return;
+        activeEraId = nextEra;
+        startNewGame();
+      });
+    });
 
     stageEl.querySelector('#tlb2-chill-btn')?.addEventListener('click', () => {
       chillMode = !chillMode;

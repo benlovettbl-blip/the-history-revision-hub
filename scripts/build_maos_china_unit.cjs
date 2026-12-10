@@ -623,11 +623,25 @@ const textbooks = [
   { id: 'mc_tb_kt4', title: 'KT4 Era Textbook: Life in Mao’s China (12 Pages)', url: '/pdfs/maos_china/maos_china_textbook_kt4.pdf' },
 ];
 
-const mock_exams = [1, 2, 3, 4].map((kt) => ({
-  id: `maos_china_mock_kt${kt}`,
-  title: `Paper 3 Option 32 • Key Topic ${kt} Timed Mock & Mark Scheme (52m)`,
-  url: `/pdfs/maos_china/maos_china_kt${kt}_mastery_pack.pdf`,
+const mock_exams = [
+  ['maos_china_mock_a', 'Paper 3 Option 32 Mock Paper A: Civil War, Consolidating Rule & Hundred Flowers (1945–57)'],
+  ['maos_china_mock_b', 'Paper 3 Option 32 Mock Paper B: Civil War Victory, Five-Year Plan & Great Leap Forward (1945–65)'],
+  ['maos_china_mock_c', 'Paper 3 Option 32 Mock Paper C: Liu & Deng’s Reforms & Cultural Revolution Turmoil (1962–76)'],
+  ['maos_china_mock_radar', 'Paper 3 Option 32 Radar Mock Paper: Health, Culture & Status of Women (1949–76)'],
+].map(([id, title]) => ({
+  id,
+  title,
+  url: `/units/maos_china/${id}.html`,
+  question_booklet_url: `/units/maos_china/${id}_question_booklet.html`,
+  sources_booklet_url: `/units/maos_china/${id}_sources_booklet.html`,
+  paper_pdf_url: `/pdfs/mocks/maos_china/${id}.pdf`,
   has_mark_scheme: true,
+  mark_scheme_url: `/units/maos_china/${id}_mark_scheme.html`,
+  mark_scheme_pdf_url: `/pdfs/mocks/maos_china/${id}_mark_scheme.pdf`,
+  paper_reference: '1HI0/32 (Paper 3)',
+  total_marks: 52,
+  time_minutes: 80,
+  spag_marks: 4,
 }));
 
 const geographical_locations = [

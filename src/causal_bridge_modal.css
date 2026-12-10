@@ -1,0 +1,931 @@
+/* ==========================================================================
+   Research Lab — "Causal Bridge Lab" Modal
+   Lazy-loaded alongside src/causal_bridge_modal.js
+   Enforces BDA (2023) readability, 390px single-column mobile & IWB Classroom Mode
+   ========================================================================== */
+
+dialog.hh-cbridge-dialog {
+  width: 100vw;
+  max-width: 100vw;
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: #fbf9f4;
+  color: #1e293b;
+  box-shadow: none;
+  overflow: hidden;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+dialog.hh-cbridge-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+dialog.hh-cbridge-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.hh-cbridge-dialog::backdrop {
+  background: rgba(15, 23, 42, 0.68);
+  backdrop-filter: blur(4px);
+}
+
+dialog.hh-cbridge-dialog.is-comfort-spacing {
+  letter-spacing: 0.04em;
+  word-spacing: 0.18em;
+  line-height: 1.72;
+}
+
+/* Header */
+.hh-cb-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 20px;
+  background: linear-gradient(135deg, #0f766e 0%, #0d9488 52%, #1e3a8a 100%);
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+.hh-cbridge-dialog.is-reflective .hh-cb-header {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 65%, #334155 100%);
+  border-bottom: 2px solid #475569;
+}
+
+.hh-cb-header-main {
+  min-width: 0;
+  flex: 1;
+}
+
+.hh-cb-kicker-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.hh-cb-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.hh-cb-meta-pill {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #f1f5f9;
+  background: rgba(15, 23, 42, 0.28);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.hh-cb-title {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 800;
+  line-height: 1.3;
+  color: #ffffff;
+}
+
+.hh-cb-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+}
+
+.hh-cb-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 8px 13px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.hh-cb-icon-btn:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.hh-cb-icon-btn.is-active {
+  background: #ffffff;
+  color: #0f766e;
+  border-color: #ffffff;
+}
+
+.hh-cbridge-dialog.is-reflective .hh-cb-icon-btn.is-active {
+  color: #0f172a;
+}
+
+.hh-cb-close-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  background: rgba(15, 23, 42, 0.26);
+  color: #ffffff;
+  font-size: 1.15rem;
+  cursor: pointer;
+}
+
+.hh-cb-close-btn:hover {
+  background: rgba(15, 23, 42, 0.45);
+}
+
+/* Top Toolbar (Rungs + Era Pills) */
+.hh-cb-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  padding: 10px 20px;
+  background: #f3efe4;
+  border-bottom: 1px solid #e2dccb;
+  flex-shrink: 0;
+}
+
+.hh-cb-toolbar-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.hh-cb-toolbar-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #334155;
+  margin-right: 4px;
+}
+
+.hh-cb-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.hh-cb-pill-btn:hover {
+  border-color: #0f766e;
+  background: #f0fdfa;
+}
+
+.hh-cb-pill-btn.is-active {
+  background: #0f766e;
+  border-color: #0f766e;
+  color: #ffffff;
+}
+
+.hh-cb-pill-btn.is-done {
+  border-color: #0d9488;
+}
+
+/* Body */
+.hh-cb-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 18px 20px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.hh-cb-container {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Reflective Study & IWB Prompts */
+.hh-cb-reflective-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: #eef2f6;
+  border: 1.5px solid #94a3b8;
+  color: #1e293b;
+}
+
+.hh-cb-reflective-banner p {
+  margin: 0;
+  max-width: 68ch;
+  font-size: 0.95rem;
+}
+
+.hh-cb-iwb-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: #fffbeb;
+  border: 2px solid #d97706;
+  color: #1e293b;
+}
+
+.hh-cb-iwb-keys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  font-size: 0.9rem;
+}
+
+.hh-cb-iwb-keys kbd {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  font-family: inherit;
+  font-weight: 800;
+  font-size: 0.85rem;
+}
+
+.hh-cb-think-strip {
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: #fef3c7;
+  border: 2px solid #b45309;
+  color: #1e293b;
+  font-weight: 700;
+}
+
+/* Progress Strip (Calm mastery, zero timers/streaks) */
+.hh-cb-progress-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1.5px solid #dcd5c5;
+}
+
+.hh-cb-progress-text {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.hh-cb-step-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.hh-cb-step-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+}
+
+.hh-cb-step-chip.is-complete {
+  background: #ecfdf5;
+  color: #065f46;
+  border-color: #6ee7b7;
+}
+
+.hh-cb-step-chip.is-current {
+  background: #f0fdfa;
+  color: #0f766e;
+  border-color: #0d9488;
+}
+
+/* Section Card */
+.hh-cb-section {
+  background: #ffffff;
+  border: 1.5px solid #dcd5c5;
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.hh-cb-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.hh-cb-section-title {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.hh-cb-section-sub {
+  margin: 0;
+  max-width: 68ch;
+  color: #334155;
+  font-size: 0.96rem;
+}
+
+/* Step 1: Slots & Movable Cards */
+.hh-cb-sequence-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.hh-cbridge-dialog.is-iwb .hh-cb-sequence-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.hh-cb-slot-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px;
+  border-radius: 12px;
+  border: 2px solid #cbd5e1;
+  background: #fbf9f4;
+}
+
+.hh-cb-slot-card.is-anchor {
+  border-color: #0f766e;
+  background: #f0fdfa;
+}
+
+.hh-cb-slot-card.is-slot-target {
+  border-style: dashed;
+  border-color: #64748b;
+  background: #ffffff;
+}
+
+.hh-cb-slot-card.is-filled {
+  border-style: solid;
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+.hh-cb-slot-card.is-verified {
+  border-style: solid;
+  border-color: #059669;
+  background: #ecfdf5;
+}
+
+.hh-cb-slot-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hh-cb-slot-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.84rem;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  color: #1e293b;
+}
+
+.hh-cb-slot-card.is-anchor .hh-cb-slot-tag {
+  background: #ccfbf1;
+  color: #115e59;
+}
+
+.hh-cb-slot-card.is-verified .hh-cb-slot-tag {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.hh-cb-date-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 8px;
+  background: #1e293b;
+  color: #ffffff;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.hh-cb-ms-title {
+  margin: 0;
+  font-size: 1.04rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.hh-cb-ms-cue {
+  margin: 0;
+  max-width: 66ch;
+  color: #334155;
+  font-size: 0.95rem;
+}
+
+.hh-cb-tray {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+}
+
+.hh-cb-tray-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  border-radius: 12px;
+  border: 2px solid #94a3b8;
+  background: #ffffff;
+}
+
+.hh-cb-tray-card.is-placed {
+  opacity: 0.58;
+  border-style: dashed;
+}
+
+.hh-cb-slot-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+}
+
+/* Primary & Secondary Buttons (>= 44px touch target) */
+.hh-cb-btn-primary,
+.hh-cb-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 9px 16px;
+  border-radius: 10px;
+  font-size: 0.94rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.hh-cb-btn-primary {
+  background: #0f766e;
+  border: 1.5px solid #0f766e;
+  color: #ffffff;
+}
+
+.hh-cb-btn-primary:hover:not(:disabled) {
+  background: #115e59;
+}
+
+.hh-cb-btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.hh-cb-btn-secondary {
+  background: #ffffff;
+  border: 1.5px solid #64748b;
+  color: #0f172a;
+}
+
+.hh-cb-btn-secondary:hover:not(:disabled) {
+  background: #f1f5f9;
+}
+
+/* Key Terms Glossary Chips */
+.hh-cb-terms-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.hh-cb-term-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 36px;
+  padding: 4px 10px;
+  border-radius: 8px;
+  border: 1px solid #94a3b8;
+  background: #fbf9f4;
+  color: #0f172a;
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.hh-cb-term-chip.is-open {
+  background: #0f766e;
+  color: #ffffff;
+  border-color: #0f766e;
+}
+
+.hh-cb-term-popover {
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #f0fdfa;
+  border: 1.5px solid #0d9488;
+  color: #0f172a;
+  font-size: 0.93rem;
+  max-width: 66ch;
+}
+
+/* Inline Claim -> Complicate Diagnostic Box */
+.hh-cb-feedback {
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 2px solid #cbd5e1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hh-cb-feedback.is-ok {
+  background: #ecfdf5;
+  border-color: #059669;
+  color: #064e3b;
+}
+
+.hh-cb-feedback.is-complicate {
+  background: #fffbeb;
+  border-color: #d97706;
+  color: #451a03;
+}
+
+.hh-cb-feedback-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+  font-size: 1rem;
+}
+
+.hh-cb-feedback p {
+  margin: 0;
+  max-width: 68ch;
+  font-size: 0.95rem;
+}
+
+.hh-cb-repair-cue {
+  font-weight: 700;
+}
+
+/* Step 2: Causal Bridges */
+.hh-cb-bridge-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.hh-cb-bridge-card {
+  border: 1.5px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 16px;
+  background: #fbf9f4;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.hh-cb-bridge-endpoints {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.hh-cb-bridge-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #ccfbf1;
+  color: #115e59;
+  font-size: 0.85rem;
+}
+
+.hh-cb-option-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hh-cb-option-btn {
+  text-align: left;
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 2px solid #cbd5e1;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 0.96rem;
+  line-height: 1.5;
+  cursor: pointer;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.hh-cb-option-btn:hover:not(:disabled) {
+  border-color: #0f766e;
+  background: #f0fdfa;
+}
+
+.hh-cb-option-btn.is-selected-wrong {
+  border-color: #d97706;
+  background: #fffbeb;
+}
+
+.hh-cb-option-btn.is-selected-ok {
+  border-color: #059669;
+  background: #ecfdf5;
+}
+
+.hh-cb-option-letter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: #e2e8f0;
+  color: #0f172a;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.hh-cb-verb-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px;
+}
+
+.hh-cb-verb-btn {
+  text-align: left;
+  min-height: 48px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 2px solid #cbd5e1;
+  background: #ffffff;
+  color: #1e293b;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.hh-cb-verb-btn strong {
+  font-size: 0.96rem;
+}
+
+.hh-cb-verb-btn span {
+  font-size: 0.85rem;
+  color: #475569;
+}
+
+.hh-cb-verb-btn.is-selected {
+  border-color: #0f766e;
+  background: #f0fdfa;
+}
+
+/* Synthesis & Model Narrative */
+.hh-cb-synthesis-box {
+  background: #ffffff;
+  border: 2px solid #0f766e;
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.hh-cb-narrative-block {
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: #fbf9f4;
+  border: 1.5px solid #dcd5c5;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hh-cb-narrative-block p {
+  margin: 0;
+  max-width: 68ch;
+  color: #1e293b;
+}
+
+/* Collapsible Visual / Map Evidence Drawer */
+.hh-cb-media-drawer {
+  border: 1.5px solid #cbd5e1;
+  border-radius: 12px;
+  background: #fbf9f4;
+  overflow: hidden;
+}
+
+.hh-cb-media-drawer summary {
+  cursor: pointer;
+  padding: 12px 16px;
+  font-weight: 700;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 44px;
+}
+
+.hh-cb-media-grid {
+  padding: 0 16px 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+.hh-cb-media-card {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hh-cb-media-card img {
+  width: 100%;
+  max-height: 220px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #f8fafc;
+}
+
+.hh-cb-media-card figcaption {
+  font-size: 0.86rem;
+  color: #334155;
+  line-height: 1.45;
+}
+
+/* IWB Classroom Mode Overrides */
+dialog.hh-cbridge-dialog.is-iwb {
+  background: #fbf8f0;
+  font-size: 20px;
+}
+
+dialog.hh-cbridge-dialog.is-iwb .hh-cb-container {
+  max-width: 1400px;
+}
+
+dialog.hh-cbridge-dialog.is-iwb .hh-cb-title {
+  font-size: 1.55rem;
+}
+
+dialog.hh-cbridge-dialog.is-iwb .hh-cb-section-title {
+  font-size: 1.38rem;
+}
+
+dialog.hh-cbridge-dialog.is-iwb .hh-cb-ms-title {
+  font-size: 1.22rem;
+}
+
+dialog.hh-cbridge-dialog.is-iwb .hh-cb-ms-cue,
+dialog.hh-cbridge-dialog.is-iwb .hh-cb-option-btn {
+  font-size: 1.12rem;
+}
+
+/* Dark Mode Parity (except when IWB board mode intentionally enforces cream) */
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) {
+  background: #0f172a;
+  color: #f1f5f9;
+}
+
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-toolbar {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-toolbar-label,
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-section-title,
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-ms-title,
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-progress-text,
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-bridge-endpoints {
+  color: #f8fafc;
+}
+
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-section,
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-progress-strip,
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-tray-card,
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-option-btn,
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-verb-btn,
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-pill-btn,
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-btn-secondary,
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-synthesis-box,
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-media-card {
+  background: #1e293b;
+  border-color: #334155;
+  color: #f1f5f9;
+}
+
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-slot-card,
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-bridge-card,
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-narrative-block,
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-media-drawer {
+  background: #0f172a;
+  border-color: #334155;
+  color: #e2e8f0;
+}
+
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-ms-cue,
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-section-sub,
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-narrative-block p,
+:root[data-theme="space"] dialog.hh-cbridge-dialog:not(.is-iwb) .hh-cb-verb-btn span {
+  color: #cbd5e1;
+}
+
+/* Mobile 390px Ergonomics */
+@media (max-width: 768px) {
+  .hh-cb-header {
+    padding: 12px 14px;
+    flex-direction: column;
+  }
+
+  .hh-cb-header-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .hh-cb-toolbar {
+    padding: 10px 14px;
+  }
+
+  .hh-cb-body {
+    padding: 14px 12px 28px;
+  }
+
+  .hh-cb-section {
+    padding: 14px;
+  }
+
+  .hh-cbridge-dialog.is-iwb .hh-cb-sequence-grid {
+    grid-template-columns: 1fr;
+  }
+}

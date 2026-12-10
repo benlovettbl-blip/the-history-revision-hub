@@ -1310,7 +1310,7 @@
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
               "button_label": "Starters & Connectives",
@@ -2461,7 +2461,7 @@
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "Continuous Prose • 3 Developed Features + Classical Detail • 7 mins",
               "button_label": "Starters & Connectives",
@@ -5284,7 +5284,7 @@
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "Weave Passage A Quotes (Start/Middle/End) + Exact AO1 • Zero Reliability • 12 mins",
               "button_label": "Starters & Connectives",
@@ -5371,7 +5371,7 @@
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "3 Thematic Paragraphs (Passage A + AO1 + AO2 Mini-Judgement) + Verdict • 17 mins",
               "button_label": "Starters & Connectives",
@@ -5450,7 +5450,7 @@
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
               "button_label": "Starters & Connectives",
@@ -7947,7 +7947,7 @@
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 4 mins",
               "button_label": "Starters & Connectives",
@@ -9720,7 +9720,7 @@
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
               "button_label": "Starters & Connectives",
@@ -11023,7 +11023,7 @@
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "3 Thematic Paragraphs (Passage A + AO1 + AO2 Mini-Judgement) + Verdict • 17 mins",
               "button_label": "Starters & Connectives",
@@ -13919,7 +13919,7 @@
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
               "button_label": "Starters & Connectives",
@@ -15092,7 +15092,7 @@
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "Continuous Prose • 3 Developed Features + Classical Detail • 7 mins",
               "button_label": "Starters & Connectives",
@@ -16614,7 +16614,7 @@
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "Weave Passage A Quotes (Start/Middle/End) + Exact AO1 • Zero Reliability • 12 mins",
               "button_label": "Starters & Connectives",
@@ -17194,6 +17194,47 @@
         ]
       },
       "enquiry_question": "Did defeat at Salamis break Xerxes, or did Persepolis prove Persian strength?"
+    }
+  ],
+  "mock_exams": [
+    {
+      "id": "ocr_persian_empire_mock_1_paper",
+      "title": "OCR J198/01 Sec A Mock Paper 1: Cyrus the Great & Near Eastern Expansion (559–530 BC)",
+      "url": "/units/ocr_persian_empire/ocr_persian_empire_mock_1_paper.html",
+      "paper_pdf_url": "/pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_1_paper.pdf",
+      "has_mark_scheme": true,
+      "mark_scheme_url": "/units/ocr_persian_empire/ocr_persian_empire_mock_1_markscheme.html",
+      "mark_scheme_pdf_url": "/pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_1_markscheme.pdf",
+      "paper_reference": "J198/01 Sec A",
+      "total_marks": 65,
+      "time_minutes": 65,
+      "spag_marks": 5
+    },
+    {
+      "id": "ocr_persian_empire_mock_2_paper",
+      "title": "OCR J198/01 Sec A Mock Paper 2: Cambyses II, Bisitun Crisis & Darius’s Rule (530–486 BC)",
+      "url": "/units/ocr_persian_empire/ocr_persian_empire_mock_2_paper.html",
+      "paper_pdf_url": "/pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_2_paper.pdf",
+      "has_mark_scheme": true,
+      "mark_scheme_url": "/units/ocr_persian_empire/ocr_persian_empire_mock_2_markscheme.html",
+      "mark_scheme_pdf_url": "/pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_2_markscheme.pdf",
+      "paper_reference": "J198/01 Sec A",
+      "total_marks": 65,
+      "time_minutes": 65,
+      "spag_marks": 5
+    },
+    {
+      "id": "ocr_persian_empire_mock_3_paper",
+      "title": "OCR J198/01 Sec A Mock Paper 3: Persian Invasions & Clash with Greece (499–465 BC)",
+      "url": "/units/ocr_persian_empire/ocr_persian_empire_mock_3_paper.html",
+      "paper_pdf_url": "/pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_3_paper.pdf",
+      "has_mark_scheme": true,
+      "mark_scheme_url": "/units/ocr_persian_empire/ocr_persian_empire_mock_3_markscheme.html",
+      "mark_scheme_pdf_url": "/pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_3_markscheme.pdf",
+      "paper_reference": "J198/01 Sec A",
+      "total_marks": 65,
+      "time_minutes": 65,
+      "spag_marks": 5
     }
   ]
 }

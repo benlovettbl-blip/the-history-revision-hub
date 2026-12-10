@@ -40,8 +40,8 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
             "verdict": "4/4 marks — Two distinct features, each developed with precise Option B2 historical detail."
           }
         },
-        "pdfUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf"
       }
     ],
     "lesson_2": [
@@ -85,8 +85,8 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf"
       }
     ],
     "lesson_3": [
@@ -130,8 +130,8 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
             "verdict": "Level 4 (16/16) — Sustained criteria-based thesis weighing the stated factor against two counter-factors (0 SPaG on B2)."
           }
         },
-        "pdfUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf"
       }
     ],
     "lesson_4": [
@@ -165,8 +165,8 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
             "verdict": "4/4 marks — Two distinct features, each developed with precise Option B2 historical detail."
           }
         },
-        "pdfUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf"
       }
     ],
     "lesson_5": [
@@ -210,8 +210,8 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf"
       }
     ],
     "lesson_6": [
@@ -255,8 +255,8 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
             "verdict": "Level 4 (16/16) — Sustained criteria-based thesis weighing the stated factor against two counter-factors (0 SPaG on B2)."
           }
         },
-        "pdfUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf"
       }
     ],
     "lesson_7": [
@@ -290,8 +290,8 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
             "verdict": "4/4 marks — Two distinct features, each developed with precise Option B2 historical detail."
           }
         },
-        "pdfUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf"
       }
     ],
     "lesson_8": [
@@ -335,8 +335,8 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
             "verdict": "Level 4 (16/16) — Sustained criteria-based thesis weighing the stated factor against two counter-factors (0 SPaG on B2)."
           }
         },
-        "pdfUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf"
       }
     ],
     "lesson_9": [
@@ -380,8 +380,8 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf"
       }
     ],
     "lesson_10": [
@@ -415,8 +415,8 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
             "verdict": "4/4 marks — Two distinct features, each developed with precise Option B2 historical detail."
           }
         },
-        "pdfUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf"
       }
     ],
     "lesson_11": [
@@ -460,8 +460,8 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf"
       }
     ],
     "lesson_12": [
@@ -495,8 +495,8 @@ export const MOCK_BANK_RICHARD_AND_JOHN = {
             "verdict": "4/4 marks — Two distinct features, each developed with precise Option B2 historical detail."
           }
         },
-        "pdfUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/richard_and_john_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf"
       }
     ]
   }

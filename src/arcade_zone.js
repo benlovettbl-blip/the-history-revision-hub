@@ -50,6 +50,39 @@ import {
   bindLabFeedbackContainer,
 } from './engine/lab_feedback_widget.js';
 
+const arcadeTimelineCache = new Map();
+const ARCADE_TIMELINE_ALIASES = {
+  gcse_middle_east_1945_1995: 'cme_new',
+  gcse_usa_1954_1975: 'usa',
+  gcse_usa: 'usa',
+  early_elizabethan_england: 'eee',
+  gcse_eee: 'eee',
+  weimar: 'weimar_nazi_germany',
+  russia: 'russia_soviet_union',
+  china: 'maos_china',
+  mao: 'maos_china',
+};
+
+async function loadCuratedTimelineForArcade(unitId) {
+  const resolved = ARCADE_TIMELINE_ALIASES[unitId] || unitId;
+  if (!resolved) return null;
+  if (arcadeTimelineCache.has(resolved)) return arcadeTimelineCache.get(resolved);
+  try {
+    const res = await fetch(`/data/timelines/${encodeURIComponent(resolved)}.json`);
+    if (!res.ok) {
+      arcadeTimelineCache.set(resolved, null);
+      return null;
+    }
+    const json = await res.json();
+    if (json && Array.isArray(json.milestones)) {
+      arcadeTimelineCache.set(resolved, json);
+      return json;
+    }
+  } catch (_) {}
+  arcadeTimelineCache.set(resolved, null);
+  return null;
+}
+
 function escHtml(str) {
   return String(str ?? '')
     .replace(/&/g, '&amp;')
@@ -537,6 +570,9 @@ export async function renderArcadeView(options = {}) {
     }
   }
 
+  const curatedTimeline = await loadCuratedTimelineForArcade(unitId);
+  if (myToken !== arcadeRenderToken || !container.isConnected) return;
+
   const urlParams =
     typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
   const isKs2Context =
@@ -663,7 +699,7 @@ export async function renderArcadeView(options = {}) {
       }
     }
 
-    const pools = buildArcadePools(unitData, unitId, currentScope);
+    const pools = buildArcadePools(unitData, unitId, currentScope, { curatedTimeline });
     const totalUnitPts = getUnitArcadeTotalScore(unitId);
     const telemetry = getUnitHubTelemetry(unitId, pools);
     const activeGameDef = ALL_MOUNTABLE_GAMES.find((g) => g.id === currentGameId) || null;

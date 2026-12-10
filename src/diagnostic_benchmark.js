@@ -1390,8 +1390,10 @@ window.injectMissedQuestionsToLeitner = function () {
       }
       return;
     }
-    // Open the unit's mastery pack flashcards with Box 1 filter
-    const flashcardUrl = `/units/${unitId}/mastery_pack_${targetWb}.html#practice-mode&box=1`;
-    window.open(flashcardUrl, '_blank');
+    if (typeof window.switchView === 'function') {
+      window.switchView('interactive', unitId);
+    } else {
+      window.location.href = `/?view=interactive&unit=${encodeURIComponent(unitId)}`;
+    }
   }, 700);
 };

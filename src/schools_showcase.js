@@ -74,7 +74,7 @@ export function renderSchoolsShowcase() {
           Complete Digital &amp; Reprographic History Curriculum — Ready to Teach Tomorrow
         </h1>
         <p style="font-size: 1.02rem; line-height: 1.65; color: #cbd5e1; max-width: 840px; margin: 0 0 18px;">
-          <strong>${totalCourses} complete courses</strong> across <strong>Key Stage 2 (Primary)</strong>, <strong>Key Stage 3</strong>, and <strong>GCSE (Edexcel 1HI0, AQA 8145 &amp; OCR Ancient History J198)</strong>—combining free zero-login pupil revision and studio-voiced lessons with print-room-ready 2-page Lesson Sheets, Classroom Textbooks, Pupil Workbooks, Retrieval Companions, and Mastery Exam Packs.
+          <strong>${totalCourses} complete courses</strong> across <strong>Key Stage 2 (Primary)</strong>, <strong>Key Stage 3</strong>, and <strong>GCSE (Edexcel 1HI0, AQA 8145 &amp; OCR Ancient History J198)</strong>—combining free zero-login pupil revision and studio-voiced lessons with print-room-ready 2-page Lesson Sheets, Classroom Textbooks, Pupil Workbooks, Retrieval Companions, and Timed Mock Exam Papers with Mark Schemes.
         </p>
 
         <!-- Compact Verified Proof Strip -->
@@ -276,16 +276,16 @@ export function renderSchoolsShowcase() {
 
           <div style="padding: 16px; border-radius: 12px; background: var(--bg-app, #f8fafc); border: 1px solid var(--border-glass, rgba(12, 35, 64, 0.12)); display: flex; flex-direction: column; justify-content: space-between; gap: 12px;">
             <div>
-              <div style="font-size: 0.74rem; font-weight: 800; color: #d97706; text-transform: uppercase; margin-bottom: 4px;">4. Mastery Exam Pack</div>
-              <h3 style="font-size: 1rem; font-weight: 800; margin: 0 0 6px; color: var(--text-main, #0c2340);">Timed Practice &amp; Mark Ladders</h3>
+              <div style="font-size: 0.74rem; font-weight: 800; color: #d97706; text-transform: uppercase; margin-bottom: 4px;">4. Mock Papers &amp; Mark Schemes</div>
+              <h3 style="font-size: 1rem; font-weight: 800; margin: 0 0 6px; color: var(--text-main, #0c2340);">Timed Exam Papers &amp; Mark Ladders</h3>
               <p style="font-size: 0.85rem; line-height: 1.55; margin: 0; color: var(--text-muted, #475569);">
-                Original Hub exam-style papers, 3-level model answers, 2-lesson teacher delivery sequences, and classroom Discussion Questions.
+                Unseen A4 exam-hall papers, loose Source Booklets, separate Teacher Mark Schemes, and Grade 9 WAGOLLs across Edexcel, AQA &amp; OCR.
               </p>
             </div>
             <div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 0.8rem; font-weight: 700;">
-              <a href="/pdfs/cme_new_mastery_pack_FULL.pdf" target="_blank" rel="noopener" style="color: #d97706; text-decoration: underline;">Middle East Pack (PDF)</a>
+              <a href="/pdfs/mocks/cme_new/cme_mock_a.pdf" target="_blank" rel="noopener" style="color: #d97706; text-decoration: underline;">Middle East Mock (PDF)</a>
               <span style="opacity: 0.45;">&bull;</span>
-              <a href="/pdfs/eee_mastery_pack_FULL.pdf" target="_blank" rel="noopener" style="color: #d97706; text-decoration: underline;">Elizabeth Pack (PDF)</a>
+              <a href="/pdfs/mocks/eee/eee_mock_b.pdf" target="_blank" rel="noopener" style="color: #d97706; text-decoration: underline;">Elizabeth Mock (PDF)</a>
             </div>
           </div>
         </div>

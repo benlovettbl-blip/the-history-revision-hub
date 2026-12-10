@@ -448,7 +448,6 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
   const hasExamHub = Boolean(
     !isKs2 &&
       (cfg.stage === 'gcse' ||
-        cfg.masteryExamPack ||
         (Array.isArray(unitData?.mock_exams) && unitData.mock_exams.length > 0)),
   );
 

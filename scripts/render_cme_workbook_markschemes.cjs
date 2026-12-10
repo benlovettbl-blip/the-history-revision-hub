@@ -307,6 +307,9 @@ function wrapMarkSchemeHtml(docTitle, innerBodyHtml, backHref = '/?unit=cme_new&
     <button class="print-btn" onclick="window.print()">🖨️ Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   ${innerBodyHtml}
+  <footer style="max-width: 900px; margin: 20px auto 0 auto; padding-top: 10px; border-top: 1px solid #cbd5e1; text-align: center; font-size: 0.72rem; color: #475569;">
+    <strong>The History Revision Hub</strong> &bull; Independent Practice Material &bull; Not endorsed by Pearson Education Ltd.
+  </footer>
 </body>
 </html>`;
 }
@@ -388,6 +391,9 @@ function buildStandaloneMiniMockQpHtml(booklet) {
       <div>Target / Missing Spec Detail to Add (EBI): ____________________________________________________</div>
     </div>
   </div>
+  <footer style="max-width: 820px; margin: 16px auto 0 auto; padding-top: 10px; border-top: 1px solid #cbd5e1; text-align: center; font-size: 0.72rem; color: #475569;">
+    <strong>The History Revision Hub</strong> &bull; Independent Practice Material &bull; Not endorsed by Pearson Education Ltd.
+  </footer>
 </body>
 </html>`;
 }

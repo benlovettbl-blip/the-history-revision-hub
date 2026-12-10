@@ -39,8 +39,8 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
             "verdict": "4/4 marks — Two distinct points, each backed by precise historical knowledge."
           }
         },
-        "pdfUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf"
       }
     ],
     "aqa_america_opportunity_l02": [
@@ -82,8 +82,8 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
             "verdict": "Level 4 (8/8) — Nuanced, complex analysis showing contrasting impacts across social groups and changing time periods."
           }
         },
-        "pdfUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf"
       }
     ],
     "aqa_america_opportunity_l03": [
@@ -118,8 +118,8 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
             "verdict": "4/4 marks — Two distinct points, each backed by precise historical knowledge."
           }
         },
-        "pdfUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf"
       }
     ],
     "aqa_america_opportunity_l04": [
@@ -161,8 +161,8 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
             "verdict": "Level 4 (8/8) — Nuanced, complex analysis showing contrasting impacts across social groups and changing time periods."
           }
         },
-        "pdfUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf"
       }
     ],
     "aqa_america_opportunity_l05": [
@@ -197,8 +197,8 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
             "verdict": "4/4 marks — Two distinct points, each backed by precise historical knowledge."
           }
         },
-        "pdfUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf"
       }
     ],
     "aqa_america_opportunity_l06": [
@@ -240,8 +240,8 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
             "verdict": "Level 4 (8/8) — Nuanced, complex analysis showing contrasting impacts across social groups and changing time periods."
           }
         },
-        "pdfUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf"
       }
     ],
     "aqa_america_opportunity_l07": [
@@ -276,8 +276,8 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
             "verdict": "4/4 marks — Two distinct points, each backed by precise historical knowledge."
           }
         },
-        "pdfUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf"
       }
     ],
     "aqa_america_opportunity_l08": [
@@ -322,8 +322,8 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
             "verdict": "Level 4 (12/12) — Deep analysis of both printed bullets, explicit causal linkage, and decisive final verdict (0 SPaG)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf"
       }
     ],
     "aqa_america_opportunity_l09": [
@@ -358,8 +358,8 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
             "verdict": "4/4 marks — Two distinct points, each backed by precise historical knowledge."
           }
         },
-        "pdfUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf"
       }
     ],
     "aqa_america_opportunity_l10": [
@@ -401,8 +401,8 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
             "verdict": "Level 4 (8/8) — Nuanced, complex analysis showing contrasting impacts across social groups and changing time periods."
           }
         },
-        "pdfUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf"
       }
     ],
     "aqa_america_opportunity_l11": [
@@ -437,8 +437,8 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
             "verdict": "4/4 marks — Two distinct points, each backed by precise historical knowledge."
           }
         },
-        "pdfUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf"
       }
     ],
     "aqa_america_opportunity_l12": [
@@ -483,8 +483,8 @@ export const MOCK_BANK_AQA_AMERICA_OPPORTUNITY = {
             "verdict": "Level 4 (12/12) — Deep analysis of both printed bullets, explicit causal linkage, and decisive final verdict (0 SPaG)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf"
       }
     ]
   }

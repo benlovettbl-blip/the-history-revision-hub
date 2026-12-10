@@ -89,7 +89,6 @@ async function verifyPdfs() {
     { rel: 'public/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_markscheme.pdf', min: 3 },
     { rel: 'public/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_2_markscheme.pdf', min: 3 },
     { rel: 'public/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_3_markscheme.pdf', min: 3 },
-    { rel: 'public/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf', min: 45 },
     { rel: 'public/pdfs/aqa_america_opportunity_scheme_of_work.pdf', exact: 13 },
     { rel: 'public/pdfs/aqa_america_opportunity/aqa_america_opportunity_source_bibliography.pdf', min: 5 },
   ];

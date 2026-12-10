@@ -6,9 +6,9 @@ export const MOCK_BANK_MAOS_CHINA = {
       "lesson_1": [
           {
               "id": "maos_china_lesson_1_q1",
-              "mockId": "maos_china_mock_kt1",
+              "mockId": "maos_china_mock_a",
               "qCode": "1",
-              "mockTitle": "Mao's China Mock Paper 1 (Civil War & Control, 1945–57)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper A: Civil War, Consolidating Rule & Hundred Flowers (1945–57)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Inference",
               "marks": 4,
@@ -40,14 +40,14 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 2 (4/4) — Two distinct inferences clearly supported by visual details from Source A."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf"
           },
           {
               "id": "maos_china_lesson_1_q2",
-              "mockId": "maos_china_mock_kt1",
+              "mockId": "maos_china_mock_a",
               "qCode": "2",
-              "mockTitle": "Mao's China Mock Paper 1 (Civil War & Control, 1945–57)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper A: Civil War, Consolidating Rule & Hundred Flowers (1945–57)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "12-Mark Causation",
               "marks": 12,
@@ -82,23 +82,23 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 4 (12/12) — Three developed PEEL paragraphs with precise factual detail and explicit wrap-up links."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf"
           }
       ],
       "lesson_2": [
           {
               "id": "maos_china_lesson_2_q1",
-              "mockId": "maos_china_mock_kt1",
+              "mockId": "maos_china_mock_a",
               "qCode": "1",
-              "mockTitle": "Mao's China Mock Paper 1 (Civil War & Control, 1945–57)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper A: Civil War, Consolidating Rule & Hundred Flowers (1945–57)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Inference",
               "marks": 4,
               "targetMins": 5,
               "questionText": "Give two things you can infer from Source A about how the CCP presented its system of government in 1954.",
               "stimulus": [],
-              "sourceExtract": "<div><strong>The 1954 PRC Constitution Drafting Committee Group Photograph (Beijing, 1954)</strong><br><img src=\"/images/maos_china/l02_s1_constitution_1954_draft.jpg\" alt=\"Large formal group of men and women delegates on the 1954 PRC Constitution drafting seminar panel\" style=\"max-width:100%;height:auto;margin:6px 0;\"><br><div>Group 8 of the 1954 Constitution drafting discussions in Beijing (Public Domain).</div></div>",
+              "sourceExtract": "<div><strong>The 1954 PRC Constitution Drafting Committee Group Photograph (Beijing, 1954)</strong><br><img src=\"/images/maos_china/l02_s1_constitution_1954_draft.jpg\" alt=\"Group of twenty-eight women delegates, including Soong Ching-ling at front centre, beneath a 1954 Constitution drafting banner\" style=\"max-width:100%;height:auto;margin:6px 0;\"><br><div>Group 8 of the 1954 Constitution drafting discussions in Beijing (Public Domain).</div></div>",
               "modelAnswer": "<p>First, I can infer that the CCP wanted the new 1954 Constitution to appear widely consulted rather than imposed by one ruler. This is shown in Source A by a large mixed assembly of older scholars, women, and younger cadres seated together at a formal seminar.</p><p>Second, I can infer that leaders treated the drafting process as a serious public showcase. This is shown by the formal posed photograph beneath an official commemorative banner.</p>",
               "model_tiers": {
                   "tier_1m": {
@@ -123,14 +123,14 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 2 (4/4) — Two distinct, supported inferences drawn cleanly from Source A."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf"
           },
           {
               "id": "maos_china_lesson_2_q2",
-              "mockId": "maos_china_mock_kt1",
+              "mockId": "maos_china_mock_a",
               "qCode": "2",
-              "mockTitle": "Mao's China Mock Paper 1 (Civil War & Control, 1945–57)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper A: Civil War, Consolidating Rule & Hundred Flowers (1945–57)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "12-Mark Causation",
               "marks": 12,
@@ -165,16 +165,16 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 4 (12/12) — Rich 3-aspect explanation with exact factual precision and unmistakable PEEL bookends."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf"
           }
       ],
       "lesson_3": [
           {
               "id": "maos_china_lesson_3_q1",
-              "mockId": "maos_china_mock_kt1",
+              "mockId": "maos_china_mock_a",
               "qCode": "1",
-              "mockTitle": "Mao's China Mock Paper 1 (Civil War & Control, 1945–57)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper A: Civil War, Consolidating Rule & Hundred Flowers (1945–57)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Inference",
               "marks": 4,
@@ -206,14 +206,14 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 2 (4/4) — Two distinct, supported inferences drawn cleanly from Source A."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf"
           },
           {
               "id": "maos_china_lesson_3_q2",
-              "mockId": "maos_china_mock_kt1",
+              "mockId": "maos_china_mock_a",
               "qCode": "2",
-              "mockTitle": "Mao's China Mock Paper 1 (Civil War & Control, 1945–57)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper A: Civil War, Consolidating Rule & Hundred Flowers (1945–57)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "12-Mark Causation",
               "marks": 12,
@@ -248,16 +248,16 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 4 (12/12) — Three crisp, evidence-rich PEEL paragraphs with explicit causal wrap-ups."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf"
           }
       ],
       "lesson_4": [
           {
               "id": "maos_china_lesson_4_q1",
-              "mockId": "maos_china_mock_kt1",
+              "mockId": "maos_china_mock_a",
               "qCode": "1",
-              "mockTitle": "Mao's China Mock Paper 1 (Civil War & Control, 1945–57)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper A: Civil War, Consolidating Rule & Hundred Flowers (1945–57)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Inference",
               "marks": 4,
@@ -289,14 +289,14 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 2 (4/4) — Two distinct, supported inferences drawn cleanly from Source A."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf"
           },
           {
               "id": "maos_china_lesson_4_q2",
-              "mockId": "maos_china_mock_kt1",
+              "mockId": "maos_china_mock_a",
               "qCode": "2",
-              "mockTitle": "Mao's China Mock Paper 1 (Civil War & Control, 1945–57)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper A: Civil War, Consolidating Rule & Hundred Flowers (1945–57)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "12-Mark Causation",
               "marks": 12,
@@ -331,14 +331,14 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 4 (12/12) — Developed 3-aspect causal analysis with exact evidence and clear PEEL bookends."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf"
           },
           {
-              "id": "maos_china_mock_kt1_q3a",
-              "mockId": "maos_china_mock_kt1",
+              "id": "maos_china_mock_a_q3a",
+              "mockId": "maos_china_mock_a",
               "qCode": "3(a)",
-              "mockTitle": "Mao's China Mock Paper 1 (Civil War & Control, 1945–57)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper A: Civil War, Consolidating Rule & Hundred Flowers (1945–57)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "8-Mark Source Utility",
               "marks": 8,
@@ -347,14 +347,14 @@ export const MOCK_BANK_MAOS_CHINA = {
               "stimulus": [],
               "sourceExtract": "<div><strong>Interpretation 1:</strong> From an account by historian Odd Arne Westad, Decisive Encounters (2003)<br>\"“The Chinese Communist Party triumphed between 1945 and 1949 primarily because the Guomindang destroyed itself politically and economically. Chiang Kai-shek printed paper money to pay army bills, unleashing hyperinflation that wiped out urban savings and turned workers, students, and merchants against Nationalist rule. Corrupt officials hoarded food and American weapons while rigid defensive orders trapped entire Guomindang armies in Manchuria.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Interpretation 2:</strong> From an account by historian Jonathan Spence, The Search for Modern China (1990)<br>\"“CCP victory rested above all on Mao’s flexible strategy and the military transformation of the People’s Liberation Army. Rather than fighting losing positional battles in 1946, Mao traded northern towns for peasant loyalty through land redistribution. Commanders like Lin Biao forged guerrilla bands into modern armies capable of winning the decisive 1948–49 Manchurian and Huaihai campaigns with disciplined troops who respected villagers.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source B (A photograph of People’s Liberation Army troops entering Nanjing Road, Shanghai (May 1949)):</strong> From a contemporary photograph taken in May 1949 showing disciplined People’s Liberation Army soldiers marching peacefully down Nanjing Road in Shanghai after Guomindang forces retreated.<br><img src=\"/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg\" alt=\"A photograph of People’s Liberation Army troops entering Nanjing Road, Shanghai (May 1949)\" style=\"max-width:100%;height:auto;margin:6px 0;\">Columns of People’s Liberation Army soldiers march cleanly past Shanghai shopfronts without looting or seizing civilian property. Under strict CCP military rules—known as the Eight Points for Attention—troops slept on pavements outside private homes, reassuring angry townspeople who had endured soaring Guomindang inflation and police brutality.</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source C (From a diary entry by an American observer in Shanghai during hyperinflation (December 1948)):</strong> From the published eyewitness diary of an American resident in Nationalist-held Shanghai in late 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.<br>“Housewives run down the street clutching sacks of paper Gold Yuan notes because rice prices double between breakfast and dusk. Shopkeepers hide goods behind shuttered doors while Guomindang secret police arrest striking tram drivers and beat university students who dare march for peace. Even middle-class merchants whisper that Chiang Kai-shek’s regime is rotten beyond repair.”</div>",
               "modelAnswer": "Source B is very useful because it captures disciplined People’s Liberation Army troops marching calmly along Nanjing Road in Shanghai in May 1949 without looting shops. As a contemporary street photograph taken right after the city changed hands, it gives direct physical evidence of Mao’s strict discipline rules, though official photographers naturally selected orderly streets to publicise CCP restraint. Context confirms this contrast with Nationalist troops won crucial neutrality from Shanghai’s exhausted civilians.\n\nSource C is equally valuable as an eyewitness December 1948 diary written inside Shanghai before Communist troops arrived. Its candid account of housewives rushing with sacks of collapsing paper money and Nationalist police beating students vividly illustrates the unrest in the towns and cities that crippled Chiang Kai-shek. Because a private foreign diary was written immediately rather than for CCP propaganda, it offers credible proof of hyperinflation, even if one urban observer saw little of rural campaigns in Manchuria and Huaihai.",
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf"
           },
           {
-              "id": "maos_china_mock_kt1_q3b",
-              "mockId": "maos_china_mock_kt1",
+              "id": "maos_china_mock_a_q3b",
+              "mockId": "maos_china_mock_a",
               "qCode": "3(b)",
-              "mockTitle": "Mao's China Mock Paper 1 (Civil War & Control, 1945–57)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper A: Civil War, Consolidating Rule & Hundred Flowers (1945–57)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Historical Interpretation",
               "marks": 4,
@@ -363,14 +363,14 @@ export const MOCK_BANK_MAOS_CHINA = {
               "stimulus": [],
               "sourceExtract": "<div><strong>Interpretation 1:</strong> From an account by historian Odd Arne Westad, Decisive Encounters (2003)<br>\"“The Chinese Communist Party triumphed between 1945 and 1949 primarily because the Guomindang destroyed itself politically and economically. Chiang Kai-shek printed paper money to pay army bills, unleashing hyperinflation that wiped out urban savings and turned workers, students, and merchants against Nationalist rule. Corrupt officials hoarded food and American weapons while rigid defensive orders trapped entire Guomindang armies in Manchuria.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Interpretation 2:</strong> From an account by historian Jonathan Spence, The Search for Modern China (1990)<br>\"“CCP victory rested above all on Mao’s flexible strategy and the military transformation of the People’s Liberation Army. Rather than fighting losing positional battles in 1946, Mao traded northern towns for peasant loyalty through land redistribution. Commanders like Lin Biao forged guerrilla bands into modern armies capable of winning the decisive 1948–49 Manchurian and Huaihai campaigns with disciplined troops who respected villagers.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source B (A photograph of People’s Liberation Army troops entering Nanjing Road, Shanghai (May 1949)):</strong> From a contemporary photograph taken in May 1949 showing disciplined People’s Liberation Army soldiers marching peacefully down Nanjing Road in Shanghai after Guomindang forces retreated.<br><img src=\"/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg\" alt=\"A photograph of People’s Liberation Army troops entering Nanjing Road, Shanghai (May 1949)\" style=\"max-width:100%;height:auto;margin:6px 0;\">Columns of People’s Liberation Army soldiers march cleanly past Shanghai shopfronts without looting or seizing civilian property. Under strict CCP military rules—known as the Eight Points for Attention—troops slept on pavements outside private homes, reassuring angry townspeople who had endured soaring Guomindang inflation and police brutality.</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source C (From a diary entry by an American observer in Shanghai during hyperinflation (December 1948)):</strong> From the published eyewitness diary of an American resident in Nationalist-held Shanghai in late 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.<br>“Housewives run down the street clutching sacks of paper Gold Yuan notes because rice prices double between breakfast and dusk. Shopkeepers hide goods behind shuttered doors while Guomindang secret police arrest striking tram drivers and beat university students who dare march for peace. Even middle-class merchants whisper that Chiang Kai-shek’s regime is rotten beyond repair.”</div>",
               "modelAnswer": "The main difference between the interpretations is whether Communist victory resulted chiefly from Guomindang collapse or from Mao’s own leadership and military transformation. Interpretation 1 blames Nationalist self-destruction—hyperinflation wiping out savings and corrupt officials alienating cities. Conversely, Interpretation 2 stresses CCP strengths: Mao trading towns for peasant support and commanders like Lin Biao building a disciplined People’s Liberation Army.",
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf"
           },
           {
-              "id": "maos_china_mock_kt1_q3c",
-              "mockId": "maos_china_mock_kt1",
+              "id": "maos_china_mock_a_q3c",
+              "mockId": "maos_china_mock_a",
               "qCode": "3(c)",
-              "mockTitle": "Mao's China Mock Paper 1 (Civil War & Control, 1945–57)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper A: Civil War, Consolidating Rule & Hundred Flowers (1945–57)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Historical Interpretation",
               "marks": 4,
@@ -379,14 +379,14 @@ export const MOCK_BANK_MAOS_CHINA = {
               "stimulus": [],
               "sourceExtract": "<div><strong>Interpretation 1:</strong> From an account by historian Odd Arne Westad, Decisive Encounters (2003)<br>\"“The Chinese Communist Party triumphed between 1945 and 1949 primarily because the Guomindang destroyed itself politically and economically. Chiang Kai-shek printed paper money to pay army bills, unleashing hyperinflation that wiped out urban savings and turned workers, students, and merchants against Nationalist rule. Corrupt officials hoarded food and American weapons while rigid defensive orders trapped entire Guomindang armies in Manchuria.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Interpretation 2:</strong> From an account by historian Jonathan Spence, The Search for Modern China (1990)<br>\"“CCP victory rested above all on Mao’s flexible strategy and the military transformation of the People’s Liberation Army. Rather than fighting losing positional battles in 1946, Mao traded northern towns for peasant loyalty through land redistribution. Commanders like Lin Biao forged guerrilla bands into modern armies capable of winning the decisive 1948–49 Manchurian and Huaihai campaigns with disciplined troops who respected villagers.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source B (A photograph of People’s Liberation Army troops entering Nanjing Road, Shanghai (May 1949)):</strong> From a contemporary photograph taken in May 1949 showing disciplined People’s Liberation Army soldiers marching peacefully down Nanjing Road in Shanghai after Guomindang forces retreated.<br><img src=\"/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg\" alt=\"A photograph of People’s Liberation Army troops entering Nanjing Road, Shanghai (May 1949)\" style=\"max-width:100%;height:auto;margin:6px 0;\">Columns of People’s Liberation Army soldiers march cleanly past Shanghai shopfronts without looting or seizing civilian property. Under strict CCP military rules—known as the Eight Points for Attention—troops slept on pavements outside private homes, reassuring angry townspeople who had endured soaring Guomindang inflation and police brutality.</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source C (From a diary entry by an American observer in Shanghai during hyperinflation (December 1948)):</strong> From the published eyewitness diary of an American resident in Nationalist-held Shanghai in late 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.<br>“Housewives run down the street clutching sacks of paper Gold Yuan notes because rice prices double between breakfast and dusk. Shopkeepers hide goods behind shuttered doors while Guomindang secret police arrest striking tram drivers and beat university students who dare march for peace. Even middle-class merchants whisper that Chiang Kai-shek’s regime is rotten beyond repair.”</div>",
               "modelAnswer": "The interpretations differ because the two historians gave greater weight to different aspects of the Civil War evidence. Interpretation 1 concentrates on conditions inside Guomindang-held towns and cities—matching Source C’s eyewitness account of runaway paper money and student arrests destroying Nationalist legitimacy. Interpretation 2 instead highlights Communist organisation and army behaviour—matching Source B’s evidence of disciplined People’s Liberation Army soldiers reassuring Shanghai residents.",
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf"
           },
           {
-              "id": "maos_china_mock_kt1_q3d",
-              "mockId": "maos_china_mock_kt1",
+              "id": "maos_china_mock_a_q3d",
+              "mockId": "maos_china_mock_a",
               "qCode": "3(d)",
-              "mockTitle": "Mao's China Mock Paper 1 (Civil War & Control, 1945–57)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper A: Civil War, Consolidating Rule & Hundred Flowers (1945–57)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "16+4 Mark Historical Interpretation",
               "marks": 16,
@@ -396,16 +396,16 @@ export const MOCK_BANK_MAOS_CHINA = {
               "stimulus": [],
               "sourceExtract": "<div><strong>Interpretation 1:</strong> From an account by historian Odd Arne Westad, Decisive Encounters (2003)<br>\"“The Chinese Communist Party triumphed between 1945 and 1949 primarily because the Guomindang destroyed itself politically and economically. Chiang Kai-shek printed paper money to pay army bills, unleashing hyperinflation that wiped out urban savings and turned workers, students, and merchants against Nationalist rule. Corrupt officials hoarded food and American weapons while rigid defensive orders trapped entire Guomindang armies in Manchuria.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Interpretation 2:</strong> From an account by historian Jonathan Spence, The Search for Modern China (1990)<br>\"“CCP victory rested above all on Mao’s flexible strategy and the military transformation of the People’s Liberation Army. Rather than fighting losing positional battles in 1946, Mao traded northern towns for peasant loyalty through land redistribution. Commanders like Lin Biao forged guerrilla bands into modern armies capable of winning the decisive 1948–49 Manchurian and Huaihai campaigns with disciplined troops who respected villagers.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source B (A photograph of People’s Liberation Army troops entering Nanjing Road, Shanghai (May 1949)):</strong> From a contemporary photograph taken in May 1949 showing disciplined People’s Liberation Army soldiers marching peacefully down Nanjing Road in Shanghai after Guomindang forces retreated.<br><img src=\"/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg\" alt=\"A photograph of People’s Liberation Army troops entering Nanjing Road, Shanghai (May 1949)\" style=\"max-width:100%;height:auto;margin:6px 0;\">Columns of People’s Liberation Army soldiers march cleanly past Shanghai shopfronts without looting or seizing civilian property. Under strict CCP military rules—known as the Eight Points for Attention—troops slept on pavements outside private homes, reassuring angry townspeople who had endured soaring Guomindang inflation and police brutality.</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source C (From a diary entry by an American observer in Shanghai during hyperinflation (December 1948)):</strong> From the published eyewitness diary of an American resident in Nationalist-held Shanghai in late 1948, describing urban economic collapse and Guomindang repression before the city fell to Mao’s forces.<br>“Housewives run down the street clutching sacks of paper Gold Yuan notes because rice prices double between breakfast and dusk. Shopkeepers hide goods behind shuttered doors while Guomindang secret police arrest striking tram drivers and beat university students who dare march for peace. Even middle-class merchants whisper that Chiang Kai-shek’s regime is rotten beyond repair.”</div>",
               "modelAnswer": "Interpretation 2 offers a convincing explanation because Communist victory required turning early numerical inferiority into decisive battlefield superiority. In 1946, Chiang Kai-shek’s Guomindang held roughly three times as many soldiers, major cities, and American equipment. Jonathan Spence conveys the skill of Mao’s response through decisive verbs like “traded” and “forged,” emphasising adaptability. Mao abandoned exposed towns such as Yan’an in 1947 to avoid crushing pitched battles and used land reform across liberated northern villages to recruit millions of motivated peasants and stretcher-bearers. Under generals Lin Biao and Zhu De, the People’s Liberation Army shifted smoothly from guerrilla raids to massive conventional victories in the 1948–49 Liaoshen and Huaihai campaigns, capturing intact US-made artillery and winning urban trust through strict discipline.\n\nHowever, Interpretation 1 reveals why Mao’s campaigns succeeded so rapidly once fighting escalated: the Guomindang undermined itself from within. Odd Arne Westad’s sharp language—“destroyed itself” and “rotten” urban rule—highlights economic and political failure rather than Communist brilliance. To fund a vast army without taxing wealthy landlords, Chiang Kai-shek printed paper currency recklessly, driving prices up thousands of times and ruining middle-class savers. Forced conscription dragged starving peasants away with ropes, leading Nationalist divisions to desert or surrender wholesale during Huaihai. Meanwhile, brutal crackdowns on student peace marches and striking factory workers created widespread unrest in the towns and cities, leaving Nationalist commanders isolated even before PLA columns arrived.\n\nOverall, I mostly agree with Interpretation 2, though with an important qualification. Guomindang corruption and hyperinflation created the deep social anger that emptied Chiang’s support across towns and villages, making Nationalist collapse likely. Yet without Mao’s patient rural strategy, mass mobilisation, and the PLA’s disciplined transition to conventional warfare in 1948, civil war could easily have dragged on into partition or stalemate rather than sweeping Communist victory in October 1949.",
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf"
           }
       ],
       "lesson_5": [
           {
               "id": "maos_china_lesson_5_q1",
-              "mockId": "maos_china_mock_kt2",
+              "mockId": "maos_china_mock_b",
               "qCode": "1",
-              "mockTitle": "Mao's China Mock Paper 2 (Economic Policy & Famine, 1949–65)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper B: Civil War Victory, Five-Year Plan & Great Leap Forward (1945–65)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Inference",
               "marks": 4,
@@ -437,14 +437,14 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 2 (4/4) — Two distinct, clearly supported inferences drawn from Source C."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf"
           },
           {
               "id": "maos_china_lesson_5_q2",
-              "mockId": "maos_china_mock_kt2",
+              "mockId": "maos_china_mock_b",
               "qCode": "2",
-              "mockTitle": "Mao's China Mock Paper 2 (Economic Policy & Famine, 1949–65)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper B: Civil War Victory, Five-Year Plan & Great Leap Forward (1945–65)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "12-Mark Causation",
               "marks": 12,
@@ -479,16 +479,16 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 4 (12/12) — Three sharp, evidence-packed PEEL paragraphs with unmistakable causal wrap-ups."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf"
           }
       ],
       "lesson_6": [
           {
               "id": "maos_china_lesson_6_q1",
-              "mockId": "maos_china_mock_kt2",
+              "mockId": "maos_china_mock_b",
               "qCode": "1",
-              "mockTitle": "Mao's China Mock Paper 2 (Economic Policy & Famine, 1949–65)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper B: Civil War Victory, Five-Year Plan & Great Leap Forward (1945–65)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Inference",
               "marks": 4,
@@ -520,14 +520,14 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 2 (4/4) — Two distinct, cleanly supported inferences drawn directly from Source A."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf"
           },
           {
               "id": "maos_china_lesson_6_q2",
-              "mockId": "maos_china_mock_kt2",
+              "mockId": "maos_china_mock_b",
               "qCode": "2",
-              "mockTitle": "Mao's China Mock Paper 2 (Economic Policy & Famine, 1949–65)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper B: Civil War Victory, Five-Year Plan & Great Leap Forward (1945–65)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "12-Mark Causation",
               "marks": 12,
@@ -562,16 +562,16 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 4 (12/12) — Rich 3-aspect causal analysis with exact figures and clear wrap-up links."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf"
           }
       ],
       "lesson_7": [
           {
               "id": "maos_china_lesson_7_q1",
-              "mockId": "maos_china_mock_kt2",
+              "mockId": "maos_china_mock_b",
               "qCode": "1",
-              "mockTitle": "Mao's China Mock Paper 2 (Economic Policy & Famine, 1949–65)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper B: Civil War Victory, Five-Year Plan & Great Leap Forward (1945–65)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Inference",
               "marks": 4,
@@ -603,14 +603,14 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 2 (4/4) — Two distinct, clearly supported inferences drawn directly from Source C."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf"
           },
           {
               "id": "maos_china_lesson_7_q2",
-              "mockId": "maos_china_mock_kt2",
+              "mockId": "maos_china_mock_b",
               "qCode": "2",
-              "mockTitle": "Mao's China Mock Paper 2 (Economic Policy & Famine, 1949–65)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper B: Civil War Victory, Five-Year Plan & Great Leap Forward (1945–65)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "12-Mark Causation",
               "marks": 12,
@@ -645,16 +645,16 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 4 (12/12) — Crisp, evidence-rich 3-aspect causal analysis with unmistakable PEEL bookend links."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf"
           }
       ],
       "lesson_8": [
           {
               "id": "maos_china_lesson_8_q1",
-              "mockId": "maos_china_mock_kt2",
+              "mockId": "maos_china_mock_b",
               "qCode": "1",
-              "mockTitle": "Mao's China Mock Paper 2 (Economic Policy & Famine, 1949–65)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper B: Civil War Victory, Five-Year Plan & Great Leap Forward (1945–65)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Inference",
               "marks": 4,
@@ -686,14 +686,14 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 2 (4/4) — Two distinct, clearly supported inferences drawn cleanly from Source A."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf"
           },
           {
               "id": "maos_china_lesson_8_q2",
-              "mockId": "maos_china_mock_kt2",
+              "mockId": "maos_china_mock_b",
               "qCode": "2",
-              "mockTitle": "Mao's China Mock Paper 2 (Economic Policy & Famine, 1949–65)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper B: Civil War Victory, Five-Year Plan & Great Leap Forward (1945–65)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "12-Mark Causation",
               "marks": 12,
@@ -728,14 +728,14 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 4 (12/12) — Developed 3-aspect causal explanation with exact evidence and clear wrap-ups."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf"
           },
           {
-              "id": "maos_china_mock_kt2_q3a",
-              "mockId": "maos_china_mock_kt2",
+              "id": "maos_china_mock_b_q3a",
+              "mockId": "maos_china_mock_b",
               "qCode": "3(a)",
-              "mockTitle": "Mao's China Mock Paper 2 (Economic Policy & Famine, 1949–65)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper B: Civil War Victory, Five-Year Plan & Great Leap Forward (1945–65)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "8-Mark Source Utility",
               "marks": 8,
@@ -744,14 +744,14 @@ export const MOCK_BANK_MAOS_CHINA = {
               "stimulus": [],
               "sourceExtract": "<div><strong>Interpretation 1:</strong> From an account by historian Frank Dikötter, Mao’s Great Famine (2010)<br>\"“The Great Leap Forward failed because Mao’s personal political arrogance silenced every practical check. Setting impossible quotas for steel and grain, Mao pushed communes and Lysenkoist pseudoscience into villages, then punished Peng Dehuai at the 1959 Lushan Conference for telling the truth. Terrified local officials fabricated record harvests and handed over seed grain to Moscow and the cities while peasants starved.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Interpretation 2:</strong> From an account by historian Maurice Meisner, Mao’s China and After (1999)<br>\"“Although flawed in planning, the Great Leap Forward collapsed under the combined weight of natural disasters, poor technical administration, and the sudden 1960 Sino-Soviet split. Abolishing private plots and running giant communes without trained accountants dislocated rural work incentives just as severe droughts and floods struck northern and central China, and Nikita Khrushchev withdrew 1,400 Soviet technicians.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source B (A photograph of rural backyard clay blast furnaces during the Great Leap Forward (1958)):</strong> From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built to double Chinese steel output within one year.<br><img src=\"/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg\" alt=\"A photograph of rural backyard clay blast furnaces during the Great Leap Forward (1958)\" style=\"max-width:100%;height:auto;margin:6px 0;\">Villagers pack around hand-built mud and brick chimneys fed with scrap iron pots, door hinges, and local timber. Ordered by Beijing to produce 10.7 million tonnes of steel in 1958, rural communes pulled millions of fit farmers away from autumn fields to smelt brittle lumps of useless pig iron.</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source C (From Marshal Peng Dehuai’s private Letter of Opinion to Mao Zedong at the Lushan Conference (July 1959)):</strong> From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting in Lushan, Jiangxi province, in July 1959 after inspecting rural communes.<br>“In rushing to achieve great leaps, cadres have exaggerated harvest yields wildly and wasted huge labour on primitive backyard furnaces. Peasants in my home province are eating wild grass while official newspapers boast of bumper crops. We must confront these leftist mistakes honestly before our party loses touch with the masses.”</div>",
               "modelAnswer": "Source B is very useful because it shows the primitive clay chimneys and raw hand labour used in the 1958 backyard furnace drive. Visually, it confirms why rural steel campaigns failed: peasants smelted cooking pots and farm tools into brittle pig iron while neglecting vital autumn harvests. As an archival photograph from 1958, it accurately depicts physical methods, although staged campaign shots hid the anger of exhausted villagers ordered to chop down fruit trees for fuel.\n\nSource C is exceptionally useful because Peng Dehuai’s July 1959 Lushan letter was a private insider appeal from Mao’s own Defence Minister. Peng exposes the human flaws behind failure: cadres falsified harvest figures, newspapers hid hunger, and honest reporting was dangerously suppressed. Written confidentially rather than as public propaganda, it carries high credibility—and context shows Mao’s furious purge of Peng at the Lushan Conference silenced critics, allowing communes, Lysenkoism, and inflated grain seizures to trigger the Great Famine.",
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf"
           },
           {
-              "id": "maos_china_mock_kt2_q3b",
-              "mockId": "maos_china_mock_kt2",
+              "id": "maos_china_mock_b_q3b",
+              "mockId": "maos_china_mock_b",
               "qCode": "3(b)",
-              "mockTitle": "Mao's China Mock Paper 2 (Economic Policy & Famine, 1949–65)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper B: Civil War Victory, Five-Year Plan & Great Leap Forward (1945–65)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Historical Interpretation",
               "marks": 4,
@@ -760,14 +760,14 @@ export const MOCK_BANK_MAOS_CHINA = {
               "stimulus": [],
               "sourceExtract": "<div><strong>Interpretation 1:</strong> From an account by historian Frank Dikötter, Mao’s Great Famine (2010)<br>\"“The Great Leap Forward failed because Mao’s personal political arrogance silenced every practical check. Setting impossible quotas for steel and grain, Mao pushed communes and Lysenkoist pseudoscience into villages, then punished Peng Dehuai at the 1959 Lushan Conference for telling the truth. Terrified local officials fabricated record harvests and handed over seed grain to Moscow and the cities while peasants starved.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Interpretation 2:</strong> From an account by historian Maurice Meisner, Mao’s China and After (1999)<br>\"“Although flawed in planning, the Great Leap Forward collapsed under the combined weight of natural disasters, poor technical administration, and the sudden 1960 Sino-Soviet split. Abolishing private plots and running giant communes without trained accountants dislocated rural work incentives just as severe droughts and floods struck northern and central China, and Nikita Khrushchev withdrew 1,400 Soviet technicians.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source B (A photograph of rural backyard clay blast furnaces during the Great Leap Forward (1958)):</strong> From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built to double Chinese steel output within one year.<br><img src=\"/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg\" alt=\"A photograph of rural backyard clay blast furnaces during the Great Leap Forward (1958)\" style=\"max-width:100%;height:auto;margin:6px 0;\">Villagers pack around hand-built mud and brick chimneys fed with scrap iron pots, door hinges, and local timber. Ordered by Beijing to produce 10.7 million tonnes of steel in 1958, rural communes pulled millions of fit farmers away from autumn fields to smelt brittle lumps of useless pig iron.</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source C (From Marshal Peng Dehuai’s private Letter of Opinion to Mao Zedong at the Lushan Conference (July 1959)):</strong> From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting in Lushan, Jiangxi province, in July 1959 after inspecting rural communes.<br>“In rushing to achieve great leaps, cadres have exaggerated harvest yields wildly and wasted huge labour on primitive backyard furnaces. Peasants in my home province are eating wild grass while official newspapers boast of bumper crops. We must confront these leftist mistakes honestly before our party loses touch with the masses.”</div>",
               "modelAnswer": "The main difference between the two interpretations is over whether political fear created by Mao or external and organisational problems doomed the Great Leap Forward. Interpretation 1 blames Mao’s impossible targets and his purge of Peng Dehuai at Lushan for terrifying cadres into lying about harvests. By contrast, Interpretation 2 points to administrative chaos inside giant communes alongside severe floods, droughts, and the 1960 withdrawal of Soviet specialists.",
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf"
           },
           {
-              "id": "maos_china_mock_kt2_q3c",
-              "mockId": "maos_china_mock_kt2",
+              "id": "maos_china_mock_b_q3c",
+              "mockId": "maos_china_mock_b",
               "qCode": "3(c)",
-              "mockTitle": "Mao's China Mock Paper 2 (Economic Policy & Famine, 1949–65)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper B: Civil War Victory, Five-Year Plan & Great Leap Forward (1945–65)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Historical Interpretation",
               "marks": 4,
@@ -776,14 +776,14 @@ export const MOCK_BANK_MAOS_CHINA = {
               "stimulus": [],
               "sourceExtract": "<div><strong>Interpretation 1:</strong> From an account by historian Frank Dikötter, Mao’s Great Famine (2010)<br>\"“The Great Leap Forward failed because Mao’s personal political arrogance silenced every practical check. Setting impossible quotas for steel and grain, Mao pushed communes and Lysenkoist pseudoscience into villages, then punished Peng Dehuai at the 1959 Lushan Conference for telling the truth. Terrified local officials fabricated record harvests and handed over seed grain to Moscow and the cities while peasants starved.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Interpretation 2:</strong> From an account by historian Maurice Meisner, Mao’s China and After (1999)<br>\"“Although flawed in planning, the Great Leap Forward collapsed under the combined weight of natural disasters, poor technical administration, and the sudden 1960 Sino-Soviet split. Abolishing private plots and running giant communes without trained accountants dislocated rural work incentives just as severe droughts and floods struck northern and central China, and Nikita Khrushchev withdrew 1,400 Soviet technicians.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source B (A photograph of rural backyard clay blast furnaces during the Great Leap Forward (1958)):</strong> From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built to double Chinese steel output within one year.<br><img src=\"/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg\" alt=\"A photograph of rural backyard clay blast furnaces during the Great Leap Forward (1958)\" style=\"max-width:100%;height:auto;margin:6px 0;\">Villagers pack around hand-built mud and brick chimneys fed with scrap iron pots, door hinges, and local timber. Ordered by Beijing to produce 10.7 million tonnes of steel in 1958, rural communes pulled millions of fit farmers away from autumn fields to smelt brittle lumps of useless pig iron.</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source C (From Marshal Peng Dehuai’s private Letter of Opinion to Mao Zedong at the Lushan Conference (July 1959)):</strong> From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting in Lushan, Jiangxi province, in July 1959 after inspecting rural communes.<br>“In rushing to achieve great leaps, cadres have exaggerated harvest yields wildly and wasted huge labour on primitive backyard furnaces. Peasants in my home province are eating wild grass while official newspapers boast of bumper crops. We must confront these leftist mistakes honestly before our party loses touch with the masses.”</div>",
               "modelAnswer": "The historians differ because they emphasised different types of historical evidence from the crisis. Interpretation 1 relies heavily on political complaints like Source C, where Peng Dehuai warned Mao that cadres exaggerated yields and feared speaking honestly before the 1959 Lushan purge. Interpretation 2 instead focuses on structural and practical failures in the countryside—similar to Source B’s evidence of untrained communes diverting farm labour into wasteful backyard furnaces.",
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf"
           },
           {
-              "id": "maos_china_mock_kt2_q3d",
-              "mockId": "maos_china_mock_kt2",
+              "id": "maos_china_mock_b_q3d",
+              "mockId": "maos_china_mock_b",
               "qCode": "3(d)",
-              "mockTitle": "Mao's China Mock Paper 2 (Economic Policy & Famine, 1949–65)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper B: Civil War Victory, Five-Year Plan & Great Leap Forward (1945–65)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "16+4 Mark Historical Interpretation",
               "marks": 16,
@@ -793,16 +793,16 @@ export const MOCK_BANK_MAOS_CHINA = {
               "stimulus": [],
               "sourceExtract": "<div><strong>Interpretation 1:</strong> From an account by historian Frank Dikötter, Mao’s Great Famine (2010)<br>\"“The Great Leap Forward failed because Mao’s personal political arrogance silenced every practical check. Setting impossible quotas for steel and grain, Mao pushed communes and Lysenkoist pseudoscience into villages, then punished Peng Dehuai at the 1959 Lushan Conference for telling the truth. Terrified local officials fabricated record harvests and handed over seed grain to Moscow and the cities while peasants starved.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Interpretation 2:</strong> From an account by historian Maurice Meisner, Mao’s China and After (1999)<br>\"“Although flawed in planning, the Great Leap Forward collapsed under the combined weight of natural disasters, poor technical administration, and the sudden 1960 Sino-Soviet split. Abolishing private plots and running giant communes without trained accountants dislocated rural work incentives just as severe droughts and floods struck northern and central China, and Nikita Khrushchev withdrew 1,400 Soviet technicians.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source B (A photograph of rural backyard clay blast furnaces during the Great Leap Forward (1958)):</strong> From a contemporary 1958 photograph showing peasants and commune workers tending rough clay backyard furnaces built to double Chinese steel output within one year.<br><img src=\"/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg\" alt=\"A photograph of rural backyard clay blast furnaces during the Great Leap Forward (1958)\" style=\"max-width:100%;height:auto;margin:6px 0;\">Villagers pack around hand-built mud and brick chimneys fed with scrap iron pots, door hinges, and local timber. Ordered by Beijing to produce 10.7 million tonnes of steel in 1958, rural communes pulled millions of fit farmers away from autumn fields to smelt brittle lumps of useless pig iron.</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source C (From Marshal Peng Dehuai’s private Letter of Opinion to Mao Zedong at the Lushan Conference (July 1959)):</strong> From a confidential letter written by Defence Minister Marshal Peng Dehuai to Chairman Mao at the CCP leadership meeting in Lushan, Jiangxi province, in July 1959 after inspecting rural communes.<br>“In rushing to achieve great leaps, cadres have exaggerated harvest yields wildly and wasted huge labour on primitive backyard furnaces. Peasants in my home province are eating wild grass while official newspapers boast of bumper crops. We must confront these leftist mistakes honestly before our party loses touch with the masses.”</div>",
               "modelAnswer": "Interpretation 2 rightly highlights serious structural and external pressures that crippled the Great Leap Forward between 1958 and 1962. Maurice Meisner uses balanced, measured phrasing—“combined weight” and “dislocated”—to show multiple practical failures colliding at once. Merging 750,000 cooperatives into 26,000 huge people’s communes abolished private farming plots and destroyed incentives when communal canteens promised free meals regardless of effort. Millions of peasants smelted pots in backyard furnaces, leaving ripe crops unharvested, while Lysenkoism’s close-planting and deep-ploughing wrecked soil fertility. Meanwhile, severe droughts along the Yellow River and floods in southern provinces cut output just as Khrushchev recalled 1,400 Soviet advisers and halted blueprints in 1960.\n\nYet Interpretation 1 exposes why these errors turned into the catastrophic Great Famine that killed tens of millions. Frank Dikötter’s forceful language—“arrogance” and “fabricated”—places primary blame directly on Mao’s political leadership. It was Mao who ignored realistic targets from his First Five-Year Plan and adopted pseudoscientific Lysenkoism without agricultural testing. Most crucially, when Defence Minister Peng Dehuai courageously warned at the 1959 Lushan Conference that peasants were starving and cadres were lying, Mao accused Peng of forming a “right-opportunist clique” and purged him. That purge terrified provincial bosses into boosting grain quotas even higher, seizing village seed reserves and continuing grain exports to buy foreign machinery while countryside canteens closed empty.\n\nOverall, I largely disagree with Interpretation 2’s attempt to spread blame evenly onto weather and Soviet advisors. Poor planning, droughts, and the Sino-Soviet split made economic setbacks unavoidable by 1960, yet other countries weathered droughts without thirty million famine deaths. Mao’s decision at Lushan in 1959 to punish honest reporting and double down on failing communes transformed a preventable policy mistake into China’s worst human disaster.",
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf"
           }
       ],
       "lesson_9": [
           {
               "id": "maos_china_lesson_9_q1",
-              "mockId": "maos_china_mock_kt3",
+              "mockId": "maos_china_mock_c",
               "qCode": "1",
-              "mockTitle": "Mao's China Mock Paper 3 (Cultural Revolution, 1966–76)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper C: Liu & Deng’s Reforms & Cultural Revolution Turmoil (1962–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Inference",
               "marks": 4,
@@ -834,14 +834,14 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 2 (4/4) — Two distinct, cleanly supported inferences drawn directly from Source A."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf"
           },
           {
               "id": "maos_china_lesson_9_q2",
-              "mockId": "maos_china_mock_kt3",
+              "mockId": "maos_china_mock_c",
               "qCode": "2",
-              "mockTitle": "Mao's China Mock Paper 3 (Cultural Revolution, 1966–76)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper C: Liu & Deng’s Reforms & Cultural Revolution Turmoil (1962–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "12-Mark Causation",
               "marks": 12,
@@ -876,16 +876,16 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 4 (12/12) — Crisp, evidence-rich 3-aspect causal analysis with unmistakable PEEL bookends."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf"
           }
       ],
       "lesson_10": [
           {
               "id": "maos_china_lesson_10_q1",
-              "mockId": "maos_china_mock_kt3",
+              "mockId": "maos_china_mock_c",
               "qCode": "1",
-              "mockTitle": "Mao's China Mock Paper 3 (Cultural Revolution, 1966–76)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper C: Liu & Deng’s Reforms & Cultural Revolution Turmoil (1962–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Inference",
               "marks": 4,
@@ -917,14 +917,14 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 2 (4/4) — Two distinct, clearly supported inferences drawn directly from Source A."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf"
           },
           {
               "id": "maos_china_lesson_10_q2",
-              "mockId": "maos_china_mock_kt3",
+              "mockId": "maos_china_mock_c",
               "qCode": "2",
-              "mockTitle": "Mao's China Mock Paper 3 (Cultural Revolution, 1966–76)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper C: Liu & Deng’s Reforms & Cultural Revolution Turmoil (1962–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "12-Mark Causation",
               "marks": 12,
@@ -959,16 +959,16 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 4 (12/12) — Rich 3-aspect causal analysis with exact details and unmistakable PEEL bookends."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf"
           }
       ],
       "lesson_11": [
           {
               "id": "maos_china_lesson_11_q1",
-              "mockId": "maos_china_mock_kt3",
+              "mockId": "maos_china_mock_c",
               "qCode": "1",
-              "mockTitle": "Mao's China Mock Paper 3 (Cultural Revolution, 1966–76)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper C: Liu & Deng’s Reforms & Cultural Revolution Turmoil (1962–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Inference",
               "marks": 4,
@@ -1000,14 +1000,14 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 2 (4/4) — Two distinct, clearly supported inferences drawn directly from Source A."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf"
           },
           {
               "id": "maos_china_lesson_11_q2",
-              "mockId": "maos_china_mock_kt3",
+              "mockId": "maos_china_mock_c",
               "qCode": "2",
-              "mockTitle": "Mao's China Mock Paper 3 (Cultural Revolution, 1966–76)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper C: Liu & Deng’s Reforms & Cultural Revolution Turmoil (1962–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "12-Mark Causation",
               "marks": 12,
@@ -1042,16 +1042,16 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 4 (12/12) — Three crisply separated, evidence-rich PEEL paragraphs with explicit causal wrap-ups."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf"
           }
       ],
       "lesson_12": [
           {
               "id": "maos_china_lesson_12_q1",
-              "mockId": "maos_china_mock_kt3",
+              "mockId": "maos_china_mock_c",
               "qCode": "1",
-              "mockTitle": "Mao's China Mock Paper 3 (Cultural Revolution, 1966–76)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper C: Liu & Deng’s Reforms & Cultural Revolution Turmoil (1962–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Inference",
               "marks": 4,
@@ -1083,14 +1083,14 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 2 (4/4) — Two distinct, cleanly supported inferences drawn directly from Source A."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf"
           },
           {
               "id": "maos_china_lesson_12_q2",
-              "mockId": "maos_china_mock_kt3",
+              "mockId": "maos_china_mock_c",
               "qCode": "2",
-              "mockTitle": "Mao's China Mock Paper 3 (Cultural Revolution, 1966–76)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper C: Liu & Deng’s Reforms & Cultural Revolution Turmoil (1962–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "12-Mark Causation",
               "marks": 12,
@@ -1125,14 +1125,14 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 4 (12/12) — Developed 3-aspect causal explanation with exact evidence and clear wrap-ups."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf"
           },
           {
-              "id": "maos_china_mock_kt3_q3a",
-              "mockId": "maos_china_mock_kt3",
+              "id": "maos_china_mock_c_q3a",
+              "mockId": "maos_china_mock_c",
               "qCode": "3(a)",
-              "mockTitle": "Mao's China Mock Paper 3 (Cultural Revolution, 1966–76)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper C: Liu & Deng’s Reforms & Cultural Revolution Turmoil (1962–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "8-Mark Source Utility",
               "marks": 8,
@@ -1141,14 +1141,14 @@ export const MOCK_BANK_MAOS_CHINA = {
               "stimulus": [],
               "sourceExtract": "<div><strong>Interpretation 1:</strong> From an account by historian Roderick MacFarquhar, Mao’s Last Revolution (2006)<br>\"“Above all, Mao launched the Cultural Revolution as a ruthless power struggle to regain supreme authority. Forced into semi-retirement after the Great Famine, Mao grew furious watching Liu Shaoqi and Deng Xiaoping revive private plots and treat him like a respected ancestor rather than active ruler. Mobilising students against party headquarters let Mao destroy Liu and Deng before they could sideline him permanently.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Interpretation 2:</strong> From an account by historian Stuart Schram, The Thought of Mao Tse-tung (1989)<br>\"“Mao was driven by a genuine ideological terror that China’s revolution was growing soft and bureaucratic like the Soviet Union under Khrushchev. Disappointed by lukewarm results from the 1962–65 Socialist Education Movement and elitist city schools, Mao believed only a sweeping cultural upheaval could purify communism, reform education, and train revolutionary successors.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source B (A 1966 photograph of Mao Zedong swimming in the Yangtze River before launching mass Red Guard rallies):</strong> From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao floating in the Yangtze River at Wuhan, surrounded by swimmers and loyalty banners.<br><img src=\"/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg\" alt=\"A 1966 photograph of Mao Zedong swimming in the Yangtze River before launching mass Red Guard rallies\" style=\"max-width:100%;height:auto;margin:6px 0;\">Surrounded by young swimmers holding banners reading “Follow Chairman Mao and advance amidst great storms”, seventy-two-year-old Mao swims across the Yangtze River. Front-page photographs proved to party rivals Liu Shaoqi and Deng Xiaoping that Mao remained vigorous and ready to bypass Beijing’s party committees.</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source C (From the CCP Central Committee’s Sixteen Points Directive on the Cultural Revolution (August 1966)):</strong> From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the ideological aims of the Great Proletarian Cultural Revolution.<br>“Although the bourgeoisie has been overthrown, it is still trying to use the old ideas, culture, customs, and habits of the exploiting classes to corrupt the masses and stage a comeback. Our objective is to struggle against and overthrow those persons in authority who are taking the capitalist road, and to transform education, literature, and art.”</div>",
               "modelAnswer": "Source B is very useful because it demonstrates how Mao staged his July 1966 Yangtze River swim to signal vigorous leadership ahead of launching the Cultural Revolution. Sidelined by Liu Shaoqi and Deng Xiaoping after the Great Leap Forward, Mao used dramatic visual spectacles to rally youth directly behind him. As official Xinhua state photography, its purpose was propaganda—exaggerating Mao’s effortless athleticism—yet that calculated publicity proves why Mao bypassed cautious Beijing bureaucrats.\n\nSource C is equally useful because the August 1966 Sixteen Points Directive reveals the twin motives driving Mao’s upheaval. It pairs ideological fear that “old ideas” were corrupting youth—explaining why Mao pushed the Socialist Education Movement and the reform of education—with an open command to “overthrow those persons in authority who are taking the capitalist road”, meaning Liu Shaoqi and Deng Xiaoping. Being an official CCP directive, it cloaks personal faction fighting in lofty revolutionary language, yet accurately captures Mao’s declared targets.",
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf"
           },
           {
-              "id": "maos_china_mock_kt3_q3b",
-              "mockId": "maos_china_mock_kt3",
+              "id": "maos_china_mock_c_q3b",
+              "mockId": "maos_china_mock_c",
               "qCode": "3(b)",
-              "mockTitle": "Mao's China Mock Paper 3 (Cultural Revolution, 1966–76)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper C: Liu & Deng’s Reforms & Cultural Revolution Turmoil (1962–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Historical Interpretation",
               "marks": 4,
@@ -1157,14 +1157,14 @@ export const MOCK_BANK_MAOS_CHINA = {
               "stimulus": [],
               "sourceExtract": "<div><strong>Interpretation 1:</strong> From an account by historian Roderick MacFarquhar, Mao’s Last Revolution (2006)<br>\"“Above all, Mao launched the Cultural Revolution as a ruthless power struggle to regain supreme authority. Forced into semi-retirement after the Great Famine, Mao grew furious watching Liu Shaoqi and Deng Xiaoping revive private plots and treat him like a respected ancestor rather than active ruler. Mobilising students against party headquarters let Mao destroy Liu and Deng before they could sideline him permanently.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Interpretation 2:</strong> From an account by historian Stuart Schram, The Thought of Mao Tse-tung (1989)<br>\"“Mao was driven by a genuine ideological terror that China’s revolution was growing soft and bureaucratic like the Soviet Union under Khrushchev. Disappointed by lukewarm results from the 1962–65 Socialist Education Movement and elitist city schools, Mao believed only a sweeping cultural upheaval could purify communism, reform education, and train revolutionary successors.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source B (A 1966 photograph of Mao Zedong swimming in the Yangtze River before launching mass Red Guard rallies):</strong> From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao floating in the Yangtze River at Wuhan, surrounded by swimmers and loyalty banners.<br><img src=\"/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg\" alt=\"A 1966 photograph of Mao Zedong swimming in the Yangtze River before launching mass Red Guard rallies\" style=\"max-width:100%;height:auto;margin:6px 0;\">Surrounded by young swimmers holding banners reading “Follow Chairman Mao and advance amidst great storms”, seventy-two-year-old Mao swims across the Yangtze River. Front-page photographs proved to party rivals Liu Shaoqi and Deng Xiaoping that Mao remained vigorous and ready to bypass Beijing’s party committees.</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source C (From the CCP Central Committee’s Sixteen Points Directive on the Cultural Revolution (August 1966)):</strong> From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the ideological aims of the Great Proletarian Cultural Revolution.<br>“Although the bourgeoisie has been overthrown, it is still trying to use the old ideas, culture, customs, and habits of the exploiting classes to corrupt the masses and stage a comeback. Our objective is to struggle against and overthrow those persons in authority who are taking the capitalist road, and to transform education, literature, and art.”</div>",
               "modelAnswer": "The main difference between the interpretations concerns whether Mao’s primary motive in 1966 was personal political power or ideological purity. Interpretation 1 argues Mao acted to defeat Liu Shaoqi and Deng Xiaoping after being sidelined following the Great Famine. Conversely, Interpretation 2 contends Mao genuinely feared China was sliding into Soviet-style bureaucracy and wanted to purify communism and transform elitist education.",
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf"
           },
           {
-              "id": "maos_china_mock_kt3_q3c",
-              "mockId": "maos_china_mock_kt3",
+              "id": "maos_china_mock_c_q3c",
+              "mockId": "maos_china_mock_c",
               "qCode": "3(c)",
-              "mockTitle": "Mao's China Mock Paper 3 (Cultural Revolution, 1966–76)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper C: Liu & Deng’s Reforms & Cultural Revolution Turmoil (1962–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Historical Interpretation",
               "marks": 4,
@@ -1173,14 +1173,14 @@ export const MOCK_BANK_MAOS_CHINA = {
               "stimulus": [],
               "sourceExtract": "<div><strong>Interpretation 1:</strong> From an account by historian Roderick MacFarquhar, Mao’s Last Revolution (2006)<br>\"“Above all, Mao launched the Cultural Revolution as a ruthless power struggle to regain supreme authority. Forced into semi-retirement after the Great Famine, Mao grew furious watching Liu Shaoqi and Deng Xiaoping revive private plots and treat him like a respected ancestor rather than active ruler. Mobilising students against party headquarters let Mao destroy Liu and Deng before they could sideline him permanently.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Interpretation 2:</strong> From an account by historian Stuart Schram, The Thought of Mao Tse-tung (1989)<br>\"“Mao was driven by a genuine ideological terror that China’s revolution was growing soft and bureaucratic like the Soviet Union under Khrushchev. Disappointed by lukewarm results from the 1962–65 Socialist Education Movement and elitist city schools, Mao believed only a sweeping cultural upheaval could purify communism, reform education, and train revolutionary successors.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source B (A 1966 photograph of Mao Zedong swimming in the Yangtze River before launching mass Red Guard rallies):</strong> From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao floating in the Yangtze River at Wuhan, surrounded by swimmers and loyalty banners.<br><img src=\"/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg\" alt=\"A 1966 photograph of Mao Zedong swimming in the Yangtze River before launching mass Red Guard rallies\" style=\"max-width:100%;height:auto;margin:6px 0;\">Surrounded by young swimmers holding banners reading “Follow Chairman Mao and advance amidst great storms”, seventy-two-year-old Mao swims across the Yangtze River. Front-page photographs proved to party rivals Liu Shaoqi and Deng Xiaoping that Mao remained vigorous and ready to bypass Beijing’s party committees.</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source C (From the CCP Central Committee’s Sixteen Points Directive on the Cultural Revolution (August 1966)):</strong> From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the ideological aims of the Great Proletarian Cultural Revolution.<br>“Although the bourgeoisie has been overthrown, it is still trying to use the old ideas, culture, customs, and habits of the exploiting classes to corrupt the masses and stage a comeback. Our objective is to struggle against and overthrow those persons in authority who are taking the capitalist road, and to transform education, literature, and art.”</div>",
               "modelAnswer": "The two interpretations differ because the historians prioritised different strands of evidence from 1966. Interpretation 1 focuses on Mao’s personal political manoeuvre—matching Source B’s staged Yangtze publicity triumph and Source C’s command to overthrow senior “persons in authority” like Liu and Deng. Interpretation 2 instead takes seriously Source C’s ideological warning against “old ideas” and its aim to transform education, literature, and revolutionary youth.",
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf"
           },
           {
-              "id": "maos_china_mock_kt3_q3d",
-              "mockId": "maos_china_mock_kt3",
+              "id": "maos_china_mock_c_q3d",
+              "mockId": "maos_china_mock_c",
               "qCode": "3(d)",
-              "mockTitle": "Mao's China Mock Paper 3 (Cultural Revolution, 1966–76)",
+              "mockTitle": "Paper 3 Option 32 Mock Paper C: Liu & Deng’s Reforms & Cultural Revolution Turmoil (1962–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "16+4 Mark Historical Interpretation",
               "marks": 16,
@@ -1190,16 +1190,16 @@ export const MOCK_BANK_MAOS_CHINA = {
               "stimulus": [],
               "sourceExtract": "<div><strong>Interpretation 1:</strong> From an account by historian Roderick MacFarquhar, Mao’s Last Revolution (2006)<br>\"“Above all, Mao launched the Cultural Revolution as a ruthless power struggle to regain supreme authority. Forced into semi-retirement after the Great Famine, Mao grew furious watching Liu Shaoqi and Deng Xiaoping revive private plots and treat him like a respected ancestor rather than active ruler. Mobilising students against party headquarters let Mao destroy Liu and Deng before they could sideline him permanently.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Interpretation 2:</strong> From an account by historian Stuart Schram, The Thought of Mao Tse-tung (1989)<br>\"“Mao was driven by a genuine ideological terror that China’s revolution was growing soft and bureaucratic like the Soviet Union under Khrushchev. Disappointed by lukewarm results from the 1962–65 Socialist Education Movement and elitist city schools, Mao believed only a sweeping cultural upheaval could purify communism, reform education, and train revolutionary successors.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source B (A 1966 photograph of Mao Zedong swimming in the Yangtze River before launching mass Red Guard rallies):</strong> From an official Xinhua press photograph published across China in July 1966 showing Chairman Mao floating in the Yangtze River at Wuhan, surrounded by swimmers and loyalty banners.<br><img src=\"/images/maos_china/l09_banner_mao_yangtze_swim_1966.jpg\" alt=\"A 1966 photograph of Mao Zedong swimming in the Yangtze River before launching mass Red Guard rallies\" style=\"max-width:100%;height:auto;margin:6px 0;\">Surrounded by young swimmers holding banners reading “Follow Chairman Mao and advance amidst great storms”, seventy-two-year-old Mao swims across the Yangtze River. Front-page photographs proved to party rivals Liu Shaoqi and Deng Xiaoping that Mao remained vigorous and ready to bypass Beijing’s party committees.</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source C (From the CCP Central Committee’s Sixteen Points Directive on the Cultural Revolution (August 1966)):</strong> From the official Central Committee resolution steered through by Mao Zedong in August 1966, setting out the ideological aims of the Great Proletarian Cultural Revolution.<br>“Although the bourgeoisie has been overthrown, it is still trying to use the old ideas, culture, customs, and habits of the exploiting classes to corrupt the masses and stage a comeback. Our objective is to struggle against and overthrow those persons in authority who are taking the capitalist road, and to transform education, literature, and art.”</div>",
               "modelAnswer": "Interpretation 1 carries strong weight because Mao’s personal political authority had visibly eroded after 1962. Roderick MacFarquhar uses blunt, unsentimental words—“ruthless power struggle” and “destroy Liu and Deng”—to expose political self-preservation behind revolutionary slogans. Following the Great Famine, Liu Shaoqi became Head of State and Deng Xiaoping ran daily Party business, quietly restoring private family plots and industrial bonuses. Mao complained furiously that Deng treated him like a dead ancestor at meetings. By ordering attacks on Beijing historian Wu Han’s play Hai Rui Dismissed from Office—seen as coded praise for purged critic Peng Dehuai—and swimming the Yangtze in July 1966, Mao outflanked the Party machine to purge Liu and Deng.\n\nNevertheless, Interpretation 2 reveals that personal ambition alone cannot explain why Mao launched such an unprecedented social storm instead of a quiet Politburo purge. Stuart Schram’s sober phrasing—“ideological terror” and “purify communism”—captures Mao’s genuine dread that China would copy Khrushchev’s post-Stalin USSR by raising a privileged class of city bureaucrats and technical experts. Between 1962 and 1965, Mao tried top-down Socialist Education Movement campaigns and backed Jiang Qing’s revolutionary model operas, yet local cadres dragged their feet. Convinced urban schools favoured middle-class children over peasant youth, Mao believed only mass student rebellion could smash old attitudes and test a new revolutionary generation.\n\nOverall, I mostly agree with Interpretation 1 because power and ideology were inseparable inside Mao’s mind. To Mao, Liu and Deng’s pragmatic economic recovery was both a personal humiliation and proof that “capitalist roaders” were betraying socialism. While fear of Soviet-style decay shaped the Cultural Revolution’s anti-elitist targets in schools and culture, Mao’s immediate determination to reclaim unchallenged control over his succession drove him to unleash the Red Guards in summer 1966.",
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf"
           }
       ],
       "lesson_13": [
           {
               "id": "maos_china_lesson_13_q1",
-              "mockId": "maos_china_mock_kt4",
+              "mockId": "maos_china_mock_radar",
               "qCode": "1",
-              "mockTitle": "Mao's China Mock Paper 4 (Life in Mao's China, 1949–76)",
+              "mockTitle": "Paper 3 Option 32 Radar Mock Paper: Health, Culture & Status of Women (1949–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Inference",
               "marks": 4,
@@ -1231,14 +1231,14 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 2 (4/4) — Two distinct, sharply supported inferences anchored purely in Source A."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf"
           },
           {
               "id": "maos_china_lesson_13_q2",
-              "mockId": "maos_china_mock_kt4",
+              "mockId": "maos_china_mock_radar",
               "qCode": "2",
-              "mockTitle": "Mao's China Mock Paper 4 (Life in Mao's China, 1949–76)",
+              "mockTitle": "Paper 3 Option 32 Radar Mock Paper: Health, Culture & Status of Women (1949–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "12-Mark Causation",
               "marks": 12,
@@ -1273,16 +1273,16 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 4 (12/12) — Complete 3-paragraph causal analysis balancing ideology, Laogai coercion, and workplace surveillance."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf"
           }
       ],
       "lesson_14": [
           {
               "id": "maos_china_lesson_14_q1",
-              "mockId": "maos_china_mock_kt4",
+              "mockId": "maos_china_mock_radar",
               "qCode": "1",
-              "mockTitle": "Mao's China Mock Paper 4 (Life in Mao's China, 1949–76)",
+              "mockTitle": "Paper 3 Option 32 Radar Mock Paper: Health, Culture & Status of Women (1949–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Inference",
               "marks": 4,
@@ -1314,14 +1314,14 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 2 (4/4) — Two perceptive, directly supported inferences from Source A."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf"
           },
           {
               "id": "maos_china_lesson_14_q2",
-              "mockId": "maos_china_mock_kt4",
+              "mockId": "maos_china_mock_radar",
               "qCode": "2",
-              "mockTitle": "Mao's China Mock Paper 4 (Life in Mao's China, 1949–76)",
+              "mockTitle": "Paper 3 Option 32 Radar Mock Paper: Health, Culture & Status of Women (1949–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "12-Mark Causation",
               "marks": 12,
@@ -1356,16 +1356,16 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 4 (12/12) — Balanced, nuanced causal analysis integrating law, communes, urban welfare, and limits."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf"
           }
       ],
       "lesson_15": [
           {
               "id": "maos_china_lesson_15_q1",
-              "mockId": "maos_china_mock_kt4",
+              "mockId": "maos_china_mock_radar",
               "qCode": "1",
-              "mockTitle": "Mao's China Mock Paper 4 (Life in Mao's China, 1949–76)",
+              "mockTitle": "Paper 3 Option 32 Radar Mock Paper: Health, Culture & Status of Women (1949–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Inference",
               "marks": 4,
@@ -1397,14 +1397,14 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 2 (4/4) — Two distinct, solidly grounded inferences drawn from Source A."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf"
           },
           {
               "id": "maos_china_lesson_15_q2",
-              "mockId": "maos_china_mock_kt4",
+              "mockId": "maos_china_mock_radar",
               "qCode": "2",
-              "mockTitle": "Mao's China Mock Paper 4 (Life in Mao's China, 1949–76)",
+              "mockTitle": "Paper 3 Option 32 Radar Mock Paper: Health, Culture & Status of Women (1949–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "12-Mark Causation",
               "marks": 12,
@@ -1439,16 +1439,16 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 4 (12/12) — Rigorous 3-aspect causal explanation capturing preventive triumphs and Cultural Revolution setbacks."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf"
           }
       ],
       "lesson_16": [
           {
               "id": "maos_china_lesson_16_q1",
-              "mockId": "maos_china_mock_kt4",
+              "mockId": "maos_china_mock_radar",
               "qCode": "1",
-              "mockTitle": "Mao's China Mock Paper 4 (Life in Mao's China, 1949–76)",
+              "mockTitle": "Paper 3 Option 32 Radar Mock Paper: Health, Culture & Status of Women (1949–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Inference",
               "marks": 4,
@@ -1480,14 +1480,14 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 2 (4/4) — Two distinct inferences clearly tied to features in Source A."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf"
           },
           {
               "id": "maos_china_lesson_16_q2",
-              "mockId": "maos_china_mock_kt4",
+              "mockId": "maos_china_mock_radar",
               "qCode": "2",
-              "mockTitle": "Mao's China Mock Paper 4 (Life in Mao's China, 1949–76)",
+              "mockTitle": "Paper 3 Option 32 Radar Mock Paper: Health, Culture & Status of Women (1949–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "12-Mark Causation",
               "marks": 12,
@@ -1522,14 +1522,14 @@ export const MOCK_BANK_MAOS_CHINA = {
                       "verdict": "Level 4 (12/12) — Sharp, comprehensive causal analysis addressing culture, Jiang Qing’s art monopoly, and all five beliefs."
                   }
               },
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf"
           },
           {
-              "id": "maos_china_mock_kt4_q3a",
-              "mockId": "maos_china_mock_kt4",
+              "id": "maos_china_mock_radar_q3a",
+              "mockId": "maos_china_mock_radar",
               "qCode": "3(a)",
-              "mockTitle": "Mao's China Mock Paper 4 (Life in Mao's China, 1949–76)",
+              "mockTitle": "Paper 3 Option 32 Radar Mock Paper: Health, Culture & Status of Women (1949–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "8-Mark Source Utility",
               "marks": 8,
@@ -1538,14 +1538,14 @@ export const MOCK_BANK_MAOS_CHINA = {
               "stimulus": [],
               "sourceExtract": "<div><strong>Interpretation 1:</strong> From an account by historian Delia Davin, Woman-Work: Women and the Party in Revolutionary China (1976)<br>\"“Maoist rule transformed the lives of Chinese women to an extent unseen in earlier centuries. By outlawing foot binding, arranged marriage, and concubinage through the 1950 Marriage Law, and drawing millions of women into paid agriculture, factories, and literacy drives, the Communist Party shattered traditional patriarchal family authority and gave women vital legal dignity.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Interpretation 2:</strong> From an account by historian Judith Stacey, Patriarchy and Socialist Revolution in China (1983)<br>\"“Despite real legal advances, Maoist policies never delivered full equality for women. Collectivisation and communes placed a crushing double burden on wives—demanding full agricultural labour alongside unpaid housework once communal canteens closed. Meanwhile, rural sons stayed favoured to support ageing parents, and the CCP leadership itself remained overwhelmingly male.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source B (A photograph of women textile workers at the Wuhan No. 2 Cotton Mill (1966)):</strong> From an official China Pictorial photograph published in 1966 showing young female textile operatives running industrial spinning machines at Wuhan’s state cotton mill.<br><img src=\"/images/maos_china/l14_b3_wuhan_women_textile_1966.jpg\" alt=\"A photograph of women textile workers at the Wuhan No. 2 Cotton Mill (1966)\" style=\"max-width:100%;height:auto;margin:6px 0;\">Uniformed young women operate rows of modern spinning frames inside a bright state cotton factory. Praised in Mao’s slogan that “Women hold up half the sky”, millions of Chinese women entered paid factory jobs, literacy classes, and local government after the 1950 Marriage Law outlawed arranged child brides and concubinage.</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source C (From oral memories of a rural village woman recalling life in a 1958 commune):</strong> From a later oral testimony recorded by a woman who lived through collectivisation and the Great Leap Forward in rural Henan province.<br>“Before 1950 my grandmother’s feet were bound and girls had no voice over whom they married. Mao’s Marriage Law gave us the right to divorce cruel husbands, which saved many young wives. Yet inside the commune we rose before dawn to haul manure all day, then still had to mend clothes and care for elders at night—and never saw a woman leading our province.”</div>",
               "modelAnswer": "Source B is useful because it shows young women operating skilled machinery inside Wuhan’s state cotton mill in 1966. This visually confirms real social change: the CCP pushed female industrial employment so women could earn independent wages rather than remain confined to patriarchal households. However, as an official China Pictorial photograph, its purpose was state celebration—choosing spotless modern factories while hiding unequal pay, heavy childcare duties, and the scarcity of women in senior management.\n\nSource C is especially valuable because an ordinary Henan village woman’s testimony captures both real liberation and daily exhaustion. She confirms how ending foot binding and passing the 1950 Marriage Law rescued women from forced marriages, yet exposes the harsh reality of communes: gruelling farm work, unshared domestic chores, and zero female provincial power. Spoken later in hindsight rather than under CCP censorship, her personal memory balances urban propaganda, even though one Henan villager’s experience cannot represent every city worker.",
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf"
           },
           {
-              "id": "maos_china_mock_kt4_q3b",
-              "mockId": "maos_china_mock_kt4",
+              "id": "maos_china_mock_radar_q3b",
+              "mockId": "maos_china_mock_radar",
               "qCode": "3(b)",
-              "mockTitle": "Mao's China Mock Paper 4 (Life in Mao's China, 1949–76)",
+              "mockTitle": "Paper 3 Option 32 Radar Mock Paper: Health, Culture & Status of Women (1949–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Historical Interpretation",
               "marks": 4,
@@ -1554,14 +1554,14 @@ export const MOCK_BANK_MAOS_CHINA = {
               "stimulus": [],
               "sourceExtract": "<div><strong>Interpretation 1:</strong> From an account by historian Delia Davin, Woman-Work: Women and the Party in Revolutionary China (1976)<br>\"“Maoist rule transformed the lives of Chinese women to an extent unseen in earlier centuries. By outlawing foot binding, arranged marriage, and concubinage through the 1950 Marriage Law, and drawing millions of women into paid agriculture, factories, and literacy drives, the Communist Party shattered traditional patriarchal family authority and gave women vital legal dignity.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Interpretation 2:</strong> From an account by historian Judith Stacey, Patriarchy and Socialist Revolution in China (1983)<br>\"“Despite real legal advances, Maoist policies never delivered full equality for women. Collectivisation and communes placed a crushing double burden on wives—demanding full agricultural labour alongside unpaid housework once communal canteens closed. Meanwhile, rural sons stayed favoured to support ageing parents, and the CCP leadership itself remained overwhelmingly male.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source B (A photograph of women textile workers at the Wuhan No. 2 Cotton Mill (1966)):</strong> From an official China Pictorial photograph published in 1966 showing young female textile operatives running industrial spinning machines at Wuhan’s state cotton mill.<br><img src=\"/images/maos_china/l14_b3_wuhan_women_textile_1966.jpg\" alt=\"A photograph of women textile workers at the Wuhan No. 2 Cotton Mill (1966)\" style=\"max-width:100%;height:auto;margin:6px 0;\">Uniformed young women operate rows of modern spinning frames inside a bright state cotton factory. Praised in Mao’s slogan that “Women hold up half the sky”, millions of Chinese women entered paid factory jobs, literacy classes, and local government after the 1950 Marriage Law outlawed arranged child brides and concubinage.</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source C (From oral memories of a rural village woman recalling life in a 1958 commune):</strong> From a later oral testimony recorded by a woman who lived through collectivisation and the Great Leap Forward in rural Henan province.<br>“Before 1950 my grandmother’s feet were bound and girls had no voice over whom they married. Mao’s Marriage Law gave us the right to divorce cruel husbands, which saved many young wives. Yet inside the commune we rose before dawn to haul manure all day, then still had to mend clothes and care for elders at night—and never saw a woman leading our province.”</div>",
               "modelAnswer": "The main difference between the two interpretations is over how deeply Mao’s rule truly emancipated Chinese women. Interpretation 1 argues the CCP shattered old family tyranny through the 1950 Marriage Law, ending foot binding, and opening paid factory and farm work. By contrast, Interpretation 2 contends real equality remained incomplete because communes added a heavy double burden of field and domestic work while men monopolised senior power.",
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf"
           },
           {
-              "id": "maos_china_mock_kt4_q3c",
-              "mockId": "maos_china_mock_kt4",
+              "id": "maos_china_mock_radar_q3c",
+              "mockId": "maos_china_mock_radar",
               "qCode": "3(c)",
-              "mockTitle": "Mao's China Mock Paper 4 (Life in Mao's China, 1949–76)",
+              "mockTitle": "Paper 3 Option 32 Radar Mock Paper: Health, Culture & Status of Women (1949–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "4-Mark Historical Interpretation",
               "marks": 4,
@@ -1570,14 +1570,14 @@ export const MOCK_BANK_MAOS_CHINA = {
               "stimulus": [],
               "sourceExtract": "<div><strong>Interpretation 1:</strong> From an account by historian Delia Davin, Woman-Work: Women and the Party in Revolutionary China (1976)<br>\"“Maoist rule transformed the lives of Chinese women to an extent unseen in earlier centuries. By outlawing foot binding, arranged marriage, and concubinage through the 1950 Marriage Law, and drawing millions of women into paid agriculture, factories, and literacy drives, the Communist Party shattered traditional patriarchal family authority and gave women vital legal dignity.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Interpretation 2:</strong> From an account by historian Judith Stacey, Patriarchy and Socialist Revolution in China (1983)<br>\"“Despite real legal advances, Maoist policies never delivered full equality for women. Collectivisation and communes placed a crushing double burden on wives—demanding full agricultural labour alongside unpaid housework once communal canteens closed. Meanwhile, rural sons stayed favoured to support ageing parents, and the CCP leadership itself remained overwhelmingly male.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source B (A photograph of women textile workers at the Wuhan No. 2 Cotton Mill (1966)):</strong> From an official China Pictorial photograph published in 1966 showing young female textile operatives running industrial spinning machines at Wuhan’s state cotton mill.<br><img src=\"/images/maos_china/l14_b3_wuhan_women_textile_1966.jpg\" alt=\"A photograph of women textile workers at the Wuhan No. 2 Cotton Mill (1966)\" style=\"max-width:100%;height:auto;margin:6px 0;\">Uniformed young women operate rows of modern spinning frames inside a bright state cotton factory. Praised in Mao’s slogan that “Women hold up half the sky”, millions of Chinese women entered paid factory jobs, literacy classes, and local government after the 1950 Marriage Law outlawed arranged child brides and concubinage.</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source C (From oral memories of a rural village woman recalling life in a 1958 commune):</strong> From a later oral testimony recorded by a woman who lived through collectivisation and the Great Leap Forward in rural Henan province.<br>“Before 1950 my grandmother’s feet were bound and girls had no voice over whom they married. Mao’s Marriage Law gave us the right to divorce cruel husbands, which saved many young wives. Yet inside the commune we rose before dawn to haul manure all day, then still had to mend clothes and care for elders at night—and never saw a woman leading our province.”</div>",
               "modelAnswer": "The interpretations differ because each historian focused on different evidence of women’s experiences. Interpretation 1 concentrates on official legal breakthroughs and expanding female employment—matching Source B’s evidence of women thriving as skilled industrial operatives in state factories. Interpretation 2 instead centres on grassroots rural testimony like Source C, highlighting how exhausting commune chores and male dominance inside the Party limited true liberation.",
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf"
           },
           {
-              "id": "maos_china_mock_kt4_q3d",
-              "mockId": "maos_china_mock_kt4",
+              "id": "maos_china_mock_radar_q3d",
+              "mockId": "maos_china_mock_radar",
               "qCode": "3(d)",
-              "mockTitle": "Mao's China Mock Paper 4 (Life in Mao's China, 1949–76)",
+              "mockTitle": "Paper 3 Option 32 Radar Mock Paper: Health, Culture & Status of Women (1949–76)",
               "paperCode": "Option 32 (1HI0/32)",
               "type": "16+4 Mark Historical Interpretation",
               "marks": 16,
@@ -1587,8 +1587,8 @@ export const MOCK_BANK_MAOS_CHINA = {
               "stimulus": [],
               "sourceExtract": "<div><strong>Interpretation 1:</strong> From an account by historian Delia Davin, Woman-Work: Women and the Party in Revolutionary China (1976)<br>\"“Maoist rule transformed the lives of Chinese women to an extent unseen in earlier centuries. By outlawing foot binding, arranged marriage, and concubinage through the 1950 Marriage Law, and drawing millions of women into paid agriculture, factories, and literacy drives, the Communist Party shattered traditional patriarchal family authority and gave women vital legal dignity.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Interpretation 2:</strong> From an account by historian Judith Stacey, Patriarchy and Socialist Revolution in China (1983)<br>\"“Despite real legal advances, Maoist policies never delivered full equality for women. Collectivisation and communes placed a crushing double burden on wives—demanding full agricultural labour alongside unpaid housework once communal canteens closed. Meanwhile, rural sons stayed favoured to support ageing parents, and the CCP leadership itself remained overwhelmingly male.”\"</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source B (A photograph of women textile workers at the Wuhan No. 2 Cotton Mill (1966)):</strong> From an official China Pictorial photograph published in 1966 showing young female textile operatives running industrial spinning machines at Wuhan’s state cotton mill.<br><img src=\"/images/maos_china/l14_b3_wuhan_women_textile_1966.jpg\" alt=\"A photograph of women textile workers at the Wuhan No. 2 Cotton Mill (1966)\" style=\"max-width:100%;height:auto;margin:6px 0;\">Uniformed young women operate rows of modern spinning frames inside a bright state cotton factory. Praised in Mao’s slogan that “Women hold up half the sky”, millions of Chinese women entered paid factory jobs, literacy classes, and local government after the 1950 Marriage Law outlawed arranged child brides and concubinage.</div><hr style=\"border:none;border-top:1px dashed #cbd5e1;margin:10px 0;\"><div><strong>Source C (From oral memories of a rural village woman recalling life in a 1958 commune):</strong> From a later oral testimony recorded by a woman who lived through collectivisation and the Great Leap Forward in rural Henan province.<br>“Before 1950 my grandmother’s feet were bound and girls had no voice over whom they married. Mao’s Marriage Law gave us the right to divorce cruel husbands, which saved many young wives. Yet inside the commune we rose before dawn to haul manure all day, then still had to mend clothes and care for elders at night—and never saw a woman leading our province.”</div>",
               "modelAnswer": "Interpretation 1 identifies genuine, historic transformations that altered daily life for millions of Chinese women after 1949. Delia Davin uses celebratory verbs like “transformed” and “shattered” to stress the clean break from imperial traditions. Under Mao’s 1950 Marriage Law, arranged marriages, concubines, child betrothal, and dowries were banned, while women gained equal rights to own land and divorce abusive husbands. Eradicating foot binding freed younger girls from lifelong physical crippling, and mass literacy classes taught millions to read alongside Pinyin. By 1966, women made up over a third of urban industrial workers—symbolised by national model textile operative Hao Jianxiu—winning personal wages and wider social respect.\n\nHowever, Interpretation 2 exposes sharp gaps between official slogans and lived experience, especially in the countryside. Judith Stacey’s critical phrasing—“crushing double burden” and “overwhelmingly male”—shifts focus from paper laws to everyday exhaustion. Male peasants often opposed divorce rights, forcing officials to ease enforcement by 1953, while rural communes still awarded women fewer daily work-points than men. When communal canteens collapsed during the Great Famine, wives returned to cooking and childcare on top of ten-hour farm shifts. Furthermore, traditional family ties faced strain as schools and Red Guards encouraged children to denounce parents, while virtually no woman except Jiang Qing reached the Politburo inner circle.\n\nOverall, I agree only partly with Interpretation 1. Compared with pre-1949 feudal customs, Mao’s China unquestionably improved women’s legal rights, literacy, and access to paid work, especially in towns. Yet because the CCP valued women primarily as extra economic labour rather than equal political leaders, traditional rural patriarchy survived inside villages—leaving true gender equality incomplete by 1976.",
-              "pdfUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf",
-              "mockUrl": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf"
+              "pdfUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf",
+              "mockUrl": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf"
           }
       ]
   }

@@ -208,7 +208,6 @@ async function main() {
     ['public/pdfs/mocks/aqa_elizabethan_england/aqa_elizabethan_england_mock_1_markscheme.pdf', null],
     ['public/pdfs/mocks/aqa_elizabethan_england/aqa_elizabethan_england_mock_2_markscheme.pdf', null],
     ['public/pdfs/mocks/aqa_elizabethan_england/aqa_elizabethan_england_mock_3_markscheme.pdf', null],
-    ['public/pdfs/aqa_elizabethan_england_mastery_pack_FULL.pdf', null],
     ['public/pdfs/aqa_elizabethan_england_scheme_of_work.pdf', 14],
     ['public/pdfs/aqa_elizabethan_england/aqa_elizabethan_england_source_bibliography.pdf', null],
   ];

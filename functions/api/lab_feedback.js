@@ -11,6 +11,7 @@
 const VALID_LABS = new Set([
   'evidence-audit',
   'historians-cut',
+  'causal-bridge',
   'cross-archive',
   'escape-rooms',
   'research-labs-hub',

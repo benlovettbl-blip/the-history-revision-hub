@@ -115,11 +115,6 @@ export default {
   ],
   "mock_exams": [
     {
-      "id": "rj_mastery_full",
-      "title": "Mastery Exam Pack (4 × 32-Mark Paper 2 B2 Mocks + Grade 9 WAGOLLs)",
-      "url": "/pdfs/richard_and_john_mastery_pack_FULL.pdf"
-    },
-    {
       "id": "rj_mock_1",
       "title": "Paper 2 Option B2 Summative Mock Paper 1 (32 Marks)",
       "url": "/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf",

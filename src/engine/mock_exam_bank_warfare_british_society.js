@@ -40,8 +40,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "4/4 marks — Fully developed with accurate Paper 1 Option 12 historical evidence."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf"
       }
     ],
     "lesson_2": [
@@ -85,8 +85,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf"
       }
     ],
     "lesson_3": [
@@ -130,8 +130,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf"
       }
     ],
     "lesson_4": [
@@ -176,8 +176,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "Level 4 (16/16 + 4/4 SPaG) — Sustained criteria-based thesis weighing three factors with accurate Tier-3 terminology."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
         "spag_marks": 4,
         "tariff": "16 Marks + 4 SPaG"
       }
@@ -213,8 +213,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "4/4 marks — Fully developed with accurate Paper 1 Option 12 historical evidence."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf"
       }
     ],
     "lesson_6": [
@@ -258,8 +258,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf"
       }
     ],
     "lesson_7": [
@@ -304,8 +304,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "Level 4 (16/16 + 4/4 SPaG) — Sustained criteria-based thesis weighing three factors with accurate Tier-3 terminology."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
         "spag_marks": 4,
         "tariff": "16 Marks + 4 SPaG"
       }
@@ -351,8 +351,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf"
       }
     ],
     "lesson_9": [
@@ -386,8 +386,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "4/4 marks — Fully developed with accurate Paper 1 Option 12 historical evidence."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf"
       }
     ],
     "lesson_10": [
@@ -431,8 +431,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf"
       }
     ],
     "lesson_11": [
@@ -477,8 +477,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "Level 4 (16/16 + 4/4 SPaG) — Sustained criteria-based thesis weighing three factors with accurate Tier-3 terminology."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
         "spag_marks": 4,
         "tariff": "16 Marks + 4 SPaG"
       }
@@ -524,8 +524,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf"
       }
     ],
     "lesson_13": [
@@ -559,8 +559,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "4/4 marks — Fully developed with accurate Paper 1 Option 12 historical evidence."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf"
       }
     ],
     "lesson_14": [
@@ -604,8 +604,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf"
       }
     ],
     "lesson_15": [
@@ -650,8 +650,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "Level 4 (16/16 + 4/4 SPaG) — Sustained criteria-based thesis weighing three factors with accurate Tier-3 terminology."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
         "spag_marks": 4,
         "tariff": "16 Marks + 4 SPaG"
       }
@@ -697,8 +697,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf"
       }
     ],
     "lesson_17": [
@@ -732,8 +732,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "4/4 marks — Fully developed with accurate Paper 1 Option 12 historical evidence."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
         "tariff": "4 Marks (2 × 2 Marks)"
       }
     ],
@@ -768,8 +768,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "4/4 marks — Fully developed with accurate Paper 1 Option 12 historical evidence."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
         "tariff": "4 Marks (2 × 2 Marks)"
       }
     ],
@@ -804,8 +804,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "4/4 marks — Fully developed with accurate Paper 1 Option 12 historical evidence."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
         "tariff": "4 Marks (2 × 2 Marks)"
       }
     ],
@@ -840,8 +840,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "4/4 marks — Fully developed with accurate Paper 1 Option 12 historical evidence."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
         "tariff": "4 Marks (2 × 2 Marks)"
       }
     ],
@@ -876,8 +876,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "4/4 marks — Fully developed with accurate Paper 1 Option 12 historical evidence."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
         "tariff": "4 Marks (2 × 2 Marks)"
       }
     ],
@@ -912,8 +912,8 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "verdict": "4/4 marks — Fully developed with accurate Paper 1 Option 12 historical evidence."
           }
         },
-        "pdfUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",
         "tariff": "4 Marks (2 × 2 Marks)"
       }
     ]

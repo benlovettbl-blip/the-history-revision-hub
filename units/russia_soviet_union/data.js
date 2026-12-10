@@ -25406,28 +25406,64 @@ window.UNIT_DATA = {
   ],
   "mock_exams": [
     {
-      "id": "russia_mock_kt1",
-      "title": "Paper 3 Option 30 • Key Topic 1 Timed Mock & Mark Scheme (52m)",
-      "url": "/pdfs/russia_soviet_union/russia_soviet_union_kt1_mastery_pack.pdf",
-      "has_mark_scheme": true
+      "id": "russia_soviet_union_mock_a",
+      "title": "Paper 3 Option 30 Mock Paper A: The 1917 Revolutions & Bolshevik Seizure of Power",
+      "url": "/units/russia_soviet_union/russia_soviet_union_mock_a.html",
+      "question_booklet_url": "/units/russia_soviet_union/russia_soviet_union_mock_a_question_booklet.html",
+      "sources_booklet_url": "/units/russia_soviet_union/russia_soviet_union_mock_a_sources_booklet.html",
+      "paper_pdf_url": "/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_a.pdf",
+      "has_mark_scheme": true,
+      "mark_scheme_url": "/units/russia_soviet_union/russia_soviet_union_mock_a_mark_scheme.html",
+      "mark_scheme_pdf_url": "/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_a_mark_scheme.pdf",
+      "paper_reference": "1HI0/30 (Paper 3)",
+      "total_marks": 52,
+      "time_minutes": 80,
+      "spag_marks": 4
     },
     {
-      "id": "russia_mock_kt2",
-      "title": "Paper 3 Option 30 • Key Topic 2 Timed Mock & Mark Scheme (52m)",
-      "url": "/pdfs/russia_soviet_union/russia_soviet_union_kt2_mastery_pack.pdf",
-      "has_mark_scheme": true
+      "id": "russia_soviet_union_mock_b",
+      "title": "Paper 3 Option 30 Mock Paper B: Brest-Litovsk, Civil War & Economic Shift (1917–24)",
+      "url": "/units/russia_soviet_union/russia_soviet_union_mock_b.html",
+      "question_booklet_url": "/units/russia_soviet_union/russia_soviet_union_mock_b_question_booklet.html",
+      "sources_booklet_url": "/units/russia_soviet_union/russia_soviet_union_mock_b_sources_booklet.html",
+      "paper_pdf_url": "/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_b.pdf",
+      "has_mark_scheme": true,
+      "mark_scheme_url": "/units/russia_soviet_union/russia_soviet_union_mock_b_mark_scheme.html",
+      "mark_scheme_pdf_url": "/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_b_mark_scheme.pdf",
+      "paper_reference": "1HI0/30 (Paper 3)",
+      "total_marks": 52,
+      "time_minutes": 80,
+      "spag_marks": 4
     },
     {
-      "id": "russia_mock_kt3",
-      "title": "Paper 3 Option 30 • Key Topic 3 Timed Mock & Mark Scheme (52m)",
-      "url": "/pdfs/russia_soviet_union/russia_soviet_union_kt3_mastery_pack.pdf",
-      "has_mark_scheme": true
+      "id": "russia_soviet_union_mock_c",
+      "title": "Paper 3 Option 30 Mock Paper C: Stalin’s Rise & The Great Terror (1924–41)",
+      "url": "/units/russia_soviet_union/russia_soviet_union_mock_c.html",
+      "question_booklet_url": "/units/russia_soviet_union/russia_soviet_union_mock_c_question_booklet.html",
+      "sources_booklet_url": "/units/russia_soviet_union/russia_soviet_union_mock_c_sources_booklet.html",
+      "paper_pdf_url": "/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_c.pdf",
+      "has_mark_scheme": true,
+      "mark_scheme_url": "/units/russia_soviet_union/russia_soviet_union_mock_c_mark_scheme.html",
+      "mark_scheme_pdf_url": "/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_c_mark_scheme.pdf",
+      "paper_reference": "1HI0/30 (Paper 3)",
+      "total_marks": 52,
+      "time_minutes": 80,
+      "spag_marks": 4
     },
     {
-      "id": "russia_mock_kt4",
-      "title": "Paper 3 Option 30 • Key Topic 4 Timed Mock & Mark Scheme (52m)",
-      "url": "/pdfs/russia_soviet_union/russia_soviet_union_kt4_mastery_pack.pdf",
-      "has_mark_scheme": true
+      "id": "russia_soviet_union_mock_radar",
+      "title": "Paper 3 Option 30 Radar Mock Paper: Collectivisation, Five-Year Plans & Daily Life (1924–41)",
+      "url": "/units/russia_soviet_union/russia_soviet_union_mock_radar.html",
+      "question_booklet_url": "/units/russia_soviet_union/russia_soviet_union_mock_radar_question_booklet.html",
+      "sources_booklet_url": "/units/russia_soviet_union/russia_soviet_union_mock_radar_sources_booklet.html",
+      "paper_pdf_url": "/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_radar.pdf",
+      "has_mark_scheme": true,
+      "mark_scheme_url": "/units/russia_soviet_union/russia_soviet_union_mock_radar_mark_scheme.html",
+      "mark_scheme_pdf_url": "/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_radar_mark_scheme.pdf",
+      "paper_reference": "1HI0/30 (Paper 3)",
+      "total_marks": 52,
+      "time_minutes": 80,
+      "spag_marks": 4
     }
   ],
   "geographical_locations": [

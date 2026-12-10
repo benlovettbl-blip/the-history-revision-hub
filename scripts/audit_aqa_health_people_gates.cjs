@@ -214,7 +214,6 @@ async function main() {
     ['public/pdfs/mocks/aqa_health_people/aqa_health_people_mock_1_markscheme.pdf', null],
     ['public/pdfs/mocks/aqa_health_people/aqa_health_people_mock_2_markscheme.pdf', null],
     ['public/pdfs/mocks/aqa_health_people/aqa_health_people_mock_3_markscheme.pdf', null],
-    ['public/pdfs/aqa_health_people_mastery_pack_FULL.pdf', null],
     ['public/pdfs/aqa_health_people_scheme_of_work.pdf', 17],
     ['public/pdfs/aqa_health_people/aqa_health_people_source_bibliography.pdf', null],
   ];

@@ -927,11 +927,25 @@ function buildUnit() {
     },
   ];
 
-  const mock_exams = [1, 2, 3, 4].map((kt) => ({
-    id: `russia_mock_kt${kt}`,
-    title: `Paper 3 Option 30 • Key Topic ${kt} Timed Mock & Mark Scheme (52m)`,
-    url: `/pdfs/russia_soviet_union/russia_soviet_union_kt${kt}_mastery_pack.pdf`,
+  const mock_exams = [
+    ['russia_soviet_union_mock_a', 'Paper 3 Option 30 Mock Paper A: The 1917 Revolutions & Bolshevik Seizure of Power'],
+    ['russia_soviet_union_mock_b', 'Paper 3 Option 30 Mock Paper B: Brest-Litovsk, Civil War & Economic Shift (1917–24)'],
+    ['russia_soviet_union_mock_c', 'Paper 3 Option 30 Mock Paper C: Stalin’s Rise & The Great Terror (1924–41)'],
+    ['russia_soviet_union_mock_radar', 'Paper 3 Option 30 Radar Mock Paper: Collectivisation, Five-Year Plans & Daily Life (1924–41)'],
+  ].map(([id, title]) => ({
+    id,
+    title,
+    url: `/units/russia_soviet_union/${id}.html`,
+    question_booklet_url: `/units/russia_soviet_union/${id}_question_booklet.html`,
+    sources_booklet_url: `/units/russia_soviet_union/${id}_sources_booklet.html`,
+    paper_pdf_url: `/pdfs/mocks/russia_soviet_union/${id}.pdf`,
     has_mark_scheme: true,
+    mark_scheme_url: `/units/russia_soviet_union/${id}_mark_scheme.html`,
+    mark_scheme_pdf_url: `/pdfs/mocks/russia_soviet_union/${id}_mark_scheme.pdf`,
+    paper_reference: '1HI0/30 (Paper 3)',
+    total_marks: 52,
+    time_minutes: 80,
+    spag_marks: 4,
   }));
 
   const geographical_locations = [

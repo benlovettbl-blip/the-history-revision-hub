@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-10T13:10:13.808Z",
+  "updatedAt": "2026-12-10T16:35:40.934Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "dda4c851576d8c4e555340f67c0f014ea17bffae85bcc24b65c181dcb4df8279",
@@ -11951,6 +11951,510 @@
       "bytes": 1738841,
       "mtimeMs": 1796058880570,
       "uploadedAt": "2026-12-09T23:56:01.452Z"
+    },
+    "pdfs/mocks/maos_china/maos_china_mock_kt3.pdf": {
+      "sha256": "9cf075ab82883b89317fd301be7ffeedb84e8558515ba1f8ee4d71eb3e73dc5b",
+      "md5": "75bb194c1ee58aa813fc9d2dc093bae3",
+      "bytes": 1324237,
+      "mtimeMs": 1796779832867,
+      "uploadedAt": "2026-12-10T15:47:35.172Z"
+    },
+    "pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_pack.pdf": {
+      "sha256": "c0dd44f85a7c878c027e3b9ba16323816a048c778f5c1358f866ac248735718a",
+      "md5": "2bb63b409d5c02f42e5759cf81aee351",
+      "bytes": 519951,
+      "mtimeMs": 1796724072581,
+      "uploadedAt": "2026-12-10T15:47:35.179Z"
+    },
+    "pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_pack.pdf": {
+      "sha256": "18d42121969bd291ccaf6f84dea0592a4e02900d95dc4f8de4957f63a81debb4",
+      "md5": "af99fca8b9b00ff60d9575d76d2f3f68",
+      "bytes": 462230,
+      "mtimeMs": 1796723096851,
+      "uploadedAt": "2026-12-10T15:47:35.203Z"
+    },
+    "pdfs/mocks/ocr_alexander/ocr_alexander_mock_pack.pdf": {
+      "sha256": "93f6e7ded3c452355e1c1813d04e198fe5722c86e3d949752f219d84075869de",
+      "md5": "cf2dbb8e382614e8bc2436b3ca08a636",
+      "bytes": 523024,
+      "mtimeMs": 1796723103319,
+      "uploadedAt": "2026-12-10T15:47:35.232Z"
+    },
+    "pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_pack.pdf": {
+      "sha256": "ce97dd4d86860dcb48bffd5b1ab021a700ec649f2a2f3399d98e72693f444656",
+      "md5": "a89271edc6edc822591db1466f7d78f2",
+      "bytes": 490356,
+      "mtimeMs": 1796724030299,
+      "uploadedAt": "2026-12-10T15:47:35.278Z"
+    },
+    "pdfs/mocks/maos_china/maos_china_mock_kt1.pdf": {
+      "sha256": "e941b569f11e63fe4a65fb3a97ad74350a0df6c9ff9c4e47810e8636084e15ad",
+      "md5": "54de03c253bcb95dd06ec5bff1a1f565",
+      "bytes": 1141072,
+      "mtimeMs": 1796779829712,
+      "uploadedAt": "2026-12-10T15:47:35.453Z"
+    },
+    "pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_kt4.pdf": {
+      "sha256": "5d100fd910ccc34a04d5816aadc81974379c6b11c88bc5521c22d45c127ab864",
+      "md5": "0236e7cfff72f554a1b124618ab64df9",
+      "bytes": 760816,
+      "mtimeMs": 1796517936965,
+      "uploadedAt": "2026-12-10T15:47:35.499Z"
+    },
+    "pdfs/mocks/maos_china/maos_china_mock_kt4.pdf": {
+      "sha256": "cf17b1a4bc672376a39e598d4e426fa1581b5c72ec86a6a7417905cec111f22a",
+      "md5": "4619d8997067be64f119512784d169f1",
+      "bytes": 1170600,
+      "mtimeMs": 1796779834286,
+      "uploadedAt": "2026-12-10T15:47:35.542Z"
+    },
+    "pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_kt1.pdf": {
+      "sha256": "27d5da7b10da100dbaf8807f1e39fb272a9c26dbda85813806f97f3c38fec44d",
+      "md5": "cb2f52c9b18c7e5341f29fa3ef05ff5a",
+      "bytes": 605517,
+      "mtimeMs": 1796517932570,
+      "uploadedAt": "2026-12-10T15:47:35.573Z"
+    },
+    "pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_kt2.pdf": {
+      "sha256": "7d19ff824632b896d3bad0bd25062c91c85ecd33cf46935fe5d703d4abe06113",
+      "md5": "c0712514d3985d2510b3178b386b640d",
+      "bytes": 1132742,
+      "mtimeMs": 1796517934217,
+      "uploadedAt": "2026-12-10T15:47:35.590Z"
+    },
+    "pdfs/mocks/maos_china/maos_china_mock_kt2.pdf": {
+      "sha256": "3ec0559a7057fd5fe2e7dbb9d743596f8b9a1fe05531f137a4439a10b060a4ee",
+      "md5": "a9987367d13b1403d63e9bb9c6e48362",
+      "bytes": 1325832,
+      "mtimeMs": 1796779831352,
+      "uploadedAt": "2026-12-10T15:47:35.599Z"
+    },
+    "pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_kt3.pdf": {
+      "sha256": "2d159578f1c84d79b472604ca02acd45091f33d938d903eba081edb9d8ded84f",
+      "md5": "1f5ed15fba3b050b6aa5758bc292dfc2",
+      "bytes": 1120533,
+      "mtimeMs": 1796517935629,
+      "uploadedAt": "2026-12-10T15:47:35.601Z"
+    },
+    "pdfs/mocks/cold_war/cold_war_mock_c_mark_scheme.pdf": {
+      "sha256": "e92dc081c740de4f63774d851ae43ace6e2111a85d6296b5c4347eacb0e1705a",
+      "md5": "d45dbaea5d347e76f4cf51aebc4f4320",
+      "bytes": 403532,
+      "mtimeMs": 1796918133080,
+      "uploadedAt": "2026-12-10T16:02:16.425Z"
+    },
+    "pdfs/mocks/cold_war/cold_war_mock_a_mark_scheme.pdf": {
+      "sha256": "1cd965c5d450d464966c806f5af4d3d2c016e193260dc55d6869d0362797151a",
+      "md5": "c9542ed955c423d99229ed5b528e08a2",
+      "bytes": 401178,
+      "mtimeMs": 1796918131230,
+      "uploadedAt": "2026-12-10T16:02:16.437Z"
+    },
+    "pdfs/mocks/cold_war/cold_war_mock_radar_mark_scheme.pdf": {
+      "sha256": "49cc8f531bbd9bc8ac2d2eeb9a2ef4577d43622aff62e1544ba6a7ad108b8a2e",
+      "md5": "06ebde4566b531d4e2755d05a0eaf080",
+      "bytes": 401204,
+      "mtimeMs": 1796918133831,
+      "uploadedAt": "2026-12-10T16:02:16.469Z"
+    },
+    "pdfs/mocks/maos_china/maos_china_mock_a.pdf": {
+      "sha256": "deb3e08394caa8a8526c4d78647695023eec5100f1c5d277bb683685f5b1768d",
+      "md5": "5cae9973f76623d73fb7bc20c90a3d8d",
+      "bytes": 563972,
+      "mtimeMs": 1796920310610,
+      "uploadedAt": "2026-12-10T16:35:39.358Z"
+    },
+    "pdfs/mocks/maos_china/maos_china_mock_a_mark_scheme.pdf": {
+      "sha256": "87ab07d6ee2d967ab447536ba0790f07a1e1c02dedae6a0b0a066703e2db5f26",
+      "md5": "7245b893ec6e4e479bba0fcab592125d",
+      "bytes": 157925,
+      "mtimeMs": 1796920311260,
+      "uploadedAt": "2026-12-10T16:35:39.285Z"
+    },
+    "pdfs/mocks/maos_china/maos_china_mock_a_sources_booklet.pdf": {
+      "sha256": "c5cea29c1a885e39f5f2422ce8c585b59ebc1fe429ce3fa6f349dca0ef97bc5f",
+      "md5": "c72acb444c8bcfa52b2fe6440f854c06",
+      "bytes": 251090,
+      "mtimeMs": 1796920310418,
+      "uploadedAt": "2026-12-10T16:35:39.218Z"
+    },
+    "pdfs/mocks/cold_war/cold_war_mock_b_mark_scheme.pdf": {
+      "sha256": "ddaeae1d302a56fd439be4ba43455a004ae98ed21eea94108c6e418cf2bd1c46",
+      "md5": "81a81cf512dafa040568cfe69da2f1d3",
+      "bytes": 388969,
+      "mtimeMs": 1796918132292,
+      "uploadedAt": "2026-12-10T16:02:16.600Z"
+    },
+    "pdfs/mocks/maos_china/maos_china_mock_b_question_booklet.pdf": {
+      "sha256": "15f6047c9f9ef86aae4fd9b98eb896ab8ccc97f667ff05259243d2d5bb2401ad",
+      "md5": "1b532a485594886467ba19f7e3894cfa",
+      "bytes": 436756,
+      "mtimeMs": 1796920311854,
+      "uploadedAt": "2026-12-10T16:35:39.187Z"
+    },
+    "pdfs/mocks/maos_china/maos_china_mock_b_sources_booklet.pdf": {
+      "sha256": "0f5a2538f77b929d1830b95b5a9cc3b9bf9c698b962f5090be7f462675510f76",
+      "md5": "0ba2667e6a0f347bfccf454ece2149de",
+      "bytes": 354709,
+      "mtimeMs": 1796920312751,
+      "uploadedAt": "2026-12-10T16:35:39.244Z"
+    },
+    "pdfs/mocks/maos_china/maos_china_mock_b.pdf": {
+      "sha256": "1a775765543eb8756712e4302491cc60f7f5bea14ffe8d7803f566e18ff01f51",
+      "md5": "28a91af3597ffa909f876c336aafd6f6",
+      "bytes": 724681,
+      "mtimeMs": 1796920312887,
+      "uploadedAt": "2026-12-10T16:35:39.419Z"
+    },
+    "pdfs/mocks/maos_china/maos_china_mock_c_mark_scheme.pdf": {
+      "sha256": "5c1399effb0269b22f0b297022cf96f52235acd58076e1685f0282597f338208",
+      "md5": "db3944eae1ae98d057f49a3f57eead3a",
+      "bytes": 156601,
+      "mtimeMs": 1796920315635,
+      "uploadedAt": "2026-12-10T16:35:39.476Z"
+    },
+    "pdfs/mocks/maos_china/maos_china_mock_b_mark_scheme.pdf": {
+      "sha256": "341aa5bc8699d3ed90647f49a3dc95c3293ea27cb872f770a7162fc459ecc32c",
+      "md5": "72774a59770c250906eae316468c646b",
+      "bytes": 153182,
+      "mtimeMs": 1796920313458,
+      "uploadedAt": "2026-12-10T16:35:39.228Z"
+    },
+    "pdfs/mocks/maos_china/maos_china_mock_c_question_booklet.pdf": {
+      "sha256": "a5a83227c81ec3e2d39e0dfbc414b9004ac4357bd27afcd4c44cfe72576d7360",
+      "md5": "3de3b5dc5085dbb845346d4c0c4940ca",
+      "bytes": 378493,
+      "mtimeMs": 1796920314021,
+      "uploadedAt": "2026-12-10T16:35:39.442Z"
+    },
+    "pdfs/mocks/maos_china/maos_china_mock_c_sources_booklet.pdf": {
+      "sha256": "6f2225f02ea750f1718b7f2c2f69175d87ccb0166bdf478a969d7f1c5708ecf7",
+      "md5": "105450598115940859408326964c7e54",
+      "bytes": 366009,
+      "mtimeMs": 1796920314905,
+      "uploadedAt": "2026-12-10T16:35:39.447Z"
+    },
+    "pdfs/mocks/maos_china/maos_china_mock_radar_sources_booklet.pdf": {
+      "sha256": "38c08075b9759134f294f7bfadc3e946f5c6488cb1b9709d9cd365011d5fa2d9",
+      "md5": "d0cc241dedd5a298c49699625513dfed",
+      "bytes": 265684,
+      "mtimeMs": 1796920317082,
+      "uploadedAt": "2026-12-10T16:35:39.587Z"
+    },
+    "pdfs/mocks/maos_china/maos_china_mock_radar_question_booklet.pdf": {
+      "sha256": "94df96506f4c3d55109632b47fc17c9efbcd7e600b7bb8e85744f2f16c0a5cff",
+      "md5": "429e1dba96c67a798356b590540e6af1",
+      "bytes": 519696,
+      "mtimeMs": 1796920316155,
+      "uploadedAt": "2026-12-10T16:35:39.516Z"
+    },
+    "pdfs/mocks/maos_china/maos_china_mock_radar_mark_scheme.pdf": {
+      "sha256": "13e88aa8b2ac6ee948320347af8338dad5983018c4a410d8aa1116470987d1c4",
+      "md5": "892d2f3bc56856eb0842617c4aacf888",
+      "bytes": 160226,
+      "mtimeMs": 1796920317788,
+      "uploadedAt": "2026-12-10T16:35:39.489Z"
+    },
+    "pdfs/mocks/maos_china/maos_china_mock_a_question_booklet.pdf": {
+      "sha256": "929442eb7aa67c038eb8fa35a9460b530e60923fa9bb667a053df48d56339b1b",
+      "md5": "a8319bdaaa877d88edf0e7e43334bbc9",
+      "bytes": 379102,
+      "mtimeMs": 1796920309290,
+      "uploadedAt": "2026-12-10T16:35:39.166Z"
+    },
+    "pdfs/mocks/maos_china/maos_china_mock_c.pdf": {
+      "sha256": "8f102930fdd3fcf497aa6bb902a6abef128fea3a8158a5898d17112e30c46a49",
+      "md5": "902fbfd64a2f33cc74500de16daecf1d",
+      "bytes": 677593,
+      "mtimeMs": 1796920315031,
+      "uploadedAt": "2026-12-10T16:35:39.632Z"
+    },
+    "pdfs/mocks/maos_china/maos_china_mock_radar.pdf": {
+      "sha256": "55b4bc03ad621c06118a0605a8f0b20897c6becc3de2b20b2b7f535f2f41064c",
+      "md5": "26ff253c9e9a976e8bae2c12d27cfaf6",
+      "bytes": 718603,
+      "mtimeMs": 1796920317213,
+      "uploadedAt": "2026-12-10T16:35:39.937Z"
+    },
+    "pdfs/mocks/ocr_alexander/ocr_alexander_mock_2_markscheme.pdf": {
+      "sha256": "3a8f4a96f6c8863a678ccf69b250ff32a36d5899bb087e4dec20a4565c9507ba",
+      "md5": "9f2087aa1421652c028d0e642e712209",
+      "bytes": 127972,
+      "mtimeMs": 1796920186991,
+      "uploadedAt": "2026-12-10T16:35:39.638Z"
+    },
+    "pdfs/mocks/ocr_alexander/ocr_alexander_mock_1_markscheme.pdf": {
+      "sha256": "c4e021afb41a3ac90c291faf232647873707874935bc57c241241e7ea8bc8b45",
+      "md5": "5bf15df7a2299aacd6bc04d82eeff894",
+      "bytes": 131451,
+      "mtimeMs": 1796920186051,
+      "uploadedAt": "2026-12-10T16:35:39.648Z"
+    },
+    "pdfs/mocks/ocr_alexander/ocr_alexander_mock_1_paper.pdf": {
+      "sha256": "8d5b5ee3fd8993ba88fc5da04182d01395013d8772a33a6202aa834be16e905f",
+      "md5": "75106d3cef6b3af33e77d46387cbe403",
+      "bytes": 728575,
+      "mtimeMs": 1796920185599,
+      "uploadedAt": "2026-12-10T16:35:39.704Z"
+    },
+    "pdfs/mocks/ocr_alexander/ocr_alexander_mock_3_markscheme.pdf": {
+      "sha256": "a9e12efc8d59e71f3b03549040af7c177c1a0ffdf0fb1e1f8880b9595f3060b1",
+      "md5": "54e43e72bf8cd784117e29726990ceb6",
+      "bytes": 131549,
+      "mtimeMs": 1796920187871,
+      "uploadedAt": "2026-12-10T16:35:39.723Z"
+    },
+    "pdfs/mocks/ocr_alexander/ocr_alexander_mock_2_paper.pdf": {
+      "sha256": "87afd64598a60a53b1779699e5ed9e40784ddf07237d9dedf52a1766bc50b8d4",
+      "md5": "62ea674e2e472f15fd71b628509765fc",
+      "bytes": 1099859,
+      "mtimeMs": 1796920186514,
+      "uploadedAt": "2026-12-10T16:35:39.727Z"
+    },
+    "pdfs/mocks/ocr_alexander/ocr_alexander_mock_3_paper.pdf": {
+      "sha256": "2a598e4bbb1325963745e15104317b993f00ef68bfa3389624c186dfbe0ad483",
+      "md5": "d93ca25799d9ba2fe90ce3d98bb8ddeb",
+      "bytes": 566625,
+      "mtimeMs": 1796920187440,
+      "uploadedAt": "2026-12-10T16:35:39.800Z"
+    },
+    "pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_1_markscheme.pdf": {
+      "sha256": "d81a315b828d37a8b5fb9f18255a592e74c53f7c52eeb7082514ba0b283e9668",
+      "md5": "088b10f69106ebb2f7fb83d27152dbc4",
+      "bytes": 134312,
+      "mtimeMs": 1796920190565,
+      "uploadedAt": "2026-12-10T16:35:39.834Z"
+    },
+    "pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_1_paper.pdf": {
+      "sha256": "21270f6ad217fdd1e09d327a2ccc29617338a0a05e6006da6fd45116e6ead8f0",
+      "md5": "ad8bc11e1f507e7c5a011a22fa8d6b79",
+      "bytes": 395235,
+      "mtimeMs": 1796920190103,
+      "uploadedAt": "2026-12-10T16:35:39.855Z"
+    },
+    "pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_2_markscheme.pdf": {
+      "sha256": "3b4cf7729e637a9e56b504953e4252462aaca39d57aaf7f9e71f7b2118dcbf2a",
+      "md5": "c49a42c8a3f3dc7789b616d9ea998d4c",
+      "bytes": 127331,
+      "mtimeMs": 1796920191429,
+      "uploadedAt": "2026-12-10T16:35:39.860Z"
+    },
+    "pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_3_markscheme.pdf": {
+      "sha256": "739c16ccb496af656e12508a70ab5411bb3df89cdddf4904489ade00a97d5b77",
+      "md5": "4561bd67d0809e94c175ba1e586d3187",
+      "bytes": 134849,
+      "mtimeMs": 1796920192360,
+      "uploadedAt": "2026-12-10T16:35:39.912Z"
+    },
+    "pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_2_paper.pdf": {
+      "sha256": "9f7fe8c9af32f10ff91818e3472061649fae709137dc4c66175b97f62c122880",
+      "md5": "7b96d3d8123cb9e39b3859172154c962",
+      "bytes": 863688,
+      "mtimeMs": 1796920191009,
+      "uploadedAt": "2026-12-10T16:35:39.924Z"
+    },
+    "pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_1_markscheme.pdf": {
+      "sha256": "7eaa2be0b52439063facd86362de7647a9cf4cf4756e9abe33c097db1002d675",
+      "md5": "f061ea0df4a5d517ddd65bc99478f919",
+      "bytes": 130268,
+      "mtimeMs": 1796920181650,
+      "uploadedAt": "2026-12-10T16:35:39.964Z"
+    },
+    "pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_3_paper.pdf": {
+      "sha256": "8fa8a95a948a36b9023f2a1586b2a7bcee16913c6d6e058586663c0e7659fd4b",
+      "md5": "d1742f76beb0b509c7a360d39fd93103",
+      "bytes": 725283,
+      "mtimeMs": 1796920191925,
+      "uploadedAt": "2026-12-10T16:35:40.002Z"
+    },
+    "pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_1_paper.pdf": {
+      "sha256": "b435b3ad31446084cc59faaa7fb47f24309d472bf97003fcf4eac25903f5cdf6",
+      "md5": "11bf44c7f8d665471d8870a4d4c0cb64",
+      "bytes": 544457,
+      "mtimeMs": 1796920181222,
+      "uploadedAt": "2026-12-10T16:35:40.014Z"
+    },
+    "pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_2_paper.pdf": {
+      "sha256": "cce284f045257108cf2d63f3ee886483c30c5c61b25ce9f73d1b0529354d5b0c",
+      "md5": "3016e69f7b2d36560159129a2c30d9bd",
+      "bytes": 304403,
+      "mtimeMs": 1796920182076,
+      "uploadedAt": "2026-12-10T16:35:40.057Z"
+    },
+    "pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_2_markscheme.pdf": {
+      "sha256": "ceefc10f0a03eebd62dd70cbe4cbb66162177cddd7df6da2916c94daf0f31227",
+      "md5": "708f46068cf92d48eaf653e92c30202d",
+      "bytes": 135151,
+      "mtimeMs": 1796920182487,
+      "uploadedAt": "2026-12-10T16:35:40.070Z"
+    },
+    "pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_3_markscheme.pdf": {
+      "sha256": "011ce93f4e732c61d102b1f62f0806abfc76f18b0b2e47a9c06e7ef546502f00",
+      "md5": "c7cb41cba0794c7e8a830b86230d369b",
+      "bytes": 140424,
+      "mtimeMs": 1796920183358,
+      "uploadedAt": "2026-12-10T16:35:40.122Z"
+    },
+    "pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_1_markscheme.pdf": {
+      "sha256": "cce8c537649509b5bf21549205fe273c1f7bea2496c7b21814b23b04b7d34416",
+      "md5": "7920292510469491696d0b1d476c3e8e",
+      "bytes": 127595,
+      "mtimeMs": 1796920177080,
+      "uploadedAt": "2026-12-10T16:35:40.135Z"
+    },
+    "pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_3_paper.pdf": {
+      "sha256": "f9c201dbdde448646a951a9e6ac0cc320c8f116197241a40f54c6bfc6079ea22",
+      "md5": "09652fad50af0d957d625dc05639fdd4",
+      "bytes": 306870,
+      "mtimeMs": 1796920182943,
+      "uploadedAt": "2026-12-10T16:35:40.168Z"
+    },
+    "pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_2_markscheme.pdf": {
+      "sha256": "e8ac30b6a6f231c3340fc0c24abdbfb5aeb8fb473dcbae757c4ddae9da645e78",
+      "md5": "d167a242d9d0addfd77131e4d52b4e62",
+      "bytes": 129526,
+      "mtimeMs": 1796920177978,
+      "uploadedAt": "2026-12-10T16:35:40.183Z"
+    },
+    "pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_1_paper.pdf": {
+      "sha256": "3c4b6c5c91923fd9a76cdfca92c7b71acb0c0925b8056addb82f4a3ca62fcc16",
+      "md5": "436f8063ef14f113092eaff7a7616ab9",
+      "bytes": 910431,
+      "mtimeMs": 1796920176366,
+      "uploadedAt": "2026-12-10T16:35:40.211Z"
+    },
+    "pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_2_paper.pdf": {
+      "sha256": "baefbe7ce34aa2ccc27b131dc32c88c3c80d01a533623c6f17bacae8e78233a8",
+      "md5": "5f37d7775f9692091bb243d50ec35864",
+      "bytes": 546839,
+      "mtimeMs": 1796920177555,
+      "uploadedAt": "2026-12-10T16:35:40.216Z"
+    },
+    "pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_3_markscheme.pdf": {
+      "sha256": "3466159abb612dd06e9e23fb6f0c668af5c78eb4b994bd6b63ef43de2af96b1d",
+      "md5": "295982dac9cf7b559aab7ce87b3ea846",
+      "bytes": 128249,
+      "mtimeMs": 1796920178856,
+      "uploadedAt": "2026-12-10T16:35:40.286Z"
+    },
+    "pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_3_paper.pdf": {
+      "sha256": "a26a3b23dde07ab5bb6ff1e9a3713ad91233abefec2647009ad60a82bd769e6a",
+      "md5": "16c9f5328e7e8f2ffb69bd3368010c58",
+      "bytes": 431178,
+      "mtimeMs": 1796920178446,
+      "uploadedAt": "2026-12-10T16:35:40.316Z"
+    },
+    "pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_a_mark_scheme.pdf": {
+      "sha256": "666279434ae7575d01bfa8f1beb001bee35f9da9cf5549da11599395894c191a",
+      "md5": "fba0b5d0545bc7dbd87365ee0145265f",
+      "bytes": 155417,
+      "mtimeMs": 1796920020433,
+      "uploadedAt": "2026-12-10T16:35:40.354Z"
+    },
+    "pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_a.pdf": {
+      "sha256": "305cc523b0cce38af0bc812057037946ebbb71a885e6091be22380708078fab1",
+      "md5": "a3f67ec2458cd76d923d8b79e5a819eb",
+      "bytes": 905138,
+      "mtimeMs": 1796920019788,
+      "uploadedAt": "2026-12-10T16:35:40.444Z"
+    },
+    "pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_b_mark_scheme.pdf": {
+      "sha256": "3c0636427a5ecc2e578e3f23accb96174016d15afab2439d6ca6fdd71b133722",
+      "md5": "0c571a1967c3bc42be67f5b9e40c5534",
+      "bytes": 153517,
+      "mtimeMs": 1796920022658,
+      "uploadedAt": "2026-12-10T16:35:40.459Z"
+    },
+    "pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_a_sources_booklet.pdf": {
+      "sha256": "978b475597ccb7d6f3ceba36fcc46514639e0e70bea85c47336490a3c9ca8f3a",
+      "md5": "1e837ae894b9a03cd1036f1ae07243f6",
+      "bytes": 279377,
+      "mtimeMs": 1796920019616,
+      "uploadedAt": "2026-12-10T16:35:40.477Z"
+    },
+    "pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_a_question_booklet.pdf": {
+      "sha256": "c86ae3d7fcf995456e67d7e80cb7fdf4c079becf33e232cb31765201b83652a7",
+      "md5": "016dbca8dd84f20b55a93a76bc890a9e",
+      "bytes": 692804,
+      "mtimeMs": 1796920018487,
+      "uploadedAt": "2026-12-10T16:35:40.490Z"
+    },
+    "pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_b_question_booklet.pdf": {
+      "sha256": "98d46821e5ab10669a2741c8aeef37b7f2f867f5461dd61437150180fe85e9c6",
+      "md5": "54f83397e75d2e3b37eec3b8f29c8cca",
+      "bytes": 929503,
+      "mtimeMs": 1796920021061,
+      "uploadedAt": "2026-12-10T16:35:40.568Z"
+    },
+    "pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_b_sources_booklet.pdf": {
+      "sha256": "cae3ac22459c7987014d7ad836d50e657d152ac6d2869ff33961abbc5b92dc40",
+      "md5": "8accefc2983e1d5e7752993a49148a9b",
+      "bytes": 739150,
+      "mtimeMs": 1796920021879,
+      "uploadedAt": "2026-12-10T16:35:40.579Z"
+    },
+    "pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_b.pdf": {
+      "sha256": "67d8faae8220b70cd97a7a4bd96b6f5995f900e21b894a5212d6a1c93dd0a967",
+      "md5": "d79270c9f6464397df0f383a29f65ed0",
+      "bytes": 1601429,
+      "mtimeMs": 1796920022037,
+      "uploadedAt": "2026-12-10T16:35:40.605Z"
+    },
+    "pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_c_mark_scheme.pdf": {
+      "sha256": "a7285abccc0bb4844aaae09f2c47672f01ac70c2cde5fbab371ebbbd2a03d4f0",
+      "md5": "e9b74aae6bf90ed03b49e654e58c6d0c",
+      "bytes": 153042,
+      "mtimeMs": 1796920024748,
+      "uploadedAt": "2026-12-10T16:35:40.623Z"
+    },
+    "pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_c_sources_booklet.pdf": {
+      "sha256": "99bf038662071d7c7c19503a4fdbfe9caae58ba6e426b9fde04d4730506aefae",
+      "md5": "7c8c63ce48ea572d1b75b7deb8c5524c",
+      "bytes": 204671,
+      "mtimeMs": 1796920024006,
+      "uploadedAt": "2026-12-10T16:35:40.698Z"
+    },
+    "pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_c.pdf": {
+      "sha256": "4c2504aec53735bf0102fe59128de440a8a0544f31c7d38009bfb3e34443c83e",
+      "md5": "a493555eecd9ba1743d395193eef7a25",
+      "bytes": 517252,
+      "mtimeMs": 1796920024152,
+      "uploadedAt": "2026-12-10T16:35:40.730Z"
+    },
+    "pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_c_question_booklet.pdf": {
+      "sha256": "711ce93dee2390c18d65d3abc5d5a089da542532d56a3cf97a01726e5394dac4",
+      "md5": "7a24e966f5d8282f50adfdd718a50898",
+      "bytes": 379132,
+      "mtimeMs": 1796920023237,
+      "uploadedAt": "2026-12-10T16:35:40.751Z"
+    },
+    "pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_radar_question_booklet.pdf": {
+      "sha256": "45edb9609250d60ad7c39face73874f83d34afb0a78ac6fd30685645520092ef",
+      "md5": "6e451d2b22da3b1376084adf0227884c",
+      "bytes": 470326,
+      "mtimeMs": 1796920025359,
+      "uploadedAt": "2026-12-10T16:35:40.767Z"
+    },
+    "pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_radar_mark_scheme.pdf": {
+      "sha256": "80c689fa79ec8fc0345adf2e03445fd1a74dc821d8fbd971ae7175ba00d11845",
+      "md5": "67337e0bc7ed2679da03aade7ab3db67",
+      "bytes": 159960,
+      "mtimeMs": 1796920026976,
+      "uploadedAt": "2026-12-10T16:35:40.772Z"
+    },
+    "pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_radar_sources_booklet.pdf": {
+      "sha256": "b3a4c9c0e4c0c77bb3535ae0470b469fd640ceaf4a703ef93ef6be37346bc6f7",
+      "md5": "1061393eb4af8b84ecb56cf0c62f0344",
+      "bytes": 369120,
+      "mtimeMs": 1796920026261,
+      "uploadedAt": "2026-12-10T16:35:40.772Z"
+    },
+    "pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_radar.pdf": {
+      "sha256": "42f0d0507e37bec12bda39f1faa71dca3f9c5bb5138b14e9357c30367b0123e8",
+      "md5": "1011731d02d74dd18609228ca78880ce",
+      "bytes": 772420,
+      "mtimeMs": 1796920026402,
+      "uploadedAt": "2026-12-10T16:35:40.934Z"
     }
   }
 }

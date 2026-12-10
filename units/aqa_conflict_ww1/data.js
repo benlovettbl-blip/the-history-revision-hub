@@ -102,11 +102,6 @@ export default {
   ],
   "mock_exams": [
     {
-      "id": "aqa_conflict_ww1_mastery_full",
-      "title": "Mastery Exam Pack (3 × Full 44-Mark AQA 8145/1B/A Mocks + Mark Schemes & Level 4 WAGOLLs)",
-      "url": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf"
-    },
-    {
       "id": "aqa_conflict_ww1_mock_1",
       "title": "AQA Paper 1 Sec B (8145/1B/A) Summative Mock Paper 1 (40 + 4 SPaG)",
       "url": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf",

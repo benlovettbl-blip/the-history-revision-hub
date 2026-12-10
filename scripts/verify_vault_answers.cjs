@@ -219,7 +219,9 @@ console.log('====================================================\n');
 
   console.log(`📊 Total Mastery Pack HTML files scanned: ${totalFilesScanned}`);
 
-  if (totalHtmlErrors > 0) {
+  if (totalFilesScanned === 0) {
+    console.log('✅ Stage 2 Passed: 0 legacy Mastery Pack HTML files remaining (skipped cleanly).');
+  } else if (totalHtmlErrors > 0) {
     hasErrors = true;
     console.error('\n🚨 HTML VAULT VERIFICATION FAILED!');
     console.error(

@@ -134,7 +134,6 @@ async function main() {
     ['public/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_2_markscheme.pdf', null],
     ['public/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_3_markscheme.pdf', null],
     ['public/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_4_markscheme.pdf', null],
-    ['public/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf', null],
     ['public/pdfs/anglo_saxon_norman_scheme_of_work.pdf', 13],
     ['public/pdfs/anglo_saxon_norman/anglo_saxon_norman_source_bibliography.pdf', null],
   ];

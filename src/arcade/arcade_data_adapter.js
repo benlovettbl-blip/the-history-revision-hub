@@ -387,7 +387,7 @@ function normalizeLessonQuizItem(rawQ, unitId, lessonTitle) {
   };
 }
 
-export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all') {
+export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all', options = {}) {
   const allLessons = (unitData && (unitData.lessons || unitData.subtopics)) || [];
   const rawScopeStr = String(scopeLesson ?? 'all');
   const isCumulativeScope = rawScopeStr.startsWith('upto_');
@@ -487,9 +487,66 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
   );
 
   // =========================================================
-  // TIMELINE BLITZ POOL (1 DISTINCT EVENT PER YEAR, BC/BCE & AD AWARE)
+  // TIMELINE BLITZ POOL (CURATED SIDECAR PRIORITY + FALLBACK, BC/BCE & AD AWARE)
   // =========================================================
   const rawMilestones = [];
+  const curatedTimeline = options?.curatedTimeline || null;
+  const curatedEras = Array.isArray(curatedTimeline?.eras) ? curatedTimeline.eras : [];
+  const curatedStreams = Array.isArray(curatedTimeline?.streamFilters)
+    ? curatedTimeline.streamFilters
+    : [];
+  const curatedEraMap = new Map(curatedEras.map((e) => [e.id, e]));
+  const curatedStreamMap = new Map(curatedStreams.map((s) => [s.id, s]));
+  const selectedLessonIndices = new Set(selectedLessons.map((s) => s.idx));
+
+  if (curatedTimeline && Array.isArray(curatedTimeline.milestones)) {
+    curatedTimeline.milestones.forEach((cm, mIdx) => {
+      const lessonIdx = Number.isFinite(Number(cm.lessonIndex)) ? Number(cm.lessonIndex) : -1;
+      const inSelected = lessonIdx < 0 || selectedLessonIndices.has(lessonIdx);
+      const isUnitBonus = isSingleLesson && !inSelected;
+      if (!inSelected && !isUnitBonus) return;
+      if (isUnitBonus && unitId === 'cme_new' && lessonIdx === 0) return;
+
+      const parsed =
+        parseHistoricalDate(cm.shortDate || cm.date) || parseHistoricalDate(cm.date || '');
+      const title = maskDatesInText(cm.shortTitle || cm.title || '');
+      if (!parsed || !title || isQuestionOrVagueHeading(title)) return;
+
+      const lessonObj = lessonIdx >= 0 ? allLessons[lessonIdx] : null;
+      const safeTopic = lessonObj
+        ? cleanSpoilerFreeTopic(cleanLessonTitle(lessonObj.title, lessonIdx))
+        : stripCleanText(cm.specTag || curatedTimeline.courseTitle || 'Chronology');
+      const eraObj = curatedEraMap.get(cm.era) || {};
+      const streamObj = curatedStreamMap.get(cm.stream) || {};
+      const detail = stripCleanText(cm.turningPoint || cm.catalyst || '');
+      const bridgeToNext = stripCleanText(cm.bridgeToNext || '');
+
+      rawMilestones.push({
+        id: String(cm.id || generateQuestionId(unitId, safeTopic, `cur_${mIdx}_${parsed.baseYear}`)),
+        numeric: parsed.numeric,
+        baseYear: parsed.baseYear,
+        isBC: parsed.isBC,
+        dateDisplay: parsed.display,
+        title,
+        detail,
+        bridgeToNext,
+        catalyst: stripCleanText(cm.catalyst || ''),
+        turningPoint: stripCleanText(cm.turningPoint || ''),
+        impact: stripCleanText(cm.impact || ''),
+        eraId: String(cm.era || ''),
+        eraLabel: stripCleanText(eraObj.code || eraObj.pillLabel || cm.era || ''),
+        eraColor: String(eraObj.accent || eraObj.color || ''),
+        streamId: String(cm.stream || ''),
+        streamLabel: stripCleanText(streamObj.label || cm.stream || ''),
+        stageNum: Number.isFinite(Number(cm.stageNum)) ? Number(cm.stageNum) : null,
+        lessonTitle: safeTopic,
+        lessonIdx: lessonIdx >= 0 ? lessonIdx : 0,
+        priority: isUnitBonus ? 2 : 0,
+        isCuratedTimeline: true,
+      });
+    });
+  }
+
   const timelineLessonSource = isSingleLesson
     ? [
         ...selectedLessons,
@@ -825,14 +882,15 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
 
   for (let i = 0; i < timelinePool.length; i++) {
     const m = timelinePool[i];
+    const baseExp = m.detail
+      ? `${m.dateDisplay}: ${m.title} — ${m.detail}`
+      : `${m.dateDisplay}: ${m.title}`;
     timelinePool[i] = enrichItemWithBlockAnchor({
       ...m,
       q: `When did "${m.title}" occur?`,
       a: m.dateDisplay,
       source: m.lessonTitle,
-      explanation: m.detail
-        ? `${m.dateDisplay}: ${m.title} — ${m.detail}`
-        : `${m.dateDisplay}: ${m.title}`,
+      explanation: m.bridgeToNext ? `${baseExp} Leads to: ${m.bridgeToNext}` : baseExp,
     });
   }
 
@@ -892,6 +950,16 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all')
     isSingleLesson,
     lessonsList,
     timelinePool,
+    timelineEras: curatedEras.map((e) => ({
+      id: String(e.id || ''),
+      code: stripCleanText(e.code || e.id || ''),
+      label: stripCleanText(e.pillLabel || e.title || e.code || e.id || ''),
+      color: String(e.accent || e.color || ''),
+    })),
+    timelineStreams: curatedStreams.map((s) => ({
+      id: String(s.id || ''),
+      label: stripCleanText(s.label || s.id || ''),
+    })),
     connectionsBoards,
     sprintPool,
     detectivePool,

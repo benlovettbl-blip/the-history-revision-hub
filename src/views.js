@@ -3242,6 +3242,109 @@ function getHubTimingStrategyRows(unitId) {
         actionLabel: '16+4 Mark Essay (31m)',
       },
     ];
+  } else if (unitId === 'ocr_persian_empire' || unitId === 'ocr_foundations_of_rome') {
+    const isRome = unitId === 'ocr_foundations_of_rome';
+    rows = [
+      {
+        tariff: '4 Marks',
+        type: 'Q1(a)–(c) Recall / Identify Factual Knowledge (Period Study Sec A)',
+        totalTime: '4 mins',
+        planSplit: '<strong>30s</strong> check exact ancient names, peoples &amp; dates BC',
+        writeSplit: '<strong>3.5 mins</strong> crisp factual answers (1m per point)',
+        actionMins: 4,
+        actionLabel: '4-Mark Recall (4m)',
+      },
+      {
+        tariff: '6 Marks',
+        type: 'Q2 Outline the main events / features of... (Period Study Sec A)',
+        totalTime: '6 mins',
+        planSplit: '<strong>1 min</strong> sequence 3 chronological beats',
+        writeSplit: '<strong>5 mins</strong> continuous analytical narrative with precise dates',
+        actionMins: 6,
+        actionLabel: '6-Mark Outline (6m)',
+      },
+      {
+        tariff: '10 Marks',
+        type: 'Q3 Using Passage A and your own knowledge, explain how far... (AO1 + AO3 Limb 1)',
+        totalTime: '12 mins',
+        planSplit: '<strong>2 mins</strong> pick Passage A details + counter-examples',
+        writeSplit: '<strong>10 mins</strong> balanced paragraphs with direct quotes &amp; own knowledge (0 provenance marks)',
+        actionMins: 12,
+        actionLabel: '10-Mark Passage (12m)',
+      },
+      {
+        tariff: '15 Marks',
+        type: 'Q4 Using Passage A and your own knowledge, explain how / how far... (AO1/AO2/AO3)',
+        totalTime: '18 mins',
+        planSplit: '<strong>3 mins</strong> plan change/continuity &amp; Passage A links',
+        writeSplit: '<strong>15 mins</strong> 3 developed paragraphs weaving quotes &amp; Period Study knowledge (0 provenance marks)',
+        actionMins: 18,
+        actionLabel: '15-Mark Passage (18m)',
+      },
+      {
+        tariff: '20+5 SPaG',
+        type: `Q5* Period Study Essay${isRome ? ' (must refer to >= 2 eras)' : ''} (Sec A)`,
+        totalTime: '25 mins',
+        planSplit: `<strong>5 mins</strong> balance 3 themes${isRome ? ' across at least two Roman eras' : ''}`,
+        writeSplit: '<strong>20 mins</strong> Intro + 3 thematic paragraphs + sustained judgement + SPaG check',
+        actionMins: 25,
+        actionLabel: '20+5 SPaG Essay (25m)',
+      },
+    ];
+  } else if (unitId === 'ocr_alexander' || unitId === 'ocr_cleopatra') {
+    const isAlex = unitId === 'ocr_alexander';
+    const q0 = isAlex ? '16' : '11';
+    const q1 = isAlex ? '17' : '12';
+    const q2 = isAlex ? '18' : '13';
+    const q3 = isAlex ? '19' : '14';
+    const q4 = isAlex ? '20*' : '15*';
+    rows = [
+      {
+        tariff: '5 Marks',
+        type: `Q${q0}(a)–(c) Discrete Factual Recall (Depth Study)`,
+        totalTime: '5 mins',
+        planSplit: '<strong>30s</strong> verify ancient names, places &amp; key events',
+        writeSplit: '<strong>4.5 mins</strong> accurate, direct answers (1m per point)',
+        actionMins: 5,
+        actionLabel: '5-Mark Recall (5m)',
+      },
+      {
+        tariff: '5 Marks',
+        type: `Q${q1} What can we learn from Source A about...? (AO3 Limb 1 Inference)`,
+        totalTime: '6 mins',
+        planSplit: '<strong>1 min</strong> select 2–3 key details in Source A',
+        writeSplit: '<strong>5 mins</strong> supported inferences with brief quotes (0 provenance evaluation)',
+        actionMins: 6,
+        actionLabel: '5-Mark Learn (6m)',
+      },
+      {
+        tariff: '5 Marks',
+        type: `Q${q2} Evaluate how accurate Source B is... (AO3 Limb 2 Provenance)`,
+        totalTime: '7 mins',
+        planSplit: '<strong>1 min</strong> check author, date, genre &amp; cross-references',
+        writeSplit: '<strong>6 mins</strong> accurate strengths + context/purpose limits using ancient sources',
+        actionMins: 7,
+        actionLabel: '5-Mark Accuracy (7m)',
+      },
+      {
+        tariff: '10 Marks',
+        type: `Q${q3} Explain why / How important... (AO1 + AO2 Explanation, 0 AO3)`,
+        totalTime: '10 mins',
+        planSplit: '<strong>2 mins</strong> organise 3 causal/analytical points',
+        writeSplit: '<strong>8 mins</strong> focused historical explanation with second-order links',
+        actionMins: 10,
+        actionLabel: '10-Mark Explain (10m)',
+      },
+      {
+        tariff: '20 Marks',
+        type: `Q${q4} Depth Essay using Source C &amp; prescribed sources (10m AO3, 0 SPaG)`,
+        totalTime: '17 mins',
+        planSplit: '<strong>3 mins</strong> map Source C + 3–4 prescribed texts/coins',
+        writeSplit: '<strong>14 mins</strong> evaluate nature/origin/purpose of ancient sources throughout + sustained judgement',
+        actionMins: 17,
+        actionLabel: '20-Mark Essay (17m)',
+      },
+    ];
   } else {
     // Paper 3 Modern Depth Study: USA 1954-75 & Weimar and Nazi Germany (90 Mins Total - Summer 2025+ Spec)
     rows = [
@@ -3452,7 +3555,64 @@ const AQA_PORTAL_UNITS = {
   },
 };
 
+const OCR_PORTAL_UNITS = {
+  ocr_persian_empire: {
+    paperCode: 'J198/01 Sec A',
+    paperName: 'Component 01 Section A: The Persian Empire, 559–465 BC',
+    searchHint: 'Select GCSE (9–1) Ancient History (J198) → Component 01 (Greece & Persia) Question Papers and Mark Schemes.',
+  },
+  ocr_alexander: {
+    paperCode: 'J198/01 Sec D',
+    paperName: 'Component 01 Section D: Alexander the Great, 356–323 BC',
+    searchHint: 'Select GCSE (9–1) Ancient History (J198) → Component 01 (Greece & Persia) Question Papers and Mark Schemes.',
+  },
+  ocr_foundations_of_rome: {
+    paperCode: 'J198/02 Sec A',
+    paperName: 'Component 02 Section A: The Foundations of Rome, 753–440 BC',
+    searchHint: 'Select GCSE (9–1) Ancient History (J198) → Component 02 (Rome and its Neighbours) Question Papers and Mark Schemes.',
+  },
+  ocr_cleopatra: {
+    paperCode: 'J198/02 Sec C',
+    paperName: 'Component 02 Section C: Cleopatra: Rome and Egypt, 69–30 BC',
+    searchHint: 'Select GCSE (9–1) Ancient History (J198) → Component 02 (Rome and its Neighbours) Question Papers and Mark Schemes.',
+  },
+};
+
 function renderOfficialPastPapers(container, unitId) {
+  const ocrMeta = OCR_PORTAL_UNITS[unitId];
+  if (ocrMeta) {
+    const ocrResourcesUrl = 'https://www.ocr.org.uk/qualifications/gcse/ancient-history-j198-from-2017/assessment/';
+    container.innerHTML = `
+      <div style="background: #ffffff; border: 2px solid #000000; border-radius: 4px; padding: 26px 28px; margin-bottom: 24px;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 14px; border-bottom: 2px solid #000000; padding-bottom: 16px; margin-bottom: 18px;">
+          <div>
+            <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; color: #000000;">
+              External Awarding-Body Portal &bull; ${ocrMeta.paperCode}
+            </div>
+            <h2 style="margin: 4px 0 6px 0; font-size: 1.45rem; font-weight: 900; font-family: 'Outfit', sans-serif; color: #000000;">
+              OCR Ancient History (J198) Past Papers Portal
+            </h2>
+            <p style="margin: 0; font-size: 0.9rem; color: #374151; max-width: 820px; line-height: 1.5;">
+              Official OCR GCSE (9–1) Ancient History (J198) question papers and mark schemes are hosted directly by OCR. Independent Practice Papers above are authored by The History Revision Hub and are not endorsed by OCR.
+            </p>
+          </div>
+          <div>
+            <span style="display: inline-block; background: #000000; color: #ffffff; padding: 6px 14px; border-radius: 3px; font-weight: 800; font-size: 0.8rem; letter-spacing: 0.5px;">
+              CODE: ${ocrMeta.paperCode}
+            </span>
+          </div>
+        </div>
+        <div style="background: #f8fafc; border: 1.5px solid #000000; border-radius: 4px; padding: 18px 20px; margin-bottom: 20px; font-size: 0.85rem; color: #1f2937;">
+          <strong>${ocrMeta.paperName}:</strong> ${ocrMeta.searchHint}
+        </div>
+        <a href="${ocrResourcesUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration: none; background: #000000; color: #ffffff; border: 2px solid #000000; padding: 11px 18px; border-radius: 4px; font-size: 0.86rem; font-weight: 800; display: inline-flex; align-items: center; gap: 8px;">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i> Open OCR Assessment Materials (J198)
+        </a>
+      </div>
+    `;
+    return;
+  }
+
   const aqaMeta = AQA_PORTAL_UNITS[unitId];
   if (aqaMeta) {
     const aqaResourcesUrl = 'https://www.aqa.org.uk/subjects/history/gcse/history-8145/assessment-resources';
@@ -3629,17 +3789,17 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
   } else if (unitId === 'russia_soviet_union') {
     specTitle = 'Paper 3: Russia and the Soviet Union, 1917–1941';
     specPaperRef = '1HI0/30';
-    defaultTime = '1 Hour 30 Mins';
+    defaultTime = '1 Hour 20 Mins';
     defaultMarks = '52 Marks + 4 SPaG';
     pacingSummary =
-      'Section A: 30 mins (Q1 6m, Q2 24m) &bull; Section B: 60 mins (Q3a 14m, Q3b 6m, Q3c 6m, Q3d 34m)';
+      'Section A: 26 mins (Q1 6m, Q2 20m) &bull; Section B: 54 mins (Q3a 12m, Q3b 6m, Q3c 6m, Q3d 30m)';
   } else if (unitId === 'maos_china') {
     specTitle = 'Paper 3: Mao’s China, 1945–76';
     specPaperRef = '1HI0/32';
-    defaultTime = '1 Hour 30 Mins';
+    defaultTime = '1 Hour 20 Mins';
     defaultMarks = '52 Marks + 4 SPaG';
     pacingSummary =
-      'Section A: 25 mins (Q1 6m, Q2 19m) &bull; Section B: 65 mins (Q3a 14m, Q3b 7m, Q3c 7m, Q3d 37m)';
+      'Section A: 26 mins (Q1 6m, Q2 20m) &bull; Section B: 54 mins (Q3a 12m, Q3b 6m, Q3c 6m, Q3d 30m)';
   } else if (unitId === 'anglo_saxon_norman') {
     specTitle = 'Paper 2: Anglo-Saxon and Norman England, c1060–88';
     specPaperRef = '1HI0/B1';
@@ -3744,15 +3904,47 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
     }
     defaultTime = '60 Minutes';
     pacingSummary = 'Single Section Duration: 60 mins &bull; Q1 (8m) &bull; Q2 (8m) &bull; Q3 (8m) &bull; Q4 (16m)';
+  } else if (unitId === 'ocr_persian_empire') {
+    specTitle = 'OCR Paper 1 Sec A: The Persian Empire, 559–465 BC';
+    specPaperRef = 'J198/01 Sec A';
+    defaultTime = '65 Minutes';
+    defaultMarks = '65 Marks (60 + 5 SPaG)';
+    pacingSummary =
+      'Period Study Duration: 65 mins &bull; Q1 (4m) &bull; Q2 (6m) &bull; Q3 (10m) &bull; Q4 (15m) &bull; Q5* (20m + 5 SPaG)';
+  } else if (unitId === 'ocr_foundations_of_rome') {
+    specTitle = 'OCR Paper 2 Sec A: The Foundations of Rome, 753–440 BC';
+    specPaperRef = 'J198/02 Sec A';
+    defaultTime = '65 Minutes';
+    defaultMarks = '65 Marks (60 + 5 SPaG)';
+    pacingSummary =
+      'Period Study Duration: 65 mins &bull; Q1 (4m) &bull; Q2 (6m) &bull; Q3 (10m) &bull; Q4 (15m) &bull; Q5* (20m + 5 SPaG, >=2 eras)';
+  } else if (unitId === 'ocr_alexander') {
+    specTitle = 'OCR Paper 1 Sec D: Alexander the Great, 356–323 BC';
+    specPaperRef = 'J198/01 Sec D';
+    defaultTime = '45 Minutes';
+    defaultMarks = '45 Marks (0 SPaG)';
+    pacingSummary =
+      'Depth Study Duration: 45 mins &bull; Q16 (5m) &bull; Q17 (5m) &bull; Q18 (5m) &bull; Q19 (10m) &bull; Q20* (20m)';
+  } else if (unitId === 'ocr_cleopatra') {
+    specTitle = 'OCR Paper 2 Sec C: Cleopatra: Rome and Egypt, 69–30 BC';
+    specPaperRef = 'J198/02 Sec C';
+    defaultTime = '45 Minutes';
+    defaultMarks = '45 Marks (0 SPaG)';
+    pacingSummary =
+      'Depth Study Duration: 45 mins &bull; Q11 (5m) &bull; Q12 (5m) &bull; Q13 (5m) &bull; Q14 (10m) &bull; Q15* (20m)';
   }
 
-  const defaultMins = defaultTime.includes('60')
-    ? 60
+  const defaultMins = defaultTime.includes('45')
+    ? 45
     : defaultTime.includes('55')
-    ? 55
-    : defaultTime.includes('30') || defaultTime.includes('90')
-      ? 90
-      : 80;
+      ? 55
+      : defaultTime.includes('60')
+        ? 60
+        : defaultTime.includes('65')
+          ? 65
+          : defaultTime.includes('30') || defaultTime.includes('90')
+            ? 90
+            : 80;
   if (window.hubExamTimerState && window.hubExamTimerState.interval) {
     clearInterval(window.hubExamTimerState.interval);
   }
@@ -3770,13 +3962,17 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
       : 'Return to Unit Overview';
 
   const formattedDefaultClock =
-    defaultMins === 55
-      ? '55:00'
-      : defaultMins === 60
-        ? '01:00:00'
-        : defaultMins === 90
-          ? '01:30:00'
-          : '01:20:00';
+    defaultMins === 45
+      ? '45:00'
+      : defaultMins === 55
+        ? '55:00'
+        : defaultMins === 60
+          ? '01:00:00'
+          : defaultMins === 65
+            ? '01:05:00'
+            : defaultMins === 90
+              ? '01:30:00'
+              : '01:20:00';
 
   let html = `
     <!-- Collapsible On-Demand Invigilator Exam Hall Clock -->
@@ -3829,7 +4025,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
           <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px; flex-wrap: wrap; gap: 8px;">
             <div>
               <div style="font-size: 0.78rem; font-weight: 800; color: #38bdf8; text-transform: uppercase; letter-spacing: 0.8px;">
-                ⏱ ${String(unitId || '').startsWith('aqa_') ? 'AQA GCSE History (8145)' : 'Pearson GCSE History'} &bull; Exam Timing Strategy &amp; Pacing Matrix
+                ⏱ ${String(unitId || '').startsWith('aqa_') ? 'AQA GCSE History (8145)' : String(unitId || '').startsWith('ocr_') ? 'OCR Ancient History (J198)' : 'Pearson GCSE History'} &bull; Exam Timing Strategy &amp; Pacing Matrix
               </div>
               <div style="font-size: 0.78rem; color: #d1d5db; margin-top: 2px;">
                 <strong>The Golden Rule:</strong> 1 Mark &asymp; 1.25 Minutes. Protect your marks by adhering strictly to the recommended planning vs. writing splits below.
@@ -3845,7 +4041,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
               <thead>
                 <tr style="background: #111827; color: #93c5fd; border-bottom: 1px solid #374151; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.5px;">
                   <th style="padding: 8px 12px;">Tariff</th>
-                  <th style="padding: 8px 12px;">${String(unitId || '').startsWith('aqa_') ? 'Question Type (AQA Specification)' : 'Question Type (Edexcel Specification)'}</th>
+                  <th style="padding: 8px 12px;">${String(unitId || '').startsWith('aqa_') ? 'Question Type (AQA Specification)' : String(unitId || '').startsWith('ocr_') ? 'Question Type (OCR J198 Specification)' : 'Question Type (Edexcel Specification)'}</th>
                   <th style="padding: 8px 12px;">Total Time</th>
                   <th style="padding: 8px 12px;">Planning &amp; Prep Split</th>
                   <th style="padding: 8px 12px;">Writing &amp; Evidence Split</th>
@@ -3890,10 +4086,10 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
       <!-- Sub Navigation Tabs: High-Contrast Monochrome -->
       <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; border-bottom: 2px solid #000000; padding-bottom: 2px;">
         <button id="tab-btn-official-mocks" class="btn" style="background: #000000; color: #ffffff; border: 2px solid #000000; border-bottom: none; padding: 9px 14px; border-radius: 4px 4px 0 0; font-weight: 800; cursor: pointer; font-size: 0.84rem; display: flex; align-items: center; gap: 7px; white-space: nowrap;">
-          <i class="fa-solid fa-graduation-cap"></i> Mastery &amp; Mock Papers
+          <i class="fa-solid fa-graduation-cap"></i> Mock Papers &amp; Mark Schemes
         </button>
         <button id="tab-btn-official-past-papers" class="btn" style="background: #ffffff; color: #000000; border: 2px solid #000000; border-bottom: none; padding: 9px 14px; border-radius: 4px 4px 0 0; font-weight: 700; cursor: pointer; font-size: 0.84rem; display: flex; align-items: center; gap: 7px; white-space: nowrap;">
-          <i class="fa-solid fa-arrow-up-right-from-square"></i> ${String(unitId || '').startsWith('aqa_') ? 'AQA Past Papers Portal' : 'Pearson Past Papers Portal'}
+          <i class="fa-solid fa-arrow-up-right-from-square"></i> ${String(unitId || '').startsWith('aqa_') ? 'AQA Past Papers Portal' : String(unitId || '').startsWith('ocr_') ? 'OCR Past Papers Portal' : 'Pearson Past Papers Portal'}
         </button>
         ${
           ['edexcel_medicine', 'eee', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(unitId)
@@ -3908,54 +4104,26 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
         ${(() => {
           const catEntry = getUnitCatalogEntry(unitId);
           if (!catEntry) return '';
-          const mp = catEntry.masteryExamPack || catEntry.masteryPack;
           const exInfo = catEntry.examInfographic;
-          if (!mp && !exInfo) return '';
-          const mpPdf = mp && mp.pdfUrl && isVerifiedPdf(mp.pdfUrl) ? mp.pdfUrl : '';
-          const editionsPills =
-            mp && Array.isArray(mp.editions) && mp.editions.length > 1
-              ? `<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;">` +
-                mp.editions
-                  .map((ed) => {
-                    const edPdf = ed.pdfUrl && isVerifiedPdf(ed.pdfUrl) ? ed.pdfUrl : '';
-                    const href = edPdf || ed.htmlUrl;
-                    return `<a href="${href}" target="_blank" style="text-decoration:none;font-size:0.74rem;font-weight:800;padding:4px 9px;border-radius:3px;border:1.5px solid #000;background:#f8fafc;color:#0f172a;display:inline-flex;align-items:center;gap:5px;"><i class="fa-solid ${edPdf ? 'fa-file-pdf' : 'fa-book-open'}"></i> ${ed.label}</a>`;
-                  })
-                  .join('') +
-                `</div>`
-              : '';
-          const exSlug = exInfo ? exInfo.slug || exInfo.id : '';
-          const exLabel = exInfo ? exInfo.label || exInfo.title : '';
+          if (!exInfo) return '';
+          const exSlug = exInfo.slug || exInfo.id || '';
+          const exLabel = exInfo.label || exInfo.title || 'Specification Exam Strategy Guide';
+          if (!exSlug) return '';
           return `
-            <div style="background: #f8fafc; border: 2px solid #000000; border-radius: 4px; padding: 18px 22px; margin-bottom: 22px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
+            <div style="background: #f8fafc; border: 2px solid #000000; border-radius: 4px; padding: 16px 22px; margin-bottom: 22px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
               <div style="flex: 1; min-width: 260px;">
-                <div style="font-size: 0.7rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: #4338ca; margin-bottom: 4px;">
-                  MASTERY EXAM PACK &amp; EXAM TECHNIQUE
+                <div style="font-size: 0.7rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: #1e3a8a; margin-bottom: 4px;">
+                  EXAM STRATEGY &amp; TIMING GUIDE
                 </div>
-                <div style="font-size: 1.15rem; font-weight: 900; color: #000000;">
-                  ${mp ? mp.title : 'Specification Exam Strategy Guide'}
+                <div style="font-size: 1.1rem; font-weight: 900; color: #000000;">
+                  ${exLabel}
                 </div>
                 <div style="font-size: 0.84rem; color: #334155; margin-top: 4px;">
-                  ${mp ? mp.desc : 'Question-by-question timing, mark allocation, and examiner technique.'}
+                  Question-by-question timing, mark allocation, and examiner technique.
                 </div>
-                ${editionsPills}
               </div>
               <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-                ${
-                  mp
-                    ? `<button type="button" onclick="if(window.openCurricularPillar){window.openCurricularPillar('${mp.htmlUrl}', '${mp.title.replace(/'/g, "\\'")}', '${mpPdf}', 'MASTERY_PACK');}else{window.open('${mp.htmlUrl}','_blank');}" style="background:#000000;color:#ffffff;border:2px solid #000000;padding:9px 14px;border-radius:4px;font-size:0.8rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px;"><i class="fa-solid fa-book-open-reader"></i> Read Mastery Pack</button>`
-                    : ''
-                }
-                ${
-                  mpPdf
-                    ? `<a href="${mpPdf}" target="_blank" download="${mp.downloadName || ''}" style="background:#ffffff;color:#000000;border:2px solid #000000;padding:9px 14px;border-radius:4px;font-size:0.8rem;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;gap:6px;"><i class="fa-solid fa-file-pdf" style="color:#dc2626;"></i> PDF (${mp.pages || 'A4'})</a>`
-                    : ''
-                }
-                ${
-                  exSlug
-                    ? `<button type="button" onclick="if(window.openInfographicModal){window.openInfographicModal('${exSlug}');}" style="background:#eff6ff;color:#1e3a8a;border:2px solid #1e3a8a;padding:9px 14px;border-radius:4px;font-size:0.8rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px;"><i class="fa-solid fa-graduation-cap"></i> ${exLabel}</button>`
-                    : ''
-                }
+                <button type="button" onclick="if(window.openInfographicModal){window.openInfographicModal('${exSlug}');}" style="background:#eff6ff;color:#1e3a8a;border:2px solid #1e3a8a;padding:9px 14px;border-radius:4px;font-size:0.8rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px;"><i class="fa-solid fa-graduation-cap"></i> ${exLabel}</button>
               </div>
             </div>
           `;
@@ -4006,16 +4174,29 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
       unitId === 'migrants_britain' ||
       unitId === 'warfare_british_society' ||
       String(unitId || '').startsWith('aqa_') ||
+      String(unitId || '').startsWith('ocr_') ||
       unitId === 'edexcel_medicine',
     );
     const msFileName =
-      mock.mark_scheme_url || `${paperUrl.replace(/\.html$/, '')}_mark_scheme.html`;
+      mock.mark_scheme_url || mock.markscheme_url || `${paperUrl.replace(/\.html$/, '')}_mark_scheme.html`;
     const fullMsUrl = msFileName.startsWith('/') ? msFileName : `/units/${unitId}/${msFileName}`;
+    const fullMsPdfUrl = mock.mark_scheme_pdf_url
+      ? mock.mark_scheme_pdf_url.startsWith('/')
+        ? mock.mark_scheme_pdf_url
+        : `/pdfs/mocks/${unitId}/${mock.mark_scheme_pdf_url}`
+      : fullMsUrl;
     const paperPdfUrl = mock.paper_pdf_url || '';
     const modelAnswersPdfUrl = mock.model_answers_pdf_url || '';
 
     const hasSeparateBooklets =
-      unitId === 'weimar_nazi_germany' || unitId === 'russia_soviet_union' || unitId === 'maos_china' || unitId === 'usa' || unitId === 'edexcel_medicine' || unitId === 'crime_punishment' || unitId === 'migrants_britain' || unitId === 'warfare_british_society';
+      unitId === 'weimar_nazi_germany' ||
+      unitId === 'usa' ||
+      unitId === 'edexcel_medicine' ||
+      unitId === 'crime_punishment' ||
+      unitId === 'migrants_britain' ||
+      unitId === 'warfare_british_society' ||
+      unitId === 'russia_soviet_union' ||
+      unitId === 'maos_china';
     const isRadarMock =
       mock.title.includes('Radar') ||
       mock.title.includes('Heat Map') ||
@@ -4127,7 +4308,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
               <a href="${fullMsUrl}" target="_blank" style="text-align: center; text-decoration: none; background: #ecfdf5; color: #065f46; border: 1.5px solid #059669; padding: 8px 6px; border-radius: 4px; font-size: 0.76rem; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 4px; transition: all 0.15s ease;" title="Staff Only: Open interactive mark scheme with model answers">
                 <i class="fa-solid fa-lock-open"></i> Interactive MS
               </a>
-              <a href="${fullMsUrl}" target="_blank" style="text-align: center; text-decoration: none; background: #ffffff; color: #065f46; border: 1.5px solid #059669; padding: 8px 6px; border-radius: 4px; font-size: 0.76rem; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 4px; transition: all 0.15s ease;" title="Staff Only: Open printable A4 Mark Scheme">
+              <a href="${fullMsPdfUrl}" target="_blank" style="text-align: center; text-decoration: none; background: #ffffff; color: #065f46; border: 1.5px solid #059669; padding: 8px 6px; border-radius: 4px; font-size: 0.76rem; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 4px; transition: all 0.15s ease;" title="Staff Only: Open printable A4 Mark Scheme">
                 <i class="fa-solid fa-file-lines" style="color: #16a34a;"></i> Printable MS
               </a>
             </div>

@@ -463,7 +463,8 @@ const guides = [
             <strong>1. Classroom Textbook:</strong> Pure 2-column <code>Lora</code> narrative (<code>Stage 1–5</code> headers) + Chronological Spine + Back-Cover Oral Recall Quiz (zero clutter).<br>
             <strong>2. Pupil Workbook:</strong> Center-Spine Mind-Map Canvas + Facing Verso (5 full-width Stage Boxes) &amp; Recto (zero-giveaway writing) + Exercise Notes + 6-Row Back Ledger.<br>
             <strong>3. Retrieval Companion:</strong> 3-Tier Difficulty Pips (<code>▸</code> / <code>▸▸</code> / <code>▸▸▸</code>) + Dual-Line Recall Prompts + Synchronized Rear <code>[✓][✗]</code> DIRT Marking Bank.<br>
-            <strong>4. Web Application:</strong> Spaced Do Now + Studio Audio &amp; Visual-Stress Overlays + Layer 3 Layers-of-Inference Sources (Riley &amp; Phillips, <code>A–E</code>) with Class Discussion prompts + Dossier/Vocab Popovers + Visual Story Sheets + Consolidate Cloze, Quizzes, Arcade (incl. Lexicon Forge Speech-to-Print Spelling) &amp; Exam Practice Zone.
+            <strong>4. Web Application:</strong> Spaced Do Now + Studio Audio &amp; Visual-Stress Overlays + Layer 3 Layers-of-Inference Sources (Riley &amp; Phillips, <code>A–E</code>) with Class Discussion prompts + Dossier/Vocab Popovers + Visual Story Sheets + Consolidate Cloze, Quizzes, Arcade (incl. Lexicon Forge Speech-to-Print Spelling) &amp; Exam Practice Zone.<br>
+            <strong>5. Living Timelines &amp; Research Labs:</strong> Unified 3-beat causal timelines (Shemilt, Dawson, Chapman, Woodcock, Foster) + deterministic <em>"Claim &rarr; Complicate"</em> labs (4-chunk cap, BDA 2023 fadeable scaffolds, zero-gamification ethical restraint).
           </div>
         `,
       },

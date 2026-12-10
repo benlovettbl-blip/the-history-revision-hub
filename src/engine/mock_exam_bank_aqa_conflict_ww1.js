@@ -45,8 +45,8 @@ export const MOCK_BANK_AQA_CONFLICT_WW1 = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider consequences (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf"
       }
     ],
     "lesson_2": [
@@ -87,8 +87,8 @@ export const MOCK_BANK_AQA_CONFLICT_WW1 = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider consequences (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf"
       }
     ],
     "lesson_3": [
@@ -129,8 +129,8 @@ export const MOCK_BANK_AQA_CONFLICT_WW1 = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider consequences (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf"
       }
     ],
     "lesson_4": [
@@ -171,8 +171,8 @@ export const MOCK_BANK_AQA_CONFLICT_WW1 = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider consequences (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf"
       }
     ],
     "lesson_5": [
@@ -215,8 +215,8 @@ export const MOCK_BANK_AQA_CONFLICT_WW1 = {
             "verdict": "Level 4 (16+4 SPaG) — Named factor + 2+ other factors, causal links, sustained verdict (~450–540w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf"
       }
     ],
     "lesson_6": [
@@ -257,8 +257,8 @@ export const MOCK_BANK_AQA_CONFLICT_WW1 = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider consequences (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf"
       }
     ],
     "lesson_7": [
@@ -301,8 +301,8 @@ export const MOCK_BANK_AQA_CONFLICT_WW1 = {
             "verdict": "Level 4 (16+4 SPaG) — Named factor + 2+ other factors, causal links, sustained verdict (~450–540w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf"
       }
     ],
     "lesson_8": [
@@ -343,8 +343,8 @@ export const MOCK_BANK_AQA_CONFLICT_WW1 = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider consequences (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf"
       }
     ],
     "lesson_9": [
@@ -385,8 +385,8 @@ export const MOCK_BANK_AQA_CONFLICT_WW1 = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider consequences (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf"
       }
     ],
     "lesson_10": [
@@ -429,8 +429,8 @@ export const MOCK_BANK_AQA_CONFLICT_WW1 = {
             "verdict": "Level 4 (16+4 SPaG) — Named factor + 2+ other factors, causal links, sustained verdict (~450–540w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf"
       }
     ],
     "lesson_11": [
@@ -471,8 +471,8 @@ export const MOCK_BANK_AQA_CONFLICT_WW1 = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider consequences (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf"
       }
     ],
     "lesson_12": [
@@ -515,8 +515,8 @@ export const MOCK_BANK_AQA_CONFLICT_WW1 = {
             "verdict": "Level 4 (16+4 SPaG) — Named factor + 2+ other factors, causal links, sustained verdict (~450–540w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf"
       }
     ]
   }

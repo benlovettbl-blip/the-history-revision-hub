@@ -145,7 +145,6 @@ async function main() {
     ['public/pdfs/mocks/richard_and_john/richard_and_john_mock_2_markscheme.pdf', null],
     ['public/pdfs/mocks/richard_and_john/richard_and_john_mock_3_markscheme.pdf', null],
     ['public/pdfs/mocks/richard_and_john/richard_and_john_mock_4_markscheme.pdf', null],
-    ['public/pdfs/richard_and_john_mastery_pack_FULL.pdf', null],
     ['public/pdfs/richard_and_john_scheme_of_work.pdf', 13],
     ['public/pdfs/richard_and_john/richard_and_john_Guided_Quick_Story_Pack.pdf', 16],
     ['public/pdfs/richard_and_john/richard_and_john_source_bibliography.pdf', null],

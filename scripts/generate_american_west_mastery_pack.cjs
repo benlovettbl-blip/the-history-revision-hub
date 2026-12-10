@@ -644,6 +644,9 @@ function buildMockMarkSchemeHtml(mock) {
     <div class="clue-box"><strong>Target:</strong> AO1 (8 marks) &amp; AO2 (8 marks) across TWO chosen options (8 marks each: Level 1 = 1–2m, Level 2 = 3–5m, Level 3 = 6–8m).</div>
     ${q3Html}
   </div>
+  <footer style="max-width: 900px; margin: 20px auto 0 auto; padding-top: 10px; border-top: 1px solid #cbd5e1; text-align: center; font-size: 0.72rem; color: #475569;">
+    <strong>The History Revision Hub</strong> &bull; Independent Practice Material &bull; Not endorsed by Pearson Education Ltd.
+  </footer>
 </body>
 </html>`;
 }

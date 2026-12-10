@@ -567,23 +567,25 @@ function updateMockExamBankP3() {
   const bankPath = path.join(ROOT, 'src', 'engine', 'mock_exam_bank_russia_soviet_union.js');
 
   const secBTopics = {
-    KT1: { anchorLesson: 'lesson_1_4', mockId: 'russia_mock_1', mockTitle: 'Russia Mock Paper 1 (Dual Control & 1917)', sec: SEC_B.KT1 },
-    KT2: { anchorLesson: 'lesson_2_4', mockId: 'russia_mock_2', mockTitle: 'Russia Mock Paper 2 (Civil War & Bolshevik Rule)', sec: SEC_B.KT2 },
-    KT3: { anchorLesson: 'lesson_3_2', mockId: 'russia_mock_3', mockTitle: 'Russia Mock Paper 3 (Purges, Terror & Stalin Cult)', sec: SEC_B.KT3 },
-    KT4: { anchorLesson: 'lesson_4_2', mockId: 'russia_mock_4', mockTitle: 'Russia Mock Paper 4 (Collectivisation & Five-Year Plans)', sec: SEC_B.KT4 },
+    KT1: { anchorLesson: 'lesson_1_4', mockId: 'russia_soviet_union_mock_a', mockTitle: 'Paper 3 Option 30 Mock Paper A: The 1917 Revolutions & Bolshevik Seizure of Power', sec: SEC_B.KT1 },
+    KT2: { anchorLesson: 'lesson_2_4', mockId: 'russia_soviet_union_mock_b', mockTitle: 'Paper 3 Option 30 Mock Paper B: Brest-Litovsk, Civil War & Economic Shift (1917–24)', sec: SEC_B.KT2 },
+    KT3: { anchorLesson: 'lesson_3_2', mockId: 'russia_soviet_union_mock_c', mockTitle: 'Paper 3 Option 30 Mock Paper C: Stalin’s Rise & The Great Terror (1924–41)', sec: SEC_B.KT3 },
+    KT4: { anchorLesson: 'lesson_4_2', mockId: 'russia_soviet_union_mock_radar', mockTitle: 'Paper 3 Option 30 Radar Mock Paper: Collectivisation, Five-Year Plans & Daily Life (1924–41)', sec: SEC_B.KT4 },
   };
+  const mockByKt = { 1: secBTopics.KT1, 2: secBTopics.KT2, 3: secBTopics.KT3, 4: secBTopics.KT4 };
 
   const bankUnit = {};
   UNIT.lessons.forEach((l, idx) => {
     const r = ALL_RAW[idx];
+    const ktEntry = mockByKt[l.ktNum];
     const items = [];
     const q1 = r.exam_practice.q1_inference;
     const srcObj = l.sources.find((s) => s.letter === q1.source_letter) || l.sources[0];
     items.push({
       id: `russia_${l.id}_q1`,
-      mockId: `russia_mock_${l.ktNum}`,
+      mockId: ktEntry.mockId,
       qCode: '1',
-      mockTitle: secBTopics[`KT${l.ktNum}`].mockTitle,
+      mockTitle: ktEntry.mockTitle,
       paperCode: 'Option 30 (1HI0/30)',
       type: '4-Mark Inference',
       marks: 4,
@@ -594,16 +596,16 @@ function updateMockExamBankP3() {
         ? `<div><strong>${srcObj.title}</strong><br><img src="${srcObj.image}" alt="${srcObj.caption || ''}" style="max-width:100%;height:auto;margin:6px 0;"><br><div>${srcObj.caption || ''}</div></div>`
         : `<div><strong>${srcObj.title}</strong> (${srcObj.provenance})<br><div>${srcObj.quote || ''}</div></div>`,
       modelAnswer: `<p><strong>Level 2 Developed Inference:</strong> ${q1.tier_l2}</p><p><strong>Level 1 Simple Inference:</strong> ${q1.tier_l1}</p>`,
-      pdfUrl: `/pdfs/russia_soviet_union/russia_soviet_union_kt${l.ktNum}_mastery_pack.pdf`,
-      mockUrl: `/pdfs/russia_soviet_union/russia_soviet_union_kt${l.ktNum}_mastery_pack.pdf`,
+      pdfUrl: `/pdfs/mocks/russia_soviet_union/${ktEntry.mockId}.pdf`,
+      mockUrl: `/pdfs/mocks/russia_soviet_union/${ktEntry.mockId}.pdf`,
     });
 
     const q2 = r.exam_practice.q2_explain;
     items.push({
       id: `russia_${l.id}_q2`,
-      mockId: `russia_mock_${l.ktNum}`,
+      mockId: ktEntry.mockId,
       qCode: '2',
-      mockTitle: secBTopics[`KT${l.ktNum}`].mockTitle,
+      mockTitle: ktEntry.mockTitle,
       paperCode: 'Option 30 (1HI0/30)',
       type: '12-Mark Causation',
       marks: 12,
@@ -612,8 +614,8 @@ function updateMockExamBankP3() {
       stimulus: q2.stimulus,
       sourceExtract: '',
       modelAnswer: q2.tier_l4,
-      pdfUrl: `/pdfs/russia_soviet_union/russia_soviet_union_kt${l.ktNum}_mastery_pack.pdf`,
-      mockUrl: `/pdfs/russia_soviet_union/russia_soviet_union_kt${l.ktNum}_mastery_pack.pdf`,
+      pdfUrl: `/pdfs/mocks/russia_soviet_union/${ktEntry.mockId}.pdf`,
+      mockUrl: `/pdfs/mocks/russia_soviet_union/${ktEntry.mockId}.pdf`,
       model_tiers: {
         tier_3m: {
           title: '3/12 Simple Story',
@@ -669,8 +671,8 @@ function updateMockExamBankP3() {
           stimulus: [],
           sourceExtract: sharedExtract,
           modelAnswer: sb.q3a.model,
-          pdfUrl: `/pdfs/russia_soviet_union/russia_soviet_union_kt${l.ktNum}_mastery_pack.pdf`,
-          mockUrl: `/pdfs/russia_soviet_union/russia_soviet_union_kt${l.ktNum}_mastery_pack.pdf`,
+          pdfUrl: `/pdfs/mocks/russia_soviet_union/${entry.mockId}.pdf`,
+          mockUrl: `/pdfs/mocks/russia_soviet_union/${entry.mockId}.pdf`,
           interpretations_audio: interpAudio,
         },
         {
@@ -686,8 +688,8 @@ function updateMockExamBankP3() {
           stimulus: [],
           sourceExtract: sharedExtract,
           modelAnswer: sb.q3b.model,
-          pdfUrl: `/pdfs/russia_soviet_union/russia_soviet_union_kt${l.ktNum}_mastery_pack.pdf`,
-          mockUrl: `/pdfs/russia_soviet_union/russia_soviet_union_kt${l.ktNum}_mastery_pack.pdf`,
+          pdfUrl: `/pdfs/mocks/russia_soviet_union/${entry.mockId}.pdf`,
+          mockUrl: `/pdfs/mocks/russia_soviet_union/${entry.mockId}.pdf`,
           interpretations_audio: interpAudio,
         },
         {
@@ -703,8 +705,8 @@ function updateMockExamBankP3() {
           stimulus: [],
           sourceExtract: sharedExtract,
           modelAnswer: sb.q3c.model,
-          pdfUrl: `/pdfs/russia_soviet_union/russia_soviet_union_kt${l.ktNum}_mastery_pack.pdf`,
-          mockUrl: `/pdfs/russia_soviet_union/russia_soviet_union_kt${l.ktNum}_mastery_pack.pdf`,
+          pdfUrl: `/pdfs/mocks/russia_soviet_union/${entry.mockId}.pdf`,
+          mockUrl: `/pdfs/mocks/russia_soviet_union/${entry.mockId}.pdf`,
           interpretations_audio: interpAudio,
         },
         {
@@ -721,8 +723,8 @@ function updateMockExamBankP3() {
           stimulus: [],
           sourceExtract: sharedExtract,
           modelAnswer: sb.q3d.model,
-          pdfUrl: `/pdfs/russia_soviet_union/russia_soviet_union_kt${l.ktNum}_mastery_pack.pdf`,
-          mockUrl: `/pdfs/russia_soviet_union/russia_soviet_union_kt${l.ktNum}_mastery_pack.pdf`,
+          pdfUrl: `/pdfs/mocks/russia_soviet_union/${entry.mockId}.pdf`,
+          mockUrl: `/pdfs/mocks/russia_soviet_union/${entry.mockId}.pdf`,
           interpretations_audio: interpAudio,
         }
       );

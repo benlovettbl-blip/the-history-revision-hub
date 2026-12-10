@@ -132,11 +132,6 @@ const unitData = {
   ],
   "mock_exams": [
     {
-      "id": "aqa_norman_mastery_full",
-      "title": "Mastery Exam Pack (3 × Full 40-Mark AQA 8145/2B/A Mocks + Mark Schemes & Level 4 WAGOLLs)",
-      "url": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf"
-    },
-    {
       "id": "aqa_norman_mock_1",
       "title": "AQA Paper 2 Sec B (8145/2B/A) Mock Paper 1 — 2027 Battle of Hastings Q4 (40 Marks)",
       "url": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf",

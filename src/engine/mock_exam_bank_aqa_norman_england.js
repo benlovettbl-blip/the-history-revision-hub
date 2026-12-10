@@ -56,8 +56,8 @@ export const MOCK_BANK_AQA_NORMAN_ENGLAND = {
             "verdict": "Level 4 (8/8) — Sharp contextual testing / dual-factor depth with zero wasted provenance padding."
           }
         },
-        "pdfUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf"
       }
     ],
     "lesson_2": [
@@ -101,8 +101,8 @@ export const MOCK_BANK_AQA_NORMAN_ENGLAND = {
             "verdict": "Level 4 (8/8) — Sharp contextual testing / dual-factor depth with zero wasted provenance padding."
           }
         },
-        "pdfUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf"
       }
     ],
     "lesson_3": [
@@ -146,8 +146,8 @@ export const MOCK_BANK_AQA_NORMAN_ENGLAND = {
             "verdict": "Level 4 (8/8) — Sharp contextual testing / dual-factor depth with zero wasted provenance padding."
           }
         },
-        "pdfUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf"
       }
     ],
     "lesson_4": [
@@ -199,8 +199,8 @@ export const MOCK_BANK_AQA_NORMAN_ENGLAND = {
             "verdict": "Level 4 (8/8) — Sharp contextual testing / dual-factor depth with zero wasted provenance padding."
           }
         },
-        "pdfUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf"
       }
     ],
     "lesson_5": [
@@ -244,8 +244,8 @@ export const MOCK_BANK_AQA_NORMAN_ENGLAND = {
             "verdict": "Level 4 (8/8) — Sharp contextual testing / dual-factor depth with zero wasted provenance padding."
           }
         },
-        "pdfUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf"
       }
     ],
     "lesson_6": [
@@ -289,8 +289,8 @@ export const MOCK_BANK_AQA_NORMAN_ENGLAND = {
             "verdict": "Level 4 (8/8) — Sharp contextual testing / dual-factor depth with zero wasted provenance padding."
           }
         },
-        "pdfUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf"
       }
     ],
     "lesson_7": [
@@ -342,8 +342,8 @@ export const MOCK_BANK_AQA_NORMAN_ENGLAND = {
             "verdict": "Level 4 (8/8) — Sharp contextual testing / dual-factor depth with zero wasted provenance padding."
           }
         },
-        "pdfUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf"
       }
     ],
     "lesson_8": [
@@ -387,8 +387,8 @@ export const MOCK_BANK_AQA_NORMAN_ENGLAND = {
             "verdict": "Level 4 (8/8) — Sharp contextual testing / dual-factor depth with zero wasted provenance padding."
           }
         },
-        "pdfUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf"
       }
     ],
     "lesson_9": [
@@ -432,8 +432,8 @@ export const MOCK_BANK_AQA_NORMAN_ENGLAND = {
             "verdict": "Level 4 (8/8) — Sharp contextual testing / dual-factor depth with zero wasted provenance padding."
           }
         },
-        "pdfUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf"
       }
     ],
     "lesson_10": [
@@ -485,8 +485,8 @@ export const MOCK_BANK_AQA_NORMAN_ENGLAND = {
             "verdict": "Level 4 (8/8) — Sharp contextual testing / dual-factor depth with zero wasted provenance padding."
           }
         },
-        "pdfUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf"
       }
     ],
     "lesson_11": [
@@ -530,8 +530,8 @@ export const MOCK_BANK_AQA_NORMAN_ENGLAND = {
             "verdict": "Level 4 (8/8) — Sharp contextual testing / dual-factor depth with zero wasted provenance padding."
           }
         },
-        "pdfUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf"
       }
     ],
     "lesson_12": [
@@ -575,8 +575,8 @@ export const MOCK_BANK_AQA_NORMAN_ENGLAND = {
             "verdict": "Level 4 (8/8) — Sharp contextual testing / dual-factor depth with zero wasted provenance padding."
           }
         },
-        "pdfUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf"
       }
     ],
     "lesson_13": [
@@ -620,8 +620,8 @@ export const MOCK_BANK_AQA_NORMAN_ENGLAND = {
             "verdict": "Level 4 (16/16, 0 SPaG) — Named physical evidence + 3 balanced factors + clear verdict on how the site reflects Norman England."
           }
         },
-        "pdfUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf"
       },
       {
         "id": "aqa_norman_england_lesson_13_2028_extra_q4_2028_",
@@ -663,8 +663,8 @@ export const MOCK_BANK_AQA_NORMAN_ENGLAND = {
             "verdict": "Level 4 (16/16, 0 SPaG) — Named physical evidence + 3 balanced factors + clear verdict on how the site reflects Norman England."
           }
         },
-        "pdfUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf"
       },
       {
         "id": "aqa_norman_england_lesson_13_2029_extra_q4_2029_",
@@ -706,8 +706,8 @@ export const MOCK_BANK_AQA_NORMAN_ENGLAND = {
             "verdict": "Level 4 (16/16, 0 SPaG) — Named physical evidence + 3 balanced factors + clear verdict on how the site reflects Norman England."
           }
         },
-        "pdfUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf"
       }
     ]
   }

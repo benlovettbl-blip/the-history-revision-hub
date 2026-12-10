@@ -3038,12 +3038,7 @@ window.openParentBriefingModal = function () {
 window.openTeacherPrintPreview = function (fileBaseName, title, pdfUrl) {
   let htmlUrl = fileBaseName;
   if (!htmlUrl.startsWith('/') && !htmlUrl.startsWith('http')) {
-    if (fileBaseName.includes('mastery')) {
-      const normalized = fileBaseName.replace('cme_mastery_pack_', 'cme_mastery_');
-      htmlUrl = `/units/cme_new/booklets/${normalized}.html`;
-    } else {
-      htmlUrl = `/units/cme_new/printables/${fileBaseName}.html`;
-    }
+    htmlUrl = `/units/cme_new/printables/${fileBaseName}.html`;
   }
 
   // Canonical PDF resolution via Single Source of Truth catalog

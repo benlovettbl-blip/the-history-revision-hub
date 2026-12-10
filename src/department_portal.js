@@ -1025,7 +1025,7 @@ function renderTrackerTab(container) {
                 tbPills.push(pillLink(href, `<i class="fa-solid fa-book-open"></i> Textbook (${cat.textbook.pages || 'PDF'})`, '#f8fafc', '#0f172a', '#cbd5e1'));
               }
 
-              // Build Retrieval Companion + Revision Guide + Mastery Pack + SOW links
+              // Build Retrieval Companion + Revision Guide + SOW links
               const extraPills = [];
               if (cat.retrieval && Array.isArray(cat.retrieval.editions) && cat.retrieval.editions.length > 0) {
                 cat.retrieval.editions.forEach((ed) => {
@@ -1039,10 +1039,6 @@ function renderTrackerTab(container) {
               if (cat.revisionGuide) {
                 const rgHref = cat.revisionGuide.pdfUrl && isVerifiedPdf(cat.revisionGuide.pdfUrl) ? cat.revisionGuide.pdfUrl : cat.revisionGuide.htmlUrl;
                 extraPills.push(pillLink(rgHref, `<i class="fa-solid fa-bolt"></i> Revision Guide`, '#fffbeb', '#92400e', '#fde68a', cat.revisionGuide.title));
-              }
-              if (cat.masteryExamPack) {
-                const mpHref = cat.masteryExamPack.pdfUrl && isVerifiedPdf(cat.masteryExamPack.pdfUrl) ? cat.masteryExamPack.pdfUrl : cat.masteryExamPack.htmlUrl;
-                extraPills.push(pillLink(mpHref, `<i class="fa-solid fa-file-signature"></i> Exam Pack`, '#eef2ff', '#3730a3', '#c7d2fe', cat.masteryExamPack.title));
               }
               if (cat.schemeOfWork) {
                 const sowHref = cat.schemeOfWork.pdfUrl && isVerifiedPdf(cat.schemeOfWork.pdfUrl) ? cat.schemeOfWork.pdfUrl : cat.schemeOfWork.htmlUrl;

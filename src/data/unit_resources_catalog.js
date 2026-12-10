@@ -6,7 +6,7 @@
  * 2. Pupil Workbook             (Write-in enquiry spreads — PDF Booklet + Reader + Staff Mark Scheme)
  * 3. Retrieval Companion        (Short-answer recall questions + Marking Bank — PDF Booklet + Reader)
  * 4. Condensed Revision Guide   (High-density summary notes — PDF Booklet + Reader)
- * 5. Mastery Exam Pack          (Summative exam practice — lives inside Exam Practice Hub)
+ * 5. Mock Exam Papers & Mark Schemes (Timed exam papers + WAGOLLs — lives inside Exam Practice Hub)
  * 6. Infographics               (Whole-course visual roadmaps & timelines — 1-Sheet Lightbox)
  */
 
@@ -2115,15 +2115,6 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'GCSE_Medicine_Condensed_Revision_Guide.pdf',
       printSpec: PRINT_SPEC_A4,
     },
-    masteryExamPack: {
-      title: 'Paper 1 Complete Mastery Exam Pack',
-      label: 'Mastery Exam Pack',
-      pages: '32 Pages A4',
-      desc: 'Guided Paper 1 exam practice volume covering Section A source utility/follow-up and Section B 4/12/16-mark essays.',
-      htmlUrl: '/pdfs/edexcel_medicine_mastery_pack_FULL.pdf',
-      pdfUrl: '/pdfs/edexcel_medicine_mastery_pack_FULL.pdf',
-      downloadName: 'GCSE_Medicine_Paper1_Mastery_Exam_Pack.pdf',
-    },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 26-Lesson Scheme of Work',
       label: 'Teacher Guide & SOW',
@@ -2239,27 +2230,6 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'GCSE_Crime_and_Punishment_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
     },
-    masteryExamPack: {
-      title: 'Paper 1 Option 10 (1HI0/10) Mastery Exam Pack & 4 Predicted Mocks',
-      label: 'Mastery Exam Pack',
-      pages: 'Full Suite + 4 Mocks',
-      desc: 'Complete 52-mark Paper 1 Option 10 exam suite (Section A Whitechapel 16m + Section B Thematic 36m incl. 4 SPaG) with Mocks A, B, C & Overdue Radar, separate 4p Sources Booklets, and Grade 9 WAGOLL Mark Schemes.',
-      htmlUrl: '/units/crime_punishment/mastery_pack_full.html',
-      pdfUrl: '/pdfs/crime_punishment_mastery_pack_FULL.pdf',
-      downloadName: 'GCSE_Crime_and_Punishment_Mastery_Exam_Pack.pdf',
-      printSpec: PRINT_SPEC_A4,
-      editions: [
-        { id: 'FULL', label: 'Complete Course Mastery Exam Pack', pages: 'Full Pack', htmlUrl: '/units/crime_punishment/mastery_pack_full.html', pdfUrl: '/pdfs/crime_punishment_mastery_pack_FULL.pdf', downloadName: 'GCSE_Crime_and_Punishment_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'MOCK_A', label: 'Predicted Mock Paper A (52m)', pages: '16p + 4p Sources', htmlUrl: '/units/crime_punishment/mock_a_2026_predict.html', pdfUrl: '/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf', downloadName: 'GCSE_Crime_and_Punishment_Mock_A.pdf', msHtmlUrl: '/units/crime_punishment/mock_a_2026_predict_mark_scheme.html', msPdfUrl: '/pdfs/mocks/crime_punishment/mock_a_2026_predict_mark_scheme.pdf', msDownloadName: 'GCSE_Crime_and_Punishment_Mock_A_Mark_Scheme.pdf' },
-        { id: 'MOCK_A_SOURCES', label: 'Mock Paper A — Loose 4p Sources Insert', pages: '4 Pages', htmlUrl: '/units/crime_punishment/mock_a_2026_predict_sources_booklet.html', pdfUrl: '/pdfs/mocks/crime_punishment/mock_a_2026_predict_sources_booklet.pdf', downloadName: 'GCSE_Crime_and_Punishment_Mock_A_Sources_Booklet.pdf' },
-        { id: 'MOCK_B', label: 'Predicted Mock Paper B (52m)', pages: '16p + 4p Sources', htmlUrl: '/units/crime_punishment/mock_b_2026_predict.html', pdfUrl: '/pdfs/mocks/crime_punishment/mock_b_2026_predict.pdf', downloadName: 'GCSE_Crime_and_Punishment_Mock_B.pdf', msHtmlUrl: '/units/crime_punishment/mock_b_2026_predict_mark_scheme.html', msPdfUrl: '/pdfs/mocks/crime_punishment/mock_b_2026_predict_mark_scheme.pdf', msDownloadName: 'GCSE_Crime_and_Punishment_Mock_B_Mark_Scheme.pdf' },
-        { id: 'MOCK_B_SOURCES', label: 'Mock Paper B — Loose 4p Sources Insert', pages: '4 Pages', htmlUrl: '/units/crime_punishment/mock_b_2026_predict_sources_booklet.html', pdfUrl: '/pdfs/mocks/crime_punishment/mock_b_2026_predict_sources_booklet.pdf', downloadName: 'GCSE_Crime_and_Punishment_Mock_B_Sources_Booklet.pdf' },
-        { id: 'MOCK_C', label: 'Predicted Mock Paper C (52m)', pages: '16p + 4p Sources', htmlUrl: '/units/crime_punishment/mock_c_2026_predict.html', pdfUrl: '/pdfs/mocks/crime_punishment/mock_c_2026_predict.pdf', downloadName: 'GCSE_Crime_and_Punishment_Mock_C.pdf', msHtmlUrl: '/units/crime_punishment/mock_c_2026_predict_mark_scheme.html', msPdfUrl: '/pdfs/mocks/crime_punishment/mock_c_2026_predict_mark_scheme.pdf', msDownloadName: 'GCSE_Crime_and_Punishment_Mock_C_Mark_Scheme.pdf' },
-        { id: 'MOCK_C_SOURCES', label: 'Mock Paper C — Loose 4p Sources Insert', pages: '4 Pages', htmlUrl: '/units/crime_punishment/mock_c_2026_predict_sources_booklet.html', pdfUrl: '/pdfs/mocks/crime_punishment/mock_c_2026_predict_sources_booklet.pdf', downloadName: 'GCSE_Crime_and_Punishment_Mock_C_Sources_Booklet.pdf' },
-        { id: 'RADAR', label: 'Radar Gap-Focus Mock Paper (52m)', pages: '16p + 4p Sources', htmlUrl: '/units/crime_punishment/mock_radar_2026_predict.html', pdfUrl: '/pdfs/mocks/crime_punishment/mock_radar_2026_predict.pdf', downloadName: 'GCSE_Crime_and_Punishment_Radar_Mock.pdf', msHtmlUrl: '/units/crime_punishment/mock_radar_2026_predict_mark_scheme.html', msPdfUrl: '/pdfs/mocks/crime_punishment/mock_radar_2026_predict_mark_scheme.pdf', msDownloadName: 'GCSE_Crime_and_Punishment_Radar_Mock_Mark_Scheme.pdf' },
-        { id: 'RADAR_SOURCES', label: 'Radar Mock — Loose 4p Sources Insert', pages: '4 Pages', htmlUrl: '/units/crime_punishment/mock_radar_2026_predict_sources_booklet.html', pdfUrl: '/pdfs/mocks/crime_punishment/mock_radar_2026_predict_sources_booklet.pdf', downloadName: 'GCSE_Crime_and_Punishment_Radar_Sources_Booklet.pdf' },
-      ],
-    },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 20-Lesson Scheme of Work',
       label: 'Teacher Guide & SOW',
@@ -2368,20 +2338,6 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'GCSE_Elizabethan_England_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
     },
-    masteryExamPack: {
-      title: 'Early Elizabethan England Mastery Exam Packs (KT1–KT3)',
-      label: 'Mastery Exam Pack',
-      pages: '19–59 Pages',
-      desc: 'Paper 2 Section B timed exam practice booklets (Q1 2-features, Q2 12-mark causation, Q3 16-mark essays).',
-      htmlUrl: '/units/eee/mastery_pack_full.html',
-      pdfUrl: '/pdfs/eee_mastery_pack_FULL.pdf',
-      editions: [
-        { id: 'FULL', label: 'Complete Course Mastery Exam Pack (59p)', pages: '59 Pages', htmlUrl: '/units/eee/mastery_pack_full.html', pdfUrl: '/pdfs/eee_mastery_pack_FULL.pdf', downloadName: 'GCSE_Elizabethan_England_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'KT1', label: 'KT1 Mastery Exam Pack', pages: '21 Pages', htmlUrl: '/units/eee/mastery_pack_KT1.html', pdfUrl: '/pdfs/eee_mastery_pack_KT1.pdf', downloadName: 'GCSE_Elizabethan_England_KT1_Mastery_Exam_Pack.pdf' },
-        { id: 'KT2', label: 'KT2 Mastery Exam Pack', pages: '19 Pages', htmlUrl: '/units/eee/mastery_pack_KT2.html', pdfUrl: '/pdfs/eee_mastery_pack_KT2.pdf', downloadName: 'GCSE_Elizabethan_England_KT2_Mastery_Exam_Pack.pdf' },
-        { id: 'KT3', label: 'KT3 Mastery Exam Pack', pages: '19 Pages', htmlUrl: '/units/eee/mastery_pack_KT3.html', pdfUrl: '/pdfs/eee_mastery_pack_KT3.pdf', downloadName: 'GCSE_Elizabethan_England_KT3_Mastery_Exam_Pack.pdf' },
-      ],
-    },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 12-Lesson Scheme of Work',
       label: 'Teacher Guide & SOW',
@@ -2480,20 +2436,6 @@ export const UNIT_RESOURCES_CATALOG = {
       pdfUrl: '/pdfs/aqa_germany/aqa_germany_Guided_Quick_Story_Pack.pdf',
       downloadName: 'AQA_GCSE_Germany_1890_1945_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
-    },
-    masteryExamPack: {
-      title: 'AQA Germany Mastery Exam Pack (3 × 40-Mark 8145/1A/B Mock Papers)',
-      label: 'Mastery Exam Pack',
-      pages: '48 Pages Full / 12p Mocks',
-      desc: 'Three complete 40-mark AQA Paper 1 Section A (Q1–Q6, 0 SPaG) timed mock papers with Interpretations A & B, Teacher Mark Schemes, and Level 4 WAGOLLs.',
-      htmlUrl: '/units/aqa_germany/aqa_germany_mock_1_paper.html',
-      pdfUrl: '/pdfs/aqa_germany_mastery_pack_FULL.pdf',
-      editions: [
-        { id: 'FULL', label: 'Complete Mastery Exam Pack (3 Mocks + MS · 48p)', pages: '48 Pages', htmlUrl: '/units/aqa_germany/aqa_germany_mock_1_paper.html', pdfUrl: '/pdfs/aqa_germany_mastery_pack_FULL.pdf', downloadName: 'AQA_GCSE_Germany_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'MOCK_1', label: 'Predicted Mock Paper 1 (40 Marks)', pages: '12p Paper + 4p MS', htmlUrl: '/units/aqa_germany/aqa_germany_mock_1_paper.html', pdfUrl: '/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf', downloadName: 'AQA_GCSE_Germany_Mock_1_Paper.pdf', msHtmlUrl: '/units/aqa_germany/aqa_germany_mock_1_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_germany/aqa_germany_mock_1_markscheme.pdf', msDownloadName: 'AQA_GCSE_Germany_Mock_1_Mark_Scheme.pdf' },
-        { id: 'MOCK_2', label: 'Predicted Mock Paper 2 (40 Marks)', pages: '12p Paper + 4p MS', htmlUrl: '/units/aqa_germany/aqa_germany_mock_2_paper.html', pdfUrl: '/pdfs/mocks/aqa_germany/aqa_germany_mock_2_paper.pdf', downloadName: 'AQA_GCSE_Germany_Mock_2_Paper.pdf', msHtmlUrl: '/units/aqa_germany/aqa_germany_mock_2_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_germany/aqa_germany_mock_2_markscheme.pdf', msDownloadName: 'AQA_GCSE_Germany_Mock_2_Mark_Scheme.pdf' },
-        { id: 'MOCK_3', label: 'Predicted Mock Paper 3 (40 Marks)', pages: '12p Paper + 4p MS', htmlUrl: '/units/aqa_germany/aqa_germany_mock_3_paper.html', pdfUrl: '/pdfs/mocks/aqa_germany/aqa_germany_mock_3_paper.pdf', downloadName: 'AQA_GCSE_Germany_Mock_3_Paper.pdf', msHtmlUrl: '/units/aqa_germany/aqa_germany_mock_3_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_germany/aqa_germany_mock_3_markscheme.pdf', msDownloadName: 'AQA_GCSE_Germany_Mock_3_Mark_Scheme.pdf' },
-      ],
     },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 12-Lesson Scheme of Work',
@@ -2595,20 +2537,6 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'AQA_GCSE_America_1920_1973_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
     },
-    masteryExamPack: {
-      title: 'AQA America Mastery Exam Pack (3 × 40-Mark 8145/1A/D Mock Papers)',
-      label: 'Mastery Exam Pack',
-      pages: '48 Pages Full / 12p Mocks',
-      desc: 'Three complete 40-mark AQA Paper 1 Section A (Q1–Q6, 0 SPaG) timed mock papers with Interpretations A & B, Teacher Mark Schemes, and Level 4 WAGOLLs. Independent Practice Paper • Not endorsed by AQA.',
-      htmlUrl: '/units/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.html',
-      pdfUrl: '/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf',
-      editions: [
-        { id: 'FULL', label: 'Complete Mastery Exam Pack (3 Mocks + MS · 48p)', pages: '48 Pages', htmlUrl: '/units/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.html', pdfUrl: '/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf', downloadName: 'AQA_GCSE_America_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'MOCK_1', label: 'Predicted Mock Paper 1 (40 Marks)', pages: '12p Paper + 4p MS', htmlUrl: '/units/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.html', pdfUrl: '/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf', downloadName: 'AQA_GCSE_America_Mock_1_Paper.pdf', msHtmlUrl: '/units/aqa_america_opportunity/aqa_america_opportunity_mock_1_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_markscheme.pdf', msDownloadName: 'AQA_GCSE_America_Mock_1_Mark_Scheme.pdf' },
-        { id: 'MOCK_2', label: 'Predicted Mock Paper 2 (40 Marks)', pages: '12p Paper + 4p MS', htmlUrl: '/units/aqa_america_opportunity/aqa_america_opportunity_mock_2_paper.html', pdfUrl: '/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_2_paper.pdf', downloadName: 'AQA_GCSE_America_Mock_2_Paper.pdf', msHtmlUrl: '/units/aqa_america_opportunity/aqa_america_opportunity_mock_2_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_2_markscheme.pdf', msDownloadName: 'AQA_GCSE_America_Mock_2_Mark_Scheme.pdf' },
-        { id: 'MOCK_3', label: 'Predicted Mock Paper 3 (40 Marks)', pages: '12p Paper + 4p MS', htmlUrl: '/units/aqa_america_opportunity/aqa_america_opportunity_mock_3_paper.html', pdfUrl: '/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_3_paper.pdf', downloadName: 'AQA_GCSE_America_Mock_3_Paper.pdf', msHtmlUrl: '/units/aqa_america_opportunity/aqa_america_opportunity_mock_3_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_3_markscheme.pdf', msDownloadName: 'AQA_GCSE_America_Mock_3_Mark_Scheme.pdf' },
-      ],
-    },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 12-Lesson Scheme of Work',
       label: 'Teacher Guide & SOW',
@@ -2708,20 +2636,6 @@ export const UNIT_RESOURCES_CATALOG = {
       pdfUrl: '/pdfs/aqa_conflict_ww1/aqa_conflict_ww1_Guided_Quick_Story_Pack.pdf',
       downloadName: 'AQA_GCSE_Conflict_WW1_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
-    },
-    masteryExamPack: {
-      title: 'AQA First World War Mastery Exam Pack (3 × 44-Mark 8145/1B/A Mock Papers)',
-      label: 'Mastery Exam Pack',
-      pages: '48 Pages Full / 12p Mocks',
-      desc: 'Three complete 40+4 SPaG AQA Paper 1 Section B (Q1–Q4) timed mock papers with printed monochrome political cartoon Inserts, Teacher Mark Schemes, and Level 4 WAGOLLs.',
-      htmlUrl: '/units/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.html',
-      pdfUrl: '/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf',
-      editions: [
-        { id: 'FULL', label: 'Complete Mastery Exam Pack (3 Mocks + MS · 48p)', pages: '48 Pages', htmlUrl: '/units/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.html', pdfUrl: '/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf', downloadName: 'AQA_GCSE_Conflict_WW1_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'MOCK_1', label: 'Predicted Mock Paper 1 (40 + 4 SPaG)', pages: '12p Paper + 4p MS', htmlUrl: '/units/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.html', pdfUrl: '/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf', downloadName: 'AQA_GCSE_Conflict_WW1_Mock_1_Paper.pdf', msHtmlUrl: '/units/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_markscheme.pdf', msDownloadName: 'AQA_GCSE_Conflict_WW1_Mock_1_Mark_Scheme.pdf' },
-        { id: 'MOCK_2', label: 'Predicted Mock Paper 2 (40 + 4 SPaG)', pages: '12p Paper + 4p MS', htmlUrl: '/units/aqa_conflict_ww1/aqa_conflict_ww1_mock_2_paper.html', pdfUrl: '/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_2_paper.pdf', downloadName: 'AQA_GCSE_Conflict_WW1_Mock_2_Paper.pdf', msHtmlUrl: '/units/aqa_conflict_ww1/aqa_conflict_ww1_mock_2_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_2_markscheme.pdf', msDownloadName: 'AQA_GCSE_Conflict_WW1_Mock_2_Mark_Scheme.pdf' },
-        { id: 'MOCK_3', label: 'Predicted Mock Paper 3 (40 + 4 SPaG)', pages: '12p Paper + 4p MS', htmlUrl: '/units/aqa_conflict_ww1/aqa_conflict_ww1_mock_3_paper.html', pdfUrl: '/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_3_paper.pdf', downloadName: 'AQA_GCSE_Conflict_WW1_Mock_3_Paper.pdf', msHtmlUrl: '/units/aqa_conflict_ww1/aqa_conflict_ww1_mock_3_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_3_markscheme.pdf', msDownloadName: 'AQA_GCSE_Conflict_WW1_Mock_3_Mark_Scheme.pdf' },
-      ],
     },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 12-Lesson Scheme of Work',
@@ -2823,20 +2737,6 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'AQA_GCSE_Conflict_Interwar_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
     },
-    masteryExamPack: {
-      title: 'AQA Inter-War Conflict Mastery Exam Pack (3 × 44-Mark 8145/1B/B Mock Papers)',
-      label: 'Mastery Exam Pack',
-      pages: '48 Pages Full / 12p Mocks',
-      desc: 'Three complete 40+4 SPaG AQA Paper 1 Section B (Q1–Q4) timed mock papers with printed monochrome political cartoon Inserts, Teacher Mark Schemes, and Level 4 WAGOLLs.',
-      htmlUrl: '/units/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.html',
-      pdfUrl: '/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf',
-      editions: [
-        { id: 'FULL', label: 'Complete Mastery Exam Pack (3 Mocks + MS · 48p)', pages: '48 Pages', htmlUrl: '/units/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.html', pdfUrl: '/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf', downloadName: 'AQA_GCSE_Conflict_Interwar_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'MOCK_1', label: 'Predicted Mock Paper 1 (40 + 4 SPaG)', pages: '12p Paper + 4p MS', htmlUrl: '/units/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.html', pdfUrl: '/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf', downloadName: 'AQA_GCSE_Conflict_Interwar_Mock_1_Paper.pdf', msHtmlUrl: '/units/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_markscheme.pdf', msDownloadName: 'AQA_GCSE_Conflict_Interwar_Mock_1_Mark_Scheme.pdf' },
-        { id: 'MOCK_2', label: 'Predicted Mock Paper 2 (40 + 4 SPaG)', pages: '12p Paper + 4p MS', htmlUrl: '/units/aqa_conflict_interwar/aqa_conflict_interwar_mock_2_paper.html', pdfUrl: '/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_2_paper.pdf', downloadName: 'AQA_GCSE_Conflict_Interwar_Mock_2_Paper.pdf', msHtmlUrl: '/units/aqa_conflict_interwar/aqa_conflict_interwar_mock_2_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_2_markscheme.pdf', msDownloadName: 'AQA_GCSE_Conflict_Interwar_Mock_2_Mark_Scheme.pdf' },
-        { id: 'MOCK_3', label: 'Predicted Mock Paper 3 (40 + 4 SPaG)', pages: '12p Paper + 4p MS', htmlUrl: '/units/aqa_conflict_interwar/aqa_conflict_interwar_mock_3_paper.html', pdfUrl: '/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_3_paper.pdf', downloadName: 'AQA_GCSE_Conflict_Interwar_Mock_3_Paper.pdf', msHtmlUrl: '/units/aqa_conflict_interwar/aqa_conflict_interwar_mock_3_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_3_markscheme.pdf', msDownloadName: 'AQA_GCSE_Conflict_Interwar_Mock_3_Mark_Scheme.pdf' },
-      ],
-    },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 12-Lesson Scheme of Work',
       label: 'Teacher Guide & SOW',
@@ -2936,20 +2836,6 @@ export const UNIT_RESOURCES_CATALOG = {
       pdfUrl: '/pdfs/aqa_cold_war/aqa_cold_war_Guided_Quick_Story_Pack.pdf',
       downloadName: 'AQA_GCSE_Cold_War_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
-    },
-    masteryExamPack: {
-      title: 'AQA East & West Cold War Mastery Exam Pack (3 × 44-Mark 8145/1B/C Mock Papers)',
-      label: 'Mastery Exam Pack',
-      pages: '48 Pages Full / 12p Mocks',
-      desc: 'Three complete 40+4 SPaG AQA Paper 1 Section B (Q1–Q4) timed mock papers with printed monochrome political cartoon Inserts, Teacher Mark Schemes, and Level 4 WAGOLLs.',
-      htmlUrl: '/units/aqa_cold_war/aqa_cold_war_mock_1_paper.html',
-      pdfUrl: '/pdfs/aqa_cold_war_mastery_pack_FULL.pdf',
-      editions: [
-        { id: 'FULL', label: 'Complete Mastery Exam Pack (3 Mocks + MS · 48p)', pages: '48 Pages', htmlUrl: '/units/aqa_cold_war/aqa_cold_war_mock_1_paper.html', pdfUrl: '/pdfs/aqa_cold_war_mastery_pack_FULL.pdf', downloadName: 'AQA_GCSE_Cold_War_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'MOCK_1', label: 'Predicted Mock Paper 1 (40 + 4 SPaG)', pages: '12p Paper + 4p MS', htmlUrl: '/units/aqa_cold_war/aqa_cold_war_mock_1_paper.html', pdfUrl: '/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf', downloadName: 'AQA_GCSE_Cold_War_Mock_1_Paper.pdf', msHtmlUrl: '/units/aqa_cold_war/aqa_cold_war_mock_1_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_markscheme.pdf', msDownloadName: 'AQA_GCSE_Cold_War_Mock_1_Mark_Scheme.pdf' },
-        { id: 'MOCK_2', label: 'Predicted Mock Paper 2 (40 + 4 SPaG)', pages: '12p Paper + 4p MS', htmlUrl: '/units/aqa_cold_war/aqa_cold_war_mock_2_paper.html', pdfUrl: '/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_2_paper.pdf', downloadName: 'AQA_GCSE_Cold_War_Mock_2_Paper.pdf', msHtmlUrl: '/units/aqa_cold_war/aqa_cold_war_mock_2_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_2_markscheme.pdf', msDownloadName: 'AQA_GCSE_Cold_War_Mock_2_Mark_Scheme.pdf' },
-        { id: 'MOCK_3', label: 'Predicted Mock Paper 3 (40 + 4 SPaG)', pages: '12p Paper + 4p MS', htmlUrl: '/units/aqa_cold_war/aqa_cold_war_mock_3_paper.html', pdfUrl: '/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_3_paper.pdf', downloadName: 'AQA_GCSE_Cold_War_Mock_3_Paper.pdf', msHtmlUrl: '/units/aqa_cold_war/aqa_cold_war_mock_3_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_3_markscheme.pdf', msDownloadName: 'AQA_GCSE_Cold_War_Mock_3_Mark_Scheme.pdf' },
-      ],
     },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 12-Lesson Scheme of Work',
@@ -3057,20 +2943,6 @@ export const UNIT_RESOURCES_CATALOG = {
       pdfUrl: '/pdfs/aqa_health_people/aqa_health_people_Guided_Quick_Story_Pack.pdf',
       downloadName: 'AQA_GCSE_Health_People_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
-    },
-    masteryExamPack: {
-      title: 'AQA Health & the People Mastery Exam Pack (3 × 44-Mark 8145/2A/A Mock Papers)',
-      label: 'Mastery Exam Pack',
-      pages: '51 Pages Full / 12p Mocks',
-      desc: 'Three complete 40+4 SPaG AQA Paper 2 Section A (Q1–Q4) timed mock papers with printed monochrome Source A Inserts (Gillray 1802, King Cholera 1852, National Insurance 1913), Teacher Mark Schemes, and Level 4 WAGOLLs.',
-      htmlUrl: '/units/aqa_health_people/aqa_health_people_mock_1_paper.html',
-      pdfUrl: '/pdfs/aqa_health_people_mastery_pack_FULL.pdf',
-      editions: [
-        { id: 'FULL', label: 'Complete Mastery Exam Pack (3 Mocks + MS · 51p)', pages: '51 Pages', htmlUrl: '/units/aqa_health_people/aqa_health_people_mock_1_paper.html', pdfUrl: '/pdfs/aqa_health_people_mastery_pack_FULL.pdf', downloadName: 'AQA_GCSE_Health_People_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'MOCK_1', label: 'Predicted Mock Paper 1 (40 + 4 SPaG)', pages: '12p Paper + 5p MS', htmlUrl: '/units/aqa_health_people/aqa_health_people_mock_1_paper.html', pdfUrl: '/pdfs/mocks/aqa_health_people/aqa_health_people_mock_1_paper.pdf', downloadName: 'AQA_GCSE_Health_People_Mock_1_Paper.pdf', msHtmlUrl: '/units/aqa_health_people/aqa_health_people_mock_1_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_health_people/aqa_health_people_mock_1_markscheme.pdf', msDownloadName: 'AQA_GCSE_Health_People_Mock_1_Mark_Scheme.pdf' },
-        { id: 'MOCK_2', label: 'Predicted Mock Paper 2 (40 + 4 SPaG)', pages: '12p Paper + 5p MS', htmlUrl: '/units/aqa_health_people/aqa_health_people_mock_2_paper.html', pdfUrl: '/pdfs/mocks/aqa_health_people/aqa_health_people_mock_2_paper.pdf', downloadName: 'AQA_GCSE_Health_People_Mock_2_Paper.pdf', msHtmlUrl: '/units/aqa_health_people/aqa_health_people_mock_2_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_health_people/aqa_health_people_mock_2_markscheme.pdf', msDownloadName: 'AQA_GCSE_Health_People_Mock_2_Mark_Scheme.pdf' },
-        { id: 'MOCK_3', label: 'Predicted Mock Paper 3 (40 + 4 SPaG)', pages: '12p Paper + 5p MS', htmlUrl: '/units/aqa_health_people/aqa_health_people_mock_3_paper.html', pdfUrl: '/pdfs/mocks/aqa_health_people/aqa_health_people_mock_3_paper.pdf', downloadName: 'AQA_GCSE_Health_People_Mock_3_Paper.pdf', msHtmlUrl: '/units/aqa_health_people/aqa_health_people_mock_3_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_health_people/aqa_health_people_mock_3_markscheme.pdf', msDownloadName: 'AQA_GCSE_Health_People_Mock_3_Mark_Scheme.pdf' },
-      ],
     },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 16-Lesson Scheme of Work',
@@ -3184,20 +3056,6 @@ export const UNIT_RESOURCES_CATALOG = {
       pdfUrl: '/pdfs/aqa_power_people/aqa_power_people_Guided_Quick_Story_Pack.pdf',
       downloadName: 'AQA_GCSE_Power_People_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
-    },
-    masteryExamPack: {
-      title: 'AQA Power & the People Mastery Exam Pack (3 × 44-Mark 8145/2A/B Mock Papers)',
-      label: 'Mastery Exam Pack',
-      pages: '51 Pages Full / 12p Mocks',
-      desc: 'Three complete 40+4 SPaG AQA Paper 2 Section A (Q1–Q4) timed mock papers with printed monochrome Source A Inserts (Magna Carta 1215, Peterloo 1819, Suffragette Procession 1911), Teacher Mark Schemes, and Level 4 WAGOLLs.',
-      htmlUrl: '/units/aqa_power_people/aqa_power_people_mock_1_paper.html',
-      pdfUrl: '/pdfs/aqa_power_people_mastery_pack_FULL.pdf',
-      editions: [
-        { id: 'FULL', label: 'Complete Mastery Exam Pack (3 Mocks + MS · 51p)', pages: '51 Pages', htmlUrl: '/units/aqa_power_people/aqa_power_people_mock_1_paper.html', pdfUrl: '/pdfs/aqa_power_people_mastery_pack_FULL.pdf', downloadName: 'AQA_GCSE_Power_People_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'MOCK_1', label: 'Predicted Mock Paper 1 (40 + 4 SPaG)', pages: '12p Paper + 5p MS', htmlUrl: '/units/aqa_power_people/aqa_power_people_mock_1_paper.html', pdfUrl: '/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf', downloadName: 'AQA_GCSE_Power_People_Mock_1_Paper.pdf', msHtmlUrl: '/units/aqa_power_people/aqa_power_people_mock_1_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_markscheme.pdf', msDownloadName: 'AQA_GCSE_Power_People_Mock_1_Mark_Scheme.pdf' },
-        { id: 'MOCK_2', label: 'Predicted Mock Paper 2 (40 + 4 SPaG)', pages: '12p Paper + 5p MS', htmlUrl: '/units/aqa_power_people/aqa_power_people_mock_2_paper.html', pdfUrl: '/pdfs/mocks/aqa_power_people/aqa_power_people_mock_2_paper.pdf', downloadName: 'AQA_GCSE_Power_People_Mock_2_Paper.pdf', msHtmlUrl: '/units/aqa_power_people/aqa_power_people_mock_2_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_power_people/aqa_power_people_mock_2_markscheme.pdf', msDownloadName: 'AQA_GCSE_Power_People_Mock_2_Mark_Scheme.pdf' },
-        { id: 'MOCK_3', label: 'Predicted Mock Paper 3 (40 + 4 SPaG)', pages: '12p Paper + 5p MS', htmlUrl: '/units/aqa_power_people/aqa_power_people_mock_3_paper.html', pdfUrl: '/pdfs/mocks/aqa_power_people/aqa_power_people_mock_3_paper.pdf', downloadName: 'AQA_GCSE_Power_People_Mock_3_Paper.pdf', msHtmlUrl: '/units/aqa_power_people/aqa_power_people_mock_3_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_power_people/aqa_power_people_mock_3_markscheme.pdf', msDownloadName: 'AQA_GCSE_Power_People_Mock_3_Mark_Scheme.pdf' },
-      ],
     },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 16-Lesson Scheme of Work',
@@ -3335,20 +3193,6 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'AQA_GCSE_Elizabethan_England_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
     },
-    masteryExamPack: {
-      title: 'AQA Elizabethan England Mastery Exam Pack (3 × 40-Mark 8145/2B/C Mock Papers)',
-      label: 'Mastery Exam Pack',
-      pages: '47 Pages Full / 12p Mocks',
-      desc: 'Three complete 40-mark AQA Paper 2 Section B (Q1–Q4, 0 SPaG) timed mock papers pairing Q1 Plausibility, Q2 Importance, and Q3 Account with 2027 Spanish Armada, 2028 Kenilworth Castle, and 2029 Burghley’s Almshouses Q4 essays, Mark Schemes, and Level 4 WAGOLLs.',
-      htmlUrl: '/units/aqa_elizabethan_england/aqa_elizabethan_england_mock_1_paper.html',
-      pdfUrl: '/pdfs/aqa_elizabethan_england_mastery_pack_FULL.pdf',
-      editions: [
-        { id: 'FULL', label: 'Complete Mastery Exam Pack (3 Mocks + MS · 47p)', pages: '47 Pages', htmlUrl: '/units/aqa_elizabethan_england/aqa_elizabethan_england_mock_1_paper.html', pdfUrl: '/pdfs/aqa_elizabethan_england_mastery_pack_FULL.pdf', downloadName: 'AQA_GCSE_Elizabethan_England_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'MOCK_1', label: 'Predicted Mock Paper 1 · 2027 Armada (40m)', pages: '12p Paper + 4p MS', htmlUrl: '/units/aqa_elizabethan_england/aqa_elizabethan_england_mock_1_paper.html', pdfUrl: '/pdfs/mocks/aqa_elizabethan_england/aqa_elizabethan_england_mock_1_paper.pdf', downloadName: 'AQA_GCSE_Elizabethan_Mock_1_2027_Armada.pdf', msHtmlUrl: '/units/aqa_elizabethan_england/aqa_elizabethan_england_mock_1_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_elizabethan_england/aqa_elizabethan_england_mock_1_markscheme.pdf', msDownloadName: 'AQA_GCSE_Elizabethan_Mock_1_Mark_Scheme.pdf' },
-        { id: 'MOCK_2', label: 'Predicted Mock Paper 2 · 2028 Kenilworth (40m)', pages: '12p Paper + 4p MS', htmlUrl: '/units/aqa_elizabethan_england/aqa_elizabethan_england_mock_2_paper.html', pdfUrl: '/pdfs/mocks/aqa_elizabethan_england/aqa_elizabethan_england_mock_2_paper.pdf', downloadName: 'AQA_GCSE_Elizabethan_Mock_2_2028_Kenilworth.pdf', msHtmlUrl: '/units/aqa_elizabethan_england/aqa_elizabethan_england_mock_2_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_elizabethan_england/aqa_elizabethan_england_mock_2_markscheme.pdf', msDownloadName: 'AQA_GCSE_Elizabethan_Mock_2_Mark_Scheme.pdf' },
-        { id: 'MOCK_3', label: 'Predicted Mock Paper 3 · 2029 Burghley (40m)', pages: '12p Paper + 3p MS', htmlUrl: '/units/aqa_elizabethan_england/aqa_elizabethan_england_mock_3_paper.html', pdfUrl: '/pdfs/mocks/aqa_elizabethan_england/aqa_elizabethan_england_mock_3_paper.pdf', downloadName: 'AQA_GCSE_Elizabethan_Mock_3_2029_Burghley.pdf', msHtmlUrl: '/units/aqa_elizabethan_england/aqa_elizabethan_england_mock_3_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_elizabethan_england/aqa_elizabethan_england_mock_3_markscheme.pdf', msDownloadName: 'AQA_GCSE_Elizabethan_Mock_3_Mark_Scheme.pdf' },
-      ],
-    },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 13-Lesson Scheme of Work',
       label: 'Teacher Guide & SOW',
@@ -3479,20 +3323,6 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'AQA_GCSE_Norman_England_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
     },
-    masteryExamPack: {
-      title: 'AQA Norman England Mastery Exam Pack (3 × 40-Mark 8145/2B/A Mock Papers)',
-      label: 'Mastery Exam Pack',
-      pages: '46 Pages Full / 12p Mocks',
-      desc: 'Three complete 40-mark AQA Paper 2 Section B (Q1–Q4, 0 SPaG) timed mock papers pairing Q1 Plausibility, Q2 Importance, and Q3 Account with 2027 Battle of Hastings, 2028 White Tower, and 2029 Castle Acre Priory Q4 essays, Mark Schemes, and Level 4 WAGOLLs.',
-      htmlUrl: '/units/aqa_norman_england/aqa_norman_england_mock_1_paper.html',
-      pdfUrl: '/pdfs/aqa_norman_england_mastery_pack_FULL.pdf',
-      editions: [
-        { id: 'FULL', label: 'Complete Mastery Exam Pack (3 Mocks + MS)', pages: '46 Pages', htmlUrl: '/units/aqa_norman_england/aqa_norman_england_mock_1_paper.html', pdfUrl: '/pdfs/aqa_norman_england_mastery_pack_FULL.pdf', downloadName: 'AQA_GCSE_Norman_England_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'MOCK_1', label: 'Predicted Mock Paper 1 · 2027 Hastings (40m)', pages: '12p Paper + MS', htmlUrl: '/units/aqa_norman_england/aqa_norman_england_mock_1_paper.html', pdfUrl: '/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf', downloadName: 'AQA_GCSE_Norman_Mock_1_2027_Hastings.pdf', msHtmlUrl: '/units/aqa_norman_england/aqa_norman_england_mock_1_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_markscheme.pdf', msDownloadName: 'AQA_GCSE_Norman_Mock_1_Mark_Scheme.pdf' },
-        { id: 'MOCK_2', label: 'Predicted Mock Paper 2 · 2028 White Tower (40m)', pages: '12p Paper + MS', htmlUrl: '/units/aqa_norman_england/aqa_norman_england_mock_2_paper.html', pdfUrl: '/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_2_paper.pdf', downloadName: 'AQA_GCSE_Norman_Mock_2_2028_White_Tower.pdf', msHtmlUrl: '/units/aqa_norman_england/aqa_norman_england_mock_2_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_2_markscheme.pdf', msDownloadName: 'AQA_GCSE_Norman_Mock_2_Mark_Scheme.pdf' },
-        { id: 'MOCK_3', label: 'Predicted Mock Paper 3 · 2029 Castle Acre (40m)', pages: '12p Paper + MS', htmlUrl: '/units/aqa_norman_england/aqa_norman_england_mock_3_paper.html', pdfUrl: '/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_3_paper.pdf', downloadName: 'AQA_GCSE_Norman_Mock_3_2029_Castle_Acre.pdf', msHtmlUrl: '/units/aqa_norman_england/aqa_norman_england_mock_3_markscheme.html', msPdfUrl: '/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_3_markscheme.pdf', msDownloadName: 'AQA_GCSE_Norman_Mock_3_Mark_Scheme.pdf' },
-      ],
-    },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 13-Lesson Scheme of Work',
       label: 'Teacher Guide & SOW',
@@ -3607,20 +3437,6 @@ export const UNIT_RESOURCES_CATALOG = {
       pdfUrl: '/pdfs/migrants_britain/migrants_britain_Guided_Quick_Story_Pack.pdf',
       downloadName: 'GCSE_Migrants_in_Britain_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
-    },
-    masteryExamPack: {
-      title: 'Migrants in Britain Mastery Exam Pack (52m + 4 SPaG Papers & Mark Schemes)',
-      label: 'Mastery Exam Pack',
-      pages: '63 Pages Full / 16p Mocks',
-      desc: 'Full 52-mark + 4 SPaG Edexcel Paper 1 Option 13 timed mock papers (Section A Notting Hill Q1/Q2a/Q2b + Section B Thematic Q3/Q4/Q5–Q6) + Teacher Mark Schemes & WAGOLLs.',
-      htmlUrl: '/units/migrants_britain/mastery_pack_full.html',
-      pdfUrl: '/pdfs/migrants_britain_mastery_pack_FULL.pdf',
-      editions: [
-        { id: 'FULL', label: 'Complete Course Mastery Exam Pack (63p)', pages: '63 Pages', htmlUrl: '/units/migrants_britain/mastery_pack_full.html', pdfUrl: '/pdfs/migrants_britain_mastery_pack_FULL.pdf', downloadName: 'GCSE_Migrants_in_Britain_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'MOCK_1', label: 'Predicted Mock Paper 1 (52m + 4 SPaG)', pages: '16p Paper + MS', htmlUrl: '/units/migrants_britain/migrants_britain_mock_1_paper.html', pdfUrl: '/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf', downloadName: 'GCSE_Migrants_in_Britain_Mock_1_Paper.pdf', msHtmlUrl: '/units/migrants_britain/migrants_britain_mock_1_markscheme.html', msPdfUrl: '/pdfs/mocks/migrants_britain/migrants_britain_mock_1_markscheme.pdf', msDownloadName: 'GCSE_Migrants_in_Britain_Mock_1_Mark_Scheme.pdf' },
-        { id: 'MOCK_2', label: 'Predicted Mock Paper 2 (52m + 4 SPaG)', pages: '16p Paper + MS', htmlUrl: '/units/migrants_britain/migrants_britain_mock_2_paper.html', pdfUrl: '/pdfs/mocks/migrants_britain/migrants_britain_mock_2_paper.pdf', downloadName: 'GCSE_Migrants_in_Britain_Mock_2_Paper.pdf', msHtmlUrl: '/units/migrants_britain/migrants_britain_mock_2_markscheme.html', msPdfUrl: '/pdfs/mocks/migrants_britain/migrants_britain_mock_2_markscheme.pdf', msDownloadName: 'GCSE_Migrants_in_Britain_Mock_2_Mark_Scheme.pdf' },
-        { id: 'MOCK_3', label: 'Predicted Mock Paper 3 (52m + 4 SPaG)', pages: '16p Paper + MS', htmlUrl: '/units/migrants_britain/migrants_britain_mock_3_paper.html', pdfUrl: '/pdfs/mocks/migrants_britain/migrants_britain_mock_3_paper.pdf', downloadName: 'GCSE_Migrants_in_Britain_Mock_3_Paper.pdf', msHtmlUrl: '/units/migrants_britain/migrants_britain_mock_3_markscheme.html', msPdfUrl: '/pdfs/mocks/migrants_britain/migrants_britain_mock_3_markscheme.pdf', msDownloadName: 'GCSE_Migrants_in_Britain_Mock_3_Mark_Scheme.pdf' },
-      ],
     },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 20-Lesson Scheme of Work',
@@ -3763,20 +3579,6 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'GCSE_Warfare_and_British_Society_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
     },
-    masteryExamPack: {
-      title: 'Warfare and British society Mastery Exam Pack (52m + 4 SPaG Papers & Mark Schemes)',
-      label: 'Mastery Exam Pack',
-      pages: '63 Pages Full / 16p Mocks',
-      desc: 'Full 52-mark + 4 SPaG Edexcel Paper 1 Option 12 timed mock papers (Section A London WWII Q1/Q2a/Q2b + Section B Thematic Q3/Q4/Q5–Q6) + Teacher Mark Schemes & WAGOLLs.',
-      htmlUrl: '/units/warfare_british_society/mastery_pack_full.html',
-      pdfUrl: '/pdfs/warfare_british_society_mastery_pack_FULL.pdf',
-      editions: [
-        { id: 'FULL', label: 'Complete Course Mastery Exam Pack (63p)', pages: '63 Pages', htmlUrl: '/units/warfare_british_society/mastery_pack_full.html', pdfUrl: '/pdfs/warfare_british_society_mastery_pack_FULL.pdf', downloadName: 'GCSE_Warfare_and_British_Society_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'MOCK_1', label: 'Predicted Mock Paper 1 (52m + 4 SPaG)', pages: '16p Paper + MS', htmlUrl: '/units/warfare_british_society/warfare_british_society_mock_1_paper.html', pdfUrl: '/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf', downloadName: 'GCSE_Warfare_and_British_Society_Mock_1_Paper.pdf', msHtmlUrl: '/units/warfare_british_society/warfare_british_society_mock_1_markscheme.html', msPdfUrl: '/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_markscheme.pdf', msDownloadName: 'GCSE_Warfare_and_British_Society_Mock_1_Mark_Scheme.pdf' },
-        { id: 'MOCK_2', label: 'Predicted Mock Paper 2 (52m + 4 SPaG)', pages: '16p Paper + MS', htmlUrl: '/units/warfare_british_society/warfare_british_society_mock_2_paper.html', pdfUrl: '/pdfs/mocks/warfare_british_society/warfare_british_society_mock_2_paper.pdf', downloadName: 'GCSE_Warfare_and_British_Society_Mock_2_Paper.pdf', msHtmlUrl: '/units/warfare_british_society/warfare_british_society_mock_2_markscheme.html', msPdfUrl: '/pdfs/mocks/warfare_british_society/warfare_british_society_mock_2_markscheme.pdf', msDownloadName: 'GCSE_Warfare_and_British_Society_Mock_2_Mark_Scheme.pdf' },
-        { id: 'MOCK_3', label: 'Predicted Mock Paper 3 (52m + 4 SPaG)', pages: '16p Paper + MS', htmlUrl: '/units/warfare_british_society/warfare_british_society_mock_3_paper.html', pdfUrl: '/pdfs/mocks/warfare_british_society/warfare_british_society_mock_3_paper.pdf', downloadName: 'GCSE_Warfare_and_British_Society_Mock_3_Paper.pdf', msHtmlUrl: '/units/warfare_british_society/warfare_british_society_mock_3_markscheme.html', msPdfUrl: '/pdfs/mocks/warfare_british_society/warfare_british_society_mock_3_markscheme.pdf', msDownloadName: 'GCSE_Warfare_and_British_Society_Mock_3_Mark_Scheme.pdf' },
-      ],
-    },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 22-Lesson Scheme of Work',
       label: 'Teacher Guide & SOW',
@@ -3908,21 +3710,6 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'GCSE_Henry_VIII_and_his_Ministers_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
     },
-    masteryExamPack: {
-      title: 'Henry VIII and his Ministers Mastery Exam Pack (32m Papers & Mark Schemes)',
-      label: 'Mastery Exam Pack',
-      pages: '12–68 Pages',
-      desc: 'Full 32-mark Edexcel Paper 2 Booklet B Option B3 timed mock papers (Q4a Two Features, Q4b Explain Why, Q4c How Far Do You Agree — 0 SPaG) + Teacher Mark Schemes & WAGOLLs.',
-      htmlUrl: '/units/henry_viii_ministers/mastery_pack_full.html',
-      pdfUrl: '/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf',
-      editions: [
-        { id: 'FULL', label: 'Complete Course Mastery Exam Pack', pages: 'Complete Pack', htmlUrl: '/units/henry_viii_ministers/mastery_pack_full.html', pdfUrl: '/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf', downloadName: 'GCSE_Henry_VIII_and_his_Ministers_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'MOCK_1', label: 'Predicted Mock Paper 1 (32m)', pages: 'Paper + MS', htmlUrl: '/units/henry_viii_ministers/henry_viii_ministers_mock_1_paper.html', pdfUrl: '/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf', downloadName: 'GCSE_Henry_VIII_and_his_Ministers_Mock_1_Paper.pdf', msHtmlUrl: '/units/henry_viii_ministers/henry_viii_ministers_mock_1_markscheme.html', msPdfUrl: '/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_markscheme.pdf', msDownloadName: 'GCSE_Henry_VIII_and_his_Ministers_Mock_1_Mark_Scheme.pdf' },
-        { id: 'MOCK_2', label: 'Predicted Mock Paper 2 (32m)', pages: 'Paper + MS', htmlUrl: '/units/henry_viii_ministers/henry_viii_ministers_mock_2_paper.html', pdfUrl: '/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_2_paper.pdf', downloadName: 'GCSE_Henry_VIII_and_his_Ministers_Mock_2_Paper.pdf', msHtmlUrl: '/units/henry_viii_ministers/henry_viii_ministers_mock_2_markscheme.html', msPdfUrl: '/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_2_markscheme.pdf', msDownloadName: 'GCSE_Henry_VIII_and_his_Ministers_Mock_2_Mark_Scheme.pdf' },
-        { id: 'MOCK_3', label: 'Predicted Mock Paper 3 (32m)', pages: 'Paper + MS', htmlUrl: '/units/henry_viii_ministers/henry_viii_ministers_mock_3_paper.html', pdfUrl: '/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_3_paper.pdf', downloadName: 'GCSE_Henry_VIII_and_his_Ministers_Mock_3_Paper.pdf', msHtmlUrl: '/units/henry_viii_ministers/henry_viii_ministers_mock_3_markscheme.html', msPdfUrl: '/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_3_markscheme.pdf', msDownloadName: 'GCSE_Henry_VIII_and_his_Ministers_Mock_3_Mark_Scheme.pdf' },
-        { id: 'MOCK_4', label: 'Predicted Mock Paper 4 (32m)', pages: 'Paper + MS', htmlUrl: '/units/henry_viii_ministers/henry_viii_ministers_mock_4_paper.html', pdfUrl: '/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_4_paper.pdf', downloadName: 'GCSE_Henry_VIII_and_his_Ministers_Mock_4_Paper.pdf', msHtmlUrl: '/units/henry_viii_ministers/henry_viii_ministers_mock_4_markscheme.html', msPdfUrl: '/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_4_markscheme.pdf', msDownloadName: 'GCSE_Henry_VIII_and_his_Ministers_Mock_4_Mark_Scheme.pdf' },
-      ],
-    },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 12-Lesson Scheme of Work',
       label: 'Teacher Guide & SOW',
@@ -4047,21 +3834,6 @@ export const UNIT_RESOURCES_CATALOG = {
       pdfUrl: '/pdfs/richard_and_john/richard_and_john_Guided_Quick_Story_Pack.pdf',
       downloadName: 'GCSE_Richard_I_and_King_John_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
-    },
-    masteryExamPack: {
-      title: 'Richard I and King John Mastery Exam Pack (32m Papers & Mark Schemes)',
-      label: 'Mastery Exam Pack',
-      pages: '12–68 Pages',
-      desc: 'Full 32-mark Edexcel Paper 2 Booklet B Option B2 timed mock papers (Q4a Two Features, Q4b Explain Why, Q4c How Far Do You Agree — 0 SPaG) + Teacher Mark Schemes & WAGOLLs.',
-      htmlUrl: '/units/richard_and_john/mastery_pack_full.html',
-      pdfUrl: '/pdfs/richard_and_john_mastery_pack_FULL.pdf',
-      editions: [
-        { id: 'FULL', label: 'Complete Course Mastery Exam Pack', pages: 'Complete Pack', htmlUrl: '/units/richard_and_john/mastery_pack_full.html', pdfUrl: '/pdfs/richard_and_john_mastery_pack_FULL.pdf', downloadName: 'GCSE_Richard_I_and_King_John_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'MOCK_1', label: 'Predicted Mock Paper 1 (32m)', pages: 'Paper + MS', htmlUrl: '/units/richard_and_john/richard_and_john_mock_1_paper.html', pdfUrl: '/pdfs/mocks/richard_and_john/richard_and_john_mock_1_paper.pdf', downloadName: 'GCSE_Richard_I_and_King_John_Mock_1_Paper.pdf', msHtmlUrl: '/units/richard_and_john/richard_and_john_mock_1_markscheme.html', msPdfUrl: '/pdfs/mocks/richard_and_john/richard_and_john_mock_1_markscheme.pdf', msDownloadName: 'GCSE_Richard_I_and_King_John_Mock_1_Mark_Scheme.pdf' },
-        { id: 'MOCK_2', label: 'Predicted Mock Paper 2 (32m)', pages: 'Paper + MS', htmlUrl: '/units/richard_and_john/richard_and_john_mock_2_paper.html', pdfUrl: '/pdfs/mocks/richard_and_john/richard_and_john_mock_2_paper.pdf', downloadName: 'GCSE_Richard_I_and_King_John_Mock_2_Paper.pdf', msHtmlUrl: '/units/richard_and_john/richard_and_john_mock_2_markscheme.html', msPdfUrl: '/pdfs/mocks/richard_and_john/richard_and_john_mock_2_markscheme.pdf', msDownloadName: 'GCSE_Richard_I_and_King_John_Mock_2_Mark_Scheme.pdf' },
-        { id: 'MOCK_3', label: 'Predicted Mock Paper 3 (32m)', pages: 'Paper + MS', htmlUrl: '/units/richard_and_john/richard_and_john_mock_3_paper.html', pdfUrl: '/pdfs/mocks/richard_and_john/richard_and_john_mock_3_paper.pdf', downloadName: 'GCSE_Richard_I_and_King_John_Mock_3_Paper.pdf', msHtmlUrl: '/units/richard_and_john/richard_and_john_mock_3_markscheme.html', msPdfUrl: '/pdfs/mocks/richard_and_john/richard_and_john_mock_3_markscheme.pdf', msDownloadName: 'GCSE_Richard_I_and_King_John_Mock_3_Mark_Scheme.pdf' },
-        { id: 'MOCK_4', label: 'Predicted Mock Paper 4 (32m)', pages: 'Paper + MS', htmlUrl: '/units/richard_and_john/richard_and_john_mock_4_paper.html', pdfUrl: '/pdfs/mocks/richard_and_john/richard_and_john_mock_4_paper.pdf', downloadName: 'GCSE_Richard_I_and_King_John_Mock_4_Paper.pdf', msHtmlUrl: '/units/richard_and_john/richard_and_john_mock_4_markscheme.html', msPdfUrl: '/pdfs/mocks/richard_and_john/richard_and_john_mock_4_markscheme.pdf', msDownloadName: 'GCSE_Richard_I_and_King_John_Mock_4_Mark_Scheme.pdf' },
-      ],
     },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 12-Lesson Scheme of Work',
@@ -4188,21 +3960,6 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'GCSE_Anglo_Saxon_and_Norman_England_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
     },
-    masteryExamPack: {
-      title: 'Anglo-Saxon and Norman England Mastery Exam Pack (32m Papers & Mark Schemes)',
-      label: 'Mastery Exam Pack',
-      pages: '12–68 Pages',
-      desc: 'Full 32-mark Edexcel Paper 2 Booklet B Option B1 timed mock papers (Q4a Two Features, Q4b Explain Why, Q4c How Far Do You Agree — 0 SPaG) + Teacher Mark Schemes & WAGOLLs.',
-      htmlUrl: '/units/anglo_saxon_norman/mastery_pack_full.html',
-      pdfUrl: '/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf',
-      editions: [
-        { id: 'FULL', label: 'Complete Course Mastery Exam Pack', pages: 'Complete Pack', htmlUrl: '/units/anglo_saxon_norman/mastery_pack_full.html', pdfUrl: '/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf', downloadName: 'GCSE_Anglo_Saxon_and_Norman_England_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'MOCK_1', label: 'Predicted Mock Paper 1 (32m)', pages: 'Paper + MS', htmlUrl: '/units/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.html', pdfUrl: '/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf', downloadName: 'GCSE_Anglo_Saxon_and_Norman_England_Mock_1_Paper.pdf', msHtmlUrl: '/units/anglo_saxon_norman/anglo_saxon_norman_mock_1_markscheme.html', msPdfUrl: '/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_markscheme.pdf', msDownloadName: 'GCSE_Anglo_Saxon_and_Norman_England_Mock_1_Mark_Scheme.pdf' },
-        { id: 'MOCK_2', label: 'Predicted Mock Paper 2 (32m)', pages: 'Paper + MS', htmlUrl: '/units/anglo_saxon_norman/anglo_saxon_norman_mock_2_paper.html', pdfUrl: '/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_2_paper.pdf', downloadName: 'GCSE_Anglo_Saxon_and_Norman_England_Mock_2_Paper.pdf', msHtmlUrl: '/units/anglo_saxon_norman/anglo_saxon_norman_mock_2_markscheme.html', msPdfUrl: '/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_2_markscheme.pdf', msDownloadName: 'GCSE_Anglo_Saxon_and_Norman_England_Mock_2_Mark_Scheme.pdf' },
-        { id: 'MOCK_3', label: 'Predicted Mock Paper 3 (32m)', pages: 'Paper + MS', htmlUrl: '/units/anglo_saxon_norman/anglo_saxon_norman_mock_3_paper.html', pdfUrl: '/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_3_paper.pdf', downloadName: 'GCSE_Anglo_Saxon_and_Norman_England_Mock_3_Paper.pdf', msHtmlUrl: '/units/anglo_saxon_norman/anglo_saxon_norman_mock_3_markscheme.html', msPdfUrl: '/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_3_markscheme.pdf', msDownloadName: 'GCSE_Anglo_Saxon_and_Norman_England_Mock_3_Mark_Scheme.pdf' },
-        { id: 'MOCK_4', label: 'Predicted Mock Paper 4 (32m)', pages: 'Paper + MS', htmlUrl: '/units/anglo_saxon_norman/anglo_saxon_norman_mock_4_paper.html', pdfUrl: '/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_4_paper.pdf', downloadName: 'GCSE_Anglo_Saxon_and_Norman_England_Mock_4_Paper.pdf', msHtmlUrl: '/units/anglo_saxon_norman/anglo_saxon_norman_mock_4_markscheme.html', msPdfUrl: '/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_4_markscheme.pdf', msDownloadName: 'GCSE_Anglo_Saxon_and_Norman_England_Mock_4_Mark_Scheme.pdf' },
-      ],
-    },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 12-Lesson Scheme of Work',
       label: 'Teacher Guide & SOW',
@@ -4328,21 +4085,6 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'GCSE_American_West_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
     },
-    masteryExamPack: {
-      title: 'The American West Mastery Exam Pack (32m Papers & Mark Schemes)',
-      label: 'Mastery Exam Pack',
-      pages: '12–68 Pages',
-      desc: 'Full 32-mark Edexcel Paper 2 Option P3 timed mock papers (Q1 Two Consequences, Q2 Analytical Narrative, Q3 Importance) + Teacher Mark Schemes & WAGOLLs.',
-      htmlUrl: '/units/american_west/mastery_pack_full.html',
-      pdfUrl: '/pdfs/american_west_mastery_pack_FULL.pdf',
-      editions: [
-        { id: 'FULL', label: 'Complete Course Mastery Exam Pack (68p)', pages: '68 Pages', htmlUrl: '/units/american_west/mastery_pack_full.html', pdfUrl: '/pdfs/american_west_mastery_pack_FULL.pdf', downloadName: 'GCSE_American_West_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'MOCK_A', label: 'Predicted Mock Paper A (32m)', pages: '12 Pages', htmlUrl: '/units/american_west/american_west_mock_a.html', pdfUrl: '/pdfs/mocks/american_west/american_west_mock_a.pdf', downloadName: 'GCSE_American_West_Mock_Paper_A.pdf' },
-        { id: 'MOCK_B', label: 'Predicted Mock Paper B (32m)', pages: '12 Pages', htmlUrl: '/units/american_west/american_west_mock_b.html', pdfUrl: '/pdfs/mocks/american_west/american_west_mock_b.pdf', downloadName: 'GCSE_American_West_Mock_Paper_B.pdf' },
-        { id: 'MOCK_C', label: 'Predicted Mock Paper C (32m)', pages: '12 Pages', htmlUrl: '/units/american_west/american_west_mock_c.html', pdfUrl: '/pdfs/mocks/american_west/american_west_mock_c.pdf', downloadName: 'GCSE_American_West_Mock_Paper_C.pdf' },
-        { id: 'RADAR', label: 'Radar Gap-Focus Mock Paper (32m)', pages: '12 Pages', htmlUrl: '/units/american_west/american_west_mock_radar.html', pdfUrl: '/pdfs/mocks/american_west/american_west_mock_radar.pdf', downloadName: 'GCSE_American_West_Radar_Mock_Paper.pdf' },
-      ],
-    },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 12-Lesson Scheme of Work',
       label: 'Teacher Guide & SOW',
@@ -4446,20 +4188,6 @@ export const UNIT_RESOURCES_CATALOG = {
       pdfUrl: '/pdfs/gcse_cold_war/gcse_cold_war_Guided_Quick_Story_Pack.pdf',
       downloadName: 'GCSE_Cold_War_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
-    },
-    masteryExamPack: {
-      title: 'Superpower Relations & the Cold War Mock Exam Papers (32m)',
-      label: 'Mastery Exam Pack',
-      pages: '32-Mark Papers',
-      desc: 'Full 32-mark Edexcel Paper 2 Option P4 timed mock papers (Q1 Two Consequences, Q2 Narrative, Q3 Importance) + Mark Schemes.',
-      htmlUrl: '/units/cold_war/cold_war_mock_a.html',
-      pdfUrl: '/pdfs/mocks/cold_war/cold_war_mock_a.pdf',
-      editions: [
-        { id: 'MOCK_A', label: 'Predicted Mock Paper A (32m)', pages: '32 Marks', htmlUrl: '/units/cold_war/cold_war_mock_a.html', pdfUrl: '/pdfs/mocks/cold_war/cold_war_mock_a.pdf', downloadName: 'GCSE_Cold_War_Mock_Paper_A.pdf' },
-        { id: 'MOCK_B', label: 'Predicted Mock Paper B (32m)', pages: '32 Marks', htmlUrl: '/units/cold_war/cold_war_mock_b.html', pdfUrl: '/pdfs/mocks/cold_war/cold_war_mock_b.pdf', downloadName: 'GCSE_Cold_War_Mock_Paper_B.pdf' },
-        { id: 'MOCK_C', label: 'Predicted Mock Paper C (32m)', pages: '32 Marks', htmlUrl: '/units/cold_war/cold_war_mock_c.html', pdfUrl: '/pdfs/mocks/cold_war/cold_war_mock_c.pdf', downloadName: 'GCSE_Cold_War_Mock_Paper_C.pdf' },
-        { id: 'RADAR', label: 'Radar Gap-Focus Mock Paper (32m)', pages: '32 Marks', htmlUrl: '/units/cold_war/cold_war_mock_radar.html', pdfUrl: '/pdfs/mocks/cold_war/cold_war_mock_radar.pdf', downloadName: 'GCSE_Cold_War_Radar_Mock_Paper.pdf' },
-      ],
     },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 12-Lesson Scheme of Work',
@@ -4574,20 +4302,6 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'GCSE_Middle_East_Condensed_Revision_Guide.pdf',
       printSpec: PRINT_SPEC_A4,
     },
-    masteryExamPack: {
-      title: 'Conflict in the Middle East Mastery Exam Packs',
-      label: 'Mastery Exam Pack',
-      pages: '12–36 Pages',
-      desc: 'Paper 2 Period Study exam practice booklets (Q1 Consequences, Q2 Analytical Narrative, Q3 Importance).',
-      htmlUrl: '/units/cme_new/mastery_pack_full.html',
-      pdfUrl: '/pdfs/cme_new_mastery_pack_FULL.pdf',
-      editions: [
-        { id: 'FULL', label: 'Complete Course Mastery Exam Pack (36p)', pages: '36 Pages', htmlUrl: '/units/cme_new/mastery_pack_full.html', pdfUrl: '/pdfs/cme_new_mastery_pack_FULL.pdf', downloadName: 'GCSE_Middle_East_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'KT1', label: 'KT1 Mastery Exam Pack (12p)', pages: '12 Pages', htmlUrl: '/units/cme_new/mastery_pack_KT1.html', pdfUrl: '/pdfs/cme_new_mastery_pack_KT1.pdf', downloadName: 'GCSE_Middle_East_KT1_Mastery_Exam_Pack.pdf' },
-        { id: 'KT2', label: 'KT2 Mastery Exam Pack (12p)', pages: '12 Pages', htmlUrl: '/units/cme_new/mastery_pack_KT2.html', pdfUrl: '/pdfs/cme_new_mastery_pack_KT2.pdf', downloadName: 'GCSE_Middle_East_KT2_Mastery_Exam_Pack.pdf' },
-        { id: 'KT3', label: 'KT3 Mastery Exam Pack (12p)', pages: '12 Pages', htmlUrl: '/units/cme_new/mastery_pack_KT3.html', pdfUrl: '/pdfs/cme_new_mastery_pack_KT3.pdf', downloadName: 'GCSE_Middle_East_KT3_Mastery_Exam_Pack.pdf' },
-      ],
-    },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 13-Lesson Scheme of Work',
       label: 'Teacher Guide & SOW',
@@ -4695,21 +4409,6 @@ export const UNIT_RESOURCES_CATALOG = {
       pdfUrl: '/pdfs/maos_china/maos_china_Guided_Quick_Story_Pack.pdf',
       downloadName: 'GCSE_Maos_China_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
-    },
-    masteryExamPack: {
-      title: 'Mao’s China Mastery Exam Packs (KT1–KT4)',
-      label: 'Mastery Exam Pack',
-      pages: '12–48 Pages',
-      desc: 'Paper 3 source inference, 12-mark causation, and Q3a–d historical interpretation practice booklets.',
-      htmlUrl: '/units/maos_china/mastery_pack_full.html',
-      pdfUrl: '/pdfs/maos_china_mastery_pack_FULL.pdf',
-      editions: [
-        { id: 'FULL', label: 'Complete Course Mastery Exam Pack', pages: '48 Pages', htmlUrl: '/units/maos_china/mastery_pack_full.html', pdfUrl: '/pdfs/maos_china_mastery_pack_FULL.pdf', downloadName: 'GCSE_Maos_China_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'KT1', label: 'KT1 Mastery Exam Pack', pages: '12 Pages', htmlUrl: '/units/maos_china/mastery_pack_KT1.html', pdfUrl: '/pdfs/maos_china_mastery_pack_KT1.pdf', downloadName: 'GCSE_Maos_China_KT1_Mastery_Exam_Pack.pdf' },
-        { id: 'KT2', label: 'KT2 Mastery Exam Pack', pages: '12 Pages', htmlUrl: '/units/maos_china/mastery_pack_KT2.html', pdfUrl: '/pdfs/maos_china_mastery_pack_KT2.pdf', downloadName: 'GCSE_Maos_China_KT2_Mastery_Exam_Pack.pdf' },
-        { id: 'KT3', label: 'KT3 Mastery Exam Pack', pages: '12 Pages', htmlUrl: '/units/maos_china/mastery_pack_KT3.html', pdfUrl: '/pdfs/maos_china_mastery_pack_KT3.pdf', downloadName: 'GCSE_Maos_China_KT3_Mastery_Exam_Pack.pdf' },
-        { id: 'KT4', label: 'KT4 Mastery Exam Pack', pages: '12 Pages', htmlUrl: '/units/maos_china/mastery_pack_KT4.html', pdfUrl: '/pdfs/maos_china_mastery_pack_KT4.pdf', downloadName: 'GCSE_Maos_China_KT4_Mastery_Exam_Pack.pdf' },
-      ],
     },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 16-Lesson Scheme of Work',
@@ -4851,21 +4550,6 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'GCSE_Russia_Soviet_Union_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
     },
-    masteryExamPack: {
-      title: 'Russia & Soviet Union Mastery Exam Packs (KT1–KT4)',
-      label: 'Mastery Exam Pack',
-      pages: '12–48 Pages',
-      desc: 'Paper 3 source inference, 12-mark causation, and Q3a–d historical interpretation practice booklets.',
-      htmlUrl: '/units/russia_soviet_union/mastery_pack_full.html',
-      pdfUrl: '/pdfs/russia_soviet_union_mastery_pack_FULL.pdf',
-      editions: [
-        { id: 'FULL', label: 'Complete Course Mastery Exam Pack', pages: '48 Pages', htmlUrl: '/units/russia_soviet_union/mastery_pack_full.html', pdfUrl: '/pdfs/russia_soviet_union_mastery_pack_FULL.pdf', downloadName: 'GCSE_Russia_Soviet_Union_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'KT1', label: 'KT1 Mastery Exam Pack', pages: '12 Pages', htmlUrl: '/units/russia_soviet_union/mastery_pack_KT1.html', pdfUrl: '/pdfs/russia_soviet_union_mastery_pack_KT1.pdf', downloadName: 'GCSE_Russia_Soviet_Union_KT1_Mastery_Exam_Pack.pdf' },
-        { id: 'KT2', label: 'KT2 Mastery Exam Pack', pages: '12 Pages', htmlUrl: '/units/russia_soviet_union/mastery_pack_KT2.html', pdfUrl: '/pdfs/russia_soviet_union_mastery_pack_KT2.pdf', downloadName: 'GCSE_Russia_Soviet_Union_KT2_Mastery_Exam_Pack.pdf' },
-        { id: 'KT3', label: 'KT3 Mastery Exam Pack', pages: '12 Pages', htmlUrl: '/units/russia_soviet_union/mastery_pack_KT3.html', pdfUrl: '/pdfs/russia_soviet_union_mastery_pack_KT3.pdf', downloadName: 'GCSE_Russia_Soviet_Union_KT3_Mastery_Exam_Pack.pdf' },
-        { id: 'KT4', label: 'KT4 Mastery Exam Pack', pages: '12 Pages', htmlUrl: '/units/russia_soviet_union/mastery_pack_KT4.html', pdfUrl: '/pdfs/russia_soviet_union_mastery_pack_KT4.pdf', downloadName: 'GCSE_Russia_Soviet_Union_KT4_Mastery_Exam_Pack.pdf' },
-      ],
-    },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 16-Lesson Scheme of Work',
       label: 'Teacher Guide & SOW',
@@ -5005,21 +4689,6 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'GCSE_Weimar_Germany_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
     },
-    masteryExamPack: {
-      title: 'Weimar & Nazi Germany Mastery Exam Packs (KT1–KT4)',
-      label: 'Mastery Exam Pack',
-      pages: '19–79 Pages',
-      desc: 'Paper 3 source inference, 12-mark causation, and Q3a–d historical interpretation practice booklets.',
-      htmlUrl: '/units/weimar_nazi_germany/mastery_pack_full.html',
-      pdfUrl: '/pdfs/weimar_nazi_germany_mastery_pack_FULL.pdf',
-      editions: [
-        { id: 'FULL', label: 'Complete Course Mastery Exam Pack (79p)', pages: '79 Pages', htmlUrl: '/units/weimar_nazi_germany/mastery_pack_full.html', pdfUrl: '/pdfs/weimar_nazi_germany_mastery_pack_FULL.pdf', downloadName: 'GCSE_Weimar_Germany_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'KT1', label: 'KT1 Mastery Exam Pack', pages: '20 Pages', htmlUrl: '/units/weimar_nazi_germany/mastery_pack_KT1.html', pdfUrl: '/pdfs/weimar_nazi_germany_mastery_pack_KT1.pdf', downloadName: 'GCSE_Weimar_Germany_KT1_Mastery_Exam_Pack.pdf' },
-        { id: 'KT2', label: 'KT2 Mastery Exam Pack', pages: '19 Pages', htmlUrl: '/units/weimar_nazi_germany/mastery_pack_KT2.html', pdfUrl: '/pdfs/weimar_nazi_germany_mastery_pack_KT2.pdf', downloadName: 'GCSE_Weimar_Germany_KT2_Mastery_Exam_Pack.pdf' },
-        { id: 'KT3', label: 'KT3 Mastery Exam Pack', pages: '19 Pages', htmlUrl: '/units/weimar_nazi_germany/mastery_pack_KT3.html', pdfUrl: '/pdfs/weimar_nazi_germany_mastery_pack_KT3.pdf', downloadName: 'GCSE_Weimar_Germany_KT3_Mastery_Exam_Pack.pdf' },
-        { id: 'KT4', label: 'KT4 Mastery Exam Pack', pages: '21 Pages', htmlUrl: '/units/weimar_nazi_germany/mastery_pack_KT4.html', pdfUrl: '/pdfs/weimar_nazi_germany_mastery_pack_KT4.pdf', downloadName: 'GCSE_Weimar_Germany_KT4_Mastery_Exam_Pack.pdf' },
-      ],
-    },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 16-Lesson Scheme of Work',
       label: 'Teacher Guide & SOW',
@@ -5123,21 +4792,6 @@ export const UNIT_RESOURCES_CATALOG = {
       pdfUrl: '/pdfs/usa/usa_Guided_Quick_Story_Pack.pdf',
       downloadName: 'GCSE_USA_1954_75_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
-    },
-    masteryExamPack: {
-      title: 'USA 1954–1975 Mastery Exam Packs',
-      label: 'Mastery Exam Pack',
-      pages: '14–48 Pages',
-      desc: 'Paper 3 exam simulations, source utility scaffolds, and Q3a–d interpretation practice.',
-      htmlUrl: '/units/usa/mastery_pack_full.html',
-      pdfUrl: '/pdfs/usa_mastery_pack_FULL.pdf',
-      editions: [
-        { id: 'FULL', label: 'Complete Course Mastery Exam Pack (48p)', pages: '48 Pages', htmlUrl: '/units/usa/mastery_pack_full.html', pdfUrl: '/pdfs/usa_mastery_pack_FULL.pdf', downloadName: 'GCSE_USA_1954_75_Complete_Mastery_Exam_Pack.pdf' },
-        { id: 'KT1', label: 'KT1 Mastery Exam Pack (14p)', pages: '14 Pages', htmlUrl: '/units/usa/mastery_pack_KT1.html', pdfUrl: '/pdfs/usa_mastery_pack_KT1.pdf', downloadName: 'GCSE_USA_1954_75_KT1_Mastery_Exam_Pack.pdf' },
-        { id: 'KT2', label: 'KT2 Mastery Exam Pack (15p)', pages: '15 Pages', htmlUrl: '/units/usa/mastery_pack_KT2.html', pdfUrl: '/pdfs/usa_mastery_pack_KT2.pdf', downloadName: 'GCSE_USA_1954_75_KT2_Mastery_Exam_Pack.pdf' },
-        { id: 'KT3', label: 'KT3 Mastery Exam Pack (15p)', pages: '15 Pages', htmlUrl: '/units/usa/mastery_pack_KT3.html', pdfUrl: '/pdfs/usa_mastery_pack_KT3.pdf', downloadName: 'GCSE_USA_1954_75_KT3_Mastery_Exam_Pack.pdf' },
-        { id: 'KT4', label: 'KT4 Mastery Exam Pack (15p)', pages: '15 Pages', htmlUrl: '/units/usa/mastery_pack_KT4.html', pdfUrl: '/pdfs/usa_mastery_pack_KT4.pdf', downloadName: 'GCSE_USA_1954_75_KT4_Mastery_Exam_Pack.pdf' },
-      ],
     },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 16-Lesson Scheme of Work',
@@ -5256,16 +4910,6 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'OCR_J198_Persian_Empire_Visual_Revision_Guide.pdf',
       printSpec: PRINT_SPEC_A4,
     },
-    masteryExamPack: {
-      title: 'Persian Empire J198/01 Section A Mastery Exam Pack',
-      label: 'Mastery Exam Pack',
-      pages: '24 Pages',
-      desc: 'Full OCR J198/01 Section A mock papers (Q1a–c [4m], Q2 Outline [6m], Q3 [10m] & Q4 [15m] Unseen Passages, Q5* [20m + 5 SPaG]) with Green-Quoted WAGOLLs.',
-      htmlUrl: '/units/ocr_persian_empire/mastery_pack_full.html',
-      pdfUrl: '/pdfs/ocr_persian_empire_mastery_pack.pdf',
-      downloadName: 'OCR_J198_Persian_Empire_Mastery_Exam_Pack.pdf',
-      printSpec: PRINT_SPEC_A4,
-    },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 12-Lesson Scheme of Work',
       label: 'Teacher Guide & SOW',
@@ -5378,16 +5022,6 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ocr_alexander/revision_guide.html',
       pdfUrl: '/pdfs/ocr_alexander_revision_guide.pdf',
       downloadName: 'OCR_J198_Alexander_Visual_Revision_Guide.pdf',
-      printSpec: PRINT_SPEC_A4,
-    },
-    masteryExamPack: {
-      title: 'Alexander the Great J198/01 Section D Mastery Exam Pack',
-      label: 'Mastery Exam Pack',
-      pages: '24 Pages',
-      desc: 'Full OCR J198/01 Section D Depth Study mocks (Q16 [5m], Q17 Learn [5m], Q18 Accuracy [5m], Q19 Explain [10m], Q20* Set-Source Essay [20m]) with Green-Quoted WAGOLLs.',
-      htmlUrl: '/units/ocr_alexander/mastery_pack_full.html',
-      pdfUrl: '/pdfs/ocr_alexander_mastery_pack.pdf',
-      downloadName: 'OCR_J198_Alexander_Mastery_Exam_Pack.pdf',
       printSpec: PRINT_SPEC_A4,
     },
     schemeOfWork: {
@@ -5504,16 +5138,6 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'OCR_J198_Foundations_of_Rome_Visual_Revision_Guide.pdf',
       printSpec: PRINT_SPEC_A4,
     },
-    masteryExamPack: {
-      title: 'Foundations of Rome J198/02 Section A Mastery Exam Pack',
-      label: 'Mastery Exam Pack',
-      pages: '24 Pages',
-      desc: 'Full OCR J198/02 Section A Longer Period Study mocks (Q1a–c [4m], Q2 Outline [6m], Q3 [10m] & Q4 [15m] Livy/Dionysius Passages, Two-Era Q5* [20m + 5 SPaG]) with Green-Quoted WAGOLLs.',
-      htmlUrl: '/units/ocr_foundations_of_rome/mastery_pack_full.html',
-      pdfUrl: '/pdfs/ocr_foundations_of_rome_mastery_pack.pdf',
-      downloadName: 'OCR_J198_Foundations_of_Rome_Mastery_Exam_Pack.pdf',
-      printSpec: PRINT_SPEC_A4,
-    },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 12-Lesson Scheme of Work',
       label: 'Teacher Guide & SOW',
@@ -5628,16 +5252,6 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'OCR_J198_Cleopatra_Visual_Revision_Guide.pdf',
       printSpec: PRINT_SPEC_A4,
     },
-    masteryExamPack: {
-      title: 'Cleopatra: Rome and Egypt J198/02 Section C Mastery Exam Pack',
-      label: 'Mastery Exam Pack',
-      pages: '24 Pages',
-      desc: 'Full OCR J198/02 Section C Roman Depth Study mocks (Q11 [5m], Q12 Learn [5m], Q13 Accuracy [5m], Q14 Explain [10m], Q15* Set-Source Essay [20m]) with Green-Quoted WAGOLLs.',
-      htmlUrl: '/units/ocr_cleopatra/mastery_pack_full.html',
-      pdfUrl: '/pdfs/ocr_cleopatra_mastery_pack.pdf',
-      downloadName: 'OCR_J198_Cleopatra_Mastery_Exam_Pack.pdf',
-      printSpec: PRINT_SPEC_A4,
-    },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 12-Lesson Scheme of Work',
       label: 'Teacher Guide & SOW',
@@ -5688,7 +5302,6 @@ for (const cfg of Object.values(UNIT_RESOURCES_CATALOG)) {
     cfg.retrieval,
     cfg.literaryAnthology,
     cfg.revisionGuide,
-    cfg.masteryExamPack,
     cfg.schemeOfWork,
   ];
   for (const b of buckets) {

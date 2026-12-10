@@ -132,11 +132,6 @@ const unitData = {
   ],
   "mock_exams": [
     {
-      "id": "aqa_eliz_mastery_full",
-      "title": "Mastery Exam Pack (3 × Full 40-Mark AQA 8145/2B/C Mocks + Mark Schemes & Level 4 WAGOLLs)",
-      "url": "/pdfs/aqa_elizabethan_england_mastery_pack_FULL.pdf"
-    },
-    {
       "id": "aqa_eliz_mock_1",
       "title": "AQA Paper 2 Sec B (8145/2B/C) Mock Paper 1 — 2027 Spanish Armada Q4 (40 Marks)",
       "url": "/pdfs/mocks/aqa_elizabethan_england/aqa_elizabethan_england_mock_1_paper.pdf",

@@ -17832,11 +17832,6 @@
       ],
       "mock_exams": [
         {
-          "id": "asn_mastery_full",
-          "title": "Mastery Exam Pack (4 × 32-Mark Paper 2 B1 Mocks + Grade 9 WAGOLLs)",
-          "url": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf"
-        },
-        {
           "id": "asn_mock_1",
           "title": "Paper 2 Option B1 Summative Mock Paper 1 (32 Marks)",
           "url": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf",
@@ -34918,11 +34913,6 @@
       ],
       "mock_exams": [
         {
-          "id": "aqa_america_opportunity_mastery_full",
-          "title": "Mastery Exam Pack (3 × Full 40-Mark AQA 8145/1A/D Mocks + Mark Schemes & Level 4 WAGOLLs)",
-          "url": "/pdfs/aqa_america_opportunity_mastery_pack_FULL.pdf"
-        },
-        {
           "id": "aqa_america_opportunity_mock_1",
           "title": "AQA Paper 1 Sec A (8145/1A/D) Summative Mock Paper 1 (40 Marks)",
           "url": "/pdfs/mocks/aqa_america_opportunity/aqa_america_opportunity_mock_1_paper.pdf",
@@ -50660,11 +50650,6 @@
         }
       ],
       "mock_exams": [
-        {
-          "id": "aqa_cold_war_mastery_full",
-          "title": "Mastery Exam Pack (3 × Full 44-Mark AQA 8145/1B/C Mocks + Mark Schemes & Level 4 WAGOLLs)",
-          "url": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf"
-        },
         {
           "id": "aqa_cold_war_mock_1",
           "title": "AQA Paper 1 Sec B (8145/1B/C) Summative Mock Paper 1 (40 + 4 SPaG)",
@@ -67987,11 +67972,6 @@
         }
       ],
       "mock_exams": [
-        {
-          "id": "aqa_conflict_interwar_mastery_full",
-          "title": "Mastery Exam Pack (3 × Full 44-Mark AQA 8145/1B/B Mocks + Mark Schemes & Level 4 WAGOLLs)",
-          "url": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf"
-        },
         {
           "id": "aqa_conflict_interwar_mock_1",
           "title": "AQA Paper 1 Sec B (8145/1B/B) Summative Mock Paper 1 (40 + 4 SPaG)",
@@ -86445,11 +86425,6 @@
       ],
       "mock_exams": [
         {
-          "id": "aqa_conflict_ww1_mastery_full",
-          "title": "Mastery Exam Pack (3 × Full 44-Mark AQA 8145/1B/A Mocks + Mark Schemes & Level 4 WAGOLLs)",
-          "url": "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf"
-        },
-        {
           "id": "aqa_conflict_ww1_mock_1",
           "title": "AQA Paper 1 Sec B (8145/1B/A) Summative Mock Paper 1 (40 + 4 SPaG)",
           "url": "/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_paper.pdf",
@@ -104789,11 +104764,6 @@
       ],
       "mock_exams": [
         {
-          "id": "aqa_eliz_mastery_full",
-          "title": "Mastery Exam Pack (3 × Full 40-Mark AQA 8145/2B/C Mocks + Mark Schemes & Level 4 WAGOLLs)",
-          "url": "/pdfs/aqa_elizabethan_england_mastery_pack_FULL.pdf"
-        },
-        {
           "id": "aqa_eliz_mock_1",
           "title": "AQA Paper 2 Sec B (8145/2B/C) Mock Paper 1 — 2027 Spanish Armada Q4 (40 Marks)",
           "url": "/pdfs/mocks/aqa_elizabethan_england/aqa_elizabethan_england_mock_1_paper.pdf",
@@ -122400,11 +122370,6 @@
         }
       ],
       "mock_exams": [
-        {
-          "id": "aqa_germany_mastery_full",
-          "title": "Mastery Exam Pack (3 × Full 40-Mark AQA 8145/1A/B Mocks + Mark Schemes & Level 4 WAGOLLs)",
-          "url": "/pdfs/aqa_germany_mastery_pack_FULL.pdf"
-        },
         {
           "id": "aqa_germany_mock_1",
           "title": "AQA Paper 1 Sec A (8145/1A/B) Summative Mock Paper 1 (40 Marks)",
@@ -141250,11 +141215,6 @@
         }
       ],
       "mock_exams": [
-        {
-          "id": "aqa_hp_mastery_full",
-          "title": "Mastery Exam Pack (3 × Full 44-Mark AQA 8145/2A/A Mocks + Mark Schemes & Level 4 WAGOLLs)",
-          "url": "/pdfs/aqa_health_people_mastery_pack_FULL.pdf"
-        },
         {
           "id": "aqa_hp_mock_1",
           "title": "AQA Paper 2 Sec A (8145/2A/A) Summative Mock Paper 1 (40 + 4 SPaG)",
@@ -163607,11 +163567,6 @@
       ],
       "mock_exams": [
         {
-          "id": "aqa_norman_mastery_full",
-          "title": "Mastery Exam Pack (3 × Full 40-Mark AQA 8145/2B/A Mocks + Mark Schemes & Level 4 WAGOLLs)",
-          "url": "/pdfs/aqa_norman_england_mastery_pack_FULL.pdf"
-        },
-        {
           "id": "aqa_norman_mock_1",
           "title": "AQA Paper 2 Sec B (8145/2B/A) Mock Paper 1 — 2027 Battle of Hastings Q4 (40 Marks)",
           "url": "/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_paper.pdf",
@@ -181481,11 +181436,6 @@
         }
       ],
       "mock_exams": [
-        {
-          "id": "aqa_pp_mastery_full",
-          "title": "Mastery Exam Pack (3 × Full 44-Mark AQA 8145/2A/B Mocks + Mark Schemes & Level 4 WAGOLLs)",
-          "url": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf"
-        },
         {
           "id": "aqa_pp_mock_1",
           "title": "AQA Paper 2 Sec A (8145/2A/B) Summative Mock Paper 1 (40 + 4 SPaG)",
@@ -371171,7 +371121,9 @@
           "mark_scheme_url": "/units/cold_war/cold_war_mock_a_mark_scheme.html",
           "paper_reference": "1HI0/P4 (Paper 2)",
           "total_marks": 32,
-          "time_minutes": 55
+          "time_minutes": 55,
+          "paper_pdf_url": "/pdfs/mocks/cold_war/cold_war_mock_a.pdf",
+          "model_answers_pdf_url": "/pdfs/mocks/cold_war/cold_war_mock_a_mark_scheme.pdf"
         },
         {
           "id": "cold_war_mock_b",
@@ -371181,7 +371133,9 @@
           "mark_scheme_url": "/units/cold_war/cold_war_mock_b_mark_scheme.html",
           "paper_reference": "1HI0/P4 (Paper 2)",
           "total_marks": 32,
-          "time_minutes": 55
+          "time_minutes": 55,
+          "paper_pdf_url": "/pdfs/mocks/cold_war/cold_war_mock_b.pdf",
+          "model_answers_pdf_url": "/pdfs/mocks/cold_war/cold_war_mock_b_mark_scheme.pdf"
         },
         {
           "id": "cold_war_mock_c",
@@ -371191,7 +371145,9 @@
           "mark_scheme_url": "/units/cold_war/cold_war_mock_c_mark_scheme.html",
           "paper_reference": "1HI0/P4 (Paper 2)",
           "total_marks": 32,
-          "time_minutes": 55
+          "time_minutes": 55,
+          "paper_pdf_url": "/pdfs/mocks/cold_war/cold_war_mock_c.pdf",
+          "model_answers_pdf_url": "/pdfs/mocks/cold_war/cold_war_mock_c_mark_scheme.pdf"
         },
         {
           "id": "cold_war_mock_radar",
@@ -371201,7 +371157,9 @@
           "mark_scheme_url": "/units/cold_war/cold_war_mock_radar_mark_scheme.html",
           "paper_reference": "1HI0/P4 (Paper 2)",
           "total_marks": 32,
-          "time_minutes": 55
+          "time_minutes": 55,
+          "paper_pdf_url": "/pdfs/mocks/cold_war/cold_war_mock_radar.pdf",
+          "model_answers_pdf_url": "/pdfs/mocks/cold_war/cold_war_mock_radar_mark_scheme.pdf"
         }
       ],
       "key_individuals": [
@@ -410181,11 +410139,6 @@
         }
       ],
       "mock_exams": [
-        {
-          "id": "h8m_mastery_full",
-          "title": "Mastery Exam Pack (4 × 32-Mark Paper 2 B3 Mocks + Grade 9 WAGOLLs)",
-          "url": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf"
-        },
         {
           "id": "h8m_mock_1",
           "title": "Paper 2 Option B3 Summative Mock Paper 1 (32 Marks)",
@@ -544665,28 +544618,64 @@
       ],
       "mock_exams": [
         {
-          "id": "maos_china_mock_kt1",
-          "title": "Paper 3 Option 32 • Key Topic 1 Timed Mock & Mark Scheme (52m)",
-          "url": "/pdfs/maos_china/maos_china_kt1_mastery_pack.pdf",
-          "has_mark_scheme": true
+          "id": "maos_china_mock_a",
+          "title": "Paper 3 Option 32 Mock Paper A: Civil War, Consolidating Rule & Hundred Flowers (1945–57)",
+          "url": "/units/maos_china/maos_china_mock_a.html",
+          "question_booklet_url": "/units/maos_china/maos_china_mock_a_question_booklet.html",
+          "sources_booklet_url": "/units/maos_china/maos_china_mock_a_sources_booklet.html",
+          "paper_pdf_url": "/pdfs/mocks/maos_china/maos_china_mock_a.pdf",
+          "has_mark_scheme": true,
+          "mark_scheme_url": "/units/maos_china/maos_china_mock_a_mark_scheme.html",
+          "mark_scheme_pdf_url": "/pdfs/mocks/maos_china/maos_china_mock_a_mark_scheme.pdf",
+          "paper_reference": "1HI0/32 (Paper 3)",
+          "total_marks": 52,
+          "time_minutes": 80,
+          "spag_marks": 4
         },
         {
-          "id": "maos_china_mock_kt2",
-          "title": "Paper 3 Option 32 • Key Topic 2 Timed Mock & Mark Scheme (52m)",
-          "url": "/pdfs/maos_china/maos_china_kt2_mastery_pack.pdf",
-          "has_mark_scheme": true
+          "id": "maos_china_mock_b",
+          "title": "Paper 3 Option 32 Mock Paper B: Civil War Victory, Five-Year Plan & Great Leap Forward (1945–65)",
+          "url": "/units/maos_china/maos_china_mock_b.html",
+          "question_booklet_url": "/units/maos_china/maos_china_mock_b_question_booklet.html",
+          "sources_booklet_url": "/units/maos_china/maos_china_mock_b_sources_booklet.html",
+          "paper_pdf_url": "/pdfs/mocks/maos_china/maos_china_mock_b.pdf",
+          "has_mark_scheme": true,
+          "mark_scheme_url": "/units/maos_china/maos_china_mock_b_mark_scheme.html",
+          "mark_scheme_pdf_url": "/pdfs/mocks/maos_china/maos_china_mock_b_mark_scheme.pdf",
+          "paper_reference": "1HI0/32 (Paper 3)",
+          "total_marks": 52,
+          "time_minutes": 80,
+          "spag_marks": 4
         },
         {
-          "id": "maos_china_mock_kt3",
-          "title": "Paper 3 Option 32 • Key Topic 3 Timed Mock & Mark Scheme (52m)",
-          "url": "/pdfs/maos_china/maos_china_kt3_mastery_pack.pdf",
-          "has_mark_scheme": true
+          "id": "maos_china_mock_c",
+          "title": "Paper 3 Option 32 Mock Paper C: Liu & Deng’s Reforms & Cultural Revolution Turmoil (1962–76)",
+          "url": "/units/maos_china/maos_china_mock_c.html",
+          "question_booklet_url": "/units/maos_china/maos_china_mock_c_question_booklet.html",
+          "sources_booklet_url": "/units/maos_china/maos_china_mock_c_sources_booklet.html",
+          "paper_pdf_url": "/pdfs/mocks/maos_china/maos_china_mock_c.pdf",
+          "has_mark_scheme": true,
+          "mark_scheme_url": "/units/maos_china/maos_china_mock_c_mark_scheme.html",
+          "mark_scheme_pdf_url": "/pdfs/mocks/maos_china/maos_china_mock_c_mark_scheme.pdf",
+          "paper_reference": "1HI0/32 (Paper 3)",
+          "total_marks": 52,
+          "time_minutes": 80,
+          "spag_marks": 4
         },
         {
-          "id": "maos_china_mock_kt4",
-          "title": "Paper 3 Option 32 • Key Topic 4 Timed Mock & Mark Scheme (52m)",
-          "url": "/pdfs/maos_china/maos_china_kt4_mastery_pack.pdf",
-          "has_mark_scheme": true
+          "id": "maos_china_mock_radar",
+          "title": "Paper 3 Option 32 Radar Mock Paper: Health, Culture & Status of Women (1949–76)",
+          "url": "/units/maos_china/maos_china_mock_radar.html",
+          "question_booklet_url": "/units/maos_china/maos_china_mock_radar_question_booklet.html",
+          "sources_booklet_url": "/units/maos_china/maos_china_mock_radar_sources_booklet.html",
+          "paper_pdf_url": "/pdfs/mocks/maos_china/maos_china_mock_radar.pdf",
+          "has_mark_scheme": true,
+          "mark_scheme_url": "/units/maos_china/maos_china_mock_radar_mark_scheme.html",
+          "mark_scheme_pdf_url": "/pdfs/mocks/maos_china/maos_china_mock_radar_mark_scheme.pdf",
+          "paper_reference": "1HI0/32 (Paper 3)",
+          "total_marks": 52,
+          "time_minutes": 80,
+          "spag_marks": 4
         }
       ],
       "retrieval_companion_pdf": "/pdfs/maos_china/maos_china_retrieval_companion.pdf",
@@ -555924,11 +555913,6 @@
         }
       ],
       "mock_exams": [
-        {
-          "id": "mb_mastery_full",
-          "title": "Mastery Exam Pack (3 × 52-Mark Paper 1 Option 13 Mocks + Sources Booklets + Grade 9 WAGOLLs)",
-          "url": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
-        },
         {
           "id": "mb_mock_1",
           "title": "Paper 1 Option 13 Summative Mock Paper 1 (48 + 4 SPaG = 52 Marks)",
@@ -597098,7 +597082,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
                   "button_label": "Starters & Connectives",
@@ -600993,7 +600977,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Strengths + Limitations (Genre/Date/Purpose + Cross-Check) + Verdict • 7 mins",
                   "button_label": "Starters & Connectives",
@@ -601140,7 +601124,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
                   "button_label": "Starters & Connectives",
@@ -603572,7 +603556,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 5 mins",
                   "button_label": "Starters & Connectives",
@@ -604998,7 +604982,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "2–3 Supported Inferences From Passage A Only (Zero Reliability) • 7 mins",
                   "button_label": "Starters & Connectives",
@@ -605225,7 +605209,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
                   "button_label": "Starters & Connectives",
@@ -606515,7 +606499,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "3 Tight Analytical Paragraphs (AO1 + AO2 Only) • 11 mins",
                   "button_label": "Starters & Connectives",
@@ -609278,7 +609262,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
                   "button_label": "Starters & Connectives",
@@ -612425,6 +612409,47 @@
             ]
           }
         }
+      ],
+      "mock_exams": [
+        {
+          "id": "ocr_alexander_mock_1_paper",
+          "title": "OCR J198/01 Sec D Mock Paper 1: Alexander’s Youth, Succession & Crossing to Asia (356–334 BC)",
+          "url": "/units/ocr_alexander/ocr_alexander_mock_1_paper.html",
+          "paper_pdf_url": "/pdfs/mocks/ocr_alexander/ocr_alexander_mock_1_paper.pdf",
+          "has_mark_scheme": true,
+          "mark_scheme_url": "/units/ocr_alexander/ocr_alexander_mock_1_markscheme.html",
+          "mark_scheme_pdf_url": "/pdfs/mocks/ocr_alexander/ocr_alexander_mock_1_markscheme.pdf",
+          "paper_reference": "J198/01 Sec D",
+          "total_marks": 45,
+          "time_minutes": 45,
+          "spag_marks": 0
+        },
+        {
+          "id": "ocr_alexander_mock_2_paper",
+          "title": "OCR J198/01 Sec D Mock Paper 2: Issus, Tyre & Battle of Gaugamela (333–331 BC)",
+          "url": "/units/ocr_alexander/ocr_alexander_mock_2_paper.html",
+          "paper_pdf_url": "/pdfs/mocks/ocr_alexander/ocr_alexander_mock_2_paper.pdf",
+          "has_mark_scheme": true,
+          "mark_scheme_url": "/units/ocr_alexander/ocr_alexander_mock_2_markscheme.html",
+          "mark_scheme_pdf_url": "/pdfs/mocks/ocr_alexander/ocr_alexander_mock_2_markscheme.pdf",
+          "paper_reference": "J198/01 Sec D",
+          "total_marks": 45,
+          "time_minutes": 45,
+          "spag_marks": 0
+        },
+        {
+          "id": "ocr_alexander_mock_3_paper",
+          "title": "OCR J198/01 Sec D Mock Paper 3: Persianisation, Mutinies & Death at Babylon (330–323 BC)",
+          "url": "/units/ocr_alexander/ocr_alexander_mock_3_paper.html",
+          "paper_pdf_url": "/pdfs/mocks/ocr_alexander/ocr_alexander_mock_3_paper.pdf",
+          "has_mark_scheme": true,
+          "mark_scheme_url": "/units/ocr_alexander/ocr_alexander_mock_3_markscheme.html",
+          "mark_scheme_pdf_url": "/pdfs/mocks/ocr_alexander/ocr_alexander_mock_3_markscheme.pdf",
+          "paper_reference": "J198/01 Sec D",
+          "total_marks": 45,
+          "time_minutes": 45,
+          "spag_marks": 0
+        }
       ]
     }
   },
@@ -613925,7 +613950,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
                   "button_label": "Starters & Connectives",
@@ -618207,7 +618232,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Strengths + Limitations (Genre/Date/Purpose + Cross-Check) + Verdict • 7 mins",
                   "button_label": "Starters & Connectives",
@@ -618354,7 +618379,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
                   "button_label": "Starters & Connectives",
@@ -620905,7 +620930,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 5 mins",
                   "button_label": "Starters & Connectives",
@@ -622444,7 +622469,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "2–3 Supported Inferences From Passage A Only (Zero Reliability) • 7 mins",
                   "button_label": "Starters & Connectives",
@@ -622671,7 +622696,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
                   "button_label": "Starters & Connectives",
@@ -624064,7 +624089,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "3 Tight Analytical Paragraphs (AO1 + AO2 Only) • 11 mins",
                   "button_label": "Starters & Connectives",
@@ -627037,7 +627062,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
                   "button_label": "Starters & Connectives",
@@ -630370,6 +630395,47 @@
             ]
           }
         }
+      ],
+      "mock_exams": [
+        {
+          "id": "ocr_cleopatra_mock_1_paper",
+          "title": "OCR J198/02 Sec C Mock Paper 1: Accession, Julius Caesar & Rome (69–44 BC)",
+          "url": "/units/ocr_cleopatra/ocr_cleopatra_mock_1_paper.html",
+          "paper_pdf_url": "/pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_1_paper.pdf",
+          "has_mark_scheme": true,
+          "mark_scheme_url": "/units/ocr_cleopatra/ocr_cleopatra_mock_1_markscheme.html",
+          "mark_scheme_pdf_url": "/pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_1_markscheme.pdf",
+          "paper_reference": "J198/02 Sec C",
+          "total_marks": 45,
+          "time_minutes": 45,
+          "spag_marks": 0
+        },
+        {
+          "id": "ocr_cleopatra_mock_2_paper",
+          "title": "OCR J198/02 Sec C Mock Paper 2: Mark Antony, Tarsus & Donations of Alexandria (44–32 BC)",
+          "url": "/units/ocr_cleopatra/ocr_cleopatra_mock_2_paper.html",
+          "paper_pdf_url": "/pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_2_paper.pdf",
+          "has_mark_scheme": true,
+          "mark_scheme_url": "/units/ocr_cleopatra/ocr_cleopatra_mock_2_markscheme.html",
+          "mark_scheme_pdf_url": "/pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_2_markscheme.pdf",
+          "paper_reference": "J198/02 Sec C",
+          "total_marks": 45,
+          "time_minutes": 45,
+          "spag_marks": 0
+        },
+        {
+          "id": "ocr_cleopatra_mock_3_paper",
+          "title": "OCR J198/02 Sec C Mock Paper 3: Propaganda, Actium & Death in Alexandria (32–30 BC)",
+          "url": "/units/ocr_cleopatra/ocr_cleopatra_mock_3_paper.html",
+          "paper_pdf_url": "/pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_3_paper.pdf",
+          "has_mark_scheme": true,
+          "mark_scheme_url": "/units/ocr_cleopatra/ocr_cleopatra_mock_3_markscheme.html",
+          "mark_scheme_pdf_url": "/pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_3_markscheme.pdf",
+          "paper_reference": "J198/02 Sec C",
+          "total_marks": 45,
+          "time_minutes": 45,
+          "spag_marks": 0
+        }
       ]
     }
   },
@@ -631619,7 +631685,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
                   "button_label": "Starters & Connectives",
@@ -632781,7 +632847,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Continuous Prose • 3 Developed Features + Classical Detail • 7 mins",
                   "button_label": "Starters & Connectives",
@@ -635581,7 +635647,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Weave Passage A Quotes (Start/Middle/End) + Exact AO1 • Zero Reliability • 12 mins",
                   "button_label": "Starters & Connectives",
@@ -635667,7 +635733,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "3 Thematic Paragraphs (Passage A + AO1 + AO2 Mini-Judgement) + Verdict • 17 mins",
                   "button_label": "Starters & Connectives",
@@ -635745,7 +635811,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
                   "button_label": "Starters & Connectives",
@@ -638174,7 +638240,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 4 mins",
                   "button_label": "Starters & Connectives",
@@ -639840,7 +639906,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
                   "button_label": "Starters & Connectives",
@@ -641107,7 +641173,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "3 Thematic Paragraphs (Passage A + AO1 + AO2 Mini-Judgement) + Verdict • 17 mins",
                   "button_label": "Starters & Connectives",
@@ -643889,7 +643955,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
                   "button_label": "Starters & Connectives",
@@ -644982,7 +645048,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Continuous Prose • 3 Developed Features + Classical Detail • 7 mins",
                   "button_label": "Starters & Connectives",
@@ -646415,7 +646481,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Weave Passage A Quotes (Start/Middle/End) + Exact AO1 • Zero Reliability • 12 mins",
                   "button_label": "Starters & Connectives",
@@ -646994,6 +647060,47 @@
             ]
           },
           "enquiry_question": "How far had the Twelve Tables and Valerio-Horatian laws transformed Rome by 440 BC?"
+        }
+      ],
+      "mock_exams": [
+        {
+          "id": "ocr_foundations_of_rome_mock_1_paper",
+          "title": "OCR J198/02 Sec A Mock Paper 1: Foundation Legends, Romulus & Regal Origins (753–616 BC)",
+          "url": "/units/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_1_paper.html",
+          "paper_pdf_url": "/pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_1_paper.pdf",
+          "has_mark_scheme": true,
+          "mark_scheme_url": "/units/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_1_markscheme.html",
+          "mark_scheme_pdf_url": "/pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_1_markscheme.pdf",
+          "paper_reference": "J198/02 Sec A",
+          "total_marks": 65,
+          "time_minutes": 65,
+          "spag_marks": 5
+        },
+        {
+          "id": "ocr_foundations_of_rome_mock_2_paper",
+          "title": "OCR J198/02 Sec A Mock Paper 2: Etruscan Kings, Urban Rome & Expulsion (616–509 BC)",
+          "url": "/units/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_2_paper.html",
+          "paper_pdf_url": "/pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_2_paper.pdf",
+          "has_mark_scheme": true,
+          "mark_scheme_url": "/units/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_2_markscheme.html",
+          "mark_scheme_pdf_url": "/pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_2_markscheme.pdf",
+          "paper_reference": "J198/02 Sec A",
+          "total_marks": 65,
+          "time_minutes": 65,
+          "spag_marks": 5
+        },
+        {
+          "id": "ocr_foundations_of_rome_mock_3_paper",
+          "title": "OCR J198/02 Sec A Mock Paper 3: Early Republic Wars & Conflict of the Orders (509–440 BC)",
+          "url": "/units/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_3_paper.html",
+          "paper_pdf_url": "/pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_3_paper.pdf",
+          "has_mark_scheme": true,
+          "mark_scheme_url": "/units/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_3_markscheme.html",
+          "mark_scheme_pdf_url": "/pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_3_markscheme.pdf",
+          "paper_reference": "J198/02 Sec A",
+          "total_marks": 65,
+          "time_minutes": 65,
+          "spag_marks": 5
         }
       ]
     }
@@ -648311,7 +648418,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
                   "button_label": "Starters & Connectives",
@@ -649497,7 +649604,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Continuous Prose • 3 Developed Features + Classical Detail • 7 mins",
                   "button_label": "Starters & Connectives",
@@ -652390,7 +652497,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Weave Passage A Quotes (Start/Middle/End) + Exact AO1 • Zero Reliability • 12 mins",
                   "button_label": "Starters & Connectives",
@@ -652477,7 +652584,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "3 Thematic Paragraphs (Passage A + AO1 + AO2 Mini-Judgement) + Verdict • 17 mins",
                   "button_label": "Starters & Connectives",
@@ -652556,7 +652663,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
                   "button_label": "Starters & Connectives",
@@ -655053,7 +655160,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 4 mins",
                   "button_label": "Starters & Connectives",
@@ -656826,7 +656933,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
                   "button_label": "Starters & Connectives",
@@ -658129,7 +658236,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "3 Thematic Paragraphs (Passage A + AO1 + AO2 Mini-Judgement) + Verdict • 17 mins",
                   "button_label": "Starters & Connectives",
@@ -661025,7 +661132,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Criteria Intro + 3 Cross-Reign Thematic Paragraphs + Verdict (+5 SPaG) • 26 mins",
                   "button_label": "Starters & Connectives",
@@ -662198,7 +662305,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Continuous Prose • 3 Developed Features + Classical Detail • 7 mins",
                   "button_label": "Starters & Connectives",
@@ -663720,7 +663827,7 @@
                   }
                 },
                 "inWorkbook": false,
-                "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+                "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
                 "scaffolding": {
                   "acronym": "Weave Passage A Quotes (Start/Middle/End) + Exact AO1 • Zero Reliability • 12 mins",
                   "button_label": "Starters & Connectives",
@@ -664300,6 +664407,47 @@
             ]
           },
           "enquiry_question": "Did defeat at Salamis break Xerxes, or did Persepolis prove Persian strength?"
+        }
+      ],
+      "mock_exams": [
+        {
+          "id": "ocr_persian_empire_mock_1_paper",
+          "title": "OCR J198/01 Sec A Mock Paper 1: Cyrus the Great & Near Eastern Expansion (559–530 BC)",
+          "url": "/units/ocr_persian_empire/ocr_persian_empire_mock_1_paper.html",
+          "paper_pdf_url": "/pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_1_paper.pdf",
+          "has_mark_scheme": true,
+          "mark_scheme_url": "/units/ocr_persian_empire/ocr_persian_empire_mock_1_markscheme.html",
+          "mark_scheme_pdf_url": "/pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_1_markscheme.pdf",
+          "paper_reference": "J198/01 Sec A",
+          "total_marks": 65,
+          "time_minutes": 65,
+          "spag_marks": 5
+        },
+        {
+          "id": "ocr_persian_empire_mock_2_paper",
+          "title": "OCR J198/01 Sec A Mock Paper 2: Cambyses II, Bisitun Crisis & Darius’s Rule (530–486 BC)",
+          "url": "/units/ocr_persian_empire/ocr_persian_empire_mock_2_paper.html",
+          "paper_pdf_url": "/pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_2_paper.pdf",
+          "has_mark_scheme": true,
+          "mark_scheme_url": "/units/ocr_persian_empire/ocr_persian_empire_mock_2_markscheme.html",
+          "mark_scheme_pdf_url": "/pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_2_markscheme.pdf",
+          "paper_reference": "J198/01 Sec A",
+          "total_marks": 65,
+          "time_minutes": 65,
+          "spag_marks": 5
+        },
+        {
+          "id": "ocr_persian_empire_mock_3_paper",
+          "title": "OCR J198/01 Sec A Mock Paper 3: Persian Invasions & Clash with Greece (499–465 BC)",
+          "url": "/units/ocr_persian_empire/ocr_persian_empire_mock_3_paper.html",
+          "paper_pdf_url": "/pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_3_paper.pdf",
+          "has_mark_scheme": true,
+          "mark_scheme_url": "/units/ocr_persian_empire/ocr_persian_empire_mock_3_markscheme.html",
+          "mark_scheme_pdf_url": "/pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_3_markscheme.pdf",
+          "paper_reference": "J198/01 Sec A",
+          "total_marks": 65,
+          "time_minutes": 65,
+          "spag_marks": 5
         }
       ]
     }
@@ -675019,11 +675167,6 @@
         }
       ],
       "mock_exams": [
-        {
-          "id": "rj_mastery_full",
-          "title": "Mastery Exam Pack (4 × 32-Mark Paper 2 B2 Mocks + Grade 9 WAGOLLs)",
-          "url": "/pdfs/richard_and_john_mastery_pack_FULL.pdf"
-        },
         {
           "id": "rj_mock_1",
           "title": "Paper 2 Option B2 Summative Mock Paper 1 (32 Marks)",
@@ -717125,28 +717268,64 @@
       ],
       "mock_exams": [
         {
-          "id": "russia_mock_kt1",
-          "title": "Paper 3 Option 30 • Key Topic 1 Timed Mock & Mark Scheme (52m)",
-          "url": "/pdfs/russia_soviet_union/russia_soviet_union_kt1_mastery_pack.pdf",
-          "has_mark_scheme": true
+          "id": "russia_soviet_union_mock_a",
+          "title": "Paper 3 Option 30 Mock Paper A: The 1917 Revolutions & Bolshevik Seizure of Power",
+          "url": "/units/russia_soviet_union/russia_soviet_union_mock_a.html",
+          "question_booklet_url": "/units/russia_soviet_union/russia_soviet_union_mock_a_question_booklet.html",
+          "sources_booklet_url": "/units/russia_soviet_union/russia_soviet_union_mock_a_sources_booklet.html",
+          "paper_pdf_url": "/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_a.pdf",
+          "has_mark_scheme": true,
+          "mark_scheme_url": "/units/russia_soviet_union/russia_soviet_union_mock_a_mark_scheme.html",
+          "mark_scheme_pdf_url": "/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_a_mark_scheme.pdf",
+          "paper_reference": "1HI0/30 (Paper 3)",
+          "total_marks": 52,
+          "time_minutes": 80,
+          "spag_marks": 4
         },
         {
-          "id": "russia_mock_kt2",
-          "title": "Paper 3 Option 30 • Key Topic 2 Timed Mock & Mark Scheme (52m)",
-          "url": "/pdfs/russia_soviet_union/russia_soviet_union_kt2_mastery_pack.pdf",
-          "has_mark_scheme": true
+          "id": "russia_soviet_union_mock_b",
+          "title": "Paper 3 Option 30 Mock Paper B: Brest-Litovsk, Civil War & Economic Shift (1917–24)",
+          "url": "/units/russia_soviet_union/russia_soviet_union_mock_b.html",
+          "question_booklet_url": "/units/russia_soviet_union/russia_soviet_union_mock_b_question_booklet.html",
+          "sources_booklet_url": "/units/russia_soviet_union/russia_soviet_union_mock_b_sources_booklet.html",
+          "paper_pdf_url": "/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_b.pdf",
+          "has_mark_scheme": true,
+          "mark_scheme_url": "/units/russia_soviet_union/russia_soviet_union_mock_b_mark_scheme.html",
+          "mark_scheme_pdf_url": "/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_b_mark_scheme.pdf",
+          "paper_reference": "1HI0/30 (Paper 3)",
+          "total_marks": 52,
+          "time_minutes": 80,
+          "spag_marks": 4
         },
         {
-          "id": "russia_mock_kt3",
-          "title": "Paper 3 Option 30 • Key Topic 3 Timed Mock & Mark Scheme (52m)",
-          "url": "/pdfs/russia_soviet_union/russia_soviet_union_kt3_mastery_pack.pdf",
-          "has_mark_scheme": true
+          "id": "russia_soviet_union_mock_c",
+          "title": "Paper 3 Option 30 Mock Paper C: Stalin’s Rise & The Great Terror (1924–41)",
+          "url": "/units/russia_soviet_union/russia_soviet_union_mock_c.html",
+          "question_booklet_url": "/units/russia_soviet_union/russia_soviet_union_mock_c_question_booklet.html",
+          "sources_booklet_url": "/units/russia_soviet_union/russia_soviet_union_mock_c_sources_booklet.html",
+          "paper_pdf_url": "/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_c.pdf",
+          "has_mark_scheme": true,
+          "mark_scheme_url": "/units/russia_soviet_union/russia_soviet_union_mock_c_mark_scheme.html",
+          "mark_scheme_pdf_url": "/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_c_mark_scheme.pdf",
+          "paper_reference": "1HI0/30 (Paper 3)",
+          "total_marks": 52,
+          "time_minutes": 80,
+          "spag_marks": 4
         },
         {
-          "id": "russia_mock_kt4",
-          "title": "Paper 3 Option 30 • Key Topic 4 Timed Mock & Mark Scheme (52m)",
-          "url": "/pdfs/russia_soviet_union/russia_soviet_union_kt4_mastery_pack.pdf",
-          "has_mark_scheme": true
+          "id": "russia_soviet_union_mock_radar",
+          "title": "Paper 3 Option 30 Radar Mock Paper: Collectivisation, Five-Year Plans & Daily Life (1924–41)",
+          "url": "/units/russia_soviet_union/russia_soviet_union_mock_radar.html",
+          "question_booklet_url": "/units/russia_soviet_union/russia_soviet_union_mock_radar_question_booklet.html",
+          "sources_booklet_url": "/units/russia_soviet_union/russia_soviet_union_mock_radar_sources_booklet.html",
+          "paper_pdf_url": "/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_radar.pdf",
+          "has_mark_scheme": true,
+          "mark_scheme_url": "/units/russia_soviet_union/russia_soviet_union_mock_radar_mark_scheme.html",
+          "mark_scheme_pdf_url": "/pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_radar_mark_scheme.pdf",
+          "paper_reference": "1HI0/30 (Paper 3)",
+          "total_marks": 52,
+          "time_minutes": 80,
+          "spag_marks": 4
         }
       ],
       "geographical_locations": [
@@ -772013,11 +772192,6 @@
         }
       ],
       "mock_exams": [
-        {
-          "id": "wb_mastery_full",
-          "title": "Mastery Exam Pack (3 × 52-Mark Paper 1 Option 12 Mocks + Sources Booklets + Grade 9 WAGOLLs)",
-          "url": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
-        },
         {
           "id": "wb_mock_1",
           "title": "Paper 1 Option 12 Summative Mock Paper 1 (48 + 4 SPaG = 52 Marks)",

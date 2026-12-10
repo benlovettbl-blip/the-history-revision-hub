@@ -96,11 +96,6 @@ window.UNIT_DATA = {
   ],
   "mock_exams": [
     {
-      "id": "aqa_germany_mastery_full",
-      "title": "Mastery Exam Pack (3 × Full 40-Mark AQA 8145/1A/B Mocks + Mark Schemes & Level 4 WAGOLLs)",
-      "url": "/pdfs/aqa_germany_mastery_pack_FULL.pdf"
-    },
-    {
       "id": "aqa_germany_mock_1",
       "title": "AQA Paper 1 Sec A (8145/1A/B) Summative Mock Paper 1 (40 Marks)",
       "url": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",

@@ -40,8 +40,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
             "verdict": "4/4 marks — Fully developed with accurate Paper 1 Option 13 historical evidence."
           }
         },
-        "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf"
       }
     ],
     "lesson_2": [
@@ -86,8 +86,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
             "verdict": "Level 4 (16/16 + 4/4 SPaG) — Sustained criteria-based thesis weighing three factors with accurate Tier-3 terminology."
           }
         },
-        "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
         "spag_marks": 4,
         "tariff": "16 Marks + 4 SPaG"
       }
@@ -133,8 +133,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf"
       }
     ],
     "lesson_4": [
@@ -168,8 +168,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
             "verdict": "4/4 marks — Fully developed with accurate Paper 1 Option 13 historical evidence."
           }
         },
-        "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf"
       }
     ],
     "lesson_5": [
@@ -213,8 +213,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf"
       }
     ],
     "lesson_6": [
@@ -248,8 +248,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
             "verdict": "4/4 marks — Fully developed with accurate Paper 1 Option 13 historical evidence."
           }
         },
-        "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf"
       }
     ],
     "lesson_7": [
@@ -293,8 +293,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf"
       }
     ],
     "lesson_8": [
@@ -328,8 +328,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
             "verdict": "4/4 marks — Fully developed with accurate Paper 1 Option 13 historical evidence."
           }
         },
-        "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf"
       }
     ],
     "lesson_9": [
@@ -374,8 +374,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
             "verdict": "Level 4 (16/16 + 4/4 SPaG) — Sustained criteria-based thesis weighing three factors with accurate Tier-3 terminology."
           }
         },
-        "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
         "spag_marks": 4,
         "tariff": "16 Marks + 4 SPaG"
       }
@@ -421,8 +421,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf"
       }
     ],
     "lesson_11": [
@@ -456,8 +456,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
             "verdict": "4/4 marks — Fully developed with accurate Paper 1 Option 13 historical evidence."
           }
         },
-        "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf"
       }
     ],
     "lesson_12": [
@@ -501,8 +501,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf"
       }
     ],
     "lesson_13": [
@@ -547,8 +547,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
             "verdict": "Level 4 (16/16 + 4/4 SPaG) — Sustained criteria-based thesis weighing three factors with accurate Tier-3 terminology."
           }
         },
-        "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
         "spag_marks": 4,
         "tariff": "16 Marks + 4 SPaG"
       }
@@ -594,8 +594,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf"
       }
     ],
     "lesson_15": [
@@ -629,8 +629,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
             "verdict": "4/4 marks — Fully developed with accurate Paper 1 Option 13 historical evidence."
           }
         },
-        "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf"
       }
     ],
     "lesson_16": [
@@ -674,8 +674,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf"
       }
     ],
     "lesson_17": [
@@ -709,8 +709,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
             "verdict": "4/4 marks — Fully developed with accurate Paper 1 Option 13 historical evidence."
           }
         },
-        "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
         "tariff": "4 Marks (2 × 2 Marks)"
       }
     ],
@@ -745,8 +745,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
             "verdict": "4/4 marks — Fully developed with accurate Paper 1 Option 13 historical evidence."
           }
         },
-        "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
         "tariff": "4 Marks (2 × 2 Marks)"
       }
     ],
@@ -781,8 +781,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
             "verdict": "4/4 marks — Fully developed with accurate Paper 1 Option 13 historical evidence."
           }
         },
-        "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
         "tariff": "4 Marks (2 × 2 Marks)"
       }
     ],
@@ -817,8 +817,8 @@ export const MOCK_BANK_MIGRANTS_BRITAIN = {
             "verdict": "4/4 marks — Fully developed with accurate Paper 1 Option 13 historical evidence."
           }
         },
-        "pdfUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/migrants_britain_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",
         "tariff": "4 Marks (2 × 2 Marks)"
       }
     ]

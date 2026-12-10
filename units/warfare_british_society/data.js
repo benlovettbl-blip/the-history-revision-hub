@@ -192,11 +192,6 @@ export default {
   ],
   "mock_exams": [
     {
-      "id": "wb_mastery_full",
-      "title": "Mastery Exam Pack (3 × 52-Mark Paper 1 Option 12 Mocks + Sources Booklets + Grade 9 WAGOLLs)",
-      "url": "/pdfs/warfare_british_society_mastery_pack_FULL.pdf"
-    },
-    {
       "id": "wb_mock_1",
       "title": "Paper 1 Option 12 Summative Mock Paper 1 (48 + 4 SPaG = 52 Marks)",
       "url": "/pdfs/mocks/warfare_british_society/warfare_british_society_mock_1_paper.pdf",

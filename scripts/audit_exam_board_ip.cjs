@@ -176,13 +176,11 @@ async function main() {
     );
   }
 
-  // 8. Compiled CME & Medicine Mastery PDF physical page counts, zero past stamps, and non-endorsement footer
+  // 8. Compiled CME & Medicine Mock PDF zero past stamps & non-endorsement footer (Mastery Pack dumps retired)
   const pdfTargets = [
-    { rel: 'public/pdfs/cme_new_mastery_pack_FULL.pdf', expectedPages: 36 },
-    { rel: 'public/pdfs/cme_new_mastery_pack_KT1.pdf', expectedPages: 12 },
-    { rel: 'public/pdfs/cme_new_mastery_pack_KT2.pdf', expectedPages: 12 },
-    { rel: 'public/pdfs/cme_new_mastery_pack_KT3.pdf', expectedPages: 12 },
-    { rel: 'public/pdfs/edexcel_medicine_mastery_pack_FULL.pdf', expectedPages: 32 },
+    { rel: 'public/pdfs/mocks/cme_new/cme_mock_a.pdf' },
+    { rel: 'public/pdfs/mocks/cme_new/cme_mock_radar.pdf' },
+    { rel: 'public/pdfs/mocks/edexcel_medicine/mock_a_2026_predict.pdf' },
   ];
   const pdfFailures = [];
   for (const t of pdfTargets) {
@@ -192,9 +190,6 @@ async function main() {
       continue;
     }
     const parsed = await pdfParse(fs.readFileSync(abs));
-    if (parsed.numpages !== t.expectedPages) {
-      pdfFailures.push(`${t.rel}: expected ${t.expectedPages}p, got ${parsed.numpages}p`);
-    }
     const pastMatches = parsed.text.match(/(?:Edexcel|June|November)\s+20(?:1[89]|2[0-5])/gi);
     if (pastMatches) {
       pdfFailures.push(`${t.rel}: found past-series stamp "${pastMatches[0]}"`);
@@ -207,10 +202,10 @@ async function main() {
     }
   }
   if (pdfFailures.length > 0) {
-    failures.push(`[8] Mastery PDF gate failures: ${pdfFailures.join('; ')}`);
+    failures.push(`[8] Mock PDF gate failures: ${pdfFailures.join('; ')}`);
   } else {
     console.log(
-      `PASS [8/10]: All ${pdfTargets.length} compiled Mastery PDFs match exact page budgets (36p/12p/32p), 0 past stamps, and carry non-endorsement footers.`,
+      `PASS [8/10]: All ${pdfTargets.length} sampled Mock PDFs have 0 past stamps and carry non-endorsement footers.`,
     );
   }
 

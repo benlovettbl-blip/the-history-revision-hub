@@ -169,6 +169,7 @@ function seoCoursePagesPlugin() {
               <a href="/research-labs/evidence-audit/" style="margin-right: 12px;">Evidence Audit</a>
               <a href="/research-labs/cross-archive/" style="margin-right: 12px;">Cross-Archive Explorer</a>
               <a href="/research-labs/historians-cut/" style="margin-right: 12px;">The Historian’s Cut</a>
+              <a href="/research-labs/causal-bridge/" style="margin-right: 12px;">Causal Bridge Lab</a>
               <a href="/escape-rooms/" style="font-weight: 700; margin-right: 12px;">History Escape Rooms</a>
               <a href="/privacy" style="margin-right: 12px;">Privacy &amp; Cookies</a>
               <a href="/terms" style="margin-right: 12px;">Terms of Use</a>

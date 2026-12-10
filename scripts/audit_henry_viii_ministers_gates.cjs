@@ -134,7 +134,6 @@ async function main() {
     ['public/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_2_markscheme.pdf', null],
     ['public/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_3_markscheme.pdf', null],
     ['public/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_4_markscheme.pdf', null],
-    ['public/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf', null],
     ['public/pdfs/henry_viii_ministers_scheme_of_work.pdf', 13],
     ['public/pdfs/henry_viii_ministers/henry_viii_ministers_source_bibliography.pdf', null],
   ];

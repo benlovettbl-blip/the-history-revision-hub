@@ -115,11 +115,6 @@ export default {
   ],
   "mock_exams": [
     {
-      "id": "asn_mastery_full",
-      "title": "Mastery Exam Pack (4 × 32-Mark Paper 2 B1 Mocks + Grade 9 WAGOLLs)",
-      "url": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf"
-    },
-    {
       "id": "asn_mock_1",
       "title": "Paper 2 Option B1 Summative Mock Paper 1 (32 Marks)",
       "url": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf",

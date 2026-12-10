@@ -191,11 +191,6 @@ export default {
   ],
   "mock_exams": [
     {
-      "id": "mb_mastery_full",
-      "title": "Mastery Exam Pack (3 × 52-Mark Paper 1 Option 13 Mocks + Sources Booklets + Grade 9 WAGOLLs)",
-      "url": "/pdfs/migrants_britain_mastery_pack_FULL.pdf"
-    },
-    {
       "id": "mb_mock_1",
       "title": "Paper 1 Option 13 Summative Mock Paper 1 (48 + 4 SPaG = 52 Marks)",
       "url": "/pdfs/mocks/migrants_britain/migrants_britain_mock_1_paper.pdf",

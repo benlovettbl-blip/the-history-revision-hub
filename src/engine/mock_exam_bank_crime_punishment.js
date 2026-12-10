@@ -139,7 +139,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Explicit analytical difference backed by precise historical detail from BOTH named eras."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       },
       {
@@ -184,7 +184,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO1/AO2 Level 4 Top (16 marks + 4 SPaG). Weighs local community mechanisms against royal centralisation and Church trials, reaching a nuanced judgement on framework vs daily execution."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/",
         "spag_marks": 4,
         "tariff": "16 Marks + 4 SPaG"
@@ -228,7 +228,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Crisp cross-period \"social crime\" comparison grounded in specific Norman and modern evidence."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       },
       {
@@ -271,7 +271,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO1/AO2 Level 4 Top (12 marks). Three sustained analytical paragraphs linking military insecurity, Norman elite protection, and royal revenue centralisation."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       }
     ],
@@ -313,7 +313,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Precise institutional comparison across Anglo-Saxon and Angevin medieval periods."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       },
       {
@@ -358,7 +358,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO1/AO2 Level 4 Top (16 marks + 4 SPaG). Sustains a sophisticated distinction between unpaid grassroots pursuit (continuity) and royal judicial/magisterial centralisation (change)."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/",
         "spag_marks": 4,
         "tariff": "16 Marks + 4 SPaG"
@@ -402,7 +402,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Sharp causal contrast across the 1215 papal turning point."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       },
       {
@@ -447,7 +447,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO1/AO2 Level 4 Top (16 marks + 4 SPaG). Evaluates unequal clerical loopholes alongside Christian reform theology and the landmark 1215 jury transition."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/",
         "spag_marks": 4,
         "tariff": "16 Marks + 4 SPaG"
@@ -491,7 +491,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Explicit analytical similarity supported by accurate Norman and Tudor/Stuart evidence."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       },
       {
@@ -536,7 +536,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO1/AO2 Level 4 Top (16 marks + 4 SPaG). Integrates heresy/treason/witchcraft against vagabondage, enclosures, print panic, Game Acts, and smuggling."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/",
         "spag_marks": 4,
         "tariff": "16 Marks + 4 SPaG"
@@ -580,7 +580,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Explicit contrast in professionalism, training, and surveillance technology across both eras."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       },
       {
@@ -625,7 +625,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO1/AO2 Level 4 Top (16 marks + 4 SPaG). Weighs Harman’s print panic against demographic/monastic causes and Tudor policing anxieties."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/",
         "spag_marks": 4,
         "tariff": "16 Marks + 4 SPaG"
@@ -669,7 +669,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Clear ideological and tactical parallel backed by precise 1605 and 2005 evidence."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       },
       {
@@ -714,7 +714,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO1/AO2 Level 4 Top (16 marks + 4 SPaG). Directly interrogates the word \"only\", balancing Bloody Code terror against Bridewells and Virginia transportation."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/",
         "spag_marks": 4,
         "tariff": "16 Marks + 4 SPaG"
@@ -758,7 +758,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Targets and corrects one of the most common GCSE misconceptions (hanging vs burning in England)."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       },
       {
@@ -801,7 +801,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO1/AO2 Level 4 Top (12 marks). Explains judicial vacuum, coercive confession manufacture, and Puritan socio-economic scapegoating in tandem."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       }
     ],
@@ -843,7 +843,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Contrasts legal tax-evasion contraband vs prohibited modern narcotics and people-trafficking."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       },
       {
@@ -886,7 +886,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO1/AO2 Level 4 Top (12 marks). Links fiscal/class legislation, multi-class \"social crime\" complicity, and pre-police enforcement weakness."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       }
     ],
@@ -928,7 +928,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Contrasts demonic capital felony (1604) against Enlightenment fraud misdemeanour (1736)."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       },
       {
@@ -973,7 +973,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO1/AO2 Level 4 Top (16 marks + 4 SPaG). Integrates Enlightenment rationalism, class-driven prosecution, Copenhagen Fields public pressure, and economic/transport shifts."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/",
         "spag_marks": 4,
         "tariff": "16 Marks + 4 SPaG"
@@ -1017,7 +1017,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Sharp cross-period crime-intelligence comparison."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       },
       {
@@ -1060,7 +1060,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO1/AO2 Level 4 Top (12 marks). Connects structural urban pressure, Peel’s 1829 legitimacy, and 1856/1878 statutory expansion."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       }
     ],
@@ -1102,7 +1102,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Contrasts 1777 corrupt communal squalor against 1842 sanitary cellular design."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       },
       {
@@ -1145,7 +1145,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO1/AO2 Level 4 Top (12 marks). Explains both the 1842 Separate System launch and the 1865 deterrent hardening with precision."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       }
     ],
@@ -1187,7 +1187,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Captures the key specification theme of \"old crimes using new means\"."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       },
       {
@@ -1232,7 +1232,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO1/AO2 Level 4 Top (16 marks + 4 SPaG). Distinguishes technological means from statutory moral redefinition across 1934–2006."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/",
         "spag_marks": 4,
         "tariff": "16 Marks + 4 SPaG"
@@ -1276,7 +1276,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Precise scientific contrast between pre-1901 CID and modern DNA/fingerprint forensics."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       },
       {
@@ -1319,7 +1319,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO1/AO2 Level 4 Top (12 marks). Synthesises specialist squads, scientific/surveillance leaps, and community prevention."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       }
     ],
@@ -1361,7 +1361,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Model WWI vs WWII case-study contrast."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       },
       {
@@ -1406,7 +1406,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO1/AO2 Level 4 Top (16 marks + 4 SPaG). Evaluates the adverb \"completely\" across open prisons, youth justice, non-custodial sentences, and Category A deterrence."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/",
         "spag_marks": 4,
         "tariff": "16 Marks + 4 SPaG"
@@ -1450,7 +1450,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO2 Level 2 (2 marks) • AO1 Level 2 (2 marks). Crisp statutory comparison across KT3 and KT4."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       },
       {
@@ -1493,7 +1493,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO1/AO2 Level 4 Top (12 marks). Connects Bentley’s joint-enterprise injustice, Evans’s irreversible miscarriage, and the 1957->1965 parliamentary chain."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       }
     ],
@@ -1535,7 +1535,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO1 (4 marks: 2m + 2m). Two distinct features each developed with precise Whitechapel supporting detail."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/",
         "tariff": "4 Marks (2 × 2 Marks)"
       },
@@ -1576,7 +1576,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO3 Level 3 Top (8 marks). Integrates Content, precise Whitechapel Context, and nuanced Provenance (NOP) tailored directly to the enquiry across both sources."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       },
       {
@@ -1616,7 +1616,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO3 (4 marks: 1+1+1+1). Exact quote, tightly linked enquiry question, specific named local/national record, and precise explanation."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       }
     ],
@@ -1658,7 +1658,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO1 (4 marks: 2m + 2m). Two distinct, historically rich Whitechapel features."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/",
         "tariff": "4 Marks (2 × 2 Marks)"
       },
@@ -1699,7 +1699,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO3 Level 3 Top (8 marks). Balances economic sweatshop grievances (Source A) against press-stoked antisemitic flashpoints (Source B) with rigorous NOP."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       },
       {
@@ -1739,7 +1739,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO3 (4 marks: 1+1+1+1). Seamless archival chain naming H Division Leman Street occurrence/charge books and Thames Magistrates’ Court."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       }
     ],
@@ -1781,7 +1781,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO1 (4 marks: 2m + 2m). Two distinct crime/policing features grounded in Whitechapel specifics."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/",
         "tariff": "4 Marks (2 × 2 Marks)"
       },
@@ -1822,7 +1822,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO3 Level 3 Top (8 marks). Pairs national/political mistrust (Bloody Sunday) with local H Division street obstacles and rigorous NOP."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       },
       {
@@ -1862,7 +1862,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO3 (4 marks: 1+1+1+1). Precise archival follow-up naming MEPO H Division injury and personnel registers."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       }
     ],
@@ -1904,7 +1904,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO1 (4 marks: 2m + 2m). Complete, accurate coverage of George Lusk’s Whitechapel Vigilance Committee."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/",
         "tariff": "4 Marks (2 × 2 Marks)"
       },
@@ -1945,7 +1945,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO3 Level 3 Top (8 marks). Masterful Section A synthesis of jurisdictional friction, riot prevention, and pre-1901 forensic limits."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       },
       {
@@ -1985,7 +1985,7 @@ export const MOCK_BANK_CRIME_PUNISHMENT = {
             "verdict": "AO3 (4 marks: 1+1+1+1). Exemplifies top-mark Section A source selection across coroners’ reports and national police investigation records."
           }
         },
-        "pdfUrl": "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/crime_punishment/mock_a_2026_predict.pdf",
         "mockUrl": "/gcse-crime-punishment-c1000-present/"
       }
     ]

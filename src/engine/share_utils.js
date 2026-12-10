@@ -122,6 +122,14 @@ export function normalizeResearchLabSlug(rawLab = '') {
     return 'historians-cut';
   }
   if (
+    s === 'cbridge' ||
+    s === 'causal-bridge' ||
+    s === 'causal_bridge' ||
+    s === 'causal-bridge-lab'
+  ) {
+    return 'causal-bridge';
+  }
+  if (
     s === 'xarch' ||
     s === 'cross-archive' ||
     s === 'cross_archive' ||
@@ -296,9 +304,11 @@ export function shareResearchLabCase({
   const labTitle =
     normLab === 'historians-cut'
       ? "The Historian's Cut"
-      : normLab === 'cross-archive'
-        ? 'Cross-Archive Explorer'
-        : 'Evidence Audit';
+      : normLab === 'causal-bridge'
+        ? 'Causal Bridge Lab'
+        : normLab === 'cross-archive'
+          ? 'Cross-Archive Explorer'
+          : 'Evidence Audit';
   const url = buildResearchLabShareUrl(normLab, caseId);
   const shareTitle = title
     ? `${title} — ${labTitle} | The History Revision Hub`

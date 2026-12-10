@@ -138,11 +138,6 @@ const UNIT_DATA = {
   ],
   "mock_exams": [
     {
-      "id": "aqa_pp_mastery_full",
-      "title": "Mastery Exam Pack (3 × Full 44-Mark AQA 8145/2A/B Mocks + Mark Schemes & Level 4 WAGOLLs)",
-      "url": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf"
-    },
-    {
       "id": "aqa_pp_mock_1",
       "title": "AQA Paper 2 Sec A (8145/2A/B) Summative Mock Paper 1 (40 + 4 SPaG)",
       "url": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf",

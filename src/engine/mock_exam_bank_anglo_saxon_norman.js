@@ -40,8 +40,8 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
             "verdict": "4/4 marks — Two distinct features, each developed with precise B1 historical detail."
           }
         },
-        "pdfUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf"
       }
     ],
     "lesson_2": [
@@ -75,8 +75,8 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
             "verdict": "4/4 marks — Two distinct features, each developed with precise B1 historical detail."
           }
         },
-        "pdfUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf"
       }
     ],
     "lesson_3": [
@@ -120,8 +120,8 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
             "verdict": "Level 4 (16/16) — Sustained criteria-based thesis weighing the stated factor against two counter-factors (0 SPaG on B1)."
           }
         },
-        "pdfUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf"
       }
     ],
     "lesson_4": [
@@ -165,8 +165,8 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf"
       }
     ],
     "lesson_5": [
@@ -200,8 +200,8 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
             "verdict": "4/4 marks — Two distinct features, each developed with precise B1 historical detail."
           }
         },
-        "pdfUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf"
       }
     ],
     "lesson_6": [
@@ -245,8 +245,8 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf"
       }
     ],
     "lesson_7": [
@@ -290,8 +290,8 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
             "verdict": "Level 4 (16/16) — Sustained criteria-based thesis weighing the stated factor against two counter-factors (0 SPaG on B1)."
           }
         },
-        "pdfUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf"
       }
     ],
     "lesson_8": [
@@ -335,8 +335,8 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf"
       }
     ],
     "lesson_9": [
@@ -380,8 +380,8 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
             "verdict": "Level 4 (16/16) — Sustained criteria-based thesis weighing the stated factor against two counter-factors (0 SPaG on B1)."
           }
         },
-        "pdfUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf"
       }
     ],
     "lesson_10": [
@@ -415,8 +415,8 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
             "verdict": "4/4 marks — Two distinct features, each developed with precise B1 historical detail."
           }
         },
-        "pdfUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf"
       }
     ],
     "lesson_11": [
@@ -450,8 +450,8 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
             "verdict": "4/4 marks — Two distinct features, each developed with precise B1 historical detail."
           }
         },
-        "pdfUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf"
       }
     ],
     "lesson_12": [
@@ -495,8 +495,8 @@ export const MOCK_BANK_ANGLO_SAXON_NORMAN = {
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },
-        "pdfUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/anglo_saxon_norman/anglo_saxon_norman_mock_1_paper.pdf"
       }
     ]
   }

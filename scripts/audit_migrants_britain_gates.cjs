@@ -153,7 +153,6 @@ async function main() {
     ['public/pdfs/mocks/migrants_britain/migrants_britain_mock_1_markscheme.pdf', null],
     ['public/pdfs/mocks/migrants_britain/migrants_britain_mock_2_markscheme.pdf', null],
     ['public/pdfs/mocks/migrants_britain/migrants_britain_mock_3_markscheme.pdf', null],
-    ['public/pdfs/migrants_britain_mastery_pack_FULL.pdf', null],
     ['public/pdfs/migrants_britain_scheme_of_work.pdf', 22],
     ['public/pdfs/migrants_britain/migrants_britain_source_bibliography.pdf', null],
   ];

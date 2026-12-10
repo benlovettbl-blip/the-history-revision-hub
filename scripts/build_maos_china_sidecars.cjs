@@ -558,15 +558,17 @@ function writeMockExamBankMaosChina() {
   const bankPath = path.join(ROOT, 'src', 'engine', 'mock_exam_bank_maos_china.js');
 
   const secBTopics = {
-    KT1: { anchorLesson: 'lesson_4', mockId: 'maos_china_mock_kt1', mockTitle: "Mao's China Mock Paper 1 (Civil War & Control, 1945–57)", sec: SEC_B.KT1 },
-    KT2: { anchorLesson: 'lesson_8', mockId: 'maos_china_mock_kt2', mockTitle: "Mao's China Mock Paper 2 (Economic Policy & Famine, 1949–65)", sec: SEC_B.KT2 },
-    KT3: { anchorLesson: 'lesson_12', mockId: 'maos_china_mock_kt3', mockTitle: "Mao's China Mock Paper 3 (Cultural Revolution, 1966–76)", sec: SEC_B.KT3 },
-    KT4: { anchorLesson: 'lesson_16', mockId: 'maos_china_mock_kt4', mockTitle: "Mao's China Mock Paper 4 (Life in Mao's China, 1949–76)", sec: SEC_B.KT4 },
+    KT1: { anchorLesson: 'lesson_4', mockId: 'maos_china_mock_a', mockTitle: "Paper 3 Option 32 Mock Paper A: Civil War, Consolidating Rule & Hundred Flowers (1945–57)", sec: SEC_B.KT1 },
+    KT2: { anchorLesson: 'lesson_8', mockId: 'maos_china_mock_b', mockTitle: "Paper 3 Option 32 Mock Paper B: Civil War Victory, Five-Year Plan & Great Leap Forward (1945–65)", sec: SEC_B.KT2 },
+    KT3: { anchorLesson: 'lesson_12', mockId: 'maos_china_mock_c', mockTitle: "Paper 3 Option 32 Mock Paper C: Liu & Deng’s Reforms & Cultural Revolution Turmoil (1962–76)", sec: SEC_B.KT3 },
+    KT4: { anchorLesson: 'lesson_16', mockId: 'maos_china_mock_radar', mockTitle: "Paper 3 Option 32 Radar Mock Paper: Health, Culture & Status of Women (1949–76)", sec: SEC_B.KT4 },
   };
+  const mockByKt = { 1: secBTopics.KT1, 2: secBTopics.KT2, 3: secBTopics.KT3, 4: secBTopics.KT4 };
 
   const bankUnit = {};
   UNIT.lessons.forEach((l, idx) => {
     const ktNum = Math.floor(idx / 4) + 1;
+    const ktEntry = mockByKt[ktNum];
     const items = [];
     const q1 = l.exam_practice.find((q) => q.marks === 4) || l.exam_practice[0];
     const stimImg = q1.source_stimuli && q1.source_stimuli[0];
@@ -574,9 +576,9 @@ function writeMockExamBankMaosChina() {
 
     items.push({
       id: `maos_china_${l.id}_q1`,
-      mockId: `maos_china_mock_kt${ktNum}`,
+      mockId: ktEntry.mockId,
       qCode: '1',
-      mockTitle: secBTopics[`KT${ktNum}`].mockTitle,
+      mockTitle: ktEntry.mockTitle,
       paperCode: 'Option 32 (1HI0/32)',
       type: '4-Mark Inference',
       marks: 4,
@@ -588,16 +590,16 @@ function writeMockExamBankMaosChina() {
         : `<div><strong>${srcObj.title}</strong> (${srcObj.provenance})<br><div>${srcObj.content || ''}</div></div>`,
       modelAnswer: q1.model,
       model_tiers: q1.model_tiers,
-      pdfUrl: `/pdfs/maos_china/maos_china_kt${ktNum}_mastery_pack.pdf`,
-      mockUrl: `/pdfs/maos_china/maos_china_kt${ktNum}_mastery_pack.pdf`,
+      pdfUrl: `/pdfs/mocks/maos_china/${ktEntry.mockId}.pdf`,
+      mockUrl: `/pdfs/mocks/maos_china/${ktEntry.mockId}.pdf`,
     });
 
     const q2 = l.exam_practice.find((q) => q.marks === 12) || l.exam_practice[1];
     items.push({
       id: `maos_china_${l.id}_q2`,
-      mockId: `maos_china_mock_kt${ktNum}`,
+      mockId: ktEntry.mockId,
       qCode: '2',
-      mockTitle: secBTopics[`KT${ktNum}`].mockTitle,
+      mockTitle: ktEntry.mockTitle,
       paperCode: 'Option 32 (1HI0/32)',
       type: '12-Mark Causation',
       marks: 12,
@@ -607,8 +609,8 @@ function writeMockExamBankMaosChina() {
       sourceExtract: '',
       modelAnswer: q2.model,
       model_tiers: q2.model_tiers,
-      pdfUrl: `/pdfs/maos_china/maos_china_kt${ktNum}_mastery_pack.pdf`,
-      mockUrl: `/pdfs/maos_china/maos_china_kt${ktNum}_mastery_pack.pdf`,
+      pdfUrl: `/pdfs/mocks/maos_china/${ktEntry.mockId}.pdf`,
+      mockUrl: `/pdfs/mocks/maos_china/${ktEntry.mockId}.pdf`,
     });
 
     // Attach KT Section B Suite onto each KT's concluding lesson
@@ -636,8 +638,8 @@ function writeMockExamBankMaosChina() {
           stimulus: [],
           sourceExtract: sharedExtract,
           modelAnswer: sb.q3a.model,
-          pdfUrl: `/pdfs/maos_china/maos_china_kt${ktNum}_mastery_pack.pdf`,
-          mockUrl: `/pdfs/maos_china/maos_china_kt${ktNum}_mastery_pack.pdf`,
+          pdfUrl: `/pdfs/mocks/maos_china/${entry.mockId}.pdf`,
+          mockUrl: `/pdfs/mocks/maos_china/${entry.mockId}.pdf`,
         },
         {
           id: `${entry.mockId}_q3b`,
@@ -652,8 +654,8 @@ function writeMockExamBankMaosChina() {
           stimulus: [],
           sourceExtract: sharedExtract,
           modelAnswer: sb.q3b.model,
-          pdfUrl: `/pdfs/maos_china/maos_china_kt${ktNum}_mastery_pack.pdf`,
-          mockUrl: `/pdfs/maos_china/maos_china_kt${ktNum}_mastery_pack.pdf`,
+          pdfUrl: `/pdfs/mocks/maos_china/${entry.mockId}.pdf`,
+          mockUrl: `/pdfs/mocks/maos_china/${entry.mockId}.pdf`,
         },
         {
           id: `${entry.mockId}_q3c`,
@@ -668,8 +670,8 @@ function writeMockExamBankMaosChina() {
           stimulus: [],
           sourceExtract: sharedExtract,
           modelAnswer: sb.q3c.model,
-          pdfUrl: `/pdfs/maos_china/maos_china_kt${ktNum}_mastery_pack.pdf`,
-          mockUrl: `/pdfs/maos_china/maos_china_kt${ktNum}_mastery_pack.pdf`,
+          pdfUrl: `/pdfs/mocks/maos_china/${entry.mockId}.pdf`,
+          mockUrl: `/pdfs/mocks/maos_china/${entry.mockId}.pdf`,
         },
         {
           id: `${entry.mockId}_q3d`,
@@ -685,8 +687,8 @@ function writeMockExamBankMaosChina() {
           stimulus: [],
           sourceExtract: sharedExtract,
           modelAnswer: sb.q3d.model,
-          pdfUrl: `/pdfs/maos_china/maos_china_kt${ktNum}_mastery_pack.pdf`,
-          mockUrl: `/pdfs/maos_china/maos_china_kt${ktNum}_mastery_pack.pdf`,
+          pdfUrl: `/pdfs/mocks/maos_china/${entry.mockId}.pdf`,
+          mockUrl: `/pdfs/mocks/maos_china/${entry.mockId}.pdf`,
         }
       );
     });

@@ -1081,4 +1081,67 @@ export const PEDAGOGY_RESEARCH_BANK = [
       },
     ],
   },
+  {
+    id: 'shemilt_dawson_causal_timelines',
+    author: 'Denis Shemilt, Ian Dawson, Arthur Chapman, Rachel Foster & Steven Pan',
+    affiliation:
+      'Schools Council History Project / Historical Association / Cognitive Psychology Meta-Analyses',
+    category: 'Chronology & Causation',
+    categoryBadge: 'badge-indigo',
+    title: 'Causal Timelines, Chronological Frameworks & "Claim → Complicate" Retrieval',
+    subtitle:
+      'Shifting GCSE Pupils from Disconnected Date Trivia to 3-Beat Causal Chains & Turning-Point Judgements',
+    overview:
+      'GCSE candidates across Edexcel (1HI0), AQA (8145), and OCR (J410/J411) rarely lose marks simply because they forget isolated years; they stall in Level 2 because their mental map of the past remains an incoherent "event-space", yielding flat chronological lists ("first X, then Y"), anachronistic era bleeds, and vague change claims. Grounded in UK chronological pedagogy, cognitive load theory, retrieval-transfer meta-analyses, and 2023–2025 examiner reports, interactive timelines lift extended writing only when every task interrogates causal linkage (catalyst → turningPoint → bridgeToNext) or evaluative criteria within strict working-memory and ethical guardrails.',
+    analysisHeading: 'Why Date-Trivia Timelines & Binary Quizzes Fail GCSE Transfer',
+    analysisText:
+      'Scrolling 15–32 milestones simultaneously overloads Cowan’s ~4-chunk working-memory ceiling (n(n − 1)/2 pairwise relations) and triggers mobile split-attention. Drilling isolated years or scoring turning-point judgements as right/wrong trivia fails transfer-appropriate processing (Pan & Rickard, 2018; Agarwal, 2019), entrenches absolutist thinking (Lee, 2005; Foster, 2013), and misses the analytical "tail" required by Edexcel Paper 2P Q2 and AQA Paper 1B Q3. Worse, ego-focused leaderboards and countdown timers degrade learning in over a third of cases (Kluger & DeNisi, 1996) and violate international dignity standards on atrocity-linked topics (IHRA, 2019).',
+    evidenceHeading: 'Disciplinary Pedagogy & Cognitive Science Grounding',
+    evidenceText:
+      'Shemilt (2000, 2009), Dawson (2004, 2009), and Blow, Lee & Shemilt (2012) show chronological competence unites scale, duration, concurrence, and sense of period rather than rote dates. Chapman (2003), Woodcock (2005), and Stoel et al. (2017) demonstrate that separating background conditions from catalysts and explicitly teaching causal verbs raises second-order causal prose, while Foster (2013) frames change and continuity through pace, extent, duration, and direction. Meta-analyses establish that retrieval transfer (d = 0.40–0.58) depends on high scaffolded initial accuracy, response congruency, and elaborated explanation (+0.23; Pan & Rickard, 2018), while effective feedback (EEF, 2021; Wiliam, 2011) must be task-focused and require immediate pupil repair.',
+    applicationHeading: 'Departmental & Platform Implementation (5 Non-Negotiable Laws)',
+    implementation: [
+      'Causal Over Sequential Architecture: Pair every sequencing step with mandatory causal-bridge interrogation (catalyst → turningPoint → impact → bridgeToNext) or criterion-led evaluation (pace, extent, duration, concurrence) from data/timelines/*.json.',
+      'Four-Chunk Working-Memory Ceiling: Cap every interactive round at 3–4 active cards (plus 2 locked boundary anchors in Exam Mode max) inside a single-column tap-to-slot 390px mobile flow and a glare-reduced, keyboard-driven IWB Classroom Mode.',
+      'Deterministic "Claim → Complicate" Feedback: Diagnose exact structural errors client-side with zero LLM calls (Chronological Inversion, Period-Boundary Breach, Sequence-Not-Causation) or deploy rival stream/factorTag counter-evidence requiring immediate pupil repair.',
+      'Three-Rung Fadeable BDA (2023) Scaffolds: Step learners from Worked Example (dates visible + first bridge modelled + segmented TTS) through Cued Support to Exam Mode (missing third-link stimulus cap) with 16–19px sans-serif, 1.5 line spacing, matte cream contrast, and zero decorative wallpaper.',
+      'Ethical Restraint (sensitivityTier): Hard-disable timers, points, streaks, chimes, leaderboards, and first-person roleplay on sensitive or atrocity-linked units (e.g., Weimar & Nazi Germany, the Holocaust, Sand Creek), enforcing precision era boundaries and human dignity.',
+    ],
+    protocolHeading: 'Classroom Protocol for History Teachers',
+    teacherProtocols: [
+      'Launch IWB Classroom Mode for 5–10 minute starters or plenaries, pausing before reveal (Space/Arrow keys) for a 60-second Think–Pair–Mini-Whiteboard debate on why A triggered B.',
+      'Use Period Fence boundary triage before extended writing to eliminate anachronistic era bleeds and out-of-range exam drift across Thematic and Depth studies.',
+      'Require pupils to translate completed 3-beat Causal Bridge sequences into full-sentence analytical paragraphs using precise causal verbs (triggered, enabled, escalated) rather than temporal connectives.',
+    ],
+    citations: [
+      'Shemilt, D. (2000). "The Caliph’s Coin: The currency of narrative frameworks in history teaching", in Knowing, Teaching, and Learning History, pp. 83–101.',
+      'Dawson, I. (2004). "Time for chronology? Ideas for developing chronological understanding", Teaching History, 117, pp. 14–24.',
+      'Blow, F., Lee, P., & Shemilt, D. (2012). "Time and chronology: Conspectus and framework for teaching", Teaching History, 147, pp. 26–34.',
+      'Chapman, A. (2003). "Camels, diamonds and counterfactuals: a model for teaching causal reasoning", Teaching History, 112, pp. 46–53.',
+      'Woodcock, J. (2005). "Does the linguistic release the conceptual? Helping Year 10 to improve their causal reasoning", Teaching History, 119, pp. 5–14.',
+      'Foster, R. (2013). "The more things change, the more they stay the same: developing students’ thinking about change and continuity", Teaching History, 151, pp. 8–17.',
+      'Stoel, G. L., van Drie, J. P., & van Boxtel, C. A. M. (2017). "The effects of explicit teaching of strategies, second-order concepts, and epistemological underpinnings on students’ ability to reason causally in history", Journal of Educational Psychology, 109(3), pp. 321–337.',
+      'Pan, S. C., & Rickard, T. C. (2018). "Transfer of test-enhanced learning: Meta-analytic review and synthesis", Psychological Bulletin, 144(7), pp. 710–756.',
+      'Kluger, A. N., & DeNisi, A. (1996). "The effects of feedback interventions on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory", Psychological Bulletin, 119(2), pp. 254–284.',
+      'International Holocaust Remembrance Alliance (IHRA). (2019). Recommendations for Teaching and Learning about the Holocaust.',
+      'British Dyslexia Association (BDA). (2023). Dyslexia Friendly Style Guide 2023.',
+    ],
+    links: [
+      {
+        title: 'Historical Association: Teaching History Journal',
+        url: 'https://www.history.org.uk/secondary/categories/436/module/8702/teaching-history',
+        displayText: 'www.history.org.uk/secondary/categories/436/module/8702/teaching-history',
+      },
+      {
+        title: 'EEF Guidance Report: Teacher Feedback to Improve Pupil Learning',
+        url: 'https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback',
+        displayText: 'educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback',
+      },
+      {
+        title: 'British Dyslexia Association: Dyslexia Friendly Style Guide',
+        url: 'https://www.bdadyslexia.org.uk/advice/employers/creating-a-dyslexia-friendly-workplace/dyslexia-friendly-style-guide',
+        displayText: 'www.bdadyslexia.org.uk (Dyslexia Style Guide)',
+      },
+    ],
+  },
 ];

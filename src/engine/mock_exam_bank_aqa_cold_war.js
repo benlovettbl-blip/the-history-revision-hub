@@ -46,8 +46,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider Cold War tension (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): trace 2–3 sequenced phases explaining HOW and WHY the event escalated wider East–West tension."
       }
     ],
@@ -89,8 +89,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider Cold War tension (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): trace 2–3 sequenced phases explaining HOW and WHY the event escalated wider East–West tension."
       }
     ],
@@ -134,8 +134,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
             "verdict": "Level 4 (16+4 SPaG) — Named factor + 2+ other factors, causal links, sustained verdict (~450–540w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q4 (16m + 4 SPaG • 25 mins): evaluate the named factor alongside alternative factor(s) in depth (no fixed 3-factor quota), explain interactions, and sustain a clear verdict."
       }
     ],
@@ -177,8 +177,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider Cold War tension (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): trace 2–3 sequenced phases explaining HOW and WHY the event escalated wider East–West tension."
       }
     ],
@@ -220,8 +220,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider Cold War tension (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): trace 2–3 sequenced phases explaining HOW and WHY the event escalated wider East–West tension."
       }
     ],
@@ -265,8 +265,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
             "verdict": "Level 4 (16+4 SPaG) — Named factor + 2+ other factors, causal links, sustained verdict (~450–540w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q4 (16m + 4 SPaG • 25 mins): evaluate the named factor alongside alternative factor(s) in depth (no fixed 3-factor quota), explain interactions, and sustain a clear verdict."
       }
     ],
@@ -308,8 +308,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider Cold War tension (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): trace 2–3 sequenced phases explaining HOW and WHY the event escalated wider East–West tension."
       }
     ],
@@ -351,8 +351,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider Cold War tension (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): trace 2–3 sequenced phases explaining HOW and WHY the event escalated wider East–West tension."
       }
     ],
@@ -396,8 +396,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
             "verdict": "Level 4 (16+4 SPaG) — Named factor + 2+ other factors, causal links, sustained verdict (~450–540w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q4 (16m + 4 SPaG • 25 mins): evaluate the named factor alongside alternative factor(s) in depth (no fixed 3-factor quota), explain interactions, and sustain a clear verdict."
       }
     ],
@@ -439,8 +439,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider Cold War tension (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): trace 2–3 sequenced phases explaining HOW and WHY the event escalated wider East–West tension."
       }
     ],
@@ -484,8 +484,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
             "verdict": "Level 4 (16+4 SPaG) — Named factor + 2+ other factors, causal links, sustained verdict (~450–540w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q4 (16m + 4 SPaG • 25 mins): evaluate the named factor alongside alternative factor(s) in depth (no fixed 3-factor quota), explain interactions, and sustain a clear verdict."
       }
     ],
@@ -527,8 +527,8 @@ export const MOCK_BANK_AQA_COLD_WAR = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider Cold War tension (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_cold_war_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_cold_war/aqa_cold_war_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): trace 2–3 sequenced phases explaining HOW and WHY the event escalated wider East–West tension."
       }
     ]

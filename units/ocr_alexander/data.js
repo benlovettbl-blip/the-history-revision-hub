@@ -1285,7 +1285,7 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
               "button_label": "Starters & Connectives",
@@ -5145,7 +5145,7 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "Strengths + Limitations (Genre/Date/Purpose + Cross-Check) + Verdict • 7 mins",
               "button_label": "Starters & Connectives",
@@ -5292,7 +5292,7 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
               "button_label": "Starters & Connectives",
@@ -7724,7 +7724,7 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "Point-Marked Recall (1m per Fact) • Zero Guessing • 5 mins",
               "button_label": "Starters & Connectives",
@@ -9150,7 +9150,7 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "2–3 Supported Inferences From Passage A Only (Zero Reliability) • 7 mins",
               "button_label": "Starters & Connectives",
@@ -9377,7 +9377,7 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
               "button_label": "Starters & Connectives",
@@ -10667,7 +10667,7 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "3 Tight Analytical Paragraphs (AO1 + AO2 Only) • 11 mins",
               "button_label": "Starters & Connectives",
@@ -13430,7 +13430,7 @@ export default {
               }
             },
             "inWorkbook": false,
-            "workbook_badge": "Mastery Exam Pack & Digital Extension • Not in KT Booklet",
+            "workbook_badge": "Exam Practice & Digital Extension • Not in KT Booklet",
             "scaffolding": {
               "acronym": "Intro + 3 Thematic Paragraphs (AO1 + AO2 + >=2 Prescribed Sources) + Verdict (0 SPaG) • 24 mins",
               "button_label": "Starters & Connectives",
@@ -16576,6 +16576,47 @@ export default {
           }
         ]
       }
+    }
+  ],
+  "mock_exams": [
+    {
+      "id": "ocr_alexander_mock_1_paper",
+      "title": "OCR J198/01 Sec D Mock Paper 1: Alexander’s Youth, Succession & Crossing to Asia (356–334 BC)",
+      "url": "/units/ocr_alexander/ocr_alexander_mock_1_paper.html",
+      "paper_pdf_url": "/pdfs/mocks/ocr_alexander/ocr_alexander_mock_1_paper.pdf",
+      "has_mark_scheme": true,
+      "mark_scheme_url": "/units/ocr_alexander/ocr_alexander_mock_1_markscheme.html",
+      "mark_scheme_pdf_url": "/pdfs/mocks/ocr_alexander/ocr_alexander_mock_1_markscheme.pdf",
+      "paper_reference": "J198/01 Sec D",
+      "total_marks": 45,
+      "time_minutes": 45,
+      "spag_marks": 0
+    },
+    {
+      "id": "ocr_alexander_mock_2_paper",
+      "title": "OCR J198/01 Sec D Mock Paper 2: Issus, Tyre & Battle of Gaugamela (333–331 BC)",
+      "url": "/units/ocr_alexander/ocr_alexander_mock_2_paper.html",
+      "paper_pdf_url": "/pdfs/mocks/ocr_alexander/ocr_alexander_mock_2_paper.pdf",
+      "has_mark_scheme": true,
+      "mark_scheme_url": "/units/ocr_alexander/ocr_alexander_mock_2_markscheme.html",
+      "mark_scheme_pdf_url": "/pdfs/mocks/ocr_alexander/ocr_alexander_mock_2_markscheme.pdf",
+      "paper_reference": "J198/01 Sec D",
+      "total_marks": 45,
+      "time_minutes": 45,
+      "spag_marks": 0
+    },
+    {
+      "id": "ocr_alexander_mock_3_paper",
+      "title": "OCR J198/01 Sec D Mock Paper 3: Persianisation, Mutinies & Death at Babylon (330–323 BC)",
+      "url": "/units/ocr_alexander/ocr_alexander_mock_3_paper.html",
+      "paper_pdf_url": "/pdfs/mocks/ocr_alexander/ocr_alexander_mock_3_paper.pdf",
+      "has_mark_scheme": true,
+      "mark_scheme_url": "/units/ocr_alexander/ocr_alexander_mock_3_markscheme.html",
+      "mark_scheme_pdf_url": "/pdfs/mocks/ocr_alexander/ocr_alexander_mock_3_markscheme.pdf",
+      "paper_reference": "J198/01 Sec D",
+      "total_marks": 45,
+      "time_minutes": 45,
+      "spag_marks": 0
     }
   ]
 };

@@ -1098,6 +1098,9 @@ function buildMarkSchemeHtml(mock) {
       } catch (e) {}
     })();
   </script>
+  <footer style="max-width: 900px; margin: 20px auto 0 auto; padding-top: 10px; border-top: 1px solid #cbd5e1; text-align: center; font-size: 0.72rem; color: #475569;">
+    <strong>The History Revision Hub</strong> &bull; Independent Practice Material &bull; Not endorsed by Pearson Education Ltd.
+  </footer>
 </body>
 </html>`;
 }

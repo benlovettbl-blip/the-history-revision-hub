@@ -1539,6 +1539,18 @@ export function closeAnyOpenMobileModalOrDrawer() {
     return { closed: true, hadHistoryEntry };
   }
 
+  // 0e. Research Labs: Causal Bridge Lab <dialog>
+  const cbridgeDialog = document.getElementById('hh-causal-bridge-dialog');
+  if (cbridgeDialog && cbridgeDialog.open) {
+    const hadHistoryEntry = Boolean(window.__hhResearchLabPushedHistory);
+    if (typeof window.__hhCloseCausalBridgeModal === 'function') {
+      window.__hhCloseCausalBridgeModal({ fromPopstate: true });
+    } else {
+      cbridgeDialog.close();
+    }
+    return { closed: true, hadHistoryEntry };
+  }
+
   // 1. Pin Units or Backup Modal
   const pinModal = document.getElementById('hh-pin-units-modal');
   if (pinModal) {

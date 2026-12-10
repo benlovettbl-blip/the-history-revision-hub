@@ -46,8 +46,8 @@ export const MOCK_BANK_AQA_POWER_PEOPLE = {
             "verdict": "Level 4 (8/8) — Complex, contextually grounded AQA Paper 2A evaluation."
           }
         },
-        "pdfUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf"
       }
     ],
     "lesson_2": [
@@ -89,8 +89,8 @@ export const MOCK_BANK_AQA_POWER_PEOPLE = {
             "verdict": "Level 4 (8/8) — Complex, contextually grounded AQA Paper 2A evaluation."
           }
         },
-        "pdfUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf"
       }
     ],
     "lesson_3": [
@@ -132,8 +132,8 @@ export const MOCK_BANK_AQA_POWER_PEOPLE = {
             "verdict": "Level 4 (8/8) — Complex, contextually grounded AQA Paper 2A evaluation."
           }
         },
-        "pdfUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf"
       }
     ],
     "lesson_4": [
@@ -175,8 +175,8 @@ export const MOCK_BANK_AQA_POWER_PEOPLE = {
             "verdict": "Level 4 (8/8) — Complex, contextually grounded AQA Paper 2A evaluation."
           }
         },
-        "pdfUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf"
       }
     ],
     "lesson_5": [
@@ -218,8 +218,8 @@ export const MOCK_BANK_AQA_POWER_PEOPLE = {
             "verdict": "Level 4 (8/8) — Complex, contextually grounded AQA Paper 2A evaluation."
           }
         },
-        "pdfUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf"
       }
     ],
     "lesson_6": [
@@ -261,8 +261,8 @@ export const MOCK_BANK_AQA_POWER_PEOPLE = {
             "verdict": "Level 4 (8/8) — Complex, contextually grounded AQA Paper 2A evaluation."
           }
         },
-        "pdfUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf"
       }
     ],
     "lesson_7": [
@@ -304,8 +304,8 @@ export const MOCK_BANK_AQA_POWER_PEOPLE = {
             "verdict": "Level 4 (8/8) — Complex, contextually grounded AQA Paper 2A evaluation."
           }
         },
-        "pdfUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf"
       }
     ],
     "lesson_8": [
@@ -347,8 +347,8 @@ export const MOCK_BANK_AQA_POWER_PEOPLE = {
             "verdict": "Level 4 (8/8) — Complex, contextually grounded AQA Paper 2A evaluation."
           }
         },
-        "pdfUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf"
       }
     ],
     "lesson_9": [
@@ -390,8 +390,8 @@ export const MOCK_BANK_AQA_POWER_PEOPLE = {
             "verdict": "Level 4 (8/8) — Complex, contextually grounded AQA Paper 2A evaluation."
           }
         },
-        "pdfUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf"
       }
     ],
     "lesson_10": [
@@ -433,8 +433,8 @@ export const MOCK_BANK_AQA_POWER_PEOPLE = {
             "verdict": "Level 4 (8/8) — Complex, contextually grounded AQA Paper 2A evaluation."
           }
         },
-        "pdfUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf"
       }
     ],
     "lesson_11": [
@@ -476,8 +476,8 @@ export const MOCK_BANK_AQA_POWER_PEOPLE = {
             "verdict": "Level 4 (8/8) — Complex, contextually grounded AQA Paper 2A evaluation."
           }
         },
-        "pdfUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf"
       }
     ],
     "lesson_12": [
@@ -519,8 +519,8 @@ export const MOCK_BANK_AQA_POWER_PEOPLE = {
             "verdict": "Level 4 (8/8) — Complex, contextually grounded AQA Paper 2A evaluation."
           }
         },
-        "pdfUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf"
       }
     ],
     "lesson_13": [
@@ -562,8 +562,8 @@ export const MOCK_BANK_AQA_POWER_PEOPLE = {
             "verdict": "Level 4 (8/8) — Complex, contextually grounded AQA Paper 2A evaluation."
           }
         },
-        "pdfUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf"
       }
     ],
     "lesson_14": [
@@ -605,8 +605,8 @@ export const MOCK_BANK_AQA_POWER_PEOPLE = {
             "verdict": "Level 4 (8/8) — Complex, contextually grounded AQA Paper 2A evaluation."
           }
         },
-        "pdfUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf"
       }
     ],
     "lesson_15": [
@@ -648,8 +648,8 @@ export const MOCK_BANK_AQA_POWER_PEOPLE = {
             "verdict": "Level 4 (8/8) — Complex, contextually grounded AQA Paper 2A evaluation."
           }
         },
-        "pdfUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf"
+        "pdfUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf"
       }
     ],
     "lesson_16": [
@@ -691,8 +691,8 @@ export const MOCK_BANK_AQA_POWER_PEOPLE = {
             "verdict": "Level 4 (16+4 SPaG) — Named factor + alternative AQA factors across 2+ Parts, causal links, sustained verdict."
           }
         },
-        "pdfUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_power_people_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf",
         "spag": 4,
         "spag_marks": 4
       }

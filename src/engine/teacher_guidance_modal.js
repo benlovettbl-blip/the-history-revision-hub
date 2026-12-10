@@ -729,7 +729,7 @@ function renderWorkbookAndExamKeyHTML(lesson, isGcse) {
           `;
         })
         .join('')
-    : `<div style="background: #f8fafc; border: 1px dashed #cbd5e1; border-radius: 8px; padding: 16px; font-size: 0.85rem; color: #475569;">See the Pupil Workbook &amp; Mastery Exam Pack links on Tab 1 for summative assessment papers and mark schemes.</div>`;
+    : `<div style="background: #f8fafc; border: 1px dashed #cbd5e1; border-radius: 8px; padding: 16px; font-size: 0.85rem; color: #475569;">See the Pupil Workbook &amp; Mock Exam Papers links on Tab 1 for summative assessment papers and mark schemes.</div>`;
 
   const spineHeadingLabel = isThematic
     ? `${spineRows.length}-Stage Enquiry Roadmap`

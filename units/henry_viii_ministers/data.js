@@ -115,11 +115,6 @@ export default {
   ],
   "mock_exams": [
     {
-      "id": "h8m_mastery_full",
-      "title": "Mastery Exam Pack (4 × 32-Mark Paper 2 B3 Mocks + Grade 9 WAGOLLs)",
-      "url": "/pdfs/henry_viii_ministers_mastery_pack_FULL.pdf"
-    },
-    {
       "id": "h8m_mock_1",
       "title": "Paper 2 Option B3 Summative Mock Paper 1 (32 Marks)",
       "url": "/pdfs/mocks/henry_viii_ministers/henry_viii_ministers_mock_1_paper.pdf",

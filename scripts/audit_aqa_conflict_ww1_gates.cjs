@@ -157,7 +157,6 @@ async function main() {
     ['public/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_1_markscheme.pdf', 4],
     ['public/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_2_markscheme.pdf', 4],
     ['public/pdfs/mocks/aqa_conflict_ww1/aqa_conflict_ww1_mock_3_markscheme.pdf', 4],
-    ['public/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf', 48],
     ['public/pdfs/aqa_conflict_ww1_scheme_of_work.pdf', 13],
     ['public/pdfs/aqa_conflict_ww1/aqa_conflict_ww1_source_bibliography.pdf', 21],
   ];

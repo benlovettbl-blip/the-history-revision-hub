@@ -279,13 +279,63 @@ export const RESEARCH_LABS_REGISTRY = [
           note: 'Built 3-step archive sorting prototype with counter-evidence challenge and mobile split tabs across 2 pilot enquiries.',
         },
         {
-          version: 'v2',
-          date: 'Dec 2026',
-          note: 'Added zero-PII tap feedback and clear Stage 1 (Early Prototype) status before deciding whether to scale across units.',
-        },
-      ],
-    },
+        version: 'v2',
+        date: 'Dec 2026',
+        note: 'Added zero-PII tap feedback and clear Stage 1 (Early Prototype) status before deciding whether to scale across units.',
+      },
+    ],
   },
+},
+{
+  tabId: 'cbridge',
+  labSlug: 'causal-bridge',
+  hasDedicatedSeoPage: true,
+  keyStages: ['GCSE'],
+  title: 'Causal Bridge Lab',
+  tabLabel: 'Causal Bridge',
+  seoTitle:
+    'Causal Bridge Lab: Analytical Narrative Sequencer for GCSE History (Edexcel, AQA & OCR) | The History Revision Hub',
+  metaDescription:
+    'Free GCSE History Research Lab: sequence 4-card turning points, diagnose "Sequence vs Causation" links, and clear the 2-stimulus ceiling across all 28 Edexcel, AQA & OCR courses.',
+  keywords: [
+    'causal bridge lab gcse history',
+    'edexcel paper 2 narrative account revision',
+    'aqa write an account gcse history',
+    'interactive causal timeline gcse',
+    'history research labs',
+  ],
+  icon: 'fa-link',
+  iconTone: 'is-teal',
+  stage: 'prototype',
+  reviewFlag: null,
+  feedbackProfile: 'prototype',
+  isSensitive: false,
+  reviewNote: '',
+  overviewSummary:
+    'Turn flat chronological lists into analytical GCSE narratives. Sequence 4-card chains, test causal bridges, and break the 2-stimulus ceiling.',
+  heroSubtitle:
+    'Break the GCSE Level 2 "first X, then Y" description trap. Anchor and sequence <strong>4-milestone causal chains</strong>, diagnose true causal bridges against mere sequence distractors, and unlock Level 3/4 narrative writing across <strong>6 launch pilot pathways</strong> (and all 28 GCSE courses).',
+  testingQuestion:
+    'Does the 3-step "Claim → Complicate" causal-bridge loop help pupils spot sequence-only distractors and transfer into Edexcel Q2 / AQA Q3 narratives?',
+  researchLog: {
+    hypothesis:
+      'GCSE candidates stall in Level 2 not because they forget dates, but because they write chronological lists without explaining how one event changed conditions for the next. Causal Bridge Lab enforces a 4-chunk working-memory cap, BDA (2023) readability, fadeable 3-rung scaffolding, and deterministic "Claim → Complicate" diagnostics directly from verified course timelines.',
+    grounding: [
+      'Denis Shemilt (2000), Ian Dawson (2004) & Blow, Lee & Shemilt (2012): chronological frameworks unify sequence, duration, concurrence, and sense of period rather than rote date trivia.',
+      'Arthur Chapman (2003), James Woodcock (2005) & Stoel, van Drie & van Boxtel (2017): separating conditions from catalysts and using precise causal verbs unlocks second-order causal writing.',
+      'Nelson Cowan (2001) & John Sweller (2010): capping interactive rounds at 3–4 chunks prevents pairwise comparison overload on 390px mobile screens.',
+      'Steven Pan & Timothy Rickard (2018) & Dylan Wiliam (2011): elaborated, response-congruent retrieval (+0.23 transfer boost) paired with task-focused repair feedback.',
+      'IHRA (2019) & BDA (2023): untimed, unranked Reflective Study Mode on sensitive/atrocity units paired with dyslexia-friendly spacing and IWB dialogue mode.',
+    ],
+    evolution: [
+      {
+        version: 'v1',
+        date: 'Dec 2026',
+        note: 'Completed GCSE timelines pedagogy Deep Research synthesis and launched Stage 1 (Early Prototype) across 6 high-enrolment pilot courses plus all 28 GCSE units.',
+      },
+    ],
+  },
+},
 ];
 
 export const RESEARCH_LABS_SEO_PAGES = RESEARCH_LABS_REGISTRY.filter(
@@ -321,6 +371,14 @@ export function normalizeResearchLabSlug(raw = '') {
   }
   if (s === 'hcut' || s === 'historians-cut' || s === 'historians_cut') {
     return 'historians-cut';
+  }
+  if (
+    s === 'cbridge' ||
+    s === 'causal-bridge' ||
+    s === 'causal_bridge' ||
+    s === 'causal-bridge-lab'
+  ) {
+    return 'causal-bridge';
   }
   if (s === 'escape' || s === 'escape-rooms' || s === 'escape_rooms' || s === 'missions') {
     return 'escape-rooms';
@@ -365,6 +423,11 @@ export function resolveResearchLabPathname(pathname) {
 }
 
 export const RESEARCH_LABS_GLOBAL_CHANGELOG = [
+  {
+    date: 'Dec 2026',
+    tag: 'Causal Bridge Lab',
+    note: 'Launched Stage 1 Early Prototype across 6 GCSE pilot pathways (and all 28 GCSE courses) with 3-rung BDA (2023) scaffolds, IWB classroom mode, and Reflective Study safeguards.',
+  },
   {
     date: 'Dec 2026',
     tag: 'Open R&D System',

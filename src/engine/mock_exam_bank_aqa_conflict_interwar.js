@@ -45,8 +45,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider international tension (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ],
@@ -88,8 +88,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider international tension (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ],
@@ -131,8 +131,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider international tension (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ],
@@ -174,8 +174,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider international tension (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ],
@@ -217,8 +217,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider international tension (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ],
@@ -260,8 +260,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider international tension (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ],
@@ -303,8 +303,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider international tension (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ],
@@ -346,8 +346,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider international tension (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ],
@@ -389,8 +389,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider international tension (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ],
@@ -432,8 +432,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider international tension (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ],
@@ -477,8 +477,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
             "verdict": "Level 4 (16+4 SPaG) — Named factor + 2+ other factors, causal links, sustained verdict (~450–540w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q4 (16m + 4 SPaG • 25 mins): weigh the named factor against alternative factor(s) in depth (no fixed 3-factor quota), explain interactions, and sustain one verdict."
       }
     ],
@@ -520,8 +520,8 @@ export const MOCK_BANK_AQA_CONFLICT_INTERWAR = {
             "verdict": "Level 4 (8/8) — Analytical narrative tracing 3 linked causal phases and wider international tension (~250–310w)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_conflict_interwar_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_conflict_interwar/aqa_conflict_interwar_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1B Q3 (8m • 10 mins): write a sequenced analytical account explaining HOW and WHY each step escalated wider international tension."
       }
     ]

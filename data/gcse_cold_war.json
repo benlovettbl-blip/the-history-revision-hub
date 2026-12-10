@@ -86,7 +86,9 @@
       "mark_scheme_url": "/units/cold_war/cold_war_mock_a_mark_scheme.html",
       "paper_reference": "1HI0/P4 (Paper 2)",
       "total_marks": 32,
-      "time_minutes": 55
+      "time_minutes": 55,
+      "paper_pdf_url": "/pdfs/mocks/cold_war/cold_war_mock_a.pdf",
+      "model_answers_pdf_url": "/pdfs/mocks/cold_war/cold_war_mock_a_mark_scheme.pdf"
     },
     {
       "id": "cold_war_mock_b",
@@ -96,7 +98,9 @@
       "mark_scheme_url": "/units/cold_war/cold_war_mock_b_mark_scheme.html",
       "paper_reference": "1HI0/P4 (Paper 2)",
       "total_marks": 32,
-      "time_minutes": 55
+      "time_minutes": 55,
+      "paper_pdf_url": "/pdfs/mocks/cold_war/cold_war_mock_b.pdf",
+      "model_answers_pdf_url": "/pdfs/mocks/cold_war/cold_war_mock_b_mark_scheme.pdf"
     },
     {
       "id": "cold_war_mock_c",
@@ -106,7 +110,9 @@
       "mark_scheme_url": "/units/cold_war/cold_war_mock_c_mark_scheme.html",
       "paper_reference": "1HI0/P4 (Paper 2)",
       "total_marks": 32,
-      "time_minutes": 55
+      "time_minutes": 55,
+      "paper_pdf_url": "/pdfs/mocks/cold_war/cold_war_mock_c.pdf",
+      "model_answers_pdf_url": "/pdfs/mocks/cold_war/cold_war_mock_c_mark_scheme.pdf"
     },
     {
       "id": "cold_war_mock_radar",
@@ -116,7 +122,9 @@
       "mark_scheme_url": "/units/cold_war/cold_war_mock_radar_mark_scheme.html",
       "paper_reference": "1HI0/P4 (Paper 2)",
       "total_marks": 32,
-      "time_minutes": 55
+      "time_minutes": 55,
+      "paper_pdf_url": "/pdfs/mocks/cold_war/cold_war_mock_radar.pdf",
+      "model_answers_pdf_url": "/pdfs/mocks/cold_war/cold_war_mock_radar_mark_scheme.pdf"
     }
   ],
   "key_individuals": [

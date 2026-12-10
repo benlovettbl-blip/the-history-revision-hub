@@ -249,7 +249,6 @@ async function main() {
     ['public/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_1_markscheme.pdf', null],
     ['public/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_2_markscheme.pdf', null],
     ['public/pdfs/mocks/aqa_norman_england/aqa_norman_england_mock_3_markscheme.pdf', null],
-    ['public/pdfs/aqa_norman_england_mastery_pack_FULL.pdf', null],
     ['public/pdfs/aqa_norman_england_scheme_of_work.pdf', 14],
     ['public/pdfs/aqa_norman_england/aqa_norman_england_source_bibliography.pdf', null],
   ];

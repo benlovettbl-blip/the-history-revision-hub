@@ -37,8 +37,8 @@ export const MOCK_BANK_AQA_GERMANY = {
             "verdict": "4/4 marks — Two distinct points, each backed by precise historical knowledge."
           }
         },
-        "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1A Q4 (4m • 5 mins): identify two separate features and back each with concrete names, dates, or statistics."
       }
     ],
@@ -80,8 +80,8 @@ export const MOCK_BANK_AQA_GERMANY = {
             "verdict": "Level 4 (8/8) — Nuanced, complex analysis showing contrasting impacts across social groups and changing time periods."
           }
         },
-        "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1A Q5 (8m • 10 mins): explain two or more clear changes across contrasting social groups or phases of the period."
       }
     ],
@@ -116,8 +116,8 @@ export const MOCK_BANK_AQA_GERMANY = {
             "verdict": "4/4 marks — Two distinct points, each backed by precise historical knowledge."
           }
         },
-        "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1A Q4 (4m • 5 mins): identify two separate features and back each with concrete names, dates, or statistics."
       }
     ],
@@ -159,8 +159,8 @@ export const MOCK_BANK_AQA_GERMANY = {
             "verdict": "Level 4 (8/8) — Nuanced, complex analysis showing contrasting impacts across social groups and changing time periods."
           }
         },
-        "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1A Q5 (8m • 10 mins): explain two or more clear changes across contrasting social groups or phases of the period."
       }
     ],
@@ -195,8 +195,8 @@ export const MOCK_BANK_AQA_GERMANY = {
             "verdict": "4/4 marks — Two distinct points, each backed by precise historical knowledge."
           }
         },
-        "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1A Q4 (4m • 5 mins): identify two separate features and back each with concrete names, dates, or statistics."
       }
     ],
@@ -238,8 +238,8 @@ export const MOCK_BANK_AQA_GERMANY = {
             "verdict": "Level 4 (8/8) — Nuanced, complex analysis showing contrasting impacts across social groups and changing time periods."
           }
         },
-        "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1A Q5 (8m • 10 mins): explain two or more clear changes across contrasting social groups or phases of the period."
       }
     ],
@@ -274,8 +274,8 @@ export const MOCK_BANK_AQA_GERMANY = {
             "verdict": "4/4 marks — Two distinct points, each backed by precise historical knowledge."
           }
         },
-        "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1A Q4 (4m • 5 mins): identify two separate features and back each with concrete names, dates, or statistics."
       }
     ],
@@ -320,8 +320,8 @@ export const MOCK_BANK_AQA_GERMANY = {
             "verdict": "Level 4 (12/12) — Deep analysis of both printed bullets, explicit causal linkage, and decisive final verdict (0 SPaG)."
           }
         },
-        "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1A Q6 (12m • 15 mins • 0 SPaG): stick strictly to BOTH printed bullets—evaluate each in depth, show how they interacted, and give a decisive verdict."
       }
     ],
@@ -356,8 +356,8 @@ export const MOCK_BANK_AQA_GERMANY = {
             "verdict": "4/4 marks — Two distinct points, each backed by precise historical knowledge."
           }
         },
-        "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1A Q4 (4m • 5 mins): identify two separate features and back each with concrete names, dates, or statistics."
       }
     ],
@@ -399,8 +399,8 @@ export const MOCK_BANK_AQA_GERMANY = {
             "verdict": "Level 4 (8/8) — Nuanced, complex analysis showing contrasting impacts across social groups and changing time periods."
           }
         },
-        "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1A Q5 (8m • 10 mins): explain two or more clear changes across contrasting social groups or phases of the period."
       }
     ],
@@ -435,8 +435,8 @@ export const MOCK_BANK_AQA_GERMANY = {
             "verdict": "4/4 marks — Two distinct points, each backed by precise historical knowledge."
           }
         },
-        "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1A Q4 (4m • 5 mins): identify two separate features and back each with concrete names, dates, or statistics."
       }
     ],
@@ -478,8 +478,8 @@ export const MOCK_BANK_AQA_GERMANY = {
             "verdict": "Level 4 (8/8) — Nuanced, complex analysis showing contrasting impacts across social groups and changing time periods."
           }
         },
-        "pdfUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
-        "mockUrl": "/pdfs/aqa_germany_mastery_pack_FULL.pdf",
+        "pdfUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
+        "mockUrl": "/pdfs/mocks/aqa_germany/aqa_germany_mock_1_paper.pdf",
         "examiner_tip": "AQA Paper 1A Q5 (8m • 10 mins): explain two or more clear changes across contrasting social groups or phases of the period."
       }
     ]
