@@ -1543,6 +1543,13 @@ export function renderSoloBlitzIntoStage() {
     if (inp && window.innerWidth >= 768) {
       setTimeout(() => inp.focus(), 30);
     }
+  } else if (blitzState.tab === 'play' && blitzState.answeredCurrent && window.innerWidth <= 768) {
+    const nextBtn = stage.querySelector('.rfb-next-btn');
+    if (nextBtn) {
+      requestAnimationFrame(() => {
+        nextBtn.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+    }
   }
 }
 

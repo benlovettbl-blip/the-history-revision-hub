@@ -3148,13 +3148,13 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
               !isBlitz
                 ? `
               <button type="button" class="btn-speedrun-pause-top" onclick="window.toggleSpeedRunPause();" id="btn-speedrun-pause-top">
-                <i class="fa-solid fa-pause"></i> Pause (P)
+                <i class="fa-solid fa-pause"></i> Pause<span class="speedrun-kbd-label"> (P)</span>
               </button>
             `
                 : ''
             }
             <button type="button" class="btn-speedrun-close" onclick="window.stopDoNowSpeedRun();" title="Exit Rapid Fire (Esc)">
-              <i class="fa-solid fa-xmark"></i> Exit (Esc)
+              <i class="fa-solid fa-xmark"></i> Exit<span class="speedrun-kbd-label"> (Esc)</span>
             </button>
           </div>
         </div>
