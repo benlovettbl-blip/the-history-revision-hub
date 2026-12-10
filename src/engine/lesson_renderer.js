@@ -8108,8 +8108,9 @@ export function renderLesson(lesson) {
                         cleanHint = splitMatch[2];
                       }
                     }
+                    const spanFull = hints.length === 3 && hIdx === 2 ? ' grid-column: 1 / -1;' : '';
                     return `
-                      <div style="background: ${cfg.bg}; border: 1.5px solid ${cfg.border}; border-radius: 6px; padding: 10px 12px; display: flex; flex-direction: column; gap: 4px;">
+                      <div style="background: ${cfg.bg}; border: 1.5px solid ${cfg.border}; border-radius: 6px; padding: 10px 12px; display: flex; flex-direction: column; gap: 4px;${spanFull}">
                         <div style="display: flex; align-items: center; gap: 6px; font-weight: 800; font-size: 0.82rem; color: ${cfg.text}; text-transform: uppercase;">
                           <span style="background: ${cfg.text}; color: #ffffff; width: 18px; height: 18px; border-radius: 4px; display: inline-flex; align-items: center; justify-content: center; font-size: 0.72rem;">${cfg.letter}</span>
                           ${label}
@@ -8152,7 +8153,7 @@ export function renderLesson(lesson) {
               scaffoldingItemsHtml += `
                 <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 10px 14px;">
                   <strong style="display: block; font-size: 0.78rem; text-transform: uppercase; color: #1d4ed8; letter-spacing: 0.5px; margin-bottom: 6px;">
-                    <i class="fa-solid fa-pen-fancy" style="margin-right: 6px;"></i> Sentence Starters
+                    <i class="fa-solid fa-pen-fancy" style="margin-right: 6px;"></i> ${sentenceStarters.length === 1 ? 'Sentence Starter' : 'Sentence Starters'}
                   </strong>
                   <ul style="margin: 0; padding-left: 18px; font-size: 0.86rem; color: #1e40af; line-height: 1.55;">
                     ${sentenceStarters.map((s) => `<li style="margin-bottom: 4px;">${formatBold ? formatBold(s) : s}</li>`).join('')}
@@ -8162,7 +8163,7 @@ export function renderLesson(lesson) {
             }
 
             // 3. Analytical Connectives Bank (Tap to Cross Off)
-            if (essayConnectives.length > 0) {
+            if (essayConnectives.length > 0 && !(isKs2 && sentenceStarters.length > 0)) {
               scaffoldingItemsHtml += `
                 <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 10px 14px;">
                   <div style="font-size: 0.78rem; font-weight: 700; color: #0369a1; text-transform: uppercase; margin-bottom: 8px; display: flex; align-items: center; gap: 6px;">
@@ -8301,7 +8302,7 @@ export function renderLesson(lesson) {
 
             registerUnifiedExamQuestion(ks3TaskUid, {
               id: ks3TaskUid,
-              qCode: isKs2 ? `Mission ${tIdx + 1}` : `Task ${tIdx + 1}`,
+              qCode: `Task ${tIdx + 1}`,
               type: taskTitle,
               marks: 8,
               marksDisplay: isKs2 ? 'Historian Challenge' : badgeText.replace(/&bull;/g, '•'),
@@ -8495,7 +8496,7 @@ export function renderLesson(lesson) {
             ? `<span class="wb-mins-pill"><i class="fa-regular fa-clock"></i> ${resolvedMins}m</span>`
             : '';
           const originShort = isKs2
-            ? `Mission ${String(currentIndex + 1).padStart(2, '0')}${wbPageNum ? ` • p. ${wbPageNum}` : ''}`
+            ? `Enquiry ${currentIndex + 1}${wbPageNum ? ` • p. ${wbPageNum}` : ''}`
             : wbPageNum
               ? `Workbook • p. ${wbPageNum}`
               : 'Workbook';
