@@ -1583,26 +1583,20 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     return sBoard;
   }
 
-  // Scheduled automatic points freeze: midnight UK (GMT / UTC+0) at the end of 10 Dec 2026
-  const DEFAULT_POINTS_FREEZE_AT_MS = Date.parse('2026-12-11T00:00:00Z');
-
   function resolvePointsFreezeState(board) {
-    const mode = String(board?.pointsFreezeMode || 'scheduled').trim().toLowerCase();
-    const freezeAt =
-      Number(board?.pointsFreezeAt) > 0
-        ? Number(board.pointsFreezeAt)
-        : DEFAULT_POINTS_FREEZE_AT_MS;
+    const mode = String(board?.pointsFreezeMode || 'open').trim().toLowerCase();
+    const freezeAt = Number(board?.pointsFreezeAt) > 0 ? Number(board.pointsFreezeAt) : 0;
     if (mode === 'frozen') {
       return { isFrozen: true, freezeAt, mode: 'frozen' };
     }
-    if (mode === 'open') {
-      return { isFrozen: false, freezeAt: 0, mode: 'open' };
+    if (mode === 'scheduled' && freezeAt > 0) {
+      return {
+        isFrozen: Date.now() >= freezeAt,
+        freezeAt,
+        mode: 'scheduled',
+      };
     }
-    return {
-      isFrozen: Date.now() >= freezeAt,
-      freezeAt,
-      mode: 'scheduled',
-    };
+    return { isFrozen: false, freezeAt: 0, mode: 'open' };
   }
 
   async function creditSchoolRankingsBatch(credits = [], houseBonuses = []) {
@@ -5943,10 +5937,8 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         ...board,
         pointsFreezeMode: nextMode,
         pointsFreezeAt:
-          nextMode === 'scheduled'
-            ? requestedFreezeAt > 0
-              ? requestedFreezeAt
-              : DEFAULT_POINTS_FREEZE_AT_MS
+          nextMode === 'scheduled' && requestedFreezeAt > 0
+            ? requestedFreezeAt
             : nextMode === 'frozen'
               ? Date.now()
               : 0,

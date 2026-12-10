@@ -465,9 +465,7 @@ function buildHtml(targetUnitId = null) {
 <head>
   <meta charset="UTF-8">
   <title>${db.platform} — Master Archival Rights &amp; Provenance Register</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fonts/editorial-fonts.css">
   <style>
     :root {
       --ink: #0f172a;

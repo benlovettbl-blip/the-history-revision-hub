@@ -122,8 +122,8 @@ export function renderDashboard() {
             isLegacyPassport
               ? `Playing as <strong>${passportLabel}</strong> &mdash; your points are still banking safely! Swap to a new Historical Title whenever you’re ready (all points &amp; PIN carry straight across).`
               : hasPassportClaimed
-                ? `Playing as <strong>${passportLabel}</strong> &mdash; earn points via Quizzing, Rapid Blitz &amp; Siege Defense to hold <strong>#1</strong> by term end.`
-                : `Pick a Historical Callsign, earn points via <strong>Quizzing</strong>, <strong>Rapid Blitz</strong> &amp; <strong>Siege Defense</strong>, and hold <strong>#1</strong> to win a <strong>Large Chocolate Bar</strong>.`
+                ? `Playing as <strong>${passportLabel}</strong> &mdash; build revision mastery across Quizzing, Rapid Blitz &amp; Siege Defense.`
+                : `Pick an anonymous Historical Callsign and track revision mastery across <strong>Quizzing</strong>, <strong>Rapid Blitz</strong> &amp; <strong>Siege Defense</strong>.`
           }
         </p>
         <button type="button" class="hh-rail-challenge-cta" onclick="window.switchView ? window.switchView('rankings') : (window.openSchoolRankingsModal && window.openSchoolRankingsModal());">

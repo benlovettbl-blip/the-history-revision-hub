@@ -395,6 +395,17 @@ export function syncStaffUiState() {
   if (hwStudioHeaderBtn) {
     hwStudioHeaderBtn.style.display = staffVerified ? 'inline-flex' : 'none';
   }
+  const navSchoolControls = document.getElementById('nav-school-controls');
+  if (navSchoolControls) {
+    navSchoolControls.style.display = staffVerified ? 'flex' : 'none';
+  }
+  const navChess = document.getElementById('nav-chess');
+  if (navChess) {
+    navChess.style.display = staffVerified ? 'flex' : 'none';
+  }
+  if (typeof applySchoolBrandingAndNavGuards === 'function') {
+    applySchoolBrandingAndNavGuards();
+  }
   const staffAuthBtn = document.getElementById('btn-header-staff-auth');
   const staffAuthIcon = document.getElementById('btn-header-staff-auth-icon');
   const staffAuthLabel = document.getElementById('btn-header-staff-auth-label');

@@ -216,10 +216,9 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
     <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
-    <!-- Google Fonts & FontAwesome Icons -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Self-Hosted Fonts (Zero External Google Fonts Requests) & FontAwesome Icons -->
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+    <link rel="stylesheet" href="/fonts/app-fonts.css" />
     <script>
       // Early non-blocking Course Index & direct-URL Unit JSON prefetch (eliminates 20.7 MB cold boot stall)
       (function () {
@@ -247,18 +246,6 @@
         } catch (e) {}
       })();
     </script>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap"
-      rel="stylesheet"
-      media="print"
-      onload="this.media='all'"
-    />
-    <noscript>
-      <link
-        href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap"
-        rel="stylesheet"
-      />
-    </noscript>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
@@ -389,6 +376,7 @@
             <div
               class="nav-item"
               id="nav-school-rankings"
+              style="display: none"
               onclick="window.switchView && window.switchView('rankings')"
             >
               <i class="fa-solid fa-trophy" style="color: #fbbf24"></i>
@@ -483,6 +471,7 @@
             <div
               class="nav-item"
               id="nav-unit-school-rankings"
+              style="display: none"
               onclick="window.switchView && window.switchView('rankings')"
             >
               <i class="fa-solid fa-trophy" style="color: #fbbf24"></i>
@@ -546,7 +535,7 @@
                   class="nav-item"
                   id="nav-school-controls"
                   onclick="window.openSchoolControlsModal && window.openSchoolControlsModal()"
-                  style="opacity: 0.92"
+                  style="display: none; opacity: 0.92"
                 >
                   <i class="fa-solid fa-sliders" style="color: #34d399"></i>
                   <span>School Controls</span>
@@ -574,7 +563,7 @@
                   class="nav-item"
                   id="nav-chess"
                   onclick="window.switchView('chess')"
-                  style="opacity: 0.92"
+                  style="display: none; opacity: 0.92"
                 >
                   <i class="fa-solid fa-chess-knight" style="color: #a78bfa"></i>
                   <span>Chess Club</span>
@@ -814,27 +803,28 @@
               <span class="btn-text">Typing ON</span>
             </button>
 
-            <!-- Persistent Pupil Handle, Points & Streak Pill (Live on Desktop & Mobile) -->
+            <!-- Persistent Pupil Handle, Points & Streak Pill (Hidden on Public Portal; Staff/School Opt-In Only) -->
             <button
               type="button"
               id="btn-header-pupil-pill"
               class="header-tool-btn hh-header-pupil-pill"
+              style="display: none"
               onclick="window.openSchoolRankingsPage ? window.openSchoolRankingsPage({ openPassport: true }) : (window.switchView && window.switchView('rankings'))"
-              title="School Rankings &amp; Pupil Handle — Log in or view your live points &amp; streak"
-              aria-label="Log In — School Rankings and Pupil Handle"
+              title="School Rankings &amp; Anonymous Callsign"
+              aria-label="School Rankings and Anonymous Callsign"
             >
               <span class="hh-hp-icon" aria-hidden="true">🏆</span>
-              <span class="hh-hp-text" id="hh-header-pupil-pill-text">Log In</span>
+              <span class="hh-hp-text" id="hh-header-pupil-pill-text">Rankings</span>
             </button>
 
-            <!-- Live Classroom Room Code Quick-Join (Zero Logins, 100% Callsign-Safe) -->
+            <!-- Live Classroom Room Code Quick-Join (Zero Logins, Ephemeral Room Code Only) -->
             <button
               type="button"
               id="btn-join-live-code"
               class="header-tool-btn"
               onclick="window.openLiveWarRoomJoin && window.openLiveWarRoomJoin()"
-              title="Join your teacher's Live Classroom Code (e.g. SENLAC-42)"
-              aria-label="Join Live Classroom Code"
+              title="Join a teacher's live classroom activity (no account or personal data required)"
+              aria-label="Join a live classroom activity (no account required)"
               style="border-color: rgba(2, 132, 199, 0.4); color: #0284c7;"
             >
               <i class="fa-solid fa-tower-broadcast"></i>
@@ -913,16 +903,21 @@
           <!-- Dashboard / Quiz / Booklets render here -->
         </div>
 
-        <!-- Global Independent Publisher & Non-Endorsement Notice -->
+        <!-- Global Independent Publisher, Legal & Non-Endorsement Notice -->
         <footer class="app-global-footer no-print" id="app-global-footer" style="padding: 32px 20px 64px; text-align: center; font-size: 0.75rem; color: var(--text-muted, #64748b); line-height: 1.6; border-top: 1px solid var(--border-glass, rgba(226, 232, 240, 0.2)); margin-top: 48px;">
           <div style="max-width: 850px; margin: 0 auto; display: flex; flex-direction: column; gap: 8px;">
-            <div style="font-weight: 600; color: var(--text-main, #334155); letter-spacing: 0.3px;">
-              The History Revision Hub &bull; Independent Curriculum &amp; Study Portal &bull;
+            <div style="font-weight: 600; color: var(--text-main, #334155); letter-spacing: 0.3px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 10px;">
+              <span>The History Revision Hub &bull; Free Independent Study Portal</span>
+              <span aria-hidden="true">&bull;</span>
+              <a href="/privacy.html" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">Privacy &amp; Cookies</a>
+              <span aria-hidden="true">&bull;</span>
+              <a href="/terms.html" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">Terms of Use</a>
+              <span aria-hidden="true">&bull;</span>
+              <a href="/master_rights_register.html" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">Copyright &amp; Sources</a>
+              <span aria-hidden="true">&bull;</span>
               <a href="mailto:contact@historyrevisionhub.co.uk" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">contact@historyrevisionhub.co.uk</a>
-              &bull;
+              <span aria-hidden="true">&bull;</span>
               <a href="https://the-english-revision-hub.pages.dev" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">English Revision Hub</a>
-              &bull;
-              <a href="#" id="footer-school-code-link" onclick="event.preventDefault(); window.openSchoolCodeModal && window.openSchoolCodeModal();" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">School Code</a>
               <span class="staff-only-footer-link">
                 &bull;
                 <a href="https://www.youtube.com/@TheHistoryRevisionHub" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">
@@ -931,7 +926,7 @@
               </span>
             </div>
             <div style="font-size: 0.72rem; opacity: 0.85;">
-              Pearson Edexcel, AQA, and OCR (Oxford Cambridge and RSA) are registered trademarks of their respective awarding organisations. The History Revision Hub is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited, AQA, or OCR. All practice questions, model answers, mark-scheme ladders, and examiner-style commentaries on this platform are original works authored by The History Revision Hub.
+              Zero student accounts &bull; Zero advertising or analytics cookies &bull; Progress stored locally on your device. Pearson Edexcel, AQA, and OCR (Oxford Cambridge and RSA) are registered trademarks of their respective awarding organisations. The History Revision Hub is an independent educational resource and is not affiliated with, endorsed by, or approved by Pearson Education Limited, AQA, or OCR.
             </div>
           </div>
         </footer>

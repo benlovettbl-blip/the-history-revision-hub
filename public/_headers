@@ -11,6 +11,7 @@
 
 /schools*
   Cache-Control: no-cache, must-revalidate, max-age=0
+  X-Robots-Tag: noindex, nofollow
 
 /research-labs*
   Cache-Control: no-cache, must-revalidate, max-age=0
@@ -204,4 +205,7 @@
   Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
 
 /assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/fonts/*
   Cache-Control: public, max-age=31536000, immutable

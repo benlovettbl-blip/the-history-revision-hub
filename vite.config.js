@@ -164,13 +164,14 @@ function seoCoursePagesPlugin() {
           <section class="seo-prerender-directory" style="max-width: 920px; margin: 24px auto; padding: 20px;">
             <h1 style="font-size: 1.6rem; margin-bottom: 8px;">The History Revision Hub — UK KS2, KS3 &amp; GCSE History (Edexcel, AQA &amp; OCR)</h1>
             <p style="margin-bottom: 18px; line-height: 1.6;">Interactive History lessons, archival primary sources, studio audio read-alouds, retrieval quizzes, and printable classroom Textbooks, Pupil Workbooks, and Knowledge Retrieval Companions across Key Stage 2, Key Stage 3, and GCSE History (Pearson Edexcel, AQA, and OCR).</p>
-            <nav aria-label="Interactive History Studios &amp; Schools" style="margin-bottom: 18px; line-height: 1.8;">
+            <nav aria-label="Interactive History Studios" style="margin-bottom: 18px; line-height: 1.8;">
               <a href="/research-labs/" style="font-weight: 700; margin-right: 12px;">History Research Labs</a>
               <a href="/research-labs/evidence-audit/" style="margin-right: 12px;">Evidence Audit</a>
               <a href="/research-labs/cross-archive/" style="margin-right: 12px;">Cross-Archive Explorer</a>
               <a href="/research-labs/historians-cut/" style="margin-right: 12px;">The Historian’s Cut</a>
               <a href="/escape-rooms/" style="font-weight: 700; margin-right: 12px;">History Escape Rooms</a>
-              <a href="/schools/" style="font-weight: 700;">For UK Schools &amp; History Departments</a>
+              <a href="/privacy.html" style="margin-right: 12px;">Privacy &amp; Cookies</a>
+              <a href="/terms.html">Terms of Use</a>
             </nav>
             <nav aria-label="History Courses Directory">
               <ul style="line-height: 1.8; padding-left: 20px;">
@@ -481,7 +482,8 @@ function seoCoursePagesPlugin() {
               ${prevLessonLink}
               ${nextLessonLink}
               <a href="/${escapeHtml(route.slug)}/" style="font-weight: 700; margin-right: 14px;">Course Overview</a>
-              <a href="/schools/">For UK Schools &amp; Teachers</a>
+              <a href="/" style="margin-right: 14px;">All Courses</a>
+              <a href="/privacy.html">Privacy &amp; Cookies</a>
             </nav>
           </article>`;
 
@@ -614,7 +616,8 @@ function seoCoursePagesPlugin() {
             <nav aria-label="Reading Navigation" style="font-size: 0.88rem; line-height: 1.8; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
               ${pairedLessonSlug ? `<a href="/${escapeHtml(route.slug)}/${escapeHtml(pairedLessonSlug)}/" style="font-weight: 700; margin-right: 14px;">&larr; Paired Enquiry Lesson</a>` : ''}
               <a href="/${escapeHtml(route.slug)}/" style="margin-right: 14px;">Course Overview</a>
-              <a href="/schools/">For UK Schools &amp; Teachers</a>
+              <a href="/" style="margin-right: 14px;">All Courses</a>
+              <a href="/privacy.html">Privacy &amp; Cookies</a>
             </nav>
           </article>`;
 
@@ -667,97 +670,25 @@ function seoCoursePagesPlugin() {
         });
       }
 
-      // 3. Generate dedicated static SEO page for /schools/ (For Schools & History Departments)
-      const schoolsCanonical = `${SITE_ORIGIN}/${SCHOOLS_SEO_PAGE.slug}/`;
-      const schoolsSchema = {
-        '@context': 'https://schema.org',
-        '@graph': [
-          {
-            '@type': 'BreadcrumbList',
-            itemListElement: [
-              { '@type': 'ListItem', position: 1, name: 'The History Revision Hub', item: `${SITE_ORIGIN}/` },
-              { '@type': 'ListItem', position: 2, name: SCHOOLS_SEO_PAGE.heading, item: schoolsCanonical },
-            ],
-          },
-          {
-            '@type': 'WebPage',
-            name: SCHOOLS_SEO_PAGE.seoTitle,
-            description: SCHOOLS_SEO_PAGE.metaDescription,
-            url: schoolsCanonical,
-            inLanguage: 'en-GB',
-            about: {
-              '@type': 'EducationalOrganization',
-              name: 'The History Revision Hub',
-              url: `${SITE_ORIGIN}/`,
-              email: 'contact@historyrevisionhub.co.uk',
-            },
-          },
-        ],
-      };
-      const gcseRoutesCount = SEO_UNIT_ROUTES.filter((r) => r.keyStage.includes('GCSE')).length;
-      const edexcelCount = SEO_UNIT_ROUTES.filter(
-        (r) => r.keyStage.includes('GCSE') && r.examBoard.includes('Edexcel'),
-      ).length;
-      const aqaCount = SEO_UNIT_ROUTES.filter(
-        (r) => r.keyStage.includes('GCSE') && r.examBoard.includes('AQA'),
-      ).length;
-      const ocrCount = SEO_UNIT_ROUTES.filter(
-        (r) => r.keyStage.includes('GCSE') && r.examBoard.includes('OCR'),
-      ).length;
-      const ks3RoutesCount = SEO_UNIT_ROUTES.filter((r) => r.keyStage === 'Key Stage 3').length;
-      const ks2RoutesCount = SEO_UNIT_ROUTES.filter((r) => r.keyStage === 'Key Stage 2').length;
-      const totalRoutesCount = SEO_UNIT_ROUTES.length;
-      const schoolsBodyHtml = `
-          <article class="seo-schools-prerender" style="max-width: 960px; margin: 24px auto; padding: 20px;">
-            <h1 style="font-size: 1.8rem; margin-bottom: 12px;">${escapeHtml(SCHOOLS_SEO_PAGE.heading)}</h1>
-            <p style="line-height: 1.65; margin-bottom: 16px;">${escapeHtml(SCHOOLS_SEO_PAGE.metaDescription)}</p>
-            <h2 style="font-size: 1.2rem; margin-bottom: 8px;">Zero Student Logins &bull; Print-Room Saddle-Stitch Booklets &bull; Studio Audio</h2>
-            <ul style="line-height: 1.75; padding-left: 22px; margin-bottom: 20px;">
-              <li><strong>Zero Student Accounts or Personal Data:</strong> Share lesson, audio, and quiz links directly into Google Classroom or Microsoft Teams with zero GDPR Data Processing Agreement delays.</li>
-              <li><strong>Four Classroom Publications Per Course:</strong> Master Classroom Textbooks, Double-Page Pupil Workbooks (with Teacher Mark Schemes &amp; WAGOLLs), Knowledge Retrieval Companions, and Mastery Exam Packs.</li>
-              <li><strong>${totalRoutesCount} Complete Courses:</strong> ${gcseRoutesCount} GCSE (9–1) units (${edexcelCount} Pearson Edexcel 1HI0, ${aqaCount} AQA 8145, and ${ocrCount} OCR Ancient History J198), ${ks3RoutesCount} Key Stage 3 National Curriculum units, and ${ks2RoutesCount} Key Stage 2 Primary History units.</li>
-            </ul>
-            <p style="margin-bottom: 20px;">Department enquiries: <a href="mailto:contact@historyrevisionhub.co.uk"><strong>contact@historyrevisionhub.co.uk</strong></a></p>
-            <nav aria-label="All History Courses" style="font-size: 0.88rem; line-height: 1.8; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
-              <a href="/" style="font-weight: 700; margin-right: 14px;">&larr; All Courses Home</a>
-              <a href="/research-labs/" style="font-weight: 700; margin-right: 14px;">History Research Labs</a>
-              <a href="/escape-rooms/" style="font-weight: 700; margin-right: 14px;">History Escape Rooms</a>
-              ${SEO_UNIT_ROUTES.map((r) => `<a href="/${escapeHtml(r.slug)}/" style="margin-right: 12px;">${escapeHtml(r.heading)}</a>`).join('\n              ')}
-            </nav>
-          </article>`;
-      const schoolsHtml = baseHtml
-        .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(SCHOOLS_SEO_PAGE.seoTitle)}</title>`)
-        .replace(
-          /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/,
-          `<meta name="description" content="${escapeHtml(SCHOOLS_SEO_PAGE.metaDescription)}" />`,
-        )
-        .replace(
-          /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/,
-          `<link rel="canonical" href="${escapeHtml(schoolsCanonical)}" />`,
-        )
-        .replace(
-          /<meta\s+property="og:title"\s+content="[^"]*"\s*\/?>/,
-          `<meta property="og:title" content="${escapeHtml(SCHOOLS_SEO_PAGE.seoTitle)}" />`,
-        )
-        .replace(
-          /<meta\s+property="og:description"\s+content="[^"]*"\s*\/?>/,
-          `<meta property="og:description" content="${escapeHtml(SCHOOLS_SEO_PAGE.metaDescription)}" />`,
-        )
-        .replace(
-          /<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>/,
-          `<meta property="og:url" content="${escapeHtml(schoolsCanonical)}" />`,
-        )
-        .replace(
-          '</head>',
-          `    <script type="application/ld+json">${JSON.stringify(schoolsSchema)}</script>\n  </head>`,
-        )
-        .replace(
-          /<div class="content-container" id="main-content">[\s\S]*?<\/div>/,
-          `<div class="content-container" id="main-content">${schoolsBodyHtml}\n        </div>`,
-        );
+      // 3. Generate clean noindex redirect at /schools/ while commercial licensing page is paused
+      const schoolsRedirectHtml = `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta http-equiv="refresh" content="0; url=/" />
+    <link rel="canonical" href="${SITE_ORIGIN}/" />
+    <title>The History Revision Hub</title>
+  </head>
+  <body>
+    <p>Redirecting to <a href="/">The History Revision Hub</a>&hellip;</p>
+    <script>window.location.replace('/');</script>
+  </body>
+</html>
+`;
       const schoolsOutDir = path.join(distDir, SCHOOLS_SEO_PAGE.slug);
       fs.mkdirSync(schoolsOutDir, { recursive: true });
-      fs.writeFileSync(path.join(schoolsOutDir, 'index.html'), schoolsHtml, 'utf8');
+      fs.writeFileSync(path.join(schoolsOutDir, 'index.html'), schoolsRedirectHtml, 'utf8');
 
       // 3b. Generate dedicated static SEO gallery page for /escape-rooms/ + 10 individual topic-searchable mission pages
       const escapeGalleryCanonical = `${SITE_ORIGIN}/${ESCAPE_ROOMS_GALLERY_SEO.slug}/`;
@@ -803,7 +734,7 @@ function seoCoursePagesPlugin() {
             <nav aria-label="Related Navigation" style="font-size: 0.88rem; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
               <a href="/" style="font-weight: 700; margin-right: 14px;">&larr; All Courses Home</a>
               <a href="/research-labs/" style="font-weight: 700; margin-right: 14px;">History Research Labs</a>
-              <a href="/schools/" style="font-weight: 700;">For UK Schools &amp; History Departments</a>
+              <a href="/privacy.html">Privacy &amp; Cookies</a>
             </nav>
           </article>`;
       const escapeGalleryHtml = baseHtml
@@ -976,7 +907,7 @@ function seoCoursePagesPlugin() {
             <nav aria-label="Related Navigation" style="font-size: 0.88rem; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
               <a href="/" style="font-weight: 700; margin-right: 14px;">&larr; All Courses Home</a>
               <a href="/escape-rooms/" style="font-weight: 700; margin-right: 14px;">History Escape Rooms</a>
-              <a href="/schools/" style="font-weight: 700;">For UK Schools &amp; History Departments</a>
+              <a href="/privacy.html">Privacy &amp; Cookies</a>
             </nav>
           </article>`;
       const researchLabsHubHtml = baseHtml
@@ -1073,7 +1004,7 @@ function seoCoursePagesPlugin() {
             <nav aria-label="Research Labs Navigation" style="font-size: 0.88rem; line-height: 1.8; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
               <a href="/research-labs/" style="font-weight: 700; margin-right: 14px;">&larr; All History Research Labs</a>
               ${otherLabsNav}
-              <a href="/schools/" style="font-weight: 700;">For UK Schools &amp; History Departments</a>
+              <a href="/privacy.html">Privacy &amp; Cookies</a>
             </nav>
           </article>`;
         const labHtml = baseHtml
@@ -1112,11 +1043,12 @@ function seoCoursePagesPlugin() {
         researchLabSitemapUrls.push(labCanonical);
       }
 
-      // 4. Auto-generate dist/sitemap.xml directly from SEO_UNIT_ROUTES + /schools/ + /research-labs/ + /escape-rooms/ (Zero Drift)
+      // 4. Auto-generate dist/sitemap.xml directly from SEO_UNIT_ROUTES + /research-labs/ + /escape-rooms/ (Zero Drift)
       const buildDateIso = new Date().toISOString().slice(0, 10);
       const sitemapEntries = [
         `  <url>\n    <loc>${SITE_ORIGIN}/</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>`,
-        `  <url>\n    <loc>${schoolsCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${SCHOOLS_SEO_PAGE.priority}</priority>\n  </url>`,
+        `  <url>\n    <loc>${SITE_ORIGIN}/privacy.html</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>`,
+        `  <url>\n    <loc>${SITE_ORIGIN}/terms.html</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>`,
         ...researchLabSitemapUrls.map(
           (u, idx) =>
             `  <url>\n    <loc>${escapeHtml(u)}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${idx === 0 ? RESEARCH_LABS_HUB_SEO.priority : '0.88'}</priority>\n  </url>`,

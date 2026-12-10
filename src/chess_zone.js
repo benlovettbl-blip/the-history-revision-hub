@@ -4083,11 +4083,11 @@ function renderQuickDeskTab(players = []) {
             <form id="quickdesk-reg-form" onsubmit="window.handleQuickDeskRegister(event)">
               <div style="margin-bottom: 14px;">
                 <label style="display: block; font-size: 0.78rem; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 5px;">
-                  Pupil Name:
+                  Anonymous Callsign:
                 </label>
-                <input type="text" id="quickdesk-reg-name" required placeholder="e.g. Oliver M. or Emily T." style="width: 100%; box-sizing: border-box; padding: 10px 12px; border-radius: 6px; border: 1.5px solid #cbd5e1; font-size: 0.95rem; font-weight: 600; color: #0f172a;" autocomplete="off">
+                <input type="text" id="quickdesk-reg-name" required placeholder="e.g. The Tudor Spymaster" style="width: 100%; box-sizing: border-box; padding: 10px 12px; border-radius: 6px; border: 1.5px solid #cbd5e1; font-size: 0.95rem; font-weight: 600; color: #0f172a;" autocomplete="off">
                 <div style="font-size: 0.72rem; color: #64748b; margin-top: 4px;">
-                  🔒 Auto-sanitises full surnames to <strong>First Name + Last Initial</strong> for student privacy.
+                  🔒 Privacy by design: use an <strong>Anonymous Historical Callsign</strong> (never enter real pupil names).
                 </div>
               </div>
 
@@ -4313,11 +4313,11 @@ function renderSignInTab(players = []) {
 
           <form id="chess-self-reg-form" onsubmit="event.preventDefault(); window.handleSelfRegister(event); return false;">
             <div style="margin-bottom: 12px;">
-              <label for="reg-name" style="display: block; font-size: 0.8rem; font-weight: 700; color: #334155; margin-bottom: 5px;">Pupil Full Name:</label>
-              <input type="text" id="reg-name" required placeholder="e.g. Leo B. or Emily T." style="width: 100%; box-sizing: border-box; padding: 10px 12px; border-radius: 8px; border: 1.5px solid #cbd5e1; font-size: 0.95rem; font-family: inherit; outline: none; transition: border-color 0.2s;" onfocus="this.style.borderColor='#10b981'" onblur="this.style.borderColor='#cbd5e1'; if(this.value && window.sanitizePupilName) this.value = window.sanitizePupilName(this.value);">
+              <label for="reg-name" style="display: block; font-size: 0.8rem; font-weight: 700; color: #334155; margin-bottom: 5px;">Anonymous Historical Callsign:</label>
+              <input type="text" id="reg-name" required placeholder="e.g. The Tudor Spymaster" style="width: 100%; box-sizing: border-box; padding: 10px 12px; border-radius: 8px; border: 1.5px solid #cbd5e1; font-size: 0.95rem; font-family: inherit; outline: none; transition: border-color 0.2s;" onfocus="this.style.borderColor='#10b981'" onblur="this.style.borderColor='#cbd5e1'; if(this.value && window.sanitizePupilName) this.value = window.sanitizePupilName(this.value);">
               <div style="font-size: 0.74rem; color: #64748b; margin-top: 5px; display: flex; align-items: center; gap: 5px; line-height: 1.3;">
                 <i class="fa-solid fa-shield-halved" style="color: #6366f1;"></i>
-                <span><strong>Pupil Privacy:</strong> Use first name (e.g. <em>Leo</em> or <em>Leo B.</em>). Full surnames are auto-sanitised.</span>
+                <span><strong>Pupil Privacy:</strong> Strictly use an anonymous Historical Callsign — never enter real pupil names.</span>
               </div>
             </div>
 

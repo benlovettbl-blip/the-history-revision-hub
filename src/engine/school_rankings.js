@@ -39,26 +39,20 @@ const PASSPORT_STORAGE_KEY = 'hh_pupil_passport_v1';
 const LEGACY_SIEGE_PROFILE_KEY = 'hh_siege_pupil_profile_v2';
 const LOCAL_SCHOOL_BOARD_KEY = 'hh_school_rankings_v1';
 
-// Scheduled automatic points freeze: midnight UK (GMT / UTC+0) at the end of 10 Dec 2026
-export const DEFAULT_POINTS_FREEZE_AT_MS = Date.parse('2026-12-11T00:00:00Z');
-
 export function resolveClientPointsFreezeState(board) {
-  const mode = String(board?.pointsFreezeMode || 'scheduled').trim().toLowerCase();
-  const freezeAt =
-    Number(board?.pointsFreezeAt) > 0
-      ? Number(board.pointsFreezeAt)
-      : DEFAULT_POINTS_FREEZE_AT_MS;
+  const mode = String(board?.pointsFreezeMode || 'open').trim().toLowerCase();
+  const freezeAt = Number(board?.pointsFreezeAt) > 0 ? Number(board.pointsFreezeAt) : 0;
   if (mode === 'frozen' || board?.pointsFrozen === true) {
-    return { isFrozen: true, freezeAt, mode: mode === 'scheduled' ? 'scheduled' : 'frozen' };
+    return { isFrozen: true, freezeAt, mode: 'frozen' };
   }
-  if (mode === 'open') {
-    return { isFrozen: false, freezeAt: 0, mode: 'open' };
+  if (mode === 'scheduled' && freezeAt > 0) {
+    return {
+      isFrozen: Date.now() >= freezeAt,
+      freezeAt,
+      mode: 'scheduled',
+    };
   }
-  return {
-    isFrozen: Date.now() >= freezeAt,
-    freezeAt,
-    mode: 'scheduled',
-  };
+  return { isFrozen: false, freezeAt: 0, mode: 'open' };
 }
 
 export function isPointsCurrentlyFrozen(board = null) {
@@ -1545,28 +1539,6 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = false
   `;
 }
 
-function buildPointsFreezeBannerHtml(board) {
-  const freeze = resolveClientPointsFreezeState(board);
-  if (freeze.mode === 'open') return '';
-  if (freeze.isFrozen) {
-    return `
-      <div class="wsr-freeze-banner is-frozen" role="status" style="margin-top:12px;padding:10px 14px;border-radius:12px;background:rgba(245,158,11,0.16);border:1px solid rgba(251,191,36,0.45);color:#fef3c7;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:0.9rem;">
-        <span><strong>🔒 Final Standings Frozen (00:00)</strong> — Competition points are locked so final winners can be verified. You can still revise and practise as normal.</span>
-      </div>
-    `;
-  }
-  const msLeft = Math.max(0, freeze.freezeAt - Date.now());
-  const hrsLeft = Math.floor(msLeft / (60 * 60 * 1000));
-  const minsLeft = Math.floor((msLeft % (60 * 60 * 1000)) / (60 * 1000));
-  const timeText = hrsLeft > 0 ? `${hrsLeft}h ${minsLeft}m left` : `${Math.max(1, minsLeft)}m left`;
-  return `
-    <div class="wsr-freeze-banner is-countdown" role="status" style="margin-top:12px;padding:10px 14px;border-radius:12px;background:rgba(16,185,129,0.14);border:1px solid rgba(52,211,153,0.4);color:#d1fae5;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:0.9rem;">
-      <span><strong>🍫 Chocolate Bar Race closes at midnight tonight (00:00)</strong> — all points freeze automatically at midnight.</span>
-      <span style="font-weight:700;white-space:nowrap;">⏳ ${timeText}</span>
-    </div>
-  `;
-}
-
 function buildHouseCupHtml() {
   return '';
 }
@@ -1755,7 +1727,7 @@ function buildHeroHeaderHtml(board, passport, isKs2, staffOn, eligibleEntries) {
           </div>
           <div class="wsr-hero-heading-text">
             <div class="wsr-hero-eyebrow">
-              <span class="wsr-race-pill" title="Hold 1st place on the last day of half-term to win the Large Chocolate Bar!">🍫 Half-Term Race</span>
+              <span class="wsr-race-pill" title="Academic revision mastery standings using anonymous historical callsigns">🏆 Academic Mastery Board</span>
               <span class="wsr-topbar-yr">${escapeHtml(board.academicYear || computeClientAcademicYear())} &bull; ${isKs2 ? 'Y3–6' : 'Y6–11'}</span>
             </div>
             <h1>Hall of Fame</h1>
@@ -1778,8 +1750,6 @@ function buildHeroHeaderHtml(board, passport, isKs2, staffOn, eligibleEntries) {
       </div>
 
       ${staffDrawerHtml}
-
-      ${buildPointsFreezeBannerHtml(board)}
 
       <div class="wsr-hero-quest" aria-label="Whole-School Academic Year Revision Milestone">
         <div class="wsr-quest-top">
@@ -2958,7 +2928,7 @@ function renderSchoolRankingsPageDOM() {
 
       <details class="wsr-guide-box">
         <summary class="wsr-guide-summary">
-          <span><i class="fa-solid fa-circle-question wsr-guide-icon"></i> How Half-Term Prizes &amp; Points Work</span>
+          <span><i class="fa-solid fa-circle-question wsr-guide-icon"></i> How Revision Points &amp; Callsigns Work</span>
           <span class="wsr-guide-toggle" aria-hidden="true">
             <span class="wsr-guide-toggle-closed">Expand ▾</span>
             <span class="wsr-guide-toggle-open">Hide ▴</span>
@@ -2966,8 +2936,8 @@ function renderSchoolRankingsPageDOM() {
         </summary>
         <div class="wsr-guide-grid">
           <div class="wsr-guide-item">
-            <strong>Half-Term Chocolate Bar Race</strong>
-            Hold <strong>1st Place</strong> on Academic Overall on the last day of half-term to win <del style="opacity:0.65;">a Healthy Bunch of Broccoli 🥦</del> the <strong>Large Chocolate Bar</strong>! Tap any Callsign to read their story and hear Studio Historian audio.
+            <strong>Anonymous Historical Callsigns</strong>
+            Pick a preset historical title to track revision mastery with zero real names or email addresses. Tap any Callsign to read their historical profile and hear Studio Historian audio.
           </div>
           <div class="wsr-guide-item">
             <strong>Academic Overall vs Chess Club</strong>
@@ -3059,7 +3029,7 @@ function renderWholeSchoolModalDOM() {
       <div class="wsr-header">
         <div class="wsr-title-wrap">
           <h2>Hall of Fame &amp; Rankings</h2>
-          <p>Hold <strong>1st Place</strong> on Academic Overall on the last day of half-term to win the <strong>Large Chocolate Bar</strong> (${isKs2 ? 'Years 3–6' : 'Years 6–11'})</p>
+          <p>Track academic revision mastery across Quizzing, Rapid Blitz &amp; Siege Defense (${isKs2 ? 'Years 3–6' : 'Years 6–11'})</p>
         </div>
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
           <button type="button" class="wsr-action-btn primary" onclick="window.wsrOpenFullPageFromModal();">

@@ -258,24 +258,18 @@ async function runSuite() {
       await page.close();
     }
 
-    // 5. Direct /schools/ Route
+    // 5. Direct /schools/ Redirect + Legal Pages (/privacy.html & /terms.html)
     {
       const { page, pageErrors, failedLocal } = await createMonitoredPage({ width: 1280, height: 800 });
-      await page.goto(`${origin}/schools/`, { waitUntil: 'networkidle2', timeout: 30000 });
-      await page.waitForFunction(
-        () => (document.body.innerText || '').includes('52'),
-        { timeout: 15000 },
-      );
+      await page.goto(`${origin}/privacy.html`, { waitUntil: 'networkidle2', timeout: 30000 });
+      const privacyOk = await page.evaluate(() => (document.body.innerText || '').includes('UK GDPR'));
+      await page.goto(`${origin}/terms.html`, { waitUntil: 'networkidle2', timeout: 30000 });
+      const termsOk = await page.evaluate(() => (document.body.innerText || '').includes('Terms of Use'));
 
-      const schoolsCheck = await page.evaluate(() => ({
-        textLen: (document.body.innerText || '').length,
-        mentions52: (document.body.innerText || '').includes('52'),
-      }));
-
-      if (pageErrors.length) fail('Direct /schools/ Route', `Uncaught JS errors: ${pageErrors.join(' | ')}`);
-      else if (failedLocal.length) fail('Direct /schools/ Route', `Failed local assets: ${failedLocal.slice(0, 5).join(', ')}`);
-      else if (!schoolsCheck.mentions52) fail('Direct /schools/ Route', 'Expected 52-course count on /schools/');
-      else pass('Direct /schools/ Route', '52-course showcase rendered cleanly, 0 errors');
+      if (pageErrors.length) fail('Legal Pages (/privacy.html & /terms.html)', `Uncaught JS errors: ${pageErrors.join(' | ')}`);
+      else if (failedLocal.length) fail('Legal Pages (/privacy.html & /terms.html)', `Failed local assets: ${failedLocal.slice(0, 5).join(', ')}`);
+      else if (!privacyOk || !termsOk) fail('Legal Pages (/privacy.html & /terms.html)', 'Expected UK GDPR & Terms of Use content');
+      else pass('Legal Pages (/privacy.html & /terms.html)', 'Privacy & Terms rendered cleanly, 0 errors');
       await page.close();
     }
   } finally {

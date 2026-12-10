@@ -28,6 +28,7 @@ import {
   upsertLocalSchoolMirror,
   loadUnifiedPupilPassport,
 } from './school_rankings.js';
+import { isRankingsBannerEnabledForSchool } from './school_config.js';
 import { getUnitRelicCollection, isMuseumExcludedUnit } from '../data/unit_relics.js';
 import {
   recordUnitRetrievalProgress,
@@ -1116,17 +1117,11 @@ function renderLeaderboardSectionHTML(allowBackBtn = false) {
       `
           : ''
       }
-      <div class="rfb-prize-banner">
-        <span class="rfb-prize-choc">🍫</span>
-        <div>
-          <strong style="color:#fde68a;">END-OF-TERM SEASON PRIZE:</strong> Highest score holding <strong>#1 on the Season Rankings on the last day of term</strong> wins <del style="opacity: 0.65; text-decoration-thickness: 1.5px;">a Healthy Bunch of Broccoli 🥦</del> a <strong>Large Chocolate Bar</strong> from their teacher (keep your 4-digit Claim PIN to claim!).
-        </div>
-      </div>
       <div class="rfb-filter-bar">
         <div class="rfb-pill-row">
           <button type="button" class="rfb-filter-pill ${timeframe === 'weekly' ? 'active' : ''}" onclick="window.rfbSetLbTimeframe('weekly');">🔥 This Week</button>
           <button type="button" class="rfb-filter-pill ${timeframe === 'season' ? 'active' : ''}" onclick="window.rfbSetLbTimeframe('season');">🏆 All-Time Season</button>
-          <button type="button" class="rfb-filter-pill" style="border-color:#fbbf24;color:#fde68a;" onclick="window.openSchoolRankingsModal && window.openSchoolRankingsModal();">🌍 Whole-School Board</button>
+          ${isRankingsBannerEnabledForSchool() ? `<button type="button" class="rfb-filter-pill" style="border-color:#fbbf24;color:#fde68a;" onclick="window.openSchoolRankingsModal && window.openSchoolRankingsModal();">🌍 Whole-School Board</button>` : ''}
         </div>
         <div class="rfb-pill-row">
           ${yearTabs
@@ -1328,8 +1323,8 @@ function renderEndSummaryHTML() {
         </div>
       </div>
 
-      ${submitBlockHtml}
-      ${renderLeaderboardSectionHTML(false)}
+      ${isRankingsBannerEnabledForSchool() ? submitBlockHtml : ''}
+      ${isRankingsBannerEnabledForSchool() ? renderLeaderboardSectionHTML(false) : ''}
     </div>
   `;
 }
@@ -1483,7 +1478,7 @@ function renderActiveCardHTML() {
         ${
           ansState
             ? `<button type="button" class="rfb-next-btn ${ansState.isCorrect ? '' : 'after-wrong'}" onclick="window.rfbAdvanceCard();">
-                <span>${blitzState.cursor >= blitzState.queue.length - 1 && ansState.isCorrect ? 'Finish & View Relics / Leaderboard 🏁' : 'Continue'}</span>
+                <span>${blitzState.cursor >= blitzState.queue.length - 1 && ansState.isCorrect ? (isRankingsBannerEnabledForSchool() ? 'Finish & View Relics / Leaderboard 🏁' : 'Finish & View Summary 🏁') : 'Continue'}</span>
                 <i class="fa-solid fa-arrow-right"></i>
               </button>`
             : ''

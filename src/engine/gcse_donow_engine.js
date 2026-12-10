@@ -32,6 +32,7 @@ import {
 import { selectNonOverlappingRetrieval } from './retrieval_selector.js';
 import { getUnitRelicCollection, isMuseumExcludedUnit } from '../data/unit_relics.js';
 import { getUnitCabinetProgress } from './museum_archive.js';
+import { isRankingsBannerEnabledForSchool } from './school_config.js';
 
 export const GCSE_RETRIEVAL_UNITS = [
   { id: 'cme_new', label: 'Middle East', title: 'Conflict in the Middle East, 1945–1995', bg: '#f0f9ff', border: '#bae6fd', text: '#0369a1' },
@@ -1946,13 +1947,17 @@ export function renderGcseDoNowPanelHTML({
               : ''
           }
 
-          <button type="button"
+          ${
+            isRankingsBannerEnabledForSchool()
+              ? `<button type="button"
             class="hh-donow-blitz-launch-btn"
             style="border-color: #cbd5e1; background: #f8fafc; color: #334155; box-shadow: none;"
             onclick="event.stopPropagation(); window.openSchoolRankingsModal ? window.openSchoolRankingsModal() : window.startDoNowSpeedRun(false, 'blitz', 'leaderboard');"
-            title="View Whole-School Rankings (End-of-Term Chocolate Bar Prize!)">
-            <span>🍫 Rankings</span>
-          </button>
+            title="View Whole-School Rankings">
+            <span>🏆 Rankings</span>
+          </button>`
+              : ''
+          }
 
           <button type="button"
             class="hh-solo-setup-pill"

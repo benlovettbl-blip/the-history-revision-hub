@@ -3071,14 +3071,18 @@ export function renderLessonVideos(videos, lesson, unitId) {
       };
     }
 
-    // Left thumbnail element
+    // Left thumbnail element (100% zero-ping local poster — zero YouTube network requests until clicked)
     let thumbHtml = '';
     if (ytId) {
       thumbHtml = `
-        <div class="video-shelf-thumb-wrap" data-action="open-video-modal" data-youtube="${ytId}" data-video-key="${videoKey}" title="Click to Launch Theatre Mode: ${cleanTitle}">
-          <img src="https://img.youtube.com/vi/${ytId}/mqdefault.jpg" alt="${cleanTitle}" class="video-shelf-thumb-img" loading="lazy" />
-          <div class="video-shelf-play-overlay">
-            <i class="fa-solid fa-play"></i>
+        <div class="video-shelf-thumb-wrap yt-local-poster" data-action="open-video-modal" data-youtube="${ytId}" data-video-key="${videoKey}" role="button" tabindex="0" aria-label="Play video in privacy-enhanced player: ${cleanTitle}" title="Click to Play (YouTube privacy-enhanced mode): ${cleanTitle}">
+          <div class="video-shelf-yt-poster">
+            <div class="video-shelf-poster-badge video-shelf-yt-badge">
+              <i class="fa-solid fa-film" aria-hidden="true"></i> ${shortDur || 'Clip'}
+            </div>
+            <div class="video-shelf-poster-play video-shelf-yt-play">
+              <i class="fa-solid fa-play" aria-hidden="true"></i>
+            </div>
           </div>
         </div>
       `;

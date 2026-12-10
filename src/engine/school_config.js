@@ -10,6 +10,7 @@ import {
   verifyStaffPasskeySync,
   getStaffSyncAuthHeader,
   setVerifiedStaffSessionPasskey,
+  hasVerifiedStaffSession,
 } from './staff_auth.js';
 import { isStaffModeActive } from '../data/unit_resources_catalog.js';
 
@@ -95,7 +96,7 @@ function buildDefaultConfig(slug = 'default') {
     allowedGames: null,
     escapeRoomsEnabled: true,
     chessClubEnabled: true,
-    rankingsBannerEnabled: true,
+    rankingsBannerEnabled: false,
     courseMatchedCallsigns: true,
     callsignGcseUnits: cleanSlug === 'default' ? [...DEFAULT_CALLSIGN_GCSE_UNITS] : null,
     vivaEnabled: true,
@@ -400,9 +401,15 @@ export function isChessClubEnabledForSchool({ ignoreStaffOverride = false } = {}
 }
 
 export function isRankingsBannerEnabledForSchool({ ignoreStaffOverride = false } = {}) {
-  if (!ignoreStaffOverride && isStaffShowAllOverride()) return true;
   const cfg = getActiveSchoolConfig();
-  return cfg ? cfg.rankingsBannerEnabled !== false : true;
+  const slug = cfg?.slug || 'default';
+  // Keep Rankings & Callsign leaderboards strictly hidden on the public default portal
+  if (slug === 'default') {
+    if (ignoreStaffOverride) return false;
+    return hasVerifiedStaffSession() && cfg?.rankingsBannerEnabled === true;
+  }
+  if (!ignoreStaffOverride && isStaffShowAllOverride()) return true;
+  return cfg ? cfg.rankingsBannerEnabled === true : false;
 }
 
 export function isVivaEnabledForSchool({ ignoreStaffOverride = false } = {}) {
@@ -455,7 +462,7 @@ export function applySchoolBrandingAndNavGuards() {
     const el = document.getElementById(id);
     if (!el) return;
     if (show) {
-      if (el.dataset.hhHiddenBySchool === '1') {
+      if (el.dataset.hhHiddenBySchool === '1' || el.style.display === 'none') {
         if (el.dataset.hhHiddenByKs2 !== '1') {
           el.style.display = '';
         }
@@ -476,7 +483,7 @@ export function applySchoolBrandingAndNavGuards() {
   toggleEl('nav-school-rankings', rankingsOn);
   toggleEl('nav-unit-school-rankings', rankingsOn);
   toggleEl('btn-header-pupil-pill', rankingsOn);
-  toggleEl('nav-chess', chessOn);
+  toggleEl('nav-chess', hasVerifiedStaffSession() && chessOn);
 
   const navArcade = document.getElementById('nav-arcade');
   if (navArcade && !gamesOn) {

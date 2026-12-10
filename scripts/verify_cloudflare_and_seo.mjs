@@ -56,13 +56,26 @@ const sitemapPath = path.join(distDir, 'sitemap.xml');
 const headersPath = path.join(distDir, '_headers');
 const sitemap = fs.existsSync(sitemapPath) ? fs.readFileSync(sitemapPath, 'utf8') : '';
 const headersTxt = fs.existsSync(headersPath) ? fs.readFileSync(headersPath, 'utf8') : '';
-const slugSet = new Set([SCHOOLS_SEO_PAGE.slug, ...SEO_UNIT_ROUTES.map((r) => r.slug)]);
+const slugSet = new Set(SEO_UNIT_ROUTES.map((r) => r.slug));
 
 if (!sitemap.includes(`<loc>${SITE_ORIGIN}/</loc>`)) {
   seoErrors.push(`Homepage missing from dist/sitemap.xml (${SITE_ORIGIN}/)`);
 }
+if (!fs.existsSync(path.join(distDir, 'privacy.html'))) {
+  seoErrors.push('Missing legal page: dist/privacy.html');
+}
+if (!fs.existsSync(path.join(distDir, 'terms.html'))) {
+  seoErrors.push('Missing legal page: dist/terms.html');
+}
+const schoolsRedirectPath = path.join(distDir, SCHOOLS_SEO_PAGE.slug, 'index.html');
+if (fs.existsSync(schoolsRedirectPath)) {
+  const sHtml = fs.readFileSync(schoolsRedirectPath, 'utf8');
+  if (!sHtml.includes('noindex')) {
+    seoErrors.push('Expected dist/schools/index.html to be marked noindex while commercial licensing is paused');
+  }
+}
 
-for (const route of [SCHOOLS_SEO_PAGE, ...SEO_UNIT_ROUTES]) {
+for (const route of SEO_UNIT_ROUTES) {
   const routeHtmlPath = path.join(distDir, route.slug, 'index.html');
   if (!fs.existsSync(routeHtmlPath)) {
     seoErrors.push(`Missing static SEO page: dist/${route.slug}/index.html`);
@@ -195,5 +208,5 @@ if (overAsset.length || overJs.length || seoErrors.length) {
 }
 
 console.log(
-  `✅ Cloudflare Edge (${totalFiles.toLocaleString()} / 20,000 files, <25 MiB assets, <500 kB JS) & ${SEO_UNIT_ROUTES.length} courses + ${verifiedLessonRoutes} lesson SEO pages + /schools/ + ${RESEARCH_LABS_SEO_PAGES.length + 1} research-labs + ${ESCAPE_ROOMS_CATALOG.length + 1} escape-rooms + sitemap.xml verified!`,
+  `✅ Cloudflare Edge (${totalFiles.toLocaleString()} / 20,000 files, <25 MiB assets, <500 kB JS) & ${SEO_UNIT_ROUTES.length} courses + ${verifiedLessonRoutes} lesson SEO pages + privacy/terms + ${RESEARCH_LABS_SEO_PAGES.length + 1} research-labs + ${ESCAPE_ROOMS_CATALOG.length + 1} escape-rooms + sitemap.xml verified!`,
 );

@@ -26,6 +26,7 @@ import {
 } from './siege_leaderboard.js';
 import { MASTER_HISTORICAL_CALLSIGNS } from '../../data/historical_callsigns.js';
 import { renderCallsignSelectOptionsHTML, getSelectableCallsigns } from '../../engine/school_rankings.js';
+import { isRankingsBannerEnabledForSchool } from '../../engine/school_config.js';
 
 const WORLD_W = 960;
 const WORLD_H = 540;
@@ -1141,12 +1142,6 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       <p>
         Earn your arsenal through <strong>historical mastery</strong>! Answer questions to unlock <strong>Frost Spires (5✓), Bombards (10✓) &amp; Tesla Coils (15✓ + Trial)</strong>, upgrade via <strong>Mastery Checks</strong>, breach <strong>Boss Shields</strong>, and charge <strong>🔥 Fire Volleys</strong>!
       </p>
-      <div class="sd-prize-banner">
-        <span class="sd-prize-choc">🍫</span>
-        <div>
-          <strong>END-OF-TERM PRIZE:</strong> Whoever is <strong>#1 on the High Score Board on the last day of term</strong> receives <del style="opacity: 0.65; text-decoration-thickness: 1.5px;">a Healthy Bunch of Broccoli 🥦</del> a <strong>Large Chocolate Bar</strong> from their teacher!
-        </div>
-      </div>
       <div class="sd-stat-grid">
         <div class="sd-stat-box"><strong>∞</strong><span>Endless Waves</span></div>
         <div class="sd-stat-box"><strong>4</strong><span>Tech Towers</span></div>
@@ -1991,7 +1986,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
             </label>
           </div>
           <div class="sd-submit-row">
-            <label style="font-size:0.72rem;font-weight:800;color:#cbd5e1;" title="Keep this 4-digit PIN to stack points across devices & claim the Chocolate Bar">
+            <label style="font-size:0.72rem;font-weight:800;color:#cbd5e1;" title="Keep this 4-digit PIN to preserve your anonymous callsign score across sessions">
               Claim PIN:
               <input type="text" id="sd-pin-inp" class="sd-pin-input" maxlength="4" inputmode="numeric" value="${currentPin}" />
             </label>
@@ -2034,8 +2029,8 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
           <div class="sd-stat-box"><strong>${acc}%</strong><span>Quiz Acc.</span></div>
         </div>
         ${mistakesCardHtml}
-        ${submitSection}
-        ${renderLeaderboardHTML(cachedBoard, highlightKey)}
+        ${isRankingsBannerEnabledForSchool() ? submitSection : ''}
+        ${isRankingsBannerEnabledForSchool() ? renderLeaderboardHTML(cachedBoard, highlightKey) : ''}
         <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
           <button type="button" class="sd-btn primary" id="sd-replay-btn" style="padding:9px 22px;">
             ↺ Play Again

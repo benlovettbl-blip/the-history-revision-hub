@@ -1612,6 +1612,10 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
   } else if (viewName === 'chess' && !isChessClubEnabledForSchool()) {
     viewName = 'dashboard';
     param = null;
+  } else if (viewName === 'schools') {
+    // Commercial /schools/ licensing page is hidden from public access while the Hub operates as a free open-access study portal
+    viewName = 'dashboard';
+    param = null;
   } else if (viewName === 'rankings' && !isRankingsBannerEnabledForSchool()) {
     viewName = 'dashboard';
     param = null;
