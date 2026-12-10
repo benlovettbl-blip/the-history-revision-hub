@@ -373,15 +373,6 @@
               <i class="fa-solid fa-flask-vial" style="color: #c084fc"></i>
               <span>Research Labs</span>
             </div>
-            <div
-              class="nav-item"
-              id="nav-school-rankings"
-              style="display: none"
-              onclick="window.switchView && window.switchView('rankings')"
-            >
-              <i class="fa-solid fa-trophy" style="color: #fbbf24"></i>
-              <span>School Rankings</span>
-            </div>
           </div>
 
           <!-- Unit Workspace Mode (Visible when inside a Unit / Scheme of Work) -->
@@ -468,15 +459,6 @@
               <i class="fa-solid fa-flask-vial" style="color: #c084fc"></i>
               <span>Research Labs</span>
             </div>
-            <div
-              class="nav-item"
-              id="nav-unit-school-rankings"
-              style="display: none"
-              onclick="window.switchView && window.switchView('rankings')"
-            >
-              <i class="fa-solid fa-trophy" style="color: #fbbf24"></i>
-              <span>School Rankings</span>
-            </div>
             <!-- Secondary/Legacy anchors maintained for backwards compatibility -->
             <div id="nav-unit-booklet" style="display: none !important"></div>
             <div id="nav-decisions" style="display: none !important"></div>
@@ -533,16 +515,6 @@
                 </div>
                 <div
                   class="nav-item"
-                  id="nav-school-controls"
-                  onclick="window.openSchoolControlsModal && window.openSchoolControlsModal()"
-                  style="display: none; opacity: 0.92"
-                >
-                  <i class="fa-solid fa-sliders" style="color: #34d399"></i>
-                  <span>School Controls</span>
-                </div>
-                <div class="sidebar-unit-group-label">Clubs &amp; Enrichment</div>
-                <div
-                  class="nav-item"
                   id="nav-masterpiece"
                   onclick="window.switchView('masterpiece')"
                   style="opacity: 0.92"
@@ -550,24 +522,8 @@
                   <i class="fa-solid fa-palette" style="color: #f59e0b"></i>
                   <span>Masterpiece Gallery</span>
                 </div>
-                <div
-                  class="nav-item"
-                  id="nav-competitions"
-                  onclick="window.switchView('competitions')"
-                  style="opacity: 0.92"
-                >
-                  <i class="fa-solid fa-trophy" style="color: #fbbf24"></i>
-                  <span>Competitions &amp; Awards</span>
-                </div>
-                <div
-                  class="nav-item"
-                  id="nav-chess"
-                  onclick="window.switchView('chess')"
-                  style="display: none; opacity: 0.92"
-                >
-                  <i class="fa-solid fa-chess-knight" style="color: #a78bfa"></i>
-                  <span>Chess Club</span>
-                </div>
+                <!-- Verified-Staff-Only Tools Mount (injected dynamically only after passkey verification) -->
+                <div id="sidebar-verified-staff-tools" style="display: flex; flex-direction: column; gap: 2px"></div>
               </div>
             </details>
           </div>
@@ -801,20 +757,6 @@
             >
               <i class="fa-solid fa-keyboard"></i>
               <span class="btn-text">Typing ON</span>
-            </button>
-
-            <!-- Persistent Pupil Handle, Points & Streak Pill (Hidden on Public Portal; Staff/School Opt-In Only) -->
-            <button
-              type="button"
-              id="btn-header-pupil-pill"
-              class="header-tool-btn hh-header-pupil-pill"
-              style="display: none"
-              onclick="window.openSchoolRankingsPage ? window.openSchoolRankingsPage({ openPassport: true }) : (window.switchView && window.switchView('rankings'))"
-              title="School Rankings &amp; Anonymous Callsign"
-              aria-label="School Rankings and Anonymous Callsign"
-            >
-              <span class="hh-hp-icon" aria-hidden="true">🏆</span>
-              <span class="hh-hp-text" id="hh-header-pupil-pill-text">Rankings</span>
             </button>
 
             <!-- Live Classroom Room Code Quick-Join (Zero Logins, Ephemeral Room Code Only) -->

@@ -395,13 +395,28 @@ export function syncStaffUiState() {
   if (hwStudioHeaderBtn) {
     hwStudioHeaderBtn.style.display = staffVerified ? 'inline-flex' : 'none';
   }
-  const navSchoolControls = document.getElementById('nav-school-controls');
-  if (navSchoolControls) {
-    navSchoolControls.style.display = staffVerified ? 'flex' : 'none';
-  }
-  const navChess = document.getElementById('nav-chess');
-  if (navChess) {
-    navChess.style.display = staffVerified ? 'flex' : 'none';
+  const verifiedStaffMount = document.getElementById('sidebar-verified-staff-tools');
+  if (verifiedStaffMount) {
+    if (staffVerified) {
+      if (!verifiedStaffMount.querySelector('#nav-school-controls')) {
+        verifiedStaffMount.innerHTML = `
+          <div class="nav-item" id="nav-school-controls" onclick="window.openSchoolControlsModal && window.openSchoolControlsModal()" style="opacity: 0.92">
+            <i class="fa-solid fa-sliders" style="color: #34d399"></i>
+            <span>School Controls</span>
+          </div>
+          <div class="nav-item" id="nav-competitions" onclick="window.switchView('competitions')" style="opacity: 0.92">
+            <i class="fa-solid fa-trophy" style="color: #fbbf24"></i>
+            <span>Competitions &amp; Awards</span>
+          </div>
+          <div class="nav-item" id="nav-chess" onclick="window.switchView('chess')" style="opacity: 0.92">
+            <i class="fa-solid fa-chess-knight" style="color: #a78bfa"></i>
+            <span>Chess Club</span>
+          </div>
+        `;
+      }
+    } else if (verifiedStaffMount.innerHTML) {
+      verifiedStaffMount.innerHTML = '';
+    }
   }
   if (typeof applySchoolBrandingAndNavGuards === 'function') {
     applySchoolBrandingAndNavGuards();
