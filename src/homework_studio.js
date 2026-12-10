@@ -93,6 +93,17 @@ function truncateText(str, maxLen = 84) {
   return `${s.slice(0, maxLen - 1).trim()}…`;
 }
 
+function getCompactUnitTitle(unitId, fallback = '') {
+  const full = getCanonicalUnitTitle(unitId, fallback);
+  if (!full) return '';
+  let compact = full.replace(/\s*\([^)]*\d{3,4}[^)]*\)\s*$/g, '').trim();
+  compact = compact
+    .replace(/^Medicine in Britain\s*(?:&|and)\s*the Western Front$/i, 'Medicine & Western Front')
+    .replace(/^The USA:\s*Conflict at Home\s*(?:&|and)\s*Abroad$/i, 'USA: Conflict at Home & Abroad')
+    .replace(/^Water\s*(?:&|and)\s*Sanitation Through Time$/i, 'Water & Sanitation');
+  return compact || full;
+}
+
 function getAppOrigin() {
   if (typeof window !== 'undefined') {
     const host = window.location.hostname;
@@ -721,6 +732,40 @@ function getPrimarySelectedClassForState(hwState) {
   }
   const firstRoster = getClassRosterItem(selected[0]);
   return firstRoster ? firstRoster.name : selected[0];
+}
+
+function getTwinClassSuggestions(hwState) {
+  if (!hwState) return [];
+  const selected = getSelectedClassesFromState(hwState);
+  if (selected.length === 0) return [];
+  const roster = loadClassRoster();
+  if (roster.length === 0) return [];
+
+  const primaryRoster = getClassRosterItem(selected[0]);
+  const targetUnit = resolveCanonicalUnitId(hwState.unitId || primaryRoster?.unitId || '');
+  if (!targetUnit) return [];
+
+  const selectedLower = new Set(selected.map((s) => s.toLowerCase()));
+  const selectedYears = new Set(
+    selected
+      .map((s) => {
+        const m = String(s).trim().match(/^(\d+)/);
+        return m ? m[1] : '';
+      })
+      .filter(Boolean),
+  );
+
+  return roster
+    .filter((c) => {
+      if (!c.name || selectedLower.has(c.name.toLowerCase())) return false;
+      if (resolveCanonicalUnitId(c.unitId) !== targetUnit) return false;
+      if (selectedYears.size > 0) {
+        const m = String(c.name).trim().match(/^(\d+)/);
+        if (!m || !selectedYears.has(m[1])) return false;
+      }
+      return true;
+    })
+    .map((c) => c.name);
 }
 
 /**
@@ -1899,6 +1944,59 @@ function injectHomeworkStudioStyles() {
         grid-template-columns: 1fr;
       }
     }
+    .hh-tracker-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (max-width: 980px) {
+      .hh-tracker-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    @media (max-width: 640px) {
+      .hh-tracker-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .hh-hw-upnext-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      width: 100%;
+      text-align: left;
+      padding: 5px 8px;
+      border-radius: 7px;
+      border: 1px solid #bfdbfe;
+      background: #eff6ff;
+      color: #1d4ed8;
+      font-size: 0.7rem;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      transition: background 0.14s, border-color 0.14s;
+    }
+    .hh-hw-upnext-btn:hover {
+      background: #dbeafe;
+      border-color: #93c5fd;
+    }
+    .hh-tracker-inline-select {
+      width: 100%;
+      font-size: 0.71rem;
+      font-family: inherit;
+      padding: 4px 7px;
+      border: 1px dashed #cbd5e1;
+      border-radius: 6px;
+      background: #f8fafc;
+      color: #475569;
+      cursor: pointer;
+    }
+    @media (max-width: 768px) {
+      .hh-tracker-inline-select {
+        font-size: 16px;
+      }
+    }
     .hh-studio-card {
       background: #ffffff;
       border: 1.5px solid #e2e8f0;
@@ -2986,6 +3084,11 @@ function renderStudioBuilderHtml() {
                     return `<button type="button" class="hh-hw-chip ${active ? 'is-active' : ''}" onclick="window.__hhStudioToggleClass('${escHtml(cls)}')">${active ? '✓ ' : ''}${escHtml(cls)}</button>`;
                   })
                   .join('')}
+                ${(() => {
+                  const twinCandidates = getTwinClassSuggestions(studioState);
+                  if (twinCandidates.length === 0) return '';
+                  return `<button type="button" class="hh-hw-chip" style="border-style:dashed;border-color:#93c5fd;background:#eff6ff;color:#1d4ed8;" onclick="window.__hhStudioAddClasses('${escHtml(twinCandidates.join(','))}')"><i class="fa-solid fa-user-group" style="font-size:0.68rem;"></i> + Also select ${escHtml(twinCandidates.join(' & '))}</button>`;
+                })()}
                 <input type="text" class="hh-studio-input" style="width:150px;padding:6px 10px;" value="${escHtml(studioState.className)}" placeholder="e.g. 11A / 11B" maxlength="60" oninput="window.__hhStudioSetClass(this.value)" />
               </div>
             </div>
@@ -3139,7 +3242,9 @@ function renderStudioDiaryHtml() {
           <div style="font-size:0.86rem;font-weight:800;color:#0f172a;">
             <i class="fa-solid fa-users-rectangle" style="color:#2563eb;margin-right:6px;"></i>My Classes Setup
           </div>
-          <button type="button" class="hh-hw-close-btn" onclick="window.__hhDiaryToggleClassManager()" aria-label="Close Class Manager"><i class="fa-solid fa-xmark"></i></button>
+          <button type="button" class="hh-hw-secondary-btn" style="padding:4px 10px;font-size:0.74rem;" onclick="window.__hhDiaryToggleClassManager()" aria-label="Close Class Manager">
+            <i class="fa-solid fa-check" style="color:#059669;"></i> <span>Done</span>
+          </button>
         </div>
         <div style="font-size:0.76rem;color:#475569;margin-bottom:8px;">
           Paste your timetable sets separated by commas or new lines (e.g. <code>11A, 11B, 10H1, 9A</code>). Stored privately to your account only.
@@ -3180,8 +3285,8 @@ function renderStudioDiaryHtml() {
                                 ${pool
                                   .map(
                                     (uId) => `
-                                    <span style="display:inline-flex;align-items:center;gap:4px;background:#ecfdf5;border:1px solid #a7f3d0;color:#047857;border-radius:999px;padding:2px 7px;font-size:0.69rem;font-weight:700;">
-                                      ${escHtml(getCanonicalUnitTitle(uId, uId))}
+                                    <span title="${escHtml(getCanonicalUnitTitle(uId, uId))}" style="display:inline-flex;align-items:center;gap:4px;background:#ecfdf5;border:1px solid #a7f3d0;color:#047857;border-radius:999px;padding:2px 7px;font-size:0.69rem;font-weight:700;">
+                                      ${escHtml(getCompactUnitTitle(uId, uId))}
                                       <button type="button" title="Remove from rotation" onclick="window.__hhDiaryRemoveClassRevUnit('${escHtml(c.name)}', '${escHtml(uId)}')" style="border:none;background:transparent;color:#047857;cursor:pointer;padding:0;font-size:0.74rem;line-height:1;">&times;</button>
                                     </span>
                                   `,
@@ -3269,14 +3374,15 @@ function renderStudioDiaryHtml() {
             <span>At-a-Glance Class Tracker (${allClasses.length} classes)</span>
             <span style="font-weight:500;text-transform:none;color:#64748b;">Latest homework set per group</span>
           </div>
-          <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;">
+          <div class="hh-tracker-grid">
             ${allClasses
               .map((clsName) => {
                 const rosterEntry = roster.find((r) => r.name.toLowerCase() === clsName.toLowerCase());
                 const classEntries = entries.filter((e) => entryMatchesClass(e, clsName));
                 const latest = classEntries[0] || null;
                 const unitId = latest?.unitId || rosterEntry?.unitId || '';
-                const unitLabel = unitId ? getCanonicalUnitTitle(unitId, '') : '';
+                const unitFullLabel = unitId ? getCanonicalUnitTitle(unitId, '') : '';
+                const unitCompactLabel = unitId ? getCompactUnitTitle(unitId, '') : '';
                 const latestDate = latest?.createdAt
                   ? new Date(latest.createdAt).toLocaleDateString('en-GB', {
                       day: 'numeric',
@@ -3289,6 +3395,9 @@ function renderStudioDiaryHtml() {
                     ? computeClassRotationPlan(clsName)
                     : null;
                 const rotNext = rotPlan?.queue?.[0] || null;
+                const inlinePoolOptions = availableUnits.filter(
+                  (u) => u.id !== resolveCanonicalUnitId(unitId),
+                );
                 return `
                   <div style="border:1.5px solid ${isSelectedFilter ? '#2563eb' : '#e2e8f0'};border-radius:11px;padding:11px 13px;background:${isSelectedFilter ? '#eff6ff' : '#ffffff'};display:flex;flex-direction:column;gap:6px;">
                     <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;">
@@ -3296,8 +3405,8 @@ function renderStudioDiaryHtml() {
                       <span style="font-size:0.72rem;color:#64748b;font-weight:700;">${classEntries.length} logged</span>
                     </div>
                     ${
-                      unitLabel
-                        ? `<div style="font-size:0.72rem;color:#0284c7;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escHtml(unitLabel)}</div>`
+                      unitCompactLabel
+                        ? `<div title="${escHtml(unitFullLabel)}" style="font-size:0.72rem;color:#0284c7;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escHtml(unitCompactLabel)}</div>`
                         : ''
                     }
                     ${
@@ -3308,14 +3417,14 @@ function renderStudioDiaryHtml() {
                     }
                     ${
                       rotPlan
-                        ? `<div style="border-top:1px dashed #cbd5e1;padding-top:6px;margin-top:2px;display:flex;flex-direction:column;gap:4px;">
+                        ? `<div style="border-top:1px dashed #cbd5e1;padding-top:6px;margin-top:2px;display:flex;flex-direction:column;gap:5px;">
                             ${rotPlan.unitStats
                               .map(
                                 (st) => `
                                 <div>
-                                  <div style="display:flex;justify-content:space-between;font-size:0.68rem;font-weight:700;color:#334155;">
-                                    <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:155px;">${escHtml(st.unitTitle)}</span>
-                                    <span style="color:#047857;">${st.total > 0 ? `${st.revised}/${st.total} (${st.pct}%)` : '…'}</span>
+                                  <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.68rem;font-weight:700;color:#334155;">
+                                    <span title="${escHtml(st.unitTitle)}" style="flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${escHtml(getCompactUnitTitle(st.unitId, st.unitTitle))}</span>
+                                    <span style="flex-shrink:0;margin-left:8px;color:#047857;">${st.total > 0 ? `${st.revised}/${st.total} (${st.pct}%)` : '…'}</span>
                                   </div>
                                   <div style="height:4px;background:#e2e8f0;border-radius:999px;overflow:hidden;margin-top:2px;">
                                     <div style="height:100%;width:${st.pct}%;background:#10b981;border-radius:999px;"></div>
@@ -3326,11 +3435,21 @@ function renderStudioDiaryHtml() {
                               .join('')}
                             ${
                               rotNext
-                                ? `<div style="font-size:0.69rem;color:#1d4ed8;font-weight:700;">Up next: ${escHtml(rotNext.unitTitle)} L${rotNext.lessonIndex + 1}</div>`
+                                ? `<button type="button" class="hh-hw-upnext-btn" title="Open Builder with ${escHtml(rotNext.unitTitle)} Lesson ${rotNext.lessonIndex + 1} pre-attached" onclick="window.__hhDiaryStartUpNext('${escHtml(clsName)}', '${escHtml(unitId)}', '${escHtml(rotNext.unitId)}', ${rotNext.lessonIndex})">
+                                    <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">Up next: ${escHtml(getCompactUnitTitle(rotNext.unitId, rotNext.unitTitle))} L${rotNext.lessonIndex + 1}</span>
+                                    <i class="fa-solid fa-arrow-right" style="flex-shrink:0;font-size:0.64rem;"></i>
+                                  </button>`
                                 : ''
                             }
                           </div>`
-                        : ''
+                        : inlinePoolOptions.length > 0
+                          ? `<div style="border-top:1px dashed #e2e8f0;padding-top:6px;margin-top:2px;">
+                              <select class="hh-tracker-inline-select" aria-label="Add prior unit to rotate for ${escHtml(clsName)}" onchange="if(this.value){window.__hhDiaryAddClassRevUnit('${escHtml(clsName)}', this.value);this.value='';}">
+                                <option value="">+ Add prior unit to rotate…</option>
+                                ${renderUnitOptionsHtml(inlinePoolOptions, '')}
+                              </select>
+                            </div>`
+                          : ''
                     }
                     <div style="display:flex;gap:6px;margin-top:auto;padding-top:4px;">
                       <button type="button" class="hh-hw-secondary-btn" style="flex:1;padding:5px 8px;font-size:0.72rem;" onclick="window.__hhDiaryStartForClass('${escHtml(clsName)}', '${escHtml(unitId)}')">
@@ -3383,15 +3502,19 @@ function renderStudioDiaryHtml() {
       ${backfillFormHtml}
       ${atAGlanceGridHtml}
 
-      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
-        <button type="button" class="hh-hw-chip ${diaryClassFilter === 'all' ? 'is-active' : ''}" onclick="window.__hhDiarySetFilter('all')">All Classes (${entries.length})</button>
-        ${allClasses
-          .map((c) => {
-            const cnt = entries.filter((e) => entryMatchesClass(e, c)).length;
-            return `<button type="button" class="hh-hw-chip ${diaryClassFilter === c ? 'is-active' : ''}" onclick="window.__hhDiarySetFilter('${escHtml(c)}')">${escHtml(c)} (${cnt})</button>`;
-          })
-          .join('')}
-      </div>
+      ${
+        entries.length > 0 || diaryClassFilter !== 'all'
+          ? `<div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;">
+              <button type="button" class="hh-hw-chip ${diaryClassFilter === 'all' ? 'is-active' : ''}" onclick="window.__hhDiarySetFilter('all')">All Classes (${entries.length})</button>
+              ${allClasses
+                .map((c) => {
+                  const cnt = entries.filter((e) => entryMatchesClass(e, c)).length;
+                  return `<button type="button" class="hh-hw-chip ${diaryClassFilter === c ? 'is-active' : ''}" onclick="window.__hhDiarySetFilter('${escHtml(c)}')">${escHtml(c)} (${cnt})</button>`;
+                })
+                .join('')}
+            </div>`
+          : ''
+      }
 
       ${
         filtered.length === 0
@@ -3805,6 +3928,27 @@ if (typeof window !== 'undefined') {
     if (item?.revisionPool?.length) ensureRotationPoolUnitsLoaded(item.revisionPool);
     updateStudioDom();
   };
+  window.__hhStudioAddClasses = (csvClasses) => {
+    if (!studioState) return;
+    const additions = parseClassListString(csvClasses);
+    if (additions.length === 0) return;
+    const current = getSelectedClassesFromState(studioState);
+    const seen = new Set(current.map((c) => c.toLowerCase()));
+    const next = [...current];
+    additions.forEach((cls) => {
+      if (!seen.has(cls.toLowerCase())) {
+        seen.add(cls.toLowerCase());
+        next.push(cls);
+      }
+    });
+    studioState.selectedClasses = next;
+    studioState.className = next.join(' / ');
+    studioState.rotationSkipOffset = 0;
+    studioState.customPlainOverride = null;
+    const item = getClassRosterItem(getPrimarySelectedClassForState(studioState));
+    if (item?.revisionPool?.length) ensureRotationPoolUnitsLoaded(item.revisionPool);
+    updateStudioDom();
+  };
   window.__hhStudioSetClass = (val) => {
     if (!studioState) return;
     studioState.className = String(val || '').slice(0, 60);
@@ -4117,6 +4261,44 @@ if (typeof window !== 'undefined') {
     studioState.className = clsName;
     studioTab = 'build';
     updateStudioDom();
+  };
+  window.__hhDiaryStartUpNext = async (clsName, currentUnitId, rotUnitId, rotLessonIdx) => {
+    const canonRotUnit = resolveCanonicalUnitId(rotUnitId);
+    const targetUnit = currentUnitId
+      ? resolveCanonicalUnitId(currentUnitId)
+      : canonRotUnit || studioState?.unitId || 'weimar_nazi_germany';
+    const unitData = await fetchUnitDataSafely(targetUnit);
+    if (canonRotUnit) {
+      await ensureRotationPoolUnitsLoaded([canonRotUnit]);
+    }
+    studioState = createInitialHomeworkState({
+      unitId: targetUnit,
+      lessonIndex: 0,
+      initialTab: 'lesson',
+      unitData,
+    });
+    studioState.selectedClasses = [clsName];
+    studioState.className = clsName;
+    const safeRotIdx = Math.max(0, parseInt(rotLessonIdx, 10) || 0);
+    const plan = computeClassRotationPlan(clsName);
+    const matched = plan.queue.find(
+      (q) => q.unitId === canonRotUnit && q.lessonIndex === safeRotIdx,
+    );
+    const cachedLessons = getCachedRotationUnitLessons(canonRotUnit) || [];
+    const lessonMeta = cachedLessons[safeRotIdx] || null;
+    const cand = matched || {
+      unitId: canonRotUnit,
+      unitTitle: getCanonicalUnitTitle(canonRotUnit, canonRotUnit),
+      lessonIndex: safeRotIdx,
+      title: lessonMeta?.title || `Lesson ${safeRotIdx + 1}`,
+      hasCloze: lessonMeta ? lessonMeta.hasCloze : true,
+    };
+    studioState.rotationBursts = [createRotationBurstObject(cand)];
+    studioTab = 'build';
+    updateStudioDom();
+    showShareToast(
+      `Opened ${clsName} with ${getCompactUnitTitle(canonRotUnit, canonRotUnit)} L${safeRotIdx + 1} attached!`,
+    );
   };
   window.__hhDiarySyncNow = () => {
     syncDiaryFromCloud({ silent: false });
