@@ -846,7 +846,7 @@
 .rfb-lb-head,
 .rfb-lb-row {
   display: grid;
-  grid-template-columns: 52px 1.35fr 48px 106px 64px 78px;
+  grid-template-columns: 52px 1.6fr 52px 68px 82px;
   align-items: center;
   gap: 6px;
   padding: 8px 12px;
@@ -856,7 +856,7 @@
 @media (max-width: 560px) {
   .rfb-lb-head,
   .rfb-lb-row {
-    grid-template-columns: 42px 1.4fr 40px 84px 64px;
+    grid-template-columns: 42px 1.5fr 44px 68px;
   }
   .rfb-lb-col-combo {
     display: none;

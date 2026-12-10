@@ -39,6 +39,32 @@ const PASSPORT_STORAGE_KEY = 'hh_pupil_passport_v1';
 const LEGACY_SIEGE_PROFILE_KEY = 'hh_siege_pupil_profile_v2';
 const LOCAL_SCHOOL_BOARD_KEY = 'hh_school_rankings_v1';
 
+// Scheduled automatic points freeze: midnight UK (GMT / UTC+0) at the end of 10 Dec 2026
+export const DEFAULT_POINTS_FREEZE_AT_MS = Date.parse('2026-12-11T00:00:00Z');
+
+export function resolveClientPointsFreezeState(board) {
+  const mode = String(board?.pointsFreezeMode || 'scheduled').trim().toLowerCase();
+  const freezeAt =
+    Number(board?.pointsFreezeAt) > 0
+      ? Number(board.pointsFreezeAt)
+      : DEFAULT_POINTS_FREEZE_AT_MS;
+  if (mode === 'frozen' || board?.pointsFrozen === true) {
+    return { isFrozen: true, freezeAt, mode: mode === 'scheduled' ? 'scheduled' : 'frozen' };
+  }
+  if (mode === 'open') {
+    return { isFrozen: false, freezeAt: 0, mode: 'open' };
+  }
+  return {
+    isFrozen: Date.now() >= freezeAt,
+    freezeAt,
+    mode: 'scheduled',
+  };
+}
+
+export function isPointsCurrentlyFrozen(board = null) {
+  return resolveClientPointsFreezeState(board || rankingsState?.board || readLocalSchoolBoard()).isFrozen;
+}
+
 export const WHOLE_SCHOOL_YEAR_GROUPS = ['Y11', 'Y10', 'Y9', 'Y8', 'Y7', 'Y6'];
 export const KS2_PRIMARY_YEAR_GROUPS = ['Y6', 'Y5', 'Y4', 'Y3'];
 export const ALL_VALID_YEAR_GROUPS = ['Y3', 'Y4', 'Y5', 'Y6', 'Y7', 'Y8', 'Y9', 'Y10', 'Y11'];
@@ -343,6 +369,9 @@ export function upsertLocalSchoolMirror({
   relicIds = null,
   relicsCount = 0,
 }) {
+  if (source !== 'passport' && isPointsCurrentlyFrozen()) {
+    return readLocalSchoolBoard();
+  }
   const board = readLocalSchoolBoard();
   const entries = Array.isArray(board.entries) ? [...board.entries] : [];
   const slotKey = callsign ? `cs:${callsign.toLowerCase()}::${yearGroup}` : `in:${initials}::${yearGroup}::${house}`;
@@ -590,7 +619,10 @@ export async function togglePupilStealthOnCloud(passport, nextStealth) {
   }
 
   if (isLocalDevWithoutFunctions()) {
-    const board = readLocalSchoolBoard();
+    if (source !== 'passport' && isPointsCurrentlyFrozen()) {
+    return readLocalSchoolBoard();
+  }
+  const board = readLocalSchoolBoard();
     const entries = Array.isArray(board.entries) ? [...board.entries] : [];
     const idx = entries.findIndex((e) => e && e.callsign && e.callsign.toLowerCase() === cleanCallsign.toLowerCase());
     if (idx >= 0) {
@@ -645,7 +677,10 @@ export async function migratePupilPassportOnCloud({ oldCallsign = '', newCallsig
   }
 
   if (isLocalDevWithoutFunctions()) {
-    const board = readLocalSchoolBoard();
+    if (source !== 'passport' && isPointsCurrentlyFrozen()) {
+    return readLocalSchoolBoard();
+  }
+  const board = readLocalSchoolBoard();
     const entries = Array.isArray(board.entries) ? [...board.entries] : [];
     const oldLower = prevName.toLowerCase();
     const newLower = cleanNew.toLowerCase();
@@ -1300,9 +1335,6 @@ function buildPassportStandingSummaryHtml(board, passport, staffOn) {
             ${myTrophyBadge}
             ${buildCallsignQuickSpeakBtnHtml(passport.callsign)}
             <span class="wsr-year-pill">${escapeHtml(passport.yearGroup)}</span>
-            <span class="wsr-house-badge" data-house="${escapeHtml(myHouse.id)}">
-              ${myHouse.icon} ${myHouse.name}
-            </span>
           </div>
           <div class="wsr-my-standing-hint">${chaseHint}</div>
           ${mySeason > 0 ? `<div class="wsr-my-effort-line">${effortParts.join(' &bull; ')}</div>` : ''}
@@ -1339,7 +1371,7 @@ function buildPassportStandingSummaryHtml(board, passport, staffOn) {
           class="wsr-stealth-btn ${isMyStealth ? 'is-on' : ''}"
           aria-pressed="${isMyStealth}"
           onclick="window.wsrToggleStealthMode();"
-          title="Stealth Mode masks your Callsign as Mystery Scholar in the Top 10 while all your points still count for your House and the school total."
+          title="Stealth Mode masks your Callsign as Mystery Scholar in the Top 10 while all your points still count toward the school total."
         >
           <span>🕵️ Stealth: ${isMyStealth ? 'ON' : 'OFF'}</span>
         </button>
@@ -1384,7 +1416,7 @@ function buildPassportFormBodyHtml(board, passport, isKs2, { includeStanding = t
             </div>
           </div>
           <p class="wsr-migrate-copy" style="margin-bottom:10px;">
-            Your Year Group, House &amp; 4-digit PIN match your previous retired handle <strong>${escapeHtml(pm.oldCallsign)}</strong>.
+            Your Year Group &amp; 4-digit PIN match your previous retired handle <strong>${escapeHtml(pm.oldCallsign)}</strong>.
             Tap below to move all of your points straight onto <strong>${escapeHtml(pm.newCallsign)}</strong>!
           </p>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
@@ -1413,7 +1445,7 @@ function buildPassportFormBodyHtml(board, passport, isKs2, { includeStanding = t
       ${
         isLoginMode
           ? 'Logging in on a new device? Pick your Callsign &amp; Year Group (or tap <strong>Log in</strong> next to your name on the board) and type your 4-digit PIN.'
-          : 'First time? Pick an anonymous Historical Callsign, your Year Group, House, and a 4-digit PIN you will remember.'
+          : 'First time? Pick an anonymous Historical Callsign, your Year Group, and a 4-digit PIN you will remember.'
       }
     </div>
 
@@ -1457,18 +1489,7 @@ function buildPassportFormBodyHtml(board, passport, isKs2, { includeStanding = t
             .join('')}
         </select>
       </div>
-      ${
-        !isLoginMode
-          ? `<div class="wsr-field">
-              <label for="wsr-inp-house">House</label>
-              <select id="wsr-inp-house">
-                ${Object.values(SIEGE_HOUSES)
-                  .map((h) => `<option value="${h.id}" ${formHouse === h.id ? 'selected' : ''}>${h.icon} ${h.name}</option>`)
-                  .join('')}
-              </select>
-            </div>`
-          : `<input type="hidden" id="wsr-inp-house" value="${escapeHtml(formHouse)}" />`
-      }
+      <input type="hidden" id="wsr-inp-house" value="${escapeHtml(formHouse)}" />
       <div class="wsr-field">
         <label for="wsr-inp-pin" title="${isLoginMode ? 'Enter the 4-digit PIN you chose when you first claimed your handle' : 'Pick 4 digits only you know so nobody can pretend to be you!'}">${isLoginMode ? 'Your 4-Digit PIN' : 'My 4-Digit PIN'}</label>
         <input id="wsr-inp-pin" type="text" inputmode="numeric" maxlength="4" pattern="\\d{4}" placeholder="${isLoginMode ? 'Enter 4 digits' : '4829'}" value="${escapeHtml(formPinValue)}" required />
@@ -1477,7 +1498,7 @@ function buildPassportFormBodyHtml(board, passport, isKs2, { includeStanding = t
         !isLoginMode
           ? `<label class="wsr-stealth-signup-check wsr-span-full" for="wsr-inp-stealth">
               <input type="checkbox" id="wsr-inp-stealth" ${passport.stealth ? 'checked' : ''} />
-              <span>🕵️ Start in Stealth Mode (show as <strong>Mystery Scholar</strong> in the Top 10 while still counting for my House)</span>
+              <span>🕵️ Start in Stealth Mode (show as <strong>Mystery Scholar</strong> in the Top 10 while still counting toward the school total)</span>
             </label>`
           : ''
       }
@@ -1524,7 +1545,33 @@ function buildPassportCardHtml(board, passport, isKs2, { includeStanding = false
   `;
 }
 
-function buildHouseCupHtml(board) {
+function buildPointsFreezeBannerHtml(board) {
+  const freeze = resolveClientPointsFreezeState(board);
+  if (freeze.mode === 'open') return '';
+  if (freeze.isFrozen) {
+    return `
+      <div class="wsr-freeze-banner is-frozen" role="status" style="margin-top:12px;padding:10px 14px;border-radius:12px;background:rgba(245,158,11,0.16);border:1px solid rgba(251,191,36,0.45);color:#fef3c7;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:0.9rem;">
+        <span><strong>🔒 Final Standings Frozen (00:00)</strong> — Competition points are locked so final winners can be verified. You can still revise and practise as normal.</span>
+      </div>
+    `;
+  }
+  const msLeft = Math.max(0, freeze.freezeAt - Date.now());
+  const hrsLeft = Math.floor(msLeft / (60 * 60 * 1000));
+  const minsLeft = Math.floor((msLeft % (60 * 60 * 1000)) / (60 * 1000));
+  const timeText = hrsLeft > 0 ? `${hrsLeft}h ${minsLeft}m left` : `${Math.max(1, minsLeft)}m left`;
+  return `
+    <div class="wsr-freeze-banner is-countdown" role="status" style="margin-top:12px;padding:10px 14px;border-radius:12px;background:rgba(16,185,129,0.14);border:1px solid rgba(52,211,153,0.4);color:#d1fae5;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:0.9rem;">
+      <span><strong>🍫 Chocolate Bar Race closes at midnight tonight (00:00)</strong> — all points freeze automatically at midnight.</span>
+      <span style="font-weight:700;white-space:nowrap;">⏳ ${timeText}</span>
+    </div>
+  `;
+}
+
+function buildHouseCupHtml() {
+  return '';
+}
+
+function _legacyUnusedHouseCupHtml(board) {
   const totals = board.houseTotals || { victory: 0, invincible: 0, warrior: 0, dreadnought: 0 };
   const houseOrder = ['victory', 'invincible', 'warrior', 'dreadnought'].sort(
     (a, b) => (totals[b] || 0) - (totals[a] || 0),
@@ -1653,6 +1700,11 @@ function buildHeroHeaderHtml(board, passport, isKs2, staffOn, eligibleEntries) {
                 ? `<button type="button" class="wsr-staff-mini-btn danger" onclick="window.wsrStaffToggleChessWindow(0);">Close Chess Window</button>`
                 : `<button type="button" class="wsr-staff-mini-btn is-success" onclick="window.wsrStaffToggleChessWindow(10);">Open 10-Min Chess Window</button>`
             }
+            ${
+              resolveClientPointsFreezeState(board).isFrozen
+                ? `<button type="button" class="wsr-staff-mini-btn is-success" onclick="window.wsrStaffSetPointsFreeze('open');">🔓 Unfreeze Points</button>`
+                : `<button type="button" class="wsr-staff-mini-btn danger" onclick="window.wsrStaffSetPointsFreeze('frozen');">🔒 Freeze Points Now</button>`
+            }
             <button type="button" class="wsr-staff-mini-btn" onclick="window.wsrStaffRefreshPodiumAudio();">
               Refresh Podium Audio
             </button>
@@ -1706,7 +1758,7 @@ function buildHeroHeaderHtml(board, passport, isKs2, staffOn, eligibleEntries) {
               <span class="wsr-race-pill" title="Hold 1st place on the last day of half-term to win the Large Chocolate Bar!">🍫 Half-Term Race</span>
               <span class="wsr-topbar-yr">${escapeHtml(board.academicYear || computeClientAcademicYear())} &bull; ${isKs2 ? 'Y3–6' : 'Y6–11'}</span>
             </div>
-            <h1>Hall of Fame <span class="wsr-hero-amp">&amp;</span> House Cup</h1>
+            <h1>Hall of Fame</h1>
           </div>
         </div>
         <div class="wsr-hero-actions">
@@ -1726,6 +1778,8 @@ function buildHeroHeaderHtml(board, passport, isKs2, staffOn, eligibleEntries) {
       </div>
 
       ${staffDrawerHtml}
+
+      ${buildPointsFreezeBannerHtml(board)}
 
       <div class="wsr-hero-quest" aria-label="Whole-School Academic Year Revision Milestone">
         <div class="wsr-quest-top">
@@ -2125,7 +2179,6 @@ function buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium = tr
                 </div>
                 <div class="wsr-podium-sub-row">
                   <span class="wsr-podium-yr">${escapeHtml(e.yearGroup || '—')}</span>
-                  <span class="wsr-podium-house-dot" title="House ${escapeHtml(h.name)}">${h.icon}</span>
                   ${speakBtn}
                   ${trophyBadge}
                   ${isMe ? '<span class="wsr-me-tag">You</span>' : ''}
@@ -2362,7 +2415,6 @@ function buildResultsRegionHtml(
                   </div>
                   <div class="wsr-rank-meta-line">
                     <span class="wsr-row-yr">${escapeHtml(e.yearGroup || '—')}</span>
-                    <span class="wsr-house-badge is-compact" data-house="${escapeHtml(h.id)}">${h.icon} ${h.name}</span>
                     ${museumPillHtml}
                     ${buildBreakdownHtml(e, rankingsState.pillar, 3)}
                   </div>
@@ -2467,7 +2519,7 @@ function buildStickyMeBarHtml(board, isKs2, staffOn, passport, allMatches, activ
         <span class="wsr-sticky-rank">${rankBadge}</span>
         ${avatarHtml}
         <div class="wsr-sticky-me-text">
-          <strong>${escapeHtml(passport.callsign)} <span class="wsr-sticky-house" data-house="${escapeHtml(myHouse.id)}">${myHouse.icon}</span></strong>
+          <strong>${escapeHtml(passport.callsign)}</strong>
           <span>${deltaText}</span>
         </div>
       </button>
@@ -2833,13 +2885,12 @@ function buildLegacyMigrationBannerHtml(board, passport, idPrefix = 'wsr-mig') {
           <strong>${escapeHtml(legacyName)}</strong>
           ${savedPts > 0 ? `<span>&bull; ${savedPts.toLocaleString()} pts safe</span>` : ''}
           ${savedChess > 0 ? `<span>&bull; ${savedChess} Chess XP</span>` : ''}
-          <span>&bull; ${myHouse.icon} ${myHouse.name}</span>
         </div>
       </div>
       <h2 class="wsr-migrate-title">Pick Your New Historical Title!</h2>
       <p class="wsr-migrate-copy">
         We’ve refreshed the Callsign list with new Historical Roles, Artefacts &amp; Places linked to your courses.
-        Pick a new title below — all of your points, House total, and 4-digit PIN carry straight across.
+        Pick a new title below — all of your points and 4-digit PIN carry straight across.
       </p>
       <form class="wsr-migrate-form" onsubmit="event.preventDefault(); window.wsrSubmitLegacyMigration(this);">
         <div class="wsr-field wsr-span-full">
@@ -2907,7 +2958,7 @@ function renderSchoolRankingsPageDOM() {
 
       <details class="wsr-guide-box">
         <summary class="wsr-guide-summary">
-          <span><i class="fa-solid fa-circle-question wsr-guide-icon"></i> How Half-Term Prizes, House Cup &amp; Points Work</span>
+          <span><i class="fa-solid fa-circle-question wsr-guide-icon"></i> How Half-Term Prizes &amp; Points Work</span>
           <span class="wsr-guide-toggle" aria-hidden="true">
             <span class="wsr-guide-toggle-closed">Expand ▾</span>
             <span class="wsr-guide-toggle-open">Hide ▴</span>
@@ -2924,7 +2975,7 @@ function renderSchoolRankingsPageDOM() {
           </div>
           <div class="wsr-guide-item">
             <strong>Half-Term Resets, Year Totals &amp; Stealth Mode</strong>
-            Live scores reset to <strong>0 every half-term</strong> while previous points stay banked as your <strong>Year Total</strong>. The <strong>House Cup</strong> stays cumulative all year (+25 / +15 / +10 bonus to each half-term podium). Only Top 10 are public, and anyone can turn on <strong>🕵️ Stealth Mode</strong>.
+            Live scores reset to <strong>0 every half-term</strong> while previous points stay banked as your <strong>Year Total</strong>. Only Top 10 are public, and anyone can turn on <strong>🕵️ Stealth Mode</strong>.
           </div>
         </div>
         <div class="wsr-guide-eef">
@@ -3004,10 +3055,10 @@ function renderWholeSchoolModalDOM() {
   const passport = loadUnifiedPupilPassport(isKs2);
 
   backdrop.innerHTML = `
-    <div class="wsr-modal" role="dialog" aria-modal="true" aria-label="Whole-School Rankings and House Cup" onclick="event.stopPropagation();">
+    <div class="wsr-modal" role="dialog" aria-modal="true" aria-label="Whole-School Rankings" onclick="event.stopPropagation();">
       <div class="wsr-header">
         <div class="wsr-title-wrap">
-          <h2>School Rankings &amp; House Cup</h2>
+          <h2>Hall of Fame &amp; Rankings</h2>
           <p>Hold <strong>1st Place</strong> on Academic Overall on the last day of half-term to win the <strong>Large Chocolate Bar</strong> (${isKs2 ? 'Years 3–6' : 'Years 6–11'})</p>
         </div>
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
@@ -3866,7 +3917,7 @@ if (typeof window !== 'undefined') {
       rankingsState.statusMsg = {
         ok: true,
         text: nextStealth
-          ? '🕵️ Stealth Mode ON — you now appear as Mystery Scholar in the Top 10 while all your points still count for your House!'
+          ? '🕵️ Stealth Mode ON — you now appear as Mystery Scholar in the Top 10 while all your points still count toward the school total!'
           : '👁️ Stealth Mode OFF — your Historical Callsign is visible on the Top 10 again.',
       };
     } else {
@@ -4774,11 +4825,31 @@ if (typeof window !== 'undefined') {
     rerenderActiveRankingsSurface();
   };
 
+  window.wsrStaffSetPointsFreeze = async function (mode) {
+    if (!isStaffActive()) return;
+    const isFreezing = mode === 'frozen';
+    const msg = isFreezing
+      ? 'Freeze all competition points now? Final standings will stay visible, and no new points will be added until you unfreeze.'
+      : 'Unfreeze competition points so scholars can earn points again?';
+    if (!confirm(msg)) return;
+    const res = await runStaffModerationAction('school_set_points_freeze', { mode });
+    rankingsState.statusMsg = res.ok
+      ? {
+          ok: true,
+          text: isFreezing
+            ? '🔒 All points are now frozen. Final standings are locked.'
+            : '🔓 Points unfrozen — scholars can earn points again.',
+        }
+      : { ok: false, text: `⚠️ ${res.error}` };
+    if (res.board) rankingsState.board = res.board;
+    rerenderActiveRankingsSurface();
+  };
+
   window.wsrStaffNewTermReset = async function () {
     if (!isStaffActive()) return;
     if (
       !confirm(
-        'Start a fresh Half-Term Race?\n\n• Live half-term scores reset to 0 for a level playing field.\n• Every Callsign keeps its cumulative Year & Career points banked discreetly underneath.\n• Overall 1st & Year-Group leaders earn their Half-Term Trophy badges.\n• House Cup stays CUMULATIVE (+25 / +15 / +10 bonus awarded to the half-term podium).\n• All Callsigns, Year Groups & 4-digit PINs stay intact.',
+        'Start a fresh Half-Term Race?\n\n• Live half-term scores reset to 0 for a level playing field.\n• Every Callsign keeps its cumulative Year & Career points banked discreetly underneath.\n• Overall 1st & Year-Group leaders earn their Half-Term Trophy badges.\n• All Callsigns, Year Groups & 4-digit PINs stay intact.',
       )
     ) {
       return;
@@ -4797,7 +4868,7 @@ if (typeof window !== 'undefined') {
     rankingsState.statusMsg = res.ok
       ? {
           ok: true,
-          text: '🍫 New Half-Term started! Live scores reset to 0, previous totals banked into Year Totals, podium House Cup bonuses awarded, and all PINs preserved.',
+          text: '🍫 New Half-Term started! Live scores reset to 0, previous totals banked into Year Totals, and all PINs preserved.',
         }
       : { ok: false, text: `⚠️ ${res.error}` };
     if (res.board) rankingsState.board = res.board;

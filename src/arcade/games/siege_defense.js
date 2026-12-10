@@ -793,7 +793,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
           <button type="button" class="sd-btn" id="sd-speed-btn" title="Toggle 1x / 2x wave speed">
             ⏩ 1×
           </button>
-          <button type="button" class="sd-btn" id="sd-lb-btn" title="View House Cup Standings &amp; Top Scores">
+          <button type="button" class="sd-btn" id="sd-lb-btn" title="View Season Ladder &amp; Top Scores">
             🏆 Scores
           </button>
           <button type="button" class="sd-btn primary" id="sd-wave-btn">
@@ -1175,7 +1175,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
           ⚔️ Deploy Defences
         </button>
         <button type="button" class="sd-btn gold-btn" id="sd-open-lb-title" style="padding:11px 18px;font-size:0.86rem;">
-          🏆 High Scores &amp; House Cup
+          🏆 Season Ladder &amp; High Scores
         </button>
       </div>
     `;
@@ -1212,11 +1212,11 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     overlayEl.classList.remove('hidden');
     overlayEl.scrollTop = 0;
     modalEl.scrollTop = 0;
-    modalEl.innerHTML = `<p style="padding:20px 0;">Loading House Cup &amp; High Scores...</p>`;
+    modalEl.innerHTML = `<p style="padding:20px 0;">Loading Season Ladder &amp; High Scores...</p>`;
     cachedBoard = await fetchSiegeLeaderboard();
     if (destroyed || phase !== 'LEADERBOARD') return;
     modalEl.innerHTML = `
-      <span class="sd-modal-kicker">🏆 Official House Cup &amp; Top Commanders</span>
+      <span class="sd-modal-kicker">🏆 Official Season Ladder &amp; Top Commanders</span>
       <h3>Siege Defense Leaderboard</h3>
       ${renderLeaderboardHTML(cachedBoard)}
       <button type="button" class="sd-btn primary" id="sd-close-lb-btn" style="padding:9px 22px;">
@@ -1974,12 +1974,12 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
       const submitSection = !hasSubmittedThisRun
         ? !rewards.eligible
           ? `<div style="margin-bottom:10px;padding:9px 12px;border-radius:10px;background:rgba(127,29,29,0.28);border:1px solid rgba(248,113,113,0.45);color:#fecaca;font-size:0.78rem;font-weight:700;">
-              🎯 Accuracy was <strong>${acc}%</strong> — reach <strong>60%+ quiz accuracy</strong> to bank Season Ladder &amp; House Points!
+              🎯 Accuracy was <strong>${acc}%</strong> — reach <strong>60%+ quiz accuracy</strong> to bank Season Ladder Points!
             </div>`
           : `
         <div class="sd-submit-box">
           <div style="font-size:0.78rem;font-weight:900;color:#fde047;margin-bottom:7px;">
-            🏅 Bank +${rewards.ladderPts} Season Ladder Pts &amp; +${rewards.housePts} House ${rewards.housePts === 1 ? 'Pt' : 'Pts'} ${rewards.bonusLabel ? `✨ (${rewards.bonusLabel})` : ''}
+            🏅 Bank +${rewards.ladderPts} Season Ladder Pts ${rewards.bonusLabel ? `✨ (${rewards.bonusLabel})` : ''}
           </div>
           <div class="sd-submit-row" style="margin-bottom:6px;gap:6px;">
             <label style="font-size:0.72rem;font-weight:800;color:#cbd5e1;flex:1 1 260px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
@@ -2004,19 +2004,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
                 .join('')}
             </div>
           </div>
-          <div class="sd-submit-row" style="justify-content:space-between;">
-            <div class="sd-house-pick-group" id="sd-house-picks">
-              ${Object.values(SIEGE_HOUSES)
-                .map((h) => {
-                  const act = pickedHouse === h.id;
-                  return `<button type="button" class="sd-chip ${act ? 'active' : ''}" data-house="${h.id}" style="${
-                    act
-                      ? `background:${h.color};border-color:${h.border};color:#fff;`
-                      : `border-color:${h.border};color:${h.text};`
-                  }">${h.icon} ${h.name}</button>`;
-                })
-                .join('')}
-            </div>
+          <div class="sd-submit-row" style="justify-content:flex-end;">
             <button type="button" class="sd-btn gold-btn" id="sd-post-score-btn">
               🏆 Bank Points
             </button>
@@ -2138,7 +2126,9 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
           arcadeAudio.levelUp();
           const msg = res.dailyCapped
             ? `✅ Run logged! (You've reached today's 3-run Season cap — come back tomorrow to stack more!)`
-            : `✅ Banked +${res.grantedLadderPts} Season Pts & +${res.grantedHousePts} House Pts! (PIN: ${currentPin})`;
+            : res.pointsFrozen
+              ? `🔒 Points are frozen at midnight — final standings are locked! (Great practice run!)`
+              : `✅ Banked +${res.grantedLadderPts} Season Pts! (PIN: ${currentPin})`;
           renderEndModal(`${pickedCallsign}_${pickedYear}_${pickedHouse}`, msg);
         };
       }
@@ -2177,7 +2167,9 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
         const legacyNote = autoBankIsLegacy ? ' (Swap to a new Historical Title in Rankings whenever you’re ready!)' : '';
         const msg = autoRes.dailyCapped
           ? `✅ Run logged! (You've reached today's 3-run Siege cap — try Quizzing or Rapid Blitz to stack more!)${legacyNote}`
-          : `✅ Automatically banked +${autoRes.grantedLadderPts} Academic Pts & +${autoRes.grantedHousePts} House Pts to School Rankings!${legacyNote}`;
+          : autoRes.pointsFrozen
+            ? `🔒 Points are frozen at midnight — final standings are locked! (Great practice run!)`
+            : `✅ Automatically banked +${autoRes.grantedLadderPts} Academic Pts to School Rankings!${legacyNote}`;
         renderEndModal(`${autoBankCallsign}_${pickedYear}_${pickedHouse}`, msg);
       }
     }

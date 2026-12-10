@@ -417,6 +417,7 @@ export async function submitRecallBlitzScore({
         });
         return {
           ok: true,
+          pointsFrozen: Boolean(remote.pointsFrozen),
           dailyCapped: Boolean(remote.dailyCapped),
           grantedLadderPts: remote.grantedLadderPts ?? grantedLadderPts,
           grantedHousePts: remote.grantedHousePts ?? grantedHousePts,
@@ -1091,11 +1092,6 @@ function renderLeaderboardSectionHTML(allowBackBtn = false) {
                 <span style="font-weight:900;">${rankStr}</span>
                 <span style="font-weight:800;color:#ffffff;overflow:hidden;text-overflow:ellipsis;">${handleHtml}</span>
                 <span style="color:#38bdf8;font-weight:800;">${escapeHtml(e.yearGroup)}</span>
-                <span>
-                  <span style="display:inline-block;padding:2px 8px;border-radius:999px;font-size:0.71rem;border:1px solid ${h.border};background:${h.badgeBg};color:${h.text};">
-                    ${h.icon} ${h.name}
-                  </span>
-                </span>
                 <span class="rfb-lb-col-combo" style="color:#fde68a;font-weight:800;">🔥 ${Number(e.maxCombo) || 1}x</span>
                 <span style="text-align:right;font-weight:900;color:#ffffff;">${pts.toLocaleString()}</span>
               </div>
@@ -1126,7 +1122,6 @@ function renderLeaderboardSectionHTML(allowBackBtn = false) {
           <strong style="color:#fde68a;">END-OF-TERM SEASON PRIZE:</strong> Highest score holding <strong>#1 on the Season Rankings on the last day of term</strong> wins <del style="opacity: 0.65; text-decoration-thickness: 1.5px;">a Healthy Bunch of Broccoli 🥦</del> a <strong>Large Chocolate Bar</strong> from their teacher (keep your 4-digit Claim PIN to claim!).
         </div>
       </div>
-      <div class="rfb-house-strip">${houseHtml}</div>
       <div class="rfb-filter-bar">
         <div class="rfb-pill-row">
           <button type="button" class="rfb-filter-pill ${timeframe === 'weekly' ? 'active' : ''}" onclick="window.rfbSetLbTimeframe('weekly');">🔥 This Week</button>
@@ -1150,7 +1145,6 @@ function renderLeaderboardSectionHTML(allowBackBtn = false) {
           <span>Rank</span>
           <span>Historical Callsign</span>
           <span>Year</span>
-          <span>House</span>
           <span class="rfb-lb-col-combo">Combo</span>
           <span style="text-align:right;">${timeframe === 'weekly' ? 'Week Pts' : 'Season Pts'}</span>
         </div>
@@ -1223,7 +1217,9 @@ function renderEndSummaryHTML() {
         ${
           st.dailyCapped
             ? 'Daily point cap reached for today — great extra practice!'
-            : `Earned <strong>+${st.grantedLadderPts} Academic Blitz Pts</strong> &amp; <strong>+${st.grantedHousePts} House Pts</strong>!`
+            : st.pointsFrozen
+              ? `🔒 Points are frozen at midnight — final standings are locked!`
+              : `Earned <strong>+${st.grantedLadderPts} Academic Blitz Pts</strong>!`
         }
         ${
           st.isLegacy
@@ -1237,7 +1233,7 @@ function renderEndSummaryHTML() {
       <div class="rfb-submit-panel">
         <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
           <strong style="font-size:0.9rem;color:#ffffff;">
-            🏆 Claim +${rewards.ladderPts} Blitz Pts ${rewards.scholarBonus ? '<span style="color:#fbbf24;">(1.5x Scholar Bonus!)</span>' : ''} &amp; +${rewards.housePts} House Pts
+            🏆 Claim +${rewards.ladderPts} Blitz Pts ${rewards.scholarBonus ? '<span style="color:#fbbf24;">(1.5x Scholar Bonus!)</span>' : ''}
           </strong>
           <span style="font-size:0.72rem;color:#94a3b8;">Zero account needed — keep your 4-digit PIN to build your score</span>
         </div>
@@ -1265,14 +1261,7 @@ function renderEndSummaryHTML() {
               ${validYears.map((yg) => `<option value="${yg}" ${profile.yearGroup === yg ? 'selected' : ''}>${yg}</option>`).join('')}
             </select>
           </div>
-          <div class="rfb-field">
-            <label for="rfb-inp-house">House</label>
-            <select id="rfb-inp-house">
-              ${Object.values(SIEGE_HOUSES)
-                .map((h) => `<option value="${h.id}" ${profile.house === h.id ? 'selected' : ''}>${h.icon} ${h.name}</option>`)
-                .join('')}
-            </select>
-          </div>
+          <input type="hidden" id="rfb-inp-house" value="${escapeHtml(profile.house || 'victory')}" />
           <div class="rfb-field">
             <label for="rfb-inp-pin">4-Digit PIN</label>
             <input id="rfb-inp-pin" type="text" inputmode="numeric" maxlength="4" pattern="\\d{4}" value="${escapeHtml(profile.claimPin)}" required />
@@ -1286,7 +1275,7 @@ function renderEndSummaryHTML() {
   } else {
     submitBlockHtml = `
       <div class="rfb-feedback-box wrong" style="margin:12px 0;">
-        <strong>Almost on the Board!</strong> Score <strong>60%+ first-try accuracy</strong> (you got ${accuracy}%) to post to the Year-Group &amp; House Leaderboard. Hit <em>Play Shuffled Blitz</em> below to go again!
+        <strong>Almost on the Board!</strong> Score <strong>60%+ first-try accuracy</strong> (you got ${accuracy}%) to post to the Year-Group Leaderboard. Hit <em>Play Shuffled Blitz</em> below to go again!
       </div>
     `;
   }

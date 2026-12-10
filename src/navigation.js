@@ -102,7 +102,7 @@ function syncDynamicSeoMetadata(viewName, unitId, options = {}) {
         : activeEscape
           ? activeEscape.seoTitle
           : isRankings
-            ? 'School Rankings & House Cup | The History Revision Hub'
+            ? 'Hall of Fame & School Rankings | The History Revision Hub'
             : route
               ? route.seoTitle
               : DEFAULT_DOCUMENT_TITLE;
@@ -1152,7 +1152,7 @@ export function updateBreadcrumbs(customTrail = null) {
     else if (viewName === 'homework-studio') currentSectionLabel = 'Homework Studio & Diary';
     else if (viewName === 'competitions') currentSectionLabel = 'Competitions & Awards';
     else if (viewName === 'chess') currentSectionLabel = 'Chess Club';
-    else if (viewName === 'rankings') currentSectionLabel = 'School Rankings & House Cup';
+    else if (viewName === 'rankings') currentSectionLabel = 'Hall of Fame & Rankings';
     else if (viewName === 'decisions') currentSectionLabel = 'Decisions Game';
     else if (viewName === 'taboo') currentSectionLabel = 'Taboo Recall';
     else if (viewName === 'individuals') {

@@ -1950,7 +1950,7 @@ export function renderGcseDoNowPanelHTML({
             class="hh-donow-blitz-launch-btn"
             style="border-color: #cbd5e1; background: #f8fafc; color: #334155; box-shadow: none;"
             onclick="event.stopPropagation(); window.openSchoolRankingsModal ? window.openSchoolRankingsModal() : window.startDoNowSpeedRun(false, 'blitz', 'leaderboard');"
-            title="View Whole-School Rankings &amp; House Cup (End-of-Term Chocolate Bar Prize!)">
+            title="View Whole-School Rankings (End-of-Term Chocolate Bar Prize!)">
             <span>🍫 Rankings</span>
           </button>
 

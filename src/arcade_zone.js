@@ -224,7 +224,7 @@ const ARCADE_GAMES_CATALOG = [
     emoji: '🏰',
     icon: 'fa-chess-rook',
     title: 'Siege Defense',
-    subtitle: 'Endless Tower Defense • Campaign Draft & House Cup',
+    subtitle: 'Endless Tower Defense • Campaign Draft & Season Ladder',
     skillLabel: 'Endless Strategy',
     accent: '#10b981',
     desc: 'Build Ballistas, Frost Spires & Bombards against endless waves, draft extra units mid-run, and review your Top 5 missed facts.',
@@ -1188,7 +1188,7 @@ export async function renderArcadeView(options = {}) {
             <div class="gh-flagship-meta">
               <span class="gh-flagship-eyebrow">
                 <i class="fa-solid fa-chess-rook" aria-hidden="true"></i>
-                ${isKs2Context ? 'Tower Defence Adventure' : 'Endless Campaign · House Cup'}
+                ${isKs2Context ? 'Tower Defence Adventure' : 'Endless Campaign · Season Ladder'}
               </span>
               ${
                 siegeBest > 0

@@ -1583,6 +1583,28 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     return sBoard;
   }
 
+  // Scheduled automatic points freeze: midnight UK (GMT / UTC+0) at the end of 10 Dec 2026
+  const DEFAULT_POINTS_FREEZE_AT_MS = Date.parse('2026-12-11T00:00:00Z');
+
+  function resolvePointsFreezeState(board) {
+    const mode = String(board?.pointsFreezeMode || 'scheduled').trim().toLowerCase();
+    const freezeAt =
+      Number(board?.pointsFreezeAt) > 0
+        ? Number(board.pointsFreezeAt)
+        : DEFAULT_POINTS_FREEZE_AT_MS;
+    if (mode === 'frozen') {
+      return { isFrozen: true, freezeAt, mode: 'frozen' };
+    }
+    if (mode === 'open') {
+      return { isFrozen: false, freezeAt: 0, mode: 'open' };
+    }
+    return {
+      isFrozen: Date.now() >= freezeAt,
+      freezeAt,
+      mode: 'scheduled',
+    };
+  }
+
   async function creditSchoolRankingsBatch(credits = [], houseBonuses = []) {
     const validCredits = (Array.isArray(credits) ? credits : []).filter(
       (c) => c && (Number(c.xp) > 0 || Number(c.housePts) > 0),
@@ -1593,6 +1615,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     if (validCredits.length === 0 && validBonuses.length === 0) return;
 
     const sBoard = await readAndNormalizeSchoolBoard();
+    if (resolvePointsFreezeState(sBoard).isFrozen) return;
     const sEntries = Array.isArray(sBoard.entries) ? [...sBoard.entries] : [];
     const nextHouseTotals = {
       victory: Number(sBoard.houseTotals?.victory) || 0,
@@ -1774,6 +1797,23 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       return { ok: false, error: 'Please choose an official Historical Callsign from the list.' };
     }
     const board = await readAndNormalizeSchoolBoard();
+    const freezeState = resolvePointsFreezeState(board);
+    if (freezeState.isFrozen && source !== 'passport') {
+      return {
+        ok: true,
+        pointsFrozen: true,
+        pointsFreezeAt: freezeState.freezeAt,
+        pointsFreezeMode: freezeState.mode,
+        board: {
+          ...board,
+          pointsFrozen: true,
+          pointsFreezeAt: freezeState.freezeAt,
+          pointsFreezeMode: freezeState.mode,
+          podiumAudio: sanitizePodiumAudioForPublic(board.podiumAudio),
+          entries: sanitizeSchoolEntriesForPublic(board.entries),
+        },
+      };
+    }
     const pinHash = await computeDigest(`school_pin_v1:${rawPin}`);
     const slotKey = computePassportSlotKey(cleanCallsign, yearGroup);
     const entries = Array.isArray(board.entries) ? [...board.entries] : [];
@@ -2320,12 +2360,16 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       if (ctx && typeof ctx.waitUntil === 'function') {
         ctx.waitUntil(refreshJob);
       }
+      const freezeState = resolvePointsFreezeState(board);
       return new Response(
         JSON.stringify({
           ok: true,
           academicYear: board.academicYear,
           weekKey: board.weekKey,
           chessClaimWindowUntil: Number(board.chessClaimWindowUntil || 0),
+          pointsFrozen: freezeState.isFrozen,
+          pointsFreezeAt: freezeState.freezeAt,
+          pointsFreezeMode: freezeState.mode,
           reservedChessCallsigns,
           podiumAudio: sanitizePodiumAudioForPublic(board.podiumAudio),
           entries: sanitizeSchoolEntriesForPublic(board.entries),
@@ -4782,12 +4826,15 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         return new Response(JSON.stringify(syncRes), { status: 409, headers: secHeaders });
       }
 
+      const isFrozen = Boolean(syncRes.pointsFrozen);
       const reservedChessCallsigns = await getReservedChessCallsignsList();
       return new Response(
         JSON.stringify({
           ok: true,
-          grantedPts,
-          grantedHousePts,
+          pointsFrozen: isFrozen,
+          pointsFreezeAt: syncRes.pointsFreezeAt || 0,
+          grantedPts: isFrozen ? 0 : grantedPts,
+          grantedHousePts: isFrozen ? 0 : grantedHousePts,
           isDailyLogin,
           lessonsToday: nextBrowsedCount,
           academicYear: syncRes.board.academicYear,
@@ -4885,12 +4932,15 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         return new Response(JSON.stringify(syncRes), { status: 409, headers: secHeaders });
       }
 
+      const isFrozen = Boolean(syncRes.pointsFrozen);
       const reservedChessCallsigns = await getReservedChessCallsignsList();
       return new Response(
         JSON.stringify({
           ok: true,
-          grantedPts,
-          grantedHousePts,
+          pointsFrozen: isFrozen,
+          pointsFreezeAt: syncRes.pointsFreezeAt || 0,
+          grantedPts: isFrozen ? 0 : grantedPts,
+          grantedHousePts: isFrozen ? 0 : grantedHousePts,
           storiesToday: todayCount + 1,
           academicYear: syncRes.board.academicYear,
           weekKey: syncRes.board.weekKey,
@@ -5130,12 +5180,15 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         return new Response(JSON.stringify(syncRes), { status: 409, headers: secHeaders });
       }
 
+      const isFrozen = Boolean(syncRes.pointsFrozen);
       const reservedChessCallsigns = await getReservedChessCallsignsList();
       return new Response(
         JSON.stringify({
           ok: true,
-          grantedPts,
-          grantedHousePts,
+          pointsFrozen: isFrozen,
+          pointsFreezeAt: syncRes.pointsFreezeAt || 0,
+          grantedPts: isFrozen ? 0 : grantedPts,
+          grantedHousePts: isFrozen ? 0 : grantedHousePts,
           dailyCapped,
           isArcadeMode,
           isFlashcardMode,
@@ -5167,7 +5220,8 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     if (effectiveAction === 'siege_submit') {
       const rawCallsign = String(parsedPayload.callsign || '').trim();
       const callsign = await resolveAcceptedSubmissionCallsign(rawCallsign);
-      const house = String(parsedPayload.house || '').trim().toLowerCase();
+      const rawHouse = String(parsedPayload.house || '').trim().toLowerCase();
+      const house = ALLOWED_HOUSES.has(rawHouse) ? rawHouse : 'victory';
       const yearGroup = String(parsedPayload.yearGroup || '').trim().toUpperCase();
       const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
       const score = Math.max(0, Math.min(250000, Math.round(Number(parsedPayload.score) || 0)));
@@ -5178,12 +5232,6 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       if (!callsign) {
         return new Response(
           JSON.stringify({ ok: false, error: 'Please choose an official Historical Callsign from the list.' }),
-          { status: 400, headers: secHeaders },
-        );
-      }
-      if (!ALLOWED_HOUSES.has(house)) {
-        return new Response(
-          JSON.stringify({ ok: false, error: 'Please choose a valid House.' }),
           { status: 400, headers: secHeaders },
         );
       }
@@ -5231,6 +5279,25 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       const baseLadderPts = Math.min(60, Math.round(clampedScore / 2200) + wave * 2);
       const rawLadderPts = Math.round(baseLadderPts * scholarMult);
       const rawHousePts = Math.max(1, (wave >= 12 ? 1 : 0) + (accuracy >= 85 ? 1 : 0));
+
+      const schoolBoardForFreeze = await readAndNormalizeSchoolBoard();
+      const siegeFreeze = resolvePointsFreezeState(schoolBoardForFreeze);
+      if (siegeFreeze.isFrozen) {
+        const frozenSiege = await readAndNormalizeSiegeBoard();
+        return new Response(
+          JSON.stringify({
+            ok: true,
+            pointsFrozen: true,
+            pointsFreezeAt: siegeFreeze.freezeAt,
+            grantedLadderPts: 0,
+            grantedHousePts: 0,
+            entries: (frozenSiege.entries || []).slice(0, 20),
+            houseTotals: frozenSiege.houseTotals || { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+            updatedAt: frozenSiege.updatedAt || Date.now(),
+          }),
+          { status: 200, headers: secHeaders },
+        );
+      }
 
       const board = await readAndNormalizeSiegeBoard();
 
@@ -5348,7 +5415,8 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     if (effectiveAction === 'recall_submit') {
       const rawCallsign = String(parsedPayload.callsign || '').trim();
       const callsign = await resolveAcceptedSubmissionCallsign(rawCallsign);
-      const house = String(parsedPayload.house || '').trim().toLowerCase();
+      const rawHouse = String(parsedPayload.house || '').trim().toLowerCase();
+      const house = ALLOWED_HOUSES.has(rawHouse) ? rawHouse : 'victory';
       const yearGroup = String(parsedPayload.yearGroup || '').trim().toUpperCase();
       const rawPin = String(parsedPayload.claimPin || '').replace(/\D/g, '');
       const cardsMastered = Math.max(1, Math.min(40, Math.round(Number(parsedPayload.cardsMastered) || 1)));
@@ -5365,12 +5433,6 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       if (!callsign) {
         return new Response(
           JSON.stringify({ ok: false, error: 'Please choose an official Historical Callsign from the list.' }),
-          { status: 400, headers: secHeaders },
-        );
-      }
-      if (!ALLOWED_HOUSES.has(house)) {
-        return new Response(
-          JSON.stringify({ ok: false, error: 'Please choose a valid House.' }),
           { status: 400, headers: secHeaders },
         );
       }
@@ -5399,6 +5461,26 @@ Return ONLY the spoken script text with no quotes or markdown.`;
             error: 'Score at least 60% first-try accuracy to post to the Recall Blitz Leaderboard!',
           }),
           { status: 400, headers: secHeaders },
+        );
+      }
+
+      const recallSchoolBoardForFreeze = await readAndNormalizeSchoolBoard();
+      const recallFreeze = resolvePointsFreezeState(recallSchoolBoardForFreeze);
+      if (recallFreeze.isFrozen) {
+        const frozenRecall = await readAndNormalizeRecallBoard();
+        return new Response(
+          JSON.stringify({
+            ok: true,
+            pointsFrozen: true,
+            pointsFreezeAt: recallFreeze.freezeAt,
+            grantedLadderPts: 0,
+            grantedHousePts: 0,
+            entries: (frozenRecall.entries || []).slice(0, 20),
+            houseTotals: frozenRecall.houseTotals || { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 },
+            weekKey: frozenRecall.weekKey || '',
+            updatedAt: frozenRecall.updatedAt || Date.now(),
+          }),
+          { status: 200, headers: secHeaders },
         );
       }
 
@@ -5839,6 +5921,47 @@ Return ONLY the spoken script text with no quotes or markdown.`;
           ok: true,
           academicYear: nextBoard.academicYear,
           chessClaimWindowUntil,
+          reservedChessCallsigns,
+          entries: sanitizeSchoolEntriesForPublic(nextBoard.entries),
+          houseTotals: nextBoard.houseTotals,
+        }),
+        { status: 200, headers: secHeaders },
+      );
+    }
+
+    if (effectiveAction === 'school_set_points_freeze') {
+      const requestedMode = String(parsedPayload.mode || '').trim().toLowerCase();
+      const nextMode = ['frozen', 'open', 'scheduled'].includes(requestedMode)
+        ? requestedMode
+        : 'frozen';
+      const requestedFreezeAt = Number(parsedPayload.freezeAt || 0);
+      const [board, reservedChessCallsigns] = await Promise.all([
+        readAndNormalizeSchoolBoard(),
+        getReservedChessCallsignsList(),
+      ]);
+      const nextBoard = {
+        ...board,
+        pointsFreezeMode: nextMode,
+        pointsFreezeAt:
+          nextMode === 'scheduled'
+            ? requestedFreezeAt > 0
+              ? requestedFreezeAt
+              : DEFAULT_POINTS_FREEZE_AT_MS
+            : nextMode === 'frozen'
+              ? Date.now()
+              : 0,
+        updatedAt: Date.now(),
+      };
+      await writeStoreAndMemory(kv, schoolBoardKey, nextBoard);
+      const freezeState = resolvePointsFreezeState(nextBoard);
+      return new Response(
+        JSON.stringify({
+          ok: true,
+          academicYear: nextBoard.academicYear,
+          chessClaimWindowUntil: Number(nextBoard.chessClaimWindowUntil || 0),
+          pointsFrozen: freezeState.isFrozen,
+          pointsFreezeAt: freezeState.freezeAt,
+          pointsFreezeMode: freezeState.mode,
           reservedChessCallsigns,
           entries: sanitizeSchoolEntriesForPublic(nextBoard.entries),
           houseTotals: nextBoard.houseTotals,

@@ -238,7 +238,7 @@ export async function submitSiegeScore({
 
   const rewards = computeRunRewards(score, wave, accuracy);
   if (!rewards.eligible) {
-    return { ok: false, error: 'Reach at least 60% quiz accuracy to earn Season Ladder & House Points!' };
+    return { ok: false, error: 'Reach at least 60% quiz accuracy to earn Season Ladder Points!' };
   }
 
   if (isOfficial) {
@@ -288,6 +288,7 @@ export async function submitSiegeScore({
         });
         return {
           ok: true,
+          pointsFrozen: Boolean(remote.pointsFrozen),
           dailyCapped: Boolean(remote.dailyCapped),
           grantedLadderPts: remote.grantedLadderPts ?? grantedLadderPts,
           grantedHousePts: remote.grantedHousePts ?? grantedHousePts,
@@ -398,9 +399,6 @@ export function renderLeaderboardHTML(board, highlightKey = '') {
                 <span class="sd-lb-rank">${rankBadge}</span>
                 <span class="sd-lb-init" title="${e.callsign || 'Historical Scholar'}">${e.callsign || 'Historical Scholar'}</span>
                 <span class="sd-lb-year">${e.yearGroup}</span>
-                <span class="sd-lb-house" style="background:${h.badgeBg};border-color:${h.border};color:${h.text};">
-                  ${h.icon} ${h.name}
-                </span>
                 <span class="sd-lb-wave">W${e.wave}</span>
                 <span class="sd-lb-score">${pts.toLocaleString()}</span>
               </div>
@@ -415,13 +413,11 @@ export function renderLeaderboardHTML(board, highlightKey = '') {
         <strong>END-OF-TERM SEASON PRIZE:</strong> Whoever holds <strong>#1 on the Season Ladder on the last day of term</strong> receives <del style="opacity: 0.65; text-decoration-thickness: 1.5px;">a Healthy Bunch of Broccoli 🥦</del> a <strong>Large Chocolate Bar</strong> from their teacher (show your 4-digit Claim PIN to claim!).
       </div>
     </div>
-    <div class="sd-house-tally-grid">${houseStrip}</div>
     <div class="sd-lb-table">
       <div class="sd-lb-head">
         <span>Rank</span>
         <span>Callsign</span>
         <span>Year</span>
-        <span>House</span>
         <span>Best</span>
         <span style="text-align:right;">Season Pts</span>
       </div>
