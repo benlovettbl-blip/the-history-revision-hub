@@ -792,18 +792,21 @@ export async function recordRetrievalXp({
   accuracy = 100,
   score = 0,
   total = 5,
+  maxCombo = 0,
   requestedPts = 0,
   unitId = '',
   alsoAwardLocalXp = false,
 } = {}) {
   const cleanAcc = Math.max(0, Math.min(100, Math.round(Number(accuracy) || 0)));
   const cleanTotal = Math.max(1, Math.round(Number(total) || 5));
+  const safeScore = Number.isFinite(Number(score)) ? Math.max(0, Math.round(Number(score))) : 0;
+  const safeCombo = Math.max(0, Math.round(Number(maxCombo) || 0));
   const cleanReqPts = Math.max(0, Math.min(50, Math.round(Number(requestedPts) || 0)));
 
   const session = {
     mode: String(mode || 'quiz').toLowerCase(),
     accuracy: cleanAcc,
-    score: Math.round(Number(score) || 0),
+    score: safeScore,
     total: cleanTotal,
     requestedPts: cleanReqPts,
     unitId: String(unitId || (typeof window !== 'undefined' ? window.currentUnitId || '' : '')),
@@ -827,8 +830,10 @@ export async function recordRetrievalXp({
   ) {
     const museumRes = recordUnitRetrievalProgress({
       unitId: session.unitId,
-      cardsAnswered: Math.max(1, Math.round(Number(session.score) || cleanTotal)),
+      cardsAnswered: cleanTotal,
+      correctCount: safeScore,
       accuracy: cleanAcc,
+      maxCombo: safeCombo,
       totalCards: cleanTotal,
       source: session.mode,
     });
@@ -1372,7 +1377,7 @@ export function initStudyXpTracker() {
     const detail = ev?.detail;
     if (!detail || detail.skipCloudSync) return;
     const src = String(detail.source || 'quiz').toLowerCase();
-    if (['daily_login', 'active_reading', 'browsing', 'recall_blitz', 'literary_reading'].includes(src)) return;
+    if (['daily_login', 'active_reading', 'browsing', 'recall_blitz', 'blitz', 'literary_reading', 'restore'].includes(src)) return;
 
     let mode = 'quiz';
     if (['blitz_enigma', 'quacks_and_cures', 'weimar_desk'].includes(src)) {

@@ -18,6 +18,7 @@ import {
   getAllExhibitIds,
   getExhibitById,
   getUnitRelicCollection,
+  getUnitRelicTiersForCollection,
   isMuseumExcludedUnit,
 } from '../data/unit_relics.js';
 
@@ -51,6 +52,7 @@ function createEmptyUnitProgress() {
   return {
     runs: 0,
     cardsAnswered: 0,
+    correctAnswered: 0,
     bestAccuracy: 0,
     bestCombo: 0,
     hasPerfectRound: false,
@@ -70,6 +72,7 @@ export function loadUnitMuseumState() {
         byUnit[uId] = {
           runs: Math.max(0, Number(st.runs) || 0),
           cardsAnswered: Math.max(0, Number(st.cardsAnswered) || 0),
+          correctAnswered: Math.max(0, Number(st.correctAnswered ?? st.cardsAnswered) || 0),
           bestAccuracy: Math.max(0, Math.min(100, Number(st.bestAccuracy) || 0)),
           bestCombo: Math.max(0, Number(st.bestCombo) || 0),
           hasPerfectRound: Boolean(st.hasPerfectRound),
@@ -175,8 +178,18 @@ export function mergeCloudRelicIds(cloudIds = []) {
   return getUnlockedUnitExhibitIds();
 }
 
+let teacherPreviewAllExhibits = false;
+
 function isStaffModeDomActive() {
   return typeof document !== 'undefined' && Boolean(document.body?.classList?.contains('staff-mode-active'));
+}
+
+function isClassroomPreviewAllowed(isExternalView = false) {
+  return !isExternalView && isStaffModeDomActive();
+}
+
+function isClassroomPreviewActive(isExternalView = false) {
+  return isClassroomPreviewAllowed(isExternalView) && teacherPreviewAllExhibits;
 }
 
 export function isKs2MuseumScopeActive(explicitUnitId = '') {
@@ -227,6 +240,15 @@ export function refreshVisibleMuseumPills() {
     const prog = getUnitCabinetProgress(uid);
     if (prog.collection) {
       el.textContent = `${prog.unlockedCount}/${prog.total}`;
+    }
+  }
+  const liveCountPills = document.querySelectorAll('.hh-museum-live-count[data-museum-unit]');
+  for (const el of liveCountPills) {
+    const uid = el.getAttribute('data-museum-unit') || '';
+    const prog = getUnitCabinetProgress(uid);
+    if (prog.collection) {
+      const fmt = el.getAttribute('data-museum-format') === 'parens';
+      el.textContent = fmt ? `(${prog.unlockedCount}/${prog.total})` : `${prog.unlockedCount}/${prog.total}`;
     }
   }
   const topEl = document.getElementById('rfb-top-relic-count');
@@ -287,6 +309,7 @@ export function getUnitCabinetProgress(unitId, externalIds = null) {
 export function recordUnitRetrievalProgress({
   unitId = '',
   cardsAnswered = 0,
+  correctCount = null,
   accuracy = 0,
   maxCombo = 0,
   totalCards = 0,
@@ -305,25 +328,35 @@ export function recordUnitRetrievalProgress({
 
   const state = loadUnitMuseumState();
   const stats = state.byUnit[cleanUnit] || createEmptyUnitProgress();
-  const safeCards = Math.max(1, Math.round(Number(cardsAnswered) || 0));
+  const safeCards = Math.max(0, Math.round(Number(cardsAnswered) || 0));
+  const safeCorrect =
+    typeof correctCount === 'number' && Number.isFinite(correctCount)
+      ? Math.max(0, Math.round(correctCount))
+      : safeCards;
   const safeAcc = Math.max(0, Math.min(100, Math.round(Number(accuracy) || 0)));
   const safeCombo = Math.max(0, Math.round(Number(maxCombo) || 0));
-  const safeTotal = Math.max(1, Math.round(Number(totalCards) || safeCards));
+  const safeTotal = Math.max(1, Math.round(Number(totalCards) || safeCards || 1));
+  const isCloze = String(source || '').toLowerCase() === 'cloze';
 
   stats.runs += 1;
-  stats.cardsAnswered += safeCards;
-  stats.bestAccuracy = Math.max(stats.bestAccuracy, safeAcc);
-  stats.bestCombo = Math.max(stats.bestCombo, safeCombo);
-  if (safeAcc >= 100 && safeTotal >= 5) {
-    stats.hasPerfectRound = true;
+  stats.cardsAnswered += Math.max(safeCards, safeCorrect);
+  stats.correctAnswered = Math.max(0, Number(stats.correctAnswered) || 0) + safeCorrect;
+  if (!isCloze) {
+    stats.bestAccuracy = Math.max(stats.bestAccuracy, safeAcc);
+    stats.bestCombo = Math.max(stats.bestCombo, safeCombo);
+    if (safeAcc >= 100 && safeTotal >= 10) {
+      stats.hasPerfectRound = true;
+    }
   }
 
   const existingSet = new Set([...(stats.unlockedIds || []), ...(state.cloudIds || [])]);
   const newlyUnlocked = [];
+  const tiers = getUnitRelicTiersForCollection(collection);
+  const orderedExhibits = [...collection.exhibits].sort((a, b) => a.tier - b.tier);
 
-  for (const ex of collection.exhibits) {
+  for (const ex of orderedExhibits) {
     if (existingSet.has(ex.id)) continue;
-    const tierDef = UNIT_RELIC_TIERS.find((t) => t.tier === ex.tier);
+    const tierDef = tiers.find((t) => t.tier === ex.tier);
     if (tierDef && tierDef.check(stats, { source, accuracy: safeAcc, totalCards: safeTotal })) {
       stats.unlockedIds.push(ex.id);
       existingSet.add(ex.id);
@@ -332,6 +365,8 @@ export function recordUnitRetrievalProgress({
         unitId: collection.unitId,
         unitTitle: collection.title,
       });
+    } else {
+      break;
     }
   }
 
@@ -400,10 +435,14 @@ export function renderUnitMuseumGridHTML(
   }
 
   const isExternalView = Array.isArray(externalIds);
+  const previewAllowed = isClassroomPreviewAllowed(isExternalView);
+  const previewActive = isClassroomPreviewActive(isExternalView);
+  const tiers = getUnitRelicTiersForCollection(col);
   const cardsHtml = col.exhibits
     .map((ex) => {
-      const isUnlocked = prog.unlockedSet.has(ex.id);
-      const tierDef = UNIT_RELIC_TIERS.find((t) => t.tier === ex.tier);
+      const actuallyUnlocked = prog.unlockedSet.has(ex.id);
+      const isUnlocked = actuallyUnlocked || previewActive;
+      const tierDef = tiers.find((t) => t.tier === ex.tier);
       const pInfo = !isExternalView && tierDef ? tierDef.progress(prog.stats) : null;
       const pct = pInfo && pInfo.target > 0 ? Math.min(100, Math.round((pInfo.current / pInfo.target) * 100)) : 0;
       const imgUrl = escapeHtml(resolveExhibitImgUrl(ex.image));
@@ -419,7 +458,7 @@ export function renderUnitMuseumGridHTML(
             <img src="${imgUrl}" alt="${escapeHtml(ex.name)}" loading="lazy" decoding="async" />
             <span class="hh-museum-tier-corner">Exhibit ${ex.tier}</span>
             <span class="hh-museum-badge-corner ${isUnlocked ? 'unlocked' : 'locked'}">
-              ${isUnlocked ? '✓ Collected' : '🔒 Locked'}
+              ${actuallyUnlocked ? '✓ Collected' : previewActive ? '👁️ Preview' : '🔒 Locked'}
             </span>
           </div>
           <div class="hh-museum-card-body">
@@ -453,12 +492,19 @@ export function renderUnitMuseumGridHTML(
           <p class="hh-museum-subtitle">
             ${
               col.keyStage === 'KS2'
-                ? `KS2 &bull; ${escapeHtml(col.era)} &bull; Complete Quick Recall or Quizzes to unlock and inspect all 6 real museum objects.`
-                : `${escapeHtml(col.keyStage)} &bull; ${escapeHtml(col.era)} &bull; Complete Solo Blitz or Unit Quizzes to unlock and inspect all 6 authentic archival objects.`
+                ? `KS2 &bull; ${escapeHtml(col.era)} &bull; Complete Quick Recall or Quizzes to unlock all 6 real museum objects in order.`
+                : `${escapeHtml(col.keyStage)} &bull; ${escapeHtml(col.era)} &bull; Complete Solo Blitz or Unit Quizzes to unlock all 6 authentic archival objects in order.`
             }
           </p>
         </div>
         <div class="hh-museum-header-actions">
+          ${
+            previewAllowed
+              ? `<button type="button" class="hh-museum-action-pill ${previewActive ? 'is-preview-active' : 'secondary'}" onclick="window._hhToggleMuseumTeacherPreview && window._hhToggleMuseumTeacherPreview();">
+                  ${previewActive ? '👁️ Exit Classroom Preview' : '👁️ Classroom Preview (Show All 6)'}
+                </button>`
+              : ''
+          }
           ${
             showAllUnitsBtn && scoped.unitIds.length > 1
               ? `<button type="button" class="hh-museum-action-pill secondary" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: 'ALL' });">
@@ -477,13 +523,21 @@ export function renderUnitMuseumGridHTML(
       </div>
 
       ${
+        previewActive
+          ? `<div class="hh-museum-preview-banner">
+              <span><strong>👁️ Classroom Preview Active</strong> — all 6 exhibits are open for whiteboard discussion. Pupil progress is not modified.</span>
+            </div>`
+          : ''
+      }
+
+      ${
         viewerCallsign
           ? `<div class="hh-museum-scholar-banner">
               <span><strong>Scholar Archive Inspection:</strong> ${escapeHtml(viewerCallsign)}</span>
               <span><strong>${prog.unlockedCount}/${prog.total}</strong> exhibits collected in this unit</span>
             </div>`
           : `<div class="hh-museum-stats-strip">
-              <div class="hh-museum-stat-item"><strong>${prog.stats.cardsAnswered}</strong><span>Unit Qs Answered</span></div>
+              <div class="hh-museum-stat-item"><strong>${Math.max(0, Number(prog.stats.correctAnswered ?? prog.stats.cardsAnswered) || 0)}</strong><span>Correct Qs</span></div>
               <div class="hh-museum-stat-item"><strong>${prog.stats.bestAccuracy}%</strong><span>Best Accuracy</span></div>
               <div class="hh-museum-stat-item"><strong>${prog.stats.bestCombo}x</strong><span>Best Combo</span></div>
               <div class="hh-museum-stat-item"><strong>${prog.stats.runs}</strong><span>Unit Rounds</span></div>
@@ -500,6 +554,7 @@ export function renderMultiUnitMuseumShelfHTML({ externalIds = null, viewerCalls
   const totalPossible = scoped.totalCount;
   const totalUnlocked = scoped.unlockedCount;
 
+  const previewActive = isClassroomPreviewActive(Boolean(externalIds));
   const cardsHtml = scoped.unitIds.map((uid) => {
     const prog = getUnitCabinetProgress(uid, externalIds);
     const col = prog.collection;
@@ -508,7 +563,8 @@ export function renderMultiUnitMuseumShelfHTML({ externalIds = null, viewerCalls
 
     const thumbsHtml = col.exhibits
       .map((ex) => {
-        const unlocked = prog.unlockedSet.has(ex.id);
+        const actuallyUnlocked = prog.unlockedSet.has(ex.id);
+        const unlocked = actuallyUnlocked || previewActive;
         const safeId = escapeHtml(ex.id).replace(/'/g, "\\'");
         return `
           <button
@@ -645,7 +701,7 @@ function renderCabinetDialogContent() {
 
   dlg.innerHTML = `
     <div class="hh-museum-dialog-inner">
-      <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;flex-wrap:wrap;">
+      <div class="hh-museum-dialog-topbar">
         <div class="hh-museum-unit-tabs" style="margin-bottom:0;">${tabsHtml}</div>
         <button type="button" class="hh-museum-action-pill secondary" onclick="document.getElementById('hh-museum-cabinet-dialog')?.close();">
           <i class="fa-solid fa-xmark"></i> Close
@@ -696,12 +752,16 @@ export function openMuseumExhibitLightbox(exhibitId, isUnlocked = true) {
   const dlg = ensureDialog('hh-museum-exhibit-dialog', 'hh-museum-lightbox-dialog');
   if (!dlg) return;
 
-  const tierDef = UNIT_RELIC_TIERS.find((t) => t.tier === ex.tier);
+  const effectiveUnlocked = Boolean(
+    isUnlocked || isClassroomPreviewActive(Boolean(activeCabinetState.externalIds)),
+  );
+  const tiers = getUnitRelicTiersForCollection(ex);
+  const tierDef = tiers.find((t) => t.tier === ex.tier) || UNIT_RELIC_TIERS.find((t) => t.tier === ex.tier);
   const imgUrl = escapeHtml(resolveExhibitImgUrl(ex.image));
 
   dlg.innerHTML = `
     <div class="hh-museum-lightbox-plate">
-      <img src="${imgUrl}" alt="${escapeHtml(ex.name)}" style="${isUnlocked ? '' : 'filter:grayscale(1) brightness(0.45);'}" />
+      <img src="${imgUrl}" alt="${escapeHtml(ex.name)}" style="${effectiveUnlocked ? '' : 'filter:grayscale(1) brightness(0.45);'}" />
     </div>
     <div class="hh-museum-lightbox-body">
       <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;">
@@ -720,7 +780,7 @@ export function openMuseumExhibitLightbox(exhibitId, isUnlocked = true) {
       </div>
 
       ${
-        isUnlocked
+        effectiveUnlocked
           ? `<p class="hh-museum-lightbox-placard">${escapeHtml(ex.placard)}</p>
              <div class="hh-museum-lightbox-significance">
                <strong style="color:#fbbf24;">Why This Object Matters:</strong> ${escapeHtml(ex.whyItMatters)}
@@ -754,7 +814,7 @@ export function showExhibitUnlockToast(newlyUnlocked = []) {
     'position:fixed',
     'right:16px',
     'bottom:154px',
-    'z-index:9995',
+    'z-index:1000010',
     'background:linear-gradient(135deg,#0f172a 0%,#1e293b 100%)',
     'border:1.5px solid #fbbf24',
     'color:#f8fafc',
@@ -807,5 +867,13 @@ if (typeof window !== 'undefined') {
   window._hhSwitchCabinetUnit = function (unitId) {
     activeCabinetState.unitId = unitId || 'ALL';
     renderCabinetDialogContent();
+  };
+  window._hhToggleMuseumTeacherPreview = function () {
+    if (!isStaffModeDomActive()) return;
+    teacherPreviewAllExhibits = !teacherPreviewAllExhibits;
+    renderCabinetDialogContent();
+    if (typeof window.rfbRerenderIfOpen === 'function') {
+      window.rfbRerenderIfOpen();
+    }
   };
 }

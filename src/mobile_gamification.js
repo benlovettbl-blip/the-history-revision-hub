@@ -1091,7 +1091,7 @@ function restoreFromBackupCodeString(rawCode) {
       if (typeof window !== 'undefined') {
         window.dispatchEvent(
           new CustomEvent('hh-gamification-updated', {
-            detail: { xp: cleanGami.xp, streak: cleanGami.streak, source: 'restore' },
+            detail: { xp: cleanGami.xp, streak: cleanGami.streak, source: 'restore', skipCloudSync: true },
           }),
         );
       }
@@ -1116,6 +1116,7 @@ function restoreFromBackupCodeString(rawCode) {
           cleanByUnit[uId] = {
             runs: Math.max(0, Number(st.runs) || 0),
             cardsAnswered: Math.max(0, Number(st.cardsAnswered) || 0),
+            correctAnswered: Math.max(0, Number(st.correctAnswered ?? st.cardsAnswered) || 0),
             bestAccuracy: Math.max(0, Math.min(100, Number(st.bestAccuracy) || 0)),
             bestCombo: Math.max(0, Number(st.bestCombo) || 0),
             hasPerfectRound: Boolean(st.hasPerfectRound),
@@ -1132,7 +1133,7 @@ function restoreFromBackupCodeString(rawCode) {
                 .map((x) => String(x || '').trim())
                 .filter((id) => /^[a-z0-9_]{3,36}$/.test(id)),
             ),
-          ).slice(0, 80)
+          ).slice(0, 240)
         : [];
       saveUnitMuseumState({ byUnit: cleanByUnit, cloudIds: cleanCloudIds });
       refreshVisibleMuseumPills();

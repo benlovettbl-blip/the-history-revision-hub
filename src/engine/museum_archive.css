@@ -72,6 +72,29 @@
   color: #ffffff;
 }
 
+.hh-museum-action-pill.is-preview-active {
+  border-color: rgba(52, 211, 153, 0.72);
+  background: rgba(16, 185, 129, 0.22);
+  color: #a7f3d0;
+}
+
+.hh-museum-action-pill.is-preview-active:hover {
+  border-color: #34d399;
+  background: rgba(16, 185, 129, 0.34);
+  color: #ffffff;
+}
+
+.hh-museum-preview-banner {
+  padding: 9px 13px;
+  margin-bottom: 14px;
+  border-radius: 11px;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(52, 211, 153, 0.42);
+  font-size: 0.8rem;
+  color: #d1fae5;
+  line-height: 1.4;
+}
+
 .hh-museum-stats-strip {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -312,12 +335,45 @@
 }
 
 /* Unit Tabs & Multi-Unit Shelf (Modal & Teacher Inspection) */
+.hh-museum-dialog-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
 .hh-museum-unit-tabs {
   display: flex;
   align-items: center;
   gap: 6px;
   flex-wrap: wrap;
   margin-bottom: 14px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+@media (max-width: 760px) {
+  .hh-museum-dialog-topbar {
+    flex-wrap: nowrap;
+  }
+  .hh-museum-unit-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    max-width: 100%;
+    padding-bottom: 4px;
+  }
+  .hh-museum-unit-tabs::-webkit-scrollbar {
+    display: none;
+  }
+  .hh-museum-unit-tab {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
 }
 
 .hh-museum-unit-tab {

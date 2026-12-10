@@ -864,6 +864,7 @@ function renderMcqStage(rootEl) {
           accuracy: accPct,
           score: mcq.correctCount,
           total,
+          maxCombo: mcq.maxCombo || 0,
           requestedPts: base,
           unitId: arenaSession.unitId,
         });

@@ -20,6 +20,8 @@ import {
   renderMarkingView,
 } from './views.js'; // Trigger HMR
 import { isStaffModeActive, getUnitCatalogEntry } from './data/unit_resources_catalog.js';
+import { getUnitRelicCollection, isMuseumExcludedUnit } from './data/unit_relics.js';
+import { getUnitCabinetProgress } from './engine/museum_archive.js';
 import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from './utils/ks2_mode.js';
 import {
   isUnitAllowedForSchool,
@@ -2946,13 +2948,38 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   if (navUnitRankings) {
     navUnitRankings.style.display = showUnitRankings ? 'flex' : 'none';
   }
+  const navUnitMuseum = document.getElementById('nav-unit-museum');
+  const showUnitMuseum = Boolean(
+    !isLocked && unitId && !isMuseumExcludedUnit(unitId) && getUnitRelicCollection(unitId),
+  );
+  if (navUnitMuseum) {
+    if (showUnitMuseum) {
+      const mProg = getUnitCabinetProgress(unitId);
+      const countEl = document.getElementById('nav-unit-museum-count');
+      if (countEl && mProg.collection) {
+        countEl.setAttribute('data-museum-unit', unitId);
+        countEl.textContent = `(${mProg.unlockedCount}/${mProg.total})`;
+      }
+      navUnitMuseum.style.display = 'flex';
+      navUnitMuseum.onclick = (e) => {
+        if (e) e.stopPropagation();
+        if (typeof window.hhOpenMuseumCabinet === 'function') {
+          window.hhOpenMuseumCabinet({ unitId });
+        }
+      };
+    } else {
+      navUnitMuseum.style.display = 'none';
+      navUnitMuseum.onclick = null;
+    }
+  }
   const playGroupLbl = document.getElementById('sidebar-unit-group-play');
   if (playGroupLbl) {
     playGroupLbl.style.display = isGamesHubEnabledForSchool() ? '' : 'none';
   }
   const exploreGroupLbl = document.getElementById('sidebar-unit-group-explore');
   if (exploreGroupLbl) {
-    exploreGroupLbl.style.display = showUnitResearchLabs || showUnitRankings ? '' : 'none';
+    exploreGroupLbl.style.display =
+      showUnitResearchLabs || showUnitRankings || showUnitMuseum ? '' : 'none';
   }
   const reviseGroupLbl = document.getElementById('sidebar-unit-group-revise');
   if (reviseGroupLbl) {

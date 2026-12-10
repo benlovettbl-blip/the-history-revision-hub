@@ -13,6 +13,7 @@
  */
 
 import './rapid_fire_blitz.css';
+import { getAssetUrl } from './assets.js';
 import { updateLeitnerBox, generateQuestionId } from '../storage.js';
 import { awardXp, getGamificationSummary } from '../mobile_gamification.js';
 import {
@@ -888,16 +889,6 @@ function finalizeBlitzRunIfNeeded() {
       !blitzState.lastSubmitStatus?.ok,
   );
 
-  // Sync with Hub global XP & Daily Streak (also syncs participation XP to Rankings if <60% or not yet logged in)
-  try {
-    awardXp({
-      amount: Math.max(15, Math.min(120, Math.round(blitzState.xpEarned / 2))),
-      source: willAutoBankBlitzLadder ? 'recall_blitz' : 'blitz',
-      unitId: blitzState.unitId,
-      skipCloudSync: willAutoBankBlitzLadder,
-    });
-  } catch (_) {}
-
   const hubSummary = getGamificationSummary();
   const isExcludedUnit = isMuseumExcludedUnit(blitzState.unitId);
   const stats = loadBlitzStats();
@@ -921,13 +912,24 @@ function finalizeBlitzRunIfNeeded() {
 
   const museumRes = recordUnitRetrievalProgress({
     unitId: blitzState.unitId,
-    cardsAnswered: blitzState.masteredOrigIndices.size,
+    cardsAnswered: totalCards,
+    correctCount: blitzState.masteredOrigIndices.size,
     accuracy,
     maxCombo: blitzState.maxCombo,
     totalCards,
     source: 'blitz',
   });
   blitzState.newlyUnlockedExhibits = museumRes.newlyUnlocked || [];
+
+  // Sync with Hub global XP & Daily Streak without double-counting into Museum Archive
+  try {
+    awardXp({
+      amount: Math.max(15, Math.min(120, Math.round(blitzState.xpEarned / 2))),
+      source: 'recall_blitz',
+      unitId: blitzState.unitId,
+      skipCloudSync: true,
+    });
+  } catch (_) {}
 
   if (blitzState.newlyUnlockedExhibits.length > 0 || unlocked.length > 0) {
     playBlitzTone('relic');
@@ -1125,9 +1127,10 @@ function renderEndSummaryHTML() {
     ? (blitzState.newlyUnlockedExhibits || [])
         .map((ex) => {
           const safeId = escapeHtml(ex.id).replace(/'/g, "\\'");
+          const imgUrl = escapeHtml(getAssetUrl(`/${ex.image.replace(/^\/+/, '')}`));
           return `
           <div class="rfb-relic-unlock-toast" style="cursor:pointer;" onclick="window.hhOpenMuseumExhibit && window.hhOpenMuseumExhibit('${safeId}', true);">
-            <img src="/${escapeHtml(ex.image.replace(/^\/+/, ''))}" alt="${escapeHtml(ex.name)}" style="width:58px;height:44px;object-fit:cover;border-radius:8px;border:1px solid rgba(251,191,36,0.7);flex-shrink:0;" />
+            <img src="${imgUrl}" alt="${escapeHtml(ex.name)}" style="width:58px;height:44px;object-fit:cover;border-radius:8px;border:1px solid rgba(251,191,36,0.7);flex-shrink:0;" />
             <div style="flex:1;min-width:0;">
               <div style="font-size:0.7rem;font-weight:900;color:#fbbf24;text-transform:uppercase;letter-spacing:0.05em;">
                 🏛️ Added to ${escapeHtml(ex.unitTitle || 'Unit')} Museum Archive!
@@ -1599,6 +1602,9 @@ if (typeof window !== 'undefined') {
 
   window.rfbSwitchSubTab = function (tab) {
     if (!blitzState) return;
+    if (tab === 'leaderboard' && !isRankingsBannerEnabledForSchool()) {
+      tab = 'play';
+    }
     blitzState.tab = tab;
     if (tab === 'leaderboard') {
       fetchRecallLeaderboard().then((board) => {
@@ -1609,6 +1615,12 @@ if (typeof window !== 'undefined') {
       });
     }
     renderSoloBlitzIntoStage();
+  };
+
+  window.rfbRerenderIfOpen = function () {
+    if (isSoloBlitzActive()) {
+      renderSoloBlitzIntoStage();
+    }
   };
 
   window.rfbSetLbTimeframe = function (tf) {

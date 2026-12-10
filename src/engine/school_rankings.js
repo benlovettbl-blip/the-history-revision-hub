@@ -406,7 +406,7 @@ export function upsertLocalSchoolMirror({
           ...(Array.isArray(prev.relicIds) ? prev.relicIds : []),
           ...(Array.isArray(relicIds) ? relicIds : []),
         ]),
-      ).slice(0, 80),
+      ).slice(0, 240),
       relicsCount: Math.max(
         Number(prev.relicsCount) || 0,
         Number(relicsCount) || 0,
@@ -442,7 +442,7 @@ export function upsertLocalSchoolMirror({
       chessPts: 0,
       maxCombo,
       bestWave: wave,
-      relicIds: Array.isArray(relicIds) ? relicIds.slice(0, 80) : [],
+      relicIds: Array.isArray(relicIds) ? relicIds.slice(0, 240) : [],
       relicsCount: Math.max(Number(relicsCount) || 0, Array.isArray(relicIds) ? relicIds.length : 0),
       pinLocked: true,
       updatedAt: Date.now(),
@@ -612,10 +612,7 @@ export async function togglePupilStealthOnCloud(passport, nextStealth) {
   }
 
   if (isLocalDevWithoutFunctions()) {
-    if (source !== 'passport' && isPointsCurrentlyFrozen()) {
-    return readLocalSchoolBoard();
-  }
-  const board = readLocalSchoolBoard();
+    const board = readLocalSchoolBoard();
     const entries = Array.isArray(board.entries) ? [...board.entries] : [];
     const idx = entries.findIndex((e) => e && e.callsign && e.callsign.toLowerCase() === cleanCallsign.toLowerCase());
     if (idx >= 0) {
@@ -670,10 +667,7 @@ export async function migratePupilPassportOnCloud({ oldCallsign = '', newCallsig
   }
 
   if (isLocalDevWithoutFunctions()) {
-    if (source !== 'passport' && isPointsCurrentlyFrozen()) {
-    return readLocalSchoolBoard();
-  }
-  const board = readLocalSchoolBoard();
+    const board = readLocalSchoolBoard();
     const entries = Array.isArray(board.entries) ? [...board.entries] : [];
     const oldLower = prevName.toLowerCase();
     const newLower = cleanNew.toLowerCase();
@@ -2135,6 +2129,7 @@ function buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium = tr
                 <div class="wsr-podium-sub-row">
                   ${speakBtn}
                   ${trophyBadge}
+                  ${museumPillHtml}
                   ${isMe ? '<span class="wsr-me-tag">You</span>' : ''}
                   ${staffStealthBadge}
                 </div>

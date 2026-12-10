@@ -31,72 +31,120 @@ export function isMuseumExcludedUnit(unitId) {
   return EXCLUDED_MUSEUM_UNITS.has(clean);
 }
 
-export const UNIT_RELIC_TIERS = [
-  {
-    tier: 1,
-    requirement: 'Complete 1 Solo Blitz or Quiz round in this unit.',
-    check: (stats) => (Number(stats?.runs) || 0) >= 1,
-    progress: (stats) => ({
-      current: Math.min(1, Number(stats?.runs) || 0),
-      target: 1,
-      label: `${Math.min(1, Number(stats?.runs) || 0)}/1 round`,
-    }),
-  },
-  {
-    tier: 2,
-    requirement: 'Answer 15 retrieval questions in this unit.',
-    check: (stats) => (Number(stats?.cardsAnswered) || 0) >= 15,
-    progress: (stats) => {
-      const cur = Math.min(15, Number(stats?.cardsAnswered) || 0);
-      return { current: cur, target: 15, label: `${cur}/15 Qs` };
+const getCorrect = (stats) => Math.max(0, Number(stats?.correctAnswered ?? stats?.cardsAnswered) || 0);
+
+function buildSequentialTiers({
+  t1Correct,
+  t2Correct,
+  t3Correct,
+  t4Correct,
+  t5Correct,
+  t6Correct,
+}) {
+  return [
+    {
+      tier: 1,
+      requirement: `Complete 1 round (60%+) or get ${t1Correct} correct answers in this unit.`,
+      check: (stats) =>
+        ((Number(stats?.runs) || 0) >= 1 && (Number(stats?.bestAccuracy) || 0) >= 60) ||
+        getCorrect(stats) >= t1Correct,
+      progress: (stats) => {
+        const correct = getCorrect(stats);
+        const cur = Math.min(t1Correct, correct);
+        return {
+          current: cur,
+          target: t1Correct,
+          label: `${cur}/${t1Correct} correct (or 60%+ round)`,
+        };
+      },
     },
-  },
-  {
-    tier: 3,
-    requirement: 'Hit 80%+ accuracy in a round for this unit.',
-    check: (stats) => (Number(stats?.bestAccuracy) || 0) >= 80,
-    progress: (stats) => {
-      const cur = Math.min(80, Number(stats?.bestAccuracy) || 0);
-      return { current: cur, target: 80, label: `Best: ${cur}% / 80%` };
+    {
+      tier: 2,
+      requirement: `Answer ${t2Correct} retrieval questions correctly in this unit.`,
+      check: (stats) => getCorrect(stats) >= t2Correct,
+      progress: (stats) => {
+        const cur = Math.min(t2Correct, getCorrect(stats));
+        return { current: cur, target: t2Correct, label: `${cur}/${t2Correct} correct` };
+      },
     },
-  },
-  {
-    tier: 4,
-    requirement: 'Reach a 5x Blitz combo or complete 3 rounds in this unit.',
-    check: (stats) => (Number(stats?.bestCombo) || 0) >= 5 || (Number(stats?.runs) || 0) >= 3,
-    progress: (stats) => {
-      const combo = Number(stats?.bestCombo) || 0;
-      const runs = Number(stats?.runs) || 0;
-      if (combo >= runs) {
-        const cur = Math.min(5, combo);
-        return { current: cur, target: 5, label: `Combo: ${cur}/5x` };
-      }
-      const cur = Math.min(3, runs);
-      return { current: cur, target: 3, label: `${cur}/3 rounds` };
+    {
+      tier: 3,
+      requirement: `Get ${t3Correct} correct answers and hit 75%+ accuracy in a round.`,
+      check: (stats) => getCorrect(stats) >= t3Correct && (Number(stats?.bestAccuracy) || 0) >= 75,
+      progress: (stats) => {
+        const correct = getCorrect(stats);
+        if (correct < t3Correct) {
+          return { current: correct, target: t3Correct, label: `${correct}/${t3Correct} correct` };
+        }
+        const bestAcc = Math.min(75, Number(stats?.bestAccuracy) || 0);
+        return { current: bestAcc, target: 75, label: `Best: ${bestAcc}% / 75%` };
+      },
     },
-  },
-  {
-    tier: 5,
-    requirement: 'Answer 40 cumulative retrieval questions in this unit.',
-    check: (stats) => (Number(stats?.cardsAnswered) || 0) >= 40,
-    progress: (stats) => {
-      const cur = Math.min(40, Number(stats?.cardsAnswered) || 0);
-      return { current: cur, target: 40, label: `${cur}/40 Qs` };
+    {
+      tier: 4,
+      requirement: `Get ${t4Correct} correct answers across at least 3 rounds in this unit.`,
+      check: (stats) => getCorrect(stats) >= t4Correct && (Number(stats?.runs) || 0) >= 3,
+      progress: (stats) => {
+        const correct = getCorrect(stats);
+        if (correct < t4Correct) {
+          return { current: correct, target: t4Correct, label: `${correct}/${t4Correct} correct` };
+        }
+        const runs = Math.min(3, Number(stats?.runs) || 0);
+        return { current: runs, target: 3, label: `${runs}/3 rounds` };
+      },
     },
-  },
-  {
-    tier: 6,
-    requirement: 'Score 100% in a round (5+ Qs) or answer 75+ questions in this unit.',
-    check: (stats) => Boolean(stats?.hasPerfectRound) || (Number(stats?.cardsAnswered) || 0) >= 75,
-    progress: (stats) => {
-      if (stats?.hasPerfectRound) {
-        return { current: 75, target: 75, label: '100% achieved' };
-      }
-      const cur = Math.min(75, Number(stats?.cardsAnswered) || 0);
-      return { current: cur, target: 75, label: `${cur}/75 Qs or 100%` };
+    {
+      tier: 5,
+      requirement: `Get ${t5Correct} correct answers and hit 80%+ accuracy in a round.`,
+      check: (stats) => getCorrect(stats) >= t5Correct && (Number(stats?.bestAccuracy) || 0) >= 80,
+      progress: (stats) => {
+        const correct = getCorrect(stats);
+        if (correct < t5Correct) {
+          return { current: correct, target: t5Correct, label: `${correct}/${t5Correct} correct` };
+        }
+        const bestAcc = Math.min(80, Number(stats?.bestAccuracy) || 0);
+        return { current: bestAcc, target: 80, label: `Best: ${bestAcc}% / 80%` };
+      },
     },
-  },
-];
+    {
+      tier: 6,
+      requirement: `Get ${t6Correct} correct answers across at least 5 rounds to complete the archive.`,
+      check: (stats) => getCorrect(stats) >= t6Correct && (Number(stats?.runs) || 0) >= 5,
+      progress: (stats) => {
+        const correct = getCorrect(stats);
+        if (correct < t6Correct) {
+          return { current: correct, target: t6Correct, label: `${correct}/${t6Correct} correct` };
+        }
+        const runs = Math.min(5, Number(stats?.runs) || 0);
+        return { current: runs, target: 5, label: `${runs}/5 rounds` };
+      },
+    },
+  ];
+}
+
+export const UNIT_RELIC_TIERS = buildSequentialTiers({
+  t1Correct: 8,
+  t2Correct: 20,
+  t3Correct: 35,
+  t4Correct: 55,
+  t5Correct: 75,
+  t6Correct: 100,
+});
+
+export const KS2_UNIT_RELIC_TIERS = buildSequentialTiers({
+  t1Correct: 5,
+  t2Correct: 12,
+  t3Correct: 22,
+  t4Correct: 35,
+  t5Correct: 50,
+  t6Correct: 65,
+});
+
+export function getUnitRelicTiersForCollection(collection) {
+  return String(collection?.keyStage || '').toUpperCase() === 'KS2'
+    ? KS2_UNIT_RELIC_TIERS
+    : UNIT_RELIC_TIERS;
+}
 
 export const UNIT_RELIC_COLLECTIONS = {
   medieval_england: {

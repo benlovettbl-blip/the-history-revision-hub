@@ -8,6 +8,8 @@ import {
 } from './storage.js';
 import { state } from './state.js';
 import { recordRetrievalXp, recordFlashcardCardMastery } from './engine/study_xp_tracker.js';
+import { getUnitRelicCollection, isMuseumExcludedUnit } from './data/unit_relics.js';
+import { getUnitCabinetProgress } from './engine/museum_archive.js';
 
 export function renderQuizZone(container, unitData) {
   // --- 1. DATA PREPARATION ---
@@ -186,6 +188,24 @@ export function renderQuizZone(container, unitData) {
   const initialRedCount = initialWeak.filter((w) => w.tier === 'red').length;
   const initialAmberCount = initialWeak.filter((w) => w.tier === 'amber').length;
 
+  const hasUnitMuseum = Boolean(
+    curUnit && !isMuseumExcludedUnit(curUnit) && getUnitRelicCollection(curUnit),
+  );
+  const unitMuseumProg = hasUnitMuseum ? getUnitCabinetProgress(curUnit) : null;
+  const safeMuseumUnit = String(curUnit || '').replace(/'/g, "\\'");
+  const museumHeaderPillHtml = unitMuseumProg?.collection
+    ? `<div style="margin-top: 10px;">
+         <button
+           type="button"
+           id="quiz-zone-museum-pill"
+           onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: '${safeMuseumUnit}' });"
+           style="display: inline-flex; align-items: center; gap: 7px; padding: 6px 14px; border-radius: 999px; border: 1.5px solid rgba(251, 191, 36, 0.55); background: rgba(15, 23, 42, 0.72); color: #fde68a; font-size: 0.82rem; font-weight: 800; cursor: pointer; box-shadow: 0 4px 12px rgba(2, 6, 23, 0.25);"
+         >
+           <span>🏛️ Museum Archive (<span class="hh-museum-live-count" data-museum-unit="${curUnit}">${unitMuseumProg.unlockedCount}/${unitMuseumProg.total}</span>)</span>
+         </button>
+       </div>`
+    : '';
+
   // --- 2. UI SHELL ---
   container.innerHTML = `
         <style>
@@ -195,6 +215,7 @@ export function renderQuizZone(container, unitData) {
             <div style="text-align: center; margin-bottom: 16px;">
                 <h1 style="font-size: 2rem; color: #ffffff; margin: 0 0 6px 0; font-weight: 800; letter-spacing: -0.5px; text-shadow: 0 2px 10px rgba(0,0,0,0.3);"><i class="fa-solid fa-gamepad" style="color: #60a5fa;"></i> ${isKs2Quiz ? 'Quiz &amp; Flashcard Zone' : 'Interactive Revision Hub'}</h1>
                 <p style="color: #cbd5e1; font-size: 0.98rem; margin: 0; text-shadow: 0 1px 3px rgba(0,0,0,0.2);">${isKs2Quiz ? 'Pick a quiz or card game below to test what you have discovered!' : 'Select a game mode below to test your historical recall.'}</p>
+                ${museumHeaderPillHtml}
             </div>
 
             <!-- QUICK WEAK SPOTS BANNER -->

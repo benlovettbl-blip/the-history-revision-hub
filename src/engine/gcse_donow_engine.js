@@ -3138,9 +3138,13 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
               : `
             <div class="rfb-top-pills-group">
               ${museumPillHtml}
-              <button type="button" class="rfb-top-pill-btn" onclick="window.rfbSwitchSubTab('leaderboard');" title="View Year-Group &amp; House Rankings">
-                🍫 Rankings
-              </button>
+              ${
+                isRankingsBannerEnabledForSchool()
+                  ? `<button type="button" class="rfb-top-pill-btn" onclick="window.rfbSwitchSubTab('leaderboard');" title="View Year-Group &amp; House Rankings">
+                       🏆 Rankings
+                     </button>`
+                  : ''
+              }
             </div>
           `
           }
