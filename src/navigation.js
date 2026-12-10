@@ -2107,19 +2107,21 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     if (globalNav) globalNav.style.display = 'flex';
     if (unitWorkspace) unitWorkspace.style.display = 'none';
 
-    const researchLabsNavEl = document.getElementById('nav-global-research-labs');
-    if (researchLabsNavEl) {
-      const hideForKs2 = !isStaffModeActive() && (isKs2PortalSession() || hasOnlyKs2PinnedUnits());
-      if (hideForKs2) {
-        researchLabsNavEl.dataset.hhHiddenByKs2 = '1';
-        researchLabsNavEl.style.display = 'none';
+    const hideRestrictedGlobalForKs2 =
+      !isStaffModeActive() && (isKs2PortalSession() || hasOnlyKs2PinnedUnits());
+    ['nav-global-research-labs', 'nav-chess'].forEach((navId) => {
+      const navEl = document.getElementById(navId);
+      if (!navEl) return;
+      if (hideRestrictedGlobalForKs2) {
+        navEl.dataset.hhHiddenByKs2 = '1';
+        navEl.style.display = 'none';
       } else {
-        delete researchLabsNavEl.dataset.hhHiddenByKs2;
-        if (researchLabsNavEl.dataset.hhHiddenBySchool !== '1') {
-          researchLabsNavEl.style.display = '';
+        delete navEl.dataset.hhHiddenByKs2;
+        if (navEl.dataset.hhHiddenBySchool !== '1') {
+          navEl.style.display = '';
         }
       }
-    }
+    });
 
     document
       .querySelectorAll('#sidebar-global-nav .nav-item, #sidebar-staff-section .nav-item')
@@ -2147,7 +2149,6 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         'nav-department-portal',
         'nav-masterpiece',
         'nav-competitions',
-        'nav-chess',
       ].includes(activeGlobalId);
       if (isStaffActiveView) staffDetails.open = true;
     }

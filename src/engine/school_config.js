@@ -483,7 +483,7 @@ export function applySchoolBrandingAndNavGuards() {
   toggleEl('nav-school-rankings', rankingsOn);
   toggleEl('nav-unit-school-rankings', rankingsOn);
   toggleEl('btn-header-pupil-pill', rankingsOn);
-  toggleEl('nav-chess', hasVerifiedStaffSession() && chessOn);
+  toggleEl('nav-chess', chessOn);
 
   const navArcade = document.getElementById('nav-arcade');
   if (navArcade && !gamesOn) {

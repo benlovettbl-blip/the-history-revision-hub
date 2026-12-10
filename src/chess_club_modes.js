@@ -854,11 +854,12 @@ function renderInlineChaosRoundClockControl(chessState, defaultMins = 8) {
 }
 
 function renderModeTopBar(cms, chessState, modeTitle, modeIcon, sortedHouses = []) {
+  const isPupilMode = chessState.userRole !== 'teacher' || Boolean(chessState.isPupilPreview);
   const undoCount = Array.isArray(chessState.undoStack) ? chessState.undoStack.length : 0;
   const isFs = Boolean(cms.tvFullscreen);
   const topClk = formatClubRoundClock(chessState, 8);
   const liveSessionMode = chessState.clubSession?.activeMode || 'none';
-  const isBroadcasting = liveSessionMode && liveSessionMode !== 'none';
+  const isBroadcasting = !isPupilMode && liveSessionMode && liveSessionMode !== 'none';
   return `
     <div style="background: #0f172a; color: #ffffff; border-radius: 12px; padding: 8px 14px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; border: 2px solid #334155;">
       <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
@@ -866,7 +867,7 @@ function renderModeTopBar(cms, chessState, modeTitle, modeIcon, sortedHouses = [
           cms.activeMode !== 'hub'
             ? `
           <button type="button" onclick="window.selectClubGameMode('hub')" style="background: #334155; color: #ffffff; border: 1.5px solid #64748b; padding: 7px 13px; border-radius: 8px; font-weight: 800; font-size: 0.84rem; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
-            ← All Club Games
+            ${isPupilMode ? '← All Mini-Challenges' : '← All Club Games'}
           </button>
         `
             : ''
@@ -911,7 +912,7 @@ function renderModeTopBar(cms, chessState, modeTitle, modeIcon, sortedHouses = [
 
       <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
         ${
-          chessState.userRole === 'teacher'
+          !isPupilMode
             ? `
           <button type="button" onclick="if (window.toggleClubModesFullscreen && ${isFs}) window.toggleClubModesFullscreen(false); window.openLogMatchModal && window.openLogMatchModal();" style="background: #10b981; color: #ffffff; border: 1.5px solid #34d399; padding: 7px 12px; border-radius: 8px; font-weight: 900; font-size: 0.82rem; cursor: pointer;">
             ⚡ Log Match
@@ -935,11 +936,17 @@ function renderModeTopBar(cms, chessState, modeTitle, modeIcon, sortedHouses = [
             : ''
         }
         ${renderPieceStyleDropdown({ variant: 'dark' })}
+        ${
+          !isPupilMode
+            ? `
         <button type="button" onclick="window.undoTournamentAction()" ${undoCount === 0 ? 'disabled' : ''} style="background: ${undoCount > 0 ? '#f59e0b' : '#1e293b'}; color: ${undoCount > 0 ? '#0f172a' : '#64748b'}; border: 1.5px solid ${undoCount > 0 ? '#fbbf24' : '#334155'}; padding: 7px 13px; border-radius: 8px; font-weight: 900; font-size: 0.82rem; cursor: ${undoCount > 0 ? 'pointer' : 'not-allowed'};">
           ↩️ Undo${undoCount > 0 ? ` (${undoCount})` : ''}
         </button>
+        `
+            : ''
+        }
         <button type="button" onclick="window.toggleClubModesFullscreen()" style="background: ${isFs ? '#dc2626' : '#0284c7'}; color: #ffffff; border: 1.5px solid ${isFs ? '#f87171' : '#38bdf8'}; padding: 7px 13px; border-radius: 8px; font-weight: 900; font-size: 0.82rem; cursor: pointer;">
-          ${isFs ? '✕ Exit Full Screen TV' : '📺 Full-Screen TV Mode'}
+          ${isFs ? '✕ Exit Full Screen' : isPupilMode ? '⛶ Full Screen' : '📺 Full-Screen TV Mode'}
         </button>
       </div>
     </div>
@@ -950,7 +957,8 @@ function renderModeTopBar(cms, chessState, modeTitle, modeIcon, sortedHouses = [
 // 7. RENDERERS FOR HUB + EACH OF THE 7 GAME MODES
 // ============================================================================
 
-function renderClubModesHub(cms) {
+function renderClubModesHub(cms, chessState = {}) {
+  const isPupilMode = chessState.userRole !== 'teacher' || Boolean(chessState.isPupilPreview);
   const hybridModes = [
     {
       id: 'civilwar',
@@ -1161,6 +1169,25 @@ function renderClubModesHub(cms) {
       </button>
     </div>
   `;
+
+  if (isPupilMode) {
+    return `
+      <div>
+        <div style="background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); color: #ffffff; border-radius: 12px; padding: 14px 18px; margin-bottom: 16px; border: 1.5px solid #334155;">
+          <div style="font-size: 1.02rem; font-weight: 900; color: #fbbf24; margin-bottom: 4px;">
+            🎯 Solo Tactical Mini-Challenges
+          </div>
+          <div style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.45;">
+            Practise your board vision, checkmates, and endgames solo on your own device — zero logins, instant play!
+          </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(245px, 1fr)); gap: 14px;">
+          ${miniChallengeModes.map(renderCard).join('')}
+        </div>
+      </div>
+    `;
+  }
 
   return `
     <div>
@@ -2273,10 +2300,17 @@ export function renderClubGameModesView(chessState, helpers) {
     chessState.clubModes = createDefaultClubModesState();
   }
   const cms = chessState.clubModes;
+  const isPupilMode = chessState.userRole !== 'teacher' || Boolean(chessState.isPupilPreview);
+  const teacherOnlyModes = new Set(['civilwar', 'storm', 'bounties', 'chaos', 'throne', 'bughouse', 'relay']);
+  if (isPupilMode && teacherOnlyModes.has(cms.activeMode)) {
+    cms.activeMode = 'hub';
+  }
   const getShortName = helpers.getPlayerButtonShortName;
 
   const titles = {
-    hub: ['Club Game Modes & Mini-Challenges Arcade!', '🎮'],
+    hub: isPupilMode
+      ? ['Solo Tactical Mini-Challenges', '🎯']
+      : ['Club Game Modes & Mini-Challenges Arcade!', '🎮'],
     chaos: ['Chaos Wheel & Secret Chair-Swap Gong', '🎡'],
     bughouse: ['2v2 "Bughouse" Pass-the-Piece Arena', '🤝'],
     throne: ['Hold the Throne (Board 1 Boss Gauntlet)', '👑'],
@@ -2311,7 +2345,7 @@ export function renderClubGameModesView(chessState, helpers) {
   else if (cms.activeMode === 'dodge_snipers') bodyHtml = renderDodgeSnipersMode(cms);
   else if (cms.activeMode === 'memory_board') bodyHtml = renderMemoryBoardMode(cms);
   else if (cms.activeMode === 'pawn_breakout') bodyHtml = renderPawnBreakoutMode(cms);
-  else bodyHtml = renderClubModesHub(cms);
+  else bodyHtml = renderClubModesHub(cms, chessState);
 
   if (cms.tvFullscreen) {
     return `
@@ -2509,9 +2543,25 @@ export function registerClubGameModeHandlers(ctx) {
     }, 1000);
   }
 
+  const TEACHER_ONLY_CLUB_MODES = new Set([
+    'civilwar',
+    'storm',
+    'bounties',
+    'chaos',
+    'throne',
+    'bughouse',
+    'relay',
+  ]);
+
   window.selectClubGameMode = function (modeId) {
     const cms = getCms();
     const st = ctx.getState();
+    const isPupilMode = st.userRole !== 'teacher' || Boolean(st.isPupilPreview);
+    if (isPupilMode && TEACHER_ONLY_CLUB_MODES.has(modeId)) {
+      cms.activeMode = 'hub';
+      ctx.renderChessHubView();
+      return;
+    }
     cms.activeMode = modeId || 'hub';
     st.activeTab = 'modes';
     if (st.userRole === 'teacher') {

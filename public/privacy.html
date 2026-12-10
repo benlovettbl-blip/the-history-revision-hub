@@ -438,12 +438,15 @@
             identifiers are stored. This feature is disabled in Key Stage 2 mode and mobile apps.
           </li>
           <li>
-            <strong>Teacher-Led Ephemeral Classroom Rooms (<em>Join Code</em>):</strong> When a teacher
+            <strong>Teacher-Led Ephemeral Classroom Rooms (<em>Join Code</em>) &amp; Practice Chess:</strong> When a teacher
             starts a live in-class activity using a temporary room code, pupils join without an account using
             only an anonymous preset historical callsign (zero real names, zero emails, zero free-text chat).
-            No pupil IP addresses are written into room storage, and all ephemeral room state expires and is
-            automatically deleted within 24 hours via Cloudflare KV TTL. Public student leaderboards and
-            account submission endpoints are disabled on this public portal.
+            The <code>/chess</code> practice board also supports ephemeral 2-device team matches using
+            temporary random room codes and generic team labels only (zero real names, zero free-text chat, zero
+            permanent pupil storage, and auto-deleted via short Cloudflare KV TTL). No pupil IP addresses are
+            written into room storage, and all ephemeral room state expires automatically within 24 hours via
+            Cloudflare KV TTL. Public student leaderboards and account submission endpoints are disabled on this
+            public portal.
           </li>
         </ul>
       </section>

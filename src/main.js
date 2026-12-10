@@ -408,10 +408,6 @@ export function syncStaffUiState() {
             <i class="fa-solid fa-trophy" style="color: #fbbf24"></i>
             <span>Competitions &amp; Awards</span>
           </div>
-          <div class="nav-item" id="nav-chess" onclick="window.switchView('chess')" style="opacity: 0.92">
-            <i class="fa-solid fa-chess-knight" style="color: #a78bfa"></i>
-            <span>Chess Club</span>
-          </div>
         `;
       }
     } else if (verifiedStaffMount.innerHTML) {

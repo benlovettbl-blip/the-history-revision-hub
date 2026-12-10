@@ -2512,6 +2512,11 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       'xp_claim',
       'study_xp_sync',
       'join_request',
+      'otb_self_log',
+      'club_bounty_claim',
+      'club_storm_solve',
+      'record_bot_result',
+      'post_highlight',
     ]);
     if (PUBLIC_RANKINGS_WRITE_ACTIONS.has(effectiveAction)) {
       const normalizedRoomSlug = slugifyRoom(roomParam);
@@ -3019,15 +3024,29 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     }
 
     // =========================================================================
-    // A. LIVE 2-PUPIL ONLINE DUELS (Zero Free-Text Chat, 24h KV TTL)
+    // A. LIVE 2-PUPIL ONLINE DUELS (Team-Only Labels, Zero Free-Text Chat, Short KV TTL)
     // =========================================================================
+    const TEAM_DUEL_LABELS = {
+      victory: 'Knights Player',
+      warrior: 'Rooks Player',
+      dreadnought: 'Bishops Player',
+      invincible: 'Queens Player',
+    };
+    const TEAM_SHORT_LABELS = {
+      victory: 'Knights',
+      warrior: 'Rooks',
+      dreadnought: 'Bishops',
+      invincible: 'Queens',
+    };
+    const resolveSafeDuelTeamLabel = (houseId) => TEAM_DUEL_LABELS[houseId] || 'Club Player';
+
     if (effectiveAction === 'duel_create') {
       const duelCode = normalizeDuelCode(parsedPayload.roomCode);
       const hostPlayerId = sanitizeLabel(parsedPayload.hostPlayerId, 32);
-      const hostCallsign = sanitizeLabel(parsedPayload.hostCallsign, 48) || 'White Challenger';
       const hostHouse = ALLOWED_HOUSES.has(String(parsedPayload.hostHouse || '').toLowerCase())
         ? String(parsedPayload.hostHouse).toLowerCase()
         : 'warrior';
+      const hostCallsign = resolveSafeDuelTeamLabel(hostHouse);
       const hostSide = parsedPayload.hostSide === 'b' ? 'b' : 'w';
       const timeControlMins = [0, 3, 5, 10].includes(Number(parsedPayload.timeControlMins))
         ? Number(parsedPayload.timeControlMins)
@@ -3089,10 +3108,10 @@ Return ONLY the spoken script text with no quotes or markdown.`;
     if (effectiveAction === 'duel_join') {
       const duelCode = normalizeDuelCode(parsedPayload.roomCode);
       const guestPlayerId = sanitizeLabel(parsedPayload.guestPlayerId, 32);
-      const guestCallsign = sanitizeLabel(parsedPayload.guestCallsign, 48) || 'Black Challenger';
       const guestHouse = ALLOWED_HOUSES.has(String(parsedPayload.guestHouse || '').toLowerCase())
         ? String(parsedPayload.guestHouse).toLowerCase()
         : 'invincible';
+      const guestCallsign = resolveSafeDuelTeamLabel(guestHouse);
 
       if (!duelCode) {
         return new Response(JSON.stringify({ error: 'Please enter a valid Room Code (e.g. ROOK-42).' }), {
@@ -3117,25 +3136,14 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         );
       }
 
-      // Allow seamless reconnect after laptop restart OR switching to a spare classroom laptop with same Callsign!
-      const isNamedCallsign =
-        guestCallsign &&
-        !['White Challenger', 'Black Challenger', 'Guest Challenger'].includes(guestCallsign);
-      if (
-        (guestPlayerId && room.white?.playerId === guestPlayerId) ||
-        (isNamedCallsign &&
-          String(room.white?.callsign || '').toLowerCase() === guestCallsign.toLowerCase())
-      ) {
+      // Allow seamless reconnect by device playerId only (never match by team label)
+      if (guestPlayerId && room.white?.playerId === guestPlayerId) {
         return new Response(JSON.stringify({ ok: true, room, assignedSide: 'w' }), {
           status: 200,
           headers: secHeaders,
         });
       }
-      if (
-        (guestPlayerId && room.black?.playerId === guestPlayerId) ||
-        (isNamedCallsign &&
-          String(room.black?.callsign || '').toLowerCase() === guestCallsign.toLowerCase())
-      ) {
+      if (guestPlayerId && room.black?.playerId === guestPlayerId) {
         return new Response(JSON.stringify({ ok: true, room, assignedSide: 'b' }), {
           status: 200,
           headers: secHeaders,
@@ -3145,20 +3153,6 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       if (room.white && room.black) {
         return new Response(
           JSON.stringify({ error: `Room ${duelCode} already has 2 players!` }),
-          { status: 409, headers: secHeaders },
-        );
-      }
-
-      const existingCallsign = (room.white?.callsign || room.black?.callsign || '').toLowerCase();
-      if (
-        existingCallsign &&
-        existingCallsign === guestCallsign.toLowerCase() &&
-        guestCallsign !== 'Guest Challenger'
-      ) {
-        return new Response(
-          JSON.stringify({
-            error: 'Both devices have the same Callsign selected! Please select your own Callsign first.',
-          }),
           { status: 409, headers: secHeaders },
         );
       }
@@ -3177,6 +3171,11 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       } else {
         room.black = guestSeat;
         assignedSide = 'b';
+      }
+      if (room.white && room.black && room.white.house && room.white.house === room.black.house) {
+        const teamShort = TEAM_SHORT_LABELS[room.white.house] || 'Club';
+        room.white = { ...room.white, callsign: `${teamShort} (White)` };
+        room.black = { ...room.black, callsign: `${teamShort} (Black)` };
       }
       room.status = 'playing';
       room.seq = (room.seq || 1) + 1;
@@ -3465,7 +3464,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
         at: Date.now(),
       };
       room.seq = (room.seq || 1) + 1;
-      await writeStoreAndMemory(kv, duelKey, room, 86400);
+      await writeStoreAndMemory(kv, duelKey, room, 7200);
       return new Response(JSON.stringify({ ok: true, room }), {
         status: 200,
         headers: secHeaders,

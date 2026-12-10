@@ -23,8 +23,17 @@ const ROOT = path.resolve(__dirname, '..');
 function createMockKv() {
   const store = new Map();
   return {
-    async get(k) {
-      return store.has(k) ? store.get(k) : null;
+    async get(k, opts) {
+      if (!store.has(k)) return null;
+      const raw = store.get(k);
+      if (opts && opts.type === 'json') {
+        try {
+          return JSON.parse(raw);
+        } catch {
+          return null;
+        }
+      }
+      return raw;
     },
     async put(k, v) {
       store.set(k, String(v));
@@ -96,10 +105,50 @@ async function runApiSecurityChecks() {
     assert.equal(res.status, 401, `Unauthenticated POST action="${act}" must return 401 (got ${res.status})`);
   }
 
-  // 1b. Public rankings & callsign write actions MUST be blocked (403) on default portal without staff passkey
-  for (const pubAct of ['passport_claim', 'siege_submit', 'recall_submit', 'xp_claim', 'join_request']) {
+  // 1b. Public rankings & persistent pupil write actions MUST be blocked (403) on default portal without staff passkey
+  for (const pubAct of [
+    'passport_claim',
+    'siege_submit',
+    'recall_submit',
+    'xp_claim',
+    'join_request',
+    'otb_self_log',
+    'club_bounty_claim',
+    'club_storm_solve',
+    'record_bot_result',
+    'post_highlight',
+  ]) {
     const res = await postChess(pubAct, { callsign: 'The Tudor Spymaster', claimPin: '1234' });
     assert.equal(res.status, 403, `Public POST action="${pubAct}" on default portal must return 403 (got ${res.status})`);
+  }
+
+  // 1c. Ephemeral 2-device Live Chess Duels MUST enforce team-only labels and allow same-team practice matches
+  {
+    const createRes = await postChess('duel_create', {
+      roomCode: 'ROOK-42',
+      hostHouse: 'warrior',
+      hostCallsign: 'John Smith',
+      hostPlayerId: 'dev_1',
+    });
+    assert.equal(createRes.status, 200, `duel_create must return 200 (got ${createRes.status})`);
+    const createData = await createRes.json();
+    assert.equal(createData.ok, true);
+    assert.equal(createData.room?.white?.callsign, 'Rooks Player', 'duel_create must strip arbitrary hostCallsign and enforce team label');
+
+    const joinRes = await postChess('duel_join', {
+      roomCode: 'ROOK-42',
+      guestHouse: 'warrior',
+      guestCallsign: 'Jane Doe',
+      guestPlayerId: 'dev_2',
+    });
+    assert.equal(joinRes.status, 200, `Same-team duel_join must return 200 (got ${joinRes.status})`);
+    const joinData = await joinRes.json();
+    assert.equal(joinData.ok, true);
+    assert.equal(joinData.assignedSide, 'b');
+    const serialized = JSON.stringify({ w: joinData.room?.white, b: joinData.room?.black });
+    assert.ok(!serialized.includes('John') && !serialized.includes('Jane'), 'duel_join must never retain arbitrary user text');
+    assert.equal(joinData.room?.white?.callsign, 'Rooks (White)');
+    assert.equal(joinData.room?.black?.callsign, 'Rooks (Black)');
   }
 
   // Raw Chess ladder overwrite / intentional reset without auth MUST fail 401
