@@ -149,6 +149,26 @@ export const CAUSAL_VERB_SETS = {
       desc: 'Raised scale, urgency, or confrontation into the next phase.',
     },
   ],
+  political_crisis: [
+    {
+      id: 'triggered',
+      label: 'Triggered',
+      connectorPhrase: 'directly triggered',
+      desc: 'Sparked the next event as an immediate catalyst.',
+    },
+    {
+      id: 'enabled',
+      label: 'Enabled',
+      connectorPhrase: 'created the political conditions that enabled',
+      desc: 'Put political, economic, or legal pressures in place.',
+    },
+    {
+      id: 'destabilised',
+      label: 'Destabilised',
+      connectorPhrase: 'destabilised fragile institutions and deepened the crisis around',
+      desc: 'Weakened fragile institutions or public trust, widening political crisis.',
+    },
+  ],
   reflective: [
     {
       id: 'enabled',
@@ -170,6 +190,18 @@ export const CAUSAL_VERB_SETS = {
     },
   ],
 };
+
+export function resolveVerbSetForEra(unitId = '', eraId = '', isReflective = false) {
+  const u = String(unitId || '').trim().toLowerCase();
+  const e = String(eraId || '').trim().toLowerCase();
+  if (u === 'weimar_nazi_germany' && (e === 'kt1' || e === 'kt2')) {
+    return CAUSAL_VERB_SETS.political_crisis;
+  }
+  if (u === 'aqa_germany' && e === 'kt1') {
+    return CAUSAL_VERB_SETS.political_crisis;
+  }
+  return isReflective ? CAUSAL_VERB_SETS.reflective : CAUSAL_VERB_SETS.standard;
+}
 
 export function stripPlainText(raw) {
   if (raw == null) return '';
@@ -254,14 +286,23 @@ function trimTrailingPunct(str) {
   return String(str || '').replace(/[.!?\s]+$/, '').trim();
 }
 
-export function buildSequenceOnlyDistractor(fromMs, toMs) {
+export function buildSequenceOnlyDistractor(fromMs, toMs, seedKey = '') {
   const fromName = trimTrailingPunct(fromMs.shortTitle || fromMs.title);
   const toName = trimTrailingPunct(toMs.shortTitle || toMs.title);
   const dateCue = trimTrailingPunct(toMs.shortDate || toMs.date);
+  const variant = hashSeed(`${seedKey}::${fromMs.id}::${toMs.id}`) % 3;
   if (dateCue) {
-    return `After ${fromName}, ${toName} took place (${dateCue}) as the next event in the unit.`;
+    if (variant === 0) {
+      return `Following ${fromName}, ${toName} happened next (${dateCue}).`;
+    }
+    if (variant === 1) {
+      return `Later (${dateCue}), ${toName} occurred after ${fromName}.`;
+    }
+    return `Next came ${toName} (${dateCue}), which followed ${fromName}.`;
   }
-  return `After ${fromName}, ${toName} followed next on the timeline.`;
+  if (variant === 0) return `Following ${fromName}, ${toName} happened next.`;
+  if (variant === 1) return `Later, ${toName} occurred after ${fromName}.`;
+  return `Next came ${toName}, which followed ${fromName}.`;
 }
 
 function pickNonAdjacentBridgeDistractor(allMilestones, chainIds, fromMs, usedIds) {
@@ -274,12 +315,11 @@ function pickNonAdjacentBridgeDistractor(allMilestones, chainIds, fromMs, usedId
   const unused = candidates.filter((m) => !usedIds.has(m.id));
   const pool = unused.length > 0 ? unused : candidates;
   if (pool.length > 0) {
-    // Prefer another era for clearest causal mismatch, otherwise distant milestone
-    const otherEra = pool.find((m) => m.era !== fromMs.era) || pool[0];
-    usedIds.add(otherEra.id);
-    return otherEra;
+    // Prefer same era outside the active 4-card slice so pupils cannot eliminate out-of-era dates by sight
+    const sameEra = pool.find((m) => m.era === fromMs.era) || pool[0];
+    usedIds.add(sameEra.id);
+    return sameEra;
   }
-  // Fallback within chain excluding self
   const fallback =
     allMilestones.find(
       (m) =>
@@ -288,6 +328,17 @@ function pickNonAdjacentBridgeDistractor(allMilestones, chainIds, fromMs, usedId
         m.bridgeToNext.toLowerCase() !== fromMs.bridgeToNext.toLowerCase(),
     ) || null;
   return fallback;
+}
+
+function pickContiguousFiveSlice(eraMilestones) {
+  if (!Array.isArray(eraMilestones) || eraMilestones.length < 5) return null;
+  for (let i = 0; i <= eraMilestones.length - 5; i++) {
+    const slice = eraMilestones.slice(i, i + 5);
+    const allBeatsReady = slice.every((m) => m.catalyst && m.turningPoint && m.impact);
+    const allBridgesReady = slice.slice(0, 4).every((m) => m.bridgeToNext);
+    if (allBeatsReady && allBridgesReady) return slice;
+  }
+  return eraMilestones.slice(0, 5);
 }
 
 function pickContiguousFourSlice(eraMilestones) {
@@ -350,7 +401,8 @@ export function buildCausalBridgeRounds(timelineJson, options = {}) {
 
   for (const eraId of orderedEraIds) {
     const eraList = groupedByEra.get(eraId) || [];
-    const chain = pickContiguousFourSlice(eraList);
+    const examSlice = pickContiguousFiveSlice(eraList);
+    const chain = examSlice ? examSlice.slice(0, 4) : pickContiguousFourSlice(eraList);
     if (!chain || chain.length < 4) continue;
 
     const eraMeta = eraMap.get(eraId) || {};
@@ -378,7 +430,7 @@ export function buildCausalBridgeRounds(timelineJson, options = {}) {
         {
           id: 'seq',
           kind: 'sequence_only',
-          text: buildSequenceOnlyDistractor(fromMs, toMs),
+          text: buildSequenceOnlyDistractor(fromMs, toMs, `${roundId}::b${bridgeIdx}`),
           originTitle: fromMs.shortTitle,
           originDate: toMs.shortDate,
         },
@@ -448,8 +500,15 @@ export function buildCausalBridgeRounds(timelineJson, options = {}) {
       endAnchor: chain[3],
       // Deterministically swap movable middle cards so Step 1 never starts solved
       movableCards: [chain[2], chain[1]],
+      examChain: examSlice || chain,
+      examStartAnchor: (examSlice || chain)[0],
+      examEndAnchor: (examSlice || chain)[(examSlice || chain).length - 1],
+      examMovableCards:
+        examSlice && examSlice.length === 5
+          ? [examSlice[3], examSlice[1], examSlice[2]]
+          : [chain[2], chain[1]],
       bridges,
-      verbSet: isReflective ? CAUSAL_VERB_SETS.reflective : CAUSAL_VERB_SETS.standard,
+      verbSet: resolveVerbSetForEra(unitId, eraId, isReflective),
       stimulusChallenge: {
         stimulusA: chain[0],
         stimulusB: chain[2],
@@ -462,41 +521,62 @@ export function buildCausalBridgeRounds(timelineJson, options = {}) {
   return rounds;
 }
 
-export function evaluateSequenceAttempt(round, placedMiddleIds) {
+export function evaluateSequenceAttempt(round, placedMiddleIds, { rung = 1 } = {}) {
   if (!round || !Array.isArray(round.chain) || round.chain.length < 4) {
     return { ok: false, errorClass: 'invalid', heading: 'Check sequence', message: 'Round data incomplete.' };
   }
-  const expected1 = round.chain[1];
-  const expected2 = round.chain[2];
-  const slot2Id = placedMiddleIds?.[0] || null;
-  const slot3Id = placedMiddleIds?.[1] || null;
+  const activeChain =
+    Number(rung) === 3 && Array.isArray(round.examChain) && round.examChain.length === 5
+      ? round.examChain
+      : round.chain;
+  const expectedMiddle = activeChain.slice(1, activeChain.length - 1);
+  const startAnchor = activeChain[0];
+  const endAnchor = activeChain[activeChain.length - 1];
+  const slotIds = expectedMiddle.map((_, idx) => placedMiddleIds?.[idx] || null);
 
-  if (!slot2Id || !slot3Id) {
+  if (slotIds.some((id) => !id)) {
+    const slotRangeLabel =
+      expectedMiddle.length === 3 ? 'Slots 2, 3, and 4' : 'Slot 2 and Slot 3';
     return {
       ok: false,
       errorClass: 'incomplete_slots',
-      heading: 'Place both middle milestones first',
-      message: `Tap a milestone card into Slot 2 and Slot 3 between ${round.startAnchor.shortTitle} and ${round.endAnchor.shortTitle}.`,
-      repairPrompt: 'Fill both middle slots, then test your sequence.',
+      heading: `Place all ${expectedMiddle.length} middle milestones first`,
+      message: `Tap a milestone card into ${slotRangeLabel} between ${startAnchor.shortTitle} and ${endAnchor.shortTitle}.`,
+      repairPrompt: 'Fill every middle slot, then test your sequence.',
     };
   }
 
-  if (slot2Id === expected1.id && slot3Id === expected2.id) {
+  const allMatch = expectedMiddle.every((m, idx) => slotIds[idx] === m.id);
+  if (allMatch) {
     return {
       ok: true,
       errorClass: null,
       heading: 'Chronological sequence anchored',
-      message: `${round.startAnchor.shortTitle} → ${expected1.shortTitle} → ${expected2.shortTitle} → ${round.endAnchor.shortTitle} matches the historical unfolding.`,
+      message: `${activeChain.map((m) => m.shortTitle).join(' → ')} matches the historical unfolding.`,
       repairPrompt: '',
     };
+  }
+
+  // Find the first inverted pair (an earlier milestone placed after a later milestone)
+  const indexInSlot = new Map(slotIds.map((id, idx) => [id, idx]));
+  let earlierMs = expectedMiddle[0];
+  let laterMs = expectedMiddle[1];
+  outer: for (let i = 0; i < expectedMiddle.length; i++) {
+    for (let j = i + 1; j < expectedMiddle.length; j++) {
+      if ((indexInSlot.get(expectedMiddle[i].id) ?? 0) > (indexInSlot.get(expectedMiddle[j].id) ?? 0)) {
+        earlierMs = expectedMiddle[i];
+        laterMs = expectedMiddle[j];
+        break outer;
+      }
+    }
   }
 
   return {
     ok: false,
     errorClass: 'chronological_inversion',
     heading: 'Claim → Complicate: Chronological Inversion',
-    message: `You placed "${expected2.shortTitle}" before "${expected1.shortTitle}", yet "${expected1.shortTitle}" produced this impact: "${expected1.impact}"`,
-    repairPrompt: `How could "${expected2.shortTitle}" happen before that condition existed? Swap Slot 2 and Slot 3 to test the causal chain.`,
+    message: `You placed "${laterMs.shortTitle}" before "${earlierMs.shortTitle}", yet "${earlierMs.shortTitle}" produced this impact: "${earlierMs.impact}"`,
+    repairPrompt: `How could "${laterMs.shortTitle}" happen before that condition existed? Move "${earlierMs.shortTitle}" earlier before "${laterMs.shortTitle}" to repair the chain.`,
   };
 }
 
@@ -525,7 +605,7 @@ export function evaluateBridgeChoice(round, bridgeIdx, optionId) {
       ok: false,
       errorClass: 'sequence_not_causation',
       heading: 'Claim → Complicate: Sequence, Not Causation',
-      message: `That option only states timeline order ("After…"), which keeps GCSE narrative answers capped at Level 2 (3–5/8 marks).`,
+      message: `That option only describes timeline order ("Following / Later / Next came"), which keeps GCSE narrative answers capped at Level 2 (3–5/8 marks).`,
       repairPrompt: `Look for the link explaining how "${bridge.fromTitle}" created the pressure or opportunity for "${bridge.toTitle}".`,
     };
   }

@@ -49,8 +49,22 @@ for (const unitMeta of CAUSAL_BRIDGE_ALL_GCSE_UNITS) {
       assert.ok(kinds.has('correct'), `${round.roundId}: missing correct bridge option`);
       assert.ok(kinds.has('sequence_only'), `${round.roundId}: missing sequence_only distractor`);
       assert.ok(kinds.has('misplaced_link'), `${round.roundId}: missing misplaced_link distractor`);
+      const seqOpt = b.options.find((o) => o.kind === 'sequence_only');
+      assert.ok(
+        !/as the next event in the unit|on the timeline/i.test(seqOpt.text),
+        `${round.roundId} b${b.bridgeIdx}: sequence distractor still has meta-text: ${seqOpt.text}`,
+      );
       const texts = new Set(b.options.map((o) => o.text));
       assert.equal(texts.size, 3, `${round.roundId} b${b.bridgeIdx}: bridge options must be distinct`);
+    }
+
+    if (round.examChain.length === 5) {
+      assert.equal(round.examMovableCards.length, 3, `${round.roundId}: expected 3 examMovableCards`);
+      assert.notEqual(
+        round.examMovableCards[0].id,
+        round.examChain[1].id,
+        `${round.roundId}: Rung 3 cards must not start pre-solved`,
+      );
     }
 
     assert.equal(round.stimulusChallenge.cards.length, 3, `${round.roundId}: expected 3 stimulus tray cards`);
@@ -61,14 +75,44 @@ for (const unitMeta of CAUSAL_BRIDGE_ALL_GCSE_UNITS) {
   }
 }
 
-// Verify Claim -> Complicate evaluators + Weimar Reflective Study Mode
+// Verify same-era misplaced mechanism distractors & 5-card Rung 3 Exam Mode on Cold War KT1
+const coldWarJson = JSON.parse(fs.readFileSync(path.join(TIMELINES_DIR, 'gcse_cold_war.json'), 'utf8'));
+const cwRounds = buildCausalBridgeRounds(coldWarJson, { unitId: 'gcse_cold_war' });
+const cwKt1 = cwRounds[0];
+assert.equal(cwKt1.examChain.length, 5, 'Cold War KT1 should have 5-card Rung 3 examChain');
+const cwMisplaced = cwKt1.bridges[0].options.find((o) => o.kind === 'misplaced_link');
+assert.equal(
+  cwMisplaced.originEraTitle,
+  cwKt1.eraTitle,
+  `Expected same-era misplaced distractor in Cold War KT1, got ${cwMisplaced.originEraTitle}`,
+);
+const badExamSeq = evaluateSequenceAttempt(
+  cwKt1,
+  cwKt1.examMovableCards.map((m) => m.id),
+  { rung: 3 },
+);
+assert.equal(badExamSeq.ok, false);
+assert.equal(badExamSeq.errorClass, 'chronological_inversion');
+const goodExamSeq = evaluateSequenceAttempt(
+  cwKt1,
+  [cwKt1.examChain[1].id, cwKt1.examChain[2].id, cwKt1.examChain[3].id],
+  { rung: 3 },
+);
+assert.equal(goodExamSeq.ok, true);
+
+// Verify Claim -> Complicate evaluators + Era-Scoped Weimar Reflective Study Mode
 const weimarJson = JSON.parse(fs.readFileSync(path.join(TIMELINES_DIR, 'weimar_nazi_germany.json'), 'utf8'));
 const weimarRounds = buildCausalBridgeRounds(weimarJson, { unitId: 'weimar_nazi_germany' });
 const w0 = weimarRounds[0];
+const w2 = weimarRounds[2];
 assert.equal(w0.sensitivityTier, 'atrocity');
 assert.equal(w0.isReflective, true);
 assert.deepEqual(
   w0.verbSet.map((v) => v.id),
+  ['triggered', 'enabled', 'destabilised'],
+);
+assert.deepEqual(
+  w2.verbSet.map((v) => v.id),
   ['enabled', 'radicalised', 'institutionalised'],
 );
 
@@ -103,9 +147,10 @@ assert.equal(offFocusRes.errorClass, 'off_focus_knowledge_dump');
 const validStimRes = evaluateStimulusChoice(w0, w0.stimulusChallenge.targetId);
 assert.equal(validStimRes.ok, true);
 
-const narrative = buildModelNarrativeParagraph(w0, { 0: 'enabled', 1: 'radicalised', 2: 'institutionalised' });
+const narrative = buildModelNarrativeParagraph(w2, { 0: 'enabled', 1: 'radicalised', 2: 'institutionalised' });
 assert.equal(narrative.length, 3);
 assert.ok(narrative[0].connectorText.includes('enabled'));
+assert.ok(!narrative[2].connectorText.includes('where pR'));
 
 // Verify Arcade Adapter consumes curated timeline sidecars cleanly
 for (const pilotId of ['gcse_cold_war', 'american_west', 'weimar_nazi_germany']) {

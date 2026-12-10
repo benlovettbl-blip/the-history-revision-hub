@@ -185,10 +185,18 @@ if (typeof window !== 'undefined') {
 
 function buildRoundState(round, rung = 1) {
   const isWorked = rung === 1;
+  const isFiveCardExam =
+    Number(rung) === 3 && Array.isArray(round?.examChain) && round.examChain.length === 5;
+  const middleCount = isFiveCardExam ? 3 : 2;
+  const seqExampleText =
+    round.bridges?.[0]?.options?.find((o) => o.kind === 'sequence_only')?.text ||
+    `Following ${round.bridges[0].fromTitle}, ${round.bridges[0].toTitle} happened next.`;
+  const correctExampleText =
+    round.bridges?.[0]?.options?.find((o) => o.kind === 'correct')?.text || '';
+
   return {
     rung,
-    slot2Id: null,
-    slot3Id: null,
+    middleSlotIds: Array(middleCount).fill(null),
     sequenceVerified: false,
     sequenceFeedback: null,
     rung3HintShown: false,
@@ -200,7 +208,7 @@ function buildRoundState(round, rung = 1) {
           0: {
             ok: true,
             heading: 'Worked Example Bridge',
-            message: `Notice why "${round.bridges[0].options.find((o) => o.kind === 'correct')?.text || ''}" is stronger than "After ${round.bridges[0].fromTitle}, ${round.bridges[0].toTitle} took place": it explains the causal mechanism that altered conditions.`,
+            message: `Notice why "${correctExampleText}" is stronger than "${seqExampleText}": it explains the causal mechanism that altered conditions rather than listing order.`,
             repairPrompt: '',
           },
         }
@@ -353,8 +361,13 @@ export async function openCausalBridgeRound(roundIdOrUnitId, options = {}) {
   };
 
   const getSpeakableText = (round, st) => {
+    const useExamChain = activeRung === 3 && Array.isArray(round.examChain) && round.examChain.length === 5;
+    const activeChain = useExamChain ? round.examChain : round.chain;
     if (!st.sequenceVerified) {
-      return `Step 1. Anchor and sequence ${round.eraTitle}. Start anchor: ${round.startAnchor.shortTitle}. ${round.startAnchor.catalyst}. End outcome: ${round.endAnchor.shortTitle}. Place the two middle milestones in causal order.`;
+      const startMs = activeChain[0];
+      const endMs = activeChain[activeChain.length - 1];
+      const midCount = activeChain.length - 2;
+      return `Step 1. Anchor and sequence ${round.eraTitle}. Start anchor: ${startMs.shortTitle}. ${startMs.catalyst}. End outcome: ${endMs.shortTitle}. Place the ${midCount} middle milestones in causal order.`;
     }
     const bridgeIdx = st.activeBridgeIdx;
     const bridge = round.bridges[bridgeIdx];
@@ -389,9 +402,15 @@ export async function openCausalBridgeRound(roundIdOrUnitId, options = {}) {
       saveRoundCompletion(round.roundId, activeRung, bridgesCompletedCount);
     }
 
-    const msById = new Map(round.chain.map((m) => [m.id, m]));
-    const slot2Ms = st.slot2Id ? msById.get(st.slot2Id) : null;
-    const slot3Ms = st.slot3Id ? msById.get(st.slot3Id) : null;
+    const useExamChain =
+      activeRung === 3 && Array.isArray(round.examChain) && round.examChain.length === 5;
+    const activeChain = useExamChain ? round.examChain : round.chain;
+    const activeStart = activeChain[0];
+    const activeEnd = activeChain[activeChain.length - 1];
+    const activeMovables = useExamChain ? round.examMovableCards : round.movableCards;
+    const middleSlotsCount = activeChain.length - 2;
+    const msById = new Map(activeChain.map((m) => [m.id, m]));
+    const middleMsList = st.middleSlotIds.map((id) => (id ? msById.get(id) || null : null));
 
     const renderFixedAnchorCard = (ms, labelText) => `
       <div class="hh-cb-slot-card is-anchor">
@@ -405,8 +424,11 @@ export async function openCausalBridgeRound(roundIdOrUnitId, options = {}) {
       </div>
     `;
 
-    const renderMiddleSlotCard = (slotNum, ms) => {
+    const renderMiddleSlotCard = (slotIdx, ms) => {
+      const slotNum = slotIdx + 2;
       const stateCls = st.sequenceVerified ? 'is-verified' : ms ? 'is-filled' : 'is-slot-target';
+      const canMoveLeft = slotIdx > 0;
+      const canMoveRight = slotIdx < middleSlotsCount - 1;
       return `
         <div class="hh-cb-slot-card ${stateCls}">
           <div class="hh-cb-slot-label-row">
@@ -424,10 +446,27 @@ export async function openCausalBridgeRound(roundIdOrUnitId, options = {}) {
                 ${
                   !st.sequenceVerified
                     ? `<div class="hh-cb-slot-actions">
-                         <button type="button" class="hh-cb-btn-secondary" data-cb-swap-middle>
-                           <i class="fa-solid fa-arrows-up-down" aria-hidden="true"></i> Swap Slots 2 &amp; 3
-                         </button>
-                         <button type="button" class="hh-cb-btn-secondary" data-cb-clear-slot="${slotNum}">
+                         ${
+                           middleSlotsCount === 2
+                             ? `<button type="button" class="hh-cb-btn-secondary" data-cb-swap-slots="0,1">
+                                  <i class="fa-solid fa-arrows-up-down" aria-hidden="true"></i> Swap Slots 2 &amp; 3
+                                </button>`
+                             : `${
+                                  canMoveLeft
+                                    ? `<button type="button" class="hh-cb-btn-secondary" data-cb-swap-slots="${slotIdx},${slotIdx - 1}">
+                                         <i class="fa-solid fa-arrow-up" aria-hidden="true"></i> Earlier
+                                       </button>`
+                                    : ''
+                                }
+                                ${
+                                  canMoveRight
+                                    ? `<button type="button" class="hh-cb-btn-secondary" data-cb-swap-slots="${slotIdx},${slotIdx + 1}">
+                                         <i class="fa-solid fa-arrow-down" aria-hidden="true"></i> Later
+                                       </button>`
+                                    : ''
+                                }`
+                         }
+                         <button type="button" class="hh-cb-btn-secondary" data-cb-clear-slot="${slotIdx}">
                            Remove
                          </button>
                        </div>`
@@ -443,9 +482,10 @@ export async function openCausalBridgeRound(roundIdOrUnitId, options = {}) {
     const trayHtml = !st.sequenceVerified
       ? `
         <div class="hh-cb-tray" aria-label="Unplaced milestone cards">
-          ${round.movableCards
+          ${activeMovables
             .map((ms) => {
-              const placedAt = st.slot2Id === ms.id ? 2 : st.slot3Id === ms.id ? 3 : 0;
+              const placedIdx = st.middleSlotIds.indexOf(ms.id);
+              const placedAt = placedIdx >= 0 ? placedIdx + 2 : 0;
               return `
                 <div class="hh-cb-tray-card ${placedAt ? 'is-placed' : ''}">
                   <div class="hh-cb-slot-label-row">
@@ -456,12 +496,20 @@ export async function openCausalBridgeRound(roundIdOrUnitId, options = {}) {
                   ${showCueInStep1 ? `<p class="hh-cb-ms-cue">${escHtml(ms.catalyst)}</p>` : ''}
                   ${renderTermChipsHtml(ms, st.openTermKey)}
                   <div class="hh-cb-slot-actions">
-                    <button type="button" class="hh-cb-btn-secondary" data-cb-place-card="${escHtml(ms.id)}" data-cb-target-slot="2" ${st.slot2Id === ms.id ? 'disabled' : ''}>
-                      Place in Slot 2
-                    </button>
-                    <button type="button" class="hh-cb-btn-secondary" data-cb-place-card="${escHtml(ms.id)}" data-cb-target-slot="3" ${st.slot3Id === ms.id ? 'disabled' : ''}>
-                      Place in Slot 3
-                    </button>
+                    ${Array.from({ length: middleSlotsCount }, (_, sIdx) => {
+                      const slotNum = sIdx + 2;
+                      return `
+                        <button
+                          type="button"
+                          class="hh-cb-btn-secondary"
+                          data-cb-place-card="${escHtml(ms.id)}"
+                          data-cb-target-slot="${sIdx}"
+                          ${st.middleSlotIds[sIdx] === ms.id ? 'disabled' : ''}
+                        >
+                          Slot ${slotNum}
+                        </button>
+                      `;
+                    }).join('')}
                   </div>
                 </div>
               `;
@@ -791,34 +839,37 @@ export async function openCausalBridgeRound(roundIdOrUnitId, options = {}) {
             class="hh-cb-icon-btn ${isIwbMode ? 'is-active' : ''}"
             data-cb-toggle-iwb
             aria-pressed="${isIwbMode ? 'true' : 'false'}"
+            aria-label="IWB Board mode"
             title="Switch to Interactive Whiteboard classroom mode"
           >
             <i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i>
-            <span>IWB Board</span>
+            <span class="hh-cb-btn-label">IWB Board</span>
           </button>
           <button
             type="button"
             class="hh-cb-icon-btn ${isComfortSpacing ? 'is-active' : ''}"
             data-cb-toggle-spacing
             aria-pressed="${isComfortSpacing ? 'true' : 'false'}"
+            aria-label="Comfort Spacing"
             title="Toggle BDA 2023 comfort letter and line spacing"
           >
             <i class="fa-solid fa-text-height" aria-hidden="true"></i>
-            <span>Comfort Spacing</span>
+            <span class="hh-cb-btn-label">Comfort Spacing</span>
           </button>
           <button
             type="button"
             class="hh-cb-icon-btn ${isSpeaking ? 'is-active' : ''}"
             data-cb-toggle-audio
             aria-pressed="${isSpeaking ? 'true' : 'false'}"
+            aria-label="${isSpeaking ? 'Stop Audio' : 'Read Aloud'}"
             title="Read current step aloud"
           >
             <i class="fa-solid fa-volume-high" aria-hidden="true"></i>
-            <span>${isSpeaking ? 'Stop Audio' : 'Read Aloud'}</span>
+            <span class="hh-cb-btn-label">${isSpeaking ? 'Stop Audio' : 'Read Aloud'}</span>
           </button>
-          <button type="button" class="hh-cb-icon-btn" data-cb-share title="Copy direct link">
+          <button type="button" class="hh-cb-icon-btn" data-cb-share aria-label="Share round" title="Copy direct link">
             <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
-            <span>Share</span>
+            <span class="hh-cb-btn-label">Share</span>
           </button>
           <button type="button" class="hh-cb-close-btn" data-cb-close aria-label="Close Causal Bridge Lab">
             <i class="fa-solid fa-xmark" aria-hidden="true"></i>
@@ -943,7 +994,7 @@ export async function openCausalBridgeRound(roundIdOrUnitId, options = {}) {
                         ? 'Rung 1 (Worked): Dates are visible. Slot the 2 middle milestones between Start Anchor and End Outcome.'
                         : activeRung === 2
                           ? 'Rung 2 (Cued): Dates are hidden. Use each catalyst clue to place Slot 2 and Slot 3 in causal order.'
-                          : 'Rung 3 (Exam Mode): Titles only. Sequence the middle milestones before breaking the 2-stimulus ceiling.'
+                          : `Rung 3 (Exam Mode): Titles only. Sequence all ${middleSlotsCount} middle milestones before breaking the 2-stimulus ceiling.`
                   }
                 </p>
               </div>
@@ -954,11 +1005,10 @@ export async function openCausalBridgeRound(roundIdOrUnitId, options = {}) {
               }
             </div>
 
-            <div class="hh-cb-sequence-grid">
-              ${renderFixedAnchorCard(round.startAnchor, '1. Start Anchor')}
-              ${renderMiddleSlotCard(2, slot2Ms)}
-              ${renderMiddleSlotCard(3, slot3Ms)}
-              ${renderFixedAnchorCard(round.endAnchor, '4. End Outcome')}
+            <div class="hh-cb-sequence-grid ${activeChain.length === 5 ? 'is-5-cards' : ''}">
+              ${renderFixedAnchorCard(activeStart, '1. Start Anchor')}
+              ${middleMsList.map((ms, idx) => renderMiddleSlotCard(idx, ms)).join('')}
+              ${renderFixedAnchorCard(activeEnd, `${activeChain.length}. End Outcome`)}
             </div>
 
             ${trayHtml}
@@ -1068,14 +1118,22 @@ export async function openCausalBridgeRound(roundIdOrUnitId, options = {}) {
     dlg.querySelectorAll('[data-cb-place-card]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const cardId = btn.dataset.cbPlaceCard;
-        const targetSlot = Number(btn.dataset.cbTargetSlot);
-        const otherId = round.movableCards.find((m) => m.id !== cardId)?.id || null;
-        if (targetSlot === 2) {
-          st.slot2Id = cardId;
-          if (!st.slot3Id || st.slot3Id === cardId) st.slot3Id = otherId;
-        } else {
-          st.slot3Id = cardId;
-          if (!st.slot2Id || st.slot2Id === cardId) st.slot2Id = otherId;
+        const targetIdx = Number(btn.dataset.cbTargetSlot);
+        if (!cardId || isNaN(targetIdx) || targetIdx < 0 || targetIdx >= st.middleSlotIds.length) return;
+
+        const existingIdx = st.middleSlotIds.indexOf(cardId);
+        const displacedId = st.middleSlotIds[targetIdx];
+        st.middleSlotIds[targetIdx] = cardId;
+        if (existingIdx >= 0 && existingIdx !== targetIdx) {
+          st.middleSlotIds[existingIdx] = displacedId || null;
+        }
+        // In 2-slot mode (Rungs 1-2), placing 1 card cleanly auto-fills the remaining slot
+        if (st.middleSlotIds.length === 2) {
+          const otherIdx = targetIdx === 0 ? 1 : 0;
+          if (!st.middleSlotIds[otherIdx]) {
+            const otherId = round.movableCards.find((m) => m.id !== cardId)?.id || null;
+            st.middleSlotIds[otherIdx] = otherId;
+          }
         }
         st.sequenceFeedback = null;
         renderModal();
@@ -1084,19 +1142,31 @@ export async function openCausalBridgeRound(roundIdOrUnitId, options = {}) {
 
     dlg.querySelectorAll('[data-cb-clear-slot]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        const slotNum = Number(btn.dataset.cbClearSlot);
-        if (slotNum === 2) st.slot2Id = null;
-        if (slotNum === 3) st.slot3Id = null;
+        const slotIdx = Number(btn.dataset.cbClearSlot);
+        if (slotIdx >= 0 && slotIdx < st.middleSlotIds.length) {
+          st.middleSlotIds[slotIdx] = null;
+        }
         st.sequenceFeedback = null;
         renderModal();
       });
     });
 
-    dlg.querySelectorAll('[data-cb-swap-middle]').forEach((btn) => {
+    dlg.querySelectorAll('[data-cb-swap-slots]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        const prev2 = st.slot2Id;
-        st.slot2Id = st.slot3Id;
-        st.slot3Id = prev2;
+        const [a, b] = String(btn.dataset.cbSwapSlots || '0,1')
+          .split(',')
+          .map((n) => Number(n));
+        if (
+          a >= 0 &&
+          b >= 0 &&
+          a < st.middleSlotIds.length &&
+          b < st.middleSlotIds.length &&
+          a !== b
+        ) {
+          const tmp = st.middleSlotIds[a];
+          st.middleSlotIds[a] = st.middleSlotIds[b];
+          st.middleSlotIds[b] = tmp;
+        }
         st.sequenceFeedback = null;
         renderModal();
       });
@@ -1108,7 +1178,7 @@ export async function openCausalBridgeRound(roundIdOrUnitId, options = {}) {
     });
 
     dlg.querySelector('[data-cb-check-seq]')?.addEventListener('click', () => {
-      const res = evaluateSequenceAttempt(round, [st.slot2Id, st.slot3Id]);
+      const res = evaluateSequenceAttempt(round, st.middleSlotIds, { rung: activeRung });
       st.sequenceFeedback = res;
       if (res.ok) {
         st.sequenceVerified = true;
