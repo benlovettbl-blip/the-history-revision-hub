@@ -26,10 +26,10 @@ import {
   clearStaffSyncAuthDigest,
 } from './staff_auth.js';
 import { SIEGE_HOUSES, checkSafeThreeInitials } from '../arcade/games/siege_leaderboard.js';
-import { ALL_PILOT_UNIT_IDS } from '../data/unit_relics.js';
 import {
   countUnitExhibitsInIds,
   getAllSyncedRelicIds,
+  getScopedMuseumStats,
   getUnitCabinetProgress,
   mergeCloudRelicIds,
   openMuseumCabinetModal,
@@ -1373,7 +1373,7 @@ function buildPassportStandingSummaryHtml(board, passport, staffOn) {
           onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: 'ALL' });"
           title="Inspect all Museum Objects collected across your units"
         >
-          <span>🏛️ My Museum (${countUnitExhibitsInIds(getAllSyncedRelicIds())}/${ALL_PILOT_UNIT_IDS.length * 6})</span>
+          <span>🏛️ My Museum (${(() => { const sm = getScopedMuseumStats({ externalIds: getAllSyncedRelicIds() }); return `${sm.unlockedCount}/${sm.totalCount}`; })()})</span>
         </button>
         ${
           getSavedPinnedCourseCount() === 0
@@ -2086,7 +2086,7 @@ function buildPodiumSectionHtml(board, allMatches, activeMeta, { showPodium = tr
               : 0;
             const museumPillHtml =
               exhibitCount > 0 && rankingsState.pillar !== 'alumni'
-                ? `<button type="button" class="wsr-clue-pill wsr-clue-museum ${exhibitCount >= ALL_PILOT_UNIT_IDS.length * 6 ? 'is-complete' : ''}" onclick="event.stopPropagation(); window.wsrOpenScholarMuseum('${safeAttr}');" title="Inspect ${displayName}'s Unit Museum Exhibition Archive">🏛️ ${exhibitCount}</button>`
+                ? `<button type="button" class="wsr-clue-pill wsr-clue-museum ${exhibitCount >= Math.max(1, getScopedMuseumStats().totalCount) ? 'is-complete' : ''}" onclick="event.stopPropagation(); window.wsrOpenScholarMuseum('${safeAttr}');" title="Inspect ${displayName}'s Unit Museum Exhibition Archive">🏛️ ${exhibitCount}</button>`
                 : '';
             const staffStealthBadge =
               fullStaff && e.stealth
@@ -2304,7 +2304,7 @@ function buildResultsRegionHtml(
               : 0;
             const museumPillHtml =
               exhibitCount > 0 && rankingsState.pillar !== 'alumni'
-                ? `<button type="button" class="wsr-clue-pill wsr-clue-museum ${exhibitCount >= ALL_PILOT_UNIT_IDS.length * 6 ? 'is-complete' : ''}" onclick="event.stopPropagation(); window.wsrOpenScholarMuseum('${safeHandleAttr}');" title="Inspect ${displayHandle}'s Unit Museum Exhibition Archive">🏛️ ${exhibitCount}</button>`
+                ? `<button type="button" class="wsr-clue-pill wsr-clue-museum ${exhibitCount >= Math.max(1, getScopedMuseumStats().totalCount) ? 'is-complete' : ''}" onclick="event.stopPropagation(); window.wsrOpenScholarMuseum('${safeHandleAttr}');" title="Inspect ${displayHandle}'s Unit Museum Exhibition Archive">🏛️ ${exhibitCount}</button>`
                 : '';
             const speakBtn = !masked && e.callsign ? buildCallsignQuickSpeakBtnHtml(rawHandle) : '';
             const quickLoginBtn =
@@ -3658,9 +3658,10 @@ async function openCallsignProfileDialog(callsign) {
               (row) => row && row.callsign && String(row.callsign).trim().toLowerCase() === cleanName.toLowerCase(),
             );
             const rowIds = Array.isArray(matchedRow?.relicIds) ? matchedRow.relicIds : [];
-            const totalUnlocked = countUnitExhibitsInIds(rowIds);
+            const scopedProfileStats = getScopedMuseumStats({ externalIds: rowIds });
+            const totalUnlocked = scopedProfileStats.unlockedCount;
             if (!matchedRow || (totalUnlocked === 0 && !isStaffActive())) return '';
-            const rowsHtml = ALL_PILOT_UNIT_IDS.map((uid) => {
+            const rowsHtml = scopedProfileStats.unitIds.map((uid) => {
               const prog = getUnitCabinetProgress(uid, rowIds);
               const pct = prog.total > 0 ? Math.round((prog.unlockedCount / prog.total) * 100) : 0;
               const thumbsHtml = prog.collection.exhibits
@@ -3684,7 +3685,7 @@ async function openCallsignProfileDialog(callsign) {
             return `
               <section class="wsr-prof-museum-box" aria-label="Unit Museum Archive">
                 <div class="wsr-prof-museum-head">
-                  <strong style="font-size:0.86rem;color:#0f172a;">🏛️ Unit Museum Archive (${totalUnlocked}/${ALL_PILOT_UNIT_IDS.length * 6})</strong>
+                  <strong style="font-size:0.86rem;color:#0f172a;">🏛️ Unit Museum Archive (${totalUnlocked}/${scopedProfileStats.totalCount})</strong>
                   <button type="button" class="wsr-teaser-link" onclick="window.wsrOpenScholarMuseum('${safeCallsignAttr}');">
                     Open Full Museum &rarr;
                   </button>

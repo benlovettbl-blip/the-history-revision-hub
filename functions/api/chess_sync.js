@@ -1765,7 +1765,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       if (/^[a-z0-9_]{3,36}$/.test(id) && !seen.has(id)) {
         seen.add(id);
         out.push(id);
-        if (out.length >= 80) break;
+        if (out.length >= 240) break;
       }
     }
     return out;
@@ -5451,7 +5451,7 @@ Return ONLY the spoken script text with no quotes or markdown.`;
       const relicIds = sanitizeRelicIds(parsedPayload.relicIds);
       const relicsCount = Math.max(
         0,
-        Math.min(80, Math.round(Number(parsedPayload.relicsCount) || 0)),
+        Math.min(240, Math.round(Number(parsedPayload.relicsCount) || 0)),
         relicIds.length,
       );
       const unitId = sanitizeLabel(parsedPayload.unitId || '', 36);

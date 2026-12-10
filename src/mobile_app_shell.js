@@ -12,8 +12,7 @@ import { isUnitAllowedForSchool, isGamesHubEnabledForSchool } from './engine/sch
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
 import { getAssetUrl } from './engine/assets.js';
-import { getUnlockedUnitExhibitIds } from './engine/museum_archive.js';
-import { getAllExhibitIds } from './data/unit_relics.js';
+import { getScopedMuseumStats } from './engine/museum_archive.js';
 
 const STORAGE_PINNED_UNITS = 'hh_pinned_units';
 const STORAGE_LAST_LESSON = 'hh_last_lesson';
@@ -837,8 +836,11 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
     });
   }
 
-  const museumUnlocked = getUnlockedUnitExhibitIds().length;
-  const museumTotal = getAllExhibitIds().length;
+  const scopedMuseum = getScopedMuseumStats({
+    explicitUnitId: isLockedKs2 || isKs2OnlyPinned ? 'ks2_ww2' : '',
+  });
+  const museumUnlocked = scopedMuseum.unlockedCount;
+  const museumTotal = scopedMuseum.totalCount;
 
   const iosInstallState = !isInstallBannerDismissed() ? getIosInstallState() : null;
   const showIosInstall = Boolean(iosInstallState);
@@ -1077,6 +1079,9 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
         <div class="hh-rail-mini-actions">
           <button type="button" class="hh-rail-link-btn hh-util-streak-std" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: 'ALL' })">
             <i class="fa-solid fa-landmark"></i> Open Museum
+          </button>
+          <button type="button" class="hh-rail-link-btn hh-util-streak-ks2" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: 'ks2_ww2' })">
+            <i class="fa-solid fa-landmark"></i> My Museum (${museumUnlocked}/${museumTotal})
           </button>
           <button type="button" class="hh-rail-link-btn" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()">
             <i class="fa-solid fa-thumbtack"></i> Manage Courses

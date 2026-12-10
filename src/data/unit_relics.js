@@ -2,10 +2,21 @@
  * Unit-Specific Museum Exhibition Archives & Ethical Guardrails
  * The History Revision Hub (historyrevisionhub.co.uk)
  *
- * Pilot Units:
+ * Active Exhibition Units:
  *  - medieval_england (Medieval Realms, KS3)
  *  - monarchy_religion_power (Crown, King & Parliament, KS3)
  *  - edexcel_medicine (Medicine in Britain, GCSE Edexcel)
+ *  - weimar_nazi_germany (Weimar & Nazi Germany, GCSE Edexcel)
+ *  - eee (Early Elizabethan England, GCSE Edexcel)
+ *  - cme_new (Conflict in the Middle East, GCSE Edexcel)
+ *  - water_and_sanitation (Water & Sanitation Through Time, KS3)
+ *  - first_british_empire (The First British Empire, KS3)
+ *  - industrialisation_and_empire (The Industrial Revolution, KS3)
+ *  - second_british_empire (The Second British Empire, KS3)
+ *  - australia (The History of Australia, KS3)
+ *  - great_war (Causes of the Great War, KS3)
+ *  - great_war_part2 (The Great War: Western Front & Aftermath, KS3)
+ *  - ks2_ww2 (World War II & The Home Front, KS2 Primary Pilot — KS2-fenced)
  *
  * Ethical & Provenance Guardrails:
  *  1. Zero Atrocity Gamification: EXCLUDED_MUSEUM_UNITS (e.g. `the_shoah`) never display or unlock artefacts.
@@ -327,6 +338,897 @@ export const UNIT_RELIC_COLLECTIONS = {
           'Designed by Howard Florey and Ernst Chain’s Oxford team during the Second World War, these flat ceramic and glass culture vessels grew wrinkled green-brown mats of Penicillium notatum mould on nutrient broth. Hundreds of vessels were needed just to extract tiny quantities of pure penicillin for early clinical trials.',
         whyItMatters:
           'Captures the vital wartime leap from Alexander Fleming’s 1928 observation to mass-produced life-saving antibiotics.',
+      },
+    ],
+  },
+
+  weimar_nazi_germany: {
+    unitId: 'weimar_nazi_germany',
+    title: 'Weimar & Nazi Germany',
+    era: '1918–1939',
+    keyStage: 'GCSE',
+    exhibits: [
+      {
+        id: 'wng_01',
+        tier: 1,
+        name: 'Official Booklet of the Weimar Constitution',
+        date: '11 August 1919',
+        image: 'images/weimar_constitution_1919_document.jpg',
+        archive: 'German Federal Archives (Bundesarchiv), Berlin',
+        placard:
+          'Printed with the democratic black-and-gold republican eagle on its cream cover, this official booklet sets out the Weimar Constitution signed into law in August 1919. It granted universal suffrage to men and women over twenty and proportional representation in the Reichstag—while also inserting Article 48 emergency presidential powers.',
+        whyItMatters:
+          'Shows both the ambitious democratic ideals of the new German republic and the constitutional loopholes that weakened parliamentary rule.',
+      },
+      {
+        id: 'wng_02',
+        tier: 2,
+        name: 'Overprinted One-Billion-Mark Hyperinflation Banknote',
+        date: '1923',
+        image: 'images/weimar_hyperinflation_note.jpg',
+        archive: 'German Federal Archives (Bundesarchiv) Numismatic Collection',
+        placard:
+          'Originally engraved in December 1922 as a 1,000-Mark note (“Eintausend Mark”), this Reichsbanknote was urgently overprinted in bright red Gothic script with “Eine Milliarde Mark” (one billion Marks) as prices spiralled out of control during the 1923 Ruhr crisis. Printing presses could no longer keep pace with collapsing confidence in the currency.',
+        whyItMatters:
+          'Captures how hyperinflation wiped out middle-class savings and left lasting political bitterness against the Weimar Republic.',
+      },
+      {
+        id: 'wng_03',
+        tier: 3,
+        name: 'One-Rentenmark Stabilisation Banknote',
+        date: '1 November 1923',
+        image: 'images/weimar_rentenmark_1923.jpg',
+        archive: 'German Federal Archives (Bundesarchiv) Numismatic Collection',
+        placard:
+          'Issued by the newly created Deutsche Rentenbank under the 15 October 1923 decree, this strictly limited note replaced the worthless Papiermark at a rate of one trillion old Marks to one Rentenmark. Backed by mortgages on German agricultural and industrial land, it swiftly halted runaway inflation.',
+        whyItMatters:
+          'Demonstrates how Gustav Stresemann’s currency reform pulled the republic back from economic collapse in late 1923.',
+      },
+      {
+        id: 'wng_04',
+        tier: 4,
+        name: 'Dawes Plan $1,000 German External Loan Gold Bond',
+        date: '15 October 1924',
+        image: 'images/weimar_dawes_bond_1924.jpg',
+        archive: 'Federal Reserve Bank of New York Historical Archives',
+        placard:
+          'Printed in parallel English and German columns and sealed with the red Weimar eagle of the Reichsschuldenverwaltung, this 7% Gold Bond formed part of the $110 million US loan raised under the 1924 Dawes Plan. American capital restarted German factories and eased annual reparations instalments.',
+        whyItMatters:
+          'Illustrates both the engine of Weimar’s mid-1920s recovery and its dangerous dependence on US loans exposed by the 1929 Wall Street Crash.',
+      },
+      {
+        id: 'wng_05',
+        tier: 5,
+        name: 'The Bauhaus Design School Complex in Dessau',
+        date: '1925–1926',
+        image: 'images/bauhaus_dessau.jpg',
+        archive: 'Bauhaus-Archiv Museum für Gestaltung, Berlin',
+        placard:
+          'Designed by Walter Gropius with sleek curtain walls of steel and glass and bold vertical sans-serif lettering, the Dessau Bauhaus united art, architecture, and everyday industrial design. Its stripped-back geometric style became an international emblem of Weimar modernism before the regime forced its closure in 1933.',
+        whyItMatters:
+          'Highlights the cultural experimentation of the Weimar Golden Years—and why conservative and Nazi critics attacked modernist art as un-German.',
+      },
+      {
+        id: 'wng_06',
+        tier: 6,
+        name: 'Camouflaged Reclam “Tarnschrift” Resistance Booklet',
+        date: '1935',
+        image: 'images/reclam_tarnschrift_1935.jpg',
+        archive: 'Reclam-Museum Leipzig',
+        placard:
+          'Side by side with an ordinary orange Reclams Universal-Bibliothek pamphlet, this near-identical underground “Tarnschrift” (camouflage booklet) disguised banned anti-Nazi essays behind an innocent-looking front cover. Secret printers distributed thousands of disguised booklets across Germany at huge personal risk to evade Gestapo censorship.',
+        whyItMatters:
+          'Provides tangible evidence of quiet, organised political opposition surviving under the 1930s police state.',
+      },
+    ],
+  },
+
+  eee: {
+    unitId: 'eee',
+    title: 'Early Elizabethan England',
+    era: '1558–1588',
+    keyStage: 'GCSE',
+    exhibits: [
+      {
+        id: 'eee_01',
+        tier: 1,
+        name: 'Elizabethan Book of Common Prayer Title Page',
+        date: '1562 (1559 Settlement Edition)',
+        image: 'images/book_of_common_prayer_1559_authentic.png',
+        archive: 'British Library, London',
+        placard:
+          'Printed in London by royal printers Richard Jugge and John Cawood under the 1559 Act of Uniformity, this woodcut-framed title page opened the single English service book required in every parish church. Its carefully blended communion wording aimed to keep moderate Protestants and conservative parishioners worshipping under one roof.',
+        whyItMatters:
+          'Embodies Elizabeth I’s “Middle Way” (via media) religious settlement and how print enforced parish uniformity across England.',
+      },
+      {
+        id: 'eee_02',
+        tier: 2,
+        name: 'Intercepted Babington Plot Cipher & Key Sheet',
+        date: 'September 1586',
+        image: 'images/babington_cipher_postscript.jpg',
+        archive: 'The National Archives, Kew',
+        placard:
+          'This spycraft sheet pairs lines of coded symbols with the substitution alphabet, dummy “null” signs, and code words smuggled in beer barrels to Chartley Hall. Signed at the foot by Anthony Babington on 1 September 1586, the decoded letters gave Sir Francis Walsingham the proof he needed to convict Mary, Queen of Scots.',
+        whyItMatters:
+          'Shows how Walsingham’s codebreaker Thomas Phelippes turned intelligence and cryptography into the decisive weapon against Catholic plots.',
+      },
+      {
+        id: 'eee_03',
+        tier: 3,
+        name: 'The Woburn Abbey “Armada Portrait” of Elizabeth I',
+        date: 'c. 1588',
+        image: 'images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg',
+        archive: 'Woburn Abbey Collection / Royal Museums Greenwich',
+        placard:
+          'Painted to celebrate the defeat of Philip II’s 1588 invasion fleet, this royal portrait frames Elizabeth between sunlit English fireships on the left and Spanish galleons wrecked on stormy rocks on the right. Her right hand rests firmly over the Americas on a terrestrial globe beside an imperial crown.',
+        whyItMatters:
+          'Reveals how royal portraiture broadcast naval victory, Protestant legitimacy, and England’s growing oceanic ambitions.',
+      },
+      {
+        id: 'eee_04',
+        tier: 4,
+        name: 'Tudor Wooden Hornbook Primer',
+        date: 'Late 16th century',
+        image: 'images/tudor_wooden_hornbook_alphabet.jpg',
+        archive: 'The National Archives, Kew / Historic Collection',
+        placard:
+          'Carved like a small wooden paddle, this school primer protected a printed sheet of the alphabet, simple vowel-consonant syllables (“ab eb ib ob ub”), and the Lord’s Prayer beneath a thin translucent pane of cow horn tacked down with brass strips. Petty-school pupils carried hornbooks on their belts to learn basic reading.',
+        whyItMatters:
+          'Illustrates the expansion of Elizabethan literacy and how early schooling combined basic reading with Protestant religious instruction.',
+      },
+      {
+        id: 'eee_05',
+        tier: 5,
+        name: 'John White’s Watercolour Map of Virginia (“La Virginea Pars”)',
+        date: '1585',
+        image: 'images/john_white_roanoke_map_1585_authentic.jpg',
+        archive: 'British Museum, London',
+        placard:
+          'Painted on site by artist-colonist John White during Sir Walter Raleigh’s 1585 expedition, this detailed watercolour chart maps the Outer Banks and Roanoke Island alongside Sir Walter Raleigh’s coat of arms, a compass rose, and English ships flying the St George’s Cross.',
+        whyItMatters:
+          'Documents England’s first organised attempt to plant an Atlantic colony in Virginia and the logistical challenges facing Roanoke.',
+      },
+      {
+        id: 'eee_06',
+        tier: 6,
+        name: 'Cast Brass Mariner’s Astrolabe',
+        date: '1603 (Elizabethan Design)',
+        image: 'images/mariners_astrolabe_1603.jpg',
+        archive: 'The National Archives / Maritime Museum Collection',
+        placard:
+          'Cast in heavy open-wheel brass so Atlantic winds passed cleanly through its frame, this navigational instrument carries a rotating alidade with sighting vanes and an engraved degree scale stamped 1603 at the base. Tudor captains suspended it vertically to measure the midday sun or Pole Star and calculate their latitude at sea.',
+        whyItMatters:
+          'Explains the practical navigational technology that enabled Francis Drake’s circumnavigation and Elizabethan oceanic voyages.',
+      },
+    ],
+  },
+
+  cme_new: {
+    unitId: 'cme_new',
+    title: 'Conflict in the Middle East',
+    era: '1945–1995',
+    keyStage: 'GCSE',
+    exhibits: [
+      {
+        id: 'cme_01',
+        tier: 1,
+        name: 'The Sykes–Picot Partition Map',
+        date: '8 May 1916',
+        image: 'images/cme_sykes_picot_1916_map.jpg',
+        archive: 'The National Archives, Kew',
+        placard:
+          'Drawn onto a Royal Geographical Society map of Ottoman Syria and Mesopotamia and signed in the bottom right corner by François Georges-Picot and Sir Mark Sykes, this secret wartime agreement divided the region into French (Zone A, blue), British (Zone B, red/pink), and an international Palestine zone (yellow).',
+        whyItMatters:
+          'Shows how conflicting First World War imperial pledges shaped the long-term territorial disputes inherited by the British Mandate.',
+      },
+      {
+        id: 'cme_02',
+        tier: 2,
+        name: 'The Balfour Declaration Original Letter',
+        date: '2 November 1917',
+        image: 'images/cme_balfour_declaration_1917.jpg',
+        archive: 'British Library, London',
+        placard:
+          'Typed on Foreign Office notepaper and signed by Arthur James Balfour to Lord Walter Rothschild, this short 1917 letter stated that the British government viewed with favour “the establishment in Palestine of a national home for the Jewish people”, while adding that nothing should prejudice the civil and religious rights of existing non-Jewish communities.',
+        whyItMatters:
+          'Captures the foundational diplomatic text—and built-in dual promise—that framed Zionist hopes and Palestinian Arab opposition throughout the Mandate.',
+      },
+      {
+        id: 'cme_03',
+        tier: 3,
+        name: 'UNRWA Archival Record of Displaced Families at Khan Yunis',
+        date: '1948–1949',
+        image: 'images/nakba_unrwa_khan_younis_1948.jpg',
+        archive: 'United Nations Relief and Works Agency (UNRWA) Archives',
+        placard:
+          'Photographed in the open sand dunes of Khan Yunis in southern Gaza, this UNRWA archival record shows a Palestinian mother and young child standing beside a canvas emergency tent following the 1948–49 war. Over 700,000 Palestinians were displaced during al-Nakba, creating refugee camps that remained at the heart of every later peace negotiation.',
+        whyItMatters:
+          'Grounds the human dimension of the 1948 refugee crisis alongside statehood and diplomacy, central to every later peace initiative.',
+      },
+      {
+        id: 'cme_04',
+        tier: 4,
+        name: 'UN Security Council Resolution 242 (Bilingual Record)',
+        date: '22 November 1967',
+        image: 'images/un_resolution_242_document_1967.jpg',
+        archive: 'United Nations Dag Hammarskjöld Library, New York',
+        placard:
+          'Printed in side-by-side English and French columns after the Six-Day War, Resolution 242 established the “land for peace” principle—linking Israeli withdrawal with secure, recognised boundaries and a just refugee settlement. Its deliberate wording gap between English (“from territories occupied”) and French (“des territoires occupés”) sparked decades of diplomatic dispute.',
+        whyItMatters:
+          'Remains the key international legal blueprint cited across Camp David, Oslo, and post-1967 Middle East diplomacy.',
+      },
+      {
+        id: 'cme_05',
+        tier: 5,
+        name: 'Egypt–Israel Peace Treaty Sinai Withdrawal Map',
+        date: 'March 1979',
+        image: 'images/cme_sinai_withdrawal_zones_cia_1979.jpg',
+        archive: 'U.S. National Archives (NARA) / Perry-Castañeda Library',
+        placard:
+          'Issued in March 1979 as Map 1 of the Egypt–Israel Peace Treaty following the Camp David Accords, this official boundary chart divides the Sinai Peninsula into phased security and limited-force Zones A, B, C, and D with designated UN peacekeeping strips along the Gulf of Aqaba and international border.',
+        whyItMatters:
+          'Documents the first historic peace treaty between Israel and an Arab state, trading full return of Sinai for diplomatic recognition.',
+      },
+      {
+        id: 'cme_06',
+        tier: 6,
+        name: 'Oslo Accords White House Lawn Signing Ceremony',
+        date: '13 September 1993',
+        image: 'images/cme_oslo_handshake_1993.jpg',
+        archive: 'William J. Clinton Presidential Library, Little Rock',
+        placard:
+          'Captured on the South Lawn of the White House after months of secret Norwegian-brokered talks, this official photograph shows Israeli Prime Minister Yitzhak Rabin and PLO Chairman Yasser Arafat shaking hands alongside US President Bill Clinton upon signing the Declaration of Principles (Oslo I).',
+        whyItMatters:
+          'Marks the first mutual recognition between Israel and the PLO and the creation of the Palestinian Authority, while leaving final-status issues unresolved.',
+      },
+    ],
+  },
+
+  water_and_sanitation: {
+    unitId: 'water_and_sanitation',
+    title: 'Water & Sanitation Through Time',
+    era: 'c. 43–Present',
+    keyStage: 'KS3',
+    exhibits: [
+      {
+        id: 'was_01',
+        tier: 1,
+        name: 'Roman Lead Water Pipe (Fistula) at Aquae Sulis',
+        date: '1st–2nd century AD',
+        image: 'images/roman_lead_water_pipe_bath.jpg',
+        archive: 'Roman Baths Museum, Bath / Historic England',
+        placard:
+          'Laid inside carved stone floor channels at the Roman thermal baths of Aquae Sulis (Bath), this folded and soldered sheet-lead pipe (fistula) carried hot mineral spring water smoothly across the bath complex. Roman hydraulic engineers built gravity-fed conduits and drains across Britain to supply towns and forts.',
+        whyItMatters:
+          'Shows the scale and durability of Roman public health engineering centuries before comparable urban water mains returned to Britain.',
+      },
+      {
+        id: 'was_02',
+        tier: 2,
+        name: 'Roman Bronze Strigils and Oil Vessel',
+        date: '1st–3rd century AD',
+        image: 'images/roman_strigils.jpg',
+        archive: 'British Museum, London',
+        placard:
+          'Threaded onto a twisted bronze carrying ring beside a lidded cylindrical oil vessel, these curved bronze scrapers (strigils) were everyday tools at Roman bathhouses. Instead of soap, bathers rubbed olive oil over their skin after exercise and scraped away sweat and dust before plunging into heated pools.',
+        whyItMatters:
+          'Illustrates how personal cleanliness was woven into daily civic and social life across Roman Britain.',
+      },
+      {
+        id: 'was_03',
+        tier: 3,
+        name: 'Canterbury Cathedral Priory Waterworks Plan',
+        date: 'c. 1165',
+        image: 'images/canterbury_waterworks_plan_1165.jpg',
+        archive: 'Trinity College Library, Cambridge (Eadwine Psalter)',
+        placard:
+          'Drawn across a double parchment spread in the Eadwine Psalter, this colour-coded diagram maps Prior Wibert’s piped water system at Christ Church Priory, Canterbury. Red and green conduits carry spring water through settling tanks to the wash-house, infirmary, fishpond, and monastic latrine block (necessarium).',
+        whyItMatters:
+          'Proves why medieval monasteries enjoyed far higher hygiene standards than overcrowded medieval towns.',
+      },
+      {
+        id: 'was_04',
+        tier: 4,
+        name: 'Excavated Hollowed-Out Elm Water Main Pipe',
+        date: '17th–18th century',
+        image: 'images/ks3_was/was_l3_b2_wooden_water_pipe_trunk.jpg',
+        archive: 'Historic Archaeology Collection (Accession eth 36405)',
+        placard:
+          'Before cast-iron mains became affordable in the nineteenth century, early modern water companies bored straight through whole elm tree trunks and tapered one end to slot tightly into the next. Buried under cobbled streets, wooden mains leaked heavily and often sat metres away from overflowing cesspits.',
+        whyItMatters:
+          'Explains both the ingenuity and the severe limits of early modern urban water supply during rapid city growth.',
+      },
+      {
+        id: 'was_05',
+        tier: 5,
+        name: 'Dr John Snow’s Broad Street Cholera Spot Map',
+        date: '1854',
+        image: 'images/ks3_was/was_l5_s0_snow_cholera_spot_map_1854.jpg',
+        archive: 'Wellcome Collection, London',
+        placard:
+          'Compiled street by street in Soho during the deadly 1854 outbreak, John Snow’s map stacked black bars at each doorway where a resident died of cholera. The dense cluster centred squarely on the Broad Street water pump—while nearby brewery workers drinking beer escaped—shattering the miasma theory of bad air.',
+        whyItMatters:
+          'Marks the birth of modern epidemiology, proving through mapped evidence that cholera spread through contaminated water.',
+      },
+      {
+        id: 'was_06',
+        tier: 6,
+        name: 'Louis Pasteur’s Original Glass Swan-Neck Flask',
+        date: '1861',
+        image: 'images/pasteur_actual_flask.jpg',
+        archive: 'Institut Pasteur Museum / Wellcome Collection',
+        placard:
+          'Blown with a long, S-curved glass neck, Pasteur’s famous laboratory flask allowed fresh air to reach sterilised nutrient broth while trapping airborne dust and microbes in the lower bend. Because the broth stayed completely clear until tilted into the bend, Pasteur disproved spontaneous generation and established Germ Theory.',
+        whyItMatters:
+          'Provided the scientific explanation for why clean water, sewers, and the 1875 Public Health Act conquered epidemic disease.',
+      },
+    ],
+  },
+
+  first_british_empire: {
+    unitId: 'first_british_empire',
+    title: 'The First British Empire',
+    era: '1600–1838',
+    keyStage: 'KS3',
+    exhibits: [
+      {
+        id: 'fbe_01',
+        tier: 1,
+        name: 'View of East-India House, Leadenhall Street',
+        date: '1802',
+        image: 'images/east_india_house.jpg',
+        archive: 'Yale Center for British Art / British Library',
+        placard:
+          'This hand-coloured London print depicts the grand neoclassical headquarters of the East India Company on Leadenhall Street, with South Asian visitors conversing in the street foreground. From chartered trading halls like this, a private merchant company grew into the territorial ruler of Bengal.',
+        whyItMatters:
+          'Shows how commercial charters, joint-stock finance, and armed trade laid the foundations of British rule in India.',
+      },
+      {
+        id: 'fbe_02',
+        tier: 2,
+        name: 'Royal African Company Gold Guinea Coin',
+        date: '1686',
+        image: 'images/ks3_fbe/fbe_l2_s2_rac_elephant_castle_guinea_1686.jpg',
+        archive: 'Numismatic Archive (James II Gold Guinea)',
+        placard:
+          'Minted in London from West African gold, this 1686 coin carries King James II’s profile above a tiny elephant-and-castle emblem—the official mark of the Royal African Company. The crown-chartered company traded both gold and enslaved Africans across the Atlantic world.',
+        whyItMatters:
+          'Demonstrates how royal institutions and everyday British coinage were directly entangled with the transatlantic slave trade.',
+      },
+      {
+        id: 'fbe_03',
+        tier: 3,
+        name: 'Colonial Boycott Creamware Teapot (“Stamp Act Repeal’d”)',
+        date: '1766',
+        image: 'images/first_british_empire/stamp_act_repeal_teapot_1766.jpg',
+        archive: 'Peabody Essex Museum, Salem, Massachusetts',
+        placard:
+          'Potted in English creamware for the North American market and hand-painted in crimson lettering inside a floral wreath, this teapot celebrates Parliament’s 1766 repeal of the hated Stamp Act. Even ordinary household objects became political statements in the battle over “no taxation without representation”.',
+        whyItMatters:
+          'Captures how colonial consumer boycotts forced Britain to retreat—yet deepened the constitutional rift before 1776.',
+      },
+      {
+        id: 'fbe_04',
+        tier: 4,
+        name: 'Black Loyalist Freedom Certificate for Cato Ramsay',
+        date: '21 April 1783',
+        image: 'images/first_british_empire/book_of_negroes_inspection_1783.png',
+        archive: 'The National Archives, Kew (Carleton Papers)',
+        placard:
+          'Issued in New York by order of Brigadier General Samuel Birch and recorded alongside the Book of Negroes, this certificate confirms that Cato Ramsay had escaped to British lines under wartime proclamations and held Sir Guy Carleton’s permission to sail to Nova Scotia as a free man.',
+        whyItMatters:
+          'Preserves direct evidence of how thousands of enslaved people seized the American Revolutionary War to claim their own freedom.',
+      },
+      {
+        id: 'fbe_05',
+        tier: 5,
+        name: 'Treaty of Paris Signatures and Wax Seals Page',
+        date: '3 September 1783',
+        image: 'images/first_british_empire/treaty_of_paris_signatures_1783.jpg',
+        archive: 'U.S. National Archives and Records Administration, Washington, D.C.',
+        placard:
+          'Sealed in crimson wax over a blue ribbon beneath the signatures of British negotiator David Hartley and American envoys John Adams, Benjamin Franklin, and John Jay, this final page of the 1783 Treaty of Paris formally recognised the independence of the thirteen United States.',
+        whyItMatters:
+          'Marks the dramatic end of the First British Empire in North America and Britain’s pivot eastwards towards India and the Pacific.',
+      },
+      {
+        id: 'fbe_06',
+        tier: 6,
+        name: 'Jubilee Emancipation Commemorative Medallion',
+        date: '1 August 1834',
+        image: 'images/ks3_fbe/fbe_l7_b5_emancipation_medal_jubilee_1834.jpg',
+        archive: 'Rijksmuseum, Amsterdam',
+        placard:
+          'Struck to mark 1 August 1834—the day the Slavery Abolition Act took effect across most of the British Empire—this pewter medallion portrays a freed man standing upright beneath rays of light, holding broken shackles aloft above the inscription “JUBILEE AUG. 1 1834”.',
+        whyItMatters:
+          'Commemorates the culmination of decades of enslaved resistance—including Jamaica’s 1831–32 Baptist War—and mass abolitionist campaigning.',
+      },
+    ],
+  },
+
+  industrialisation_and_empire: {
+    unitId: 'industrialisation_and_empire',
+    title: 'The Industrial Revolution',
+    era: '1750–1872',
+    keyStage: 'KS3',
+    exhibits: [
+      {
+        id: 'ind_01',
+        tier: 1,
+        name: 'James Watt’s Rotative Steam Engine Diagram',
+        date: '1782',
+        image: 'images/ks3_ind/ind_l1_b1_watt_rotative_diagram_1782.jpg',
+        archive: 'Birmingham Engineering Archive / Museums Victoria',
+        placard:
+          'This cross-section engineering drawing shows James Watt’s double-acting condensing steam engine fitted with a flywheel, centrifugal governor, and sun-and-planet gearing. By turning up-and-down piston strokes into smooth rotary motion, steam engines could power cotton mills, ironworks, and workshops anywhere coal could reach.',
+        whyItMatters:
+          'Explains how rotary steam power freed British industry from remote fast-flowing rivers and triggered rapid urban factory growth.',
+      },
+      {
+        id: 'ind_02',
+        tier: 2,
+        name: 'Philip James de Loutherbourg’s “Coalbrookdale by Night”',
+        date: '1801',
+        image: 'images/ks3_ind/ind_l1_s0_coalbrookdale_by_night_1801.jpg',
+        archive: 'Science Museum, London',
+        placard:
+          'Painted in Shropshire’s Severn Gorge where Abraham Darby pioneered coke-fired iron smelting, de Loutherbourg’s dramatic canvas captures towering orange furnace flames lighting the night sky above horse-drawn carts and cast-iron cylinders strewn across the roadside.',
+        whyItMatters:
+          'Captures contemporaries’ awe and alarm as coal and iron transformed Britain’s rural landscape into the world’s first industrial economy.',
+      },
+      {
+        id: 'ind_03',
+        tier: 3,
+        name: '“Hunt and Liberty” Peterloo Commemorative Beaker',
+        date: '1819',
+        image: 'images/ks3_ind/ind_l4_cameo_henry_hunt_cup_1819.jpg',
+        archive: 'British Museum, London',
+        placard:
+          'Rimmed in pink lustreware and printed with a portrait of radical speaker Henry “Orator” Hunt above the slogan “HUNT AND LIBERTY”, Staffordshire beakers like this were bought by working-class families in solidarity after cavalry charged peaceful parliamentary-reform crowds at St Peter’s Field, Manchester, in August 1819.',
+        whyItMatters:
+          'Reveals how ordinary men and women expressed political defiance and kept the memory of Peterloo alive in everyday homewares.',
+      },
+      {
+        id: 'ind_04',
+        tier: 4,
+        name: 'Thomas Allom’s “Powerloom Weaving in a Cotton Mill”',
+        date: '1835',
+        image: 'images/ks3_ind/ind_l2_s0_allom_powerloom_weaving_1835.jpg',
+        archive: 'British Museum / Science Museum, London',
+        placard:
+          'Published in Edward Baines’s 1835 History of the Cotton Manufacture, this detailed engraving looks down a vast Lancashire weaving shed filled with iron powerlooms driven by overhead leather belts and line-shafts, tended almost entirely by women and young operatives under a male overlooker.',
+        whyItMatters:
+          'Demonstrates how mechanised factory discipline replaced home handloom weaving and reshaped working-class family labour.',
+      },
+      {
+        id: 'ind_05',
+        tier: 5,
+        name: 'Daguerreotype of the Great Chartist Meeting, Kennington Common',
+        date: '10 April 1848',
+        image: 'images/ks3_ind/ind_l5_s3_chartist_kennington_common_1848.jpg',
+        archive: 'Royal Collection Trust, Windsor Castle',
+        placard:
+          'Captured on a silvered copper plate by William Edward Kilburn on 10 April 1848, this pioneering photograph—notice the mirror-reversed number “2” on the crowd banner—records tens of thousands of working-class Chartists gathering beneath factory chimneys to back the Six Points of the People’s Charter.',
+        whyItMatters:
+          'Preserves one of the earliest photographic records of mass British protest demanding universal male suffrage and democratic reform.',
+      },
+      {
+        id: 'ind_06',
+        tier: 6,
+        name: 'Pontefract Secret Ballot Box and Wax Seal Stamp',
+        date: '15 August 1872',
+        image: 'images/ks3_ind/ind_l5_s4_pontefract_secret_ballot_box_1872.jpg',
+        archive: 'Pontefract Museum (Wakefield Museums & Castles)',
+        placard:
+          'Used during the Pontefract parliamentary by-election—Britain’s very first vote under the 1872 Ballot Act—this locked wooden box still bears traces of the red wax seals stamped with a local liquorice-cake die to prove nobody had tampered with the votes inside.',
+        whyItMatters:
+          'Marks the decisive moment when secret voting freed working-class electors from landlord and employer intimidation at open hustings.',
+      },
+    ],
+  },
+
+  second_british_empire: {
+    unitId: 'second_british_empire',
+    title: 'The Second British Empire',
+    era: '1783–1914',
+    keyStage: 'KS3',
+    exhibits: [
+      {
+        id: 'sbe_01',
+        tier: 1,
+        name: 'Hand-Woven Dhaka Muslin Jamdani Sari',
+        date: '19th century',
+        image: 'images/ks3_sbe/sbe_l2_s1_dhaka_muslin_jamdani_sari_met.jpg',
+        archive: 'Metropolitan Museum of Art, New York',
+        placard:
+          'Woven by master Bengali artisans from sheer hand-spun cotton inlaid with intricate indigo floral and paisley patterns, Dhaka muslin was prized across Europe and Asia for centuries. Under British rule, discriminatory tariffs and cheap Lancashire mill cloth devastated Bengal’s once-dominant handloom industry.',
+        whyItMatters:
+          'Highlights the world-leading craftsmanship of pre-colonial India and the economic reversal known as colonial deindustrialisation.',
+      },
+      {
+        id: 'sbe_02',
+        tier: 2,
+        name: 'The Crystal Palace at the Great Exhibition',
+        date: '1851',
+        image: 'images/great_exhibition_1851.jpg',
+        archive: 'British Museum, London',
+        placard:
+          'This hand-coloured lithograph shows Joseph Paxton’s soaring iron-and-glass Crystal Palace in Hyde Park, where six million visitors inspected industrial machinery alongside raw materials and treasures shipped from India, Canada, Australia, and West Africa.',
+        whyItMatters:
+          'Captures mid-Victorian confidence in Britain as the “workshop of the world” sitting at the centre of a global trading empire.',
+      },
+      {
+        id: 'sbe_03',
+        tier: 3,
+        name: 'Archival Broadside Photograph of HMS Warrior',
+        date: '1860',
+        image: 'images/ks3_sbe/sbe_l1_b3_hms_warrior_ironclad_1860.jpg',
+        archive: 'National Museum of the Royal Navy, Portsmouth',
+        placard:
+          'Combining twin steam funnels with full three-masted sails and an iron-armoured hull, HMS Warrior was the most powerful warship afloat when launched in 1860. Ironclads and global coaling stations let the Royal Navy police sea lanes from Portsmouth to Suez and Singapore.',
+        whyItMatters:
+          'Demonstrates how industrial naval technology underpinned Britain’s global trade dominance during the nineteenth century.',
+      },
+      {
+        id: 'sbe_04',
+        tier: 4,
+        name: 'Laying the Transatlantic Telegraph Cable on SS Great Eastern',
+        date: '1866',
+        image: 'images/great_eastern_telegraph_cable.jpg',
+        archive: 'Metropolitan Museum of Art, New York',
+        placard:
+          'Painted on board by Robert Charles Dudley, this watercolour looks inside the vast circular hold of Brunel’s giant iron steamship SS Great Eastern as crewmen uncoil thousands of miles of guttapercha-insulated submarine telegraph cable into the Atlantic.',
+        whyItMatters:
+          'Shows how undersea telegraph networks—the “All-Red Line”—cut imperial communication from months by sail to minutes.',
+      },
+      {
+        id: 'sbe_05',
+        tier: 5,
+        name: 'Portrait of King Cetshwayo kaMpande in London',
+        date: '1882',
+        image: 'images/cetshwayo_king_of_zulus.jpg',
+        archive: 'National Portrait Gallery, London',
+        placard:
+          'Photographed by Alexander Bassano during King Cetshwayo’s diplomatic mission to London after the 1879 Anglo-Zulu War, the Zulu monarch wears both a dark diplomatic coat and his traditional royal headring (isicoco). His personal appeal to Queen Victoria forced the British government to reconsider his exile.',
+        whyItMatters:
+          'Foregrounds African royal diplomacy and agency in challenging imperial conquest during the Scramble for Africa.',
+      },
+      {
+        id: 'sbe_06',
+        tier: 6,
+        name: 'Walter Crane’s “Imperial Federation” World Map',
+        date: '24 July 1886',
+        image: 'images/ks3_sbe/sbe_l1_s0_imperial_federation_map_1886.jpg',
+        archive: 'Norman B. Leventhal Map Center / British Library',
+        placard:
+          'Published as a colour supplement to The Graphic in 1886, this famous map shades British territories across every continent in imperial pink, tracing steamship routes while framing the globe with Britannia and banners proclaiming “Freedom, Fraternity, Federation”.',
+        whyItMatters:
+          'Provides a classic primary artefact for interrogating Victorian imperial propaganda against the lived realities of colonised peoples.',
+      },
+    ],
+  },
+
+  australia: {
+    unitId: 'australia',
+    title: 'The History of Australia',
+    era: '1770–1901',
+    keyStage: 'KS3',
+    exhibits: [
+      {
+        id: 'aus_01',
+        tier: 1,
+        name: 'Tupaia’s Chart of the Pacific Ocean',
+        date: '1769',
+        image: 'images/tupaia_map_1769.jpg',
+        archive: 'British Library, London',
+        placard:
+          'Drawn in collaboration with Raiatean high priest and master navigator Tupaia aboard HMS Endeavour, this remarkable manuscript charts over seventy Pacific islands radiating from Raiatea and Tahiti. It bridges centuries of Indigenous Polynesian wayfinding with European cartography.',
+        whyItMatters:
+          'Challenges Eurocentric myths of “discovery” by showing how Cook’s voyage relied directly on Indigenous Pacific geographical knowledge.',
+      },
+      {
+        id: 'aus_02',
+        tier: 2,
+        name: 'The Gweagal Bark Shield of Kamay (Botany Bay)',
+        date: '1770',
+        image: 'images/ks3_aus/aus_l1_b2_gweagal_bark_shield_botany_bay_1770.jpg',
+        archive: 'British Museum, London (Oc1978,Q.839)',
+        placard:
+          'Carved from red-mangrove wood and still carrying faint traces of white pipeclay pigment and a small central hole, this shield is associated with the first April 1770 encounter at Kamay (Botany Bay), when two Gweagal warriors stood on the beach to resist the landing of Cook’s crew.',
+        whyItMatters:
+          'Stands as a powerful physical witness to First Nations sovereignty and resistance—and to ongoing debates over museum repatriation.',
+      },
+      {
+        id: 'aus_03',
+        tier: 3,
+        name: 'Surgeon Arthur Bowes Smyth’s First Fleet Journal',
+        date: 'March 1787',
+        image: 'images/ks3_aus/aus_l2_s1_arthur_bowes_smyth_journal_1787.jpg',
+        archive: 'Mitchell Library, State Library of New South Wales',
+        placard:
+          'Written in neat ink aboard the transport ship Lady Penrhyn anchored at the Mother Bank off Portsmouth, Surgeon Arthur Bowes Smyth lists all eleven vessels of the First Fleet—noting “109 female convicts & 8 children” aboard his ship bound for New South Wales.',
+        whyItMatters:
+          'Preserves an intimate eyewitness ledger of the convict women, children, and sailors who endured the eight-month voyage to Sydney Cove.',
+      },
+      {
+        id: 'aus_04',
+        tier: 4,
+        name: 'Raffaello Carboni’s £2 Colony of Victoria Gold Licence',
+        date: '17 October 1854',
+        image: 'images/victoria_gold_licence_1854.jpg',
+        archive: 'Public Record Office Victoria, Melbourne',
+        placard:
+          'Numbered 134 and signed by Commissioner G. A. Amos on 17 October 1854, this three-month £2 gold licence belonged to Italian writer and Ballarat digger Raffaello Carboni. Miners had to pay the steep fee whether they struck gold or not and produce the paper on demand during harsh police “licence hunts”.',
+        whyItMatters:
+          'Pinpoints the exact everyday tax and policing grievance that ignited the Ballarat miners’ protest in late 1854.',
+      },
+      {
+        id: 'aus_05',
+        tier: 5,
+        name: 'The Original Eureka Flag (Flag of the Southern Cross)',
+        date: 'December 1854',
+        image: 'images/ks3_aus/aus_l5_b2_eureka_flag_southern_cross_1854.jpg',
+        archive: 'Art Gallery of Ballarat / Eureka Centre',
+        placard:
+          'Stitched from dark blue wool and white cotton stars representing the Southern Cross, this conserved surviving banner flew above the Ballarat diggers’ stockade on 3 December 1854 as miners swore “to stand truly by each other, and fight to defend our rights and liberties”.',
+        whyItMatters:
+          'Became an enduring emblem of Australian working-class democracy, accelerating abolition of the licence fee and the vote for miners.',
+      },
+      {
+        id: 'aus_06',
+        tier: 6,
+        name: 'Day of Mourning & Protest Official Resolution Flyer',
+        date: '26 January 1938',
+        image: 'images/aus_day_of_mourning.jpg',
+        archive: 'State Library of New South Wales, Sydney',
+        placard:
+          'Distributed by Aborigines Progressive Association leaders Jack Patten and William Ferguson on the 150th anniversary of the First Fleet landing, this flyer summoned Indigenous delegates to the Australian Hall in Sydney to protest 150 years of dispossession and demand “full citizen status and equality within the community”.',
+        whyItMatters:
+          'Connects the colonial history of 1770–1901 to the organised First Nations civil rights movement challenging exclusion under Federation.',
+      },
+    ],
+  },
+
+  great_war: {
+    unitId: 'great_war',
+    title: 'Causes of the Great War',
+    era: '1870–1914',
+    keyStage: 'KS3',
+    exhibits: [
+      {
+        id: 'gw1_01',
+        tier: 1,
+        name: 'Proclamation of the German Empire at Versailles',
+        date: '18 January 1871',
+        image: 'units/great_war/assets/werner_versailles_1871_highres.jpg',
+        archive: 'Bismarck Museum, Friedrichsruh',
+        placard:
+          'Painted by Anton von Werner, this scene captures German princes and generals cheering Wilhelm I in the Hall of Mirrors at the Palace of Versailles while Chancellor Otto von Bismarck stands in white uniform at the centre. Proclaiming a unified German Empire inside defeated France’s royal palace sparked lasting Franco-German bitterness.',
+        whyItMatters:
+          'Establishes the 1871 shift in Europe’s balance of power that shaped forty years of rival alliances before 1914.',
+      },
+      {
+        id: 'gw1_02',
+        tier: 2,
+        name: 'Albert Bettannier’s “La Tache Noire” (The Black Spot)',
+        date: '1887',
+        image: 'units/great_war/assets/la_tache_noire_1887.jpg',
+        archive: 'Musée de la Cour d’Or, Metz Métropole',
+        placard:
+          'In this famous French classroom painting, a schoolmaster points his cane at Alsace-Lorraine—shaded black on the wall map—while a young pupil dressed in a miniature school-battalion uniform looks on intently. French schools taught a whole generation never to forget the provinces lost to Germany in 1871.',
+        whyItMatters:
+          'Illustrates how French revanchism and nationalist memory kept Franco-German hostility alive for decades.',
+      },
+      {
+        id: 'gw1_03',
+        tier: 3,
+        name: 'HMS Dreadnought Engineering Profile & Deck Plan',
+        date: '1906',
+        image: 'units/great_war/assets/was_dreadnought_blueprint.png',
+        archive: 'National Maritime Museum, Greenwich (Brassey’s Naval Annual)',
+        placard:
+          'This technical blueprint details the revolutionary 490-foot, 17,900-ton battleship HMS Dreadnought—armed with ten 12-inch heavy guns and driven at 21.8 knots by steam turbines. By rendering every older battleship obsolete overnight, its 1906 launch triggered a fierce Anglo-German naval arms race.',
+        whyItMatters:
+          'Shows how militarism and industrial shipbuilding drove Britain and Germany into expensive, escalating rivalry at sea.',
+      },
+      {
+        id: 'gw1_04',
+        tier: 4,
+        name: 'Punch Cartoon: “The Boiling Point”',
+        date: '2 October 1912',
+        image: 'images/great_war/gw1_l4_s3_punch_boiling_point_1912.jpg',
+        archive: 'Punch Magazine Archive / British Cartoon Archive',
+        placard:
+          'Drawn by Leonard Raven-Hill on the eve of the First Balkan War, this satirical cartoon shows the five European Great Powers sitting precariously on the lid of a steaming cauldron labelled “BALKAN TROUBLES”. Even two years before 1914, observers feared the Balkans could explode into general European war.',
+        whyItMatters:
+          'Captures why rival Slavic nationalism and collapsing Ottoman power turned the Balkans into the “powder keg of Europe”.',
+      },
+      {
+        id: 'gw1_05',
+        tier: 5,
+        name: 'Archduke Franz Ferdinand Boarding His Motorcar in Sarajevo',
+        date: '28 June 1914',
+        image: 'images/great_war/gw1_l5_b0_franz_ferdinand_sarajevo_car_1914.jpg',
+        archive: 'Historical Museum of Bosnia and Herzegovina (Photo: Walter Tausch)',
+        placard:
+          'Photographed by Walter Tausch outside Sarajevo Town Hall, Archduke Franz Ferdinand and Duchess Sophie step into their open-top Gräf & Stift motorcar after narrowly surviving an earlier morning bomb. Minutes later, a confused driver took a wrong turn onto Franz Joseph Street—stopping directly in front of Gavrilo Princip.',
+        whyItMatters:
+          'Preserves the exact historical moment that lit the fuse of the July Crisis and ended Europe’s long nineteenth-century peace.',
+      },
+      {
+        id: 'gw1_06',
+        tier: 6,
+        name: 'Nelson Harding’s “A Threatening Situation” (Chain of Friendship)',
+        date: 'July 1914',
+        image: 'images/great_war/gw1_l6_b4_chain_of_friendship_1914.jpg',
+        archive: 'Brooklyn Public Library (Brooklyn Daily Eagle)',
+        placard:
+          'Published during the July Crisis, this iconic cartoon lines up Serbia, Austria-Hungary, Russia, Germany, France, and Britain—each tapping the shoulder ahead with “If you hit him, I’ll—”. Within five weeks of Sarajevo, interlocking treaty promises and rigid mobilisation timetables dragged a whole continent into war.',
+        whyItMatters:
+          'Sums up how the Alliance System turned a regional Balkan assassination into a global industrial conflict.',
+      },
+    ],
+  },
+
+  great_war_part2: {
+    unitId: 'great_war_part2',
+    title: 'The Great War: Western Front & Aftermath',
+    era: '1914–1919',
+    keyStage: 'KS3',
+    exhibits: [
+      {
+        id: 'gw2_01',
+        tier: 1,
+        name: 'Alfred Leete’s Lord Kitchener Recruitment Poster',
+        date: '1914',
+        image: 'images/great_war_part2/gw2_l1_b0_kitchener_wants_you_leete_1914.jpg',
+        archive: 'Imperial War Museums, London',
+        placard:
+          'Originally drawn for the cover of London Opinion magazine, Alfred Leete’s bold illustration of Secretary of State for War Field Marshal Lord Kitchener pointing directly at the viewer urged volunteers to “Join Your Country’s Army!”. Over two million British men enlisted voluntarily before conscription began in 1916.',
+        whyItMatters:
+          'Demonstrates the power of wartime visual propaganda and civic duty during the mass recruitment wave of 1914–15.',
+      },
+      {
+        id: 'gw2_02',
+        tier: 2,
+        name: 'British War Office Standard Fire-Trench Diagram',
+        date: '1914',
+        image: 'images/great_war_part2/gw2_l2_s0_war_office_fire_trench_diagram_1914.jpg',
+        archive: 'British War Office Field Manual (Field Entrenchments, Fig. 29)',
+        placard:
+          'Printed in the War Office engineering handbook, this cross-section illustrates the textbook 6½-foot-deep fire trench with its sandbagged parapet, 4½-foot fire step, and slight rear drainage slope. In reality, Flanders clay, heavy rain, and relentless artillery fire swiftly reduced neat diagrams to waist-deep mud.',
+        whyItMatters:
+          'Contrasts military theory with the grim physical realities of stalemate and trench warfare on the Western Front.',
+      },
+      {
+        id: 'gw2_03',
+        tier: 3,
+        name: 'Riflemen of the 39th Garhwal Rifles in France',
+        date: '1915',
+        image: 'images/great_war_part2/gw2_gr2_garhwal_riflemen_france_1915.jpg',
+        archive: 'British Library, London (India Office Records)',
+        placard:
+          'Photographed kneeling beside a brick wall near the Estaires–La Bassée road in 1915, four soldiers of the 39th Garhwal Rifles wear broad-brimmed slouch hats and carry Lee-Enfield rifles. Over 1.3 million Indian soldiers and labourers served across Europe, East Africa, and the Middle East during the First World War.',
+        whyItMatters:
+          'Highlights the vital, global contribution of Indian, Caribbean, African, and Dominion troops often overlooked in older accounts.',
+      },
+      {
+        id: 'gw2_04',
+        tier: 4,
+        name: 'Ministry of Food Child’s Ration Book (Weymouth)',
+        date: '28 October 1918',
+        image: 'images/gw_ration_book.jpg',
+        archive: 'Dorset History Centre / Historic Home Front Archive',
+        placard:
+          'Stamped in purple ink by the Weymouth Rural Food Office on 28 October 1918 and filled out in cursive ink for “Gwendoline M. E. Bourne, 4 Baytree Cottages, Wyke Regis”, this cardboard booklet restricted weekly purchases of meat, butter, margarine, sugar, and tea during Germany’s U-boat blockade.',
+        whyItMatters:
+          'Shows how Total War reached every British kitchen table through state controls under DORA and compulsory rationing.',
+      },
+      {
+        id: 'gw2_05',
+        tier: 5,
+        name: 'Next-of-Kin Bronze Memorial Plaque (“Dead Man’s Penny”)',
+        date: 'c. 1919',
+        image: 'images/great_war_part2/gw2_l3_b4_memorial_plaque_dead_mans_penny.jpg',
+        archive: 'First World War Remembrance Collection',
+        placard:
+          'Cast in solid bronze and inscribed around the rim “HE DIED FOR FREEDOM AND HONOVR”, over 1.3 million individual plaques like this—named here for Robert Blakeley—were posted to bereaved families across Britain and the Empire showing Britannia holding a laurel wreath above the British lion.',
+        whyItMatters:
+          'Reflects the staggering human cost of the Great War and how mass bereavement transformed public remembrance.',
+      },
+      {
+        id: 'gw2_06',
+        tier: 6,
+        name: 'Official HMSO Printed Cover of the Treaty of Versailles',
+        date: '28 June 1919',
+        image: 'images/great_war_part2/gw2_l5_b2_treaty_of_versailles_english_cover_1919.jpg',
+        archive: 'The National Archives, Kew / HMSO',
+        placard:
+          'Published by His Majesty’s Stationery Office for 21 shillings, this bound volume set out the full 440 articles signed at Versailles on 28 June 1919—including German territorial losses, military limits, reparations, the League of Nations Covenant, and Article 231 war guilt.',
+        whyItMatters:
+          'Bridges the end of the First World War directly to the political and economic tensions of interwar Europe.',
+      },
+    ],
+  },
+
+  ks2_ww2: {
+    unitId: 'ks2_ww2',
+    title: 'World War II & The Home Front',
+    era: '1939–1945',
+    keyStage: 'KS2',
+    exhibits: [
+      {
+        id: 'ks2ww2_01',
+        tier: 1,
+        name: 'British Civilian Gas Mask and Filter Tin',
+        date: '1939',
+        image: 'units/ks2_ww2/assets/gas_mask_box_1939.jpg',
+        archive: 'UK Wartime Civil Defence Collection',
+        placard:
+          'In 1939, the British government gave every child and adult a rubber gas mask with a clear plastic window and a green metal filter tin. Children carried theirs everywhere in a small cardboard box on a string and practised putting them on in school playground drills.',
+        whyItMatters:
+          'Shows how families and schools prepared to keep everyone safe on the British Home Front at the start of the war.',
+      },
+      {
+        id: 'ks2ww2_02',
+        tier: 2,
+        name: 'Helga Beck’s UK Kindertransport Identity Card',
+        date: '1939',
+        image: 'images/upgraded/ks2-ww2/l05_src1_kindertransport_uk_id_permit_1939.jpg',
+        archive: 'Kindertransport Archival Collection (Document No. 5218)',
+        placard:
+          'Stamped by the British Foreign Office and marked “THIS DOCUMENT REQUIRES NO VISA”, this travel card allowed nine-year-old Helga Beck from Vienna to travel safely to Britain on a Kindertransport rescue train. Nearly 10,000 refugee children escaped danger thanks to volunteers and British foster families.',
+        whyItMatters:
+          'Tells the real human story of courage, kindness, and rescue during the Kindertransport of 1938–39.',
+      },
+      {
+        id: 'ks2ww2_03',
+        tier: 3,
+        name: 'Indoor Steel Morrison Table Shelter Drawing',
+        date: '1941',
+        image: 'units/ks2_ww2/assets/morrison_shelter_indoor_1941.jpg',
+        archive: 'Imperial War Museums, London',
+        placard:
+          'Designed for families who did not have a garden for an Anderson shelter, the steel-topped Morrison shelter doubled as a kitchen table by day and a sturdy wire-meshed sleeping cage by night. In this Ministry of Information drawing, a father lifts the side mesh so his son can climb safely onto the mattress inside.',
+        whyItMatters:
+          'Shows clever wartime engineering that protected families indoors during the night air raids of the Blitz.',
+      },
+      {
+        id: 'ks2ww2_04',
+        tier: 4,
+        name: 'Wartime “Dig for Victory” Gardening Poster',
+        date: 'c. 1942',
+        image: 'units/ks2_ww2/assets/dig_for_victory_poster.jpg',
+        archive: 'The National Archives, Kew / Imperial War Museums',
+        placard:
+          'Adapted from Mary Tunbridge’s prize-winning artwork, this bright poster shows a young gardener marching out with a hoe and spade. Because enemy submarines threatened food ships crossing the Atlantic, families turned back gardens, school fields, and town parks into vegetable allotments.',
+        whyItMatters:
+          'Explains how growing potatoes, carrots, and cabbages at home helped feed Britain alongside food rationing.',
+      },
+      {
+        id: 'ks2ww2_05',
+        tier: 5,
+        name: 'Women’s Land Army Tractor Driver Photograph',
+        date: 'c. 1943',
+        image: 'units/ks2_ww2/assets/land_girl_tractor_ww2.jpg',
+        archive: 'Imperial War Museums, London',
+        placard:
+          'Taken in original wartime colour, this photograph shows a “Land Girl” of the Women’s Land Army in her green wool jumper and beret perched on a farm tractor. With millions of men serving overseas, over 80,000 women worked on British farms ploughing fields, driving tractors, and bringing in the harvest.',
+        whyItMatters:
+          'Celebrates how women stepped into vital farming, factory, and flying jobs that kept Britain running throughout the war.',
+      },
+      {
+        id: 'ks2ww2_06',
+        tier: 6,
+        name: 'Turing–Welchman Bombe Codebreaking Machine',
+        date: '1940–1945',
+        image: 'images/upgraded/ks2-ww2/l09_src1_bombe_bletchley_park_hires.jpg',
+        archive: 'Bletchley Park Museum, Buckinghamshire',
+        placard:
+          'Built to the designs of mathematicians Alan Turing and Gordon Welchman and operated day and night by Women’s Royal Naval Service (WRNS) teams at Bletchley Park, this giant wall of spinning colour-coded drums tested thousands of secret Enigma cipher settings every hour.',
+        whyItMatters:
+          'Reveals how teamwork, maths, and secret codebreaking at Bletchley Park saved countless lives and helped shorten the war.',
       },
     ],
   },

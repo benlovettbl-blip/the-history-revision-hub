@@ -9,10 +9,11 @@ import {
   loadUnitMuseumState,
   saveUnitMuseumState,
   getUnlockedUnitExhibitIds,
+  getScopedMuseumStats,
   getUnitCabinetProgress,
   refreshVisibleMuseumPills,
 } from './engine/museum_archive.js';
-import { getAllExhibitIds, isMuseumExcludedUnit } from './data/unit_relics.js';
+import { isMuseumExcludedUnit } from './data/unit_relics.js';
 
 const STORAGE_KEY_GAMIFICATION = 'hh_gamification_v1';
 const STORAGE_KEY_LEGACY_STREAK = 'hh_revision_streak_v1';
@@ -916,8 +917,9 @@ export function renderShareableReceiptHTML({
 
   const excludedFromMuseum = isMuseumExcludedUnit(unitId);
   const unitMuseumProg = !excludedFromMuseum && unitId ? getUnitCabinetProgress(unitId) : null;
-  const allMuseumUnlocked = getUnlockedUnitExhibitIds().length;
-  const allMuseumTotal = Math.max(1, getAllExhibitIds().length);
+  const scopedMuseum = getScopedMuseumStats({ explicitUnitId: unitId });
+  const allMuseumUnlocked = scopedMuseum.unlockedCount;
+  const allMuseumTotal = Math.max(1, scopedMuseum.totalCount);
 
   const middleStatVal = excludedFromMuseum
     ? '✓ Saved'
@@ -1151,7 +1153,7 @@ export function openProgressBackupModal() {
   if (existing) existing.remove();
 
   const summary = getGamificationSummary();
-  const museumUnlocked = getUnlockedUnitExhibitIds().length;
+  const museumUnlocked = getScopedMuseumStats().unlockedCount;
   const backupCode = buildBackupCodeString();
 
   const modal = document.createElement('div');

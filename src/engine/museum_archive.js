@@ -10,6 +10,7 @@
 
 import './museum_archive.css';
 import { getAssetUrl } from './assets.js';
+import { isKs2ActiveContext, isKs2UnitId } from '../utils/ks2_mode.js';
 import {
   ALL_PILOT_UNIT_IDS,
   UNIT_RELIC_COLLECTIONS,
@@ -125,7 +126,7 @@ export function getAllSyncedRelicIds() {
     if (/^[a-z0-9_]{3,36}$/.test(id)) set.add(id);
   }
   for (const id of getLegacyRelicIds()) set.add(id);
-  return Array.from(set).slice(0, 80);
+  return Array.from(set).slice(0, 240);
 }
 
 export function countUnitExhibitsInIds(ids) {
@@ -167,11 +168,55 @@ export function mergeCloudRelicIds(cloudIds = []) {
   }
 
   if (changed) {
-    state.cloudIds = Array.from(cloudSet).slice(0, 80);
+    state.cloudIds = Array.from(cloudSet).slice(0, 240);
     saveUnitMuseumState(state);
     refreshVisibleMuseumPills();
   }
   return getUnlockedUnitExhibitIds();
+}
+
+function isStaffModeDomActive() {
+  return typeof document !== 'undefined' && Boolean(document.body?.classList?.contains('staff-mode-active'));
+}
+
+export function isKs2MuseumScopeActive(explicitUnitId = '') {
+  if (isStaffModeDomActive()) return false;
+  const clean = String(explicitUnitId || '').trim();
+  return Boolean((clean && isKs2UnitId(clean)) || isKs2ActiveContext(clean));
+}
+
+export function getScopedMuseumUnitIds({ explicitUnitId = '' } = {}) {
+  if (isKs2MuseumScopeActive(explicitUnitId)) {
+    return ALL_PILOT_UNIT_IDS.filter((uid) => isKs2UnitId(uid));
+  }
+  if (isStaffModeDomActive()) {
+    return ALL_PILOT_UNIT_IDS.slice();
+  }
+  return ALL_PILOT_UNIT_IDS.filter((uid) => !isKs2UnitId(uid));
+}
+
+export function getScopedMuseumStats({ explicitUnitId = '', externalIds = null } = {}) {
+  const unitIds = getScopedMuseumUnitIds({ explicitUnitId });
+  const allowedExhibitIds = new Set();
+  for (const uid of unitIds) {
+    const col = getUnitRelicCollection(uid);
+    if (!col) continue;
+    for (const ex of col.exhibits) {
+      allowedExhibitIds.add(ex.id);
+    }
+  }
+  const sourceIds = Array.isArray(externalIds) ? externalIds : getUnlockedUnitExhibitIds();
+  const unlockedSet = new Set();
+  for (const raw of sourceIds) {
+    const id = String(raw || '').trim();
+    if (allowedExhibitIds.has(id)) unlockedSet.add(id);
+  }
+  return {
+    unitIds,
+    unlockedCount: unlockedSet.size,
+    totalCount: allowedExhibitIds.size,
+    isKs2Scope: isKs2MuseumScopeActive(explicitUnitId),
+  };
 }
 
 export function refreshVisibleMuseumPills() {
@@ -333,18 +378,23 @@ export function renderUnitMuseumGridHTML(
     `;
   }
 
+  if (isKs2MuseumScopeActive('') && cleanUnit && !isKs2UnitId(cleanUnit)) {
+    return renderMultiUnitMuseumShelfHTML({ externalIds, viewerCallsign, explicitUnitId: 'ks2_ww2' });
+  }
+
   const prog = getUnitCabinetProgress(cleanUnit, externalIds);
   const col = prog.collection;
+  const scoped = getScopedMuseumStats({ explicitUnitId: cleanUnit, externalIds });
   if (!col) {
     return `
       <div class="hh-museum-shell">
         <div class="hh-museum-header">
           <div>
             <h3 class="hh-museum-title">🏛️ Unit Museum Archive</h3>
-            <p class="hh-museum-subtitle">This unit does not have a bespoke Museum Archive yet. Explore the pilot units below.</p>
+            <p class="hh-museum-subtitle">This unit does not have a bespoke Museum Archive yet. Explore the active exhibition archives below.</p>
           </div>
         </div>
-        ${renderMultiUnitMuseumShelfHTML({ externalIds, viewerCallsign })}
+        ${renderMultiUnitMuseumShelfHTML({ externalIds, viewerCallsign, explicitUnitId: cleanUnit })}
       </div>
     `;
   }
@@ -401,14 +451,18 @@ export function renderUnitMuseumGridHTML(
         <div>
           <h3 class="hh-museum-title">🏛️ ${escapeHtml(col.title)} — Exhibition Archive (${prog.unlockedCount}/${prog.total})</h3>
           <p class="hh-museum-subtitle">
-            ${escapeHtml(col.keyStage)} &bull; ${escapeHtml(col.era)} &bull; Complete Solo Blitz or Unit Quizzes to unlock and inspect all 6 authentic archival objects.
+            ${
+              col.keyStage === 'KS2'
+                ? `KS2 &bull; ${escapeHtml(col.era)} &bull; Complete Quick Recall or Quizzes to unlock and inspect all 6 real museum objects.`
+                : `${escapeHtml(col.keyStage)} &bull; ${escapeHtml(col.era)} &bull; Complete Solo Blitz or Unit Quizzes to unlock and inspect all 6 authentic archival objects.`
+            }
           </p>
         </div>
         <div class="hh-museum-header-actions">
           ${
-            showAllUnitsBtn
+            showAllUnitsBtn && scoped.unitIds.length > 1
               ? `<button type="button" class="hh-museum-action-pill secondary" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: 'ALL' });">
-                  All Units (${getUnlockedUnitExhibitIds().length}/${ALL_PILOT_UNIT_IDS.length * 6})
+                  All Units (${scoped.unlockedCount}/${scoped.totalCount})
                 </button>`
               : ''
           }
@@ -441,12 +495,12 @@ export function renderUnitMuseumGridHTML(
   `;
 }
 
-export function renderMultiUnitMuseumShelfHTML({ externalIds = null, viewerCallsign = '' } = {}) {
-  const isExternal = Array.isArray(externalIds);
-  const totalPossible = ALL_PILOT_UNIT_IDS.length * 6;
-  const totalUnlocked = isExternal ? countUnitExhibitsInIds(externalIds) : getUnlockedUnitExhibitIds().length;
+export function renderMultiUnitMuseumShelfHTML({ externalIds = null, viewerCallsign = '', explicitUnitId = '' } = {}) {
+  const scoped = getScopedMuseumStats({ explicitUnitId, externalIds });
+  const totalPossible = scoped.totalCount;
+  const totalUnlocked = scoped.unlockedCount;
 
-  const cardsHtml = ALL_PILOT_UNIT_IDS.map((uid) => {
+  const cardsHtml = scoped.unitIds.map((uid) => {
     const prog = getUnitCabinetProgress(uid, externalIds);
     const col = prog.collection;
     const pct = prog.total > 0 ? Math.round((prog.unlockedCount / prog.total) * 100) : 0;
@@ -544,13 +598,24 @@ function renderCabinetDialogContent() {
   const dlg = document.getElementById('hh-museum-cabinet-dialog');
   if (!dlg) return;
 
-  const tabsHtml = [
-    { id: 'ALL', label: 'All Units' },
-    ...ALL_PILOT_UNIT_IDS.map((uid) => {
+  const explicitScopeId = activeCabinetState.unitId && activeCabinetState.unitId !== 'ALL' ? activeCabinetState.unitId : '';
+  const scopedUnitIds = getScopedMuseumUnitIds({ explicitUnitId: explicitScopeId });
+  if (activeCabinetState.unitId !== 'ALL' && !scopedUnitIds.includes(activeCabinetState.unitId)) {
+    activeCabinetState.unitId = scopedUnitIds.length === 1 ? scopedUnitIds[0] : 'ALL';
+  }
+  if (activeCabinetState.unitId === 'ALL' && scopedUnitIds.length === 1) {
+    activeCabinetState.unitId = scopedUnitIds[0];
+  }
+
+  const tabsList = [
+    ...(scopedUnitIds.length > 1 ? [{ id: 'ALL', label: 'All Units' }] : []),
+    ...scopedUnitIds.map((uid) => {
       const p = getUnitCabinetProgress(uid, activeCabinetState.externalIds);
       return { id: uid, label: `${p.collection.title} (${p.unlockedCount}/6)` };
     }),
-  ]
+  ];
+
+  const tabsHtml = tabsList
     .map((t) => {
       const safeId = escapeHtml(t.id).replace(/'/g, "\\'");
       return `
@@ -570,6 +635,7 @@ function renderCabinetDialogContent() {
       ? renderMultiUnitMuseumShelfHTML({
           externalIds: activeCabinetState.externalIds,
           viewerCallsign: activeCabinetState.callsign,
+          explicitUnitId: explicitScopeId,
         })
       : renderUnitMuseumGridHTML(activeCabinetState.unitId, {
           externalIds: activeCabinetState.externalIds,
@@ -592,11 +658,21 @@ function renderCabinetDialogContent() {
 
 export function openMuseumCabinetModal({ unitId = '', callsign = '', externalIds = null } = {}) {
   if (typeof document === 'undefined') return;
-  const cleanUnit = String(unitId || '').trim();
+  let cleanUnit = String(unitId || '').trim();
   if (isMuseumExcludedUnit(cleanUnit) && !externalIds) return;
+  if (isKs2MuseumScopeActive('') && cleanUnit && cleanUnit !== 'ALL' && !isKs2UnitId(cleanUnit)) {
+    cleanUnit = 'ALL';
+  }
+  const scopedUnitIds = getScopedMuseumUnitIds({
+    explicitUnitId: cleanUnit && cleanUnit !== 'ALL' ? cleanUnit : '',
+  });
+  let resolvedUnit = cleanUnit && getUnitRelicCollection(cleanUnit) && scopedUnitIds.includes(cleanUnit) ? cleanUnit : 'ALL';
+  if (resolvedUnit === 'ALL' && scopedUnitIds.length === 1) {
+    resolvedUnit = scopedUnitIds[0];
+  }
 
   activeCabinetState = {
-    unitId: cleanUnit && getUnitRelicCollection(cleanUnit) ? cleanUnit : 'ALL',
+    unitId: resolvedUnit,
     callsign: String(callsign || '').trim(),
     externalIds: Array.isArray(externalIds) ? externalIds : null,
   };
@@ -615,6 +691,7 @@ export function openMuseumExhibitLightbox(exhibitId, isUnlocked = true) {
   if (typeof document === 'undefined') return;
   const ex = getExhibitById(exhibitId);
   if (!ex) return;
+  if (isKs2MuseumScopeActive('') && !isKs2UnitId(ex.unitId)) return;
 
   const dlg = ensureDialog('hh-museum-exhibit-dialog', 'hh-museum-lightbox-dialog');
   if (!dlg) return;
