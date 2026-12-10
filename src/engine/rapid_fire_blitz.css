@@ -3,6 +3,112 @@
    The History Revision Hub — Mobile-First Zero-Jump Ergonomics (CLS = 0)
    ========================================================================== */
 
+/* Single-Row Desktop Command Bar (eliminates 2-row wrap on laptops & projectors) */
+.speedrun-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: 10px;
+  padding: 10px 18px;
+}
+
+.speedrun-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  flex: 1 1 auto;
+  flex-wrap: nowrap;
+}
+
+.speedrun-bolt-badge,
+.rfb-mode-switch-group,
+.speedrun-top-right,
+.rfb-top-pills-group,
+.speedrun-top-actions {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.speedrun-unit-title {
+  min-width: 0;
+  flex: 1 1 100px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 0.8rem;
+}
+
+.speedrun-top-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rfb-top-pills-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.speedrun-top-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.speedrun-top-actions .btn-speedrun-sound,
+.speedrun-top-actions .btn-speedrun-pause-top,
+.speedrun-top-actions .btn-speedrun-close {
+  padding: 6px 11px;
+  font-size: 0.76rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 960px) {
+  .speedrun-top-bar {
+    flex-wrap: wrap;
+    padding: 10px 14px;
+  }
+  .speedrun-unit-title {
+    display: none;
+  }
+  .speedrun-top-right {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+}
+
+/* Zero-Shift (CLS = 0) Answer Reveal for Whiteboard Drill & Solo Blitz */
+.speedrun-answer-card {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(10px);
+  animation: none;
+  transition:
+    opacity 0.24s ease,
+    transform 0.24s cubic-bezier(0.16, 1, 0.3, 1),
+    visibility 0s linear 0.24s;
+}
+
+.speedrun-answer-card.is-revealed {
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+  transition:
+    opacity 0.24s ease,
+    transform 0.24s cubic-bezier(0.16, 1, 0.3, 1),
+    visibility 0s linear 0s;
+}
+
+.speedrun-stage:has(.rfb-shell) {
+  justify-content: flex-start;
+  padding-top: clamp(14px, 3vh, 32px);
+}
+
 .rfb-mode-switch-group {
   display: inline-flex;
   align-items: center;

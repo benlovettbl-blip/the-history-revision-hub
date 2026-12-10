@@ -436,9 +436,33 @@ export function extractCleanQA(
     }
   }
 
+  let cleanOptions = null;
+  if (Array.isArray(q.options) && q.options.length >= 2) {
+    const cleaned = q.options
+      .map((opt) =>
+        String(opt ?? '')
+          .replace(/^(?:Option\s+[A-D][:.]?\s*|[A-D][\)\.\:]\s*|\([a-d]\)\s*)/i, '')
+          .trim(),
+      )
+      .filter(Boolean);
+    const seenOpts = new Set();
+    const uniqueOpts = [];
+    for (const opt of cleaned) {
+      const k = opt.toLowerCase();
+      if (!seenOpts.has(k)) {
+        seenOpts.add(k);
+        uniqueOpts.push(opt);
+      }
+    }
+    if (uniqueOpts.length >= 2) {
+      cleanOptions = uniqueOpts;
+    }
+  }
+
   return {
     question,
     answer,
+    options: cleanOptions,
     explanation,
     hasSubstantiveExplanation,
     unitLabel: finalUnitLabel,
@@ -2889,7 +2913,7 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
         </div>
       </div>
 
-      <div class="speedrun-answer-card" id="speedrun-answer-card" style="display: ${speedRunIsRevealed ? 'block' : 'none'};">
+      <div class="speedrun-answer-card ${speedRunIsRevealed ? 'is-revealed' : ''}" id="speedrun-answer-card" aria-hidden="${speedRunIsRevealed ? 'false' : 'true'}">
         <div class="speedrun-answer-header">
           <i class="fa-solid fa-circle-check"></i> Model Recall Answer
         </div>
@@ -3049,9 +3073,10 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
   function renderSpeedRunTopBarHTML(mode, subtitle) {
     const isBlitz = mode === 'blitz';
     const unlockedRelics = getUnlockedRelicCount();
+    const safeTitleAttr = String(subtitle || '').replace(/"/g, '&quot;');
     return `
-      <div class="speedrun-top-bar" style="flex-wrap: wrap; gap: 8px;">
-        <div class="speedrun-brand" style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+      <div class="speedrun-top-bar">
+        <div class="speedrun-brand">
           <span class="speedrun-bolt-badge"><i class="fa-solid fa-bolt"></i> Rapid Fire</span>
           <div class="rfb-mode-switch-group" role="tablist" aria-label="Rapid Fire mode">
             <button type="button" class="rfb-mode-switch-btn blitz ${isBlitz ? 'active' : ''}" onclick="window.setSpeedRunMode('blitz');">
@@ -3061,47 +3086,49 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
               <i class="fa-solid fa-chalkboard-user"></i> Whiteboard Drill
             </button>
           </div>
-          <span class="speedrun-unit-title" id="speedrun-top-subtitle">${subtitle}</span>
+          <span class="speedrun-unit-title" id="speedrun-top-subtitle" title="${safeTitleAttr}">${subtitle}</span>
         </div>
 
-        ${
-          !isBlitz
-            ? `
-          <div class="speedrun-pace-group">
-            <button type="button" class="speedrun-pace-btn ${speedRunPace === 8 ? 'active' : ''}" onclick="window.setSpeedRunPace(8);">8s</button>
-            <button type="button" class="speedrun-pace-btn ${speedRunPace === 10 ? 'active' : ''}" onclick="window.setSpeedRunPace(10);">10s</button>
-            <button type="button" class="speedrun-pace-btn ${speedRunPace === 15 ? 'active' : ''}" onclick="window.setSpeedRunPace(15);">15s</button>
-            <button type="button" class="speedrun-pace-btn ${speedRunPace === 0 ? 'active' : ''}" onclick="window.setSpeedRunPace(0);">Manual</button>
-          </div>
-        `
-            : `
-          <div style="display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap;">
-            <button type="button" class="rfb-top-pill-btn" onclick="window.rfbSwitchSubTab('relics');" title="View your unlocked Historical Relics">
-              🏛️ Relics (<span id="rfb-top-relic-count">${unlockedRelics}/${HISTORICAL_RELICS.length}</span>)
-            </button>
-            <button type="button" class="rfb-top-pill-btn" onclick="window.rfbSwitchSubTab('leaderboard');" title="View Year-Group &amp; House Rankings">
-              🍫 Rankings
-            </button>
-          </div>
-        `
-        }
-
-        <div class="speedrun-top-actions">
-          <button type="button" class="btn-speedrun-sound" onclick="window.toggleSpeedRunMute();" id="btn-speedrun-sound-top">
-            ${window._speedRunMuted ? '<i class="fa-solid fa-volume-xmark" style="color: #ef4444;"></i> Muted' : '<i class="fa-solid fa-volume-high" style="color: #38bdf8;"></i> Sound On'}
-          </button>
+        <div class="speedrun-top-right">
           ${
             !isBlitz
               ? `
-            <button type="button" class="btn-speedrun-pause-top" onclick="window.toggleSpeedRunPause();" id="btn-speedrun-pause-top">
-              <i class="fa-solid fa-pause"></i> Pause (P)
-            </button>
+            <div class="speedrun-pace-group">
+              <button type="button" class="speedrun-pace-btn ${speedRunPace === 8 ? 'active' : ''}" onclick="window.setSpeedRunPace(8);">8s</button>
+              <button type="button" class="speedrun-pace-btn ${speedRunPace === 10 ? 'active' : ''}" onclick="window.setSpeedRunPace(10);">10s</button>
+              <button type="button" class="speedrun-pace-btn ${speedRunPace === 15 ? 'active' : ''}" onclick="window.setSpeedRunPace(15);">15s</button>
+              <button type="button" class="speedrun-pace-btn ${speedRunPace === 0 ? 'active' : ''}" onclick="window.setSpeedRunPace(0);">Manual</button>
+            </div>
           `
-              : ''
+              : `
+            <div class="rfb-top-pills-group">
+              <button type="button" class="rfb-top-pill-btn" onclick="window.rfbSwitchSubTab('relics');" title="View your unlocked Historical Relics">
+                🏛️ Relics (<span id="rfb-top-relic-count">${unlockedRelics}/${HISTORICAL_RELICS.length}</span>)
+              </button>
+              <button type="button" class="rfb-top-pill-btn" onclick="window.rfbSwitchSubTab('leaderboard');" title="View Year-Group &amp; House Rankings">
+                🍫 Rankings
+              </button>
+            </div>
+          `
           }
-          <button type="button" class="btn-speedrun-close" onclick="window.stopDoNowSpeedRun();" title="Exit Rapid Fire (Esc)">
-            <i class="fa-solid fa-xmark"></i> Exit (Esc)
-          </button>
+
+          <div class="speedrun-top-actions">
+            <button type="button" class="btn-speedrun-sound" onclick="window.toggleSpeedRunMute();" id="btn-speedrun-sound-top">
+              ${window._speedRunMuted ? '<i class="fa-solid fa-volume-xmark" style="color: #ef4444;"></i> Muted' : '<i class="fa-solid fa-volume-high" style="color: #38bdf8;"></i> Sound On'}
+            </button>
+            ${
+              !isBlitz
+                ? `
+              <button type="button" class="btn-speedrun-pause-top" onclick="window.toggleSpeedRunPause();" id="btn-speedrun-pause-top">
+                <i class="fa-solid fa-pause"></i> Pause (P)
+              </button>
+            `
+                : ''
+            }
+            <button type="button" class="btn-speedrun-close" onclick="window.stopDoNowSpeedRun();" title="Exit Rapid Fire (Esc)">
+              <i class="fa-solid fa-xmark"></i> Exit (Esc)
+            </button>
+          </div>
         </div>
       </div>
     `;
@@ -3221,7 +3248,10 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
     playSpeedRunSound('reveal');
 
     const card = document.getElementById('speedrun-answer-card');
-    if (card) card.style.display = 'block';
+    if (card) {
+      card.classList.add('is-revealed');
+      card.setAttribute('aria-hidden', 'false');
+    }
 
     const bottomBar = document.getElementById('speedrun-bottom-bar');
     const isLast = speedRunCurrentIndex >= speedRunQuestions.length - 1;

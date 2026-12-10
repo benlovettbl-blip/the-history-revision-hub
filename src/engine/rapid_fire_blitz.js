@@ -575,14 +575,39 @@ function collectSafeDistractorPools(questions, activeUnit) {
   };
 }
 
-function pickDistractors(correctText, pool, fallbackPool, count = 3) {
+function classifyAnswerShape(text) {
+  const s = stripHtml(text);
+  if (!s) return 'other';
+  if (/^(?:c\.\s*)?\d{3,4}(?:\s*[–-]\s*\d{2,4})?\.?$/i.test(s)) return 'year';
+  if (/^(?:(?:early|mid|late)\s+)?(?:january|february|march|april|may|june|july|august|september|october|november|december)\s+\d{4}\.?$/i.test(s)) return 'date';
+  if (/^because\b/i.test(s)) return 'because';
+  if (/^that\b/i.test(s)) return 'that_clause';
+  if (/^to\s+[a-z]/i.test(s)) return 'to_infinitive';
+  if (/^by\s+[a-z]+ing\b/i.test(s)) return 'by_gerund';
+  if (/^it\s+(?:was|were|allowed|gave|forced|created|ended|enabled|stopped|prevented|meant|led|made)\b/i.test(s)) return 'it_clause';
+  if ((s.match(/,/g) || []).length >= 2 || /,\s+and\s+/i.test(s)) return 'list';
+  const words = s.split(/\s+/).filter(Boolean);
+  if (words.length <= 4 && s.length <= 36) return 'short_term';
+  return 'phrase';
+}
+
+function pickDistractors(correctText, pool, fallbackPool, count = 3, excludeList = []) {
   const normTarget = normalizeForMatch(correctText);
   const targetLen = correctText.length;
+  const targetShape = classifyAnswerShape(correctText);
+  const strictShapes = new Set(['year', 'date', 'because', 'that_clause', 'to_infinitive', 'by_gerund', 'list']);
+
+  const excludedNorms = new Set([normTarget]);
+  for (const ex of excludeList || []) {
+    const n = normalizeForMatch(ex);
+    if (n) excludedNorms.add(n);
+  }
+
   const candidates = [...pool, ...fallbackPool].filter((item) => {
     const clean = stripHtml(item);
     if (!clean) return false;
     const norm = normalizeForMatch(clean);
-    if (!norm || norm === normTarget) return false;
+    if (!norm || excludedNorms.has(norm)) return false;
     if (norm.includes(normTarget) || normTarget.includes(norm)) return false;
     return true;
   });
@@ -597,13 +622,20 @@ function pickDistractors(correctText, pool, fallbackPool, count = 3) {
     }
   }
 
-  // Sort loosely by length proximity so distractors look visually balanced alongside the real answer
-  unique.sort(
-    (a, b) =>
-      Math.abs(a.length - targetLen) + Math.random() * 14 - (Math.abs(b.length - targetLen) + Math.random() * 14),
-  );
+  // Score by grammatical-shape compatibility first, then length proximity, so distractors never give away the answer
+  const scored = unique.map((text) => {
+    const candShape = classifyAnswerShape(text);
+    let penalty = Math.abs(text.length - targetLen) + Math.random() * 12;
+    if (candShape === targetShape) {
+      penalty -= 120;
+    } else if (strictShapes.has(targetShape) || strictShapes.has(candShape)) {
+      penalty += 180;
+    }
+    return { text, penalty };
+  });
+  scored.sort((a, b) => a.penalty - b.penalty);
 
-  const picked = unique.slice(0, count);
+  const picked = scored.slice(0, count).map((s) => s.text);
   const genericFallbacks = [
     'Treaty of Versailles (1919)',
     'Parliamentary Royal Charter',
@@ -612,7 +644,10 @@ function pickDistractors(correctText, pool, fallbackPool, count = 3) {
   ];
   for (const fb of genericFallbacks) {
     if (picked.length >= count) break;
-    if (normalizeForMatch(fb) !== normTarget) picked.push(fb);
+    const n = normalizeForMatch(fb);
+    if (n && !excludedNorms.has(n) && !picked.some((p) => normalizeForMatch(p) === n)) {
+      picked.push(fb);
+    }
   }
   return picked.slice(0, count);
 }
@@ -645,9 +680,28 @@ function buildBlitzDeck(questions, activeUnit, unitId) {
       }
     }
 
-    const distractors = isShortTerm
-      ? pickDistractors(rawA, pools.shortTerms, pools.fullAnswers, 3)
-      : pickDistractors(rawA, pools.fullAnswers, pools.shortTerms, 3);
+    // Priority 1: Use the question's own pre-authored, grammatically parallel quiz distractors whenever present
+    const normA = normalizeForMatch(rawA);
+    const curatedDistractors = [];
+    const seenCurated = new Set([normA]);
+    if (Array.isArray(q.options) && q.options.length >= 2) {
+      for (const opt of q.options) {
+        const cleanOpt = stripHtml(opt);
+        const normOpt = normalizeForMatch(cleanOpt);
+        if (!cleanOpt || !normOpt || seenCurated.has(normOpt)) continue;
+        seenCurated.add(normOpt);
+        curatedDistractors.push(cleanOpt);
+      }
+    }
+
+    let distractors = curatedDistractors.slice(0, 3);
+    if (distractors.length < 3) {
+      const needed = 3 - distractors.length;
+      const fallbackPicked = isShortTerm
+        ? pickDistractors(rawA, pools.shortTerms, pools.fullAnswers, needed, distractors)
+        : pickDistractors(rawA, pools.fullAnswers, pools.shortTerms, needed, distractors);
+      distractors = [...distractors, ...fallbackPicked].slice(0, 3);
+    }
 
     const options = shuffleList([rawA, ...distractors]);
     const qId = generateQuestionId(unitId || 'general', q.unitLabel || 'donow', rawQ);
