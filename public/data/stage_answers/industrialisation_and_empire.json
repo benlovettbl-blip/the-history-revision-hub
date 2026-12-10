@@ -4,20 +4,20 @@
     "lesson_1": [
       {
         "stage": 1,
-        "prose_hash": "977fda7fd2",
+        "prose_hash": "2ba1172577",
         "question_hash": "d334c487dc",
         "passage": [
           {
             "hint": "Oak woods cut down",
-            "bullet": "Ironmakers burned huge heaps of oak charcoal → stripped England's ancient woods when the Navy needed timber"
+            "bullet": "Across English valleys in 1750, black stumps showed where oak woods had stood."
           },
           {
             "hint": "Brittle coal-smelted iron",
-            "bullet": "Coal smoke poisoned molten iron with carbon and sulphur → crude pig iron shattered under a hammer"
+            "bullet": "Ironworks burned vast heaps of timber charcoal roasted oak wood to melt ore."
           },
           {
             "hint": "Reliance on Swedish iron",
-            "bullet": "Britain had to import 50,000 tons of Swedish iron each year → left warship supplies dependent on foreign trade"
+            "bullet": "That hunger cleared English oak forests just as the Royal Navy needed wood most."
           }
         ],
         "context": [
@@ -45,24 +45,24 @@
           }
         ],
         "watch_out": "Britain did not lack iron ore or coal—the real bottleneck was that coal smoke made iron too brittle for anchors and cannons.",
-        "prose_fp": "05e550bb"
+        "prose_fp": "8f14141a"
       },
       {
         "stage": 2,
-        "prose_hash": "018656dcf2",
+        "prose_hash": "c7a0aa4673",
         "question_hash": "1179b8a826",
         "passage": [
           {
             "hint": "Fixing Newcomen’s waste",
-            "bullet": "Newcomen’s pump cooled its cylinder every stroke → Watt’s 1769 separate condenser kept it hot and cut fuel bills"
+            "bullet": "At Glasgow University, Scots toolmaker James Watt fixed a model mine pump built by Thomas Newcomen."
           },
           {
             "hint": "Smooth turning motion",
-            "bullet": "Partnering with Matthew Boulton in Birmingham → Watt built rotary shaft motion by 1781 to spin factory wheels"
+            "bullet": "Watt saw why Newcomen's pump burned heaps of coal: its chest cooled down after each stroke."
           },
           {
             "hint": "Leaving river valleys",
-            "bullet": "Steam engines freed mills and ironworks from rushing rivers → factories could run anywhere coal was carted"
+            "bullet": "In 1769, Watt built a side vessel that kept the main tube hot and halved coal costs."
           }
         ],
         "context": [
@@ -90,24 +90,24 @@
           }
         ],
         "watch_out": "James Watt did not invent the very first steam engine—he made Newcomen’s wasteful mine pump efficient and able to spin factory wheels.",
-        "prose_fp": "ae1da048"
+        "prose_fp": "c762790e"
       },
       {
         "stage": 3,
-        "prose_hash": "70029c03ef",
+        "prose_hash": "b5b14f7a87",
         "question_hash": "fe44704894",
         "passage": [
           {
             "hint": "Separate coal fire",
-            "bullet": "Cort’s arched brick roof bounced coal heat onto molten pig iron → kept dirty coal smoke off the metal"
+            "bullet": "In 1775, former Navy pay clerk Henry Cort leased a quiet water forge at Funtley in south Hampshire."
           },
           {
             "hint": "Puddlers stirring iron",
-            "bullet": "Skilled puddlers stirred the glowing metal with long iron bars → fresh air burned off extra carbon and sulphur"
+            "bullet": "Wanting clean metal made with coal, Cort built a reverberatory furnace chamber."
           },
           {
             "hint": "Tough wrought iron",
-            "bullet": "Refined cheap British coal-smelted metal into bendable wrought iron → strong enough for heavy naval forging"
+            "bullet": "Its brick roof bounced fierce coal heat down onto melted pig iron without dirty smoke touching the bath."
           }
         ],
         "context": [
@@ -135,24 +135,24 @@
           }
         ],
         "watch_out": "Puddling burned carbon out of brittle pig iron to make bendable wrought iron—it did not add carbon to make steel.",
-        "prose_fp": "8e8399a4"
+        "prose_fp": "c93a8dbf"
       },
       {
         "stage": 4,
-        "prose_hash": "8a0e72da51",
+        "prose_hash": "48f9a97238",
         "question_hash": "d1a299fcbc",
         "passage": [
           {
             "hint": "Slow forge hammers",
-            "bullet": "Water-powered trip-hammers took hours to pound one bar → Cort’s 1783 grooved rollers worked fifteen times faster"
+            "bullet": "Shaping clean iron stayed slow while heavy water trip-hammers spent hours beating out one bar."
           },
           {
             "hint": "Squeezing out waste",
-            "bullet": "Crushing rollers gripped white-hot iron like a giant mangle → squeezed out glassy slag impurities"
+            "bullet": "In 1783, Cort set up grooved iron rollers beside the River Meon, a tool soon copied across Britain."
           },
           {
             "hint": "Exact naval bars",
-            "bullet": "Every rolled bar came out at exact naval thickness and strength → wagons carried them straight to Portsmouth Dockyard"
+            "bullet": "Like a huge clothes mangle, his grooved rolls gripped red-hot metal and shaped even bars fifteen-fold faster than hammers."
           }
         ],
         "context": [
@@ -180,24 +180,24 @@
           }
         ],
         "watch_out": "Cort’s rollers did not replace puddling—they worked together, with puddling cleaning the iron first and rollers shaping it at speed.",
-        "prose_fp": "2561a3d7"
+        "prose_fp": "d9748075"
       },
       {
         "stage": 5,
-        "prose_hash": "5b5141a6be",
+        "prose_hash": "a0c2e56076",
         "question_hash": "c5b752920d",
         "passage": [
           {
             "hint": "Navy forge tests",
-            "bullet": "In 1787, Portsmouth master smiths twisted, bent, and hammered Funtley bars → proved tougher than Swedish imports"
+            "bullet": "Navy lords trusted no new iron till they tried to break it themselves."
           },
           {
             "hint": "Storm-proof warship iron",
-            "bullet": "Dockyard smiths forged shatter-resistant anchors and hull fittings → built to survive fierce Atlantic gales"
+            "bullet": "In 1787, officers hauled Cort's Funtley bars into the great smith shops at Portsmouth Dockyard."
           },
           {
             "hint": "Century of naval supply",
-            "bullet": "Partner debt lawsuits left Cort poor → yet his Funtley furnaces armed Britain’s fleets for a century"
+            "bullet": "There, tough dock smiths bent and pounded cold Hampshire bars with heavy sledges."
           }
         ],
         "context": [
@@ -225,26 +225,26 @@
           }
         ],
         "watch_out": "Although Cort’s iron made Britain an industrial giant, lawsuits over a partner’s debts left Cort himself ruined in poverty.",
-        "prose_fp": "154f713f"
+        "prose_fp": "6b65fe4a"
       }
     ],
     "lesson_2": [
       {
         "stage": 1,
-        "prose_hash": "9940bcb2db",
+        "prose_hash": "55826886ab",
         "question_hash": "80f5082f6e",
         "passage": [
           {
             "hint": "Freedom of home looms",
-            "bullet": "Rural families once wove on wooden cottage handlooms → controlled their own hours and daily breaks"
+            "bullet": "Before steam came, a rural Lancashire weaver could pause at noon to dig spuds and weave cloth by candlelight."
           },
           {
             "hint": "Giant steam mills",
-            "bullet": "Multi-storey steam factories packed hundreds of iron powerlooms together → ended cottage independence in one lifetime"
+            "bullet": "Country families made cloth in stone cottages on wooden home handlooms."
           },
           {
             "hint": "Moving to mill towns",
-            "bullet": "Cottage weavers could not match cheap mill prices → moved to Manchester and Leeds to obey steam machines"
+            "bullet": "Working under home roofs meant setting their own daily hours and working rhythms."
           }
         ],
         "context": [
@@ -272,24 +272,24 @@
           }
         ],
         "watch_out": "Handloom weavers did not rush into factories for better lives—cheap machine-made cloth drove them out of business.",
-        "prose_fp": "09fc490e"
+        "prose_fp": "dbe70470"
       },
       {
         "stage": 2,
-        "prose_hash": "87883b0465",
+        "prose_hash": "bf50650c51",
         "question_hash": "cf33a679cc",
         "passage": [
           {
             "hint": "Fourteen-hour clock shifts",
-            "bullet": "Mill bells rang at 5 am for rigid fourteen-hour shifts → rooms were heated past 80°F to stop thread snapping"
+            "bullet": "At five each morning, mill bells rang through dark streets to call sleepy cloth hands."
           },
           {
             "hint": "Harsh pence fines",
-            "bullet": "Overlookers fined workers pence for lateness, talking, sitting, or opening windows → shrank already low pay"
+            "bullet": "Every worker's day bent to the factory clock across stiff fourteen-hour shifts."
           },
           {
             "hint": "Choking cotton dust",
-            "bullet": "Behind locked doors, workers breathed thick cotton dust all day → caused chronic bronchitis and deadly byssinosis"
+            "bullet": "Spinning floors stayed heated past eighty degrees so damp cotton threads would not snap."
           }
         ],
         "context": [
@@ -317,24 +317,24 @@
           }
         ],
         "watch_out": "Factory windows were kept shut and rooms overheated on purpose to stop damp cotton threads snapping, not by accident.",
-        "prose_fp": "fdd948f0"
+        "prose_fp": "49cd1d78"
       },
       {
         "stage": 3,
-        "prose_hash": "aceef00798",
+        "prose_hash": "ae03c83865",
         "question_hash": "ead3f72102",
         "passage": [
           {
             "hint": "Unpaid workhouse orphans",
-            "bullet": "Southern parishes cut tax bills by sending destitute workhouse orphans north → unpaid contracts left them unprotected"
+            "bullet": "Northern mill masters chasing cheap hands turned to poorhouses far south."
           },
           {
             "hint": "Crawling under moving looms",
-            "bullet": "Children from age six worked as piecers and scavengers → crawled beneath moving spinning mules at full speed"
+            "bullet": "Under the Poor Law, towns cut local bills by shipping poor orphans from southern workhouses north as bound child labour."
           },
           {
             "hint": "Unguarded iron gears",
-            "bullet": "Heavy wheeled carriages slammed back beside unguarded gears → one tired slip caused crushed fingers and scalpings"
+            "bullet": "Held by stiff legal bonds without pay, lonely children had nobody near to shield them."
           }
         ],
         "context": [
@@ -362,24 +362,24 @@
           }
         ],
         "watch_out": "Pauper apprentices were not paid normal wages—they were bound by legal contracts and had no parents nearby to speak up for them.",
-        "prose_fp": "d8f8e1ce"
+        "prose_fp": "8c04614a"
       },
       {
         "stage": 4,
-        "prose_hash": "21dc52862f",
+        "prose_hash": "4dcab95568",
         "question_hash": "101fa90d98",
         "passage": [
           {
             "hint": "Sixteen-hour childhood days",
-            "bullet": "Matthew Crabtree walked two miles to a Yorkshire mill at age eight → endured sixteen-hour workdays"
+            "bullet": "In 1832, MP Michael Sadler led a Commons inquiry into child work inside British cloth mills."
           },
           {
             "hint": "Leather strap beatings",
-            "bullet": "When tired children nodded off toward evening → overlookers beat their shoulders with heavy leather straps"
+            "bullet": "Former mill boy Matthew Crabtree limped into Westminster at age twenty-two to tell MPs what cheap cotton cost a child's bones."
           },
           {
             "hint": "Stunted growing bones",
-            "bullet": "Years standing crookedly at tall spinning frames → left Crabtree with a stunted spine and bowed legs"
+            "bullet": "Crabtree recalled walking two miles to a Yorkshire mill at age eight for sixteen-hour shifts."
           }
         ],
         "context": [
@@ -407,24 +407,24 @@
           }
         ],
         "watch_out": "Matthew Crabtree spoke to Parliament in 1832 as a twenty-two-year-old adult recalling his childhood, not as an eight-year-old child.",
-        "prose_fp": "f566f020"
+        "prose_fp": "2c0434f2"
       },
       {
         "stage": 5,
-        "prose_hash": "0eea91597b",
+        "prose_hash": "fe026f5475",
         "question_hash": "3bf0ec86f0",
         "passage": [
           {
             "hint": "Banning children under nine",
-            "bullet": "Lord Shaftesbury steered the 1833 Factory Act into law → banned children under nine from textile mills"
+            "bullet": "Sadler's grim report shamed MPs who normally barred rules on private trade."
           },
           {
             "hint": "Shorter hours and school",
-            "bullet": "Children aged nine to thirteen gained eight-hour workday limits → plus two hours of daily schooling"
+            "bullet": "Noble reformer Lord Ashley, Earl of Shaftesbury led the push and passed the 1833 Factory Act."
           },
           {
             "hint": "Four paid inspectors",
-            "bullet": "Parliament appointed four full-time factory inspectors → gained legal power to enter and police mills"
+            "bullet": "For the first time, Parliament barred children under nine from working in cloth mills."
           }
         ],
         "context": [
@@ -451,27 +451,27 @@
             "stem": "Even though only ____________ inspectors watched four thousand mills, their legal power mattered because..."
           }
         ],
-        "watch_out": "Four inspectors could not catch every law-breaking mill owner, but the 1833 Act broke the old rule that Parliament never meddled in factories.",
-        "prose_fp": "e8365217"
+        "watch_out": "Four inspectors could not catch every law-breaking mill owner. But the 1833 Act broke the old rule that Parliament never meddled in factories.",
+        "prose_fp": "1f317168"
       }
     ],
     "lesson_3": [
       {
         "stage": 1,
-        "prose_hash": "bd63b511ae",
+        "prose_hash": "1bad008b40",
         "question_hash": "756f760f3a",
         "passage": [
           {
             "hint": "Fast town growth",
-            "bullet": "Millions moved to Manchester, Leeds, and Sheffield → private landlords crammed cheap brick rows near mill gates"
+            "bullet": "From 1800 to 1850, poor rural families poured into fast-growing northern hubs like Manchester, Leeds, and Sheffield."
           },
           {
             "hint": "Airless back-to-back rows",
-            "bullet": "Back-to-back houses shared three windowless brick walls → blocked fresh air and daylight in narrow courts"
+            "bullet": "Crowds moved faster than towns laid paved streets, drains, or clean water pipes."
           },
           {
             "hint": "Flooded basement cellars",
-            "bullet": "Poorest families rented damp earthen cellars below street level → raw sewage seeped through porous bricks"
+            "bullet": "Greedy builders packed cheap brick rows into every spare yard beside mill gates."
           }
         ],
         "context": [
@@ -499,24 +499,24 @@
           }
         ],
         "watch_out": "Back-to-back slums were brand-new brick rows thrown up quickly by greedy landlords, not crumbling medieval cottages.",
-        "prose_fp": "f326ba61"
+        "prose_fp": "fd74a207"
       },
       {
         "stage": 2,
-        "prose_hash": "b5e680b051",
+        "prose_hash": "b5dd0f98e9",
         "question_hash": "71c0a58780",
         "passage": [
           {
             "hint": "One shared courtyard toilet",
-            "bullet": "Dozens of households queued for one wooden privy over an unlined pit → raw sewage spilled into yards"
+            "bullet": "In dense slum courts, dozens of homes queued to use one wood privy over a bare cesspool."
           },
           {
             "hint": "Rotting waste heaps",
-            "bullet": "Stingy landlords refused to pay waste carters → human filth piled into nightsoil dunghills beside front doors"
+            "bullet": "That single spilling outdoor earth closet poured raw waste across shared alleys and public yards where bare feet played."
           },
           {
             "hint": "Rainwater poisoning wells",
-            "bullet": "Heavy rain washed sewage down through loose soil → poisoned groundwater wells feeding street drinking pumps"
+            "bullet": "No street pipes carried filth away."
           }
         ],
         "context": [
@@ -544,24 +544,24 @@
           }
         ],
         "watch_out": "Cool, clear-looking pump water could still carry deadly cholera bacteria—residents could not spot invisible germs by sight or smell.",
-        "prose_fp": "419fb090"
+        "prose_fp": "8a9de2fe"
       },
       {
         "stage": 3,
-        "prose_hash": "341b75e6b2",
+        "prose_hash": "d62f82f2bd",
         "question_hash": "91553ab60b",
         "passage": [
           {
             "hint": "Deadly waterborne disease",
-            "bullet": "Cholera reached Sunderland in 1831 through dirty water pumps → baffled doctors wrongly blamed bad air"
+            "bullet": "In October 1831, a ship at Sunderland brought a fierce water illness to Britain: Asiatic cholera."
           },
           {
             "hint": "Twelve-hour blue death",
-            "bullet": "Violent vomiting and water loss drained victims fast → healthy adults turned blue-skinned and died within twelve hours"
+            "bullet": "Lost doctors blamed bad smell called miasma theory while germs spread silently through fouled pumps."
           },
           {
             "hint": "Frightening wealthy districts",
-            "bullet": "Cholera crossed class lines into rich suburbs → scared wealthy ratepayers into demanding government clean-ups"
+            "bullet": "Harsh sickness drained victims so fast that strong adults turned blue and faced fatal twelve-hour collapse."
           }
         ],
         "context": [
@@ -589,24 +589,24 @@
           }
         ],
         "watch_out": "Rich citizens did not demand clean-ups only out of pity for the poor—they acted because cholera crossed class lines into wealthy suburbs.",
-        "prose_fp": "3a766fbc"
+        "prose_fp": "daa5aaf3"
       },
       {
         "stage": 4,
-        "prose_hash": "6c7a90fdb2",
+        "prose_hash": "1d6b4fab36",
         "question_hash": "fc34e29a3b",
         "passage": [
           {
             "hint": "Mapping graves by street",
-            "bullet": "Edwin Chadwick’s 1842 Sanitary Report mapped graves street by street → proved street filth, not laziness, caused disease"
+            "bullet": "Hard-working London clerk Edwin Chadwick used sharp number tables to prove street filth spread mass illness."
           },
           {
             "hint": "Shocking lifespan gap",
-            "bullet": "Average working-class lifespan in Manchester was just nineteen years → half the thirty-eight years in rural Rutland"
+            "bullet": "In his 1842 Sanitary Report, Chadwick mapped deaths street by street in mill towns."
           },
           {
             "hint": "Saving taxpayer money",
-            "bullet": "Chadwick showed epidemics inflated Poor Law taxes → argued covered sewers and clean water would save money"
+            "bullet": "He proved disease came from open waste, not poor people's lazy habits."
           }
         ],
         "context": [
@@ -633,25 +633,25 @@
             "stem": "To persuade stingy ratepayers, Chadwick argued that building ____________ and clean water would lower..."
           }
         ],
-        "watch_out": "Chadwick did not know about waterborne germs—he still believed in bad air, yet his push for sewers and clean water still saved lives.",
-        "prose_fp": "6b8cf144"
+        "watch_out": "Chadwick did not know about waterborne germs—he still believed in bad air. His push for sewers and clean water still saved lives.",
+        "prose_fp": "854ce98a"
       },
       {
         "stage": 5,
-        "prose_hash": "3f4c30fe78",
+        "prose_hash": "0b7194cf4b",
         "question_hash": "5020d2c4b3",
         "passage": [
           {
             "hint": "July 1858 river stench",
-            "bullet": "A July 1858 heatwave baked untreated sewage in the Thames → filled Westminster Palace with the Great Stink"
+            "bullet": "Print reports failed to rush MPs till July 1858 heatwaves cooked raw sewage in the River Thames."
           },
           {
             "hint": "MPs fleeing Parliament",
-            "bullet": "Clerks soaked curtains in lime disinfectant → MPs still fled the chamber clutching handkerchiefs"
+            "bullet": "Rising stink sparked the \"Great Stink\", filling riverside Parliament halls with awful fumes."
           },
           {
             "hint": "Bazalgette’s brick sewers",
-            "bullet": "MPs voted £3 million in eighteen days → Joseph Bazalgette built 82 miles of interceptor tunnels, ending London cholera"
+            "bullet": "Clerks soaked hall drapes in harsh chloride of lime, yet MPs still fled holding noses."
           }
         ],
         "context": [
@@ -678,27 +678,27 @@
             "stem": "Engineer ____________ built 82 miles of brick ____________ and 1,100 miles of street sewers, which..."
           }
         ],
-        "watch_out": "MPs had ignored Chadwick’s reports for over a decade—it took the Great Stink reaching Parliament itself to unlock £3 million in eighteen days.",
-        "prose_fp": "ac23d3f2"
+        "watch_out": "MPs had ignored Chadwick’s reports for over a decade—it took the Great. Stink reaching Parliament itself to unlock £3 million in eighteen days.",
+        "prose_fp": "5bd760e7"
       }
     ],
     "lesson_4": [
       {
         "stage": 1,
-        "prose_hash": "5c2401772d",
+        "prose_hash": "8ff451821d",
         "question_hash": "b00a3393a9",
         "passage": [
           {
             "hint": "Weavers’ pay slashed",
-            "bullet": "New powerlooms cut weavers’ pay from twenty-five to five shillings a week → unions were banned by law"
+            "bullet": "Between 1811 and 1816, new powerlooms cut weekly pay from twenty-five shillings down to five for Nottinghamshire and Yorkshire weavers."
           },
           {
             "hint": "Targeted midnight raids",
-            "bullet": "Masked Luddites raided mills under mythical General Ned Ludd → smashed only frames of bosses cutting fair pay"
+            "bullet": "Barred from forming legal unions, desperate cloth hands formed night bands called Luddites."
           },
           {
             "hint": "Hangings and 12,000 troops",
-            "bullet": "Parliament passed the 1812 Frame-Breaking Act making smashing a hanging offence → sent 12,000 soldiers north"
+            "bullet": "They sent sharp warning notes signed by a made-up boss, General Ned Ludd."
           }
         ],
         "context": [
@@ -726,24 +726,24 @@
           }
         ],
         "watch_out": "Luddites did not hate all technology blindly—they targeted only machines owned by employers who slashed skilled weavers’ wages.",
-        "prose_fp": "847d78df"
+        "prose_fp": "ee55d63e"
       },
       {
         "stage": 2,
-        "prose_hash": "c3348eb050",
+        "prose_hash": "e281949a24",
         "question_hash": "6adda13a89",
         "passage": [
           {
             "hint": "Peaceful Manchester crowd",
-            "bullet": "Sixty thousand unarmed men, women, and children in Sunday best → gathered peacefully for votes and cheaper bread"
+            "bullet": "By 1819, northern protesters sought the parliamentary franchise peacefully in daylight instead of breaking looms at night."
           },
           {
             "hint": "Cavalry sabre charge",
-            "bullet": "Panicked magistrates ordered amateur Manchester Yeomanry cavalry to charge → killed eighteen and injured over six hundred"
+            "bullet": "On 16 August 1819, sixty thousand unarmed men, women, and children in Sunday coats filled St Peter's Field in Manchester."
           },
           {
             "hint": "Six Acts crackdown",
-            "bullet": "Ministers backed the magistrates → passed the Tory Six Acts banning mass rallies and taxing radical papers"
+            "bullet": "They cheered safely for votes and cheap bread under speaker Henry Hunt."
           }
         ],
         "context": [
@@ -771,24 +771,24 @@
           }
         ],
         "watch_out": "Newspapers coined the mocking name Peterloo to shame cavalrymen who cut down unarmed British citizens four years after Waterloo.",
-        "prose_fp": "aac62432"
+        "prose_fp": "edc83f6e"
       },
       {
         "stage": 3,
-        "prose_hash": "243da86b4a",
+        "prose_hash": "0006921cbf",
         "question_hash": "b3613d9051",
         "passage": [
           {
             "hint": "Machines stole winter work",
-            "bullet": "Mechanical threshing machines replaced winter hand-flail work → left southern farm families hungry on meagre parish relief"
+            "bullet": "In hungry late 1830, misery hit southern farm villages in Hampshire, Berkshire, and Wiltshire."
           },
           {
             "hint": "Night-time farm raids",
-            "bullet": "Disguised farmhands signed warning letters as Captain Swing → smashed threshing machines and burned landlords’ hayricks"
+            "bullet": "Hand-flail grain work had fed families through winter till landlords bought new threshing machines."
           },
           {
             "hint": "Demand for living wages",
-            "bullet": "Impoverished labourers were not plotting revolution → demanded a living wage of two shillings a day"
+            "bullet": "Forced onto tiny parish hand-outs, farm hands faced stark hunger."
           }
         ],
         "context": [
@@ -815,25 +815,25 @@
             "stem": "Rather than plotting revolution, impoverished rural workers were demanding a living wage of..."
           }
         ],
-        "watch_out": "Captain Swing was not a real man—just like General Ned Ludd, it was a made-up name used on threatening letters to hide workers’ identities.",
-        "prose_fp": "a4174e7f"
+        "watch_out": "Captain Swing was not a real man—just like General Ned Ludd. It was a made-up name used on threatening letters to hide workers’ identities.",
+        "prose_fp": "ec5c739e"
       },
       {
         "stage": 4,
-        "prose_hash": "3ce6e06798",
+        "prose_hash": "bf99247740",
         "question_hash": "5675173e14",
         "passage": [
           {
             "hint": "Winchester mass trials",
-            "bullet": "Special Assize judges tried three hundred Hampshire farmworkers at Winchester Great Hall → staged terrifying state revenge"
+            "bullet": "Not one landlord or judge died in the Swing Riots, yet London answered broken wood gears with the rope."
           },
           {
             "hint": "Hanging Henry Cook",
-            "bullet": "Nineteen-year-old Micheldever ploughboy Henry Cook was publicly hanged → executed for striking magistrate Bingham Baring"
+            "bullet": "In December 1830, Special Judges sat inside Winchester Great Hall to try three hundred Hampshire farm workers."
           },
           {
             "hint": "Sent to Australia",
-            "bullet": "Over four hundred farmhands sentenced to Australian penal transportation → courtroom terror silenced southern rural protest"
+            "bullet": "Scarlet-robed judges turned the ancient stone hall into a fearsome stage."
           }
         ],
         "context": [
@@ -861,24 +861,24 @@
           }
         ],
         "watch_out": "Although zero landowners or magistrates died in the 1830 Swing Riots, British courts still hanged nineteen farmworkers and exiled hundreds.",
-        "prose_fp": "6cc814f0"
+        "prose_fp": "1247aa4a"
       },
       {
         "stage": 5,
-        "prose_hash": "0ddc562a8b",
+        "prose_hash": "602a13c4c7",
         "question_hash": "c30248342f",
         "passage": [
           {
             "hint": "Peaceful Dorset union",
-            "bullet": "In 1834, six Dorset farmworkers led by George Loveless formed a friendly society → peacefully resisted wage cuts"
+            "bullet": "Four years on in 1834, six quiet farm workers in Tolpuddle, Dorset."
           },
           {
             "hint": "Twisted 1797 oath law",
-            "bullet": "Magistrates dug up an obscure 1797 naval secret oaths law → sentenced all six men to seven years in Australia"
+            "bullet": "Led by preacher George Loveless, they started a friendly union club to fight cuts."
           },
           {
             "hint": "Giant London protest",
-            "bullet": "Over 100,000 unionists marched in London with an 800,000-signature petition → won full royal pardons in 1836"
+            "bullet": "Nobody burned a stack or hurt one master."
           }
         ],
         "context": [
@@ -905,27 +905,27 @@
             "stem": "Outrage sparked a 100,000-strong ____________ and an 800,000-signature petition, forcing the Crown to..."
           }
         ],
-        "watch_out": "The Tolpuddle Martyrs were not arrested for violence or striking—they were exiled under an old navy law just for swearing a secret union oath.",
-        "prose_fp": "fa236b1d"
+        "watch_out": "The Tolpuddle Martyrs were not arrested for violence or striking—they were exiled. Under an old navy law just for swearing a secret union oath.",
+        "prose_fp": "4313ece1"
       }
     ],
     "lesson_5": [
       {
         "stage": 1,
-        "prose_hash": "f8a0aa0d7d",
+        "prose_hash": "7345b122a3",
         "question_hash": "75f0698629",
         "passage": [
           {
             "hint": "Tiny number of voters",
-            "bullet": "Under five percent of adults could vote → wealthy landed nobles controlled Westminster"
+            "bullet": "Across Britain in 1830, voting followed a broken medieval map, letting under five percent of adults vote."
           },
           {
             "hint": "Empty rotten boroughs",
-            "bullet": "Deserted medieval mounds like Old Sarum and Newtown → still sent two MPs each with almost zero voters"
+            "bullet": "Rich landlords owned Westminster through empty mounds called rotten boroughs that still sent two MPs each."
           },
           {
             "hint": "Big cities left out",
-            "bullet": "Booming industrial giants Manchester, Birmingham, and Leeds had zero MPs → left millions without a voice"
+            "bullet": "Empty Old Sarum in Wiltshire and Newtown on the Isle of Wight sent MPs with almost zero voters."
           }
         ],
         "context": [
@@ -953,24 +953,24 @@
           }
         ],
         "watch_out": "Rotten boroughs were tiny empty seats controlled by rich patrons—do not call Manchester a rotten borough, because it had zero MPs.",
-        "prose_fp": "8bc1a454"
+        "prose_fp": "4547453d"
       },
       {
         "stage": 2,
-        "prose_hash": "f89be3a7e1",
+        "prose_hash": "b24727215d",
         "question_hash": "554ad045f1",
         "passage": [
           {
             "hint": "Bristol Reform riots",
-            "bullet": "When Tory Lords blocked the 1831 Reform Bill → Bristol rioters burned the Bishop’s Palace and Queen Square"
+            "bullet": "In October 1831, Earl Grey brought forward a voting Reform Bill, yet the unelected Tory House of Lords threw it out."
           },
           {
             "hint": "Days of May bank run",
-            "bullet": "In May 1832, Francis Place’s slogan Stop the Duke, go for gold → urged savers to drain Bank of England vaults"
+            "bullet": "Nationwide fury burst out in Bristol riots."
           },
           {
             "hint": "Lords forced to give in",
-            "bullet": "Facing a gold panic and King William IV’s threat to create pro-reform peers → the Tory House of Lords surrendered"
+            "bullet": "When Wellington stalled reform again in May 1832's \"Days of May\", London tailor Francis Place aimed at the banks."
           }
         ],
         "context": [
@@ -997,25 +997,25 @@
             "stem": "Faced with financial panic and King William IV’s threat to ____________, the Tory Lords finally..."
           }
         ],
-        "watch_out": "The Tory Lords did not pass reform out of kindness—fear of riots, a bank run, and new Whig peers forced them to yield.",
-        "prose_fp": "12e4a092"
+        "watch_out": "The Tory Lords did not pass reform out of kindness—fear of riots, a bank run. New Whig peers forced them to yield.",
+        "prose_fp": "4c942227"
       },
       {
         "stage": 3,
-        "prose_hash": "269442f98e",
+        "prose_hash": "af4929f00f",
         "question_hash": "11efecdac5",
         "passage": [
           {
             "hint": "New city MPs",
-            "bullet": "Closed down fifty-six rotten boroughs → gave long-overdue MPs to Manchester, Birmingham, and Leeds"
+            "bullet": "Crowds rang church bells for the 1832 Great Reform Act until ordinary workers read its tight rules."
           },
           {
             "hint": "Ten-pound property bar",
-            "bullet": "Kept a strict ten-pound householder property rule → barred low-paid industrial workers from voting"
+            "bullet": "Parliament shut fifty-six corrupt rotten boroughs and handed MPs to rising northern hubs like Manchester, Birmingham, and Leeds at last."
           },
           {
             "hint": "Working-class betrayal",
-            "bullet": "Middle-class factory owners won the vote while manual labourers stayed shut out → sparked cries of Great Betrayal"
+            "bullet": "Yet city votes stayed locked behind a strict ten-pound property qualification, shutting out low-paid workers."
           }
         ],
         "context": [
@@ -1043,24 +1043,24 @@
           }
         ],
         "watch_out": "The 1832 Great Reform Act did not bring democracy—about five out of six adult men and every woman still could not vote.",
-        "prose_fp": "7f11ce55"
+        "prose_fp": "96d6be41"
       },
       {
         "stage": 4,
-        "prose_hash": "7fb9a75e98",
+        "prose_hash": "479b875ef6",
         "question_hash": "57643a9bd3",
         "passage": [
           {
             "hint": "Votes and secret ballots",
-            "bullet": "William Lovett’s 1838 People’s Charter demanded votes for all men, secret ballots, yearly parliaments, and equal districts"
+            "bullet": "Cheated of the vote, London joiner William Lovett wrote the People's Charter in May 1838 to push working-class votes."
           },
           {
             "hint": "Working men as MPs",
-            "bullet": "Demanded pay for MPs and an end to property rules → so ordinary working men could stand for election"
+            "bullet": "Millions backed its six radical democratic demands: all-male votes, secret paper votes, yearly parliaments, and equal seat maps."
           },
           {
             "hint": "Three giant petitions",
-            "bullet": "Chartists sent three huge petitions in 1839, 1842, and 1848 → proved workers could organise nationwide despite rejection"
+            "bullet": "It also sought pay for MPs and ended wealth rules so ordinary working men could stand."
           }
         ],
         "context": [
@@ -1087,25 +1087,25 @@
             "stem": "Even though MPs rejected all three ____________ in 1839, 1842, and 1848, Chartism proved that..."
           }
         ],
-        "watch_out": "Chartism looked like a failure in 1848 when MPs laughed out its petitions, yet five of its six demands eventually became British law.",
-        "prose_fp": "22cbf1f7"
+        "watch_out": "Chartism looked like a failure in 1848 when MPs laughed out its petitions. Five of its six demands eventually became British law.",
+        "prose_fp": "fbfa8214"
       },
       {
         "stage": 5,
-        "prose_hash": "d7c2259b55",
+        "prose_hash": "d512e81bd7",
         "question_hash": "efc29fa851",
         "passage": [
           {
             "hint": "Ending open public voting",
-            "bullet": "Before 1872, voters shouted choices aloud on public hustings → watched by landlords with rent books and bosses"
+            "bullet": "Winning a vote meant little while masters and landlords watched every hand call his choice aloud."
           },
           {
             "hint": "Private booths at Pontefract",
-            "bullet": "Gladstone’s 1872 Ballot Act was first tested at Pontefract → voters marked secret paper ballots in private booths"
+            "bullet": "Until 1872, polls stood on open wood stages called public hustings."
           },
           {
             "hint": "Free from eviction threats",
-            "bullet": "Confidential ballots sealed with wax → freed working voters from landlord eviction, sackings, and bribery"
+            "bullet": "Men had to shout their pick openly past rent clerks holding lease books and pub hosts pouring free ale."
           }
         ],
         "context": [
@@ -1132,8 +1132,8 @@
             "stem": "Casting a quiet cross in secret mattered because working men could finally vote without fearing..."
           }
         ],
-        "watch_out": "The 1872 Secret Ballot Act did not give the vote to new groups like women—it protected people who already had the vote from intimidation.",
-        "prose_fp": "f1b8f0d1"
+        "watch_out": "The 1872 Secret Ballot Act did not give the vote to new. Groups like women—it protected people who already had the vote from intimidation.",
+        "prose_fp": "c3c23f88"
       }
     ]
   }

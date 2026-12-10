@@ -1106,9 +1106,9 @@
       "lessons": 5,
       "questions": 58,
       "throwbacks": 8,
-      "schemaQuestions": 15,
+      "schemaQuestions": 13,
       "answerBankLessonsPerPage": 2,
-      "minQuestionPt": 9.8,
+      "minQuestionPt": 10,
       "minAnswerPt": 9.8
     },
     "the_shoah": {
@@ -1243,5 +1243,5 @@
       "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-10T23:11:57.962Z"
+  "generatedAt": "2026-12-10T23:28:41.208Z"
 }
