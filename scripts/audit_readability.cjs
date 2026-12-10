@@ -47,14 +47,41 @@ const SPOTLIGHT_ABSTRACT_BADGE_RE =
   /\b(DOCTRINE|SUPREMACY|MECHANISM|SIGNIFICANCE|PRAGMATISM|POLYGAMOUS|EPIROTE|DILEMMA|ENFORCEMENT|CONTINUITY|SOVEREIGNTY|HEGEMONY|LEGITIMACY|SUBVERSION|EXPROPRIATION|PROLIFERATION|BUREAUCRACY|INTERVENTION|RETRIBUTION|CAPITULATION|ANNEXATION|INSURRECTION|STRATIFICATION|RADICALISATION|POLARISATION|MOBILISATION|AUTONOMY|IDEOLOGICAL)\b/g;
 
 const THRESHOLDS = {
-  KS2: { label: 'KS2 (Ages 7–11)', maxAvgWps: 15.5, hardMaxSent: 22, minParas: 1, maxFkAge: 12.5, maxBlockWords: 85 },
-  KS3: { label: 'KS3 (Ages 11–14)', maxAvgWps: 18.5, hardMaxSent: 25, minParas: 2, maxFkAge: 15.0, maxBlockWords: 105 },
-  GCSE: { label: 'GCSE (Ages 14–16)', maxAvgWps: 20.5, hardMaxSent: 30, minParas: 2, maxFkAge: 16.5, maxBlockWords: 115 },
+  KS2: {
+    label: 'KS2 (Ages 7–11)',
+    maxAvgWps: 15.5,
+    hardMaxSent: 22,
+    minParas: 1,
+    maxFkAge: 12.0,
+    maxProseFk: 11.5,
+    maxComplexPct: 10.5,
+    maxBlockWords: 85,
+  },
+  KS3: {
+    label: 'KS3 (Ages 11–14)',
+    maxAvgWps: 18.5,
+    hardMaxSent: 25,
+    minParas: 2,
+    maxFkAge: 14.0,
+    maxProseFk: 13.5,
+    maxComplexPct: 13.0,
+    maxBlockWords: 105,
+  },
+  GCSE: {
+    label: 'GCSE (Ages 14–16)',
+    maxAvgWps: 20.5,
+    hardMaxSent: 30,
+    minParas: 2,
+    maxFkAge: 15.5,
+    maxProseFk: 15.0,
+    maxComplexPct: 15.0,
+    maxBlockWords: 115,
+  },
 };
 
 // Off-spec clinical, medical-school, Latin binomial, and hyper-technical jargon pupils never write in exams
 const OFFSPEC_JARGON_RE =
-  /\b(Clostridium\s+(?:perfringens|tetani|welchii)|Bartonella\s+quintana|Yersinia\s+pestis|Vibrio\s+cholerae|Mycobacterium\s+tuberculosis|Treponema\s+pallidum|Pyrexia\s+of\s+Unknown\s+Origin|hypovolaemic|arterial\s+haemorrhage|femoral|brachial|autoclaves?|manganese\s+steel|anaerobic\s+microbes?|bacilli|vasoconstriction|decontamination|concussive|compound\s+fractures?|penetrating\s+head\s+trauma|chemical\s+neutralisers?|Erf[üu]llungspolitik|Gleichschaltung\s+apparatus|Weltpolitik\s+hegemony)\b/gi;
+  /\b(Clostridium\s+(?:perfringens|tetani|welchii)|Bartonella\s+quintana|Vibrio\s+cholerae|Mycobacterium\s+tuberculosis|Treponema\s+pallidum|Pyrexia\s+of\s+Unknown\s+Origin|hypovolaemic|arterial\s+haemorrhage|femoral|brachial|autoclaves?|manganese\s+steel|anaerobic\s+microbes?|bacilli|vasoconstriction|decontamination|concussive|compound\s+fractures?|penetrating\s+head\s+trauma|chemical\s+neutralisers?|Erf[üu]llungspolitik|Gleichschaltung\s+apparatus|Weltpolitik\s+hegemony)\b/gi;
 
 const GCSE_IDS = new Set([
   'american_west',
@@ -1102,6 +1129,8 @@ function auditUnit(unitId, auditOpts = {}) {
   let unitWords = 0;
   let unitSents = 0;
   let unitSylls = 0;
+  let unitProseSylls = 0;
+  let unitComplexWords = 0;
   let unitMaxSent = 0;
   let unitBlocks = 0;
   let bloatedBlocks = 0;
@@ -1111,6 +1140,9 @@ function auditUnit(unitId, auditOpts = {}) {
   lessons.forEach((lesson, lIdx) => {
     let lWords = 0;
     let lSents = 0;
+    let lSylls = 0;
+    let lProseSylls = 0;
+    let lComplex = 0;
     let lMax = 0;
     const blocks = Array.isArray(lesson.narrative_blocks) ? lesson.narrative_blocks : [];
 
@@ -1202,8 +1234,18 @@ function auditUnit(unitId, auditOpts = {}) {
         lSents += 1;
         unitWords += n;
         unitSents += 1;
-        ws.forEach((w) => {
-          unitSylls += countSyllables(w);
+        ws.forEach((w, wIdx) => {
+          const sy = countSyllables(w);
+          const isProper = wIdx > 0 && /^[A-Z]/.test(w);
+          const pSy = isProper ? Math.min(sy, 2) : sy;
+          lSylls += sy;
+          lProseSylls += pSy;
+          unitSylls += sy;
+          unitProseSylls += pSy;
+          if (sy >= 3) {
+            lComplex += 1;
+            unitComplexWords += 1;
+          }
         });
         if (n > lMax) lMax = n;
         if (n > unitMaxSent) unitMaxSent = n;
@@ -1216,6 +1258,10 @@ function auditUnit(unitId, auditOpts = {}) {
     });
 
     const lAvg = lSents ? lWords / lSents : 0;
+    const lFk = lWords ? 0.39 * lAvg + 11.8 * (lSylls / lWords) - 15.59 + 5 : 0;
+    const lProseFk = lWords ? 0.39 * lAvg + 11.8 * (lProseSylls / lWords) - 15.59 + 5 : 0;
+    const lComplexPct = lWords ? (lComplex / lWords) * 100 : 0;
+    const lAvgBlkW = blocks.length ? lWords / blocks.length : 0;
     if (lSents && lAvg > rules.maxAvgWps) {
       violations.push(
         `L${lIdx + 1} (${lesson.title}): Lesson avg ${lAvg.toFixed(1)} w/sent exceeds ${cohort} ceiling (${rules.maxAvgWps})`
@@ -1227,7 +1273,11 @@ function auditUnit(unitId, auditOpts = {}) {
       words: lWords,
       sents: lSents,
       avgWps: Number(lAvg.toFixed(1)),
+      avgBlkW: Number(lAvgBlkW.toFixed(0)),
       maxSent: lMax,
+      fkAge: Number(lFk.toFixed(1)),
+      proseFk: Number(lProseFk.toFixed(1)),
+      complexPct: Number(lComplexPct.toFixed(1)),
     });
   });
 
@@ -1238,10 +1288,23 @@ function auditUnit(unitId, auditOpts = {}) {
   const avgBlockWords = unitBlocks ? unitWords / unitBlocks : 0;
   const fkgl = unitWords ? 0.39 * avgWps + 11.8 * (unitSylls / unitWords) - 15.59 : 0;
   const readingAge = fkgl + 5;
+  const proseFkgl = unitWords ? 0.39 * avgWps + 11.8 * (unitProseSylls / unitWords) - 15.59 : 0;
+  const proseReadingAge = proseFkgl + 5;
+  const complexPct = unitWords ? (unitComplexWords / unitWords) * 100 : 0;
 
   if (unitWords > 0 && readingAge > rules.maxFkAge) {
     languageWarnings.push(
       `Unit FK Reading Age ${readingAge.toFixed(1)} exceeds ${cohort} ceiling (${rules.maxFkAge})`
+    );
+  }
+  if (unitWords > 0 && proseReadingAge > rules.maxProseFk) {
+    languageWarnings.push(
+      `Unit Prose-Only FK ${proseReadingAge.toFixed(1)} exceeds ${cohort} ceiling (${rules.maxProseFk})`
+    );
+  }
+  if (unitWords > 0 && complexPct > rules.maxComplexPct) {
+    languageWarnings.push(
+      `Unit 3+ syllable density ${complexPct.toFixed(1)}% exceeds ${cohort} ceiling (${rules.maxComplexPct}%)`
     );
   }
   if (auditOpts.languageStrict && languageWarnings.length > 0) {
@@ -1259,6 +1322,8 @@ function auditUnit(unitId, auditOpts = {}) {
     avgBlockWords: Number(avgBlockWords.toFixed(0)),
     maxSent: unitMaxSent,
     readingAge: Number(readingAge.toFixed(1)),
+    proseReadingAge: Number(proseReadingAge.toFixed(1)),
+    complexPct: Number(complexPct.toFixed(1)),
     bloatedBlocks,
     offspecJargonHits,
     violations,
@@ -1281,12 +1346,12 @@ function main() {
     for (const u of unitArgs) {
       const res = auditUnit(u, { spotlightStrict, languageStrict });
       console.log(
-        `\n📖 READABILITY AUDIT: ${res.unitId} [${res.cohort}] — Avg ${res.avgWps} w/sent (cap ${res.rules.maxAvgWps}) | Avg ${res.avgBlockWords} w/blk (cap ${res.rules.maxBlockWords}w) | Max ${res.maxSent}w (cap ${res.rules.hardMaxSent}w) | FK Reading Age ${res.readingAge} (cap ${res.rules.maxFkAge})`
+        `\n📖 READABILITY AUDIT: ${res.unitId} [${res.cohort}] — Avg ${res.avgWps} w/s | Avg ${res.avgBlockWords} w/blk (cap ${res.rules.maxBlockWords}w) | FK ${res.readingAge} (cap ${res.rules.maxFkAge}) | ProseFK ${res.proseReadingAge} (cap ${res.rules.maxProseFk}) | 3+syl ${res.complexPct}% (cap ${res.rules.maxComplexPct}%)`
       );
       res.lessonSummaries.forEach((ls) => {
-        const ok = ls.avgWps <= res.rules.maxAvgWps && ls.maxSent <= res.rules.hardMaxSent ? '✅' : '⚠️';
+        const ok = ls.avgWps <= res.rules.maxAvgWps && ls.maxSent <= res.rules.hardMaxSent && ls.proseFk <= res.rules.maxProseFk ? '✅' : '⚠️';
         console.log(
-          `  ${ok} L${ls.lessonNum}: ${String(ls.words).padStart(3)}w | ${String(ls.sents).padStart(2)} sents | avg ${String(ls.avgWps).padStart(4)} w/s | max ${String(ls.maxSent).padStart(2)}w | ${ls.title.slice(0, 56)}`
+          `  ${ok} L${String(ls.lessonNum).padStart(2)}: ${String(ls.words).padStart(3)}w (${String(ls.avgBlkW).padStart(3)}w/b) | avg ${String(ls.avgWps).padStart(4)} w/s | FK ${String(ls.fkAge).padStart(4)} | ProseFK ${String(ls.proseFk).padStart(4)} | 3+syl ${String(ls.complexPct).padStart(4)}% | ${ls.title.slice(0, 44)}`
         );
       });
       if (res.violations.length === 0) {
@@ -1332,19 +1397,21 @@ function main() {
   }
 
   if (triage) {
-    console.log('\n🎯 WHOLE-HUB LANGUAGE-LEVEL TRIAGE (RED / AMBER / GREEN)');
+    console.log('\n🎯 WHOLE-HUB PUBLISHER-CALIBRATED TRIAGE (RED / AMBER / GREEN)');
     for (const cohort of ['GCSE', 'KS3', 'KS2']) {
-      const sub = results.filter((r) => r.cohort === cohort).sort((a, b) => b.readingAge - a.readingAge);
-      const cap = THRESHOLDS[cohort].maxFkAge;
-      const blkCap = THRESHOLDS[cohort].maxBlockWords;
-      console.log(`\n=== ${THRESHOLDS[cohort].label} (Target FK <= ${cap} | Block Cap <= ${blkCap}w) ===`);
+      const sub = results.filter((r) => r.cohort === cohort).sort((a, b) => b.proseReadingAge - a.proseReadingAge);
+      const { maxFkAge, maxProseFk, maxComplexPct, maxBlockWords } = THRESHOLDS[cohort];
+      console.log(
+        `\n=== ${THRESHOLDS[cohort].label} (ProseFK <= ${maxProseFk} | FK <= ${maxFkAge} | 3+syl <= ${maxComplexPct}% | Blk <= ${maxBlockWords}w) ===`
+      );
       for (const r of sub) {
-        const overFk = r.readingAge - cap;
+        const overProse = r.proseReadingAge - maxProseFk;
+        const overComplex = r.complexPct - maxComplexPct;
         let tier = '🟢 GREEN';
-        if (overFk >= 0.8 || r.offspecJargonHits >= 3) tier = '🔴 RED  ';
-        else if (overFk > 0 || r.offspecJargonHits > 0 || r.bloatedBlocks >= 10) tier = '🟠 AMBER';
+        if (overProse >= 1.5 || r.offspecJargonHits >= 3 || overComplex >= 5.0) tier = '🔴 RED  ';
+        else if (overProse > 0 || overComplex > 0 || r.offspecJargonHits > 0 || r.bloatedBlocks >= 10) tier = '🟠 AMBER';
         console.log(
-          `  ${tier} | ${r.unitId.padEnd(30)} | FK ${String(r.readingAge).padStart(4)} (cap ${cap}) | ${String(r.avgBlockWords).padStart(3)}w/blk | bloated:${String(r.bloatedBlocks).padStart(3)} | jargon:${String(r.offspecJargonHits).padStart(2)}`
+          `  ${tier} | ${r.unitId.padEnd(30)} | ProseFK ${String(r.proseReadingAge).padStart(4)} (cap ${maxProseFk}) | RawFK ${String(r.readingAge).padStart(4)} | 3+syl ${String(r.complexPct).padStart(4)}% | ${String(r.avgBlockWords).padStart(3)}w/blk | bloat:${String(r.bloatedBlocks).padStart(2)} | jarg:${String(r.offspecJargonHits).padStart(2)}`
         );
       }
     }

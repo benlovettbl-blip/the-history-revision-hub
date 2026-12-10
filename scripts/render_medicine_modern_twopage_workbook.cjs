@@ -514,7 +514,7 @@ const modernConfigs = [
     enquiryQuestion:
       'How have modern science and government action combined to fight lung cancer?',
     specAnchor:
-      'The fight against lung cancer in the twenty-first century: diagnostic science (chest X-rays vs high-resolution CT, PET-CT, bronchoscopy); surgical and clinical treatments (VATS keyhole lobectomy, CyberKnife radiotherapy, targeted immunotherapy); compulsory government prevention (Health Act 2006, 2007 public smoking ban, 2016 plain packaging, 2024 smoke-free generation).',
+      'The fight against lung cancer in the twenty-first century: diagnostic science (chest X-rays vs high-resolution CT, PET-CT, bronchoscopy); surgical and clinical treatments (keyhole lung surgery, CyberKnife radiotherapy, targeted immunotherapy); compulsory government prevention (Health Act 2006, 2007 public smoking ban, 2016 plain packaging, 2024 smoke-free generation).',
     tariff: 'Question 5/6: Evaluative Essay [16+4 marks &bull; 20 mins]',
     examStem:
       '‘Government action was the main reason for progress in combating lung cancer in the twenty-first century.’ How far do you agree? [16+4 marks]',
@@ -525,9 +525,9 @@ const modernConfigs = [
     connectives:
       'On the one hand, government action was decisive because... &bull; For example, ... &bull; This was significant because... &bull; On the other hand, high-tech treatments mattered because... &bull; In particular, ... &bull; Overall, the most decisive factor was... because...',
     wordBank:
-      'CT scans &bull; PET-CT &bull; bronchoscopy &bull; biopsy &bull; VATS keyhole surgery &bull; CyberKnife radiotherapy &bull; immunotherapy (pembrolizumab) &bull; 2007 public smoking ban &bull; plain packaging (2016) &bull; Pantone 448 C',
+      'CT scans &bull; PET-CT &bull; bronchoscopy &bull; biopsy &bull; keyhole lung surgery &bull; CyberKnife radiotherapy &bull; immunotherapy (pembrolizumab) &bull; 2007 public smoking ban &bull; plain packaging (2016) &bull; Pantone 448 C',
     timelineMission:
-      'Open the Consolidate Station in the app and branch out KT4.5 on Pages 2–3: map PET-CT scans, VATS keyhole surgery, and immunotherapy (left) against the 2007 smoking ban and 2016 plain packs (right).',
+      'Open the Consolidate Station in the app and branch out KT4.5 on Pages 2–3: map PET-CT scans, keyhole lung surgery, and immunotherapy (left) against the 2007 smoking ban and 2016 plain packs (right).',
     fourMark: {
       type: 'Difference',
       question:
@@ -576,7 +576,7 @@ const modernConfigs = [
         questionHeading: 'How has technology reduced treatment trauma?',
         paraBadge: '[5.3]',
         bullets: [
-          'VATS keyhole lobectomy',
+          'Keyhole lung surgery',
           'Chest cracking avoided',
           'CyberKnife pinpoint rays',
         ],
@@ -708,7 +708,7 @@ function buildBookletConfig() {
           date: '2007–24',
           title: 'Lung Cancer: Oncology &amp; State Bans',
           kt: 'KT 4.5 &bull; 4.2',
-          leftCue: '◂ PET-CT, VATS &amp; Immunotherapy',
+          leftCue: '◂ PET-CT, Keyhole &amp; Immunotherapy',
           rightCue: '2007 Smoking Ban &amp; Plain Packs ▸',
         },
       ],

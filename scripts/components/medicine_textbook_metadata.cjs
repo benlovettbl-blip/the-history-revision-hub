@@ -465,7 +465,7 @@ const MEDICINE_ERAS = {
       },
       {
         year: '1882',
-        event: 'Robert Koch isolates Mycobacterium tuberculosis using chemical agar dyes.',
+        event: 'Robert Koch isolates the tuberculosis bacterium using chemical agar dyes.',
       },
     ],
     keyFigures: [
@@ -516,7 +516,7 @@ const MEDICINE_ERAS = {
         significance:
           'Father of antiseptic surgery who applied Pasteur’s Germ Theory to operating theatres using carbolic acid, slashing surgical mortality.',
         actions: [
-          '<strong>Carbolic Acid Spray (1865):</strong> Used carbolic dressings on compound fracture wounds, reducing mortality from 46% to 15% in three years.',
+          '<strong>Carbolic Acid Spray (1865):</strong> Used carbolic dressings on open-fracture wounds, reducing mortality from 46% to 15% in three years.',
           '<strong>Antiseptic Operating Theatres:</strong> Sprayed carbolic mist over open wounds, sterilized surgical instruments, and soaked catgut ligatures.',
           '<strong>Paved Way for Aseptic Surgery:</strong> Proved that wound sepsis was caused by living external microbes, leading to steam sterilization and rubber gloves.',
         ],
@@ -756,7 +756,7 @@ const MEDICINE_ERAS = {
       {
         category: 'INDUSTRIAL PRODUCTION',
         title: 'The Industrial Scale of Penicillin: Florey, Chain & WWII',
-        body: 'Fleming discovered penicillin in 1928, but could not extract enough stable liquid to treat humans. In 1938, Oxford scientists Howard Florey and Ernst Chain purified penicillin, testing it on Albert Alexander in 1941. With British factories bombed by the Luftwaffe, Florey traveled to the United States. The US War Production Board enlisted massive pharmaceutical giants (Pfizer) to brew penicillin in 14-tank corn-steep liquor vats, producing 2.3 million doses for D-Day (1944).',
+        body: 'Fleming discovered penicillin in 1928, but could not extract enough stable liquid to treat humans. In 1938, Oxford scientists Howard Florey and Ernst Chain purified penicillin, testing it on Albert Alexander in 1941. With British factories bombed by the Luftwaffe, Florey travelled to the United States. The US War Production Board enlisted massive pharmaceutical giants (Pfizer) to brew penicillin in 14-tank corn-steep liquor vats, producing 2.3 million doses for D-Day (1944).',
         takeaway:
           'Historiographical Factor: Industrial mass-production, government wartime finance, and US chemical technology turned penicillin into a reality.',
       },
@@ -828,7 +828,7 @@ const MEDICINE_ERAS = {
       {
         year: 'Dec 1915',
         event:
-          'Thomas Splint introduced on Western Front, slashing compound femur mortality from 80% to 20%.',
+          'Thomas Splint introduced on Western Front, slashing broken-femur death rates from 80% to 20%.',
       },
       {
         year: 'Jul–Nov 1916',
@@ -889,7 +889,7 @@ const MEDICINE_ERAS = {
         role: 'Pioneering Orthopedic Surgeon of Wales',
         portrait: 'images/thomas_splint_authentic.jpg',
         significance:
-          'Designed the Thomas Splint; adapted for frontline use in 1915 by his nephew Sir Robert Jones, reducing compound femur fracture mortality from 80% to 20%.',
+          'Designed the Thomas Splint; adapted for frontline use in 1915 by his nephew Sir Robert Jones, reducing broken-femur death rates from 80% to 20%.',
         actions: [
           '<strong>Biomechanical Traction:</strong> Designed rigid metal frame that exerted constant mechanical traction, preventing broken bone ends from grinding.',
           '<strong>Hemorrhage Prevention:</strong> Stopped jagged bone fragments from severing the femoral artery during bumpy horse-drawn ambulance transit.',
@@ -947,7 +947,7 @@ const MEDICINE_ERAS = {
       {
         category: 'PATHOLOGY & SOIL',
         title: 'Manured Soil & The Terror of Gas Gangrene',
-        body: 'The farmland of Flanders and the Somme had been intensively manured for centuries, heavily saturating the topsoil with anaerobic bacterial spores, specifically Clostridium tetani (tetanus) and Clostridium perfringens (gas gangrene). When high-explosive shrapnel slammed into soldiers, it dragged dirty muddy uniform cloth deep into mangled muscular tissue, creating dark, oxygen-free conditions where flesh-eating gas gangrene flourished within hours.',
+        body: 'The farmland of Flanders and the Somme had been intensively manured for centuries, heavily saturating the topsoil with deadly bacteria that caused tetanus and gas gangrene. When high-explosive shrapnel slammed into soldiers, it dragged dirty muddy uniform cloth deep into mangled muscular tissue, creating dark, oxygen-free conditions where flesh-eating gas gangrene flourished within hours.',
         takeaway:
           'Key Surgical Consequence: Antiseptics failed on battlefield wounds; surgeons had to develop wound debridement and excision.',
       },

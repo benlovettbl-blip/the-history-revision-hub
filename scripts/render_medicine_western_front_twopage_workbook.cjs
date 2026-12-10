@@ -196,11 +196,11 @@ const wfConfigs = [
     enquiryQuestion:
       'Why were environmental pathogens and vermin as dangerous to British troops as enemy artillery?',
     specAnchor:
-      'Ill health arising from the trench environment: trench foot (pathology, gangrene, prevention, whale oil, sock inspection); trench fever (body lice, Pediculus humanus, delousing stations, Serbian barrels); shell shock (symptoms, NYDN, rest treatment); dysentery (water chlorination, chloride of lime, latrines); underground shelter conditions.',
+      'Ill health arising from the trench environment: trench foot (pathology, gangrene, prevention, whale oil, sock inspection); trench fever (body lice, body lice, delousing stations, Serbian barrels); shell shock (symptoms, NYDN, rest treatment); dysentery (water chlorination, chloride of lime, latrines); underground shelter conditions.',
     connectives:
       'Source A is useful for an enquiry into this topic because... &bull; Specifically, the source shows... &bull; In terms of provenance, considering the author and purpose... &bull; Similarly, Source B is useful because... &bull; However, both sources are limited because...',
     wordBank:
-      'trench foot &bull; whale oil &bull; buddy-system &bull; gangrene &bull; trench fever &bull; body lice (Pediculus humanus) &bull; delousing stations &bull; Serbian barrels &bull; shell shock &bull; NYDN &bull; dysentery &bull; chloride of lime',
+      'trench foot &bull; whale oil &bull; buddy-system &bull; gangrene &bull; trench fever &bull; body lice (body lice) &bull; delousing stations &bull; Serbian barrels &bull; shell shock &bull; NYDN &bull; dysentery &bull; chloride of lime',
     timelineMission:
       'Open the Consolidate Station in the app and branch out KT5.2 on Pages 2–3: map trench foot, lice, and shell shock (left) against whale oil, delousing, and water chlorination (right).',
     leftPageQuip:
@@ -220,7 +220,7 @@ const wfConfigs = [
           'Constricted circulation numbness',
           'Amputation gangrene risk',
         ],
-        focusClue: 'How did prolonged cold water immersion destroy tissue and produce gangrene?',
+        focusClue: 'How did freezing mud and tight boots cause trench foot and gangrene?',
       },
       {
         dates: '1915–1918',
@@ -237,7 +237,7 @@ const wfConfigs = [
         dates: '1914–1918',
         title: 'Trench Fever, Lice & Delousing',
         bullets: [
-          'Trench fever pyrexia',
+          'Trench fever symptoms',
           'Body lice transmission',
           'Delousing bathhouses',
         ],
@@ -259,7 +259,7 @@ const wfConfigs = [
         title: 'Shell Shock & Psychological Trauma',
         bullets: [
           'Shell shock (NYDN)',
-          'Artillery concussive trauma',
+          'Heavy artillery shell trauma',
           'Craiglockhart mental convalescence',
         ],
         focusClue:
@@ -276,11 +276,11 @@ const wfConfigs = [
     enquiryQuestion:
       'How did high-explosive artillery trauma and chemical poison gas transform surgical treatment?',
     specAnchor:
-      'Wounds, injuries and diseases: high-explosive artillery shells, shrapnel fragments; infection (gas gangrene, Clostridium welchii, tetanus); head trauma and the Brodie helmet; chemical gas attacks (chlorine, phosgene, mustard gas) and respirators.',
+      'Wounds, injuries and diseases: high-explosive artillery shells, shrapnel fragments; infection (gas gangrene, gas gangrene bacteria, tetanus); head trauma and the Brodie helmet; chemical gas attacks (chlorine, phosgene, mustard gas) and respirators.',
     connectives:
       'Source A is useful for an enquiry into this topic because... &bull; Specifically, the source shows... &bull; In terms of provenance, considering the author and purpose... &bull; Similarly, Source B is useful because... &bull; However, both sources are limited because...',
     wordBank:
-      'high-explosive artillery &bull; shrapnel balls &bull; gas gangrene &bull; Clostridium welchii &bull; Brodie steel helmet &bull; chlorine gas (1915) &bull; phosgene &bull; mustard gas (1917) &bull; PH helmet &bull; Small Box Respirator (1916)',
+      'high-explosive artillery &bull; shrapnel balls &bull; gas gangrene &bull; gas gangrene bacteria &bull; Brodie steel helmet &bull; chlorine gas (1915) &bull; phosgene &bull; mustard gas (1917) &bull; PH helmet &bull; Small Box Respirator (1916)',
     timelineMission:
       'Open the Consolidate Station in the app and branch out KT5.3 on Pages 2–3: map shrapnel, gas gangrene, and gas attacks (left) against the Brodie helmet and Box Respirators (right).',
     leftPageQuip:
@@ -308,10 +308,10 @@ const wfConfigs = [
         title: 'Soil Bacteria & Gas Gangrene',
         bullets: [
           'Manured agricultural soil',
-          'Clostridium gas gangrene',
+          'soil bacteria gas gangrene',
           'Dead tissue bacteria',
         ],
-        focusClue: 'Why was Clostridium welchii so lethal in deep, airless shrapnel wounds?',
+        focusClue: 'Why did bacteria in Flanders farmland soil cause such deadly wound infections?',
       },
       {
         dates: 'Apr–Dec 1915',
@@ -437,17 +437,17 @@ const wfConfigs = [
     connectives:
       'Source A is useful for an enquiry into this topic because... &bull; Specifically, the source shows... &bull; In terms of provenance, considering the author and purpose... &bull; Similarly, Source B is useful because... &bull; However, both sources are limited because...',
     wordBank:
-      'Thomas Splint &bull; Hugh Owen Thomas &bull; Robert Jones &bull; compound fracture &bull; femoral artery &bull; mechanical traction &bull; wound debridement &bull; Carrel-Dakin solution &bull; delayed primary closure &bull; mobile X-ray unit',
+      'Thomas Splint &bull; Hugh Owen Thomas &bull; Robert Jones &bull; broken thigh bone &bull; main thigh artery &bull; mechanical traction &bull; wound debridement &bull; Carrel-Dakin solution &bull; delayed primary closure &bull; mobile X-ray unit',
     timelineMission:
-      'Open the Consolidate Station in the app and branch out KT5.5 on Pages 2–3: map compound femur fractures and deep sepsis (left) against the Thomas Splint, Carrel-Dakin, and mobile X-rays (right).',
+      'Open the Consolidate Station in the app and branch out KT5.5 on Pages 2–3: map broken thigh bones and deep sepsis (left) against the Thomas Splint, Carrel-Dakin, and mobile X-rays (right).',
     leftPageQuip:
       'The Thomas Splint: Before Robert Jones introduced it, an 80% chance of death; after Jones, an 80% chance of living to complain about the food.',
     rightPageQuip:
       'Carrel-Dakin solution: If it burns like liquid fire and smells like a Victorian washhouse, congratulations—it is killing the gas gangrene.',
     linedLeftQuip:
-      'The Thomas Splint immobilised compound femur fractures; mortality dropped from 80% to 20% in two years.',
+      'The Thomas Splint immobilised broken thigh bones; mortality dropped from 80% to 20% in two years.',
     linedRightQuip:
-      'Mobile X-ray units located shrapnel; Carrel-Dakin saline irrigation prevented anaerobic gas gangrene in massive wounds.',
+      'Mobile X-ray units located shrapnel; Carrel-Dakin saline irrigation prevented airless-wound gas gangrene in massive wounds.',
     stages: [
       {
         dates: '1914–1918',
@@ -476,10 +476,10 @@ const wfConfigs = [
         title: 'The Thomas Splint Breakthrough',
         bullets: [
           'Thomas splint (1915)',
-          'Compound femur traction',
+          'Thigh-bone traction',
           'Mortality reduced (80% to 20%)',
         ],
-        focusClue: 'How did rigid traction prevent fatal haemorrhage and shock from broken femurs?',
+        focusClue: 'How did the Thomas splint stop broken thigh bones causing fatal blood loss?',
       },
       {
         dates: '1914–1918',

@@ -374,10 +374,10 @@
       "lessons": 20,
       "questions": 238,
       "throwbacks": 38,
-      "schemaQuestions": 60,
+      "schemaQuestions": 53,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.6,
-      "minAnswerPt": 9.2
+      "minAnswerPt": 9.8
     },
     "edexcel_medicine_western_front": {
       "unit": "edexcel_medicine",
@@ -395,10 +395,10 @@
       "lessons": 6,
       "questions": 70,
       "throwbacks": 10,
-      "schemaQuestions": 18,
+      "schemaQuestions": 14,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.4,
-      "minAnswerPt": 9.5
+      "minAnswerPt": 9.8
     },
     "eee": {
       "unit": "eee",
@@ -1243,5 +1243,5 @@
       "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-10T13:02:56.049Z"
+  "generatedAt": "2026-12-10T18:37:06.590Z"
 }

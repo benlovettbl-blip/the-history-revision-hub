@@ -491,7 +491,7 @@ const eighteenthNineteenthConfigs = [
         bullets: [
           'Joseph Lister (1865)',
           'Carbolic acid spray',
-          'Compound fracture antisepsis',
+          'Open-fracture antisepsis',
         ],
       },
       {
@@ -502,7 +502,7 @@ const eighteenthNineteenthConfigs = [
         paraBadge: '[4.5]',
         bullets: [
           'Aseptic surgical theatre',
-          'Autoclave steam sterilisation',
+          'Steam-heated surgical sterilisers',
           'Sterile gloves & masks',
         ],
       },
