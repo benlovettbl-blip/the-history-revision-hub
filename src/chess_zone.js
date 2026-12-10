@@ -4415,6 +4415,9 @@ function renderSignInTab(players = []) {
             <button type="button" onclick="window.switchChessTab('knockout')" style="background: #f59e0b; color: #000; border: none; font-weight: 800; font-size: 0.85rem; padding: 8px 16px; border-radius: 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
               <i class="fa-solid fa-sitemap"></i> Launch Knockout
             </button>
+            <button type="button" onclick="window.autoBalanceChessTeams()" title="Evenly spread all players across Knights, Rooks, Bishops & Queens by rating" style="background: #4f46e5; color: #fff; border: none; font-weight: 700; font-size: 0.85rem; padding: 8px 14px; border-radius: 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
+              <i class="fa-solid fa-scale-balanced"></i> Auto-Balance 4 Teams
+            </button>
           </div>
         </div>
 
@@ -6444,8 +6447,19 @@ window.toggleAllAttendance = function (checkAll) {
 };
 
 window.removePlayer = function (id) {
+  if (
+    chessState.userRole !== 'teacher' ||
+    !hasVerifiedStaffSession()
+  ) {
+    showChessToast('🔒 Access Denied: Unlock Teacher Mode to remove players from Chess Club.', 'error');
+    return;
+  }
   const p = chessState.players.find((x) => x.id === id);
-  const name = p ? p.name : 'Pupil';
+  const name = p ? p.name : 'Player';
+  if (!confirm(`Remove "${name}" from Chess Club? (You can undo this immediately if needed.)`)) {
+    return;
+  }
+  pushChessUndoSnapshot(`Remove ${name}`);
   chessState.players = chessState.players.filter((x) => x.id !== id);
   chessState.checkedInPlayerIds = chessState.checkedInPlayerIds.filter((pId) => pId !== id);
   chessState.players.sort((a, b) => a.rank - b.rank);
@@ -6454,7 +6468,51 @@ window.removePlayer = function (id) {
   });
   saveChessState();
   renderChessHubView();
-  showChessToast(`Removed ${name} from the club`, 'info');
+  showChessToast(`Removed ${name} from Chess Club`, 'info');
+};
+
+window.autoBalanceChessTeams = function () {
+  if (
+    chessState.userRole !== 'teacher' ||
+    !hasVerifiedStaffSession()
+  ) {
+    showChessToast('🔒 Unlock Teacher Mode first to balance the 4 teams.', 'error');
+    return;
+  }
+  const players = Array.isArray(chessState.players) ? chessState.players : [];
+  if (players.length < 4) {
+    showChessToast('Add at least 4 players before auto-balancing the 4 teams.', 'info');
+    return;
+  }
+  if (
+    !confirm(
+      `Auto-balance all ${players.length} Chess Club players evenly across Knights, Rooks, Bishops & Queens by rating/points? (You can undo this with 1 click.)`,
+    )
+  ) {
+    return;
+  }
+  pushChessUndoSnapshot('Auto-Balance 4 Teams');
+  const teamOrder = ['victory', 'warrior', 'dreadnought', 'invincible'];
+  const sorted = [...players].sort(
+    (a, b) =>
+      (Number(b.rating) || 1000) - (Number(a.rating) || 1000) ||
+      (Number(b.won) || 0) - (Number(a.won) || 0) ||
+      (Number(b.practiceXp) || 0) - (Number(a.practiceXp) || 0),
+  );
+  const summary = { victory: 0, warrior: 0, dreadnought: 0, invincible: 0 };
+  sorted.forEach((p, idx) => {
+    const round = Math.floor(idx / 4);
+    const slot = idx % 4;
+    const teamId = round % 2 === 0 ? teamOrder[slot] : teamOrder[3 - slot];
+    p.house = teamId;
+    summary[teamId] += 1;
+  });
+  saveChessState();
+  renderChessHubView();
+  showChessToast(
+    `⚖️ Teams balanced! Knights: ${summary.victory} · Rooks: ${summary.warrior} · Bishops: ${summary.dreadnought} · Queens: ${summary.invincible}`,
+    'success',
+  );
 };
 
 // Teacher Ladder Rung Nudge (Immediate 1-Click Rank Calibration)

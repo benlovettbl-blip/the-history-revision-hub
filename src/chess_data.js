@@ -73,7 +73,7 @@ export const INITIAL_PLAYERS = [
     "id": "p_1789653972946",
     "name": "The RAMC Field Medic",
     "username": "RAMCFieldMedic",
-    "house": "warrior",
+    "house": "victory",
     "rating": 1240,
     "games": 26,
     "won": 19,
@@ -88,7 +88,7 @@ export const INITIAL_PLAYERS = [
   {
     "id": "p_1789653983357",
     "name": "The Golden Stresemann",
-    "house": "invincible",
+    "house": "warrior",
     "rating": 1114,
     "games": 21,
     "won": 14,
@@ -104,7 +104,7 @@ export const INITIAL_PLAYERS = [
   {
     "id": "p_1789653887768",
     "name": "The Shuttle Diplomat",
-    "house": "victory",
+    "house": "invincible",
     "rating": 1082,
     "games": 18,
     "won": 11,
@@ -120,7 +120,7 @@ export const INITIAL_PLAYERS = [
   {
     "id": "p_1789653903667",
     "name": "The Tudor Spymaster",
-    "house": "invincible",
+    "house": "warrior",
     "rating": 1015,
     "games": 17,
     "won": 7,
@@ -152,7 +152,7 @@ export const INITIAL_PLAYERS = [
   {
     "id": "p_1789653842949",
     "name": "Sir Francis Drake",
-    "house": "dreadnought",
+    "house": "invincible",
     "rating": 1075,
     "games": 12,
     "won": 8,
@@ -168,7 +168,7 @@ export const INITIAL_PLAYERS = [
   {
     "id": "p_1789653828428",
     "name": "The Thomas Splint",
-    "house": "warrior",
+    "house": "dreadnought",
     "rating": 1052,
     "games": 12,
     "won": 6,
@@ -184,7 +184,7 @@ export const INITIAL_PLAYERS = [
   {
     "id": "p_1789653960520",
     "name": "William Harvey",
-    "house": "dreadnought",
+    "house": "warrior",
     "rating": 910,
     "games": 16,
     "won": 4,
@@ -200,7 +200,7 @@ export const INITIAL_PLAYERS = [
   {
     "id": "p_1789653816754",
     "name": "Alexander Fleming",
-    "house": "warrior",
+    "house": "victory",
     "rating": 955,
     "games": 14,
     "won": 3,
@@ -216,7 +216,7 @@ export const INITIAL_PLAYERS = [
   {
     "id": "p_1789653854856",
     "name": "Joseph Lister",
-    "house": "warrior",
+    "house": "dreadnought",
     "rating": 910,
     "games": 15,
     "won": 4,
@@ -264,7 +264,7 @@ export const INITIAL_PLAYERS = [
   {
     "id": "p_1789653940195",
     "name": "The Bar Lev Defender",
-    "house": "warrior",
+    "house": "victory",
     "rating": 970,
     "games": 8,
     "won": 3,
