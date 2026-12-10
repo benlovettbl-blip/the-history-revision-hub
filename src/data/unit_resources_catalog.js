@@ -1039,7 +1039,7 @@ export const UNIT_RESOURCES_CATALOG = {
     textbook: {
       title: 'World War II & The Home Front Classroom Textbook',
       label: 'Classroom Textbook',
-      pages: '16 Pages',
+      pages: '20 Pages',
       desc: 'Wide-margin reading anthology across all 11 lessons, Chronological Spine, and Illustrated Vocabulary Bank.',
       htmlUrl: '/units/ks2_ww2/textbook.html',
       pdfUrl: '/pdfs/ks2_ww2_textbook.pdf',

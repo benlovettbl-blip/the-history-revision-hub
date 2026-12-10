@@ -493,7 +493,7 @@ function buildSpineWorkbookHtml(unitData) {
       return `
         <tr style="border-bottom:1px solid #cbd5e1;">
           <td style="padding:3.8px 6px;border-right:1px solid #cbd5e1;width:39%;">
-            <div style="font-size:7.3pt;font-weight:800;color:#0f284e;line-height:1.18;">
+            <div style="font-size:7.6pt;font-weight:800;color:#0f284e;line-height:1.18;">
               <span style="color:#b45309;">E${rIdx + 1}:</span> ${esc(cleanLeft)}
             </div>
           </td>
@@ -503,7 +503,7 @@ function buildSpineWorkbookHtml(unitData) {
             lRight
               ? `
             <td style="padding:3.8px 6px;border-right:1px solid #cbd5e1;width:39%;">
-              <div style="font-size:7.3pt;font-weight:800;color:#0f284e;line-height:1.18;">
+              <div style="font-size:7.6pt;font-weight:800;color:#0f284e;line-height:1.18;">
                 <span style="color:#b45309;">E${rIdx + 7}:</span> ${esc(cleanRight)}
               </div>
             </td>
@@ -511,7 +511,7 @@ function buildSpineWorkbookHtml(unitData) {
             <td style="width:5.5%;text-align:center;"><span class="plc-box"></span></td>
           `
               : `
-            <td colspan="3" style="padding:3.8px 6px;background:#f8fafc;font-size:7.0pt;font-weight:700;color:#334155;">
+            <td colspan="3" style="padding:3.8px 6px;background:#f8fafc;font-size:7.6pt;font-weight:700;color:#334155;">
               <strong>Centrefold Mind-Map:</strong> Pages 14–15 &bull; <strong>Notes:</strong> Pages 26–27
             </td>
           `
@@ -839,10 +839,48 @@ function buildSpineWorkbookHtml(unitData) {
     }
     .footer-page-num {
       font-weight: 900;
-      font-size: 6.8pt;
+      font-size: 7.6pt;
       color: #000000;
       white-space: nowrap;
       flex-shrink: 0;
+    }
+    /* Cover & Back Cover Legibility Gate (>= 7.5pt) */
+    #page-1 .page-body-full {
+      justify-content: flex-start;
+      gap: 5px;
+    }
+    #page-1 .page-footer-strip,
+    #page-28 .page-footer-strip {
+      font-size: 7.6pt !important;
+    }
+    #page-1 .page-footer-strip .footer-page-num,
+    #page-28 .page-footer-strip .footer-page-num {
+      font-size: 7.6pt !important;
+    }
+    #page-28 .page-body-full > div,
+    #page-28 .page-body-full strong,
+    #page-28 .page-body-full span,
+    #page-28 .page-body-full th,
+    #page-28 .page-body-full td,
+    #page-28 .page-body-full div {
+      font-size: max(7.55pt, 1em);
+    }
+    #page-28 [style*="font-size:5."],
+    #page-28 [style*="font-size:6."],
+    #page-28 [style*="font-size:7.0pt"],
+    #page-28 [style*="font-size:7.1pt"],
+    #page-28 [style*="font-size:7.2pt"],
+    #page-28 [style*="font-size:7.3pt"],
+    #page-28 [style*="font-size:7.4pt"] {
+      font-size: 7.55pt !important;
+    }
+    #page-28 table td {
+      padding-top: 2px !important;
+      padding-bottom: 2px !important;
+    }
+    #page-28 [style*="grid-template-columns:repeat(5,1fr)"] {
+      line-height: 1.14 !important;
+      gap: 2.5px !important;
     }
   </style>
 </head>
@@ -904,26 +942,26 @@ function buildSpineWorkbookHtml(unitData) {
 
       <!-- Landscape Archival Centerpiece Plate + Source Clues & Hinge Question -->
       <div style="border:1.5px solid #0f284e;border-radius:4px;overflow:hidden;background:#ffffff;margin-bottom:6px;">
-        <div style="height:68mm;background:#0f172a;display:flex;align-items:center;justify-content:center;overflow:hidden;border-bottom:1.5px solid #0f284e;">
+        <div style="height:78mm;background:#0f172a;display:flex;align-items:center;justify-content:center;overflow:hidden;border-bottom:1.5px solid #0f284e;">
           <img src="${heroB64}" alt="London evacuee schoolchildren marching along a railway station platform, 1940" style="width:100%;height:100%;object-fit:cover;object-position:center 38%;display:block;" />
         </div>
         <div style="display:grid;grid-template-columns:1.25fr 1fr auto;gap:8px;padding:6px 9px;align-items:center;background:#f8fafc;">
-          <div style="font-family:'Inter',sans-serif;font-size:7.2pt;line-height:1.28;color:#1e293b;">
+          <div style="font-family:'Inter',sans-serif;font-size:7.6pt;line-height:1.28;color:#1e293b;">
             <strong style="color:#0f284e;text-transform:uppercase;display:block;margin-bottom:1.5px;">3 Clues to Spot in This Photograph:</strong>
             &bull; Coat lapel identity labels &amp; shoulder gas mask straps.<br>
             &bull; Heavy suitcases, canvas kitbags &amp; school caps.<br>
             &bull; Adult escorts guiding pupils onto the station platform.
           </div>
-          <div style="border-left:2.5px solid #b45309;padding-left:7px;font-family:'Georgia',serif;font-size:7.4pt;line-height:1.26;color:#1e293b;">
-            <strong style="font-family:'Inter',sans-serif;font-size:7.0pt;color:#b45309;text-transform:uppercase;display:block;">Think About This:</strong>
+          <div style="border-left:2.5px solid #b45309;padding-left:7px;font-family:'Georgia',serif;font-size:7.6pt;line-height:1.26;color:#1e293b;">
+            <strong style="font-family:'Inter',sans-serif;font-size:7.6pt;color:#b45309;text-transform:uppercase;display:block;">Think About This:</strong>
             <em>Why did British parents agree to send 1.5 million children away to the countryside before heavy bombing had even begun?</em>
           </div>
           <div style="display:flex;flex-direction:column;align-items:center;padding-left:4px;">
-            <div style="width:16mm;height:16mm;border:1px solid #0f284e;padding:1px;background:#ffffff;">${hubQrSvg}</div>
-            <span style="font-family:'Inter',sans-serif;font-size:5.4pt;font-weight:800;color:#0f284e;margin-top:1px;text-transform:uppercase;">Audio &amp; Hub</span>
+            <div style="width:15.5mm;height:15.5mm;border:1px solid #0f284e;padding:1px;background:#ffffff;">${hubQrSvg}</div>
+            <span style="font-family:'Inter',sans-serif;font-size:7.5pt;font-weight:800;color:#0f284e;margin-top:1.5px;text-transform:uppercase;">Audio &amp; Hub</span>
           </div>
         </div>
-        <div style="display:flex;justify-content:space-between;align-items:center;background:#0f284e;color:#ffffff;font-family:'Inter',sans-serif;font-size:6.6pt;padding:2.5px 8px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;background:#0f284e;color:#ffffff;font-family:'Inter',sans-serif;font-size:7.55pt;padding:3px 8px;">
           <span><strong>Primary Archival Source:</strong> London Evacuee Schoolchildren Departing a Railway Station Platform (1940)</span>
           <span style="color:#fde68a;font-weight:800;">MINISTRY OF INFORMATION ARCHIVE &bull; PUBLIC DOMAIN</span>
         </div>
@@ -931,25 +969,25 @@ function buildSpineWorkbookHtml(unitData) {
 
       <!-- How This Workbook Works (3-Step Routine Strip) -->
       <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:6px;font-family:'Inter',sans-serif;">
-        <div style="border:1.2px solid #0f284e;border-top:2.5px solid #0284c7;border-radius:3px;padding:3.5px 6px;background:#ffffff;">
-          <strong style="font-size:6.9pt;color:#0f284e;text-transform:uppercase;display:block;">1. Left Page &bull; 3-Stage Spine</strong>
-          <span style="font-size:6.5pt;color:#334155;line-height:1.2;display:block;">Follow Stages 1–3 with your teacher and record key facts on wide 10.5mm lines.</span>
+        <div style="border:1.2px solid #0f284e;border-top:2.5px solid #0284c7;border-radius:3px;padding:4px 6px;background:#ffffff;">
+          <strong style="font-size:7.6pt;color:#0f284e;text-transform:uppercase;display:block;">1. Left Page &bull; 3-Stage Spine</strong>
+          <span style="font-size:7.55pt;color:#334155;line-height:1.2;display:block;">Follow Stages 1–3 with your teacher and record key facts on wide 10.5mm lines.</span>
         </div>
-        <div style="border:1.2px solid #0f284e;border-top:2.5px solid #059669;border-radius:3px;padding:3.5px 6px;background:#ffffff;">
-          <strong style="font-size:6.9pt;color:#0f284e;text-transform:uppercase;display:block;">2. Right Page &bull; 2 Paragraphs</strong>
-          <span style="font-size:6.5pt;color:#334155;line-height:1.2;display:block;">Use the Connectives and Key Terms to write two clear historian paragraphs.</span>
+        <div style="border:1.2px solid #0f284e;border-top:2.5px solid #059669;border-radius:3px;padding:4px 6px;background:#ffffff;">
+          <strong style="font-size:7.6pt;color:#0f284e;text-transform:uppercase;display:block;">2. Right Page &bull; 2 Paragraphs</strong>
+          <span style="font-size:7.55pt;color:#334155;line-height:1.2;display:block;">Use the Connectives and Key Terms to write two clear historian paragraphs.</span>
         </div>
-        <div style="border:1.2px solid #0f284e;border-top:2.5px solid #d97706;border-radius:3px;padding:3.5px 6px;background:#ffffff;">
-          <strong style="font-size:6.9pt;color:#0f284e;text-transform:uppercase;display:block;">3. Pages 14–15 &bull; Mind-Map</strong>
-          <span style="font-size:6.5pt;color:#334155;line-height:1.2;display:block;">Branch out each enquiry on your centrefold timeline map as the unit unfolds.</span>
+        <div style="border:1.2px solid #0f284e;border-top:2.5px solid #d97706;border-radius:3px;padding:4px 6px;background:#ffffff;">
+          <strong style="font-size:7.6pt;color:#0f284e;text-transform:uppercase;display:block;">3. Pages 14–15 &bull; Mind-Map</strong>
+          <span style="font-size:7.55pt;color:#334155;line-height:1.2;display:block;">Branch out each enquiry on your centrefold timeline map as the unit unfolds.</span>
         </div>
       </div>
 
       <!-- 2-Column 11-Enquiry Personal Learning Checklist -->
-      <div style="border:1.5px solid #0f284e;border-radius:4px;overflow:hidden;">
-        <table style="width:100%;border-collapse:collapse;font-family:'Inter',sans-serif;">
+      <div style="border:1.5px solid #0f284e;border-radius:4px;overflow:hidden;flex:1;display:flex;flex-direction:column;min-height:0;">
+        <table style="width:100%;height:100%;border-collapse:collapse;font-family:'Inter',sans-serif;">
           <thead>
-            <tr style="background:#0f284e;color:#ffffff;font-size:6.8pt;font-weight:900;text-transform:uppercase;">
+            <tr style="background:#0f284e;color:#ffffff;font-size:7.55pt;font-weight:900;text-transform:uppercase;">
               <th style="padding:3.5px 6px;text-align:left;border-right:1px solid rgba(255,255,255,0.25);">Enquiries 1–6 (pp. 2–13)</th>
               <th style="padding:3.5px 2px;text-align:center;border-right:1px solid rgba(255,255,255,0.25);">Read</th>
               <th style="padding:3.5px 2px;text-align:center;border-right:1.5px solid #ffffff;">Quiz</th>

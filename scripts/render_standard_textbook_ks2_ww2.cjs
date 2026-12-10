@@ -293,7 +293,7 @@ function buildHtml() {
       padding-bottom: 2.5px;
       margin-bottom: 5px;
       font-family: 'Inter', sans-serif;
-      font-size: 7.2pt;
+      font-size: 7.6pt;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.07em;
@@ -309,7 +309,7 @@ function buildHtml() {
       justify-content: space-between;
       align-items: center;
       font-family: 'Inter', sans-serif;
-      font-size: 7.2pt;
+      font-size: 7.6pt;
       color: #64748b;
       flex-shrink: 0;
     }
@@ -320,7 +320,7 @@ function buildHtml() {
       padding: 1.5px 8px;
       border-radius: 3px;
       font-weight: 800;
-      font-size: 7.2pt;
+      font-size: 7.6pt;
     }
 
     /* PAGE 1: FRONT COVER */
@@ -380,7 +380,7 @@ function buildHtml() {
       background: #f59e0b;
       color: #0f172a;
       font-family: 'Inter', sans-serif;
-      font-size: 7.4pt;
+      font-size: 7.6pt;
       font-weight: 900;
       letter-spacing: 0.08em;
       text-transform: uppercase;
@@ -398,7 +398,7 @@ function buildHtml() {
     }
     .cover-hero-wrap {
       width: 100%;
-      height: 62mm;
+      height: 59mm;
       border: 1.5px solid #0f172a;
       border-radius: 4px;
       overflow: hidden;
@@ -414,8 +414,8 @@ function buildHtml() {
     }
     .cover-hero-caption {
       font-family: 'Inter', sans-serif;
-      font-size: 7.1pt;
-      line-height: 1.25;
+      font-size: 7.6pt;
+      line-height: 1.24;
       color: #475569;
       font-style: italic;
       text-align: center;
@@ -437,7 +437,7 @@ function buildHtml() {
       padding-bottom: 2px;
       margin-bottom: 4px;
       font-family: 'Inter', sans-serif;
-      font-size: 7.4pt;
+      font-size: 7.6pt;
       font-weight: 800;
       letter-spacing: 0.08em;
       text-transform: uppercase;
@@ -463,7 +463,7 @@ function buildHtml() {
       color: #ffffff;
       padding: 4px 9px;
       font-family: 'Inter', sans-serif;
-      font-size: 7.3pt;
+      font-size: 7.6pt;
       font-weight: 800;
       letter-spacing: 0.08em;
       text-transform: uppercase;
@@ -474,7 +474,7 @@ function buildHtml() {
       width: 100%;
       border-collapse: collapse;
       font-family: 'Inter', sans-serif;
-      font-size: 7.4pt;
+      font-size: 7.6pt;
       background: #ffffff;
       flex: 1;
     }
@@ -483,12 +483,12 @@ function buildHtml() {
     }
     .cover-directory-table tr:last-child { border-bottom: none; }
     .cover-directory-table td {
-      padding: 3.2px 7px;
+      padding: 3px 7px;
       vertical-align: middle;
     }
     .col-num { width: 56px; font-weight: 800; color: #1e3a8a; white-space: nowrap; }
     .col-title { font-weight: 700; color: #0f172a; width: 39%; line-height: 1.18; }
-    .col-eq { font-family: 'Lora', Georgia, serif; font-style: italic; color: #475569; font-size: 7.3pt; line-height: 1.18; }
+    .col-eq { font-family: 'Lora', Georgia, serif; font-style: italic; color: #475569; font-size: 7.5pt; line-height: 1.18; }
     .col-page { width: 48px; text-align: right; font-weight: 800; color: #1e3a8a; white-space: nowrap; }
 
     /* PAGE 2: LEARNING JOURNEY */
@@ -970,7 +970,7 @@ function buildHtml() {
     }
     .gallery-plate-img {
       width: 100%;
-      height: 50mm;
+      height: 48mm;
       object-fit: cover;
       background: #0f172a;
       border: 1px solid #cbd5e1;
@@ -979,9 +979,9 @@ function buildHtml() {
     }
     .map-plate-cap {
       font-family: 'Inter', sans-serif;
-      font-size: 7.1pt;
+      font-size: 7.6pt;
       color: #1e293b;
-      line-height: 1.25;
+      line-height: 1.24;
       margin-top: 3.5px;
       text-align: left;
     }
@@ -1022,8 +1022,8 @@ function buildHtml() {
       margin: 0;
       padding-left: 14px;
       font-family: 'Inter', sans-serif;
-      font-size: 7.3pt;
-      line-height: 1.34;
+      font-size: 7.6pt;
+      line-height: 1.32;
       color: #1e293b;
     }
     .theme-bullets li { margin-bottom: 2px; }
@@ -1031,7 +1031,7 @@ function buildHtml() {
     .theme-meta {
       margin-top: auto;
       font-family: 'Inter', sans-serif;
-      font-size: 7pt;
+      font-size: 7.55pt;
       font-weight: 700;
       color: #1e3a8a;
       background: #eff6ff;

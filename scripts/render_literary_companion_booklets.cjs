@@ -2633,7 +2633,8 @@ function buildClientAutoFitAndSchoolScript() {
                 dirTts[dt].style.fontSize = (baseTt + t * 1.4).toFixed(2) + 'pt';
               }
               for (var sc = 0; sc < stepCards.length; sc++) {
-                stepCards[sc].style.fontSize = (7.1 + t * 1.0).toFixed(2) + 'pt';
+                var scBase = document.body.getAttribute('data-unit') === 'ks2_ww2' ? 7.55 : 7.1;
+                stepCards[sc].style.fontSize = (scBase + t * 1.0).toFixed(2) + 'pt';
                 stepCards[sc].style.padding = (4.0 + t * 3.5).toFixed(1) + 'px 7px';
               }
 
@@ -2666,7 +2667,8 @@ function buildClientAutoFitAndSchoolScript() {
                 dirTts[dt2].style.fontSize = (bBaseTt + bt * 1.4).toFixed(2) + 'pt';
               }
               for (var sc2 = 0; sc2 < stepCards.length; sc2++) {
-                stepCards[sc2].style.fontSize = (7.1 + bt * 1.0).toFixed(2) + 'pt';
+                var scBase2 = document.body.getAttribute('data-unit') === 'ks2_ww2' ? 7.55 : 7.1;
+                stepCards[sc2].style.fontSize = (scBase2 + bt * 1.0).toFixed(2) + 'pt';
                 stepCards[sc2].style.padding = (4.0 + bt * 3.5).toFixed(1) + 'px 7px';
               }
             }
@@ -2788,52 +2790,53 @@ function buildClientAutoFitAndSchoolScript() {
               '.passport-11-grid, .ifc-voices-list, .ifc-vocab-grid, .quiz-grid-2col, .quiz-stack-1col, .guide-grid-2col'
             );
 
+            var isWw2Guide = document.body.getAttribute('data-unit') === 'ks2_ww2' && kind === 'guide';
             var bestG = null;
             for (var gStep = 0; gStep <= 32; gStep++) {
               var w = gStep / 32;
-              var stemPt = 6.9 + w * 2.6;
-              var optPt = 6.6 + w * 2.2;
-              var cPad = 3.8 + w * 8.2;
-              var gGap = 4.0 + w * 7.5;
+              var stemPt = isWw2Guide ? (7.55 + w * 1.65) : (6.9 + w * 2.6);
+              var optPt = isWw2Guide ? (7.55 + w * 1.15) : (6.6 + w * 2.2);
+              var cPad = isWw2Guide ? (1.8 + w * 5.0) : (3.8 + w * 8.2);
+              var gGap = isWw2Guide ? (2.0 + w * 4.5) : (4.0 + w * 7.5);
 
-              gMain.style.gap = (4.5 + w * 6.0).toFixed(1) + 'px';
+              gMain.style.gap = (isWw2Guide ? (2.0 + w * 4.5) : (4.5 + w * 6.0)).toFixed(1) + 'px';
               for (var gr = 0; gr < grids.length; gr++) {
-                grids[gr].style.gap = gGap.toFixed(1) + 'px 8.5px';
+                grids[gr].style.gap = gGap.toFixed(1) + 'px 7.5px';
               }
               for (var c = 0; c < cards.length; c++) {
-                cards[c].style.padding = cPad.toFixed(1) + 'px 8.5px';
+                cards[c].style.padding = cPad.toFixed(1) + 'px 7.5px';
               }
               for (var sm = 0; sm < stems.length; sm++) {
                 stems[sm].style.fontSize = stemPt.toFixed(2) + 'pt';
-                stems[sm].style.lineHeight = (1.20 + w * 0.18).toFixed(2);
+                stems[sm].style.lineHeight = (isWw2Guide ? (1.12 + w * 0.16) : (1.20 + w * 0.18)).toFixed(2);
               }
               for (var op = 0; op < opts.length; op++) {
                 opts[op].style.fontSize = optPt.toFixed(2) + 'pt';
-                opts[op].style.lineHeight = (1.18 + w * 0.16).toFixed(2);
+                opts[op].style.lineHeight = (isWw2Guide ? (1.12 + w * 0.14) : (1.18 + w * 0.16)).toFixed(2);
               }
 
               var gClr = ftr.getBoundingClientRect().top - gMain.lastElementChild.getBoundingClientRect().bottom;
-              if (page.scrollHeight <= page.clientHeight + 1 && gClr >= 10) {
+              if (page.scrollHeight <= page.clientHeight + 1 && gClr >= (isWw2Guide ? 4 : 10)) {
                 bestG = gStep;
               }
             }
 
             var fStep = bestG !== null ? bestG : 0;
             var fw = fStep / 32;
-            gMain.style.gap = (4.5 + fw * 6.0).toFixed(1) + 'px';
+            gMain.style.gap = (isWw2Guide ? (2.0 + fw * 4.5) : (4.5 + fw * 6.0)).toFixed(1) + 'px';
             for (var gr2 = 0; gr2 < grids.length; gr2++) {
-              grids[gr2].style.gap = (4.0 + fw * 7.5).toFixed(1) + 'px 8.5px';
+              grids[gr2].style.gap = (isWw2Guide ? (2.0 + fw * 4.5) : (4.0 + fw * 7.5)).toFixed(1) + 'px 7.5px';
             }
             for (var c2 = 0; c2 < cards.length; c2++) {
-              cards[c2].style.padding = (3.8 + fw * 8.2).toFixed(1) + 'px 8.5px';
+              cards[c2].style.padding = (isWw2Guide ? (1.8 + fw * 5.0) : (3.8 + fw * 8.2)).toFixed(1) + 'px 7.5px';
             }
             for (var sm2 = 0; sm2 < stems.length; sm2++) {
-              stems[sm2].style.fontSize = (6.9 + fw * 2.6).toFixed(2) + 'pt';
-              stems[sm2].style.lineHeight = (1.20 + fw * 0.18).toFixed(2);
+              stems[sm2].style.fontSize = (isWw2Guide ? (7.55 + fw * 1.65) : (6.9 + fw * 2.6)).toFixed(2) + 'pt';
+              stems[sm2].style.lineHeight = (isWw2Guide ? (1.12 + fw * 0.16) : (1.20 + fw * 0.18)).toFixed(2);
             }
             for (var op2 = 0; op2 < opts.length; op2++) {
-              opts[op2].style.fontSize = (6.6 + fw * 2.2).toFixed(2) + 'pt';
-              opts[op2].style.lineHeight = (1.18 + fw * 0.16).toFixed(2);
+              opts[op2].style.fontSize = (isWw2Guide ? (7.55 + fw * 1.15) : (6.6 + fw * 2.2)).toFixed(2) + 'pt';
+              opts[op2].style.lineHeight = (isWw2Guide ? (1.12 + fw * 0.14) : (1.18 + fw * 0.16)).toFixed(2);
             }
             gMain.style.flex = '1 1 auto';
           }
@@ -3003,6 +3006,96 @@ async function buildUnitAnthologyHtml(unitId) {
     throw new Error(`Unsupported lesson count ${n} for unit ${unitId}`);
   }
 
+  const ww2CoverOverrideCss =
+    unitId === 'ks2_ww2'
+      ? `
+    /* Scoped ks2_ww2 Cover & Back-Cover Legibility Gate (>= 7.5pt) */
+    section[data-page="1"] .cover-top-bar,
+    section[data-page="1"] .cover-kicker,
+    section[data-page="1"] .cover-stat-chip,
+    section[data-page="1"] .cover-art-cap,
+    section[data-page="1"] .howto-ribbon-hdr,
+    section[data-page="1"] .howto-ribbon-kicker,
+    section[data-page="1"] .howto-ribbon-sub,
+    section[data-page="1"] .howto-step-card,
+    section[data-page="1"] .howto-step-num,
+    section[data-page="1"] .dir-banner,
+    section[data-page="1"] .dir-banner-sub,
+    section[data-page="1"] .code-pill,
+    section[data-page="1"] .voice-chip,
+    section[data-page="1"] .dir-2col-meta,
+    section[data-page="1"] .ftr,
+    section[data-page="1"] .pg-pill,
+    section[data-page="16"] .subpage-num small,
+    section[data-page="16"] .subpage-kicker,
+    section[data-page="16"] .guide-tip-banner,
+    section[data-page="16"] .guide-story-title span,
+    section[data-page="16"] .ans-key-hdr,
+    section[data-page="16"] .ans-key-grid-2col,
+    section[data-page="16"] .ftr,
+    section[data-page="16"] .pg-pill {
+      font-size: max(7.55pt, 1em);
+    }
+    section[data-page="1"] .cover-top-bar,
+    section[data-page="1"] .cover-opt-badge,
+    section[data-page="1"] .cover-kicker,
+    section[data-page="1"] .cover-stat-chip,
+    section[data-page="1"] .cover-art-cap,
+    section[data-page="1"] .howto-ribbon-hdr,
+    section[data-page="1"] .howto-ribbon-kicker,
+    section[data-page="1"] .howto-ribbon-sub,
+    section[data-page="1"] .howto-step-num,
+    section[data-page="1"] .dir-banner,
+    section[data-page="1"] .dir-banner-sub,
+    section[data-page="1"] .code-pill,
+    section[data-page="1"] .voice-chip,
+    section[data-page="1"] .dir-2col-meta,
+    section[data-page="1"] .ftr,
+    section[data-page="1"] .pg-pill,
+    section[data-page="16"] .subpage-num small,
+    section[data-page="16"] .subpage-kicker,
+    section[data-page="16"] .guide-story-title span,
+    section[data-page="16"] .ans-key-hdr,
+    section[data-page="16"] .ftr,
+    section[data-page="16"] .pg-pill {
+      font-size: 7.55pt !important;
+    }
+    section[data-page="1"] .dir-2col-item {
+      padding-top: 3.6px !important;
+      padding-bottom: 3.6px !important;
+    }
+    section[data-page="16"] .subpage-hdr {
+      margin-bottom: 3px !important;
+    }
+    section[data-page="16"] .subpage-tt h2 {
+      font-size: 12.6pt !important;
+    }
+    section[data-page="16"] .guide-tip-banner {
+      padding: 2.5px 8px !important;
+      font-size: 7.55pt !important;
+      line-height: 1.15 !important;
+    }
+    section[data-page="16"] .guide-story-title {
+      font-size: 7.8pt !important;
+      padding-bottom: 1px !important;
+      margin-bottom: 1.5px !important;
+    }
+    section[data-page="16"] .ans-key-box {
+      padding: 3.5px 7px !important;
+    }
+    section[data-page="16"] .ans-key-hdr {
+      padding-bottom: 1.5px !important;
+      margin-bottom: 2px !important;
+    }
+    section[data-page="16"] .ans-key-grid-2col {
+      gap: 1.5px 8px !important;
+    }
+    section[data-page="16"] .guide-qa {
+      margin-bottom: 1px !important;
+    }
+  `
+      : '';
+
   const html = `<!DOCTYPE html>
 <html lang="en-GB">
 <head>
@@ -3012,9 +3105,9 @@ async function buildUnitAnthologyHtml(unitId) {
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
-  <style>${buildSharedCss(cfg)}</style>
+  <style>${buildSharedCss(cfg)}${ww2CoverOverrideCss}</style>
 </head>
-<body>
+<body data-unit="${unitId}">
   <div class="screen-toolbar">
     <div>
       <strong style="font-size:9.2pt;">${escapeHtml(cfg.cleanTitle)} • Literary Companion Anthology</strong>
