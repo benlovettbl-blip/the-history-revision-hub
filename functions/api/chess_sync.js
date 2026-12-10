@@ -15,9 +15,8 @@ import { CALLSIGN_AUDIO_FACTS } from './_callsign_facts_compact.js';
 
 const memoryFallbackMap = new Map();
 const SALT_PREFIX = 'hrh_staff_v1:';
-const DEFAULT_STAFF_DIGESTS = [
-  'cea62bd46e50344eeec9cca02019041921107f17ed1d4f269c5d50cd247d93c8',
-];
+// Zero hardcoded fallback passkey hashes — staff auth requires Cloudflare encrypted secret (STAFF_PASSKEY).
+const DEFAULT_STAFF_DIGESTS = [];
 
 const MASTER_CALLSIGN_POOL = [
   "The RAMC Field Medic",
@@ -590,17 +589,28 @@ async function computeDigest(rawKey) {
 }
 
 async function getAllowedDigestsFromEnv(env) {
-  const envPasskey = (env && (env.CHESS_TEACHER_PASSKEY || env.STAFF_PASSKEY)) || '';
-  if (String(envPasskey).trim()) {
-    const parts = String(envPasskey)
+  const digests = new Set(DEFAULT_STAFF_DIGESTS);
+  const rawSources = [
+    env?.STAFF_PASSKEY,
+    env?.CHESS_TEACHER_PASSKEY,
+    env?.MASTER_ADMIN_DIGESTS,
+    env?.STAFF_PASSKEY_HASHES,
+  ];
+  for (const src of rawSources) {
+    if (!src || !String(src).trim()) continue;
+    const parts = String(src)
       .split(',')
       .map((k) => k.trim())
       .filter(Boolean);
-    return Promise.all(
-      parts.map((k) => (/^[a-f0-9]{64}$/i.test(k) ? k.toLowerCase() : computeDigest(k))),
-    );
+    for (const part of parts) {
+      if (/^[a-f0-9]{64}$/i.test(part)) {
+        digests.add(part.toLowerCase());
+      } else {
+        digests.add(await computeDigest(part));
+      }
+    }
   }
-  return DEFAULT_STAFF_DIGESTS;
+  return Array.from(digests);
 }
 
 async function isAuthorizedHeader(rawHeader, env) {

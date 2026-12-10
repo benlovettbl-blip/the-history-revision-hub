@@ -7,11 +7,9 @@ const SALT_PREFIX = 'hrh_staff_v1:';
 const LEGACY_DIGEST_STORAGE_KEY = 'history_staff_auth_digest';
 const SESSION_PASSKEY_KEY = 'hh_staff_session_passkey';
 
-// Salted SHA-256 digests used ONLY for local/offline UI verification.
-// Server APIs strictly reject `digest:` tokens and require the real secret passkey over HTTPS.
-const DEFAULT_STAFF_DIGESTS = [
-  'cea62bd46e50344eeec9cca02019041921107f17ed1d4f269c5d50cd247d93c8',
-];
+// Zero hardcoded staff passkey hashes in public client bundles.
+// Production verification runs strictly server-side against Cloudflare encrypted secrets (STAFF_PASSKEY).
+const DEFAULT_STAFF_DIGESTS = [];
 
 const K = [
   0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5,

@@ -76,9 +76,8 @@ const VALID_PROPOSALS = new Set([
 ]);
 
 const STAFF_SALT_PREFIX = 'hrh_staff_v1:';
-const DEFAULT_MASTER_ADMIN_DIGESTS = [
-  'cea62bd46e50344eeec9cca02019041921107f17ed1d4f269c5d50cd247d93c8',
-];
+// Zero hardcoded fallback passkey hashes — staff auth requires Cloudflare encrypted secret (STAFF_PASSKEY).
+const DEFAULT_MASTER_ADMIN_DIGESTS = [];
 
 const CASE_ID_REGEX = /^[a-zA-Z0-9_.:-]{0,120}$/;
 const MAX_BODY_BYTES = 2048;
@@ -115,20 +114,25 @@ async function sha256Hex(text) {
 
 async function getAllowedStaffDigests(env) {
   const set = new Set(DEFAULT_MASTER_ADMIN_DIGESTS);
-  const envStrings = [env?.MASTER_ADMIN_DIGESTS, env?.STAFF_PASSKEY_HASHES];
+  const envStrings = [
+    env?.STAFF_PASSKEY,
+    env?.CHESS_TEACHER_PASSKEY,
+    env?.MASTER_ADMIN_DIGESTS,
+    env?.STAFF_PASSKEY_HASHES,
+  ];
   for (const raw of envStrings) {
     if (raw && String(raw).trim()) {
       for (const item of String(raw).split(',')) {
-        const clean = item.trim().toLowerCase();
-        if (/^[a-f0-9]{64}$/.test(clean)) set.add(clean);
+        const clean = item.trim();
+        if (!clean) continue;
+        if (/^[a-f0-9]{64}$/i.test(clean)) {
+          set.add(clean.toLowerCase());
+        } else {
+          const hashed = await sha256Hex(STAFF_SALT_PREFIX + clean.toLowerCase());
+          if (hashed) set.add(hashed);
+        }
       }
     }
-  }
-  if (env?.CHESS_TEACHER_PASSKEY && String(env.CHESS_TEACHER_PASSKEY).trim()) {
-    const teacherDigest = await sha256Hex(
-      STAFF_SALT_PREFIX + String(env.CHESS_TEACHER_PASSKEY).trim().toLowerCase(),
-    );
-    if (teacherDigest) set.add(teacherDigest);
   }
   return set;
 }

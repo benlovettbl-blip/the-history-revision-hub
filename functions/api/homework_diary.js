@@ -15,9 +15,8 @@ const STAFF_SALT_PREFIX = 'hrh_staff_v1:';
 const SCHOOL_CFG_PREFIX = 'school_cfg:v1:';
 const DIARY_KEY_PREFIX = 'hw_diary:v1:';
 
-const DEFAULT_MASTER_ADMIN_DIGESTS = [
-  'cea62bd46e50344eeec9cca02019041921107f17ed1d4f269c5d50cd247d93c8',
-];
+// Zero hardcoded fallback passkey hashes — staff auth requires Cloudflare encrypted secret (STAFF_PASSKEY).
+const DEFAULT_MASTER_ADMIN_DIGESTS = [];
 
 const RESERVED_HOST_PREFIXES = new Set([
   'www',
@@ -132,14 +131,25 @@ async function computeStaffDigest(rawKey) {
   return sha256Hex(STAFF_SALT_PREFIX + norm);
 }
 
-function getMasterAdminDigests(env) {
+async function getMasterAdminDigests(env) {
   const set = new Set(DEFAULT_MASTER_ADMIN_DIGESTS);
-  const envStrings = [env?.MASTER_ADMIN_DIGESTS, env?.STAFF_PASSKEY_HASHES];
+  const envStrings = [
+    env?.STAFF_PASSKEY,
+    env?.CHESS_TEACHER_PASSKEY,
+    env?.MASTER_ADMIN_DIGESTS,
+    env?.STAFF_PASSKEY_HASHES,
+  ];
   for (const raw of envStrings) {
     if (raw && String(raw).trim()) {
       for (const item of String(raw).split(',')) {
-        const clean = item.trim().toLowerCase();
-        if (/^[a-f0-9]{64}$/.test(clean)) set.add(clean);
+        const clean = item.trim();
+        if (!clean) continue;
+        if (/^[a-f0-9]{64}$/i.test(clean)) {
+          set.add(clean.toLowerCase());
+        } else {
+          const hashed = await computeStaffDigest(clean);
+          if (hashed) set.add(hashed);
+        }
       }
     }
   }
@@ -154,7 +164,7 @@ async function verifyStaffRequest(request, kv, slug, env) {
   const digest = await computeStaffDigest(authHeader);
   if (!digest) return { ok: false, digest: '' };
 
-  if (getMasterAdminDigests(env).has(digest)) {
+  if ((await getMasterAdminDigests(env)).has(digest)) {
     return { ok: true, role: 'super_admin', digest };
   }
 
