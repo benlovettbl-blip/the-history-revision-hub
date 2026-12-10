@@ -277,7 +277,7 @@ const enquiryConfigs = [
         bullets: [
           'Indian Troops Save Flanders',
           'Freezing Mud & Thin Khaki',
-          'First Asian Soldier Wins VC',
+          'Khudadad Khan VC',
         ],
         focusClue:
           'How did Indian infantry and cavalry prevent a catastrophic British collapse in the freezing mud of Flanders in 1914?',
@@ -308,7 +308,7 @@ const enquiryConfigs = [
         paraRef: '[3.5]',
         questionHeading:
           'Why were non-white colonial soldiers denied equal pensions, medals, and remembrance?',
-        bullets: ['No Marked African Graves', 'Buried in Anonymous Pits', 'Victory Parade Erasure'],
+        bullets: ['100,000+ African Porters Died', 'Unmarked Colonial Graves', '1919 Parade Exclusion'],
         focusClue:
           'Why did the Imperial War Graves Commission deliberately refuse individual marked headstones for black African and Asian troops?',
       },

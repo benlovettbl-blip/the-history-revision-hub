@@ -7038,7 +7038,7 @@
             },
             {
               "term": "DEFCON",
-              "clue": "With US nuclear forces placed at DEFCON 2 maximum alert, global catastrophe was narrowly averted when Soviet submarine officer Vasily Arkhipov blocks a nuclear torpedo launch."
+              "clue": "With US nuclear forces placed at DEFCON 2 maximum alert, global catastrophe was narrowly averted when Soviet submarine officer Vasili Arkhipov blocks a nuclear torpedo launch."
             }
           ],
           "model_sentence": "When Soviet missile bases were discovered in Cuba in 1962, President <strong>Vasili Arkhipov</strong> enforced a naval quarantine, prompting Soviet Premier <strong>Robert Kennedy & Ambassador Anatoly Dobrynin</strong> to withdraw the warheads in exchange for US concessions regarding <strong>DEFCON</strong>.",
@@ -10500,11 +10500,11 @@
             },
             {
               "term": "Glasnost",
-              "clue": "Gorbachev introduced two revolutionary reform policies: Glasnost (openness), which permitted free public debate, freedom of the press, and open historical examination of Stalinist crimes."
+              "clue": "Gorbachev’s policy of political 'openness' permitting freer public debate, reduced censorship, and criticism of Communist Party corruption."
             },
             {
               "term": "Perestroika",
-              "clue": "Gorbachev introduced two revolutionary reform policies: Glasnost (openness), which permitted free public debate, freedom of the press, and open historical examination of Stalinist crimes."
+              "clue": "Gorbachev’s economic 'restructuring' programme introducing limited private enterprise and decentralising central planning to revive the stagnating Soviet economy."
             }
           ],
           "model_sentence": "<strong>Mikhail Gorbachev</strong> initiated <strong>Glasnost</strong> free speech and <strong>Perestroika</strong> economic reform, negotiating the historic 1987 INF Treaty nuclear cuts that eliminated an entire class of missiles.",
@@ -12195,11 +12195,11 @@
           "words": [
             {
               "term": "Central Intelligence Agency (CIA)",
-              "clue": "Intelligence agencies like the American Central Intelligence Agency (CIA) and the Soviet KGB operated worldwide networks of spies, double agents, and codebreakers."
+              "clue": "The primary US foreign intelligence agency that conducted espionage, propaganda, and covert operations to counter Soviet influence worldwide."
             },
             {
               "term": "KGB",
-              "clue": "Intelligence agencies like the American Central Intelligence Agency (CIA) and the Soviet KGB operated worldwide networks of spies, double agents, and codebreakers."
+              "clue": "The Soviet Union’s main security and intelligence agency responsible for foreign espionage, covert influence operations, and internal political surveillance."
             },
             {
               "term": "Stasi",
