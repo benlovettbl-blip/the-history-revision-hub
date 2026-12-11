@@ -211,15 +211,15 @@ function renderCoverPage(configs) {
       const cleanTitle = String(cfg.title || '').replace(/^Enquiry\s*\d+\s*:\s*/i, '').trim();
       return `
       <tr style="border-bottom: 0.9px solid #cbd5e1;">
-        <td class="spec-chk-item" style="padding: 3px 8px; border-right: 1px solid #cbd5e1;">
-          <div style="font-size: 8.95pt; font-weight: 900; color: #0f284e; line-height: 1.14;">
+        <td class="spec-chk-item" style="padding: 3.5px 8px; border-right: 1px solid #cbd5e1;">
+          <div style="font-size: 10.6pt; font-weight: 900; color: #0f284e; line-height: 1.15;">
             Enquiry ${cfg.lessonNum}: ${esc(cleanTitle)}
           </div>
-          <div style="font-size: 7.75pt; font-weight: 600; color: #334155; line-height: 1.14; margin-top: 0.5px;">
+          <div style="font-size: 8.95pt; font-weight: 600; color: #334155; line-height: 1.16; margin-top: 1px;">
             ${esc(cfg.enquiryQuestion)}
           </div>
         </td>
-        <td style="text-align: center; font-size: 8.2pt; font-weight: 800; color: #0f284e; border-right: 1px solid #cbd5e1; white-space: nowrap; padding: 2px 6px;">pp. ${cfg.basePage}–${endP}</td>
+        <td style="text-align: center; font-size: 8.6pt; font-weight: 800; color: #0f284e; border-right: 1px solid #cbd5e1; white-space: nowrap; padding: 2px 6px;">pp. ${cfg.basePage}–${endP}</td>
         <td style="text-align: center; border-right: 1px solid #cbd5e1;"><div style="width: 13px; height: 13px; border: 1.4px solid #0f284e; border-radius: 2px; margin: 0 auto;"></div></td>
         <td style="text-align: center;"><div style="width: 13px; height: 13px; border: 1.4px solid #0f284e; border-radius: 2px; margin: 0 auto;"></div></td>
       </tr>`;
@@ -227,12 +227,12 @@ function renderCoverPage(configs) {
     .join('');
 
   return `
-  <!-- PAGE 1: SOLEMN FULL-COLOUR ARCHIVAL DIPTYCH COVER -->
-  <div class="page page-container recto-page" id="page-1" style="padding: 5.5mm 6mm 5.5mm 9mm; background: #ffffff;">
-    <div class="page-body-full" style="gap: 3.5px;">
+  <!-- PAGE 1: FULL-COLOUR ARCHIVAL DIPTYCH COVER -->
+  <div class="page page-container recto-page" id="page-1" style="padding: 5mm 6mm 5mm 9mm; background: #ffffff;">
+    <div class="page-body-full" style="gap: 3px;">
 
       <!-- Neutral Department Masthead -->
-      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f284e; padding-bottom: 2.5px; flex-shrink: 0;">
+      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f284e; padding-bottom: 2px; flex-shrink: 0;">
         <div data-department-name="The History Department" style="font-size: 9pt; font-weight: 900; color: #0f284e; text-transform: uppercase; letter-spacing: 0.5px;">
           <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
         </div>
@@ -242,7 +242,7 @@ function renderCoverPage(configs) {
       </div>
 
       <!-- Pupil Identity Strip (No Target Grade on Cover) -->
-      <div style="border: 1.3px solid #0f284e; border-radius: 3px; padding: 3.5px 10px; background: #f8fafc; display: grid; grid-template-columns: 2fr 1fr 1.1fr; gap: 12px; align-items: center; flex-shrink: 0; font-size: 8pt;">
+      <div style="border: 1.3px solid #0f284e; border-radius: 3px; padding: 3px 10px; background: #f8fafc; display: grid; grid-template-columns: 2fr 1fr 1.1fr; gap: 12px; align-items: center; flex-shrink: 0; font-size: 8pt;">
         <div style="display: flex; align-items: baseline;">
           <strong style="color: #0f284e; text-transform: uppercase; margin-right: 6px;">Pupil Name:</strong>
           <div style="flex: 1; border-bottom: 1.2px solid #0f284e; height: 11px;"></div>
@@ -257,55 +257,57 @@ function renderCoverPage(configs) {
         </div>
       </div>
 
-      <!-- Calm Monumental Title Block -->
+      <!-- Calm Monumental Title Block (Hebrew Larger Than English) -->
       <div style="text-align: center; flex-shrink: 0; padding: 1px 0;">
-        <div style="display: inline-block; background: #0f284e; color: #ffffff; font-size: 7.6pt; font-weight: 800; padding: 1.5px 10px; border-radius: 3px; text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 1.5px;">
-          Solemn Witness Pupil Enquiry Workbook &bull; 1933–1948
+        <div style="display: inline-block; background: #0f284e; color: #ffffff; font-size: 7.6pt; font-weight: 800; padding: 1.5px 10px; border-radius: 3px; text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 1px;">
+          Year 9 Pupil Enquiry Workbook &bull; 1933–1948
         </div>
-        <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 21pt; line-height: 1.05; color: #0f284e; margin: 1px 0; font-weight: 900; letter-spacing: 0.6px;">
-          THE SHOAH <span style="font-family: 'Times New Roman', serif; font-size: 14pt; color: #7f1d1d; font-weight: 700; vertical-align: middle;">&bull; הַשּׁוֹאָה</span>
+        <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 20pt; line-height: 1.04; color: #0f284e; margin: 1px 0; font-weight: 900; letter-spacing: 0.6px; display: flex; justify-content: center; align-items: baseline; gap: 10px;">
+          <span dir="rtl" lang="he" style="font-family: 'Times New Roman', serif; font-size: 26pt; color: #7f1d1d; font-weight: 700; line-height: 1;">הַשּׁוֹאָה</span>
+          <span style="font-size: 16pt; color: #64748b; font-weight: 400;">&bull;</span>
+          <span>THE SHOAH</span>
         </h1>
-        <div style="font-family: 'Lora', Georgia, serif; font-size: 8.8pt; font-style: italic; font-weight: 600; color: #334155;">
+        <div style="font-family: 'Lora', Georgia, serif; font-size: 8.6pt; font-style: italic; font-weight: 600; color: #334155;">
           Pre-War Jewish Life, Persecution, Resistance, Moral Choice &amp; the Duty of Memory
         </div>
       </div>
 
-      <!-- Solemn Archival Diptych + Lora Overview + Safely In Note -->
+      <!-- Archival Diptych + Lora Overview + Safely In Note -->
       <div style="border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; background: #ffffff; flex-shrink: 0;">
-        <div style="display: grid; grid-template-columns: 70mm 1fr; height: 84mm;">
+        <div style="display: grid; grid-template-columns: 68mm 1fr; height: 78mm;">
           <!-- Left Diptych: Pre-War Family Life + Spiritual Resistance -->
-          <div style="border-right: 1.4px solid #0f284e; padding: 3px 5px; background: #f8fafc; display: flex; flex-direction: column; justify-content: space-between; gap: 2px;">
+          <div style="border-right: 1.4px solid #0f284e; padding: 2.5px 4.5px; background: #f8fafc; display: flex; flex-direction: column; justify-content: space-between; gap: 2px;">
             <div style="display: flex; flex-direction: column; align-items: center;">
               <div style="width: 100%; background: #0f284e; color: #ffffff; font-size: 7.5pt; font-weight: 800; padding: 1px 4px; text-align: center; text-transform: uppercase;">1. Pre-War Life: Kracowski Family (1935)</div>
-              <img src="${kracowskiBase64}" alt="Three Generations of the Kracowski Family in Białystok, Poland (September 1935)" class="archival-image" style="width: 100%; height: 31.5mm; object-fit: contain; display: block; margin-top: 2px; border: 1px solid #0f284e; background: #ffffff;">
+              <img src="${kracowskiBase64}" alt="Three Generations of the Kracowski Family in Białystok, Poland (September 1935)" class="archival-image" style="width: 100%; height: 29mm; object-fit: contain; display: block; margin-top: 1.5px; border: 1px solid #0f284e; background: #ffffff;">
             </div>
             <div style="display: flex; flex-direction: column; align-items: center;">
               <div style="width: 100%; background: #7f1d1d; color: #ffffff; font-size: 7.5pt; font-weight: 800; padding: 1px 4px; text-align: center; text-transform: uppercase;">2. Witness: Oyneg Shabes Milk Cans (1942)</div>
-              <img src="${milkCanBase64}" alt="Buried metal milk cans and tin boxes of Emanuel Ringelblum’s Oyneg Shabes archive in Warsaw (1942)" class="archival-image" style="width: 100%; height: 31.5mm; object-fit: contain; display: block; margin-top: 2px; border: 1px solid #7f1d1d; background: #ffffff;">
+              <img src="${milkCanBase64}" alt="Buried metal milk cans and tin boxes of Emanuel Ringelblum’s Oyneg Shabes archive in Warsaw (1942)" class="archival-image" style="width: 100%; height: 29mm; object-fit: contain; display: block; margin-top: 1.5px; border: 1px solid #7f1d1d; background: #ffffff;">
             </div>
           </div>
 
           <!-- Right Panel: Lora Blurb + Big Question + Safely In Orientation -->
-          <div data-cover-hero-right style="padding: 5px 10px; display: flex; flex-direction: column; justify-content: space-between; height: 100%; min-height: 0; overflow: hidden;">
+          <div data-cover-hero-right style="padding: 4.5px 9px; display: flex; flex-direction: column; justify-content: space-between; height: 100%; min-height: 0; overflow: hidden;">
             <div data-cover-blurb-box style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: flex-start; overflow: hidden;">
-              <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0; padding-bottom: 2px; margin-bottom: 3px; flex-shrink: 0;">
+              <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0; padding-bottom: 1.5px; margin-bottom: 2.5px; flex-shrink: 0;">
                 <span style="font-size: 7.6pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">Historical Overview</span>
                 <span style="font-size: 7.6pt; font-weight: 800; color: #0f284e; background: #f1f5f9; padding: 1px 6px;">1933–1948</span>
               </div>
-              <p class="cover-blurb-p" style="font-family: 'Lora', Georgia, serif; font-size: 10.1pt; line-height: 1.40; color: #1e293b; margin: 0 0 4.5px 0;">
+              <p class="cover-blurb-p" style="font-family: 'Lora', Georgia, serif; font-size: 9.7pt; line-height: 1.36; color: #1e293b; margin: 0 0 3.5px 0;">
                 Before 1939, roughly 9.5 million Jewish people lived across Europe in vibrant, diverse communities—from Yiddish centres in Poland and the Soviet Union to integrated German-Jewish WWI veterans and Ladino-speaking port cities in Greece.
               </p>
-              <p class="cover-blurb-p" style="font-family: 'Lora', Georgia, serif; font-size: 10.1pt; line-height: 1.40; color: #1e293b; margin: 0 0 4.5px 0;">
-                Across seven solemn enquiries and the Six Lives centrefold, trace step by step how legal exclusion in Germany radicalised after 1939 and 1941 into continental mass murder.
+              <p class="cover-blurb-p" style="font-family: 'Lora', Georgia, serif; font-size: 9.7pt; line-height: 1.36; color: #1e293b; margin: 0 0 3.5px 0;">
+                Across seven enquiries and the Six Lives centrefold, trace step by step how legal exclusion in Germany radicalised after 1939 and 1941 into continental mass murder.
               </p>
-              <p class="cover-blurb-p" style="font-family: 'Lora', Georgia, serif; font-size: 10.1pt; line-height: 1.40; color: #1e293b; margin: 0;">
-                Throughout this workbook, encounter eyewitness testimonies of spiritual and armed resistance, human complicity, rescue, and difficult post-war rebuilding.
+              <p class="cover-blurb-p" style="font-family: 'Lora', Georgia, serif; font-size: 9.7pt; line-height: 1.36; color: #1e293b; margin: 0;">
+                Encounter eyewitness testimonies of spiritual and armed resistance, human complicity, rescue, and difficult post-war rebuilding.
               </p>
             </div>
-            <div data-cover-key-question style="border-left: 3.5px solid #7f1d1d; background: #f8fafc; padding: 3.5px 7px; font-size: 7.8pt; line-height: 1.22; color: #0f172a; margin-top: 3px; flex-shrink: 0;">
+            <div data-cover-key-question style="border-left: 3.5px solid #7f1d1d; background: #f8fafc; padding: 3px 7px; font-size: 7.8pt; line-height: 1.2; color: #0f172a; margin-top: 2px; flex-shrink: 0;">
               <strong style="color: #7f1d1d; text-transform: uppercase;">Overarching Question:</strong> <em>How and why did the Holocaust happen, and what was lost?</em>
             </div>
-            <div style="border: 1px solid #cbd5e1; background: #ffffff; padding: 3px 7px; font-size: 7.55pt; line-height: 1.18; color: #334155; margin-top: 2.5px; flex-shrink: 0;">
+            <div style="border: 1px solid #cbd5e1; background: #ffffff; padding: 2.5px 7px; font-size: 7.55pt; line-height: 1.18; color: #334155; margin-top: 2px; flex-shrink: 0;">
               <strong style="color: #0f284e;">Approaching This History Together:</strong> No graphic horror photographs appear in this booklet. Every extract honours real human beings with dignity and calm historical care.
             </div>
           </div>
@@ -321,12 +323,12 @@ function renderCoverPage(configs) {
         <table data-cover-checklist-table style="width: 100%; height: 100%; border-collapse: collapse;">
           <thead>
             <tr style="background: #0f284e; color: #ffffff; border-bottom: 1.2px solid #0f284e;">
-              <th style="padding: 3.5px 8px; text-align: left; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">
+              <th style="padding: 3.5px 8px; text-align: left; font-size: 8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">
                 7 Historical Enquiries (Cornell Notes + Primary Testimony + Writing) &bull; 1933–1948
               </th>
-              <th style="padding: 3.5px 6px; width: 64px; text-align: center; font-size: 7.6pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">Spread</th>
-              <th style="padding: 3.5px 4px; width: 44px; text-align: center; font-size: 7.6pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">Learnt</th>
-              <th style="padding: 3.5px 4px; width: 50px; text-align: center; font-size: 7.6pt; font-weight: 900; text-transform: uppercase;">Revised</th>
+              <th style="padding: 3.5px 6px; width: 66px; text-align: center; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">Spread</th>
+              <th style="padding: 3.5px 4px; width: 46px; text-align: center; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">Learnt</th>
+              <th style="padding: 3.5px 4px; width: 52px; text-align: center; font-size: 7.8pt; font-weight: 900; text-transform: uppercase;">Revised</th>
             </tr>
           </thead>
           <tbody>${dirRows}</tbody>
@@ -334,13 +336,13 @@ function renderCoverPage(configs) {
       </div>
 
       <!-- Running Cover Guide Strip -->
-      <div style="background: #f8fafc; border: 1.1px solid #0f284e; border-radius: 3px; padding: 2.5px 8px; font-size: 7.6pt; font-weight: 700; color: #0f284e; text-align: center; flex-shrink: 0;">
+      <div style="background: #f8fafc; border: 1.1px solid #0f284e; border-radius: 3px; padding: 2.5px 8px; font-size: 7.7pt; font-weight: 700; color: #0f284e; text-align: center; flex-shrink: 0;">
         <strong>Six Lives Centrefold:</strong> pp. 18–19 &bull;
-        <strong>1933 Europe Map, Four-Phase Spine &amp; Glossary:</strong> pp. 32–33 &bull;
-        <strong>Synthesis Notes:</strong> pp. 34–35
+        <strong>1933 Europe Map (p. 32) &amp; Chronology Spine (p. 33)</strong> &bull;
+        <strong>Glossary &amp; Synthesis Notes:</strong> pp. 34–35
       </div>
 
-      ${renderFooterStrip(1, 'The History Revision Hub • Key Stage 3 Solemn Witness Workbook (1933–1948)')}
+      ${renderFooterStrip(1, 'The History Revision Hub • Key Stage 3 Pupil Enquiry Workbook (1933–1948)')}
     </div>
   </div>`;
 }
@@ -382,28 +384,28 @@ function renderSolemnScaffoldHtml(r) {
     const ic = sd.ideologyContrast || {};
     return `
       <div style="border: 1.2px solid #000000; padding: 4px 6px; background: #ffffff;">
-        <div style="font-size: 7.3pt; font-weight: 900; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 2px; margin-bottom: 3.5px;">
+        <div style="font-size: 8.0pt; font-weight: 900; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 2px; margin-bottom: 3.5px;">
           Analytical Scaffold &bull; Pre-War Diversity &amp; Ideological Break (Check With Notes pp. 2–3)
         </div>
         <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; margin-bottom: 4px;">
           ${comms
             .map(
               (c) => `
-            <div style="border: 1px solid #000000; padding: 3px 5px;">
-              <div style="font-size: 7.4pt; font-weight: 900;">${esc(c.region)}</div>
-              <div style="font-size: 7.2pt; line-height: 1.22; margin-top: 1px;">${esc(c.detail)}</div>
+            <div style="border: 1px solid #000000; padding: 3px 5.5px;">
+              <div style="font-size: 8.2pt; font-weight: 900;">${esc(c.region)}</div>
+              <div style="font-size: 8.0pt; line-height: 1.24; margin-top: 1px;">${esc(c.detail)}</div>
             </div>`,
             )
             .join('')}
         </div>
         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5px;">
-          <div style="border: 1px solid #000000; border-left: 3px solid #000000; padding: 3px 5px; background: #f8fafc;">
-            <div style="font-size: 7.4pt; font-weight: 900;">${esc(ic.leftTitle || '')}</div>
-            <div style="font-size: 7.2pt; line-height: 1.22;">${esc(ic.leftText || '')}</div>
+          <div style="border: 1px solid #000000; border-left: 3px solid #000000; padding: 3px 5.5px; background: #f8fafc;">
+            <div style="font-size: 8.2pt; font-weight: 900;">${esc(ic.leftTitle || '')}</div>
+            <div style="font-size: 8.0pt; line-height: 1.24;">${esc(ic.leftText || '')}</div>
           </div>
-          <div style="border: 1px solid #000000; border-left: 3px solid #000000; padding: 3px 5px; background: #f8fafc;">
-            <div style="font-size: 7.4pt; font-weight: 900;">${esc(ic.rightTitle || '')}</div>
-            <div style="font-size: 7.2pt; line-height: 1.22;">${esc(ic.rightText || '')}</div>
+          <div style="border: 1px solid #000000; border-left: 3px solid #000000; padding: 3px 5.5px; background: #f8fafc;">
+            <div style="font-size: 8.2pt; font-weight: 900;">${esc(ic.rightTitle || '')}</div>
+            <div style="font-size: 8.0pt; line-height: 1.24;">${esc(ic.rightText || '')}</div>
           </div>
         </div>
       </div>`;
@@ -414,16 +416,16 @@ function renderSolemnScaffoldHtml(r) {
       <div style="border: 1.2px solid #000000; padding: 4px 6px; background: #ffffff;">
         ${
           sd.checkpointBanner
-            ? `<div style="background: #000000; color: #ffffff; font-size: 7.2pt; font-weight: 800; padding: 2.5px 6px; margin-bottom: 4px; line-height: 1.2;">${esc(sd.checkpointBanner)}</div>`
+            ? `<div style="background: #000000; color: #ffffff; font-size: 7.9pt; font-weight: 800; padding: 2.5px 6px; margin-bottom: 4px; line-height: 1.22;">${esc(sd.checkpointBanner)}</div>`
             : ''
         }
         <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px;">
           ${(sd.rows || [])
             .map(
               (rw) => `
-            <div style="border: 1px solid #000000; padding: 3px 5px;">
-              <div style="font-size: 7.3pt; font-weight: 900; border-bottom: 0.8px solid #000000; padding-bottom: 1px; margin-bottom: 1.5px;">${esc(rw.period)}</div>
-              <div style="font-size: 7.1pt; line-height: 1.22;">${esc(rw.impact)}</div>
+            <div style="border: 1px solid #000000; padding: 3px 5.5px;">
+              <div style="font-size: 8.2pt; font-weight: 900; border-bottom: 0.8px solid #000000; padding-bottom: 1.5px; margin-bottom: 2px;">${esc(rw.period)}</div>
+              <div style="font-size: 8.0pt; line-height: 1.24;">${esc(rw.impact)}</div>
             </div>`,
             )
             .join('')}
@@ -433,20 +435,20 @@ function renderSolemnScaffoldHtml(r) {
 
   if (r.scaffoldType === 'amidah_matrix') {
     return `
-      <div style="border: 1.2px solid #000000; padding: 4px 6px; background: #ffffff;">
-        <div style="font-size: 7.3pt; font-weight: 900; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 2px; margin-bottom: 3px;">
+      <div style="border: 1.2px solid #000000; padding: 3.5px 6px; background: #ffffff;">
+        <div style="font-size: 7.8pt; font-weight: 900; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 1.5px; margin-bottom: 3px;">
           Paired-Perspective Evidence Matrix &bull; Coercion vs. Spiritual Resistance (Amidah)
         </div>
         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px;">
           <div style="border: 1px dashed #000000; padding: 3px 6px;">
-            <div style="font-size: 7.4pt; font-weight: 900; margin-bottom: 1.5px;">${esc(sd.leftTitle || '')}</div>
-            <ul style="margin: 0; padding-left: 13px; font-size: 7.15pt; line-height: 1.24;">
+            <div style="font-size: 8.0pt; font-weight: 900; margin-bottom: 1.5px;">${esc(sd.leftTitle || '')}</div>
+            <ul style="margin: 0; padding-left: 13px; font-size: 7.8pt; line-height: 1.24;">
               ${(sd.leftPoints || []).map((p) => `<li>${esc(p)}</li>`).join('')}
             </ul>
           </div>
           <div style="border: 1px solid #000000; border-left: 3px solid #000000; padding: 3px 6px; background: #f8fafc;">
-            <div style="font-size: 7.4pt; font-weight: 900; margin-bottom: 1.5px;">${esc(sd.rightTitle || '')}</div>
-            <ul style="margin: 0; padding-left: 13px; font-size: 7.15pt; line-height: 1.24;">
+            <div style="font-size: 8.0pt; font-weight: 900; margin-bottom: 1.5px;">${esc(sd.rightTitle || '')}</div>
+            <ul style="margin: 0; padding-left: 13px; font-size: 7.8pt; line-height: 1.24;">
               ${(sd.rightPoints || []).map((p) => `<li>${esc(p)}</li>`).join('')}
             </ul>
           </div>
@@ -457,29 +459,29 @@ function renderSolemnScaffoldHtml(r) {
   if (r.scaffoldType === 'decision_point_frame') {
     return `
       <div style="border: 1.3px solid #000000; border-left: 3.5px solid #000000; padding: 4px 7px; background: #f8fafc;">
-        <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; margin-bottom: 1.5px;">${esc(sd.boxTitle || '')}</div>
-        <div style="font-size: 7.5pt; line-height: 1.26;">${esc(sd.boxText || '')}</div>
+        <div style="font-size: 8.2pt; font-weight: 900; text-transform: uppercase; margin-bottom: 1.5px;">${esc(sd.boxTitle || '')}</div>
+        <div style="font-size: 8.2pt; line-height: 1.28;">${esc(sd.boxText || '')}</div>
       </div>`;
   }
 
   if (r.scaffoldType === 'camp_typology_resistance') {
     return `
       <div style="border: 1.2px solid #000000; padding: 4px 6px; background: #ffffff;">
-        <div style="font-size: 7.3pt; font-weight: 900; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 2px; margin-bottom: 3px;">
+        <div style="font-size: 8.0pt; font-weight: 900; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 2px; margin-bottom: 3px;">
           Camp Precision Typology &amp; Obstacles to Resistance
         </div>
         <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; margin-bottom: 3.5px;">
           ${(sd.campTypes || [])
             .map(
               (ct) => `
-            <div style="border: 1px solid #000000; padding: 3px 5px;">
-              <div style="font-size: 7.25pt; font-weight: 900;">${esc(ct.name)}</div>
-              <div style="font-size: 7.05pt; line-height: 1.2; margin-top: 1px;">${esc(ct.role)}</div>
+            <div style="border: 1px solid #000000; padding: 3px 5.5px;">
+              <div style="font-size: 8.1pt; font-weight: 900;">${esc(ct.name)}</div>
+              <div style="font-size: 7.9pt; line-height: 1.24; margin-top: 1px;">${esc(ct.role)}</div>
             </div>`,
             )
             .join('')}
         </div>
-        <div style="border-top: 1px dashed #000000; padding-top: 2.5px; font-size: 7.15pt; line-height: 1.22;">
+        <div style="border-top: 1px dashed #000000; padding-top: 2.5px; font-size: 7.95pt; line-height: 1.24;">
           <strong>Structural Barriers Faced by Resisters:</strong> ${(sd.obstacles || []).map((o) => esc(o)).join(' &bull; ')}
         </div>
       </div>`;
@@ -489,22 +491,22 @@ function renderSolemnScaffoldHtml(r) {
     const poles = sd.poles || [];
     return `
       <div style="border: 1.2px solid #000000; padding: 4px 6px; background: #ffffff;">
-        <div style="font-size: 7.3pt; font-weight: 900; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 2px; margin-bottom: 3.5px;">
+        <div style="font-size: 8.0pt; font-weight: 900; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 2px; margin-bottom: 3.5px;">
           Raul Hilberg’s Non-Numeric Behavioural Continuum Across Occupied Europe
         </div>
         <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-bottom: 3.5px;">
           ${poles
             .map(
               (p, i) => `
-            <div style="border: 1px solid #000000; padding: 3px 4.5px; background: #f8fafc;">
-              <div style="font-size: 7.1pt; font-weight: 900;">${i + 1}. ${esc(p)}</div>
+            <div style="border: 1px solid #000000; padding: 3px 5px; background: #f8fafc;">
+              <div style="font-size: 7.9pt; font-weight: 900; line-height: 1.22;">${i + 1}. ${esc(p)}</div>
             </div>`,
             )
             .join('')}
         </div>
         ${
           sd.ushmmCaution
-            ? `<div style="border-top: 1px dashed #000000; padding-top: 2.5px; font-size: 7.15pt; line-height: 1.22; font-style: italic;">${esc(sd.ushmmCaution)}</div>`
+            ? `<div style="border-top: 1px dashed #000000; padding-top: 2.5px; font-size: 7.95pt; line-height: 1.24; font-style: italic;">${esc(sd.ushmmCaution)}</div>`
             : ''
         }
       </div>`;
@@ -513,16 +515,16 @@ function renderSolemnScaffoldHtml(r) {
   if (r.scaffoldType === 'aftermath_three_strand') {
     return `
       <div style="border: 1.2px solid #000000; padding: 4px 6px; background: #ffffff;">
-        <div style="font-size: 7.3pt; font-weight: 900; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 2px; margin-bottom: 3.5px;">
+        <div style="font-size: 8.0pt; font-weight: 900; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 2px; margin-bottom: 3.5px;">
           Three-Strand Post-War Synthesis Grid (1944–1948)
         </div>
         <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px;">
           ${(sd.strands || [])
             .map(
               (st) => `
-            <div style="border: 1px solid #000000; padding: 3px 5px; background: #f8fafc;">
-              <div style="font-size: 7.3pt; font-weight: 900;">${esc(st.title)}</div>
-              <div style="font-size: 7.1pt; line-height: 1.22; margin-top: 1px;">${esc(st.detail)}</div>
+            <div style="border: 1px solid #000000; padding: 3px 5.5px; background: #f8fafc;">
+              <div style="font-size: 8.1pt; font-weight: 900;">${esc(st.title)}</div>
+              <div style="font-size: 7.95pt; line-height: 1.24; margin-top: 1px;">${esc(st.detail)}</div>
             </div>`,
             )
             .join('')}
@@ -539,18 +541,21 @@ function renderSolemnWitnessPage(cfg) {
   const extracts = Array.isArray(r.primaryExtracts) ? r.primaryExtracts : [];
   const euphs = Array.isArray(r.euphemismTable) ? r.euphemismTable : [];
   const isDense3Extract = extracts.length >= 3 && euphs.length > 0;
-  const extractFontPt = isDense3Extract ? '8.0pt' : '8.45pt';
-  const extractLh = isDense3Extract ? '1.30' : '1.36';
+  const extractFontPt = isDense3Extract ? '8.75pt' : '9.5pt';
+  const extractLh = isDense3Extract ? '1.30' : '1.38';
 
+  const isMarkStep = (s) =>
+    !String(s || '').trim().endsWith('?') && /(?:^|:\s*)(?:Underline|Circle|Note)\b/i.test(String(s || ''));
+  let qNum = 0;
   const extractsHtml = extracts
     .map((ex) => {
       const isPerp = ex.kind === 'perpetrator';
       const isInterp = ex.kind === 'interpretation';
       const boxCss = isPerp
-        ? 'border: 1.3px dashed #000000; padding: 4px 6px; background: #ffffff;'
+        ? 'border: 1.3px dashed #000000; padding: 4px 6.5px; background: #ffffff;'
         : isInterp
-          ? 'border: 1.1px solid #000000; padding: 4px 6px; background: #ffffff;'
-          : 'border: 1px solid #000000; border-left: 3px solid #000000; padding: 4px 6px; background: #ffffff;';
+          ? 'border: 1.1px solid #000000; padding: 4px 6.5px; background: #ffffff;'
+          : 'border: 1px solid #000000; border-left: 3px solid #000000; padding: 4px 6.5px; background: #ffffff;';
       const headCss = isPerp
         ? 'background: #ffffff; color: #000000; border-bottom: 1px dashed #000000;'
         : isInterp
@@ -558,38 +563,57 @@ function renderSolemnWitnessPage(cfg) {
           : 'background: #000000; color: #ffffff;';
       const glosses = Array.isArray(ex.glosses) ? ex.glosses : [];
       const anns = Array.isArray(ex.annotations) ? ex.annotations : [];
+      const extractQs = [];
+      const tasksHtml = anns
+        .map((a) => {
+          if (isMarkStep(a)) {
+            return `
+              <div style="font-size: 8.3pt; line-height: 1.26; margin-bottom: 3.5px; color: #000000;">
+                <strong>Mark the text:</strong> ${esc(a)}
+              </div>`;
+          }
+          qNum += 1;
+          extractQs.push(qNum);
+          return `
+              <div style="font-size: 8.5pt; line-height: 1.28; margin-bottom: 3.5px; color: #000000;">
+                <strong>Q${qNum}.</strong> ${esc(a)}
+              </div>`;
+        })
+        .join('');
+      const qLabel =
+        extractQs.length === 1
+          ? `Q${extractQs[0]}`
+          : extractQs.length > 1
+            ? `Q${extractQs[0]}–Q${extractQs[extractQs.length - 1]}`
+            : 'questions';
+      const hasMark = anns.some(isMarkStep);
 
       return `
-      <div style="display: grid; grid-template-columns: 1fr 45mm; gap: 5px; align-items: stretch;">
+      <div style="display: grid; grid-template-columns: 1fr 50mm; gap: 5px; align-items: stretch;">
         <div style="${boxCss}">
           <div style="display: flex; justify-content: space-between; align-items: center; padding: 1.5px 5px; margin-bottom: 3px; ${headCss}">
-            <span style="font-size: 7.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.25px;">${esc(ex.badge || ex.label || 'Primary Record')}</span>
+            <span style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.25px;">${esc(ex.badge || ex.label || 'Primary Record')}</span>
           </div>
-          <div style="font-size: 7.25pt; font-weight: 800; color: #000000; margin-bottom: 2px;">${esc(ex.attribution || '')}</div>
+          <div style="font-size: 8.1pt; font-weight: 800; color: #000000; margin-bottom: 2px;">${esc(ex.attribution || '')}</div>
           <div style="font-family: 'Inter', sans-serif; font-size: ${extractFontPt}; line-height: ${extractLh}; color: #000000;">
             ${esc(ex.text || '')}
           </div>
           ${
             glosses.length
-              ? `<div style="margin-top: 2.5px; padding-top: 2px; border-top: 0.7px dotted #000000; font-size: 6.95pt; line-height: 1.2; color: #000000;">${glosses.map((g) => esc(g)).join(' ')}</div>`
+              ? `<div style="margin-top: 2.5px; padding-top: 2px; border-top: 0.7px dotted #000000; font-size: 7.6pt; line-height: 1.24; color: #000000;">${glosses.map((g) => esc(g)).join(' ')}</div>`
               : ''
           }
         </div>
-        <div style="border: 1px solid #000000; padding: 4px 5px; background: #f8fafc; display: flex; flex-direction: column; justify-content: space-between;">
+        <div style="border: 1px solid #000000; padding: 4px 5.5px; background: #f8fafc; display: flex; flex-direction: column; justify-content: flex-start; gap: 3px;">
           <div>
-            <div style="font-size: 6.9pt; font-weight: 900; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 1.5px; margin-bottom: 2.5px;">
-              Close-Reading Margin
+            <div style="font-size: 7.6pt; font-weight: 900; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 1.5px; margin-bottom: 3px;">
+              Close-Reading Tasks
             </div>
-            ${anns
-              .map(
-                (a, idx) => `
-              <div style="font-size: 7.05pt; line-height: 1.22; margin-bottom: 3px;">
-                <strong>${idx + 1}.</strong> ${esc(a)}
-              </div>`,
-              )
-              .join('')}
+            ${tasksHtml}
           </div>
-          <div style="border-bottom: 0.8px solid #000000; height: 5.5mm;"></div>
+          <div style="margin-top: 2px; border-top: 0.8px dashed #000000; padding-top: 2px; font-size: 7.3pt; font-weight: 700; color: #000000;">
+            ${hasMark ? 'Mark extract &bull; ' : ''}Answer ${qLabel} below &darr;
+          </div>
         </div>
       </div>`;
     })
@@ -598,15 +622,15 @@ function renderSolemnWitnessPage(cfg) {
   const euphHtml = euphs.length
     ? `
       <div style="border: 1.1px solid #000000; background: #ffffff;">
-        <div style="background: #000000; color: #ffffff; font-size: 7.0pt; font-weight: 900; text-transform: uppercase; padding: 1.8px 6px;">
+        <div style="background: #000000; color: #ffffff; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; padding: 2px 6px;">
           Decoding Perpetrator Language &bull; Bureaucratic Euphemism vs. Historical Reality
         </div>
         <div style="display: grid; grid-template-columns: 1fr 1.35fr;">
           ${euphs
             .map(
               (row, i) => `
-            <div style="padding: 2.5px 6px; font-size: 7.1pt; line-height: 1.2; border-right: 0.9px solid #000000; ${i > 0 ? 'border-top: 0.8px solid #000000;' : ''}"><strong>Writes:</strong> ${esc(row.term)}</div>
-            <div style="padding: 2.5px 6px; font-size: 7.1pt; line-height: 1.2; ${i > 0 ? 'border-top: 0.8px solid #000000;' : ''}"><strong>Reality:</strong> ${esc(row.reality)}</div>`,
+            <div style="padding: 2.5px 6px; font-size: ${isDense3Extract ? '7.8pt' : '8.2pt'}; line-height: 1.22; border-right: 0.9px solid #000000; ${i > 0 ? 'border-top: 0.8px solid #000000;' : ''}"><strong>Writes:</strong> ${esc(row.term)}</div>
+            <div style="padding: 2.5px 6px; font-size: ${isDense3Extract ? '7.8pt' : '8.2pt'}; line-height: 1.22; ${i > 0 ? 'border-top: 0.8px solid #000000;' : ''}"><strong>Reality:</strong> ${esc(row.reality)}</div>`,
             )
             .join('')}
         </div>
@@ -614,25 +638,25 @@ function renderSolemnWitnessPage(cfg) {
     : '';
 
   return `
-  <!-- PAGE ${pageNum}: ENQUIRY ${cfg.lessonNum} SOLEMN WITNESS & SCREEN-FREE TESTIMONY (VERSO) -->
+  <!-- PAGE ${pageNum}: ENQUIRY ${cfg.lessonNum} PRIMARY WITNESS & SCREEN-FREE TESTIMONY (VERSO) -->
   <div class="page page-container verso-page" id="page-${pageNum}">
     <div class="page-body-full" style="justify-content: space-between;">
       <div style="display: flex; flex-direction: column; gap: 4.5px; flex: 1; min-height: 0;">
         <div class="wb-header-bar" style="margin-bottom: 1px;">
           <div style="flex: 1; min-width: 0;">
             <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 1.5px; flex-wrap: wrap;">
-              <span class="kc-badge">Enquiry ${String(cfg.lessonNum).padStart(2, '0')} &bull; Solemn Witness</span>
+              <span class="kc-badge">Enquiry ${String(cfg.lessonNum).padStart(2, '0')} &bull; Primary Witness</span>
               <span class="wb-kicker">${esc(cfg.phaseLabel)}</span>
             </div>
             <h1 class="wb-h1" style="font-size: 12.2pt;">${esc(r.title || cfg.title)}</h1>
-            <div class="wb-eq" style="font-size: 8.2pt;">${esc(cfg.enquiryQuestion)}</div>
+            <div class="wb-eq" style="font-size: 8.4pt;">${esc(cfg.enquiryQuestion)}</div>
           </div>
-          <div class="wb-pill-box" style="font-size: 6.7pt; white-space: normal; max-width: 56mm; text-align: right; line-height: 1.2;">
+          <div class="wb-pill-box" style="font-size: 7.0pt; white-space: normal; max-width: 56mm; text-align: right; line-height: 1.2;">
             ${esc(r.centrefoldRef || 'Six Lives • pp. 18–19')}
           </div>
         </div>
 
-        <div style="border: 1px solid #000000; background: #f8fafc; padding: 2.5px 6px; font-size: 7.3pt; line-height: 1.22;">
+        <div style="border: 1px solid #000000; background: #f8fafc; padding: 3px 6.5px; font-size: 8.0pt; line-height: 1.24;">
           <strong>Bridge From Cornell Notes (pp. ${cfg.basePage}–${cfg.basePage + 1}):</strong> ${esc(r.cornellBridge || '')}
         </div>
 
@@ -642,8 +666,8 @@ function renderSolemnWitnessPage(cfg) {
 
         <div style="border: 1.1px solid #000000; background: #ffffff; padding: 3.5px 7px 4px 7px; display: flex; flex-direction: column; flex: 1; min-height: 16mm;">
           <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #000000; padding-bottom: 1.5px; margin-bottom: 2px; flex-shrink: 0;">
-            <span style="font-size: 7.2pt; font-weight: 900; text-transform: uppercase;">Witness Evidence &amp; Close-Reading Synthesis Notes</span>
-            <span style="font-size: 6.9pt; font-weight: 700;">Record exact quotations, dates &amp; context to support p. ${pageNum + 1}</span>
+            <span style="font-size: 8.0pt; font-weight: 900; text-transform: uppercase;">Written Answers: Q1–Q${qNum}</span>
+            <span style="font-size: 7.4pt; font-weight: 700;">Write full-sentence answers for Q1–Q${qNum} from the boxes above (supports p. ${pageNum + 1})</span>
           </div>
           ${renderRuledLines(2, false, true)}
         </div>
@@ -831,32 +855,32 @@ function renderCentrefold(pLeftNum = 18, pRightNum = 19, totalPages = TOTAL_PAGE
         <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 4px 6.5px; background: #ffffff; display: flex; flex-direction: column; justify-content: flex-start; gap: 3px; flex: 1;">
           <div>
             <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #000000; padding-bottom: 1.5px; margin-bottom: 2px;">
-              <span style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 900; color: #000000; text-transform: uppercase;">
+              <span style="font-family: 'Inter', sans-serif; font-size: 9.4pt; font-weight: 900; color: #000000; text-transform: uppercase;">
                 ${headerLeft}
               </span>
-              <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; background: #000000; color: #ffffff; padding: 1.2px 5px; border-radius: 2px; text-transform: uppercase;">
+              <span style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; background: #000000; color: #ffffff; padding: 1.2px 5.5px; border-radius: 2px; text-transform: uppercase;">
                 ${badge}
               </span>
             </div>
-            <p style="font-family: 'Georgia', serif; font-size: 8.3pt; line-height: 1.25; color: #000000; margin: 0 0 2px 0;">
+            <p style="font-family: 'Georgia', serif; font-size: 9.15pt; line-height: 1.28; color: #000000; margin: 0 0 2.5px 0;">
               ${body}
             </p>
-            <div style="border-left: 2.5px solid #000000; padding-left: 5px; margin: 2px 0; background: #fbfbfb;">
-              <div style="font-family: 'Georgia', serif; font-size: 7.9pt; font-style: italic; color: #000000; line-height: 1.2;">
+            <div style="border-left: 2.5px solid #000000; padding-left: 6px; margin: 2px 0; background: #fbfbfb;">
+              <div style="font-family: 'Georgia', serif; font-size: 8.75pt; font-style: italic; color: #000000; line-height: 1.24;">
                 ${quote}
               </div>
-              <div style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 800; color: #000000;">
+              <div style="font-family: 'Inter', sans-serif; font-size: 7.75pt; font-weight: 800; color: #000000;">
                 ${quoteAttr}
               </div>
             </div>
-            <div style="font-family: 'Inter', sans-serif; font-size: 7.8pt; color: #000000; line-height: 1.2; margin-top: 1px;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 8.55pt; color: #000000; line-height: 1.22; margin-top: 1.5px;">
               <strong>Historical Significance:</strong> ${sig}
             </div>
           </div>
           <div style="border-top: 1px dashed #000000; padding-top: 2px; margin-top: auto;">
-            <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 800; color: #000000; margin-bottom: 1.5px; display: flex; justify-content: space-between; gap: 6px;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 8.65pt; font-weight: 800; color: #000000; margin-bottom: 1.5px; display: flex; justify-content: space-between; gap: 6px;">
               <span><strong>PUPIL ANALYSIS:</strong> ${analysisQ}</span>
-              <span style="font-size: 7.1pt; font-weight: 800; text-transform: uppercase; color: #000000; white-space: nowrap;">${refLabel}</span>
+              <span style="font-size: 7.6pt; font-weight: 800; text-transform: uppercase; color: #000000; white-space: nowrap;">${refLabel}</span>
             </div>
             <div style="display: flex; flex-direction: column;">
               <div style="height: 8.5mm; border-bottom: 0.85px solid #000000; box-sizing: border-box;"></div>
@@ -1023,94 +1047,116 @@ function renderOrientationAndGlossarySpread() {
   ];
 
   const p32 = `
-  <!-- PAGE 32: PRE-WAR EUROPE MAP (1933) & FOUR-PHASE CHRONOLOGY SPINE -->
+  <!-- PAGE 32: FULL-PAGE ROTATED 90° LANDSCAPE PRE-WAR EUROPE MAP (1933) -->
   <div class="page page-container verso-page" id="page-32">
     <div class="page-body-full" style="justify-content: space-between;">
-      <div style="display: flex; flex-direction: column; gap: 4.5px; flex: 1; min-height: 0;">
+      <div style="display: flex; flex-direction: column; gap: 3px; flex: 1; min-height: 0;">
+        <div class="wb-header-bar" style="margin-bottom: 0; padding-bottom: 2.5px;">
+          <div style="flex: 1; min-width: 0;">
+            <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 1px;">
+              <span class="kc-badge">Page 32 &bull; Landscape Atlas</span>
+              <span class="wb-kicker">Turn Booklet 90&deg; Clockwise to Study Map Alongside Page 33</span>
+            </div>
+            <h1 class="wb-h1" style="font-size: 12.2pt;">Pre-War European Jewish Life: 9.5 Million Lives &amp; Diversity (c. 1933)</h1>
+          </div>
+          ${renderVersoLessonQr({ hubUrl: 'https://historyrevisionhub.co.uk/?view=mindmap&unit=the_shoah', label: 'Mind-Map', sizeMm: 12.5 })}
+        </div>
+
+        <div style="flex: 1; min-height: 0; border: 1.3px solid #000000; background: #ffffff; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 2mm;">
+          <img src="${mapB64}" alt="Pre-War European Jewish Population Distribution Map (1933)" style="transform: rotate(-90deg); width: 231mm; height: 181mm; max-width: none; object-fit: contain; display: block;">
+        </div>
+
+        <div style="border: 1px solid #000000; background: #f8fafc; padding: 2.5px 6px; font-size: 8.1pt; line-height: 1.24; flex-shrink: 0;">
+          <strong>Geographic Check:</strong> Most pre-war European Jews lived in Poland (~3.3M) and the western USSR (~2.5M), NOT inside Germany (525,000, under 1% of Germany). Mass murder happened primarily in German-occupied Eastern Europe after 1939 and 1941.
+        </div>
+      </div>
+
+      ${renderFooterStrip(32, 'Rotate booklet 90° clockwise to view map in full landscape scale • Answer checks on facing p. 33.', TOTAL_PAGES)}
+    </div>
+  </div>`;
+
+  const p33 = `
+  <!-- PAGE 33: FOUR-PHASE CHRONOLOGICAL SPINE & GEOGRAPHIC PRECISION CHECK (FACING MAP P. 32) -->
+  <div class="page page-container recto-page" id="page-33">
+    <div class="page-body-full" style="justify-content: space-between;">
+      <div style="display: flex; flex-direction: column; gap: 6px; flex: 1; min-height: 0;">
         <div class="wb-header-bar" style="margin-bottom: 1px;">
           <div style="flex: 1; min-width: 0;">
             <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 1.5px;">
-              <span class="kc-badge">Pages 32–33 &bull; Unit Map &amp; Chronology Spine</span>
-              <span class="wb-kicker">Correcting Common Myths Across 1933–1948</span>
+              <span class="kc-badge">Page 33 &bull; Chronological Spine</span>
+              <span class="wb-kicker">Correcting Common Myths Across 1933–1948 &bull; Facing Map p. 32</span>
             </div>
             <h1 class="wb-h1" style="font-size: 12.6pt;">Where &amp; When Did the Shoah Happen?</h1>
           </div>
-          ${renderVersoLessonQr({ hubUrl: 'https://historyrevisionhub.co.uk/?view=mindmap&unit=the_shoah', label: 'Mind-Map', sizeMm: 13 })}
-        </div>
-
-        <div style="border: 1.2px solid #000000; padding: 4px; background: #ffffff; flex-shrink: 0;">
-          <img src="${mapB64}" alt="Pre-War European Jewish Population Distribution Map (1933)" class="archival-image" style="width: 100%; height: 102mm; object-fit: contain; display: block;">
-          <div style="border-top: 1px solid #000000; padding: 2.5px 4px; font-size: 7.2pt; line-height: 1.22; margin-top: 2px;">
-            <strong>Geographic Check:</strong> Most pre-war European Jews lived in Poland (~3.3M) and the western USSR (~2.5M), NOT inside Germany (525,000, under 1% of Germany). Mass murder happened primarily in German-occupied Eastern Europe after 1939 and 1941.
-          </div>
+          <span class="wb-pill-box">Facing Map p. 32</span>
         </div>
 
         <div style="border: 1.3px solid #000000; background: #ffffff; flex-shrink: 0;">
-          <div style="background: #000000; color: #ffffff; font-size: 7.4pt; font-weight: 900; text-transform: uppercase; padding: 2.5px 7px;">
+          <div style="background: #000000; color: #ffffff; font-size: 8.2pt; font-weight: 900; text-transform: uppercase; padding: 3.5px 8px;">
             Four-Phase Chronological Spine (1933–1948) &bull; Tracing How Policy Radicalised
           </div>
-          <div style="padding: 4px 7px; display: flex; flex-direction: column; gap: 3.5px;">
+          <div style="padding: 6px 8px; display: flex; flex-direction: column; gap: 5.5px;">
             ${phases
               .map(
                 (ph) => `
-              <div style="display: grid; grid-template-columns: 36mm 1fr; gap: 6px; border-bottom: 0.7px dotted #000000; padding-bottom: 2.5px; align-items: baseline;">
-                <span style="font-size: 7.2pt; font-weight: 900; text-transform: uppercase; border: 1px solid #000000; padding: 1px 4px; text-align: center;">${esc(ph.badge)}</span>
-                <div style="font-size: 7.5pt; line-height: 1.24;"><strong>${esc(ph.title)}:</strong> ${esc(ph.detail)}</div>
+              <div style="display: grid; grid-template-columns: 42mm 1fr; gap: 8px; border-bottom: 0.8px dotted #000000; padding-bottom: 4.5px; align-items: baseline;">
+                <span style="font-size: 8.0pt; font-weight: 900; text-transform: uppercase; border: 1.1px solid #000000; padding: 1.5px 5px; text-align: center;">${esc(ph.badge)}</span>
+                <div style="font-size: 8.8pt; line-height: 1.32;"><strong>${esc(ph.title)}:</strong> ${esc(ph.detail)}</div>
               </div>`,
               )
               .join('')}
           </div>
         </div>
 
-        <div style="border: 1.1px solid #000000; background: #f8fafc; padding: 3.5px 7px 4px 7px; display: flex; flex-direction: column; flex: 1; min-height: 24mm;">
-          <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #000000; padding-bottom: 1.5px; margin-bottom: 2.5px; flex-shrink: 0;">
-            <span style="font-size: 7.2pt; font-weight: 900; text-transform: uppercase;">Chronological &amp; Geographic Precision Check (UCL Misconception Corrective)</span>
-            <span style="font-size: 6.9pt; font-weight: 700;">Use Map &amp; Spine Above</span>
+        <div style="border: 1.2px solid #000000; background: #ffffff; padding: 5px 8px; display: flex; flex-direction: column; flex: 1; min-height: 45mm;">
+          <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1.2px solid #000000; padding-bottom: 2px; margin-bottom: 4px; flex-shrink: 0;">
+            <span style="font-size: 8.2pt; font-weight: 900; text-transform: uppercase;">Chronological &amp; Geographic Precision Check</span>
+            <span style="font-size: 7.6pt; font-weight: 700;">Use Map p. 32 &amp; Spine Above</span>
           </div>
-          <div style="font-size: 7.3pt; line-height: 1.25; margin-bottom: 2px; flex-shrink: 0;">
-            <strong>Check 1 (Geography):</strong> Why can we not tell the history of the Shoah using only events inside Germany? &nbsp;&bull;&nbsp;
-            <strong>Check 2 (Chronology):</strong> What changed between 1933–1939 legal exclusion and June 1941–1945 systematic mass murder?
+          <div style="font-size: 8.6pt; line-height: 1.34; margin-bottom: 4px; flex-shrink: 0;">
+            <div style="margin-bottom: 3px;"><strong>Check 1 (Geography):</strong> Why can historians not tell the history of the Shoah using only events inside Germany?</div>
+            <div><strong>Check 2 (Chronology):</strong> What changed decisively between 1933–1939 legal exclusion and June 1941–1945 systematic mass murder?</div>
           </div>
-          ${renderRuledLines(5, false, true)}
+          ${renderRuledLines(10, false, true)}
         </div>
       </div>
 
-      ${renderFooterStrip(32, 'The Shoah did not begin with gas chambers in 1933; it escalated step by step through human choices.', TOTAL_PAGES)}
+      ${renderFooterStrip(33, 'The Shoah did not begin with gas chambers in 1933; it escalated step by step through human choices.', TOTAL_PAGES)}
     </div>
   </div>`;
 
-  const p33 = `
-  <!-- PAGE 33: SYNOPTIC "SAFELY OUT" REFLECTION & PRECISION GLOSSARY -->
-  <div class="page page-container recto-page" id="page-33">
+  const p34 = `
+  <!-- PAGE 34: SYNOPTIC "SAFELY OUT" REFLECTION, PRECISION GLOSSARY & PASTORAL CARE -->
+  <div class="page page-container verso-page" id="page-34">
     <div class="page-body-full" style="justify-content: space-between;">
-      <div style="display: flex; flex-direction: column; gap: 5px; flex: 1; min-height: 0;">
+      <div style="display: flex; flex-direction: column; gap: 5.5px; flex: 1; min-height: 0;">
         <div class="wb-header-bar" style="margin-bottom: 1px;">
           <div style="flex: 1; min-width: 0;">
             <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 1.5px;">
               <span class="kc-badge">Closing Reflection &amp; Glossary</span>
-              <span class="wb-kicker">Safely Out &bull; Precision Language &amp; Pastoral Care</span>
+              <span class="wb-kicker">Precision Language &amp; Pastoral Care</span>
             </div>
             <h1 class="wb-h1" style="font-size: 12.6pt;">What Has Shifted in My Historical Understanding?</h1>
           </div>
           <span class="wb-pill-box">1933–1948</span>
         </div>
 
-        <div style="border: 1.2px solid #000000; padding: 4px 7px; background: #ffffff; display: flex; flex-direction: column; flex: 1; min-height: 45mm;">
-          <div style="font-size: 7.7pt; font-weight: 900; margin-bottom: 2px; flex-shrink: 0;">
+        <div style="border: 1.2px solid #000000; padding: 4.5px 7px; background: #ffffff; display: flex; flex-direction: column; flex: 1; min-height: 45mm;">
+          <div style="font-size: 8.6pt; font-weight: 900; line-height: 1.28; margin-bottom: 3px; flex-shrink: 0;">
             Synoptic Prompt: Connect one person from the Six Lives centrefold (pp. 18–19) to Primo Levi’s warning (“It happened, therefore it can happen again”). What misconception did this unit overturn for you?
           </div>
-          ${renderRuledLines(12, false, true)}
+          ${renderRuledLines(10, false, true)}
         </div>
 
         <div style="border: 1.3px solid #000000; background: #ffffff; flex-shrink: 0;">
-          <div style="background: #000000; color: #ffffff; font-size: 7.4pt; font-weight: 900; text-transform: uppercase; padding: 2.5px 7px;">
+          <div style="background: #000000; color: #ffffff; font-size: 8.0pt; font-weight: 900; text-transform: uppercase; padding: 3px 7px;">
             Consolidated Precision Glossary &bull; Ten Core Concepts
           </div>
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0;">
             ${glossaryTerms
               .map(
                 ([term, def], idx) => `
-              <div style="padding: 4px 6px; border-bottom: 0.8px solid #000000; ${idx % 2 === 0 ? 'border-right: 0.8px solid #000000;' : ''} font-size: 7.6pt; line-height: 1.26;">
+              <div style="padding: 4.5px 6.5px; border-bottom: 0.8px solid #000000; ${idx % 2 === 0 ? 'border-right: 0.8px solid #000000;' : ''} font-size: 8.4pt; line-height: 1.28;">
                 <strong>${esc(term)}:</strong> ${esc(def)}
               </div>`,
               )
@@ -1118,71 +1164,51 @@ function renderOrientationAndGlossarySpread() {
           </div>
         </div>
 
-        <div style="border: 1.2px solid #000000; border-left: 3.5px solid #000000; padding: 4.5px 7px; background: #f8fafc; flex-shrink: 0;">
-          <div style="font-size: 7.4pt; font-weight: 900; text-transform: uppercase; margin-bottom: 1.5px;">
+        <div style="border: 1.2px solid #000000; border-left: 3.5px solid #000000; padding: 5px 7.5px; background: #f8fafc; flex-shrink: 0;">
+          <div style="font-size: 8.1pt; font-weight: 900; text-transform: uppercase; margin-bottom: 2px;">
             Pastoral Care, Further Reading &amp; Support
           </div>
-          <div style="font-size: 7.4pt; line-height: 1.28; margin-bottom: 3px;">
+          <div style="font-size: 8.2pt; line-height: 1.3; margin-bottom: 3.5px;">
             Studying the Shoah can raise difficult emotions or questions. Diverse personal reactions are normal, and you are always welcome to pause and speak quietly with your teacher or pastoral team.
           </div>
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; font-size: 7.3pt; font-weight: 700;">
-            <div>Head of Year / Teacher: <span style="display: inline-block; width: 38mm; border-bottom: 0.9px solid #000000;"></span></div>
-            <div>School Pastoral / Safeguarding Lead: <span style="display: inline-block; width: 28mm; border-bottom: 0.9px solid #000000;"></span></div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; font-size: 8.0pt; font-weight: 700;">
+            <div>Head of Year / Teacher: <span style="display: inline-block; width: 34mm; border-bottom: 0.9px solid #000000;"></span></div>
+            <div>School Pastoral / Safeguarding Lead: <span style="display: inline-block; width: 25mm; border-bottom: 0.9px solid #000000;"></span></div>
           </div>
-          <div style="font-size: 7.2pt; margin-top: 2.5px; color: #1e293b;">
+          <div style="font-size: 7.9pt; margin-top: 3px; color: #1e293b;">
             <strong>Further Age-Appropriate Reading:</strong> Martin Gilbert, <em>The Boys</em> (Windermere Children) &bull; Anne Frank, <em>The Diary of a Young Girl</em> &bull; HET &amp; Yad Vashem Student Archives.
           </div>
         </div>
       </div>
 
-      ${renderFooterStrip(33, 'Honest historical knowledge honours the memory of six million individual lives.', TOTAL_PAGES)}
+      ${renderFooterStrip(34, 'Honest historical knowledge honours the memory of six million individual lives.', TOTAL_PAGES)}
     </div>
   </div>`;
 
-  return p32 + '\n' + p33;
+  return p32 + '\n' + p33 + '\n' + p34;
 }
 
 // ============================================================================
-// PAGES 34–35: BRITISH EXERCISE-BOOK SYNTHESIS & REFLECTION CANVAS
+// PAGE 35: BRITISH EXERCISE-BOOK SYNTHESIS & REFLECTION CANVAS
 // ============================================================================
 function renderExerciseBookSpread() {
-  const renderCanvasPage = (pageNum, heading, sub, quip) => {
-    const isEven = pageNum % 2 === 0;
-    const pageClass = isEven ? 'verso-page' : 'recto-page';
-    return `
-  <!-- PAGE ${pageNum}: BRITISH EXERCISE-BOOK SYNTHESIS CANVAS -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}">
+  return `
+  <!-- PAGE 35: BRITISH EXERCISE-BOOK SYNTHESIS CANVAS -->
+  <div class="page page-container recto-page" id="page-35">
     <div class="page-body-full" style="justify-content: space-between;">
       <div style="display: flex; flex-direction: column; flex: 1; min-height: 0;">
         <div class="wb-header-bar" style="margin-bottom: 3px;">
           <div>
-            <span class="kc-badge">${isEven ? 'Pages 34–35' : 'Continued'} &bull; Extended Notes</span>
-            <h1 class="wb-h1" style="font-size: 12.4pt; margin-top: 2px;">${esc(heading)}</h1>
+            <span class="kc-badge">Page 35 &bull; Extended Notes</span>
+            <h1 class="wb-h1" style="font-size: 12.4pt; margin-top: 2px;">Unit Synthesis &amp; Extended Reflection Canvas</h1>
           </div>
-          <span class="wb-pill-box">${esc(sub)}</span>
+          <span class="wb-pill-box">26mm Cue Margin &bull; 8.5mm Lines</span>
         </div>
         ${renderRuledLines(28, true, true)}
       </div>
-      ${renderFooterStrip(pageNum, quip, TOTAL_PAGES)}
+      ${renderFooterStrip(35, 'The History Revision Hub • Key Stage 3 Pupil Enquiry Workbook.', TOTAL_PAGES)}
     </div>
   </div>`;
-  };
-
-  return (
-    renderCanvasPage(
-      34,
-      'Unit Synthesis &amp; Extended Reflection Canvas',
-      '26mm Cue Margin • 8.5mm Lines',
-      'Use this canvas for extended reflection, Six Lives connections, or DIRT redrafting.',
-    ) +
-    '\n' +
-    renderCanvasPage(
-      35,
-      'Unit Synthesis Notes (Continued)',
-      'Facing p. 34',
-      'The History Revision Hub • Key Stage 3 Solemn Witness Workbook.',
-    )
-  );
 }
 
 // ============================================================================
@@ -1213,17 +1239,18 @@ function renderBackCover(configs) {
     totalPages: TOTAL_PAGES,
     yearLabel: 'YEAR 9 DEPTH STUDY',
     unitTitle: 'The Shoah (1933–1948)',
-    keyStageSub: 'The History Revision Hub &bull; Solemn Witness Edition',
+    keyStageSub: 'The History Revision Hub &bull; Key Stage 3',
     enquiries,
     kickerOverride: 'YEAR 9 DEPTH STUDY &bull; ENQUIRY PROGRESS &amp; VOLUNTARY FAMILY LISTENING',
     sectionTitle: 'ENQUIRY PROGRESS &amp; HOME TESTIMONY READINGS',
     sectionHint: 'Voluntary listening (core texts printed inside) &bull; Tick band',
     storyPrefix: 'Testimony:',
     qrLabel: 'AUDIO',
+    quizScoreSuffix: '',
     solemnAdvisoryBanner:
       '<strong>Optional Family Co-Listening (Never Graded Homework):</strong> All 7 Studio MP3 readings are free &amp; ad-free with full transcripts. <strong>Content Advisory:</strong> Track 4 (Hermann Graebe affidavit) and Track 7 (Richard Dimbleby, Belsen 1945) describe mass murder and starvation—adult co-listening is advised; please avoid playing near younger siblings.',
     pastoralFooterNote:
-      '<strong>Pastoral Signposting:</strong> Pausing or stepping away from any reading is always supported. Contact your Head of Year or school pastoral team (p. 33) if needed.',
+      '<strong>Pastoral Signposting:</strong> Pausing or stepping away from any reading is always supported. Contact your Head of Year or school pastoral team (p. 34) if needed.',
     wwwLines: 1,
     greenPenLines: 1,
     anchorDates: [
@@ -1234,7 +1261,7 @@ function renderBackCover(configs) {
       { date: '20 Jan 1942', event: 'Wannsee Conference coordinates genocide' },
       { date: '19 Apr 1943 / 1945', event: 'Warsaw Uprising / Camp Liberation' },
     ],
-    footerRight: 'Voluntary audio transcripts & pastoral care info inside (p. 33) • historyrevisionhub.co.uk',
+    footerRight: 'Voluntary audio transcripts & pastoral care info inside (p. 34) • historyrevisionhub.co.uk',
   });
 }
 
@@ -1277,7 +1304,7 @@ async function compileTheShoahWorkbook() {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>The Shoah (1933–1948) • Solemn Witness Pupil Workbook (36-Page Saddle-Stitch Edition)</title>
+  <title>The Shoah (1933–1948) • Pupil Enquiry Workbook (36-Page Saddle-Stitch Edition)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
@@ -1400,7 +1427,11 @@ async function compileTheShoahWorkbook() {
       }
     }
     ${getKs3CornellSpreadCss()}
-    .kc-rm-date { width: auto !important; min-width: 74px; max-width: 122px; overflow: hidden; text-overflow: ellipsis; }
+    .kc-model-cue { font-size: 8.4pt !important; font-weight: 900 !important; font-style: normal !important; color: #000000 !important; }
+    .kc-model-note { font-family: 'Inter', sans-serif !important; font-size: 9.3pt !important; font-weight: 700 !important; font-style: normal !important; color: #000000 !important; }
+    .kc-roadmap-row { font-size: 8.8pt !important; line-height: 1.22 !important; padding: 2.4px 0 !important; }
+    .kc-rm-ref { font-size: 8.6pt !important; width: 28px !important; }
+    .kc-rm-date { font-size: 8.1pt !important; width: auto !important; min-width: 78px; max-width: 158px; overflow: hidden; text-overflow: ellipsis; }
     ${getKs3EditorialBackCoverCss()}
   </style>
 </head>
