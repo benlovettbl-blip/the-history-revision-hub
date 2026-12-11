@@ -501,11 +501,11 @@
             "archaeology_fact": "Contemporary Babylonian priests recorded no gruesome feast, but confirmed the political core: Astyages marched against Cyrus of Anshan, his own Median army mutinied, clapped him in chains, and handed him to Cyrus."
           },
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Open war broke out between **Cyrus** and **Astyages** between 553 and 550 BC. In **Herodotus’** dramatic story, Astyages foolishly gave command of his army to Harpagus—the very general whose son Astyages had once murdered at a royal feast. Mid-battle on the plain of Pasargadae, Harpagus switched sides to Cyrus.",
-            "<span class=\"para-ref\">[2.2]</span> Remarkably, a contemporary Babylonian clay tablet—the **Nabonidus Chronicle**—backs up the core story of betrayal. When Astyages marched against **Anshan** in 550 BC, his own **Median army mutinied** and handed him over in chains. Cyrus took Ecbatana, spared Astyages’ life, and made Median nobles loyal partners."
+            "<span class=\"para-ref\">[2.1]</span> Open war broke out between **Cyrus** and **Astyages** between 553 and 550 BC. In **Herodotus’** dramatic story, Astyages foolishly gave command of his army to Harpagus, the very general whose son Astyages had once murdered at a royal feast. Mid-battle on the plain of Pasargadae, Harpagus switched sides to Cyrus.",
+            "<span class=\"para-ref\">[2.2]</span> Remarkably, a contemporary Babylonian clay tablet called the **Nabonidus Chronicle** backs up the core story of betrayal. When Astyages marched against **Anshan** in 550 BC, his own **Median army mutinied** and handed him over in chains. Cyrus took Ecbatana, spared Astyages’ life, and made Median nobles loyal partners."
           ],
-          "text": "<span class=\"para-ref\">[2.1]</span> Open war broke out between **Cyrus** and **Astyages** between 553 and 550 BC. In **Herodotus’** dramatic story, Astyages foolishly gave command of his army to Harpagus—the very general whose son Astyages had once murdered at a royal feast. Mid-battle on the plain of Pasargadae, Harpagus switched sides to Cyrus.\n\n<span class=\"para-ref\">[2.2]</span> Remarkably, a contemporary Babylonian clay tablet—the **Nabonidus Chronicle**—backs up the core story of betrayal. When Astyages marched against **Anshan** in 550 BC, his own **Median army mutinied** and handed him over in chains. Cyrus took Ecbatana, spared Astyages’ life, and made Median nobles loyal partners.",
-          "content": "<span class=\"para-ref\">[2.1]</span> Open war broke out between **Cyrus** and **Astyages** between 553 and 550 BC. In **Herodotus’** dramatic story, Astyages foolishly gave command of his army to Harpagus—the very general whose son Astyages had once murdered at a royal feast. Mid-battle on the plain of Pasargadae, Harpagus switched sides to Cyrus.\n\n<span class=\"para-ref\">[2.2]</span> Remarkably, a contemporary Babylonian clay tablet—the **Nabonidus Chronicle**—backs up the core story of betrayal. When Astyages marched against **Anshan** in 550 BC, his own **Median army mutinied** and handed him over in chains. Cyrus took Ecbatana, spared Astyages’ life, and made Median nobles loyal partners."
+          "text": "<span class=\"para-ref\">[2.1]</span> Open war broke out between **Cyrus** and **Astyages** between 553 and 550 BC. In **Herodotus’** dramatic story, Astyages foolishly gave command of his army to Harpagus, the very general whose son Astyages had once murdered at a royal feast. Mid-battle on the plain of Pasargadae, Harpagus switched sides to Cyrus.\n\n<span class=\"para-ref\">[2.2]</span> Remarkably, a contemporary Babylonian clay tablet called the **Nabonidus Chronicle** backs up the core story of betrayal. When Astyages marched against **Anshan** in 550 BC, his own **Median army mutinied** and handed him over in chains. Cyrus took Ecbatana, spared Astyages’ life, and made Median nobles loyal partners.",
+          "content": "<span class=\"para-ref\">[2.1]</span> Open war broke out between **Cyrus** and **Astyages** between 553 and 550 BC. In **Herodotus’** dramatic story, Astyages foolishly gave command of his army to Harpagus, the very general whose son Astyages had once murdered at a royal feast. Mid-battle on the plain of Pasargadae, Harpagus switched sides to Cyrus.\n\n<span class=\"para-ref\">[2.2]</span> Remarkably, a contemporary Babylonian clay tablet called the **Nabonidus Chronicle** backs up the core story of betrayal. When Astyages marched against **Anshan** in 550 BC, his own **Median army mutinied** and handed him over in chains. Cyrus took Ecbatana, spared Astyages’ life, and made Median nobles loyal partners."
         },
         {
           "act": 3,
@@ -651,7 +651,7 @@
           "summary": "The Nabonidus Chronicle records that Astyages’ own Median army mutinied, seized him in chains, and handed him to Cyrus, who captured Ecbatana and spared Astyages.",
           "step": 2,
           "heading": "Why did Astyages lose to Cyrus in 550 BC according to Babylonian clay records?",
-          "prose_hash": "bff2830ae4"
+          "prose_hash": "dc5d5bf263"
         },
         {
           "stage": 3,
@@ -706,7 +706,7 @@
             "question": "Why did Astyages lose to Cyrus in 550 BC according to Babylonian clay records?",
             "answer": "Astyages’ own Median soldiers rebelled against him, put him in chains, and delivered him to Cyrus, who seized Ecbatana and co-opted Median nobles like Harpagus.",
             "step": 2,
-            "prose_hash": "bff2830ae4"
+            "prose_hash": "dc5d5bf263"
           },
           {
             "stage": 3,
@@ -1728,7 +1728,8 @@
         "title": "Campaign Map & Tactical Callouts: Anshan to Sardis (559–c.546 BC)",
         "pupil_prompt": "On the unlabelled Near Eastern outline map, trace Cyrus’ path from Anshan to Ecbatana, the Halys River, Pteria, and Sardis. Underneath, write three concise explanations showing why winter speed and Thymbra’s camels defeated Croesus."
       },
-      "enquiry_question": "How did Cyrus overthrow Media and turn Croesus’ Delphic prophecy against Lydia?"
+      "enquiry_question": "How did Cyrus overthrow Media and turn Croesus’ Delphic prophecy against Lydia?",
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_1_2",
@@ -3124,7 +3125,8 @@
           }
         ]
       },
-      "enquiry_question": "Was Cyrus a genuine liberator at Babylon or master of royal propaganda?"
+      "enquiry_question": "Was Cyrus a genuine liberator at Babylon or master of royal propaganda?",
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_1_3",
@@ -3270,11 +3272,11 @@
           "theme_heading": "Greek Chisels on Highland Grass: Building Pasargadae",
           "act_title": "Beat 1: Building Pasargadae — Why did Cyrus begin the construction of Pasargadae using foreign craftsmen?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> High on the grassy Murghab plain in **Persis**—where Persian riders had defeated **Astyages**—Greek iron chisels rang out across southern Iran. Around 546 BC, **Cyrus** ordered the construction of Pasargadae as his homeland royal capital. Instead of a cramped mud-brick fortress, he built airy stone halls across open parkland.",
-            "<span class=\"para-ref\">[1.2]</span> Every cut block showed off the reach of Cyrus’ empire. Skilled **Lydian** and **Ionian Greek** masons from conquered Sardis laid smooth ashlar masonry in black-and-white stone, locked together with iron-and-lead clamps. Working beside **Babylonian** and Elamite carvers, they turned conquered peoples’ talents into Persian royal pride."
+            "<span class=\"para-ref\">[1.1]</span> High on the grassy Murghab plain in **Persis**, where Persian riders had defeated **Astyages**, Greek iron chisels rang out across southern Iran. Around 546 BC, **Cyrus** ordered the construction of Pasargadae as his homeland royal capital. Instead of a cramped mud-brick fort, he built airy stone halls across open parkland.",
+            "<span class=\"para-ref\">[1.2]</span> Every cut block showed off the reach of Cyrus’ empire. Skilled **Lydian** and **Ionian Greek** masons from conquered Sardis laid smooth ashlar masonry in black-and-white stone, locked with iron-and-lead clamps. Working beside **Babylonian** and Elamite carvers, they turned conquered peoples’ talents into Persian royal pride."
           ],
-          "text": "<span class=\"para-ref\">[1.1]</span> High on the grassy Murghab plain in **Persis**—where Persian riders had defeated **Astyages**—Greek iron chisels rang out across southern Iran. Around 546 BC, **Cyrus** ordered the construction of Pasargadae as his homeland royal capital. Instead of a cramped mud-brick fortress, he built airy stone halls across open parkland.\n\n<span class=\"para-ref\">[1.2]</span> Every cut block showed off the reach of Cyrus’ empire. Skilled **Lydian** and **Ionian Greek** masons from conquered Sardis laid smooth ashlar masonry in black-and-white stone, locked together with iron-and-lead clamps. Working beside **Babylonian** and Elamite carvers, they turned conquered peoples’ talents into Persian royal pride.",
-          "content": "<span class=\"para-ref\">[1.1]</span> High on the grassy Murghab plain in **Persis**—where Persian riders had defeated **Astyages**—Greek iron chisels rang out across southern Iran. Around 546 BC, **Cyrus** ordered the construction of Pasargadae as his homeland royal capital. Instead of a cramped mud-brick fortress, he built airy stone halls across open parkland.\n\n<span class=\"para-ref\">[1.2]</span> Every cut block showed off the reach of Cyrus’ empire. Skilled **Lydian** and **Ionian Greek** masons from conquered Sardis laid smooth ashlar masonry in black-and-white stone, locked together with iron-and-lead clamps. Working beside **Babylonian** and Elamite carvers, they turned conquered peoples’ talents into Persian royal pride.",
+          "text": "<span class=\"para-ref\">[1.1]</span> High on the grassy Murghab plain in **Persis**, where Persian riders had defeated **Astyages**, Greek iron chisels rang out across southern Iran. Around 546 BC, **Cyrus** ordered the construction of Pasargadae as his homeland royal capital. Instead of a cramped mud-brick fort, he built airy stone halls across open parkland.\n\n<span class=\"para-ref\">[1.2]</span> Every cut block showed off the reach of Cyrus’ empire. Skilled **Lydian** and **Ionian Greek** masons from conquered Sardis laid smooth ashlar masonry in black-and-white stone, locked with iron-and-lead clamps. Working beside **Babylonian** and Elamite carvers, they turned conquered peoples’ talents into Persian royal pride.",
+          "content": "<span class=\"para-ref\">[1.1]</span> High on the grassy Murghab plain in **Persis**, where Persian riders had defeated **Astyages**, Greek iron chisels rang out across southern Iran. Around 546 BC, **Cyrus** ordered the construction of Pasargadae as his homeland royal capital. Instead of a cramped mud-brick fort, he built airy stone halls across open parkland.\n\n<span class=\"para-ref\">[1.2]</span> Every cut block showed off the reach of Cyrus’ empire. Skilled **Lydian** and **Ionian Greek** masons from conquered Sardis laid smooth ashlar masonry in black-and-white stone, locked with iron-and-lead clamps. Working beside **Babylonian** and Elamite carvers, they turned conquered peoples’ talents into Persian royal pride.",
           "image": "/images/ocr_ancient/persia_pasargadae_palace_p.jpg",
           "image_alt": "Tall white limestone columns and ashlar stone bases of Cyrus’ Palace P on the plain of Pasargadae",
           "caption": "Limestone columns and smooth black-and-white ashlar plinths of Palace P (Residential Palace) at Pasargadae in Persis, crafted with Lydian and Ionian masonry techniques."
@@ -3332,11 +3334,11 @@
           "theme_heading": "Six White Limestone Steps and a Modest Epitaph",
           "act_title": "Beat 3: Six White Limestone Steps — What made Cyrus’ limestone tomb at Pasargadae architecturally distinctive?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> Half a mile across the grass at **Pasargadae** stands a lonely monument of white limestone eleven metres tall: the **Tomb of Cyrus**. Rejecting giant Egyptian pyramids, Cyrus’ builders blended three styles with quiet dignity. Six stepped stone tiers like a Mesopotamian ziggurat supported an Iranian gabled stone house trimmed with **Lydian-Ionian** carvings.",
-            "<span class=\"para-ref\">[3.2]</span> Raising the chamber six steps off the ground also obeyed Persian religious rules against a dead body touching sacred earth. Two centuries later, when **Alexander the Great** visited, **Arrian** and **Plutarch** described what lay inside. Beside a golden coffin and Babylonian tapestries, a short Persian inscription asked visitors not to begrudge Cyrus that small patch of stone."
+            "<span class=\"para-ref\">[3.1]</span> Half a mile across the grass at **Pasargadae** stands a lonely monument of white limestone eleven metres tall: the **Tomb of Cyrus**. Rejecting giant Egyptian pyramids, Cyrus’ builders blended three styles with quiet dignity. Six stepped stone tiers like a Mesopotamian ziggurat held an Iranian gabled stone house trimmed with **Lydian-Ionian** carvings.",
+            "<span class=\"para-ref\">[3.2]</span> Raising the chamber six steps high respected Persian rules against a dead body touching sacred earth. Inside lay a golden coffin and Babylonian tapestries. **Arrian** records its short inscription asking visitors not to begrudge Cyrus his small patch of earth."
           ],
-          "text": "<span class=\"para-ref\">[3.1]</span> Half a mile across the grass at **Pasargadae** stands a lonely monument of white limestone eleven metres tall: the **Tomb of Cyrus**. Rejecting giant Egyptian pyramids, Cyrus’ builders blended three styles with quiet dignity. Six stepped stone tiers like a Mesopotamian ziggurat supported an Iranian gabled stone house trimmed with **Lydian-Ionian** carvings.\n\n<span class=\"para-ref\">[3.2]</span> Raising the chamber six steps off the ground also obeyed Persian religious rules against a dead body touching sacred earth. Builders raised the tomb six stepped tiers off the ground to respect Zoroastrian earth purity. Later ancient writers described a golden coffin inside beside a short inscription asking visitors not to begrudge Cyrus his memorial. Beside a golden coffin and Babylonian tapestries, a short Persian inscription asked visitors not to begrudge Cyrus that small patch of stone.",
-          "content": "<span class=\"para-ref\">[3.1]</span> Half a mile across the grass at **Pasargadae** stands a lonely monument of white limestone eleven metres tall: the **Tomb of Cyrus**. Rejecting giant Egyptian pyramids, Cyrus’ builders blended three styles with quiet dignity. Six stepped stone tiers like a Mesopotamian ziggurat supported an Iranian gabled stone house trimmed with **Lydian-Ionian** carvings.\n\n<span class=\"para-ref\">[3.2]</span> Raising the chamber six steps off the ground also obeyed Persian religious rules against a dead body touching sacred earth. Builders raised the tomb six stepped tiers off the ground to respect Zoroastrian earth purity. Later ancient writers described a golden coffin inside beside a short inscription asking visitors not to begrudge Cyrus his memorial. Beside a golden coffin and Babylonian tapestries, a short Persian inscription asked visitors not to begrudge Cyrus that small patch of stone.",
+          "text": "<span class=\"para-ref\">[3.1]</span> Half a mile across the grass at **Pasargadae** stands a lonely monument of white limestone eleven metres tall: the **Tomb of Cyrus**. Rejecting giant Egyptian pyramids, Cyrus’ builders blended three styles with quiet dignity. Six stepped stone tiers like a Mesopotamian ziggurat held an Iranian gabled stone house trimmed with **Lydian-Ionian** carvings.\n\n<span class=\"para-ref\">[3.2]</span> Raising the chamber six steps high respected Persian rules against a dead body touching sacred earth. Inside lay a golden coffin and Babylonian tapestries. **Arrian** records its short inscription asking visitors not to begrudge Cyrus his small patch of earth.",
+          "content": "<span class=\"para-ref\">[3.1]</span> Half a mile across the grass at **Pasargadae** stands a lonely monument of white limestone eleven metres tall: the **Tomb of Cyrus**. Rejecting giant Egyptian pyramids, Cyrus’ builders blended three styles with quiet dignity. Six stepped stone tiers like a Mesopotamian ziggurat held an Iranian gabled stone house trimmed with **Lydian-Ionian** carvings.\n\n<span class=\"para-ref\">[3.2]</span> Raising the chamber six steps high respected Persian rules against a dead body touching sacred earth. Inside lay a golden coffin and Babylonian tapestries. **Arrian** records its short inscription asking visitors not to begrudge Cyrus his small patch of earth.",
           "inlineSourceIds": [
             "src_persia_1_3_b"
           ],
@@ -3368,7 +3370,7 @@
             "eyebrow": "Funerary Monument • c. 530 BC",
             "title": "Three Worlds United in Cyrus’ Tomb",
             "placement": "stage",
-            "prose_hash": "37a36ebcf8a9"
+            "prose_hash": "09fdfd509931"
           }
         },
         {
@@ -3378,11 +3380,11 @@
           "theme_heading": "A Wineskin of Blood—or a Recovered King? (530 BC)",
           "act_title": "Beat 4: A Wineskin of Blood—or a Recovered King? — Why do ancient authors disagree over the circumstances of Cyrus’ death in 530 BC?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> In 530 BC, after naming his eldest son **Cambyses II** as heir, the ageing king rode north-east to guard Persia’s steppe border. What happened next sparked fierce ancient debate over the circumstances of Cyrus’ death. In **Herodotus’** famous version—one of several stories he heard—Cyrus attacked the nomadic Massagetae led by **Queen Tomyris**.",
-            "<span class=\"para-ref\">[4.2]</span> Following **Croesus’** sly trick, Cyrus left strong wine in camp to trap Tomyris’ son **Spargapises**, who killed himself in shame. Tomyris then crushed the Persians, killed Cyrus, and dipped his head in a wineskin of blood to \"quench his thirst\". Yet **Ctesias** blamed a javelin wound fighting the Derbices, Xenophon described a peaceful deathbed, and Pasargadae’s tomb proves his body came home."
+            "<span class=\"para-ref\">[4.1]</span> In 530 BC, after naming his eldest son **Cambyses II** as heir, Cyrus rode north-east to guard Persia’s steppe border. Fierce debate still clouds the circumstances of Cyrus’ death. In **Herodotus’** famous tale, one of several stories he heard, Cyrus attacked the nomadic Massagetae led by **Queen Tomyris**.",
+            "<span class=\"para-ref\">[4.2]</span> Using **Croesus’** sly trick, Cyrus left strong wine in camp to trap Tomyris’ son **Spargapises**, who killed himself in shame. Tomyris crushed the Persians, killed Cyrus, and dipped his head in a wineskin of blood to \"quench his thirst\". Pasargadae’s tomb proves Cyrus’ body returned home, though OCR exams stress **Herodotus’** account."
           ],
-          "text": "<span class=\"para-ref\">[4.1]</span> In 530 BC, after naming his eldest son **Cambyses II** as heir, the ageing king rode north-east to guard Persia’s steppe border. What happened next sparked fierce ancient debate over the circumstances of Cyrus’ death. In **Herodotus’** famous version—one of several stories he heard—Cyrus attacked the nomadic Massagetae led by **Queen Tomyris**.\n\n<span class=\"para-ref\">[4.2]</span> Following **Croesus’** sly trick, Cyrus left strong wine in camp to trap Tomyris’ son **Spargapises**, who killed himself in shame. Tomyris then crushed the Persians, killed Cyrus, and dipped his head in a wineskin of blood to \"quench his thirst\". Pasargadae’s tomb proves Cyrus’s body returned home to Persis (for OCR Period Study exams prioritise **Herodotus’s** Massagetae account rather than non-spec later stories).",
-          "content": "<span class=\"para-ref\">[4.1]</span> In 530 BC, after naming his eldest son **Cambyses II** as heir, the ageing king rode north-east to guard Persia’s steppe border. What happened next sparked fierce ancient debate over the circumstances of Cyrus’ death. In **Herodotus’** famous version—one of several stories he heard—Cyrus attacked the nomadic Massagetae led by **Queen Tomyris**.\n\n<span class=\"para-ref\">[4.2]</span> Following **Croesus’** sly trick, Cyrus left strong wine in camp to trap Tomyris’ son **Spargapises**, who killed himself in shame. Tomyris then crushed the Persians, killed Cyrus, and dipped his head in a wineskin of blood to \"quench his thirst\". Pasargadae’s tomb proves Cyrus’s body returned home to Persis (for OCR Period Study exams prioritise **Herodotus’s** Massagetae account rather than non-spec later stories).",
+          "text": "<span class=\"para-ref\">[4.1]</span> In 530 BC, after naming his eldest son **Cambyses II** as heir, Cyrus rode north-east to guard Persia’s steppe border. Fierce debate still clouds the circumstances of Cyrus’ death. In **Herodotus’** famous tale, one of several stories he heard, Cyrus attacked the nomadic Massagetae led by **Queen Tomyris**.\n\n<span class=\"para-ref\">[4.2]</span> Using **Croesus’** sly trick, Cyrus left strong wine in camp to trap Tomyris’ son **Spargapises**, who killed himself in shame. Tomyris crushed the Persians, killed Cyrus, and dipped his head in a wineskin of blood to \"quench his thirst\". Pasargadae’s tomb proves Cyrus’ body returned home, though OCR exams stress **Herodotus’** account.",
+          "content": "<span class=\"para-ref\">[4.1]</span> In 530 BC, after naming his eldest son **Cambyses II** as heir, Cyrus rode north-east to guard Persia’s steppe border. Fierce debate still clouds the circumstances of Cyrus’ death. In **Herodotus’** famous tale, one of several stories he heard, Cyrus attacked the nomadic Massagetae led by **Queen Tomyris**.\n\n<span class=\"para-ref\">[4.2]</span> Using **Croesus’** sly trick, Cyrus left strong wine in camp to trap Tomyris’ son **Spargapises**, who killed himself in shame. Tomyris crushed the Persians, killed Cyrus, and dipped his head in a wineskin of blood to \"quench his thirst\". Pasargadae’s tomb proves Cyrus’ body returned home, though OCR exams stress **Herodotus’** account.",
           "image": "/images/ocr_ancient/persia_tomyris_cyrus_rubens.jpg",
           "image_alt": "Peter Paul Rubens oil painting showing Queen Tomyris ordering Cyrus’ severed head dipped into a bowl of blood",
           "caption": "Peter Paul Rubens, Head of Cyrus Brought to Queen Tomyris (c. 1622–1623, MFA Boston), dramatising Herodotus 1.214’s moralised story of Cyrus’ defeat by the Massagetae.",
@@ -3433,7 +3435,7 @@
             "title": "From Anshan Vassal to ‘Father’ of an Empire",
             "placement": "post_stage_5",
             "continuity_anchor": "Throughout these gains, co-opting elites kept provinces loyal—earning Cyrus the title ‘father’ in Herodotus (3.89), though unconquered Egypt and fraternal rivalry lay ahead.",
-            "prose_hash": "1c5e6f3cdc15"
+            "prose_hash": "6cff4d260665"
           }
         }
       ],
@@ -3447,7 +3449,7 @@
           "summary": "Cyrus built a royal capital in Persis on the site of his victory over Astyages, employing Lydian, Ionian, Babylonian, and Elamite masons to showcase imperial unity.",
           "step": 1,
           "heading": "Why did Cyrus begin the construction of Pasargadae using foreign craftsmen?",
-          "prose_hash": "aa81b9079d"
+          "prose_hash": "7d348fd5e0"
         },
         {
           "stage": 2,
@@ -3469,7 +3471,7 @@
           "summary": "Its austere white limestone design fused a six-tier Mesopotamian/Elamite stepped plinth, an Iranian gabled chamber, and Lydian-Ionian stone mouldings while protecting sacred earth.",
           "step": 3,
           "heading": "What made Cyrus’ limestone tomb at Pasargadae architecturally distinctive?",
-          "prose_hash": "e4ab2a8c92"
+          "prose_hash": "7df6b9b491"
         },
         {
           "stage": 4,
@@ -3480,7 +3482,7 @@
           "summary": "Herodotus moralised Cyrus’ death via Queen Tomyris’ wineskin of blood among the Massagetae, whereas Ctesias blamed the Derbices, Xenophon gave a peaceful deathbed, and Pasargadae’s tomb proves his body returned.",
           "step": 4,
           "heading": "Why do ancient authors disagree over the circumstances of Cyrus’ death in 530 BC?",
-          "prose_hash": "6bf27c962f"
+          "prose_hash": "6074935670"
         },
         {
           "stage": 5,
@@ -3504,7 +3506,7 @@
             "question": "Why did Cyrus begin the construction of Pasargadae using foreign craftsmen?",
             "answer": "To give highland Persis a ceremonial capital worthy of empire, blending Lydian-Ionian ashlar stonecutting with Babylonian and Elamite artistry.",
             "step": 1,
-            "prose_hash": "aa81b9079d"
+            "prose_hash": "7d348fd5e0"
           },
           {
             "stage": 2,
@@ -3522,7 +3524,7 @@
             "question": "What made Cyrus’ limestone tomb at Pasargadae architecturally distinctive?",
             "answer": "It united a six-step Mesopotamian/Elamite plinth, an Iranian pitched-roof chamber, and Lydian-Ionian stone mouldings in dignified restraint.",
             "step": 3,
-            "prose_hash": "e4ab2a8c92"
+            "prose_hash": "7df6b9b491"
           },
           {
             "stage": 4,
@@ -3531,7 +3533,7 @@
             "question": "Why do ancient authors disagree over the circumstances of Cyrus’ death in 530 BC?",
             "answer": "Herodotus framed Tomyris’ revenge around hubris, Ctesias placed his mortal wound against the Derbices, Xenophon wrote an idealised deathbed speech, yet Pasargadae’s tomb proves his body was recovered.",
             "step": 4,
-            "prose_hash": "6bf27c962f"
+            "prose_hash": "6074935670"
           },
           {
             "stage": 5,
@@ -4439,14 +4441,14 @@
           "question": "How do Herodotus' account of Cyrus' death and the physical evidence at Pasargadae stand in tension?",
           "q": "How do Herodotus' account of Cyrus' death and the physical evidence at Pasargadae stand in tension?",
           "options": [
-            "Herodotus describes frontier slaughter and blood, yet the royal memorial proves his body returned",
+            "Herodotus’ tale dipped his head in blood, while Pasargadae’s tomb proves Cyrus’ body returned",
             "Persian inscriptions boast he drowned at sea, while Greek vases show natural death",
             "Massagetae warriors burned his golden coffin, whereas Babylonian chronicles claim he ruled forty years",
             "Herodotus insists Cambyses buried him in Babylon, while Pasargadae holds only empty stone steps"
           ],
           "correct": 0,
-          "answer": "Herodotus describes frontier slaughter and blood, yet the royal memorial proves his body returned",
-          "a": "Herodotus describes frontier slaughter and blood, yet the royal memorial proves his body returned",
+          "answer": "Herodotus’ tale dipped his head in blood, while Pasargadae’s tomb proves Cyrus’ body returned",
+          "a": "Herodotus’ tale dipped his head in blood, while Pasargadae’s tomb proves Cyrus’ body returned",
           "explanation": "While Herodotus' tragic story warns against hubris, the royal monument in Persis demonstrates that Persians recovered and buried their founder."
         },
         {
@@ -4515,7 +4517,8 @@
           }
         ]
       },
-      "enquiry_question": "What do Pasargadae’s gardens and Cyrus’ death reveal about his kingship?"
+      "enquiry_question": "What do Pasargadae’s gardens and Cyrus’ death reveal about his kingship?",
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_2_1",
@@ -4610,7 +4613,7 @@
             "stage": 4,
             "tier": "schema",
             "question": "How do Herodotus' account of Cyrus' death and the physical evidence at Pasargadae stand in tension?",
-            "answer": "Herodotus describes frontier slaughter and blood, yet the royal memorial proves his body returned",
+            "answer": "Herodotus’ tale dipped his head in blood, while Pasargadae’s tomb proves Cyrus’ body returned",
             "explanation": "While Herodotus' tragic story warns against hubris, the royal monument in Persis demonstrates that Persians recovered and buried their founder."
           }
         ]
@@ -4661,11 +4664,11 @@
           "theme_heading": "An Eye Doctor’s Grudge—or the Last Superpower Standing?",
           "act_title": "Beat 1: An Eye Doctor’s Grudge—or the Last Superpower Standing? — Why did Cambyses II target Saite Egypt after succeeding Cyrus in 530 BC?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> In Herodotus’ court gossip, **Cambyses’ conquest of Egypt** started over a marriage insult. Angry at being sent to Persia, an Egyptian eye-doctor tricked **Cambyses II** into asking **Pharaoh Amasis II** (570–526 BC) for his daughter. Unwilling to hand over his own child, Amasis sent Nitetis—daughter of the deposed king Apries—dressed in royal gold instead.",
-            "<span class=\"para-ref\">[1.2]</span> Behind that palace tale lay cold strategic logic. Cyrus had conquered Media, Lydia, and Babylon, leaving grain-rich **Saite Egypt** as the last rival superpower—and Croesus’ former ally from **547 BC**. Four patient years of preparation (**530–526 BC**) prove Cambyses marched south after succeeding Cyrus in 530 BC to finish his father’s map."
+            "<span class=\"para-ref\">[1.1]</span> In Herodotus’ court gossip, **Cambyses’ conquest of Egypt** started over a marriage insult. Angry at being sent to Persia, an Egyptian eye-doctor tricked **Cambyses II** into asking **Pharaoh Amasis II** (570–526 BC) for his daughter. Unwilling to lose his child, Amasis sent Nitetis, daughter of deposed Pharaoh Apries, dressed in gold instead.",
+            "<span class=\"para-ref\">[1.2]</span> Behind that palace tale lay cold logic. Cyrus had conquered Media, Lydia, and Babylon, leaving grain-rich Saite **Egypt** as the last rival power and Croesus’ old ally from **547 BC**. Four patient years of build-up (**530–526 BC**) show Cambyses marched south after succeeding Cyrus in 530 BC to finish his map."
           ],
-          "text": "<span class=\"para-ref\">[1.1]</span> In Herodotus’ court gossip, **Cambyses’ conquest of Egypt** started over a marriage insult. Angry at being sent to Persia, an Egyptian eye-doctor tricked **Cambyses II** into asking **Pharaoh Amasis II** (570–526 BC) for his daughter. Unwilling to hand over his own child, Amasis sent Nitetis—daughter of the deposed king Apries—dressed in royal gold instead.\n\n<span class=\"para-ref\">[1.2]</span> Behind that palace tale lay cold strategic logic. Cyrus had conquered Media, Lydia, and Babylon, leaving grain-rich Saite **Egypt** as the last rival superpower—and Croesus’ former ally from **547 BC**. Four patient years of preparation (**530–526 BC**) prove Cambyses marched south after succeeding Cyrus in 530 BC to finish his father’s map.",
-          "content": "<span class=\"para-ref\">[1.1]</span> In Herodotus’ court gossip, **Cambyses’ conquest of Egypt** started over a marriage insult. Angry at being sent to Persia, an Egyptian eye-doctor tricked **Cambyses II** into asking **Pharaoh Amasis II** (570–526 BC) for his daughter. Unwilling to hand over his own child, Amasis sent Nitetis—daughter of the deposed king Apries—dressed in royal gold instead.\n\n<span class=\"para-ref\">[1.2]</span> Behind that palace tale lay cold strategic logic. Cyrus had conquered Media, Lydia, and Babylon, leaving grain-rich Saite **Egypt** as the last rival superpower—and Croesus’ former ally from **547 BC**. Four patient years of preparation (**530–526 BC**) prove Cambyses marched south after succeeding Cyrus in 530 BC to finish his father’s map.",
+          "text": "<span class=\"para-ref\">[1.1]</span> In Herodotus’ court gossip, **Cambyses’ conquest of Egypt** started over a marriage insult. Angry at being sent to Persia, an Egyptian eye-doctor tricked **Cambyses II** into asking **Pharaoh Amasis II** (570–526 BC) for his daughter. Unwilling to lose his child, Amasis sent Nitetis, daughter of deposed Pharaoh Apries, dressed in gold instead.\n\n<span class=\"para-ref\">[1.2]</span> Behind that palace tale lay cold logic. Cyrus had conquered Media, Lydia, and Babylon, leaving grain-rich Saite **Egypt** as the last rival power and Croesus’ old ally from **547 BC**. Four patient years of build-up (**530–526 BC**) show Cambyses marched south after succeeding Cyrus in 530 BC to finish his map.",
+          "content": "<span class=\"para-ref\">[1.1]</span> In Herodotus’ court gossip, **Cambyses’ conquest of Egypt** started over a marriage insult. Angry at being sent to Persia, an Egyptian eye-doctor tricked **Cambyses II** into asking **Pharaoh Amasis II** (570–526 BC) for his daughter. Unwilling to lose his child, Amasis sent Nitetis, daughter of deposed Pharaoh Apries, dressed in gold instead.\n\n<span class=\"para-ref\">[1.2]</span> Behind that palace tale lay cold logic. Cyrus had conquered Media, Lydia, and Babylon, leaving grain-rich Saite **Egypt** as the last rival power and Croesus’ old ally from **547 BC**. Four patient years of build-up (**530–526 BC**) show Cambyses marched south after succeeding Cyrus in 530 BC to finish his map.",
           "image": "/images/ocr_ancient/persia_saite_amasis_met.png",
           "image_alt": "Polished dark basalt 26th-Dynasty Saite Egyptian sculpture at the Metropolitan Museum of Art",
           "caption": "Dark basalt sculpture from 26th-Dynasty Saite Egypt (Metropolitan Museum of Art): prosperous Nile grain wealth and Greek alliances made Pharaoh Amasis II Persia’s sole remaining Near Eastern rival.",
@@ -4815,7 +4818,7 @@
           "summary": "While Herodotus told court gossip about Pharaoh Amasis II substituting Princess Nitetis, strategically Egypt was the last wealthy Near Eastern superpower and former ally of Lydia.",
           "step": 1,
           "heading": "Why did Cambyses II target Saite Egypt after succeeding Cyrus in 530 BC?",
-          "prose_hash": "84348116d4"
+          "prose_hash": "f0e570d1ac"
         },
         {
           "stage": 2,
@@ -4872,7 +4875,7 @@
             "question": "Why did Cambyses II target Saite Egypt after succeeding Cyrus in 530 BC?",
             "answer": "Beyond Herodotus’ Nitetis marriage story, Saite Egypt under Amasis II was the last independent Near Eastern superpower and former ally of Croesus.",
             "step": 1,
-            "prose_hash": "84348116d4"
+            "prose_hash": "f0e570d1ac"
           },
           {
             "stage": 2,
@@ -5787,14 +5790,14 @@
           "question": "Why was conquering Egypt economically and politically monumental for the Achaemenid Empire?",
           "q": "Why was conquering Egypt economically and politically monumental for the Achaemenid Empire?",
           "options": [
-            "Grain-rich Saite Egypt was the last rival superpower standing",
+            "Grain-rich Saite Egypt was the last rival power standing",
             "It handed Persia direct control of rich silver mines in southern Spain",
             "It forced Sparta and Athens to abandon all coastal cities in Ionia",
             "It allowed Cambyses to move Persia’s royal capital west to Cyrene"
           ],
           "correct": 0,
-          "answer": "Grain-rich Saite Egypt was the last rival superpower standing",
-          "a": "Grain-rich Saite Egypt was the last rival superpower standing",
+          "answer": "Grain-rich Saite Egypt was the last rival power standing",
+          "a": "Grain-rich Saite Egypt was the last rival power standing",
           "explanation": "Controlling Egypt united all four great Near Eastern empires (Media, Lydia, Babylonia, Egypt) under Persia."
         },
         {
@@ -5863,7 +5866,8 @@
           }
         ]
       },
-      "enquiry_question": "How did Cambyses II cross the Sinai desert and conquer Egypt?"
+      "enquiry_question": "How did Cambyses II cross the Sinai desert and conquer Egypt?",
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_2_2",
@@ -5931,7 +5935,7 @@
           {
             "stage": 1,
             "question": "Why was conquering Egypt economically and politically monumental for the Achaemenid Empire?",
-            "answer": "Grain-rich Saite Egypt was the last rival superpower standing",
+            "answer": "Grain-rich Saite Egypt was the last rival power standing",
             "explanation": "Controlling Egypt united all four great Near Eastern empires (Media, Lydia, Babylonia, Egypt) under Persia."
           },
           {
@@ -7287,7 +7291,8 @@
         ]
       },
       "spine_mode": "thematic",
-      "enquiry_question": "Did Cambyses stab Egypt’s Apis bull, or did priests slander him?"
+      "enquiry_question": "Did Cambyses stab Egypt’s Apis bull, or did priests slander him?",
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_2_3",
@@ -7433,11 +7438,11 @@
           "theme_heading": "A Secret Murder—and a Herald Shouting in Syria (March 522 BC)",
           "act_title": "Beat 1: A Secret Murder—and a Herald Shouting in Syria (March 522 BC) — What crisis erupted across the Persian Empire in spring 522 BC while Cambyses was in Egypt?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> For over three years (525–522 BC), **Cambyses II** stayed far away in Egypt, and nobles back in Iran grew restless. In March 522 BC, riders galloped through the provinces shouting that **Cambyses** was deposed and his younger brother **Bardiya**—called Smerdis by Herodotus—was now Great King. Across Babylon and Iran, cities swiftly backed him.",
-            "<span class=\"para-ref\">[1.2]</span> According to **Darius** and **Herodotus**, that news stunned Cambyses for one chilling reason: years earlier, a jealous Cambyses had allegedly ordered **Bardiya secretly murdered** by his courtier Prexaspes! Riding north through Syria with his young spear-guard Darius beside him, Cambyses raced home to crush the revolt—and died on the road."
+            "<span class=\"para-ref\">[1.1]</span> For over three years (525–522 BC), **Cambyses II** stayed far away in Egypt, and nobles in Iran grew restless. In March 522 BC, riders galloped through provinces shouting that **Cambyses** was deposed and his younger brother **Bardiya**, called Smerdis by Herodotus, was Great King. Across Babylon and Iran, cities swiftly backed him.",
+            "<span class=\"para-ref\">[1.2]</span> According to **Darius** and **Herodotus**, that news stunned Cambyses for one chilling reason. Years earlier, jealous Cambyses had ordered **Bardiya secretly murdered** by his courtier Prexaspes. Riding north through Syria with his young spear-guard Darius beside him, Cambyses raced home to crush the revolt and died on the road."
           ],
-          "text": "<span class=\"para-ref\">[1.1]</span> For over three years (525–522 BC), **Cambyses II** stayed far away in Egypt, and nobles back in Iran grew restless. In March 522 BC, riders galloped through the provinces shouting that **Cambyses** was deposed and his younger brother **Bardiya**—called Smerdis by Herodotus—was now Great King. Across Babylon and Iran, cities swiftly backed him.\n\n<span class=\"para-ref\">[1.2]</span> According to **Darius** and **Herodotus**, that news stunned Cambyses for one chilling reason: years earlier, a jealous Cambyses had allegedly ordered **Bardiya secretly murdered** by his courtier Prexaspes! Riding north through Syria with his young spear-guard Darius beside him, Cambyses raced home to crush the revolt—and died on the road.",
-          "content": "<span class=\"para-ref\">[1.1]</span> For over three years (525–522 BC), **Cambyses II** stayed far away in Egypt, and nobles back in Iran grew restless. In March 522 BC, riders galloped through the provinces shouting that **Cambyses** was deposed and his younger brother **Bardiya**—called Smerdis by Herodotus—was now Great King. Across Babylon and Iran, cities swiftly backed him.\n\n<span class=\"para-ref\">[1.2]</span> According to **Darius** and **Herodotus**, that news stunned Cambyses for one chilling reason: years earlier, a jealous Cambyses had allegedly ordered **Bardiya secretly murdered** by his courtier Prexaspes! Riding north through Syria with his young spear-guard Darius beside him, Cambyses raced home to crush the revolt—and died on the road.",
+          "text": "<span class=\"para-ref\">[1.1]</span> For over three years (525–522 BC), **Cambyses II** stayed far away in Egypt, and nobles in Iran grew restless. In March 522 BC, riders galloped through provinces shouting that **Cambyses** was deposed and his younger brother **Bardiya**, called Smerdis by Herodotus, was Great King. Across Babylon and Iran, cities swiftly backed him.\n\n<span class=\"para-ref\">[1.2]</span> According to **Darius** and **Herodotus**, that news stunned Cambyses for one chilling reason. Years earlier, jealous Cambyses had ordered **Bardiya secretly murdered** by his courtier Prexaspes. Riding north through Syria with his young spear-guard Darius beside him, Cambyses raced home to crush the revolt and died on the road.",
+          "content": "<span class=\"para-ref\">[1.1]</span> For over three years (525–522 BC), **Cambyses II** stayed far away in Egypt, and nobles in Iran grew restless. In March 522 BC, riders galloped through provinces shouting that **Cambyses** was deposed and his younger brother **Bardiya**, called Smerdis by Herodotus, was Great King. Across Babylon and Iran, cities swiftly backed him.\n\n<span class=\"para-ref\">[1.2]</span> According to **Darius** and **Herodotus**, that news stunned Cambyses for one chilling reason. Years earlier, jealous Cambyses had ordered **Bardiya secretly murdered** by his courtier Prexaspes. Riding north through Syria with his young spear-guard Darius beside him, Cambyses raced home to crush the revolt and died on the road.",
           "image": "/images/ocr_ancient/persia_susa_guards_louvre.jpg",
           "image_alt": "Polychrome glazed-brick frieze of a bearded Persian royal spearman guard from Susa in the Louvre Museum",
           "caption": "Glazed-brick frieze of a Persian royal spearman (\"lance-bearer\", Louvre Sb 3320): Darius himself served as King Cambyses II’s royal lance-bearer in Egypt when rebellion broke out back in Iran in 522 BC."
@@ -7490,11 +7495,11 @@
           "theme_heading": "Feeling for Missing Ears in the Dark: Overthrowing Smerdis/Gaumata",
           "act_title": "Beat 3: Feeling for Missing Ears in the Dark: Overthrowing Smerdis/Gaumata — How did Darius and six nobles carry out Darius’ overthrow of Smerdis/Bardiya/Gaumata?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> Whoever ruled Persia from March to September 522 BC won wide popularity among conquered subjects. **Herodotus** (3.67) noted he granted every province a three-year break from taxes and military service, so all Asia mourned his fall. Why, then, did **Darius** launch the overthrow of **Bardiya**—called Smerdis by Herodotus—that autumn?",
-            "<span class=\"para-ref\">[3.2]</span> Darius and Herodotus claimed the ruler was not Cyrus’ son at all, but a lookalike Median priest named **Gaumata** the Magian. In Herodotus’ palace thriller, noble **Otanes** asked his daughter Phaidyme to feel the sleeping king’s head, proving he had no ears. On 29 September 522 BC, Darius and **six Persian nobles** stormed Sikayauvati fortress and stabbed him dead."
+            "<span class=\"para-ref\">[3.1]</span> Whoever ruled Persia from March to September 522 BC won wide praise from subject peoples. **Herodotus** (3.67) noted he gave every province a three-year break from taxes and army service, so all Asia mourned his fall. Why then did **Darius** launch the overthrow of **Bardiya**, called Smerdis by Herodotus, that autumn?",
+            "<span class=\"para-ref\">[3.2]</span> Darius and Herodotus claimed the king was not Cyrus’ son, but a lookalike Median priest named **Gaumata** the Magian. Noble **Otanes** asked his daughter Phaidyme to feel the sleeping king’s head, proving he had no ears. On 29 September 522 BC, Darius and **six Persian nobles** stormed Sikayauvati fort and stabbed him dead."
           ],
-          "text": "<span class=\"para-ref\">[3.1]</span> Whoever ruled Persia from March to September 522 BC won wide popularity among conquered subjects. **Herodotus** (3.67) noted he granted every province a three-year break from taxes and military service, so all Asia mourned his fall. Why, then, did **Darius** launch the overthrow of **Bardiya**—called Smerdis by Herodotus—that autumn?\n\n<span class=\"para-ref\">[3.2]</span> Darius and Herodotus claimed the ruler was not Cyrus’ son at all, but a lookalike Median priest named **Gaumata** the Magian. In Herodotus’ palace thriller, noble **Otanes** asked his daughter Phaidyme to feel the sleeping king’s head, proving he had no ears. On 29 September 522 BC, Darius and **six Persian nobles** stormed Sikayauvati fortress and stabbed him dead.",
-          "content": "<span class=\"para-ref\">[3.1]</span> Whoever ruled Persia from March to September 522 BC won wide popularity among conquered subjects. **Herodotus** (3.67) noted he granted every province a three-year break from taxes and military service, so all Asia mourned his fall. Why, then, did **Darius** launch the overthrow of **Bardiya**—called Smerdis by Herodotus—that autumn?\n\n<span class=\"para-ref\">[3.2]</span> Darius and Herodotus claimed the ruler was not Cyrus’ son at all, but a lookalike Median priest named **Gaumata** the Magian. In Herodotus’ palace thriller, noble **Otanes** asked his daughter Phaidyme to feel the sleeping king’s head, proving he had no ears. On 29 September 522 BC, Darius and **six Persian nobles** stormed Sikayauvati fortress and stabbed him dead.",
+          "text": "<span class=\"para-ref\">[3.1]</span> Whoever ruled Persia from March to September 522 BC won wide praise from subject peoples. **Herodotus** (3.67) noted he gave every province a three-year break from taxes and army service, so all Asia mourned his fall. Why then did **Darius** launch the overthrow of **Bardiya**, called Smerdis by Herodotus, that autumn?\n\n<span class=\"para-ref\">[3.2]</span> Darius and Herodotus claimed the king was not Cyrus’ son, but a lookalike Median priest named **Gaumata** the Magian. Noble **Otanes** asked his daughter Phaidyme to feel the sleeping king’s head, proving he had no ears. On 29 September 522 BC, Darius and **six Persian nobles** stormed Sikayauvati fort and stabbed him dead.",
+          "content": "<span class=\"para-ref\">[3.1]</span> Whoever ruled Persia from March to September 522 BC won wide praise from subject peoples. **Herodotus** (3.67) noted he gave every province a three-year break from taxes and army service, so all Asia mourned his fall. Why then did **Darius** launch the overthrow of **Bardiya**, called Smerdis by Herodotus, that autumn?\n\n<span class=\"para-ref\">[3.2]</span> Darius and Herodotus claimed the king was not Cyrus’ son, but a lookalike Median priest named **Gaumata** the Magian. Noble **Otanes** asked his daughter Phaidyme to feel the sleeping king’s head, proving he had no ears. On 29 September 522 BC, Darius and **six Persian nobles** stormed Sikayauvati fort and stabbed him dead.",
           "inlineSourceIds": [
             "src_persia_2_3_c"
           ],
@@ -7523,7 +7528,7 @@
             "eyebrow": "March–September 522 BC",
             "title": "How Darius Overthrew Bardiya / Gaumata",
             "placement": "stage",
-            "prose_hash": "69fa01ac15af"
+            "prose_hash": "d116d2b0e710"
           }
         },
         {
@@ -7533,11 +7538,11 @@
           "theme_heading": "Securing the Throne and Nine Rebellions (Autumn 522 BC)",
           "act_title": "Beat 4: Securing the Throne and Nine Rebellions — How did Darius secure power when nine provinces rebelled in 522 BC?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> Killing the king did not automatically make twenty-eight-year-old **Darius** rightful ruler, since his own father **Hystaspes** was still alive. Herodotus told a tall tale that Darius’ groom tricked his horse into neighing first at dawn. In reality, Darius married Cyrus’ daughters **Atossa** and Artystone—plus Bardiya’s daughter Parmys—to tie himself to Cyrus’ house.",
-            "<span class=\"para-ref\">[4.2]</span> Darius also rewarded the **Seven Persian Conspirators** with high honours and claimed a shared royal ancestor named **Achaemenes**. Yet provinces that had cheered Bardiya’s three-year tax relief refused to accept the coup. Almost immediately in autumn 522 BC, nine rebellions exploded across the empire—including **Babylon** and Cyrus’ own homeland of Persis under Vahyazdata."
+            "<span class=\"para-ref\">[4.1]</span> Killing the king did not make twenty-eight-year-old **Darius** rightful heir, since his own father **Hystaspes** still lived. Herodotus told how Darius’ groom tricked his horse into neighing first at dawn. In truth, Darius wed Cyrus’ daughters **Atossa** and Artystone, plus Bardiya’s daughter Parmys, tying himself to Cyrus’ house.",
+            "<span class=\"para-ref\">[4.2]</span> Darius rewarded the **Seven Persian Conspirators** with high honours and claimed a shared ancestor named **Achaemenes**. Yet provinces that loved Bardiya’s three-year tax break rejected the coup. In autumn 522 BC, nine revolts broke out across the empire, including **Babylon** and Cyrus’ homeland of Persis under Vahyazdata."
           ],
-          "text": "<span class=\"para-ref\">[4.1]</span> Killing the king did not automatically make twenty-eight-year-old **Darius** rightful ruler, since his own father **Hystaspes** was still alive. Herodotus told a tall tale that Darius’ groom tricked his horse into neighing first at dawn. In reality, Darius married Cyrus’ daughters **Atossa** and Artystone—plus Bardiya’s daughter Parmys—to tie himself to Cyrus’ house.\n\n<span class=\"para-ref\">[4.2]</span> Darius also rewarded the **Seven Persian Conspirators** with high honours and claimed a shared royal ancestor named **Achaemenes**. Yet provinces that had cheered Bardiya’s three-year tax relief refused to accept the coup. Almost immediately in autumn 522 BC, nine rebellions exploded across the empire—including **Babylon** and Cyrus’ own homeland of Persis under Vahyazdata.",
-          "content": "<span class=\"para-ref\">[4.1]</span> Killing the king did not automatically make twenty-eight-year-old **Darius** rightful ruler, since his own father **Hystaspes** was still alive. Herodotus told a tall tale that Darius’ groom tricked his horse into neighing first at dawn. In reality, Darius married Cyrus’ daughters **Atossa** and Artystone—plus Bardiya’s daughter Parmys—to tie himself to Cyrus’ house.\n\n<span class=\"para-ref\">[4.2]</span> Darius also rewarded the **Seven Persian Conspirators** with high honours and claimed a shared royal ancestor named **Achaemenes**. Yet provinces that had cheered Bardiya’s three-year tax relief refused to accept the coup. Almost immediately in autumn 522 BC, nine rebellions exploded across the empire—including **Babylon** and Cyrus’ own homeland of Persis under Vahyazdata.",
+          "text": "<span class=\"para-ref\">[4.1]</span> Killing the king did not make twenty-eight-year-old **Darius** rightful heir, since his own father **Hystaspes** still lived. Herodotus told how Darius’ groom tricked his horse into neighing first at dawn. In truth, Darius wed Cyrus’ daughters **Atossa** and Artystone, plus Bardiya’s daughter Parmys, tying himself to Cyrus’ house.\n\n<span class=\"para-ref\">[4.2]</span> Darius rewarded the **Seven Persian Conspirators** with high honours and claimed a shared ancestor named **Achaemenes**. Yet provinces that loved Bardiya’s three-year tax break rejected the coup. In autumn 522 BC, nine revolts broke out across the empire, including **Babylon** and Cyrus’ homeland of Persis under Vahyazdata.",
+          "content": "<span class=\"para-ref\">[4.1]</span> Killing the king did not make twenty-eight-year-old **Darius** rightful heir, since his own father **Hystaspes** still lived. Herodotus told how Darius’ groom tricked his horse into neighing first at dawn. In truth, Darius wed Cyrus’ daughters **Atossa** and Artystone, plus Bardiya’s daughter Parmys, tying himself to Cyrus’ house.\n\n<span class=\"para-ref\">[4.2]</span> Darius rewarded the **Seven Persian Conspirators** with high honours and claimed a shared ancestor named **Achaemenes**. Yet provinces that loved Bardiya’s three-year tax break rejected the coup. In autumn 522 BC, nine revolts broke out across the empire, including **Babylon** and Cyrus’ homeland of Persis under Vahyazdata.",
           "image": "/images/ocr_ancient/persia_darius_cylinder_seal_bm.jpg",
           "image_alt": "Impression of the British Museum chalcedony cylinder seal of Darius the Great hunting lions beneath Ahuramazda",
           "caption": "Royal Cylinder Seal of Darius I found at Thebes in Egypt (British Museum, BM 89132): trilingual cuneiform proclaims \"I am Darius, the Great King\" beneath the winged symbol of Ahuramazda."
@@ -7599,7 +7604,7 @@
           "summary": "While Cambyses lingered in Egypt, heralds proclaimed his younger brother Bardiya (Smerdis) Great King across Iran and Babylon—though Darius and Herodotus claimed Bardiya was already secretly dead.",
           "step": 1,
           "heading": "What crisis erupted across the empire in spring 522 BC while Cambyses was away?",
-          "prose_hash": "51fbf7a960"
+          "prose_hash": "886093e2b7"
         },
         {
           "stage": 2,
@@ -7621,7 +7626,7 @@
           "summary": "Despite the ruler’s popular three-year tax holiday, Darius and six Persian nobles (including Otanes and Gobryas) stormed Sikayauvati fortress in Media and stabbed him to death as an earless Magian impostor.",
           "step": 3,
           "heading": "How did Darius and six nobles overthrow Smerdis/Bardiya/Gaumata?",
-          "prose_hash": "688b677a27"
+          "prose_hash": "1504f732ab"
         },
         {
           "stage": 4,
@@ -7633,7 +7638,7 @@
           "summary": "Darius married Cyrus’ daughters Atossa and Artystone, rewarded the Seven Conspirators, and claimed Achaemenes—yet nine provinces including Persis and Babylon immediately erupted into rebellion.",
           "step": 4,
           "heading": "How did Darius secure power when nine provinces rebelled in 522 BC?",
-          "prose_hash": "3a2403bef0"
+          "prose_hash": "15b2ef808f"
         },
         {
           "stage": 5,
@@ -7658,7 +7663,7 @@
             "question": "What crisis erupted across the empire in spring 522 BC while Cambyses was away?",
             "answer": "Provinces recognised Cyrus’ younger son Bardiya (Smerdis) as king in March 522 BC while Cambyses II was still stationed in Egypt.",
             "step": 1,
-            "prose_hash": "51fbf7a960"
+            "prose_hash": "886093e2b7"
           },
           {
             "stage": 2,
@@ -7676,7 +7681,7 @@
             "question": "How did Darius and six nobles overthrow Smerdis/Bardiya/Gaumata?",
             "answer": "Darius and six Persian aristocrats stormed Sikayauvati fortress in Media on 29 September 522 BC and assassinated the ruler, branding him Gaumata the Magian.",
             "step": 3,
-            "prose_hash": "688b677a27"
+            "prose_hash": "1504f732ab"
           },
           {
             "stage": 4,
@@ -7685,7 +7690,7 @@
             "question": "How did Darius secure power when nine provinces rebelled in 522 BC?",
             "answer": "Darius wed Cyrus’ daughters Atossa and Artystone, rewarded his six co-conspirators, and invoked Achaemenes, though nine provinces including Persis and Babylon immediately rebelled.",
             "step": 4,
-            "prose_hash": "3a2403bef0"
+            "prose_hash": "15b2ef808f"
           },
           {
             "stage": 5,
@@ -8565,7 +8570,7 @@
           "explanation": "\"By the favour of Ahuramazda I am King\" is the refrain of Darius’ Bisitun proclamation."
         },
         {
-          "stage": 4,
+          "stage": 5,
           "question": "What cosmic force of rebellion and falsehood did Darius accuse Gaumata and the nine rebel kings of following?",
           "q": "What cosmic force of rebellion and falsehood did Darius accuse Gaumata and the nine rebel kings of following?",
           "options": [
@@ -8680,7 +8685,8 @@
           }
         ]
       },
-      "enquiry_question": "Did Darius overthrow a Magian impostor in 522 BC or usurp Bardiya?"
+      "enquiry_question": "Did Darius overthrow a Magian impostor in 522 BC or usurp Bardiya?",
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_3_1",
@@ -8885,11 +8891,11 @@
           "theme_heading": "Carved Bull Columns and Peaceful Gift-Bearers at Persepolis",
           "act_title": "Beat 3: Carved Bull Columns and Peaceful Gift-Bearers at Persepolis — How did Persepolis showcase Darius’ vision of cooperative empire?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> High in his Persian homeland around 518 BC, Darius cut a giant stone terrace into Mount Rahmat to found **Persepolis** (*Parsa*). Towering twenty-metre columns topped with double-headed bulls held up the **Apadana** audience hall and royal treasury. Thousands of clay **Persepolis Fortification Tablets** show that men and women workers—not whipped slaves—received measured rations of barley, wine, and beer.",
-            "<span class=\"para-ref\">[3.2]</span> Along the **Apadana staircases**, sculptors carved twenty-three subject nations climbing side by side with gifts: Arabians leading camels, Lydians carrying gold bowls, and Indians bearing gold dust. Persian ushers gently held visitors by the hand. Unlike Assyrian reliefs of blinded captives, **Persepolis** pictured the empire lifting up Darius’ throne in calm, voluntary harmony."
+            "<span class=\"para-ref\">[3.1]</span> High in Persis around 518 BC, Darius cut a giant stone terrace into Mount Rahmat to found **Persepolis** (*Parsa*). Tall twenty-metre bull columns held up the **Apadana** hall and treasury. Clay **Persepolis Fortification Tablets** prove paid workers, not whipped slaves, drew daily rations of barley, wine, and beer.",
+            "<span class=\"para-ref\">[3.2]</span> Along the **Apadana stairs**, twenty-three nations climbed side by side bearing gifts: Arabians with camels, Lydians with gold bowls, and Indians with gold dust. Persian ushers held guests gently by the hand. Unlike cruel Assyrian scenes, **Persepolis** showed subjects lifting Darius’ throne in calm harmony."
           ],
-          "text": "<span class=\"para-ref\">[3.1]</span> High in his Persian homeland around 518 BC, Darius cut a giant stone terrace into Mount Rahmat to found **Persepolis** (*Parsa*). Towering twenty-metre columns topped with double-headed bulls held up the **Apadana** audience hall and royal treasury. Thousands of clay **Persepolis Fortification Tablets** show that men and women workers—not whipped slaves—received measured rations of barley, wine, and beer.\n\n<span class=\"para-ref\">[3.2]</span> Along the **Apadana staircases**, sculptors carved twenty-three subject nations climbing side by side with gifts: Arabians leading camels, Lydians carrying gold bowls, and Indians bearing gold dust. Persian ushers gently held visitors by the hand. Unlike Assyrian reliefs of blinded captives, **Persepolis** pictured the empire lifting up Darius’ throne in calm, voluntary harmony.",
-          "content": "<span class=\"para-ref\">[3.1]</span> High in his Persian homeland around 518 BC, Darius cut a giant stone terrace into Mount Rahmat to found **Persepolis** (*Parsa*). Towering twenty-metre columns topped with double-headed bulls held up the **Apadana** audience hall and royal treasury. Thousands of clay **Persepolis Fortification Tablets** show that men and women workers—not whipped slaves—received measured rations of barley, wine, and beer.\n\n<span class=\"para-ref\">[3.2]</span> Along the **Apadana staircases**, sculptors carved twenty-three subject nations climbing side by side with gifts: Arabians leading camels, Lydians carrying gold bowls, and Indians bearing gold dust. Persian ushers gently held visitors by the hand. Unlike Assyrian reliefs of blinded captives, **Persepolis** pictured the empire lifting up Darius’ throne in calm, voluntary harmony.",
+          "text": "<span class=\"para-ref\">[3.1]</span> High in Persis around 518 BC, Darius cut a giant stone terrace into Mount Rahmat to found **Persepolis** (*Parsa*). Tall twenty-metre bull columns held up the **Apadana** hall and treasury. Clay **Persepolis Fortification Tablets** prove paid workers, not whipped slaves, drew daily rations of barley, wine, and beer.\n\n<span class=\"para-ref\">[3.2]</span> Along the **Apadana stairs**, twenty-three nations climbed side by side bearing gifts: Arabians with camels, Lydians with gold bowls, and Indians with gold dust. Persian ushers held guests gently by the hand. Unlike cruel Assyrian scenes, **Persepolis** showed subjects lifting Darius’ throne in calm harmony.",
+          "content": "<span class=\"para-ref\">[3.1]</span> High in Persis around 518 BC, Darius cut a giant stone terrace into Mount Rahmat to found **Persepolis** (*Parsa*). Tall twenty-metre bull columns held up the **Apadana** hall and treasury. Clay **Persepolis Fortification Tablets** prove paid workers, not whipped slaves, drew daily rations of barley, wine, and beer.\n\n<span class=\"para-ref\">[3.2]</span> Along the **Apadana stairs**, twenty-three nations climbed side by side bearing gifts: Arabians with camels, Lydians with gold bowls, and Indians with gold dust. Persian ushers held guests gently by the hand. Unlike cruel Assyrian scenes, **Persepolis** showed subjects lifting Darius’ throne in calm harmony.",
           "image": "/images/ocr_ancient/persia_persepolis_terrace_columns.jpg",
           "image_alt": "Monumental carved limestone double-headed bull column capital from Darius I’s Apadana at Persepolis",
           "caption": "Carved grey limestone double-headed bull column capital from the Apadana audience hall at Persepolis (National Museum of Iran), engineered to cradle giant Lebanon cedar roof beams.",
@@ -8947,11 +8953,11 @@
           "theme_heading": "Twenty Satrapies, Gold Darics, and the Seven-Day Royal Road",
           "act_title": "Beat 5: Twenty Satrapies, Gold Darics, and the Seven-Day Royal Road — How did Darius’ organisation and administration of the Persian Empire work?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> Palaces cost vast wealth, driving Darius’ organisation and administration of the Persian Empire. Where Cyrus accepted irregular gifts, Darius divided the realm into **twenty satrapies** under royal governors (satraps) and fixed an exact annual silver tribute, while rich **India** paid in gold dust. Because Persia stayed tax-free, nobles mocked Darius in **Herodotus (3.89)** as a \"shopkeeper\".",
-            "<span class=\"para-ref\">[5.2]</span> To help trade and army pay, Darius minted the **98%-pure gold Daric** stamped with the running Royal Archer. Along the **1,677-mile Royal Road** from **Susa to Sardis**, 111 relay stations kept fresh horses ready so royal couriers rode a ninety-day walk in seven days. Meanwhile, royal secretaries and inspectors called the \"King’s Eyes and Ears\" watched every satrap."
+            "<span class=\"para-ref\">[5.1]</span> Grand palaces cost vast wealth, driving Darius’ organisation and administration of the Persian Empire. Where Cyrus took loose gifts, Darius split the realm into **twenty satrapies** under governors (satraps) and set fixed silver tribute, while **India** paid gold dust. Tax-free Persians mocked Darius in **Herodotus (3.89)** as a \"shopkeeper\".",
+            "<span class=\"para-ref\">[5.2]</span> Darius also minted 98%-pure gold **Daric** coins stamped with the running Royal Archer. Along the **1,677-mile Royal Road** from **Susa to Sardis**, 111 relay posts held fresh horses so riders covered a ninety-day walk in seven days. Meanwhile, \"King’s Eyes and Ears\" watched every satrap."
           ],
-          "text": "<span class=\"para-ref\">[5.1]</span> Palaces cost vast wealth, driving Darius’ organisation and administration of the Persian Empire. Where Cyrus accepted irregular gifts, Darius divided the realm into **twenty satrapies** under royal governors (satraps) and fixed an exact annual silver tribute, while rich **India** paid in gold dust. Because Persia stayed tax-free, nobles mocked Darius in **Herodotus (3.89)** as a \"shopkeeper\".\n\n<span class=\"para-ref\">[5.2]</span> To help trade and army pay, Darius minted the 98%-pure gold Daric stamped with the running Royal Archer. Along the **1,677-mile Royal Road** from **Susa to Sardis**, 111 relay stations kept fresh horses ready so royal couriers rode a ninety-day walk in seven days. Meanwhile, royal secretaries and inspectors called the \"King’s Eyes and Ears\" watched every satrap.",
-          "content": "<span class=\"para-ref\">[5.1]</span> Palaces cost vast wealth, driving Darius’ organisation and administration of the Persian Empire. Where Cyrus accepted irregular gifts, Darius divided the realm into **twenty satrapies** under royal governors (satraps) and fixed an exact annual silver tribute, while rich **India** paid in gold dust. Because Persia stayed tax-free, nobles mocked Darius in **Herodotus (3.89)** as a \"shopkeeper\".\n\n<span class=\"para-ref\">[5.2]</span> To help trade and army pay, Darius minted the 98%-pure gold Daric stamped with the running Royal Archer. Along the **1,677-mile Royal Road** from **Susa to Sardis**, 111 relay stations kept fresh horses ready so royal couriers rode a ninety-day walk in seven days. Meanwhile, royal secretaries and inspectors called the \"King’s Eyes and Ears\" watched every satrap.",
+          "text": "<span class=\"para-ref\">[5.1]</span> Grand palaces cost vast wealth, driving Darius’ organisation and administration of the Persian Empire. Where Cyrus took loose gifts, Darius split the realm into **twenty satrapies** under governors (satraps) and set fixed silver tribute, while **India** paid gold dust. Tax-free Persians mocked Darius in **Herodotus (3.89)** as a \"shopkeeper\".\n\n<span class=\"para-ref\">[5.2]</span> Darius also minted 98%-pure gold **Daric** coins stamped with the running Royal Archer. Along the **1,677-mile Royal Road** from **Susa to Sardis**, 111 relay posts held fresh horses so riders covered a ninety-day walk in seven days. Meanwhile, \"King’s Eyes and Ears\" watched every satrap.",
+          "content": "<span class=\"para-ref\">[5.1]</span> Grand palaces cost vast wealth, driving Darius’ organisation and administration of the Persian Empire. Where Cyrus took loose gifts, Darius split the realm into **twenty satrapies** under governors (satraps) and set fixed silver tribute, while **India** paid gold dust. Tax-free Persians mocked Darius in **Herodotus (3.89)** as a \"shopkeeper\".\n\n<span class=\"para-ref\">[5.2]</span> Darius also minted 98%-pure gold **Daric** coins stamped with the running Royal Archer. Along the **1,677-mile Royal Road** from **Susa to Sardis**, 111 relay posts held fresh horses so riders covered a ninety-day walk in seven days. Meanwhile, \"King’s Eyes and Ears\" watched every satrap.",
           "inlineSourceIds": [
             "src_persia_3_1_c"
           ],
@@ -8987,7 +8993,7 @@
                 "value_label": "20 vs 0"
               }
             ],
-            "prose_hash": "0b120c9b6842"
+            "prose_hash": "a985431b0bdf"
           }
         }
       ],
@@ -9027,7 +9033,7 @@
           "summary": "Built by ration-paid workers on a stone terrace in Persis, Persepolis’ bull-capital Apadana staircases carved twenty-three nations peacefully bearing gifts rather than chained in terror.",
           "step": 3,
           "heading": "How did Persepolis present the relationship between Darius and conquered peoples?",
-          "prose_hash": "a3fd6cf178",
+          "prose_hash": "bdc580e02e",
           "theme": "Ceremonial Persepolis",
           "dates": "Ceremonial Persepolis"
         },
@@ -9053,7 +9059,7 @@
           "summary": "Darius fixed annual silver and gold tribute across twenty satrapies, minted pure gold Darics, watched governors via \"King’s Eyes and Ears\", and linked Susa to Sardis via the 1,677-mile Royal Road.",
           "step": 5,
           "heading": "How did Darius’ organisation and administration of the Persian Empire work?",
-          "prose_hash": "99cdc281f2",
+          "prose_hash": "678839c5c2",
           "theme": "Satrapies & Royal Road",
           "dates": "Satrapies & Royal Road"
         }
@@ -9088,7 +9094,7 @@
             "question": "How did Persepolis present the relationship between Darius and conquered peoples?",
             "answer": "Built by paid workers, Persepolis’ Apadana reliefs showed twenty-three subject nations led gently by the hand to present peaceful gifts to the Great King.",
             "step": 3,
-            "prose_hash": "a3fd6cf178",
+            "prose_hash": "bdc580e02e",
             "theme": "Ceremonial Persepolis"
           },
           {
@@ -9108,7 +9114,7 @@
             "question": "How did Darius’ organisation and administration of the Persian Empire work?",
             "answer": "Twenty satrapies paid fixed tribute, pure gold Darics standardised coinage, and 111 relay stations along the 1,677-mile Royal Road sped royal orders and inspectors.",
             "step": 5,
-            "prose_hash": "99cdc281f2",
+            "prose_hash": "678839c5c2",
             "theme": "Satrapies & Royal Road"
           }
         ]
@@ -9917,14 +9923,14 @@
           "question": "What do the clay Persepolis Fortification Tablets prove about the thousands of people who built Persepolis?",
           "q": "What do the clay Persepolis Fortification Tablets prove about the thousands of people who built Persepolis?",
           "options": [
-            "Men and women workers—not whipped slaves—received rations of barley, wine, and beer",
+            "Men and women workers—not whipped slaves—drew rations of barley, wine, and beer",
             "Unpaid Greek and Babylonian prisoners of war laboured in heavy iron chains under Persian whips",
             "Only elite Median stonemasons from Ecbatana were permitted to carve the sacred stone terrace",
             "Royal Persian treasurers burned the clay building accounts once the Apadana palace was finished"
           ],
           "correct": 0,
-          "answer": "Men and women workers—not whipped slaves—received rations of barley, wine, and beer",
-          "a": "Men and women workers—not whipped slaves—received rations of barley, wine, and beer",
+          "answer": "Men and women workers—not whipped slaves—drew rations of barley, wine, and beer",
+          "a": "Men and women workers—not whipped slaves—drew rations of barley, wine, and beer",
           "explanation": "Elamite cuneiform ration tablets record carefully graded food and wine payments to male and female labourers and supervisors."
         },
         {
@@ -10026,14 +10032,14 @@
           "question": "Why did Persians call Darius a \"shopkeeper\" (merchant) compared with Cyrus as a \"father\" in Herodotus 3.89?",
           "q": "Why did Persians call Darius a \"shopkeeper\" (merchant) compared with Cyrus as a \"father\" in Herodotus 3.89?",
           "options": [
-            "Fixing an exact annual silver tribute across twenty satrapies instead of irregular gifts",
+            "Setting fixed silver tribute across twenty satrapies instead of loose gifts",
             "He minted pure gold Darics stamped with his own royal portrait to hire Greek island mercenaries",
             "He forced Persian nobles in Persis to pay the exact same annual silver tribute as subject peoples",
             "He spent more Persian silver on royal banquets in Susa than on military campaigns in Thrace"
           ],
           "correct": 0,
-          "answer": "Fixing an exact annual silver tribute across twenty satrapies instead of irregular gifts",
-          "a": "Fixing an exact annual silver tribute across twenty satrapies instead of irregular gifts",
+          "answer": "Setting fixed silver tribute across twenty satrapies instead of loose gifts",
+          "a": "Setting fixed silver tribute across twenty satrapies instead of loose gifts",
           "explanation": "Traditional Persian aristocrats disdained Darius’ systematic assessment of tribute and finances."
         },
         {
@@ -10133,7 +10139,8 @@
         ]
       },
       "spine_mode": "thematic",
-      "enquiry_question": "How did Darius crush nine revolts and organise a tax-paying superpower?"
+      "enquiry_question": "How did Darius crush nine revolts and organise a tax-paying superpower?",
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_3_2",
@@ -10195,7 +10202,7 @@
           {
             "stage": 3,
             "question": "What do the clay Persepolis Fortification Tablets prove about the thousands of people who built Persepolis?",
-            "answer": "Men and women workers—not whipped slaves—received rations of barley, wine, and beer",
+            "answer": "Men and women workers—not whipped slaves—drew rations of barley, wine, and beer",
             "explanation": "Elamite cuneiform ration tablets record carefully graded food and wine payments to male and female labourers and supervisors."
           },
           {
@@ -10279,11 +10286,11 @@
           "theme_heading": "Islands and Gold Dust: The Aegean Sea and India",
           "act_title": "Beat 1: Islands and Gold Dust: The Aegean Sea and India — How did Darius achieve Persian expansion into the Aegean Sea and the campaign in India?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> Having locked down his twenty satrapies, Darius pushed Persia’s borders outward east and west. Around 518 BC, he launched the campaign in India by hiring Greek navigator **Skylax of Caryanda** to explore the **Indus River** and Indian Ocean. Darius annexed the fertile **Indus Valley** (*Hindush*), which Herodotus (3.94) recorded paid 360 talents of gold dust yearly.",
-            "<span class=\"para-ref\">[1.2]</span> Westward, Persian expansion into the Aegean Sea began around 517 BC. Darius sent **Otanes** to conquer the rich island of **Samos**, installing **Syloson**—brother of the murdered Polycrates—as a loyal vassal ruler. Soon neighboring islands Chios and Lesbos bowed too."
+            "<span class=\"para-ref\">[1.1]</span> With twenty satrapies secure, Darius pushed Persia’s borders east and west. Around 518 BC, he began the campaign in India by hiring Greek sailor Skylax of Caryanda to map the **Indus River** and ocean. Darius took the rich **Indus Valley** (*Hindush*), which Herodotus (3.94) said paid 360 talents of gold dust yearly.",
+            "<span class=\"para-ref\">[1.2]</span> Westward, Persian expansion into the Aegean Sea began around 517 BC. Darius sent **Otanes** to take the rich island of **Samos**, naming **Syloson** (brother of slain Polycrates) as loyal client ruler. Soon Chios and Lesbos yielded too."
           ],
-          "text": "<span class=\"para-ref\">[1.1]</span> Having locked down his twenty satrapies, Darius pushed Persia’s borders outward east and west. Around 518 BC, he launched the campaign in India by hiring Greek navigator Skylax of Caryanda to explore the **Indus River** and Indian Ocean. Darius annexed the fertile **Indus Valley** (*Hindush*), which Herodotus (3.94) recorded paid 360 talents of gold dust yearly.\n\n<span class=\"para-ref\">[1.2]</span> Westward, Persian expansion into the Aegean Sea began around 517 BC. Darius sent **Otanes** to conquer the rich island of **Samos**, installing **Syloson**—brother of the murdered Polycrates—as a loyal vassal ruler. Soon neighbouring islands Chios and Lesbos bowed too.",
-          "content": "<span class=\"para-ref\">[1.1]</span> Having locked down his twenty satrapies, Darius pushed Persia’s borders outward east and west. Around 518 BC, he launched the campaign in India by hiring Greek navigator Skylax of Caryanda to explore the **Indus River** and Indian Ocean. Darius annexed the fertile **Indus Valley** (*Hindush*), which Herodotus (3.94) recorded paid 360 talents of gold dust yearly.\n\n<span class=\"para-ref\">[1.2]</span> Westward, Persian expansion into the Aegean Sea began around 517 BC. Darius sent **Otanes** to conquer the rich island of **Samos**, installing **Syloson**—brother of the murdered Polycrates—as a loyal vassal ruler. Soon neighbouring islands Chios and Lesbos bowed too.",
+          "text": "<span class=\"para-ref\">[1.1]</span> With twenty satrapies secure, Darius pushed Persia’s borders east and west. Around 518 BC, he began the campaign in India by hiring Greek sailor Skylax of Caryanda to map the **Indus River** and ocean. Darius took the rich **Indus Valley** (*Hindush*), which Herodotus (3.94) said paid 360 talents of gold dust yearly.\n\n<span class=\"para-ref\">[1.2]</span> Westward, Persian expansion into the Aegean Sea began around 517 BC. Darius sent **Otanes** to take the rich island of **Samos**, naming **Syloson** (brother of slain Polycrates) as loyal client ruler. Soon Chios and Lesbos yielded too.",
+          "content": "<span class=\"para-ref\">[1.1]</span> With twenty satrapies secure, Darius pushed Persia’s borders east and west. Around 518 BC, he began the campaign in India by hiring Greek sailor Skylax of Caryanda to map the **Indus River** and ocean. Darius took the rich **Indus Valley** (*Hindush*), which Herodotus (3.94) said paid 360 talents of gold dust yearly.\n\n<span class=\"para-ref\">[1.2]</span> Westward, Persian expansion into the Aegean Sea began around 517 BC. Darius sent **Otanes** to take the rich island of **Samos**, naming **Syloson** (brother of slain Polycrates) as loyal client ruler. Soon Chios and Lesbos yielded too.",
           "inlineSourceIds": [
             "src_persia_3_2_a"
           ],
@@ -10310,7 +10317,7 @@
             "eyebrow": "Twin Frontier Drives (c. 518–517 BC)",
             "title": "Expansion East to India and West Into the Aegean",
             "placement": "stage",
-            "prose_hash": "9d72e7354cc7"
+            "prose_hash": "e160330c87c2"
           }
         },
         {
@@ -10320,11 +10327,11 @@
           "theme_heading": "Boat-Bridges Into Europe: The War With the Scythians (c. 513 BC)",
           "act_title": "Beat 2: Boat-Bridges Into Europe: The War With the Scythians (c. 513 BC) — What did Darius lose and gain in the war with the Scythians?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Around 513 BC, Darius marched into Europe for the war with the Scythians. Samian engineer **Mandrokles** lashed ships together across the **Bosporus** strait so Darius’ huge army crossed from Asia, while Ionian Greek tyrants sailed ahead to bridge the wide **River Danube**. North of the Danube, however, nomadic Scythians refused to stand and fight.",
-            "<span class=\"para-ref\">[2.2]</span> Burning grass and filling wells as they rode back, Scythian horse-archers wore down Darius’ columns. They even mocked him with a riddle gift of a bird, a mouse, a frog, and five arrows. Only the loyalty of **Histiaeus of Miletus**, who stopped other Greeks breaking the **Danube bridge**, saved Darius’ retreat. Even so, general Megabazus conquered Thrace and won earth and water from **King Amyntas of Macedon**."
+            "<span class=\"para-ref\">[2.1]</span> Around 513 BC, Darius marched into Europe for the war with the Scythians. Samian engineer Mandrokles lashed ships across the **Bosporus** strait for Darius’ host, while Ionian Greek rulers bridged the wide **River Danube**. North of the Danube, nomadic Scythians refused pitched battle.",
+            "<span class=\"para-ref\">[2.2]</span> Burning grass and filling wells as they rode back, Scythian riders wore down Darius’ columns. They sent a riddle gift of a bird, a mouse, a frog, and five arrows. Only **Histiaeus of Miletus**, stopping Greeks breaking the **Danube bridge**, saved Darius’ retreat, while Megabazus won Thrace and **Macedon**."
           ],
-          "text": "<span class=\"para-ref\">[2.1]</span> Around 513 BC, Darius marched into Europe for the war with the Scythians. Samian engineer Mandrokles lashed ships together across the **Bosporus** strait so Darius’ huge army crossed from Asia, while Ionian Greek tyrants sailed ahead to bridge the wide **River Danube**. North of the Danube, however, nomadic Scythians refused to stand and fight.\n\n<span class=\"para-ref\">[2.2]</span> Burning grass and filling wells as they rode back, Scythian horse-archers wore down Darius’ columns. They even mocked him with a riddle gift of a bird, a mouse, a frog, and five arrows. Only the loyalty of **Histiaeus of Miletus**, who stopped other Greeks breaking the **Danube bridge**, saved Darius’ retreat. Even so, general Megabazus conquered Thrace and won earth and water from King Amyntas of **Macedon**.",
-          "content": "<span class=\"para-ref\">[2.1]</span> Around 513 BC, Darius marched into Europe for the war with the Scythians. Samian engineer Mandrokles lashed ships together across the **Bosporus** strait so Darius’ huge army crossed from Asia, while Ionian Greek tyrants sailed ahead to bridge the wide **River Danube**. North of the Danube, however, nomadic Scythians refused to stand and fight.\n\n<span class=\"para-ref\">[2.2]</span> Burning grass and filling wells as they rode back, Scythian horse-archers wore down Darius’ columns. They even mocked him with a riddle gift of a bird, a mouse, a frog, and five arrows. Only the loyalty of **Histiaeus of Miletus**, who stopped other Greeks breaking the **Danube bridge**, saved Darius’ retreat. Even so, general Megabazus conquered Thrace and won earth and water from King Amyntas of **Macedon**.",
+          "text": "<span class=\"para-ref\">[2.1]</span> Around 513 BC, Darius marched into Europe for the war with the Scythians. Samian engineer Mandrokles lashed ships across the **Bosporus** strait for Darius’ host, while Ionian Greek rulers bridged the wide **River Danube**. North of the Danube, nomadic Scythians refused pitched battle.\n\n<span class=\"para-ref\">[2.2]</span> Burning grass and filling wells as they rode back, Scythian riders wore down Darius’ columns. They sent a riddle gift of a bird, a mouse, a frog, and five arrows. Only **Histiaeus of Miletus**, stopping Greeks breaking the **Danube bridge**, saved Darius’ retreat, while Megabazus won Thrace and **Macedon**.",
+          "content": "<span class=\"para-ref\">[2.1]</span> Around 513 BC, Darius marched into Europe for the war with the Scythians. Samian engineer Mandrokles lashed ships across the **Bosporus** strait for Darius’ host, while Ionian Greek rulers bridged the wide **River Danube**. North of the Danube, nomadic Scythians refused pitched battle.\n\n<span class=\"para-ref\">[2.2]</span> Burning grass and filling wells as they rode back, Scythian riders wore down Darius’ columns. They sent a riddle gift of a bird, a mouse, a frog, and five arrows. Only **Histiaeus of Miletus**, stopping Greeks breaking the **Danube bridge**, saved Darius’ retreat, while Megabazus won Thrace and **Macedon**.",
           "image": "/images/ocr_ancient/persia_scythian_gold_warriors.jpg",
           "image_alt": "Ancient golden Solokha comb carved with armoured Scythian horseman and foot warriors in combat",
           "caption": "Golden Scythian comb from the Solokha royal barrow (late 5th–early 4th century BC, State Hermitage Museum), illustrating the trousered nomadic horsemen who frustrated Darius north of the Danube."
@@ -10395,11 +10402,11 @@
           "theme_heading": "Desertion at Lade, Ruined Miletus, and Smart Reforms (494–493 BC)",
           "act_title": "Beat 5: Desertion at Lade, Ruined Miletus, and Smart Reforms (494–493 BC) — How did the Ionian Revolt end and what were its consequences?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> Retreating from burning Sardis, the Greeks were beaten at Ephesus, and Athens quickly pulled its twenty ships home. Yet the revolt spread to Cyprus and Caria for five fierce years until Persian land and Phoenician naval forces closed on Miletus in 494 BC. At the **Battle of Lade**, **353 Ionian triremes** faced **600 Persian ships**—until Samian and Lesbian crews lost heart under tough drills and deserted mid-battle.",
-            "<span class=\"para-ref\">[5.2]</span> Persia stormed **Miletus**, killed its men, enslaved women and children to the Persian Gulf, and burned Apollo’s shrine at **Didyma**—causing Athenians to weep in the theatre. Yet the consequences of the **Ionian Revolt** showed Persian shrewdness as well as iron force. In 493 BC, Artaphernes banned inter-city wars, measured Ionian land fairly without raising tribute, and set the stage to punish Athens and Eretria."
+            "<span class=\"para-ref\">[5.1]</span> Greeks retreated from burning Sardis, lost at Ephesus, and Athens pulled back its twenty ships. Yet revolt spread to Cyprus and Caria until Persian troops and Phoenician ships cornered Miletus in 494 BC. At the **Battle of Lade**, **353 Ionian ships** met **600 Persian ships** until Samian and Lesbian crews deserted mid-battle.",
+            "<span class=\"para-ref\">[5.2]</span> Persia stormed **Miletus**, slew its men, enslaved women and children, and burned Apollo’s shrine at **Didyma**. Yet the consequences of the **Ionian Revolt** mixed force with tact. In 493 BC Artaphernes banned city wars and taxed Ionian land fairly, while readying to punish Athens and Eretria."
           ],
-          "text": "<span class=\"para-ref\">[5.1]</span> Retreating from burning Sardis, the Greeks were beaten at Ephesus, and Athens quickly pulled its twenty ships home. Yet the revolt spread to Cyprus and Caria for five fierce years until Persian land and Phoenician naval forces closed on Miletus in 494 BC. At the **Battle of Lade**, **353 Ionian triremes** faced **600 Persian ships**—until Samian and Lesbian crews lost heart under tough drills and deserted mid-battle.\n\n<span class=\"para-ref\">[5.2]</span> Persia stormed **Miletus**, killed its men, enslaved women and children to the Persian Gulf, and burned Apollo’s shrine at **Didyma**—causing Athenians to weep in the theatre. Yet the consequences of the **Ionian Revolt** showed Persian shrewdness as well as iron force. In 493 BC, Artaphernes banned inter-city wars, measured Ionian land fairly without raising tribute, and set the stage to punish Athens and Eretria.",
-          "content": "<span class=\"para-ref\">[5.1]</span> Retreating from burning Sardis, the Greeks were beaten at Ephesus, and Athens quickly pulled its twenty ships home. Yet the revolt spread to Cyprus and Caria for five fierce years until Persian land and Phoenician naval forces closed on Miletus in 494 BC. At the **Battle of Lade**, **353 Ionian triremes** faced **600 Persian ships**—until Samian and Lesbian crews lost heart under tough drills and deserted mid-battle.\n\n<span class=\"para-ref\">[5.2]</span> Persia stormed **Miletus**, killed its men, enslaved women and children to the Persian Gulf, and burned Apollo’s shrine at **Didyma**—causing Athenians to weep in the theatre. Yet the consequences of the **Ionian Revolt** showed Persian shrewdness as well as iron force. In 493 BC, Artaphernes banned inter-city wars, measured Ionian land fairly without raising tribute, and set the stage to punish Athens and Eretria.",
+          "text": "<span class=\"para-ref\">[5.1]</span> Greeks retreated from burning Sardis, lost at Ephesus, and Athens pulled back its twenty ships. Yet revolt spread to Cyprus and Caria until Persian troops and Phoenician ships cornered Miletus in 494 BC. At the **Battle of Lade**, **353 Ionian ships** met **600 Persian ships** until Samian and Lesbian crews deserted mid-battle.\n\n<span class=\"para-ref\">[5.2]</span> Persia stormed **Miletus**, slew its men, enslaved women and children, and burned Apollo’s shrine at **Didyma**. Yet the consequences of the **Ionian Revolt** mixed force with tact. In 493 BC Artaphernes banned city wars and taxed Ionian land fairly, while readying to punish Athens and Eretria.",
+          "content": "<span class=\"para-ref\">[5.1]</span> Greeks retreated from burning Sardis, lost at Ephesus, and Athens pulled back its twenty ships. Yet revolt spread to Cyprus and Caria until Persian troops and Phoenician ships cornered Miletus in 494 BC. At the **Battle of Lade**, **353 Ionian ships** met **600 Persian ships** until Samian and Lesbian crews deserted mid-battle.\n\n<span class=\"para-ref\">[5.2]</span> Persia stormed **Miletus**, slew its men, enslaved women and children, and burned Apollo’s shrine at **Didyma**. Yet the consequences of the **Ionian Revolt** mixed force with tact. In 493 BC Artaphernes banned city wars and taxed Ionian land fairly, while readying to punish Athens and Eretria.",
           "inlineSourceIds": [
             "src_persia_3_2_c"
           ],
@@ -10426,7 +10433,7 @@
                 "title": "Athens and Eretria Targeted"
               }
             ],
-            "prose_hash": "8f6c4ae9122b"
+            "prose_hash": "202597af5b23"
           }
         }
       ],
@@ -10440,7 +10447,7 @@
           "summary": "Otanes conquered Samos to give Persia its first major Aegean island base, while Skylax explored the Indus River before Darius annexed India (Hindush), yielding 360 talents of gold dust yearly.",
           "step": 1,
           "heading": "How did Darius achieve expansion into the Aegean Sea and the campaign in India?",
-          "prose_hash": "54e7fa3fbd"
+          "prose_hash": "66166545d1"
         },
         {
           "stage": 2,
@@ -10451,7 +10458,7 @@
           "summary": "Crossing boat-bridges over the Bosporus and Danube, Darius failed to pin down nomadic Scythian scorched-earth horsemen, yet Histiaeus saved the Danube bridge and Megabazus subdued Thrace and Macedon.",
           "step": 2,
           "heading": "What were the mixed results of Darius’ war with the Scythians?",
-          "prose_hash": "0cf07464c6"
+          "prose_hash": "2dbe575364"
         },
         {
           "stage": 3,
@@ -10484,7 +10491,7 @@
           "summary": "Samian and Lesbian desertions handed Persia victory at the Battle of Lade (494 BC) and destroyed Miletus, yet Artaphernes set fair taxes across Ionia while Darius vowed revenge on Athens and Eretria.",
           "step": 5,
           "heading": "Why did the Ionian Revolt collapse at Lade and what were its consequences?",
-          "prose_hash": "e3a7f2dacb"
+          "prose_hash": "340271e63c"
         }
       ],
       "causal_domino_spine": {
@@ -10497,7 +10504,7 @@
             "question": "How did Darius achieve expansion into the Aegean Sea and the campaign in India?",
             "answer": "Otanes conquered Samos in the Aegean while Skylax explored the Indus before Darius annexed gold-rich India (Hindush).",
             "step": 1,
-            "prose_hash": "54e7fa3fbd"
+            "prose_hash": "66166545d1"
           },
           {
             "stage": 2,
@@ -10506,7 +10513,7 @@
             "question": "What were the mixed results of Darius’ war with the Scythians?",
             "answer": "Scorched-earth Scythian nomads forced Darius back across Histiaeus’ Danube bridge, yet Persia gained Thrace and Macedon’s submission.",
             "step": 2,
-            "prose_hash": "0cf07464c6"
+            "prose_hash": "2dbe575364"
           },
           {
             "stage": 3,
@@ -10533,7 +10540,7 @@
             "question": "Why did the Ionian Revolt collapse at Lade and what were its consequences?",
             "answer": "Greek desertion at Lade (494 BC) doomed Miletus; Artaphernes pacified Ionia with fair land taxes while Darius targeted Eretria and Athens.",
             "step": 5,
-            "prose_hash": "e3a7f2dacb"
+            "prose_hash": "340271e63c"
           }
         ]
       },
@@ -11220,14 +11227,14 @@
           "question": "How did the nomadic Scythians defeat Darius’ attempt to force a decisive pitched battle north of the Danube?",
           "q": "How did the nomadic Scythians defeat Darius’ attempt to force a decisive pitched battle north of the Danube?",
           "options": [
-            "Scorched-earth retreat—burning grass, filling wells, and harassing foraging parties",
+            "Burning grass and filling wells while wearing down Darius’ columns",
             "They trapped Darius’ baggage train inside a narrow mountain pass near Thrace",
             "They hired Ionian mercenaries to burn Mandrokles’ boat-bridge across the Danube",
             "They built triple earthen ramparts to halt the Persian cavalry advance"
           ],
           "correct": 0,
-          "answer": "Scorched-earth retreat—burning grass, filling wells, and harassing foraging parties",
-          "a": "Scorched-earth retreat—burning grass, filling wells, and harassing foraging parties",
+          "answer": "Burning grass and filling wells while wearing down Darius’ columns",
+          "a": "Burning grass and filling wells while wearing down Darius’ columns",
           "explanation": "Mobile Scythian horse-archers had no cities to defend and starved Darius’ advancing columns."
         },
         {
@@ -11516,7 +11523,8 @@
           }
         ]
       },
-      "enquiry_question": "Why did Darius’ empire reach the Danube, and why did Ionia revolt?"
+      "enquiry_question": "Why did Darius’ empire reach the Danube, and why did Ionia revolt?",
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_3_3",
@@ -11590,7 +11598,7 @@
           {
             "stage": 2,
             "question": "How did the nomadic Scythians defeat Darius’ attempt to force a decisive pitched battle north of the Danube?",
-            "answer": "Scorched-earth retreat—burning grass, filling wells, and harassing foraging parties",
+            "answer": "Burning grass and filling wells while wearing down Darius’ columns",
             "explanation": "Mobile Scythian horse-archers had no cities to defend and starved Darius’ advancing columns."
           },
           {
@@ -11662,11 +11670,11 @@
           "theme_heading": "Tyrants Sacked for Democracies: Mardonius’ Expedition (493–492 BC)",
           "act_title": "Beat 1: Tyrants Sacked for Democracies: Mardonius’ Expedition (493–492 BC) — Why was Mardonius’ political reform in Ionia in 492 BC so surprising?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> In spring 492 BC, Darius sent his young son-in-law—Gobryas’ son—to lead **Mardonius’ expedition of 493–492 BC** westward. Reaching **Ionia**, Mardonius astonished the Greek world (**Herodotus 6.43**) by deposing the remaining Ionian tyrants and setting up democracies across the cities! Removing hated tyrants kept Ionian ports loyal while he crossed the Hellespont.",
-            "<span class=\"para-ref\">[1.2]</span> Marching through Europe, Mardonius took gold-rich **Thasos** and forced **Thrace** and Macedon firmly under Persian rule. Yet as his fleet rounded stormy **Mount Athos**, a fierce north gale smashed roughly 300 ships against the cliffs and drowned twenty thousand men, forcing him back to Asia."
+            "<span class=\"para-ref\">[1.1]</span> In spring 492 BC, Darius sent Gobryas’ son to lead **Mardonius’ expedition of 493–492 BC** westward. Reaching **Ionia**, Mardonius shocked the Greek world (**Herodotus 6.43**) by removing remaining Ionian tyrants and setting up democracies! Dropping hated tyrants kept Ionian ports loyal while he crossed the Hellespont.",
+            "<span class=\"para-ref\">[1.2]</span> Marching into Europe, Mardonius took gold-rich **Thasos** and held **Thrace** and Macedon firmly under Persian rule. Yet as his fleet rounded stormy **Mount Athos**, a fierce north gale wrecked around 300 ships on the cliffs and drowned twenty thousand men, forcing him back to Asia."
           ],
-          "text": "<span class=\"para-ref\">[1.1]</span> In spring 492 BC, Darius sent his young son-in-law—Gobryas’ son—to lead **Mardonius’ expedition of 493–492 BC** westward. Reaching **Ionia**, Mardonius astonished the Greek world (**Herodotus 6.43**) by deposing the remaining Ionian tyrants and setting up democracies across the cities! Removing hated tyrants kept Ionian ports loyal while he crossed the Hellespont.\n\n<span class=\"para-ref\">[1.2]</span> Marching through Europe, Mardonius took gold-rich **Thasos** and forced **Thrace** and Macedon firmly under Persian rule. Yet as his fleet rounded stormy **Mount Athos**, a fierce north gale smashed roughly 300 ships against the cliffs and drowned twenty thousand men, forcing him back to Asia.",
-          "content": "<span class=\"para-ref\">[1.1]</span> In spring 492 BC, Darius sent his young son-in-law—Gobryas’ son—to lead **Mardonius’ expedition of 493–492 BC** westward. Reaching **Ionia**, Mardonius astonished the Greek world (**Herodotus 6.43**) by deposing the remaining Ionian tyrants and setting up democracies across the cities! Removing hated tyrants kept Ionian ports loyal while he crossed the Hellespont.\n\n<span class=\"para-ref\">[1.2]</span> Marching through Europe, Mardonius took gold-rich **Thasos** and forced **Thrace** and Macedon firmly under Persian rule. Yet as his fleet rounded stormy **Mount Athos**, a fierce north gale smashed roughly 300 ships against the cliffs and drowned twenty thousand men, forcing him back to Asia.",
+          "text": "<span class=\"para-ref\">[1.1]</span> In spring 492 BC, Darius sent Gobryas’ son to lead **Mardonius’ expedition of 493–492 BC** westward. Reaching **Ionia**, Mardonius shocked the Greek world (**Herodotus 6.43**) by removing remaining Ionian tyrants and setting up democracies! Dropping hated tyrants kept Ionian ports loyal while he crossed the Hellespont.\n\n<span class=\"para-ref\">[1.2]</span> Marching into Europe, Mardonius took gold-rich **Thasos** and held **Thrace** and Macedon firmly under Persian rule. Yet as his fleet rounded stormy **Mount Athos**, a fierce north gale wrecked around 300 ships on the cliffs and drowned twenty thousand men, forcing him back to Asia.",
+          "content": "<span class=\"para-ref\">[1.1]</span> In spring 492 BC, Darius sent Gobryas’ son to lead **Mardonius’ expedition of 493–492 BC** westward. Reaching **Ionia**, Mardonius shocked the Greek world (**Herodotus 6.43**) by removing remaining Ionian tyrants and setting up democracies! Dropping hated tyrants kept Ionian ports loyal while he crossed the Hellespont.\n\n<span class=\"para-ref\">[1.2]</span> Marching into Europe, Mardonius took gold-rich **Thasos** and held **Thrace** and Macedon firmly under Persian rule. Yet as his fleet rounded stormy **Mount Athos**, a fierce north gale wrecked around 300 ships on the cliffs and drowned twenty thousand men, forcing him back to Asia.",
           "inlineSourceIds": [
             "src_persia_3_3_a"
           ],
@@ -11693,7 +11701,7 @@
             "eyebrow": "Mardonius’ Expedition (493–492 BC)",
             "title": "Political Reform, Northern Gains, and Naval Disaster",
             "placement": "stage",
-            "prose_hash": "f71e147ca283"
+            "prose_hash": "70b0c719b7b7"
           }
         },
         {
@@ -11862,7 +11870,7 @@
           "summary": "Mardonius wisely replaced Ionian tyrants with democracies to prevent new revolts and secured Thasos, Thrace, and Macedon—even though a storm off Mount Athos wrecked roughly 300 ships.",
           "step": 1,
           "heading": "What did Mardonius’ expedition of 493–492 BC achieve despite Mount Athos?",
-          "prose_hash": "c6518404b8"
+          "prose_hash": "ac741e8346"
         },
         {
           "stage": 2,
@@ -11919,7 +11927,7 @@
             "question": "What did Mardonius’ expedition of 493–492 BC achieve despite Mount Athos?",
             "answer": "Mardonius installed democracies across Ionia and re-subdued Thasos, Thrace, and Macedon before a gale off Mount Athos wrecked ~300 ships.",
             "step": 1,
-            "prose_hash": "c6518404b8"
+            "prose_hash": "ac741e8346"
           },
           {
             "stage": 2,
@@ -12937,7 +12945,8 @@
           }
         ]
       },
-      "enquiry_question": "Why did citizen hoplites defeat Darius’ expedition on the beach at Marathon?"
+      "enquiry_question": "Why did citizen hoplites defeat Darius’ expedition on the beach at Marathon?",
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_4_1",
@@ -13102,11 +13111,11 @@
           "theme_heading": "Iron Grip on the Nile and Euphrates: Crushing Egypt and Babylon (486–484 BC)",
           "act_title": "Beat 2: Iron Grip on the Nile and Euphrates: Crushing Egypt and Babylon (486–484 BC) — How did Xerxes carry out the suppression of revolts in Babylonia and Egypt?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Ignoring hot-headed courtiers who wanted Greece first, the new king prioritised the suppression of revolts in Babylonia and Egypt. Marching to the Nile in 485 BC, Xerxes swiftly crushed Egypt’s rebellion, linked to rebel pharaoh **Khababash**. He replaced Darius’ mild touch with stricter control and appointed his full brother **Achaemenes** as satrap (**Herodotus 7.7**).",
-            "<span class=\"para-ref\">[2.2]</span> Next, in 484 BC, two sudden revolts erupted in **Babylonia** under **Bel-shimanni** and Shamash-eriba, angry over heavy taxes. Xerxes’ general Megabyzus crushed them inside months, split Babylonia’s giant satrapy, and punished rebel estates. Herodotus later claimed Xerxes stole Marduk’s golden statue, yet Babylonian tablets show Esagila still functioned. Meanwhile, **Xerxes’ Daiva Inscription (XPh)** sternly celebrated smashing rebel shrines of false gods (*daivas*)."
+            "<span class=\"para-ref\">[2.1]</span> Blocking hot-heads pushing Greece first, Xerxes turned to the suppression of revolts in Babylonia and Egypt. Marching to the Nile in 485 BC, he crushed Egypt’s uprising linked to rebel Khababash. He set harsher rule and named his brother **Achaemenes** as satrap (**Herodotus 7.7**).",
+            "<span class=\"para-ref\">[2.2]</span> In 484 BC two revolts hit **Babylonia** under Bel-shimanni and Shamash-eriba over steep taxes. General Megabyzus crushed them fast and split Babylon’s giant province. While Herodotus claimed Xerxes took Marduk’s statue, tablets show Esagila still ran. Meanwhile, **Xerxes’** Daiva Inscription (XPh) hailed smashing rebel shrines of false gods (*daivas*)."
           ],
-          "text": "<span class=\"para-ref\">[2.1]</span> Ignoring hot-headed courtiers who wanted Greece first, the new king prioritised the suppression of revolts in Babylonia and Egypt. Marching to the Nile in 485 BC, Xerxes swiftly crushed Egypt’s rebellion, linked to rebel pharaoh Khababash. He replaced Darius’ mild touch with stricter control and appointed his full brother **Achaemenes** as satrap (**Herodotus 7.7**).\n\n<span class=\"para-ref\">[2.2]</span> Next, in 484 BC, two sudden revolts erupted in **Babylonia** under Bel-shimanni and Shamash-eriba, angry over heavy taxes. Xerxes’ general Megabyzus crushed them inside months, split Babylonia’s giant satrapy, and punished rebel estates. Herodotus later claimed Xerxes stole Marduk’s golden statue, yet Babylonian tablets show Esagila still functioned. Meanwhile, **Xerxes**’ Daiva Inscription (XPh) sternly celebrated smashing rebel shrines of false gods (*daivas*).",
-          "content": "<span class=\"para-ref\">[2.1]</span> Ignoring hot-headed courtiers who wanted Greece first, the new king prioritised the suppression of revolts in Babylonia and Egypt. Marching to the Nile in 485 BC, Xerxes swiftly crushed Egypt’s rebellion, linked to rebel pharaoh Khababash. He replaced Darius’ mild touch with stricter control and appointed his full brother **Achaemenes** as satrap (**Herodotus 7.7**).\n\n<span class=\"para-ref\">[2.2]</span> Next, in 484 BC, two sudden revolts erupted in **Babylonia** under Bel-shimanni and Shamash-eriba, angry over heavy taxes. Xerxes’ general Megabyzus crushed them inside months, split Babylonia’s giant satrapy, and punished rebel estates. Herodotus later claimed Xerxes stole Marduk’s golden statue, yet Babylonian tablets show Esagila still functioned. Meanwhile, **Xerxes**’ Daiva Inscription (XPh) sternly celebrated smashing rebel shrines of false gods (*daivas*).",
+          "text": "<span class=\"para-ref\">[2.1]</span> Blocking hot-heads pushing Greece first, Xerxes turned to the suppression of revolts in Babylonia and Egypt. Marching to the Nile in 485 BC, he crushed Egypt’s uprising linked to rebel Khababash. He set harsher rule and named his brother **Achaemenes** as satrap (**Herodotus 7.7**).\n\n<span class=\"para-ref\">[2.2]</span> In 484 BC two revolts hit **Babylonia** under Bel-shimanni and Shamash-eriba over steep taxes. General Megabyzus crushed them fast and split Babylon’s giant province. While Herodotus claimed Xerxes took Marduk’s statue, tablets show Esagila still ran. Meanwhile, **Xerxes’** Daiva Inscription (XPh) hailed smashing rebel shrines of false gods (*daivas*).",
+          "content": "<span class=\"para-ref\">[2.1]</span> Blocking hot-heads pushing Greece first, Xerxes turned to the suppression of revolts in Babylonia and Egypt. Marching to the Nile in 485 BC, he crushed Egypt’s uprising linked to rebel Khababash. He set harsher rule and named his brother **Achaemenes** as satrap (**Herodotus 7.7**).\n\n<span class=\"para-ref\">[2.2]</span> In 484 BC two revolts hit **Babylonia** under Bel-shimanni and Shamash-eriba over steep taxes. General Megabyzus crushed them fast and split Babylon’s giant province. While Herodotus claimed Xerxes took Marduk’s statue, tablets show Esagila still ran. Meanwhile, **Xerxes’** Daiva Inscription (XPh) hailed smashing rebel shrines of false gods (*daivas*).",
           "inlineSourceIds": [
             "src_persia_4_1_b"
           ],
@@ -13135,7 +13144,7 @@
             "eyebrow": "Imperial Pacification (486–484 BC)",
             "title": "How Xerxes Crushed Egypt and Babylonia Before Greece",
             "placement": "stage",
-            "prose_hash": "dee45fb201ff"
+            "prose_hash": "c0f87b575cbc"
           }
         },
         {
@@ -13298,7 +13307,7 @@
           "summary": "Xerxes crushed Egypt’s rebellion by 485 BC under his brother Achaemenes, sent Megabyzus to suppress two 484 BC Babylonian revolts swiftly, and proclaimed Ahuramazda’s order on the Daiva Inscription.",
           "step": 2,
           "heading": "How did Xerxes handle the suppression of revolts in Babylonia and Egypt?",
-          "prose_hash": "6633b5cb49",
+          "prose_hash": "3857e7bd15",
           "theme": "Crushing Revolts",
           "dates": "Crushing Revolts"
         },
@@ -13362,7 +13371,7 @@
             "question": "How did Xerxes handle the suppression of revolts in Babylonia and Egypt?",
             "answer": "Xerxes crushed Egypt by 485 BC (installing Achaemenes) and sent Megabyzus to suppress two 484 BC Babylonian revolts swiftly.",
             "step": 2,
-            "prose_hash": "6633b5cb49",
+            "prose_hash": "3857e7bd15",
             "theme": "Crushing Revolts"
           },
           {
@@ -14067,14 +14076,14 @@
           "question": "Why did Xerxes prioritise crushing Egypt and Babylonia before launching his father's planned war against Greece?",
           "q": "Why did Xerxes prioritise crushing Egypt and Babylonia before launching his father's planned war against Greece?",
           "options": [
-            "Swiftly crushing revolts with stricter control and splitting provinces secured his new reign",
+            "Crushing Egypt and Babylon fast and splitting Babylon’s giant province secured his reign",
             "Greek cities surrendered earth and water immediately after Darius died in November 486 BC",
             "Artobazanes threatened to seize Susa unless Xerxes disbanded the Persian fleet in 485 BC",
             "Mardonius advised leaving Babylon independent while Egyptian grain paid for Mount Athos canals"
           ],
           "correct": 0,
-          "answer": "Swiftly crushing revolts with stricter control and splitting provinces secured his new reign",
-          "a": "Swiftly crushing revolts with stricter control and splitting provinces secured his new reign",
+          "answer": "Crushing Egypt and Babylon fast and splitting Babylon’s giant province secured his reign",
+          "a": "Crushing Egypt and Babylon fast and splitting Babylon’s giant province secured his reign",
           "explanation": "By swiftly pacifying the Nile and Euphrates under tighter administrative control, Xerxes secured imperial revenue and stability ahead of the 480 BC invasion."
         },
         {
@@ -14334,7 +14343,8 @@
         ]
       },
       "spine_mode": "thematic",
-      "enquiry_question": "How did Xerxes secure his throne and assemble Persia’s vast invasion army?"
+      "enquiry_question": "How did Xerxes secure his throne and assemble Persia’s vast invasion army?",
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_4_2",
@@ -14400,6 +14410,12 @@
             "explanation": "Once arrows opened gaps, elite Persian, Median, and Bactrian cavalry swept round open flanks."
           },
           {
+            "stage": 4,
+            "question": "What was a Persian spara?",
+            "answer": "Tall woven wicker shields planted edge-to-edge as a light wall for archers",
+            "explanation": "Front-rank spara-bearers shielded massed Persian archers on open battlefields."
+          },
+          {
             "stage": 5,
             "question": "In Herodotus 7.8–10, which ambitious cousin urged Xerxes to invade Greece to avenge Sardis and Marathon?",
             "answer": "Mardonius",
@@ -14410,13 +14426,6 @@
             "question": "Why did the Greeks call Xerxes’ elite 10,000 royal guardsmen \"the Immortals\" (Herodotus 7.83)?",
             "answer": "Whenever a soldier died or fell sick, a reserve man replaced him",
             "explanation": "Constant replacement kept the division permanently at 10,000 men."
-          },
-          {
-            "stage": 2,
-            "tier": "schema",
-            "question": "Why did Xerxes prioritise crushing Egypt and Babylonia before launching his father's planned war against Greece?",
-            "answer": "Swiftly crushing revolts with stricter control and splitting provinces secured his new reign",
-            "explanation": "By swiftly pacifying the Nile and Euphrates under tighter administrative control, Xerxes secured imperial revenue and stability ahead of the 480 BC invasion."
           },
           {
             "stage": 3,
@@ -14577,11 +14586,11 @@
           "theme_heading": "Combing Their Hair Before Death: Battle of Thermopylae Days 1–2 (August 480 BC)",
           "act_title": "Beat 3: Combing Their Hair Before Death: Battle of Thermopylae Days 1–2 (August 480 BC) — Why could Xerxes’ elite troops not break Leonidas during the first two days at Thermopylae?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> Camping before the **Battle of Thermopylae**, a Persian horse-scout stared in disbelief as **Leonidas’ 300 Spartans** exercised naked and combed their long hair outside the rebuilt Phocian wall. Exiled Demaratus warned Xerxes that Spartans combed their hair whenever preparing to risk their lives (**Herodotus 7.209**). Waiting four days hoping they would flee, Xerxes attacked on Day 5.",
-            "<span class=\"para-ref\">[3.2]</span> Inside the fifty-foot pass, Persian numbers became a trap. **Medes** and **Cissians** charged all day, yet their wicker *spara* shields and shorter spears broke against locked bronze shields and long thrusting spears. Even when Xerxes threw in **Hydarnes’ 10,000 Immortals**, Spartans staged feigned retreats, spun round in tight order, and slaughtered pursuers while Xerxes leaped thrice from his throne in alarm!"
+            "<span class=\"para-ref\">[3.1]</span> Camping at the **Battle of Thermopylae**, a Persian scout stared as **Leonidas’ 300 Spartans** exercised naked and combed long hair before the wall. Exiled Demaratus told Xerxes that Spartans combed their hair before risking death (**Herodotus 7.209**). Waiting four days in vain, Xerxes attacked on Day 5.",
+            "<span class=\"para-ref\">[3.2]</span> Inside the narrow pass, Persian numbers jammed. **Medes** charged all day, yet light wicker *spara* shields and short spears broke on bronze shields and long lances. Even **Hydarnes’ 10,000 Immortals** failed against fake Spartan retreats, making Xerxes leap three times from his throne."
           ],
-          "text": "<span class=\"para-ref\">[3.1]</span> Camping before the **Battle of Thermopylae**, a Persian horse-scout stared in disbelief as **Leonidas’ 300 Spartans** exercised naked and combed their long hair outside the rebuilt Phocian wall. Exiled Demaratus warned Xerxes that Spartans combed their hair whenever preparing to risk their lives (**Herodotus 7.209**). Waiting four days hoping they would flee, Xerxes attacked on Day 5.\n\n<span class=\"para-ref\">[3.2]</span> Inside the fifty-foot pass, Persian numbers became a trap. **Medes** and Cissians charged all day, yet their wicker *spara* shields and shorter spears broke against locked bronze shields and long thrusting spears. Even when Xerxes threw in **Hydarnes’ 10,000 Immortals**, Spartans staged feigned retreats, spun round in tight order, and slaughtered pursuers while Xerxes leaped thrice from his throne in alarm!",
-          "content": "<span class=\"para-ref\">[3.1]</span> Camping before the **Battle of Thermopylae**, a Persian horse-scout stared in disbelief as **Leonidas’ 300 Spartans** exercised naked and combed their long hair outside the rebuilt Phocian wall. Exiled Demaratus warned Xerxes that Spartans combed their hair whenever preparing to risk their lives (**Herodotus 7.209**). Waiting four days hoping they would flee, Xerxes attacked on Day 5.\n\n<span class=\"para-ref\">[3.2]</span> Inside the fifty-foot pass, Persian numbers became a trap. **Medes** and Cissians charged all day, yet their wicker *spara* shields and shorter spears broke against locked bronze shields and long thrusting spears. Even when Xerxes threw in **Hydarnes’ 10,000 Immortals**, Spartans staged feigned retreats, spun round in tight order, and slaughtered pursuers while Xerxes leaped thrice from his throne in alarm!",
+          "text": "<span class=\"para-ref\">[3.1]</span> Camping at the **Battle of Thermopylae**, a Persian scout stared as **Leonidas’ 300 Spartans** exercised naked and combed long hair before the wall. Exiled Demaratus told Xerxes that Spartans combed their hair before risking death (**Herodotus 7.209**). Waiting four days in vain, Xerxes attacked on Day 5.\n\n<span class=\"para-ref\">[3.2]</span> Inside the narrow pass, Persian numbers jammed. **Medes** charged all day, yet light wicker *spara* shields and short spears broke on bronze shields and long lances. Even **Hydarnes’ 10,000 Immortals** failed against fake Spartan retreats, making Xerxes leap three times from his throne.",
+          "content": "<span class=\"para-ref\">[3.1]</span> Camping at the **Battle of Thermopylae**, a Persian scout stared as **Leonidas’ 300 Spartans** exercised naked and combed long hair before the wall. Exiled Demaratus told Xerxes that Spartans combed their hair before risking death (**Herodotus 7.209**). Waiting four days in vain, Xerxes attacked on Day 5.\n\n<span class=\"para-ref\">[3.2]</span> Inside the narrow pass, Persian numbers jammed. **Medes** charged all day, yet light wicker *spara* shields and short spears broke on bronze shields and long lances. Even **Hydarnes’ 10,000 Immortals** failed against fake Spartan retreats, making Xerxes leap three times from his throne.",
           "image": "/images/ocr_ancient/persia_leonidas_spartan_statue.jpg",
           "image_alt": "Fifth-century BC marble torso of a helmeted Spartan hoplite warrior known as Leonidas in the Archaeological Museum of Sparta",
           "caption": "Marble torso of a crested Spartan hoplite warrior known as \"Leonidas\" (c. 480–470 BC, Sanctuary of Athena Chalkioikos, Archaeological Museum of Sparta, Inv. 3365).",
@@ -14642,11 +14651,11 @@
           "theme_heading": "\"Wooden Walls\" and Burning the Acropolis: The Sack of Athens (September 480 BC)",
           "act_title": "Beat 5: \"Wooden Walls\" and Burning the Acropolis: The Sack of Athens (September 480 BC) — Why was Athens evacuated and why did Xerxes burn the Acropolis?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> With Peloponnesians fortifying the **Isthmus of Corinth** instead of Boeotia, **Athens** lay exposed. **Themistocles** persuaded citizens that Delphi’s prophecy trusting a \"wooden wall\" meant Athens’ 200 new trireme warships—not planks on the Acropolis! Under the evacuation decree, women and children sailed to Troezen and Salamis while able-bodied men boarded the fleet.",
-            "<span class=\"para-ref\">[5.2]</span> Entering a nearly empty city in September 480 BC, Xerxes completed the sack of Athens. A handful of poor treasurers and priests held the **Acropolis** behind wooden palisades for days. Eventually, Persians climbed a sheer cliff near Aglaurus’ shrine, slew the defenders, and torched the temples. Immediately Xerxes raced a horseman to **Artabanus** in **Susa** announcing Darius’ vow for Sardis was fulfilled—before ordering Athenian exiles next day to sacrifice on the scorched rock!"
+            "<span class=\"para-ref\">[5.1]</span> With Peloponnesians walling Corinth instead of Boeotia, **Athens** lay open. **Themistocles** urged voters that Delphi’s \"wooden wall\" meant Athens’ 200 new **trireme** warships, not Acropolis planks. Women and children sailed to Troezen and Salamis while fit men boarded the fleet.",
+            "<span class=\"para-ref\">[5.2]</span> Entering empty Athens in September 480 BC, Xerxes completed the sack of Athens. A few priests held the **Acropolis** behind planks before Persians scaled a cliff near Aglaurus’ shrine, slew the guards, and torched the temples. Xerxes raced word to **Artabanus** in **Susa** that Darius’ vow for Sardis was paid."
           ],
-          "text": "<span class=\"para-ref\">[5.1]</span> With Peloponnesians fortifying the Isthmus of Corinth instead of Boeotia, **Athens** lay exposed. **Themistocles** persuaded citizens that Delphi’s prophecy trusting a \"wooden wall\" meant Athens’ 200 new trireme warships—not planks on the Acropolis! Under the evacuation decree, women and children sailed to Troezen and Salamis while able-bodied men boarded the fleet.\n\n<span class=\"para-ref\">[5.2]</span> Entering a nearly empty city in September 480 BC, Xerxes completed the sack of Athens. A handful of poor treasurers and priests held the **Acropolis** behind wooden palisades for days. Eventually, Persians climbed a sheer cliff near Aglaurus’ shrine, slew the defenders, and torched the temples. Immediately Xerxes raced a horseman to **Artabanus** in **Susa** announcing Darius’ vow for Sardis was fulfilled—before ordering Athenian exiles next day to sacrifice on the scorched rock!",
-          "content": "<span class=\"para-ref\">[5.1]</span> With Peloponnesians fortifying the Isthmus of Corinth instead of Boeotia, **Athens** lay exposed. **Themistocles** persuaded citizens that Delphi’s prophecy trusting a \"wooden wall\" meant Athens’ 200 new trireme warships—not planks on the Acropolis! Under the evacuation decree, women and children sailed to Troezen and Salamis while able-bodied men boarded the fleet.\n\n<span class=\"para-ref\">[5.2]</span> Entering a nearly empty city in September 480 BC, Xerxes completed the sack of Athens. A handful of poor treasurers and priests held the **Acropolis** behind wooden palisades for days. Eventually, Persians climbed a sheer cliff near Aglaurus’ shrine, slew the defenders, and torched the temples. Immediately Xerxes raced a horseman to **Artabanus** in **Susa** announcing Darius’ vow for Sardis was fulfilled—before ordering Athenian exiles next day to sacrifice on the scorched rock!",
+          "text": "<span class=\"para-ref\">[5.1]</span> With Peloponnesians walling Corinth instead of Boeotia, **Athens** lay open. **Themistocles** urged voters that Delphi’s \"wooden wall\" meant Athens’ 200 new **trireme** warships, not Acropolis planks. Women and children sailed to Troezen and Salamis while fit men boarded the fleet.\n\n<span class=\"para-ref\">[5.2]</span> Entering empty Athens in September 480 BC, Xerxes completed the sack of Athens. A few priests held the **Acropolis** behind planks before Persians scaled a cliff near Aglaurus’ shrine, slew the guards, and torched the temples. Xerxes raced word to **Artabanus** in **Susa** that Darius’ vow for Sardis was paid.",
+          "content": "<span class=\"para-ref\">[5.1]</span> With Peloponnesians walling Corinth instead of Boeotia, **Athens** lay open. **Themistocles** urged voters that Delphi’s \"wooden wall\" meant Athens’ 200 new **trireme** warships, not Acropolis planks. Women and children sailed to Troezen and Salamis while fit men boarded the fleet.\n\n<span class=\"para-ref\">[5.2]</span> Entering empty Athens in September 480 BC, Xerxes completed the sack of Athens. A few priests held the **Acropolis** behind planks before Persians scaled a cliff near Aglaurus’ shrine, slew the guards, and torched the temples. Xerxes raced word to **Artabanus** in **Susa** that Darius’ vow for Sardis was paid.",
           "image": "/images/ocr_ancient/persia_athens_acropolis_rock.jpg",
           "image_alt": "Sheer limestone cliff of the Athenian Acropolis rising steeply above Athens",
           "caption": "The sheer limestone citadel of the Athenian Acropolis stormed and burned by Xerxes’ troops in September 480 BC (note: the visible marble Parthenon atop the rock was rebuilt decades later over the 480 BC Persian ash layer).",
@@ -14687,7 +14696,7 @@
           "summary": "Inside the fifty-foot pass, Persian cavalry could not manoeuvre and wicker-shielded Medes and Immortals broke against locked bronze shields, longer Greek spears, and Spartan feigned retreats.",
           "step": 3,
           "heading": "Why did Leonidas defeat Xerxes’ assaults on the first two days at Thermopylae?",
-          "prose_hash": "13bbfe7be8"
+          "prose_hash": "5a0b9f200c"
         },
         {
           "stage": 4,
@@ -14709,7 +14718,7 @@
           "summary": "Following Themistocles’ \"wooden wall\" fleet strategy, Athenians evacuated to Salamis and Troezen while Xerxes stormed the Acropolis cliff, burned its temples to avenge Sardis, and reported victory to Susa.",
           "step": 5,
           "heading": "How did Athens survive evacuation during Xerxes’ sack of Athens?",
-          "prose_hash": "7537bc8dbf"
+          "prose_hash": "ebf4413d70"
         }
       ],
       "causal_domino_spine": {
@@ -14740,7 +14749,7 @@
             "question": "Why did Leonidas defeat Xerxes’ assaults on the first two days at Thermopylae?",
             "answer": "The fifty-foot pass neutralised Persian cavalry while bronze hoplite shields, longer spears, and feigned retreats repulsed the Immortals.",
             "step": 3,
-            "prose_hash": "13bbfe7be8"
+            "prose_hash": "5a0b9f200c"
           },
           {
             "stage": 4,
@@ -14758,7 +14767,7 @@
             "question": "How did Athens survive evacuation during Xerxes’ sack of Athens?",
             "answer": "Themistocles evacuated citizens to Salamis/Troezen into the \"wooden wall\" fleet while Xerxes burned the Acropolis to avenge Sardis.",
             "step": 5,
-            "prose_hash": "7537bc8dbf"
+            "prose_hash": "ebf4413d70"
           }
         ]
       },
@@ -15554,14 +15563,14 @@
           "question": "Why did Xerxes’ Medes and Hydarnes’ 10,000 Immortals fail to break the Greeks on Days 1 and 2 at Thermopylae?",
           "q": "Why did Xerxes’ Medes and Hydarnes’ 10,000 Immortals fail to break the Greeks on Days 1 and 2 at Thermopylae?",
           "options": [
-            "Wicker spara shields and shorter spears broke against locked bronze shields inside the fifty-foot pass",
+            "Wicker spara shields and shorter spears broke against locked bronze shields inside the pass",
             "Persian infantry carried no bows at Thermopylae and refused to charge until Xerxes threatened execution",
             "Early autumn snowstorms froze the narrow mountain track and blinded the attacking Median and Cissian archers",
             "Allied Athenian triremes sailed right up the narrow Malian Gulf and bombarded the Persian camp from the sea"
           ],
           "correct": 0,
-          "answer": "Wicker spara shields and shorter spears broke against locked bronze shields inside the fifty-foot pass",
-          "a": "Wicker spara shields and shorter spears broke against locked bronze shields inside the fifty-foot pass",
+          "answer": "Wicker spara shields and shorter spears broke against locked bronze shields inside the pass",
+          "a": "Wicker spara shields and shorter spears broke against locked bronze shields inside the pass",
           "explanation": "Cramped terrain turned superior Greek armour, long spears, and Spartan feigned retreats into a meat-grinder."
         },
         {
@@ -15679,14 +15688,14 @@
           "question": "How did Persian soldiers finally storm the barricaded Athenian Acropolis in September 480 BC (Herodotus 8.53)?",
           "q": "How did Persian soldiers finally storm the barricaded Athenian Acropolis in September 480 BC (Herodotus 8.53)?",
           "options": [
-            "Persians climbed a sheer cliff near Aglaurus’ shrine, slew the defenders, and torched the temples",
+            "Persians scaled a cliff near Aglaurus’ shrine, slew the guards, and torched the temples",
             "They battered down the wooden palisades using heavy iron battering rams hauled uphill from Phalerum",
             "They starved out the poor treasurers and priests inside the Acropolis until they surrendered in November",
             "They bribed exiled Athenian aristocrats to unbar the main western Acropolis gateway before daybreak"
           ],
           "correct": 0,
-          "answer": "Persians climbed a sheer cliff near Aglaurus’ shrine, slew the defenders, and torched the temples",
-          "a": "Persians climbed a sheer cliff near Aglaurus’ shrine, slew the defenders, and torched the temples",
+          "answer": "Persians scaled a cliff near Aglaurus’ shrine, slew the guards, and torched the temples",
+          "a": "Persians scaled a cliff near Aglaurus’ shrine, slew the guards, and torched the temples",
           "explanation": "Agile climbers scaled the steep northern cliff, killed the defenders, and burned the Acropolis temples."
         },
         {
@@ -15755,7 +15764,8 @@
           }
         ]
       },
-      "enquiry_question": "How did Xerxes bridge the Hellespont, break Thermopylae, and burn Athens?"
+      "enquiry_question": "How did Xerxes bridge the Hellespont, break Thermopylae, and burn Athens?",
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_4_3",
@@ -15901,11 +15911,11 @@
           "theme_heading": "Artemisia’s Warning and a Night Trick Before Salamis (September 480 BC)",
           "act_title": "Beat 1: Artemisia’s Warning and a Night Trick Before Salamis (September 480 BC) — Why did Xerxes row into the narrow Straits of Salamis instead of waiting?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> Seeing smoke rise from the burned **Acropolis**, Peloponnesian captains at Salamis panicked and wanted to sail home to guard the **Isthmus of Corinth**. Themistocles warned Spartan admiral Eurybiades that open water near the Isthmus would favour Persia’s faster, larger fleet. He even threatened that **Athens’ 200 triremes** would sail away to Italy forever if deserted!",
-            "<span class=\"para-ref\">[1.2]</span> Across at Phalerum, only **Queen Artemisia of Halicarnassus** warned Xerxes not to fight at sea. Marching toward the Isthmus, she argued, would scatter the Greeks without risking a ship (**Herodotus 8.68**). Yet with autumn storms approaching, Themistocles secretly sent slave tutor Sicinnus by night claiming the Greeks were fleeing. Xerxes took the bait, sent his **Egyptian squadron** west, and kept rowers sealing the straits all night."
+            "<span class=\"para-ref\">[1.1]</span> Seeing smoke from the burned **Acropolis**, Greek captains at Salamis wanted to sail home to Corinth. Themistocles warned Spartan chief Eurybiades that open sea favoured Persia’s vast fleet. He threatened **Athens’ 200 triremes** would sail to Italy if left behind.",
+            "<span class=\"para-ref\">[1.2]</span> Only **Queen Artemisia of Halicarnassus** told Xerxes not to fight at sea (**Herodotus 8.68**), saying a land march would scatter Greeks safely. Yet with storms near, Themistocles sent tutor Sicinnus by night claiming Greeks were fleeing. Taking the bait, Xerxes sent his **Egyptian squadron** west and blocked the straits all night."
           ],
-          "text": "<span class=\"para-ref\">[1.1]</span> Seeing smoke rise from the burned **Acropolis**, Peloponnesian captains at Salamis panicked and wanted to sail home to guard the Isthmus of Corinth. Themistocles warned Spartan admiral Eurybiades that open water near the Isthmus would favour Persia’s faster, larger fleet. He even threatened that **Athens’ 200 triremes** would sail away to Italy forever if deserted!\n\n<span class=\"para-ref\">[1.2]</span> Across at Phalerum, only **Queen Artemisia of Halicarnassus** warned Xerxes not to fight at sea. Marching toward the Isthmus, she argued, would scatter the Greeks without risking a ship (**Herodotus 8.68**). Yet with autumn storms approaching, Themistocles secretly sent slave tutor Sicinnus by night claiming the Greeks were fleeing. Xerxes took the bait, sent his **Egyptian squadron** west, and kept rowers sealing the straits all night.",
-          "content": "<span class=\"para-ref\">[1.1]</span> Seeing smoke rise from the burned **Acropolis**, Peloponnesian captains at Salamis panicked and wanted to sail home to guard the Isthmus of Corinth. Themistocles warned Spartan admiral Eurybiades that open water near the Isthmus would favour Persia’s faster, larger fleet. He even threatened that **Athens’ 200 triremes** would sail away to Italy forever if deserted!\n\n<span class=\"para-ref\">[1.2]</span> Across at Phalerum, only **Queen Artemisia of Halicarnassus** warned Xerxes not to fight at sea. Marching toward the Isthmus, she argued, would scatter the Greeks without risking a ship (**Herodotus 8.68**). Yet with autumn storms approaching, Themistocles secretly sent slave tutor Sicinnus by night claiming the Greeks were fleeing. Xerxes took the bait, sent his **Egyptian squadron** west, and kept rowers sealing the straits all night.",
+          "text": "<span class=\"para-ref\">[1.1]</span> Seeing smoke from the burned **Acropolis**, Greek captains at Salamis wanted to sail home to Corinth. Themistocles warned Spartan chief Eurybiades that open sea favoured Persia’s vast fleet. He threatened **Athens’ 200 triremes** would sail to Italy if left behind.\n\n<span class=\"para-ref\">[1.2]</span> Only **Queen Artemisia of Halicarnassus** told Xerxes not to fight at sea (**Herodotus 8.68**), saying a land march would scatter Greeks safely. Yet with storms near, Themistocles sent tutor Sicinnus by night claiming Greeks were fleeing. Taking the bait, Xerxes sent his **Egyptian squadron** west and blocked the straits all night.",
+          "content": "<span class=\"para-ref\">[1.1]</span> Seeing smoke from the burned **Acropolis**, Greek captains at Salamis wanted to sail home to Corinth. Themistocles warned Spartan chief Eurybiades that open sea favoured Persia’s vast fleet. He threatened **Athens’ 200 triremes** would sail to Italy if left behind.\n\n<span class=\"para-ref\">[1.2]</span> Only **Queen Artemisia of Halicarnassus** told Xerxes not to fight at sea (**Herodotus 8.68**), saying a land march would scatter Greeks safely. Yet with storms near, Themistocles sent tutor Sicinnus by night claiming Greeks were fleeing. Taking the bait, Xerxes sent his **Egyptian squadron** west and blocked the straits all night.",
           "concept_widget": {
             "discussion_prompt": "Whose judgement was sharper in September 480 BC: Queen Artemisia’s caution or Themistocles’ gamble?",
             "layout": "clash",
@@ -15929,7 +15939,7 @@
             "outcome": "Themistocles’ night trick trapped Persian rowers into exhausting themselves before dawn.",
             "title": "Two Strategies Before the Straits of Salamis",
             "placement": "stage",
-            "prose_hash": "4f9de40b81da"
+            "prose_hash": "2fab964111e4"
           }
         },
         {
@@ -15985,11 +15995,11 @@
           "theme_heading": "Retreat to Asia, Plataea, and Mycale (480–479 BC)",
           "act_title": "Beat 3: Retreat to Asia, Plataea, and Mycale (480–479 BC) — How did the mainland invasion end in 479 BC after Xerxes returned to Asia?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> Losing command of the sea threatened Xerxes’ **Hellespont bridges** and grain ships. **Queen Artemisia** advised him that he had already burned **Athens** and could leave Mardonius with 300,000 picked troops to finish Greece. Taking her calm advice, Xerxes marched back to Sardis to keep Asia Minor quiet.",
-            "<span class=\"para-ref\">[3.2]</span> In 479 BC, Mardonius offered Athens generous peace terms and burned Athens a second time when refused. At **Plataea** in Boeotia, he met the largest united Greek hoplite army ever assembled under Spartan regent **Pausanias**. Spartan spears killed Mardonius on his white charger, ending Persian hopes on the Greek mainland. Reportedly on the very same day, Greeks stormed Persia’s beached camp at **Cape Mycale**, sparking a second Ionian breakaway."
+            "<span class=\"para-ref\">[3.1]</span> Losing sea control risked Xerxes’ **Hellespont bridges** and grain ships. **Queen Artemisia** noted he had burned **Athens** and could leave Mardonius with 300,000 picked men to finish Greece. Taking her wise counsel, Xerxes marched back to Sardis to keep Asia Minor calm.",
+            "<span class=\"para-ref\">[3.2]</span> In 479 BC, Mardonius offered peace, then burned Athens again when refused. At **Plataea**, he faced the largest united Greek hoplite force under Spartan **Pausanias**. Spartan spears slew Mardonius on his white horse. Reportedly the same day, Greeks stormed Persia’s beached camp at **Cape Mycale**, sparking a new Ionian revolt."
           ],
-          "text": "<span class=\"para-ref\">[3.1]</span> Losing command of the sea threatened Xerxes’ **Hellespont bridges** and grain ships. **Queen Artemisia** advised him that he had already burned **Athens** and could leave Mardonius with 300,000 picked troops to finish Greece. Taking her calm advice, Xerxes marched back to Sardis to keep Asia Minor quiet.\n\n<span class=\"para-ref\">[3.2]</span> In 479 BC, Mardonius offered Athens generous peace terms and burned Athens a second time when refused. At **Plataea** in Boeotia, he met the largest united Greek hoplite army ever assembled under Spartan regent **Pausanias**. Spartan spears killed Mardonius on his white charger, ending Persian hopes on the Greek mainland. Reportedly on the very same day, Greeks stormed Persia’s beached camp at **Cape Mycale**, sparking a second Ionian breakaway.",
-          "content": "<span class=\"para-ref\">[3.1]</span> Losing command of the sea threatened Xerxes’ **Hellespont bridges** and grain ships. **Queen Artemisia** advised him that he had already burned **Athens** and could leave Mardonius with 300,000 picked troops to finish Greece. Taking her calm advice, Xerxes marched back to Sardis to keep Asia Minor quiet.\n\n<span class=\"para-ref\">[3.2]</span> In 479 BC, Mardonius offered Athens generous peace terms and burned Athens a second time when refused. At **Plataea** in Boeotia, he met the largest united Greek hoplite army ever assembled under Spartan regent **Pausanias**. Spartan spears killed Mardonius on his white charger, ending Persian hopes on the Greek mainland. Reportedly on the very same day, Greeks stormed Persia’s beached camp at **Cape Mycale**, sparking a second Ionian breakaway.",
+          "text": "<span class=\"para-ref\">[3.1]</span> Losing sea control risked Xerxes’ **Hellespont bridges** and grain ships. **Queen Artemisia** noted he had burned **Athens** and could leave Mardonius with 300,000 picked men to finish Greece. Taking her wise counsel, Xerxes marched back to Sardis to keep Asia Minor calm.\n\n<span class=\"para-ref\">[3.2]</span> In 479 BC, Mardonius offered peace, then burned Athens again when refused. At **Plataea**, he faced the largest united Greek hoplite force under Spartan **Pausanias**. Spartan spears slew Mardonius on his white horse. Reportedly the same day, Greeks stormed Persia’s beached camp at **Cape Mycale**, sparking a new Ionian revolt.",
+          "content": "<span class=\"para-ref\">[3.1]</span> Losing sea control risked Xerxes’ **Hellespont bridges** and grain ships. **Queen Artemisia** noted he had burned **Athens** and could leave Mardonius with 300,000 picked men to finish Greece. Taking her wise counsel, Xerxes marched back to Sardis to keep Asia Minor calm.\n\n<span class=\"para-ref\">[3.2]</span> In 479 BC, Mardonius offered peace, then burned Athens again when refused. At **Plataea**, he faced the largest united Greek hoplite force under Spartan **Pausanias**. Spartan spears slew Mardonius on his white horse. Reportedly the same day, Greeks stormed Persia’s beached camp at **Cape Mycale**, sparking a new Ionian revolt.",
           "concept_widget": {
             "discussion_prompt": "Which 479 BC defeat hurt Persia more: losing Mardonius at Plataea or the camp at Mycale?",
             "layout": "ripple",
@@ -16013,7 +16023,7 @@
                 "title": "Cape Mycale & Ionian Revolt"
               }
             ],
-            "prose_hash": "6ab8813131df"
+            "prose_hash": "e9fc8fc0fc38"
           }
         },
         {
@@ -16042,11 +16052,11 @@
           "theme_heading": "Double Defeat at Eurymedon, Plutarch’s \"Famous Peace\", and 465 BC",
           "act_title": "Beat 5: Double Defeat at Eurymedon, Plutarch’s \"Famous Peace\", and 465 BC — What happened at the Battle of Eurymedon, what was Plutarch’s \"famous peace\", and how did Xerxes’ reign end?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> Along the Aegean coast, Athens’ new **Delian League** pushed Persian garrisons out of Thrace. Around 469 or 466 BC, Xerxes gathered a fresh Phoenician fleet and army in southern Asia Minor, only for Miltiades’ son Cimon to strike first in the **Battle of Eurymedon**. Cimon captured **200 Persian ships** and landed his marines the same day to rout the Persian land camp!",
-            "<span class=\"para-ref\">[5.2]</span> According to Plutarch (*Cimon* 13), this defeat forced **Plutarch’s ‘famous peace’**, barring Persian warships west of the Chelidonian islands. Yet fourth-century historian Callisthenes argued no formal treaty was signed in the 460s BC—Persia simply stayed clear of the Aegean. In August 465 BC, guard chief Artabanus assassinated Xerxes, yet **Artaxerxes I** inherited an intact empire from **Egypt to India**."
+            "<span class=\"para-ref\">[5.1]</span> In the Aegean, Athens’ new **Delian League** drove Persian forts from Thrace. Around 469–466 BC Xerxes gathered fresh ships and troops in southern Asia Minor, until Cimon (son of Miltiades) struck first at the **Battle of Eurymedon**. Cimon seized **200 Persian ships** and routed Persia’s land camp the same day!",
+            "<span class=\"para-ref\">[5.2]</span> Plutarch (*Cimon* 13) says victory brought **Plutarch’s ‘famous peace’**, keeping Persian warships out of Aegean waters, though **Callisthenes** doubted a written treaty. In August **465 BC**, guard chief Artabanus killed Xerxes, ending our course as Persia stayed strong."
           ],
-          "text": "<span class=\"para-ref\">[5.1]</span> Along the Aegean coast, Athens’ new **Delian League** pushed Persian garrisons out of Thrace. Around 469 or 466 BC, Xerxes gathered a fresh Phoenician fleet and army in southern Asia Minor, only for Miltiades’ son Cimon to strike first in the **Battle of Eurymedon**. Cimon captured **200 Persian ships** and landed his marines the same day to rout the Persian land camp!\n\n<span class=\"para-ref\">[5.2]</span> According to Plutarch (*Cimon* 13), Eurymedon brought **Plutarch’s ‘famous peace’**, keeping Persian warships out of Aegean waters. Historians continue debating whether a formal treaty existed right then or Persia simply kept clear. Finally, in August **465 BC**, guard chief Artabanus assassinated Xerxes—marking the exact 465 BC end of our specification while Persia’s empire still stood intact.",
-          "content": "<span class=\"para-ref\">[5.1]</span> Along the Aegean coast, Athens’ new **Delian League** pushed Persian garrisons out of Thrace. Around 469 or 466 BC, Xerxes gathered a fresh Phoenician fleet and army in southern Asia Minor, only for Miltiades’ son Cimon to strike first in the **Battle of Eurymedon**. Cimon captured **200 Persian ships** and landed his marines the same day to rout the Persian land camp!\n\n<span class=\"para-ref\">[5.2]</span> According to Plutarch (*Cimon* 13), Eurymedon brought **Plutarch’s ‘famous peace’**, keeping Persian warships out of Aegean waters. Historians continue debating whether a formal treaty existed right then or Persia simply kept clear. Finally, in August **465 BC**, guard chief Artabanus assassinated Xerxes—marking the exact 465 BC end of our specification while Persia’s empire still stood intact.",
+          "text": "<span class=\"para-ref\">[5.1]</span> In the Aegean, Athens’ new **Delian League** drove Persian forts from Thrace. Around 469–466 BC Xerxes gathered fresh ships and troops in southern Asia Minor, until Cimon (son of Miltiades) struck first at the **Battle of Eurymedon**. Cimon seized **200 Persian ships** and routed Persia’s land camp the same day!\n\n<span class=\"para-ref\">[5.2]</span> Plutarch (*Cimon* 13) says victory brought **Plutarch’s ‘famous peace’**, keeping Persian warships out of Aegean waters, though **Callisthenes** doubted a written treaty. In August **465 BC**, guard chief Artabanus killed Xerxes, ending our course as Persia stayed strong.",
+          "content": "<span class=\"para-ref\">[5.1]</span> In the Aegean, Athens’ new **Delian League** drove Persian forts from Thrace. Around 469–466 BC Xerxes gathered fresh ships and troops in southern Asia Minor, until Cimon (son of Miltiades) struck first at the **Battle of Eurymedon**. Cimon seized **200 Persian ships** and routed Persia’s land camp the same day!\n\n<span class=\"para-ref\">[5.2]</span> Plutarch (*Cimon* 13) says victory brought **Plutarch’s ‘famous peace’**, keeping Persian warships out of Aegean waters, though **Callisthenes** doubted a written treaty. In August **465 BC**, guard chief Artabanus killed Xerxes, ending our course as Persia stayed strong.",
           "inlineSourceIds": [
             "src_persia_4_3_c"
           ],
@@ -16079,7 +16089,7 @@
             "title": "From Eurymedon to the Death of Xerxes",
             "placement": "stage",
             "continuity_anchor": "Despite losing the Aegean frontier, Persia’s vast empire still stood intact under imperial rule.",
-            "prose_hash": "7a73401390e9"
+            "prose_hash": "29f4bf1d2be0"
           }
         }
       ],
@@ -16093,7 +16103,7 @@
           "summary": "Keeping Eurybiades at Salamis by threatening to sail to Italy, Themistocles sent Sicinnus by night claiming Greeks were fleeing—making Xerxes ignore Artemisia’s warning and row all night to block the straits.",
           "step": 1,
           "heading": "How did Themistocles lure Xerxes into the narrow Straits of Salamis?",
-          "prose_hash": "1b48e1a7b3"
+          "prose_hash": "40dff881b3"
         },
         {
           "stage": 2,
@@ -16115,7 +16125,7 @@
           "summary": "After Xerxes returned to Sardis leaving Mardonius in Greece, Pausanias’ allied hoplites killed Mardonius at Plataea in 479 BC on the reported same day Greeks burned the Persian camp at Cape Mycale.",
           "step": 3,
           "heading": "How did Plataea and Mycale in 479 BC end the invasion of Greece?",
-          "prose_hash": "c963fd9048"
+          "prose_hash": "9d8b685126"
         },
         {
           "stage": 4,
@@ -16137,7 +16147,7 @@
           "summary": "Cimon’s same-day sea-and-land victory at Eurymedon ended Persian Aegean offensives and inspired Plutarch’s debated \"famous peace\", before Artabanus assassinated Xerxes in 465 BC leaving the Near Eastern empire intact.",
           "step": 5,
           "heading": "What followed the Battle of Eurymedon up to Xerxes’ death in 465 BC?",
-          "prose_hash": "6fd6baab2b"
+          "prose_hash": "48bdd5eb6d"
         }
       ],
       "causal_domino_spine": {
@@ -16150,7 +16160,7 @@
             "question": "How did Themistocles lure Xerxes into the narrow Straits of Salamis?",
             "answer": "Ignoring Artemisia’s advice, Xerxes believed Sicinnus’ night message that Greeks were fleeing and sent tired crews into the narrow straits.",
             "step": 1,
-            "prose_hash": "1b48e1a7b3"
+            "prose_hash": "40dff881b3"
           },
           {
             "stage": 2,
@@ -16168,7 +16178,7 @@
             "question": "How did Plataea and Mycale in 479 BC end the invasion of Greece?",
             "answer": "Xerxes withdrew to Asia leaving Mardonius, whom Pausanias defeated and killed at Plataea in 479 BC alongside Greek victory at Mycale.",
             "step": 3,
-            "prose_hash": "c963fd9048"
+            "prose_hash": "9d8b685126"
           },
           {
             "stage": 4,
@@ -16186,7 +16196,7 @@
             "question": "What followed the Battle of Eurymedon up to Xerxes’ death in 465 BC?",
             "answer": "Cimon’s double victory at Eurymedon halted Persian Aegean fleets (Plutarch’s \"famous peace\") before Xerxes’ 465 BC court assassination.",
             "step": 5,
-            "prose_hash": "6fd6baab2b"
+            "prose_hash": "48bdd5eb6d"
           }
         ]
       },
@@ -16977,14 +16987,14 @@
           "question": "Why did Xerxes withdraw to Asia after Salamis while leaving an army in Greece for 479 BC?",
           "q": "Why did Xerxes withdraw to Asia after Salamis while leaving an army in Greece for 479 BC?",
           "options": [
-            "Losing sea command threatened his bridges and grain, while Mardonius stayed behind",
+            "Losing sea control risked his bridges and grain, while Artemisia advised leaving Mardonius",
             "Spartan spears killed Ariabignes on land, forcing Persian archers to abandon Sardis immediately",
             "Queen Artemisia revolted in Halicarnassus, compelling Xerxes to guard his own western coast",
             "Peace talks with Athens ended the war until Cape Mycale sparked a sudden mutiny"
           ],
           "correct": 0,
-          "answer": "Losing sea command threatened his bridges and grain, while Mardonius stayed behind",
-          "a": "Losing sea command threatened his bridges and grain, while Mardonius stayed behind",
+          "answer": "Losing sea control risked his bridges and grain, while Artemisia advised leaving Mardonius",
+          "a": "Losing sea control risked his bridges and grain, while Artemisia advised leaving Mardonius",
           "explanation": "With Greek warships threatening the Hellespont crossings, securing Asia Minor took priority while Mardonius pursued victory on land before falling at Plataea."
         },
         {
@@ -17102,14 +17112,14 @@
           "question": "According to Plutarch’s \"famous peace\" (Cimon 13), what limit was allegedly placed on Persian warships and armies?",
           "q": "According to Plutarch’s \"famous peace\" (Cimon 13), what limit was allegedly placed on Persian warships and armies?",
           "options": [
-            "Barring Persian warships west of the Chelidonian islands",
+            "Keeping Persian warships out of Aegean waters",
             "Compelling Persia to surrender Babylon and Egypt to the Delian League",
             "Forcing the Great King to pay 1,000 talents of silver annually to Athens",
             "Moving the western capital of the Persian Empire from Sardis to Susa"
           ],
           "correct": 0,
-          "answer": "Barring Persian warships west of the Chelidonian islands",
-          "a": "Barring Persian warships west of the Chelidonian islands",
+          "answer": "Keeping Persian warships out of Aegean waters",
+          "a": "Keeping Persian warships out of Aegean waters",
           "explanation": "Plutarch describes sea-zone and coastal limits often linked to the debated Peace of Callias."
         },
         {
@@ -17132,14 +17142,14 @@
           "question": "How did Xerxes I’s twenty-one-year reign end in August 465 BC, and what happened to the Persian Empire?",
           "q": "How did Xerxes I’s twenty-one-year reign end in August 465 BC, and what happened to the Persian Empire?",
           "options": [
-            "Artabanus assassinated Xerxes, yet Artaxerxes I inherited an intact empire",
+            "Artabanus killed Xerxes, yet the Persian Empire stayed strong",
             "Xerxes fell fighting Cimon’s hoplites at Eurymedon and his empire splintered at once",
             "Mardonius’ surviving sons overthrew Xerxes and moved the capital back to Ecbatana",
             "Xerxes abdicated peacefully to retire in Susa while Egypt broke away permanently"
           ],
           "correct": 0,
-          "answer": "Artabanus assassinated Xerxes, yet Artaxerxes I inherited an intact empire",
-          "a": "Artabanus assassinated Xerxes, yet Artaxerxes I inherited an intact empire",
+          "answer": "Artabanus killed Xerxes, yet the Persian Empire stayed strong",
+          "a": "Artabanus killed Xerxes, yet the Persian Empire stayed strong",
           "explanation": "Despite palace assassination in 465 BC, the Achaemenid Empire endured for another 135 years."
         }
       ],
@@ -17193,7 +17203,8 @@
           }
         ]
       },
-      "enquiry_question": "Did defeat at Salamis break Xerxes, or did Persepolis prove Persian strength?"
+      "enquiry_question": "Did defeat at Salamis break Xerxes, or did Persepolis prove Persian strength?",
+      "narrative_audio_pending": true
     }
   ],
   "mock_exams": [
@@ -17236,5 +17247,6 @@
       "time_minutes": 65,
       "spag_marks": 5
     }
-  ]
+  ],
+  "narrative_audio_pending": true
 }

@@ -51,12 +51,12 @@ const COMMON_STOPWORDS = new Set([
   'prompting', 'divided', 'divisions', 'home', 'abroad', 'north', 'south', 'east', 'west',
   'queen', 'king', 'monarch', 'government', 'parliament', 'virgin', 'europe', 'european',
   'catholic', 'protestant', 'puritan', 'spanish', 'french', 'scottish', 'dutch',
-  'economic', 'social', 'political', 'religious', 'military', 'cultural', 'financial',
+  'economic', 'social', 'political', 'religious', 'military', 'cultural', 'financial', 'fear',
 ]);
 
 const OCR_STOPWORDS = new Set([
   'name', 'state', 'identify', 'outline', 'evaluate', 'compare',
-  'using', 'what', 'passage', 'passages', 'river', 'great',
+  'using', 'what', 'passage', 'passages', 'river', 'great', 'macedonians', 'alexandria',
 ]);
 
 const EXACT_DAY_RX = /\b(?:\d{1,2}(?:st|nd|rd|th)?(?:\s*[-–]\s*\d{1,2})?\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)|(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}(?:st|nd|rd|th)?)\b/i;
@@ -233,7 +233,7 @@ function auditUnit(unitId, reg, mockBanks) {
   const pubUnitDir = path.join(ROOT, 'public', 'units', unitId);
   if (fs.existsSync(pubUnitDir)) {
     for (const f of fs.readdirSync(pubUnitDir)) {
-      if (f.endsWith('.html') && /(?:mock|notebook)/i.test(f) && !/mark_scheme/i.test(f)) {
+      if (f.endsWith('.html') && /(?:mock|notebook)/i.test(f) && !/mark_?scheme/i.test(f)) {
         htmlPaths.push(path.join(pubUnitDir, f));
       }
     }

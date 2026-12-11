@@ -878,7 +878,7 @@
       "lessons": 16,
       "questions": 190,
       "throwbacks": 30,
-      "schemaQuestions": 48,
+      "schemaQuestions": 47,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.4,
       "minAnswerPt": 9.8
@@ -945,7 +945,7 @@
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
-      "schemaQuestions": 36,
+      "schemaQuestions": 35,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 10,
       "minAnswerPt": 9.8
@@ -993,10 +993,10 @@
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
-      "schemaQuestions": 36,
+      "schemaQuestions": 34,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.6,
-      "minAnswerPt": 9.5
+      "minAnswerPt": 9.8
     },
     "ocr_persian_empire": {
       "unit": "ocr_persian_empire",
@@ -1017,7 +1017,7 @@
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
-      "schemaQuestions": 36,
+      "schemaQuestions": 35,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.4,
       "minAnswerPt": 9.8
@@ -1243,5 +1243,5 @@
       "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-11T01:30:20.921Z"
+  "generatedAt": "2026-12-11T02:13:09.602Z"
 }
