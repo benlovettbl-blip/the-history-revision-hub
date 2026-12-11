@@ -233,6 +233,7 @@ html[data-theme='space'] body.sen-mode .arcade-shell {
 .gh-select {
   flex: 1;
   min-width: 0;
+  max-width: 100%;
   width: 100%;
   border: 0;
   background: transparent;
@@ -241,6 +242,7 @@ html[data-theme='space'] body.sen-mode .arcade-shell {
   font-weight: 700;
   padding: 6px 2px;
   cursor: pointer;
+  overflow: hidden;
   text-overflow: ellipsis;
 }
 

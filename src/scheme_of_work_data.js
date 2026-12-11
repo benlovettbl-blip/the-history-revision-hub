@@ -1321,7 +1321,7 @@ export const SCHEMES_OF_WORK_DATA = {
       {
         "num": 1,
         "title": "Outbreak 1939 & Home Front Mobilisation",
-        "enquiryQuestion": "Why did ordinary British families carry cardboard boxes and tape their windows in September 1939?",
+        "enquiryQuestion": "Why did British families carry gas masks and black out windows in 1939?",
         "disciplinaryFocus": "Cause & Consequence / Preparing the Home Front",
         "sources": "IWM Classroom Gas Mask Drill (1939); Chamberlain 3 September Wireless Broadcast",
         "keyFigure": "Neville Chamberlain",
@@ -1336,7 +1336,7 @@ export const SCHEMES_OF_WORK_DATA = {
       {
         "num": 2,
         "title": "Operation Pied Piper & British Evacuation",
-        "enquiryQuestion": "What was it like for 1.5 million British children to be sent away from home with a brown paper luggage label?",
+        "enquiryQuestion": "What was it like for evacuated children to be sent away in 1939?",
         "disciplinaryFocus": "Similarity & Difference / Diversity of Experience",
         "sources": "IWM Station Departure Photo; 1939 Evacuation Map & Luggage Label",
         "keyFigure": "City Evacuees & Rural Host Families",
@@ -1351,7 +1351,7 @@ export const SCHEMES_OF_WORK_DATA = {
       {
         "num": 3,
         "title": "Pre-War Jewish Life & Rights Lost (1933–1938)",
-        "enquiryQuestion": "What was everyday life like for Jewish children in Europe before 1933, and how were their rights taken away step by step?",
+        "enquiryQuestion": "How were Jewish children’s everyday rights taken away in Nazi Germany?",
         "disciplinaryFocus": "Change & Continuity / Humanising the Past",
         "sources": "1935 Jewish Boys’ Football Team Photo; c. 1935–1937 Anti-Jewish Exclusion Sign (\"Jews are not served here\") & Nov 1938 School Ban",
         "keyFigure": "European Jewish Families of the 1930s",
@@ -1366,7 +1366,7 @@ export const SCHEMES_OF_WORK_DATA = {
       {
         "num": 4,
         "title": "One Small Suitcase — The Kindertransport (1938–1939)",
-        "enquiryQuestion": "How did 10,000 refugee children travel alone across Europe to safety in Britain in 1938–1939?",
+        "enquiryQuestion": "How did 10,000 Kindertransport children travel alone to safety in Britain?",
         "disciplinaryFocus": "Historical Significance & Primary Testimony",
         "sources": "Harwich Arrival Photo (Dec 1938); Vera Löwyová's (Vera Schaufeld) Doll, Diary & Route Map",
         "keyFigure": "Vera Löwyová (later Vera Schaufeld)",
@@ -1381,7 +1381,7 @@ export const SCHEMES_OF_WORK_DATA = {
       {
         "num": 5,
         "title": "Rescuing 669 Children from Prague (1938–1939)",
-        "enquiryQuestion": "How did ordinary volunteers like Nicholas Winton and Trevor Chadwick rescue 669 children from Prague before war broke out?",
+        "enquiryQuestion": "How did ordinary volunteers rescue 669 children from Prague before war began?",
         "disciplinaryFocus": "Moral Courage & Individual Agency",
         "sources": "Nicholas Winton's Prague Scrapbook & Foster Cards; Prague Station Photos",
         "keyFigure": "Sir Nicholas Winton & Trevor Chadwick",
@@ -1396,7 +1396,7 @@ export const SCHEMES_OF_WORK_DATA = {
       {
         "num": 6,
         "title": "The Blitz & Air Raid Shelters (1940–1941)",
-        "enquiryQuestion": "How did ordinary families protect themselves when bombs fell night after night during the Blitz?",
+        "enquiryQuestion": "How did British families keep safe when bombs fell during the Blitz?",
         "disciplinaryFocus": "Cause & Consequence / Community Resilience",
         "sources": "Garden Anderson Shelter Photo; Underground Tube Shelterers & Blitz Map",
         "keyFigure": "Auxiliary Firefighters & ARP Wardens",
@@ -1411,7 +1411,7 @@ export const SCHEMES_OF_WORK_DATA = {
       {
         "num": 7,
         "title": "Dig for Victory & Wartime Rationing (1940–1945)",
-        "enquiryQuestion": "Why did the British government ration butter, sugar, and meat, and ask families to \"Dig for Victory\"?",
+        "enquiryQuestion": "Why did Britain ration food and ask families to ‘Dig for Victory’?",
         "disciplinaryFocus": "Cause & Consequence / Fair Shares on the Home Front",
         "sources": "1940 Ministry of Food Ration Books; \"Dig for Victory\" Poster & Convoy Map",
         "keyFigure": "Lord Woolton",
@@ -1426,7 +1426,7 @@ export const SCHEMES_OF_WORK_DATA = {
       {
         "num": 8,
         "title": "Women at War (1941–1945)",
-        "enquiryQuestion": "How did women on farms, in forests, and in factories keep Britain fighting during the Second World War?",
+        "enquiryQuestion": "How did women’s work on farms and in factories keep Britain fighting?",
         "disciplinaryFocus": "Social Change & Wartime Contribution",
         "sources": "Women's Land Army Watercolour & Poster; Munitions & Aircraft Factory Photos",
         "keyFigure": "Land Girls, Lumberjills & Canary Girls",
@@ -1441,7 +1441,7 @@ export const SCHEMES_OF_WORK_DATA = {
       {
         "num": 9,
         "title": "Secret Codebreakers & Bletchley Park (1941–1945)",
-        "enquiryQuestion": "How did secret codebreakers working in wooden huts at Bletchley Park help shorten the Second World War?",
+        "enquiryQuestion": "How did secret codebreakers at Bletchley Park help win the war?",
         "disciplinaryFocus": "Historical Significance / Science, Teamwork & Secrecy",
         "sources": "German Enigma Cipher Machine; Turing-Welchman Bombe Operated by Wrens",
         "keyFigure": "Alan Turing & The Women of Station X",
@@ -1456,7 +1456,7 @@ export const SCHEMES_OF_WORK_DATA = {
       {
         "num": 10,
         "title": "VE Day, Rebuilding Britain & Remembrance (1945)",
-        "enquiryQuestion": "Why was VE Day on 8 May 1945 a day of both joyful street parties and quiet sadness for British families?",
+        "enquiryQuestion": "Why did VE Day bring both street parties and sadness across Britain?",
         "disciplinaryFocus": "Historical Interpretation / Rebuilding & Remembrance",
         "sources": "Trafalgar Square Crowd & Battersea Children Photos (8 May 1945); Cenotaph",
         "keyFigure": "Winston Churchill",
@@ -1471,7 +1471,7 @@ export const SCHEMES_OF_WORK_DATA = {
       {
         "num": 11,
         "title": "After the War — The Windermere Children (1945)",
-        "enquiryQuestion": "How did 300 child survivors begin to rebuild their lives by Lake Windermere in August 1945?",
+        "enquiryQuestion": "How did 300 child survivors rebuild their lives by Lake Windermere?",
         "disciplinaryFocus": "Post-War Recovery, Oral History & Historical Fiction",
         "sources": "Calgarth Estate Archive Photos (Aug 1945); Tom Palmer's After the War",
         "keyFigure": "Arek Hersh, Ben Helfgott & Marie Paneth",

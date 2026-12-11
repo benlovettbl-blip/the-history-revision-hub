@@ -1144,7 +1144,7 @@ export async function renderResearchLabsGallery(options = {}) {
         </div>
         <p class="hh-rlab-scope-note">
           <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
-          <span>Looking for <strong>Siege Defense</strong>, <strong>Flashcards</strong>, <strong>Quiz Vault</strong>, or <strong>Historian's Viva</strong>? Proven revision games and retrieval drills live in the <strong>Games Hub</strong> and <strong>Lessons</strong> — Research Labs is strictly for experimental formats under active testing.</span>
+          <span>Looking for <strong>Siege Defence</strong>, <strong>Flashcards</strong>, <strong>Quiz Vault</strong>, or <strong>Historian's Viva</strong>? Proven revision games and retrieval drills live in the <strong>Games Hub</strong> and <strong>Lessons</strong> — Research Labs is strictly for experimental formats under active testing.</span>
         </p>
       </div>
     `;

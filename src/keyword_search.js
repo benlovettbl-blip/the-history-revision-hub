@@ -22,6 +22,16 @@ let isHydratingFullDb = false;
 
 const RECENT_SEARCHES_KEY = 'hh_recent_searches_v1';
 
+function cleanSearchSnippet(str) {
+  if (!str) return '';
+  return String(str)
+    .replace(/\*{1,2}(?:Hinge Question|Class Discussion):\*{0,2}[\s\S]*$/i, '')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/\*([^*]+)\*/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
 const SEARCH_STOPWORDS = new Set([
   'the',
   'of',
@@ -512,16 +522,16 @@ export function buildKeywordSearchIndex(db) {
       ];
 
       rawSources.forEach((src) => {
-        const title = (src.title || src.name || (src.letter ? `Source ${src.letter}` : '')).trim();
-        const provenance = (
+        const title = cleanSearchSnippet(src.title || src.name || (src.letter ? `Source ${src.letter}` : ''));
+        const provenance = cleanSearchSnippet(
           src.provenance ||
-          src.attribution ||
-          src.source ||
-          src.context ||
-          src.author ||
-          ''
-        ).trim();
-        const extract = (src.extract || src.text || src.description || src.content || '').trim();
+            src.attribution ||
+            src.source ||
+            src.context ||
+            src.author ||
+            '',
+        );
+        const extract = cleanSearchSnippet(src.extract || src.text || src.description || src.content || '');
         if (title || provenance) {
           index.push({
             type: 'source',
@@ -558,9 +568,9 @@ export function buildKeywordSearchIndex(db) {
                 term: title,
                 title: title,
                 subtitle: `Source in Task • ${lessonTitle}`,
-                definition: t.source.provenance || t.source.caption || t.question || '',
-                fullText: t.source.text || '',
-                provenance: t.source.provenance || '',
+                definition: cleanSearchSnippet(t.source.provenance || t.source.caption || t.question || ''),
+                fullText: cleanSearchSnippet(t.source.text || ''),
+                provenance: cleanSearchSnippet(t.source.provenance || ''),
                 image: t.source.image || t.source.image_url || '',
                 unitId,
                 unitTitle,
@@ -1505,7 +1515,7 @@ function renderSearchResults(query = '') {
       `;
       return;
     }
-    const isKs2SafeEmpty = isKs2ActiveContext(getActiveUnitId()) && !isStaffModeActive();
+    const isKs2SafeEmpty = isKs2ActiveContext(getActiveUnitId());
     const canExpandAll =
       !isKs2SafeEmpty &&
       typeof window !== 'undefined' &&

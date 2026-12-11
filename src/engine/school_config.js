@@ -15,7 +15,7 @@ import {
 import { isStaffModeActive } from '../data/unit_resources_catalog.js';
 
 export const ARCADE_GAME_CATALOG_META = [
-  { id: 'siege', emoji: '🏰', title: 'Siege Defense' },
+  { id: 'siege', emoji: '🏰', title: 'Siege Defence' },
   { id: 'timeline', emoji: '⏳', title: 'Timeline Blitz' },
   { id: 'connections', emoji: '🧩', title: 'Connections Wall' },
   { id: 'sprint', emoji: '⚡', title: '60s Boss Sprint' },

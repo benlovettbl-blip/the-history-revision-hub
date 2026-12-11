@@ -491,7 +491,7 @@ function renderPrintableLinksBarHTML(unitId) {
         ${
           cat.spineWorkbook?.pdfUrl
             ? `<a href="${escHtml(cat.spineWorkbook.pdfUrl)}" target="_blank" rel="noopener" style="background: #ffffff; color: #0f172a; border: 1.5px solid #94a3b8; font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 6px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
-                <i class="fa-solid fa-file-lines" style="color: #0f172a;"></i> ${escHtml(cat.spineWorkbook.pages ? cat.spineWorkbook.pages + ' ' : '')}KS3-Style Spine Workbook (PDF)
+                <i class="fa-solid fa-file-lines" style="color: #0f172a;"></i> ${escHtml(cat.spineWorkbook.pages ? cat.spineWorkbook.pages + ' ' : '')}Spine Workbook (B&amp;W • Tasks 1–2)
               </a>`
             : ''
         }

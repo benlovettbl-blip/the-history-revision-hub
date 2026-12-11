@@ -352,7 +352,7 @@ export const KS2_WORKSHEETS_MAP = {
   lesson_5: {
     num: 5,
     id: 'lesson_5',
-    title: 'Enquiry 5: Who Were the Rescuers? (1938–1939)',
+    title: 'Enquiry 5: Rescuing 669 Children from Prague (1938–1939)',
     subtitle: 'Nicholas Winton, Trevor Chadwick & The Rescue of 669 Children from Prague',
     enquiryQuestion: 'How did ordinary volunteers rescue 669 children from Prague before war began?',
     html: '/units/ks2_ww2/worksheets/lesson_05_rescuers_winton_worksheet.html',
@@ -362,7 +362,7 @@ export const KS2_WORKSHEETS_MAP = {
   lesson_6: {
     num: 6,
     id: 'lesson_6',
-    title: 'Enquiry 6: The Blitz & Air Raids (1940–1941)',
+    title: 'Enquiry 6: The Blitz & Air Raid Shelters (1940–1941)',
     subtitle: '57 Consecutive Nights of Bombing, Shelters & Community Survival',
     enquiryQuestion: 'How did British families keep safe when bombs fell during the Blitz?',
     html: '/units/ks2_ww2/worksheets/lesson_06_the_blitz_shelters_worksheet.html',
@@ -1057,7 +1057,7 @@ export function openKs2WorksheetModal(lessonId, lessonIndex, explicitUnitId) {
             spineWorkbookUrl
               ? `<button id="toggleSpineWorkbook" class="inactive-doc-toggle" style="background: transparent; color: #94a3b8; border: none; padding: 6px 14px; border-radius: 6px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; transition: all 0.2s ease;">
             <i class="fa-solid fa-pen-nib" style="color: #38bdf8;"></i>
-            <span>KS3-Style Spine Workbook</span>
+            <span>Spine Workbook (B&amp;W • Tasks 1–2)</span>
           </button>`
               : ''
           }
@@ -1175,7 +1175,7 @@ export function openKs2WorksheetModal(lessonId, lessonIndex, explicitUnitId) {
     if (!spineWorkbookUrl) return;
     isViewingMaster = true;
     iframe.src = spineWorkbookUrl;
-    titleEl.textContent = `${cfg.workbookPagesLabel} KS3-Style Spine Pupil Workbook`;
+    titleEl.textContent = `${cfg.workbookPagesLabel} Spine Workbook (B&W • Tasks 1–2)`;
     modeLabel.textContent = `Complete ${cfg.totalLessons}-Enquiry B&W Chronological Spine & Extended Writing Companion`;
     downloadLink.href = spineWorkbookPdf || spineWorkbookUrl;
     lessonSelect.style.display = 'none';
@@ -1231,7 +1231,8 @@ export function openKs2WorksheetModal(lessonId, lessonIndex, explicitUnitId) {
 
   requestAnimationFrame(() => {
     overlay.style.opacity = '1';
-    overlay.querySelector('.modal-content').style.transform = 'scale(1)';
+    const dlg = overlay.querySelector('.ks2-guidance-dialog');
+    if (dlg) dlg.style.transform = 'scale(1)';
   });
 }
 
@@ -1279,10 +1280,10 @@ export function openKs2TeacherGuidanceModal(lessonId, lessonIndex) {
   overlay.id = 'ks2TeacherGuidanceModalOverlay';
   overlay.className = 'modal-overlay no-print';
   overlay.style.cssText =
-    'position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px); z-index: 99999; display: flex; justify-content: center; align-items: center; opacity: 0; transition: opacity 0.25s ease;';
+    'position: fixed; inset: 0; width: 100vw; height: 100vh; background: rgba(15, 23, 42, 0.92); backdrop-filter: blur(8px); z-index: 2147483000; display: flex; justify-content: center; align-items: center; opacity: 1; transition: opacity 0.2s ease;';
 
   overlay.innerHTML = `
-    <div class="modal-content" style="background: #ffffff; border-radius: 12px; width: 94vw; max-width: 1200px; height: 92vh; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7); transform: scale(0.97); transition: transform 0.25s ease; font-family: 'Inter', sans-serif; color: #0f172a;">
+    <div class="ks2-guidance-dialog" style="background: #ffffff; border-radius: 12px; width: 94vw; max-width: 1200px; height: 92vh; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7); transform: scale(1); transition: transform 0.2s ease; font-family: 'Inter', sans-serif; color: #0f172a; isolation: isolate; opacity: 1;">
       
       <!-- Modal Header -->
       <div style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #ffffff; padding: 18px 24px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; border-bottom: 3px solid #b45309;">
@@ -1408,7 +1409,7 @@ export function openKs2TeacherGuidanceModal(lessonId, lessonIndex) {
               ${
                 cfg.spineWorkbookPdf
                   ? `<a href="${cfg.spineWorkbookPdf}" target="_blank" style="background: #ffffff; color: #0f172a; border: 1.5px solid #cbd5e1; font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 5px; text-decoration: none; display: inline-flex; align-items: center; gap: 5px;">
-                <i class="fa-solid fa-pen-nib"></i> KS3-Style Spine Workbook (PDF)
+                <i class="fa-solid fa-pen-nib"></i> Spine Workbook (B&amp;W • Tasks 1–2)
               </a>`
                   : ''
               }
@@ -1642,7 +1643,8 @@ export function openKs2TeacherGuidanceModal(lessonId, lessonIndex) {
 
   requestAnimationFrame(() => {
     overlay.style.opacity = '1';
-    overlay.querySelector('.modal-content').style.transform = 'scale(1)';
+    const dlg = overlay.querySelector('.ks2-guidance-dialog');
+    if (dlg) dlg.style.transform = 'scale(1)';
   });
 }
 

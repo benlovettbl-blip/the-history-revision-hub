@@ -249,7 +249,7 @@ export const TEXTBOOK_CATALOG = {
     shortTitle: 'WWII & The Home Front',
     unitCode: 'Key Stage 2 History',
     badgeColor: '#0284c7',
-    lessonPageType: 'ks2_16p',
+    lessonPageType: 'ks2_20p',
     keyTopics: {
       MAIN: {
         id: 'MAIN',
@@ -260,14 +260,16 @@ export const TEXTBOOK_CATALOG = {
         pdfUrl: '/pdfs/ks2_ww2_textbook.pdf',
         spreads: [
           { index: 0, pages: [1], label: 'Front Cover', subtitle: 'Overview & 11-Enquiry Directory', isCover: true },
-          { index: 1, pages: [2, 3], label: 'Spine & Enq 01', subtitle: '12 Key Moments • Outbreak 1939 & Gas Masks' },
-          { index: 2, pages: [4, 5], label: 'Enquiries 02–03', subtitle: 'Operation Pied Piper • Pre-War Jewish Life' },
-          { index: 3, pages: [6, 7], label: 'Enquiries 04–05', subtitle: 'Kindertransport • Rescuing 669 Children' },
-          { index: 4, pages: [8, 9], label: 'Enquiries 06–07', subtitle: 'The Blitz & Shelters • Dig for Victory' },
-          { index: 5, pages: [10, 11], label: 'Enquiries 08–09', subtitle: 'Women at War • Bletchley Codebreakers' },
-          { index: 6, pages: [12, 13], label: 'Enquiries 10–11', subtitle: 'VE Day 1945 • The Windermere Children' },
-          { index: 7, pages: [14, 15], label: 'Partner Quiz', subtitle: '55-Question Knowledge Retrieval Check' },
-          { index: 8, pages: [16], label: 'Back Cover', subtitle: 'Key Historical Vocabulary Bank', isBackCover: true },
+          { index: 1, pages: [2, 3], label: 'Journey & Timeline', subtitle: 'Your Learning Journey • Key Dates 1933–1954' },
+          { index: 2, pages: [4, 5], label: 'Enquiries 01–02', subtitle: 'Outbreak 1939 & Gas Masks • Operation Pied Piper' },
+          { index: 3, pages: [6, 7], label: 'Enquiries 03–04', subtitle: 'Pre-War Jewish Life • One Small Suitcase' },
+          { index: 4, pages: [8, 9], label: 'Enquiries 05–06', subtitle: 'Rescuing 669 Children • The Blitz & Shelters' },
+          { index: 5, pages: [10, 11], label: 'Enquiries 07–08', subtitle: 'Dig for Victory & Rationing • Women at War' },
+          { index: 6, pages: [12, 13], label: 'Enquiries 09–10', subtitle: 'Bletchley Codebreakers • VE Day & Remembrance' },
+          { index: 7, pages: [14, 15], label: 'Enq 11 & Quiz I', subtitle: 'The Windermere Children • Memory Check Qs 1–30' },
+          { index: 8, pages: [16, 17], label: 'Quiz II & Glossary I', subtitle: 'Memory Check Qs 31–60 • Vocabulary Bank L1–6' },
+          { index: 9, pages: [18, 19], label: 'Glossary II & Atlas', subtitle: 'Vocabulary Bank L7–11 • Historical Atlas' },
+          { index: 10, pages: [20], label: 'Back Cover', subtitle: 'Primary Source Gallery & Remembrance Today', isBackCover: true },
         ],
       },
     },
@@ -1768,6 +1770,12 @@ export function getLessonTextbookLocator(unitId, lessonIndex = 0, lesson = null)
   if (type === 'ks2_16p') {
     const page = Math.min(13, idx + 3);
     const spreadIdx = Math.floor(page / 2); // 3 -> 1; 4,5 -> 2 ... 12,13 -> 6
+    return buildResult('MAIN', page, page, spreadIdx, 'Textbook');
+  }
+
+  if (type === 'ks2_20p') {
+    const page = Math.min(14, idx + 4);
+    const spreadIdx = Math.floor(page / 2); // 4,5 -> 2 ... 14 -> 7
     return buildResult('MAIN', page, page, spreadIdx, 'Textbook');
   }
 

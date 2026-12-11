@@ -693,9 +693,24 @@ export function initLessonExamPractice(unitId, lesson) {
       ? `<span style="background: #ecfdf5; color: #065f46; border: 1.5px solid #10b981; font-size: 0.85rem; font-weight: 800; padding: 4px 10px; border-radius: 7px;"><i class="fa-solid fa-book-open"></i> ${q.mockTitle || 'In Printed Workbook'}</span>`
       : `<span style="background: #eff6ff; color: #1e40af; border: 1.5px solid #93c5fd; font-size: 0.85rem; font-weight: 700; padding: 4px 10px; border-radius: 7px;"><i class="fa-solid fa-layer-group"></i> ${q.mockTitle || 'Extra Exam Practice'}</span>`;
 
-    const cleanProjectorStem = formatMultiPartExamStemHtml(q.questionText || '', {
-      mode: 'projector',
-    });
+    const cleanProjectorStem =
+      q.preserveLineBreaks && String(q.questionText || '').includes('\n')
+        ? (() => {
+            const lines = String(q.questionText || '')
+              .split('\n')
+              .map((l) => l.trim())
+              .filter(Boolean);
+            return lines
+              .map((l, idx) =>
+                idx === 0
+                  ? `<div style="font-weight: 800; color: #0f172a; margin-bottom: 10px;">${escapeCapHtml(l)}</div>`
+                  : `<div style="font-weight: 600; color: #1e293b; font-size: 0.9em; line-height: 1.45; margin-top: 6px;">${escapeCapHtml(l)}</div>`,
+              )
+              .join('');
+          })()
+        : formatMultiPartExamStemHtml(q.questionText || '', {
+            mode: 'projector',
+          });
 
     const projectorScaffoldHtml =
       q.starterHtml || (Array.isArray(q.wordBank) && q.wordBank.length > 0)

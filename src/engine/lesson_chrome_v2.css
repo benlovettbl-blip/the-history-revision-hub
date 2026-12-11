@@ -774,6 +774,14 @@ body.ks2-mode-active.hh-lesson-route-active .hh-mobile-stage-strip .hh-stage-lin
     gap: 4px;
   }
 
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) .hh-menu-print-group {
+    display: none !important;
+  }
+
+  body.hh-has-bottom-nav:not(.lesson-full-width) .sticky-lesson-header.hh-lesson-bar-v2 .btn-fullwidth-unit-back {
+    display: none !important;
+  }
+
   .sticky-lesson-header.hh-lesson-bar-v2 .btn-fullwidth-unit-back {
     display: inline-flex !important;
     padding: 4px 8px;
@@ -799,10 +807,31 @@ body.ks2-mode-active.hh-lesson-route-active .hh-mobile-stage-strip .hh-stage-lin
 
   body.hh-lesson-route-active #hh-mobile-bottom-nav {
     transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    transform: none !important;
   }
 
-  body.hh-lesson-route-active.hh-mobile-chrome-hidden #hh-mobile-bottom-nav:not(:focus-within) {
-    transform: translateY(115%);
+  @media (max-width: 640px) {
+    body.hh-lesson-route-active .lesson-launchpad-container .launchpad-tabs-group {
+      flex-wrap: nowrap !important;
+      overflow-x: auto !important;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+
+    body.hh-lesson-route-active .lesson-launchpad-container .launchpad-tabs-group::-webkit-scrollbar {
+      display: none;
+    }
+
+    details.cme-source-drawer > summary,
+    details.cme-source-drawer > summary > div:first-child {
+      flex-wrap: wrap !important;
+      max-width: 100% !important;
+    }
+
+    details.cme-source-drawer .archival-meta-tag {
+      white-space: normal !important;
+      max-width: 100% !important;
+    }
   }
 
   .hh-mobile-stage-strip {

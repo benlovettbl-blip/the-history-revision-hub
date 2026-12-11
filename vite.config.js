@@ -1131,7 +1131,11 @@ function seoCoursePagesPlugin() {
       ].join('\n');
       const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapEntries}\n</urlset>\n`;
       fs.writeFileSync(path.join(distDir, 'sitemap.xml'), sitemapXml, 'utf8');
-      fs.writeFileSync(path.resolve(process.cwd(), 'public', 'sitemap.xml'), sitemapXml, 'utf8');
+      const pubSitemapPath = path.resolve(process.cwd(), 'public', 'sitemap.xml');
+      const existingPubSitemap = fs.existsSync(pubSitemapPath) ? fs.readFileSync(pubSitemapPath, 'utf8') : '';
+      if (existingPubSitemap !== sitemapXml) {
+        fs.writeFileSync(pubSitemapPath, sitemapXml, 'utf8');
+      }
 
       console.log(
         `[seo-course-pages-generator] Generated ${generatedCount} course pages + ${generatedLessonCount} lesson pages + ${generatedReadingCount} literary companion pages (${totalIndexedQuestions} indexed exam/practice Q&As, ${totalIndexedSources} indexed primary sources) + /schools/ + ${researchLabSitemapUrls.length} research-labs SEO pages + ${escapeSitemapUrls.length} escape-room SEO pages + sitemap.xml (${SEO_UNIT_ROUTES.length + generatedLessonCount + generatedReadingCount + researchLabSitemapUrls.length + escapeSitemapUrls.length + 5} URLs) in dist/.`,

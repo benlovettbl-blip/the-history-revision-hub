@@ -1019,12 +1019,13 @@ export function initGlossaryPopover() {
     }
   });
 
-  // Keyboard accessibility: Enter/Space opens popover on focused term; Escape dismisses
-  document.body.addEventListener('keydown', (e) => {
+  // Keyboard accessibility: Escape dismisses from anywhere; Enter/Space opens popover on focused term
+  window.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
       hidePopover(true);
-      return;
     }
+  });
+  document.body.addEventListener('keydown', (e) => {
     if (e.key === 'Enter' || e.key === ' ') {
       const vocabTarget = e.target && e.target.closest && e.target.closest('.vocab-word, .vocab-lens-term');
       if (vocabTarget) {

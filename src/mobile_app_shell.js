@@ -1923,6 +1923,13 @@ function syncPupilMobileChromeClass() {
   const isNarrow =
     window.innerWidth < 933 ||
     (isStandaloneDisplayMode() && window.innerWidth <= 1024);
+  if (
+    window.innerWidth < 933 &&
+    document.body.classList.contains('staff-mode-active') &&
+    !document.body.classList.contains('hh-staff-verified')
+  ) {
+    document.body.classList.remove('staff-mode-active');
+  }
   const isStaff = document.body.classList.contains('staff-mode-active');
   const shouldPupilMode = Boolean(isNarrow && !isStaff);
 

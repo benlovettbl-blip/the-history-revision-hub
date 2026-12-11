@@ -115,7 +115,7 @@ export function extractKs2ShortHook(rawText, maxSentences = 2, maxWords = 42) {
     .replace(/\s+/g, ' ')
     .trim();
   if (!clean) return '';
-  const sentences = clean.match(/[^.!?]+[.!?]+/g) || [clean];
+  const sentences = clean.match(/(?:[^.!?]|\d\.\d)+[.!?]+(?=\s|$)/g) || [clean];
   const picked = [];
   let wordsSoFar = 0;
   for (const s of sentences) {

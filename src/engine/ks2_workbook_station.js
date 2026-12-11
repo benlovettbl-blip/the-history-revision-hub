@@ -560,6 +560,7 @@ function buildIllustratedStripHtml(unitId, lesson, lessonEntry, task, tIdx) {
         inWorkbook: true,
         mockTitle: `Illustrated Workbook (${lessonEntry.bookletSpread})`,
         questionText: buildProjectorQuestionText(task),
+        preserveLineBreaks: true,
         starterHtml: hasStarter ? `<strong>Sentence Starter:</strong> <em>&ldquo;${escHtml(task.starter)}&rdquo;</em>` : '',
         wordBank,
         sourceExtract: task.sourceCaption || '',
@@ -703,7 +704,7 @@ function buildSpineStripHtml(unitId, lesson, lessonEntry, task, tIdx) {
         <div class="wb-strip-body">
           <div class="ks2-task-prompt-card">
             <div style="font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 800; color: #0369a1; text-transform: uppercase; margin-bottom: 4px;">${escHtml(task.title)} &bull; ${escHtml(task.badge)}</div>
-            <strong>${escHtml(task.question)}</strong>
+            <div style="color: #334155; font-size: 0.9rem;">Write your response on the lined section of <strong>${escHtml(spineMeta.rectoPageLabel || 'Right Page')}</strong> in your B&amp;W Spine Workbook, using the Key Terms &amp; Connectives below before green-pen checking.</div>
           </div>
           <div class="wb-unified-control-bar no-print" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding-top: 2px;">
             <div style="display: flex; align-items: center; flex-wrap: wrap; gap: 7px;">

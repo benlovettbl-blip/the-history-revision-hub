@@ -998,6 +998,7 @@ function showFloatingAudioPlayer() {
       floatingAudioObserver = null;
     }
     floatingAudioPlayerEl.classList.add('is-visible');
+    document.body?.classList?.add('hh-floating-audio-active');
   } else if (window.IntersectionObserver) {
     if (floatingAudioObserver) floatingAudioObserver.disconnect();
     floatingAudioObserver = new IntersectionObserver(
@@ -1009,8 +1010,10 @@ function showFloatingAudioPlayer() {
           }
           if (entry.isIntersecting && !isMobileSpeechViewport()) {
             floatingAudioPlayerEl?.classList.remove('is-visible');
+            document.body?.classList?.remove('hh-floating-audio-active');
           } else {
             floatingAudioPlayerEl?.classList.add('is-visible');
+            document.body?.classList?.add('hh-floating-audio-active');
           }
         });
       },
@@ -1019,6 +1022,7 @@ function showFloatingAudioPlayer() {
     floatingAudioObserver.observe(activeButton);
   } else {
     floatingAudioPlayerEl.classList.add('is-visible');
+    document.body?.classList?.add('hh-floating-audio-active');
   }
 }
 
@@ -1027,6 +1031,7 @@ function hideFloatingAudioPlayer() {
     floatingAudioObserver.disconnect();
     floatingAudioObserver = null;
   }
+  document.body?.classList?.remove('hh-floating-audio-active');
   if (floatingAudioPlayerEl) {
     floatingAudioPlayerEl.classList.remove('is-visible');
     setTimeout(() => {

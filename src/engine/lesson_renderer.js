@@ -29,7 +29,7 @@ import {
   formatInteractiveTimestamps,
   renderBlockVideoMicroPillHTML,
 } from './video_utils.js';
-import { isStaffModeActive } from '../data/unit_resources_catalog.js';
+import { isStaffModeActive, UNIT_RESOURCES_CATALOG } from '../data/unit_resources_catalog.js';
 import { renderConsolidateStationHTML, initConsolidateStation } from './lesson_consolidate_station.js';
 import {
   renderKs2WorkbookStationPlaceholder,
@@ -896,7 +896,18 @@ export function renderLesson(lesson) {
           );
           if (!deskRes.hasFullWorkbookPdf) {
             printItems.push(
-              `<a href="/pdfs/${unitId || 'ks2_ww2'}_pupil_workbook.pdf" target="_blank" rel="noopener" class="hh-menu-item btn-ks2-workbook-launcher" title="Open complete Pupil Workbook (PDF)"><i class="fa-solid fa-book-bookmark" style="color: #16a34a;"></i> <span>Pupil Workbook (PDF)</span></a>`,
+              `<a href="/pdfs/${unitId || 'ks2_ww2'}_pupil_workbook.pdf" target="_blank" rel="noopener" class="hh-menu-item btn-ks2-workbook-launcher" title="Open complete Illustrated Pupil Workbook (PDF)"><i class="fa-solid fa-book-bookmark" style="color: #16a34a;"></i> <span>Pupil Workbook (PDF)</span></a>`,
+            );
+          }
+          const unitCatalogEntry = UNIT_RESOURCES_CATALOG[unitId];
+          if (unitCatalogEntry?.spineWorkbook?.pdfUrl) {
+            printItems.push(
+              `<a href="${unitCatalogEntry.spineWorkbook.pdfUrl}" target="_blank" rel="noopener" class="hh-menu-item btn-ks2-spine-workbook-launcher" title="Open Photocopier-Friendly B&W Spine Workbook (PDF)"><i class="fa-solid fa-pen-nib" style="color: #0f766e;"></i> <span>Spine Workbook (B&amp;W PDF)</span></a>`,
+            );
+          }
+          if (staffNow && unitCatalogEntry?.schemeOfWork?.htmlUrl) {
+            printItems.push(
+              `<a href="${unitCatalogEntry.schemeOfWork.htmlUrl}" target="_blank" rel="noopener" class="hh-menu-item hh-hide-mobile-pupil" title="Open Walk-In Teacher Guide &amp; Scheme of Work"><i class="fa-solid fa-table-list" style="color: #0369a1;"></i> <span>Teacher Guide &amp; SOW</span></a>`,
             );
           }
         }
@@ -932,10 +943,15 @@ export function renderLesson(lesson) {
           studyItems.push(
             `<button type="button" class="hh-menu-item btn-ks2-quiz-jump" onclick="if(window.consolidateStations && window.consolidateStations['${lesson.id}'] && !window.consolidateStations['${lesson.id}'].isOpen){ window.switchConsolidateTab('${lesson.id}', 'quiz'); } else if(window.consolidateStations && window.consolidateStations['${lesson.id}'] && window.consolidateStations['${lesson.id}'].mode !== 'quiz'){ window.switchConsolidateTab('${lesson.id}', 'quiz'); } const qb = document.getElementById('tab-btn-quiz-${lesson.id}'); if(qb) qb.scrollIntoView({ behavior: 'smooth', block: 'start' });"><i class="fa-solid fa-circle-question" style="color: #d97706;"></i> <span>Lesson Quiz</span></button>`,
           );
+          if (staffNow) {
+            studyItems.push(
+              `<button type="button" class="hh-menu-item btn-teacher-guidance-launcher hh-hide-mobile-pupil" onclick="window.openUnifiedTeacherGuidance && window.openUnifiedTeacherGuidance('${lesson.id}', ${currentIndex}, '${unitId}')" title="Open Teacher Guidance, Subject Knowledge &amp; Answer Keys"><i class="fa-solid fa-chalkboard-user" style="color: #be185d;"></i> <span>Teacher Guidance</span></button>`,
+            );
+          }
         }
 
         return `<div id="hh-lesson-resources-popover" popover="auto" class="header-native-popover hh-lesson-menu-popover no-print">
-          ${printItems.length ? `<div class="hh-menu-group-label">Print &amp; PDFs</div>${printItems.join('')}<div class="hh-menu-group-divider"></div>` : ''}
+          ${printItems.length ? `<div class="hh-menu-print-group"><div class="hh-menu-group-label">Print &amp; PDFs</div>${printItems.join('')}<div class="hh-menu-group-divider"></div></div>` : ''}
           ${studyItems.length ? `<div class="hh-menu-group-label">Study Tools</div>${studyItems.join('')}<div class="hh-menu-group-divider"></div>` : ''}
           <div class="hh-menu-group-label">Share</div>
           <button type="button" class="hh-menu-item" onclick="window.shareHubLesson && window.shareHubLesson(this, '${unitId}', ${currentIndex})">

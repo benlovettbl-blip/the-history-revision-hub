@@ -1142,7 +1142,11 @@ function fitCameraToBounds(bounds, glide = true) {
   const padY = topSafe + botSafe;
   const scaleX = (vw - padX) / Math.max(320, bounds.width);
   const scaleY = (vh - padY) / Math.max(240, bounds.height);
-  const nextZoom = Math.max(0.26, Math.min(1.14, Math.min(scaleX, scaleY)));
+  const minZoom =
+    vw >= 960 || (typeof window !== 'undefined' && window.innerWidth >= 1024 && vw >= 560)
+      ? 0.42
+      : 0.26;
+  const nextZoom = Math.max(minZoom, Math.min(1.14, Math.min(scaleX, scaleY)));
 
   const centerX = (bounds.minX + bounds.maxX) / 2;
   const centerY = (bounds.minY + bounds.maxY) / 2;
@@ -1363,11 +1367,11 @@ function rerenderStudio({ autoFit = false, pinNode = null, focusNodeId = null, f
     focusedCtx.node.id !== 'root' &&
     (lessonStageLabel || studioState.onOpenQuestionDrawer || focusedIsBlurred)
       ? `
-        <div class="tmm-whisper-pill" style="max-width:fit-content;padding:6px 11px;gap:10px;">
+        <div class="tmm-whisper-pill" style="padding:6px 11px;gap:10px;">
           ${
             focusedIsBlurred
               ? `<span style="font-size:0.78rem;">🙈 <strong>Recall Check:</strong> Say this point aloud, then tap the blurred branch to reveal!</span>`
-              : `<span style="font-size:0.78rem;font-weight:800;color:#93c5fd;white-space:nowrap;">📍 ${escapeHtml(focusedCtx.node.label)}${focusedCtx.node.dateChip ? ` (${escapeHtml(focusedCtx.node.dateChip)})` : ''}</span>`
+              : `<span style="font-size:0.78rem;font-weight:800;color:#93c5fd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;">📍 ${escapeHtml(focusedCtx.node.label)}${focusedCtx.node.dateChip ? ` (${escapeHtml(focusedCtx.node.dateChip)})` : ''}</span>`
           }
           <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;">
             ${
@@ -1532,7 +1536,14 @@ function rerenderStudio({ autoFit = false, pinNode = null, focusNodeId = null, f
 
   if (studioState.displayMode === 'map' && layout) {
     if (!studioState.cameraInitialized || autoFit) {
-      requestAnimationFrame(() => fitCameraToBounds(layout.bounds, autoFit));
+      requestAnimationFrame(() => {
+        const vpEl = studioState.mountEl?.querySelector('#tmm-viewport');
+        if (vpEl && vpEl.getBoundingClientRect().width < 100) {
+          setTimeout(() => fitCameraToBounds(layout.bounds, false), 80);
+        } else {
+          fitCameraToBounds(layout.bounds, autoFit);
+        }
+      });
     } else if (pinNode) {
       // Pin tapped node at its exact screen pixel (0% zoom change, 0px vertical jump!),
       // nudging ONLY if newly revealed children would otherwise spawn off the edge of the canvas.

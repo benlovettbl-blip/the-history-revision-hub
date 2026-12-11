@@ -257,7 +257,7 @@ const ARCADE_GAMES_CATALOG = [
     id: 'siege',
     emoji: '🏰',
     icon: 'fa-chess-rook',
-    title: 'Siege Defense',
+    title: 'Siege Defence',
     subtitle: 'Endless Tower Defense • Campaign Draft & Season Ladder',
     skillLabel: 'Endless Strategy',
     accent: '#10b981',
