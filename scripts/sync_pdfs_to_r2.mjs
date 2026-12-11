@@ -13,7 +13,7 @@
  *  - Automatically loads `.env.r2` or `.env` from repo root if present (without overriding existing env vars).
  *  - Delta-only uploads via local SHA-256/MD5 manifest (`data/r2_pdfs_sync_manifest.json`)
  *    plus optional `--verify-remote` S3 ETag reconciliation.
- *  - Sets `Content-Type: application/pdf`, `Cache-Control: public, max-age=86400, stale-while-revalidate=604800`,
+ *  - Sets `Content-Type: application/pdf`, `Cache-Control: public, max-age=0, must-revalidate`,
  *    and `Content-Disposition: inline`.
  *
  * Usage:
@@ -91,7 +91,7 @@ function parseArgs(argv) {
 
 const PDF_META = {
   contentType: 'application/pdf',
-  cacheControl: 'public, max-age=86400, stale-while-revalidate=604800',
+  cacheControl: 'public, max-age=0, must-revalidate',
   contentDisposition: 'inline',
 };
 
