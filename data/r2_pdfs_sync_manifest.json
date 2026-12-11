@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-10T23:29:39.426Z",
+  "updatedAt": "2026-12-11T00:02:32.460Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "dda4c851576d8c4e555340f67c0f014ea17bffae85bcc24b65c181dcb4df8279",
@@ -2944,46 +2944,46 @@
       "uploadedAt": "2026-12-09T23:54:46.295Z"
     },
     "pdfs/crime_punishment_pupil_workbook_KT1.pdf": {
-      "sha256": "710510fb79da4a397fdd7f4efc78d7cdf903057f7957b8624c5a6a4de58332bb",
-      "md5": "4d7fb212266a17519fbc5641094b05f1",
+      "sha256": "7b900a5dae6b6fd6d438fd40ff8c89eb7b61ac3488253dff0ab38883e830c574",
+      "md5": "6148ca916aa04bf6a5936d969515454f",
       "bytes": 2134544,
-      "mtimeMs": 1796905550569,
-      "uploadedAt": "2026-12-10T12:26:02.123Z"
+      "mtimeMs": 1796946976419,
+      "uploadedAt": "2026-12-11T00:02:29.170Z"
     },
     "pdfs/crime_punishment_pupil_workbook_KT2.pdf": {
-      "sha256": "aa3fe3736934c7c2a35864a5939252775806e5dc5ffc543080b02178d332f286",
-      "md5": "a2e70d05f75ac92515510c9e1d53b68a",
+      "sha256": "f59213afcfc25aea570d51e0a7fd5dec7f29884b36d04b4523f32059b40e56b0",
+      "md5": "d9bd71f9710bbbc4e8b55a042f1d11d1",
       "bytes": 2103396,
-      "mtimeMs": 1796905557363,
-      "uploadedAt": "2026-12-10T12:26:02.510Z"
+      "mtimeMs": 1796946980830,
+      "uploadedAt": "2026-12-11T00:02:29.111Z"
     },
     "pdfs/crime_punishment_pupil_workbook_KT3.pdf": {
-      "sha256": "334718cbdd821b6a85306034fe06af3eced8a7d8ada8855ce9e85f6eb3970545",
-      "md5": "7de0cff44a8bfb71e092bac4ed7fe1e7",
+      "sha256": "d9217e1b0ab3e41da8dacdd1712342bc1bc42f50d812a63f2bd64985c54ad7db",
+      "md5": "91814a2fb1eee5c5aa2353ac87dd6a03",
       "bytes": 2101083,
-      "mtimeMs": 1796905562628,
-      "uploadedAt": "2026-12-10T12:29:26.816Z"
+      "mtimeMs": 1796946985384,
+      "uploadedAt": "2026-12-11T00:02:29.201Z"
     },
     "pdfs/crime_punishment_pupil_workbook_KT4.pdf": {
-      "sha256": "2ebd177f5111fc37e430d102e47c8f17b68760eebef2b1f941fda5a0983433af",
-      "md5": "64237207b232f01efca6a4e97a8674c3",
+      "sha256": "aa0b4a548aa0a89bec9a52c6f7cda79d83e9814bf52e3276b9e711c8ecce528a",
+      "md5": "7b123753b312cfe65ad0fc796ef97ac2",
       "bytes": 2043488,
-      "mtimeMs": 1796905567532,
-      "uploadedAt": "2026-12-10T12:29:26.433Z"
+      "mtimeMs": 1796946990320,
+      "uploadedAt": "2026-12-11T00:02:29.084Z"
     },
     "pdfs/crime_punishment_pupil_workbook_KT5.pdf": {
-      "sha256": "6f4effaaa9206547f46521dcb3abab3b89dcc802260d5edf154a3de31128d93a",
-      "md5": "a02e90ac7f38f5b652c3308d20c16e5e",
+      "sha256": "2886a10b5bf8b5c83eac5c02bebbb3b8be32367c9f018fcc5eb7a7e86be35bff",
+      "md5": "5c5d5db8df9302277db17cf353413434",
       "bytes": 5022048,
-      "mtimeMs": 1796905573202,
-      "uploadedAt": "2026-12-10T12:29:26.395Z"
+      "mtimeMs": 1796946995136,
+      "uploadedAt": "2026-12-11T00:02:29.240Z"
     },
     "pdfs/crime_punishment_retrieval_answer_key.pdf": {
-      "sha256": "83b2bb3d4352885ca2063e3cde425e58bdeb4a4c87d7719c16059dfb2795f55a",
-      "md5": "d4afa09be45667304dc739f863f29eef",
-      "bytes": 777489,
-      "mtimeMs": 1796858381914,
-      "uploadedAt": "2026-12-09T23:54:46.637Z"
+      "sha256": "e57c9ff59b8eb4c25c1825715f914c92985514da504f70cce34d29e8b93dbccd",
+      "md5": "ae46d06ebb47a106177ded0899f46573",
+      "bytes": 759127,
+      "mtimeMs": 1796947314056,
+      "uploadedAt": "2026-12-11T00:02:29.100Z"
     },
     "pdfs/crime_punishment_pupil_workbook.pdf": {
       "sha256": "0bf8d41c3b0f03239e1dbf56e15795cbb8e0762512c06af3b99be00dc5b106cf",
@@ -2993,11 +2993,11 @@
       "uploadedAt": "2026-12-09T23:54:46.704Z"
     },
     "pdfs/crime_punishment_retrieval_companion.pdf": {
-      "sha256": "b9c2db6b085536aa65b436db8b42e632acb5b6ce35d6a43edd7c191d86043012",
-      "md5": "477ea45e17f39df21f8fa5569926c5e3",
-      "bytes": 1925629,
-      "mtimeMs": 1796858379854,
-      "uploadedAt": "2026-12-09T23:54:46.763Z"
+      "sha256": "b3d8dc94e21f2051d133fc20be9d2dcff73f497d998ecd214130300af94f7d11",
+      "md5": "a70b0441dc82e8d12fe074083888ea7b",
+      "bytes": 1969682,
+      "mtimeMs": 1796947312572,
+      "uploadedAt": "2026-12-11T00:02:29.127Z"
     },
     "pdfs/crime_punishment_scheme_of_work.pdf": {
       "sha256": "cc02f81c298422f6430773c0d9f76e425323ecdfdd2a0c82e54b3ccbe1fe1656",
@@ -3007,81 +3007,81 @@
       "uploadedAt": "2026-12-09T23:54:46.832Z"
     },
     "pdfs/crime_punishment_textbook_KT1_PUBLISHER.pdf": {
-      "sha256": "e29810ee5205c108b8688822ac98bb5393989b50cd66d28ec2eec877d70bd07d",
-      "md5": "0cd2a6615e53a51c42daa6732e0806f4",
-      "bytes": 1921280,
-      "mtimeMs": 1796217751143,
-      "uploadedAt": "2026-12-09T23:54:46.901Z"
+      "sha256": "af5d6b989d97580c63d976e8bd2992dc27bcf7613aab08c3a2fd298b83c7898a",
+      "md5": "a4b4754b2e23ce31d7e9012379d38e17",
+      "bytes": 1793607,
+      "mtimeMs": 1796947278216,
+      "uploadedAt": "2026-12-11T00:02:29.553Z"
     },
     "pdfs/crime_punishment_textbook_KT1.pdf": {
-      "sha256": "e29810ee5205c108b8688822ac98bb5393989b50cd66d28ec2eec877d70bd07d",
-      "md5": "0cd2a6615e53a51c42daa6732e0806f4",
-      "bytes": 1921280,
-      "mtimeMs": 1796217751143,
-      "uploadedAt": "2026-12-09T23:54:46.967Z"
+      "sha256": "af5d6b989d97580c63d976e8bd2992dc27bcf7613aab08c3a2fd298b83c7898a",
+      "md5": "a4b4754b2e23ce31d7e9012379d38e17",
+      "bytes": 1793607,
+      "mtimeMs": 1796947278216,
+      "uploadedAt": "2026-12-11T00:02:29.644Z"
     },
     "pdfs/crime_punishment_textbook_KT2_PUBLISHER.pdf": {
-      "sha256": "44bd6d9e8a0cca467abd1388f280df2a0e2cfde882a5a7f7849a6965b2d5a54e",
-      "md5": "35f6991e8ad6c52052a3d805e1c25353",
-      "bytes": 2119480,
-      "mtimeMs": 1796217757080,
-      "uploadedAt": "2026-12-09T23:54:47.031Z"
+      "sha256": "32d9f1356f021f922853e5fdda270f74f6ac7db3803f874514b661444275191b",
+      "md5": "f429876b57171beb080e73bc38495332",
+      "bytes": 2110870,
+      "mtimeMs": 1796947284206,
+      "uploadedAt": "2026-12-11T00:02:29.800Z"
     },
     "pdfs/crime_punishment_pupil_workbook_MASTER.pdf": {
-      "sha256": "c7cf1fd3690296b53199901eb5f0b74b03b057b852f9fd2aee9917a23bf33078",
-      "md5": "3602b8371809efccff361bde5833cc8e",
+      "sha256": "89615dacd4062adb8a703f4e2d45f84919a30fd86e4f5b0d7d38efbec8f1fd2e",
+      "md5": "670f75f4bd0a626018b199cd593f00ba",
       "bytes": 11498613,
-      "mtimeMs": 1796905583956,
-      "uploadedAt": "2026-12-10T12:29:30.866Z"
+      "mtimeMs": 1796947004547,
+      "uploadedAt": "2026-12-11T00:02:29.832Z"
     },
     "pdfs/crime_punishment_textbook_KT3_PUBLISHER.pdf": {
-      "sha256": "1664fb557cc5c9a7b9af4764e3d94d4b0b9be8d7c2cded2644f917f2615cc355",
-      "md5": "d350b6a4fe5700deeebba30fb7e8ec76",
-      "bytes": 1938509,
-      "mtimeMs": 1796217763190,
-      "uploadedAt": "2026-12-09T23:54:47.197Z"
+      "sha256": "a338909d796f831b44ecce1e582c3126333e48964b80242c1d650686aeb9a81f",
+      "md5": "d5b5c8c6c56a28e54acbc6ac9d450aad",
+      "bytes": 1929694,
+      "mtimeMs": 1796947290035,
+      "uploadedAt": "2026-12-11T00:02:29.419Z"
     },
     "pdfs/crime_punishment_textbook_KT2.pdf": {
-      "sha256": "44bd6d9e8a0cca467abd1388f280df2a0e2cfde882a5a7f7849a6965b2d5a54e",
-      "md5": "35f6991e8ad6c52052a3d805e1c25353",
-      "bytes": 2119480,
-      "mtimeMs": 1796217757080,
-      "uploadedAt": "2026-12-09T23:54:47.294Z"
+      "sha256": "32d9f1356f021f922853e5fdda270f74f6ac7db3803f874514b661444275191b",
+      "md5": "f429876b57171beb080e73bc38495332",
+      "bytes": 2110870,
+      "mtimeMs": 1796947284206,
+      "uploadedAt": "2026-12-11T00:02:29.390Z"
     },
     "pdfs/crime_punishment_textbook_KT4_PUBLISHER.pdf": {
-      "sha256": "947f64f456233e929f755e7e5654db0f4672a8d16b638bcc79b496a4692673ca",
-      "md5": "b3fc30371680234cbc046517a4c14b47",
-      "bytes": 2133653,
-      "mtimeMs": 1796217769324,
-      "uploadedAt": "2026-12-09T23:54:47.311Z"
+      "sha256": "b41e326de1dfd22838a00711ffab32d85dda97235b1bee26fa8dce62a464ee18",
+      "md5": "e3810691388e566296850253b82bc5ee",
+      "bytes": 1742194,
+      "mtimeMs": 1796947296002,
+      "uploadedAt": "2026-12-11T00:02:29.499Z"
     },
     "pdfs/crime_punishment_textbook_KT3.pdf": {
-      "sha256": "1664fb557cc5c9a7b9af4764e3d94d4b0b9be8d7c2cded2644f917f2615cc355",
-      "md5": "d350b6a4fe5700deeebba30fb7e8ec76",
-      "bytes": 1938509,
-      "mtimeMs": 1796217763190,
-      "uploadedAt": "2026-12-09T23:54:47.362Z"
+      "sha256": "a338909d796f831b44ecce1e582c3126333e48964b80242c1d650686aeb9a81f",
+      "md5": "d5b5c8c6c56a28e54acbc6ac9d450aad",
+      "bytes": 1929694,
+      "mtimeMs": 1796947290035,
+      "uploadedAt": "2026-12-11T00:02:29.446Z"
     },
     "pdfs/crime_punishment_textbook_KT4.pdf": {
-      "sha256": "947f64f456233e929f755e7e5654db0f4672a8d16b638bcc79b496a4692673ca",
-      "md5": "b3fc30371680234cbc046517a4c14b47",
-      "bytes": 2133653,
-      "mtimeMs": 1796217769324,
-      "uploadedAt": "2026-12-09T23:54:47.394Z"
+      "sha256": "b41e326de1dfd22838a00711ffab32d85dda97235b1bee26fa8dce62a464ee18",
+      "md5": "e3810691388e566296850253b82bc5ee",
+      "bytes": 1742194,
+      "mtimeMs": 1796947296002,
+      "uploadedAt": "2026-12-11T00:02:29.659Z"
     },
     "pdfs/crime_punishment_textbook_KT5.pdf": {
-      "sha256": "e7fb4b42265c1ed6197aa135c9af661695c6cbabf9d91f235b9170ecc0947d9b",
-      "md5": "14fcce914a40ba8b8ea98e6919ad733f",
-      "bytes": 2081507,
-      "mtimeMs": 1796217775524,
-      "uploadedAt": "2026-12-09T23:54:47.438Z"
+      "sha256": "3698d7f07642bd0f1558dfcec34acd25213d34b78e1ac71cf6c4d1a073d17fb0",
+      "md5": "00c2f3045cc05fde465509692f07f6a3",
+      "bytes": 1722567,
+      "mtimeMs": 1796947301798,
+      "uploadedAt": "2026-12-11T00:02:29.900Z"
     },
     "pdfs/crime_punishment_textbook_KT5_PUBLISHER.pdf": {
-      "sha256": "e7fb4b42265c1ed6197aa135c9af661695c6cbabf9d91f235b9170ecc0947d9b",
-      "md5": "14fcce914a40ba8b8ea98e6919ad733f",
-      "bytes": 2081507,
-      "mtimeMs": 1796217775524,
-      "uploadedAt": "2026-12-09T23:54:47.484Z"
+      "sha256": "3698d7f07642bd0f1558dfcec34acd25213d34b78e1ac71cf6c4d1a073d17fb0",
+      "md5": "00c2f3045cc05fde465509692f07f6a3",
+      "bytes": 1722567,
+      "mtimeMs": 1796947301798,
+      "uploadedAt": "2026-12-11T00:02:29.617Z"
     },
     "pdfs/crime_punishment_textbook_UNIFIED.pdf": {
       "sha256": "362b5868f7f3e5c5e04fc242ecb260ef03cb0b3466ea09217479748ee417501b",
@@ -3091,130 +3091,130 @@
       "uploadedAt": "2026-12-09T23:54:47.522Z"
     },
     "pdfs/crime_punishment_whitechapel_retrieval_answer_key.pdf": {
-      "sha256": "c54cad5d17061c2e7b714250a3ab7dfb64150e219c449c865f4a756c66db321f",
-      "md5": "ca16cb29f106e44872905b393371ee2e",
-      "bytes": 393073,
-      "mtimeMs": 1796858386602,
-      "uploadedAt": "2026-12-09T23:54:47.557Z"
+      "sha256": "fe304e53e74c950563255d77df2a1d4e3d26f52af42fcdcc5590e3d2e65b370b",
+      "md5": "e3b141be15f5b8351b64f643dc5ba7b4",
+      "bytes": 392009,
+      "mtimeMs": 1796947317106,
+      "uploadedAt": "2026-12-11T00:02:29.775Z"
     },
     "pdfs/crime_punishment_whitechapel_retrieval_companion.pdf": {
-      "sha256": "1b14e53d47759003b13e2d188934990912be35e1a8647b7649aa5c98fa68399a",
-      "md5": "15c39a132e0f8ee4e6b3bba0bb2e09ec",
+      "sha256": "a90ace12a10ce55929cbdbeeadfb422e94f18867aacd7903bb1aad2d70771497",
+      "md5": "d1343f190bb08c7a72e13d43b506e8a3",
       "bytes": 1579014,
-      "mtimeMs": 1796858384954,
-      "uploadedAt": "2026-12-09T23:54:47.719Z"
+      "mtimeMs": 1796947315891,
+      "uploadedAt": "2026-12-11T00:02:29.888Z"
     },
     "pdfs/crime_punishment_workbook_markscheme_KT1.pdf": {
-      "sha256": "ed49eed9c3b616f6b29166a446103f48c0c11792be5d5745b3eb1762954516f3",
-      "md5": "9f7bdfe5ddd319edbfb5162b3e834918",
-      "bytes": 948375,
-      "mtimeMs": 1796683942700,
-      "uploadedAt": "2026-12-09T23:54:48.171Z"
+      "sha256": "909081b98ecbc82ea3d1e72c4700c12d593d336d24f03413dae0e7076a1056c1",
+      "md5": "aa22f98eb72edd4a814d4544bc6b3868",
+      "bytes": 946084,
+      "mtimeMs": 1796947008075,
+      "uploadedAt": "2026-12-11T00:02:29.817Z"
     },
     "pdfs/crime_punishment_workbook_markscheme_KT2.pdf": {
-      "sha256": "092d9a7dbcfa76de2729697a615d9565160066e4964c503953d1299cc96b0d6d",
-      "md5": "3464fa204c9ccb49fb0cd000a23159bb",
-      "bytes": 967712,
-      "mtimeMs": 1796683943715,
-      "uploadedAt": "2026-12-09T23:54:48.212Z"
+      "sha256": "97905638e1f27bfafa5d4615f47cb516a51380166f4949d1783a942326f80e97",
+      "md5": "41dba6589a54a0540574debb88ce51c7",
+      "bytes": 964539,
+      "mtimeMs": 1796947009394,
+      "uploadedAt": "2026-12-11T00:02:29.915Z"
     },
     "pdfs/crime_punishment_workbook_markscheme_KT3.pdf": {
-      "sha256": "956cc0886b236406ba3369ad16cdf1a6dd7167eca77a9aabbc1497eb1e06685e",
-      "md5": "65077b79b9ca820e97db03eecfddbe18",
-      "bytes": 990449,
-      "mtimeMs": 1796683945041,
-      "uploadedAt": "2026-12-09T23:54:48.240Z"
+      "sha256": "43ae6ca2f05a49cca8314d8f5bcf9ba7c992a1eb512d4a44e8e6aa1d9048a3c8",
+      "md5": "0d6e3a2d18cd93c88e3f3b6fb0e846f9",
+      "bytes": 985391,
+      "mtimeMs": 1796947010722,
+      "uploadedAt": "2026-12-11T00:02:29.953Z"
     },
     "pdfs/crime_punishment_textbook.pdf": {
-      "sha256": "34178cd3152c188a5b43ff3b9c92233a2b65760b02ab0fabed13faed784d2608",
-      "md5": "522e7e19fad91529f637b87d50568775",
-      "bytes": 3178575,
-      "mtimeMs": 1796058863659,
-      "uploadedAt": "2026-12-09T23:54:48.270Z"
+      "sha256": "4dbd2187ee5b1e1c6d4e5e00f4c913addb581b13e188f370a9290a3331d8d99e",
+      "md5": "3fe7a0c5b7f58326169d82fba00d7f6f",
+      "bytes": 3033024,
+      "mtimeMs": 1796947272359,
+      "uploadedAt": "2026-12-11T00:02:29.931Z"
     },
     "pdfs/crime_punishment_workbook_markscheme_KT4.pdf": {
-      "sha256": "440af7dc85df69bd1bd5ac3c787476e69b2118e052c8cccb8a9b0d8b485a6c9d",
-      "md5": "dbfa1301a5b1318e0336491870a84ab5",
-      "bytes": 977449,
-      "mtimeMs": 1796683946351,
-      "uploadedAt": "2026-12-09T23:54:48.300Z"
+      "sha256": "45531ceaeadc5fb23ea1a55e800960177900296f973b551a1d0693569ef3e367",
+      "md5": "03cb6f0b5aa7c80931df4ec231df81eb",
+      "bytes": 975076,
+      "mtimeMs": 1796947012094,
+      "uploadedAt": "2026-12-11T00:02:30.168Z"
     },
     "pdfs/crime_punishment_workbook_markscheme_KT5.pdf": {
-      "sha256": "4bb51925cbf87fc157a298f2ace0718a0b846963cde08282a314929639b9f80e",
-      "md5": "e8679585ff3cd2cd81a4ee3ec6842011",
-      "bytes": 931447,
-      "mtimeMs": 1796683947664,
-      "uploadedAt": "2026-12-09T23:54:48.322Z"
+      "sha256": "ab062847541f7ef9628baeae55a9fdae3a6ff1fd41a1e0385d3b1990ec67d6bc",
+      "md5": "6b810f70169b754d7a13b20e3a396702",
+      "bytes": 915878,
+      "mtimeMs": 1796947013416,
+      "uploadedAt": "2026-12-11T00:02:30.039Z"
     },
     "pdfs/crime_punishment_workbook_markscheme_MASTER.pdf": {
-      "sha256": "77b7383cf97376c6555cd8918c7abb8f9f316ed59e38991bc4dbe33630fd5231",
-      "md5": "af0a74103262eea5e8df4a8146912a30",
-      "bytes": 3677247,
-      "mtimeMs": 1796683952290,
-      "uploadedAt": "2026-12-09T23:54:48.352Z"
+      "sha256": "368ade4db44e06dc02a0c4bec96942d2848286141ccd3707f705a7472049c89a",
+      "md5": "45a90d3843356c6d1d98e65fbbadb689",
+      "bytes": 3649774,
+      "mtimeMs": 1796947017716,
+      "uploadedAt": "2026-12-11T00:02:30.178Z"
     },
     "pdfs/crime_punishment/crime_punishment_lesson_01_workbook.pdf": {
-      "sha256": "6a05a1e35419ab1a0b82513254187378cc0cfc6b708f1e676f8c4f3fb2f0e120",
-      "md5": "1ca16430c037f8eef5d7987fb2657f7c",
-      "bytes": 632085,
-      "mtimeMs": 1796591895624,
-      "uploadedAt": "2026-12-09T23:54:48.390Z"
+      "sha256": "099c99ebe42beed97974a1553d5506ec717301b3835a218791c5ef68a0d3a102",
+      "md5": "abeb8e4688bbf90ea2a417573af59df7",
+      "bytes": 616389,
+      "mtimeMs": 1796947318889,
+      "uploadedAt": "2026-12-11T00:02:30.088Z"
     },
     "pdfs/crime_punishment/crime_punishment_lesson_02_workbook.pdf": {
-      "sha256": "021bbbd2634e8adc379e0248bf733a93d8b244a164b281a86c079c225c7fd847",
-      "md5": "029393b7ff42765dfa164c90f9a56b64",
-      "bytes": 597525,
-      "mtimeMs": 1796591896138,
-      "uploadedAt": "2026-12-09T23:54:48.433Z"
+      "sha256": "c6c04c37c5b45c52ab7fd2d492ad3dfc9bbc88858038ecbc541612d761e44c15",
+      "md5": "1aac5fca0f64709e81a99cd40bdf7b96",
+      "bytes": 581621,
+      "mtimeMs": 1796947319360,
+      "uploadedAt": "2026-12-11T00:02:30.115Z"
     },
     "pdfs/crime_punishment/crime_punishment_lesson_03_workbook.pdf": {
-      "sha256": "1f75039dd1c596d0372b18bbbcda576ab4297c1b345610939a7f020e367375bd",
-      "md5": "eed32bcb704733879a926f9d38ccb714",
-      "bytes": 596318,
-      "mtimeMs": 1796591896620,
-      "uploadedAt": "2026-12-09T23:54:48.453Z"
+      "sha256": "a06c809cab3cb03ea29a3225fddddd328813d760e5ef093e83148c4d2014cdf6",
+      "md5": "d6ccac519f9e7a96951b24d471942909",
+      "bytes": 580326,
+      "mtimeMs": 1796947319799,
+      "uploadedAt": "2026-12-11T00:02:30.135Z"
     },
     "pdfs/crime_punishment/crime_punishment_lesson_04_workbook.pdf": {
-      "sha256": "788a41afd31c83bc4230588b274c8c009d7a50c2837ca1b3826ce0eb6a157c20",
-      "md5": "07149de39c166b70eafdf11e0e839046",
-      "bytes": 597606,
-      "mtimeMs": 1796591897191,
-      "uploadedAt": "2026-12-09T23:54:48.482Z"
+      "sha256": "0aee66026d8a1aee0b301f573e6795ca73a305dd904ba64ae34d2c50072d4a46",
+      "md5": "2c094f3128bc92aa9240ef2542467220",
+      "bytes": 581679,
+      "mtimeMs": 1796947320238,
+      "uploadedAt": "2026-12-11T00:02:30.152Z"
     },
     "pdfs/crime_punishment/crime_punishment_lesson_05_workbook.pdf": {
-      "sha256": "34fd17baa7ec9c0618f81c57be4328d561d60babb777de726633d7a8c48b0188",
-      "md5": "f662039e792559cd2883a5fd15b15d78",
-      "bytes": 599008,
-      "mtimeMs": 1796591898274,
-      "uploadedAt": "2026-12-09T23:54:48.508Z"
+      "sha256": "4485bbb96f23a041ca5118b636835b0331edddddf0828114d7fa537eccae8871",
+      "md5": "b9a7eb5cc2c29bd9d21b33a9722852f3",
+      "bytes": 585557,
+      "mtimeMs": 1796947321324,
+      "uploadedAt": "2026-12-11T00:02:30.190Z"
     },
     "pdfs/crime_punishment/crime_punishment_lesson_07_workbook.pdf": {
-      "sha256": "d464cb48758edb64b653d115224eaf68ccabc0dff4659a8b4d81940e5ad7ff3d",
-      "md5": "9b412d1c45c79a61797f420984eed1fe",
-      "bytes": 599353,
-      "mtimeMs": 1796591899436,
-      "uploadedAt": "2026-12-09T23:54:48.539Z"
+      "sha256": "a782c420f7aafacf5f7ea7ee4f1f21ba226c60b7119d0e326ab82651747e172d",
+      "md5": "fee803b38f22cfe21044e163e19e9fd6",
+      "bytes": 585912,
+      "mtimeMs": 1796947322459,
+      "uploadedAt": "2026-12-11T00:02:30.260Z"
     },
     "pdfs/crime_punishment/crime_punishment_lesson_06_workbook.pdf": {
-      "sha256": "07406ecec98aa4c14c8d2478154a36e969319eb006b63573301c48ba9f6952b1",
-      "md5": "45bcedfc66ef3c6d8403690f5c8f1d89",
-      "bytes": 598561,
-      "mtimeMs": 1796591898912,
-      "uploadedAt": "2026-12-09T23:54:48.572Z"
+      "sha256": "fa459253cbd7aac715b2d64d8234fa31d13dad561720f63e49d8969407ccc364",
+      "md5": "6b9c93a4ba9852920dc52addb5f1356d",
+      "bytes": 585014,
+      "mtimeMs": 1796947321878,
+      "uploadedAt": "2026-12-11T00:02:30.220Z"
     },
     "pdfs/crime_punishment/crime_punishment_lesson_09_workbook.pdf": {
-      "sha256": "fdc08b3d1e370a2e147b6b2fea72b26680a17e196fd01770150156d4b40d7136",
-      "md5": "84eccd67ca549bb2b46138d10edcf5e6",
-      "bytes": 618639,
-      "mtimeMs": 1796591901172,
-      "uploadedAt": "2026-12-09T23:54:48.616Z"
+      "sha256": "97f5812038356937ac8ce30657afc337584c0630a2953e1dfd5a7c47d7664bfa",
+      "md5": "37ba7ebc4c133fe5819743367bb829cf",
+      "bytes": 602618,
+      "mtimeMs": 1796947324039,
+      "uploadedAt": "2026-12-11T00:02:30.617Z"
     },
     "pdfs/crime_punishment/crime_punishment_lesson_08_workbook.pdf": {
-      "sha256": "15889e006d5378e77c20fffabd5f12cec49340d23bf1ca92ad8798efd7181a13",
-      "md5": "1e1913c2ec03df355aa917a03ff3facd",
-      "bytes": 593140,
-      "mtimeMs": 1796591899989,
-      "uploadedAt": "2026-12-09T23:54:48.641Z"
+      "sha256": "0f5b69e197b15969ba2093de76d345ed39aba614769103edf5f054563bfaeed1",
+      "md5": "9ff0dc5fcc406bb098b5af5f700c28e5",
+      "bytes": 579435,
+      "mtimeMs": 1796947322955,
+      "uploadedAt": "2026-12-11T00:02:30.295Z"
     },
     "pdfs/crime_punishment/crime_punishment_Guided_Quick_Story_Pack.pdf": {
       "sha256": "75155c5d3908abea0a05bf8aaeb52842b6c169fbff1f80e66fb21bfe0817174d",
@@ -3224,74 +3224,74 @@
       "uploadedAt": "2026-12-09T23:54:48.672Z"
     },
     "pdfs/crime_punishment/crime_punishment_lesson_10_workbook.pdf": {
-      "sha256": "08efd92ebd04bd415bf2fc6838ef23654f79246ae83328ae88fcc6fdac35b512",
-      "md5": "a4d947764f9011839eac49b71473442e",
-      "bytes": 619186,
-      "mtimeMs": 1796591901790,
-      "uploadedAt": "2026-12-09T23:54:48.690Z"
+      "sha256": "327967d5ba141413266cba29e9b7196de7d570b550eff96bc9d72db711a7356c",
+      "md5": "e0c276d1ba94d776d2232acfafd43c9d",
+      "bytes": 603225,
+      "mtimeMs": 1796947324626,
+      "uploadedAt": "2026-12-11T00:02:30.584Z"
     },
     "pdfs/crime_punishment/crime_punishment_lesson_11_workbook.pdf": {
-      "sha256": "5773d2a88a649a1171dc2c33fffd6ad79be48706f19461c9b5408668c79e17f0",
-      "md5": "4430a564497cc095ec30462243f3b79d",
-      "bytes": 613388,
-      "mtimeMs": 1796591902410,
-      "uploadedAt": "2026-12-09T23:54:48.747Z"
+      "sha256": "966d27bf9f9db44ada9daace71c2188299f094d66a4f89b5805616eddd4de2f0",
+      "md5": "358360bd08a7917c3f521529cd694382",
+      "bytes": 597341,
+      "mtimeMs": 1796947325089,
+      "uploadedAt": "2026-12-11T00:02:30.366Z"
     },
     "pdfs/crime_punishment/crime_punishment_lesson_12_workbook.pdf": {
-      "sha256": "94b58c0fd5d8ff017c932edd540c79b5ff3af51bc8673bb10b470740b4b7ee3f",
-      "md5": "6d04be791b309d431055b35ee75cd2c4",
-      "bytes": 613564,
-      "mtimeMs": 1796591902920,
-      "uploadedAt": "2026-12-09T23:54:48.789Z"
+      "sha256": "85472c7640926de4e5d4f4198a83479abea68bcd37953d1ae5c8e710b54c4888",
+      "md5": "09f61b82352f3ba5d629154096b386c5",
+      "bytes": 597467,
+      "mtimeMs": 1796947325640,
+      "uploadedAt": "2026-12-11T00:02:30.338Z"
     },
     "pdfs/crime_punishment/crime_punishment_lesson_14_workbook.pdf": {
-      "sha256": "6813a2b015c417146235db4973993a36a16bcdabd75390f15836fe1004c455da",
-      "md5": "2a255e5a00d3f3beca2fb829cc2af606",
-      "bytes": 636476,
-      "mtimeMs": 1796591904641,
-      "uploadedAt": "2026-12-09T23:54:48.836Z"
+      "sha256": "21f23c7ac65c3b8fc01f761ac3f8e95cc498eba2473a97fd6f6c75740eeac296",
+      "md5": "5ecda824106da9dc09ca4e8342c7d54d",
+      "bytes": 620046,
+      "mtimeMs": 1796947327256,
+      "uploadedAt": "2026-12-11T00:02:30.469Z"
     },
     "pdfs/crime_punishment/crime_punishment_lesson_16_workbook.pdf": {
-      "sha256": "52dd465c01ce486d59abe77a1b5c9585ee23c2c24181931c3f1c961545c0fa80",
-      "md5": "e75895c4404916920f6bd46871d7cbfd",
-      "bytes": 636575,
-      "mtimeMs": 1796591905773,
-      "uploadedAt": "2026-12-09T23:54:48.924Z"
+      "sha256": "b610d652fe9e343671ef02b6f7395d10e3abd50d0de40f443154d8067ec5c347",
+      "md5": "6cf76a4432eebb9f89052ba21b8ee8c4",
+      "bytes": 620088,
+      "mtimeMs": 1796947328258,
+      "uploadedAt": "2026-12-11T00:02:30.592Z"
     },
     "pdfs/crime_punishment/crime_punishment_lesson_17_workbook.pdf": {
-      "sha256": "99d53880d5436963edbd935b362df3baa7acf9bf3091f5a003310603a641d018",
-      "md5": "d8f481e62a8bc474947c47c43c34274d",
-      "bytes": 407061,
-      "mtimeMs": 1796591906657,
-      "uploadedAt": "2026-12-09T23:54:48.955Z"
+      "sha256": "e6918f92f9c813ae9ca66d832dba9c8aa763e4e02881d4788e64450220d62b60",
+      "md5": "a0ed17fbdaf77e1056cf7aad9c687c28",
+      "bytes": 444473,
+      "mtimeMs": 1796947329108,
+      "uploadedAt": "2026-12-11T00:02:30.504Z"
     },
     "pdfs/crime_punishment/crime_punishment_lesson_15_workbook.pdf": {
-      "sha256": "471c3c2b80e5d483f0cf15c72734427f0c0ee857fa143c9fa1a34fe98bcc6449",
-      "md5": "684288b5921e16d203a42d20effe2db2",
-      "bytes": 597109,
-      "mtimeMs": 1796591905247,
-      "uploadedAt": "2026-12-09T23:54:49.013Z"
+      "sha256": "0a633be3425f1890844f44796f1dae99a7d44148d9bbcb518a17abcfecbc5b72",
+      "md5": "22e1d942ea53edcb0ab6ebdcf05f8404",
+      "bytes": 580393,
+      "mtimeMs": 1796947327756,
+      "uploadedAt": "2026-12-11T00:02:30.436Z"
     },
     "pdfs/crime_punishment/crime_punishment_lesson_18_workbook.pdf": {
-      "sha256": "42615036db2473df0de227d294916b90f1671159ff171a79e24ecf57e9b66641",
-      "md5": "65855be6b5867f00c84ee8a10d41b420",
-      "bytes": 1032708,
-      "mtimeMs": 1796591907155,
-      "uploadedAt": "2026-12-09T23:54:49.080Z"
+      "sha256": "4de97acfe4ee836d02eb82defb9d0bc5db99cc6648534600eaa908e936a0d72f",
+      "md5": "4281132a442afcdda8aa14f4a867b99c",
+      "bytes": 1135993,
+      "mtimeMs": 1796947329556,
+      "uploadedAt": "2026-12-11T00:02:30.607Z"
     },
     "pdfs/crime_punishment/crime_punishment_lesson_19_workbook.pdf": {
-      "sha256": "abe1d5b4c9c725332ee8225dd24d441e7e439692d4eee12e3bbd55d4f3a2bb7f",
-      "md5": "61b8bc5bfb43b0d0f22cbaa9628ca0d6",
-      "bytes": 1015166,
-      "mtimeMs": 1796591907695,
-      "uploadedAt": "2026-12-09T23:54:49.119Z"
+      "sha256": "7b03eb9188909ade05bdd7c9910e171e70cc13ed400c2af62830c722b35db04c",
+      "md5": "bac05f06306ae33ccafd5cb5b835d9c6",
+      "bytes": 1569043,
+      "mtimeMs": 1796947330006,
+      "uploadedAt": "2026-12-11T00:02:30.833Z"
     },
     "pdfs/crime_punishment/crime_punishment_lesson_20_workbook.pdf": {
-      "sha256": "4b44a90a5ff7c245d2a34723f6ef8459c2758ccf29d251ec5b732eabdfaac0c1",
-      "md5": "065ad5aff9e9bbc268b4c690488642d5",
-      "bytes": 779971,
-      "mtimeMs": 1796591908314,
-      "uploadedAt": "2026-12-09T23:54:49.151Z"
+      "sha256": "5401dce3403ae575aabab2afc3886072e4ce335608aab732faf7363aad427085",
+      "md5": "2c12019f402254b20b2aa13a04a2ff81",
+      "bytes": 1081929,
+      "mtimeMs": 1796947330473,
+      "uploadedAt": "2026-12-11T00:02:30.650Z"
     },
     "pdfs/curriculum_overview_tabular.pdf": {
       "sha256": "d8b5a4c593d5c1402486e7a734b709a68acff9b114ac3002d7342a600db8cc3b",
@@ -3343,11 +3343,11 @@
       "uploadedAt": "2026-12-10T18:37:38.734Z"
     },
     "pdfs/crime_punishment/crime_punishment_lesson_13_workbook.pdf": {
-      "sha256": "712e9769bf7e43ffc4da2751caba5bcb9b94518b70b2f73da96887d6e8bd9d39",
-      "md5": "ab8100a50b5bb744dea7362f67b800b5",
-      "bytes": 596532,
-      "mtimeMs": 1796591904022,
-      "uploadedAt": "2026-12-09T23:54:49.598Z"
+      "sha256": "f6f0a60a27429fb19c8c932904d0026063d266f995361bba97cdeed56acbc0ff",
+      "md5": "b5df0331abd8cff398a1c93370538749",
+      "bytes": 579779,
+      "mtimeMs": 1796947326705,
+      "uploadedAt": "2026-12-11T00:02:30.404Z"
     },
     "pdfs/edexcel_medicine_pupil_workbook_medieval_markscheme.pdf": {
       "sha256": "798fbe60342964b381da0c7cb354fa0b38193eee684d285f7c79f9eb08c30ff7",
@@ -5380,46 +5380,46 @@
       "uploadedAt": "2026-12-09T23:55:08.487Z"
     },
     "pdfs/ks2_early_islamic_baghdad_pupil_workbook_spine.pdf": {
-      "sha256": "082d63698ecb547bc8bd6a4dc7fe9da404db608dfd6d896e226a6df6f131c5a4",
-      "md5": "bbc6babb1e3cad0001ba1465c7546fc5",
-      "bytes": 2173178,
-      "mtimeMs": 1796058869442,
-      "uploadedAt": "2026-12-09T23:55:08.588Z"
+      "sha256": "41453e24160ddbcf1d5c150acf541d2f7aabc3295a1b42dcab14fff0c01c748f",
+      "md5": "29841ce8ca1c102e385da91ee10abd19",
+      "bytes": 2203993,
+      "mtimeMs": 1796946067702,
+      "uploadedAt": "2026-12-11T00:02:30.817Z"
     },
     "pdfs/ks2_early_islamic_baghdad_retrieval_answer_key.pdf": {
-      "sha256": "c294dcbb835552bb4744e8b8c2ed475f564dda7baa469152ac7dbed7acd35cd7",
-      "md5": "0dbe22e85039029815496f98e9d48a6d",
-      "bytes": 375405,
-      "mtimeMs": 1796858459778,
-      "uploadedAt": "2026-12-09T23:55:08.766Z"
+      "sha256": "2ac59029a29bb84b6cb015167cf5b545a2de6f6fb85fb3c751aa7e92a179dce4",
+      "md5": "6360b6decbd947ac51f8c06a64ab3d28",
+      "bytes": 373641,
+      "mtimeMs": 1796946145175,
+      "uploadedAt": "2026-12-11T00:02:30.844Z"
     },
     "pdfs/ks2_early_islamic_baghdad_retrieval_companion.pdf": {
-      "sha256": "66b6fd62da1167ba7948878a4aa6fdb5aaf0ae24a4393aa4db26567316ae73b2",
-      "md5": "31794013c2696bfd4db687f569dac3ae",
+      "sha256": "e4f9bf6d8e6b9854f7a6b70b09b73a70ecf4958bc226c8e20d95e52ae3c1f660",
+      "md5": "a99ef346e21122e15a5983de9ccc271a",
       "bytes": 908637,
-      "mtimeMs": 1796858458166,
-      "uploadedAt": "2026-12-09T23:55:08.794Z"
+      "mtimeMs": 1796946143856,
+      "uploadedAt": "2026-12-11T00:02:30.855Z"
     },
     "pdfs/ks2_early_islamic_baghdad_pupil_workbook.pdf": {
-      "sha256": "362badb139593d02d9877ec4c559ef6e849ada63b3e2b2dbdaed011e7750cd76",
-      "md5": "d1e29edf020a378620335b657002979e",
-      "bytes": 5505050,
-      "mtimeMs": 1796058869425,
-      "uploadedAt": "2026-12-09T23:55:08.818Z"
+      "sha256": "f60c3a199478b3cd1e453ec976cf1f5212f99834fe808f1b552da81b8107e601",
+      "md5": "111f2eba50e0a9096472fd1d519c17da",
+      "bytes": 4870103,
+      "mtimeMs": 1796946086149,
+      "uploadedAt": "2026-12-11T00:02:30.918Z"
     },
     "pdfs/ks2_early_islamic_baghdad_scheme_of_work.pdf": {
-      "sha256": "a9f5af252ebc43e1d7855b85b4d6df2c9d282c246a1eb7cdaa65ab2db305c0f3",
-      "md5": "92953570896fcde3ca75ccb1e12e8196",
-      "bytes": 640675,
-      "mtimeMs": 1796058869448,
-      "uploadedAt": "2026-12-09T23:55:08.831Z"
+      "sha256": "3ab9c9c7d7d7eede44be6974ffcddfa552b119253e310898019332a832ef0c78",
+      "md5": "bd31edcad041c82db6862ec639472720",
+      "bytes": 621298,
+      "mtimeMs": 1796946086692,
+      "uploadedAt": "2026-12-11T00:02:30.737Z"
     },
     "pdfs/ks2_early_islamic_baghdad_textbook.pdf": {
-      "sha256": "23977732f8f59a4c03b1539af22ce88a44e0d83e7d2c4c3a49559b89ef601faf",
-      "md5": "41350072156ef5813b276c16af9e2fe5",
-      "bytes": 2313787,
-      "mtimeMs": 1796058869464,
-      "uploadedAt": "2026-12-09T23:55:08.902Z"
+      "sha256": "e074e8de900f9d78def757e4a24505f9c8ac1982af00c3f312649a7c83498b45",
+      "md5": "b2663b9c832199c04d385b28e5c62db0",
+      "bytes": 2280381,
+      "mtimeMs": 1796946075290,
+      "uploadedAt": "2026-12-11T00:02:30.902Z"
     },
     "pdfs/ks2_early_islamic_baghdad/ks2_early_islamic_baghdad_Guided_Quick_Story_Pack.pdf": {
       "sha256": "3a35d77648bbfcf55bdc7f7c311c59a883b67ec9a9149d68f19035bc481669ea",
@@ -5429,81 +5429,81 @@
       "uploadedAt": "2026-12-09T23:55:08.933Z"
     },
     "pdfs/ks2_early_islamic_baghdad/ks2_early_islamic_baghdad_pupil_workbook_spine.pdf": {
-      "sha256": "082d63698ecb547bc8bd6a4dc7fe9da404db608dfd6d896e226a6df6f131c5a4",
-      "md5": "bbc6babb1e3cad0001ba1465c7546fc5",
-      "bytes": 2173178,
-      "mtimeMs": 1796058869249,
-      "uploadedAt": "2026-12-09T23:55:08.971Z"
+      "sha256": "41453e24160ddbcf1d5c150acf541d2f7aabc3295a1b42dcab14fff0c01c748f",
+      "md5": "29841ce8ca1c102e385da91ee10abd19",
+      "bytes": 2203993,
+      "mtimeMs": 1796946067702,
+      "uploadedAt": "2026-12-11T00:02:30.937Z"
     },
     "pdfs/ks2_early_islamic_baghdad/ks2_early_islamic_baghdad_quiz_pack.pdf": {
-      "sha256": "66b6fd62da1167ba7948878a4aa6fdb5aaf0ae24a4393aa4db26567316ae73b2",
-      "md5": "31794013c2696bfd4db687f569dac3ae",
+      "sha256": "e4f9bf6d8e6b9854f7a6b70b09b73a70ecf4958bc226c8e20d95e52ae3c1f660",
+      "md5": "a99ef346e21122e15a5983de9ccc271a",
       "bytes": 908637,
-      "mtimeMs": 1796858458166,
-      "uploadedAt": "2026-12-09T23:55:09.003Z"
+      "mtimeMs": 1796946143856,
+      "uploadedAt": "2026-12-11T00:02:30.987Z"
     },
     "pdfs/ks2_early_islamic_baghdad/ks2_early_islamic_baghdad_scheme_of_work.pdf": {
-      "sha256": "a9f5af252ebc43e1d7855b85b4d6df2c9d282c246a1eb7cdaa65ab2db305c0f3",
-      "md5": "92953570896fcde3ca75ccb1e12e8196",
-      "bytes": 640675,
-      "mtimeMs": 1796058869280,
-      "uploadedAt": "2026-12-09T23:55:09.040Z"
+      "sha256": "3ab9c9c7d7d7eede44be6974ffcddfa552b119253e310898019332a832ef0c78",
+      "md5": "bd31edcad041c82db6862ec639472720",
+      "bytes": 621298,
+      "mtimeMs": 1796946086693,
+      "uploadedAt": "2026-12-11T00:02:31.025Z"
     },
     "pdfs/ks2_early_islamic_baghdad/ks2_early_islamic_baghdad_source_bibliography.pdf": {
-      "sha256": "b74bafed54bacb7ef7c3f64659b5d849a83e3012f521a6b75085747462e8384b",
-      "md5": "83a7f27311db386c7cf14e4f20e87e8b",
+      "sha256": "a822a72aa018502708fade712d0902f54aa6fc057c4d7412042df0b192b76330",
+      "md5": "206504b51c2e828148998e30829d7135",
       "bytes": 212942,
-      "mtimeMs": 1796058869283,
-      "uploadedAt": "2026-12-09T23:55:09.065Z"
+      "mtimeMs": 1796946086920,
+      "uploadedAt": "2026-12-11T00:02:31.046Z"
     },
     "pdfs/ks2_early_islamic_baghdad/ks2_early_islamic_baghdad_pupil_workbook.pdf": {
-      "sha256": "362badb139593d02d9877ec4c559ef6e849ada63b3e2b2dbdaed011e7750cd76",
-      "md5": "d1e29edf020a378620335b657002979e",
-      "bytes": 5505050,
-      "mtimeMs": 1796058869202,
-      "uploadedAt": "2026-12-09T23:55:09.112Z"
+      "sha256": "f60c3a199478b3cd1e453ec976cf1f5212f99834fe808f1b552da81b8107e601",
+      "md5": "111f2eba50e0a9096472fd1d519c17da",
+      "bytes": 4870103,
+      "mtimeMs": 1796946086152,
+      "uploadedAt": "2026-12-11T00:02:31.072Z"
     },
     "pdfs/ks2_early_islamic_baghdad/ks2_early_islamic_baghdad_textbook.pdf": {
-      "sha256": "23977732f8f59a4c03b1539af22ce88a44e0d83e7d2c4c3a49559b89ef601faf",
-      "md5": "41350072156ef5813b276c16af9e2fe5",
-      "bytes": 2313787,
-      "mtimeMs": 1796058869313,
-      "uploadedAt": "2026-12-09T23:55:09.177Z"
+      "sha256": "e074e8de900f9d78def757e4a24505f9c8ac1982af00c3f312649a7c83498b45",
+      "md5": "b2663b9c832199c04d385b28e5c62db0",
+      "bytes": 2280381,
+      "mtimeMs": 1796946075291,
+      "uploadedAt": "2026-12-11T00:02:31.095Z"
     },
     "pdfs/ks2_early_islamic_baghdad/lesson_01_round_city_baghdad_worksheet.pdf": {
-      "sha256": "f00a83593138d547a286141e53eedada98f35c0047bb06409449211884b50c38",
-      "md5": "ad6c0e10ce10054e6e32d601dd0554d6",
+      "sha256": "bd857af2e18a4c21841e1b74ef15f2fcb40774d2e8ec09f2c81fe4f22a6110cb",
+      "md5": "d87e5b4a947e048f67f141c4a8a3cef9",
       "bytes": 862715,
-      "mtimeMs": 1796216443463,
-      "uploadedAt": "2026-12-09T23:55:09.244Z"
+      "mtimeMs": 1796946077046,
+      "uploadedAt": "2026-12-11T00:02:31.149Z"
     },
     "pdfs/ks2_early_islamic_baghdad/lesson_02_house_of_wisdom_paper_worksheet.pdf": {
-      "sha256": "d9005cb23bf6eff92cbec28c8379ca0dc76f31658551bbc1b9607b936264c4a5",
-      "md5": "a6f216f48249ce81728252d9b0d5d914",
+      "sha256": "8f7ff765a32f01997a1c5e9c2cb60dea5695b29b1614499896bc6f27e0742932",
+      "md5": "7eb056f61e1b43715f4b36953143cdbf",
       "bytes": 1155413,
-      "mtimeMs": 1796216444718,
-      "uploadedAt": "2026-12-09T23:55:09.387Z"
+      "mtimeMs": 1796946078392,
+      "uploadedAt": "2026-12-11T00:02:31.175Z"
     },
     "pdfs/ks2_early_islamic_baghdad/lesson_05_geometric_art_everyday_baghdad_worksheet.pdf": {
-      "sha256": "b1a131a505a3c68f8de89e4f11e13e9e3f47a4f70ec94c6926b224ccf9e91d25",
-      "md5": "febc522308bb0bafdcf0ce23b838fbdb",
+      "sha256": "d5445979a14d5e036568785b03c1fab7f4243dddc46c89bd94e7b951c8eb91bd",
+      "md5": "24f9f9024c13042e40a3bca4b3717681",
       "bytes": 705769,
-      "mtimeMs": 1796216448557,
-      "uploadedAt": "2026-12-09T23:55:09.401Z"
+      "mtimeMs": 1796946082670,
+      "uploadedAt": "2026-12-11T00:02:31.246Z"
     },
     "pdfs/ks2_early_islamic_baghdad/lesson_06_siege_1258_islamic_legacy_worksheet.pdf": {
-      "sha256": "807ab8e55e91dbca048e968f4986957e2dd14dc6149316e4ed7b89359edb8ba0",
-      "md5": "3a9619c2f80b49e351d0ed7d5beeaca1",
-      "bytes": 1478777,
-      "mtimeMs": 1796216452747,
-      "uploadedAt": "2026-12-09T23:55:09.431Z"
+      "sha256": "5ba941dac167435ec51fa720eb14c03f71277e0ddd3758f4512207d276a5b62a",
+      "md5": "12a61f21ac45dbbefd561924c8cf7f52",
+      "bytes": 1186662,
+      "mtimeMs": 1796946084006,
+      "uploadedAt": "2026-12-11T00:02:31.367Z"
     },
     "pdfs/ks2_early_islamic_baghdad/lesson_03_algebra_astrolabes_hospitals_worksheet.pdf": {
-      "sha256": "6e05f39a745236a4ece812ddc62d6117d17cbb218d671fb09f129b86397e683d",
-      "md5": "bf66aa57d576b4587ba7f221d0ea16fd",
+      "sha256": "d6294f831f31dea01201559caa62915545e419474400eeb36ad64bf3f778b265",
+      "md5": "2433cdb24cf9824b872f19ea843f644f",
       "bytes": 916573,
-      "mtimeMs": 1796216445978,
-      "uploadedAt": "2026-12-09T23:55:09.453Z"
+      "mtimeMs": 1796946079868,
+      "uploadedAt": "2026-12-11T00:02:31.223Z"
     },
     "pdfs/ks2_kingdom_of_benin_literary_companion.pdf": {
       "sha256": "e428c375d9f2738958d8b7a968d755f7fe726ce61880b2a385bf1897dd7c0285",
@@ -5513,11 +5513,11 @@
       "uploadedAt": "2026-12-09T23:55:09.508Z"
     },
     "pdfs/ks2_early_islamic_baghdad/lesson_04_silk_road_viking_dirhams_worksheet.pdf": {
-      "sha256": "89f5d3f2c0a13287b9ae28cfc033ee9d3830f0f7521190fb875b7f76ab08656c",
-      "md5": "22d0599523850c61b2b694a1857bfce0",
+      "sha256": "ef4f8cced8dda3056403ca4aa51aa1a49357e6b4f334a4fc5fcbe16aef0dbecb",
+      "md5": "4a29d2c79233deb5dca81d1603f72764",
       "bytes": 1152744,
-      "mtimeMs": 1796216447327,
-      "uploadedAt": "2026-12-09T23:55:09.690Z"
+      "mtimeMs": 1796946081194,
+      "uploadedAt": "2026-12-11T00:02:31.292Z"
     },
     "pdfs/ks2_kingdom_of_benin_pupil_workbook_spine.pdf": {
       "sha256": "6cbeff0a700438147e2607a8c313c15b9ed30e05b3da8acc902658c364f16e70",
@@ -10777,81 +10777,81 @@
       "uploadedAt": "2026-12-09T23:55:54.225Z"
     },
     "pdfs/usa_pupil_workbook_KT1_markscheme.pdf": {
-      "sha256": "49eb9334bb91dac3c021b299713493c6dd7e6e3749c63fd58ebd0e8c68150318",
-      "md5": "9547eede6f67228c8dc13900b53f5c01",
-      "bytes": 1149434,
-      "mtimeMs": 1796724050611,
-      "uploadedAt": "2026-12-09T23:55:54.275Z"
+      "sha256": "17484456b43e606d94b4a9ac3c3e25823a3c8a35b78d168f5b016ca25aa9b764",
+      "md5": "a28075bd2c4c63f572fb3045ff225c0f",
+      "bytes": 1134442,
+      "mtimeMs": 1796946468320,
+      "uploadedAt": "2026-12-11T00:02:31.316Z"
     },
     "pdfs/usa_pupil_workbook_KT2.pdf": {
-      "sha256": "f313229dff74a2a150a8955a4910c1f1009785452ef601d0e49f1d401598a09c",
-      "md5": "855c005f60bd5572fcd0cd7525422986",
+      "sha256": "33ac3ffba1023a4277bae8129ec79cd1c2b160424ce29897d8d356796e8ce001",
+      "md5": "63288571ca1499fb5b6b559b0016fa5e",
       "bytes": 2777035,
-      "mtimeMs": 1796907459189,
-      "uploadedAt": "2026-12-10T13:03:28.491Z"
+      "mtimeMs": 1796946445650,
+      "uploadedAt": "2026-12-11T00:02:31.510Z"
     },
     "pdfs/usa_pupil_workbook_KT4_markscheme.pdf": {
-      "sha256": "b081996e63088b6d1a1519f023f9f53058c188c0f4bc2541de2ee67907a6fe4c",
-      "md5": "ae8403a96c9db0b89d1e1d3272f24c0d",
-      "bytes": 1141356,
-      "mtimeMs": 1796724054772,
-      "uploadedAt": "2026-12-09T23:55:54.365Z"
+      "sha256": "b32a6bd73e7f9d5d68dece8c30c1eb1627c60354c2f2faaaf343c0092946cff5",
+      "md5": "cda432d9b8a33426435e2ba0b86773ad",
+      "bytes": 1130438,
+      "mtimeMs": 1796946472283,
+      "uploadedAt": "2026-12-11T00:02:31.535Z"
     },
     "pdfs/usa_pupil_workbook_KT1.pdf": {
-      "sha256": "db6552b3100a04ab39c7b14c04dea24c29e4790778e81e4d3587f4dbca480d19",
-      "md5": "453bcd02e13a19dc30d1d640591f6c44",
+      "sha256": "7c26cec6a63fe7dcc2e00e03672f4b84e1f9808d67a692c0e1a956f2b923c0b4",
+      "md5": "501c7d76ff31f39d36dddb2f73c29546",
       "bytes": 2896816,
-      "mtimeMs": 1796907454628,
-      "uploadedAt": "2026-12-10T13:03:28.954Z"
+      "mtimeMs": 1796946435377,
+      "uploadedAt": "2026-12-11T00:02:31.434Z"
     },
     "pdfs/usa_pupil_workbook_KT2_markscheme.pdf": {
-      "sha256": "b8afec665f5f95ba6a75dba7d84f6bd1abce5bb4e1203dda4c82886cc66da037",
-      "md5": "e7d32f3205581a50669004554a49f1bd",
-      "bytes": 1142946,
-      "mtimeMs": 1796724051979,
-      "uploadedAt": "2026-12-09T23:55:54.420Z"
+      "sha256": "502e605415c030c481df676966c08919e4e0297d7f93c230b215f379978fa123",
+      "md5": "1d625c1275c980e827fe7f47816fe2d3",
+      "bytes": 1129282,
+      "mtimeMs": 1796946469650,
+      "uploadedAt": "2026-12-11T00:02:31.423Z"
     },
     "pdfs/usa_pupil_workbook_KT3_markscheme.pdf": {
-      "sha256": "673ac8f051e8130eea7e6ea909cbe6452c9d10a1878cd28d15e95a8c72a66d7f",
-      "md5": "1a024aad214577e75edcbbc214d91ed1",
-      "bytes": 1141166,
-      "mtimeMs": 1796724053421,
-      "uploadedAt": "2026-12-09T23:55:54.465Z"
+      "sha256": "67ba3cf17ee1316e58f2924657ada4cf8a1352d4fb6b82d99fbd7b9bc44d1b29",
+      "md5": "495ef30da20125619d0a22e077a47083",
+      "bytes": 1127027,
+      "mtimeMs": 1796946470960,
+      "uploadedAt": "2026-12-11T00:02:31.464Z"
     },
     "pdfs/usa_pupil_workbook_KT3.pdf": {
-      "sha256": "e78d2ce7c60157116bb8246c790d049fc7a32ea44a967bfa708c97ca95df8d50",
-      "md5": "1a21bcde0e8d8d223a80c3d1c8076dca",
+      "sha256": "a2daa7359412e4913202a7d443170db41e7284a4e3529e543b391085fe093348",
+      "md5": "a2e4f1d5ba428f2eeef51e1ebe4557d4",
       "bytes": 2654014,
-      "mtimeMs": 1796907463301,
-      "uploadedAt": "2026-12-10T13:03:28.574Z"
+      "mtimeMs": 1796946453973,
+      "uploadedAt": "2026-12-11T00:02:31.522Z"
     },
     "pdfs/usa_retrieval_answer_key.pdf": {
-      "sha256": "a06e86b99f0ef6bea51bd98453d4fb9a14cbd64a862d847898b3626c42a8c0ab",
-      "md5": "53ccb2399c5e091c3888f2a32d18398c",
-      "bytes": 584597,
-      "mtimeMs": 1796858566404,
-      "uploadedAt": "2026-12-09T23:55:54.541Z"
+      "sha256": "f35953ff736bfab7dd5ce1a44e6bde8f6d78cbb2110241f91efb1fc8047c62c0",
+      "md5": "e80d0b89707ef39b1a182040fc81d607",
+      "bytes": 582313,
+      "mtimeMs": 1796946556343,
+      "uploadedAt": "2026-12-11T00:02:31.616Z"
     },
     "pdfs/usa_retrieval_companion.pdf": {
-      "sha256": "e7029b5e98cccbc4b7006011aab18d2f1ee91609e753c68a8d3a7624c95e9185",
-      "md5": "fb10729ecd19bf4c43499592f3056dad",
-      "bytes": 1957413,
-      "mtimeMs": 1796858564630,
-      "uploadedAt": "2026-12-09T23:55:54.582Z"
+      "sha256": "dbc2aa71e829bb506278c16b30fa94b6c3701b20260c5571902afd6a722fac21",
+      "md5": "f830a3d854de10235d93302d923a6fbe",
+      "bytes": 1957292,
+      "mtimeMs": 1796946554928,
+      "uploadedAt": "2026-12-11T00:02:31.839Z"
     },
     "pdfs/usa_pupil_workbook_master_markscheme.pdf": {
-      "sha256": "a2f69f957dbd04857904c1c40447c59f066feacf481fa0e8ac2258fa2b77d9c2",
-      "md5": "c69937378e9cf8f3caa3755587c28c57",
-      "bytes": 3518989,
-      "mtimeMs": 1796724059705,
-      "uploadedAt": "2026-12-09T23:55:54.657Z"
+      "sha256": "c9e6ccd9b4e5a6bf998f44e58cc7e9badafb047e3fb178e4ec2bba9ef8a8fb16",
+      "md5": "f2a0bf0400976ed0986f4798dd918a24",
+      "bytes": 3467568,
+      "mtimeMs": 1796946475682,
+      "uploadedAt": "2026-12-11T00:02:31.854Z"
     },
     "pdfs/usa_pupil_workbook_KT4.pdf": {
-      "sha256": "6b0132fcd655c5a6b3130099b20f96888bd6d3d080457a88e93772d152486350",
-      "md5": "69b33acfda7ac8dc2ca45234be428d5a",
+      "sha256": "28925e5acc2bcec7ccd68e9c8de86bc9557f0021d426f33379c33387f60acecd",
+      "md5": "17499132990743036d1375ba5c9ef7f9",
       "bytes": 2928192,
-      "mtimeMs": 1796907466947,
-      "uploadedAt": "2026-12-10T13:03:29.049Z"
+      "mtimeMs": 1796946460940,
+      "uploadedAt": "2026-12-11T00:02:31.561Z"
     },
     "pdfs/usa_textbook_KT1.pdf": {
       "sha256": "dfd80001c11d6ad3abaade2c8137bc61792bcc916ae21d0880d1c9d3dfacf155",
@@ -10875,11 +10875,11 @@
       "uploadedAt": "2026-12-09T23:55:54.884Z"
     },
     "pdfs/usa_textbook.pdf": {
-      "sha256": "14051a20aab1c61d2e4611c7c9e3622adcf55c2864227824428ecc311af45711",
-      "md5": "7ea29af5ffff4415c16d3afd9f9db2ed",
-      "bytes": 3246218,
-      "mtimeMs": 1796058878293,
-      "uploadedAt": "2026-12-09T23:55:54.907Z"
+      "sha256": "aaa3c4755177a138ecd719d351b5b516bc1a4707cc18ffa22403aaa96157d1b4",
+      "md5": "e7cc25529bec17d9cee7f00b5a7244af",
+      "bytes": 2909238,
+      "mtimeMs": 1796946546548,
+      "uploadedAt": "2026-12-11T00:02:31.868Z"
     },
     "pdfs/usa_textbook_KT3.pdf": {
       "sha256": "8209cff85985e0e7847741bc68eb29ae9f36e103742a2981f3ed328f15ff9a7a",
@@ -10896,67 +10896,67 @@
       "uploadedAt": "2026-12-09T23:55:54.931Z"
     },
     "pdfs/usa/usa_lesson_01_workbook.pdf": {
-      "sha256": "57caababc31a3e8a633322c779735896ea435031c53a96b5515956af54157cd2",
-      "md5": "b3cd8db7d0442f143952f524062fa861",
-      "bytes": 603159,
-      "mtimeMs": 1796692069440,
-      "uploadedAt": "2026-12-09T23:55:54.987Z"
+      "sha256": "a8a9bdd62709d35f4bdf46975709212c3e0c5d35a73e0fa510a78e0b2611112b",
+      "md5": "55497ddfb4df54b8e60be4119fde34d5",
+      "bytes": 681761,
+      "mtimeMs": 1796946557826,
+      "uploadedAt": "2026-12-11T00:02:31.888Z"
     },
     "pdfs/usa/usa_lesson_03_workbook.pdf": {
-      "sha256": "9259e19224f2fb6db20336a54bbf80d86c9f0f12c1c8e4aa619ca171252627f0",
-      "md5": "6690dbb97a5271a362a10d25420d3541",
-      "bytes": 610119,
-      "mtimeMs": 1796692070671,
-      "uploadedAt": "2026-12-09T23:55:55.027Z"
+      "sha256": "d8260b738ba9ee79a6132d247ebee6eef985b5fe18f2a6cb04c0b26440877ee2",
+      "md5": "1fe5f468bf84e051eb551fd89726110d",
+      "bytes": 640873,
+      "mtimeMs": 1796946558543,
+      "uploadedAt": "2026-12-11T00:02:31.739Z"
     },
     "pdfs/usa/usa_lesson_07_workbook.pdf": {
-      "sha256": "71428e06e5d67271cc13be0d842ab1b0ef2507de7117d0d82775027dfe7581a0",
-      "md5": "01b9c54f02a89c4fb4297b2f049502e6",
-      "bytes": 618708,
-      "mtimeMs": 1796692073559,
-      "uploadedAt": "2026-12-09T23:55:55.077Z"
+      "sha256": "2f3813fc09631f57af64d8ba17b9b9308aef88a9571d10a8aa2e53a9fa04e144",
+      "md5": "6b288e65e1369407f74ad7d95949f3d4",
+      "bytes": 645241,
+      "mtimeMs": 1796946560308,
+      "uploadedAt": "2026-12-11T00:02:31.910Z"
     },
     "pdfs/usa/usa_lesson_05_workbook.pdf": {
-      "sha256": "65d1eff5731d8623b64b258ec0ce764f40e5d86cb73a9a4876a5feb8e322d0df",
-      "md5": "c585e1c7a22f92242da1db6d2a899573",
-      "bytes": 618359,
-      "mtimeMs": 1796692072352,
-      "uploadedAt": "2026-12-09T23:55:55.091Z"
+      "sha256": "914a84630b2ed39515aa61bc12bfeac9f918d8efc75c51f8877951eeec8ccb07",
+      "md5": "a0e05da8ed2decea34305a3798158c12",
+      "bytes": 645244,
+      "mtimeMs": 1796946559647,
+      "uploadedAt": "2026-12-11T00:02:32.008Z"
     },
     "pdfs/usa/usa_lesson_06_workbook.pdf": {
-      "sha256": "3903a8e7f8c36b36d6c43c6028d7db8d33fc5083afa0adfe64eb84ac93815e89",
-      "md5": "66fea5c24c20d96b0fc254dbefe4cba5",
-      "bytes": 619121,
-      "mtimeMs": 1796692073012,
-      "uploadedAt": "2026-12-09T23:55:55.123Z"
+      "sha256": "9f135fd62f5e7e79576056e96088f3562764765fd0100404f504b31e34ddb280",
+      "md5": "ae4ed1100ccf240d4247383ccfeb807d",
+      "bytes": 645166,
+      "mtimeMs": 1796946559977,
+      "uploadedAt": "2026-12-11T00:02:32.061Z"
     },
     "pdfs/usa/usa_lesson_08_workbook.pdf": {
-      "sha256": "36d698f5f930a5c606efe9ade8c24c348a7e4fcd0e83cab7aca05de51f56417d",
-      "md5": "a8fc673d8934f10f651bba45d94d8052",
-      "bytes": 619666,
-      "mtimeMs": 1796692074164,
-      "uploadedAt": "2026-12-09T23:55:55.141Z"
+      "sha256": "9a3d3fbc362259b67b3d580107b8cc78a38037aeffa014966b3da2954973b0f4",
+      "md5": "777114d3a7087aefa6f9d9b805478e86",
+      "bytes": 645811,
+      "mtimeMs": 1796946560774,
+      "uploadedAt": "2026-12-11T00:02:32.202Z"
     },
     "pdfs/usa/usa_lesson_02_workbook.pdf": {
-      "sha256": "2896ed0deb581a84f184e8ddb7ae51d9ac634cc102e3a32b7b93b735a5f04281",
-      "md5": "2da4219a2fca2d01042cd0813986aa2c",
-      "bytes": 610566,
-      "mtimeMs": 1796692070001,
-      "uploadedAt": "2026-12-09T23:55:55.178Z"
+      "sha256": "4ff8ede6e0a70011b05c901e177fd3f86006fd9c11b87a8e743f7782ac3234f8",
+      "md5": "25260e212a6a13c309c64f891a1d801b",
+      "bytes": 641457,
+      "mtimeMs": 1796946558197,
+      "uploadedAt": "2026-12-11T00:02:31.704Z"
     },
     "pdfs/usa/usa_lesson_09_workbook.pdf": {
-      "sha256": "376c82e7f971ff9a81f9d7cf8bebbe18648590028d043a35c04551c64866c62d",
-      "md5": "049a54fc94f11baf58426565fb2a6121",
-      "bytes": 612721,
-      "mtimeMs": 1796692075276,
-      "uploadedAt": "2026-12-09T23:55:55.192Z"
+      "sha256": "cd33eb3ccd7ed2f049ca7bafc09a2bb9eada800ecf3143636d458330369c8441",
+      "md5": "67c3f4110a2c75765254b06a6e504874",
+      "bytes": 637230,
+      "mtimeMs": 1796946561558,
+      "uploadedAt": "2026-12-11T00:02:32.041Z"
     },
     "pdfs/usa/usa_lesson_11_workbook.pdf": {
-      "sha256": "e72b174ab91d3588c42320420d42f7fc4c2d6e09ad7f382763b25a8cfc5469d3",
-      "md5": "0d7bd60c0ba984792cdab7ae3a7708d5",
-      "bytes": 603078,
-      "mtimeMs": 1796692076498,
-      "uploadedAt": "2026-12-09T23:55:55.264Z"
+      "sha256": "7e3ab1b72c8155a327440b4846b67a6e3c77d271debc8aca8785df381f69f99a",
+      "md5": "ca1071a50c5cd1f4aa2b67da3e99989c",
+      "bytes": 636830,
+      "mtimeMs": 1796946562424,
+      "uploadedAt": "2026-12-11T00:02:32.251Z"
     },
     "pdfs/usa/usa_Guided_Quick_Story_Pack.pdf": {
       "sha256": "1204a494eb9bfeb4edaddc37ee5fd5b1d45abe81b506aa18b970d13a7e53c471",
@@ -10966,53 +10966,53 @@
       "uploadedAt": "2026-12-09T23:55:55.286Z"
     },
     "pdfs/usa/usa_lesson_13_workbook.pdf": {
-      "sha256": "3302b7f6557fa35630a4188ab0ee4f910a836dfbaf80e21e00e4792d6965ea54",
-      "md5": "bb85f14daa649a2b3f04d1a2df273f7f",
-      "bytes": 608986,
-      "mtimeMs": 1796692078240,
-      "uploadedAt": "2026-12-09T23:55:55.319Z"
+      "sha256": "fd6ef3f53e88723aa4549e6e73af7695f54cb55e6aa8eb9da216498406b08285",
+      "md5": "40c7f844ef13763435b0cc33b58563bc",
+      "bytes": 635267,
+      "mtimeMs": 1796946563593,
+      "uploadedAt": "2026-12-11T00:02:32.159Z"
     },
     "pdfs/usa/usa_lesson_04_workbook.pdf": {
-      "sha256": "f5d0b6a7d78403631bf1a66d9f5517747ad942b3a8736df7b1652e8aef55d6e2",
-      "md5": "bfb43097b35c235f3061a554f203a17f",
-      "bytes": 609885,
-      "mtimeMs": 1796692071252,
-      "uploadedAt": "2026-12-09T23:55:55.357Z"
+      "sha256": "188129b64294a4d132bdfdcb6faaf967437bdfbbe2a26210cefcb3534a1428c0",
+      "md5": "7a7a942bd212e3839aa39b53f435f10f",
+      "bytes": 640755,
+      "mtimeMs": 1796946558924,
+      "uploadedAt": "2026-12-11T00:02:31.931Z"
     },
     "pdfs/usa/usa_lesson_14_workbook.pdf": {
-      "sha256": "9353064dc4aedc543f2a325ee27a87c142f16fc08236fe0b842648d76ed54236",
-      "md5": "e91a542d99a05bd82ea89d8ab5d1082f",
-      "bytes": 609233,
-      "mtimeMs": 1796692078877,
-      "uploadedAt": "2026-12-09T23:55:55.398Z"
+      "sha256": "11fe74b79051abf78b6fe2fd918bf5e3d77958f2ee6e7c322be485e84ce99fdc",
+      "md5": "11bcf3fe56871cb683fed50ae6353de1",
+      "bytes": 635522,
+      "mtimeMs": 1796946564057,
+      "uploadedAt": "2026-12-11T00:02:32.250Z"
     },
     "pdfs/usa/usa_lesson_15_workbook.pdf": {
-      "sha256": "985abfe3c41d1cba7bde66487a8652080ebc00a3a53f3006d6d3179e225eac01",
-      "md5": "671afbe5f9565bb314c34b723985e559",
-      "bytes": 608863,
-      "mtimeMs": 1796692079476,
-      "uploadedAt": "2026-12-09T23:55:55.446Z"
+      "sha256": "02a30d1ea33291053b7bcf0c7648b3ae5d0c570a4aeac04afe12487efe2cbd31",
+      "md5": "b68f97801d3f539546865dba37424a98",
+      "bytes": 635094,
+      "mtimeMs": 1796946564441,
+      "uploadedAt": "2026-12-11T00:02:32.250Z"
     },
     "pdfs/usa/usa_lesson_16_workbook.pdf": {
-      "sha256": "2c6a18246bef09194e06f190f1062336ade35169e026d7a069d2b90b118124ba",
-      "md5": "157619ab6dd3430f1b99909995cef06e",
-      "bytes": 604085,
-      "mtimeMs": 1796692080043,
-      "uploadedAt": "2026-12-09T23:55:55.517Z"
+      "sha256": "dd909339594b03358ccc2b21b79a37c1388cd73363f47fbec8542a69143643c0",
+      "md5": "eb91a205c8a20dab4590723e167bb9b8",
+      "bytes": 635660,
+      "mtimeMs": 1796946564815,
+      "uploadedAt": "2026-12-11T00:02:32.403Z"
     },
     "pdfs/usa/usa_lesson_10_workbook.pdf": {
-      "sha256": "748300a58d47e3735e1d3dd4feb20da6ee97a054f1c17f4eb192e812cca95e55",
-      "md5": "892748bd72eacaf3e6173b5873162c86",
-      "bytes": 612506,
-      "mtimeMs": 1796692075881,
-      "uploadedAt": "2026-12-09T23:55:55.572Z"
+      "sha256": "53c38f148327cf40b10b9aeefc1bea65181f332e3a44fb553bd05013313accd4",
+      "md5": "4f7544850496d42c30659fec0129a4fa",
+      "bytes": 637108,
+      "mtimeMs": 1796946562041,
+      "uploadedAt": "2026-12-11T00:02:32.052Z"
     },
     "pdfs/usa/usa_lesson_12_workbook.pdf": {
-      "sha256": "905b0b6989c702d77e2f87afbdd2ab44feaee2fdf7fd9e6868892c904112c315",
-      "md5": "23e55790230e9a890c37484d47534b28",
-      "bytes": 612708,
-      "mtimeMs": 1796692077123,
-      "uploadedAt": "2026-12-09T23:55:55.624Z"
+      "sha256": "adf2e71f72fbd67bdbc6dfc8e500b8042ba4cff720ed7f43238f31c90f258ce0",
+      "md5": "19f5a2ea9b66e0b9b4ec6d9aa35e95e2",
+      "bytes": 637164,
+      "mtimeMs": 1796946562825,
+      "uploadedAt": "2026-12-11T00:02:32.118Z"
     },
     "pdfs/usa/usa_mastery_KT1.pdf": {
       "sha256": "8be9067937e255e7b6fe610f00cc5290aaa18402ae26f976b01082025f52e6bb",
@@ -11043,11 +11043,11 @@
       "uploadedAt": "2026-12-09T23:55:55.796Z"
     },
     "pdfs/usa/usa_pupil_workbook_KT1.pdf": {
-      "sha256": "db6552b3100a04ab39c7b14c04dea24c29e4790778e81e4d3587f4dbca480d19",
-      "md5": "453bcd02e13a19dc30d1d640591f6c44",
+      "sha256": "7c26cec6a63fe7dcc2e00e03672f4b84e1f9808d67a692c0e1a956f2b923c0b4",
+      "md5": "501c7d76ff31f39d36dddb2f73c29546",
       "bytes": 2896816,
-      "mtimeMs": 1796907454628,
-      "uploadedAt": "2026-12-10T13:03:29.208Z"
+      "mtimeMs": 1796946435377,
+      "uploadedAt": "2026-12-11T00:02:32.342Z"
     },
     "pdfs/usa/usa_mastery_pack_FULL.pdf": {
       "sha256": "e836e7b7abda2d8a09cdd9adddd662773d58c5ea9ecf7a405e7864f73555041a",
@@ -11057,11 +11057,11 @@
       "uploadedAt": "2026-12-09T23:55:55.854Z"
     },
     "pdfs/usa/usa_pupil_workbook_KT3.pdf": {
-      "sha256": "e78d2ce7c60157116bb8246c790d049fc7a32ea44a967bfa708c97ca95df8d50",
-      "md5": "1a21bcde0e8d8d223a80c3d1c8076dca",
+      "sha256": "a2daa7359412e4913202a7d443170db41e7284a4e3529e543b391085fe093348",
+      "md5": "a2e4f1d5ba428f2eeef51e1ebe4557d4",
       "bytes": 2654014,
-      "mtimeMs": 1796907463301,
-      "uploadedAt": "2026-12-10T13:03:29.458Z"
+      "mtimeMs": 1796946453973,
+      "uploadedAt": "2026-12-11T00:02:32.402Z"
     },
     "pdfs/usa/usa_source_bibliography.pdf": {
       "sha256": "883fd5bd603f6ced92a6b7058b765ed350de05369c6dc7f8454d90dc61130235",
@@ -11071,18 +11071,18 @@
       "uploadedAt": "2026-12-09T23:55:55.940Z"
     },
     "pdfs/usa/usa_pupil_workbook_KT4.pdf": {
-      "sha256": "6b0132fcd655c5a6b3130099b20f96888bd6d3d080457a88e93772d152486350",
-      "md5": "69b33acfda7ac8dc2ca45234be428d5a",
+      "sha256": "28925e5acc2bcec7ccd68e9c8de86bc9557f0021d426f33379c33387f60acecd",
+      "md5": "17499132990743036d1375ba5c9ef7f9",
       "bytes": 2928192,
-      "mtimeMs": 1796907466947,
-      "uploadedAt": "2026-12-10T13:03:29.458Z"
+      "mtimeMs": 1796946460940,
+      "uploadedAt": "2026-12-11T00:02:32.459Z"
     },
     "pdfs/usa/usa_pupil_workbook_KT2.pdf": {
-      "sha256": "f313229dff74a2a150a8955a4910c1f1009785452ef601d0e49f1d401598a09c",
-      "md5": "855c005f60bd5572fcd0cd7525422986",
+      "sha256": "33ac3ffba1023a4277bae8129ec79cd1c2b160424ce29897d8d356796e8ce001",
+      "md5": "63288571ca1499fb5b6b559b0016fa5e",
       "bytes": 2777035,
-      "mtimeMs": 1796907459189,
-      "uploadedAt": "2026-12-10T13:03:29.603Z"
+      "mtimeMs": 1796946445650,
+      "uploadedAt": "2026-12-11T00:02:32.335Z"
     },
     "pdfs/warfare_british_society_london_ww2_retrieval_answer_key.pdf": {
       "sha256": "2279982737e53f2b9dfeb36db52c0bb345fb4b5a2113d1ad73d4185e9c4ead1f",

@@ -716,9 +716,13 @@
         }
       };
       player.onerror = () => speakFallbackStep(idx);
-      const _rawSrc = String(step.src || '');
-      const _isLocalHost = typeof location !== 'undefined' && (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
-      player.src = !_isLocalHost && _rawSrc.startsWith('/audio/') ? 'https://media.historyrevisionhub.co.uk' + _rawSrc : _rawSrc;
+      const isLocalHost =
+        typeof location !== 'undefined' &&
+        (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
+      player.src =
+        !isLocalHost && String(step.src || '').startsWith('/audio/')
+          ? 'https://media.historyrevisionhub.co.uk' + step.src
+          : step.src;
       player.play().catch(() => speakFallbackStep(idx));
     }
 

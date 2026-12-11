@@ -837,7 +837,7 @@ function buildMaster28PageHtml(unitData) {
     .front-cover {
       background: linear-gradient(155deg, #0b1329 0%, #0f172a 55%, #1e293b 100%);
       color: #ffffff;
-      padding: 9mm 14mm 7.5mm 14mm !important;
+      padding: 8mm 13mm 7mm 13mm !important;
     }
 
     .cover-top-masthead {
@@ -845,15 +845,15 @@ function buildMaster28PageHtml(unitData) {
       justify-content: space-between;
       align-items: center;
       border-bottom: 1px solid rgba(255, 255, 255, 0.22);
-      padding-bottom: 1.4mm;
+      padding-bottom: 1.2mm;
       font-family: var(--font-sans);
       flex-shrink: 0;
     }
 
     .masthead-title {
-      font-size: 6.9pt;
+      font-size: 7.6pt;
       font-weight: 800;
-      letter-spacing: 0.07em;
+      letter-spacing: 0.05em;
       text-transform: uppercase;
       color: #ffffff;
     }
@@ -861,17 +861,17 @@ function buildMaster28PageHtml(unitData) {
     .masthead-badge {
       background: rgba(255, 255, 255, 0.14);
       color: #f8fafc;
-      font-size: 6.2pt;
+      font-size: 7.5pt;
       font-weight: 800;
       padding: 1.5px 6px;
       border-radius: 2px;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.03em;
       text-transform: uppercase;
     }
 
     .cover-title-group {
       text-align: center;
-      padding: 1.6mm 0 1.4mm 0;
+      padding: 1.2mm 0 1.2mm 0;
       flex-shrink: 0;
     }
 
@@ -880,12 +880,12 @@ function buildMaster28PageHtml(unitData) {
       background: rgba(255, 255, 255, 0.15);
       color: #fde68a;
       font-family: var(--font-sans);
-      font-size: 6.6pt;
+      font-size: 7.5pt;
       font-weight: 800;
-      letter-spacing: 0.06em;
-      padding: 1.5px 9px;
+      letter-spacing: 0.04em;
+      padding: 1.5px 8px;
       border-radius: 12px;
-      margin-bottom: 1.1mm;
+      margin-bottom: 0.9mm;
       text-transform: uppercase;
     }
 
@@ -911,9 +911,9 @@ function buildMaster28PageHtml(unitData) {
     .cover-hero-overview-row {
       display: grid;
       grid-template-columns: 82mm 1fr;
-      gap: 4mm;
+      gap: 3.5mm;
       align-items: stretch;
-      margin-bottom: 2.3mm;
+      margin-bottom: 1.8mm;
       flex-shrink: 0;
     }
 
@@ -933,7 +933,7 @@ function buildMaster28PageHtml(unitData) {
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 1.5mm;
+      padding: 1.2mm;
       background: #020617;
     }
 
@@ -948,11 +948,11 @@ function buildMaster28PageHtml(unitData) {
 
     .cover-hero-caption {
       font-family: var(--font-sans);
-      font-size: 5.5pt;
-      line-height: 1.24;
+      font-size: 7.5pt;
+      line-height: 1.16;
       color: #cbd5e1;
       background: #090f1f;
-      padding: 1.8mm 2.4mm;
+      padding: 1.2mm 2mm;
       border-top: 1px solid rgba(255, 255, 255, 0.14);
     }
 
@@ -961,7 +961,7 @@ function buildMaster28PageHtml(unitData) {
       color: #0f172a;
       border-left: 4px solid var(--tb-terracotta);
       border-radius: 4px;
-      padding: 2.8mm 3.6mm;
+      padding: 2.2mm 3.2mm;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -972,26 +972,26 @@ function buildMaster28PageHtml(unitData) {
       justify-content: space-between;
       align-items: center;
       border-bottom: 1px solid #cbd5e1;
-      padding-bottom: 1.1mm;
-      margin-bottom: 1.6mm;
+      padding-bottom: 0.9mm;
+      margin-bottom: 1.2mm;
       flex-shrink: 0;
     }
 
     .cover-synopsis-badge {
       font-family: var(--font-sans);
-      font-size: 6.4pt;
+      font-size: 7.5pt;
       font-weight: 900;
       color: var(--tb-navy);
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.03em;
     }
 
     .cover-synopsis-tag {
       font-family: var(--font-sans);
-      font-size: 5.8pt;
+      font-size: 7.5pt;
       font-weight: 800;
       color: var(--tb-terracotta);
-      letter-spacing: 0.04em;
+      letter-spacing: 0.02em;
     }
 
     .cover-synopsis-body {
@@ -999,13 +999,13 @@ function buildMaster28PageHtml(unitData) {
       display: flex;
       flex-direction: column;
       justify-content: space-evenly;
-      gap: 1.6mm;
+      gap: 1.2mm;
     }
 
     .cover-synopsis-body p {
       font-family: var(--font-body);
       font-size: 7.9pt;
-      line-height: 1.38;
+      line-height: 1.32;
       color: #1e293b;
       text-align: justify;
     }
@@ -1021,12 +1021,12 @@ function buildMaster28PageHtml(unitData) {
 
     .cover-toc-heading {
       font-family: var(--font-sans);
-      font-size: 6.4pt;
+      font-size: 7.5pt;
       font-weight: 900;
-      letter-spacing: 0.07em;
+      letter-spacing: 0.05em;
       text-transform: uppercase;
       color: #e2e8f0;
-      margin-bottom: 1.4mm;
+      margin-bottom: 1.1mm;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -1039,7 +1039,7 @@ function buildMaster28PageHtml(unitData) {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       grid-template-rows: repeat(6, 1fr);
-      gap: 1.8mm 2.8mm;
+      gap: 1.3mm 2.2mm;
     }
 
     .cover-enq-card {
@@ -1048,7 +1048,7 @@ function buildMaster28PageHtml(unitData) {
       border: 1px solid rgba(255, 255, 255, 0.25);
       border-left: 3.5px solid var(--tb-terracotta);
       border-radius: 3px;
-      padding: 1.4mm 2.4mm;
+      padding: 0.9mm 1.9mm;
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -1058,39 +1058,39 @@ function buildMaster28PageHtml(unitData) {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      margin-bottom: 0.3mm;
+      margin-bottom: 0.2mm;
     }
 
     .cec-code {
       font-family: var(--font-sans);
-      font-size: 5.8pt;
+      font-size: 7.5pt;
       font-weight: 900;
       color: var(--tb-terracotta);
-      letter-spacing: 0.04em;
+      letter-spacing: 0.02em;
     }
 
     .cec-pages {
       font-family: var(--font-sans);
-      font-size: 5.6pt;
+      font-size: 7.5pt;
       font-weight: 800;
       color: #1e3a8a;
     }
 
     .cec-title {
       font-family: var(--font-sans);
-      font-size: 7.0pt;
+      font-size: 7.5pt;
       font-weight: 800;
       color: #0f172a;
-      line-height: 1.15;
-      margin-bottom: 0.3mm;
+      line-height: 1.12;
+      margin-bottom: 0.2mm;
     }
 
     .cec-eq {
       font-family: var(--font-body);
       font-style: italic;
-      font-size: 6.0pt;
+      font-size: 7.5pt;
       color: #334155;
-      line-height: 1.16;
+      line-height: 1.12;
     }
 
     .cover-footer {
@@ -1098,12 +1098,12 @@ function buildMaster28PageHtml(unitData) {
       justify-content: space-between;
       align-items: center;
       border-top: 1px solid rgba(255, 255, 255, 0.2);
-      padding-top: 1.3mm;
-      margin-top: 1.6mm;
+      padding-top: 1mm;
+      margin-top: 1.2mm;
       font-family: var(--font-sans);
-      font-size: 5.4pt;
+      font-size: 7.5pt;
       color: #cbd5e1;
-      letter-spacing: 0.02em;
+      letter-spacing: 0.01em;
       flex-shrink: 0;
     }
 
@@ -1511,10 +1511,14 @@ function buildMaster28PageHtml(unitData) {
     }
 
     /* PAGE 28: MASTER 60-QUESTION KNOWLEDGE RETRIEVAL QUIZ */
+    .quiz-page {
+      padding: 7.5mm 11mm 6.5mm 11mm !important;
+    }
+
     .quiz-top-masthead {
       border-bottom: 2px solid var(--tb-navy);
-      padding-bottom: 1.5mm;
-      margin-bottom: 1.8mm;
+      padding-bottom: 1.2mm;
+      margin-bottom: 1.4mm;
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
@@ -1523,7 +1527,7 @@ function buildMaster28PageHtml(unitData) {
 
     .qtm-title-group h2 {
       font-family: var(--font-display);
-      font-size: 12.6pt;
+      font-size: 12.2pt;
       font-weight: 900;
       color: var(--tb-navy);
       text-transform: uppercase;
@@ -1532,36 +1536,37 @@ function buildMaster28PageHtml(unitData) {
 
     .qtm-title-group p {
       font-family: var(--font-sans);
-      font-size: 6.6pt;
+      font-size: 7.5pt;
       color: var(--tb-terracotta);
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.04em;
       margin-top: 1px;
     }
 
     .qtm-badge {
       font-family: var(--font-sans);
-      font-size: 6.2pt;
+      font-size: 7.5pt;
       font-weight: 800;
       color: #ffffff;
       background: var(--tb-navy);
       padding: 2px 7px;
       border-radius: 2px;
       text-transform: uppercase;
+      white-space: nowrap;
     }
 
     .quiz-instructions-banner {
       background: #f8fafc;
       border: 1px solid #cbd5e1;
       border-left: 3px solid var(--tb-accent);
-      padding: 1.7mm 3mm;
+      padding: 1.2mm 2.4mm;
       border-radius: 2px;
       font-family: var(--font-sans);
-      font-size: 6.3pt;
-      line-height: 1.32;
+      font-size: 7.5pt;
+      line-height: 1.2;
       color: #334155;
-      margin-bottom: 2mm;
+      margin-bottom: 1.4mm;
       flex-shrink: 0;
     }
 
@@ -1571,7 +1576,7 @@ function buildMaster28PageHtml(unitData) {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       grid-template-rows: repeat(3, 1fr);
-      gap: 2.6mm 3mm;
+      gap: 1.7mm 2.4mm;
     }
 
     .quiz-card {
@@ -1579,7 +1584,7 @@ function buildMaster28PageHtml(unitData) {
       border: 1px solid #cbd5e1;
       border-top: 2.5px solid var(--tb-navy);
       border-radius: 3px;
-      padding: 1.8mm 2.8mm;
+      padding: 1.1mm 2.2mm;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -1592,21 +1597,21 @@ function buildMaster28PageHtml(unitData) {
       justify-content: space-between;
       align-items: baseline;
       border-bottom: 1px solid #e2e8f0;
-      padding-bottom: 0.8mm;
-      margin-bottom: 1mm;
+      padding-bottom: 0.6mm;
+      margin-bottom: 0.6mm;
       gap: 4px;
     }
 
     .quiz-card-title {
       font-family: var(--font-display);
-      font-size: 6.6pt;
+      font-size: 7.6pt;
       font-weight: 800;
       color: var(--tb-navy);
     }
 
     .quiz-card-range {
       font-family: var(--font-sans);
-      font-size: 5.4pt;
+      font-size: 7.5pt;
       font-weight: 700;
       color: #64748b;
       white-space: nowrap;
@@ -1618,7 +1623,7 @@ function buildMaster28PageHtml(unitData) {
       flex-direction: column;
       justify-content: space-between;
       flex: 1;
-      gap: 1px;
+      gap: 0.5px;
     }
 
     .quiz-q-item {
@@ -1626,8 +1631,8 @@ function buildMaster28PageHtml(unitData) {
       align-items: baseline;
       gap: 3px;
       font-family: var(--font-sans);
-      font-size: 6.0pt;
-      line-height: 1.18;
+      font-size: 7.5pt;
+      line-height: 1.12;
       color: #0f172a;
       page-break-inside: avoid;
       break-inside: avoid;
@@ -1636,7 +1641,8 @@ function buildMaster28PageHtml(unitData) {
     .q-num {
       font-weight: 800;
       color: #475569;
-      min-width: 13px;
+      font-size: 7.5pt;
+      min-width: 14px;
       text-align: right;
       flex-shrink: 0;
     }
@@ -1665,7 +1671,7 @@ function buildMaster28PageHtml(unitData) {
           <img src="${coverImgData}" alt="Gilded bronze statue of Lady Justice holding sword and scales atop the Central Criminal Court (Old Bailey), London" class="archival-image">
         </div>
         <div class="cover-hero-caption">
-          Plate I: Gilded bronze statue of Lady Justice holding sword and scales above the Central Criminal Court (Old Bailey), London, standing on the historic site of Newgate Prison (Wikimedia Commons, CC BY-SA 3.0).
+          Plate I: Lady Justice statue atop London’s Central Criminal Court (Old Bailey), site of Newgate Prison (Wikimedia Commons, CC BY-SA 3.0).
         </div>
       </div>
 
@@ -1792,20 +1798,16 @@ function buildMaster28PageHtml(unitData) {
       if (!page || !footer || !grid) return;
 
       let synFs = 7.9;
-      let titleFs = 7.0;
-      let eqFs = 6.0;
-      let padMm = 1.4;
+      let titleFs = 7.5;
+      let eqFs = 7.5;
+      let padMm = 0.9;
       let iter = 0;
 
-      while ((page.scrollHeight > page.clientHeight || grid.getBoundingClientRect().bottom > footer.getBoundingClientRect().top - 8) && iter < 28) {
-        synFs = Math.max(6.4, synFs - 0.12);
-        titleFs = Math.max(6.1, titleFs - 0.10);
-        eqFs = Math.max(5.3, eqFs - 0.10);
-        padMm = Math.max(0.8, padMm - 0.08);
-        synopsisPs.forEach(p => { p.style.fontSize = synFs.toFixed(2) + 'pt'; p.style.lineHeight = '1.32'; });
-        titles.forEach(t => { t.style.fontSize = titleFs.toFixed(2) + 'pt'; });
-        eqs.forEach(e => { e.style.fontSize = eqFs.toFixed(2) + 'pt'; });
-        cards.forEach(c => { c.style.padding = padMm.toFixed(1) + 'mm 2.2mm'; });
+      while ((page.scrollHeight > page.clientHeight || grid.getBoundingClientRect().bottom > footer.getBoundingClientRect().top - 6) && iter < 28) {
+        synFs = Math.max(7.5, synFs - 0.08);
+        padMm = Math.max(0.5, padMm - 0.08);
+        synopsisPs.forEach(p => { p.style.fontSize = synFs.toFixed(2) + 'pt'; p.style.lineHeight = '1.26'; });
+        cards.forEach(c => { c.style.padding = padMm.toFixed(1) + 'mm 1.9mm'; });
         iter++;
       }
     }
@@ -2019,13 +2021,13 @@ function buildMaster28PageHtml(unitData) {
       if (!grid || !footer || !items.length) return;
 
       const footerTop = footer.getBoundingClientRect().top;
-      let fs = 6.0, lh = 1.18, pad = 1.8, iter = 0;
+      let fs = 7.5, lh = 1.12, pad = 1.1, iter = 0;
       while ((page.scrollHeight > page.clientHeight || grid.getBoundingClientRect().bottom > footerTop - 6) && iter < 25) {
-        fs = Math.max(5.2, fs - 0.08);
-        lh = Math.max(1.08, lh - 0.015);
-        pad = Math.max(1.1, pad - 0.10);
+        fs = Math.max(7.5, fs);
+        lh = Math.max(1.04, lh - 0.015);
+        pad = Math.max(0.5, pad - 0.08);
         items.forEach(it => { it.style.fontSize = fs.toFixed(2) + 'pt'; it.style.lineHeight = lh.toFixed(2); });
-        cards.forEach(c => { c.style.padding = pad.toFixed(1) + 'mm 2.4mm'; });
+        cards.forEach(c => { c.style.padding = pad.toFixed(1) + 'mm 2.0mm'; });
         iter++;
       }
     }

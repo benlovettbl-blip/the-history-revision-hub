@@ -330,10 +330,10 @@
       "lessons": 16,
       "questions": 190,
       "throwbacks": 30,
-      "schemaQuestions": 48,
+      "schemaQuestions": 44,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.4,
-      "minAnswerPt": 8.9
+      "minAnswerPt": 9.2
     },
     "crime_punishment_whitechapel": {
       "unit": "crime_punishment",
@@ -354,7 +354,7 @@
       "schemaQuestions": 12,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.2,
-      "minAnswerPt": 8.9
+      "minAnswerPt": 9.5
     },
     "edexcel_medicine": {
       "unit": "edexcel_medicine",
@@ -1243,5 +1243,5 @@
       "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-10T23:28:41.208Z"
+  "generatedAt": "2026-12-11T00:01:57.552Z"
 }
