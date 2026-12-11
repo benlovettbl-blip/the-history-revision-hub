@@ -1573,7 +1573,7 @@ export const UNIT_RESOURCES_CATALOG = {
     workbook: {
       title: 'Invasion & Survival in Australia Pupil Workbook',
       label: 'Pupil Workbook',
-      pages: '16 Pages',
+      pages: '28 Pages',
       desc: 'Double-page enquiry spreads with 5-stage chronological spines and source evaluation tasks.',
       htmlUrl: '/units/australia/pupil_workbook.html',
       pdfUrl: '/pdfs/australia_pupil_workbook.pdf',
@@ -1644,7 +1644,7 @@ export const UNIT_RESOURCES_CATALOG = {
     workbook: {
       title: 'Causes of the Great War Pupil Workbook',
       label: 'Pupil Workbook',
-      pages: '16 Pages',
+      pages: '28 Pages',
       desc: 'Double-page enquiry spreads with 5-stage chronological spines and causation essay scaffolds.',
       htmlUrl: '/units/great_war/pupil_workbook.html',
       pdfUrl: '/pdfs/great_war_pupil_workbook.pdf',
