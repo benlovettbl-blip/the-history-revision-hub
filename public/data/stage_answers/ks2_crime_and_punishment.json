@@ -4,21 +4,21 @@
     "lesson_1": [
       {
         "stage": 1,
-        "prose_hash": "0887cbdd0a",
-        "prose_fp": "0f2e9508",
+        "prose_hash": "4286df478b",
+        "prose_fp": "77e83e06",
         "question_hash": "eb1d5dce51",
         "passage": [
           {
             "hint": "First written laws",
-            "bullet": "Rome’s Twelve Tables posted on boards in Londinium → everyone knew the rules so chiefs could not invent unfair ones."
+            "bullet": "After AD 43, Rome brought Britain’s first written Roman laws, based on the Twelve Tables."
           },
           {
             "hint": "Stone town hall",
-            "bullet": "Serious cases went to the stone basilica by the forum → gave Roman towns an official courtroom."
+            "bullet": "In Londinium, clerks posted clear rules on boards for all to read."
           },
           {
             "hint": "Roman town judge",
-            "bullet": "Magistrates heard witnesses and checked bronze market scales → weighed real evidence before setting sentences."
+            "bullet": "Written laws stopped chiefs making up unfair rules."
           }
         ],
         "context": [
@@ -49,21 +49,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "f1d0f4566a",
-        "prose_fp": "984c71e8",
+        "prose_hash": "e00f3e3100",
+        "prose_fp": "bcff6a59",
         "question_hash": "3da03d6b57",
         "passage": [
           {
             "hint": "No Roman police",
-            "bullet": "Victims had to catch suspects themselves → vigiles watched streets for fires and brawls, not thefts."
+            "bullet": "Roman Britain had no police force, so victims had to catch suspects on their own."
           },
           {
             "hint": "Wealthy Roman citizens",
-            "bullet": "Roman citizens had legal rights → usually paid money fines or were sent into exile abroad."
+            "bullet": "Soldiers watched stone forts, while town vigiles walked dark lanes at night to spot fires and stop street fights."
           },
           {
             "hint": "Harsh enslaved punishments",
-            "bullet": "Enslaved people had no rights → faced whipping, hard mine work, or public arena death as deterrence."
+            "bullet": "Roman courts judged folk by rank."
           }
         ],
         "context": [
@@ -94,21 +94,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "7a249e119f",
-        "prose_fp": "358c6667",
+        "prose_hash": "4eba93fa0c",
+        "prose_fp": "d4912d97",
         "question_hash": "9bb583396c",
         "passage": [
           {
             "hint": "Steaming Roman baths",
-            "bullet": "Aquae Sulis, now Bath → bathers left warm cloaks, gloves, and coins beside the pools where thieves struck."
+            "bullet": "What if no eye saw who took a warm coat?"
           },
           {
             "hint": "Folded lead notes",
-            "bullet": "Lead or pewter curse tablets → angry victims scratched Latin pleas and folded them shut from human eyes."
+            "bullet": "At Aquae Sulis, now Bath, bathers left cloaks, gloves, tunics, and small coins by steaming stone pools."
           },
           {
             "hint": "Asking a goddess",
-            "bullet": "Dropped into the sacred spring → begged goddess Sulis Minerva to punish unseen cloak thieves."
+            "bullet": "Angry losers bought thin sheets of lead or pewter called curse tablets."
           }
         ],
         "context": [
@@ -141,21 +141,21 @@
     "lesson_2": [
       {
         "stage": 1,
-        "prose_hash": "af1c8abc4c",
-        "prose_fp": "a28983dd",
+        "prose_hash": "b3dc1f29f7",
+        "prose_fp": "06aeccfb",
         "question_hash": "0475237786",
         "passage": [
           {
             "hint": "Ten village neighbours",
-            "bullet": "Every male aged twelve and over joined a tithing → ten neighbours responsible for keeping the King’s Peace."
+            "bullet": "Near AD 410, Saxon towns had no jails and no police, using fines and pay instead."
           },
           {
             "hint": "Bringing suspects in",
-            "bullet": "If one man broke the law → the other nine in his tithing had to bring him to court."
+            "bullet": "Each boy aged twelve joined ten neighbours in a group called a tithing."
           },
           {
             "hint": "Loud chase alarm",
-            "bullet": "Blowing a horn raised the Hue and Cry → every villager nearby had to stop work and chase the thief."
+            "bullet": "If one man broke the King’s Peace, the nine mates brought him to court."
           }
         ],
         "context": [
@@ -186,21 +186,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "c3ce615865",
-        "prose_fp": "aac204d7",
+        "prose_hash": "f0cffee00d",
+        "prose_fp": "1f16ff8d",
         "question_hash": "8c87d099aa",
         "passage": [
           {
             "hint": "Stopping revenge cycles",
-            "bullet": "Early injuries sparked deadly family blood feuds → kings wanted a peaceful way to end angry revenge."
+            "bullet": "Early on, harms sparked grim family blood feuds."
           },
           {
             "hint": "Silver injury payment",
-            "bullet": "King Aethelberht and King Alfred fixed silver wergild → a set person-price paid to the victim’s family."
+            "bullet": "To keep peace, kings from Kent to King Alfred the Great set silver wergild fines, meaning \"person-price\"."
           },
           {
             "hint": "Unequal social ranks",
-            "bullet": "Noble thane worth 1,200 shillings vs free ceorl at 200 shillings → rich nobles were valued six times higher."
+            "bullet": "Each wound and rank held a clear silver price."
           }
         ],
         "context": [
@@ -231,21 +231,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "cb40c4add2",
-        "prose_fp": "abd32376",
+        "prose_hash": "32c0b1fd63",
+        "prose_fp": "d36d215c",
         "question_hash": "c6e907390f",
         "passage": [
           {
             "hint": "Monthly local court",
-            "bullet": "Elders met outdoors at the Hundred Court → neighbours called oath-helpers swore the suspect was honest."
+            "bullet": "Once a month, Anglo-Saxon elders met outdoors at the Hundred Court."
           },
           {
             "hint": "Last-resort church test",
-            "bullet": "Only when witnesses could not agree → priests held Trial by Ordeal inside church, asking God to decide."
+            "bullet": "Friends called oath-helpers swore before God that the blamed man told true words."
           },
           {
             "hint": "Hot iron or water",
-            "bullet": "Trial by Hot Iron or Cold Water → a cleanly healing burn or sinking in blessed water proved innocence."
+            "bullet": "Only as a last hope, when witnesses could not agree, did priests hold Trial by Ordeal in church."
           }
         ],
         "context": [
@@ -278,21 +278,21 @@
     "lesson_3": [
       {
         "stage": 1,
-        "prose_hash": "1d07528f58",
-        "prose_fp": "7be38d3f",
+        "prose_hash": "1ab9ed29b4",
+        "prose_fp": "388e649d",
         "question_hash": "b28f4482a4",
         "passage": [
           {
             "hint": "King’s hunting woods",
-            "bullet": "William the Conqueror’s Forest Laws → banned ordinary villagers from hunting deer or cutting wood in royal forests."
+            "bullet": "After 1066, William the Conqueror kept tithings and the Hue and Cry to catch thieves."
           },
           {
             "hint": "Hunting became poaching",
-            "bullet": "Ordinary food hunting turned into poaching → villagers hated losing firewood and meat to Norman kings."
+            "bullet": "Yet Normans stopped family wergild, sent fines straight to the King’s chest, and added Trial by Combat."
           },
           {
             "hint": "King took the fines",
-            "bullet": "Normans ended wergild to families → fines went straight into the King’s treasury instead."
+            "bullet": "Folk hated William’s Forest Laws in green woods like the New Forest."
           }
         ],
         "context": [
@@ -323,21 +323,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "269a2f4086",
-        "prose_fp": "20f43de8",
+        "prose_hash": "8db03a4734",
+        "prose_fp": "97801a15",
         "question_hash": "f473b11be3",
         "passage": [
           {
             "hint": "Travelling royal judges",
-            "bullet": "From 1154, King Henry II sent royal judges across counties → created one shared Common Law for all England."
+            "bullet": "From 1154, King Henry II sent riding royal judges round England to build one shared Common Law."
           },
           {
             "hint": "Twelve local neighbours",
-            "bullet": "Juries of twelve sworn neighbours → listened to courtroom evidence to decide fair verdicts."
+            "bullet": "Twelve local neighbours sat as a jury in courts like the King’s Bench."
           },
           {
             "hint": "Two 1215 turning points",
-            "bullet": "Magna Carta promised lawful trials by peers → Pope Innocent III banned priests from leading Trial by Ordeal."
+            "bullet": "Two huge shifts hit in 1215."
           }
         ],
         "context": [
@@ -368,21 +368,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "e8d6b29a51",
-        "prose_fp": "75c7b6ca",
+        "prose_hash": "bb151da061",
+        "prose_fp": "0e12d927",
         "question_hash": "8a6d26dccd",
         "passage": [
           {
             "hint": "Safe church shelter",
-            "bullet": "Striking Durham Cathedral’s bronze knocker → gave fugitives 37 to 40 days of sanctuary safe from the sheriff."
+            "bullet": "Old churches gave chased folk short safe shelter."
           },
           {
             "hint": "Trial or exile",
-            "bullet": "After forty days of sanctuary → fugitives had to face trial or walk barefoot with a cross into exile."
+            "bullet": "Striking the bronze knocker on Durham Cathedral won 37 to 40 days of sanctuary from the sheriff."
           },
           {
             "hint": "Public market shaming",
-            "bullet": "Wooden stocks locked ankles while sitting → a pillory locked a cheating baker’s head and wrists while standing."
+            "bullet": "Then the person stood trial or walked barefoot with a cross into exile for life."
           }
         ],
         "context": [
@@ -415,21 +415,21 @@
     "lesson_4": [
       {
         "stage": 1,
-        "prose_hash": "9c6e8a8661",
-        "prose_fp": "b47e26bb",
+        "prose_hash": "ee1583c01e",
+        "prose_fp": "8cc007d7",
         "question_hash": "286fcbdf0c",
         "passage": [
           {
             "hint": "Homeless Tudor travellers",
-            "bullet": "Bad harvests, rising prices, and fenced sheep fields → left farmworkers jobless and wandering as vagrants."
+            "bullet": "In Tudor days, lean crops, high food bills, and fenced sheep fields left farm hands broke."
           },
           {
             "hint": "Help for the sick",
-            "bullet": "1601 Poor Law helped deserving poor → elderly and sick locals received parish poor relief."
+            "bullet": "With no paid police force and only parish watchmen in lanes, towns feared roaming vagrants."
           },
           {
             "hint": "Harsh beggar punishments",
-            "bullet": "Healthy sturdy beggars → whipped behind horse-drawn carts or forced to work in Bridewell houses of correction."
+            "bullet": "Elizabeth I’s 1601 Poor Law split poor folk into two groups."
           }
         ],
         "context": [
@@ -460,21 +460,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "6e01fe0d4d",
-        "prose_fp": "045337b5",
+        "prose_hash": "8ade6b904a",
+        "prose_fp": "b24d7a4a",
         "question_hash": "fc77cae72a",
         "passage": [
           {
             "hint": "Plot against the King",
-            "bullet": "Robert Catesby led the 1605 Gunpowder Plot → planned High Treason to kill King James I in Parliament."
+            "bullet": "Faith clashes made kings fear High Treason."
           },
           {
             "hint": "Secret warning letter",
-            "bullet": "The Monteagle Letter tipped off guards on 4–5 November 1605 → led them straight to the cellar."
+            "bullet": "In 1605, Catholic plotter Robert Catesby planned the Gunpowder Plot against King James I in London."
           },
           {
             "hint": "Caught with gunpowder",
-            "bullet": "Guards caught Guy Fawkes holding a lantern beside 36 barrels → plotters faced harsh public execution."
+            "bullet": "Former soldier Guy Fawkes kept watch beside thirty-six kegs of powder beneath Lords."
           }
         ],
         "context": [
@@ -505,21 +505,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "146d9ccde5",
-        "prose_fp": "65e00813",
+        "prose_hash": "c55dd1f20c",
+        "prose_fp": "4040576d",
         "question_hash": "40d61e5cd6",
         "passage": [
           {
             "hint": "Fear during Civil War",
-            "bullet": "1645–1647 English Civil War broke down order → panic let witch hunts spread across East Anglia."
+            "bullet": "Towns dipped loud tongues on river ducking stools, yet fear grew dark in the 1645–1647 English Civil War."
           },
           {
             "hint": "Paid witch hunter",
-            "bullet": "Matthew Hopkins charged towns fees → kept poor women awake for nights until hangings followed."
+            "bullet": "In East Anglia, Matthew Hopkins took town fees and kept poor women awake for nights until hangings."
           },
           {
             "hint": "Peace and real science",
-            "bullet": "After 1660, peace and the Royal Society spread science → judges demanded real proof until the 1736 Witchcraft Act."
+            "bullet": "After 1660, peace came back and the Royal Society grew sound science."
           }
         ],
         "context": [
@@ -552,21 +552,21 @@
     "lesson_5": [
       {
         "stage": 1,
-        "prose_hash": "558432e5fe",
-        "prose_fp": "5263b645",
+        "prose_hash": "63e16000df",
+        "prose_fp": "790016b4",
         "question_hash": "ea5afeff91",
         "passage": [
           {
             "hint": "High taxes on tea",
-            "bullet": "Heavy import taxes made legal tea, silk, and brandy costly → smuggling gangs rowed untaxed barrels onto dark coves."
+            "bullet": "Across Britain in the 1700s, steep import taxes made legal tea, silk, and brandy dear."
           },
           {
             "hint": "Villagers helped smugglers",
-            "bullet": "People cheered smuggling as a social crime → ordinary villagers wanted cheaper tea and hid smugglers."
+            "bullet": "Along Cornwall and Sussex coves, dark smuggling gangs rowed untaxed casks ashore."
           },
           {
             "hint": "Dark lonely roads",
-            "bullet": "Unlit turnpike roads, stagecoaches, and flintlock pistols → let highwaymen like Dick Turpin rob rich travellers."
+            "bullet": "Folk cheered it as a \"social crime\" to buy cheap tea."
           }
         ],
         "context": [
@@ -597,21 +597,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "77d860c252",
-        "prose_fp": "9904f6fd",
+        "prose_hash": "621770e71f",
+        "prose_fp": "0460ef81",
         "question_hash": "75938ff82b",
         "passage": [
           {
             "hint": "220 hanging laws",
-            "bullet": "MPs passed the Bloody Code by 1810 → over 220 crimes, even stealing five shillings, meant death."
+            "bullet": "MPs hated paying tax for paid police and feared lost freedom."
           },
           {
             "hint": "Deterrence failed",
-            "bullet": "Public hangings drew noisy crowds and pickpockets → harsh threats failed to scare thieves away."
+            "bullet": "Instead they passed the Bloody Code: by 1810, over 220 crimes carried death, even stealing five shillings."
           },
           {
             "hint": "Kind twelve-person juries",
-            "bullet": "Juries hated hanging young people for tiny thefts → priced stolen goods under five shillings or acquitted suspects."
+            "bullet": "Crowd hangings drew rough mobs and purse thieves, so deterrence failed to scare thieves off."
           }
         ],
         "context": [
@@ -642,21 +642,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "6ae3267a91",
-        "prose_fp": "83ede089",
+        "prose_hash": "e26f206c80",
+        "prose_fp": "c901b54a",
         "question_hash": "ccfac578ea",
         "passage": [
           {
             "hint": "Floating ship jails",
-            "bullet": "Judges held convicts on Thames prison hulks → old warships packed with prisoners waiting to sail."
+            "bullet": "Judges locked thieves in old stripped Thames ships called prison hulks."
           },
           {
             "hint": "Convicts sent to Australia",
-            "bullet": "Transportation shipped over 160,000 prisoners to Australia → cleared British jails while building colonial roads."
+            "bullet": "From 1787 to 1868, Britain sent over 160,000 convicts by transportation across seas to Australia to clear bush roads."
           },
           {
             "hint": "Reforming Newgate Prison",
-            "bullet": "Elizabeth Fry opened a school and paid sewing in 1817 → proved rehabilitation worked and inspired the 1823 Gaols Act."
+            "bullet": "In London’s Newgate Jail, Quaker Elizabeth Fry found cold women and kids in 1813."
           }
         ],
         "context": [
@@ -689,21 +689,21 @@
     "lesson_6": [
       {
         "stage": 1,
-        "prose_hash": "ae8b20bfbc",
-        "prose_fp": "3ca27017",
+        "prose_hash": "44303b7635",
+        "prose_fp": "ea0ab1ab",
         "question_hash": "a4dd5bf8d9",
         "passage": [
           {
             "hint": "London’s first police",
-            "bullet": "Home Secretary Sir Robert Peel founded London’s paid police in 1829 → 1,000 Bobbies marched from Scotland Yard."
+            "bullet": "Fast-growing London soon outgrew old night watchmen."
           },
           {
             "hint": "Blue coats not red",
-            "bullet": "Civilian dark blue coats and top hats → looked friendly and different from red-coated army soldiers."
+            "bullet": "After cutting 180 hanging laws, Sir Robert Peel built London’s first paid police force in 1829."
           },
           {
             "hint": "Preventing crime peacefully",
-            "bullet": "Carried only a wooden truncheon and rattle → walked street beats to prevent crime with public trust."
+            "bullet": "About 1,000 \"Bobbies\", or \"Peelers\", walked out from Scotland Yard."
           }
         ],
         "context": [
@@ -734,21 +734,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "93e7ea6077",
-        "prose_fp": "3943a83c",
+        "prose_hash": "7d2b287558",
+        "prose_fp": "1b070020",
         "question_hash": "15c6d62d35",
         "passage": [
           {
             "hint": "Silent Victorian cells",
-            "bullet": "1842 Pentonville Prison used the Separate System → kept prisoners alone in silent cells with hard treadwheel labour."
+            "bullet": "Once sea exile ceased, new stone jails took its place."
           },
           {
             "hint": "Ending the death penalty",
-            "bullet": "Public hanging ended in 1868 → Britain abolished executions for murder completely in 1965."
+            "bullet": "Built in 1842, Pentonville Prison ran the silent Separate System in lone cells, plus hard work on the wood treadwheel."
           },
           {
             "hint": "Modern fair justice",
-            "bullet": "Reform replaced harshness → courts today use youth courts, probation supervision, and community payback."
+            "bullet": "Bit by bit, kindness replaced harshness."
           }
         ],
         "context": [
@@ -779,21 +779,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "91a2b8b448",
-        "prose_fp": "4997bbe3",
+        "prose_hash": "b7b9e09037",
+        "prose_fp": "caf36af7",
         "question_hash": "28bc36fb85",
         "passage": [
           {
             "hint": "Matching unique prints",
-            "bullet": "1901 Scotland Yard Fingerprint Bureau → matched unique fingertip marks left behind at crime scenes."
+            "bullet": "Modern science changed detective work."
           },
           {
             "hint": "Fast emergency calls",
-            "bullet": "1937 999 phone calls and later CCTV → linked citizens quickly to patrol cars and recorded clues."
+            "bullet": "In 1901, Scotland Yard opened the Fingerprint Bureau to match loops on skin."
           },
           {
             "hint": "1984 DNA breakthrough",
-            "bullet": "Sir Alec Jeffreys at Leicester discovered DNA profiling → proved an innocent teenager free and caught the culprit."
+            "bullet": "In 1937, 999 calls sent fast patrol cars, later helped by street cameras."
           }
         ],
         "context": [

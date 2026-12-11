@@ -7,15 +7,15 @@
         "passage": [
           {
             "hint": "Young Queen Victoria",
-            "bullet": "Victoria became queen aged eighteen in 1837 → She reigned while elected Parliament passed laws."
+            "bullet": "At dawn on 20 June 1837, eighteen-year-old Queen Victoria took the crown."
           },
           {
             "hint": "Early steam engine",
-            "bullet": "Stephenson’s Rocket of 1829 → This coal-powered locomotive showed trains could travel fast between towns."
+            "bullet": "As a constitutional monarch, she stood as head of state while elected MPs made Britain’s laws."
           },
           {
             "hint": "Royal train ride",
-            "bullet": "Victoria’s 1842 trip to Paddington → Riding from Slough proved to nervous families that trains were safe."
+            "bullet": "In 1840, she wed her cousin Prince Albert."
           }
         ],
         "context": [
@@ -43,8 +43,8 @@
           }
         ],
         "watch_out": "Make sure you explain why Victoria’s ride mattered. Many ordinary families were scared of fast steam trains until the Queen tried one.",
-        "prose_hash": "f035612f97",
-        "prose_fp": "99431555",
+        "prose_hash": "5711508258",
+        "prose_fp": "5d8cafff",
         "question_hash": "551e7f4dec"
       },
       {
@@ -52,15 +52,15 @@
         "passage": [
           {
             "hint": "Hardworking track builders",
-            "bullet": "Navvies dug cuttings with picks and shovels → They laid about 6,000 miles of iron track."
+            "bullet": "During 1840s rail fever, strong diggers called navvies cut hills with picks and spades."
           },
           {
             "hint": "London to Bristol line",
-            "bullet": "Brunel’s Great Western Railway → Fast trains cut the London to Bristol journey to four hours."
+            "bullet": "They laid 6,000 miles of iron track."
           },
           {
             "hint": "Tunnel, bridge, and ship",
-            "bullet": "Box Tunnel, Clifton Bridge, and SS Great Britain → Brunel linked railways across rock, gorges, and oceans."
+            "bullet": "Master builder Isambard Kingdom Brunel built the Great Western Railway, joining London and Bristol in four hours."
           }
         ],
         "context": [
@@ -88,8 +88,8 @@
           }
         ],
         "watch_out": "Remember to name Brunel’s railway and his famous structures. Do not forget the navvies who dug the ground and laid the tracks.",
-        "prose_hash": "8bd0bd2993",
-        "prose_fp": "f6089eae",
+        "prose_hash": "b79b5b925c",
+        "prose_fp": "3f9de59b",
         "question_hash": "e34d3579fb"
       },
       {
@@ -97,15 +97,15 @@
         "passage": [
           {
             "hint": "One shared clock",
-            "bullet": "Greenwich Railway Time → Every station used the same clock to stop missed trains and crashes."
+            "bullet": "Years back, each town set clocks by the noon sun overhead."
           },
           {
             "hint": "First sticky stamp",
-            "bullet": "Rowland Hill’s 1840 Penny Black → Anyone could post a letter anywhere in Britain for one penny."
+            "bullet": "To end missed trains and wrecks, rail firms set one shared Greenwich Railway Time."
           },
           {
             "hint": "Red street postboxes",
-            "bullet": "Red V.R. postboxes → Initials for Victoria Regina let poor families post letters home easily."
+            "bullet": "Soon all Britain kept one single clock."
           }
         ],
         "context": [
@@ -133,8 +133,8 @@
           }
         ],
         "watch_out": "Do not just say stamps were cheaper. Explain that senders paid one penny upfront instead of poor receivers paying high doorstep fees.",
-        "prose_hash": "8633de108c",
-        "prose_fp": "5633fbb7",
+        "prose_hash": "950239dad3",
+        "prose_fp": "4f72de0f",
         "question_hash": "5ded4f0d73"
       }
     ],
@@ -144,15 +144,15 @@
         "passage": [
           {
             "hint": "Steam cotton mills",
-            "bullet": "Steam machines replaced cottage spinning → Country families packed carts to find wages in Northern towns."
+            "bullet": "As steam looms beat hand spinners, country folk packed carts for Northern towns."
           },
           {
             "hint": "Smoky Manchester nickname",
-            "bullet": "Manchester was called Cottonopolis → Red-brick mills and tall chimneys filled the sky with grey smoke."
+            "bullet": "Manchester filled fast with brick mills and coal smoke, gaining the name Cottonopolis!"
           },
           {
             "hint": "1851 town census",
-            "bullet": "The 1851 Census → For the first time, more Britons lived in towns than the countryside."
+            "bullet": "Tall stacks turned grey skies dark."
           }
         ],
         "context": [
@@ -180,8 +180,8 @@
           }
         ],
         "watch_out": "Explain both sides of the move. Families left villages because cottage spinning faded, and they came to Manchester for mill wages.",
-        "prose_hash": "99fae4e302",
-        "prose_fp": "d97b3b07",
+        "prose_hash": "cda6453fd7",
+        "prose_fp": "5bdfa6dd",
         "question_hash": "21c62e965e"
       },
       {
@@ -189,15 +189,15 @@
         "passage": [
           {
             "hint": "Long noisy shifts",
-            "bullet": "Twelve-hour shifts from five in the morning → Tired children worked in hot, dusty Lancashire mills."
+            "bullet": "At five each dark dawn, loud bells called worn children into hot Lancashire cotton sheds for twelve-hour shifts."
           },
           {
             "hint": "Tying snapped threads",
-            "bullet": "Nimble child piecers → Young workers leaned over spinning frames to twist broken cotton threads."
+            "bullet": "Strict bosses fined lads who came minutes late."
           },
           {
             "hint": "Crawling under looms",
-            "bullet": "Barefoot child scavengers → Tiny children crawled beneath moving iron power looms to sweep loose fluff."
+            "bullet": "Thick white cotton fluff made young lungs cough all winter."
           }
         ],
         "context": [
@@ -225,8 +225,8 @@
           }
         ],
         "watch_out": "Keep piecers and scavengers separate. Piecers leaned over frames to tie snapped threads, while scavengers crawled underneath moving looms.",
-        "prose_hash": "e0054820ae",
-        "prose_fp": "35123744",
+        "prose_hash": "bfc257978d",
+        "prose_fp": "d161dd95",
         "question_hash": "70c35809be"
       },
       {
@@ -234,15 +234,15 @@
         "passage": [
           {
             "hint": "Dark tunnel doors",
-            "bullet": "Eight-year-old trappers like Sarah Gooder → They sat alone in pitch darkness pulling air doors open."
+            "bullet": "Each train and mill boiler burned black coal dug in Wales, Yorkshire, and Durham."
           },
           {
             "hint": "Pulling heavy coal",
-            "bullet": "Older child hurriers → Wearing belts and iron chains, they dragged heavy wooden coal corves uphill."
+            "bullet": "Deep down pits, eight-year-old trappers like Sarah Gooder sat alone without lights."
           },
           {
             "hint": "Safe mesh lamps",
-            "bullet": "Wire-mesh Davy lamps → Miners used these lanterns to stop invisible firedamp gas from exploding."
+            "bullet": "For twelve pitch-black hours, they tugged trapdoors wide!"
           }
         ],
         "context": [
@@ -270,8 +270,8 @@
           }
         ],
         "watch_out": "Name both underground jobs clearly. Trappers opened air doors in the dark, while hurriers dragged heavy coal tubs called corves.",
-        "prose_hash": "2a1f74dba2",
-        "prose_fp": "f17f6850",
+        "prose_hash": "6168d47425",
+        "prose_fp": "34d3e81e",
         "question_hash": "7d4bff2954"
       }
     ],
@@ -281,15 +281,15 @@
         "passage": [
           {
             "hint": "Families split apart",
-            "bullet": "The 1834 Poor Law → Bleak workhouses split husbands, wives, and crying children into locked wards."
+            "bullet": "Under the harsh 1834 Poor Law, jobless kin without rent entered a grim brick workhouse."
           },
           {
             "hint": "Thin watery porridge",
-            "bullet": "Silent hall meals of gruel → Hungry inmates got tiny bowls of thin oatmeal porridge."
+            "bullet": "Wardens split wives, men, and crying kids into locked rooms."
           },
           {
             "hint": "Picking tough rope",
-            "bullet": "Breaking stones and picking oakum → Inmates unpicked tar-soaked ship rope until their fingers bled."
+            "bullet": "All had to wear scratchy grey clothes."
           }
         ],
         "context": [
@@ -317,8 +317,8 @@
           }
         ],
         "watch_out": "Give at least two reasons families feared the workhouse. Splitting up parents and children was often the saddest part of all.",
-        "prose_hash": "3aef5df7c2",
-        "prose_fp": "b789ccb9",
+        "prose_hash": "2003dc14f6",
+        "prose_fp": "8358c015",
         "question_hash": "62447acecd"
       },
       {
@@ -326,15 +326,15 @@
         "passage": [
           {
             "hint": "Kind earl’s campaign",
-            "bullet": "Lord Shaftesbury’s 1842 Mines Act → Shocked MPs banned women, girls, and boys under ten from pits."
+            "bullet": "Shocked by child toil, Lord Shaftesbury, nicknamed the \"Poor Man’s Earl\", fought in Parliament."
           },
           {
             "hint": "Paid mill checkers",
-            "bullet": "1833 Factory Inspectors → Paid officials visited cotton mills to check child age and hour rules."
+            "bullet": "Bleak 1842 pit sketches shocked MPs."
           },
           {
             "hint": "Shorter work days",
-            "bullet": "The 1847 Ten Hours Act → Parliament limited factory shifts to a maximum of ten hours."
+            "bullet": "His 1842 Mines Act barred all girls, women, and boys under ten from coal mines."
           }
         ],
         "context": [
@@ -362,8 +362,8 @@
           }
         ],
         "watch_out": "Check the exact rule of the 1842 Mines Act. It banned all women, all girls, and boys under ten from working down mines.",
-        "prose_hash": "1d756c2ca5",
-        "prose_fp": "734524f2",
+        "prose_hash": "925fa0670b",
+        "prose_fp": "a9a3cedc",
         "question_hash": "a2b3b803e1"
       },
       {
@@ -371,15 +371,15 @@
         "passage": [
           {
             "hint": "Free charity schools",
-            "bullet": "Volunteer Ragged Schools → Kind teachers gave shoeless street children reading lessons, trades, and soup."
+            "bullet": "Scores of poor kids still slept cold under London arches and carts."
           },
           {
             "hint": "Boy on icy roof",
-            "bullet": "Ten-year-old orphan Jim Jarvis → He led Thomas Barnardo to eleven barefoot boys shivering on a roof."
+            "bullet": "Led by Lord Shaftesbury, free Ragged Schools opened doors."
           },
           {
             "hint": "Warm children’s homes",
-            "bullet": "Barnardo’s Homes from 1870 → Barnardo promised never to turn away a homeless or destitute child."
+            "bullet": "Kind helpers gave bare-foot youths reading classes, neat crafts, and hot soup!"
           }
         ],
         "context": [
@@ -407,8 +407,8 @@
           }
         ],
         "watch_out": "Make sure you mention Jim Jarvis by name. Seeing eleven barefoot boys shivering on a roof inspired Barnardo to open his homes.",
-        "prose_hash": "9e3c8faf03",
-        "prose_fp": "542f3b87",
+        "prose_hash": "1aa8acbcce",
+        "prose_fp": "f7107667",
         "question_hash": "2473fe405f"
       }
     ],
@@ -418,15 +418,15 @@
         "passage": [
           {
             "hint": "Building Board Schools",
-            "bullet": "William Forster’s 1870 Education Act → Local boards built red-brick Board Schools for poor children."
+            "bullet": "Back in 1837, half of poor kids never saw a school room."
           },
           {
             "hint": "School by law",
-            "bullet": "The 1880 school law → Attending school became compulsory for every child aged five to ten."
+            "bullet": "Change grew when William Forster led the 1870 Education Act into law."
           },
           {
             "hint": "Free schools in 1891",
-            "bullet": "Ending weekly penny fees in 1891 → MPs scrapped school pence so primary school became free."
+            "bullet": "School boards built red-brick Board Schools with high panes so kids could not gaze out."
           }
         ],
         "context": [
@@ -454,8 +454,8 @@
           }
         ],
         "watch_out": "Do not muddle the three dates. 1870 built Board Schools, 1880 made school compulsory, and 1891 ended weekly penny fees.",
-        "prose_hash": "02c6bea683",
-        "prose_fp": "318cd142",
+        "prose_hash": "5142e40d6a",
+        "prose_fp": "14bb572c",
         "question_hash": "742a3b78c0"
       },
       {
@@ -463,15 +463,15 @@
         "passage": [
           {
             "hint": "Chanting the Three Rs",
-            "bullet": "Reading, Writing, and Arithmetic → Up to sixty pupils chanted times tables in straight bolted rows."
+            "bullet": "Sixty quiet kids sat upright in tight wood rows under tall glass, chanting times tables together."
           },
           {
             "hint": "Reusable stone slates",
-            "bullet": "Grey Welsh slates → Clean paper cost too much, so young beginners scratched sums on slates."
+            "bullet": "Each dawn drilled the Three Rs: Reading, Writing, and Sums."
           },
           {
             "hint": "Desk pots of ink",
-            "bullet": "White inkwells and copperplate → Older pupils dipped steel nibs to practise neat looping handwriting."
+            "bullet": "Classes also drew coal, wheat, or shells carefully."
           }
         ],
         "context": [
@@ -499,8 +499,8 @@
           }
         ],
         "watch_out": "Remember why slates came first. Paper was expensive, whereas grey Welsh slates could be wiped clean and used again every day.",
-        "prose_hash": "e4ff9d7581",
-        "prose_fp": "0f72491d",
+        "prose_hash": "0b442fb05c",
+        "prose_fp": "569fdded",
         "question_hash": "e6cf5b1105"
       },
       {
@@ -508,15 +508,15 @@
         "passage": [
           {
             "hint": "Strict school punishments",
-            "bullet": "Bamboo cane and Dunce’s Cap → Teachers hit talking pupils’ hands and shamed slow learners on stools."
+            "bullet": "Strict heads kept huge classes in dead silence!"
           },
           {
             "hint": "Different afternoon lessons",
-            "bullet": "Woodwork for boys, sewing for girls → Boys and girls entered separate doors for different lessons."
+            "bullet": "Talking out or dropping dark ink earned sharp cuts from a bamboo cane on the palm."
           },
           {
             "hint": "Yard drill and games",
-            "bullet": "Military drill and iron hoops → At breaktime, children exercised and bowled iron hoops or skipped."
+            "bullet": "Slow kids sat high on stools in a tall paper Dunce’s Cap."
           }
         ],
         "context": [
@@ -544,8 +544,8 @@
           }
         ],
         "watch_out": "Answer both parts of the question. Include the strict punishments like the cane AND the different lessons for boys and girls.",
-        "prose_hash": "4c3047428b",
-        "prose_fp": "eadf1292",
+        "prose_hash": "b06f1d5f9a",
+        "prose_fp": "9e78ac29",
         "question_hash": "cb17294e59"
       }
     ],
@@ -555,15 +555,15 @@
         "passage": [
           {
             "hint": "Giant glass palace",
-            "bullet": "Sir Joseph Paxton’s Crystal Palace → He built it from iron girders and 300,000 panes of glass."
+            "bullet": "On 1 May 1851, Queen Victoria and Prince Albert opened the Great Exhibition inside Hyde Park."
           },
           {
             "hint": "100,000 world exhibits",
-            "bullet": "The 1851 Great Exhibition → Six million visitors came to see 100,000 inventions and treasures."
+            "bullet": "It hailed Britain as Workshop of the World."
           },
           {
             "hint": "New London museums",
-            "bullet": "Profits from cheap tickets → Money raised funded the Science, Natural History, and V and A museums."
+            "bullet": "Builder Sir Joseph Paxton raised the Crystal Palace of iron beams and glass panes."
           }
         ],
         "context": [
@@ -591,8 +591,8 @@
           }
         ],
         "watch_out": "Mention both the amazing glass building and the 100,000 exhibits inside. Cheap railway tickets helped ordinary families travel to London.",
-        "prose_hash": "1e8a53f1e4",
-        "prose_fp": "4e56010d",
+        "prose_hash": "a797743b1c",
+        "prose_fp": "2aa52609",
         "question_hash": "b11d6cb9b7"
       },
       {
@@ -600,15 +600,15 @@
         "passage": [
           {
             "hint": "Fast wire messages",
-            "bullet": "Electric telegraph and Bell’s 1876 telephone → People sent coded signals and spoken voices along wires."
+            "bullet": "Britain dug vast coal stocks to cast iron, ships, trains, and cloth."
           },
           {
             "hint": "First glowing lightbulb",
-            "bullet": "Joseph Swan’s 1878 lightbulb → The Newcastle chemist showed how electricity could light dark rooms."
+            "bullet": "Thinkers built the electric telegraph to zip wire pulses fast across land."
           },
           {
             "hint": "Water-powered lit house",
-            "bullet": "Cragside in Northumberland → Flowing water made Cragside the first home lit by hydro-electricity."
+            "bullet": "In 1876, Scot Alexander Graham Bell brought out the speaking phone."
           }
         ],
         "context": [
@@ -636,8 +636,8 @@
           }
         ],
         "watch_out": "Include both wires and bulbs in your answer. Telegraphs and telephones carried messages, while Swan’s electric bulbs lit homes like Cragside.",
-        "prose_hash": "a96683f4f5",
-        "prose_fp": "8926973a",
+        "prose_hash": "ba64ffd596",
+        "prose_fp": "b6ca4fad",
         "question_hash": "7a0ae375b4"
       },
       {
@@ -645,15 +645,15 @@
         "passage": [
           {
             "hint": "First computer steps",
-            "bullet": "Ada Lovelace’s 1843 algorithm → She wrote step-by-step instructions for Charles Babbage’s Analytical Engine."
+            "bullet": "Wise women led bold trails in code and war care too."
           },
           {
             "hint": "More than sums",
-            "bullet": "Symbols and music → Lovelace saw future machines could handle symbols and music, not just numbers."
+            "bullet": "In 1843, Ada Lovelace read Charles Babbage’s Analytical Engine and wrote Earth’s first computer algorithm."
           },
           {
             "hint": "Brave Crimean nurse",
-            "bullet": "Mary Seacole’s 1855 British Hotel → Born in Jamaica, she served hot food and remedies under fire."
+            "bullet": "She saw brass gears could write songs and shapes, not just sums."
           }
         ],
         "context": [
@@ -681,8 +681,8 @@
           }
         ],
         "watch_out": "Keep your main focus on Babbage’s machine and Ada Lovelace’s 1843 algorithm. Explain that an algorithm is a step-by-step list of instructions.",
-        "prose_hash": "5473a7f744",
-        "prose_fp": "a7e645e5",
+        "prose_hash": "97616a62e8",
+        "prose_fp": "26c7855f",
         "question_hash": "0218596f19"
       }
     ],
@@ -692,15 +692,15 @@
         "passage": [
           {
             "hint": "Large rich villas",
-            "bullet": "Wealthy brick villas → Rich families had indoor baths and wall bells to call servants below stairs."
+            "bullet": "Even in the 1890s, wealth split town homes cleanly in two."
           },
           {
             "hint": "Cramped poor houses",
-            "bullet": "Back-to-back terraces → Poor families lived in tiny homes with no gardens and Friday tin baths."
+            "bullet": "Rich folk dwelt in brick villas with indoor baths and brass bells to call maids working \"below stairs\"."
           },
           {
             "hint": "Shared outdoor tap",
-            "bullet": "Courtyard standpipe and privies → Poor neighbours queued outside for cold water and shared brick toilets."
+            "bullet": "Meanwhile, poor kin stayed in tight back-to-back houses with no yard."
           }
         ],
         "context": [
@@ -728,8 +728,8 @@
           }
         ],
         "watch_out": "Make a clear comparison using words like whereas or in contrast. Pair one rich villa feature against one back-to-back house feature.",
-        "prose_hash": "af6c6c355e",
-        "prose_fp": "b61a4ac6",
+        "prose_hash": "3b1ee4713f",
+        "prose_fp": "54c0b7db",
         "question_hash": "4d567d94b1"
       },
       {
@@ -737,15 +737,15 @@
         "passage": [
           {
             "hint": "Four paid days",
-            "bullet": "The 1871 Bank Holidays Act → Working families won four paid days off work every year."
+            "bullet": "Shorter mill hours and the 1871 Bank Holidays Act gave workers four paid days off yearly!"
           },
           {
             "hint": "Seaside day trips",
-            "bullet": "Cheap excursion trains → Crowds rode to Blackpool, Brighton, and Margate for piers and donkey rides."
+            "bullet": "Cheap day trains packed Blackpool, Brighton, and Margate piers."
           },
           {
             "hint": "Football and bikes",
-            "bullet": "1871 FA Cup and 1885 safety bicycle → Workers watched Saturday football and cycled safely on country lanes."
+            "bullet": "Families cheered donkey rides, puppet booths, and wood bathing carts."
           }
         ],
         "context": [
@@ -773,8 +773,8 @@
           }
         ],
         "watch_out": "Link the 1871 Bank Holidays Act to cheap trains. Without both paid days off AND steam trains, seaside day trips were impossible.",
-        "prose_hash": "44d63fde0b",
-        "prose_fp": "925da439",
+        "prose_hash": "db65ec449e",
+        "prose_fp": "74e57b43",
         "question_hash": "4c882f3323"
       },
       {
@@ -782,15 +782,15 @@
         "passage": [
           {
             "hint": "Sixty years queen",
-            "bullet": "1897 Diamond Jubilee → Crowds at St Paul’s celebrated sixty years of Victoria and the British Empire."
+            "bullet": "In June 1897, packed streets outside St Paul’s cheered Queen Victoria’s sixty-year Diamond Jubilee."
           },
           {
             "hint": "End of an era",
-            "bullet": "22 January 1901 at Osborne House → Victoria died on the Isle of Wight after sixty-three years."
+            "bullet": "Her vast British Empire held near a quarter of all folk on Earth."
           },
           {
             "hint": "A changed nation",
-            "bullet": "Doubled population and free schools → Most Britons had never known any other monarch in their lives."
+            "bullet": "On 22 January 1901, Victoria died on the Isle of Wight after her 63-year reign."
           }
         ],
         "context": [
@@ -818,8 +818,8 @@
           }
         ],
         "watch_out": "Show both pride and remaining problems. People mourned a queen who reigned for 63 years, yet poverty and crowded homes still existed.",
-        "prose_hash": "712440bc58",
-        "prose_fp": "7519c233",
+        "prose_hash": "3eb00998a1",
+        "prose_fp": "9529dfec",
         "question_hash": "825ca734d2"
       }
     ]

@@ -183,11 +183,11 @@ function buildH8TextbookHtml() {
     const pStart = idx * 2 + 4;
     return `
       <div class="aw-cov-enq-card" style="background: rgba(255,255,255,0.96); color: #0f172a; border-radius: 3px; border-left: 3px solid #991b1b; padding: 3.5px 6px;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 4px;">
-          <span class="aw-cov-enq-title" style="font-family: var(--font-sans); font-size: 6.4pt; font-weight: 800; color: #0f172a;">${ed.ktCode}: ${esc(ed.shortTitle)}</span>
-          <span style="font-family: var(--font-sans); font-size: 5.5pt; font-weight: 700; color: #7f1d1d; white-space: nowrap;">pp. ${pStart}–${pStart + 1}</span>
+        <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 4px; min-width: 0;">
+          <span class="aw-cov-enq-title" style="font-family: var(--font-sans); font-size: 7.6pt; font-weight: 800; color: #0f172a; min-width: 0; white-space: normal;">${ed.ktCode}: ${esc(ed.shortTitle)}</span>
+          <span style="font-family: var(--font-sans); font-size: 7.5pt; font-weight: 700; color: #7f1d1d; white-space: nowrap; flex-shrink: 0;">pp. ${pStart}–${pStart + 1}</span>
         </div>
-        <div class="aw-cov-enq-q" style="font-family: var(--font-body); font-style: italic; font-size: 5.8pt; color: #334155; line-height: 1.18; margin-top: 1px;">${esc(ed.enquiryQuestion)}</div>
+        <div class="aw-cov-enq-q" style="font-family: var(--font-body); font-style: italic; font-size: 7.5pt; color: #334155; line-height: 1.14; margin-top: 1px;">${esc(ed.enquiryQuestion)}</div>
       </div>`;
   }).join('');
 
@@ -307,6 +307,32 @@ function buildH8TextbookHtml() {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   ${styleBlock}
+  <style>
+    .masthead-title { font-size: 7.6pt !important; letter-spacing: 0.03em !important; }
+    .masthead-badge { font-size: 7.5pt !important; letter-spacing: 0.02em !important; padding: 1.5px 5px !important; }
+    .cover-title-group { margin-top: 0.8mm !important; margin-bottom: 1.0mm !important; }
+    .cover-title-group h1 { font-size: 24pt !important; margin: 1px 0 !important; }
+    .cover-title-group p { font-size: 8.2pt !important; margin-top: 1px !important; }
+    .cover-spec-pill { font-size: 7.6pt !important; padding: 1.5px 7px !important; }
+    .cover-hero-caption { font-size: 7.5pt !important; line-height: 1.15 !important; padding: 3px 6px !important; }
+    .cover-synopsis-card { padding: 6px 8px !important; }
+    .cover-synopsis-badge, .cover-synopsis-tag { font-size: 7.5pt !important; }
+    .cover-synopsis-body p { font-size: 8.3pt !important; line-height: 1.32 !important; margin-bottom: 3px !important; }
+    .cover-footer-meta { font-size: 7.5pt !important; gap: 6px !important; flex-wrap: nowrap !important; }
+    .cover-footer-meta span { white-space: nowrap; }
+    .quiz-top-masthead { padding: 5px 10px !important; margin-bottom: 4px !important; }
+    .qtm-title-group h2 { font-size: 11.5pt !important; }
+    .qtm-title-group p { font-size: 7.6pt !important; }
+    .qtm-badge { font-size: 7.5pt !important; }
+    .quiz-instructions-banner { font-size: 7.5pt !important; line-height: 1.18 !important; padding: 3px 6px !important; margin-bottom: 4px !important; }
+    .quiz-grid { gap: 4px 6px !important; }
+    .quiz-card { padding: 4px 6px !important; }
+    .quiz-card-head { margin-bottom: 2px !important; padding-bottom: 1.5px !important; }
+    .quiz-card-title { font-size: 7.7pt !important; }
+    .quiz-card-range { font-size: 7.5pt !important; }
+    .quiz-card-list { gap: 1px !important; }
+    .quiz-q-item { font-size: 7.5pt !important; line-height: 1.12 !important; }
+  </style>
 </head>
 <body>
   <div class="a4-page front-cover" id="page-1" data-page="1">
@@ -321,7 +347,7 @@ function buildH8TextbookHtml() {
     </div>
     <div style="display: grid; grid-template-columns: 82mm 1fr; gap: 10px; align-items: stretch; margin-bottom: 2.5mm;">
       <div class="cover-hero-artwork-frame" style="margin-bottom: 0;">
-        <div class="cover-hero-img-box" style="height: 76mm; background: #0c0a09;">
+        <div class="cover-hero-img-box" style="height: 55mm; background: #0c0a09;">
           <img src="${coverImgData}" alt="Royal Collection Tudor painting of The Field of the Cloth of Gold (June 1520) showing Henry VIII’s mounted retinue and temporary palace outside Calais" style="object-fit: contain; width: 100%; height: 100%;">
         </div>
         <div class="cover-hero-caption">
@@ -348,8 +374,8 @@ function buildH8TextbookHtml() {
     </div>
     <footer class="cover-footer-meta">
       <span>Page 1 &bull; Master Cover</span>
-      <span>The History Revision Hub &bull; Independent Publication (Not Endorsed by Pearson)</span>
-      <span>Course Specification Directory &bull; Inside Front Cover (p. 2)</span>
+      <span>The History Revision Hub &bull; Independent Publication</span>
+      <span>Specification Directory &bull; Inside Cover (p. 2)</span>
     </footer>
   </div>
 
@@ -413,6 +439,33 @@ function buildH8TextbookHtml() {
     </footer>
   </div>
   ${scriptBlock}
+  <script>
+    function autoFitCoverEnquiries() {
+      const page = document.querySelector('#page-1');
+      const grid = document.querySelector('#cover-enquiries-grid');
+      const footer = page ? page.querySelector('.cover-footer-meta') : null;
+      if (!page || !grid || !footer) return;
+      const cards = Array.from(grid.querySelectorAll('.aw-cov-enq-card'));
+      const titles = Array.from(grid.querySelectorAll('.aw-cov-enq-title'));
+      const qs = Array.from(grid.querySelectorAll('.aw-cov-enq-q'));
+      let fs = 7.7;
+      let pad = 2.8;
+      let gap = 3.2;
+      const apply = (f, p, g) => {
+        grid.style.gap = g.toFixed(1) + 'px 6px';
+        cards.forEach(c => { c.style.padding = p.toFixed(1) + 'px 6px'; });
+        titles.forEach(t => { t.style.fontSize = Math.max(7.5, f).toFixed(2) + 'pt'; });
+        qs.forEach(q => { q.style.fontSize = Math.max(7.5, f - 0.15).toFixed(2) + 'pt'; q.style.lineHeight = '1.12'; });
+      };
+      apply(fs, pad, gap);
+      while ((page.scrollHeight > page.clientHeight || grid.getBoundingClientRect().bottom > footer.getBoundingClientRect().top - 5) && pad > 1.5) {
+        pad = Math.max(1.5, pad - 0.15);
+        gap = Math.max(2.0, gap - 0.2);
+        apply(fs, pad, gap);
+      }
+    }
+    function autoFitCoverBlurb() {}
+  </script>
 </body>
 </html>`;
 }

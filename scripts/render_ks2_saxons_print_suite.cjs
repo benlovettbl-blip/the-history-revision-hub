@@ -670,7 +670,7 @@ function buildMasterWorkbookHtml(unitData) {
         <div class="scaffold-bar">Write your best paragraph bringing together clues from <strong>Sutton Hoo</strong>, <strong>Lindisfarne (AD 793)</strong>, <strong>King Alfred &amp; the Danelaw</strong>, <strong>Jorvik traders</strong>, <strong>Aethelflaed &amp; Athelstan</strong>, and <strong>1066</strong>!</div>
       </div>
       <div>
-        ${renderLines(8)}
+        ${Array.from({ length: 8 }, () => '<div class="ruled-line"></div>').join('\n        ')}
       </div>
     </div>
 

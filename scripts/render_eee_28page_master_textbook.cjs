@@ -1105,20 +1105,20 @@ function buildTextbookHtml(unitData) {
       font-family: var(--font-sans);
     }
     .masthead-title {
-      font-size: 7.2pt;
+      font-size: 7.6pt;
       font-weight: 800;
-      letter-spacing: 0.10em;
+      letter-spacing: 0.08em;
       color: #ffffff;
       text-transform: uppercase;
     }
     .masthead-badge {
       background: rgba(255, 255, 255, 0.15);
       color: #ffffff;
-      font-size: 6.2pt;
+      font-size: 7.5pt;
       font-weight: 700;
       padding: 1.5px 6px;
       border-radius: 2px;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.04em;
       text-transform: uppercase;
     }
     .cover-title-group {
@@ -1131,9 +1131,9 @@ function buildTextbookHtml(unitData) {
       background: rgba(255, 255, 255, 0.15);
       color: #e2e8f0;
       font-family: var(--font-sans);
-      font-size: 6.6pt;
+      font-size: 7.6pt;
       font-weight: 700;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.06em;
       padding: 1.5px 8px;
       border-radius: 12px;
       margin-bottom: 2px;
@@ -1179,10 +1179,10 @@ function buildTextbookHtml(unitData) {
     }
     .cover-hero-caption {
       font-family: var(--font-sans);
-      font-size: 6.0pt;
+      font-size: 7.5pt;
       color: #94a3b8;
       background: #0b1329;
-      padding: 3px 8px;
+      padding: 2.5px 8px;
       text-align: center;
       border-top: 1px solid rgba(255, 255, 255, 0.1);
       font-style: italic;
@@ -1193,34 +1193,34 @@ function buildTextbookHtml(unitData) {
       color: #1e293b;
       border-left: 4px solid var(--blue-accent);
       border-radius: 4px;
-      padding: 13px 16px;
+      padding: 10px 14px;
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 5px;
       box-shadow: 0 2px 8px rgba(0,0,0,0.25);
-      margin-bottom: 3.5mm;
+      margin-bottom: 3mm;
     }
     .cover-synopsis-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
       border-bottom: 1px solid #e2e8f0;
-      padding-bottom: 2.5px;
+      padding-bottom: 2px;
     }
     .cover-synopsis-badge {
       font-family: var(--font-sans);
-      font-size: 6.6pt;
+      font-size: 7.6pt;
       font-weight: 800;
       color: var(--navy-deep);
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.04em;
     }
     .cover-synopsis-tag {
       font-family: var(--font-sans);
-      font-size: 6.2pt;
+      font-size: 7.5pt;
       font-weight: 700;
       color: var(--crimson-accent);
-      letter-spacing: 0.04em;
+      letter-spacing: 0.03em;
     }
     .cover-synopsis-body p {
       font-family: var(--font-body);
@@ -1241,11 +1241,10 @@ function buildTextbookHtml(unitData) {
       background: rgba(255, 255, 255, 0.08);
       border: 1px solid rgba(255, 255, 255, 0.15);
       border-radius: 3px;
-      padding: 4.5px 14px;
+      padding: 4px 8px;
       font-family: var(--font-sans);
-      font-size: 6.2pt;
+      font-size: 7.5pt;
       color: #cbd5e1;
-      white-space: nowrap;
       margin-bottom: 2.5mm;
     }
     .ccs-item {
@@ -1270,11 +1269,10 @@ function buildTextbookHtml(unitData) {
       border-top: 1px solid rgba(255, 255, 255, 0.15);
       padding-top: 1.5mm;
       font-family: var(--font-sans);
-      font-size: 5.4pt;
+      font-size: 6.5pt;
       color: #94a3b8;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
-      white-space: nowrap;
+      letter-spacing: 0.03em;
     }
 
     /* ----------------------------------------------------
@@ -1802,13 +1800,13 @@ function buildTextbookHtml(unitData) {
        PAGE 28: MASTER RETRIEVAL QUIZ STYLING
     ---------------------------------------------------- */
     .quiz-page {
-      padding: 9mm 13mm 8mm 13mm;
+      padding: 6mm 11mm 5mm 11mm;
     }
 
     .quiz-header {
       border-bottom: 2px solid #0f172a;
-      padding-bottom: 3px;
-      margin-bottom: 4px;
+      padding-bottom: 2px;
+      margin-bottom: 3px;
     }
 
     .quiz-title-row {
@@ -1829,7 +1827,7 @@ function buildTextbookHtml(unitData) {
     .quiz-badge {
       background: #0f172a;
       color: #ffffff;
-      font-size: 6.4pt;
+      font-size: 7.5pt;
       font-weight: 700;
       padding: 1px 6px;
       border-radius: 2px;
@@ -1839,12 +1837,12 @@ function buildTextbookHtml(unitData) {
     .quiz-instructions {
       background: #f8fafc;
       border-left: 2.5px solid #0f172a;
-      padding: 3px 6px;
-      font-size: 6.2pt;
-      line-height: 1.25;
+      padding: 2px 5px;
+      font-size: 7.5pt;
+      line-height: 1.15;
       color: #475569;
       border-radius: 0 2px 2px 0;
-      margin-bottom: 5px;
+      margin-bottom: 3px;
     }
 
     .quiz-grid {
@@ -1852,14 +1850,14 @@ function buildTextbookHtml(unitData) {
       display: grid;
       grid-template-columns: 1fr 1fr;
       grid-template-rows: repeat(3, 1fr);
-      gap: 6px 12px;
+      gap: 4px 10px;
       overflow: hidden;
     }
 
     .quiz-card {
       border: 1px solid #cbd5e1;
       border-radius: 3px;
-      padding: 4px 7px;
+      padding: 3px 6px;
       background: #ffffff;
       display: flex;
       flex-direction: column;
@@ -1869,8 +1867,8 @@ function buildTextbookHtml(unitData) {
 
     .quiz-card-header {
       border-bottom: 1px solid #e2e8f0;
-      padding-bottom: 2px;
-      margin-bottom: 3px;
+      padding-bottom: 1.5px;
+      margin-bottom: 2px;
     }
 
     .quiz-card-meta {
@@ -1881,26 +1879,26 @@ function buildTextbookHtml(unitData) {
     }
 
     .quiz-card-badge {
-      font-size: 5.6pt;
+      font-size: 7.5pt;
       font-weight: 800;
       color: #ffffff;
       background: #0f172a;
-      padding: 1px 4px;
+      padding: 0.5px 4px;
       border-radius: 2px;
       letter-spacing: 0.03em;
     }
 
     .quiz-card-ref {
-      font-size: 5.8pt;
+      font-size: 7.5pt;
       font-weight: 600;
       color: #64748b;
     }
 
     .quiz-card-title {
-      font-size: 7.2pt;
+      font-size: 7.8pt;
       font-weight: 700;
       color: #0f172a;
-      line-height: 1.15;
+      line-height: 1.12;
     }
 
     .quiz-q-list {
@@ -1915,8 +1913,8 @@ function buildTextbookHtml(unitData) {
       display: flex;
       align-items: baseline;
       gap: 3px;
-      font-size: 6.2pt;
-      line-height: 1.20;
+      font-size: 7.5pt;
+      line-height: 1.13;
       color: #1e293b;
     }
 
@@ -1974,17 +1972,17 @@ function buildTextbookHtml(unitData) {
     </div>
 
     <div class="cover-curriculum-strip">
-      <div class="ccs-item"><span class="ccs-code">KT 1</span><span class="ccs-text">Queen, Government &amp; Religion (1558–69)</span></div>
+      <div class="ccs-item"><span class="ccs-code">KT1</span><span class="ccs-text">Queen, Gov &amp; Religion (1558–69)</span></div>
       <div class="ccs-divider">&bull;</div>
-      <div class="ccs-item"><span class="ccs-code">KT 2</span><span class="ccs-text">Challenges Home &amp; Abroad (1569–88)</span></div>
+      <div class="ccs-item"><span class="ccs-code">KT2</span><span class="ccs-text">Challenges Home &amp; Abroad (1569–88)</span></div>
       <div class="ccs-divider">&bull;</div>
-      <div class="ccs-item"><span class="ccs-code">KT 3</span><span class="ccs-text">Elizabethan Society &amp; Exploration (1558–88)</span></div>
+      <div class="ccs-item"><span class="ccs-code">KT3</span><span class="ccs-text">Society &amp; Exploration (1558–88)</span></div>
     </div>
 
     <footer class="cover-footer-meta">
       <span>Page 1 &bull; Master Cover</span>
       <span>The History Revision Hub &bull; GCSE Master Textbook Standard</span>
-      <span>Course Specification &amp; Disciplinary Directory &bull; Inside Front Cover (p. 2)</span>
+      <span>Directory: Inside Cover (p. 2)</span>
     </footer>
   </div>
 
