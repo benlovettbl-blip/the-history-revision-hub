@@ -67,7 +67,10 @@ export function resolvePdfUrl(path) {
       : trimmed;
 
   if (import.meta.env.PROD && normalized.startsWith('/pdfs/')) {
-    return `${AUDIO_CDN_ORIGIN}${normalized}`;
+    const ver = typeof __HRH_PDF_VER__ !== 'undefined' && __HRH_PDF_VER__ ? __HRH_PDF_VER__ : '';
+    const sep = normalized.includes('?') ? '&' : '?';
+    const suffix = ver && !/[?&]v=/.test(normalized) ? `${sep}v=${ver}` : '';
+    return `${AUDIO_CDN_ORIGIN}${normalized}${suffix}`;
   }
   return normalized;
 }

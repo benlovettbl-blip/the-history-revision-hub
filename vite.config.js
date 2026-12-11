@@ -1448,6 +1448,9 @@ function localVivaTokenPlugin() {
 
 export default defineConfig({
   root: '.',
+  define: {
+    __HRH_PDF_VER__: JSON.stringify(Date.now().toString(36)),
+  },
   plugins: [
     syncPublicStylePlugin(),
     selectivePublicCopyPlugin(),

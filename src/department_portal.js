@@ -15,6 +15,7 @@ import { DISCIPLINARY_STRANDS, YEAR_GROUPS_PROGRESSION } from './disciplinary_sk
 import { PEDAGOGY_RESEARCH_BANK } from './pedagogy_data.js';
 import { SCHEMES_OF_WORK_DATA } from './scheme_of_work_data.js';
 import { isVerifiedPdf } from './verified_pdf_manifest.js';
+import { resolvePdfUrl } from './engine/assets.js';
 import { UNIT_RESOURCES_CATALOG, isStaffModeActive } from './data/unit_resources_catalog.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
 import { renderSequenceView } from './curriculum_map.js';
@@ -1734,14 +1735,14 @@ function renderCurriculumTab(container) {
           </div>
 
           <div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-end;">
-            <a href="${isVerifiedPdf(currentUnit.textbookPdf) ? currentUnit.textbookPdf : `/units/${currentUnit.uid}/textbook.html`}" target="_blank" style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; background: #ffffff; border: 1.5px solid #1e3a8a; color: #1e3a8a; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; transition: background 0.15s ease;">
+            <a href="${isVerifiedPdf(currentUnit.textbookPdf) ? resolvePdfUrl(currentUnit.textbookPdf) : `/units/${currentUnit.uid}/textbook.html`}" target="_blank" style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; background: #ffffff; border: 1.5px solid #1e3a8a; color: #1e3a8a; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; transition: background 0.15s ease;">
               <i class="fa-solid fa-book-open"></i> ${isVerifiedPdf(currentUnit.textbookPdf) ? 'Master Textbook (PDF)' : 'Master Textbook'}
             </a>
-            <a href="${isVerifiedPdf(currentUnit.workbookPdf) ? currentUnit.workbookPdf : `/units/${currentUnit.uid}/pupil_workbook.html`}" target="_blank" style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; background: #1e3a8a; color: #ffffff; border: 1.5px solid #1e3a8a; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; box-shadow: 0 2px 6px rgba(30,58,138,0.2);">
+            <a href="${isVerifiedPdf(currentUnit.workbookPdf) ? resolvePdfUrl(currentUnit.workbookPdf) : `/units/${currentUnit.uid}/pupil_workbook.html`}" target="_blank" style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; background: #1e3a8a; color: #ffffff; border: 1.5px solid #1e3a8a; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; box-shadow: 0 2px 6px rgba(30,58,138,0.2);">
               <i class="fa-solid fa-file-pen"></i> ${isVerifiedPdf(currentUnit.workbookPdf) ? 'Pupil Workbook (PDF)' : 'Pupil Workbook'}
             </a>
             ${currentUnit.combinedPdf ? `
-            <a href="${isVerifiedPdf(currentUnit.combinedPdf) ? currentUnit.combinedPdf : `/units/${currentUnit.uid}/pupil_workbook.html`}" target="_blank" style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; background: #4f46e5; color: #ffffff; border: 1.5px solid #4f46e5; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; box-shadow: 0 2px 6px rgba(79,70,229,0.25);" title="Download 24-Page Combined Master Scholar Workbook">
+            <a href="${isVerifiedPdf(currentUnit.combinedPdf) ? resolvePdfUrl(currentUnit.combinedPdf) : `/units/${currentUnit.uid}/pupil_workbook.html`}" target="_blank" style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; background: #4f46e5; color: #ffffff; border: 1.5px solid #4f46e5; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; box-shadow: 0 2px 6px rgba(79,70,229,0.25);" title="Download 24-Page Combined Master Scholar Workbook">
               <i class="fa-solid fa-layer-group"></i> Combined Workbook (24p)
             </a>` : ''}
             <button type="button" onclick="window.switchPortalTab('sequence')" style="display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; background: #eff6ff; color: #1e40af; border: 1.5px solid #bfdbfe; border-radius: 6px; font-size: 0.78rem; font-weight: 700; cursor: pointer; transition: background 0.15s ease;">
