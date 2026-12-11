@@ -732,6 +732,92 @@
           "text": "At the bottom, Schlieffen’s timetable forced Germany against Russia, France, and Belgium between 1 and 4 August — pulling Britain into continental war."
         }
       ]
+    },
+    {
+      "id": "gw1_cf_versailles_1871",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "gw1_cf_versailles_1871"
+      ],
+      "matchImageSubstrings": [
+        "werner_versailles_1871_highres"
+      ],
+      "title": "The Proclamation at Versailles (18 January 1871)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE A • ANTON VON WERNER, 1871",
+      "image": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
+      "credit": "Anton von Werner, Proclamation of the German Empire at Versailles (1885 version) • Bismarck Museum, Friedrichsruh (Public Domain)",
+      "styleSuffix": "speaking with vivid documentary gravitas suitable for Year 9 learners",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bismarck in White",
+          "scale": 2.0,
+          "originX": 58,
+          "originY": 58,
+          "text": "Look dead centre beneath the golden chandelier: Otto von Bismarck stands in his gleaming white cuirassier uniform, holding the proclamation that united thirty-nine German states."
+        },
+        {
+          "id": "b2",
+          "label": "2. Kaiser on French Marble",
+          "scale": 1.9,
+          "originX": 28,
+          "originY": 42,
+          "text": "Up on the red-carpeted steps on the left, Prussia’s King Wilhelm I is hailed as German Emperor inside Louis XIV’s royal Hall of Mirrors—an unforgettable humiliation for defeated France."
+        },
+        {
+          "id": "b3",
+          "label": "3. Raised Swords & Helmets",
+          "scale": 1.9,
+          "originX": 84,
+          "originY": 52,
+          "text": "Across the right, Prussian generals thrust swords and spiked helmets skyward—celebrating a superpower created through blood and iron that upset Europe’s balance of power."
+        }
+      ]
+    },
+    {
+      "id": "gw1_cf_tache_noire_1887",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "gw1_cf_tache_noire_1887"
+      ],
+      "matchImageSubstrings": [
+        "la_tache_noire_1887"
+      ],
+      "title": "La Tache Noire — Teaching Revanche in France (1887)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE B • ALBERT BETTANNIER, 1887",
+      "image": "/units/great_war/assets/la_tache_noire_1887.jpg",
+      "credit": "Albert Bettannier, La Tache Noire (1887) • Musée de la Cour d’Or, Metz Métropole (Public Domain)",
+      "styleSuffix": "speaking with quiet narrative precision, unpacking hidden visual details",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Blackened Border",
+          "scale": 2.0,
+          "originX": 18,
+          "originY": 36,
+          "text": "Follow the schoolmaster’s wooden cane onto the tall classroom map of France: the lost border provinces of Alsace and Lorraine, seized by Germany in 1871, are shaded pitch black like mourning crepe."
+        },
+        {
+          "id": "b2",
+          "label": "2. Boy in Cadet Uniform",
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 56,
+          "text": "Beside the teacher stands a French schoolboy dressed in a dark-blue military cadet uniform, while a classmate in white wears a red-ribboned merit badge on his chest."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rifles Behind the Desks",
+          "scale": 2.1,
+          "originX": 84,
+          "originY": 44,
+          "text": "Spot the wooden training rifles and military drum along the back wall. Sixteen years after Versailles, French schools were raising a generation to win back Alsace-Lorraine."
+        }
+      ]
     }
   ]
 }

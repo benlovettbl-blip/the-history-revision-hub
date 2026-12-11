@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-11T08:06:36.126Z",
+  "updatedAt": "2026-12-11T14:48:22.454Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -14739,11 +14739,11 @@
       "uploadedAt": "2026-11-30T09:23:44.867Z"
     },
     "audio/lessons/post_war_britain/timings.json": {
-      "sha256": "cd5df36b13bd9105f18194e482996ed9eddfe758d2f597fdd99e52fe2d631faf",
-      "md5": "86be63fd7384b3b763364d11a6dd1cdd",
-      "bytes": 9429,
-      "mtimeMs": 1796556643772,
-      "uploadedAt": "2026-11-30T09:23:44.871Z"
+      "sha256": "d58d14fbd5a1d9a62a0d0372c5a53a2f10c05bd4f96200b463e3cf7d00508a8e",
+      "md5": "3978eece783ca7e6251bd65c0f104857",
+      "bytes": 12041,
+      "mtimeMs": 1796999358491,
+      "uploadedAt": "2026-12-11T14:48:22.007Z"
     },
     "audio/lessons/post_war_britain/lesson_4_b4.mp3": {
       "sha256": "51c964558e86e9991b78a45bc90096e506373ed80cefe727b6b6bba14b076a21",
@@ -176248,6 +176248,153 @@
       "bytes": 118080,
       "mtimeMs": 1796976345794,
       "uploadedAt": "2026-12-11T08:06:36.126Z"
+    },
+    "audio/source_tours/gw1_cf_tache_noire_1887.mp3": {
+      "sha256": "e2658aa8ee3a0139d67f345ff97f69e9cbea0df0d8bef4edb10669a43f2c70a3",
+      "md5": "bb020941360e03e68fdbdb8eed519557",
+      "bytes": 400652,
+      "mtimeMs": 1796993808072,
+      "uploadedAt": "2026-12-11T13:06:30.950Z"
+    },
+    "audio/source_tours/gw1_cf_versailles_1871.mp3": {
+      "sha256": "7a71b4c32fb58d83a32f7a57088e40ddabd4888b4362a9052a5ca50e0ef4b918",
+      "md5": "3a4057911ce653dd59531c02624c8597",
+      "bytes": 401516,
+      "mtimeMs": 1796993795950,
+      "uploadedAt": "2026-12-11T13:06:30.963Z"
+    },
+    "audio/source_tours/cw_cf_berryman_aid_1947.mp3": {
+      "sha256": "9c6fa6a39f74251a905c72e2a413d1708290894e70e695949bc4f6d264675a3d",
+      "md5": "ff1514ae76cbf3e8c78e41b5bef218bc",
+      "bytes": 1028396,
+      "mtimeMs": 1796997372244,
+      "uploadedAt": "2026-12-11T14:06:46.012Z"
+    },
+    "audio/source_tours/cw_cf_stalin_poster_1946.mp3": {
+      "sha256": "0313a42c2ba09f855ee4c3cfe010062494358ecac8f1bf206db048a16a2f1793",
+      "md5": "4d5709116960fc424c9f2691e8e5c635",
+      "bytes": 1097900,
+      "mtimeMs": 1796997343308,
+      "uploadedAt": "2026-12-11T14:06:46.179Z"
+    },
+    "audio/sources/post_war_britain/lesson_6_sA.mp3": {
+      "sha256": "047eec46d9fa42063f29401af3b18edc79bf40f8cf30c274f3c0b28b27fb2d5f",
+      "md5": "ccdae953df537c0b236b98a029c811ea",
+      "bytes": 167616,
+      "mtimeMs": 1796999370557,
+      "uploadedAt": "2026-12-11T14:48:21.990Z"
+    },
+    "audio/lessons/post_war_britain/lesson_6_b1.mp3": {
+      "sha256": "e94b4a23ba02accd53dedfbcaec053334529bbafb3ac7b109c9a1c81afb53f1b",
+      "md5": "b0c7183664e30a0935559401caaa0423",
+      "bytes": 216144,
+      "mtimeMs": 1796999285932,
+      "uploadedAt": "2026-12-11T14:48:22.000Z"
+    },
+    "audio/lessons/post_war_britain/lesson_6_prologue.mp3": {
+      "sha256": "e41442a06a57c97b14caf2689920586cc32d68649f7115413535b0a316684062",
+      "md5": "1016d8f55db17d1c42cf78c042295d27",
+      "bytes": 146448,
+      "mtimeMs": 1796999269659,
+      "uploadedAt": "2026-12-11T14:48:22.009Z"
+    },
+    "audio/source_tours/pwb_cf_bristol_march_1963.mp3": {
+      "sha256": "10315e078127ebf7204f84541c40539ffecd1f8a7536e11d79d201d525b7c5d5",
+      "md5": "2db1eee7d5b7b31e19494b1e5456163e",
+      "bytes": 268992,
+      "mtimeMs": 1796999190300,
+      "uploadedAt": "2026-12-11T14:48:22.078Z"
+    },
+    "audio/lessons/post_war_britain/lesson_6_b3.mp3": {
+      "sha256": "0461188c5020de0cde268ef0324d1e9d05524200cb26650e129c71922b44976c",
+      "md5": "f3c54ea308d2350ab34e08afdf7aafa7",
+      "bytes": 233136,
+      "mtimeMs": 1796999317714,
+      "uploadedAt": "2026-12-11T14:48:22.082Z"
+    },
+    "audio/lessons/post_war_britain/lesson_6_b2.mp3": {
+      "sha256": "1a9e00fe6f903e3f8533dab790541804fd5a27058e3162807fd72d79481770dc",
+      "md5": "226b1a0eed2866b97851001c92785574",
+      "bytes": 242496,
+      "mtimeMs": 1796999297517,
+      "uploadedAt": "2026-12-11T14:48:22.088Z"
+    },
+    "audio/sources/post_war_britain/lesson_6_sC.mp3": {
+      "sha256": "03a0f1a722b99bfdd553edae34ade7f9815e1d9435cd360d2bb7dcf55d7ac259",
+      "md5": "4cbedf19a260fc400b90ccfc26a2760f",
+      "bytes": 88704,
+      "mtimeMs": 1796999383752,
+      "uploadedAt": "2026-12-11T14:48:22.123Z"
+    },
+    "audio/sources/post_war_britain/lesson_6_sB.mp3": {
+      "sha256": "5575714f047fae33f0b156d91ec90fc8e7beda5b288c9e46a7bb20e3b0d1e3ce",
+      "md5": "66e626defd8745542a430e3524b3d2f9",
+      "bytes": 113904,
+      "mtimeMs": 1796999375144,
+      "uploadedAt": "2026-12-11T14:48:22.124Z"
+    },
+    "audio/sources/post_war_britain/lesson_6_sE.mp3": {
+      "sha256": "738fb73df2b5add6020c5d57564e67720897d332b167c667d6ee7b74c31577d6",
+      "md5": "5569ba870632df9276762cd02198dc96",
+      "bytes": 143280,
+      "mtimeMs": 1796999400878,
+      "uploadedAt": "2026-12-11T14:48:22.195Z"
+    },
+    "audio/source_tours/pwb_l6_src_d.mp3": {
+      "sha256": "94cef7c89644b47924571fb8bbbc3de3b5b6a5bac22f6d74b7125e5e00526cc0",
+      "md5": "849253cb308276ff1f98b01157d2d1e2",
+      "bytes": 157536,
+      "mtimeMs": 1796999223110,
+      "uploadedAt": "2026-12-11T14:48:22.197Z"
+    },
+    "audio/source_tours/pwb_l6_banner.mp3": {
+      "sha256": "e8e15cfc41d2ce01c5f3b509cefd5aeab88b0118ff4c3bf7e1a05664d049076a",
+      "md5": "b6fcd2c96375178784c28fef100d5f6b",
+      "bytes": 166032,
+      "mtimeMs": 1796999198676,
+      "uploadedAt": "2026-12-11T14:48:22.207Z"
+    },
+    "audio/lessons/post_war_britain/lesson_6_b5.mp3": {
+      "sha256": "e1f0cb9f873532e9d3375154bd7f2b8bc58da30310aaedc34156aa9db55d4afe",
+      "md5": "4ce7761fa1d013b31b13d9f24cdffc88",
+      "bytes": 277344,
+      "mtimeMs": 1796999358482,
+      "uploadedAt": "2026-12-11T14:48:22.236Z"
+    },
+    "audio/sources/post_war_britain/lesson_6_sD.mp3": {
+      "sha256": "502eae4519499bdaf0795d18d2a19b08c30d6a0e52c88a955f7c83ea554c1147",
+      "md5": "738a5c6fe92ca6560d97fb5d96aedcbb",
+      "bytes": 202608,
+      "mtimeMs": 1796999391718,
+      "uploadedAt": "2026-12-11T14:48:22.242Z"
+    },
+    "audio/source_tours/pwb_cf_festival_britain_1951.mp3": {
+      "sha256": "0d52ea0be694dcbefe8aea96e3acef6f72eca0e61c6f70f9f52630386bb4541a",
+      "md5": "6f77e5b947b9f6fe0fca2b035f3dcbdd",
+      "bytes": 263088,
+      "mtimeMs": 1796999171867,
+      "uploadedAt": "2026-12-11T14:48:22.257Z"
+    },
+    "audio/lessons/post_war_britain/lesson_6_b4.mp3": {
+      "sha256": "5b88e9a6af53b046d9386b24e132dda6df1ea0ee65e66f11c3efd68052bd947c",
+      "md5": "aa980c1787c08c8898b5de3a37bb1c36",
+      "bytes": 258768,
+      "mtimeMs": 1796999329434,
+      "uploadedAt": "2026-12-11T14:48:22.265Z"
+    },
+    "audio/source_tours/pwb_l6_cameo.mp3": {
+      "sha256": "16db542bb596045959e27d8dd2f188302f38a5c58356d0a898dad51bbfd40c1a",
+      "md5": "0a28940276846f3e6aa42bccf7aaad87",
+      "bytes": 171216,
+      "mtimeMs": 1796999216614,
+      "uploadedAt": "2026-12-11T14:48:22.282Z"
+    },
+    "audio/reading/post_war_britain/r5.mp3": {
+      "sha256": "a34fa128d1b251ab66013484a559b463d5b3f48e18d5c6df259ee537b9823194",
+      "md5": "f419c8d75cd2b8cc0095c0da1c7fe13f",
+      "bytes": 697248,
+      "mtimeMs": 1796999256700,
+      "uploadedAt": "2026-12-11T14:48:22.453Z"
     }
   }
 }

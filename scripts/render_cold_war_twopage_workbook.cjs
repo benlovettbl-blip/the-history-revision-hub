@@ -1,35 +1,91 @@
 /**
- * History Revision Hub — Master Two-Page Spread Pupil Workbook Engine
+ * scripts/render_cold_war_twopage_workbook.cjs
  *
- * Target: The Cold War & Global Flashpoints (1945–1991)
- * Key Stage 3 / GCSE Bridging Publication
+ * GOLD-STANDARD 36-PAGE (9 A3 SHEETS) KS3 PUPIL WORKBOOK COMPILER (WBK-10)
+ * Unit: Year 9 — The Cold War & Global Flashpoints (1945–1991)
  *
- * Standards Enforced:
- *   - Mandatory 20-Page Saddle-Stitch Publication Architecture (5 folded A3 sheets, 0 blank pages, 0px overflow)
- *   - Page 1: Publisher-Grade Master Front Cover (Monumental title, pupil portfolio, archival plate, overview)
- *   - Pages 2–9: Enquiries 1 to 4 (Verso: 5-Stage Chronological Inquiry Spine; Recto: Disciplinary Writing)
- *   - Pages 10–11: Centrefold Living Timeline Spread (Milestones 1–10 across the physical staple line)
- *   - Pages 12–17: Enquiries 5 to 7 (Verso: 5-Stage Chronological Inquiry Spine; Recto: Disciplinary Writing)
- *   - Page 18: Disciplinary Writing Scaffolding & Master Model Answers (Questions 1–3)
- *   - Page 19: Grade 9 Evaluative Essay Exemplar & Archival Rights Provenance Guarantee
- *   - Page 20: Outside Back Cover with Assessment Ledger & 7 Vector QR Quizzing Hub
- *   - Strictly ZERO Do Now starter boxes inside the workbook
- *   - Strict School Anonymity & Institutional Neutrality Policy (The History Revision Hub)
+ * 36-Page Saddle-Stitch Architecture (Zero Blank Pages):
+ *  - Page 1 (Front Cover): Full-colour Dual-Perspective Archival Diptych pairing
+ *    Checkpoint Charlie Tank Standoff (Berlin, Oct 1961, PD) with Korean War Civilian Refugees
+ *    in Winter Snow (1951, PD) + Lora overview blurb + 7-Enquiry Directory + Auto-Fit Cover Typography.
+ *  - Pages 2–17 (Enquiries 1–4 × 4 Pages each) & Pages 20–31 (Enquiries 5–7 × 4 Pages each):
+ *      * Verso (P) + Recto (P+1): Shared All-5-at-Top Open Cornell Spread
+ *        (`render_ks3_cornell_spread.cjs` — pure #000000 monochrome, 35mm Cue | Borderless 8.5mm Lines;
+ *        Stage 1 Worked Shorthand on Enquiry 1 Page 2 Lines 1–3 ONLY) + Tier-3 Vocab Tick Strip.
+ *      * Verso (P+2): Lean Year 9 Deep Thinking Lab driven 1-to-1 from `data/cold_war.json` `workbook_recto`.
+ *      * Recto (P+3): Extended Writing Scaffold (.recto-task-stem + grounded word_bank
+ *        + Content-Neutral Connectives + 8.5mm borderless PEEL lines).
+ *  - Pages 18–19 (SHEET 9 PHYSICAL STAPLED CENTREFOLD):
+ *      * Contrasting Political Artworks & Guided Audio-Guide Gallery (1946 vs 1947):
+ *        Official Soviet Election Poster (1946, PD) vs Clifford Berryman Truman Doctrine Cartoon (1947, PD)
+ *        with Circle-3-Clues callouts, Audio Tour QR deep-links (?tour=...), and Look -> Listen -> Compare.
+ *  - Pages 32–33: Pure #000000 Photocopier-Safe End-of-Unit Mind-Map Synthesis Spine (1945–1991).
+ *  - Pages 34–35: Pure #000000 British Exercise-Book Synthesis & Revision Notes (26mm Margin).
+ *  - Page 36: Shared v3 KS3 Editorial Outside Back Cover (`render_ks3_editorial_back_cover.cjs` —
+ *    Home Read-Aloud Story Passport QRs + Vertically Aligned Target->Working Band Plumb Line +
+ *    Single Unit Checkpoint DIRT + Six Defining Anchor Dates + ?school/?logo/?grading/?atl Customizer).
  */
 
 const fs = require('fs');
 const path = require('path');
-const QRCode = require('qrcode');
 const puppeteer = require('puppeteer');
-const pdfParse = require('pdf-parse');
-const { renderKs2Ks3BackCover } = require('./components/render_ks2_ks3_back_cover.cjs');
-const { renderVersoLessonQr } = require('./components/render_verso_lesson_qr.cjs');
+const { loadCanonicalUnitLessons, applyCanonicalStageOverrides } = require('./components/canonical_stage_loader.cjs');
+const { generateQrSvg, getCoverAutoFitScript } = require('./components/render_standard_cover.cjs');
+const { renderKs3CentrefoldSpine, assertPdfPageCount } = require('./components/render_ks3_centrefold_spine.cjs');
+const { getKs3CornellSpreadCss, renderKs3CornellSpread } = require('./components/render_ks3_cornell_spread.cjs');
+const {
+  getKs3EditorialBackCoverCss,
+  getKs3BackCoverCustomizerScript,
+  renderKs3EditorialBackCover,
+} = require('./components/render_ks3_editorial_back_cover.cjs');
+const { sliceWorkbookLessons } = require('./lib/slice_workbook_lessons.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
+const UNIT_ID = 'cold_war';
+const TOTAL_PAGES = 36;
+const HUB_BASE = 'https://historyrevisionhub.co.uk';
+
+function getLessonBasePage(idx) {
+  // Enquiries 1–4 sit on pp. 2–17; Sheet 9 Centrefold sits on pp. 18–19; Enquiries 5–7 sit on pp. 20–31
+  return idx < 4 ? 2 + idx * 4 : 4 + idx * 4;
+}
+
+// Content-neutral analytical connectives (zero factual giveaways in print)
+const NEUTRAL_CONNECTIVES = {
+  causal_pie:
+    'The factor deserving my largest slice is... because... • This interacted with... meaning that... • Overall, the deepest driver of rivalry was...',
+  summit_shift_matrix:
+    'At first in February 1945, Allies agreed... • Relations shifted sharply between April and July because... • Consequently, by August 1945 cooperation failed because...',
+  map_and_source:
+    'In this primary source, the phrase “...” reveals that... • On the map, this connected directly to... • Consequently, events escalated because...',
+  living_graph:
+    'Nuclear tension peaked most dangerously at Stage... because... • Earlier moves heightened suspicion because... • Crucially, catastrophe was avoided when...',
+  weighing_pyramid:
+    'At the peak of my pyramid stands... because... • This interacted closely with... by... • Taken together, communist rule collapsed because...',
+  historiography_spectrum:
+    'While Gaddis contends that..., Westad demonstrates that... • Evidence from global proxy conflicts shows... • Overall, my judgement [X] sits at ... / 10 because...',
+  default:
+    'One key reason was... because... • For example... • This meant that... • Furthermore... • Overall, ...',
+};
+
+const ENQUIRY1_WORKED_STAGE1_MODEL = [
+  {
+    cue: '[1.1] 1917–18 distrust',
+    note: '[MODELLED STAGE 1 EXAMPLE] Bolshevik Rev. → West aided White armies → deep mistrust',
+  },
+  {
+    cue: 'Why economies clash?',
+    note: 'USA = free-market private profit vs USSR = state planners control all farms/factories',
+  },
+  {
+    cue: '[1.2] One-party rule',
+    note: 'USA multi-party vote + free press vs USSR single ballot + CPSU bans rivals',
+  },
+];
 
 function esc(s) {
-  return String(s ?? '')
-    .replace(/&/g, '&amp;')
+  return String(s || '')
+    .replace(/&(?!(?:amp|lt|gt|quot|rsquo|ldquo|rdquo|lsquo|ndash|mdash|bull|rarr|#\d+|pound);)/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
@@ -37,16 +93,15 @@ function esc(s) {
 }
 
 function getBase64Image(relPath) {
-  if (!relPath) return null;
-  const clean = relPath.replace(/^\//, '');
+  if (!relPath) return '';
+  const clean = String(relPath).replace(/^\/+/, '');
   const candidates = [
     path.join(ROOT_DIR, 'public', clean),
     path.join(ROOT_DIR, clean),
-    path.join(ROOT_DIR, 'public', 'images', 'cold_war', path.basename(clean)),
     path.join(ROOT_DIR, 'public', 'images', path.basename(clean)),
-    path.join(ROOT_DIR, 'images', path.basename(clean)),
+    path.join(ROOT_DIR, 'public', 'images', 'cold_war', path.basename(clean)),
+    path.join(ROOT_DIR, 'public', 'units', 'cold_war', 'assets', path.basename(clean)),
   ];
-
   for (const cand of candidates) {
     if (fs.existsSync(cand) && fs.statSync(cand).isFile()) {
       const ext = path.extname(cand).toLowerCase();
@@ -54,1805 +109,1097 @@ function getBase64Image(relPath) {
       if (ext === '.png') mime = 'image/png';
       else if (ext === '.webp') mime = 'image/webp';
       else if (ext === '.svg') mime = 'image/svg+xml';
-      else if (ext === '.gif') mime = 'image/gif';
-      const buf = fs.readFileSync(cand);
-      return `data:${mime};base64,${buf.toString('base64')}`;
+      return `data:${mime};base64,${fs.readFileSync(cand).toString('base64')}`;
     }
   }
-  return null;
+  return '';
 }
 
-function generateQrSvg(url) {
-  const qr = QRCode.create(url, { margin: 1 });
-  const size = qr.modules.size;
-  const data = qr.modules.data;
-  let pathD = '';
-  for (let r = 0; r < size; r++) {
-    for (let c = 0; c < size; c++) {
-      if (data[r * size + c]) {
-        pathD += `M${c},${r}h1v1h-1z `;
-      }
-    }
-  }
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${size}" shape-rendering="crispEdges" style="width: 100%; height: 100%;"><path fill="#ffffff" d="M0,0h${size}v${size}H0z"/><path fill="#000000" d="${pathD.trim()}"/></svg>`;
-}
-
-// ============================================================================
-// 7 DEDICATED COLD WAR ENQUIRY CONFIGURATIONS
-// ============================================================================
-const enquiryConfigs = [
-  {
-    lessonNum: 1,
-    id: 'lesson_1',
-    title: 'Enquiry 1: Ideological Clash: Capitalism vs Communism',
-    enquiryQuestion: 'Why could Capitalism and Communism never peacefully coexist?',
-    specAnchor:
-      'Incompatible worldviews: Free Market Capitalism and liberal democracy vs Marxist-Leninist command economy and one-party dictatorship; 1917 Bolshevik Revolution and Allied military intervention; Appeasement and the 1939 Nazi-Soviet Pact; the wartime Grand Alliance; atomic monopoly at Hiroshima.',
-    stages: [
-      {
-        step: 1,
-        paraRef: '[1.1]',
-        date: '1917–1941',
-        questionHeading: 'What made Capitalist democracy and Marxist Communism fundamentally incompatible?',
-        bullets: ['Free Markets vs Command State', 'Multi-Party vs Single Party', 'World Revolution Aim'],
-        focusClue: 'Why did the Marxist goal of global socialist revolution fill Western democracies with profound fear?',
-      },
-      {
-        step: 2,
-        paraRef: '[1.2]',
-        date: '1918–1920',
-        questionHeading: 'How did Allied intervention in the Russian Civil War create lasting Soviet paranoia?',
-        bullets: ['Allied Troops in Russia', 'Western Fear of Red Terror', 'Soviet Siege Mentality'],
-        focusClue: 'How did foreign military intervention in 1918 convince Bolshevik leaders that capitalist states sought their annihilation?',
-      },
-      {
-        step: 3,
-        paraRef: '[1.3]',
-        date: '1938–1939',
-        questionHeading: 'Why did Western appeasement drive Stalin into the cynical 1939 Nazi-Soviet Pact?',
-        bullets: ['Excluded from Munich 1938', 'Molotov-Ribbentrop Treaty', 'Secret Partition of Poland'],
-        focusClue: 'Why did Stalin believe Britain and France were deliberately directing Hitler’s military aggression toward the USSR?',
-      },
-      {
-        step: 4,
-        paraRef: '[1.4]',
-        date: '1941–1945',
-        questionHeading: 'Why was the wartime Grand Alliance merely a marriage of pragmatic convenience?',
-        bullets: ['Common Nazi Threat', 'US Lend-Lease Supplies', '27 Million Soviet Dead'],
-        focusClue: 'Why was the alliance between Churchill, Roosevelt, and Stalin destined to fracture once Nazi Germany fell?',
-      },
-      {
-        step: 5,
-        paraRef: '[1.5]',
-        date: 'August 1945',
-        questionHeading: 'How did the atomic bombing of Hiroshima transform the global balance of power?',
-        bullets: ['Trinity Test July 1945', 'Hiroshima & Nagasaki Bomb', 'Atomic Monopoly Leverage'],
-        focusClue: 'How did Truman’s nuclear monopoly escalate Stalin’s determination to build a defensive buffer zone across Eastern Europe?',
-      },
-    ],
-    vocabPrompt:
-      'Define <strong>Ideological Incompatibility</strong> and explain why the economic and political tenets of capitalism and communism made genuine trust impossible:',
-    rightPage: {
-      type: 'split',
-      partA: {
-        tariff: 'Question 1: Describe Two Features [4 marks • 5 mins]',
-        badge: 'FEATURE DRILL',
-        question: 'Describe two features of the ideological differences between the USA and the USSR in 1945. [4 marks]',
-        stems:
-          'Feature 1: One key ideological difference was that the USA was based on... • Detail: Specifically, this involved... • Feature 2: A second fundamental difference was that the Soviet Union operated on... • Detail: In particular, this meant that...',
-      },
-      partB: {
-        tariff: 'Question 2: Explain One Consequence [4 marks • 5 mins]',
-        badge: 'STRUCTURED WRITING',
-        question:
-          'Explain one consequence of the American development of the atomic bomb for superpower relations in 1945. [4 marks]',
-        hint: 'Focus on how Truman’s nuclear monopoly at Potsdam deepened Soviet insecurity and spurred an immediate crash nuclear research programme.',
-        stems:
-          'One consequence was that... • In particular, this meant that... • This was significant because... • Consequently, the impact was...',
-        connectives:
-          'A significant consequence was that... • In particular, this meant that... • Furthermore, this led to... • Consequently, the impact was...',
-        wordBank:
-          'Capitalism • Communism • Karl Marx • Vladimir Lenin • Command Economy • Free Enterprise • Hiroshima • Nagasaki • Nuclear Monopoly • Balance of Terror',
-      },
-      timelineMissionTitle: 'Mind-Map Mission • pp. 10–11',
-      timelineMission:
-        'Turn to Page 10 (Enquiry 1). Use the Consolidate Station keywords to branch out &lsquo;Yalta, Potsdam &amp; Atomic Monopoly&rsquo; with capitalism vs communism, the Russian Civil War, and Hiroshima.',
-    },
-    leftPageQuip:
-      'In 1945, the United States possessed half the world’s manufacturing capacity and a monopoly on the atomic bomb.',
-    rightPageQuip:
-      'George Orwell coined the phrase "Cold War" in October 1945, predicting an era of nuclear peace that was "a peace that is no peace."',
-  },
-  {
-    lessonNum: 2,
-    id: 'lesson_2',
-    title: 'Enquiry 2: Yalta to Potsdam (1945): The Breakdown of the Grand Alliance',
-    enquiryQuestion: 'How did wartime allies become bitter rivals between Yalta and Potsdam (1945)?',
-    specAnchor:
-      'The Yalta Conference (Feb 1945); division of Germany and Berlin into four zones; UN charter; Declaration on Liberated Europe; Soviet installation of the Lublin puppet regime in Poland; death of Roosevelt; Truman’s aggressive diplomacy; Clement Attlee replaces Churchill; Trinity atomic test; Potsdam Conference (July–Aug 1945); reparations and border clashes.',
-    stages: [
-      {
-        step: 1,
-        paraRef: '[2.1]',
-        date: 'Feb 1945',
-        questionHeading: 'What crucial compromises were reached at the Yalta Summit in Crimea?',
-        bullets: ['Big Three in Crimea', '4 Zones of Occupation', 'United Nations Charter'],
-        focusClue: 'Why did Roosevelt and Churchill agree to Soviet territorial concessions in return for Stalin entering the war against Japan?',
-      },
-      {
-        step: 2,
-        paraRef: '[2.2]',
-        date: 'Spring 1945',
-        questionHeading: 'Why did the political fate of Poland shatter Allied consensus after Yalta?',
-        bullets: ['Liberated Europe Pledges', 'London Government Exiled', 'Lublin Puppet Installed'],
-        focusClue: 'Why was Stalin determined that Poland must have a pro-Soviet government, regardless of free election promises?',
-      },
-      {
-        step: 3,
-        paraRef: '[2.3]',
-        date: 'April–July 1945',
-        questionHeading: 'How did the arrival of Harry Truman transform American policy toward Moscow?',
-        bullets: ['FDR Dies April 1945', 'Truman "Babying" Stance', 'Molotov Berated at WH'],
-        focusClue: 'How did Truman’s personal diplomacy and suspicion of communism alter the tone of superpower negotiations?',
-      },
-      {
-        step: 4,
-        paraRef: '[2.4]',
-        date: '16 July 1945',
-        questionHeading: 'How did the Trinity atomic test impact negotiations on the eve of Potsdam?',
-        bullets: ['New Mexico Detonation', 'Truman Whispers to Stalin', 'Klaus Fuchs Spy Network'],
-        focusClue: 'Why was Stalin unfazed when Truman informed him of a "new weapon of unusual destructive force"?',
-      },
-      {
-        step: 5,
-        paraRef: '[2.5]',
-        date: 'July–Aug 1945',
-        questionHeading: 'Why did the Potsdam Conference conclude with bitter deadlock over reparations?',
-        bullets: ['Attlee Replaces Churchill', 'Oder-Neisse Border Shift', 'Soviet Industrial Plunder'],
-        focusClue: 'Why did Truman and Byrnes refuse to allow Stalin to extract unlimited industrial reparations from Western zones of Germany?',
-      },
-    ],
-    vocabPrompt:
-      'Define <strong>Buffer Zone</strong> and explain why the Red Army’s advance across Eastern Europe was viewed as security in Moscow but expansionism in Washington:',
-    rightPage: {
-      type: 'narrative_8',
-      tariff: 'Question 2: Narrative Account [8 marks • 12 mins]',
-      badge: 'NARRATIVE ACCOUNT',
-      examStem:
-        'Write a narrative account analysing how relations between the Grand Alliance deteriorated between February and August 1945. [8 marks]',
-      stimulus: [
-        'The agreements reached at the Yalta Conference (February 1945)',
-        'The successful Trinity nuclear test and the Potsdam Conference (July–August 1945)',
-      ],
-      connectives:
-        'Initially, at Yalta, the Allies reached agreement on... • Following this, tensions escalated sharply when... • A decisive turning point occurred in July 1945 when... • Consequently, at Potsdam... • This culminated in...',
-      wordBank:
-        'Yalta • Big Three • Four Zones • Declaration on Liberated Europe • Lublin Poles • Harry S. Truman • Clement Attlee • Trinity Test • Potsdam • Industrial Reparations',
-      timelineMissionTitle: 'Mind-Map Mission • pp. 10–11',
-      timelineMission:
-        'Turn to Page 10 (Enquiry 2). Use the Consolidate Station keywords to branch out &lsquo;Yalta, Potsdam &amp; Atomic Monopoly&rsquo; with the four occupation zones, Lublin Poles, Truman, and reparations.',
-    },
-    leftPageQuip:
-      'At Potsdam, Churchill was voted out of office mid-conference and replaced by Labour leader Clement Attlee.',
-    rightPageQuip:
-      'Stalin already knew about the Manhattan Project months before Truman told him, thanks to Soviet spies at Los Alamos.',
-  },
-  {
-    lessonNum: 3,
-    id: 'lesson_3',
-    title: 'Enquiry 3: The Iron Curtain & The Berlin Blockade (1948–1949)',
-    enquiryQuestion: 'How did the Berlin Blockade turn Cold War rivalry into a permanent division of Europe?',
-    specAnchor:
-      'Churchill’s Fulton "Iron Curtain" speech (March 1946); Kennan’s Long Telegram; Truman Doctrine (March 1947); Marshall Plan ($13 billion); Cominform and Comecon; Soviet Salami Tactics; Czech Coup (1948); Western currency reform (Deutsche Mark); Stalin’s Berlin Blockade (June 1948); Operation Vittles (Allied Airlift, 278,000 flights); founding of FRG and GDR; creation of NATO (1949) and Warsaw Pact (1955).',
-    stages: [
-      {
-        step: 1,
-        paraRef: '[3.1]',
-        date: 'March 1946',
-        questionHeading: 'Why was Winston Churchill’s Fulton address a defining moment of the early Cold War?',
-        bullets: ['Westminster College Fulton', 'Iron Curtain Descends', 'Kennan Long Telegram'],
-        focusClue: 'How did Churchill’s speech crystallise the concept of an unbridgeable divide separating democratic and totalitarian Europe?',
-      },
-      {
-        step: 2,
-        paraRef: '[3.2]',
-        date: 'March–June 1947',
-        questionHeading: 'How did the Truman Doctrine and Marshall Plan institutionalise containment?',
-        bullets: ['$400M Aid Greece & Turkey', 'Marshall Plan $13 Billion', 'Economic Containment'],
-        focusClue: 'Why did General Marshall argue that hunger, poverty, and desperation were the fertile soil for communist expansion in Western Europe?',
-      },
-      {
-        step: 3,
-        paraRef: '[3.3]',
-        date: '1947–1948',
-        questionHeading: 'How did Soviet "Salami Tactics" and Cominform enforce communist control in the East?',
-        bullets: ['Cominform Coordination', 'Opposition Sliced Away', '1948 Czech Coup & Defenestration'],
-        focusClue: 'How did the violent communist takeover of democratic Czechoslovakia in February 1948 eliminate remaining Western hopes of compromise?',
-      },
-      {
-        step: 4,
-        paraRef: '[3.4]',
-        date: 'June 1948–May 1949',
-        questionHeading: 'Why did Stalin impose the Berlin Blockade, and how did Operation Vittles defeat it?',
-        bullets: ['Deutsche Mark Introduced', 'Roads & Canals Severed', '278,228 Allied Cargo Flights'],
-        focusClue: 'Why was Stalin forced to lift the 11-month blockade in May 1949 without firing a single shot?',
-      },
-      {
-        step: 5,
-        paraRef: '[3.5]',
-        date: '1949–1955',
-        questionHeading: 'How did the crisis permanently cement the military division of Europe into hostile blocs?',
-        bullets: ['FRG & GDR Established', 'NATO Formed April 1949', 'Warsaw Pact Formed 1955'],
-        focusClue: 'How did Article 5 of the NATO treaty transform American foreign policy by guaranteeing military intervention to defend Europe?',
-      },
-    ],
-    vocabPrompt:
-      'Define <strong>Containment</strong> and explain how economic aid (Marshall Plan) and collective security (NATO) formed a double shield against Soviet expansion:',
-    rightPage: {
-      type: 'sources_8',
-      tariff: 'Question 3: Forensic Source Utility [8 marks • 10 mins]',
-      badge: 'SOURCE UTILITY',
-      question:
-        'How useful are Sources A and B for an enquiry into the reasons for the Berlin Blockade and the Allied response (1948–1949)? [8 marks]',
-      sources: [
-        {
-          id: 'A',
-          caption: 'Source A: From a speech by British Foreign Secretary Ernest Bevin to the House of Commons, 30 June 1948.',
-          text: '"The Soviet Government has severed all land and water communications to Berlin. They seek to starve two and a half million citizens into submission and force the Western Allies out. We will not be driven from Berlin. The people of Berlin will be fed and supplied by air. Every resource will be mobilised to sustain them."',
-        },
-        {
-          id: 'B',
-          caption: 'Source B: A British political cartoon by David Low in the Evening Standard, July 1948, showing a Soviet bear looking up at an endless skyway of cargo planes landing in Berlin.',
-          text: '[A large Russian bear sits across railway tracks labelled \'Berlin Autobahn Blockade\', glaring upward in frustration as American and British transport aircraft land continuously behind him at Tempelhof Airport.]',
-        },
-      ],
-      stems:
-        'Source A is useful for showing... • This is supported by my knowledge that... • However, the provenance reveals that Bevin is speaking to rally British resolve... • Source B is useful because it visually illustrates how the airlift... • Overall, both sources are highly valuable because...',
-      wordBank:
-        'Iron Curtain • Long Telegram • Truman Doctrine • Marshall Plan • Trizonia • Deutsche Mark • Berlin Blockade • Operation Vittles • Tempelhof • Gail Halvorsen • NATO • Warsaw Pact',
-      timelineMissionTitle: 'Mind-Map Mission • pp. 10–11',
-      timelineMission:
-        'Turn to Page 10 (Enquiry 3). Use the Consolidate Station keywords to branch out &lsquo;Iron Curtain, Truman &amp; Marshall&rsquo; and &lsquo;Berlin Blockade, NATO &amp; Warsaw&rsquo; with Operation Vittles and alliances.',
-    },
-    leftPageQuip:
-      'During the Berlin Airlift, an Allied plane landed in Berlin every 30 seconds, delivering over 2.3 million tons of supplies.',
-    rightPageQuip:
-      'American pilot Gail Halvorsen became famous as the "Candy Bomber" after dropping miniature parachutes of sweets to German children.',
-  },
-  {
-    lessonNum: 4,
-    id: 'lesson_4',
-    title: 'Enquiry 4: Nuclear Brinkmanship: The Cuban Missile Crisis (1962)',
-    enquiryQuestion: 'How close did the Cuban Missile Crisis bring humanity to nuclear destruction?',
-    specAnchor:
-      'The Cuban Revolution (1959); Fidel Castro; nationalisation of American assets; Bay of Pigs invasion (April 1961); Khrushchev’s secret deployment of SS-4 missiles (Operation Anadyr); U-2 spy plane photos (14 Oct 1962); ExComm meetings; Hawks vs Doves; Kennedy’s naval quarantine; DEFCON 2; Submarine B-59 and Vasili Arkhipov; backchannel diplomacy; Turkey Jupiter missile secret swap; Moscow-Washington Hotline and 1963 Test Ban Treaty.',
-    stages: [
-      {
-        step: 1,
-        paraRef: '[4.1]',
-        date: '1959–1961',
-        questionHeading: 'How did Castro’s revolution and the Bay of Pigs turn Cuba into a Cold War tinderbox?',
-        bullets: ['Castro Overthrows Batista', 'US Sugar Embargo', 'Bay of Pigs CIA Disaster'],
-        focusClue: 'How did the humiliating failure of the 1961 Bay of Pigs invasion convince Khrushchev that Kennedy was young, weak, and indecisive?',
-      },
-      {
-        step: 2,
-        paraRef: '[4.2]',
-        date: '14 Oct 1962',
-        questionHeading: 'What did Major Heyser’s U-2 spy plane discover in the jungle of San Cristóbal?',
-        bullets: ['U-2 Reconnaissance Film', 'SS-4 Ballistic Missiles', '20-Minute Flight to DC'],
-        focusClue: 'Why did the presence of Soviet medium-range ballistic missiles 90 miles from Florida eliminate American early-warning response time?',
-      },
-      {
-        step: 3,
-        paraRef: '[4.3]',
-        date: '16–22 Oct 1962',
-        questionHeading: 'Why did Kennedy choose a naval quarantine over immediate surgical airstrikes?',
-        bullets: ['ExComm Secret Meetings', 'Hawks Demand Bombing', 'JFK Naval Quarantine'],
-        focusClue: 'Why did Kennedy call the blockade a "quarantine", and how did it give Khrushchev diplomatic space to back down without losing face?',
-      },
-      {
-        step: 4,
-        paraRef: '[4.4]',
-        date: '27 Oct 1962',
-        questionHeading: 'Why was "Black Saturday" the most dangerous single day in human history?',
-        bullets: ['DEFCON 2 Maximum Alert', 'Sub B-59 Depth-Charged', 'Arkhipov Blocks Nuclear Torpedo'],
-        focusClue: 'How did Soviet submarine officer Vasili Arkhipov prevent the launch of a nuclear torpedo when his submarine was attacked by US destroyers?',
-      },
-      {
-        step: 5,
-        paraRef: '[4.5]',
-        date: '28 Oct 1962',
-        questionHeading: 'What secret compromises resolved the crisis, and what were the long-term results?',
-        bullets: ['Soviet Missiles Removed', 'Secret Turkey Missile Swap', '1963 Hotline & Test Ban'],
-        focusClue: 'Why was the secret agreement to dismantle American Jupiter missiles in Turkey concealed from the American public for decades?',
-      },
-    ],
-    vocabPrompt:
-      'Define <strong>Mutually Assured Destruction (MAD)</strong> and explain how the terrifying prospect of total planetary annihilation forced superpower leaders to compromise:',
-    rightPage: {
-      type: 'single_12',
-      tariff: 'Question 4: Evaluative Statement Essay [12 marks • 15 mins]',
-      badge: 'EVALUATIVE ESSAY',
-      examStem:
-        '‘President Kennedy’s decisive leadership and naval quarantine were the main reasons the Cuban Missile Crisis was resolved peacefully.’ How far do you agree? [12 marks]',
-      stimulus: [
-        'Kennedy’s decision to impose a naval quarantine instead of launching airstrikes (October 1962)',
-        'Khrushchev’s willingness to compromise and the secret agreement to remove US Jupiter missiles from Turkey',
-      ],
-      structureStrip: [
-        {
-          col: '1. KENNEDY’S QUARANTINE',
-          text: 'Explain how JFK resisted military pressure for immediate bombing, buying critical time and offering Khrushchev a non-lethal off-ramp.',
-        },
-        {
-          col: '2. KHRUSHCHEV & SECRET BARGAIN',
-          text: 'Explain the counter-arguments: Khrushchev’s pragmatic letters, backchannel diplomacy (Robert Kennedy), and the vital secret concession over Jupiter missiles in Turkey.',
-        },
-        {
-          col: '3. COMPARATIVE VERDICT',
-          text: 'Weigh whether peaceful resolution was achieved primarily through American resolve or mutual dread of nuclear apocalypse (MAD) and shared restraint.',
-        },
-      ],
-      connectives:
-        'To a large extent, it can be argued that... • On the one hand, Kennedy’s leadership was pivotal because... • In particular, by implementing a quarantine rather than airstrikes... • On the other hand, an alternative view is that Khrushchev... • In conclusion, the crisis was resolved primarily because... rather than...',
-      wordBank:
-        'Fidel Castro • Bay of Pigs • Operation Anadyr • U-2 Spy Plane • ExComm • Hawks vs Doves • Naval Quarantine • DEFCON 2 • Vasili Arkhipov • Turkey Jupiter Missiles • MAD • Moscow-Washington Hotline',
-      timelineMissionTitle: 'Mind-Map Mission • pp. 10–11',
-      timelineMission:
-        'Turn to Page 10 (Enquiry 4). Use the Consolidate Station keywords to branch out &lsquo;Berlin Wall &amp; Cuban Missile Crisis&rsquo; with Bay of Pigs, U-2 photos, JFK&rsquo;s quarantine, Arkhipov, and the Turkey swap.',
-    },
-    leftPageQuip:
-      'During the crisis, the US Strategic Air Command was put on DEFCON 2 for the only time in history—one step away from nuclear war.',
-    rightPageQuip:
-      'Vasili Arkhipov, one of three officers on Soviet Submarine B-59, was the only one to refuse permission to fire a 10-kiloton nuclear torpedo.',
-  },
-  {
-    lessonNum: 5,
-    id: 'lesson_5',
-    title: 'Enquiry 5: Proxy Wars: The Cold War in Asia (Korea & Vietnam)',
-    enquiryQuestion: 'Why did the superpowers fight proxy wars in Asia rather than in Europe?',
-    specAnchor:
-      'Cold War globalisation; victory of Mao Zedong and the People’s Republic of China (1949); Asian Domino Theory; NSC-68; Korean War (1950–1953); 38th Parallel; MacArthur and Inchon; Chinese intervention; 1953 Panmunjom Armistice; French defeat at Dien Bien Phu (1954); Geneva Accords and 17th Parallel; Ho Chi Minh vs Diem; Gulf of Tonkin (1964); Operation Rolling Thunder; guerrilla warfare and Cu Chi tunnels; Tet Offensive (1968); US anti-war movement; Fall of Saigon (1975).',
-    stages: [
-      {
-        step: 1,
-        paraRef: '[5.1]',
-        date: '1949–1950',
-        questionHeading: 'How did the communist victory in China transform American Cold War strategy?',
-        bullets: ['Mao Proclaims PRC 1949', 'NSC-68 Triple Defense Budget', 'Asian Domino Theory Born'],
-        focusClue: 'How did the "Loss of China" convince American policymakers that communism was an aggressive global monolith coordinated from Moscow?',
-      },
-      {
-        step: 2,
-        paraRef: '[5.2]',
-        date: '1950–1953',
-        questionHeading: 'Why did the Korean War become a bloody military stalemate along the 38th Parallel?',
-        bullets: ['Kim Il-sung Invades South', 'MacArthur Inchon Masterstroke', 'Chinese Human Wave Attack'],
-        focusClue: 'Why was the Korean War the first military test of the United Nations, and why did it end without a permanent peace treaty?',
-      },
-      {
-        step: 3,
-        paraRef: '[5.3]',
-        date: '1954–1964',
-        questionHeading: 'How did French colonial collapse lead to deep American military entanglement in Vietnam?',
-        bullets: ['Dien Bien Phu French Fall', 'Geneva Split 17th Parallel', 'Gulf of Tonkin Resolution'],
-        focusClue: 'Why did President Johnson use the disputed Gulf of Tonkin incident in August 1964 to secure blank-cheque war powers from Congress?',
-      },
-      {
-        step: 4,
-        paraRef: '[5.4]',
-        date: '1965–1968',
-        questionHeading: 'Why did high-tech American firepower fail to defeat the Vietcong guerrilla army?',
-        bullets: ['Operation Rolling Thunder', 'Search & Destroy Missions', 'Cu Chi Underground Tunnels'],
-        focusClue: 'Why did chemical defoliants (Agent Orange) and napalm alienate South Vietnamese peasants and fuel Vietcong recruitment?',
-      },
-      {
-        step: 5,
-        paraRef: '[5.5]',
-        date: '1968–1975',
-        questionHeading: 'How did the 1968 Tet Offensive shatter American domestic support for the war?',
-        bullets: ['Jan 1968 Tet Surprise Attack', 'US Embassy Attacked Saigon', 'Fall of Saigon April 1975'],
-        focusClue: 'How did television footage of the Tet Offensive destroy the Johnson administration’s claims that the war was being won?',
-      },
-    ],
-    vocabPrompt:
-      'Define <strong>Proxy War</strong> and explain why fighting in peripheral battlefields allowed the superpowers to wage brutal wars without risking direct nuclear exchange:',
-    rightPage: {
-      type: 'narrative_8',
-      tariff: 'Question 2: Narrative Account [8 marks • 12 mins]',
-      badge: 'NARRATIVE ACCOUNT',
-      examStem:
-        'Write a narrative account analysing the key events in the escalation of American involvement in the Vietnam War between 1954 and 1968. [8 marks]',
-      stimulus: [
-        'The French defeat at Dien Bien Phu and the division of Vietnam (1954)',
-        'The Gulf of Tonkin incident and the deployment of American ground combat troops (1964–1965)',
-      ],
-      connectives:
-        'Initially, following the French defeat at Dien Bien Phu in 1954... • Following the Geneva partition, American involvement deepened when... • A major military escalation occurred in August 1964 with... • Consequently, in 1965, President Johnson... • This culminated in 1968 when...',
-      wordBank:
-        'Mao Zedong • Domino Theory • NSC-68 • 38th Parallel • Inchon • Dien Bien Phu • 17th Parallel • Ho Chi Minh • Ngo Dinh Diem • Gulf of Tonkin • Rolling Thunder • Vietcong • Cu Chi • Tet Offensive • Saigon',
-      timelineMissionTitle: 'Mind-Map Mission • pp. 10–11',
-      timelineMission:
-        'Turn to Page 11 (Enquiry 5). Use the Consolidate Station keywords to branch out &lsquo;Korean War &amp; Domino Theory&rsquo; and &lsquo;Vietnam War &amp; Tet Offensive&rsquo; with the 38th Parallel, Tonkin, and Cu Chi.',
-    },
-    leftPageQuip:
-      'Over the course of the Vietnam War, the United States dropped more bomb tonnage than was used by all combatants in WWII combined.',
-    rightPageQuip:
-      'The Vietcong constructed over 250 kilometres of multi-level underground tunnels at Cu Chi, complete with hospitals and kitchens.',
-  },
-  {
-    lessonNum: 6,
-    id: 'lesson_6',
-    title: 'Enquiry 6: The Fall of the Berlin Wall (1989) & The Collapse of the USSR (1991)',
-    enquiryQuestion: 'Why did the Berlin Wall fall, and why did the Soviet Union collapse so rapidly?',
-    specAnchor:
-      'Construction of the Berlin Wall (Aug 1961); Checkpoint Charlie standoff; Peter Fechter; Soviet economic stagnation under Brezhnev; Soviet invasion of Afghanistan (1979); Ronald Reagan and SDI ("Star Wars"); accession of Mikhail Gorbachev (1985); Glasnost (Openness) and Perestroika (Restructuring); 1987 INF Treaty; abandonment of Brezhnev Doctrine; opening of Hungarian border; Günter Schabowski’s press announcement (9 Nov 1989); fall of the Berlin Wall; Velvet Revolution; German reunification (1990); August 1991 hardline coup; dissolution of the USSR (25 Dec 1991).',
-    stages: [
-      {
-        step: 1,
-        paraRef: '[6.1]',
-        date: 'August 1961',
-        questionHeading: 'Why did the East German regime erect the Berlin Wall, and what did it symbolise?',
-        bullets: ['3 Million Flee East Berlin', 'Operation Rose Midnight Wall', 'Checkpoint Charlie Standoff'],
-        focusClue: 'Why did the Berlin Wall become the definitive global symbol of communist authoritarianism and totalitarian control?',
-      },
-      {
-        step: 2,
-        paraRef: '[6.2]',
-        date: '1979–1984',
-        questionHeading: 'How did the Afghan War and Reagan’s defense build-up bankrupt the Soviet economy?',
-        bullets: ['Soviet Afghan Quagmire 1979', 'Reagan Brands "Evil Empire"', 'SDI "Star Wars" Pressure'],
-        focusClue: 'How did spending 25% of its GDP on the military completely hollow out the Soviet civilian economy and consumer standard of living?',
-      },
-      {
-        step: 3,
-        paraRef: '[6.3]',
-        date: '1985–1988',
-        questionHeading: 'Why did Mikhail Gorbachev introduce the revolutionary policies of Glasnost and Perestroika?',
-        bullets: ['Glasnost Free Speech', 'Perestroika Economic Reform', '1987 INF Treaty Nuclear Cuts'],
-        focusClue: 'Why did Gorbachev believe that saving the Soviet system required public truth, market incentives, and an end to the arms race?',
-      },
-      {
-        step: 4,
-        paraRef: '[6.4]',
-        date: '9 Nov 1989',
-        questionHeading: 'How did popular protest and a bureaucratic blunder bring down the Berlin Wall?',
-        bullets: ['Brezhnev Doctrine Scrapped', 'Schabowski Press Blunder', 'Bornholmer Border Overrun'],
-        focusClue: 'How did ordinary East German citizens dismantle the most formidable physical barrier in Europe through peaceful civil courage?',
-      },
-      {
-        step: 5,
-        paraRef: '[6.5]',
-        date: '1990–1991',
-        questionHeading: 'Why did the collapse of the Eastern European buffer zone lead to the dissolution of the USSR?',
-        bullets: ['German Unity October 1990', 'August 1991 Hardline Coup', 'Soviet Flag Lowered 25 Dec'],
-        focusClue: 'Why was Mikhail Gorbachev forced to resign on Christmas Day 1991, officially ending seventy-four years of Soviet rule?',
-      },
-    ],
-    vocabPrompt:
-      'Define <strong>Glasnost</strong> (Openness) and <strong>Perestroika</strong> (Restructuring) and explain why these reform policies unleashed forces that destroyed the Soviet Union:',
-    rightPage: {
-      type: 'single_12',
-      tariff: 'Question 4: Evaluative Statement Essay [12 marks • 15 mins]',
-      badge: 'EVALUATIVE ESSAY',
-      examStem:
-        '‘The reform policies of Mikhail Gorbachev were the main reason for the collapse of Soviet power in Eastern Europe between 1985 and 1989.’ How far do you agree? [12 marks]',
-      stimulus: [
-        'Gorbachev’s introduction of Glasnost and Perestroika and his renunciation of the Brezhnev Doctrine',
-        'Economic bankruptcy in the Soviet bloc and the growth of grassroots protest movements (e.g. Solidarity in Poland)',
-      ],
-      structureStrip: [
-        {
-          col: '1. GORBACHEV’S REFORMS',
-          text: 'Explain how abandoning the Brezhnev Doctrine told Eastern European satellite dictators that Soviet tanks would no longer crush domestic rebellions.',
-        },
-        {
-          col: '2. ECONOMIC RUIN & POPULAR PROTEST',
-          text: 'Explain the counter-arguments: chronic consumer shortages, the Afghan quagmire, Western defense pressure (SDI), and organized resistance like Poland’s Solidarity.',
-        },
-        {
-          col: '3. COMPARATIVE VERDICT',
-          text: 'Weigh whether Gorbachev’s conscious choices or systemic economic and political rot made the collapse of the Soviet empire inevitable.',
-        },
-      ],
-      connectives:
-        'To a large extent, it can be argued that... • On the one hand, Gorbachev’s policy shift was decisive because... • In particular, by signaling that the Red Army would not intervene... • On the other hand, deep underlying structural factors included... • In conclusion, while economic weakness set the stage, Gorbachev’s actions were the primary catalyst because...',
-      wordBank:
-        'Berlin Wall • Operation Rose • Checkpoint Charlie • Peter Fechter • Afghan War • Ronald Reagan • SDI Star Wars • Mikhail Gorbachev • Glasnost • Perestroika • INF Treaty • Sinatra Doctrine • Günter Schabowski • Velvet Revolution • Dissolution 1991',
-      timelineMissionTitle: 'Mind-Map Mission • pp. 10–11',
-      timelineMission:
-        'Turn to Page 11 (Enquiry 6). Use the Consolidate Station keywords to branch out &lsquo;Afghan War, SDI &amp; Gorbachev&rsquo; and &lsquo;Berlin Wall Fall &amp; USSR Collapse&rsquo; with Glasnost, Perestroika, and 9 Nov 1989.',
-    },
-    leftPageQuip:
-      'At Checkpoint Charlie in October 1961, American and Soviet tanks stood gun-barrel to gun-barrel just 100 metres apart for 16 tense hours.',
-    rightPageQuip:
-      'When Günter Schabowski was asked live on television when the new travel rules took effect, he famously improvised: "As far as I know... immediately."',
-  },
-  {
-    lessonNum: 7,
-    id: 'lesson_7',
-    title: 'Enquiry 7: Assessment: Was the Cold War Ever Truly "Cold"?',
-    enquiryQuestion: 'Was the Cold War ever truly "cold"?',
-    specAnchor:
-      'Historiographical assessment; the Eurocentric myth of the "Long Peace"; absence of direct combat between US and Soviet armies vs catastrophic devastation across the Global South; estimated 20 million deaths in proxy wars across Asia, Africa, and Latin America; covert operations (CIA Operation Ajax, PBSuccess; KGB subversion); U-2 spy flights; Space Race (Sputnik 1, Yuri Gagarin, Apollo 11); athletic propaganda and cultural warfare; nuclear proliferation legacy (10,000 warheads).',
-    stages: [
-      {
-        step: 1,
-        paraRef: '[7.1]',
-        date: '1945–1991',
-        questionHeading: 'Why is describing the Cold War as a period of "peace" an inherently Eurocentric myth?',
-        bullets: ['Zero Direct Great Power Wars', 'Nuclear Deterrence in Europe', 'Violence Exported to South'],
-        focusClue: 'Why did the existence of nuclear deterrence in Europe ensure that superpower military rivalries were fought across developing nations?',
-      },
-      {
-        step: 2,
-        paraRef: '[7.2]',
-        date: '1950–1990',
-        questionHeading: 'What was the true human toll of superpower proxy conflicts across four continents?',
-        bullets: ['3 Million Dead in Korea', '2 Million Dead in Vietnam', 'Angola, Nicaragua & Afghan'],
-        focusClue: 'What does the statistic of over 20 million proxy war deaths reveal about the reality of the Cold War for civilian populations?',
-      },
-      {
-        step: 3,
-        paraRef: '[7.3]',
-        date: '1947–1991',
-        questionHeading: 'How did covert intelligence operations wage an invisible global war in the shadows?',
-        bullets: ['CIA Coups in Iran & Guatemala', 'KGB Covert Subversion', 'U-2 Gary Powers Incident'],
-        focusClue: 'How did covert interventions, assassinations, and rigged elections overturn democratic governments in the name of national security?',
-      },
-      {
-        step: 4,
-        paraRef: '[7.4]',
-        date: '1957–1969',
-        questionHeading: 'How did the Space Race and technological rivalry serve as peaceful substitutes for war?',
-        bullets: ['1957 Sputnik Shock', '1961 Gagarin First in Orbit', '1969 Apollo 11 Moon Landing'],
-        focusClue: 'Why did superpower leaders invest billions in civilian space exploration to demonstrate ideological and missile superiority?',
-      },
-      {
-        step: 5,
-        paraRef: '[7.5]',
-        date: '1991–Present',
-        questionHeading: 'What enduring geopolitical and military legacies did the Cold War leave behind for our world?',
-        bullets: ['10,000 Nuclear Warheads', 'Global South Landmines', 'New Multipolar Rivalries'],
-        focusClue: 'How do nuclear proliferation, military alliances, and unresolved regional conflicts continue to shape 21st-century international relations?',
-      },
-    ],
-    vocabPrompt:
-      'Define <strong>The Long Peace</strong> and explain why many modern historians argue that the Cold War was actually a third world war fought through proxy forces:',
-    rightPage: {
-      type: 'single_12',
-      tariff: 'Question 5: Synoptic Capstone Essay [12 marks • 15 mins]',
-      badge: 'CAPSTONE ESSAY',
-      examStem:
-        '‘The Cold War was characterised far more by brutal global violence than by peaceful superpower coexistence.’ How far do you agree? [12 marks]',
-      stimulus: [
-        'The death of over 20 million people in Asian, African, and Latin American proxy wars',
-        'The fact that the United States and the Soviet Union never engaged in direct military combat with each other',
-      ],
-      structureStrip: [
-        {
-          col: '1. THE REALITY OF GLOBAL VIOLENCE',
-          text: 'Explain the devastating human toll of proxy conflicts (Korea, Vietnam, Angola, Afghanistan), CIA/KGB covert interventions, and civilian massacres across the Global South.',
-        },
-        {
-          col: '2. THE REALITY OF NUCLEAR DETENTE',
-          text: 'Explain the counter-argument: that nuclear deterrence (MAD), crisis diplomacy (Cuban Missile Crisis), and treaties (INF, SALT) successfully averted catastrophic World War Three.',
-        },
-        {
-          col: '3. SYNOPTIC CONCLUSION',
-          text: 'Reach a nuanced historical conclusion: that while Europe experienced an artificial "Long Peace", the conflict was waged with ferocious violence across the developing world.',
-        },
-      ],
-      connectives:
-        'To a large extent, the assertion is valid because... • While it is true that direct superpower war was avoided... • In the Global South, the conflict was devastatingly violent... • For example, in Korea and Vietnam... • In conclusion, the term "Cold War" is a Eurocentric misnomer because...',
-      wordBank:
-        'Eurocentric Myth • The Long Peace • Proxy Wars • 20 Million Dead • CIA Operation Ajax • Guatemala PBSuccess • Space Race • Sputnik 1 • Apollo 11 • Nuclear Deterrence • MAD • Proliferation',
-      timelineMissionTitle: 'Mind-Map Mission • pp. 10–11',
-      timelineMission:
-        'Turn to Pages 10–11 (Enquiry 7). Use the Consolidate Station keywords to connect all 8 specification nodes with synoptic links on nuclear deterrence (MAD), Space Race rivalry, and Global South proxy wars.',
-    },
-    leftPageQuip:
-      'Between 1945 and 1991, an estimated 20 million people died in Cold War-related proxy conflicts across Asia, Africa, and Latin America.',
-    rightPageQuip:
-      'At its peak in 1986, the global nuclear stockpile reached over 70,000 active nuclear warheads—enough to obliterate human civilization dozens of times over.',
-  },
-];
-require('./components/resolve_unit_enquiries.cjs').syncWorkbookEnquiryConfigs('cold_war', enquiryConfigs);
-
-const { applyCanonicalStageOverrides } = require('./components/canonical_stage_loader.cjs');
-applyCanonicalStageOverrides('cold_war', enquiryConfigs);
-
-// ============================================================================
-// HELPER RENDERERS
-// ============================================================================
-
-function renderFooterStrip(pageNum, quip, totalPages = 20) {
+function renderFooterStrip(pageNum, quip, totalPages = TOTAL_PAGES) {
   const isEven = pageNum % 2 === 0;
-  if (isEven) {
-    return `
-      <div class="page-footer-strip">
-        <span class="footer-page-num" style="margin-right: 8px;">${pageNum}/${totalPages}</span>
-        <span class="footer-quip" style="text-align: right; flex: 1;">${quip}</span>
-      </div>`;
-  } else {
-    return `
-      <div class="page-footer-strip">
-        <span class="footer-quip" style="text-align: left; flex: 1; margin-right: 8px;">${quip}</span>
-        <span class="footer-page-num">${pageNum}/${totalPages}</span>
-      </div>`;
-  }
+  const left = isEven
+    ? `<span class="footer-page-num">Page ${pageNum} of ${totalPages} &bull; The History Revision Hub</span>`
+    : `<span class="footer-quip">${esc(quip)}</span>`;
+  const right = isEven
+    ? `<span class="footer-quip">${esc(quip)}</span>`
+    : `<span class="footer-page-num">The History Revision Hub &bull; Page ${pageNum} of ${totalPages}</span>`;
+  return `<div class="page-footer-strip">${left}${right}</div>`;
 }
 
-// ============================================================================
-// LEFT PAGE RENDERER: 5-STAGE CHRONOLOGICAL INQUIRY SPINE
-// ============================================================================
-function renderSpinePage(cfg, pageNum, totalPages = 20) {
-  const isThematic = cfg.spineMode === 'thematic';
-  const stagesHtml = cfg.stages
-    .map((st, sIdx) => {
-      const stageNum = st.step || sIdx + 1;
-      const questionText = (st.questionHeading || st.focusClue || st.title || '').replace(/^\[[\d\.]+\]\s*/, '').trim();
-      const pillText = isThematic
-        ? st.theme || st.date || st.dates || ''
-        : st.date || st.dates || '';
-      const combinedLen = questionText.length + (pillText ? String(pillText).length : 0);
-      const qFontSize = combinedLen > 105 ? '7.8pt' : combinedLen > 95 ? '8.2pt' : combinedLen > 85 ? '8.5pt' : '8.8pt';
-      const badgeHtml = pillText
-        ? isThematic
-          ? `<span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 800; color: #000000; background: #f4f4f5; border: 1.2px solid #000000; padding: 0.5px 5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
-          : `<span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
-        : '';
-
-      return `
-        <!-- STAGE ${stageNum} CONTAINER -->
-        <div class="spine-stage-block" style="display: flex; flex-direction: column; flex: 1; min-height: 0; margin-bottom: 2.5px; border: 1.2px solid #000000; border-radius: 2px; overflow: hidden; background: #ffffff;">
-          
-          <!-- Full-Width Banner with Key Question Across Page (Strict Single-Line Fit & Photocopier-Proof High Contrast) -->
-          <div class="stage-banner" style="background: #ffffff; color: #000000; padding: 1.8px 6px; display: flex; align-items: center; border-bottom: 1.4px solid #000000;">
-            <div style="display: flex; align-items: center; gap: 6px; min-width: 0; flex: 1; overflow: hidden;">
-              <span style="background: #ffffff; color: #000000; border: 1.4px solid #000000; font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; padding: 0.5px 5.5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
-                ${stageNum}
-              </span>
-              ${badgeHtml}
-              ${pillText ? '<span style="color: #000000; font-size: 8.5pt; font-weight: 900; flex-shrink: 0;">&bull;</span>' : ''}
-              <span class="stage-question-text" data-base-size="${qFontSize}" style="font-family: 'Playfair Display', serif; font-size: ${qFontSize}; font-weight: 900; color: #000000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-                ${questionText}
-              </span>
-            </div>
-          </div>
-
-          <!-- Full-Width Ruled Note-Taking Lines (Trigger-Free Golden Standard) -->
-          <div style="display: flex; flex: 1; min-height: 0; align-items: stretch;">
-            <div class="stage-writing-col" style="padding: 0 4px;">
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-              <div class="ruled-line"></div>
-            </div>
-          </div>
-        </div>`;
-    })
+function renderRuledLines(count, withMargin = false) {
+  const rows = Array.from({ length: count })
+    .map(() => `<div class="wb-ruled-line ruled-line"></div>`)
     .join('');
-
-  const isEven = pageNum % 2 === 0;
-  const pageClass = isEven ? 'verso-page' : 'recto-page';
-
-  return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • CHRONOLOGICAL INQUIRY SPINE -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      
-      <!-- Lesson Header with Inquiry Question Title & 14mm Micro-QR -->
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 4px; display: flex; justify-content: space-between; align-items: flex-start; gap: 8px;">
-        <div style="flex: 1; min-width: 0;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.4pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #ffffff; color: #000000; border: 1.5px solid #000000; padding: 2px 8px; border-radius: 2px;">
-              ENQUIRY ${cfg.lessonNum} &bull; ${isThematic ? `${cfg.stages.length}-STAGE ENQUIRY ROADMAP` : 'LESSON NOTEBOOK'}
-            </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 800; text-transform: uppercase; color: #000000; white-space: nowrap;">
-              YEAR 9 &bull; THE COLD WAR &amp; GLOBAL FLASHPOINTS (1945–1991)
-            </span>
-          </div>
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 12.6pt; color: #000000; margin: 2px 0 2px 0; font-weight: 900; line-height: 1.22;">
-            ${cfg.enquiryQuestion}
-          </h2>
-        </div>
-        ${renderVersoLessonQr({ unitId: 'cold_war', lessonId: cfg.id || `lesson_${cfg.lessonNum}` })}
-      </div>
-
-      <!-- Chronological Inquiry Spine & Note-Taking Canvas -->
-      <div style="flex: 1; display: flex; flex-direction: column; min-height: 0; margin-top: 1px;">
-        <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 0;">
-          ${stagesHtml}
-        </div>
-      </div>
-
-      ${renderFooterStrip(pageNum, cfg.leftPageQuip, totalPages)}
-    </div>
-  </div>`;
-}
-
-// ============================================================================
-// RIGHT PAGE RENDERER: ROTATING DISCIPLINARY WRITING
-// ============================================================================
-function renderSpellingsStrip() {
-  return `<div class="spellings-strip" style="border-top: 1px solid #000000; padding: 2.5px 2px 1.5px 2px; margin-top: 2px; display: flex; align-items: baseline; gap: 8px; font-family: 'Inter', sans-serif; font-size: 7.2pt; color: #000000; flex-shrink: 0;">
-  <strong style="font-weight: 900; text-transform: uppercase; letter-spacing: 0.3px; white-space: nowrap;">Key Terms / Spellings:</strong>
-  <span style="flex: 1; display: flex; align-items: baseline; gap: 3px;"><strong>1.</strong><span style="flex: 1; border-bottom: 0.9px solid #000000; height: 3.8mm;"></span></span>
-  <span style="flex: 1; display: flex; align-items: baseline; gap: 3px;"><strong>2.</strong><span style="flex: 1; border-bottom: 0.9px solid #000000; height: 3.8mm;"></span></span>
-  <span style="flex: 1; display: flex; align-items: baseline; gap: 3px;"><strong>3.</strong><span style="flex: 1; border-bottom: 0.9px solid #000000; height: 3.8mm;"></span></span>
-  <span style="flex: 1; display: flex; align-items: baseline; gap: 3px;"><strong>4.</strong><span style="flex: 1; border-bottom: 0.9px solid #000000; height: 3.8mm;"></span></span>
-</div>`;
-}
-
-function renderRightPage(cfg, pageNum, totalPages = 20) {
-  const rp = cfg.rightPage;
-  const isEven = pageNum % 2 === 0;
-  const pageClass = isEven ? 'verso-page' : 'recto-page';
-
-  if (rp.type === 'single_12') {
-    let linesHtml = '';
-    const numLines = 20;
-    for (let i = 0; i < numLines; i++) {
-      linesHtml += `          <div class="note-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>\n`;
-    }
-
+  if (withMargin) {
     return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • 12-MARK EXTENDED ESSAY -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      
-      <!-- Top Writing Block (Header + Question + Guidance) -->
-      <div style="flex-shrink: 0; display: flex; flex-direction: column; gap: 2px;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #000000; padding-bottom: 2px;">
-          <div>
-            <span style="font-family: 'Inter', sans-serif; font-size: 8pt; font-weight: 900; background: #000000; color: #ffffff; padding: 1.5px 6px; border-radius: 2px; text-transform: uppercase;">
-              ${rp.badge || 'DISCIPLINARY WRITING'}
-            </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 800; color: #000000; margin-left: 6px; text-transform: uppercase;">
-              ${rp.tariff}
-            </span>
-          </div>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; color: #475569;">
-            Key Stage 3 &bull; GCSE Bridging Standard
-          </span>
-        </div>
-
-        <div style="border: 1.2px solid #000000; border-left: 3.5px solid #000000; border-radius: 3px; padding: 3px 7px; background: #ffffff; margin-top: 2px;">
-          <div style="font-family: 'Playfair Display', serif; font-size: 9.6pt; font-weight: 900; color: #000000; line-height: 1.22;">
-            ${rp.examStem}
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; color: #475569; margin-top: 1px;">
-            <strong>Stimulus Points:</strong> (1) ${rp.stimulus[0]}; (2) ${rp.stimulus[1]}.
-          </div>
-        </div>
-
-        <!-- 3-Column PEEL Structure Strip -->
-        <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4px; margin-top: 2px;">
-          ${rp.structureStrip
-            .map(
-              (ss) => `
-            <div style="border: 1px solid #000000; border-radius: 2px; padding: 2px 4px; background: #f8fafc;">
-              <strong style="font-family: 'Inter', sans-serif; font-size: 6.2pt; text-transform: uppercase; color: #000000; display: block; border-bottom: 0.8px solid #cbd5e1; padding-bottom: 1px; margin-bottom: 1px;">
-                ${ss.col}
-              </strong>
-              <span style="font-family: 'Georgia', serif; font-size: 6.2pt; line-height: 1.15; color: #1e293b; display: block;">
-                ${ss.text}
-              </span>
-            </div>`,
-            )
-            .join('')}
-        </div>
-
-        <!-- Connective & Word Bank Strip -->
-        <div style="border: 1px dashed #64748b; border-radius: 2px; padding: 2px 6px; background: #ffffff; font-family: 'Inter', sans-serif; font-size: 6.2pt; color: #334155; margin-top: 1px;">
-          <strong>Academic Connectives:</strong> ${rp.connectives}<br>
-          <strong>Historical Word Bank:</strong> ${rp.wordBank}
-        </div>
-      </div>
-
-      <!-- Ruled Writing Lined Canvas (Flex-Filled to Footer) -->
-      <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin-top: 2px; position: relative;">
-        <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.2px; background: #000000; z-index: 2;"></div>
-        <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0;">
-${linesHtml}        </div>
-      </div>
-
-      ${renderSpellingsStrip()}
-
-      ${renderFooterStrip(pageNum, cfg.rightPageQuip, totalPages)}
-    </div>
-  </div>`;
+      <div class="wb-ruled-stack" style="position: relative;">
+        <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.3px; background: #000000;"></div>
+        ${rows}
+      </div>`;
   }
-
-  if (rp.type === 'narrative_8') {
-    let linesHtml = '';
-    const numLines = 21;
-    for (let i = 0; i < numLines; i++) {
-      linesHtml += `          <div class="note-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>\n`;
-    }
-
-    return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • NARRATIVE ACCOUNT -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      
-      <div style="flex-shrink: 0; display: flex; flex-direction: column; gap: 2px;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #000000; padding-bottom: 2px;">
-          <div>
-            <span style="font-family: 'Inter', sans-serif; font-size: 8pt; font-weight: 900; background: #000000; color: #ffffff; padding: 1.5px 6px; border-radius: 2px; text-transform: uppercase;">
-              ${rp.badge}
-            </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 800; color: #000000; margin-left: 6px; text-transform: uppercase;">
-              ${rp.tariff}
-            </span>
-          </div>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; color: #475569;">
-            Key Stage 3 &bull; Causal Rigour
-          </span>
-        </div>
-
-        <div style="border: 1.2px solid #000000; border-left: 3.5px solid #000000; border-radius: 3px; padding: 3px 7px; background: #ffffff; margin-top: 2px;">
-          <div style="font-family: 'Playfair Display', serif; font-size: 9.6pt; font-weight: 900; color: #000000; line-height: 1.22;">
-            ${rp.examStem}
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; color: #475569; margin-top: 1px;">
-            <strong>Stimulus Points:</strong> (1) ${rp.stimulus[0]}; (2) ${rp.stimulus[1]}.
-          </div>
-        </div>
-
-        <div style="border: 1px dashed #64748b; border-radius: 2px; padding: 2px 6px; background: #ffffff; font-family: 'Inter', sans-serif; font-size: 6.2pt; color: #334155; margin-top: 1px;">
-          <strong>Chronological Connectives:</strong> ${rp.connectives}<br>
-          <strong>Key Vocabulary Bank:</strong> ${rp.wordBank}
-        </div>
-      </div>
-
-      <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin-top: 2px; position: relative;">
-        <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.2px; background: #000000; z-index: 2;"></div>
-        <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0;">
-${linesHtml}        </div>
-      </div>
-
-      ${renderSpellingsStrip()}
-
-      ${renderFooterStrip(pageNum, cfg.rightPageQuip, totalPages)}
-    </div>
-  </div>`;
-  }
-
-  if (rp.type === 'sources_8') {
-    let linesHtml = '';
-    const numLines = 19;
-    for (let i = 0; i < numLines; i++) {
-      linesHtml += `          <div class="note-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>\n`;
-    }
-
-    return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • SOURCE UTILITY -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      
-      <div style="flex-shrink: 0; display: flex; flex-direction: column; gap: 2px;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #000000; padding-bottom: 2px;">
-          <div>
-            <span style="font-family: 'Inter', sans-serif; font-size: 8pt; font-weight: 900; background: #000000; color: #ffffff; padding: 1.5px 6px; border-radius: 2px; text-transform: uppercase;">
-              ${rp.badge}
-            </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 800; color: #000000; margin-left: 6px; text-transform: uppercase;">
-              ${rp.tariff}
-            </span>
-          </div>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; color: #475569;">
-            Key Stage 3 &bull; Primary Evidence
-          </span>
-        </div>
-
-        <div style="border: 1.2px solid #000000; border-left: 3.5px solid #000000; border-radius: 3px; padding: 3px 7px; background: #ffffff; margin-top: 2px;">
-          <div style="font-family: 'Playfair Display', serif; font-size: 9.6pt; font-weight: 900; color: #000000; line-height: 1.22;">
-            ${rp.question}
-          </div>
-        </div>
-
-        <!-- Two Sources Box (Side-by-Side) -->
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 2px;">
-          ${rp.sources
-            .map(
-              (s) => `
-            <div style="border: 1px solid #000000; border-radius: 2px; padding: 3px 6px; background: #fdfbf7;">
-              <strong style="font-family: 'Inter', sans-serif; font-size: 6.8pt; text-transform: uppercase; color: #000000; display: block; border-bottom: 0.8px solid #000000; padding-bottom: 1px; margin-bottom: 2px;">
-                Source ${s.id}
-              </strong>
-              <div style="font-family: 'Georgia', serif; font-size: 6.5pt; line-height: 1.2; color: #000000; font-style: italic; margin-bottom: 2px;">
-                ${s.text}
-              </div>
-              <div style="font-family: 'Inter', sans-serif; font-size: 5.8pt; color: #475569;">
-                ${s.caption}
-              </div>
-            </div>`,
-            )
-            .join('')}
-        </div>
-
-        <div style="border: 1px dashed #64748b; border-radius: 2px; padding: 2px 6px; background: #ffffff; font-family: 'Inter', sans-serif; font-size: 6.0pt; color: #334155; margin-top: 1px;">
-          <strong>Sentence Starters:</strong> ${rp.stems}<br>
-          <strong>Word Bank:</strong> ${rp.wordBank}
-        </div>
-      </div>
-
-      <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin-top: 2px; position: relative;">
-        <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.2px; background: #000000; z-index: 2;"></div>
-        <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0;">
-${linesHtml}        </div>
-      </div>
-
-      ${renderSpellingsStrip()}
-
-      ${renderFooterStrip(pageNum, cfg.rightPageQuip, totalPages)}
-    </div>
-  </div>`;
-  }
-
-  // Type: split (Feature drill + Structured consequence)
-  let linesPartA = '';
-  for (let i = 0; i < 11; i++) {
-    linesPartA += `            <div class="note-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>\n`;
-  }
-  let linesPartB = '';
-  for (let i = 0; i < 11; i++) {
-    linesPartB += `            <div class="note-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>\n`;
-  }
-
-  return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • SPLIT QUESTION SPREAD -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      
-      <!-- Top Header -->
-      <div style="flex-shrink: 0; display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #000000; padding-bottom: 2px;">
-        <div>
-          <span style="font-family: 'Inter', sans-serif; font-size: 8pt; font-weight: 900; background: #000000; color: #ffffff; padding: 1.5px 6px; border-radius: 2px; text-transform: uppercase;">
-            DISCIPLINARY DRILLS
-          </span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 800; color: #000000; margin-left: 6px; text-transform: uppercase;">
-            Questions 1 &amp; 2 &bull; 8 Marks Total
-          </span>
-        </div>
-        <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; color: #475569;">
-          Key Stage 3 &bull; Core Knowledge Mastery
-        </span>
-      </div>
-
-      <!-- PART A: Feature Drill -->
-      <div style="flex: 1; display: flex; flex-direction: column; min-height: 0; margin-top: 3px;">
-        <div style="border: 1.2px solid #000000; border-left: 3.5px solid #000000; border-radius: 2px; padding: 2px 6px; background: #ffffff;">
-          <div style="display: flex; justify-content: space-between; align-items: baseline;">
-            <strong style="font-family: 'Inter', sans-serif; font-size: 7.2pt; text-transform: uppercase; color: #000000;">${rp.partA.badge}</strong>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; color: #475569;">${rp.partA.tariff}</span>
-          </div>
-          <div style="font-family: 'Playfair Display', serif; font-size: 8.8pt; font-weight: 900; color: #000000; line-height: 1.18; margin-top: 1px;">
-            ${rp.partA.question}
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 5.8pt; color: #475569; margin-top: 1px;">
-            <strong>Sentence Starter:</strong> ${rp.partA.stems}
-          </div>
-        </div>
-        <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin-top: 1px; position: relative;">
-          <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.2px; background: #000000; z-index: 2;"></div>
-          <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0;">
-${linesPartA}          </div>
-        </div>
-      </div>
-
-      <!-- PART B: Consequence Writing -->
-      <div style="flex: 1; display: flex; flex-direction: column; min-height: 0; margin-top: 3px;">
-        <div style="border: 1.2px solid #000000; border-left: 3.5px solid #000000; border-radius: 2px; padding: 2px 6px; background: #ffffff;">
-          <div style="display: flex; justify-content: space-between; align-items: baseline;">
-            <strong style="font-family: 'Inter', sans-serif; font-size: 7.2pt; text-transform: uppercase; color: #000000;">${rp.partB.badge}</strong>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; color: #475569;">${rp.partB.tariff}</span>
-          </div>
-          <div style="font-family: 'Playfair Display', serif; font-size: 8.8pt; font-weight: 900; color: #000000; line-height: 1.18; margin-top: 1px;">
-            ${rp.partB.question}
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 5.8pt; color: #475569; margin-top: 1px;">
-            <strong>Guidance:</strong> ${rp.partB.hint}
-          </div>
-        </div>
-        <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin-top: 1px; position: relative;">
-          <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.2px; background: #000000; z-index: 2;"></div>
-          <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0;">
-${linesPartB}          </div>
-        </div>
-      </div>
-
-      ${renderSpellingsStrip()}
-
-      ${renderFooterStrip(pageNum, cfg.rightPageQuip, totalPages)}
-    </div>
-  </div>`;
+  return `<div class="wb-ruled-stack">${rows}</div>`;
 }
 
 // ============================================================================
-// CENTREFOLD SPREAD: CENTER-SPINE SPECIFICATION MIND-MAP CANVAS (PAGES 10 & 11)
+// BUILD CANONICAL ENQUIRY CONFIGS (FROM data/cold_war.json)
 // ============================================================================
-function renderCentrefold(pLeftNum, pRightNum, totalPages = 20) {
-  const spineLeft = [
-    {
-      date: '1945',
-      title: 'Yalta, Potsdam &amp; Atomic Monopoly',
-      kt: 'Enq 1–2',
-      leftCue: '◂ Ideologies &amp; 4 Zones Split',
-      rightCue: 'Trinity Test &amp; Reparations ▸',
-    },
-    {
-      date: '1946–47',
-      title: 'Iron Curtain, Truman &amp; Marshall',
-      kt: 'Enq 3',
-      leftCue: '◂ Fulton &amp; Long Telegram',
-      rightCue: '$13bn Aid &amp; Cominform ▸',
-    },
-    {
-      date: '1948–55',
-      title: 'Berlin Blockade, NATO &amp; Warsaw',
-      kt: 'Enq 3',
-      leftCue: '◂ Stalin Severed Routes',
-      rightCue: 'Operation Vittles &amp; Blocs ▸',
-    },
-    {
-      date: '1961–62',
-      title: 'Berlin Wall &amp; Cuban Missile Crisis',
-      kt: 'Enq 4 &amp; 6',
-      leftCue: '◂ Wall Built &amp; U-2 Film',
-      rightCue: 'Quarantine &amp; Secret Swap ▸',
-    },
-  ];
+function buildLessonConfigs() {
+  const rawLessons = loadCanonicalUnitLessons(UNIT_ID).slice(0, 7);
 
-  const spineRight = [
-    {
-      date: '1950–53',
-      title: 'Korean War &amp; Domino Theory',
-      kt: 'Enq 5',
-      leftCue: '◂ PRC 1949 &amp; 38th Split',
-      rightCue: 'Inchon, China &amp; Stalemate ▸',
-    },
-    {
-      date: '1954–75',
-      title: 'Vietnam War &amp; Tet Offensive',
-      kt: 'Enq 5',
-      leftCue: '◂ Tonkin &amp; US Firepower',
-      rightCue: 'Cu Chi, Tet &amp; Saigon Fall ▸',
-    },
-    {
-      date: '1979–88',
-      title: 'Afghan War, SDI &amp; Gorbachev',
-      kt: 'Enq 6',
-      leftCue: '◂ Soviet Quagmire &amp; Reagan',
-      rightCue: 'Glasnost, Perestroika &amp; INF ▸',
-    },
-    {
-      date: '1989–91',
-      title: 'Berlin Wall Fall &amp; USSR Collapse',
-      kt: 'Enq 6–7',
-      leftCue: '◂ 9 Nov Wall Breached',
-      rightCue: '1991 Coup &amp; Global Legacy ▸',
-    },
-  ];
+  const baseConfigs = rawLessons.map((lesson, idx) => {
+    const num = idx + 1;
+    const basePage = getLessonBasePage(idx);
+    const cleanTitle = String(lesson.title || `Enquiry ${num}`).replace(/^Enquiry\s+\d+\s*:\s*/i, '');
+    const stages = (lesson.workbook_stages || []).slice(0, 5).map((st, sIdx) => ({
+      stage: sIdx + 1,
+      dates: st.date || st.dates || '',
+      title: st.title || `Stage ${sIdx + 1}`,
+      paraRef: st.paraRef || st.para_ref || `[${num}.${sIdx + 1}]`,
+      question: st.questionHeading || st.question || st.heading || '',
+      notesLines: sIdx < 3 ? 6 : 5,
+    }));
 
-  const renderSpineNodes = (nodes) =>
-    nodes
-      .map(
-        (n) => `
-        <div style="position: relative; z-index: 2; flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 0; padding: 6px 0;">
-          <div style="display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%;">
-            <div style="flex: 1; text-align: right; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 700; color: #000000; text-transform: uppercase; letter-spacing: 0.25px; white-space: nowrap;">
-              ${n.leftCue}
-            </div>
-            <div style="background: #000000; color: #ffffff; padding: 4.5px 14px; border-radius: 20px; font-family: 'Inter', sans-serif; font-size: 8.3pt; font-weight: 900; text-align: center; white-space: nowrap; display: inline-flex; align-items: center; gap: 7px; box-shadow: 0 0 0 6px #ffffff; border: 1.5px solid #000000;">
-              <span style="background: #ffffff; color: #000000; padding: 1.5px 6.5px; border-radius: 10px; font-size: 7.1pt; font-weight: 900;">${n.date}</span>
-              <span>${n.title}</span>
-              <span style="font-size: 6.8pt; font-weight: 700; color: #ffffff;">(${n.kt})</span>
-            </div>
-            <div style="flex: 1; text-align: left; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 700; color: #000000; text-transform: uppercase; letter-spacing: 0.25px; white-space: nowrap;">
-              ${n.rightCue}
-            </div>
-          </div>
-        </div>`,
-      )
-      .join('');
+    const task0 = (lesson.tasks || [])[0] || {};
+    return {
+      id: lesson.id || `lesson_${num}`,
+      lessonNum: num,
+      basePage,
+      title: cleanTitle,
+      fullTitle: lesson.title || `Enquiry ${num}: ${cleanTitle}`,
+      enquiry: lesson.enquiry || lesson.enquiryQuestion || lesson.enquiry_question || '',
+      stages,
+      vocab: (lesson.vocab || []).slice(0, 6),
+      recto: lesson.workbook_recto || {},
+      rightPage: {
+        tariff: task0.tariff || task0.title || 'Enquiry Writing • KS3 Year 9',
+        question: task0.question || lesson.enquiry || '',
+        structureStrip: task0.scaffolding?.structure_strip || [],
+        wordBank: task0.word_bank || task0.scaffolding?.word_bank || [],
+      },
+    };
+  });
 
-  const leftHtml = `
-  <!-- PAGE ${pLeftNum}: CENTREFOLD MIND-MAP CANVAS PART 1 -->
-  <div class="page page-container verso-page" id="page-${pLeftNum}" style="padding: 4mm 6mm; color: #000000;">
-    <div class="page-body-full" style="position: relative;">
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 4px; display: flex; justify-content: space-between; align-items: flex-start; gap: 6px;">
-        <div style="flex: 1; min-width: 0;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">
-              CENTREFOLD SPREAD &bull; PART 1
-            </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-              YEAR 9 COLD WAR &bull; CURRICULUM ANCHORS (1945–1962)
-            </span>
-          </div>
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 11.2pt; color: #000000; margin: 1px 0 2px 0; font-weight: 900; line-height: 1.15;">
-            Broken Alliance, Containment, Berlin Crises &amp; Nuclear Brinkmanship
-          </h2>
-          <div style="border: 1.2px solid #000000; border-radius: 2.5px; background: #ffffff; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 7.2pt; color: #000000; line-height: 1.22;">
-            <strong>REVISION MIND-MAP CANVAS:</strong> Scan the QR code for the interactive Mind-Map or use each lesson’s summary to branch out your key facts across the open page (Origins &amp; Flashpoints to the left &bull; Allied Actions &amp; Outcomes to the right).
-          </div>
-        </div>
-        ${renderVersoLessonQr({ hubUrl: 'https://historyrevisionhub.co.uk/?view=mindmap&unit=cold_war', label: 'Mind-Map', sizeMm: 13.5 })}
-      </div>
-
-      <div style="position: relative; flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin: 6px 0 2px 0;">
-        <div style="position: absolute; left: 50%; top: 15px; bottom: 15px; width: 2.5px; background: #000000; transform: translateX(-50%); z-index: 1;"></div>
-        ${renderSpineNodes(spineLeft)}
-      </div>
-
-      <div style="display: flex; justify-content: flex-end; align-items: center; padding: 0 2px 1px 0;">
-        <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; color: #000000; text-transform: uppercase;">
-          Specification Spine Continues to Proxy Wars, Gorbachev &amp; USSR Collapse (Page 11) ➔
-        </span>
-      </div>
-
-      ${renderFooterStrip(pLeftNum, 'Superpower Relations &amp; The Cold War (1945–1991) &bull; Centrefold Specification Spine (Part 1).', totalPages)}
-    </div>
-  </div>`;
-
-  const rightHtml = `
-  <!-- PAGE ${pRightNum}: CENTREFOLD MIND-MAP CANVAS PART 2 -->
-  <div class="page page-container recto-page" id="page-${pRightNum}" style="padding: 4mm 6mm; color: #000000;">
-    <div class="page-body-full" style="position: relative;">
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 4px; display: flex; justify-content: space-between; align-items: flex-start; gap: 6px;">
-        <div style="flex: 1; min-width: 0;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">
-              CENTREFOLD SPREAD &bull; PART 2
-            </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-              YEAR 9 COLD WAR &bull; CURRICULUM ANCHORS (1950–1991)
-            </span>
-          </div>
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 11.2pt; color: #000000; margin: 1px 0 2px 0; font-weight: 900; line-height: 1.15;">
-            Asian Proxy Wars, Gorbachev&rsquo;s Reforms, Fall of the Wall &amp; Soviet Collapse
-          </h2>
-          <div style="border: 1.2px solid #000000; border-radius: 2.5px; background: #ffffff; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 7.2pt; color: #000000; line-height: 1.22;">
-            <strong>REVISION MIND-MAP CANVAS:</strong> Scan the QR code for the interactive Living Timeline or use each lesson’s summary to branch out your key facts across the open page (Proxy Escalation &amp; Pressures to the left &bull; Reforms &amp; Collapse to the right).
-          </div>
-        </div>
-        ${renderVersoLessonQr({ hubUrl: 'https://historyrevisionhub.co.uk/?view=timeline&unit=cold_war', label: 'Timeline', sizeMm: 13.5 })}
-      </div>
-
-      <div style="position: relative; flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin: 6px 0 2px 0;">
-        <div style="position: absolute; left: 50%; top: 15px; bottom: 15px; width: 2.5px; background: #000000; transform: translateX(-50%); z-index: 1;"></div>
-        ${renderSpineNodes(spineRight)}
-      </div>
-
-      <div style="display: flex; justify-content: flex-end; align-items: center; padding: 0 2px 1px 0;">
-        <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; color: #000000; text-transform: uppercase;">
-          Cold War Specification Spine Complete (1945–1991) ➔
-        </span>
-      </div>
-
-      ${renderFooterStrip(pRightNum, 'Superpower Relations &amp; The Cold War (1945–1991) &bull; Centrefold Specification Spine (Part 2).', totalPages)}
-    </div>
-  </div>`;
-
-  return leftHtml + '\n' + rightHtml;
+  applyCanonicalStageOverrides(UNIT_ID, baseConfigs);
+  return baseConfigs;
 }
 
 // ============================================================================
-// PAGE 18: DISCIPLINARY WRITING SCAFFOLDING & MASTER MODEL ANSWERS
+// OPEN CORNELL NOTES SPREAD (SHARED COMPONENT — ALL 5 STAGES AT TOP)
+// Stage 1 Worked Cornell Shorthand ONLY on Enquiry 1 Page 2 Lines 1–3
 // ============================================================================
-function renderModelAnswersPage(pageNum = 18, totalPages = 20) {
-  const isEven = pageNum % 2 === 0;
-  const pageClass = isEven ? 'verso-page' : 'recto-page';
-
-  return `
-  <!-- PAGE ${pageNum}: DISCIPLINARY WRITING SCAFFOLDING & MODEL ANSWERS -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      
-      <!-- Page Header -->
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 4px; display: flex; justify-content: space-between; align-items: baseline;">
-        <div>
-          <span style="font-family: 'Inter', sans-serif; font-size: 8pt; font-weight: 900; background: #000000; color: #ffffff; padding: 1.5px 6px; border-radius: 2px; text-transform: uppercase;">
-            WRITING SCAFFOLDING PORTFOLIO
-          </span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 800; color: #000000; margin-left: 6px; text-transform: uppercase;">
-            Master Model Answers &bull; Questions 1–3
-          </span>
-        </div>
-        <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; color: #475569;">
-          Key Stage 3 &bull; Disciplinary Rigour
-        </span>
-      </div>
-
-      <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 4px; min-height: 0; margin-bottom: 3px;">
-        
-        <!-- MODEL 1: Question 1 Feature Drill (4 marks) -->
-        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 4px 7px; background: #ffffff;">
-          <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #000000; padding-bottom: 2px; margin-bottom: 3px;">
-            <strong style="font-family: 'Playfair Display', serif; font-size: 9.8pt; color: #000000; font-weight: 900;">
-              Model Answer 1 &bull; Describe Two Features Drill [4 Marks]
-            </strong>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7pt; font-weight: 800; background: #000000; color: #ffffff; padding: 1px 5px; border-radius: 2px;">
-              SCORE: 4/4
-            </span>
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 700; color: #1e293b; margin-bottom: 2px;">
-            Task: Describe two features of the ideological differences between the USA and the USSR in 1945. [4 marks]
-          </div>
-          <div style="font-family: 'Georgia', serif; font-size: 7.6pt; line-height: 1.25; color: #000000;">
-            <p style="margin: 0 0 2px 0;">
-              <strong>Feature 1:</strong> One key ideological difference was their conflicting economic models. <strong>Detail:</strong> The United States operated on free-market capitalism, private property, and corporate enterprise, whereas the Soviet Union enforced a state-controlled command economy where the government owned all land, factories, and resources according to Marxist-Leninist principles.
-            </p>
-            <p style="margin: 0;">
-              <strong>Feature 2:</strong> A second fundamental difference lay in their political structures. <strong>Detail:</strong> The American political system was a liberal democracy with multi-party elections, free speech, and constitutional rights, whereas the USSR was a totalitarian one-party state governed exclusively by the Communist Party with zero permitted political opposition.
-            </p>
-          </div>
-          <div style="border-top: 1px dashed #cbd5e1; margin-top: 3px; padding-top: 2px; font-family: 'Inter', sans-serif; font-size: 6.8pt; color: #334155; font-style: italic;">
-            <strong>Examiner Breakdown:</strong> Full marks awarded. Two distinct, accurate features identified with precise supporting knowledge (command economy vs free enterprise, multi-party democracy vs one-party totalitarian rule).
-          </div>
-        </div>
-
-        <!-- MODEL 2: Question 2 Consequence Writing (4 marks) -->
-        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 4px 7px; background: #ffffff;">
-          <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #000000; padding-bottom: 2px; margin-bottom: 3px;">
-            <strong style="font-family: 'Playfair Display', serif; font-size: 9.8pt; color: #000000; font-weight: 900;">
-              Model Answer 2 &bull; Explain One Consequence [4 Marks]
-            </strong>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7pt; font-weight: 800; background: #000000; color: #ffffff; padding: 1px 5px; border-radius: 2px;">
-              SCORE: 4/4
-            </span>
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 700; color: #1e293b; margin-bottom: 2px;">
-            Task: Explain one consequence of the Truman Doctrine (March 1947) for superpower relations. [4 marks]
-          </div>
-          <div style="font-family: 'Georgia', serif; font-size: 7.6pt; line-height: 1.25; color: #000000;">
-            <p style="margin: 0;">
-              One significant consequence of the Truman Doctrine was that the United States formally abandoned its traditional policy of peacetime isolationism in favour of active global containment. President Truman explicitly pledged $400 million in economic and military aid to Greece and Turkey, declaring that the US would support "free peoples resisting attempted subjugation by armed minorities or outside pressures." <strong>As a direct result</strong>, the world was explicitly bifurcated into two mutually hostile ideological camps. <strong>Consequently</strong>, Stalin viewed this announcement as an open declaration of economic and military warfare, accelerating the establishment of Cominform in September 1947 to enforce ideological discipline across Soviet satellite states.
-            </p>
-          </div>
-          <div style="border-top: 1px dashed #cbd5e1; margin-top: 3px; padding-top: 2px; font-family: 'Inter', sans-serif; font-size: 6.8pt; color: #334155; font-style: italic;">
-            <strong>Examiner Breakdown:</strong> Full marks awarded. Clearly identifies a specific historical consequence (end of isolationism / active containment), supports with concrete data ($400M, Greece &amp; Turkey), and explains the resultant Soviet reaction (Cominform).
-          </div>
-        </div>
-
-        <!-- MODEL 3: Question 3 Forensic Source Utility (8 marks) -->
-        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 4px 7px; background: #ffffff;">
-          <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #000000; padding-bottom: 2px; margin-bottom: 3px;">
-            <strong style="font-family: 'Playfair Display', serif; font-size: 9.8pt; color: #000000; font-weight: 900;">
-              Model Answer 3 &bull; Forensic Source Utility [8 Marks]
-            </strong>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7pt; font-weight: 800; background: #000000; color: #ffffff; padding: 1px 5px; border-radius: 2px;">
-              SCORE: 8/8
-            </span>
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 700; color: #1e293b; margin-bottom: 2px;">
-            Task: How useful is Source A (Ernest Bevin's speech) for an enquiry into the Allied response to the Berlin Blockade? [8 marks]
-          </div>
-          <div style="font-family: 'Georgia', serif; font-size: 7.4pt; line-height: 1.24; color: #000000;">
-            <p style="margin: 0 0 2px 0;">
-              <strong>Content &amp; Context:</strong> Source A is exceptionally useful because it provides direct evidence of the British government’s official determination to resist Soviet coercion in Berlin without triggering armed conflict. Bevin explicitly identifies Stalin’s tactic—using starvation of 2.5 million West Berliners to force an Allied retreat—and states Britain’s counter-strategy of supplying the city entirely by air. This is closely corroborated by historical facts: the Western Allies launched Operation Vittles, delivering over 2.3 million tons of food, fuel, and coal across 278,000 flights, ultimately forcing Stalin to lift the blockade in May 1949.
-            </p>
-            <p style="margin: 0;">
-              <strong>Provenance &amp; Limitations:</strong> The provenance strongly enhances its utility as an authoritative statement of state policy. Delivered in the House of Commons by the British Foreign Secretary in June 1948, it reveals the immediate geopolitical calculation of the British Cabinet. However, an analytical limitation is its political purpose: Bevin is speaking publicly to maintain parliamentary and national morale, so he intentionally downplays the catastrophic logistical risks of the early airlift and the genuine Allied fears of an accidental military confrontation. Overall, Source A remains a primary benchmark for understanding Allied political resolve.
-            </p>
-          </div>
-          <div style="border-top: 1px dashed #cbd5e1; margin-top: 3px; padding-top: 2px; font-family: 'Inter', sans-serif; font-size: 6.8pt; color: #334155; font-style: italic;">
-            <strong>Examiner Breakdown:</strong> Level 3 (8/8). Evaluates content with contextual corroboration, interrogates provenance (official ministerial statement vs morale-building purpose), and reaches a balanced, sustained judgment on historical utility.
-          </div>
-        </div>
-
-      </div>
-
-      ${renderFooterStrip(pageNum, 'Master writing scaffolds: Explicit paragraph structure and precise historical data secure top examination marks.', totalPages)}
-    </div>
-  </div>`;
-}
-
-// ============================================================================
-// PAGE 19: EXTENDED EVALUATIVE ESSAY MODEL ANSWER & ARCHIVAL PROVENANCE
-// ============================================================================
-function renderEvaluativeEssayModelPage(pageNum = 19, totalPages = 20) {
-  const isEven = pageNum % 2 === 0;
-  const pageClass = isEven ? 'verso-page' : 'recto-page';
-
-  return `
-  <!-- PAGE ${pageNum}: GRADE 9 EXTENDED ESSAY EXEMPLAR & ARCHIVAL PROVENANCE -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      
-      <!-- Page Header -->
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 4px; display: flex; justify-content: space-between; align-items: baseline;">
-        <div>
-          <span style="font-family: 'Inter', sans-serif; font-size: 8pt; font-weight: 900; background: #000000; color: #ffffff; padding: 1.5px 6px; border-radius: 2px; text-transform: uppercase;">
-            EXTENDED WRITING EXEMPLAR
-          </span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 800; color: #000000; margin-left: 6px; text-transform: uppercase;">
-            Question 5 Model Essay &bull; Grade 9 Standard
-          </span>
-        </div>
-        <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; color: #475569;">
-          Cross-Curricular GCSE Bridging
-        </span>
-      </div>
-
-      <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 4px; min-height: 0; margin-bottom: 3px;">
-        
-        <!-- Question Prompt & Overview -->
-        <div style="border: 1.2px solid #000000; border-left: 3.5px solid #000000; border-radius: 3px; padding: 3px 7px; background: #ffffff;">
-          <div style="font-family: 'Playfair Display', serif; font-size: 9.6pt; font-weight: 900; color: #000000; line-height: 1.22;">
-            ‘The development of nuclear weapons was the primary reason the Cold War never escalated into direct military conflict between the superpowers.’ How far do you agree? [12 marks]
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; color: #475569; margin-top: 1px;">
-            <strong>Stimulus Points:</strong> (1) Mutually Assured Destruction (MAD) during crises like Cuba (1962); (2) Superpower willingness to wage proxy wars across the Global South.
-          </div>
-        </div>
-
-        <!-- The Exemplar Essay -->
-        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 5px 8px; background: #ffffff; font-family: 'Georgia', serif; font-size: 7.2pt; line-height: 1.26; color: #000000;">
-          <p style="margin: 0 0 3px 0;">
-            To a significant extent, it can be argued that the development of nuclear weapons and the resulting doctrine of Mutually Assured Destruction (MAD) was the decisive factor preventing direct military conflict between the United States and the Soviet Union. However, while nuclear terror averted World War Three in Europe, it did not create genuine peace; instead, it displaced superpower violence into devastating proxy wars across Asia, Africa, and Latin America.
-          </p>
-          <p style="margin: 0 0 3px 0;">
-            <strong>On the one hand</strong>, the catastrophic destructiveness of thermonuclear weapons created an unprecedented psychological barrier against all-out war. Once the Soviet Union tested its atomic bomb in 1949 and both powers deployed intercontinental ballistic missiles (ICBMs) in the late 1950s, any direct clash guaranteed total mutual annihilation. This deterrent mechanism was acutely demonstrated during the Cuban Missile Crisis of October 1962. When faced with the prospect of nuclear warheads striking Washington and Moscow within twenty minutes, both Kennedy and Khrushchev recoiled from military airstrikes, opting for backchannel diplomacy, a naval quarantine, and the secret removal of Jupiter missiles from Turkey. Without nuclear weapons, conventional military doctrine would almost certainly have dictated a preemptive American invasion of Cuba.
-          </p>
-          <p style="margin: 0 0 3px 0;">
-            <strong>On the other hand</strong>, nuclear deterrence did not stop conflict; it merely altered its geography and form. Recognizing that direct engagement was suicidal, the superpowers competed through conventional proxy wars. In Korea (1950–1953) and Vietnam (1965–1975), American forces fought communist armies armed with Soviet and Chinese equipment, resulting in over five million deaths. Similarly, the superpowers waged intense covert campaigns through intelligence services—such as CIA-backed coups in Iran (1953) and Guatemala (1954), and the bloody Soviet invasion of Afghanistan (1979). In these peripheral arenas, the absence of nuclear weapons on the battlefield allowed violence to be pursued with unrestrained brutality.
-          </p>
-          <p style="margin: 0;">
-            <strong>In conclusion</strong>, nuclear weapons were unquestionably the primary reason why the superpowers never clashed directly in Europe. MAD functioned as an absolute ceiling, ensuring that whenever tensions reached the precipice, leaders were forced to compromise. However, this nuclear peace was purchased at the catastrophic cost of proxy warfare in the developing world, where over twenty million lives were sacrificed in what was, for them, an intensely hot war.
-          </p>
-        </div>
-
-        <!-- Archival Provenance & Academic Rights Matrix -->
-        <div style="border: 1.2px solid #000000; border-radius: 3px; padding: 4px 7px; background: #f8fafc;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; color: #000000; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 2px; margin-bottom: 3px;">
-            Archival Rights &amp; Provenance Guarantee &bull; Academic Neutrality
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.6pt; line-height: 1.22; color: #334155;">
-            All primary photographic plates, political cartoons, and documentary extracts in this workbook are verified historical artifacts held by official national repositories: <strong>The National Archives (UK)</strong>, <strong>National Archives and Records Administration (NARA, USA)</strong>, <strong>Imperial War Museum (IWM)</strong>, <strong>John F. Kennedy Presidential Library</strong>, and <strong>The Wilson Center Cold War International History Project</strong>. Every asset is published under UK Educational Fair Dealing (CDPA 1988), Crown Copyright, or Public Domain. <strong>STRICTLY ZERO AI GENERATION</strong>: Historical integrity, disciplinary accuracy, and complete commercial neutrality are unconditionally guaranteed.
-          </div>
-        </div>
-
-      </div>
-
-      ${renderFooterStrip(pageNum, 'The History Revision Hub &bull; Master Provenance &amp; Disciplinary Writing Standard 2026', totalPages)}
-    </div>
-  </div>`;
-}
-
-// ============================================================================
-// PAGE 1: MASTER FRONT COVER
-// ============================================================================
-function renderCoverPage() {
-  const heroImageBase64 = getBase64Image('/images/cold_war_cover.jpg') || getBase64Image('/images/cold_war/yalta_conference_1945.jpg');
-
-  return `
-  <!-- PAGE 1: MASTER FRONT COVER -->
-  <div class="page page-container verso-page" id="page-1" style="padding: 4mm 6mm; background: #ffffff;">
-    <div class="page-body-full" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%;">
-      
-      <!-- Top Masthead Strip -->
-      <div style="border-bottom: 2.5px solid #0f172a; padding-bottom: 3px; display: flex; justify-content: space-between; align-items: flex-end;">
-        <div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 9.0pt; font-weight: 900; color: #0f172a; letter-spacing: 1.2px; text-transform: uppercase;" data-department-name="The History Revision Hub">
-            <span class="school-brand-target">The History Revision Hub</span> &bull; Key Stage 3 Disciplinary Curriculum
-          </div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 700; color: #475569; text-transform: uppercase; letter-spacing: 0.6px; margin-top: 1px;">
-            Year 9 Master Classroom Workbook &bull; 20-Page Saddle-Stitch Edition
-          </div>
-        </div>
-        <div style="display: flex; gap: 4px; align-items: center;">
-          <span style="background: #0f172a; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 8pt; font-weight: 900; padding: 2.5px 8px; border-radius: 2px; letter-spacing: 0.5px;">
-            UNIT 9
-          </span>
-          <span style="background: #1e3a8a; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 8pt; font-weight: 900; padding: 2.5px 8px; border-radius: 2px; letter-spacing: 0.5px;">
-            1945–1991
-          </span>
-        </div>
-      </div>
-
-      <!-- Pupil Details Strip -->
-      <div style="border: 1.5px solid #0f172a; border-radius: 3px; padding: 4.5px 12px; background: #ffffff; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 14px; align-items: center; margin: 3px 0 4px 0;">
-        <div style="display: flex; align-items: baseline;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 8.5pt; color: #0f172a; text-transform: uppercase; margin-right: 8px;">Pupil Name:</strong>
-          <div style="flex: 1; border-bottom: 1.5px solid #0f172a; height: 14px;"></div>
-        </div>
-        <div style="display: flex; align-items: baseline;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 8.5pt; color: #0f172a; text-transform: uppercase; margin-right: 8px;">Class:</strong>
-          <div style="flex: 1; border-bottom: 1.5px solid #0f172a; height: 14px;"></div>
-        </div>
-        <div style="display: flex; align-items: baseline;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 8.5pt; color: #0f172a; text-transform: uppercase; margin-right: 8px;">Teacher:</strong>
-          <div style="flex: 1; border-bottom: 1.5px solid #0f172a; height: 14px;"></div>
-        </div>
-      </div>
-
-      <!-- Striking Monumental Title Block -->
-      <div style="text-align: center; border: 1.5px solid #0f172a; border-radius: 3px; background: #fafaf9; padding: 6px 10px; margin-bottom: 4px; box-shadow: 0 1px 3px rgba(0,0,0,0.04);">
-        <div style="display: inline-flex; align-items: center; gap: 8px; margin-bottom: 2px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; letter-spacing: 1.5px; text-transform: uppercase; color: #1e3a8a;">
-            SUPERPOWER RELATIONS &bull; 20TH-CENTURY GLOBAL CONFLICT
-          </span>
-        </div>
-        <h1 style="font-family: 'Cinzel', serif; font-size: 32pt; font-weight: 900; color: #090d16; margin: 1px 0 2px 0; line-height: 1.0; letter-spacing: 3px; text-transform: uppercase;">
-          THE COLD WAR
-        </h1>
-        <div style="display: flex; justify-content: center; align-items: center; gap: 10px; margin: 2px 0;">
-          <div style="height: 1px; width: 36px; background: #1e3a8a;"></div>
-          <span style="font-family: 'Inter', sans-serif; font-size: 10.0pt; letter-spacing: 2px; color: #991b1b; font-weight: 800; text-transform: uppercase;">
-            Ideology &bull; Brinkmanship &bull; Global Flashpoints (1945–1991)
-          </span>
-          <div style="height: 1px; width: 36px; background: #1e3a8a;"></div>
-        </div>
-        <div style="font-family: 'Playfair Display', serif; font-size: 11.0pt; font-style: italic; font-weight: 700; color: #334155; margin-top: 1px;">
-          Superpower Rivalry on the Brink of Nuclear Annihilation
-        </div>
-      </div>
-
-      <!-- Prominent Enquiry Question Placement -->
-      <div style="border: 1.5px solid #0f172a; border-left: 5px solid #1e3a8a; border-radius: 3px; padding: 4px 10px; background: #fdfbf7; margin-bottom: 4px;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; color: #1e3a8a; text-transform: uppercase; letter-spacing: 0.6px;">
-            OVERARCHING HISTORICAL ENQUIRY QUESTION
-          </span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; color: #475569; text-transform: uppercase;">
-            PEARSON GCSE BRIDGING STANDARD
-          </span>
-        </div>
-        <div style="font-family: 'Playfair Display', serif; font-size: 10.6pt; font-weight: 900; color: #090d16; line-height: 1.22;">
-          "How did ideological rivalry divide the globe into hostile nuclear blocs, and was the Cold War ever truly 'cold'?"
-        </div>
-      </div>
-
-      <!-- Hero Primary Archival Plate -->
-      <div style="border: 1.8px solid #0f172a; border-radius: 4px; overflow: hidden; background: #ffffff; box-shadow: 0 2px 6px rgba(0,0,0,0.08); margin-bottom: 4px;">
-        <div style="height: 70mm; width: 100%; overflow: hidden; background: #0f172a; display: flex; align-items: center; justify-content: center;">
-          ${
-            heroImageBase64
-              ? `<img src="${heroImageBase64}" style="height: 100%; width: auto; max-width: 100%; object-fit: contain; display: block; box-shadow: 0 2px 10px rgba(0,0,0,0.5); border: 1px solid rgba(255,255,255,0.12);" alt="The Big Three at the Yalta Conference (1945)" />`
-              : `<div style="font-family: 'Inter', sans-serif; font-size: 11pt; color: #94a3b8; font-weight: bold;">[Primary Archival Plate: The Yalta Summit, February 1945]</div>`
-          }
-        </div>
-        <div style="padding: 3.5px 8px; background: #0f172a; color: #ffffff; display: flex; justify-content: space-between; align-items: center; font-size: 7.0pt; font-family: 'Inter', sans-serif;">
-          <span><strong style="color: #fde047;">Archival Plate:</strong> Prime Minister Winston Churchill, President Franklin D. Roosevelt, and Premier Joseph Stalin at Livadia Palace, Yalta (Feb 1945)</span>
-          <span style="color: #93c5fd; font-weight: 700; white-space: nowrap;">NATIONAL ARCHIVES (NARA) &bull; IMPERIAL WAR MUSEUM</span>
-        </div>
-      </div>
-
-      <!-- Unit Narrative Overview Blurb -->
-      <div style="border: 1.4px solid #0f172a; border-left: 5px solid #1e3a8a; border-radius: 3px; background: #fdfbf7; padding: 6px 10px; margin-bottom: 4px;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px; border-bottom: 1px solid #e2e8f0; padding-bottom: 2px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; color: #0f172a; letter-spacing: 0.8px;">
-            HISTORICAL NARRATIVE OVERVIEW &bull; 1945–1991
-          </span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; color: #1e3a8a; text-transform: uppercase; letter-spacing: 0.5px;">
-            SUPERPOWER CONFLICT SYNOPSIS
-          </span>
-        </div>
-        <p style="font-family: 'Georgia', serif; font-size: 9.2pt; color: #0f172a; line-height: 1.42; margin: 0; text-align: justify;">
-          For forty-six years following the defeat of Nazi Germany, the United States and the Soviet Union stood locked in an apocalyptic confrontation between capitalist democracy and Marxist communism. Armed with thousands of thermonuclear warheads capable of extinguishing human civilisation, the superpowers competed through proxy warfare, espionage, space exploration, and ideological brinkmanship. Across seven rigorous enquiries, pupils investigate the origin of the Iron Curtain, the Berlin Airlift, the Cuban Missile Crisis, the proxy bloodshed in Korea and Vietnam, the fall of the Berlin Wall in 1989, and the collapse of the Soviet Union in 1991.
-        </p>
-      </div>
-
-      <!-- Canonical Enquiries Scheme of Learning Directory -->
-      <div style="border: 1.5px solid #0f172a; border-radius: 4px; overflow: hidden; margin-bottom: 4px; background: #ffffff;">
-        <div style="background: #0f172a; color: #ffffff; padding: 3px 8px; display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif;">
-          <span style="font-size: 7.6pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.8px;">
-            Canonical Enquiries &bull; Scheme of Learning Directory
-          </span>
-          <span style="font-size: 7.0pt; font-weight: 700; color: #93c5fd; letter-spacing: 0.5px; text-transform: uppercase;">
-            7 Rigorous Enquiries &bull; 20-Page Saddle-Stitch Edition
-          </span>
-        </div>
-        <table style="width: 100%; border-collapse: collapse; font-family: 'Inter', sans-serif;">
-          <thead>
-            <tr style="background: #f1f5f9; border-bottom: 1.2px solid #0f172a; font-size: 7.0pt; font-weight: 900; text-transform: uppercase; color: #0f172a;">
-              <th style="padding: 2.5px 6px; text-align: left; width: 68px; border-right: 1px solid #cbd5e1;">Enquiry</th>
-              <th style="padding: 2.5px 8px; text-align: left; border-right: 1px solid #cbd5e1;">Focus &bull; Key Enquiry Question</th>
-              <th style="padding: 2.5px 6px; text-align: center; width: 56px; border-right: 1px solid #cbd5e1;">Pages</th>
-              <th style="padding: 2.5px 4px; text-align: center; width: 44px; border-right: 1px solid #cbd5e1;">Taught</th>
-              <th style="padding: 2.5px 4px; text-align: center; width: 44px;">Revised</th>
-            </tr>
-          </thead>
-          <tbody style="font-size: 7.2pt; color: #0f172a;">
-            <tr style="border-bottom: 1px solid #e2e8f0;">
-              <td style="padding: 3.5px 6px; border-right: 1px solid #cbd5e1; font-weight: 800; color: #1e3a8a;">Enquiry 01</td>
-              <td style="padding: 3.5px 8px; border-right: 1px solid #cbd5e1;">
-                <div style="font-weight: 800; color: #0f172a;">Ideological Clash: Capitalism vs Communism</div>
-                <div style="font-family: 'Georgia', serif; font-size: 6.8pt; font-style: italic; color: #475569; margin-top: 0.5px;">Why could Capitalism and Communism never peacefully coexist?</div>
-              </td>
-              <td style="padding: 3.5px 6px; text-align: center; border-right: 1px solid #cbd5e1; font-weight: 700; color: #475569;">pp. 2–3</td>
-              <td style="text-align: center; border-right: 1px solid #cbd5e1;"><div style="width: 11px; height: 11px; border: 1.2px solid #0f172a; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div></td>
-              <td style="text-align: center;"><div style="width: 11px; height: 11px; border: 1.2px solid #0f172a; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div></td>
-            </tr>
-            <tr style="border-bottom: 1px solid #e2e8f0; background: #fafaf9;">
-              <td style="padding: 3.5px 6px; border-right: 1px solid #cbd5e1; font-weight: 800; color: #1e3a8a;">Enquiry 02</td>
-              <td style="padding: 3.5px 8px; border-right: 1px solid #cbd5e1;">
-                <div style="font-weight: 800; color: #0f172a;">Yalta to Potsdam (1945): Broken Alliance</div>
-                <div style="font-family: 'Georgia', serif; font-size: 6.8pt; font-style: italic; color: #475569; margin-top: 0.5px;">How did wartime allies become bitter rivals?</div>
-              </td>
-              <td style="padding: 3.5px 6px; text-align: center; border-right: 1px solid #cbd5e1; font-weight: 700; color: #475569;">pp. 4–5</td>
-              <td style="text-align: center; border-right: 1px solid #cbd5e1;"><div style="width: 11px; height: 11px; border: 1.2px solid #0f172a; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div></td>
-              <td style="text-align: center;"><div style="width: 11px; height: 11px; border: 1.2px solid #0f172a; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div></td>
-            </tr>
-            <tr style="border-bottom: 1px solid #e2e8f0;">
-              <td style="padding: 3.5px 6px; border-right: 1px solid #cbd5e1; font-weight: 800; color: #1e3a8a;">Enquiry 03</td>
-              <td style="padding: 3.5px 8px; border-right: 1px solid #cbd5e1;">
-                <div style="font-weight: 800; color: #0f172a;">The Iron Curtain &amp; Berlin Blockade (1948–49)</div>
-                <div style="font-family: 'Georgia', serif; font-size: 6.8pt; font-style: italic; color: #475569; margin-top: 0.5px;">How did containment and the Berlin airlift cement Europe's division?</div>
-              </td>
-              <td style="padding: 3.5px 6px; text-align: center; border-right: 1px solid #cbd5e1; font-weight: 700; color: #475569;">pp. 6–7</td>
-              <td style="text-align: center; border-right: 1px solid #cbd5e1;"><div style="width: 11px; height: 11px; border: 1.2px solid #0f172a; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div></td>
-              <td style="text-align: center;"><div style="width: 11px; height: 11px; border: 1.2px solid #0f172a; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div></td>
-            </tr>
-            <tr style="border-bottom: 1px solid #e2e8f0; background: #fafaf9;">
-              <td style="padding: 3.5px 6px; border-right: 1px solid #cbd5e1; font-weight: 800; color: #1e3a8a;">Enquiry 04</td>
-              <td style="padding: 3.5px 8px; border-right: 1px solid #cbd5e1;">
-                <div style="font-weight: 800; color: #0f172a;">Nuclear Brinkmanship: The Cuban Missile Crisis (1962)</div>
-                <div style="font-family: 'Georgia', serif; font-size: 6.8pt; font-style: italic; color: #475569; margin-top: 0.5px;">Why did thirteen days in October 1962 push the world to the brink?</div>
-              </td>
-              <td style="padding: 3.5px 6px; text-align: center; border-right: 1px solid #cbd5e1; font-weight: 700; color: #475569;">pp. 8–9</td>
-              <td style="text-align: center; border-right: 1px solid #cbd5e1;"><div style="width: 11px; height: 11px; border: 1.2px solid #0f172a; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div></td>
-              <td style="text-align: center;"><div style="width: 11px; height: 11px; border: 1.2px solid #0f172a; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div></td>
-            </tr>
-            <tr style="border-bottom: 1px solid #e2e8f0;">
-              <td style="padding: 3.5px 6px; border-right: 1px solid #cbd5e1; font-weight: 800; color: #1e3a8a;">Enquiry 05</td>
-              <td style="padding: 3.5px 8px; border-right: 1px solid #cbd5e1;">
-                <div style="font-weight: 800; color: #0f172a;">Proxy Wars: Superpower Conflict in Asia (Korea &amp; Vietnam)</div>
-                <div style="font-family: 'Georgia', serif; font-size: 6.8pt; font-style: italic; color: #475569; margin-top: 0.5px;">Why did nuclear stalemate displace conflict into bloody proxy wars?</div>
-              </td>
-              <td style="padding: 3.5px 6px; text-align: center; border-right: 1px solid #cbd5e1; font-weight: 700; color: #475569;">pp. 12–13</td>
-              <td style="text-align: center; border-right: 1px solid #cbd5e1;"><div style="width: 11px; height: 11px; border: 1.2px solid #0f172a; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div></td>
-              <td style="text-align: center;"><div style="width: 11px; height: 11px; border: 1.2px solid #0f172a; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div></td>
-            </tr>
-            <tr style="border-bottom: 1px solid #e2e8f0; background: #fafaf9;">
-              <td style="padding: 3.5px 6px; border-right: 1px solid #cbd5e1; font-weight: 800; color: #1e3a8a;">Enquiry 06</td>
-              <td style="padding: 3.5px 8px; border-right: 1px solid #cbd5e1;">
-                <div style="font-weight: 800; color: #0f172a;">Fall of the Berlin Wall (1989) &amp; Collapse of the USSR (1991)</div>
-                <div style="font-family: 'Georgia', serif; font-size: 6.8pt; font-style: italic; color: #475569; margin-top: 0.5px;">Why did economic decay, Glasnost, and popular revolt dissolve the Soviet bloc?</div>
-              </td>
-              <td style="padding: 3.5px 6px; text-align: center; border-right: 1px solid #cbd5e1; font-weight: 700; color: #475569;">pp. 14–15</td>
-              <td style="text-align: center; border-right: 1px solid #cbd5e1;"><div style="width: 11px; height: 11px; border: 1.2px solid #0f172a; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div></td>
-              <td style="text-align: center;"><div style="width: 11px; height: 11px; border: 1.2px solid #0f172a; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div></td>
-            </tr>
-            <tr>
-              <td style="padding: 3.5px 6px; border-right: 1px solid #cbd5e1; font-weight: 800; color: #1e3a8a;">Enquiry 07</td>
-              <td style="padding: 3.5px 8px; border-right: 1px solid #cbd5e1;">
-                <div style="font-weight: 800; color: #0f172a;">Historiographical Assessment: Was the Cold War Truly 'Cold'?</div>
-                <div style="font-family: 'Georgia', serif; font-size: 6.8pt; font-style: italic; color: #475569; margin-top: 0.5px;">Synthesising global consequences, human cost, and historical legacy.</div>
-              </td>
-              <td style="padding: 3.5px 6px; text-align: center; border-right: 1px solid #cbd5e1; font-weight: 700; color: #475569;">pp. 16–17</td>
-              <td style="text-align: center; border-right: 1px solid #cbd5e1;"><div style="width: 11px; height: 11px; border: 1.2px solid #0f172a; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div></td>
-              <td style="text-align: center;"><div style="width: 11px; height: 11px; border: 1.2px solid #0f172a; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <!-- Running Cover Footer -->
-      <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1.2px solid #0f172a; padding-top: 3px; font-family: 'Inter', sans-serif; font-size: 7.0pt; color: #475569;">
-        <span>The History Revision Hub &bull; Master Classroom Publication &bull; 20-Page Saddle-Stitch Format</span>
-        <span>Institutional Neutrality &bull; Reprographic Edition 2026.1</span>
-      </div>
-
-    </div>
-  </div>`;
-}
-
-// ============================================================================
-// PAGE 20: OUTSIDE BACK COVER
-// ============================================================================
-function renderBackCover() {
-  const checkpoints = [
-    ...enquiryConfigs.map((cfg) => ({
-      title: `Enquiry ${cfg.lessonNum}: ${cfg.title.replace(/^Enquiry\s*\d+:\s*/i, '')}`,
-      focus: cfg.enquiryQuestion,
-    })),
-    {
-      title: 'Teacher-Designated Synoptic Cold War Assessment',
-      focus: 'Was the Cold War Truly "Cold"? Evaluative Essay & Timeline Synthesis',
-    },
-  ];
-
-  return renderKs2Ks3BackCover({
-    unitId: 'cold_war',
-    pageNum: 20,
-    totalPages: 20,
-    mode: 'ks3',
-    keyStageBadge: 'KEY STAGE 3 HISTORY &bull; YEAR 9',
-    pagePadding: '5mm 6mm',
-    checkpoints,
-    footerQuip: 'The History Revision Hub • KS3 Cold War & Global Flashpoints Workbook • Independent Curriculum Resource',
-    renderFooterStrip,
+function renderEnquiryCornellSpread(cfg) {
+  return renderKs3CornellSpread({
+    unitId: UNIT_ID,
+    lessonId: cfg.id,
+    lessonNum: cfg.lessonNum,
+    startPage: cfg.basePage,
+    totalPages: TOTAL_PAGES,
+    title: cfg.title,
+    enquiry: cfg.enquiry,
+    stages: cfg.stages,
+    vocab: cfg.vocab,
+    workedStage1Model: cfg.lessonNum === 1 ? ENQUIRY1_WORKED_STAGE1_MODEL : null,
+    versoRows: 26,
+    rectoRows: 28,
+    unitLabel: 'YEAR 9 HISTORY &bull; THE COLD WAR &amp; GLOBAL FLASHPOINTS (1945–1991)',
+    nextSpreadLabel: 'Thinking Lab &amp; Extended Writing',
+    renderFooterStrip: (p, q, t) => renderFooterStrip(p, q, t),
   });
 }
 
 // ============================================================================
-// MASTER COMPILER FUNCTION: 20-PAGE SADDLE-STITCH WORKBOOK
+// LEAN THINKING LAB PAGES (P+2 VERSO: pp. 4, 8, 12, 16, 22, 26, 30)
+// 1 Clear Visual Graphic + 1 Short Written Defence (zero .recto-task-stem)
 // ============================================================================
-async function compileColdWarWorkbook() {
-  console.log('🚀 Compiling 20-Page Gold Standard Workbook for [cold_war]...');
+function renderThinkingLabGraphicHtml(cfg) {
+  const r = cfg.recto || {};
+  const arch = r.archetype;
+  const n = cfg.lessonNum;
 
-  let pagesHtml = '';
+  if (arch === 'causal_pie') {
+    const factors = r.factors || [];
+    return `
+      <div style="border: 1.4px solid #000000; border-radius: 3px; padding: 6px 10px; margin-bottom: 6px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1.2px solid #000000; padding-bottom: 4px; margin-bottom: 6px;">
+          <span style="font-size: 8.3pt; font-weight: 900; text-transform: uppercase;">Task ${n}A &bull; Divide 100% Across Post-1945 Breakdown Drivers [A]–[D]</span>
+          <span style="font-size: 7.3pt; font-weight: 800; border: 1px solid #000000; padding: 1px 6px;">LIVE CLASS LAB: ${esc(r.live_room_code || 'COLD1')}</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 62mm 1fr; gap: 10px; align-items: center;">
+          <div style="text-align: center;">
+            <svg viewBox="0 0 220 205" style="width: 56mm; height: auto; display: block; margin: 0 auto;">
+              <line x1="110" y1="24" x2="110" y2="176" stroke="#64748b" stroke-width="1" stroke-dasharray="3 3"/>
+              <line x1="34" y1="100" x2="186" y2="100" stroke="#64748b" stroke-width="1" stroke-dasharray="3 3"/>
+              <line x1="56.3" y1="46.3" x2="163.7" y2="153.7" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="2 4"/>
+              <line x1="163.7" y1="46.3" x2="56.3" y2="153.7" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="2 4"/>
+              <circle cx="110" cy="100" r="76" fill="#ffffff" stroke="#000000" stroke-width="2.4"/>
+              <circle cx="110" cy="100" r="3.6" fill="#000000"/>
+              <text x="110" y="14" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="900" fill="#000000">0%</text>
+              <text x="195" y="104" text-anchor="start" font-family="Inter, sans-serif" font-size="10" font-weight="800" fill="#000000">25%</text>
+              <text x="110" y="196" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="800" fill="#000000">50%</text>
+              <text x="24" y="104" text-anchor="end" font-family="Inter, sans-serif" font-size="10" font-weight="800" fill="#000000">75%</text>
+            </svg>
+            <div style="font-size: 7.2pt; font-weight: 700; margin-top: 2px;">Draw four labelled slices from the centre dot (total = 100%).</div>
+          </div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 7px;">
+            ${factors
+              .map(
+                (f) => `
+              <div style="border: 1.1px solid #000000; border-left: 3.5px solid #000000; padding: 6px 8px;">
+                <div style="display: flex; justify-content: space-between; align-items: baseline; font-size: 8pt; font-weight: 900; margin-bottom: 3px; gap: 4px;">
+                  <span>[${esc(f.code)}] ${esc(f.label)}</span>
+                  <span style="border: 1px solid #000000; padding: 0 4px; font-size: 7.3pt; min-width: 11mm; text-align: right;">____%</span>
+                </div>
+                <div style="font-size: 7.1pt; line-height: 1.3;">${esc(f.hint)}</div>
+              </div>`,
+              )
+              .join('')}
+          </div>
+        </div>
+      </div>
+      <div>
+        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task ${n}B &bull; Defend Your Largest Slice: Which Driver Turned Wartime Allies Into Rivals in 1945?</div>
+        <div style="font-size: 7.4pt; font-style: italic; margin-bottom: 3px;">${esc(r.stems || '')}</div>
+        ${renderRuledLines(21, false)}
+      </div>`;
+  }
 
-  // Page 1: Color Master Cover
-  pagesHtml += renderCoverPage() + '\n';
+  if (arch === 'summit_shift_matrix') {
+    const items = r.items || [];
+    return `
+      <div style="border: 1.4px solid #000000; margin-bottom: 8px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1.2px solid #000000; padding: 5px 9px;">
+          <span style="font-size: 8.2pt; font-weight: 900; text-transform: uppercase;">Task ${n}A &bull; Summit Shift Matrix (Tick &#9744; Which Flashpoint Poisoned Trust Most)</span>
+          <span style="font-size: 7.2pt; font-weight: 800;">FEB 1945 &rarr; AUG 1945</span>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; font-size: 7.5pt; line-height: 1.3;">
+          <thead>
+            <tr style="border-bottom: 1.2px solid #000000;">
+              <th style="padding: 4px 7px; text-align: left; border-right: 1px solid #000000; width: 32%;">Summit Issue</th>
+              <th style="padding: 4px 7px; text-align: left; border-right: 1px solid #000000; width: 30%;">Yalta (Feb 1945)</th>
+              <th style="padding: 4px 7px; text-align: left; border-right: 1px solid #000000; width: 30%;">Potsdam (Jul–Aug 1945)</th>
+              <th style="padding: 4px 4px; text-align: center; width: 8%;">Worst</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${items
+              .map(
+                (it, idx) => `
+              <tr style="${idx < items.length - 1 ? 'border-bottom: 0.9px solid #000000;' : ''}">
+                <td style="padding: 5px 7px; font-weight: 900; border-right: 1px solid #000000;">${esc(it.label)}</td>
+                <td style="padding: 5px 7px; border-right: 1px solid #000000;">${esc(it.yalta || '')}</td>
+                <td style="padding: 5px 7px; border-right: 1px solid #000000;">${esc(it.potsdam || '')}</td>
+                <td style="padding: 5px 4px; text-align: center;"><span style="display: inline-block; width: 13px; height: 13px; border: 1.4px solid #000000;"></span></td>
+              </tr>`,
+              )
+              .join('')}
+          </tbody>
+        </table>
+      </div>
 
-  // Enquiry 1 (Pages 2 & 3)
-  pagesHtml += renderSpinePage(enquiryConfigs[0], 2, 20) + '\n';
-  pagesHtml += renderRightPage(enquiryConfigs[0], 3, 20) + '\n';
+      <div style="border: 1.4px solid #000000; border-left: 4px solid #000000; padding: 7px 10px; margin-bottom: 8px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 0.9px solid #000000; padding-bottom: 3px; margin-bottom: 4px;">
+          <span style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase;">Task ${n}B &bull; Eyewitness Voices Cross-Check (Warsaw &amp; Hiroshima)</span>
+          <span style="font-size: 7.2pt; font-weight: 800;">Underline One Key Quote Per Voice</span>
+        </div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 8.2pt; line-height: 1.42;">
+          ${esc(r.extract || '')}
+        </div>
+      </div>
 
-  // Enquiry 2 (Pages 4 & 5)
-  pagesHtml += renderSpinePage(enquiryConfigs[1], 4, 20) + '\n';
-  pagesHtml += renderRightPage(enquiryConfigs[1], 5, 20) + '\n';
+      <div>
+        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task ${n}C &bull; Which Shift Shattered the Grand Alliance Fastest—and What Do These Voices Prove?</div>
+        <div style="font-size: 7.3pt; font-style: italic; margin-bottom: 3px;">${esc(r.question || '')}</div>
+        ${renderRuledLines(20, false)}
+      </div>`;
+  }
 
-  // Enquiry 3 (Pages 6 & 7)
-  pagesHtml += renderSpinePage(enquiryConfigs[2], 6, 20) + '\n';
-  pagesHtml += renderRightPage(enquiryConfigs[2], 7, 20) + '\n';
+  if (arch === 'map_and_source') {
+    const m = r.mapTask || {};
+    const boxes = m.boxes || [];
+    const s = r.sourceTask || {};
+    const mapB64 = getBase64Image(m.map_svg_url);
+    const mapCaption =
+      n === 3
+        ? 'KS3 GIS Atlas: Divided Europe, Iron Curtain &amp; Berlin Air Corridors (1946–1955)'
+        : 'KS3 GIS Atlas: Cold War Proxy Wars in Korea &amp; Vietnam (1949–1975)';
+    const task3CHeading =
+      n === 3
+        ? 'Task 3C &bull; Using Both the Map &amp; Mayor Reuter’s Speech, Why Did Berlin Divide Europe?'
+        : 'Task 5C &bull; Contrast Eisenhower’s Domino Fear With Dr Trâm’s Diary: Why Did Stalemate Happen?';
+    const task3CHint =
+      n === 3
+        ? 'Quote one phrase from Reuter and link it to Berlin’s geographical isolation inside the Soviet zone.'
+        : 'Quote one phrase from each voice and connect it to either Korea (38th Parallel) or Vietnam’s tunnels and jungle supply routes.';
 
-  // Enquiry 4 (Pages 8 & 9)
-  pagesHtml += renderSpinePage(enquiryConfigs[3], 8, 20) + '\n';
-  pagesHtml += renderRightPage(enquiryConfigs[3], 9, 20) + '\n';
+    return `
+      <div style="display: grid; grid-template-columns: 94mm 1fr; gap: 9px; align-items: stretch; margin-bottom: 10px;">
+        <div style="border: 1.4px solid #000000; padding: 4px; display: flex; flex-direction: column; justify-content: space-between; align-items: center;">
+          <img src="${mapB64}" alt="${esc(m.map_alt || '')}" style="width: 100%; height: 64mm; object-fit: contain; display: block;">
+          <div style="font-size: 6.9pt; font-weight: 700; text-align: center; border-top: 0.9px solid #000000; padding-top: 2.5px; width: 100%;">
+            ${mapCaption}
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 5px;">
+          <div style="font-size: 7.7pt; font-weight: 900; text-transform: uppercase;">Task ${n}A &bull; Map Cross-Check: Record 1 Proof Detail Per Feature</div>
+          ${boxes
+            .map(
+              (bx) => `
+            <div style="border: 1.1px solid #000000; border-left: 3.5px solid #000000; padding: 5px 8px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+              <div style="font-size: 7.9pt; font-weight: 900;">${esc(bx.leg)}</div>
+              <div style="font-size: 7pt;">${esc(bx.placeholder)}</div>
+              <div style="border-bottom: 0.85px solid #000000; height: 5mm;"></div>
+            </div>`,
+            )
+            .join('')}
+        </div>
+      </div>
 
-  // Pages 10 & 11: Centrefold Panoramic Living Timeline
-  pagesHtml += renderCentrefold(10, 11, 20) + '\n';
+      <div style="border: 1.4px solid #000000; border-left: 4px solid #000000; padding: 7px 10px; margin-bottom: 10px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 0.9px solid #000000; padding-bottom: 3px; margin-bottom: 4px;">
+          <span style="font-size: 7.4pt; font-weight: 900; text-transform: uppercase;">${esc(s.badge || 'Primary Record')}</span>
+          <span style="font-size: 7.2pt; font-weight: 800;">Task ${n}B &bull; ${esc(s.highlightPrompt || 'Underline Two Phrases')}</span>
+        </div>
+        <div style="font-size: 7.2pt; font-weight: 700; margin-bottom: 3px;">${esc(s.attribution || '')}</div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 8.6pt; line-height: 1.4;">${esc(s.extract || '')}</div>
+      </div>
 
-  // Enquiry 5 (Pages 12 & 13)
-  pagesHtml += renderSpinePage(enquiryConfigs[4], 12, 20) + '\n';
-  pagesHtml += renderRightPage(enquiryConfigs[4], 13, 20) + '\n';
+      <div>
+        <div style="font-size: 8.2pt; font-weight: 900; margin-bottom: 2px;">${task3CHeading}</div>
+        <div style="font-size: 7.3pt; font-style: italic; margin-bottom: 3px;">${task3CHint}</div>
+        ${renderRuledLines(n === 3 ? 18 : 17, false)}
+      </div>`;
+  }
 
-  // Enquiry 6 (Pages 14 & 15)
-  pagesHtml += renderSpinePage(enquiryConfigs[5], 14, 20) + '\n';
-  pagesHtml += renderRightPage(enquiryConfigs[5], 15, 20) + '\n';
+  if (arch === 'living_graph') {
+    const events = r.events || [];
+    const yLabels = r.yAxisLabels || {};
+    const stageShortLines = [
+      '1959 Castro|& Soviet Trade',
+      '1961 Bay of Pigs|& Op. Anadyr',
+      '14 Oct 1962|U-2 Photo Discovery',
+      '22 Oct Quarantine|& DEFCON 2',
+      '27 Oct Sub B-59|& Turkey Swap',
+    ];
+    return `
+      <div style="border: 1.4px solid #000000; padding: 8px 10px; margin-bottom: 10px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1.1px solid #000000; padding-bottom: 3px; margin-bottom: 5px;">
+          <span style="font-size: 7.9pt; font-weight: 900; text-transform: uppercase;">Task ${n}A &bull; Plot Nuclear Risk (0–10), Join With a Ruler &amp; Circle Your Point of No Return</span>
+          <span style="font-size: 7.2pt; font-weight: 800; border: 1px solid #000000; padding: 1px 6px;">LIVE CLASS LAB: ${esc(r.live_room_code || 'CUBA')}</span>
+        </div>
+        <svg viewBox="0 0 920 390" style="width: 100%; height: auto; display: block;">
+          ${Array.from({ length: 11 })
+            .map((_, idx) => {
+              const val = 10 - idx;
+              const y = 20 + idx * 30;
+              const isEven = val % 2 === 0;
+              const lbl = yLabels[val] || yLabels[String(val)] || String(val);
+              return `
+                <line x1="194" y1="${y}" x2="902" y2="${y}" stroke="${isEven ? '#000000' : '#94a3b8'}" stroke-width="${val === 0 ? '2.1' : isEven ? '0.9' : '0.6'}" ${val === 0 ? '' : isEven ? 'stroke-dasharray="4 3"' : 'stroke-dasharray="2 4"'}/>
+                <text x="186" y="${y + 3.5}" font-family="Inter, sans-serif" font-size="${isEven ? '10' : '8.8'}" font-weight="${isEven ? '800' : '600'}" text-anchor="end" fill="#000000">${esc(lbl)}</text>`;
+            })
+            .join('')}
+          <line x1="194" y1="14" x2="194" y2="322" stroke="#000000" stroke-width="2.2"/>
+          <text x="14" y="170" font-family="Inter, sans-serif" font-size="10.2" font-weight="900" text-anchor="middle" transform="rotate(-90 14,170)" fill="#000000">${esc(r.yAxisTitle || 'NUCLEAR ESCALATION RISK (0–10)')}</text>
+          ${events
+            .slice(0, 5)
+            .map((ev, i) => {
+              const x = 258 + i * 148;
+              const [line1, line2] = (stageShortLines[i] || String(ev.label || '')).split('|');
+              return `
+                <line x1="${x}" y1="20" x2="${x}" y2="327" stroke="#000000" stroke-width="1.2"/>
+                <circle cx="${x}" cy="320" r="3.8" fill="#000000"/>
+                <text x="${x}" y="346" font-family="Inter, sans-serif" font-size="10.8" font-weight="900" text-anchor="middle" fill="#000000">${esc(ev.stage)}</text>
+                <text x="${x}" y="363" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#000000">${esc(line1 || '')}</text>
+                ${line2 ? `<text x="${x}" y="378" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#000000">${esc(line2)}</text>` : ''}`;
+            })
+            .join('')}
+        </svg>
+      </div>
+      <div>
+        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task ${n}B &bull; Defend Your Peak Spike: How Close Did Humanity Come—and Who Saved Peace on 27–28 October?</div>
+        <div style="font-size: 7.4pt; font-style: italic; margin-bottom: 4px;">Weigh Kennedy’s quarantine, Vasili Arkhipov aboard Sub B-59, and the secret Turkey Jupiter missile swap.</div>
+        ${renderRuledLines(18, false)}
+      </div>`;
+  }
 
-  // Enquiry 7 (Pages 16 & 17)
-  pagesHtml += renderSpinePage(enquiryConfigs[6], 16, 20) + '\n';
-  pagesHtml += renderRightPage(enquiryConfigs[6], 17, 20) + '\n';
+  if (arch === 'weighing_pyramid') {
+    const cards = r.cards || [];
+    return `
+      <div style="margin-bottom: 7px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
+          <span style="font-size: 7.8pt; font-weight: 900; text-transform: uppercase;">Task ${n}A &bull; Six Drivers of Soviet Collapse (Rank [1]–[6] Into Your Pyramid Below)</span>
+          <span style="font-size: 7.2pt; font-weight: 800; border: 1px solid #000000; padding: 1px 6px;">LIVE CLASS LAB: ${esc(r.live_room_code || 'WALL')}</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5px 8px;">
+          ${cards
+            .map(
+              (c) => `
+            <div style="border: 1.1px solid #000000; border-left: 3.5px solid #000000; padding: 4.5px 8px; font-size: 7.8pt; font-weight: 800;">
+              ${esc(c)}
+            </div>`,
+            )
+            .join('')}
+        </div>
+      </div>
 
-  // Page 18: Disciplinary Writing Scaffolding & Master Model Answers (Questions 1–3)
-  pagesHtml += renderModelAnswersPage(18, 20) + '\n';
+      <div style="border: 1.3px solid #000000; padding: 8px 10px; margin-bottom: 8px; display: flex; flex-direction: column; align-items: center; gap: 7px;">
+        <div style="font-size: 7.6pt; font-weight: 900; text-transform: uppercase;">3-Tier USSR Collapse Priority Pyramid</div>
+        <div style="width: 84mm; border: 1.6px solid #000000; padding: 6px 8px; text-align: center;">
+          <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase;">Tier 1 &bull; #1 Peak Driver (Most Decisive)</div>
+          <div style="height: 9mm; border-bottom: 0.9px solid #000000;"></div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; width: 138mm;">
+          <div style="border: 1.3px solid #000000; padding: 6px 8px; text-align: center;">
+            <div style="font-size: 7.2pt; font-weight: 800;">Tier 2 &bull; #2 Supporting Cause</div>
+            <div style="height: 9mm; border-bottom: 0.9px solid #000000;"></div>
+          </div>
+          <div style="border: 1.3px solid #000000; padding: 6px 8px; text-align: center;">
+            <div style="font-size: 7.2pt; font-weight: 800;">Tier 2 &bull; #3 Supporting Cause</div>
+            <div style="height: 9mm; border-bottom: 0.9px solid #000000;"></div>
+          </div>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; width: 100%;">
+          ${['#4 Foundation', '#5 Foundation', '#6 Foundation']
+            .map(
+              (lbl) => `
+            <div style="border: 1.1px solid #000000; padding: 5px 6px; text-align: center;">
+              <div style="font-size: 7pt; font-weight: 800;">Tier 3 &bull; ${lbl}</div>
+              <div style="height: 8.5mm; border-bottom: 0.9px solid #000000;"></div>
+            </div>`,
+            )
+            .join('')}
+        </div>
+      </div>
 
-  // Page 19: Extended Evaluative Essay Model Answer & Archival Provenance (Question 5)
-  pagesHtml += renderEvaluativeEssayModelPage(19, 20) + '\n';
+      <div>
+        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task ${n}B &bull; Defend Your #1 Peak Cause Before Writing Your Essay Across the Gutter</div>
+        <div style="font-size: 7.4pt; font-style: italic; margin-bottom: 3px;">Justify your #1 Peak Driver and show how top-down Gorbachev reforms collided with Solidarity &amp; Leipzig protest.</div>
+        ${renderRuledLines(19, false)}
+      </div>`;
+  }
 
-  // Page 20: Outside Back Cover
-  pagesHtml += renderBackCover() + '\n';
+  // historiography_spectrum (Enquiry 7)
+  const ip1 = r.interp1 || {};
+  const ip2 = r.interp2 || {};
+  const clues = r.evidenceSort || [];
+  return `
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 9px;">
+      <div style="border: 1.3px solid #000000; border-top: 3.5px solid #000000; padding: 7px 9px;">
+        <div style="font-size: 7.3pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.3px;">${esc(ip1.label || 'View [G] • Long Peace')}</div>
+        <div style="font-size: 7.1pt; font-weight: 700; margin-bottom: 3px;">${esc(ip1.author || '')}</div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 8.1pt; line-height: 1.35;">${esc(ip1.extract || '')}</div>
+      </div>
+      <div style="border: 1.3px solid #000000; border-top: 3.5px solid #000000; padding: 7px 9px;">
+        <div style="font-size: 7.3pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.3px;">${esc(ip2.label || 'View [W] • Global Cold War')}</div>
+        <div style="font-size: 7.1pt; font-weight: 700; margin-bottom: 3px;">${esc(ip2.author || '')}</div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 8.1pt; line-height: 1.35;">${esc(ip2.extract || '')}</div>
+      </div>
+    </div>
 
-  const fullHtml = `<!DOCTYPE html>
-<html lang="en">
+    <div style="border: 1.3px solid #000000; padding: 8px 10px; margin-bottom: 9px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
+        <span style="font-size: 7.8pt; font-weight: 900;">Task ${n}A &bull; Score Clues [1]–[6] Toward [G] (0) or [W] (10), Then Plot [G], [W] &amp; Your [X]:</span>
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px 10px; margin-bottom: 6px;">
+        ${clues
+          .map(
+            (c, i) => `
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 6px; border-bottom: 0.9px solid #cbd5e1; padding: 2.5px 0; font-size: 7.2pt; font-weight: 700;">
+            <span>[${i + 1}] ${esc(c)}</span>
+            <span style="border: 1px solid #000000; padding: 0 5px; font-size: 6.9pt; white-space: nowrap;">Score: ___ /10</span>
+          </div>`,
+          )
+          .join('')}
+      </div>
+      <svg viewBox="0 0 560 50" style="width: 100%; height: auto; display: block;">
+        <line x1="25" y1="19" x2="535" y2="19" stroke="#000000" stroke-width="2.4"/>
+        ${Array.from({ length: 11 })
+          .map((_, i) => {
+            const x = 25 + i * 51;
+            const h = i % 5 === 0 ? 9 : 6;
+            return `<line x1="${x}" y1="${19 - h}" x2="${x}" y2="${19 + h}" stroke="#000000" stroke-width="${i % 5 === 0 ? '2' : '1.2'}"/>
+              <text x="${x}" y="42" font-family="Inter, sans-serif" font-size="10.2" font-weight="800" text-anchor="middle" fill="#000000">${i}</text>`;
+          })
+          .join('')}
+      </svg>
+      <div style="display: flex; justify-content: space-between; font-size: 7.1pt; font-weight: 800; text-transform: uppercase;">
+        <span>${esc(r.leftPole || '')}</span>
+        <span>${esc(r.rightPole || '')}</span>
+      </div>
+    </div>
+
+    <div>
+      <div style="font-size: 8.2pt; font-weight: 900; margin-bottom: 2px;">Task ${n}B &bull; Prove Your Capstone Verdict [X]: Why Was the Cold War Only “Cold” in Europe?</div>
+      <div style="font-size: 7.3pt; font-style: italic; margin-bottom: 3px;">Cite two numbered clues above to weigh Eurocentric peace against 20 million global proxy casualties.</div>
+      ${renderRuledLines(19, false)}
+    </div>`;
+}
+
+function renderThinkingLabVersoPage(cfg) {
+  const pageNum = cfg.basePage + 2;
+  const r = cfg.recto || {};
+  return `
+  <div class="page page-container verso-page" id="page-${pageNum}">
+    <div class="page-body-full">
+      <div>
+        <div class="wb-header-bar">
+          <div style="flex: 1;">
+            <div class="wb-kicker">Enquiry ${cfg.lessonNum} &bull; ${esc(r.kicker || 'Deep Thinking Lab')}</div>
+            <h2 class="wb-h1" style="font-size: 13pt;">${esc(r.title || cfg.title)}</h2>
+            ${r.cornellBridge ? `<div style="font-size: 7.4pt; font-weight: 600; margin-top: 2px;"><strong>From Your Notes (pp. ${cfg.basePage}–${cfg.basePage + 1}):</strong> ${esc(r.cornellBridge)}</div>` : ''}
+          </div>
+          <div class="wb-pill-box">Thinking Lab &rarr; Writing (p. ${pageNum + 1})</div>
+        </div>
+        ${renderThinkingLabGraphicHtml(cfg)}
+      </div>
+      ${renderFooterStrip(pageNum, `Enquiry ${cfg.lessonNum}: Thinking Lab • Now turn across the gutter to write your answer on Page ${pageNum + 1}.`)}
+    </div>
+  </div>`;
+}
+
+// ============================================================================
+// EXTENDED WRITING PAGE (P+3 RECTO: pp. 5, 9, 13, 17, 23, 27, 31)
+// ONLY place carrying .recto-task-stem so Parity Linter asserts exact 7/7!
+// ============================================================================
+function renderExtendedWritingRectoPage(cfg) {
+  const pageNum = cfg.basePage + 3;
+  const rp = cfg.rightPage;
+  const archKey = (cfg.recto && cfg.recto.archetype) || 'default';
+  const connectives = NEUTRAL_CONNECTIVES[archKey] || NEUTRAL_CONNECTIVES.default;
+  const wbChips = (rp.wordBank || [])
+    .map((w) => `<span class="wb-word-chip">${esc(w)}</span>`)
+    .join('');
+
+  const stripHtml = (rp.structureStrip || [])
+    .slice(0, 3)
+    .map(
+      (st) => `
+      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
+        <strong style="text-transform: uppercase;">${esc(st.col)}:</strong> ${esc(st.prompt)}
+      </div>`,
+    )
+    .join('');
+
+  const lineCount = rp.structureStrip.length >= 3 ? 25 : 26;
+
+  return `
+  <div class="page page-container recto-page" id="page-${pageNum}">
+    <div class="page-body-full">
+      <div>
+        <div class="wb-header-bar">
+          <div style="flex: 1;">
+            <div class="wb-kicker">Enquiry ${cfg.lessonNum} &bull; ${esc(rp.tariff)}</div>
+            <div class="recto-task-stem" style="font-family: 'Playfair Display', Georgia, serif; font-size: 11pt; font-weight: 900; line-height: 1.22; margin-top: 2px;">
+              ${esc(rp.question)}
+            </div>
+          </div>
+          <div class="wb-pill-box">Use pp. ${cfg.basePage}–${cfg.basePage + 2} Evidence</div>
+        </div>
+
+        <div style="border: 1.2px solid #000000; padding: 5px 8px; margin-bottom: 5px;">
+          <div style="display: grid; grid-template-columns: repeat(${Math.min(3, Math.max(1, rp.structureStrip.length))}, 1fr); gap: 8px; margin-bottom: 5px;">
+            ${stripHtml}
+          </div>
+          <div style="border-top: 0.9px solid #000000; padding-top: 4px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px;">
+            <span style="font-size: 6.9pt; font-weight: 900; text-transform: uppercase; margin-right: 3px;">Word Bank:</span>
+            ${wbChips}
+          </div>
+          <div style="border-top: 0.8px dashed #64748b; margin-top: 4px; padding-top: 3px; font-size: 6.9pt; font-style: italic;">
+            <strong>Connectives:</strong> ${connectives}
+          </div>
+        </div>
+
+        ${renderRuledLines(lineCount, true)}
+      </div>
+
+      <div>
+        <div style="display: flex; justify-content: space-between; font-size: 7pt; font-weight: 800; border-top: 1px solid #000000; padding: 3px 0 2px 0;">
+          <span>Self-Check: &#9744; Clear Opening Point</span>
+          <span>&#9744; Precise Dates &amp; Word-Bank Evidence</span>
+          <span>&#9744; Causal Link &ldquo;Because / Consequently&rdquo;</span>
+        </div>
+        ${renderFooterStrip(pageNum, `Enquiry ${cfg.lessonNum} Extended Writing • Log your key takeaway on the Mind-Map Spine (pp. 32–33).`)}
+      </div>
+    </div>
+  </div>`;
+}
+
+// ============================================================================
+// SHEET 9 PHYSICAL STAPLED CENTREFOLD: CONTRASTING ARTWORKS (pp. 18–19)
+// 1946 Soviet Election Poster (USSR) vs 1947 Berryman Political Cartoon (USA)
+// ============================================================================
+function renderCentrefoldArtworksSpread() {
+  const leftImg = getBase64Image('/images/cold_war/soviet_election_poster_1946.jpg');
+  const rightImg = getBase64Image('/images/gcse_cold_war/kt1/cw_l2_b2_truman_greek_turkish_aid_1947.jpg');
+
+  const qrLeft = generateQrSvg(`${HUB_BASE}/?unit=cold_war&lesson=1&tour=cw_cf_stalin_poster_1946`, 64);
+  const qrRight = generateQrSvg(`${HUB_BASE}/?unit=cold_war&lesson=3&tour=cw_cf_berryman_aid_1947`, 64);
+
+  const page18 = `
+  <div class="page page-container verso-page" id="page-18">
+    <div class="page-body-full">
+      <div>
+        <div class="wb-header-bar">
+          <div style="flex: 1;">
+            <div class="wb-kicker">Physical Centrefold Spread (Left) &bull; Artwork A: Feb 1946 &bull; One-Party Propaganda</div>
+            <h2 class="wb-h1" style="font-size: 12.6pt;">Look &rarr; Listen &rarr; Annotate: Moscow’s Supreme Soviet Poster (1946)</h2>
+          </div>
+          <div class="wb-pill-box">Centrefold Step 1 of 3</div>
+        </div>
+
+        <div style="border: 1.6px solid #000000; padding: 4px; margin-bottom: 6px; display: flex; flex-direction: column; align-items: center;">
+          <img src="${leftImg}" alt="Official Soviet State Poster for the 1946 Supreme Soviet Elections" style="width: 100%; height: 86mm; object-fit: contain; display: block;">
+          <div style="font-size: 7pt; font-weight: 700; line-height: 1.25; border-top: 0.9px solid #000000; padding-top: 3px; width: 100%; text-align: center;">
+            <strong>USSR State Lithograph</strong>, <em>Long Live Our Teacher, Our Father, Our Leader Comrade Stalin!</em> (Feb 1946) &bull; Pre-1954 USSR Publication (Public Domain)
+          </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 78mm; gap: 8px; margin-bottom: 6px; align-items: stretch;">
+          <div style="border: 1.3px solid #000000; padding: 7px 9px;">
+            <div style="font-size: 7.7pt; font-weight: 900; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 3px; margin-bottom: 5px;">
+              1. LOOK &bull; Circle &amp; Label 3 Clues On This Poster
+            </div>
+            <div style="font-size: 7.6pt; line-height: 1.44;">
+              <div style="margin-bottom: 3px;"><strong>&#9711; Clue 1 (Tunic &amp; Star):</strong> Marshal’s uniform &amp; Hero Gold Star recall 1945 victory.</div>
+              <div style="margin-bottom: 3px;"><strong>&#9711; Clue 2 (Serene Face):</strong> Gentle, calm gaze disguises secret-police dictatorship.</div>
+              <div><strong>&#9711; Clue 3 (Crimson Footer):</strong> Slogan calls Stalin “teacher, father, leader” (single ballot).</div>
+            </div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 5px;">
+            <div style="border: 1.4px solid #000000; padding: 6px 8px; display: flex; gap: 8px; align-items: center;">
+              <div style="width: 18mm; height: 18mm; padding: 1.5px; border: 1px solid #000000; flex-shrink: 0;">${qrLeft}</div>
+              <div style="font-size: 7.3pt; line-height: 1.3;">
+                <div style="font-weight: 900; text-transform: uppercase; font-size: 7.6pt;">2. LISTEN &bull; Tour A</div>
+                <div style="font-weight: 700;">Male Historian (~69s)</div>
+                <div style="font-size: 6.9pt;">Opens <em>Stalin Poster 1946</em> straight onto your phone.</div>
+              </div>
+            </div>
+            <div style="border: 1.1px solid #000000; padding: 6px 8px; font-size: 7.2pt; line-height: 1.34; flex: 1; display: flex; align-items: center;">
+              <div><strong>Context:</strong> In Feb 1946 Soviet voters received one Communist-approved list—zero rival parties or critical cartoons existed in Moscow.</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div style="font-size: 8pt; font-weight: 900; margin-bottom: 2px;">Step 2 Notes (Artwork A &bull; 1946): How does this poster build total loyalty—and why did Western leaders fear it?</div>
+          ${renderRuledLines(15, false)}
+        </div>
+      </div>
+      ${renderFooterStrip(18, 'Sheet 9 Physical Centrefold (Left) • Look across the staple to Clifford Berryman’s 1947 Cartoon on Page 19.')}
+    </div>
+  </div>`;
+
+  const page19 = `
+  <div class="page page-container recto-page" id="page-19">
+    <div class="page-body-full">
+      <div>
+        <div class="wb-header-bar">
+          <div style="flex: 1;">
+            <div class="wb-kicker">Physical Centrefold Spread (Right) &bull; Artwork B: Apr 1947 &bull; Press Satire &amp; Containment</div>
+            <h2 class="wb-h1" style="font-size: 12.6pt;">Look &rarr; Listen &rarr; Compare: Clifford Berryman’s Aid Cartoon (1947)</h2>
+          </div>
+          <div class="wb-pill-box">Centrefold Steps 2 &amp; 3</div>
+        </div>
+
+        <div style="border: 1.6px solid #000000; padding: 4px; margin-bottom: 7px; display: flex; flex-direction: column; align-items: center;">
+          <img src="${rightImg}" alt="Clifford K. Berryman Political Cartoon on Truman’s $400m Aid to Greece and Turkey (1947)" style="width: 100%; height: 86mm; object-fit: contain; display: block;">
+          <div style="font-size: 7pt; font-weight: 700; line-height: 1.25; border-top: 0.9px solid #000000; padding-top: 3px; width: 100%; text-align: center;">
+            <strong>Clifford K. Berryman</strong>, <em>$400 Million for Greece &amp; Turkey / O.K. U.S. Senate</em> (<em>Washington Evening Star</em>, Apr 1947) &bull; U.S. National Archives (Public Domain)
+          </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 78mm; gap: 8px; margin-bottom: 7px; align-items: stretch;">
+          <div style="border: 1.3px solid #000000; padding: 7px 9px;">
+            <div style="font-size: 7.7pt; font-weight: 900; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 3px; margin-bottom: 5px;">
+              1. LOOK &bull; Circle &amp; Label 3 Clues In This Cartoon
+            </div>
+            <div style="font-size: 7.6pt; line-height: 1.44;">
+              <div style="margin-bottom: 3px;"><strong>&#9711; Clue 1 (Centre Sack):</strong> Sen. Vandenberg &amp; Truman grip $400m for Greece &amp; Turkey.</div>
+              <div style="margin-bottom: 3px;"><strong>&#9711; Clue 2 (Right Bubble):</strong> Henry Wallace mocked asking “$17bn for my Russian friends?”</div>
+              <div><strong>&#9711; Clue 3 (Style):</strong> Sitting President &amp; politicians drawn openly in newspaper ink.</div>
+            </div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 5px;">
+            <div style="border: 1.4px solid #000000; padding: 6px 8px; display: flex; gap: 8px; align-items: center;">
+              <div style="width: 18mm; height: 18mm; padding: 1.5px; border: 1px solid #000000; flex-shrink: 0;">${qrRight}</div>
+              <div style="font-size: 7.3pt; line-height: 1.3;">
+                <div style="font-weight: 900; text-transform: uppercase; font-size: 7.6pt;">2. LISTEN &bull; Tour B</div>
+                <div style="font-weight: 700;">Female Historian (~64s)</div>
+                <div style="font-size: 6.9pt;">Opens <em>Berryman 1947</em> straight onto your phone.</div>
+              </div>
+            </div>
+            <div style="border: 1.1px solid #000000; padding: 6px 8px; font-size: 7.2pt; line-height: 1.34; flex: 1; display: flex; align-items: center;">
+              <div><strong>Context:</strong> Free press allowed open mockery of US leaders—yet mocking Wallace showed US politicians backed Containment over Soviet aid.</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div style="font-size: 8pt; font-weight: 900; margin-bottom: 1px;">Step 3 &bull; ACROSS-THE-GUTTER COMPARE (1946 vs 1947): What Do These Two Artworks Reveal About Rival Systems?</div>
+          <div style="font-size: 7.1pt; font-style: italic; margin-bottom: 3px;">Stems: &ldquo;On page 18, Moscow’s state poster demands... By contrast, Berryman’s 1947 US cartoon shows... Together, both reveal why East and West clashed because...&rdquo;</div>
+          ${renderRuledLines(14, false)}
+        </div>
+      </div>
+      ${renderFooterStrip(19, 'Sheet 9 Physical Centrefold (Right) • Carry this ideological contrast forward into Asia Proxy Wars on Page 20.')}
+    </div>
+  </div>`;
+
+  return page18 + page19;
+}
+
+// ============================================================================
+// PAGES 34–35: BRITISH EXERCISE-BOOK SYNTHESIS & REVISION NOTES (26mm Margin)
+// ============================================================================
+function renderExerciseBookSpread() {
+  const p34 = `
+  <div class="page page-container verso-page" id="page-34">
+    <div class="page-body-full">
+      <div>
+        <div class="wb-header-bar">
+          <div style="flex: 1;">
+            <div class="wb-kicker">Synthesis &amp; Revision Spread (Part 1) &bull; Across All Seven Enquiries</div>
+            <h2 class="wb-h1" style="font-size: 13pt;">Big Connections: Why Did Superpower Rivalry Last Forty-Six Years?</h2>
+          </div>
+          <div class="wb-pill-box">26mm British Margin Canvas</div>
+        </div>
+
+        <div style="border: 1.2px solid #000000; padding: 5px 8px; margin-bottom: 6px; font-size: 7.4pt; line-height: 1.34;">
+          <strong>Whole-Unit Synthesis Brief:</strong> Plan your capstone comparison or draft extended revision paragraphs connecting
+          <strong>1945 Ideology &amp; Summits</strong>, <strong>Europe’s Iron Curtain</strong>, <strong>1962 Brinkmanship</strong>, <strong>Asian Proxy Wars</strong>, and <strong>1989–1991 Collapse</strong>.
+        </div>
+
+        ${renderRuledLines(30, true)}
+      </div>
+      ${renderFooterStrip(34, 'Whole-Unit Synthesis Canvas (Left) • Continue onto Page 35 or cross-check the Mind-Map Spine (pp. 32–33).')}
+    </div>
+  </div>`;
+
+  const p35 = `
+  <div class="page page-container recto-page" id="page-35">
+    <div class="page-body-full">
+      <div>
+        <div class="wb-header-bar">
+          <div style="flex: 1;">
+            <div class="wb-kicker">Synthesis &amp; Revision Spread (Part 2) &bull; Redrafting &amp; Extension Canvas</div>
+            <h2 class="wb-h1" style="font-size: 13pt;">Extended Draft, Revision Drill &amp; Teacher Feedback Space</h2>
+          </div>
+          <div class="wb-pill-box">26mm Margin &bull; 8.5mm Lines</div>
+        </div>
+
+        ${renderRuledLines(31, true)}
+      </div>
+      ${renderFooterStrip(35, 'Whole-Unit Synthesis Canvas (Right) • Complete your Home Story Passport & DIRT Tracker on Page 36.')}
+    </div>
+  </div>`;
+
+  return p34 + p35;
+}
+
+// ============================================================================
+// PAGE 36: SHARED V3 KS3 EDITORIAL OUTSIDE BACK COVER
+// ============================================================================
+function renderEditorialDirtBackCover(configs) {
+  return renderKs3EditorialBackCover({
+    unitId: UNIT_ID,
+    pageNum: 36,
+    totalPages: TOTAL_PAGES,
+    yearLabel: 'YEAR 9 DEPTH STUDY',
+    unitTitle: 'The Cold War &amp; Global Flashpoints (1945–1991)',
+    enquiries: configs.map((cfg, idx) => ({
+      lessonIndex: idx,
+      lessonNum: cfg.lessonNum,
+      spreadLabel: `pp. ${cfg.basePage}–${cfg.basePage + 3}`,
+    })),
+    anchorDates: [
+      { date: 'Feb–Aug 1945', event: 'Yalta & Potsdam summits fracture as US holds atomic monopoly' },
+      { date: '1948–1949', event: 'Berlin Airlift defeats Soviet blockade; NATO founded in West' },
+      { date: '1950–1975', event: 'Bloody proxy wars in Korea (3m dead) and Vietnam (3.8m dead)' },
+      { date: 'Oct 1962', event: 'Thirteen Days Cuban Missile Crisis brings world to nuclear brink' },
+      { date: '9 Nov 1989', event: 'Citizens breach the Berlin Wall; Velvet Revolutions sweep East' },
+      { date: '25 Dec 1991', event: 'Gorbachev resigns & red flag lowers over the Kremlin: USSR ends' },
+    ],
+  });
+}
+
+// ============================================================================
+// MASTER COMPILER (36 PAGES = 9 FOLDED A3 SHEETS)
+// ============================================================================
+function compileWorkbookHtml() {
+  const unitData = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'data', 'cold_war.json'), 'utf8'));
+  const configs = buildLessonConfigs();
+
+  const coverImg1 = getBase64Image('/images/checkpoint_charlie_tanks_1961.jpg');
+  const coverImg2 = getBase64Image('/images/ks3_cold_war/cw_l7_b1_korean_war_refugees_dod.jpg');
+
+  let html = `<!DOCTYPE html>
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8">
-  <title>The Cold War: 1945–1991 • Gold Standard Pupil Workbook (20-Page Saddle-Stitch Edition)</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=Georgia:ital@0;1&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <title>Pupil Workbook: The Cold War & Global Flashpoints (1945–1991) | The History Revision Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
   <style>
-    @page {
-      size: A4 portrait;
-      margin: 0;
+    @page { size: A4 portrait; margin: 0; }
+    * { box-sizing: border-box; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    svg g { opacity: 1 !important; }
+    html, body { margin: 0; padding: 0; background: #e2e8f0; color: #000000; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    @media print {
+      html, body { background: #ffffff; }
+      .page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; }
     }
-    *, *::before, *::after {
-      box-sizing: border-box;
-    }
-    html, body {
-      margin: 0;
-      padding: 0;
-      background: #e2e8f0;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      font-size: 8.5pt;
-      line-height: 1.35;
-      color: #0f172a;
-      -webkit-print-color-adjust: exact !important;
-      print-color-adjust: exact !important;
-    }
-    .page-container {
+    .page {
       width: 210mm;
       height: 297mm;
-      max-height: 297mm;
+      background: #ffffff;
+      margin: 0 auto;
       overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
       page-break-after: always;
       break-after: page;
-      background: #ffffff;
-      box-sizing: border-box;
-      position: relative;
-      margin: 0 auto;
-    }
-    .page-body-full {
-      flex: 1;
       display: flex;
       flex-direction: column;
+    }
+    .verso-page { padding: 7mm 9mm 7mm 6mm; }
+    .recto-page { padding: 7mm 6mm 7mm 9mm; }
+    #page-32 { padding: 7mm 9mm 7mm 6mm !important; }
+    #page-33 { padding: 7mm 6mm 7mm 9mm !important; }
+    .page-body-full { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-between; }
+
+    .wb-header-bar {
+      display: flex;
       justify-content: space-between;
-      min-height: 0;
-      height: 100%;
+      align-items: flex-start;
+      gap: 10px;
+      border-bottom: 2px solid #000000;
+      padding-bottom: 4px;
+      margin-bottom: 5px;
+    }
+    .wb-kicker {
+      font-size: 7.3pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: #000000;
+    }
+    .wb-h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 13.6pt;
+      font-weight: 900;
+      line-height: 1.1;
+      margin: 1px 0 0 0;
+      color: #000000;
+    }
+    .wb-eq {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 8.6pt;
+      font-weight: 600;
+      margin-top: 2px;
+      color: #000000;
+    }
+    .wb-pill-box {
+      border: 1.2px solid #000000;
+      padding: 2.5px 7px;
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* STRICT UNIFORM 8.5MM BRITISH EXERCISE-BOOK PITCH */
+    .cornell-row {
+      height: 8.5mm;
+      min-height: 8.5mm;
+      max-height: 8.5mm;
+      flex: none;
+      display: flex;
+      border-bottom: 0.85px solid #000000;
+    }
+    .cornell-row:last-child { border-bottom: none; }
+    .cornell-cue-cell {
+      width: 35mm;
+      flex-shrink: 0;
+      border-right: 1.4px solid #000000;
+      padding: 1px 4px 0 0;
+    }
+    .cornell-note-cell {
+      flex: 1;
+      padding: 2px 4px 0 7px;
+      display: flex;
+      align-items: center;
+    }
+    .wb-ruled-stack {
+      display: flex;
+      flex-direction: column;
+      border-top: 0.9px solid #000000;
+      margin-top: 2px;
+    }
+    .wb-ruled-line {
+      height: 8.5mm;
+      min-height: 8.5mm;
+      max-height: 8.5mm;
+      flex: none;
+      border-bottom: 0.85px solid #000000;
+    }
+    .wb-word-chip {
+      border: 1px solid #000000;
+      padding: 1.5px 6px;
+      font-size: 7.2pt;
+      font-weight: 800;
+      border-radius: 2px;
     }
     .page-footer-strip {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-top: 1.2px solid #000000;
+      border-top: 0.9px solid #000000;
       padding-top: 2px;
-      font-family: 'Inter', sans-serif;
-      font-size: 6.8pt;
-      font-weight: 700;
-      color: #000000;
       margin-top: 2px;
+      font-size: 6.7pt;
+      line-height: 1.15;
+      color: #000000;
       flex-shrink: 0;
     }
-    .footer-page-num {
-      font-family: 'Inter', sans-serif;
-      font-weight: 900;
-      color: #000000;
-      font-size: 7.2pt;
-    }
-    .task-line, .note-line {
-      width: 100%;
-      border-bottom: 1.2px solid #000000;
-      box-sizing: border-box;
-    }
-    .stage-writing-col {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      background: #ffffff;
-      box-sizing: border-box;
-    }
-    .ruled-line {
-      flex: 1;
-      min-height: 0;
-      border-bottom: 0.85px solid #000000;
-      box-sizing: border-box;
-    }
-    .ruled-line:last-child {
-      border-bottom: none;
-    }
-    @media print {
-      body {
-        background: #ffffff;
-      }
-      .page-container {
-        margin: 0;
-        box-shadow: none;
-        page-break-after: always !important;
-        break-after: page !important;
-      }
-      .page-container:last-of-type {
-        page-break-after: avoid !important;
-        break-after: avoid !important;
-      }
-    }
-    /* Institutional Neutrality Customizer */
-    [data-department-name]:not([data-department-name=""]):not([data-department-name="The History Revision Hub"]) .school-brand-target {
-      display: inline-block;
-      font-size: 0 !important;
-    }
-    [data-department-name]:not([data-department-name=""]):not([data-department-name="The History Revision Hub"]) .school-brand-target::after {
-      content: attr(data-department-name);
-      font-size: 9.0pt !important;
-      letter-spacing: 1.2px;
-    }
+    .footer-quip { font-style: italic; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .footer-page-num { font-weight: 800; white-space: nowrap; font-size: 7pt; }
+    ${getKs3CornellSpreadCss()}
+    ${getKs3EditorialBackCoverCss()}
   </style>
 </head>
-<body>
-${pagesHtml}
+<body>`;
+
+  // ==========================================================================
+  // PAGE 1: FULL-COLOUR DUAL-PERSPECTIVE FRONT COVER
+  // ==========================================================================
+  const coverDirRows = configs
+    .map((cfg) => {
+      const endP = cfg.basePage + 3;
+      return `
+      <tr style="border-bottom: 0.9px solid #cbd5e1;">
+        <td style="padding: 3px 7px; border-right: 1px solid #cbd5e1;">
+          <div style="font-size: 8.4pt; font-weight: 900; color: #0f284e; line-height: 1.15;">
+            Enquiry ${cfg.lessonNum}: ${esc(cfg.title)}
+          </div>
+          <div style="font-size: 7.6pt; font-weight: 600; color: #334155; line-height: 1.15; margin-top: 1px;">
+            ${esc(cfg.enquiry)}
+          </div>
+        </td>
+        <td class="spec-chk-item" style="text-align: center; font-size: 8.1pt; font-weight: 800; color: #0f284e; border-right: 1px solid #cbd5e1; white-space: nowrap; padding: 2px 6px;">pp. ${cfg.basePage}–${endP}</td>
+        <td style="text-align: center; border-right: 1px solid #cbd5e1;"><div style="width: 13px; height: 13px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto;"></div></td>
+        <td style="text-align: center;"><div style="width: 13px; height: 13px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto;"></div></td>
+      </tr>`;
+    })
+    .join('');
+
+  html += `
+  <div class="page page-container recto-page" id="page-1" style="padding: 5mm 6mm 5mm 9mm;">
+    <div class="page-body-full" style="gap: 3.5px;">
+
+      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f284e; padding-bottom: 3px; flex-shrink: 0;">
+        <div data-department-name="The History Department" style="font-size: 9pt; font-weight: 900; color: #0f284e; text-transform: uppercase; letter-spacing: 0.6px;">
+          <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
+        </div>
+        <div style="font-size: 7.8pt; font-weight: 800; color: #0f284e;">
+          KEY STAGE 3 HISTORICAL STUDIES &bull; YEAR 9
+        </div>
+      </div>
+
+      <div style="border: 1.4px solid #0f284e; border-radius: 3.5px; padding: 3.5px 10px; background: #f8fafc; display: grid; grid-template-columns: 2fr 1fr 1.1fr; gap: 12px; align-items: center; flex-shrink: 0; font-size: 8pt;">
+        <div style="display: flex; align-items: baseline;">
+          <strong style="color: #0f284e; text-transform: uppercase; margin-right: 6px;">Pupil Name:</strong>
+          <div style="flex: 1; border-bottom: 1.2px solid #0f284e; height: 11px;"></div>
+        </div>
+        <div style="display: flex; align-items: baseline;">
+          <strong style="color: #0f284e; text-transform: uppercase; margin-right: 6px;">Class:</strong>
+          <div style="flex: 1; border-bottom: 1.2px solid #0f284e; height: 11px;"></div>
+        </div>
+        <div style="display: flex; align-items: baseline;">
+          <strong style="color: #0f284e; text-transform: uppercase; margin-right: 6px;">Teacher:</strong>
+          <div style="flex: 1; border-bottom: 1.2px solid #0f284e; height: 11px;"></div>
+        </div>
+      </div>
+
+      <div style="text-align: center; flex-shrink: 0;">
+        <div style="display: inline-block; background: #0f284e; color: #ffffff; font-size: 7.7pt; font-weight: 800; padding: 1.5px 11px; border-radius: 3px; text-transform: uppercase; letter-spacing: 0.7px; margin-bottom: 1px;">
+          36-Page Pupil Enquiry Workbook &bull; 1945–1991
+        </div>
+        <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 20.5pt; line-height: 1.06; color: #0f284e; margin: 1px 0; font-weight: 900;">
+          The Cold War &amp; Global Flashpoints
+        </h1>
+        <div style="font-family: 'Lora', Georgia, serif; font-size: 8.8pt; font-style: italic; font-weight: 600; color: #334155;">
+          Ideology, Berlin Airlift, Cuban Brinkmanship, Asian Proxy Wars &amp; Collapse of the USSR
+        </div>
+      </div>
+
+      <div style="border: 1.6px solid #0f284e; border-radius: 4px; overflow: hidden; background: #ffffff; flex-shrink: 0;">
+        <div style="display: grid; grid-template-columns: 74mm 1fr; height: 92mm;">
+          <div style="border-right: 1.5px solid #0f284e; padding: 4px 5px; background: #f8fafc; display: flex; flex-direction: column; justify-content: space-between; gap: 3px;">
+            <div style="display: flex; flex-direction: column; align-items: center;">
+              <div style="width: 100%; background: #0f284e; color: #ffffff; font-size: 7.5pt; font-weight: 800; padding: 1px 4px; text-align: center; text-transform: uppercase;">1. Checkpoint Charlie, Berlin (1961)</div>
+              <img src="${coverImg1}" alt="US M48 and Soviet T-54 Tanks at Checkpoint Charlie, Berlin (October 1961)" style="width: 100%; height: 35.5mm; object-fit: contain; display: block; margin-top: 2px; border: 1px solid #0f284e;">
+            </div>
+            <div style="display: flex; flex-direction: column; align-items: center;">
+              <div style="width: 100%; background: #9a3412; color: #ffffff; font-size: 7.5pt; font-weight: 800; padding: 1px 4px; text-align: center; text-transform: uppercase;">2. Korean War Refugees (1951)</div>
+              <img src="${coverImg2}" alt="Korean Civilian Refugees Marching Through Winter Snow (1951)" style="width: 100%; height: 35.5mm; object-fit: contain; display: block; margin-top: 2px; border: 1px solid #9a3412;">
+            </div>
+          </div>
+
+          <div data-cover-hero-right style="padding: 6px 10px; display: flex; flex-direction: column; justify-content: space-between; height: 100%; min-height: 0; overflow: hidden;">
+            <div data-cover-blurb-box style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; overflow: hidden;">
+              <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0; padding-bottom: 2px; margin-bottom: 4px; flex-shrink: 0;">
+                <span style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">Depth Study Overview</span>
+                <span style="font-size: 7.5pt; font-weight: 800; color: #0f284e; background: #f1f5f9; padding: 1px 6px;">1945–1991</span>
+              </div>
+              <h2 class="cover-overview-heading" style="font-family: 'Playfair Display', Georgia, serif; font-size: 12pt; font-weight: 900; color: #0f284e; margin: 0 0 4px 0; line-height: 1.12;">
+                Why Was the “Cold War” Never Truly Cold?
+              </h2>
+              <p class="cover-blurb-p" style="font-family: 'Lora', Georgia, serif; font-size: 9.8pt; line-height: 1.38; color: #1e293b; margin: 0 0 4px 0;">
+                ${esc(unitData.synopsis)}
+              </p>
+              <p class="cover-blurb-p" style="font-family: 'Lora', Georgia, serif; font-size: 9.8pt; line-height: 1.38; color: #1e293b; margin: 0;">
+                Weigh superpower brinkmanship in Berlin and Cuba against civilian suffering in Korea and Vietnam across seven enquiries and our Sheet 9 centrefold (pp. 18–19).
+              </p>
+            </div>
+            <div data-cover-key-question style="border-left: 3.5px solid #b91c1c; background: #f8fafc; padding: 4px 7px; font-size: 7.9pt; line-height: 1.24; color: #0f172a; margin-top: 3px; flex-shrink: 0;">
+              <strong style="color: #b91c1c; text-transform: uppercase;">Big Question:</strong> <em>${esc(unitData.enquiry)}</em>
+            </div>
+          </div>
+        </div>
+        <div style="display: flex; justify-content: space-between; align-items: center; font-size: 7.5pt; color: #ffffff; padding: 2px 8px; background: #0f284e;">
+          <span><strong>Cover Art:</strong> Checkpoint Charlie Tanks (1961, US Army PD) &bull; Korean War Civilian Refugees (1951, US Army PD)</span>
+          <span style="font-weight: 800; color: #bfdbfe;">CLEARED ARCHIVES</span>
+        </div>
+      </div>
+
+      <div data-cover-checklist-box style="flex: 1; min-height: 0; display: flex; flex-direction: column; border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden;">
+        <table data-cover-checklist-table style="width: 100%; height: 100%; border-collapse: collapse;">
+          <thead>
+            <tr style="background: #0f284e; color: #ffffff; border-bottom: 1.2px solid #0f284e;">
+              <th style="padding: 3px 7px; text-align: left; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">
+                7 Enquiry Cycles (Cornell + Thinking Lab) &bull; 1945–1991
+              </th>
+              <th style="padding: 3px 6px; width: 66px; text-align: center; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">Spread</th>
+              <th style="padding: 3px 4px; width: 44px; text-align: center; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">Learnt</th>
+              <th style="padding: 3px 4px; width: 50px; text-align: center; font-size: 7.5pt; font-weight: 900; text-transform: uppercase;">Revised</th>
+            </tr>
+          </thead>
+          <tbody>${coverDirRows}</tbody>
+        </table>
+      </div>
+
+      <div style="background: #f8fafc; border: 1.2px solid #0f284e; border-radius: 3px; padding: 2.5px 8px; font-size: 7.5pt; font-weight: 700; color: #0f284e; text-align: center; flex-shrink: 0;">
+        <strong>Centrefold Artworks &amp; Audio Guides (pp. 18–19):</strong> Stalin Poster 1946 vs Berryman Cartoon 1947 &bull;
+        <strong>Mind-Map Spine:</strong> pp. 32–33 &bull;
+        <strong>Synthesis Notes:</strong> pp. 34–35
+      </div>
+
+      ${renderFooterStrip(1, 'The History Revision Hub • Independent Educational Publication (1945–1991)')}
+    </div>
+  </div>`;
+
+  // ==========================================================================
+  // ENQUIRIES 1–4 (PAGES 2–17)
+  // ==========================================================================
+  for (let i = 0; i < 4; i++) {
+    html += renderEnquiryCornellSpread(configs[i]);
+    html += renderThinkingLabVersoPage(configs[i]);
+    html += renderExtendedWritingRectoPage(configs[i]);
+  }
+
+  // ==========================================================================
+  // PAGES 18–19: SHEET 9 PHYSICAL CENTREFOLD (CONTRASTING ARTWORKS + QR AUDIO)
+  // ==========================================================================
+  html += renderCentrefoldArtworksSpread();
+
+  // ==========================================================================
+  // ENQUIRIES 5–7 (PAGES 20–31)
+  // ==========================================================================
+  for (let i = 4; i < 7; i++) {
+    html += renderEnquiryCornellSpread(configs[i]);
+    html += renderThinkingLabVersoPage(configs[i]);
+    html += renderExtendedWritingRectoPage(configs[i]);
+  }
+
+  // ==========================================================================
+  // PAGES 32–33: END-OF-UNIT MIND-MAP SYNTHESIS SPINE (#000000 SAFE)
+  // ==========================================================================
+  html += renderKs3CentrefoldSpine({
+    unitId: UNIT_ID,
+    leftPageNum: 32,
+    rightPageNum: 33,
+    totalPages: TOTAL_PAGES,
+    part1KickerRight: 'YEAR 9 &bull; CURRICULUM ANCHORS (1945–1962)',
+    part1Heading: 'Ideology, Yalta–Potsdam, Iron Curtain, Berlin Airlift &amp; Cuban Brinkmanship',
+    part1CueHint: 'Triggers &amp; Strategy to the left &bull; Rival Escalations to the right',
+    part1ContinueLabel: 'Curriculum Spine Continues to Korea, Vietnam, Wall Fall &amp; 1991 Collapse (Page 33)',
+    part1FooterQuip: 'The Cold War (1945–1991) • End-of-Unit Synthesis Spine (Part 1).',
+    part2KickerRight: 'YEAR 9 &bull; CURRICULUM ANCHORS (1950–1991)',
+    part2Heading: 'Asian Proxy Wars, Gorbachev Reforms, 1989 Wall &amp; USSR Dissolution',
+    part2CueHint: 'Conflict &amp; Pressure to the left &bull; Outcomes &amp; Legacy to the right',
+    part2CompleteLabel: 'Cold War Synthesis Spine Complete (1945–1991)',
+    part2FooterQuip: 'Twenty million proxy deaths tested whether the Cold War was ever truly “cold”.',
+    renderFooterStrip: (p, q, t) => renderFooterStrip(p, q, t),
+    pagePadding: '7mm 7mm',
+    spineLeft: [
+      { date: '1917–45', title: 'Ideology &amp; Nuclear Monopoly', enq: 'Enq 1', leftCue: '&#9666; Capitalism vs Command Socialism', rightCue: 'Alamogordo &amp; Power Vacuum &#9656;' },
+      { date: 'Feb–Aug 45', title: 'Yalta to Potsdam Breakdown', enq: 'Enq 2', leftCue: '&#9666; Big Three, Poland &amp; Lublin', rightCue: 'Truman, Trinity &amp; Zones Split &#9656;' },
+      { date: '1946–47', title: 'Iron Curtain &amp; Containment', enq: 'Enq 3', leftCue: '&#9666; Fulton Speech &amp; Truman Doctrine', rightCue: '$13bn Marshall Aid &amp; Cominform &#9656;' },
+      { date: '1948–55', title: 'Berlin Airlift &amp; Twin Blocs', enq: 'Enq 3', leftCue: '&#9666; Deutsche Mark &amp; 324-Day Airlift', rightCue: 'FRG/GDR, NATO &amp; Warsaw Pact &#9656;' },
+      { date: 'Oct 1962', title: 'Thirteen Days over Cuba', enq: 'Enq 4', leftCue: '&#9666; U-2 Discovery &amp; Quarantine', rightCue: 'Sub B-59, Turkey Deal &amp; Hotline &#9656;' },
+    ],
+    spineRight: [
+      { date: '1950–53', title: 'Korean War &amp; 38th Parallel', enq: 'Enq 5', leftCue: '&#9666; Domino Theory, Inchon &amp; China', rightCue: '3 Million Dead &amp; DMZ Stalemate &#9656;' },
+      { date: '1954–75', title: 'Vietnam, Cu Chi &amp; Tet 1968', enq: 'Enq 5', leftCue: '&#9666; Dien Bien Phu &amp; Tonkin 1964', rightCue: 'Asymmetric War Ends US Stay &#9656;' },
+      { date: '1961–85', title: 'Berlin Wall &amp; Soviet Strain', enq: 'Enq 6', leftCue: '&#9666; Checkpoint Charlie &amp; Stagnation', rightCue: 'Afghanistan War &amp; SDI Cost &#9656;' },
+      { date: '1985–89', title: 'Gorbachev, Solidarity &amp; Wall', enq: 'Enq 6', leftCue: '&#9666; Glasnost, Perestroika &amp; Sinatra', rightCue: 'Leipzig &amp; 9 Nov Border Open &#9656;' },
+      { date: '1991', title: 'Soviet Dissolution &amp; Legacy', enq: 'Enq 6–7', leftCue: '&#9666; August Coup &amp; 25 Dec Resignation', rightCue: 'Gaddis “Peace” vs Westad Costs &#9656;' },
+    ],
+  });
+
+  // ==========================================================================
+  // PAGES 34–35: BRITISH EXERCISE-BOOK SYNTHESIS & REVISION NOTES
+  // ==========================================================================
+  html += renderExerciseBookSpread();
+
+  // ==========================================================================
+  // PAGE 36: V3 EDITORIAL OUTSIDE BACK COVER
+  // ==========================================================================
+  html += renderEditorialDirtBackCover(configs);
+
+  html += `
+  <script>
+    ${getCoverAutoFitScript()}
+    ${getKs3BackCoverCustomizerScript()}
+    document.addEventListener('DOMContentLoaded', function () {
+      if (typeof autoFitCoverTypography === 'function') autoFitCoverTypography();
+    });
+  </script>
 </body>
 </html>`;
 
-  // Write HTML to public/units/cold_war and units/cold_war
+  return { html, unitData, configs };
+}
+
+async function compileColdWarWorkbook() {
+  const { html, configs } = compileWorkbookHtml();
+
   const outPublic = path.join(ROOT_DIR, 'public', 'units', 'cold_war', 'pupil_workbook.html');
   const outUnits = path.join(ROOT_DIR, 'units', 'cold_war', 'pupil_workbook.html');
-  fs.writeFileSync(outPublic, fullHtml, 'utf8');
-  fs.writeFileSync(outUnits, fullHtml, 'utf8');
-  console.log(`✅ Saved 20-Page HTML Workbook: ${outPublic}`);
+  fs.mkdirSync(path.dirname(outPublic), { recursive: true });
+  fs.mkdirSync(path.dirname(outUnits), { recursive: true });
+  fs.writeFileSync(outPublic, html, 'utf8');
+  fs.writeFileSync(outUnits, html, 'utf8');
+  console.log(`[OK] Wrote ${TOTAL_PAGES}-page HTML Workbook to ${outPublic} & ${outUnits}`);
 
-  // Compile PDF via Puppeteer
-  const pdfPublic = path.join(ROOT_DIR, 'public', 'units', 'cold_war', 'pupil_workbook.pdf');
-  const pdfGeneral = path.join(ROOT_DIR, 'public', 'pdfs', 'cold_war_pupil_workbook.pdf');
+  const pdfUnit = path.join(ROOT_DIR, 'public', 'units', 'cold_war', 'pupil_workbook.pdf');
+  const pdfRoot = path.join(ROOT_DIR, 'public', 'pdfs', 'cold_war_pupil_workbook.pdf');
+  const pdfSub = path.join(ROOT_DIR, 'public', 'pdfs', 'cold_war', 'cold_war_pupil_workbook.pdf');
+  fs.mkdirSync(path.dirname(pdfUnit), { recursive: true });
+  fs.mkdirSync(path.dirname(pdfRoot), { recursive: true });
+  fs.mkdirSync(path.dirname(pdfSub), { recursive: true });
 
   const chromePath =
     process.env.PUPPETEER_EXECUTABLE_PATH ||
@@ -1860,7 +1207,6 @@ ${pagesHtml}
       ? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'
       : undefined);
 
-  console.log('🖨️ Launching Puppeteer to compile publication PDF...');
   const browser = await puppeteer.launch({
     headless: 'new',
     executablePath: chromePath,
@@ -1869,77 +1215,108 @@ ${pagesHtml}
   });
 
   const page = await browser.newPage();
-  await page.setContent(fullHtml, { waitUntil: 'networkidle0' });
+  await page.setViewport({ width: 900, height: 1280, deviceScaleFactor: 2 });
+  await page.goto('file:///' + outPublic.replace(/\\/g, '/'), {
+    waitUntil: 'networkidle0',
+    timeout: 120000,
+  });
+  await page.evaluate(async () => {
+    await document.fonts.ready;
+    if (typeof autoFitCoverTypography === 'function') autoFitCoverTypography();
+  });
 
-  // Audit Page Budget
-  console.log('\n=============================================================');
-  console.log('📐 AUTOMATED PAGE BUDGET & SADDLE-STITCH AUDIT: cold_war');
-  console.log('=============================================================');
-  const pageAudit = await page.evaluate(() => {
-    const pages = document.querySelectorAll('.page-container');
-    const results = [];
-    pages.forEach((p, idx) => {
-      const pageId = p.id || `page-${idx + 1}`;
-      const scrollH = p.scrollHeight;
-      const clientH = p.clientHeight;
-      const overflow = scrollH - clientH;
-      const utilization = Math.min(100, Math.round((scrollH / clientH) * 100));
-      results.push({
-        page: idx + 1,
-        id: pageId,
-        overflow,
-        utilization,
-      });
+  const metrics = await page.evaluate(() => {
+    return Array.from(document.querySelectorAll('.page')).map((el, i) => {
+      const lines = Array.from(el.querySelectorAll('.cornell-row, .wb-ruled-line'));
+      const heights = lines.map((l) => Math.round(l.getBoundingClientRect().height * 10) / 10);
+      const footer = el.querySelector('.page-footer-strip');
+      const prevEl = footer ? footer.previousElementSibling : null;
+      let footerGap = 0;
+      if (footer && prevEl) {
+        footerGap = Math.max(0, Math.round(footer.getBoundingClientRect().top - prevEl.getBoundingClientRect().bottom));
+      }
+      const utilPct = Math.round(((el.clientHeight - footerGap) / el.clientHeight) * 100);
+      return {
+        page: i + 1,
+        clientH: el.clientHeight,
+        scrollH: el.scrollHeight,
+        overflow: Math.max(0, el.scrollHeight - el.clientHeight),
+        footerGap,
+        utilPct,
+        lineCount: lines.length,
+        minLinePx: heights.length ? Math.min(...heights) : null,
+        maxLinePx: heights.length ? Math.max(...heights) : null,
+      };
     });
-    return results;
   });
 
+  console.log(`\n--- ${TOTAL_PAGES}-Page DOM Overflow, Utilization & Line-Spacing Audit ---`);
   let hasOverflow = false;
-  pageAudit.forEach((a) => {
-    const status = a.overflow <= 0 ? '✅ OPTIMAL' : `❌ OVERFLOW (+${a.overflow}px)`;
-    if (a.overflow > 0) hasOverflow = true;
-    console.log(`Page ${String(a.page).padStart(2, ' ')} (${a.id.padEnd(8, ' ')}): ${status} (${a.utilization}% utilized)`);
-  });
+  for (const m of metrics) {
+    const status = m.overflow > 0 ? `OVERFLOW +${m.overflow}px` : 'OK (0px)';
+    const lineInfo = m.lineCount ? ` | lines=${m.lineCount} (${m.minLinePx}px–${m.maxLinePx}px)` : '';
+    console.log(`  Page ${String(m.page).padStart(2, ' ')}: ${status} | util=${m.utilPct}% (gap=${m.footerGap}px)${lineInfo}`);
+    if (m.overflow > 0) hasOverflow = true;
+  }
 
   if (hasOverflow) {
-    console.warn('\n⚠️ WARNING: Page overflow detected. Adjusting line heights...');
-  } else {
-    console.log('=============================================================');
-    console.log('✅ Audit Passed: 100% clean across all 20 pages in cold_war workbook!');
-    console.log('=============================================================');
+    await browser.close();
+    throw new Error('DOM overflow detected in one or more pages! Aborting PDF export.');
+  }
+
+  if (process.env.SCREENSHOT_DIR) {
+    fs.mkdirSync(process.env.SCREENSHOT_DIR, { recursive: true });
+    const pageEls = await page.$$('.page');
+    const wanted = process.env.SCREENSHOT_PAGES
+      ? new Set(process.env.SCREENSHOT_PAGES.split(',').map((n) => parseInt(n.trim(), 10)))
+      : null;
+    for (let idx = 0; idx < pageEls.length; idx++) {
+      const pNum = idx + 1;
+      if (!wanted || wanted.has(pNum)) {
+        await pageEls[idx].screenshot({
+          path: path.join(process.env.SCREENSHOT_DIR, `page_${String(pNum).padStart(2, '0')}.png`),
+        });
+      }
+    }
+    console.log(`[OK] Rendered PNG screenshots to: ${process.env.SCREENSHOT_DIR}`);
   }
 
   await page.pdf({
-    path: pdfPublic,
+    path: pdfRoot,
     format: 'A4',
     printBackground: true,
-    margin: { top: '0mm', bottom: '0mm', left: '0mm', right: '0mm' },
+    margin: { top: '0mm', right: '0mm', bottom: '0mm', left: '0mm' },
   });
-
   await browser.close();
 
-  const pdfData = await pdfParse(fs.readFileSync(pdfPublic));
-  if (pdfData.numpages !== 20) {
-    throw new Error(
-      `CRITICAL REPROGRAPHIC FAILURE: Compiled PDF ${pdfPublic} has ${pdfData.numpages} pages, expected strictly 20!`,
-    );
-  }
-  console.log(`✅ Asserted exact 20-page physical count (${pdfData.numpages}/20 pages).`);
+  await assertPdfPageCount(pdfRoot, TOTAL_PAGES);
+  fs.copyFileSync(pdfRoot, pdfUnit);
+  fs.copyFileSync(pdfRoot, pdfSub);
+  console.log(`\n[SUCCESS] Verified ${TOTAL_PAGES}-page Skia PDF compiled cleanly to: ${pdfRoot} (+ unit/sub mirrors)`);
 
-  fs.copyFileSync(pdfPublic, pdfGeneral);
-  console.log(`✅ Compiled Publication PDF: ${pdfPublic}`);
-
-  console.log('\n🎉 Cold War 20-Page Gold Standard Pupil Workbook 100% Complete!');
+  const sliceLessons = configs.map((c) => ({
+    lessonId: c.id,
+    lessonNum: c.lessonNum,
+    startPage: c.basePage,
+    endPage: c.basePage + 3,
+    title: c.fullTitle,
+  }));
+  await sliceWorkbookLessons({
+    masterPdfPath: pdfRoot,
+    unitId: UNIT_ID,
+    titlePrefix: 'The Cold War & Global Flashpoints (1945–1991)',
+    lessons: sliceLessons,
+  });
 }
 
 if (require.main === module) {
   compileColdWarWorkbook().catch((err) => {
-    console.error('Fatal error during Cold War workbook compilation:', err);
+    console.error('[FATAL]', err);
     process.exit(1);
   });
 }
 
 module.exports = {
   compileColdWarWorkbook,
-  enquiryConfigs,
+  compileWorkbookHtml,
 };

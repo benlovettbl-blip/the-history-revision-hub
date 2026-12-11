@@ -19,16 +19,25 @@
 const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer');
-const pdfParse = require('pdf-parse');
+const {
+  startLocalStaticServer,
+  getChromeExecutablePath,
+  getDefaultSchoolName,
+  escapeHtml,
+  getDepartmentThemeCss,
+  renderSchoolCustomizerScript,
+  renderHtmlToVerifiedPdf,
+} = require('./components/department_doc_theme.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
-const HTML_OUT = path.join(ROOT_DIR, 'public', 'ks3_curriculum_and_progress_categories.html');
+const PUBLIC_DIR = path.join(ROOT_DIR, 'public');
+const HTML_OUT = path.join(PUBLIC_DIR, 'ks3_curriculum_and_progress_categories.html');
 const PDF_OUT = path.join(
-  ROOT_DIR,
-  'public',
+  PUBLIC_DIR,
   'pdfs',
   'ks3_history_curriculum_outline_and_progress_categories.pdf',
 );
+const SCREENSHOT_DIR = path.join(ROOT_DIR, 'temp_qa_screenshots', 'ks3_outline');
 const DRIVE_DEP_DIR = 'G:\\My Drive\\AAMX\\Dep File';
 
 const YEAR_PAGES = [
@@ -106,18 +115,18 @@ const YEAR_PAGES = [
       },
       {
         term: 'Autumn 2',
-        title: '2. The First British Empire (1600–1783)',
+        title: '2. The First British Empire (1600–1838)',
         enquiries:
-          'East India Company & Mughal Bengal; the Transatlantic Slave Trade & Middle Passage; plantation economies & Maroon resistance (Queen Nanny); the American Revolution (1776).',
+          'East India Company & Mughal Bengal; the Transatlantic Slave Trade & Middle Passage; plantation economies, Maroon resistance (Queen Nanny) & 1838 emancipation; the American Revolution (1776).',
         vocab: 'Charter • Diwani • Middle Passage • Chattel Slavery • Maroons • Black Loyalists',
         skills: 'Consequence • Source Provenance • Historical Agency',
       },
       {
         term: 'Spring 1',
-        title: '3. Industrialisation, Empire & Power (1750–1900)',
+        title: '3. Industrialisation, Power & Protest (1750–1872)',
         enquiries:
-          'Steam power & local ironworking innovation at Funtley (Henry Cort); factory conditions; industrial towns; Chartism & expansion of parliamentary democracy.',
-        vocab: 'Puddling Process • Urbanisation • Factory Acts • Chartism • Franchise',
+          'Coalbrookdale, steam power & British ironworking innovation; factory conditions & child labour; Peterloo (1819), Tolpuddle Martyrs & Chartism; parliamentary democracy & public health reform.',
+        vocab: 'Puddling Process • Urbanisation • Peterloo • Chartism • Franchise',
         skills: 'Change & Continuity • Local-to-Global Significance',
       },
       {
@@ -253,31 +262,67 @@ const YEAR_PAGES = [
   },
 ];
 
-function renderYearPage(yp, totalPages) {
+function renderChronologicalArcSvg(activeYearNum) {
+  const nodes = [
+    { yr: 7, label: 'YEAR 7 • AD 43–1485', sub: 'Sanitation & Medieval Power', x: 8 },
+    { yr: 8, label: 'YEAR 8 • 1517–1914', sub: 'Crown, Empire & Industry', x: 242 },
+    { yr: 9, label: 'YEAR 9 • 1870–PRESENT', sub: 'World Wars, Shoah & Rights', x: 476 },
+  ];
+  const boxes = nodes
+    .map((n) => {
+      const isActive = n.yr === activeYearNum;
+      const fill = isActive ? '#0f2440' : '#faf8f5';
+      const stroke = isActive ? '#c89b3c' : '#cbd5e1';
+      const titleFill = isActive ? '#f3d078' : '#475569';
+      const subFill = isActive ? '#ffffff' : '#64748b';
+      return `
+        <rect x="${n.x}" y="2" width="216" height="24" rx="3" fill="${fill}" stroke="${stroke}" stroke-width="${isActive ? '1.5' : '1'}" />
+        <text x="${n.x + 108}" y="12.5" text-anchor="middle" fill="${titleFill}" font-family="Inter, sans-serif" font-size="7.1" font-weight="800" letter-spacing="0.5">${n.label}</text>
+        <text x="${n.x + 108}" y="21.5" text-anchor="middle" fill="${subFill}" font-family="Inter, sans-serif" font-size="6.4" font-weight="600">${n.sub}</text>
+      `;
+    })
+    .join('');
+
+  return `
+    <div style="margin-bottom: 5px;">
+      <svg viewBox="0 0 700 28" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="KS3 3-Year Chronological Arc">
+        <line x1="224" y1="14" x2="242" y2="14" stroke="#b45309" stroke-width="1.5" />
+        <polygon points="239,11 243,14 239,17" fill="#b45309" />
+        <line x1="458" y1="14" x2="476" y2="14" stroke="#b45309" stroke-width="1.5" />
+        <polygon points="473,11 477,14 473,17" fill="#b45309" />
+        ${boxes}
+      </svg>
+    </div>`;
+}
+
+const BAND_COLORS = ['#64748b', '#0284c7', '#0f766e', '#b45309', '#0f2440'];
+
+function renderYearPage(yp, totalPages, defaultSchool) {
   const isDenseUnits = yp.units.length >= 5;
-  const unitPad = isDenseUnits ? '4px 7px' : '7px 9px';
-  const unitTitlePt = isDenseUnits ? '8.2pt' : '9.0pt';
-  const unitBodyPt = isDenseUnits ? '7.1pt' : '7.7pt';
-  const critPad = isDenseUnits ? '4.5px 7px' : '6px 8px';
-  const critPt = isDenseUnits ? '7.2pt' : '7.5pt';
+  const unitPad = isDenseUnits ? '3.5px 6px' : '6px 8px';
+  const unitTitlePt = isDenseUnits ? '8.0pt' : '8.8pt';
+  const unitBodyPt = isDenseUnits ? '6.9pt' : '7.5pt';
+  const critPad = isDenseUnits ? '3.8px 6px' : '5px 7px';
+  const critPt = isDenseUnits ? '6.9pt' : '7.3pt';
+  const activeYearNum = yp.pageNum + 6;
 
   const unitsHtml = yp.units
     .map(
       (u) => `
-      <tr style="border-bottom: 1px solid #cbd5e1;">
-        <td style="width: 17%; padding: ${unitPad}; background: #f8fafc; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.2pt; color: #0f284e; vertical-align: top;">
+      <tr style="border-bottom: 1px solid #e2e8f0;">
+        <td style="width: 17%; padding: ${unitPad}; background: #faf8f5; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.0pt; color: #0f2440; vertical-align: top;">
           ${u.term}
         </td>
         <td style="padding: ${unitPad}; vertical-align: top;">
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: ${unitTitlePt}; color: #0f172a; margin-bottom: 1.5px;">
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: ${unitTitlePt}; color: #0f2440; margin-bottom: 1px;">
             ${u.title}
           </div>
-          <div style="font-size: ${unitBodyPt}; color: #1e293b; line-height: 1.26; margin-bottom: 2px;">
+          <div style="font-size: ${unitBodyPt}; color: #1e293b; line-height: 1.24; margin-bottom: 1.5px;">
             ${u.enquiries}
           </div>
-          <div style="font-size: 6.7pt; color: #475569; line-height: 1.2;">
-            <strong style="color: #0f284e;">Key Vocabulary:</strong> ${u.vocab} &nbsp;|&nbsp;
-            <strong style="color: #0f284e;">Disciplinary Focus:</strong> ${u.skills}
+          <div style="font-size: 6.6pt; color: #475569; line-height: 1.2;">
+            <strong style="color: #0f2440;">Key Vocabulary:</strong> ${u.vocab} &nbsp;|&nbsp;
+            <strong style="color: #b45309;">Disciplinary Focus:</strong> ${u.skills}
           </div>
         </td>
       </tr>`,
@@ -285,85 +330,77 @@ function renderYearPage(yp, totalPages) {
     .join('');
 
   const criteriaHtml = yp.criteria
-    .map(
-      (c, idx) => `
-      <tr style="border-bottom: ${idx < yp.criteria.length - 1 ? '1px solid #cbd5e1' : 'none'}; background: ${idx % 2 === 1 ? '#f8fafc' : '#ffffff'};">
-        <td style="width: 14%; padding: ${critPad}; border-right: 1px solid #cbd5e1; font-weight: 900; font-size: 7.8pt; color: #0f284e; text-transform: uppercase; vertical-align: middle;">
-          ${c.cat}
+    .map((c, idx) => {
+      const bandColor = BAND_COLORS[idx] || '#0f2440';
+      return `
+      <tr style="border-bottom: ${idx < yp.criteria.length - 1 ? '1px solid #e2e8f0' : 'none'}; background: ${idx % 2 === 1 ? '#f8fafc' : '#ffffff'};">
+        <td style="width: 15%; padding: ${critPad}; border-right: 1px solid #e2e8f0; border-left: 3.5px solid ${bandColor}; vertical-align: middle;">
+          <span style="display: inline-block; font-weight: 800; font-size: 7.2pt; color: ${bandColor}; text-transform: uppercase; letter-spacing: 0.03em;">${c.cat}</span>
         </td>
-        <td style="width: 21%; padding: ${critPad}; border-right: 1px solid #cbd5e1; font-size: 7.0pt; color: #334155; line-height: 1.24; vertical-align: middle;">
+        <td style="width: 20%; padding: ${critPad}; border-right: 1px solid #e2e8f0; font-size: 6.8pt; color: #334155; line-height: 1.22; vertical-align: middle;">
           ${c.nat}
         </td>
-        <td style="width: 17%; padding: ${critPad}; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.1pt; color: #0f172a; text-align: center; vertical-align: middle;">
+        <td style="width: 17%; padding: ${critPad}; border-right: 1px solid #e2e8f0; font-weight: 800; font-size: 6.9pt; color: #0f2440; text-align: center; vertical-align: middle;">
           ${c.flight}
         </td>
-        <td style="padding: ${critPad}; font-size: ${critPt}; color: #0f172a; line-height: 1.28; vertical-align: middle;">
+        <td style="padding: ${critPad}; font-size: ${critPt}; color: #0f172a; line-height: 1.26; vertical-align: middle;">
           ${c.desc}
         </td>
-      </tr>`,
-    )
+      </tr>`;
+    })
     .join('');
 
   return `
-  <div class="a4-page" id="page-${yp.pageNum}">
-    <div class="page-inner">
-      <div>
-        <!-- Masthead -->
-        <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #0f284e; padding-bottom: 3px; margin-bottom: 5px;" data-department-name="The History Department">
-          <span class="school-brand-target" style="font-size: 10.5pt; font-weight: 900; letter-spacing: 1.5px; text-transform: uppercase; color: #0f284e;">The History Department</span>
-          <span style="font-size: 7.4pt; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase; color: #475569;">Key Stage 3 Curriculum Outline &amp; Progress Categories (Years 7–9)</span>
-        </div>
+  <div class="ed-page" id="page-${yp.pageNum}" style="padding: 7.5mm 9.5mm 7mm 9.5mm;">
+    <div class="ed-page-body">
+      <div class="ed-masthead" data-department-name="${escapeHtml(defaultSchool)}">
+        <span class="ed-masthead-brand">THE HISTORY REVISION HUB &bull; <span class="school-brand-target">${escapeHtml(defaultSchool)}</span></span>
+        <span class="ed-masthead-meta">KS3 Curriculum Outline &amp; Progress Categories (Years 7–9)</span>
+      </div>
 
-        <!-- Year Group Hero Banner -->
-        <div style="background: #0f284e; color: #ffffff; border-radius: 4px; padding: 7px 12px; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center;">
-          <div>
-            <div style="font-size: 7.0pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: #facc15; margin-bottom: 1px;">
-              Upper School Parent &amp; Pupil Subject Guide &bull; Academic Year 2026–2027
-            </div>
-            <h1 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 15.5pt; font-weight: 900; line-height: 1.15;">
-              ${yp.yearLabel}: ${yp.subtitle}
-            </h1>
-          </div>
-          <div style="background: #ffffff; color: #0f284e; font-weight: 900; font-size: 8.2pt; padding: 3px 9px; border-radius: 3px; text-transform: uppercase; white-space: nowrap;">
-            ${yp.yearLabel}
-          </div>
+      <div class="ed-hero" style="padding: 6.5px 11px; margin-bottom: 5px;">
+        <div class="ed-hero-top" style="margin-bottom: 2px;">
+          <span class="ed-hero-kicker">Parent &amp; Pupil Subject Guide &bull; Academic Year 2026–2027</span>
+          <span class="ed-hero-pill">${yp.yearLabel} &bull; Page ${yp.pageNum} of ${totalPages}</span>
         </div>
+        <h1 style="font-size: 14.5pt; margin-bottom: 1.5px;">${yp.yearLabel}: ${yp.subtitle}</h1>
+      </div>
 
-        <!-- Overview Blurb -->
-        <div style="border-left: 3.5px solid #0f284e; background: #f8fafc; padding: 5px 10px; margin-bottom: 6px; font-size: 7.5pt; line-height: 1.32; color: #1e293b;">
-          ${yp.overview}
-        </div>
+      ${renderChronologicalArcSvg(activeYearNum)}
 
-        <!-- Section 1: Termly Curriculum Sequence -->
-        <div style="border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; margin-bottom: 7px;">
-          <div style="background: #0f284e; color: #ffffff; padding: 4px 9px; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; display: flex; justify-content: space-between;">
-            <span>1. ${yp.yearLabel} Teaching Sequence &amp; Core Enquiries</span>
-            <span style="color: #cbd5e1; font-size: 7.0pt;">Chronological Delivery Order</span>
-          </div>
-          <table style="width: 100%; border-collapse: collapse;">
-            <tbody>
-              ${unitsHtml}
-            </tbody>
-          </table>
+      <div class="ed-callout" style="padding: 4.5px 9px; margin-bottom: 5px; font-size: 7.2pt; line-height: 1.28;">
+        ${yp.overview}
+      </div>
+
+      <!-- Section 1: Termly Curriculum Sequence -->
+      <div style="border: 1px solid #0f2440; border-radius: 3px; overflow: hidden; margin-bottom: 5.5px;">
+        <div style="background: #0f2440; color: #ffffff; padding: 3.5px 8px; font-size: 7.3pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; display: flex; justify-content: space-between; border-bottom: 2px solid #c89b3c;">
+          <span>1. ${yp.yearLabel} Teaching Sequence &amp; Core Enquiries</span>
+          <span style="color: #f3d078; font-size: 6.7pt;">Chronological Delivery Order</span>
         </div>
+        <table style="width: 100%; border-collapse: collapse;">
+          <tbody>
+            ${unitsHtml}
+          </tbody>
+        </table>
       </div>
 
       <!-- Section 2: Progress Categories Table -->
-      <div style="border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; flex: 1; display: flex; flex-direction: column;">
-        <div style="background: #0f284e; color: #ffffff; padding: 4px 9px; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; display: flex; justify-content: space-between;">
+      <div style="border: 1px solid #0f2440; border-radius: 3px; overflow: hidden; flex: 1; display: flex; flex-direction: column; min-height: 0;">
+        <div style="background: #0f2440; color: #ffffff; padding: 3.5px 8px; font-size: 7.3pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; display: flex; justify-content: space-between; border-bottom: 2px solid #c89b3c;">
           <span>2. ${yp.yearLabel} Progress Categories &amp; Flight-Path Criteria</span>
-          <span style="color: #facc15; font-size: 7.0pt;">Aligned with KS3 Pupil Workbooks &amp; Termly Reports</span>
+          <span style="color: #f3d078; font-size: 6.7pt;">Aligned with KS3 Pupil Workbooks &amp; Termly Reports</span>
         </div>
-        <div style="padding: 4px 9px; background: #f1f5f9; border-bottom: 1px solid #cbd5e1; font-size: 6.9pt; color: #334155; line-height: 1.25;">
+        <div style="padding: 3.5px 8px; background: #faf8f5; border-bottom: 1px solid #cbd5e1; font-size: 6.7pt; color: #334155; line-height: 1.24;">
           <strong>How Progress Categories Work:</strong> End-of-term Progress Categories are <em>‘on track for’</em> descriptors indicating expected progress across assessments, workbook enquiries, retrieval quizzes, homework, and approach to learning. Learning is not linear, and teachers use these descriptors to identify support or additional challenge so every pupil fulfils their potential.
         </div>
-        <table style="width: 100%; height: 100%; border-collapse: collapse; flex: 1;">
+        <table style="width: 100%; border-collapse: collapse; flex: 1;">
           <thead>
-            <tr style="background: #1e293b; color: #ffffff; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.4px;">
-              <th style="padding: 4px 7px; text-align: left; border-right: 1px solid #475569;">Progress Category</th>
-              <th style="padding: 4px 7px; text-align: left; border-right: 1px solid #475569;">Description</th>
-              <th style="padding: 4px 7px; text-align: center; border-right: 1px solid #475569;">Possible Flight Path</th>
-              <th style="padding: 4px 7px; text-align: left;">What This Looks Like in ${yp.yearLabel.replace(' HISTORY', '')} History</th>
+            <tr style="background: #1e293b; color: #ffffff; font-size: 6.8pt; text-transform: uppercase; letter-spacing: 0.04em;">
+              <th style="padding: 3.5px 6px; text-align: left; border-right: 1px solid #475569;">Progress Category</th>
+              <th style="padding: 3.5px 6px; text-align: left; border-right: 1px solid #475569;">National Standard</th>
+              <th style="padding: 3.5px 6px; text-align: center; border-right: 1px solid #475569;">Possible Flight Path</th>
+              <th style="padding: 3.5px 6px; text-align: left;">What This Looks Like in ${yp.yearLabel.replace(' HISTORY', '')} History</th>
             </tr>
           </thead>
           <tbody>
@@ -371,138 +408,64 @@ function renderYearPage(yp, totalPages) {
           </tbody>
         </table>
       </div>
+    </div>
 
-      <!-- Footer -->
-      <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1.2px solid #0f284e; padding-top: 3px; margin-top: 5px; font-size: 6.8pt; color: #475569; font-weight: 700;">
-        <span>The History Revision Hub &bull; Key Stage 3 Curriculum &amp; Assessment Guide (Years 7–9)</span>
-        <span style="color: #0f284e; font-weight: 900;">Page ${yp.pageNum} of ${totalPages}</span>
-      </div>
+    <div class="ed-footer" style="margin-top: 4px; padding-top: 3px;">
+      <span>The History Revision Hub &bull; Key Stage 3 Curriculum &amp; Assessment Guide (Years 7–9)</span>
+      <span>Strict Institutional Neutrality &bull; <span class="ed-page-pill">Page ${yp.pageNum} of ${totalPages}</span></span>
     </div>
   </div>`;
 }
 
-function buildFullHtml() {
-  const pagesHtml = YEAR_PAGES.map((yp) => renderYearPage(yp, YEAR_PAGES.length)).join('\n');
+function buildFullHtml(defaultSchool) {
+  const pagesHtml = YEAR_PAGES.map((yp) => renderYearPage(yp, YEAR_PAGES.length, defaultSchool)).join('\n');
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <title>KS3 History Curriculum Outline &amp; Progress Categories (Years 7–9)</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
   <style>
-    @page {
-      size: A4 portrait;
-      margin: 0;
-    }
-    *, *::before, *::after {
-      box-sizing: border-box;
-    }
-    html, body {
-      margin: 0;
-      padding: 0;
-      background: #e2e8f0;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      color: #0f172a;
-      -webkit-print-color-adjust: exact !important;
-      print-color-adjust: exact !important;
-    }
-    .a4-page {
-      width: 210mm;
-      height: 297mm;
-      max-height: 297mm;
-      padding: 8mm 9mm;
-      background: #ffffff;
-      margin: 0 auto;
-      overflow: hidden;
-      page-break-after: always;
-      break-after: page;
-      display: flex;
-      flex-direction: column;
-    }
-    .a4-page:last-of-type {
-      page-break-after: avoid !important;
-      break-after: avoid !important;
-    }
-    .page-inner {
-      flex: 1;
-      height: 100%;
-      min-height: 0;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    @media print {
-      body { background: #ffffff; }
-      .a4-page { margin: 0; }
-      .a4-page:last-of-type {
-        page-break-after: avoid !important;
-        break-after: avoid !important;
-      }
-      tr {
-        page-break-inside: avoid;
-        break-inside: avoid;
-      }
-    }
+    ${getDepartmentThemeCss({ pageSize: 'A4 portrait', margin: '0mm' })}
+    tr { page-break-inside: avoid; break-inside: avoid; }
   </style>
 </head>
-<body>
+<body class="ed-screen-preview">
 ${pagesHtml}
+${renderSchoolCustomizerScript()}
 </body>
 </html>`;
 }
 
 async function main() {
-  const html = buildFullHtml();
-  fs.writeFileSync(HTML_OUT, html, 'utf8');
-  console.log(`[OK] Wrote HTML: ${HTML_OUT}`);
-
-  const chromePath =
-    process.env.CHROME_PATH ||
-    (fs.existsSync('C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe')
-      ? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'
-      : undefined);
-
+  const defaultSchool = getDefaultSchoolName();
+  const html = buildFullHtml(defaultSchool);
+  const staticServer = await startLocalStaticServer(PUBLIC_DIR);
   const browser = await puppeteer.launch({
     headless: 'new',
-    executablePath: chromePath,
+    executablePath: getChromeExecutablePath(),
     args: ['--no-sandbox', '--disable-setuid-sandbox'],
   });
 
-  const page = await browser.newPage();
-  await page.setContent(html, { waitUntil: 'networkidle0' });
-  await page.evaluateHandle('document.fonts.ready');
-
-  const audit = await page.evaluate(() => {
-    return Array.from(document.querySelectorAll('.a4-page')).map((el, i) => ({
-      page: i + 1,
-      overflow: el.scrollHeight - el.clientHeight,
-      clientHeight: el.clientHeight,
-      scrollHeight: el.scrollHeight,
-    }));
-  });
-
-  for (const a of audit) {
-    console.log(`Page ${a.page}: scroll=${a.scrollHeight}px / client=${a.clientHeight}px (overflow=${a.overflow}px)`);
-    if (a.overflow > 0) {
-      await browser.close();
-      throw new Error(`Page ${a.page} overflowed by +${a.overflow}px!`);
-    }
+  try {
+    const res = await renderHtmlToVerifiedPdf({
+      browser,
+      publicDir: PUBLIC_DIR,
+      baseUrl: staticServer.baseUrl,
+      html,
+      htmlOutPath: HTML_OUT,
+      pdfOutPath: PDF_OUT,
+      expectedPages: 3,
+      pageSelector: '.ed-page',
+      screenshotDir: SCREENSHOT_DIR,
+      screenshotPrefix: 'ks3_outline',
+      screenshotPages: [1, 2, 3],
+    });
+    console.log(`[OK] Wrote HTML: ${HTML_OUT}`);
+    console.log(`[PDF GATE PASS] ${PDF_OUT} -> ${res.numpages}/3 pages (${(res.bytes / 1024).toFixed(1)} KB, 0px overflow)`);
+  } finally {
+    await browser.close();
+    await staticServer.close();
   }
-
-  fs.mkdirSync(path.dirname(PDF_OUT), { recursive: true });
-  await page.pdf({
-    path: PDF_OUT,
-    format: 'A4',
-    printBackground: true,
-    margin: { top: '0mm', right: '0mm', bottom: '0mm', left: '0mm' },
-  });
-  await browser.close();
-
-  const parsed = await pdfParse(fs.readFileSync(PDF_OUT));
-  if (parsed.numpages !== 3) {
-    throw new Error(`Expected strictly 3 PDF pages, got ${parsed.numpages}!`);
-  }
-  console.log(`[PDF GATE PASS] ${PDF_OUT} -> ${parsed.numpages}/3 pages (0px overflow)`);
 
   // Copy to Google Drive relevant folders if mounted
   if (fs.existsSync(DRIVE_DEP_DIR)) {

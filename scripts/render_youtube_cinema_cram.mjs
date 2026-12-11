@@ -110,6 +110,14 @@ function safeFileSlug(str = '', maxLen = 58) {
     .replace(/_+$/g, '');
 }
 
+function smartTruncate(str = '', maxChars = 44) {
+  const s = String(str || '').replace(/\s+/g, ' ').trim();
+  if (s.length <= maxChars) return s;
+  const cut = s.slice(0, maxChars - 1);
+  const lastSpace = cut.lastIndexOf(' ');
+  return (lastSpace > Math.floor(maxChars * 0.55) ? cut.slice(0, lastSpace) : cut).replace(/[.,;:–—•-]+$/, '') + '…';
+}
+
 function stripKtPrefix(title = '') {
   return String(title)
     .replace(/^(?:KT\s*[\d.]+|Part\s*\d+|Enquiry\s*\d+|Lesson\s*\d+)\s*:\s*/i, '')
@@ -314,7 +322,7 @@ async function renderCinemaBeatFrame({
   // Mayer's Redundancy Principle: show concise signaling label + source tag + short key phrase
   // (NOT a full verbatim transcript wall of text). On subIdx >= 1, reveal the key sourceMeta pill!
   const cleanLabel = String(beat.label || `Beat ${beatIdx + 1}`).replace(/^\d+\.\s*/, '');
-  const tagText = [beat.sourceTag, subIdx >= 1 ? beat.sourceMeta : ''].filter(Boolean).join('  •  ');
+  const tagText = String(beat.sourceTag || '').trim();
   const captionSnippet = wrapLines(beat.caption || beat.subtitle || '', 72, 2);
 
   const plateW = 1760;
@@ -333,9 +341,15 @@ async function renderCinemaBeatFrame({
     )
     .join('\n');
 
-  const highlightPillSvg = subIdx >= 1 && beat.sourceMeta
-    ? `<rect x="1390" y="138" width="430" height="48" rx="24" fill="#fbbf24" fill-opacity="0.96"/>
-       <text x="1605" y="170" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="800" fill="#0f172a">KEY FOCUS: ${escXml(String(beat.sourceMeta).slice(0, 26).toUpperCase())}</text>`
+  const cleanMeta = String(beat.sourceMeta || '').replace(/\s*[·•|]\s*CC\s+BY[^·•|]*/gi, '').trim();
+  const focusText = cleanMeta ? `KEY FOCUS: ${smartTruncate(cleanMeta, 32).toUpperCase()}` : '';
+  const focusPillW = focusText ? Math.min(840, Math.max(380, Math.round(focusText.length * 14.8 + 72))) : 0;
+  const focusPillX = 1824 - focusPillW;
+  const focusTextX = Math.round(focusPillX + focusPillW / 2);
+
+  const highlightPillSvg = subIdx >= 1 && focusText
+    ? `<rect x="${focusPillX}" y="138" width="${focusPillW}" height="48" rx="24" fill="#fbbf24" fill-opacity="0.96" stroke="#0f172a" stroke-width="2"/>
+       <text x="${focusTextX}" y="169" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="800" fill="#0f172a">${escXml(focusText)}</text>`
     : '';
 
   const bgSvg = `
@@ -354,10 +368,10 @@ async function renderCinemaBeatFrame({
     <rect x="0" y="94" width="${W}" height="2" fill="#fbbf24" fill-opacity="0.6"/>
     ${crestMarkup(36, 12, 0.36)}
     <text x="122" y="42" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" letter-spacing="2.5" fill="#fbbf24">${escXml(SEO.boardBadge)}</text>
-    <text x="122" y="76" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700" fill="#ffffff">${escXml(lessonTitle.slice(0, 68))}</text>
+    <text x="122" y="76" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700" fill="#ffffff">${escXml(smartTruncate(lessonTitle, 64))}</text>
 
-    <rect x="1480" y="24" width="388" height="46" rx="23" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
-    <text x="1674" y="54" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="800" fill="#fbbf24">ENQUIRY ${seqIdx}/${totalLessons}  •  BEAT ${beatIdx + 1}/${totalBeats}</text>
+    <rect x="1450" y="24" width="418" height="46" rx="23" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
+    <text x="1659" y="54" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="800" fill="#fbbf24">ENQUIRY ${seqIdx}/${totalLessons}  •  BEAT ${beatIdx + 1}/${totalBeats}</text>
 
     <!-- Main Archival Frame Border -->
     <rect x="76" y="114" width="${plateW + 8}" height="${plateH + 8}" rx="16" fill="#050811" stroke="#fbbf24" stroke-width="3"/>
@@ -366,8 +380,8 @@ async function renderCinemaBeatFrame({
     <rect x="76" y="874" width="1768" height="168" rx="16" fill="#0f172a" fill-opacity="0.94" stroke="#334155" stroke-width="2"/>
     <rect x="96" y="892" width="380" height="40" rx="20" fill="${speakerBg}" stroke="#fbbf24" stroke-width="1.5"/>
     <text x="286" y="919" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" letter-spacing="1.8" fill="#fef3c7">${escXml(speakerBadge)}</text>
-    <text x="498" y="921" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#fbbf24">${escXml(cleanLabel.slice(0, 48))}</text>
-    <text x="1822" y="919" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#94a3b8">${escXml(tagText.slice(0, 46))}</text>
+    <text x="498" y="921" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" fill="#fbbf24">${escXml(smartTruncate(cleanLabel, 44))}</text>
+    <text x="1822" y="919" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#94a3b8">${escXml(smartTruncate(tagText, 44))}</text>
     ${capSvg}
 
     <!-- Overall Progress Bar -->
@@ -491,9 +505,13 @@ async function renderCramThumbnail({ thumbImgPath, headlineTop, headlineBottom, 
   const W = 1280;
   const H = 720;
   const maxChars = Math.max(String(headlineTop || '').length, String(headlineBottom || '').length, 1);
-  const autoFitted = Math.min(fontSize, Math.floor(625 / (maxChars * 0.65)));
-  const topSize = Math.max(48, autoFitted);
-  const bottomSize = Math.max(50, autoFitted + 2);
+  const autoFitted = Math.min(fontSize, Math.floor(590 / (maxChars * 0.68)));
+  const topSize = Math.max(44, autoFitted);
+  const bottomSize = Math.max(46, autoFitted + 2);
+  const badgeText = String(SEO.boardBadge || 'GCSE HISTORY');
+  const badgeFontSize = badgeText.length > 30 ? 20 : badgeText.length > 24 ? 22 : 25;
+  const badgePillW = Math.min(620, Math.max(540, Math.round(badgeText.length * (badgeFontSize * 0.72) + 56)));
+  const badgeTextX = Math.round(64 + badgePillW / 2);
 
   const blurredBg = await sharp(thumbImgPath)
     .resize(W, H, { fit: 'cover', position: 'centre' })
@@ -524,8 +542,8 @@ async function renderCramThumbnail({ thumbImgPath, headlineTop, headlineBottom, 
     <rect width="${W}" height="${H}" fill="url(#thGrad)"/>
     <rect x="20" y="20" width="1240" height="680" rx="18" fill="none" stroke="#fbbf24" stroke-width="5" opacity="0.9"/>
     ${crestMarkup(1118, 38, 0.54)}
-    <rect x="64" y="68" width="540" height="58" rx="12" fill="#8b1e24" stroke="#fbbf24" stroke-width="2.5"/>
-    <text x="334" y="106" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="800" letter-spacing="2" fill="#ffffff">${escXml(SEO.boardBadge)}</text>
+    <rect x="64" y="68" width="${badgePillW}" height="58" rx="12" fill="#8b1e24" stroke="#fbbf24" stroke-width="2.5"/>
+    <text x="${badgeTextX}" y="105" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="${badgeFontSize}" font-weight="800" letter-spacing="1.6" fill="#ffffff">${escXml(badgeText)}</text>
     <g filter="url(#thShadow)">
       <text x="64" y="274" font-family="Georgia, 'Times New Roman', serif" font-size="${topSize}" font-weight="900" fill="#ffffff">${escXml(headlineTop)}</text>
       <text x="64" y="366" font-family="Georgia, 'Times New Roman', serif" font-size="${bottomSize}" font-weight="900" fill="#fbbf24">${escXml(headlineBottom)}</text>
@@ -587,6 +605,52 @@ function buildBumperWav(outPath, durSec = 1.3) {
 
 function buildSilenceWav(outPath, durSec) {
   runFfmpeg(['-f', 'lavfi', '-i', 'anullsrc=channel_layout=stereo:sample_rate=44100', '-t', durSec.toFixed(3), outPath]);
+}
+
+function encodeCrossfadeChunk(frames, outMp4, fadeSec = 0.35) {
+  // frames: [{ png, dur }], sum(dur) preserved EXACTLY to the millisecond!
+  if (!frames.length) return;
+  if (frames.length === 1 || fadeSec <= 0) {
+    const f = frames[0];
+    runFfmpeg([
+      '-loop', '1', '-framerate', '30', '-t', f.dur.toFixed(3), '-i', f.png,
+      '-vf', 'format=yuv420p',
+      '-c:v', 'libx264', '-profile:v', 'high', '-level', '4.1',
+      '-r', '30', '-g', '30', '-pix_fmt', 'yuv420p',
+      '-preset', 'veryfast', '-crf', '20', '-an', outMp4,
+    ]);
+    return;
+  }
+
+  const args = [];
+  for (let i = 0; i < frames.length; i++) {
+    const isLast = i === frames.length - 1;
+    const fDur = Math.min(fadeSec, frames[i].dur * 0.4, !isLast ? frames[i + 1].dur * 0.4 : fadeSec);
+    const inDur = isLast ? frames[i].dur : frames[i].dur + fDur;
+    args.push('-loop', '1', '-framerate', '30', '-t', inDur.toFixed(3), '-i', frames[i].png);
+  }
+
+  const filterParts = [];
+  let accOffset = 0;
+  let prevLabel = '[0:v]';
+  for (let i = 1; i < frames.length; i++) {
+    const fDur = Math.min(fadeSec, frames[i - 1].dur * 0.4, frames[i].dur * 0.4);
+    accOffset += frames[i - 1].dur;
+    const outLabel = i === frames.length - 1 ? '[vout]' : `[x${i}]`;
+    filterParts.push(
+      `${prevLabel}[${i}:v]xfade=transition=fade:duration=${fDur.toFixed(3)}:offset=${accOffset.toFixed(3)}${outLabel}`
+    );
+    prevLabel = outLabel;
+  }
+
+  args.push(
+    '-filter_complex', filterParts.join(';') + ';[vout]format=yuv420p[vf]',
+    '-map', '[vf]',
+    '-c:v', 'libx264', '-profile:v', 'high', '-level', '4.1',
+    '-r', '30', '-g', '30', '-pix_fmt', 'yuv420p',
+    '-preset', 'veryfast', '-crf', '20', '-an', outMp4
+  );
+  runFfmpeg(args);
 }
 
 function buildLessonNarrationWav(mp3Path, musicPath, outPath, tempo) {
@@ -749,9 +813,10 @@ async function main() {
   if (THUMBNAIL_ONLY) return;
 
   fs.mkdirSync(tmpDir, { recursive: true });
-  const imgLines = [];
+  const chunkMp4s = [];
   const audWavs = [];
   let segIdx = 0;
+  let chunkIdx = 0;
   let elapsedForBar = 0;
 
   let savedBeatFemale = false;
@@ -778,7 +843,10 @@ async function main() {
         fs.copyFileSync(bPng, path.join(previewDir, '03_snappy_bumper.png'));
         savedBumper = true;
       }
-      imgLines.push(`file '${bPng.replace(/\\/g, '/')}'`, `duration ${BUMPER_DUR.toFixed(3)}`);
+      chunkIdx++;
+      const bMp4 = path.join(tmpDir, `chunk_${String(chunkIdx).padStart(3, '0')}_bumper.mp4`);
+      encodeCrossfadeChunk([{ png: bPng, dur: BUMPER_DUR }], bMp4, 0);
+      chunkMp4s.push(bMp4);
       audWavs.push(bWav);
       elapsedForBar += BUMPER_DUR;
     }
@@ -792,6 +860,7 @@ async function main() {
     const beats = p.cLesson.beats;
     const rawBeatsTotal = beats.reduce((s, b) => s + (Number(b.durSec) || 10), 0) || p.rawDur;
     let lessonVisualAcc = 0;
+    const lessonFrames = [];
 
     for (let bi = 0; bi < beats.length; bi++) {
       const b = beats[bi];
@@ -829,16 +898,23 @@ async function main() {
           fs.copyFileSync(fPng, path.join(previewDir, '02_male_historian_focus_beat.png'));
           savedBeatMale = true;
         }
-        imgLines.push(`file '${fPng.replace(/\\/g, '/')}'`, `duration ${subDur.toFixed(3)}`);
+        lessonFrames.push({ png: fPng, dur: subDur });
       }
       elapsedForBar += beatTargetDur;
     }
+
+    // Encode this lesson's frames with silky-smooth 0.35s crossfade dissolves
+    chunkIdx++;
+    const lMp4 = path.join(tmpDir, `chunk_${String(chunkIdx).padStart(3, '0')}_lesson_${p.lessonNum}.mp4`);
+    encodeCrossfadeChunk(lessonFrames, lMp4, 0.35);
+    chunkMp4s.push(lMp4);
 
     // 5-Second Active Recall ("Blurt") Countdown + 3.5s Answer Reveal (pure silence interrupt!)
     if (p.qc) {
       const tickWav = path.join(tmpDir, `recall_${p.lessonNum}_tick.wav`);
       buildTickWav(tickWav);
       audWavs.push(tickWav);
+      const recallFrames = [];
 
       for (let sec = 5; sec >= 1; sec--) {
         segIdx++;
@@ -853,8 +929,25 @@ async function main() {
           fs.copyFileSync(rPng, path.join(previewDir, '04_active_recall_countdown.png'));
           savedRecall = true;
         }
-        imgLines.push(`file '${rPng.replace(/\\/g, '/')}'`, `duration 1.000`);
+        recallFrames.push({ png: rPng, dur: 1.0 });
       }
+      chunkIdx++;
+      const rMp4 = path.join(tmpDir, `chunk_${String(chunkIdx).padStart(3, '0')}_recall_${p.lessonNum}.mp4`);
+      // Crisp 1-second ticks (zero fade between countdown numbers so each digit snaps on the tick!)
+      const rConcat = path.join(tmpDir, `recall_${p.lessonNum}_concat.txt`);
+      fs.writeFileSync(
+        rConcat,
+        [...recallFrames.flatMap((rf) => [`file '${rf.png.replace(/\\/g, '/')}'`, `duration ${rf.dur.toFixed(3)}`]), `file '${recallFrames[recallFrames.length - 1].png.replace(/\\/g, '/')}'`].join('\n'),
+        'utf8'
+      );
+      runFfmpeg([
+        '-f', 'concat', '-safe', '0', '-i', rConcat,
+        '-vf', 'format=yuv420p',
+        '-c:v', 'libx264', '-profile:v', 'high', '-level', '4.1',
+        '-r', '30', '-g', '30', '-fps_mode', 'cfr', '-pix_fmt', 'yuv420p',
+        '-preset', 'veryfast', '-crf', '20', '-an', rMp4,
+      ]);
+      chunkMp4s.push(rMp4);
 
       segIdx++;
       const aPng = path.join(tmpDir, `seg_${String(segIdx).padStart(4, '0')}_answer.png`);
@@ -870,7 +963,10 @@ async function main() {
         fs.copyFileSync(aPng, path.join(previewDir, '05_active_recall_answer.png'));
         savedAnswer = true;
       }
-      imgLines.push(`file '${aPng.replace(/\\/g, '/')}'`, `duration ${RECALL_ANS_DUR.toFixed(3)}`);
+      chunkIdx++;
+      const aMp4 = path.join(tmpDir, `chunk_${String(chunkIdx).padStart(3, '0')}_answer_${p.lessonNum}.mp4`);
+      encodeCrossfadeChunk([{ png: aPng, dur: RECALL_ANS_DUR }], aMp4, 0);
+      chunkMp4s.push(aMp4);
       audWavs.push(aWav);
       elapsedForBar += RECALL_COUNT_DUR + RECALL_ANS_DUR;
     }
@@ -888,24 +984,24 @@ async function main() {
   });
   buildSilenceWav(ecWav, ENDCARD_DUR);
   fs.copyFileSync(ecPng, path.join(previewDir, '06_endcard.png'));
-  imgLines.push(`file '${ecPng.replace(/\\/g, '/')}'`, `duration ${ENDCARD_DUR.toFixed(3)}`);
-  imgLines.push(`file '${ecPng.replace(/\\/g, '/')}'`);
+  chunkIdx++;
+  const ecMp4 = path.join(tmpDir, `chunk_${String(chunkIdx).padStart(3, '0')}_endcard.mp4`);
+  encodeCrossfadeChunk([{ png: ecPng, dur: ENDCARD_DUR }], ecMp4, 0);
+  chunkMp4s.push(ecMp4);
   audWavs.push(ecWav);
 
-  const imgConcat = path.join(tmpDir, 'img_concat.txt');
+  const vidConcat = path.join(tmpDir, 'vid_concat.txt');
   const audConcat = path.join(tmpDir, 'aud_concat.txt');
-  fs.writeFileSync(imgConcat, imgLines.join('\n'), 'utf8');
+  fs.writeFileSync(vidConcat, chunkMp4s.map((f) => `file '${f.replace(/\\/g, '/')}'`).join('\n'), 'utf8');
   fs.writeFileSync(audConcat, audWavs.map((f) => `file '${f.replace(/\\/g, '/')}'`).join('\n'), 'utf8');
 
   const mp4FileName = `${folderName}.mp4`;
   const mp4Out = path.join(outDir, mp4FileName);
-  console.log(`\n⚙️  Encoding ${segIdx} visual frames -> ${mp4FileName}...`);
+  console.log(`\n⚙️  Muxing ${chunkMp4s.length} smooth-crossfade chunks (${segIdx} frames) -> ${mp4FileName}...`);
   runFfmpeg([
-    '-f', 'concat', '-safe', '0', '-i', imgConcat,
+    '-f', 'concat', '-safe', '0', '-i', vidConcat,
     '-f', 'concat', '-safe', '0', '-i', audConcat,
-    '-c:v', 'libx264', '-profile:v', 'high', '-level', '4.1',
-    '-r', '30', '-g', '30', '-fps_mode', 'cfr',
-    '-pix_fmt', 'yuv420p', '-preset', 'veryfast', '-tune', 'stillimage', '-crf', '21',
+    '-c:v', 'copy',
     '-c:a', 'aac', '-ar', '44100', '-ac', '2', '-b:a', '192k',
     '-shortest', '-movflags', '+faststart',
     mp4Out,

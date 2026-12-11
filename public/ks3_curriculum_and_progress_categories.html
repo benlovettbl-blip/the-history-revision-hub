@@ -3,702 +3,1145 @@
 <head>
   <meta charset="UTF-8">
   <title>KS3 History Curriculum Outline &amp; Progress Categories (Years 7–9)</title>
-  <link href="/fonts/editorial-fonts.css" rel="stylesheet">
   <style>
-    @page {
-      size: A4 portrait;
-      margin: 0;
+    
+    @import url('/fonts/editorial-fonts.css');
+
+    :root {
+      --ed-navy: #0f2440;
+      --ed-navy-dark: #09182c;
+      --ed-brass: #b45309;
+      --ed-brass-light: #c89b3c;
+      --ed-parchment: #faf8f5;
+      --ed-soft: #f8fafc;
+      --ed-ink: #1e293b;
+      --ed-ink-strong: #0f172a;
+      --ed-muted: #475569;
+      --ed-border: #cbd5e1;
+      --ed-border-soft: #e2e8f0;
     }
+
     *, *::before, *::after {
       box-sizing: border-box;
-    }
-    html, body {
-      margin: 0;
-      padding: 0;
-      background: #e2e8f0;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      color: #0f172a;
       -webkit-print-color-adjust: exact !important;
       print-color-adjust: exact !important;
     }
-    .a4-page {
+
+    @page {
+      size: A4 portrait;
+      margin: 0mm;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: var(--ed-ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 8.4pt;
+      line-height: 1.36;
+    }
+
+    @media screen {
+      body.ed-screen-preview {
+        background: #e2e8f0;
+        padding: 12px 0 28px 0;
+      }
+      body.ed-screen-preview .ed-page {
+        margin: 0 auto 14px auto;
+        box-shadow: 0 10px 30px rgba(15, 23, 42, 0.16);
+      }
+    }
+
+    svg g { opacity: 1 !important; }
+
+    h1, h2, h3, h4, .ed-serif {
+      font-family: 'Playfair Display', Georgia, serif;
+      color: var(--ed-navy);
+      margin: 0;
+    }
+
+    .ed-prose {
+      font-family: 'Lora', Georgia, serif;
+    }
+
+    .ed-mono, code {
+      font-family: 'JetBrains Mono', Consolas, monospace;
+    }
+
+    code {
+      background: #f1f5f9;
+      color: var(--ed-navy);
+      padding: 0.5px 4px;
+      border-radius: 3px;
+      font-size: 0.9em;
+      border: 1px solid #e2e8f0;
+    }
+
+    .ed-page {
       width: 210mm;
       height: 297mm;
       max-height: 297mm;
-      padding: 8mm 9mm;
+      padding: 9mm 11mm 8mm 11mm;
       background: #ffffff;
-      margin: 0 auto;
-      overflow: hidden;
-      page-break-after: always;
-      break-after: page;
       display: flex;
       flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      position: relative;
+      page-break-after: always;
+      break-after: page;
+      page-break-inside: avoid;
+      break-inside: avoid;
     }
-    .a4-page:last-of-type {
+
+    .ed-page.ed-landscape {
+      width: 297mm;
+      height: 210mm;
+      max-height: 210mm;
+      padding: 8mm 10mm 7mm 10mm;
+    }
+
+    .ed-page:last-of-type {
       page-break-after: avoid !important;
       break-after: avoid !important;
     }
-    .page-inner {
-      flex: 1;
-      height: 100%;
+
+    .ed-page-body {
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
       min-height: 0;
+    }
+
+    /* Double-rule Archival Masthead */
+    .ed-masthead {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      border-top: 2px solid var(--ed-navy);
+      border-bottom: 1px solid var(--ed-brass-light);
+      padding: 3.5px 0;
+      margin-bottom: 6px;
+    }
+    .ed-masthead-brand {
+      font-family: 'Inter', sans-serif;
+      font-size: 7.6pt;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--ed-navy);
+      white-space: nowrap;
+    }
+    .ed-masthead-meta {
+      font-size: 6.5pt;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ed-muted);
+      white-space: nowrap;
+    }
+
+    /* Hero Banner */
+    .ed-hero {
+      background: linear-gradient(135deg, var(--ed-navy-dark) 0%, var(--ed-navy) 100%);
+      color: #ffffff;
+      padding: 8px 12px;
+      border-radius: 4px;
+      border-bottom: 2.5px solid var(--ed-brass-light);
+      margin-bottom: 8px;
+    }
+    .ed-hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 3px;
+    }
+    .ed-hero-kicker {
+      font-size: 6.8pt;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #f3d078;
+    }
+    .ed-hero-pill {
+      font-size: 6.8pt;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(200, 155, 60, 0.55);
+      color: #f8fafc;
+      padding: 1.5px 7px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .ed-hero h1 {
+      color: #ffffff;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 16pt;
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 2px;
+    }
+    .ed-hero-sub {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 8.2pt;
+      color: #e2e8f0;
+      line-height: 1.3;
+    }
+
+    /* Museum-Editorial Cover Frame (replaces chunky yellow borders) */
+    .ed-cover {
+      background: var(--ed-parchment);
+      border: 1.5px solid var(--ed-navy);
+      padding: 6mm;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
     }
-    @media print {
-      body { background: #ffffff; }
-      .a4-page { margin: 0; }
-      .a4-page:last-of-type {
-        page-break-after: avoid !important;
-        break-after: avoid !important;
-      }
-      tr {
-        page-break-inside: avoid;
-        break-inside: avoid;
-      }
+    .ed-cover-inner {
+      flex: 1;
+      border: 1px solid var(--ed-brass-light);
+      background: #ffffff;
+      padding: 14mm 14mm 10mm 14mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
     }
+    .ed-cover-kicker {
+      display: inline-block;
+      border: 1px solid var(--ed-brass);
+      color: var(--ed-brass);
+      background: var(--ed-parchment);
+      font-size: 8pt;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 2px;
+    }
+    .ed-cover-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 32pt;
+      font-weight: 800;
+      color: var(--ed-navy);
+      line-height: 1.12;
+      margin: 12px 0 10px 0;
+    }
+    .ed-cover-sub {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 13pt;
+      color: var(--ed-brass);
+      margin-bottom: 14px;
+    }
+    .ed-cover-rule {
+      width: 68px;
+      height: 2px;
+      background: var(--ed-brass-light);
+      margin: 0 auto 14px auto;
+    }
+
+    /* Grids & Editorial Cards */
+    .ed-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 8px; }
+    .ed-grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 7px; margin-bottom: 8px; }
+    .ed-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 8px; }
+
+    .ed-card {
+      border: 1px solid var(--ed-border);
+      border-top: 2.5px solid var(--ed-navy);
+      border-radius: 3px;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .ed-card.brass { border-top-color: var(--ed-brass); }
+    .ed-card.emerald { border-top-color: #065f46; }
+    .ed-card.slate { border-top-color: #334155; }
+    .ed-card.crimson { border-top-color: #9f1239; }
+    .ed-card.teal { border-top-color: #0f766e; }
+    .ed-card.indigo { border-top-color: #3730a3; }
+
+    .ed-card-head {
+      padding: 5px 8px 4px 8px;
+      background: #f8fafc;
+      border-bottom: 1px solid var(--ed-border-soft);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 800;
+      font-size: 7.7pt;
+      letter-spacing: 0.02em;
+      color: var(--ed-navy);
+    }
+    .ed-num-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 17px;
+      height: 17px;
+      padding: 0 4px;
+      border-radius: 2px;
+      background: var(--ed-navy);
+      color: #ffffff;
+      font-size: 6.8pt;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .ed-card.brass .ed-num-pill { background: var(--ed-brass); }
+    .ed-card.emerald .ed-num-pill { background: #065f46; }
+    .ed-card.crimson .ed-num-pill { background: #9f1239; }
+    .ed-card.teal .ed-num-pill { background: #0f766e; }
+    .ed-card.indigo .ed-num-pill { background: #3730a3; }
+    .ed-card.slate .ed-num-pill { background: #334155; }
+
+    .ed-card-body {
+      padding: 6px 8px;
+      font-size: 7.5pt;
+      line-height: 1.34;
+      color: var(--ed-ink);
+      flex: 1;
+    }
+    .ed-card-body ul, .ed-card-body ol {
+      margin: 3px 0 0 0;
+      padding-left: 14px;
+    }
+    .ed-card-body li { margin-bottom: 2px; }
+
+    .ed-citation {
+      margin-top: 5px;
+      padding-top: 4px;
+      border-top: 1px dashed var(--ed-border);
+      font-size: 6.8pt;
+      color: var(--ed-muted);
+    }
+    .ed-citation a {
+      color: var(--ed-navy);
+      text-decoration: underline;
+      font-weight: 600;
+    }
+
+    /* Callouts & Section Headings */
+    .ed-callout {
+      background: var(--ed-parchment);
+      border: 1px solid #e2ddd5;
+      border-left: 3.5px solid var(--ed-brass);
+      padding: 6px 10px;
+      border-radius: 3px;
+      margin-bottom: 8px;
+      font-size: 7.9pt;
+      line-height: 1.36;
+      color: var(--ed-ink);
+    }
+    .ed-callout.navy {
+      background: #f8fafc;
+      border-color: var(--ed-border);
+      border-left-color: var(--ed-navy);
+    }
+    .ed-callout.emerald {
+      background: #f0fdf4;
+      border-color: #bbf7d0;
+      border-left-color: #065f46;
+      color: #14532d;
+    }
+
+    .ed-section-title {
+      font-family: 'Inter', sans-serif;
+      font-weight: 800;
+      font-size: 8.1pt;
+      color: var(--ed-navy);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      border-bottom: 1.5px solid var(--ed-navy);
+      padding-bottom: 2px;
+      margin: 6px 0 5px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .ed-section-title span.ed-section-sub {
+      font-size: 6.9pt;
+      font-weight: 700;
+      color: var(--ed-brass);
+    }
+
+    .ed-code-box {
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 7px 11px;
+      border-radius: 3px;
+      border-left: 3px solid var(--ed-brass-light);
+      font-family: 'JetBrains Mono', Consolas, monospace;
+      font-size: 7.2pt;
+      line-height: 1.46;
+      margin-bottom: 7px;
+    }
+    .ed-code-box code {
+      background: rgba(255,255,255,0.1);
+      color: #fde68a;
+      border-color: rgba(255,255,255,0.2);
+    }
+
+    /* Tables */
+    .ed-table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1px solid var(--ed-border);
+      font-size: 7.4pt;
+      margin-bottom: 7px;
+    }
+    .ed-table th {
+      background: var(--ed-navy);
+      color: #ffffff;
+      text-align: left;
+      padding: 4.5px 7px;
+      font-weight: 700;
+      font-size: 7pt;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      border-bottom: 2px solid var(--ed-brass-light);
+    }
+    .ed-table td {
+      padding: 4.5px 7px;
+      border-bottom: 1px solid var(--ed-border-soft);
+      border-right: 1px solid var(--ed-border-soft);
+      vertical-align: top;
+      color: var(--ed-ink);
+      line-height: 1.3;
+    }
+    .ed-table tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    .ed-svg-box {
+      background: var(--ed-parchment);
+      border: 1px solid var(--ed-border);
+      border-radius: 3px;
+      padding: 6px 8px;
+      margin-bottom: 7px;
+    }
+
+    /* Footer */
+    .ed-footer {
+      border-top: 1px solid var(--ed-navy);
+      padding-top: 4px;
+      margin-top: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 6.8pt;
+      color: var(--ed-muted);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      flex-shrink: 0;
+    }
+    .ed-page-pill {
+      background: var(--ed-navy);
+      color: #ffffff;
+      padding: 1.5px 6px;
+      border-radius: 2px;
+      font-size: 6.7pt;
+      font-weight: 800;
+    }
+  
+    tr { page-break-inside: avoid; break-inside: avoid; }
   </style>
 </head>
-<body>
+<body class="ed-screen-preview">
 
-  <div class="a4-page" id="page-1">
-    <div class="page-inner">
-      <div>
-        <!-- Masthead -->
-        <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #0f284e; padding-bottom: 3px; margin-bottom: 5px;" data-department-name="The History Department">
-          <span class="school-brand-target" style="font-size: 10.5pt; font-weight: 900; letter-spacing: 1.5px; text-transform: uppercase; color: #0f284e;">The History Department</span>
-          <span style="font-size: 7.4pt; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase; color: #475569;">Key Stage 3 Curriculum Outline &amp; Progress Categories (Years 7–9)</span>
+  <div class="ed-page" id="page-1" style="padding: 7.5mm 9.5mm 7mm 9.5mm;">
+    <div class="ed-page-body">
+      <div class="ed-masthead" data-department-name="The History Department">
+        <span class="ed-masthead-brand">THE HISTORY REVISION HUB &bull; <span class="school-brand-target">The History Department</span></span>
+        <span class="ed-masthead-meta">KS3 Curriculum Outline &amp; Progress Categories (Years 7–9)</span>
+      </div>
+
+      <div class="ed-hero" style="padding: 6.5px 11px; margin-bottom: 5px;">
+        <div class="ed-hero-top" style="margin-bottom: 2px;">
+          <span class="ed-hero-kicker">Parent &amp; Pupil Subject Guide &bull; Academic Year 2026–2027</span>
+          <span class="ed-hero-pill">YEAR 7 HISTORY &bull; Page 1 of 3</span>
         </div>
+        <h1 style="font-size: 14.5pt; margin-bottom: 1.5px;">YEAR 7 HISTORY: Public Health Through Time & Medieval Power (c. 43 AD – 1485)</h1>
+      </div>
 
-        <!-- Year Group Hero Banner -->
-        <div style="background: #0f284e; color: #ffffff; border-radius: 4px; padding: 7px 12px; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center;">
-          <div>
-            <div style="font-size: 7.0pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: #facc15; margin-bottom: 1px;">
-              Upper School Parent &amp; Pupil Subject Guide &bull; Academic Year 2026–2027
-            </div>
-            <h1 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 15.5pt; font-weight: 900; line-height: 1.15;">
-              YEAR 7 HISTORY: Public Health Through Time & Medieval Power (c. 43 AD – 1485)
-            </h1>
-          </div>
-          <div style="background: #ffffff; color: #0f284e; font-weight: 900; font-size: 8.2pt; padding: 3px 9px; border-radius: 3px; text-transform: uppercase; white-space: nowrap;">
-            YEAR 7 HISTORY
-          </div>
+      
+    <div style="margin-bottom: 5px;">
+      <svg viewBox="0 0 700 28" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="KS3 3-Year Chronological Arc">
+        <line x1="224" y1="14" x2="242" y2="14" stroke="#b45309" stroke-width="1.5" />
+        <polygon points="239,11 243,14 239,17" fill="#b45309" />
+        <line x1="458" y1="14" x2="476" y2="14" stroke="#b45309" stroke-width="1.5" />
+        <polygon points="473,11 477,14 473,17" fill="#b45309" />
+        
+        <rect x="8" y="2" width="216" height="24" rx="3" fill="#0f2440" stroke="#c89b3c" stroke-width="1.5" />
+        <text x="116" y="12.5" text-anchor="middle" fill="#f3d078" font-family="Inter, sans-serif" font-size="7.1" font-weight="800" letter-spacing="0.5">YEAR 7 • AD 43–1485</text>
+        <text x="116" y="21.5" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="6.4" font-weight="600">Sanitation & Medieval Power</text>
+      
+        <rect x="242" y="2" width="216" height="24" rx="3" fill="#faf8f5" stroke="#cbd5e1" stroke-width="1" />
+        <text x="350" y="12.5" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="7.1" font-weight="800" letter-spacing="0.5">YEAR 8 • 1517–1914</text>
+        <text x="350" y="21.5" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="6.4" font-weight="600">Crown, Empire & Industry</text>
+      
+        <rect x="476" y="2" width="216" height="24" rx="3" fill="#faf8f5" stroke="#cbd5e1" stroke-width="1" />
+        <text x="584" y="12.5" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="7.1" font-weight="800" letter-spacing="0.5">YEAR 9 • 1870–PRESENT</text>
+        <text x="584" y="21.5" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="6.4" font-weight="600">World Wars, Shoah & Rights</text>
+      
+      </svg>
+    </div>
+
+      <div class="ed-callout" style="padding: 4.5px 9px; margin-bottom: 5px; font-size: 7.2pt; line-height: 1.28;">
+        In Year 7, pupils are introduced to the core methods of historical enquiry: establishing long-span chronological frameworks, analysing change and continuity across millennia, evaluating contemporary primary sources, and constructing substantiated PEEL paragraphs. Pupils begin in the Autumn Term with a thematic study of Water & Sanitation Through Time before investigating power, religion, and rebellion across Medieval England in the Spring and Summer Terms.
+      </div>
+
+      <!-- Section 1: Termly Curriculum Sequence -->
+      <div style="border: 1px solid #0f2440; border-radius: 3px; overflow: hidden; margin-bottom: 5.5px;">
+        <div style="background: #0f2440; color: #ffffff; padding: 3.5px 8px; font-size: 7.3pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; display: flex; justify-content: space-between; border-bottom: 2px solid #c89b3c;">
+          <span>1. YEAR 7 HISTORY Teaching Sequence &amp; Core Enquiries</span>
+          <span style="color: #f3d078; font-size: 6.7pt;">Chronological Delivery Order</span>
         </div>
-
-        <!-- Overview Blurb -->
-        <div style="border-left: 3.5px solid #0f284e; background: #f8fafc; padding: 5px 10px; margin-bottom: 6px; font-size: 7.5pt; line-height: 1.32; color: #1e293b;">
-          In Year 7, pupils are introduced to the core methods of historical enquiry: establishing long-span chronological frameworks, analysing change and continuity across millennia, evaluating contemporary primary sources, and constructing substantiated PEEL paragraphs. Pupils begin in the Autumn Term with a thematic study of Water & Sanitation Through Time before investigating power, religion, and rebellion across Medieval England in the Spring and Summer Terms.
-        </div>
-
-        <!-- Section 1: Termly Curriculum Sequence -->
-        <div style="border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; margin-bottom: 7px;">
-          <div style="background: #0f284e; color: #ffffff; padding: 4px 9px; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; display: flex; justify-content: space-between;">
-            <span>1. YEAR 7 HISTORY Teaching Sequence &amp; Core Enquiries</span>
-            <span style="color: #cbd5e1; font-size: 7.0pt;">Chronological Delivery Order</span>
-          </div>
-          <table style="width: 100%; border-collapse: collapse;">
-            <tbody>
-              
-      <tr style="border-bottom: 1px solid #cbd5e1;">
-        <td style="width: 17%; padding: 7px 9px; background: #f8fafc; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.2pt; color: #0f284e; vertical-align: top;">
+        <table style="width: 100%; border-collapse: collapse;">
+          <tbody>
+            
+      <tr style="border-bottom: 1px solid #e2e8f0;">
+        <td style="width: 17%; padding: 6px 8px; background: #faf8f5; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.0pt; color: #0f2440; vertical-align: top;">
           Autumn 1 & Autumn 2
         </td>
-        <td style="padding: 7px 9px; vertical-align: top;">
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 9.0pt; color: #0f172a; margin-bottom: 1.5px;">
+        <td style="padding: 6px 8px; vertical-align: top;">
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 8.8pt; color: #0f2440; margin-bottom: 1px;">
             1. Water & Sanitation Through Time
           </div>
-          <div style="font-size: 7.7pt; color: #1e293b; line-height: 1.26; margin-bottom: 2px;">
+          <div style="font-size: 7.5pt; color: #1e293b; line-height: 1.24; margin-bottom: 1.5px;">
             Roman aqueducts, bathhouses, and civic engineering; medieval towns, cesspits, and miasma beliefs; Early Modern urban filth; Industrial urbanisation, cholera, laissez-faire attitudes, and the 1858 "Great Stink" (Bazalgette’s London sewers); Dr John Snow’s 1854 Broad Street investigation, Pasteur’s Germ Theory (1861), and the 1848 & 1875 Public Health Acts.
           </div>
-          <div style="font-size: 6.7pt; color: #475569; line-height: 1.2;">
-            <strong style="color: #0f284e;">Key Vocabulary:</strong> Aqueduct • Cesspit • Miasma • Cholera • Laissez-faire • Germ Theory • Public Health Act &nbsp;|&nbsp;
-            <strong style="color: #0f284e;">Disciplinary Focus:</strong> Change & Continuity • Causation • Primary Source Comprehension • PEEL Paragraphs
+          <div style="font-size: 6.6pt; color: #475569; line-height: 1.2;">
+            <strong style="color: #0f2440;">Key Vocabulary:</strong> Aqueduct • Cesspit • Miasma • Cholera • Laissez-faire • Germ Theory • Public Health Act &nbsp;|&nbsp;
+            <strong style="color: #b45309;">Disciplinary Focus:</strong> Change & Continuity • Causation • Primary Source Comprehension • PEEL Paragraphs
           </div>
         </td>
       </tr>
-      <tr style="border-bottom: 1px solid #cbd5e1;">
-        <td style="width: 17%; padding: 7px 9px; background: #f8fafc; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.2pt; color: #0f284e; vertical-align: top;">
+      <tr style="border-bottom: 1px solid #e2e8f0;">
+        <td style="width: 17%; padding: 6px 8px; background: #faf8f5; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.0pt; color: #0f2440; vertical-align: top;">
           Spring 1 – Summer 2
         </td>
-        <td style="padding: 7px 9px; vertical-align: top;">
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 9.0pt; color: #0f172a; margin-bottom: 1.5px;">
+        <td style="padding: 6px 8px; vertical-align: top;">
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 8.8pt; color: #0f2440; margin-bottom: 1px;">
             2. Medieval England (1066–1485)
           </div>
-          <div style="font-size: 7.7pt; color: #1e293b; line-height: 1.26; margin-bottom: 2px;">
+          <div style="font-size: 7.5pt; color: #1e293b; line-height: 1.24; margin-bottom: 1.5px;">
             1066 & why William of Normandy won at Hastings; Motte-and-bailey castles, the Harrying of the North, feudalism, and the 1086 Domesday Survey; Crown vs Church (Henry II & Thomas Becket); King John, Runnymede, and Magna Carta (1215); the Black Death (1348), Statute of Labourers (1351), and the 1381 Peasants’ Revolt.
           </div>
-          <div style="font-size: 6.7pt; color: #475569; line-height: 1.2;">
-            <strong style="color: #0f284e;">Key Vocabulary:</strong> Feudalism • Senlac Hill • Domesday Survey • Canon Law • Magna Carta • Clause 39 • Serfdom • Poll Tax &nbsp;|&nbsp;
-            <strong style="color: #0f284e;">Disciplinary Focus:</strong> Multi-Causal Explanation • Historical Significance • Contrasting Interpretations • Evaluative Essays
+          <div style="font-size: 6.6pt; color: #475569; line-height: 1.2;">
+            <strong style="color: #0f2440;">Key Vocabulary:</strong> Feudalism • Senlac Hill • Domesday Survey • Canon Law • Magna Carta • Clause 39 • Serfdom • Poll Tax &nbsp;|&nbsp;
+            <strong style="color: #b45309;">Disciplinary Focus:</strong> Multi-Causal Explanation • Historical Significance • Contrasting Interpretations • Evaluative Essays
           </div>
         </td>
       </tr>
-            </tbody>
-          </table>
-        </div>
+          </tbody>
+        </table>
       </div>
 
       <!-- Section 2: Progress Categories Table -->
-      <div style="border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; flex: 1; display: flex; flex-direction: column;">
-        <div style="background: #0f284e; color: #ffffff; padding: 4px 9px; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; display: flex; justify-content: space-between;">
+      <div style="border: 1px solid #0f2440; border-radius: 3px; overflow: hidden; flex: 1; display: flex; flex-direction: column; min-height: 0;">
+        <div style="background: #0f2440; color: #ffffff; padding: 3.5px 8px; font-size: 7.3pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; display: flex; justify-content: space-between; border-bottom: 2px solid #c89b3c;">
           <span>2. YEAR 7 HISTORY Progress Categories &amp; Flight-Path Criteria</span>
-          <span style="color: #facc15; font-size: 7.0pt;">Aligned with KS3 Pupil Workbooks &amp; Termly Reports</span>
+          <span style="color: #f3d078; font-size: 6.7pt;">Aligned with KS3 Pupil Workbooks &amp; Termly Reports</span>
         </div>
-        <div style="padding: 4px 9px; background: #f1f5f9; border-bottom: 1px solid #cbd5e1; font-size: 6.9pt; color: #334155; line-height: 1.25;">
+        <div style="padding: 3.5px 8px; background: #faf8f5; border-bottom: 1px solid #cbd5e1; font-size: 6.7pt; color: #334155; line-height: 1.24;">
           <strong>How Progress Categories Work:</strong> End-of-term Progress Categories are <em>‘on track for’</em> descriptors indicating expected progress across assessments, workbook enquiries, retrieval quizzes, homework, and approach to learning. Learning is not linear, and teachers use these descriptors to identify support or additional challenge so every pupil fulfils their potential.
         </div>
-        <table style="width: 100%; height: 100%; border-collapse: collapse; flex: 1;">
+        <table style="width: 100%; border-collapse: collapse; flex: 1;">
           <thead>
-            <tr style="background: #1e293b; color: #ffffff; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.4px;">
-              <th style="padding: 4px 7px; text-align: left; border-right: 1px solid #475569;">Progress Category</th>
-              <th style="padding: 4px 7px; text-align: left; border-right: 1px solid #475569;">Description</th>
-              <th style="padding: 4px 7px; text-align: center; border-right: 1px solid #475569;">Possible Flight Path</th>
-              <th style="padding: 4px 7px; text-align: left;">What This Looks Like in YEAR 7 History</th>
+            <tr style="background: #1e293b; color: #ffffff; font-size: 6.8pt; text-transform: uppercase; letter-spacing: 0.04em;">
+              <th style="padding: 3.5px 6px; text-align: left; border-right: 1px solid #475569;">Progress Category</th>
+              <th style="padding: 3.5px 6px; text-align: left; border-right: 1px solid #475569;">National Standard</th>
+              <th style="padding: 3.5px 6px; text-align: center; border-right: 1px solid #475569;">Possible Flight Path</th>
+              <th style="padding: 3.5px 6px; text-align: left;">What This Looks Like in YEAR 7 History</th>
             </tr>
           </thead>
           <tbody>
             
-      <tr style="border-bottom: 1px solid #cbd5e1; background: #ffffff;">
-        <td style="width: 14%; padding: 6px 8px; border-right: 1px solid #cbd5e1; font-weight: 900; font-size: 7.8pt; color: #0f284e; text-transform: uppercase; vertical-align: middle;">
-          Emerging
+      <tr style="border-bottom: 1px solid #e2e8f0; background: #ffffff;">
+        <td style="width: 15%; padding: 5px 7px; border-right: 1px solid #e2e8f0; border-left: 3.5px solid #64748b; vertical-align: middle;">
+          <span style="display: inline-block; font-weight: 800; font-size: 7.2pt; color: #64748b; text-transform: uppercase; letter-spacing: 0.03em;">Emerging</span>
         </td>
-        <td style="width: 21%; padding: 6px 8px; border-right: 1px solid #cbd5e1; font-size: 7.0pt; color: #334155; line-height: 1.24; vertical-align: middle;">
+        <td style="width: 20%; padding: 5px 7px; border-right: 1px solid #e2e8f0; font-size: 6.8pt; color: #334155; line-height: 1.22; vertical-align: middle;">
           Working below average national expectations for their age.
         </td>
-        <td style="width: 17%; padding: 6px 8px; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.1pt; color: #0f172a; text-align: center; vertical-align: middle;">
+        <td style="width: 17%; padding: 5px 7px; border-right: 1px solid #e2e8f0; font-weight: 800; font-size: 6.9pt; color: #0f2440; text-align: center; vertical-align: middle;">
           On track for GCSE grade 1–3
         </td>
-        <td style="padding: 6px 8px; font-size: 7.5pt; color: #0f172a; line-height: 1.28; vertical-align: middle;">
+        <td style="padding: 5px 7px; font-size: 7.3pt; color: #0f172a; line-height: 1.26; vertical-align: middle;">
           Identifies key historical names, dates, and terms from Year 7 enquiries (such as Roman aqueducts, miasma, 1066, feudalism, or Magna Carta); describes what happened in the past using simple statements and structured writing frames.
         </td>
       </tr>
-      <tr style="border-bottom: 1px solid #cbd5e1; background: #f8fafc;">
-        <td style="width: 14%; padding: 6px 8px; border-right: 1px solid #cbd5e1; font-weight: 900; font-size: 7.8pt; color: #0f284e; text-transform: uppercase; vertical-align: middle;">
-          Emerging +
+      <tr style="border-bottom: 1px solid #e2e8f0; background: #f8fafc;">
+        <td style="width: 15%; padding: 5px 7px; border-right: 1px solid #e2e8f0; border-left: 3.5px solid #0284c7; vertical-align: middle;">
+          <span style="display: inline-block; font-weight: 800; font-size: 7.2pt; color: #0284c7; text-transform: uppercase; letter-spacing: 0.03em;">Emerging +</span>
         </td>
-        <td style="width: 21%; padding: 6px 8px; border-right: 1px solid #cbd5e1; font-size: 7.0pt; color: #334155; line-height: 1.24; vertical-align: middle;">
+        <td style="width: 20%; padding: 5px 7px; border-right: 1px solid #e2e8f0; font-size: 6.8pt; color: #334155; line-height: 1.22; vertical-align: middle;">
           Working below average national expectations for their age.
         </td>
-        <td style="width: 17%; padding: 6px 8px; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.1pt; color: #0f172a; text-align: center; vertical-align: middle;">
+        <td style="width: 17%; padding: 5px 7px; border-right: 1px solid #e2e8f0; font-weight: 800; font-size: 6.9pt; color: #0f2440; text-align: center; vertical-align: middle;">
           On track for GCSE grade 3–4
         </td>
-        <td style="padding: 6px 8px; font-size: 7.5pt; color: #0f172a; line-height: 1.28; vertical-align: middle;">
+        <td style="padding: 5px 7px; font-size: 7.3pt; color: #0f172a; line-height: 1.26; vertical-align: middle;">
           Describes clear reasons why public-health developments and medieval events occurred; begins to explain changes, causes, and consequences supported by basic historical facts and key vocabulary.
         </td>
       </tr>
-      <tr style="border-bottom: 1px solid #cbd5e1; background: #ffffff;">
-        <td style="width: 14%; padding: 6px 8px; border-right: 1px solid #cbd5e1; font-weight: 900; font-size: 7.8pt; color: #0f284e; text-transform: uppercase; vertical-align: middle;">
-          Expected
+      <tr style="border-bottom: 1px solid #e2e8f0; background: #ffffff;">
+        <td style="width: 15%; padding: 5px 7px; border-right: 1px solid #e2e8f0; border-left: 3.5px solid #0f766e; vertical-align: middle;">
+          <span style="display: inline-block; font-weight: 800; font-size: 7.2pt; color: #0f766e; text-transform: uppercase; letter-spacing: 0.03em;">Expected</span>
         </td>
-        <td style="width: 21%; padding: 6px 8px; border-right: 1px solid #cbd5e1; font-size: 7.0pt; color: #334155; line-height: 1.24; vertical-align: middle;">
+        <td style="width: 20%; padding: 5px 7px; border-right: 1px solid #e2e8f0; font-size: 6.8pt; color: #334155; line-height: 1.22; vertical-align: middle;">
           Working at average national expectations for their age.
         </td>
-        <td style="width: 17%; padding: 6px 8px; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.1pt; color: #0f172a; text-align: center; vertical-align: middle;">
+        <td style="width: 17%; padding: 5px 7px; border-right: 1px solid #e2e8f0; font-weight: 800; font-size: 6.9pt; color: #0f2440; text-align: center; vertical-align: middle;">
           On track for GCSE grade 4–5
         </td>
-        <td style="padding: 6px 8px; font-size: 7.5pt; color: #0f172a; line-height: 1.28; vertical-align: middle;">
+        <td style="padding: 5px 7px; font-size: 7.3pt; color: #0f172a; line-height: 1.26; vertical-align: middle;">
           Constructs structured PEEL paragraphs explaining multiple causes, changes, and consequences (for example, how public health improved in the 19th century or why William won at Hastings); substantiates arguments with precise dates, key terms, and named figures.
         </td>
       </tr>
-      <tr style="border-bottom: 1px solid #cbd5e1; background: #f8fafc;">
-        <td style="width: 14%; padding: 6px 8px; border-right: 1px solid #cbd5e1; font-weight: 900; font-size: 7.8pt; color: #0f284e; text-transform: uppercase; vertical-align: middle;">
-          Expected +
+      <tr style="border-bottom: 1px solid #e2e8f0; background: #f8fafc;">
+        <td style="width: 15%; padding: 5px 7px; border-right: 1px solid #e2e8f0; border-left: 3.5px solid #b45309; vertical-align: middle;">
+          <span style="display: inline-block; font-weight: 800; font-size: 7.2pt; color: #b45309; text-transform: uppercase; letter-spacing: 0.03em;">Expected +</span>
         </td>
-        <td style="width: 21%; padding: 6px 8px; border-right: 1px solid #cbd5e1; font-size: 7.0pt; color: #334155; line-height: 1.24; vertical-align: middle;">
+        <td style="width: 20%; padding: 5px 7px; border-right: 1px solid #e2e8f0; font-size: 6.8pt; color: #334155; line-height: 1.22; vertical-align: middle;">
           Working at/above average national expectations for their age.
         </td>
-        <td style="width: 17%; padding: 6px 8px; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.1pt; color: #0f172a; text-align: center; vertical-align: middle;">
+        <td style="width: 17%; padding: 5px 7px; border-right: 1px solid #e2e8f0; font-weight: 800; font-size: 6.9pt; color: #0f2440; text-align: center; vertical-align: middle;">
           On track for GCSE grade 6–7
         </td>
-        <td style="padding: 6px 8px; font-size: 7.5pt; color: #0f172a; line-height: 1.28; vertical-align: middle;">
+        <td style="padding: 5px 7px; font-size: 7.3pt; color: #0f172a; line-height: 1.26; vertical-align: middle;">
           Weighs competing factors and historical perspectives; explains why certain causes or turning points were more decisive than others (such as science vs government intervention in sanitation, or plague vs political protest in 1381) using accurate evidence across the unit.
         </td>
       </tr>
       <tr style="border-bottom: none; background: #ffffff;">
-        <td style="width: 14%; padding: 6px 8px; border-right: 1px solid #cbd5e1; font-weight: 900; font-size: 7.8pt; color: #0f284e; text-transform: uppercase; vertical-align: middle;">
-          Greater depth
+        <td style="width: 15%; padding: 5px 7px; border-right: 1px solid #e2e8f0; border-left: 3.5px solid #0f2440; vertical-align: middle;">
+          <span style="display: inline-block; font-weight: 800; font-size: 7.2pt; color: #0f2440; text-transform: uppercase; letter-spacing: 0.03em;">Greater depth</span>
         </td>
-        <td style="width: 21%; padding: 6px 8px; border-right: 1px solid #cbd5e1; font-size: 7.0pt; color: #334155; line-height: 1.24; vertical-align: middle;">
+        <td style="width: 20%; padding: 5px 7px; border-right: 1px solid #e2e8f0; font-size: 6.8pt; color: #334155; line-height: 1.22; vertical-align: middle;">
           Working above average national expectations for their age.
         </td>
-        <td style="width: 17%; padding: 6px 8px; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.1pt; color: #0f172a; text-align: center; vertical-align: middle;">
+        <td style="width: 17%; padding: 5px 7px; border-right: 1px solid #e2e8f0; font-weight: 800; font-size: 6.9pt; color: #0f2440; text-align: center; vertical-align: middle;">
           On track for GCSE grade 8–9
         </td>
-        <td style="padding: 6px 8px; font-size: 7.5pt; color: #0f172a; line-height: 1.28; vertical-align: middle;">
+        <td style="padding: 5px 7px; font-size: 7.3pt; color: #0f172a; line-height: 1.26; vertical-align: middle;">
           Crafts sustained, analytically rigorous arguments reaching a substantiated historical judgement; synthesizes precise evidence and primary source detail across periods to evaluate non-linear progress, turning points, and long-term significance.
         </td>
       </tr>
           </tbody>
         </table>
       </div>
+    </div>
 
-      <!-- Footer -->
-      <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1.2px solid #0f284e; padding-top: 3px; margin-top: 5px; font-size: 6.8pt; color: #475569; font-weight: 700;">
-        <span>The History Revision Hub &bull; Key Stage 3 Curriculum &amp; Assessment Guide (Years 7–9)</span>
-        <span style="color: #0f284e; font-weight: 900;">Page 1 of 3</span>
-      </div>
+    <div class="ed-footer" style="margin-top: 4px; padding-top: 3px;">
+      <span>The History Revision Hub &bull; Key Stage 3 Curriculum &amp; Assessment Guide (Years 7–9)</span>
+      <span>Strict Institutional Neutrality &bull; <span class="ed-page-pill">Page 1 of 3</span></span>
     </div>
   </div>
 
-  <div class="a4-page" id="page-2">
-    <div class="page-inner">
-      <div>
-        <!-- Masthead -->
-        <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #0f284e; padding-bottom: 3px; margin-bottom: 5px;" data-department-name="The History Department">
-          <span class="school-brand-target" style="font-size: 10.5pt; font-weight: 900; letter-spacing: 1.5px; text-transform: uppercase; color: #0f284e;">The History Department</span>
-          <span style="font-size: 7.4pt; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase; color: #475569;">Key Stage 3 Curriculum Outline &amp; Progress Categories (Years 7–9)</span>
-        </div>
+  <div class="ed-page" id="page-2" style="padding: 7.5mm 9.5mm 7mm 9.5mm;">
+    <div class="ed-page-body">
+      <div class="ed-masthead" data-department-name="The History Department">
+        <span class="ed-masthead-brand">THE HISTORY REVISION HUB &bull; <span class="school-brand-target">The History Department</span></span>
+        <span class="ed-masthead-meta">KS3 Curriculum Outline &amp; Progress Categories (Years 7–9)</span>
+      </div>
 
-        <!-- Year Group Hero Banner -->
-        <div style="background: #0f284e; color: #ffffff; border-radius: 4px; padding: 7px 12px; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center;">
-          <div>
-            <div style="font-size: 7.0pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: #facc15; margin-bottom: 1px;">
-              Upper School Parent &amp; Pupil Subject Guide &bull; Academic Year 2026–2027
-            </div>
-            <h1 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 15.5pt; font-weight: 900; line-height: 1.15;">
-              YEAR 8 HISTORY: Reformation, Revolution, Industry & Global Empire (1517–1914)
-            </h1>
-          </div>
-          <div style="background: #ffffff; color: #0f284e; font-weight: 900; font-size: 8.2pt; padding: 3px 9px; border-radius: 3px; text-transform: uppercase; white-space: nowrap;">
-            YEAR 8 HISTORY
-          </div>
+      <div class="ed-hero" style="padding: 6.5px 11px; margin-bottom: 5px;">
+        <div class="ed-hero-top" style="margin-bottom: 2px;">
+          <span class="ed-hero-kicker">Parent &amp; Pupil Subject Guide &bull; Academic Year 2026–2027</span>
+          <span class="ed-hero-pill">YEAR 8 HISTORY &bull; Page 2 of 3</span>
         </div>
+        <h1 style="font-size: 14.5pt; margin-bottom: 1.5px;">YEAR 8 HISTORY: Reformation, Revolution, Industry & Global Empire (1517–1914)</h1>
+      </div>
 
-        <!-- Overview Blurb -->
-        <div style="border-left: 3.5px solid #0f284e; background: #f8fafc; padding: 5px 10px; margin-bottom: 6px; font-size: 7.5pt; line-height: 1.32; color: #1e293b;">
-          In Year 8, pupils investigate how religious upheaval, constitutional revolution, transatlantic trade, industrialisation, and imperial expansion reshaped Britain and the wider world between 1517 and 1914. Pupils develop increasing independence in evaluating primary source utility, contrasting historiographical interpretations, and weighing political, economic, and social factors.
+      
+    <div style="margin-bottom: 5px;">
+      <svg viewBox="0 0 700 28" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="KS3 3-Year Chronological Arc">
+        <line x1="224" y1="14" x2="242" y2="14" stroke="#b45309" stroke-width="1.5" />
+        <polygon points="239,11 243,14 239,17" fill="#b45309" />
+        <line x1="458" y1="14" x2="476" y2="14" stroke="#b45309" stroke-width="1.5" />
+        <polygon points="473,11 477,14 473,17" fill="#b45309" />
+        
+        <rect x="8" y="2" width="216" height="24" rx="3" fill="#faf8f5" stroke="#cbd5e1" stroke-width="1" />
+        <text x="116" y="12.5" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="7.1" font-weight="800" letter-spacing="0.5">YEAR 7 • AD 43–1485</text>
+        <text x="116" y="21.5" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="6.4" font-weight="600">Sanitation & Medieval Power</text>
+      
+        <rect x="242" y="2" width="216" height="24" rx="3" fill="#0f2440" stroke="#c89b3c" stroke-width="1.5" />
+        <text x="350" y="12.5" text-anchor="middle" fill="#f3d078" font-family="Inter, sans-serif" font-size="7.1" font-weight="800" letter-spacing="0.5">YEAR 8 • 1517–1914</text>
+        <text x="350" y="21.5" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="6.4" font-weight="600">Crown, Empire & Industry</text>
+      
+        <rect x="476" y="2" width="216" height="24" rx="3" fill="#faf8f5" stroke="#cbd5e1" stroke-width="1" />
+        <text x="584" y="12.5" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="7.1" font-weight="800" letter-spacing="0.5">YEAR 9 • 1870–PRESENT</text>
+        <text x="584" y="21.5" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="6.4" font-weight="600">World Wars, Shoah & Rights</text>
+      
+      </svg>
+    </div>
+
+      <div class="ed-callout" style="padding: 4.5px 9px; margin-bottom: 5px; font-size: 7.2pt; line-height: 1.28;">
+        In Year 8, pupils investigate how religious upheaval, constitutional revolution, transatlantic trade, industrialisation, and imperial expansion reshaped Britain and the wider world between 1517 and 1914. Pupils develop increasing independence in evaluating primary source utility, contrasting historiographical interpretations, and weighing political, economic, and social factors.
+      </div>
+
+      <!-- Section 1: Termly Curriculum Sequence -->
+      <div style="border: 1px solid #0f2440; border-radius: 3px; overflow: hidden; margin-bottom: 5.5px;">
+        <div style="background: #0f2440; color: #ffffff; padding: 3.5px 8px; font-size: 7.3pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; display: flex; justify-content: space-between; border-bottom: 2px solid #c89b3c;">
+          <span>1. YEAR 8 HISTORY Teaching Sequence &amp; Core Enquiries</span>
+          <span style="color: #f3d078; font-size: 6.7pt;">Chronological Delivery Order</span>
         </div>
-
-        <!-- Section 1: Termly Curriculum Sequence -->
-        <div style="border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; margin-bottom: 7px;">
-          <div style="background: #0f284e; color: #ffffff; padding: 4px 9px; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; display: flex; justify-content: space-between;">
-            <span>1. YEAR 8 HISTORY Teaching Sequence &amp; Core Enquiries</span>
-            <span style="color: #cbd5e1; font-size: 7.0pt;">Chronological Delivery Order</span>
-          </div>
-          <table style="width: 100%; border-collapse: collapse;">
-            <tbody>
-              
-      <tr style="border-bottom: 1px solid #cbd5e1;">
-        <td style="width: 17%; padding: 4px 7px; background: #f8fafc; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.2pt; color: #0f284e; vertical-align: top;">
+        <table style="width: 100%; border-collapse: collapse;">
+          <tbody>
+            
+      <tr style="border-bottom: 1px solid #e2e8f0;">
+        <td style="width: 17%; padding: 3.5px 6px; background: #faf8f5; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.0pt; color: #0f2440; vertical-align: top;">
           Autumn 1
         </td>
-        <td style="padding: 4px 7px; vertical-align: top;">
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 8.2pt; color: #0f172a; margin-bottom: 1.5px;">
+        <td style="padding: 3.5px 6px; vertical-align: top;">
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 8.0pt; color: #0f2440; margin-bottom: 1px;">
             1. Crown, Church, or Parliament? (1517–1689)
           </div>
-          <div style="font-size: 7.1pt; color: #1e293b; line-height: 1.26; margin-bottom: 2px;">
+          <div style="font-size: 6.9pt; color: #1e293b; line-height: 1.24; margin-bottom: 1.5px;">
             Luther, Henry VIII & the Break with Rome; Elizabeth I’s "Middle Way" & the 1588 Spanish Armada; English Civil War, trial & execution of Charles I, and the 1689 Bill of Rights.
           </div>
-          <div style="font-size: 6.7pt; color: #475569; line-height: 1.2;">
-            <strong style="color: #0f284e;">Key Vocabulary:</strong> Reformation • Supremacy • Armada • Divine Right • Regicide • Constitutional Monarchy &nbsp;|&nbsp;
-            <strong style="color: #0f284e;">Disciplinary Focus:</strong> Causation & Motivation • Source Utility • Turning Points
+          <div style="font-size: 6.6pt; color: #475569; line-height: 1.2;">
+            <strong style="color: #0f2440;">Key Vocabulary:</strong> Reformation • Supremacy • Armada • Divine Right • Regicide • Constitutional Monarchy &nbsp;|&nbsp;
+            <strong style="color: #b45309;">Disciplinary Focus:</strong> Causation & Motivation • Source Utility • Turning Points
           </div>
         </td>
       </tr>
-      <tr style="border-bottom: 1px solid #cbd5e1;">
-        <td style="width: 17%; padding: 4px 7px; background: #f8fafc; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.2pt; color: #0f284e; vertical-align: top;">
+      <tr style="border-bottom: 1px solid #e2e8f0;">
+        <td style="width: 17%; padding: 3.5px 6px; background: #faf8f5; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.0pt; color: #0f2440; vertical-align: top;">
           Autumn 2
         </td>
-        <td style="padding: 4px 7px; vertical-align: top;">
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 8.2pt; color: #0f172a; margin-bottom: 1.5px;">
-            2. The First British Empire (1600–1783)
+        <td style="padding: 3.5px 6px; vertical-align: top;">
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 8.0pt; color: #0f2440; margin-bottom: 1px;">
+            2. The First British Empire (1600–1838)
           </div>
-          <div style="font-size: 7.1pt; color: #1e293b; line-height: 1.26; margin-bottom: 2px;">
-            East India Company & Mughal Bengal; the Transatlantic Slave Trade & Middle Passage; plantation economies & Maroon resistance (Queen Nanny); the American Revolution (1776).
+          <div style="font-size: 6.9pt; color: #1e293b; line-height: 1.24; margin-bottom: 1.5px;">
+            East India Company & Mughal Bengal; the Transatlantic Slave Trade & Middle Passage; plantation economies, Maroon resistance (Queen Nanny) & 1838 emancipation; the American Revolution (1776).
           </div>
-          <div style="font-size: 6.7pt; color: #475569; line-height: 1.2;">
-            <strong style="color: #0f284e;">Key Vocabulary:</strong> Charter • Diwani • Middle Passage • Chattel Slavery • Maroons • Black Loyalists &nbsp;|&nbsp;
-            <strong style="color: #0f284e;">Disciplinary Focus:</strong> Consequence • Source Provenance • Historical Agency
+          <div style="font-size: 6.6pt; color: #475569; line-height: 1.2;">
+            <strong style="color: #0f2440;">Key Vocabulary:</strong> Charter • Diwani • Middle Passage • Chattel Slavery • Maroons • Black Loyalists &nbsp;|&nbsp;
+            <strong style="color: #b45309;">Disciplinary Focus:</strong> Consequence • Source Provenance • Historical Agency
           </div>
         </td>
       </tr>
-      <tr style="border-bottom: 1px solid #cbd5e1;">
-        <td style="width: 17%; padding: 4px 7px; background: #f8fafc; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.2pt; color: #0f284e; vertical-align: top;">
+      <tr style="border-bottom: 1px solid #e2e8f0;">
+        <td style="width: 17%; padding: 3.5px 6px; background: #faf8f5; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.0pt; color: #0f2440; vertical-align: top;">
           Spring 1
         </td>
-        <td style="padding: 4px 7px; vertical-align: top;">
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 8.2pt; color: #0f172a; margin-bottom: 1.5px;">
-            3. Industrialisation, Empire & Power (1750–1900)
+        <td style="padding: 3.5px 6px; vertical-align: top;">
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 8.0pt; color: #0f2440; margin-bottom: 1px;">
+            3. Industrialisation, Power & Protest (1750–1872)
           </div>
-          <div style="font-size: 7.1pt; color: #1e293b; line-height: 1.26; margin-bottom: 2px;">
-            Steam power & local ironworking innovation at Funtley (Henry Cort); factory conditions; industrial towns; Chartism & expansion of parliamentary democracy.
+          <div style="font-size: 6.9pt; color: #1e293b; line-height: 1.24; margin-bottom: 1.5px;">
+            Coalbrookdale, steam power & British ironworking innovation; factory conditions & child labour; Peterloo (1819), Tolpuddle Martyrs & Chartism; parliamentary democracy & public health reform.
           </div>
-          <div style="font-size: 6.7pt; color: #475569; line-height: 1.2;">
-            <strong style="color: #0f284e;">Key Vocabulary:</strong> Puddling Process • Urbanisation • Factory Acts • Chartism • Franchise &nbsp;|&nbsp;
-            <strong style="color: #0f284e;">Disciplinary Focus:</strong> Change & Continuity • Local-to-Global Significance
+          <div style="font-size: 6.6pt; color: #475569; line-height: 1.2;">
+            <strong style="color: #0f2440;">Key Vocabulary:</strong> Puddling Process • Urbanisation • Peterloo • Chartism • Franchise &nbsp;|&nbsp;
+            <strong style="color: #b45309;">Disciplinary Focus:</strong> Change & Continuity • Local-to-Global Significance
           </div>
         </td>
       </tr>
-      <tr style="border-bottom: 1px solid #cbd5e1;">
-        <td style="width: 17%; padding: 4px 7px; background: #f8fafc; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.2pt; color: #0f284e; vertical-align: top;">
+      <tr style="border-bottom: 1px solid #e2e8f0;">
+        <td style="width: 17%; padding: 3.5px 6px; background: #faf8f5; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.0pt; color: #0f2440; vertical-align: top;">
           Spring 2
         </td>
-        <td style="padding: 4px 7px; vertical-align: top;">
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 8.2pt; color: #0f172a; margin-bottom: 1.5px;">
+        <td style="padding: 3.5px 6px; vertical-align: top;">
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 8.0pt; color: #0f2440; margin-bottom: 1px;">
             4. The Second British Empire (1783–1914)
           </div>
-          <div style="font-size: 7.1pt; color: #1e293b; line-height: 1.26; margin-bottom: 2px;">
+          <div style="font-size: 6.9pt; color: #1e293b; line-height: 1.24; margin-bottom: 1.5px;">
             Royal Navy hegemony; de-industrialisation of India; the 1857 Indian Rebellion (Rani Lakshmibai) & Crown Raj; the Scramble for Africa.
           </div>
-          <div style="font-size: 6.7pt; color: #475569; line-height: 1.2;">
-            <strong style="color: #0f284e;">Key Vocabulary:</strong> Mercantilism • Sepoy • British Raj • Scramble for Africa • Imperialism &nbsp;|&nbsp;
-            <strong style="color: #0f284e;">Disciplinary Focus:</strong> Historiographical Interpretations • Comparative Judgement
+          <div style="font-size: 6.6pt; color: #475569; line-height: 1.2;">
+            <strong style="color: #0f2440;">Key Vocabulary:</strong> Mercantilism • Sepoy • British Raj • Scramble for Africa • Imperialism &nbsp;|&nbsp;
+            <strong style="color: #b45309;">Disciplinary Focus:</strong> Historiographical Interpretations • Comparative Judgement
           </div>
         </td>
       </tr>
-      <tr style="border-bottom: 1px solid #cbd5e1;">
-        <td style="width: 17%; padding: 4px 7px; background: #f8fafc; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.2pt; color: #0f284e; vertical-align: top;">
+      <tr style="border-bottom: 1px solid #e2e8f0;">
+        <td style="width: 17%; padding: 3.5px 6px; background: #faf8f5; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.0pt; color: #0f2440; vertical-align: top;">
           Summer 1 & 2
         </td>
-        <td style="padding: 4px 7px; vertical-align: top;">
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 8.2pt; color: #0f172a; margin-bottom: 1.5px;">
+        <td style="padding: 3.5px 6px; vertical-align: top;">
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 8.0pt; color: #0f2440; margin-bottom: 1px;">
             5. The History of Australia (1770–1901)
           </div>
-          <div style="font-size: 7.1pt; color: #1e293b; line-height: 1.26; margin-bottom: 2px;">
+          <div style="font-size: 6.9pt; color: #1e293b; line-height: 1.24; margin-bottom: 1.5px;">
             First Nations custodianship; Captain Cook, Tupaia & the myth of Terra Nullius; 1788 First Fleet penal colony; frontier warfare & Pemulwuy; 1851 Gold Rush & Eureka Stockade.
           </div>
-          <div style="font-size: 6.7pt; color: #475569; line-height: 1.2;">
-            <strong style="color: #0f284e;">Key Vocabulary:</strong> First Nations • Terra Nullius • Transportation • Frontier Wars • Eureka Stockade &nbsp;|&nbsp;
-            <strong style="color: #0f284e;">Disciplinary Focus:</strong> Source Perspective • Causation • Evaluative Statement Essays
+          <div style="font-size: 6.6pt; color: #475569; line-height: 1.2;">
+            <strong style="color: #0f2440;">Key Vocabulary:</strong> First Nations • Terra Nullius • Transportation • Frontier Wars • Eureka Stockade &nbsp;|&nbsp;
+            <strong style="color: #b45309;">Disciplinary Focus:</strong> Source Perspective • Causation • Evaluative Statement Essays
           </div>
         </td>
       </tr>
-            </tbody>
-          </table>
-        </div>
+          </tbody>
+        </table>
       </div>
 
       <!-- Section 2: Progress Categories Table -->
-      <div style="border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; flex: 1; display: flex; flex-direction: column;">
-        <div style="background: #0f284e; color: #ffffff; padding: 4px 9px; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; display: flex; justify-content: space-between;">
+      <div style="border: 1px solid #0f2440; border-radius: 3px; overflow: hidden; flex: 1; display: flex; flex-direction: column; min-height: 0;">
+        <div style="background: #0f2440; color: #ffffff; padding: 3.5px 8px; font-size: 7.3pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; display: flex; justify-content: space-between; border-bottom: 2px solid #c89b3c;">
           <span>2. YEAR 8 HISTORY Progress Categories &amp; Flight-Path Criteria</span>
-          <span style="color: #facc15; font-size: 7.0pt;">Aligned with KS3 Pupil Workbooks &amp; Termly Reports</span>
+          <span style="color: #f3d078; font-size: 6.7pt;">Aligned with KS3 Pupil Workbooks &amp; Termly Reports</span>
         </div>
-        <div style="padding: 4px 9px; background: #f1f5f9; border-bottom: 1px solid #cbd5e1; font-size: 6.9pt; color: #334155; line-height: 1.25;">
+        <div style="padding: 3.5px 8px; background: #faf8f5; border-bottom: 1px solid #cbd5e1; font-size: 6.7pt; color: #334155; line-height: 1.24;">
           <strong>How Progress Categories Work:</strong> End-of-term Progress Categories are <em>‘on track for’</em> descriptors indicating expected progress across assessments, workbook enquiries, retrieval quizzes, homework, and approach to learning. Learning is not linear, and teachers use these descriptors to identify support or additional challenge so every pupil fulfils their potential.
         </div>
-        <table style="width: 100%; height: 100%; border-collapse: collapse; flex: 1;">
+        <table style="width: 100%; border-collapse: collapse; flex: 1;">
           <thead>
-            <tr style="background: #1e293b; color: #ffffff; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.4px;">
-              <th style="padding: 4px 7px; text-align: left; border-right: 1px solid #475569;">Progress Category</th>
-              <th style="padding: 4px 7px; text-align: left; border-right: 1px solid #475569;">Description</th>
-              <th style="padding: 4px 7px; text-align: center; border-right: 1px solid #475569;">Possible Flight Path</th>
-              <th style="padding: 4px 7px; text-align: left;">What This Looks Like in YEAR 8 History</th>
+            <tr style="background: #1e293b; color: #ffffff; font-size: 6.8pt; text-transform: uppercase; letter-spacing: 0.04em;">
+              <th style="padding: 3.5px 6px; text-align: left; border-right: 1px solid #475569;">Progress Category</th>
+              <th style="padding: 3.5px 6px; text-align: left; border-right: 1px solid #475569;">National Standard</th>
+              <th style="padding: 3.5px 6px; text-align: center; border-right: 1px solid #475569;">Possible Flight Path</th>
+              <th style="padding: 3.5px 6px; text-align: left;">What This Looks Like in YEAR 8 History</th>
             </tr>
           </thead>
           <tbody>
             
-      <tr style="border-bottom: 1px solid #cbd5e1; background: #ffffff;">
-        <td style="width: 14%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-weight: 900; font-size: 7.8pt; color: #0f284e; text-transform: uppercase; vertical-align: middle;">
-          Emerging
+      <tr style="border-bottom: 1px solid #e2e8f0; background: #ffffff;">
+        <td style="width: 15%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; border-left: 3.5px solid #64748b; vertical-align: middle;">
+          <span style="display: inline-block; font-weight: 800; font-size: 7.2pt; color: #64748b; text-transform: uppercase; letter-spacing: 0.03em;">Emerging</span>
         </td>
-        <td style="width: 21%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-size: 7.0pt; color: #334155; line-height: 1.24; vertical-align: middle;">
+        <td style="width: 20%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; font-size: 6.8pt; color: #334155; line-height: 1.22; vertical-align: middle;">
           Working below average national expectations for their age.
         </td>
-        <td style="width: 17%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.1pt; color: #0f172a; text-align: center; vertical-align: middle;">
+        <td style="width: 17%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; font-weight: 800; font-size: 6.9pt; color: #0f2440; text-align: center; vertical-align: middle;">
           On track for GCSE grade 1–3
         </td>
-        <td style="padding: 4.5px 7px; font-size: 7.2pt; color: #0f172a; line-height: 1.28; vertical-align: middle;">
+        <td style="padding: 3.8px 6px; font-size: 6.9pt; color: #0f172a; line-height: 1.26; vertical-align: middle;">
           Identifies key names, dates, and terms across Early Modern, Industrial, and Imperial history; describes what happened using simple statements, chronological timelines, and structured writing frames.
         </td>
       </tr>
-      <tr style="border-bottom: 1px solid #cbd5e1; background: #f8fafc;">
-        <td style="width: 14%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-weight: 900; font-size: 7.8pt; color: #0f284e; text-transform: uppercase; vertical-align: middle;">
-          Emerging +
+      <tr style="border-bottom: 1px solid #e2e8f0; background: #f8fafc;">
+        <td style="width: 15%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; border-left: 3.5px solid #0284c7; vertical-align: middle;">
+          <span style="display: inline-block; font-weight: 800; font-size: 7.2pt; color: #0284c7; text-transform: uppercase; letter-spacing: 0.03em;">Emerging +</span>
         </td>
-        <td style="width: 21%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-size: 7.0pt; color: #334155; line-height: 1.24; vertical-align: middle;">
+        <td style="width: 20%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; font-size: 6.8pt; color: #334155; line-height: 1.22; vertical-align: middle;">
           Working below average national expectations for their age.
         </td>
-        <td style="width: 17%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.1pt; color: #0f172a; text-align: center; vertical-align: middle;">
+        <td style="width: 17%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; font-weight: 800; font-size: 6.9pt; color: #0f2440; text-align: center; vertical-align: middle;">
           On track for GCSE grade 3–4
         </td>
-        <td style="padding: 4.5px 7px; font-size: 7.2pt; color: #0f172a; line-height: 1.28; vertical-align: middle;">
+        <td style="padding: 3.8px 6px; font-size: 6.9pt; color: #0f172a; line-height: 1.26; vertical-align: middle;">
           Describes reasons why major developments occurred (such as the Break with Rome, factory growth, or imperial expansion); begins to explain causes and consequences supported by relevant historical facts.
         </td>
       </tr>
-      <tr style="border-bottom: 1px solid #cbd5e1; background: #ffffff;">
-        <td style="width: 14%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-weight: 900; font-size: 7.8pt; color: #0f284e; text-transform: uppercase; vertical-align: middle;">
-          Expected
+      <tr style="border-bottom: 1px solid #e2e8f0; background: #ffffff;">
+        <td style="width: 15%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; border-left: 3.5px solid #0f766e; vertical-align: middle;">
+          <span style="display: inline-block; font-weight: 800; font-size: 7.2pt; color: #0f766e; text-transform: uppercase; letter-spacing: 0.03em;">Expected</span>
         </td>
-        <td style="width: 21%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-size: 7.0pt; color: #334155; line-height: 1.24; vertical-align: middle;">
+        <td style="width: 20%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; font-size: 6.8pt; color: #334155; line-height: 1.22; vertical-align: middle;">
           Working at average national expectations for their age.
         </td>
-        <td style="width: 17%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.1pt; color: #0f172a; text-align: center; vertical-align: middle;">
+        <td style="width: 17%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; font-weight: 800; font-size: 6.9pt; color: #0f2440; text-align: center; vertical-align: middle;">
           On track for GCSE grade 4–5
         </td>
-        <td style="padding: 4.5px 7px; font-size: 7.2pt; color: #0f172a; line-height: 1.28; vertical-align: middle;">
+        <td style="padding: 3.8px 6px; font-size: 6.9pt; color: #0f172a; line-height: 1.26; vertical-align: middle;">
           Constructs well-organised paragraphs explaining multiple causes, consequences, and lived experiences; substantiates arguments with precise dates, specialist vocabulary, and named historical figures, and identifies clear differences between historical interpretations.
         </td>
       </tr>
-      <tr style="border-bottom: 1px solid #cbd5e1; background: #f8fafc;">
-        <td style="width: 14%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-weight: 900; font-size: 7.8pt; color: #0f284e; text-transform: uppercase; vertical-align: middle;">
-          Expected +
+      <tr style="border-bottom: 1px solid #e2e8f0; background: #f8fafc;">
+        <td style="width: 15%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; border-left: 3.5px solid #b45309; vertical-align: middle;">
+          <span style="display: inline-block; font-weight: 800; font-size: 7.2pt; color: #b45309; text-transform: uppercase; letter-spacing: 0.03em;">Expected +</span>
         </td>
-        <td style="width: 21%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-size: 7.0pt; color: #334155; line-height: 1.24; vertical-align: middle;">
+        <td style="width: 20%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; font-size: 6.8pt; color: #334155; line-height: 1.22; vertical-align: middle;">
           Working at/above average national expectations for their age.
         </td>
-        <td style="width: 17%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.1pt; color: #0f172a; text-align: center; vertical-align: middle;">
+        <td style="width: 17%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; font-weight: 800; font-size: 6.9pt; color: #0f2440; text-align: center; vertical-align: middle;">
           On track for GCSE grade 6–7
         </td>
-        <td style="padding: 4.5px 7px; font-size: 7.2pt; color: #0f172a; line-height: 1.28; vertical-align: middle;">
+        <td style="padding: 3.8px 6px; font-size: 6.9pt; color: #0f172a; line-height: 1.26; vertical-align: middle;">
           Weighs competing political, economic, religious, and social factors; explains why certain causes were more decisive than others and analyses why historians hold different interpretations using detailed evidence across the unit.
         </td>
       </tr>
       <tr style="border-bottom: none; background: #ffffff;">
-        <td style="width: 14%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-weight: 900; font-size: 7.8pt; color: #0f284e; text-transform: uppercase; vertical-align: middle;">
-          Greater depth
+        <td style="width: 15%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; border-left: 3.5px solid #0f2440; vertical-align: middle;">
+          <span style="display: inline-block; font-weight: 800; font-size: 7.2pt; color: #0f2440; text-transform: uppercase; letter-spacing: 0.03em;">Greater depth</span>
         </td>
-        <td style="width: 21%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-size: 7.0pt; color: #334155; line-height: 1.24; vertical-align: middle;">
+        <td style="width: 20%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; font-size: 6.8pt; color: #334155; line-height: 1.22; vertical-align: middle;">
           Working above average national expectations for their age.
         </td>
-        <td style="width: 17%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.1pt; color: #0f172a; text-align: center; vertical-align: middle;">
+        <td style="width: 17%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; font-weight: 800; font-size: 6.9pt; color: #0f2440; text-align: center; vertical-align: middle;">
           On track for GCSE grade 8–9
         </td>
-        <td style="padding: 4.5px 7px; font-size: 7.2pt; color: #0f172a; line-height: 1.28; vertical-align: middle;">
+        <td style="padding: 3.8px 6px; font-size: 6.9pt; color: #0f172a; line-height: 1.26; vertical-align: middle;">
           Crafts sustained, analytically rigorous essays reaching a balanced and substantiated judgement; synthesizes evidence across Early Modern, Industrial, and Imperial enquiries to evaluate complex turning points, agency, and contested historical legacies.
         </td>
       </tr>
           </tbody>
         </table>
       </div>
+    </div>
 
-      <!-- Footer -->
-      <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1.2px solid #0f284e; padding-top: 3px; margin-top: 5px; font-size: 6.8pt; color: #475569; font-weight: 700;">
-        <span>The History Revision Hub &bull; Key Stage 3 Curriculum &amp; Assessment Guide (Years 7–9)</span>
-        <span style="color: #0f284e; font-weight: 900;">Page 2 of 3</span>
-      </div>
+    <div class="ed-footer" style="margin-top: 4px; padding-top: 3px;">
+      <span>The History Revision Hub &bull; Key Stage 3 Curriculum &amp; Assessment Guide (Years 7–9)</span>
+      <span>Strict Institutional Neutrality &bull; <span class="ed-page-pill">Page 2 of 3</span></span>
     </div>
   </div>
 
-  <div class="a4-page" id="page-3">
-    <div class="page-inner">
-      <div>
-        <!-- Masthead -->
-        <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #0f284e; padding-bottom: 3px; margin-bottom: 5px;" data-department-name="The History Department">
-          <span class="school-brand-target" style="font-size: 10.5pt; font-weight: 900; letter-spacing: 1.5px; text-transform: uppercase; color: #0f284e;">The History Department</span>
-          <span style="font-size: 7.4pt; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase; color: #475569;">Key Stage 3 Curriculum Outline &amp; Progress Categories (Years 7–9)</span>
-        </div>
-
-        <!-- Year Group Hero Banner -->
-        <div style="background: #0f284e; color: #ffffff; border-radius: 4px; padding: 7px 12px; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center;">
-          <div>
-            <div style="font-size: 7.0pt; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: #facc15; margin-bottom: 1px;">
-              Upper School Parent &amp; Pupil Subject Guide &bull; Academic Year 2026–2027
-            </div>
-            <h1 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 15.5pt; font-weight: 900; line-height: 1.15;">
-              YEAR 9 HISTORY: Total War, Ideology, Genocide & Modern Rights (1870–Present)
-            </h1>
-          </div>
-          <div style="background: #ffffff; color: #0f284e; font-weight: 900; font-size: 8.2pt; padding: 3px 9px; border-radius: 3px; text-transform: uppercase; white-space: nowrap;">
-            YEAR 9 HISTORY
-          </div>
-        </div>
-
-        <!-- Overview Blurb -->
-        <div style="border-left: 3.5px solid #0f284e; background: #f8fafc; padding: 5px 10px; margin-bottom: 6px; font-size: 7.5pt; line-height: 1.32; color: #1e293b;">
-          In Year 9, pupils examine the defining conflicts, ideological clashes, human rights struggles, and social transformations of the modern world. Enquiries build rigorous fluency in primary source utility, causal narrative analysis, and historiographical debate, providing an ambitious disciplinary bridge into Key Stage 4.
-        </div>
-
-        <!-- Section 1: Termly Curriculum Sequence -->
-        <div style="border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; margin-bottom: 7px;">
-          <div style="background: #0f284e; color: #ffffff; padding: 4px 9px; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; display: flex; justify-content: space-between;">
-            <span>1. YEAR 9 HISTORY Teaching Sequence &amp; Core Enquiries</span>
-            <span style="color: #cbd5e1; font-size: 7.0pt;">Chronological Delivery Order</span>
-          </div>
-          <table style="width: 100%; border-collapse: collapse;">
-            <tbody>
-              
-      <tr style="border-bottom: 1px solid #cbd5e1;">
-        <td style="width: 17%; padding: 4px 7px; background: #f8fafc; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.2pt; color: #0f284e; vertical-align: top;">
-          Autumn 1
-        </td>
-        <td style="padding: 4px 7px; vertical-align: top;">
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 8.2pt; color: #0f172a; margin-bottom: 1.5px;">
-            1. Causes of the Great War (1870–1914)
-          </div>
-          <div style="font-size: 7.1pt; color: #1e293b; line-height: 1.26; margin-bottom: 2px;">
-            German unification & Bismarck; Scramble for Africa & Moroccan Crises; Anglo-German naval arms race (HMS Dreadnought); Triple Alliance vs Triple Entente; Balkan crises & the July 1914 Sarajevo assassination.
-          </div>
-          <div style="font-size: 6.7pt; color: #475569; line-height: 1.2;">
-            <strong style="color: #0f284e;">Key Vocabulary:</strong> Militarism • Weltpolitik • Dreadnought • Encirclement • Blank Cheque • Schlieffen Plan &nbsp;|&nbsp;
-            <strong style="color: #0f284e;">Disciplinary Focus:</strong> Long- vs Short-Term Causation • Analytical Narrative
-          </div>
-        </td>
-      </tr>
-      <tr style="border-bottom: 1px solid #cbd5e1;">
-        <td style="width: 17%; padding: 4px 7px; background: #f8fafc; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.2pt; color: #0f284e; vertical-align: top;">
-          Autumn 2
-        </td>
-        <td style="padding: 4px 7px; vertical-align: top;">
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 8.2pt; color: #0f172a; margin-bottom: 1.5px;">
-            2. The Great War: Western Front & Aftermath (1914–1919)
-          </div>
-          <div style="font-size: 7.1pt; color: #1e293b; line-height: 1.26; margin-bottom: 2px;">
-            Enlistment & conscription; trench warfare, the Somme (1916) & the Haig debate; Empire soldiers on global fronts; women & the Home Front; the 1919 Treaty of Versailles.
-          </div>
-          <div style="font-size: 6.7pt; color: #475569; line-height: 1.2;">
-            <strong style="color: #0f284e;">Key Vocabulary:</strong> Attrition • Artillery Barrage • Western Front • Munitions • Armistice • Diktat &nbsp;|&nbsp;
-            <strong style="color: #0f284e;">Disciplinary Focus:</strong> Historiographical Debate • Primary Source Utility
-          </div>
-        </td>
-      </tr>
-      <tr style="border-bottom: 1px solid #cbd5e1;">
-        <td style="width: 17%; padding: 4px 7px; background: #f8fafc; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.2pt; color: #0f284e; vertical-align: top;">
-          Spring 1 & 2
-        </td>
-        <td style="padding: 4px 7px; vertical-align: top;">
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 8.2pt; color: #0f172a; margin-bottom: 1.5px;">
-            3. The Shoah & World War II (1933–1948)
-          </div>
-          <div style="font-size: 7.1pt; color: #1e293b; line-height: 1.26; margin-bottom: 2px;">
-            Pre-war European Jewish life; Nazi persecution, Nuremberg Laws & Kristallnacht (1933–39); ghettoisation; Operation Barbarossa & the "Holocaust by Bullets"; Auschwitz-Birkenau, resistance, complicity, rescue & liberation.
-          </div>
-          <div style="font-size: 6.7pt; color: #475569; line-height: 1.2;">
-            <strong style="color: #0f284e;">Key Vocabulary:</strong> Antisemitism • Nuremberg Laws • Kristallnacht • Ghetto • Einsatzgruppen • Upstander &nbsp;|&nbsp;
-            <strong style="color: #0f284e;">Disciplinary Focus:</strong> Evidential Empathy • Moral & Historical Significance
-          </div>
-        </td>
-      </tr>
-      <tr style="border-bottom: 1px solid #cbd5e1;">
-        <td style="width: 17%; padding: 4px 7px; background: #f8fafc; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.2pt; color: #0f284e; vertical-align: top;">
-          Summer 1
-        </td>
-        <td style="padding: 4px 7px; vertical-align: top;">
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 8.2pt; color: #0f172a; margin-bottom: 1.5px;">
-            4. The Cold War & Global Flashpoints (1945–1991)
-          </div>
-          <div style="font-size: 7.1pt; color: #1e293b; line-height: 1.26; margin-bottom: 2px;">
-            Capitalism vs Communism; Yalta & Potsdam (1945); Iron Curtain & Berlin Blockade (1948–49); Cuban Missile Crisis (1962); proxy wars in Korea & Vietnam; fall of the Berlin Wall (1989).
-          </div>
-          <div style="font-size: 6.7pt; color: #475569; line-height: 1.2;">
-            <strong style="color: #0f284e;">Key Vocabulary:</strong> Ideology • Containment • Blockade • Brinkmanship • Deterrence • Détente &nbsp;|&nbsp;
-            <strong style="color: #0f284e;">Disciplinary Focus:</strong> Consequence Analysis • Multi-Perspective Evaluation
-          </div>
-        </td>
-      </tr>
-      <tr style="border-bottom: 1px solid #cbd5e1;">
-        <td style="width: 17%; padding: 4px 7px; background: #f8fafc; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.2pt; color: #0f284e; vertical-align: top;">
-          Summer 2
-        </td>
-        <td style="padding: 4px 7px; vertical-align: top;">
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 8.2pt; color: #0f172a; margin-bottom: 1.5px;">
-            5. Rights, Protest & Post-War Britain (1900–Present)
-          </div>
-          <div style="font-size: 7.1pt; color: #1e293b; line-height: 1.26; margin-bottom: 2px;">
-            Suffragists vs Suffragettes; 1945 reconstruction, Beveridge Report, Welfare State & NHS (1948); the Windrush generation; the 1963 Bristol Bus Boycott & British civil rights.
-          </div>
-          <div style="font-size: 6.7pt; color: #475569; line-height: 1.2;">
-            <strong style="color: #0f284e;">Key Vocabulary:</strong> Franchise • Suffragette • Welfare State • Windrush • Boycott • Race Relations Act &nbsp;|&nbsp;
-            <strong style="color: #0f284e;">Disciplinary Focus:</strong> Thematic Change & Continuity • Substantiated Judgement
-          </div>
-        </td>
-      </tr>
-            </tbody>
-          </table>
-        </div>
+  <div class="ed-page" id="page-3" style="padding: 7.5mm 9.5mm 7mm 9.5mm;">
+    <div class="ed-page-body">
+      <div class="ed-masthead" data-department-name="The History Department">
+        <span class="ed-masthead-brand">THE HISTORY REVISION HUB &bull; <span class="school-brand-target">The History Department</span></span>
+        <span class="ed-masthead-meta">KS3 Curriculum Outline &amp; Progress Categories (Years 7–9)</span>
       </div>
 
-      <!-- Section 2: Progress Categories Table -->
-      <div style="border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; flex: 1; display: flex; flex-direction: column;">
-        <div style="background: #0f284e; color: #ffffff; padding: 4px 9px; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; display: flex; justify-content: space-between;">
-          <span>2. YEAR 9 HISTORY Progress Categories &amp; Flight-Path Criteria</span>
-          <span style="color: #facc15; font-size: 7.0pt;">Aligned with KS3 Pupil Workbooks &amp; Termly Reports</span>
+      <div class="ed-hero" style="padding: 6.5px 11px; margin-bottom: 5px;">
+        <div class="ed-hero-top" style="margin-bottom: 2px;">
+          <span class="ed-hero-kicker">Parent &amp; Pupil Subject Guide &bull; Academic Year 2026–2027</span>
+          <span class="ed-hero-pill">YEAR 9 HISTORY &bull; Page 3 of 3</span>
         </div>
-        <div style="padding: 4px 9px; background: #f1f5f9; border-bottom: 1px solid #cbd5e1; font-size: 6.9pt; color: #334155; line-height: 1.25;">
-          <strong>How Progress Categories Work:</strong> End-of-term Progress Categories are <em>‘on track for’</em> descriptors indicating expected progress across assessments, workbook enquiries, retrieval quizzes, homework, and approach to learning. Learning is not linear, and teachers use these descriptors to identify support or additional challenge so every pupil fulfils their potential.
+        <h1 style="font-size: 14.5pt; margin-bottom: 1.5px;">YEAR 9 HISTORY: Total War, Ideology, Genocide & Modern Rights (1870–Present)</h1>
+      </div>
+
+      
+    <div style="margin-bottom: 5px;">
+      <svg viewBox="0 0 700 28" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="KS3 3-Year Chronological Arc">
+        <line x1="224" y1="14" x2="242" y2="14" stroke="#b45309" stroke-width="1.5" />
+        <polygon points="239,11 243,14 239,17" fill="#b45309" />
+        <line x1="458" y1="14" x2="476" y2="14" stroke="#b45309" stroke-width="1.5" />
+        <polygon points="473,11 477,14 473,17" fill="#b45309" />
+        
+        <rect x="8" y="2" width="216" height="24" rx="3" fill="#faf8f5" stroke="#cbd5e1" stroke-width="1" />
+        <text x="116" y="12.5" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="7.1" font-weight="800" letter-spacing="0.5">YEAR 7 • AD 43–1485</text>
+        <text x="116" y="21.5" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="6.4" font-weight="600">Sanitation & Medieval Power</text>
+      
+        <rect x="242" y="2" width="216" height="24" rx="3" fill="#faf8f5" stroke="#cbd5e1" stroke-width="1" />
+        <text x="350" y="12.5" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="7.1" font-weight="800" letter-spacing="0.5">YEAR 8 • 1517–1914</text>
+        <text x="350" y="21.5" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="6.4" font-weight="600">Crown, Empire & Industry</text>
+      
+        <rect x="476" y="2" width="216" height="24" rx="3" fill="#0f2440" stroke="#c89b3c" stroke-width="1.5" />
+        <text x="584" y="12.5" text-anchor="middle" fill="#f3d078" font-family="Inter, sans-serif" font-size="7.1" font-weight="800" letter-spacing="0.5">YEAR 9 • 1870–PRESENT</text>
+        <text x="584" y="21.5" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="6.4" font-weight="600">World Wars, Shoah & Rights</text>
+      
+      </svg>
+    </div>
+
+      <div class="ed-callout" style="padding: 4.5px 9px; margin-bottom: 5px; font-size: 7.2pt; line-height: 1.28;">
+        In Year 9, pupils examine the defining conflicts, ideological clashes, human rights struggles, and social transformations of the modern world. Enquiries build rigorous fluency in primary source utility, causal narrative analysis, and historiographical debate, providing an ambitious disciplinary bridge into Key Stage 4.
+      </div>
+
+      <!-- Section 1: Termly Curriculum Sequence -->
+      <div style="border: 1px solid #0f2440; border-radius: 3px; overflow: hidden; margin-bottom: 5.5px;">
+        <div style="background: #0f2440; color: #ffffff; padding: 3.5px 8px; font-size: 7.3pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; display: flex; justify-content: space-between; border-bottom: 2px solid #c89b3c;">
+          <span>1. YEAR 9 HISTORY Teaching Sequence &amp; Core Enquiries</span>
+          <span style="color: #f3d078; font-size: 6.7pt;">Chronological Delivery Order</span>
         </div>
-        <table style="width: 100%; height: 100%; border-collapse: collapse; flex: 1;">
-          <thead>
-            <tr style="background: #1e293b; color: #ffffff; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.4px;">
-              <th style="padding: 4px 7px; text-align: left; border-right: 1px solid #475569;">Progress Category</th>
-              <th style="padding: 4px 7px; text-align: left; border-right: 1px solid #475569;">Description</th>
-              <th style="padding: 4px 7px; text-align: center; border-right: 1px solid #475569;">Possible Flight Path</th>
-              <th style="padding: 4px 7px; text-align: left;">What This Looks Like in YEAR 9 History</th>
-            </tr>
-          </thead>
+        <table style="width: 100%; border-collapse: collapse;">
           <tbody>
             
-      <tr style="border-bottom: 1px solid #cbd5e1; background: #ffffff;">
-        <td style="width: 14%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-weight: 900; font-size: 7.8pt; color: #0f284e; text-transform: uppercase; vertical-align: middle;">
-          Emerging
+      <tr style="border-bottom: 1px solid #e2e8f0;">
+        <td style="width: 17%; padding: 3.5px 6px; background: #faf8f5; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.0pt; color: #0f2440; vertical-align: top;">
+          Autumn 1
         </td>
-        <td style="width: 21%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-size: 7.0pt; color: #334155; line-height: 1.24; vertical-align: middle;">
-          Working below average national expectations for their age.
-        </td>
-        <td style="width: 17%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.1pt; color: #0f172a; text-align: center; vertical-align: middle;">
-          On track for GCSE grade 1–3
-        </td>
-        <td style="padding: 4.5px 7px; font-size: 7.2pt; color: #0f172a; line-height: 1.28; vertical-align: middle;">
-          Identifies key twentieth-century events, leaders, dates, and terms; describes key features of modern conflicts and social changes using simple statements and structured writing frames.
-        </td>
-      </tr>
-      <tr style="border-bottom: 1px solid #cbd5e1; background: #f8fafc;">
-        <td style="width: 14%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-weight: 900; font-size: 7.8pt; color: #0f284e; text-transform: uppercase; vertical-align: middle;">
-          Emerging +
-        </td>
-        <td style="width: 21%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-size: 7.0pt; color: #334155; line-height: 1.24; vertical-align: middle;">
-          Working below average national expectations for their age.
-        </td>
-        <td style="width: 17%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.1pt; color: #0f172a; text-align: center; vertical-align: middle;">
-          On track for GCSE grade 3–4
-        </td>
-        <td style="padding: 4.5px 7px; font-size: 7.2pt; color: #0f172a; line-height: 1.28; vertical-align: middle;">
-          Describes clear reasons why twentieth-century crises and social reforms occurred; begins to explain causes, consequences, and source details supported by accurate historical facts.
+        <td style="padding: 3.5px 6px; vertical-align: top;">
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 8.0pt; color: #0f2440; margin-bottom: 1px;">
+            1. Causes of the Great War (1870–1914)
+          </div>
+          <div style="font-size: 6.9pt; color: #1e293b; line-height: 1.24; margin-bottom: 1.5px;">
+            German unification & Bismarck; Scramble for Africa & Moroccan Crises; Anglo-German naval arms race (HMS Dreadnought); Triple Alliance vs Triple Entente; Balkan crises & the July 1914 Sarajevo assassination.
+          </div>
+          <div style="font-size: 6.6pt; color: #475569; line-height: 1.2;">
+            <strong style="color: #0f2440;">Key Vocabulary:</strong> Militarism • Weltpolitik • Dreadnought • Encirclement • Blank Cheque • Schlieffen Plan &nbsp;|&nbsp;
+            <strong style="color: #b45309;">Disciplinary Focus:</strong> Long- vs Short-Term Causation • Analytical Narrative
+          </div>
         </td>
       </tr>
-      <tr style="border-bottom: 1px solid #cbd5e1; background: #ffffff;">
-        <td style="width: 14%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-weight: 900; font-size: 7.8pt; color: #0f284e; text-transform: uppercase; vertical-align: middle;">
-          Expected
+      <tr style="border-bottom: 1px solid #e2e8f0;">
+        <td style="width: 17%; padding: 3.5px 6px; background: #faf8f5; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.0pt; color: #0f2440; vertical-align: top;">
+          Autumn 2
         </td>
-        <td style="width: 21%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-size: 7.0pt; color: #334155; line-height: 1.24; vertical-align: middle;">
-          Working at average national expectations for their age.
-        </td>
-        <td style="width: 17%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.1pt; color: #0f172a; text-align: center; vertical-align: middle;">
-          On track for GCSE grade 4–5
-        </td>
-        <td style="padding: 4.5px 7px; font-size: 7.2pt; color: #0f172a; line-height: 1.28; vertical-align: middle;">
-          Constructs structured analytical paragraphs explaining multiple causes, consequences, and narrative links (for example, the outbreak of war in 1914, Cold War flashpoints, or post-1945 social reform); supports arguments with precise dates, specialist terminology, and source/interpretative evidence.
-        </td>
-      </tr>
-      <tr style="border-bottom: 1px solid #cbd5e1; background: #f8fafc;">
-        <td style="width: 14%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-weight: 900; font-size: 7.8pt; color: #0f284e; text-transform: uppercase; vertical-align: middle;">
-          Expected +
-        </td>
-        <td style="width: 21%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-size: 7.0pt; color: #334155; line-height: 1.24; vertical-align: middle;">
-          Working at/above average national expectations for their age.
-        </td>
-        <td style="width: 17%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.1pt; color: #0f172a; text-align: center; vertical-align: middle;">
-          On track for GCSE grade 6–7
-        </td>
-        <td style="padding: 4.5px 7px; font-size: 7.2pt; color: #0f172a; line-height: 1.28; vertical-align: middle;">
-          Weighs competing long-term and short-term factors; evaluates the utility of primary sources and explains why historians reach contrasting interpretations (such as debates over 1914 responsibility, Haig’s command, or Cold War origins) using detailed evidence.
+        <td style="padding: 3.5px 6px; vertical-align: top;">
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 8.0pt; color: #0f2440; margin-bottom: 1px;">
+            2. The Great War: Western Front & Aftermath (1914–1919)
+          </div>
+          <div style="font-size: 6.9pt; color: #1e293b; line-height: 1.24; margin-bottom: 1.5px;">
+            Enlistment & conscription; trench warfare, the Somme (1916) & the Haig debate; Empire soldiers on global fronts; women & the Home Front; the 1919 Treaty of Versailles.
+          </div>
+          <div style="font-size: 6.6pt; color: #475569; line-height: 1.2;">
+            <strong style="color: #0f2440;">Key Vocabulary:</strong> Attrition • Artillery Barrage • Western Front • Munitions • Armistice • Diktat &nbsp;|&nbsp;
+            <strong style="color: #b45309;">Disciplinary Focus:</strong> Historiographical Debate • Primary Source Utility
+          </div>
         </td>
       </tr>
-      <tr style="border-bottom: none; background: #ffffff;">
-        <td style="width: 14%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-weight: 900; font-size: 7.8pt; color: #0f284e; text-transform: uppercase; vertical-align: middle;">
-          Greater depth
+      <tr style="border-bottom: 1px solid #e2e8f0;">
+        <td style="width: 17%; padding: 3.5px 6px; background: #faf8f5; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.0pt; color: #0f2440; vertical-align: top;">
+          Spring 1 & 2
         </td>
-        <td style="width: 21%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-size: 7.0pt; color: #334155; line-height: 1.24; vertical-align: middle;">
-          Working above average national expectations for their age.
+        <td style="padding: 3.5px 6px; vertical-align: top;">
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 8.0pt; color: #0f2440; margin-bottom: 1px;">
+            3. The Shoah & World War II (1933–1948)
+          </div>
+          <div style="font-size: 6.9pt; color: #1e293b; line-height: 1.24; margin-bottom: 1.5px;">
+            Pre-war European Jewish life; Nazi persecution, Nuremberg Laws & Kristallnacht (1933–39); ghettoisation; Operation Barbarossa & the "Holocaust by Bullets"; Auschwitz-Birkenau, resistance, complicity, rescue & liberation.
+          </div>
+          <div style="font-size: 6.6pt; color: #475569; line-height: 1.2;">
+            <strong style="color: #0f2440;">Key Vocabulary:</strong> Antisemitism • Nuremberg Laws • Kristallnacht • Ghetto • Einsatzgruppen • Upstander &nbsp;|&nbsp;
+            <strong style="color: #b45309;">Disciplinary Focus:</strong> Evidential Empathy • Moral & Historical Significance
+          </div>
         </td>
-        <td style="width: 17%; padding: 4.5px 7px; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.1pt; color: #0f172a; text-align: center; vertical-align: middle;">
-          On track for GCSE grade 8–9
+      </tr>
+      <tr style="border-bottom: 1px solid #e2e8f0;">
+        <td style="width: 17%; padding: 3.5px 6px; background: #faf8f5; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.0pt; color: #0f2440; vertical-align: top;">
+          Summer 1
         </td>
-        <td style="padding: 4.5px 7px; font-size: 7.2pt; color: #0f172a; line-height: 1.28; vertical-align: middle;">
-          Crafts sustained, conceptually sophisticated arguments reaching a nuanced historical verdict; synthesizes precise evidence across twentieth-century enquiries to evaluate complex ideological clashes, turning points, and historiographical debates.
+        <td style="padding: 3.5px 6px; vertical-align: top;">
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 8.0pt; color: #0f2440; margin-bottom: 1px;">
+            4. The Cold War & Global Flashpoints (1945–1991)
+          </div>
+          <div style="font-size: 6.9pt; color: #1e293b; line-height: 1.24; margin-bottom: 1.5px;">
+            Capitalism vs Communism; Yalta & Potsdam (1945); Iron Curtain & Berlin Blockade (1948–49); Cuban Missile Crisis (1962); proxy wars in Korea & Vietnam; fall of the Berlin Wall (1989).
+          </div>
+          <div style="font-size: 6.6pt; color: #475569; line-height: 1.2;">
+            <strong style="color: #0f2440;">Key Vocabulary:</strong> Ideology • Containment • Blockade • Brinkmanship • Deterrence • Détente &nbsp;|&nbsp;
+            <strong style="color: #b45309;">Disciplinary Focus:</strong> Consequence Analysis • Multi-Perspective Evaluation
+          </div>
+        </td>
+      </tr>
+      <tr style="border-bottom: 1px solid #e2e8f0;">
+        <td style="width: 17%; padding: 3.5px 6px; background: #faf8f5; border-right: 1px solid #cbd5e1; font-weight: 800; font-size: 7.0pt; color: #0f2440; vertical-align: top;">
+          Summer 2
+        </td>
+        <td style="padding: 3.5px 6px; vertical-align: top;">
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 8.0pt; color: #0f2440; margin-bottom: 1px;">
+            5. Rights, Protest & Post-War Britain (1900–Present)
+          </div>
+          <div style="font-size: 6.9pt; color: #1e293b; line-height: 1.24; margin-bottom: 1.5px;">
+            Suffragists vs Suffragettes; 1945 reconstruction, Beveridge Report, Welfare State & NHS (1948); the Windrush generation; the 1963 Bristol Bus Boycott & British civil rights.
+          </div>
+          <div style="font-size: 6.6pt; color: #475569; line-height: 1.2;">
+            <strong style="color: #0f2440;">Key Vocabulary:</strong> Franchise • Suffragette • Welfare State • Windrush • Boycott • Race Relations Act &nbsp;|&nbsp;
+            <strong style="color: #b45309;">Disciplinary Focus:</strong> Thematic Change & Continuity • Substantiated Judgement
+          </div>
         </td>
       </tr>
           </tbody>
         </table>
       </div>
 
-      <!-- Footer -->
-      <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1.2px solid #0f284e; padding-top: 3px; margin-top: 5px; font-size: 6.8pt; color: #475569; font-weight: 700;">
-        <span>The History Revision Hub &bull; Key Stage 3 Curriculum &amp; Assessment Guide (Years 7–9)</span>
-        <span style="color: #0f284e; font-weight: 900;">Page 3 of 3</span>
+      <!-- Section 2: Progress Categories Table -->
+      <div style="border: 1px solid #0f2440; border-radius: 3px; overflow: hidden; flex: 1; display: flex; flex-direction: column; min-height: 0;">
+        <div style="background: #0f2440; color: #ffffff; padding: 3.5px 8px; font-size: 7.3pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; display: flex; justify-content: space-between; border-bottom: 2px solid #c89b3c;">
+          <span>2. YEAR 9 HISTORY Progress Categories &amp; Flight-Path Criteria</span>
+          <span style="color: #f3d078; font-size: 6.7pt;">Aligned with KS3 Pupil Workbooks &amp; Termly Reports</span>
+        </div>
+        <div style="padding: 3.5px 8px; background: #faf8f5; border-bottom: 1px solid #cbd5e1; font-size: 6.7pt; color: #334155; line-height: 1.24;">
+          <strong>How Progress Categories Work:</strong> End-of-term Progress Categories are <em>‘on track for’</em> descriptors indicating expected progress across assessments, workbook enquiries, retrieval quizzes, homework, and approach to learning. Learning is not linear, and teachers use these descriptors to identify support or additional challenge so every pupil fulfils their potential.
+        </div>
+        <table style="width: 100%; border-collapse: collapse; flex: 1;">
+          <thead>
+            <tr style="background: #1e293b; color: #ffffff; font-size: 6.8pt; text-transform: uppercase; letter-spacing: 0.04em;">
+              <th style="padding: 3.5px 6px; text-align: left; border-right: 1px solid #475569;">Progress Category</th>
+              <th style="padding: 3.5px 6px; text-align: left; border-right: 1px solid #475569;">National Standard</th>
+              <th style="padding: 3.5px 6px; text-align: center; border-right: 1px solid #475569;">Possible Flight Path</th>
+              <th style="padding: 3.5px 6px; text-align: left;">What This Looks Like in YEAR 9 History</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+      <tr style="border-bottom: 1px solid #e2e8f0; background: #ffffff;">
+        <td style="width: 15%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; border-left: 3.5px solid #64748b; vertical-align: middle;">
+          <span style="display: inline-block; font-weight: 800; font-size: 7.2pt; color: #64748b; text-transform: uppercase; letter-spacing: 0.03em;">Emerging</span>
+        </td>
+        <td style="width: 20%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; font-size: 6.8pt; color: #334155; line-height: 1.22; vertical-align: middle;">
+          Working below average national expectations for their age.
+        </td>
+        <td style="width: 17%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; font-weight: 800; font-size: 6.9pt; color: #0f2440; text-align: center; vertical-align: middle;">
+          On track for GCSE grade 1–3
+        </td>
+        <td style="padding: 3.8px 6px; font-size: 6.9pt; color: #0f172a; line-height: 1.26; vertical-align: middle;">
+          Identifies key twentieth-century events, leaders, dates, and terms; describes key features of modern conflicts and social changes using simple statements and structured writing frames.
+        </td>
+      </tr>
+      <tr style="border-bottom: 1px solid #e2e8f0; background: #f8fafc;">
+        <td style="width: 15%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; border-left: 3.5px solid #0284c7; vertical-align: middle;">
+          <span style="display: inline-block; font-weight: 800; font-size: 7.2pt; color: #0284c7; text-transform: uppercase; letter-spacing: 0.03em;">Emerging +</span>
+        </td>
+        <td style="width: 20%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; font-size: 6.8pt; color: #334155; line-height: 1.22; vertical-align: middle;">
+          Working below average national expectations for their age.
+        </td>
+        <td style="width: 17%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; font-weight: 800; font-size: 6.9pt; color: #0f2440; text-align: center; vertical-align: middle;">
+          On track for GCSE grade 3–4
+        </td>
+        <td style="padding: 3.8px 6px; font-size: 6.9pt; color: #0f172a; line-height: 1.26; vertical-align: middle;">
+          Describes clear reasons why twentieth-century crises and social reforms occurred; begins to explain causes, consequences, and source details supported by accurate historical facts.
+        </td>
+      </tr>
+      <tr style="border-bottom: 1px solid #e2e8f0; background: #ffffff;">
+        <td style="width: 15%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; border-left: 3.5px solid #0f766e; vertical-align: middle;">
+          <span style="display: inline-block; font-weight: 800; font-size: 7.2pt; color: #0f766e; text-transform: uppercase; letter-spacing: 0.03em;">Expected</span>
+        </td>
+        <td style="width: 20%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; font-size: 6.8pt; color: #334155; line-height: 1.22; vertical-align: middle;">
+          Working at average national expectations for their age.
+        </td>
+        <td style="width: 17%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; font-weight: 800; font-size: 6.9pt; color: #0f2440; text-align: center; vertical-align: middle;">
+          On track for GCSE grade 4–5
+        </td>
+        <td style="padding: 3.8px 6px; font-size: 6.9pt; color: #0f172a; line-height: 1.26; vertical-align: middle;">
+          Constructs structured analytical paragraphs explaining multiple causes, consequences, and narrative links (for example, the outbreak of war in 1914, Cold War flashpoints, or post-1945 social reform); supports arguments with precise dates, specialist terminology, and source/interpretative evidence.
+        </td>
+      </tr>
+      <tr style="border-bottom: 1px solid #e2e8f0; background: #f8fafc;">
+        <td style="width: 15%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; border-left: 3.5px solid #b45309; vertical-align: middle;">
+          <span style="display: inline-block; font-weight: 800; font-size: 7.2pt; color: #b45309; text-transform: uppercase; letter-spacing: 0.03em;">Expected +</span>
+        </td>
+        <td style="width: 20%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; font-size: 6.8pt; color: #334155; line-height: 1.22; vertical-align: middle;">
+          Working at/above average national expectations for their age.
+        </td>
+        <td style="width: 17%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; font-weight: 800; font-size: 6.9pt; color: #0f2440; text-align: center; vertical-align: middle;">
+          On track for GCSE grade 6–7
+        </td>
+        <td style="padding: 3.8px 6px; font-size: 6.9pt; color: #0f172a; line-height: 1.26; vertical-align: middle;">
+          Weighs competing long-term and short-term factors; evaluates the utility of primary sources and explains why historians reach contrasting interpretations (such as debates over 1914 responsibility, Haig’s command, or Cold War origins) using detailed evidence.
+        </td>
+      </tr>
+      <tr style="border-bottom: none; background: #ffffff;">
+        <td style="width: 15%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; border-left: 3.5px solid #0f2440; vertical-align: middle;">
+          <span style="display: inline-block; font-weight: 800; font-size: 7.2pt; color: #0f2440; text-transform: uppercase; letter-spacing: 0.03em;">Greater depth</span>
+        </td>
+        <td style="width: 20%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; font-size: 6.8pt; color: #334155; line-height: 1.22; vertical-align: middle;">
+          Working above average national expectations for their age.
+        </td>
+        <td style="width: 17%; padding: 3.8px 6px; border-right: 1px solid #e2e8f0; font-weight: 800; font-size: 6.9pt; color: #0f2440; text-align: center; vertical-align: middle;">
+          On track for GCSE grade 8–9
+        </td>
+        <td style="padding: 3.8px 6px; font-size: 6.9pt; color: #0f172a; line-height: 1.26; vertical-align: middle;">
+          Crafts sustained, conceptually sophisticated arguments reaching a nuanced historical verdict; synthesizes precise evidence across twentieth-century enquiries to evaluate complex ideological clashes, turning points, and historiographical debates.
+        </td>
+      </tr>
+          </tbody>
+        </table>
       </div>
     </div>
+
+    <div class="ed-footer" style="margin-top: 4px; padding-top: 3px;">
+      <span>The History Revision Hub &bull; Key Stage 3 Curriculum &amp; Assessment Guide (Years 7–9)</span>
+      <span>Strict Institutional Neutrality &bull; <span class="ed-page-pill">Page 3 of 3</span></span>
+    </div>
   </div>
+<script>
+  (function () {
+    try {
+      var params = new URLSearchParams(window.location.search);
+      var school = (params.get('school') || '').trim();
+      if (school) {
+        document.querySelectorAll('.school-brand-target').forEach(function (el) {
+          el.textContent = school;
+        });
+        document.querySelectorAll('[data-department-name]').forEach(function (el) {
+          el.setAttribute('data-department-name', school);
+        });
+      }
+    } catch (_) {}
+  })();
+</script>
 </body>
 </html>

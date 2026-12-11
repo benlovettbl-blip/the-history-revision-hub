@@ -838,11 +838,11 @@
             "structure_strip": [
               {
                 "col": "PEEL Paragraph 1: Annexation of Alsace-Lorraine",
-                "prompt": "Explain how taking Alsace-Lorraine and 5 billion francs under the 1871 Treaty of Frankfurt fuelled bitter French desire for revenge (\"Revanche\") [1.2, 1.3]."
+                "prompt": "Explain how taking Alsace-Lorraine and 5 billion francs under the 1871 Treaty of Frankfurt fuelled bitter French desire for revenge (\"Revanche\")."
               },
               {
                 "col": "PEEL Paragraph 2: Upsetting the Balance of Power & Alliances",
-                "prompt": "Explain how a powerful new German Empire frightened neighbours and led Bismarck—fearing a two-front war—to build rival European alliances [1.4, 1.5]."
+                "prompt": "Explain how a powerful new German Empire frightened neighbours and led Bismarck—fearing a two-front war—to build rival European alliances."
               }
             ],
             "sentence_starters": [
@@ -860,14 +860,11 @@
             ],
             "word_bank": [
               "Otto von Bismarck",
-              "Realpolitik",
               "Blood and Iron",
               "Hall of Mirrors",
               "Treaty of Frankfurt",
               "Alsace-Lorraine",
-              "Revanche",
-              "Balance of Power",
-              "Two-Front War"
+              "Revanche"
             ]
           },
           "model_answer": "One key reason why creating the German Empire in 1871 caused long-term instability in Europe was French bitterness over the Treaty of Frankfurt. After defeating France at Sedan and crowning Kaiser Wilhelm I at Versailles, Germany forced France in May 1871 to pay 5 billion gold francs and hand over coal- and iron-rich Alsace-Lorraine. French schools covered the lost provinces in black crepe paper and trained young conscripts for revanche. Therefore, lasting French anger created long-term instability in Europe.\n\nAnother reason was that uniting 39 states upset Europe’s balance of power. Dreading a two-front war against France and Russia, Chancellor Otto von Bismarck built the 1879 Dual Alliance with Austria-Hungary and the secret 1887 Reinsurance Treaty with Russia to isolate France. As a result, Europe depended on a fragile treaty web that created long-term instability once Bismarck left office.",
@@ -892,7 +889,8 @@
               "text": "One key reason why creating the German Empire in 1871 caused long-term instability in Europe was French bitterness over the Treaty of Frankfurt. After defeating France at Sedan and crowning Kaiser Wilhelm I at Versailles, Germany forced France in May 1871 to pay 5 billion gold francs and hand over coal- and iron-rich Alsace-Lorraine. French schools covered the lost provinces in black crepe paper and trained young conscripts for revanche. Therefore, lasting French anger created long-term instability in Europe.\n\nAnother reason was that uniting 39 states upset Europe’s balance of power. Dreading a two-front war against France and Russia, Chancellor Otto von Bismarck built the 1879 Dual Alliance with Austria-Hungary and the secret 1887 Reinsurance Treaty with Russia to isolate France. As a result, Europe depended on a fragile treaty web that created long-term instability once Bismarck left office.",
               "verdict": "Top Model! Two focused PEEL paragraphs with exact 1871–1887 evidence, clear Year 8 explanation, and explicit closing links back to long-term European instability."
             }
-          }
+          },
+          "id": "gw1_l1_explain_1871"
         }
       ],
       "quiz": [
@@ -1662,7 +1660,39 @@
           "publish_at": "2026-12-31T18:00:00Z",
           "channel": "The History Revision Hub"
         }
-      ]
+      ],
+      "workbook_recto": {
+        "archetype": "causal_pie",
+        "live_lab": true,
+        "live_room_code": "BISMARCK1871",
+        "kicker": "Thinking Lab • Causal Weighting",
+        "title": "100% Causal Pie: Why Did 1871 Unsettle Europe?",
+        "cornellBridge": "Use your Cornell notes [1.1]–[1.5] to divide 100% across the four post-1871 destabilisers.",
+        "question": "Divide 100% across [A]–[D] to show which consequence of 1871 did the most to unsettle Europe before 1890.",
+        "factors": [
+          {
+            "code": "A",
+            "label": "Prussian Steel & Sedan Victory",
+            "hint": "1870 encirclement & capture of Napoleon III"
+          },
+          {
+            "code": "B",
+            "label": "Versailles Humiliation",
+            "hint": "German Empire proclaimed in the Hall of Mirrors (Jan 1871)"
+          },
+          {
+            "code": "C",
+            "label": "Alsace-Lorraine & Revanche",
+            "hint": "May 1871 annexation, 5bn francs & veiled maps"
+          },
+          {
+            "code": "D",
+            "label": "Fear of a Two-Front War",
+            "hint": "1879 Dual Alliance & 1887 Reinsurance Treaty"
+          }
+        ],
+        "stems": "The largest slice belongs to... because... • This worked alongside... • Overall, the most decisive destabiliser was..."
+      }
     },
     {
       "id": "lesson_2",
@@ -2476,116 +2506,74 @@
       },
       "tasks": [
         {
-          "type": "short_answer",
-          "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "qNum": 1,
-          "question": "Describe two features of the 1911 Agadir Crisis (Second Moroccan Crisis).",
-          "starter": "One feature of the 1911 Agadir Crisis was... A second feature was...",
-          "model_answer": "One key feature of the 1911 Agadir Crisis was Germany sending the gunboat SMS Panther to Agadir in July 1911 after French troops entered Fez. British leaders feared Germany wanted an Atlantic naval base threatening British sea routes.\n\nA second feature was David Lloyd George’s Mansion House speech on 21 July 1911. He warned Britain would fight rather than accept humiliation, forcing Germany to settle for small strips of French Congo swamp.",
-          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "title": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "One feature of the 1911 Agadir Crisis was that Germany sent a gunboat called SMS Panther to Morocco to challenge France.\n\nA second feature was that Britain stood up for France and told Germany to back down.",
-              "verdict": "Identifies both the German warship and British backing for France, but needs exact place names, dates, and details of Lloyd George’s warning."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "One feature of the 1911 Agadir Crisis was that Germany sent the gunboat SMS Panther to the Moroccan port of Agadir in July 1911 to challenge French influence after French troops entered Fez.\n\nA second feature was that British politician David Lloyd George warned Germany in a speech that Britain would fight rather than be pushed aside.",
-              "verdict": "Clear Year 8 summary naming SMS Panther, Fez, and Lloyd George’s warning. Adding Britain’s fear of an Atlantic naval base and the Mansion House speech would secure full marks."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "One key feature of the 1911 Agadir Crisis was Germany sending the gunboat SMS Panther to Agadir in July 1911 after French troops entered Fez. British leaders feared Germany wanted an Atlantic naval base threatening British sea routes.\n\nA second feature was David Lloyd George’s Mansion House speech on 21 July 1911. He warned Britain would fight rather than accept humiliation, forcing Germany to settle for small strips of French Congo swamp.",
-              "verdict": "Top Model! Names two clear features with exact 1911 details—SMS Panther, Atlantic naval fears, Lloyd George’s Mansion House speech, and the French Congo outcome."
-            }
-          }
-        },
-        {
+          "id": "gw1_l2_explain_morocco",
           "type": "extended_writing",
-          "topic": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
-          "question": "Explain one consequence of the Moroccan Crises for relations between Great Britain and France.",
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "question": "Explain why Kaiser Wilhelm II’s Weltpolitik and the Moroccan Crises (1905–1911) drove Britain and France closer together.",
           "stimulus": [
-            "The 1906 Algeciras Conference",
-            "The 1911 Mansion House Speech"
+            "Tangier (1905) and the 1906 Algeciras Conference",
+            "SMS Panther at Agadir and the 1911 Mansion House speech"
           ],
           "hints": [
-            {
-              "label": "Point",
-              "prompt": "State a decisive consequence of the Moroccan Crises for Anglo-French relations (e.g., transforming a loose colonial agreement into a binding military partnership)."
-            },
-            {
-              "label": "Evidence",
-              "prompt": "Deploy specific historical evidence: British backing of France at Algeciras (1906), Lloyd George’s Mansion House speech (1911), or secret joint military staff talks."
-            },
-            {
-              "label": "Explanation",
-              "prompt": "Explain HOW German imperial bullying backfired by convincing British and French leaders that German Weltpolitik posed a mortal threat to European security."
-            },
-            {
-              "label": "Link",
-              "prompt": "Conclude by showing how this solidified the Entente Cordiale into a de facto military alliance before 1914."
-            }
+            "Point (P): Open each paragraph by naming one reason Wilhelm II’s actions united Britain and France.",
+            "Evidence (E): Include 2–3 exact names, dates, or events from 1904–1911.",
+            "Explain (E): Use \"because / this meant that\" to explain HOW German pressure forged Anglo-French cooperation.",
+            "Link (L): Close each paragraph by linking directly back to the question."
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Step 1: Point & Evidence",
-                "prompt": "State one clear consequence for Britain and France, citing backing at Algeciras (1906) or the Panther gunboat at Agadir and Lloyd George’s Mansion House speech (1911)."
+                "col": "PEEL Paragraph 1: Tangier (1905) & Algeciras Isolation (1906)",
+                "prompt": "Explain how Kaiser Wilhelm II landed at Tangier hoping to shatter the 1904 Entente Cordiale, but saw Britain back France at Algeciras and begin secret military staff talks."
               },
               {
-                "col": "Step 2: Explain & Link",
-                "prompt": "Explain how Kaiser Wilhelm II’s bullying backfired, turning the loose 1904 Entente Cordiale into secret joint Anglo-French naval and military plans."
+                "col": "PEEL Paragraph 2: Agadir Gunboat Crisis (1911) & Strategic Fear",
+                "prompt": "Explain how sending SMS Panther to Agadir alarmed Britain over Atlantic sea routes, prompting Lloyd George’s Mansion House warning and tighter Anglo-French defence ties."
               }
             ],
             "sentence_starters": [
-              "One consequence of this was...",
+              "One key reason was...",
               "For example, ...",
-              "As a result, ..."
+              "This drove London and Paris closer because...",
+              "Another important crisis was..."
             ],
             "connective_bank": [
               "One key reason...",
               "For example...",
-              "This meant that...",
+              "This backfired because...",
               "Furthermore...",
-              "Therefore..."
+              "Consequently..."
             ],
             "word_bank": [
               "Kaiser Wilhelm II",
               "Weltpolitik",
               "Tangier (1905)",
               "Algeciras Conference",
-              "Panther at Agadir (1911)",
-              "David Lloyd George",
-              "Mansion House Speech",
+              "SMS Panther (1911)",
               "Entente Cordiale"
             ]
           },
-          "model_answer": "One decisive consequence of the Moroccan Crises was that Britain and France turned a loose colonial friendship into a close military partnership. Although Kaiser Wilhelm II landed at Tangier in 1905 to break the 1904 Entente Cordiale, Britain backed France at the 1906 Algeciras Conference and began secret joint military staff talks in London to plan shared defence. When Lloyd George’s 1911 Mansion House speech warned Britain would fight alongside Paris, Germany’s bullying had backfired. Consequently, the Moroccan Crises drew Britain and France into tight military cooperation against Germany.",
-          "tariff": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
-          "title": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
+          "model_answer": "One key reason why Kaiser Wilhelm II’s Weltpolitik drove Britain and France together was his failed gamble in the First Moroccan Crisis. In March 1905, Wilhelm rode into Tangier to test the 1904 Entente Cordiale. Yet at the 1906 Algeciras Conference, Britain backed France and outvoted Germany twelve nations to two. Therefore, alarmed British and French generals began secret joint military staff talks to plan shared defence.\n\nAnother reason was the 1911 Agadir Crisis. When Germany sent the gunboat SMS Panther to Morocco in July 1911, British leaders feared an Atlantic naval threat to sea routes. At London’s Mansion House, David Lloyd George warned Britain would fight before yielding. As a result, German gunboat diplomacy pushed Britain and France into closer military planning.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "One consequence of the Moroccan Crises was that Britain and France became much closer allies. Because Kaiser Wilhelm tried to bully France in Morocco, Britain decided to support France instead of staying out of European arguments.",
-              "verdict": "Makes a sensible point about Britain and France growing closer, but needs specific events like the 1906 Algeciras Conference, secret military talks, or the 1911 Mansion House speech."
+              "text": "One reason Britain and France grew closer was because Kaiser Wilhelm went to Morocco in 1905 and tried to stop France taking control. Britain backed France at a big meeting in 1906 instead of leaving them.\n\nAnother reason was in 1911 when Germany sent a warship called the Panther to Agadir. Britain got worried about Germany attacking its ships, so Britain and France worked together even more.",
+              "verdict": "Identifies both Moroccan Crises correctly, but needs exact terms like Weltpolitik, Tangier, Algeciras Conference, and Mansion House speech plus fuller explanation of joint military talks."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One consequence of the Moroccan Crises was that the 1904 Entente Cordiale between Britain and France grew much stronger. At the 1906 Algeciras Conference, Britain voted with France against Germany, and in 1911 David Lloyd George’s Mansion House speech warned Germany that Britain would stand by France and protect its interests.",
-              "verdict": "Good supporting facts from 1906 and 1911, though it needs clearer explanation of the secret military staff talks and a stronger closing link back to Anglo-French relations."
+              "text": "One reason Kaiser Wilhelm II’s Weltpolitik united Britain and France was the First Moroccan Crisis of 1905–1906. Wilhelm rode into Tangier to test the 1904 Entente Cordiale, but at the 1906 Algeciras Conference Britain backed France and left Germany isolated. As a result, British and French generals began secret joint military talks.\n\nAnother reason was the 1911 Agadir Crisis. Germany sent the gunboat SMS Panther to Morocco, making British ministers fear a German Atlantic naval base. David Lloyd George warned Germany in his Mansion House speech, pushing Britain and France into even closer partnership.",
+              "verdict": "Clear, accurate Year 9 explanation across both crises. Sharpening how the 12-to-2 vote at Algeciras and Atlantic sea-lane fears directly strengthened the Entente Cordiale will reach Top Model."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One decisive consequence of the Moroccan Crises was that Britain and France turned a loose colonial friendship into a close military partnership. Although Kaiser Wilhelm II landed at Tangier in 1905 to break the 1904 Entente Cordiale, Britain backed France at the 1906 Algeciras Conference and began secret joint military staff talks in London to plan shared defence. When Lloyd George’s 1911 Mansion House speech warned Britain would fight alongside Paris, Germany’s bullying had backfired. Consequently, the Moroccan Crises drew Britain and France into tight military cooperation against Germany.",
-              "verdict": "Top Model! One tight PEEL paragraph combining Algeciras (1906), secret London military talks, and Mansion House (1911) with an explicit closing link."
+              "text": "One key reason why Kaiser Wilhelm II’s Weltpolitik drove Britain and France together was his failed gamble in the First Moroccan Crisis. In March 1905, Wilhelm rode into Tangier to test the 1904 Entente Cordiale. Yet at the 1906 Algeciras Conference, Britain backed France and outvoted Germany twelve nations to two. Therefore, alarmed British and French generals began secret joint military staff talks to plan shared defence.\n\nAnother reason was the 1911 Agadir Crisis. When Germany sent the gunboat SMS Panther to Morocco in July 1911, British leaders feared an Atlantic naval threat to sea routes. At London’s Mansion House, David Lloyd George warned Britain would fight before yielding. As a result, German gunboat diplomacy pushed Britain and France into closer military planning.",
+              "verdict": "Top Model! Uses Weltpolitik, Tangier, Algeciras (12–2), secret military talks, SMS Panther, and Lloyd George’s Mansion House warning with tight causal links."
             }
           }
         }
@@ -3343,7 +3331,48 @@
       "card_image": "/images/great_war/gw1_l2_b3_entente_cordiale_1904_punch.jpg",
       "enquiry": "How did colonial rivalry in Africa and Kaiser Wilhelm’s ambitions fuel tension?",
       "enquiry_question": "How did colonial rivalry in Africa and Kaiser Wilhelm’s ambitions fuel tension?",
-      "banner_caption": "Diplomatic Session of the Algeciras Conference, Spain (January–April 1906): Called after Kaiser Wilhelm II’s Tangier landing, the summit isolated Germany 12 votes to 2 as Great Britain backed France."
+      "banner_caption": "Diplomatic Session of the Algeciras Conference, Spain (January–April 1906): Called after Kaiser Wilhelm II’s Tangier landing, the summit isolated Germany 12 votes to 2 as Great Britain backed France.",
+      "workbook_recto": {
+        "archetype": "living_graph",
+        "live_lab": true,
+        "live_room_code": "MOROCCO1911",
+        "kicker": "Thinking Lab • Escalation Analysis",
+        "title": "Imperial Crisis Living Graph: Africa & Morocco (1884–1911)",
+        "cornellBridge": "Plot diplomatic tension (0–10) for Stages [2.1]–[2.5], join with a ruler, and circle the Point of No Return.",
+        "stepHint": "imperial tension (0–10)",
+        "pinStepLabel": "4. Circle your Point of No Return",
+        "yAxisTitle": "EUROPEAN DIPLOMATIC TENSION (0–10)",
+        "yAxisLabels": {
+          "0": "0 — Stable Calm",
+          "2": "2 — Quiet Rivalry",
+          "4": "4 — Diplomatic Split",
+          "6": "6 — Open Clash",
+          "8": "8 — Gunboat Crisis",
+          "10": "10 — Brink of War"
+        },
+        "events": [
+          {
+            "stage": "Stage 1 (1884)",
+            "label": "Berlin Conference & Scramble"
+          },
+          {
+            "stage": "Stage 2 (1890)",
+            "label": "Bismarck Sacked & Weltpolitik"
+          },
+          {
+            "stage": "Stage 3 (1905)",
+            "label": "Tangier Landing & White Horse"
+          },
+          {
+            "stage": "Stage 4 (1906)",
+            "label": "Algeciras & German Isolation"
+          },
+          {
+            "stage": "Stage 5 (1911)",
+            "label": "Agadir Panther & Mansion House"
+          }
+        ]
+      }
     },
     {
       "id": "lesson_3",
@@ -4001,156 +4030,89 @@
       },
       "tasks": [
         {
-          "id": "gw1_l3_q1_interp_diff",
-          "type": "extended_writing",
-          "badge": "HISTORICAL INTERPRETATIONS",
-          "tariff": "Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)",
-          "title": "Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)",
-          "topic": "Comparing Interpretations • Contrasting Views (1 Paragraph • 5 mins)",
-          "question": "Study Interpretations 1 and 2. How do they differ about the causes of the Anglo-German naval arms race?",
+          "id": "gw1_l3_judgement_naval_race",
+          "type": "evaluative_essay",
+          "topic": "Judgement Essay • Agree, Disagree & Verdict (3 Paragraphs • 12 mins)",
+          "title": "Judgement Essay • Agree, Disagree & Verdict (3 Paragraphs • 12 mins)",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (3 Paragraphs • 12 mins)",
+          "question": "‘Germany’s Naval Laws—rather than British panic—were mainly to blame for the Anglo-German naval arms race.’ How far do you agree?",
           "stimulus": [
-            "Interpretation 1 • Professor Paul Kennedy, The Rise of Anglo-German Antagonism: “The naval race was the single most dangerous element in pre-1914 European diplomacy. For Britain, naval supremacy was not a luxury; it was the foundation of national survival and empire. When Germany began massing battleships directly across the North Sea, it transformed what had been friendly commercial relations into bitter existential suspicion. British leaders concluded that a German battlefleet could only be designed for one purpose: to destroy British naval power and dominate Europe.”",
-            "Interpretation 2 • Professor Christopher Clark, The Sleepwalkers: “Historians have greatly exaggerated the fatal impact of the naval race. By 1912, the battleship race was effectively over: Germany had abandoned the contest to concentrate resources on its land army, while Britain retained an insurmountable dreadnought lead. What ultimately triggered the catastrophe was not steel battleships in the North Sea, but unstable ethnic nationalism, crumbling imperial frontiers, and fatal alliance commitments in the volatile Balkan peninsula.”"
+            "Admiral von Tirpitz’s Naval Laws (1898–1900) and Risk Theory",
+            "Sir John Fisher’s HMS Dreadnought (1906) and the 1909 British naval panic"
           ],
-          "hints": [
-            "Point: State clearly that the historians disagree on how dangerous and decisive the Anglo-German naval arms race was in causing war before 1914.",
-            "Interpretation 1 (Paul Kennedy): Cite Kennedy’s view that the North Sea battleship build-up was “the single most dangerous element” in diplomacy, convincing Britain that Germany aimed to destroy British naval survival.",
-            "Interpretation 2 (Christopher Clark): Contrast with Clark’s argument that historians have “greatly exaggerated” the naval race—noting Britain had already won it by 1912—and pointing instead to Balkan nationalism and alliances."
-          ],
-          "scaffolding": {
-            "structure_strip": [
-              {
-                "col": "Sentence 1 (Core Difference)",
-                "prompt": "State how Interpretations 1 and 2 disagree about the threat and impact of the naval race."
-              },
-              {
-                "col": "Sentence 2 (Interpretation 1)",
-                "prompt": "Quote or summarise Paul Kennedy on German North Sea battleships creating existential Anglo-German suspicion."
-              },
-              {
-                "col": "Sentences 3–4 (Interpretation 2)",
-                "prompt": "Contrast with Christopher Clark arguing the race was effectively over by 1912 and Balkan crises caused war."
-              }
-            ],
-            "sentence_starters": [
-              "Interpretation 1 argues that...",
-              "In contrast, Interpretation 2 suggests that...",
-              "They disagree mainly over..."
-            ],
-            "word_bank": [
-              "Paul Kennedy",
-              "Christopher Clark",
-              "HMS Dreadnought (1906)",
-              "Admiral von Tirpitz",
-              "North Sea battlefleet",
-              "1912 naval lead",
-              "Balkan peninsula"
-            ],
-            "connective_bank": [
-              "Interpretation 1 argues...",
-              "For example...",
-              "In contrast...",
-              "Whereas...",
-              "Therefore..."
-            ]
-          },
-          "model_answer": "Interpretations 1 and 2 disagree sharply over how dangerous and decisive the naval arms race was in causing war before 1914. In Interpretation 1, Paul Kennedy argues the naval race was “the single most dangerous element” in diplomacy, because German battleships massing across the North Sea convinced Britain that Germany planned “to destroy British naval power and dominate Europe”.\n\nIn contrast, Christopher Clark in Interpretation 2 argues historians have “greatly exaggerated” the naval race. He points out that by 1912 Germany had shifted money to its land army while Britain kept an “insurmountable dreadnought lead”, meaning Balkan nationalism and “fatal alliance commitments” actually triggered the war.",
-          "model": "Interpretations 1 and 2 disagree sharply over how dangerous and decisive the naval arms race was in causing war before 1914. In Interpretation 1, Paul Kennedy argues the naval race was “the single most dangerous element” in diplomacy, because German battleships massing across the North Sea convinced Britain that Germany planned “to destroy British naval power and dominate Europe”.\n\nIn contrast, Christopher Clark in Interpretation 2 argues historians have “greatly exaggerated” the naval race. He points out that by 1912 Germany had shifted money to its land army while Britain kept an “insurmountable dreadnought lead”, meaning Balkan nationalism and “fatal alliance commitments” actually triggered the war.",
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "Interpretation 1 says the naval race between Britain and Germany was very dangerous and made Britain suspect Germany wanted to take over Europe. On the other hand, Interpretation 2 says the naval race was not really that important and that arguments in the Balkans were the real cause of war.",
-              "verdict": "Identifies the basic contrast between the two historians, but needs short direct quotes and clearer explanation of what each argues about 1912 and the North Sea."
+          "interpretations": [
+            {
+              "label": "Interpretation 1 (German Provocation View)",
+              "author": "Paul Kennedy (1980)",
+              "extract": "Admiral von Tirpitz’s Naval Laws of 1898 and 1900 deliberately built a North Sea battlefleet aimed straight at Britain’s maritime lifeline. Because island Britain imported over sixty percent of its food by sea, London had no choice but to answer Germany’s direct naval challenge."
             },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "Interpretations 1 and 2 disagree about how dangerous the naval race was. Paul Kennedy in Interpretation 1 says German battleships in the North Sea turned friendly trade ties into bitter suspicion because Britain needed sea power to survive. In contrast, Christopher Clark in Interpretation 2 says the naval race was basically finished by 1912 because Britain had way more dreadnoughts, so Balkan alliances caused the war instead.",
-              "verdict": "Explains both historians’ views clearly with 1912 details, though adding short direct quotes from each interpretation will sharpen the comparison."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "Interpretations 1 and 2 disagree sharply over how dangerous and decisive the naval arms race was in causing war before 1914. In Interpretation 1, Paul Kennedy argues the naval race was “the single most dangerous element” in diplomacy, because German battleships massing across the North Sea convinced Britain that Germany planned “to destroy British naval power and dominate Europe”.\n\nIn contrast, Christopher Clark in Interpretation 2 argues historians have “greatly exaggerated” the naval race. He points out that by 1912 Germany had shifted money to its land army while Britain kept an “insurmountable dreadnought lead”, meaning Balkan nationalism and “fatal alliance commitments” actually triggered the war.",
-              "verdict": "Top Model! Clearly defines the historians’ core disagreement and weaves accurate short quotes from both Paul Kennedy and Christopher Clark."
+            {
+              "label": "Interpretation 2 (Shared Security-Dilemma View)",
+              "author": "Christopher Clark (2012)",
+              "extract": "The naval race was fuelled from both sides. Britain’s launch of HMS Dreadnought in 1906 wiped out old numerical leads overnight, while the 1909 press panic (‘We want eight!’) pressured politicians into heavy warship building even before the failed 1912 Haldane Mission."
             }
-          }
-        },
-        {
-          "id": "gw1_l3_q2_interp_why",
-          "type": "extended_writing",
-          "badge": "HISTORICAL INTERPRETATIONS",
-          "tariff": "Comparing Interpretations • Why Views Differ (1 Paragraph • 5 mins)",
-          "title": "Comparing Interpretations • Why Views Differ (1 Paragraph • 5 mins)",
-          "topic": "Comparing Interpretations • Why Views Differ (1 Paragraph • 5 mins)",
-          "question": "Suggest one reason why Interpretations 1 and 2 differ about the causes of the naval arms race.",
-          "stimulus": [
-            "Interpretation 1 • Professor Paul Kennedy, The Rise of Anglo-German Antagonism: “The naval race was the single most dangerous element in pre-1914 European diplomacy. For Britain, naval supremacy was not a luxury; it was the foundation of national survival and empire. When Germany began massing battleships directly across the North Sea, it transformed what had been friendly commercial relations into bitter existential suspicion. British leaders concluded that a German battlefleet could only be designed for one purpose: to destroy British naval power and dominate Europe.”",
-            "Interpretation 2 • Professor Christopher Clark, The Sleepwalkers: “Historians have greatly exaggerated the fatal impact of the naval race. By 1912, the battleship race was effectively over: Germany had abandoned the contest to concentrate resources on its land army, while Britain retained an insurmountable dreadnought lead. What ultimately triggered the catastrophe was not steel battleships in the North Sea, but unstable ethnic nationalism, crumbling imperial frontiers, and fatal alliance commitments in the volatile Balkan peninsula.”"
           ],
           "hints": [
-            "Reason: Identify that the two historians examine different geographical arenas, time horizons, and archival sources.",
-            "Paul Kennedy: Explain that Kennedy focuses specifically on long-term Anglo-German bilateral antagonism, British Admiralty records, and Tirpitz’s 1898–1909 Naval Laws explaining why Britain aligned against Germany.",
-            "Christopher Clark: Explain that Clark focuses on the multi-polar continental crisis of 1912–1914 across Vienna, Belgrade, and St Petersburg, showing how land armies and Balkan flashpoints actually sparked war in July 1914."
+            "Paragraph 1 (Agree): Explain how Germany’s 1898 and 1900 Naval Laws and Tirpitz’s Risk Theory triggered British fears.",
+            "Paragraph 2 (Disagree): Challenge the claim using HMS Dreadnought (1906), Britain’s 1909 “We want eight” panic, and the 1912 Haldane Mission.",
+            "Final Verdict: Avoid 50/50 — judge which side drove the escalation more decisively."
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Sentence 1 (Identify Reason)",
-                "prompt": "State that the historians focus on different geographical theatres and evidence bases."
+                "col": "PEEL Paragraph 1 (Agree): Tirpitz’s Naval Laws & Risk Theory",
+                "prompt": "Explain how Germany’s 1898 and 1900 Naval Laws built a High Seas Fleet across the North Sea, threatening Britain’s Two-Power Standard and sea food imports."
               },
               {
-                "col": "Sentence 2 (Kennedy’s Focus)",
-                "prompt": "Explain Kennedy’s focus on British and German Admiralty planning and why Britain feared North Sea encirclement."
+                "col": "PEEL Paragraph 2 (Disagree): HMS Dreadnought & 1909 Panic",
+                "prompt": "Explain how Britain’s Sir John Fisher restarted the battleship race in 1906 with HMS Dreadnought, followed by press panic (“We want eight!”) and failed 1912 talks."
               },
               {
-                "col": "Sentences 3–4 (Clark’s Focus)",
-                "prompt": "Contrast with Clark’s multi-polar focus on Eastern European diplomacy, land armies, and the 1912–1914 Balkan crises."
+                "col": "Final Verdict (2–3 Sentences)",
+                "prompt": "Give a firm judgement weighing German Naval Laws against British escalation and say how far you agree."
               }
             ],
             "sentence_starters": [
-              "One reason the interpretations differ is...",
-              "Interpretation 1 focuses on...",
-              "In contrast, Interpretation 2 focuses on..."
-            ],
-            "word_bank": [
-              "Admiralty archives",
-              "Tirpitz’s Naval Laws",
-              "British naval anxiety",
-              "multi-polar diplomacy",
-              "continental land armies",
-              "Balkan Wars (1912–1913)",
-              "1912 Haldane Mission"
+              "On the one hand, I agree that...",
+              "For example, ...",
+              "On the other hand, Britain also escalated tension because...",
+              "Overall, I mostly [agree / disagree] because..."
             ],
             "connective_bank": [
-              "Interpretation 1 argues...",
+              "On the one hand...",
               "For example...",
-              "In contrast...",
-              "Whereas...",
-              "Therefore..."
+              "On the other hand...",
+              "However...",
+              "Overall, I mostly..."
+            ],
+            "word_bank": [
+              "Two-Power Standard",
+              "Admiral von Tirpitz",
+              "Risk Theory",
+              "HMS Dreadnought (1906)",
+              "Sir John Fisher",
+              "1912 Haldane Mission"
             ]
           },
-          "model_answer": "One clear reason why Interpretations 1 and 2 differ is that the two historians focus on different places, time periods, and historical evidence. Paul Kennedy concentrates on long-term British and German naval rivalry using British Admiralty and German fleet records, such as Admiral Tirpitz’s 1898 and 1900 Naval Laws and Britain’s 1906 HMS Dreadnought. Because Britain imported over sixty percent of its food by sea, those records highlight intense British fear across the North Sea.\n\nIn contrast, Christopher Clark looks across all European capitals between 1912 and 1914. Using diplomatic records and figures showing Britain’s 29-to-17 dreadnought lead as Germany shifted spending back to its land army in 1913, Clark concludes that Balkan rivalries mattered far more than battleships.",
-          "model": "One clear reason why Interpretations 1 and 2 differ is that the two historians focus on different places, time periods, and historical evidence. Paul Kennedy concentrates on long-term British and German naval rivalry using British Admiralty and German fleet records, such as Admiral Tirpitz’s 1898 and 1900 Naval Laws and Britain’s 1906 HMS Dreadnought. Because Britain imported over sixty percent of its food by sea, those records highlight intense British fear across the North Sea.\n\nIn contrast, Christopher Clark looks across all European capitals between 1912 and 1914. Using diplomatic records and figures showing Britain’s 29-to-17 dreadnought lead as Germany shifted spending back to its land army in 1913, Clark concludes that Balkan rivalries mattered far more than battleships.",
+          "model_answer": "On the one hand, Germany’s Naval Laws of 1898 and 1900 were a major trigger of the arms race. Because island Britain imported over sixty percent of its food by sea, Parliament upheld the 1889 Two-Power Standard for survival. When Admiral von Tirpitz steered the Naval Laws through Berlin’s parliament to apply his Risk Theory across the North Sea, Britain viewed Germany’s growing High Seas Fleet as a direct threat to British trade routes rather than defensive colonial protection.\n\nOn the other hand, British decisions and public panic also accelerated the battleship contest. In February 1906, First Sea Lord Sir John Fisher launched HMS Dreadnought at Portsmouth—an all-big-gun steam-turbine warship that wiped out Britain’s lead in older battleships overnight and let Germany start near zero. Newspaper alarms in 1909 sparked crowds chanting “We want eight and we won’t wait!”, forcing ministers to double building before Lord Haldane’s 1912 Berlin talks collapsed over Berlin’s demand for British neutrality.\n\nOverall, I largely agree that Germany’s Naval Laws were the primary driver. Although HMS Dreadnought and the 1909 panic magnified the race, it was Tirpitz’s decision to build a battlefleet across Britain’s home waters—and Germany’s refusal to pause construction at the 1912 Haldane Mission—that locked London and Berlin into hostile naval rivalry.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "One reason Interpretations 1 and 2 differ is that the two historians studied different countries and time periods. Kennedy looked closely at Britain and Germany building ships in the North Sea, whereas Clark looked more at what was happening in Eastern Europe and the Balkans just before 1914.",
-              "verdict": "Identifies a sensible reason why they differ—different regions and timeframes—but needs specific evidence from the lesson such as Tirpitz’s Naval Laws or the 1912–1913 shift to land armies."
+              "text": "On the one hand, I agree because Germany passed laws to build a big navy under Admiral Tirpitz, which scared Britain because Britain needed ships to bring food.\n\nOn the other hand, Britain built HMS Dreadnought in 1906 and people panicked in 1909 asking for eight new ships.\n\nOverall, I think Germany was mostly to blame because it started building warships first.",
+              "verdict": "Gives both sides and a simple verdict, but needs exact dates (1898, 1900), Two-Power Standard, Risk Theory, Sir John Fisher, and the 1912 Haldane Mission."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One reason Interpretations 1 and 2 differ is that the historians focus on different places and evidence. Paul Kennedy examines British and German naval records, such as Admiral Tirpitz’s Naval Laws and HMS Dreadnought, which show why Britain feared losing sea control. Meanwhile, Christopher Clark studies European politics in 1912–1914 after Germany had slowed ship spending, focusing instead on land armies and Balkan alliances.",
-              "verdict": "Clear explanation linking Kennedy and Clark to different evidence bases, though adding specific details from the lesson—like Tirpitz’s Risk Theory and Germany’s 1913 army shift—would reach full marks."
+              "text": "On the one hand, Germany’s 1898 and 1900 Naval Laws provoked intense naval suspicion. Admiral von Tirpitz used his Risk Theory to build a High Seas Fleet across the North Sea, threatening Britain’s Two-Power Standard and island sea trade that carried sixty percent of Britain’s food.\n\nOn the other hand, British decisions also accelerated the arms race. In 1906, Sir John Fisher launched HMS Dreadnought at Portsmouth, making older battleships outdated overnight and restarting construction from zero. In 1909, press panic made crowds chant “We want eight!” and forced ministers to fund eight warships.\n\nOverall, I largely agree that German Naval Laws were mainly to blame because Tirpitz targeted Britain’s home waters and refused to slow building at the 1912 Haldane Mission.",
+              "verdict": "Well-balanced Year 9 argument with accurate dates and key concepts. Weaving in the 1912 Haldane Mission details and judging how both sides interacted will lift this to Top Model."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One clear reason why Interpretations 1 and 2 differ is that the two historians focus on different places, time periods, and historical evidence. Paul Kennedy concentrates on long-term British and German naval rivalry using British Admiralty and German fleet records, such as Admiral Tirpitz’s 1898 and 1900 Naval Laws and Britain’s 1906 HMS Dreadnought. Because Britain imported over sixty percent of its food by sea, those records highlight intense British fear across the North Sea.\n\nIn contrast, Christopher Clark looks across all European capitals between 1912 and 1914. Using diplomatic records and figures showing Britain’s 29-to-17 dreadnought lead as Germany shifted spending back to its land army in 1913, Clark concludes that Balkan rivalries mattered far more than battleships.",
-              "verdict": "Top Model! Explains how different historical focus and evidence produce different arguments, backed by exact Lesson 3 naval laws, food import facts, and 1913–1914 figures."
+              "text": "On the one hand, Germany’s Naval Laws of 1898 and 1900 were a major trigger of the arms race. Because island Britain imported over sixty percent of its food by sea, Parliament upheld the 1889 Two-Power Standard for survival. When Admiral von Tirpitz steered the Naval Laws through Berlin’s parliament to apply his Risk Theory across the North Sea, Britain viewed Germany’s growing High Seas Fleet as a direct threat to British trade routes rather than defensive colonial protection.\n\nOn the other hand, British decisions and public panic also accelerated the battleship contest. In February 1906, First Sea Lord Sir John Fisher launched HMS Dreadnought at Portsmouth—an all-big-gun steam-turbine warship that wiped out Britain’s lead in older battleships overnight and let Germany start near zero. Newspaper alarms in 1909 sparked crowds chanting “We want eight and we won’t wait!”, forcing ministers to double building before Lord Haldane’s 1912 Berlin talks collapsed over Berlin’s demand for British neutrality.\n\nOverall, I largely agree that Germany’s Naval Laws were the primary driver. Although HMS Dreadnought and the 1909 panic magnified the race, it was Tirpitz’s decision to build a battlefleet across Britain’s home waters—and Germany’s refusal to pause construction at the 1912 Haldane Mission—that locked London and Berlin into hostile naval rivalry.",
+              "verdict": "Top Model! Balances Tirpitz’s Risk Theory and Naval Laws against Fisher’s 1906 Dreadnought reset, 1909 public panic, and the 1912 Haldane Mission to reach a sharp verdict."
             }
           }
         }
@@ -4910,7 +4872,34 @@
       "card_image": "/images/great_war/gw1_l3_b3_hms_neptune_launch_1909.jpg",
       "enquiry": "Why did the Dreadnought battleship race poison relations between Britain and Germany?",
       "enquiry_question": "Why did the Dreadnought battleship race poison relations between Britain and Germany?",
-      "banner_caption": "The First Battle Squadron of Dreadnoughts at Sea (1910): All-big-gun turbine battleships built to defend British maritime trade routes and outpace Admiral von Tirpitz’s High Seas Fleet."
+      "banner_caption": "The First Battle Squadron of Dreadnoughts at Sea (1910): All-big-gun turbine battleships built to defend British maritime trade routes and outpace Admiral von Tirpitz’s High Seas Fleet.",
+      "workbook_recto": {
+        "archetype": "historiography_spectrum",
+        "live_lab": true,
+        "live_room_code": "NAVAL1906",
+        "kicker": "Thinking Lab • Clash of Historians",
+        "title": "Who Drove the Dreadnought Arms Race? (0–10 Judgement Bar)",
+        "cornellBridge": "Compare both historians using Stages [3.1]–[3.5], score each clue (0–10), then plot [T], [M] & your verdict [X].",
+        "interp1": {
+          "label": "German Provocation View [T]",
+          "author": "Historian Paul Kennedy (1980)",
+          "extract": "Admiral von Tirpitz’s Naval Laws of 1898 and 1900 deliberately built a North Sea battlefleet aimed straight at Britain’s maritime lifeline. Because island Britain imported over sixty percent of its food by sea, London had no choice but to answer Germany’s direct naval challenge."
+        },
+        "interp2": {
+          "label": "Shared Security-Dilemma View [M]",
+          "author": "Historian Christopher Clark (2012)",
+          "extract": "The naval race was fuelled from both sides. Britain’s launch of HMS Dreadnought in 1906 wiped out old numerical leads overnight, while the 1909 press panic (‘We want eight!’) pressured politicians into heavy warship building even before the failed 1912 Haldane Mission."
+        },
+        "evidenceSort": [
+          "Britain’s 1889 Two-Power Standard & food imports",
+          "Tirpitz’s 1898–1900 Naval Laws & Risk Theory",
+          "Fisher’s 1906 launch of HMS Dreadnought at Portsmouth",
+          "1909 “We want eight” panic & failed 1912 Haldane Mission"
+        ],
+        "spectrumPrompt": "Plot [T] (Kennedy), [M] (Clark), and your own judgement [X] on the 0–10 bar:",
+        "leftPole": "0 = German Naval Laws Mainly to Blame",
+        "rightPole": "10 = Shared British & German Escalation"
+      }
     },
     {
       "id": "lesson_4",
@@ -5707,150 +5696,74 @@
       },
       "tasks": [
         {
+          "id": "gw1_l4_explain_powder_keg",
           "type": "extended_writing",
-          "topic": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
-          "question": "Write a narrative account analysing how crises in the Balkans between 1908 and 1913 increased European tension.",
+          "topic": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "question": "Explain why rival alliance systems and crises in the Balkans (1908–1913) made a major European war more likely before 1914.",
           "stimulus": [
-            "The Bosnian Annexation Crisis (1908)",
-            "The Balkan Wars (1912–1913)"
+            "The Triple Alliance (1882) and Triple Entente (1907)",
+            "The 1908 Bosnian Crisis and the 1912–1913 Balkan Wars"
           ],
           "hints": [
-            "Step 1 (Beginning): Start with the opening event or trigger that began the sequence.",
-            "Step 2 (Turning Point): Connect to the middle development using causal links (\"This led directly to...\").",
-            "Step 3 (Outcome): Finish with the final outcome, showing how one event caused the next."
-          ],
-          "scaffolding": {
-            "structure_strip": [
-              {
-                "col": "Step 1 (Beginning — 1908): Bosnian Crisis",
-                "prompt": "Describe Austria-Hungary’s annexation of Bosnia in 1908 and how Germany’s threat forced Russia and Serbia to back down in humiliation."
-              },
-              {
-                "col": "Step 2 (Turning Point — 1912–1913): The Balkan Wars",
-                "prompt": "Explain how the Balkan League drove back the Ottoman Empire, doubling Serbia’s size and alarming Austria-Hungary."
-              },
-              {
-                "col": "Step 3 (Outcome — By 1913): The Primed Powder Keg",
-                "prompt": "Show why Vienna grew determined to crush Serbia while Tsar Nicholas II vowed Russia would never back down again."
-              }
-            ],
-            "sentence_starters": [
-              "First, ...",
-              "This led to...",
-              "As a result, ..."
-            ],
-            "connective_bank": [
-              "First, ...",
-              "Following this...",
-              "This led directly to...",
-              "As a result...",
-              "Finally..."
-            ],
-            "word_bank": [
-              "Balkan Powder Keg",
-              "Bosnia-Herzegovina",
-              "Pan-Slavism",
-              "Tsar Nicholas II",
-              "Franz Joseph",
-              "Greater Serbia",
-              "Balkan Wars",
-              "pre-emptive war"
-            ]
-          },
-          "model_answer": "First, tension surged in October 1908 when Austria-Hungary suddenly annexed Bosnia and Herzegovina. This outraged Serbia, which wanted to unite South Slavs under Pan-Slavism, and drew protests from Russia. However, Germany backed Vienna with a blunt military warning, forcing a weakened Russia to retreat in disgrace and vow never to yield to Austro-German threats again.\n\nFollowing this, the Balkan Wars of 1912 and 1913 pushed the crumbling Ottoman Empire almost completely out of Europe. Emerging victorious, Serbia doubled its land and army strength, inspiring Slavic peoples living inside multi-ethnic Austria-Hungary to demand independence.\n\nAs a result, by 1913 the Balkans had become Europe’s “powder keg”. Fearing their empire would break apart, hawkish generals in Vienna grew determined to crush Serbia in a pre-emptive strike, meaning the next spark would drag Russia and rival alliances into war.",
-          "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
-          "title": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "First, in 1908 Austria-Hungary took over Bosnia and Herzegovina. This made Serbia and Russia very angry, but Germany supported Austria so Russia had to back down.\n\nNext, in 1912 and 1913, wars in the Balkans pushed the Turkish Ottoman Empire out of Europe and made Serbia much bigger.\n\nAs a result, Austria worried Serbia was getting too strong, while Russia promised to defend Serbia next time.",
-              "verdict": "Follows the 1908–1913 story in three clear steps, but needs specific details such as Pan-Slavism, Germany’s military warning, and Austria’s plan for a pre-emptive strike."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "First, tension jumped in October 1908 when Austria-Hungary annexed Bosnia and Herzegovina without international agreement. This angered Serbia, which backed Pan-Slavism to unite South Slavs, and pushed Russia to protest. When Germany threatened military backing for Austria, a still-weakened Russia had to back down in disgrace.\n\nFollowing this, the Balkan Wars of 1912 and 1913 pushed the crumbling Ottoman Empire almost completely out of Europe. Serbia fought successfully and doubled both its land and army strength.\n\nAs a result, Slavs inside Austria-Hungary were inspired by Serbia’s success, making Austrian leaders fear their empire would break up and raising tension across Europe.",
-              "verdict": "Strong chronological flow with accurate 1908 and 1912–1913 facts. Explaining Russia’s vow never to yield again and Austrian generals wanting a pre-emptive strike will push this to Top Model."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "First, tension surged in October 1908 when Austria-Hungary suddenly annexed Bosnia and Herzegovina. This outraged Serbia, which wanted to unite South Slavs under Pan-Slavism, and drew protests from Russia. However, Germany backed Vienna with a blunt military warning, forcing a weakened Russia to retreat in disgrace and vow never to yield to Austro-German threats again.\n\nFollowing this, the Balkan Wars of 1912 and 1913 pushed the crumbling Ottoman Empire almost completely out of Europe. Emerging victorious, Serbia doubled its land and army strength, inspiring Slavic peoples living inside multi-ethnic Austria-Hungary to demand independence.\n\nAs a result, by 1913 the Balkans had become Europe’s “powder keg”. Fearing their empire would break apart, hawkish generals in Vienna grew determined to crush Serbia in a pre-emptive strike, meaning the next spark would drag Russia and rival alliances into war.",
-              "verdict": "Top Model! Three tightly linked chronological paragraphs tracing 1908 to 1913 with exact details and clear cause-and-effect links."
-            }
-          }
-        },
-        {
-          "type": "extended_writing",
-          "topic": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)",
-          "question": "Explain the importance of the alliance systems for relations between European great powers before 1914.",
-          "stimulus": [
-            "The Triple Alliance (1882)",
-            "The Triple Entente (1907)"
-          ],
-          "hints": [
-            "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
-            "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
-            "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
-            "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
+            "Point (P): Open Paragraph 1 with how the two alliance blocs divided Europe, and Paragraph 2 with how Balkan crises lit the fuse.",
+            "Evidence (E): Include exact treaties, dates, and states (Triple Alliance, Triple Entente, Bosnia-Herzegovina 1908, Serbia 1912–13).",
+            "Explain (E): Show HOW mutual pledges and Russian/Austrian rivalry turned local disputes into a continental tripwire.",
+            "Link (L): Link each paragraph directly back to why a major European war grew more likely."
           ],
           "scaffolding": {
             "structure_strip": [
               {
                 "col": "PEEL Paragraph 1: Dividing Europe into Two Armed Camps",
-                "prompt": "Explain how the Triple Alliance (1882) and Triple Entente (1907) fuelled German fears of encirclement and drove rival arms spending."
+                "prompt": "Explain how the Triple Alliance (Germany, Austria-Hungary, Italy) and Triple Entente (France, Russia, Britain) created German fears of encirclement and binding military pledges."
               },
               {
-                "col": "PEEL Paragraph 2: Chain-Reaction Tripwire",
-                "prompt": "Explain how mutual defence promises meant a local Balkan quarrel between Austria-Hungary and Serbia could pull Russia, Germany, France, and Britain into war."
+                "col": "PEEL Paragraph 2: The Balkan Powder Keg (1908–1913)",
+                "prompt": "Explain how Austria-Hungary’s 1908 seizure of Bosnia humiliated Russia, and how Serbia’s doubled territory in the 1912–1913 Balkan Wars drove Vienna to plan a pre-emptive war."
               }
             ],
             "sentence_starters": [
-              "One reason this was important was...",
+              "One key reason was...",
               "For example, ...",
-              "As a result, ...",
-              "Another reason it mattered was..."
+              "This made a wider war more likely because...",
+              "Another crucial factor was..."
             ],
             "connective_bank": [
               "One key reason...",
               "For example...",
               "This meant that...",
               "Furthermore...",
-              "Therefore..."
+              "Consequently..."
             ],
             "word_bank": [
-              "Dual Alliance",
               "Triple Alliance",
-              "Franco-Russian Alliance",
-              "Entente Cordiale",
               "Triple Entente",
-              "Bosnian Crisis (1908)",
-              "Encirclement",
-              "Domino Effect"
+              "Balkan Powder Keg",
+              "Bosnia-Herzegovina",
+              "Pan-Slavism",
+              "Balkan Wars"
             ]
           },
-          "model_answer": "One reason why the alliance systems were important for relations between great powers before 1914 was that they divided Europe into two suspicious armed camps. After Germany, Austria-Hungary, and Italy formed the 1882 Triple Alliance, France and Russia signed their 1894 military alliance, and Britain ended Splendid Isolation to complete the 1907 Triple Entente. Dreading encirclement on two fronts, German generals drafted the Schlieffen Plan to defeat France rapidly through Belgium. Therefore, alliances poisoned relations between great powers before 1914 by replacing trust with fear.\n\nAnother vital reason was that alliances turned local Balkan disputes into continent-wide crises. Under their 1894 convention, France and Russia pledged immediate mobilisation if Triple Alliance forces moved, and in 1908 Germany’s backing for Austria forced Russia into humiliating retreat. Consequently, alliance promises shaped relations between great powers before 1914 by making any small crisis risk general war.",
-          "tariff": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)",
-          "title": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs • 10 mins)",
+          "model_answer": "One key reason why rival alliances made European war more likely was that they split Europe into two suspicious camps. Germany’s 1879 Dual Alliance with Austria-Hungary became the 1882 Triple Alliance with Italy, while France signed the 1894 Franco-Russian Alliance. Once Britain joined the 1907 Triple Entente, Berlin feared two-front encirclement. Therefore, mutual pledges turned any local quarrel into a continental danger.\n\nAnother factor was the Balkan Powder Keg between 1908 and 1913. When Austria-Hungary annexed Bosnia-Herzegovina in October 1908, German threats forced humiliated Russia to back down and vow never to yield again. Then Serbia doubled its land in the 1912–1913 Balkan Wars and fired Pan-Slavism. As a result, Viennese generals pushed for war on Belgrade, knowing alliances would drag great powers in.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "One reason the alliances were important was that they split Europe into two rival groups. Germany, Austria-Hungary, and Italy were on one side, while Britain, France, and Russia joined together on the other side, which made countries trust each other less.\n\nAnother reason was that countries promised to defend their friends. If two countries argued, their allies would also get dragged into the fight.",
-              "verdict": "Explains the basic division into two sides and mutual defence promises, but needs exact dates, alliance names, and clear closing links to great power relations."
+              "text": "One reason war became more likely was because Europe split into two teams: the Triple Alliance and the Triple Entente. If two countries fought, their friends had promised to help them.\n\nAnother reason was trouble in the Balkans. Austria took Bosnia in 1908, which made Serbia and Russia very angry and ready to fight next time.",
+              "verdict": "Correctly links the two alliance blocs and Bosnia 1908 to rising tension, but needs exact dates (1882, 1907, 1912–13), Pan-Slavism, and explanation of how Berlin’s backing forced Russia into humiliation."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One reason the alliance systems mattered was that they split Europe into two suspicious armed camps. Germany, Austria-Hungary, and Italy formed the Triple Alliance in 1882, which pushed France and Russia to sign their 1894 alliance, before Britain joined them in the 1907 Triple Entente. This made Germany fear fighting on two fronts.\n\nAnother reason was that alliances turned local arguments into dangerous tests of loyalty. For example, in the 1908 Bosnian Crisis, Germany stood behind Austria-Hungary to force Russia to back down, while France and Russia promised automatic mobilisation if the Triple Alliance moved.",
-              "verdict": "Good Year 8 facts naming the 1882 Triple Alliance, 1907 Triple Entente, and 1908 Bosnian Crisis. Adding a closing \"Therefore...\" or \"As a result...\" sentence to both paragraphs will tie your points directly to the question."
+              "text": "One reason was that the Triple Alliance (1882) and Triple Entente (1907) divided Europe into rival armed blocs. Germany feared encirclement between France and Russia, while mutual defence promises meant a small dispute could pull great powers into war.\n\nAnother reason was the Balkan Powder Keg between 1908 and 1913. Austria-Hungary’s 1908 annexation of Bosnia-Herzegovina humiliated Serbia and Russia. When Serbia doubled in size during the 1912–1913 Balkan Wars and encouraged Pan-Slavism inside Austrian borders, Vienna’s generals grew determined to crush Serbia in a pre-emptive war.",
+              "verdict": "Strong Year 9 answer covering both the alliance camps and 1908–13 Balkan crises. Explaining how Tsar Nicholas II’s vow after 1908 connected directly to mutual alliance tripwires will achieve Top Model."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One reason why the alliance systems were important for relations between great powers before 1914 was that they divided Europe into two suspicious armed camps. After Germany, Austria-Hungary, and Italy formed the 1882 Triple Alliance, France and Russia signed their 1894 military alliance, and Britain ended Splendid Isolation to complete the 1907 Triple Entente. Dreading encirclement on two fronts, German generals drafted the Schlieffen Plan to defeat France rapidly through Belgium. Therefore, alliances poisoned relations between great powers before 1914 by replacing trust with fear.\n\nAnother vital reason was that alliances turned local Balkan disputes into continent-wide crises. Under their 1894 convention, France and Russia pledged immediate mobilisation if Triple Alliance forces moved, and in 1908 Germany’s backing for Austria forced Russia into humiliating retreat. Consequently, alliance promises shaped relations between great powers before 1914 by making any small crisis risk general war.",
-              "verdict": "Top Model! Two crisp PEEL paragraphs with exact 1882–1908 evidence, clear Year 8 explanation, and explicit closing links back to great power relations."
+              "text": "One key reason why rival alliances made European war more likely was that they split Europe into two suspicious camps. Germany’s 1879 Dual Alliance with Austria-Hungary became the 1882 Triple Alliance with Italy, while France signed the 1894 Franco-Russian Alliance. Once Britain joined the 1907 Triple Entente, Berlin feared two-front encirclement. Therefore, mutual pledges turned any local quarrel into a continental danger.\n\nAnother factor was the Balkan Powder Keg between 1908 and 1913. When Austria-Hungary annexed Bosnia-Herzegovina in October 1908, German threats forced humiliated Russia to back down and vow never to yield again. Then Serbia doubled its land in the 1912–1913 Balkan Wars and fired Pan-Slavism. As a result, Viennese generals pushed for war on Belgrade, knowing alliances would drag great powers in.",
+              "verdict": "Top Model! Seamlessly connects European encirclement fears, mutual treaty pledges, the 1908 Bosnian humiliation, Pan-Slavism, and the 1912–13 Balkan Wars."
             }
           }
         }
@@ -6600,7 +6513,39 @@
       "card_image": "/images/great_war/gw1_l4_b3_bosnian_crisis_1908_petit_journal.jpg",
       "enquiry": "Did rival European alliances protect peace or make a wider war more likely?",
       "enquiry_question": "Did rival European alliances protect peace or make a wider war more likely?",
-      "banner_caption": "The Congress of Berlin, 13 July 1878 (Anton von Werner, 1881): Chancellor Otto von Bismarck brokering Balkan borders among Europe’s Great Powers as Ottoman rule in south-eastern Europe weakened."
+      "banner_caption": "The Congress of Berlin, 13 July 1878 (Anton von Werner, 1881): Chancellor Otto von Bismarck brokering Balkan borders among Europe’s Great Powers as Ottoman rule in south-eastern Europe weakened.",
+      "workbook_recto": {
+        "archetype": "map_and_source",
+        "live_lab": false,
+        "kicker": "Thinking Lab • GIS Atlas & Primary Evidence",
+        "title": "Rival Alliance Blocs & The Balkan Powder Keg (1879–1913)",
+        "cornellBridge": "Cross-check your Cornell notes [4.1]–[4.5] against the GIS Alliance Atlas and the 1879 Dual Alliance clause.",
+        "mapTask": {
+          "prompt": "Study the GIS Alliance & Balkans Atlas and record key proof inside the 3 flashpoint boxes:",
+          "map_svg_url": "/images/great_war/maps/gw1_map_l4_alliances_balkan_powder_keg_1914.svg",
+          "map_alt": "GIS Map of Rival European Alliance Blocs and the Balkan Powder Keg (1879–1914)",
+          "boxes": [
+            {
+              "leg": "1. Triple Alliance (1879–82)",
+              "placeholder": "Members & why Berlin backed Vienna:"
+            },
+            {
+              "leg": "2. Triple Entente (1894–1907)",
+              "placeholder": "How France & Russia encircled Germany:"
+            },
+            {
+              "leg": "3. Balkan Powder Keg (1908–13)",
+              "placeholder": "Bosnia 1908 & Serbia’s 1912–13 gains:"
+            }
+          ]
+        },
+        "sourceTask": {
+          "badge": "Primary Treaty Record • 1879",
+          "attribution": "Article I of the Austro-German Dual Alliance (7 October 1879)",
+          "highlightPrompt": "Underline two phrases locking Germany & Austria-Hungary into war if Russia attacked",
+          "extract": "“Should, contrary to their hope, and against the sincere wish of the two High Contracting Parties, one of the two Empires be attacked by Russia, the High Contracting Parties are bound to come to the assistance one of the other with the whole war strength of their Empires.”"
+        }
+      }
     },
     {
       "id": "lesson_5",
@@ -7299,13 +7244,10 @@
               "Overall, I mostly..."
             ],
             "word_bank": [
-              "Alliance Rivalries",
               "Triple Alliance",
               "Triple Entente",
-              "Bosnian Crisis (1908)",
               "Franz Ferdinand",
               "Blank Cheque",
-              "Sarajevo",
               "Schlieffen Plan",
               "Neutrality of Belgium"
             ]
@@ -7332,7 +7274,8 @@
               "text": "On the one hand, alliance rivalries played a huge part in turning a local Balkan murder into a European war. On 5 July 1914, Kaiser Wilhelm II gave Austria-Hungary the unconditional “blank cheque”, promising full German backing even against Russia. Once Austria declared war on 28 July, Tsar Nicholas II ordered general Russian mobilisation by railway timetables to honour Serbia’s defence, locking rival alliance blocs into confrontation.\n\nOn the other hand, alliances had kept peace for years until reckless choices and rigid war plans triggered fighting in 1914. After Bosnian Serb Gavrilo Princip assassinated Archduke Franz Ferdinand in Sarajevo on 28 June 1914, Vienna sent a deliberately unacceptable ten-point ultimatum on 23 July and rejected compromise even when Serbia accepted nine points. Above all, Germany activated the Schlieffen Plan on 4 August 1914, invading neutral Belgium despite the 1839 Treaty of London and forcing Britain to declare war.\n\nOverall, I mostly disagree that alliance rivalries alone were the main cause. While alliances built the dangerous chain reaction, it was Austro-German brinkmanship in July 1914 and the Schlieffen Plan’s invasion of Belgium that actually forced all five great powers into world war.",
               "verdict": "Top Model! Balances the Blank Cheque and Russian mobilisation against Sarajevo, the July ultimatum, and the Schlieffen Plan, finishing with a clear weighed judgement."
             }
-          }
+          },
+          "id": "gw1_l5_evaluative_essay"
         }
       ],
       "quiz": [
@@ -8078,7 +8021,22 @@
       "banner_position": "center 40%",
       "enquiry": "Why did one assassination in Sarajevo trigger a world war within five weeks?",
       "enquiry_question": "Why did one assassination in Sarajevo trigger a world war within five weeks?",
-      "banner_caption": "Sarajevo, 28 June 1914: Austro-Hungarian gendarmes arresting a suspect in the street minutes after nineteen-year-old Bosnian-Serb nationalist Gavrilo Princip shot Archduke Franz Ferdinand and Duchess Sophie."
+      "banner_caption": "Sarajevo, 28 June 1914: Austro-Hungarian gendarmes arresting a suspect in the street minutes after nineteen-year-old Bosnian-Serb nationalist Gavrilo Princip shot Archduke Franz Ferdinand and Duchess Sophie.",
+      "workbook_recto": {
+        "archetype": "weighing_pyramid",
+        "live_lab": false,
+        "kicker": "Thinking Lab • Priority Pyramid",
+        "title": "3-Tier Priority Pyramid: Why Did War Break Out in August 1914?",
+        "cornellBridge": "Rank the six drivers below into your 3-tier pyramid (#1 Peak Cause down to #4–6 Base) before writing your judgement essay on p. 23.",
+        "cards": [
+          "[1] 1871 Alsace-Lorraine & French Revanche",
+          "[2] Weltpolitik & Moroccan Crises (1905–11)",
+          "[3] Dreadnought Naval Arms Race (1898–1912)",
+          "[4] Rigid Alliance Blocs & Encirclement",
+          "[5] Sarajevo Shooting & 5 July Blank Cheque",
+          "[6] Railway Mobilisation & Schlieffen Plan"
+        ]
+      }
     },
     {
       "id": "lesson_6",

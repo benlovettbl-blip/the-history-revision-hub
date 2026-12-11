@@ -1,15 +1,13 @@
 /**
- * Unified Curriculum Document Sync Script
+ * Unified Curriculum Document Sync Script (Dec 2026 Museum-Editorial Edition)
  *
  * Single Source of Truth (SSOT): public/curriculum_meta.json
  *
- * This script automates the complete curriculum synchronization pipeline:
- * 1. Derives and syncs scripts/curriculum_map.json from curriculum_meta.json.
- * 2. Dynamically generates public/curriculum_overview_tabular.html with exact colspans matching unit terms.
- * 3. Exports public/pdfs/curriculum_overview_tabular.pdf (A4 Landscape) via Puppeteer.
- * 4. Executes generate_scheme_of_work.cjs to compile whole-school SOW HTML and export all 6 SOW PDFs.
- * 5. Rebuilds the curriculum database (build_database.cjs) and pupil tracker (generate_tracker_v2.mjs).
- * 6. Validates asset paths and image integrity.
+ * Outputs:
+ *   1. scripts/curriculum_map.json
+ *   2. public/curriculum_overview_tabular.html -> public/pdfs/curriculum_overview_tabular.pdf (A4 Landscape)
+ *   3. Executes scripts/generate_scheme_of_work.cjs (Overview + Year 7-11 SOWs)
+ *   4. Optional (--full-sync): rebuilds database.json, pupil tracker, and runs asset checks
  */
 
 const fs = require('fs');
@@ -17,157 +15,119 @@ const path = require('path');
 const { execSync } = require('child_process');
 const puppeteer = require('puppeteer');
 const { PATHS } = require('./config.cjs');
+const {
+  startLocalStaticServer,
+  getChromeExecutablePath,
+  getDefaultSchoolName,
+  escapeHtml,
+  getDepartmentThemeCss,
+  renderSchoolCustomizerScript,
+  renderHtmlToVerifiedPdf,
+} = require('./components/department_doc_theme.cjs');
 
+const ROOT_DIR = path.resolve(__dirname, '..');
 const publicDir = PATHS.PUBLIC;
 const pdfsDir = PATHS.PDFS;
 const metaPath = path.join(publicDir, 'curriculum_meta.json');
 const curriculumMapPath = path.join(__dirname, 'curriculum_map.json');
 const tabularHtmlPath = path.join(publicDir, 'curriculum_overview_tabular.html');
 const tabularPdfPath = path.join(pdfsDir, 'curriculum_overview_tabular.pdf');
+const SCREENSHOT_DIR = path.join(ROOT_DIR, 'temp_qa_screenshots', 'tabular');
 
-console.log('====================================================');
-console.log('🚀 UNIFIED CURRICULUM DOCUMENT SYNC PIPELINE');
-console.log('====================================================\n');
+const FULL_SYNC = process.argv.includes('--full-sync');
 
-// 1. Validate and load curriculum_meta.json
+fs.mkdirSync(pdfsDir, { recursive: true });
+
 if (!fs.existsSync(metaPath)) {
-  console.error('❌ Error: Master metadata not found at:', metaPath);
+  console.error('Error: Master metadata not found at:', metaPath);
   process.exit(1);
 }
 
-console.log('📖 Step 1: Reading Master Curriculum Metadata...');
+console.log('Reading Master Curriculum Metadata...');
 const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8'));
 
-// 2. Synchronize scripts/curriculum_map.json
-console.log('🔄 Step 2: Synchronizing scripts/curriculum_map.json...');
+// Synchronize scripts/curriculum_map.json
 const derivedMap = { KS3: {}, KS4: {} };
-
 for (const yg of meta.yearGroups) {
+  if (yg.ks.includes('Key Stage 2')) continue;
   const isKS4 = yg.ks.includes('4');
   const stageKey = isKS4 ? 'KS4' : 'KS3';
-  // Exclude internal draft/revision tokens (starting with _)
   const unitList = yg.units.filter((u) => !u.uid.startsWith('_')).map((u) => u.uid);
   derivedMap[stageKey][yg.year] = unitList;
 }
-
 fs.writeFileSync(curriculumMapPath, JSON.stringify(derivedMap, null, 2) + '\n');
-console.log('   ✅ scripts/curriculum_map.json synchronized successfully.');
+console.log('  [OK] scripts/curriculum_map.json synchronized.');
 
-// 3. Dynamically Compile public/curriculum_overview_tabular.html
-console.log('📝 Step 3: Compiling public/curriculum_overview_tabular.html...');
+function cleanKs3AssessmentText(text, isKs4) {
+  if (isKs4 || !text) return text;
+  return String(text)
+    .replace(/\b\d+\s*-?\s*mark(?:s)?\s+(?:extended\s+)?(?:interpretations\s+)?essay\b/gi, 'extended analytical essay')
+    .replace(/\[\s*\d+\s*marks?\s*\]/gi, '')
+    .replace(/\(\s*\d+\s*-?\s*mark(?:s)?\s+(?:essay|interpretations\s+essay)\s*\)/gi, '(extended analytical essay)')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
 
-function generateTabularHTML(curriculumMeta) {
+function getYearTableClass(yg) {
+  const name = (yg.year || '').toLowerCase();
+  if (name.includes('key stage 2')) return 'year-ks2-table';
+  if (name.includes('7')) return 'year-7-table';
+  if (name.includes('8')) return 'year-8-table';
+  if (name.includes('9')) return 'year-9-table';
+  if (name.includes('10')) return 'year-10-table';
+  return 'year-11-table';
+}
+
+function generateTabularHTML(curriculumMeta, defaultSchool) {
+  const totalPages = curriculumMeta.yearGroups.length + 1;
   const css = `
-    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Outfit:wght@400;500;600;700&display=swap');
+    ${getDepartmentThemeCss({ pageSize: 'A4 landscape', margin: '0mm' })}
 
-    * { box-sizing: border-box; }
-    
-    @page {
-      size: A4 landscape;
-      margin: 8mm;
-    }
-
-    body {
-      font-family: 'Outfit', sans-serif;
-      font-size: 8.2pt;
-      line-height: 1.34;
-      color: #1e293b;
-      margin: 0;
-      padding: 0;
-      background: #fff;
-    }
-
-    .cover-page {
-      height: 194mm;
+    .tab-cover {
+      width: 297mm;
+      height: 210mm;
+      max-height: 210mm;
+      background: #faf8f5;
+      border: 1.5px solid #0f2440;
+      padding: 6mm;
       display: flex;
       flex-direction: column;
-      justify-content: center;
-      align-items: center;
+    }
+    .tab-cover-inner {
+      flex: 1;
+      border: 1px solid #c89b3c;
+      background: #ffffff;
+      padding: 10mm 16mm 8mm 16mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .tab-cover-center {
       text-align: center;
-      background: linear-gradient(135deg, #f8fafc 0%, #edf2f7 100%);
-      border: 8px solid #facc15;
-      padding: 40px;
-      box-sizing: border-box;
+      padding: 4mm 0;
     }
-    .cover-badge {
-      display: inline-block;
-      background: #1b365d;
-      color: #facc15;
-      font-weight: 700;
-      font-size: 11pt;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      padding: 6px 18px;
-      border-radius: 4px;
-      margin-bottom: 24px;
-    }
-    .cover-title {
+    .tab-cover-title {
       font-family: 'Playfair Display', Georgia, serif;
-      font-size: 42pt;
-      font-weight: 700;
-      color: #1b365d;
-      line-height: 1.15;
-      margin-bottom: 16px;
+      font-size: 36pt;
+      font-weight: 800;
+      color: #0f2440;
+      line-height: 1.12;
+      margin: 12px 0 8px 0;
     }
-    .cover-subtitle {
-      font-size: 20pt;
+    .tab-cover-sub {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 14pt;
       color: #b45309;
-      font-family: 'Outfit', sans-serif;
-      font-weight: 500;
-      text-transform: uppercase;
-      letter-spacing: 4px;
-      margin-bottom: 30px;
-    }
-    .cover-divider {
-      width: 120px;
-      height: 4px;
-      background: #facc15;
-      margin: 0 auto 30px auto;
-    }
-    .cover-info {
-      font-size: 13pt;
-      color: #475569;
-      font-weight: 500;
-    }
-    .cover-meta {
-      margin-top: 40px;
-      font-size: 10pt;
-      color: #64748b;
-      display: flex;
-      gap: 30px;
-    }
-    .cover-meta-item {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-    .cover-meta-label {
-      font-size: 8pt;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      color: #94a3b8;
-      font-weight: 700;
-    }
-    .cover-meta-val {
-      font-weight: 600;
-      color: #1e293b;
-      margin-top: 2px;
-    }
-
-    .page-sheet {
-      page-break-before: always;
-      display: flex;
-      flex-direction: column;
-      height: 194mm;
-      box-sizing: border-box;
+      margin-bottom: 12px;
     }
 
     .year-header {
-      background: linear-gradient(135deg, #0f1f38 0%, #1b365d 100%);
-      color: #fff;
-      padding: 8px 18px;
-      border-radius: 6px 6px 0 0;
-      border-bottom: 3px solid #facc15;
+      background: linear-gradient(135deg, #09182c 0%, #0f2440 100%);
+      color: #ffffff;
+      padding: 6px 14px;
+      border-radius: 3px 3px 0 0;
+      border-bottom: 2.5px solid #c89b3c;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -176,30 +136,29 @@ function generateTabularHTML(curriculumMeta) {
     .year-header-left {
       display: flex;
       align-items: baseline;
-      gap: 12px;
+      gap: 10px;
     }
     .year-header h2 {
       font-family: 'Playfair Display', Georgia, serif;
-      color: #fff;
+      color: #ffffff;
       margin: 0;
-      font-size: 15pt;
-      letter-spacing: 0.3px;
+      font-size: 14pt;
     }
     .year-header .academic-year {
-      font-size: 10pt;
+      font-size: 8.5pt;
       color: #cbd5e1;
-      font-weight: 400;
+      font-weight: 600;
     }
     .year-header .ks-badge {
-      font-family: 'Outfit', sans-serif;
-      background: #facc15;
-      color: #0f1f38;
-      font-size: 8.5pt;
-      font-weight: 700;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(200,155,60,0.6);
+      color: #f3d078;
+      font-size: 7.4pt;
+      font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 1.5px;
-      padding: 3px 10px;
-      border-radius: 3px;
+      letter-spacing: 0.08em;
+      padding: 2.5px 9px;
+      border-radius: 2px;
     }
 
     .table-container {
@@ -207,6 +166,7 @@ function generateTabularHTML(curriculumMeta) {
       display: flex;
       flex-direction: column;
       min-height: 0;
+      overflow: hidden;
     }
 
     table.overview-table {
@@ -214,378 +174,368 @@ function generateTabularHTML(curriculumMeta) {
       height: 100%;
       border-collapse: collapse;
       table-layout: fixed;
-      border: 1.5px solid #cbd5e1;
+      border: 1px solid #94a3b8;
       border-top: none;
     }
-
-    th, td {
+    table.overview-table th, table.overview-table td {
       border: 1px solid #cbd5e1;
       vertical-align: top;
       text-align: left;
-      padding: 5px 8px;
+      padding: 4px 6px;
     }
-
     th.term-header {
       background: #0f172a;
       color: #f8fafc;
-      text-align: center;
-      font-weight: 600;
-      font-size: 9pt;
-      letter-spacing: 0.5px;
-      padding: 5px 6px;
-      height: 26px;
+      text-align: center !important;
+      font-weight: 700;
+      font-size: 8pt;
+      letter-spacing: 0.04em;
+      padding: 4px 5px;
+      height: 22px;
     }
     th.term-corner {
       background: #1e293b;
-      color: #facc15;
-      font-weight: 700;
-      font-size: 8pt;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      text-align: center;
-      vertical-align: middle;
-      width: 11%;
-    }
-
-    .row-header {
-      background: #f1f5f9;
+      color: #f3d078;
       font-weight: 800;
-      width: 11%;
-      text-align: center;
-      font-size: 8pt;
-      color: #0f1f38;
-      vertical-align: middle;
+      font-size: 7.2pt;
       text-transform: uppercase;
-      letter-spacing: 0.6px;
-      padding: 4px 6px;
-      border-right: 2px solid #cbd5e1;
+      letter-spacing: 0.08em;
+      text-align: center !important;
+      vertical-align: middle !important;
+      width: 10.5%;
     }
-
-    /* Content styling */
+    .row-header {
+      background: #faf8f5 !important;
+      font-weight: 800;
+      width: 10.5%;
+      text-align: center !important;
+      font-size: 7pt;
+      color: #0f2440;
+      vertical-align: middle !important;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 3px 4px;
+      border-right: 1.5px solid #94a3b8;
+    }
     tr.topic-row td {
-      background: #eff6ff !important;
-      vertical-align: middle;
-      border-bottom: 2px solid #bfdbfe;
-      height: 34px;
+      background: #f8fafc !important;
+      vertical-align: middle !important;
+      border-bottom: 1.5px solid #0f2440;
+      height: 28px;
     }
     .topic-title {
-      font-weight: 700;
-      color: #1e40af;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 800;
+      color: #0f2440;
       display: block;
-      font-size: 9.5pt;
-      letter-spacing: 0.2px;
+      font-size: 8.6pt;
+      line-height: 1.18;
     }
-
     .badge-inline {
       display: inline-block;
-      font-size: 6.8pt;
-      font-weight: 700;
+      font-size: 6pt;
+      font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.6px;
-      padding: 1px 4px;
+      letter-spacing: 0.04em;
+      padding: 0.5px 4px;
       border-radius: 2px;
-      margin-right: 4px;
-      vertical-align: baseline;
+      margin-right: 3px;
     }
-    .badge-vocab {
-      background: #e0e7ff;
-      color: #3730a3;
-      border: 1px solid #c7d2fe;
-    }
-    .badge-skills {
-      background: #ecfdf5;
-      color: #065f46;
-      border: 1px solid #a7f3d0;
-    }
-    .badge-assess {
-      background: #fef3c7;
-      color: #92400e;
-      border: 1px solid #fde68a;
-    }
-
-    .cell-line {
-      margin-bottom: 4px;
-    }
-    .cell-line:last-child {
-      margin-bottom: 0;
-    }
-
-    tr:nth-child(even) td:not(.row-header) {
-      background: #fbfcfe;
-    }
-    tr:nth-child(odd) td:not(.row-header) {
-      background: #ffffff;
-    }
-
-    .page-footer {
-      flex-shrink: 0;
-      margin-top: 4px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 7.2pt;
-      color: #64748b;
-      border-top: 1px solid #cbd5e1;
-      padding-top: 3px;
-    }
-    .page-footer-brand {
-      font-weight: 600;
-      color: #1b365d;
-    }
+    .badge-vocab { background: #eef2ff; color: #3730a3; border: 1px solid #c7d2fe; }
+    .badge-skills { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
+    .badge-assess { background: #fef3c7; color: #92400e; border: 1px solid #fde68a; }
+    .cell-line { margin-bottom: 2.5px; }
+    .cell-line:last-child { margin-bottom: 0; }
 
     /* Calibrated Font Sizes and Spacing per Year Group */
-    .year-7-table { font-size: 9.0pt; line-height: 1.38; }
-    .year-7-table td, .year-7-table th { padding: 6px 9px; }
-    .year-7-table .topic-title { font-size: 10.5pt; }
+    .year-ks2-table { font-size: 5.5pt; line-height: 1.16; }
+    .year-ks2-table td, .year-ks2-table th { padding: 2px 3.5px; }
+    .year-ks2-table .topic-title { font-size: 6.4pt; }
+    .year-ks2-table .row-header { font-size: 5.8pt; }
+    .year-ks2-table .badge-inline { font-size: 5.2pt; padding: 0px 2.5px; }
 
-    .year-8-table { font-size: 8.8pt; line-height: 1.36; }
-    .year-8-table td, .year-8-table th { padding: 5px 8px; }
-    .year-8-table .topic-title { font-size: 10.2pt; }
+    .year-7-table { font-size: 8.4pt; line-height: 1.32; }
+    .year-7-table td, .year-7-table th { padding: 5px 7px; }
+    .year-7-table .topic-title { font-size: 9.8pt; }
 
-    .year-9-table { font-size: 7.35pt; line-height: 1.25; }
-    .year-9-table td, .year-9-table th { padding: 3px 5px; }
-    .year-9-table .topic-title { font-size: 8.3pt; }
-    .year-9-table .row-header { font-size: 7.2pt; }
-    .year-9-table .badge-inline { font-size: 6.2pt; padding: 1px 3px; }
+    .year-8-table { font-size: 7.4pt; line-height: 1.26; }
+    .year-8-table td, .year-8-table th { padding: 4px 6px; }
+    .year-8-table .topic-title { font-size: 8.8pt; }
 
-    .year-10-table { font-size: 9.2pt; line-height: 1.40; }
-    .year-10-table td, .year-10-table th { padding: 7px 10px; }
-    .year-10-table .topic-title { font-size: 11pt; }
+    .year-9-table { font-size: 6.8pt; line-height: 1.22; }
+    .year-9-table td, .year-9-table th { padding: 3px 4.5px; }
+    .year-9-table .topic-title { font-size: 7.8pt; }
+    .year-9-table .row-header { font-size: 6.5pt; }
+    .year-9-table .badge-inline { font-size: 5.7pt; padding: 0.5px 3px; }
 
-    .year-11-table { font-size: 8.5pt; line-height: 1.34; }
-    .year-11-table td, .year-11-table th { padding: 5px 7.5px; }
-    .year-11-table .topic-title { font-size: 9.8pt; }
+    .year-10-table { font-size: 8.6pt; line-height: 1.34; }
+    .year-10-table td, .year-10-table th { padding: 6px 8px; }
+    .year-10-table .topic-title { font-size: 10.2pt; }
+
+    .year-11-table { font-size: 7.9pt; line-height: 1.28; }
+    .year-11-table td, .year-11-table th { padding: 4.5px 7px; }
+    .year-11-table .topic-title { font-size: 9.2pt; }
   `;
 
   let html = `<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>The History Portal - Whole School History Curriculum Overview</title>
+    <title>The History Revision Hub - Whole School History Curriculum Overview</title>
     <style>${css}</style>
   </head>
-  <body>
-    <div class="cover-page">
-      <div class="cover-badge">Academic Curriculum Framework</div>
-      <div class="cover-title">The History Portal<br />History Department</div>
-      <div class="cover-subtitle">Whole School Curriculum Overview</div>
-      <div class="cover-divider"></div>
-      <div class="cover-info">
-        Comprehensive Sequential Mapping &bull; Key Stages 3 &amp; 4 (Years 7 – 11) &bull; 2026–2027
-      </div>
-      <div class="cover-meta">
-        <div class="cover-meta-item">
-          <span class="cover-meta-label">Head of History</span>
-          <span class="cover-meta-val">Department Lead</span>
+  <body class="ed-screen-preview">
+    <!-- COVER PAGE -->
+    <div class="ed-page ed-landscape tab-cover">
+      <div class="tab-cover-inner" data-department-name="${escapeHtml(defaultSchool)}">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.5px solid #0f2440; padding-bottom: 5px;">
+          <span style="font-size: 8.5pt; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #0f2440;" class="school-brand-target">${escapeHtml(defaultSchool)}</span>
+          <span style="font-size: 7.5pt; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #b45309;">Whole-School Curriculum Architecture &bull; 2026–2027</span>
         </div>
-        <div class="cover-meta-item">
-          <span class="cover-meta-label">Exam Specification</span>
-          <span class="cover-meta-val">Pearson Edexcel GCSE (9-1)</span>
+
+        <div class="tab-cover-center">
+          <span class="ed-cover-kicker">Academic Curriculum Framework</span>
+          <h1 class="tab-cover-title">Whole-School History<br>Curriculum Overview</h1>
+          <div class="tab-cover-sub">Sequential Term-by-Term Mapping Across Key Stages 2, 3 &amp; 4</div>
+          <div class="ed-cover-rule"></div>
+
+          <!-- Inline SVG Key Stage Progression Ribbon -->
+          <div style="max-width: 220mm; margin: 0 auto;">
+            <svg viewBox="0 0 700 68" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Key Stage Progression Ribbon">
+              <rect x="8" y="6" width="214" height="54" rx="3" fill="#faf8f5" stroke="#065f46" stroke-width="1.4" />
+              <text x="115" y="23" text-anchor="middle" fill="#065f46" font-family="Inter, sans-serif" font-size="8.2" font-weight="800">KEY STAGE 2 (PRIMARY)</text>
+              <text x="115" y="37" text-anchor="middle" fill="#1e293b" font-family="Inter, sans-serif" font-size="7.3" font-weight="600">12 Dual-Scaffolded Enquiries</text>
+              <text x="115" y="50" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="6.8">Chronology, Artefacts &amp; Global Civilisations</text>
+
+              <line x1="224" y1="33" x2="240" y2="33" stroke="#b45309" stroke-width="2" />
+              <polygon points="240,29.5 246,33 240,36.5" fill="#b45309" />
+
+              <rect x="247" y="6" width="206" height="54" rx="3" fill="#faf8f5" stroke="#0f2440" stroke-width="1.4" />
+              <text x="350" y="23" text-anchor="middle" fill="#0f2440" font-family="Inter, sans-serif" font-size="8.2" font-weight="800">KEY STAGE 3 (YEARS 7–9)</text>
+              <text x="350" y="37" text-anchor="middle" fill="#1e293b" font-family="Inter, sans-serif" font-size="7.3" font-weight="600">12 Chronological &amp; Thematic Units</text>
+              <text x="350" y="50" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="6.8">AD 43–Present • Open Cornell &amp; Thinking Labs</text>
+
+              <line x1="455" y1="33" x2="471" y2="33" stroke="#b45309" stroke-width="2" />
+              <polygon points="471,29.5 477,33 471,36.5" fill="#b45309" />
+
+              <rect x="478" y="6" width="214" height="54" rx="3" fill="#0f2440" stroke="#c89b3c" stroke-width="1.4" />
+              <text x="585" y="23" text-anchor="middle" fill="#f3d078" font-family="Inter, sans-serif" font-size="8.2" font-weight="800">KEY STAGE 4 (GCSE 9–1)</text>
+              <text x="585" y="37" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="7.3" font-weight="600">Edexcel 1HI0 • AQA 8145 • OCR J198</text>
+              <text x="585" y="50" text-anchor="middle" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="6.8">Spec Word-Locked Mastery &amp; Mock Suites</text>
+            </svg>
+          </div>
         </div>
-        <div class="cover-meta-item">
-          <span class="cover-meta-label">Academic Year</span>
-          <span class="cover-meta-val">2026 – 2027</span>
-        </div>
-        <div class="cover-meta-item">
-          <span class="cover-meta-label">Quality Assurance</span>
-          <span class="cover-meta-val">Educational Trust Curriculum Standard</span>
+
+        <div style="border-top: 1px solid #cbd5e1; padding-top: 7px; display: flex; justify-content: space-between; align-items: center; font-size: 7.4pt; color: #475569; font-weight: 700;">
+          <span>THE HISTORY REVISION HUB &bull; SINGLE SOURCE OF TRUTH: CURRICULUM_META.JSON</span>
+          <span>STRICT INSTITUTIONAL NEUTRALITY &bull; PAGE 1 OF ${totalPages}</span>
         </div>
       </div>
     </div>
 `;
 
   curriculumMeta.yearGroups.forEach((yg, idx) => {
-    const yearClass = `year-${idx + 7}-table`;
-    html += `    <div class="page-sheet">
-      <div class="year-header">
-        <div class="year-header-left">
-          <h2>${yg.year} History Curriculum Overview</h2>
-          <span class="academic-year">2026–2027</span>
+    const isKs2 = yg.ks.toLowerCase().includes('key stage 2');
+    const isKs4 = yg.ks.includes('4');
+    const yearClass = getYearTableClass(yg);
+    const units = yg.units;
+    const isLongList = isKs2 && units.length > 6;
+
+    // For KS2 (12 units across 2 cohorts or overview), show a clean 2-column grid card layout if >6 units so it never overflows
+    if (isLongList) {
+      const cardsHtml = units
+        .map(
+          (unit) => `
+          <div style="border: 1px solid #cbd5e1; border-left: 3px solid #0f2440; border-radius: 3px; padding: 4px 6px; background: #ffffff;">
+            <div style="display:flex; justify-content:space-between; align-items:baseline; gap:4px;">
+              <span style="font-family:'Playfair Display', serif; font-weight:800; font-size:7.6pt; color:#0f2440;">${escapeHtml(unit.shortTitle)}</span>
+              <span style="font-size:6.2pt; font-weight:700; color:#b45309; white-space:nowrap;">${escapeHtml((unit.terms || []).join(' / '))}</span>
+            </div>
+            <div style="font-size:6.4pt; color:#334155; line-height:1.22; margin: 1.5px 0;">${escapeHtml(unit.summary.length > 185 ? unit.summary.slice(0, 182) + '...' : unit.summary)}</div>
+            <div style="font-size:6.0pt; color:#475569;"><strong>Skills:</strong> ${escapeHtml((unit.skills || []).slice(0, 3).join(' • '))}</div>
+          </div>`,
+        )
+        .join('');
+
+      html += `    <div class="ed-page ed-landscape">
+      <div class="ed-page-body">
+        <div class="ed-masthead" data-department-name="${escapeHtml(defaultSchool)}" style="margin-bottom: 4px;">
+          <span class="ed-masthead-brand">THE HISTORY REVISION HUB &bull; <span class="school-brand-target">${escapeHtml(defaultSchool)}</span></span>
+          <span class="ed-masthead-meta">Whole-School Curriculum Overview &bull; ${escapeHtml(yg.year)}</span>
         </div>
-        <div class="ks-badge">${yg.ks}</div>
+        <div class="year-header" style="margin-bottom: 5px;">
+          <div class="year-header-left">
+            <h2>${escapeHtml(yg.year)} History Curriculum Overview (${units.length} Enquiries)</h2>
+            <span class="academic-year">2026–2027</span>
+          </div>
+          <div class="ks-badge">${escapeHtml(yg.ks)}</div>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; flex: 1; align-content: start;">
+          ${cardsHtml}
+        </div>
       </div>
-      <div class="table-container ${yearClass}">
-        <table class="overview-table">
-          <tr>
-            <th class="term-corner">Term</th>
-            <th class="term-header" style="width: 14.83%">Autumn 1</th>
-            <th class="term-header" style="width: 14.83%">Autumn 2</th>
-            <th class="term-header" style="width: 14.83%">Spring 1</th>
-            <th class="term-header" style="width: 14.83%">Spring 2</th>
-            <th class="term-header" style="width: 14.83%">Summer 1</th>
-            <th class="term-header" style="width: 14.83%">Summer 2</th>
-          </tr>
-          <tr class="topic-row">
-            <td class="row-header">Topic &amp; Enquiry</td>
-`;
-    for (const unit of yg.units) {
-      const span = unit.terms.length;
-      html += `            <td colspan="${span}">
-              <span class="topic-title">${unit.shortTitle}</span>
-            </td>\n`;
+      <div class="ed-footer" style="margin-top: 4px; padding-top: 3px;">
+        <span>The History Revision Hub &bull; Whole-School Curriculum Map 2026–2027</span>
+        <span>${escapeHtml(yg.year)} &bull; ${escapeHtml(yg.ks)} &bull; <span class="ed-page-pill">Page ${idx + 2} of ${totalPages}</span></span>
+      </div>
+    </div>\n`;
+      return;
     }
-    html += `          </tr>
-          <tr>
-            <td class="row-header">Summary of Objectives</td>
+
+    html += `    <div class="ed-page ed-landscape">
+      <div class="ed-page-body">
+        <div class="ed-masthead" data-department-name="${escapeHtml(defaultSchool)}" style="margin-bottom: 4px;">
+          <span class="ed-masthead-brand">THE HISTORY REVISION HUB &bull; <span class="school-brand-target">${escapeHtml(defaultSchool)}</span></span>
+          <span class="ed-masthead-meta">Whole-School Curriculum Overview &bull; ${escapeHtml(yg.year)}</span>
+        </div>
+        <div class="year-header">
+          <div class="year-header-left">
+            <h2>${escapeHtml(yg.year)} History Curriculum Overview</h2>
+            <span class="academic-year">2026–2027</span>
+          </div>
+          <div class="ks-badge">${escapeHtml(yg.ks)}</div>
+        </div>
+        <div class="table-container ${yearClass}">
+          <table class="overview-table">
+            <tr>
+              <th class="term-corner">Term</th>
+              <th class="term-header" style="width: 14.9%">Autumn 1</th>
+              <th class="term-header" style="width: 14.9%">Autumn 2</th>
+              <th class="term-header" style="width: 14.9%">Spring 1</th>
+              <th class="term-header" style="width: 14.9%">Spring 2</th>
+              <th class="term-header" style="width: 14.9%">Summer 1</th>
+              <th class="term-header" style="width: 14.9%">Summer 2</th>
+            </tr>
+            <tr class="topic-row">
+              <td class="row-header">Topic &amp; Enquiry</td>
 `;
-    for (const unit of yg.units) {
+    for (const unit of units) {
       const span = unit.terms.length;
-      html += `            <td colspan="${span}">
-              ${unit.summary}
-            </td>\n`;
+      html += `              <td colspan="${span}"><span class="topic-title">${escapeHtml(unit.shortTitle)}</span></td>\n`;
     }
-    html += `          </tr>
-          <tr>
-            <td class="row-header">Knowledge &amp; Skills</td>
+    html += `            </tr>
+            <tr>
+              <td class="row-header">Summary of Objectives</td>
 `;
-    for (const unit of yg.units) {
+    for (const unit of units) {
+      const span = unit.terms.length;
+      html += `              <td colspan="${span}">${escapeHtml(unit.summary)}</td>\n`;
+    }
+    html += `            </tr>
+            <tr>
+              <td class="row-header">Knowledge &amp; Skills</td>
+`;
+    for (const unit of units) {
       const span = unit.terms.length;
       const vocabStr = unit.vocab
-        ? `<div class="cell-line"><span class="badge-inline badge-vocab">KEY VOCAB</span>${unit.vocab}</div>`
+        ? `<div class="cell-line"><span class="badge-inline badge-vocab">KEY VOCAB</span>${escapeHtml(unit.vocab)}</div>`
         : '';
       const skillsStr = unit.skills
-        ? `<div class="cell-line"><span class="badge-inline badge-skills">SKILLS</span>${unit.skills.join(', ')}</div>`
+        ? `<div class="cell-line"><span class="badge-inline badge-skills">SKILLS</span>${escapeHtml(unit.skills.join(', '))}</div>`
         : '';
-      html += `            <td colspan="${span}">
-              ${vocabStr}
-              ${skillsStr}
-            </td>\n`;
+      html += `              <td colspan="${span}">${vocabStr}${skillsStr}</td>\n`;
     }
-    html += `          </tr>
-          <tr>
-            <td class="row-header">Assessment</td>
+    html += `            </tr>
+            <tr>
+              <td class="row-header">Assessment</td>
 `;
-    for (const unit of yg.units) {
+    for (const unit of units) {
       const span = unit.terms.length;
-      html += `            <td colspan="${span}">
-              <span class="badge-inline badge-assess">ASSESSMENT</span>${unit.assessment}
-            </td>\n`;
+      const assess = cleanKs3AssessmentText(unit.assessment, isKs4);
+      html += `              <td colspan="${span}"><span class="badge-inline badge-assess">ASSESSMENT</span>${escapeHtml(assess)}</td>\n`;
     }
-    html += `          </tr>
-          <tr>
-            <td class="row-header">SMSC</td>
+    html += `            </tr>
+            <tr>
+              <td class="row-header">SMSC</td>
 `;
-    for (const unit of yg.units) {
+    for (const unit of units) {
       const span = unit.terms.length;
-      html += `            <td colspan="${span}">${unit.smsc}</td>\n`;
+      html += `              <td colspan="${span}">${unit.smsc}</td>\n`;
     }
-    html += `          </tr>
-          <tr>
-            <td class="row-header">Careers</td>
+    html += `            </tr>
+            <tr>
+              <td class="row-header">Careers</td>
 `;
-    for (const unit of yg.units) {
+    for (const unit of units) {
       const span = unit.terms.length;
-      html += `            <td colspan="${span}">${unit.careers || ''}</td>\n`;
+      html += `              <td colspan="${span}">${escapeHtml(unit.careers || '')}</td>\n`;
     }
-    html += `          </tr>
-        </table>
+    html += `            </tr>
+          </table>
+        </div>
       </div>
-      <div class="page-footer">
-        <span class="page-footer-brand">The History Department &bull; Whole School Curriculum Map 2026–2027</span>
-        <span>${yg.year} &bull; ${yg.ks} &bull; Page ${idx + 2} of 6</span>
+      <div class="ed-footer" style="margin-top: 4px; padding-top: 3px;">
+        <span>The History Revision Hub &bull; Whole-School Curriculum Map 2026–2027</span>
+        <span>${escapeHtml(yg.year)} &bull; ${escapeHtml(yg.ks)} &bull; <span class="ed-page-pill">Page ${idx + 2} of ${totalPages}</span></span>
       </div>
     </div>
 `;
   });
 
-  html += `  </body>\n</html>\n`;
+  html += `${renderSchoolCustomizerScript()}
+  </body>
+</html>\n`;
   return html;
 }
 
-const tabularHtml = generateTabularHTML(meta);
-fs.writeFileSync(tabularHtmlPath, tabularHtml, 'utf8');
-console.log('   ✅ public/curriculum_overview_tabular.html generated successfully.');
-
-// 4. Puppeteer Exports & SOW Regeneration
 (async () => {
-  console.log('\n📄 Step 4: Exporting Tabular Overview PDF (A4 Landscape)...');
+  const defaultSchool = getDefaultSchoolName();
+  const totalPages = meta.yearGroups.length + 1;
+  const tabularHtml = generateTabularHTML(meta, defaultSchool);
+
+  console.log('Exporting Tabular Overview PDF (A4 Landscape, 0px overflow gate)...');
+  const staticServer = await startLocalStaticServer(publicDir);
   const browser = await puppeteer.launch({
     headless: 'new',
-    args: ['--allow-file-access-from-files', '--disable-web-security'],
+    executablePath: getChromeExecutablePath(),
+    args: ['--no-sandbox', '--disable-setuid-sandbox'],
   });
 
   try {
-    const page = await browser.newPage();
-    await page.goto(require('url').pathToFileURL(tabularHtmlPath).href, {
-      waitUntil: 'networkidle0',
+    const res = await renderHtmlToVerifiedPdf({
+      browser,
+      publicDir,
+      baseUrl: staticServer.baseUrl,
+      html: tabularHtml,
+      htmlOutPath: tabularHtmlPath,
+      pdfOutPath: tabularPdfPath,
+      expectedPages: totalPages,
+      pageSelector: '.ed-page',
+      viewport: { width: 1123, height: 794, deviceScaleFactor: 2 },
+      pdfOptions: { format: 'A4', landscape: true, printBackground: true, margin: { top: '0mm', bottom: '0mm', left: '0mm', right: '0mm' } },
+      screenshotDir: SCREENSHOT_DIR,
+      screenshotPrefix: 'tabular',
+      screenshotPages: [1, 3, 5],
     });
-
-    await page.pdf({
-      path: tabularPdfPath,
-      format: 'A4',
-      landscape: true,
-      printBackground: true,
-      margin: { top: '8mm', right: '8mm', bottom: '8mm', left: '8mm' },
-    });
-    console.log('   ✅ Success! Tabular Overview PDF saved to:', tabularPdfPath);
-    await page.close();
-  } catch (err) {
-    console.error('❌ Error exporting Tabular Overview PDF:', err);
+    console.log(
+      `  [OK] curriculum_overview_tabular.pdf (${res.numpages}/${totalPages}p, ${(res.bytes / 1024).toFixed(1)} KB, 0px overflow)`,
+    );
   } finally {
     await browser.close();
+    await staticServer.close();
   }
 
-  // 5. Execute SOW PDF and Overview generation
-  console.log('\n📚 Step 5: Generating Scheme of Work Documents & PDFs...');
-  try {
-    execSync('node scripts/generate_scheme_of_work.cjs', {
-      stdio: 'inherit',
-      cwd: path.join(__dirname, '..'),
-    });
-    console.log('   ✅ All Schemes of Work PDFs generated successfully.');
-  } catch (err) {
-    console.error('❌ Error in generate_scheme_of_work.cjs:', err);
-    process.exit(1);
+  console.log('\nGenerating Scheme of Work Documents & PDFs...');
+  execSync('node scripts/generate_scheme_of_work.cjs', {
+    stdio: 'inherit',
+    cwd: ROOT_DIR,
+  });
+
+  if (FULL_SYNC) {
+    console.log('\n[--full-sync] Building Database, Pupil Tracker & Running Asset Checks...');
+    execSync('node scripts/build_database.cjs', { stdio: 'inherit', cwd: ROOT_DIR });
+    execSync('node scripts/generate_tracker_v2.mjs', { stdio: 'inherit', cwd: ROOT_DIR });
+    execSync('node scripts/verify_images.cjs', { stdio: 'inherit', cwd: ROOT_DIR });
+    execSync('node scripts/verify_asset_paths.cjs', { stdio: 'inherit', cwd: ROOT_DIR });
+    execSync('node scripts/verify_vault_answers.cjs', { stdio: 'inherit', cwd: ROOT_DIR });
   }
 
-  // 6. Build Database & Tracker
-  console.log('\n🗄️ Step 6: Building Database & Pupil Tracker...');
-  try {
-    execSync('node scripts/build_database.cjs', {
-      stdio: 'inherit',
-      cwd: path.join(__dirname, '..'),
-    });
-    execSync('node scripts/generate_tracker_v2.mjs', {
-      stdio: 'inherit',
-      cwd: path.join(__dirname, '..'),
-    });
-    console.log('   ✅ Database & Pupil Tracker synced.');
-  } catch (err) {
-    console.error('❌ Error updating database or tracker:', err);
-    process.exit(1);
-  }
-
-  // 7. Verification checks
-  console.log('\n🔍 Step 7: Performing Integrity & Verification Checks...');
-  try {
-    execSync('node scripts/verify_images.cjs', {
-      stdio: 'inherit',
-      cwd: path.join(__dirname, '..'),
-    });
-    execSync('node scripts/verify_asset_paths.cjs', {
-      stdio: 'inherit',
-      cwd: path.join(__dirname, '..'),
-    });
-    execSync('node scripts/verify_vault_answers.cjs', {
-      stdio: 'inherit',
-      cwd: path.join(__dirname, '..'),
-    });
-    console.log('   ✅ Asset, Image, and Vault Answer checks passed cleanly.');
-  } catch (err) {
-    console.error('❌ Error in asset/image verification:', err);
-    process.exit(1);
-  }
-
-  // 8. Synchronize Admin PDFs to Google Drive Department File
-  console.log('\n📂 Step 8: Syncing Admin PDFs to Google Drive Department File...');
   try {
     const { syncAdminPdfsToDrive } = require('./sync_admin_pdfs_to_drive.cjs');
     syncAdminPdfsToDrive();
   } catch (err) {
-    console.warn('⚠️ Warning syncing to Google Drive:', err.message);
+    console.warn('Warning syncing to Google Drive:', err.message);
   }
 
-  console.log('\n====================================================');
-  console.log('🎉 UNIFIED CURRICULUM SYNC COMPLETED SUCCESSFULLY!');
-  console.log('====================================================\n');
+  console.log('\nUNIFIED CURRICULUM DOCUMENT SYNC COMPLETED SUCCESSFULLY.');
 })();

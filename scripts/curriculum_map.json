@@ -1,0 +1,32 @@
+{
+  "KS3": {
+    "Year 7": [
+      "water_and_sanitation",
+      "medieval_england",
+      "monarchy_religion_power"
+    ],
+    "Year 8": [
+      "first_british_empire",
+      "industrialisation_and_empire",
+      "second_british_empire",
+      "australia"
+    ],
+    "Year 9": [
+      "great_war",
+      "great_war_part2",
+      "the_shoah",
+      "cold_war",
+      "post_war_britain"
+    ]
+  },
+  "KS4": {
+    "Year 10": [
+      "cme_new",
+      "weimar_nazi_germany"
+    ],
+    "Year 11": [
+      "edexcel_medicine",
+      "eee"
+    ]
+  }
+}

@@ -230,6 +230,59 @@ export default {
         "NATO bound the USA, Canada, Britain, and Western Europe into permanent collective defence.",
         "The Warsaw Pact placed Eastern European satellite armies under unified Moscow command until the peaceful revolutions of 1989–1991."
       ]
+    },
+    {
+      "entity_type": "person",
+      "name": "Dr Đặng Thùy Trâm",
+      "aliases": [
+        "Đặng Thùy Trâm",
+        "Dang Thuy Tram",
+        "Dr. Trâm"
+      ],
+      "lifespan": "1942 – 1970",
+      "role": "North Vietnamese Field Surgeon & Wartime Diarist (Quảng Ngãi Province)",
+      "origins": "Trained as a medical doctor in Hanoi, she volunteered in 1966 to travel south along the Ho Chi Minh Trail to treat wounded fighters and villagers inside underground jungle bunker hospitals.",
+      "significance": "Killed in a US patrol ambush in 1970, her pocket diaries were spared from burning by American intelligence officer Fred Whitehurst and later published worldwide, illuminating Vietnamese courage and grief from inside the war.",
+      "achievements": [
+        "Performed life-saving surgery under B-52 air raids in Quảng Ngãi Province often without morphine or electric light.",
+        "Recorded candid reflections between 1968 and 1970 on patriotism, grief, and civilian suffering during the Vietnam War.",
+        "Became a symbol of shared humanity and reconciliation after her diaries were returned to her mother in Hanoi in 2005."
+      ]
+    },
+    {
+      "entity_type": "person",
+      "name": "Patrice Lumumba",
+      "aliases": [
+        "Lumumba"
+      ],
+      "lifespan": "1925 – 1961",
+      "role": "First Prime Minister of the Independent Republic of the Congo (1960)",
+      "origins": "Former postal clerk and anti-colonial leader of the Congolese National Movement who demanded immediate, full independence from Belgian colonial rule at the 1960 Brussels Round Table.",
+      "significance": "After Belgium refused help to stop mineral-rich Katanga’s secession, Lumumba appealed to the Soviet Union for transport aid—turning decolonisation in Central Africa into a fatal Cold War flashpoint ending in his 1961 assassination.",
+      "achievements": [
+        "Delivered a fearless Independence Day speech on 30 June 1960 condemning eighty years of Belgian colonial humiliation.",
+        "Sought United Nations and Soviet support to preserve a united, non-aligned Congolese republic.",
+        "Remembered across the Global South as a martyr of African sovereignty caught between superpower rivalry."
+      ]
+    },
+    {
+      "entity_type": "person",
+      "name": "Lech Wałęsa",
+      "aliases": [
+        "Wałęsa",
+        "Walesa"
+      ],
+      "lifespan": "b. 1943",
+      "role": "Shipyard Electrician, Co-Founder of Solidarity (1980) & President of Poland",
+      "image": "/images/gcse_cold_war/kt3/cw_l12_b0_polish_round_table_1989.jpg",
+      "image_position": "center 25%",
+      "origins": "Electrical technician at the Lenin Shipyard in Gdańsk who led the historic August 1980 workers’ strike after rising food prices and the dismissal of crane operator Anna Walentynowicz.",
+      "significance": "Forged Solidarność (Solidarity), the first independent trade union inside the Soviet bloc, surviving martial law (1981–1983) to negotiate semi-free Polish elections in June 1989 that triggered Eastern Europe’s peaceful collapse.",
+      "achievements": [
+        "United 10 million Polish workers inside Solidarity between 1980 and 1981, shattering Communist Party monopoly rule.",
+        "Awarded the 1983 Nobel Peace Prize for non-violent resistance during Communist martial law.",
+        "Negotiated the 1989 Polish Round Table Accords leading to Eastern Europe’s first post-war non-communist government."
+      ]
     }
   ],
   "terminology": [
@@ -1905,122 +1958,78 @@ export default {
       },
       "tasks": [
         {
-          "id": "cold_war_l1_two_features_ideology",
-          "type": "two_features",
-          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "title": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "question": "Describe two features of the ideological differences between the USA and the USSR in 1945.",
-          "feature_1": {
-            "prompt": "Feature 1: Identify one fundamental political or economic characteristic of the American system in 1945.",
-            "starter": "One key ideological feature was that the United States operated on... Specifically, this meant that...",
-            "model": "One key ideological feature was that the United States was a liberal democracy founded upon free-market capitalism. Specifically, citizens elected multiple political parties through open elections, and economic production was driven by private enterprise, the profit motive, and individual liberty."
-          },
-          "feature_2": {
-            "prompt": "Feature 2: Identify a second fundamental characteristic regarding the Soviet Marxist-Leninist system.",
-            "starter": "A second fundamental feature was that the Soviet Union was based on... In particular, this meant that...",
-            "model": "A second fundamental feature was that the Soviet Union was a Marxist-Leninist one-party dictatorship with a command economy. In particular, all political opposition was suppressed by the state, and the government owned and planned all factories, farmland, and resources in the name of the proletariat."
-          },
-          "topic": "Short Historical Focus • Two Key Features (2–4 Sentences • 5 mins)",
-          "word_bank": [
-            "liberal democracy",
-            "free-market capitalism",
-            "multi-party elections",
-            "Marxist-Leninist",
-            "one-party state",
-            "command economy"
-          ],
-          "model_answer": "One key feature was that the United States was a constitutional liberal democracy based on free-market capitalism. Citizens chose between rival parties in free elections with independent courts and an uncensored press, while private owners ran businesses for profit.\n\nA second key feature was that the USSR was a one-party Communist dictatorship with command socialism. Moscow planners controlled every factory, farm, and bank, while secret police watched voters given single-candidate ballots.",
-          "model": "One key feature was that the United States was a constitutional liberal democracy based on free-market capitalism. Citizens chose between rival parties in free elections with independent courts and an uncensored press, while private owners ran businesses for profit.\n\nA second key feature was that the USSR was a one-party Communist dictatorship with command socialism. Moscow planners controlled every factory, farm, and bank, while secret police watched voters given single-candidate ballots.",
-          "model_tiers": {
-            "tier_building": {
-              "title": "Building",
-              "level": "Partial Understanding",
-              "text": "One feature was that America used capitalism, so people could own businesses to make money and vote in elections.\n\nAnother feature was that the Soviet Union had communism, with one party running everything.",
-              "verdict": "Identifies capitalism, voting, and Soviet one-party rule simply, but needs specific Lesson 1 details on free markets, courts, and state planning."
-            },
-            "tier_developing": {
-              "title": "Developing",
-              "level": "Clear Understanding",
-              "text": "One feature was that the United States was a liberal democracy with free-market capitalism. Citizens voted in multi-party elections, and private owners ran businesses for profit.\n\nA second feature was that the Soviet Union was a one-party dictatorship. The Communist Party banned rivals and controlled factories and farms.",
-              "verdict": "Clearly contrasts American multi-party democracy and private business with Soviet one-party rule. Add independent courts, uncensored press, and Moscow’s central planners to reach Top Model."
-            },
-            "tier_top": {
-              "title": "Top Model ★",
-              "level": "Full Understanding",
-              "text": "One key feature was that the United States was a constitutional liberal democracy based on free-market capitalism. Citizens chose between rival parties in free elections with independent courts and an uncensored press, while private owners ran businesses for profit.\n\nA second key feature was that the USSR was a one-party Communist dictatorship with command socialism. Moscow planners controlled every factory, farm, and bank, while secret police watched voters given single-candidate ballots.",
-              "verdict": "Top Model! Contrasts both political and economic systems cleanly across two short paragraphs using exact Lesson 1 details."
-            }
-          }
-        },
-        {
-          "id": "cold_war_l1_consequence_atomic_bomb",
+          "id": "cold_war_l1_causal_origins_1945",
           "type": "extended_writing",
-          "tariff": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
-          "title": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
-          "question": "Explain one consequence of the American development of the atomic bomb for superpower relations in 1945.",
-          "hints": [
-            "Point: State how Truman’s nuclear monopoly created acute Soviet insecurity and accelerated an atomic arms race.",
-            "Evidence: Reference the Trinity test, Hiroshima (6 August 1945), and Truman informing Stalin at Potsdam.",
-            "Explanation: Explain how this shattered wartime trust and motivated Stalin to construct a defensive satellite empire."
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "topic": "Enquiry 1: Ideological Clash & 1945 Rivalry",
+          "question": "Explain why rival ideologies and the 1945 nuclear monopoly turned the USA and USSR into bitter enemies.",
+          "word_bank": [
+            "free-market capitalism",
+            "command socialism",
+            "liberal democracy",
+            "one-party dictatorship",
+            "Nazi-Soviet Pact (1939)",
+            "Alamogordo test (July 1945)",
+            "nuclear monopoly",
+            "power vacuum"
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Step 1: Point & Evidence",
-                "prompt": "State one clear consequence of the US atomic bomb (July–August 1945), citing the Trinity test, Hiroshima, and Truman at Potsdam."
+                "col": "PEEL Paragraph 1",
+                "prompt": "Explain how opposite economic and political systems—plus 1917–1939 mistrust—prevented lasting post-war cooperation."
               },
               {
-                "col": "Step 2: Explain & Link",
-                "prompt": "Explain how America’s nuclear monopoly deepened Stalin’s suspicion, triggering the Soviet crash nuclear programme (1949) and tighter control over Eastern Europe."
+                "col": "PEEL Paragraph 2",
+                "prompt": "Explain how America’s July 1945 Alamogordo test and Hiroshima bombs triggered Soviet fear and a nuclear arms race across Europe’s power vacuum."
               }
             ],
             "sentence_starters": [
-              "One consequence of this was...",
-              "For example, ...",
-              "As a result, ..."
+              "One crucial reason East and West became enemies was...",
+              "For example, in the USSR compared with the USA...",
+              "A second vital trigger in 1945 was America’s nuclear monopoly, because...",
+              "This meant that Stalin viewed Western moves as..."
             ],
             "connective_bank": [
-              "One key reason...",
-              "For example...",
-              "This meant that...",
-              "Furthermore...",
-              "Therefore..."
+              "Because of this",
+              "By contrast",
+              "Consequently",
+              "Furthermore"
             ],
             "word_bank": [
-              "atomic monopoly",
-              "Trinity test",
-              "Hiroshima & Nagasaki",
-              "Harry S. Truman",
-              "Joseph Stalin",
+              "free-market capitalism",
+              "command socialism",
+              "liberal democracy",
+              "one-party dictatorship",
+              "Nazi-Soviet Pact (1939)",
               "Alamogordo test (July 1945)",
               "nuclear monopoly",
-              "arms race",
-              "European power vacuum"
+              "power vacuum"
             ]
           },
-          "model_answer": "One major consequence was that the American atomic bomb destroyed post-war trust and triggered a dangerous nuclear arms race. After testing the first weapon at Alamogordo in New Mexico on 16 July 1945, President Harry S. Truman bombed Hiroshima and Nagasaki in August, leaving the United States as the only atomic power. Inside the Kremlin, Joseph Stalin viewed this secret weapon as deliberate atomic blackmail designed to intimidate Moscow across Europe. As a result, Stalin ordered Soviet physicists to build their own atomic bomb, turning wartime allies into suspicious rivals.",
-          "topic": "Short Explanation • One Consequence (1 PEEL Paragraph • 5 mins)",
-          "model": "One major consequence was that the American atomic bomb destroyed post-war trust and triggered a dangerous nuclear arms race. After testing the first weapon at Alamogordo in New Mexico on 16 July 1945, President Harry S. Truman bombed Hiroshima and Nagasaki in August, leaving the United States as the only atomic power. Inside the Kremlin, Joseph Stalin viewed this secret weapon as deliberate atomic blackmail designed to intimidate Moscow across Europe. As a result, Stalin ordered Soviet physicists to build their own atomic bomb, turning wartime allies into suspicious rivals.",
+          "model_answer": "One key reason the USA and USSR became enemies in 1945 was their opposite ideas and past distrust. America was a liberal democracy based on free-market capitalism and multi-party elections, whereas the USSR was a one-party dictatorship running command socialism. Decades of mistrust—from 1918 Western intervention in Russia to the 1938 Munich Agreement and the 1939 Nazi-Soviet Pact—meant neither trusted the other once Hitler fell. Therefore, defeating Nazi Germany removed their shared goal and exposed deep hostility.\n\nA second cause was America’s sole control of the atomic bomb amid Europe’s post-war power vacuum. After the July 1945 Alamogordo test and August bombings of Hiroshima and Nagasaki, President Truman held a weapon Stalin saw as atomic blackmail. Because ruined European empires left US and Soviet armies facing each other across Germany, Stalin ordered his physicists to catch up fast. This meant both capitals quickly slid into a dangerous arms race.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "One consequence was that Joseph Stalin stopped trusting America after it dropped atomic bombs on Japan in 1945. He worried the United States might threaten Russia next, so Moscow started building its own bomb.",
-              "verdict": "Identifies Stalin’s growing mistrust and decision to build a Soviet bomb, but needs exact 1945 events (Alamogordo, Hiroshima, Nagasaki) and a clear link to the arms race."
+              "text": "One reason East and West became enemies was that America believed in capitalism and voting, while the USSR was a communist dictatorship. After Hitler was defeated in 1945, they no longer had the same enemy, so arguments started straight away.\n\nAnother reason was the atomic bomb in 1945. America tested and dropped it on Japan first, which worried Stalin and made both countries build weapons.",
+              "verdict": "Identifies capitalism vs communism and atomic fear simply, but needs specific 1917–1945 examples and explicit causal explanation to reach Developing."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One consequence was that the American atomic bomb broke trust between Washington and Moscow in 1945. After testing the first atomic device in New Mexico in July and bombing Hiroshima and Nagasaki in August, President Harry S. Truman left Joseph Stalin feeling threatened. Stalin viewed the new weapon as atomic blackmail and ordered Soviet scientists to build their own bomb to catch up.",
-              "verdict": "Explains how the July test and August bombings alarmed Stalin with strong 1945 detail. End with an explicit link back to superpower relations and the arms race for Top Model."
+              "text": "One reason the USA and USSR became enemies after 1945 was their clash over capitalism and communism. America had free-market capitalism and multi-party voting, while Moscow ran a one-party dictatorship where the state owned every farm and factory. Old betrayals such as the 1939 Nazi-Soviet Pact made both capitals suspicious. Therefore, peace in Europe quickly exposed deep ideological mistrust.\n\nA second reason was America’s atomic bomb in July and August 1945. Truman used new weapons at Hiroshima and Nagasaki while ruined countries left a huge power vacuum across Central Europe. Consequently, Stalin feared Western attack and rushed Soviet scientists to build their own bomb.",
+              "verdict": "Clear explanation covering capitalist/communist differences, the 1939 Nazi-Soviet Pact, and 1945 atomic suspicion. Add 1918 intervention, Alamogordo, and the River Elbe power vacuum to reach Top Model."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One major consequence was that the American atomic bomb destroyed post-war trust and triggered a dangerous nuclear arms race. After testing the first weapon at Alamogordo in New Mexico on 16 July 1945, President Harry S. Truman bombed Hiroshima and Nagasaki in August, leaving the United States as the only atomic power. Inside the Kremlin, Joseph Stalin viewed this secret weapon as deliberate atomic blackmail designed to intimidate Moscow across Europe. As a result, Stalin ordered Soviet physicists to build their own atomic bomb, turning wartime allies into suspicious rivals.",
-              "verdict": "Top Model! One tight PEEL paragraph using exact 1945 dates and places (Alamogordo, Hiroshima, Nagasaki) and ending with an unmistakable link to superpower relations."
+              "text": "One key reason the USA and USSR became enemies in 1945 was their opposite ideas and past distrust. America was a liberal democracy based on free-market capitalism and multi-party elections, whereas the USSR was a one-party dictatorship running command socialism. Decades of mistrust—from 1918 Western intervention in Russia to the 1938 Munich Agreement and the 1939 Nazi-Soviet Pact—meant neither trusted the other once Hitler fell. Therefore, defeating Nazi Germany removed their shared goal and exposed deep hostility.\n\nA second cause was America’s sole control of the atomic bomb amid Europe’s post-war power vacuum. After the July 1945 Alamogordo test and August bombings of Hiroshima and Nagasaki, President Truman held a weapon Stalin saw as atomic blackmail. Because ruined European empires left US and Soviet armies facing each other across Germany, Stalin ordered his physicists to catch up fast. This meant both capitals quickly slid into a dangerous arms race.",
+              "verdict": "Top Model! Links ideological contrast, 1918–1939 betrayals, Alamogordo/Hiroshima atomic power, and Europe’s 1945 vacuum across two clear PEEL paragraphs."
             }
-          }
+          },
+          "model": "One key reason the USA and USSR became enemies in 1945 was their opposite ideas and past distrust. America was a liberal democracy based on free-market capitalism and multi-party elections, whereas the USSR was a one-party dictatorship running command socialism. Decades of mistrust—from 1918 Western intervention in Russia to the 1938 Munich Agreement and the 1939 Nazi-Soviet Pact—meant neither trusted the other once Hitler fell. Therefore, defeating Nazi Germany removed their shared goal and exposed deep hostility.\n\nA second cause was America’s sole control of the atomic bomb amid Europe’s post-war power vacuum. After the July 1945 Alamogordo test and August bombings of Hiroshima and Nagasaki, President Truman held a weapon Stalin saw as atomic blackmail. Because ruined European empires left US and Soviet armies facing each other across Germany, Stalin ordered his physicists to catch up fast. This meant both capitals quickly slid into a dangerous arms race."
         }
       ],
       "teacher_notes": {
@@ -2154,7 +2163,39 @@ export default {
       "enquiry_question": "Why did rival ideas turn the USA and USSR into enemies after 1945?",
       "banner_caption": "American and Soviet Officers Embracing at Torgau on Elbe Day (\"East Meets West\", 25 April 1945, U.S. Army Signal Corps): Wartime allies meeting across ruined Germany on the eve of the Cold War ideological divide.",
       "prologue_audio": "/audio/lessons/cold_war/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "workbook_recto": {
+        "archetype": "causal_pie",
+        "live_lab": true,
+        "live_room_code": "COLD1",
+        "kicker": "Deep Thinking Lab • Causal Weighting",
+        "title": "The 1945 Breakdown Pie: Why Did Allies Become Rivals?",
+        "cornellBridge": "Use Stages 1–5 (pp. 2–3) to weigh ideology, 1917–39 mistrust, nuclear fear, and Europe’s power vacuum.",
+        "question": "Divide 100% across [A]–[D], draw slices from the centre dot, and justify which factor turned East and West into rivals.",
+        "factors": [
+          {
+            "code": "A",
+            "label": "Ideological Clash",
+            "hint": "Capitalist multi-party democracy vs Soviet Marxist-Leninist one-party dictatorship."
+          },
+          {
+            "code": "B",
+            "label": "1917–1939 Betrayals",
+            "hint": "1918 Western intervention, Munich Appeasement (1938), and the 1939 Nazi-Soviet Pact."
+          },
+          {
+            "code": "C",
+            "label": "US Nuclear Monopoly",
+            "hint": "July 1945 Trinity test and Hiroshima left Stalin fearing atomic blackmail."
+          },
+          {
+            "code": "D",
+            "label": "Ruined Europe Vacuum",
+            "hint": "Exhausted old empires left two rival superpowers facing each other along the Elbe."
+          }
+        ],
+        "stems": "The factor deserving my largest slice is... because... Even though [other factor] created suspicion, it was [largest factor] that made rivalry unavoidable because..."
+      }
     },
     {
       "id": "lesson_2",
@@ -3646,7 +3687,7 @@ export default {
           "type": "narrative_account",
           "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
           "title": "Chronological Narrative • Beginning, Middle & Outcome (3 Short Paragraphs • 10 mins)",
-          "question": "Write a narrative account analysing how relations between the Grand Alliance deteriorated between February and August 1945.",
+          "question": "Write a narrative account analysing how relations between the Grand Alliance broke down between Yalta and Potsdam (February–August 1945).",
           "stimulus": [
             "The agreements reached at the Yalta Conference (February 1945)",
             "The successful Trinity nuclear test and the Potsdam Conference (July–August 1945)"
@@ -3685,15 +3726,13 @@ export default {
             ],
             "word_bank": [
               "Yalta Conference (Feb 1945)",
-              "Big Three",
-              "Four Zones",
               "Declaration on Liberated Europe",
               "Lublin Poles",
               "Harry S. Truman",
               "Clement Attlee",
               "Trinity atomic test",
               "Potsdam Conference",
-              "industrial reparations"
+              "reparations"
             ]
           },
           "model_answer": "In February 1945, Roosevelt, Churchill, and Stalin stayed cooperative at the Yalta Conference because Nazi Germany remained undefeated. The Big Three agreed to split Germany and Berlin into four occupation zones, join the new United Nations, and sign the Declaration on Liberated Europe promising free elections.\n\nHowever, trust quickly broke down over Poland. Having lost twenty-seven million Soviet citizens, Stalin demanded a friendly buffer zone, so Soviet police arrested sixteen non-communist London Polish leaders and backed the Lublin Communist Government. This deepened tension after Roosevelt died in April 1945, when new President Harry S. Truman scolded Foreign Minister Molotov over broken Yalta promises.\n\nWith Hitler dead and Clement Attlee replacing Churchill midway through the July 1945 Potsdam Conference, wartime unity vanished. On 16 July, America’s successful Trinity atomic test convinced Stalin that Truman intended to bully Moscow. Fierce arguments over Stalin’s demand for $10 billion in German reparations split Germany’s economy by zone, ending the Grand Alliance.",
@@ -3718,7 +3757,17 @@ export default {
               "text": "In February 1945, Roosevelt, Churchill, and Stalin stayed cooperative at the Yalta Conference because Nazi Germany remained undefeated. The Big Three agreed to split Germany and Berlin into four occupation zones, join the new United Nations, and sign the Declaration on Liberated Europe promising free elections.\n\nHowever, trust quickly broke down over Poland. Having lost twenty-seven million Soviet citizens, Stalin demanded a friendly buffer zone, so Soviet police arrested sixteen non-communist London Polish leaders and backed the Lublin Communist Government. This deepened tension after Roosevelt died in April 1945, when new President Harry S. Truman scolded Foreign Minister Molotov over broken Yalta promises.\n\nWith Hitler dead and Clement Attlee replacing Churchill midway through the July 1945 Potsdam Conference, wartime unity vanished. On 16 July, America’s successful Trinity atomic test convinced Stalin that Truman intended to bully Moscow. Fierce arguments over Stalin’s demand for $10 billion in German reparations split Germany’s economy by zone, ending the Grand Alliance.",
               "verdict": "Top Model! Three clear chronological paragraphs linking Yalta, broken promises in Poland, Truman’s arrival, the Trinity test, and Potsdam reparations in confident Year 9 prose."
             }
-          }
+          },
+          "word_bank": [
+            "Yalta Conference (Feb 1945)",
+            "Declaration on Liberated Europe",
+            "Lublin Poles",
+            "Harry S. Truman",
+            "Clement Attlee",
+            "Trinity atomic test",
+            "Potsdam Conference",
+            "reparations"
+          ]
         }
       ],
       "teacher_notes": {
@@ -3852,7 +3901,42 @@ export default {
       "enquiry_question": "Why did wartime allies turn into bitter rivals between Yalta and Potsdam?",
       "banner_caption": "Plenary Session Around the Round Table at Cecilienhof Palace, Potsdam (July 1945): Within five months of Yalta, clashes over Poland, German reparations, and America’s atomic monopoly fractured the Grand Alliance.",
       "prologue_audio": "/audio/lessons/cold_war/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "workbook_recto": {
+        "archetype": "summit_shift_matrix",
+        "live_lab": false,
+        "kicker": "Deep Thinking Lab • Summit Comparison & Voices",
+        "title": "Yalta to Potsdam Shift Matrix & Eyewitness Cross-Check (1945)",
+        "cornellBridge": "Compare February Yalta compromises against July–August Potsdam shocks from Stages 1–5 (pp. 6–7).",
+        "items": [
+          {
+            "label": "1. Leaders Round the Table",
+            "hint": "Yalta (Feb): FDR, Churchill, Stalin | Potsdam (Jul): Truman replaces FDR; Attlee replaces Churchill mid-summit.",
+            "yalta": "FDR, Churchill & Stalin (wartime partners)",
+            "potsdam": "Truman (hardline), Attlee & Stalin"
+          },
+          {
+            "label": "2. The Atomic Secret",
+            "hint": "Yalta (Feb): Germany & Japan still fighting | Potsdam (Jul): 16 July Trinity test gives Truman nuclear leverage.",
+            "yalta": "Red Army needed against Japan; no US bomb yet",
+            "potsdam": "16 July Trinity test → Truman hints “new weapon”"
+          },
+          {
+            "label": "3. Poland & Free Elections",
+            "hint": "Yalta (Feb): Declaration on Liberated Europe promised free polls | Potsdam (Jul): Pro-Soviet Lublin regime already entrenched.",
+            "yalta": "Promised broad free elections in Liberated Europe",
+            "potsdam": "Lublin Poles arrest rivals; borders shift west"
+          },
+          {
+            "label": "4. Germany & Reparations",
+            "hint": "Yalta (Feb): Agreed four Allied occupation zones + $20bn talk | Potsdam (Jul): Truman blocks heavy western industrial stripping.",
+            "yalta": "4 zones agreed; 50% of reparations to USSR",
+            "potsdam": "Zones take own reparations → Western industrial split"
+          }
+        ],
+        "extract": "Polish Government-in-Exile (13 Feb 1945): “The decisions of the Three-Power conference concerning Poland cannot be recognized... and cannot bind the Polish Nation.”  •  Dr Michihiko Hachiya, Hiroshima Diary (6 Aug 1945): “Suddenly, a strong flash of light startled me... Garden shadows disappeared.”",
+        "question": "Which single shift between February and August 1945—leaders, Poland, atomic power, or reparations—shattered the Grand Alliance fastest, and how do these voices show people on the ground paid the price?"
+      }
     },
     {
       "id": "lesson_3",
@@ -5454,80 +5538,78 @@ export default {
       },
       "tasks": [
         {
-          "id": "cold_war_l3_source_utility_berlin_blockade",
+          "id": "cold_war_l3_causal_containment_berlin",
           "type": "extended_writing",
-          "tariff": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 10 mins)",
-          "title": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 10 mins)",
-          "question": "How useful are Sources A and B for an enquiry into the reasons for the Berlin Blockade and the Allied response (1948–1949)?",
-          "stimulus": [
-            "Source A (British Foreign Secretary Ernest Bevin to the House of Commons, 30 June 1948): “The Soviet Government has severed all land and water communications to Berlin. They seek to starve two and a half million citizens into submission and force the Western Allies out. We will not be driven from Berlin. The people of Berlin will be fed and supplied by air. Every resource will be mobilised to sustain them.”",
-            "Source B (British political cartoon by David Low in the Evening Standard, July 1948): Depicts a large Soviet bear sitting across railway tracks labelled ‘Berlin Autobahn Blockade’, glaring upward in frustration as American and British transport aircraft land continuously behind him at Tempelhof Airport."
-          ],
-          "hints": [
-            "Content & Context: Evaluate Source A for Bevin’s statement of Allied resolve and the decision to supply 2.5 million West Berliners by air.",
-            "Corroborate with historical facts: Operation Vittles, 278,000 flights, Deutsche Mark introduction, and Stalin’s aim to force Allies out.",
-            "Provenance & Purpose: Analyse Bevin’s political motive to maintain parliamentary and civilian morale vs cartoon commentary in Source B."
+          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "title": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)",
+          "topic": "Enquiry 3: Iron Curtain, Containment & Berlin Blockade",
+          "question": "Explain why American containment and the Berlin Blockade (1948–1949) divided Europe into permanent rival blocs.",
+          "word_bank": [
+            "Iron Curtain",
+            "Truman Doctrine",
+            "Marshall Plan",
+            "Cominform",
+            "Deutsche Mark",
+            "Berlin Blockade (1948–49)",
+            "Operation Vittles",
+            "NATO (1949)"
           ],
           "scaffolding": {
             "structure_strip": [
               {
-                "col": "Paragraph 1: Source A (Bevin’s Commons Speech)",
-                "prompt": "Explain what Ernest Bevin’s speech reveals about Stalin’s starvation blockade and Allied resolve, noting why a public parliamentary speech downplayed early risks."
+                "col": "PEEL Paragraph 1",
+                "prompt": "Explain how Soviet salami tactics, Churchill’s Iron Curtain warning, the Truman Doctrine, and $13bn Marshall Aid sparked Cominform and split Europe economically and politically."
               },
               {
-                "col": "Paragraph 2: Source B & Overall Usefulness",
-                "prompt": "Explain how David Low’s cartoon captures the success of the Tempelhof airlift (278,000 flights), and sum up why both sources together are useful."
+                "col": "PEEL Paragraph 2",
+                "prompt": "Explain how the 1948 Deutsche Mark triggered Stalin’s Berlin Blockade, how Operation Vittles defeated it peacefully, and why Germany and Europe hardened into FRG, GDR, NATO, and the Warsaw Pact."
               }
             ],
             "sentence_starters": [
-              "Source A is useful because it shows...",
-              "This matches what we know about the time, when...",
-              "Source B is also useful because...",
-              "Taken together, both sources show..."
+              "Firstly, American containment hardened Europe’s political split because...",
+              "Specifically, the 1947 Truman Doctrine and Marshall Plan meant...",
+              "Secondly, Stalin’s 1948 Berlin Blockade turned temporary occupation zones into permanent rivals when...",
+              "As a direct result, by 1949–1955 Europe stood divided between..."
             ],
             "connective_bank": [
-              "Source A shows...",
-              "From my knowledge...",
-              "In contrast...",
-              "Because of its origin...",
-              "Taken together..."
+              "Consequently",
+              "In response",
+              "Furthermore",
+              "Ultimately"
             ],
             "word_bank": [
+              "Iron Curtain",
+              "Truman Doctrine",
+              "Marshall Plan",
+              "Cominform",
+              "Deutsche Mark",
               "Berlin Blockade (1948–49)",
               "Operation Vittles",
-              "Ernest Bevin",
-              "Tempelhof Airport",
-              "Deutsche Mark",
-              "Trizonia",
-              "Gail Halvorsen",
-              "David Low cartoon",
               "NATO (1949)"
             ]
           },
-          "model_answer": "Source A is very useful for showing Western determination during the 1948 blockade. Ernest Bevin explains that Moscow cut all routes to “starve two and a half million citizens” out, and pledges Berlin will be “supplied by air”—matching Operation Vittles, which flew 2.3 million tons of supplies over 324 days. However, speaking to Parliament in June 1948 to boost morale, Bevin omits how Britain, France, and America had provoked Stalin by forming Trizonia and introducing the Deutsche Mark.\n\nSource B adds a British press perspective. David Low’s July 1948 cartoon shows an angry Soviet bear sitting on the ‘Berlin Autobahn Blockade’ while Allied planes land at Tempelhof Airport, capturing how peaceful airpower forced Stalin to back down in May 1949.",
-          "topic": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 10 mins)",
-          "badge": "FORENSIC SOURCE UTILITY",
-          "model": "Source A is very useful for showing Western determination during the 1948 blockade. Ernest Bevin explains that Moscow cut all routes to “starve two and a half million citizens” out, and pledges Berlin will be “supplied by air”—matching Operation Vittles, which flew 2.3 million tons of supplies over 324 days. However, speaking to Parliament in June 1948 to boost morale, Bevin omits how Britain, France, and America had provoked Stalin by forming Trizonia and introducing the Deutsche Mark.\n\nSource B adds a British press perspective. David Low’s July 1948 cartoon shows an angry Soviet bear sitting on the ‘Berlin Autobahn Blockade’ while Allied planes land at Tempelhof Airport, capturing how peaceful airpower forced Stalin to back down in May 1949.",
+          "model_answer": "Firstly, Soviet control in Eastern Europe and US containment split the continent between 1946 and 1948. After Soviet \"salami tactics\" crushed rivals behind what Churchill called the \"iron curtain\", President Truman announced the 1947 Truman Doctrine and launched the $13 billion Marshall Plan to revive Western democracies. Stalin banned satellite states from accepting aid and created Cominform, before the February 1948 Prague Coup toppled Czechoslovakia’s democracy. Therefore, Europe divided into two rival political and economic systems.\n\nSecondly, the Berlin Blockade turned temporary German occupation zones into armed military camps. When Western Allies launched the new Deutsche Mark in June 1948, Stalin severed road, rail, and canal routes into West Berlin. Operation Vittles flew in 2.3 million tons of supplies over 324 days until Stalin retreated in May 1949. Consequently, Germany split into the FRG and GDR, while NATO in 1949 and the 1955 Warsaw Pact locked Europe behind rival military blocs.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Source A is useful because Ernest Bevin says the Soviets cut routes to starve Berlin and Britain will send supplies by air.\n\nSource B is useful because the cartoon shows a bear blocking railway tracks while Allied planes land at Tempelhof Airport.",
-              "verdict": "Picks out basic details from both sources, but needs exact quotes, contextual facts like Trizonia and Operation Vittles, and comments on Bevin’s purpose."
+              "text": "First, the USA tried to stop communism spreading through the 1947 Truman Doctrine and Marshall Plan, which offered money to rebuild Western Europe. Stalin stopped Eastern countries from taking this help and kept strict control.\n\nSecond, in 1948 Stalin blocked roads and trains into West Berlin, so Western planes flew in food and coal during the Berlin Airlift. Soon after, Germany split in two and NATO was created.",
+              "verdict": "Describes Marshall Aid and the Berlin Airlift simply, but needs exact terms (Cominform, Deutsche Mark, FRG/GDR) and causal links explaining how zones hardened into rival blocs."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "Source A is useful because British Foreign Secretary Ernest Bevin states that Moscow cut land and water routes to “starve two and a half million citizens” and force the Allies out. He promises Berlin will be “supplied by air”, which matches Operation Vittles.\n\nSource B is useful because David Low’s July 1948 cartoon shows a Soviet bear stuck on blocked tracks while planes land at Tempelhof Airport, showing the airlift beating the blockade.",
-              "verdict": "Uses a direct quote from Source A and clear details from Low’s cartoon, linking to Operation Vittles. Explain why Bevin left out the Deutsche Mark and add airlift figures for Top Model."
+              "text": "Firstly, American containment hardened Europe’s division between 1946 and 1948. After Churchill warned of an \"iron curtain\", the 1947 Truman Doctrine promised aid to free nations and the Marshall Plan shipped $13 billion to Western Europe. Stalin refused this aid and set up Cominform to control Eastern parties. As a result, Eastern and Western Europe pulled sharply apart.\n\nSecondly, the 1948–1949 Berlin Blockade made the split permanent. Stalin blocked roads and railways into West Berlin after the West created the Deutsche Mark, so Operation Vittles kept the city fed by air for 324 days. Therefore, Germany split into West and East Germany, and twelve states formed NATO in 1949.",
+              "verdict": "Good causal explanation connecting the Truman Doctrine, Marshall Plan, Cominform, Operation Vittles, and NATO. Add the Prague Coup (1948), 2.3 million tons, and the 1955 Warsaw Pact for Top Model."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "Source A is very useful for showing Western determination during the 1948 blockade. Ernest Bevin explains that Moscow cut all routes to “starve two and a half million citizens” out, and pledges Berlin will be “supplied by air”—matching Operation Vittles, which flew 2.3 million tons of supplies over 324 days. However, speaking to Parliament in June 1948 to boost morale, Bevin omits how Britain, France, and America had provoked Stalin by forming Trizonia and introducing the Deutsche Mark.\n\nSource B adds a British press perspective. David Low’s July 1948 cartoon shows an angry Soviet bear sitting on the ‘Berlin Autobahn Blockade’ while Allied planes land at Tempelhof Airport, capturing how peaceful airpower forced Stalin to back down in May 1949.",
-              "verdict": "Top Model! Grounds both sources with exact quotes and visual details, tests Bevin’s speech against Trizonia and the Deutsche Mark, and sets Low’s cartoon in the 324-day airlift."
+              "text": "Firstly, Soviet control in Eastern Europe and US containment split the continent between 1946 and 1948. After Soviet \"salami tactics\" crushed rivals behind what Churchill called the \"iron curtain\", President Truman announced the 1947 Truman Doctrine and launched the $13 billion Marshall Plan to revive Western democracies. Stalin banned satellite states from accepting aid and created Cominform, before the February 1948 Prague Coup toppled Czechoslovakia’s democracy. Therefore, Europe divided into two rival political and economic systems.\n\nSecondly, the Berlin Blockade turned temporary German occupation zones into armed military camps. When Western Allies launched the new Deutsche Mark in June 1948, Stalin severed road, rail, and canal routes into West Berlin. Operation Vittles flew in 2.3 million tons of supplies over 324 days until Stalin retreated in May 1949. Consequently, Germany split into the FRG and GDR, while NATO in 1949 and the 1955 Warsaw Pact locked Europe behind rival military blocs.",
+              "verdict": "Top Model! Explains clearly how containment, Cominform, the Berlin Blockade, and twin 1949–1955 alliances divided Europe permanently."
             }
-          }
+          },
+          "model": "Firstly, Soviet control in Eastern Europe and US containment split the continent between 1946 and 1948. After Soviet \"salami tactics\" crushed rivals behind what Churchill called the \"iron curtain\", President Truman announced the 1947 Truman Doctrine and launched the $13 billion Marshall Plan to revive Western democracies. Stalin banned satellite states from accepting aid and created Cominform, before the February 1948 Prague Coup toppled Czechoslovakia’s democracy. Therefore, Europe divided into two rival political and economic systems.\n\nSecondly, the Berlin Blockade turned temporary German occupation zones into armed military camps. When Western Allies launched the new Deutsche Mark in June 1948, Stalin severed road, rail, and canal routes into West Berlin. Operation Vittles flew in 2.3 million tons of supplies over 324 days until Stalin retreated in May 1949. Consequently, Germany split into the FRG and GDR, while NATO in 1949 and the 1955 Warsaw Pact locked Europe behind rival military blocs."
         }
       ],
       "teacher_notes": {
@@ -5661,7 +5743,39 @@ export default {
       "enquiry_question": "How did containment and the Berlin Blockade divide Europe into rival blocs?",
       "banner_caption": "Expanding Tempelhof Runway Under Approaching USAF C-54 Skymaster During the Berlin Airlift (1948, U.S. Air Force): Western airpower supplied 2.5 million West Berliners for 324 days to defeat Stalin’s land blockade.",
       "prologue_audio": "/audio/lessons/cold_war/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "workbook_recto": {
+        "archetype": "map_and_source",
+        "live_lab": false,
+        "kicker": "Deep Thinking Lab • Geopolitical Atlas & Civic Voice",
+        "title": "Divided Europe: Mapping the Iron Curtain & Berlin Airlift (1946–55)",
+        "cornellBridge": "Trace how Fulton, Truman Doctrine, Cominform, and Operation Vittles turned zones into blocs (pp. 10–11).",
+        "mapTask": {
+          "map_svg_url": "/images/cold_war/maps/ks3_cw_map_l3_iron_curtain_berlin_airlift_1946_49.svg",
+          "map_alt": "KS3 GIS Atlas Map: Divided Europe, Iron Curtain, Marshall Aid and Berlin Airlift (1946–55)",
+          "prompt": "Study the GIS Europe map and inset Berlin corridors, then record one exact geographic proof for each feature:",
+          "boxes": [
+            {
+              "leg": "1. Iron Curtain Line (Stettin → Trieste)",
+              "placeholder": "Name 2 Soviet satellite capitals inside the Eastern Bloc..."
+            },
+            {
+              "leg": "2. Containment Aid ($13bn Marshall Plan)",
+              "placeholder": "Which threatened southern states triggered 1947 Truman aid?"
+            },
+            {
+              "leg": "3. West Berlin Air Corridors (1948–49)",
+              "placeholder": "Why was West Berlin vulnerable 100 miles inside Soviet territory?"
+            }
+          ]
+        },
+        "sourceTask": {
+          "badge": "Civic Voice • Berlin, 9 September 1948",
+          "highlightPrompt": "Underline Two Urgent Phrases Asking the West Not to Retreat",
+          "attribution": "Mayor Ernst Reuter Addressing 300,000 West Berliners During Stalin’s Blockade",
+          "extract": "“You peoples of the world, you people of America, of England, of France, look on this city, and recognize that this city, this people, must not be abandoned — cannot be abandoned!”"
+        }
+      }
     },
     {
       "id": "lesson_4",
@@ -7291,7 +7405,7 @@ export default {
       "tasks": [
         {
           "id": "cold_war_l4_evaluative_essay_cuban_crisis",
-          "type": "extended_writing",
+          "type": "evaluative_essay",
           "tariff": "Judgement Essay • Agree, Disagree & Verdict (Agree / Disagree / Verdict • 15 mins)",
           "title": "Judgement Essay • Agree, Disagree & Verdict (Agree / Disagree / Verdict • 15 mins)",
           "question": "‘President Kennedy’s decisive leadership and naval quarantine were the main reasons the Cuban Missile Crisis was resolved peacefully.’ How far do you agree?",
@@ -7316,7 +7430,7 @@ export default {
               },
               {
                 "col": "Final Verdict (2–3 Sentences)",
-                "prompt": "State clearly how far you agree overall (avoid 50/50) and explain WHY either Kennedy’s restraint or mutual compromise under nuclear fear mattered most."
+                "prompt": "State clearly how far you agree overall (avoid 50/50), judging why either Kennedy’s restraint or mutual compromise under nuclear fear mattered most."
               }
             ],
             "sentence_starters": [
@@ -7337,12 +7451,9 @@ export default {
               "ExComm",
               "naval quarantine",
               "Operation Anadyr",
-              "Nikita Khrushchev",
-              "Jupiter missiles (Turkey)",
-              "Robert Kennedy",
-              "Anatoly Dobrynin",
-              "Vasili Arkhipov (B-59)",
               "DEFCON 2",
+              "Vasili Arkhipov (B-59)",
+              "Jupiter missiles (Turkey)",
               "Moscow-Washington Hotline"
             ]
           },
@@ -7368,7 +7479,17 @@ export default {
               "text": "On the one hand, Kennedy’s restraint and naval quarantine were vital for avoiding immediate war in October 1962. When Major Richard Heyser’s U-2 photos revealed Soviet missiles at San Cristóbal, military chiefs on ExComm urged airstrikes and invasion. Kennedy refused, fearing raids would kill Russian crews and spark a Soviet attack on West Berlin. His 22 October naval quarantine stopped Soviet weapon ships without declaring war, buying crucial time even at DEFCON 2.\n\nOn the other hand, the blockade alone could not end the crisis without Soviet restraint and mutual compromise. On “Black Saturday”, 27 October, Vasili Arkhipov calmly refused permission to fire a nuclear torpedo from submarine B-59. That night, Robert Kennedy and Ambassador Anatoly Dobrynin struck a deal: Khrushchev withdrew Cuban missiles under UN checks in exchange for an American pledge not to invade Cuba and a secret withdrawal of Jupiter missiles from Turkey.\n\nOverall, I only partly agree. While Kennedy’s quarantine prevented an immediate clash, peace was ultimately secured by shared nuclear terror, Arkhipov’s nerve, and the two-way missile swap between Washington and Moscow.",
               "verdict": "Top Model! Weighs Kennedy’s ExComm restraint and quarantine against Arkhipov’s B-59 decision and the secret Dobrynin-Turkey missile swap in clear, well-judged Year 9 prose."
             }
-          }
+          },
+          "word_bank": [
+            "Cuban Missile Crisis (1962)",
+            "ExComm",
+            "naval quarantine",
+            "Operation Anadyr",
+            "DEFCON 2",
+            "Vasili Arkhipov (B-59)",
+            "Jupiter missiles (Turkey)",
+            "Moscow-Washington Hotline"
+          ]
         }
       ],
       "teacher_notes": {
@@ -7502,7 +7623,48 @@ export default {
       "enquiry_question": "How close did Cuba bring nuclear war in 1962—and how was it avoided?",
       "banner_caption": "White House ExComm Deliberations During the Cuban Missile Crisis (29 October 1962, Cecil Stoughton, JFK Library): Thirteen days on the brink of nuclear war at DEFCON 2.",
       "prologue_audio": "/audio/lessons/cold_war/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "workbook_recto": {
+        "archetype": "living_graph",
+        "live_lab": true,
+        "live_room_code": "CUBA",
+        "kicker": "Deep Thinking Lab • Crisis Escalation Curve",
+        "title": "Thirteen Days on the Brink: Cuban Missile Crisis Living Graph (1959–62)",
+        "cornellBridge": "Plot nuclear risk (0–10) across Stages 1–5 (pp. 14–15) and judge where humanity came closest to war.",
+        "stepHint": "nuclear risk (0–10)",
+        "pinStepLabel": "4. Circle your Point of No Return",
+        "yAxisTitle": "NUCLEAR ESCALATION RISK (0–10)",
+        "yAxisLabels": {
+          "0": "0 — Stable Peace",
+          "2": "2 — Diplomatic Chill",
+          "4": "4 — Covert Arms",
+          "6": "6 — Naval Quarantine",
+          "8": "8 — DEFCON 2 Brink",
+          "10": "10 — Nuclear Launch"
+        },
+        "events": [
+          {
+            "stage": "Stage 1",
+            "label": "1959 Castro & Soviet Trade"
+          },
+          {
+            "stage": "Stage 2",
+            "label": "1961 Bay of Pigs & Anadyr"
+          },
+          {
+            "stage": "Stage 3",
+            "label": "14 Oct U-2 Photo Discovery"
+          },
+          {
+            "stage": "Stage 4",
+            "label": "22 Oct Naval Quarantine & DEFCON 2"
+          },
+          {
+            "stage": "Stage 5",
+            "label": "27 Oct Sub B-59 & Turkey Swap"
+          }
+        ]
+      }
     },
     {
       "id": "lesson_5",
@@ -7852,25 +8014,22 @@ export default {
           "source": {
             "id": "cw_l5_src_c",
             "letter": "C",
-            "type": "visual",
-            "title": "Source C (Battlefield Medicine & Diary Plate): Frontline Medical Evacuation and Battlefield Trauma in Vietnam (1966)",
+            "type": "text",
+            "title": "Source C (Wartime Bunker Diary): Dr Đặng Thùy Trâm’s Field Hospital Diary, Quảng Ngãi Province (15 April 1968)",
             "text": "15 April 1968: The B-52 bombers came again at dawn. The earth trembled like an earthquake. The operating bunker filled with dust and smoke, choking us as we amputated the crushed leg of a sixteen-year-old guerrilla fighter. There was no morphine left. He gripped my hand with all his strength and did not cry out. How much blood must this small country shed for independence? Why do the Americans come here from ten thousand miles away to destroy our villages with fire? Sometimes I feel my heart will burst with grief for our youth. But we will endure. Even if the forest is burned to ashes, our people will rebuild our fatherland.",
-            "caption": "Frontline combat medic SP4 Lee C. Pugh (101st Airborne Division) treats a battlefield leg wound in South Vietnam (September 1967, NARA), illustrating the acute medical trauma documented across wartime Vietnam diaries.",
-            "citation": "Đặng Thùy Trâm, Last Night I Dreamed of Peace (Random House / Vietnam Center and Sam Johnson Archive, Texas Tech University).",
+            "caption": "Extract from the pocket diary kept by young North Vietnamese surgeon Dr Đặng Thùy Trâm inside an underground jungle clinic (April 1968).",
+            "citation": "Đặng Thùy Trâm, Last Night I Dreamed of Peace (Vietnam Center and Sam Johnson Archive, Texas Tech University).",
             "provenance": "Written in a pocket notebook in an underground bunker hospital in Quảng Ngãi Province, 1968; captured by US soldiers in 1970 and preserved by military intelligence.",
             "context": "Dr. Trâm’s diary was saved from burning by an American intelligence officer who was told by his translator: 'Do not burn this, it already has fire in it.' It gives an extraordinary, deeply human voice to the Vietnamese fighters who endured relentless American bombing.",
-            "question": "How do wartime medical diaries and photographs capture the devastating human cost of high-intensity aerial bombing and artillery?",
+            "question": "How does Dr Trâm’s private diary reveal the human reality of US bombing and challenge one-sided Western accounts of the war?",
             "disciplinary_focus": "Grassroots Voice, Emotional Reality & Counter-Narrative",
-            "image": "/images/upgraded/ks3-modern/cw_l5_src_c_vietnam_combat_medic_1967.jpg",
-            "src": "/images/upgraded/ks3-modern/cw_l5_src_c_vietnam_combat_medic_1967.jpg",
             "question_badge": "VIETNAMESE PERSPECTIVE",
-            "model_answer": "They document horrific civilian and soldier casualties, severe shrapnel wounds, and the deep sorrow of watching teenage fighters die in makeshift jungle aid stations.",
+            "model_answer": "Her diary shows teenage Vietnamese fighters enduring amputations without morphine beneath B-52 raids, revealing fierce grief and endurance rather than faceless enemy numbers.",
             "source_context": "Dr. Trâm’s diary was saved from burning by an American intelligence officer who was told by his translator: 'Do not burn this, it already has fire in it.' It gives an extraordinary, deeply human voice to the Vietnamese fighters who endured relentless American bombing.",
             "teacher_notes": {
               "source_context": "Dr. Trâm’s diary was saved from burning by an American intelligence officer who was told by his translator: 'Do not burn this, it already has fire in it.' It gives an extraordinary, deeply human voice to the Vietnamese fighters who endured relentless American bombing. **Hinge Question:** How does reading a young Vietnamese doctor’s private diary challenge the one-sided view of the Vietnam War often shown in Western movies?",
               "hinge_question": "How does reading a young Vietnamese doctor’s private diary challenge the one-sided view of the Vietnam War often shown in Western movies?"
             },
-            "image_alt": "U.S. Army combat photograph showing medic SP4 Lee C. Pugh of the 101st Airborne Division bandaging a wounded infantryman’s leg in tall jungle grass in South Vietnam in September 1967",
             "studio_audio": "/audio/sources/cold_war/lesson_5_sC.mp3",
             "studio_voice_label": "Frontline Medical Evacuation and…"
           },
@@ -7894,16 +8053,16 @@ export default {
             "title": "Source D (Guerrilla Warfare Tactics Plate): Subterranean Warfare: US Engineer 'Tunnel Rat' Entering Viet Cong Tunnel Complex (1967)",
             "caption": "A US Army combat engineer 'tunnel rat' armed with a flashlight and pistol prepares to descend into a concealed trapdoor of the vast Củ Chi subterranean guerrilla tunnel network during Operation Cedar Falls (1967).",
             "citation": "US Army Signal Corps (NARA ARC 530612) / National Archives and Records Administration.",
-            "provenance": "Photographed by an official US Army combat photographer during an airmobile assault operation in Binh Dinh Province, South Vietnam, 1966.",
-            "context": "The helicopter defined the Vietnam War. Over 7,000 Hueys were deployed to airlift troops into inaccessible jungles, evacuate the wounded within minutes, and deliver massive firepower.",
+            "provenance": "Photographed by a US Army Signal Corps combat photographer during Operation Cedar Falls near Củ Chi, northwest of Saigon, January 1967.",
+            "context": "The Vietcong dug over 250 kilometres of multi-level underground tunnels at Củ Chi with hospitals, kitchens, and booby-trapped entrances to survive US artillery and air strikes.",
             "question": "What made the Viet Cong's elaborate underground tunnel networks so effective against overwhelming American firepower and air superiority?",
             "disciplinary_focus": "Military Technology & Asymmetric Stalemate",
             "question_badge": "GUERRILLA WARFARE",
             "model_answer": "The subterranean tunnels allowed Viet Cong guerrillas to vanish underground beneath US artillery and air strikes, launch surprise ambushes at point-blank range, and safely store ammunition and medical supplies.",
-            "source_context": "The helicopter defined the Vietnam War. Over 7,000 Hueys were deployed to airlift troops into inaccessible jungles, evacuate the wounded within minutes, and deliver massive firepower.",
+            "source_context": "The Vietcong dug over 250 kilometres of multi-level underground tunnels at Củ Chi with hospitals, kitchens, and booby-trapped entrances to survive US artillery and air strikes.",
             "teacher_notes": {
-              "source_context": "The helicopter defined the Vietnam War. Over 7,000 Hueys were deployed to airlift troops into inaccessible jungles, evacuate the wounded within minutes, and deliver massive firepower. **Hinge Question:** The US military flew over 36 million helicopter sorties in Vietnam. Why was overwhelming technological mobility still not enough to win the war?",
-              "hinge_question": "The US military flew over 36 million helicopter sorties in Vietnam. Why was overwhelming technological mobility still not enough to win the war?"
+              "source_context": "The Vietcong dug over 250 kilometres of multi-level underground tunnels at Củ Chi with hospitals, kitchens, and booby-trapped entrances to survive US artillery and air strikes. **Hinge Question:** Why did cramped underground tunnels and pistol-armed \"tunnel rats\" turn America’s huge firepower advantage into a deadly stalemate?",
+              "hinge_question": "Why did cramped underground tunnels and pistol-armed \"tunnel rats\" turn America’s huge firepower advantage into a deadly stalemate?"
             }
           },
           "image": "/images/ks3_cold_war/cw_l5_b3_huey_combat_landing_vietnam.jpg",
@@ -8026,25 +8185,22 @@ export default {
         {
           "id": "cw_l5_src_c",
           "letter": "C",
-          "type": "visual",
-          "title": "Source C (Battlefield Medicine & Diary Plate): Frontline Medical Evacuation and Wartime Trauma in Vietnam (1967–1968)",
+          "type": "text",
+          "title": "Source C (Wartime Bunker Diary): Dr Đặng Thùy Trâm’s Field Hospital Diary, Quảng Ngãi Province (15 April 1968)",
           "text": "15 April 1968: The B-52 bombers came again at dawn. The earth trembled like an earthquake. The operating bunker filled with dust and smoke, choking us as we amputated the crushed leg of a sixteen-year-old guerrilla fighter. There was no morphine left. He gripped my hand with all his strength and did not cry out. How much blood must this small country shed for independence? Why do the Americans come here from ten thousand miles away to destroy our villages with fire? Sometimes I feel my heart will burst with grief for our youth. But we will endure. Even if the forest is burned to ashes, our people will rebuild our fatherland.",
-          "caption": "Frontline combat medic SP4 Lee C. Pugh (101st Airborne Division) treats a battlefield leg wound in South Vietnam (September 1967, NARA), illustrating the acute medical trauma documented across wartime Vietnam diaries.",
-          "citation": "Đặng Thùy Trâm, Last Night I Dreamed of Peace (Vietnam Center and Sam Johnson Archive, Texas Tech University); Combat Medic Photo: US National Archives (NARA, Sept 1967).",
+          "caption": "Extract from the pocket diary kept by young North Vietnamese surgeon Dr Đặng Thùy Trâm inside an underground jungle clinic (April 1968).",
+          "citation": "Đặng Thùy Trâm, Last Night I Dreamed of Peace (Vietnam Center and Sam Johnson Archive, Texas Tech University).",
           "provenance": "Written in a pocket notebook in an underground bunker hospital in Quảng Ngãi Province, 1968; captured by US soldiers in 1970 and preserved by military intelligence.",
           "context": "Dr. Trâm’s diary was saved from burning by an American intelligence officer who was told by his translator: 'Do not burn this, it already has fire in it.' It gives an extraordinary, deeply human voice to the Vietnamese fighters who endured relentless American bombing.",
-          "question": "How do wartime medical diaries and photographs capture the devastating human cost of high-intensity aerial bombing and artillery?",
+          "question": "How does Dr Trâm’s private diary reveal the human reality of US bombing and challenge one-sided Western accounts of the war?",
           "disciplinary_focus": "Grassroots Voice, Emotional Reality & Counter-Narrative",
-          "image": "/images/upgraded/ks3-modern/cw_l5_src_c_vietnam_combat_medic_1967.jpg",
-          "src": "/images/upgraded/ks3-modern/cw_l5_src_c_vietnam_combat_medic_1967.jpg",
           "question_badge": "VIETNAMESE PERSPECTIVE",
-          "model_answer": "They document horrific civilian and soldier casualties, severe shrapnel wounds, and the deep sorrow of watching teenage fighters die in makeshift jungle aid stations.",
+          "model_answer": "Her diary shows teenage Vietnamese fighters enduring amputations without morphine beneath B-52 raids, revealing fierce grief and endurance rather than faceless enemy numbers.",
           "source_context": "Dr. Trâm’s diary was saved from burning by an American intelligence officer who was told by his translator: 'Do not burn this, it already has fire in it.' It gives an extraordinary, deeply human voice to the Vietnamese fighters who endured relentless American bombing.",
           "teacher_notes": {
             "source_context": "Dr. Trâm’s diary was saved from burning by an American intelligence officer who was told by his translator: 'Do not burn this, it already has fire in it.' It gives an extraordinary, deeply human voice to the Vietnamese fighters who endured relentless American bombing. **Hinge Question:** How does reading a young Vietnamese doctor’s private diary challenge the one-sided view of the Vietnam War often shown in Western movies?",
             "hinge_question": "How does reading a young Vietnamese doctor’s private diary challenge the one-sided view of the Vietnam War often shown in Western movies?"
           },
-          "image_alt": "U.S. Army combat photograph showing medic SP4 Lee C. Pugh of the 101st Airborne Division bandaging a wounded infantryman’s leg in tall jungle grass in South Vietnam in September 1967",
           "studio_audio": "/audio/sources/cold_war/lesson_5_sC.mp3",
           "studio_voice_label": "Frontline Medical Evacuation and…"
         },
@@ -8057,16 +8213,16 @@ export default {
           "title": "Source D (Guerrilla Warfare Tactics Plate): Subterranean Warfare: US Engineer 'Tunnel Rat' Entering Viet Cong Tunnel Complex (1967)",
           "caption": "A US Army combat engineer 'tunnel rat' armed with a flashlight and pistol prepares to descend into a concealed trapdoor of the vast Củ Chi subterranean guerrilla tunnel network during Operation Cedar Falls (1967).",
           "citation": "US Army Signal Corps (NARA ARC 530612) / National Archives and Records Administration.",
-          "provenance": "Photographed by an official US Army combat photographer during an airmobile assault operation in Binh Dinh Province, South Vietnam, 1966.",
-          "context": "The helicopter defined the Vietnam War. Over 7,000 Hueys were deployed to airlift troops into inaccessible jungles, evacuate the wounded within minutes, and deliver massive firepower.",
+          "provenance": "Photographed by a US Army Signal Corps combat photographer during Operation Cedar Falls near Củ Chi, northwest of Saigon, January 1967.",
+          "context": "The Vietcong dug over 250 kilometres of multi-level underground tunnels at Củ Chi with hospitals, kitchens, and booby-trapped entrances to survive US artillery and air strikes.",
           "question": "What made the Viet Cong's elaborate underground tunnel networks so effective against overwhelming American firepower and air superiority?",
           "disciplinary_focus": "Military Technology & Asymmetric Stalemate",
           "question_badge": "GUERRILLA WARFARE",
           "model_answer": "The subterranean tunnels allowed Viet Cong guerrillas to vanish underground beneath US artillery and air strikes, launch surprise ambushes at point-blank range, and safely store ammunition and medical supplies.",
-          "source_context": "The helicopter defined the Vietnam War. Over 7,000 Hueys were deployed to airlift troops into inaccessible jungles, evacuate the wounded within minutes, and deliver massive firepower.",
+          "source_context": "The Vietcong dug over 250 kilometres of multi-level underground tunnels at Củ Chi with hospitals, kitchens, and booby-trapped entrances to survive US artillery and air strikes.",
           "teacher_notes": {
-            "source_context": "The helicopter defined the Vietnam War. Over 7,000 Hueys were deployed to airlift troops into inaccessible jungles, evacuate the wounded within minutes, and deliver massive firepower. **Hinge Question:** The US military flew over 36 million helicopter sorties in Vietnam. Why was overwhelming technological mobility still not enough to win the war?",
-            "hinge_question": "The US military flew over 36 million helicopter sorties in Vietnam. Why was overwhelming technological mobility still not enough to win the war?"
+            "source_context": "The Vietcong dug over 250 kilometres of multi-level underground tunnels at Củ Chi with hospitals, kitchens, and booby-trapped entrances to survive US artillery and air strikes. **Hinge Question:** Why did cramped underground tunnels and pistol-armed \"tunnel rats\" turn America’s huge firepower advantage into a deadly stalemate?",
+            "hinge_question": "Why did cramped underground tunnels and pistol-armed \"tunnel rats\" turn America’s huge firepower advantage into a deadly stalemate?"
           }
         },
         {
@@ -9136,16 +9292,13 @@ export default {
               "Finally..."
             ],
             "word_bank": [
+              "Dien Bien Phu (1954)",
               "Geneva Accords (1954)",
               "17th Parallel",
               "Domino Theory",
               "Ho Chi Minh & Viet Minh",
-              "South Vietnam",
-              "military advisers",
               "Gulf of Tonkin Incident (1964)",
-              "Lyndon B. Johnson",
               "Operation Rolling Thunder",
-              "William Westmoreland",
               "Tet Offensive (1968)"
             ]
           },
@@ -9171,7 +9324,17 @@ export default {
               "text": "American involvement began after Ho Chi Minh’s Viet Minh defeated France at Dien Bien Phu in May 1954. That summer’s Geneva Accords temporarily split Vietnam along the 17th parallel. Fearing Ho would win unity elections and trigger the Domino Theory across Southeast Asia, Washington backed an anti-communist government in South Vietnam.\n\nA decisive turning point arrived in August 1964 during the Gulf of Tonkin incident. Following naval clashes off North Vietnam, Congress granted President Lyndon B. Johnson sweeping war powers, transforming financial backing into direct American combat escalation.\n\nAs a result, over 500,000 US combat troops were soon fighting Vietcong guerrillas hidden in jungle trails and the Cu Chi tunnels. American forces answered with helicopter raids, napalm firebombs, and Agent Orange, driving angry villagers toward the rebels. Escalation peaked with the January 1968 Tet Offensive across over a hundred cities; although US troops retook every town, televised fighting inside the US Embassy shattered support in Washington.",
               "verdict": "Top Model! Three tightly linked chronological paragraphs tracing 1954–1968 with exact Lesson 5 names, dates, and tactics from Dien Bien Phu to the Tet Offensive."
             }
-          }
+          },
+          "word_bank": [
+            "Dien Bien Phu (1954)",
+            "Geneva Accords (1954)",
+            "17th Parallel",
+            "Domino Theory",
+            "Ho Chi Minh & Viet Minh",
+            "Gulf of Tonkin Incident (1964)",
+            "Operation Rolling Thunder",
+            "Tet Offensive (1968)"
+          ]
         }
       ],
       "teacher_notes": {
@@ -9305,7 +9468,39 @@ export default {
       "enquiry_question": "Why did the Cold War turn into deadly wars in Korea and Vietnam?",
       "banner_caption": "U.S. Army UH-1 Huey Helicopters Lifting Off Over Lai Khe, South Vietnam (1967, U.S. Army): Superpower containment turned hot across Cold War battlefields in Korea and Vietnam.",
       "prologue_audio": "/audio/lessons/cold_war/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "workbook_recto": {
+        "archetype": "map_and_source",
+        "live_lab": false,
+        "kicker": "Deep Thinking Lab • Proxy Atlas & Local Perspectives",
+        "title": "Cold War in Asia: Domino Theory vs Local Endurance (1950–75)",
+        "cornellBridge": "Cross-check Korea and Vietnam geography (pp. 20–21) with eyewitness voices from Seoul and Quảng Ngãi.",
+        "mapTask": {
+          "map_svg_url": "/images/cold_war/maps/ks3_cw_map_l5_asia_proxy_wars_korea_vietnam_1950_75.svg",
+          "map_alt": "KS3 GIS Atlas Map: Cold War Proxy Wars in Korea and Vietnam (1949–1975)",
+          "prompt": "Study the GIS Asia Proxy Wars map, then trace three geographical features explaining superpower limits:",
+          "boxes": [
+            {
+              "leg": "1. Korean DMZ (38th Parallel, 1950–53)",
+              "placeholder": "Why did China cross the Yalu River in November 1950?"
+            },
+            {
+              "leg": "2. Divided Vietnam (17th Parallel, 1954)",
+              "placeholder": "Which 1954 battle and treaty split North and South Vietnam?"
+            },
+            {
+              "leg": "3. Ho Chi Minh Trail & Củ Chi Tunnels",
+              "placeholder": "How did jungle routes bypass conventional US bombing?"
+            }
+          ]
+        },
+        "sourceTask": {
+          "badge": "Dual Perspectives • White House vs Underground Clinic",
+          "highlightPrompt": "Underline One Phrase of US Strategy and One Phrase of Vietnamese Endurance",
+          "attribution": "Eisenhower’s Falling Dominoes (Apr 1954) vs Dr Đặng Thùy Trâm’s Bunker Diary (15 Apr 1968)",
+          "extract": "Eisenhower (1954): “You have a row of dominoes set up, you knock over the first one... the loss of Indochina will cause the fall of South-East Asia.”  •  Dr Đặng Thùy Trâm (1968): “Why do the Americans come here from ten thousand miles away to destroy our villages with fire? ... Even if the forest is burned to ashes, our people will rebuild.”"
+        }
+      }
     },
     {
       "id": "lesson_6",
@@ -10786,7 +10981,7 @@ export default {
       "tasks": [
         {
           "id": "cold_war_l6_evaluative_essay_gorbachev",
-          "type": "extended_writing",
+          "type": "evaluative_essay",
           "tariff": "Judgement Essay • Agree, Disagree & Verdict (Agree / Disagree / Verdict • 15 mins)",
           "title": "Judgement Essay • Agree, Disagree & Verdict (Agree / Disagree / Verdict • 15 mins)",
           "question": "‘The reform policies of Mikhail Gorbachev were the main reason for the collapse of Soviet power in Eastern Europe between 1985 and 1989.’ How far do you agree?",
@@ -10831,13 +11026,10 @@ export default {
               "Mikhail Gorbachev (1985)",
               "Glasnost",
               "Perestroika",
-              "Brezhnev Doctrine",
               "Sinatra Doctrine",
               "Solidarity (Solidarność)",
               "Lech Wałęsa",
-              "Ronald Reagan",
               "Strategic Defence Initiative (SDI)",
-              "Günter Schabowski",
               "Fall of the Berlin Wall (9 Nov 1989)"
             ]
           },
@@ -10863,7 +11055,17 @@ export default {
               "text": "On the one hand, Mikhail Gorbachev’s reforms after March 1985 removed the fear holding the Soviet bloc together. Glasnost (“openness”) permitted honest debate and criticism, while Perestroika (“restructuring”) disrupted state supplies and weakened Party control. Most decisively, Gorbachev scrapped the Brezhnev Doctrine for the “Sinatra Doctrine”, letting satellite nations choose their own path without Soviet tanks.\n\nOn the other hand, Gorbachev only attempted reform because Soviet power was already hollowed out by economic crisis and popular defiance. Years of Brezhnev-era stagnation, a quarter of national wealth spent on weapons, the ten-year Afghanistan war against US-armed mujahideen, and Reagan’s 1983 Strategic Defence Initiative (“Star Wars”) left Moscow overstretched. Meanwhile, Lech Wałęsa’s Solidarity won Poland’s June 1989 elections, Hungary cut its Austrian border fence, and crowds breached the Berlin Wall on 9 November 1989 after Günter Schabowski’s accidental television announcement.\n\nOverall, I mostly agree with the statement. Long-term bankruptcy and brave protestors created the crisis, yet Eastern Europe’s regimes only fell swiftly and peacefully in 1989 because Gorbachev refused to send in the Red Army.",
               "verdict": "Top Model! Balances Gorbachev’s Glasnost, Perestroika, and Sinatra Doctrine against Soviet stagnation, Afghanistan, SDI, Solidarity, and 9 November 1989 with a sharp, sustained verdict."
             }
-          }
+          },
+          "word_bank": [
+            "Mikhail Gorbachev (1985)",
+            "Glasnost",
+            "Perestroika",
+            "Sinatra Doctrine",
+            "Solidarity (Solidarność)",
+            "Lech Wałęsa",
+            "Strategic Defence Initiative (SDI)",
+            "Fall of the Berlin Wall (9 Nov 1989)"
+          ]
         }
       ],
       "teacher_notes": {
@@ -10997,7 +11199,23 @@ export default {
       "enquiry_question": "Why did Soviet rule in Eastern Europe—and the USSR itself—collapse by 1991?",
       "banner_caption": "Crowds Gathered Beside the Breached Berlin Wall at Potsdamer Platz (November 1989, U.S. Department of Defense): People power and Gorbachev’s reforms brought down the Iron Curtain peacefully.",
       "prologue_audio": "/audio/lessons/cold_war/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian"
+      "prologue_voice_label": "Studio Cold-Open · Historian",
+      "workbook_recto": {
+        "archetype": "weighing_pyramid",
+        "live_lab": true,
+        "live_room_code": "WALL",
+        "kicker": "Deep Thinking Lab • Factor Priority Pyramid",
+        "title": "Why Did Soviet Rule Collapse? 3-Tier Priority Pyramid (1985–91)",
+        "cornellBridge": "Weigh Gorbachev’s reforms, economic drain, and Eastern European people power from your notes (pp. 24–25).",
+        "cards": [
+          "[1] Gorbachev’s Glasnost & Perestroika Reforms (1985+)",
+          "[2] Ending the Brezhnev Doctrine (1989 “Sinatra Doctrine”)",
+          "[3] Afghan Quagmire & Reagan’s SDI Arms Race Costs",
+          "[4] People Power: Poland’s Solidarity & Leipzig Marches",
+          "[5] Schabowski’s 9 Nov 1989 Border Mistake in Berlin",
+          "[6] Chronic Soviet Stagnation & Consumer Shortages"
+        ]
+      }
     },
     {
       "id": "lesson_7",
@@ -12490,7 +12708,7 @@ export default {
       "tasks": [
         {
           "id": "cold_war_l7_evaluative_essay_synoptic",
-          "type": "extended_writing",
+          "type": "evaluative_essay",
           "tariff": "Judgement Essay • Agree, Disagree & Verdict (Agree / Disagree / Verdict • 15 mins)",
           "title": "Judgement Essay • Agree, Disagree & Verdict (Agree / Disagree / Verdict • 15 mins)",
           "question": "‘The Cold War was characterised far more by brutal global violence than by peaceful superpower coexistence.’ How far do you agree?",
@@ -12515,7 +12733,7 @@ export default {
               },
               {
                 "col": "Final Verdict (2–3 Sentences)",
-                "prompt": "State clearly how far you agree overall (avoid 50/50) and explain why the war was only \"cold\" in Europe and North America while deadly hot across the wider world."
+                "prompt": "State clearly how far you agree overall (avoid 50/50), proving why the war was only \"cold\" in Europe and North America while deadly hot across the wider world."
               }
             ],
             "sentence_starters": [
@@ -12538,11 +12756,8 @@ export default {
               "Vietnam War (3.8 million dead)",
               "Soviet-Afghan War",
               "Mutually Assured Destruction (MAD)",
-              "The Long Peace",
               "SALT I (1972)",
-              "INF Treaty (1987)",
-              "Operation Condor",
-              "20 million proxy casualties"
+              "INF Treaty (1987)"
             ]
           },
           "model_answer": "On the one hand, modern global historians show that calling this era peaceful is a Eurocentric view focused too narrowly on Europe. Across Asia, Africa, the Middle East, and Latin America between 1945 and 1991, superpower proxy wars killed over twenty million people—including three million in Korea and over two million in Vietnam, alongside wars from Angola to Afghanistan. Behind the scenes, the CIA’s 1953 Operation Ajax coup in Iran, Guatemala in 1954, Latin America’s “Dirty Wars”, and East Germany’s Stasi scarred millions of lives.\n\nOn the other hand, traditional historians like John Lewis Gaddis call the era the “Long Peace” because American and Soviet armies never fired on each other across Europe. Terror of Mutually Assured Destruction (MAD) turned direct superpower war into collective suicide, encouraging 1970s détente talks, the 1972 SALT I agreement, and the 1987 INF Treaty limiting nuclear missiles.\n\nOverall, I strongly agree with the statement. Nuclear deterrence kept Europe cold for forty-six years, yet that superpower peace was bought by turning much of the wider world into a bloody battlefield.",
@@ -12567,7 +12782,17 @@ export default {
               "text": "On the one hand, modern global historians show that calling this era peaceful is a Eurocentric view focused too narrowly on Europe. Across Asia, Africa, the Middle East, and Latin America between 1945 and 1991, superpower proxy wars killed over twenty million people—including three million in Korea and over two million in Vietnam, alongside wars from Angola to Afghanistan. Behind the scenes, the CIA’s 1953 Operation Ajax coup in Iran, Guatemala in 1954, Latin America’s “Dirty Wars”, and East Germany’s Stasi scarred millions of lives.\n\nOn the other hand, traditional historians like John Lewis Gaddis call the era the “Long Peace” because American and Soviet armies never fired on each other across Europe. Terror of Mutually Assured Destruction (MAD) turned direct superpower war into collective suicide, encouraging 1970s détente talks, the 1972 SALT I agreement, and the 1987 INF Treaty limiting nuclear missiles.\n\nOverall, I strongly agree with the statement. Nuclear deterrence kept Europe cold for forty-six years, yet that superpower peace was bought by turning much of the wider world into a bloody battlefield.",
               "verdict": "Top Model! Weighs Gaddis’s ‘Long Peace’ and nuclear deterrence against the global toll of proxy wars and covert coups with exact Lesson 7 evidence and a sharp final verdict."
             }
-          }
+          },
+          "word_bank": [
+            "Eurocentric myth",
+            "Proxy wars",
+            "Korean War (3 million dead)",
+            "Vietnam War (3.8 million dead)",
+            "Soviet-Afghan War",
+            "Mutually Assured Destruction (MAD)",
+            "SALT I (1972)",
+            "INF Treaty (1987)"
+          ]
         }
       ],
       "teacher_notes": {
@@ -12702,11 +12927,39 @@ export default {
       "banner_caption": "Operation Crossroads \"Baker\" Atomic Detonation at Bikini Atoll (25 July 1946, Joint Task Force One): Nuclear terror kept Europe frozen in a \"Long Peace\" while proxy wars raged across four continents.",
       "prologue_audio": "/audio/lessons/cold_war/lesson_7_prologue.mp3",
       "prologue_voice_label": "Studio Cold-Open · Historian",
-      "spine_mode": "thematic"
+      "spine_mode": "thematic",
+      "workbook_recto": {
+        "archetype": "historiography_spectrum",
+        "live_lab": false,
+        "kicker": "Deep Thinking Lab • Historians’ Debate Capstone",
+        "title": "Was the Cold War Truly ‘Cold’? Gaddis vs Westad (0–10 Spectrum)",
+        "cornellBridge": "Test Europe’s “Long Peace” against global proxy bloodshed across your notes (pp. 28–29).",
+        "interp1": {
+          "label": "VIEW [G] • THE ‘LONG PEACE’",
+          "author": "John Lewis Gaddis (The Long Peace, 1986)",
+          "extract": "Despite forty-six years of nuclear hostility, the USA and USSR never fought a direct world war against each other. Nuclear deterrence (MAD) and diplomatic crisis rules kept Europe free of great-power slaughter."
+        },
+        "interp2": {
+          "label": "VIEW [W] • THE GLOBAL COLD WAR",
+          "author": "Odd Arne Westad (The Global Cold War, 2005)",
+          "extract": "Calling 1945–1991 a “Long Peace” is a Eurocentric myth. Superpowers exported ideological war to Korea, Vietnam, Afghanistan, Africa, and Latin America—leaving twenty million dead and nations shattered by covert coups."
+        },
+        "evidenceSort": [
+          "Zero direct US–USSR combat in Europe across 46 years",
+          "Korea (3m), Vietnam (3.8m) & Afghanistan (1.5m) casualties",
+          "1954 Castle Bravo fallout & Marshallese UN Petition",
+          "Patrice Lumumba’s 1960 Congo crisis & CIA/KGB coups",
+          "MAD nuclear deterrence, 1963 Hotline, SALT I & INF Treaty",
+          "Sputnik 1, Apollo 11 & UK Protect and Survive bunkers"
+        ],
+        "spectrumPrompt": "Score clues [1]–[6], then plot [G], [W], and your own capstone verdict [X] on the 0–10 bar:",
+        "leftPole": "0 = Peaceful Coexistence (“Long Peace”)",
+        "rightPole": "10 = Brutal Global Hot War"
+      }
     }
   ],
   "homepage_background": "/images/cold_war_cover.jpg",
-  "cover_image": "/images/cold_war_cover.jpg",
+  "cover_image": "/images/checkpoint_charlie_tanks_1961.jpg",
   "keyStage": "KS3",
   "key_stage": "KS3",
   "yearGroup": "Key Stage 3",
@@ -13446,10 +13699,11 @@ export default {
     }
   ],
   "is_ks3": true,
-  "cover_caption": "The Berlin Wall at Bethaniendamm (1986), contrasting colourful West Berlin street murals on the outer barrier with East German border guards patrolling the raked 'death strip' behind the Iron Curtain.",
+  "cover_caption": "American M48 tanks and Soviet T-54 tanks stand gun-to-gun across Friedrichstraße at Checkpoint Charlie in divided Berlin (October 1961, US Army, Public Domain).",
   "teacher_guidance_overview": {
     "curriculum_focus": "KS3 National Curriculum: Challenges for Britain, Europe and the wider world 1901 to the present day (ideological origins, European division, nuclear brinkmanship, Asian proxy wars, and the collapse of the Soviet Union, 1945–1991).",
     "disciplinary_threads": "Causation and Consequence, Evidential Source Scrutiny, Global vs Eurocentric Interpretations, and Synoptic Significance.",
     "non_specialist_summary": "This seven-enquiry Year 9 course explains how the wartime Grand Alliance between the United States and the Soviet Union fractured after 1945 into a forty-six-year global struggle without direct superpower battle. Pupils examine the ideological divide, Yalta and Potsdam, the Berlin Blockade and NATO, the 1962 Cuban Missile Crisis, deadly Asian proxy wars in Korea and Vietnam, and the 1989–1991 collapse of the Berlin Wall and USSR. The final enquiry challenges Eurocentric 'Long Peace' narratives against twenty million proxy-war deaths across the Global South."
-  }
+  },
+  "synopsis": "When Nazi Germany surrendered in 1945, the uneasy wartime alliance between capitalist America and the communist Soviet Union fractured almost overnight. Across forty-six tense years, rival superpowers raced to build thermonuclear stockpiles, divided Europe behind an Iron Curtain, pushed humanity to the nuclear brink in Cuba, and fought devastating proxy wars in Korea and Vietnam—before popular courage and Soviet reform dissolved the Eastern Bloc by 1991."
 };

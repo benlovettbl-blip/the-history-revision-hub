@@ -1,36 +1,67 @@
 /**
- * History Revision Hub — Master Two-Page Spread Pupil Workbook Engine
+ * scripts/render_great_war_twopage_workbook.cjs
  *
- * Target: units/great_war (KS3 Year 9: Causes of the Great War, 1871–1914)
- * Output: public/units/great_war/pupil_workbook.html
- * PDF:    public/pdfs/great_war_pupil_workbook.pdf (and aliases)
+ * GOLD-STANDARD 28-PAGE (7 A3 SHEETS) KS3 PUPIL WORKBOOK COMPILER
+ * Unit: Year 9 — Causes of the Great War (1871–1914)
  *
- * Gold Standard Publisher Architecture (Monarchy Gold Standard):
- * - Exact 16-Page A4 Pupil Workbook Standard (4 A3 Folded Spreads)
- * - Strict School Anonymity: 0 prohibited school identifiers; 100% institutional neutrality
- * - Page 1:  Master Front Cover with 80mm authentic primary plate, pupil record card, syllabus overview, 5 Enquiries
- * - Pages 2–7: Enquiries 1–3 (2-Page Spreads: 5-Stage Causal Narrative Left with [Act.Para] anchors, Disciplinary Writing Right)
- * - Pages 8–9: Centrefold Living Timeline (8 Milestones across 2 pages with open sketchpads, matching Crown standard)
- * - Pages 10–13: Enquiries 4–5 (2-Page Spreads: 5-Stage Causal Narrative Left with [Act.Para] anchors, Disciplinary Writing Right)
- * - Pages 14–15: Dedicated Scholar Notes & Essay Planning Spreads (blank ruled lines with red margin for teacher use)
- * - Page 16: Outside Back Cover (Pupil details, KS3 pathways, 7-row marking grid, 5 QR retrieval cards)
+ * 28-Page Saddle-Stitch Architecture (Zero Blank Pages):
+ *  - Page 1 (Front Cover): Full-colour Dual-Perspective Archival Diptych pairing
+ *    The Nine Sovereigns at Windsor (May 1910, PD) with First General Mobilisation Trains
+ *    Departing Paris (Aug 1914, PD) + 5-Enquiry Directory + Auto-Fit Cover Typography.
+ *  - Pages 2–13 (Enquiries 1–3 × 4 Pages each):
+ *      * Verso (P) + Recto (P+1): Shared All-5-at-Top Open Cornell Spread
+ *        (`render_ks3_cornell_spread.cjs` — pure #000000 monochrome, 35mm Cue | Borderless 8.5mm Lines;
+ *        Stage 1 Worked Shorthand on Enquiry 1 Page 2 Lines 1–3 ONLY) + Tier-3 Vocab Tick Strip.
+ *      * Verso (P+2): Lean Year 9 Deep Thinking Lab from data/great_war.json (1 visual + 1 short defence).
+ *      * Recto (P+3): Extended Writing Scaffold (.recto-task-stem + 6-term grounded word_bank
+ *        + Content-Neutral Connectives + 8.5mm borderless PEEL lines).
+ *  - Pages 14–15 (SHEET 7 PHYSICAL STAPLED CENTREFOLD):
+ *      * Contrasting Paintings & Guided Audio-Guide Gallery (1871 Triumph vs 1887 Revanche):
+ *        Anton von Werner (Proclamation at Versailles, 1871) vs Albert Bettannier (La Tache Noire, 1887)
+ *        with Circle-3-Clues callouts, Audio Tour QR deep-links (?tour=...), and Look -> Listen -> Compare.
+ *  - Pages 16–23 (Enquiries 4–5 × 4 Pages each): Same 4p Open Cornell + Lab + Extended Writing rhythm.
+ *  - Pages 24–25: Pure #000000 Photocopier-Safe End-of-Unit Mind-Map Synthesis Spine.
+ *  - Pages 26–27: British Exercise-Book Notes & Enquiry 6 Summative Assessment Masterclass Canvas.
+ *  - Page 28: Shared v3 KS3 Editorial Outside Back Cover (`render_ks3_editorial_back_cover.cjs` —
+ *    Home Read-Aloud Story Passport QRs + Vertically Aligned Target->Working Band Plumb Line +
+ *    Single Unit Checkpoint DIRT + Six Defining Anchor Dates + ?school/?logo/?grading Customizer).
  */
 
 const fs = require('fs');
 const path = require('path');
-const QRCode = require('qrcode');
 const puppeteer = require('puppeteer');
-const { renderVersoLessonQr } = require('./components/render_verso_lesson_qr.cjs');
+const { loadCanonicalUnitLessons, applyCanonicalStageOverrides } = require('./components/canonical_stage_loader.cjs');
+const { generateQrSvg, getCoverAutoFitScript } = require('./components/render_standard_cover.cjs');
+const { renderKs3CentrefoldSpine, assertPdfPageCount } = require('./components/render_ks3_centrefold_spine.cjs');
+const { getKs3CornellSpreadCss, renderKs3CornellSpread } = require('./components/render_ks3_cornell_spread.cjs');
 const {
-  renderKs3CentrefoldSpine,
-  assertPdfPageCount,
-} = require('./components/render_ks3_centrefold_spine.cjs');
-const { renderKs2Ks3BackCover } = require('./components/render_ks2_ks3_back_cover.cjs');
+  getKs3EditorialBackCoverCss,
+  getKs3BackCoverCustomizerScript,
+  renderKs3EditorialBackCover,
+} = require('./components/render_ks3_editorial_back_cover.cjs');
+const { sliceWorkbookLessons } = require('./lib/slice_workbook_lessons.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
+const TOTAL_PAGES = 28;
+const HUB_BASE = 'https://historyrevisionhub.co.uk';
+
+const NEUTRAL_CONNECTIVES = {
+  causal_pie:
+    'The consequence that deserves the largest slice is... because... • This interacted with... meaning that... • Overall, the deepest source of instability was...',
+  living_graph:
+    'Diplomatic tension escalated most sharply at Stage... because... • Earlier warnings failed to deter Berlin because... • Crucially, the Point of No Return arrived when...',
+  historiography_spectrum:
+    'While Kennedy emphasises that..., Clark contends that... • Evidence from my Cornell notes proves... • Overall, my judgement [X] sits at ... / 10 because...',
+  map_and_source:
+    'In the 1879 treaty clause, the wording “...” locks powers together because... • Across the Balkans, tension exploded because... • Consequently, mutual alliances made wider war likely because...',
+  weighing_pyramid:
+    'At the peak of my pyramid sits... because... • This depended closely on... • Taken together, these long-term pressures and July 1914 choices caused world war because...',
+  default:
+    'One key reason was... because... • For example... • This meant that... • Furthermore... • Overall, ...',
+};
 
 function esc(s) {
-  return String(s ?? '')
+  return String(s || '')
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
@@ -39,17 +70,16 @@ function esc(s) {
 }
 
 function getBase64Image(relPath) {
-  if (!relPath) return null;
-  const clean = relPath.replace(/^\//, '');
+  if (!relPath) return '';
+  const clean = String(relPath).replace(/^\/+/, '');
   const candidates = [
     path.join(ROOT_DIR, 'public', clean),
     path.join(ROOT_DIR, clean),
     path.join(ROOT_DIR, 'public', 'images', path.basename(clean)),
-    path.join(ROOT_DIR, 'images', path.basename(clean)),
-    path.join(ROOT_DIR, 'units', 'great_war', 'assets', path.basename(clean)),
+    path.join(ROOT_DIR, 'public', 'images', 'great_war', path.basename(clean)),
     path.join(ROOT_DIR, 'public', 'units', 'great_war', 'assets', path.basename(clean)),
+    path.join(ROOT_DIR, 'units', 'great_war', 'assets', path.basename(clean)),
   ];
-
   for (const cand of candidates) {
     if (fs.existsSync(cand) && fs.statSync(cand).isFile()) {
       const ext = path.extname(cand).toLowerCase();
@@ -57,1655 +87,1161 @@ function getBase64Image(relPath) {
       if (ext === '.png') mime = 'image/png';
       else if (ext === '.webp') mime = 'image/webp';
       else if (ext === '.svg') mime = 'image/svg+xml';
-      const buf = fs.readFileSync(cand);
-      return `data:${mime};base64,${buf.toString('base64')}`;
+      return `data:${mime};base64,${fs.readFileSync(cand).toString('base64')}`;
     }
   }
-  return null;
+  return '';
 }
 
-function generateQrSvg(url) {
-  const qr = QRCode.create(url, { margin: 1 });
-  const size = qr.modules.size;
-  const data = qr.modules.data;
-  let pathD = '';
-  for (let r = 0; r < size; r++) {
-    for (let c = 0; c < size; c++) {
-      if (data[r * size + c]) {
-        pathD += `M${c},${r}h1v1h-1z `;
-      }
-    }
-  }
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${size}" shape-rendering="crispEdges" style="width: 100%; height: 100%;"><path fill="#ffffff" d="M0,0h${size}v${size}H0z"/><path fill="#0f284e" d="${pathD.trim()}"/></svg>`;
-}
-
-function renderFooterStrip(pageNum, quipText, totalPages = 16) {
+function renderFooterStrip(pageNum, quip, totalPages = TOTAL_PAGES) {
   const isEven = pageNum % 2 === 0;
-  if (isEven) {
+  const left = isEven
+    ? `<span class="footer-page-num">Page ${pageNum} of ${totalPages} &bull; The History Revision Hub</span>`
+    : `<span class="footer-quip">${esc(quip)}</span>`;
+  const right = isEven
+    ? `<span class="footer-quip">${esc(quip)}</span>`
+    : `<span class="footer-page-num">The History Revision Hub &bull; Page ${pageNum} of ${totalPages}</span>`;
+  return `<div class="page-footer-strip">${left}${right}</div>`;
+}
+
+function renderRuledLines(count, withMargin = false) {
+  const rows = Array.from({ length: count })
+    .map(() => `<div class="wb-ruled-line ruled-line"></div>`)
+    .join('');
+  if (withMargin) {
     return `
-      <div class="page-footer-strip">
-        <span class="footer-page-num" style="margin-right: 8px;">${pageNum}/${totalPages}</span>
-        <span class="footer-quip" style="text-align: right; flex: 1;">${quipText}</span>
-      </div>`;
-  } else {
-    return `
-      <div class="page-footer-strip">
-        <span class="footer-quip" style="text-align: left; flex: 1; margin-right: 8px;">${quipText}</span>
-        <span class="footer-page-num">${pageNum}/${totalPages}</span>
+      <div class="wb-ruled-stack" style="position: relative;">
+        <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.3px; background: #000000;"></div>
+        ${rows}
       </div>`;
   }
+  return `<div class="wb-ruled-stack">${rows}</div>`;
 }
 
 // ============================================================================
-// 5 BESPOKE CAUSES OF THE GREAT WAR ENQUIRY CONFIGURATIONS
-// Monarchy Gold Standard Architecture (Spine Left, Rotating Skills Right)
+// BUILD CANONICAL ENQUIRY CONFIGS (FROM data/great_war.json)
 // ============================================================================
-const enquiryConfigs = [
+function buildLessonConfigs() {
+  const rawLessons = loadCanonicalUnitLessons('great_war').slice(0, 5);
+  const startPages = [2, 6, 10, 16, 20];
+
+  const baseConfigs = rawLessons.map((lesson, idx) => {
+    const num = idx + 1;
+    const basePage = startPages[idx];
+    const cleanTitle = String(lesson.title || `Enquiry ${num}`).replace(/^Enquiry\s+\d+\s*:\s*/i, '');
+    const stages = (lesson.workbook_stages || []).slice(0, 5).map((st, sIdx) => ({
+      stage: sIdx + 1,
+      dates: st.date || st.dates || '',
+      title: st.title || `Stage ${sIdx + 1}`,
+      paraRef: st.paraRef || st.para_ref || `[${num}.${sIdx + 1}]`,
+      question: st.questionHeading || st.question || st.heading || '',
+      notesLines: sIdx < 3 ? 6 : 5,
+    }));
+
+    const task0 = (lesson.tasks || [])[0] || {};
+    return {
+      id: lesson.id || `lesson_${num}`,
+      lessonNum: num,
+      basePage,
+      title: cleanTitle,
+      fullTitle: lesson.title || `Enquiry ${num}: ${cleanTitle}`,
+      enquiry: lesson.enquiry || lesson.enquiryQuestion || lesson.enquiry_question || '',
+      stages,
+      vocab: (lesson.vocab || []).slice(0, 6),
+      recto: lesson.workbook_recto || {},
+      rightPage: {
+        tariff: task0.tariff || task0.title || 'Enquiry Writing • KS3 PEEL',
+        question: task0.question || lesson.enquiry || '',
+        stimulus: Array.isArray(task0.stimulus) ? task0.stimulus : [],
+        structureStrip: task0.scaffolding?.structure_strip || [],
+        wordBank: task0.scaffolding?.word_bank || [],
+      },
+    };
+  });
+
+  applyCanonicalStageOverrides('great_war', baseConfigs);
+  return baseConfigs;
+}
+
+// ============================================================================
+// OPEN CORNELL NOTES SPREAD (SHARED COMPONENT — ALL 5 STAGES AT TOP)
+// Stage 1 Worked Cornell Shorthand ONLY on Enquiry 1 Page 2 Lines 1–3
+// ============================================================================
+const ENQUIRY1_WORKED_STAGE1_MODEL = [
   {
-    lessonNum: 1,
-    id: 'lesson_1',
-    title: 'Enquiry 1: German Unification, Franco-Prussian War & Bismarck (1871–1890)',
-    enquiryQuestion:
-      'How did the creation of the German Empire and the seizure of Alsace-Lorraine permanently rupture European peace?',
-    specAnchor:
-      '1815 Congress of Vienna balance of power; Prussian military reforms & Krupp industrial steel; Otto von Bismarck’s Realpolitik and "Iron & Blood" statecraft; Franco-Prussian War (1870–71) & proclamation at Versailles; Treaty of Frankfurt, 5 billion franc indemnity & annexation of Alsace-Lorraine; French national "Revanche"; Bismarckian diplomacy to isolate France and avoid a two-front war.',
-    stages: [
-      {
-        step: 1,
-        date: '1862–1866',
-        paraRef: '[1.1]',
-        questionHeading: 'What enabled Prussia to overturn the 1815 balance of power?',
-        bullets: [
-          '39 Separate German States',
-          'Bismarck’s Blood & Iron Speech',
-          'Deadly Krupp Steel Guns',
-        ],
-        focusClue:
-          'How did Prussian military technology, rail networks, and Realpolitik shatter the old fragmented German Confederation?',
-      },
-      {
-        step: 2,
-        date: '1870–1871',
-        paraRef: '[1.2]',
-        questionHeading: 'How was the German Empire proclaimed at Versailles in 1871?',
-        bullets: [
-          'French Emperor Captured at Sedan',
-          'German Empire Crowned at Versailles',
-          'Prussia Dominates Europe',
-        ],
-        focusClue:
-          'Why did crowning Kaiser Wilhelm I inside France’s historic royal palace deliberately humiliate French national pride?',
-      },
-      {
-        step: 3,
-        date: 'May 1871',
-        paraRef: '[1.3]',
-        questionHeading: 'Why did the annexation of Alsace-Lorraine shatter peace?',
-        bullets: [
-          'French Forced to Pay 5 Billion',
-          'Losing Coal and Iron Land',
-          'Hatred Between France and Germany',
-        ],
-        focusClue:
-          'How did seizing mineral-rich border provinces guarantee an unbridgeable diplomatic gulf between France and Germany?',
-      },
-      {
-        step: 4,
-        date: '1871–1889',
-        paraRef: '[1.4]',
-        questionHeading: 'In what ways did French "Revanche" shape patriotic culture?',
-        bullets: [
-          'Classroom Maps Veiled in Black',
-          'Dreaming of French Revenge',
-          'Army Conscription for Boys',
-        ],
-        focusClue:
-          'Why did generations of French schoolchildren grow up viewing the recovery of the lost provinces as a sacred patriotic duty?',
-      },
-      {
-        step: 5,
-        date: '1871–1890',
-        paraRef: '[1.5]',
-        questionHeading: "Evaluate how Bismarck's diplomacy isolated the French Republic.",
-        bullets: [
-          'Secret Deal with Russia',
-          'Fear of War on Two Fronts',
-          'Keeping France Isolated',
-        ],
-        focusClue:
-          'Why was preventing a simultaneous military encirclement by France and Russia Bismarck’s supreme strategic obsession?',
-      },
-    ],
-    vocabPrompt:
-      'Explain the crucial distinction between <strong>Realpolitik</strong> (practical, ruthless statecraft based on national self-interest and military strength) and <strong>Revanche</strong> (the deep-seated French national desire for vengeance and the recovery of Alsace-Lorraine):',
-    rightPage: {
-      type: 'single_12',
-      tariff: 'Question 2: Explain Why [12 marks &bull; 15 mins]',
-      badge: 'EXTENDED WRITING PRACTICE',
-      examStem:
-        'Explain why the creation of the German Empire in 1871 created long-term instability in Europe. [12 marks]',
-      stimulus: ['The annexation of Alsace-Lorraine', 'Bismarck’s dread of a two-front war'],
-      connectives:
-        'A decisive factor was... &bull; This led directly to... &bull; Furthermore... &bull; In consequence of this... &bull; Ultimately, this meant that...',
-      wordBank:
-        'Otto von Bismarck &bull; Realpolitik &bull; Blood and Iron &bull; Hall of Mirrors &bull; Treaty of Frankfurt &bull; Alsace-Lorraine &bull; Revanche &bull; Balance of Power &bull; Two-Front War',
-      timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
-      timelineMission:
-        'Turn to the Centrefold Mind-Map Canvas (Pages 8–9). Scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out the 1871 Proclamation of the German Empire at Versailles and the seizure of Alsace-Lorraine.',
-    },
-    leftPageQuip:
-      'In 1871, Bismarck crowned Wilhelm I inside the Hall of Mirrors at Versailles, deliberately inflicting a deep wound on French national pride.',
-    rightPageQuip:
-      'French classrooms veiled maps of Alsace-Lorraine in black crepe, conditioning generations of schoolboys for inevitable revenge.',
+    cue: '[1.1] Pre-1871',
+    note: '[MODELLED STAGE 1 EXAMPLE] 39 German states; 1834 Zollverein customs union linked trade',
   },
   {
-    lessonNum: 2,
-    id: 'lesson_2',
-    title: 'Enquiry 2: Imperial Rivalry, the Scramble for Africa & the Moroccan Crises (1884–1911)',
-    enquiryQuestion:
-      'How did imperial ambition in Africa and Kaiser Wilhelm II’s "Weltpolitik" bring European powers to the brink of war?',
-    specAnchor:
-      'Scramble for Africa (1881–1914); Berlin West Africa Conference (1884–85) and rules of effective occupation; Kaiser Wilhelm II dismisses Bismarck (1890) and demands Germany’s "place in the sun"; Weltpolitik ("World Policy"); First Moroccan Crisis & Kaiser’s landing at Tangier (1905); Algeciras Conference (1906); Second Moroccan Crisis & gunboat Panther at Agadir (1911); Mansion House speech; consolidation of the Anglo-French Entente Cordiale.',
-    stages: [
-      {
-        step: 1,
-        date: '1884–1885',
-        paraRef: '[2.1]',
-        questionHeading: 'Why did European empires carve up Africa in the 1880s Scramble?',
-        bullets: [
-          'Carving Up African Land',
-          'Rubber, Copper & Mineral Riches',
-          'Rules Made at Berlin Meeting',
-        ],
-        focusClue:
-          'How did Bismarck use the Berlin Conference to establish rules of "effective occupation" to prevent European wars over colonies?',
-      },
-      {
-        step: 2,
-        date: '1890–1897',
-        paraRef: '[2.2]',
-        questionHeading: 'Explain why Wilhelm II launched "Weltpolitik" in the 1890s.',
-        bullets: [
-          'Kaiser Sacks Old Bismarck',
-          'Demanding a Place in the Sun',
-          'Building a German Empire',
-        ],
-        focusClue:
-          'Why did Wilhelm II abandon Bismarck’s cautious European balance in favor of an aggressive worldwide imperial presence?',
-      },
-      {
-        step: 3,
-        date: 'March 1905',
-        paraRef: '[2.3]',
-        questionHeading: 'What happened when the Kaiser landed at Tangier in 1905?',
-        bullets: [
-          'Kaiser Rides White Horse',
-          'Testing Britain and France',
-          'Promising to Protect Morocco',
-        ],
-        focusClue:
-          'How did the Kaiser attempt to humiliate France and shatter the 1904 Entente Cordiale, and why did it backfire?',
-      },
-      {
-        step: 4,
-        date: '1906',
-        paraRef: '[2.4]',
-        questionHeading: 'To what extent did the 1906 Algeciras Conference isolate Germany?',
-        bullets: [
-          'Germany Defeated in Vote',
-          'Britain Backs Up France',
-          'Fearing Being Surrounded',
-        ],
-        focusClue:
-          'Why did twelve nations vote with France, leaving Germany bitter, isolated, and increasingly convinced of hostile encirclement?',
-      },
-      {
-        step: 5,
-        date: 'July 1911',
-        paraRef: '[2.5]',
-        questionHeading: 'Why did the gunboat Panther at Agadir bring Europe close to war?',
-        bullets: [
-          'Gunboat Sent to Bully France',
-          'Lloyd George Issues Warning',
-          'Britain and France Plan for War',
-        ],
-        focusClue:
-          'How did sending a warship to Morocco lead David Lloyd George to issue a stern public warning and trigger joint military planning?',
-      },
-    ],
-    vocabPrompt:
-      'Explain the crucial distinction between <strong>Weltpolitik</strong> (Kaiser Wilhelm II’s aggressive world policy demanding a global German colonial empire) and <strong>Gunboat Diplomacy</strong> (using military naval warships to intimidate rival governments into surrendering territory):',
-    rightPage: {
-      type: 'split',
-      partA: {
-        tariff: 'Question 1: Describe Two Features [4 marks &bull; 5 mins]',
-        badge: 'FEATURE DRILL',
-        question:
-          'Describe two features of the 1911 Agadir Crisis (Second Moroccan Crisis). [4 marks]',
-      },
-      partB: {
-        tariff: 'Question 2: Explain One Consequence [4 marks &bull; 5 mins]',
-        badge: 'STRUCTURED WRITING',
-        question:
-          'Explain one consequence of the Moroccan Crises for relations between Great Britain and France. [4 marks]',
-        stimulus: ['The 1906 Algeciras Conference', 'The 1911 Mansion House Speech'],
-        connectives:
-          'A decisive consequence was... &bull; This happened because... &bull; As a direct result... &bull; Consequently, this led to... &bull; Ultimately, this meant that...',
-        wordBank:
-          'Kaiser Wilhelm II &bull; Weltpolitik &bull; Tangier (1905) &bull; Algeciras Conference &bull; Panther at Agadir (1911) &bull; David Lloyd George &bull; Mansion House Speech &bull; Entente Cordiale',
-      },
-      timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
-      timelineMission:
-        'Turn to the Centrefold Mind-Map Canvas (Pages 8–9). Scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out the 1884–85 Berlin Conference, the 1905 Tangier Crisis, and the 1911 Panther at Agadir.',
-    },
-    leftPageQuip:
-      'The Berlin Conference of 1884–85 carved up the African continent with rulers and pencils, completely ignoring indigenous cultures and borders.',
-    rightPageQuip:
-      'Sending the gunboat Panther to Agadir was meant to bully France; instead, it cemented Britain and France into unified military defense.',
+    cue: '1862 Bismarck',
+    note: '“Iron & blood” speech → bypassed parliament; fast railways + Krupp steel guns',
   },
   {
-    lessonNum: 3,
-    id: 'lesson_3',
-    title: 'Enquiry 3: The Anglo-German Naval Arms Race & HMS Dreadnought (1898–1914)',
-    enquiryQuestion:
-      'Why did a battleship building contest destroy Anglo-German relations and reset naval supremacy?',
-    specAnchor:
-      'Britain’s island dependence on maritime trade; the Two-Power Standard; Admiral Alfred von Tirpitz and the German Naval Laws (1898, 1900); Tirpitz’s "Risk Theory"; Admiral Sir John Fisher and naval revolution; launch of HMS Dreadnought (1906); 1909 British naval panic ("We want eight and we won’t wait!"); economic costs and super-dreadnoughts; failure of the 1912 Haldane Mission.',
-    stages: [
-      {
-        step: 1,
-        date: '1889–1897',
-        paraRef: '[3.1]',
-        questionHeading: "Why was naval supremacy vital for Great Britain's survival?",
-        bullets: [
-          'Britain Surrounded by Sea',
-          'Food Brought by Ships',
-          'Fleet Twice as Big as Rivals',
-        ],
-        focusClue:
-          'Why did Britain require a fleet equal to the next two navies combined, and why was any threat to the North Sea intolerable?',
-      },
-      {
-        step: 2,
-        date: '1898–1900',
-        paraRef: '[3.2]',
-        questionHeading: 'How did Tirpitz\'s "Risk Theory" plan to challenge the Royal Navy?',
-        bullets: [
-          'Tirpitz Plans High Seas Fleet',
-          'Building Warships in North Sea',
-          'Threatening British Waters',
-        ],
-        focusClue:
-          'How did Tirpitz calculate that building a lethal German battlefleet in the North Sea would force Britain into diplomatic concessions?',
-      },
-      {
-        step: 3,
-        date: 'February 1906',
-        paraRef: '[3.3]',
-        questionHeading: 'Why did HMS Dreadnought reset naval supremacy to zero?',
-        bullets: [
-          'Ten Huge 12-Inch Guns',
-          'Fast Steam Turbine Engines',
-          'Old Battleships Now Useless',
-        ],
-        focusClue:
-          'Why did Admiral Fisher’s revolutionary warship wipe out Britain’s enormous numerical advantage over other navies?',
-      },
-      {
-        step: 4,
-        date: '1909',
-        paraRef: '[3.4]',
-        questionHeading: 'What triggered the 1909 British naval panic ("We want eight")?',
-        bullets: [
-          'Fearing Secret German Docks',
-          'Newspaper Headlines Cause Panic',
-          'Building Eight Battleships',
-        ],
-        focusClue:
-          'How did newspaper headlines and patriotic paranoia compel the British Liberal government to double its battleship construction budget?',
-      },
-      {
-        step: 5,
-        date: '1912–1914',
-        paraRef: '[3.5]',
-        questionHeading: 'Evaluate why the 1912 Haldane Mission failed to stop the arms race.',
-        bullets: [
-          'Talks in Berlin Fail',
-          'Germany Refuses to Stop Building',
-          'Royal Navy Ships Guard North Sea',
-        ],
-        focusClue:
-          'Why did Germany’s refusal to halt naval expansion drive Britain to redeploy its Mediterranean fleet to the North Sea in partnership with France?',
-      },
-    ],
-    vocabPrompt:
-      'Explain the crucial distinction between the <strong>Two-Power Standard</strong> (Britain’s statutory doctrine that its navy must equal the combined strength of the next two largest navies) and <strong>Risk Theory</strong> (Admiral Tirpitz’s calculation that a powerful German battlefleet would deter Britain from risking war):',
-    rightPage: {
-      type: 'interpretations',
-      tariff: 'Question 3: Historiographical Analysis [8 marks &bull; 10 mins]',
-      badge: 'HISTORIOGRAPHICAL ANALYSIS',
-      interpretation1: {
-        author: 'Professor Paul Kennedy &bull; The Rise of Anglo-German Antagonism',
-        text: '“The naval race was the single most dangerous element in pre-1914 European diplomacy. For Britain, naval supremacy was not a luxury; it was the foundation of national survival and empire. When Germany began massing battleships directly across the North Sea, it transformed what had been friendly commercial relations into bitter existential suspicion. British leaders concluded that a German battlefleet could only be designed for one purpose: to destroy British naval power and dominate Europe.”',
-      },
-      interpretation2: {
-        author: 'Professor Christopher Clark &bull; The Sleepwalkers',
-        text: '“Historians have greatly exaggerated the fatal impact of the naval race. By 1912, the battleship race was effectively over: Germany had abandoned the contest to concentrate resources on its land army, while Britain retained an insurmountable dreadnought lead. What ultimately triggered the catastrophe was not steel battleships in the North Sea, but unstable ethnic nationalism, crumbling imperial frontiers, and fatal alliance commitments in the volatile Balkan peninsula.”',
-      },
-      questionB:
-        'Study Interpretations 1 and 2. How do they differ about the causes of the Anglo-German naval arms race? [4 marks]',
-      questionC:
-        'Suggest one reason why Interpretations 1 and 2 differ about the causes of the naval arms race. [4 marks]',
-      timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
-      timelineMission:
-        'Turn to the Centrefold Mind-Map Canvas (Pages 8–9). Scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out the 1906 launch of HMS Dreadnought, Tirpitz&rsquo;s Naval Laws, and the Anglo-German battleship race.',
-    },
-    leftPageQuip:
-      'HMS Dreadnought possessed ten 12-inch guns and turbine engines, rendering every battleship on earth instantly obsolete on 10 February 1906.',
-    rightPageQuip:
-      'In 1909, British public dread of secret German dockyard construction forced Parliament to build eight super-dreadnoughts instead of four.',
-  },
-  {
-    lessonNum: 4,
-    id: 'lesson_4',
-    title: 'Enquiry 4: The Alliance Systems & the Balkan Powder Keg (1879–1913)',
-    enquiryQuestion:
-      'Did European military alliances protect continental peace or guarantee a domino-effect catastrophe?',
-    specAnchor:
-      'The Dual Alliance (1879) and Triple Alliance (1882); Franco-Russian Military Alliance (1894); Entente Cordiale (1904) and Anglo-Russian Convention (1907) creating the Triple Entente; decay of the Ottoman Empire; Pan-Slavic nationalism; Austrian annexation of Bosnia-Herzegovina (1908); Russian diplomatic humiliation; Balkan Wars (1912–13); Serbia as a grave threat to the Austro-Hungarian Empire.',
-    stages: [
-      {
-        step: 1,
-        date: '1879–1882',
-        paraRef: '[4.1]',
-        questionHeading: "How did Bismarck's Dual Alliance create a Central European bloc?",
-        bullets: [
-          'Germany Backs Austria',
-          'Italy Joins the Triple Alliance',
-          'Promise of Help Against Russia',
-        ],
-        focusClue:
-          'Why did Germany and Austria-Hungary pledge to defend each other if attacked by Russia, and how did Italy join the bloc?',
-      },
-      {
-        step: 2,
-        date: '1894–1907',
-        paraRef: '[4.2]',
-        questionHeading: 'Explain why the 1894 Franco-Russian Alliance broke isolation.',
-        bullets: [
-          'French Money Helps Russia',
-          'Britain and France Shake Hands',
-          'Triple Entente Formed',
-        ],
-        focusClue:
-          'How did democratic Britain, republican France, and autocratic Tsarist Russia unite to counterbalance German military dominance?',
-      },
-      {
-        step: 3,
-        date: '1900–1908',
-        paraRef: '[4.3]',
-        questionHeading: 'Why was south-eastern Europe known as the "Balkan Powder Keg"?',
-        bullets: [
-          'Ottoman Empire Falling Apart',
-          'Slavic Peoples Want Freedom',
-          'Austria Clashes with Russia',
-        ],
-        focusClue:
-          'How did the collapse of Ottoman authority create a dangerous power vacuum that both Austria and Russia sought to control?',
-      },
-      {
-        step: 4,
-        date: 'October 1908',
-        paraRef: '[4.4]',
-        questionHeading: 'What were the consequences of the 1908 Bosnian Annexation Crisis?',
-        bullets: [
-          'Austria Grabs Bosnia',
-          'Serbian Fury at Land Grab',
-          'Russia Forced to Back Down',
-        ],
-        focusClue:
-          'Why did being forced to back down under German military threats convince Russia never to retreat in the Balkans again?',
-      },
-      {
-        step: 5,
-        date: '1912–1913',
-        paraRef: '[4.5]',
-        questionHeading: 'To what extent did the 1912–13 Balkan Wars embolden Serbia?',
-        bullets: [
-          'Serbia Wins Two Wars',
-          'Double the Land and Army',
-          'Austria Plans to Crush Serbia',
-        ],
-        focusClue:
-          'Why did Austro-Hungarian generals in Vienna conclude that Serbia must be militarily crushed before its Slavic nationalism tore the empire apart?',
-      },
-    ],
-    vocabPrompt:
-      'Explain the crucial distinction between the <strong>Triple Alliance</strong> (Germany, Austria-Hungary, and Italy) and the <strong>Triple Entente</strong> (Great Britain, France, and Russia), highlighting why these competing blocs turned local crises into continental tripwires:',
-    rightPage: {
-      type: 'equal_split',
-      partA: {
-        tariff: 'Question 1: Narrative Account [8 marks &bull; 10 mins]',
-        badge: 'PART A &bull; NARRATIVE',
-        question:
-          'Write a narrative account analysing how crises in the Balkans between 1908 and 1913 increased European tension. [8 marks]',
-        stimulus: ['The Bosnian Annexation Crisis (1908)', 'The Balkan Wars (1912–1913)'],
-        connectives:
-          'Initially... &bull; This led directly to... &bull; Following this... &bull; Consequently... &bull; As an outcome of this...',
-        wordBank:
-          'Balkan Powder Keg &bull; Bosnia-Herzegovina &bull; Pan-Slavism &bull; Tsar Nicholas II &bull; Franz Joseph &bull; Greater Serbia &bull; Balkan Wars &bull; pre-emptive war',
-      },
-      partB: {
-        tariff: 'Question 2: Explain Importance [8 marks &bull; 10 mins]',
-        badge: 'PART B &bull; IMPORTANCE',
-        question:
-          'Explain the importance of the alliance systems for relations between European great powers before 1914. [8 marks]',
-        stimulus: ['The Triple Alliance (1882)', 'The Triple Entente (1907)'],
-        connectives:
-          'A decisive factor was... &bull; This was important because... &bull; Furthermore... &bull; As a direct result... &bull; Ultimately, this meant that...',
-        wordBank:
-          'Dual Alliance &bull; Triple Alliance &bull; Franco-Russian Alliance &bull; Entente Cordiale &bull; Triple Entente &bull; Balance of Power &bull; Encirclement &bull; Domino Effect',
-      },
-      timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
-      timelineMission:
-        'Turn to the Centrefold Mind-Map Canvas (Pages 8–9). Scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out Kaiser Wilhelm II&rsquo;s 1890 dismissal of Bismarck, the Triple Alliance vs Triple Entente, and Balkan encirclement.',
-    },
-    leftPageQuip:
-      'The European alliance system was designed to deter war through mutual balance; instead, it acted like a string of linked dynamite.',
-    rightPageQuip:
-      'When Austria annexed Bosnia in 1908, Russia was forced to back down under German threats, vowing never to be humiliated in the Balkans again.',
-  },
-  {
-    lessonNum: 5,
-    id: 'lesson_5',
-    title: 'Enquiry 5: The July Crisis: Sarajevo to the Outbreak of War (June–August 1914)',
-    enquiryQuestion:
-      'Why did a single assassination in Sarajevo ignite thirty-seven days of diplomatic madness and world war?',
-    specAnchor:
-      'Archduke Franz Ferdinand inspects Sarajevo (28 June 1914); Young Bosnia and Gavrilo Princip; the Black Hand (Unity or Death) and Apis; the assassination at the Latin Bridge; Kaiser Wilhelm II issues the "Blank Cheque" (5 July); the Austro-Hungarian Ultimatum (23 July); Russian general mobilization (30 July); the Schlieffen Plan; German invasion of neutral Belgium; Britain issues an ultimatum and declares war (4 August 1914).',
-    stages: [
-      {
-        step: 1,
-        date: '28 June 1914',
-        paraRef: '[5.1]',
-        questionHeading:
-          'What motivated the Black Hand to assassinate Franz Ferdinand in Sarajevo?',
-        bullets: [
-          'Open-Top Car in Sarajevo',
-          'Wrong Turn at the Sandwich Shop',
-          'Gavrilo Princip Fires Two Shots',
-        ],
-        focusClue:
-          'How did a wrong turn outside Schiller’s Delicatessen beside the Latin Bridge place the Archduke directly before 19-year-old Gavrilo Princip?',
-      },
-      {
-        step: 2,
-        date: '5 July 1914',
-        paraRef: '[5.2]',
-        questionHeading: 'How did Germany\'s "Blank Cheque" escalate the regional crisis?',
-        bullets: [
-          'Kaiser Promises Total Support',
-          'Blank Cheque Given to Austria',
-          'Ready to Attack Serbia',
-        ],
-        focusClue:
-          'Why did Austrian leaders wait to attack Serbia until Germany promised total military support even if Russia intervened?',
-      },
-      {
-        step: 3,
-        date: '23–25 July 1914',
-        paraRef: '[5.3]',
-        questionHeading: 'Explain why Austria’s Ten-Point Ultimatum made war inevitable.',
-        bullets: [
-          'Harsh Ten-Point Demands',
-          'Demanding Austrian Police in Belgrade',
-          'Shelling Serbia from the River',
-        ],
-        focusClue:
-          'How did Austria draft terms that violated Serbian national sovereignty, and why did Austria declare war despite Serbia accepting eight points?',
-      },
-      {
-        step: 4,
-        date: '29–31 July 1914',
-        paraRef: '[5.4]',
-        questionHeading:
-          'In what ways did rigid railway mobilisation schedules trigger the domino effect?',
-        bullets: [
-          'Russian Millions Call Up to War',
-          'Soldiers Boarding Trains',
-          'Clock Ticking for Generals',
-        ],
-        focusClue:
-          'Why did military mobilisations rely on rigid railroad schedules that generals claimed could not be halted without risking total defeat?',
-      },
-      {
-        step: 5,
-        date: '1–4 August 1914',
-        paraRef: '[5.5]',
-        questionHeading:
-          'What forced Great Britain to declare war following the invasion of Belgium?',
-        bullets: [
-          'German Troops March into Belgium',
-          'Scrap of Paper Treaty Broken',
-          'Britain Enters the War at Midnight',
-        ],
-        focusClue:
-          'How did Germany’s plan to defeat France in six weeks by marching through neutral Belgium force Britain to honour its treaty pledge?',
-      },
-    ],
-    vocabPrompt:
-      'Explain the crucial distinction between the <strong>Blank Cheque</strong> (Germany’s unconditional guarantee of military backing to Austria) and the <strong>Schlieffen Plan</strong> (Germany’s rigid military timetable to rapidly defeat France by invading through neutral Belgium):',
-    rightPage: {
-      type: 'single_12',
-      tariff: 'Question 5: Evaluative Statement Essay [12 marks &bull; 15 mins]',
-      badge: 'SYNOPTIC HISTORICAL VERDICT',
-      examStem:
-        '“The main cause of the First World War was alliance rivalries.” How far do you agree? Explain your answer. [12 marks]',
-      stimulus: [
-        'The Triple Alliance and Triple Entente rivalries',
-        'The assassination of Archduke Franz Ferdinand',
-      ],
-      connectives:
-        'On one hand, it can be argued that... &bull; A decisive factor supporting this is... &bull; On the other hand... &bull; An alternative argument is that... &bull; In the final analysis...',
-      wordBank:
-        'Alliance Rivalries &bull; Triple Alliance &bull; Triple Entente &bull; Balance of Power &bull; Franz Ferdinand &bull; Blank Cheque &bull; Sarajevo &bull; Schlieffen Plan &bull; Neutrality of Belgium',
-      timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
-      timelineMission:
-        'Turn to the Centrefold Mind-Map Canvas (Pages 8–9). Scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out the 28 June 1914 Sarajevo assassination, Germany&rsquo;s Blank Cheque, and the July Crisis mobilisations.',
-    },
-    leftPageQuip:
-      'A wrong turn by Franz Ferdinand’s chauffeur outside Schiller’s Delicatessen brought the Archduke face to face with Gavrilo Princip.',
-    rightPageQuip:
-      'On 4 August 1914, Britain went to war to uphold the 1839 Treaty of London, defending Belgian neutrality against German invasion.',
+    cue: 'Why dominant?',
+    note: 'Defeated Denmark (1864) & Austria (1866) → Prussia dominant; France blocked unity next',
   },
 ];
-require('./components/resolve_unit_enquiries.cjs').syncWorkbookEnquiryConfigs('great_war', enquiryConfigs);
 
-const { applyCanonicalStageOverrides } = require('./components/canonical_stage_loader.cjs');
-applyCanonicalStageOverrides('great_war', enquiryConfigs);
-
+function renderEnquiryCornellSpread(cfg) {
+  return renderKs3CornellSpread({
+    unitId: 'great_war',
+    lessonId: cfg.id,
+    lessonNum: cfg.lessonNum,
+    startPage: cfg.basePage,
+    totalPages: TOTAL_PAGES,
+    title: cfg.title,
+    enquiry: cfg.enquiry,
+    stages: cfg.stages,
+    vocab: cfg.vocab,
+    workedStage1Model: cfg.lessonNum === 1 ? ENQUIRY1_WORKED_STAGE1_MODEL : null,
+    versoRows: 26,
+    rectoRows: 28,
+    unitLabel: 'YEAR 9 HISTORY &bull; CAUSES OF THE GREAT WAR (1871–1914)',
+    nextSpreadLabel: 'Thinking Lab &amp; Extended Writing',
+    renderFooterStrip: (p, q, t) => renderFooterStrip(p, q, t),
+  });
+}
 
 // ============================================================================
-// HELPER RENDERERS
+// LEAN THINKING LAB PAGES (P+2 VERSO: pp. 4, 8, 12, 18, 22)
+// 1 Clear Visual Graphic + 1 Short Written Defence (zero overload, zero .recto-task-stem)
 // ============================================================================
+function renderThinkingLabGraphicHtml(cfg) {
+  const r = cfg.recto || {};
+  const arch = r.archetype;
 
-function renderSpinePage(cfg, pageNum) {
-  const isThematic = cfg.spineMode === 'thematic';
-  const stagesHtml = cfg.stages
-    .map((st, sIdx) => {
-      const rawQ = (st.questionHeading || st.question || '').replace(/^\[[\d\.]+\]\s*/, '').trim();
-      const stageNum = st.step || sIdx + 1;
-      const questionText = rawQ;
-      const pillText = isThematic
-        ? st.theme || st.date || st.dates || ''
-        : st.date || st.dates || '';
-      const combinedLen = questionText.length + (pillText ? String(pillText).length : 0);
-      const qFontSize = combinedLen > 105 ? '7.8pt' : combinedLen > 95 ? '8.2pt' : combinedLen > 85 ? '8.5pt' : '8.8pt';
-      const badgeHtml = pillText
-        ? isThematic
-          ? `<span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; color: #000000; background: #ffffff; border: 1.2px solid #000000; padding: 0.4px 5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
-          : `<span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
-        : '';
-
-      return `
-        <!-- STAGE ${stageNum} CONTAINER (FULL-WIDTH CME/EEE GOLDEN STANDARD — ZERO TRIGGER COLUMN) -->
-        <div class="spine-stage-block" style="display: flex; flex-direction: column; flex: 1; min-height: 0; margin-bottom: 2.5px; border: 1.2px solid #000000; border-radius: 2px; overflow: hidden; background: #ffffff;">
-          <div class="stage-banner" style="background: #f4f4f5; color: #000000; padding: 2px 6px; display: flex; align-items: center; border-bottom: 1.3px solid #000000;">
-            <div style="display: flex; align-items: center; gap: 6px; min-width: 0; flex: 1; overflow: hidden;">
-              <span style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; padding: 0.8px 5.5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
-                Stage ${stageNum}
-              </span>
-              ${badgeHtml}
-              ${pillText ? '<span style="color: #000000; font-size: 8.2pt; font-weight: 900; flex-shrink: 0;">&bull;</span>' : ''}
-              <span class="stage-question-text" data-base-size="${qFontSize}" style="font-family: 'Playfair Display', Georgia, serif; font-size: ${qFontSize}; font-weight: 800; color: #000000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-                ${questionText}
-              </span>
-            </div>
+  if (arch === 'causal_pie') {
+    const factors = r.factors || [];
+    return `
+      <div style="border: 1.4px solid #000000; border-radius: 3px; padding: 6px 10px; margin-bottom: 4px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1.2px solid #000000; padding-bottom: 4px; margin-bottom: 6px;">
+          <span style="font-size: 8.4pt; font-weight: 900; text-transform: uppercase;">Task 1A &bull; Divide 100% Across Post-1871 Drivers [A]–[D]</span>
+          <span style="font-size: 7.4pt; font-weight: 800; border: 1px solid #000000; padding: 1px 6px;">LIVE CLASS LAB: 1871</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 64mm 1fr; gap: 10px; align-items: center;">
+          <div style="text-align: center;">
+            <svg viewBox="0 0 220 205" style="width: 58mm; height: auto; display: block; margin: 0 auto;">
+              <line x1="110" y1="24" x2="110" y2="176" stroke="#64748b" stroke-width="1" stroke-dasharray="3 3"/>
+              <line x1="34" y1="100" x2="186" y2="100" stroke="#64748b" stroke-width="1" stroke-dasharray="3 3"/>
+              <line x1="56.3" y1="46.3" x2="163.7" y2="153.7" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="2 4"/>
+              <line x1="163.7" y1="46.3" x2="56.3" y2="153.7" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="2 4"/>
+              <circle cx="110" cy="100" r="76" fill="#ffffff" stroke="#000000" stroke-width="2.4"/>
+              <circle cx="110" cy="100" r="3.6" fill="#000000"/>
+              <text x="110" y="14" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="900" fill="#000000">0%</text>
+              <text x="195" y="104" text-anchor="start" font-family="Inter, sans-serif" font-size="10" font-weight="800" fill="#000000">25%</text>
+              <text x="110" y="196" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="800" fill="#000000">50%</text>
+              <text x="24" y="104" text-anchor="end" font-family="Inter, sans-serif" font-size="10" font-weight="800" fill="#000000">75%</text>
+            </svg>
+            <div style="font-size: 7.2pt; font-weight: 700; margin-top: 3px;">Draw four labelled slices from the centre dot (total = 100%).</div>
           </div>
-          <div class="stage-writing-col" style="padding: 0 5px;">
-            <div class="ruled-line"></div>
-            <div class="ruled-line"></div>
-            <div class="ruled-line"></div>
-            <div class="ruled-line"></div></div>
-        </div>`;
-    })
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 7px;">
+            ${factors
+              .map(
+                (f) => `
+              <div style="border: 1.1px solid #000000; border-left: 3.5px solid #000000; padding: 6px 8px;">
+                <div style="display: flex; justify-content: space-between; align-items: baseline; font-size: 8.1pt; font-weight: 900; margin-bottom: 3px;">
+                  <span>[${esc(f.code)}] ${esc(f.label)}</span>
+                  <span style="border: 1px solid #000000; padding: 0 4px; font-size: 7.4pt; min-width: 11mm; text-align: right;">____%</span>
+                </div>
+                <div style="font-size: 7.2pt; line-height: 1.3;">${esc(f.hint)}</div>
+              </div>`,
+              )
+              .join('')}
+          </div>
+        </div>
+      </div>
+      <div>
+        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task 1B &bull; Defend Your Largest Slice: Which Consequence of 1871 Unsettled Europe Most?</div>
+        <div style="font-size: 7.4pt; font-style: italic; margin-bottom: 3px;">${esc(r.stems || '')}</div>
+        ${renderRuledLines(21, false)}
+      </div>`;
+  }
+
+  if (arch === 'living_graph') {
+    const events = r.events || [];
+    const yLabels = r.yAxisLabels || {};
+    const stageShortLines = [
+      'Berlin Conference|& Scramble for Africa',
+      'Bismarck Sacked|& Weltpolitik Launch',
+      'Tangier Landing|on White Horse',
+      'Algeciras Vote &|Secret Staff Talks',
+      'SMS Panther Gunboat|& Mansion House',
+    ];
+    return `
+      <div style="border: 1.4px solid #000000; padding: 8px 10px; margin-bottom: 14px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1.1px solid #000000; padding-bottom: 3px; margin-bottom: 5px;">
+          <span style="font-size: 8pt; font-weight: 900; text-transform: uppercase;">Task 2A &bull; Plot Tension (0–10), Join With a Ruler &amp; Circle Your Point of No Return</span>
+          <span style="font-size: 7.3pt; font-weight: 800; border: 1px solid #000000; padding: 1px 6px;">LIVE CLASS LAB: MOROCCO</span>
+        </div>
+        <svg viewBox="0 0 920 390" style="width: 100%; height: auto; display: block;">
+          ${Array.from({ length: 11 })
+            .map((_, idx) => {
+              const val = 10 - idx;
+              const y = 20 + idx * 30;
+              const isEven = val % 2 === 0;
+              const lbl = yLabels[val] || yLabels[String(val)] || String(val);
+              return `
+                <line x1="194" y1="${y}" x2="902" y2="${y}" stroke="${isEven ? '#000000' : '#94a3b8'}" stroke-width="${val === 0 ? '2.1' : isEven ? '0.9' : '0.6'}" ${val === 0 ? '' : isEven ? 'stroke-dasharray="4 3"' : 'stroke-dasharray="2 4"'}/>
+                <text x="186" y="${y + 3.5}" font-family="Inter, sans-serif" font-size="${isEven ? '10' : '8.8'}" font-weight="${isEven ? '800' : '600'}" text-anchor="end" fill="#000000">${esc(lbl)}</text>`;
+            })
+            .join('')}
+          <line x1="194" y1="14" x2="194" y2="322" stroke="#000000" stroke-width="2.2"/>
+          <text x="14" y="170" font-family="Inter, sans-serif" font-size="10.2" font-weight="900" text-anchor="middle" transform="rotate(-90 14,170)" fill="#000000">${esc(r.yAxisTitle || 'EUROPEAN DIPLOMATIC TENSION (0–10)')}</text>
+          ${events
+            .slice(0, 5)
+            .map((ev, i) => {
+              const x = 258 + i * 148;
+              const [line1, line2] = (stageShortLines[i] || String(ev.label || '')).split('|');
+              return `
+                <line x1="${x}" y1="20" x2="${x}" y2="327" stroke="#000000" stroke-width="1.2"/>
+                <circle cx="${x}" cy="320" r="3.8" fill="#000000"/>
+                <text x="${x}" y="346" font-family="Inter, sans-serif" font-size="10.8" font-weight="900" text-anchor="middle" fill="#000000">${esc(ev.stage)}</text>
+                <text x="${x}" y="363" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#000000">${esc(line1 || '')}</text>
+                ${line2 ? `<text x="${x}" y="378" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#000000">${esc(line2)}</text>` : ''}`;
+            })
+            .join('')}
+        </svg>
+      </div>
+      <div>
+        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task 2B &bull; Defend Your Peak Spike: How Did Wilhelm II’s Moroccan Gambles Backfire?</div>
+        <div style="font-size: 7.4pt; font-style: italic; margin-bottom: 5px;">Include exact dates (1905, 1906, 1911) and explain how German pressure pushed Britain and France into military staff talks.</div>
+        ${renderRuledLines(18, false)}
+      </div>`;
+  }
+
+  if (arch === 'historiography_spectrum') {
+    const ip1 = r.interp1 || {};
+    const ip2 = r.interp2 || {};
+    const clues = r.evidenceSort || [];
+    return `
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px;">
+        <div style="border: 1.3px solid #000000; border-top: 3.5px solid #000000; padding: 8px 10px;">
+          <div style="font-size: 7.4pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.3px;">${esc(ip1.label || 'German Provocation View [T]')}</div>
+          <div style="font-size: 7.2pt; font-weight: 700; margin-bottom: 4px;">${esc(ip1.author || '')}</div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 8.5pt; line-height: 1.38;">${esc(ip1.extract || '')}</div>
+        </div>
+        <div style="border: 1.3px solid #000000; border-top: 3.5px solid #000000; padding: 8px 10px;">
+          <div style="font-size: 7.4pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.3px;">${esc(ip2.label || 'Shared Security-Dilemma View [M]')}</div>
+          <div style="font-size: 7.2pt; font-weight: 700; margin-bottom: 4px;">${esc(ip2.author || '')}</div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 8.5pt; line-height: 1.38;">${esc(ip2.extract || '')}</div>
+        </div>
+      </div>
+
+      <div style="border: 1.3px solid #000000; padding: 10px 10px; margin-bottom: 10px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px;">
+          <span style="font-size: 7.9pt; font-weight: 900;">Task 3A &bull; Score Each Clue Toward [T] (0) or [M] (10), Then Plot [T], [M] &amp; Your [X]:</span>
+          <span style="font-size: 7.1pt; font-weight: 800; border: 1px solid #000000; padding: 1px 5px;">LIVE CLASS LAB: DREADNOUGHT</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5px 10px; margin-bottom: 7px;">
+          ${clues
+            .map(
+              (c, i) => `
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 0.9px solid #cbd5e1; padding: 3px 0; font-size: 7.5pt; font-weight: 700;">
+              <span>[${i + 1}] ${esc(c)}</span>
+              <span style="border: 1px solid #000000; padding: 0 5px; font-size: 7pt; white-space: nowrap;">Score: ___ /10</span>
+            </div>`,
+            )
+            .join('')}
+        </div>
+        <svg viewBox="0 0 560 52" style="width: 100%; height: auto; display: block;">
+          <line x1="25" y1="20" x2="535" y2="20" stroke="#000000" stroke-width="2.4"/>
+          ${Array.from({ length: 11 })
+            .map((_, i) => {
+              const x = 25 + i * 51;
+              const h = i % 5 === 0 ? 9 : 6;
+              return `<line x1="${x}" y1="${20 - h}" x2="${x}" y2="${20 + h}" stroke="#000000" stroke-width="${i % 5 === 0 ? '2' : '1.2'}"/>
+                <text x="${x}" y="44" font-family="Inter, sans-serif" font-size="10.5" font-weight="800" text-anchor="middle" fill="#000000">${i}</text>`;
+            })
+            .join('')}
+        </svg>
+        <div style="display: flex; justify-content: space-between; font-size: 7.2pt; font-weight: 800; text-transform: uppercase;">
+          <span>${esc(r.leftPole || '')}</span>
+          <span>${esc(r.rightPole || '')}</span>
+        </div>
+      </div>
+
+      <div>
+        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task 3B &bull; Prove Your [X] Score: Which Historian Explains the Naval Arms Race Better?</div>
+        <div style="font-size: 7.4pt; font-style: italic; margin-bottom: 3px;">Cite 2 numbered clues above to justify your [X] score between Tirpitz’s Naval Laws and British escalation.</div>
+        ${renderRuledLines(19, false)}
+      </div>`;
+  }
+
+  if (arch === 'map_and_source') {
+    const m = r.mapTask || {};
+    const boxes = m.boxes || [];
+    const s = r.sourceTask || {};
+    const mapB64 = getBase64Image(m.map_svg_url || '/images/great_war/maps/gw1_map_l4_alliances_balkan_powder_keg_1914.svg');
+    return `
+      <div style="display: grid; grid-template-columns: 92mm 1fr; gap: 9px; align-items: stretch; margin-bottom: 14px;">
+        <div style="border: 1.4px solid #000000; padding: 4px; display: flex; flex-direction: column; justify-content: space-between; align-items: center;">
+          <img src="${mapB64}" alt="${esc(m.map_alt || '')}" style="width: 100%; height: 64mm; object-fit: contain; display: block;">
+          <div style="font-size: 6.9pt; font-weight: 700; text-align: center; border-top: 0.9px solid #000000; padding-top: 2.5px; width: 100%;">
+            GIS European Alliance Blocs &amp; Balkan Flashpoints (1879–1913)
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 5px;">
+          <div style="font-size: 7.7pt; font-weight: 900; text-transform: uppercase;">Task 4A &bull; Map Cross-Check: Record 1 Proof Detail Per Bloc</div>
+          ${boxes
+            .map(
+              (bx) => `
+            <div style="border: 1.1px solid #000000; border-left: 3.5px solid #000000; padding: 5px 8px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+              <div style="font-size: 8pt; font-weight: 900;">${esc(bx.leg)}</div>
+              <div style="font-size: 7.1pt;">${esc(bx.placeholder)}</div>
+              <div style="border-bottom: 0.85px solid #000000; height: 5mm;"></div>
+            </div>`,
+            )
+            .join('')}
+        </div>
+      </div>
+
+      <div style="border: 1.4px solid #000000; border-left: 4px solid #000000; padding: 7px 10px; margin-bottom: 14px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 0.9px solid #000000; padding-bottom: 3px; margin-bottom: 4px;">
+          <span style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase;">${esc(s.badge || 'Primary Treaty Record')}</span>
+          <span style="font-size: 7.3pt; font-weight: 800;">Task 4B &bull; ${esc(s.highlightPrompt || 'Underline Two Phrases')}</span>
+        </div>
+        <div style="font-size: 7.3pt; font-weight: 700; margin-bottom: 3px;">${esc(s.attribution || '')}</div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 9.2pt; line-height: 1.42;">${esc(s.extract || '')}</div>
+      </div>
+
+      <div>
+        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task 4C &bull; How Did Binding Treaty Clauses &amp; Balkan Crises (1908–13) Create a Tripwire?</div>
+        <div style="font-size: 7.4pt; font-style: italic; margin-bottom: 3px;">Quote one underlined phrase from Article I and connect it to Bosnia (1908) or the Balkan Wars (1912–13).</div>
+        ${renderRuledLines(17, false)}
+      </div>`;
+  }
+
+  // weighing_pyramid (Enquiry 5)
+  const cards = r.cards || [];
+  return `
+    <div style="margin-bottom: 7px;">
+      <div style="font-size: 7.8pt; font-weight: 900; text-transform: uppercase; margin-bottom: 4px;">
+        Task 5A &bull; Six Drivers of August 1914 (Rank Numbers [1]–[6] Into Your Pyramid Below)
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5px 8px;">
+        ${cards
+          .map(
+            (c) => `
+          <div style="border: 1.1px solid #000000; border-left: 3.5px solid #000000; padding: 4.5px 8px; font-size: 7.9pt; font-weight: 800;">
+            ${esc(c)}
+          </div>`,
+          )
+          .join('')}
+      </div>
+    </div>
+
+    <div style="border: 1.3px solid #000000; padding: 8px 10px; margin-bottom: 8px; display: flex; flex-direction: column; align-items: center; gap: 7px;">
+      <div style="font-size: 7.6pt; font-weight: 900; text-transform: uppercase;">3-Tier Outbreak Priority Pyramid</div>
+      <div style="width: 82mm; border: 1.6px solid #000000; padding: 6px 8px; text-align: center;">
+        <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase;">Tier 1 &bull; #1 Peak Driver</div>
+        <div style="height: 9mm; border-bottom: 0.9px solid #000000;"></div>
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; width: 136mm;">
+        <div style="border: 1.3px solid #000000; padding: 6px 8px; text-align: center;">
+          <div style="font-size: 7.2pt; font-weight: 800;">Tier 2 &bull; #2 Supporting Cause</div>
+          <div style="height: 9mm; border-bottom: 0.9px solid #000000;"></div>
+        </div>
+        <div style="border: 1.3px solid #000000; padding: 6px 8px; text-align: center;">
+          <div style="font-size: 7.2pt; font-weight: 800;">Tier 2 &bull; #3 Supporting Cause</div>
+          <div style="height: 9mm; border-bottom: 0.9px solid #000000;"></div>
+        </div>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; width: 100%;">
+        ${['#4 Foundation', '#5 Foundation', '#6 Foundation']
+          .map(
+            (lbl) => `
+          <div style="border: 1.1px solid #000000; padding: 5px 6px; text-align: center;">
+            <div style="font-size: 7pt; font-weight: 800;">Tier 3 &bull; ${lbl}</div>
+            <div style="height: 8.5mm; border-bottom: 0.9px solid #000000;"></div>
+          </div>`,
+          )
+          .join('')}
+      </div>
+    </div>
+
+    <div>
+      <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task 5B &bull; Defend Your #1 Peak Cause Before Writing Your Essay Across the Gutter</div>
+      <div style="font-size: 7.4pt; font-style: italic; margin-bottom: 3px;">Justify your #1 Peak Driver and trace how it linked Sarajevo to general European war within five weeks.</div>
+      ${renderRuledLines(19, false)}
+    </div>`;
+}
+
+function renderThinkingLabVersoPage(cfg) {
+  const pageNum = cfg.basePage + 2;
+  const r = cfg.recto || {};
+  return `
+  <div class="page page-container verso-page" id="page-${pageNum}">
+    <div class="page-body-full">
+      <div>
+        <div class="wb-header-bar">
+          <div style="flex: 1;">
+            <div class="wb-kicker">Enquiry ${cfg.lessonNum} &bull; ${esc(r.kicker || 'Deep Thinking Lab')}</div>
+            <h2 class="wb-h1" style="font-size: 13pt;">${esc(r.title || cfg.title)}</h2>
+            ${r.cornellBridge ? `<div style="font-size: 7.5pt; font-weight: 600; margin-top: 2px;"><strong>From Your Notes (pp. ${cfg.basePage}–${cfg.basePage + 1}):</strong> ${esc(r.cornellBridge)}</div>` : ''}
+          </div>
+          <div class="wb-pill-box">Thinking Lab &rarr; PEEL Writing (p. ${pageNum + 1})</div>
+        </div>
+        ${renderThinkingLabGraphicHtml(cfg)}
+      </div>
+      ${renderFooterStrip(pageNum, `Enquiry ${cfg.lessonNum}: Thinking Lab • Now turn across the gutter to write your answer on Page ${pageNum + 1}.`)}
+    </div>
+  </div>`;
+}
+
+// ============================================================================
+// EXTENDED WRITING PAGE (P+3 RECTO: pp. 5, 9, 13, 19, 23)
+// ONLY place carrying .recto-task-stem so Parity Linter asserts exact 5/5!
+// ============================================================================
+function renderExtendedWritingRectoPage(cfg) {
+  const pageNum = cfg.basePage + 3;
+  const rp = cfg.rightPage;
+  const archKey = (cfg.recto && cfg.recto.archetype) || 'default';
+  const connectives = NEUTRAL_CONNECTIVES[archKey] || NEUTRAL_CONNECTIVES.default;
+  const wbChips = (rp.wordBank || [])
+    .map((w) => `<span class="wb-word-chip">${esc(w)}</span>`)
     .join('');
 
-  const isEven = pageNum % 2 === 0;
-  const pageClass = isEven ? 'verso-page' : 'recto-page';
+  const stripHtml = (rp.structureStrip || [])
+    .slice(0, 3)
+    .map(
+      (st) => `
+      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7.1pt; line-height: 1.24;">
+        <strong style="text-transform: uppercase;">${esc(st.col)}:</strong> ${esc(st.prompt)}
+      </div>`,
+    )
+    .join('');
+
+  const lineCount = rp.structureStrip.length >= 3 ? 25 : 26;
 
   return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • CHRONOLOGICAL INQUIRY SPINE -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
+  <div class="page page-container recto-page" id="page-${pageNum}">
     <div class="page-body-full">
-      
-      <!-- Lesson Header with Inquiry Question Title & 14mm Micro-QR -->
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 4px; display: flex; justify-content: space-between; align-items: flex-start; gap: 8px;">
-        <div style="flex: 1; min-width: 0;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.4pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #ffffff; color: #000000; border: 1.5px solid #000000; padding: 2px 8px; border-radius: 2px;">
-              ENQUIRY ${cfg.lessonNum} &bull; ${isThematic ? `${cfg.stages.length}-STAGE ENQUIRY ROADMAP` : 'LESSON NOTEBOOK'}
-            </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-              YEAR 9 &bull; CAUSES OF THE GREAT WAR: 1871–1914
-            </span>
-          </div>
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 13.0pt; color: #000000; margin: 2px 0 2px 0; font-weight: 900; line-height: 1.22;">
-            ${cfg.enquiryQuestion}
-          </h2>
-        </div>
-        ${renderVersoLessonQr({ unitId: 'great_war', lessonId: cfg.id || `lesson_${cfg.lessonNum}` })}
-      </div>
-
-      <!-- Chronological Inquiry Spine & Note-Taking Canvas -->
-      <div style="flex: 1; display: flex; flex-direction: column; min-height: 0; margin-top: 1px;">
-        <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 0;">
-          ${stagesHtml}
-        </div>
-      </div>
-
-      ${renderFooterStrip(pageNum, cfg.leftPageQuip, 16)}
-    </div>
-  </div>`;
-}
-
-function renderSpellingsStrip() {
-  return `<div class="spellings-strip" style="border-top: 1px solid #000000; padding: 2.5px 2px 1.5px 2px; margin-top: 2px; display: flex; align-items: baseline; gap: 8px; font-family: 'Inter', sans-serif; font-size: 7.2pt; color: #000000; flex-shrink: 0;">
-  <strong style="font-weight: 900; text-transform: uppercase; letter-spacing: 0.3px; white-space: nowrap;">Key Terms / Spellings:</strong>
-  <span style="flex: 1; display: flex; align-items: baseline; gap: 3px;"><strong>1.</strong><span style="flex: 1; border-bottom: 0.9px solid #000000; height: 3.8mm;"></span></span>
-  <span style="flex: 1; display: flex; align-items: baseline; gap: 3px;"><strong>2.</strong><span style="flex: 1; border-bottom: 0.9px solid #000000; height: 3.8mm;"></span></span>
-  <span style="flex: 1; display: flex; align-items: baseline; gap: 3px;"><strong>3.</strong><span style="flex: 1; border-bottom: 0.9px solid #000000; height: 3.8mm;"></span></span>
-  <span style="flex: 1; display: flex; align-items: baseline; gap: 3px;"><strong>4.</strong><span style="flex: 1; border-bottom: 0.9px solid #000000; height: 3.8mm;"></span></span>
-</div>`;
-}
-
-function renderRightPage(cfg, pageNum) {
-  const isEven = pageNum % 2 === 0;
-  const pageClass = isEven ? 'verso-page' : 'recto-page';
-  const rp = cfg.rightPage;
-
-  if (rp.type === 'single_12') {
-    // 12-MARK CAUSAL / EVALUATIVE ESSAY WRITING (MATCHING CROWN GOLD STANDARD)
-    return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • 12-MARK EXTENDED ESSAY -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      <!-- Exam Header -->
-      <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #0f284e; padding-bottom: 3px; margin-bottom: 5px;">
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 11pt; color: #0f284e; margin: 0; font-weight: 800;">
-          ${rp.tariff}
-        </h2>
-        <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; background: #0f284e; color: #ffffff; padding: 1.5px 6px; border-radius: 2px;">
-          ${rp.badge || 'EXTENDED WRITING PRACTICE'}
-        </span>
-      </div>
-
-      <!-- Question Stem & Stimulus Box -->
-      <div style="border: 1px solid #0f284e; border-left: 3.5px solid #0f284e; border-radius: 3px; padding: 5px 8px; background: #f0f4f9; margin-bottom: 5px;">
-        <div style="font-family: 'Playfair Display', serif; font-size: 8.8pt; font-weight: 800; color: #0f284e; margin-bottom: 3px; line-height: 1.25;">
-          ${rp.examStem || rp.question}
-        </div>
-        ${
-          rp.stimulus
-            ? `
-        <div style="display: flex; align-items: center; gap: 8px; font-family: 'Inter', sans-serif; font-size: 7.4pt; color: #1e293b;">
-          <strong style="color: #0f284e;">Stimulus:</strong>
-          <span style="border: 1px solid #0f284e; padding: 1px 6px; border-radius: 2px; font-weight: 700; color: #0f284e; background: #ffffff;">${rp.stimulus[0]}</span>
-          <span style="border: 1px solid #0f284e; padding: 1px 6px; border-radius: 2px; font-weight: 700; color: #0f284e; background: #ffffff;">${rp.stimulus[1]}</span>
-          <span style="font-style: italic; color: #475569;">(Support each factor with your own precise historical evidence)</span>
-        </div>`
-            : ''
-        }
-      </div>
-
-      <!-- Connectives & Key Vocabulary Bank -->
-      <div style="border: 1px solid #0f284e; border-radius: 3px; padding: 5px 8px; background: #ffffff; margin-bottom: 6px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
-        <div>
-          <strong style="font-family: 'Inter', sans-serif; font-size: 7.2pt; text-transform: uppercase; display: block; margin-bottom: 2px; color: #0f284e;">Analytical Connectives:</strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-style: italic; line-height: 1.22; display: block; color: #1e293b;">${rp.connectives}</span>
-        </div>
-        <div>
-          <strong style="font-family: 'Inter', sans-serif; font-size: 7.2pt; text-transform: uppercase; display: block; margin-bottom: 2px; color: #0f284e;">Key Vocabulary Bank:</strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; line-height: 1.22; display: block; color: #1e293b;">${rp.wordBank}</span>
-        </div>
-      </div>
-
-      <!-- Ruled Task Lines for Extended Writing (25 Lines • Matching GCSE 7.8mm pitch) -->
-      <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-style: italic; color: #222222; margin-bottom: 2px;">
-        <strong style="color: #0f284e;">Task:</strong> Using the vocabulary and connectives above, write your analytical response below:
-      </div>
-      <div style="display: flex; flex-direction: column; gap: 0; margin-bottom: 4px; flex: 1; min-height: 0;">
-        ${Array(21).fill('<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>').join('')}
-      </div>
-
-      ${renderSpellingsStrip()}
-
-      ${renderFooterStrip(pageNum, cfg.rightPageQuip, 16)}
-    </div>
-  </div>`;
-  } else if (rp.type === 'interpretations') {
-    // DUAL HISTORIOGRAPHICAL INTERPRETATIONS WRITING (MATCHING CROWN GOLD STANDARD)
-    return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • CONTRASTING INTERPRETATIONS -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      <!-- Exam Header -->
-      <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #0f284e; padding-bottom: 3px; margin-bottom: 4px;">
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 10.5pt; color: #0f284e; margin: 0; font-weight: 800;">
-          ${rp.tariff}
-        </h2>
-        <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; background: #0f284e; color: #ffffff; padding: 1.5px 6px; border-radius: 2px;">
-          HISTORIOGRAPHICAL ANALYSIS
-        </span>
-      </div>
-
-      <!-- Competing Historical Interpretations Box -->
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 4px;">
-        <div style="border: 1.2px solid #0f284e; border-radius: 3px; padding: 4px 6px; background: #fdfbf7;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; color: #0f284e; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 1.5px; margin-bottom: 2px;">
-            Interpretation 1 &bull; ${rp.interpretation1.author}
-          </div>
-          <div style="font-family: 'Georgia', serif; font-size: 6.9pt; font-style: italic; color: #1e293b; line-height: 1.22;">
-            ${rp.interpretation1.text}
-          </div>
-        </div>
-        <div style="border: 1.2px solid #0f284e; border-radius: 3px; padding: 4px 6px; background: #f0f4f9;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; color: #0f284e; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 1.5px; margin-bottom: 2px;">
-            Interpretation 2 &bull; ${rp.interpretation2.author}
-          </div>
-          <div style="font-family: 'Georgia', serif; font-size: 6.9pt; font-style: italic; color: #1e293b; line-height: 1.22;">
-            ${rp.interpretation2.text}
-          </div>
-        </div>
-      </div>
-
-      <!-- Task B: Question 3(b) (14 Lines) -->
-      <div style="border-bottom: 1.5px solid #0f284e; padding-bottom: 3px; margin-bottom: 4px; flex: 1.15; display: flex; flex-direction: column; min-height: 0;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px;">
-          <div style="font-family: 'Playfair Display', serif; font-size: 8.2pt; font-weight: 800; color: #0f284e;">
-            ${rp.questionB}
-          </div>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; background: #0f284e; color: #ffffff; padding: 1px 5px; border-radius: 2px; text-transform: uppercase;">
-            PART B
-          </span>
-        </div>
-        <div style="display: flex; flex-direction: column; gap: 0; flex: 1; min-height: 0;">
-          ${Array(11).fill('<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>').join('')}
-        </div>
-      </div>
-
-      <!-- Task C: Question 3(c) (12 Lines) -->
-      <div style="flex: 1.15; display: flex; flex-direction: column; justify-content: space-between; min-height: 0;">
-        <div style="display: flex; flex-direction: column; flex: 1; min-height: 0;">
-          <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px;">
-            <div style="font-family: 'Playfair Display', serif; font-size: 8.2pt; font-weight: 800; color: #0f284e;">
-              ${rp.questionC}
+      <div>
+        <div class="wb-header-bar">
+          <div style="flex: 1;">
+            <div class="wb-kicker">Enquiry ${cfg.lessonNum} &bull; ${esc(rp.tariff)}</div>
+            <div class="recto-task-stem" style="font-family: 'Playfair Display', Georgia, serif; font-size: 11.2pt; font-weight: 900; line-height: 1.22; margin-top: 2px;">
+              ${esc(rp.question)}
             </div>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; background: #0f284e; color: #ffffff; padding: 1px 5px; border-radius: 2px; text-transform: uppercase;">
-              PART C
-            </span>
           </div>
-          <div style="display: flex; flex-direction: column; gap: 0; flex: 1; min-height: 0; margin-bottom: 3px;">
-            ${Array(11).fill('<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>').join('')}
+          <div class="wb-pill-box">Use pp. ${cfg.basePage}–${cfg.basePage + 2} Evidence</div>
+        </div>
+
+        <div style="border: 1.2px solid #000000; padding: 5px 8px; margin-bottom: 5px;">
+          <div style="display: grid; grid-template-columns: repeat(${Math.min(3, Math.max(1, rp.structureStrip.length))}, 1fr); gap: 8px; margin-bottom: 5px;">
+            ${stripHtml}
+          </div>
+          <div style="border-top: 0.9px solid #000000; padding-top: 4px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px;">
+            <span style="font-size: 6.9pt; font-weight: 900; text-transform: uppercase; margin-right: 3px;">Word Bank:</span>
+            ${wbChips}
+          </div>
+          <div style="border-top: 0.8px dashed #64748b; margin-top: 4px; padding-top: 3px; font-size: 7pt; font-style: italic;">
+            <strong>Connectives:</strong> ${connectives}
           </div>
         </div>
+
+        ${renderRuledLines(lineCount, true)}
       </div>
 
-      ${renderSpellingsStrip()}
-
-      ${renderFooterStrip(pageNum, cfg.rightPageQuip, 16)}
+      <div>
+        <div style="display: flex; justify-content: space-between; font-size: 7pt; font-weight: 800; border-top: 1px solid #000000; padding: 3px 0 2px 0;">
+          <span>Self-Check: &#9744; Clear Opening Point</span>
+          <span>&#9744; Specific Dates &amp; Word-Bank Evidence</span>
+          <span>&#9744; Causal Link &ldquo;Because / This Meant That&rdquo;</span>
+        </div>
+        ${renderFooterStrip(pageNum, `Enquiry ${cfg.lessonNum} Extended Writing • Log your key takeaway on the Mind-Map Spine (pp. 24–25).`)}
+      </div>
     </div>
   </div>`;
-  } else if (rp.type === 'equal_split') {
-    // EQUAL-SPLIT ROTATING SKILLS WRITING (E.G. TWO 8-MARK QUESTIONS WITH 14 LINES EACH)
-    const partA = rp.partA || {};
-    const partB = rp.partB || {};
+}
 
-    return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • EQUAL SPLIT WRITING [8 MARKS + 8 MARKS] -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
+// ============================================================================
+// SHEET 7 PHYSICAL STAPLED CENTREFOLD: CONTRASTING PAINTINGS (pp. 14–15)
+// 1871 German Triumph (Versailles) vs 1887 French Revanche (La Tache Noire)
+// Landscape (~3:2) museum plate framing
+// ============================================================================
+function renderCentrefoldPaintingsSpread() {
+  const leftImg = getBase64Image('/units/great_war/assets/werner_versailles_1871_highres.jpg');
+  const rightImg = getBase64Image('/units/great_war/assets/la_tache_noire_1887.jpg');
+
+  const qrLeft = generateQrSvg(`${HUB_BASE}/?unit=great_war&lesson=1&tour=gw1_cf_versailles_1871`, 64);
+  const qrRight = generateQrSvg(`${HUB_BASE}/?unit=great_war&lesson=1&tour=gw1_cf_tache_noire_1887`, 64);
+
+  const page14 = `
+  <div class="page page-container verso-page" id="page-14">
     <div class="page-body-full">
-      
-      <!-- PART A: QUESTION 1 [8 MARKS] -->
-      <div style="border-bottom: 1.5px solid #0f284e; padding-bottom: 3px; margin-bottom: 4px; flex: 1; display: flex; flex-direction: column; min-height: 0;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px;">
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 9.6pt; color: #0f284e; margin: 0; font-weight: 800;">
-            ${partA.tariff || 'Question 1: Structured Writing [8 marks]'}
-          </h2>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; background: #0f284e; color: #ffffff; padding: 1px 5px; border-radius: 2px; text-transform: uppercase;">
-            ${partA.badge || 'PART A &bull; NARRATIVE'}
-          </span>
+      <div>
+        <div class="wb-header-bar">
+          <div style="flex: 1;">
+            <div class="wb-kicker">Physical Centrefold Spread (Left) &bull; Painting A: 1871 &bull; Triumph &amp; Humiliation</div>
+            <h2 class="wb-h1" style="font-size: 12.6pt;">Look &rarr; Listen &rarr; Annotate: Inside France’s Hall of Mirrors (1871)</h2>
+          </div>
+          <div class="wb-pill-box">Centrefold Step 1 of 3</div>
         </div>
-        <p style="font-family: 'Playfair Display', serif; font-size: 8.2pt; font-weight: 800; color: #0f284e; margin: 0 0 2px 0; line-height: 1.22;">
-          ${partA.question || ''}
-        </p>
-        ${
-          partA.stimulus
-            ? `
-        <div style="display: flex; align-items: center; gap: 6px; font-family: 'Inter', sans-serif; font-size: 7.0pt; color: #1e293b; margin-bottom: 2.5px;">
-          <strong style="color: #0f284e;">Stimulus:</strong>
-          <span style="border: 1px solid #0f284e; padding: 0.5px 5px; border-radius: 2px; font-weight: 700; color: #0f284e; background: #f0f4f9;">${partA.stimulus[0]}</span>
-          <span style="border: 1px solid #0f284e; padding: 0.5px 5px; border-radius: 2px; font-weight: 700; color: #0f284e; background: #f0f4f9;">${partA.stimulus[1]}</span>
-        </div>`
-            : ''
-        }
-        <div style="border: 1px solid #0f284e; border-radius: 3px; padding: 2.5px 6px; background: #f0f4f9; margin-bottom: 3px; font-family: 'Inter', sans-serif; font-size: 6.7pt; line-height: 1.22;">
-          ${partA.connectives ? `<div><strong style="color: #0f284e;">Analytical Connectives:</strong> <em style="color: #1e293b;">${partA.connectives}</em></div>` : ''}
-          ${partA.wordBank ? `<div style="margin-top: 1.5px;"><strong style="color: #0f284e;">Key Terms:</strong> <span style="color: #1e293b;">${partA.wordBank}</span></div>` : ''}
-        </div>
-        <div style="display: flex; flex-direction: column; gap: 0; flex: 1; min-height: 0;">
-          ${Array(11).fill('<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>').join('')}
-        </div>
-      </div>
 
-      <!-- PART B: QUESTION 2 [8 MARKS] -->
-      <div style="flex: 1.1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0;">
-        <div style="display: flex; flex-direction: column; flex: 1; min-height: 0;">
-          <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px;">
-            <h2 style="font-family: 'Playfair Display', serif; font-size: 9.6pt; color: #0f284e; margin: 0; font-weight: 800;">
-              ${partB.tariff || 'Question 2: Structured Writing [8 marks]'}
-            </h2>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; background: #0f284e; color: #ffffff; padding: 1px 5px; border-radius: 2px; text-transform: uppercase;">
-              ${partB.badge || 'PART B &bull; IMPORTANCE'}
-            </span>
-          </div>
-          <p style="font-family: 'Playfair Display', serif; font-size: 8.2pt; font-weight: 800; color: #0f284e; margin: 0 0 2px 0; line-height: 1.22;">
-            ${partB.question || ''}
-          </p>
-          ${
-            partB.stimulus
-              ? `
-          <div style="display: flex; align-items: center; gap: 6px; font-family: 'Inter', sans-serif; font-size: 7.0pt; color: #1e293b; margin-bottom: 2.5px;">
-            <strong style="color: #0f284e;">Stimulus:</strong>
-            <span style="border: 1px solid #0f284e; padding: 0.5px 5px; border-radius: 2px; font-weight: 700; color: #0f284e; background: #f0f4f9;">${partB.stimulus[0]}</span>
-            <span style="border: 1px solid #0f284e; padding: 0.5px 5px; border-radius: 2px; font-weight: 700; color: #0f284e; background: #f0f4f9;">${partB.stimulus[1]}</span>
-          </div>`
-              : ''
-          }
-          <div style="border: 1px solid #0f284e; border-radius: 3px; padding: 2.5px 6px; background: #f0f4f9; margin-bottom: 3px; font-family: 'Inter', sans-serif; font-size: 6.7pt; line-height: 1.22;">
-            ${partB.connectives ? `<div><strong style="color: #0f284e;">Analytical Connectives:</strong> <em style="color: #1e293b;">${partB.connectives}</em></div>` : ''}
-            ${partB.wordBank ? `<div style="margin-top: 1.5px;"><strong style="color: #0f284e;">Key Terms:</strong> <span style="color: #1e293b;">${partB.wordBank}</span></div>` : ''}
-          </div>
-          <div style="display: flex; flex-direction: column; gap: 0; flex: 1; min-height: 0; margin-bottom: 3px;">
-            ${Array(11).fill('<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>').join('')}
+        <div style="border: 1.6px solid #000000; padding: 4px; margin-bottom: 6px; display: flex; flex-direction: column; align-items: center;">
+          <img src="${leftImg}" alt="Anton von Werner, Proclamation of the German Empire at Versailles (1871)" style="width: 100%; height: 88mm; object-fit: contain; display: block;">
+          <div style="font-size: 7pt; font-weight: 700; line-height: 1.25; border-top: 0.9px solid #000000; padding-top: 3px; width: 100%; text-align: center;">
+            <strong>Anton von Werner</strong>, <em>The Proclamation of the German Empire at Versailles, 18 January 1871</em> (1885 version) &bull; Bismarck Museum (Public Domain)
           </div>
         </div>
-      </div>
 
-      ${renderSpellingsStrip()}
+        <div style="display: grid; grid-template-columns: 1fr 78mm; gap: 8px; margin-bottom: 6px; align-items: stretch;">
+          <div style="border: 1.3px solid #000000; padding: 7px 9px;">
+            <div style="font-size: 7.7pt; font-weight: 900; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 3px; margin-bottom: 5px;">
+              1. LOOK &bull; Circle &amp; Label 3 Clues On This Painting
+            </div>
+            <div style="font-size: 7.6pt; line-height: 1.44;">
+              <div style="margin-bottom: 3px;"><strong>&#9711; Clue 1 (Centre White Coat):</strong> Bismarck holding the imperial proclamation at centre stage.</div>
+              <div style="margin-bottom: 3px;"><strong>&#9711; Clue 2 (Left Dais &amp; Windows):</strong> King Wilhelm I crowned inside Louis XIV’s French royal palace.</div>
+              <div><strong>&#9711; Clue 3 (Right Officers):</strong> Drawn swords &amp; helmets hailing Prussia’s “blood and iron” victory.</div>
+            </div>
+          </div>
 
-      ${renderFooterStrip(pageNum, cfg.rightPageQuip, 16)}
-    </div>
-  </div>`;
-  } else {
-    // TWO-PART ROTATING SKILLS WRITING (SPLIT: PART A + PART B)
-    const partA = rp.partA || {};
-    const partB = rp.partB || {};
-
-    return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • ROTATING DISCIPLINARY SKILLS -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      
-      <!-- PART A: SHORT-FORM DISCIPLINARY PRACTICE [4 OR 8 MARKS] -->
-      <div style="border-bottom: 1.5px solid #0f284e; padding-bottom: 4px; margin-bottom: 5px;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 3px;">
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 10pt; color: #0f284e; margin: 0; font-weight: 800;">
-            ${partA.tariff || 'Question 1: Disciplinary Drill'}
-          </h2>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7pt; font-weight: 800; background: #0f284e; color: #ffffff; border: 1px solid #0f284e; padding: 1px 5px; border-radius: 2px; text-transform: uppercase;">
-            ${partA.badge || 'FEATURE DRILL'}
-          </span>
+          <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 5px;">
+            <div style="border: 1.4px solid #000000; padding: 6px 8px; display: flex; gap: 8px; align-items: center;">
+              <div style="width: 18mm; height: 18mm; padding: 1.5px; border: 1px solid #000000; flex-shrink: 0;">${qrLeft}</div>
+              <div style="font-size: 7.3pt; line-height: 1.3;">
+                <div style="font-weight: 900; text-transform: uppercase; font-size: 7.6pt;">2. LISTEN &bull; Tour A</div>
+                <div style="font-weight: 700;">Male Historian (~33s)</div>
+                <div style="font-size: 6.9pt;">Opens <em>Versailles 1871</em> straight onto your phone.</div>
+              </div>
+            </div>
+            <div style="border: 1.1px solid #000000; padding: 6px 8px; font-size: 7.2pt; line-height: 1.34; flex: 1; display: flex; align-items: center;">
+              <div><strong>Context:</strong> Werner painted himself among cheering officers—framing 1871 as glorious unity for Germany, while leaving bitter humiliation for France.</div>
+            </div>
+          </div>
         </div>
-        <p style="font-family: 'Playfair Display', serif; font-size: 8.2pt; font-weight: 800; color: #0f284e; margin: 0 0 2px 0;">
-          ${partA.question || ''}
-        </p>
-        <div class="ruled-lines-block">
-          <div class="task-line"></div>
-          <div class="task-line"></div>
-          <div class="task-line"></div>
-          <div class="task-line"></div>
-        </div>
-      </div>
 
-      <!-- PART B: EXTENDED SKILL WRITING [4, 8 OR 12 MARKS] -->
-      <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0;">
         <div>
-          <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.5px solid #0f284e; padding-bottom: 2px; margin-bottom: 3px;">
-            <h2 style="font-family: 'Playfair Display', serif; font-size: 10pt; color: #0f284e; margin: 0; font-weight: 800;">
-              ${partB.tariff || 'Question 2: Structured Writing'}
-            </h2>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7pt; font-weight: 800; background: #0f284e; color: #ffffff; padding: 1px 5px; border-radius: 2px; text-transform: uppercase;">
-              ${partB.badge || 'STRUCTURED WRITING'}
-            </span>
-          </div>
-          <p style="font-family: 'Playfair Display', serif; font-size: 8.4pt; font-weight: 800; color: #0f284e; margin: 0 0 3px 0; line-height: 1.25;">
-            ${partB.question || ''}
-          </p>
-          ${
-            partB.stimulus
-              ? `
-          <div style="display: flex; align-items: center; gap: 6px; font-family: 'Inter', sans-serif; font-size: 7.2pt; color: #1e293b; margin-bottom: 3px;">
-            <strong style="color: #0f284e;">Stimulus:</strong>
-            <span style="border: 1px solid #0f284e; padding: 0.5px 5px; border-radius: 2px; font-weight: 700; color: #0f284e; background: #f0f4f9;">${partB.stimulus[0]}</span>
-            <span style="border: 1px solid #0f284e; padding: 0.5px 5px; border-radius: 2px; font-weight: 700; color: #0f284e; background: #f0f4f9;">${partB.stimulus[1]}</span>
-          </div>`
-              : ''
-          }
+          <div style="font-size: 8pt; font-weight: 900; margin-bottom: 2px;">Step 2 Notes (Painting A &bull; 1871): How did staging Germany’s birth inside Versailles make lasting peace harder?</div>
+          ${renderRuledLines(15, false)}
+        </div>
+      </div>
+      ${renderFooterStrip(14, 'Sheet 7 Physical Centrefold (Left) • Look across the staple to Albert Bettannier’s La Tache Noire (1887) on Page 15.')}
+    </div>
+  </div>`;
 
-          <!-- Connectives & Word Bank -->
-          <div style="border: 1px solid #0f284e; border-radius: 3px; padding: 4px 7px; background: #f0f4f9; margin-bottom: 4px; font-family: 'Inter', sans-serif; font-size: 6.8pt; line-height: 1.24;">
-            <div><strong style="color: #0f284e;">Analytical Connectives:</strong> <em style="color: #1e293b;">${partB.connectives}</em></div>
-            <div style="margin-top: 2px;"><strong style="color: #0f284e;">Key Terms:</strong> <span style="color: #1e293b;">${partB.wordBank}</span></div>
+  const page15 = `
+  <div class="page page-container recto-page" id="page-15">
+    <div class="page-body-full">
+      <div>
+        <div class="wb-header-bar">
+          <div style="flex: 1;">
+            <div class="wb-kicker">Physical Centrefold Spread (Right) &bull; Painting B: 1887 &bull; Memory &amp; Revanche</div>
+            <h2 class="wb-h1" style="font-size: 12.6pt;">Look &rarr; Listen &rarr; Compare: Teaching “The Black Spot” (1887)</h2>
+          </div>
+          <div class="wb-pill-box">Centrefold Steps 2 &amp; 3</div>
+        </div>
+
+        <div style="border: 1.6px solid #000000; padding: 4px; margin-bottom: 8px; display: flex; flex-direction: column; align-items: center;">
+          <img src="${rightImg}" alt="Albert Bettannier, La Tache Noire (1887)" style="width: 100%; height: 88mm; object-fit: contain; display: block;">
+          <div style="font-size: 7pt; font-weight: 700; line-height: 1.25; border-top: 0.9px solid #000000; padding-top: 3px; width: 100%; text-align: center;">
+            <strong>Albert Bettannier</strong>, <em>La Tache Noire (The Black Spot)</em> (1887) &bull; Musée de la Cour d’Or, Metz (Public Domain)
           </div>
         </div>
 
-        <!-- Ruled Writing Lines (18 Lines • Matching GCSE 7.8mm pitch) -->
-        <div style="display: flex; flex-direction: column; gap: 0; margin-bottom: 4px; flex: 1; min-height: 0;">
-          ${Array(18).fill('<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>').join('')}
+        <div style="display: grid; grid-template-columns: 1fr 78mm; gap: 8px; margin-bottom: 8px; align-items: stretch;">
+          <div style="border: 1.3px solid #000000; padding: 7px 9px;">
+            <div style="font-size: 7.7pt; font-weight: 900; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 3px; margin-bottom: 5px;">
+              1. LOOK &bull; Circle &amp; Label 3 Clues On This Painting
+            </div>
+            <div style="font-size: 7.6pt; line-height: 1.44;">
+              <div style="margin-bottom: 3px;"><strong>&#9711; Clue 1 (Left Map):</strong> Teacher’s wooden pointer hitting black-shaded Alsace-Lorraine.</div>
+              <div style="margin-bottom: 3px;"><strong>&#9711; Clue 2 (Centre Boy):</strong> Schoolboy standing stiffly in a dark-blue military cadet uniform.</div>
+              <div><strong>&#9711; Clue 3 (Back Wall):</strong> Rack of wooden training rifles &amp; drum behind primary desks.</div>
+            </div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 5px;">
+            <div style="border: 1.4px solid #000000; padding: 6px 8px; display: flex; gap: 8px; align-items: center;">
+              <div style="width: 18mm; height: 18mm; padding: 1.5px; border: 1px solid #000000; flex-shrink: 0;">${qrRight}</div>
+              <div style="font-size: 7.3pt; line-height: 1.3;">
+                <div style="font-weight: 900; text-transform: uppercase; font-size: 7.6pt;">2. LISTEN &bull; Tour B</div>
+                <div style="font-weight: 700;">Female Historian (~33s)</div>
+                <div style="font-size: 6.9pt;">Opens <em>La Tache Noire 1887</em> straight onto your phone.</div>
+              </div>
+            </div>
+            <div style="border: 1.1px solid #000000; padding: 6px 8px; font-size: 7.2pt; line-height: 1.34; flex: 1; display: flex; align-items: center;">
+              <div><strong>Context:</strong> Bettannier was born in lost Metz. Sixteen years after 1871, French classrooms kept grief for Alsace-Lorraine alive.</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div style="font-size: 8pt; font-weight: 900; margin-bottom: 1px;">Step 3 &bull; ACROSS-THE-GUTTER COMPARE (1871 vs 1887): Why Did Two Paintings Keep War Fever Alive?</div>
+          <div style="font-size: 7.1pt; font-style: italic; margin-bottom: 3px;">Stems: &ldquo;In 1871, Werner celebrates... Sixteen years later, Bettannier shows... Together, both prove why 1871 poisoned relations until 1914 because...&rdquo;</div>
+          ${renderRuledLines(14, false)}
         </div>
       </div>
-
-      ${renderSpellingsStrip()}
-
-      ${renderFooterStrip(pageNum, cfg.rightPageQuip, 16)}
+      ${renderFooterStrip(15, 'Sheet 7 Physical Centrefold (Right) • Carry this 1871–1887 memory forward to the Alliance Systems on Page 16.')}
     </div>
   </div>`;
-  }
-}
 
-function renderNotesPage(pageNum, quip) {
-  if (pageNum === 14) {
-    const ruledRows = Array(22)
-      .fill(
-        '<div class="lined-row"><div class="lined-margin-cell"></div><div class="lined-content-cell"></div></div>',
-      )
-      .join('');
-
-    return `
-  <!-- PAGE 14: GENERAL NOTES PAGE -->
-  <div class="page page-container verso-page" id="page-14" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      <div style="border-bottom: 2px solid #0f284e; padding-bottom: 3px; margin-bottom: 4px;">
-        <h2 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 11pt; color: #0f284e; font-weight: 900;">
-          General Notes
-        </h2>
-      </div>
-
-      <div class="lined-page-grid">
-        ${ruledRows}
-      </div>
-
-      ${renderFooterStrip(14, quip, 16)}
-    </div>
-  </div>`;
-  } else {
-    const ruledRows = Array(23)
-      .fill(
-        '<div class="lined-row"><div class="lined-margin-cell"></div><div class="lined-content-cell"></div></div>',
-      )
-      .join('');
-
-    return `
-  <!-- PAGE 15: BLANK LINED PAGE (NO HEADING) -->
-  <div class="page page-container recto-page" id="page-15" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      <div class="lined-page-grid" style="margin-top: 1mm;">
-        ${ruledRows}
-      </div>
-
-      ${renderFooterStrip(15, quip, 16)}
-    </div>
-  </div>`;
-  }
+  return page14 + page15;
 }
 
 // ============================================================================
-// MAIN COMPILATION FUNCTION
+// PAGES 26–27: BRITISH EXERCISE-BOOK NOTES & LESSON 6 SUMMATIVE MASTERCLASS CANVAS
 // ============================================================================
-function compileGreatWarWorkbook() {
-  const coverImgBase64 =
-    getBase64Image('public/images/great_war_cover.jpg') ||
-    getBase64Image('images/great_war_cover.jpg') ||
-    '';
+function renderExerciseBookSpread() {
+  const p26 = `
+  <div class="page page-container verso-page" id="page-26">
+    <div class="page-body-full">
+      <div>
+        <div class="wb-header-bar">
+          <div style="flex: 1;">
+            <div class="wb-kicker">Summative Synthesis Spread (Part 1) &bull; Enquiry 6 Assessment Prep</div>
+            <h2 class="wb-h1" style="font-size: 13pt;">Why Did War Break Out in 1914? &mdash; Three PEEL Essay Plan</h2>
+          </div>
+          <div class="wb-pill-box">26mm British Margin Canvas</div>
+        </div>
+
+        <div style="border: 1.2px solid #000000; padding: 5px 8px; margin-bottom: 6px; font-size: 7.4pt; line-height: 1.34;">
+          <strong>Enquiry 6 Masterclass Brief:</strong> Plan and draft your summative explanation of why war broke out in August 1914.
+          Weigh <strong>1871 Alsace-Lorraine &amp; Revanche</strong>, <strong>Weltpolitik &amp; Morocco</strong>, the <strong>HMS Dreadnought race</strong>, and <strong>Alliances + July 1914</strong>.
+        </div>
+
+        ${renderRuledLines(30, true)}
+      </div>
+      ${renderFooterStrip(26, 'Summative Assessment Masterclass (Left) • Continue your essay draft onto Page 27 or review pp. 24–25.')}
+    </div>
+  </div>`;
+
+  const p27 = `
+  <div class="page page-container recto-page" id="page-27">
+    <div class="page-body-full">
+      <div>
+        <div class="wb-header-bar">
+          <div style="flex: 1;">
+            <div class="wb-kicker">Summative Synthesis Spread (Part 2) &bull; Extended Draft &amp; Revision Notes</div>
+            <h2 class="wb-h1" style="font-size: 13pt;">Extended Draft, Synthesis Notes &amp; Teacher Marking Canvas</h2>
+          </div>
+          <div class="wb-pill-box">26mm Margin &bull; 8.5mm Lines</div>
+        </div>
+
+        ${renderRuledLines(31, true)}
+      </div>
+      ${renderFooterStrip(27, 'Summative Assessment Masterclass (Right) • Complete your Whole-Topic DIRT & Home Quiz Reflection on Page 28.')}
+    </div>
+  </div>`;
+
+  return p26 + p27;
+}
+
+// ============================================================================
+// PAGE 28: SHARED V3 KS3 EDITORIAL OUTSIDE BACK COVER
+// ============================================================================
+function renderEditorialDirtBackCover(configs) {
+  return renderKs3EditorialBackCover({
+    unitId: 'great_war',
+    pageNum: 28,
+    totalPages: TOTAL_PAGES,
+    yearLabel: 'YEAR 9 DEPTH STUDY',
+    unitTitle: 'Causes of the Great War (1871–1914)',
+    enquiries: configs.map((cfg, idx) => ({
+      lessonIndex: idx,
+      lessonNum: cfg.lessonNum,
+      spreadLabel: `pp. ${cfg.basePage}–${cfg.basePage + 3}`,
+    })),
+    anchorDates: [
+      { date: '18 Jan 1871', event: 'German Empire proclaimed at Versailles; Alsace-Lorraine lost by France' },
+      { date: 'Mar 1890', event: 'Kaiser Wilhelm II sacks Bismarck & launches Weltpolitik ("World Policy")' },
+      { date: 'Feb 1906', event: 'HMS Dreadnought launches, resetting the Anglo-German battleship race' },
+      { date: 'Oct 1908', event: 'Bosnian Crisis humiliates Russia & heats up the Balkan "Powder Keg"' },
+      { date: '28 Jun 1914', event: 'Gavrilo Princip assassinates Archduke Franz Ferdinand in Sarajevo' },
+      { date: '4 Aug 1914', event: 'Schlieffen Plan invades Belgium; Britain enters the First World War' },
+    ],
+  });
+}
+
+// ============================================================================
+// MASTER COMPILER (28 PAGES = 7 FOLDED A3 SHEETS)
+// ============================================================================
+function compileWorkbookHtml() {
+  const unitData = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'data', 'great_war.json'), 'utf8'));
+  const configs = buildLessonConfigs();
+
+  const coverImg1 = getBase64Image('/images/great_war/gw1_gr0_nine_sovereigns_windsor_1910.jpg');
+  const coverImg2 = getBase64Image('/images/great_war/gw1_l5_b3_mobilisation_trains_august_1914.jpg');
 
   let html = `<!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8">
-  <title>Causes of the Great War (1871–1914) Pupil Workbook</title>
+  <meta charset="UTF-8" />
+  <title>Pupil Workbook: Causes of the Great War (1871–1914) | The History Revision Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Georgia:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
   <style>
-    *, *:before, *:after { box-sizing: border-box; }
-    @page {
-      size: A4 portrait;
-      margin: 10mm 10mm 12mm 10mm;
+    @page { size: A4 portrait; margin: 0; }
+    * { box-sizing: border-box; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    svg g { opacity: 1 !important; }
+    html, body { margin: 0; padding: 0; background: #e2e8f0; color: #000000; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    @media print {
+      html, body { background: #ffffff; }
+      .page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; }
     }
-    body {
-      font-family: 'Georgia', serif;
-      font-size: 8.5pt;
-      line-height: 1.32;
-      color: #000000;
-      margin: 0;
-      padding: 0;
+    .page {
+      width: 210mm;
+      height: 297mm;
       background: #ffffff;
-    }
-    h1, h2, h3, h4, h5, h6, strong, th, .sans {
-      font-family: 'Inter', -apple-system, sans-serif;
-    }
-    .page, .page-container {
-      width: 100%;
-      height: 272mm;
-      max-height: 272mm;
+      margin: 0 auto;
       overflow: hidden;
-      box-sizing: border-box;
-      position: relative;
       page-break-after: always;
+      break-after: page;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      background: #ffffff;
     }
-    .verso-page {
-      padding: 4mm 6mm;
-    }
-    .recto-page {
-      padding: 4mm 6mm;
-    }
-    .page-body-full {
-      flex: 1;
+    .verso-page { padding: 7mm 9mm 7mm 6mm; }
+    .recto-page { padding: 7mm 6mm 7mm 9mm; }
+    #page-24 { padding: 7mm 9mm 7mm 6mm !important; }
+    #page-25 { padding: 7mm 6mm 7mm 9mm !important; }
+    .page-body-full { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-between; }
+
+    .wb-header-bar {
       display: flex;
-      flex-direction: column;
       justify-content: space-between;
-      height: 100%;
+      align-items: flex-start;
+      gap: 10px;
+      border-bottom: 2px solid #000000;
+      padding-bottom: 4px;
+      margin-bottom: 5px;
     }
-    .task-line {
-      border-bottom: 1.2px solid #000000;
-      height: 7.8mm;
-      width: 100%;
-      box-sizing: border-box;
-      margin: 0;
+    .wb-kicker {
+      font-size: 7.3pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: #000000;
     }
-    .stage-trigger-col {
-      width: 26mm;
+    .wb-h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 13.8pt;
+      font-weight: 900;
+      line-height: 1.1;
+      margin: 1px 0 0 0;
+      color: #000000;
+    }
+    .wb-eq {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 8.6pt;
+      font-weight: 600;
+      margin-top: 2px;
+      color: #000000;
+    }
+    .wb-pill-box {
+      border: 1.2px solid #000000;
+      padding: 2.5px 7px;
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      white-space: nowrap;
       flex-shrink: 0;
-      background: #f8fafc;
-      display: flex;
-      flex-direction: column;
-      border-right: 1.2px solid #000000;
-      box-sizing: border-box;
     }
-    .trigger-fact-cell {
+
+    /* STRICT UNIFORM 8.5MM BRITISH EXERCISE-BOOK PITCH */
+    .cornell-row {
+      height: 8.5mm;
+      min-height: 8.5mm;
+      max-height: 8.5mm;
+      flex: none;
+      display: flex;
+      border-bottom: 0.85px solid #000000;
+    }
+    .cornell-row:last-child { border-bottom: none; }
+    .cornell-cue-cell {
+      width: 35mm;
+      flex-shrink: 0;
+      border-right: 1.4px solid #000000;
+      padding: 1px 4px 0 0;
+    }
+    .cornell-note-cell {
       flex: 1;
+      padding: 2px 4px 0 7px;
       display: flex;
       align-items: center;
-      padding: 0 3px;
     }
-    .stage-writing-col {
-      flex: 1;
+    .wb-ruled-stack {
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      background: #ffffff;
-      box-sizing: border-box;
+      border-top: 0.9px solid #000000;
+      margin-top: 2px;
     }
-    .ruled-line {
-      flex: 1;
-      min-height: 0;
+    .wb-ruled-line {
+      height: 8.5mm;
+      min-height: 8.5mm;
+      max-height: 8.5mm;
+      flex: none;
       border-bottom: 0.85px solid #000000;
-      box-sizing: border-box;
     }
-    .ruled-line:last-child {
-      border-bottom: none;
-    }
-    .ruled-lines-block .task-line { height: 9.0mm; }
-    .ruled-lines-block {
-      display: flex;
-      flex-direction: column;
-      gap: 0;
-      margin: 1px 0;
-    }
-    .lined-page-grid {
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-      margin: 2px 0 3px 0;
-      border-top: 1.2px solid #000000;
-    }
-    .lined-row {
-      display: flex;
-      flex: 1;
-      min-height: 0;
-      border-bottom: 1.2px solid #000000;
-      box-sizing: border-box;
-    }
-    .lined-margin-cell {
-      width: 18mm;
-      border-right: 1.2px solid #e11d48;
-      box-sizing: border-box;
-    }
-    .lined-content-cell {
-      flex: 1;
+    .wb-word-chip {
+      border: 1px solid #000000;
+      padding: 1.5px 6px;
+      font-size: 7.2pt;
+      font-weight: 800;
+      border-radius: 2px;
     }
     .page-footer-strip {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-top: 0.8px solid #0f284e;
-      padding-top: 1.5px;
+      border-top: 0.9px solid #000000;
+      padding-top: 2px;
       margin-top: 2px;
-      font-family: 'Inter', sans-serif;
-      font-size: 6.2pt;
+      font-size: 6.7pt;
       line-height: 1.15;
       color: #000000;
-    }
-    .footer-quip {
-      font-style: italic;
-      color: #475569;
-      white-space: nowrap;
-    }
-    .footer-page-num {
-      font-family: 'Inter', sans-serif;
-      font-weight: 800;
-      white-space: nowrap;
-      color: #0f284e;
-      font-size: 6.8pt;
       flex-shrink: 0;
     }
-    @media print {
-      body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-      .page, .page-container { page-break-after: always; break-after: page; }
-    }
+    .footer-quip { font-style: italic; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .footer-page-num { font-weight: 800; white-space: nowrap; font-size: 7pt; }
+    ${getKs3CornellSpreadCss()}
+    ${getKs3EditorialBackCoverCss()}
   </style>
 </head>
-<body>
+<body>`;
 
-  <!-- ==================================================================== -->
-  <!-- PAGE 1: FRONT COVER (STANDARDIZED MONARCHY GOLD STANDARD)            -->
-  <!-- ==================================================================== -->
-  <div class="page page-container recto-page" id="page-1" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      <!-- Top Departmental Branding with Customizer Hook -->
-      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f284e; padding-bottom: 4px; margin-bottom: 4px;">
-        <div data-department-name="The History Department">
-          <span style="font-family: 'Inter', sans-serif; font-size: 11pt; font-weight: 900; color: #0f284e; text-transform: uppercase; letter-spacing: 1px;">
-            <span class="school-brand-target">The History Department</span>
-          </span>
+  // ==========================================================================
+  // PAGE 1: FULL-COLOUR DUAL-PERSPECTIVE FRONT COVER
+  // ==========================================================================
+  const coverDirRows = configs
+    .map((cfg) => {
+      const endP = cfg.basePage + 3;
+      return `
+      <tr style="border-bottom: 0.9px solid #cbd5e1;">
+        <td style="padding: 4px 8px; border-right: 1px solid #cbd5e1;">
+          <div style="font-size: 9pt; font-weight: 900; color: #0f284e; line-height: 1.16;">
+            ${esc(cfg.fullTitle)}
+          </div>
+          <div style="font-size: 8.1pt; font-weight: 600; color: #334155; line-height: 1.18; margin-top: 1px;">
+            ${esc(cfg.enquiry)}
+          </div>
+        </td>
+        <td class="spec-chk-item" style="text-align: center; font-size: 8.5pt; font-weight: 800; color: #0f284e; border-right: 1px solid #cbd5e1; white-space: nowrap; padding: 3px 6px;">pp. ${cfg.basePage}–${endP}</td>
+        <td style="text-align: center; border-right: 1px solid #cbd5e1;"><div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto;"></div></td>
+        <td style="text-align: center;"><div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto;"></div></td>
+      </tr>`;
+    })
+    .join('');
+
+  html += `
+  <div class="page page-container recto-page" id="page-1" style="padding: 5.5mm 6mm 5.5mm 9mm;">
+    <div class="page-body-full" style="gap: 4px;">
+
+      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f284e; padding-bottom: 3px; flex-shrink: 0;">
+        <div data-department-name="The History Department" style="font-size: 9.2pt; font-weight: 900; color: #0f284e; text-transform: uppercase; letter-spacing: 0.6px;">
+          <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
         </div>
-        <div style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 800; color: #0f284e;">
+        <div style="font-size: 7.8pt; font-weight: 800; color: #0f284e;">
           KEY STAGE 3 HISTORICAL STUDIES &bull; YEAR 9
         </div>
       </div>
 
-      <!-- Pupil Record Strip -->
-      <div style="border: 1.5px solid #0f284e; border-radius: 4px; padding: 6.5px 12px; background: #f8fafc; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 14px; align-items: center; margin-bottom: 4px;">
+      <div style="border: 1.4px solid #0f284e; border-radius: 3.5px; padding: 4px 10px; background: #f8fafc; display: grid; grid-template-columns: 2fr 1fr 1.1fr; gap: 12px; align-items: center; flex-shrink: 0; font-size: 8.1pt;">
         <div style="display: flex; align-items: baseline;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 8.2pt; color: #0f284e; text-transform: uppercase; margin-right: 8px;">Pupil Name:</strong>
-          <div style="flex: 1; border-bottom: 1.5px solid #0f284e; height: 14px;"></div>
-        </div>
-        <div style="display: flex; align-items: baseline;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 8.2pt; color: #0f284e; text-transform: uppercase; margin-right: 8px;">Class:</strong>
-          <div style="flex: 1; border-bottom: 1.5px solid #0f284e; height: 14px;"></div>
+          <strong style="color: #0f284e; text-transform: uppercase; margin-right: 6px;">Pupil Name:</strong>
+          <div style="flex: 1; border-bottom: 1.2px solid #0f284e; height: 12px;"></div>
         </div>
         <div style="display: flex; align-items: baseline;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 8.2pt; color: #0f284e; text-transform: uppercase; margin-right: 8px;">Teacher:</strong>
-          <div style="flex: 1; border-bottom: 1.5px solid #0f284e; height: 14px;"></div>
+          <strong style="color: #0f284e; text-transform: uppercase; margin-right: 6px;">Class:</strong>
+          <div style="flex: 1; border-bottom: 1.2px solid #0f284e; height: 12px;"></div>
+        </div>
+        <div style="display: flex; align-items: baseline;">
+          <strong style="color: #0f284e; text-transform: uppercase; margin-right: 6px;">Teacher:</strong>
+          <div style="flex: 1; border-bottom: 1.2px solid #0f284e; height: 12px;"></div>
         </div>
       </div>
 
-      <!-- Main Unit Hero Header -->
-      <div style="background: #0f284e; color: #ffffff; border-radius: 4px; padding: 8px 12px; margin-bottom: 4px; display: flex; justify-content: space-between; align-items: center;">
-        <div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; color: #93c5fd; margin-bottom: 2px;">
-            ORIGINS OF THE FIRST WORLD WAR &bull; 1871–1914
-          </div>
-          <h1 style="font-family: 'Playfair Display', serif; font-size: 15pt; font-weight: 900; margin: 0; line-height: 1.15; letter-spacing: 0.3px;">
-            Causes of the Great War (1871–1914)
-          </h1>
-          <div style="font-family: 'Georgia', serif; font-size: 8.5pt; font-style: italic; color: #e2e8f0; margin-top: 2px;">
-            From Bismarckian Unification &amp; Imperial Rivalry to the Guns of August 1914
-          </div>
+      <div style="text-align: center; flex-shrink: 0;">
+        <div style="display: inline-block; background: #0f284e; color: #ffffff; font-size: 7.8pt; font-weight: 800; padding: 2px 11px; border-radius: 3px; text-transform: uppercase; letter-spacing: 0.7px; margin-bottom: 2px;">
+          28-Page Pupil Enquiry Workbook &bull; 1871–1914
         </div>
-        <div style="text-align: right; border-left: 1.5px solid rgba(255,255,255,0.25); padding-left: 12px;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 11pt; font-weight: 900; color: #ffffff;">5 ENQUIRIES</div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 700; color: #93c5fd; text-transform: uppercase;">16-Page Standard</div>
+        <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 21.5pt; line-height: 1.08; color: #0f284e; margin: 1px 0; font-weight: 900;">
+          Causes of the Great War
+        </h1>
+        <div style="font-family: 'Lora', Georgia, serif; font-size: 9pt; font-style: italic; font-weight: 600; color: #334155;">
+          German Unification, Imperial Rivalry, HMS Dreadnought, Rival Alliances &amp; The July Crisis
         </div>
       </div>
 
-      <!-- Curated Primary Source Feature Plate: HMS Dreadnought (80mm Frame) -->
-      <div style="border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; background: #ffffff; margin-bottom: 6px;">
-        <div style="display: grid; grid-template-columns: 142mm 1fr; background: #ffffff;">
-          <!-- Primary Photograph Image -->
-          <div style="height: 80mm; background: #0f172a; position: relative;">
-            <img src="${coverImgBase64}" style="width: 100%; height: 80mm; object-fit: cover; object-position: center; display: block;" alt="Primary Source: HMS Dreadnought">
-            <div style="position: absolute; bottom: 8px; left: 6px; background: rgba(15, 40, 78, 0.88); color: #ffffff; padding: 2px 6px; border-radius: 2px; font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 800; letter-spacing: 0.4px;">
-              PRIMARY PHOTOGRAPH &bull; PORTSMOUTH (c. 1906–1907)
+      <div style="border: 1.6px solid #0f284e; border-radius: 4px; overflow: hidden; background: #ffffff; flex-shrink: 0;">
+        <div style="display: grid; grid-template-columns: 76mm 1fr; height: 112mm;">
+          <div style="border-right: 1.5px solid #0f284e; padding: 5px; background: #f8fafc; display: flex; flex-direction: column; justify-content: space-between; gap: 4px;">
+            <div style="display: flex; flex-direction: column; align-items: center;">
+              <div style="width: 100%; background: #0f284e; color: #ffffff; font-size: 7.6pt; font-weight: 800; padding: 1.5px 5px; text-align: center; text-transform: uppercase;">1. Royal Cousins at Windsor (1910)</div>
+              <img src="${coverImg1}" alt="The Nine Sovereigns at Windsor Castle (1910)" style="width: 100%; height: 44mm; object-fit: contain; display: block; margin-top: 2px; border: 1px solid #0f284e;">
+            </div>
+            <div style="display: flex; flex-direction: column; align-items: center;">
+              <div style="width: 100%; background: #9a3412; color: #ffffff; font-size: 7.6pt; font-weight: 800; padding: 1.5px 5px; text-align: center; text-transform: uppercase;">2. Mobilisation Trains, Paris (1914)</div>
+              <img src="${coverImg2}" alt="First General Mobilisation Trains Departing Paris (August 1914)" style="width: 100%; height: 44mm; object-fit: contain; display: block; margin-top: 2px; border: 1px solid #9a3412;">
             </div>
           </div>
 
-          <!-- Academic Source Provenance & Context Deck -->
-          <div style="padding: 6px 8px; display: flex; flex-direction: column; justify-content: space-between; border-left: 1.5px solid #0f284e; background: #ffffff;">
-            <!-- 1. Metadata Label -->
-            <div style="border-bottom: 1.2px solid #0f284e; padding-bottom: 2px;">
-              <span style="font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">
-                PRIMARY EVIDENCE &bull; NAVAL REVOLUTION
-              </span>
-            </div>
-
-            <!-- 2. Source Title -->
-            <div>
-              <div style="font-family: 'Playfair Display', serif; font-size: 8.8pt; font-weight: 800; color: #0f284e; line-height: 1.2;">
-                HMS Dreadnought at Sea (1906)
+          <div data-cover-hero-right style="padding: 7px 11px; display: flex; flex-direction: column; justify-content: space-between; height: 100%; min-height: 0; overflow: hidden;">
+            <div data-cover-blurb-box style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: flex-start; overflow: hidden;">
+              <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0; padding-bottom: 2px; margin-bottom: 3px; flex-shrink: 0;">
+                <span style="font-size: 7.6pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">Depth Study Overview</span>
+                <span style="font-size: 7.6pt; font-weight: 800; color: #0f284e; background: #f1f5f9; padding: 1px 6px;">1871–1914</span>
               </div>
-              <div style="font-family: 'Inter', sans-serif; font-size: 6.5pt; color: #475569; margin-top: 1px;">
-                Royal Navy Photographic Archives
-              </div>
+              <h2 class="cover-overview-heading" style="font-family: 'Playfair Display', Georgia, serif; font-size: 12pt; font-weight: 900; color: #0f284e; margin: 0 0 4px 0; line-height: 1.12;">
+                Why Did Europe Sleepwalk Into Total War?
+              </h2>
+              <p class="cover-blurb-p" style="font-family: 'Lora', Georgia, serif; font-size: 9.8pt; line-height: 1.36; color: #1e293b; margin: 0 0 4px 0;">
+                ${esc(unitData.synopsis)}
+              </p>
+              <p class="cover-blurb-p" style="font-family: 'Lora', Georgia, serif; font-size: 9.8pt; line-height: 1.36; color: #1e293b; margin: 0;">
+                Compare imperial pageantry from above with ordinary recruits boarding troop trains below across five enquiries and a centrefold painting study (1871 vs 1887).
+              </p>
             </div>
-
-            <!-- 3. Archival Description -->
-            <div style="font-family: 'Georgia', serif; font-size: 6.8pt; line-height: 1.22; color: #1e293b;">
-              Launched in February 1906 by the British Admiralty, HMS Dreadnought carried ten 12-inch guns and turbine engines, rendering all existing battleships instantly obsolete and resetting the global naval race to zero.
-            </div>
-
-            <!-- 4. Historical Significance -->
-            <div style="font-family: 'Inter', sans-serif; font-size: 6.3pt; color: #1e293b; line-height: 1.18; background: #f0f4f9; border-left: 2.2px solid #0f284e; padding: 2px 5px;">
-              <strong style="text-transform: uppercase; color: #0f284e;">Significance:</strong> The naval arms race transformed Anglo-German trading partners into suspicious military rivals, driving Britain into the Triple Entente with France and Russia.
-            </div>
-
-            <!-- 5. Targeted Hinge Question -->
-            <div style="background: #ffffff; border: 1.2px solid #0f284e; border-radius: 3px; padding: 2px 5px;">
-              <span style="font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">Key Discussion Question:</span>
-              <div style="font-family: 'Georgia', serif; font-size: 6.6pt; font-style: italic; color: #1e293b; line-height: 1.15; margin-top: 1px;">
-                Did the launch of HMS Dreadnought protect British imperial security, or did it dangerously erase Britain's established naval advantage?
-              </div>
+            <div data-cover-key-question style="border-left: 3.5px solid #b91c1c; background: #f8fafc; padding: 4px 7px; font-size: 8pt; line-height: 1.25; color: #0f172a; margin-top: 3px; flex-shrink: 0;">
+              <strong style="color: #b91c1c; text-transform: uppercase;">Big Question:</strong> <em>${esc(unitData.enquiry)}</em>
             </div>
           </div>
         </div>
-
-        <!-- Curatorial Strip directly below the grid -->
-        <div style="display: flex; justify-content: space-between; align-items: center; font-family: 'Inter', sans-serif; font-size: 6.6pt; color: #ffffff; padding: 2.5px 8px; border-top: 1.2px solid #0f284e; background: #0f284e;">
-          <span><strong>Vessel Type:</strong> Royal Navy All-Big-Gun Battleship &bull; Steam Turbine Propulsion &bull; 17,900 Tons</span>
-          <span style="font-weight: 800; color: #93c5fd; letter-spacing: 0.3px;">PORTSMOUTH DOCKYARD &bull; PENNANT 01</span>
+        <div style="display: flex; justify-content: space-between; align-items: center; font-size: 7.5pt; color: #ffffff; padding: 2.5px 8px; background: #0f284e;">
+          <span><strong>Cover Art:</strong> Nine Sovereigns at Windsor (1910, PD) &bull; Mobilisation Trains Departing Paris (Agence Rol, BnF Gallica, PD)</span>
+          <span style="font-weight: 800; color: #bfdbfe;">CLEARED ARCHIVES</span>
         </div>
       </div>
 
-      <!-- Strategy Overview & Workbook Blueprint -->
-      <div style="border: 1.2px solid #0f284e; border-radius: 4px; padding: 6px 8px; background: #f0f4f9; margin: 4px 0 7px 0; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px;">
-        <div style="border-right: 1px solid #cbd5e1; padding-right: 6px;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">
-            1. Chronological Spines [Enquiries 1–5]
-          </div>
-          <div style="font-family: 'Georgia', serif; font-size: 6.8pt; line-height: 1.2; color: #1e293b; margin-top: 1px;">
-            Structured chronological note-taking on each left page: 5 causal stages guiding pupil understanding as the teacher narrates the history.
-          </div>
-        </div>
-        <div style="border-right: 1px solid #cbd5e1; padding-right: 6px;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">
-            2. Writing Practice [4m, 8m, 12m]
-          </div>
-          <div style="font-family: 'Georgia', serif; font-size: 6.8pt; line-height: 1.2; color: #1e293b; margin-top: 1px;">
-            Targeted extended writing on each right page: causal explanation essays, feature drills, narrative accounts, and contrasting interpretations.
-          </div>
-        </div>
-        <div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">
-            3. Centrefold Mind-Map Canvas &amp; Notes
-          </div>
-          <div style="font-family: 'Georgia', serif; font-size: 6.8pt; line-height: 1.2; color: #1e293b; margin-top: 1px;">
-            Centrefold curriculum mind-map canvas (pp. 8–9) and dedicated lined notes &amp; essay planning spreads (pp. 14–15).
-          </div>
-        </div>
-      </div>
-
-      <!-- Course Specification Curriculum Tracking Table -->
-      <div style="border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; margin: 2px 0 2px 0;">
-        <table style="width: 100%; border-collapse: collapse; font-family: 'Inter', sans-serif;">
+      <div data-cover-checklist-box style="flex: 1; min-height: 0; display: flex; flex-direction: column; border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden;">
+        <table data-cover-checklist-table style="width: 100%; height: 100%; border-collapse: collapse;">
           <thead>
-            <tr style="border-bottom: 1.5px solid #0f284e; background: #0f284e;">
-              <th style="padding: 5px 8px; text-align: left; font-size: 8pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; border-right: 1.2px solid rgba(255,255,255,0.25); color: #ffffff;">
-                Course Specification &bull; Key Enquiry Sequence
+            <tr style="background: #0f284e; color: #ffffff; border-bottom: 1.2px solid #0f284e;">
+              <th style="padding: 4px 8px; text-align: left; font-size: 8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">
+                5 Enquiry Cycles (Cornell + Thinking Lab) &bull; 1871–1914
               </th>
-              <th style="padding: 5px 4px; width: 60px; text-align: center; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; border-right: 1.2px solid rgba(255,255,255,0.25); color: #ffffff;">
-                Learnt
-              </th>
-              <th style="padding: 5px 4px; width: 60px; text-align: center; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; color: #ffffff;">
-                Revised
-              </th>
+              <th style="padding: 4px 6px; width: 68px; text-align: center; font-size: 7.6pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">Spread</th>
+              <th style="padding: 4px 4px; width: 46px; text-align: center; font-size: 7.6pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">Learnt</th>
+              <th style="padding: 4px 4px; width: 52px; text-align: center; font-size: 7.6pt; font-weight: 900; text-transform: uppercase;">Revised</th>
             </tr>
           </thead>
-          <tbody>
-            <tr style="border-bottom: 1px solid #e2e8f0;">
-              <td style="padding: 18px 8px; border-right: 1.2px solid #cbd5e1;">
-                <div style="font-size: 8.2pt; font-weight: 800; color: #0f284e; line-height: 1.25;">
-                  Enquiry 1: German Unification, Franco-Prussian War &amp; Bismarck (1871–1890)
-                </div>
-                <div style="font-family: 'Georgia', serif; font-size: 7.2pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.15;">
-                  How did the creation of the German Empire and the seizure of Alsace-Lorraine permanently rupture European peace?
-                </div>
-              </td>
-              <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">
-                <div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-              <td style="text-align: center; vertical-align: middle;">
-                <div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-            </tr>
-            <tr style="border-bottom: 1px solid #e2e8f0;">
-              <td style="padding: 18px 8px; border-right: 1.2px solid #cbd5e1;">
-                <div style="font-size: 8.2pt; font-weight: 800; color: #0f284e; line-height: 1.25;">
-                  Enquiry 2: Imperial Rivalry, the Scramble for Africa &amp; the Moroccan Crises (1884–1911)
-                </div>
-                <div style="font-family: 'Georgia', serif; font-size: 7.2pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.15;">
-                  How did imperial ambition in Africa and Kaiser Wilhelm II’s "Weltpolitik" bring European powers to the brink of war?
-                </div>
-              </td>
-              <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">
-                <div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-              <td style="text-align: center; vertical-align: middle;">
-                <div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-            </tr>
-            <tr style="border-bottom: 1px solid #e2e8f0;">
-              <td style="padding: 18px 8px; border-right: 1.2px solid #cbd5e1;">
-                <div style="font-size: 8.2pt; font-weight: 800; color: #0f284e; line-height: 1.25;">
-                  Enquiry 3: The Anglo-German Naval Arms Race &amp; HMS Dreadnought (1898–1914)
-                </div>
-                <div style="font-family: 'Georgia', serif; font-size: 7.2pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.15;">
-                  Why did a battleship building contest destroy Anglo-German relations and reset naval supremacy?
-                </div>
-              </td>
-              <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">
-                <div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-              <td style="text-align: center; vertical-align: middle;">
-                <div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-            </tr>
-            <tr style="border-bottom: 1px solid #e2e8f0;">
-              <td style="padding: 18px 8px; border-right: 1.2px solid #cbd5e1;">
-                <div style="font-size: 8.2pt; font-weight: 800; color: #0f284e; line-height: 1.25;">
-                  Enquiry 4: The Alliance Systems &amp; the Balkan Powder Keg (1879–1913)
-                </div>
-                <div style="font-family: 'Georgia', serif; font-size: 7.2pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.15;">
-                  Did European military alliances protect continental peace or guarantee a domino-effect catastrophe?
-                </div>
-              </td>
-              <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">
-                <div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-              <td style="text-align: center; vertical-align: middle;">
-                <div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-            </tr>
-            <tr style="border-bottom: 1px solid #e2e8f0;">
-              <td style="padding: 18px 8px; border-right: 1.2px solid #cbd5e1;">
-                <div style="font-size: 8.2pt; font-weight: 800; color: #0f284e; line-height: 1.25;">
-                  Enquiry 5: The July Crisis: Sarajevo to the Outbreak of War (June–August 1914)
-                </div>
-                <div style="font-family: 'Georgia', serif; font-size: 7.2pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.15;">
-                  Why did a single assassination in Sarajevo ignite thirty-seven days of diplomatic madness and world war?
-                </div>
-              </td>
-              <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">
-                <div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-              <td style="text-align: center; vertical-align: middle;">
-                <div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-            </tr>
-          </tbody>
+          <tbody>${coverDirRows}</tbody>
         </table>
       </div>
 
-      ${renderFooterStrip(1, 'In 1871, the German Empire had a population of 41 million; by 1914, it had surged to 68 million industrial powerhouses.', 16)}
+      <div style="background: #f8fafc; border: 1.2px solid #0f284e; border-radius: 3px; padding: 3px 8px; font-size: 7.6pt; font-weight: 700; color: #0f284e; text-align: center; flex-shrink: 0;">
+        <strong>Centrefold Art Gallery &amp; Audio Guides (pp. 14–15):</strong> 1871 Versailles vs 1887 La Tache Noire &bull;
+        <strong>Mind-Map Spine:</strong> pp. 24–25 &bull;
+        <strong>Enquiry 6 Canvas:</strong> pp. 26–27
+      </div>
+
+      ${renderFooterStrip(1, 'The History Revision Hub • Independent Educational Publication (1871–1914)')}
     </div>
-  </div>
-`;
+  </div>`;
 
-  // ====================================================================
-  // PAGES 2–3: ENQUIRY 1 (GERMAN UNIFICATION, FRANCO-PRUSSIAN & BISMARCK)
-  // ====================================================================
-  html += renderSpinePage(enquiryConfigs[0], 2);
-  html += renderRightPage(enquiryConfigs[0], 3);
+  // ==========================================================================
+  // ENQUIRIES 1–3 (PAGES 2–13)
+  // ==========================================================================
+  for (let i = 0; i < 3; i++) {
+    html += renderEnquiryCornellSpread(configs[i]);
+    html += renderThinkingLabVersoPage(configs[i]);
+    html += renderExtendedWritingRectoPage(configs[i]);
+  }
 
-  // ====================================================================
-  // PAGES 4–5: ENQUIRY 2 (IMPERIAL RIVALRY & MOROCCAN CRISES)
-  // ====================================================================
-  html += renderSpinePage(enquiryConfigs[1], 4);
-  html += renderRightPage(enquiryConfigs[1], 5);
+  // ==========================================================================
+  // PAGES 14–15: PHYSICAL STAPLED CENTREFOLD (CONTRASTING PAINTINGS + QR AUDIO)
+  // ==========================================================================
+  html += renderCentrefoldPaintingsSpread();
 
-  // ====================================================================
-  // PAGES 6–7: ENQUIRY 3 (ANGLO-GERMAN NAVAL ARMS RACE & DREADNOUGHT)
-  // ====================================================================
-  html += renderSpinePage(enquiryConfigs[2], 6);
-  html += renderRightPage(enquiryConfigs[2], 7);
+  // ==========================================================================
+  // ENQUIRIES 4–5 (PAGES 16–23)
+  // ==========================================================================
+  for (let i = 3; i < 5; i++) {
+    html += renderEnquiryCornellSpread(configs[i]);
+    html += renderThinkingLabVersoPage(configs[i]);
+    html += renderExtendedWritingRectoPage(configs[i]);
+  }
 
-  // ====================================================================
-  // PAGES 8–9: CENTREFOLD CURRICULUM MIND-MAP CANVAS
-  // ====================================================================
+  // ==========================================================================
+  // PAGES 24–25: END-OF-UNIT MIND-MAP SYNTHESIS SPINE (#000000 SAFE)
+  // ==========================================================================
   html += renderKs3CentrefoldSpine({
     unitId: 'great_war',
-    leftPageNum: 8,
-    rightPageNum: 9,
-    totalPages: 16,
-    part1KickerRight: 'YEAR 9 &bull; CAUSES OF THE GREAT WAR: 1871–1890',
-    part1Heading: 'German Unification, Imperial Rivalry &amp; Diplomacy (1871–1890)',
-    part1ContinueLabel: 'Continue to Part 2 (1905–1914) on Facing Page',
-    part1FooterQuip:
-      'Centrefold Mind-Map Canvas: Connecting unification, imperial rivalry, and alliances builds durable historical memory.',
-    part2KickerRight: 'YEAR 9 &bull; CAUSES OF THE GREAT WAR: 1905–1914',
-    part2Heading: 'Moroccan Crises, Dreadnoughts &amp; Sarajevo Outbreak (1905–1914)',
-    part2CompleteLabel: 'Spine Complete (1871–1914)',
-    part2FooterQuip:
-      'Between 1871 and 1914, European peace was eroded by imperial ambition, naval rivalry, rigid alliances, and thirty-seven days of diplomatic crisis.',
+    leftPageNum: 24,
+    rightPageNum: 25,
+    totalPages: TOTAL_PAGES,
+    part1KickerRight: 'YEAR 9 &bull; CURRICULUM ANCHORS (1871–1907)',
+    part1Heading: 'German Unification, Weltpolitik, Moroccan Crises &amp; HMS Dreadnought',
+    part1CueHint: 'Causes &amp; Ambitions to the left &bull; Rival Reactions to the right',
+    part1ContinueLabel: 'Curriculum Spine Continues to Rival Alliances, Balkans &amp; July 1914 (Page 25)',
+    part1FooterQuip: 'Causes of the Great War (1871–1914) • End-of-Unit Synthesis Spine (Part 1).',
+    part2KickerRight: 'YEAR 9 &bull; CURRICULUM ANCHORS (1908–1914)',
+    part2Heading: 'Bosnia, Balkan Wars, Sarajevo, Blank Cheque &amp; The Schlieffen Plan',
+    part2CueHint: 'Flashpoints &amp; Decisions to the left &bull; Domino Consequences to the right',
+    part2CompleteLabel: 'Causes of the Great War Synthesis Spine Complete (1871–1914)',
+    part2FooterQuip: 'Forty years of rivalry met five weeks of irreversible choices in July–August 1914.',
+    renderFooterStrip: (p, q, t) => renderFooterStrip(p, q, t),
+    pagePadding: '7mm 7mm',
     spineLeft: [
-      {
-        date: 'Jan 1871',
-        title: 'German Empire Proclaimed at Versailles',
-        enq: 'Enq 1',
-        leftCue: '← Franco-Prussian War',
-        rightCue: '39 States United Under Prussia →',
-      },
-      {
-        date: 'May 1871',
-        title: 'Treaty of Frankfurt &amp; Alsace-Lorraine',
-        enq: 'Enq 1',
-        leftCue: '← 5bn Franc Indemnity',
-        rightCue: 'French Revanche &amp; Bitterness →',
-      },
-      {
-        date: '1884–85',
-        title: 'Berlin Conference &amp; Africa Scramble',
-        enq: 'Enq 2',
-        leftCue: '← Effective Occupation Rule',
-        rightCue: 'Fierce Colonial Prestige Race →',
-      },
-      {
-        date: '1890',
-        title: 'Wilhelm II Dismisses Bismarck',
-        enq: 'Enq 2/4',
-        leftCue: '← Weltpolitik Ambition',
-        rightCue: '1894 Franco-Russian Alliance →',
-      },
+      { date: '1871', title: 'Versailles &amp; Frankfurt Treaty', enq: 'Enq 1', leftCue: '&#9666; Bismarck, Sedan &amp; 5bn francs', rightCue: 'Alsace-Lorraine &amp; Revanche &#9656;' },
+      { date: '1879–1890', title: 'Bismarck’s Alliance Web', enq: 'Enq 1', leftCue: '&#9666; Dual Alliance &amp; 1887 Russia', rightCue: '1890 dismissal breaks trust &#9656;' },
+      { date: '1890–1906', title: 'Weltpolitik &amp; First Morocco', enq: 'Enq 2', leftCue: '&#9666; Place in the sun &amp; Tangier', rightCue: 'Algeciras 12–2 vote backs France &#9656;' },
+      { date: '1906–1909', title: 'HMS Dreadnought &amp; Panic', enq: 'Enq 3', leftCue: '&#9666; Fisher reset &amp; Tirpitz Risk', rightCue: '1909 “We want eight!” naval race &#9656;' },
+      { date: '1911–1912', title: 'Agadir Panther &amp; Haldane', enq: 'Enq 2–3', leftCue: '&#9666; Mansion House &amp; Berlin talks', rightCue: 'Britain guards North Sea waters &#9656;' },
     ],
     spineRight: [
-      {
-        date: '1905',
-        title: 'First Moroccan Crisis at Tangier',
-        enq: 'Enq 2',
-        leftCue: '← Testing Entente Cordiale',
-        rightCue: 'Algeciras Humiliates Berlin →',
-      },
-      {
-        date: '1906',
-        title: 'Launch of HMS Dreadnought',
-        enq: 'Enq 3',
-        leftCue: '← All-Big-Gun Turbines',
-        rightCue: 'Tirpitz Naval Arms Race →',
-      },
-      {
-        date: '1911',
-        title: 'Gunboat Panther Sent to Agadir',
-        enq: 'Enq 2',
-        leftCue: '← Second Moroccan Crisis',
-        rightCue: 'Anglo-French Military Talks →',
-      },
-      {
-        date: '28 Jun 1914',
-        title: 'Sarajevo Assassination &amp; July Crisis',
-        enq: 'Enq 5',
-        leftCue: '← Princip &amp; Blank Cheque',
-        rightCue: 'Chain-Reaction Mobilisations →',
-      },
+      { date: '1882–1907', title: 'Triple Alliance vs Entente', enq: 'Enq 4', leftCue: '&#9666; Germany, Austria &amp; Italy', rightCue: 'Britain, France &amp; Russia encircle &#9656;' },
+      { date: '1908', title: 'Bosnian Annexation Crisis', enq: 'Enq 4', leftCue: '&#9666; Vienna takes Bosnia; Berlin backs', rightCue: 'Russia vows never to yield again &#9656;' },
+      { date: '1912–1913', title: 'The Two Balkan Wars', enq: 'Enq 4', leftCue: '&#9666; Serbia doubles territory', rightCue: 'Austria seeks pre-emptive strike &#9656;' },
+      { date: '28 Jun–5 Jul', title: 'Sarajevo &amp; Blank Cheque', enq: 'Enq 5', leftCue: '&#9666; Princip shoots Franz Ferdinand', rightCue: 'Kaiser gives unconditional support &#9656;' },
+      { date: '23 Jul–4 Aug', title: 'Ultimatum, Trains &amp; Belgium', enq: 'Enq 5', leftCue: '&#9666; Russian mobilisation timetables', rightCue: 'Schlieffen Plan brings Britain in &#9656;' },
     ],
-    renderFooterStrip,
   });
 
-  // ====================================================================
-  // PAGES 10–11: ENQUIRY 4 (THE ALLIANCE SYSTEMS & BALKAN POWDER KEG)
-  // ====================================================================
-  html += renderSpinePage(enquiryConfigs[3], 10);
-  html += renderRightPage(enquiryConfigs[3], 11);
+  // ==========================================================================
+  // PAGES 26–27: BRITISH EXERCISE-BOOK NOTES & LESSON 6 SUMMATIVE CANVAS
+  // ==========================================================================
+  html += renderExerciseBookSpread();
 
-  // ====================================================================
-  // PAGES 12–13: ENQUIRY 5 (THE JULY CRISIS & SARAJEVO OUTBREAK)
-  // ====================================================================
-  html += renderSpinePage(enquiryConfigs[4], 12);
-  html += renderRightPage(enquiryConfigs[4], 13);
-
-  // ====================================================================
-  // PAGES 14–15: DEDICATED LINED NOTES PAGES (MATCHING CROWN GOLD STANDARD)
-  // ====================================================================
-  html += renderNotesPage(
-    14,
-    'Historical scholarship requires rigorous factual recall, primary evidence, and deep contextual grounding.',
-  );
-  html += renderNotesPage(
-    15,
-    'Extended writing synthesises causation, evaluates competing interpretations, and reaches a substantiated historical verdict.',
-  );
-
-  // ====================================================================
-  // PAGE 16: OUTSIDE BACK COVER (PROGRESS LEDGER + 5 QR REVISION CARDS)
-  // ====================================================================
-  html += renderKs2Ks3BackCover({
-    unitId: 'great_war',
-    pageNum: 16,
-    totalPages: 16,
-    mode: 'ks3',
-    keyStageBadge: 'KEY STAGE 3 HISTORY &bull; YEAR 9',
-    pagePadding: '4mm 6mm',
-    checkpoints: [
-          {
-                "title": "Enquiry 1: German Unification & Bismarck",
-                "focus": "Causal Analysis: Why did 1871 shift European power?"
-          },
-          {
-                "title": "Enquiry 2: Imperial Rivalry & Morocco",
-                "focus": "Feature Drill & Consequence of Weltpolitik (1905–11)"
-          },
-          {
-                "title": "Enquiry 3: Naval Arms Race & Dreadnought",
-                "focus": "Contrasting Interpretations: Anglo-German Naval Rivalry"
-          },
-          {
-                "title": "Enquiry 4: Alliances & Balkan Powder Keg",
-                "focus": "Narrative Account & Importance of Alliance Systems"
-          },
-          {
-                "title": "Enquiry 5: July Crisis & Sarajevo Outbreak",
-                "focus": "Evaluative Essay: Causes of General War in August 1914"
-          },
-          {
-                "title": "Independent Study & Notes Portfolio",
-                "focus": "Pages 14–15 Enquiry Notes, Reflection & Revision Tasks"
-          },
-          {
-                "title": "Teacher-Designated Assessment Task",
-                "focus": "Synoptic Causes of WWI Assessment Task"
-          }
-    ],
-    footerQuip: "The History Revision Hub • KS3 Causes of the Great War Workbook • Independent Curriculum Resource",
-    renderFooterStrip,
-  });
+  // ==========================================================================
+  // PAGE 28: EDITORIAL DIRT OUTSIDE BACK COVER
+  // ==========================================================================
+  html += renderEditorialDirtBackCover(configs);
 
   html += `
+  <script>
+    ${getCoverAutoFitScript()}
+    ${getKs3BackCoverCustomizerScript()}
+    document.addEventListener('DOMContentLoaded', function () {
+      if (typeof autoFitCoverTypography === 'function') autoFitCoverTypography();
+    });
+  </script>
 </body>
 </html>`;
 
-  return html;
+  return { html, unitData, configs };
 }
 
 async function main() {
-  console.log(
-    'Rendering 16-Page A4 Pupil Workbook (Monarchy Gold Standard): Causes of the Great War (1871–1914)...',
-  );
+  const { html, configs } = compileWorkbookHtml();
 
-  const html = compileGreatWarWorkbook();
+  const unitHtmlPath = path.join(ROOT_DIR, 'units', 'great_war', 'pupil_workbook.html');
+  const publicHtmlPath = path.join(ROOT_DIR, 'public', 'units', 'great_war', 'pupil_workbook.html');
+  fs.mkdirSync(path.dirname(unitHtmlPath), { recursive: true });
+  fs.mkdirSync(path.dirname(publicHtmlPath), { recursive: true });
+  fs.writeFileSync(unitHtmlPath, html, 'utf8');
+  fs.writeFileSync(publicHtmlPath, html, 'utf8');
+  console.log(`[OK] Wrote ${TOTAL_PAGES}-page HTML to ${unitHtmlPath} & ${publicHtmlPath}`);
 
-  // Save HTML targets
-  const outHtmlPublic = path.join(ROOT_DIR, 'public', 'units', 'great_war', 'pupil_workbook.html');
-  const outHtmlUnits = path.join(ROOT_DIR, 'units', 'great_war', 'pupil_workbook.html');
+  const outPdfPath = path.join(ROOT_DIR, 'public', 'pdfs', 'great_war_pupil_workbook.pdf');
+  fs.mkdirSync(path.dirname(outPdfPath), { recursive: true });
 
-  fs.writeFileSync(outHtmlPublic, html, 'utf8');
-  console.log(`[OK] HTML written to: ${outHtmlPublic}`);
+  const chromePath = fs.existsSync('C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe')
+    ? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'
+    : undefined;
 
-  if (fs.existsSync(path.dirname(outHtmlUnits))) {
-    fs.writeFileSync(outHtmlUnits, html, 'utf8');
-    console.log(`[OK] HTML mirrored to: ${outHtmlUnits}`);
-  }
-
-  // Compile PDF via Puppeteer
-  console.log('Launching Puppeteer to generate high-resolution print PDF...');
   const browser = await puppeteer.launch({
-    executablePath:
-      process.env.PUPPETEER_EXECUTABLE_PATH ||
-      (fs.existsSync('C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe')
-        ? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'
-        : undefined),
     headless: 'new',
+    executablePath: chromePath,
     args: ['--no-sandbox', '--disable-setuid-sandbox'],
   });
 
   const page = await browser.newPage();
-  await page.setViewport({ width: 1200, height: 1600, deviceScaleFactor: 2 });
-  await page.setContent(html, { waitUntil: 'networkidle0' });
+  await page.setViewport({ width: 900, height: 1280, deviceScaleFactor: 2 });
+  await page.goto('file:///' + unitHtmlPath.replace(/\\/g, '/'), {
+    waitUntil: 'networkidle0',
+    timeout: 90000,
+  });
+  await page.evaluateHandle('document.fonts.ready');
+  await page.evaluate(() => {
+    if (typeof autoFitCoverTypography === 'function') autoFitCoverTypography();
+  });
 
-  const outPdfPath = path.join(ROOT_DIR, 'public', 'pdfs', 'great_war_pupil_workbook.pdf');
+  const metrics = await page.evaluate(() => {
+    return Array.from(document.querySelectorAll('.page')).map((el, i) => {
+      const lines = Array.from(el.querySelectorAll('.cornell-row, .wb-ruled-line'));
+      const heights = lines.map((l) => Math.round(l.getBoundingClientRect().height * 10) / 10);
+      const footer = el.querySelector('.page-footer-strip');
+      const prevEl = footer ? footer.previousElementSibling : null;
+      let footerGap = 0;
+      if (footer && prevEl) {
+        footerGap = Math.max(0, Math.round(footer.getBoundingClientRect().top - prevEl.getBoundingClientRect().bottom));
+      }
+      const utilPct = Math.round(((el.clientHeight - footerGap) / el.clientHeight) * 100);
+      return {
+        page: i + 1,
+        clientH: el.clientHeight,
+        scrollH: el.scrollHeight,
+        overflow: Math.max(0, el.scrollHeight - el.clientHeight),
+        footerGap,
+        utilPct,
+        lineCount: lines.length,
+        minLinePx: heights.length ? Math.min(...heights) : null,
+        maxLinePx: heights.length ? Math.max(...heights) : null,
+      };
+    });
+  });
+
+  console.log(`\n--- ${TOTAL_PAGES}-Page DOM Overflow, Utilization & Line-Spacing Audit ---`);
+  let hasOverflow = false;
+  for (const m of metrics) {
+    const status = m.overflow > 0 ? `OVERFLOW +${m.overflow}px` : 'OK (0px)';
+    const lineInfo = m.lineCount ? ` | lines=${m.lineCount} (${m.minLinePx}px–${m.maxLinePx}px)` : '';
+    console.log(`  Page ${String(m.page).padStart(2, ' ')}: ${status} | util=${m.utilPct}% (gap=${m.footerGap}px)${lineInfo}`);
+    if (m.overflow > 0) hasOverflow = true;
+  }
+
+  if (hasOverflow) {
+    await browser.close();
+    throw new Error('DOM overflow detected in one or more pages! Aborting PDF export.');
+  }
+
+  if (process.env.SCREENSHOT_DIR) {
+    fs.mkdirSync(process.env.SCREENSHOT_DIR, { recursive: true });
+    const pageEls = await page.$$('.page');
+    const wanted = process.env.SCREENSHOT_PAGES
+      ? new Set(process.env.SCREENSHOT_PAGES.split(',').map((n) => parseInt(n.trim(), 10)))
+      : null;
+    for (let idx = 0; idx < pageEls.length; idx++) {
+      const pNum = idx + 1;
+      if (!wanted || wanted.has(pNum)) {
+        await pageEls[idx].screenshot({
+          path: path.join(process.env.SCREENSHOT_DIR, `page_${String(pNum).padStart(2, '0')}.png`),
+        });
+      }
+    }
+    console.log(`[OK] Rendered PNG screenshots to: ${process.env.SCREENSHOT_DIR}`);
+  }
 
   await page.pdf({
     path: outPdfPath,
     format: 'A4',
     printBackground: true,
-    margin: {
-      top: '0mm',
-      right: '0mm',
-      bottom: '0mm',
-      left: '0mm',
-    },
+    margin: { top: '0mm', right: '0mm', bottom: '0mm', left: '0mm' },
   });
-
   await browser.close();
-  await assertPdfPageCount(outPdfPath, 16);
-  const unitMirrorPdf = path.join(ROOT_DIR, 'public', 'units', 'great_war', 'workbook.pdf');
-  if (fs.existsSync(path.dirname(unitMirrorPdf))) {
-    fs.copyFileSync(outPdfPath, unitMirrorPdf);
-  }
-  console.log(`[OK] Canonical PDF successfully compiled: ${outPdfPath}`);
-}
 
-if (require.main === module) {
-  main().catch((err) => {
-    console.error('Fatal error during workbook compilation:', err);
-    process.exit(1);
+  await assertPdfPageCount(outPdfPath, TOTAL_PAGES);
+  console.log(`\n[SUCCESS] Verified ${TOTAL_PAGES}-page Skia PDF compiled cleanly to: ${outPdfPath}`);
+
+  const sliceLessons = [
+    ...configs.map((c) => ({
+      lessonId: c.id,
+      lessonNum: c.lessonNum,
+      startPage: c.basePage,
+      endPage: c.basePage + 3,
+      title: c.fullTitle,
+    })),
+    {
+      lessonId: 'lesson_6',
+      lessonNum: 6,
+      startPage: 26,
+      endPage: 27,
+      title: 'Summative Assessment Masterclass: Outbreak of War in 1914',
+    },
+  ];
+  await sliceWorkbookLessons({
+    masterPdfPath: outPdfPath,
+    unitId: 'great_war',
+    titlePrefix: 'Causes of the Great War (1871–1914)',
+    lessons: sliceLessons,
   });
 }
 
-module.exports = {
-  compileGreatWarWorkbook,
-  enquiryConfigs,
-  lessonConfigs: enquiryConfigs,
-};
+main().catch((err) => {
+  console.error('[FATAL]', err);
+  process.exit(1);
+});

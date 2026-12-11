@@ -167,6 +167,39 @@ export const POST_WAR_BRITAIN_CORNERS = {
         starter: "&ldquo;Our corner was decisive because the ridiculous advice in 'Protect and Survive' exposed the helplessness of the British state in the atomic age...&rdquo;"
       }
     ]
+  },
+  lesson_6: {
+    enquiry: "What drove equality breakthroughs in Britain between 1967 and 1995?",
+    corners: [
+      {
+        corner: "Corner 1", location: "Front Left", color: "#dc2626", bg: "#fef2f2", border: "#fca5a5", badgeBg: "#fee2e2",
+        label: "INDUSTRIAL LEVERAGE",
+        title: "Ford Dagenham Women Machinists & Grunwick Strikers",
+        detail: "187 sewing machinists halted Ford assembly lines in June 1968 until equal pay reached Westminster, while Jayaben Desai’s Grunwick strikers transformed union backing for Asian and female workers.",
+        starter: "&ldquo;Our corner was decisive because workplace walkouts hit profits directly and proved ordinary women could force employers and MPs to act because...&rdquo;"
+      },
+      {
+        corner: "Corner 2", location: "Front Right", color: "#2563eb", bg: "#eff6ff", border: "#93c5fd", badgeBg: "#dbeafe",
+        label: "PARLIAMENTARY ALLIES",
+        title: "Ministers Like Barbara Castle & Statutory Laws",
+        detail: "Without supportive MPs steering bills—from the 1967 Sexual Offences Act and Castle’s 1970 Equal Pay Act to the 1995 Disability Discrimination Act—protests could never rewrite British law.",
+        starter: "&ldquo;Our corner was decisive because street protest only turned into permanent national rights when reformers inside Westminster passed...&rdquo;"
+      },
+      {
+        corner: "Corner 3", location: "Back Left", color: "#d97706", bg: "#fffbeb", border: "#fcd34d", badgeBg: "#fef3c7",
+        label: "CROSS-COMMUNITY SOLIDARITY",
+        title: "Pride (1972), Stonewall & LGSM Backing for Miners",
+        detail: "Alliances across communities—from 20,000 pickets at Grunwick to Mark Ashton’s LGSM raising funds for Welsh pit villages—multiplied pressure even when individual strikes faced state resistance.",
+        starter: "&ldquo;Our corner was decisive because solidarity built across race, gender, class, and sexuality turned isolated struggles into...&rdquo;"
+      },
+      {
+        corner: "Corner 4", location: "Back Right", color: "#059669", bg: "#f0fdf4", border: "#86efac", badgeBg: "#dcfce7",
+        label: "DIRECT ACTION AGAINST BARRIERS",
+        title: "DAN’s ‘Rights Not Charity’ Bus Blockades (1993–95)",
+        detail: "Handcuffing wheelchairs to inaccessible London buses proved society’s physical barriers disabled citizens, shaming Westminster into passing the 1995 Act.",
+        starter: "&ldquo;Our corner was decisive because peaceful direct action broke decades of public pity and forced physical access into law because...&rdquo;"
+      }
+    ]
   }
 };
 

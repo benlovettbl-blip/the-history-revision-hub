@@ -518,5 +518,106 @@
     "audio_file": "/audio/reading/post_war_britain/r4.mp3",
     "studio_audio": "/audio/reading/post_war_britain/r4.mp3",
     "studio_voice_label": "Studio Male Historian · Historic Speech"
+  },
+  {
+    "lesson_id": "lesson_6",
+    "title": "Enquiry 6 • Dagenham, Grunwick & \"Rights Not Charity\" (1968–1995)",
+    "badge": "Lacey-Style True Micro-Story & Eyewitness Protest",
+    "book_title": "“We Are Those Lions”: How Everyday Walkouts & Wheelchairs Rewrote Equality Law",
+    "author": "Composite Historical Narrative Drawing on Dagenham, Jayaben Desai (1976) & DAN Accounts (1993–95)",
+    "provenance_note": "Grounded in Rose Boland’s 1968 Ford Dagenham account, Jayaben Desai’s verified 1976 Grunwick speech, LGSM 1984 solidarity records, and DAN’s 1993–95 bus blockades.",
+    "author_context": "Between 1968 and 1995, British civil rights expanded through ordinary workplaces and city streets. Female sewing machinists halted Ford’s biggest car plant, East African Asian women stood two winters outside Grunwick, LGBTQ+ Londoners allied with Welsh miners, and disabled activists chained wheelchairs to buses until Parliament passed equality statutes.",
+    "cover_image": "/images/aqa_power_people/l15_b3_jayaben_desai_grunwick.jpg",
+    "cover_caption": "Willesden commemorative mural honouring Jayaben Desai and the Grunwick “Strikers in Saris” (1976–1978), painted beside the call “One Struggle” (Geograph, CC BY-SA 2.0).",
+    "vocabVault": [
+      {
+        "term": "Ford Dagenham (1968)",
+        "pronunciation": "DAG-en-um",
+        "def": "East London car factory where 187 female sewing machinists struck for three weeks in June 1968, winning Barbara Castle’s Equal Pay Act 1970."
+      },
+      {
+        "term": "Jayaben Desai",
+        "pronunciation": "JAI-uh-ben de-SAI",
+        "def": "East African Asian migrant worker who led the 1976–78 Grunwick strike in North London, transforming how British unions supported Black and Asian women."
+      },
+      {
+        "term": "Section 28 (1988)",
+        "pronunciation": "SEK-shun TWEN-tee-AYT",
+        "def": "Law banning councils from “promoting homosexuality”, uniting LGBTQ+ activists and launching Stonewall in 1989."
+      },
+      {
+        "term": "LGSM (1984–1985)",
+        "pronunciation": "EL-JEE-ES-EM",
+        "def": "Lesbians and Gays Support the Miners, founded by Mark Ashton to raise emergency cash for striking South Wales pit villages."
+      },
+      {
+        "term": "Social Model of Disability",
+        "pronunciation": "SO-shul MOD-ul",
+        "def": "Idea championed by DAN protesters that steps, locked buses, and prejudice disable people—leading to the Disability Discrimination Act 1995."
+      }
+    ],
+    "extract": "On a hot June morning in 1968, sewing machines fell silent at Ford Dagenham. Management paid 187 skilled women fifteen per cent less than unskilled male floor sweepers. Rose Boland and Lil O’Callaghan led the machinists out of the factory gate. Without stitched leather seats, gleaming Cortina cars sat half-built along British assembly lines. Invited to tea at Whitehall by Employment Secretary Barbara Castle, the women refused to settle cheaply—winning a raise to ninety-two per cent of men’s pay and inspiring Britain’s Equal Pay Act 1970.\n\nEight years later in Willesden, another small woman with fierce eyes stood at a metal factory gate. Jayaben Desai had lost her family shop in East Africa and now worked at the Grunwick photo plant for tiny wages and forced overtime. When managers sacked young colleagues, Desai walked out with East African Asian women wearing bright saris. “What you are running here is not a factory, it is a zoo,” she told the boss. “We are those lions, Mr Manager!” Twenty thousand trade unionists eventually marched down Dollis Hill to stand beside the Strikers in Saris.\n\nSolidarity soon crossed boundaries few politicians expected. In 1984, as 140,000 coal miners struck against pit closures, young gay activist Mark Ashton rattled collection buckets outside London bookshops for Welsh mining valleys. A year later, Welsh miners’ brass bands led London’s Pride march—thirteen years after Britain’s first Pride walk in 1972. Then, in 1993, wheelchair users of DAN stopped Whitehall traffic by padlocking themselves to high-step London buses. Chanting “Rights not charity”, they forced Westminster to pass the Disability Discrimination Act 1995. Again and again, polite requests failed—until ordinary citizens stood firm together.",
+    "parent_discussion": [
+      {
+        "question": "Why could just 187 women sewing machinists shut down Ford’s huge Dagenham plant so quickly in June 1968?",
+        "answer": "Because modern car plants needed every part on time—without stitched leather seat covers from the women’s workshop, half-built Ford Cortinas could not be finished or sold."
+      },
+      {
+        "question": "How did Jayaben Desai’s warning—“We are those lions”—and Mark Ashton’s buckets for Welsh miners prove solidarity worked across different groups?",
+        "answer": "Desai rallied 20,000 mostly white male trade unionists behind Asian women strikers, while Ashton’s LGSM alliance saw Welsh miners march at the front of London Pride in 1985."
+      },
+      {
+        "question": "Why did DAN wheelchair users chant “Rights not charity” instead of asking politely for ramps in the 1990s?",
+        "answer": "Under the social model of disability, inaccessible bus steps and doors blocked equal citizenship—so only enforceable rights in the 1995 Disability Discrimination Act, not charity tins, could bring fairness."
+      }
+    ],
+    "story_check": [
+      {
+        "question": "Which Cabinet minister invited Ford Dagenham machinists to Whitehall and steered the Equal Pay Act 1970?",
+        "options": [
+          "Margaret Thatcher",
+          "Barbara Castle",
+          "Ellen Wilkinson",
+          "Millicent Fawcett"
+        ],
+        "correctIndex": 1,
+        "feedback": "Employment Secretary Barbara Castle met the Dagenham women for tea in 1968 and piloted the Equal Pay Act 1970."
+      },
+      {
+        "question": "Why did Mark Ashton’s LGSM campaign win loud applause at the 1985 London Pride march?",
+        "options": [
+          "They persuaded Parliament to repeal Section 28 in 1985",
+          "LGSM raised funds for striking Welsh mining families, who then led Pride behind their colliery banners",
+          "They ran the Grunwick film plant",
+          "They bought seats on Ford’s Dagenham board"
+        ],
+        "correctIndex": 1,
+        "feedback": "After LGSM collected money for South Wales mining valleys in 1984–85, Welsh miners marched at the head of London Pride in 1985."
+      },
+      {
+        "question": "What bold protest tactic helped disabled campaigners in DAN win the Disability Discrimination Act 1995?",
+        "options": [
+          "Handcuffing wheelchairs to inaccessible London buses chanting “Rights not charity”",
+          "Signing private petitions in secret Whitehall rooms",
+          "Boycotting post-war rationing books",
+          "Marching fifty-two miles to Aldermaston"
+        ],
+        "correctIndex": 0,
+        "feedback": "From 1993, DAN protesters blocked central London traffic by locking wheelchairs to high-step buses until Parliament passed the 1995 Act."
+      }
+    ],
+    "monday_cold_call": {
+      "question": "Compare Ford Dagenham (1968), Grunwick (1976), and DAN’s wheelchair blockades (1993): why did disrupting everyday transport or production force Parliament to act?",
+      "answer": "Disruption created urgent economic and moral pressure—stopping Ford’s car output led to the 1970 Equal Pay Act, Grunwick transformed union backing for Asian women, and blocking London buses led to the 1995 Disability Discrimination Act."
+    },
+    "hinge_question": "<strong>Think:</strong> What does Jayaben Desai’s phrase “We are those lions” tell you about the mood of Grunwick’s women strikers?<br><br><strong>Pair:</strong> Compare Ford Dagenham (1968) with LGSM (1984) and DAN (1993): why did alliances across communities matter just as much as strikes?<br><br><strong>Share:</strong> Looking across 1897–1995, was change won mainly by street protesters or by lawmakers in Westminster?",
+    "questions": [
+      "How did 187 female machinists at Ford Dagenham win the 1970 Equal Pay Act?",
+      "How did Mark Ashton’s LGSM build solidarity during the 1984–85 Miners’ Strike?",
+      "What slogan did DAN activists chant during 1993 bus blockades to win the 1995 Disability Act?"
+    ],
+    "audio_file": "/audio/reading/post_war_britain/r5.mp3",
+    "studio_audio": "/audio/reading/post_war_britain/r5.mp3",
+    "studio_voice_label": "British Female Historian · Edge Neural"
   }
 ]

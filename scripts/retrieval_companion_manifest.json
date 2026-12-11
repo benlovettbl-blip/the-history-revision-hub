@@ -1036,9 +1036,9 @@
       "answerKeyWebHtml": "public/units/post_war_britain/retrieval_answers.html",
       "pages": 8,
       "answerKeyPages": 3,
-      "lessons": 5,
-      "questions": 58,
-      "throwbacks": 8,
+      "lessons": 6,
+      "questions": 70,
+      "throwbacks": 10,
       "schemaQuestions": 15,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.8,
@@ -1243,5 +1243,5 @@
       "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-10T20:35:07.315Z"
+  "generatedAt": "2026-12-11T14:40:40.213Z"
 }

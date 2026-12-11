@@ -1014,6 +1014,106 @@
         "watchCue": "Notice how the arrows speed up from weeks of delay into days of mobilisation.",
         "question": "A timeline like this makes August 1914 look almost automatic. Which human choices or moments of hesitation does a simple flowchart leave out?"
       }
+    },
+    "gw1_cf_versailles_1871": {
+      "mode": "source_tour",
+      "voice": "British Male Historian (Edge Neural)",
+      "ctaLabel": "Audio Guide (0:33)",
+      "matchSourceIds": [
+        "gw1_cf_versailles_1871"
+      ],
+      "matchImageSubstrings": [
+        "werner_versailles_1871_highres"
+      ],
+      "title": "The Proclamation at Versailles (18 January 1871)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE A • ANTON VON WERNER, 1871",
+      "image": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
+      "audio": "/audio/source_tours/gw1_cf_versailles_1871.mp3",
+      "credit": "Anton von Werner, Proclamation of the German Empire at Versailles (1885 version) • Bismarck Museum, Friedrichsruh (Public Domain)",
+      "durationSec": 33.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bismarck in White",
+          "startSec": 0.0,
+          "scale": 2.0,
+          "originX": 58,
+          "originY": 58,
+          "subtitle": "Look dead centre beneath the golden chandelier: Otto von Bismarck stands in his gleaming white cuirassier uniform, holding the proclamation that united thirty-nine German states."
+        },
+        {
+          "id": "b2",
+          "label": "2. Kaiser on French Marble",
+          "startSec": 11.13,
+          "scale": 1.9,
+          "originX": 28,
+          "originY": 42,
+          "subtitle": "Up on the red-carpeted steps on the left, Prussia’s King Wilhelm I is hailed as German Emperor inside Louis XIV’s royal Hall of Mirrors—an unforgettable humiliation for defeated France."
+        },
+        {
+          "id": "b3",
+          "label": "3. Raised Swords & Helmets",
+          "startSec": 23.49,
+          "scale": 1.9,
+          "originX": 84,
+          "originY": 52,
+          "subtitle": "Across the right, Prussian generals thrust swords and spiked helmets skyward—celebrating a superpower created through blood and iron that upset Europe’s balance of power."
+        }
+      ],
+      "watchQuestion": {
+        "watchCue": "Connect the visual clues across 1871 Versailles and 1887 France.",
+        "question": "Compare Bismarck’s central white uniform with the French palace setting—how does Anton von Werner turn 1871 into lasting fuel for revenge?"
+      }
+    },
+    "gw1_cf_tache_noire_1887": {
+      "mode": "source_tour",
+      "voice": "British Female Historian (Edge Neural)",
+      "ctaLabel": "Audio Guide (0:33)",
+      "matchSourceIds": [
+        "gw1_cf_tache_noire_1887"
+      ],
+      "matchImageSubstrings": [
+        "la_tache_noire_1887"
+      ],
+      "title": "La Tache Noire — Teaching Revanche in France (1887)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE B • ALBERT BETTANNIER, 1887",
+      "image": "/units/great_war/assets/la_tache_noire_1887.jpg",
+      "audio": "/audio/source_tours/gw1_cf_tache_noire_1887.mp3",
+      "credit": "Albert Bettannier, La Tache Noire (1887) • Musée de la Cour d’Or, Metz Métropole (Public Domain)",
+      "durationSec": 33.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Blackened Border",
+          "startSec": 0.0,
+          "scale": 2.0,
+          "originX": 18,
+          "originY": 36,
+          "subtitle": "Follow the schoolmaster’s wooden cane onto the tall classroom map of France: the lost border provinces of Alsace and Lorraine, seized by Germany in 1871, are shaded pitch black like mourning crepe."
+        },
+        {
+          "id": "b2",
+          "label": "2. Boy in Cadet Uniform",
+          "startSec": 12.74,
+          "scale": 2.0,
+          "originX": 48,
+          "originY": 56,
+          "subtitle": "Beside the teacher stands a French schoolboy dressed in a dark-blue military cadet uniform, while a classmate in white wears a red-ribboned merit badge on his chest."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rifles Behind the Desks",
+          "startSec": 22.77,
+          "scale": 2.1,
+          "originX": 84,
+          "originY": 44,
+          "subtitle": "Spot the wooden training rifles and military drum along the back wall. Sixteen years after Versailles, French schools were raising a generation to win back Alsace-Lorraine."
+        }
+      ],
+      "watchQuestion": {
+        "watchCue": "Connect the visual clues across 1871 Versailles and 1887 France.",
+        "question": "Notice both the blackened map and the boy’s uniform—why did French schools keep 1871 grief alive for sixteen years?"
+      }
     }
   }
 }

@@ -9,6 +9,7 @@
  *   node scripts/upload_youtube_api.mjs --auth
  *   node scripts/upload_youtube_api.mjs --list-playlists
  *   node scripts/upload_youtube_api.mjs --list-videos
+ *   node scripts/upload_youtube_api.mjs --analytics [--days 28]
  *   node scripts/upload_youtube_api.mjs --get-video <videoId>
  *   node scripts/upload_youtube_api.mjs --update-metadata <videoId> [--title "..."] [--description-file path] [--dry-run]
  *   node scripts/upload_youtube_api.mjs --set-thumbnail <videoId> <imagePath>
@@ -27,7 +28,10 @@ const OAUTH_DIR = path.join(ROOT, '.youtube_oauth');
 const CLIENT_SECRET_PATH = path.join(OAUTH_DIR, 'client_secret.json');
 const TOKEN_PATH = path.join(OAUTH_DIR, 'token.json');
 const REDIRECT_URI = 'http://127.0.0.1:3456/oauth2callback';
-const SCOPES = ['https://www.googleapis.com/auth/youtube'].join(' ');
+const SCOPES = [
+  'https://www.googleapis.com/auth/youtube',
+  'https://www.googleapis.com/auth/yt-analytics.readonly',
+].join(' ');
 
 function parseArgs(argv) {
   const flags = {};
@@ -210,7 +214,10 @@ async function addVideoToPlaylist(accessToken, playlistId, videoId) {
     }),
   });
   const data = await res.json();
-  if (!res.ok) throw new Error(`Failed to add ${videoId} to playlist ${playlistId}: ${JSON.stringify(data)}`);
+  if (!res.ok) {
+    if (res.status === 409) return data; // already in playlist
+    throw new Error(`Failed to add ${videoId} to playlist ${playlistId}: ${JSON.stringify(data)}`);
+  }
   return data;
 }
 
@@ -288,21 +295,31 @@ async function setThumbnail(accessToken, videoId, imagePath) {
   const mime = ext === '.jpg' || ext === '.jpeg' ? 'image/jpeg' : 'image/png';
   const buf = fs.readFileSync(abs);
 
-  const res = await fetch(
-    `https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=${encodeURIComponent(videoId)}&uploadType=media`,
-    {
-      method: 'POST',
-      headers: {
-        Authorization: `Bearer ${accessToken}`,
-        'Content-Type': mime,
-        'Content-Length': String(buf.length),
-      },
-      body: buf,
+  let data = null;
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    const res = await fetch(
+      `https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=${encodeURIComponent(videoId)}&uploadType=media`,
+      {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${accessToken}`,
+          'Content-Type': mime,
+          'Content-Length': String(buf.length),
+        },
+        body: buf,
+      }
+    );
+    data = await res.json();
+    if (res.ok) {
+      console.log(`🖼️  Uploaded custom thumbnail to ${videoId}: ${path.basename(abs)}`);
+      return data;
     }
-  );
-  const data = await res.json();
-  if (!res.ok) throw new Error(`Thumbnail upload failed for ${videoId}: ${JSON.stringify(data)}`);
-  console.log(`🖼️  Uploaded custom thumbnail to ${videoId}: ${path.basename(abs)}`);
+    if (res.status === 403 && attempt < 3) {
+      await new Promise((r) => setTimeout(r, 3500));
+      continue;
+    }
+    throw new Error(`Thumbnail upload failed for ${videoId}: ${JSON.stringify(data)}`);
+  }
   return data;
 }
 
@@ -399,6 +416,133 @@ function buildIsoSchedule(startDateStr, dayOffset, timeStr) {
   return dt.toISOString();
 }
 
+async function fetchChannelAnalytics(accessToken, days = 28) {
+  // 1. Channel overview via Data API v3
+  const chRes = await fetch(
+    'https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics,contentDetails&mine=true',
+    { headers: { Authorization: `Bearer ${accessToken}` } }
+  );
+  const chData = await chRes.json();
+  if (!chRes.ok || !chData.items?.length) {
+    throw new Error(`Failed to fetch channel info: ${JSON.stringify(chData)}`);
+  }
+  const ch = chData.items[0];
+  const uploadsId = ch.contentDetails.relatedPlaylists.uploads;
+
+  // 2. Fetch all uploaded videos (up to 100) + full stats/status/duration
+  const videoIds = [];
+  let pageToken = '';
+  while (videoIds.length < 100) {
+    const url = `https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=${encodeURIComponent(uploadsId)}&maxResults=50${pageToken ? `&pageToken=${pageToken}` : ''}`;
+    const plRes = await fetch(url, { headers: { Authorization: `Bearer ${accessToken}` } });
+    const plData = await plRes.json();
+    if (!plRes.ok) break;
+    for (const item of plData.items || []) {
+      if (item.contentDetails?.videoId) videoIds.push(item.contentDetails.videoId);
+    }
+    pageToken = plData.nextPageToken || '';
+    if (!pageToken) break;
+  }
+
+  const videoMap = new Map();
+  for (let i = 0; i < videoIds.length; i += 50) {
+    const chunk = videoIds.slice(i, i + 50);
+    const vRes = await fetch(
+      `https://www.googleapis.com/youtube/v3/videos?part=snippet,statistics,status,contentDetails&id=${chunk.join(',')}`,
+      { headers: { Authorization: `Bearer ${accessToken}` } }
+    );
+    const vData = await vRes.json();
+    if (vRes.ok) {
+      for (const v of vData.items || []) videoMap.set(v.id, v);
+    }
+  }
+
+  console.log(`\n📊 Channel: ${ch.snippet.title} (${ch.snippet.customUrl || ch.id})`);
+  console.log(`   Subscribers: ${ch.statistics.subscriberCount} | Total Views: ${ch.statistics.viewCount} | Public Videos: ${ch.statistics.videoCount} (Total uploads incl. scheduled/private: ${videoMap.size})`);
+
+  const allVids = [...videoMap.values()];
+  const pubVids = allVids.filter((v) => v.status?.privacyStatus === 'public');
+  const schedVids = allVids.filter((v) => v.status?.publishAt).sort((a, b) => a.status.publishAt.localeCompare(b.status.publishAt));
+  console.log(`   Breakdown: ${pubVids.length} public | ${schedVids.length} scheduled | ${allVids.length - pubVids.length - schedVids.length} private/unlisted`);
+
+  console.log(`\n🎬 Public Videos by Views (Data API v3):`);
+  const sortedPub = [...pubVids].sort((a, b) => Number(b.statistics?.viewCount || 0) - Number(a.statistics?.viewCount || 0));
+  for (const v of sortedPub) {
+    const views = Number(v.statistics?.viewCount || 0);
+    const likes = Number(v.statistics?.likeCount || 0);
+    const dur = v.contentDetails?.duration || '?';
+    const pubDate = (v.snippet?.publishedAt || '').slice(0, 10);
+    console.log(`   ${String(views).padStart(5)} views | ${String(likes).padStart(3)} likes | ${dur.padEnd(9)} | ${pubDate} | [${v.id}] ${v.snippet.title}`);
+  }
+
+  if (schedVids.length) {
+    console.log(`\n📅 Scheduled Queue (${schedVids.length} upcoming):`);
+    for (const v of schedVids.slice(0, 15)) {
+      console.log(`   ${v.status.publishAt.slice(0, 16).replace('T', ' ')} UTC | [${v.id}] ${v.snippet.title}`);
+    }
+    if (schedVids.length > 15) console.log(`   ... and ${schedVids.length - 15} more scheduled.`);
+  }
+
+  // 3. YouTube Analytics API v2 (retention, watch time, traffic sources)
+  const endDate = new Date().toISOString().slice(0, 10);
+  const startDate = new Date(Date.now() - days * 86400000).toISOString().slice(0, 10);
+  const base = 'https://youtubeanalytics.googleapis.com/v2/reports';
+
+  async function queryAnalytics(params) {
+    const qs = new URLSearchParams({ ids: 'channel==MINE', startDate, endDate, ...params });
+    const res = await fetch(`${base}?${qs.toString()}`, {
+      headers: { Authorization: `Bearer ${accessToken}` },
+    });
+    const data = await res.json();
+    return { ok: res.ok, status: res.status, data };
+  }
+
+  const summary = await queryAnalytics({
+    metrics: 'views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,subscribersGained',
+  });
+  if (!summary.ok) {
+    console.log(`\n⚠️  YouTube Analytics API v2 returned HTTP ${summary.status}: ${summary.data?.error?.message || JSON.stringify(summary.data)}`);
+    console.log(`   (If API is not enabled in Google Cloud Console, enable "YouTube Analytics API" and re-run.)`);
+    return;
+  }
+
+  console.log(`\n📈 YouTube Analytics Summary (${startDate} to ${endDate}):`);
+  const sRow = summary.data.rows?.[0];
+  if (sRow) {
+    const [views, mins, avd, avp, likes, subs] = sRow;
+    console.log(`   Views: ${views} | Watch Time: ${mins} mins (${(mins / 60).toFixed(2)} hrs) | Avg Duration: ${avd}s | Avg % Viewed: ${Number(avp).toFixed(1)}% | Likes: ${likes} | Subs Gained: ${subs}`);
+  } else {
+    console.log('   (No analytics rows yet for this date range.)');
+  }
+
+  const byVid = await queryAnalytics({
+    dimensions: 'video',
+    metrics: 'views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,subscribersGained',
+    sort: '-views',
+    maxResults: '25',
+  });
+  if (byVid.ok && byVid.data.rows?.length) {
+    console.log(`\n🏆 Retention by Video (last ${days} days):`);
+    for (const row of byVid.data.rows) {
+      const [vid, views, mins, avd, avp, likes, subs] = row;
+      const title = videoMap.get(vid)?.snippet?.title || vid;
+      console.log(`   ${String(views).padStart(5)} views | ${String(mins).padStart(4)}m | AVD ${String(avd).padStart(3)}s (${Number(avp).toFixed(1).padStart(5)}%) | +${subs} subs | ${likes} likes | ${title.slice(0, 62)}`);
+    }
+  }
+
+  const traffic = await queryAnalytics({
+    dimensions: 'insightTrafficSourceType',
+    metrics: 'views,estimatedMinutesWatched',
+    sort: '-views',
+  });
+  if (traffic.ok && traffic.data.rows?.length) {
+    console.log(`\n🚦 Traffic Sources (last ${days} days):`);
+    for (const [src, views, mins] of traffic.data.rows) {
+      console.log(`   ${src.padEnd(28)} ${String(views).padStart(5)} views | ${String(mins).padStart(4)} mins`);
+    }
+  }
+}
+
 async function main() {
   const { flags, positional } = parseArgs(process.argv.slice(2));
 
@@ -424,6 +568,13 @@ async function main() {
       const priv = v.status?.privacyStatus || '?';
       console.log(`  - [${vid}] (${priv}) ${v.snippet.title}`);
     }
+    return;
+  }
+
+  if (flags.analytics) {
+    const token = await getAccessToken();
+    const days = Math.max(1, parseInt(flags.days || '28', 10) || 28);
+    await fetchChannelAnalytics(token, days);
     return;
   }
 

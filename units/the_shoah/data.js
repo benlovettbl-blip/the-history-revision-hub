@@ -1059,7 +1059,7 @@ export default {
               },
               {
                 "col": "Step 2: Explain & Link",
-                "prompt": "Explain why this made hatred inescapable—meaning conversion or assimilation offered no safety and fuelling political antisemitism and pogroms."
+                "prompt": "Show why this made hatred inescapable—meaning conversion or assimilation offered no safety and fuelling political antisemitism and pogroms."
               }
             ],
             "sentence_starters": [
@@ -1950,7 +1950,83 @@ export default {
       "banner_position": "center 38%",
       "enquiry_question": "Who were the Jews of Europe before the Second World War?",
       "banner_caption": "Everyday Street Life on Nalewki Street in Jewish Warsaw (Willem van de Poll, 1934, Nationaal Archief NL): Vibrant urban life in Poland’s capital before the Second World War, home to Europe’s largest civic Jewish community.",
-      "spine_mode": "thematic"
+      "spine_mode": "thematic",
+      "workbook_recto": {
+        "archetype": "solemn_witness",
+        "live_lab": false,
+        "phaseLabel": "PHASE 1 • PRE-WAR EUROPEAN JEWISH LIFE (PRE-1939)",
+        "centrefoldRef": "Six Lives Anchors: Richard Stern (#1) & Heinz Salvator Kounio (#2) • pp. 18–19",
+        "kicker": "Solemn Witness & Primary Testimony • Enquiry 1",
+        "title": "Pre-War Diversity & From Religious Anti-Judaism to Racial Antisemitism",
+        "cornellBridge": "Draw on [1.1]–[1.5] to contrast Eastern Yiddishland, integrated German citizens, and Sephardic Thessaloniki before testing Wilhelm Marr’s 1879 racial shift.",
+        "primaryExtracts": [
+          {
+            "kind": "victim",
+            "badge": "Victim Memoir • Eastern Europe (1910)",
+            "label": "Extract 1",
+            "attribution": "Pauline Wengeroff, Memoirs of a Grandmother (Berlin, 1910 • Brest-Litovsk & Minsk)",
+            "text": "“On erev yom tov,¹ the eve of the festival, there was again much hurried work at home. All the rooms were bedecked with greens and magnificently lit. We children were dressed up and the table covered for supper. The windows of the rooms, ablaze with candles, stood wide open, and the warm, fresh spring air streamed in, without moving the flames of the many candles even slightly.”",
+            "glosses": [
+              "¹ Erev yom tov: eve of a Jewish festival (here Shavuot)."
+            ],
+            "annotations": [
+              "L.1–4: Underline details showing family warmth and continuity.",
+              "Why begin a study of the Shoah with living culture rather than 1939?"
+            ]
+          },
+          {
+            "kind": "perpetrator",
+            "badge": "Ideological Source — Read Critically (1879)",
+            "label": "Extract 2",
+            "attribution": "Wilhelm Marr, Der Sieg des Judenthums über das Germanenthum (Berlin, 1879)",
+            "text": "“We are faced with a social and biological question, not a religious one. Baptism¹ cannot change the blood. A Jew who converts to Christianity remains a Jew in his physical nature, his instincts, and his racial constitution. It is a biological struggle between two distinct races.”",
+            "glosses": [
+              "¹ Baptism: Christian rite of conversion once thought to end religious exclusion."
+            ],
+            "annotations": [
+              "L.1–3: Circle the phrase claiming conversion offered no escape.",
+              "Why was Marr’s pseudo-science deadlier than medieval anti-Judaism?"
+            ]
+          }
+        ],
+        "scaffoldType": "diversity_ideology_grid",
+        "scaffoldData": {
+          "communities": [
+            {
+              "region": "Eastern Europe (Poland & USSR)",
+              "detail": "~3.3M in Poland; Yiddish press, schools, shtetls & Warsaw theatres (350,000+ Jews)."
+            },
+            {
+              "region": "Central Europe (Germany)",
+              "detail": "525,000 Jews (<1% of Germany); 100,000 WWI soldiers, 12,000 killed, 18,000 Iron Crosses."
+            },
+            {
+              "region": "Southern Europe (Thessaloniki)",
+              "detail": "55,000+ Sephardic Jews speaking Ladino; port & trade paused weekly for the Sabbath."
+            }
+          ],
+          "ideologyContrast": {
+            "leftTitle": "Medieval Religious Anti-Judaism",
+            "leftText": "Targeted Jewish religious belief; conversion or baptism altered a person’s legal status.",
+            "rightTitle": "19th-Century Racial Antisemitism",
+            "rightText": "False biological claim of immutable “blood”; neither conversion nor patriotism shielded victims."
+          }
+        },
+        "disciplinaryLanguage": [
+          "contrasted with",
+          "integrated",
+          "distinct from",
+          "redefined",
+          "inescapable",
+          "marked a break"
+        ],
+        "masteryChecks": [
+          "Cited at least two contrasting European Jewish communities",
+          "Distinguished religious anti-Judaism from racial antisemitism",
+          "Used accurate pre-war figures (9.5M across Europe; <1% in Germany)"
+        ],
+        "quietPausePrompt": "One historical detail about pre-war European Jewish life that shifted my understanding:"
+      }
     },
     {
       "id": "lesson_2",
@@ -3527,7 +3603,78 @@ export default {
       "hero_image": "/images/upgraded/ks3-modern/shoah_l2_banner_aachen_synagogue_kristallnacht_1938.jpg",
       "banner_position": "center 52%",
       "enquiry_question": "How were German Jews progressively stripped of citizenship and rights (1933–1939)?",
-      "banner_caption": "Burned Interior of the Aachen Synagogue After Kristallnacht (November 1938): One of over 1,400 synagogues and prayer houses torched or demolished across Nazi Germany and Austria during the November Pogrom."
+      "banner_caption": "Burned Interior of the Aachen Synagogue After Kristallnacht (November 1938): One of over 1,400 synagogues and prayer houses torched or demolished across Nazi Germany and Austria during the November Pogrom.",
+      "workbook_recto": {
+        "archetype": "solemn_witness",
+        "live_lab": false,
+        "phaseLabel": "PHASE 2 • LEGAL EXCLUSION & FORCED EMIGRATION (1933–1939)",
+        "centrefoldRef": "Six Lives Anchor: Richard Stern (#1, 1 April 1933 Cologne Boycott) • pp. 18–19",
+        "kicker": "Solemn Witness & Chronological Escalation • Enquiry 2",
+        "title": "Cumulative Exclusion, “Social Death” & Closed International Borders (1933–1939)",
+        "cornellBridge": "Connect the April 1933 boycott [2.1] and 1935 Nuremberg Laws [2.2] to Victor Klemperer’s diary [2.3] and the November 1938 turning point [2.4–2.5].",
+        "primaryExtracts": [
+          {
+            "kind": "victim",
+            "badge": "Secret Diary Testimony • Dresden (1935–1938)",
+            "label": "Extract 1",
+            "attribution": "Professor Victor Klemperer (WWI veteran & Dresden scholar), I Will Bear Witness",
+            "text": "“No one can imagine the number of separate blows that fall upon us. Today it is a decree that Jews may not own radio sets. Tomorrow, Jews are forbidden from using the lending library... Next week, yellow park benches are marked ‘Only for Jews’. Former colleagues cross the street to avoid bowing to me. It is not one single catastrophe, but a thousand daily pinpricks designed to ensure that we cease to exist as human beings in the eyes of our neighbours.”",
+            "glosses": [
+              "Social death: civic isolation stripping people of belonging before open violence."
+            ],
+            "annotations": [
+              "L.2–5: Underline three daily exclusions Klemperer records.",
+              "How did neighbours’ reactions deepen official Nazi decrees?"
+            ]
+          },
+          {
+            "kind": "victim",
+            "badge": "Child Refugee Memoir • Vienna (December 1938)",
+            "label": "Extract 2",
+            "attribution": "Lore Segal (aged 10), Other People’s Houses (first Kindertransport)",
+            "text": "“The children were not due to assemble until nine in the evening, but my suitcase stood ready at the door of our apartment all day. It was December, 1938. I was ten years old. I was going away on the first transport that the Vienna Jewish Committee had organized to rescue Jewish children from Austria.”",
+            "glosses": [
+              "Kindertransport: 1938–39 British rescue of ~10,000 children; adult parents barred."
+            ],
+            "annotations": [
+              "L.1–3: What does the suitcase waiting “all day” reveal?",
+              "Why did Évian (July 1938) leave families with no safe exit together?"
+            ]
+          }
+        ],
+        "scaffoldType": "escalation_ledger",
+        "scaffoldData": {
+          "checkpointBanner": "Chronological Boundary Check (1933–1939): NOT YET MASS MURDER — Pre-war Nazi policy pursued legal isolation, economic ruin (“Aryanisation”), and forced emigration against closed foreign borders.",
+          "rows": [
+            {
+              "period": "1933 Boycott & Civil Service Law",
+              "impact": "Economic intimidation; Jewish teachers, judges & officials sacked."
+            },
+            {
+              "period": "Sept 1935 Nuremberg Laws",
+              "impact": "Citizenship revoked via grandparent chart; marriage with non-Jews banned; 400+ decrees inflict “social death”."
+            },
+            {
+              "period": "Nov 1938 Kristallnacht & Évian",
+              "impact": "1,400+ synagogues burned, 30,000 men sent to camps; 32 nations at Évian refuse higher quotas."
+            }
+          ]
+        },
+        "disciplinaryLanguage": [
+          "escalated",
+          "cumulative",
+          "revoked",
+          "isolated",
+          "triggered",
+          "constrained"
+        ],
+        "masteryChecks": [
+          "Traced chronological escalation (1933 → 1935 → 1938)",
+          "Explained “social death” using Victor Klemperer’s diary",
+          "Showed how closed borders trapped families despite Kindertransport"
+        ],
+        "quietPausePrompt": "A question I still hold about how daily laws isolated neighbours between 1933 and 1938:"
+      }
     },
     {
       "id": "lesson_3",
@@ -4200,7 +4347,7 @@ export default {
           "tariff": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 12 mins)",
           "title": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 12 mins)",
           "badge": "FORENSIC SOURCE EVALUATION",
-          "question": "Study Sources A and B on the digital portal. How useful are Sources A and B for an enquiry into living conditions and physical confinement in the Warsaw Ghetto? Explain your answer using Sources A and B and your knowledge of the historical context.",
+          "question": "Study Sources A and B. How useful are Sources A and B for an enquiry into living conditions and physical confinement in the Warsaw Ghetto? Explain your answer using Sources A and B and your knowledge of the historical context.",
           "hints": [
             "Source A (Mary Berg Diary): Analyse evidence of starvation rations (180 calories/day), claustrophobic brick boundary walls, and secret underground classes.",
             "Source B (Emanuel Ringelblum Oneg Shabbat Archive): Examine the underground reports buried in aluminium milk cans documenting typhus mortality and child food smugglers.",
@@ -5101,7 +5248,98 @@ export default {
       "hero_image": "/images/upgraded/ks3-modern/shoah_l3_banner_warsaw_ghetto_footbridge_1942.jpg",
       "banner_position": "center 28%",
       "enquiry_question": "How did the outbreak of WWII transform Nazi anti-Jewish policy (1939–1941)?",
-      "banner_caption": "The Wooden Footbridge Over Chłodna Street, Warsaw Ghetto (1942): Built to connect the enclosed Small and Large Ghettos high above an \"Aryan\" thoroughfare that imprisoned Jewish residents were forbidden to set foot upon."
+      "banner_caption": "The Wooden Footbridge Over Chłodna Street, Warsaw Ghetto (1942): Built to connect the enclosed Small and Large Ghettos high above an \"Aryan\" thoroughfare that imprisoned Jewish residents were forbidden to set foot upon.",
+      "workbook_recto": {
+        "archetype": "solemn_witness",
+        "live_lab": false,
+        "phaseLabel": "PHASE 3 • WORLD WAR II & FORCED GHETTOISATION (1939–1941)",
+        "centrefoldRef": "Six Lives Anchors: Dawid Sierakowiak (#3, Łódź) & Etty Hillesum (#5) • pp. 18–19",
+        "kicker": "Screen-Free Primary Evidence • Sources A & B (Enquiry 3)",
+        "title": "Nazi Confinement vs. Jewish Spiritual Resistance (Amidah) in the Warsaw Ghetto",
+        "cornellBridge": "Compare Heydrich’s September 1939 order [3.1] and Warsaw’s 180-calorie starvation policy [3.3–3.4] with Sources A and B below before writing on page 13.",
+        "primaryExtracts": [
+          {
+            "kind": "victim",
+            "badge": "Source A • Secret Ghetto Diary (January 1941)",
+            "label": "Source A",
+            "attribution": "Mary Berg (aged 16), Warsaw Ghetto: A Diary",
+            "text": "“The official German food ration is 180 calories a day—a slice of sawdust bread and grey water. Starvation stalks every doorway; corpses wrapped in newspaper lie on the pavements each morning awaiting collection. The only reason anyone survives is the child smugglers. Tiny boys and girls of seven, eight, and ten slip through drainpipes and cracks in the wall under heavy German fire to buy potatoes from the Polish side.”",
+            "glosses": [
+              "450,000 Jews trapped in 1.3 sq. miles behind a 3-metre brick wall; 80,000+ died of hunger & typhus."
+            ],
+            "annotations": [
+              "L.1–4: Underline details showing confinement and starvation.",
+              "Why is a 16-year-old diarist’s local view both valuable and limited?"
+            ]
+          },
+          {
+            "kind": "victim",
+            "badge": "Source B • Buried Underground Testament (3 Aug 1942)",
+            "label": "Source B",
+            "attribution": "David Graber (aged 19), Oyneg Shabes¹ Milk-Can Cache, Warsaw (ŻIH Archive)",
+            "text": "“What we were unable to cry and shriek out to the world, we buried in the ground. May the treasure fall into good hands, may it last into better times, may it alarm and alert the world to what happened in the twentieth century. We may now die in peace. We fulfilled our mission.”",
+            "glosses": [
+              "¹ Oyneg Shabes (Oneg Shabbat): Dr Emanuel Ringelblum’s secret archive of 35,000 pages buried in milk cans."
+            ],
+            "annotations": [
+              "L.1–3: Circle verbs showing deliberate agency.",
+              "How does burying records exemplify Amidah (spiritual resistance)?"
+            ]
+          },
+          {
+            "kind": "perpetrator",
+            "badge": "Perpetrator Directive — Read Critically (21 Sept 1939)",
+            "label": "Context Doc",
+            "attribution": "Reinhard Heydrich, Express Directive (Schnellbrief) to Einsatzgruppen Chiefs (PS-3363)",
+            "text": "“The total measures planned (that is, the final aim [Endziel]) are to be kept strictly secret... The first prerequisite for the final aim is the concentration of Jews from the country into the larger cities near railway junctions.”",
+            "glosses": [
+              "Euphemism: bureaucratic cover masking forced uprooting of 2M+ Polish Jews."
+            ],
+            "annotations": [
+              "Why did Heydrich specify cities “near railway junctions”?"
+            ]
+          }
+        ],
+        "euphemismTable": [
+          {
+            "term": "“Final aim” (Endziel) / “stages”",
+            "reality": "Secrecy shrouding forced uprooting of 2M+ Polish Jews into walled urban prisons beside rail lines."
+          },
+          {
+            "term": "“Jewish residential district”",
+            "reality": "Coercive 1.3 sq. mile enclosure at 180 kcal/day engineered to exhaust and kill residents."
+          }
+        ],
+        "scaffoldType": "amidah_matrix",
+        "scaffoldData": {
+          "leftTitle": "Nazi Policy & Language (Heydrich 1939)",
+          "leftPoints": [
+            "Mandatory Star of David armbands (Dec 1939)",
+            "Walled Warsaw Ghetto (Nov 1940) near rail junctions",
+            "Deliberate 180-calorie starvation & typhus"
+          ],
+          "rightTitle": "Jewish Amidah (Steadfastness)",
+          "rightPoints": [
+            "Child smugglers risking gunfire for food",
+            "Secret attic schools & soup kitchens",
+            "Ringelblum & Graber burying 35,000 pages in milk cans"
+          ]
+        },
+        "disciplinaryLanguage": [
+          "corroborates",
+          "eyewitness",
+          "unfiltered by censorship",
+          "agency",
+          "spiritual resistance",
+          "provenance"
+        ],
+        "masteryChecks": [
+          "Evaluated BOTH Source A (Mary Berg) and Source B (Oyneg Shabes)",
+          "Weighed provenance strengths and scope limits without dismissing utility",
+          "Grounded claims in Warsaw Ghetto context (450,000 trapped; 180 kcal)"
+        ],
+        "quietPausePrompt": "One example of human dignity preserved inside the Warsaw Ghetto that stands out to me:"
+      }
     },
     {
       "id": "lesson_4",
@@ -5901,7 +6139,7 @@ export default {
           "tariff": "Comparing Interpretations • Contrasting Views (2 Paragraphs • 12 mins)",
           "title": "Comparing Interpretations • Contrasting Views (2 Paragraphs • 12 mins)",
           "badge": "HISTORIANS' DEBATE",
-          "question": "Study Interpretations 1 and 2 on the digital portal. How do Interpretations 1 and 2 differ about why ordinary German policemen participated in mass shootings during the Holocaust? Explain your answer using both interpretations and your own knowledge.",
+          "question": "Study Interpretations 1 and 2. How do Interpretations 1 and 2 differ about why ordinary German policemen participated in mass shootings during the Holocaust? Explain your answer using both interpretations and your own knowledge.",
           "hints": [
             "Interpretation 1 (Browning): Focus on situational peer pressure, group conformity, fear of isolation, and Commander Trapp allowing men to step out.",
             "Interpretation 2 (Goldhagen): Focus on deeply ingrained cultural antisemitism, ideological conviction, and willing executioners.",
@@ -6817,7 +7055,79 @@ export default {
       "hero_image": "/images/upgraded/ks3-modern/shoah_l4_banner_barbarossa_eastern_front_1941.jpg",
       "banner_position": "center 50%",
       "enquiry_question": "How and why did persecution turn into systematic mass murder (1941–1942)?",
-      "banner_caption": "German Wehrmacht troops inspecting a knocked-out Soviet KV-2 heavy tank during Operation Barbarossa (summer 1941), behind whose front lines SS Einsatzgruppen waged mass murder across occupied Soviet territory."
+      "banner_caption": "German Wehrmacht troops inspecting a knocked-out Soviet KV-2 heavy tank during Operation Barbarossa (summer 1941), behind whose front lines SS Einsatzgruppen waged mass murder across occupied Soviet territory.",
+      "workbook_recto": {
+        "archetype": "solemn_witness",
+        "live_lab": false,
+        "phaseLabel": "PHASE 4 • SYSTEMATIC MASS MURDER BEGINS (JUNE 1941–1942)",
+        "centrefoldRef": "Six Lives Context: Barbarossa & Eastern Mass Murder • pp. 18–19",
+        "kicker": "Screen-Free Testimony & Historians’ Debate • Enquiry 4",
+        "title": "The Holocaust by Bullets & Why “Ordinary Men” Became Killers",
+        "cornellBridge": "Test Christopher Browning (Interpretation 1) and Daniel Goldhagen (Interpretation 2) against Hermann Graebe’s sworn eyewitness affidavit and Major Trapp’s offer at Józefów [4.2].",
+        "primaryExtracts": [
+          {
+            "kind": "victim",
+            "badge": "Sworn Nuremberg Affidavit 2992-PS (5 Oct 1942)",
+            "label": "Witness Record",
+            "attribution": "Hermann Friedrich Graebe (German engineer who rescued workers in Ukraine), IMT Nov 1945",
+            "text": "“Without screaming or weeping these people undressed and stood around in family groups. They kissed each other, said farewells, and waited for a sign from an SS man standing near the pit with a whip... An old woman with snow-white hair held a one-year-old child in her arms and sang softly to it. The father held the hand of a boy about ten years old, who was fighting back tears. The father pointed toward the sky, stroked his head, and seemed to explain something to him.”",
+            "glosses": [
+              "1.5M+ Soviet & Baltic Jews were murdered near their homes in open-air ravines like Babyn Yar (33,771 in 48h)."
+            ],
+            "annotations": [
+              "L.1–5: Note how Graebe preserves family love and quiet dignity.",
+              "How does sworn testimony expose cold SS “body-count” maps?"
+            ]
+          },
+          {
+            "kind": "interpretation",
+            "badge": "Interpretation 1 • Situational Conformity",
+            "label": "Interpretation 1",
+            "attribution": "Christopher Browning, Ordinary Men: Reserve Police Battalion 101 (1992)",
+            "text": "“Browning studied 500 middle-aged policemen from Hamburg at Józefów (July 1942). When Major Wilhelm Trapp openly offered any man permission to step out without punishment, fewer than fifteen stepped aside. Browning argues that peer pressure, fear of looking cowardly before comrades, obedience, and wartime brutalisation turned ordinary citizens into killers.”",
+            "glosses": [
+              "Documented outcome: men who refused killing orders were reassigned, NOT shot."
+            ],
+            "annotations": [
+              "Underline Browning’s three causal forces.",
+              "Why does Major Trapp’s offer disprove “I had no choice”?"
+            ]
+          },
+          {
+            "kind": "interpretation",
+            "badge": "Interpretation 2 • Ideological Hatred",
+            "label": "Interpretation 2",
+            "attribution": "Daniel Goldhagen, Hitler’s Willing Executioners (1996)",
+            "text": "“Goldhagen rejects peer pressure as the primary explanation. He argues that generations of deeply rooted ‘eliminationist antisemitism’ in German society convinced ordinary policemen that Jewish civilians were mortal racial enemies—leading them to shoot men, women, and children willingly and without remorse.”",
+            "glosses": [
+              "Eliminationist antisemitism: belief that Jews had to be purged from society."
+            ],
+            "annotations": [
+              "Circle the phrase clashing directly with Browning.",
+              "Which view fits Battalion 101’s behaviour more convincingly?"
+            ]
+          }
+        ],
+        "scaffoldType": "decision_point_frame",
+        "scaffoldData": {
+          "boxTitle": "Perpetrator Decision-Point Safeguard (Reserve Police Battalion 101, July 1942)",
+          "boxText": "Historical records confirm no German soldier or policeman was executed for refusing to shoot civilians: at Józefów, Major Trapp allowed objectors to step out and guard the perimeter or trucks instead—yet over 80% chose to shoot."
+        },
+        "disciplinaryLanguage": [
+          "in contrast",
+          "situational conformity",
+          "ideological conviction",
+          "peer pressure",
+          "complicity",
+          "whereas"
+        ],
+        "masteryChecks": [
+          "Contrasted Browning (conformity) with Goldhagen (antisemitism)",
+          "Used exact Battalion 101 / Major Trapp evidence to test both views",
+          "Avoided blaming “Hitler alone” by analysing ordinary perpetrators"
+        ],
+        "quietPausePrompt": "One sobering reflection on why examining perpetrator choice matters when studying the Shoah:"
+      }
     },
     {
       "id": "lesson_5",
@@ -7713,7 +8023,7 @@ export default {
               },
               {
                 "col": "PEEL Paragraph 2: Defending Human Dignity & Choosing How to Resist",
-                "prompt": "Explain why Mordechai Anielewicz and the Jewish Combat Organisation (ŻOB) fought from cellar bunkers with smuggled pistols—not expecting military rescue, but choosing to resist with honour."
+                "prompt": "Analyse why Mordechai Anielewicz and the Jewish Combat Organisation (ŻOB) fought from cellar bunkers with smuggled pistols—not expecting military rescue, but choosing to resist with honour."
               }
             ],
             "sentence_starters": [
@@ -8598,7 +8908,93 @@ export default {
       "hero_image": "/images/upgraded/ks3-modern/shoah_l5_banner_birkenau_gatehouse_tracks.jpg",
       "banner_position": "center 58%",
       "enquiry_question": "How did the \"Final Solution\" operate, and how did Jews resist?",
-      "banner_caption": "Railway Spur Leading into the Main Gatehouse of Auschwitz II-Birkenau: Deportation cattle trains from across German-occupied Europe delivered over one million Jewish men, women, and children to industrial murder here between 1942 and 1944."
+      "banner_caption": "Railway Spur Leading into the Main Gatehouse of Auschwitz II-Birkenau: Deportation cattle trains from across German-occupied Europe delivered over one million Jewish men, women, and children to industrial murder here between 1942 and 1944.",
+      "workbook_recto": {
+        "archetype": "solemn_witness",
+        "live_lab": false,
+        "phaseLabel": "PHASE 4 • INDUSTRIAL EXTERMINATION & ARMED RESISTANCE (1942–1944)",
+        "centrefoldRef": "Six Lives Anchors: Roza Robota (#4, Birkenau) & Heinz Kounio (#2) • pp. 18–19",
+        "kicker": "Precision Typology & Resistance Testimony • Enquiry 5",
+        "title": "The “Final Solution”, Death-Camp Logistics & Jewish Armed Uprisings",
+        "cornellBridge": "Link Wannsee [5.1] and the Operation Reinhard vs. Birkenau camp distinction [5.2–5.3] to the Warsaw Ghetto and camp revolts [5.4–5.5].",
+        "primaryExtracts": [
+          {
+            "kind": "perpetrator",
+            "badge": "Perpetrator Protocol — Read Critically (20 Jan 1942)",
+            "label": "Extract 1",
+            "attribution": "Reinhard Heydrich, Wannsee Conference Protocol (NG-2586, Berlin)",
+            "text": "“In large labour columns, with separation of the sexes, Jews capable of work will be led into these areas constructing roads, in the course of which without doubt a large portion will be eliminated by natural diminution¹. The possible final remnant will have to be treated accordingly... Europe will be combed through from west to east.”",
+            "glosses": [
+              "¹ “Natural diminution” / “treated accordingly”: SS bureaucratic euphemisms for death by exhaustion and gassing."
+            ],
+            "annotations": [
+              "L.2–4: Circle two euphemisms hiding mass murder.",
+              "Why did 15 educated civil servants attend a 90-minute logistics meeting?"
+            ]
+          },
+          {
+            "kind": "victim",
+            "badge": "Smuggled Final Letter • Warsaw Ghetto (23 April 1943)",
+            "label": "Extract 2",
+            "attribution": "Mordechai Anielewicz (aged 23, ŻOB Commander), letter to Yitzhak Zuckerman",
+            "text": "“The Germans ran twice from the ghetto... We have virtually no rifles—only pistols, home-made grenades, and Molotov cocktails. Yet every young man and woman here knows why we stand fast... The dream of my life has risen to become fact. Self-defence in the ghetto will have been a reality. I have been a witness to the magnificent, heroic fighting of Jewish men and women in battle.”",
+            "glosses": [
+              "27-day resistance by ~750 young fighters after 265,000+ Warsaw Jews were deported to Treblinka."
+            ],
+            "annotations": [
+              "L.1–3: Note the weapons gap between ŻOB fighters and SS tanks.",
+              "How do Warsaw and Roza Robota’s Birkenau revolt refute passivity?"
+            ]
+          }
+        ],
+        "euphemismTable": [
+          {
+            "term": "“Eliminated by natural diminution”",
+            "reality": "Deliberate murder through forced labour, starvation, and exposure."
+          },
+          {
+            "term": "“Treated accordingly” / “Final Solution”",
+            "reality": "Immediate industrial gassing at Bełżec, Sobibór, Treblinka, and Birkenau."
+          }
+        ],
+        "scaffoldType": "camp_typology_resistance",
+        "scaffoldData": {
+          "campTypes": [
+            {
+              "name": "Concentration Camps (Dachau, Belsen)",
+              "role": "Forced labour, terror & starvation inside Germany; no industrial gas chambers."
+            },
+            {
+              "name": "Operation Reinhard (Bełżec, Sobibór, Treblinka)",
+              "role": "Zero slave-labour selection; deceptive fake stations; immediate gas murder (~1.7M killed)."
+            },
+            {
+              "name": "Dual-Function (Auschwitz-Birkenau)",
+              "role": "Ramp selection combining slave labour with Zyklon B gas chambers (~1.1M killed at Auschwitz)."
+            }
+          ],
+          "obstacles": [
+            "Deception & secrecy (fake station signs)",
+            "Collective Nazi reprisals against families",
+            "Starvation & almost zero firearms",
+            "Isolation outside ghetto walls"
+          ]
+        },
+        "disciplinaryLanguage": [
+          "deception",
+          "extermination centre",
+          "dual-function",
+          "collective reprisal",
+          "defiance",
+          "armed self-defence"
+        ],
+        "masteryChecks": [
+          "Distinguished Operation Reinhard pure death camps from concentration camps",
+          "Backed both writing prompts with exact camp and Warsaw Uprising facts",
+          "Explained BOTH structural barriers and Jewish determination to resist"
+        ],
+        "quietPausePrompt": "One detail of courage at Warsaw, Treblinka, Sobibór, or Birkenau I want to remember accurately:"
+      }
     },
     {
       "id": "lesson_6",
@@ -9274,7 +9670,7 @@ export default {
           "tariff": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 12 mins)",
           "title": "Primary Source Enquiry • Content, Context & Provenance (2 Paragraphs • 12 mins)",
           "badge": "FORENSIC SOURCE EVALUATION",
-          "question": "Study Sources C and D on the digital portal. How useful are Sources C and D for an enquiry into the responses of ordinary people and authorities to Nazi persecution and deportations? Explain your answer using Sources C and D and your knowledge of the historical context.",
+          "question": "Study Sources C and D. How useful are Sources C and D for an enquiry into the responses of ordinary people and authorities to Nazi persecution and deportations? Explain your answer using Sources C and D and your knowledge of the historical context.",
           "hints": [
             "Source C (Danish Rescuer Eyewitness): Analyse what the testimony reveals about the October 1943 civilian boatlift across the Øresund to neutral Sweden, saving 7,200 Jews.",
             "Source D (Paris Police Circular No. 173-42): Analyse what the administrative circular proves about French police carrying out the Vél' d'Hiv roundup of 13,000 Jews without German SS involvement.",
@@ -9292,15 +9688,15 @@ export default {
               }
             ],
             "sentence_starters": [
-              "Source A is useful because it shows...",
-              "This matches what we know about the time, when...",
-              "Source B is also useful because...",
-              "Taken together, both sources show..."
+              "Source C is useful because it shows...",
+              "This matches what we know about occupied Denmark, when...",
+              "Source D is also useful because...",
+              "Taken together, both sources reveal..."
             ],
             "connective_bank": [
-              "Source A shows...",
-              "From my knowledge...",
+              "Source C shows...",
               "In contrast...",
+              "From my knowledge...",
               "Because of its origin...",
               "Taken together..."
             ],
@@ -10183,7 +10579,80 @@ export default {
       "banner_position": "center 62%",
       "enquiry_question": "Who was responsible, who collaborated, and who tried to save?",
       "banner_caption": "Garden of the Righteous Among the Nations, Yad Vashem (Jerusalem): Commemorating non-Jewish citizens, diplomats, and communities across Europe who risked imprisonment and execution to rescue Jewish lives during the Shoah.",
-      "spine_mode": "thematic"
+      "spine_mode": "thematic",
+      "workbook_recto": {
+        "archetype": "solemn_witness",
+        "live_lab": false,
+        "phaseLabel": "PHASE 4 • COMPLICITY, BYSTANDERS & RESCUE ACROSS EUROPE (1939–1945)",
+        "centrefoldRef": "Six Lives Context: Moral Witness & European Rescue • pp. 18–19",
+        "kicker": "Screen-Free Primary Evidence • Sources C & D (Enquiry 6)",
+        "title": "Perpetrators, Collaborators, Bystanders & Rescuers Across Occupied Europe",
+        "cornellBridge": "Trace Raul Hilberg’s spectrum [6.1–6.4] and compare Source C (Danish rescue) against Source D (Vichy French police order) before writing on page 27.",
+        "primaryExtracts": [
+          {
+            "kind": "victim",
+            "badge": "Source C • Eyewitness & Church Rescue Protest (Oct 1943)",
+            "label": "Source C",
+            "attribution": "Danish Rescue Crossing & Bishop Hans Fuglsang-Damgaard’s Pastoral Protest (3 Oct 1943)",
+            "text": "“Wherever Jews are persecuted as Jews on racial or religious grounds, it is the duty of the Christian Church to protest... Notwithstanding our differing religious beliefs, we shall fight to ensure that our Jewish brothers and sisters retain the same freedom that we ourselves prize more highly than life itself. We recognise a duty of conscience to uphold justice and must obey God rather than men.” (Supported by Danish doctors, police & fishermen ferrying 7,220 of 7,800 Jews to Sweden.)",
+            "glosses": [
+              "Righteous Among the Nations: non-Jews (including Danes, Le Chambon, Sugihara) who risked death to save Jews."
+            ],
+            "annotations": [
+              "L.1–4: Underline the moral duty named by Danish bishops.",
+              "Why did Denmark’s civic boatlift succeed when most of Europe did not?"
+            ]
+          },
+          {
+            "kind": "perpetrator",
+            "badge": "Source D • French Police Order — Read Critically (July 1942)",
+            "label": "Source D",
+            "attribution": "Paris Prefecture of Police, Opération Vent Printanier (Vélodrome d’Hiver Roundup, 16–17 July 1942)",
+            "text": "“In accordance with instructions, 9,000 Parisian municipal police officers executed the arrest of foreign Jews across all 20 arrondissements. Total arrests: 13,152 individuals, including 3,118 men, 5,919 women, and 4,115 children. Families have been temporarily concentrated at the Vélodrome d’Hiver indoor stadium under French police guard awaiting transport to Drancy and transit to the East.”",
+            "glosses": [
+              "Carried out by French municipal police without German SS troops on Paris streets; Reichsbahn & SNCF billed fares."
+            ],
+            "annotations": [
+              "L.1–4: Circle the number of French officers and children arrested.",
+              "Why does Source D prove the Holocaust depended on foreign collaboration?"
+            ]
+          }
+        ],
+        "euphemismTable": [
+          {
+            "term": "“Opération Vent Printanier” (Spring Wind)",
+            "reality": "Mass arrest of 13,152 Jewish civilians (4,115 children) held without food or water in a Paris stadium."
+          },
+          {
+            "term": "“Transit to the East”",
+            "reality": "Deportation via Drancy straight to Auschwitz-Birkenau gas chambers."
+          }
+        ],
+        "scaffoldType": "hilberg_continuum",
+        "scaffoldData": {
+          "poles": [
+            "Ideological Architects (Hitler, Heydrich, SS)",
+            "Bureaucratic & Local Collaborators (Reichsbahn, Vichy Police, Hungary)",
+            "Silent / Benefiting Bystanders (Fear, auctions, indifference — Kershaw)",
+            "Active Rescuers (Denmark, Le Chambon, Sugihara, White Rose)"
+          ],
+          "ushmmCaution": "Historical Guardrail: Rescuers were a very small minority across occupied Europe. Historians honour their moral agency without romanticising society or asking “What would you have done?”"
+        },
+        "disciplinaryLanguage": [
+          "collaboration",
+          "bureaucratic complicity",
+          "moral agency",
+          "indifference",
+          "in contrast",
+          "structural power"
+        ],
+        "masteryChecks": [
+          "Evaluated BOTH Source C (Danish rescue) and Source D (Vél d’Hiv order)",
+          "Explained provenance reliability (police record vs. public church protest)",
+          "Used non-binary European examples beyond Hitler and the SS"
+        ],
+        "quietPausePrompt": "Why historians avoid dividing occupied Europe into simple “heroes” and “monsters”:"
+      }
     },
     {
       "id": "lesson_7",
@@ -11787,7 +12256,77 @@ export default {
       "hero_image": "/images/upgraded/ks3-modern/shoah_l7_banner_nuremberg_courtroom_600.jpg",
       "banner_position": "center 55%",
       "enquiry_question": "What was lost, and what does survivor testimony teach us?",
-      "banner_caption": "Courtroom 600 at the Palace of Justice, Nuremberg: Historic chamber where the 1945–1946 International Military Tribunal established individual criminal accountability under international law."
+      "banner_caption": "Courtroom 600 at the Palace of Justice, Nuremberg: Historic chamber where the 1945–1946 International Military Tribunal established individual criminal accountability under international law.",
+      "workbook_recto": {
+        "archetype": "solemn_witness",
+        "live_lab": false,
+        "phaseLabel": "PHASE 4 • LIBERATION, DISPLACEMENT, JUSTICE & MEMORY (1944–1948)",
+        "centrefoldRef": "Six Lives Anchor: Arek Hersh MBE (#6, Windermere Children, 1945) • pp. 18–19",
+        "kicker": "Liberation Witness & Post-War Reckoning • Enquiry 7",
+        "title": "Liberation Was Not a Simple Ending: Displacement, Justice & Duty of Memory",
+        "cornellBridge": "Weigh immediate Allied liberation [7.1–7.2] against ongoing post-war mortality, DP camps, and Kielce [7.3] alongside Nuremberg, Raphael Lemkin, and Primo Levi [7.4–7.5].",
+        "primaryExtracts": [
+          {
+            "kind": "victim",
+            "badge": "BBC Liberation Dispatch • Bergen-Belsen (15 April 1945)",
+            "label": "Extract 1",
+            "attribution": "Richard Dimbleby (BBC Correspondent entering Bergen-Belsen with British 11th Armoured Division)",
+            "text": "“Here over an acre of ground lay dead and dying people... I must tell the exact truth of what I have seen with my own eyes, without a single word of exaggeration. No one in Britain or in the years to come must ever dare claim that these camps were wartime propaganda.” (Even after British medics arrived, ~14,000 prisoners still died of typhus and starvation.)",
+            "glosses": [
+              "Bergen-Belsen (northern Germany) had no gas chambers; SS death marches drove 60,000 starving inmates west."
+            ],
+            "annotations": [
+              "L.2–4: Why did Dimbleby refuse “a single word of exaggeration”?",
+              "Why was 15 April 1945 not an instant end to physical suffering?"
+            ]
+          },
+          {
+            "kind": "victim",
+            "badge": "DP Envoy Report (1945) & Auschwitz Survivor Testimony (1947/76)",
+            "label": "Extract 2",
+            "attribution": "Earl G. Harrison (Aug 1945) & Primo Levi, If This Is a Man (Turin, 1947 / 1976)",
+            "text": "Harrison: “Many Jewish displaced persons... are living under guard behind barbed-wire fences... amidst crowded, frequently unsanitary and generally grim conditions.” — Primo Levi: “The need to tell our story to ‘the rest’... had taken on for us... the character of an immediate and violent impulse... It happened, therefore it can happen again: this is the core of what we have to say.”",
+            "glosses": [
+              "250,000+ survivors lived in DP camps until 1948–50; 42 murdered in Kielce (July 1946); Nuremberg Art. 8 rejected “superior orders”; Lemkin coined “genocide” (1944)."
+            ],
+            "annotations": [
+              "L.1–3: Why did 250,000 survivors remain behind wire after liberation?",
+              "What is the core warning in Primo Levi’s final sentence?"
+            ]
+          }
+        ],
+        "scaffoldType": "aftermath_three_strand",
+        "scaffoldData": {
+          "strands": [
+            {
+              "title": "1. Immediate Human Crisis (1945–48)",
+              "detail": "~14,000 post-liberation Belsen deaths; destroyed families; 250,000 in DP camps; Kielce pogrom (1946); SS Exodus (1947)."
+            },
+            {
+              "title": "2. Legal & Moral Reckoning",
+              "detail": "Nuremberg IMT Art. 8 (superior orders no defence); Raphael Lemkin coins “genocide” (1944) → 1948 UN Convention."
+            },
+            {
+              "title": "3. Rebuilding & Duty of Memory",
+              "detail": "300 Windermere Children heal in Lake District; survivors testify (Dimbleby, Anita Lasker-Wallfisch, Primo Levi)."
+            }
+          ]
+        },
+        "disciplinaryLanguage": [
+          "halted",
+          "persisted",
+          "bereavement",
+          "statelessness",
+          "accountability",
+          "enduring"
+        ],
+        "masteryChecks": [
+          "Balanced immediate Allied liberation against post-1945 suffering",
+          "Cited concrete evidence (Belsen typhus, DP camps, Kielce 1946, SS Exodus)",
+          "Reached a clear, solemn verdict avoiding simplistic “happy endings”"
+        ],
+        "quietPausePrompt": "Reflecting on all seven enquiries, what does Primo Levi’s warning mean for how history should be remembered?"
+      }
     }
   ],
   "keyStage": "KS3",

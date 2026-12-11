@@ -1214,9 +1214,9 @@ export const SCHEMES_OF_WORK_DATA = {
     "unitId": "post_war_britain",
     "yearGroup": "Key Stage 3",
     "keyStage": "KS3",
-    "title": "Rights, Protest & Modern Britain (1900–1991)",
-    "subtitle": "Women’s Suffrage, The Welfare State & NHS, The Windrush Generation, The 1963 Bristol Bus Boycott & Cold War Culture",
-    "overarchingEnquiry": "How did campaigning, total war, migration, and nuclear anxiety transform rights and daily life in twentieth-century Britain?",
+    "title": "Rights, Protest & Modern Britain (1897–1995)",
+    "subtitle": "Women’s Suffrage, The Welfare State & NHS, Windrush, The Bristol Bus Boycott, Nuclear Protest & 1967–1995 Equality Struggles",
+    "overarchingEnquiry": "How did campaigning, total war, migration, nuclear anxiety, and grassroots solidarity transform rights and daily life in modern Britain?",
     "textbookPdf": "/pdfs/post_war_britain_textbook.pdf",
     "workbookPdf": "/pdfs/post_war_britain_pupil_workbook.pdf",
     "enquiries": [
@@ -1303,6 +1303,23 @@ export const SCHEMES_OF_WORK_DATA = {
           "Protect and Survive",
           "Greenham Common",
           "Nuclear Deterrence"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "Equal Pay, LGBTQ+, Unions & Disability (1967–1995)",
+        "enquiryQuestion": "How did grassroots protest win equal pay, LGBTQ+, union, and disability rights (1967–1995)?",
+        "disciplinaryFocus": "Causal Significance & Grassroots Solidarity",
+        "sources": "Ford Dagenham Assembly Plant (1973); Sexual Offences Act 1967; Jayaben Desai Grunwick Speech (1976); Coal Not Dole Solidarity Rally (1984); Disability Discrimination Act 1995",
+        "keyFigure": "Barbara Castle MP, Jayaben Desai & Mark Ashton",
+        "figureRole": "Employment Secretary, Grunwick Strike Leader & LGSM Co-Founder",
+        "vocabulary": [
+          "Equal Pay Act 1970",
+          "Decriminalisation (1967)",
+          "Section 28",
+          "Flying Picket",
+          "LGSM Solidarity",
+          "Social Model of Disability"
         ]
       }
     ]

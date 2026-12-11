@@ -344,6 +344,7 @@ function renderKs3CornellSpread({
   rectoRows = 28,
   unitLabel = 'KS3 HISTORY &bull; OPEN CORNELL NOTES',
   nextSpreadLabel = 'Thinking Lab &amp; Judgement',
+  rectoFooterQuip = null,
   renderFooterStrip,
 }) {
   const versoPage = startPage;
@@ -498,7 +499,7 @@ function renderKs3CornellSpread({
           </div>
         </div>
       </div>
-      ${footerFn(rectoPage, `Enquiry ${lessonNum} Open Cornell Notes (Page 2 of 2) • Turn over to Page ${rectoPage + 1} for your Thinking Lab.`, totalPages)}
+      ${footerFn(rectoPage, rectoFooterQuip || `Enquiry ${lessonNum} Open Cornell Notes (Page 2 of 2) • Turn over to Page ${rectoPage + 1} for your Thinking Lab.`, totalPages)}
     </div>
   </div>`;
 

@@ -1661,44 +1661,58 @@
   },
   "post_war_britain": {
     "lesson_1": {
-      "page": 2,
-      "endPage": 3,
-      "spread": "pp. 2–3",
+      "page": 4,
+      "endPage": 7,
+      "spread": "pp. 4–7",
       "booklet": "Pupil Workbook",
       "unitId": "post_war_britain",
-      "lessonIndex": 0
+      "lessonIndex": 0,
+      "lessonPdf": "/pdfs/post_war_britain/post_war_britain_lesson_01_workbook.pdf"
     },
     "lesson_2": {
-      "page": 4,
-      "endPage": 5,
-      "spread": "pp. 4–5",
+      "page": 8,
+      "endPage": 11,
+      "spread": "pp. 8–11",
       "booklet": "Pupil Workbook",
       "unitId": "post_war_britain",
-      "lessonIndex": 1
+      "lessonIndex": 1,
+      "lessonPdf": "/pdfs/post_war_britain/post_war_britain_lesson_02_workbook.pdf"
     },
     "lesson_3": {
-      "page": 6,
-      "endPage": 7,
-      "spread": "pp. 6–7",
+      "page": 12,
+      "endPage": 15,
+      "spread": "pp. 12–15",
       "booklet": "Pupil Workbook",
       "unitId": "post_war_britain",
-      "lessonIndex": 2
+      "lessonIndex": 2,
+      "lessonPdf": "/pdfs/post_war_britain/post_war_britain_lesson_03_workbook.pdf"
     },
     "lesson_4": {
-      "page": 10,
-      "endPage": 11,
-      "spread": "pp. 10–11",
+      "page": 18,
+      "endPage": 21,
+      "spread": "pp. 18–21",
       "booklet": "Pupil Workbook",
       "unitId": "post_war_britain",
-      "lessonIndex": 3
+      "lessonIndex": 3,
+      "lessonPdf": "/pdfs/post_war_britain/post_war_britain_lesson_04_workbook.pdf"
     },
     "lesson_5": {
-      "page": 12,
-      "endPage": 13,
-      "spread": "pp. 12–13",
+      "page": 22,
+      "endPage": 25,
+      "spread": "pp. 22–25",
       "booklet": "Pupil Workbook",
       "unitId": "post_war_britain",
-      "lessonIndex": 4
+      "lessonIndex": 4,
+      "lessonPdf": "/pdfs/post_war_britain/post_war_britain_lesson_05_workbook.pdf"
+    },
+    "lesson_6": {
+      "page": 26,
+      "endPage": 29,
+      "spread": "pp. 26–29",
+      "booklet": "Pupil Workbook",
+      "unitId": "post_war_britain",
+      "lessonIndex": 5,
+      "lessonPdf": "/pdfs/post_war_britain/post_war_britain_lesson_06_workbook.pdf"
     }
   },
   "second_british_empire": {

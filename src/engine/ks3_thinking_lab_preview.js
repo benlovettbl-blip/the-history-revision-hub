@@ -523,6 +523,114 @@ function renderMythRealityPreview(r) {
   `;
 }
 
+function renderSolemnWitnessPreview(r) {
+  const extracts = Array.isArray(r.primaryExtracts) ? r.primaryExtracts : [];
+  const euphs = Array.isArray(r.euphemismTable) ? r.euphemismTable : [];
+  const sd = r.scaffoldData || {};
+
+  const extractsHtml = extracts
+    .map((ex) => {
+      const isPerp = ex.kind === 'perpetrator';
+      const isInterp = ex.kind === 'interpretation';
+      const boxStyle = isPerp
+        ? 'border: 1.5px dashed #334155; border-radius: 7px; padding: 10px 12px; background: #ffffff; margin-bottom: 10px;'
+        : isInterp
+          ? 'border: 1.2px solid #cbd5e1; border-radius: 7px; padding: 10px 12px; background: #f8fafc; margin-bottom: 10px;'
+          : 'border: 1.2px solid #cbd5e1; border-left: 4px solid #0f284e; border-radius: 7px; padding: 10px 12px; background: #f8fafc; margin-bottom: 10px;';
+      const badgeBg = isPerp ? '#1e293b' : isInterp ? '#475569' : '#0f284e';
+      const glosses = Array.isArray(ex.glosses) ? ex.glosses : [];
+      const anns = Array.isArray(ex.annotations) ? ex.annotations : [];
+      return `
+        <div style="${boxStyle}">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 5px;">
+            <span style="background: ${badgeBg}; color: #ffffff; font-size: 0.69rem; font-weight: 800; padding: 2px 8px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.03em;">
+              ${esc(ex.badge || ex.label || 'Primary Testimony')}
+            </span>
+            <span style="font-size: 0.74rem; font-weight: 700; color: #334155;">${esc(ex.attribution || '')}</span>
+          </div>
+          <blockquote style="margin: 0; font-family: 'Georgia', serif; font-size: 0.92rem; line-height: 1.55; color: #0f172a; background: #ffffff; padding: 9px 12px; border-radius: 5px; border: 1px solid #e2e8f0;">
+            ${esc(ex.text || '')}
+          </blockquote>
+          ${glosses.length ? `<div style="margin-top: 5px; font-size: 0.75rem; color: #475569;">${glosses.map((g) => `<div>${esc(g)}</div>`).join('')}</div>` : ''}
+          ${anns.length ? `<div style="margin-top: 6px; padding-top: 5px; border-top: 1px dashed #cbd5e1; font-size: 0.77rem; color: #0f284e; font-weight: 600;">${anns.map((a, idx) => `<div>${idx + 1}. ${esc(a)}</div>`).join('')}</div>` : ''}
+        </div>
+      `;
+    })
+    .join('');
+
+  const euphHtml = euphs.length
+    ? `
+      <div style="border: 1.2px solid #cbd5e1; border-radius: 7px; overflow: hidden; margin-bottom: 10px;">
+        <div style="background: #0f284e; color: #ffffff; padding: 5px 10px; font-size: 0.72rem; font-weight: 800; text-transform: uppercase;">
+          Decoding Perpetrator Language (Euphemism vs. Historical Reality)
+        </div>
+        ${euphs
+          .map(
+            (row, idx) => `
+          <div class="ks3-tlab-2col" style="padding: 7px 10px; border-top: ${idx > 0 ? '1px solid #e2e8f0' : 'none'}; background: #ffffff; font-size: 0.79rem;">
+            <div><strong>Document Writes:</strong> ${esc(row.term)}</div>
+            <div><strong>Historical Reality:</strong> ${esc(row.reality)}</div>
+          </div>`,
+          )
+          .join('')}
+      </div>`
+    : '';
+
+  let scaffoldHtml = '';
+  if (r.scaffoldType === 'diversity_ideology_grid') {
+    const comms = sd.communities || [];
+    const ic = sd.ideologyContrast || {};
+    scaffoldHtml = `
+      <div class="ks3-tlab-3col" style="margin-bottom: 8px;">
+        ${comms.map((c) => `<div class="ks3-tlab-factor-card"><div style="font-size: 0.8rem; font-weight: 800; color: #0f284e;">${esc(c.region)}</div><div style="font-size: 0.76rem; color: #334155; margin-top: 3px;">${esc(c.detail)}</div></div>`).join('')}
+      </div>
+      <div class="ks3-tlab-2col">
+        <div class="ks3-tlab-factor-card"><div style="font-size: 0.8rem; font-weight: 800; color: #0f284e;">${esc(ic.leftTitle || '')}</div><div style="font-size: 0.76rem; color: #334155; margin-top: 2px;">${esc(ic.leftText || '')}</div></div>
+        <div class="ks3-tlab-factor-card"><div style="font-size: 0.8rem; font-weight: 800; color: #0f284e;">${esc(ic.rightTitle || '')}</div><div style="font-size: 0.76rem; color: #334155; margin-top: 2px;">${esc(ic.rightText || '')}</div></div>
+      </div>`;
+  } else if (r.scaffoldType === 'escalation_ledger') {
+    scaffoldHtml = `
+      ${sd.checkpointBanner ? `<div style="border: 1.2px solid #0f284e; background: #f1f5f9; border-radius: 6px; padding: 7px 10px; font-size: 0.78rem; font-weight: 700; color: #0f284e; margin-bottom: 8px;">${esc(sd.checkpointBanner)}</div>` : ''}
+      <div class="ks3-tlab-3col">
+        ${(sd.rows || []).map((rw) => `<div class="ks3-tlab-factor-card"><div style="font-size: 0.8rem; font-weight: 800; color: #0f284e;">${esc(rw.period)}</div><div style="font-size: 0.76rem; color: #334155; margin-top: 2px;">${esc(rw.impact)}</div></div>`).join('')}
+      </div>`;
+  } else if (r.scaffoldType === 'amidah_matrix') {
+    scaffoldHtml = `
+      <div class="ks3-tlab-2col">
+        <div class="ks3-tlab-factor-card"><div style="font-size: 0.8rem; font-weight: 800; color: #0f284e; margin-bottom: 4px;">${esc(sd.leftTitle || '')}</div><ul style="margin: 0; padding-left: 16px; font-size: 0.77rem; color: #334155;">${(sd.leftPoints || []).map((p) => `<li>${esc(p)}</li>`).join('')}</ul></div>
+        <div class="ks3-tlab-factor-card"><div style="font-size: 0.8rem; font-weight: 800; color: #0f284e; margin-bottom: 4px;">${esc(sd.rightTitle || '')}</div><ul style="margin: 0; padding-left: 16px; font-size: 0.77rem; color: #334155;">${(sd.rightPoints || []).map((p) => `<li>${esc(p)}</li>`).join('')}</ul></div>
+      </div>`;
+  } else if (r.scaffoldType === 'decision_point_frame') {
+    scaffoldHtml = `<div class="ks3-tlab-factor-card"><div style="font-size: 0.8rem; font-weight: 800; color: #0f284e;">${esc(sd.boxTitle || '')}</div><div style="font-size: 0.77rem; color: #334155; margin-top: 3px;">${esc(sd.boxText || '')}</div></div>`;
+  } else if (r.scaffoldType === 'camp_typology_resistance') {
+    scaffoldHtml = `
+      <div class="ks3-tlab-3col" style="margin-bottom: 8px;">
+        ${(sd.campTypes || []).map((ct) => `<div class="ks3-tlab-factor-card"><div style="font-size: 0.8rem; font-weight: 800; color: #0f284e;">${esc(ct.name)}</div><div style="font-size: 0.76rem; color: #334155; margin-top: 2px;">${esc(ct.role)}</div></div>`).join('')}
+      </div>
+      <div class="ks3-tlab-factor-card"><div style="font-size: 0.78rem; font-weight: 800; color: #0f284e; margin-bottom: 3px;">Structural Obstacles Faced by Jewish Resisters:</div><div style="font-size: 0.76rem; color: #334155;">${(sd.obstacles || []).map((o) => `&bull; ${esc(o)}`).join(' &nbsp; ')}</div></div>`;
+  } else if (r.scaffoldType === 'hilberg_continuum') {
+    scaffoldHtml = `
+      <div class="ks3-tlab-2col" style="margin-bottom: 6px;">
+        ${(sd.poles || []).map((p, i) => `<div class="ks3-tlab-factor-card"><div style="font-size: 0.78rem; font-weight: 800; color: #0f284e;">${i + 1}. ${esc(p)}</div></div>`).join('')}
+      </div>
+      ${sd.ushmmCaution ? `<div style="font-size: 0.75rem; color: #334155; background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 6px; padding: 6px 9px;">${esc(sd.ushmmCaution)}</div>` : ''}`;
+  } else if (r.scaffoldType === 'aftermath_three_strand') {
+    scaffoldHtml = `
+      <div class="ks3-tlab-3col">
+        ${(sd.strands || []).map((st) => `<div class="ks3-tlab-factor-card"><div style="font-size: 0.8rem; font-weight: 800; color: #0f284e;">${esc(st.title)}</div><div style="font-size: 0.76rem; color: #334155; margin-top: 2px;">${esc(st.detail)}</div></div>`).join('')}
+      </div>`;
+  }
+
+  return `
+    <div>
+      ${r.phaseLabel ? `<div style="font-size: 0.72rem; font-weight: 800; color: #0f284e; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 8px;">${esc(r.phaseLabel)}${r.centrefoldRef ? ` &nbsp;&bull;&nbsp; ${esc(r.centrefoldRef)}` : ''}</div>` : ''}
+      ${extractsHtml}
+      ${euphHtml}
+      ${scaffoldHtml}
+    </div>
+  `;
+}
+
 function renderGenericThinkingLabFallback(r) {
   const svgUrl = r.svg_url || r.map_svg_url || r.graphic_url || '';
   const items = Array.isArray(r.items)
@@ -589,11 +697,15 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
     case 'myth_reality_capstone':
       bodyHtml = renderMythRealityPreview(r);
       break;
+    case 'solemn_witness':
+      bodyHtml = renderSolemnWitnessPreview(r);
+      break;
     default:
       bodyHtml = renderGenericThinkingLabFallback(r);
       break;
   }
 
+  const isSolemn = r.archetype === 'solemn_witness';
   const showLiveLabCta = hasLiveThinkingLab(lesson);
   const hasPdfLinks = Boolean(anchor.lessonPdf || anchor.unitPdf);
   const spreadArg = esc(anchor.taskSpread);
@@ -601,17 +713,17 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
 
   return `
     ${emitKs3ThinkingLabStylesOnce()}
-    <div class="ks3-tlab-card" data-archetype="${esc(r.archetype || 'custom')}">
-      <div class="ks3-tlab-header">
+    <div class="ks3-tlab-card" data-archetype="${esc(r.archetype || 'custom')}"${isSolemn ? ' style="border-top-color: #0f284e;"' : ''}>
+      <div class="ks3-tlab-header"${isSolemn ? ' style="background: #f8fafc; border-bottom-color: #cbd5e1;"' : ''}>
         <div style="flex: 1; min-width: 240px;">
           <div class="ks3-tlab-badges">
-            <span class="ks3-tlab-kicker">${esc(r.kicker || 'Thinking Lab')}</span>
-            <span class="ks3-tlab-page-pill">Workbook p. ${anchor.taskPage}</span>
+            <span class="ks3-tlab-kicker"${isSolemn ? ' style="background: #0f284e;"' : ''}>${esc(r.kicker || 'Thinking Lab')}</span>
+            <span class="ks3-tlab-page-pill"${isSolemn ? ' style="color: #0f284e; border-color: #94a3b8;"' : ''}>Workbook p. ${anchor.taskPage}</span>
           </div>
           <h4 class="ks3-tlab-title">${esc(r.title || 'Workbook Deep Thinking Task')}</h4>
           ${
             r.cornellBridge
-              ? `<div class="ks3-tlab-bridge"><i class="fa-solid fa-arrow-right" style="color: #9a3412; margin-right: 5px;"></i><strong>Bridge From Cornell Notes (${esc(anchor.notesPages)}):</strong> ${esc(r.cornellBridge)}</div>`
+              ? `<div class="ks3-tlab-bridge"><i class="fa-solid fa-arrow-right" style="color: ${isSolemn ? '#0f284e' : '#9a3412'}; margin-right: 5px;"></i><strong>Bridge From Cornell Notes (${esc(anchor.notesPages)}):</strong> ${esc(r.cornellBridge)}</div>`
               : ''
           }
         </div>

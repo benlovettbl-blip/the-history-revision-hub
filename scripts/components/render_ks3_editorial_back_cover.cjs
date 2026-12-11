@@ -592,6 +592,28 @@ function getKs3EditorialBackCoverCss() {
       white-space: nowrap;
       flex-shrink: 0;
     }
+    /* Solemn Optional Advisory & Pastoral Support Banners (>= 7.5pt floor) */
+    .kbc-solemn-banner {
+      border: 1.1px solid #0f284e;
+      border-left: 3.2px solid #0f284e;
+      border-radius: 3.5px;
+      background: #f8fafc;
+      padding: 1.2mm 2.4mm;
+      margin-bottom: 1.4mm;
+      font-size: 7.55pt;
+      line-height: 1.2;
+      color: #0f172a;
+    }
+    .kbc-pastoral-bar {
+      border: 1px solid #94a3b8;
+      border-radius: 3.5px;
+      background: #ffffff;
+      padding: 1.1mm 2.4mm;
+      margin-top: 1.2mm;
+      font-size: 7.55pt;
+      line-height: 1.18;
+      color: #1e293b;
+    }
   `;
 }
 
@@ -682,6 +704,15 @@ function renderKs3EditorialBackCover({
   anchorDates = [],
   gradingMode = process.env.KS3_GRADING || '5-band',
   footerRight = 'Lesson quizzes & audio live on the QR codes inside each enquiry • historyrevisionhub.co.uk',
+  kickerOverride = null,
+  sectionTitle = 'ENQUIRY PROGRESS &amp; HOME READ-ALOUD PASSPORT',
+  sectionHint = 'Scan Story QR at home (no login) &bull; Tick working band on right',
+  storyPrefix = 'Story:',
+  qrLabel = 'STORY',
+  solemnAdvisoryBanner = null,
+  pastoralFooterNote = null,
+  wwwLines: wwwLinesOverride = null,
+  greenPenLines: greenPenLinesOverride = null,
 }) {
   const unitData = loadUnitDataSync(unitId);
   const canonicalLessons = unitData && Array.isArray(unitData.lessons) ? unitData.lessons : [];
@@ -690,8 +721,13 @@ function renderKs3EditorialBackCover({
   const activeMode = GRADING_PRESETS[gradingMode] ? gradingMode : '5-band';
   const preset = GRADING_PRESETS[activeMode];
   const isDense = enquiries.length >= 6;
-  const wwwLines = 2;
-  const greenPenLines = enquiries.length >= 7 ? 2 : 3;
+  const wwwLines = typeof wwwLinesOverride === 'number' ? wwwLinesOverride : 2;
+  const greenPenLines =
+    typeof greenPenLinesOverride === 'number'
+      ? greenPenLinesOverride
+      : enquiries.length >= 7
+        ? 2
+        : 3;
 
   const renderTickColumn = (codes) => `
     <div class="kbc-ticks" data-ks3-band-group>
@@ -732,7 +768,7 @@ function renderKs3EditorialBackCover({
             </div>
             <div class="kbc-enq-q">${esc(resolvedEnquiry)}</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>${esc(resolvedStory)}</em></span>
+              <span class="kbc-story-tag">&#9744; ${esc(storyPrefix)} <em>${esc(resolvedStory)}</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
@@ -742,7 +778,7 @@ function renderKs3EditorialBackCover({
 
           <div class="kbc-qr-col">
             <div class="kbc-qr-box">${generateNavyQrSvg(storyUrl)}</div>
-            <div class="kbc-qr-lbl" data-qr-caption>STORY</div>
+            <div class="kbc-qr-lbl" data-qr-caption>${esc(qrLabel)}</div>
           </div>
 
           <div class="kbc-band-col" data-ks3-scale="${esc(activeMode)}">
@@ -789,7 +825,7 @@ function renderKs3EditorialBackCover({
       <div>
         <div class="kbc-masthead">
           <div>
-            <div class="kbc-kicker">${esc(yearLabel)} &bull; ENQUIRY PROGRESS, HOME READ-ALOUD &amp; FEEDBACK</div>
+            <div class="kbc-kicker">${kickerOverride ? kickerOverride : `${esc(yearLabel)} &bull; ENQUIRY PROGRESS, HOME READ-ALOUD &amp; FEEDBACK`}</div>
             <h1 class="kbc-unit-title">${esc(unitTitle)}</h1>
           </div>
           <div class="kbc-dept-block" data-department-name="The History Department">
@@ -816,9 +852,10 @@ function renderKs3EditorialBackCover({
       <!-- 3. Single-Source-of-Truth Enquiry Progress + Story QR + Aligned Band Column -->
       <div>
         <div class="kbc-sec-head">
-          <div class="kbc-sec-title">ENQUIRY PROGRESS &amp; HOME READ-ALOUD PASSPORT</div>
-          <div class="kbc-sec-hint">Scan Story QR at home (no login) &bull; Tick working band on right</div>
+          <div class="kbc-sec-title">${sectionTitle}</div>
+          <div class="kbc-sec-hint">${sectionHint}</div>
         </div>
+        ${solemnAdvisoryBanner ? `<div class="kbc-solemn-banner">${solemnAdvisoryBanner}</div>` : ''}
         <div class="kbc-stack">
           ${enquiryCardsHtml}
         </div>
@@ -876,6 +913,7 @@ function renderKs3EditorialBackCover({
           ${datesHtml}
         </div>
       </div>
+      ${pastoralFooterNote ? `<div class="kbc-pastoral-bar">${pastoralFooterNote}</div>` : ''}
       </div>
 
       <!-- 6. Footer Strip -->

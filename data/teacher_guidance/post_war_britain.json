@@ -115,6 +115,28 @@
       "send_adaptation": "Locate Aldermaston, York Cold War Bunker, and RAF Greenham Common on the Block 2 Reference Map, then use the Block 4 spectrum slider to organise 'Genuine Deterrence & Calm' vs 'Political Reassurance & CND Protest' before writing the Recto balanced judgement essay.",
       "stretch_challenge": "Compare the tactics of the WSPU Suffragettes in Lesson 1 and the Bristol Bus Boycott in Lesson 4 with CND's 1958 Aldermaston Marches and the 1982 Greenham Common 'Embrace the Base': why did post-war civil rights campaigners win rapid parliamentary laws while unilateral nuclear disarmament was never adopted by government?",
       "safeguarding_impartiality": null
+    },
+    "lesson_6": {
+      "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Equal Pay Act 1970 (Ford Dagenham & Barbara Castle), LGBTQ+ rights (1967 Act, Pride 1972, Section 28, LGSM), Grunwick (1976–78), Miners’ Strike (1984–85), and Disability Discrimination Act 1995 — Unit Capstone Essay.",
+      "hinge_question": "Did Britain’s 1967–1995 equality laws emerge primarily from grassroots disruption (Dagenham, Grunwick, LGSM, DAN) or from parliamentary reformers like Barbara Castle?",
+      "hinge_guidance": "Guide pupils to examine interaction rather than an either/or choice: ordinary strikes and direct action forced issues onto the front pages (Dagenham halting car seats, Grunwick challenging union indifference, DAN padlocking wheelchairs to London buses), while Cabinet allies like Barbara Castle and parliamentary majorities translated pressure into durable statutory acts.",
+      "misconceptions": [
+        {
+          "misconception": "Pupils assume the Sexual Offences Act 1967 gave immediate full equality across the United Kingdom.",
+          "correction": "Source B proves the 1967 Act only decriminalised private acts for men aged 21+ with strict two-person rules in England and Wales—excluding Scotland until 1980 and Northern Ireland until 1982, while Section 28 arrived later in 1988."
+        },
+        {
+          "misconception": "Pupils treat the 1984–85 Miners’ Strike purely as a failure without exploring its lasting cross-community solidarity.",
+          "correction": "Although Margaret Thatcher’s coal stocks and union laws forced miners back to work in 1985, Mark Ashton’s Lesbians and Gays Support the Miners (LGSM) forged historic mutual backing culminating in Welsh pit banners leading London Pride in 1985."
+        },
+        {
+          "misconception": "Pupils view disability rights purely as medical improvements or charitable kindness rather than civil rights.",
+          "correction": "DAN activists championed the social model of disability—arguing physical barriers disabled people—forcing Parliament to pass the Disability Discrimination Act 1995 through “Rights not charity” direct action."
+        }
+      ],
+      "send_adaptation": "Pre-teach the four movements visually using the post-stage-5 4-card Matrix and encourage pupils to match Myth 1–4 on Thinking Lab p. 28 before structuring Agree, Disagree, and Verdict on p. 29.",
+      "stretch_challenge": "Compare 1963 Bristol Bus Boycott tactics with DAN’s 1993 bus blockades and the 1968 Dagenham strike: why does targeting daily transport or assembly-line choke points maximise grassroots leverage?",
+      "safeguarding_impartiality": "Respectful Framing of Marginalised Voices & Industrial Conflict: Frame debates on the 1984–85 Miners’ Strike and Section 28 using primary archival sources and legal contexts while treating homophobic, racist, and ableist barriers strictly as historical objects of enquiry."
     }
   }
 }

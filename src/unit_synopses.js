@@ -772,7 +772,7 @@ export const UNIT_HOME_HOOKS = {
   cold_war:
     'Track the forty-five-year ideological standoff between the USA and USSR, from the Berlin Airlift and proxy wars to the Cuban Missile Crisis. Discover how deterrence, the Berlin Wall, and Gorbachev’s reforms ended the Cold War.',
   post_war_britain:
-    'Explore how post-war Britain built the NHS, welcomed the Empire Windrush generation, and dismantled its global empire. Trace 1960s youth culture, Thatcher’s economic shake-up, and grassroots struggles for civil rights and equality.',
+    'Trace a century of democratic transformation from the Suffragettes and the 1948 NHS to Windrush, the Bristol Bus Boycott, and CND nuclear protests. Investigate how grassroots strikes and direct action—at Ford Dagenham, London Pride, Grunwick, the Miners’ Strike, and DAN—drove equal pay, LGBTQ+, and disability rights.',
 
   // === GCSE (EDEXCEL, AQA, OCR) ===
   crime_punishment:

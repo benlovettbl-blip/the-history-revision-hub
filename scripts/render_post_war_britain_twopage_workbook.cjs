@@ -1,37 +1,93 @@
 /**
- * History Revision Hub — Master Two-Page Spread Pupil Workbook Engine
+ * scripts/render_post_war_britain_twopage_workbook.cjs
  *
- * Target: units/post_war_britain (KS3 Year 9: Rights, Protest, and Post-War Britain: 1900–Present)
- * Output: public/units/post_war_britain/pupil_workbook.html
- * PDF:    public/pdfs/post_war_britain_pupil_workbook.pdf (and aliases)
+ * GOLD-STANDARD 32-PAGE (8 A3 SHEETS) KS3 PUPIL WORKBOOK COMPILER (WBK-11)
+ * Unit: Year 9 — Rights, Protest & Post-War Britain (1897–1995)
  *
- * Gold Standard Publisher Architecture:
- * - Exact 16-Page A4 Pupil Workbook Standard (4 A3 Folded Spreads)
- * - Strict School Anonymity: 0 prohibited school identifiers; 100% institutional neutrality
- * - Page 1:  Master Front Cover with 80mm authentic primary plate, pupil record card, syllabus overview, 5 Enquiries
- * - Pages 2–7: Enquiries 1–3 (2-Page Spreads: 5-Stage Causal Narrative Left with [Act.Para] anchors, Disciplinary Writing Right)
- * - Pages 8–9: Centrefold Living Timeline (8 Milestones across 2 pages with open sketchpads, matching Crown standard)
- * - Pages 10–13: Enquiries 4–5 (2-Page Spreads: 5-Stage Causal Narrative Left with [Act.Para] anchors, Disciplinary Writing Right)
- * - Pages 14–15: Dedicated Scholar Notes & Essay Planning Spreads (blank ruled lines with red margin for teacher use)
- * - Page 16: Outside Back Cover (Pupil details, KS3 pathways, 7-row marking grid, 5 QR retrieval cards)
+ * 32-Page Saddle-Stitch Architecture (Zero Blank Pages):
+ *  - Page 1 (Front Cover): Full-colour Dual-Perspective Archival Diptych pairing
+ *    Aneurin Bevan Launching the Free NHS (5 July 1948, Archive PD) with the
+ *    Women's Coronation Suffrage Procession (17 June 1911, LSE PD) + Lora overview blurb +
+ *    6-Enquiry Directory + Auto-Fit Cover Typography + White-Label Department Target.
+ *  - Pages 2–3: Pure #000000 Center-Spine Mind-Map Synthesis Canvas (1897–1995).
+ *  - Pages 4–15 (Enquiries 1–3 × 4 Pages each) & Pages 18–29 (Enquiries 4–6 × 4 Pages each):
+ *      * Verso (P) + Recto (P+1): Shared All-5-at-Top Open Cornell Spread
+ *        (`render_ks3_cornell_spread.cjs` — pure #000000 monochrome, 35mm Cue | Borderless 8.5mm Lines;
+ *        Stage 1 Worked Shorthand on Enquiry 1 Page 4 Lines 1–3 ONLY) + Tier-3 Vocab Tick Strip.
+ *      * Verso (P+2): Lean Year 9 Deep Thinking Lab driven 1-to-1 from `data/post_war_britain.json` `workbook_recto`.
+ *      * Recto (P+3): Extended Writing Scaffold (.recto-task-stem + grounded word_bank
+ *        + Content-Neutral Connectives + 8.5mm borderless PEEL lines).
+ *  - Pages 16–17 (SHEET 8 PHYSICAL STAPLED CENTREFOLD):
+ *      * Contrasting Historical Visuals & Guided Audio-Guide Gallery (1951 vs 1963):
+ *        Abram Games Festival of Britain Official Guide Cover (1951, PD) vs
+ *        Bristol University Student Solidarity March Against the Colour Bar (May 1963, PD)
+ *        with Circle-3-Clues callouts, Audio Tour QR deep-links (?tour=...), and Look -> Listen -> Compare.
+ *  - Pages 30–31: Pure #000000 British Exercise-Book Synthesis & Revision Notes (26mm Margin).
+ *  - Page 32: Shared v3 KS3 Editorial Outside Back Cover (`render_ks3_editorial_back_cover.cjs` —
+ *    6 Home Read-Aloud Story Passport QRs + Target->Working Band Plumb Line +
+ *    Single Unit Checkpoint DIRT + Six Defining Anchor Dates + ?school/?logo/?grading/?atl Customizer).
  */
 
 const fs = require('fs');
 const path = require('path');
-const QRCode = require('qrcode');
 const puppeteer = require('puppeteer');
-const { renderVersoLessonQr } = require('./components/render_verso_lesson_qr.cjs');
+const { loadCanonicalUnitLessons, applyCanonicalStageOverrides } = require('./components/canonical_stage_loader.cjs');
+const { generateQrSvg, getCoverAutoFitScript } = require('./components/render_standard_cover.cjs');
+const { renderKs3CentrefoldSpine, assertPdfPageCount } = require('./components/render_ks3_centrefold_spine.cjs');
+const { getKs3CornellSpreadCss, renderKs3CornellSpread } = require('./components/render_ks3_cornell_spread.cjs');
 const {
-  renderKs3CentrefoldSpine,
-  assertPdfPageCount,
-} = require('./components/render_ks3_centrefold_spine.cjs');
-const { renderKs2Ks3BackCover } = require('./components/render_ks2_ks3_back_cover.cjs');
+  getKs3EditorialBackCoverCss,
+  getKs3BackCoverCustomizerScript,
+  renderKs3EditorialBackCover,
+} = require('./components/render_ks3_editorial_back_cover.cjs');
+const { sliceWorkbookLessons } = require('./lib/slice_workbook_lessons.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
+const UNIT_ID = 'post_war_britain';
+const TOTAL_PAGES = 32;
+const HUB_BASE = 'https://historyrevisionhub.co.uk';
+
+function getLessonBasePage(idx) {
+  // Enquiries 1–3 sit on pp. 4–15; Sheet 8 Centrefold sits on pp. 16–17; Enquiries 4–6 sit on pp. 18–29
+  return idx < 3 ? 4 + idx * 4 : 6 + idx * 4;
+}
+
+// Content-neutral analytical connectives (zero factual giveaways in print)
+const NEUTRAL_CONNECTIVES = {
+  causal_pie:
+    'The factor deserving my largest slice is... because... • This interacted with... meaning that... • Overall, the deepest driver of reform was...',
+  weighing_pyramid:
+    'Standing at Tier 1 (#1) of my pyramid is... because... • This combined with Tier 2 drivers by... • Consequently, post-war Britain transformed because...',
+  historiography_spectrum:
+    'While Interpretation 1 argues that..., Interpretation 2 contends that... • Evidence from the period proves... • Overall, my judgement [X] sits at ... / 10 because...',
+  map_and_source:
+    'In the primary source, the phrase “...” reveals that... • Linked to the geography on the map, this pressure forced change because... • Beyond local victory, ...',
+  living_graph:
+    'Public anxiety peaked most sharply at Stage... because... • Earlier tests and marches built momentum by... • However, state policy stayed firm because...',
+  myth_reality_capstone:
+    'Grassroots campaigns proved decisive when... • However, change also depended on Westminster allies and wider context such as... • Looking from 1900 to 1995, ...',
+  default:
+    'One key reason was... because... • For example... • This meant that... • Furthermore... • Overall, ...',
+};
+
+const ENQUIRY1_WORKED_STAGE1_MODEL = [
+  {
+    cue: '[1.1] 1897 NUWSS',
+    note: '[MODELLED STAGE 1 EXAMPLE] Fawcett unites 17 groups -> 50k peaceful members',
+  },
+  {
+    cue: 'Lawful methods?',
+    note: 'Petitions, calm rallies, leaflets + polite MP lobbying at Westminster',
+  },
+  {
+    cue: 'MPs’ barrier?',
+    note: 'MPs praised mothers yet barred women from voting in national polls',
+  },
+];
 
 function esc(s) {
-  return String(s ?? '')
-    .replace(/&/g, '&amp;')
+  return String(s || '')
+    .replace(/&(?!(?:amp|lt|gt|quot|rsquo|ldquo|rdquo|lsquo|ndash|mdash|bull|rarr|#\d+|pound);)/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
@@ -39,18 +95,16 @@ function esc(s) {
 }
 
 function getBase64Image(relPath) {
-  if (!relPath) return null;
-  const clean = relPath.replace(/^\//, '');
+  if (!relPath) return '';
+  const clean = String(relPath).replace(/^\/+/, '');
   const candidates = [
     path.join(ROOT_DIR, 'public', clean),
     path.join(ROOT_DIR, clean),
     path.join(ROOT_DIR, 'public', 'images', path.basename(clean)),
-    path.join(ROOT_DIR, 'images', path.basename(clean)),
-    path.join(ROOT_DIR, 'units', 'post_war_britain', 'assets', path.basename(clean)),
-    path.join(ROOT_DIR, 'public', 'units', 'post_war_britain', 'assets', path.basename(clean)),
     path.join(ROOT_DIR, 'public', 'images', 'post_war_britain', path.basename(clean)),
+    path.join(ROOT_DIR, 'public', 'images', 'aqa_power_people', path.basename(clean)),
+    path.join(ROOT_DIR, 'public', 'units', 'post_war_britain', 'assets', path.basename(clean)),
   ];
-
   for (const cand of candidates) {
     if (fs.existsSync(cand) && fs.statSync(cand).isFile()) {
       const ext = path.extname(cand).toLowerCase();
@@ -58,1645 +112,1187 @@ function getBase64Image(relPath) {
       if (ext === '.png') mime = 'image/png';
       else if (ext === '.webp') mime = 'image/webp';
       else if (ext === '.svg') mime = 'image/svg+xml';
-      const buf = fs.readFileSync(cand);
-      return `data:${mime};base64,${buf.toString('base64')}`;
+      return `data:${mime};base64,${fs.readFileSync(cand).toString('base64')}`;
     }
   }
-  return null;
+  return '';
 }
 
-function generateQrSvg(url) {
-  const qr = QRCode.create(url, { margin: 1 });
-  const size = qr.modules.size;
-  const data = qr.modules.data;
-  let pathD = '';
-  for (let r = 0; r < size; r++) {
-    for (let c = 0; c < size; c++) {
-      if (data[r * size + c]) {
-        pathD += `M${c},${r}h1v1h-1z `;
-      }
-    }
-  }
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${size}" shape-rendering="crispEdges" style="width: 100%; height: 100%;"><path fill="#ffffff" d="M0,0h${size}v${size}H0z"/><path fill="#0f284e" d="${pathD.trim()}"/></svg>`;
-}
-
-function renderFooterStrip(pageNum, quipText, totalPages = 16) {
+function renderFooterStrip(pageNum, quip, totalPages = TOTAL_PAGES) {
   const isEven = pageNum % 2 === 0;
-  if (isEven) {
+  const left = isEven
+    ? `<span class="footer-page-num">Page ${pageNum} of ${totalPages} &bull; The History Revision Hub</span>`
+    : `<span class="footer-quip">${esc(quip)}</span>`;
+  const right = isEven
+    ? `<span class="footer-quip">${esc(quip)}</span>`
+    : `<span class="footer-page-num">The History Revision Hub &bull; Page ${pageNum} of ${totalPages}</span>`;
+  return `<div class="page-footer-strip">${left}${right}</div>`;
+}
+
+function renderRuledLines(count, withMargin = false) {
+  const rows = Array.from({ length: count })
+    .map(() => `<div class="wb-ruled-line ruled-line"></div>`)
+    .join('');
+  if (withMargin) {
     return `
-      <div class="page-footer-strip">
-        <span class="footer-page-num" style="margin-right: 8px;">${pageNum}/${totalPages}</span>
-        <span class="footer-quip" style="text-align: right; flex: 1;">${quipText}</span>
-      </div>`;
-  } else {
-    return `
-      <div class="page-footer-strip">
-        <span class="footer-quip" style="text-align: left; flex: 1; margin-right: 8px;">${quipText}</span>
-        <span class="footer-page-num">${pageNum}/${totalPages}</span>
+      <div class="wb-ruled-stack" style="position: relative;">
+        <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.3px; background: #000000;"></div>
+        ${rows}
       </div>`;
   }
+  return `<div class="wb-ruled-stack">${rows}</div>`;
 }
 
 // ============================================================================
-// 5 BESPOKE RIGHTS, PROTEST, AND POST-WAR BRITAIN ENQUIRY CONFIGURATIONS
+// BUILD CANONICAL ENQUIRY CONFIGS (FROM data/post_war_britain.json)
 // ============================================================================
-const enquiryConfigs = [
-  {
-    lessonNum: 1,
-    id: 'lesson_1',
-    title: 'Enquiry 1: Votes for Women: Suffragists vs Suffragettes (1897–1918)',
-    enquiryQuestion:
-      'Were the Suffragists or Suffragettes more effective in securing the vote for women?',
-    specAnchor:
-      'National Union of Women’s Suffrage Societies (NUWSS, 1897) & Millicent Fawcett; constitutional petitions, lobbying & peaceful marches; Women’s Social and Political Union (WSPU, 1903) & Emmeline Pankhurst; "Deeds, not words"; militant direct action, window-smashing, hunger strikes & force-feeding; "Cat and Mouse Act" (1913); Emily Wilding Davison at the Epsom Derby; First World War mobilization & "Canary Girls"; Representation of the People Act 1918.',
-    stages: [
-      {
-        step: 1,
-        date: '1897–1903',
-        paraRef: '[1.1]',
-        questionHeading: 'What principles guided Millicent Fawcett and the NUWSS?',
-        bullets: [
-          '50,000 Peaceful Members',
-          'Petitions to Parliament',
-          'Proving Women Mature Citizens',
-        ],
-        focusClue:
-          'How did constitutional lobbying, mass petitions, and orderly public demonstrations demonstrate female political readiness to a sceptical male Parliament?',
-      },
-      {
-        step: 2,
-        date: '1903–1908',
-        paraRef: '[1.2]',
-        questionHeading: 'Why did Emmeline Pankhurst adopt "Deeds, not words" in 1903?',
-        bullets: [
-          'Frustrated by Stalled Bills',
-          'Founding the Militant WSPU',
-          'Direct Action and Headlines',
-        ],
-        focusClue:
-          'Why did decades of polite constitutional petitions fail to force Liberal and Conservative cabinets into granting parliamentary time for female suffrage?',
-      },
-      {
-        step: 3,
-        date: '1909–1913',
-        paraRef: '[1.3]',
-        questionHeading: 'How did hunger strikes and the "Cat and Mouse Act" polarise Britain?',
-        bullets: [
-          'Suffragettes Hunger Strike',
-          'Brutal Forced Tube Feeding',
-          'Release and Re-arrest Law',
-        ],
-        focusClue:
-          'Why did government force-feeding and the 1913 temporary discharge statute turn public sympathy towards imprisoned suffragette activists?',
-      },
-      {
-        step: 4,
-        date: 'June 1913',
-        paraRef: '[1.4]',
-        questionHeading: 'What was the historical impact of Emily Wilding Davison’s sacrifice?',
-        bullets: [
-          'King’s Horse at Epsom Derby',
-          'Martyr for the Cause',
-          'Global Newsreel Coverage',
-        ],
-        focusClue:
-          'How did stepping in front of Anmer at the 1913 Derby transform Emily Davison into a militant martyr while intensifying establishment hostility?',
-      },
-      {
-        step: 5,
-        date: '1914–1918',
-        paraRef: '[1.5]',
-        questionHeading: 'How did total war mobilization secure the 1918 Act?',
-        bullets: [
-          '1.5 Million Women in Work',
-          'Munitions "Canary Girls"',
-          'Vote for Women Over 30',
-        ],
-        focusClue:
-          'Why did women’s indispensable industrial and agricultural labour during the Great War shatter old anti-suffrage prejudices in Parliament?',
-      },
-    ],
-    vocabPrompt:
-      'Explain the crucial distinction between <strong>Suffragists</strong> (NUWSS, led by Millicent Fawcett using peaceful, constitutional petitions) and <strong>Suffragettes</strong> (WSPU, led by Emmeline Pankhurst using militant direct action under "Deeds, not words"):',
-    rightPage: {
-      type: 'single_12',
-      tariff: 'Question 2: Explain Why [12 marks &bull; 15 mins]',
-      badge: 'EXTENDED WRITING PRACTICE',
-      examStem:
-        'Explain why British women over the age of thirty were granted the parliamentary vote in 1918. [12 marks]',
-      stimulus: [
-        'The pre-war campaigning of the Suffragists and Suffragettes',
-        'Women’s industrial and agricultural work during the First World War',
-      ],
-      connectives:
-        'A decisive factor was... &bull; This led directly to... &bull; Furthermore... &bull; In consequence of this... &bull; Ultimately, this meant that...',
-      wordBank:
-        'Millicent Fawcett &bull; NUWSS &bull; Emmeline Pankhurst &bull; WSPU &bull; "Deeds, not words" &bull; Hunger Strikes &bull; Cat and Mouse Act &bull; Canary Girls &bull; Representation of the People Act 1918',
-      timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
-      timelineMission:
-        'Turn to the Centrefold Mind-Map Canvas (Pages 8–9). Scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out the 1897 NUWSS Suffragists, the WSPU &amp; 1913 Cat and Mouse Act, and the 1918 Representation of the People Act.',
-    },
-    leftPageQuip:
-      'Millicent Fawcett insisted that reason, patience, and peaceful petitions would eventually win the citadel of male parliamentary power.',
-    rightPageQuip:
-      'Over 1.5 million women entered factories during World War I; their sacrifice as "Canary Girls" shattered the claim that women were unfit for citizenship.',
-  },
-  {
-    lessonNum: 2,
-    id: 'lesson_2',
-    title: 'Enquiry 2: 1945 & The Foundation of the Welfare State / NHS (1942–1951)',
-    enquiryQuestion:
-      'How did the aftermath of total war build the modern Welfare State and the National Health Service?',
-    specAnchor:
-      'Total war, evacuation & the Blitz transforming social attitudes; Sir William Beveridge’s 1942 report on Social Insurance & Allied Services; slaying the "Five Giants" (Want, Disease, Ignorance, Squalor, Idleness); social security "from the cradle to the grave"; July 1945 Labour landslide under Clement Attlee; National Insurance Act 1946 & National Assistance Act 1948; Minister of Health Aneurin Bevan; British Medical Association (BMA) resistance & compromise; opening of the NHS on 5 July 1948.',
-    stages: [
-      {
-        step: 1,
-        date: '1940–1942',
-        paraRef: '[2.1]',
-        questionHeading: 'How did evacuation and the Blitz alter British social attitudes?',
-        bullets: [
-          'Slum Malnutrition Exposed',
-          'Rationing and Common Sacrifice',
-          'Shared Ordeal of the Blitz',
-        ],
-        focusClue:
-          'How did billeting inner-city children with affluent rural families shock Britain into recognising the true depth of urban poverty and illness?',
-      },
-      {
-        step: 2,
-        date: 'Dec 1942',
-        paraRef: '[2.2]',
-        questionHeading: 'Why did the 1942 Beveridge Report become a wartime sensation?',
-        bullets: ['630,000 Copies Sold', 'Slaying the Five Giants', 'Cradle to Grave Security'],
-        focusClue:
-          'Why did Beveridge’s promise to conquer Want, Disease, Ignorance, Squalor, and Idleness give wartime citizens a passionate vision to fight for?',
-      },
-      {
-        step: 3,
-        date: 'July 1945',
-        paraRef: '[2.3]',
-        questionHeading: 'Why did Clement Attlee defeat Winston Churchill in 1945?',
-        bullets: [
-          '146-Seat Labour Landslide',
-          'Memories of 1930s Slump',
-          'Pledge to Build Welfare State',
-        ],
-        focusClue:
-          'Why did British voters distinguish between Churchill’s greatness as a military war leader and their determination never to return to 1930s poverty?',
-      },
-      {
-        step: 4,
-        date: '1946–1948',
-        paraRef: '[2.4]',
-        questionHeading: 'How did the 1946 and 1948 Acts create the welfare safety net?',
-        bullets: [
-          'Universal National Insurance',
-          'Abolition of Poor Law Workhouses',
-          'Unconditional State Safety Net',
-        ],
-        focusClue:
-          'How did universal weekly insurance contributions replace the humiliating Victorian means tests and grim municipal workhouses?',
-      },
-      {
-        step: 5,
-        date: '5 July 1948',
-        paraRef: '[2.5]',
-        questionHeading: 'How did Aneurin Bevan overcome doctors to launch the NHS?',
-        bullets: [
-          'BMA Threatens Total Boycott',
-          '"Stuffed Their Mouths with Gold"',
-          'Free Healthcare for All',
-        ],
-        focusClue:
-          'How did Bevan’s pragmatic compromise with hospital consultants enable Park Hospital, Davyhulme to open as the world’s first universal free health service?',
-      },
-    ],
-    vocabPrompt:
-      'Explain the crucial distinction between <strong>The Welfare State</strong> (universal state support protecting citizens against illness, poverty, and unemployment from cradle to grave) and <strong>Means Testing</strong> (humiliating pre-war investigations into family assets before granting minimal poor relief):',
-    rightPage: {
-      type: 'split',
-      partA: {
-        tariff: 'Question 1: Describe Two Features [4 marks &bull; 5 mins]',
-        badge: 'FEATURE DRILL',
-        question: 'Describe two features of the 1942 Beveridge Report. [4 marks]',
-      },
-      partB: {
-        tariff: 'Question 2: Explain One Consequence [4 marks &bull; 5 mins]',
-        badge: 'STRUCTURED WRITING',
-        question:
-          'Explain one consequence of the Second World War for the creation of the National Health Service in 1948. [4 marks]',
-        stimulus: [
-          'The experience of evacuation and rationing',
-          'The July 1945 general election landslide',
-        ],
-        connectives:
-          'A decisive consequence was... &bull; This happened because... &bull; As a direct result... &bull; Consequently, this led to... &bull; Ultimately, this meant that...',
-        wordBank:
-          'William Beveridge &bull; Five Giants &bull; Want & Disease &bull; Clement Attlee &bull; 1945 Landslide &bull; Aneurin Bevan &bull; British Medical Association &bull; 5 July 1948',
-      },
-      timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
-      timelineMission:
-        'Turn to the Centrefold Mind-Map Canvas (Pages 8–9). Scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out the December 1942 Beveridge Report (&ldquo;Five Giants&rdquo;) and Aneurin Bevan&rsquo;s 5 July 1948 launch of the NHS.',
-    },
-    leftPageQuip:
-      'William Beveridge identified the "Five Giants" blocking reconstruction: Want, Disease, Ignorance, Squalor, and Idleness.',
-    rightPageQuip:
-      'On 5 July 1948, Aneurin Bevan launched the NHS at Park Hospital, pioneering the principle that healthcare is a universal human right, not a commodity.',
-  },
-  {
-    lessonNum: 3,
-    id: 'lesson_3',
-    title: 'Enquiry 3: The Windrush Generation & Post-War Commonwealth Migration (1948–1962)',
-    enquiryQuestion:
-      'Why did Britain invite Commonwealth citizens after 1945, and what challenges did they overcome?',
-    specAnchor:
-      'Post-war labour shortages in transport, construction & NHS; British Nationality Act 1948 & imperial citizenship rights; docking of HMT Empire Windrush (22 June 1948) with 492 passengers; skilled arrivals & Lord Kitchener’s calypso; rental "colour bar" ("No Irish, No Blacks, No Dogs"); financial exclusion & "Pardner" / "Susu" community banking; August 1958 Notting Hill riots & white Teddy Boy attacks; Claudia Jones, West Indian Gazette & 1959 Caribbean Carnival; Commonwealth Immigrants Act 1962.',
-    stages: [
-      {
-        step: 1,
-        date: '1945–1948',
-        paraRef: '[3.1]',
-        questionHeading: 'Why did post-war Britain face severe industrial labour shortages?',
-        bullets: [
-          'Bomb-Damaged Infrastructure',
-          'Staff Needed for NHS & Rail',
-          'Recruiting Commonwealth Workers',
-        ],
-        focusClue:
-          'How did the twin challenges of rebuilding bombed cities and staffing the new NHS compel the British government to recruit across the Caribbean?',
-      },
-      {
-        step: 2,
-        date: '1948',
-        paraRef: '[3.2]',
-        questionHeading: 'What rights were created by the British Nationality Act 1948?',
-        bullets: [
-          'Citizens of UK and Colonies',
-          'Unrestricted Right of Entry',
-          'Equal British Subject Status',
-        ],
-        focusClue:
-          'Why did Parliament grant all 800 million empire and Commonwealth subjects full legal citizenship and unrestricted freedom to work in the UK?',
-      },
-      {
-        step: 3,
-        date: '22 June 1948',
-        paraRef: '[3.3]',
-        questionHeading: 'What was the significance of HMT Empire Windrush docking at Tilbury?',
-        bullets: [
-          '492 Caribbean Pioneers Arrive',
-          'Lord Kitchener Sings Calypso',
-          'Nurses, Welders, RAF Veterans',
-        ],
-        focusClue:
-          'Why did the docking of the converted troopship Windrush become the defining symbol of post-war multicultural Commonwealth migration?',
-      },
-      {
-        step: 4,
-        date: '1948–1958',
-        paraRef: '[3.4]',
-        questionHeading: 'What barriers did Caribbean arrivals encounter in housing and banks?',
-        bullets: [
-          'Signs: "No Blacks, No Dogs"',
-          'Refused Bank Loans & Mortgages',
-          'Cooperative "Pardner" Schemes',
-        ],
-        focusClue:
-          'How did Caribbean migrants use rotating community savings circles ("Pardner") to buy homes when commercial British banks refused mortgages?',
-      },
-      {
-        step: 5,
-        date: '1958–1962',
-        paraRef: '[3.5]',
-        questionHeading: 'How did Claudia Jones respond to the 1958 Notting Hill riots?',
-        bullets: [
-          'Violent White "Teddy Boy" Attacks',
-          'Founding West Indian Gazette',
-          '1959 First Caribbean Carnival',
-        ],
-        focusClue:
-          'Why did Claudia Jones organize an indoor Caribbean Carnival in January 1959 as a weapon of cultural unity and dignity after racial violence?',
-      },
-    ],
-    vocabPrompt:
-      'Explain the crucial distinction between <strong>Imperial Citizenship</strong> (conferred by the British Nationality Act 1948 granting full legal rights of entry and residence) and the <strong>Colour Bar</strong> (widespread unofficial discrimination by landlords, pubs, and employers against Black citizens):',
-    rightPage: {
-      type: 'interpretations',
-      tariff: 'Question 3: Historiographical Interpretations [12 marks &bull; 15 mins]',
-      badge: 'HISTORIOGRAPHICAL ANALYSIS',
-      interpretation1: {
-        author:
-          'Historian Peter Fryer, Staying Power: The History of Black People in Britain (1984)',
-        text: "“The Windrush pioneers arrived with high hopes, believing they were returning to their ancestral Mother Country as proud British subjects. Instead, they were met with cold weather, squalid housing, and an open colour bar. Landlords slammed doors in their faces, and employers relegated skilled tradesmen to the most menial jobs. Yet through mutual-aid 'Pardner' schemes, church fellowships, and sheer resilience, they built vibrant communities that enriched the cultural life of the nation.”",
-      },
-      interpretation2: {
-        author:
-          'Sociologist Sheila Patterson, Dark Strangers: A Study of West Indians in London (1963)',
-        text: '“Post-war British society was not intentionally hostile, but rather deeply insular and bewildered by sudden cultural diversity. The initial friction in housing and employment was primarily a clash of customs, dialects, and social expectations rather than systemic racial prejudice. Given time, full employment, and gradual assimilation into British working-class neighbourhoods, Commonwealth migrants would be absorbed harmoniously into the fabric of British life.”',
-      },
-      questionB:
-        'Question 3(b): Study Interpretations 1 and 2. How do they differ about the reception faced by the Windrush Generation in post-war Britain? [4 marks]',
-      questionC:
-        'Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the experiences of Caribbean migrants. [8 marks]',
-      timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
-      timelineMission:
-        'Turn to the Centrefold Mind-Map Canvas (Pages 8–9). Scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out the 22 June 1948 arrival of HMT Empire Windrush, the British Nationality Act, and Pardner mutual-aid networks.',
-    },
-    leftPageQuip:
-      'The British Nationality Act 1948 granted 800 million colonial subjects the unrestricted legal right to live and work in the United Kingdom.',
-    rightPageQuip:
-      'Excluded from British banks, Caribbean arrivals pooled savings in cooperative "Pardner" circles to buy their own homes and build community security.',
-  },
-  {
-    lessonNum: 4,
-    id: 'lesson_4',
-    title: 'Enquiry 4: The 1963 Bristol Bus Boycott & British Civil Rights (1963–1968)',
-    enquiryQuestion:
-      'How did community direct action during the 1963 Bristol Bus Boycott force Britain’s first Race Relations Acts?',
-    specAnchor:
-      'Racial discrimination legal in Britain prior to 1965; Bristol Omnibus Company & TGWU union enforcing an open "colour bar"; rejection of 18-year-old Guy Bailey in March 1963; Paul Stephenson, Roy Hackett & West Indian Development Council; inspiration of Rosa Parks & 1955 Montgomery Bus Boycott; 30 April 1963 passenger boycott launch; student marches & Tony Benn’s intervention; capitulation on 28 August 1963 & Raghbir Singh; Race Relations Act 1965 & Race Relations Act 1968.',
-    stages: [
-      {
-        step: 1,
-        date: 'Early 1963',
-        paraRef: '[4.1]',
-        questionHeading: 'Why did the Bristol Omnibus Company enforce an open colour bar?',
-        bullets: [
-          'No Black Drivers or Conductors',
-          'Severe Shortage of 200 Staff',
-          'Union Backs Discriminatory Ban',
-        ],
-        focusClue:
-          'How did management and trade union shop stewards justify banning non-white workers from driving buses despite acute passenger delays?',
-      },
-      {
-        step: 2,
-        date: 'March 1963',
-        paraRef: '[4.2]',
-        questionHeading: 'What happened when Guy Bailey applied for a conductor post?',
-        bullets: [
-          'Qualified 18-Year-Old Applicant',
-          'Depot Cancels Interview on Phone',
-          'Direct Proof of Racial Ban',
-        ],
-        focusClue:
-          'How did Paul Stephenson’s planned phone check catch company managers admitting openly that Bailey was rejected solely because he was Jamaican?',
-      },
-      {
-        step: 3,
-        date: '30 April 1963',
-        paraRef: '[4.3]',
-        questionHeading: 'How was the Bristol Bus Boycott organised and launched?',
-        bullets: [
-          'West Indian Development Council',
-          'Inspired by US Montgomery Boycott',
-          'Thousands Refuse to Ride Buses',
-        ],
-        focusClue:
-          'How did Paul Stephenson and Roy Hackett adapt Martin Luther King Jr.’s non-violent direct action tactics to mobilise Bristol’s Caribbean community?',
-      },
-      {
-        step: 4,
-        date: 'May–Aug 1963',
-        paraRef: '[4.4]',
-        questionHeading: 'How did student marches and political pressure isolate the company?',
-        bullets: [
-          'Bristol Students March in Streets',
-          'Tony Benn Backs the Boycott',
-          'Harold Wilson Pledges Legislation',
-        ],
-        focusClue:
-          'Why did cross-community solidarity from university students and prominent Labour MPs transform a local labour dispute into a national scandal?',
-      },
-      {
-        step: 5,
-        date: '1963–1968',
-        paraRef: '[4.5]',
-        questionHeading: 'How did victory lead directly to the 1965 and 1968 Race Relations Acts?',
-        bullets: [
-          'Colour Bar Ends 28 August 1963',
-          'First Sikh Conductor Hired',
-          'Statutory Bans on Discrimination',
-        ],
-        focusClue:
-          'How did the boycott’s triumph convince Harold Wilson’s government that voluntary tolerance was insufficient and statutory anti-racism laws were required?',
-      },
-    ],
-    vocabPrompt:
-      'Explain the crucial distinction between the <strong>Colour Bar</strong> (unofficial but widespread commercial discrimination where employers and venues openly refused non-white citizens) and the <strong>Race Relations Act 1965</strong> (the first UK statute outlawing racial discrimination in public places):',
-    rightPage: {
-      type: 'equal_split',
-      partA: {
-        tariff: 'Question 1: Narrative Account [8 marks &bull; 10 mins]',
-        badge: 'PART A &bull; NARRATIVE',
-        question:
-          "Write a narrative account analysing how the 1963 Bristol Bus Boycott led to the defeat of the company's colour bar. [8 marks]",
-        stimulus: [
-          'Guy Bailey’s cancelled job interview (March 1963)',
-          'The student protest marches and pickets (May 1963)',
-        ],
-        connectives:
-          'Initially... &bull; This led directly to... &bull; Following this... &bull; Consequently... &bull; As an outcome of this...',
-        wordBank:
-          'Bristol Omnibus Company &bull; Colour Bar &bull; Paul Stephenson &bull; Roy Hackett &bull; Guy Bailey &bull; West Indian Development Council &bull; Montgomery Boycott &bull; Tony Benn',
-      },
-      partB: {
-        tariff: 'Question 2: Explain Importance [8 marks &bull; 10 mins]',
-        badge: 'PART B &bull; IMPORTANCE',
-        question:
-          'Explain the importance of the 1963 Bristol Bus Boycott for the development of civil rights legislation in post-war Britain. [8 marks]',
-        stimulus: [
-          'The capitulation on 28 August 1963',
-          'Harold Wilson’s 1965 and 1968 Race Relations Acts',
-        ],
-        connectives:
-          'A decisive factor was... &bull; This was important because... &bull; Furthermore... &bull; As a direct result... &bull; Ultimately, this meant that...',
-        wordBank:
-          'Raghbir Singh &bull; Harold Wilson &bull; Race Relations Act 1965 &bull; Race Relations Act 1968 &bull; Discrimination in Employment &bull; Legal Protection &bull; Civil Rights Turning Point',
-      },
-      timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
-      timelineMission:
-        'Turn to the Centrefold Mind-Map Canvas (Pages 8–9). Scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out the 1963 Bristol Bus Boycott (Stephenson &amp; Hackett) and the 1965 &amp; 1968 Race Relations Acts.',
-    },
-    leftPageQuip:
-      'On 28 August 1963—the same day Martin Luther King delivered "I Have a Dream"—the Bristol Omnibus Company announced the end of the colour bar.',
-    rightPageQuip:
-      'The Bristol Bus Boycott proved that civil rights in Britain required legal force, prompting the landmark Race Relations Acts of 1965 and 1968.',
-  },
-  {
-    lessonNum: 5,
-    id: 'lesson_5',
-    title: 'Enquiry 5: The Cold War on the Home Front & Nuclear Culture (1950–1989)',
-    enquiryQuestion:
-      'How did nuclear anxiety and the shadow of the atomic bomb transform British popular culture and domestic life?',
-    specAnchor:
-      'Hiroshima legacy & British independent nuclear deterrent; atomic test Operation Hurricane (1952) & hydrogen bomb (1957); Campaign for Nuclear Disarmament (CND, 1958) & Bertrand Russell; Gerald Holtom’s peace symbol; annual 52-mile Aldermaston Marches; subterranean civil defence network & York Cold War Bunker (1961); Royal Observer Corps (ROC) & Bomb Power Indicators; Home Office "Four-Minute Warning" sirens; 1980 "Protect and Survive" booklet; Greenham Common Women’s Peace Camp (1981–1982).',
-    stages: [
-      {
-        step: 1,
-        date: '1947–1957',
-        paraRef: '[5.1]',
-        questionHeading: 'Why did Britain build an independent nuclear deterrent?',
-        bullets: [
-          'Operation Hurricane Atomic Test',
-          '1957 Hydrogen Thermonuclear Bomb',
-          'Not Relying Solely on the US',
-        ],
-        focusClue:
-          'Why did Clement Attlee’s cabinet secretly decide that Britain must possess its own atomic weapons to remain a frontline Great Power?',
-      },
-      {
-        step: 2,
-        date: 'Feb 1958',
-        paraRef: '[5.2]',
-        questionHeading: 'How was the Campaign for Nuclear Disarmament (CND) formed?',
-        bullets: [
-          'Bertrand Russell & Canon Collins',
-          'Gerald Holtom Semaphore Symbol',
-          'Demanding Unilateral Disarmament',
-        ],
-        focusClue:
-          'How did Gerald Holtom combine the semaphore letters for "N" and "D" inside a circle to create the universal peace symbol?',
-      },
-      {
-        step: 3,
-        date: '1958–1965',
-        paraRef: '[5.3]',
-        questionHeading: 'What made the annual 52-mile Aldermaston Marches so impactful?',
-        bullets: [
-          '52 Miles to Nuclear Laboratory',
-          'Tens of Thousands Marching',
-          'Youth Counter-Culture Born',
-        ],
-        focusClue:
-          'Why did the Easter trek from Trafalgar Square to Berkshire forge a mass protest movement influencing British music, fashion, and politics?',
-      },
-      {
-        step: 4,
-        date: '1961',
-        paraRef: '[5.4]',
-        questionHeading: 'What was the secret purpose of the York Cold War Bunker?',
-        bullets: [
-          'Royal Observer Corps HQ',
-          'Sealed Underground for 30 Days',
-          'Plotting Bomb Fallout Plumes',
-        ],
-        focusClue:
-          'How was the blast-proof bunker designed to enable sixty volunteers to survive nuclear strikes and triangulate bomb detonations with wall maps?',
-      },
-      {
-        step: 5,
-        date: '1980–1982',
-        paraRef: '[5.5]',
-        questionHeading: 'Why did "Protect and Survive" spark public ridicule and protest?',
-        bullets: [
-          'Four-Minute Warning Sirens',
-          'Doors Packed with Sandbags',
-          'Greenham Common "Embrace Base"',
-        ],
-        focusClue:
-          'Why did advice to build domestic inner-core shelters convince activists that civil defence was a dangerous illusion, inspiring Greenham Common?',
-      },
-    ],
-    vocabPrompt:
-      'Explain the crucial distinction between <strong>Nuclear Deterrence</strong> (the doctrine that possessing catastrophic atomic weapons prevents hostile superpower attack) and <strong>Civil Defence</strong> (government shelters, sirens, and booklets attempting to mitigate civilian casualties during nuclear war):',
-    rightPage: {
-      type: 'single_12',
-      tariff: 'Question 5: Evaluative Statement Essay [12 marks &bull; 15 mins]',
-      badge: 'SYNOPTIC HISTORICAL VERDICT',
-      examStem:
-        '“The fear of nuclear war completely transformed British domestic life and popular culture during the Cold War.” How far do you agree? Explain your answer. [12 marks]',
-      stimulus: [
-        'The Campaign for Nuclear Disarmament (CND) and Aldermaston Marches',
-        'The York Cold War Bunker and "Protect and Survive"',
-      ],
-      connectives:
-        'On one hand, it can be argued that... &bull; A decisive factor supporting this is... &bull; On the other hand... &bull; An alternative argument is that... &bull; In the final analysis...',
-      wordBank:
-        'Independent Deterrent &bull; CND &bull; Bertrand Russell &bull; Gerald Holtom &bull; Aldermaston Marches &bull; Royal Observer Corps &bull; York Bunker &bull; Four-Minute Warning &bull; Protect and Survive &bull; Greenham Common',
-      timelineMissionTitle: 'Mind-Map Mission &bull; pp. 8–9',
-      timelineMission:
-        'Turn to the Centrefold Mind-Map Canvas (Pages 8–9). Scan the Centrefold QR code (or use the Interactive Mind-Map) to branch out the 1958 CND Aldermaston Marches, Cold War civil defence bunkers, and the 1982 Greenham Common women&rsquo;s peace camp.',
-    },
-    leftPageQuip:
-      'Artist Gerald Holtom designed the CND peace symbol in 1958 by combining the flag semaphore letters for "Nuclear" (N) and "Disarmament" (D).',
-    rightPageQuip:
-      'In December 1982, over 30,000 women joined hands to "Embrace the Base" at RAF Greenham Common, protesting against American nuclear cruise missiles.',
-  },
-];
-require('./components/resolve_unit_enquiries.cjs').syncWorkbookEnquiryConfigs('post_war_britain', enquiryConfigs);
+function buildLessonConfigs() {
+  const rawLessons = loadCanonicalUnitLessons(UNIT_ID).slice(0, 6);
 
-const { applyCanonicalStageOverrides } = require('./components/canonical_stage_loader.cjs');
-applyCanonicalStageOverrides('post_war_britain', enquiryConfigs);
+  const baseConfigs = rawLessons.map((lesson, idx) => {
+    const num = idx + 1;
+    const basePage = getLessonBasePage(idx);
+    const cleanTitle = String(lesson.title || `Enquiry ${num}`).replace(/^Enquiry\s+\d+\s*:\s*/i, '');
+    const stages = (lesson.workbook_stages || []).slice(0, 5).map((st, sIdx) => ({
+      stage: sIdx + 1,
+      dates: st.date || st.dates || '',
+      title: st.title || `Stage ${sIdx + 1}`,
+      paraRef: st.paraRef || st.para_ref || `[${num}.${sIdx + 1}]`,
+      question: st.questionHeading || st.question || st.heading || '',
+      notesLines: sIdx < 3 ? 6 : 5,
+    }));
 
+    const task0 = (lesson.tasks || [])[0] || {};
+    return {
+      id: lesson.id || `lesson_${num}`,
+      lessonNum: num,
+      basePage,
+      title: cleanTitle,
+      fullTitle: lesson.title || `Enquiry ${num}: ${cleanTitle}`,
+      enquiry: lesson.enquiry || lesson.enquiryQuestion || lesson.enquiry_question || '',
+      stages,
+      vocab: (lesson.vocab || []).slice(0, 6),
+      recto: lesson.workbook_recto || {},
+      rightPage: {
+        tariff: task0.tariff || task0.title || 'Enquiry Writing • KS3 Year 9',
+        question: task0.question || lesson.enquiry || '',
+        structureStrip: task0.scaffolding?.structure_strip || [],
+        wordBank: task0.word_bank || task0.scaffolding?.word_bank || [],
+      },
+    };
+  });
+
+  applyCanonicalStageOverrides(UNIT_ID, baseConfigs);
+  return baseConfigs;
+}
 
 // ============================================================================
-// HELPER RENDERERS
+// OPEN CORNELL NOTES SPREAD (SHARED COMPONENT — ALL 5 STAGES AT TOP)
+// Stage 1 Worked Cornell Shorthand ONLY on Enquiry 1 Page 4 Lines 1–3
 // ============================================================================
+function renderEnquiryCornellSpread(cfg) {
+  return renderKs3CornellSpread({
+    unitId: UNIT_ID,
+    lessonId: cfg.id,
+    lessonNum: cfg.lessonNum,
+    startPage: cfg.basePage,
+    totalPages: TOTAL_PAGES,
+    title: cfg.title,
+    enquiry: cfg.enquiry,
+    stages: cfg.stages,
+    vocab: cfg.vocab,
+    workedStage1Model: cfg.lessonNum === 1 ? ENQUIRY1_WORKED_STAGE1_MODEL : null,
+    versoRows: 26,
+    rectoRows: 28,
+    unitLabel: 'YEAR 9 HISTORY &bull; RIGHTS, PROTEST &amp; POST-WAR BRITAIN (1897–1995)',
+    nextSpreadLabel: 'Thinking Lab &amp; Extended Writing',
+    renderFooterStrip: (p, q, t) => renderFooterStrip(p, q, t),
+  });
+}
 
-function renderSpinePage(cfg, pageNum) {
-  const isThematic = cfg.spineMode === 'thematic';
-  const stagesHtml = cfg.stages
-    .map((st, sIdx) => {
-      const rawQ = (st.questionHeading || st.question || '').replace(/^\[[\d\.]+\]\s*/, '').trim();
-      const stageNum = st.step || sIdx + 1;
-      const questionText = rawQ;
-      const pillText = isThematic
-        ? st.theme || st.date || st.dates || ''
-        : st.date || st.dates || '';
-      const combinedLen = questionText.length + (pillText ? String(pillText).length : 0);
-      const qFontSize = combinedLen > 105 ? '7.8pt' : combinedLen > 95 ? '8.2pt' : combinedLen > 85 ? '8.5pt' : '8.8pt';
-      const badgeHtml = pillText
-        ? isThematic
-          ? `<span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; color: #000000; background: #ffffff; border: 1.2px solid #000000; padding: 0.4px 5px; border-radius: 2px; text-transform: uppercase; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
-          : `<span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; color: #000000; white-space: nowrap; flex-shrink: 0;">${esc(pillText)}</span>`
-        : '';
+// ============================================================================
+// LEAN THINKING LAB PAGES (P+2 VERSO: pp. 6, 10, 14, 20, 24, 28)
+// 1 Clear Visual Graphic + 1 Short Written Defence (zero .recto-task-stem)
+// ============================================================================
+function renderThinkingLabGraphicHtml(cfg) {
+  const r = cfg.recto || {};
+  const arch = r.archetype;
+  const n = cfg.lessonNum;
 
-      return `
-        <!-- STAGE ${stageNum} CONTAINER (FULL-WIDTH CME/EEE GOLDEN STANDARD — ZERO TRIGGER COLUMN) -->
-        <div class="spine-stage-block" style="display: flex; flex-direction: column; flex: 1; min-height: 0; margin-bottom: 2.5px; border: 1.2px solid #000000; border-radius: 2px; overflow: hidden; background: #ffffff;">
-          <div class="stage-banner" style="background: #f4f4f5; color: #000000; padding: 2px 6px; display: flex; align-items: center; border-bottom: 1.3px solid #000000;">
-            <div style="display: flex; align-items: center; gap: 6px; min-width: 0; flex: 1; overflow: hidden;">
-              <span style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; padding: 0.8px 5.5px; border-radius: 2px; white-space: nowrap; flex-shrink: 0;">
-                Stage ${stageNum}
-              </span>
-              ${badgeHtml}
-              ${pillText ? '<span style="color: #000000; font-size: 8.2pt; font-weight: 900; flex-shrink: 0;">&bull;</span>' : ''}
-              <span class="stage-question-text" data-base-size="${qFontSize}" style="font-family: 'Playfair Display', Georgia, serif; font-size: ${qFontSize}; font-weight: 800; color: #000000; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
-                ${questionText}
-              </span>
-            </div>
+  if (arch === 'causal_pie') {
+    const factors = r.factors || [];
+    return `
+      <div style="border: 1.4px solid #000000; border-radius: 3px; padding: 6px 10px; margin-bottom: 6px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1.2px solid #000000; padding-bottom: 4px; margin-bottom: 6px;">
+          <span style="font-size: 8.3pt; font-weight: 900; text-transform: uppercase;">Task ${n}A &bull; Divide 100% Across Suffrage Drivers [A]–[D]</span>
+          <span style="font-size: 7.3pt; font-weight: 800; border: 1px solid #000000; padding: 1px 6px;">LIVE CLASS LAB: ${esc(r.live_room_code || 'PWB1')}</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 62mm 1fr; gap: 10px; align-items: center;">
+          <div style="text-align: center;">
+            <svg viewBox="0 0 220 205" style="width: 56mm; height: auto; display: block; margin: 0 auto;">
+              <line x1="110" y1="24" x2="110" y2="176" stroke="#64748b" stroke-width="1" stroke-dasharray="3 3"/>
+              <line x1="34" y1="100" x2="186" y2="100" stroke="#64748b" stroke-width="1" stroke-dasharray="3 3"/>
+              <line x1="56.3" y1="46.3" x2="163.7" y2="153.7" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="2 4"/>
+              <line x1="163.7" y1="46.3" x2="56.3" y2="153.7" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="2 4"/>
+              <circle cx="110" cy="100" r="76" fill="#ffffff" stroke="#000000" stroke-width="2.4"/>
+              <circle cx="110" cy="100" r="3.6" fill="#000000"/>
+              <text x="110" y="14" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" font-weight="900" fill="#000000">0%</text>
+              <text x="195" y="104" text-anchor="start" font-family="Inter, sans-serif" font-size="10" font-weight="800" fill="#000000">25%</text>
+              <text x="110" y="196" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="800" fill="#000000">50%</text>
+              <text x="24" y="104" text-anchor="end" font-family="Inter, sans-serif" font-size="10" font-weight="800" fill="#000000">75%</text>
+            </svg>
+            <div style="font-size: 7.2pt; font-weight: 700; margin-top: 2px;">Draw four labelled slices from the centre dot (total = 100%).</div>
           </div>
-          <div class="stage-writing-col" style="padding: 0 5px;">
-            <div class="ruled-line"></div>
-            <div class="ruled-line"></div>
-            <div class="ruled-line"></div>
-            <div class="ruled-line"></div></div>
-        </div>`;
-    })
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 7px;">
+            ${factors
+              .map(
+                (f) => `
+              <div style="border: 1.1px solid #000000; border-left: 3.5px solid #000000; padding: 6px 8px;">
+                <div style="display: flex; justify-content: space-between; align-items: baseline; font-size: 8pt; font-weight: 900; margin-bottom: 3px; gap: 4px;">
+                  <span>[${esc(f.code)}] ${esc(f.label)}</span>
+                  <span style="border: 1px solid #000000; padding: 0 4px; font-size: 7.3pt; min-width: 11mm; text-align: right;">____%</span>
+                </div>
+                <div style="font-size: 7.1pt; line-height: 1.3;">${esc(f.hint)}</div>
+              </div>`,
+              )
+              .join('')}
+          </div>
+        </div>
+      </div>
+      <div>
+        <div style="font-size: 8.4pt; font-weight: 900; margin-bottom: 2px;">Task ${n}B &bull; Defend Your Largest Causal Slice Before Writing Across the Gutter</div>
+        <div style="font-size: 7.4pt; font-style: italic; margin-bottom: 3px;">Why did your biggest slice outweigh the others in persuading Parliament in 1918—and how did peace, militancy, and war work interact?</div>
+        ${renderRuledLines(21, false)}
+      </div>`;
+  }
+
+  if (arch === 'weighing_pyramid') {
+    const cards = r.cards || [];
+    return `
+      <div style="margin-bottom: 7px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
+          <span style="font-size: 7.8pt; font-weight: 900; text-transform: uppercase;">Task ${n}A &bull; Six Building Blocks of the Welfare State &amp; NHS (Rank [1]–[6] Into Your Pyramid)</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5px 8px;">
+          ${cards
+            .map(
+              (c) => `
+            <div style="border: 1.1px solid #000000; border-left: 3.5px solid #000000; padding: 4.5px 8px; font-size: 7.7pt; font-weight: 800;">
+              ${esc(c)}
+            </div>`,
+            )
+            .join('')}
+        </div>
+      </div>
+
+      <div style="border: 1.3px solid #000000; padding: 8px 10px; margin-bottom: 8px; display: flex; flex-direction: column; align-items: center; gap: 7px;">
+        <div style="font-size: 7.6pt; font-weight: 900; text-transform: uppercase;">3-Tier Welfare State &amp; NHS Priority Pyramid</div>
+        <div style="width: 88mm; border: 1.6px solid #000000; padding: 6px 8px; text-align: center;">
+          <div style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase;">Tier 1 &bull; #1 Peak Turning Point (Most Decisive)</div>
+          <div style="height: 9mm; border-bottom: 0.9px solid #000000;"></div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; width: 138mm;">
+          <div style="border: 1.3px solid #000000; padding: 6px 8px; text-align: center;">
+            <div style="font-size: 7.2pt; font-weight: 800;">Tier 2 &bull; #2 Supporting Step</div>
+            <div style="height: 9mm; border-bottom: 0.9px solid #000000;"></div>
+          </div>
+          <div style="border: 1.3px solid #000000; padding: 6px 8px; text-align: center;">
+            <div style="font-size: 7.2pt; font-weight: 800;">Tier 2 &bull; #3 Supporting Step</div>
+            <div style="height: 9mm; border-bottom: 0.9px solid #000000;"></div>
+          </div>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; width: 100%;">
+          ${['#4 Foundation', '#5 Foundation', '#6 Foundation']
+            .map(
+              (lbl) => `
+            <div style="border: 1.1px solid #000000; padding: 5px 6px; text-align: center;">
+              <div style="font-size: 7pt; font-weight: 800;">Tier 3 &bull; ${lbl}</div>
+              <div style="height: 8.5mm; border-bottom: 0.9px solid #000000;"></div>
+            </div>`,
+            )
+            .join('')}
+        </div>
+      </div>
+
+      <div>
+        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task ${n}B &bull; Defend Your #1 Peak Cause Before Writing Your Essay Across the Gutter</div>
+        <div style="font-size: 7.4pt; font-style: italic; margin-bottom: 3px;">Justify your #1 choice and explain how wartime solidarity fed into Beveridge’s Five Giants, Attlee’s 1945 mandate, and Bevan’s 1948 NHS.</div>
+        ${renderRuledLines(19, false)}
+      </div>`;
+  }
+
+  if (arch === 'historiography_spectrum') {
+    const ip1 = r.interp1 || {};
+    const ip2 = r.interp2 || {};
+    const clues = r.evidenceSort || [];
+    return `
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 9px;">
+        <div style="border: 1.3px solid #000000; border-top: 3.5px solid #000000; padding: 7px 9px;">
+          <div style="font-size: 7.3pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.3px;">${esc(ip1.label || 'Interpretation 1')}</div>
+          <div style="font-size: 7.1pt; font-weight: 700; margin-bottom: 3px;">${esc(ip1.author || '')}</div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 8.1pt; line-height: 1.35;">${esc(ip1.extract || '')}</div>
+        </div>
+        <div style="border: 1.3px solid #000000; border-top: 3.5px solid #000000; padding: 7px 9px;">
+          <div style="font-size: 7.3pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.3px;">${esc(ip2.label || 'Interpretation 2')}</div>
+          <div style="font-size: 7.1pt; font-weight: 700; margin-bottom: 3px;">${esc(ip2.author || '')}</div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 8.1pt; line-height: 1.35;">${esc(ip2.extract || '')}</div>
+        </div>
+      </div>
+
+      <div style="border: 1.3px solid #000000; padding: 8px 10px; margin-bottom: 9px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
+          <span style="font-size: 7.8pt; font-weight: 900;">Task ${n}A &bull; Score Clues [1]–[6] Toward [F] Fryer (0) or [P] Patterson (10), Then Mark [X]:</span>
+          <span style="font-size: 7.1pt; font-weight: 800; border: 1px solid #000000; padding: 1px 6px;">LIVE CLASS LAB: ${esc(r.live_room_code || 'PWB3')}</span>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px 10px; margin-bottom: 6px;">
+          ${clues
+            .map(
+              (c, i) => `
+            <div style="display: flex; justify-content: space-between; align-items: center; gap: 6px; border-bottom: 0.9px solid #cbd5e1; padding: 2.5px 0; font-size: 7.2pt; font-weight: 700;">
+              <span>[${i + 1}] ${esc(c)}</span>
+              <span style="border: 1px solid #000000; padding: 0 5px; font-size: 6.9pt; white-space: nowrap;">Score: ___ /10</span>
+            </div>`,
+            )
+            .join('')}
+        </div>
+        <svg viewBox="0 0 560 50" style="width: 100%; height: auto; display: block;">
+          <line x1="25" y1="19" x2="535" y2="19" stroke="#000000" stroke-width="2.4"/>
+          ${Array.from({ length: 11 })
+            .map((_, i) => {
+              const x = 25 + i * 51;
+              const h = i % 5 === 0 ? 9 : 6;
+              return `<line x1="${x}" y1="${19 - h}" x2="${x}" y2="${19 + h}" stroke="#000000" stroke-width="${i % 5 === 0 ? '2' : '1.2'}"/>
+                <text x="${x}" y="42" font-family="Inter, sans-serif" font-size="10.2" font-weight="800" text-anchor="middle" fill="#000000">${i}</text>`;
+            })
+            .join('')}
+        </svg>
+        <div style="display: flex; justify-content: space-between; font-size: 7.1pt; font-weight: 800; text-transform: uppercase;">
+          <span>${esc(r.leftPole || '')}</span>
+          <span>${esc(r.rightPole || '')}</span>
+        </div>
+      </div>
+
+      <div>
+        <div style="font-size: 8.2pt; font-weight: 900; margin-bottom: 2px;">Task ${n}B &bull; Prove Your Verdict [X]: How Far Did Hostility Define 1950s Windrush Life?</div>
+        <div style="font-size: 7.3pt; font-style: italic; margin-bottom: 3px;">Cite two numbered clues above to weigh the 1948 Nationality Act and NHS recruitment against colour-bar bans and Notting Hill 1958.</div>
+        ${renderRuledLines(20, false)}
+      </div>`;
+  }
+
+  if (arch === 'map_and_source') {
+    const m = r.mapTask || {};
+    const boxes = m.boxes || [];
+    const s = r.sourceTask || {};
+    const mapB64 = getBase64Image(m.map_svg_url);
+    return `
+      <div style="display: grid; grid-template-columns: 92mm 1fr; gap: 9px; align-items: stretch; margin-bottom: 9px;">
+        <div style="border: 1.4px solid #000000; padding: 4px; display: flex; flex-direction: column; justify-content: space-between; align-items: center;">
+          <img src="${mapB64}" alt="${esc(m.map_alt || '')}" style="width: 100%; height: 64mm; object-fit: contain; display: block;">
+          <div style="font-size: 6.9pt; font-weight: 700; text-align: center; border-top: 0.9px solid #000000; padding-top: 2.5px; width: 100%;">
+            KS3 GIS Atlas: Post-War Protest Centres — Bristol (1963) &amp; Whitehall
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 5px;">
+          <div style="font-size: 7.7pt; font-weight: 900; text-transform: uppercase;">Task ${n}A &bull; Map Cross-Check: Bristol &rarr; Whitehall</div>
+          ${boxes
+            .map(
+              (bx) => `
+            <div style="border: 1.1px solid #000000; border-left: 3.5px solid #000000; padding: 5px 8px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+              <div style="font-size: 7.9pt; font-weight: 900;">${esc(bx.leg)}</div>
+              <div style="font-size: 7pt;">${esc(bx.placeholder)}</div>
+              <div style="border-bottom: 0.85px solid #000000; height: 5mm;"></div>
+            </div>`,
+            )
+            .join('')}
+        </div>
+      </div>
+
+      <div style="border: 1.4px solid #000000; border-left: 4px solid #000000; padding: 7px 10px; margin-bottom: 9px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 0.9px solid #000000; padding-bottom: 3px; margin-bottom: 4px;">
+          <span style="font-size: 7.4pt; font-weight: 900; text-transform: uppercase;">${esc(s.badge || 'Primary Record')}</span>
+          <span style="font-size: 7.2pt; font-weight: 800;">Task ${n}B &bull; ${esc(s.highlightPrompt || 'Underline Two Phrases')}</span>
+        </div>
+        <div style="font-size: 7.2pt; font-weight: 700; margin-bottom: 3px;">${esc(s.attribution || '')}</div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 8.6pt; line-height: 1.4;">${esc(s.extract || '')}</div>
+      </div>
+
+      <div>
+        <div style="font-size: 8.2pt; font-weight: 900; margin-bottom: 2px;">Task ${n}C &bull; Connect Paul Stephenson’s Statement &amp; Map Geography to 1965–1968 Law</div>
+        <div style="font-size: 7.3pt; font-style: italic; margin-bottom: 3px;">Quote one phrase from Stephenson above and explain how local boycott pressure reached MPs in Westminster.</div>
+        ${renderRuledLines(18, false)}
+      </div>`;
+  }
+
+  if (arch === 'living_graph') {
+    const events = r.events || [];
+    const yLabels = r.yAxisLabels || {};
+    const stageShortLines = [
+      '1952–57 Atomic|& H-Bomb Tests',
+      'Feb 1958 CND|& Holtom Sign',
+      'Apr 1958|52-Mi Aldermaston',
+      '1961–70 York|Bunker & Warning',
+      '1980–83 Protect|& Greenham Camp',
+    ];
+    return `
+      <div style="border: 1.4px solid #000000; padding: 8px 10px; margin-bottom: 10px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1.1px solid #000000; padding-bottom: 3px; margin-bottom: 5px;">
+          <span style="font-size: 7.9pt; font-weight: 900; text-transform: uppercase;">Task ${n}A &bull; Plot Public Nuclear Anxiety &amp; Protest (0–10), Join With a Ruler &amp; Circle Peak Point</span>
+          <span style="font-size: 7.2pt; font-weight: 800; border: 1px solid #000000; padding: 1px 6px;">LIVE CLASS LAB: ${esc(r.live_room_code || 'PWB5')}</span>
+        </div>
+        <svg viewBox="0 0 920 390" style="width: 100%; height: auto; display: block;">
+          ${Array.from({ length: 11 })
+            .map((_, idx) => {
+              const val = 10 - idx;
+              const y = 20 + idx * 30;
+              const isEven = val % 2 === 0;
+              const lbl = yLabels[val] || yLabels[String(val)] || String(val);
+              return `
+                <line x1="194" y1="${y}" x2="902" y2="${y}" stroke="${isEven ? '#000000' : '#94a3b8'}" stroke-width="${val === 0 ? '2.1' : isEven ? '0.9' : '0.6'}" ${val === 0 ? '' : isEven ? 'stroke-dasharray="4 3"' : 'stroke-dasharray="2 4"'}/>
+                <text x="186" y="${y + 3.5}" font-family="Inter, sans-serif" font-size="${isEven ? '9.8' : '8.8'}" font-weight="${isEven ? '800' : '600'}" text-anchor="end" fill="#000000">${esc(lbl)}</text>`;
+            })
+            .join('')}
+          <line x1="194" y1="14" x2="194" y2="322" stroke="#000000" stroke-width="2.2"/>
+          <text x="14" y="170" font-family="Inter, sans-serif" font-size="10.2" font-weight="900" text-anchor="middle" transform="rotate(-90 14,170)" fill="#000000">PUBLIC NUCLEAR ANXIETY &amp; PROTEST (0–10)</text>
+          ${events
+            .slice(0, 5)
+            .map((ev, i) => {
+              const x = 258 + i * 148;
+              const [line1, line2] = (stageShortLines[i] || String(ev.label || '')).split('|');
+              return `
+                <line x1="${x}" y1="20" x2="${x}" y2="327" stroke="#000000" stroke-width="1.2"/>
+                <circle cx="${x}" cy="320" r="3.8" fill="#000000"/>
+                <text x="${x}" y="346" font-family="Inter, sans-serif" font-size="10.8" font-weight="900" text-anchor="middle" fill="#000000">Stage ${esc(ev.stage)}</text>
+                <text x="${x}" y="363" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#000000">${esc(line1 || '')}</text>
+                ${line2 ? `<text x="${x}" y="378" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" fill="#000000">${esc(line2)}</text>` : ''}`;
+            })
+            .join('')}
+        </svg>
+      </div>
+      <div>
+        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task ${n}B &bull; Defend Your Peak Spike: When Did Nuclear Dread Most Grip British Culture?</div>
+        <div style="font-size: 7.4pt; font-style: italic; margin-bottom: 4px;">Compare CND’s 1958 Aldermaston marches, the hidden 1961 York Bunker, and Greenham Common’s reaction to 1980 Protect and Survive.</div>
+        ${renderRuledLines(18, false)}
+      </div>`;
+  }
+
+  // myth_reality_capstone (Enquiry 6)
+  const myths = r.myths || [];
+  return `
+    <div style="border: 1.4px solid #000000; padding: 6px 9px; margin-bottom: 8px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1.1px solid #000000; padding-bottom: 4px; margin-bottom: 6px;">
+        <span style="font-size: 8.1pt; font-weight: 900; text-transform: uppercase;">Task ${n}A &bull; Unit Myth-Buster Grid (1897–1995): Tick Your Verdict &amp; Log Archival Proof</span>
+        <span style="font-size: 7.1pt; font-weight: 800; border: 1px solid #000000; padding: 1px 6px;">UNIT CAPSTONE CHECK</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px;">
+        ${myths
+          .map(
+            (m, i) => `
+          <div style="border: 1.1px solid #000000; border-left: 3.5px solid #000000; padding: 5px 8px;">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 3px;">
+              <div style="font-size: 7.8pt; font-weight: 900; line-height: 1.25;">${esc(m.myth)}</div>
+              <div style="font-size: 7pt; font-weight: 800; white-space: nowrap; flex-shrink: 0;">&#9744; False &nbsp; &#9744; Partly True</div>
+            </div>
+            <div style="font-size: 7.1pt; font-weight: 700; display: flex; align-items: flex-end; gap: 6px;">
+              <span style="white-space: nowrap;">Archival Proof (${i + 1}):</span>
+              <span style="flex: 1; border-bottom: 0.85px solid #000000; height: 6.5mm;"></span>
+            </div>
+            <div style="border-bottom: 0.85px solid #000000; height: 6.5mm;"></div>
+          </div>`,
+          )
+          .join('')}
+      </div>
+    </div>
+
+    <div>
+      <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task ${n}B &bull; Plan Your Capstone Balance Across the Gutter (Grassroots Protest vs Parliament &amp; Crises)</div>
+      <div style="font-size: 7.3pt; font-style: italic; margin-bottom: 3px;">Compare Dagenham (1968), Grunwick (1976), LGSM (1984), and DAN (1993) with Westminster allies like Barbara Castle and earlier wins.</div>
+      ${renderRuledLines(18, false)}
+    </div>`;
+}
+
+function renderThinkingLabVersoPage(cfg) {
+  const pageNum = cfg.basePage + 2;
+  const r = cfg.recto || {};
+  return `
+  <div class="page page-container verso-page" id="page-${pageNum}">
+    <div class="page-body-full">
+      <div>
+        <div class="wb-header-bar">
+          <div style="flex: 1;">
+            <div class="wb-kicker">Enquiry ${cfg.lessonNum} &bull; ${esc(r.kicker || 'Deep Thinking Lab')}</div>
+            <h2 class="wb-h1" style="font-size: 13pt;">${esc(r.title || cfg.title)}</h2>
+            ${r.cornellBridge ? `<div style="font-size: 7.4pt; font-weight: 600; margin-top: 2px;"><strong>From Your Notes (pp. ${cfg.basePage}–${cfg.basePage + 1}):</strong> ${esc(r.cornellBridge)}</div>` : ''}
+          </div>
+          <div class="wb-pill-box">Thinking Lab &rarr; Writing (p. ${pageNum + 1})</div>
+        </div>
+        ${renderThinkingLabGraphicHtml(cfg)}
+      </div>
+      ${renderFooterStrip(pageNum, `Enquiry ${cfg.lessonNum}: Thinking Lab • Now turn across the gutter to write your answer on Page ${pageNum + 1}.`)}
+    </div>
+  </div>`;
+}
+
+// ============================================================================
+// EXTENDED WRITING PAGE (P+3 RECTO: pp. 7, 11, 15, 21, 25, 29)
+// ONLY place carrying .recto-task-stem so Parity Linter asserts exact 6/6!
+// ============================================================================
+function renderExtendedWritingRectoPage(cfg) {
+  const pageNum = cfg.basePage + 3;
+  const rp = cfg.rightPage;
+  const archKey = (cfg.recto && cfg.recto.archetype) || 'default';
+  const connectives = NEUTRAL_CONNECTIVES[archKey] || NEUTRAL_CONNECTIVES.default;
+  const wbChips = (rp.wordBank || [])
+    .map((w) => `<span class="wb-word-chip">${esc(w)}</span>`)
     .join('');
 
-  const isEven = pageNum % 2 === 0;
-  const pageClass = isEven ? 'verso-page' : 'recto-page';
+  const stripHtml = (rp.structureStrip || [])
+    .slice(0, 3)
+    .map(
+      (st) => `
+      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
+        <strong style="text-transform: uppercase;">${esc(st.col)}:</strong> ${esc(st.prompt)}
+      </div>`,
+    )
+    .join('');
+
+  const lineCount = rp.structureStrip.length >= 3 ? 25 : 26;
 
   return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • CHRONOLOGICAL INQUIRY SPINE -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
+  <div class="page page-container recto-page" id="page-${pageNum}">
     <div class="page-body-full">
-      
-      <!-- Lesson Header with Inquiry Question Title & 14mm Micro-QR -->
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 3px; margin-bottom: 4px; display: flex; justify-content: space-between; align-items: flex-start; gap: 8px;">
-        <div style="flex: 1; min-width: 0;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.4pt; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; background: #ffffff; color: #000000; border: 1.5px solid #000000; padding: 2px 8px; border-radius: 2px;">
-              ENQUIRY ${cfg.lessonNum} &bull; ${isThematic ? `${cfg.stages.length}-STAGE ENQUIRY ROADMAP` : 'LESSON NOTEBOOK'}
-            </span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 800; text-transform: uppercase; color: #000000;">
-              KEY STAGE 3 &bull; RIGHTS, PROTEST, AND POST-WAR BRITAIN: 1900–PRESENT
-            </span>
-          </div>
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 13.0pt; color: #000000; margin: 2px 0 2px 0; font-weight: 900; line-height: 1.22;">
-            ${cfg.enquiryQuestion}
-          </h2>
-        </div>
-        ${renderVersoLessonQr({ unitId: 'post_war_britain', lessonId: cfg.id || `lesson_${cfg.lessonNum}` })}
-      </div>
-
-      <!-- Chronological Inquiry Spine & Note-Taking Canvas -->
-      <div style="flex: 1; display: flex; flex-direction: column; min-height: 0; margin-top: 1px;">
-        <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 0;">
-          ${stagesHtml}
-        </div>
-      </div>
-
-      ${renderFooterStrip(pageNum, cfg.leftPageQuip, 16)}
-    </div>
-  </div>`;
-}
-
-function renderSpellingsStrip() {
-  return `<div class="spellings-strip" style="border-top: 1px solid #000000; padding: 2.5px 2px 1.5px 2px; margin-top: 2px; display: flex; align-items: baseline; gap: 8px; font-family: 'Inter', sans-serif; font-size: 7.2pt; color: #000000; flex-shrink: 0;">
-  <strong style="font-weight: 900; text-transform: uppercase; letter-spacing: 0.3px; white-space: nowrap;">Key Terms / Spellings:</strong>
-  <span style="flex: 1; display: flex; align-items: baseline; gap: 3px;"><strong>1.</strong><span style="flex: 1; border-bottom: 0.9px solid #000000; height: 3.8mm;"></span></span>
-  <span style="flex: 1; display: flex; align-items: baseline; gap: 3px;"><strong>2.</strong><span style="flex: 1; border-bottom: 0.9px solid #000000; height: 3.8mm;"></span></span>
-  <span style="flex: 1; display: flex; align-items: baseline; gap: 3px;"><strong>3.</strong><span style="flex: 1; border-bottom: 0.9px solid #000000; height: 3.8mm;"></span></span>
-  <span style="flex: 1; display: flex; align-items: baseline; gap: 3px;"><strong>4.</strong><span style="flex: 1; border-bottom: 0.9px solid #000000; height: 3.8mm;"></span></span>
-</div>`;
-}
-
-function renderRightPage(cfg, pageNum) {
-  const isEven = pageNum % 2 === 0;
-  const pageClass = isEven ? 'verso-page' : 'recto-page';
-  const rp = cfg.rightPage;
-
-  if (rp.type === 'single_12') {
-    // 12-MARK CAUSAL / EVALUATIVE ESSAY WRITING
-    return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • 12-MARK EXTENDED ESSAY -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      <!-- Exam Header -->
-      <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #0f284e; padding-bottom: 3px; margin-bottom: 5px;">
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 11pt; color: #0f284e; margin: 0; font-weight: 800;">
-          ${rp.tariff}
-        </h2>
-        <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; background: #0f284e; color: #ffffff; padding: 1.5px 6px; border-radius: 2px;">
-          ${rp.badge || 'EXTENDED WRITING PRACTICE'}
-        </span>
-      </div>
-
-      <!-- Question Stem & Stimulus Box -->
-      <div style="border: 1px solid #0f284e; border-left: 3.5px solid #0f284e; border-radius: 3px; padding: 5px 8px; background: #f0f4f9; margin-bottom: 5px;">
-        <div style="font-family: 'Playfair Display', serif; font-size: 8.8pt; font-weight: 800; color: #0f284e; margin-bottom: 3px; line-height: 1.25;">
-          ${rp.examStem || rp.question}
-        </div>
-        ${
-          rp.stimulus
-            ? `
-        <div style="display: flex; align-items: center; gap: 8px; font-family: 'Inter', sans-serif; font-size: 7.4pt; color: #1e293b;">
-          <strong style="color: #0f284e;">Stimulus:</strong>
-          <span style="border: 1px solid #0f284e; padding: 1px 6px; border-radius: 2px; font-weight: 700; color: #0f284e; background: #ffffff;">${rp.stimulus[0]}</span>
-          <span style="border: 1px solid #0f284e; padding: 1px 6px; border-radius: 2px; font-weight: 700; color: #0f284e; background: #ffffff;">${rp.stimulus[1]}</span>
-          <span style="font-style: italic; color: #475569;">(Support each factor with your own precise historical evidence)</span>
-        </div>`
-            : ''
-        }
-      </div>
-
-      <!-- Connectives & Key Vocabulary Bank -->
-      <div style="border: 1px solid #0f284e; border-radius: 3px; padding: 5px 8px; background: #ffffff; margin-bottom: 6px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
-        <div>
-          <strong style="font-family: 'Inter', sans-serif; font-size: 7.2pt; text-transform: uppercase; display: block; margin-bottom: 2px; color: #0f284e;">Analytical Connectives:</strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-style: italic; line-height: 1.22; display: block; color: #1e293b;">${rp.connectives}</span>
-        </div>
-        <div>
-          <strong style="font-family: 'Inter', sans-serif; font-size: 7.2pt; text-transform: uppercase; display: block; margin-bottom: 2px; color: #0f284e;">Key Vocabulary Bank:</strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; line-height: 1.22; display: block; color: #1e293b;">${rp.wordBank}</span>
-        </div>
-      </div>
-
-      <!-- Ruled Task Lines for Extended Writing (25 Lines • Matching GCSE 7.8mm pitch) -->
-      <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-style: italic; color: #222222; margin-bottom: 2px;">
-        <strong style="color: #0f284e;">Task:</strong> Using the vocabulary and connectives above, write your analytical response below:
-      </div>
-      <div style="display: flex; flex-direction: column; gap: 0; margin-bottom: 4px; flex: 1; min-height: 0;">
-        ${Array(19).fill('<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>').join('')}
-      </div>
-
-      ${renderSpellingsStrip()}
-
-      ${renderFooterStrip(pageNum, cfg.rightPageQuip, 16)}
-    </div>
-  </div>`;
-  } else if (rp.type === 'interpretations') {
-    // DUAL HISTORIOGRAPHICAL INTERPRETATIONS WRITING
-    return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • CONTRASTING INTERPRETATIONS -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      <!-- Exam Header -->
-      <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #0f284e; padding-bottom: 3px; margin-bottom: 4px;">
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 10.5pt; color: #0f284e; margin: 0; font-weight: 800;">
-          ${rp.tariff}
-        </h2>
-        <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; background: #0f284e; color: #ffffff; padding: 1.5px 6px; border-radius: 2px;">
-          HISTORIOGRAPHICAL ANALYSIS
-        </span>
-      </div>
-
-      <!-- Competing Historical Interpretations Box -->
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 4px;">
-        <div style="border: 1.2px solid #0f284e; border-radius: 3px; padding: 4px 6px; background: #fdfbf7;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; color: #0f284e; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 1.5px; margin-bottom: 2px;">
-            Interpretation 1 &bull; ${rp.interpretation1.author}
-          </div>
-          <div style="font-family: 'Georgia', serif; font-size: 6.9pt; font-style: italic; color: #1e293b; line-height: 1.22;">
-            ${rp.interpretation1.text}
-          </div>
-        </div>
-        <div style="border: 1.2px solid #0f284e; border-radius: 3px; padding: 4px 6px; background: #f0f4f9;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; color: #0f284e; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 1.5px; margin-bottom: 2px;">
-            Interpretation 2 &bull; ${rp.interpretation2.author}
-          </div>
-          <div style="font-family: 'Georgia', serif; font-size: 6.9pt; font-style: italic; color: #1e293b; line-height: 1.22;">
-            ${rp.interpretation2.text}
-          </div>
-        </div>
-      </div>
-
-      <!-- Task B: Question 3(b) (14 Lines) -->
-      <div style="border-bottom: 1.5px solid #0f284e; padding-bottom: 3px; margin-bottom: 4px; flex: 1.15; display: flex; flex-direction: column; min-height: 0;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px;">
-          <div style="font-family: 'Playfair Display', serif; font-size: 8.2pt; font-weight: 800; color: #0f284e;">
-            ${rp.questionB}
-          </div>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; background: #0f284e; color: #ffffff; padding: 1px 5px; border-radius: 2px; text-transform: uppercase;">
-            PART B
-          </span>
-        </div>
-        <div style="display: flex; flex-direction: column; gap: 0; flex: 1; min-height: 0;">
-          ${Array(9).fill('<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>').join('')}
-        </div>
-      </div>
-
-      <!-- Task C: Question 3(c) (12 Lines) -->
-      <div style="flex: 1.15; display: flex; flex-direction: column; justify-content: space-between; min-height: 0;">
-        <div style="display: flex; flex-direction: column; flex: 1; min-height: 0;">
-          <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px;">
-            <div style="font-family: 'Playfair Display', serif; font-size: 8.2pt; font-weight: 800; color: #0f284e;">
-              ${rp.questionC}
+      <div>
+        <div class="wb-header-bar">
+          <div style="flex: 1;">
+            <div class="wb-kicker">Enquiry ${cfg.lessonNum} &bull; ${esc(rp.tariff)}</div>
+            <div class="recto-task-stem" style="font-family: 'Playfair Display', Georgia, serif; font-size: 11pt; font-weight: 900; line-height: 1.22; margin-top: 2px;">
+              ${esc(rp.question)}
             </div>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; background: #0f284e; color: #ffffff; padding: 1px 5px; border-radius: 2px; text-transform: uppercase;">
-              PART C
-            </span>
           </div>
-          <div style="display: flex; flex-direction: column; gap: 0; flex: 1; min-height: 0; margin-bottom: 3px;">
-            ${Array(9).fill('<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>').join('')}
+          <div class="wb-pill-box">Use pp. ${cfg.basePage}–${cfg.basePage + 2} Evidence</div>
+        </div>
+
+        <div style="border: 1.2px solid #000000; padding: 5px 8px; margin-bottom: 5px;">
+          <div style="display: grid; grid-template-columns: repeat(${Math.min(3, Math.max(1, rp.structureStrip.length))}, 1fr); gap: 8px; margin-bottom: 5px;">
+            ${stripHtml}
+          </div>
+          <div style="border-top: 0.9px solid #000000; padding-top: 4px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px;">
+            <span style="font-size: 6.9pt; font-weight: 900; text-transform: uppercase; margin-right: 3px;">Word Bank:</span>
+            ${wbChips}
+          </div>
+          <div style="border-top: 0.8px dashed #64748b; margin-top: 4px; padding-top: 3px; font-size: 6.9pt; font-style: italic;">
+            <strong>Connectives:</strong> ${connectives}
           </div>
         </div>
+
+        ${renderRuledLines(lineCount, true)}
       </div>
 
-      ${renderSpellingsStrip()}
-
-      ${renderFooterStrip(pageNum, cfg.rightPageQuip, 16)}
+      <div>
+        <div style="display: flex; justify-content: space-between; font-size: 7pt; font-weight: 800; border-top: 1px solid #000000; padding: 3px 0 2px 0;">
+          <span>Self-Check: &#9744; Clear Opening Point</span>
+          <span>&#9744; Precise Dates &amp; Word-Bank Evidence</span>
+          <span>&#9744; Causal Link &ldquo;Because / Consequently&rdquo;</span>
+        </div>
+        ${renderFooterStrip(pageNum, `Enquiry ${cfg.lessonNum} Extended Writing • Log your key takeaway on the Mind-Map Spine (pp. 2–3).`)}
+      </div>
     </div>
   </div>`;
-  } else if (rp.type === 'equal_split') {
-    // TWO EQUAL-WEIGHT 8-MARK QUESTIONS (PART A + PART B)
-    const partA = rp.partA || {};
-    const partB = rp.partB || {};
+}
 
-    return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • DUAL 8-MARK SKILLS PRACTICE -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
+// ============================================================================
+// SHEET 8 PHYSICAL STAPLED CENTREFOLD: CONTRASTING VISUALS (pp. 16–17)
+// 1951 Festival of Britain Cover vs May 1963 Bristol Student Solidarity March
+// ============================================================================
+function renderCentrefoldArtworksSpread() {
+  const leftImg = getBase64Image('/images/post_war_britain_cover.jpg');
+  const rightImg = getBase64Image('/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg');
+
+  const qrLeft = generateQrSvg(`${HUB_BASE}/?unit=post_war_britain&lesson=2&tour=pwb_cf_festival_britain_1951`, 64);
+  const qrRight = generateQrSvg(`${HUB_BASE}/?unit=post_war_britain&lesson=4&tour=pwb_cf_bristol_march_1963`, 64);
+
+  const page16 = `
+  <div class="page page-container verso-page" id="page-16">
     <div class="page-body-full">
-      
-      <!-- PART A: QUESTION 1 [8 MARKS] -->
-      <div style="border-bottom: 1.5px solid #0f284e; padding-bottom: 3px; margin-bottom: 4px; flex: 1.1; display: flex; flex-direction: column; min-height: 0;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px;">
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 9.6pt; color: #0f284e; margin: 0; font-weight: 800;">
-            ${partA.tariff || 'Question 1: Narrative Account [8 marks]'}
-          </h2>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; background: #0f284e; color: #ffffff; padding: 1px 5px; border-radius: 2px; text-transform: uppercase;">
-            ${partA.badge || 'PART A &bull; NARRATIVE'}
-          </span>
+      <div>
+        <div class="wb-header-bar">
+          <div style="flex: 1;">
+            <div class="wb-kicker">Physical Centrefold Spread (Left) &bull; Visual A: May 1951 &bull; Post-War Civic Optimism</div>
+            <h2 class="wb-h1" style="font-size: 12.6pt;">Look &rarr; Listen &rarr; Annotate: Festival of Britain Cover (1951)</h2>
+          </div>
+          <div class="wb-pill-box">Centrefold Step 1 of 3</div>
         </div>
-        <p style="font-family: 'Playfair Display', serif; font-size: 8.2pt; font-weight: 800; color: #0f284e; margin: 0 0 2px 0; line-height: 1.22;">
-          ${partA.question || ''}
-        </p>
-        ${
-          partA.stimulus
-            ? `
-        <div style="display: flex; align-items: center; gap: 6px; font-family: 'Inter', sans-serif; font-size: 7.0pt; color: #1e293b; margin-bottom: 2.5px;">
-          <strong style="color: #0f284e;">Stimulus:</strong>
-          <span style="border: 1px solid #0f284e; padding: 0.5px 5px; border-radius: 2px; font-weight: 700; color: #0f284e; background: #f0f4f9;">${partA.stimulus[0]}</span>
-          <span style="border: 1px solid #0f284e; padding: 0.5px 5px; border-radius: 2px; font-weight: 700; color: #0f284e; background: #f0f4f9;">${partA.stimulus[1]}</span>
-        </div>`
-            : ''
-        }
-        <div style="border: 1px solid #0f284e; border-radius: 3px; padding: 2.5px 6px; background: #f0f4f9; margin-bottom: 3px; font-family: 'Inter', sans-serif; font-size: 6.7pt; line-height: 1.22;">
-          ${partA.connectives ? `<div><strong style="color: #0f284e;">Analytical Connectives:</strong> <em style="color: #1e293b;">${partA.connectives}</em></div>` : ''}
-          ${partA.wordBank ? `<div style="margin-top: 1.5px;"><strong style="color: #0f284e;">Key Terms:</strong> <span style="color: #1e293b;">${partA.wordBank}</span></div>` : ''}
-        </div>
-        <div style="display: flex; flex-direction: column; gap: 0; flex: 1; min-height: 0;">
-          ${Array(11).fill('<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>').join('')}
-        </div>
-      </div>
 
-      <!-- PART B: QUESTION 2 [8 MARKS] -->
-      <div style="flex: 1.1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0;">
-        <div style="display: flex; flex-direction: column; flex: 1; min-height: 0;">
-          <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px;">
-            <h2 style="font-family: 'Playfair Display', serif; font-size: 9.6pt; color: #0f284e; margin: 0; font-weight: 800;">
-              ${partB.tariff || 'Question 2: Structured Writing [8 marks]'}
-            </h2>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; background: #0f284e; color: #ffffff; padding: 1px 5px; border-radius: 2px; text-transform: uppercase;">
-              ${partB.badge || 'PART B &bull; IMPORTANCE'}
-            </span>
-          </div>
-          <p style="font-family: 'Playfair Display', serif; font-size: 8.2pt; font-weight: 800; color: #0f284e; margin: 0 0 2px 0; line-height: 1.22;">
-            ${partB.question || ''}
-          </p>
-          ${
-            partB.stimulus
-              ? `
-          <div style="display: flex; align-items: center; gap: 6px; font-family: 'Inter', sans-serif; font-size: 7.0pt; color: #1e293b; margin-bottom: 2.5px;">
-            <strong style="color: #0f284e;">Stimulus:</strong>
-            <span style="border: 1px solid #0f284e; padding: 0.5px 5px; border-radius: 2px; font-weight: 700; color: #0f284e; background: #f0f4f9;">${partB.stimulus[0]}</span>
-            <span style="border: 1px solid #0f284e; padding: 0.5px 5px; border-radius: 2px; font-weight: 700; color: #0f284e; background: #f0f4f9;">${partB.stimulus[1]}</span>
-          </div>`
-              : ''
-          }
-          <div style="border: 1px solid #0f284e; border-radius: 3px; padding: 2.5px 6px; background: #f0f4f9; margin-bottom: 3px; font-family: 'Inter', sans-serif; font-size: 6.7pt; line-height: 1.22;">
-            ${partB.connectives ? `<div><strong style="color: #0f284e;">Analytical Connectives:</strong> <em style="color: #1e293b;">${partB.connectives}</em></div>` : ''}
-            ${partB.wordBank ? `<div style="margin-top: 1.5px;"><strong style="color: #0f284e;">Key Terms:</strong> <span style="color: #1e293b;">${partB.wordBank}</span></div>` : ''}
-          </div>
-          <div style="display: flex; flex-direction: column; gap: 0; flex: 1; min-height: 0; margin-bottom: 3px;">
-            ${Array(11).fill('<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>').join('')}
+        <div style="border: 1.6px solid #000000; padding: 4px; margin-bottom: 6px; display: flex; flex-direction: column; align-items: center;">
+          <img src="${leftImg}" alt="Official Festival of Britain 1951 South Bank Guide Cover by Abram Games" style="width: 100%; height: 86mm; object-fit: contain; display: block;">
+          <div style="font-size: 7pt; font-weight: 700; line-height: 1.25; border-top: 0.9px solid #000000; padding-top: 3px; width: 100%; text-align: center;">
+            <strong>Abram Games / HMSO</strong>, <em>Official Guide: Festival of Britain South Bank Exhibition</em> (May 1951) &bull; Crown Copyright Expired (Public Domain)
           </div>
         </div>
-      </div>
 
-      ${renderSpellingsStrip()}
+        <div style="display: grid; grid-template-columns: 1fr 78mm; gap: 8px; margin-bottom: 6px; align-items: stretch;">
+          <div style="border: 1.3px solid #000000; padding: 7px 9px;">
+            <div style="font-size: 7.7pt; font-weight: 900; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 3px; margin-bottom: 5px;">
+              1. LOOK &bull; Circle &amp; Label 3 Clues On This Cover
+            </div>
+            <div style="font-size: 7.6pt; line-height: 1.44;">
+              <div style="margin-bottom: 3px;"><strong>&#9711; Clue 1 (Compass Star):</strong> Bold four-point star proclaims modern science &amp; recovery.</div>
+              <div style="margin-bottom: 3px;"><strong>&#9711; Clue 2 (Britannia Helmet):</strong> Classical figure links post-war progress to island pride.</div>
+              <div><strong>&#9711; Clue 3 (Bright Bunting):</strong> Red, white &amp; blue flags cheer a nation still using ration books.</div>
+            </div>
+          </div>
 
-      ${renderFooterStrip(pageNum, cfg.rightPageQuip, 16)}
-    </div>
-  </div>`;
-  } else {
-    // TWO-PART ROTATING SKILLS WRITING (SPLIT: PART A + PART B)
-    const partA = rp.partA || {};
-    const partB = rp.partB || {};
-
-    return `
-  <!-- LESSON SPREAD: ${isEven ? 'LEFT PAGE (VERSO)' : 'RIGHT PAGE (RECTO)'} • ROTATING DISCIPLINARY SKILLS -->
-  <div class="page page-container ${pageClass}" id="page-${pageNum}" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      
-      <!-- PART A: SHORT-FORM DISCIPLINARY PRACTICE [4 OR 8 MARKS] -->
-      <div style="border-bottom: 1.5px solid #0f284e; padding-bottom: 4px; margin-bottom: 5px;">
-        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 3px;">
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 10pt; color: #0f284e; margin: 0; font-weight: 800;">
-            ${partA.tariff || 'Question 1: Disciplinary Drill'}
-          </h2>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7pt; font-weight: 800; background: #0f284e; color: #ffffff; border: 1px solid #0f284e; padding: 1px 5px; border-radius: 2px; text-transform: uppercase;">
-            ${partA.badge || 'FEATURE DRILL'}
-          </span>
+          <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 5px;">
+            <div style="border: 1.4px solid #000000; padding: 6px 8px; display: flex; gap: 8px; align-items: center;">
+              <div style="width: 18mm; height: 18mm; padding: 1.5px; border: 1px solid #000000; flex-shrink: 0;">${qrLeft}</div>
+              <div style="font-size: 7.3pt; line-height: 1.3;">
+                <div style="font-weight: 900; text-transform: uppercase; font-size: 7.6pt;">2. LISTEN &bull; Tour A</div>
+                <div style="font-weight: 700;">Male Historian</div>
+                <div style="font-size: 6.9pt;">Opens <em>Festival 1951 Guide</em> straight onto your phone.</div>
+              </div>
+            </div>
+            <div style="border: 1.1px solid #000000; padding: 6px 8px; font-size: 7.2pt; line-height: 1.34; flex: 1; display: flex; align-items: center;">
+              <div><strong>Context:</strong> Commissioned by Attlee’s government six years after WWII to showcase the new Welfare State and modern British industry.</div>
+            </div>
+          </div>
         </div>
-        <p style="font-family: 'Playfair Display', serif; font-size: 8.2pt; font-weight: 800; color: #0f284e; margin: 0 0 2px 0;">
-          ${partA.question || ''}
-        </p>
-        <div class="ruled-lines-block">
-          <div class="task-line"></div>
-          <div class="task-line"></div>
-          <div class="task-line"></div>
-          <div class="task-line"></div>
-        </div>
-      </div>
 
-      <!-- PART B: EXTENDED SKILL WRITING [4, 8 OR 12 MARKS] -->
-      <div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0;">
         <div>
-          <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.5px solid #0f284e; padding-bottom: 2px; margin-bottom: 3px;">
-            <h2 style="font-family: 'Playfair Display', serif; font-size: 10pt; color: #0f284e; margin: 0; font-weight: 800;">
-              ${partB.tariff || 'Question 2: Structured Writing'}
-            </h2>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7pt; font-weight: 800; background: #0f284e; color: #ffffff; padding: 1px 5px; border-radius: 2px; text-transform: uppercase;">
-              ${partB.badge || 'STRUCTURED WRITING'}
-            </span>
-          </div>
-          <p style="font-family: 'Playfair Display', serif; font-size: 8.4pt; font-weight: 800; color: #0f284e; margin: 0 0 3px 0; line-height: 1.25;">
-            ${partB.question || ''}
-          </p>
-          ${
-            partB.stimulus
-              ? `
-          <div style="display: flex; align-items: center; gap: 6px; font-family: 'Inter', sans-serif; font-size: 7.2pt; color: #1e293b; margin-bottom: 3px;">
-            <strong style="color: #0f284e;">Stimulus:</strong>
-            <span style="border: 1px solid #0f284e; padding: 0.5px 5px; border-radius: 2px; font-weight: 700; color: #0f284e; background: #f0f4f9;">${partB.stimulus[0]}</span>
-            <span style="border: 1px solid #0f284e; padding: 0.5px 5px; border-radius: 2px; font-weight: 700; color: #0f284e; background: #f0f4f9;">${partB.stimulus[1]}</span>
-          </div>`
-              : ''
-          }
+          <div style="font-size: 8pt; font-weight: 900; margin-bottom: 2px;">Step 2 Notes (Visual A &bull; 1951): What optimistic story did Labour want Britons and tourists to believe in 1951?</div>
+          ${renderRuledLines(15, false)}
+        </div>
+      </div>
+      ${renderFooterStrip(16, 'Sheet 8 Physical Centrefold (Left) • Look across the staple to the May 1963 Bristol Solidarity March on Page 17.')}
+    </div>
+  </div>`;
 
-          <!-- Connectives & Word Bank -->
-          <div style="border: 1px solid #0f284e; border-radius: 3px; padding: 4px 7px; background: #f0f4f9; margin-bottom: 4px; font-family: 'Inter', sans-serif; font-size: 6.8pt; line-height: 1.24;">
-            <div><strong style="color: #0f284e;">Analytical Connectives:</strong> <em style="color: #1e293b;">${partB.connectives}</em></div>
-            <div style="margin-top: 2px;"><strong style="color: #0f284e;">Key Terms:</strong> <span style="color: #1e293b;">${partB.wordBank}</span></div>
+  const page17 = `
+  <div class="page page-container recto-page" id="page-17">
+    <div class="page-body-full">
+      <div>
+        <div class="wb-header-bar">
+          <div style="flex: 1;">
+            <div class="wb-kicker">Physical Centrefold Spread (Right) &bull; Visual B: May 1963 &bull; Grassroots Civil Rights</div>
+            <h2 class="wb-h1" style="font-size: 12.6pt;">Look &rarr; Listen &rarr; Compare: Bristol Boycott March (1963)</h2>
+          </div>
+          <div class="wb-pill-box">Centrefold Steps 2 &amp; 3</div>
+        </div>
+
+        <div style="border: 1.6px solid #000000; padding: 4px; margin-bottom: 7px; display: flex; flex-direction: column; align-items: center;">
+          <img src="${rightImg}" alt="University of Bristol Student Solidarity March Supporting the Bus Boycott (May 1963)" style="width: 100%; height: 84mm; object-fit: contain; display: block;">
+          <div style="font-size: 7pt; font-weight: 700; line-height: 1.25; border-top: 0.9px solid #000000; padding-top: 3px; width: 100%; text-align: center;">
+            <strong>Bristol Archives</strong>, <em>University Students Marching in Support of the Bristol Bus Boycott</em> (May 1963) &bull; Verified Public Domain Archive
           </div>
         </div>
 
-        <!-- Ruled Writing Lines (18 Lines • Matching GCSE 7.8mm pitch) -->
-        <div style="display: flex; flex-direction: column; gap: 0; margin-bottom: 4px; flex: 1; min-height: 0;">
-          ${Array(16).fill('<div class="task-line" style="flex: 1; min-height: 0; border-bottom: 1.2px solid #000000; box-sizing: border-box; margin: 0;"></div>').join('')}
+        <div style="display: grid; grid-template-columns: 1fr 78mm; gap: 8px; margin-bottom: 7px; align-items: stretch;">
+          <div style="border: 1.3px solid #000000; padding: 7px 9px;">
+            <div style="font-size: 7.7pt; font-weight: 900; text-transform: uppercase; border-bottom: 1px solid #000000; padding-bottom: 3px; margin-bottom: 5px;">
+              1. LOOK &bull; Circle &amp; Label 3 Clues In This Photo
+            </div>
+            <div style="font-size: 7.6pt; line-height: 1.44;">
+              <div style="margin-bottom: 3px;"><strong>&#9711; Clue 1 (Tall Placard):</strong> Hand-painted banner demands “NO COLOUR BAR — BOYCOTT BUSES”.</div>
+              <div style="margin-bottom: 3px;"><strong>&#9711; Clue 2 (Front Column):</strong> Young students link arms publicly behind Stephenson &amp; Hackett.</div>
+              <div><strong>&#9711; Clue 3 (Calm Shopfront):</strong> Orderly march keeps sympathy high while cutting bus ticket fares.</div>
+            </div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 5px;">
+            <div style="border: 1.4px solid #000000; padding: 6px 8px; display: flex; gap: 8px; align-items: center;">
+              <div style="width: 18mm; height: 18mm; padding: 1.5px; border: 1px solid #000000; flex-shrink: 0;">${qrRight}</div>
+              <div style="font-size: 7.3pt; line-height: 1.3;">
+                <div style="font-weight: 900; text-transform: uppercase; font-size: 7.6pt;">2. LISTEN &bull; Tour B</div>
+                <div style="font-weight: 700;">Female Historian</div>
+                <div style="font-size: 6.9pt;">Opens <em>Bristol March 1963</em> straight onto your phone.</div>
+              </div>
+            </div>
+            <div style="border: 1.1px solid #000000; padding: 6px 8px; font-size: 7.2pt; line-height: 1.34; flex: 1; display: flex; align-items: center;">
+              <div><strong>Context:</strong> Until the 1965 &amp; 1968 Race Relations Acts, refusing qualified Black bus drivers and conductors was completely legal in Britain.</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div style="font-size: 8pt; font-weight: 900; margin-bottom: 1px;">Step 3 &bull; ACROSS-THE-GUTTER COMPARE (1951 vs 1963): What Changed Between State Promise and Street Reality?</div>
+          <div style="font-size: 7.1pt; font-style: italic; margin-bottom: 3px;">Stems: &ldquo;On page 16, the 1951 Festival cover celebrated... Yet by 1963 on page 17, Bristol protesters had to demand... Together, both show...&rdquo;</div>
+          ${renderRuledLines(15, false)}
         </div>
       </div>
-
-      ${renderSpellingsStrip()}
-
-      ${renderFooterStrip(pageNum, cfg.rightPageQuip, 16)}
+      ${renderFooterStrip(17, 'Sheet 8 Physical Centrefold (Right) • Carry this struggle from Page 17 straight into Enquiry 4 on Page 18.')}
     </div>
   </div>`;
-  }
-}
 
-function renderNotesPage(pageNum, quip) {
-  if (pageNum === 14) {
-    const ruledRows = Array(22)
-      .fill(
-        '<div class="lined-row"><div class="lined-margin-cell"></div><div class="lined-content-cell"></div></div>',
-      )
-      .join('');
-
-    return `
-  <!-- PAGE 14: GENERAL NOTES PAGE -->
-  <div class="page page-container verso-page" id="page-14" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      <div style="border-bottom: 2px solid #0f284e; padding-bottom: 3px; margin-bottom: 4px;">
-        <h2 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 11pt; color: #0f284e; font-weight: 900;">
-          General Notes &bull; Scholar Planning Space
-        </h2>
-      </div>
-
-      <div class="lined-page-grid">
-        ${ruledRows}
-      </div>
-
-      ${renderFooterStrip(14, quip, 16)}
-    </div>
-  </div>`;
-  } else {
-    const ruledRows = Array(23)
-      .fill(
-        '<div class="lined-row"><div class="lined-margin-cell"></div><div class="lined-content-cell"></div></div>',
-      )
-      .join('');
-
-    return `
-  <!-- PAGE 15: BLANK LINED PAGE (NO HEADING) -->
-  <div class="page page-container recto-page" id="page-15" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      <div class="lined-page-grid" style="margin-top: 1mm;">
-        ${ruledRows}
-      </div>
-
-      ${renderFooterStrip(15, quip, 16)}
-    </div>
-  </div>`;
-  }
+  return page16 + page17;
 }
 
 // ============================================================================
-// MAIN COMPILATION FUNCTION
+// PAGES 30–31: BRITISH EXERCISE-BOOK SYNTHESIS & REVISION NOTES (26mm Margin)
 // ============================================================================
-function compilePostWarBritainWorkbook() {
-  const coverImgBase64 =
-    getBase64Image('public/images/post_war_britain_cover.jpg') ||
-    getBase64Image('images/post_war_britain_cover.jpg') ||
-    '';
+function renderExerciseBookSpread() {
+  const p30 = `
+  <div class="page page-container verso-page" id="page-30">
+    <div class="page-body-full">
+      <div>
+        <div class="wb-header-bar">
+          <div style="flex: 1;">
+            <div class="wb-kicker">Synthesis &amp; Revision Spread (Part 1) &bull; Across All Six Enquiries</div>
+            <h2 class="wb-h1" style="font-size: 13pt;">Big Connections: Who Most Transformed Rights in Britain (1897–1995)?</h2>
+          </div>
+          <div class="wb-pill-box">26mm British Margin Canvas</div>
+        </div>
+
+        <div style="border: 1.2px solid #000000; padding: 5px 8px; margin-bottom: 6px; font-size: 7.4pt; line-height: 1.34;">
+          <strong>Whole-Unit Synthesis Brief:</strong> Plan or draft extended revision paragraphs connecting
+          <strong>Suffrage (1918)</strong>, <strong>NHS &amp; Welfare (1945–48)</strong>, <strong>Windrush &amp; Bristol (1948–68)</strong>,
+          <strong>CND &amp; Greenham (1958–83)</strong>, and <strong>Equal Pay, Pride, Unions &amp; DAN (1967–95)</strong>.
+        </div>
+
+        ${renderRuledLines(30, true)}
+      </div>
+      ${renderFooterStrip(30, 'Whole-Unit Synthesis Canvas (Left) • Continue onto Page 31 or cross-check the Mind-Map Spine (pp. 2–3).')}
+    </div>
+  </div>`;
+
+  const p31 = `
+  <div class="page page-container recto-page" id="page-31">
+    <div class="page-body-full">
+      <div>
+        <div class="wb-header-bar">
+          <div style="flex: 1;">
+            <div class="wb-kicker">Synthesis &amp; Revision Spread (Part 2) &bull; Redrafting &amp; Extension Canvas</div>
+            <h2 class="wb-h1" style="font-size: 13pt;">Extended Draft, Revision Drill &amp; Teacher Feedback Space</h2>
+          </div>
+          <div class="wb-pill-box">26mm Margin &bull; 8.5mm Lines</div>
+        </div>
+
+        ${renderRuledLines(31, true)}
+      </div>
+      ${renderFooterStrip(31, 'Whole-Unit Synthesis Canvas (Right) • Complete your Home Story Passport & DIRT Tracker on Page 32.')}
+    </div>
+  </div>`;
+
+  return p30 + p31;
+}
+
+// ============================================================================
+// PAGE 32: SHARED V3 KS3 EDITORIAL OUTSIDE BACK COVER
+// ============================================================================
+function renderEditorialDirtBackCover(configs) {
+  return renderKs3EditorialBackCover({
+    unitId: UNIT_ID,
+    pageNum: 32,
+    totalPages: TOTAL_PAGES,
+    yearLabel: 'YEAR 9 DEPTH STUDY',
+    unitTitle: 'Rights, Protest &amp; Post-War Britain (1897–1995)',
+    enquiries: configs.map((cfg, idx) => ({
+      lessonIndex: idx,
+      lessonNum: cfg.lessonNum,
+      spreadLabel: `pp. ${cfg.basePage}–${cfg.basePage + 3}`,
+    })),
+    anchorDates: [
+      { date: 'Feb 1918', event: '8.4m women aged over 30 win the parliamentary vote after WWI' },
+      { date: '5 July 1948', event: 'Bevan opens the free NHS two weeks after Empire Windrush docks' },
+      { date: 'Apr–Aug 1963', event: 'Bristol Bus Boycott breaks colour bar; sparks 1965 & 1968 Acts' },
+      { date: '1968–1970', event: '187 Ford Dagenham women strike, winning Castle’s Equal Pay Act' },
+      { date: '1972 & 1984', event: 'First UK Pride march claims open streets; LGSM backs pit villages' },
+      { date: 'Nov 1995', event: 'DAN bus blockades win the Disability Discrimination Act 1995' },
+    ],
+  });
+}
+
+// ============================================================================
+// MASTER COMPILER (32 PAGES = 8 FOLDED A3 SHEETS)
+// ============================================================================
+function compileWorkbookHtml() {
+  const unitData = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'data', 'post_war_britain.json'), 'utf8'));
+  const configs = buildLessonConfigs();
+
+  const coverImg1 = getBase64Image('/images/bevan_first_day_nhs_1948.jpg');
+  const coverImg2 = getBase64Image('/images/upgraded/ks3-modern/pwb_l1_banner_suffragette_procession_1911.jpg');
 
   let html = `<!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8">
-  <title>Rights, Protest, and Post-War Britain (1900–Present) Pupil Workbook</title>
+  <meta charset="UTF-8" />
+  <title>Pupil Workbook: Rights, Protest &amp; Post-War Britain (1897–1995) | The History Revision Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Georgia:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
   <style>
-    *, *:before, *:after { box-sizing: border-box; }
-    @page {
-      size: A4 portrait;
-      margin: 10mm 10mm 12mm 10mm;
+    @page { size: A4 portrait; margin: 0; }
+    * { box-sizing: border-box; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    svg g { opacity: 1 !important; }
+    html, body { margin: 0; padding: 0; background: #e2e8f0; color: #000000; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    @media print {
+      html, body { background: #ffffff; }
+      .page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; }
     }
-    body {
-      font-family: 'Georgia', serif;
-      font-size: 8.5pt;
-      line-height: 1.32;
-      color: #000000;
-      margin: 0;
-      padding: 0;
+    .page {
+      width: 210mm;
+      height: 297mm;
       background: #ffffff;
-    }
-    h1, h2, h3, h4, h5, h6, strong, th, .sans {
-      font-family: 'Inter', -apple-system, sans-serif;
-    }
-    .page, .page-container {
-      width: 100%;
-      height: 272mm;
-      max-height: 272mm;
+      margin: 0 auto;
       overflow: hidden;
-      box-sizing: border-box;
-      position: relative;
       page-break-after: always;
+      break-after: page;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      background: #ffffff;
     }
-    .verso-page {
-      padding: 4mm 6mm;
-    }
-    .recto-page {
-      padding: 4mm 6mm;
-    }
-    .page-body-full {
-      flex: 1;
+    .verso-page { padding: 7mm 9mm 7mm 6mm; }
+    .recto-page { padding: 7mm 6mm 7mm 9mm; }
+    #page-2 { padding: 7mm 9mm 7mm 6mm !important; }
+    #page-3 { padding: 7mm 6mm 7mm 9mm !important; }
+    .page-body-full { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-between; }
+
+    .wb-header-bar {
       display: flex;
-      flex-direction: column;
       justify-content: space-between;
-      height: 100%;
+      align-items: flex-start;
+      gap: 10px;
+      border-bottom: 2px solid #000000;
+      padding-bottom: 4px;
+      margin-bottom: 5px;
     }
-    .task-line {
-      border-bottom: 1.2px solid #000000;
-      height: 7.8mm;
-      width: 100%;
-      box-sizing: border-box;
-      margin: 0;
+    .wb-kicker {
+      font-size: 7.3pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: #000000;
     }
-    .stage-trigger-col {
-      width: 26mm;
+    .wb-h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 13.6pt;
+      font-weight: 900;
+      line-height: 1.1;
+      margin: 1px 0 0 0;
+      color: #000000;
+    }
+    .wb-eq {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 8.6pt;
+      font-weight: 600;
+      margin-top: 2px;
+      color: #000000;
+    }
+    .wb-pill-box {
+      border: 1.2px solid #000000;
+      padding: 2.5px 7px;
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      white-space: nowrap;
       flex-shrink: 0;
-      background: #f8fafc;
-      display: flex;
-      flex-direction: column;
-      border-right: 1.2px solid #000000;
-      box-sizing: border-box;
     }
-    .trigger-fact-cell {
+
+    /* STRICT UNIFORM 8.5MM BRITISH EXERCISE-BOOK PITCH */
+    .cornell-row {
+      height: 8.5mm;
+      min-height: 8.5mm;
+      max-height: 8.5mm;
+      flex: none;
+      display: flex;
+      border-bottom: 0.85px solid #000000;
+    }
+    .cornell-row:last-child { border-bottom: none; }
+    .cornell-cue-cell {
+      width: 35mm;
+      flex-shrink: 0;
+      border-right: 1.4px solid #000000;
+      padding: 1px 4px 0 0;
+    }
+    .cornell-note-cell {
       flex: 1;
+      padding: 2px 4px 0 7px;
       display: flex;
       align-items: center;
-      padding: 0 3px;
     }
-    .stage-writing-col {
-      flex: 1;
+    .wb-ruled-stack {
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      background: #ffffff;
-      box-sizing: border-box;
+      border-top: 0.9px solid #000000;
+      margin-top: 2px;
     }
-    .ruled-line {
-      flex: 1;
-      min-height: 0;
+    .wb-ruled-line {
+      height: 8.5mm;
+      min-height: 8.5mm;
+      max-height: 8.5mm;
+      flex: none;
       border-bottom: 0.85px solid #000000;
-      box-sizing: border-box;
     }
-    .ruled-line:last-child {
-      border-bottom: none;
-    }
-    .ruled-lines-block .task-line { height: 9.0mm; }
-    .ruled-lines-block {
-      display: flex;
-      flex-direction: column;
-      gap: 0;
-      margin: 1px 0;
-    }
-    .lined-page-grid {
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-      margin: 2px 0 3px 0;
-      border-top: 1.2px solid #000000;
-    }
-    .lined-row {
-      display: flex;
-      flex: 1;
-      min-height: 0;
-      border-bottom: 1.2px solid #000000;
-      box-sizing: border-box;
-    }
-    .lined-margin-cell {
-      width: 18mm;
-      border-right: 1.2px solid #e11d48;
-      box-sizing: border-box;
-    }
-    .lined-content-cell {
-      flex: 1;
+    .wb-word-chip {
+      border: 1px solid #000000;
+      padding: 1.5px 6px;
+      font-size: 7.2pt;
+      font-weight: 800;
+      border-radius: 2px;
     }
     .page-footer-strip {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-top: 0.8px solid #0f284e;
-      padding-top: 1.5px;
+      border-top: 0.9px solid #000000;
+      padding-top: 2px;
       margin-top: 2px;
-      font-family: 'Inter', sans-serif;
-      font-size: 6.2pt;
+      font-size: 6.7pt;
       line-height: 1.15;
       color: #000000;
-    }
-    .footer-quip {
-      font-style: italic;
-      color: #475569;
-      white-space: nowrap;
-    }
-    .footer-page-num {
-      font-family: 'Inter', sans-serif;
-      font-weight: 800;
-      white-space: nowrap;
-      color: #0f284e;
-      font-size: 6.8pt;
       flex-shrink: 0;
     }
-    @media print {
-      body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-      .page, .page-container { page-break-after: always; break-after: page; }
-    }
+    .footer-quip { font-style: italic; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .footer-page-num { font-weight: 800; white-space: nowrap; font-size: 7pt; }
+    ${getKs3CornellSpreadCss()}
+    ${getKs3EditorialBackCoverCss()}
   </style>
 </head>
-<body>
+<body>`;
 
-  <!-- ==================================================================== -->
-  <!-- PAGE 1: FRONT COVER                                                  -->
-  <!-- ==================================================================== -->
-  <div class="page page-container recto-page" id="page-1" style="padding: 4mm 6mm;">
-    <div class="page-body-full">
-      <!-- Top Departmental Branding with Customizer Hook -->
-      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f284e; padding-bottom: 4px; margin-bottom: 4px;">
-        <div data-department-name="The History Department">
-          <span style="font-family: 'Inter', sans-serif; font-size: 11pt; font-weight: 900; color: #0f284e; text-transform: uppercase; letter-spacing: 1px;">
-            <span class="school-brand-target">The History Department</span>
-          </span>
+  // ==========================================================================
+  // PAGE 1: FULL-COLOUR DUAL-PERSPECTIVE FRONT COVER
+  // ==========================================================================
+  const coverDirRows = configs
+    .map((cfg) => {
+      const endP = cfg.basePage + 3;
+      return `
+      <tr style="border-bottom: 0.9px solid #cbd5e1;">
+        <td style="padding: 3.5px 7px; border-right: 1px solid #cbd5e1;">
+          <div style="font-size: 8.8pt; font-weight: 900; color: #0f284e; line-height: 1.15;">
+            Enquiry ${cfg.lessonNum}: ${esc(cfg.title)}
+          </div>
+          <div style="font-size: 7.8pt; font-weight: 600; color: #334155; line-height: 1.18; margin-top: 1px;">
+            ${esc(cfg.enquiry)}
+          </div>
+        </td>
+        <td class="spec-chk-item" style="text-align: center; font-size: 8.2pt; font-weight: 800; color: #0f284e; border-right: 1px solid #cbd5e1; white-space: nowrap; padding: 2px 6px;">pp. ${cfg.basePage}–${endP}</td>
+        <td style="text-align: center; border-right: 1px solid #cbd5e1;"><div style="width: 13px; height: 13px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto;"></div></td>
+        <td style="text-align: center;"><div style="width: 13px; height: 13px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto;"></div></td>
+      </tr>`;
+    })
+    .join('');
+
+  html += `
+  <div class="page page-container recto-page" id="page-1" style="padding: 5mm 6mm 5mm 9mm;">
+    <div class="page-body-full" style="gap: 4px;">
+
+      <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f284e; padding-bottom: 3px; flex-shrink: 0;">
+        <div data-department-name="The History Department" style="font-size: 9pt; font-weight: 900; color: #0f284e; text-transform: uppercase; letter-spacing: 0.6px;">
+          <span class="school-brand-target">The History Department</span> &bull; The History Revision Hub
         </div>
-        <div style="font-family: 'Inter', sans-serif; font-size: 8.5pt; font-weight: 800; color: #0f284e;">
+        <div style="font-size: 7.8pt; font-weight: 800; color: #0f284e;">
           KEY STAGE 3 HISTORICAL STUDIES &bull; YEAR 9
         </div>
       </div>
 
-      <!-- Pupil Record Strip -->
-      <div style="border: 1.5px solid #0f284e; border-radius: 4px; padding: 6.5px 12px; background: #f8fafc; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 14px; align-items: center; margin-bottom: 4px;">
+      <div style="border: 1.4px solid #0f284e; border-radius: 3.5px; padding: 3.5px 10px; background: #f8fafc; display: grid; grid-template-columns: 2fr 1fr 1.1fr; gap: 12px; align-items: center; flex-shrink: 0; font-size: 8pt;">
         <div style="display: flex; align-items: baseline;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 8.2pt; color: #0f284e; text-transform: uppercase; margin-right: 8px;">Pupil Name:</strong>
-          <div style="flex: 1; border-bottom: 1.5px solid #0f284e; height: 14px;"></div>
+          <strong style="color: #0f284e; text-transform: uppercase; margin-right: 6px;">Pupil Name:</strong>
+          <div style="flex: 1; border-bottom: 1.2px solid #0f284e; height: 11px;"></div>
         </div>
         <div style="display: flex; align-items: baseline;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 8.2pt; color: #0f284e; text-transform: uppercase; margin-right: 8px;">Class:</strong>
-          <div style="flex: 1; border-bottom: 1.5px solid #0f284e; height: 14px;"></div>
+          <strong style="color: #0f284e; text-transform: uppercase; margin-right: 6px;">Class:</strong>
+          <div style="flex: 1; border-bottom: 1.2px solid #0f284e; height: 11px;"></div>
         </div>
         <div style="display: flex; align-items: baseline;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 8.2pt; color: #0f284e; text-transform: uppercase; margin-right: 8px;">Teacher:</strong>
-          <div style="flex: 1; border-bottom: 1.5px solid #0f284e; height: 14px;"></div>
+          <strong style="color: #0f284e; text-transform: uppercase; margin-right: 6px;">Teacher:</strong>
+          <div style="flex: 1; border-bottom: 1.2px solid #0f284e; height: 11px;"></div>
         </div>
       </div>
 
-      <!-- Main Unit Hero Header -->
-      <div style="background: #0f284e; color: #ffffff; border-radius: 4px; padding: 8px 12px; margin-bottom: 4px; display: flex; justify-content: space-between; align-items: center;">
-        <div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; color: #93c5fd; margin-bottom: 2px;">
-            TWENTIETH-CENTURY BRITISH SOCIAL &amp; POLITICAL HISTORY &bull; 1900–PRESENT
-          </div>
-          <h1 style="font-family: 'Playfair Display', serif; font-size: 15pt; font-weight: 900; margin: 0; line-height: 1.15; letter-spacing: 0.3px;">
-            Rights, Protest, and Post-War Britain
-          </h1>
-          <div style="font-family: 'Georgia', serif; font-size: 8.5pt; font-style: italic; color: #e2e8f0; margin-top: 2px;">
-            From the Suffrage Campaign &amp; the Welfare State to Commonwealth Civil Rights and the Nuclear Age
-          </div>
+      <div style="text-align: center; flex-shrink: 0;">
+        <div style="display: inline-block; background: #0f284e; color: #ffffff; font-size: 7.7pt; font-weight: 800; padding: 1.5px 11px; border-radius: 3px; text-transform: uppercase; letter-spacing: 0.7px; margin-bottom: 1px;">
+          32-Page Pupil Enquiry Workbook &bull; 1897–1995
         </div>
-        <div style="text-align: right; border-left: 1.5px solid rgba(255,255,255,0.25); padding-left: 12px;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 11pt; font-weight: 900; color: #ffffff;">5 ENQUIRIES</div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 700; color: #93c5fd; text-transform: uppercase;">16-Page Standard</div>
+        <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 20pt; line-height: 1.06; color: #0f284e; margin: 1px 0; font-weight: 900;">
+          Rights, Protest &amp; Post-War Britain
+        </h1>
+        <div style="font-family: 'Lora', Georgia, serif; font-size: 8.8pt; font-style: italic; font-weight: 600; color: #334155;">
+          Suffrage, Welfare State, Windrush Pioneers, Bristol Boycott, CND &amp; Equality Struggles (1897–1995)
         </div>
       </div>
 
-      <!-- Curated Primary Source Feature Plate: Festival of Britain 1951 (80mm Frame) -->
-      <div style="border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; background: #ffffff; margin-bottom: 6px;">
-        <div style="display: grid; grid-template-columns: 142mm 1fr; background: #ffffff;">
-          <!-- Primary Photograph / Artwork Image -->
-          <div style="height: 80mm; background: #0f172a; position: relative;">
-            <img src="${coverImgBase64}" style="width: 100%; height: 80mm; object-fit: contain; object-position: center; display: block; background: #eed7aa;" alt="Primary Source: 1951 Festival of Britain by Abram Games">
-            <div style="position: absolute; bottom: 8px; left: 6px; background: rgba(15, 40, 78, 0.88); color: #ffffff; padding: 2px 6px; border-radius: 2px; font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 800; letter-spacing: 0.4px;">
-              PRIMARY ARTWORK &bull; SOUTH BANK EXHIBITION, LONDON (1951)
+      <div style="border: 1.6px solid #0f284e; border-radius: 4px; overflow: hidden; background: #ffffff; flex-shrink: 0;">
+        <div style="display: grid; grid-template-columns: 74mm 1fr; height: 90mm;">
+          <div style="border-right: 1.5px solid #0f284e; padding: 4px 5px; background: #f8fafc; display: flex; flex-direction: column; justify-content: space-between; gap: 3px;">
+            <div style="display: flex; flex-direction: column; align-items: center;">
+              <div style="width: 100%; background: #0f284e; color: #ffffff; font-size: 7.5pt; font-weight: 800; padding: 1px 4px; text-align: center; text-transform: uppercase;">1. Free NHS Launch (July 1948)</div>
+              <img src="${coverImg1}" alt="Aneurin Bevan with First NHS Patient Sylvia Diggory at Park Hospital (5 July 1948)" style="width: 100%; height: 34.5mm; object-fit: contain; display: block; margin-top: 2px; border: 1px solid #0f284e;">
+            </div>
+            <div style="display: flex; flex-direction: column; align-items: center;">
+              <div style="width: 100%; background: #9a3412; color: #ffffff; font-size: 7.5pt; font-weight: 800; padding: 1px 4px; text-align: center; text-transform: uppercase;">2. Suffrage Procession (1911)</div>
+              <img src="${coverImg2}" alt="Women's Coronation Suffrage Procession Through London (17 June 1911)" style="width: 100%; height: 34.5mm; object-fit: contain; display: block; margin-top: 2px; border: 1px solid #9a3412;">
             </div>
           </div>
 
-          <!-- Academic Source Provenance & Context Deck -->
-          <div style="padding: 6px 8px; display: flex; flex-direction: column; justify-content: space-between; border-left: 1.5px solid #0f284e; background: #ffffff;">
-            <!-- 1. Metadata Label -->
-            <div style="border-bottom: 1.2px solid #0f284e; padding-bottom: 2px;">
-              <span style="font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">
-                PRIMARY EVIDENCE &bull; POST-WAR RENEWAL
-              </span>
+          <div data-cover-hero-right style="padding: 6px 10px; display: flex; flex-direction: column; justify-content: space-between; height: 100%; min-height: 0; overflow: hidden;">
+            <div data-cover-blurb-box style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; overflow: hidden;">
+              <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0; padding-bottom: 2px; margin-bottom: 4px; flex-shrink: 0;">
+                <span style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">Depth Study Overview</span>
+                <span style="font-size: 7.5pt; font-weight: 800; color: #0f284e; background: #f1f5f9; padding: 1px 6px;">1897–1995</span>
+              </div>
+              <h2 class="cover-overview-heading" style="font-family: 'Playfair Display', Georgia, serif; font-size: 11.8pt; font-weight: 900; color: #0f284e; margin: 0 0 4px 0; line-height: 1.12;">
+                Parliament Above or Protest Below?
+              </h2>
+              <p class="cover-blurb-p" style="font-family: 'Lora', Georgia, serif; font-size: 9.6pt; line-height: 1.36; color: #1e293b; margin: 0 0 4px 0;">
+                ${esc(unitData.synopsis)}
+              </p>
+              <p class="cover-blurb-p" style="font-family: 'Lora', Georgia, serif; font-size: 9.6pt; line-height: 1.36; color: #1e293b; margin: 0;">
+                Weigh parliamentary laws from Westminster against boycotts, strikes, Pride marches, and wheelchair blockades across six enquiries and our Sheet 8 centrefold (pp. 16–17).
+              </p>
             </div>
-
-            <!-- 2. Source Provenance Context -->
-            <div style="font-family: 'Georgia', serif; font-size: 7.2pt; line-height: 1.25; color: #1e293b; margin: 3px 0;">
-              <strong>Historical Context:</strong> In the summer of 1951, a century after the 1851 Great Exhibition, Clement Attlee’s government opened the <strong>Festival of Britain</strong> on London’s bomb-damaged South Bank. Designed by graphic artist Abram Games, the iconic Britannia emblem symbolised national recovery, scientific modernity, and democratic pride rising from the ruins of total war.
-            </div>
-
-            <!-- 3. Key Inquiry Anchor -->
-            <div style="background: #f0f4f9; border-left: 3px solid #0f284e; padding: 3px 5px; font-family: 'Inter', sans-serif; font-size: 6.8pt; line-height: 1.22; color: #0f284e;">
-              <strong>Central Enquiry:</strong> How did post-war reconstruction, the Welfare State, and Commonwealth migration fundamentally redefine what it meant to be British?
-            </div>
-
-            <!-- 4. Citation -->
-            <div style="font-family: 'Inter', sans-serif; font-size: 6.2pt; color: #64748b; border-top: 1px solid #e2e8f0; padding-top: 2px;">
-              <strong>Holding Archive:</strong> Victoria and Albert Museum / The National Archives, BT 26/1237. Official Festival Guide cover by Abram Games (1914–1996).
+            <div data-cover-key-question style="border-left: 3.5px solid #b91c1c; background: #f8fafc; padding: 4px 7px; font-size: 7.8pt; line-height: 1.24; color: #0f172a; margin-top: 3px; flex-shrink: 0;">
+              <strong style="color: #b91c1c; text-transform: uppercase;">Big Question:</strong> <em>${esc(unitData.enquiry)}</em>
             </div>
           </div>
         </div>
+        <div style="display: flex; justify-content: space-between; align-items: center; font-size: 7.5pt; color: #ffffff; padding: 2px 8px; background: #0f284e;">
+          <span><strong>Cover Art:</strong> First NHS Day (5 July 1948, Archive PD) &bull; Women’s Suffrage Procession (17 June 1911, LSE PD)</span>
+          <span style="font-weight: 800; color: #bfdbfe;">CLEARED ARCHIVES</span>
+        </div>
       </div>
 
-      <!-- Syllabus Progress Ledger (5 Enquiries) -->
-      <div style="border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden; margin-bottom: 2px; flex: 1; display: flex; flex-direction: column;">
-        <table style="width: 100%; border-collapse: collapse; font-family: 'Inter', sans-serif; flex: 1;">
+      <div data-cover-checklist-box style="flex: 1; min-height: 0; display: flex; flex-direction: column; border: 1.5px solid #0f284e; border-radius: 4px; overflow: hidden;">
+        <table data-cover-checklist-table style="width: 100%; height: 100%; border-collapse: collapse;">
           <thead>
-            <tr style="background: #0f284e; color: #ffffff;">
-              <th style="padding: 5px 8px; width: 78%; text-align: left; font-size: 7.4pt; text-transform: uppercase; letter-spacing: 0.5px; border-right: 1.2px solid rgba(255,255,255,0.25);">
-                Enquiry Directory &bull; Key Stage 3 Syllabus
+            <tr style="background: #0f284e; color: #ffffff; border-bottom: 1.2px solid #0f284e;">
+              <th style="padding: 3.5px 7px; text-align: left; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">
+                6 Enquiry Cycles (Cornell + Thinking Lab) &bull; 1897–1995
               </th>
-              <th style="padding: 5px 4px; width: 11%; text-align: center; font-size: 7.2pt; text-transform: uppercase; border-right: 1.2px solid rgba(255,255,255,0.25);">
-                Notes
-              </th>
-              <th style="padding: 5px 4px; width: 11%; text-align: center; font-size: 7.2pt; text-transform: uppercase;">
-                Mastery
-              </th>
+              <th style="padding: 3.5px 6px; width: 66px; text-align: center; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">Spread</th>
+              <th style="padding: 3.5px 4px; width: 44px; text-align: center; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; border-right: 1px solid rgba(255,255,255,0.25);">Learnt</th>
+              <th style="padding: 3.5px 4px; width: 50px; text-align: center; font-size: 7.5pt; font-weight: 900; text-transform: uppercase;">Revised</th>
             </tr>
           </thead>
-          <tbody>
-            <tr style="border-bottom: 1px solid #e2e8f0;">
-              <td style="padding: 18px 8px; border-right: 1.2px solid #cbd5e1;">
-                <div style="font-size: 8.2pt; font-weight: 800; color: #0f284e; line-height: 1.25;">
-                  Enquiry 1: Votes for Women: Suffragists vs Suffragettes (1897–1918)
-                </div>
-                <div style="font-family: 'Georgia', serif; font-size: 7.2pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.15;">
-                  Were the Suffragists or Suffragettes more effective in securing the vote for women?
-                </div>
-              </td>
-              <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">
-                <div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-              <td style="text-align: center; vertical-align: middle;">
-                <div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-            </tr>
-            <tr style="border-bottom: 1px solid #e2e8f0;">
-              <td style="padding: 18px 8px; border-right: 1.2px solid #cbd5e1;">
-                <div style="font-size: 8.2pt; font-weight: 800; color: #0f284e; line-height: 1.25;">
-                  Enquiry 2: 1945 &amp; The Foundation of the Welfare State / NHS (1942–1951)
-                </div>
-                <div style="font-family: 'Georgia', serif; font-size: 7.2pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.15;">
-                  How did the aftermath of total war build the modern Welfare State and the National Health Service?
-                </div>
-              </td>
-              <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">
-                <div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-              <td style="text-align: center; vertical-align: middle;">
-                <div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-            </tr>
-            <tr style="border-bottom: 1px solid #e2e8f0;">
-              <td style="padding: 18px 8px; border-right: 1.2px solid #cbd5e1;">
-                <div style="font-size: 8.2pt; font-weight: 800; color: #0f284e; line-height: 1.25;">
-                  Enquiry 3: The Windrush Generation &amp; Post-War Commonwealth Migration (1948–1962)
-                </div>
-                <div style="font-family: 'Georgia', serif; font-size: 7.2pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.15;">
-                  Why did Britain invite Commonwealth citizens after 1945, and what challenges did they overcome?
-                </div>
-              </td>
-              <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">
-                <div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-              <td style="text-align: center; vertical-align: middle;">
-                <div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-            </tr>
-            <tr style="border-bottom: 1px solid #e2e8f0;">
-              <td style="padding: 18px 8px; border-right: 1.2px solid #cbd5e1;">
-                <div style="font-size: 8.2pt; font-weight: 800; color: #0f284e; line-height: 1.25;">
-                  Enquiry 4: The 1963 Bristol Bus Boycott &amp; British Civil Rights (1963–1968)
-                </div>
-                <div style="font-family: 'Georgia', serif; font-size: 7.2pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.15;">
-                  How did community direct action during the 1963 Bristol Bus Boycott force Britain’s first Race Relations Acts?
-                </div>
-              </td>
-              <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">
-                <div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-              <td style="text-align: center; vertical-align: middle;">
-                <div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-            </tr>
-            <tr style="border-bottom: 1px solid #e2e8f0;">
-              <td style="padding: 18px 8px; border-right: 1.2px solid #cbd5e1;">
-                <div style="font-size: 8.2pt; font-weight: 800; color: #0f284e; line-height: 1.25;">
-                  Enquiry 5: The Cold War on the Home Front &amp; Nuclear Culture (1950–1989)
-                </div>
-                <div style="font-family: 'Georgia', serif; font-size: 7.2pt; font-style: italic; color: #334155; margin-top: 1px; line-height: 1.15;">
-                  How did nuclear anxiety and the shadow of the atomic bomb transform British popular culture and domestic life?
-                </div>
-              </td>
-              <td style="text-align: center; vertical-align: middle; border-right: 1.2px solid #cbd5e1;">
-                <div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-              <td style="text-align: center; vertical-align: middle;">
-                <div style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto; background: #ffffff;"></div>
-              </td>
-            </tr>
-          </tbody>
+          <tbody>${coverDirRows}</tbody>
         </table>
       </div>
 
-      ${renderFooterStrip(1, 'In 1948, the British Nationality Act recognized 800 million citizens of the British Empire as equal British subjects.', 16)}
+      <div style="background: #f8fafc; border: 1.2px solid #0f284e; border-radius: 3px; padding: 3px 8px; font-size: 7.5pt; font-weight: 700; color: #0f284e; text-align: center; flex-shrink: 0;">
+        <strong>Mind-Map Spine:</strong> pp. 2–3 &bull;
+        <strong>Centrefold Visuals &amp; Audio Guides (pp. 16–17):</strong> Festival 1951 vs Bristol March 1963 &bull;
+        <strong>Synthesis Notes:</strong> pp. 30–31
+      </div>
+
+      ${renderFooterStrip(1, 'The History Revision Hub • Independent Educational Publication (1897–1995)')}
     </div>
-  </div>
-`;
+  </div>`;
 
-  // ====================================================================
-  // PAGES 2–3: ENQUIRY 1 (VOTES FOR WOMEN: SUFFRAGISTS VS SUFFRAGETTES)
-  // ====================================================================
-  html += renderSpinePage(enquiryConfigs[0], 2);
-  html += renderRightPage(enquiryConfigs[0], 3);
-
-  // ====================================================================
-  // PAGES 4–5: ENQUIRY 2 (THE WELFARE STATE & THE NHS)
-  // ====================================================================
-  html += renderSpinePage(enquiryConfigs[1], 4);
-  html += renderRightPage(enquiryConfigs[1], 5);
-
-  // ====================================================================
-  // PAGES 6–7: ENQUIRY 3 (THE WINDRUSH GENERATION & MIGRATION)
-  // ====================================================================
-  html += renderSpinePage(enquiryConfigs[2], 6);
-  html += renderRightPage(enquiryConfigs[2], 7);
-
-  // ====================================================================
-  // PAGES 8–9: CENTREFOLD CURRICULUM MIND-MAP CANVAS
-  // ====================================================================
+  // ==========================================================================
+  // PAGES 2–3: CENTER-SPINE MIND-MAP SYNTHESIS CANVAS (#000000 SAFE)
+  // ==========================================================================
   html += renderKs3CentrefoldSpine({
-    unitId: 'post_war_britain',
-    leftPageNum: 8,
-    rightPageNum: 9,
-    totalPages: 16,
-    part1KickerRight: 'YEAR 9 &bull; RIGHTS &amp; WELFARE: 1897–1942',
-    part1Heading: 'Suffrage Campaigns, Total War &amp; The Beveridge Blueprint (1897–1942)',
-    part1ContinueLabel: 'Continue to Part 2 (1948–1982) on Facing Page',
-    part1FooterQuip:
-      'Centrefold Mind-Map Canvas: Connecting suffrage protest, wartime sacrifice, and social reform builds durable historical memory.',
-    part2KickerRight: 'YEAR 9 &bull; POST-WAR BRITAIN: 1948–1982',
-    part2Heading: 'Windrush, The NHS, Civil Rights &amp; Nuclear Protest (1948–1982)',
-    part2CompleteLabel: 'Spine Complete (1897–1982)',
-    part2FooterQuip:
-      'Between 1900 and the late 20th century, British democracy was transformed by civic protest, the welfare settlement, and multi-ethnic community resilience.',
+    unitId: UNIT_ID,
+    leftPageNum: 2,
+    rightPageNum: 3,
+    totalPages: TOTAL_PAGES,
+    part1KickerRight: 'YEAR 9 &bull; CURRICULUM ANCHORS (1897–1959)',
+    part1Heading: 'Votes for Women, Welfare State &amp; NHS, and the Windrush Generation',
+    part1CueHint: 'Triggers &amp; Leaders to the left &bull; Breakthroughs &amp; Tension to the right',
+    part1ContinueLabel: 'Curriculum Spine Continues to Bristol Boycott, CND &amp; 1967–1995 Equality (Page 3)',
+    part1FooterQuip: 'Rights, Protest & Post-War Britain (1897–1995) • Mind-Map Synthesis Spine (Part 1).',
+    part2KickerRight: 'YEAR 9 &bull; CURRICULUM ANCHORS (1952–1995)',
+    part2Heading: 'Bristol Boycott, CND Nuclear Protest, Equal Pay, Pride, Unions &amp; DAN',
+    part2CueHint: 'Campaign Tactics to the left &bull; Laws &amp; Solidarity to the right',
+    part2CompleteLabel: 'Modern British Rights Synthesis Spine Complete (1897–1995)',
+    part2FooterQuip: 'Ordinary citizens and Westminster reformers together redrew British rights across the twentieth century.',
+    renderFooterStrip: (p, q, t) => renderFooterStrip(p, q, t),
+    pagePadding: '7mm 7mm',
     spineLeft: [
-      {
-        date: '1897',
-        title: 'Formation of NUWSS Suffragists',
-        enq: 'Enq 1',
-        leftCue: '← Millicent Fawcett',
-        rightCue: 'Peaceful Petitions &amp; Marches →',
-      },
-      {
-        date: '1903–13',
-        title: 'WSPU &amp; Cat and Mouse Act',
-        enq: 'Enq 1',
-        leftCue: '← Deeds Not Words Militancy',
-        rightCue: 'Hunger Strikes &amp; Force-Feeding →',
-      },
-      {
-        date: 'Feb 1918',
-        title: 'Representation of the People Act',
-        enq: 'Enq 1',
-        leftCue: '← 1.5m Female War Workers',
-        rightCue: 'Vote for Women Over 30 →',
-      },
-      {
-        date: 'Dec 1942',
-        title: 'Beveridge Report &amp; Five Giants',
-        enq: 'Enq 2',
-        leftCue: '← Want, Disease &amp; Squalor',
-        rightCue: 'Cradle-to-Grave Blueprint →',
-      },
+      { date: '1897–1903', title: 'NUWSS &amp; WSPU Founded', enq: 'Enq 1', leftCue: '&#9666; Fawcett Petitions vs Pankhurst Deeds', rightCue: 'Cat &amp; Mouse Act, Epsom 1913 &#9656;' },
+      { date: '1914–18', title: 'Canary Girls &amp; 1918 Vote', enq: 'Enq 1', leftCue: '&#9666; 1.5m Wartime Workers Pause Protest', rightCue: '8.4m Women Over 30 Vote &#9656;' },
+      { date: '1939–45', title: 'Blitz Unity &amp; Beveridge', enq: 'Enq 2', leftCue: '&#9666; Evacuation &amp; 5 Giants Blueprint', rightCue: 'Attlee’s 146-Seat Landslide &#9656;' },
+      { date: '1946–48', title: 'Poor Law End &amp; Free NHS', enq: 'Enq 2', leftCue: '&#9666; Insurance &amp; Assistance Acts', rightCue: '5 July 1948: Bevan Opens NHS &#9656;' },
+      { date: '1948–59', title: 'Windrush &amp; Carnival', enq: 'Enq 3', leftCue: '&#9666; Nationality Act &amp; 492 Pioneers', rightCue: 'Pardner Clubs &amp; Claudia Jones &#9656;' },
     ],
     spineRight: [
-      {
-        date: '22 Jun 1948',
-        title: 'HMT Empire Windrush at Tilbury',
-        enq: 'Enq 3',
-        leftCue: '← British Nationality Act',
-        rightCue: '492 Pioneers &amp; Pardner Aid →',
-      },
-      {
-        date: '5 Jul 1948',
-        title: 'Bevan Launches the NHS',
-        enq: 'Enq 2',
-        leftCue: '← BMA Consultant Compromise',
-        rightCue: 'Tax-Funded Free Healthcare →',
-      },
-      {
-        date: '1963',
-        title: 'Bristol Bus Boycott Victory',
-        enq: 'Enq 4',
-        leftCue: '← Stephenson &amp; Hackett',
-        rightCue: '1965 &amp; 1968 Race Relations Acts →',
-      },
-      {
-        date: '1958–82',
-        title: 'CND &amp; Greenham Common Camp',
-        enq: 'Enq 5',
-        leftCue: '← Aldermaston &amp; Cruise Missiles',
-        rightCue: '30,000 Women Embrace Base →',
-      },
+      { date: '1963–68', title: 'Bristol Boycott &amp; Race Acts', enq: 'Enq 4', leftCue: '&#9666; Stephenson, Bailey &amp; Student March', rightCue: '28 Aug Win &rarr; 1965/68 Acts &#9656;' },
+      { date: '1952–83', title: 'Nuclear Fear &amp; CND Protest', enq: 'Enq 5', leftCue: '&#9666; Grapple, York Bunker &amp; Protect Booklet', rightCue: 'Aldermaston &amp; Greenham 30k &#9656;' },
+      { date: '1968–70', title: 'Ford Dagenham &amp; Equal Pay', enq: 'Enq 6', leftCue: '&#9666; 187 Machinists Halt Car Seats', rightCue: 'Barbara Castle’s 1970 Act &#9656;' },
+      { date: '1967–88', title: 'Pride (1972), Grunwick &amp; LGSM', enq: 'Enq 6', leftCue: '&#9666; 1967 Act, Section 28 &amp; Desai', rightCue: '20k Pickets &amp; Miners Allied &#9656;' },
+      { date: '1990–95', title: 'DAN &amp; Disability Law', enq: 'Enq 6', leftCue: '&#9666; Social Model &amp; Bus Blockades', rightCue: 'Disability Discrimination Act 1995 &#9656;' },
     ],
-    renderFooterStrip,
   });
 
-  // ====================================================================
-  // PAGES 10–11: ENQUIRY 4 (THE BRISTOL BUS BOYCOTT & CIVIL RIGHTS)
-  // ====================================================================
-  html += renderSpinePage(enquiryConfigs[3], 10);
-  html += renderRightPage(enquiryConfigs[3], 11);
+  // ==========================================================================
+  // ENQUIRIES 1–3 (PAGES 4–15)
+  // ==========================================================================
+  for (let i = 0; i < 3; i++) {
+    html += renderEnquiryCornellSpread(configs[i]);
+    html += renderThinkingLabVersoPage(configs[i]);
+    html += renderExtendedWritingRectoPage(configs[i]);
+  }
 
-  // ====================================================================
-  // PAGES 12–13: ENQUIRY 5 (COLD WAR ON THE HOME FRONT & NUCLEAR CULTURE)
-  // ====================================================================
-  html += renderSpinePage(enquiryConfigs[4], 12);
-  html += renderRightPage(enquiryConfigs[4], 13);
+  // ==========================================================================
+  // PAGES 16–17: SHEET 8 PHYSICAL CENTREFOLD (CONTRASTING VISUALS + QR AUDIO)
+  // ==========================================================================
+  html += renderCentrefoldArtworksSpread();
 
-  // ====================================================================
-  // PAGES 14–15: DEDICATED LINED NOTES PAGES
-  // ====================================================================
-  html += renderNotesPage(
-    14,
-    'Historical scholarship requires rigorous factual recall, primary evidence, and deep contextual grounding.',
-  );
-  html += renderNotesPage(
-    15,
-    'Extended writing synthesises causation, evaluates competing interpretations, and reaches a substantiated historical verdict.',
-  );
+  // ==========================================================================
+  // ENQUIRIES 4–6 (PAGES 18–29)
+  // ==========================================================================
+  for (let i = 3; i < 6; i++) {
+    html += renderEnquiryCornellSpread(configs[i]);
+    html += renderThinkingLabVersoPage(configs[i]);
+    html += renderExtendedWritingRectoPage(configs[i]);
+  }
 
-  // ====================================================================
-  // PAGE 16: OUTSIDE BACK COVER (PROGRESS LEDGER + 5 QR REVISION CARDS)
-  // ====================================================================
-  html += renderKs2Ks3BackCover({
-    unitId: 'post_war_britain',
-    pageNum: 16,
-    totalPages: 16,
-    mode: 'ks3',
-    keyStageBadge: 'KEY STAGE 3 HISTORY &bull; YEAR 9',
-    pagePadding: '4mm 6mm',
-    checkpoints: [
-          {
-                "title": "Enquiry 1: Votes for Women: Suffragists vs WSPU",
-                "focus": "Causal Analysis: Why did women win the vote in 1918?"
-          },
-          {
-                "title": "Enquiry 2: 1945 Welfare State & The NHS",
-                "focus": "Feature Drill & Consequence of Total War on Healthcare"
-          },
-          {
-                "title": "Enquiry 3: The Windrush Generation (1948)",
-                "focus": "Contrasting Interpretations: Reception of Caribbean Pioneers"
-          },
-          {
-                "title": "Enquiry 4: The 1963 Bristol Bus Boycott",
-                "focus": "Narrative Account & Race Relations Acts Significance"
-          },
-          {
-                "title": "Enquiry 5: Cold War Britain & Nuclear Protest",
-                "focus": "Evaluative Essay: Impact of Nuclear Fear & Greenham Common"
-          },
-          {
-                "title": "Independent Study & Notes Portfolio",
-                "focus": "Pages 14–15 Enquiry Notes, Reflection & Revision Tasks"
-          },
-          {
-                "title": "Teacher-Designated Assessment Task",
-                "focus": "Synoptic Modern Britain Assessment & Revision Target"
-          }
-    ],
-    footerQuip: "The History Revision Hub • KS3 Rights, Protest & Post-War Britain Workbook • Independent Curriculum Resource",
-    renderFooterStrip,
-  });
+  // ==========================================================================
+  // PAGES 30–31: BRITISH EXERCISE-BOOK SYNTHESIS & REVISION NOTES
+  // ==========================================================================
+  html += renderExerciseBookSpread();
+
+  // ==========================================================================
+  // PAGE 32: V3 EDITORIAL OUTSIDE BACK COVER
+  // ==========================================================================
+  html += renderEditorialDirtBackCover(configs);
 
   html += `
+  <script>
+    ${getCoverAutoFitScript()}
+    ${getKs3BackCoverCustomizerScript()}
+    document.addEventListener('DOMContentLoaded', function () {
+      if (typeof autoFitCoverTypography === 'function') autoFitCoverTypography();
+    });
+  </script>
 </body>
 </html>`;
 
-  return html;
+  return { html, unitData, configs };
 }
 
-async function main() {
-  console.log(
-    'Rendering 16-Page A4 Pupil Workbook (Monarchy Gold Standard): Rights, Protest, and Post-War Britain (1900–Present)...',
-  );
+async function compilePostWarBritainWorkbook() {
+  const { html, configs } = compileWorkbookHtml();
 
-  const html = compilePostWarBritainWorkbook();
+  const outPublic = path.join(ROOT_DIR, 'public', 'units', 'post_war_britain', 'pupil_workbook.html');
+  const outUnits = path.join(ROOT_DIR, 'units', 'post_war_britain', 'pupil_workbook.html');
+  fs.mkdirSync(path.dirname(outPublic), { recursive: true });
+  fs.mkdirSync(path.dirname(outUnits), { recursive: true });
+  fs.writeFileSync(outPublic, html, 'utf8');
+  fs.writeFileSync(outUnits, html, 'utf8');
+  console.log(`[OK] Wrote ${TOTAL_PAGES}-page HTML Workbook to ${outPublic} & ${outUnits}`);
 
-  // Save HTML targets
-  const outHtmlPublic = path.join(
-    ROOT_DIR,
-    'public',
-    'units',
-    'post_war_britain',
-    'pupil_workbook.html',
-  );
-  const outHtmlUnits = path.join(ROOT_DIR, 'units', 'post_war_britain', 'pupil_workbook.html');
+  const pdfUnit = path.join(ROOT_DIR, 'public', 'units', 'post_war_britain', 'pupil_workbook.pdf');
+  const pdfRoot = path.join(ROOT_DIR, 'public', 'pdfs', 'post_war_britain_pupil_workbook.pdf');
+  const pdfSub = path.join(ROOT_DIR, 'public', 'pdfs', 'post_war_britain', 'post_war_britain_pupil_workbook.pdf');
+  fs.mkdirSync(path.dirname(pdfUnit), { recursive: true });
+  fs.mkdirSync(path.dirname(pdfRoot), { recursive: true });
+  fs.mkdirSync(path.dirname(pdfSub), { recursive: true });
 
-  fs.writeFileSync(outHtmlPublic, html, 'utf8');
-  console.log(`[OK] HTML written to: ${outHtmlPublic}`);
-
-  if (fs.existsSync(path.dirname(outHtmlUnits))) {
-    fs.writeFileSync(outHtmlUnits, html, 'utf8');
-    console.log(`[OK] HTML mirrored to: ${outHtmlUnits}`);
-  }
-
-  // Compile PDF via Puppeteer
-  console.log('Launching Puppeteer to generate high-resolution print PDF...');
   const chromePath =
     process.env.PUPPETEER_EXECUTABLE_PATH ||
-    'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
+    (fs.existsSync('C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe')
+      ? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'
+      : undefined);
 
   const browser = await puppeteer.launch({
     headless: 'new',
-    executablePath: fs.existsSync(chromePath) ? chromePath : undefined,
-    args: ['--no-sandbox', '--disable-setuid-sandbox'],
+    executablePath: chromePath,
+    protocolTimeout: 600000,
+    args: ['--allow-file-access-from-files', '--no-sandbox', '--disable-setuid-sandbox'],
   });
 
   const page = await browser.newPage();
-  await page.setViewport({ width: 1200, height: 1600, deviceScaleFactor: 2 });
-  await page.setContent(html, { waitUntil: 'networkidle0' });
+  await page.setViewport({ width: 900, height: 1280, deviceScaleFactor: 2 });
+  await page.goto('file:///' + outPublic.replace(/\\/g, '/'), {
+    waitUntil: 'networkidle0',
+    timeout: 120000,
+  });
+  await page.evaluate(async () => {
+    await document.fonts.ready;
+    if (typeof autoFitCoverTypography === 'function') autoFitCoverTypography();
+  });
 
-  // Verify Page Count & Overflow in DOM
-  const auditResults = await page.evaluate(() => {
-    const pages = Array.from(document.querySelectorAll('.page'));
-    return pages.map((p, idx) => {
-      const scrollH = p.scrollHeight;
-      const clientH = p.clientHeight;
-      const diff = scrollH - clientH;
+  const metrics = await page.evaluate(() => {
+    return Array.from(document.querySelectorAll('.page')).map((el, i) => {
+      const lines = Array.from(el.querySelectorAll('.cornell-row, .wb-ruled-line'));
+      const heights = lines.map((l) => Math.round(l.getBoundingClientRect().height * 10) / 10);
+      const footer = el.querySelector('.page-footer-strip');
+      const prevEl = footer ? footer.previousElementSibling : null;
+      let footerGap = 0;
+      if (footer && prevEl) {
+        footerGap = Math.max(0, Math.round(footer.getBoundingClientRect().top - prevEl.getBoundingClientRect().bottom));
+      }
+      const utilPct = Math.round(((el.clientHeight - footerGap) / el.clientHeight) * 100);
       return {
-        page: idx + 1,
-        overflow: diff > 2,
-        diff,
-        horizOverflow: p.scrollWidth > p.clientWidth + 2,
+        page: i + 1,
+        clientH: el.clientHeight,
+        scrollH: el.scrollHeight,
+        overflow: Math.max(0, el.scrollHeight - el.clientHeight),
+        footerGap,
+        utilPct,
+        lineCount: lines.length,
+        minLinePx: heights.length ? Math.min(...heights) : null,
+        maxLinePx: heights.length ? Math.max(...heights) : null,
       };
     });
   });
 
-  console.log(`Rendered exactly ${auditResults.length} pages.`);
-  auditResults.forEach((r) => {
-    console.log(
-      `  Page ${r.page}: overflow=${r.overflow} (diff=${r.diff}px), horizOverflow=${r.horizOverflow}`,
-    );
-  });
-
-  const overflows = auditResults.filter((r) => r.overflow);
-  if (overflows.length > 0) {
-    console.warn('WARNING: Pages with height overflows:', overflows);
-  } else {
-    console.log('✅ PERFECT: All 16 pages have 0px overflow and balanced layout!');
+  console.log(`\n--- ${TOTAL_PAGES}-Page DOM Overflow, Utilization & Line-Spacing Audit ---`);
+  let hasOverflow = false;
+  for (const m of metrics) {
+    const status = m.overflow > 0 ? `OVERFLOW +${m.overflow}px` : 'OK (0px)';
+    const lineInfo = m.lineCount ? ` | lines=${m.lineCount} (${m.minLinePx}px–${m.maxLinePx}px)` : '';
+    console.log(`  Page ${String(m.page).padStart(2, ' ')}: ${status} | util=${m.utilPct}% (gap=${m.footerGap}px)${lineInfo}`);
+    if (m.overflow > 0) hasOverflow = true;
   }
 
-  const outPdfPath = path.join(ROOT_DIR, 'public', 'pdfs', 'post_war_britain_pupil_workbook.pdf');
+  if (hasOverflow) {
+    await browser.close();
+    throw new Error('DOM overflow detected in one or more pages! Aborting PDF export.');
+  }
+
+  if (process.env.SCREENSHOT_DIR) {
+    fs.mkdirSync(process.env.SCREENSHOT_DIR, { recursive: true });
+    const pageEls = await page.$$('.page');
+    const wanted = process.env.SCREENSHOT_PAGES
+      ? new Set(process.env.SCREENSHOT_PAGES.split(',').map((n) => parseInt(n.trim(), 10)))
+      : null;
+    for (let idx = 0; idx < pageEls.length; idx++) {
+      const pNum = idx + 1;
+      if (!wanted || wanted.has(pNum)) {
+        await pageEls[idx].screenshot({
+          path: path.join(process.env.SCREENSHOT_DIR, `page_${String(pNum).padStart(2, '0')}.png`),
+        });
+      }
+    }
+    console.log(`[OK] Rendered PNG screenshots to: ${process.env.SCREENSHOT_DIR}`);
+  }
 
   await page.pdf({
-    path: outPdfPath,
+    path: pdfRoot,
     format: 'A4',
     printBackground: true,
-    margin: {
-      top: '0mm',
-      right: '0mm',
-      bottom: '0mm',
-      left: '0mm',
-    },
+    margin: { top: '0mm', right: '0mm', bottom: '0mm', left: '0mm' },
   });
-
   await browser.close();
-  await assertPdfPageCount(outPdfPath, 16);
-  console.log(`[OK] Canonical PDF successfully compiled: ${outPdfPath}`);
+
+  await assertPdfPageCount(pdfRoot, TOTAL_PAGES);
+  fs.copyFileSync(pdfRoot, pdfUnit);
+  fs.copyFileSync(pdfRoot, pdfSub);
+  console.log(`\n[SUCCESS] Verified ${TOTAL_PAGES}-page Skia PDF compiled cleanly to: ${pdfRoot} (+ unit/sub mirrors)`);
+
+  const sliceLessons = configs.map((c) => ({
+    lessonId: c.id,
+    lessonNum: c.lessonNum,
+    startPage: c.basePage,
+    endPage: c.basePage + 3,
+    title: c.fullTitle,
+  }));
+  await sliceWorkbookLessons({
+    masterPdfPath: pdfRoot,
+    unitId: UNIT_ID,
+    titlePrefix: 'Rights, Protest & Post-War Britain (1897–1995)',
+    lessons: sliceLessons,
+  });
 }
 
 if (require.main === module) {
-  main().catch((err) => {
-    console.error('Fatal error during workbook compilation:', err);
+  compilePostWarBritainWorkbook().catch((err) => {
+    console.error('[FATAL]', err);
     process.exit(1);
   });
 }
 
 module.exports = {
   compilePostWarBritainWorkbook,
-  enquiryConfigs,
-  lessonConfigs: enquiryConfigs,
+  compileWorkbookHtml,
 };

@@ -1355,7 +1355,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "milestoneBadge": "Milestones 1 & 3 (1897 & 1918)",
       "date": "1897 & 1918",
       "title": "The Votes for Women Campaign & The 1918 Act",
-      "pageRef": "Workbook Centrefold • pp. 8–9",
+      "pageRef": "Workbook Mind-Map Spine • pp. 2–3",
       "desc": "Millicent Fawcett’s constitutional NUWSS and Emmeline Pankhurst’s militant WSPU battle for female suffrage; following decisive wartime mobilisation of 1.5 million women in munitions, Parliament grants women over 30 the vote in 1918.",
       "sketchPrompt": "Suffragette banner 'Deeds Not Words' crossed with munitions shell and 1918 ballot paper",
       "sketchIdeas": [
@@ -1379,7 +1379,7 @@ export const WORKBOOK_TIMELINE_DATA = {
           "value": "1918 Representation of the People Act voting rights"
         }
       ],
-      "fullMissionText": "Turn to Centrefold (Pages 8–9). Complete Milestone 1 (1897 NUWSS) and Milestone 3 (1918 Representation of the People Act) using dual-coding symbols and dates."
+      "fullMissionText": "Turn to Mind-Map Synthesis Spine (Pages 2–3). Complete Milestone 1 (1897 NUWSS) and Milestone 3 (1918 Representation of the People Act) using dual-coding symbols and dates."
     },
     {
       "lessonIndex": 1,
@@ -1387,7 +1387,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "milestoneBadge": "Milestones 4 & 5 (1942 & 1948)",
       "date": "1942 & 1948",
       "title": "The Beveridge Report & The Foundation of the NHS",
-      "pageRef": "Workbook Centrefold • pp. 8–9",
+      "pageRef": "Workbook Mind-Map Spine • pp. 2–3",
       "desc": "William Beveridge’s landmark 1942 social insurance report identifies the Five Giant Evils; in July 1948, Health Minister Aneurin Bevan overcomes fierce BMA opposition to inaugurate the National Health Service.",
       "sketchPrompt": "Aneurin Bevan holding NHS charter beside a hospital bed and 5 Giant Evils shield",
       "sketchIdeas": [
@@ -1411,7 +1411,7 @@ export const WORKBOOK_TIMELINE_DATA = {
           "value": "5 July 1948 Manchester Park Hospital inaugural launch"
         }
       ],
-      "fullMissionText": "Turn to Centrefold (Pages 8–9). Complete Milestone 4 (1942 Beveridge Report) and Milestone 5 (5 July 1948 NHS Foundation) using dual-coding sketches and dates."
+      "fullMissionText": "Turn to Mind-Map Synthesis Spine (Pages 2–3). Complete Milestone 4 (1942 Beveridge Report) and Milestone 5 (5 July 1948 NHS Foundation) using dual-coding sketches and dates."
     },
     {
       "lessonIndex": 2,
@@ -1419,7 +1419,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "milestoneBadge": "Milestone 6 (1948)",
       "date": "1948",
       "title": "Empire Windrush & Post-War Commonwealth Migration",
-      "pageRef": "Workbook Centrefold • pp. 8–9",
+      "pageRef": "Workbook Mind-Map Spine • pp. 2–3",
       "desc": "HMT Empire Windrush arrives at Tilbury Docks carrying 492 Jamaican passengers exercising their legal rights under the 1948 British Nationality Act, revitalising London Transport and the newly formed NHS despite colour bar hostility.",
       "sketchPrompt": "HMT Empire Windrush troopship docking at Tilbury beside British Nationality Act ledger",
       "sketchIdeas": [
@@ -1443,7 +1443,7 @@ export const WORKBOOK_TIMELINE_DATA = {
           "value": "Housing discrimination and 1958 Notting Hill unrest"
         }
       ],
-      "fullMissionText": "Turn to Centrefold (Pages 8–9). Complete Milestone 6 (22 June 1948 Windrush Arrival) using dual-coding symbols, troopship, and Tilbury Docks."
+      "fullMissionText": "Turn to Mind-Map Synthesis Spine (Pages 2–3). Complete Milestone 6 (22 June 1948 Windrush Arrival) using dual-coding symbols, troopship, and Tilbury Docks."
     },
     {
       "lessonIndex": 3,
@@ -1451,7 +1451,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "milestoneBadge": "Milestone 7 (1963)",
       "date": "1963",
       "title": "The Bristol Bus Boycott & The Race Relations Acts",
-      "pageRef": "Workbook Centrefold • pp. 8–9",
+      "pageRef": "Workbook Mind-Map Spine • pp. 2–3",
       "desc": "Paul Stephenson and Roy Hackett lead a four-month peaceful boycott against the Bristol Omnibus Company’s discriminatory colour bar; victory forces the company to capitulate, leading directly to the 1965 Race Relations Act.",
       "sketchPrompt": "Bristol green double-decker bus blocked by peaceful protestors holding equality placards",
       "sketchIdeas": [
@@ -1475,7 +1475,7 @@ export const WORKBOOK_TIMELINE_DATA = {
           "value": "Harold Wilson government passes 1965 Race Relations Act"
         }
       ],
-      "fullMissionText": "Turn to Centrefold (Pages 8–9). Complete Milestone 7 (1963 Bristol Bus Boycott) using dual-coding symbols, Bristol bus, and equality banners."
+      "fullMissionText": "Turn to Mind-Map Synthesis Spine (Pages 2–3). Complete Milestone 7 (1963 Bristol Bus Boycott) using dual-coding symbols, Bristol bus, and equality banners."
     },
     {
       "lessonIndex": 4,
@@ -1483,7 +1483,7 @@ export const WORKBOOK_TIMELINE_DATA = {
       "milestoneBadge": "Milestone 8 (1958–1982)",
       "date": "1958–1982",
       "title": "Anti-Nuclear Protest: Aldermaston & Greenham Common",
-      "pageRef": "Workbook Centrefold • pp. 8–9",
+      "pageRef": "Workbook Mind-Map Spine • pp. 2–3",
       "desc": "Gerald Holtom designs the international nuclear disarmament symbol for the 1958 Aldermaston March; in 1981, 30,000 women establish the Greenham Common Women’s Peace Camp, embracing the perimeter fence against US Cruise missiles.",
       "sketchPrompt": "Gerald Holtom peace symbol woven into Greenham Common wire fence with protest banners",
       "sketchIdeas": [
@@ -1507,7 +1507,39 @@ export const WORKBOOK_TIMELINE_DATA = {
           "value": "Grassroots resistance forces 1987 INF nuclear treaty"
         }
       ],
-      "fullMissionText": "Turn to Centrefold (Pages 8–9). Complete Milestone 8 (1958–1982 CND & Greenham Common) using dual-coding symbols, peace symbol, and perimeter fence."
+      "fullMissionText": "Turn to Mind-Map Synthesis Spine (Pages 2–3). Complete Milestone 8 (1958–1982 CND & Greenham Common) using dual-coding symbols, peace symbol, and perimeter fence."
+    },
+    {
+      "lessonIndex": 5,
+      "lessonId": "lesson_6",
+      "milestoneBadge": "Milestones 9 & 10 (1968–1995)",
+      "date": "1968–1995",
+      "title": "Equal Pay, Pride, Unions & The 1995 Disability Act",
+      "pageRef": "Workbook Mind-Map Spine • pp. 2–3",
+      "desc": "Ford Dagenham machinists win the Equal Pay Act 1970, Pride rallies visibility (1972), Jayaben Desai leads Grunwick, LGSM backs striking miners (1984–85), and DAN bus blockades force the Disability Discrimination Act 1995.",
+      "sketchPrompt": "Dagenham sewing machine, ‘Rights Not Charity’ wheelchair placard, and 1995 Act scroll",
+      "sketchIdeas": [
+        "🧵 1968 Dagenham sewing machine",
+        "🏳️‍🌈 1972 London Pride banner",
+        "✊ 1976 Grunwick picket sign",
+        "♿ 1995 Disability access right"
+      ],
+      "conceptTitle": "Grassroots Equality Law",
+      "branches": [
+        {
+          "label": "Workplace Equality",
+          "value": "1968 Dagenham & 1976 Grunwick women’s strikes"
+        },
+        {
+          "label": "Cross-Community Allies",
+          "value": "1972 Pride, Section 28 protest & 1984 LGSM solidarity"
+        },
+        {
+          "label": "Legal Breakthrough",
+          "value": "1995 Disability Discrimination Act (‘Rights not charity’)"
+        }
+      ],
+      "fullMissionText": "Turn to Mind-Map Synthesis Spine (Pages 2–3). Complete Milestone 9 (1968–76 Equal Pay & Grunwick) and Milestone 10 (1984–95 LGSM & Disability Discrimination Act)."
     }
   ],
   "great_war": [

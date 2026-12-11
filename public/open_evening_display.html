@@ -1006,15 +1006,15 @@
             <div class="curriculum-card amber-edge">
               <div class="card-top-header">
                 <div class="card-title-row">
-                  <span>Hampshire Archival Studies</span>
+                  <span>Local &amp; Regional Archival Studies</span>
                   <span class="term-tag">Local Study</span>
                 </div>
                 <div class="enquiry-stem" style="color: #92400e;">Primary Document Scholarship</div>
               </div>
               <ul class="card-list">
-                <li><strong>Parish &amp; Census Records:</strong> Deciphering authentic 18th &amp; 19th-century county archival registers and rolls.</li>
-                <li><strong>Naval &amp; Industrial Heritage:</strong> Portsmouth Royal Dockyard history and Henry Cort's iron innovations at Fontley.</li>
-                <li><strong>Medieval Fortifications:</strong> Field study of Portchester Castle and Winchester's Great Hall.</li>
+                <li><strong>Parish &amp; Census Records:</strong> Deciphering authentic 18th &amp; 19th-century county archival registers, maps, and trade rolls.</li>
+                <li><strong>Industrial &amp; Civic Heritage:</strong> Tracing local workshops, canals, railways, and public health reform through primary evidence.</li>
+                <li><strong>Medieval &amp; Early Modern Sites:</strong> Architectural fieldwork investigating castles, churches, and town charters.</li>
               </ul>
             </div>
 
@@ -1055,9 +1055,9 @@
               Parents and visitors can scan our live QR codes using any mobile phone camera. Instantly explore our complete collection of digital textbooks, primary source investigations, and revision quizzes on your phone tonight!
             </div>
             <div class="platform-features-strip">
-              <span class="feat-pill">📱 Mobile-Optimized</span>
-              <span class="feat-pill">📖 16 Complete Units</span>
-              <span class="feat-pill">⚡ Live Quizzes</span>
+              <span class="feat-pill">Mobile-Optimized</span>
+              <span class="feat-pill">50+ Complete Units</span>
+              <span class="feat-pill">Live Quizzes</span>
             </div>
           </div>
 
@@ -1069,17 +1069,17 @@
               </a>
               <div class="qr-content-pane">
                 <div class="qr-header-row">
-                  <span class="qr-meta-badge">📱 Scan on Phone</span>
+                  <span class="qr-meta-badge">QR &bull; Scan on Phone</span>
                   <a href="https://historyrevisionhub.co.uk/" target="_blank" rel="noopener" class="qr-url-pill" style="text-decoration: none; cursor: pointer; color: #1e3a8a;">historyrevisionhub.co.uk</a>
                 </div>
                 <h3 class="qr-card-title">Explore Revision Hub</h3>
                 <p class="qr-card-desc">
-                  Point your smartphone camera at this code to explore our interactive digital platform and complete curriculum across all 16 units on your phone.
+                  Point your smartphone camera at this code to explore our interactive digital platform and complete curriculum across 50+ KS2, KS3 &amp; GCSE units.
                 </p>
                 <ul class="qr-bullets">
-                  <li>Full Christine Counsell 4-act enquiry narratives</li>
-                  <li>Digital audio reader &amp; read-aloud accessibility</li>
-                  <li>Dual-coded primary sources and model answers</li>
+                  <li>Full Christine Counsell 5-stage enquiry narratives</li>
+                  <li>Studio audio reader &amp; read-aloud accessibility</li>
+                  <li>Dual-coded Visual Organisers and primary sources</li>
                 </ul>
               </div>
             </div>
@@ -1091,7 +1091,7 @@
               </a>
               <div class="qr-content-pane">
                 <div class="qr-header-row">
-                  <span class="qr-meta-badge">📱 Live Challenge</span>
+                  <span class="qr-meta-badge">QR &bull; Live Challenge</span>
                   <a href="https://historyrevisionhub.co.uk/?view=interactive&unit=edexcel_medicine&start=quiz" target="_blank" rel="noopener" class="qr-url-pill" style="text-decoration: none; cursor: pointer; color: #1e3a8a;">.../?view=interactive&amp;start=quiz</a>
                 </div>
                 <h3 class="qr-card-title">Test Your History Knowledge</h3>
@@ -1180,6 +1180,20 @@
         isFitted = false;
       }
     }
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var school = (params.get('school') || '').trim();
+        if (school) {
+          document.querySelectorAll('.school-brand-target').forEach(function (el) {
+            el.textContent = school;
+          });
+          document.querySelectorAll('[data-department-name]').forEach(function (el) {
+            el.setAttribute('data-department-name', school);
+          });
+        }
+      } catch (_) {}
+    })();
   </script>
 
 </body>

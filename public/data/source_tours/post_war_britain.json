@@ -25,7 +25,7 @@
       "closingTitle": {
         "eyebrow": "RIGHTS, PROTEST & POST-WAR BRITAIN",
         "title": "How has British identity transformed since 1945?",
-        "tagline": "Five Enquiries • You Decide"
+        "tagline": "Six Enquiries • You Decide"
       },
       "endDilemma": {
         "eyebrow": "DAY 1 & FINAL LESSON DILEMMA • 60-SECOND TURN & TALK",
@@ -57,6 +57,11 @@
             "index": 4,
             "num": "5",
             "title": "Nuclear Fear & CND Protest (1952–83)"
+          },
+          {
+            "index": 5,
+            "num": "6",
+            "title": "Equal Pay, Pride, Unions & Disability"
           }
         ]
       },
@@ -872,6 +877,239 @@
         "watchCue": "Compare the steel blast door and concrete turret with the brick houses right beside them.",
         "question": "What does placing a secret nuclear monitoring bunker inside an ordinary suburban street reveal about Cold War expectations in 1960s Britain?"
       }
+    },
+    "pwb_cf_festival_britain_1951": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Guide (Festival 1951)",
+      "matchSourceIds": [
+        "pwb_cf_festival_britain_1951"
+      ],
+      "title": "Official Festival of Britain South Bank Guide Cover (May 1951)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE A • LONDON, MAY 1951",
+      "image": "/images/post_war_britain_cover.jpg",
+      "audio": "/audio/source_tours/pwb_cf_festival_britain_1951.mp3",
+      "credit": "Abram Games, Official Festival of Britain Guide Cover (May 1951) • HMSO / Crown Copyright Expired (Public Domain)",
+      "durationSec": 43.85,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Light After Blitz",
+          "startSec": 0.0,
+          "scale": 1.5,
+          "originX": 50,
+          "originY": 36,
+          "subtitle": "Step onto London’s South Bank in May 1951, just six years after German bombs battered Britain. Graphic designer Abram Games drew this bold star emblem to declare that a bruised island was ready to look forward."
+        },
+        {
+          "id": "b2",
+          "label": "2. Compass & Britannia",
+          "startSec": 13.61,
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Zoom straight into the centre of the four-pointed compass star. Out of sharp modern geometry emerges Britannia in profile, linking older British island pride with gleaming post-war science, architecture, and council homes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Bunting Over Rationing",
+          "startSec": 27.7,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 70,
+          "subtitle": "Notice bright red, white, and blue flags fluttering along the lower edge above crisp modern letters spelling Festival of Britain 1951. Millions still carried meat and butter ration books, yet Attlee’s government used colour and public pride to celebrate the Welfare State."
+        }
+      ],
+      "matchImageSubstrings": [
+        "post_war_britain_cover.jpg"
+      ],
+      "watchQuestion": {
+        "watchCue": "Focus on Britannia’s helmet, the compass star points, and the bright festival bunting.",
+        "question": "Why did Labour planners ask designer Abram Games to create this cheerful symbol in May 1951 despite post-war rationing?"
+      }
+    },
+    "pwb_cf_bristol_march_1963": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Audio Guide (Bristol 1963)",
+      "matchSourceIds": [
+        "pwb_cf_bristol_march_1963",
+        "pwb_l4_src_c"
+      ],
+      "title": "Bristol University Student Solidarity March Against the Colour Bar (May 1963)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE B • BRISTOL, MAY 1963",
+      "image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
+      "audio": "/audio/source_tours/pwb_cf_bristol_march_1963.mp3",
+      "credit": "Bristol Archives • University of Bristol Student March Supporting the Bus Boycott (May 1963, Public Domain)",
+      "durationSec": 44.83,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. No Colour Bar",
+          "startSec": 0.0,
+          "scale": 2,
+          "originX": 62,
+          "originY": 22,
+          "subtitle": "Read the bold placard lifted high above the street in May 1963: No Colour Bar — Boycott the Buses. Twelve years after the cheerful Festival of Britain, open racial hiring bans barred Black and Asian workers from driving Bristol buses."
+        },
+        {
+          "id": "b2",
+          "label": "2. Students & Allies",
+          "startSec": 15.14,
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 54,
+          "subtitle": "Look closely at the front row linking arms down Park Street. Young University of Bristol students in suits, scarves, and raincoats marched in broad daylight to back Paul Stephenson, Roy Hackett, and Bristol’s Caribbean community."
+        },
+        {
+          "id": "b3",
+          "label": "3. Peaceful Pressure",
+          "startSec": 29.64,
+          "scale": 1.75,
+          "originX": 25,
+          "originY": 48,
+          "subtitle": "Notice bystanders lining shopfronts while a calm column walks without fighting police. Peaceful economic pressure hit bus ticket takings for four months until the ban fell in August 1963, paving the way for Britain’s Race Relations Acts."
+        }
+      ],
+      "matchImageSubstrings": [
+        "bristol_bus_boycott_student_march_1963.jpg"
+      ],
+      "watchQuestion": {
+        "watchCue": "Read the tall handwritten placard at upper right and watch who walks side by side down the street.",
+        "question": "How does this May 1963 street scene show a very different Britain from the official optimism of 1951?"
+      }
+    },
+    "pwb_l6_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "post_war_britain_lesson_6_banner"
+      ],
+      "title": "Ford Motor Company Plant, Dagenham — Epicentre of Equal Pay (1968)",
+      "eyebrow": "LESSON SCENE SETTER • EAST LONDON",
+      "image": "/images/aqa_power_people/l14_banner_ford_dagenham_works.jpg",
+      "audio": "/audio/source_tours/pwb_l6_banner.mp3",
+      "credit": "Ford Dagenham Manufacturing Complex, East London • Lars Plougmann (Wikimedia Commons, CC BY-SA 2.0)",
+      "durationSec": 27.67,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Giant Assembly Plant",
+          "startSec": 0.0,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Look across the vast concrete roofs and chimneys of Ford Dagenham beside the River Thames, one of Europe’s largest industrial car plants."
+        },
+        {
+          "id": "b2",
+          "label": "2. Power in One Room",
+          "startSec": 8.28,
+          "scale": 1.9,
+          "originX": 55,
+          "originY": 42,
+          "subtitle": "Inside just one workshop, 187 female sewing machinists stitched leather car seats for fifteen per cent less pay than unskilled male labourers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Stopping the Line",
+          "startSec": 18.1,
+          "scale": 1.8,
+          "originX": 35,
+          "originY": 55,
+          "subtitle": "When those women walked out in June 1968, car output ground to a halt, forcing Westminster to write Britain’s Equal Pay Act 1970."
+        }
+      ]
+    },
+    "pwb_l6_cameo": {
+      "mode": "cameo_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Betty Boothroyd’s Clue",
+      "matchSourceIds": [
+        "post_war_britain_lesson_6_cameo"
+      ],
+      "title": "Betty Boothroyd — First Female Speaker in 700 Years (1992)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • WESTMINSTER, 1992",
+      "image": "/images/aqa_power_people/l14_b4_betty_boothroyd.jpg",
+      "audio": "/audio/source_tours/pwb_l6_cameo.mp3",
+      "credit": "Official Portrait of Speaker Betty Boothroyd • UK Parliament Collection (CC BY 3.0)",
+      "durationSec": 28.54,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Breaking 700 Years",
+          "startSec": 0.0,
+          "scale": 1.8,
+          "originX": 50,
+          "originY": 36,
+          "subtitle": "Meet Betty Boothroyd, a former Yorkshire mill worker’s daughter who entered the House of Commons and broke seven centuries of male tradition in 1992."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Portcullis Badge",
+          "startSec": 8.98,
+          "scale": 2.25,
+          "originX": 78,
+          "originY": 74,
+          "subtitle": "Look down at her black jacket lapel: the crowned parliamentary portcullis pin marks her authority as the first woman Speaker presiding over MPs."
+        },
+        {
+          "id": "b3",
+          "label": "3. Inside & Outside",
+          "startSec": 18.02,
+          "scale": 1.5,
+          "originX": 48,
+          "originY": 52,
+          "subtitle": "Boothroyd’s rise inside Westminster ran alongside strikes by Dagenham machinists, Jayaben Desai at Grunwick, and DAN wheelchair activists outside Parliament’s gates."
+        }
+      ]
+    },
+    "pwb_l6_src_d": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Guide (1984 Rally)",
+      "matchSourceIds": [
+        "pwb_l6_src_d"
+      ],
+      "title": "Trade Union “Coal Not Dole” Miners’ Solidarity Rally, Islington (1984)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON, 1984",
+      "image": "/images/aqa_power_people/l15_s2_arthur_scargill.jpg",
+      "audio": "/audio/source_tours/pwb_l6_src_d.mp3",
+      "credit": "Arthur Scargill Addressing a Miners’ Support Rally at Islington Town Hall (1984) • Julia Manning-Morton (CC0)",
+      "durationSec": 26.26,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Coal Not Dole",
+          "startSec": 0.0,
+          "scale": 1.9,
+          "originX": 45,
+          "originY": 64,
+          "subtitle": "Read the repeating row of bold printed posters lining the long stage table: Coal Not Dole — Support the Miners across a packed 1984 hall."
+        },
+        {
+          "id": "b2",
+          "label": "2. NGA & City Allies",
+          "startSec": 8.9,
+          "scale": 2.1,
+          "originX": 70,
+          "originY": 42,
+          "subtitle": "Look behind the speakers at the red NGA print union banner and NUPE public-service signs beneath Arthur Scargill in Islington Town Hall."
+        },
+        {
+          "id": "b3",
+          "label": "3. Solidarity Beyond Pits",
+          "startSec": 17.09,
+          "scale": 1.75,
+          "originX": 42,
+          "originY": 54,
+          "subtitle": "Far from coal valleys, city trade unionists and Mark Ashton’s Lesbians and Gays Support the Miners raised food and cash throughout a gruelling year-long strike."
+        }
+      ],
+      "matchImageSubstrings": [
+        "l15_s2_arthur_scargill.jpg"
+      ]
     }
   }
 }

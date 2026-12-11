@@ -33,6 +33,7 @@ const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer');
 const pdfParse = require('pdf-parse');
+const { startLocalStaticServer } = require('./components/department_doc_theme.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const DATA_DIR = path.join(ROOT_DIR, 'data');
@@ -40,6 +41,7 @@ const SIDE_DIR = path.join(DATA_DIR, 'teacher_guidance');
 const PUBLIC_DIR = path.join(ROOT_DIR, 'public');
 const PUB_PDF_DIR = path.join(PUBLIC_DIR, 'pdfs');
 const CATALOG_PATH = path.join(ROOT_DIR, 'src', 'data', 'unit_resources_catalog.js');
+const UNIT_GUIDE_SHOT_DIR = path.join(ROOT_DIR, 'temp_qa_screenshots', 'unit_guides');
 
 fs.mkdirSync(PUB_PDF_DIR, { recursive: true });
 
@@ -715,11 +717,13 @@ function extractDeliveryPlan(lesson) {
             )
               .replace(/^Phase\s*\d+\s*:\s*/i, '')
               .replace(/\bHinge Check\b/gi, 'Quick Check')
-              .replace(/\bHinge Question\b/gi, 'Class Discussion');
+              .replace(/\bHinge Question\b/gi, 'Class Discussion')
+              .replace(/\bHinge\b/gi, 'Check');
             const inst = condense(
               (p.instruction || p.activity || p.description || p.text || '')
                 .replace(/\bHinge Check\b/gi, 'Quick Check')
-                .replace(/\bHinge Question\b/gi, 'Class Discussion'),
+                .replace(/\bHinge Question\b/gi, 'Class Discussion')
+                .replace(/\bHinge\b/gi, 'Check'),
               122
             );
             return { time, label, inst };
@@ -766,6 +770,9 @@ function extractHingeAndMisconceptions(lesson) {
       cleanText(tn.objectives?.[0]?.question) ||
       extractEnquiryQuestion(lesson);
   }
+  hingeQ = String(hingeQ || '')
+    .replace(/^(?:Hinge\s+Question|Class\s+Discussion|Quick\s+Check)\s*:\s*/i, '')
+    .trim();
   if (!hingeG) {
     const objPrimer = cleanText(tn.objectives?.[0]?.primer);
     hingeG = objPrimer
@@ -1006,18 +1013,19 @@ function buildReprographicsMapItems(enriched) {
 }
 
 function renderSowTableHtml(rows, isDense) {
-  const rowPad = isDense ? '1.05mm 1.6mm' : '1.7mm 2.0mm';
+  const rowPad = rows.length >= 15 ? '0.58mm 1.3mm' : isDense ? '0.9mm 1.5mm' : '1.7mm 2.0mm';
+  const rowLh = rows.length >= 15 ? '1.14' : isDense ? '1.18' : '1.24';
   const rowsHtml = rows
     .map(
       (r, idx) => `
       <tr style="background:${idx % 2 === 0 ? '#ffffff' : '#f8fafc'}; border-bottom:1px solid #cbd5e1;">
-        <td class="body-copy" style="padding:${rowPad}; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">${escapeHtml(r.code)}</td>
-        <td class="body-copy" style="padding:${rowPad}; vertical-align:top;">
+        <td class="body-copy" style="padding:${rowPad}; line-height:${rowLh}; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">${escapeHtml(r.code)}</td>
+        <td class="body-copy" style="padding:${rowPad}; line-height:${rowLh}; vertical-align:top;">
           <strong style="color:#0f172a;">${escapeHtml(r.title)}</strong>
           <span style="color:#475569; font-style:italic;"> — ${escapeHtml(r.eq)}</span>
         </td>
-        <td class="body-copy" style="padding:${rowPad}; color:#1e293b; vertical-align:top;">${escapeHtml(r.spec)}</td>
-        <td class="body-copy" style="padding:${rowPad}; font-weight:700; color:#0f172a; vertical-align:top;">${escapeHtml(r.assessment)}</td>
+        <td class="body-copy" style="padding:${rowPad}; line-height:${rowLh}; color:#1e293b; vertical-align:top;">${escapeHtml(r.spec)}</td>
+        <td class="body-copy" style="padding:${rowPad}; line-height:${rowLh}; font-weight:700; color:#0f172a; vertical-align:top;">${escapeHtml(r.assessment)}</td>
       </tr>`
     )
     .join('');
@@ -1025,11 +1033,11 @@ function renderSowTableHtml(rows, isDense) {
   return `
     <table class="sow-matrix-table" style="width:100%; border-collapse:collapse; border:1px solid #94a3b8;">
       <thead>
-        <tr style="background:#0f172a; color:#ffffff;">
-          <th class="body-copy" style="padding:1.4mm 1.6mm; text-align:left; width:13mm; font-weight:800;">Enq #</th>
-          <th class="body-copy" style="padding:1.4mm 1.6mm; text-align:left; width:86mm; font-weight:800;">Title &amp; Key Enquiry Question</th>
-          <th class="body-copy" style="padding:1.4mm 1.6mm; text-align:left; width:52mm; font-weight:800;">Core Concepts / Spec Focus</th>
-          <th class="body-copy" style="padding:1.4mm 1.6mm; text-align:left; width:38mm; font-weight:800;">Assessment / Exam Tariff</th>
+        <tr style="background:#0f2440; color:#ffffff;">
+          <th class="body-copy" style="padding:1.2mm 1.5mm; text-align:left; width:13mm; font-weight:800; color:#ffffff; background:#0f2440;">Enq #</th>
+          <th class="body-copy" style="padding:1.2mm 1.5mm; text-align:left; width:86mm; font-weight:800; color:#ffffff; background:#0f2440;">Title &amp; Key Enquiry Question</th>
+          <th class="body-copy" style="padding:1.2mm 1.5mm; text-align:left; width:52mm; font-weight:800; color:#ffffff; background:#0f2440;">Core Concepts / Spec Focus</th>
+          <th class="body-copy" style="padding:1.2mm 1.5mm; text-align:left; width:38mm; font-weight:800; color:#ffffff; background:#0f2440;">Assessment / Exam Tariff</th>
         </tr>
       </thead>
       <tbody>
@@ -1044,7 +1052,10 @@ function renderOverviewPages(enriched, totalPages) {
   const sowRows = lessons.map((l, i) => extractSowRowSummary(enriched, l, i));
   const pillarItems = buildReprographicsMapItems(enriched);
   const isTwoPageMatrix =
-    unitId === 'edexcel_medicine' || unitId === 'crime_punishment' || unitId === 'warfare_british_society';
+    unitId === 'edexcel_medicine' ||
+    unitId === 'crime_punishment' ||
+    unitId === 'warfare_british_society' ||
+    unitId === 'migrants_britain';
   const firstPageRows = isTwoPageMatrix ? sowRows.slice(0, 10) : sowRows;
   const secondPageRows = isTwoPageMatrix ? sowRows.slice(10) : [];
   const isDensePage1 = firstPageRows.length >= 12;
@@ -1058,7 +1069,7 @@ function renderOverviewPages(enriched, totalPages) {
 
   const safeguardingHtml = unitSafeguarding
     ? `
-    <div class="crib-card safeguarding-box" style="border-left:4px solid #b45309; background:#fffbeb; padding:1.6mm 2.6mm;">
+    <div class="crib-card safeguarding-box" style="border-left:4px solid #b45309; background:#faf8f5; padding:1.6mm 2.6mm;">
       <div class="body-copy" style="color:#78350f;">
         <strong style="color:#92400e; text-transform:uppercase;">Safeguarding &amp; Statutory Impartiality Guidance:</strong>
         ${escapeHtml(condense(unitSafeguarding, isDensePage1 ? 215 : 290))}
@@ -1156,7 +1167,24 @@ function renderOverviewPages(enriched, totalPages) {
                  </div>
                </div>
              </div>`
-          : `<div class="crib-card" style="background:var(--accent-soft); padding:1.6mm 2.8mm;">
+          : unitId === 'migrants_britain'
+            ? `<div class="two-col-grid" style="grid-template-columns: 1.25fr 1fr;">
+                 <div class="crib-card" style="background:var(--accent-soft); padding:1.6mm 2.6mm;">
+                   <div class="card-heading">Paper 1 Option 13 (1HI0/13) Exam Technique &amp; Timing (52m + 4 SPaG &bull; 80 mins)</div>
+                   <div class="body-copy">
+                     <strong>Section A Notting Hill (16m, ~25m):</strong> Q1 Two Features (2&times;2m), Q2(a) Sources A &amp; B Utility for the named enquiry (8m: Content + Own Knowledge + NOP), Q2(b) Contemporary Primary Archive Follow-Up (4m).<br>
+                     <strong>Section B Thematic Migrants (36m, ~55m):</strong> Q3 One Similarity/Difference across two eras (4m), Q4 Three-Cause PEEL "Explain why" beyond stimulus (12m), Q5 OR Q6 Sustained Judgement Essay (16m + 4m SPaG).
+                   </div>
+                 </div>
+                 <div class="crib-card" style="padding:1.6mm 2.6mm;">
+                   <div class="card-heading">Archival Source Bibliography &amp; Reprographics Cross-Reference</div>
+                   <div class="body-copy">
+                     <strong>Unit Source Bibliography PDF:</strong> <code>/pdfs/migrants_britain/migrants_britain_source_bibliography.pdf</code> (synchronised with <code>/master_rights_register.html</code>; 100% commercial-cleared).<br>
+                     <strong>Summative Mock Suite:</strong> Complete Paper 1 Mock Question Booklets + Loose Notting Hill Sources + Grade 9 WAGOLL Mark Schemes.
+                   </div>
+                 </div>
+               </div>`
+            : `<div class="crib-card" style="background:var(--accent-soft); padding:1.6mm 2.8mm;">
                <div class="body-copy">
                  <strong style="color:var(--accent-dark);">Paper 1 Structure Note (Enquiries 11–26):</strong>
                  Enquiries 11–20 complete Section B Thematic Medicine (Industrial c1700–c1900 &amp; Modern c1900–present: Q3 4m, Q4 12m, Q5/Q6 16m + 4m SPaG). Enquiries 21–26 cover Section A Historic Environment (The British Sector of the Western Front, 1914–18: Q1 4m Two Features, Q2a 8m Utility, Q2b 4m Follow-Up).
@@ -1168,9 +1196,11 @@ function renderOverviewPages(enriched, totalPages) {
         ? 'SCHEME OF WORK OVERVIEW MATRIX (ENQUIRIES 11–20: 18TH–19TH C., MODERN BRITAIN &amp; WHITECHAPEL)'
         : unitId === 'warfare_british_society'
           ? 'SCHEME OF WORK OVERVIEW MATRIX (ENQUIRIES 11–22: 18TH–19TH C., MODERN WARFARE &amp; LONDON WWII)'
-          : 'SCHEME OF WORK OVERVIEW MATRIX (ENQUIRIES 11–26: INDUSTRIAL, MODERN &amp; WESTERN FRONT)';
+          : unitId === 'migrants_britain'
+            ? 'SCHEME OF WORK OVERVIEW MATRIX (ENQUIRIES 11–20: 18TH–19TH C., MODERN MIGRATION &amp; NOTTING HILL)'
+            : 'SCHEME OF WORK OVERVIEW MATRIX (ENQUIRIES 11–26: INDUSTRIAL, MODERN &amp; WESTERN FRONT)';
     const p2MatrixBarRight =
-      unitId === 'crime_punishment'
+      unitId === 'crime_punishment' || unitId === 'migrants_britain'
         ? 'PAGES 13–22 CRIB SHEETS'
         : unitId === 'warfare_british_society'
           ? 'PAGES 13–24 CRIB SHEETS'
@@ -1364,11 +1394,14 @@ function renderEnquiryCribPage(enriched, lesson, idx, pageNum, totalPages) {
 
 function buildCss(meta) {
   return `
+    @import url('/fonts/editorial-fonts.css');
     :root {
       --accent: ${meta.accent};
       --accent-dark: ${meta.accentDark};
       --accent-soft: ${meta.accentSoft};
       --accent-border: ${meta.accentBorder};
+      --brass: #b45309;
+      --brass-light: #c89b3c;
     }
     * {
       box-sizing: border-box;
@@ -1442,20 +1475,21 @@ function buildCss(meta) {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-bottom: 1.5px solid var(--accent);
-      padding-bottom: 1.1mm;
+      border-top: 1.5px solid var(--accent-dark);
+      border-bottom: 1px solid #c89b3c;
+      padding: 0.7mm 0;
       font-size: 8.2pt;
       font-weight: 800;
       color: var(--accent-dark);
       text-transform: uppercase;
-      letter-spacing: 0.02em;
+      letter-spacing: 0.03em;
     }
     .sow-foot {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-top: 1px solid #cbd5e1;
-      padding-top: 1.2mm;
+      border-top: 1px solid var(--accent-dark);
+      padding-top: 1.1mm;
       margin-top: 1.4mm;
       font-size: 8.2pt;
       color: #475569;
@@ -1473,9 +1507,9 @@ function buildCss(meta) {
     .hero-banner {
       background: linear-gradient(135deg, #0f172a 0%, var(--accent-dark) 100%);
       color: #ffffff;
-      border-radius: 5px;
-      padding: 3.0mm 4.0mm;
-      border-bottom: 2.5px solid #f59e0b;
+      border-radius: 4px;
+      padding: 2.9mm 4.0mm;
+      border-bottom: 2.5px solid #c89b3c;
     }
     .hero-kicker {
       font-size: 8.2pt;
@@ -1572,6 +1606,11 @@ function buildCss(meta) {
       line-height: 1.25;
       color: #1e293b;
     }
+    .sow-matrix-table thead th {
+      color: #ffffff !important;
+      background: #0f2440 !important;
+      border-bottom: 1.5px solid #c89b3c !important;
+    }
     .crib-ul {
       padding-left: 4.2mm;
       display: flex;
@@ -1654,39 +1693,39 @@ function buildClientScript() {
           var padY = 8.0;
           var guard = 0;
 
-          while (page.scrollHeight > page.clientHeight && guard < 36) {
+          while ((page.scrollHeight > page.clientHeight || (inner && inner.scrollHeight > inner.clientHeight)) && guard < 46) {
             guard++;
-            if (guard <= 10) {
+            if (guard <= 14) {
               // Phase 1: Tighten vertical gaps & card/table padding first (0pt font loss)
-              gapMm = Math.max(1.0, gapMm - 0.12);
+              gapMm = Math.max(0.85, gapMm - 0.12);
               if (inner) inner.style.gap = gapMm.toFixed(2) + 'mm';
               for (var g = 0; g < grids.length; g++) {
-                grids[g].style.gap = Math.max(1.2, gapMm).toFixed(2) + 'mm';
+                grids[g].style.gap = Math.max(1.0, gapMm).toFixed(2) + 'mm';
               }
-              var cardPadY = Math.max(1.0, 1.8 - guard * 0.08);
+              var cardPadY = Math.max(0.85, 1.8 - guard * 0.08);
               for (var c = 0; c < cards.length; c++) {
                 cards[c].style.paddingTop = cardPadY.toFixed(2) + 'mm';
                 cards[c].style.paddingBottom = cardPadY.toFixed(2) + 'mm';
               }
-              var cellPadY = Math.max(0.65, 1.2 - guard * 0.055);
+              var cellPadY = Math.max(0.42, 0.9 - guard * 0.045);
               for (var td = 0; td < cells.length; td++) {
                 cells[td].style.paddingTop = cellPadY.toFixed(2) + 'mm';
                 cells[td].style.paddingBottom = cellPadY.toFixed(2) + 'mm';
               }
-            } else if (guard <= 20) {
+            } else if (guard <= 26) {
               // Phase 2: Step body copy gently from 8.5pt toward 8.20pt floor & tighter line-height
               bodyPt = Math.max(8.2, bodyPt - 0.03);
-              bodyLh = Math.max(1.16, bodyLh - 0.009);
+              bodyLh = Math.max(1.13, bodyLh - 0.01);
               for (var b = 0; b < bodyEls.length; b++) {
                 bodyEls[b].style.fontSize = bodyPt.toFixed(2) + 'pt';
                 bodyEls[b].style.lineHeight = bodyLh.toFixed(2);
               }
             } else {
               // Phase 3: Tighten outer page vertical margin & heading margins while locking bodyPt >= 8.2pt!
-              padY = Math.max(5.5, padY - 0.2);
+              padY = Math.max(5.0, padY - 0.2);
               page.style.paddingTop = padY.toFixed(2) + 'mm';
               page.style.paddingBottom = padY.toFixed(2) + 'mm';
-              bodyLh = Math.max(1.13, bodyLh - 0.004);
+              bodyLh = Math.max(1.10, bodyLh - 0.004);
               for (var b2 = 0; b2 < bodyEls.length; b2++) {
                 bodyEls[b2].style.lineHeight = bodyLh.toFixed(2);
               }
@@ -1697,8 +1736,8 @@ function buildClientScript() {
               }
               var foot = page.querySelector('.sow-foot');
               if (foot) {
-                foot.style.marginTop = '0.8mm';
-                foot.style.paddingTop = '0.8mm';
+                foot.style.marginTop = '0.6mm';
+                foot.style.paddingTop = '0.6mm';
               }
             }
           }
@@ -1883,7 +1922,10 @@ function buildUnitGuideHtml(unitId) {
   const enriched = loadEnrichedUnit(unitId);
   const { meta, cat, unitData, lessons, sidecarLoaded, impartialityToolkit } = enriched;
   const overviewPagesCount =
-    unitId === 'edexcel_medicine' || unitId === 'crime_punishment' || unitId === 'warfare_british_society'
+    unitId === 'edexcel_medicine' ||
+    unitId === 'crime_punishment' ||
+    unitId === 'warfare_british_society' ||
+    unitId === 'migrants_britain'
       ? 2
       : 1;
   const appendixPagesCount = impartialityToolkit ? 3 : 0;
@@ -1921,9 +1963,6 @@ function buildUnitGuideHtml(unitId) {
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${escapeHtml(unitTitle)} • Walk-In Teacher Guide &amp; Scheme of Work (${expectedPages} Pages) | The History Revision Hub</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Inter:wght@400;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
   <style>${buildCss(meta)}</style>
 </head>
 <body>
@@ -1953,7 +1992,7 @@ function buildUnitGuideHtml(unitId) {
   };
 }
 
-async function compileUnitTeacherGuide(browser, unitId) {
+async function compileUnitTeacherGuide(browser, unitId, baseUrl) {
   const { html, lessonsCount, expectedPages, sidecarLoaded } = buildUnitGuideHtml(unitId);
 
   const pubUnitDir = path.join(PUBLIC_DIR, 'units', unitId);
@@ -1971,11 +2010,11 @@ async function compileUnitTeacherGuide(browser, unitId) {
 
   const page = await browser.newPage();
   try {
-    await page.setContent(html, { waitUntil: 'domcontentloaded', timeout: 60000 });
-    await Promise.race([
-      page.evaluateHandle('document.fonts.ready'),
-      new Promise((resolve) => setTimeout(resolve, 4000)),
-    ]);
+    await page.setViewport({ width: 794, height: 1123, deviceScaleFactor: 2 });
+    await page.goto(`${baseUrl}/units/${unitId}/${htmlFileName}`, { waitUntil: 'networkidle0', timeout: 60000 });
+    await page.evaluate(async () => {
+      if (document.fonts && document.fonts.ready) await document.fonts.ready;
+    });
     await page.evaluate(() => {
       if (typeof window.autoFitPages === 'function') window.autoFitPages();
     });
@@ -1989,13 +2028,17 @@ async function compileUnitTeacherGuide(browser, unitId) {
       return {
         domPages: els.length,
         minBodyPt: bodyPts.length ? Math.min(...bodyPts) : 8.5,
-        pages: els.map((el, i) => ({
-          page: i + 1,
-          kind: el.getAttribute('data-page-kind'),
-          clientH: el.clientHeight,
-          scrollH: el.scrollHeight,
-          overflowPx: Math.max(0, el.scrollHeight - el.clientHeight),
-        })),
+        pages: els.map((el, i) => {
+          const inner = el.querySelector('.page-inner');
+          const innerOverflow = inner ? Math.max(0, inner.scrollHeight - inner.clientHeight) : 0;
+          return {
+            page: i + 1,
+            kind: el.getAttribute('data-page-kind'),
+            clientH: el.clientHeight,
+            scrollH: el.scrollHeight,
+            overflowPx: Math.max(0, el.scrollHeight - el.clientHeight, innerOverflow),
+          };
+        }),
       };
     });
 
@@ -2038,6 +2081,21 @@ async function compileUnitTeacherGuide(browser, unitId) {
 
     fs.writeFileSync(pdfPath, pdfBuf);
 
+    if (unitId === 'medieval_england' || unitId === 'weimar_nazi_germany') {
+      await page.emulateMediaType('print');
+      fs.mkdirSync(UNIT_GUIDE_SHOT_DIR, { recursive: true });
+      const pageEls = await page.$$('.page');
+      for (const pNum of [1, 2]) {
+        if (pageEls[pNum - 1]) {
+          await pageEls[pNum - 1].scrollIntoView();
+          await pageEls[pNum - 1].screenshot({
+            path: path.join(UNIT_GUIDE_SHOT_DIR, `${unitId}_p${pNum}.png`),
+          });
+        }
+      }
+      await page.emulateMediaType('screen');
+    }
+
     return {
       unit: unitId,
       stage: UNIT_META[unitId].stage,
@@ -2074,6 +2132,7 @@ async function main() {
       'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',
     ].find((p) => fs.existsSync(p));
 
+  const staticServer = await startLocalStaticServer(PUBLIC_DIR);
   const browser = await puppeteer.launch({
     headless: 'new',
     ...(CHROME_EXEC_PATH ? { executablePath: CHROME_EXEC_PATH } : {}),
@@ -2093,7 +2152,7 @@ async function main() {
       while (cursor < targetUnits.length) {
         const myIdx = cursor++;
         const unitId = targetUnits[myIdx];
-        const res = await compileUnitTeacherGuide(browser, unitId);
+        const res = await compileUnitTeacherGuide(browser, unitId, staticServer.baseUrl);
         results[myIdx] = res;
         console.log(
           `   ✅ ${res.unit.padEnd(28)} | ${res.stage.padEnd(4)} | ${String(res.lessons).padStart(2)} lessons | ${String(res.actualPdfPages).padStart(2)}/${String(res.expectedPages).padStart(2)} A4 pages | overflow: ${res.maxOverflowPx}px | minBody: ${res.minBodyPt}pt | sidecar: ${res.sidecar} | ${res.sizeKb} KB`
@@ -2110,6 +2169,7 @@ async function main() {
     );
   } finally {
     await browser.close();
+    await staticServer.close();
   }
 }
 

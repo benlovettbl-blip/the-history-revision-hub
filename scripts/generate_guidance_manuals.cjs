@@ -1,85 +1,146 @@
 /**
- * History Revision Hub — Guidance Manuals Generator
+ * History Revision Hub — Guidance Manuals Generator (Dec 2026 Museum-Editorial Edition)
  *
- * Compiles professional, laminated-style A4 PDF standard operating procedures
- * into public/history_revision_hub_guidance/ with automated DOM overflow and
- * pdf-parse physical page-count verification.
+ * Compiles 5 archival-grade A4 PDF standard operating procedures into
+ * public/history_revision_hub_guidance/ with local self-hosted fonts,
+ * inline vector architecture diagrams, ?school= customizer, 0px DOM overflow gate,
+ * and pdf-parse physical page-count verification.
  */
 
 const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer');
-const pdfParse = require('pdf-parse');
+const {
+  startLocalStaticServer,
+  getChromeExecutablePath,
+  getDefaultSchoolName,
+  escapeHtml,
+  svgIcon,
+  getDepartmentThemeCss,
+  renderSchoolCustomizerScript,
+  renderHtmlToVerifiedPdf,
+} = require('./components/department_doc_theme.cjs');
 
-const outputDir = path.join(__dirname, '..', 'public', 'history_revision_hub_guidance');
-if (!fs.existsSync(outputDir)) {
-  fs.mkdirSync(outputDir, { recursive: true });
-}
+const ROOT_DIR = path.resolve(__dirname, '..');
+const PUBLIC_DIR = path.join(ROOT_DIR, 'public');
+const OUTPUT_DIR = path.join(PUBLIC_DIR, 'history_revision_hub_guidance');
+const SCREENSHOT_DIR = path.join(ROOT_DIR, 'temp_qa_screenshots', 'guidance');
+
+fs.mkdirSync(OUTPUT_DIR, { recursive: true });
 
 const guides = [
   {
     id: 'guide_01',
     filename: 'Guide_01_The_Tripartite_Curriculum_Model.pdf',
     expectedPages: 1,
-    title: 'Guide 01: The Curricular Separation-of-Concerns Model',
-    subtitle: 'Architecture & 1-to-1 Alignment Across Textbooks, Pupil Workbooks, Retrieval Companions & The Web App',
+    screenshotPages: [1],
+    title: 'Guide 01: The 4-Tier Curricular Separation-of-Concerns Model',
+    subtitle: 'Synchronized 1-to-1 Alignment Across Textbooks, Workbooks, Retrieval Companions & The Web App',
     category: 'CURRICULUM ARCHITECTURE & SYSTEM DESIGN',
     content: `
-      <div class="intro-box">
-        <strong>Executive Summary:</strong> The History Revision Hub separates reading, writing, spaced retrieval, and multimedia enquiry into distinct, synchronized resources. Each lesson shares an identical <strong>5-Stage Chronological Spine (<code>Stage 1</code>–<code>Stage 5</code>)</strong> across screen and print—eliminating split-attention, preventing numbering drift, and cutting reprographics waste.
+      <div class="ed-callout">
+        <strong>Executive Summary:</strong> The History Revision Hub separates reading, writing, spaced retrieval, and multimedia enquiry into four synchronized resources. Every lesson shares an identical <strong>5-Stage Chronological Spine (<code>Stage 1</code>–<code>Stage 5</code>)</strong> across screen and print—eliminating split-attention, preventing numbering drift, and cutting reprographics waste.
       </div>
 
-      <div class="grid-3">
-        <div class="card">
-          <div class="card-header blue">📖 Classroom Textbook (Reusable)</div>
-          <div class="card-body">
-            <strong>Role:</strong> Durable classroom reading anthology.<br><br>
-            <strong>Key Features:</strong>
+      <div class="ed-grid-2">
+        <div class="ed-card">
+          <div class="ed-card-head"><span class="ed-num-pill">01</span>${svgIcon('book', 12)} Master Classroom Textbook (Reusable)</div>
+          <div class="ed-card-body">
+            <strong>Role:</strong> Durable classroom reading anthology (8p–28p saddle-stitch).
             <ul>
               <li>100% pure disciplinary narrative prose read verbatim from live unit JSON data.</li>
               <li>Balanced 2-column <code>Lora</code> serif measure at KS3/GCSE (single wide-margin column at KS2).</li>
-              <li>Clean <code>[1.1]</code>–<code>[1.5]</code> block headers with <strong>zero</strong> in-prose bracket pills.</li>
-              <li><strong>Zero</strong> source boxes, <strong>zero</strong> margin glossary strips, and <strong>zero</strong> task lines.</li>
-              <li>Outside back-cover oral/notebook Knowledge Retrieval Quiz (zero answers printed).</li>
+              <li>Clean <code>[X.Y]</code> block headers with zero in-prose bracket pills, source boxes, or margin glossary clutter.</li>
+              <li>Master Chronological Spine + back-cover Knowledge Retrieval Quiz (zero answers printed).</li>
             </ul>
           </div>
         </div>
 
-        <div class="card">
-          <div class="card-header amber">📝 Pupil Workbook (Consumable)</div>
-          <div class="card-body">
-            <strong>Role:</strong> Termly saddle-stitched A4 writing pack.<br><br>
-            <strong>Key Features:</strong>
+        <div class="ed-card brass">
+          <div class="ed-card-head"><span class="ed-num-pill">02</span>${svgIcon('pen', 12)} Pupil Workbook (Consumable)</div>
+          <div class="ed-card-body">
+            <strong>Role:</strong> Saddle-stitched A4 writing pack with pure <code>#000000</code> monochrome interiors.
             <ul>
-              <li>Pure <code>#000000</code> monochrome interior for crisp, zero-dither school photocopying.</li>
-              <li><strong>Verso (Left):</strong> 5 full-width stacked Stage Question boxes (<code>&le; 82 chars</code>, 5 ruled lines each).</li>
-              <li><strong>Recto (Right):</strong> Genre-calibrated extended/exam writing (~8mm pitch) with content-free <code>Analytical Connectives:</code> and unassigned <code>Key Terms:</code>.</li>
-              <li><strong>Zero</strong> in-workbook Do Nows and <strong>zero</strong> factual giveaways in stems.</li>
-              <li>Center-Spine Specification Mind-Map Canvas + British Exercise Notes pages.</li>
+              <li><strong>Open-Cornell Verso (Left):</strong> All-5-at-Top cue roadmap + borderless <code>8.5mm</code> classroom notes grid (<code>35mm</code> KS3 cue margin / open GCSE lines).</li>
+              <li><strong>Recto (Right):</strong> Topic-led Deep Thinking Labs &amp; calibrated extended/exam writing with content-free connectives and zero factual giveaways.</li>
+              <li><strong>Centrefold:</strong> Contrasting Artworks Audio Spread (KS3) / Specification Mind-Map Canvas + v2/v3 Editorial Back Cover.</li>
             </ul>
           </div>
         </div>
 
-        <div class="card">
-          <div class="card-header emerald">💻 Interactive Web App (Digital Hub)</div>
-          <div class="card-body">
-            <strong>Role:</strong> Multimedia classroom &amp; home revision engine.<br><br>
-            <strong>Key Features:</strong>
+        <div class="ed-card emerald">
+          <div class="ed-card-head"><span class="ed-num-pill">03</span>${svgIcon('qr', 12)} Gen-2 Slim Retrieval Companion ("Quiz Pack")</div>
+          <div class="ed-card-body">
+            <strong>Role:</strong> Compact spaced retrieval booklet (KS2 4–8p, KS3 8–12p, GCSE 8–24p).
             <ul>
-              <li>3-Mode Spaced-Retrieval <strong>Do Now</strong> engine (strictly prior lessons/units).</li>
-              <li>Studio Historian UK audio (<code>0.85x / 1.0x / 1.15x</code>) with sentence/word karaoke tracking &amp; visual-stress overlays.</li>
-              <li>Alternating visual plates + 5 rotated primary sources (<code>A–E</code>) with Hinge Questions.</li>
-              <li>In-place Vocabulary &amp; Key Individual Dossier popovers + 1-Page Visual Story Sheets.</li>
-              <li>Tap-Tile Summary Clozes, Self-Marking Quizzes, Universal Arcade &amp; Exam Practice Zone.</li>
+              <li>Difficulty pips (<code>&rsaquo;</code> / <code>&rsaquo;&rsaquo;</code> / <code>&rsaquo;&rsaquo;&rsaquo;</code>) ramp from factual recall to causal reasoning and synoptic significance.</li>
+              <li>Per-lesson QR codes deep-link straight to <code>#lesson-N</code> on the BDA-friendly Interactive Web Answer Key.</li>
+              <li>Paired with a separate <code>&ge; 8pt</code> printable Answer Key PDF for staff and classroom folders.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="ed-card indigo">
+          <div class="ed-card-head"><span class="ed-num-pill">04</span>${svgIcon('monitor', 12)} Interactive Web App &amp; Visual Organisers</div>
+          <div class="ed-card-body">
+            <strong>Role:</strong> Multimedia classroom projector &amp; independent revision hub.
+            <ul>
+              <li>3-Mode Spaced-Retrieval <strong>Do Now</strong> engine (strictly prior lessons/units) + Studio Historian UK audio (<code>0.85x / 1.0x / 1.15x</code>).</li>
+              <li>Collapsed <strong>7-Layout Visual Organiser Drawers</strong> + 5 rotated primary sources (<code>A–E</code>) ending in Class Discussion prompts.</li>
+              <li>Causal Bridge Lab, Living Timelines, Dossier/Vocab popovers, 10-Beat Cinema Stories, Arcade &amp; Mock Exam Zone.</li>
             </ul>
           </div>
         </div>
       </div>
 
-      <div class="section-title">Why Separation of Concerns Prevents Curriculum Drift</div>
-      <p>Alongside companion <strong>Master Knowledge Retrieval Companions ("Quiz Packs")</strong> and <strong>Mastery Exam Packs</strong>, keeping pure reading in the reusable Textbook while housing active writing in the Workbook and interactive scaffolding in the Web App solves two chronic departmental problems:</p>
-      <div class="highlight-rule">
-        <strong>1-to-1 Stage Synchronization Invariant:</strong> Every lesson's 5 narrative blocks, 5 Web App Chronology Spine cards, and 5 Printed Workbook Verso boxes are locked together by automated SHA-1 prose-hash verification (<code>npm run audit:stages</code>). Editing any narrative paragraph automatically flags its paired Stage Question for verification before PDF compilation.
+      <div class="ed-section-title">
+        <span>4-Pillar Synchronized Architecture Diagram</span>
+        <span class="ed-section-sub">SINGLE SOURCE OF TRUTH: data/&lt;unit&gt;.json</span>
+      </div>
+
+      <div class="ed-svg-box" style="padding: 8px 10px;">
+        <svg viewBox="0 0 700 112" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="4-Pillar Synchronized Architecture Diagram">
+          <rect x="205" y="4" width="290" height="24" rx="3" fill="#0f2440" />
+          <text x="350" y="19" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="9.2" font-weight="800" letter-spacing="0.8">CANONICAL UNIT JSON + SHA-1 PROSE-HASH LOCK</text>
+          <line x1="350" y1="28" x2="350" y2="42" stroke="#b45309" stroke-width="1.8" />
+          <line x1="88" y1="42" x2="612" y2="42" stroke="#b45309" stroke-width="1.8" />
+          <line x1="88" y1="42" x2="88" y2="54" stroke="#0f2440" stroke-width="1.5" />
+          <line x1="262" y1="42" x2="262" y2="54" stroke="#b45309" stroke-width="1.5" />
+          <line x1="438" y1="42" x2="438" y2="54" stroke="#065f46" stroke-width="1.5" />
+          <line x1="612" y1="42" x2="612" y2="54" stroke="#3730a3" stroke-width="1.5" />
+
+          <rect x="10" y="54" width="156" height="52" rx="3" fill="#ffffff" stroke="#0f2440" stroke-width="1.4" />
+          <rect x="10" y="54" width="156" height="15" rx="2" fill="#0f2440" />
+          <text x="88" y="64.5" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="7.8" font-weight="800">1. MASTER TEXTBOOK</text>
+          <text x="88" y="80" text-anchor="middle" fill="#1e293b" font-family="Inter, sans-serif" font-size="7.4" font-weight="600">Pure 2-Col Lora Prose</text>
+          <text x="88" y="92" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="7">Zero source/vocab clutter</text>
+          <text x="88" y="102" text-anchor="middle" fill="#0f2440" font-family="Inter, sans-serif" font-size="6.8" font-weight="700">Stages 1–5 + Back Quiz</text>
+
+          <rect x="184" y="54" width="156" height="52" rx="3" fill="#ffffff" stroke="#b45309" stroke-width="1.4" />
+          <rect x="184" y="54" width="156" height="15" rx="2" fill="#b45309" />
+          <text x="262" y="64.5" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="7.8" font-weight="800">2. PUPIL WORKBOOK</text>
+          <text x="262" y="80" text-anchor="middle" fill="#1e293b" font-family="Inter, sans-serif" font-size="7.4" font-weight="600">Open 8.5mm Cornell Verso</text>
+          <text x="262" y="92" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="7">Bespoke Recto + Centrefold</text>
+          <text x="262" y="102" text-anchor="middle" fill="#b45309" font-family="Inter, sans-serif" font-size="6.8" font-weight="700">1-to-1 Stage Parity</text>
+
+          <rect x="360" y="54" width="156" height="52" rx="3" fill="#ffffff" stroke="#065f46" stroke-width="1.4" />
+          <rect x="360" y="54" width="156" height="15" rx="2" fill="#065f46" />
+          <text x="438" y="64.5" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="7.8" font-weight="800">3. RETRIEVAL COMPANION</text>
+          <text x="438" y="80" text-anchor="middle" fill="#1e293b" font-family="Inter, sans-serif" font-size="7.4" font-weight="600">Gen-2 Slim Quiz Booklet</text>
+          <text x="438" y="92" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="7">Per-lesson QR &rarr; #lesson-N</text>
+          <text x="438" y="102" text-anchor="middle" fill="#065f46" font-family="Inter, sans-serif" font-size="6.8" font-weight="700">Web Key + Printable Key</text>
+
+          <rect x="534" y="54" width="156" height="52" rx="3" fill="#ffffff" stroke="#3730a3" stroke-width="1.4" />
+          <rect x="534" y="54" width="156" height="15" rx="2" fill="#3730a3" />
+          <text x="612" y="64.5" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="7.8" font-weight="800">4. INTERACTIVE WEB APP</text>
+          <text x="612" y="80" text-anchor="middle" fill="#1e293b" font-family="Inter, sans-serif" font-size="7.4" font-weight="600">Studio Audio &amp; Visual Plates</text>
+          <text x="612" y="92" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="7">7-Layout Visual Organisers</text>
+          <text x="612" y="102" text-anchor="middle" fill="#3730a3" font-family="Inter, sans-serif" font-size="6.8" font-weight="700">Sources A–E + Mocks</text>
+        </svg>
+      </div>
+
+      <div class="ed-callout navy" style="margin-bottom: 0;">
+        <strong>1-to-1 Stage Synchronization Invariant:</strong> Every lesson's 5 narrative blocks, 5 Web App Chronology Spine cards, and 5 Printed Workbook Verso cues are locked by SHA-1 <code>prose_hash</code> verification (<code>npm run audit:stages</code> &amp; <code>audit_narrative_question_answerability.cjs --strict</code>). Plus <strong>Mock Exam Papers &amp; Mark Schemes</strong> deliver timed summative mocks, loose Source Booklets, and Grade 8/9 WAGOLLs.
       </div>
     `,
   },
@@ -87,124 +148,251 @@ const guides = [
     id: 'guide_02',
     filename: 'Guide_02_The_Master_Cover_Engine_and_Customizer.pdf',
     expectedPages: 1,
+    screenshotPages: [1],
     title: 'Guide 02: The Master Cover Engine & Commercial Customizer',
-    subtitle: 'Standardized Cover Architecture, Provenance Metadata & Multi-School Branding',
+    subtitle: 'Dec 2026 Split-Column Covers, Cover Legibility Gate, Editorial Back Covers & Multi-School Hooks',
     category: 'DESIGN SYSTEM & INSTITUTIONAL NEUTRALITY',
     content: `
-      <div class="intro-box">
-        <strong>Executive Summary:</strong> All printed pupil workbooks enforce the <strong>Master Cover Engine</strong> (<code>scripts/components/render_standard_cover.cjs</code>). This guarantees uncropped archival artwork presentation, curriculum alignment, and 100% institutional neutrality so any adopting school can stamp its own department name cleanly.
+      <div class="ed-callout">
+        <strong>Executive Summary:</strong> All printed pupil workbooks enforce the <strong>Dec 2026 Cover Architecture &amp; Cover Legibility Gate</strong>. Every front and back cover guarantees uncropped archival artwork, strict board-accurate topic checklists, zero jargon, and 100% institutional neutrality so any adopting school can stamp its department identity and grading scale cleanly.
       </div>
 
-      <div class="grid-2">
-        <div class="card">
-          <div class="card-header blue">🏛️ Front Cover Architecture (Page 1)</div>
-          <div class="card-body">
+      <div class="ed-grid-2">
+        <div class="ed-card">
+          <div class="ed-card-head"><span class="ed-num-pill">01</span>${svgIcon('shield', 12)} Front Cover Architecture (Page 1)</div>
+          <div class="ed-card-body">
             <ul>
-              <li><strong>Commercial Customizer Hook:</strong> Encloses <code>&lt;span class="school-brand-target"&gt;The History Department&lt;/span&gt;</code> inside <code>data-department-name</code> for multi-school branding.</li>
-              <li><strong>Responsive Uncropped Artwork Gate:</strong> Automatically selects landscape showcase or split-portrait framing with <code>object-fit: contain</code> and verified museum accession metadata.</li>
-              <li><strong>Pedagogical Anchor Deck:</strong> Displays 4 Core Features, 3-Pillar Visual Matrix, Disciplinary Significance statement, and a Targeted Hinge Question.</li>
-              <li><strong>Pupil Identification Block:</strong> Clean Name, Class, and blank Teacher fields (zero school identifiers; zero GCSE target-grade clutter on KS3 covers).</li>
-              <li><strong>Course Specification Directory:</strong> Maps unit enquiries directly to National Curriculum or Pearson Edexcel specification points at <code>0px</code> overflow.</li>
+              <li><strong>Split-Column Colour Showcase:</strong> Uncropped Eyes-First verified artwork (<code>object-fit: contain</code>) with dual-perspective balance on KS3 covers and museum accession metadata.</li>
+              <li><strong>Cover Legibility Gate (<code>check_overflows.cjs --strict</code>):</strong> Enforces auto-sized <code>Lora</code> overview blurbs (<code>&ge; 9.0pt</code>), untruncated specification checklists (<code>&ge; 8.8pt</code> standard / <code>&ge; 7.8pt</code> dense), and <code>&ge; 7.5pt</code> minimum cover copy—zero bypass flags.</li>
+              <li><strong>White-Label Brand Hook:</strong> Wraps <code>&lt;span class="school-brand-target"&gt;The History Department&lt;/span&gt;</code> inside <code>data-department-name</code> with optional <code>?logo=</code> support.</li>
+              <li><strong>Neutral Pupil Identity Strip:</strong> Clean Name, Class, and blank Teacher signature line (zero school identifiers or legacy grading clutter).</li>
             </ul>
           </div>
         </div>
 
-        <div class="card">
-          <div class="card-header purple">📊 Back Cover Architecture (Final Page)</div>
-          <div class="card-body">
+        <div class="ed-card brass">
+          <div class="ed-card-head"><span class="ed-num-pill">02</span>${svgIcon('award', 12)} Editorial Back Covers (v2 GCSE &amp; v3 KS3)</div>
+          <div class="ed-card-body">
             <ul>
-              <li><strong>Assessment Pathway Benchmarks:</strong> Displays transparent KS3 percentage bands (<code>Em 35%</code>, <code>Em+ 50%</code>, <code>Ex 65%</code>, <code>Ex+ 80%</code>, <code>GD 90%</code>) or GCSE Edexcel grade descriptors.</li>
-              <li><strong>6-Row Marking &amp; Progress Grid:</strong> Tracks core unit enquiries plus one designated teacher assessment task cleanly on one scannable ledger.</li>
-              <li><strong>Teacher Sign-Off &amp; Verification:</strong> Dedicated signature/date spaces supporting low-workload classroom perimeter checks.</li>
-              <li><strong>Permanent Vector QR Hub:</strong> Crisp vector SVG QR codes linking directly to <code>historyrevisionhub.co.uk</code> interactive lessons, audio read-alouds, and self-marking quizzes.</li>
-              <li><strong>Automated Page-Budget Gate:</strong> Audited in headless Chromium to guarantee <code>&ge; 95%</code> space utilization and zero trailing spillover pages.</li>
+              <li><strong>v2 GCSE Editorial Back Cover (<code>render_gcse_editorial_back_cover.cjs</code>):</strong> Rolled out across 26/26 GCSE units with optional blank <code>Exam Mark</code> column, auto-filled <code>8.5mm</code> <em>Strengths / WWW</em> &amp; <em>Priority Target / Next Step</em> lines, 3-card Exam Paper Quick-Guide, Six Anchor Dates, and Full Hub QR.</li>
+              <li><strong>v3 KS3 Home Read-Aloud Passport (<code>render_ks3_editorial_back_cover.cjs</code>):</strong> Aligned <code>TARGET &rarr; WORKING BAND</code> columns tagged with <code>data-ks3-scale</code>, circleable <code>ATL A–E</code>, Home Read-Aloud Story Passport QRs, and zero redundant tables.</li>
+              <li><strong>Automated Page-Budget Gate:</strong> Audited in headless Chromium to verify <code>&ge; 95%</code> vertical utilization and zero Skia spillover pages.</li>
             </ul>
           </div>
         </div>
       </div>
 
-      <div class="section-title">Commercial Multi-School Customizer Pattern</div>
-      <p>To uphold strict commercial independence, hardcoded school names are prohibited across the codebase. Adopting schools can customize booklet covers via three supported hooks:</p>
-      <div class="code-box">
-        1. <strong>Browser Query Param:</strong> Append <code>?school=St+Peters+Collegiate</code> when opening any HTML booklet.<br>
-        2. <strong>CLI Build Environment Variable:</strong> <code>SCHOOL_NAME="St Jude's Academy" node scripts/render_&lt;unit&gt;_workbook.cjs</code><br>
-        3. <strong>Stylesheet Override:</strong> Target <code>.school-brand-target</code> or <code>[data-department-name]</code> prior to print export.
+      <div class="ed-section-title">
+        <span>Multi-School Commercial Customizer Hooks</span>
+        <span class="ed-section-sub">ZERO HARDCODED SCHOOL NAMES • ALL BUILDS</span>
       </div>
+
+      <div class="ed-code-box">
+        1. <strong>School Name Query Param:</strong> <code>?school=St+Peters+Collegiate</code> (plus <code>?logo=/path/crest.png</code> on supported covers)<br>
+        2. <strong>KS3 Grading Scale Switch:</strong> <code>?grading=5-band|9-1|mastery|blank</code> &amp; optional ATL toggle (<code>?atl=0</code>) via <code>data-ks3-scale</code><br>
+        3. <strong>CLI Build Environment Variable:</strong> <code>SCHOOL_NAME="Oakridge Academy" node scripts/render_&lt;unit&gt;_workbook.cjs</code><br>
+        4. <strong>Verification Gate:</strong> <code>node scripts/verify_sanitization.cjs</code> &amp; <code>npm run audit:security</code> block all institutional leakage.
+      </div>
+
+      <table class="ed-table" style="margin-bottom: 0;">
+        <thead>
+          <tr>
+            <th style="width: 24%;">Cover Element</th>
+            <th style="width: 26%;">Strict Typography Floor</th>
+            <th style="width: 50%;">Automated Gate &amp; Commercial Rule</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Historical Overview Blurb</strong></td>
+            <td><code>Lora</code> serif &ge; <code>9.0pt</code></td>
+            <td>Auto-fitted inside cover frame; zero ellipsis truncation or overflowing paragraphs.</td>
+          </tr>
+          <tr>
+            <td><strong>Spec / PLC Checklist</strong></td>
+            <td>&ge; <code>7.5pt</code> (<code>8.2pt</code> AQA / <code>8.0pt</code> dense)</td>
+            <td>Board-verbatim topic names; verified via <code>check_overflows.cjs --strict</code> (zero bypasses).</td>
+          </tr>
+          <tr>
+            <td><strong>Archival Cover Plates</strong></td>
+            <td><code>object-fit: contain</code></td>
+            <td>100% commercial-cleared (PD, CC0, CC BY-SA, OGL v3.0) &amp; synced in <code>master_rights_database.json</code>.</td>
+          </tr>
+        </tbody>
+      </table>
     `,
   },
   {
     id: 'guide_03',
     filename: 'Guide_03_Reprographics_and_Print_Handbook.pdf',
     expectedPages: 1,
+    screenshotPages: [1],
     title: 'Guide 03: Reprographics & Print Handbook',
-    subtitle: 'Saddle-Stitch Imposition, Gutter Margins & Duplex Booklet Production',
+    subtitle: 'Saddle-Stitch Imposition, Mirrored Margins, Pure #000000 Interiors & Exact Sheet Budgets',
     category: 'PRINT PRODUCTION & REPROGRAPHICS MANUAL',
     content: `
-      <div class="intro-box">
-        <strong>Instructions for Reprographics &amp; Print Room Staff:</strong> All textbooks and pupil workbooks are engineered as <strong>A4 Portrait Saddle-Stitched Booklets</strong> in exact multiples of 4 pages (<code>8</code>, <code>12</code>, <code>16</code>, <code>20</code>, <code>24</code>, or <code>28</code> pages — printed two-up on A3 sheets, folded and stapled on the spine).
+      <div class="ed-callout">
+        <strong>Instructions for Reprographics &amp; Print Room Staff:</strong> Every textbook, pupil workbook, and Gen-2 Retrieval Companion is engineered as an <strong>A4 Portrait Saddle-Stitched Booklet</strong> in an exact multiple of 4 pages (<code>4</code>, <code>8</code>, <code>12</code>, <code>16</code>, <code>20</code>, <code>24</code>, <code>28</code>, or <code>36</code> pages — printed two-up on A3 sheets, folded and dual-stapled on the spine).
       </div>
 
-      <div class="grid-2">
-        <div class="card">
-          <div class="card-header emerald">🖨️ Photocopier / RISO Machine Settings</div>
-          <div class="card-body">
+      <div class="ed-grid-2">
+        <div class="ed-card emerald">
+          <div class="ed-card-head"><span class="ed-num-pill">01</span>${svgIcon('printer', 12)} Photocopier / RISO Machine Settings</div>
+          <div class="ed-card-body">
             <ul>
               <li><strong>Original Document Size:</strong> A4 Portrait (210mm &times; 297mm).</li>
               <li><strong>Target Paper Size:</strong> A3 Landscape (420mm &times; 297mm).</li>
               <li><strong>Layout Mode:</strong> Booklet / 2-Up Saddle-Stitch (Left Binding).</li>
-              <li><strong>Duplexing:</strong> 2-Sided &rarr; 2-Sided (Flip on Short Edge).</li>
-              <li><strong>Finishing / Stapling:</strong> Center Saddle-Stitch (Dual Spine Staples).</li>
-              <li><strong>Scaling:</strong> 100% Actual Size (do NOT select "Fit to Printable Area" as margins are pre-calibrated).</li>
+              <li><strong>Duplexing:</strong> 2-Sided &rarr; 2-Sided (<strong>Flip on Short Edge</strong>).</li>
+              <li><strong>Finishing / Stapling:</strong> Centre Saddle-Stitch (Dual Spine Staples).</li>
+              <li><strong>Scaling:</strong> <strong>100% Actual Size</strong> (do NOT select "Fit to Printable Area" — mirrored margins are pre-calibrated).</li>
             </ul>
           </div>
         </div>
 
-        <div class="card">
-          <div class="card-header blue">📐 Gutter Margins, Monochrome Interiors &amp; Stock</div>
-          <div class="card-body">
+        <div class="ed-card">
+          <div class="ed-card-head"><span class="ed-num-pill">02</span>${svgIcon('ruler', 12)} Mirrored Margins, Monochrome Ink &amp; Paper Stock</div>
+          <div class="ed-card-body">
             <ul>
-              <li><strong>Internal Gutter &amp; Trim Safety:</strong> Calibrated inner/outer margins ensure text and ruled lines are never swallowed by the spine fold or guillotine trim.</li>
-              <li><strong>Zero-Dither Monochrome Interiors:</strong> Pupil Workbook interior pages use pure <code>#000000</code> ink on white paper so black-and-white photocopiers never muddy grey/navy fills.</li>
-              <li><strong>Recommended Paper Stock:</strong>
-                <ul>
-                  <li><strong>Outer Cover Sheet:</strong> 120gsm–160gsm Silk/Matt Card (Colour).</li>
-                  <li><strong>Interior Sheets:</strong> 80gsm–90gsm Uncoated White (prevents pen bleed-through).</li>
-                </ul>
-              </li>
+              <li><strong>Single-Layer Mirrored Narrow Margins:</strong> <code>@page { margin: 0 }</code> with <code>9mm</code> inner spine gutter, <code>6mm</code> outer trim, and <code>7mm</code> top/bottom—maximizing writing width while keeping text safe from the fold.</li>
+              <li><strong>Pure <code>#000000</code> Interior Ink:</strong> Workbook interiors use crisp black ink and borderless <code>8.5mm</code> writing lines so school photocopiers produce zero grey dither.</li>
+              <li><strong>Recommended Paper Stock:</strong> 120–160gsm Silk/Matt Card (Cover, Colour) + 80–90gsm Uncoated White (Interior sheets, zero pen bleed-through).</li>
             </ul>
           </div>
         </div>
       </div>
 
-      <div class="section-title">Sample 16-Page Booklet Imposition (4 Folded A3 Sheets)</div>
-      <p>Because every booklet is compiled to an exact multiple of 4 pages, every lesson opens flat as a facing <strong>Verso (Left) + Recto (Right)</strong> spread:</p>
-      <div class="imposition-diagram">
-        <strong>Sheet 1 (Outer):</strong> Page 16 (Back Cover) &bull; Page 1 (Front Cover) &nbsp;|&nbsp; <em>Reverse:</em> Page 2 &bull; Page 15 (Exercise Notes)<br>
-        <strong>Sheet 2:</strong> Page 14 (Exercise Notes) &bull; Page 3 (Enquiry Spread) &nbsp;|&nbsp; <em>Reverse:</em> Page 4 &bull; Page 13<br>
-        <strong>Sheet 3:</strong> Page 12 (Enquiry Spread) &bull; Page 5 (Enquiry Spread) &nbsp;|&nbsp; <em>Reverse:</em> Page 6 &bull; Page 11<br>
-        <strong>Sheet 4 (Centrefold):</strong> Page 10 &bull; Page 7 &nbsp;|&nbsp; <em>Reverse (Dead Centre):</em> Page 8 &bull; Page 9 (Centrefold Mind-Map / Timeline)
+      <div class="ed-section-title">
+        <span>A3 Landscape 2-Up Imposition (16-Page / 4-Sheet Example)</span>
+        <span class="ed-section-sub">ZERO BLANK PAGES &bull; FLAT FACING SPREADS</span>
       </div>
+
+      <div class="ed-svg-box" style="padding: 8px 10px;">
+        <svg viewBox="0 0 700 130" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A3 Landscape 2-Up Saddle-Stitch Imposition Diagram">
+          <!-- Sheet 1 -->
+          <g transform="translate(8, 6)">
+            <text x="78" y="10" text-anchor="middle" fill="#0f2440" font-family="Inter, sans-serif" font-size="8" font-weight="800">SHEET 1 (OUTER COVER)</text>
+            <rect x="0" y="16" width="76" height="44" fill="#faf8f5" stroke="#0f2440" stroke-width="1.2" />
+            <rect x="80" y="16" width="76" height="44" fill="#eef2ff" stroke="#0f2440" stroke-width="1.2" />
+            <line x1="78" y1="14" x2="78" y2="62" stroke="#b45309" stroke-width="1.6" stroke-dasharray="3,2" />
+            <text x="38" y="36" text-anchor="middle" fill="#0f2440" font-family="Inter, sans-serif" font-size="8.2" font-weight="800">p. 16</text>
+            <text x="38" y="48" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="6.8">Back Cover</text>
+            <text x="118" y="36" text-anchor="middle" fill="#0f2440" font-family="Inter, sans-serif" font-size="8.2" font-weight="800">p. 1</text>
+            <text x="118" y="48" text-anchor="middle" fill="#b45309" font-family="Inter, sans-serif" font-size="6.8" font-weight="700">Front Cover</text>
+            <rect x="0" y="68" width="76" height="44" fill="#ffffff" stroke="#64748b" stroke-width="1" />
+            <rect x="80" y="68" width="76" height="44" fill="#ffffff" stroke="#64748b" stroke-width="1" />
+            <text x="38" y="88" text-anchor="middle" fill="#0f172a" font-family="Inter, sans-serif" font-size="8" font-weight="700">p. 2 (Verso)</text>
+            <text x="38" y="100" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="6.8">Enquiry 1</text>
+            <text x="118" y="88" text-anchor="middle" fill="#0f172a" font-family="Inter, sans-serif" font-size="8" font-weight="700">p. 15</text>
+            <text x="118" y="100" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="6.8">Synthesis Notes</text>
+          </g>
+          <!-- Sheet 2 -->
+          <g transform="translate(182, 6)">
+            <text x="78" y="10" text-anchor="middle" fill="#0f2440" font-family="Inter, sans-serif" font-size="8" font-weight="800">SHEET 2</text>
+            <rect x="0" y="16" width="76" height="44" fill="#ffffff" stroke="#0f2440" stroke-width="1.2" />
+            <rect x="80" y="16" width="76" height="44" fill="#ffffff" stroke="#0f2440" stroke-width="1.2" />
+            <line x1="78" y1="14" x2="78" y2="62" stroke="#b45309" stroke-width="1.6" stroke-dasharray="3,2" />
+            <text x="38" y="36" text-anchor="middle" fill="#0f2440" font-family="Inter, sans-serif" font-size="8.2" font-weight="800">p. 14</text>
+            <text x="38" y="48" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="6.8">Notes Verso</text>
+            <text x="118" y="36" text-anchor="middle" fill="#0f2440" font-family="Inter, sans-serif" font-size="8.2" font-weight="800">p. 3 (Recto)</text>
+            <text x="118" y="48" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="6.8">Thinking Lab 1</text>
+            <rect x="0" y="68" width="76" height="44" fill="#ffffff" stroke="#64748b" stroke-width="1" />
+            <rect x="80" y="68" width="76" height="44" fill="#ffffff" stroke="#64748b" stroke-width="1" />
+            <text x="38" y="88" text-anchor="middle" fill="#0f172a" font-family="Inter, sans-serif" font-size="8" font-weight="700">p. 4</text>
+            <text x="38" y="100" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="6.8">Enquiry 2</text>
+            <text x="118" y="88" text-anchor="middle" fill="#0f172a" font-family="Inter, sans-serif" font-size="8" font-weight="700">p. 13</text>
+            <text x="118" y="100" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="6.8">Write-Up</text>
+          </g>
+          <!-- Sheet 3 -->
+          <g transform="translate(356, 6)">
+            <text x="78" y="10" text-anchor="middle" fill="#0f2440" font-family="Inter, sans-serif" font-size="8" font-weight="800">SHEET 3</text>
+            <rect x="0" y="16" width="76" height="44" fill="#ffffff" stroke="#0f2440" stroke-width="1.2" />
+            <rect x="80" y="16" width="76" height="44" fill="#ffffff" stroke="#0f2440" stroke-width="1.2" />
+            <line x1="78" y1="14" x2="78" y2="62" stroke="#b45309" stroke-width="1.6" stroke-dasharray="3,2" />
+            <text x="38" y="36" text-anchor="middle" fill="#0f2440" font-family="Inter, sans-serif" font-size="8.2" font-weight="800">p. 12</text>
+            <text x="38" y="48" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="6.8">Enquiry 5</text>
+            <text x="118" y="36" text-anchor="middle" fill="#0f2440" font-family="Inter, sans-serif" font-size="8.2" font-weight="800">p. 5</text>
+            <text x="118" y="48" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="6.8">Lab 2</text>
+            <rect x="0" y="68" width="76" height="44" fill="#ffffff" stroke="#64748b" stroke-width="1" />
+            <rect x="80" y="68" width="76" height="44" fill="#ffffff" stroke="#64748b" stroke-width="1" />
+            <text x="38" y="88" text-anchor="middle" fill="#0f172a" font-family="Inter, sans-serif" font-size="8" font-weight="700">p. 6</text>
+            <text x="38" y="100" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="6.8">Enquiry 3</text>
+            <text x="118" y="88" text-anchor="middle" fill="#0f172a" font-family="Inter, sans-serif" font-size="8" font-weight="700">p. 11</text>
+            <text x="118" y="100" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="6.8">Lab 4</text>
+          </g>
+          <!-- Sheet 4 -->
+          <g transform="translate(530, 6)">
+            <text x="78" y="10" text-anchor="middle" fill="#b45309" font-family="Inter, sans-serif" font-size="8" font-weight="800">SHEET 4 (CENTREFOLD)</text>
+            <rect x="0" y="16" width="76" height="44" fill="#ffffff" stroke="#0f2440" stroke-width="1.2" />
+            <rect x="80" y="16" width="76" height="44" fill="#ffffff" stroke="#0f2440" stroke-width="1.2" />
+            <line x1="78" y1="14" x2="78" y2="62" stroke="#b45309" stroke-width="1.6" stroke-dasharray="3,2" />
+            <text x="38" y="36" text-anchor="middle" fill="#0f2440" font-family="Inter, sans-serif" font-size="8.2" font-weight="800">p. 10</text>
+            <text x="38" y="48" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="6.8">Enquiry 4</text>
+            <text x="118" y="36" text-anchor="middle" fill="#0f2440" font-family="Inter, sans-serif" font-size="8.2" font-weight="800">p. 7</text>
+            <text x="118" y="48" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="6.8">Lab 3</text>
+            <rect x="0" y="68" width="76" height="44" fill="#faf8f5" stroke="#b45309" stroke-width="1.4" />
+            <rect x="80" y="68" width="76" height="44" fill="#faf8f5" stroke="#b45309" stroke-width="1.4" />
+            <text x="38" y="88" text-anchor="middle" fill="#b45309" font-family="Inter, sans-serif" font-size="8.2" font-weight="800">p. 8 (Staple)</text>
+            <text x="38" y="100" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="6.6">Centrefold Left</text>
+            <text x="118" y="88" text-anchor="middle" fill="#b45309" font-family="Inter, sans-serif" font-size="8.2" font-weight="800">p. 9 (Staple)</text>
+            <text x="118" y="100" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="6.6">Centrefold Right</text>
+          </g>
+        </svg>
+      </div>
+
+      <table class="ed-table" style="margin-bottom: 0;">
+        <thead>
+          <tr>
+            <th style="width: 28%;">Publication Type</th>
+            <th style="width: 22%;">Exact Page Budget</th>
+            <th style="width: 18%;">A3 Sheets</th>
+            <th style="width: 32%;">Print &amp; Binding Standard</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Master Textbooks</strong> (KS2 / KS3 / GCSE)</td>
+            <td><code>8p</code> / <code>12p</code> / <code>16p</code> / <code>28p</code></td>
+            <td>2 / 3 / 4 / 7 A3</td>
+            <td>Full colour reusable class set (120gsm cover, 90gsm inside).</td>
+          </tr>
+          <tr>
+            <td><strong>Pupil Workbooks</strong> (KS2 / KS3 / GCSE)</td>
+            <td><code>12p</code>–<code>36p</code> (KT / Unit)</td>
+            <td>3–9 A3</td>
+            <td>Colour outer cover + pure <code>#000000</code> monochrome interior; 4p sliced PDFs also included.</td>
+          </tr>
+          <tr>
+            <td><strong>Gen-2 Slim Retrieval Companions</strong></td>
+            <td><code>4p</code>–<code>24p</code> (<code>28.2%</code> slimmer)</td>
+            <td>1–6 A3</td>
+            <td>Pupil booklet with QR codes; separate <code>&ge; 8pt</code> Answer Key PDF (<code>*_retrieval_answer_key.pdf</code>).</td>
+          </tr>
+        </tbody>
+      </table>
     `,
   },
   {
     id: 'guide_04',
     filename: 'Guide_04_Disciplinary_Pedagogy_and_Research_Evidence.pdf',
     expectedPages: 4,
+    screenshotPages: [1, 4],
     title: 'Guide 04: Disciplinary Pedagogy & Research Evidence',
+    subtitle: 'Theoretical Foundations: Counsell, Quigley, Hochman & Wexler, Coe, Sweller, Rosenshine & Wiliam',
     category: 'EVIDENCE-INFORMED PEDAGOGICAL BLUEPRINT',
     pages: [
       {
         subtitle:
           'Part I: Foundational Pillars — Counsell, Quigley, Hochman & Wexler, Coe & Cognitive Load',
         content: `
-          <div class="intro-box">
-            <strong>Academic Rationale:</strong> Every live feature in The History Revision Hub is grounded in peer-reviewed cognitive science and history education scholarship—combining <strong>authentic disciplinary enquiry</strong> with <strong>low-extraneous-load scaffolding</strong> across Key Stage 2, Key Stage 3, and Pearson Edexcel GCSE.
+          <div class="ed-callout">
+            <strong>Academic Rationale:</strong> Every live feature in The History Revision Hub is grounded in peer-reviewed cognitive science and history education scholarship—combining <strong>authentic disciplinary enquiry</strong> with <strong>low-extraneous-load scaffolding</strong> across Key Stage 2, Key Stage 3, and GCSE (Edexcel, AQA &amp; OCR).
           </div>
 
-          <div class="grid-2">
-            <div class="card">
-              <div class="card-header blue">🏛️ 1. Christine Counsell: 3-Layer Enquiry &amp; 5-Stage Narrative</div>
-              <div class="card-body">
+          <div class="ed-grid-2">
+            <div class="ed-card">
+              <div class="ed-card-head"><span class="ed-num-pill">01</span>Christine Counsell: 3-Layer Enquiry &amp; 5-Stage Narrative</div>
+              <div class="ed-card-body">
                 <strong>Core Concept:</strong> Substantive historical facts only endure as residual schema when carried inside a coherent causal narrative answering a genuine enquiry question.<br><br>
                 <strong>Live Platform Implementation:</strong>
                 <ul>
@@ -212,50 +400,50 @@ const guides = [
                   <li><strong>Alternating Archival Visual Plates:</strong> 2–3 authentic visual plates flank the narrative prose with academic captions and zero clutter.</li>
                   <li><strong>5 Rotated Primary Sources (<code>Sources A–E</code>):</strong> Collapsible drawers built on Riley (1999) &amp; Phillips (2001) Layers of Inference—artefact-grounded deduction, natural 1–2 sentence model answers, and Class Discussion prompts (saving formal exam stems for the Exam Practice tab).</li>
                 </ul>
-                <div class="citation">
+                <div class="ed-citation">
                   <strong>References:</strong> Counsell, C. (2000). <em>Teaching History</em>, 100 &bull; Dawson, I. (2004). <em>Teaching History</em>, 117.<br>
                   <a href="https://www.history.org.uk/secondary/categories/436/module/8702/teaching-history" target="_blank">www.history.org.uk (Historical Association)</a>
                 </div>
               </div>
             </div>
 
-            <div class="card">
-              <div class="card-header amber">📚 2. Alex Quigley: Closing the Vocabulary Gap Without Clutter</div>
-              <div class="card-body">
+            <div class="ed-card brass">
+              <div class="ed-card-head"><span class="ed-num-pill">02</span>Alex Quigley: Closing the Vocabulary Gap Without Clutter</div>
+              <div class="ed-card-body">
                 <strong>Core Concept:</strong> Explicit Tier-2/3 vocabulary support unlocks comprehension, provided definitions do not crowd printed reading margins.<br><br>
                 <strong>Live Platform Implementation:</strong>
                 <ul>
-                  <li><strong>Ambient In-Text Vocabulary Popovers:</strong> Dotted underlines (once per root term per lesson) open age-calibrated definitions and spoken audio in place on hover/tap.</li>
-                  <li><strong>Inline Dossier Quick-Peek Pills:</strong> First mentions of historical actors open contextual <code>[🪪 Person]</code> and <code>[🏛️ Organisation]</code> biographical popovers.</li>
+                  <li><strong>Ambient In-Text Vocabulary Popovers:</strong> Dotted underlines (once per root term per lesson) open age-calibrated definitions and spoken audio in place on hover/tap (click-only in KS2).</li>
+                  <li><strong>Inline Dossier Quick-Peek Pills:</strong> First mentions of historical actors open contextual <code>[Person]</code> and <code>[Organisation]</code> biographical popovers.</li>
                   <li><strong>Tap-Tile Summary Cloze &amp; Lexical Banks:</strong> Every lesson ends with an interactive Consolidate summary cloze (<code>+2</code> adjacent-lesson decoys) plus Flashcard decks.</li>
                 </ul>
-                <div class="citation">
+                <div class="ed-citation">
                   <strong>References:</strong> Quigley, A. (2018). <em>Closing the Vocabulary Gap</em>, Routledge &bull; EEF Secondary Literacy.<br>
                   <a href="https://www.theconfidentteacher.co.uk/" target="_blank">www.theconfidentteacher.co.uk</a>
                 </div>
               </div>
             </div>
 
-            <div class="card">
-              <div class="card-header emerald">✍️ 3. Hochman, Wexler &amp; Coe: Zero-Giveaway Writing Scaffolds</div>
-              <div class="card-body">
+            <div class="ed-card emerald">
+              <div class="ed-card-head"><span class="ed-num-pill">03</span>Hochman, Wexler &amp; Coe: Zero-Giveaway Writing Scaffolds</div>
+              <div class="ed-card-body">
                 <strong>Core Concept:</strong> Writing scaffolds must support sentence structure and genre mechanics without leaking factual answers ("memory is the residue of thought").<br><br>
                 <strong>Live Platform Implementation:</strong>
                 <ul>
-                  <li><strong>Split <code>[Word Bank ▾]</code> + <code>[Sentence Starters ▾]</code> Toolbar:</strong> Digital writing panels separate unassigned Tier-3 terms from structural sentence openers.</li>
+                  <li><strong>Split <code>[Word Bank]</code> + <code>[Sentence Starters]</code> Toolbar:</strong> Digital writing panels separate unassigned Tier-3 terms from structural sentence openers.</li>
                   <li><strong>Content-Free Workbook Connectives:</strong> Printed Recto pages provide structural transitions (<em>"One key consequence was that..."</em>) with zero factual giveaways.</li>
                   <li><strong>Post-Writing Exemplar Reveal:</strong> Complete high-tariff Model Answers and Mark Schemes stay hidden in digital drawers until after independent writing.</li>
                 </ul>
-                <div class="citation">
+                <div class="ed-citation">
                   <strong>References:</strong> Hochman &amp; Wexler (2017). <em>The Writing Revolution</em> &bull; Coe et al. (2014). <em>What Makes Great Teaching?</em><br>
                   <a href="https://www.thewritingrevolution.org/" target="_blank">www.thewritingrevolution.org</a>
                 </div>
               </div>
             </div>
 
-            <div class="card">
-              <div class="card-header purple">🧠 4. John Sweller: Cognitive Load &amp; Typographic Ergonomics</div>
-              <div class="card-body">
+            <div class="ed-card indigo">
+              <div class="ed-card-head"><span class="ed-num-pill">04</span>John Sweller: Cognitive Load &amp; Typographic Ergonomics</div>
+              <div class="ed-card-body">
                 <strong>Core Concept:</strong> Working memory is strictly limited; eliminating visual clutter and spatial split-attention preserves bandwidth for causal reasoning.<br><br>
                 <strong>Live Platform Implementation:</strong>
                 <ul>
@@ -263,7 +451,7 @@ const guides = [
                   <li><strong>Flat Facing Double-Page Workbooks:</strong> Every lesson sits on a single open Verso + Recto spread—never forcing page-flipping to answer questions.</li>
                   <li><strong>Automated Page-Budget Gate:</strong> Headless Chromium and <code>pdf-parse</code> audits enforce <code>0px</code> overflow across all saddle-stitched booklets.</li>
                 </ul>
-                <div class="citation">
+                <div class="ed-citation">
                   <strong>Reference:</strong> Sweller, J. (1988; 2019). <em>Cognitive Load Theory</em> &bull; EEF Cognitive Science Review.<br>
                   <a href="https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/cognitive-science-approaches-in-the-classroom" target="_blank">educationendowmentfoundation.org.uk</a>
                 </div>
@@ -276,28 +464,28 @@ const guides = [
         subtitle:
           'Part II: SEND Accessibility by Design, Spaced Retrieval Isolation & Low-Workload Formative Feedback',
         content: `
-          <div class="grid-2">
-            <div class="card">
-              <div class="card-header" style="background: #e11d48;">♿ 5. SEND &amp; Inclusive Accessibility by Design</div>
-              <div class="card-body">
+          <div class="ed-grid-2">
+            <div class="ed-card crimson">
+              <div class="ed-card-head"><span class="ed-num-pill">05</span>SEND &amp; Inclusive Accessibility by Design</div>
+              <div class="ed-card-body">
                 <strong>Core Concept:</strong> High visual predictability and multimodal scaffolding—never dumbed-down content—make rigorous history accessible to neurodiverse learners.<br><br>
                 <strong>Enforced Across Platform &amp; Print:</strong>
                 <ul>
-                  <li>✅ <strong>Age-Calibrated 2-Paragraph Blocks:</strong> Budgeted strictly by cohort (<code>50–80w</code> KS2, <code>80–110w</code> KS3, <code>110–140w</code> GCSE) to prevent wall-of-text tracking fatigue.</li>
-                  <li>✅ <strong>Persistent Visual-Stress Overlays:</strong> Tinted screen overlays restore instantly on load with zero white flash for Irlen/visual-stress readers.</li>
-                  <li>✅ <strong>1-Page Visual Story Sheets:</strong> Studio-voiced 6-card (4-card KS2) archival storyboards accompany every single lesson across all units.</li>
-                  <li>✅ <strong>~7.8mm–8.2mm Monochrome Ruled Lines:</strong> Generous full-width handwriting pitch supports dysgraphic and fine-motor needs.</li>
+                  <li><strong>Age-Calibrated 2-Paragraph Blocks:</strong> Budgeted strictly by cohort (<code>50–75w</code> KS2, <code>65–90w</code> KS3, <code>75–100w</code> GCSE) to prevent wall-of-text tracking fatigue.</li>
+                  <li><strong>Persistent Visual-Stress Overlays:</strong> Tinted screen overlays restore instantly on load with zero white flash for Irlen/visual-stress readers (<em>Page Tint</em> &amp; <em>Calm Read</em> in KS2).</li>
+                  <li><strong>1-Page Visual Story Sheets:</strong> Studio-voiced 6-card (4-card KS2) archival storyboards accompany every single lesson across all units.</li>
+                  <li><strong><code>8.5mm</code> Monochrome Ruled Lines:</strong> Generous full-width borderless handwriting pitch supports dysgraphic and fine-motor needs.</li>
                 </ul>
-                <div class="citation">
+                <div class="ed-citation">
                   <strong>References:</strong> EEF (2020). <em>SEN in Mainstream Schools</em> &bull; British Dyslexia Association Style Guide.<br>
                   <a href="https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/send" target="_blank">educationendowmentfoundation.org.uk/.../send</a>
                 </div>
               </div>
             </div>
 
-            <div class="card">
-              <div class="card-header" style="background: #0d9488;">🔄 6. Barak Rosenshine: Spaced Recall Isolation &amp; Class Discussion</div>
-              <div class="card-body">
+            <div class="ed-card teal">
+              <div class="ed-card-head"><span class="ed-num-pill">06</span>Barak Rosenshine: Spaced Recall Isolation &amp; Class Discussion</div>
+              <div class="ed-card-body">
                 <strong>Core Concept:</strong> Daily retrieval strengthens long-term schema only when starters test previously taught material rather than forcing guesses on untaught topics.<br><br>
                 <strong>Live Platform Implementation:</strong>
                 <ul>
@@ -305,33 +493,33 @@ const guides = [
                   <li><strong>3-Mode Spaced Retrieval Deck:</strong> Toggles cleanly between <em>Last Lesson</em>, <em>Earlier in Unit</em> interleaving, and <em>Synoptic Prior Units</em> with a single-row timer.</li>
                   <li><strong>Targeted Class Discussion Prompts:</strong> Embedded at the end of every primary source context and Teacher Note objective to check understanding mid-lesson.</li>
                 </ul>
-                <div class="citation">
+                <div class="ed-citation">
                   <strong>References:</strong> Rosenshine, B. (2012). <em>Principles of Instruction</em> &bull; Roediger &amp; Karpicke (2006).<br>
                   <a href="https://www.aft.org/ae/spring2012/rosenshine" target="_blank">www.aft.org/ae/spring2012/rosenshine</a>
                 </div>
               </div>
             </div>
 
-            <div class="card">
-              <div class="card-header" style="background: #4338ca;">📊 7. Dylan Wiliam: Low-Workload Formative Feedback</div>
-              <div class="card-body">
+            <div class="ed-card indigo">
+              <div class="ed-card-head"><span class="ed-num-pill">07</span>Dylan Wiliam: Low-Workload Formative Feedback</div>
+              <div class="ed-card-body">
                 <strong>Core Concept:</strong> Feedback must generate more thinking for the pupil than marking hours for the teacher.<br><br>
                 <strong>Live Platform Implementation:</strong>
                 <ul>
                   <li><strong>Self-Marking Lesson Quizzes &amp; Weak Spots:</strong> 15–20 traceable MCQs per lesson give immediate feedback and silently log missed items for review.</li>
-                  <li><strong>3-Tier Retrieval Companion Pips (<code>▸</code> / <code>▸▸</code> / <code>▸▸▸</code>):</strong> Printed Quiz Packs ramp from substantive recall to causal explanation and synoptic significance, paired with rear <code>[✓][✗]</code> DIRT Marking Banks.</li>
-                  <li><strong>6-Row Back-Cover Assessment Grid:</strong> Tracks core unit enquiries and designated assessments on one scannable back cover.</li>
+                  <li><strong>3-Tier Retrieval Companion Pips (<code>&rsaquo;</code> / <code>&rsaquo;&rsaquo;</code> / <code>&rsaquo;&rsaquo;&rsaquo;</code>):</strong> Slim Quiz Packs ramp from factual recall to causal reasoning and synoptic significance, paired with per-lesson QR Web Answer Keys.</li>
+                  <li><strong>Editorial Back-Cover Assessment Ledger:</strong> Tracks WWW/EBI targets on <code>8.5mm</code> lines without excessive margin scribbling.</li>
                 </ul>
-                <div class="citation">
+                <div class="ed-citation">
                   <strong>References:</strong> Wiliam, D. (2011). <em>Embedded Formative Assessment</em> &bull; EEF Feedback Guidance.<br>
                   <a href="https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback" target="_blank">educationendowmentfoundation.org.uk/.../feedback</a>
                 </div>
               </div>
             </div>
 
-            <div class="card">
-              <div class="card-header" style="background: #0f172a;">🌐 8. Master Educational Research Directory</div>
-              <div class="card-body">
+            <div class="ed-card slate">
+              <div class="ed-card-head"><span class="ed-num-pill">08</span>Master Educational Research Directory</div>
+              <div class="ed-card-body">
                 <strong>Primary Evidence &amp; Curriculum Scholarship Hubs:</strong>
                 <ul>
                   <li><strong>Historical Association (Teaching History):</strong> <a href="https://www.history.org.uk" target="_blank">www.history.org.uk</a></li>
@@ -341,7 +529,7 @@ const guides = [
                   <li><strong>British Dyslexia Association:</strong> <a href="https://www.bdadyslexia.org.uk" target="_blank">www.bdadyslexia.org.uk</a></li>
                   <li><strong>Dylan Wiliam Assessment Archive:</strong> <a href="https://www.dylanwiliam.org" target="_blank">www.dylanwiliam.org</a></li>
                 </ul>
-                <div class="citation" style="margin-top: 8px;">
+                <div class="ed-citation" style="margin-top: 8px;">
                   Full research syntheses and classroom protocols are accessible in the Department Portal (<code>src/pedagogy_data.js</code>).
                 </div>
               </div>
@@ -353,27 +541,27 @@ const guides = [
         subtitle:
           'Part III: Studio Prosody, Anti-Simplification, Guided Reading & Dual-Coding Consolidation',
         content: `
-          <div class="grid-2">
-            <div class="card">
-              <div class="card-header" style="background: #b45309;">📖 9. Shanahan &amp; Lemov: The Anti-Simplification Standard</div>
-              <div class="card-body">
+          <div class="ed-grid-2">
+            <div class="ed-card brass">
+              <div class="ed-card-head"><span class="ed-num-pill">09</span>Shanahan &amp; Lemov: The Anti-Simplification Standard</div>
+              <div class="ed-card-body">
                 <strong>Core Concept:</strong> Stripping academic vocabulary out of historical texts widens the literacy gap (the Matthew Effect). Pupils progress faster when complex prose is scaffolded rather than simplified.<br><br>
                 <strong>Why We Reject "Simplify Text" Toggles:</strong>
                 <ul>
-                  <li>❌ Deleting Tier-2 connectives (<em>consequently, despite, whereas</em>) destroys historical cause-and-effect logic.</li>
-                  <li>❌ Replacing specification nouns with vague everyday synonyms leaves pupils unable to access exam questions or primary sources.</li>
-                  <li>✅ Instead, we calibrate sentence length cleanly while keeping rich vocabulary supported by audio prosody and hover popovers.</li>
+                  <li><strong>Preserve Causal Connectives:</strong> Deleting Tier-2 connectives (<em>consequently, despite, whereas</em>) destroys historical cause-and-effect logic.</li>
+                  <li><strong>Preserve Specification Nouns:</strong> Replacing precise terms with vague synonyms leaves pupils unable to access exam questions or primary sources.</li>
+                  <li><strong>Our Standard:</strong> Calibrate sentence length cleanly (<code>audit_readability.cjs --strict</code>) while keeping authentic vocabulary supported by audio prosody and hover popovers.</li>
                 </ul>
-                <div class="citation">
+                <div class="ed-citation">
                   <strong>References:</strong> Shanahan, T. (2025). <em>Leveled Reading, Leveled Lives</em> &bull; Lemov, D. (2016). <em>Reading Reconsidered</em>.<br>
                   <a href="https://www.shanahanonliteracy.com/" target="_blank">www.shanahanonliteracy.com</a>
                 </div>
               </div>
             </div>
 
-            <div class="card">
-              <div class="card-header" style="background: #0369a1;">🎙️ 10. Built-In Platform Feature: Studio Voices &amp; Guided Reading</div>
-              <div class="card-body">
+            <div class="ed-card">
+              <div class="ed-card-head"><span class="ed-num-pill">10</span>Built-In Platform Feature: Studio Voices &amp; Guided Reading</div>
+              <div class="ed-card-body">
                 <strong>Core Concept:</strong> Hearing fluent adult prosody while tracking printed text frees working memory from decoding strain.<br><br>
                 <strong>Built Directly Into the Web App:</strong>
                 <ul>
@@ -381,39 +569,40 @@ const guides = [
                   <li><strong>KS2 &amp; KS3 Guided Reading Companions:</strong> Provenance-labelled primary &amp; literary extracts structured as <em>Step 1 (2&times;2 Key Words) &rarr; Step 2 (Studio Read-Aloud) &rarr; Step 3 (3-Min Discussion + Answer Guides)</em>.</li>
                   <li><strong>GCSE Paper 3 Two-Historian Audio Clashes:</strong> Contrasting male/female studio voices bring <em>Interpretation 1 vs 2</em> debates alive.</li>
                 </ul>
-                <div class="citation">
+                <div class="ed-citation">
                   <strong>References:</strong> Quigley, A. (2020). <em>Closing the Reading Gap</em> &bull; Such, C. (2021).
                 </div>
               </div>
             </div>
 
-            <div class="card">
-              <div class="card-header" style="background: #15803d;">🎯 11. Recommended Teacher Routine: Shared Reading Delivery</div>
-              <div class="card-body">
+            <div class="ed-card emerald">
+              <div class="ed-card-head"><span class="ed-num-pill">11</span>Recommended Teacher Routine: Shared Reading Delivery</div>
+              <div class="ed-card-body">
                 <strong>Optional Classroom Protocol Alongside Textbook / App:</strong><br>
                 <em>(Suggested in our 2-Lesson Delivery Plans — teacher-led, not automated):</em>
                 <ol style="padding-left: 16px; margin: 4px 0;">
                   <li><strong>Pre-Teach 2 Barrier Terms (90s):</strong> Preview two Tier-3 words from the lesson Vocabulary Bank before reading begins.</li>
                   <li><strong>80/20 Expert Prosody:</strong> Teacher (or the 1.0x Studio Player) models 80% of the passage so causal pacing stays brisk.</li>
                   <li><strong>Spotlight Micro-Turns:</strong> Invite developing readers to read a punchy 1–2 sentence conclusion rather than cold round-robin paragraphs.</li>
-                  <li><strong>Pause &amp; Synthesise:</strong> Pause at each Stage Question banner for 60–90s of full-sentence Verso note-making.</li>
+                  <li><strong>Pause &amp; Synthesise:</strong> Pause at each Stage Question cue for 60–90s of full-sentence Verso note-making.</li>
                 </ol>
-                <div class="citation">
+                <div class="ed-citation">
                   <strong>Reference:</strong> Lemov, D. (2021). <em>Teach Like a Champion 3.0</em> (<a href="https://teachlikeachampion.org/" target="_blank">teachlikeachampion.org</a>).
                 </div>
               </div>
             </div>
 
-            <div class="card">
-              <div class="card-header" style="background: #6d28d9;">🗺️ 12. Caviglioli &amp; Novak: Center-Spine Mind-Map Canvas</div>
-              <div class="card-body">
+            <div class="ed-card indigo">
+              <div class="ed-card-head"><span class="ed-num-pill">12</span>Caviglioli &amp; Novak: Dual-Coding &amp; Visual Organisers</div>
+              <div class="ed-card-body">
                 <strong>Core Concept:</strong> Combining visual dual-coding with structured causal concept mapping consolidates whole-unit schema without penalizing fine-motor skills.<br><br>
                 <strong>Live Workbook &amp; App Synergy:</strong>
                 <ul>
-                  <li><strong>Pure <code>#000000</code> Center-Spine Canvas:</strong> Pages 2–3 (or KS3 centrefolds) feature a central chronological spine with specification milestone pills and open white branching space—zero pre-printed summary giveaways.</li>
-                  <li><strong>Dual Representation Pathways:</strong> KS3 Dual-Pathway timelines let pupils choose between symbolic dual-code icons (Pathway A) or 3-branch causal webs (Pathway B), fuelled by the app's Consolidate Station.</li>
+                  <li><strong>7-Layout Visual Organiser Drawers:</strong> Full-width collapsed drawers across all 50 units (<code>clash, domino, matrix, pyramid, continuity, ripple, scale</code>) with <em>Step-by-Step</em> and <em>Test Me</em> modes.</li>
+                  <li><strong>Pure <code>#000000</code> Center-Spine Canvas:</strong> Centrefolds feature a chronological spine with specification milestone pills and open branching space—zero pre-printed summary giveaways.</li>
+                  <li><strong>Dual Representation Pathways:</strong> Symbolic dual-code icons or 3-branch causal webs fuelled by the Consolidate summary.</li>
                 </ul>
-                <div class="citation">
+                <div class="ed-citation">
                   <strong>References:</strong> Caviglioli, O. (2019). <em>Dual Coding with Teachers</em> &bull; Novak &amp; Gowin (1984).
                 </div>
               </div>
@@ -423,12 +612,12 @@ const guides = [
       },
       {
         subtitle:
-          'Part IV: 5-Tier Stage Question Progression, Full-Width Verso Workbooks & Platform Truth Matrix',
+          'Part IV: 5-Tier Stage Question Progression, Open-Cornell Workbooks & Platform Truth Matrix',
         content: `
-          <div class="grid-2">
-            <div class="card">
-              <div class="card-header" style="background: #0f766e;">🪜 13. The 5-Tier Cognitive Question Ladder (KS2 &rarr; GCSE)</div>
-              <div class="card-body">
+          <div class="ed-grid-2">
+            <div class="ed-card teal">
+              <div class="ed-card-head"><span class="ed-num-pill">13</span>The 5-Tier Cognitive Question Ladder (KS2 &rarr; GCSE)</div>
+              <div class="ed-card-body">
                 <strong>Core Principle:</strong> Every narrative block question (<code>&le; 82 chars</code> single-line fit) scales progressively across age cohorts while remaining 100% answerable from its paired prose block:<br><br>
                 <ul>
                   <li><strong>KS2 (Y5–6) &amp; Year 7:</strong> &le; 13 words, &le; 2 complex common words — concrete actors, actions, and immediate reactions.</li>
@@ -436,35 +625,239 @@ const guides = [
                   <li><strong>Year 9:</strong> &le; 15 words, &le; 4 complex common words — systemic shifts, turning points, and ideology.</li>
                   <li><strong>GCSE (Y10–11):</strong> &le; 15 words, &le; 5 complex common words — specification-precise mechanisms (open <em>"To what extent..."</em> essays reserved for Recto tasks).</li>
                 </ul>
-                <div class="citation">
+                <div class="ed-citation">
                   <strong>References:</strong> Counsell, C. (2000). <em>Historical Knowledge &amp; Historical Skill</em> &bull; Beck, I. et al. (1997). <em>Questioning the Author</em>.
                 </div>
               </div>
             </div>
 
-            <div class="card">
-              <div class="card-header" style="background: #1e3a8a;">📝 14. Full-Width Verso Boxes &amp; Prose-Hash Sustainability</div>
-              <div class="card-body">
+            <div class="ed-card">
+              <div class="ed-card-head"><span class="ed-num-pill">14</span>Open-Cornell Verso Workbooks &amp; Prose-Hash Sustainability</div>
+              <div class="ed-card-body">
                 <strong>Eliminating Split-Attention &amp; Curriculum Drift Across All Units:</strong>
                 <ul>
-                  <li><strong>Retired Narrow Trigger Sidebars:</strong> Removing cramped 26mm left trigger columns eliminates spatial split-attention and stops pupils copying 2-word fragments, giving 5 full-width ruled lines for complete causal sentences.</li>
+                  <li><strong>All-5-at-Top Open <code>8.5mm</code> Verso:</strong> Groups all 5 canonical Stage cues cleanly at the top above an open borderless <code>8.5mm</code> notes grid—eliminating cramped boxes and preventing 2-word fragment copying.</li>
                   <li><strong>1-to-1 App &harr; Print Parity:</strong> Identical canonical Stage Questions appear across Web App slim stage banners, Chronology Spine cards, and Printed Pupil Workbooks while preserving noun-phrase milestone titles for Arcade timelines.</li>
-                  <li><strong>Automated SHA-1 Prose-Hash Gate:</strong> Editing any narrative block automatically enforces stage-question answerability checks during <code>sync:unit</code> and <code>audit:stages</code>.</li>
+                  <li><strong>Automated SHA-1 Prose-Hash Gate:</strong> Editing any narrative block automatically enforces stage-question answerability checks during <code>sync_unit.cjs</code> and <code>npm run audit:stages</code>.</li>
                 </ul>
-                <div class="citation">
+                <div class="ed-citation">
                   <strong>Reference:</strong> Chandler, P. &amp; Sweller, J. (1991). <em>Cognitive Load Theory and the Format of Instruction</em>.
                 </div>
               </div>
             </div>
           </div>
 
-          <div class="section-title">At-a-Glance Verification Matrix: Where Every Pedagogical Element Lives</div>
-          <div class="highlight-rule" style="background: #f8fafc; border-color: #cbd5e1; border-left: 4px solid #0f172a; color: #1e293b;">
-            <strong>1. Classroom Textbook:</strong> Pure 2-column <code>Lora</code> narrative (<code>Stage 1–5</code> headers) + Chronological Spine + Back-Cover Oral Recall Quiz (zero clutter).<br>
-            <strong>2. Pupil Workbook:</strong> Center-Spine Mind-Map Canvas + Facing Verso (5 full-width Stage Boxes) &amp; Recto (zero-giveaway writing) + Exercise Notes + 6-Row Back Ledger.<br>
-            <strong>3. Retrieval Companion:</strong> 3-Tier Difficulty Pips (<code>▸</code> / <code>▸▸</code> / <code>▸▸▸</code>) + Dual-Line Recall Prompts + Synchronized Rear <code>[✓][✗]</code> DIRT Marking Bank.<br>
-            <strong>4. Web Application:</strong> Spaced Do Now + Studio Audio &amp; Visual-Stress Overlays + Layer 3 Layers-of-Inference Sources (Riley &amp; Phillips, <code>A–E</code>) with Class Discussion prompts + Dossier/Vocab Popovers + Visual Story Sheets + Consolidate Cloze, Quizzes, Arcade (incl. Lexicon Forge Speech-to-Print Spelling) &amp; Exam Practice Zone.<br>
-            <strong>5. Living Timelines &amp; Research Labs:</strong> Unified 3-beat causal timelines (Shemilt, Dawson, Chapman, Woodcock, Foster) + deterministic <em>"Claim &rarr; Complicate"</em> labs (4-chunk cap, BDA 2023 fadeable scaffolds, zero-gamification ethical restraint).
+          <div class="ed-section-title">
+            <span>At-a-Glance Verification Matrix: Where Every Pedagogical Element Lives</span>
+            <span class="ed-section-sub">5-LAYER ECOSYSTEM TRUTH</span>
+          </div>
+          <div class="ed-callout navy" style="margin-bottom: 0; font-size: 7.7pt; line-height: 1.42;">
+            <strong>1. Classroom Textbook:</strong> Pure 2-column <code>Lora</code> narrative (<code>[X.Y]</code> headers) + Master Chronological Spine + Back-Cover Oral Recall Quiz (zero clutter).<br>
+            <strong>2. Pupil Workbook:</strong> Open-Cornell <code>8.5mm</code> Verso (All-5-at-Top cues) + Topic-Led Recto Thinking Labs &amp; Exam Tasks + Contrasting Artworks Centrefold + Editorial Back Cover.<br>
+            <strong>3. Retrieval Companion:</strong> Gen-2 Slim Booklet with 3-Tier Difficulty Pips (<code>&rsaquo;</code> / <code>&rsaquo;&rsaquo;</code> / <code>&rsaquo;&rsaquo;&rsaquo;</code>) + Per-Lesson QR to Interactive Web Answer Key + Printable Answer Key PDF.<br>
+            <strong>4. Web Application:</strong> Spaced Do Now + Studio Audio &amp; Visual-Stress Overlays + 7-Layout Visual Organisers + Layer 3 Sources (<code>A–E</code>) with Class Discussion prompts + Dossier/Vocab Popovers + 10-Beat Cinema Stories, Consolidate Cloze, Quizzes, Arcade &amp; Exam Practice Zone.<br>
+            <strong>5. Living Timelines &amp; Research Labs:</strong> Unified 3-beat causal timelines (Shemilt, Dawson, Chapman, Woodcock, Foster) + deterministic <em>"Claim &rarr; Complicate"</em> Causal Bridge Lab (4-chunk cap, BDA 2023 fadeable scaffolds, zero-gamification ethical restraint).
+          </div>
+        `,
+      },
+    ],
+  },
+  {
+    id: 'guide_06',
+    filename: 'Guide_06_The_Hyperlinked_Diagnostic_Retrieval_Engine.pdf',
+    expectedPages: 2,
+    screenshotPages: [1, 2],
+    title: 'Guide 06: Diagnostic Retrieval & Gen-2 QR Answer Key Engine',
+    subtitle: 'Spaced Do Now 2.0, Micro-Context Deep-Links & Gen-2 Slim Retrieval Companions',
+    category: 'PEDAGOGICAL ARCHITECTURE & RETRIEVAL SCIENCE',
+    pages: [
+      {
+        subtitle:
+          'Part I: Spaced Retrieval Science, 3-Mode Do Now Matrix & Quality Gates',
+        content: `
+          <div class="ed-callout">
+            <strong>Executive Summary:</strong> The History Revision Hub unifies classroom retrieval across screen and print. Digital starters operate as an <strong>active diagnostic feedback loop</strong> pairing 10-question spaced retrieval with micro-context drawers and multi-tab narrative deep-links, while printed <strong>Gen-2 Slim Retrieval Companions</strong> link every lesson by QR code to an interactive Web Answer Key and separate printable staff Answer Key PDF.
+          </div>
+
+          <div class="ed-section-title">
+            <span>Cognitive Science &amp; Disciplinary Foundations</span>
+            <span class="ed-section-sub">ROSENSHINE • BJORK • COUNSELL</span>
+          </div>
+          <div class="ed-grid-3">
+            <div class="ed-card">
+              <div class="ed-card-head"><span class="ed-num-pill">01</span>Rosenshine (Principles 1 &amp; 10)</div>
+              <div class="ed-card-body">
+                <strong>Daily &amp; Spaced Review:</strong> Regular retrieval of prior knowledge strengthens memory traces and automates foundational schema, freeing working memory for causal analysis.
+              </div>
+            </div>
+            <div class="ed-card brass">
+              <div class="ed-card-head"><span class="ed-num-pill">02</span>Bjork: Desirable Difficulties</div>
+              <div class="ed-card-body">
+                <strong>Spaced Interleaving:</strong> Blocking questions by single lessons creates illusions of mastery. Interleaving across prior enquiries forces active discrimination between mechanisms and dates.
+              </div>
+            </div>
+            <div class="ed-card emerald">
+              <div class="ed-card-head"><span class="ed-num-pill">03</span>Counsell’s Narrative Anchor</div>
+              <div class="ed-card-body">
+                <strong>Contextualized Recall:</strong> Historical facts are causal dominoes, not isolated trivia. Deep-linking missed questions straight to the paired narrative block re-anchors them in context.
+              </div>
+            </div>
+          </div>
+
+          <div class="ed-section-title">
+            <span>The 3-Mode Digital Retrieval Matrix</span>
+            <span class="ed-section-sub">STRICTLY PRIOR-KNOWLEDGE ISOLATED</span>
+          </div>
+          <table class="ed-table">
+            <thead>
+              <tr>
+                <th style="width: 24%;">Retrieval Mode</th>
+                <th style="width: 38%;">Sampling Architecture &amp; Scope</th>
+                <th style="width: 38%;">Classroom Purpose &amp; Cognitive Goal</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Mode 1: Last Lesson</strong><br><span style="color: #0f2440; font-weight: 700;">Immediate Prior Recall</span></td>
+                <td>10 questions sampled strictly from Lesson <em>N-1</em>, drawn from verified lesson quizzes and flashcards.</td>
+                <td>Consolidates yesterday’s content, checks homework retention, and primes schema before new causal material.</td>
+              </tr>
+              <tr>
+                <td><strong>Mode 2: Unit Interleave</strong><br><span style="color: #b45309; font-weight: 700;">Spiral Topic Recall</span></td>
+                <td>10 questions interleaved proportionally across all earlier lessons in the active unit (Lessons 1 to <em>N-1</em>).</td>
+                <td>Prevents early-unit decay and trains pupils to distinguish between related treaties, dates, and actors.</td>
+              </tr>
+              <tr>
+                <td><strong>Mode 3: Synoptic "All"</strong><br><span style="color: #065f46; font-weight: 700;">Multi-Unit Revision</span></td>
+                <td>10 synoptic questions cross-sampled across earlier Key Topics or units with cohort-safe safeguarding filters.</td>
+                <td>Builds durable long-term schema and prepares GCSE pupils for synoptic paper shifts.</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="ed-section-title">
+            <span>Gen-2 Retrieval Companion &rarr; QR Scan &rarr; Interactive Answer Key Workflow</span>
+            <span class="ed-section-sub">28.2% PAPER SAVING • 56/56 UNITS</span>
+          </div>
+          <div class="ed-svg-box" style="padding: 7px 9px;">
+            <svg viewBox="0 0 700 84" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gen-2 Retrieval Companion to QR Answer Key Workflow">
+              <rect x="8" y="8" width="196" height="68" rx="3" fill="#ffffff" stroke="#0f2440" stroke-width="1.3" />
+              <text x="106" y="24" text-anchor="middle" fill="#0f2440" font-family="Inter, sans-serif" font-size="8.4" font-weight="800">1. SLIM PUPIL QUIZ PACK</text>
+              <text x="106" y="38" text-anchor="middle" fill="#334155" font-family="Inter, sans-serif" font-size="7.3">KS2 4–8p • KS3 8–12p • GCSE 8–24p</text>
+              <text x="106" y="51" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="7">Tiered Pips (&rsaquo; / &rsaquo;&rsaquo; / &rsaquo;&rsaquo;&rsaquo;) + Spaced Throwbacks</text>
+              <text x="106" y="64" text-anchor="middle" fill="#b45309" font-family="Inter, sans-serif" font-size="7" font-weight="700">Zero printed answers inside booklet</text>
+
+              <line x1="206" y1="42" x2="246" y2="42" stroke="#b45309" stroke-width="2" />
+              <polygon points="246,38 254,42 246,46" fill="#b45309" />
+
+              <rect x="256" y="8" width="188" height="68" rx="3" fill="#ffffff" stroke="#b45309" stroke-width="1.3" />
+              <text x="350" y="24" text-anchor="middle" fill="#b45309" font-family="Inter, sans-serif" font-size="8.4" font-weight="800">2. PER-LESSON QR CODE</text>
+              <text x="350" y="38" text-anchor="middle" fill="#334155" font-family="Inter, sans-serif" font-size="7.3">Printed on each Lesson Header</text>
+              <text x="350" y="51" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="7">Routes straight to #lesson-N</text>
+              <text x="350" y="64" text-anchor="middle" fill="#0f2440" font-family="Inter, sans-serif" font-size="7" font-weight="700">1-Tap Smartboard or Mobile Scan</text>
+
+              <line x1="446" y1="42" x2="486" y2="42" stroke="#065f46" stroke-width="2" />
+              <polygon points="486,38 494,42 486,46" fill="#065f46" />
+
+              <rect x="496" y="8" width="196" height="68" rx="3" fill="#ffffff" stroke="#065f46" stroke-width="1.3" />
+              <text x="594" y="24" text-anchor="middle" fill="#065f46" font-family="Inter, sans-serif" font-size="8.4" font-weight="800">3. INTERACTIVE + PRINT KEYS</text>
+              <text x="594" y="38" text-anchor="middle" fill="#334155" font-family="Inter, sans-serif" font-size="7.3">retrieval_answers.html (BDA Cream)</text>
+              <text x="594" y="51" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="7">Tap-to-Reveal, Reveal All, A+ Toggle</text>
+              <text x="594" y="64" text-anchor="middle" fill="#065f46" font-family="Inter, sans-serif" font-size="7" font-weight="700">+ Separate &ge; 8pt Printable Answer Key PDF</text>
+            </svg>
+          </div>
+
+          <div class="ed-callout emerald" style="margin-bottom: 0;">
+            <strong>Strict Pedagogical Quality Gates:</strong> (1) <strong>Zero Same-Lesson Self-Testing:</strong> Do Now starters never test today’s unlearned lesson. (2) <strong>Programmatic Source Exclusion:</strong> Questions requiring Source A–E stimuli are excluded from blind recall starters. (3) <strong>Mandatory <code>pdf-parse</code> Spillover Gate:</strong> Every compiled Retrieval Companion asserts its exact physical page count with zero Skia ghost pages.
+          </div>
+        `,
+      },
+      {
+        subtitle:
+          'Part II: Multi-Window Deep-Linking, DOM Spotlight & Classroom Standard Operating Procedures',
+        content: `
+          <div class="ed-section-title" style="margin-top: 0;">
+            <span>Ergonomic Multi-Window Architecture (Zero Lost Position)</span>
+            <span class="ed-section-sub">NON-DESTRUCTIVE CONTEXT RE-ANCHOR</span>
+          </div>
+          <div class="ed-grid-2">
+            <div class="ed-card brass">
+              <div class="ed-card-head"><span class="ed-num-pill">A</span>The Legacy In-Page Navigation Trap</div>
+              <div class="ed-card-body">
+                Navigating inside the active tab erased classroom starter state:
+                <ul>
+                  <li><strong>State Erasure:</strong> Unloaded the active starter, wiping revealed answers and pupil scores.</li>
+                  <li><strong>Timer Disruption:</strong> Killed active 3-minute or 5-minute countdown timers mid-starter.</li>
+                  <li><strong>Scroll Disorientation:</strong> Returning required hitting Back and re-scrolling to the missed item.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="ed-card emerald">
+              <div class="ed-card-head"><span class="ed-num-pill">B</span>The Native Multi-Window Solution</div>
+              <div class="ed-card-body">
+                All jump pills and drawer links enforce semantic <code>&lt;a target="_blank" rel="noopener noreferrer"&gt;</code>:
+                <ul>
+                  <li><strong>100% Frozen State:</strong> The primary Do Now starter remains completely undisturbed in the main tab.</li>
+                  <li><strong>Side-by-Side Reading:</strong> Target lesson opens in a secondary tab, auto-scrolled to the exact stage.</li>
+                  <li><strong>Instant Dismissal:</strong> Pupils read the 2-paragraph block, press <code>Ctrl+W</code>, and resume immediately.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="ed-section-title">
+            <span>Deep URL Routing &amp; Dynamic In-Memory DOM Spotlight</span>
+            <span class="ed-section-sub">EXACT PARAGRAPH TARGETING</span>
+          </div>
+          <div class="ed-code-box">
+            // Standard Lesson Deep-Link &amp; Retrieval Answer Key Routing:<br>
+            https://historyrevisionhub.co.uk/?view=lessons&amp;unit=cme_new&amp;lesson=9&amp;stage=4<br>
+            https://historyrevisionhub.co.uk/units/&lt;unit_id&gt;/retrieval_answers.html#lesson-N<br>
+            &bull; <strong>unit / lesson / stage:</strong> Targets exact <code>#para-[stage]</code> container centered with highlight pulse.<br>
+            &bull; <strong>retrieval_answers.html:</strong> Public BDA-cream Web Answer Key linked via per-lesson QR; Staff PDF key stays staff-gated.
+          </div>
+
+          <div class="ed-callout navy">
+            <strong>Automated In-Memory Spotlight:</strong> On target page load, <code>src/engine/lesson_renderer.js</code> reads <code>stage</code>, locates <code>#para-[stage]</code>, runs <code>scrollIntoView({ behavior: 'smooth', block: 'center' })</code>, and applies a 3.5-second high-contrast spotlight outline without disturbing any reading overlays.
+          </div>
+
+          <div class="ed-section-title">
+            <span>Classroom Standard Operating Procedures (SOP)</span>
+            <span class="ed-section-sub">PROJECTOR • 1:1 DEVICE • SEND</span>
+          </div>
+          <div class="ed-grid-3" style="margin-bottom: 0;">
+            <div class="ed-card">
+              <div class="ed-card-head"><span class="ed-num-pill">01</span>Whole-Class Smartboard</div>
+              <div class="ed-card-body">
+                <ul>
+                  <li>Project Do Now or scan the Lesson QR on the Retrieval Companion.</li>
+                  <li>Launch the 5m countdown timer while pupils write in workbooks or mini-whiteboards.</li>
+                  <li>Tap rows to reveal answers and expand context drawers to address whole-class gaps.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="ed-card indigo">
+              <div class="ed-card-head"><span class="ed-num-pill">02</span>1:1 Device / Independent</div>
+              <div class="ed-card-body">
+                <ul>
+                  <li>Pupil completes quiz pack or digital drill independently.</li>
+                  <li>On missed items, tap <code>[Lesson X &bull; Stage Y]</code> or scan the QR for tap-to-reveal feedback.</li>
+                  <li>Re-read the paired block in a secondary tab and close (<code>Ctrl+W</code>) with zero lost progress.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="ed-card slate">
+              <div class="ed-card-head"><span class="ed-num-pill">03</span>SEND &amp; Stretch Protocols</div>
+              <div class="ed-card-body">
+                <ul>
+                  <li><strong>Access &amp; BDA Support:</strong> Warm cream Web Answer Key background + <code>A+</code> large-type toggle + uncluttered answer pills.</li>
+                  <li><strong>Higher Attainers:</strong> Directed to open Stage links and review surrounding causal mechanisms and <code>&rsaquo;&rsaquo;&rsaquo;</code> synoptic items.</li>
+                </ul>
+              </div>
+            </div>
           </div>
         `,
       },
@@ -472,322 +865,93 @@ const guides = [
   },
 ];
 
-function generateGuideHtml(guide) {
+function generateGuideHtml(guide, defaultSchool) {
+  const pages = guide.pages || [{ content: guide.content, subtitle: guide.subtitle }];
+  const totalPages = pages.length;
+
+  const pagesHtml = pages
+    .map(
+      (p, idx) => `
+    <div class="ed-page">
+      <div class="ed-page-body">
+        <div class="ed-masthead" data-department-name="${escapeHtml(defaultSchool)}">
+          <span class="ed-masthead-brand">THE HISTORY REVISION HUB &bull; <span class="school-brand-target">${escapeHtml(defaultSchool)}</span></span>
+          <span class="ed-masthead-meta">Departmental Operations &bull; Standard Operating Procedure</span>
+        </div>
+
+        <div class="ed-hero">
+          <div class="ed-hero-top">
+            <span class="ed-hero-kicker">${guide.category}</span>
+            <span class="ed-hero-pill">2026–2027 Edition &bull; ${totalPages > 1 ? `Page ${idx + 1} of ${totalPages}` : 'Single-Sheet SOP'}</span>
+          </div>
+          <h1>${guide.title}</h1>
+          <div class="ed-hero-sub">${p.subtitle || guide.subtitle}</div>
+        </div>
+
+        ${p.content}
+      </div>
+
+      <div class="ed-footer">
+        <span>The History Revision Hub &bull; Official Department Documentation</span>
+        <span>Strict Institutional Neutrality &bull; <span class="ed-page-pill">Page ${idx + 1} of ${totalPages}</span></span>
+      </div>
+    </div>`,
+    )
+    .join('\n');
+
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>${guide.title}</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <title>${escapeHtml(guide.title)}</title>
   <style>
-    *, *:before, *:after { box-sizing: border-box; }
-    @page {
-      size: A4 portrait;
-      margin: 10mm 10mm 10mm 10mm;
-    }
-    body {
-      font-family: 'Inter', -apple-system, sans-serif;
-      font-size: 8.5pt;
-      line-height: 1.35;
-      color: #0f172a;
-      margin: 0;
-      padding: 0;
-      background: #ffffff;
-      -webkit-print-color-adjust: exact !important;
-      print-color-adjust: exact !important;
-    }
-    .page-container {
-      width: 100%;
-      height: 272mm;
-      max-height: 272mm;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      padding: 2mm 4mm;
-      page-break-inside: avoid;
-      break-inside: avoid;
-    }
-    .page-container:last-of-type {
-      page-break-after: avoid !important;
-      break-after: avoid !important;
-    }
-    .header-bar {
-      border-bottom: 2.5px solid #0f172a;
-      padding-bottom: 5px;
-      margin-bottom: 8px;
-    }
-    .header-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      margin-bottom: 3px;
-    }
-    .brand-title {
-      font-size: 11pt;
-      font-weight: 900;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: #0f172a;
-    }
-    .brand-subtitle {
-      font-size: 7.5pt;
-      font-weight: 700;
-      color: #64748b;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-    .cat-badge {
-      display: inline-block;
-      background: #1e3a8a;
-      color: #ffffff;
-      font-size: 6.8pt;
-      font-weight: 800;
-      padding: 2px 8px;
-      border-radius: 3px;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      margin-bottom: 4px;
-    }
-    h1 {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: 16.5pt;
-      font-weight: 800;
-      margin: 0 0 2px 0;
-      color: #0f172a;
-      line-height: 1.15;
-    }
-    .subtitle {
-      font-size: 8.3pt;
-      color: #475569;
-      font-style: italic;
-      margin-bottom: 6px;
-    }
-    .intro-box {
-      background: #f8fafc;
-      border: 1px solid #cbd5e1;
-      border-left: 4px solid #1e3a8a;
-      padding: 7px 11px;
-      border-radius: 4px;
-      margin-bottom: 9px;
-      font-size: 8.1pt;
-      line-height: 1.38;
-      color: #1e293b;
-    }
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 9px;
-      margin-bottom: 9px;
-    }
-    .grid-3 {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      gap: 8px;
-      margin-bottom: 9px;
-    }
-    .card {
-      border: 1px solid #cbd5e1;
-      border-radius: 5px;
-      overflow: hidden;
-      background: #ffffff;
-      display: flex;
-      flex-direction: column;
-    }
-    .card-header {
-      padding: 5px 8px;
-      font-weight: 800;
-      font-size: 7.6pt;
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-      color: #ffffff;
-    }
-    .card-header.blue { background: #1e3a8a; }
-    .card-header.amber { background: #b45309; }
-    .card-header.emerald { background: #065f46; }
-    .card-header.purple { background: #581c87; }
-    .card-body {
-      padding: 7px 8px;
-      font-size: 7.5pt;
-      line-height: 1.33;
-      color: #334155;
-      flex: 1;
-    }
-    .card-body ul {
-      margin: 4px 0 0 0;
-      padding-left: 14px;
-    }
-    .card-body li {
-      margin-bottom: 2.5px;
-    }
-    .citation {
-      margin-top: 5px;
-      padding-top: 4px;
-      border-top: 1px dashed #cbd5e1;
-      font-size: 6.9pt;
-      color: #64748b;
-    }
-    .citation a {
-      color: #2563eb;
-      text-decoration: none;
-      font-weight: 600;
-      display: inline-block;
-      margin-top: 1px;
-    }
-    .section-title {
-      font-weight: 800;
-      font-size: 8.6pt;
-      color: #0f172a;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      border-bottom: 1.5px solid #0f172a;
-      padding-bottom: 2px;
-      margin: 7px 0 5px 0;
-    }
-    .highlight-rule {
-      background: #f0fdf4;
-      border: 1px solid #86efac;
-      border-left: 4px solid #16a34a;
-      padding: 7px 11px;
-      border-radius: 4px;
-      font-size: 7.8pt;
-      color: #166534;
-      line-height: 1.35;
-    }
-    .code-box {
-      background: #0f172a;
-      color: #f8fafc;
-      padding: 8px 12px;
-      border-radius: 4px;
-      font-family: monospace;
-      font-size: 7.6pt;
-      line-height: 1.48;
-    }
-    .imposition-diagram {
-      background: #f8fafc;
-      border: 1.5px solid #0284c7;
-      padding: 8px 12px;
-      border-radius: 4px;
-      font-size: 7.7pt;
-      color: #0369a1;
-      line-height: 1.55;
-    }
-    .footer-bar {
-      border-top: 1.5px solid #0f172a;
-      padding-top: 4px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 7pt;
-      color: #64748b;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
+    ${getDepartmentThemeCss({ pageSize: 'A4 portrait', margin: '0mm' })}
   </style>
 </head>
-<body>
-  ${(() => {
-    const pages = guide.pages || [{ content: guide.content, subtitle: guide.subtitle }];
-    const totalPages = pages.length;
-    return pages
-      .map(
-        (p, idx) => `
-      <div class="page-container" ${idx < totalPages - 1 ? 'style="page-break-after: always; break-after: always;"' : ''}>
-        <div>
-          <div class="header-bar">
-            <div class="header-top">
-              <div class="brand-title">THE HISTORY REVISION HUB</div>
-              <div class="brand-subtitle">DEPARTMENT PORTAL &bull; STANDARD OPERATING PROCEDURE</div>
-            </div>
-            <div class="cat-badge">${guide.category}</div>
-            <h1>${guide.title}</h1>
-            <div class="subtitle">${p.subtitle || guide.subtitle}</div>
-          </div>
-
-          ${p.content}
-        </div>
-
-        <div class="footer-bar">
-          <span>The History Revision Hub &bull; Disciplinary Guidance System &bull; 2026 Edition</span>
-          <span>Strict Commercial Neutrality &bull; Page ${idx + 1} of ${totalPages}</span>
-        </div>
-      </div>
-    `,
-      )
-      .join('');
-  })()}
+<body class="ed-screen-preview">
+  ${pagesHtml}
+  ${renderSchoolCustomizerScript()}
 </body>
 </html>`;
 }
 
 (async () => {
-  console.log('🚀 Compiling History Revision Hub Guidance Manuals...');
-  const chromePath =
-    process.env.PUPPETEER_EXECUTABLE_PATH ||
-    (fs.existsSync('C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe')
-      ? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'
-      : undefined);
+  console.log('Compiling History Revision Hub Guidance Manuals (Dec 2026 Editorial Theme)...');
+  const defaultSchool = getDefaultSchoolName();
+  const staticServer = await startLocalStaticServer(PUBLIC_DIR);
   const browser = await puppeteer.launch({
     headless: 'new',
-    executablePath: chromePath,
+    executablePath: getChromeExecutablePath(),
     args: ['--no-sandbox', '--disable-setuid-sandbox'],
   });
 
-  for (const guide of guides) {
-    console.log(`Rendering ${guide.filename}...`);
-    const page = await browser.newPage();
-    await page.setViewport({ width: 794, height: 1123 });
-    const html = generateGuideHtml(guide);
-    await page.setContent(html, { waitUntil: 'networkidle0' });
+  try {
+    for (const guide of guides) {
+      const html = generateGuideHtml(guide, defaultSchool);
+      const htmlPath = path.join(OUTPUT_DIR, guide.filename.replace('.pdf', '.html'));
+      const pdfPath = path.join(OUTPUT_DIR, guide.filename);
 
-    // Audit DOM overflow on every .page-container
-    const domAudit = await page.evaluate(() => {
-      return Array.from(document.querySelectorAll('.page-container')).map((el, i) => ({
-        page: i + 1,
-        scrollHeight: el.scrollHeight,
-        clientHeight: el.clientHeight,
-        overflowPx: Math.max(0, el.scrollHeight - el.clientHeight),
-      }));
-    });
-    for (const pAudit of domAudit) {
-      if (pAudit.overflowPx > 1) {
-        throw new Error(
-          `DOM overflow on ${guide.filename} Page ${pAudit.page}: +${pAudit.overflowPx}px (${pAudit.scrollHeight} > ${pAudit.clientHeight})`,
-        );
-      }
-    }
+      const res = await renderHtmlToVerifiedPdf({
+        browser,
+        publicDir: PUBLIC_DIR,
+        baseUrl: staticServer.baseUrl,
+        html,
+        htmlOutPath: htmlPath,
+        pdfOutPath: pdfPath,
+        expectedPages: guide.expectedPages,
+        pageSelector: '.ed-page',
+        screenshotDir: SCREENSHOT_DIR,
+        screenshotPrefix: guide.id,
+        screenshotPages: guide.screenshotPages,
+      });
 
-    // Save HTML version
-    const htmlPath = path.join(outputDir, guide.filename.replace('.pdf', '.html'));
-    fs.writeFileSync(htmlPath, html, 'utf8');
-
-    // Export PDF
-    const pdfPath = path.join(outputDir, guide.filename);
-    await page.pdf({
-      path: pdfPath,
-      format: 'A4',
-      printBackground: true,
-      margin: { top: '0mm', bottom: '0mm', left: '0mm', right: '0mm' },
-    });
-
-    // Mandatory pdf-parse physical page count gate
-    const pdfBuf = fs.readFileSync(pdfPath);
-    const parsed = await pdfParse(pdfBuf);
-    if (parsed.numpages !== guide.expectedPages) {
-      throw new Error(
-        `Skia PDF page-count mismatch on ${guide.filename}: expected ${guide.expectedPages}, got ${parsed.numpages}`,
+      console.log(
+        `  [OK] ${guide.filename} (${res.numpages}/${guide.expectedPages}p, ${(res.bytes / 1024).toFixed(1)} KB, 0px overflow)`,
       );
     }
-
-    console.log(
-      `✅ Exported & Verified: ${guide.filename} (${parsed.numpages}/${guide.expectedPages} pages, 0px overflow)`,
-    );
-    await page.close();
+    console.log('All 5 Guidance Manuals compiled and verified with 0px overflow.');
+  } finally {
+    await browser.close();
+    await staticServer.close();
   }
-
-  await browser.close();
-  console.log('🎉 All 4 Guidance Manuals compiled and verified with 0px overflow!');
 })();

@@ -864,6 +864,11 @@ export const ICONIC_LESSON_VISUALS = {
       heroCameo: "/images/post_war_britain/pwb_l5_cameo_bertrand_russell_1950.jpg",
       cameoAlt: "Philosopher and Nobel laureate Bertrand Russell (1872–1970), co-author of the 1955 Russell–Einstein Manifesto and founding president of the Campaign for Nuclear Disarmament in 1958 (Rijksmuseum)",
     },
+    lesson_6: {
+      cardImage: "/images/aqa_power_people/l15_b3_jayaben_desai_grunwick.jpg",
+      heroCameo: "/images/aqa_power_people/l14_b4_betty_boothroyd.jpg",
+      cameoAlt: "Betty Boothroyd (1929–2023), who made history in 1992 as the first female Speaker of the House of Commons after more than 700 years of men holding the chair (UK Parliament / CC BY 3.0)",
+    },
   },
 
   // =========================================================================

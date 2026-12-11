@@ -854,6 +854,100 @@
           "text": "Below, earth bags barricade the under-stairs cupboard. Against multi-megaton hydrogen bombs, such fragile household shelters brought Cold War dread straight indoors."
         }
       ]
+    },
+    {
+      "id": "cw_cf_stalin_poster_1946",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "cw_cf_stalin_poster_1946"
+      ],
+      "matchImageSubstrings": [
+        "soviet_election_poster_1946"
+      ],
+      "title": "One-Party Iconography: The 1946 Stalin Election Poster",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE A • SOVIET STATE POSTER, 1946",
+      "image": "/images/cold_war/soviet_election_poster_1946.jpg",
+      "credit": "Official Soviet State Lithograph Poster for the 1946 Supreme Soviet Elections (Moscow, Feb 1946) • USSR Pre-1954 Publication (Public Domain)",
+      "styleSuffix": "speaking with measured documentary gravitas suitable for Year 9 learners",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Marshal’s Uniform & Gold Star",
+          "scale": 2.0,
+          "originX": 74,
+          "originY": 63,
+          "text": "Look first at Joseph Stalin’s grey military tunic and gleaming shoulder boards. Pinned over his heart hangs the single Gold Star of a Hero of Socialist Labour. Following the Soviet Union’s victory over Nazi Germany in 1945, state artists deliberately dressed Stalin as a conquering wartime marshal—reminding voters across ruined cities that the Communist Party alone had saved the homeland and earned their total loyalty."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Serene Fatherly Gaze",
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 28,
+          "text": "Move up to Stalin’s carefully painted face. Every harsh line is softened: his eyes look calm and wise, rather than suspicious or ruthless. In reality, Soviet secret police jailed critics and censored every printing press, yet state lithographs hid terror behind the gentle mask of a protecting guardian."
+        },
+        {
+          "id": "b3",
+          "label": "3. Crimson Banner & One-Party Rule",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 85,
+          "text": "Read the bold white Cyrillic lettering stamped across the crimson band below: Long live our teacher, our father, our leader, Comrade Stalin! Printed for the February 1946 elections, where only Communist-approved candidates stood on each ballot, this poster reveals an authoritarian state tolerating zero political rivals."
+        }
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare Stalin’s calm painted uniform and red slogan with the single-candidate 1946 ballot.",
+        "question": "How did official Soviet state posters build unquestioned obedience—and why would Western democracies view this poster with alarm?"
+      }
+    },
+    {
+      "id": "cw_cf_berryman_aid_1947",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "cw_cf_berryman_aid_1947"
+      ],
+      "matchImageSubstrings": [
+        "cw_l2_b2_truman_greek_turkish_aid_1947"
+      ],
+      "title": "Containment & Free-Press Satire: Truman’s $400 Million Aid (1947)",
+      "eyebrow": "CENTREFOLD AUDIO GUIDE B • CLIFFORD BERRYMAN, 1947",
+      "image": "/images/gcse_cold_war/kt1/cw_l2_b2_truman_greek_turkish_aid_1947.jpg",
+      "credit": "Clifford K. Berryman, Political Cartoon on Greek–Turkish Aid & The Truman Doctrine (Washington Evening Star, April 1947) • U.S. National Archives (Public Domain)",
+      "styleSuffix": "speaking with incisive analytical clarity, unpacking cartoon satire",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The $400 Million Aid Sack",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 48,
+          "text": "Focus left of centre on the bulging canvas sack tagged Four Hundred Million for Greece and Turkey, stamped O.K. U.S. Senate. Republican Senator Arthur Vandenberg—his name printed on the hat beside him—grips the bag tightly alongside President Harry Truman, showing rare bipartisan backing in Washington for the brand-new 1947 Truman Doctrine of containing Soviet communism."
+        },
+        {
+          "id": "b2",
+          "label": "2. Henry Wallace’s $17 Billion Plea",
+          "scale": 1.95,
+          "originX": 74,
+          "originY": 40,
+          "text": "Now glance right at the tousled figure clutching his hat labelled Wallace. Former Vice President Henry Wallace had broken with Truman to urge peaceful trade with Moscow. Cartoonist Clifford Berryman mocks him in the speech bubble above: Can’t you fellows spare a little something—maybe seventeen billion dollars—for my Russian friends?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Free-Press Mockery & Cold War Consensus",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 50,
+          "text": "Step back to notice the medium itself. Unlike Moscow’s reverent state posters, an independent American newspaper could openly caricature the sitting President, Senators, and critics at once—yet Wallace’s ridicule also proves how sharply American public opinion had turned against Stalin by spring 1947."
+        }
+      ],
+      "watchQuestion": {
+        "watchCue": "Compare Vandenberg’s Senate sack, Truman’s chair, and Wallace’s mocked speech bubble.",
+        "question": "What does Berryman’s cartoon reveal both about press freedom in Washington and the hardening American attitude toward the Soviet Union in 1947?"
+      }
     }
   ]
 }

@@ -1,11 +1,23 @@
 const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer');
+const pdfParse = require('pdf-parse');
 const { PATHS } = require('./config.cjs');
 const { getThematicStrandsForUnit } = require('../src/curriculum_strands.cjs');
+const {
+  startLocalStaticServer,
+  getChromeExecutablePath,
+  getDefaultSchoolName,
+  escapeHtml,
+  svgIcon,
+  getDepartmentThemeCss,
+  renderSchoolCustomizerScript,
+} = require('./components/department_doc_theme.cjs');
 
+const ROOT_DIR = path.resolve(__dirname, '..');
 const publicDir = PATHS.PUBLIC;
 const pdfsDir = PATHS.PDFS;
+const SCREENSHOT_DIR = path.join(ROOT_DIR, 'temp_qa_screenshots', 'sow');
 
 if (!fs.existsSync(pdfsDir)) {
   fs.mkdirSync(pdfsDir, { recursive: true });
@@ -43,7 +55,7 @@ const unitCurriculumOutlines = {
       debate:
         'Functionalist vs Intentionalist origins: Long-standing European prejudice vs Hitler’s ideological radicalism.',
       assessment:
-        '[8 Marks] Explain the difference between traditional religious anti-Judaism and Nazi racial antisemitism.',
+        '[Source Utility & Explanation] Explain the difference between traditional religious anti-Judaism and Nazi racial antisemitism.',
     },
     {
       title: 'Escalation of Nazi Persecution (1933–1939)',
@@ -65,7 +77,7 @@ const unitCurriculumOutlines = {
       debate:
         'Christopher Browning vs Daniel Goldhagen debate: Peer conformity in "Ordinary Men" vs eliminationist antisemitism.',
       assessment:
-        '[8 Marks] How useful are Warsaw Ghetto diaries for investigating civilian survival and resistance?',
+        '[Source Utility Enquiry] How useful are Warsaw Ghetto diaries for investigating civilian survival and resistance?',
     },
     {
       title: 'The "Final Solution" & Extermination Camps (1942–1945)',
@@ -88,7 +100,7 @@ const unitCurriculumOutlines = {
       debate:
         'Historiographical verdict: The "twisted road" to Auschwitz vs deliberate long-term master planning.',
       assessment:
-        '[12-Mark Essay] To what extent was the "Final Solution" planned from the inception of the Nazi regime?',
+        '[Evaluative Judgement Essay] To what extent was the "Final Solution" planned from the inception of the Nazi regime?',
     },
   ],
   cold_war: [
@@ -101,7 +113,7 @@ const unitCurriculumOutlines = {
       debate:
         'Orthodox (Soviet expansionism) vs Revisionist (US atomic diplomacy) vs Post-Revisionist (mutual misperception).',
       assessment:
-        '[8 Marks] Explain why tensions between the Grand Alliance increased following the 1945 Potsdam Conference.',
+        '[Causal Explanation] Explain why tensions between the Grand Alliance increased following the 1945 Potsdam Conference.',
     },
     {
       title: 'Containment & Crisis: Truman to Berlin (1947–1949)',
@@ -112,7 +124,7 @@ const unitCurriculumOutlines = {
       debate:
         'Containment policy: Defensive national security perimeter vs aggressive imperialist economic expansion.',
       assessment:
-        '[8 Marks] Explain the importance of the Berlin Airlift (1948–49) for Cold War superpower relations.',
+        '[Significance Analysis] Explain the importance of the Berlin Airlift (1948–49) for Cold War superpower relations.',
     },
     {
       title: 'Nuclear Arms Race & Cuban Missile Crisis (1950–1962)',
@@ -123,7 +135,7 @@ const unitCurriculumOutlines = {
       debate:
         'Crisis decision-making: Rational diplomatic conflict management vs near-fatal military miscalculation and luck.',
       assessment:
-        '[12-Mark Essay] Explain why the Cuban Missile Crisis was resolved without direct military conflict.',
+        '[Analytical Narrative] Explain why the Cuban Missile Crisis was resolved without direct military conflict.',
     },
     {
       title: 'Détente & Proxy Conflicts (1963–1979)',
@@ -134,7 +146,7 @@ const unitCurriculumOutlines = {
       debate:
         'Détente: Genuine international stabilization breakthrough vs cynical tactical breathing space during the arms race.',
       assessment:
-        '[8 Marks] Explain one consequence of the Helsinki Accords (1975) for international diplomacy.',
+        '[Consequence Explanation] Explain one consequence of the Helsinki Accords (1975) for international diplomacy.',
     },
     {
       title: 'Fall of the Berlin Wall & End of USSR (1980–1991)',
@@ -146,7 +158,7 @@ const unitCurriculumOutlines = {
       debate:
         'Triumphalist (Reagan defense buildup) vs Structuralist (systemic Soviet economic bankruptcy) historiographical debate.',
       assessment:
-        '[16-Mark Essay] "Internal economic failure was the main reason for the collapse of Soviet rule." How far do you agree?',
+        '[Evaluative Judgement Essay] "Internal economic failure was the main reason for the collapse of Soviet rule." How far do you agree?',
     },
   ],
   second_world_war: [
@@ -166,11 +178,11 @@ const unitCurriculumOutlines = {
       obj: 'Investigate the RAF’s defense in the Battle of Britain; evaluate civilian morale under the Blitz.',
       hinge: 'Why did the Luftwaffe fail to establish air superiority over southern England?',
       evidence:
-        'Fighter Command Dowding System radar interception logs; Mass-Observation civilian diaries during the London and Portsmouth Blitz.',
+        'Fighter Command Dowding System radar interception logs; Mass-Observation civilian diaries during the Blitz.',
       debate:
         'The "Myth of the Blitz": Unbroken civilian unity and resilience vs suppressed industrial strikes and social panic.',
       assessment:
-        '[8 Marks] How useful are Mass-Observation diaries for investigating civilian morale during the 1940 Blitz?',
+        '[Source Utility Enquiry] How useful are Mass-Observation diaries for investigating civilian morale during the 1940 Blitz?',
     },
     {
       title: 'Turning Points: Barbarossa & Stalingrad (1941–1943)',
@@ -182,7 +194,7 @@ const unitCurriculumOutlines = {
       debate:
         'Eastern Front historiography: German logistical and climate failure vs Soviet industrial mobilization and deep battle doctrine.',
       assessment:
-        '[12-Mark Essay] Explain why the Battle of Stalingrad was the decisive turning point in the European war.',
+        '[Causal Explanation] Explain why the Battle of Stalingrad was the decisive turning point in the European war.',
     },
     {
       title: 'Total War, Empire Troops & Atlantic War',
@@ -193,7 +205,7 @@ const unitCurriculumOutlines = {
       debate:
         'Imperial historiography: De-centering anglocentric narratives to evaluate Commonwealth and Indian manpower as decisive catalysts.',
       assessment:
-        '[8 Marks] Explain the importance of Commonwealth and Empire troops to the Allied war effort in 1940–1943.',
+        '[Significance Analysis] Explain the importance of Commonwealth and Empire troops to the Allied war effort in 1940–1943.',
     },
     {
       title: 'D-Day, Defeat of Nazism & Atomic Bomb (1944–1945)',
@@ -204,7 +216,7 @@ const unitCurriculumOutlines = {
       debate:
         'The Atomic Bomb debate: Gar Alperovitz (Cold War atomic diplomacy) vs traditional military necessity (saving invasion lives).',
       assessment:
-        '[16-Mark Essay] To what extent was the atomic bomb dropped to intimidate the Soviet Union rather than defeat Japan?',
+        '[Evaluative Judgement Essay] To what extent was the atomic bomb dropped to intimidate the Soviet Union rather than defeat Japan?',
     },
   ],
   post_war_britain: [
@@ -230,7 +242,7 @@ const unitCurriculumOutlines = {
       debate:
         'Post-colonial migration: British Nationality Act 1948 citizenship rights vs institutional hostility and colour bars.',
       assessment:
-        '[8 Marks] How useful are oral history testimonies for an enquiry into the experiences of the Windrush generation?',
+        '[Source Utility Enquiry] How useful are oral history testimonies for an enquiry into the experiences of the Windrush generation?',
     },
     {
       title: '1960s Social Revolution & Civil Rights in Britain',
@@ -241,7 +253,7 @@ const unitCurriculumOutlines = {
       debate:
         'Grassroots direct action vs legislative reform: Assessing whether public boycotts or political elites drove racial equality laws.',
       assessment:
-        '[8 Marks] Explain the significance of the 1963 Bristol Bus Boycott for modern British civil rights.',
+        '[Significance Analysis] Explain the significance of the 1963 Bristol Bus Boycott for modern British civil rights.',
     },
     {
       title: 'Deindustrialisation & Winter of Discontent (1970–1979)',
@@ -263,70 +275,109 @@ const unitCurriculumOutlines = {
       debate:
         'The Thatcherite Legacy: Necessary modernisation of a stagnant economy vs catastrophic destruction of working-class communities.',
       assessment:
-        '[16-Mark Essay] "Margaret Thatcher’s economic policies did more harm than good to British society." How far do you agree?',
+        '[Evaluative Judgement Essay] "Margaret Thatcher’s economic policies did more harm than good to British society." How far do you agree?',
     },
   ],
 };
 
-const commonHead = `
+function getCommonHead(titleText = 'The History Revision Hub') {
+  return `
     <head>
         <meta charset="UTF-8">
-        <title>The History Department</title>
+        <title>${escapeHtml(titleText)}</title>
         <style>
-            @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700;800&display=swap');
-            body { font-family: 'Outfit', sans-serif; color: #1e293b; background: #fff; margin: 0; padding: 0; font-size: 8.5pt; line-height: 1.35; }
-            h1, h2, h3, h4 { font-family: 'Playfair Display', serif; color: #1b365d; margin-top: 0; }
-            .cover-page { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: #f8fafc; border: 8px solid #facc15; padding: 30px; box-sizing: border-box; }
-            .cover-title { font-size: 38pt; font-weight: 700; color: #1b365d; margin-bottom: 14px; }
-            .cover-subtitle { font-size: 20pt; color: #facc15; font-family: 'Outfit', sans-serif; font-weight: 300; text-transform: uppercase; letter-spacing: 2px; }
-            .page-break { page-break-before: always; }
-            .container { padding: 15px 25px; }
-            .header-banner { background: #1b365d; color: #fff; padding: 12px 18px; text-align: center; border-radius: 6px; margin-bottom: 16px; border-bottom: 3px solid #facc15; }
-            .header-banner h1 { color: #fff; margin: 0; font-size: 16pt; }
-            .year-section { margin-bottom: 16px; }
-            .year-title { background: #facc15; color: #1b365d; padding: 5px 12px; border-radius: 4px; font-size: 11pt; margin-bottom: 8px; display: inline-block; font-family: 'Outfit', sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; }
-            .unit-card { page-break-inside: avoid; border: 1px solid #cbd5e1; border-radius: 6px; padding: 8px 12px; margin-bottom: 8px; background: #f8fafc; border-left: 4px solid #1b365d; }
-            .unit-card h3 { font-size: 11pt; margin: 0 0 3px 0; color: #1b365d; }
-            .unit-card .enquiry { font-weight: 600; color: #b89c30; font-size: 8.5pt; margin-bottom: 3px; }
-            .unit-card .desc { font-size: 8pt; color: #475569; margin: 0; line-height: 1.3; }
-            
+            ${getDepartmentThemeCss({ pageSize: 'A4 portrait', margin: '10mm 10mm 13mm 10mm' })}
+            @page :first { margin: 0mm; }
+            body { font-family: 'Inter', -apple-system, sans-serif; color: #1e293b; background: #fff; margin: 0; padding: 0; font-size: 8.3pt; line-height: 1.35; }
+            h1, h2, h3, h4 { font-family: 'Playfair Display', Georgia, serif; color: #0f2440; margin-top: 0; }
+            .sow-cover {
+              width: 210mm; height: 297mm; max-height: 297mm;
+              background: #faf8f5; border: 1.5px solid #0f2440; padding: 6mm;
+              display: flex; flex-direction: column; overflow: hidden;
+              page-break-after: always; break-after: page;
+            }
+            .sow-cover-inner {
+              flex: 1; border: 1px solid #c89b3c; background: #ffffff;
+              padding: 12mm 14mm 10mm 14mm;
+              display: flex; flex-direction: column; justify-content: space-between;
+            }
+            .page-break { page-break-before: always; break-before: page; }
+            .container { padding: 2px 4px; }
+            .header-banner {
+              background: linear-gradient(135deg, #09182c 0%, #0f2440 100%);
+              color: #fff; padding: 10px 14px; border-radius: 3px;
+              margin-bottom: 12px; border-bottom: 2.5px solid #c89b3c;
+            }
+            .header-banner h1 { color: #fff; margin: 0; font-size: 15.5pt; }
+            .year-section { margin-bottom: 14px; }
+            .year-title {
+              background: #0f2440; color: #f3d078; padding: 4px 11px; border-radius: 2px;
+              border-left: 3px solid #c89b3c; font-size: 9.5pt; margin-bottom: 8px;
+              display: inline-block; font-family: 'Inter', sans-serif; font-weight: 800;
+              text-transform: uppercase; letter-spacing: 0.08em;
+            }
+            .unit-card {
+              page-break-inside: avoid; border: 1px solid #cbd5e1; border-radius: 3px;
+              padding: 7px 11px; margin-bottom: 7px; background: #ffffff; border-left: 3.5px solid #0f2440;
+            }
+            .unit-card h3 { font-size: 10.5pt; margin: 0 0 2px 0; color: #0f2440; }
+            .unit-card .enquiry { font-weight: 600; color: #b45309; font-size: 8.2pt; margin-bottom: 3px; font-family: 'Lora', Georgia, serif; font-style: italic; }
+            .unit-card .desc { font-size: 7.9pt; color: #334155; margin: 0; line-height: 1.32; }
+
             /* SOW Styles */
-            .sow-unit-container { margin-bottom: 25px; page-break-inside: auto; }
-            .sow-unit-header { background: #1b365d; color: #fff; padding: 10px 16px; border-radius: 6px 6px 0 0; border-bottom: 3px solid #facc15; margin-bottom: 12px; }
-            .sow-unit-header h2 { color: #fff; margin: 0 0 4px 0; font-size: 16pt; }
-            .sow-unit-header p { margin: 0; color: #e2e8f0; font-family: 'Outfit', sans-serif; font-size: 9.5pt; }
-            .primer-box { background: #fef3c7; border: 1px solid #fde68a; border-left: 4px solid #d97706; padding: 8px 12px; border-radius: 4px; margin-bottom: 12px; font-size: 8pt; line-height: 1.35; }
-            .primer-box h4 { margin: 0 0 4px 0; color: #92400e; font-family: 'Outfit', sans-serif; text-transform: uppercase; font-size: 8.5pt; letter-spacing: 1px; }
-            
-            table { width: 100%; border-collapse: collapse; margin-bottom: 16px; page-break-inside: auto; font-size: 8pt; }
-            tr { page-break-inside: avoid; page-break-after: auto; border-bottom: 1px solid #e2e8f0; }
+            .sow-unit-container { margin-bottom: 20px; page-break-inside: auto; }
+            .sow-unit-header {
+              background: linear-gradient(135deg, #09182c 0%, #0f2440 100%);
+              color: #fff; padding: 9px 14px; border-radius: 3px 3px 0 0;
+              border-bottom: 2.5px solid #c89b3c; margin-bottom: 10px;
+            }
+            .sow-unit-header h2 { color: #fff; margin: 0 0 3px 0; font-size: 15pt; }
+            .sow-unit-header p { margin: 0; color: #e2e8f0; font-family: 'Lora', Georgia, serif; font-size: 9pt; }
+            .primer-box {
+              background: #faf8f5; border: 1px solid #e2ddd5; border-left: 3.5px solid #b45309;
+              padding: 7px 11px; border-radius: 3px; margin-bottom: 10px; font-size: 7.9pt; line-height: 1.35;
+            }
+            .primer-box h4 {
+              margin: 0 0 3px 0; color: #b45309; font-family: 'Inter', sans-serif;
+              text-transform: uppercase; font-size: 7.5pt; letter-spacing: 0.06em; font-weight: 800;
+            }
+
+            table { width: 100%; border-collapse: collapse; margin-bottom: 14px; page-break-inside: auto; font-size: 7.8pt; border: 1px solid #cbd5e1; }
+            tr { page-break-inside: avoid; page-break-after: auto; border-bottom: 1px solid #cbd5e1; }
             tr:nth-child(even) { background-color: #f8fafc; }
-            th { background: #0f172a; color: #ffffff; text-align: left; padding: 7px 9px; font-family: 'Outfit', sans-serif; font-weight: 600; font-size: 8pt; border: none; }
-            td { padding: 6px 8px; border: none; vertical-align: top; font-size: 7.8pt; line-height: 1.3; color: #334155; }
-            
-            .lesson-num { font-weight: 700; color: #1b365d; white-space: nowrap; font-size: 8pt; }
-            .lesson-title { font-weight: 700; margin-bottom: 2px; color: #1e40af; font-size: 8.5pt; }
-            
-            .hinge-question { color: #b91c1c; font-style: italic; font-weight: 600; margin-top: 4px; display: block; border-left: 2px solid #ef4444; padding-left: 6px; font-size: 7.5pt; }
-            
-            ul.obj-list { margin: 2px 0 0 0; padding-left: 14px; font-size: 7.8pt; }
+            th {
+              background: #0f2440; color: #ffffff; text-align: left; padding: 6px 8px;
+              font-family: 'Inter', sans-serif; font-weight: 700; font-size: 7.4pt;
+              text-transform: uppercase; letter-spacing: 0.04em; border-bottom: 2px solid #c89b3c;
+            }
+            td { padding: 6px 7px; border-right: 1px solid #e2e8f0; vertical-align: top; font-size: 7.6pt; line-height: 1.3; color: #334155; }
+
+            .lesson-num { font-weight: 800; color: #b45309; white-space: nowrap; font-size: 7.2pt; text-transform: uppercase; letter-spacing: 0.05em; }
+            .lesson-title { font-family: 'Playfair Display', Georgia, serif; font-weight: 800; margin-bottom: 2px; color: #0f2440; font-size: 8.6pt; line-height: 1.2; }
+
+            .hinge-question {
+              color: #0f2440; font-style: italic; font-weight: 600; margin-top: 4px; display: block;
+              border-left: 2.5px solid #b45309; background: #faf8f5; padding: 3px 6px; font-size: 7.3pt;
+            }
+
+            ul.obj-list { margin: 2px 0 0 0; padding-left: 14px; font-size: 7.6pt; }
             ul.obj-list li { margin-bottom: 2px; }
-            
+
             /* SOW 3-Tier Task Extractor Styles */
-            .sow-three-tier { display: flex; flex-direction: column; gap: 4.5px; }
-            .tier-box { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 4px; padding: 4px 7px; box-shadow: 0 1px 2px rgba(0,0,0,0.02); }
-            .tier-label { font-size: 6.8pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 2px; }
-            .tier-evidence { border-left: 3.5px solid #1e3a8a; }
-            .tier-evidence .tier-label { color: #1e3a8a; }
-            .tier-debate { border-left: 3.5px solid #b45309; }
+            .sow-three-tier { display: flex; flex-direction: column; gap: 4px; }
+            .tier-box { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 2px; padding: 3.5px 6px; }
+            .tier-label { font-size: 6.6pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 1.5px; display: flex; align-items: center; gap: 4px; }
+            .tier-evidence { border-left: 3px solid #0f2440; }
+            .tier-evidence .tier-label { color: #0f2440; }
+            .tier-debate { border-left: 3px solid #b45309; }
             .tier-debate .tier-label { color: #b45309; }
-            .tier-assessment { border-left: 3.5px solid #0f766e; }
-            .tier-assessment .tier-label { color: #0f766e; }
-            .tier-content { font-size: 7.3pt; color: #1e293b; line-height: 1.28; }
+            .tier-assessment { border-left: 3px solid #065f46; }
+            .tier-assessment .tier-label { color: #065f46; }
+            .tier-content { font-size: 7.2pt; color: #1e293b; line-height: 1.28; }
             .tier-assessment .tier-content { font-weight: 600; color: #0f172a; }
         </style>
-    </head>
-`;
+    </head>`;
+}
 
 function cleanText(str) {
   if (!str) return '';
@@ -337,7 +388,16 @@ function cleanText(str) {
     .trim();
 }
 
-function extractLessonThreeTier(lesson, uid, unitData, idx) {
+function stripKs3Marks(text, isKs4) {
+  if (isKs4 || !text) return text;
+  return String(text)
+    .replace(/\[\s*\d+\s*-?\s*marks?\s*(?:essay)?\s*\]/gi, '[Evaluative Enquiry]')
+    .replace(/\(\s*\d+\s*-?\s*marks?\s*(?:essay|interpretations\s+essay)?\s*\)/gi, '(extended analytical essay)')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
+
+function extractLessonThreeTier(lesson, uid, unitData, idx, isKS4 = false) {
   // 1. Primary Evidence & Source Analysis
   const sources = [];
 
@@ -556,9 +616,9 @@ function extractLessonThreeTier(lesson, uid, unitData, idx) {
     }
   } else if (lesson.extended?.question) {
     assessment = cleanText(lesson.extended.question);
-  } else if (lesson.gcse_task?.topic) {
+  } else if (lesson.gcse_task?.topic && isKS4) {
     assessment = `[8 Marks] How useful are Sources A and B for an enquiry into ${cleanText(lesson.gcse_task.topic)}?`;
-  } else if (lesson.exam_practice) {
+  } else if (lesson.exam_practice && isKS4) {
     const qList = Array.isArray(lesson.exam_practice)
       ? lesson.exam_practice
       : lesson.exam_practice.questions || [];
@@ -588,6 +648,7 @@ function extractLessonThreeTier(lesson, uid, unitData, idx) {
   if (!assessment) {
     assessment = `[Written Synthesis] Complete structured analytical enquiry response in pupil workbook.`;
   }
+  assessment = stripKs3Marks(assessment, isKS4);
 
   if (assessment.length > 190) {
     assessment = assessment.slice(0, 187) + '...';
@@ -756,16 +817,44 @@ function extractHistoricalSkill(lesson, uid, idx) {
   return 'Historical Enquiry & Analysis';
 }
 
-function generateOverviewHTML(db) {
-  let html = `<!DOCTYPE html><html lang="en">${commonHead}<body>`;
+function renderCoverPageHtml(defaultSchool, kicker, title, subtitle, footerRight) {
+  return `
+    <div class="sow-cover">
+      <div class="sow-cover-inner" data-department-name="${escapeHtml(defaultSchool)}">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1.5px solid #0f2440; padding-bottom:6px;">
+          <span style="font-size:8.5pt; font-weight:800; letter-spacing:0.14em; text-transform:uppercase; color:#0f2440;" class="school-brand-target">${escapeHtml(defaultSchool)}</span>
+          <span style="font-size:7.5pt; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:#b45309;">Academic Year 2026–2027</span>
+        </div>
+        <div style="text-align:center; padding: 14mm 4mm;">
+          <span class="ed-cover-kicker">${escapeHtml(kicker)}</span>
+          <h1 class="ed-cover-title" style="font-size:32pt; margin-top:16px;">${title}</h1>
+          <div class="ed-cover-sub">${escapeHtml(subtitle)}</div>
+          <div class="ed-cover-rule"></div>
+          <div style="max-width:136mm; margin: 14px auto 0 auto; border:1px solid #cbd5e1; border-top:2.5px solid #0f2440; border-radius:3px; padding:10px 14px; background:#faf8f5; font-size:8.4pt; color:#334155; line-height:1.45;">
+            <strong style="color:#0f2440; text-transform:uppercase; font-size:7.4pt; letter-spacing:0.06em;">4-Tier Curricular Pillar Alignment</strong><br>
+            Master Narrative Textbooks &bull; Open-Cornell 8.5mm Pupil Workbooks &bull; Gen-2 QR Retrieval Companions &bull; Interactive Digital Hub
+          </div>
+        </div>
+        <div style="border-top:1px solid #cbd5e1; padding-top:8px; display:flex; justify-content:space-between; align-items:center; font-size:7.4pt; color:#475569; font-weight:700;">
+          <span>THE HISTORY REVISION HUB &bull; OFFICIAL DEPARTMENT DOCUMENTATION</span>
+          <span>${escapeHtml(footerRight)}</span>
+        </div>
+      </div>
+    </div>`;
+}
+
+function generateOverviewHTML(db, defaultSchool) {
+  let html = `<!DOCTYPE html><html lang="en">${getCommonHead(`${defaultSchool} — 5-Year Curriculum Overview`)}<body>`;
+
+  html += renderCoverPageHtml(
+    defaultSchool,
+    'Departmental Curriculum Plan',
+    '5-Year History<br>Curriculum Overview',
+    'Key Stages 3 & 4 (Years 7–11) • 2026–2027',
+    'STRICT INSTITUTIONAL NEUTRALITY',
+  );
 
   html += `
-        <div class="cover-page">
-            <div class="cover-title">The History Department</div>
-            <div class="cover-subtitle">5-Year Curriculum Overview (2026-2027)</div>
-            <div style="margin-top: 30px; font-size: 12pt; color: #475569;">Key Stages 3 &amp; 4 (Years 7 – 11)</div>
-        </div>
-        <div class="page-break"></div>
         <div class="container">
             <div class="header-banner">
                 <h1>History Curriculum Map &amp; Enquiry Architecture</h1>
@@ -800,78 +889,77 @@ function generateOverviewHTML(db) {
     }
     html += `</div>`;
   }
-  html += `</div></body></html>`;
+  html += `</div>${renderSchoolCustomizerScript()}</body></html>`;
 
   const outPath = path.join(publicDir, 'curriculum_overview.html');
   fs.writeFileSync(outPath, html);
   return outPath;
 }
 
-function generateSOWHTML(db, yearGroup, unitIds) {
-  let html = `<!DOCTYPE html><html lang="en">${commonHead}<body>`;
+function generateSOWHTML(db, yearGroup, unitIds, defaultSchool) {
+  let html = `<!DOCTYPE html><html lang="en">${getCommonHead(`${defaultSchool} — ${yearGroup} Scheme of Work`)}<body>`;
 
-  html += `
-        <div class="cover-page">
-            <div class="cover-title">The History Department</div>
-            <div class="cover-subtitle">${yearGroup} Scheme of Work (2026-2027)</div>
-            <div style="margin-top: 30px; font-size: 12pt; color: #475569;">Curriculum Planning &amp; Lesson Companion</div>
-        </div>
-    `;
+  html += renderCoverPageHtml(
+    defaultSchool,
+    'Department Scheme of Work',
+    `${escapeHtml(yearGroup)} History<br>Scheme of Work`,
+    'Curriculum Planning, Disciplinary Threads & Lesson Companion (2026–2027)',
+    `${yearGroup.toUpperCase()} • 2026–2027`,
+  );
 
   const isKS4 = yearGroup === 'Year 10' || yearGroup === 'Year 11';
 
   if (!isKS4) {
-    // Key Stage 3 Preamble: Exactly 1 clean, authoritative, positive page
+    // Key Stage 3 Preamble: Clean editorial curriculum intent page
     html += `
-        <div class="page-break"></div>
-        <div class="container" style="padding-top: 25px;">
+        <div class="container" style="padding-top: 4px;">
             <div class="header-banner">
                 <h1>Key Stage 3 Curriculum Intent &amp; Pedagogical Architecture</h1>
             </div>
             
-            <div style="margin-bottom: 16px;">
-                <h2 style="color: #1b365d; border-bottom: 2px solid #facc15; padding-bottom: 5px; font-size: 13pt;">1. Curriculum Rationale &amp; Local Maritime Heritage</h2>
-                <p style="margin-top: 0; font-size: 8.5pt; color: #475569; line-height: 1.4;">
-                    Our Key Stage 3 history curriculum is intentionally constructed to link national and global historical narratives with the distinctive maritime geography and lived environment of The History Portal pupils. From the industrial revolution of the Fareham ironmaster (Henry Cort at Funtley) to the strategic supremacy of Portsmouth Royal Dockyard and the profound sacrifices recorded on the Stubbington village war memorials, history is made tangible, relevant, and deeply rooted in our coastal community.
+            <div style="margin-bottom: 14px;">
+                <h2 style="color: #0f2440; border-bottom: 2px solid #c89b3c; padding-bottom: 4px; font-size: 12.5pt;">1. Curriculum Rationale &amp; Local-to-Global Perspective</h2>
+                <p style="margin-top: 4px; font-size: 8.4pt; color: #334155; line-height: 1.42;">
+                    Our Key Stage 3 history curriculum is intentionally constructed to connect national and global historical narratives with tangible everyday life, civic reform, and local heritage. From Roman civic engineering and medieval constitutional charters to industrial innovation, imperial encounters, and twentieth-century human rights, pupils build an ambitious chronological framework grounded in authentic primary records.
                 </p>
-            </div>
-
-            <div style="margin-bottom: 16px;">
-                <h2 style="color: #1b365d; border-bottom: 2px solid #facc15; padding-bottom: 5px; font-size: 13pt;">2. Disciplinary Progression &amp; Historical Enquiry</h2>
-                <p style="margin-top: 0; font-size: 8.5pt; color: #475569; line-height: 1.4;">
-                    Across Years 7, 8, and 9, disciplinary thinking progresses sequentially to secure the foundational skills required for GCSE excellence:
-                </p>
-                <ul style="color: #334155; font-size: 8pt; line-height: 1.4; margin: 4px 0 0 0; padding-left: 18px;">
-                    <li style="margin-bottom: 4px;"><strong>Chronological Rigour &amp; Global Encounters:</strong> De-centering traditional anglocentric narratives by examining early global trade, Indigenous perspectives in Australia, and African resistance to the Transatlantic Slave Trade alongside British social transformations.</li>
-                    <li style="margin-bottom: 4px;"><strong>Causation &amp; Consequence:</strong> Moving from simple direct triggers in Year 7 to evaluating multi-tiered, long-term geopolitical catalysts (e.g. European alliance systems, naval arms races).</li>
-                    <li style="margin-bottom: 4px;"><strong>Source Utility &amp; Forensic Evidence:</strong> Progressing from basic comprehension to rigorous interrogation of provenance, evaluating authorial motive, audience, and historical reliability.</li>
-                    <li style="margin-bottom: 4px;"><strong>Historiographical Debate:</strong> Engaging pupils with active academic debates (e.g., assessing the Magna Carta, or challenging the 'Lions led by Donkeys' narrative of the Great War) grounded in historical evidence.</li>
-                </ul>
             </div>
 
             <div style="margin-bottom: 14px;">
-                <h2 style="color: #1b365d; border-bottom: 2px solid #facc15; padding-bottom: 5px; font-size: 13pt;">3. Adaptive Teaching, Dual Coding &amp; Inclusion</h2>
-                <p style="margin-top: 0; font-size: 8.5pt; color: #475569; line-height: 1.4;">
-                    Pupils work through bespoke printed A4 workbooks closely paired with our digital learning portal. Standardized PEE/PEEL Structure Strips, Causal Connective Banks, consistent dual coding, and digital accessibility features offload working memory, ensuring all SEND and lower-attaining pupils achieve ambitious historical progress with zero cognitive overload.
+                <h2 style="color: #0f2440; border-bottom: 2px solid #c89b3c; padding-bottom: 4px; font-size: 12.5pt;">2. Disciplinary Progression &amp; Historical Enquiry</h2>
+                <p style="margin-top: 4px; font-size: 8.4pt; color: #334155; line-height: 1.42;">
+                    Across Years 7, 8, and 9, disciplinary thinking progresses sequentially to secure the foundational habits required for GCSE excellence:
+                </p>
+                <ul style="color: #334155; font-size: 8pt; line-height: 1.4; margin: 4px 0 0 0; padding-left: 18px;">
+                    <li style="margin-bottom: 4px;"><strong>Chronological Rigour &amp; Global Encounters:</strong> De-centering narrow narratives by examining First Nations custodianship in Australia, Mughal Bengal, and Maroon resistance to the Transatlantic Slave Trade alongside British social transformations.</li>
+                    <li style="margin-bottom: 4px;"><strong>Causation &amp; Consequence:</strong> Moving from concrete causal stories in Year 7 to evaluating multi-tiered, long-term geopolitical catalysts (e.g. European alliance systems, naval arms races, and Cold War brinkmanship).</li>
+                    <li style="margin-bottom: 4px;"><strong>Source Utility &amp; Evidential Scrutiny:</strong> Progressing from source comprehension to interrogating contemporary reliability, historical context, and material culture.</li>
+                    <li style="margin-bottom: 4px;"><strong>Historiographical Debate:</strong> Engaging pupils with contrasting scholarly viewpoints (e.g. Ragatz vs Beckles, Curzon vs Naoroji, Reynolds vs Windschuttle) grounded in primary evidence.</li>
+                </ul>
+            </div>
+
+            <div style="margin-bottom: 12px;">
+                <h2 style="color: #0f2440; border-bottom: 2px solid #c89b3c; padding-bottom: 4px; font-size: 12.5pt;">3. Adaptive Teaching, Dual Coding &amp; Inclusion</h2>
+                <p style="margin-top: 4px; font-size: 8.4pt; color: #334155; line-height: 1.42;">
+                    Pupils read from pure 2-column Classroom Textbooks and write in Open-Cornell 8.5mm Pupil Workbooks paired 1-to-1 with The History Revision Hub. Content-free connective banks, collapsed 7-layout Visual Organisers, Studio Historian audio, and Contrasting Artworks Centrefolds offload extraneous cognitive load so every learner accesses rigorous history.
                 </p>
             </div>
         </div>
+        <div class="page-break"></div>
     `;
   } else {
-    // Key Stage 4 (GCSE) Preamble: Exactly 1 clean, authoritative Edexcel specification framework page
+    // Key Stage 4 (GCSE) Preamble: Clean Edexcel specification framework page
     html += `
-        <div class="page-break"></div>
-        <div class="container" style="padding-top: 25px;">
+        <div class="container" style="padding-top: 4px;">
             <div class="header-banner">
                 <h1>Key Stage 4 Curriculum Architecture &amp; Edexcel GCSE Specification</h1>
             </div>
             
-            <div style="margin-bottom: 14px;">
-                <h2 style="color: #1b365d; border-bottom: 2px solid #facc15; padding-bottom: 4px; font-size: 12pt;">Pearson Edexcel GCSE (9–1) History Specification (1HI0)</h2>
-                <p style="margin-top: 0; font-size: 8pt; color: #475569; line-height: 1.35;">
-                    The History Portal delivers a balanced 4-unit curriculum covering thematic development, British depth, period conflict, and modern world history:
+            <div style="margin-bottom: 12px;">
+                <h2 style="color: #0f2440; border-bottom: 2px solid #c89b3c; padding-bottom: 4px; font-size: 12pt;">Pearson Edexcel GCSE (9–1) History Specification (1HI0)</h2>
+                <p style="margin-top: 4px; font-size: 8pt; color: #334155; line-height: 1.38;">
+                    Our Key Stage 4 programme delivers a balanced 4-unit curriculum covering thematic development, British depth, period conflict, and modern depth history:
                 </p>
-                <table style="font-size: 7.8pt; margin-bottom: 10px;">
+                <table style="font-size: 7.7pt; margin-bottom: 10px;">
                     <thead>
                         <tr>
                             <th style="width: 28%;">Exam Paper &amp; Topic</th>
@@ -886,37 +974,37 @@ function generateSOWHTML(db, yearGroup, unitIds) {
                             <td><strong>Paper 1 (1HI0/11):</strong><br>Medicine in Britain (c.1250–present) &amp; Western Front (1914–18)</td>
                             <td>Thematic Study &amp; Historic Environment</td>
                             <td><strong>30%</strong> of GCSE</td>
-                            <td>1 hr 15 mins<br>52 marks (incl. 4 SPaG)</td>
+                            <td>1 hr 20 mins<br>52 marks (incl. 4 SPaG)</td>
                             <td>Year 11</td>
                         </tr>
                         <tr>
-                            <td><strong>Paper 2 (1HI0/26):</strong><br>Conflict in the Middle East (1945–1995)</td>
+                            <td><strong>Paper 2 (1HI0/P5):</strong><br>Conflict in the Middle East (1945–1995)</td>
                             <td>Period Study</td>
                             <td><strong>20%</strong> of GCSE</td>
-                            <td>50 mins<br>32 marks</td>
+                            <td>Paper 2 Total: 1 hr 50m<br>32 marks (Section A)</td>
                             <td>Year 10</td>
                         </tr>
                         <tr>
-                            <td><strong>Paper 2 (1HI0/26):</strong><br>Early Elizabethan England (1558–1588)</td>
+                            <td><strong>Paper 2 (1HI0/B4):</strong><br>Early Elizabethan England (1558–1588)</td>
                             <td>British Depth Study</td>
                             <td><strong>20%</strong> of GCSE</td>
-                            <td>55 mins<br>32 marks</td>
+                            <td>Paper 2 Total: 1 hr 50m<br>32 marks (Section B)</td>
                             <td>Year 11</td>
                         </tr>
                         <tr>
                             <td><strong>Paper 3 (1HI0/31):</strong><br>Weimar and Nazi Germany (1918–1939)</td>
                             <td>Modern Depth Study</td>
                             <td><strong>30%</strong> of GCSE</td>
-                            <td>1 hr 20 mins<br>52 marks (incl. 4 SPaG)</td>
+                            <td>1 hr 30 mins<br>52 marks (incl. 4 SPaG)</td>
                             <td>Year 10</td>
                         </tr>
                     </tbody>
                 </table>
             </div>
 
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 10px;">
-                <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #1b365d; padding: 8px 10px; border-radius: 4px;">
-                    <h3 style="color: #1b365d; margin: 0 0 3px 0; font-size: 9pt;">Assessment Objectives (AOs)</h3>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px;">
+                <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-left: 3.5px solid #0f2440; padding: 8px 10px; border-radius: 3px;">
+                    <h3 style="color: #0f2440; margin: 0 0 3px 0; font-size: 9pt;">Assessment Objectives (AOs)</h3>
                     <ul style="font-size: 7.5pt; line-height: 1.3; margin: 0; padding-left: 12px; color: #334155;">
                         <li><strong>AO1 (35%):</strong> Demonstrate knowledge and understanding of key features.</li>
                         <li><strong>AO2 (35%):</strong> Explain and analyse events, causes, consequences, and change.</li>
@@ -924,25 +1012,26 @@ function generateSOWHTML(db, yearGroup, unitIds) {
                         <li><strong>AO4 (15%):</strong> Analyse and evaluate historical interpretations in context.</li>
                     </ul>
                 </div>
-                <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #d97706; padding: 8px 10px; border-radius: 4px;">
-                    <h3 style="color: #92400e; margin: 0 0 3px 0; font-size: 9pt;">Standardized Question Frameworks</h3>
+                <div style="background: #faf8f5; border: 1px solid #e2ddd5; border-left: 3.5px solid #b45309; padding: 8px 10px; border-radius: 3px;">
+                    <h3 style="color: #b45309; margin: 0 0 3px 0; font-size: 9pt;">Standardized Question Frameworks</h3>
                     <ul style="font-size: 7.5pt; line-height: 1.3; margin: 0; padding-left: 12px; color: #334155;">
-                        <li><strong>4-mark Consequence:</strong> PEE structure (immediate &amp; long-term).</li>
-                        <li><strong>8-mark Narrative:</strong> 3-phase chronological causal flowchart.</li>
+                        <li><strong>4-mark Consequence:</strong> Two distinct PEE consequence paragraphs.</li>
+                        <li><strong>8-mark Narrative:</strong> 3-phase chronological causal analysis.</li>
                         <li><strong>8-mark Importance:</strong> Analytical criteria for historical impact.</li>
-                        <li><strong>2+2 Features:</strong> Concisely identifying and developing features.</li>
-                        <li><strong>8-mark Utility:</strong> Evaluating content and provenance (Author/Audience/Motive).</li>
+                        <li><strong>Features (4m / 2+2m):</strong> Concisely identifying and developing features.</li>
+                        <li><strong>8-mark Utility:</strong> Content, own knowledge, and historical provenance/context.</li>
                         <li><strong>16+4 Judgement Essays:</strong> Evaluative criteria with sustained balance.</li>
                     </ul>
                 </div>
             </div>
 
-            <div style="background: #eff6ff; border: 1px solid #bfdbfe; padding: 7px 10px; border-radius: 4px;">
-                <p style="margin: 0; font-size: 7.8pt; color: #1e40af; line-height: 1.3;">
-                    <strong>Mastery Methodology:</strong> GCSE pupils utilize printed Edexcel Mastery Booklets featuring 3-tier models, formula stamps, and walking-talking mock rehearsals, ensuring complete familiarity with mark schemes and timing constraints prior to the final examinations.
+            <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-left: 3.5px solid #065f46; padding: 7px 10px; border-radius: 3px;">
+                <p style="margin: 0; font-size: 7.8pt; color: #1e293b; line-height: 1.35;">
+                    <strong>Mastery Methodology:</strong> GCSE cohorts work across pure 2-column Master Textbooks, Open-Cornell 8.5mm Pupil Workbooks, Gen-2 Slim Retrieval Companions, and Mock Exam Suites featuring Grade 8/9 WAGOLLs and page-matched Teacher Mark Schemes.
                 </p>
             </div>
         </div>
+        <div class="page-break"></div>
     `;
   }
 
@@ -983,9 +1072,9 @@ function generateSOWHTML(db, yearGroup, unitIds) {
     if (thematicStrands && thematicStrands.length > 0) {
       html += `
         <div style="background: #ffffff; border: 1.2px solid #cbd5e1; border-radius: 4px; padding: 6px 10px; margin-bottom: 12px; page-break-inside: avoid;">
-          <div style="font-family: 'Outfit', sans-serif; font-size: 7.2pt; font-weight: 800; text-transform: uppercase; color: #1e3a8a; letter-spacing: 0.5px; margin-bottom: 4px; display: flex; justify-content: space-between; align-items: center;">
-            <span>🌀 Spiral Curriculum Thematic Strands (Vertical Disciplinary Progression)</span>
-            <span style="color: #64748b; font-weight: 600; font-size: 6.5pt;">Christine Counsell Curricular Threads</span>
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 800; text-transform: uppercase; color: #0f2440; letter-spacing: 0.5px; margin-bottom: 4px; display: flex; justify-content: space-between; align-items: center;">
+            <span>${svgIcon('layers', 11)} Spiral Curriculum Thematic Strands (Vertical Disciplinary Progression)</span>
+            <span style="color: #b45309; font-weight: 700; font-size: 6.5pt;">Christine Counsell Curricular Threads</span>
           </div>
           <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px;">
             ${thematicStrands
@@ -1089,32 +1178,37 @@ function generateSOWHTML(db, yearGroup, unitIds) {
           if (hingeObj) hinge = hingeObj.question;
         }
 
+        if (hinge) {
+          hinge = cleanText(hinge).replace(/^(?:Hinge\s+Question|Class\s+Discussion|Discussion\s+Prompt|Question)\s*:\s*/i, '');
+        }
+
         let deliveryPlanSOW = '';
         if (lesson.teacher_notes && lesson.teacher_notes.delivery_plan) {
           const dp = lesson.teacher_notes.delivery_plan;
+          const cleanLabel = (lbl) => String(lbl || '').replace(/\bHinge\b/gi, 'Check');
           const l1Summary = dp.lesson_1?.phases
             ? dp.lesson_1.phases
-                .map((p) => `<strong>${p.time}:</strong> ${p.label}`)
+                .map((p) => `<strong>${p.time}:</strong> ${cleanLabel(p.label)}`)
                 .join(' &bull; ')
             : '';
           const l2Summary = dp.lesson_2?.phases
             ? dp.lesson_2.phases
-                .map((p) => `<strong>${p.time}:</strong> ${p.label}`)
+                .map((p) => `<strong>${p.time}:</strong> ${cleanLabel(p.label)}`)
                 .join(' &bull; ')
             : '';
 
           deliveryPlanSOW = `
-            <div class="sow-delivery-box" style="margin-top: 8px; background: #f0f9ff; border: 1px solid #bae6fd; border-left: 3px solid #0284c7; border-radius: 4px; padding: 5px 8px; font-size: 7pt; color: #0c4a6e; line-height: 1.35;">
-              <div style="font-weight: 700; color: #0369a1; margin-bottom: 3px; display: flex; align-items: center; gap: 4px;">
-                <span>⏱️ Delivery Phasing (${dp.format || '2-Lesson Sequence'})</span>
+            <div class="sow-delivery-box" style="margin-top: 6px; background: #faf8f5; border: 1px solid #cbd5e1; border-left: 3px solid #0f2440; border-radius: 2px; padding: 4px 7px; font-size: 6.9pt; color: #1e293b; line-height: 1.32;">
+              <div style="font-weight: 800; color: #0f2440; margin-bottom: 2px; display: flex; align-items: center; gap: 4px;">
+                ${svgIcon('clock', 10)} <span>Delivery Phasing &bull; ${dp.format || '2-Lesson Sequence'}</span>
               </div>
-              ${l1Summary ? `<div style="margin-bottom: 2px;"><strong style="color: #0369a1;">L1 (Reading &amp; Sources):</strong> ${l1Summary}</div>` : ''}
-              ${l2Summary ? `<div><strong style="color: #0369a1;">L2 (Debate &amp; Writing):</strong> ${l2Summary}</div>` : ''}
+              ${l1Summary ? `<div style="margin-bottom: 1.5px;"><strong style="color: #0f2440;">L1 (Reading &amp; Sources):</strong> ${l1Summary}</div>` : ''}
+              ${l2Summary ? `<div><strong style="color: #b45309;">L2 (Debate &amp; Writing):</strong> ${l2Summary}</div>` : ''}
             </div>
           `;
         }
 
-        const tier = extractLessonThreeTier(lesson, uid, unitData, idx);
+        const tier = extractLessonThreeTier(lesson, uid, unitData, idx, isKS4);
         const skill = extractHistoricalSkill(lesson, uid, idx);
 
         html += `
@@ -1122,27 +1216,27 @@ function generateSOWHTML(db, yearGroup, unitIds) {
                             <td>
                                 <div class="lesson-num">Lesson ${idx + 1}</div>
                                 <div class="lesson-title">${lesson.title || 'Untitled Lesson'}</div>
-                                <div class="sow-skill-badge" style="display: inline-block; margin-top: 3px; background: #e0f2fe; color: #0369a1; border: 1px solid #bae6fd; font-family: 'Outfit', sans-serif; font-size: 6.8pt; font-weight: 700; padding: 1.5px 5px; border-radius: 3px; text-transform: uppercase; letter-spacing: 0.3px;">
-                                    🎯 ${skill}
+                                <div class="sow-skill-badge" style="display: inline-block; margin-top: 3px; background: #f8fafc; color: #0f2440; border: 1px solid #cbd5e1; font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 700; padding: 1.5px 5px; border-radius: 2px; text-transform: uppercase; letter-spacing: 0.03em;">
+                                    ${skill}
                                 </div>
                             </td>
                             <td>
                                 ${objsHTML}
-                                ${hinge ? `<span class="hinge-question">Discussion Prompt: ${hinge}</span>` : ''}
+                                ${hinge ? `<span class="hinge-question">Class Discussion: ${hinge}</span>` : ''}
                                 ${deliveryPlanSOW}
                             </td>
                             <td>
                                 <div class="sow-three-tier">
                                     <div class="tier-box tier-evidence">
-                                        <div class="tier-label">📜 Primary Evidence &amp; Source Analysis:</div>
+                                        <div class="tier-label">${svgIcon('book', 10)} Primary Evidence &amp; Source Analysis:</div>
                                         <div class="tier-content">${tier.evidence}</div>
                                     </div>
                                     <div class="tier-box tier-debate">
-                                        <div class="tier-label">⚖️ Disciplinary Debate / Historian Focus:</div>
+                                        <div class="tier-label">${svgIcon('compass', 10)} Disciplinary Debate / Historian Focus:</div>
                                         <div class="tier-content">${tier.debate}</div>
                                     </div>
                                     <div class="tier-box tier-assessment">
-                                        <div class="tier-label">✍️ Core Written Assessment:</div>
+                                        <div class="tier-label">${svgIcon('pen', 10)} Core Written Assessment:</div>
                                         <div class="tier-content">${tier.assessment}</div>
                                     </div>
                                 </div>
@@ -1166,32 +1260,33 @@ function generateSOWHTML(db, yearGroup, unitIds) {
                 `;
       outlineLessons.forEach((l, lIdx) => {
         const skill = extractHistoricalSkill(l, uid, lIdx);
+        const outlineAssess = stripKs3Marks(l.assessment || l.tasks || 'Structured written assessment.', isKS4);
         html += `
                         <tr>
                             <td>
                                 <div class="lesson-num">Lesson ${lIdx + 1}</div>
                                 <div class="lesson-title">${l.title}</div>
-                                <div class="sow-skill-badge" style="display: inline-block; margin-top: 3px; background: #e0f2fe; color: #0369a1; border: 1px solid #bae6fd; font-family: 'Outfit', sans-serif; font-size: 6.8pt; font-weight: 700; padding: 1.5px 5px; border-radius: 3px; text-transform: uppercase; letter-spacing: 0.3px;">
-                                    🎯 ${skill}
+                                <div class="sow-skill-badge" style="display: inline-block; margin-top: 3px; background: #f8fafc; color: #0f2440; border: 1px solid #cbd5e1; font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 700; padding: 1.5px 5px; border-radius: 2px; text-transform: uppercase; letter-spacing: 0.03em;">
+                                    ${skill}
                                 </div>
                             </td>
                             <td>
                                 <ul class="obj-list"><li>${l.obj}</li></ul>
-                                <span class="hinge-question">Discussion Prompt: ${l.hinge}</span>
+                                <span class="hinge-question">Class Discussion: ${l.hinge}</span>
                             </td>
                             <td>
                                 <div class="sow-three-tier">
                                     <div class="tier-box tier-evidence">
-                                        <div class="tier-label">📜 Primary Evidence &amp; Source Analysis:</div>
+                                        <div class="tier-label">${svgIcon('book', 10)} Primary Evidence &amp; Source Analysis:</div>
                                         <div class="tier-content">${l.evidence || 'Contemporary primary excerpts and archival evidence.'}</div>
                                     </div>
                                     <div class="tier-box tier-debate">
-                                        <div class="tier-label">⚖️ Disciplinary Debate / Historian Focus:</div>
+                                        <div class="tier-label">${svgIcon('compass', 10)} Disciplinary Debate / Historian Focus:</div>
                                         <div class="tier-content">${l.debate || 'Historiographical interpretation and historical debate.'}</div>
                                     </div>
                                     <div class="tier-box tier-assessment">
-                                        <div class="tier-label">✍️ Core Written Assessment:</div>
-                                        <div class="tier-content">${l.assessment || l.tasks || 'Structured written assessment.'}</div>
+                                        <div class="tier-label">${svgIcon('pen', 10)} Core Written Assessment:</div>
+                                        <div class="tier-content">${outlineAssess}</div>
                                     </div>
                                 </div>
                             </td>
@@ -1222,7 +1317,7 @@ function generateSOWHTML(db, yearGroup, unitIds) {
     html += `</div>`;
   }
 
-  html += `</body></html>`;
+  html += `${renderSchoolCustomizerScript()}</body></html>`;
   const outPath = path.join(publicDir, 'scheme_of_work.html');
   fs.writeFileSync(outPath, html);
   return outPath;
@@ -1288,71 +1383,95 @@ function generateSOWHTML(db, yearGroup, unitIds) {
     );
   }
 
-  console.log('Launching Puppeteer to create PDFs...');
-  const chromePath = fs.existsSync('C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe')
-    ? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'
-    : undefined;
+  const defaultSchool = getDefaultSchoolName();
+  console.log('Launching Puppeteer with local static HTTP server to compile SOW PDFs...');
+  const staticServer = await startLocalStaticServer(publicDir);
   const browser = await puppeteer.launch({
     headless: 'new',
-    executablePath: chromePath,
-    args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-web-security'],
+    executablePath: getChromeExecutablePath(),
+    args: ['--no-sandbox', '--disable-setuid-sandbox'],
   });
 
-  // 1. Generate Overview PDF (Only if full build or overview requested)
-  if (!targetYearGroup || targetArg === 'all' || targetArg === 'overview') {
-    console.log('Generating HTML templates...');
-    const overviewHtmlPath = generateOverviewHTML(db);
-
-    console.log('Rendering Curriculum Overview PDF...');
-    const page1 = await browser.newPage();
-    await page1.goto(require('url').pathToFileURL(overviewHtmlPath).href, {
-      waitUntil: 'networkidle0',
-    });
-    const overviewPdfPath = path.join(pdfsDir, 'whole_school_curriculum_overview.pdf');
-    await page1.pdf({
-      path: overviewPdfPath,
-      format: 'A4',
-      printBackground: true,
-      displayHeaderFooter: true,
-      headerTemplate: '<div></div>',
-      footerTemplate:
-        '<div style="font-size:8pt; width:100%; text-align:center; font-family: sans-serif; color: #94a3b8;">The History Department - Curriculum Overview | Page <span class="pageNumber"></span> of <span class="totalPages"></span></div>',
-      margin: { top: '8mm', right: '10mm', bottom: '12mm', left: '10mm' },
-    });
-    console.log('✅ Success! Overview PDF saved to: ' + overviewPdfPath);
-    await page1.close();
-  }
-
-  // 2. Generate SOW PDFs per Year Group (or targeted Year Group)
-  for (const [stage, stageMap] of Object.entries(fullCurriculumMap)) {
-    for (const [yearGroup, unitIds] of Object.entries(stageMap)) {
-      if (targetYearGroup && yearGroup !== targetYearGroup) {
-        continue;
+  try {
+    // 1. Generate Overview PDF (Only if full build or overview requested)
+    if (!targetYearGroup || targetArg === 'all' || targetArg === 'overview') {
+      const overviewHtmlPath = generateOverviewHTML(db, defaultSchool);
+      const page1 = await browser.newPage();
+      try {
+        await page1.setViewport({ width: 794, height: 1123, deviceScaleFactor: 2 });
+        await page1.goto(`${staticServer.baseUrl}/curriculum_overview.html`, {
+          waitUntil: 'networkidle0',
+        });
+        await page1.evaluate(async () => {
+          if (document.fonts && document.fonts.ready) await document.fonts.ready;
+        });
+        fs.mkdirSync(SCREENSHOT_DIR, { recursive: true });
+        await page1.screenshot({ path: path.join(SCREENSHOT_DIR, 'overview_p1.png') });
+        const overviewPdfPath = path.join(pdfsDir, 'whole_school_curriculum_overview.pdf');
+        await page1.pdf({
+          path: overviewPdfPath,
+          format: 'A4',
+          printBackground: true,
+          displayHeaderFooter: true,
+          headerTemplate: '<div></div>',
+          footerTemplate:
+            '<div style="font-size:7.2pt; width:100%; padding: 0 10mm; display:flex; justify-content:space-between; font-family: sans-serif; color: #64748b;"><span>The History Revision Hub &bull; Whole-School Curriculum Overview</span><span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>',
+          margin: { top: '10mm', right: '10mm', bottom: '13mm', left: '10mm' },
+        });
+        const parsed = await pdfParse(fs.readFileSync(overviewPdfPath));
+        if (parsed.numpages < 2) throw new Error('Overview PDF rendered < 2 pages!');
+        console.log(`  [OK] whole_school_curriculum_overview.pdf (${parsed.numpages} pages)`);
+      } finally {
+        await page1.close();
       }
-      const safeYearName = yearGroup.toLowerCase().replace(' ', '_');
-      const htmlPath = generateSOWHTML(db, yearGroup, unitIds);
-
-      console.log(`Rendering ${yearGroup} Scheme of Work PDF...`);
-      const page = await browser.newPage();
-      await page.goto(require('url').pathToFileURL(htmlPath).href, { waitUntil: 'networkidle0' });
-
-      // Adjust layout for standard portrait width
-      const pdfPath = path.join(pdfsDir, `${safeYearName}_sow.pdf`);
-      await page.pdf({
-        path: pdfPath,
-        format: 'A4',
-        printBackground: true,
-        displayHeaderFooter: true,
-        headerTemplate: '<div></div>',
-        footerTemplate: `<div style="font-size:8pt; width:100%; text-align:center; font-family: sans-serif; color: #94a3b8;">The History Department - ${yearGroup} Scheme of Work | Page <span class="pageNumber"></span> of <span class="totalPages"></span></div>`,
-        margin: { top: '8mm', right: '10mm', bottom: '12mm', left: '10mm' },
-      });
-      console.log(`✅ Success! ${yearGroup} Scheme of Work PDF saved to: ` + pdfPath);
-      await page.close();
     }
-  }
 
-  await browser.close();
+    // 2. Generate SOW PDFs per Year Group (or targeted Year Group)
+    for (const [stage, stageMap] of Object.entries(fullCurriculumMap)) {
+      for (const [yearGroup, unitIds] of Object.entries(stageMap)) {
+        if (targetYearGroup && yearGroup !== targetYearGroup) {
+          continue;
+        }
+        const safeYearName = yearGroup.toLowerCase().replace(' ', '_');
+        generateSOWHTML(db, yearGroup, unitIds, defaultSchool);
+
+        const page = await browser.newPage();
+        try {
+          await page.setViewport({ width: 794, height: 1123, deviceScaleFactor: 2 });
+          await page.goto(`${staticServer.baseUrl}/scheme_of_work.html`, { waitUntil: 'networkidle0' });
+          await page.evaluate(async () => {
+            if (document.fonts && document.fonts.ready) await document.fonts.ready;
+          });
+
+          if (safeYearName === 'year_7' || safeYearName === 'year_9') {
+            fs.mkdirSync(SCREENSHOT_DIR, { recursive: true });
+            await page.screenshot({ path: path.join(SCREENSHOT_DIR, `${safeYearName}_p1.png`) });
+            await page.evaluate(() => window.scrollTo(0, 1123));
+            await page.screenshot({ path: path.join(SCREENSHOT_DIR, `${safeYearName}_p2.png`) });
+          }
+
+          const pdfPath = path.join(pdfsDir, `${safeYearName}_sow.pdf`);
+          await page.pdf({
+            path: pdfPath,
+            format: 'A4',
+            printBackground: true,
+            displayHeaderFooter: true,
+            headerTemplate: '<div></div>',
+            footerTemplate: `<div style="font-size:7.2pt; width:100%; padding: 0 10mm; display:flex; justify-content:space-between; font-family: sans-serif; color: #64748b;"><span>The History Revision Hub &bull; ${yearGroup} Scheme of Work</span><span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>`,
+            margin: { top: '10mm', right: '10mm', bottom: '13mm', left: '10mm' },
+          });
+          const parsed = await pdfParse(fs.readFileSync(pdfPath));
+          if (parsed.numpages < 3) throw new Error(`${safeYearName}_sow.pdf rendered < 3 pages!`);
+          console.log(`  [OK] ${safeYearName}_sow.pdf (${parsed.numpages} pages)`);
+        } finally {
+          await page.close();
+        }
+      }
+    }
+  } finally {
+    await browser.close();
+    await staticServer.close();
+  }
 
   // Synchronize updated SOW PDFs to Google Drive Department File if available
   try {

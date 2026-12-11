@@ -93,6 +93,24 @@ export const POST_WAR_BRITAIN_STANDOFFS = {
       starter: "&ldquo;Unilateral disarmament is reckless surrender; possessing our own nuclear deterrent is the only guarantee that Soviet totalitarianism will never dare attack Western democracy because...&rdquo;",
       keyTerms: ["Independent Nuclear Deterrent", "Polaris Submarines", "Mutually Assured Destruction (MAD)", "Preventing Soviet Invasion"]
     }
+  },
+  lesson_6: {
+    title: "Grassroots Direct Action vs. Gradual Parliamentary Reform (1967–1995)",
+    subtitle: "How Britain Won Equal Pay, LGBTQ+ Visibility, Union Solidarity & Disability Access",
+    roleA: {
+      name: "Grassroots Campaigners (Dagenham, Grunwick, LGSM & DAN)",
+      title: "Direct Action Forces Lawmakers to Listen",
+      objective: "Prove that strikes, Pride marches, cross-community alliances, and wheelchair bus blockades created crises Parliament could no longer ignore, driving the 1970 Equal Pay Act and 1995 Disability Act.",
+      starter: "&ldquo;Politicians ignored decades of polite requests; rights only changed when ordinary people walked off factory lines or blocked buses because...&rdquo;",
+      keyTerms: ["Ford Dagenham (1968)", "Jayaben Desai", "LGSM Solidarity (1984)", "DAN ‘Rights Not Charity’"]
+    },
+    roleB: {
+      name: "Parliamentary Reformers & State Institutions",
+      title: "Lawmaking Requires Westminster Allies & Public Consent",
+      objective: "Demonstrate that without Cabinet allies like Barbara Castle steering legislation through Parliament—and notice how state resistance broke miners in 1985 and passed Section 28 in 1988—law could not change from below alone.",
+      starter: "&ldquo;Street protest could raise awareness, yet real legal equality depended on elected Ministers drafting enforceable statutes like...&rdquo;",
+      keyTerms: ["Barbara Castle MP", "Equal Pay Act 1970", "Sexual Offences Act 1967", "Disability Discrimination Act 1995"]
+    }
   }
 };
 
