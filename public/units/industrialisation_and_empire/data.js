@@ -245,7 +245,7 @@ export default {
           "question": "Why did wood shortages and brittle pig iron hold back British industry?",
           "questionHeading": "Why did wood shortages and brittle pig iron hold back British industry?",
           "focusClue": "Why did wood shortages and brittle pig iron hold back British industry?",
-          "prose_hash": "524ceb6e9c"
+          "prose_hash": "1258db907c"
         },
         {
           "step": 2,
@@ -278,7 +278,7 @@ export default {
           "question": "How did James Watt’s rotary steam engine free factories from rivers?",
           "questionHeading": "How did James Watt’s rotary steam engine free factories from rivers?",
           "focusClue": "How did James Watt’s rotary steam engine free factories from rivers?",
-          "prose_hash": "363eea2cb1"
+          "prose_hash": "bb280a3d2b"
         },
         {
           "step": 3,
@@ -311,7 +311,7 @@ export default {
           "question": "How did Henry Cort’s puddling furnace at Funtley purify British iron?",
           "questionHeading": "How did Henry Cort’s puddling furnace at Funtley purify British iron?",
           "focusClue": "How did Henry Cort’s puddling furnace at Funtley purify British iron?",
-          "prose_hash": "0bf9016122"
+          "prose_hash": "b098e034f9"
         },
         {
           "step": 4,
@@ -344,7 +344,7 @@ export default {
           "question": "Why were Cort’s 1783 grooved rollers fifteen times faster than hammers?",
           "questionHeading": "Why were Cort’s 1783 grooved rollers fifteen times faster than hammers?",
           "focusClue": "Why were Cort’s 1783 grooved rollers fifteen times faster than hammers?",
-          "prose_hash": "b1539a76ee"
+          "prose_hash": "9c6a90de83"
         },
         {
           "step": 5,
@@ -377,7 +377,7 @@ export default {
           "question": "What did the 1787 Portsmouth Dockyard trials prove about Cort’s iron?",
           "questionHeading": "What did the 1787 Portsmouth Dockyard trials prove about Cort’s iron?",
           "focusClue": "What did the 1787 Portsmouth Dockyard trials prove about Cort’s iron?",
-          "prose_hash": "421abf2777"
+          "prose_hash": "050a3926c7"
         }
       ],
       "causal_domino_spine": {
@@ -392,12 +392,12 @@ export default {
             "tag": "🪵 RESOURCE CRISIS",
             "para_ref": "[1.1]",
             "question": "Why did wood shortages and brittle pig iron hold back British industry?",
-            "trigger": "Oak forest loss forced reliance on coal fires, which left pig iron brittle and dependent on Swedish imports.",
-            "desc": "Oak forest loss forced reliance on coal fires, which left pig iron brittle and dependent on Swedish imports.",
+            "trigger": "Deforestation exhausted England’s oak forests, forcing ironmasters to use sulphur-rich pit coal that produced brittle, useless pig iron.",
+            "desc": "[1.1] Deforestation exhausted England’s oak forests, forcing ironmasters to use sulphur-rich pit coal that produced brittle, useless pig iron.",
             "connective": "Forced Britain to import 50,000 tons of Swedish Orgrounds iron annually, leaving the Royal Navy dangerously dependent on foreign Baltic shipping.",
             "because": "Centuries of timber felling for shipbuilding and glassworks stripped woodlands, while British coal contained chemical impurities that poisoned molten iron.",
             "therefore": "British blast furnaces could only produce brittle pig iron that shattered under hammer blows, holding imperial defence hostage to foreign trade.",
-            "prose_hash": "524ceb6e9c"
+            "prose_hash": "1258db907c"
           },
           {
             "step": 2,
@@ -407,12 +407,12 @@ export default {
             "tag": "⚙️ ROTARY POWER",
             "para_ref": "[1.2]",
             "question": "How did James Watt’s rotary steam engine free factories from rivers?",
-            "trigger": "James Watt’s separate vessel and rotary steam motion freed factories from rivers to run wherever coal arrived.",
-            "desc": "James Watt’s separate vessel and rotary steam motion freed factories from rivers to run wherever coal arrived.",
+            "trigger": "James Watt patented the separate condenser and adapted his engine for rotary motion, transforming coal combustion into continuous mechanical power.",
+            "desc": "[1.2] James Watt patented the separate condenser and adapted his engine for rotary motion, transforming coal combustion into continuous mechanical power.",
             "connective": "Liberated heavy manufacturing from remote rushing river valleys, enabling massive textile mills and ironworks to operate anywhere coal could be carted.",
             "because": "Traditional waterwheels froze during winter frosts and stopped in summer droughts, restricting production to rural river valleys.",
             "therefore": "Factories relocated into rapidly growing industrial cities, creating an insatiable national demand for tough machinery iron.",
-            "prose_hash": "363eea2cb1"
+            "prose_hash": "bb280a3d2b"
           },
           {
             "step": 3,
@@ -422,12 +422,12 @@ export default {
             "tag": "🔥 PUDDLING BREAKTHROUGH",
             "para_ref": "[1.3]",
             "question": "How did Henry Cort’s puddling furnace at Funtley purify British iron?",
-            "trigger": "Henry Cort’s brick-arched puddling furnace at Funtley burned away carbon and sulphur using coal heat.",
-            "desc": "Henry Cort’s brick-arched puddling furnace at Funtley burned away carbon and sulphur using coal heat.",
+            "trigger": "Cort perfected the reverberatory puddling furnace at Funtley, using an arched masonry roof to bounce pure radiant heat onto the molten metal without fuel contact.",
+            "desc": "[1.3] Cort perfected the reverberatory puddling furnace at Funtley, using an arched masonry roof to bounce pure radiant heat onto the molten metal without fuel contact.",
             "connective": "Burned away sulphur and excess carbon as puddlers stirred the bubbling metal, converting crude British pig iron into high-grade naval wrought iron.",
             "because": "Keeping burning coal physically separated from the iron bath prevented poisonous sulphur smoke from contaminating the refining metal.",
             "therefore": "Britain finally unlocked the chemical secret to producing tough, malleable wrought iron using cheap, abundant domestic pit coal.",
-            "prose_hash": "0bf9016122"
+            "prose_hash": "b098e034f9"
           },
           {
             "step": 4,
@@ -437,12 +437,12 @@ export default {
             "tag": "⚙️ GROOVED ROLLERS",
             "para_ref": "[1.4]",
             "question": "Why were Cort’s 1783 grooved rollers fifteen times faster than hammers?",
-            "trigger": "Cort’s 1783 grooved rollers squeezed out glassy slag and shaped bars fifteen-fold faster than trip-hammers.",
-            "desc": "Cort’s 1783 grooved rollers squeezed out glassy slag and shaped bars fifteen-fold faster than trip-hammers.",
+            "trigger": "Cort replaced exhausting manual forge hammering with water-powered grooved iron rollers that squeezed out glassy slag and shaped bars in seconds.",
+            "desc": "[1.4] Cort replaced exhausting manual forge hammering with water-powered grooved iron rollers that squeezed out glassy slag and shaped bars in seconds.",
             "connective": "Accelerated bar production fifteen-fold while leaving tons of dark puddling slag along the Meon, forming Hampshire’s only iron slag wall.",
             "because": "Traditional blacksmiths took hours of manual hammering to draw out a single bar, creating an immense industrial production bottleneck.",
             "therefore": "Funtley Ironworks could mass-produce uniform naval hull bolts and railway rails at unprecedented speed and commercial scale.",
-            "prose_hash": "b1539a76ee"
+            "prose_hash": "9c6a90de83"
           },
           {
             "step": 5,
@@ -452,12 +452,12 @@ export default {
             "tag": "⚓ NAVAL TRIALS",
             "para_ref": "[1.5]",
             "question": "What did the 1787 Portsmouth Dockyard trials prove about Cort’s iron?",
-            "trigger": "Portsmouth Dockyard 1787 trials proved Cort’s iron tougher than Swedish bars for warship anchors and hulls.",
-            "desc": "Portsmouth Dockyard 1787 trials proved Cort’s iron tougher than Swedish bars for warship anchors and hulls.",
+            "trigger": "Admiralty hammer trials at Portsmouth Dockyard proved Funtley iron surpassed Swedish Orgrounds in tensile strength and shatter-resistance.",
+            "desc": "[1.5] Admiralty hammer trials at Portsmouth Dockyard proved Funtley iron surpassed Swedish Orgrounds in tensile strength and shatter-resistance.",
             "connective": "Secured total British naval self-sufficiency, armoring the Royal Navy with Hampshire-refined iron on the eve of the French Revolutionary Wars.",
             "because": "Naval smiths twisted Funtley bars into corkscrews and forged heavy anchors that endured brutal sledgehammer stress tests without cracking.",
             "therefore": "British iron production surged 400%, powering the Industrial Revolution and forging the anchors of Nelson’s fleet at Trafalgar.",
-            "prose_hash": "421abf2777"
+            "prose_hash": "050a3926c7"
           }
         ]
       },
@@ -540,7 +540,7 @@ export default {
           "act": 1,
           "title": "The Charcoal Bottleneck & Pig Iron Crisis (1750–1770)",
           "theme_heading": "The Charcoal Bottleneck & Pig Iron Crisis (1750–1770)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across English valleys in 1750, black stumps showed where oak woods had stood. Ironworks burned vast heaps of timber charcoal (roasted oak wood) to melt ore. That hunger cleared English oak forests just as the Royal Navy needed wood most.</p><p class=\"prose-p\">Burning cheap pit coal looked easy, yet coal fires made brittle impure pig iron. Carbon and sulphur from coal smoke spoiled the bars so they snapped under a hammer. Britain therefore paid dearly for 50,000 tons of Swedish imports each year for warship anchors and cannons.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across English river valleys in 1750, blackened tree stumps marked where ancient oak woods had once stood. Ironmakers burned huge heaps of timber charcoal—roasted oak wood—to melt iron ore in hot furnaces. That hunger caused severe deforestation of English oak woodlands just when Royal Navy shipbuilders needed timber most.</p>\n<p class=\"prose-p\">Burning cheap pit coal seemed an obvious fix, yet coal-fired furnaces poured out brittle impure pig iron. Poisoned by carbon and sulphur from coal smoke, those crude bars shattered under a blacksmith’s hammer. Britain therefore relied on 50,000 tons of costly Swedish imports each year for warship anchors and cannons.</p>",
           "source": {
             "letter": "A",
             "title": "Source A (Visual Record): Philipp Jakob de Loutherbourg, Coalbrookdale by Night (1801)",
@@ -582,7 +582,7 @@ export default {
             }
           ],
           "heading": "The Charcoal Bottleneck & Pig Iron Crisis (1750–1770)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across English valleys in 1750, black stumps showed where oak woods had stood. Ironworks burned vast heaps of timber charcoal (roasted oak wood) to melt ore. That hunger cleared English oak forests just as the Royal Navy needed wood most.</p><p class=\"prose-p\">Burning cheap pit coal looked easy, yet coal fires made brittle impure pig iron. Carbon and sulphur from coal smoke spoiled the bars so they snapped under a hammer. Britain therefore paid dearly for 50,000 tons of Swedish imports each year for warship anchors and cannons.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across English river valleys in 1750, blackened tree stumps marked where ancient oak woods had once stood. Ironmakers burned huge heaps of timber charcoal—roasted oak wood—to melt iron ore in hot furnaces. That hunger caused severe deforestation of English oak woodlands just when Royal Navy shipbuilders needed timber most.</p>\n<p class=\"prose-p\">Burning cheap pit coal seemed an obvious fix, yet coal-fired furnaces poured out brittle impure pig iron. Poisoned by carbon and sulphur from coal smoke, those crude bars shattered under a blacksmith’s hammer. Britain therefore relied on 50,000 tons of costly Swedish imports each year for warship anchors and cannons.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across English river valleys in 1750, blackened tree stumps marked where ancient oak woods had once stood. Ironmakers burned huge heaps of timber charcoal—roasted oak wood—to melt iron ore in hot furnaces. That hunger caused severe deforestation of English oak woodlands just when Royal Navy shipbuilders needed timber most.</p>\n<p class=\"prose-p\">Burning cheap pit coal seemed an obvious fix, yet coal-fired furnaces poured out brittle impure pig iron. Poisoned by carbon and sulphur from coal smoke, those crude bars shattered under a blacksmith’s hammer. Britain therefore relied on 50,000 tons of costly Swedish imports each year for warship anchors and cannons.</p>",
           "image": "/images/industrialisation_and_empire/maps/ind_map_l1_britain_coalfields_steam_iron_1750_1830.svg",
           "image_alt": "KS3 Year 8 historical GIS map of Britain’s Industrial Revolution (1750–1830) showing British coalfields, Coalbrookdale coke iron, Birmingham steam engines, Manchester cotton mills, and a zoomed Hampshire inset of Funtley Ironworks and Portsmouth Royal Dockyard",
@@ -752,7 +752,7 @@ export default {
           "act": 2,
           "title": "James Watt & The Rotary Steam Revolution (1769–1781)",
           "theme_heading": "James Watt & The Rotary Steam Revolution (1769–1781)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> At Glasgow University, Scots toolmaker **James Watt** fixed a model mine pump built by **Thomas Newcomen**. Watt saw why Newcomen's pump burned heaps of coal: its chest cooled down after each stroke. In 1769, Watt built a side vessel that kept the main tube hot and halved coal costs.</p><p class=\"prose-p\">Watt soon teamed up with Birmingham owner Matthew Boulton at Soho Works. By 1781, Watt tuned his engine for smooth rotary shaft motion turning factory wheels round and round. Cloth mills and iron forges broke free of rivers to run wherever coal carts came.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> At Glasgow University, Scottish instrument-maker James Watt repaired a model of an early mine pump built by English ironmonger Thomas Newcomen. Watt spotted why Newcomen’s pump burned boatloads of coal: its cylinder was cooled after every stroke. In 1769, Watt patented a separate condenser that kept the cylinder hot and slashed fuel bills.</p>\n<p class=\"prose-p\">Watt then partnered with wealthy Birmingham manufacturer Matthew Boulton at the Soho Manufactory. By 1781, Watt adapted his steam engine to turn smooth rotary shaft motion, spinning factory wheels in steady circles. Textile mills and ironworks won complete liberation from river valleys, running anywhere coal could be carted.</p>",
           "source": {
             "letter": "B",
             "id": "iae_l1_src_b",
@@ -797,14 +797,14 @@ export default {
             }
           ],
           "heading": "James Watt & The Rotary Steam Revolution (1769–1781)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> At Glasgow University, Scots toolmaker **James Watt** fixed a model mine pump built by **Thomas Newcomen**. Watt saw why Newcomen's pump burned heaps of coal: its chest cooled down after each stroke. In 1769, Watt built a side vessel that kept the main tube hot and halved coal costs.</p><p class=\"prose-p\">Watt soon teamed up with Birmingham owner Matthew Boulton at Soho Works. By 1781, Watt tuned his engine for smooth rotary shaft motion turning factory wheels round and round. Cloth mills and iron forges broke free of rivers to run wherever coal carts came.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> At Glasgow University, Scottish instrument-maker James Watt repaired a model of an early mine pump built by English ironmonger Thomas Newcomen. Watt spotted why Newcomen’s pump burned boatloads of coal: its cylinder was cooled after every stroke. In 1769, Watt patented a separate condenser that kept the cylinder hot and slashed fuel bills.</p>\n<p class=\"prose-p\">Watt then partnered with wealthy Birmingham manufacturer Matthew Boulton at the Soho Manufactory. By 1781, Watt adapted his steam engine to turn smooth rotary shaft motion, spinning factory wheels in steady circles. Textile mills and ironworks won complete liberation from river valleys, running anywhere coal could be carted.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> At Glasgow University, Scottish instrument-maker James Watt repaired a model of an early mine pump built by English ironmonger Thomas Newcomen. Watt spotted why Newcomen’s pump burned boatloads of coal: its cylinder was cooled after every stroke. In 1769, Watt patented a separate condenser that kept the cylinder hot and slashed fuel bills.</p>\n<p class=\"prose-p\">Watt then partnered with wealthy Birmingham manufacturer Matthew Boulton at the Soho Manufactory. By 1781, Watt adapted his steam engine to turn smooth rotary shaft motion, spinning factory wheels in steady circles. Textile mills and ironworks won complete liberation from river valleys, running anywhere coal could be carted.</p>"
         },
         {
           "act": 3,
           "title": "Henry Cort’s Puddling Breakthrough at Funtley (1775–1784)",
           "theme_heading": "Henry Cort’s Puddling Breakthrough at Funtley (1775–1784)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> In 1775, former Navy pay clerk **Henry Cort** leased a quiet water forge at Funtley in south Hampshire. Wanting clean metal made with coal, Cort built a reverberatory furnace chamber. Its brick roof bounced fierce coal heat down onto melted pig iron without dirty smoke touching the bath.</p><p class=\"prose-p\">Standing by the red door, skilled puddlers stirred the glowing pool with long iron rods. Fresh air swirled in to burn off carbon and sulphur. Out came tough, bendable **wrought iron** refined wholly with cheap British coal.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> In 1775, former Royal Navy pay agent Henry Cort of Fareham leased a quiet watermill forge at Funtley in southern Hampshire. Determined to purify coal-smelted metal, Cort built a reverberatory furnace chamber. Its arched brick roof bounced fierce coal heat onto molten pig iron without dirty coal smoke touching the metal.</p>\n<p class=\"prose-p\">Standing beside the glowing furnace door, skilled ironworkers called puddlers stirred the bubbling bath with long iron bars. Fresh air swirled through the liquid metal and burned away excess carbon and sulphur. Out came tough, malleable wrought iron refined entirely with cheap British coal.</p>",
           "source": {
             "letter": "C",
             "title": "Source C (Technical Cross-Section): Reverberatory Puddling Furnace (after Cort’s Feb 1784 Funtley Design)",
@@ -846,7 +846,7 @@ export default {
             }
           ],
           "heading": "Henry Cort’s Puddling Breakthrough at Funtley (1775–1784)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> In 1775, former Navy pay clerk **Henry Cort** leased a quiet water forge at Funtley in south Hampshire. Wanting clean metal made with coal, Cort built a reverberatory furnace chamber. Its brick roof bounced fierce coal heat down onto melted pig iron without dirty smoke touching the bath.</p><p class=\"prose-p\">Standing by the red door, skilled puddlers stirred the glowing pool with long iron rods. Fresh air swirled in to burn off carbon and sulphur. Out came tough, bendable **wrought iron** refined wholly with cheap British coal.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> In 1775, former Royal Navy pay agent Henry Cort of Fareham leased a quiet watermill forge at Funtley in southern Hampshire. Determined to purify coal-smelted metal, Cort built a reverberatory furnace chamber. Its arched brick roof bounced fierce coal heat onto molten pig iron without dirty coal smoke touching the metal.</p>\n<p class=\"prose-p\">Standing beside the glowing furnace door, skilled ironworkers called puddlers stirred the bubbling bath with long iron bars. Fresh air swirled through the liquid metal and burned away excess carbon and sulphur. Out came tough, malleable wrought iron refined entirely with cheap British coal.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> In 1775, former Royal Navy pay agent Henry Cort of Fareham leased a quiet watermill forge at Funtley in southern Hampshire. Determined to purify coal-smelted metal, Cort built a reverberatory furnace chamber. Its arched brick roof bounced fierce coal heat onto molten pig iron without dirty coal smoke touching the metal.</p>\n<p class=\"prose-p\">Standing beside the glowing furnace door, skilled ironworkers called puddlers stirred the bubbling bath with long iron bars. Fresh air swirled through the liquid metal and burned away excess carbon and sulphur. Out came tough, malleable wrought iron refined entirely with cheap British coal.</p>",
           "concept_widget": {
             "layout": "domino",
@@ -879,14 +879,14 @@ export default {
               }
             ],
             "discussion_prompt": "Why was curing brittleness in coal-smelted iron more decisive than digging more ore?",
-            "prose_hash": "fb9fbafc0912"
+            "prose_hash": "721de0beaf40"
           }
         },
         {
           "act": 4,
           "title": "Grooved Rollers & The Hampshire Archaeology (1783–1784)",
           "theme_heading": "Grooved Rollers & The Hampshire Archaeology (1783–1784)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Shaping clean iron stayed slow while heavy water trip-hammers spent hours beating out one bar. In 1783, Cort set up grooved iron rollers beside the River Meon, a tool soon copied across Britain. Like a huge clothes mangle, his grooved rolls gripped red-hot metal and shaped even bars fifteen-fold faster than hammers.</p><p class=\"prose-p\">Tight pressure squeezed out slag impurities, dark glassy waste stacked into Funtley's old wall. Every bar left the rolls in exact Navy gauge. Carts hauled those Hampshire bars south to shipwrights at Portsmouth Dockyard.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Shaping clean iron remained slow because heavy water-powered trip-hammers took hours of loud pounding to beat out one bar. In 1783, Cort patented water-driven grooved cylinders beside the River Meon—later adopted by steam-powered ironworks across Britain. Like a giant mangle, his grooved rollers gripped white-hot metal and shaped uniform bars fifteen-fold faster than forge hammering.</p>\n<p class=\"prose-p\">Crushing roller pressure squeezed out slag impurities—glassy waste rock later stacked into Funtley’s dark roadside wall. Every rolled iron bar emerged at an exact naval thickness and strength. Wagons carried those Hampshire bars a few miles south to the shipwrights of Portsmouth Dockyard.</p>",
           "image": "/images/ks3_ind/ind_l1_b3_iron_grooved_rolling_mill_pass.jpg",
           "image_alt": "Hand-coloured Regency technical engraving by J. Pass titled ROLLING MILL: Machines for rolling bars and plates of Iron (1826) showing six elevations of heavy geared flat and grooved iron rolling cylinders",
           "caption": "J. Pass, Rolling Mill — Machines for Rolling Bars and Plates of Iron (Encyclopaedia Londinensis, 1826, Wellcome Collection V0024519): Geared collared and grooved iron cylinders (Figs. 5–6) of the type patented by Henry Cort at Funtley in 1783–1784 to squeeze out glassy slag and shape wrought-iron bars fifteen times faster than forge hammers.",
@@ -939,14 +939,14 @@ export default {
             }
           ],
           "heading": "Grooved Rollers & The Hampshire Archaeology (1783–1784)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Shaping clean iron stayed slow while heavy water trip-hammers spent hours beating out one bar. In 1783, Cort set up grooved iron rollers beside the River Meon, a tool soon copied across Britain. Like a huge clothes mangle, his grooved rolls gripped red-hot metal and shaped even bars fifteen-fold faster than hammers.</p><p class=\"prose-p\">Tight pressure squeezed out slag impurities, dark glassy waste stacked into Funtley's old wall. Every bar left the rolls in exact Navy gauge. Carts hauled those Hampshire bars south to shipwrights at Portsmouth Dockyard.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Shaping clean iron remained slow because heavy water-powered trip-hammers took hours of loud pounding to beat out one bar. In 1783, Cort patented water-driven grooved cylinders beside the River Meon—later adopted by steam-powered ironworks across Britain. Like a giant mangle, his grooved rollers gripped white-hot metal and shaped uniform bars fifteen-fold faster than forge hammering.</p>\n<p class=\"prose-p\">Crushing roller pressure squeezed out slag impurities—glassy waste rock later stacked into Funtley’s dark roadside wall. Every rolled iron bar emerged at an exact naval thickness and strength. Wagons carried those Hampshire bars a few miles south to the shipwrights of Portsmouth Dockyard.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Shaping clean iron remained slow because heavy water-powered trip-hammers took hours of loud pounding to beat out one bar. In 1783, Cort patented water-driven grooved cylinders beside the River Meon—later adopted by steam-powered ironworks across Britain. Like a giant mangle, his grooved rollers gripped white-hot metal and shaped uniform bars fifteen-fold faster than forge hammering.</p>\n<p class=\"prose-p\">Crushing roller pressure squeezed out slag impurities—glassy waste rock later stacked into Funtley’s dark roadside wall. Every rolled iron bar emerged at an exact naval thickness and strength. Wagons carried those Hampshire bars a few miles south to the shipwrights of Portsmouth Dockyard.</p>"
         },
         {
           "act": 5,
           "title": "The Portsmouth Dockyard Trials & Naval Supremacy (1787–1800)",
           "theme_heading": "The Portsmouth Dockyard Trials & Naval Supremacy (1787–1800)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Navy lords trusted no new iron till they tried to break it themselves. In 1787, officers hauled Cort's Funtley bars into the great smith shops at Portsmouth Dockyard. There, tough dock smiths bent and pounded cold Hampshire bars with heavy sledges.</p><p class=\"prose-p\">To wide shock, Cort's wrought iron proved tougher and more bendable than costly Swedish imports. Yard smiths forged strong anchors and hull fittings built for fierce Atlantic gales. Lawsuits later left Cort broke, yet his Funtley mills gave Britain's fleets iron independence at sea.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Admiralty officials running the Royal Navy trusted no new metal until they tried to break it themselves. In 1787, officers hauled Cort’s Funtley bars into the great smithies at Portsmouth Dockyard. There, master naval blacksmiths twisted, bent, and hammered the cold Hampshire bars under heavy sledgehammers.</p>\n<p class=\"prose-p\">To the surprise of doubters, Cort’s wrought iron proved tougher and more resilient than expensive Swedish imports. Dockyard smiths forged shatter-resistant anchors and hull fittings built to withstand fierce Atlantic gales. Partner debt lawsuits soon ruined Cort into poverty, yet his Funtley furnaces armed Britain’s fleets for a century of naval independence.</p>",
           "source": {
             "letter": "E",
             "title": "Source E (Miner’s Poetry): Thomas Wilson, The Pitman’s Pay (1826 / 1843)",
@@ -996,7 +996,7 @@ export default {
             }
           ],
           "heading": "The Portsmouth Dockyard Trials & Naval Supremacy (1787–1800)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Navy lords trusted no new iron till they tried to break it themselves. In 1787, officers hauled Cort's Funtley bars into the great smith shops at Portsmouth Dockyard. There, tough dock smiths bent and pounded cold Hampshire bars with heavy sledges.</p><p class=\"prose-p\">To wide shock, Cort's wrought iron proved tougher and more bendable than costly Swedish imports. Yard smiths forged strong anchors and hull fittings built for fierce Atlantic gales. Lawsuits later left Cort broke, yet his Funtley mills gave Britain's fleets iron independence at sea.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Admiralty officials running the Royal Navy trusted no new metal until they tried to break it themselves. In 1787, officers hauled Cort’s Funtley bars into the great smithies at Portsmouth Dockyard. There, master naval blacksmiths twisted, bent, and hammered the cold Hampshire bars under heavy sledgehammers.</p>\n<p class=\"prose-p\">To the surprise of doubters, Cort’s wrought iron proved tougher and more resilient than expensive Swedish imports. Dockyard smiths forged shatter-resistant anchors and hull fittings built to withstand fierce Atlantic gales. Partner debt lawsuits soon ruined Cort into poverty, yet his Funtley furnaces armed Britain’s fleets for a century of naval independence.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Admiralty officials running the Royal Navy trusted no new metal until they tried to break it themselves. In 1787, officers hauled Cort’s Funtley bars into the great smithies at Portsmouth Dockyard. There, master naval blacksmiths twisted, bent, and hammered the cold Hampshire bars under heavy sledgehammers.</p>\n<p class=\"prose-p\">To the surprise of doubters, Cort’s wrought iron proved tougher and more resilient than expensive Swedish imports. Dockyard smiths forged shatter-resistant anchors and hull fittings built to withstand fierce Atlantic gales. Partner debt lawsuits soon ruined Cort into poverty, yet his Funtley furnaces armed Britain’s fleets for a century of naval independence.</p>",
           "image": "/images/ks3_ind/ind_l1_b4_hms_victory_portsmouth_carmichael.jpg",
           "image_alt": "John Wilson Carmichael oil painting showing the three-deck wooden warship HMS Victory and Royal Navy ships of the line anchored off Portsmouth and the Solent surrounded by naval longboats",
@@ -1251,13 +1251,13 @@ export default {
           "question": "How did puddling solve the contamination problem that made early coal-smelted iron brittle?",
           "q": "How did puddling solve the contamination problem that made early coal-smelted iron brittle?",
           "options": [
-            "Brick roof bounced coal heat onto melted metal without smoke touching",
+            "Arched brick bounced coal heat onto molten metal without dirty smoke touching",
             "Water-powered hammers crushed raw oak charcoal inside cold blast furnaces",
             "Swedish merchants mixed pure iron ore with river sand before smelting",
             "Steam condensers pumped cold river water straight into glowing iron bars"
           ],
-          "answer": "Brick roof bounced coal heat onto melted metal without smoke touching",
-          "a": "Brick roof bounced coal heat onto melted metal without smoke touching",
+          "answer": "Arched brick bounced coal heat onto molten metal without dirty smoke touching",
+          "a": "Arched brick bounced coal heat onto molten metal without dirty smoke touching",
           "explanation": "By separating burning coal from the molten bath and stirring in fresh air, Cort refined tough wrought iron using cheap British coal."
         },
         {
@@ -1326,13 +1326,13 @@ export default {
           "question": "How did mechanical innovation between 1781 and 1783 speed up both ironworks and factories?",
           "q": "How did mechanical innovation between 1781 and 1783 speed up both ironworks and factories?",
           "options": [
-            "Smooth steam freed mills from rivers while grooved rolls shaped iron faster",
+            "Smooth steam power freed mills from rivers while grooved cylinders shaped iron faster",
             "Atmospheric mine pumps replaced every coastal dockyard forge along southern rivers",
             "Oak timber wheels doubled the height of watermills across rural Scottish valleys",
             "Heavy hand-pounding trip-hammers ran on Swedish charcoal inside Birmingham workshops"
           ],
-          "answer": "Smooth steam freed mills from rivers while grooved rolls shaped iron faster",
-          "a": "Smooth steam freed mills from rivers while grooved rolls shaped iron faster",
+          "answer": "Smooth steam power freed mills from rivers while grooved cylinders shaped iron faster",
+          "a": "Smooth steam power freed mills from rivers while grooved cylinders shaped iron faster",
           "explanation": "Watt's rotary steam engines let works operate away from fast rivers, while Cort's grooved rollers shaped uniform iron bars fifteen times quicker than hammers."
         },
         {
@@ -1359,13 +1359,13 @@ export default {
           "question": "Why were the 1787 Royal Navy dockyard trials a turning point for Britain's war fleets?",
           "q": "Why were the 1787 Royal Navy dockyard trials a turning point for Britain's war fleets?",
           "options": [
-            "Home-made iron proved tougher than costly imports, giving fleets independence",
+            "Home-made iron proved tougher than costly imports, giving Britain naval independence",
             "Admiralty officers ordered shipwrights to build new hulls purely from oak timber",
             "Lawsuits forced dockyard smiths to buy cheaper iron from Swedish mines",
             "Shatter-resistant bolts replaced heavy sailing masts on all Atlantic warships"
           ],
-          "answer": "Home-made iron proved tougher than costly imports, giving fleets independence",
-          "a": "Home-made iron proved tougher than costly imports, giving fleets independence",
+          "answer": "Home-made iron proved tougher than costly imports, giving Britain naval independence",
+          "a": "Home-made iron proved tougher than costly imports, giving Britain naval independence",
           "explanation": "When Admiralty tests showed Cort's coal-refined iron outperformed Swedish metal, the Royal Navy could arm its ships without foreign supplies."
         },
         {
@@ -1376,10 +1376,10 @@ export default {
             "Far more brittle than costly Swedish charcoal imports",
             "Roughly half as strong as traditional charcoal-smelted iron",
             "Suitable only for lightweight decorative park railings",
-            "Tougher and more bendable than costly Swedish imports"
+            "Tougher and more resilient than expensive Swedish imports"
           ],
-          "answer": "Tougher and more bendable than costly Swedish imports",
-          "a": "Tougher and more bendable than costly Swedish imports",
+          "answer": "Tougher and more resilient than expensive Swedish imports",
+          "a": "Tougher and more resilient than expensive Swedish imports",
           "explanation": "Portsmouth forge trials proved Funtley wrought iron was tougher and more resilient than costly Swedish bar iron."
         },
         {
@@ -1389,11 +1389,11 @@ export default {
           "options": [
             "Canvas sails and rigging",
             "Wooden ship pulley blocks",
-            "Strong anchors and hull fittings",
+            "Anchors and hull fittings",
             "Glass cabin skylight domes"
           ],
-          "answer": "Strong anchors and hull fittings",
-          "a": "Strong anchors and hull fittings",
+          "answer": "Anchors and hull fittings",
+          "a": "Anchors and hull fittings",
           "explanation": "Blacksmiths forged massive shatter-resistant anchors and hull fittings, giving Britain naval iron independence."
         }
       ],
@@ -1825,8 +1825,7 @@ export default {
             "hint": "1787 Admiralty hammer tests proved toughness [1.5]"
           }
         ]
-      },
-      "narrative_audio_pending": true
+      }
     },
     {
       "id": "lesson_2",
@@ -1963,7 +1962,7 @@ export default {
           "question": "How did steam factories change daily work for rural weaving families?",
           "questionHeading": "How did steam factories change daily work for rural weaving families?",
           "focusClue": "How did steam factories change daily work for rural weaving families?",
-          "prose_hash": "9a52894acb"
+          "prose_hash": "f3fd88d22b"
         },
         {
           "step": 2,
@@ -1996,7 +1995,7 @@ export default {
           "question": "How did strict clocks, fines, and cotton dust harm textile mill hands?",
           "questionHeading": "How did strict clocks, fines, and cotton dust harm textile mill hands?",
           "focusClue": "How did strict clocks, fines, and cotton dust harm textile mill hands?",
-          "prose_hash": "e6d4b34b32"
+          "prose_hash": "f47baf5219"
         },
         {
           "step": 3,
@@ -2029,7 +2028,7 @@ export default {
           "question": "Why were orphan apprentices put in such danger inside northern mills?",
           "questionHeading": "Why were orphan apprentices put in such danger inside northern mills?",
           "focusClue": "Why were orphan apprentices put in such danger inside northern mills?",
-          "prose_hash": "3c21616c18"
+          "prose_hash": "48680c32c9"
         },
         {
           "step": 4,
@@ -2062,7 +2061,7 @@ export default {
           "question": "What abuses did Matthew Crabtree describe to Parliament in 1832?",
           "questionHeading": "What abuses did Matthew Crabtree describe to Parliament in 1832?",
           "focusClue": "What abuses did Matthew Crabtree describe to Parliament in 1832?",
-          "prose_hash": "9104031ef0"
+          "prose_hash": "d9a3267ebc"
         },
         {
           "step": 5,
@@ -2095,7 +2094,7 @@ export default {
           "question": "How did the 1833 Factory Act begin protecting young mill children?",
           "questionHeading": "How did the 1833 Factory Act begin protecting young mill children?",
           "focusClue": "How did the 1833 Factory Act begin protecting young mill children?",
-          "prose_hash": "d371d11c73"
+          "prose_hash": "a2fd6cf82a"
         }
       ],
       "causal_domino_spine": {
@@ -2110,12 +2109,12 @@ export default {
             "tag": "🏭 FACTORY SYSTEM",
             "para_ref": "[2.1]",
             "question": "How did steam factories change daily work for rural weaving families?",
-            "trigger": "Steam powerlooms packed cloth makers into city textile mills ruled by relentless engine speed.",
-            "desc": "Steam powerlooms packed cloth makers into city textile mills ruled by relentless engine speed.",
+            "trigger": "Steam powerlooms and mechanised spinning mules concentrated textile manufacturing into massive multi-storey urban factories.",
+            "desc": "[2.1] Steam powerlooms and mechanised spinning mules concentrated textile manufacturing into massive multi-storey urban factories.",
             "connective": "Destroyed the independence of domestic handloom weavers, forcing impoverished artisan families into rigid factory wage labour.",
             "because": "Handloom weavers working in rural cottages could not compete with the speed and cheap prices of steam-powered machinery.",
             "therefore": "Craft autonomy collapsed as thousands of cottage workers migrated into northern textile towns to survive.",
-            "prose_hash": "9a52894acb"
+            "prose_hash": "f3fd88d22b"
           },
           {
             "step": 2,
@@ -2125,12 +2124,12 @@ export default {
             "tag": "⏰ CLOCK DISCIPLINE",
             "para_ref": "[2.2]",
             "question": "How did strict clocks, fines, and cotton dust harm textile mill hands?",
-            "trigger": "Fourteen-hour shifts under the factory clock, pence fines, and cotton dust harmed mill workers.",
-            "desc": "Fourteen-hour shifts under the factory clock, pence fines, and cotton dust harmed mill workers.",
+            "trigger": "Mill masters enforced fourteen-hour shifts governed by factory clocks, using harsh fines and locked doors to punish any loss of production.",
+            "desc": "[2.2] Mill masters enforced fourteen-hour shifts governed by factory clocks, using harsh fines and locked doors to punish any loss of production.",
             "connective": "Replaced seasonal daylight rhythms with mechanised discipline, docking precious wages for lateness, conversation, or opening a window.",
             "because": "Expensive steam engines consumed coal continuously, driving capitalists to squeeze maximum output from every working minute.",
             "therefore": "Operatives were reduced to machine tenders, enduring suffocating lint and constant fear of dismissal or wage deductions.",
-            "prose_hash": "e6d4b34b32"
+            "prose_hash": "f47baf5219"
           },
           {
             "step": 3,
@@ -2140,12 +2139,12 @@ export default {
             "tag": "🧒 CHILD LABOUR",
             "para_ref": "[2.3]",
             "question": "Why were orphan apprentices put in such danger inside northern mills?",
-            "trigger": "Southern workhouse orphans worked unpaid as scavengers and piecers beneath fast-moving gears.",
-            "desc": "Southern workhouse orphans worked unpaid as scavengers and piecers beneath fast-moving gears.",
+            "trigger": "Thousands of destitute workhouse orphans were legally bound as apprentice scavengers and piecers, crawling beneath active spinning mules.",
+            "desc": "[2.3] Thousands of destitute workhouse orphans were legally bound as apprentice scavengers and piecers, crawling beneath active spinning mules.",
             "connective": "Subjected helpless children to horrific injuries, including crushed fingers, loss of limbs, and fatal scalpings in whirling drive shafts.",
             "because": "Mill masters needed nimble, obedient workers small enough to crawl under machinery, whom they paid almost nothing beyond thin porridge.",
             "therefore": "Children endured sixteen-hour days in deafening noise, sleeping in crowded apprentice dormitories with zero education or safety.",
-            "prose_hash": "3c21616c18"
+            "prose_hash": "48680c32c9"
           },
           {
             "step": 4,
@@ -2155,12 +2154,12 @@ export default {
             "tag": "📜 SADLER REPORT",
             "para_ref": "[2.4]",
             "question": "What abuses did Matthew Crabtree describe to Parliament in 1832?",
-            "trigger": "In 1832, Matthew Crabtree told Michael Sadler’s committee of sixteen-hour days, strap beatings, and spinal damage.",
-            "desc": "In 1832, Matthew Crabtree told Michael Sadler’s committee of sixteen-hour days, strap beatings, and spinal damage.",
+            "trigger": "Former factory child Matthew Crabtree testified to Parliament, exposing brutal overlooker beatings with leather straps and extreme daily fatigue.",
+            "desc": "[2.4] Former factory child Matthew Crabtree testified to Parliament, exposing brutal overlooker beatings with leather straps and extreme daily fatigue.",
             "connective": "Shocked Victorian public conscience and shattered complacency by proving factory work caused permanent spinal stunting and physical deformity.",
             "because": "Michael Sadler’s parliamentary committee investigated working-class children who had been permanently crippled by unregulated factory toil.",
             "therefore": "Eyewitness testimonies exposed the brutal human reality behind Britain’s economic wealth to the national press.",
-            "prose_hash": "9104031ef0"
+            "prose_hash": "d9a3267ebc"
           },
           {
             "step": 5,
@@ -2170,12 +2169,12 @@ export default {
             "tag": "⚖️ STATUTORY REFORM",
             "para_ref": "[2.5]",
             "question": "How did the 1833 Factory Act begin protecting young mill children?",
-            "trigger": "Lord Shaftesbury’s 1833 Factory Act banned under-nines from cloth mills and hired four factory inspectors.",
-            "desc": "Lord Shaftesbury’s 1833 Factory Act banned under-nines from cloth mills and hired four factory inspectors.",
+            "trigger": "Parliament passed the landmark 1833 Factory Act, banning children under nine from textile mills and capping workday hours for older children.",
+            "desc": "[2.5] Parliament passed the landmark 1833 Factory Act, banning children under nine from textile mills and capping workday hours for older children.",
             "connective": "Appointed the first four statutory factory inspectors to enforce the law, establishing state regulation over private industrial capitalism.",
             "because": "Humanitarian reformers led by Lord Shaftesbury warned that unbridled exploitation was destroying the health of an entire generation.",
             "therefore": "The British state established the crucial constitutional earlier example that private profits must yield to child protection and basic schooling.",
-            "prose_hash": "d371d11c73"
+            "prose_hash": "a2fd6cf82a"
           }
         ]
       },
@@ -2237,21 +2236,21 @@ export default {
             "stage": 3,
             "tier": "schema",
             "question": "How did puddling solve the contamination problem that made early coal-smelted iron brittle?",
-            "answer": "Brick roof bounced coal heat onto melted metal without smoke touching",
+            "answer": "Arched brick bounced coal heat onto molten metal without dirty smoke touching",
             "explanation": "By separating burning coal from the molten bath and stirring in fresh air, Cort refined tough wrought iron using cheap British coal."
           },
           {
             "stage": 4,
             "tier": "schema",
             "question": "How did mechanical innovation between 1781 and 1783 speed up both ironworks and factories?",
-            "answer": "Smooth steam freed mills from rivers while grooved rolls shaped iron faster",
+            "answer": "Smooth steam power freed mills from rivers while grooved cylinders shaped iron faster",
             "explanation": "Watt's rotary steam engines let works operate away from fast rivers, while Cort's grooved rollers shaped uniform iron bars fifteen times quicker than hammers."
           },
           {
             "stage": 5,
             "tier": "schema",
             "question": "Why were the 1787 Royal Navy dockyard trials a turning point for Britain's war fleets?",
-            "answer": "Home-made iron proved tougher than costly imports, giving fleets independence",
+            "answer": "Home-made iron proved tougher than costly imports, giving Britain naval independence",
             "explanation": "When Admiralty tests showed Cort's coal-refined iron outperformed Swedish metal, the Royal Navy could arm its ships without foreign supplies."
           }
         ]
@@ -2261,7 +2260,7 @@ export default {
           "act": 1,
           "title": "The Death of Domestic Crafts & Rise of the Mill (1780–1820)",
           "theme_heading": "The Death of Domestic Crafts & Rise of the Mill (1780–1820)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Before steam came, a rural Lancashire weaver could pause at noon to dig spuds and weave cloth by candlelight. Country families made cloth in stone cottages on wooden home **handlooms**. Working under home roofs meant setting their own daily hours and working rhythms.</p><p class=\"prose-p\">Tall steam **textile mills** ended that free life inside one generation by crowding iron powerlooms into hot halls. Cottage looms could not match cheap mill cloth, driving workers into Manchester and Leeds. There, hands bowed to the non-stop machine speed of steam engines from dawn till dusk.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Before steam arrived, a rural Lancashire weaver could pause at noon to dig potatoes and finish cloth by candlelight. Country weaving families crafted cloth inside their domestic cottages on wooden home handlooms. Working under their own roofs meant controlling their own daily hours and working rhythms.</p>\n<p class=\"prose-p\">Multi-storey centralised steam factories ended that independence within one lifetime by packing hundreds of iron powerlooms into single buildings. Cottage weavers could never match cheap mill prices and sought wage work in booming Manchester and Leeds. There, workers bowed to the relentless machine speed of steam engines from sunrise to sunset.</p>",
           "source": {
             "letter": "A",
             "title": "Source A (Visual Record): Powerloom Weaving in a Lancashire Cotton Mill (1835)",
@@ -2303,7 +2302,7 @@ export default {
             }
           ],
           "heading": "The Death of Domestic Crafts & Rise of the Mill (1780–1820)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Before steam came, a rural Lancashire weaver could pause at noon to dig spuds and weave cloth by candlelight. Country families made cloth in stone cottages on wooden home **handlooms**. Working under home roofs meant setting their own daily hours and working rhythms.</p><p class=\"prose-p\">Tall steam **textile mills** ended that free life inside one generation by crowding iron powerlooms into hot halls. Cottage looms could not match cheap mill cloth, driving workers into Manchester and Leeds. There, hands bowed to the non-stop machine speed of steam engines from dawn till dusk.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Before steam arrived, a rural Lancashire weaver could pause at noon to dig potatoes and finish cloth by candlelight. Country weaving families crafted cloth inside their domestic cottages on wooden home handlooms. Working under their own roofs meant controlling their own daily hours and working rhythms.</p>\n<p class=\"prose-p\">Multi-storey centralised steam factories ended that independence within one lifetime by packing hundreds of iron powerlooms into single buildings. Cottage weavers could never match cheap mill prices and sought wage work in booming Manchester and Leeds. There, workers bowed to the relentless machine speed of steam engines from sunrise to sunset.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Before steam arrived, a rural Lancashire weaver could pause at noon to dig potatoes and finish cloth by candlelight. Country weaving families crafted cloth inside their domestic cottages on wooden home handlooms. Working under their own roofs meant controlling their own daily hours and working rhythms.</p>\n<p class=\"prose-p\">Multi-storey centralised steam factories ended that independence within one lifetime by packing hundreds of iron powerlooms into single buildings. Cottage weavers could never match cheap mill prices and sought wage work in booming Manchester and Leeds. There, workers bowed to the relentless machine speed of steam engines from sunrise to sunset.</p>",
           "image": "/images/ks3_ind/ind_l2_b0_hincks_handloom_weaving_1783.jpg",
           "image_alt": "William Hincks 1783 stipple engraving showing an independent domestic weaver seated inside a timber-roofed cottage working a wooden handloom alongside family members winding bobbins, operating a warping frame, and spinning at a wheel",
@@ -2313,7 +2312,7 @@ export default {
           "act": 2,
           "title": "The Tyranny of the Factory Clock & Draconian Fines (1800–1830)",
           "theme_heading": "The Tyranny of the Factory Clock & Draconian Fines (1800–1830)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> At five each morning, mill bells rang through dark streets to call sleepy cloth hands. Every worker's day bent to the **factory clock** across stiff fourteen-hour shifts. Spinning floors stayed heated past eighty degrees so damp cotton threads would not snap.</p><p class=\"prose-p\">Harsh bosses guarded mill profits with stiff late fines, dock-paying pence for talking, sitting down, or opening a pane. Behind locked doors, workers breathed thick dust clouds all day. Thousands caught tight chest coughs and deadly cotton-dust **byssinosis**.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> At five each morning, the mill bell rang across dark streets to summon tired textile operatives. Every worker’s day was ruled by the factory clock across rigid fourteen-hour shifts. Spinning rooms were heated past eighty degrees Fahrenheit so damp cotton threads would not snap on the frames.</p>\n<p class=\"prose-p\">Strict supervisors called overlookers guarded profits with harsh lateness fines, deducting pence from wages for talking, sitting down, or opening a window. Behind locked workroom doors, workers inhaled thick clouds of choking dust all day. Thousands suffered chronic bronchitis and a deadly cotton-dust lung illness called byssinosis.</p>",
           "source": {
             "letter": "B",
             "title": "Source B (Factory Rulebook): Tyldesley Cotton Mill Factory Rulebook & Fines Ledger (1823)",
@@ -2362,14 +2361,14 @@ export default {
             }
           ],
           "heading": "The Tyranny of the Factory Clock & Draconian Fines (1800–1830)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> At five each morning, mill bells rang through dark streets to call sleepy cloth hands. Every worker's day bent to the **factory clock** across stiff fourteen-hour shifts. Spinning floors stayed heated past eighty degrees so damp cotton threads would not snap.</p><p class=\"prose-p\">Harsh bosses guarded mill profits with stiff late fines, dock-paying pence for talking, sitting down, or opening a pane. Behind locked doors, workers breathed thick dust clouds all day. Thousands caught tight chest coughs and deadly cotton-dust **byssinosis**.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> At five each morning, the mill bell rang across dark streets to summon tired textile operatives. Every worker’s day was ruled by the factory clock across rigid fourteen-hour shifts. Spinning rooms were heated past eighty degrees Fahrenheit so damp cotton threads would not snap on the frames.</p>\n<p class=\"prose-p\">Strict supervisors called overlookers guarded profits with harsh lateness fines, deducting pence from wages for talking, sitting down, or opening a window. Behind locked workroom doors, workers inhaled thick clouds of choking dust all day. Thousands suffered chronic bronchitis and a deadly cotton-dust lung illness called byssinosis.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> At five each morning, the mill bell rang across dark streets to summon tired textile operatives. Every worker’s day was ruled by the factory clock across rigid fourteen-hour shifts. Spinning rooms were heated past eighty degrees Fahrenheit so damp cotton threads would not snap on the frames.</p>\n<p class=\"prose-p\">Strict supervisors called overlookers guarded profits with harsh lateness fines, deducting pence from wages for talking, sitting down, or opening a window. Behind locked workroom doors, workers inhaled thick clouds of choking dust all day. Thousands suffered chronic bronchitis and a deadly cotton-dust lung illness called byssinosis.</p>"
         },
         {
           "act": 3,
           "title": "Pauper Apprentices & Northern Textile Exploitation (1810–1832)",
           "theme_heading": "Pauper Apprentices & Northern Textile Exploitation (1810–1832)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Northern mill masters chasing cheap hands turned to poorhouses far south. Under the Poor Law, towns cut local bills by shipping poor orphans from southern **workhouses** north as bound **child labour**. Held by stiff legal bonds without pay, lonely children had nobody near to shield them.</p><p class=\"prose-p\">Put to work from age six as piecers and **scavengers**, tiny children crept under moving frames at top speed. They swept fluff away before the heavy iron carriage slammed home. One tired slip near raw iron gears led to crushed fingers and hair scalpings.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Northern mill owners eager for cheap labour turned to parish poorhouses across southern England. Under the Poor Law, parish officials cut local tax bills by sending destitute orphans from southern workhouses into indentured northern mill apprenticeships. Bound by legal contracts without pay, these lonely children had nobody left to protect them.</p>\n<p class=\"prose-p\">Put to work from age six as piecers and scavengers, tiny children crawled beneath moving spinning mules at full speed. They swept loose cotton scraps before the heavy wheeled carriage slammed back into place. One exhausted slip beside unguarded iron gears caused crushed fingers and hair scalpings.</p>",
           "source": {
             "letter": "C",
             "title": "Source C (Visual Record): Contemporary Engraving of Factory Child Labour (1840)",
@@ -2411,7 +2410,7 @@ export default {
             }
           ],
           "heading": "Pauper Apprentices & Northern Textile Exploitation (1810–1832)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Northern mill masters chasing cheap hands turned to poorhouses far south. Under the Poor Law, towns cut local bills by shipping poor orphans from southern **workhouses** north as bound **child labour**. Held by stiff legal bonds without pay, lonely children had nobody near to shield them.</p><p class=\"prose-p\">Put to work from age six as piecers and **scavengers**, tiny children crept under moving frames at top speed. They swept fluff away before the heavy iron carriage slammed home. One tired slip near raw iron gears led to crushed fingers and hair scalpings.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Northern mill owners eager for cheap labour turned to parish poorhouses across southern England. Under the Poor Law, parish officials cut local tax bills by sending destitute orphans from southern workhouses into indentured northern mill apprenticeships. Bound by legal contracts without pay, these lonely children had nobody left to protect them.</p>\n<p class=\"prose-p\">Put to work from age six as piecers and scavengers, tiny children crawled beneath moving spinning mules at full speed. They swept loose cotton scraps before the heavy wheeled carriage slammed back into place. One exhausted slip beside unguarded iron gears caused crushed fingers and hair scalpings.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Northern mill owners eager for cheap labour turned to parish poorhouses across southern England. Under the Poor Law, parish officials cut local tax bills by sending destitute orphans from southern workhouses into indentured northern mill apprenticeships. Bound by legal contracts without pay, these lonely children had nobody left to protect them.</p>\n<p class=\"prose-p\">Put to work from age six as piecers and scavengers, tiny children crawled beneath moving spinning mules at full speed. They swept loose cotton scraps before the heavy wheeled carriage slammed back into place. One exhausted slip beside unguarded iron gears caused crushed fingers and hair scalpings.</p>",
           "image": "/images/ks3_ind/ind_l2_b2_pauper_apprentices_deep_valley_1840.jpg",
           "image_alt": "1839 etching from Frances Trollope’s Michael Armstrong titled Make haste young un or they wont leave a turnip paring for us showing barefoot ragged pauper apprentice children scrambling on hands and knees beside pigs to eat scraps from a wooden trough outside Deep Valley Mill",
@@ -2421,7 +2420,7 @@ export default {
           "act": 4,
           "title": "The Sadler Committee & Matthew Crabtree’s Testimony (1832)",
           "theme_heading": "The Sadler Committee & Matthew Crabtree’s Testimony (1832)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> In 1832, MP **Michael Sadler** led a Commons inquiry into child work inside British cloth mills. Former mill boy **Matthew Crabtree** limped into Westminster at age twenty-two to tell MPs what cheap cotton cost a child's bones. Crabtree recalled walking two miles to a Yorkshire mill at age eight for sixteen-hour shifts.</p><p class=\"prose-p\">Whenever sleepy children nodded off near nightfall, overlookers struck shoulders with hard leather strap beatings to keep speed up. Spent youths fell asleep with supper unchewed in mouths, suffering spinal stunting and bowed legs before manhood.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> In 1832, Tory MP Michael Sadler chaired a parliamentary committee investigating child labour inside Britain’s textile mills. Twenty-two-year-old former mill operative Matthew Crabtree limped into Westminster to tell MPs what cheap cotton cost a child’s bones. Crabtree recalled walking two miles to a Yorkshire mill at age eight for sixteen-hour days.</p>\n<p class=\"prose-p\">Whenever tired children nodded off toward evening, overlookers gave them heavy beatings across the shoulders with a leather strap to keep pace. Exhausted youngsters often fell asleep with supper unchewed in their mouths. Years of standing crookedly at tall frames caused permanent spinal stunting and bowed legs before adulthood.</p>",
           "source": {
             "letter": "D",
             "title": "Source D (Parliamentary Testimony): Evidence of Elizabeth Bentley to the Sadler Committee (4 June 1832)",
@@ -2471,7 +2470,7 @@ export default {
             }
           ],
           "heading": "The Sadler Committee & Matthew Crabtree’s Testimony (1832)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> In 1832, MP **Michael Sadler** led a Commons inquiry into child work inside British cloth mills. Former mill boy **Matthew Crabtree** limped into Westminster at age twenty-two to tell MPs what cheap cotton cost a child's bones. Crabtree recalled walking two miles to a Yorkshire mill at age eight for sixteen-hour shifts.</p><p class=\"prose-p\">Whenever sleepy children nodded off near nightfall, overlookers struck shoulders with hard leather strap beatings to keep speed up. Spent youths fell asleep with supper unchewed in mouths, suffering spinal stunting and bowed legs before manhood.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> In 1832, Tory MP Michael Sadler chaired a parliamentary committee investigating child labour inside Britain’s textile mills. Twenty-two-year-old former mill operative Matthew Crabtree limped into Westminster to tell MPs what cheap cotton cost a child’s bones. Crabtree recalled walking two miles to a Yorkshire mill at age eight for sixteen-hour days.</p>\n<p class=\"prose-p\">Whenever tired children nodded off toward evening, overlookers gave them heavy beatings across the shoulders with a leather strap to keep pace. Exhausted youngsters often fell asleep with supper unchewed in their mouths. Years of standing crookedly at tall frames caused permanent spinal stunting and bowed legs before adulthood.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> In 1832, Tory MP Michael Sadler chaired a parliamentary committee investigating child labour inside Britain’s textile mills. Twenty-two-year-old former mill operative Matthew Crabtree limped into Westminster to tell MPs what cheap cotton cost a child’s bones. Crabtree recalled walking two miles to a Yorkshire mill at age eight for sixteen-hour days.</p>\n<p class=\"prose-p\">Whenever tired children nodded off toward evening, overlookers gave them heavy beatings across the shoulders with a leather strap to keep pace. Exhausted youngsters often fell asleep with supper unchewed in their mouths. Years of standing crookedly at tall frames caused permanent spinal stunting and bowed legs before adulthood.</p>",
           "concept_widget": {
             "layout": "clash",
@@ -2501,14 +2500,14 @@ export default {
             ],
             "outcome": "The 1832 Sadler Committee’s spoken witness accounts cut past owners’ claims and built unstoppable pressure for the 1833 Factory Act.",
             "discussion_prompt": "Why did reading Matthew Crabtree’s words shock middle-class voters more than abstract wage figures?",
-            "prose_hash": "9598e86afa2b"
+            "prose_hash": "d9a3267ebc31"
           }
         },
         {
           "act": 5,
           "title": "Lord Shaftesbury & The 1833 Factory Act (1833)",
           "theme_heading": "Lord Shaftesbury & The 1833 Factory Act (1833)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Sadler's grim report shamed MPs who normally barred rules on private trade. Noble reformer **Lord Ashley, Earl of Shaftesbury** led the push and passed the **1833 Factory Act**. For the first time, Parliament barred children under nine from working in cloth mills.</p><p class=\"prose-p\">Children aged nine to thirteen won eight-hour limits plus two hours of daily school. Best of all, London hired four law **factory inspectors** with power to walk into mills. Four men could barely check four thousand mills, yet the act broke owners' unchecked power.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Sadler’s shocking testimony shamed MPs who usually argued that Parliament should never meddle in private business. Humanitarian nobleman Lord Ashley, Earl of Shaftesbury, led the Westminster campaign and steered the landmark 1833 Factory Act into law. For the first time, Parliament banned children under nine from working in textile mills.</p>\n<p class=\"prose-p\">Children aged nine to thirteen gained eight-hour workday limits alongside two hours of mandatory daily schooling. Crucially, Westminster appointed four statutory factory inspectors with legal power to enter and police British mills. Four inspectors could scarcely watch four thousand factories, yet the law broke the mill owners’ unchecked rule.</p>",
           "source": {
             "letter": "E",
             "title": "Source E (Statute Law): The Factory Act 1833 (3 & 4 Will. IV, c. 103)",
@@ -2561,7 +2560,7 @@ export default {
             }
           ],
           "heading": "Lord Shaftesbury & The 1833 Factory Act (1833)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Sadler's grim report shamed MPs who normally barred rules on private trade. Noble reformer **Lord Ashley, Earl of Shaftesbury** led the push and passed the **1833 Factory Act**. For the first time, Parliament barred children under nine from working in cloth mills.</p><p class=\"prose-p\">Children aged nine to thirteen won eight-hour limits plus two hours of daily school. Best of all, London hired four law **factory inspectors** with power to walk into mills. Four men could barely check four thousand mills, yet the act broke owners' unchecked power.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Sadler’s shocking testimony shamed MPs who usually argued that Parliament should never meddle in private business. Humanitarian nobleman Lord Ashley, Earl of Shaftesbury, led the Westminster campaign and steered the landmark 1833 Factory Act into law. For the first time, Parliament banned children under nine from working in textile mills.</p>\n<p class=\"prose-p\">Children aged nine to thirteen gained eight-hour workday limits alongside two hours of mandatory daily schooling. Crucially, Westminster appointed four statutory factory inspectors with legal power to enter and police British mills. Four inspectors could scarcely watch four thousand factories, yet the law broke the mill owners’ unchecked rule.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Sadler’s shocking testimony shamed MPs who usually argued that Parliament should never meddle in private business. Humanitarian nobleman Lord Ashley, Earl of Shaftesbury, led the Westminster campaign and steered the landmark 1833 Factory Act into law. For the first time, Parliament banned children under nine from working in textile mills.</p>\n<p class=\"prose-p\">Children aged nine to thirteen gained eight-hour workday limits alongside two hours of mandatory daily schooling. Crucially, Westminster appointed four statutory factory inspectors with legal power to enter and police British mills. Four inspectors could scarcely watch four thousand factories, yet the law broke the mill owners’ unchecked rule.</p>"
         }
       ],
@@ -2571,13 +2570,13 @@ export default {
           "question": "On what cottage equipment did rural weaving families produce cloth before centralised steam mills?",
           "q": "On what cottage equipment did rural weaving families produce cloth before centralised steam mills?",
           "options": [
-            "Wooden home handlooms",
+            "Domestic home handlooms",
             "Steam grooved rollers",
             "Reverberatory furnaces",
             "Mechanical threshers"
           ],
-          "answer": "Wooden home handlooms",
-          "a": "Wooden home handlooms",
+          "answer": "Domestic home handlooms",
+          "a": "Domestic home handlooms",
           "explanation": "For generations, rural families wove cloth on domestic home handlooms while controlling their own working hours."
         },
         {
@@ -2646,13 +2645,13 @@ export default {
           "question": "How did moving cloth-making from cottages into steam mills change daily life for workers?",
           "q": "How did moving cloth-making from cottages into steam mills change daily life for workers?",
           "options": [
-            "Workers lost home hours and obeyed strict bells across fourteen-hour shifts",
+            "Workers lost control of their hours and obeyed strict bells across fourteen-hour shifts",
             "Families paused weaving at noon to dig potatoes and finish cloth by candlelight",
             "Overlookers paid bonus wages whenever spinners opened windows for cool fresh air",
             "Rural weavers doubled their income by running handlooms inside heated cotton rooms"
           ],
-          "answer": "Workers lost home hours and obeyed strict bells across fourteen-hour shifts",
-          "a": "Workers lost home hours and obeyed strict bells across fourteen-hour shifts",
+          "answer": "Workers lost control of their hours and obeyed strict bells across fourteen-hour shifts",
+          "a": "Workers lost control of their hours and obeyed strict bells across fourteen-hour shifts",
           "explanation": "Cottage weavers had set their own pace, whereas steam mills enforced rigid fourteen-hour shifts policed by bells and wage fines."
         },
         {
@@ -2662,11 +2661,11 @@ export default {
           "options": [
             "Transportation to Tasmania",
             "Exclusion from public hustings",
-            "Stiff late fines docking pence from wages",
+            "Pence-deduction lateness fines",
             "Confiscation of handlooms"
           ],
-          "answer": "Stiff late fines docking pence from wages",
-          "a": "Stiff late fines docking pence from wages",
+          "answer": "Pence-deduction lateness fines",
+          "a": "Pence-deduction lateness fines",
           "explanation": "Overseers docked wages through harsh pence-deduction fines for minor lateness or resting."
         },
         {
@@ -2721,13 +2720,13 @@ export default {
           "question": "Why did northern mill owners target parish orphans from the south for dangerous jobs?",
           "q": "Why did northern mill owners target parish orphans from the south for dangerous jobs?",
           "options": [
-            "Unpaid bound orphans had nobody near to shield them around raw iron gears",
+            "Unpaid bound orphans had nobody to protect them around unguarded iron gears",
             "Parish officials paid mill owners generous bonuses to educate orphan children daily",
             "Southern youths were taller and stronger than local workers in Yorkshire mills",
             "Factory inspectors ordered owners to hire apprentices before local adult weavers"
           ],
-          "answer": "Unpaid bound orphans had nobody near to shield them around raw iron gears",
-          "a": "Unpaid bound orphans had nobody near to shield them around raw iron gears",
+          "answer": "Unpaid bound orphans had nobody to protect them around unguarded iron gears",
+          "a": "Unpaid bound orphans had nobody to protect them around unguarded iron gears",
           "explanation": "Destitute children sent from southern poorhouses worked under binding contracts without pay or family protection beside lethal moving machinery."
         },
         {
@@ -2838,13 +2837,13 @@ export default {
           "question": "Why was the 1833 Factory Act a turning point despite having only four inspectors?",
           "q": "Why was the 1833 Factory Act a turning point despite having only four inspectors?",
           "options": [
-            "Grim proof shamed MPs into breaking mill owners' unchecked rule by law",
+            "Shocking testimony shamed MPs into breaking mill owners' unchecked rule by law",
             "It immediately closed four thousand textile factories across Manchester and Leeds",
             "It forced adult spinners to pay half their wages toward child schooling",
             "Parliament banned steam engines until every overlooker gave up leather straps"
           ],
-          "answer": "Grim proof shamed MPs into breaking mill owners' unchecked rule by law",
-          "a": "Grim proof shamed MPs into breaking mill owners' unchecked rule by law",
+          "answer": "Shocking testimony shamed MPs into breaking mill owners' unchecked rule by law",
+          "a": "Shocking testimony shamed MPs into breaking mill owners' unchecked rule by law",
           "explanation": "Even with too few inspectors to police every mill, the 1833 law overturned laissez-faire resistance and set legal limits on child exploitation."
         },
         {
@@ -2853,12 +2852,12 @@ export default {
           "q": "How many statutory factory inspectors did Parliament appoint in 1833 to enforce the new law?",
           "options": [
             "Fifty armed parish constables",
-            "Four law factory inspectors",
+            "Four statutory factory inspectors",
             "One hundred local county magistrates",
             "Twenty-four paid parish beadles"
           ],
-          "answer": "Four law factory inspectors",
-          "a": "Four law factory inspectors",
+          "answer": "Four statutory factory inspectors",
+          "a": "Four statutory factory inspectors",
           "explanation": "Parliament appointed four statutory factory inspectors, establishing state regulation over private factory owners."
         }
       ],
@@ -3359,8 +3358,7 @@ export default {
           "5. Lord Shaftesbury’s Moral Campaign Inside Westminster",
           "6. Under-9 Ban & Four Travelling Factory Inspectors (1833)"
         ]
-      },
-      "narrative_audio_pending": true
+      }
     },
     {
       "id": "lesson_3",
@@ -3496,7 +3494,7 @@ export default {
           "question": "How did fast factory migration create damp back-to-back slums?",
           "questionHeading": "How did fast factory migration create damp back-to-back slums?",
           "focusClue": "How did fast factory migration create damp back-to-back slums?",
-          "prose_hash": "90a560e712"
+          "prose_hash": "5230a59e12"
         },
         {
           "step": 2,
@@ -3529,7 +3527,7 @@ export default {
           "question": "How did overflowing privies poison drinking wells in factory towns?",
           "questionHeading": "How did overflowing privies poison drinking wells in factory towns?",
           "focusClue": "How did overflowing privies poison drinking wells in factory towns?",
-          "prose_hash": "26b02bc747"
+          "prose_hash": "713f43fd25"
         },
         {
           "step": 3,
@@ -3562,7 +3560,7 @@ export default {
           "question": "Why did the 1831 cholera epidemic frighten rich districts into action?",
           "questionHeading": "Why did the 1831 cholera epidemic frighten rich districts into action?",
           "focusClue": "Why did the 1831 cholera epidemic frighten rich districts into action?",
-          "prose_hash": "29d27b7a47"
+          "prose_hash": "b79e46769c"
         },
         {
           "step": 4,
@@ -3595,7 +3593,7 @@ export default {
           "question": "What did Edwin Chadwick’s 1842 Report prove about Manchester life spans?",
           "questionHeading": "What did Edwin Chadwick’s 1842 Report prove about Manchester life spans?",
           "focusClue": "What did Edwin Chadwick’s 1842 Report prove about Manchester life spans?",
-          "prose_hash": "c19ec55bb4"
+          "prose_hash": "1a1646cae4"
         },
         {
           "step": 5,
@@ -3628,7 +3626,7 @@ export default {
           "question": "How did the 1858 Great Stink push MPs to back Bazalgette’s sewers?",
           "questionHeading": "How did the 1858 Great Stink push MPs to back Bazalgette’s sewers?",
           "focusClue": "How did the 1858 Great Stink push MPs to back Bazalgette’s sewers?",
-          "prose_hash": "0000c1a5cb"
+          "prose_hash": "264c80d22c"
         }
       ],
       "causal_domino_spine": {
@@ -3643,12 +3641,12 @@ export default {
             "tag": "🏘️ SLUM HOUSING",
             "para_ref": "[3.1]",
             "question": "How did fast factory migration create damp back-to-back slums?",
-            "trigger": "Rapid urbanisation packed newcomers into windowless back-to-back courts and flooded cellars.",
-            "desc": "Rapid urbanisation packed newcomers into windowless back-to-back courts and flooded cellars.",
+            "trigger": "Rapid urbanisation forced millions into cramped, unregulated back-to-back terraced houses and flooded earthen cellars.",
+            "desc": "[3.1] Rapid urbanisation forced millions into cramped, unregulated back-to-back terraced houses and flooded earthen cellars.",
             "connective": "Created dark, unventilated warrens where entire families slept crowded in damp basements beside stagnant waste.",
             "because": "Factory cities expanded without planning laws or building standards as builders maximised rent per square yard.",
             "therefore": "Industrial workers lived in dense breeding grounds for infectious disease with zero indoor plumbing or fresh air.",
-            "prose_hash": "90a560e712"
+            "prose_hash": "5230a59e12"
           },
           {
             "step": 2,
@@ -3658,12 +3656,12 @@ export default {
             "tag": "🚾 SQUALOR & PRIVIES",
             "para_ref": "[3.2]",
             "question": "How did overflowing privies poison drinking wells in factory towns?",
-            "trigger": "Sharing overflowing outdoor privies and unemptied cesspools washed human waste into shallow wells.",
-            "desc": "Sharing overflowing outdoor privies and unemptied cesspools washed human waste into shallow wells.",
+            "trigger": "Dozens of families shared single overflowing outdoor privies that drained into porous, unlined underground cesspools.",
+            "desc": "[3.2] Dozens of families shared single overflowing outdoor privies that drained into porous, unlined underground cesspools.",
             "connective": "Toxic liquid seeped directly through urban soil into shallow groundwater wells feeding public drinking pumps.",
             "because": "Municipal authorities lacked public drainage networks, and private water companies supplied water only hours a week.",
             "therefore": "Working-class families unwittingly consumed drinking water heavily contaminated with lethal human sewage.",
-            "prose_hash": "26b02bc747"
+            "prose_hash": "713f43fd25"
           },
           {
             "step": 3,
@@ -3673,12 +3671,12 @@ export default {
             "tag": "🦠 CHOLERA EPIDEMIC",
             "para_ref": "[3.3]",
             "question": "Why did the 1831 cholera epidemic frighten rich districts into action?",
-            "trigger": "Waterborne Asiatic cholera killed within twelve hours and broke rich support for laissez-faire non-action.",
-            "desc": "Waterborne Asiatic cholera killed within twelve hours and broke rich support for laissez-faire non-action.",
+            "trigger": "Waterborne cholera struck British cities in terrifying waves, killing healthy adults within twelve hours through sudden dehydration.",
+            "desc": "[3.3] Waterborne cholera struck British cities in terrifying waves, killing healthy adults within twelve hours through sudden dehydration.",
             "connective": "Shattered complacent elite belief in laissez-faire as terrified wealthy citizens realised pestilence respected no class boundaries.",
             "because": "Cholera bacteria spread invisibly through contaminated communal water pumps while doctors mistakenly blamed atmospheric miasma.",
             "therefore": "Widespread panic forced Parliament to reconsider its refusal to fund public health and municipal sanitary inspection.",
-            "prose_hash": "29d27b7a47"
+            "prose_hash": "b79e46769c"
           },
           {
             "step": 4,
@@ -3688,12 +3686,12 @@ export default {
             "tag": "📊 SANITARY REPORT",
             "para_ref": "[3.4]",
             "question": "What did Edwin Chadwick’s 1842 Report prove about Manchester life spans?",
-            "trigger": "Edwin Chadwick’s 1842 report linked street filth to 19-year Manchester lifespans and argued clean pipes saved tax.",
-            "desc": "Edwin Chadwick’s 1842 report linked street filth to 19-year Manchester lifespans and argued clean pipes saved tax.",
+            "trigger": "Chadwick published statistical evidence proving that industrial slum filth caused disease and cut Manchester life expectancy to 17–19 years.",
+            "desc": "[3.4] Chadwick published statistical evidence proving that industrial slum filth caused disease and cut Manchester life expectancy to 17–19 years.",
             "connective": "Proved that preventative public health and glazed sewers would cost taxpayers less than funding widows and orphans under the Poor Law.",
             "because": "Detailed mortality surveys revealed rural labourers lived twice as long as factory workers breathing slum air and drinking pump water.",
             "therefore": "Parliament passed the landmark Public Health Act 1848, establishing the first General Board of Health.",
-            "prose_hash": "c19ec55bb4"
+            "prose_hash": "1a1646cae4"
           },
           {
             "step": 5,
@@ -3703,12 +3701,12 @@ export default {
             "tag": "🏛️ BAZALGETTE SEWERS",
             "para_ref": "[3.5]",
             "question": "How did the 1858 Great Stink push MPs to back Bazalgette’s sewers?",
-            "trigger": "July 1858’s Great Stink drove Parliament to grant £3 million for Joseph Bazalgette’s London sewers.",
-            "desc": "July 1858’s Great Stink drove Parliament to grant £3 million for Joseph Bazalgette’s London sewers.",
+            "trigger": "The blistering heat of 1858 fermented Thames sewage, forcing terrified MPs to grant Joseph Bazalgette £3 million for civil sewers.",
+            "desc": "[3.5] The blistering heat of 1858 fermented Thames sewage, forcing terrified MPs to grant Joseph Bazalgette £3 million for civil sewers.",
             "connective": "Built 1,100 miles of street sewers and 82 miles of brick interceptors, permanently banishing epidemic cholera from London.",
             "because": "The nauseating stench invaded the Commons debating chamber, driving politicians to abandon financial delay in eighteen days.",
             "therefore": "Victorian civil engineering proved that urban environments could be transformed into clean, livable modern cities.",
-            "prose_hash": "0000c1a5cb"
+            "prose_hash": "264c80d22c"
           }
         ]
       },
@@ -3727,7 +3725,7 @@ export default {
           {
             "stage": 1,
             "question": "On what cottage equipment did rural weaving families produce cloth before centralised steam mills?",
-            "answer": "Wooden home handlooms",
+            "answer": "Domestic home handlooms",
             "explanation": "For generations, rural families wove cloth on domestic home handlooms while controlling their own working hours."
           },
           {
@@ -3770,21 +3768,21 @@ export default {
             "stage": 2,
             "tier": "schema",
             "question": "How did moving cloth-making from cottages into steam mills change daily life for workers?",
-            "answer": "Workers lost home hours and obeyed strict bells across fourteen-hour shifts",
+            "answer": "Workers lost control of their hours and obeyed strict bells across fourteen-hour shifts",
             "explanation": "Cottage weavers had set their own pace, whereas steam mills enforced rigid fourteen-hour shifts policed by bells and wage fines."
           },
           {
             "stage": 3,
             "tier": "schema",
             "question": "Why did northern mill owners target parish orphans from the south for dangerous jobs?",
-            "answer": "Unpaid bound orphans had nobody near to shield them around raw iron gears",
+            "answer": "Unpaid bound orphans had nobody to protect them around unguarded iron gears",
             "explanation": "Destitute children sent from southern poorhouses worked under binding contracts without pay or family protection beside lethal moving machinery."
           },
           {
             "stage": 5,
             "tier": "schema",
             "question": "Why was the 1833 Factory Act a turning point despite having only four inspectors?",
-            "answer": "Grim proof shamed MPs into breaking mill owners' unchecked rule by law",
+            "answer": "Shocking testimony shamed MPs into breaking mill owners' unchecked rule by law",
             "explanation": "Even with too few inspectors to police every mill, the 1833 law overturned laissez-faire resistance and set legal limits on child exploitation."
           }
         ]
@@ -3838,7 +3836,7 @@ export default {
           "act": 1,
           "title": "The Slum Explosion: Back-to-Back Courts & Cellars (1800–1830)",
           "theme_heading": "The Slum Explosion: Back-to-Back Courts & Cellars (1800–1830)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> From 1800 to 1850, poor rural families poured into fast-growing northern hubs like **Manchester**, **Leeds**, and **Sheffield**. Crowds moved faster than towns laid paved streets, drains, or clean water pipes. Greedy builders packed cheap brick rows into every spare yard beside mill gates.</p><p class=\"prose-p\">Hasty builders threw up tight **back-to-back dwellings** down dark, airless courts for fast rent. Built with shared blind brick walls on three sides, those homes shut out wind and light. Beneath street mud, poor families rented flooded cellars where raw sewage leaked right through thin bricks.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Between 1800 and 1850, rural migrants seeking factory wages poured into booming northern towns like Manchester, Leeds, and Sheffield. Newcomers arrived far faster than town councils could lay paved roads, drains, or clean water pipes. Private landlords simply crammed cheap brick terraces into every spare yard near the mill gates.</p>\n<p class=\"prose-p\">Unregulated builders threw up cramped back-to-back dwellings down narrow, sunless courts for quick rent. Built with windowless shared party walls on three brick sides, these houses blocked fresh air and daylight. Below street level, the poorest families rented flooded earthen cellars where raw sewage seeped through porous bricks.</p>",
           "source": {
             "letter": "A",
             "title": "Source A (Visual Record): Gustave Doré, Over London by Rail (1872)",
@@ -3880,7 +3878,7 @@ export default {
             }
           ],
           "heading": "The Slum Explosion: Back-to-Back Courts & Cellars (1800–1830)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> From 1800 to 1850, poor rural families poured into fast-growing northern hubs like **Manchester**, **Leeds**, and **Sheffield**. Crowds moved faster than towns laid paved streets, drains, or clean water pipes. Greedy builders packed cheap brick rows into every spare yard beside mill gates.</p><p class=\"prose-p\">Hasty builders threw up tight **back-to-back dwellings** down dark, airless courts for fast rent. Built with shared blind brick walls on three sides, those homes shut out wind and light. Beneath street mud, poor families rented flooded cellars where raw sewage leaked right through thin bricks.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Between 1800 and 1850, rural migrants seeking factory wages poured into booming northern towns like Manchester, Leeds, and Sheffield. Newcomers arrived far faster than town councils could lay paved roads, drains, or clean water pipes. Private landlords simply crammed cheap brick terraces into every spare yard near the mill gates.</p>\n<p class=\"prose-p\">Unregulated builders threw up cramped back-to-back dwellings down narrow, sunless courts for quick rent. Built with windowless shared party walls on three brick sides, these houses blocked fresh air and daylight. Below street level, the poorest families rented flooded earthen cellars where raw sewage seeped through porous bricks.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Between 1800 and 1850, rural migrants seeking factory wages poured into booming northern towns like Manchester, Leeds, and Sheffield. Newcomers arrived far faster than town councils could lay paved roads, drains, or clean water pipes. Private landlords simply crammed cheap brick terraces into every spare yard near the mill gates.</p>\n<p class=\"prose-p\">Unregulated builders threw up cramped back-to-back dwellings down narrow, sunless courts for quick rent. Built with windowless shared party walls on three brick sides, these houses blocked fresh air and daylight. Below street level, the poorest families rented flooded earthen cellars where raw sewage seeped through porous bricks.</p>",
           "image": "/images/ks3_ind/ind_l3_b0_industrial_slum_court_annan.jpg",
           "image_alt": "Thomas Annan 1868 albumen photograph looking down the narrow, canyon-like cobbled alley of Broad Close, No. 167 High Street lined by tall, soot-darkened tenement walls, open drainage gutters, and poles hung with drying washing",
@@ -3890,7 +3888,7 @@ export default {
           "act": 2,
           "title": "Cesspools, Privies & Contaminated Pumps (1830–1840)",
           "theme_heading": "Cesspools, Privies & Contaminated Pumps (1830–1840)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In dense slum courts, dozens of homes queued to use one wood privy over a bare **cesspool**. That single spilling outdoor earth closet poured raw waste across shared alleys and public yards where bare feet played. No street pipes carried filth away.</p><p class=\"prose-p\">Night carts cost cash to clear pits, so tight landlords let human waste mount into rotting nightsoil dunghills beside kitchen doors for months. Every heavy storm washed filth down through loose soil into shallow groundwater wells below. Families pumped fouled water straight into tea kettles.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In crowded slum courts, dozens of households queued to share one wooden privy built over an unlined pit. That single overflowing outdoor earth closet spilled raw sewage across communal alleyways and public courtyards where barefoot children played. No underground sewer drains carried the waste away.</p>\n<p class=\"prose-p\">Waste carters charged money to empty pits, so stingy landlords let human filth pile into rotting nightsoil dunghills beside cottage doorways for months. Every heavy rainstorm washed that waste downward through loose soil, seeping into groundwater wells below. Families unknowingly pumped contaminated water straight into their drinking jugs.</p>",
           "source": {
             "letter": "B",
             "title": "Source B (Working-Class Petition): \"A Sanitary Remonstrance\" by 54 Residents of St Giles, London (5 July 1849)",
@@ -3940,7 +3938,7 @@ export default {
             }
           ],
           "heading": "Cesspools, Privies & Contaminated Pumps (1830–1840)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In dense slum courts, dozens of homes queued to use one wood privy over a bare **cesspool**. That single spilling outdoor earth closet poured raw waste across shared alleys and public yards where bare feet played. No street pipes carried filth away.</p><p class=\"prose-p\">Night carts cost cash to clear pits, so tight landlords let human waste mount into rotting nightsoil dunghills beside kitchen doors for months. Every heavy storm washed filth down through loose soil into shallow groundwater wells below. Families pumped fouled water straight into tea kettles.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In crowded slum courts, dozens of households queued to share one wooden privy built over an unlined pit. That single overflowing outdoor earth closet spilled raw sewage across communal alleyways and public courtyards where barefoot children played. No underground sewer drains carried the waste away.</p>\n<p class=\"prose-p\">Waste carters charged money to empty pits, so stingy landlords let human filth pile into rotting nightsoil dunghills beside cottage doorways for months. Every heavy rainstorm washed that waste downward through loose soil, seeping into groundwater wells below. Families unknowingly pumped contaminated water straight into their drinking jugs.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In crowded slum courts, dozens of households queued to share one wooden privy built over an unlined pit. That single overflowing outdoor earth closet spilled raw sewage across communal alleyways and public courtyards where barefoot children played. No underground sewer drains carried the waste away.</p>\n<p class=\"prose-p\">Waste carters charged money to empty pits, so stingy landlords let human filth pile into rotting nightsoil dunghills beside cottage doorways for months. Every heavy rainstorm washed that waste downward through loose soil, seeping into groundwater wells below. Families unknowingly pumped contaminated water straight into their drinking jugs.</p>",
           "concept_widget": {
             "layout": "domino",
@@ -3973,14 +3971,14 @@ export default {
               }
             ],
             "discussion_prompt": "Why did Parliament finally vote money for London’s sewers in 1858 after ignoring worker slums for decades?",
-            "prose_hash": "a9df23ed59e0"
+            "prose_hash": "946e7831067c"
           }
         },
         {
           "act": 3,
           "title": "The Blue Terror: Cholera & The Collapse of Laissez-Faire (1831–1848)",
           "theme_heading": "The Blue Terror: Cholera & The Collapse of Laissez-Faire (1831–1848)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> In October 1831, a ship at Sunderland brought a fierce water illness to Britain: **Asiatic cholera**. Lost doctors blamed bad smell called **miasma theory** while germs spread silently through fouled pumps. Harsh sickness drained victims so fast that strong adults turned blue and faced fatal twelve-hour collapse.</p><p class=\"prose-p\">Rich voters once trusted **laissez-faire**, the hands-off rule against taxing homes to clean slums. Yet cholera crossed street lines and hit wealthy districts just like poor courts. Scared elites saw slum filth threatened rich suburbs too and called for **public health** reform.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> In October 1831, a ship docking at Sunderland harbour brought a deadly waterborne bacterial disease to Britain: Asiatic cholera. Baffled doctors blamed foul air called miasma while bacteria spread invisibly through contaminated water pumps. Violent vomiting and dehydration drained victims so fast that healthy adults turned blue-skinned and suffered fatal collapse within twelve hours.</p>\n<p class=\"prose-p\">Previously, rich ratepayers had trusted laissez-faire—the hands-off doctrine that government should not tax citizens to clean poor slums. Yet cholera crossed class lines, as the infection struck affluent districts as well as slums. Terrified wealthy elites finally recognised that slum squalor threatened rich suburbs too, and demanded government sanitary reform.</p>",
           "source": {
             "letter": "C",
             "title": "Source C (Sanitary Report): Edwin Chadwick, Report on the Sanitary Condition of the Labouring Population (1842)",
@@ -4029,14 +4027,14 @@ export default {
             }
           ],
           "heading": "The Blue Terror: Cholera & The Collapse of Laissez-Faire (1831–1848)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> In October 1831, a ship at Sunderland brought a fierce water illness to Britain: **Asiatic cholera**. Lost doctors blamed bad smell called **miasma theory** while germs spread silently through fouled pumps. Harsh sickness drained victims so fast that strong adults turned blue and faced fatal twelve-hour collapse.</p><p class=\"prose-p\">Rich voters once trusted **laissez-faire**, the hands-off rule against taxing homes to clean slums. Yet cholera crossed street lines and hit wealthy districts just like poor courts. Scared elites saw slum filth threatened rich suburbs too and called for **public health** reform.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> In October 1831, a ship docking at Sunderland harbour brought a deadly waterborne bacterial disease to Britain: Asiatic cholera. Baffled doctors blamed foul air called miasma while bacteria spread invisibly through contaminated water pumps. Violent vomiting and dehydration drained victims so fast that healthy adults turned blue-skinned and suffered fatal collapse within twelve hours.</p>\n<p class=\"prose-p\">Previously, rich ratepayers had trusted laissez-faire—the hands-off doctrine that government should not tax citizens to clean poor slums. Yet cholera crossed class lines, as the infection struck affluent districts as well as slums. Terrified wealthy elites finally recognised that slum squalor threatened rich suburbs too, and demanded government sanitary reform.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> In October 1831, a ship docking at Sunderland harbour brought a deadly waterborne bacterial disease to Britain: Asiatic cholera. Baffled doctors blamed foul air called miasma while bacteria spread invisibly through contaminated water pumps. Violent vomiting and dehydration drained victims so fast that healthy adults turned blue-skinned and suffered fatal collapse within twelve hours.</p>\n<p class=\"prose-p\">Previously, rich ratepayers had trusted laissez-faire—the hands-off doctrine that government should not tax citizens to clean poor slums. Yet cholera crossed class lines, as the infection struck affluent districts as well as slums. Terrified wealthy elites finally recognised that slum squalor threatened rich suburbs too, and demanded government sanitary reform.</p>"
         },
         {
           "act": 4,
           "title": "Edwin Chadwick & The 1842 Sanitary Report (1842)",
           "theme_heading": "Edwin Chadwick & The 1842 Sanitary Report (1842)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Hard-working London clerk **Edwin Chadwick** used sharp number tables to prove street filth spread mass illness. In his **1842 Sanitary Report**, Chadwick mapped deaths street by street in mill towns. He proved disease came from open waste, not poor people's lazy habits.</p><p class=\"prose-p\">His numbers showed worker life spans in Manchester averaged nineteen years beside thirty-eight years in rural Rutland. Appealing smartly to taxpayers' purses, Chadwick tallied how plagues raised poor taxes. Clean pipes and covered drains would save cash and prevent poverty.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Tireless London civil servant Edwin Chadwick used pioneering statistical data to prove that uncollected street filth caused epidemic disease. In his landmark 1842 Sanitary Report on the labouring population, Chadwick mapped graves street by street across industrial towns. He proved sickness came from open waste rather than personal laziness.</p>\n<p class=\"prose-p\">His lifespan figures revealed that working-class average life expectancy in Manchester stood at nineteen years, compared with thirty-eight years in rural Rutland. Appealing shrewdly to ratepayers’ wallets, Chadwick calculated the heavy cost of epidemics on Poor Law taxes. Investing in covered sewers and clean municipal water would save national wealth and prevent poverty.</p>",
           "image": "/images/ks3_ind/ind_l3_b3_edwin_chadwick_portrait.jpg",
           "image_alt": "Three-quarter-length portrait photograph of sanitary reformer Sir Edwin Chadwick in dark frock coat and bow tie",
           "caption": "Sir Edwin Chadwick (1800–1890, Wellcome Collection M0010963): Secretary to the Poor Law Commission whose 1842 Sanitary Report proved that Manchester labourers died at an average age of nineteen compared with thirty-eight in rural Rutland, paving the way for the 1848 Public Health Act.",
@@ -4085,14 +4083,14 @@ export default {
             }
           ],
           "heading": "Edwin Chadwick & The 1842 Sanitary Report (1842)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Hard-working London clerk **Edwin Chadwick** used sharp number tables to prove street filth spread mass illness. In his **1842 Sanitary Report**, Chadwick mapped deaths street by street in mill towns. He proved disease came from open waste, not poor people's lazy habits.</p><p class=\"prose-p\">His numbers showed worker life spans in Manchester averaged nineteen years beside thirty-eight years in rural Rutland. Appealing smartly to taxpayers' purses, Chadwick tallied how plagues raised poor taxes. Clean pipes and covered drains would save cash and prevent poverty.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Tireless London civil servant Edwin Chadwick used pioneering statistical data to prove that uncollected street filth caused epidemic disease. In his landmark 1842 Sanitary Report on the labouring population, Chadwick mapped graves street by street across industrial towns. He proved sickness came from open waste rather than personal laziness.</p>\n<p class=\"prose-p\">His lifespan figures revealed that working-class average life expectancy in Manchester stood at nineteen years, compared with thirty-eight years in rural Rutland. Appealing shrewdly to ratepayers’ wallets, Chadwick calculated the heavy cost of epidemics on Poor Law taxes. Investing in covered sewers and clean municipal water would save national wealth and prevent poverty.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Tireless London civil servant Edwin Chadwick used pioneering statistical data to prove that uncollected street filth caused epidemic disease. In his landmark 1842 Sanitary Report on the labouring population, Chadwick mapped graves street by street across industrial towns. He proved sickness came from open waste rather than personal laziness.</p>\n<p class=\"prose-p\">His lifespan figures revealed that working-class average life expectancy in Manchester stood at nineteen years, compared with thirty-eight years in rural Rutland. Appealing shrewdly to ratepayers’ wallets, Chadwick calculated the heavy cost of epidemics on Poor Law taxes. Investing in covered sewers and clean municipal water would save national wealth and prevent poverty.</p>"
         },
         {
           "act": 5,
           "title": "The Great Stink & Bazalgette’s Sewer Triumph (1858–1865)",
           "theme_heading": "The Great Stink & Bazalgette’s Sewer Triumph (1858–1865)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Print reports failed to rush MPs till July 1858 heatwaves cooked raw sewage in the River Thames. Rising stink sparked the **\"Great Stink\"**, filling riverside Parliament halls with awful fumes. Clerks soaked hall drapes in harsh **chloride of lime**, yet MPs still fled holding noses.</p><p class=\"prose-p\">Scared lawmakers who had stalled for ten years passed £3 million inside eighteen days. London chief builder **Joseph Bazalgette** laid eighty-two miles of brick storm tubes plus 1,100 miles of street sewers. Pumping waste far downriver banished epidemic cholera from London.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Reports alone failed to hurry Westminster until a July 1858 heatwave fermented untreated raw sewage in the River Thames. Baking filth created the \"Great Stink\", filling riverside Westminster Palace with suffocating fumes. Clerks soaked Commons curtains in disinfectant chloride of lime, yet MPs still fled the chamber clutching their handkerchiefs.</p>\n<p class=\"prose-p\">Terrified politicians who had argued over money for ten years voted a £3 million grant within eighteen days. London’s chief civil engineer Joseph Bazalgette constructed eighty-two miles of brick-lined interceptor tunnels alongside 1,100 miles of street sewers. Carrying waste far downstream, Bazalgette’s underground tunnels banished epidemic cholera from London.</p>",
           "source": {
             "letter": "E",
             "title": "Source E (Visual Record): Sir Joseph Bazalgette’s London Interceptor Sewer Network Under Construction (1862)",
@@ -4132,7 +4130,7 @@ export default {
             }
           ],
           "heading": "The Great Stink & Bazalgette’s Sewer Triumph (1858–1865)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Print reports failed to rush MPs till July 1858 heatwaves cooked raw sewage in the River Thames. Rising stink sparked the **\"Great Stink\"**, filling riverside Parliament halls with awful fumes. Clerks soaked hall drapes in harsh **chloride of lime**, yet MPs still fled holding noses.</p><p class=\"prose-p\">Scared lawmakers who had stalled for ten years passed £3 million inside eighteen days. London chief builder **Joseph Bazalgette** laid eighty-two miles of brick storm tubes plus 1,100 miles of street sewers. Pumping waste far downriver banished epidemic cholera from London.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Reports alone failed to hurry Westminster until a July 1858 heatwave fermented untreated raw sewage in the River Thames. Baking filth created the \"Great Stink\", filling riverside Westminster Palace with suffocating fumes. Clerks soaked Commons curtains in disinfectant chloride of lime, yet MPs still fled the chamber clutching their handkerchiefs.</p>\n<p class=\"prose-p\">Terrified politicians who had argued over money for ten years voted a £3 million grant within eighteen days. London’s chief civil engineer Joseph Bazalgette constructed eighty-two miles of brick-lined interceptor tunnels alongside 1,100 miles of street sewers. Carrying waste far downstream, Bazalgette’s underground tunnels banished epidemic cholera from London.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Reports alone failed to hurry Westminster until a July 1858 heatwave fermented untreated raw sewage in the River Thames. Baking filth created the \"Great Stink\", filling riverside Westminster Palace with suffocating fumes. Clerks soaked Commons curtains in disinfectant chloride of lime, yet MPs still fled the chamber clutching their handkerchiefs.</p>\n<p class=\"prose-p\">Terrified politicians who had argued over money for ten years voted a £3 million grant within eighteen days. London’s chief civil engineer Joseph Bazalgette constructed eighty-two miles of brick-lined interceptor tunnels alongside 1,100 miles of street sewers. Carrying waste far downstream, Bazalgette’s underground tunnels banished epidemic cholera from London.</p>",
           "image": "/images/ks3_ind/ind_l3_b4_thames_embankment_bazalgette_1867.jpg",
           "image_alt": "Cutaway Victorian engineering wood-engraving titled SECTION OF THE THAMES EMBANKMENT, 1867 showing the granite river wall beside the Thames, pedestrian pipe subway (1), Sir Joseph Bazalgette’s circular brick Low-Level Interceptor Sewer (2), and underground railway tunnel (3)",
@@ -4174,12 +4172,12 @@ export default {
           "q": "What structural feature of back-to-back slum houses prevented fresh air ventilation?",
           "options": [
             "Thick thatched roofs",
-            "Shared blind brick walls on three sides",
+            "Windowless shared party walls",
             "Iron armour shutters",
             "Subterranean blast doors"
           ],
-          "answer": "Shared blind brick walls on three sides",
-          "a": "Shared blind brick walls on three sides",
+          "answer": "Windowless shared party walls",
+          "a": "Windowless shared party walls",
           "explanation": "Sharing rear and side party walls left back-to-back houses windowless on three sides and unventilated."
         },
         {
@@ -4192,13 +4190,13 @@ export default {
           "question": "How did rapid urban building turn cramped northern courts into breeding grounds for filth?",
           "q": "How did rapid urban building turn cramped northern courts into breeding grounds for filth?",
           "options": [
-            "Crowds beat drains while stingy landlords let raw waste soak into wells",
+            "Newcomers outnumbered drains while stingy landlords let raw waste seep into wells",
             "Town councils banned brick terraces and forced factory hands into wooden sheds",
             "Heavy river floods washed clean mountain water through every Manchester cellar",
             "Waste carters emptied outdoor pits daily to protect communal courtyard wells"
           ],
-          "answer": "Crowds beat drains while stingy landlords let raw waste soak into wells",
-          "a": "Crowds beat drains while stingy landlords let raw waste soak into wells",
+          "answer": "Newcomers outnumbered drains while stingy landlords let raw waste seep into wells",
+          "a": "Newcomers outnumbered drains while stingy landlords let raw waste seep into wells",
           "explanation": "Speculative builders packed airless houses without sewers, leaving uncollected courtyard waste to soak down into families' drinking water."
         },
         {
@@ -4248,13 +4246,13 @@ export default {
           "question": "Across what shared spaces where children played did overflowing privies spill raw waste?",
           "q": "Across what shared spaces where children played did overflowing privies spill raw waste?",
           "options": [
-            "Shared alleys and public yards",
+            "Communal alleyways and public courtyards",
             "Leafy suburban lawn bowling greens",
             "Westminster parliamentary lobbies",
             "Ornamental Crystal Palace botanical gardens"
           ],
-          "answer": "Shared alleys and public yards",
-          "a": "Shared alleys and public yards",
+          "answer": "Communal alleyways and public courtyards",
+          "a": "Communal alleyways and public courtyards",
           "explanation": "Overflowing shared privies fouled communal alleyways and public courtyards in working-class districts."
         },
         {
@@ -4304,13 +4302,13 @@ export default {
           "question": "Why did wealthy urban elites finally demand sweeping government sanitary intervention after 1831?",
           "q": "Why did wealthy urban elites finally demand sweeping government sanitary intervention after 1831?",
           "options": [
-            "Cholera hit wealthy districts just like poor courts",
+            "The infection struck affluent districts as well as slums",
             "Factory owners urgently wanted shorter working hours",
             "Rural landowners demanded much higher imported grain tariffs",
             "Sweden unexpectedly halted exports of high-grade iron"
           ],
-          "answer": "Cholera hit wealthy districts just like poor courts",
-          "a": "Cholera hit wealthy districts just like poor courts",
+          "answer": "The infection struck affluent districts as well as slums",
+          "a": "The infection struck affluent districts as well as slums",
           "explanation": "Because cholera struck wealthy neighbourhoods alongside slums, terrified elites backed municipal sanitary reform."
         },
         {
@@ -4337,13 +4335,13 @@ export default {
           "question": "Why did the 1842 Sanitary Report persuade tight-fisted ratepayers to back clean water?",
           "q": "Why did the 1842 Sanitary Report persuade tight-fisted ratepayers to back clean water?",
           "options": [
-            "He proved plagues from street filth raised poor taxes and cut worker lives",
+            "He proved epidemics from street filth cost poor taxes and shortened working lives",
             "He warned ratepayers that Asiatic cholera came purely from factory coal smoke",
             "He threatened to fine landlords who refused to pave private courtyard gardens",
             "He showed rural Rutland towns had twice as many open cesspools as Leeds"
           ],
-          "answer": "He proved plagues from street filth raised poor taxes and cut worker lives",
-          "a": "He proved plagues from street filth raised poor taxes and cut worker lives",
+          "answer": "He proved epidemics from street filth cost poor taxes and shortened working lives",
+          "a": "He proved epidemics from street filth cost poor taxes and shortened working lives",
           "explanation": "By linking open sewage to soaring Poor Law bills and halved urban lifespans, Chadwick argued sanitation saved money as well as lives."
         },
         {
@@ -4365,13 +4363,13 @@ export default {
           "question": "What economic argument did Edwin Chadwick make to convince ratepayers to fund clean municipal water?",
           "q": "What economic argument did Edwin Chadwick make to convince ratepayers to fund clean municipal water?",
           "options": [
-            "Clean pipes would save cash and prevent poverty",
+            "Clean municipal water would save national wealth and prevent poverty",
             "Private water companies would pay triple annual dividends to landowners",
             "Underground brick sewers would power cotton spinning mule engines",
             "Cleaner urban rivers would boost British Atlantic salmon exports"
           ],
-          "answer": "Clean pipes would save cash and prevent poverty",
-          "a": "Clean pipes would save cash and prevent poverty",
+          "answer": "Clean municipal water would save national wealth and prevent poverty",
+          "a": "Clean municipal water would save national wealth and prevent poverty",
           "explanation": "Chadwick argued that preventing epidemic deaths of breadwinners would reduce Poor Law costs and save national wealth."
         },
         {
@@ -4395,11 +4393,11 @@ export default {
           "options": [
             "Moved Parliament permanently to Manchester",
             "Sealed every window frame with liquorice wax",
-            "Soaked hall drapes in chloride of lime",
+            "Soaked Commons curtains in chloride of lime",
             "Burned scented coal inside the inner courtyard"
           ],
-          "answer": "Soaked hall drapes in chloride of lime",
-          "a": "Soaked hall drapes in chloride of lime",
+          "answer": "Soaked Commons curtains in chloride of lime",
+          "a": "Soaked Commons curtains in chloride of lime",
           "explanation": "Fearing disease, officials soaked Parliament’s curtains in chloride disinfectant against the foul river stench."
         },
         {
@@ -4426,13 +4424,13 @@ export default {
           "question": "Why did Parliament finally fund London's underground sewers in 1858 after ten years of delay?",
           "q": "Why did Parliament finally fund London's underground sewers in 1858 after ten years of delay?",
           "options": [
-            "Heatwave fumes from cooked Thames sewage drove fleeing MPs to vote funds",
+            "Heatwave fumes from fermented Thames waste drove fleeing MPs to vote funds",
             "Royal navy officers threatened to close London docks unless waterworks were built",
             "Edwin Chadwick led striking sewer builders to block Whitehall for eighteen days",
             "Clean rural water wells ran dry across Kent during the July heatwave"
           ],
-          "answer": "Heatwave fumes from cooked Thames sewage drove fleeing MPs to vote funds",
-          "a": "Heatwave fumes from cooked Thames sewage drove fleeing MPs to vote funds",
+          "answer": "Heatwave fumes from fermented Thames waste drove fleeing MPs to vote funds",
+          "a": "Heatwave fumes from fermented Thames waste drove fleeing MPs to vote funds",
           "explanation": "When the 1858 heatwave filled Westminster Palace with raw sewage stench, politicians abandoned delay and approved £3 million within eighteen days."
         }
       ],
@@ -4936,8 +4934,7 @@ export default {
             "label": "Great Stink & Bazalgette Sewers"
           }
         ]
-      },
-      "narrative_audio_pending": true
+      }
     },
     {
       "id": "lesson_4",
@@ -5073,7 +5070,7 @@ export default {
           "question": "Why did northern weavers smash steam looms under \"General Ned Ludd\"?",
           "questionHeading": "Why did northern weavers smash steam looms under \"General Ned Ludd\"?",
           "focusClue": "Why did northern weavers smash steam looms under \"General Ned Ludd\"?",
-          "prose_hash": "ee77de5be8"
+          "prose_hash": "3b05ae949c"
         },
         {
           "step": 2,
@@ -5106,7 +5103,7 @@ export default {
           "question": "What happened when 60,000 peaceful protesters met in Manchester in 1819?",
           "questionHeading": "What happened when 60,000 peaceful protesters met in Manchester in 1819?",
           "focusClue": "What happened when 60,000 peaceful protesters met in Manchester in 1819?",
-          "prose_hash": "36914f87a6"
+          "prose_hash": "cecbb44fdc"
         },
         {
           "step": 3,
@@ -5139,7 +5136,7 @@ export default {
           "question": "Why did \"Captain Swing\" farmworkers burn hayricks and smash machines?",
           "questionHeading": "Why did \"Captain Swing\" farmworkers burn hayricks and smash machines?",
           "focusClue": "Why did \"Captain Swing\" farmworkers burn hayricks and smash machines?",
-          "prose_hash": "774ba2a372"
+          "prose_hash": "bf9546f4b1"
         },
         {
           "step": 4,
@@ -5172,7 +5169,7 @@ export default {
           "question": "How harshly did the 1830 Winchester trials punish Hampshire rioters?",
           "questionHeading": "How harshly did the 1830 Winchester trials punish Hampshire rioters?",
           "focusClue": "How harshly did the 1830 Winchester trials punish Hampshire rioters?",
-          "prose_hash": "0ed50e2fd2"
+          "prose_hash": "08374d62cc"
         },
         {
           "step": 5,
@@ -5205,7 +5202,7 @@ export default {
           "question": "Why did sentencing six Tolpuddle union men spark giant London marches?",
           "questionHeading": "Why did sentencing six Tolpuddle union men spark giant London marches?",
           "focusClue": "Why did sentencing six Tolpuddle union men spark giant London marches?",
-          "prose_hash": "7001b63afd"
+          "prose_hash": "411f0053ca"
         }
       ],
       "causal_domino_spine": {
@@ -5220,12 +5217,12 @@ export default {
             "tag": "🔨 LUDDITE REVOLT",
             "para_ref": "[4.1]",
             "question": "Why did northern weavers smash steam looms under \"General Ned Ludd\"?",
-            "trigger": "Night bands under General Ned Ludd smashed looms until 12,000 troops enforced the 1812 Frame-Breaking Act.",
-            "desc": "Night bands under General Ned Ludd smashed looms until 12,000 troops enforced the 1812 Frame-Breaking Act.",
+            "trigger": "Skilled textile croppers formed nocturnal bands under \"General Ludd,\" using sledgehammers to destroy wage-cutting powerlooms.",
+            "desc": "[4.1] Skilled textile croppers formed nocturnal bands under \"General Ludd,\" using sledgehammers to destroy wage-cutting powerlooms.",
             "connective": "Prompted Parliament to station 12,000 troops in the industrial north and pass the 1812 Frame Breaking Act making machine destruction a capital crime.",
             "because": "Steam-powered machines flooded workshops with cheap goods, cutting artisan cloth workers’ wages to starvation levels.",
             "therefore": "Workers turned to direct industrial sabotage as their only weapon to defend their trade and families from destitution.",
-            "prose_hash": "ee77de5be8"
+            "prose_hash": "3b05ae949c"
           },
           {
             "step": 2,
@@ -5235,12 +5232,12 @@ export default {
             "tag": "⚔️ PETERLOO ATROCITY",
             "para_ref": "[4.2]",
             "question": "What happened when 60,000 peaceful protesters met in Manchester in 1819?",
-            "trigger": "Manchester Yeomanry charged 60,000 peaceful voters at Peterloo in 1819, killing eighteen before the Tory Six Acts.",
-            "desc": "Manchester Yeomanry charged 60,000 peaceful voters at Peterloo in 1819, killing eighteen before the Tory Six Acts.",
+            "trigger": "Mounted yeomanry cavalry charged 60,000 peaceful reformers at St Peter’s Field, Manchester, killing eighteen and wounding over 650.",
+            "desc": "[4.2] Mounted yeomanry cavalry charged 60,000 peaceful reformers at St Peter’s Field, Manchester, killing eighteen and wounding over 650.",
             "connective": "Galvanised national working-class solidarity while provoking the Tory government into passing the repressive Six Acts banning protest.",
             "because": "Magistrates panicked at the sight of disciplined working-class crowds demanding the vote and lower bread prices.",
             "therefore": "The massacre permanently stained the British government and convinced radicals that parliamentary reform was urgently required.",
-            "prose_hash": "36914f87a6"
+            "prose_hash": "cecbb44fdc"
           },
           {
             "step": 3,
@@ -5250,12 +5247,12 @@ export default {
             "tag": "🌾 SWING RIOTS",
             "para_ref": "[4.3]",
             "question": "Why did \"Captain Swing\" farmworkers burn hayricks and smash machines?",
-            "trigger": "Captain Swing labourers smashed threshing machines and burned ricks in 1830 seeking two shillings a day.",
-            "desc": "Captain Swing labourers smashed threshing machines and burned ricks in 1830 seeking two shillings a day.",
+            "trigger": "Starving farm hands swept across Hampshire and the Meon Valley, smashing threshing machines and burning landlords’ hayricks.",
+            "desc": "[4.3] Starving farm hands swept across Hampshire and the Meon Valley, smashing threshing machines and burning landlords’ hayricks.",
             "connective": "Spread terror among rural gentry and compelled parish vestries to temporarily promise living wages of two shillings a day.",
             "because": "Newly introduced mechanical threshing machines eliminated winter wages, leaving agricultural families facing workhouse starvation.",
             "therefore": "Rural farmworkers’ revolt engulfed southern England as labourers united under the threatening banner of \"Captain Swing.\"",
-            "prose_hash": "774ba2a372"
+            "prose_hash": "bf9546f4b1"
           },
           {
             "step": 4,
@@ -5265,12 +5262,12 @@ export default {
             "tag": "⚖️ STATE VENGEANCE",
             "para_ref": "[4.4]",
             "question": "How harshly did the 1830 Winchester trials punish Hampshire rioters?",
-            "trigger": "Winchester courts hanged nineteen-year-old Henry Cook and exiled over 400 Swing rioters to Australia.",
-            "desc": "Winchester courts hanged nineteen-year-old Henry Cook and exiled over 400 Swing rioters to Australia.",
+            "trigger": "Judges at Winchester Castle tried over 300 Hampshire rioters, hanging teenager Henry Cook and transporting over 100 men to Australia.",
+            "desc": "[4.4] Judges at Winchester Castle tried over 300 Hampshire rioters, hanging teenager Henry Cook and transporting over 100 men to Australia.",
             "connective": "Crushed rural revolt through judicial terror, tearing fathers from families to deter further challenges to landed property.",
             "because": "The Whig government sought to demonstrate unbending resolve and reassure panicked aristocrats that private property remained sacred.",
             "therefore": "Agricultural workers were silenced by fear of exile and the gallows, ending open machine-breaking across the county.",
-            "prose_hash": "0ed50e2fd2"
+            "prose_hash": "08374d62cc"
           },
           {
             "step": 5,
@@ -5280,12 +5277,12 @@ export default {
             "tag": "🤝 TOLPUDDLE VICTORY",
             "para_ref": "[4.5]",
             "question": "Why did sentencing six Tolpuddle union men spark giant London marches?",
-            "trigger": "Six Tolpuddle Martyrs got seven years’ exile until 100,000 union marchers forced royal pardons in 1836.",
-            "desc": "Six Tolpuddle Martyrs got seven years’ exile until 100,000 union marchers forced royal pardons in 1836.",
+            "trigger": "Six Dorset farm workers led by George Loveless were sentenced to seven years’ penal transportation for taking a friendly society oath.",
+            "desc": "[4.5] Six Dorset farm workers led by George Loveless were sentenced to seven years’ penal transportation for taking a friendly society oath.",
             "connective": "Provoked a massive 100,000-strong London demonstration and national petition, forcing the Crown to grant full pardons in 1836.",
             "because": "Landowners weaponised an obscure 1797 mutiny law to criminalise peaceful trade union collective bargaining.",
             "therefore": "Public outrage established the foundational legal right of British workers to organise trade unions without facing criminal exile.",
-            "prose_hash": "7001b63afd"
+            "prose_hash": "411f0053ca"
           }
         ]
       },
@@ -5347,21 +5344,21 @@ export default {
             "stage": 1,
             "tier": "schema",
             "question": "How did rapid urban building turn cramped northern courts into breeding grounds for filth?",
-            "answer": "Crowds beat drains while stingy landlords let raw waste soak into wells",
+            "answer": "Newcomers outnumbered drains while stingy landlords let raw waste seep into wells",
             "explanation": "Speculative builders packed airless houses without sewers, leaving uncollected courtyard waste to soak down into families' drinking water."
           },
           {
             "stage": 4,
             "tier": "schema",
             "question": "Why did the 1842 Sanitary Report persuade tight-fisted ratepayers to back clean water?",
-            "answer": "He proved plagues from street filth raised poor taxes and cut worker lives",
+            "answer": "He proved epidemics from street filth cost poor taxes and shortened working lives",
             "explanation": "By linking open sewage to soaring Poor Law bills and halved urban lifespans, Chadwick argued sanitation saved money as well as lives."
           },
           {
             "stage": 5,
             "tier": "schema",
             "question": "Why did Parliament finally fund London's underground sewers in 1858 after ten years of delay?",
-            "answer": "Heatwave fumes from cooked Thames sewage drove fleeing MPs to vote funds",
+            "answer": "Heatwave fumes from fermented Thames waste drove fleeing MPs to vote funds",
             "explanation": "When the 1858 heatwave filled Westminster Palace with raw sewage stench, politicians abandoned delay and approved £3 million within eighteen days."
           }
         ]
@@ -5415,7 +5412,7 @@ export default {
           "act": 1,
           "title": "The Sledgehammer of General Ludd (1811–1816)",
           "theme_heading": "The Sledgehammer of General Ludd (1811–1816)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Between 1811 and 1816, new powerlooms cut weekly pay from twenty-five shillings down to five for Nottinghamshire and Yorkshire weavers. Barred from forming legal unions, desperate cloth hands formed night bands called **Luddites**. They sent sharp warning notes signed by a made-up boss, **General Ned Ludd**.</p><p class=\"prose-p\">Swinging a heavy iron **sledgehammer** in midnight raids, masked Luddites broke only machines owned by bosses cutting pay. Scared ministers passed the **1812 Frame-Breaking Act**, making loom smashing a hanging crime. London sent twelve thousand redcoats north, more troops than Wellington led in Spain.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Between 1811 and 1816, new powerlooms triggered steep wage cuts from twenty-five to five shillings weekly for weavers in Nottinghamshire and Yorkshire. Banned from forming legal trade unions, desperate craftsmen organised secret night bands called Luddites. They sent warning letters signed by a mythical commander, General Ned Ludd.</p>\n<p class=\"prose-p\">Wielding a heavy iron sledgehammer in midnight raids, masked Luddites smashed only the mechanised frames of masters who undercut fair pay. Panicked ministers passed the capital 1812 Frame-Breaking Act, making machine-breaking a hanging offence. Westminster deployed twelve thousand soldiers across northern towns—more troops than Wellington commanded in Spain.</p>",
           "source": {
             "letter": "A",
             "title": "Source A (Rebel Declaration): Declaration of General Ned Ludd to the Framework Knitters (1811)",
@@ -5464,14 +5461,14 @@ export default {
             }
           ],
           "heading": "The Sledgehammer of General Ludd (1811–1816)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Between 1811 and 1816, new powerlooms cut weekly pay from twenty-five shillings down to five for Nottinghamshire and Yorkshire weavers. Barred from forming legal unions, desperate cloth hands formed night bands called **Luddites**. They sent sharp warning notes signed by a made-up boss, **General Ned Ludd**.</p><p class=\"prose-p\">Swinging a heavy iron **sledgehammer** in midnight raids, masked Luddites broke only machines owned by bosses cutting pay. Scared ministers passed the **1812 Frame-Breaking Act**, making loom smashing a hanging crime. London sent twelve thousand redcoats north, more troops than Wellington led in Spain.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Between 1811 and 1816, new powerlooms triggered steep wage cuts from twenty-five to five shillings weekly for weavers in Nottinghamshire and Yorkshire. Banned from forming legal trade unions, desperate craftsmen organised secret night bands called Luddites. They sent warning letters signed by a mythical commander, General Ned Ludd.</p>\n<p class=\"prose-p\">Wielding a heavy iron sledgehammer in midnight raids, masked Luddites smashed only the mechanised frames of masters who undercut fair pay. Panicked ministers passed the capital 1812 Frame-Breaking Act, making machine-breaking a hanging offence. Westminster deployed twelve thousand soldiers across northern towns—more troops than Wellington commanded in Spain.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Between 1811 and 1816, new powerlooms triggered steep wage cuts from twenty-five to five shillings weekly for weavers in Nottinghamshire and Yorkshire. Banned from forming legal trade unions, desperate craftsmen organised secret night bands called Luddites. They sent warning letters signed by a mythical commander, General Ned Ludd.</p>\n<p class=\"prose-p\">Wielding a heavy iron sledgehammer in midnight raids, masked Luddites smashed only the mechanised frames of masters who undercut fair pay. Panicked ministers passed the capital 1812 Frame-Breaking Act, making machine-breaking a hanging offence. Westminster deployed twelve thousand soldiers across northern towns—more troops than Wellington commanded in Spain.</p>"
         },
         {
           "act": 2,
           "title": "The Peterloo Massacre: Sabres at St Peter’s Field (August 1819)",
           "theme_heading": "The Peterloo Massacre: Sabres at St Peter’s Field (August 1819)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> By 1819, northern protesters sought the parliamentary **franchise** peacefully in daylight instead of breaking looms at night. On 16 August 1819, **sixty thousand** unarmed men, women, and children in Sunday coats filled St Peter's Field in Manchester. They cheered safely for votes and cheap bread under speaker Henry Hunt.</p><p class=\"prose-p\">Scared town judges sent in the **Manchester Yeomanry** (part-time mounted horse guards) to grab Hunt. Riders charged with drawn blades, killing **eighteen** people and hurting over six hundred in the **Peterloo Massacre**. Ministers backed the guards and passed the **Tory Six Acts** banning big rallies and taxing protest papers.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> By 1819, northern reformers sought parliamentary votes peacefully in broad daylight rather than raiding mills by night. On 16 August 1819, sixty thousand unarmed men, women, and children in Sunday best gathered on St Peter’s Field in Manchester. They rallied peacefully for votes and cheaper bread under radical speaker Henry Hunt.</p>\n<p class=\"prose-p\">Panicked local magistrates ordered the Manchester Yeomanry—amateur mounted volunteer cavalry—to ride in and arrest Hunt. Troopers charged with drawn sabres, killing eighteen people and injuring over six hundred in the \"Peterloo\" Massacre. Defending the magistrates, ministers passed the repressive Tory Six Acts banning mass rallies and taxing radical papers.</p>",
           "source": {
             "letter": "B",
             "title": "Source B (Satirical Print): George Cruikshank, The Massacre of Peterloo (1819)",
@@ -5519,7 +5516,7 @@ export default {
             }
           ],
           "heading": "The Peterloo Massacre: Sabres at St Peter’s Field (August 1819)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> By 1819, northern protesters sought the parliamentary **franchise** peacefully in daylight instead of breaking looms at night. On 16 August 1819, **sixty thousand** unarmed men, women, and children in Sunday coats filled St Peter's Field in Manchester. They cheered safely for votes and cheap bread under speaker Henry Hunt.</p><p class=\"prose-p\">Scared town judges sent in the **Manchester Yeomanry** (part-time mounted horse guards) to grab Hunt. Riders charged with drawn blades, killing **eighteen** people and hurting over six hundred in the **Peterloo Massacre**. Ministers backed the guards and passed the **Tory Six Acts** banning big rallies and taxing protest papers.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> By 1819, northern reformers sought parliamentary votes peacefully in broad daylight rather than raiding mills by night. On 16 August 1819, sixty thousand unarmed men, women, and children in Sunday best gathered on St Peter’s Field in Manchester. They rallied peacefully for votes and cheaper bread under radical speaker Henry Hunt.</p>\n<p class=\"prose-p\">Panicked local magistrates ordered the Manchester Yeomanry—amateur mounted volunteer cavalry—to ride in and arrest Hunt. Troopers charged with drawn sabres, killing eighteen people and injuring over six hundred in the \"Peterloo\" Massacre. Defending the magistrates, ministers passed the repressive Tory Six Acts banning mass rallies and taxing radical papers.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> By 1819, northern reformers sought parliamentary votes peacefully in broad daylight rather than raiding mills by night. On 16 August 1819, sixty thousand unarmed men, women, and children in Sunday best gathered on St Peter’s Field in Manchester. They rallied peacefully for votes and cheaper bread under radical speaker Henry Hunt.</p>\n<p class=\"prose-p\">Panicked local magistrates ordered the Manchester Yeomanry—amateur mounted volunteer cavalry—to ride in and arrest Hunt. Troopers charged with drawn sabres, killing eighteen people and injuring over six hundred in the \"Peterloo\" Massacre. Defending the magistrates, ministers passed the repressive Tory Six Acts banning mass rallies and taxing radical papers.</p>",
           "image": "/images/ks3_ind/ind_l4_b1_peterloo_dreadful_scene_1819.jpg",
           "image_alt": "Hand-coloured broadside engraving published 27 August 1819 by J. Evans & Sons titled A MEETING OF THE RADICAL REFORMERS on St Peter’s Place Manchester showing Henry Hunt arrested on the hustings beneath banners reading Vote by Ballot, Universal Suffrage, Annual Parliaments, and Female Union of Royton while cavalry sabre the crowd",
@@ -5529,7 +5526,7 @@ export default {
           "act": 3,
           "title": "Captain Swing & The Hampshire Harvest Riots (November 1830)",
           "theme_heading": "Captain Swing & The Hampshire Harvest Riots (November 1830)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> In hungry late 1830, misery hit southern farm villages in Hampshire, Berkshire, and Wiltshire. Hand-flail grain work had fed families through winter till landlords bought new **threshing machines**. Forced onto tiny parish hand-outs, farm hands faced stark hunger.</p><p class=\"prose-p\">Threat notes signed **Captain Swing** turned up on farm gates across the south. By night, masked labourers swung sledges to smash threshing gear and set landlords' hayricks burning in the dark. Not plotting revolt, starving workers simply asked for a living pay of **two shillings a day**.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> In the starvation winter and autumn of 1830, hunger spread south into the farming villages of Hampshire, Berkshire, and Wiltshire. Hand-flail threshing had long kept farmworkers paid through winter, until landowners bought mechanical threshing machines. Thrown onto meagre parish relief by wage cuts, rural families faced destitution.</p>\n<p class=\"prose-p\">Warning letters signed under the name Captain Swing appeared on landlords’ gates across southern England. By night, disguised farmhands used sledgehammers to smash threshing machines and set nocturnal arson fires to landlords’ hayricks across manor estates. Rather than plotting revolution, impoverished labourers demanded a living wage of two shillings a day.</p>",
           "source": {
             "letter": "C",
             "title": "Source C (Archival Document): The Threat of Captain Swing (National Archives HO 52/6, 1830)",
@@ -5646,14 +5643,14 @@ export default {
             }
           ],
           "heading": "Captain Swing & The Hampshire Harvest Riots (November 1830)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> In hungry late 1830, misery hit southern farm villages in Hampshire, Berkshire, and Wiltshire. Hand-flail grain work had fed families through winter till landlords bought new **threshing machines**. Forced onto tiny parish hand-outs, farm hands faced stark hunger.</p><p class=\"prose-p\">Threat notes signed **Captain Swing** turned up on farm gates across the south. By night, masked labourers swung sledges to smash threshing gear and set landlords' hayricks burning in the dark. Not plotting revolt, starving workers simply asked for a living pay of **two shillings a day**.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> In the starvation winter and autumn of 1830, hunger spread south into the farming villages of Hampshire, Berkshire, and Wiltshire. Hand-flail threshing had long kept farmworkers paid through winter, until landowners bought mechanical threshing machines. Thrown onto meagre parish relief by wage cuts, rural families faced destitution.</p>\n<p class=\"prose-p\">Warning letters signed under the name Captain Swing appeared on landlords’ gates across southern England. By night, disguised farmhands used sledgehammers to smash threshing machines and set nocturnal arson fires to landlords’ hayricks across manor estates. Rather than plotting revolution, impoverished labourers demanded a living wage of two shillings a day.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> In the starvation winter and autumn of 1830, hunger spread south into the farming villages of Hampshire, Berkshire, and Wiltshire. Hand-flail threshing had long kept farmworkers paid through winter, until landowners bought mechanical threshing machines. Thrown onto meagre parish relief by wage cuts, rural families faced destitution.</p>\n<p class=\"prose-p\">Warning letters signed under the name Captain Swing appeared on landlords’ gates across southern England. By night, disguised farmhands used sledgehammers to smash threshing machines and set nocturnal arson fires to landlords’ hayricks across manor estates. Rather than plotting revolution, impoverished labourers demanded a living wage of two shillings a day.</p>"
         },
         {
           "act": 4,
           "title": "The Winchester Special Assizes & State Vengeance (December 1830)",
           "theme_heading": "The Winchester Special Assizes & State Vengeance (December 1830)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Not one landlord or judge died in the **Swing Riots**, yet London answered broken wood gears with the rope. In December 1830, Special Judges sat inside **Winchester Great Hall** to try three hundred Hampshire farm workers. Scarlet-robed judges turned the ancient stone hall into a fearsome stage.</p><p class=\"prose-p\">Nineteen-year-old Micheldever ploughboy **Henry Cook** was publicly hanged at Winchester for hitting judge Bingham Baring during a scuffle. Across southern shires, courts sent over four hundred convicted farm hands in ships and chains to **Australia**, scaring villages into grim quiet.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Not one landlord or magistrate died during the Swing riots, yet Westminster answered smashed farm machinery with the gallows. In December 1830, Special Assize judges sat inside Winchester Great Hall to try three hundred Hampshire agricultural workers. Scarlet-robed judges turned the ancient courtroom into a stage for state retribution.</p>\n<p class=\"prose-p\">Nineteen-year-old Micheldever ploughboy Henry Cook was publicly hanged at Winchester for striking magistrate Bingham Baring during an argument. Across southern England, courts sentenced over four hundred convicted farm hands to Australian penal transportation in chains. Families wept at Portsmouth quaysides while courtroom terror silenced rural protest across southern counties.</p>",
           "source": {
             "letter": "D",
             "title": "Source D (Women’s Manifesto): Address of the Manchester Female Reform Society (July 1819)",
@@ -5701,7 +5698,7 @@ export default {
             }
           ],
           "heading": "The Winchester Special Assizes & State Vengeance (December 1830)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Not one landlord or judge died in the **Swing Riots**, yet London answered broken wood gears with the rope. In December 1830, Special Judges sat inside **Winchester Great Hall** to try three hundred Hampshire farm workers. Scarlet-robed judges turned the ancient stone hall into a fearsome stage.</p><p class=\"prose-p\">Nineteen-year-old Micheldever ploughboy **Henry Cook** was publicly hanged at Winchester for hitting judge Bingham Baring during a scuffle. Across southern shires, courts sent over four hundred convicted farm hands in ships and chains to **Australia**, scaring villages into grim quiet.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Not one landlord or magistrate died during the Swing riots, yet Westminster answered smashed farm machinery with the gallows. In December 1830, Special Assize judges sat inside Winchester Great Hall to try three hundred Hampshire agricultural workers. Scarlet-robed judges turned the ancient courtroom into a stage for state retribution.</p>\n<p class=\"prose-p\">Nineteen-year-old Micheldever ploughboy Henry Cook was publicly hanged at Winchester for striking magistrate Bingham Baring during an argument. Across southern England, courts sentenced over four hundred convicted farm hands to Australian penal transportation in chains. Families wept at Portsmouth quaysides while courtroom terror silenced rural protest across southern counties.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Not one landlord or magistrate died during the Swing riots, yet Westminster answered smashed farm machinery with the gallows. In December 1830, Special Assize judges sat inside Winchester Great Hall to try three hundred Hampshire agricultural workers. Scarlet-robed judges turned the ancient courtroom into a stage for state retribution.</p>\n<p class=\"prose-p\">Nineteen-year-old Micheldever ploughboy Henry Cook was publicly hanged at Winchester for striking magistrate Bingham Baring during an argument. Across southern England, courts sentenced over four hundred convicted farm hands to Australian penal transportation in chains. Families wept at Portsmouth quaysides while courtroom terror silenced rural protest across southern counties.</p>",
           "concept_widget": {
             "layout": "ripple",
@@ -5726,14 +5723,14 @@ export default {
               }
             ],
             "discussion_prompt": "Why did transportations succeed in silencing protesters in 1830 yet backfire publicly in 1834?",
-            "prose_hash": "fc10ca05f213"
+            "prose_hash": "a47bfc8efa74"
           }
         },
         {
           "act": 5,
           "title": "The Tolpuddle Martyrs & The Right to Combine (1834)",
           "theme_heading": "The Tolpuddle Martyrs & The Right to Combine (1834)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Four years on in 1834, six quiet farm workers in **Tolpuddle, Dorset**, tried lawful mutual help when weekly pay sank to seven shillings. Led by preacher George Loveless, they started a friendly union club to fight cuts. Nobody burned a stack or hurt one master.</p><p class=\"prose-p\">Scared judges dug up an old 1797 Navy **secret oaths law** to sentence all six **Tolpuddle Martyrs** to **seven years' penal exile** in Australia. Public anger sparked giant London marches by over a hundred thousand union hands bearing an 800,000-name scroll. Forced to bend in **1836**, the Crown gave full royal pardons.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Four years later in 1834, six peaceful farmworkers in Tolpuddle, Dorset, tried lawful mutual aid when wages fell to seven shillings a week. Led by Methodist preacher George Loveless, they formed a friendly society union to resist further cuts. Nobody smashed a barn or threatened a single landowner.</p>\n<p class=\"prose-p\">Alarmed magistrates dug up an obscure 1797 naval secret oaths law to condemn all six men to seven years’ penal exile in Australia. National outrage sparked massive London protest marches by over one hundred thousand trade unionists carrying an 800,000-signature petition. Forced to relent in 1836, the Crown granted the Tolpuddle Martyrs full royal pardons.</p>",
           "source": {
             "letter": "E",
             "title": "Source E (Trial Speech): George Loveless, Statement upon Sentencing at Dorchester Assizes (1834)",
@@ -5779,7 +5776,7 @@ export default {
             }
           ],
           "heading": "The Tolpuddle Martyrs & The Right to Combine (1834)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Four years on in 1834, six quiet farm workers in **Tolpuddle, Dorset**, tried lawful mutual help when weekly pay sank to seven shillings. Led by preacher George Loveless, they started a friendly union club to fight cuts. Nobody burned a stack or hurt one master.</p><p class=\"prose-p\">Scared judges dug up an old 1797 Navy **secret oaths law** to sentence all six **Tolpuddle Martyrs** to **seven years' penal exile** in Australia. Public anger sparked giant London marches by over a hundred thousand union hands bearing an 800,000-name scroll. Forced to bend in **1836**, the Crown gave full royal pardons.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Four years later in 1834, six peaceful farmworkers in Tolpuddle, Dorset, tried lawful mutual aid when wages fell to seven shillings a week. Led by Methodist preacher George Loveless, they formed a friendly society union to resist further cuts. Nobody smashed a barn or threatened a single landowner.</p>\n<p class=\"prose-p\">Alarmed magistrates dug up an obscure 1797 naval secret oaths law to condemn all six men to seven years’ penal exile in Australia. National outrage sparked massive London protest marches by over one hundred thousand trade unionists carrying an 800,000-signature petition. Forced to relent in 1836, the Crown granted the Tolpuddle Martyrs full royal pardons.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Four years later in 1834, six peaceful farmworkers in Tolpuddle, Dorset, tried lawful mutual aid when wages fell to seven shillings a week. Led by Methodist preacher George Loveless, they formed a friendly society union to resist further cuts. Nobody smashed a barn or threatened a single landowner.</p>\n<p class=\"prose-p\">Alarmed magistrates dug up an obscure 1797 naval secret oaths law to condemn all six men to seven years’ penal exile in Australia. National outrage sparked massive London protest marches by over one hundred thousand trade unionists carrying an 800,000-signature petition. Forced to relent in 1836, the Crown granted the Tolpuddle Martyrs full royal pardons.</p>",
           "image": "/images/ks3_ind/ind_l4_b4_tolpuddle_martyrs_march_1834.jpg",
           "image_alt": "Painted historical mural at Copenhagen Fields in Islington depicting 100,000 London trade unionists marching behind banners and a giant rolled petition to Westminster in April 1834 to demand a pardon for the six Tolpuddle Martyrs",
@@ -5942,13 +5939,13 @@ export default {
           "question": "Why did southern farmworkers in 1830 imitate northern machine breakers by using hammers at night?",
           "q": "Why did southern farmworkers in 1830 imitate northern machine breakers by using hammers at night?",
           "options": [
-            "Landlords bought gear that killed winter work and caused stark hunger",
+            "Landowners bought mechanical equipment that replaced winter flail work and caused destitution",
             "Landlords ordered rural labourers to march north and work in Manchester mills",
             "Parliament passed a special law banning parish relief across southern villages",
             "A rich harvest forced landowners to pay every farmhand two shillings daily"
           ],
-          "answer": "Landlords bought gear that killed winter work and caused stark hunger",
-          "a": "Landlords bought gear that killed winter work and caused stark hunger",
+          "answer": "Landowners bought mechanical equipment that replaced winter flail work and caused destitution",
+          "a": "Landowners bought mechanical equipment that replaced winter flail work and caused destitution",
           "explanation": "Like northern weavers facing powerlooms, southern farmhands saw mechanical threshers steal their essential winter income and fought back for a living wage."
         },
         {
@@ -6003,13 +6000,13 @@ export default {
           "question": "How did public reaction to the 1834 Tolpuddle sentences differ from the 1830 Winchester trials?",
           "q": "How did public reaction to the 1834 Tolpuddle sentences differ from the 1830 Winchester trials?",
           "options": [
-            "Public outrage and mass marches forced royal pardons instead of grim quiet",
+            "National outrage and mass union marches forced royal pardons instead of silent fear",
             "Angry farmhands burned Dorset courts until magistrates cancelled every transportation sentence",
             "George Loveless persuaded Tory judges to legalise secret oaths across coastal ports",
             "Southern magistrates hanged six peaceful unionists before London petitions reached Parliament"
           ],
-          "answer": "Public outrage and mass marches forced royal pardons instead of grim quiet",
-          "a": "Public outrage and mass marches forced royal pardons instead of grim quiet",
+          "answer": "National outrage and mass union marches forced royal pardons instead of silent fear",
+          "a": "National outrage and mass union marches forced royal pardons instead of silent fear",
           "explanation": "Whereas courtroom terror silenced southern villages in 1830, punishing peaceful Dorset unionists in 1834 sparked nationwide trade union protests that won pardons."
         },
         {
@@ -6547,8 +6544,7 @@ export default {
           "attribution": "George Loveless, Statement upon Sentencing at Dorchester Assizes (March 1834):",
           "extract": "“We have injured no man’s reputation, character, person, or property. We were uniting together to preserve ourselves, our wives, and our children from utter starvation, having had our wages reduced from nine shillings to six shillings a week. We have violated no just law, and if we are to be transported for seeking an honest living, we submit to our fate in the firm belief that justice will one day prevail.”"
         }
-      },
-      "narrative_audio_pending": true
+      }
     },
     {
       "id": "lesson_5",
@@ -6684,7 +6680,7 @@ export default {
           "question": "Why was Britain’s 1830 voting system unfair to big industrial cities?",
           "questionHeading": "Why was Britain’s 1830 voting system unfair to big industrial cities?",
           "focusClue": "Why was Britain’s 1830 voting system unfair to big industrial cities?",
-          "prose_hash": "65425e108f"
+          "prose_hash": "8a78bb19a4"
         },
         {
           "step": 2,
@@ -6717,7 +6713,7 @@ export default {
           "question": "How did the Bristol riots and 1832 bank run force the Lords to yield?",
           "questionHeading": "How did the Bristol riots and 1832 bank run force the Lords to yield?",
           "focusClue": "How did the Bristol riots and 1832 bank run force the Lords to yield?",
-          "prose_hash": "47df0295d3"
+          "prose_hash": "752201792d"
         },
         {
           "step": 3,
@@ -6750,7 +6746,7 @@ export default {
           "question": "Why did working-class labourers feel betrayed by the 1832 Reform Act?",
           "questionHeading": "Why did working-class labourers feel betrayed by the 1832 Reform Act?",
           "focusClue": "Why did working-class labourers feel betrayed by the 1832 Reform Act?",
-          "prose_hash": "878870ad99"
+          "prose_hash": "add19094de"
         },
         {
           "step": 4,
@@ -6783,7 +6779,7 @@ export default {
           "question": "What six democratic changes did the 1838 People’s Charter demand?",
           "questionHeading": "What six democratic changes did the 1838 People’s Charter demand?",
           "focusClue": "What six democratic changes did the 1838 People’s Charter demand?",
-          "prose_hash": "9aa3a54b4d"
+          "prose_hash": "7c4c701dd1"
         },
         {
           "step": 5,
@@ -6816,7 +6812,7 @@ export default {
           "question": "How did the 1872 Ballot Act protect voters from bullying by landlords?",
           "questionHeading": "How did the 1872 Ballot Act protect voters from bullying by landlords?",
           "focusClue": "How did the 1872 Ballot Act protect voters from bullying by landlords?",
-          "prose_hash": "1909bf5576"
+          "prose_hash": "b238f42d08"
         }
       ],
       "causal_domino_spine": {
@@ -6831,12 +6827,12 @@ export default {
             "tag": "🏛️ ROTTEN BOROUGHS",
             "para_ref": "[5.1]",
             "question": "Why was Britain’s 1830 voting system unfair to big industrial cities?",
-            "trigger": "Fewer than 5% of adults voted while deserted rotten boroughs like Old Sarum outvoted Manchester and Leeds.",
-            "desc": "Fewer than 5% of adults voted while deserted rotten boroughs like Old Sarum outvoted Manchester and Leeds.",
+            "trigger": "Less than 5% of adult men could vote, while depopulated rural \"rotten boroughs\" like Old Sarum sent two MPs to Westminster.",
+            "desc": "[5.1] Less than 5% of adult men could vote, while depopulated rural \"rotten boroughs\" like Old Sarum sent two MPs to Westminster.",
             "connective": "Denied growing industrial cities like Manchester, Birmingham, and Leeds any parliamentary representation whatsoever.",
             "because": "Constituency boundaries had remained virtually unchanged since the Middle Ages, preserving aristocratic landowner dominance.",
             "therefore": "The electoral system was widely condemned as an unrepresentative, corrupt oligarchy that ignored industrial reality.",
-            "prose_hash": "65425e108f"
+            "prose_hash": "8a78bb19a4"
           },
           {
             "step": 2,
@@ -6846,12 +6842,12 @@ export default {
             "tag": "🔥 POPULAR REVOLT",
             "para_ref": "[5.2]",
             "question": "How did the Bristol riots and 1832 bank run force the Lords to yield?",
-            "trigger": "Bristol riots and a 1832 run on Bank gold forced the Tory House of Lords to yield on reform.",
-            "desc": "Bristol riots and a 1832 run on Bank gold forced the Tory House of Lords to yield on reform.",
+            "trigger": "Lords rejection of reform sparked violent riots in Bristol and a national bank run withdrawing £1.6 million in gold sovereigns.",
+            "desc": "[5.2] Lords rejection of reform sparked violent riots in Bristol and a national bank run withdrawing £1.6 million in gold sovereigns.",
             "connective": "Brought Britain to the edge of financial collapse and revolution, forcing King William IV and Tory lords to surrender.",
             "because": "Middle-class organizers threatened economic strikes while working-class crowds burned down bishops’ palaces and prisons.",
             "therefore": "The monarch promised to create hundreds of new peers, compelling the House of Lords to pass the Reform Bill.",
-            "prose_hash": "47df0295d3"
+            "prose_hash": "752201792d"
           },
           {
             "step": 3,
@@ -6861,12 +6857,12 @@ export default {
             "tag": "📜 1832 REFORM ACT",
             "para_ref": "[5.3]",
             "question": "Why did working-class labourers feel betrayed by the 1832 Reform Act?",
-            "trigger": "The 1832 Great Reform Act ended 56 rotten boroughs and gave mill bosses the vote while barring manual workers.",
-            "desc": "The 1832 Great Reform Act ended 56 rotten boroughs and gave mill bosses the vote while barring manual workers.",
+            "trigger": "The 1832 Act abolished 56 rotten boroughs and enfranchised industrial cities, but restricted the vote to wealthy £10 householders.",
+            "desc": "[5.3] The 1832 Act abolished 56 rotten boroughs and enfranchised industrial cities, but restricted the vote to wealthy £10 householders.",
             "connective": "Enfranchised middle-class factory owners while deliberately shutting out the working-class labourers who fought for the reform.",
             "because": "Whig politicians sought to cement middle-class support for the constitution while denying poor workers the vote.",
             "therefore": "Disillusioned working-class reformers denounced the settlement as a \"Great Betrayal,\" turning to militant political campaigning.",
-            "prose_hash": "878870ad99"
+            "prose_hash": "add19094de"
           },
           {
             "step": 4,
@@ -6876,12 +6872,12 @@ export default {
             "tag": "✊ THE PEOPLE’S CHARTER",
             "para_ref": "[5.4]",
             "question": "What six democratic changes did the 1838 People’s Charter demand?",
-            "trigger": "William Lovett’s 1838 People’s Charter united millions behind six democratic demands despite three rejected petitions.",
-            "desc": "William Lovett’s 1838 People’s Charter united millions behind six democratic demands despite three rejected petitions.",
+            "trigger": "Working-class leaders drafted the People’s Charter, demanding universal male suffrage, the secret ballot, and salaries for MPs.",
+            "desc": "[5.4] Working-class leaders drafted the People’s Charter, demanding universal male suffrage, the secret ballot, and salaries for MPs.",
             "connective": "Mobilised millions behind monster petitions of over three million signatures, creating Britain’s first mass working-class party.",
             "because": "Workers realised that factory acts, wage protections, and social justice could only be achieved through parliamentary power.",
             "therefore": "Although Parliament repeatedly rejected the petitions, Chartism permanently trained generations of working-class democratic leaders.",
-            "prose_hash": "9aa3a54b4d"
+            "prose_hash": "7c4c701dd1"
           },
           {
             "step": 5,
@@ -6891,12 +6887,12 @@ export default {
             "tag": "🗳️ SECRET BALLOT",
             "para_ref": "[5.5]",
             "question": "How did the 1872 Ballot Act protect voters from bullying by landlords?",
-            "trigger": "The 1872 Secret Ballot Act replaced open hustings with private booths to stop landlord eviction and sacking.",
-            "desc": "The 1872 Secret Ballot Act replaced open hustings with private booths to stop landlord eviction and sacking.",
+            "trigger": "Parliament abolished open hustings and introduced confidential paper voting in private booths, sealed with wax at Pontefract.",
+            "desc": "[5.5] Parliament abolished open hustings and introduced confidential paper voting in private booths, sealed with wax at Pontefract.",
             "connective": "Destroyed landlord and employer electoral intimidation, allowing working men to vote freely without fear of eviction or dismissal.",
             "because": "Open voting allowed wealthy elites to bribe voters with alcohol or punish tenants who refused to back the landlord’s choice.",
             "therefore": "The Secret Ballot Act completed a vital democratic pillar, establishing the private voting rights enjoyed in Britain today.",
-            "prose_hash": "1909bf5576"
+            "prose_hash": "b238f42d08"
           }
         ]
       },
@@ -6965,14 +6961,14 @@ export default {
             "stage": 3,
             "tier": "schema",
             "question": "Why did southern farmworkers in 1830 imitate northern machine breakers by using hammers at night?",
-            "answer": "Landlords bought gear that killed winter work and caused stark hunger",
+            "answer": "Landowners bought mechanical equipment that replaced winter flail work and caused destitution",
             "explanation": "Like northern weavers facing powerlooms, southern farmhands saw mechanical threshers steal their essential winter income and fought back for a living wage."
           },
           {
             "stage": 4,
             "tier": "schema",
             "question": "How did public reaction to the 1834 Tolpuddle sentences differ from the 1830 Winchester trials?",
-            "answer": "Public outrage and mass marches forced royal pardons instead of grim quiet",
+            "answer": "National outrage and mass union marches forced royal pardons instead of silent fear",
             "explanation": "Whereas courtroom terror silenced southern villages in 1830, punishing peaceful Dorset unionists in 1834 sparked nationwide trade union protests that won pardons."
           }
         ]
@@ -7026,7 +7022,7 @@ export default {
           "act": 1,
           "title": "The Rotten Oligarchy: Old Sarum & The Unrepresented Cities (1800–1830)",
           "theme_heading": "The Rotten Oligarchy: Old Sarum & The Unrepresented Cities (1800–1830)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across Britain in 1830, voting followed a broken medieval map, letting under five percent of adults vote. Rich landlords owned Westminster through empty mounds called **rotten boroughs** that still sent **two MPs** each. Empty **Old Sarum** in Wiltshire and **Newtown** on the Isle of Wight sent MPs with almost zero voters.</p><p class=\"prose-p\">Meanwhile, huge factory cities **Manchester, Birmingham, and Leeds** had zero MPs inside the Commons. Millions of city dwellers (mill bosses and workers alike) had no say at Westminster while quiet sheep pastures outvoted Britain's greatest workshop towns.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across Britain in 1830, elections followed an outdated medieval map, leaving under five percent of adults able to vote. Wealthy landed aristocrats monopolised Westminster through deserted medieval mounds called rotten boroughs that still returned two MPs each. Empty Old Sarum in Wiltshire and Newtown on the Isle of Wight sent two MPs apiece with virtually zero voters.</p>\n<p class=\"prose-p\">Meanwhile, booming industrial giants Manchester, Birmingham, and Leeds had zero MPs in the House of Commons. Millions of urban residents—both mill owners and manual workers—were denied parliamentary representation. Quiet sheep pastures carried louder political weight at Westminster than Britain’s greatest manufacturing cities.</p>",
           "source": {
             "letter": "A",
             "title": "Source A (Cartographic Record): Parliamentary Representation Map of Rotten Boroughs (1832)",
@@ -7068,7 +7064,7 @@ export default {
             }
           ],
           "heading": "The Rotten Oligarchy: Old Sarum & The Unrepresented Cities (1800–1830)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across Britain in 1830, voting followed a broken medieval map, letting under five percent of adults vote. Rich landlords owned Westminster through empty mounds called **rotten boroughs** that still sent **two MPs** each. Empty **Old Sarum** in Wiltshire and **Newtown** on the Isle of Wight sent MPs with almost zero voters.</p><p class=\"prose-p\">Meanwhile, huge factory cities **Manchester, Birmingham, and Leeds** had zero MPs inside the Commons. Millions of city dwellers (mill bosses and workers alike) had no say at Westminster while quiet sheep pastures outvoted Britain's greatest workshop towns.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across Britain in 1830, elections followed an outdated medieval map, leaving under five percent of adults able to vote. Wealthy landed aristocrats monopolised Westminster through deserted medieval mounds called rotten boroughs that still returned two MPs each. Empty Old Sarum in Wiltshire and Newtown on the Isle of Wight sent two MPs apiece with virtually zero voters.</p>\n<p class=\"prose-p\">Meanwhile, booming industrial giants Manchester, Birmingham, and Leeds had zero MPs in the House of Commons. Millions of urban residents—both mill owners and manual workers—were denied parliamentary representation. Quiet sheep pastures carried louder political weight at Westminster than Britain’s greatest manufacturing cities.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across Britain in 1830, elections followed an outdated medieval map, leaving under five percent of adults able to vote. Wealthy landed aristocrats monopolised Westminster through deserted medieval mounds called rotten boroughs that still returned two MPs each. Empty Old Sarum in Wiltshire and Newtown on the Isle of Wight sent two MPs apiece with virtually zero voters.</p>\n<p class=\"prose-p\">Meanwhile, booming industrial giants Manchester, Birmingham, and Leeds had zero MPs in the House of Commons. Millions of urban residents—both mill owners and manual workers—were denied parliamentary representation. Quiet sheep pastures carried louder political weight at Westminster than Britain’s greatest manufacturing cities.</p>",
           "image": "/images/industrialisation_and_empire/maps/ind_map_l5_rotten_boroughs_protest_reform_1819_1872.svg",
           "image_alt": "KS3 Year 8 historical GIS map of Great Britain (1819–1872) showing rotten boroughs at Old Sarum and Dunwich, unrepresented industrial cities, the Peterloo Massacre, Hampshire Captain Swing and Tolpuddle protest, the 1831 Bristol Reform Riots, London Chartism, and the 1872 Secret Ballot Act",
@@ -7228,7 +7224,7 @@ export default {
           "act": 2,
           "title": "Bristol in Flames & The Days of May (1831–1832)",
           "theme_heading": "Bristol in Flames & The Days of May (1831–1832)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In October 1831, Earl Grey brought forward a voting Reform Bill, yet the unelected **Tory House of Lords** threw it out. Nationwide fury burst out in **Bristol** riots, where crowds burned the Bishop's Palace and freed jailed reformers as big houses braced for revolt.</p><p class=\"prose-p\">When Wellington stalled reform again in May 1832's \"Days of May\", London tailor Francis Place aimed at the banks. Posters crying \"Stop the Duke, go for gold\" urged savers to drain **Bank of England** vaults. Faced with a panic bank run and King William IV threatening new pro-reform peers, Lords gave in.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In October 1831, Whig Prime Minister Earl Grey introduced a Reform Bill, but the unelected Tory House of Lords rejected it. Nationwide fury erupted in the Bristol Reform riots and fires, where crowds burned the Bishop’s Palace and Queen Square while freeing imprisoned radicals. Aristocratic estates braced for open revolution.</p>\n<p class=\"prose-p\">When the Duke of Wellington blocked reform again in the May 1832 \"Days of May\" crisis, Francis Place targeted the banks. Placards reading \"Stop the Duke, go for gold\" urged savers to drain Bank of England vaults. Faced with a panic bank run for gold and King William IV’s threat to create pro-reform peers, the Tory House of Lords surrendered.</p>",
           "source": {
             "letter": "B",
             "title": "Source B (Female Chartists): Address of the Female Political Union of Newcastle-upon-Tyne (9 February 1839)",
@@ -7276,7 +7272,7 @@ export default {
             }
           ],
           "heading": "Bristol in Flames & The Days of May (1831–1832)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In October 1831, Earl Grey brought forward a voting Reform Bill, yet the unelected **Tory House of Lords** threw it out. Nationwide fury burst out in **Bristol** riots, where crowds burned the Bishop's Palace and freed jailed reformers as big houses braced for revolt.</p><p class=\"prose-p\">When Wellington stalled reform again in May 1832's \"Days of May\", London tailor Francis Place aimed at the banks. Posters crying \"Stop the Duke, go for gold\" urged savers to drain **Bank of England** vaults. Faced with a panic bank run and King William IV threatening new pro-reform peers, Lords gave in.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In October 1831, Whig Prime Minister Earl Grey introduced a Reform Bill, but the unelected Tory House of Lords rejected it. Nationwide fury erupted in the Bristol Reform riots and fires, where crowds burned the Bishop’s Palace and Queen Square while freeing imprisoned radicals. Aristocratic estates braced for open revolution.</p>\n<p class=\"prose-p\">When the Duke of Wellington blocked reform again in the May 1832 \"Days of May\" crisis, Francis Place targeted the banks. Placards reading \"Stop the Duke, go for gold\" urged savers to drain Bank of England vaults. Faced with a panic bank run for gold and King William IV’s threat to create pro-reform peers, the Tory House of Lords surrendered.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In October 1831, Whig Prime Minister Earl Grey introduced a Reform Bill, but the unelected Tory House of Lords rejected it. Nationwide fury erupted in the Bristol Reform riots and fires, where crowds burned the Bishop’s Palace and Queen Square while freeing imprisoned radicals. Aristocratic estates braced for open revolution.</p>\n<p class=\"prose-p\">When the Duke of Wellington blocked reform again in the May 1832 \"Days of May\" crisis, Francis Place targeted the banks. Placards reading \"Stop the Duke, go for gold\" urged savers to drain Bank of England vaults. Faced with a panic bank run for gold and King William IV’s threat to create pro-reform peers, the Tory House of Lords surrendered.</p>",
           "image": "/images/ks3_ind/ind_l5_b1_queen_square_riot_1831_engraving.jpg",
           "image_alt": "Nineteenth-century wood engraving of the October 1831 Bristol Reform Riots in Queen Square showing mounted Dragoon Guards charging with drawn sabres past toppled furniture and fleeing crowds while Classical civic buildings blaze behind Ionic columns",
@@ -7286,7 +7282,7 @@ export default {
           "act": 3,
           "title": "The 1832 Great Reform Act: Triumph or \"Great Betrayal\"? (1832)",
           "theme_heading": "The 1832 Great Reform Act: Triumph or\"Great Betrayal\"? (1832)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Crowds rang church bells for the **1832 Great Reform Act** until ordinary workers read its tight rules. Parliament shut **fifty-six corrupt rotten boroughs** and handed MPs to rising northern hubs like Manchester, Birmingham, and Leeds at last.</p><p class=\"prose-p\">Yet city votes stayed locked behind a strict **ten-pound property qualification**, shutting out low-paid workers. **Middle-class factory masters** won the vote, leaving working hands out in the cold. Angry reformers slammed this split as the \"Great Betrayal\", since men who built the mills still lacked a vote.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Crowds rang church bells for the 1832 Great Reform Act until manual workers read its strict voting rules. Parliament abolished fifty-six corrupt rotten boroughs and granted long-overdue MPs to industrial cities including Manchester, Birmingham, and Leeds. Britain’s medieval parliamentary map had finally shifted toward the industrial north.</p>\n<p class=\"prose-p\">Yet borough voting stayed locked behind a strict ten-pound property qualification—a householder property rule barring low-paid workers. Middle-class factory masters gained the vote, while manual labourers suffered deliberate working-class exclusion. Radicals bitterly denounced this broken class alliance as the \"Great Betrayal\", since the men who built the mills still could not vote.</p>",
           "source": {
             "letter": "C",
             "id": "iae_l5_src_c",
@@ -7337,14 +7333,14 @@ export default {
             }
           ],
           "heading": "The 1832 Great Reform Act: Triumph or \"Great Betrayal\"? (1832)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Crowds rang church bells for the **1832 Great Reform Act** until ordinary workers read its tight rules. Parliament shut **fifty-six corrupt rotten boroughs** and handed MPs to rising northern hubs like Manchester, Birmingham, and Leeds at last.</p><p class=\"prose-p\">Yet city votes stayed locked behind a strict **ten-pound property qualification**, shutting out low-paid workers. **Middle-class factory masters** won the vote, leaving working hands out in the cold. Angry reformers slammed this split as the \"Great Betrayal\", since men who built the mills still lacked a vote.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Crowds rang church bells for the 1832 Great Reform Act until manual workers read its strict voting rules. Parliament abolished fifty-six corrupt rotten boroughs and granted long-overdue MPs to industrial cities including Manchester, Birmingham, and Leeds. Britain’s medieval parliamentary map had finally shifted toward the industrial north.</p>\n<p class=\"prose-p\">Yet borough voting stayed locked behind a strict ten-pound property qualification—a householder property rule barring low-paid workers. Middle-class factory masters gained the vote, while manual labourers suffered deliberate working-class exclusion. Radicals bitterly denounced this broken class alliance as the \"Great Betrayal\", since the men who built the mills still could not vote.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Crowds rang church bells for the 1832 Great Reform Act until manual workers read its strict voting rules. Parliament abolished fifty-six corrupt rotten boroughs and granted long-overdue MPs to industrial cities including Manchester, Birmingham, and Leeds. Britain’s medieval parliamentary map had finally shifted toward the industrial north.</p>\n<p class=\"prose-p\">Yet borough voting stayed locked behind a strict ten-pound property qualification—a householder property rule barring low-paid workers. Middle-class factory masters gained the vote, while manual labourers suffered deliberate working-class exclusion. Radicals bitterly denounced this broken class alliance as the \"Great Betrayal\", since the men who built the mills still could not vote.</p>"
         },
         {
           "act": 4,
           "title": "The People’s Charter: Six Points for Working-Class Power (1838–1848)",
           "theme_heading": "The People’s Charter: Six Points for Working-Class Power (1838–1848)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Cheated of the vote, London joiner William Lovett wrote the **People's Charter** in May 1838 to push working-class votes. Millions backed its **six radical democratic demands**: all-male votes, secret paper votes, yearly parliaments, and equal seat maps. It also sought pay for MPs and ended wealth rules so ordinary working men could stand.</p><p class=\"prose-p\">Backers called Chartists lit moorland torches at vast northern rallies. In 1839, 1842, and 1848, Chartists carried **three mammoth rejected petitions** signed by millions straight to Parliament. Though MPs binned all three rolls, Britain's first mass worker push proved ordinary citizens could rally together.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Outraged by exclusion, London cabinetmaker William Lovett drafted the People’s Charter in May 1838 to win working-class democracy. Millions backed its six radical democratic demands: universal male suffrage, the secret ballot, annual parliaments, and equal electoral districts. It also demanded salaries for MPs and the abolition of property requirements so ordinary working men could stand for election.</p>\n<p class=\"prose-p\">Supporters known as Chartists gathered at huge torchlit rallies across northern moors and mill towns. In 1839, 1842, and 1848, Chartists carried three mammoth petitions bearing millions of signatures to Parliament, though MPs rejected every one. MPs dismissed all three rolls, yet Britain’s first mass working-class movement proved ordinary people could organise nationally.</p>",
           "source": {
             "letter": "D",
             "title": "Source D (Visual Record): The Chartist Mass Demonstration at Kennington Common (1848)",
@@ -7389,14 +7385,14 @@ export default {
             }
           ],
           "heading": "The People’s Charter: Six Points for Working-Class Power (1838–1848)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Cheated of the vote, London joiner William Lovett wrote the **People's Charter** in May 1838 to push working-class votes. Millions backed its **six radical democratic demands**: all-male votes, secret paper votes, yearly parliaments, and equal seat maps. It also sought pay for MPs and ended wealth rules so ordinary working men could stand.</p><p class=\"prose-p\">Backers called Chartists lit moorland torches at vast northern rallies. In 1839, 1842, and 1848, Chartists carried **three mammoth rejected petitions** signed by millions straight to Parliament. Though MPs binned all three rolls, Britain's first mass worker push proved ordinary citizens could rally together.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Outraged by exclusion, London cabinetmaker William Lovett drafted the People’s Charter in May 1838 to win working-class democracy. Millions backed its six radical democratic demands: universal male suffrage, the secret ballot, annual parliaments, and equal electoral districts. It also demanded salaries for MPs and the abolition of property requirements so ordinary working men could stand for election.</p>\n<p class=\"prose-p\">Supporters known as Chartists gathered at huge torchlit rallies across northern moors and mill towns. In 1839, 1842, and 1848, Chartists carried three mammoth petitions bearing millions of signatures to Parliament, though MPs rejected every one. MPs dismissed all three rolls, yet Britain’s first mass working-class movement proved ordinary people could organise nationally.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Outraged by exclusion, London cabinetmaker William Lovett drafted the People’s Charter in May 1838 to win working-class democracy. Millions backed its six radical democratic demands: universal male suffrage, the secret ballot, annual parliaments, and equal electoral districts. It also demanded salaries for MPs and the abolition of property requirements so ordinary working men could stand for election.</p>\n<p class=\"prose-p\">Supporters known as Chartists gathered at huge torchlit rallies across northern moors and mill towns. In 1839, 1842, and 1848, Chartists carried three mammoth petitions bearing millions of signatures to Parliament, though MPs rejected every one. MPs dismissed all three rolls, yet Britain’s first mass working-class movement proved ordinary people could organise nationally.</p>"
         },
         {
           "act": 5,
           "title": "The Secret Ballot Act: The End of Landlord Intimidation (1872)",
           "theme_heading": "The Secret Ballot Act: The End of Landlord Intimidation (1872)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Winning a vote meant little while masters and landlords watched every hand call his choice aloud. Until 1872, polls stood on open wood stages called **public hustings**. Men had to shout their pick openly past rent clerks holding lease books and pub hosts pouring free ale.</p><p class=\"prose-p\">Prime Minister William Gladstone ended public stages with the **1872 Secret Ballot Act**. Tried first at Yorkshire's Pontefract poll, voters marked quiet cross votes inside **private booths** with liquorice wax seals. Safe from landlord eviction and dismissal, working men could vote freely in secret.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Winning the vote meant little while bosses and landowners watched every worker declare his choice aloud. Until 1872, elections took place on open wooden platforms called public hustings. Voters had to shout their choice publicly before estate agents holding rent books and tavern keepers pouring free beer.</p>\n<p class=\"prose-p\">Liberal Prime Minister William Gladstone’s government completed the abolition of public hustings through the 1872 Ballot Act. Tested first at the 1872 Pontefract by-election in Yorkshire, voters marked confidential paper ballots using private booths and liquorice wax seals. Guaranteed freedom from landlord eviction and dismissal, working voters could finally cast a quiet cross in secret.</p>",
           "source": {
             "letter": "E",
             "title": "Source E (Visual Record): The First Secret Ballot in the United Kingdom, Pontefract By-Election (1872)",
@@ -7438,7 +7434,7 @@ export default {
             }
           ],
           "heading": "The Secret Ballot Act: The End of Landlord Intimidation (1872)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Winning a vote meant little while masters and landlords watched every hand call his choice aloud. Until 1872, polls stood on open wood stages called **public hustings**. Men had to shout their pick openly past rent clerks holding lease books and pub hosts pouring free ale.</p><p class=\"prose-p\">Prime Minister William Gladstone ended public stages with the **1872 Secret Ballot Act**. Tried first at Yorkshire's Pontefract poll, voters marked quiet cross votes inside **private booths** with liquorice wax seals. Safe from landlord eviction and dismissal, working men could vote freely in secret.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Winning the vote meant little while bosses and landowners watched every worker declare his choice aloud. Until 1872, elections took place on open wooden platforms called public hustings. Voters had to shout their choice publicly before estate agents holding rent books and tavern keepers pouring free beer.</p>\n<p class=\"prose-p\">Liberal Prime Minister William Gladstone’s government completed the abolition of public hustings through the 1872 Ballot Act. Tested first at the 1872 Pontefract by-election in Yorkshire, voters marked confidential paper ballots using private booths and liquorice wax seals. Guaranteed freedom from landlord eviction and dismissal, working voters could finally cast a quiet cross in secret.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Winning the vote meant little while bosses and landowners watched every worker declare his choice aloud. Until 1872, elections took place on open wooden platforms called public hustings. Voters had to shout their choice publicly before estate agents holding rent books and tavern keepers pouring free beer.</p>\n<p class=\"prose-p\">Liberal Prime Minister William Gladstone’s government completed the abolition of public hustings through the 1872 Ballot Act. Tested first at the 1872 Pontefract by-election in Yorkshire, voters marked confidential paper ballots using private booths and liquorice wax seals. Guaranteed freedom from landlord eviction and dismissal, working voters could finally cast a quiet cross in secret.</p>",
           "image": "/images/ks3_ind/ind_l5_b4_hogarth_open_polling_hustings.jpg",
           "image_alt": "William Hogarth’s 1758 engraving THE POLLING, Plate III showing rival party agents crowding a raised open wooden hustings booth to intimidate, bribe, and coach voters swearing oaths in full public view of landlords and clerks",
@@ -7554,13 +7550,13 @@ export default {
           "question": "How did reformers finally break upper-chamber opposition during the 1832 crisis?",
           "q": "How did reformers finally break upper-chamber opposition during the 1832 crisis?",
           "options": [
-            "A gold bank run and threat of new peers forced Lords to give in",
+            "A threatened gold bank run and royal peer creation forced lords to surrender",
             "Manchester mill workers marched south and occupied Westminster Hall for three weeks",
             "Earl Grey paid rotten borough owners compensation to surrender their parliamentary seats",
             "Army regiments refused to guard aristocratic estates after riots in northern cities"
           ],
-          "answer": "A gold bank run and threat of new peers forced Lords to give in",
-          "a": "A gold bank run and threat of new peers forced Lords to give in",
+          "answer": "A threatened gold bank run and royal peer creation forced lords to surrender",
+          "a": "A threatened gold bank run and royal peer creation forced lords to surrender",
           "explanation": "Placards urging savers to drain Bank of England gold alongside the King's threat to pack the Lords broke aristocratic resistance."
         },
         {
@@ -7615,13 +7611,13 @@ export default {
           "question": "Why did Britain's first mass working-class movement emerge straight after the 1832 Great Reform Act?",
           "q": "Why did Britain's first mass working-class movement emerge straight after the 1832 Great Reform Act?",
           "options": [
-            "Property rules shut out workers and sparked mass rallies for male votes",
+            "Property rules barred manual labourers and sparked mass rallies for universal male suffrage",
             "Middle-class factory masters asked manual labourers to abolish all MPs' salaries",
             "New northern MPs immediately passed the secret ballot for every rural tenant",
             "Abolishing rotten boroughs left southern sheep pastures without local parish churches"
           ],
-          "answer": "Property rules shut out workers and sparked mass rallies for male votes",
-          "a": "Property rules shut out workers and sparked mass rallies for male votes",
+          "answer": "Property rules barred manual labourers and sparked mass rallies for universal male suffrage",
+          "a": "Property rules barred manual labourers and sparked mass rallies for universal male suffrage",
           "explanation": "Because the 1832 Act enfranchised middle-class property owners while shutting out workers, Chartists organised nationally to demand universal male suffrage and equal rights."
         },
         {
@@ -7704,13 +7700,13 @@ export default {
           "question": "Why did winning the vote remain hollow for many workers until the 1872 Ballot Act?",
           "q": "Why did winning the vote remain hollow for many workers until the 1872 Ballot Act?",
           "options": [
-            "Shouting choices before rent clerks and landlords risked eviction and dismissal",
+            "Public shouting let bosses and estate agents punish workers who voted against them",
             "Parliament required voters to pay ten pounds every time they entered polling booths",
             "Chartist petitions banned rural farmhands from voting in county elections",
             "Local tavern keepers locked ballot boxes until landlords approved each paper slip"
           ],
-          "answer": "Shouting choices before rent clerks and landlords risked eviction and dismissal",
-          "a": "Shouting choices before rent clerks and landlords risked eviction and dismissal",
+          "answer": "Public shouting let bosses and estate agents punish workers who voted against them",
+          "a": "Public shouting let bosses and estate agents punish workers who voted against them",
           "explanation": "Before private booths and sealed ballots arrived in 1872, open voting exposed tenants and mill hands to economic retaliation from landlords and employers."
         },
         {
@@ -8225,8 +8221,7 @@ export default {
           "author": "High-Politics Establishment Perspective",
           "extract": "“Whig ministers passed the 1832 Act to bring in £10 middle-class mill owners, deliberately shut out workers, and held off secret ballots until Gladstone’s 1872 ministry.”"
         }
-      },
-      "narrative_audio_pending": true
+      }
     }
   ],
   "glossary": [
@@ -8885,6 +8880,5 @@ export default {
     "curriculum_focus": "KS3 National Curriculum: Ideas, political power, industry and empire: Britain, 1745–1901 (Britain as the first industrial nation, local history depth study, factory reform, public health, working-class protest, and franchise extension).",
     "disciplinary_threads": "Causation & Consequence, Local-to-National Historical Significance, Evidential Provenance Scrutiny, and Change & Continuity.",
     "non_specialist_summary": "This Year 8 unit investigates how coal, rotary steam engines, and Hampshire wrought iron turned rural Britain into the world's first industrial powerhouse between 1750 and 1900—and at what human cost. Grounded locally in Henry Cort's Funtley Ironworks, Portsmouth Dockyard, and the 1830 Hampshire Swing Riots alongside northern cotton mills and Manchester slums, pupils trace how ordinary working people campaigned, protested, and organised from Peterloo and Tolpuddle to the 1833 Factory Act and 1872 Secret Ballot."
-  },
-  "narrative_audio_pending": true
+  }
 };

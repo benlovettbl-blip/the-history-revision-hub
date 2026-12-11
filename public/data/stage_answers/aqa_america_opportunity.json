@@ -5,21 +5,21 @@
     "aqa_america_opportunity_l01": [
       {
         "stage": 1,
-        "prose_hash": "27efda4571",
-        "prose_fp": "304a4411",
+        "prose_hash": "5395834c8f",
+        "prose_fp": "e519a4da",
         "question_hash": "be4ccc3dd8",
         "passage": [
           {
             "hint": "Moving assembly line",
-            "bullet": "Between 1920 and 1929, a booming US economy lifted factory output by half."
+            "bullet": "Henry Ford fitted one part per worker on moving lines → turned out a Model T every ten seconds"
           },
           {
             "hint": "Much cheaper cars",
-            "bullet": "At the heart of this economic ‘boom’ stood Detroit car maker Henry Ford."
+            "bullet": "Mass production cut Model T prices from $850 to $295 → nearly 26 million cars filled US streets"
           },
           {
             "hint": "Boost to other trades",
-            "bullet": "On his moving assembly line, each worker fitted one exact part."
+            "bullet": "Car building created four million jobs → lifted demand for steel, rubber, glass, petrol, and paved roads"
           }
         ],
         "context": [
@@ -46,25 +46,25 @@
             "stem": "Expanding car factories created ____________ million jobs across steel, ____________, glass, petrol, and concrete roads."
           }
         ],
-        "watch_out": "Henry Ford did not invent the motor car—his moving assembly."
+        "watch_out": "Henry Ford did not invent the motor car—his moving assembly line made cars cheap enough for ordinary families to buy."
       },
       {
         "stage": 2,
-        "prose_hash": "5c5d7b23d9",
-        "prose_fp": "b20030a0",
+        "prose_hash": "faf20f9e94",
+        "prose_fp": "5fd125f6",
         "question_hash": "4954dc3453",
         "passage": [
           {
             "hint": "Homes wired for power",
-            "bullet": "Cheap power sparked a wave of urban consumerism."
+            "bullet": "Wired homes jumped from a third to nearly 70% → families bought vacuum cleaners, fridges, and washing machines"
           },
           {
             "hint": "Glossy ads everywhere",
-            "bullet": "Between 1920 and 1929, wired homes jumped from one-third to nearly seventy per cent."
+            "bullet": "Billboards, magazines, and radio ads promised status and happiness → turned cautious savers into eager shoppers"
           },
           {
             "hint": "Buy now pay later",
-            "bullet": "Families bought electric vacuum cleaners, washers, toasters."
+            "bullet": "Hire purchase let shoppers pay monthly instalments after small deposits → boosted sales while hiding family debt"
           }
         ],
         "context": [
@@ -95,21 +95,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "7f9c584809",
-        "prose_fp": "ec2a809f",
+        "prose_hash": "1bb101da3e",
+        "prose_fp": "a9f0de54",
         "question_hash": "d2d371747d",
         "passage": [
           {
             "hint": "Hands-off laissez-faire",
-            "bullet": "Three Republican presidents, Warren Harding, Calvin Coolidge, and Herbert Hoover, backed big business closely."
+            "bullet": "Republican presidents followed laissez-faire rules → kept trade unions, safety checks, and business laws weak"
           },
           {
             "hint": "High import taxes",
-            "bullet": "Under Coolidge’s rule that \"the business of America is business\", Republican policies kept control light."
+            "bullet": "The 1922 Fordney-McCumber Tariff taxed foreign imports → protected American makers from overseas rivals"
           },
           {
             "hint": "Tax cuts fuel shares",
-            "bullet": "First, laissez-faire kept state rules, trade unions, and safety checks weak so firms kept costs down."
+            "bullet": "Andrew Mellon cut taxes on the rich → investors poured spare cash into Wall Street shares"
           }
         ],
         "context": [
@@ -140,21 +140,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "a8b4a830b5",
-        "prose_fp": "277c2d51",
+        "prose_hash": "49d2e12e17",
+        "prose_fp": "5f5530ca",
         "question_hash": "8be34e25c5",
         "passage": [
           {
             "hint": "Too much farm food",
-            "bullet": "Outside Detroit and New York, huge groups were left behind as nearly half missed the boom."
+            "bullet": "European farms recovered and foreign tariffs blocked exports → left US wheat and cotton farmers with huge surpluses"
           },
           {
             "hint": "Farm incomes cut half",
-            "bullet": "Thirty million farmers faced deep pain after 1920."
+            "bullet": "Falling crop prices halved average farm pay → forced 600,000 rural families off their foreclosed land"
           },
           {
             "hint": "Old trades lose out",
-            "bullet": "Wartime demand had pushed them to borrow heavily for land and tractors."
+            "bullet": "Coal, New England textiles, and railways slumped → oil, electricity, rayon, and highways stole their customers"
           }
         ],
         "context": [
@@ -185,21 +185,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "667059e119",
-        "prose_fp": "02afb3f9",
+        "prose_hash": "0e0f33ef03",
+        "prose_fp": "f8105c75",
         "question_hash": "5112756104",
         "passage": [
           {
             "hint": "Widening pay gap",
-            "bullet": "By 1929, uneven prosperity and stark inequalities of wealth divided the United States in two."
+            "bullet": "Company profits jumped over 60% while wages crawled → the richest 5% took a third of national income"
           },
           {
             "hint": "Millions below comfort",
-            "bullet": "While firm profits jumped sixty per cent, average wages rose slowly."
+            "bullet": "Forty-two per cent of households earned under $1,500 a year → could not afford new boom goods"
           },
           {
             "hint": "Minority workers hit hardest",
-            "bullet": "The richest five per cent took one-third of all income."
+            "bullet": "Black sharecroppers, Great Migration newcomers, and immigrants got the lowest pay → faced constant factory layoffs"
           }
         ],
         "context": [
@@ -232,21 +232,21 @@
     "aqa_america_opportunity_l02": [
       {
         "stage": 1,
-        "prose_hash": "4bd48d8297",
-        "prose_fp": "0e90043b",
+        "prose_hash": "c38d0e1a49",
+        "prose_fp": "10287039",
         "question_hash": "00c99f51c5",
         "passage": [
           {
             "hint": "Harlem jazz explosion",
-            "bullet": "Higher city wages and shorter shifts sparked lively popular culture and commercial entertainment."
+            "bullet": "Black musicians brought jazz north to Chicago and Harlem → Duke Ellington and Bessie Smith thrilled city crowds"
           },
           {
             "hint": "Segregated jazz clubs",
-            "bullet": "Moving north, Black artists brought jazz from New Orleans to Chicago halls and New York’s Harlem Renaissance."
+            "bullet": "White audiences packed Harlem clubs like the Cotton Club → segregated doors still barred Black listeners"
           },
           {
             "hint": "Hollywood talkies arrive",
-            "bullet": "Stars like King Oliver, Louis Armstrong, Bessie Smith."
+            "bullet": "Cinema visits doubled past 100 million weekly by 1929 → The Jazz Singer launched sound talkies in 1927"
           }
         ],
         "context": [
@@ -277,21 +277,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "30bda137a5",
-        "prose_fp": "643faafc",
+        "prose_hash": "adcd661e39",
+        "prose_fp": "87558c19",
         "question_hash": "0aa7b914e7",
         "passage": [
           {
             "hint": "Nightly radio listening",
-            "bullet": "In 1920, few homes owned a set; by 1929, ten million gathered nightly by a family radio."
+            "bullet": "After KDKA aired in 1920, radio reached ten million homes → NBC linked stations for music, news, and ads"
           },
           {
             "hint": "Hero sports stars",
-            "bullet": "After Pittsburgh’s KDKA aired the first paid broadcast in 1920, six hundred stations joined networks like NBC."
+            "bullet": "Radio and cheap papers fuelled spectator sport → Babe Ruth and Jack Dempsey drew huge crowds and gates"
           },
           {
             "hint": "Cars bring freedom",
-            "bullet": "Homes heard live jazz, election talks, and adverts from coast to coast."
+            "bullet": "Affordable cars let young couples escape watchful parents → drove out to dance halls, cafés, and beaches"
           }
         ],
         "context": [
@@ -322,21 +322,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "ba841245c6",
-        "prose_fp": "80447dfd",
+        "prose_hash": "415f289d11",
+        "prose_fp": "c8a2c47b",
         "question_hash": "d139af02af",
         "passage": [
           {
             "hint": "Women win the vote",
-            "bullet": "In August 1920."
+            "bullet": "The Nineteenth Amendment won women the vote in August 1920 → marked a major legal step forward"
           },
           {
             "hint": "Office jobs multiply",
-            "bullet": "Work also shifted fast."
+            "bullet": "Employed women rose by a quarter to 10.6 million → worked as typists, telephone operators, teachers, and shop clerks"
           },
           {
             "hint": "Pay and vote limits",
-            "bullet": "Growing head offices, banks."
+            "bullet": "Women earned far less than men and missed top jobs → Jim Crow laws still barred Black women from voting"
           }
         ],
         "context": [
@@ -367,21 +367,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "9941543b21",
-        "prose_fp": "3f40980a",
+        "prose_hash": "1e182ca5ca",
+        "prose_fp": "49f0aea9",
         "question_hash": "58f74f6e0a",
         "passage": [
           {
             "hint": "Bold flapper fashion",
-            "bullet": "For young urban women, the 1920s brought bold social freedom."
+            "bullet": "Young city flappers swapped long skirts and corsets → wore knee-length dresses, bobbed hair, lipstick, and high heels"
           },
           {
             "hint": "Ditching family chaperones",
-            "bullet": "Called ‘flappers’, stylish women threw off tight corsets and long skirts for knee-length dresses."
+            "bullet": "Inspired by Clara Bow, flappers danced the Charleston → smoked, drank in speakeasies, and drove out alone"
           },
           {
             "hint": "Fierce moral backlash",
-            "bullet": "Copying film star Clara Bow, flappers danced the Charleston in noisy jazz clubs and drove out alone."
+            "bullet": "Divorces doubled by 1929 → rural pastors and the Anti-Flirt League condemned flapper habits as reckless immorality"
           }
         ],
         "context": [
@@ -412,21 +412,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "cc4cbdabfc",
-        "prose_fp": "e9d64d0b",
+        "prose_hash": "f8fd6a0b01",
+        "prose_fp": "9276e2b1",
         "question_hash": "b02751686f",
         "passage": [
           {
             "hint": "Hard rural housework",
-            "bullet": "Real evidence shows a sharp contrast between glossy urban freedom and rural or working-class reality."
+            "bullet": "Eighty-five per cent of farms lacked electricity or plumbing in 1929 → farm wives hauled water and scrubbed over wood stoves"
           },
           {
             "hint": "Sweatshops and kitchens",
-            "bullet": "Flapper life took spare cash, free time, and city privacy."
+            "bullet": "Immigrant mothers and Black women took hard low-paid work → laboured in textile mills, sweatshops, and white kitchens"
           },
           {
             "hint": "Traditional family roles",
-            "bullet": "Out in rural counties."
+            "bullet": "Flapper life required spare cash and free hours → most married women remained tied to housework and low pay"
           }
         ],
         "context": [
@@ -453,27 +453,27 @@
             "stem": "Because flapper fashion needed spare cash and leisure hours, most ____________ women stayed defined as ____________."
           }
         ],
-        "watch_out": "Most American women were not flappers—rural farm wives and poor."
+        "watch_out": "Most American women were not flappers—rural farm wives and poor city mothers worked hard with little money or free time."
       }
     ],
     "aqa_america_opportunity_l03": [
       {
         "stage": 1,
-        "prose_hash": "ab7d39e059",
-        "prose_fp": "e9e6e8dd",
+        "prose_hash": "c7534265c6",
+        "prose_fp": "f8a1b719",
         "question_hash": "61e8b0f1ad",
         "passage": [
           {
             "hint": "Banning strong drink",
-            "bullet": "In January 1920, America began a bold ban on drink called Prohibition."
+            "bullet": "The 18th Amendment and Volstead Act began Prohibition in 1920 → banned drinks over 0.5% alcohol"
           },
           {
             "hint": "Protecting family life",
-            "bullet": "Under the 18th Amendment and the Volstead Act, making, selling, or moving any drink above 0."
+            "bullet": "Women's temperance groups blamed saloons for domestic abuse and missed shifts → wanted pay kept for families"
           },
           {
             "hint": "Religion and war pride",
-            "bullet": "5 per cent alcohol became illegal."
+            "bullet": "The Anti-Saloon League attacked city drinking → wartime anger targeted German brewers like Pabst and Busch"
           }
         ],
         "context": [
@@ -504,21 +504,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "ab68027e20",
-        "prose_fp": "628c2947",
+        "prose_hash": "8d6300c407",
+        "prose_fp": "c68270cb",
         "question_hash": "3663b329d5",
         "passage": [
           {
             "hint": "Secret city bars",
-            "bullet": "Rather than ending thirst, Prohibition pushed drinking out of sight."
+            "bullet": "Drinkers used passwords to enter hidden speakeasies → New York City held 32,000 illegal bars"
           },
           {
             "hint": "Smuggling across borders",
-            "bullet": "Millions of city voters ignored a law they hated."
+            "bullet": "Bootleggers used fast rum-runner boats and adapted cars → smuggled Canadian and Caribbean liquor past Coast Guards"
           },
           {
             "hint": "Deadly homemade brew",
-            "bullet": "New York City alone held thirty-two thousand speakeasies."
+            "bullet": "Poorer drinkers made cheap moonshine in bathtubs and woodland stills → toxic wood alcohol blinded or killed thousands"
           }
         ],
         "context": [
@@ -549,21 +549,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "fe6a42a336",
-        "prose_fp": "8014a302",
+        "prose_hash": "fccd32f516",
+        "prose_fp": "2942a849",
         "question_hash": "e117ec8c70",
         "passage": [
           {
             "hint": "Too few federal agents",
-            "bullet": "Enforcing the ban failed from day one."
+            "bullet": "Only 1,500 to 3,000 underpaid agents guarded 19,000 miles of border → could barely touch smuggling"
           },
           {
             "hint": "Honest officers overwhelmed",
-            "bullet": "Congress paid barely fifteen hundred."
+            "bullet": "Even famous New York agents Izzy and Moe → could only close a tiny share of nightly breweries"
           },
           {
             "hint": "Bribed police and mayors",
-            "bullet": "Even honest officers like New York’s duo \"Izzy and Moe\" could."
+            "bullet": "One in twelve agents took bribes → Chicago Mayor Big Bill Thompson took gang cash to protect bars"
           }
         ],
         "context": [
@@ -594,21 +594,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "5534459dfb",
-        "prose_fp": "947447a1",
+        "prose_hash": "fd7fdb7453",
+        "prose_fp": "0c3574ce",
         "question_hash": "58bc21c5ab",
         "passage": [
           {
             "hint": "Capone's Chicago empire",
-            "bullet": "Organised crime soon seized the illegal liquor trade and turned bosses into loud city celebrities."
+            "bullet": "Al Capone earned sixty million dollars a year → controlled Chicago speakeasies, gambling, and protection rackets"
           },
           {
             "hint": "Bloody street turf wars",
-            "bullet": "Across America."
+            "bullet": "Rival gangs used armoured cars and submachine guns → killed over 400 gangsters fighting for Chicago trade"
           },
           {
             "hint": "1929 garage killings",
-            "bullet": "Capone defended his turf with armed guards, bribed officials, and terrified jurors."
+            "bullet": "On 14 February 1929, Capone's men wore police uniforms → shot seven of Bugs Moran's rivals dead"
           }
         ],
         "context": [
@@ -639,21 +639,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "75b8a20d28",
-        "prose_fp": "a124b42d",
+        "prose_hash": "a385083a9d",
+        "prose_fp": "70d3370f",
         "question_hash": "8a70c1d74e",
         "passage": [
           {
             "hint": "Jailed for unpaid taxes",
-            "bullet": "Shocked by the 1929 killings, federal tax agents dodged Chicago’s bribed courts and proved Capone hid income."
+            "bullet": "Clean federal courts bypassed Chicago bribes in 1931 → jailed Al Capone eleven years for tax evasion"
           },
           {
             "hint": "Depression shifts priorities",
-            "bullet": "In 1931, a clean jury jailed him for tax evasion for eleven years."
+            "bullet": "In the 1932 Depression, legalising drink promised brewery jobs → would bring tax money to Washington, not gangs"
           },
           {
             "hint": "Repeal in December 1933",
-            "bullet": "Yet locking up one boss could not save a hated law that millions broke daily."
+            "bullet": "Backed by Franklin Roosevelt, the 21st Amendment passed in December 1933 → ended Prohibition permanently"
           }
         ],
         "context": [
@@ -686,21 +686,21 @@
     "aqa_america_opportunity_l04": [
       {
         "stage": 1,
-        "prose_hash": "917cfa26b2",
-        "prose_fp": "e897afcc",
+        "prose_hash": "e1e738624f",
+        "prose_fp": "a6c8462b",
         "question_hash": "9cebd40e2e",
         "passage": [
           {
             "hint": "Strikes and parcel bombs",
-            "bullet": "Though America boasted of welcoming newcomers."
+            "bullet": "Four million strikers and anarchist bombs outside Palmer's home → fuelled the 1919 Red Scare panic"
           },
           {
             "hint": "Blaming European newcomers",
-            "bullet": "After Russia’s 1917 Communist revolution, four million US workers struck for better wages."
+            "bullet": "Newspapers blamed eastern and southern European immigrants → linked workers' pay strikes to Russian Communism"
           },
           {
             "hint": "Warrantless Palmer Raids",
-            "bullet": "At the same time, anarchist parcel bombs hit official homes, including Attorney General A."
+            "bullet": "Palmer Raids across thirty cities arrested 6,000 suspects without warrants → deported over 500 aboard the Buford"
           }
         ],
         "context": [
@@ -727,25 +727,25 @@
             "stem": "Over 500 foreign-born detainees were deported aboard the ship ____________, even though most proved ____________."
           }
         ],
-        "watch_out": "The 1919 Red Scare did not uncover a real revolution—most."
+        "watch_out": "The 1919 Red Scare did not uncover a real revolution—most people jailed in the Palmer Raids were peaceful union members."
       },
       {
         "stage": 2,
-        "prose_hash": "90d095950c",
-        "prose_fp": "51b9fe75",
+        "prose_hash": "e01f96904d",
+        "prose_fp": "f5962d3b",
         "question_hash": "1e683d817d",
         "passage": [
           {
             "hint": "WASP fear of newcomers",
-            "bullet": "Hostility to newcomers soon hardened into strict law."
+            "bullet": "Many WASP Americans feared Catholic and Jewish newcomers → worried immigrants threatened jobs, wages, and small-town life"
           },
           {
             "hint": "1921 quota limit",
-            "bullet": "Many white Protestant Americans feared Catholic and Jewish arrivals from Italy, Poland."
+            "bullet": "The 1921 Emergency Quota Act capped arrivals at 357,000 → set limits at three per cent of 1910 residents"
           },
           {
             "hint": "Stricter 1890 census rule",
-            "bullet": "Congress answered with tight immigration restrictions ending centuries of open doors."
+            "bullet": "The 1924 National Origins Act used the 1890 census at two per cent → starved southern and eastern Europe"
           }
         ],
         "context": [
@@ -772,25 +772,25 @@
             "stem": "Lowering limits to two per cent of the older ____________ census in 1924 starved ____________ and banned Asian entry."
           }
         ],
-        "watch_out": "Quota laws did not cut all immigration equally—using the 1890."
+        "watch_out": "Quota laws did not cut all immigration equally—using the 1890 census deliberately favoured Britain and Germany over Italy and Poland."
       },
       {
         "stage": 3,
-        "prose_hash": "c2d8e1dab8",
-        "prose_fp": "cfaaad34",
+        "prose_hash": "023116bece",
+        "prose_fp": "3475d297",
         "question_hash": "e33aeedc54",
         "passage": [
           {
             "hint": "Italian anarchists arrested",
-            "bullet": "No trial exposed bias more starkly than Sacco and Vanzetti."
+            "bullet": "Italian anarchists Sacco and Vanzetti were charged with a 1920 payroll murder → feared Palmer Raid arrest"
           },
           {
             "hint": "Weak evidence and bias",
-            "bullet": "In April 1920, gunmen murdered two pay guards in South Braintree, Massachusetts."
+            "bullet": "Witnesses disagreed, gun tests failed, and Vanzetti had alibis → Judge Thayer mocked their Italian accents and politics"
           },
           {
             "hint": "Executed in August 1927",
-            "bullet": "Police soon arrested Italian anarchists Nicola Sacco, a shoemaker."
+            "bullet": "Despite global protests and another criminal's confession → both men died in the electric chair in 1927"
           }
         ],
         "context": [
@@ -821,21 +821,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "99672dccf8",
-        "prose_fp": "069ef32a",
+        "prose_hash": "a4a79425dc",
+        "prose_fp": "f1ac4901",
         "question_hash": "e3864bfc40",
         "passage": [
           {
             "hint": "Legal southern segregation",
-            "bullet": "Bitter racial tension scarred every corner of 1920s America."
+            "bullet": "Jim Crow laws segregated southern schools, buses, and hospitals → poll taxes and literacy tests blocked Black votes"
           },
           {
             "hint": "Mob violence unpunished",
-            "bullet": "Across southern states, harsh Jim Crow laws enforced strict segregation in schools, hospitals, buses."
+            "bullet": "White mobs murdered over 400 Black citizens by lynching → Congress blocked federal anti-lynching bills"
           },
           {
             "hint": "Northward Great Migration",
-            "bullet": "Poll taxes and rigged literacy tests stopped most African Americans from voting."
+            "bullet": "Over 1.5 million Black people moved north in the Great Migration → sparked Harlem's arts yet still met riots"
           }
         ],
         "context": [
@@ -862,25 +862,25 @@
             "stem": "Seeking safety and wages, over 1.5 million moved north in the ____________, sparking New York's ____________."
           }
         ],
-        "watch_out": "Racism did not stop at the southern border—northern cities had no Jim."
+        "watch_out": "Racism did not stop at the southern border—northern cities had no Jim Crow laws yet still saw segregated slums and 1919 race riots."
       },
       {
         "stage": 5,
-        "prose_hash": "bdcf7b925f",
-        "prose_fp": "6270bea9",
+        "prose_hash": "8797471321",
+        "prose_fp": "4364183e",
         "question_hash": "dbe714e0d9",
         "passage": [
           {
             "hint": "Second Klan explodes",
-            "bullet": "Rural fear and postwar hate fed a massive revival of the Ku Klux Klan."
+            "bullet": "Reborn after 1915 film The Birth of a Nation → the Ku Klux Klan reached nearly five million members"
           },
           {
             "hint": "Spreading beyond the South",
-            "bullet": "Reborn in Georgia in 1915 after the film The Birth of a Nation."
+            "bullet": "Active in Indiana, Ohio, and Oregon → the Klan targeted Black Americans, Catholics, Jews, and recent immigrants"
           },
           {
             "hint": "Scandal breaks the Klan",
-            "bullet": "Spreading into Indiana, Ohio, and Oregon, hooded Klansmen attacked Black citizens as well as Catholics, Jews."
+            "bullet": "After 30,000 marched in Washington in 1925 → Grand Dragon David Stephenson's murder conviction disgusted millions"
           }
         ],
         "context": [
@@ -907,26 +907,27 @@
             "stem": "Klan support collapsed in 1925 after Indiana Grand Dragon ____________ was convicted of assaulting and ____________ a young woman."
           }
         ],
-        "watch_out": "In the 1920s."
+        "watch_out": "In the 1920s, the Klan was not just a small southern gang—millions joined in northern states like Indiana and Oregon too."
       }
     ],
     "aqa_america_opportunity_l05": [
       {
         "stage": 1,
-        "prose_hash": "20b9d2ffc3",
+        "prose_hash": "484a94afaa",
+        "prose_fp": "fa80f00d",
         "question_hash": "b2c179f136",
         "passage": [
           {
-            "hint": "Speculation, Margin Debt &",
-            "bullet": "Beneath 1929’s glitter lay reckless market speculation."
+            "hint": "Gambling with borrowed cash",
+            "bullet": "Over 1.5 million Americans bought shares on the margin → paid 10% cash and borrowed 90% from brokers"
           },
           {
-            "hint": "Speculation, Margin Debt &",
-            "bullet": "Over 1."
+            "hint": "Unsold goods pile up",
+            "bullet": "With 42% of families too poor to shop → warehouses overflowed while tariffs blocked European exports"
           },
           {
-            "hint": "Speculation, Margin Debt &",
-            "bullet": "5 million Americans chased fast gains on Wall Street, lifting share prices fourfold between 1924 and 1929."
+            "hint": "Factory slowdown ignored",
+            "bullet": "Industrial production dipped in summer 1929 → banks kept lending recklessly and inflated the Wall Street bubble"
           }
         ],
         "context": [
@@ -941,38 +942,37 @@
         ],
         "stems": [
           {
-            "badge": "UNDERLYING MOTIVE",
-            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+            "badge": "MARGIN DEBT",
+            "stem": "Chasing quick Wall Street profits, buyers on the ____________ put down ____________ per cent cash and borrowed the rest."
           },
           {
-            "badge": "IMMEDIATE TRIGGER",
-            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+            "badge": "OVERFULL WAREHOUSES",
+            "stem": "Because nearly half—around ____________ per cent—of homes sat below poverty, warehouses filled as high ____________ blocked European sales."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Given contemporary fears over ____________, this mattered because..."
+            "badge": "SUMMER WARNING",
+            "stem": "Even when industrial production dipped in summer ____________, banks kept lending recklessly for shares before the ____________."
           }
         ],
-        "watch_out": "Left stock prices dangerously inflated far above real company profits and factory orders.",
-        "prose_fp": "018e4b25"
+        "watch_out": "The 1929 crash was not a sudden shock from nowhere—overproduction, poverty, and reckless margin loans built the trap first."
       },
       {
         "stage": 2,
-        "prose_hash": "834709acfb",
-        "prose_fp": "c0075214",
+        "prose_hash": "0eef635a37",
+        "prose_fp": "7ea616f0",
         "question_hash": "00976933f4",
         "passage": [
           {
             "hint": "Black Tuesday sell-off",
-            "bullet": "In late October 1929, nervous traders sold, and trust snapped overnight."
+            "bullet": "On Black Tuesday, 29 October 1929, 16 million shares were dumped → wiped out $30 billion in paper wealth"
           },
           {
             "hint": "Five thousand bank collapses",
-            "bullet": "On Thursday 24 October, thirteen million shares changed hands in panic."
+            "bullet": "Defaults crushed banks that gambled deposits on shares → over 5,000 banks failed and erased nine million accounts"
           },
           {
             "hint": "Thirteen million jobless",
-            "bullet": "Big banks steadied prices briefly."
+            "bullet": "With credit frozen and buyers gone, factories shut → mass unemployment hit thirteen million, a quarter of workers"
           }
         ],
         "context": [
@@ -1003,21 +1003,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "f0cd230ca4",
-        "prose_fp": "0c7e3d93",
+        "prose_hash": "2550fd6a6d",
+        "prose_fp": "434bf9b6",
         "question_hash": "7ab1878a85",
         "passage": [
           {
             "hint": "Queues for free soup",
-            "bullet": "Without national aid, harsh experiences of the Depression hurled city families into hunger."
+            "bullet": "With no national dole, jobless workers queued in freezing breadlines → sold five-cent apples or scavenged railway coal"
           },
           {
             "hint": "Cardboard shanty towns",
-            "bullet": "Tens of thousands waited daily in cold breadlines outside churches."
+            "bullet": "Evicted families built shacks from tin and crates → mocked President Hoover by naming shanty towns Hoovervilles"
           },
           {
             "hint": "Two million ride trains",
-            "bullet": "Proud clerks stood on street corners selling five-cent apples."
+            "bullet": "City relief funds in Chicago and New York ran dry → two million homeless people rode freight trains seeking work"
           }
         ],
         "context": [
@@ -1048,21 +1048,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "d2667b115c",
-        "prose_fp": "7d423452",
+        "prose_hash": "86a60ffcf7",
+        "prose_fp": "70a527f0",
         "question_hash": "a259be0eb9",
         "passage": [
           {
             "hint": "Crops worth almost nothing",
-            "bullet": "Rural farmers faced utter ruin from agricultural overproduction and old 1920s debts."
+            "bullet": "Wheat fell to thirty cents and cotton under five cents → farmers tipped milk and blocked bailiff auctions"
           },
           {
             "hint": "Tractor ploughing ruins soil",
-            "bullet": "As hungry towns bought less food."
+            "bullet": "Deep tractor ploughing stripped prairie grass → fierce drought and winds turned Plains topsoil into Dust Bowl storms"
           },
           {
             "hint": "Trek west to California",
-            "bullet": "Angry midwestern dairy farmers poured milk on roads, while armed neighbours blocked bailiffs at foreclosure auctions."
+            "bullet": "Buried under black blizzards, 2.5 million ruined rural people → packed broken cars and trekked west as Okies"
           }
         ],
         "context": [
@@ -1089,25 +1089,25 @@
             "stem": "Roughly two and a half million ruined people—many nicknamed ____________—packed broken cars and trekked west to ____________."
           }
         ],
-        "watch_out": "The Dust Bowl was not just bad weather—tractor ploughing in the."
+        "watch_out": "The Dust Bowl was not just bad weather—tractor ploughing in the 1920s had stripped away the grass holding the soil down."
       },
       {
         "stage": 5,
-        "prose_hash": "60d142963e",
-        "prose_fp": "b6475d2e",
+        "prose_hash": "268d9bc6f4",
+        "prose_fp": "d1496983",
         "question_hash": "6ac73977fc",
         "passage": [
           {
             "hint": "Belief in self-help",
-            "bullet": "Republican President Herbert Hoover struggled to break old habits."
+            "bullet": "Hoover championed rugged individualism and feared federal handouts → lent mostly to banks through his 1932 RFC"
           },
           {
             "hint": "Troops clear Bonus Army",
-            "bullet": "Fearing state handouts would ruin self-reliance, he preached rugged individualism."
+            "bullet": "In July 1932, troops with tear gas and bayonets → burned out 20,000 peaceful Bonus Army war veterans"
           },
           {
             "hint": "Roosevelt wins 42 states",
-            "bullet": "He urged churches and mayors to run charity while setting up late bank loans."
+            "bullet": "Anger over Hoovervilles and the Bonus Army raid → swept Franklin Roosevelt to victory across forty-two states"
           }
         ],
         "context": [
@@ -1134,27 +1134,27 @@
             "stem": "Promising suffering voters a ____________, Democrat candidate ____________ crushed Hoover by carrying forty-two states."
           }
         ],
-        "watch_out": "Do not claim Hoover did literally nothing—he set up the RFC for banks in 1932."
+        "watch_out": "Do not claim Hoover did literally nothing—he set up the RFC for banks in 1932, yet refused direct cash aid to starving families."
       }
     ],
     "aqa_america_opportunity_l06": [
       {
         "stage": 1,
-        "prose_hash": "d5d2e9ffe8",
-        "prose_fp": "e9ef0a47",
+        "prose_hash": "be9f0c6342",
+        "prose_fp": "9f4f9678",
         "question_hash": "a424b5f13f",
         "passage": [
           {
             "hint": "Fifteen emergency laws",
-            "bullet": "Sworn in on 4 March 1933, Franklin D."
+            "bullet": "With his Brain Trust advisers, Roosevelt launched the Hundred Days → pushed fifteen major recovery laws through Congress"
           },
           {
             "hint": "Closing and checking banks",
-            "bullet": "Roosevelt told worried citizens that \"the only thing we have to fear is fear itself\"."
+            "bullet": "A four-day bank holiday and the Emergency Banking Act → reopened only safe, honest banks with government backing"
           },
           {
             "hint": "Calming radio Fireside Chats",
-            "bullet": "Calling Congress into swift session, he launched his Hundred Days of action."
+            "bullet": "Roosevelt's 12 March Fireside Chat calmed savers → people queued next morning to redeposit over a billion dollars"
           }
         ],
         "context": [
@@ -1181,25 +1181,25 @@
             "stem": "Listening to FDR's calm Sunday ____________, reassured citizens queued next morning to redeposit over a ____________ dollars."
           }
         ],
-        "watch_out": "The Emergency Banking Act did not hand out free bank cash—it."
+        "watch_out": "The Emergency Banking Act did not hand out free bank cash—it closed weak banks so savers trusted the sound ones again."
       },
       {
         "stage": 2,
-        "prose_hash": "b2654bdc7b",
-        "prose_fp": "a6d2a904",
+        "prose_hash": "cea5bf273c",
+        "prose_fp": "c1193bcf",
         "question_hash": "05268ee230",
         "passage": [
           {
             "hint": "Cash for starving states",
-            "bullet": "Alongside banks, FDR launched relief bodies nicknamed Alphabet Agencies after their three-letter initials."
+            "bullet": "Harry Hopkins's FERA rushed $500 million to states → kept soup kitchens open and bought clothes, blankets, and fuel"
           },
           {
             "hint": "Young men's forest camps",
-            "bullet": "Harry Hopkins ran the Federal Emergency Relief Administration FERA."
+            "bullet": "The CCC gave three million young unmarried men camp jobs → planted two billion trees and dug firebreaks"
           },
           {
             "hint": "Wages sent to families",
-            "bullet": "FDR’s proudest body, the CCC Civilian Conservation Corps."
+            "bullet": "CCC workers kept five dollars a month and mailed twenty-five home → kept rural and city families fed"
           }
         ],
         "context": [
@@ -1226,25 +1226,25 @@
             "stem": "In disciplined CCC camps, recruits kept ____________ dollars monthly and mailed ____________ dollars straight home to feed families."
           }
         ],
-        "watch_out": "Keep FERA and CCC clear."
+        "watch_out": "Keep FERA and CCC clear: FERA gave urgent state aid for food and fuel, while the CCC put young men into work camps."
       },
       {
         "stage": 3,
-        "prose_hash": "b6ea6b2348",
-        "prose_fp": "52e649f4",
+        "prose_hash": "c67e83c24b",
+        "prose_fp": "cd9bdbdb",
         "question_hash": "4ec9112044",
         "passage": [
           {
             "hint": "Cutting farm supply",
-            "bullet": "To lift farm prices."
+            "bullet": "The AAA paid farmers to plough cotton and cull six million piglets → doubled farm incomes by 1936"
           },
           {
             "hint": "Fair factory standards",
-            "bullet": "Prices rose and farm pay doubled by 1936, though evicted Black sharecroppers suffered badly."
+            "bullet": "The NRA's Blue Eagle badge backed minimum wages and shorter hours → aimed to end child factory labour"
           },
           {
             "hint": "Dams transform seven states",
-            "bullet": "Meanwhile, the National Recovery Administration NRA used its \"Blue Eagle\" sign to push fair wages, shorter shifts."
+            "bullet": "Twenty-one TVA dams stopped southern floods and reforested hills → brought cheap electric light to poor farmhouses"
           }
         ],
         "context": [
@@ -1275,21 +1275,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "f052b39114",
-        "prose_fp": "8684050e",
+        "prose_hash": "ada68b3312",
+        "prose_fp": "fca6705a",
         "question_hash": "f892e83434",
         "passage": [
           {
             "hint": "Eight million WPA jobs",
-            "bullet": "By 1935, critics warned recovery was stalling while ten."
+            "bullet": "When ten million remained jobless in 1935, the WPA hired eight million → built schools, hospitals, bridges, and airstrips"
           },
           {
             "hint": "Jobs for creative artists",
-            "bullet": "In reply, FDR launched a bolder Second New Deal aimed at lasting social fairness."
+            "bullet": "WPA arts projects hired actors, writers, and photographers like Dorothea Lange → recorded everyday American Depression life"
           },
           {
             "hint": "Protecting union rights",
-            "bullet": "Its flagship jobs body, the Works Progress Administration WPA."
+            "bullet": "The 1935 Wagner Act protected workers' right to join trade unions → stopped bosses sacking union organisers"
           }
         ],
         "context": [
@@ -1320,21 +1320,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "cf2f6e18d3",
-        "prose_fp": "fa611a55",
+        "prose_hash": "7eb0865152",
+        "prose_fp": "b4e8ce1a",
         "question_hash": "c98e439132",
         "passage": [
           {
             "hint": "First US safety net",
-            "bullet": "Before 1935, America had no national state pension or jobless benefit."
+            "bullet": "Guided by Frances Perkins, the 1935 Social Security Act → created America's first pensions and unemployment pay"
           },
           {
             "hint": "Farm and maid exclusions",
-            "bullet": "Guided by Labour Minister Frances Perkins, the first female Cabinet member in US history."
+            "bullet": "To win southern votes, the law excluded farm workers and maids → left out most Black and many women staff"
           },
           {
             "hint": "Lasting shift in government",
-            "bullet": "Small wage taxes split between staff and bosses funded pensions at sixty-five, jobless insurance."
+            "bullet": "The Second New Deal ended pure laissez-faire neglect → taught millions to expect federal protection in hardship"
           }
         ],
         "context": [
@@ -1361,27 +1361,27 @@
             "stem": "Funded by shared payroll ____________, Social Security ended pure ____________ neglect and made Washington responsible for welfare."
           }
         ],
-        "watch_out": "Social Security was a major breakthrough in 1935."
+        "watch_out": "Social Security was a major breakthrough in 1935, yet its exclusion of farmhands and maids shut out most Black workers."
       }
     ],
     "aqa_america_opportunity_l07": [
       {
         "stage": 1,
-        "prose_hash": "f59a7333ad",
-        "prose_fp": "2b87b5cc",
+        "prose_hash": "b4982ec6df",
+        "prose_fp": "f6019b7b",
         "question_hash": "86b45976ad",
         "passage": [
           {
             "hint": "Unions triple in size",
-            "bullet": "For industrial workers, the New Deal brought strong union rights yet patchy pay."
+            "bullet": "John L. Lewis built the CIO under the Wagner Act → union membership tripled to nine million by 1939"
           },
           {
             "hint": "Sit-down victory and clashes",
-            "bullet": "Backed by the 1935 Wagner Act, John L."
+            "bullet": "Flint car workers won a 44-day sit-down strike in 1937 → yet police killed ten Chicago steel strikers"
           },
           {
             "hint": "Spending cuts stall recovery",
-            "bullet": "Lewis formed the Congress of Industrial Organisations CIO across steel, rubber, and car plants."
+            "bullet": "FDR cut relief spending in 1937 to balance budgets → the Roosevelt Recession left ten million jobless in 1939"
           }
         ],
         "context": [
@@ -1412,21 +1412,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "f1e08c9c52",
-        "prose_fp": "45ec759c",
+        "prose_hash": "1fac30f4e0",
+        "prose_fp": "2b3f115d",
         "question_hash": "cf41358f25",
         "passage": [
           {
             "hint": "Lower pay for women",
-            "bullet": "For women, the New Deal delivered landmark roles alongside old barriers."
+            "bullet": "WPA schemes hired hundreds of thousands of women → yet NRA codes paid women less and barred married wives"
           },
           {
             "hint": "Bethune's Black Cabinet",
-            "bullet": "Frances Perkins and First Lady Eleanor Roosevelt fought for fair pay."
+            "bullet": "Mary McLeod Bethune's Black Cabinet won training for over a million Black workers → swung northern Black votes"
           },
           {
             "hint": "Civil rights compromises",
-            "bullet": "Even so, NRA pay rules allowed lower female rates."
+            "bullet": "Needing southern Democratic votes in Congress → Roosevelt refused an anti-lynching law and kept Social Security exclusions"
           }
         ],
         "context": [
@@ -1457,21 +1457,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "2e94bd2376",
-        "prose_fp": "2e52fa11",
+        "prose_hash": "07d155a175",
+        "prose_fp": "6501fe04",
         "question_hash": "7352f14507",
         "passage": [
           {
             "hint": "Ending forced boarding schools",
-            "bullet": "Indigenous Americans saw a real shift away from forced white schooling."
+            "bullet": "Commissioner John Collier backed Zitkala-Ša → replaced distant boarding schools with local day schools and 75,000 CCC jobs"
           },
           {
             "hint": "1934 land law overhaul",
-            "bullet": "FDR’s Indian Affairs chief John Collier backed activists like Dakota writer Zitkala-Ša."
+            "bullet": "The 1934 Indian Reorganization Act ended the Dawes land sell-off → returned unclaimed land and backed tribal traditions"
           },
           {
             "hint": "Suspicion and deep poverty",
-            "bullet": "Native CCC crews also hired seventy-five thousand men for forest and soil work."
+            "bullet": "Over seventy tribes rejected Washington's new constitutions → reservations stayed America's poorest communities"
           }
         ],
         "context": [
@@ -1498,25 +1498,25 @@
             "stem": "Despite new loans and local constitutions, over ____________ tribes rejected Washington rules and reservations stayed America's ____________ areas."
           }
         ],
-        "watch_out": "The 1934 Indian Reorganization Act ended forced land sales."
+        "watch_out": "The 1934 Indian Reorganization Act ended forced land sales, yet decades of distrust meant over seventy tribes rejected its rules."
       },
       {
         "stage": 4,
-        "prose_hash": "422ac8c15b",
-        "prose_fp": "39f5039a",
+        "prose_hash": "d003b436a3",
+        "prose_fp": "259db3eb",
         "question_hash": "00fd4a52a2",
         "passage": [
           {
             "hint": "Huey Long's wealth plan",
-            "bullet": "FDR drew fierce attacks from the left for leaving wealth gaps intact."
+            "bullet": "Senator Huey Long's Share Our Wealth rallied four million → planned heavy millionaire taxes to fund every family's home"
           },
           {
             "hint": "Radio priest critic",
-            "bullet": "Loud Louisiana Senator Huey Long launched Share Our Wealth in 1934, winning four million backers."
+            "bullet": "Father Coughlin told thirty million radio listeners → Roosevelt protected rich bankers instead of helping ordinary workers"
           },
           {
             "hint": "Rich Liberty League backlash",
-            "bullet": "He wanted heavy taxes on fortunes above five million dollars to buy every poor family a home."
+            "bullet": "DuPont and General Motors funded the American Liberty League → attacked rising debt, TVA dams, and union laws"
           }
         ],
         "context": [
@@ -1543,25 +1543,25 @@
             "stem": "Claiming the New Deal was socialism, DuPont and General Motors backed the ____________, yet FDR still won ____________ states in 1936."
           }
         ],
-        "watch_out": "Remember both sides hated the New Deal for opposite reasons."
+        "watch_out": "Remember both sides hated the New Deal for opposite reasons: Huey Long said it did too little, while business bosses said too much."
       },
       {
         "stage": 5,
-        "prose_hash": "06ab04591c",
-        "prose_fp": "528b0fc8",
+        "prose_hash": "b218da3b08",
+        "prose_fp": "64cb89e4",
         "question_hash": "ede3a22822",
         "passage": [
           {
             "hint": "Judges strike eleven laws",
-            "bullet": "FDR’s hardest foe sat not in Congress, but on the US Supreme Court."
+            "bullet": "Conservative Supreme Court judges struck down eleven New Deal laws → killed the NRA in 1935 and AAA in 1936"
           },
           {
             "hint": "Roosevelt's court-packing bid",
-            "bullet": "Nine older Republican-picked judges struck down eleven New Deal measures in 1935 and 1936."
+            "bullet": "After his 1936 win, FDR asked Congress to add six extra judges → critics attacked his court-packing plan"
           },
           {
             "hint": "Court yields at cost",
-            "bullet": "They killed the NRA in 1935 for seizing state trade powers."
+            "bullet": "Judges spared Social Security and the Wagner Act → yet the clash split Roosevelt's Democratic support in Congress"
           }
         ],
         "context": [
@@ -1594,21 +1594,21 @@
     "aqa_america_opportunity_l08": [
       {
         "stage": 1,
-        "prose_hash": "13e0246c60",
-        "prose_fp": "30b8f183",
+        "prose_hash": "37baad42e8",
+        "prose_fp": "72eaf8b5",
         "question_hash": "cf7318dda4",
         "passage": [
           {
             "hint": "Quarter-dollar cinema escape",
-            "bullet": "Even in bleak Depression years, 1930s popular culture boomed through cheap escapism."
+            "bullet": "For twenty-five cents, 85 million people packed cinemas weekly → watched Snow White and The Wizard of Oz"
           },
           {
             "hint": "Cool refuge from heat",
-            "bullet": "For twenty-five cents, eighty-five million Americans crowded cool."
+            "bullet": "Double features, cartoons, and cool air-conditioned halls → gave struggling families cheap bright relief from Depression gloom"
           },
           {
             "hint": "Ten-cent comic heroes",
-            "bullet": "Hollywood sold bright fantasy in musicals, Disney’s colour hit Snow White 1937."
+            "bullet": "Two Cleveland teenagers created Superman in 1938 → showed heroes fighting crooked landlords before Batman and Captain America"
           }
         ],
         "context": [
@@ -1639,21 +1639,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "6e3ff5bf17",
-        "prose_fp": "301f9337",
+        "prose_hash": "994ec1b35f",
+        "prose_fp": "81a57dd9",
         "question_hash": "bbc8daec90",
         "passage": [
           {
             "hint": "Free nightly radio shows",
-            "bullet": "For homes unable to spare cinema quarters, radio gave nightly escape free after buying a set."
+            "bullet": "By 1939, 82% of households owned radios → tuned into baseball, soaps, and Orson Welles's War of the Worlds"
           },
           {
             "hint": "Swing fills dance halls",
-            "bullet": "By 1939, over eighty per cent of US homes owned a radio."
+            "bullet": "Radio boosted big-band jazz and swing → stars like Duke Ellington, Ella Fitzgerald, and Count Basie packed dance halls"
           },
           {
             "hint": "Mixed bands, WPA arts",
-            "bullet": "Families tuned in for daytime soaps, live baseball."
+            "bullet": "Benny Goodman put Black and white musicians together onstage → WPA schemes funded free concerts and plays"
           }
         ],
         "context": [
@@ -1684,21 +1684,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "e1fbf42f86",
-        "prose_fp": "1133ff2f",
+        "prose_hash": "342a25d879",
+        "prose_fp": "2d489a45",
         "question_hash": "5e82f45d25",
         "passage": [
           {
             "hint": "Arsenal of Democracy",
-            "bullet": "What the New Deal only eased, the Second World War cured fast."
+            "bullet": "March 1941's Lend-Lease Act sent $50 billion of weapons to Britain and Russia → restarted quiet US factories"
           },
           {
             "hint": "Pearl Harbor full switch",
-            "bullet": "As Nazi forces took Europe, Congress dropped isolationism with the March 1941 Lend-Lease Act."
+            "bullet": "After Pearl Harbor in December 1941, Detroit built tanks and bombers → Kaiser yards welded Liberty ships in days"
           },
           {
             "hint": "Depression finally ends",
-            "bullet": "Washington sent fifty billion dollars of tanks, planes, steel."
+            "bullet": "War production created seventeen million jobs and doubled wages → cut unemployment from 14.6% to 1.2% by 1944"
           }
         ],
         "context": [
@@ -1729,21 +1729,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "5a3947057d",
-        "prose_fp": "8018983e",
+        "prose_hash": "3068652013",
+        "prose_fp": "2cfcd988",
         "question_hash": "b84f80f29a",
         "passage": [
           {
             "hint": "Rosie the Riveter jobs",
-            "bullet": "With twelve million men called to fight, war plants opened vast new opportunities for women."
+            "bullet": "With twelve million men fighting, six million women entered work → welded bombers, ran cranes, and filled 350,000 military posts"
           },
           {
             "hint": "Unequal wartime pay",
-            "bullet": "Over six million females took paid jobs from 1941 to 1945."
+            "bullet": "Women earned roughly 60% of male pay for identical factory jobs → scarce nurseries added heavy housework shifts"
           },
           {
             "hint": "Laid off in 1945",
-            "bullet": "Praised in posters as \"Rosie the Riveter\", women welded bomber wings, ran cranes, drove trams."
+            "bullet": "In 1945, factories sacked women welders first for returning soldiers → though three-quarters wanted to keep their jobs"
           }
         ],
         "context": [
@@ -1774,21 +1774,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "debc4c5800",
-        "prose_fp": "386803a0",
+        "prose_hash": "d0beb8abab",
+        "prose_fp": "669098c9",
         "question_hash": "07a2d1b0f5",
         "passage": [
           {
             "hint": "Banning defence job bias",
-            "bullet": "For African Americans, fighting Nazi racism exposed bitter injustice at home."
+            "bullet": "Threatened with Randolph's 100,000-person march, FDR signed Executive Order 8802 → banned racial bans in defence factories"
           },
           {
             "hint": "Segregated wartime service",
-            "bullet": "In 1941, union leader A."
+            "bullet": "One million Black citizens served in segregated units like the Tuskegee Airmen → NAACP membership jumped to 500,000"
           },
           {
             "hint": "Double V and riots",
-            "bullet": "Philip Randolph threatened a hundred-thousand-strong Black march on Washington unless war plants dropped race bans."
+            "bullet": "The Double V campaign demanded victory abroad and at home → housing clashes sparked 1943 Detroit riots killing 34"
           }
         ],
         "context": [
@@ -1821,21 +1821,21 @@
     "aqa_america_opportunity_l09": [
       {
         "stage": 1,
-        "prose_hash": "1fb2893bc8",
-        "prose_fp": "effdee5a",
+        "prose_hash": "953538ee28",
+        "prose_fp": "9259b148",
         "question_hash": "420913260e",
         "passage": [
           {
             "hint": "Savings and GI Bill",
-            "bullet": "Unlike war-torn Europe, America left 1945 richer than ever before."
+            "bullet": "With $140 billion in war savings and the 1944 GI Bill → eight million veterans bought homes and entered college"
           },
           {
             "hint": "TVs and car boom",
-            "bullet": "Families held $140 billion in unspent war savings."
+            "bullet": "Average incomes doubled by 1960 → nearly 90% of homes owned TVs alongside sixty million cars"
           },
           {
             "hint": "A quarter left out",
-            "bullet": "Congress also passed the 1944 GI Bill."
+            "bullet": "Post-war wealth skipped roughly one in four Americans → poverty lingered on rural farms and in inner cities"
           }
         ],
         "context": [
@@ -1862,25 +1862,25 @@
             "stem": "Despite booming supermarkets and highways, post-war wealth still bypassed roughly one in ____________ Americans on farms and ____________."
           }
         ],
-        "watch_out": "Do not call 1950s America wealthy for all—about a quarter."
+        "watch_out": "Do not call 1950s America wealthy for all—about a quarter of citizens still lived in poverty behind the TV adverts."
       },
       {
         "stage": 2,
-        "prose_hash": "d83862bf7a",
-        "prose_fp": "4e50a4d7",
+        "prose_hash": "4e8728159a",
+        "prose_fp": "cfd657d3",
         "question_hash": "44e0091f05",
         "passage": [
           {
             "hint": "Assembly-line house building",
-            "bullet": "Owning a detached house moved from dream to norm inside new suburbs."
+            "bullet": "William Levitt built homes in twenty-seven timed steps → finished thirty houses daily across 17,400-home Levittown"
           },
           {
             "hint": "Suburban American Dream",
-            "bullet": "Copying Henry Ford’s assembly lines."
+            "bullet": "Cheap $8,000 homes with washing machines and lawns → gave white veterans safety, two cars, and good schools"
           },
           {
             "hint": "Black buyers barred out",
-            "bullet": "His flagship town, Levittown, held 17."
+            "bullet": "Levittown deeds and federal mortgage rules barred Black buyers → locked African Americans into neglected city districts"
           }
         ],
         "context": [
@@ -1911,21 +1911,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "ad56ac1db3",
-        "prose_fp": "621d2b8f",
+        "prose_hash": "c1fe925a60",
+        "prose_fp": "154d6c22",
         "question_hash": "d452f23043",
         "passage": [
           {
             "hint": "Teenagers with spare cash",
-            "bullet": "Wealth also forged modern teenage culture."
+            "bullet": "Staying in school until eighteen, teenagers held ten billion dollars → met at milk bars and drive-ins"
           },
           {
             "hint": "Rock and roll music",
-            "bullet": "Because teens no longer quit school at fifteen to support parents."
+            "bullet": "Rock 'n' roll mixed Black rhythm and blues with country → Chuck Berry, Little Richard, and Elvis thrilled teens"
           },
           {
             "hint": "Parents fear youth rebellion",
-            "bullet": "With pocket radios and family cars, youths met at milk bars, bowling lanes."
+            "bullet": "James Dean's Rebel Without a Cause mirrored teen restlessness → shocked pastors and parents condemned wild dancing"
           }
         ],
         "context": [
@@ -1952,25 +1952,25 @@
             "stem": "While young film star ____________ led Rebel Without a Cause, shocked pastors condemned rock dancing as ____________."
           }
         ],
-        "watch_out": "Teenage culture was a new 1950s invention—it grew because post-war."
+        "watch_out": "Teenage culture was a new 1950s invention—it grew because post-war pay let youths stay in school instead of working full-time."
       },
       {
         "stage": 4,
-        "prose_hash": "5e3a6169f8",
-        "prose_fp": "3f20c378",
+        "prose_hash": "c2e3080736",
+        "prose_fp": "5d577d7e",
         "question_hash": "6c96e36c9a",
         "passage": [
           {
             "hint": "Cold War shocks 1949",
-            "bullet": "Beneath cheerful suburbs lurked sharp fear of Communism."
+            "bullet": "Soviet atomic tests and Mao's 1949 win in China → pushed Truman into federal loyalty checks"
           },
           {
             "hint": "Hollywood writers blacklisted",
-            "bullet": "Soviet troops held Eastern Europe, Moscow tested an atom bomb in 1949, and Mao won China."
+            "bullet": "HUAC questioned film workers → jailed the Hollywood Ten writers and blacklisted hundreds from studio jobs"
           },
           {
             "hint": "Hiss and Rosenberg trials",
-            "bullet": "Cold War panic sparked a Second Red Scare."
+            "bullet": "Alger Hiss was jailed for perjury in 1950 → Julius and Ethel Rosenberg were executed in 1953 for atomic spying"
           }
         ],
         "context": [
@@ -2001,21 +2001,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "a67c328cb7",
-        "prose_fp": "e45d6617",
+        "prose_hash": "fd98e7ac1b",
+        "prose_fp": "ae7bc778",
         "question_hash": "5f325c01be",
         "passage": [
           {
             "hint": "Wave of 205 names",
-            "bullet": "Riding this panic, Senator Joseph McCarthy waved a list before a women’s club in February 1950."
+            "bullet": "In February 1950, Joseph McCarthy claimed 205 Communists worked in the State Department → proved no spy ring"
           },
           {
             "hint": "Careers ruined by smears",
-            "bullet": "He claimed 205 secret Communists worked inside the State Department."
+            "bullet": "Fear of McCarthyism silenced politicians → cost thousands of teachers, librarians, and diplomats their jobs"
           },
           {
             "hint": "Live TV ends career",
-            "bullet": "Even though his numbers shifted daily without exposing a real spy ring."
+            "bullet": "McCarthy accused the US Army on live TV in 1954 → Edward R. Murrow and Senate censure ended him"
           }
         ],
         "context": [
@@ -2048,21 +2048,21 @@
     "aqa_america_opportunity_l10": [
       {
         "stage": 1,
-        "prose_hash": "aa3ad6bfa5",
-        "prose_fp": "b80c917a",
+        "prose_hash": "a8b21b8612",
+        "prose_fp": "dffdb2be",
         "question_hash": "287886ac93",
         "passage": [
           {
             "hint": "School ban ruled unlawful",
-            "bullet": "Early court wins struck southern Jim Crow first."
+            "bullet": "Thurgood Marshall won Brown v. Board in 1954 → Supreme Court declared segregated schools illegal across America"
           },
           {
             "hint": "Southern massive resistance",
-            "bullet": "Led by NAACP lawyer Thurgood Marshall for Kansas pupil Linda Brown, the unanimous May 1954 Brown v."
+            "bullet": "White Citizens' Councils harassed parents under massive resistance → left almost all Deep South schools segregated"
           },
           {
             "hint": "Emmett Till shocks world",
-            "bullet": "Board of Education ruling found segregated state schools unlawful and \"inherently unequal\"."
+            "bullet": "After 14-year-old Emmett Till was murdered in 1955 → his open casket and killers' acquittal roused young activists"
           }
         ],
         "context": [
@@ -2089,25 +2089,25 @@
             "stem": "When an all-white Mississippi jury freed ____________ killers in ____________ minutes, outrage steeled a generation."
           }
         ],
-        "watch_out": "Winning Brown v."
+        "watch_out": "Winning Brown v. Board in 1954 did not desegregate southern schools overnight—almost none mixed for years because of massive resistance."
       },
       {
         "stage": 2,
-        "prose_hash": "e4f63b94e8",
-        "prose_fp": "564ab8cc",
+        "prose_hash": "f979cfabea",
+        "prose_fp": "bc87c987",
         "question_hash": "eb44d419cc",
         "passage": [
           {
             "hint": "Parks sparks 381-day boycott",
-            "bullet": "Three months after Emmett Till’s trial."
+            "bullet": "Rosa Parks's arrest in December 1955 triggered Jo Ann Robinson's leaflets → 40,000 Black riders boycotted buses 381 days"
           },
           {
             "hint": "Walking wins bus ruling",
-            "bullet": "Jo Ann Robinson printed leaflets overnight to rally action."
+            "bullet": "Carpools and King's non-violent leadership bankrupted bus routes → forced the Supreme Court to ban bus segregation"
           },
           {
             "hint": "Paratroopers guard nine pupils",
-            "bullet": "Led by young pastor Martin Luther King Jr."
+            "bullet": "When Governor Faubus blocked the Little Rock Nine in 1957 → Eisenhower sent 1,000 paratroopers to escort them"
           }
         ],
         "context": [
@@ -2134,25 +2134,25 @@
             "stem": "When Arkansas state Governor ____________ blocked nine Black pupils at Little Rock, President ____________ sent 1,000 paratroopers."
           }
         ],
-        "watch_out": "Rosa Parks was not just tired after work—she was a."
+        "watch_out": "Rosa Parks was not just tired after work—she was a trained Montgomery NAACP secretary chosen for a disciplined legal challenge."
       },
       {
         "stage": 3,
-        "prose_hash": "fa1388e1fc",
-        "prose_fp": "9a05734a",
+        "prose_hash": "d5e7e05841",
+        "prose_fp": "4aefe4ba",
         "question_hash": "0e9d8a2f8f",
         "passage": [
           {
             "hint": "Greensboro lunch counter protest",
-            "bullet": "Tired of slow courtrooms, Black college students took direct steps in February 1960."
+            "bullet": "Four Black students sat politely at Greensboro's Woolworth counter in 1960 → took abuse without hitting back"
           },
           {
             "hint": "Seventy thousand join sit-ins",
-            "bullet": "In Greensboro, four freshmen sat calmly at a whites-only Woolworth food counter asking for coffee."
+            "bullet": "Youths formed SNCC and spread Sit-Ins to 70,000 students → desegregated lunch counters in over 100 cities"
           },
           {
             "hint": "Klan bombs Freedom Riders",
-            "bullet": "White thugs dumped ketchup on them and burned them with cigarettes, yet nobody struck back."
+            "bullet": "CORE's 1961 Freedom Rides faced a Klan bus bombing in Anniston → Diane Nash sent fresh riders anyway"
           }
         ],
         "context": [
@@ -2183,21 +2183,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "e0bc8d2fff",
-        "prose_fp": "07f67a35",
+        "prose_hash": "b4f245963d",
+        "prose_fp": "15fe7a01",
         "question_hash": "4f3ac28c1c",
         "passage": [
           {
             "hint": "Children march in Birmingham",
-            "bullet": "In spring 1963, Martin Luther King Jr."
+            "bullet": "When Bull Connor jailed adults in 1963 → over 1,000 schoolchildren marched in Birmingham's Children's Crusade"
           },
           {
             "hint": "Attack dogs on TV",
-            "bullet": "challenged strictly segregated Birmingham, Alabama."
+            "bullet": "Connor turned police dogs and water cannons on children → horrified TV viewers backed Kennedy's civil rights bill"
           },
           {
             "hint": "Quarter million in Washington",
-            "bullet": "When police boss Bull Connor jailed adults, over a thousand school pupils joined May’s Children’s Crusade."
+            "bullet": "Randolph and Rustin organised 250,000 marchers in Washington in August 1963 → King delivered I Have a Dream"
           }
         ],
         "context": [
@@ -2228,21 +2228,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "a8395bef0f",
-        "prose_fp": "7fbf8381",
+        "prose_hash": "1dc6f78e67",
+        "prose_fp": "72dc9801",
         "question_hash": "76945a7cc2",
         "passage": [
           {
             "hint": "1964 Civil Rights Act",
-            "bullet": "After Kennedy’s 1963 murder, President Lyndon B."
+            "bullet": "President Johnson passed the July 1964 Civil Rights Act → banned segregation in hotels, schools, and workplaces"
           },
           {
             "hint": "Selma Bloody Sunday bridge",
-            "bullet": "Johnson passed July 1964’s Civil Rights Act."
+            "bullet": "Crooked literacy tests and beatings of Fannie Lou Hamer continued → troopers clubbed Selma marchers on Bloody Sunday"
           },
           {
             "hint": "1965 Voting Rights Act",
-            "bullet": "It ended segregation in hotels, cafes, parks, and schools while barring work race bias."
+            "bullet": "The August 1965 Voting Rights Act banned literacy tests → sent federal registrars and raised Mississippi voting from 7% to 60%"
           }
         ],
         "context": [
@@ -2269,27 +2269,27 @@
             "stem": "Federal registrars banned crooked ____________ and lifted Black voter registration in Mississippi from ____________ to nearly sixty per cent."
           }
         ],
-        "watch_out": "Keep the two laws distinct."
+        "watch_out": "Keep the two laws distinct: the 1964 Civil Rights Act ended public segregation, while the 1965 Voting Rights Act protected ballots."
       }
     ],
     "aqa_america_opportunity_l11": [
       {
         "stage": 1,
-        "prose_hash": "22da245ea8",
-        "prose_fp": "6a645227",
+        "prose_hash": "e0404871c0",
+        "prose_fp": "13f854c9",
         "question_hash": "600ddc8dfd",
         "passage": [
           {
             "hint": "Nation of Islam pride",
-            "bullet": "While Martin Luther King Jr."
+            "bullet": "Malcolm X joined Elijah Muhammad's Nation of Islam → rejected white integration and built Black-owned shops and pride"
           },
           {
             "hint": "Rejecting turning other cheek",
-            "bullet": "targeted southern laws, northern slum poverty forged a fiercer voice."
+            "bullet": "Malcolm X argued non-violence left Black families defenceless → called for self-defence and freedom by any means necessary"
           },
           {
             "hint": "1964 split and murder",
-            "bullet": "Born Malcolm Little, Malcolm X dropped his \"slave name\" in jail and joined the Nation of Islam."
+            "bullet": "After leaving the Nation of Islam in 1964 to seek wider allies → he was assassinated in Harlem in 1965"
           }
         ],
         "context": [
@@ -2316,25 +2316,25 @@
             "stem": "After leaving the Nation of Islam in ____________ to seek wider alliances, Malcolm X was assassinated in ____________."
           }
         ],
-        "watch_out": "Malcolm X never told followers to start random attacks—he argued."
+        "watch_out": "Malcolm X never told followers to start random attacks—he argued Black families had a right to self-defence against racist violence."
       },
       {
         "stage": 2,
-        "prose_hash": "23bf3f63ea",
-        "prose_fp": "4f3dffcb",
+        "prose_hash": "a978810357",
+        "prose_fp": "1d0fff43",
         "question_hash": "cfab40cc85",
         "passage": [
           {
             "hint": "Watts erupts in 1965",
-            "bullet": "Just five days after the 1965 Voting Rights Act passed, Los Angeles burned."
+            "bullet": "Days after the Voting Rights Act, an arrest sparked six-day Watts riots → 14,000 troops patrolled and 34 died"
           },
           {
             "hint": "Over 150 city riots",
-            "bullet": "In the crowded Watts district, youth joblessness topped thirty per cent and police tension ran high."
+            "bullet": "Riots hit over 150 cities from 1965 to 1968 → Detroit's 1967 unrest left forty-three people dead"
           },
           {
             "hint": "Blunt Kerner Report verdict",
-            "bullet": "An angry arrest sparked six days of urban riots as fourteen."
+            "bullet": "Johnson's 1968 Kerner Report blamed white racism, slums, and policing → warned America split into two unequal societies"
           }
         ],
         "context": [
@@ -2365,21 +2365,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "860d525251",
-        "prose_fp": "ad8da5c6",
+        "prose_hash": "c7faa94034",
+        "prose_fp": "a433fe6c",
         "question_hash": "8816651794",
         "passage": [
           {
             "hint": "Greenwood rally slogan",
-            "bullet": "Anger boiled onto southern roads in June 1966."
+            "bullet": "After James Meredith was shot in 1966, SNCC leader Stokely Carmichael → led thunderous chants for Black Power"
           },
           {
             "hint": "Black control and pride",
-            "bullet": "After activist James Meredith was shot walking alone across Mississippi to register Black voters."
+            "bullet": "Black Power urged independent Black schools, politics, and businesses → inspired Black is Beautiful culture and Afro styles"
           },
           {
             "hint": "White leaders expelled",
-            "bullet": "In Greenwood."
+            "bullet": "SNCC and CORE expelled white members → alarmed white voters hardened sharply against further civil rights bills"
           }
         ],
         "context": [
@@ -2406,25 +2406,25 @@
             "stem": "As civil rights groups SNCC and ____________ expelled white leaders, alarmed ____________ voters hardened sharply against further civil rights concessions."
           }
         ],
-        "watch_out": "Black Power meant Black political, economic."
+        "watch_out": "Black Power meant Black political, economic, and cultural pride—not simply violence, though scared white voters often saw it that way."
       },
       {
         "stage": 4,
-        "prose_hash": "89a1cafd5f",
-        "prose_fp": "4207b541",
+        "prose_hash": "64a9a68fcc",
+        "prose_fp": "f186f264",
         "question_hash": "fb420ad58a",
         "passage": [
           {
             "hint": "Armed police patrols",
-            "bullet": "In October 1966, Oakland students Huey Newton and Bobby Seale launched the Black Panthers."
+            "bullet": "Huey Newton and Bobby Seale formed the Black Panthers in 1966 → legally carried shotguns and lawbooks on police patrols"
           },
           {
             "hint": "Free breakfasts and clinics",
-            "bullet": "Wearing black berets, Panthers legally carried lawbooks and shotguns to trail police cars and halt street violence."
+            "bullet": "Beyond their Ten-Point Programme, Panthers fed 20,000 children free breakfasts → ran free clinics and sickle-cell checks"
           },
           {
             "hint": "FBI raids crush Panthers",
-            "bullet": "Their Ten-Point Plan sought full jobs, decent homes, fair Black juries, and exemption from military draft."
+            "bullet": "FBI boss Hoover launched secret COINTELPRO spying → violent police raids killed Chicago leader Fred Hampton in 1969"
           }
         ],
         "context": [
@@ -2451,25 +2451,25 @@
             "stem": "Under FBI director Hoover, covert ____________ spying and deadly police raids, killing Chicago leader ____________ in 1969, shattered the party."
           }
         ],
-        "watch_out": "Remember both sides of the Black Panthers."
+        "watch_out": "Remember both sides of the Black Panthers: armed police patrols drew headlines, while free children's breakfasts won local community trust."
       },
       {
         "stage": 5,
-        "prose_hash": "7cf361499d",
-        "prose_fp": "75d7f6b9",
+        "prose_hash": "d45eea8e2c",
+        "prose_fp": "15e35445",
         "question_hash": "ae29ee8d23",
         "passage": [
           {
             "hint": "King murdered in Memphis",
-            "bullet": "Tragedy hit in April 1968 when Martin Luther King Jr."
+            "bullet": "King's April 1968 murder in Memphis sparked riots in 100 cities → pushed Congress to pass the Fair Housing Act"
           },
           {
             "hint": "Barefoot podium salute",
-            "bullet": "was assassinated in Memphis while supporting striking binmen."
+            "bullet": "At the 1968 Mexico Olympics, Tommie Smith and John Carlos stood barefoot → raised black-gloved fists during the anthem"
           },
           {
             "hint": "Global human rights badge",
-            "bullet": "Riots swept over one hundred cities, while Congress passed the 1968 Fair Housing Act days later."
+            "bullet": "Australian silver medallist Peter Norman wore a human-rights badge beside them → beamed Black Power across the globe"
           }
         ],
         "context": [
@@ -2502,21 +2502,21 @@
     "aqa_america_opportunity_l12": [
       {
         "stage": 1,
-        "prose_hash": "d90d2c90c0",
-        "prose_fp": "e88ff43a",
+        "prose_hash": "4473d84dc5",
+        "prose_fp": "d28b2a2b",
         "question_hash": "a402a6c969",
         "passage": [
           {
             "hint": "Pay and Peace Corps",
-            "bullet": "Elected in 1960 as America’s youngest president, John F."
+            "bullet": "Kennedy's New Frontier raised the minimum wage to $1.25 → boosted Social Security and started the 1961 Peace Corps"
           },
           {
             "hint": "Blocked by conservative Congress",
-            "bullet": "Kennedy called voters toward a bold New Frontier fighting hardship and poor schools."
+            "bullet": "Southern Democrats and Republicans feared federal school interference → blocked Kennedy's health insurance, school grants, and civil rights bills"
           },
           {
             "hint": "Dallas murder stalls bills",
-            "bullet": "Kennedy raised the federal minimum wage from $1."
+            "bullet": "When Kennedy was assassinated in Dallas in November 1963 → most of his New Frontier bills remained stuck"
           }
         ],
         "context": [
@@ -2547,21 +2547,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "6189a813e3",
-        "prose_fp": "573eb526",
+        "prose_hash": "6ca6d593fa",
+        "prose_fp": "47506019",
         "question_hash": "c049234bbb",
         "passage": [
           {
             "hint": "Declaring War on Poverty",
-            "bullet": "Winning a huge landslide in 1964, Texan President Lyndon B."
+            "bullet": "After touring poor Appalachian homes, Johnson's 1964 Economic Opportunity Act → funded Job Corps skills and local grants"
           },
           {
             "hint": "Medicare and Medicaid 1965",
-            "bullet": "Johnson vowed to build a Great Society free of hunger and race bias."
+            "bullet": "July 1965 laws created Medicare for over-65s → gave Medicaid healthcare to the poorest families and disabled citizens"
           },
           {
             "hint": "Poverty cut nearly half",
-            "bullet": "Visiting poor Kentucky porches like Tom Fletcher’s, Johnson declared a War on Poverty."
+            "bullet": "Rescuing millions from medical ruin, the Great Society → cut US poverty from 22% in 1960 to 12% by 1973"
           }
         ],
         "context": [
@@ -2592,21 +2592,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "3d000556d8",
-        "prose_fp": "84166bf5",
+        "prose_hash": "fba5e9d51d",
+        "prose_fp": "01d6a542",
         "question_hash": "0f4027cdf2",
         "passage": [
           {
             "hint": "Billion for poor schools",
-            "bullet": "Alongside healthcare, Johnson poured federal funds into schools."
+            "bullet": "The 1965 Education Act sent one billion dollars to poor districts → cut funds from schools resisting integration"
           },
           {
             "hint": "Head Start helps toddlers",
-            "bullet": "The 1965 Education Act sent one billion dollars toward books and teachers in poor districts."
+            "bullet": "Project Head Start gave four-year-olds meals, health checks, and early reading → lifted deprived children before school"
           },
           {
             "hint": "War spending drains aid",
-            "bullet": "Project Head Start also gave needy four-year-olds hot meals, health checks, and early reading before school."
+            "bullet": "Overseas defence bills after 1966 drained Great Society cash → Nixon narrowed anti-poverty spending after 1969"
           }
         ],
         "context": [
@@ -2637,21 +2637,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "d038504718",
-        "prose_fp": "bb8ae4e1",
+        "prose_hash": "363f1f4ab3",
+        "prose_fp": "28b7c835",
         "question_hash": "7ad84bdd67",
         "passage": [
           {
             "hint": "Fifty-nine cents pay gap",
-            "bullet": "In the 1950s, working women earned just fifty-nine cents for each male dollar."
+            "bullet": "Working women earned 59 cents per male dollar → Kennedy's 1963 Equal Pay Act backed equal pay for identical jobs"
           },
           {
             "hint": "Friedan names hidden unhappiness",
-            "bullet": "In 1963, two sparks lit second-wave feminism."
+            "bullet": "Betty Friedan's 1963 book The Feminine Mystique → exposed suburban housewives' quiet emptiness as a shared political issue"
           },
           {
             "hint": "Forming NOW in 1966",
-            "bullet": "Kennedy signed the Equal Pay Act calling for equal pay in identical jobs."
+            "bullet": "When officials ignored 1964 sex-equality laws, Friedan and Pauli Murray founded NOW → grew past 40,000 members"
           }
         ],
         "context": [
@@ -2682,21 +2682,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "928c1f13d9",
-        "prose_fp": "18775bc9",
+        "prose_hash": "d37b67d6ec",
+        "prose_fp": "09d805a6",
         "question_hash": "296f793556",
         "passage": [
           {
             "hint": "Title IX opens campuses",
-            "bullet": "By the early 1970s, the women’s movement changed law and college life."
+            "bullet": "Fifty thousand marched in 1970, and 1972's Title IX → banned sex bias across American universities and sports"
           },
           {
             "hint": "Schlafly stops the ERA",
-            "bullet": "Fifty thousand marched on Fifth Avenue in August 1970."
+            "bullet": "Congress passed the Equal Rights Amendment → Phyllis Schlafly's STOP ERA campaign blocked it three states short"
           },
           {
             "hint": "Roe v. Wade 1973",
-            "bullet": "Congress passed the Equal Rights Amendment."
+            "bullet": "In January 1973, Roe v. Wade struck down state bans → protected early-pregnancy abortion by a 7-to-2 ruling"
           }
         ],
         "context": [
@@ -2723,7 +2723,7 @@
             "stem": "Ruling seven-to-two in January 1973, the Supreme Court's ____________ decision struck down state bans on early ____________."
           }
         ],
-        "watch_out": "Congress passed the Equal Rights Amendment in 1972."
+        "watch_out": "Congress passed the Equal Rights Amendment in 1972, yet it never became law because STOP ERA stopped it three states short."
       }
     ]
   }

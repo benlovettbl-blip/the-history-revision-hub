@@ -522,9 +522,9 @@ export default {
       "prefix": "KT 1.1",
       "thematic_strand": "Government, Conquest & Settlement",
       "title": "KT 1.1: Vikings & Normans — Conquest, Landownership & Settlement, c800–c1100",
-      "enquiry": "Why did Vikings and Normans settle in England, and how did their impact differ?",
-      "enquiryQuestion": "Why did Vikings and Normans settle in England, and how did their impact differ?",
-      "enquiry_question": "Why did Vikings and Normans settle in England, and how did their impact differ?",
+      "enquiry": "Why did Vikings and Normans migrate to medieval England, and how did their patterns of settlement differ?",
+      "enquiryQuestion": "Why did Vikings and Normans migrate to medieval England, and how did their patterns of settlement differ?",
+      "enquiry_question": "Why did Vikings and Normans migrate to medieval England, and how did their patterns of settlement differ?",
       "specification_anchor": "1.1 The context for migration: causes of migration and patterns of settlement (Vikings and Normans); context of English society: landownership and the growth of towns; opportunities for migrants; the role of the monarchy.",
       "card_image": "/images/migrants_britain/l01_banner_gokstad_viking_ship.jpg",
       "card_position": "center center",
@@ -551,11 +551,11 @@ export default {
           "theme_heading": "Fertile Soil, Silver & the Great Heathen Army",
           "act_title": "Stage 1: Fertile Soil, Silver & the Great Heathen Army — Why did Vikings move from coastal raids to settling in England after 865?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Long before royal charters called in bankers, oak longships carried Vikings up England’s rivers for land and silver. Rich soil and conquest stood among the main <strong>causes of migration</strong> to Britain. Steep mountains in Norway and sandy soils in Denmark left young families short of good ploughland after 793.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Inside the <strong>context of English society</strong>, mild winters, green pastures, and silver coins offered bright <strong>opportunities for migrants</strong>. In 865 the <strong>Great Heathen Army</strong> under Halfdan and Ivar landed in East Anglia, wintered in England, conquered Anglo-Saxon kingdoms, and stayed to farm the land.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Long before royal charters invited foreign bankers, oak longships slid up England’s tidal rivers for land and silver. Across medieval Europe, economic opportunity and conquest stood among the main <strong>causes of migration</strong> to Britain. Steep mountains in Norway and sandy soils in Denmark left growing families short of good ploughland. Those pressures pushed Scandinavian <strong>Vikings</strong> across the North Sea after the Lindisfarne raid of 793.",
+            "<span class=\"para-ref\">[1.2]</span> Within the wider <strong>context of English society</strong>, mild winters, pastures, and silver coins offered tempting <strong>opportunities for migrants</strong>. Summer plunder changed forever in 865 when the <strong>Great Heathen Army</strong> landed in East Anglia under Halfdan and Ivar. Instead of sailing home with monastery treasure, thousands of warriors wintered in England. Soon they conquered whole Anglo-Saxon kingdoms and settled down to farm the soil."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Long before royal charters called in bankers, oak longships carried Vikings up England’s rivers for land and silver. Rich soil and conquest stood among the main <strong>causes of migration</strong> to Britain. Steep mountains in Norway and sandy soils in Denmark left young families short of good ploughland after 793.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Inside the <strong>context of English society</strong>, mild winters, green pastures, and silver coins offered bright <strong>opportunities for migrants</strong>. In 865 the <strong>Great Heathen Army</strong> under Halfdan and Ivar landed in East Anglia, wintered in England, conquered Anglo-Saxon kingdoms, and stayed to farm the land.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Long before royal charters called in bankers, oak longships carried Vikings up England’s rivers for land and silver. Rich soil and conquest stood among the main <strong>causes of migration</strong> to Britain. Steep mountains in Norway and sandy soils in Denmark left young families short of good ploughland after 793.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Inside the <strong>context of English society</strong>, mild winters, green pastures, and silver coins offered bright <strong>opportunities for migrants</strong>. In 865 the <strong>Great Heathen Army</strong> under Halfdan and Ivar landed in East Anglia, wintered in England, conquered Anglo-Saxon kingdoms, and stayed to farm the land.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Long before royal charters invited foreign bankers, oak longships slid up England’s tidal rivers for land and silver. Across medieval Europe, economic opportunity and conquest stood among the main <strong>causes of migration</strong> to Britain. Steep mountains in Norway and sandy soils in Denmark left growing families short of good ploughland. Those pressures pushed Scandinavian <strong>Vikings</strong> across the North Sea after the Lindisfarne raid of 793.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Within the wider <strong>context of English society</strong>, mild winters, pastures, and silver coins offered tempting <strong>opportunities for migrants</strong>. Summer plunder changed forever in 865 when the <strong>Great Heathen Army</strong> landed in East Anglia under Halfdan and Ivar. Instead of sailing home with monastery treasure, thousands of warriors wintered in England. Soon they conquered whole Anglo-Saxon kingdoms and settled down to farm the soil.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Long before royal charters invited foreign bankers, oak longships slid up England’s tidal rivers for land and silver. Across medieval Europe, economic opportunity and conquest stood among the main <strong>causes of migration</strong> to Britain. Steep mountains in Norway and sandy soils in Denmark left growing families short of good ploughland. Those pressures pushed Scandinavian <strong>Vikings</strong> across the North Sea after the Lindisfarne raid of 793.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Within the wider <strong>context of English society</strong>, mild winters, pastures, and silver coins offered tempting <strong>opportunities for migrants</strong>. Summer plunder changed forever in 865 when the <strong>Great Heathen Army</strong> landed in East Anglia under Halfdan and Ivar. Instead of sailing home with monastery treasure, thousands of warriors wintered in England. Soon they conquered whole Anglo-Saxon kingdoms and settled down to farm the soil.</p>",
           "level_4": "Overcrowded fjords in Norway and Denmark pushed young Scandinavians overseas, while England’s rich farmland, unguarded monasteries, and silver coins drew the Great Heathen Army to invade and settle from 865.",
           "isReversed": false,
           "image": "/images/migrants_britain/l01_b1_cnut_silver_penny_obv.jpg",
@@ -570,11 +570,11 @@ export default {
           "theme_heading": "Patterns of Settlement Across the Danelaw",
           "act_title": "Stage 2: Patterns of Settlement Across the Danelaw — What patterns of settlement shaped the Danelaw after the 878 peace?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Beaten by King Alfred of Wessex in 878, Danish chief Guthrum accepted baptism. They drew a border from London northwest to Chester. North and east lay the <strong>Danelaw</strong>, where Norse laws and customs held sway. These <strong>patterns of settlement</strong> brought farming families across fifteen shires.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Over 1,500 village names ending in ‘-by’ and ‘-thorpe’ map Viking farms. Newcomers cleared fields beside English neighbours and boosted the <strong>growth of towns</strong> across the fortified <strong>Five Boroughs</strong> of Lincoln, Nottingham, Derby, Leicester, and Stamford. In 1016, King Cnut united all England.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Defeated by King Alfred of Wessex in 878, Danish leader Guthrum accepted Christian baptism. Together they agreed a boundary running from London northwest toward Chester. North and east of this line lay the <strong>Danelaw</strong>, where Scandinavian law and custom prevailed across fifteen shires. Here <strong>patterns of settlement</strong> involved broad peasant migration. Soldiers shared out ploughland and sent home for wives and children.",
+            "<span class=\"para-ref\">[2.2]</span> Over 1,500 surviving place-names ending in ‘-by’, like Grimsby, and ‘-thorpe’, meaning outlying farm, map Scandinavian villages. Newcomers cleared fields and traded peacefully alongside their English neighbours. Scandinavian merchants also accelerated the <strong>growth of towns</strong> across the fortified <strong>Five Boroughs</strong> of Lincoln, Nottingham, Derby, Leicester, and Stamford. In 1016, Danish King Cnut united all England inside a peaceful North Sea empire."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Beaten by King Alfred of Wessex in 878, Danish chief Guthrum accepted baptism. They drew a border from London northwest to Chester. North and east lay the <strong>Danelaw</strong>, where Norse laws and customs held sway. These <strong>patterns of settlement</strong> brought farming families across fifteen shires.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Over 1,500 village names ending in ‘-by’ and ‘-thorpe’ map Viking farms. Newcomers cleared fields beside English neighbours and boosted the <strong>growth of towns</strong> across the fortified <strong>Five Boroughs</strong> of Lincoln, Nottingham, Derby, Leicester, and Stamford. In 1016, King Cnut united all England.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Beaten by King Alfred of Wessex in 878, Danish chief Guthrum accepted baptism. They drew a border from London northwest to Chester. North and east lay the <strong>Danelaw</strong>, where Norse laws and customs held sway. These <strong>patterns of settlement</strong> brought farming families across fifteen shires.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Over 1,500 village names ending in ‘-by’ and ‘-thorpe’ map Viking farms. Newcomers cleared fields beside English neighbours and boosted the <strong>growth of towns</strong> across the fortified <strong>Five Boroughs</strong> of Lincoln, Nottingham, Derby, Leicester, and Stamford. In 1016, King Cnut united all England.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Defeated by King Alfred of Wessex in 878, Danish leader Guthrum accepted Christian baptism. Together they agreed a boundary running from London northwest toward Chester. North and east of this line lay the <strong>Danelaw</strong>, where Scandinavian law and custom prevailed across fifteen shires. Here <strong>patterns of settlement</strong> involved broad peasant migration. Soldiers shared out ploughland and sent home for wives and children.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Over 1,500 surviving place-names ending in ‘-by’, like Grimsby, and ‘-thorpe’, meaning outlying farm, map Scandinavian villages. Newcomers cleared fields and traded peacefully alongside their English neighbours. Scandinavian merchants also accelerated the <strong>growth of towns</strong> across the fortified <strong>Five Boroughs</strong> of Lincoln, Nottingham, Derby, Leicester, and Stamford. In 1016, Danish King Cnut united all England inside a peaceful North Sea empire.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Defeated by King Alfred of Wessex in 878, Danish leader Guthrum accepted Christian baptism. Together they agreed a boundary running from London northwest toward Chester. North and east of this line lay the <strong>Danelaw</strong>, where Scandinavian law and custom prevailed across fifteen shires. Here <strong>patterns of settlement</strong> involved broad peasant migration. Soldiers shared out ploughland and sent home for wives and children.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Over 1,500 surviving place-names ending in ‘-by’, like Grimsby, and ‘-thorpe’, meaning outlying farm, map Scandinavian villages. Newcomers cleared fields and traded peacefully alongside their English neighbours. Scandinavian merchants also accelerated the <strong>growth of towns</strong> across the fortified <strong>Five Boroughs</strong> of Lincoln, Nottingham, Derby, Leicester, and Stamford. In 1016, Danish King Cnut united all England inside a peaceful North Sea empire.</p>",
           "level_4": "After King Alfred defeated Guthrum in 878, Danish families settled densely across northern and eastern England in the Danelaw, founding ‘-by’ and ‘-thorpe’ villages and boosting trade in the Five Boroughs.",
           "isReversed": true,
           "image": "/images/migrants_britain/l01_b2_bayeux_montfaucon_plate.jpg",
@@ -589,11 +589,11 @@ export default {
           "theme_heading": "Duke William’s Invasion & Elite Conquest",
           "act_title": "Stage 3: Duke William’s Invasion & Elite Conquest — How did the 1066 succession crisis bring Normans to conquer England?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Forty years on, new armed riders crossed the Channel from northern France. Childless King Edward the Confessor died in January 1066, showing how the <strong>role of the monarchy</strong> sparked war. Duke William of Normandy claimed Edward had named him heir and accused Earl Harold of breaking a sacred oath.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Because England lay within Catholic <strong>Christendom</strong>, Pope Alexander II gave William a blessed banner. That backing drew 7,000 <strong>Normans</strong>, Bretons, and Flemings hunting rich English land. On 14 October 1066, William’s knights defeated and killed King Harold II at <strong>Hastings</strong>.</p>"
+            "<span class=\"para-ref\">[3.1]</span> Forty years later, a very different wave of migrants crossed the English Channel from northern France. Childless King Edward the Confessor died in January 1066, and the central <strong>role of the monarchy</strong> sparked a crisis. Duke William of Normandy claimed Edward had promised him the English crown. He also argued that Earl Harold Godwinson had broken a sacred oath sworn in Normandy.",
+            "<span class=\"para-ref\">[3.2]</span> Because England stood inside Catholic <strong>Christendom</strong>, William won Pope Alexander II’s consecrated banner by promising Church reform. That papal blessing helped recruit 7,000 <strong>Normans</strong>, Bretons, and Flemings with promises of rich English estates. On 14 October 1066, William’s mounted knights defeated and killed King Harold at <strong>Hastings</strong>. Victory at Hastings opened England to a sweeping military and aristocratic takeover."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Forty years on, new armed riders crossed the Channel from northern France. Childless King Edward the Confessor died in January 1066, showing how the <strong>role of the monarchy</strong> sparked war. Duke William of Normandy claimed Edward had named him heir and accused Earl Harold of breaking a sacred oath.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Because England lay within Catholic <strong>Christendom</strong>, Pope Alexander II gave William a blessed banner. That backing drew 7,000 <strong>Normans</strong>, Bretons, and Flemings hunting rich English land. On 14 October 1066, William’s knights defeated and killed King Harold II at <strong>Hastings</strong>.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Forty years on, new armed riders crossed the Channel from northern France. Childless King Edward the Confessor died in January 1066, showing how the <strong>role of the monarchy</strong> sparked war. Duke William of Normandy claimed Edward had named him heir and accused Earl Harold of breaking a sacred oath.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Because England lay within Catholic <strong>Christendom</strong>, Pope Alexander II gave William a blessed banner. That backing drew 7,000 <strong>Normans</strong>, Bretons, and Flemings hunting rich English land. On 14 October 1066, William’s knights defeated and killed King Harold II at <strong>Hastings</strong>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Forty years later, a very different wave of migrants crossed the English Channel from northern France. Childless King Edward the Confessor died in January 1066, and the central <strong>role of the monarchy</strong> sparked a crisis. Duke William of Normandy claimed Edward had promised him the English crown. He also argued that Earl Harold Godwinson had broken a sacred oath sworn in Normandy.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Because England stood inside Catholic <strong>Christendom</strong>, William won Pope Alexander II’s consecrated banner by promising Church reform. That papal blessing helped recruit 7,000 <strong>Normans</strong>, Bretons, and Flemings with promises of rich English estates. On 14 October 1066, William’s mounted knights defeated and killed King Harold at <strong>Hastings</strong>. Victory at Hastings opened England to a sweeping military and aristocratic takeover.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Forty years later, a very different wave of migrants crossed the English Channel from northern France. Childless King Edward the Confessor died in January 1066, and the central <strong>role of the monarchy</strong> sparked a crisis. Duke William of Normandy claimed Edward had promised him the English crown. He also argued that Earl Harold Godwinson had broken a sacred oath sworn in Normandy.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Because England stood inside Catholic <strong>Christendom</strong>, William won Pope Alexander II’s consecrated banner by promising Church reform. That papal blessing helped recruit 7,000 <strong>Normans</strong>, Bretons, and Flemings with promises of rich English estates. On 14 October 1066, William’s mounted knights defeated and killed King Harold at <strong>Hastings</strong>. Victory at Hastings opened England to a sweeping military and aristocratic takeover.</p>",
           "level_4": "When Edward the Confessor died childless in January 1066, Duke William of Normandy claimed the English crown with papal support, defeated Harold II at Hastings, and brought thousands of northern French nobles and knights to rule England.",
           "isReversed": false,
           "image": "/images/migrants_britain/l01_b3_bayeux_norman_knights_hastings.jpg",
@@ -608,11 +608,11 @@ export default {
           "theme_heading": "Feudal Landownership, Castles & Urban French Quarters",
           "act_title": "Stage 4: Feudal Landownership, Castles & Urban French Quarters — How did Norman rule transform landownership across England by 1086?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Fewer than twenty thousand French newcomers settled among two million English people. Yet this tiny group transformed <strong>landownership</strong> across every shire. Crushing revolts from 1068 to 1071, King William seized over 4,000 Anglo-Saxon estates and handed feudal fiefs to 190 loyal French <strong>tenants-in-chief</strong>.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> By the 1086 <strong>Domesday Book</strong>, barely 5 per cent of English land stayed in native hands. Norman lords built 500 earth-and-stone <strong>castles</strong> across towns and shires. French boroughs grew at Norwich, Nottingham, and Shrewsbury while peasants kept ploughing for French masters.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Whereas Scandinavian settlers had farmed beside English villagers, fewer than twenty thousand French newcomers settled among two million English subjects. Yet this tiny minority revolutionised <strong>landownership</strong> across every shire of the kingdom. Crushing English rebellions between 1068 and 1071, King William confiscated over 4,000 Anglo-Saxon estates. He granted conditional feudal fiefs to roughly 190 loyal French <strong>tenants-in-chief</strong>.",
+            "<span class=\"para-ref\">[4.2]</span> By the 1086 <strong>Domesday Book</strong> survey, barely five per cent of English land remained in native hands. Norman lords ruled through 500 earth-and-timber or stone <strong>castles</strong> built across towns and countryside. Meanwhile, French merchants and stone-masons clustered in new ‘French boroughs’ beside castles at Norwich, Nottingham, and Shrewsbury. Ordinary English peasants continued ploughing the same village strips under demanding French-speaking masters."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Fewer than twenty thousand French newcomers settled among two million English people. Yet this tiny group transformed <strong>landownership</strong> across every shire. Crushing revolts from 1068 to 1071, King William seized over 4,000 Anglo-Saxon estates and handed feudal fiefs to 190 loyal French <strong>tenants-in-chief</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> By the 1086 <strong>Domesday Book</strong>, barely 5 per cent of English land stayed in native hands. Norman lords built 500 earth-and-stone <strong>castles</strong> across towns and shires. French boroughs grew at Norwich, Nottingham, and Shrewsbury while peasants kept ploughing for French masters.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Fewer than twenty thousand French newcomers settled among two million English people. Yet this tiny group transformed <strong>landownership</strong> across every shire. Crushing revolts from 1068 to 1071, King William seized over 4,000 Anglo-Saxon estates and handed feudal fiefs to 190 loyal French <strong>tenants-in-chief</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> By the 1086 <strong>Domesday Book</strong>, barely 5 per cent of English land stayed in native hands. Norman lords built 500 earth-and-stone <strong>castles</strong> across towns and shires. French boroughs grew at Norwich, Nottingham, and Shrewsbury while peasants kept ploughing for French masters.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Whereas Scandinavian settlers had farmed beside English villagers, fewer than twenty thousand French newcomers settled among two million English subjects. Yet this tiny minority revolutionised <strong>landownership</strong> across every shire of the kingdom. Crushing English rebellions between 1068 and 1071, King William confiscated over 4,000 Anglo-Saxon estates. He granted conditional feudal fiefs to roughly 190 loyal French <strong>tenants-in-chief</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> By the 1086 <strong>Domesday Book</strong> survey, barely five per cent of English land remained in native hands. Norman lords ruled through 500 earth-and-timber or stone <strong>castles</strong> built across towns and countryside. Meanwhile, French merchants and stone-masons clustered in new ‘French boroughs’ beside castles at Norwich, Nottingham, and Shrewsbury. Ordinary English peasants continued ploughing the same village strips under demanding French-speaking masters.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Whereas Scandinavian settlers had farmed beside English villagers, fewer than twenty thousand French newcomers settled among two million English subjects. Yet this tiny minority revolutionised <strong>landownership</strong> across every shire of the kingdom. Crushing English rebellions between 1068 and 1071, King William confiscated over 4,000 Anglo-Saxon estates. He granted conditional feudal fiefs to roughly 190 loyal French <strong>tenants-in-chief</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> By the 1086 <strong>Domesday Book</strong> survey, barely five per cent of English land remained in native hands. Norman lords ruled through 500 earth-and-timber or stone <strong>castles</strong> built across towns and countryside. Meanwhile, French merchants and stone-masons clustered in new ‘French boroughs’ beside castles at Norwich, Nottingham, and Shrewsbury. Ordinary English peasants continued ploughing the same village strips under demanding French-speaking masters.</p>",
           "level_4": "Unlike mass Viking peasant farming, fewer than 20,000 Norman migrants seized ninety-five per cent of English landownership by 1086, ruling through 500 castles, feudal knight service, and separate French quarters in county towns.",
           "isReversed": true,
           "image": "/images/migrants_britain/l01_b4_white_tower_thames.jpg",
@@ -627,11 +627,11 @@ export default {
           "theme_heading": "Two Contrasting Blueprints of Medieval Migration",
           "act_title": "Stage 5: Two Contrasting Blueprints of Medieval Migration — How did Norman rule across England differ from earlier Viking settlement?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Viking and Norman waves reshaped England in sharply different ways. Norse migrants settled mainly across northern shires as farmers, smiths, and traders. Working their own strips, they wove Old Norse words into everyday speech and blended into shared parish life within two generations.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By contrast, <strong>Normans</strong> ruled every English shire from high stone halls. French castles and Latin royal law courts stood apart from English villages. Even so, cross-Channel rule pulled England away from Scandinavia toward France, Flanders, and Italy—inviting European wool traders and masons ashore.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Placed side by side, Viking and Norman arrivals show how conquest produced strikingly different outcomes. Scandinavian migrants settled mainly across northern and eastern shires as farmers, smiths, and market traders. Working their own plots, they blended Old Norse words into everyday English speech. Within two generations, shared Christian parish life blurred old boundaries between Dane and Saxon.",
+            "<span class=\"para-ref\">[5.2]</span> By contrast, <strong>Normans</strong> imposed a small ruling aristocracy across every English shire at once. French-speaking castle halls and Latin royal courts stood apart from English-speaking peasant villages. Even so, cross-Channel rule pulled England away from Scandinavia toward France, Flanders, and Italy. Ambitious Norman kings now needed cash, stone-masons, and wool merchants, inviting peaceful European migrants ashore."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Viking and Norman waves reshaped England in sharply different ways. Norse migrants settled mainly across northern shires as farmers, smiths, and traders. Working their own strips, they wove Old Norse words into everyday speech and blended into shared parish life within two generations.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By contrast, <strong>Normans</strong> ruled every English shire from high stone halls. French castles and Latin royal law courts stood apart from English villages. Even so, cross-Channel rule pulled England away from Scandinavia toward France, Flanders, and Italy—inviting European wool traders and masons ashore.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Viking and Norman waves reshaped England in sharply different ways. Norse migrants settled mainly across northern shires as farmers, smiths, and traders. Working their own strips, they wove Old Norse words into everyday speech and blended into shared parish life within two generations.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By contrast, <strong>Normans</strong> ruled every English shire from high stone halls. French castles and Latin royal law courts stood apart from English villages. Even so, cross-Channel rule pulled England away from Scandinavia toward France, Flanders, and Italy—inviting European wool traders and masons ashore.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Placed side by side, Viking and Norman arrivals show how conquest produced strikingly different outcomes. Scandinavian migrants settled mainly across northern and eastern shires as farmers, smiths, and market traders. Working their own plots, they blended Old Norse words into everyday English speech. Within two generations, shared Christian parish life blurred old boundaries between Dane and Saxon.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By contrast, <strong>Normans</strong> imposed a small ruling aristocracy across every English shire at once. French-speaking castle halls and Latin royal courts stood apart from English-speaking peasant villages. Even so, cross-Channel rule pulled England away from Scandinavia toward France, Flanders, and Italy. Ambitious Norman kings now needed cash, stone-masons, and wool merchants, inviting peaceful European migrants ashore.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Placed side by side, Viking and Norman arrivals show how conquest produced strikingly different outcomes. Scandinavian migrants settled mainly across northern and eastern shires as farmers, smiths, and market traders. Working their own plots, they blended Old Norse words into everyday English speech. Within two generations, shared Christian parish life blurred old boundaries between Dane and Saxon.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By contrast, <strong>Normans</strong> imposed a small ruling aristocracy across every English shire at once. French-speaking castle halls and Latin royal courts stood apart from English-speaking peasant villages. Even so, cross-Channel rule pulled England away from Scandinavia toward France, Flanders, and Italy. Ambitious Norman kings now needed cash, stone-masons, and wool merchants, inviting peaceful European migrants ashore.</p>",
           "level_4": "Vikings settled broadly across one regional zone—the northern and eastern Danelaw—as farmers and townsfolk who blended quickly, whereas Normans formed a tiny nationwide ruling class controlling castles, cathedrals, and feudal land.",
           "isReversed": false,
           "concept_widget": {
@@ -667,7 +667,7 @@ export default {
             "outcome": "Conquest produced bottom-up Scandinavian blending versus a top-down Norman ruling elite.",
             "title": "Vikings (c800–1066) vs Normans (1066–c1100)",
             "placement": "post_stage_5",
-            "prose_hash": "a61c3adf68a4"
+            "prose_hash": "464d649e812e"
           }
         }
       ],
@@ -686,7 +686,7 @@ export default {
           "trigger": "Scandinavian Land Hunger & English Silver, turning summer raids into conquest.",
           "desc": "Vikings • causes of migration • 865 Great Heathen Army • silver",
           "connective": "Turned seasonal coastal raiding into permanent family farming across eastern and northern England.",
-          "prose_hash": "d0a194334f"
+          "prose_hash": "3783a9cd32"
         },
         {
           "stage": 2,
@@ -701,8 +701,8 @@ export default {
           "tag": "🌾 DANELAW VILLAGES & TOWNS",
           "trigger": "878 Treaty of Wedmore, establishing Anglo-Scandinavian custom across eastern England.",
           "desc": "patterns of settlement • Danelaw • Five Boroughs • King Cnut",
-          "connective": "Established the Danelaw border across fifteen shires, mapping 1,500 Viking villages, Five Boroughs, and King Cnut uniting England.",
-          "prose_hash": "af26dcf332"
+          "connective": "Planted tens of thousands of Scandinavian farmers, craftworkers, and traders across eastern shires and burhs.",
+          "prose_hash": "a149353c6b"
         },
         {
           "stage": 3,
@@ -718,7 +718,7 @@ export default {
           "trigger": "5 January 1066 Succession Crisis, bringing 7,000 French invaders to Hastings.",
           "desc": "Normans • role of the monarchy • Hastings 1066 • papal banner",
           "connective": "Replaced Anglo-Saxon kingship at the top with a French-speaking military elite backed by Rome.",
-          "prose_hash": "79e4fec52e"
+          "prose_hash": "015541a6a9"
         },
         {
           "stage": 4,
@@ -734,7 +734,7 @@ export default {
           "trigger": "Post-1068 Rebel Forfeitures, transferring 95% of English soil to Norman lords.",
           "desc": "landownership • Domesday Book • castles • French boroughs",
           "connective": "Concentrated almost all English wealth in fewer than two hundred Norman barons and prelates.",
-          "prose_hash": "e380eef020"
+          "prose_hash": "23cb77c372"
         },
         {
           "stage": 5,
@@ -750,7 +750,7 @@ export default {
           "trigger": "Cross-Channel Trade & Intermarriage, gradually blending conquered and migrant cultures.",
           "desc": "assimilation • French elite • cross-Channel trade • towns",
           "connective": "Linked England tightly to both Scandinavia and continental Europe, creating new demand for skilled urban migrants.",
-          "prose_hash": "3c2c3f6c53"
+          "prose_hash": "642195c2c2"
         }
       ],
       "causal_domino_spine": {
@@ -768,7 +768,7 @@ export default {
             "desc": "Vikings • causes of migration • 865 Great Heathen Army • silver",
             "connective": "Turned seasonal coastal raiding into permanent family farming across eastern and northern England.",
             "question": "Why did Vikings move from coastal raids to settling in England after 865?",
-            "prose_hash": "d0a194334f"
+            "prose_hash": "3783a9cd32"
           },
           {
             "step": 2,
@@ -779,9 +779,9 @@ export default {
             "tag": "🌾 DANELAW VILLAGES & TOWNS",
             "trigger": "878 Treaty of Wedmore, establishing Anglo-Scandinavian custom across eastern England.",
             "desc": "patterns of settlement • Danelaw • Five Boroughs • King Cnut",
-            "connective": "Established the Danelaw border across fifteen shires, mapping 1,500 Viking villages, Five Boroughs, and King Cnut uniting England.",
+            "connective": "Planted tens of thousands of Scandinavian farmers, craftworkers, and traders across eastern shires and burhs.",
             "question": "What patterns of settlement shaped the Danelaw after the 878 peace?",
-            "prose_hash": "af26dcf332"
+            "prose_hash": "a149353c6b"
           },
           {
             "step": 3,
@@ -794,7 +794,7 @@ export default {
             "desc": "Normans • role of the monarchy • Hastings 1066 • papal banner",
             "connective": "Replaced Anglo-Saxon kingship at the top with a French-speaking military elite backed by Rome.",
             "question": "How did the 1066 succession crisis bring Normans to conquer England?",
-            "prose_hash": "79e4fec52e"
+            "prose_hash": "015541a6a9"
           },
           {
             "step": 4,
@@ -807,7 +807,7 @@ export default {
             "desc": "landownership • Domesday Book • castles • French boroughs",
             "connective": "Concentrated almost all English wealth in fewer than two hundred Norman barons and prelates.",
             "question": "How did Norman rule transform landownership across England by 1086?",
-            "prose_hash": "e380eef020"
+            "prose_hash": "23cb77c372"
           },
           {
             "step": 5,
@@ -820,7 +820,7 @@ export default {
             "desc": "assimilation • French elite • cross-Channel trade • towns",
             "connective": "Linked England tightly to both Scandinavia and continental Europe, creating new demand for skilled urban migrants.",
             "question": "How did Norman rule across England differ from earlier Viking settlement?",
-            "prose_hash": "3c2c3f6c53"
+            "prose_hash": "642195c2c2"
           }
         ]
       },
@@ -1008,7 +1008,6 @@ export default {
       "vocab_cloze_text": "In 865 the [Great Heathen Army] shifted Scandinavian migration from coastal plunder to permanent conquest. Under the 878 peace, Danish farmers settled across the [Danelaw] and expanded trade inside the [Five Boroughs], speeding everyday [Assimilation] with English neighbours. By contrast, backed by papal authority within [Christendom], Duke William’s 1066 triumph transformed elite [Landownership] from the top down. Roughly 190 French [Tenants-in-chief] controlled castles and manors recorded in the 1086 [Domesday Book].",
       "do_now": {
         "type": "questions",
-        "is_baseline": true,
         "derived_from_prev": false,
         "items": [
           {
@@ -1030,36 +1029,6 @@ export default {
           {
             "q": "Which century covers the years from AD 800 to AD 899?",
             "a": "The ninth century."
-          },
-          {
-            "stage": 1,
-            "question": "Why did fertile river valleys and coastal harbours often draw travellers across early Britain?",
-            "answer": "Good farmland and sheltered trading ports",
-            "explanation": "Mild climates, pastures, and tidal rivers made Britain attractive for traders and settlers."
-          },
-          {
-            "stage": 2,
-            "question": "Which northern European sea linked Britain directly to Norway, Denmark, and Flanders?",
-            "answer": "The North Sea",
-            "explanation": "Longships and wool cogs crossed the North Sea within days."
-          },
-          {
-            "stage": 3,
-            "question": "What was a medieval English shire?",
-            "answer": "A county ruled for the king by local lords and sheriffs",
-            "explanation": "Shires formed the main local units of royal law, tax, and order."
-          },
-          {
-            "stage": 4,
-            "question": "Why did wool become medieval England’s richest export crop?",
-            "answer": "Flemish cloth makers paid high silver prices for raw English fleeces",
-            "explanation": "Sheep pastures fed thriving cloth towns across Flanders and northern Italy."
-          },
-          {
-            "stage": 5,
-            "question": "What did the medieval Latin Christian Church use across all European kingdoms?",
-            "answer": "A shared faith under the Pope in Rome",
-            "explanation": "Bishops, monks, and scholars moved easily between Italy, France, and England."
           }
         ]
       },
@@ -1144,13 +1113,13 @@ export default {
           "question": "What do over 1,500 English village names ending in ‘-by’ and ‘-thorpe’ prove about Viking migration?",
           "q": "What do over 1,500 English village names ending in ‘-by’ and ‘-thorpe’ prove about Viking migration?",
           "options": [
-            "Farming families clearing fields and boosting Five Boroughs across fifteen Danelaw shires",
+            "Broad rural settlement by Scandinavian farming families across northern and eastern shires",
             "Complete depopulation of eastern English farmlands following destructive winter campaigns",
             "Exclusive military garrisons confined strictly inside stone-walled royal border castles",
             "Seasonal fishing camps restricted strictly to coastal estuaries in southern Kent and Sussex"
           ],
-          "answer": "Farming families clearing fields and boosting Five Boroughs across fifteen Danelaw shires",
-          "a": "Farming families clearing fields and boosting Five Boroughs across fifteen Danelaw shires",
+          "answer": "Broad rural settlement by Scandinavian farming families across northern and eastern shires",
+          "a": "Broad rural settlement by Scandinavian farming families across northern and eastern shires",
           "explanation": "Old Norse ‘-by’ (farm/village) and ‘-thorpe’ (outlying hamlet) map dense peasant settlement across the Danelaw."
         },
         {
@@ -1861,8 +1830,7 @@ export default {
             "def": "Fortified Anglo-Scandinavian trading towns of Lincoln, Nottingham, Derby, Leicester, and."
           }
         ]
-      },
-      "narrative_audio_pending": true
+      }
     },
     {
       "id": "lesson_2",
@@ -1905,11 +1873,11 @@ export default {
           "theme_heading": "Usury Bans & the Need for Royal Finance",
           "act_title": "Stage 1: Usury Bans & the Need for Royal Finance — Why did William I invite Jewish families from Rouen after 1070?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Stone castles and foreign wars cost Norman kings more silver than taxes brought in fast. Church law banned Christians from charging loan interest, calling it <strong>usury</strong>. Facing a tight <strong>need for royal finance</strong>, King William I invited French-speaking <strong>Jews</strong> from Rouen around 1070 to settle in London.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> By 1200 around 5,000 <strong>Jewish</strong> families lived in twenty cathedral towns like Lincoln, York, Norwich, and Winchester. Financier <strong>Aaron of Lincoln</strong> helped fund nine abbeys, while <strong>Licoricia of Winchester</strong> lent huge sums to King Henry III. Legally, every Jew belonged directly to the Crown.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Building stone keeps and fighting continental wars cost Norman kings far more silver than annual taxes yielded immediately. Yet Catholic Church law strictly forbade Christians from charging interest on loans, a sin condemned as <strong>usury</strong>. Faced with a constant <strong>need for royal finance</strong>, King William I invited French-speaking <strong>Jews</strong> from Rouen around 1070. Families settled first in London before establishing vibrant communities across provincial towns.",
+            "<span class=\"para-ref\">[1.2]</span> By 1200 around 5,000 Jewish residents lived across twenty cathedral and castle cities including Lincoln, York, Norwich, and Winchester. Financier <strong>Aaron of Lincoln</strong> helped fund nine Cistercian abbeys and Lincoln Cathedral. Later, businesswoman <strong>Licoricia of Winchester</strong> lent thousands of pounds to King Henry III for Westminster Abbey. Legally, however, every Jew remained a direct royal possession whom kings could tax at will."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Stone castles and foreign wars cost Norman kings more silver than taxes brought in fast. Church law banned Christians from charging loan interest, calling it <strong>usury</strong>. Facing a tight <strong>need for royal finance</strong>, King William I invited French-speaking <strong>Jews</strong> from Rouen around 1070 to settle in London.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> By 1200 around 5,000 <strong>Jewish</strong> families lived in twenty cathedral towns like Lincoln, York, Norwich, and Winchester. Financier <strong>Aaron of Lincoln</strong> helped fund nine abbeys, while <strong>Licoricia of Winchester</strong> lent huge sums to King Henry III. Legally, every Jew belonged directly to the Crown.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Stone castles and foreign wars cost Norman kings more silver than taxes brought in fast. Church law banned Christians from charging loan interest, calling it <strong>usury</strong>. Facing a tight <strong>need for royal finance</strong>, King William I invited French-speaking <strong>Jews</strong> from Rouen around 1070 to settle in London.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> By 1200 around 5,000 <strong>Jewish</strong> families lived in twenty cathedral towns like Lincoln, York, Norwich, and Winchester. Financier <strong>Aaron of Lincoln</strong> helped fund nine abbeys, while <strong>Licoricia of Winchester</strong> lent huge sums to King Henry III. Legally, every Jew belonged directly to the Crown.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Building stone keeps and fighting continental wars cost Norman kings far more silver than annual taxes yielded immediately. Yet Catholic Church law strictly forbade Christians from charging interest on loans, a sin condemned as <strong>usury</strong>. Faced with a constant <strong>need for royal finance</strong>, King William I invited French-speaking <strong>Jews</strong> from Rouen around 1070. Families settled first in London before establishing vibrant communities across provincial towns.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> By 1200 around 5,000 Jewish residents lived across twenty cathedral and castle cities including Lincoln, York, Norwich, and Winchester. Financier <strong>Aaron of Lincoln</strong> helped fund nine Cistercian abbeys and Lincoln Cathedral. Later, businesswoman <strong>Licoricia of Winchester</strong> lent thousands of pounds to King Henry III for Westminster Abbey. Legally, however, every Jew remained a direct royal possession whom kings could tax at will.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Building stone keeps and fighting continental wars cost Norman kings far more silver than annual taxes yielded immediately. Yet Catholic Church law strictly forbade Christians from charging interest on loans, a sin condemned as <strong>usury</strong>. Faced with a constant <strong>need for royal finance</strong>, King William I invited French-speaking <strong>Jews</strong> from Rouen around 1070. Families settled first in London before establishing vibrant communities across provincial towns.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> By 1200 around 5,000 Jewish residents lived across twenty cathedral and castle cities including Lincoln, York, Norwich, and Winchester. Financier <strong>Aaron of Lincoln</strong> helped fund nine Cistercian abbeys and Lincoln Cathedral. Later, businesswoman <strong>Licoricia of Winchester</strong> lent thousands of pounds to King Henry III for Westminster Abbey. Legally, however, every Jew remained a direct royal possession whom kings could tax at will.</p>",
           "level_4": "Because Church law forbade Christians from lending money at interest, William I invited Jewish financiers from Rouen around 1070 to meet the monarchy’s urgent need for royal finance to build stone castles and cathedrals.",
           "isReversed": false,
           "image": "/images/migrants_britain/l02_b1_medieval_sheep_shearing.jpg",
@@ -1924,11 +1892,11 @@ export default {
           "theme_heading": "England’s Wool Industry & Flemish Craftsmen",
           "act_title": "Stage 2: England’s Wool Industry & Flemish Craftsmen — How did the wool industry attract Flemish craftsmen under Edward III?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> By the 1200s, England’s sheep flocks made the <strong>wool industry</strong> the heart of national wealth. Millions of raw fleeces sailed to Bruges, Ghent, and Ypres, where <strong>Flemish weavers</strong> made luxury cloth. Floods and guild strikes in Flanders soon pushed clothworkers to look across the sea.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Shrewd King <strong>Edward III</strong> saw how migrant <strong>craftsmen</strong> could keep profits at home and raise royal customs duties. In 1331 he gave Flemish master weaver <strong>John Kempe</strong> royal protection. A 1337 law added tax breaks, drawing hundreds of weavers to Norwich, Colchester, London, and York.</p>"
+            "<span class=\"para-ref\">[2.1]</span> By the thirteenth century, England’s sheep pastures made the <strong>wool industry</strong> the engine of national wealth. Millions of raw English fleeces sailed across the North Sea to Bruges, Ghent, and Ypres. There skilled <strong>Flemish weavers</strong> wove luxury cloth and sold it back to England at steep prices. Guild unrest and coastal floods in Flanders soon pushed textile workers to look abroad.",
+            "<span class=\"para-ref\">[2.2]</span> Shrewd King <strong>Edward III</strong> saw how migrant <strong>craftsmen</strong> could keep cloth profits inside England and boost royal customs. In 1331 he granted personal royal protection to Flemish master weaver <strong>John Kempe</strong>. Four years later, a 1337 law welcomed foreign clothworkers with generous tax breaks. Hundreds of Flemish and Brabant families settled in Norwich, Colchester, London, and York, transforming English textiles."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> By the 1200s, England’s sheep flocks made the <strong>wool industry</strong> the heart of national wealth. Millions of raw fleeces sailed to Bruges, Ghent, and Ypres, where <strong>Flemish weavers</strong> made luxury cloth. Floods and guild strikes in Flanders soon pushed clothworkers to look across the sea.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Shrewd King <strong>Edward III</strong> saw how migrant <strong>craftsmen</strong> could keep profits at home and raise royal customs duties. In 1331 he gave Flemish master weaver <strong>John Kempe</strong> royal protection. A 1337 law added tax breaks, drawing hundreds of weavers to Norwich, Colchester, London, and York.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> By the 1200s, England’s sheep flocks made the <strong>wool industry</strong> the heart of national wealth. Millions of raw fleeces sailed to Bruges, Ghent, and Ypres, where <strong>Flemish weavers</strong> made luxury cloth. Floods and guild strikes in Flanders soon pushed clothworkers to look across the sea.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Shrewd King <strong>Edward III</strong> saw how migrant <strong>craftsmen</strong> could keep profits at home and raise royal customs duties. In 1331 he gave Flemish master weaver <strong>John Kempe</strong> royal protection. A 1337 law added tax breaks, drawing hundreds of weavers to Norwich, Colchester, London, and York.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> By the thirteenth century, England’s sheep pastures made the <strong>wool industry</strong> the engine of national wealth. Millions of raw English fleeces sailed across the North Sea to Bruges, Ghent, and Ypres. There skilled <strong>Flemish weavers</strong> wove luxury cloth and sold it back to England at steep prices. Guild unrest and coastal floods in Flanders soon pushed textile workers to look abroad.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Shrewd King <strong>Edward III</strong> saw how migrant <strong>craftsmen</strong> could keep cloth profits inside England and boost royal customs. In 1331 he granted personal royal protection to Flemish master weaver <strong>John Kempe</strong>. Four years later, a 1337 law welcomed foreign clothworkers with generous tax breaks. Hundreds of Flemish and Brabant families settled in Norwich, Colchester, London, and York, transforming English textiles.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> By the thirteenth century, England’s sheep pastures made the <strong>wool industry</strong> the engine of national wealth. Millions of raw English fleeces sailed across the North Sea to Bruges, Ghent, and Ypres. There skilled <strong>Flemish weavers</strong> wove luxury cloth and sold it back to England at steep prices. Guild unrest and coastal floods in Flanders soon pushed textile workers to look abroad.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Shrewd King <strong>Edward III</strong> saw how migrant <strong>craftsmen</strong> could keep cloth profits inside England and boost royal customs. In 1331 he granted personal royal protection to Flemish master weaver <strong>John Kempe</strong>. Four years later, a 1337 law welcomed foreign clothworkers with generous tax breaks. Hundreds of Flemish and Brabant families settled in Norwich, Colchester, London, and York, transforming English textiles.</p>",
           "level_4": "Rather than exporting raw English wool to Flanders and buying back expensive cloth, King Edward III issued royal protections in the 1330s inviting Flemish master weavers like John Kempe to train apprentices in Norfolk, Kent, and York.",
           "isReversed": true,
           "concept_widget": {
@@ -1959,7 +1927,7 @@ export default {
             "eyebrow": "Economic Pillars",
             "title": "Four Migrant Groups Powering Medieval England (c1070–c1500)",
             "placement": "post_stage_5",
-            "prose_hash": "7be77e4dc087"
+            "prose_hash": "fc2fb4cb299f"
           }
         },
         {
@@ -1970,11 +1938,11 @@ export default {
           "theme_heading": "Lombard Merchant-Bankers & Royal Credit",
           "act_title": "Stage 3: Lombard Merchant-Bankers & Royal Credit — How did Italian Lombard bankers replace Jewish lenders in royal finance?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By the 1270s, heavy royal tallage taxes had drained English Jewish cash reserves. King <strong>Edward I</strong> turned instead to rich Christian bankers from Lucca, Siena, and Florence. Called <strong>Lombards</strong> in London, families like the <strong>Riccardi</strong> first came to move papal taxes before funding Crown wars.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Christian Lombards dodged usury bans through late-payment fees, currency exchange, or ‘gifts’. Edward I gave them England’s wool customs duties for £100,000 in loans to build Welsh castles. Edward II granted plots on <strong>Lombard Street</strong>, stamping Italian finance onto London’s heart.</p>"
+            "<span class=\"para-ref\">[3.1]</span> By the 1270s heavy royal tallage taxes had drained England’s Jewish communities of cash. King <strong>Edward I</strong> therefore turned to wealthy Christian merchant-bankers from Lucca, Siena, and Florence. Known collectively in London as <strong>Lombards</strong>, houses like the <strong>Riccardi</strong>, Frescobaldi, and Bardi first arrived to transfer papal taxes. Soon they became indispensable bankers to the English Crown.",
+            "<span class=\"para-ref\">[3.2]</span> Because Lombards were Christians, they bypassed Church usury bans through late-payment fees, currency exchange, or ‘gifts’. Edward I handed them England’s wool customs duties as security for £100,000 in loans for his Welsh castles. Edward II later granted banking plots along <strong>Lombard Street</strong> in the City of London. Italian financiers thus permanently stamped their name onto Britain’s financial heart."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By the 1270s, heavy royal tallage taxes had drained English Jewish cash reserves. King <strong>Edward I</strong> turned instead to rich Christian bankers from Lucca, Siena, and Florence. Called <strong>Lombards</strong> in London, families like the <strong>Riccardi</strong> first came to move papal taxes before funding Crown wars.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Christian Lombards dodged usury bans through late-payment fees, currency exchange, or ‘gifts’. Edward I gave them England’s wool customs duties for £100,000 in loans to build Welsh castles. Edward II granted plots on <strong>Lombard Street</strong>, stamping Italian finance onto London’s heart.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By the 1270s, heavy royal tallage taxes had drained English Jewish cash reserves. King <strong>Edward I</strong> turned instead to rich Christian bankers from Lucca, Siena, and Florence. Called <strong>Lombards</strong> in London, families like the <strong>Riccardi</strong> first came to move papal taxes before funding Crown wars.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Christian Lombards dodged usury bans through late-payment fees, currency exchange, or ‘gifts’. Edward I gave them England’s wool customs duties for £100,000 in loans to build Welsh castles. Edward II granted plots on <strong>Lombard Street</strong>, stamping Italian finance onto London’s heart.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By the 1270s heavy royal tallage taxes had drained England’s Jewish communities of cash. King <strong>Edward I</strong> therefore turned to wealthy Christian merchant-bankers from Lucca, Siena, and Florence. Known collectively in London as <strong>Lombards</strong>, houses like the <strong>Riccardi</strong>, Frescobaldi, and Bardi first arrived to transfer papal taxes. Soon they became indispensable bankers to the English Crown.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Because Lombards were Christians, they bypassed Church usury bans through late-payment fees, currency exchange, or ‘gifts’. Edward I handed them England’s wool customs duties as security for £100,000 in loans for his Welsh castles. Edward II later granted banking plots along <strong>Lombard Street</strong> in the City of London. Italian financiers thus permanently stamped their name onto Britain’s financial heart.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By the 1270s heavy royal tallage taxes had drained England’s Jewish communities of cash. King <strong>Edward I</strong> therefore turned to wealthy Christian merchant-bankers from Lucca, Siena, and Florence. Known collectively in London as <strong>Lombards</strong>, houses like the <strong>Riccardi</strong>, Frescobaldi, and Bardi first arrived to transfer papal taxes. Soon they became indispensable bankers to the English Crown.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Because Lombards were Christians, they bypassed Church usury bans through late-payment fees, currency exchange, or ‘gifts’. Edward I handed them England’s wool customs duties as security for £100,000 in loans for his Welsh castles. Edward II later granted banking plots along <strong>Lombard Street</strong> in the City of London. Italian financiers thus permanently stamped their name onto Britain’s financial heart.</p>",
           "level_4": "Wealthy Christian banking families from Lucca and Florence settled along London’s Lombard Street, avoiding usury bans through currency fees and lending vast sums to Edward I and Edward III in exchange for English wool customs.",
           "isReversed": false,
           "image": "/images/migrants_britain/l02_b3_holbein_steelyard_merchant.jpg",
@@ -1989,11 +1957,11 @@ export default {
           "theme_heading": "German Hanseatic Merchants at the Steelyard",
           "act_title": "Stage 4: German Hanseatic Merchants at the Steelyard — What privileges helped Hanseatic merchants thrive at the London Steelyard?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Alongside Italian bankers, German <strong>European traders</strong> of the <strong>Hanseatic League</strong> linked England to Cologne, Hamburg, Lübeck, and Danzig. In London they lived inside a walled Thames compound called the <strong>Steelyard</strong>, with ports in Boston, Hull, and Lynn. Ships brought Baltic ship-timber, pitch, furs, beeswax, iron, and salted herring.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Kings valued Hanseatic loans and timber. Edward I’s 1303 <strong>Carta Mercatoria</strong> promised safe passage, mixed juries, and freedom from local town tolls in return for customs tax. Backing Edward IV won the 1474 Treaty of Utrecht, sealing Steelyard ownership and low cloth duties.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Alongside Italian bankers, German <strong>European traders</strong> of the <strong>Hanseatic League</strong> linked England to Cologne, Hamburg, Lübeck, and Danzig. In London they lived inside a walled, self-governing Thames compound called the <strong>Steelyard</strong>. Further east-coast depots operated in Boston, Hull, and King’s Lynn. Hanseatic ships imported Baltic ship-timber, pitch, iron, wax, furs, and salted herring in exchange for English cloth.",
+            "<span class=\"para-ref\">[4.2]</span> English kings prized Hanseatic loans and vital naval supplies. Edward I’s 1303 <strong>Carta Mercatoria</strong> guaranteed foreign merchants safe passage, mixed juries, and freedom from local town tolls. In return, alien merchants paid steady royal customs directly to the Crown. After backing Edward IV, the League won the 1474 Treaty of Utrecht, gaining ownership of the Steelyard and low cloth tariffs."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Alongside Italian bankers, German <strong>European traders</strong> of the <strong>Hanseatic League</strong> linked England to Cologne, Hamburg, Lübeck, and Danzig. In London they lived inside a walled Thames compound called the <strong>Steelyard</strong>, with ports in Boston, Hull, and Lynn. Ships brought Baltic ship-timber, pitch, furs, beeswax, iron, and salted herring.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Kings valued Hanseatic loans and timber. Edward I’s 1303 <strong>Carta Mercatoria</strong> promised safe passage, mixed juries, and freedom from local town tolls in return for customs tax. Backing Edward IV won the 1474 Treaty of Utrecht, sealing Steelyard ownership and low cloth duties.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Alongside Italian bankers, German <strong>European traders</strong> of the <strong>Hanseatic League</strong> linked England to Cologne, Hamburg, Lübeck, and Danzig. In London they lived inside a walled Thames compound called the <strong>Steelyard</strong>, with ports in Boston, Hull, and Lynn. Ships brought Baltic ship-timber, pitch, furs, beeswax, iron, and salted herring.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Kings valued Hanseatic loans and timber. Edward I’s 1303 <strong>Carta Mercatoria</strong> promised safe passage, mixed juries, and freedom from local town tolls in return for customs tax. Backing Edward IV won the 1474 Treaty of Utrecht, sealing Steelyard ownership and low cloth duties.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Alongside Italian bankers, German <strong>European traders</strong> of the <strong>Hanseatic League</strong> linked England to Cologne, Hamburg, Lübeck, and Danzig. In London they lived inside a walled, self-governing Thames compound called the <strong>Steelyard</strong>. Further east-coast depots operated in Boston, Hull, and King’s Lynn. Hanseatic ships imported Baltic ship-timber, pitch, iron, wax, furs, and salted herring in exchange for English cloth.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> English kings prized Hanseatic loans and vital naval supplies. Edward I’s 1303 <strong>Carta Mercatoria</strong> guaranteed foreign merchants safe passage, mixed juries, and freedom from local town tolls. In return, alien merchants paid steady royal customs directly to the Crown. After backing Edward IV, the League won the 1474 Treaty of Utrecht, gaining ownership of the Steelyard and low cloth tariffs.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Alongside Italian bankers, German <strong>European traders</strong> of the <strong>Hanseatic League</strong> linked England to Cologne, Hamburg, Lübeck, and Danzig. In London they lived inside a walled, self-governing Thames compound called the <strong>Steelyard</strong>. Further east-coast depots operated in Boston, Hull, and King’s Lynn. Hanseatic ships imported Baltic ship-timber, pitch, iron, wax, furs, and salted herring in exchange for English cloth.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> English kings prized Hanseatic loans and vital naval supplies. Edward I’s 1303 <strong>Carta Mercatoria</strong> guaranteed foreign merchants safe passage, mixed juries, and freedom from local town tolls. In return, alien merchants paid steady royal customs directly to the Crown. After backing Edward IV, the League won the 1474 Treaty of Utrecht, gaining ownership of the Steelyard and low cloth tariffs.</p>",
           "level_4": "German merchants of the Hanseatic League lived inside a walled, self-governing Thames compound called the Steelyard, enjoying royal charters like the 1303 Carta Mercatoria and lower cloth export duties than rival merchants.",
           "isReversed": true,
           "image": "/images/migrants_britain/l02_b4_london_steelyard_engraving.jpg",
@@ -2008,11 +1976,11 @@ export default {
           "theme_heading": "England Inside Catholic Christendom",
           "act_title": "Stage 5: England Inside Catholic Christendom — How did England as a part of Christendom attract skilled artisans and monks?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Shared Latin faith tied medieval England directly to <strong>Christendom</strong> under the Pope. Italian archbishops Lanfranc and Anselm led Canterbury after 1070. French Cluniac and Cistercian monks built over a hundred abbeys like Fountains and Rievaulx, while scholars travelled freely between Paris, Bologna, and Oxford.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Shared faith drew specialist master builders to royal projects too. Henry III hired Roman <strong>Cosmati</strong> marble-workers to lay Westminster Abbey’s mosaic floor before St Edward’s shrine. Dutch brewers making hopped beer, Flemish brickmakers, and German armourers also settled in thriving English ports by 1500.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Underlying much medieval movement was England as a part of <strong>Christendom</strong>, united by the Pope and Latin worship. Italian-born archbishops Lanfranc and Anselm led Canterbury after the Conquest. Meanwhile, French Cluniac and Cistercian monks founded over a hundred priories and vast Yorkshire wool abbeys like Rievaulx and Fountains. Church scholars and students crossed freely between Paris, Bologna, and Oxford.",
+            "<span class=\"para-ref\">[5.2]</span> Shared Christian culture also brought specialist master artisans to royal projects. Henry III hired Roman <strong>Cosmati</strong> marble-workers to lay the glittering mosaic pavement before Westminster Abbey’s high altar. At the same time, Dutch beer-brewers, Flemish brickmakers, and German armourers settled in thriving ports. By 1500 royal finance, wool, and faith had woven migrants into town life, though popular resentment lingered."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Shared Latin faith tied medieval England directly to <strong>Christendom</strong> under the Pope. Italian archbishops Lanfranc and Anselm led Canterbury after 1070. French Cluniac and Cistercian monks built over a hundred abbeys like Fountains and Rievaulx, while scholars travelled freely between Paris, Bologna, and Oxford.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Shared faith drew specialist master builders to royal projects too. Henry III hired Roman <strong>Cosmati</strong> marble-workers to lay Westminster Abbey’s mosaic floor before St Edward’s shrine. Dutch brewers making hopped beer, Flemish brickmakers, and German armourers also settled in thriving English ports by 1500.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Shared Latin faith tied medieval England directly to <strong>Christendom</strong> under the Pope. Italian archbishops Lanfranc and Anselm led Canterbury after 1070. French Cluniac and Cistercian monks built over a hundred abbeys like Fountains and Rievaulx, while scholars travelled freely between Paris, Bologna, and Oxford.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Shared faith drew specialist master builders to royal projects too. Henry III hired Roman <strong>Cosmati</strong> marble-workers to lay Westminster Abbey’s mosaic floor before St Edward’s shrine. Dutch brewers making hopped beer, Flemish brickmakers, and German armourers also settled in thriving English ports by 1500.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Underlying much medieval movement was England as a part of <strong>Christendom</strong>, united by the Pope and Latin worship. Italian-born archbishops Lanfranc and Anselm led Canterbury after the Conquest. Meanwhile, French Cluniac and Cistercian monks founded over a hundred priories and vast Yorkshire wool abbeys like Rievaulx and Fountains. Church scholars and students crossed freely between Paris, Bologna, and Oxford.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Shared Christian culture also brought specialist master artisans to royal projects. Henry III hired Roman <strong>Cosmati</strong> marble-workers to lay the glittering mosaic pavement before Westminster Abbey’s high altar. At the same time, Dutch beer-brewers, Flemish brickmakers, and German armourers settled in thriving ports. By 1500 royal finance, wool, and faith had woven migrants into town life, though popular resentment lingered.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Underlying much medieval movement was England as a part of <strong>Christendom</strong>, united by the Pope and Latin worship. Italian-born archbishops Lanfranc and Anselm led Canterbury after the Conquest. Meanwhile, French Cluniac and Cistercian monks founded over a hundred priories and vast Yorkshire wool abbeys like Rievaulx and Fountains. Church scholars and students crossed freely between Paris, Bologna, and Oxford.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Shared Christian culture also brought specialist master artisans to royal projects. Henry III hired Roman <strong>Cosmati</strong> marble-workers to lay the glittering mosaic pavement before Westminster Abbey’s high altar. At the same time, Dutch beer-brewers, Flemish brickmakers, and German armourers settled in thriving ports. By 1500 royal finance, wool, and faith had woven migrants into town life, though popular resentment lingered.</p>",
           "level_4": "Because England belonged to Catholic Christendom, Latin-speaking Italian, French, and Flemish bishops, Cistercian monks, Oxford scholars, and Roman Cosmati mosaic craftsmen moved smoothly to enrich churches, universities, and sheep estates.",
           "isReversed": false,
           "image": "/images/migrants_britain/l02_src_d_westminster_abbey.jpg",
@@ -2035,7 +2003,7 @@ export default {
           "trigger": "1070 Royal Invitation from Rouen, supplying cash loans for stone castles and cathedrals.",
           "desc": "Jews • need for royal finance • Rouen • Licoricia of Winchester",
           "connective": "Funded royal castles, cathedrals, and wars while placing Jewish families under direct Crown ownership.",
-          "prose_hash": "7d79524e2c"
+          "prose_hash": "40b4b50b3e"
         },
         {
           "stage": 2,
@@ -2051,7 +2019,7 @@ export default {
           "trigger": "1331 & 1337 Royal Letters of Protection, luring skilled Flemish weavers to England.",
           "desc": "wool industry • European traders • craftsmen • Edward III",
           "connective": "Turned England from an exporter of raw fleeces into a leading producer of finished woollen cloth.",
-          "prose_hash": "794f3037c1"
+          "prose_hash": "2ede8b83a4"
         },
         {
           "stage": 3,
@@ -2067,7 +2035,7 @@ export default {
           "trigger": "Papal Tax Transfers & Wool Customs Pledges, drawing Italian banking houses to London.",
           "desc": "Lombard bankers • Edward I • Lombard Street • customs",
           "connective": "Gave English kings deep international credit lines backed by wool taxes—making Jewish lenders expendable in royal eyes.",
-          "prose_hash": "fc53c18d80"
+          "prose_hash": "c7a8ec41f2"
         },
         {
           "stage": 4,
@@ -2083,7 +2051,7 @@ export default {
           "trigger": "1303 Carta Mercatoria & 1474 Treaty of Utrecht, securing low-tax Thames wharf rights.",
           "desc": "Hanseatic League • Steelyard • Carta Mercatoria • Baltic trade",
           "connective": "Linked London, Boston, and King’s Lynn directly to North Sea and Baltic timber, fur, and cloth markets.",
-          "prose_hash": "2764725612"
+          "prose_hash": "edc1eaf4ec"
         },
         {
           "stage": 5,
@@ -2099,7 +2067,7 @@ export default {
           "trigger": "Shared Latin Faith & Monastic Orders, circulating clerics and master builders across borders.",
           "desc": "England as a part of Christendom • monasteries • Cosmati • artisans",
           "connective": "Wove medieval England into a shared continental web of Latin scholarship, gothic architecture, and trade.",
-          "prose_hash": "ec912fcab7"
+          "prose_hash": "6f16b84366"
         }
       ],
       "causal_domino_spine": {
@@ -2117,7 +2085,7 @@ export default {
             "desc": "Jews • need for royal finance • Rouen • Licoricia of Winchester",
             "connective": "Funded royal castles, cathedrals, and wars while placing Jewish families under direct Crown ownership.",
             "question": "Why did William I invite Jewish families from Rouen after 1070?",
-            "prose_hash": "7d79524e2c"
+            "prose_hash": "40b4b50b3e"
           },
           {
             "step": 2,
@@ -2130,7 +2098,7 @@ export default {
             "desc": "wool industry • European traders • craftsmen • Edward III",
             "connective": "Turned England from an exporter of raw fleeces into a leading producer of finished woollen cloth.",
             "question": "How did the wool industry attract Flemish craftsmen under Edward III?",
-            "prose_hash": "794f3037c1"
+            "prose_hash": "2ede8b83a4"
           },
           {
             "step": 3,
@@ -2143,7 +2111,7 @@ export default {
             "desc": "Lombard bankers • Edward I • Lombard Street • customs",
             "connective": "Gave English kings deep international credit lines backed by wool taxes—making Jewish lenders expendable in royal eyes.",
             "question": "How did Italian Lombard bankers replace Jewish lenders in royal finance?",
-            "prose_hash": "fc53c18d80"
+            "prose_hash": "c7a8ec41f2"
           },
           {
             "step": 4,
@@ -2156,7 +2124,7 @@ export default {
             "desc": "Hanseatic League • Steelyard • Carta Mercatoria • Baltic trade",
             "connective": "Linked London, Boston, and King’s Lynn directly to North Sea and Baltic timber, fur, and cloth markets.",
             "question": "What privileges helped Hanseatic merchants thrive at the London Steelyard?",
-            "prose_hash": "2764725612"
+            "prose_hash": "edc1eaf4ec"
           },
           {
             "step": 5,
@@ -2169,7 +2137,7 @@ export default {
             "desc": "England as a part of Christendom • monasteries • Cosmati • artisans",
             "connective": "Wove medieval England into a shared continental web of Latin scholarship, gothic architecture, and trade.",
             "question": "How did England as a part of Christendom attract skilled artisans and monks?",
-            "prose_hash": "ec912fcab7"
+            "prose_hash": "6f16b84366"
           }
         ]
       },
@@ -2380,7 +2348,7 @@ export default {
           {
             "stage": 2,
             "question": "What do over 1,500 English village names ending in ‘-by’ and ‘-thorpe’ prove about Viking migration?",
-            "answer": "Farming families clearing fields and boosting Five Boroughs across fifteen Danelaw shires",
+            "answer": "Broad rural settlement by Scandinavian farming families across northern and eastern shires",
             "explanation": "Old Norse ‘-by’ (farm/village) and ‘-thorpe’ (outlying hamlet) map dense peasant settlement across the Danelaw."
           },
           {
@@ -2430,13 +2398,13 @@ export default {
           "question": "Why could medieval Christian merchants not openly charge interest on cash loans to the Crown?",
           "q": "Why could medieval Christian merchants not openly charge interest on cash loans to the Crown?",
           "options": [
-            "Church law banned Christians from charging loan interest, calling it usury",
+            "Catholic Church law condemned lending at interest as the sin of usury",
             "Silver coins were banned by royal statute across England until 1350",
             "Magna Carta forbade all monarchs from borrowing money from merchants",
             "Only Hanseatic sailors were legally permitted to hold gold coin"
           ],
-          "answer": "Church law banned Christians from charging loan interest, calling it usury",
-          "a": "Church law banned Christians from charging loan interest, calling it usury",
+          "answer": "Catholic Church law condemned lending at interest as the sin of usury",
+          "a": "Catholic Church law condemned lending at interest as the sin of usury",
           "explanation": "Canon law banned Christian usury, prompting William I to invite Jewish financiers from Rouen."
         },
         {
@@ -3235,8 +3203,7 @@ export default {
           "publish_at": "2027-02-11T18:00:00Z",
           "channel": "The History Revision Hub"
         }
-      ],
-      "narrative_audio_pending": true
+      ]
     },
     {
       "id": "lesson_3",
@@ -3279,11 +3246,11 @@ export default {
           "theme_heading": "Blood Libels, Tallages & the 1290 Edict of Expulsion",
           "act_title": "Stage 1: Blood Libels, Tallages & the 1290 Edict of Expulsion — Why did King Edward I expel England’s Jewish community in 1290?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across the twelfth and thirteenth centuries, the <strong>experience of migrants</strong> grew harsh for England’s Jews. False blood-libel tales spread from Norwich in 1144 to Lincoln in 1255. Stirred by debt and crusade talk, mobs trapped and killed 150 Jews at York’s Clifford’s Tower in March 1190, while laws forced yellow badges.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Meanwhile, <strong>relations with the authorities</strong> collapsed. Heavy tallage taxes emptied Jewish savings, and Edward I’s 1275 Statute of Jewry banned moneylenders charging interest on loans. With Lombard bankers lending and knights offering £116,000 in tax, Edward signed July 1290’s <strong>Edict of Expulsion</strong>, driving out 3,000 survivors.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Across the twelfth and thirteenth centuries, the <strong>experience of migrants</strong> grew perilously fragile for England’s Jewish families. False ‘blood libel’ rumours claiming Jews murdered Christian children spread from Norwich in 1144 to Lincoln in 1255. Stirred by crusade preaching and noble debts, mobs trapped and killed around 150 Jews inside York’s tower in March 1190. Soon Church councils forced English Jews to wear yellow badges.",
+            "<span class=\"para-ref\">[1.2]</span> Simultaneously, <strong>relations with the authorities</strong> turned from paid protection into ruin. Crushing tallage taxes under Henry III emptied Jewish savings, and <strong>King Edward I</strong>’s 1275 Statute of Jewry outlawed interest loans. Now borrowing from Lombard bankers, Edward wanted a £116,000 tax grant from anti-Jewish knights in Parliament. In July 1290 he signed the <strong>Edict of Expulsion</strong>, banishing around 3,000 survivors."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across the twelfth and thirteenth centuries, the <strong>experience of migrants</strong> grew harsh for England’s Jews. False blood-libel tales spread from Norwich in 1144 to Lincoln in 1255. Stirred by debt and crusade talk, mobs trapped and killed 150 Jews at York’s Clifford’s Tower in March 1190, while laws forced yellow badges.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Meanwhile, <strong>relations with the authorities</strong> collapsed. Heavy tallage taxes emptied Jewish savings, and Edward I’s 1275 Statute of Jewry banned moneylenders charging interest on loans. With Lombard bankers lending and knights offering £116,000 in tax, Edward signed July 1290’s <strong>Edict of Expulsion</strong>, driving out 3,000 survivors.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across the twelfth and thirteenth centuries, the <strong>experience of migrants</strong> grew harsh for England’s Jews. False blood-libel tales spread from Norwich in 1144 to Lincoln in 1255. Stirred by debt and crusade talk, mobs trapped and killed 150 Jews at York’s Clifford’s Tower in March 1190, while laws forced yellow badges.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Meanwhile, <strong>relations with the authorities</strong> collapsed. Heavy tallage taxes emptied Jewish savings, and Edward I’s 1275 Statute of Jewry banned moneylenders charging interest on loans. With Lombard bankers lending and knights offering £116,000 in tax, Edward signed July 1290’s <strong>Edict of Expulsion</strong>, driving out 3,000 survivors.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across the twelfth and thirteenth centuries, the <strong>experience of migrants</strong> grew perilously fragile for England’s Jewish families. False ‘blood libel’ rumours claiming Jews murdered Christian children spread from Norwich in 1144 to Lincoln in 1255. Stirred by crusade preaching and noble debts, mobs trapped and killed around 150 Jews inside York’s tower in March 1190. Soon Church councils forced English Jews to wear yellow badges.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Simultaneously, <strong>relations with the authorities</strong> turned from paid protection into ruin. Crushing tallage taxes under Henry III emptied Jewish savings, and <strong>King Edward I</strong>’s 1275 Statute of Jewry outlawed interest loans. Now borrowing from Lombard bankers, Edward wanted a £116,000 tax grant from anti-Jewish knights in Parliament. In July 1290 he signed the <strong>Edict of Expulsion</strong>, banishing around 3,000 survivors.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across the twelfth and thirteenth centuries, the <strong>experience of migrants</strong> grew perilously fragile for England’s Jewish families. False ‘blood libel’ rumours claiming Jews murdered Christian children spread from Norwich in 1144 to Lincoln in 1255. Stirred by crusade preaching and noble debts, mobs trapped and killed around 150 Jews inside York’s tower in March 1190. Soon Church councils forced English Jews to wear yellow badges.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Simultaneously, <strong>relations with the authorities</strong> turned from paid protection into ruin. Crushing tallage taxes under Henry III emptied Jewish savings, and <strong>King Edward I</strong>’s 1275 Statute of Jewry outlawed interest loans. Now borrowing from Lombard bankers, Edward wanted a £116,000 tax grant from anti-Jewish knights in Parliament. In July 1290 he signed the <strong>Edict of Expulsion</strong>, banishing around 3,000 survivors.</p>",
           "level_4": "Worsening blood-libel lies, crusade massacres like York in 1190, crippling royal tallages, and the 1275 ban on lending left Jewish families impoverished; once Edward I had Lombard bankers and wanted Parliament’s tax grant, he expelled all Jews in 1290.",
           "isReversed": false,
           "image": "/images/migrants_britain/l03_b1_steep_hill_lincoln_stone.jpg",
@@ -3298,11 +3265,11 @@ export default {
           "theme_heading": "Impact of the Black Death & Urban Guild Hostility",
           "act_title": "Stage 2: Impact of the Black Death & Urban Guild Hostility — What was the impact of the Black Death on migrant workers after 1348?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> From 1348 to 1350, the Black Death killed over one-third of England’s people. Unlike continental towns, England saw no mass scapegoating of foreigners for spreading plague. Instead, the <strong>impact of the Black Death</strong> left sharp worker shortages, so lords and towns welcomed Irish farmhands, Scots, and Dutch artisans.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Yet ties with the <strong>existing population</strong> soured when jealous London textile guilds feared Flemish weavers’ royal protections and rival workshops. During June 1381’s <strong>Peasants’ Revolt</strong>, mobs killed forty to sixty Flemings near St Martin Vintry after testing suspects with ‘bread and cheese’.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Between 1348 and 1350, bubonic plague killed well over one-third of England’s population. Unlike several continental cities, England saw no mass scapegoating of foreigners for spreading pestilence. Instead, the economic <strong>impact of the Black Death</strong> created an urgent shortage of workers across workshops, ports, and farms. Landlords and town masters welcomed Irish farmhands, Scottish labourers, Dutch cobblers, and Flemish weavers.",
+            "<span class=\"para-ref\">[2.2]</span> Yet everyday relations with the <strong>existing population</strong> soured whenever native craft guilds feared royal privileges favoured foreigners. London’s weavers’ guild bitterly resented Flemish masters running independent workshops. During the <strong>Peasants’ Revolt</strong> of June 1381, Londoners seized the chaos to murder forty to sixty Flemings near St Martin Vintry. Rebels reportedly tested suspects by making them pronounce ‘bread and cheese’."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> From 1348 to 1350, the Black Death killed over one-third of England’s people. Unlike continental towns, England saw no mass scapegoating of foreigners for spreading plague. Instead, the <strong>impact of the Black Death</strong> left sharp worker shortages, so lords and towns welcomed Irish farmhands, Scots, and Dutch artisans.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Yet ties with the <strong>existing population</strong> soured when jealous London textile guilds feared Flemish weavers’ royal protections and rival workshops. During June 1381’s <strong>Peasants’ Revolt</strong>, mobs killed forty to sixty Flemings near St Martin Vintry after testing suspects with ‘bread and cheese’.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> From 1348 to 1350, the Black Death killed over one-third of England’s people. Unlike continental towns, England saw no mass scapegoating of foreigners for spreading plague. Instead, the <strong>impact of the Black Death</strong> left sharp worker shortages, so lords and towns welcomed Irish farmhands, Scots, and Dutch artisans.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Yet ties with the <strong>existing population</strong> soured when jealous London textile guilds feared Flemish weavers’ royal protections and rival workshops. During June 1381’s <strong>Peasants’ Revolt</strong>, mobs killed forty to sixty Flemings near St Martin Vintry after testing suspects with ‘bread and cheese’.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Between 1348 and 1350, bubonic plague killed well over one-third of England’s population. Unlike several continental cities, England saw no mass scapegoating of foreigners for spreading pestilence. Instead, the economic <strong>impact of the Black Death</strong> created an urgent shortage of workers across workshops, ports, and farms. Landlords and town masters welcomed Irish farmhands, Scottish labourers, Dutch cobblers, and Flemish weavers.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Yet everyday relations with the <strong>existing population</strong> soured whenever native craft guilds feared royal privileges favoured foreigners. London’s weavers’ guild bitterly resented Flemish masters running independent workshops. During the <strong>Peasants’ Revolt</strong> of June 1381, Londoners seized the chaos to murder forty to sixty Flemings near St Martin Vintry. Rebels reportedly tested suspects by making them pronounce ‘bread and cheese’.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Between 1348 and 1350, bubonic plague killed well over one-third of England’s population. Unlike several continental cities, England saw no mass scapegoating of foreigners for spreading pestilence. Instead, the economic <strong>impact of the Black Death</strong> created an urgent shortage of workers across workshops, ports, and farms. Landlords and town masters welcomed Irish farmhands, Scottish labourers, Dutch cobblers, and Flemish weavers.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Yet everyday relations with the <strong>existing population</strong> soured whenever native craft guilds feared royal privileges favoured foreigners. London’s weavers’ guild bitterly resented Flemish masters running independent workshops. During the <strong>Peasants’ Revolt</strong> of June 1381, Londoners seized the chaos to murder forty to sixty Flemings near St Martin Vintry. Rebels reportedly tested suspects by making them pronounce ‘bread and cheese’.</p>",
           "level_4": "By killing over a third of England’s people in 1348–50, the Black Death created severe labour shortages that pulled Flemish, Irish, and German workers into towns and farms, though jealous London weavers murdered dozens of Flemings during the 1381 Peasants’ Revolt.",
           "isReversed": true,
           "image": "/images/migrants_britain/l03_b2_black_death_tournai_burials_1349.jpg",
@@ -3317,11 +3284,11 @@ export default {
           "theme_heading": "Legal Status of ‘Alien’, Denization & the 1440 Subsidy",
           "act_title": "Stage 3: Legal Status of ‘Alien’, Denization & the 1440 Subsidy — How did the legal status of ‘alien’ affect migrants in late medieval England?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Late-medieval law sharpened the <strong>legal status of ‘alien’</strong>, meaning anyone born abroad. Aliens could not inherit freehold land, hold public office, or open retail shops without guild leave. Wealthy merchants or skilled workers could buy <strong>Letters of Denization</strong>, winning lifelong denizen rights to own land.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To fund the Hundred Years’ War in 1440, Parliament passed the <strong>Alien Subsidy</strong> taxing foreign-born householders and servants. Tax rolls list over 16,000 migrants, roughly one per cent of England, including Iberian and African servants. Still, tensions sparked 1456–57 Italian riots and a 1493 attack on the Steelyard.</p>"
+            "<span class=\"para-ref\">[3.1]</span> By the late fourteenth century, English law drew a sharp line around the <strong>legal status of ‘alien’</strong>, meaning anyone born abroad. Aliens could not inherit freehold land, hold office, or open retail shops without guild consent. Wealthy merchants or skilled artisans could pay the Crown for <strong>Letters of Denization</strong>, becoming lifelong ‘denizens’ with property rights. A handful of rich financiers went further by buying Parliamentary naturalisation.",
+            "<span class=\"para-ref\">[3.2]</span> To fund the Hundred Years’ War in 1440, Parliament introduced the <strong>Alien Subsidy</strong>, taxing foreign-born householders and servants. Surviving rolls name over 16,000 migrants, roughly one per cent of England’s population. Alongside Irish, Scottish, French, and Dutch workers appear small numbers of Iberian and North African servants. Resentment still sparked anti-Italian riots in 1456–57 and an attack on the Steelyard in 1493."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Late-medieval law sharpened the <strong>legal status of ‘alien’</strong>, meaning anyone born abroad. Aliens could not inherit freehold land, hold public office, or open retail shops without guild leave. Wealthy merchants or skilled workers could buy <strong>Letters of Denization</strong>, winning lifelong denizen rights to own land.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To fund the Hundred Years’ War in 1440, Parliament passed the <strong>Alien Subsidy</strong> taxing foreign-born householders and servants. Tax rolls list over 16,000 migrants, roughly one per cent of England, including Iberian and African servants. Still, tensions sparked 1456–57 Italian riots and a 1493 attack on the Steelyard.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Late-medieval law sharpened the <strong>legal status of ‘alien’</strong>, meaning anyone born abroad. Aliens could not inherit freehold land, hold public office, or open retail shops without guild leave. Wealthy merchants or skilled workers could buy <strong>Letters of Denization</strong>, winning lifelong denizen rights to own land.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To fund the Hundred Years’ War in 1440, Parliament passed the <strong>Alien Subsidy</strong> taxing foreign-born householders and servants. Tax rolls list over 16,000 migrants, roughly one per cent of England, including Iberian and African servants. Still, tensions sparked 1456–57 Italian riots and a 1493 attack on the Steelyard.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By the late fourteenth century, English law drew a sharp line around the <strong>legal status of ‘alien’</strong>, meaning anyone born abroad. Aliens could not inherit freehold land, hold office, or open retail shops without guild consent. Wealthy merchants or skilled artisans could pay the Crown for <strong>Letters of Denization</strong>, becoming lifelong ‘denizens’ with property rights. A handful of rich financiers went further by buying Parliamentary naturalisation.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To fund the Hundred Years’ War in 1440, Parliament introduced the <strong>Alien Subsidy</strong>, taxing foreign-born householders and servants. Surviving rolls name over 16,000 migrants, roughly one per cent of England’s population. Alongside Irish, Scottish, French, and Dutch workers appear small numbers of Iberian and North African servants. Resentment still sparked anti-Italian riots in 1456–57 and an attack on the Steelyard in 1493.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By the late fourteenth century, English law drew a sharp line around the <strong>legal status of ‘alien’</strong>, meaning anyone born abroad. Aliens could not inherit freehold land, hold office, or open retail shops without guild consent. Wealthy merchants or skilled artisans could pay the Crown for <strong>Letters of Denization</strong>, becoming lifelong ‘denizens’ with property rights. A handful of rich financiers went further by buying Parliamentary naturalisation.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To fund the Hundred Years’ War in 1440, Parliament introduced the <strong>Alien Subsidy</strong>, taxing foreign-born householders and servants. Surviving rolls name over 16,000 migrants, roughly one per cent of England’s population. Alongside Irish, Scottish, French, and Dutch workers appear small numbers of Iberian and North African servants. Resentment still sparked anti-Italian riots in 1456–57 and an attack on the Steelyard in 1493.</p>",
           "level_4": "Foreign-born residents held the legal status of ‘alien’, limiting land inheritance and guild rights and taxing them via the 1440 Alien Subsidy, unless wealthy individuals bought royal Letters of Denization to gain English subjects’ rights.",
           "isReversed": false,
           "image": "/images/migrants_britain/l03_b3_steelyard_passage_ec4.jpg",
@@ -3336,11 +3303,11 @@ export default {
           "theme_heading": "Everyday Integration Recorded in the Alien Rolls",
           "act_title": "Stage 4: Everyday Integration Recorded in the Alien Rolls — What do the 1440 tax rolls reveal about everyday migrant life across England?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Rare London riots can hide how calmly most newcomers lived. Taxmen collecting the 1440 Alien Subsidy found foreign-born residents living across every single English county. Scottish shepherds worked northern hills, Irish harvesters cut Midlands wheat, and French smiths settled across Kent and Hampshire.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In Southwark and Westminster suburbs outside City guild rules, Low Countries families ran beer breweries, leather yards, and hat stalls. Migrant women worked widely as independent brewsters, silkwomen, and household servants. Most newcomers attended local parish churches and married English neighbours within one generation.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Headlines of London riots can hide how peacefully most newcomers lived outside moments of crisis. Tax collectors compiling the 1440 Alien Subsidy found foreign-born residents living across every single English county. Scottish shepherds and spinners worked across northern shires, while Irish harvesters gathered Midlands grain. French farmworkers, smiths, and woodcutters settled quietly across Kent, Sussex, and Hampshire villages.",
+            "<span class=\"para-ref\">[4.2]</span> Across Southwark and Westminster, just outside City of London guild rules, Low Countries families thrived together. They ran hopped-beer breweries, leather-working yards, felt-hat stalls, and spectacle-grinding benches. Migrant women featured prominently as independent brewsters, silkwomen, and household servants. Most newcomers attended English parish churches, joined local fraternities, and married English neighbours within a single generation."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Rare London riots can hide how calmly most newcomers lived. Taxmen collecting the 1440 Alien Subsidy found foreign-born residents living across every single English county. Scottish shepherds worked northern hills, Irish harvesters cut Midlands wheat, and French smiths settled across Kent and Hampshire.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In Southwark and Westminster suburbs outside City guild rules, Low Countries families ran beer breweries, leather yards, and hat stalls. Migrant women worked widely as independent brewsters, silkwomen, and household servants. Most newcomers attended local parish churches and married English neighbours within one generation.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Rare London riots can hide how calmly most newcomers lived. Taxmen collecting the 1440 Alien Subsidy found foreign-born residents living across every single English county. Scottish shepherds worked northern hills, Irish harvesters cut Midlands wheat, and French smiths settled across Kent and Hampshire.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In Southwark and Westminster suburbs outside City guild rules, Low Countries families ran beer breweries, leather yards, and hat stalls. Migrant women worked widely as independent brewsters, silkwomen, and household servants. Most newcomers attended local parish churches and married English neighbours within one generation.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Headlines of London riots can hide how peacefully most newcomers lived outside moments of crisis. Tax collectors compiling the 1440 Alien Subsidy found foreign-born residents living across every single English county. Scottish shepherds and spinners worked across northern shires, while Irish harvesters gathered Midlands grain. French farmworkers, smiths, and woodcutters settled quietly across Kent, Sussex, and Hampshire villages.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Across Southwark and Westminster, just outside City of London guild rules, Low Countries families thrived together. They ran hopped-beer breweries, leather-working yards, felt-hat stalls, and spectacle-grinding benches. Migrant women featured prominently as independent brewsters, silkwomen, and household servants. Most newcomers attended English parish churches, joined local fraternities, and married English neighbours within a single generation.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Headlines of London riots can hide how peacefully most newcomers lived outside moments of crisis. Tax collectors compiling the 1440 Alien Subsidy found foreign-born residents living across every single English county. Scottish shepherds and spinners worked across northern shires, while Irish harvesters gathered Midlands grain. French farmworkers, smiths, and woodcutters settled quietly across Kent, Sussex, and Hampshire villages.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Across Southwark and Westminster, just outside City of London guild rules, Low Countries families thrived together. They ran hopped-beer breweries, leather-working yards, felt-hat stalls, and spectacle-grinding benches. Migrant women featured prominently as independent brewsters, silkwomen, and household servants. Most newcomers attended English parish churches, joined local fraternities, and married English neighbours within a single generation.</p>",
           "level_4": "Beyond London riots, the 1440 Alien Subsidy rolls show thousands of ordinary male and female migrants—such as Dutch beer-brewers, Flemish cordwainers, French farmhands, and Scottish spinners—working peacefully across every English county.",
           "isReversed": true,
           "concept_widget": {
@@ -3371,7 +3338,7 @@ export default {
             ],
             "title": "Migrant Status Under Late Medieval English Law",
             "placement": "stage",
-            "prose_hash": "2c836f52a1c3"
+            "prose_hash": "81059fc07156"
           }
         },
         {
@@ -3382,11 +3349,11 @@ export default {
           "theme_heading": "Impact on Culture, Language, Trade & Stone",
           "act_title": "Stage 5: Impact on Culture, Language, Trade & Stone — How did medieval migrants reshape England’s language, trade, and buildings?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across seven medieval centuries, the <strong>impact of migrants</strong> reshaped Britain’s language, culture, and wealth. In the <strong>Danelaw</strong>, Viking settlers gave English everyday core words like ‘sky’, ‘egg’, ‘window’, ‘husband’, ‘law’, ‘knife’, and ‘they’. Normans added ten thousand French words like ‘parliament’ and ‘justice’, forming rich Middle English.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Just as deep was migrant impact on <strong>trade</strong> and the <strong>built environment</strong>. Flemish clothworkers, Lombard bankers, and Hanseatic cogs turned England into Europe’s top cloth seller. Romanesque Norman keeps like the White Tower, Durham Cathedral, and Flemish fired red brick halls rebuilt English towns permanently.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Stepping back across seven centuries reveals the immense <strong>impact of migrants</strong> on medieval England. In the <strong>Danelaw</strong>, Scandinavian settlers gave English core words like ‘sky’, ‘egg’, ‘window’, ‘law’, and ‘they’, plus twelve-man inquest juries. After 1066, Norman <strong>culture</strong> added ten thousand French words of law and government, including ‘parliament’, ‘justice’, and ‘castle’. Together those layers forged the rich Middle English of Geoffrey Chaucer.",
+            "<span class=\"para-ref\">[5.2]</span> Equally lasting was transformation across <strong>trade</strong> and the <strong>built environment</strong>. Flemish weavers, Lombard bankers, and Hanseatic ships made England Europe’s leading cloth exporter and anchored London banking. Meanwhile, Norman keeps like the White Tower and Romanesque cathedrals at Durham and Lincoln reshaped English towns. Cistercian abbeys, Lincoln’s stone Jew’s House, and Flemish red-brick guildhalls permanently remade the landscape."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across seven medieval centuries, the <strong>impact of migrants</strong> reshaped Britain’s language, culture, and wealth. In the <strong>Danelaw</strong>, Viking settlers gave English everyday core words like ‘sky’, ‘egg’, ‘window’, ‘husband’, ‘law’, ‘knife’, and ‘they’. Normans added ten thousand French words like ‘parliament’ and ‘justice’, forming rich Middle English.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Just as deep was migrant impact on <strong>trade</strong> and the <strong>built environment</strong>. Flemish clothworkers, Lombard bankers, and Hanseatic cogs turned England into Europe’s top cloth seller. Romanesque Norman keeps like the White Tower, Durham Cathedral, and Flemish fired red brick halls rebuilt English towns permanently.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across seven medieval centuries, the <strong>impact of migrants</strong> reshaped Britain’s language, culture, and wealth. In the <strong>Danelaw</strong>, Viking settlers gave English everyday core words like ‘sky’, ‘egg’, ‘window’, ‘husband’, ‘law’, ‘knife’, and ‘they’. Normans added ten thousand French words like ‘parliament’ and ‘justice’, forming rich Middle English.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Just as deep was migrant impact on <strong>trade</strong> and the <strong>built environment</strong>. Flemish clothworkers, Lombard bankers, and Hanseatic cogs turned England into Europe’s top cloth seller. Romanesque Norman keeps like the White Tower, Durham Cathedral, and Flemish fired red brick halls rebuilt English towns permanently.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Stepping back across seven centuries reveals the immense <strong>impact of migrants</strong> on medieval England. In the <strong>Danelaw</strong>, Scandinavian settlers gave English core words like ‘sky’, ‘egg’, ‘window’, ‘law’, and ‘they’, plus twelve-man inquest juries. After 1066, Norman <strong>culture</strong> added ten thousand French words of law and government, including ‘parliament’, ‘justice’, and ‘castle’. Together those layers forged the rich Middle English of Geoffrey Chaucer.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Equally lasting was transformation across <strong>trade</strong> and the <strong>built environment</strong>. Flemish weavers, Lombard bankers, and Hanseatic ships made England Europe’s leading cloth exporter and anchored London banking. Meanwhile, Norman keeps like the White Tower and Romanesque cathedrals at Durham and Lincoln reshaped English towns. Cistercian abbeys, Lincoln’s stone Jew’s House, and Flemish red-brick guildhalls permanently remade the landscape.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Stepping back across seven centuries reveals the immense <strong>impact of migrants</strong> on medieval England. In the <strong>Danelaw</strong>, Scandinavian settlers gave English core words like ‘sky’, ‘egg’, ‘window’, ‘law’, and ‘they’, plus twelve-man inquest juries. After 1066, Norman <strong>culture</strong> added ten thousand French words of law and government, including ‘parliament’, ‘justice’, and ‘castle’. Together those layers forged the rich Middle English of Geoffrey Chaucer.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Equally lasting was transformation across <strong>trade</strong> and the <strong>built environment</strong>. Flemish weavers, Lombard bankers, and Hanseatic ships made England Europe’s leading cloth exporter and anchored London banking. Meanwhile, Norman keeps like the White Tower and Romanesque cathedrals at Durham and Lincoln reshaped English towns. Cistercian abbeys, Lincoln’s stone Jew’s House, and Flemish red-brick guildhalls permanently remade the landscape.</p>",
           "level_4": "Between c800 and c1500, migrants transformed England’s language with Old Norse and French words, established jury and common-law traditions, shifted trade to finished cloth and Lombard banking, and reshaped the built environment with castles, cathedrals, and brick.",
           "isReversed": false,
           "concept_widget": {
@@ -3412,7 +3379,7 @@ export default {
                 "title": "Castles, Cathedrals, Stone Houses and Brick"
               }
             ],
-            "prose_hash": "dd503eade3be"
+            "prose_hash": "e85635ab8e10"
           }
         }
       ],
@@ -3431,7 +3398,7 @@ export default {
           "trigger": "1275 Statute of Jewry & 1290 Edict of Expulsion, banishing England’s entire Jewish population.",
           "desc": "experience of migrants • relations with the authorities • 1190 York • 1290 Expulsion",
           "connective": "Ended open Jewish life in England for over 365 years once Italian bankers met Crown borrowing needs.",
-          "prose_hash": "5cf6cd2031"
+          "prose_hash": "4eb7462013"
         },
         {
           "stage": 2,
@@ -3447,7 +3414,7 @@ export default {
           "trigger": "1348–50 Plague Mortality, creating rural labour shortages alongside fierce urban guild jealousy.",
           "desc": "impact of the Black Death • existing population • 1381 Peasants’ Revolt • guilds",
           "connective": "Opened jobs for foreign workers in underpopulated towns yet sparked deadly guild violence in London in 1381.",
-          "prose_hash": "064c612fc7"
+          "prose_hash": "4a425c41ac"
         },
         {
           "stage": 3,
@@ -3463,7 +3430,7 @@ export default {
           "trigger": "1440 Alien Subsidy Tax Rolls, recording over 64,000 foreign-born residents across England.",
           "desc": "legal status of ‘alien’ • denization • 1440 Alien Subsidy • Steelyard attacks",
           "connective": "Defined clear legal boundaries between foreign-born ‘aliens’ and natural-born subjects while recording everyday working lives.",
-          "prose_hash": "86af482054"
+          "prose_hash": "85676ed8df"
         },
         {
           "stage": 4,
@@ -3479,7 +3446,7 @@ export default {
           "trigger": "Parish Guilds & Mixed Marriages, embedding thousands of working migrants peacefully across shires.",
           "desc": "ordinary craftworkers • women migrants • rural counties • integration",
           "connective": "Proves most medieval migrants lived quietly alongside English neighbours rather than only in besieged London compounds.",
-          "prose_hash": "2c836f52a1"
+          "prose_hash": "81059fc071"
         },
         {
           "stage": 5,
@@ -3495,7 +3462,7 @@ export default {
           "trigger": "Seven Centuries of Settlement, embedding migrant words, laws, markets, and stone monuments.",
           "desc": "impact of migrants • culture • trade • built environment",
           "connective": "Left medieval England speaking a hybrid language, trading finished cloth across Europe, and skyline-crowned with castles and cathedrals.",
-          "prose_hash": "b71b57d48b"
+          "prose_hash": "eb3119c950"
         }
       ],
       "causal_domino_spine": {
@@ -3513,7 +3480,7 @@ export default {
             "desc": "experience of migrants • relations with the authorities • 1190 York • 1290 Expulsion",
             "connective": "Ended open Jewish life in England for over 365 years once Italian bankers met Crown borrowing needs.",
             "question": "Why did King Edward I expel England’s Jewish community in 1290?",
-            "prose_hash": "5cf6cd2031"
+            "prose_hash": "4eb7462013"
           },
           {
             "step": 2,
@@ -3526,7 +3493,7 @@ export default {
             "desc": "impact of the Black Death • existing population • 1381 Peasants’ Revolt • guilds",
             "connective": "Opened jobs for foreign workers in underpopulated towns yet sparked deadly guild violence in London in 1381.",
             "question": "What was the impact of the Black Death on migrant workers after 1348?",
-            "prose_hash": "064c612fc7"
+            "prose_hash": "4a425c41ac"
           },
           {
             "step": 3,
@@ -3539,7 +3506,7 @@ export default {
             "desc": "legal status of ‘alien’ • denization • 1440 Alien Subsidy • Steelyard attacks",
             "connective": "Defined clear legal boundaries between foreign-born ‘aliens’ and natural-born subjects while recording everyday working lives.",
             "question": "How did the legal status of ‘alien’ affect migrants in late medieval England?",
-            "prose_hash": "86af482054"
+            "prose_hash": "85676ed8df"
           },
           {
             "step": 4,
@@ -3552,7 +3519,7 @@ export default {
             "desc": "ordinary craftworkers • women migrants • rural counties • integration",
             "connective": "Proves most medieval migrants lived quietly alongside English neighbours rather than only in besieged London compounds.",
             "question": "What do the 1440 tax rolls reveal about everyday migrant life across England?",
-            "prose_hash": "2c836f52a1"
+            "prose_hash": "81059fc071"
           },
           {
             "step": 5,
@@ -3565,7 +3532,7 @@ export default {
             "desc": "impact of migrants • culture • trade • built environment",
             "connective": "Left medieval England speaking a hybrid language, trading finished cloth across Europe, and skyline-crowned with castles and cathedrals.",
             "question": "How did medieval migrants reshape England’s language, trade, and buildings?",
-            "prose_hash": "b71b57d48b"
+            "prose_hash": "eb3119c950"
           }
         ]
       },
@@ -3794,7 +3761,7 @@ export default {
           {
             "stage": 1,
             "question": "Why could medieval Christian merchants not openly charge interest on cash loans to the Crown?",
-            "answer": "Church law banned Christians from charging loan interest, calling it usury",
+            "answer": "Catholic Church law condemned lending at interest as the sin of usury",
             "explanation": "Canon law banned Christian usury, prompting William I to invite Jewish financiers from Rouen."
           },
           {
@@ -4616,8 +4583,7 @@ export default {
             "def": "Royal decree signed by King Edward I on 18 July 1290 banishing England’s entire Jewish p."
           }
         ]
-      },
-      "narrative_audio_pending": true
+      }
     },
     {
       "id": "lesson_4",
@@ -4660,11 +4626,11 @@ export default {
           "theme_heading": "Capture of Eoforwic & Strategic River Crossroads",
           "act_title": "Stage 1: Capture of Eoforwic & Strategic River Crossroads — Why did Ivar the Boneless and Halfdan capture Eoforwic in November 866?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before 866, Anglian York (called <strong>Eoforwic</strong>) was northern England’s chief cathedral city and river port. Studying the <strong>City of York under the Vikings</strong> shows why raiders picked this Roman hub. Where the Rivers <strong>Ouse and Foss</strong> met, flat longships sailed straight from the North Sea via the Humber.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Timing also aided the Norse attack. Northumbria stood split in a civil war between rival English kings Osberht and Aella. Striking on 1 November 866 while people filled churches, <strong>Ivar the Boneless</strong> and <strong>Halfdan</strong> seized York fast, crushed both kings, and renamed it <strong>Jorvik</strong>.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Before 866, Anglian York—known as <strong>Eoforwic</strong>—stood as northern England’s chief cathedral city and river port. Studying the City of York under the Vikings explains why Scandinavian commanders chose this Roman site as their capital. Where the Rivers <strong>Ouse and Foss</strong> met, shallow-draught longships could sail down the Humber straight into the North Sea. Roman roads also linked York to fertile Yorkshire farmland.",
+            "<span class=\"para-ref\">[1.2]</span> Political timing favoured the Scandinavian invaders. Northumbria was split by a bitter civil war between rival English kings Osberht and Aella. Striking on All Saints’ Day, 1 November 866, while townsfolk filled the churches, <strong>Ivar the Boneless</strong> and <strong>Halfdan</strong> seized Eoforwic easily. The following March they defeated both English kings and renamed their stronghold <strong>Jorvik</strong>."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before 866, Anglian York (called <strong>Eoforwic</strong>) was northern England’s chief cathedral city and river port. Studying the <strong>City of York under the Vikings</strong> shows why raiders picked this Roman hub. Where the Rivers <strong>Ouse and Foss</strong> met, flat longships sailed straight from the North Sea via the Humber.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Timing also aided the Norse attack. Northumbria stood split in a civil war between rival English kings Osberht and Aella. Striking on 1 November 866 while people filled churches, <strong>Ivar the Boneless</strong> and <strong>Halfdan</strong> seized York fast, crushed both kings, and renamed it <strong>Jorvik</strong>.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before 866, Anglian York (called <strong>Eoforwic</strong>) was northern England’s chief cathedral city and river port. Studying the <strong>City of York under the Vikings</strong> shows why raiders picked this Roman hub. Where the Rivers <strong>Ouse and Foss</strong> met, flat longships sailed straight from the North Sea via the Humber.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Timing also aided the Norse attack. Northumbria stood split in a civil war between rival English kings Osberht and Aella. Striking on 1 November 866 while people filled churches, <strong>Ivar the Boneless</strong> and <strong>Halfdan</strong> seized York fast, crushed both kings, and renamed it <strong>Jorvik</strong>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before 866, Anglian York—known as <strong>Eoforwic</strong>—stood as northern England’s chief cathedral city and river port. Studying the City of York under the Vikings explains why Scandinavian commanders chose this Roman site as their capital. Where the Rivers <strong>Ouse and Foss</strong> met, shallow-draught longships could sail down the Humber straight into the North Sea. Roman roads also linked York to fertile Yorkshire farmland.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Political timing favoured the Scandinavian invaders. Northumbria was split by a bitter civil war between rival English kings Osberht and Aella. Striking on All Saints’ Day, 1 November 866, while townsfolk filled the churches, <strong>Ivar the Boneless</strong> and <strong>Halfdan</strong> seized Eoforwic easily. The following March they defeated both English kings and renamed their stronghold <strong>Jorvik</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before 866, Anglian York—known as <strong>Eoforwic</strong>—stood as northern England’s chief cathedral city and river port. Studying the City of York under the Vikings explains why Scandinavian commanders chose this Roman site as their capital. Where the Rivers <strong>Ouse and Foss</strong> met, shallow-draught longships could sail down the Humber straight into the North Sea. Roman roads also linked York to fertile Yorkshire farmland.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Political timing favoured the Scandinavian invaders. Northumbria was split by a bitter civil war between rival English kings Osberht and Aella. Striking on All Saints’ Day, 1 November 866, while townsfolk filled the churches, <strong>Ivar the Boneless</strong> and <strong>Halfdan</strong> seized Eoforwic easily. The following March they defeated both English kings and renamed their stronghold <strong>Jorvik</strong>.</p>",
           "level_4": "Divided by a Northumbrian civil war on All Saints’ Day 866, Anglian Eoforwic offered Viking leaders crumbling Roman stone walls, rich Vale of York farmland, and tidal rivers (Ouse and Foss) sailing straight to the North Sea.",
           "isReversed": false,
           "image": "/images/migrants_britain/l04_b1_york_coppergate_helmet.jpg",
@@ -4679,11 +4645,11 @@ export default {
           "theme_heading": "Population Surge & Coppergate’s Planned Street Grid",
           "act_title": "Stage 2: Population Surge & Coppergate’s Planned Street Grid — How did Viking rulers reshape Jorvik’s streets and Coppergate workshops?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Once Halfdan shared out Yorkshire ploughland in 876, farm surpluses fed booming town life. Jorvik grew to 10,000–15,000 residents, England’s second city after London. Vikings topped Roman walls with earth banks, bridged the Ouse, and built streets ending in ‘-gate’ (from Old Norse <em>gata</em>, meaning street).</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Between 1976 and 1981, digs in wet peat at <strong>Coppergate</strong> (named for wooden-cup turners) uncovered four tenth-century timber plots. Families lived beside busy street workshops. Smiths forged iron knives, cobblers stitched leather shoes, and carvers shaped combs from red-deer antler.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Once Halfdan shared out surrounding Yorkshire ploughland in 876, farm surpluses fed rapid urban growth. Jorvik swelled to between 10,000 and 15,000 residents, becoming England’s largest city after London. Viking rulers heaped earth banks over Roman walls and bridged the Ouse. They also laid out a planned grid of streets ending in Old Norse ‘-gate’, meaning street.",
+            "<span class=\"para-ref\">[2.2]</span> Between 1976 and 1981, archaeologists digging wet peat at <strong>Coppergate</strong>—‘street of the wooden-cup turners’—uncovered four fenced tenth-century plots. Inside timber-and-thatch houses, families cooked over central hearths while running busy front-room workshops. Iron-smiths forged knives and coin dies, while cobblers stitched thousands of leather shoes. Nearby, bone-carvers cut fine double-sided combs from red-deer antler."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Once Halfdan shared out Yorkshire ploughland in 876, farm surpluses fed booming town life. Jorvik grew to 10,000–15,000 residents, England’s second city after London. Vikings topped Roman walls with earth banks, bridged the Ouse, and built streets ending in ‘-gate’ (from Old Norse <em>gata</em>, meaning street).</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Between 1976 and 1981, digs in wet peat at <strong>Coppergate</strong> (named for wooden-cup turners) uncovered four tenth-century timber plots. Families lived beside busy street workshops. Smiths forged iron knives, cobblers stitched leather shoes, and carvers shaped combs from red-deer antler.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Once Halfdan shared out Yorkshire ploughland in 876, farm surpluses fed booming town life. Jorvik grew to 10,000–15,000 residents, England’s second city after London. Vikings topped Roman walls with earth banks, bridged the Ouse, and built streets ending in ‘-gate’ (from Old Norse <em>gata</em>, meaning street).</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Between 1976 and 1981, digs in wet peat at <strong>Coppergate</strong> (named for wooden-cup turners) uncovered four tenth-century timber plots. Families lived beside busy street workshops. Smiths forged iron knives, cobblers stitched leather shoes, and carvers shaped combs from red-deer antler.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Once Halfdan shared out surrounding Yorkshire ploughland in 876, farm surpluses fed rapid urban growth. Jorvik swelled to between 10,000 and 15,000 residents, becoming England’s largest city after London. Viking rulers heaped earth banks over Roman walls and bridged the Ouse. They also laid out a planned grid of streets ending in Old Norse ‘-gate’, meaning street.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Between 1976 and 1981, archaeologists digging wet peat at <strong>Coppergate</strong>—‘street of the wooden-cup turners’—uncovered four fenced tenth-century plots. Inside timber-and-thatch houses, families cooked over central hearths while running busy front-room workshops. Iron-smiths forged knives and coin dies, while cobblers stitched thousands of leather shoes. Nearby, bone-carvers cut fine double-sided combs from red-deer antler.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Once Halfdan shared out surrounding Yorkshire ploughland in 876, farm surpluses fed rapid urban growth. Jorvik swelled to between 10,000 and 15,000 residents, becoming England’s largest city after London. Viking rulers heaped earth banks over Roman walls and bridged the Ouse. They also laid out a planned grid of streets ending in Old Norse ‘-gate’, meaning street.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Between 1976 and 1981, archaeologists digging wet peat at <strong>Coppergate</strong>—‘street of the wooden-cup turners’—uncovered four fenced tenth-century plots. Inside timber-and-thatch houses, families cooked over central hearths while running busy front-room workshops. Iron-smiths forged knives and coin dies, while cobblers stitched thousands of leather shoes. Nearby, bone-carvers cut fine double-sided combs from red-deer antler.</p>",
           "level_4": "Population surged to 10,000–15,000 as Viking rulers repaired ramparts and laid out regular fenced timber tenement plots along ‘-gate’ streets like Coppergate, where turners, blacksmiths, comb-makers, and cobblers lived and worked.",
           "isReversed": true,
           "image": "/images/migrants_britain/l04_b2_gokstad_longship_hull.jpg",
@@ -4698,11 +4664,11 @@ export default {
           "theme_heading": "Global Trade Links from Dublin to Samarkand",
           "act_title": "Stage 3: Global Trade Links from Dublin to Samarkand — What Coppergate finds prove Jorvik traded from Norway to Samarkand?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Jorvik’s crafts plugged Yorkshire directly into long-distance global trade. Down the Ouse sailed wool, hides, and black Whitby jet pins. Ships returned carrying whetstones from <strong>Norway</strong>, Shetland soapstone bowls, German Rhineland Pingsdorf wine jars and lava grindstones, plus bright Baltic <strong>amber</strong> for beads.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Norse traders also sailed Russian rivers toward Baghdad and Byzantium. Wet Coppergate peat preserved a woman’s head-dress stitched from imported Byzantine or Asian silk. Next to it lay a warm-water Red Sea <strong>cowrie shell</strong> and an Arabic coin copying silver dirhams struck in distant Samarkand.</p>"
+            "<span class=\"para-ref\">[3.1]</span> Jorvik’s workshops did not merely serve local villages; they plugged Yorkshire into an international trade network. Down the Ouse sailed wool, hides, grain, and black <strong>Whitby jet</strong> jewellery. Returning merchant ships unloaded grey schist whetstones from Norway and soapstone bowls from Shetland. From the German Rhineland came red-painted Pingsdorf wine jars and lava grindstones alongside raw <strong>Baltic amber</strong>.",
+            "<span class=\"para-ref\">[3.2]</span> Scandinavian trader-warriors also sailed Russian rivers toward Constantinople and Baghdad, bringing eastern luxuries to Coppergate. Archaeologists uncovered a tenth-century woman’s silk cap stitched from imported <strong>Byzantine or Asian silk</strong>. Beside it lay a warm-water <strong>cowrie shell</strong> from the Red Sea, worn as a fertility charm. Diggers even found an Arabic-inscribed silver coin copying a dirham minted in distant <strong>Samarkand</strong>."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Jorvik’s crafts plugged Yorkshire directly into long-distance global trade. Down the Ouse sailed wool, hides, and black Whitby jet pins. Ships returned carrying whetstones from <strong>Norway</strong>, Shetland soapstone bowls, German Rhineland Pingsdorf wine jars and lava grindstones, plus bright Baltic <strong>amber</strong> for beads.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Norse traders also sailed Russian rivers toward Baghdad and Byzantium. Wet Coppergate peat preserved a woman’s head-dress stitched from imported Byzantine or Asian silk. Next to it lay a warm-water Red Sea <strong>cowrie shell</strong> and an Arabic coin copying silver dirhams struck in distant Samarkand.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Jorvik’s crafts plugged Yorkshire directly into long-distance global trade. Down the Ouse sailed wool, hides, and black Whitby jet pins. Ships returned carrying whetstones from <strong>Norway</strong>, Shetland soapstone bowls, German Rhineland Pingsdorf wine jars and lava grindstones, plus bright Baltic <strong>amber</strong> for beads.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Norse traders also sailed Russian rivers toward Baghdad and Byzantium. Wet Coppergate peat preserved a woman’s head-dress stitched from imported Byzantine or Asian silk. Next to it lay a warm-water Red Sea <strong>cowrie shell</strong> and an Arabic coin copying silver dirhams struck in distant Samarkand.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Jorvik’s workshops did not merely serve local villages; they plugged Yorkshire into an international trade network. Down the Ouse sailed wool, hides, grain, and black <strong>Whitby jet</strong> jewellery. Returning merchant ships unloaded grey schist whetstones from Norway and soapstone bowls from Shetland. From the German Rhineland came red-painted Pingsdorf wine jars and lava grindstones alongside raw <strong>Baltic amber</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Scandinavian trader-warriors also sailed Russian rivers toward Constantinople and Baghdad, bringing eastern luxuries to Coppergate. Archaeologists uncovered a tenth-century woman’s silk cap stitched from imported <strong>Byzantine or Asian silk</strong>. Beside it lay a warm-water <strong>cowrie shell</strong> from the Red Sea, worn as a fertility charm. Diggers even found an Arabic-inscribed silver coin copying a dirham minted in distant <strong>Samarkand</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Jorvik’s workshops did not merely serve local villages; they plugged Yorkshire into an international trade network. Down the Ouse sailed wool, hides, grain, and black <strong>Whitby jet</strong> jewellery. Returning merchant ships unloaded grey schist whetstones from Norway and soapstone bowls from Shetland. From the German Rhineland came red-painted Pingsdorf wine jars and lava grindstones alongside raw <strong>Baltic amber</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Scandinavian trader-warriors also sailed Russian rivers toward Constantinople and Baghdad, bringing eastern luxuries to Coppergate. Archaeologists uncovered a tenth-century woman’s silk cap stitched from imported <strong>Byzantine or Asian silk</strong>. Beside it lay a warm-water <strong>cowrie shell</strong> from the Red Sea, worn as a fertility charm. Diggers even found an Arabic-inscribed silver coin copying a dirham minted in distant <strong>Samarkand</strong>.</p>",
           "level_4": "Excavations at Coppergate uncovered Norwegian honestones, Rhineland wine jars, Baltic amber, a silk cap made from Asian silk, a Red Sea cowrie shell, and an Islamic silver coin minted in Samarkand.",
           "isReversed": false,
           "concept_widget": {
@@ -4728,7 +4694,7 @@ export default {
             "eyebrow": "Coppergate Finds",
             "title": "Excavated Trade Links from York to Samarkand",
             "placement": "stage",
-            "prose_hash": "f136d95b76a0"
+            "prose_hash": "5d75a04c4f18"
           }
         },
         {
@@ -4739,11 +4705,11 @@ export default {
           "theme_heading": "Christian Conversion, Coinage & Hybrid Culture",
           "act_title": "Stage 4: Christian Conversion, Coinage & Hybrid Culture — How did religion and coinage blend Norse and English culture in Jorvik?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Far from wiping out Christian worship, Jorvik’s rulers teamed up shrewdly with the Archbishop of York. Around 883 Viking King Guthfrith converted to Christianity, allied with the Archbishop, and was buried inside York Minster in 895. Soon Scandinavian wards built new churches like St Olaf of Norway.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Faith and craft mixed Norse and English style. Jorvik’s mint struck silver St Peter’s pennies pairing Latin prayers with a Viking sword and <strong>Thor’s hammer</strong>. Carvers sculpted ‘hogback’ tombstones shaped like Norse longhouses in Yorkshire churchyards, alongside stone crosses blending Christ with Norse beasts.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Instead of destroying Christianity, Jorvik’s kings allied shrewdly with the <strong>Archbishop of York</strong> to keep English townsfolk peaceful. Around 883 Scandinavian <strong>King Guthfrith</strong> converted to Christianity and was buried inside York Minster in 895. New parish churches such as St Olaf’s, named after a Norwegian saint-king, soon multiplied across Jorvik’s crowded merchant wards.",
+            "<span class=\"para-ref\">[4.2]</span> Everyday faith and art blended Scandinavian and Christian traditions seamlessly. Jorvik’s <strong>Coppergate mint</strong> struck silver pennies bearing Latin prayers to St Peter alongside <strong>Thor’s hammer</strong> and a Viking raven. In Yorkshire churchyards, stone-carvers sculpted ‘hogback’ tombstones shaped like Norse longhouses. Standing stone crosses combined Christian crucifixion scenes with gripping Scandinavian beasts and Norse legends. Christian baptism helped newcomers marry into local families."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Far from wiping out Christian worship, Jorvik’s rulers teamed up shrewdly with the Archbishop of York. Around 883 Viking King Guthfrith converted to Christianity, allied with the Archbishop, and was buried inside York Minster in 895. Soon Scandinavian wards built new churches like St Olaf of Norway.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Faith and craft mixed Norse and English style. Jorvik’s mint struck silver St Peter’s pennies pairing Latin prayers with a Viking sword and <strong>Thor’s hammer</strong>. Carvers sculpted ‘hogback’ tombstones shaped like Norse longhouses in Yorkshire churchyards, alongside stone crosses blending Christ with Norse beasts.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Far from wiping out Christian worship, Jorvik’s rulers teamed up shrewdly with the Archbishop of York. Around 883 Viking King Guthfrith converted to Christianity, allied with the Archbishop, and was buried inside York Minster in 895. Soon Scandinavian wards built new churches like St Olaf of Norway.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Faith and craft mixed Norse and English style. Jorvik’s mint struck silver St Peter’s pennies pairing Latin prayers with a Viking sword and <strong>Thor’s hammer</strong>. Carvers sculpted ‘hogback’ tombstones shaped like Norse longhouses in Yorkshire churchyards, alongside stone crosses blending Christ with Norse beasts.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Instead of destroying Christianity, Jorvik’s kings allied shrewdly with the <strong>Archbishop of York</strong> to keep English townsfolk peaceful. Around 883 Scandinavian <strong>King Guthfrith</strong> converted to Christianity and was buried inside York Minster in 895. New parish churches such as St Olaf’s, named after a Norwegian saint-king, soon multiplied across Jorvik’s crowded merchant wards.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Everyday faith and art blended Scandinavian and Christian traditions seamlessly. Jorvik’s <strong>Coppergate mint</strong> struck silver pennies bearing Latin prayers to St Peter alongside <strong>Thor’s hammer</strong> and a Viking raven. In Yorkshire churchyards, stone-carvers sculpted ‘hogback’ tombstones shaped like Norse longhouses. Standing stone crosses combined Christian crucifixion scenes with gripping Scandinavian beasts and Norse legends. Christian baptism helped newcomers marry into local families.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Instead of destroying Christianity, Jorvik’s kings allied shrewdly with the <strong>Archbishop of York</strong> to keep English townsfolk peaceful. Around 883 Scandinavian <strong>King Guthfrith</strong> converted to Christianity and was buried inside York Minster in 895. New parish churches such as St Olaf’s, named after a Norwegian saint-king, soon multiplied across Jorvik’s crowded merchant wards.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Everyday faith and art blended Scandinavian and Christian traditions seamlessly. Jorvik’s <strong>Coppergate mint</strong> struck silver pennies bearing Latin prayers to St Peter alongside <strong>Thor’s hammer</strong> and a Viking raven. In Yorkshire churchyards, stone-carvers sculpted ‘hogback’ tombstones shaped like Norse longhouses. Standing stone crosses combined Christian crucifixion scenes with gripping Scandinavian beasts and Norse legends. Christian baptism helped newcomers marry into local families.</p>",
           "level_4": "Rather than destroying the Church, Viking kings from Guthfrith onwards cooperated with the Archbishop of York, accepted Christian burial in York Minster, struck silver pennies combining St Peter’s name with Thor’s hammer, and carved Anglo-Scandinavian stone crosses.",
           "isReversed": true,
           "image": "/images/migrants_britain/l04_b4_yorkshire_museum_viking_80.jpg",
@@ -4758,11 +4724,11 @@ export default {
           "theme_heading": "Eric Bloodaxe’s Fall & Jorvik’s Enduring Legacy",
           "act_title": "Stage 5: Eric Bloodaxe’s Fall & Jorvik’s Enduring Legacy — What happened to Jorvik’s Viking identity after Eric Bloodaxe fell in 954?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Rule swung between Wessex kings and Norse warlords from Dublin after 927. Tired of warfare hurting trade, citizens drove out the last independent Viking king of <strong>Jorvik</strong>, <strong>Eric Bloodaxe</strong>, in 954. Joining England under King Eadred kept Scandinavian laws and Anglo-Danish earls like Siward intact.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By AD 1000, chroniclers praised York’s packed Danish merchant fleets. Over 70 per cent of York’s royal coin-makers still held Norse names. Only William the Conqueror’s twin castles and brutal winter Harrying of the North in 1069–70 broke Anglo-Danish rule, yet street names like Coppergate live on.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Political control swung back and forth after King Athelstan took York in 927, as Norse kings from Dublin returned. Tired of warfare hurting trade, Jorvik’s leading citizens drove out the last Viking king, <strong>Eric Bloodaxe</strong>, in 954. Joining King Eadred’s united England, Yorkshire kept its Scandinavian laws and Anglo-Danish earls like Siward.",
+            "<span class=\"para-ref\">[5.2]</span> Around AD 1000, a monk’s chronicle praised York’s thousands of citizens and merchant ships arriving ‘chiefly of the Danish race’. Over seventy per cent of York’s royal coin-makers still carried Scandinavian names. Only William the Conqueror’s twin castles and brutal winter harrying of 1069–70 broke Anglo-Danish power. Yet Micklegate, Goodramgate, and Coppergate still echo Jorvik’s name today."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Rule swung between Wessex kings and Norse warlords from Dublin after 927. Tired of warfare hurting trade, citizens drove out the last independent Viking king of <strong>Jorvik</strong>, <strong>Eric Bloodaxe</strong>, in 954. Joining England under King Eadred kept Scandinavian laws and Anglo-Danish earls like Siward intact.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By AD 1000, chroniclers praised York’s packed Danish merchant fleets. Over 70 per cent of York’s royal coin-makers still held Norse names. Only William the Conqueror’s twin castles and brutal winter Harrying of the North in 1069–70 broke Anglo-Danish rule, yet street names like Coppergate live on.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Rule swung between Wessex kings and Norse warlords from Dublin after 927. Tired of warfare hurting trade, citizens drove out the last independent Viking king of <strong>Jorvik</strong>, <strong>Eric Bloodaxe</strong>, in 954. Joining England under King Eadred kept Scandinavian laws and Anglo-Danish earls like Siward intact.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By AD 1000, chroniclers praised York’s packed Danish merchant fleets. Over 70 per cent of York’s royal coin-makers still held Norse names. Only William the Conqueror’s twin castles and brutal winter Harrying of the North in 1069–70 broke Anglo-Danish rule, yet street names like Coppergate live on.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Political control swung back and forth after King Athelstan took York in 927, as Norse kings from Dublin returned. Tired of warfare hurting trade, Jorvik’s leading citizens drove out the last Viking king, <strong>Eric Bloodaxe</strong>, in 954. Joining King Eadred’s united England, Yorkshire kept its Scandinavian laws and Anglo-Danish earls like Siward.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Around AD 1000, a monk’s chronicle praised York’s thousands of citizens and merchant ships arriving ‘chiefly of the Danish race’. Over seventy per cent of York’s royal coin-makers still carried Scandinavian names. Only William the Conqueror’s twin castles and brutal winter harrying of 1069–70 broke Anglo-Danish power. Yet Micklegate, Goodramgate, and Coppergate still echo Jorvik’s name today.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Political control swung back and forth after King Athelstan took York in 927, as Norse kings from Dublin returned. Tired of warfare hurting trade, Jorvik’s leading citizens drove out the last Viking king, <strong>Eric Bloodaxe</strong>, in 954. Joining King Eadred’s united England, Yorkshire kept its Scandinavian laws and Anglo-Danish earls like Siward.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Around AD 1000, a monk’s chronicle praised York’s thousands of citizens and merchant ships arriving ‘chiefly of the Danish race’. Over seventy per cent of York’s royal coin-makers still carried Scandinavian names. Only William the Conqueror’s twin castles and brutal winter harrying of 1069–70 broke Anglo-Danish power. Yet Micklegate, Goodramgate, and Coppergate still echo Jorvik’s name today.</p>",
           "level_4": "Even after York’s citizens expelled last Viking King Eric Bloodaxe in 954 to join united England, West Saxon kings let Anglo-Danish earls, Scandinavian law, Old Norse speech, and thriving North Sea trade flourish right down to 1066.",
           "isReversed": false,
           "concept_widget": {
@@ -4789,7 +4755,7 @@ export default {
             "title": "How Jorvik's Scandinavian Identity Outlasted Political Rule",
             "placement": "post_stage_5",
             "continuity_anchor": "York kept Scandinavian laws, Anglo-Danish earls, over 70% Norse-named coin-makers around AD 1000, and surviving '-gate' streets like Coppergate and Micklegate.",
-            "prose_hash": "2ce60de21c73"
+            "prose_hash": "8db6a4ff79de"
           }
         }
       ],
@@ -4808,7 +4774,7 @@ export default {
           "trigger": "Northumbrian Civil War, letting the Great Heathen Army seize Eoforwic on 1 November 866.",
           "desc": "City of York under the Vikings • Eoforwic • Ouse and Foss • 866 capture",
           "connective": "Gave Scandinavian leaders a walled Roman fortress linking fertile Yorkshire vales directly to the North Sea.",
-          "prose_hash": "65f5dfc719"
+          "prose_hash": "e5a3a74859"
         },
         {
           "stage": 2,
@@ -4824,7 +4790,7 @@ export default {
           "trigger": "c900 Urban Replanning, laying out narrow fenced tenement plots for specialist artisans.",
           "desc": "Jorvik • Coppergate • 10,000–15,000 people • ‘-gate’ streets",
           "connective": "Expanded Jorvik into England’s second largest city after London, packed with bustling timber workshops.",
-          "prose_hash": "a5d1a3e48c"
+          "prose_hash": "66ca6eb791"
         },
         {
           "stage": 3,
@@ -4840,7 +4806,7 @@ export default {
           "trigger": "North Sea & Russian River Routes, linking Jorvik’s wharves to Europe and Central Asia.",
           "desc": "Baltic amber • Rhineland wine • Samarkand coin • Red Sea cowrie",
           "connective": "Connected northern England to trade networks stretching from Ireland and Norway to Byzantium and the Silk Road.",
-          "prose_hash": "f136d95b76"
+          "prose_hash": "5d75a04c4f"
         },
         {
           "stage": 4,
@@ -4856,7 +4822,7 @@ export default {
           "trigger": "Partnership with York’s Archbishops, blending Norse myth with Christian churches and royal mints.",
           "desc": "King Guthfrith • York Minster • St Peter’s pennies • hybrid crosses",
           "connective": "Prevented religious war and forged a shared Anglo-Scandinavian identity across parishes and markets.",
-          "prose_hash": "e1038eab04"
+          "prose_hash": "45e981806a"
         },
         {
           "stage": 5,
@@ -4872,7 +4838,7 @@ export default {
           "trigger": "954 Expulsion of Eric Bloodaxe, uniting Yorkshire into one English kingdom while preserving local custom.",
           "desc": "Eric Bloodaxe 954 • 30,000 by c1000 • Anglo-Danish earls • ‘-gate’ legacy",
           "connective": "Left York a wealthy Anglo-Scandinavian powerhouse right down to 1066—until Norman castles and the 1069–70 Harrying struck.",
-          "prose_hash": "ebdc73c7b9"
+          "prose_hash": "338ca05fa9"
         }
       ],
       "causal_domino_spine": {
@@ -4890,7 +4856,7 @@ export default {
             "desc": "City of York under the Vikings • Eoforwic • Ouse and Foss • 866 capture",
             "connective": "Gave Scandinavian leaders a walled Roman fortress linking fertile Yorkshire vales directly to the North Sea.",
             "question": "Why did Ivar the Boneless and Halfdan capture Eoforwic in November 866?",
-            "prose_hash": "65f5dfc719"
+            "prose_hash": "e5a3a74859"
           },
           {
             "step": 2,
@@ -4903,7 +4869,7 @@ export default {
             "desc": "Jorvik • Coppergate • 10,000–15,000 people • ‘-gate’ streets",
             "connective": "Expanded Jorvik into England’s second largest city after London, packed with bustling timber workshops.",
             "question": "How did Viking rulers reshape Jorvik’s streets and Coppergate workshops?",
-            "prose_hash": "a5d1a3e48c"
+            "prose_hash": "66ca6eb791"
           },
           {
             "step": 3,
@@ -4916,7 +4882,7 @@ export default {
             "desc": "Baltic amber • Rhineland wine • Samarkand coin • Red Sea cowrie",
             "connective": "Connected northern England to trade networks stretching from Ireland and Norway to Byzantium and the Silk Road.",
             "question": "What Coppergate finds prove Jorvik traded from Norway to Samarkand?",
-            "prose_hash": "f136d95b76"
+            "prose_hash": "5d75a04c4f"
           },
           {
             "step": 4,
@@ -4929,7 +4895,7 @@ export default {
             "desc": "King Guthfrith • York Minster • St Peter’s pennies • hybrid crosses",
             "connective": "Prevented religious war and forged a shared Anglo-Scandinavian identity across parishes and markets.",
             "question": "How did religion and coinage blend Norse and English culture in Jorvik?",
-            "prose_hash": "e1038eab04"
+            "prose_hash": "45e981806a"
           },
           {
             "step": 5,
@@ -4942,7 +4908,7 @@ export default {
             "desc": "Eric Bloodaxe 954 • 30,000 by c1000 • Anglo-Danish earls • ‘-gate’ legacy",
             "connective": "Left York a wealthy Anglo-Scandinavian powerhouse right down to 1066—until Norman castles and the 1069–70 Harrying struck.",
             "question": "What happened to Jorvik’s Viking identity after Eric Bloodaxe fell in 954?",
-            "prose_hash": "ebdc73c7b9"
+            "prose_hash": "338ca05fa9"
           }
         ]
       },
@@ -6188,8 +6154,7 @@ export default {
             "def": "Major street in Viking York (‘street of the wooden-cup makers’) whose waterlogged 1976–8."
           }
         ]
-      },
-      "narrative_audio_pending": true
+      }
     },
     {
       "id": "lesson_5",
@@ -6203,9 +6168,9 @@ export default {
       "prefix": "KT 2.1",
       "thematic_strand": "Reformation, Global Trade & New Horizons",
       "title": "KT 2.1: Protestant England, Global Trading Companies & Migrants from Europe and Africa, c1500–c1700",
-      "enquiry": "Why did religious upheaval and ocean trade draw new migrants to early modern England?",
-      "enquiryQuestion": "Why did religious upheaval and ocean trade draw new migrants to early modern England?",
-      "enquiry_question": "Why did religious upheaval and ocean trade draw new migrants to early modern England?",
+      "enquiry": "Why did religious upheaval and global maritime expansion bring new migrants from Europe, Africa, and Asia to early modern England?",
+      "enquiryQuestion": "Why did religious upheaval and global maritime expansion bring new migrants from Europe, Africa, and Asia to early modern England?",
+      "enquiry_question": "Why did religious upheaval and global maritime expansion bring new migrants from Europe, Africa, and Asia to early modern England?",
       "specification_anchor": "2.1 The context for migration: change and continuity in reasons for migration and patterns of settlement (including migrants from Europe and Africa); changing context of English society: changing social structures; economic growth (cloth industry and global trading companies); privateering and trade; the emergence of England as a predominantly Protestant nation.",
       "card_image": "/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg",
       "card_position": "center center",
@@ -6232,11 +6197,11 @@ export default {
           "theme_heading": "Protestant England & Continental Religious Refugees",
           "act_title": "Stage 1: Protestant England & Continental Religious Refugees — How did Protestant England become a haven for persecuted refugees after 1559?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across 1500–1700, <strong>change and continuity</strong> shaped Britain’s <strong>reasons for migration</strong>. Job-seeking in cloth towns continued from medieval times. Yet Henry VIII’s break with Rome and Elizabeth I’s 1559 Settlement sparked the emergence of England as a predominantly <strong>Protestant nation</strong>, drawing fleeing European Protestants.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> From 1567 Spain’s Duke of Alba crushed Protestant towns in Flanders, driving Dutch and French-speaking Walloon families from the southern Low Countries. Paris’s August 1572 <strong>St Bartholomew’s Day Massacre</strong> and Louis XIV’s 1685 ban pushed skilled French <strong>Huguenots</strong> to seek shelter in England.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Across the sixteenth and seventeenth centuries, <strong>change and continuity</strong> shaped the <strong>reasons for migration</strong> to Britain. Economic ambition in towns and textiles continued from the Middle Ages. Yet Henry VIII’s break with Rome and Elizabeth I’s 1559 Settlement transformed religious alignment. The emergence of England as a predominantly <strong>Protestant nation</strong> made the country Europe’s premier haven for persecuted Protestants.",
+            "<span class=\"para-ref\">[1.2]</span> From 1567 Catholic Spain’s Duke of Alba crushed Protestant towns across the Low Countries. Thousands of Dutch, Flemish, and French-speaking Walloon families sailed to Kent, East Anglia, and London. Sharper panic followed Paris’s <strong>St Bartholomew’s Day Massacre</strong> in August 1572 and Louis XIV’s 1685 ban on Protestantism, driving skilled <strong>Huguenots</strong> ashore."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across 1500–1700, <strong>change and continuity</strong> shaped Britain’s <strong>reasons for migration</strong>. Job-seeking in cloth towns continued from medieval times. Yet Henry VIII’s break with Rome and Elizabeth I’s 1559 Settlement sparked the emergence of England as a predominantly <strong>Protestant nation</strong>, drawing fleeing European Protestants.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> From 1567 Spain’s Duke of Alba crushed Protestant towns in Flanders, driving Dutch and French-speaking Walloon families from the southern Low Countries. Paris’s August 1572 <strong>St Bartholomew’s Day Massacre</strong> and Louis XIV’s 1685 ban pushed skilled French <strong>Huguenots</strong> to seek shelter in England.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across 1500–1700, <strong>change and continuity</strong> shaped Britain’s <strong>reasons for migration</strong>. Job-seeking in cloth towns continued from medieval times. Yet Henry VIII’s break with Rome and Elizabeth I’s 1559 Settlement sparked the emergence of England as a predominantly <strong>Protestant nation</strong>, drawing fleeing European Protestants.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> From 1567 Spain’s Duke of Alba crushed Protestant towns in Flanders, driving Dutch and French-speaking Walloon families from the southern Low Countries. Paris’s August 1572 <strong>St Bartholomew’s Day Massacre</strong> and Louis XIV’s 1685 ban pushed skilled French <strong>Huguenots</strong> to seek shelter in England.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across the sixteenth and seventeenth centuries, <strong>change and continuity</strong> shaped the <strong>reasons for migration</strong> to Britain. Economic ambition in towns and textiles continued from the Middle Ages. Yet Henry VIII’s break with Rome and Elizabeth I’s 1559 Settlement transformed religious alignment. The emergence of England as a predominantly <strong>Protestant nation</strong> made the country Europe’s premier haven for persecuted Protestants.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> From 1567 Catholic Spain’s Duke of Alba crushed Protestant towns across the Low Countries. Thousands of Dutch, Flemish, and French-speaking Walloon families sailed to Kent, East Anglia, and London. Sharper panic followed Paris’s <strong>St Bartholomew’s Day Massacre</strong> in August 1572 and Louis XIV’s 1685 ban on Protestantism, driving skilled <strong>Huguenots</strong> ashore.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across the sixteenth and seventeenth centuries, <strong>change and continuity</strong> shaped the <strong>reasons for migration</strong> to Britain. Economic ambition in towns and textiles continued from the Middle Ages. Yet Henry VIII’s break with Rome and Elizabeth I’s 1559 Settlement transformed religious alignment. The emergence of England as a predominantly <strong>Protestant nation</strong> made the country Europe’s premier haven for persecuted Protestants.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> From 1567 Catholic Spain’s Duke of Alba crushed Protestant towns across the Low Countries. Thousands of Dutch, Flemish, and French-speaking Walloon families sailed to Kent, East Anglia, and London. Sharper panic followed Paris’s <strong>St Bartholomew’s Day Massacre</strong> in August 1572 and Louis XIV’s 1685 ban on Protestantism, driving skilled <strong>Huguenots</strong> ashore.</p>",
           "level_4": "Once Henry VIII broke with Rome and Elizabeth I secured the 1559 Settlement, the emergence of England as a predominantly Protestant nation drew tens of thousands of Flemish, Walloon, and French Huguenot refugees fleeing Catholic persecution.",
           "isReversed": false,
           "image": "/images/migrants_britain/l05_b1_st_bartholomew_massacre_dubois.jpg",
@@ -6251,11 +6216,11 @@ export default {
           "theme_heading": "Changing Social Structures & Free Black Tudors",
           "act_title": "Stage 2: Changing Social Structures & Free Black Tudors — How did Black Tudors like John Blanke live within English society?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Sea trade with Spain, North Africa, and West Africa also brought <strong>migrants from Europe and Africa</strong>. Within England’s <strong>changing social structures</strong>, fading serfdom and wage work let newcomers settle freely. Over 300 African men, women, and children appear in Tudor records as free wage-earners rather than enslaved property.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> At court, salaried royal trumpeter <strong>John Blanke</strong> played for Henry VII and Henry VIII, winning double daily pay. Off Portsmouth in 1547, African master diver Jacques Francis salvaged cannon from the <em>Mary Rose</em> and testified in court. Silk weaver Reasonable Blackman lived freely in 1580s Southwark.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Alongside European refugees, trade with Iberia, North Africa, and West Africa brought new <strong>migrants from Europe and Africa</strong>. Within the <strong>changing context of English society</strong>, fading serfdom and rising town wages produced flexible <strong>changing social structures</strong>. Over 300 African men, women, and children appear in Tudor parish and legal records. Crucially, they lived as free wage-earners rather than enslaved property.",
+            "<span class=\"para-ref\">[2.2]</span> At court, royal trumpeter <strong>John Blanke</strong> played at Henry VIII’s 1511 Westminster Tournament and petitioned successfully to double his daily pay. Off Portsmouth in 1547, West African master diver <strong>Jacques Francis</strong> salvaged Tudor cannon from the sunken <em>Mary Rose</em> and testified in court. In London, silk-weaver <strong>Reasonable Blackman</strong> and baptised seamstress Mary Fillis lived integrated inside local parishes."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Sea trade with Spain, North Africa, and West Africa also brought <strong>migrants from Europe and Africa</strong>. Within England’s <strong>changing social structures</strong>, fading serfdom and wage work let newcomers settle freely. Over 300 African men, women, and children appear in Tudor records as free wage-earners rather than enslaved property.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> At court, salaried royal trumpeter <strong>John Blanke</strong> played for Henry VII and Henry VIII, winning double daily pay. Off Portsmouth in 1547, African master diver Jacques Francis salvaged cannon from the <em>Mary Rose</em> and testified in court. Silk weaver Reasonable Blackman lived freely in 1580s Southwark.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Sea trade with Spain, North Africa, and West Africa also brought <strong>migrants from Europe and Africa</strong>. Within England’s <strong>changing social structures</strong>, fading serfdom and wage work let newcomers settle freely. Over 300 African men, women, and children appear in Tudor records as free wage-earners rather than enslaved property.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> At court, salaried royal trumpeter <strong>John Blanke</strong> played for Henry VII and Henry VIII, winning double daily pay. Off Portsmouth in 1547, African master diver Jacques Francis salvaged cannon from the <em>Mary Rose</em> and testified in court. Silk weaver Reasonable Blackman lived freely in 1580s Southwark.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Alongside European refugees, trade with Iberia, North Africa, and West Africa brought new <strong>migrants from Europe and Africa</strong>. Within the <strong>changing context of English society</strong>, fading serfdom and rising town wages produced flexible <strong>changing social structures</strong>. Over 300 African men, women, and children appear in Tudor parish and legal records. Crucially, they lived as free wage-earners rather than enslaved property.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> At court, royal trumpeter <strong>John Blanke</strong> played at Henry VIII’s 1511 Westminster Tournament and petitioned successfully to double his daily pay. Off Portsmouth in 1547, West African master diver <strong>Jacques Francis</strong> salvaged Tudor cannon from the sunken <em>Mary Rose</em> and testified in court. In London, silk-weaver <strong>Reasonable Blackman</strong> and baptised seamstress Mary Fillis lived integrated inside local parishes.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Alongside European refugees, trade with Iberia, North Africa, and West Africa brought new <strong>migrants from Europe and Africa</strong>. Within the <strong>changing context of English society</strong>, fading serfdom and rising town wages produced flexible <strong>changing social structures</strong>. Over 300 African men, women, and children appear in Tudor parish and legal records. Crucially, they lived as free wage-earners rather than enslaved property.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> At court, royal trumpeter <strong>John Blanke</strong> played at Henry VIII’s 1511 Westminster Tournament and petitioned successfully to double his daily pay. Off Portsmouth in 1547, West African master diver <strong>Jacques Francis</strong> salvaged Tudor cannon from the sunken <em>Mary Rose</em> and testified in court. In London, silk-weaver <strong>Reasonable Blackman</strong> and baptised seamstress Mary Fillis lived integrated inside local parishes.</p>",
           "level_4": "More than 300 documented Africans lived freely in Tudor England before plantation slavery took hold—including royal trumpeter John Blanke, salvage diver Jacques Francis, silk-weaver Reasonable Blackman, and baptised parishioner Mary Fillis.",
           "isReversed": true,
           "concept_widget": {
@@ -6286,7 +6251,7 @@ export default {
             "eyebrow": "Tudor Parish and Court Records",
             "title": "Documented Free Black Tudors in Sixteenth-Century England",
             "placement": "stage",
-            "prose_hash": "e24c2687ad93"
+            "prose_hash": "3c81156e6544"
           }
         },
         {
@@ -6297,11 +6262,11 @@ export default {
           "theme_heading": "Privateering, Global Trading Companies & Asian Sailors",
           "act_title": "Stage 3: Privateering, Global Trading Companies & Asian Sailors — How did privateering and global trading companies bring new migrants?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Fast <strong>economic growth</strong> in the <strong>cloth industry</strong> drove English ships past Antwerp across wide oceans. Queen Elizabeth backed <strong>privateering and trade</strong> against Spain, carrying African guides like Diego aboard Francis Drake’s <em>Golden Hind</em>. Ocean ties widened migration far beyond Europe.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Royal charters launched <strong>global trading companies</strong>, including the 1600 <strong>East India Company</strong> and Stuart <strong>Royal African Company</strong> (re-chartered 1672). Returning East India ships brought South Asian nannies called ayahs and sailors called lascars to London, while Stuart slave ships forced enslaved Africans ashore under harsher racial laws.</p>"
+            "<span class=\"para-ref\">[3.1]</span> Rapid <strong>economic growth</strong> in the <strong>cloth industry</strong> pushed English merchants to seek direct ocean routes beyond Antwerp. Under Elizabeth I, <strong>privateering and trade</strong> against Catholic Spain brought West African and Caribbean voyagers into English ports. Between 1572 and 1577 Diego, a formerly enslaved man from Panama, sailed from Plymouth aboard Francis Drake’s <em>Golden Hind</em> as a free interpreter.",
+            "<span class=\"para-ref\">[3.2]</span> Royal charters soon founded <strong>global trading companies</strong>, including the Levant Company, the <strong>East India Company</strong> (1600), and the Stuart <strong>Royal African Company</strong> (1660/1672). Returning East India vessels brought the earliest Indian child-nurses, called ayahs, and South Asian seamen, called lascars, to London. Meanwhile, Stuart slave-trading voyages brought enslaved African ‘servants’ alongside hardening racial attitudes."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Fast <strong>economic growth</strong> in the <strong>cloth industry</strong> drove English ships past Antwerp across wide oceans. Queen Elizabeth backed <strong>privateering and trade</strong> against Spain, carrying African guides like Diego aboard Francis Drake’s <em>Golden Hind</em>. Ocean ties widened migration far beyond Europe.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Royal charters launched <strong>global trading companies</strong>, including the 1600 <strong>East India Company</strong> and Stuart <strong>Royal African Company</strong> (re-chartered 1672). Returning East India ships brought South Asian nannies called ayahs and sailors called lascars to London, while Stuart slave ships forced enslaved Africans ashore under harsher racial laws.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Fast <strong>economic growth</strong> in the <strong>cloth industry</strong> drove English ships past Antwerp across wide oceans. Queen Elizabeth backed <strong>privateering and trade</strong> against Spain, carrying African guides like Diego aboard Francis Drake’s <em>Golden Hind</em>. Ocean ties widened migration far beyond Europe.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Royal charters launched <strong>global trading companies</strong>, including the 1600 <strong>East India Company</strong> and Stuart <strong>Royal African Company</strong> (re-chartered 1672). Returning East India ships brought South Asian nannies called ayahs and sailors called lascars to London, while Stuart slave ships forced enslaved Africans ashore under harsher racial laws.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Rapid <strong>economic growth</strong> in the <strong>cloth industry</strong> pushed English merchants to seek direct ocean routes beyond Antwerp. Under Elizabeth I, <strong>privateering and trade</strong> against Catholic Spain brought West African and Caribbean voyagers into English ports. Between 1572 and 1577 Diego, a formerly enslaved man from Panama, sailed from Plymouth aboard Francis Drake’s <em>Golden Hind</em> as a free interpreter.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Royal charters soon founded <strong>global trading companies</strong>, including the Levant Company, the <strong>East India Company</strong> (1600), and the Stuart <strong>Royal African Company</strong> (1660/1672). Returning East India vessels brought the earliest Indian child-nurses, called ayahs, and South Asian seamen, called lascars, to London. Meanwhile, Stuart slave-trading voyages brought enslaved African ‘servants’ alongside hardening racial attitudes.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Rapid <strong>economic growth</strong> in the <strong>cloth industry</strong> pushed English merchants to seek direct ocean routes beyond Antwerp. Under Elizabeth I, <strong>privateering and trade</strong> against Catholic Spain brought West African and Caribbean voyagers into English ports. Between 1572 and 1577 Diego, a formerly enslaved man from Panama, sailed from Plymouth aboard Francis Drake’s <em>Golden Hind</em> as a free interpreter.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Royal charters soon founded <strong>global trading companies</strong>, including the Levant Company, the <strong>East India Company</strong> (1600), and the Stuart <strong>Royal African Company</strong> (1660/1672). Returning East India vessels brought the earliest Indian child-nurses, called ayahs, and South Asian seamen, called lascars, to London. Meanwhile, Stuart slave-trading voyages brought enslaved African ‘servants’ alongside hardening racial attitudes.</p>",
           "level_4": "Elizabethan privateering against Spanish ships freed enslaved Africans like Diego who sailed to Plymouth with Francis Drake, while the East India Company (1600) brought Indian ayahs and lascar sailors and the Royal African Company (1672) deepened links to transatlantic slavery.",
           "isReversed": false,
           "image": "/images/migrants_britain/l05_b3_east_india_house_london.jpg",
@@ -6316,11 +6281,11 @@ export default {
           "theme_heading": "Romani Gypsies & Cromwell’s 1656 Readmission of Jews",
           "act_title": "Stage 4: Romani Gypsies & Cromwell’s 1656 Readmission of Jews — Why did authorities punish Romani Gypsies yet readmit Jews in 1656?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Not every group found royal support. Around 1505–14 small bands of <strong>Romani Gypsies</strong>, originally from northern India, arrived working as horse-dealers and smiths. Fearing masterless ‘vagabondage’ outside settled parishes, Henry VIII’s 1530 Egyptians Act ordered them out and Mary I threatened death.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> By contrast, trade hopes opened doors for Jews after 366 years. In 1655 Amsterdam rabbi <strong>Menasseh ben Israel</strong> petitioned Oliver Cromwell. Lawyers noted Edward I’s 1290 exile was a royal decree, not parliamentary law, so Cromwell quietly allowed Sephardic Jews back in 1656.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Not every newcomer won royal welcome. Around 1505–14 small groups of <strong>Romani Gypsies</strong>—originally from northern India but mistakenly called ‘Egyptians’—reached Britain. Families travelled rural shires as horse-dealers, smiths, and entertainers. Fearing masterless ‘vagabondage’, Henry VIII’s <strong>Egyptians Act (1530)</strong> ordered their expulsion, and Mary I’s 1554 law threatened execution unless they settled.",
+            "<span class=\"para-ref\">[4.2]</span> By contrast, Puritan hopes and Dutch trade rivalry transformed Jewish fortunes after 366 years of exile. In 1655 Amsterdam rabbi <strong>Menasseh ben Israel</strong> petitioned Lord Protector <strong>Oliver Cromwell</strong> at the Whitehall Conference. Lawyers noted that Edward I’s 1290 expulsion had been a personal royal decree rather than parliamentary law. In 1656 Cromwell informally allowed Sephardic Jews to open London’s Creechurch Lane synagogue and Mile End cemetery."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Not every group found royal support. Around 1505–14 small bands of <strong>Romani Gypsies</strong>, originally from northern India, arrived working as horse-dealers and smiths. Fearing masterless ‘vagabondage’ outside settled parishes, Henry VIII’s 1530 Egyptians Act ordered them out and Mary I threatened death.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> By contrast, trade hopes opened doors for Jews after 366 years. In 1655 Amsterdam rabbi <strong>Menasseh ben Israel</strong> petitioned Oliver Cromwell. Lawyers noted Edward I’s 1290 exile was a royal decree, not parliamentary law, so Cromwell quietly allowed Sephardic Jews back in 1656.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Not every group found royal support. Around 1505–14 small bands of <strong>Romani Gypsies</strong>, originally from northern India, arrived working as horse-dealers and smiths. Fearing masterless ‘vagabondage’ outside settled parishes, Henry VIII’s 1530 Egyptians Act ordered them out and Mary I threatened death.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> By contrast, trade hopes opened doors for Jews after 366 years. In 1655 Amsterdam rabbi <strong>Menasseh ben Israel</strong> petitioned Oliver Cromwell. Lawyers noted Edward I’s 1290 exile was a royal decree, not parliamentary law, so Cromwell quietly allowed Sephardic Jews back in 1656.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Not every newcomer won royal welcome. Around 1505–14 small groups of <strong>Romani Gypsies</strong>—originally from northern India but mistakenly called ‘Egyptians’—reached Britain. Families travelled rural shires as horse-dealers, smiths, and entertainers. Fearing masterless ‘vagabondage’, Henry VIII’s <strong>Egyptians Act (1530)</strong> ordered their expulsion, and Mary I’s 1554 law threatened execution unless they settled.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> By contrast, Puritan hopes and Dutch trade rivalry transformed Jewish fortunes after 366 years of exile. In 1655 Amsterdam rabbi <strong>Menasseh ben Israel</strong> petitioned Lord Protector <strong>Oliver Cromwell</strong> at the Whitehall Conference. Lawyers noted that Edward I’s 1290 expulsion had been a personal royal decree rather than parliamentary law. In 1656 Cromwell informally allowed Sephardic Jews to open London’s Creechurch Lane synagogue and Mile End cemetery.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Not every newcomer won royal welcome. Around 1505–14 small groups of <strong>Romani Gypsies</strong>—originally from northern India but mistakenly called ‘Egyptians’—reached Britain. Families travelled rural shires as horse-dealers, smiths, and entertainers. Fearing masterless ‘vagabondage’, Henry VIII’s <strong>Egyptians Act (1530)</strong> ordered their expulsion, and Mary I’s 1554 law threatened execution unless they settled.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> By contrast, Puritan hopes and Dutch trade rivalry transformed Jewish fortunes after 366 years of exile. In 1655 Amsterdam rabbi <strong>Menasseh ben Israel</strong> petitioned Lord Protector <strong>Oliver Cromwell</strong> at the Whitehall Conference. Lawyers noted that Edward I’s 1290 expulsion had been a personal royal decree rather than parliamentary law. In 1656 Cromwell informally allowed Sephardic Jews to open London’s Creechurch Lane synagogue and Mile End cemetery.</p>",
           "level_4": "Tudor governments feared mobile, masterless Romani Gypsies and passed harsh Egyptians Acts in 1530 and 1554, whereas in 1655–56 Oliver Cromwell welcomed Rabbi Menasseh ben Israel’s petition to let Dutch and Iberian Jewish merchants trade and worship in London.",
           "isReversed": true,
           "image": "/images/migrants_britain/l05_b4_drake_ship_1588_woodcut.jpg",
@@ -6335,11 +6300,11 @@ export default {
           "theme_heading": "Settlement Patterns Across Ports & Textile Towns",
           "act_title": "Stage 5: Settlement Patterns Across Ports & Textile Towns — Where did early modern migrants settle across England by 1700?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Early modern <strong>patterns of settlement</strong> kept old hubs while stretching nationwide. Protestant ‘Strangers’ and Huguenots flocked to south-eastern textile ports under royal charters. By the 1580s newcomers formed around one-third of <strong>Norwich</strong> and Sandwich, with vibrant crafts thriving across Canterbury, Colchester, Soho, and Spitalfields.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, global shipping swelled London past half a million by 1700. Sephardic Jewish merchants settled near Aldgate, while African sailors, Indian lascars, and ayahs settled riverside parishes in London, Bristol, and Plymouth. Only nomadic Romani families followed rural lanes and country fairs instead of towns.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Early modern <strong>patterns of settlement</strong> showed both continuity and widening global reach. Like medieval Flemings, Protestant ‘Strangers’ and Huguenots settled overwhelmingly in south-eastern ports and cloth towns under royal charters. By the 1580s newcomers formed roughly one-third of <strong>Norwich</strong> and Sandwich. Busy Protestant craft communities also flourished in Canterbury, Colchester, Soho, and Spitalfields.",
+            "<span class=\"para-ref\">[5.2]</span> Meanwhile, London’s population leapt past half a million by 1700 as global shipping expanded. Sephardic Jewish merchants settled around Aldgate, while Indian lascars and ayahs lodged in Thames riverside parishes. Small African communities grew in London, Plymouth, and Bristol. Only nomadic Romani families followed rural lanes and country fairs across an England now linked to three continents."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Early modern <strong>patterns of settlement</strong> kept old hubs while stretching nationwide. Protestant ‘Strangers’ and Huguenots flocked to south-eastern textile ports under royal charters. By the 1580s newcomers formed around one-third of <strong>Norwich</strong> and Sandwich, with vibrant crafts thriving across Canterbury, Colchester, Soho, and Spitalfields.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, global shipping swelled London past half a million by 1700. Sephardic Jewish merchants settled near Aldgate, while African sailors, Indian lascars, and ayahs settled riverside parishes in London, Bristol, and Plymouth. Only nomadic Romani families followed rural lanes and country fairs instead of towns.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Early modern <strong>patterns of settlement</strong> kept old hubs while stretching nationwide. Protestant ‘Strangers’ and Huguenots flocked to south-eastern textile ports under royal charters. By the 1580s newcomers formed around one-third of <strong>Norwich</strong> and Sandwich, with vibrant crafts thriving across Canterbury, Colchester, Soho, and Spitalfields.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, global shipping swelled London past half a million by 1700. Sephardic Jewish merchants settled near Aldgate, while African sailors, Indian lascars, and ayahs settled riverside parishes in London, Bristol, and Plymouth. Only nomadic Romani families followed rural lanes and country fairs instead of towns.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Early modern <strong>patterns of settlement</strong> showed both continuity and widening global reach. Like medieval Flemings, Protestant ‘Strangers’ and Huguenots settled overwhelmingly in south-eastern ports and cloth towns under royal charters. By the 1580s newcomers formed roughly one-third of <strong>Norwich</strong> and Sandwich. Busy Protestant craft communities also flourished in Canterbury, Colchester, Soho, and Spitalfields.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, London’s population leapt past half a million by 1700 as global shipping expanded. Sephardic Jewish merchants settled around Aldgate, while Indian lascars and ayahs lodged in Thames riverside parishes. Small African communities grew in London, Plymouth, and Bristol. Only nomadic Romani families followed rural lanes and country fairs across an England now linked to three continents.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Early modern <strong>patterns of settlement</strong> showed both continuity and widening global reach. Like medieval Flemings, Protestant ‘Strangers’ and Huguenots settled overwhelmingly in south-eastern ports and cloth towns under royal charters. By the 1580s newcomers formed roughly one-third of <strong>Norwich</strong> and Sandwich. Busy Protestant craft communities also flourished in Canterbury, Colchester, Soho, and Spitalfields.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, London’s population leapt past half a million by 1700 as global shipping expanded. Sephardic Jewish merchants settled around Aldgate, while Indian lascars and ayahs lodged in Thames riverside parishes. Small African communities grew in London, Plymouth, and Bristol. Only nomadic Romani families followed rural lanes and country fairs across an England now linked to three continents.</p>",
           "level_4": "European Protestant refugees settled heavily in south-eastern textile towns invited by royal charter—such as Norwich, Colchester, Sandwich, Canterbury, and Spitalfields—while African, Asian, and readmitted Jewish migrants clustered in London and western ports like Plymouth and Bristol.",
           "isReversed": false,
           "concept_widget": {
@@ -6375,7 +6340,7 @@ export default {
             "outcome": "Cloth skills and port hubs continued, while Reformation religion and ocean trade globalised migration.",
             "title": "Medieval (c800–1500) vs Early Modern (c1500–1700) Migration",
             "placement": "post_stage_5",
-            "prose_hash": "f34747ef60ba"
+            "prose_hash": "21d10bc41d61"
           }
         }
       ],
@@ -6394,7 +6359,7 @@ export default {
           "trigger": "1559 Elizabethan Religious Settlement, turning England into a haven for persecuted European Protestants.",
           "desc": "emergence of England as a predominantly Protestant nation • change and continuity • St Bartholomew’s 1572",
           "connective": "Made religious sanctuary alongside skilled cloth work the leading driver of European migration to England.",
-          "prose_hash": "3bc7966e89"
+          "prose_hash": "835831a2f4"
         },
         {
           "stage": 2,
@@ -6410,7 +6375,7 @@ export default {
           "trigger": "Royal Court Patronage & Tudor Legal Custom, enabling free African residents to earn wages and testify.",
           "desc": "migrants from Europe and Africa • changing social structures • John Blanke • Mary Fillis",
           "connective": "Proves Africans in Tudor England lived as free wage-earners, artisans, and parish members rather than chattel slaves.",
-          "prose_hash": "e24c2687ad"
+          "prose_hash": "3c81156e65"
         },
         {
           "stage": 3,
@@ -6426,7 +6391,7 @@ export default {
           "trigger": "1600 East India Company & 1660/72 Royal African Company Charters, tying ports to Asia and Africa.",
           "desc": "economic growth • cloth industry • global trading companies • privateering and trade",
           "connective": "Brought West African freed people, Indian ayahs, and lascar seamen into English port towns while entangling Stuart Britain in transatlantic slavery.",
-          "prose_hash": "364645de88"
+          "prose_hash": "93ba8cc24f"
         },
         {
           "stage": 4,
@@ -6441,8 +6406,8 @@ export default {
           "tag": "⚖️ GYPSIES & 1656 JEWISH READMISSION",
           "trigger": "1655 Whitehall Conference, ending the 366-year exclusion of Jewish communities from England.",
           "desc": "Romani Gypsies • Egyptians Acts 1530/1554 • Menasseh ben Israel • 1656 Readmission",
-          "connective": "Policed nomadic Romani Gypsies with harsh laws while Oliver Cromwell allowed Sephardic Jews back in 1656.",
-          "prose_hash": "3cf0c07392"
+          "connective": "Showed how early modern authorities harshly policed nomadic Romani travellers while pragmatically welcoming commercial Jewish merchants.",
+          "prose_hash": "c23b27932d"
         },
         {
           "stage": 5,
@@ -6458,7 +6423,7 @@ export default {
           "trigger": "Letters Patent & Port Growth, clustering European and global newcomers in south-eastern towns.",
           "desc": "patterns of settlement • London suburbs • Norwich • Sandwich & Canterbury",
           "connective": "Turned London, East Anglia, and Kent into vibrant centres of Protestant craftwork and global maritime diversity.",
-          "prose_hash": "7dabec3404"
+          "prose_hash": "988149376c"
         }
       ],
       "causal_domino_spine": {
@@ -6476,7 +6441,7 @@ export default {
             "desc": "emergence of England as a predominantly Protestant nation • change and continuity • St Bartholomew’s 1572",
             "connective": "Made religious sanctuary alongside skilled cloth work the leading driver of European migration to England.",
             "question": "How did Protestant England become a haven for persecuted refugees after 1559?",
-            "prose_hash": "3bc7966e89"
+            "prose_hash": "835831a2f4"
           },
           {
             "step": 2,
@@ -6489,7 +6454,7 @@ export default {
             "desc": "migrants from Europe and Africa • changing social structures • John Blanke • Mary Fillis",
             "connective": "Proves Africans in Tudor England lived as free wage-earners, artisans, and parish members rather than chattel slaves.",
             "question": "How did Black Tudors like John Blanke live within English society?",
-            "prose_hash": "e24c2687ad"
+            "prose_hash": "3c81156e65"
           },
           {
             "step": 3,
@@ -6502,7 +6467,7 @@ export default {
             "desc": "economic growth • cloth industry • global trading companies • privateering and trade",
             "connective": "Brought West African freed people, Indian ayahs, and lascar seamen into English port towns while entangling Stuart Britain in transatlantic slavery.",
             "question": "How did privateering and global trading companies bring new migrants?",
-            "prose_hash": "364645de88"
+            "prose_hash": "93ba8cc24f"
           },
           {
             "step": 4,
@@ -6513,9 +6478,9 @@ export default {
             "tag": "⚖️ GYPSIES & 1656 JEWISH READMISSION",
             "trigger": "1655 Whitehall Conference, ending the 366-year exclusion of Jewish communities from England.",
             "desc": "Romani Gypsies • Egyptians Acts 1530/1554 • Menasseh ben Israel • 1656 Readmission",
-            "connective": "Policed nomadic Romani Gypsies with harsh laws while Oliver Cromwell allowed Sephardic Jews back in 1656.",
+            "connective": "Showed how early modern authorities harshly policed nomadic Romani travellers while pragmatically welcoming commercial Jewish merchants.",
             "question": "Why did authorities punish Romani Gypsies yet readmit Jews in 1656?",
-            "prose_hash": "3cf0c07392"
+            "prose_hash": "c23b27932d"
           },
           {
             "step": 5,
@@ -6528,7 +6493,7 @@ export default {
             "desc": "patterns of settlement • London suburbs • Norwich • Sandwich & Canterbury",
             "connective": "Turned London, East Anglia, and Kent into vibrant centres of Protestant craftwork and global maritime diversity.",
             "question": "Where did early modern migrants settle across England by 1700?",
-            "prose_hash": "7dabec3404"
+            "prose_hash": "988149376c"
           }
         ]
       },
@@ -6789,13 +6754,13 @@ export default {
           "question": "How did Elizabeth I’s 1559 Religious Settlement change England’s role in European migration?",
           "q": "How did Elizabeth I’s 1559 Religious Settlement change England’s role in European migration?",
           "options": [
-            "Sparked the emergence of England as a predominantly Protestant nation, drawing fleeing European Protestants",
+            "It established England as a predominantly Protestant nation, attracting persecuted Protestant refugees",
             "It placed England back under the authority of the Catholic Pope and barred Protestant strangers",
             "It banned all Dutch and French clothworkers from settling in eastern English ports",
             "It abolished customs privileges at London’s Steelyard while forbidding foreign churches"
           ],
-          "answer": "Sparked the emergence of England as a predominantly Protestant nation, drawing fleeing European Protestants",
-          "a": "Sparked the emergence of England as a predominantly Protestant nation, drawing fleeing European Protestants",
+          "answer": "It established England as a predominantly Protestant nation, attracting persecuted Protestant refugees",
+          "a": "It established England as a predominantly Protestant nation, attracting persecuted Protestant refugees",
           "explanation": "Protestant England became a natural sanctuary for Low Countries Calvinists and French Huguenots."
         },
         {
@@ -7579,8 +7544,7 @@ export default {
             "def": "Over 300 documented African men, women, and children living as free wage-earners, artisa."
           }
         ]
-      },
-      "narrative_audio_pending": true
+      }
     },
     {
       "id": "lesson_6",
@@ -7594,9 +7558,9 @@ export default {
       "prefix": "KT 2.2",
       "thematic_strand": "Experience, Authorities & Early Modern Impact",
       "title": "KT 2.2: Authorities, Hostility & Migrant Impact on Culture, Industry & Agriculture, c1500–c1700",
-      "enquiry": "How did early modern migrants face English neighbours while transforming industry and farming?",
-      "enquiryQuestion": "How did early modern migrants face English neighbours while transforming industry and farming?",
-      "enquiry_question": "How did early modern migrants face English neighbours while transforming industry and farming?",
+      "enquiry": "How did early modern migrants experience English authorities and neighbours, and how did they transform industry and agriculture?",
+      "enquiryQuestion": "How did early modern migrants experience English authorities and neighbours, and how did they transform industry and agriculture?",
+      "enquiry_question": "How did early modern migrants experience English authorities and neighbours, and how did they transform industry and agriculture?",
       "specification_anchor": "2.2 The experience and impact of migrants: experience of migrants in England — their relations with the authorities and the existing population; impact of migrants in England (including culture, trade, industry and agriculture).",
       "card_image": "/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg",
       "card_position": "center center",
@@ -7623,11 +7587,11 @@ export default {
           "theme_heading": "Evil May Day, Guild Jealousy & Closing the Steelyard",
           "act_title": "Stage 1: Evil May Day, Guild Jealousy & Closing the Steelyard — Why did London apprentices riot on Evil May Day in 1517?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across Tudor towns, the <strong>experience of migrants in England</strong> swung between royal charters and street riots. When slumps hit, parts of the <strong>existing population</strong> blamed foreign artisans working outside guild caps. Fired by a fiery Easter sermon accusing aliens of stealing English livelihoods, 1,000 young Londoners rioted on 1 May 1517 (<strong>Evil May Day</strong>).</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Mobs smashed shoemakers’ stalls in St Martin le Grand before royal cannon restored order. Nobody was killed during fighting, though thirteen ringleaders hanged. Trade rivalry ended German privileges too: in 1598 Queen Elizabeth expelled Hanseatic merchants and closed the <strong>London Steelyard</strong>.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Across Tudor towns, the <strong>experience of migrants in England</strong> swung between civic welcome and sudden apprentice anger. When inflation or trade slumps pinched budgets, parts of the <strong>existing population</strong> blamed foreign artisans working outside guild caps. After a fiery Easter sermon accused aliens of stealing English livelihoods, around 1,000 young Londoners rioted on <strong>Evil May Day</strong>, 1 May 1517.",
+            "<span class=\"para-ref\">[1.2]</span> Rioters smashed Flemish shoemakers’ stalls in St Martin le Grand and pelted French and Italian merchants’ houses. Nobody was killed before royal cannon restored order, and thirteen ringleaders were hanged. Later, trade rivalry ended medieval German privileges too. When Hanseatic cities barred English cloth merchants, Queen Elizabeth I expelled Hanse traders and closed the <strong>London Steelyard</strong> in 1598."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across Tudor towns, the <strong>experience of migrants in England</strong> swung between royal charters and street riots. When slumps hit, parts of the <strong>existing population</strong> blamed foreign artisans working outside guild caps. Fired by a fiery Easter sermon accusing aliens of stealing English livelihoods, 1,000 young Londoners rioted on 1 May 1517 (<strong>Evil May Day</strong>).</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Mobs smashed shoemakers’ stalls in St Martin le Grand before royal cannon restored order. Nobody was killed during fighting, though thirteen ringleaders hanged. Trade rivalry ended German privileges too: in 1598 Queen Elizabeth expelled Hanseatic merchants and closed the <strong>London Steelyard</strong>.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across Tudor towns, the <strong>experience of migrants in England</strong> swung between royal charters and street riots. When slumps hit, parts of the <strong>existing population</strong> blamed foreign artisans working outside guild caps. Fired by a fiery Easter sermon accusing aliens of stealing English livelihoods, 1,000 young Londoners rioted on 1 May 1517 (<strong>Evil May Day</strong>).</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Mobs smashed shoemakers’ stalls in St Martin le Grand before royal cannon restored order. Nobody was killed during fighting, though thirteen ringleaders hanged. Trade rivalry ended German privileges too: in 1598 Queen Elizabeth expelled Hanseatic merchants and closed the <strong>London Steelyard</strong>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across Tudor towns, the <strong>experience of migrants in England</strong> swung between civic welcome and sudden apprentice anger. When inflation or trade slumps pinched budgets, parts of the <strong>existing population</strong> blamed foreign artisans working outside guild caps. After a fiery Easter sermon accused aliens of stealing English livelihoods, around 1,000 young Londoners rioted on <strong>Evil May Day</strong>, 1 May 1517.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Rioters smashed Flemish shoemakers’ stalls in St Martin le Grand and pelted French and Italian merchants’ houses. Nobody was killed before royal cannon restored order, and thirteen ringleaders were hanged. Later, trade rivalry ended medieval German privileges too. When Hanseatic cities barred English cloth merchants, Queen Elizabeth I expelled Hanse traders and closed the <strong>London Steelyard</strong> in 1598.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across Tudor towns, the <strong>experience of migrants in England</strong> swung between civic welcome and sudden apprentice anger. When inflation or trade slumps pinched budgets, parts of the <strong>existing population</strong> blamed foreign artisans working outside guild caps. After a fiery Easter sermon accused aliens of stealing English livelihoods, around 1,000 young Londoners rioted on <strong>Evil May Day</strong>, 1 May 1517.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Rioters smashed Flemish shoemakers’ stalls in St Martin le Grand and pelted French and Italian merchants’ houses. Nobody was killed before royal cannon restored order, and thirteen ringleaders were hanged. Later, trade rivalry ended medieval German privileges too. When Hanseatic cities barred English cloth merchants, Queen Elizabeth I expelled Hanse traders and closed the <strong>London Steelyard</strong> in 1598.</p>",
           "level_4": "Inflamed by preacher Dr Bell’s xenophobic sermon blaming foreign artisans and bankers for taking English jobs, around 1,000 London apprentices looted Flemish, French, and Italian homes on Evil May Day (1517), though zero migrants were killed and Henry VIII executed thirteen ringleaders.",
           "isReversed": false,
           "image": "/images/migrants_britain/l06_b1_strangers_hall_norwich.jpg",
@@ -7642,11 +7606,11 @@ export default {
           "theme_heading": "Stranger Churches & Protective Authorities",
           "act_title": "Stage 2: Stranger Churches & Protective Authorities — How did Stranger Churches smooth relations with English authorities?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> For Protestant craftworkers, <strong>relations with the authorities</strong> stayed warmly protective. In 1550 young King Edward VI granted a charter founding London’s Dutch and French <strong>Stranger Churches</strong> at Austin Friars and Threadneedle Street. Revived by Elizabeth I in 1559, sister churches opened across Norwich, Sandwich, and Canterbury.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Crucially, Stranger elders policed members’ behaviour and ran voluntary collections to care for their own poor, sick, widows, and orphans. Because newcomers stayed off parish poor rates, Elizabeth’s Privy Council shielded them from guild complaints. In 1681 Charles II offered fleeing Huguenots free denization.</p>"
+            "<span class=\"para-ref\">[2.1]</span> For Protestant artisans, <strong>relations with the authorities</strong> proved remarkably supportive. In July 1550 young King Edward VI granted a royal charter founding London’s <strong>Stranger Churches</strong>. Refugees worshipped in Dutch at <strong>Austin Friars</strong> and in French on Threadneedle Street. Revived by Elizabeth I in 1559, sister Stranger congregations soon opened across Norwich, Sandwich, and Canterbury.",
+            "<span class=\"para-ref\">[2.2]</span> Crucially, Stranger Church elders policed members’ conduct, settled trade disputes, and collected charity for their own sick, widows, and orphans. Refugees therefore never burdened English parish poor rates. Whenever London guilds petitioned against ‘stranger’ competition, Elizabeth’s Privy Council shielded Protestant newcomers. Later, in 1681, King Charles II offered fleeing French Huguenots free denization."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> For Protestant craftworkers, <strong>relations with the authorities</strong> stayed warmly protective. In 1550 young King Edward VI granted a charter founding London’s Dutch and French <strong>Stranger Churches</strong> at Austin Friars and Threadneedle Street. Revived by Elizabeth I in 1559, sister churches opened across Norwich, Sandwich, and Canterbury.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Crucially, Stranger elders policed members’ behaviour and ran voluntary collections to care for their own poor, sick, widows, and orphans. Because newcomers stayed off parish poor rates, Elizabeth’s Privy Council shielded them from guild complaints. In 1681 Charles II offered fleeing Huguenots free denization.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> For Protestant craftworkers, <strong>relations with the authorities</strong> stayed warmly protective. In 1550 young King Edward VI granted a charter founding London’s Dutch and French <strong>Stranger Churches</strong> at Austin Friars and Threadneedle Street. Revived by Elizabeth I in 1559, sister churches opened across Norwich, Sandwich, and Canterbury.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Crucially, Stranger elders policed members’ behaviour and ran voluntary collections to care for their own poor, sick, widows, and orphans. Because newcomers stayed off parish poor rates, Elizabeth’s Privy Council shielded them from guild complaints. In 1681 Charles II offered fleeing Huguenots free denization.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> For Protestant artisans, <strong>relations with the authorities</strong> proved remarkably supportive. In July 1550 young King Edward VI granted a royal charter founding London’s <strong>Stranger Churches</strong>. Refugees worshipped in Dutch at <strong>Austin Friars</strong> and in French on Threadneedle Street. Revived by Elizabeth I in 1559, sister Stranger congregations soon opened across Norwich, Sandwich, and Canterbury.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Crucially, Stranger Church elders policed members’ conduct, settled trade disputes, and collected charity for their own sick, widows, and orphans. Refugees therefore never burdened English parish poor rates. Whenever London guilds petitioned against ‘stranger’ competition, Elizabeth’s Privy Council shielded Protestant newcomers. Later, in 1681, King Charles II offered fleeing French Huguenots free denization.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> For Protestant artisans, <strong>relations with the authorities</strong> proved remarkably supportive. In July 1550 young King Edward VI granted a royal charter founding London’s <strong>Stranger Churches</strong>. Refugees worshipped in Dutch at <strong>Austin Friars</strong> and in French on Threadneedle Street. Revived by Elizabeth I in 1559, sister Stranger congregations soon opened across Norwich, Sandwich, and Canterbury.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Crucially, Stranger Church elders policed members’ conduct, settled trade disputes, and collected charity for their own sick, widows, and orphans. Refugees therefore never burdened English parish poor rates. Whenever London guilds petitioned against ‘stranger’ competition, Elizabeth’s Privy Council shielded Protestant newcomers. Later, in 1681, King Charles II offered fleeing French Huguenots free denization.</p>",
           "level_4": "Granted royal charters from 1550 at Austin Friars and Threadneedle Street, self-governing Dutch and French Stranger Churches ran their own welfare funds, disciplined unruly members, and reassured town councils that refugees would never burden parish poor rates.",
           "isReversed": true,
           "concept_widget": {
@@ -7680,7 +7644,7 @@ export default {
             "eyebrow": "Causal Mechanism",
             "title": "Why Tudor and Stuart Authorities Protected Stranger Churches",
             "placement": "stage",
-            "prose_hash": "30077046c736"
+            "prose_hash": "d76452be572f"
           }
         },
         {
@@ -7691,11 +7655,11 @@ export default {
           "theme_heading": "Cornelius Vermuyden & Fenland Agriculture",
           "act_title": "Stage 3: Cornelius Vermuyden & Fenland Agriculture — How did Cornelius Vermuyden and Dutch engineers transform agriculture?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> The <strong>impact of migrants in England</strong> showed clearly in eastern <strong>agriculture</strong>. Marshy Fens across Lincolnshire and Cambridgeshire flooded every winter. In 1626 Charles I hired Dutch engineer <strong>Cornelius Vermuyden</strong> to drain Hatfield Chase, followed by draining the Great Level in the 1630s–50s.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Using Dutch, Walloon, and Scottish diggers, Vermuyden cut straight channels like the Old and New Bedford Rivers. Windmills turned over 40,000 marshy acres into rich grain fields, though locals sabotaged dykes at night after losing common fishing and grazing. Low Countries farmers also brought carrots, celery, cabbages, turnips, and hops.</p>"
+            "<span class=\"para-ref\">[3.1]</span> Nowhere was the physical <strong>impact of migrants in England</strong> clearer than in eastern <strong>agriculture</strong>. Across Yorkshire, Lincolnshire, and Cambridgeshire, hundreds of square miles of marshy Fenland flooded every winter. In 1626 King Charles I hired Dutch engineer <strong>Cornelius Vermuyden</strong> to drain Hatfield Chase. Next, the Earl of Bedford commissioned him in the 1630s and 1650s to drain the Great Level of the Fens.",
+            "<span class=\"para-ref\">[3.2]</span> Employing Dutch, Flemish, Walloon, and Scottish labourers, Vermuyden cut straight channels like the Old and New Bedford Rivers. Windmills and sluices turned over 40,000 waterlogged acres into prime grain fields. Angry local ‘Fen Tigers’ who lost common fishing and grazing sabotaged dykes at night. Meanwhile, Dutch market-gardeners introduced carrots, celery, cabbages, and hops across south-eastern farms."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> The <strong>impact of migrants in England</strong> showed clearly in eastern <strong>agriculture</strong>. Marshy Fens across Lincolnshire and Cambridgeshire flooded every winter. In 1626 Charles I hired Dutch engineer <strong>Cornelius Vermuyden</strong> to drain Hatfield Chase, followed by draining the Great Level in the 1630s–50s.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Using Dutch, Walloon, and Scottish diggers, Vermuyden cut straight channels like the Old and New Bedford Rivers. Windmills turned over 40,000 marshy acres into rich grain fields, though locals sabotaged dykes at night after losing common fishing and grazing. Low Countries farmers also brought carrots, celery, cabbages, turnips, and hops.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> The <strong>impact of migrants in England</strong> showed clearly in eastern <strong>agriculture</strong>. Marshy Fens across Lincolnshire and Cambridgeshire flooded every winter. In 1626 Charles I hired Dutch engineer <strong>Cornelius Vermuyden</strong> to drain Hatfield Chase, followed by draining the Great Level in the 1630s–50s.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Using Dutch, Walloon, and Scottish diggers, Vermuyden cut straight channels like the Old and New Bedford Rivers. Windmills turned over 40,000 marshy acres into rich grain fields, though locals sabotaged dykes at night after losing common fishing and grazing. Low Countries farmers also brought carrots, celery, cabbages, turnips, and hops.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Nowhere was the physical <strong>impact of migrants in England</strong> clearer than in eastern <strong>agriculture</strong>. Across Yorkshire, Lincolnshire, and Cambridgeshire, hundreds of square miles of marshy Fenland flooded every winter. In 1626 King Charles I hired Dutch engineer <strong>Cornelius Vermuyden</strong> to drain Hatfield Chase. Next, the Earl of Bedford commissioned him in the 1630s and 1650s to drain the Great Level of the Fens.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Employing Dutch, Flemish, Walloon, and Scottish labourers, Vermuyden cut straight channels like the Old and New Bedford Rivers. Windmills and sluices turned over 40,000 waterlogged acres into prime grain fields. Angry local ‘Fen Tigers’ who lost common fishing and grazing sabotaged dykes at night. Meanwhile, Dutch market-gardeners introduced carrots, celery, cabbages, and hops across south-eastern farms.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Nowhere was the physical <strong>impact of migrants in England</strong> clearer than in eastern <strong>agriculture</strong>. Across Yorkshire, Lincolnshire, and Cambridgeshire, hundreds of square miles of marshy Fenland flooded every winter. In 1626 King Charles I hired Dutch engineer <strong>Cornelius Vermuyden</strong> to drain Hatfield Chase. Next, the Earl of Bedford commissioned him in the 1630s and 1650s to drain the Great Level of the Fens.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Employing Dutch, Flemish, Walloon, and Scottish labourers, Vermuyden cut straight channels like the Old and New Bedford Rivers. Windmills and sluices turned over 40,000 waterlogged acres into prime grain fields. Angry local ‘Fen Tigers’ who lost common fishing and grazing sabotaged dykes at night. Meanwhile, Dutch market-gardeners introduced carrots, celery, cabbages, and hops across south-eastern farms.</p>",
           "level_4": "Hired by Charles I and the Earl of Bedford from 1626, Dutch engineer Cornelius Vermuyden and Flemish, Walloon, and French workers cut straight drainage channels and embankments across Hatfield Chase and the East Anglian Fens, creating tens of thousands of fertile arable acres.",
           "isReversed": false,
           "image": "/images/migrants_britain/l06_b3_hatfield_chase_drainage_map_1662.jpg",
@@ -7710,11 +7674,11 @@ export default {
           "theme_heading": "New Draperies, German Miners, Iron & Glass",
           "act_title": "Stage 4: New Draperies, German Miners, Iron & Glass — Which English industries were transformed by skilled migrants after 1564?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Migrant workshops changed <strong>industry</strong> far beyond thick medieval woollens. Flemish and Walloon weavers launched <strong>‘new draperies’</strong>, lighter dyed worsted cloths named bays and says sold across Europe. In Kent and Sussex, 500 skilled French workers ran charcoal blast furnaces casting iron cannon.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Seeking domestic copper and brass in 1564, Elizabeth’s ministers brought 400 German miners to Keswick in Cumbria. Lorraine glassmakers brought clear window glass, while Huguenots introduced fine watches and silk. In 1724 Huguenot papermaker <strong>Henri de Portal</strong> won the contract printing watermarked Bank of England banknote paper at Bere Mill.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Migrant expertise transformed early modern <strong>industry</strong> far beyond heavy medieval woollens. Flemish and Walloon weavers introduced <strong>‘new draperies’</strong>—lighter, cheaper, brightly dyed worsted cloths called bays and says for Mediterranean markets. Across Kent and Sussex, around 500 French ironworkers operated charcoal <strong>blast furnaces</strong> casting cannon for Tudor warships.",
+            "<span class=\"para-ref\">[4.2]</span> Seeking domestic copper and brass, minister William Cecil brought 400 <strong>German miners</strong> under Daniel Höchstetter to <strong>Keswick</strong> in Cumbria in 1564. Lorraine and Huguenot artisans introduced clear window-glass, fine silverware, pocket-watches, and white rag-paper. In 1724 Huguenot refugee <strong>Henri de Portal</strong> won the official contract to manufacture watermarked paper for Bank of England notes. English apprentices eagerly learned those continental crafts."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Migrant workshops changed <strong>industry</strong> far beyond thick medieval woollens. Flemish and Walloon weavers launched <strong>‘new draperies’</strong>, lighter dyed worsted cloths named bays and says sold across Europe. In Kent and Sussex, 500 skilled French workers ran charcoal blast furnaces casting iron cannon.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Seeking domestic copper and brass in 1564, Elizabeth’s ministers brought 400 German miners to Keswick in Cumbria. Lorraine glassmakers brought clear window glass, while Huguenots introduced fine watches and silk. In 1724 Huguenot papermaker <strong>Henri de Portal</strong> won the contract printing watermarked Bank of England banknote paper at Bere Mill.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Migrant workshops changed <strong>industry</strong> far beyond thick medieval woollens. Flemish and Walloon weavers launched <strong>‘new draperies’</strong>, lighter dyed worsted cloths named bays and says sold across Europe. In Kent and Sussex, 500 skilled French workers ran charcoal blast furnaces casting iron cannon.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Seeking domestic copper and brass in 1564, Elizabeth’s ministers brought 400 German miners to Keswick in Cumbria. Lorraine glassmakers brought clear window glass, while Huguenots introduced fine watches and silk. In 1724 Huguenot papermaker <strong>Henri de Portal</strong> won the contract printing watermarked Bank of England banknote paper at Bere Mill.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Migrant expertise transformed early modern <strong>industry</strong> far beyond heavy medieval woollens. Flemish and Walloon weavers introduced <strong>‘new draperies’</strong>—lighter, cheaper, brightly dyed worsted cloths called bays and says for Mediterranean markets. Across Kent and Sussex, around 500 French ironworkers operated charcoal <strong>blast furnaces</strong> casting cannon for Tudor warships.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Seeking domestic copper and brass, minister William Cecil brought 400 <strong>German miners</strong> under Daniel Höchstetter to <strong>Keswick</strong> in Cumbria in 1564. Lorraine and Huguenot artisans introduced clear window-glass, fine silverware, pocket-watches, and white rag-paper. In 1724 Huguenot refugee <strong>Henri de Portal</strong> won the official contract to manufacture watermarked paper for Bank of England notes. English apprentices eagerly learned those continental crafts.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Migrant expertise transformed early modern <strong>industry</strong> far beyond heavy medieval woollens. Flemish and Walloon weavers introduced <strong>‘new draperies’</strong>—lighter, cheaper, brightly dyed worsted cloths called bays and says for Mediterranean markets. Across Kent and Sussex, around 500 French ironworkers operated charcoal <strong>blast furnaces</strong> casting cannon for Tudor warships.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Seeking domestic copper and brass, minister William Cecil brought 400 <strong>German miners</strong> under Daniel Höchstetter to <strong>Keswick</strong> in Cumbria in 1564. Lorraine and Huguenot artisans introduced clear window-glass, fine silverware, pocket-watches, and white rag-paper. In 1724 Huguenot refugee <strong>Henri de Portal</strong> won the official contract to manufacture watermarked paper for Bank of England notes. English apprentices eagerly learned those continental crafts.</p>",
           "level_4": "Flemish and Walloon weavers launched lighter ‘new draperies’ (bays and says), German miners dug copper at Keswick for Elizabeth I’s cannon, French ironworkers built Wealden blast furnaces, and Huguenots pioneered fine glass, watches, and paper-making.",
           "isReversed": true,
           "image": "/images/migrants_britain/l06_b4_vermuyden_fen_tract_1639.jpg",
@@ -7729,11 +7693,11 @@ export default {
           "theme_heading": "Printing, Court Art, Science & the Bank of England",
           "act_title": "Stage 5: Printing, Court Art, Science & the Bank of England — How did migrants enrich Fleet Street printing, court art, and banking?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Early modern <strong>culture</strong> and <strong>trade</strong> owed a huge debt to European talent. Alsatian printer <strong>Wynkyn de Worde</strong> moved Caxton’s press to Fleet Street in 1500, printing over 800 books. Royal portraits also flourished under German painter <strong>Hans Holbein</strong> and Flemish artist Anthony van Dyck.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> After Dutch Prince William of Orange became King William III in 1688, Dutch, Jewish, and Huguenot merchants poured capital into London’s stock market and Bank of England. When the <strong>Bank of England</strong> launched in 1694, Huguenot grandson <strong>Sir John Houblon</strong> served as its very first Governor.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Early modern <strong>culture</strong> owed a lasting debt to European newcomers. Alsace-born printer <strong>Wynkyn de Worde</strong> moved Caxton’s press to Fleet Street in 1500 and published over 800 affordable books. At court, German painter <strong>Hans Holbein</strong> under Henry VIII and Flemish artist Anthony van Dyck under Charles I transformed British portraiture alongside engraver Wenceslaus Hollar.",
+            "<span class=\"para-ref\">[5.2]</span> Equally decisive was financial growth after Dutch Prince William of Orange became King William III in 1688. Dutch, Sephardic Jewish, and Huguenot merchants poured capital into London’s stock market. When the <strong>Bank of England</strong> opened in 1694, Huguenots subscribed over £100,000. Refugee grandson <strong>Sir John Houblon</strong> served as first Governor, anchoring Britain’s rise as a financial superpower."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Early modern <strong>culture</strong> and <strong>trade</strong> owed a huge debt to European talent. Alsatian printer <strong>Wynkyn de Worde</strong> moved Caxton’s press to Fleet Street in 1500, printing over 800 books. Royal portraits also flourished under German painter <strong>Hans Holbein</strong> and Flemish artist Anthony van Dyck.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> After Dutch Prince William of Orange became King William III in 1688, Dutch, Jewish, and Huguenot merchants poured capital into London’s stock market and Bank of England. When the <strong>Bank of England</strong> launched in 1694, Huguenot grandson <strong>Sir John Houblon</strong> served as its very first Governor.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Early modern <strong>culture</strong> and <strong>trade</strong> owed a huge debt to European talent. Alsatian printer <strong>Wynkyn de Worde</strong> moved Caxton’s press to Fleet Street in 1500, printing over 800 books. Royal portraits also flourished under German painter <strong>Hans Holbein</strong> and Flemish artist Anthony van Dyck.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> After Dutch Prince William of Orange became King William III in 1688, Dutch, Jewish, and Huguenot merchants poured capital into London’s stock market and Bank of England. When the <strong>Bank of England</strong> launched in 1694, Huguenot grandson <strong>Sir John Houblon</strong> served as its very first Governor.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Early modern <strong>culture</strong> owed a lasting debt to European newcomers. Alsace-born printer <strong>Wynkyn de Worde</strong> moved Caxton’s press to Fleet Street in 1500 and published over 800 affordable books. At court, German painter <strong>Hans Holbein</strong> under Henry VIII and Flemish artist Anthony van Dyck under Charles I transformed British portraiture alongside engraver Wenceslaus Hollar.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Equally decisive was financial growth after Dutch Prince William of Orange became King William III in 1688. Dutch, Sephardic Jewish, and Huguenot merchants poured capital into London’s stock market. When the <strong>Bank of England</strong> opened in 1694, Huguenots subscribed over £100,000. Refugee grandson <strong>Sir John Houblon</strong> served as first Governor, anchoring Britain’s rise as a financial superpower.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Early modern <strong>culture</strong> owed a lasting debt to European newcomers. Alsace-born printer <strong>Wynkyn de Worde</strong> moved Caxton’s press to Fleet Street in 1500 and published over 800 affordable books. At court, German painter <strong>Hans Holbein</strong> under Henry VIII and Flemish artist Anthony van Dyck under Charles I transformed British portraiture alongside engraver Wenceslaus Hollar.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Equally decisive was financial growth after Dutch Prince William of Orange became King William III in 1688. Dutch, Sephardic Jewish, and Huguenot merchants poured capital into London’s stock market. When the <strong>Bank of England</strong> opened in 1694, Huguenots subscribed over £100,000. Refugee grandson <strong>Sir John Houblon</strong> served as first Governor, anchoring Britain’s rise as a financial superpower.</p>",
           "level_4": "Alsatian printer Wynkyn de Worde popularised English books on Fleet Street, artists Hans Holbein, Anthony van Dyck, and Wenceslaus Hollar defined royal portraiture and engraving, and Huguenot and Sephardic investors helped launch the Bank of England in 1694.",
           "isReversed": false,
           "concept_widget": {
@@ -7759,7 +7723,7 @@ export default {
                 "title": "Founding the Bank of England"
               }
             ],
-            "prose_hash": "e7301248627f"
+            "prose_hash": "0f2c9d15c2f5"
           }
         }
       ],
@@ -7778,7 +7742,7 @@ export default {
           "trigger": "1 May 1517 Evil May Day Riot, exposing urban apprentice anger toward foreign workshops.",
           "desc": "experience of migrants in England • existing population • Evil May Day 1517 • Steelyard closed 1598",
           "connective": "Showed that economic slumps still sparked anti-foreigner riots, even when royal troops restored order.",
-          "prose_hash": "d3ddf38c45"
+          "prose_hash": "53f235a2cd"
         },
         {
           "stage": 2,
@@ -7794,7 +7758,7 @@ export default {
           "trigger": "1550 Royal Charter for Stranger Churches, granting self-governing Dutch and French worship.",
           "desc": "relations with the authorities • Stranger Churches • Austin Friars • 1709 Naturalisation Act",
           "connective": "Enabled Protestant newcomers to worship in their own languages, support their own poor, and win local respect.",
-          "prose_hash": "30077046c7"
+          "prose_hash": "d76452be57"
         },
         {
           "stage": 3,
@@ -7810,7 +7774,7 @@ export default {
           "trigger": "1626 Hatfield Chase & 1630s Great Fen Contracts, reclaiming 40,000+ acres of marshland.",
           "desc": "impact of migrants in England • agriculture • Cornelius Vermuyden • Fens",
           "connective": "Turned flooded eastern marshes into Britain’s richest arable farmland despite fierce protests from traditional Fen commoners.",
-          "prose_hash": "a03b7945ba"
+          "prose_hash": "ad866455b7"
         },
         {
           "stage": 4,
@@ -7826,7 +7790,7 @@ export default {
           "trigger": "1564 Society of Mines Royal & ‘New Draperies’, modernising English manufacturing.",
           "desc": "industry • new draperies • German miners Keswick • blast furnaces & glass",
           "connective": "Freed England from expensive continental imports of light cloth, brass, ordnance, window glass, and fine paper.",
-          "prose_hash": "67475f722b"
+          "prose_hash": "c7baa33edc"
         },
         {
           "stage": 5,
@@ -7842,7 +7806,7 @@ export default {
           "trigger": "Fleet Street Presses & 1694 Bank of England Subscriptions, reshaping English culture and finance.",
           "desc": "culture • trade • Wynkyn de Worde • Holbein & Van Dyck • Bank of England 1694",
           "connective": "Embedded continental print, portraiture, architecture, and joint-stock finance at the heart of British public life.",
-          "prose_hash": "e730124862"
+          "prose_hash": "0f2c9d15c2"
         }
       ],
       "causal_domino_spine": {
@@ -7860,7 +7824,7 @@ export default {
             "desc": "experience of migrants in England • existing population • Evil May Day 1517 • Steelyard closed 1598",
             "connective": "Showed that economic slumps still sparked anti-foreigner riots, even when royal troops restored order.",
             "question": "Why did London apprentices riot on Evil May Day in 1517?",
-            "prose_hash": "d3ddf38c45"
+            "prose_hash": "53f235a2cd"
           },
           {
             "step": 2,
@@ -7873,7 +7837,7 @@ export default {
             "desc": "relations with the authorities • Stranger Churches • Austin Friars • 1709 Naturalisation Act",
             "connective": "Enabled Protestant newcomers to worship in their own languages, support their own poor, and win local respect.",
             "question": "How did Stranger Churches smooth relations with English authorities?",
-            "prose_hash": "30077046c7"
+            "prose_hash": "d76452be57"
           },
           {
             "step": 3,
@@ -7886,7 +7850,7 @@ export default {
             "desc": "impact of migrants in England • agriculture • Cornelius Vermuyden • Fens",
             "connective": "Turned flooded eastern marshes into Britain’s richest arable farmland despite fierce protests from traditional Fen commoners.",
             "question": "How did Cornelius Vermuyden and Dutch engineers transform agriculture?",
-            "prose_hash": "a03b7945ba"
+            "prose_hash": "ad866455b7"
           },
           {
             "step": 4,
@@ -7899,7 +7863,7 @@ export default {
             "desc": "industry • new draperies • German miners Keswick • blast furnaces & glass",
             "connective": "Freed England from expensive continental imports of light cloth, brass, ordnance, window glass, and fine paper.",
             "question": "Which English industries were transformed by skilled migrants after 1564?",
-            "prose_hash": "67475f722b"
+            "prose_hash": "c7baa33edc"
           },
           {
             "step": 5,
@@ -7912,7 +7876,7 @@ export default {
             "desc": "culture • trade • Wynkyn de Worde • Holbein & Van Dyck • Bank of England 1694",
             "connective": "Embedded continental print, portraiture, architecture, and joint-stock finance at the heart of British public life.",
             "question": "How did migrants enrich Fleet Street printing, court art, and banking?",
-            "prose_hash": "e730124862"
+            "prose_hash": "0f2c9d15c2"
           }
         ]
       },
@@ -8135,7 +8099,7 @@ export default {
           {
             "stage": 1,
             "question": "How did Elizabeth I’s 1559 Religious Settlement change England’s role in European migration?",
-            "answer": "Sparked the emergence of England as a predominantly Protestant nation, drawing fleeing European Protestants",
+            "answer": "It established England as a predominantly Protestant nation, attracting persecuted Protestant refugees",
             "explanation": "Protestant England became a natural sanctuary for Low Countries Calvinists and French Huguenots."
           },
           {
@@ -8965,8 +8929,7 @@ export default {
             "def": "Lighter, cheaper, colourful worsted woollen fabrics (such as bays and says) introduced t."
           }
         ]
-      },
-      "narrative_audio_pending": true
+      }
     },
     {
       "id": "lesson_7",
@@ -8980,9 +8943,9 @@ export default {
       "prefix": "KT 2.3",
       "thematic_strand": "Case Study: 16th-Century Sandwich & Canterbury",
       "title": "KT 2.3 Case Study: Flemish & Walloon Migrants in 16th-Century Sandwich & Canterbury",
-      "enquiry": "How did Flemish and Walloon Strangers revive Sandwich and Canterbury from 1561?",
-      "enquiryQuestion": "How did Flemish and Walloon Strangers revive Sandwich and Canterbury from 1561?",
-      "enquiry_question": "How did Flemish and Walloon Strangers revive Sandwich and Canterbury from 1561?",
+      "enquiry": "How did Flemish and Walloon ‘Strangers’ revive Sandwich and Canterbury in the sixteenth century, and how did local attitudes shift?",
+      "enquiryQuestion": "How did Flemish and Walloon ‘Strangers’ revive Sandwich and Canterbury in the sixteenth century, and how did local attitudes shift?",
+      "enquiry_question": "How did Flemish and Walloon ‘Strangers’ revive Sandwich and Canterbury in the sixteenth century, and how did local attitudes shift?",
       "specification_anchor": "2.3 Case study: Sandwich and Canterbury in the sixteenth century — the experiences of Flemish and Walloon migrants and their role in the local economy.",
       "card_image": "/images/migrants_britain/l07_banner_fisher_gate_sandwich.jpg",
       "card_position": "center center",
@@ -9009,11 +8972,11 @@ export default {
           "theme_heading": "Silted Harbour & the 1561 Sandwich Invitation",
           "act_title": "Stage 1: Silted Harbour & the 1561 Sandwich Invitation — Why did Sandwich invite Flemish and Walloon migrants in July 1561?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Studying <strong>Sandwich and Canterbury</strong> in the sixteenth century reveals how town decay met foreign faith to shared gain. Silt blocking the River Stour had crippled shipping in Kent’s old port of <strong>Sandwich</strong> by 1560. Meanwhile, Protestant weavers faced arrest and execution in Spanish-ruled Flanders.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Backed by minister William Cecil and Archbishop Matthew Parker, Sandwich’s mayor asked Elizabeth I for weavers. On 6 July 1561, Letters Patent let 25 households (around 400 people) settle. Granted St Clement’s and St Peter’s churches, <strong>Flemish and Walloon</strong> families reopened empty workshops.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Studying Sandwich and Canterbury in the sixteenth century shows how local decline and foreign persecution met to mutual benefit. <strong>Sandwich</strong> in Kent had prospered as a medieval Cinque Port, yet silt blocking the River Stour crippled shipping by 1560. Houses and workshops stood empty. Meanwhile, across the Channel in Spanish-ruled Flanders, Protestant weavers faced arrest and execution.",
+            "<span class=\"para-ref\">[1.2]</span> Backed by Archbishop Matthew Parker and minister William Cecil, Sandwich’s mayor petitioned Queen Elizabeth I for skilled newcomers. On 6 July 1561 Royal <strong>Letters Patent</strong> licensed twenty-five households—around 406 <strong>Flemish and Walloon</strong> refugees—to settle in Sandwich for weaving and fishing. Granted St Clement’s and St Peter’s churches for Dutch and French worship, Strangers filled vacant workshops."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Studying <strong>Sandwich and Canterbury</strong> in the sixteenth century reveals how town decay met foreign faith to shared gain. Silt blocking the River Stour had crippled shipping in Kent’s old port of <strong>Sandwich</strong> by 1560. Meanwhile, Protestant weavers faced arrest and execution in Spanish-ruled Flanders.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Backed by minister William Cecil and Archbishop Matthew Parker, Sandwich’s mayor asked Elizabeth I for weavers. On 6 July 1561, Letters Patent let 25 households (around 400 people) settle. Granted St Clement’s and St Peter’s churches, <strong>Flemish and Walloon</strong> families reopened empty workshops.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Studying <strong>Sandwich and Canterbury</strong> in the sixteenth century reveals how town decay met foreign faith to shared gain. Silt blocking the River Stour had crippled shipping in Kent’s old port of <strong>Sandwich</strong> by 1560. Meanwhile, Protestant weavers faced arrest and execution in Spanish-ruled Flanders.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Backed by minister William Cecil and Archbishop Matthew Parker, Sandwich’s mayor asked Elizabeth I for weavers. On 6 July 1561, Letters Patent let 25 households (around 400 people) settle. Granted St Clement’s and St Peter’s churches, <strong>Flemish and Walloon</strong> families reopened empty workshops.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Studying Sandwich and Canterbury in the sixteenth century shows how local decline and foreign persecution met to mutual benefit. <strong>Sandwich</strong> in Kent had prospered as a medieval Cinque Port, yet silt blocking the River Stour crippled shipping by 1560. Houses and workshops stood empty. Meanwhile, across the Channel in Spanish-ruled Flanders, Protestant weavers faced arrest and execution.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Backed by Archbishop Matthew Parker and minister William Cecil, Sandwich’s mayor petitioned Queen Elizabeth I for skilled newcomers. On 6 July 1561 Royal <strong>Letters Patent</strong> licensed twenty-five households—around 406 <strong>Flemish and Walloon</strong> refugees—to settle in Sandwich for weaving and fishing. Granted St Clement’s and St Peter’s churches for Dutch and French worship, Strangers filled vacant workshops.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Studying Sandwich and Canterbury in the sixteenth century shows how local decline and foreign persecution met to mutual benefit. <strong>Sandwich</strong> in Kent had prospered as a medieval Cinque Port, yet silt blocking the River Stour crippled shipping by 1560. Houses and workshops stood empty. Meanwhile, across the Channel in Spanish-ruled Flanders, Protestant weavers faced arrest and execution.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Backed by Archbishop Matthew Parker and minister William Cecil, Sandwich’s mayor petitioned Queen Elizabeth I for skilled newcomers. On 6 July 1561 Royal <strong>Letters Patent</strong> licensed twenty-five households—around 406 <strong>Flemish and Walloon</strong> refugees—to settle in Sandwich for weaving and fishing. Granted St Clement’s and St Peter’s churches for Dutch and French worship, Strangers filled vacant workshops.</p>",
           "level_4": "Because silting of the River Stour was choking Sandwich’s medieval harbour, town leaders and William Cecil persuaded Elizabeth I on 6 July 1561 to license twenty-five skilled Flemish and Walloon Protestant households to weave cloth and fish.",
           "isReversed": false,
           "image": "/images/migrants_britain/l07_b1_old_dutch_house_sandwich.jpg",
@@ -9028,11 +8991,11 @@ export default {
           "theme_heading": "Bays, Says, Market Gardens & Sandwich Prosperity",
           "act_title": "Stage 2: Bays, Says, Market Gardens & Sandwich Prosperity — How did Flemish weavers and gardeners revive Sandwich’s local economy?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Within ten years, the experiences of Flemish and Walloon migrants in Sandwich revived the whole port. Joined by kin fleeing Alva after 1567, Strangers grew to around 2,400–2,900 people, over one-third of Sandwich. Their <strong>role in the local economy</strong> centred on weaving <strong>bays and says</strong>.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Official lead seals stamped ‘Sandwich bays’ for high London prices, trebling harbour customs and hiring English spinners. Meanwhile, Flemish gardeners used sandy soil for England’s first celery, carrots, and cabbages, plus spiky teasels grown to brush soft nap onto woven woollen cloth.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Within ten years, the experiences of Flemish and Walloon migrants in Sandwich became a national model for urban revival. Joined by relatives fleeing the Duke of Alba after 1567, Strangers passed 2,400 people—over a third of Sandwich’s population. Their <strong>role in the local economy</strong> centred on weaving light worsted <strong>bays and says</strong> stamped with official lead quality seals.",
+            "<span class=\"para-ref\">[2.2]</span> ‘Sandwich bays’ fetched high prices in London and continental markets, trebling harbour customs and employing English spinners and carters. Simultaneously, Flemish <strong>market gardeners</strong> cultivated Sandwich’s sandy soil to grow England’s first commercial celery, carrots, and cabbages. They also grew spiky teasels used to brush soft nap onto woven cloth, shipping produce up the Thames to London."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Within ten years, the experiences of Flemish and Walloon migrants in Sandwich revived the whole port. Joined by kin fleeing Alva after 1567, Strangers grew to around 2,400–2,900 people, over one-third of Sandwich. Their <strong>role in the local economy</strong> centred on weaving <strong>bays and says</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Official lead seals stamped ‘Sandwich bays’ for high London prices, trebling harbour customs and hiring English spinners. Meanwhile, Flemish gardeners used sandy soil for England’s first celery, carrots, and cabbages, plus spiky teasels grown to brush soft nap onto woven woollen cloth.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Within ten years, the experiences of Flemish and Walloon migrants in Sandwich revived the whole port. Joined by kin fleeing Alva after 1567, Strangers grew to around 2,400–2,900 people, over one-third of Sandwich. Their <strong>role in the local economy</strong> centred on weaving <strong>bays and says</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Official lead seals stamped ‘Sandwich bays’ for high London prices, trebling harbour customs and hiring English spinners. Meanwhile, Flemish gardeners used sandy soil for England’s first celery, carrots, and cabbages, plus spiky teasels grown to brush soft nap onto woven woollen cloth.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Within ten years, the experiences of Flemish and Walloon migrants in Sandwich became a national model for urban revival. Joined by relatives fleeing the Duke of Alba after 1567, Strangers passed 2,400 people—over a third of Sandwich’s population. Their <strong>role in the local economy</strong> centred on weaving light worsted <strong>bays and says</strong> stamped with official lead quality seals.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> ‘Sandwich bays’ fetched high prices in London and continental markets, trebling harbour customs and employing English spinners and carters. Simultaneously, Flemish <strong>market gardeners</strong> cultivated Sandwich’s sandy soil to grow England’s first commercial celery, carrots, and cabbages. They also grew spiky teasels used to brush soft nap onto woven cloth, shipping produce up the Thames to London.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Within ten years, the experiences of Flemish and Walloon migrants in Sandwich became a national model for urban revival. Joined by relatives fleeing the Duke of Alba after 1567, Strangers passed 2,400 people—over a third of Sandwich’s population. Their <strong>role in the local economy</strong> centred on weaving light worsted <strong>bays and says</strong> stamped with official lead quality seals.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> ‘Sandwich bays’ fetched high prices in London and continental markets, trebling harbour customs and employing English spinners and carters. Simultaneously, Flemish <strong>market gardeners</strong> cultivated Sandwich’s sandy soil to grow England’s first commercial celery, carrots, and cabbages. They also grew spiky teasels used to brush soft nap onto woven cloth, shipping produce up the Thames to London.</p>",
           "level_4": "Growing to around 2,400–2,900 residents (over a third of Sandwich), Flemish migrants wove prized light ‘bays and says’ sealed for quality, introduced market-garden celery, carrots, and cabbages, and repaired harbour buildings with Dutch brick.",
           "isReversed": true,
           "image": "/images/migrants_britain/cinema/mb_l07_weaver_loom_1568.png",
@@ -9047,11 +9010,11 @@ export default {
           "theme_heading": "Local Guild Friction & Retail Bans in Sandwich",
           "act_title": "Stage 3: Local Guild Friction & Retail Bans in Sandwich — Why did Sandwich’s council restrict Stranger trades in the 1580s?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Fast growth soon sparked tension inside the small town. Some newcomers opened bakeries, shoe stalls, and tailor shops beyond their charter. Native English shopkeepers complained to Sandwich council that Strangers were taking local retail work outside the 1561 agreement.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Between 1569 and 1582 Sandwich magistrates and the Privy Council upheld a calm rule: non-denizen migrants had to stick strictly to new draperies and fishing. Dozens of families peacefully moved on to Colchester, Maidstone, Norwich, London, or nearby <strong>Canterbury</strong>, preventing any outbreak of anti-stranger riots.</p>"
+            "<span class=\"para-ref\">[3.1]</span> Rapid population growth soon tested harmony inside a small walled port. As hundreds more refugees arrived in Sandwich, some newcomers opened bakeries, carpentry yards, shoe stalls, and alehouses. Native English shopkeepers, tailors, and cobblers complained bitterly to Sandwich council. They argued Strangers were breaking the 1561 patent and taking local retail livelihoods.",
+            "<span class=\"para-ref\">[3.2]</span> Between 1569 and 1581 Sandwich magistrates passed bylaws barring Strangers from retail shopkeeping, bread-baking, tailoring, or shoemaking. In 1582 Elizabeth’s <strong>Privy Council</strong> upheld that compromise: non-denizen migrants in Sandwich had to stick strictly to new draperies and fishing. Dozens of enterprising families therefore relocated peacefully to Colchester, Norwich, London, or nearby <strong>Canterbury</strong>. Peaceful regulation prevented any outbreak of anti-stranger riots."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Fast growth soon sparked tension inside the small town. Some newcomers opened bakeries, shoe stalls, and tailor shops beyond their charter. Native English shopkeepers complained to Sandwich council that Strangers were taking local retail work outside the 1561 agreement.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Between 1569 and 1582 Sandwich magistrates and the Privy Council upheld a calm rule: non-denizen migrants had to stick strictly to new draperies and fishing. Dozens of families peacefully moved on to Colchester, Maidstone, Norwich, London, or nearby <strong>Canterbury</strong>, preventing any outbreak of anti-stranger riots.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Fast growth soon sparked tension inside the small town. Some newcomers opened bakeries, shoe stalls, and tailor shops beyond their charter. Native English shopkeepers complained to Sandwich council that Strangers were taking local retail work outside the 1561 agreement.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Between 1569 and 1582 Sandwich magistrates and the Privy Council upheld a calm rule: non-denizen migrants had to stick strictly to new draperies and fishing. Dozens of families peacefully moved on to Colchester, Maidstone, Norwich, London, or nearby <strong>Canterbury</strong>, preventing any outbreak of anti-stranger riots.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Rapid population growth soon tested harmony inside a small walled port. As hundreds more refugees arrived in Sandwich, some newcomers opened bakeries, carpentry yards, shoe stalls, and alehouses. Native English shopkeepers, tailors, and cobblers complained bitterly to Sandwich council. They argued Strangers were breaking the 1561 patent and taking local retail livelihoods.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Between 1569 and 1581 Sandwich magistrates passed bylaws barring Strangers from retail shopkeeping, bread-baking, tailoring, or shoemaking. In 1582 Elizabeth’s <strong>Privy Council</strong> upheld that compromise: non-denizen migrants in Sandwich had to stick strictly to new draperies and fishing. Dozens of enterprising families therefore relocated peacefully to Colchester, Norwich, London, or nearby <strong>Canterbury</strong>. Peaceful regulation prevented any outbreak of anti-stranger riots.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Rapid population growth soon tested harmony inside a small walled port. As hundreds more refugees arrived in Sandwich, some newcomers opened bakeries, carpentry yards, shoe stalls, and alehouses. Native English shopkeepers, tailors, and cobblers complained bitterly to Sandwich council. They argued Strangers were breaking the 1561 patent and taking local retail livelihoods.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Between 1569 and 1581 Sandwich magistrates passed bylaws barring Strangers from retail shopkeeping, bread-baking, tailoring, or shoemaking. In 1582 Elizabeth’s <strong>Privy Council</strong> upheld that compromise: non-denizen migrants in Sandwich had to stick strictly to new draperies and fishing. Dozens of enterprising families therefore relocated peacefully to Colchester, Norwich, London, or nearby <strong>Canterbury</strong>. Peaceful regulation prevented any outbreak of anti-stranger riots.</p>",
           "level_4": "Although Sandwich’s council praised Flemish cloth exports, angry English tailors, shoemakers, bakers, and shopkeepers pushed magistrates between 1569 and 1582 to ban Strangers from retail trades outside bays, says, and fishing.",
           "isReversed": false,
           "image": "/images/migrants_britain/l07_b3_old_weavers_house_canterbury.jpg",
@@ -9066,11 +9029,11 @@ export default {
           "theme_heading": "Walloon Silk Weavers & Canterbury Cathedral’s Crypt",
           "act_title": "Stage 4: Walloon Silk Weavers & Canterbury Cathedral’s Crypt — How did Walloon migrants establish their community in Canterbury from 1575?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Twelve miles inland, <strong>Canterbury</strong> had hit hard times after Henry VIII demolished Thomas Becket’s pilgrimage shrine in 1538. Seeing Sandwich prosper, Canterbury’s council signed rules in 1575 inviting French-speaking Protestant <strong>Walloons</strong>. Eighteen pioneer households soon swelled into hundreds fleeing northern France.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Elizabeth I and the Cathedral Dean granted Walloons the western crypt under <strong>Canterbury Cathedral</strong> for French services and schooling. By the 1590s around 3,000 Walloons ran 800 looms, weaving fine <strong>silk</strong>, taffeta, and silk-worsted bombazine inside their own Drapery Hall.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Twelve miles inland, <strong>Canterbury</strong> had suffered a sharp Tudor slump after Henry VIII demolished Thomas Becket’s pilgrimage shrine in 1538. Seeing Sandwich’s textile boom, Canterbury’s aldermen signed formal articles in 1575 inviting French-speaking Protestant <strong>Walloons</strong>. Eighteen pioneer families moved from Rye and Winchelsea, soon joined by hundreds fleeing northern France and Artois.",
+            "<span class=\"para-ref\">[4.2]</span> Queen Elizabeth and the Cathedral Dean granted Walloons the spacious western <strong>crypt of Canterbury Cathedral</strong>. Below the cathedral nave they held French services, ran a schoolroom for refugee children, and set looms beside the River Stour. By the 1590s up to 3,000 Walloons operated 800 looms weaving luxury <strong>silk</strong>, taffeta, and bombazine inside their own Drapery Hall."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Twelve miles inland, <strong>Canterbury</strong> had hit hard times after Henry VIII demolished Thomas Becket’s pilgrimage shrine in 1538. Seeing Sandwich prosper, Canterbury’s council signed rules in 1575 inviting French-speaking Protestant <strong>Walloons</strong>. Eighteen pioneer households soon swelled into hundreds fleeing northern France.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Elizabeth I and the Cathedral Dean granted Walloons the western crypt under <strong>Canterbury Cathedral</strong> for French services and schooling. By the 1590s around 3,000 Walloons ran 800 looms, weaving fine <strong>silk</strong>, taffeta, and silk-worsted bombazine inside their own Drapery Hall.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Twelve miles inland, <strong>Canterbury</strong> had hit hard times after Henry VIII demolished Thomas Becket’s pilgrimage shrine in 1538. Seeing Sandwich prosper, Canterbury’s council signed rules in 1575 inviting French-speaking Protestant <strong>Walloons</strong>. Eighteen pioneer households soon swelled into hundreds fleeing northern France.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Elizabeth I and the Cathedral Dean granted Walloons the western crypt under <strong>Canterbury Cathedral</strong> for French services and schooling. By the 1590s around 3,000 Walloons ran 800 looms, weaving fine <strong>silk</strong>, taffeta, and silk-worsted bombazine inside their own Drapery Hall.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Twelve miles inland, <strong>Canterbury</strong> had suffered a sharp Tudor slump after Henry VIII demolished Thomas Becket’s pilgrimage shrine in 1538. Seeing Sandwich’s textile boom, Canterbury’s aldermen signed formal articles in 1575 inviting French-speaking Protestant <strong>Walloons</strong>. Eighteen pioneer families moved from Rye and Winchelsea, soon joined by hundreds fleeing northern France and Artois.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Queen Elizabeth and the Cathedral Dean granted Walloons the spacious western <strong>crypt of Canterbury Cathedral</strong>. Below the cathedral nave they held French services, ran a schoolroom for refugee children, and set looms beside the River Stour. By the 1590s up to 3,000 Walloons operated 800 looms weaving luxury <strong>silk</strong>, taffeta, and bombazine inside their own Drapery Hall.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Twelve miles inland, <strong>Canterbury</strong> had suffered a sharp Tudor slump after Henry VIII demolished Thomas Becket’s pilgrimage shrine in 1538. Seeing Sandwich’s textile boom, Canterbury’s aldermen signed formal articles in 1575 inviting French-speaking Protestant <strong>Walloons</strong>. Eighteen pioneer families moved from Rye and Winchelsea, soon joined by hundreds fleeing northern France and Artois.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Queen Elizabeth and the Cathedral Dean granted Walloons the spacious western <strong>crypt of Canterbury Cathedral</strong>. Below the cathedral nave they held French services, ran a schoolroom for refugee children, and set looms beside the River Stour. By the 1590s up to 3,000 Walloons operated 800 looms weaving luxury <strong>silk</strong>, taffeta, and bombazine inside their own Drapery Hall.</p>",
           "level_4": "Invited by Canterbury’s council in 1575 to fill empty properties after Becket’s shrine vanished, French-speaking Walloons received the Cathedral’s western crypt for worship and schoolroom use while operating 800 silk and worsted looms.",
           "isReversed": true,
           "image": "/images/migrants_britain/l07_b4_river_stour_kings_bridge_canterbury.jpg",
@@ -9107,7 +9070,7 @@ export default {
             "eyebrow": "Kentish Case-Study Chain",
             "title": "From Sandwich’s Harbour to Canterbury’s Crypt (1560–1590s)",
             "placement": "stage",
-            "prose_hash": "87baffd3e1ef"
+            "prose_hash": "734d597b4af9"
           }
         },
         {
@@ -9118,11 +9081,11 @@ export default {
           "theme_heading": "Mutual Benefit, Patriotism & Gradual Integration",
           "act_title": "Stage 5: Mutual Benefit, Patriotism & Gradual Integration — How did Walloon and Dutch Strangers benefit Kentish society by 1588?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Mild envy surfaced when local weavers saw Walloon profits, yet Kentish leaders backed the newcomers. Walloon masters employed over a thousand poor English women and children to spin wool and silk. Meanwhile, Stranger deacons funded congregation welfare while paying English poor rates.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> When Elizabeth I visited Sandwich in 1573, Stranger children wove on street stages before her. In 1588 Kent’s Strangers raised armed militia companies against the Spanish Armada. Within three generations, French and Dutch names softened into Kentish English while crypt French prayers still run today.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Occasional grumbles arose in Canterbury when local weavers envied Walloon silk profits, yet magistrates firmly defended the newcomers. Walloon masters employed over a thousand poor English women and children to card wool and wind silk, lifting families off parish relief. Meanwhile, Stranger deacons paid English poor rates while funding their own congregation’s welfare completely.",
+            "<span class=\"para-ref\">[5.2]</span> When Queen Elizabeth I visited Sandwich in 1573, Dutch and Walloon children spun and wove on street stages in her honour. In 1588 Kent’s Strangers raised armed militia companies against the Spanish Armada. Within three generations French and Dutch names softened into Kentish English, leaving stepped brick gables and a Cathedral crypt service that continues today."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Mild envy surfaced when local weavers saw Walloon profits, yet Kentish leaders backed the newcomers. Walloon masters employed over a thousand poor English women and children to spin wool and silk. Meanwhile, Stranger deacons funded congregation welfare while paying English poor rates.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> When Elizabeth I visited Sandwich in 1573, Stranger children wove on street stages before her. In 1588 Kent’s Strangers raised armed militia companies against the Spanish Armada. Within three generations, French and Dutch names softened into Kentish English while crypt French prayers still run today.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Mild envy surfaced when local weavers saw Walloon profits, yet Kentish leaders backed the newcomers. Walloon masters employed over a thousand poor English women and children to spin wool and silk. Meanwhile, Stranger deacons funded congregation welfare while paying English poor rates.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> When Elizabeth I visited Sandwich in 1573, Stranger children wove on street stages before her. In 1588 Kent’s Strangers raised armed militia companies against the Spanish Armada. Within three generations, French and Dutch names softened into Kentish English while crypt French prayers still run today.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Occasional grumbles arose in Canterbury when local weavers envied Walloon silk profits, yet magistrates firmly defended the newcomers. Walloon masters employed over a thousand poor English women and children to card wool and wind silk, lifting families off parish relief. Meanwhile, Stranger deacons paid English poor rates while funding their own congregation’s welfare completely.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> When Queen Elizabeth I visited Sandwich in 1573, Dutch and Walloon children spun and wove on street stages in her honour. In 1588 Kent’s Strangers raised armed militia companies against the Spanish Armada. Within three generations French and Dutch names softened into Kentish English, leaving stepped brick gables and a Cathedral crypt service that continues today.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Occasional grumbles arose in Canterbury when local weavers envied Walloon silk profits, yet magistrates firmly defended the newcomers. Walloon masters employed over a thousand poor English women and children to card wool and wind silk, lifting families off parish relief. Meanwhile, Stranger deacons paid English poor rates while funding their own congregation’s welfare completely.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> When Queen Elizabeth I visited Sandwich in 1573, Dutch and Walloon children spun and wove on street stages in her honour. In 1588 Kent’s Strangers raised armed militia companies against the Spanish Armada. Within three generations French and Dutch names softened into Kentish English, leaving stepped brick gables and a Cathedral crypt service that continues today.</p>",
           "level_4": "By 1600 Canterbury’s Walloons and Sandwich’s Flemings employed hundreds of poor English women and children as wool-spinners, funded their own poor relief, mustered armed companies against the 1588 Spanish Armada, and gradually intermarried with Kentish neighbours.",
           "isReversed": false,
           "concept_widget": {
@@ -9153,7 +9116,7 @@ export default {
                 "title": "Three-Generation Integration"
               }
             ],
-            "prose_hash": "a0e295658e5e"
+            "prose_hash": "3fb48bd30948"
           }
         }
       ],
@@ -9172,7 +9135,7 @@ export default {
           "trigger": "6 July 1561 Royal Letters Patent, licensing twenty-five Stranger households to revive Sandwich.",
           "desc": "Sandwich and Canterbury in the sixteenth century • experiences of Flemish and Walloon migrants • 1561 Letters Patent",
           "connective": "Turned a decaying Kentish Cinque Port with a silting river into England’s pioneer hub for Protestant cloth refugees.",
-          "prose_hash": "e2fecbb9b2"
+          "prose_hash": "e6dfa88b58"
         },
         {
           "stage": 2,
@@ -9188,7 +9151,7 @@ export default {
           "trigger": "Cloth Seals & celery/carrot Horticulture, making Sandwich cloth famous across Europe.",
           "desc": "role in the local economy • bays and says • market gardening • one-third of Sandwich",
           "connective": "Multiplied town customs revenues and employment—even as rapid success alarmed Sandwich’s native shopkeepers.",
-          "prose_hash": "6d97186b81"
+          "prose_hash": "8d86d85aae"
         },
         {
           "stage": 3,
@@ -9203,8 +9166,8 @@ export default {
           "tag": "⚖️ SANDWICH RETAIL RESTRICTIONS",
           "trigger": "1569 & 1581–82 Civic Decrees, restricting Strangers strictly to wholesale cloth, bays, and fishing.",
           "desc": "tailors & cobblers • 1581 retail ban • Privy Council • onward migration",
-          "connective": "Enforced Privy Council rules restricting Sandwich Strangers strictly to new draperies and fishing, pushing retail families toward Canterbury.",
-          "prose_hash": "75c7262a81"
+          "connective": "Demonstrated that townfolk welcomed new export crafts eagerly yet barred migrants from competing in everyday high-street trades.",
+          "prose_hash": "dc33018a2d"
         },
         {
           "stage": 4,
@@ -9220,7 +9183,7 @@ export default {
           "trigger": "1575 Articles of Agreement, inviting Walloon weavers from Winchelsea and Rye into Canterbury.",
           "desc": "Canterbury 1575 • Walloons • Cathedral crypt • silk & bombazine • 800 looms",
           "connective": "Filled houses left empty since Henry VIII destroyed Thomas Becket’s shrine and built a thriving silk-and-worsted hub.",
-          "prose_hash": "87baffd3e1"
+          "prose_hash": "734d597b4a"
         },
         {
           "stage": 5,
@@ -9236,7 +9199,7 @@ export default {
           "trigger": "1588 Armada Muster & Apprentice Training, proving Stranger loyalty and shared prosperity.",
           "desc": "English women spinners • 1588 Armada defence • self-relief • integration",
           "connective": "Turned initial suspicion into lasting respect as Kentish towns prospered and grandchildren spoke English.",
-          "prose_hash": "2dd568628e"
+          "prose_hash": "2349441049"
         }
       ],
       "causal_domino_spine": {
@@ -9254,7 +9217,7 @@ export default {
             "desc": "Sandwich and Canterbury in the sixteenth century • experiences of Flemish and Walloon migrants • 1561 Letters Patent",
             "connective": "Turned a decaying Kentish Cinque Port with a silting river into England’s pioneer hub for Protestant cloth refugees.",
             "question": "Why did Sandwich invite Flemish and Walloon migrants in July 1561?",
-            "prose_hash": "e2fecbb9b2"
+            "prose_hash": "e6dfa88b58"
           },
           {
             "step": 2,
@@ -9267,7 +9230,7 @@ export default {
             "desc": "role in the local economy • bays and says • market gardening • one-third of Sandwich",
             "connective": "Multiplied town customs revenues and employment—even as rapid success alarmed Sandwich’s native shopkeepers.",
             "question": "How did Flemish weavers and gardeners revive Sandwich’s local economy?",
-            "prose_hash": "6d97186b81"
+            "prose_hash": "8d86d85aae"
           },
           {
             "step": 3,
@@ -9278,9 +9241,9 @@ export default {
             "tag": "⚖️ SANDWICH RETAIL RESTRICTIONS",
             "trigger": "1569 & 1581–82 Civic Decrees, restricting Strangers strictly to wholesale cloth, bays, and fishing.",
             "desc": "tailors & cobblers • 1581 retail ban • Privy Council • onward migration",
-            "connective": "Enforced Privy Council rules restricting Sandwich Strangers strictly to new draperies and fishing, pushing retail families toward Canterbury.",
+            "connective": "Demonstrated that townfolk welcomed new export crafts eagerly yet barred migrants from competing in everyday high-street trades.",
             "question": "Why did Sandwich’s council restrict Stranger trades in the 1580s?",
-            "prose_hash": "75c7262a81"
+            "prose_hash": "dc33018a2d"
           },
           {
             "step": 4,
@@ -9293,7 +9256,7 @@ export default {
             "desc": "Canterbury 1575 • Walloons • Cathedral crypt • silk & bombazine • 800 looms",
             "connective": "Filled houses left empty since Henry VIII destroyed Thomas Becket’s shrine and built a thriving silk-and-worsted hub.",
             "question": "How did Walloon migrants establish their community in Canterbury from 1575?",
-            "prose_hash": "87baffd3e1"
+            "prose_hash": "734d597b4a"
           },
           {
             "step": 5,
@@ -9306,7 +9269,7 @@ export default {
             "desc": "English women spinners • 1588 Armada defence • self-relief • integration",
             "connective": "Turned initial suspicion into lasting respect as Kentish towns prospered and grandchildren spoke English.",
             "question": "How did Walloon and Dutch Strangers benefit Kentish society by 1588?",
-            "prose_hash": "2dd568628e"
+            "prose_hash": "2349441049"
           }
         ]
       },
@@ -10357,8 +10320,7 @@ export default {
             "def": "Open royal charter issued by Queen Elizabeth I on 6 July 1561 licensing Sandwich to welc."
           }
         ]
-      },
-      "narrative_audio_pending": true
+      }
     },
     {
       "id": "lesson_8",
@@ -10401,11 +10363,11 @@ export default {
           "theme_heading": "Dragonnades & Revocation of the Edict of Nantes",
           "act_title": "Stage 1: Dragonnades & Revocation of the Edict of Nantes — Why did 50,000 Huguenots flee France for England in the 1680s?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> The experience of <strong>Huguenots</strong> in seventeenth century England began with rising fear across France. Since 1598 the Edict of Nantes had protected French Protestants. From 1681 Catholic King Louis XIV billeted violent dragoons in Protestant homes, launching <strong>dragonnades</strong> raids to force conversion.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In October 1685 Louis XIV revoked the <strong>Edict of Nantes</strong> completely. Protestant churches were demolished, ministers banished, and borders closed on pain of galley slavery. Slipping out at night in fishing boats, 40,000 to 50,000 French refugees reached England, bringing the very word ‘refugee’.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Tracing the experience of Huguenots in seventeenth century England begins with mounting religious terror across the Channel. Since 1598 the Edict of Nantes had protected French Protestants, called <strong>Huguenots</strong>. Seeking ‘one king, one law, one faith’, Catholic King Louis XIV billeted violent dragoons in Protestant homes from 1681. Those brutal raids, called <strong>dragonnades</strong>, bullied families into converting.",
+            "<span class=\"para-ref\">[1.2]</span> In October 1685 Louis XIV signed the Edict of Fontainebleau, revoking the <strong>Edict of Nantes</strong> completely. Protestant churches were demolished, ministers banished, and laypeople forbidden to leave France on pain of the galleys. Escaping at night inside fishing boats and wine casks, around 40,000 to 50,000 French <em>réfugiés</em> reached England, giving English the word <strong>refugee</strong>."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> The experience of <strong>Huguenots</strong> in seventeenth century England began with rising fear across France. Since 1598 the Edict of Nantes had protected French Protestants. From 1681 Catholic King Louis XIV billeted violent dragoons in Protestant homes, launching <strong>dragonnades</strong> raids to force conversion.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In October 1685 Louis XIV revoked the <strong>Edict of Nantes</strong> completely. Protestant churches were demolished, ministers banished, and borders closed on pain of galley slavery. Slipping out at night in fishing boats, 40,000 to 50,000 French refugees reached England, bringing the very word ‘refugee’.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> The experience of <strong>Huguenots</strong> in seventeenth century England began with rising fear across France. Since 1598 the Edict of Nantes had protected French Protestants. From 1681 Catholic King Louis XIV billeted violent dragoons in Protestant homes, launching <strong>dragonnades</strong> raids to force conversion.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In October 1685 Louis XIV revoked the <strong>Edict of Nantes</strong> completely. Protestant churches were demolished, ministers banished, and borders closed on pain of galley slavery. Slipping out at night in fishing boats, 40,000 to 50,000 French refugees reached England, bringing the very word ‘refugee’.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Tracing the experience of Huguenots in seventeenth century England begins with mounting religious terror across the Channel. Since 1598 the Edict of Nantes had protected French Protestants, called <strong>Huguenots</strong>. Seeking ‘one king, one law, one faith’, Catholic King Louis XIV billeted violent dragoons in Protestant homes from 1681. Those brutal raids, called <strong>dragonnades</strong>, bullied families into converting.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In October 1685 Louis XIV signed the Edict of Fontainebleau, revoking the <strong>Edict of Nantes</strong> completely. Protestant churches were demolished, ministers banished, and laypeople forbidden to leave France on pain of the galleys. Escaping at night inside fishing boats and wine casks, around 40,000 to 50,000 French <em>réfugiés</em> reached England, giving English the word <strong>refugee</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Tracing the experience of Huguenots in seventeenth century England begins with mounting religious terror across the Channel. Since 1598 the Edict of Nantes had protected French Protestants, called <strong>Huguenots</strong>. Seeking ‘one king, one law, one faith’, Catholic King Louis XIV billeted violent dragoons in Protestant homes from 1681. Those brutal raids, called <strong>dragonnades</strong>, bullied families into converting.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In October 1685 Louis XIV signed the Edict of Fontainebleau, revoking the <strong>Edict of Nantes</strong> completely. Protestant churches were demolished, ministers banished, and laypeople forbidden to leave France on pain of the galleys. Escaping at night inside fishing boats and wine casks, around 40,000 to 50,000 French <em>réfugiés</em> reached England, giving English the word <strong>refugee</strong>.</p>",
           "level_4": "After billeting brutal dragoons in Protestant homes from 1681 (‘dragonnades’), Catholic King Louis XIV revoked the Edict of Nantes in October 1685, demolishing Protestant churches and driving 40,000–50,000 Huguenots to escape to England.",
           "isReversed": false,
           "image": "/images/migrants_britain/l08_b1_revocation_edict_nantes_1685.jpg",
@@ -10420,11 +10382,11 @@ export default {
           "theme_heading": "Free Denization, Public Sympathy & the Royal Bounty",
           "act_title": "Stage 2: Free Denization, Public Sympathy & the Royal Bounty — How did English kings and the Royal Bounty assist arriving Huguenots?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Arriving Huguenots won huge sympathy across Protestant England. Already in 1681 King Charles II offered free <strong>Letters of Denization</strong> and duty-free entry for tools. Ironically, when the 1685 crisis hit, Catholic King <strong>James II</strong> admired Louis XIV privately yet feared outraged Protestant opinion.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Pushed by graphic pamphlets and bishops, James II allowed nationwide church collections called the <strong>Royal Bounty</strong>, raising £40,000 to £64,000+ across parishes. After 1688 Protestant rulers <strong>William III and Mary II</strong> added £16,000 yearly grants and funded London’s <em>La Soupe</em> charity kitchens.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Arriving Huguenots met extraordinary public sympathy across Protestant England. Already in 1681 King Charles II had offered fleeing families free <strong>Letters of Denization</strong> and duty-free entry for looms and tools. Ironically, when the 1685 Revocation struck, England’s new monarch was Catholic <strong>James II</strong>. Although James admired Louis XIV privately, he dared not defy outraged Protestant opinion.",
+            "<span class=\"para-ref\">[2.2]</span> Pressured by bishops and graphic pamphlets describing the dragonnades, James II authorised nationwide church collections called the <strong>Royal Bounty</strong>. Ordinary English parishes donated over £40,000 in 1686–87, rising past £64,000. After 1688 Protestant monarchs <strong>William III and Mary II</strong> added £16,000 yearly grants to buy looms and fund London’s <em>La Soupe</em> charity kitchens."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Arriving Huguenots won huge sympathy across Protestant England. Already in 1681 King Charles II offered free <strong>Letters of Denization</strong> and duty-free entry for tools. Ironically, when the 1685 crisis hit, Catholic King <strong>James II</strong> admired Louis XIV privately yet feared outraged Protestant opinion.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Pushed by graphic pamphlets and bishops, James II allowed nationwide church collections called the <strong>Royal Bounty</strong>, raising £40,000 to £64,000+ across parishes. After 1688 Protestant rulers <strong>William III and Mary II</strong> added £16,000 yearly grants and funded London’s <em>La Soupe</em> charity kitchens.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Arriving Huguenots won huge sympathy across Protestant England. Already in 1681 King Charles II offered free <strong>Letters of Denization</strong> and duty-free entry for tools. Ironically, when the 1685 crisis hit, Catholic King <strong>James II</strong> admired Louis XIV privately yet feared outraged Protestant opinion.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Pushed by graphic pamphlets and bishops, James II allowed nationwide church collections called the <strong>Royal Bounty</strong>, raising £40,000 to £64,000+ across parishes. After 1688 Protestant rulers <strong>William III and Mary II</strong> added £16,000 yearly grants and funded London’s <em>La Soupe</em> charity kitchens.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Arriving Huguenots met extraordinary public sympathy across Protestant England. Already in 1681 King Charles II had offered fleeing families free <strong>Letters of Denization</strong> and duty-free entry for looms and tools. Ironically, when the 1685 Revocation struck, England’s new monarch was Catholic <strong>James II</strong>. Although James admired Louis XIV privately, he dared not defy outraged Protestant opinion.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Pressured by bishops and graphic pamphlets describing the dragonnades, James II authorised nationwide church collections called the <strong>Royal Bounty</strong>. Ordinary English parishes donated over £40,000 in 1686–87, rising past £64,000. After 1688 Protestant monarchs <strong>William III and Mary II</strong> added £16,000 yearly grants to buy looms and fund London’s <em>La Soupe</em> charity kitchens.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Arriving Huguenots met extraordinary public sympathy across Protestant England. Already in 1681 King Charles II had offered fleeing families free <strong>Letters of Denization</strong> and duty-free entry for looms and tools. Ironically, when the 1685 Revocation struck, England’s new monarch was Catholic <strong>James II</strong>. Although James admired Louis XIV privately, he dared not defy outraged Protestant opinion.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Pressured by bishops and graphic pamphlets describing the dragonnades, James II authorised nationwide church collections called the <strong>Royal Bounty</strong>. Ordinary English parishes donated over £40,000 in 1686–87, rising past £64,000. After 1688 Protestant monarchs <strong>William III and Mary II</strong> added £16,000 yearly grants to buy looms and fund London’s <em>La Soupe</em> charity kitchens.</p>",
           "level_4": "Shocked by French Catholic cruelty, Charles II offered free denization in 1681, even Catholic James II permitted national church collections raising £40,000–£64,000 (the Royal Bounty), and Protestant William III expanded royal pensions after 1688.",
           "isReversed": true,
           "image": "/images/migrants_britain/l08_b2_fournier_street_weavers_lofts.jpg",
@@ -10439,11 +10401,11 @@ export default {
           "theme_heading": "Spitalfields Silk, Soho Luxury & Provincial Hubs",
           "act_title": "Stage 3: Spitalfields Silk, Soho Luxury & Provincial Hubs — Where did Huguenots settle in London and across provincial England?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Roughly half of England’s Huguenots chose London suburbs lying just outside City guild limits. East of Bishopsgate, 15,000–20,000 silk-weavers filled <strong>Spitalfields</strong>, setting looms beneath wide attic windows on Fournier Street. Westward in <strong>Soho</strong>, Huguenot watchmakers, silversmiths, and gunsmiths served noble townhouses.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Over thirty French chapels and the 1718 hospital <em>La Providence</em> anchored London life. Thousands more joined older Walloon churches in <strong>Canterbury</strong> and Norwich. In Wandsworth, refugees made fine beaver-felt hats (even worn by Catholic cardinals), while others wove sailcloth in Ipswich or blew glass in Bristol.</p>"
+            "<span class=\"para-ref\">[3.1]</span> Roughly half of England’s 50,000 Huguenots settled in London suburbs just outside City guild limits. East of Bishopsgate, 15,000 to 20,000 weavers turned <strong>Spitalfields</strong> into Europe’s rival to Lyon, fitting looms beneath wide attic windows on Fournier Street. Westwards in <strong>Soho</strong>, Huguenot silversmiths, watchmakers, gunsmiths, and opticians served aristocratic townhouses.",
+            "<span class=\"para-ref\">[3.2]</span> Over thirty French Protestant churches and the 1718 hospital <em>La Providence</em> anchored London community life. Thousands more settled in provincial ports and cloth towns, joining Walloon congregations in <strong>Canterbury</strong> and Norwich. Along the River Wandle in Wandsworth, Huguenots made beaver-felt hats, while others wove naval sailcloth in Ipswich and blew glass in <strong>Bristol</strong>. Mutual friendly societies cushioned families against illness and unemployment."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Roughly half of England’s Huguenots chose London suburbs lying just outside City guild limits. East of Bishopsgate, 15,000–20,000 silk-weavers filled <strong>Spitalfields</strong>, setting looms beneath wide attic windows on Fournier Street. Westward in <strong>Soho</strong>, Huguenot watchmakers, silversmiths, and gunsmiths served noble townhouses.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Over thirty French chapels and the 1718 hospital <em>La Providence</em> anchored London life. Thousands more joined older Walloon churches in <strong>Canterbury</strong> and Norwich. In Wandsworth, refugees made fine beaver-felt hats (even worn by Catholic cardinals), while others wove sailcloth in Ipswich or blew glass in Bristol.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Roughly half of England’s Huguenots chose London suburbs lying just outside City guild limits. East of Bishopsgate, 15,000–20,000 silk-weavers filled <strong>Spitalfields</strong>, setting looms beneath wide attic windows on Fournier Street. Westward in <strong>Soho</strong>, Huguenot watchmakers, silversmiths, and gunsmiths served noble townhouses.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Over thirty French chapels and the 1718 hospital <em>La Providence</em> anchored London life. Thousands more joined older Walloon churches in <strong>Canterbury</strong> and Norwich. In Wandsworth, refugees made fine beaver-felt hats (even worn by Catholic cardinals), while others wove sailcloth in Ipswich or blew glass in Bristol.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Roughly half of England’s 50,000 Huguenots settled in London suburbs just outside City guild limits. East of Bishopsgate, 15,000 to 20,000 weavers turned <strong>Spitalfields</strong> into Europe’s rival to Lyon, fitting looms beneath wide attic windows on Fournier Street. Westwards in <strong>Soho</strong>, Huguenot silversmiths, watchmakers, gunsmiths, and opticians served aristocratic townhouses.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Over thirty French Protestant churches and the 1718 hospital <em>La Providence</em> anchored London community life. Thousands more settled in provincial ports and cloth towns, joining Walloon congregations in <strong>Canterbury</strong> and Norwich. Along the River Wandle in Wandsworth, Huguenots made beaver-felt hats, while others wove naval sailcloth in Ipswich and blew glass in <strong>Bristol</strong>. Mutual friendly societies cushioned families against illness and unemployment.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Roughly half of England’s 50,000 Huguenots settled in London suburbs just outside City guild limits. East of Bishopsgate, 15,000 to 20,000 weavers turned <strong>Spitalfields</strong> into Europe’s rival to Lyon, fitting looms beneath wide attic windows on Fournier Street. Westwards in <strong>Soho</strong>, Huguenot silversmiths, watchmakers, gunsmiths, and opticians served aristocratic townhouses.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Over thirty French Protestant churches and the 1718 hospital <em>La Providence</em> anchored London community life. Thousands more settled in provincial ports and cloth towns, joining Walloon congregations in <strong>Canterbury</strong> and Norwich. Along the River Wandle in Wandsworth, Huguenots made beaver-felt hats, while others wove naval sailcloth in Ipswich and blew glass in <strong>Bristol</strong>. Mutual friendly societies cushioned families against illness and unemployment.</p>",
           "level_4": "Roughly half settled in London—weaving silk in Spitalfields and crafting silver, guns, watches, and books in Soho, served by over thirty French churches—while others boosted Canterbury, Norwich, Bristol, Plymouth, Exeter, and Wandsworth.",
           "isReversed": false,
           "concept_widget": {
@@ -10474,7 +10436,7 @@ export default {
             "eyebrow": "Geography of Settlement",
             "title": "Where 50,000 Huguenots Settled After 1685",
             "placement": "stage",
-            "prose_hash": "eedeebd27e2f"
+            "prose_hash": "b2da0717273d"
           }
         },
         {
@@ -10485,11 +10447,11 @@ export default {
           "theme_heading": "Transforming Silk, Silver, Science & Finance",
           "act_title": "Stage 4: Transforming Silk, Silver, Science & Finance — How did Huguenot skills transform British industry, science, and finance?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Historians call 1685 France’s ‘brain drain’ and Britain’s industrial windfall. Earlier Britain imported fine silk, paper, and hats from France; within thirty years English silk exports rose twentyfold. Chartered in 1692, the Royal Lustring Company and master weaver James Leman led European silk fashion.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In Soho, <strong>Paul de Lamerie</strong> led British Rococo silverwork, while Henri de Portal crafted Bank of England banknote paper. Mathematician <strong>Abraham de Moivre</strong> joined the Royal Society beside Sir Isaac Newton. Huguenot investors even subscribed £104,000 to launch the 1694 Bank of England.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Economists call 1685 France’s self-inflicted ‘brain drain’ and Britain’s industrial windfall. Before 1685 Britons imported glossy French silks (‘lustrings’), fine hats, and white paper; within thirty years English silk exports rose twentyfold. Chartered in 1692, the <strong>Royal Lustring Company</strong> ran thousands of looms, while Huguenot master <strong>James Leman</strong> set European silk fashion.",
+            "<span class=\"para-ref\">[4.2]</span> Across luxury crafts, Soho master <strong>Paul de Lamerie</strong> led British Rococo silverwork, and Wandsworth hatters even supplied Catholic cardinals’ hats. From 1724 <strong>Henri de Portal</strong> made watermarked Bank of England paper. Mathematician <strong>Abraham de Moivre</strong> joined the Royal Society, and four Huguenot regiments fought for William III. Huguenot investors also subscribed £104,000 to launch the 1694 Bank of England."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Historians call 1685 France’s ‘brain drain’ and Britain’s industrial windfall. Earlier Britain imported fine silk, paper, and hats from France; within thirty years English silk exports rose twentyfold. Chartered in 1692, the Royal Lustring Company and master weaver James Leman led European silk fashion.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In Soho, <strong>Paul de Lamerie</strong> led British Rococo silverwork, while Henri de Portal crafted Bank of England banknote paper. Mathematician <strong>Abraham de Moivre</strong> joined the Royal Society beside Sir Isaac Newton. Huguenot investors even subscribed £104,000 to launch the 1694 Bank of England.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Historians call 1685 France’s ‘brain drain’ and Britain’s industrial windfall. Earlier Britain imported fine silk, paper, and hats from France; within thirty years English silk exports rose twentyfold. Chartered in 1692, the Royal Lustring Company and master weaver James Leman led European silk fashion.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In Soho, <strong>Paul de Lamerie</strong> led British Rococo silverwork, while Henri de Portal crafted Bank of England banknote paper. Mathematician <strong>Abraham de Moivre</strong> joined the Royal Society beside Sir Isaac Newton. Huguenot investors even subscribed £104,000 to launch the 1694 Bank of England.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Economists call 1685 France’s self-inflicted ‘brain drain’ and Britain’s industrial windfall. Before 1685 Britons imported glossy French silks (‘lustrings’), fine hats, and white paper; within thirty years English silk exports rose twentyfold. Chartered in 1692, the <strong>Royal Lustring Company</strong> ran thousands of looms, while Huguenot master <strong>James Leman</strong> set European silk fashion.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Across luxury crafts, Soho master <strong>Paul de Lamerie</strong> led British Rococo silverwork, and Wandsworth hatters even supplied Catholic cardinals’ hats. From 1724 <strong>Henri de Portal</strong> made watermarked Bank of England paper. Mathematician <strong>Abraham de Moivre</strong> joined the Royal Society, and four Huguenot regiments fought for William III. Huguenot investors also subscribed £104,000 to launch the 1694 Bank of England.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Economists call 1685 France’s self-inflicted ‘brain drain’ and Britain’s industrial windfall. Before 1685 Britons imported glossy French silks (‘lustrings’), fine hats, and white paper; within thirty years English silk exports rose twentyfold. Chartered in 1692, the <strong>Royal Lustring Company</strong> ran thousands of looms, while Huguenot master <strong>James Leman</strong> set European silk fashion.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Across luxury crafts, Soho master <strong>Paul de Lamerie</strong> led British Rococo silverwork, and Wandsworth hatters even supplied Catholic cardinals’ hats. From 1724 <strong>Henri de Portal</strong> made watermarked Bank of England paper. Mathematician <strong>Abraham de Moivre</strong> joined the Royal Society, and four Huguenot regiments fought for William III. Huguenot investors also subscribed £104,000 to launch the 1694 Bank of England.</p>",
           "level_4": "Huguenots multiplied English silk exports twentyfold via the Royal Lustring Company and designers like James Leman, revolutionised silver (Paul de Lamerie), watches, and banknote paper (Henri de Portal), elected fellows to the Royal Society, and invested £104,000 in the Bank of England.",
           "isReversed": true,
           "image": "/images/migrants_britain/l08_b4_spitalfields_rococo_silk_1745.jpg",
@@ -10504,11 +10466,11 @@ export default {
           "theme_heading": "Mild Friction & Rapid Protestant Assimilation",
           "act_title": "Stage 5: Mild Friction & Rapid Protestant Assimilation — Why did Huguenots assimilate so smoothly within three generations?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Occasional pay grumbles appeared among ribbon-weavers, yet violent clashes stayed rare. London’s Weavers’ Company admitted French masters smoothly. In 1712 Tory MPs repealed the 1709 Naturalisation Act, fearing Dissenters voted Whig after poor German ‘Palatines’ landed, yet Britons admired fellow Protestants.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Within three generations <strong>Huguenots</strong> assimilated smoothly: grandchildren spoke English, intermarried, and translated surnames like <em>Le Blanc</em> to White and <em>Chevalier</em> to Knight. On Brick Lane, the 1743 chapel later became an Ashkenazi synagogue and a Bangladeshi mosque, standing as proof of Spitalfields refugee history.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Occasional friction still appeared when English ribbon-weavers feared wage competition. In 1712 Tories also repealed the 1709 Naturalisation Act after destitute German ‘Palatines’ arrived and voters feared Dissenters backed rival Whigs. Yet anti-Huguenot violence was remarkably absent. London’s Weavers’ Company admitted French masters, and Britons admired fellow Protestants fighting Louis XIV.",
+            "<span class=\"para-ref\">[5.2]</span> Within three generations, French churches closed as grandchildren spoke English, intermarried, and translated surnames like <em>Le Blanc</em> to White and <em>Chevalier</em> to Knight. Yet on Brick Lane, the 1743 Huguenot chapel <em>La Neuve Église</em> endured. Centuries later it became an Ashkenazi synagogue and then a Bangladeshi mosque, embodying Spitalfields’s living history. Today its Fournier Street sundial still reminds passers-by of refugee resilience."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Occasional pay grumbles appeared among ribbon-weavers, yet violent clashes stayed rare. London’s Weavers’ Company admitted French masters smoothly. In 1712 Tory MPs repealed the 1709 Naturalisation Act, fearing Dissenters voted Whig after poor German ‘Palatines’ landed, yet Britons admired fellow Protestants.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Within three generations <strong>Huguenots</strong> assimilated smoothly: grandchildren spoke English, intermarried, and translated surnames like <em>Le Blanc</em> to White and <em>Chevalier</em> to Knight. On Brick Lane, the 1743 chapel later became an Ashkenazi synagogue and a Bangladeshi mosque, standing as proof of Spitalfields refugee history.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Occasional pay grumbles appeared among ribbon-weavers, yet violent clashes stayed rare. London’s Weavers’ Company admitted French masters smoothly. In 1712 Tory MPs repealed the 1709 Naturalisation Act, fearing Dissenters voted Whig after poor German ‘Palatines’ landed, yet Britons admired fellow Protestants.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Within three generations <strong>Huguenots</strong> assimilated smoothly: grandchildren spoke English, intermarried, and translated surnames like <em>Le Blanc</em> to White and <em>Chevalier</em> to Knight. On Brick Lane, the 1743 chapel later became an Ashkenazi synagogue and a Bangladeshi mosque, standing as proof of Spitalfields refugee history.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Occasional friction still appeared when English ribbon-weavers feared wage competition. In 1712 Tories also repealed the 1709 Naturalisation Act after destitute German ‘Palatines’ arrived and voters feared Dissenters backed rival Whigs. Yet anti-Huguenot violence was remarkably absent. London’s Weavers’ Company admitted French masters, and Britons admired fellow Protestants fighting Louis XIV.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Within three generations, French churches closed as grandchildren spoke English, intermarried, and translated surnames like <em>Le Blanc</em> to White and <em>Chevalier</em> to Knight. Yet on Brick Lane, the 1743 Huguenot chapel <em>La Neuve Église</em> endured. Centuries later it became an Ashkenazi synagogue and then a Bangladeshi mosque, embodying Spitalfields’s living history. Today its Fournier Street sundial still reminds passers-by of refugee resilience.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Occasional friction still appeared when English ribbon-weavers feared wage competition. In 1712 Tories also repealed the 1709 Naturalisation Act after destitute German ‘Palatines’ arrived and voters feared Dissenters backed rival Whigs. Yet anti-Huguenot violence was remarkably absent. London’s Weavers’ Company admitted French masters, and Britons admired fellow Protestants fighting Louis XIV.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Within three generations, French churches closed as grandchildren spoke English, intermarried, and translated surnames like <em>Le Blanc</em> to White and <em>Chevalier</em> to Knight. Yet on Brick Lane, the 1743 Huguenot chapel <em>La Neuve Église</em> endured. Centuries later it became an Ashkenazi synagogue and then a Bangladeshi mosque, embodying Spitalfields’s living history. Today its Fournier Street sundial still reminds passers-by of refugee resilience.</p>",
           "level_4": "Shared Protestant faith, fierce loyalty in Britain’s wars against Catholic Louis XIV, high-value skills, and self-help charities kept hostility minimal, leading Huguenots to anglicise names like Blanc to White and intermarry within two to three generations.",
           "isReversed": false,
           "concept_widget": {
@@ -10539,7 +10501,7 @@ export default {
             "outcome": "Violence was absent; names shifted to White or Knight, and Brick Lane’s 1743 chapel endures.",
             "title": "Why Was the Huguenot Experience Positive Overall?",
             "placement": "post_stage_5",
-            "prose_hash": "f358eaa2c9ab"
+            "prose_hash": "dd50dcf6cba3"
           }
         }
       ],
@@ -10558,7 +10520,7 @@ export default {
           "trigger": "October 1685 Revocation of the Edict of Nantes, outlawing Protestant worship across France.",
           "desc": "experience of Huguenots in seventeenth century England • dragonnades • 1685 Edict of Nantes • word ‘refugee’",
           "connective": "Drove 200,000 French Protestants into illegal exile—bringing 40,000–50,000 skilled ‘réfugiés’ across the Channel.",
-          "prose_hash": "aedbea312b"
+          "prose_hash": "163712b9bf"
         },
         {
           "stage": 2,
@@ -10574,7 +10536,7 @@ export default {
           "trigger": "1681 Denization Offer & £40,000–£64,000 Royal Bounty Collections, funding refugee resettlement.",
           "desc": "1681 free denization • Royal Bounty • James II dilemma • William III",
           "connective": "Turned anti-Catholic public sympathy into Britain’s first nationwide humanitarian fundraising campaign.",
-          "prose_hash": "6277e46a43"
+          "prose_hash": "0b33128fd9"
         },
         {
           "stage": 3,
@@ -10590,7 +10552,7 @@ export default {
           "trigger": "30+ London French Churches, anchoring silk weaving in Spitalfields and luxury crafts in Soho.",
           "desc": "Spitalfields silk • Soho silversmiths & watches • Canterbury, Norwich, Bristol & Plymouth",
           "connective": "Built thriving French-speaking urban neighbourhoods outside City guild limits alongside dynamic port settlements.",
-          "prose_hash": "eedeebd27e"
+          "prose_hash": "b2da071727"
         },
         {
           "stage": 4,
@@ -10606,7 +10568,7 @@ export default {
           "trigger": "Lustring Silk Patents & Royal Society Fellowship, multiplying British exports and science.",
           "desc": "Royal Lustring Co. • Paul de Lamerie • Henri de Portal • Royal Society",
           "connective": "Turned France’s catastrophic ‘brain drain’ into a twentyfold surge in English silk exports and world-class precision crafts.",
-          "prose_hash": "5f51f6ff1d"
+          "prose_hash": "05e8d0a267"
         },
         {
           "stage": 5,
@@ -10622,7 +10584,7 @@ export default {
           "trigger": "Guild Admissions & Shared Anti-French Patriotism, absorbing Huguenots smoothly within three generations.",
           "desc": "low hostility • 1712 Act repeal • anglicised names • Brick Lane legacy",
           "connective": "Closed the early modern era with Britain’s most celebrated refugee integration—leaving buildings in Spitalfields that would shelter future migrants.",
-          "prose_hash": "c98e9a7e44"
+          "prose_hash": "cb1c8e26b2"
         }
       ],
       "causal_domino_spine": {
@@ -10640,7 +10602,7 @@ export default {
             "desc": "experience of Huguenots in seventeenth century England • dragonnades • 1685 Edict of Nantes • word ‘refugee’",
             "connective": "Drove 200,000 French Protestants into illegal exile—bringing 40,000–50,000 skilled ‘réfugiés’ across the Channel.",
             "question": "Why did 50,000 Huguenots flee France for England in the 1680s?",
-            "prose_hash": "aedbea312b"
+            "prose_hash": "163712b9bf"
           },
           {
             "step": 2,
@@ -10653,7 +10615,7 @@ export default {
             "desc": "1681 free denization • Royal Bounty • James II dilemma • William III",
             "connective": "Turned anti-Catholic public sympathy into Britain’s first nationwide humanitarian fundraising campaign.",
             "question": "How did English kings and the Royal Bounty assist arriving Huguenots?",
-            "prose_hash": "6277e46a43"
+            "prose_hash": "0b33128fd9"
           },
           {
             "step": 3,
@@ -10666,7 +10628,7 @@ export default {
             "desc": "Spitalfields silk • Soho silversmiths & watches • Canterbury, Norwich, Bristol & Plymouth",
             "connective": "Built thriving French-speaking urban neighbourhoods outside City guild limits alongside dynamic port settlements.",
             "question": "Where did Huguenots settle in London and across provincial England?",
-            "prose_hash": "eedeebd27e"
+            "prose_hash": "b2da071727"
           },
           {
             "step": 4,
@@ -10679,7 +10641,7 @@ export default {
             "desc": "Royal Lustring Co. • Paul de Lamerie • Henri de Portal • Royal Society",
             "connective": "Turned France’s catastrophic ‘brain drain’ into a twentyfold surge in English silk exports and world-class precision crafts.",
             "question": "How did Huguenot skills transform British industry, science, and finance?",
-            "prose_hash": "5f51f6ff1d"
+            "prose_hash": "05e8d0a267"
           },
           {
             "step": 5,
@@ -10692,7 +10654,7 @@ export default {
             "desc": "low hostility • 1712 Act repeal • anglicised names • Brick Lane legacy",
             "connective": "Closed the early modern era with Britain’s most celebrated refugee integration—leaving buildings in Spitalfields that would shelter future migrants.",
             "question": "Why did Huguenots assimilate so smoothly within three generations?",
-            "prose_hash": "c98e9a7e44"
+            "prose_hash": "cb1c8e26b2"
           }
         ]
       },
@@ -11938,8 +11900,7 @@ export default {
             "def": "King Louis XIV’s October 1685 decree (Edict of Fontainebleau) abolishing all legal relig."
           }
         ]
-      },
-      "narrative_audio_pending": true
+      }
     },
     {
       "id": "lesson_9",
@@ -11953,9 +11914,9 @@ export default {
       "prefix": "KT 3.1",
       "thematic_strand": "Industrialisation, Empire & Civil Liberties",
       "title": "KT 3.1: Industrialisation, Empire, Transatlantic Slavery & Reasons for Migration, c1700–c1900",
-      "enquiry": "Why did industry, empire, and liberties expand migration to Britain, 1700–1900?",
-      "enquiryQuestion": "Why did industry, empire, and liberties expand migration to Britain, 1700–1900?",
-      "enquiry_question": "Why did industry, empire, and liberties expand migration to Britain, 1700–1900?",
+      "enquiry": "Why did industrialisation, transatlantic slavery, Empire, and expanding civil liberties transform migration to Britain between c1700 and c1900?",
+      "enquiryQuestion": "Why did industrialisation, transatlantic slavery, Empire, and expanding civil liberties transform migration to Britain between c1700 and c1900?",
+      "enquiry_question": "Why did industrialisation, transatlantic slavery, Empire, and expanding civil liberties transform migration to Britain between c1700 and c1900?",
       "specification_anchor": "3.1 The context for migration: change and continuity in reasons for migration and patterns of settlement, including migrants from Ireland, Europe and the Empire; the changing context of British society: changing social structures, the Industrial Revolution, urbanisation, transatlantic slavery, the growth of the British Empire and civil liberties.",
       "card_image": "/images/migrants_britain/l09_banner_canning_dock_liverpool.jpg",
       "card_position": "center center",
@@ -11982,11 +11943,11 @@ export default {
           "theme_heading": "The Industrial Revolution, Urbanisation & Mass Labour",
           "act_title": "Stage 1: The Industrial Revolution, Urbanisation & Mass Labour — How did the Industrial Revolution transform the scale of migration to Britain?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across 1700–1900, <strong>change and continuity</strong> shaped Britain’s <strong>reasons for migration</strong>. Work and refuge stayed vital drivers, yet the <strong>changing context of British society</strong> multiplied speed and scale. Steamships, railways, and cheap Irish Sea deck tickets cut days off sea travel.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Driven by the <strong>Industrial Revolution</strong> and fast <strong>urbanisation</strong>, booming mill towns, coal valleys, and docks demanded huge armies of workers. Under <strong>changing social structures</strong>, migrants from Ireland, Europe, and the Empire arrived. By 1861 over 805,000 Irish-born residents lived across Britain.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Between 1700 and 1900, clear <strong>change and continuity</strong> shaped the <strong>reasons for migration</strong> to Britain. Jobs and safety from persecution remained powerful motives, just as in earlier eras. Yet the <strong>changing context of British society</strong> transformed the scale and speed of movement. Steamships, railways, and cheap Irish Sea deck tickets replaced slow sailing vessels.",
+            "<span class=\"para-ref\">[1.2]</span> Driven by the <strong>Industrial Revolution</strong> and rapid <strong>urbanisation</strong>, booming mill towns, coal valleys, and docks demanded huge armies of workers. New <strong>changing social structures</strong> replaced rural manor life with factory owners and wage earners. Hundreds of thousands of migrants from Ireland, Europe and the Empire arrived. By 1861, over 805,000 Irish-born residents lived across Britain."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across 1700–1900, <strong>change and continuity</strong> shaped Britain’s <strong>reasons for migration</strong>. Work and refuge stayed vital drivers, yet the <strong>changing context of British society</strong> multiplied speed and scale. Steamships, railways, and cheap Irish Sea deck tickets cut days off sea travel.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Driven by the <strong>Industrial Revolution</strong> and fast <strong>urbanisation</strong>, booming mill towns, coal valleys, and docks demanded huge armies of workers. Under <strong>changing social structures</strong>, migrants from Ireland, Europe, and the Empire arrived. By 1861 over 805,000 Irish-born residents lived across Britain.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across 1700–1900, <strong>change and continuity</strong> shaped Britain’s <strong>reasons for migration</strong>. Work and refuge stayed vital drivers, yet the <strong>changing context of British society</strong> multiplied speed and scale. Steamships, railways, and cheap Irish Sea deck tickets cut days off sea travel.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Driven by the <strong>Industrial Revolution</strong> and fast <strong>urbanisation</strong>, booming mill towns, coal valleys, and docks demanded huge armies of workers. Under <strong>changing social structures</strong>, migrants from Ireland, Europe, and the Empire arrived. By 1861 over 805,000 Irish-born residents lived across Britain.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Between 1700 and 1900, clear <strong>change and continuity</strong> shaped the <strong>reasons for migration</strong> to Britain. Jobs and safety from persecution remained powerful motives, just as in earlier eras. Yet the <strong>changing context of British society</strong> transformed the scale and speed of movement. Steamships, railways, and cheap Irish Sea deck tickets replaced slow sailing vessels.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Driven by the <strong>Industrial Revolution</strong> and rapid <strong>urbanisation</strong>, booming mill towns, coal valleys, and docks demanded huge armies of workers. New <strong>changing social structures</strong> replaced rural manor life with factory owners and wage earners. Hundreds of thousands of migrants from Ireland, Europe and the Empire arrived. By 1861, over 805,000 Irish-born residents lived across Britain.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Between 1700 and 1900, clear <strong>change and continuity</strong> shaped the <strong>reasons for migration</strong> to Britain. Jobs and safety from persecution remained powerful motives, just as in earlier eras. Yet the <strong>changing context of British society</strong> transformed the scale and speed of movement. Steamships, railways, and cheap Irish Sea deck tickets replaced slow sailing vessels.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Driven by the <strong>Industrial Revolution</strong> and rapid <strong>urbanisation</strong>, booming mill towns, coal valleys, and docks demanded huge armies of workers. New <strong>changing social structures</strong> replaced rural manor life with factory owners and wage earners. Hundreds of thousands of migrants from Ireland, Europe and the Empire arrived. By 1861, over 805,000 Irish-born residents lived across Britain.</p>",
           "level_4": "Between c1750 and 1900, the Industrial Revolution and rapid urbanisation created insatiable demand for canal, railway, coal, and cotton-mill workers, drawing hundreds of thousands of migrants from Ireland, Europe, and the Empire.",
           "isReversed": false,
           "concept_widget": {
@@ -12018,7 +11979,7 @@ export default {
             "title": "How Drivers of Migration Shifted (c1700–c1900)",
             "placement": "post_stage_5",
             "continuity_anchor": "Across 1700–1900, finding paid work and escaping persecution remained the same core motives as in earlier centuries.",
-            "prose_hash": "650787061399"
+            "prose_hash": "ce6c5e5361d9"
           }
         },
         {
@@ -12029,11 +11990,11 @@ export default {
           "theme_heading": "Transatlantic Slavery, Somerset (1772) & Black Britons",
           "act_title": "Stage 2: Transatlantic Slavery, Somerset (1772) & Black Britons — How did transatlantic slavery and the 1772 ruling shape Black life in London?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Throughout the 1700s Britain led <strong>transatlantic slavery</strong>, carrying three million captive Africans to colonies. Sea captains brought African children and servants to London, Bristol, and Liverpool. After 1783, freed <strong>Black Loyalists</strong> reached London, bringing Britain’s Black community to 10,000–15,000 people.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Many servants escaped and formed London aid groups. In 1772 escaped servant <strong>James Somerset</strong> fought forced deportation to Jamaica. Lord Chief Justice Mansfield ruled English law gave masters no right to deport someone into slavery. Freed writer <strong>Olaudah Equiano</strong> toured Britain backing 1807 and 1833 abolition laws.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Throughout the eighteenth century, Britain dominated <strong>transatlantic slavery</strong>, shipping over three million captive Africans to colonial plantations. Returning planters and sea captains brought enslaved African children and domestic servants to London, Bristol, and Liverpool. After the American War of Independence ended in 1783, over a thousand freed <strong>Black Loyalists</strong> reached London, lifting Britain’s Black population to around 15,000.",
+            "<span class=\"para-ref\">[2.2]</span> Many African servants escaped and built mutual networks in London. In 1772 escaped servant <strong>James Somerset</strong>, backed by Granville Sharp, fought forced deportation to Jamaica. Chief Justice <strong>Lord Mansfield</strong> ruled English law gave masters no right to deport someone into colonial slavery. Freed writers <strong>Olaudah Equiano</strong> and Ignatius Sancho then rallied mass support for the 1807 and 1833 abolition Acts."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Throughout the 1700s Britain led <strong>transatlantic slavery</strong>, carrying three million captive Africans to colonies. Sea captains brought African children and servants to London, Bristol, and Liverpool. After 1783, freed <strong>Black Loyalists</strong> reached London, bringing Britain’s Black community to 10,000–15,000 people.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Many servants escaped and formed London aid groups. In 1772 escaped servant <strong>James Somerset</strong> fought forced deportation to Jamaica. Lord Chief Justice Mansfield ruled English law gave masters no right to deport someone into slavery. Freed writer <strong>Olaudah Equiano</strong> toured Britain backing 1807 and 1833 abolition laws.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Throughout the 1700s Britain led <strong>transatlantic slavery</strong>, carrying three million captive Africans to colonies. Sea captains brought African children and servants to London, Bristol, and Liverpool. After 1783, freed <strong>Black Loyalists</strong> reached London, bringing Britain’s Black community to 10,000–15,000 people.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Many servants escaped and formed London aid groups. In 1772 escaped servant <strong>James Somerset</strong> fought forced deportation to Jamaica. Lord Chief Justice Mansfield ruled English law gave masters no right to deport someone into slavery. Freed writer <strong>Olaudah Equiano</strong> toured Britain backing 1807 and 1833 abolition laws.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Throughout the eighteenth century, Britain dominated <strong>transatlantic slavery</strong>, shipping over three million captive Africans to colonial plantations. Returning planters and sea captains brought enslaved African children and domestic servants to London, Bristol, and Liverpool. After the American War of Independence ended in 1783, over a thousand freed <strong>Black Loyalists</strong> reached London, lifting Britain’s Black population to around 15,000.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Many African servants escaped and built mutual networks in London. In 1772 escaped servant <strong>James Somerset</strong>, backed by Granville Sharp, fought forced deportation to Jamaica. Chief Justice <strong>Lord Mansfield</strong> ruled English law gave masters no right to deport someone into colonial slavery. Freed writers <strong>Olaudah Equiano</strong> and Ignatius Sancho then rallied mass support for the 1807 and 1833 abolition Acts.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Throughout the eighteenth century, Britain dominated <strong>transatlantic slavery</strong>, shipping over three million captive Africans to colonial plantations. Returning planters and sea captains brought enslaved African children and domestic servants to London, Bristol, and Liverpool. After the American War of Independence ended in 1783, over a thousand freed <strong>Black Loyalists</strong> reached London, lifting Britain’s Black population to around 15,000.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Many African servants escaped and built mutual networks in London. In 1772 escaped servant <strong>James Somerset</strong>, backed by Granville Sharp, fought forced deportation to Jamaica. Chief Justice <strong>Lord Mansfield</strong> ruled English law gave masters no right to deport someone into colonial slavery. Freed writers <strong>Olaudah Equiano</strong> and Ignatius Sancho then rallied mass support for the 1807 and 1833 abolition Acts.</p>",
           "level_4": "Profits from transatlantic slavery brought around 10,000–15,000 African people to Georgian Britain as forced servants, runaway seamen, and 1783 Black Loyalists, while Lord Mansfield’s 1772 Somerset ruling ended forced removal back to colonial plantations.",
           "isReversed": true,
           "image": "/images/migrants_britain/l09_b2_ignatius_sancho_letters_1784.jpg",
@@ -12048,11 +12009,11 @@ export default {
           "theme_heading": "Growth of the British Empire — Lascars, Ayahs & Pioneers",
           "act_title": "Stage 3: Growth of the British Empire — Lascars, Ayahs & Pioneers — Why did the British Empire bring lascars and ayahs to Britain after 1869?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Gains in India from 1757 to 1858 fuelled the <strong>growth of the British Empire</strong> over 400 million subjects. Opening Egypt’s <strong>Suez Canal</strong> in 1869 halved steamship trips from India to Britain. Shipping lines hired tens of thousands of Asian and Yemeni <strong>lascars</strong> at fraction wages.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Returning officials also brought South Asian nannies called <strong>ayahs</strong> to tend children at sea. Left stranded in London without fares home, dismissed women found shelter and onward voyages at Hackney’s <strong>Ayahs’ Home</strong>. Pioneers like Sake Dean Mahomed and Oxford law student <strong>Cornelia Sorabji</strong> arrived too.</p>"
+            "<span class=\"para-ref\">[3.1]</span> East India conquests from 1757 and Crown rule over India from 1858 drove the <strong>growth of the British Empire</strong> across four hundred million subjects. Opening the <strong>Suez Canal</strong> in 1869 halved steamship voyages between Bombay and Britain. Shipping lines hired tens of thousands of Indian, Yemeni, and Somali <strong>lascars</strong> at fraction wages, often stranding them in cold British ports.",
+            "<span class=\"para-ref\">[3.2]</span> Returning colonial officials also brought hundreds of South Asian and Chinese nannies, called <strong>ayahs</strong>, to care for children at sea. Dismissed without return fares in London, women found shelter and onward voyages at Hackney’s <strong>Ayahs’ Home</strong>. Wealthier travellers arrived too, including entrepreneur <strong>Sake Dean Mahomed</strong>, Maharaja Duleep Singh, and Oxford law pioneer Cornelia Sorabji."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Gains in India from 1757 to 1858 fuelled the <strong>growth of the British Empire</strong> over 400 million subjects. Opening Egypt’s <strong>Suez Canal</strong> in 1869 halved steamship trips from India to Britain. Shipping lines hired tens of thousands of Asian and Yemeni <strong>lascars</strong> at fraction wages.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Returning officials also brought South Asian nannies called <strong>ayahs</strong> to tend children at sea. Left stranded in London without fares home, dismissed women found shelter and onward voyages at Hackney’s <strong>Ayahs’ Home</strong>. Pioneers like Sake Dean Mahomed and Oxford law student <strong>Cornelia Sorabji</strong> arrived too.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Gains in India from 1757 to 1858 fuelled the <strong>growth of the British Empire</strong> over 400 million subjects. Opening Egypt’s <strong>Suez Canal</strong> in 1869 halved steamship trips from India to Britain. Shipping lines hired tens of thousands of Asian and Yemeni <strong>lascars</strong> at fraction wages.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Returning officials also brought South Asian nannies called <strong>ayahs</strong> to tend children at sea. Left stranded in London without fares home, dismissed women found shelter and onward voyages at Hackney’s <strong>Ayahs’ Home</strong>. Pioneers like Sake Dean Mahomed and Oxford law student <strong>Cornelia Sorabji</strong> arrived too.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> East India conquests from 1757 and Crown rule over India from 1858 drove the <strong>growth of the British Empire</strong> across four hundred million subjects. Opening the <strong>Suez Canal</strong> in 1869 halved steamship voyages between Bombay and Britain. Shipping lines hired tens of thousands of Indian, Yemeni, and Somali <strong>lascars</strong> at fraction wages, often stranding them in cold British ports.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Returning colonial officials also brought hundreds of South Asian and Chinese nannies, called <strong>ayahs</strong>, to care for children at sea. Dismissed without return fares in London, women found shelter and onward voyages at Hackney’s <strong>Ayahs’ Home</strong>. Wealthier travellers arrived too, including entrepreneur <strong>Sake Dean Mahomed</strong>, Maharaja Duleep Singh, and Oxford law pioneer Cornelia Sorabji.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> East India conquests from 1757 and Crown rule over India from 1858 drove the <strong>growth of the British Empire</strong> across four hundred million subjects. Opening the <strong>Suez Canal</strong> in 1869 halved steamship voyages between Bombay and Britain. Shipping lines hired tens of thousands of Indian, Yemeni, and Somali <strong>lascars</strong> at fraction wages, often stranding them in cold British ports.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Returning colonial officials also brought hundreds of South Asian and Chinese nannies, called <strong>ayahs</strong>, to care for children at sea. Dismissed without return fares in London, women found shelter and onward voyages at Hackney’s <strong>Ayahs’ Home</strong>. Wealthier travellers arrived too, including entrepreneur <strong>Sake Dean Mahomed</strong>, Maharaja Duleep Singh, and Oxford law pioneer Cornelia Sorabji.</p>",
           "level_4": "As the growth of the British Empire brought India and global shipping lanes under British rule—especially after the 1869 Suez Canal opened—steamships hired tens of thousands of Indian lascar sailors while returning colonial families brought South Asian ayahs.",
           "isReversed": false,
           "image": "/images/migrants_britain/l09_b3_ayahs_home_hackney.jpg",
@@ -12067,11 +12028,11 @@ export default {
           "theme_heading": "Expanding Civil Liberties & European Political Asylum",
           "act_title": "Stage 4: Expanding Civil Liberties & European Political Asylum — How did expanding civil liberties draw political exiles to London after 1848?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Alongside factory pay, expanding <strong>civil liberties</strong> set Britain apart from autocratic Europe. Parliament passed the 1829 Catholic Relief Act and admitted Jewish MPs in 1858. Between 1826 and 1905 Britain kept zero peacetime passport checks and never deported one political refugee.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> When armies crushed Europe’s 1848 Revolutions, thousands of political exiles sailed to London. Italian patriot <strong>Giuseppe Mazzini</strong> ran a free school for Italian boys in Clerkenwell, while German writer <strong>Karl Marx</strong> moved to Soho in 1849 to write <em>Das Kapital</em>. After 1881 open borders sheltered 120,000 Russian Jews.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Alongside industrial jobs, expanding <strong>civil liberties</strong> set Victorian Britain apart from autocratic regimes in Russia, Prussia, and Austria. Parliament passed the <strong>Catholic Relief Act</strong> in 1829, admitted Jewish MPs in 1858, and widened male voting rights. Crucially, between 1826 and 1905 Britain enforced zero peacetime passport checks and deported not a single political refugee.",
+            "<span class=\"para-ref\">[4.2]</span> When royal armies crushed Europe’s <strong>1848 Revolutions</strong>, thousands of German, Italian, French, and Polish democrats fled to London. Italian patriot <strong>Giuseppe Mazzini</strong> organised Italian unity from Clerkenwell, while German thinker <strong>Karl Marx</strong> moved to Soho in 1849 to write <em>Das Kapital</em>. From 1881 onward, those same open borders rescued over 120,000 Jews fleeing Russian pogroms."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Alongside factory pay, expanding <strong>civil liberties</strong> set Britain apart from autocratic Europe. Parliament passed the 1829 Catholic Relief Act and admitted Jewish MPs in 1858. Between 1826 and 1905 Britain kept zero peacetime passport checks and never deported one political refugee.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> When armies crushed Europe’s 1848 Revolutions, thousands of political exiles sailed to London. Italian patriot <strong>Giuseppe Mazzini</strong> ran a free school for Italian boys in Clerkenwell, while German writer <strong>Karl Marx</strong> moved to Soho in 1849 to write <em>Das Kapital</em>. After 1881 open borders sheltered 120,000 Russian Jews.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Alongside factory pay, expanding <strong>civil liberties</strong> set Britain apart from autocratic Europe. Parliament passed the 1829 Catholic Relief Act and admitted Jewish MPs in 1858. Between 1826 and 1905 Britain kept zero peacetime passport checks and never deported one political refugee.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> When armies crushed Europe’s 1848 Revolutions, thousands of political exiles sailed to London. Italian patriot <strong>Giuseppe Mazzini</strong> ran a free school for Italian boys in Clerkenwell, while German writer <strong>Karl Marx</strong> moved to Soho in 1849 to write <em>Das Kapital</em>. After 1881 open borders sheltered 120,000 Russian Jews.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Alongside industrial jobs, expanding <strong>civil liberties</strong> set Victorian Britain apart from autocratic regimes in Russia, Prussia, and Austria. Parliament passed the <strong>Catholic Relief Act</strong> in 1829, admitted Jewish MPs in 1858, and widened male voting rights. Crucially, between 1826 and 1905 Britain enforced zero peacetime passport checks and deported not a single political refugee.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> When royal armies crushed Europe’s <strong>1848 Revolutions</strong>, thousands of German, Italian, French, and Polish democrats fled to London. Italian patriot <strong>Giuseppe Mazzini</strong> organised Italian unity from Clerkenwell, while German thinker <strong>Karl Marx</strong> moved to Soho in 1849 to write <em>Das Kapital</em>. From 1881 onward, those same open borders rescued over 120,000 Jews fleeing Russian pogroms.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Alongside industrial jobs, expanding <strong>civil liberties</strong> set Victorian Britain apart from autocratic regimes in Russia, Prussia, and Austria. Parliament passed the <strong>Catholic Relief Act</strong> in 1829, admitted Jewish MPs in 1858, and widened male voting rights. Crucially, between 1826 and 1905 Britain enforced zero peacetime passport checks and deported not a single political refugee.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> When royal armies crushed Europe’s <strong>1848 Revolutions</strong>, thousands of German, Italian, French, and Polish democrats fled to London. Italian patriot <strong>Giuseppe Mazzini</strong> organised Italian unity from Clerkenwell, while German thinker <strong>Karl Marx</strong> moved to Soho in 1849 to write <em>Das Kapital</em>. From 1881 onward, those same open borders rescued over 120,000 Jews fleeing Russian pogroms.</p>",
           "level_4": "Expanding civil liberties—including Catholic Emancipation (1829), Jewish MPs (1858), an uncensored press, and zero peacetime border restrictions between 1826 and 1905—made Britain a haven for European political exiles like Karl Marx and Giuseppe Mazzini.",
           "isReversed": true,
           "image": "/images/migrants_britain/l09_b4_chartist_meeting_kennington_1848.jpg",
@@ -12086,11 +12047,11 @@ export default {
           "theme_heading": "Patterns of Settlement Across Ports, Mills & Quarters",
           "act_title": "Stage 5: Patterns of Settlement Across Ports, Mills & Quarters — Where did different migrant communities settle across industrial Britain?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Industry spread <strong>patterns of settlement</strong> across industrial <strong>Britain</strong>, including northern cities, Scotland, and Wales. By 1851 over a fifth of Liverpool and Glasgow were Irish-born, beside Manchester and Dundee. German wool merchants built Bradford’s ‘Little Germany’, while Lithuanian miners worked Lanarkshire pits.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Steam shipping built multi-ethnic communities in port docklands too. Chinese sailors opened lodges in Liverpool and Limehouse. Somali, Yemeni, West African <strong>Kru</strong>, and Indian lascar crews raised families in Cardiff’s Tiger Bay and South Shields, while Eastern European Jewish tailors settled Whitechapel, Manchester, and Leeds.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Industrialisation spread <strong>patterns of settlement</strong> across northern England, Scotland, and Wales rather than the south-east alone. By 1851 over a fifth of Liverpool and nearly a fifth of Glasgow were Irish-born, alongside Manchester, Bradford, and Dundee. Meanwhile, German wool merchants built Bradford’s ‘Little Germany’, and Lithuanian miners settled Lanarkshire. Chain letters from relatives guided newcomers straight to factory towns.",
+            "<span class=\"para-ref\">[5.2]</span> Global steam shipping simultaneously anchored multi-ethnic communities in Britain’s docklands. Chinese seamen opened boarding houses in Liverpool’s Pitt Street and London’s Limehouse. Somali, Yemeni, West African <strong>Kru</strong>, and Indian lascar sailors built families in Cardiff’s Tiger Bay and South Shields. In London, Italians clustered in Clerkenwell while Ashkenazi Jews settled Whitechapel, Manchester, and Leeds."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Industry spread <strong>patterns of settlement</strong> across industrial <strong>Britain</strong>, including northern cities, Scotland, and Wales. By 1851 over a fifth of Liverpool and Glasgow were Irish-born, beside Manchester and Dundee. German wool merchants built Bradford’s ‘Little Germany’, while Lithuanian miners worked Lanarkshire pits.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Steam shipping built multi-ethnic communities in port docklands too. Chinese sailors opened lodges in Liverpool and Limehouse. Somali, Yemeni, West African <strong>Kru</strong>, and Indian lascar crews raised families in Cardiff’s Tiger Bay and South Shields, while Eastern European Jewish tailors settled Whitechapel, Manchester, and Leeds.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Industry spread <strong>patterns of settlement</strong> across industrial <strong>Britain</strong>, including northern cities, Scotland, and Wales. By 1851 over a fifth of Liverpool and Glasgow were Irish-born, beside Manchester and Dundee. German wool merchants built Bradford’s ‘Little Germany’, while Lithuanian miners worked Lanarkshire pits.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Steam shipping built multi-ethnic communities in port docklands too. Chinese sailors opened lodges in Liverpool and Limehouse. Somali, Yemeni, West African <strong>Kru</strong>, and Indian lascar crews raised families in Cardiff’s Tiger Bay and South Shields, while Eastern European Jewish tailors settled Whitechapel, Manchester, and Leeds.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Industrialisation spread <strong>patterns of settlement</strong> across northern England, Scotland, and Wales rather than the south-east alone. By 1851 over a fifth of Liverpool and nearly a fifth of Glasgow were Irish-born, alongside Manchester, Bradford, and Dundee. Meanwhile, German wool merchants built Bradford’s ‘Little Germany’, and Lithuanian miners settled Lanarkshire. Chain letters from relatives guided newcomers straight to factory towns.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Global steam shipping simultaneously anchored multi-ethnic communities in Britain’s docklands. Chinese seamen opened boarding houses in Liverpool’s Pitt Street and London’s Limehouse. Somali, Yemeni, West African <strong>Kru</strong>, and Indian lascar sailors built families in Cardiff’s Tiger Bay and South Shields. In London, Italians clustered in Clerkenwell while Ashkenazi Jews settled Whitechapel, Manchester, and Leeds.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Industrialisation spread <strong>patterns of settlement</strong> across northern England, Scotland, and Wales rather than the south-east alone. By 1851 over a fifth of Liverpool and nearly a fifth of Glasgow were Irish-born, alongside Manchester, Bradford, and Dundee. Meanwhile, German wool merchants built Bradford’s ‘Little Germany’, and Lithuanian miners settled Lanarkshire. Chain letters from relatives guided newcomers straight to factory towns.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Global steam shipping simultaneously anchored multi-ethnic communities in Britain’s docklands. Chinese seamen opened boarding houses in Liverpool’s Pitt Street and London’s Limehouse. Somali, Yemeni, West African <strong>Kru</strong>, and Indian lascar sailors built families in Cardiff’s Tiger Bay and South Shields. In London, Italians clustered in Clerkenwell while Ashkenazi Jews settled Whitechapel, Manchester, and Leeds.</p>",
           "level_4": "Patterns of settlement followed jobs and transport: Irish families clustered in Liverpool, Glasgow, Manchester, and London; lascars, Kru, and Chinese sailors lived in docklands like Cardiff and Limehouse; while Germans, Italians, and Jews settled in Bradford, Clerkenwell, and Whitechapel.",
           "isReversed": false,
           "concept_widget": {
@@ -12121,7 +12082,7 @@ export default {
             "eyebrow": "Settlement Geography",
             "title": "Where Migrants Settled Across Industrial Britain",
             "placement": "stage",
-            "prose_hash": "ab0f3fbfff67"
+            "prose_hash": "6505f7f07c8a"
           }
         }
       ],
@@ -12140,7 +12101,7 @@ export default {
           "trigger": "Steam-Powered Factories & Cheap Steamer Crossings, transforming migration scale.",
           "desc": "Industrial Revolution • urbanisation • changing social structures • Ireland",
           "connective": "Swelled migration from tens of thousands of skilled artisans into hundreds of thousands of industrial workers.",
-          "prose_hash": "08f2f24105"
+          "prose_hash": "7e56955470"
         },
         {
           "stage": 2,
@@ -12156,7 +12117,7 @@ export default {
           "trigger": "22 June 1772 Somerset Ruling, barring forced deportation of enslaved people from England.",
           "desc": "transatlantic slavery • Somerset Case 1772 • Equiano • Black Loyalists",
           "connective": "Turned Britain’s slave-trading wealth into a legal and literary battleground led by Black abolitionists in London.",
-          "prose_hash": "7216cf51f6"
+          "prose_hash": "ee1a58ee76"
         },
         {
           "stage": 3,
@@ -12172,7 +12133,7 @@ export default {
           "trigger": "East India Expansion & 1869 Suez Canal, multiplying Asian steamship crews and travellers.",
           "desc": "growth of the British Empire • lascars • ayahs • Suez Canal 1869",
           "connective": "Connected Indian, Yemeni, Chinese, and West African seafarers and students directly to British ports and universities.",
-          "prose_hash": "6cc2a939dc"
+          "prose_hash": "59aa56992b"
         },
         {
           "stage": 4,
@@ -12188,7 +12149,7 @@ export default {
           "trigger": "Zero Peace-Time Border Bans (1826–1905), making Victorian Britain Europe’s safest refuge.",
           "desc": "civil liberties • 1829 & 1858 Emancipation • Karl Marx • Mazzini",
           "connective": "Allowed persecuted European thinkers, trade unionists, and religious minorities to publish, worship, and enter Parliament.",
-          "prose_hash": "0d058963af"
+          "prose_hash": "843dca7991"
         },
         {
           "stage": 5,
@@ -12203,8 +12164,8 @@ export default {
           "tag": "🗺️ PATTERNS OF SETTLEMENT",
           "trigger": "Chain Migration Along Rail & Steam Routes, clustering newcomers near kin and work.",
           "desc": "patterns of settlement • docklands • mill towns • Soho & East End",
-          "connective": "Spread patterns of settlement across Britain’s mill towns, Welsh ports, and East End tailors.",
-          "prose_hash": "ab0f3fbfff"
+          "connective": "Mapped modern Britain’s multicultural geography across northern mill cities, Welsh coal ports, and London’s quarters.",
+          "prose_hash": "6505f7f07c"
         }
       ],
       "causal_domino_spine": {
@@ -12222,7 +12183,7 @@ export default {
             "desc": "Industrial Revolution • urbanisation • changing social structures • Ireland",
             "connective": "Swelled migration from tens of thousands of skilled artisans into hundreds of thousands of industrial workers.",
             "question": "How did the Industrial Revolution transform the scale of migration to Britain?",
-            "prose_hash": "08f2f24105"
+            "prose_hash": "7e56955470"
           },
           {
             "step": 2,
@@ -12235,7 +12196,7 @@ export default {
             "desc": "transatlantic slavery • Somerset Case 1772 • Equiano • Black Loyalists",
             "connective": "Turned Britain’s slave-trading wealth into a legal and literary battleground led by Black abolitionists in London.",
             "question": "How did transatlantic slavery and the 1772 ruling shape Black life in London?",
-            "prose_hash": "7216cf51f6"
+            "prose_hash": "ee1a58ee76"
           },
           {
             "step": 3,
@@ -12248,7 +12209,7 @@ export default {
             "desc": "growth of the British Empire • lascars • ayahs • Suez Canal 1869",
             "connective": "Connected Indian, Yemeni, Chinese, and West African seafarers and students directly to British ports and universities.",
             "question": "Why did the British Empire bring lascars and ayahs to Britain after 1869?",
-            "prose_hash": "6cc2a939dc"
+            "prose_hash": "59aa56992b"
           },
           {
             "step": 4,
@@ -12261,7 +12222,7 @@ export default {
             "desc": "civil liberties • 1829 & 1858 Emancipation • Karl Marx • Mazzini",
             "connective": "Allowed persecuted European thinkers, trade unionists, and religious minorities to publish, worship, and enter Parliament.",
             "question": "How did expanding civil liberties draw political exiles to London after 1848?",
-            "prose_hash": "0d058963af"
+            "prose_hash": "843dca7991"
           },
           {
             "step": 5,
@@ -12272,9 +12233,9 @@ export default {
             "tag": "🗺️ PATTERNS OF SETTLEMENT",
             "trigger": "Chain Migration Along Rail & Steam Routes, clustering newcomers near kin and work.",
             "desc": "patterns of settlement • docklands • mill towns • Soho & East End",
-            "connective": "Spread patterns of settlement across Britain’s mill towns, Welsh ports, and East End tailors.",
+            "connective": "Mapped modern Britain’s multicultural geography across northern mill cities, Welsh coal ports, and London’s quarters.",
             "question": "Where did different migrant communities settle across industrial Britain?",
-            "prose_hash": "ab0f3fbfff"
+            "prose_hash": "6505f7f07c"
           }
         ]
       },
@@ -12700,13 +12661,13 @@ export default {
           "question": "Between 1826 and the Aliens Act of 1905, how many peacetime refugees or migrants did the British government turn away at its borders?",
           "q": "Between 1826 and the Aliens Act of 1905, how many peacetime refugees or migrants did the British government turn away at its borders?",
           "options": [
-            "Zero—Britain kept zero peacetime passport checks and deported no political refugee",
+            "Zero—Victorian Britain operated unrestricted peacetime entry without passport checks",
             "Around 10,000 migrants turned back every single year",
             "Every non-Protestant arrival turned away at Dover Docks",
             "Anyone travelling into British ports without £500 in Bank of England gold and royal sureties"
           ],
-          "answer": "Zero—Britain kept zero peacetime passport checks and deported no political refugee",
-          "a": "Zero—Britain kept zero peacetime passport checks and deported no political refugee",
+          "answer": "Zero—Victorian Britain operated unrestricted peacetime entry without passport checks",
+          "a": "Zero—Victorian Britain operated unrestricted peacetime entry without passport checks",
           "explanation": "For nearly eighty years Victorian Britain prided itself on open-door asylum without border deportations."
         },
         {
@@ -13315,8 +13276,7 @@ export default {
             "def": "Forced capture and shipment of millions of Africans by British and European traders to w."
           }
         ]
-      },
-      "narrative_audio_pending": true
+      }
     },
     {
       "id": "lesson_10",
@@ -13330,9 +13290,9 @@ export default {
       "prefix": "KT 3.2",
       "thematic_strand": "Media, Orientalism, Industry & Politics",
       "title": "KT 3.2: Migrant Experience & Impact — Hostility, Orientalism, Industry & Politics, c1700–c1900",
-      "enquiry": "How did press, authorities, and prejudice shape migrant life in Victorian Britain?",
-      "enquiryQuestion": "How did press, authorities, and prejudice shape migrant life in Victorian Britain?",
-      "enquiry_question": "How did press, authorities, and prejudice shape migrant life in Victorian Britain?",
+      "enquiry": "How did relations with the existing population, the press, and the state shape migrant life—and how did migrants reshape Victorian Britain?",
+      "enquiryQuestion": "How did relations with the existing population, the press, and the state shape migrant life—and how did migrants reshape Victorian Britain?",
+      "enquiry_question": "How did relations with the existing population, the press, and the state shape migrant life—and how did migrants reshape Victorian Britain?",
       "specification_anchor": "3.2 The experience and impact of migrants: the experience of migrants in Britain: their relations with the authorities and the existing population, including the role of the media; the impact of migrants in Britain, including culture, trade and industry, politics and the urban environment.",
       "card_image": "/images/migrants_britain/l10_banner_st_peters_italian_church_clerkenwell.jpg",
       "card_position": "center center",
@@ -13359,11 +13319,11 @@ export default {
           "theme_heading": "Hostile Press, Anti-Irish Riots & Imperial Orientalism",
           "act_title": "Stage 1: Hostile Press, Anti-Irish Riots & Imperial Orientalism — How did print media and Orientalism shape Victorian views of migrants?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Victorian cities blended open borders with hard street bias for the <strong>experience of migrants in Britain</strong>. Under harsh <strong>relations with the authorities</strong>, the 1823 Merchant Shipping Act denied Indian lascars British sailor status, fraction wages, and barred settlement. Police also watched Irish streets after 1867 Fenian bombings.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Tensions with the <strong>existing population</strong> sparked the June 1852 Stockport riots over wages and anti-Catholicism, wrecking two Catholic chapels. Cheap print <strong>media</strong> like <em>Punch</em> drew apelike Irish caricatures. Imperial displays also promoted Edward Said’s <strong>Orientalism</strong>, depicting Asian societies as exotic, passive, and inferior to justify colonial rule.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Across Victorian cities, the <strong>experience of migrants in Britain</strong> mixed open-border laws with sharp street and legal inequality. While <strong>relations with the authorities</strong> avoided border checks until 1905, the 1823 Merchant Shipping Act denied Indian lascars British sailor status. Shipowners paid lascars fraction wages and barred settlement. Police also watched Irish districts closely after 1867 Fenian bombings.",
+            "<span class=\"para-ref\">[1.2]</span> Friction with the <strong>existing population</strong> flared over wages and anti-Catholicism, as in the 1852 <strong>Stockport riots</strong> when two Catholic chapels were wrecked. Cheap print <strong>media</strong> like <em>Punch</em> drew Irishmen as violent apes. Meanwhile, imperial shows promoted what historian Edward Said called Orientalism—depicting Asian societies as exotic, passive, and inferior to justify colonial rule."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Victorian cities blended open borders with hard street bias for the <strong>experience of migrants in Britain</strong>. Under harsh <strong>relations with the authorities</strong>, the 1823 Merchant Shipping Act denied Indian lascars British sailor status, fraction wages, and barred settlement. Police also watched Irish streets after 1867 Fenian bombings.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Tensions with the <strong>existing population</strong> sparked the June 1852 Stockport riots over wages and anti-Catholicism, wrecking two Catholic chapels. Cheap print <strong>media</strong> like <em>Punch</em> drew apelike Irish caricatures. Imperial displays also promoted Edward Said’s <strong>Orientalism</strong>, depicting Asian societies as exotic, passive, and inferior to justify colonial rule.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Victorian cities blended open borders with hard street bias for the <strong>experience of migrants in Britain</strong>. Under harsh <strong>relations with the authorities</strong>, the 1823 Merchant Shipping Act denied Indian lascars British sailor status, fraction wages, and barred settlement. Police also watched Irish streets after 1867 Fenian bombings.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Tensions with the <strong>existing population</strong> sparked the June 1852 Stockport riots over wages and anti-Catholicism, wrecking two Catholic chapels. Cheap print <strong>media</strong> like <em>Punch</em> drew apelike Irish caricatures. Imperial displays also promoted Edward Said’s <strong>Orientalism</strong>, depicting Asian societies as exotic, passive, and inferior to justify colonial rule.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across Victorian cities, the <strong>experience of migrants in Britain</strong> mixed open-border laws with sharp street and legal inequality. While <strong>relations with the authorities</strong> loosened after the wartime 1793 Aliens Act until 1905, the 1823 Merchant Shipping Act denied Indian lascars British sailor status. Shipowners paid lascars fraction wages and barred settlement. Police also watched Irish districts closely after 1867 Fenian bombings.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Friction with the <strong>existing population</strong> flared over wages and anti-Catholicism, as in the 1852 <strong>Stockport riots</strong> when two Catholic chapels were wrecked. Cheap print <strong>media</strong> like <em>Punch</em> drew Irishmen as violent apes. Meanwhile, imperial shows promoted what historian Edward Said called Orientalism—depicting Asian societies as exotic, passive, and inferior to justify colonial rule.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across Victorian cities, the <strong>experience of migrants in Britain</strong> mixed open-border laws with sharp street and legal inequality. While <strong>relations with the authorities</strong> loosened after the wartime 1793 Aliens Act until 1905, the 1823 Merchant Shipping Act denied Indian lascars British sailor status. Shipowners paid lascars fraction wages and barred settlement. Police also watched Irish districts closely after 1867 Fenian bombings.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Friction with the <strong>existing population</strong> flared over wages and anti-Catholicism, as in the 1852 <strong>Stockport riots</strong> when two Catholic chapels were wrecked. Cheap print <strong>media</strong> like <em>Punch</em> drew Irishmen as violent apes. Meanwhile, imperial shows promoted what historian Edward Said called Orientalism—depicting Asian societies as exotic, passive, and inferior to justify colonial rule.</p>",
           "level_4": "Although Victorian authorities kept borders open until 1905, cheap print media fuelled anti-Irish riots like Stockport (1852) and promoted what historian Edward Said called Orientalism—portraying Asian and African peoples as exotic outsiders unfit for equal pay.",
           "isReversed": false,
           "concept_widget": {
@@ -13393,7 +13353,7 @@ export default {
             },
             "title": "Mixed Migrant Experiences in Nineteenth-Century Britain",
             "placement": "post_stage_5",
-            "prose_hash": "5130a26990be"
+            "prose_hash": "236ae1157afb"
           }
         },
         {
@@ -13404,11 +13364,11 @@ export default {
           "theme_heading": "Political Impact — Cuffay, O’Connor, Marx & Naoroji",
           "act_title": "Stage 2: Political Impact — Cuffay, O’Connor, Marx & Naoroji — How did migrants shape British politics from 1848 Chartism to 1892?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Despite bias, the <strong>impact of migrants in Britain</strong> transformed Victorian <strong>politics</strong>. Inside Chartism, Irish MP <strong>Feargus O’Connor</strong> edited the <em>Northern Star</em> and addressed Kennington Common in 1848. Black London Chartist president <strong>William Cuffay</strong>, son of a formerly enslaved Kittitian, led protests before Tasmania exile.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Exiled thinkers Karl Marx and Friedrich Engels worked from London, while Parliament opened slowly to minority MPs. In 1892 Indian Liberal scholar <strong>Dadabhai Naoroji</strong> won Central Finsbury as Britain’s first Asian MP. Conservative Indian MP Mancherjee Bhownaggree won Bethnal Green in 1895.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Despite prejudice, the <strong>impact of migrants in Britain</strong> transformed nineteenth-century <strong>politics</strong> from street rallies to Westminster. Within working-class Chartism demanding male suffrage, Irish MP Feargus O’Connor edited the <em>Northern Star</em>. Alongside him, Chatham-born Black tailor <strong>William Cuffay</strong>—son of a formerly enslaved Kittitian—was elected president of London Chartists in 1848 before transportation to Tasmania.",
+            "<span class=\"para-ref\">[2.2]</span> In Soho, German exile <strong>Karl Marx</strong> and Friedrich Engels co-wrote socialist theory and launched the International Workingmen’s Association in 1864. Parliamentary barriers fell too as voters backed minority candidates. In 1892 Indian Liberal scholar <strong>Dadabhai Naoroji</strong> won Central Finsbury to become Britain’s first Asian MP. Three years later, Indian Conservative MP Mancherjee Bhownaggree won Bethnal Green."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Despite bias, the <strong>impact of migrants in Britain</strong> transformed Victorian <strong>politics</strong>. Inside Chartism, Irish MP <strong>Feargus O’Connor</strong> edited the <em>Northern Star</em> and addressed Kennington Common in 1848. Black London Chartist president <strong>William Cuffay</strong>, son of a formerly enslaved Kittitian, led protests before Tasmania exile.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Exiled thinkers Karl Marx and Friedrich Engels worked from London, while Parliament opened slowly to minority MPs. In 1892 Indian Liberal scholar <strong>Dadabhai Naoroji</strong> won Central Finsbury as Britain’s first Asian MP. Conservative Indian MP Mancherjee Bhownaggree won Bethnal Green in 1895.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Despite bias, the <strong>impact of migrants in Britain</strong> transformed Victorian <strong>politics</strong>. Inside Chartism, Irish MP <strong>Feargus O’Connor</strong> edited the <em>Northern Star</em> and addressed Kennington Common in 1848. Black London Chartist president <strong>William Cuffay</strong>, son of a formerly enslaved Kittitian, led protests before Tasmania exile.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Exiled thinkers Karl Marx and Friedrich Engels worked from London, while Parliament opened slowly to minority MPs. In 1892 Indian Liberal scholar <strong>Dadabhai Naoroji</strong> won Central Finsbury as Britain’s first Asian MP. Conservative Indian MP Mancherjee Bhownaggree won Bethnal Green in 1895.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Despite prejudice, the <strong>impact of migrants in Britain</strong> transformed nineteenth-century <strong>politics</strong> from street rallies to Westminster. Within working-class Chartism demanding male suffrage, Irish MP Feargus O’Connor edited the <em>Northern Star</em>. Alongside him, Chatham-born Black tailor <strong>William Cuffay</strong>—son of a formerly enslaved Kittitian—was elected president of London Chartists in 1848 before transportation to Tasmania.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In Soho, German exile <strong>Karl Marx</strong> and Friedrich Engels co-wrote socialist theory and launched the International Workingmen’s Association in 1864. Parliamentary barriers fell too as voters backed minority candidates. In 1892 Indian Liberal scholar <strong>Dadabhai Naoroji</strong> won Central Finsbury to become Britain’s first Asian MP. Three years later, Indian Conservative MP Mancherjee Bhownaggree won Bethnal Green.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Despite prejudice, the <strong>impact of migrants in Britain</strong> transformed nineteenth-century <strong>politics</strong> from street rallies to Westminster. Within working-class Chartism demanding male suffrage, Irish MP Feargus O’Connor edited the <em>Northern Star</em>. Alongside him, Chatham-born Black tailor <strong>William Cuffay</strong>—son of a formerly enslaved Kittitian—was elected president of London Chartists in 1848 before transportation to Tasmania.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In Soho, German exile <strong>Karl Marx</strong> and Friedrich Engels co-wrote socialist theory and launched the International Workingmen’s Association in 1864. Parliamentary barriers fell too as voters backed minority candidates. In 1892 Indian Liberal scholar <strong>Dadabhai Naoroji</strong> won Central Finsbury to become Britain’s first Asian MP. Three years later, Indian Conservative MP Mancherjee Bhownaggree won Bethnal Green.</p>",
           "level_4": "Migrants transformed British politics: Black tailor William Cuffay and Irish orator Feargus O’Connor led Chartism in 1848, Karl Marx wrote socialist theory in Soho, and Indian Liberal Dadabhai Naoroji won election as Britain’s first Asian MP in 1892.",
           "isReversed": true,
           "image": "/images/migrants_britain/l10_b2_karl_marx_plaque_dean_st_soho.jpg",
@@ -13423,11 +13383,11 @@ export default {
           "theme_heading": "Trade and Industry — Navvies, Chemists, Retail & Finance",
           "act_title": "Stage 3: Trade and Industry — Navvies, Chemists, Retail & Finance — What impact did migrants have on nineteenth-century British trade and industry?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> British <strong>trade and industry</strong> ran heavily on migrant sweat and skill. Around one-third of railway construction <strong>navvies</strong> were Irishmen cutting tunnels and viaducts with pickaxes. Irish women spun Lancashire cotton and Dundee jute, while Clerkenwell Italians crafted fine barometers and mosaics.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Newcomers also built famous British businesses. Frankfurt-born financier <strong>Nathan Mayer Rothschild</strong> helped fund Wellington’s 1815 Waterloo campaign, while German migrant Paul Julius Reuter launched Reuters news agency in 1851. In 1884 Polish-Belarusian refugee <strong>Michael Marks</strong> opened his Leeds Penny Bazaar, founding <strong>Marks & Spencer</strong>.</p>"
+            "<span class=\"para-ref\">[3.1]</span> Modern British <strong>trade and industry</strong> relied heavily on migrant muscle and skill. Tens of thousands of <strong>Irish navvies</strong>—roughly a third of railway gangs—dug cuttings, viaducts, and tunnels with pickaxes and barrows. Irish women staffed Lancashire cotton looms and Dundee jute mills, while Clerkenwell Italians crafted barometers, thermometers, and mosaic floors.",
+            "<span class=\"para-ref\">[3.2]</span> Migrant entrepreneurs also founded famous British firms across banking, news, chemicals, and retail. Frankfurt-born <strong>Nathan Mayer Rothschild</strong> helped finance Napoleon’s 1815 defeat, and German migrant Paul Julius Reuter launched Reuters telegraph news in 1851. Chemist Ludwig Mond co-founded Brunner Mond in Cheshire. In 1884 Jewish refugee <strong>Michael Marks</strong> opened his Leeds Penny Bazaar, creating <strong>Marks & Spencer</strong>."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> British <strong>trade and industry</strong> ran heavily on migrant sweat and skill. Around one-third of railway construction <strong>navvies</strong> were Irishmen cutting tunnels and viaducts with pickaxes. Irish women spun Lancashire cotton and Dundee jute, while Clerkenwell Italians crafted fine barometers and mosaics.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Newcomers also built famous British businesses. Frankfurt-born financier <strong>Nathan Mayer Rothschild</strong> helped fund Wellington’s 1815 Waterloo campaign, while German migrant Paul Julius Reuter launched Reuters news agency in 1851. In 1884 Polish-Belarusian refugee <strong>Michael Marks</strong> opened his Leeds Penny Bazaar, founding <strong>Marks & Spencer</strong>.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> British <strong>trade and industry</strong> ran heavily on migrant sweat and skill. Around one-third of railway construction <strong>navvies</strong> were Irishmen cutting tunnels and viaducts with pickaxes. Irish women spun Lancashire cotton and Dundee jute, while Clerkenwell Italians crafted fine barometers and mosaics.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Newcomers also built famous British businesses. Frankfurt-born financier <strong>Nathan Mayer Rothschild</strong> helped fund Wellington’s 1815 Waterloo campaign, while German migrant Paul Julius Reuter launched Reuters news agency in 1851. In 1884 Polish-Belarusian refugee <strong>Michael Marks</strong> opened his Leeds Penny Bazaar, founding <strong>Marks & Spencer</strong>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Modern British <strong>trade and industry</strong> relied heavily on migrant muscle and skill. Tens of thousands of <strong>Irish navvies</strong>—roughly a third of railway gangs—dug cuttings, viaducts, and tunnels with pickaxes and barrows. Irish women staffed Lancashire cotton looms and Dundee jute mills, while Clerkenwell Italians crafted barometers, thermometers, and mosaic floors.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Migrant entrepreneurs also founded famous British firms across banking, news, chemicals, and retail. Frankfurt-born <strong>Nathan Mayer Rothschild</strong> helped finance Napoleon’s 1815 defeat, and German migrant Paul Julius Reuter launched Reuters telegraph news in 1851. Chemist Ludwig Mond co-founded Brunner Mond in Cheshire. In 1884 Jewish refugee <strong>Michael Marks</strong> opened his Leeds Penny Bazaar, creating <strong>Marks & Spencer</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Modern British <strong>trade and industry</strong> relied heavily on migrant muscle and skill. Tens of thousands of <strong>Irish navvies</strong>—roughly a third of railway gangs—dug cuttings, viaducts, and tunnels with pickaxes and barrows. Irish women staffed Lancashire cotton looms and Dundee jute mills, while Clerkenwell Italians crafted barometers, thermometers, and mosaic floors.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Migrant entrepreneurs also founded famous British firms across banking, news, chemicals, and retail. Frankfurt-born <strong>Nathan Mayer Rothschild</strong> helped finance Napoleon’s 1815 defeat, and German migrant Paul Julius Reuter launched Reuters telegraph news in 1851. Chemist Ludwig Mond co-founded Brunner Mond in Cheshire. In 1884 Jewish refugee <strong>Michael Marks</strong> opened his Leeds Penny Bazaar, creating <strong>Marks & Spencer</strong>.</p>",
           "level_4": "Irish navvies dug Britain’s canals, docks, and 20,000 miles of railways by hand, while European migrants founded global British firms including N.M. Rothschild bank, Reuters news agency, Brunner Mond chemicals, and Marks & Spencer.",
           "isReversed": false,
           "image": "/images/migrants_britain/l10_b3_spirit_of_soho_mural.jpg",
@@ -13442,11 +13402,11 @@ export default {
           "theme_heading": "Cultural Impact — Food, Nursing, Music & Literature",
           "act_title": "Stage 4: Cultural Impact — Food, Nursing, Music & Literature — How did Mahomed, Malin, and Mary Seacole enrich British culture?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> British <strong>culture</strong> and daily dining absorbed rich migrant gifts. In 1810 Bengali pioneer <strong>Sake Dean Mahomed</strong> opened London’s first Indian curry restaurant, the Hindoostanee Coffee House, near Portman Square. Around 1860 East London Jewish fried-fish traditions merged with chipped potatoes at Joseph Malin’s shop, creating British <strong>fish and chips</strong>.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Italian vendors sold penny ice-cream cornets, and German conductor <strong>Charles Hallé</strong> founded Manchester’s Hallé Orchestra in 1858. After War Office rejection, Jamaican-Scottish nurse <strong>Mary Seacole</strong> tended Crimean troops at her British Hotel; in 1857, 80,000 Britons cheered her festival and bought her memoir.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Everyday British <strong>culture</strong> absorbed lasting migrant innovations in dining and health. In 1810 former Bengal officer <strong>Sake Dean Mahomed</strong> opened London’s first Indian curry restaurant, the Hindoostanee Coffee House, before running Brighton vapour baths. Around 1860 in East London, Jewish fried-fish traditions merged with chipped potatoes at Joseph Malin’s shop to create British <strong>fish and chips</strong>.",
+            "<span class=\"para-ref\">[4.2]</span> Italian vendors popularised penny ice-cream cornets, and German pianist Charles Hallé founded Manchester’s Hallé Orchestra in 1858. Above all, Jamaican-Scottish nurse <strong>Mary Seacole</strong> overcame 1854 War Office rejection to open her ‘British Hotel’ tending wounded soldiers in the Crimea. On her return, 80,000 Britons cheered her 1857 festival and bought her bestselling memoir."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> British <strong>culture</strong> and daily dining absorbed rich migrant gifts. In 1810 Bengali pioneer <strong>Sake Dean Mahomed</strong> opened London’s first Indian curry restaurant, the Hindoostanee Coffee House, near Portman Square. Around 1860 East London Jewish fried-fish traditions merged with chipped potatoes at Joseph Malin’s shop, creating British <strong>fish and chips</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Italian vendors sold penny ice-cream cornets, and German conductor <strong>Charles Hallé</strong> founded Manchester’s Hallé Orchestra in 1858. After War Office rejection, Jamaican-Scottish nurse <strong>Mary Seacole</strong> tended Crimean troops at her British Hotel; in 1857, 80,000 Britons cheered her festival and bought her memoir.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> British <strong>culture</strong> and daily dining absorbed rich migrant gifts. In 1810 Bengali pioneer <strong>Sake Dean Mahomed</strong> opened London’s first Indian curry restaurant, the Hindoostanee Coffee House, near Portman Square. Around 1860 East London Jewish fried-fish traditions merged with chipped potatoes at Joseph Malin’s shop, creating British <strong>fish and chips</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Italian vendors sold penny ice-cream cornets, and German conductor <strong>Charles Hallé</strong> founded Manchester’s Hallé Orchestra in 1858. After War Office rejection, Jamaican-Scottish nurse <strong>Mary Seacole</strong> tended Crimean troops at her British Hotel; in 1857, 80,000 Britons cheered her festival and bought her memoir.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Everyday British <strong>culture</strong> absorbed lasting migrant innovations in dining and health. In 1810 former Bengal officer <strong>Sake Dean Mahomed</strong> opened London’s first Indian curry restaurant, the Hindoostanee Coffee House, before running Brighton vapour baths. Around 1860 in East London, Jewish fried-fish traditions merged with chipped potatoes at Joseph Malin’s shop to create British <strong>fish and chips</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Italian vendors popularised penny ice-cream cornets, and German pianist Charles Hallé founded Manchester’s Hallé Orchestra in 1858. Above all, Jamaican-Scottish nurse <strong>Mary Seacole</strong> overcame 1854 War Office rejection to open her ‘British Hotel’ tending wounded soldiers in the Crimea. On her return, 80,000 Britons cheered her 1857 festival and bought her bestselling memoir.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Everyday British <strong>culture</strong> absorbed lasting migrant innovations in dining and health. In 1810 former Bengal officer <strong>Sake Dean Mahomed</strong> opened London’s first Indian curry restaurant, the Hindoostanee Coffee House, before running Brighton vapour baths. Around 1860 in East London, Jewish fried-fish traditions merged with chipped potatoes at Joseph Malin’s shop to create British <strong>fish and chips</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Italian vendors popularised penny ice-cream cornets, and German pianist Charles Hallé founded Manchester’s Hallé Orchestra in 1858. Above all, Jamaican-Scottish nurse <strong>Mary Seacole</strong> overcame 1854 War Office rejection to open her ‘British Hotel’ tending wounded soldiers in the Crimea. On her return, 80,000 Britons cheered her 1857 festival and bought her bestselling memoir.</p>",
           "level_4": "Migrants transformed British culture: Sake Dean Mahomed opened London’s first Indian curry restaurant (1810), Jewish and Huguenot traditions fused into fish and chips (c1860), Charles Hallé founded Manchester’s orchestra (1858), and Mary Seacole became a celebrated Crimean War nurse and author.",
           "isReversed": true,
           "image": "/images/migrants_britain/l10_b4_ayahs_home_blue_plaque_hackney.jpg",
@@ -13461,11 +13421,11 @@ export default {
           "theme_heading": "Reshaping the Urban Environment Across Britain",
           "act_title": "Stage 5: Reshaping the Urban Environment Across Britain — How did permanent migrant settlement reshape Britain’s urban environment?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Permanent homes physically reshaped Britain’s <strong>urban environment</strong>. In Clerkenwell’s ‘Little Italy’, Italian artisans consecrated <strong>St Peter’s Italian Catholic Church</strong> in 1863 and built a free hospital. In Bradford’s <strong>Little Germany</strong>, German wool merchants built fifty-five grand sandstone warehouses and elected mayor Charles Semon.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Across Scotland and northern England, Irish pennies built Catholic schools, chapels, and clubs like <strong>Hibernian FC</strong> (1875) and <strong>Celtic FC</strong> (1887) to aid the poor. In 1889 Britain’s first mosques opened in Woking and Liverpool, while Hebrew signs and Chinese shops changed docklands.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Permanent settlement physically reshaped Britain’s <strong>urban environment</strong> across industrial and port cities. In Clerkenwell’s ‘Little Italy’, Italian artisans consecrated Roman-style <strong>St Peter’s Italian Church</strong> in 1863 and opened a free Italian Hospital in 1884. In Yorkshire, German Jewish and Protestant wool merchants built fifty-five sandstone warehouses across Bradford’s <strong>Little Germany</strong> and elected Charles Semon mayor in 1864.",
+            "<span class=\"para-ref\">[5.2]</span> Across Liverpool, Manchester, Edinburgh, and Glasgow, Irish workers’ pennies built hundreds of Catholic churches, schools, and clubs like Hibernian (1875) and <strong>Celtic FC</strong> (1887). In 1889 Britain’s first mosques opened in Woking and Liverpool. Meanwhile, Hebrew shop signs, kosher bakeries, and Chinese laundries transformed streetscapes in Whitechapel and Limehouse."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Permanent homes physically reshaped Britain’s <strong>urban environment</strong>. In Clerkenwell’s ‘Little Italy’, Italian artisans consecrated <strong>St Peter’s Italian Catholic Church</strong> in 1863 and built a free hospital. In Bradford’s <strong>Little Germany</strong>, German wool merchants built fifty-five grand sandstone warehouses and elected mayor Charles Semon.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Across Scotland and northern England, Irish pennies built Catholic schools, chapels, and clubs like <strong>Hibernian FC</strong> (1875) and <strong>Celtic FC</strong> (1887) to aid the poor. In 1889 Britain’s first mosques opened in Woking and Liverpool, while Hebrew signs and Chinese shops changed docklands.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Permanent homes physically reshaped Britain’s <strong>urban environment</strong>. In Clerkenwell’s ‘Little Italy’, Italian artisans consecrated <strong>St Peter’s Italian Catholic Church</strong> in 1863 and built a free hospital. In Bradford’s <strong>Little Germany</strong>, German wool merchants built fifty-five grand sandstone warehouses and elected mayor Charles Semon.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Across Scotland and northern England, Irish pennies built Catholic schools, chapels, and clubs like <strong>Hibernian FC</strong> (1875) and <strong>Celtic FC</strong> (1887) to aid the poor. In 1889 Britain’s first mosques opened in Woking and Liverpool, while Hebrew signs and Chinese shops changed docklands.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Permanent settlement physically reshaped Britain’s <strong>urban environment</strong> across industrial and port cities. In Clerkenwell’s ‘Little Italy’, Italian artisans consecrated Roman-style <strong>St Peter’s Italian Church</strong> in 1863 and opened a free Italian Hospital in 1884. In Yorkshire, German Jewish and Protestant wool merchants built fifty-five sandstone warehouses across Bradford’s <strong>Little Germany</strong> and elected Charles Semon mayor in 1864.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Across Liverpool, Manchester, Edinburgh, and Glasgow, Irish workers’ pennies built hundreds of Catholic churches, schools, and clubs like Hibernian (1875) and <strong>Celtic FC</strong> (1887). In 1889 Britain’s first mosques opened in Woking and Liverpool. Meanwhile, Hebrew shop signs, kosher bakeries, and Chinese laundries transformed streetscapes in Whitechapel and Limehouse.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Permanent settlement physically reshaped Britain’s <strong>urban environment</strong> across industrial and port cities. In Clerkenwell’s ‘Little Italy’, Italian artisans consecrated Roman-style <strong>St Peter’s Italian Church</strong> in 1863 and opened a free Italian Hospital in 1884. In Yorkshire, German Jewish and Protestant wool merchants built fifty-five sandstone warehouses across Bradford’s <strong>Little Germany</strong> and elected Charles Semon mayor in 1864.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Across Liverpool, Manchester, Edinburgh, and Glasgow, Irish workers’ pennies built hundreds of Catholic churches, schools, and clubs like Hibernian (1875) and <strong>Celtic FC</strong> (1887). In 1889 Britain’s first mosques opened in Woking and Liverpool. Meanwhile, Hebrew shop signs, kosher bakeries, and Chinese laundries transformed streetscapes in Whitechapel and Limehouse.</p>",
           "level_4": "Migrants visibly transformed the urban environment: building hundreds of Catholic churches and schools in northern cities, Italian baroque St Peter’s and the Italian Hospital in Clerkenwell, neoclassical warehouses in Bradford’s Little Germany, and synagogues and Yiddish signs in Whitechapel.",
           "isReversed": false,
           "concept_widget": {
@@ -13496,7 +13456,7 @@ export default {
             "eyebrow": "Built Environment",
             "title": "Four Urban Landscapes Reshaped by Migrants by 1900",
             "placement": "stage",
-            "prose_hash": "de136fd5dd29"
+            "prose_hash": "24e1114cbde7"
           }
         }
       ],
@@ -13514,8 +13474,8 @@ export default {
           "tag": "📰 MEDIA, PREJUDICE & ORIENTALISM",
           "trigger": "Cheap Mass Newspapers & High-Imperial Stereotyping, hardening attitudes toward newcomers.",
           "desc": "experience of migrants • authorities • existing population • media",
-          "connective": "Combined harsh 1823 shipping laws, Stockport riots, Punch press caricatures, and imperial Orientalism.",
-          "prose_hash": "21af170184"
+          "connective": "Pitted open-border state laws against street-level job rivalry, anti-Catholic riots, and colonial racial stereotyping.",
+          "prose_hash": "1fff21a444"
         },
         {
           "stage": 2,
@@ -13531,7 +13491,7 @@ export default {
           "trigger": "Working-Class Democracy & Anti-Colonial Campaigns, placing migrants at the heart of British politics.",
           "desc": "impact of migrants • politics • William Cuffay • Dadabhai Naoroji",
           "connective": "Energised British working-class democracy, socialist thought, and the earliest anti-colonial voices inside Westminster.",
-          "prose_hash": "b36123e8a3"
+          "prose_hash": "1776abbe9c"
         },
         {
           "stage": 3,
@@ -13547,7 +13507,7 @@ export default {
           "trigger": "Railway Mania, Global Telegraphy & High-Street Retail, powered by migrant labour and enterprise.",
           "desc": "trade and industry • Irish navvies • Rothschild • Marks & Spencer",
           "connective": "Built Britain’s physical transport network while launching iconic banking, chemical, news, and retail firms.",
-          "prose_hash": "f526a89b81"
+          "prose_hash": "9b7bb752dc"
         },
         {
           "stage": 4,
@@ -13563,7 +13523,7 @@ export default {
           "trigger": "Cross-Cultural Exchange in Ports & Cities, transforming British dining, music, and healthcare.",
           "desc": "culture • Sake Dean Mahomed • Mary Seacole • fish and chips",
           "connective": "Gave Victorian Britain its most famous street food, curry houses, symphony orchestras, and nursing memoirs.",
-          "prose_hash": "5944ebbf3e"
+          "prose_hash": "c5d86c1874"
         },
         {
           "stage": 5,
@@ -13579,7 +13539,7 @@ export default {
           "trigger": "Permanent Community Building, stamping churches, schools, and shopfronts onto British streets.",
           "desc": "urban environment • Little Italy • Little Germany • Tiger Bay",
           "connective": "Replaced temporary lodgings with enduring churches, synagogues, hospitals, and commercial quarters across Britain.",
-          "prose_hash": "de136fd5dd"
+          "prose_hash": "24e1114cbd"
         }
       ],
       "causal_domino_spine": {
@@ -13595,9 +13555,9 @@ export default {
             "tag": "📰 MEDIA, PREJUDICE & ORIENTALISM",
             "trigger": "Cheap Mass Newspapers & High-Imperial Stereotyping, hardening attitudes toward newcomers.",
             "desc": "experience of migrants • authorities • existing population • media",
-            "connective": "Combined harsh 1823 shipping laws, Stockport riots, Punch press caricatures, and imperial Orientalism.",
+            "connective": "Pitted open-border state laws against street-level job rivalry, anti-Catholic riots, and colonial racial stereotyping.",
             "question": "How did print media and Orientalism shape Victorian views of migrants?",
-            "prose_hash": "21af170184"
+            "prose_hash": "1fff21a444"
           },
           {
             "step": 2,
@@ -13610,7 +13570,7 @@ export default {
             "desc": "impact of migrants • politics • William Cuffay • Dadabhai Naoroji",
             "connective": "Energised British working-class democracy, socialist thought, and the earliest anti-colonial voices inside Westminster.",
             "question": "How did migrants shape British politics from 1848 Chartism to 1892?",
-            "prose_hash": "b36123e8a3"
+            "prose_hash": "1776abbe9c"
           },
           {
             "step": 3,
@@ -13623,7 +13583,7 @@ export default {
             "desc": "trade and industry • Irish navvies • Rothschild • Marks & Spencer",
             "connective": "Built Britain’s physical transport network while launching iconic banking, chemical, news, and retail firms.",
             "question": "What impact did migrants have on nineteenth-century British trade and industry?",
-            "prose_hash": "f526a89b81"
+            "prose_hash": "9b7bb752dc"
           },
           {
             "step": 4,
@@ -13636,7 +13596,7 @@ export default {
             "desc": "culture • Sake Dean Mahomed • Mary Seacole • fish and chips",
             "connective": "Gave Victorian Britain its most famous street food, curry houses, symphony orchestras, and nursing memoirs.",
             "question": "How did Mahomed, Malin, and Mary Seacole enrich British culture?",
-            "prose_hash": "5944ebbf3e"
+            "prose_hash": "c5d86c1874"
           },
           {
             "step": 5,
@@ -13649,7 +13609,7 @@ export default {
             "desc": "urban environment • Little Italy • Little Germany • Tiger Bay",
             "connective": "Replaced temporary lodgings with enduring churches, synagogues, hospitals, and commercial quarters across Britain.",
             "question": "How did permanent migrant settlement reshape Britain’s urban environment?",
-            "prose_hash": "de136fd5dd"
+            "prose_hash": "24e1114cbd"
           }
         ]
       },
@@ -13864,7 +13824,7 @@ export default {
           {
             "stage": 4,
             "question": "Between 1826 and the Aliens Act of 1905, how many peacetime refugees or migrants did the British government turn away at its borders?",
-            "answer": "Zero—Britain kept zero peacetime passport checks and deported no political refugee",
+            "answer": "Zero—Victorian Britain operated unrestricted peacetime entry without passport checks",
             "explanation": "For nearly eighty years Victorian Britain prided itself on open-door asylum without border deportations."
           },
           {
@@ -13874,17 +13834,18 @@ export default {
             "explanation": "German textile exporters built neoclassical warehouses in Bradford’s Little Germany and helped fund civic halls."
           },
           {
-            "stage": 3,
-            "question": "Why did shipping companies employ tens of thousands of South Asian and Yemeni ‘lascars’ on imperial steamers?",
-            "answer": "Shipping lines hired them at fraction wages",
-            "explanation": "Unequal colonial contracts made lascars indispensable to British steam lines while leaving many stranded in cold UK ports."
-          },
-          {
             "stage": 1,
             "tier": "schema",
             "question": "How did industrial transport and factory demand reshape Victorian patterns of settlement?",
             "answer": "Steamships and railways carried Irish, European, and Empire workers to booming mill towns",
             "explanation": "Cheap steam packets and rail lines shifted settlement northwards toward industrial mill towns, coal valleys, and ports."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did Victorian Britain become a sanctuary for European political refugees after 1848?",
+            "answer": "Expanding civil liberties meant zero peacetime passport checks and zero deported political refugees",
+            "explanation": "Between 1826 and 1905 Britain maintained open peacetime borders, sheltering exiles like Mazzini, Marx, and 120,000 Jews."
           },
           {
             "stage": 5,
@@ -14691,8 +14652,7 @@ export default {
             "def": "Mass working-class democratic movement (1838–57) demanding votes for all men and secret."
           }
         ]
-      },
-      "narrative_audio_pending": true
+      }
     },
     {
       "id": "lesson_11",
@@ -14706,9 +14666,9 @@ export default {
       "prefix": "KT 3.3",
       "thematic_strand": "Case Study: Nineteenth-Century Liverpool",
       "title": "KT 3.3 Case Study: Liverpool in the Nineteenth Century — Port of Empire & Irish Migration",
-      "enquiry": "How did Liverpool’s Atlantic docks shape Irish, African, Chinese, and Welsh migrants?",
-      "enquiryQuestion": "How did Liverpool’s Atlantic docks shape Irish, African, Chinese, and Welsh migrants?",
-      "enquiry_question": "How did Liverpool’s Atlantic docks shape Irish, African, Chinese, and Welsh migrants?",
+      "enquiry": "How did Liverpool’s Atlantic dock system shape the experiences of Irish, West African, Chinese, and Welsh migrants in the nineteenth century?",
+      "enquiryQuestion": "How did Liverpool’s Atlantic dock system shape the experiences of Irish, West African, Chinese, and Welsh migrants in the nineteenth century?",
+      "enquiry_question": "How did Liverpool’s Atlantic dock system shape the experiences of Irish, West African, Chinese, and Welsh migrants in the nineteenth century?",
       "specification_anchor": "3.3 Case studies: Liverpool in the nineteenth century: its role in migration and the experiences of migrants, including Irish migrants.",
       "card_image": "/images/migrants_britain/l11_banner_liverpool_dockside_mersey.jpg",
       "card_position": "center center",
@@ -14735,11 +14695,11 @@ export default {
           "theme_heading": "Liverpool’s Global Docks & Dual Role in Migration",
           "act_title": "Stage 1: Liverpool’s Global Docks & Dual Role in Migration — What dual role in migration did Liverpool play during the nineteenth century?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After Britain ended the 1807 slave trade, <strong>Liverpool in the nineteenth century</strong> boomed on American raw cotton, West African palm oil, and grain. Dock builder <strong>Jesse Hartley</strong> carved seven miles of granite docks, including fireproof Albert Dock (1846), handling forty per cent of world sea trade.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> That port gave Liverpool a huge dual <strong>role in migration</strong>. From 1830 to 1930 nine million emigrants crossed Pier Head for America and Australia. Meanwhile, dock construction, warehouses, and sugar refineries drew settlers to stay, lifting city numbers from 78,000 in 1801 to 685,000 in 1901.</p>"
+            "<span class=\"para-ref\">[1.1]</span> After Parliament banned the British slave trade in 1807, <strong>Liverpool in the nineteenth century</strong> boomed on American cotton, West African palm oil, and grain. Engineer Jesse Hartley built over seven miles of enclosed granite docks, including fireproof Albert Dock (1846). Handling forty per cent of world sea trade, Liverpool became the ‘Second City of the Empire’.",
+            "<span class=\"para-ref\">[1.2]</span> That maritime power gave Liverpool a dual <strong>role in migration</strong> across the Atlantic world. Between 1830 and 1930 nine million Irish and European emigrants passed through Pier Head onto liners bound for America and Australia. Simultaneously, dock construction, warehouses, and sugar refineries pulled newcomers to stay, lifting Liverpool’s population from 78,000 in 1801 to 685,000 by 1901."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After Britain ended the 1807 slave trade, <strong>Liverpool in the nineteenth century</strong> boomed on American raw cotton, West African palm oil, and grain. Dock builder <strong>Jesse Hartley</strong> carved seven miles of granite docks, including fireproof Albert Dock (1846), handling forty per cent of world sea trade.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> That port gave Liverpool a huge dual <strong>role in migration</strong>. From 1830 to 1930 nine million emigrants crossed Pier Head for America and Australia. Meanwhile, dock construction, warehouses, and sugar refineries drew settlers to stay, lifting city numbers from 78,000 in 1801 to 685,000 in 1901.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After Britain ended the 1807 slave trade, <strong>Liverpool in the nineteenth century</strong> boomed on American raw cotton, West African palm oil, and grain. Dock builder <strong>Jesse Hartley</strong> carved seven miles of granite docks, including fireproof Albert Dock (1846), handling forty per cent of world sea trade.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> That port gave Liverpool a huge dual <strong>role in migration</strong>. From 1830 to 1930 nine million emigrants crossed Pier Head for America and Australia. Meanwhile, dock construction, warehouses, and sugar refineries drew settlers to stay, lifting city numbers from 78,000 in 1801 to 685,000 in 1901.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After Parliament banned the British slave trade in 1807, <strong>Liverpool in the nineteenth century</strong> boomed on American cotton, West African palm oil, and grain. Engineer Jesse Hartley built over seven miles of enclosed granite docks, including fireproof Albert Dock (1846). Handling forty per cent of world sea trade, Liverpool became the ‘Second City of the Empire’.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> That maritime power gave Liverpool a dual <strong>role in migration</strong> across the Atlantic world. Between 1830 and 1930 nine million Irish and European emigrants passed through Pier Head onto liners bound for America and Australia. Simultaneously, dock construction, warehouses, and sugar refineries pulled newcomers to stay, lifting Liverpool’s population from 78,000 in 1801 to 685,000 by 1901.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After Parliament banned the British slave trade in 1807, <strong>Liverpool in the nineteenth century</strong> boomed on American cotton, West African palm oil, and grain. Engineer Jesse Hartley built over seven miles of enclosed granite docks, including fireproof Albert Dock (1846). Handling forty per cent of world sea trade, Liverpool became the ‘Second City of the Empire’.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> That maritime power gave Liverpool a dual <strong>role in migration</strong> across the Atlantic world. Between 1830 and 1930 nine million Irish and European emigrants passed through Pier Head onto liners bound for America and Australia. Simultaneously, dock construction, warehouses, and sugar refineries pulled newcomers to stay, lifting Liverpool’s population from 78,000 in 1801 to 685,000 by 1901.</p>",
           "level_4": "Nineteenth-century Liverpool played a dual role in migration: acting as Europe’s largest transshipment port—carrying nine million emigrants onward to North America and Australasia—while attracting hundreds of thousands of Irish, Welsh, Scottish, African, and Asian workers to settle by the Mersey.",
           "isReversed": false,
           "image": "/images/migrants_britain/l11_b1_pier_head_mersey_liverpool.jpg",
@@ -14754,11 +14714,11 @@ export default {
           "theme_heading": "An Gorta Mór & 300,000 Irish Arrivals in ‘Black ’47’",
           "act_title": "Stage 2: An Gorta Mór & 300,000 Irish Arrivals in ‘Black ’47’ — How did An Gorta Mór transform Irish migration to Liverpool by 1851?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Seasonal Irish farmworkers had long crossed the Irish Sea. Everything changed when potato blight sparked <strong>An Gorta Mór</strong> (‘The Great Hunger’, 1845–52). Open deck tickets from Dublin and Cork brought nearly 300,000 <strong>Irish migrants</strong> into Liverpool’s Clarence Dock during ‘Black ’47’ alone.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Families with spare coins boarded ships for New York or Quebec. Penniless and starving arrivals stayed beside northern docks in Vauxhall and <strong>Scotland Road</strong>. By 1851 Census counts, <strong>22.3 per cent</strong> (83,813 residents) of Liverpool were Irish-born alongside their city-born children.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Seasonal harvesters and Georgian traders had long linked Ireland to the Mersey. Everything changed when potato blight caused <strong>An Gorta Mór</strong>, the Great Irish Famine of 1845–52. Packed onto open steamer decks from Dublin and Cork for a few shillings, destitute families crossed nightly. Nearly 300,000 <strong>Irish migrants</strong> landed at Liverpool’s Clarence Dock during ‘Black ’47’ alone.",
+            "<span class=\"para-ref\">[2.2]</span> Families who still held small savings sailed onward to New York or Quebec. Those who landed penniless and starving had to remain beside the northern docks around Vauxhall and <strong>Scotland Road</strong>. By the 1851 Census, 83,813 residents—fully <strong>22.3 per cent</strong> of Liverpool—were Irish-born, alongside tens of thousands of Liverpool-born children."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Seasonal Irish farmworkers had long crossed the Irish Sea. Everything changed when potato blight sparked <strong>An Gorta Mór</strong> (‘The Great Hunger’, 1845–52). Open deck tickets from Dublin and Cork brought nearly 300,000 <strong>Irish migrants</strong> into Liverpool’s Clarence Dock during ‘Black ’47’ alone.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Families with spare coins boarded ships for New York or Quebec. Penniless and starving arrivals stayed beside northern docks in Vauxhall and <strong>Scotland Road</strong>. By 1851 Census counts, <strong>22.3 per cent</strong> (83,813 residents) of Liverpool were Irish-born alongside their city-born children.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Seasonal Irish farmworkers had long crossed the Irish Sea. Everything changed when potato blight sparked <strong>An Gorta Mór</strong> (‘The Great Hunger’, 1845–52). Open deck tickets from Dublin and Cork brought nearly 300,000 <strong>Irish migrants</strong> into Liverpool’s Clarence Dock during ‘Black ’47’ alone.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Families with spare coins boarded ships for New York or Quebec. Penniless and starving arrivals stayed beside northern docks in Vauxhall and <strong>Scotland Road</strong>. By 1851 Census counts, <strong>22.3 per cent</strong> (83,813 residents) of Liverpool were Irish-born alongside their city-born children.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Seasonal harvesters and Georgian traders had long linked Ireland to the Mersey. Everything changed when potato blight caused <strong>An Gorta Mór</strong>, the Great Irish Famine of 1845–52. Packed onto open steamer decks from Dublin and Cork for a few shillings, destitute families crossed nightly. Nearly 300,000 <strong>Irish migrants</strong> landed at Liverpool’s Clarence Dock during ‘Black ’47’ alone.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Families who still held small savings sailed onward to New York or Quebec. Those who landed penniless and starving had to remain beside the northern docks around Vauxhall and <strong>Scotland Road</strong>. By the 1851 Census, 83,813 residents—fully <strong>22.3 per cent</strong> of Liverpool—were Irish-born, alongside tens of thousands of Liverpool-born children.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Seasonal harvesters and Georgian traders had long linked Ireland to the Mersey. Everything changed when potato blight caused <strong>An Gorta Mór</strong>, the Great Irish Famine of 1845–52. Packed onto open steamer decks from Dublin and Cork for a few shillings, destitute families crossed nightly. Nearly 300,000 <strong>Irish migrants</strong> landed at Liverpool’s Clarence Dock during ‘Black ’47’ alone.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Families who still held small savings sailed onward to New York or Quebec. Those who landed penniless and starving had to remain beside the northern docks around Vauxhall and <strong>Scotland Road</strong>. By the 1851 Census, 83,813 residents—fully <strong>22.3 per cent</strong> of Liverpool—were Irish-born, alongside tens of thousands of Liverpool-born children.</p>",
           "level_4": "When potato blight caused An Gorta Mór (the Great Famine), cheap deck fares brought 300,000 Irish migrants into Clarence Dock during 1847 alone; while around 130,000 sailed on to America, the poorest stayed, making 22.3 per cent of Liverpool Irish-born by 1851.",
           "isReversed": true,
           "image": "/images/migrants_britain/l11_b2_liverpool_granite_dock_walls.jpg",
@@ -14773,11 +14733,11 @@ export default {
           "theme_heading": "Cellar Slums, Typhus, Casual Dock Stands & Sectarianism",
           "act_title": "Stage 3: Cellar Slums, Typhus, Casual Dock Stands & Sectarianism — What hardships and breakthroughs shaped Irish experiences in Victorian Liverpool?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Early <strong>experiences of migrants</strong> inside Vauxhall’s damp cellars proved brutal. Up to forty people crowded unsewered basements, triggering an 1847 typhus wave (wrongly blamed as ‘Irish fever’) killing 6,000 people. Liverpool deported 15,000 penniless Irish claimants under Poor Law rules while naming <strong>Dr William Henry Duncan</strong> Medical Officer of Health.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Men queued twice daily at casual dock ‘calling-on stands’ while women sold fish and fruit. Protestant Orange marches in Everton clashed with Catholics. Still, Catholic schools, Father Nugent’s charities, and voter drives made Scotland Road a seat for Irish MP <strong>T.P. O’Connor</strong> from 1885 to 1929.</p>"
+            "<span class=\"para-ref\">[3.1]</span> Early <strong>experiences of migrants</strong> in Vauxhall and Scotland Road were gruelling. Up to forty people shared damp, unsewered cellars, sparking an 1847 typhus epidemic—unfairly called ‘Irish fever’—that killed over 6,000 residents. Overwhelmed authorities used Poor Law rules to ship 15,000 destitute Irish claimants back in 1847. That same January, Liverpool appointed <strong>Dr William Henry Duncan</strong> Britain’s first Medical Officer of Health.",
+            "<span class=\"para-ref\">[3.2]</span> Lacking cotton mills, Irish men competed twice daily at casual dock ‘calling-on stands’ while women hawked fish and fruit. Protestant Orange lodges in Everton clashed with Catholic marches, deepening sectarian divides. Yet Catholic schools, Father Nugent’s charities, and voter drives turned Scotland Road into a stronghold electing Irish Nationalist MP <strong>T.P. O’Connor</strong> from 1885 to 1929."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Early <strong>experiences of migrants</strong> inside Vauxhall’s damp cellars proved brutal. Up to forty people crowded unsewered basements, triggering an 1847 typhus wave (wrongly blamed as ‘Irish fever’) killing 6,000 people. Liverpool deported 15,000 penniless Irish claimants under Poor Law rules while naming <strong>Dr William Henry Duncan</strong> Medical Officer of Health.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Men queued twice daily at casual dock ‘calling-on stands’ while women sold fish and fruit. Protestant Orange marches in Everton clashed with Catholics. Still, Catholic schools, Father Nugent’s charities, and voter drives made Scotland Road a seat for Irish MP <strong>T.P. O’Connor</strong> from 1885 to 1929.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Early <strong>experiences of migrants</strong> inside Vauxhall’s damp cellars proved brutal. Up to forty people crowded unsewered basements, triggering an 1847 typhus wave (wrongly blamed as ‘Irish fever’) killing 6,000 people. Liverpool deported 15,000 penniless Irish claimants under Poor Law rules while naming <strong>Dr William Henry Duncan</strong> Medical Officer of Health.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Men queued twice daily at casual dock ‘calling-on stands’ while women sold fish and fruit. Protestant Orange marches in Everton clashed with Catholics. Still, Catholic schools, Father Nugent’s charities, and voter drives made Scotland Road a seat for Irish MP <strong>T.P. O’Connor</strong> from 1885 to 1929.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Early <strong>experiences of migrants</strong> in Vauxhall and Scotland Road were gruelling. Up to forty people shared damp, unsewered cellars, sparking an 1847 typhus epidemic—unfairly called ‘Irish fever’—that killed over 6,000 residents. Overwhelmed authorities used Poor Law rules to ship 15,000 destitute Irish claimants back in 1847. That same January, Liverpool appointed <strong>Dr William Henry Duncan</strong> Britain’s first Medical Officer of Health.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Lacking cotton mills, Irish men competed twice daily at casual dock ‘calling-on stands’ while women hawked fish and fruit. Protestant Orange lodges in Everton clashed with Catholic marches, deepening sectarian divides. Yet Catholic schools, Father Nugent’s charities, and voter drives turned Scotland Road into a stronghold electing Irish Nationalist MP <strong>T.P. O’Connor</strong> from 1885 to 1929.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Early <strong>experiences of migrants</strong> in Vauxhall and Scotland Road were gruelling. Up to forty people shared damp, unsewered cellars, sparking an 1847 typhus epidemic—unfairly called ‘Irish fever’—that killed over 6,000 residents. Overwhelmed authorities used Poor Law rules to ship 15,000 destitute Irish claimants back in 1847. That same January, Liverpool appointed <strong>Dr William Henry Duncan</strong> Britain’s first Medical Officer of Health.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Lacking cotton mills, Irish men competed twice daily at casual dock ‘calling-on stands’ while women hawked fish and fruit. Protestant Orange lodges in Everton clashed with Catholic marches, deepening sectarian divides. Yet Catholic schools, Father Nugent’s charities, and voter drives turned Scotland Road into a stronghold electing Irish Nationalist MP <strong>T.P. O’Connor</strong> from 1885 to 1929.</p>",
           "level_4": "Irish migrants endured damp Vauxhall cellars, a deadly 1847 typhus epidemic, 15,000 Poor Law removals, casual half-day dock hiring, and Orange–Green sectarian riots, yet built strong Catholic parishes and elected Irish Nationalist MP T.P. O’Connor in 1885.",
           "isReversed": false,
           "concept_widget": {
@@ -14814,7 +14774,7 @@ export default {
             ],
             "title": "Power, Work & Survival in Migrant Liverpool (1847–1929)",
             "placement": "stage",
-            "prose_hash": "62a643f319ce"
+            "prose_hash": "d0e2547cd75a"
           }
         },
         {
@@ -14825,11 +14785,11 @@ export default {
           "theme_heading": "Kru Seamen, Pitt Street Chinatown, Lascars & the Welsh",
           "act_title": "Stage 4: Kru Seamen, Pitt Street Chinatown, Lascars & the Welsh — Which maritime and Welsh communities shaped Liverpool alongside Irish families?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Sea links brought global sailors beside Irish families. Liverpool’s <strong>Elder Dempster</strong> palm-oil ships hired West African <strong>Kru</strong> crews from Liberia and Sierra Leone, founding a lasting Black port home near Parliament Street. Indian lascars stayed nearby, where <strong>William Abdullah Quilliam</strong> opened Britain’s 1889 Liverpool mosque.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> From the 1860s Alfred Holt’s Blue Funnel ships ran to Shanghai and Hong Kong, drawing Chinese sailors to build Europe’s oldest Chinatown around <strong>Pitt Street</strong>. Over 50,000 <strong>Welsh</strong> migrants built brick homes and seventy Welsh chapels, earning Liverpool the tag ‘capital of North Wales’.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Irish families were joined by global maritime communities. Liverpool’s <strong>Elder Dempster</strong> steamers traded West African palm oil and hired skilled Liberian and Sierra Leonean <strong>Kru</strong> sailors. Settling around Parliament Street and Pitt Street, Kru mariners married local women and founded one of Britain’s oldest Black communities. Indian lascars also lodged nearby, and William Quilliam opened Liverpool’s mosque in 1889.",
+            "<span class=\"para-ref\">[4.2]</span> From the 1860s Alfred Holt’s <strong>Blue Funnel Line</strong> steamed directly to Shanghai and Hong Kong. Chinese seamen opened boarding houses, grocers, and laundries around <strong>Pitt Street</strong>, creating Europe’s oldest Chinatown. Meanwhile, over 50,000 <strong>Welsh</strong> migrants built Liverpool’s brick suburbs and seventy Welsh chapels, earning Liverpool the nickname ‘capital of North Wales’."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Sea links brought global sailors beside Irish families. Liverpool’s <strong>Elder Dempster</strong> palm-oil ships hired West African <strong>Kru</strong> crews from Liberia and Sierra Leone, founding a lasting Black port home near Parliament Street. Indian lascars stayed nearby, where <strong>William Abdullah Quilliam</strong> opened Britain’s 1889 Liverpool mosque.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> From the 1860s Alfred Holt’s Blue Funnel ships ran to Shanghai and Hong Kong, drawing Chinese sailors to build Europe’s oldest Chinatown around <strong>Pitt Street</strong>. Over 50,000 <strong>Welsh</strong> migrants built brick homes and seventy Welsh chapels, earning Liverpool the tag ‘capital of North Wales’.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Sea links brought global sailors beside Irish families. Liverpool’s <strong>Elder Dempster</strong> palm-oil ships hired West African <strong>Kru</strong> crews from Liberia and Sierra Leone, founding a lasting Black port home near Parliament Street. Indian lascars stayed nearby, where <strong>William Abdullah Quilliam</strong> opened Britain’s 1889 Liverpool mosque.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> From the 1860s Alfred Holt’s Blue Funnel ships ran to Shanghai and Hong Kong, drawing Chinese sailors to build Europe’s oldest Chinatown around <strong>Pitt Street</strong>. Over 50,000 <strong>Welsh</strong> migrants built brick homes and seventy Welsh chapels, earning Liverpool the tag ‘capital of North Wales’.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Irish families were joined by global maritime communities. Liverpool’s <strong>Elder Dempster</strong> steamers traded West African palm oil and hired skilled Liberian and Sierra Leonean <strong>Kru</strong> sailors. Settling around Parliament Street and Pitt Street, Kru mariners married local women and founded one of Britain’s oldest Black communities. Indian lascars also lodged nearby, and William Quilliam opened Liverpool’s mosque in 1889.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> From the 1860s Alfred Holt’s <strong>Blue Funnel Line</strong> steamed directly to Shanghai and Hong Kong. Chinese seamen opened boarding houses, grocers, and laundries around <strong>Pitt Street</strong>, creating Europe’s oldest Chinatown. Meanwhile, over 50,000 <strong>Welsh</strong> migrants built Liverpool’s brick suburbs and seventy Welsh chapels, earning Liverpool the nickname ‘capital of North Wales’.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Irish families were joined by global maritime communities. Liverpool’s <strong>Elder Dempster</strong> steamers traded West African palm oil and hired skilled Liberian and Sierra Leonean <strong>Kru</strong> sailors. Settling around Parliament Street and Pitt Street, Kru mariners married local women and founded one of Britain’s oldest Black communities. Indian lascars also lodged nearby, and William Quilliam opened Liverpool’s mosque in 1889.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> From the 1860s Alfred Holt’s <strong>Blue Funnel Line</strong> steamed directly to Shanghai and Hong Kong. Chinese seamen opened boarding houses, grocers, and laundries around <strong>Pitt Street</strong>, creating Europe’s oldest Chinatown. Meanwhile, over 50,000 <strong>Welsh</strong> migrants built Liverpool’s brick suburbs and seventy Welsh chapels, earning Liverpool the nickname ‘capital of North Wales’.</p>",
           "level_4": "Beyond Irish migrants, Elder Dempster palm-oil steamers brought West African Kru sailors to south-end Liverpool, Alfred Holt’s Blue Funnel Line anchored Europe’s oldest Chinatown around Pitt Street, Indian lascars crewed steamers, and 50,000+ Welsh migrants built terraced suburbs.",
           "isReversed": true,
           "image": "/images/migrants_britain/l11_b4_mersey_shipping_pier_head.jpg",
@@ -14844,11 +14804,11 @@ export default {
           "theme_heading": "Evaluating Liverpool’s Transformation by 1900",
           "act_title": "Stage 5: Evaluating Liverpool’s Transformation by 1900 — How had migration transformed Liverpool’s health, politics, and identity by 1900?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By 1900 newcomers had transformed Liverpool’s public health and housing. Irish migrant <strong>Kitty Wilkinson</strong> boiled neighbours’ infected clothes in the 1832 cholera crisis, inspiring Britain’s first public wash-house in 1842. Clearing slums in 1869, Liverpool Corporation built <strong>St Martin’s Cottages</strong>, Europe’s first municipal council housing flats.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Sailors’ cheap meat-and-potato stew, <em>lobscouse</em>, gave locals their proud name <strong>Scouse</strong>. Irish, Welsh, and Lancashire speech fused into a crisp urban accent. Though sectarianism and poor colonial pay endured, migrants forged Liverpool’s granite docks and public health firsts.</p>"
+            "<span class=\"para-ref\">[5.1]</span> By 1900 migration had reshaped Liverpool’s public policy and municipal housing. Londonderry-born migrant <strong>Kitty Wilkinson</strong> boiled neighbours’ infected bedding during cholera, inspiring Liverpool to open Britain’s first public wash-house in 1842. Following Dr Duncan’s cellar clearances, Liverpool Corporation built <strong>St Martin’s Cottages</strong> in 1869—the very first municipal council flats in Europe.",
+            "<span class=\"para-ref\">[5.2]</span> Sailors’ cheap meat-and-potato stew, <em>lobscouse</em>, gave Liverpudlians the proud name <strong>Scousers</strong>. Irish, North Walian, and Lancashire speech blended into Britain’s most recognisable urban accent. Although sectarian divides and unequal colonial pay for Kru and lascar crews persisted, migrants had built Liverpool’s granite docks, public health breakthroughs, and Atlantic identity."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By 1900 newcomers had transformed Liverpool’s public health and housing. Irish migrant <strong>Kitty Wilkinson</strong> boiled neighbours’ infected clothes in the 1832 cholera crisis, inspiring Britain’s first public wash-house in 1842. Clearing slums in 1869, Liverpool Corporation built <strong>St Martin’s Cottages</strong>, Europe’s first municipal council housing flats.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Sailors’ cheap meat-and-potato stew, <em>lobscouse</em>, gave locals their proud name <strong>Scouse</strong>. Irish, Welsh, and Lancashire speech fused into a crisp urban accent. Though sectarianism and poor colonial pay endured, migrants forged Liverpool’s granite docks and public health firsts.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By 1900 newcomers had transformed Liverpool’s public health and housing. Irish migrant <strong>Kitty Wilkinson</strong> boiled neighbours’ infected clothes in the 1832 cholera crisis, inspiring Britain’s first public wash-house in 1842. Clearing slums in 1869, Liverpool Corporation built <strong>St Martin’s Cottages</strong>, Europe’s first municipal council housing flats.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Sailors’ cheap meat-and-potato stew, <em>lobscouse</em>, gave locals their proud name <strong>Scouse</strong>. Irish, Welsh, and Lancashire speech fused into a crisp urban accent. Though sectarianism and poor colonial pay endured, migrants forged Liverpool’s granite docks and public health firsts.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By 1900 migration had reshaped Liverpool’s public policy and municipal housing. Londonderry-born migrant <strong>Kitty Wilkinson</strong> boiled neighbours’ infected bedding during cholera, inspiring Liverpool to open Britain’s first public wash-house in 1842. Following Dr Duncan’s cellar clearances, Liverpool Corporation built <strong>St Martin’s Cottages</strong> in 1869—the very first municipal council flats in Europe.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Sailors’ cheap meat-and-potato stew, <em>lobscouse</em>, gave Liverpudlians the proud name <strong>Scousers</strong>. Irish, North Walian, and Lancashire speech blended into Britain’s most recognisable urban accent. Although sectarian divides and unequal colonial pay for Kru and lascar crews persisted, migrants had built Liverpool’s granite docks, public health breakthroughs, and Atlantic identity.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By 1900 migration had reshaped Liverpool’s public policy and municipal housing. Londonderry-born migrant <strong>Kitty Wilkinson</strong> boiled neighbours’ infected bedding during cholera, inspiring Liverpool to open Britain’s first public wash-house in 1842. Following Dr Duncan’s cellar clearances, Liverpool Corporation built <strong>St Martin’s Cottages</strong> in 1869—the very first municipal council flats in Europe.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Sailors’ cheap meat-and-potato stew, <em>lobscouse</em>, gave Liverpudlians the proud name <strong>Scousers</strong>. Irish, North Walian, and Lancashire speech blended into Britain’s most recognisable urban accent. Although sectarian divides and unequal colonial pay for Kru and lascar crews persisted, migrants had built Liverpool’s granite docks, public health breakthroughs, and Atlantic identity.</p>",
           "level_4": "By 1900 migration had forged Liverpool’s entire modern identity: pioneering British public health (Dr Duncan, Kitty Wilkinson’s wash-houses, and 1869 council flats), blending Irish, Welsh, and Scandinavian speech into ‘Scouse’, and anchoring Europe’s oldest Chinatown and Black communities.",
           "isReversed": false,
           "concept_widget": {
@@ -14894,7 +14854,7 @@ export default {
                 "value_label": "50,000+"
               }
             ],
-            "prose_hash": "44dca6b26061"
+            "prose_hash": "c222ae1bc5c2"
           }
         }
       ],
@@ -14913,7 +14873,7 @@ export default {
           "trigger": "7 Miles of Enclosed Granite Docks, handling 40% of world maritime trade.",
           "desc": "Liverpool in the nineteenth century • role in migration • cotton • emigration",
           "connective": "Made Liverpool simultaneously Europe’s biggest departure port for America and Britain’s main western gateway for migrants.",
-          "prose_hash": "a240a542e5"
+          "prose_hash": "e63d7dd832"
         },
         {
           "stage": 2,
@@ -14929,7 +14889,7 @@ export default {
           "trigger": "1845–47 Potato Blight & Five- Pence Deck Tickets, overwhelming Clarence Dock.",
           "desc": "Irish migrants • Black ’47 • 300,000 arrivals • 22.3% Irish-born",
           "connective": "Turned Liverpool overnight into the most heavily Irish city anywhere outside Ireland.",
-          "prose_hash": "66b83f06d9"
+          "prose_hash": "51fa6f547c"
         },
         {
           "stage": 3,
@@ -14945,7 +14905,7 @@ export default {
           "trigger": "1847 Typhus Crisis, Poor Law Deportations & Orange–Green Political Rivalry.",
           "desc": "experiences of migrants • Vauxhall cellars • Dr Duncan • T.P. O’Connor",
           "connective": "Exposed Irish families to deadly cellar housing, casual ‘stand’ poverty, and sectarian riots—yet forged Britain’s strongest Irish parliamentary base.",
-          "prose_hash": "62a643f319"
+          "prose_hash": "d0e2547cd7"
         },
         {
           "stage": 4,
@@ -14961,7 +14921,7 @@ export default {
           "trigger": "Elder Dempster & Alfred Holt Steamers, anchoring Britain’s oldest Chinatown and Black community.",
           "desc": "Kru sailors • Pitt Street Chinatown • lascars • Liverpool Welsh",
           "connective": "Made Liverpool’s south-end docks a truly global meeting point alongside 50,000+ Welsh builders and Scottish engineers.",
-          "prose_hash": "22664ed3ad"
+          "prose_hash": "254639feb8"
         },
         {
           "stage": 5,
@@ -14977,7 +14937,7 @@ export default {
           "trigger": "Public Health Pioneering & Cultural Fusion, forging a distinctive Atlantic port identity.",
           "desc": "Dr Duncan • Scouse lobscouse • public wash-houses • Atlantic identity",
           "connective": "Turned harsh port poverty into Britain’s pioneer city of public health, council housing, and unmistakable Scouse speech.",
-          "prose_hash": "270be9ea9f"
+          "prose_hash": "2063767e66"
         }
       ],
       "causal_domino_spine": {
@@ -14995,7 +14955,7 @@ export default {
             "desc": "Liverpool in the nineteenth century • role in migration • cotton • emigration",
             "connective": "Made Liverpool simultaneously Europe’s biggest departure port for America and Britain’s main western gateway for migrants.",
             "question": "What dual role in migration did Liverpool play during the nineteenth century?",
-            "prose_hash": "a240a542e5"
+            "prose_hash": "e63d7dd832"
           },
           {
             "step": 2,
@@ -15008,7 +14968,7 @@ export default {
             "desc": "Irish migrants • Black ’47 • 300,000 arrivals • 22.3% Irish-born",
             "connective": "Turned Liverpool overnight into the most heavily Irish city anywhere outside Ireland.",
             "question": "How did An Gorta Mór transform Irish migration to Liverpool by 1851?",
-            "prose_hash": "66b83f06d9"
+            "prose_hash": "51fa6f547c"
           },
           {
             "step": 3,
@@ -15021,7 +14981,7 @@ export default {
             "desc": "experiences of migrants • Vauxhall cellars • Dr Duncan • T.P. O’Connor",
             "connective": "Exposed Irish families to deadly cellar housing, casual ‘stand’ poverty, and sectarian riots—yet forged Britain’s strongest Irish parliamentary base.",
             "question": "What hardships and breakthroughs shaped Irish experiences in Victorian Liverpool?",
-            "prose_hash": "62a643f319"
+            "prose_hash": "d0e2547cd7"
           },
           {
             "step": 4,
@@ -15034,7 +14994,7 @@ export default {
             "desc": "Kru sailors • Pitt Street Chinatown • lascars • Liverpool Welsh",
             "connective": "Made Liverpool’s south-end docks a truly global meeting point alongside 50,000+ Welsh builders and Scottish engineers.",
             "question": "Which maritime and Welsh communities shaped Liverpool alongside Irish families?",
-            "prose_hash": "22664ed3ad"
+            "prose_hash": "254639feb8"
           },
           {
             "step": 5,
@@ -15047,7 +15007,7 @@ export default {
             "desc": "Dr Duncan • Scouse lobscouse • public wash-houses • Atlantic identity",
             "connective": "Turned harsh port poverty into Britain’s pioneer city of public health, council housing, and unmistakable Scouse speech.",
             "question": "How had migration transformed Liverpool’s health, politics, and identity by 1900?",
-            "prose_hash": "270be9ea9f"
+            "prose_hash": "2063767e66"
           }
         ]
       },
@@ -16088,8 +16048,7 @@ export default {
             "def": "Liverpool physician appointed in January 1847 as Britain’s first Medical Officer of Heal."
           }
         ]
-      },
-      "narrative_audio_pending": true
+      }
     },
     {
       "id": "lesson_12",
@@ -16103,9 +16062,9 @@ export default {
       "prefix": "KT 3.3",
       "thematic_strand": "Case Study: Jewish East End of London",
       "title": "KT 3.3 Case Study: Jewish Migrants in the East End of London, c1881–1900",
-      "enquiry": "What shaped Eastern European Jewish life in London’s East End, 1881–1900?",
-      "enquiryQuestion": "What shaped Eastern European Jewish life in London’s East End, 1881–1900?",
-      "enquiry_question": "What shaped Eastern European Jewish life in London’s East End, 1881–1900?",
+      "enquiry": "What shaped the experience of Eastern European Jewish migrants in London’s East End between 1881 and 1900?",
+      "enquiryQuestion": "What shaped the experience of Eastern European Jewish migrants in London’s East End between 1881 and 1900?",
+      "enquiry_question": "What shaped the experience of Eastern European Jewish migrants in London’s East End between 1881 and 1900?",
       "specification_anchor": "3.3 Case studies: The experience of Jewish migrants in the East End of London in the late nineteenth century.",
       "card_image": "/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg",
       "card_position": "center center",
@@ -16132,11 +16091,11 @@ export default {
           "theme_heading": "Tsarist Pogroms, the May Laws & Whitechapel Arrival",
           "act_title": "Stage 1: Tsarist Pogroms, the May Laws & Whitechapel Arrival — Why did over 120,000 Ashkenazi Jews settle in Whitechapel after 1881?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before 1880 most of Britain’s 60,000 Jews spoke English and held steady trades. After Tsar Alexander II died in an 1881 bomb plot, false rumours scapegoated Russian Jews. Violent <strong>pogroms</strong> hit Russia’s <strong>Pale of Settlement</strong> across Poland, Lithuania, and Ukraine before Tsar Alexander III’s 1882 May Laws squeezed survival.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Steaming via Hamburg to the Thames, 120,000 to 150,000 Yiddish-speaking <strong>Ashkenazi</strong> refugees settled in Britain in the late nineteenth century (1881–1914). Half packed into two square miles of <strong>Whitechapel</strong> and Spitalfields beside London Docks, shaping the experience of <strong>Jewish migrants</strong> in the East End of London.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Before 1880 Britain’s 60,000 Jews were largely settled and English-speaking. In March 1881 bombers assassinated Tsar Alexander II of Russia, and false rumours scapegoated Jews. Violent mob attacks called <strong>pogroms</strong> swept Russia’s <strong>Pale of Settlement</strong> across Poland, Lithuania, and Ukraine. Tsar Alexander III’s 1882 <strong>May Laws</strong> then evicted rural Jews and capped school places.",
+            "<span class=\"para-ref\">[1.2]</span> Travelling via Hamburg and Bremen steamers to the Thames, between 120,000 and 150,000 Yiddish-speaking <strong>Ashkenazi</strong> refugees settled in Britain between 1881 and 1914. Roughly half clustered within two square miles of <strong>Whitechapel</strong> and Spitalfields beside London Docks. That dense urban arrival defined the experience of Jewish migrants in the East End of London in the late nineteenth century."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before 1880 most of Britain’s 60,000 Jews spoke English and held steady trades. After Tsar Alexander II died in an 1881 bomb plot, false rumours scapegoated Russian Jews. Violent <strong>pogroms</strong> hit Russia’s <strong>Pale of Settlement</strong> across Poland, Lithuania, and Ukraine before Tsar Alexander III’s 1882 May Laws squeezed survival.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Steaming via Hamburg to the Thames, 120,000 to 150,000 Yiddish-speaking <strong>Ashkenazi</strong> refugees settled in Britain in the late nineteenth century (1881–1914). Half packed into two square miles of <strong>Whitechapel</strong> and Spitalfields beside London Docks, shaping the experience of <strong>Jewish migrants</strong> in the East End of London.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before 1880 most of Britain’s 60,000 Jews spoke English and held steady trades. After Tsar Alexander II died in an 1881 bomb plot, false rumours scapegoated Russian Jews. Violent <strong>pogroms</strong> hit Russia’s <strong>Pale of Settlement</strong> across Poland, Lithuania, and Ukraine before Tsar Alexander III’s 1882 May Laws squeezed survival.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Steaming via Hamburg to the Thames, 120,000 to 150,000 Yiddish-speaking <strong>Ashkenazi</strong> refugees settled in Britain in the late nineteenth century (1881–1914). Half packed into two square miles of <strong>Whitechapel</strong> and Spitalfields beside London Docks, shaping the experience of <strong>Jewish migrants</strong> in the East End of London.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before 1880 Britain’s 60,000 Jews were largely settled and English-speaking. In March 1881 bombers assassinated Tsar Alexander II of Russia, and false rumours scapegoated Jews. Violent mob attacks called <strong>pogroms</strong> swept Russia’s <strong>Pale of Settlement</strong> across Poland, Lithuania, and Ukraine. Tsar Alexander III’s 1882 <strong>May Laws</strong> then evicted rural Jews and capped school places.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Travelling via Hamburg and Bremen steamers to the Thames, between 120,000 and 150,000 Yiddish-speaking <strong>Ashkenazi</strong> refugees settled in Britain between 1881 and 1914. Roughly half clustered within two square miles of <strong>Whitechapel</strong> and Spitalfields beside London Docks. That dense urban arrival defined the experience of Jewish migrants in the East End of London in the late nineteenth century.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before 1880 Britain’s 60,000 Jews were largely settled and English-speaking. In March 1881 bombers assassinated Tsar Alexander II of Russia, and false rumours scapegoated Jews. Violent mob attacks called <strong>pogroms</strong> swept Russia’s <strong>Pale of Settlement</strong> across Poland, Lithuania, and Ukraine. Tsar Alexander III’s 1882 <strong>May Laws</strong> then evicted rural Jews and capped school places.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Travelling via Hamburg and Bremen steamers to the Thames, between 120,000 and 150,000 Yiddish-speaking <strong>Ashkenazi</strong> refugees settled in Britain between 1881 and 1914. Roughly half clustered within two square miles of <strong>Whitechapel</strong> and Spitalfields beside London Docks. That dense urban arrival defined the experience of Jewish migrants in the East End of London in the late nineteenth century.</p>",
           "level_4": "After Tsar Alexander II was assassinated in 1881, violent anti-Jewish pogroms and the restrictive 1882 May Laws across the Russian Empire’s Pale of Settlement drove 120,000–150,000 Ashkenazi Jews to Britain, clustering in Whitechapel and Spitalfields.",
           "isReversed": false,
           "image": "/images/migrants_britain/l12_b1_petticoat_lane_phil_may_1897.jpg",
@@ -16151,11 +16110,11 @@ export default {
           "theme_heading": "Self-Help, Charity & Anglicisation at the Jews’ Free School",
           "act_title": "Stage 2: Self-Help, Charity & Anglicisation at the Jews’ Free School — How did Jewish charities and the Jews’ Free School support newcomers?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Settled Anglo-Jewish leaders pitied newcomers yet feared visible poverty might stir antisemitism. Through the <strong>Jewish Board of Guardians</strong> and Brune Street’s <strong>Soup Kitchen</strong>, charities gave kosher self-help meals, tool loans, and home checks so arrivals rarely touched English parish Poor Law relief.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Nathan Rothschild’s housing firm built clean Spitalfields flats with running water. Even more vital, Bell Lane’s <strong>Jews’ Free School (JFS)</strong> taught up to 4,000 pupils and drove fast <strong>anglicisation</strong>. Teachers forbade Yiddish while drilling fluent English and British history for working life.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Established Anglo-Jewish leaders pitied Russian refugees yet worried visible poverty might stir English antisemitism. Through the <strong>Jewish Board of Guardians</strong> and Brune Street’s <strong>Soup Kitchen</strong>, communal charities supplied kosher food, interest-free tool loans, and sanitary inspectors. Thanks to generous self-help, almost no Jewish newcomers ever claimed English parish Poor Law relief.",
+            "<span class=\"para-ref\">[2.2]</span> Nathan Rothschild’s Four Per Cent Dwellings Company also built sanitary Spitalfields tenement flats with clean running water. Above all, Bell Lane’s <strong>Jews’ Free School (JFS)</strong>—teaching 4,000 pupils under headmaster Moses Angel—drove rapid <strong>anglicisation</strong>. Classrooms forbade Yiddish, drilled fluent English and British history, and prepared refugee children for skilled British citizenship."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Settled Anglo-Jewish leaders pitied newcomers yet feared visible poverty might stir antisemitism. Through the <strong>Jewish Board of Guardians</strong> and Brune Street’s <strong>Soup Kitchen</strong>, charities gave kosher self-help meals, tool loans, and home checks so arrivals rarely touched English parish Poor Law relief.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Nathan Rothschild’s housing firm built clean Spitalfields flats with running water. Even more vital, Bell Lane’s <strong>Jews’ Free School (JFS)</strong> taught up to 4,000 pupils and drove fast <strong>anglicisation</strong>. Teachers forbade Yiddish while drilling fluent English and British history for working life.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Settled Anglo-Jewish leaders pitied newcomers yet feared visible poverty might stir antisemitism. Through the <strong>Jewish Board of Guardians</strong> and Brune Street’s <strong>Soup Kitchen</strong>, charities gave kosher self-help meals, tool loans, and home checks so arrivals rarely touched English parish Poor Law relief.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Nathan Rothschild’s housing firm built clean Spitalfields flats with running water. Even more vital, Bell Lane’s <strong>Jews’ Free School (JFS)</strong> taught up to 4,000 pupils and drove fast <strong>anglicisation</strong>. Teachers forbade Yiddish while drilling fluent English and British history for working life.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Established Anglo-Jewish leaders pitied Russian refugees yet worried visible poverty might stir English antisemitism. Through the <strong>Jewish Board of Guardians</strong> and Brune Street’s <strong>Soup Kitchen</strong>, communal charities supplied kosher food, interest-free tool loans, and sanitary inspectors. Thanks to generous self-help, almost no Jewish newcomers ever claimed English parish Poor Law relief.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Nathan Rothschild’s Four Per Cent Dwellings Company also built sanitary Spitalfields tenement flats with clean running water. Above all, Bell Lane’s <strong>Jews’ Free School (JFS)</strong>—teaching 4,000 pupils under headmaster Moses Angel—drove rapid <strong>anglicisation</strong>. Classrooms forbade Yiddish, drilled fluent English and British history, and prepared refugee children for skilled British citizenship.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Established Anglo-Jewish leaders pitied Russian refugees yet worried visible poverty might stir English antisemitism. Through the <strong>Jewish Board of Guardians</strong> and Brune Street’s <strong>Soup Kitchen</strong>, communal charities supplied kosher food, interest-free tool loans, and sanitary inspectors. Thanks to generous self-help, almost no Jewish newcomers ever claimed English parish Poor Law relief.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Nathan Rothschild’s Four Per Cent Dwellings Company also built sanitary Spitalfields tenement flats with clean running water. Above all, Bell Lane’s <strong>Jews’ Free School (JFS)</strong>—teaching 4,000 pupils under headmaster Moses Angel—drove rapid <strong>anglicisation</strong>. Classrooms forbade Yiddish, drilled fluent English and British history, and prepared refugee children for skilled British citizenship.</p>",
           "level_4": "Established Anglo-Jewish charities—the Jewish Board of Guardians, Brune Street Soup Kitchen, and Rothschild model tenements—kept newcomers off parish poor rates, while the Jews’ Free School (JFS) in Bell Lane anglicised 4,000 children at a time.",
           "isReversed": true,
           "image": "/images/migrants_britain/l12_b2_jewish_soup_kitchen_brune_st.jpg",
@@ -16170,11 +16129,11 @@ export default {
           "theme_heading": "Garret ‘Sweating’ Workshops — Tailoring, Boots & Strikes",
           "act_title": "Stage 3: Garret ‘Sweating’ Workshops — Tailoring, Boots & Strikes — Why did so many East End Jewish migrants work in garret ‘sweating’ workshops?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Over half of East End Jewish migrants entered tailoring, bootmaking, cap-making, or cabinet shops. English factories stayed open Saturdays, so orthodox workers joined tiny back rooms led by Yiddish-speaking subcontractors called <strong>sweaters</strong>. Workshops shut Friday evening for the Saturday <strong>Sabbath</strong> and opened Sundays instead.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Subdivided stitching made affordable ready-to-wear clothes for British workers, yet shifts hit fifteen hours inside hot, crowded rooms. After an 1888–90 Lords inquiry, 10,000 Jewish tailors launched the <strong>1889 Tailors’ Strike</strong>, using £100 from London dock strikers to win twelve-hour days.</p>"
+            "<span class=\"para-ref\">[3.1]</span> Over half of East End Jewish workers entered tailoring, bootmaking, cap-making, cigar-rolling, or cabinet workshops. Because English factories required Saturday shifts, orthodox newcomers joined small tenement rooms run by a Yiddish-speaking subcontractor, called a <strong>sweater</strong>. Workshops closed every Friday dusk for the Saturday <strong>Sabbath</strong> and opened on Sundays instead.",
+            "<span class=\"para-ref\">[3.2]</span> Dividing coat-making into machine stitching, basting, and pressing created affordable ready-to-wear clothes for British workers. Yet peak-season shifts lasted fifteen hours in hot, steam-filled garrets. After an 1888–90 House of Lords inquiry exposed conditions, 10,000 Jewish garment workers staged the <strong>1889 Tailors’ Strike</strong>. Backed by £100 from London’s dock strikers, they won a twelve-hour day."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Over half of East End Jewish migrants entered tailoring, bootmaking, cap-making, or cabinet shops. English factories stayed open Saturdays, so orthodox workers joined tiny back rooms led by Yiddish-speaking subcontractors called <strong>sweaters</strong>. Workshops shut Friday evening for the Saturday <strong>Sabbath</strong> and opened Sundays instead.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Subdivided stitching made affordable ready-to-wear clothes for British workers, yet shifts hit fifteen hours inside hot, crowded rooms. After an 1888–90 Lords inquiry, 10,000 Jewish tailors launched the <strong>1889 Tailors’ Strike</strong>, using £100 from London dock strikers to win twelve-hour days.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Over half of East End Jewish migrants entered tailoring, bootmaking, cap-making, or cabinet shops. English factories stayed open Saturdays, so orthodox workers joined tiny back rooms led by Yiddish-speaking subcontractors called <strong>sweaters</strong>. Workshops shut Friday evening for the Saturday <strong>Sabbath</strong> and opened Sundays instead.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Subdivided stitching made affordable ready-to-wear clothes for British workers, yet shifts hit fifteen hours inside hot, crowded rooms. After an 1888–90 Lords inquiry, 10,000 Jewish tailors launched the <strong>1889 Tailors’ Strike</strong>, using £100 from London dock strikers to win twelve-hour days.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Over half of East End Jewish workers entered tailoring, bootmaking, cap-making, cigar-rolling, or cabinet workshops. Because English factories required Saturday shifts, orthodox newcomers joined small tenement rooms run by a Yiddish-speaking subcontractor, called a <strong>sweater</strong>. Workshops closed every Friday dusk for the Saturday <strong>Sabbath</strong> and opened on Sundays instead.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Dividing coat-making into machine stitching, basting, and pressing created affordable ready-to-wear clothes for British workers. Yet peak-season shifts lasted fifteen hours in hot, steam-filled garrets. After an 1888–90 House of Lords inquiry exposed conditions, 10,000 Jewish garment workers staged the <strong>1889 Tailors’ Strike</strong>. Backed by £100 from London’s dock strikers, they won a twelve-hour day.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Over half of East End Jewish workers entered tailoring, bootmaking, cap-making, cigar-rolling, or cabinet workshops. Because English factories required Saturday shifts, orthodox newcomers joined small tenement rooms run by a Yiddish-speaking subcontractor, called a <strong>sweater</strong>. Workshops closed every Friday dusk for the Saturday <strong>Sabbath</strong> and opened on Sundays instead.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Dividing coat-making into machine stitching, basting, and pressing created affordable ready-to-wear clothes for British workers. Yet peak-season shifts lasted fifteen hours in hot, steam-filled garrets. After an 1888–90 House of Lords inquiry exposed conditions, 10,000 Jewish garment workers staged the <strong>1889 Tailors’ Strike</strong>. Backed by £100 from London’s dock strikers, they won a twelve-hour day.</p>",
           "level_4": "Small tenement ‘sweating’ workshops in tailoring, cap-making, bootmaking, and cabinetry hired newcomers who spoke only Yiddish, required little capital, and closed for the Saturday Jewish Sabbath—though fourteen-hour days sparked the 10,000-strong 1889 Tailors’ Strike.",
           "isReversed": false,
           "concept_widget": {
@@ -16205,7 +16164,7 @@ export default {
             "eyebrow": "East End Workshop Economy",
             "title": "Inside East End Garret Workshops and the 1889 Strike",
             "placement": "stage",
-            "prose_hash": "c117ff686ed4"
+            "prose_hash": "27a1b0a8f16a"
           }
         },
         {
@@ -16216,11 +16175,11 @@ export default {
           "theme_heading": "Yiddish Theatre, Brick Lane Shtiebels & Israel Zangwill",
           "act_title": "Stage 4: Yiddish Theatre, Brick Lane Shtiebels & Israel Zangwill — How did Yiddish theatre, prayer rooms, and writers enrich East End culture?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Russian and Polish arrivals founded dozens of warm upstairs prayer rooms called <em>shtiebels</em>. In 1898 strict orthodox Ashkenazi migrants consecrated the 1743 Brick Lane chapel as the <strong>Machzike Hadath</strong> Great Synagogue. Nearby Petticoat Lane stalls buzzed with salt-beef, herrings, bagels, and daily Yiddish newspapers.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Every Saturday night families packed Whitechapel Road’s <strong>Pavilion Theatre</strong> for Yiddish plays, operas, and Shakespeare. Meanwhile, Spitalfields-raised JFS pupil <strong>Israel Zangwill</strong> wrote his famous 1892 novel <em>Children of the Ghetto</em>, explaining East End struggles warmly and coining the phrase ‘the Melting Pot’.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Finding formal English synagogues unfamiliar, Russian and Polish arrivals founded dozens of warm upstairs prayer rooms called <em>shtiebels</em>. In 1898 orthodox families consecrated the former 1743 Huguenot chapel at <strong>59 Brick Lane</strong> as the <strong>Machzike Hadath</strong> Great Synagogue. Nearby Petticoat Lane stalls sold kosher salt-beef, herrings, bagels, and daily Yiddish newspapers.",
+            "<span class=\"para-ref\">[4.2]</span> Saturday evenings after Shabbat saw families pack Whitechapel Road’s <strong>Pavilion Theatre</strong> for lively Yiddish dramas, operas, and Shakespeare plays. Meanwhile, Spitalfields-born former JFS pupil <strong>Israel Zangwill</strong> published his bestselling 1892 novel <em>Children of the Ghetto</em>. Zangwill introduced English readers sympathetically to East End life and later coined the famous phrase ‘the Melting Pot’."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Russian and Polish arrivals founded dozens of warm upstairs prayer rooms called <em>shtiebels</em>. In 1898 strict orthodox Ashkenazi migrants consecrated the 1743 Brick Lane chapel as the <strong>Machzike Hadath</strong> Great Synagogue. Nearby Petticoat Lane stalls buzzed with salt-beef, herrings, bagels, and daily Yiddish newspapers.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Every Saturday night families packed Whitechapel Road’s <strong>Pavilion Theatre</strong> for Yiddish plays, operas, and Shakespeare. Meanwhile, Spitalfields-raised JFS pupil <strong>Israel Zangwill</strong> wrote his famous 1892 novel <em>Children of the Ghetto</em>, explaining East End struggles warmly and coining the phrase ‘the Melting Pot’.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Russian and Polish arrivals founded dozens of warm upstairs prayer rooms called <em>shtiebels</em>. In 1898 strict orthodox Ashkenazi migrants consecrated the 1743 Brick Lane chapel as the <strong>Machzike Hadath</strong> Great Synagogue. Nearby Petticoat Lane stalls buzzed with salt-beef, herrings, bagels, and daily Yiddish newspapers.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Every Saturday night families packed Whitechapel Road’s <strong>Pavilion Theatre</strong> for Yiddish plays, operas, and Shakespeare. Meanwhile, Spitalfields-raised JFS pupil <strong>Israel Zangwill</strong> wrote his famous 1892 novel <em>Children of the Ghetto</em>, explaining East End struggles warmly and coining the phrase ‘the Melting Pot’.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Finding formal English synagogues unfamiliar, Russian and Polish arrivals founded dozens of warm upstairs prayer rooms called <em>shtiebels</em>. In 1898 orthodox families consecrated the former 1743 Huguenot chapel at <strong>59 Brick Lane</strong> as the <strong>Machzike Hadath</strong> Great Synagogue. Nearby Petticoat Lane stalls sold kosher salt-beef, herrings, bagels, and daily Yiddish newspapers.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Saturday evenings after Shabbat saw families pack Whitechapel Road’s <strong>Pavilion Theatre</strong> for lively Yiddish dramas, operas, and Shakespeare plays. Meanwhile, Spitalfields-born former JFS pupil <strong>Israel Zangwill</strong> published his bestselling 1892 novel <em>Children of the Ghetto</em>. Zangwill introduced English readers sympathetically to East End life and later coined the famous phrase ‘the Melting Pot’.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Finding formal English synagogues unfamiliar, Russian and Polish arrivals founded dozens of warm upstairs prayer rooms called <em>shtiebels</em>. In 1898 orthodox families consecrated the former 1743 Huguenot chapel at <strong>59 Brick Lane</strong> as the <strong>Machzike Hadath</strong> Great Synagogue. Nearby Petticoat Lane stalls sold kosher salt-beef, herrings, bagels, and daily Yiddish newspapers.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Saturday evenings after Shabbat saw families pack Whitechapel Road’s <strong>Pavilion Theatre</strong> for lively Yiddish dramas, operas, and Shakespeare plays. Meanwhile, Spitalfields-born former JFS pupil <strong>Israel Zangwill</strong> published his bestselling 1892 novel <em>Children of the Ghetto</em>. Zangwill introduced English readers sympathetically to East End life and later coined the famous phrase ‘the Melting Pot’.</p>",
           "level_4": "East End newcomers built a lively cultural world of small home prayer rooms (shtiebels), the Machzike Hadath synagogue on Brick Lane, Yiddish newspapers, packed plays at Whitechapel’s Pavilion Theatre, and Israel Zangwill’s bestselling English novel Children of the Ghetto (1892).",
           "isReversed": true,
           "image": "/images/migrants_britain/l12_b4_fournier_brick_lane_east_end.jpg",
@@ -16235,11 +16194,11 @@ export default {
           "theme_heading": "Rent Tensions, the British Brothers’ League & Royal Commission",
           "act_title": "Stage 5: Rent Tensions, the British Brothers’ League & Royal Commission — Why did the British Brothers’ League campaign against aliens in 1901?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In the 1890s rail depots and warehouses demolished East End cottages, sending rents soaring. Greedy landlords charged upfront <strong>key-money</strong> bribes just to hand tenants room keys. Police confirmed low crime and drunkenness, yet locals resented Sunday shop noise and Yiddish signs.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Stepney MP <strong>Major William Evans-Gordon</strong> helped launch the 1901 <strong>British Brothers’ League</strong> under ‘England for the English’. Packed Mile End rallies gathered 45,000 signatures, prompting the 1902–03 <strong>Royal Commission on Alien Immigration</strong> and setting up Britain’s 1905 Aliens Act.</p>"
+            "<span class=\"para-ref\">[5.1]</span> During the 1890s railway yards and warehouses demolished thousands of East End cottages, driving rents sharply upward. Unscrupulous landlords demanded upfront <strong>key-money</strong> bribes just to hand over room keys. Although police confirmed Jewish streets had low crime and drunkenness, evicted tenants resented Sunday workshop noise and unfamiliar Yiddish shop signs.",
+            "<span class=\"para-ref\">[5.2]</span> Stepney Conservative MP <strong>Major William Evans-Gordon</strong> joined William Stanley Shaw in 1901 to launch the <strong>British Brothers’ League</strong>. Staging packed Mile End rallies under ‘England for the English’, they gathered 45,000 petition signatures. In response, the Conservative government appointed the 1902–03 <strong>Royal Commission on Alien Immigration</strong>, paving the way for the 1905 Aliens Act."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In the 1890s rail depots and warehouses demolished East End cottages, sending rents soaring. Greedy landlords charged upfront <strong>key-money</strong> bribes just to hand tenants room keys. Police confirmed low crime and drunkenness, yet locals resented Sunday shop noise and Yiddish signs.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Stepney MP <strong>Major William Evans-Gordon</strong> helped launch the 1901 <strong>British Brothers’ League</strong> under ‘England for the English’. Packed Mile End rallies gathered 45,000 signatures, prompting the 1902–03 <strong>Royal Commission on Alien Immigration</strong> and setting up Britain’s 1905 Aliens Act.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In the 1890s rail depots and warehouses demolished East End cottages, sending rents soaring. Greedy landlords charged upfront <strong>key-money</strong> bribes just to hand tenants room keys. Police confirmed low crime and drunkenness, yet locals resented Sunday shop noise and Yiddish signs.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Stepney MP <strong>Major William Evans-Gordon</strong> helped launch the 1901 <strong>British Brothers’ League</strong> under ‘England for the English’. Packed Mile End rallies gathered 45,000 signatures, prompting the 1902–03 <strong>Royal Commission on Alien Immigration</strong> and setting up Britain’s 1905 Aliens Act.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> During the 1890s railway yards and warehouses demolished thousands of East End cottages, driving rents sharply upward. Unscrupulous landlords demanded upfront <strong>key-money</strong> bribes just to hand over room keys. Although police confirmed Jewish streets had low crime and drunkenness, evicted tenants resented Sunday workshop noise and unfamiliar Yiddish shop signs.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Stepney Conservative MP <strong>Major William Evans-Gordon</strong> joined William Stanley Shaw in 1901 to launch the <strong>British Brothers’ League</strong>. Staging packed Mile End rallies under ‘England for the English’, they gathered 45,000 petition signatures. In response, the Conservative government appointed the 1902–03 <strong>Royal Commission on Alien Immigration</strong>, paving the way for the 1905 Aliens Act.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> During the 1890s railway yards and warehouses demolished thousands of East End cottages, driving rents sharply upward. Unscrupulous landlords demanded upfront <strong>key-money</strong> bribes just to hand over room keys. Although police confirmed Jewish streets had low crime and drunkenness, evicted tenants resented Sunday workshop noise and unfamiliar Yiddish shop signs.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Stepney Conservative MP <strong>Major William Evans-Gordon</strong> joined William Stanley Shaw in 1901 to launch the <strong>British Brothers’ League</strong>. Staging packed Mile End rallies under ‘England for the English’, they gathered 45,000 petition signatures. In response, the Conservative government appointed the 1902–03 <strong>Royal Commission on Alien Immigration</strong>, paving the way for the 1905 Aliens Act.</p>",
           "level_4": "Severe housing shortages, ‘key-money’ rent hikes, and misunderstandings over Sunday trading sparked anti-alien agitation led by Stepney Tory MP Major William Evans-Gordon and the British Brothers’ League (1901), prompting the 1902–03 Royal Commission on Alien Immigration.",
           "isReversed": false,
           "concept_widget": {
@@ -16273,7 +16232,7 @@ export default {
             "eyebrow": "Road to Border Control",
             "title": "How East End Tensions Led to the 1905 Aliens Act",
             "placement": "stage",
-            "prose_hash": "c95ecf78b902"
+            "prose_hash": "272cda845a90"
           }
         }
       ],
@@ -16292,7 +16251,7 @@ export default {
           "trigger": "March 1881 Assassination of Tsar Alexander II & 1882 May Laws, unleashing violent pogroms.",
           "desc": "Jewish migrants in the East End • pogroms • Pale of Settlement • Whitechapel",
           "connective": "Brought 120,000 to 150,000 Yiddish-speaking refugees into two square miles beside London’s docks.",
-          "prose_hash": "02c5f75e87"
+          "prose_hash": "9c6aa1e903"
         },
         {
           "stage": 2,
@@ -16308,7 +16267,7 @@ export default {
           "trigger": "Communal Welfare & Rapid English Schooling, keeping refugees off state Poor Law rates.",
           "desc": "Jewish Board of Guardians • Brune Street Soup Kitchen • Jews’ Free School",
           "connective": "Prevented destitute newcomers from burdening parish ratepayers while turning East End children into fluent English speakers.",
-          "prose_hash": "cbde836a11"
+          "prose_hash": "576ce878bd"
         },
         {
           "stage": 3,
@@ -16324,7 +16283,7 @@ export default {
           "trigger": "Subdivided Coat-Making Division of Labour, allowing Yiddish speakers to work while observing Saturday Sabbath.",
           "desc": "sweating system • tailoring • bootmaking • 1889 Tailors’ Strike",
           "connective": "Revolutionised affordable ready-to-wear British clothes while sparking long hours, union strikes, and parliamentary inquiries.",
-          "prose_hash": "c117ff686e"
+          "prose_hash": "27a1b0a8f1"
         },
         {
           "stage": 4,
@@ -16340,7 +16299,7 @@ export default {
           "trigger": "Dense Street Community, sustaining vibrant Yiddish literature, drama, and orthodox worship.",
           "desc": "Pavilion Theatre • Brick Lane synagogue • Yiddish press • Israel Zangwill",
           "connective": "Turned Whitechapel Road and Brick Lane into a thriving cultural hub bridging Eastern Europe and modern English literature.",
-          "prose_hash": "a67eb76722"
+          "prose_hash": "3590d5096e"
         },
         {
           "stage": 5,
@@ -16356,7 +16315,7 @@ export default {
           "trigger": "Housing Demolitions & Boer War Nationalism, fuelling organised agitation for border controls.",
           "desc": "key-money • Major Evans-Gordon • British Brothers’ League • 1902 Royal Commission",
           "connective": "Built the direct political pressure in Stepney that ended Britain’s eighty-year open-border era with the Aliens Act of 1905.",
-          "prose_hash": "c95ecf78b9"
+          "prose_hash": "272cda845a"
         }
       ],
       "causal_domino_spine": {
@@ -16374,7 +16333,7 @@ export default {
             "desc": "Jewish migrants in the East End • pogroms • Pale of Settlement • Whitechapel",
             "connective": "Brought 120,000 to 150,000 Yiddish-speaking refugees into two square miles beside London’s docks.",
             "question": "Why did over 120,000 Ashkenazi Jews settle in Whitechapel after 1881?",
-            "prose_hash": "02c5f75e87"
+            "prose_hash": "9c6aa1e903"
           },
           {
             "step": 2,
@@ -16387,7 +16346,7 @@ export default {
             "desc": "Jewish Board of Guardians • Brune Street Soup Kitchen • Jews’ Free School",
             "connective": "Prevented destitute newcomers from burdening parish ratepayers while turning East End children into fluent English speakers.",
             "question": "How did Jewish charities and the Jews’ Free School support newcomers?",
-            "prose_hash": "cbde836a11"
+            "prose_hash": "576ce878bd"
           },
           {
             "step": 3,
@@ -16400,7 +16359,7 @@ export default {
             "desc": "sweating system • tailoring • bootmaking • 1889 Tailors’ Strike",
             "connective": "Revolutionised affordable ready-to-wear British clothes while sparking long hours, union strikes, and parliamentary inquiries.",
             "question": "Why did so many East End Jewish migrants work in garret ‘sweating’ workshops?",
-            "prose_hash": "c117ff686e"
+            "prose_hash": "27a1b0a8f1"
           },
           {
             "step": 4,
@@ -16413,7 +16372,7 @@ export default {
             "desc": "Pavilion Theatre • Brick Lane synagogue • Yiddish press • Israel Zangwill",
             "connective": "Turned Whitechapel Road and Brick Lane into a thriving cultural hub bridging Eastern Europe and modern English literature.",
             "question": "How did Yiddish theatre, prayer rooms, and writers enrich East End culture?",
-            "prose_hash": "a67eb76722"
+            "prose_hash": "3590d5096e"
           },
           {
             "step": 5,
@@ -16426,7 +16385,7 @@ export default {
             "desc": "key-money • Major Evans-Gordon • British Brothers’ League • 1902 Royal Commission",
             "connective": "Built the direct political pressure in Stepney that ended Britain’s eighty-year open-border era with the Aliens Act of 1905.",
             "question": "Why did the British Brothers’ League campaign against aliens in 1901?",
-            "prose_hash": "c95ecf78b9"
+            "prose_hash": "272cda845a"
           }
         ]
       },
@@ -17661,8 +17620,7 @@ export default {
             "def": "Anglo-Jewish charity (founded 1859) providing relief, sanitation help, and interest-free."
           }
         ]
-      },
-      "narrative_audio_pending": true
+      }
     },
     {
       "id": "lesson_13",
@@ -17676,9 +17634,9 @@ export default {
       "prefix": "KT 4.1",
       "thematic_strand": "World Wars, Commonwealth, EU & Border Laws",
       "title": "KT 4.1: World Wars, Decolonisation, EU Membership & Immigration Laws, c1900–present",
-      "enquiry": "Why did World Wars, decolonisation, EU ties, and laws reshape migration after 1900?",
-      "enquiryQuestion": "Why did World Wars, decolonisation, EU ties, and laws reshape migration after 1900?",
-      "enquiry_question": "Why did World Wars, decolonisation, EU ties, and laws reshape migration after 1900?",
+      "enquiry": "Why did two World Wars, decolonisation, EU membership, and parliamentary laws transform migration to Britain after 1900?",
+      "enquiryQuestion": "Why did two World Wars, decolonisation, EU membership, and parliamentary laws transform migration to Britain after 1900?",
+      "enquiry_question": "Why did two World Wars, decolonisation, EU membership, and parliamentary laws transform migration to Britain after 1900?",
       "specification_anchor": "4.1 The context for migration: change and continuity in reasons for migration and patterns of settlement, including migrants from Ireland, Europe, the British Empire and the Commonwealth; refugees and asylum seekers; the changing context of British society: the World Wars, the end of the British Empire, decolonisation and the development of the Commonwealth, EU membership, legislation on immigration and nationality, including the Aliens Act (1905) and British Nationality Acts.",
       "card_image": "/images/migrants_britain/l13_banner_303_polish_squadron_raf_1940.jpg",
       "card_position": "center center",
@@ -17705,11 +17663,11 @@ export default {
           "theme_heading": "Ending the Open Door — The Aliens Act (1905)",
           "act_title": "Stage 1: Ending the Open Door — The Aliens Act (1905) — How did the Aliens Act (1905) change British government control over migration?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across 1900–present, <strong>change and continuity</strong> marked Britain’s <strong>reasons for migration</strong>, as jobs and shelter lasted while state borders rose. Inside the changing context of British society, Westminster ended eighty open years. Prime Minister Balfour passed the <strong>Aliens Act (1905)</strong>, Britain’s first peacetime legislation on immigration and nationality.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Port officers barred ‘undesirable’ steerage passengers lacking £5, facing illness, or carrying criminal records, while wealthier cabin passengers sailed untouched. Liberal MPs guarded an asylum exemption for people fleeing religious or political harm. Wartime 1914 and 1919 laws soon added police registration and Home Office work permits.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Clear <strong>change and continuity</strong> shaped twentieth-century <strong>reasons for migration</strong>, as work and refuge endured while state border control began. Inside the changing context of British society, Westminster ended eighty years of open borders. Prime Minister Arthur Balfour’s government passed the <strong>Aliens Act (1905)</strong>, Britain’s first peacetime legislation on immigration and nationality.",
+            "<span class=\"para-ref\">[1.2]</span> Port officers could now bar ‘undesirable’ steerage passengers on larger ships if they lacked £5, had criminal records, or were ill. Wealthier cabin passengers remained completely exempt. Crucially, Liberal MPs preserved an asylum clause protecting refugees fleeing religious or political persecution. Wartime Acts in 1914 and 1919 soon added compulsory police registration and Home Office work permits."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across 1900–present, <strong>change and continuity</strong> marked Britain’s <strong>reasons for migration</strong>, as jobs and shelter lasted while state borders rose. Inside the changing context of British society, Westminster ended eighty open years. Prime Minister Balfour passed the <strong>Aliens Act (1905)</strong>, Britain’s first peacetime legislation on immigration and nationality.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Port officers barred ‘undesirable’ steerage passengers lacking £5, facing illness, or carrying criminal records, while wealthier cabin passengers sailed untouched. Liberal MPs guarded an asylum exemption for people fleeing religious or political harm. Wartime 1914 and 1919 laws soon added police registration and Home Office work permits.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across 1900–present, <strong>change and continuity</strong> marked Britain’s <strong>reasons for migration</strong>, as jobs and shelter lasted while state borders rose. Inside the changing context of British society, Westminster ended eighty open years. Prime Minister Balfour passed the <strong>Aliens Act (1905)</strong>, Britain’s first peacetime legislation on immigration and nationality.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Port officers barred ‘undesirable’ steerage passengers lacking £5, facing illness, or carrying criminal records, while wealthier cabin passengers sailed untouched. Liberal MPs guarded an asylum exemption for people fleeing religious or political harm. Wartime 1914 and 1919 laws soon added police registration and Home Office work permits.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Clear <strong>change and continuity</strong> shaped twentieth-century <strong>reasons for migration</strong>, as work and refuge endured while state border control began. Inside the changing context of British society, Westminster ended eighty years of open borders. Prime Minister Arthur Balfour’s government passed the <strong>Aliens Act (1905)</strong>, Britain’s first peacetime legislation on immigration and nationality.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Port officers could now bar ‘undesirable’ steerage passengers on larger ships if they lacked £5, had criminal records, or were ill. Wealthier cabin passengers remained completely exempt. Crucially, Liberal MPs preserved an asylum clause protecting refugees fleeing religious or political persecution. Wartime Acts in 1914 and 1919 soon added compulsory police registration and Home Office work permits.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Clear <strong>change and continuity</strong> shaped twentieth-century <strong>reasons for migration</strong>, as work and refuge endured while state border control began. Inside the changing context of British society, Westminster ended eighty years of open borders. Prime Minister Arthur Balfour’s government passed the <strong>Aliens Act (1905)</strong>, Britain’s first peacetime legislation on immigration and nationality.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Port officers could now bar ‘undesirable’ steerage passengers on larger ships if they lacked £5, had criminal records, or were ill. Wealthier cabin passengers remained completely exempt. Crucially, Liberal MPs preserved an asylum clause protecting refugees fleeing religious or political persecution. Wartime Acts in 1914 and 1919 soon added compulsory police registration and Home Office work permits.</p>",
           "level_4": "Passed by Arthur Balfour’s Conservative government after East End agitation, the Aliens Act (1905) ended Britain’s open-door era by letting port officers bar ‘undesirable’ steerage passengers without £5 or a job, while preserving an asylum exception for persecution.",
           "isReversed": false,
           "image": "/images/migrants_britain/l13_b1_arthur_balfour_1905.jpg",
@@ -17724,11 +17682,11 @@ export default {
           "theme_heading": "Two World Wars — Belgians, Kindertransport & Polish Resettlement",
           "act_title": "Stage 2: Two World Wars — Belgians, Kindertransport & Polish Resettlement — How did the two World Wars bring refugees and allied servicemen to Britain?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Global conflict in the two <strong>World Wars</strong> brought millions of allies and refugees ashore. In 1914 roughly 250,000 <strong>Belgian refugees</strong> stayed until peace alongside Empire troops. After Germany’s 1938 <em>Kristallnacht</em>, Britain lifted visa rules for the <strong>Kindertransport</strong>, rescuing nearly 10,000 unaccompanied Jewish children.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1939–45 Caribbean RAF crew, Indian sailors, and 200,000 Polish troops—like Battle of Britain aces <strong>No. 303 Polish Squadron</strong>—fought alongside Britain. Because Soviet communism meant arrest at home, Attlee’s <strong>Polish Resettlement Act (1947)</strong> helped 160,000 Polish veterans settle permanently.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Global conflict during the <strong>World Wars</strong> brought millions of allies and refugees across Britain’s shores. In 1914 around 250,000 <strong>Belgian refugees</strong> received warm wartime shelter before returning home, while Empire troops and seamen served Britain. After Nazi Germany’s November 1938 <em>Kristallnacht</em> attacks, Britain waived visa delays for the <strong>Kindertransport</strong>, rescuing nearly 10,000 unaccompanied Jewish children.",
+            "<span class=\"para-ref\">[2.2]</span> From 1939 to 1945 Caribbean RAF ground crew, Indian seamen, and 200,000 Polish troops—including fighter heroes <strong>No. 303 Polish Squadron</strong>—fought beside Britain. When Soviet communism took over post-war Poland, returning home meant arrest. Attlee’s Labour government therefore passed the <strong>Polish Resettlement Act (1947)</strong>, helping 160,000 Polish veterans and families settle permanently."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Global conflict in the two <strong>World Wars</strong> brought millions of allies and refugees ashore. In 1914 roughly 250,000 <strong>Belgian refugees</strong> stayed until peace alongside Empire troops. After Germany’s 1938 <em>Kristallnacht</em>, Britain lifted visa rules for the <strong>Kindertransport</strong>, rescuing nearly 10,000 unaccompanied Jewish children.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1939–45 Caribbean RAF crew, Indian sailors, and 200,000 Polish troops—like Battle of Britain aces <strong>No. 303 Polish Squadron</strong>—fought alongside Britain. Because Soviet communism meant arrest at home, Attlee’s <strong>Polish Resettlement Act (1947)</strong> helped 160,000 Polish veterans settle permanently.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Global conflict in the two <strong>World Wars</strong> brought millions of allies and refugees ashore. In 1914 roughly 250,000 <strong>Belgian refugees</strong> stayed until peace alongside Empire troops. After Germany’s 1938 <em>Kristallnacht</em>, Britain lifted visa rules for the <strong>Kindertransport</strong>, rescuing nearly 10,000 unaccompanied Jewish children.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1939–45 Caribbean RAF crew, Indian sailors, and 200,000 Polish troops—like Battle of Britain aces <strong>No. 303 Polish Squadron</strong>—fought alongside Britain. Because Soviet communism meant arrest at home, Attlee’s <strong>Polish Resettlement Act (1947)</strong> helped 160,000 Polish veterans settle permanently.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Global conflict during the <strong>World Wars</strong> brought millions of allies and refugees across Britain’s shores. In 1914 around 250,000 <strong>Belgian refugees</strong> received warm wartime shelter before returning home, while Empire troops and seamen served Britain. After Nazi Germany’s November 1938 <em>Kristallnacht</em> attacks, Britain waived visa delays for the <strong>Kindertransport</strong>, rescuing nearly 10,000 unaccompanied Jewish children.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> From 1939 to 1945 Caribbean RAF ground crew, Indian seamen, and 200,000 Polish troops—including fighter heroes <strong>No. 303 Polish Squadron</strong>—fought beside Britain. When Soviet communism took over post-war Poland, returning home meant arrest. Attlee’s Labour government therefore passed the <strong>Polish Resettlement Act (1947)</strong>, helping 160,000 Polish veterans and families settle permanently.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Global conflict during the <strong>World Wars</strong> brought millions of allies and refugees across Britain’s shores. In 1914 around 250,000 <strong>Belgian refugees</strong> received warm wartime shelter before returning home, while Empire troops and seamen served Britain. After Nazi Germany’s November 1938 <em>Kristallnacht</em> attacks, Britain waived visa delays for the <strong>Kindertransport</strong>, rescuing nearly 10,000 unaccompanied Jewish children.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> From 1939 to 1945 Caribbean RAF ground crew, Indian seamen, and 200,000 Polish troops—including fighter heroes <strong>No. 303 Polish Squadron</strong>—fought beside Britain. When Soviet communism took over post-war Poland, returning home meant arrest. Attlee’s Labour government therefore passed the <strong>Polish Resettlement Act (1947)</strong>, helping 160,000 Polish veterans and families settle permanently.</p>",
           "level_4": "Both World Wars reshaped migration: 250,000 Belgian refugees and millions of Empire troops served in 1914–18; 10,000 Jewish children arrived on the 1938–39 Kindertransport; and the 1947 Polish Resettlement Act enabled 160,000 Polish servicemen and families to settle.",
           "isReversed": true,
           "image": "/images/migrants_britain/l13_b2_indian_soldiers_brighton_pavilion_1915.jpg",
@@ -17743,11 +17701,11 @@ export default {
           "theme_heading": "From Open CUKC Citizenship (1948) to Restrictive Gatekeeping",
           "act_title": "Stage 3: From Open CUKC Citizenship (1948) to Restrictive Gatekeeping — How did laws between 1948 and 1981 curb free Commonwealth entry?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Post-war <strong>British Nationality Acts</strong> reshaped legal citizenship across continents. Passed in July 1948 to bind the Commonwealth, Attlee’s <strong>British Nationality Act (1948)</strong> named 800 million people citizens. Every Citizen of the United Kingdom and Colonies held full rights to enter, live, vote, and work.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Political pressure shut that open door step by step. Macmillan’s 1962 Act demanded scarce work vouchers, prompting solo workers to bring families permanently before curbs tightened. The 1968 Act restricted Kenyan Asians lacking UK-born grandparents; 1971 limited ‘patrials’, and 1981 ended automatic birthright citizenship.</p>"
+            "<span class=\"para-ref\">[3.1]</span> Post-war <strong>British Nationality Acts</strong> redrew legal belonging across half the globe. Passed in July 1948 to keep the post-imperial Commonwealth united, Attlee’s <strong>British Nationality Act (1948)</strong> created Citizen of the United Kingdom and Colonies status. All 800 million Empire and Commonwealth subjects held full legal rights to enter, live, vote, and work in Britain.",
+            "<span class=\"para-ref\">[3.2]</span> Political pressure reversed that open door within a generation. Macmillan’s <strong>Commonwealth Immigrants Act (1962)</strong> required scarce work vouchers, prompting solo workers to bring families permanently before curbs tightened. Next, the 1968 Act restricted Kenyan Asians lacking a UK-born grandparent. Heath’s 1971 Immigration Act limited entry to ‘patrials’, and the 1981 Act ended automatic birthright citizenship."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Post-war <strong>British Nationality Acts</strong> reshaped legal citizenship across continents. Passed in July 1948 to bind the Commonwealth, Attlee’s <strong>British Nationality Act (1948)</strong> named 800 million people citizens. Every Citizen of the United Kingdom and Colonies held full rights to enter, live, vote, and work.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Political pressure shut that open door step by step. Macmillan’s 1962 Act demanded scarce work vouchers, prompting solo workers to bring families permanently before curbs tightened. The 1968 Act restricted Kenyan Asians lacking UK-born grandparents; 1971 limited ‘patrials’, and 1981 ended automatic birthright citizenship.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Post-war <strong>British Nationality Acts</strong> reshaped legal citizenship across continents. Passed in July 1948 to bind the Commonwealth, Attlee’s <strong>British Nationality Act (1948)</strong> named 800 million people citizens. Every Citizen of the United Kingdom and Colonies held full rights to enter, live, vote, and work.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Political pressure shut that open door step by step. Macmillan’s 1962 Act demanded scarce work vouchers, prompting solo workers to bring families permanently before curbs tightened. The 1968 Act restricted Kenyan Asians lacking UK-born grandparents; 1971 limited ‘patrials’, and 1981 ended automatic birthright citizenship.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Post-war <strong>British Nationality Acts</strong> redrew legal belonging across half the globe. Passed in July 1948 to keep the post-imperial Commonwealth united, Attlee’s <strong>British Nationality Act (1948)</strong> created Citizen of the United Kingdom and Colonies status. All 800 million Empire and Commonwealth subjects held full legal rights to enter, live, vote, and work in Britain.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Political pressure reversed that open door within a generation. Macmillan’s <strong>Commonwealth Immigrants Act (1962)</strong> required scarce work vouchers, prompting solo workers to bring families permanently before curbs tightened. Next, the 1968 Act restricted Kenyan Asians lacking a UK-born grandparent. Heath’s 1971 Immigration Act limited entry to ‘patrials’, and the 1981 Act ended automatic birthright citizenship.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Post-war <strong>British Nationality Acts</strong> redrew legal belonging across half the globe. Passed in July 1948 to keep the post-imperial Commonwealth united, Attlee’s <strong>British Nationality Act (1948)</strong> created Citizen of the United Kingdom and Colonies status. All 800 million Empire and Commonwealth subjects held full legal rights to enter, live, vote, and work in Britain.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Political pressure reversed that open door within a generation. Macmillan’s <strong>Commonwealth Immigrants Act (1962)</strong> required scarce work vouchers, prompting solo workers to bring families permanently before curbs tightened. Next, the 1968 Act restricted Kenyan Asians lacking a UK-born grandparent. Heath’s 1971 Immigration Act limited entry to ‘patrials’, and the 1981 Act ended automatic birthright citizenship.</p>",
           "level_4": "Whereas the British Nationality Act (1948) confirmed the right of 800 million Empire and Commonwealth citizens to live and work in Britain, the 1962 and 1968 Commonwealth Immigrants Acts, 1971 Immigration Act, and 1981 British Nationality Act restricted non-white entry through vouchers and ancestry rules.",
           "isReversed": false,
           "concept_widget": {
@@ -17779,7 +17737,7 @@ export default {
             "title": "From Open CUKC Citizenship to Gatekeeping (1948–1981)",
             "placement": "stage",
             "continuity_anchor": "Across every Act from 1948 to 1981, Westminster redrew legal belonging around Britain's changing ties with its former Empire and Commonwealth.",
-            "prose_hash": "475fd2dcafbb"
+            "prose_hash": "5e52e71c485c"
           }
         },
         {
@@ -17790,11 +17748,11 @@ export default {
           "theme_heading": "Decolonisation, the Commonwealth & Post-War Labour Shortages",
           "act_title": "Stage 4: Decolonisation, the Commonwealth & Post-War Labour Shortages — Why did decolonisation and labour shortages draw Commonwealth migrants after 1947?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Post-Blitz rebuilding left Britain short of over one million workers in 1945. Meanwhile, the end of the British Empire, rapid <strong>decolonisation</strong> after 1947 India, and the new <strong>Commonwealth</strong> widened travel. Hundreds of thousands arrived from Ireland, Europe, the British Empire and the Commonwealth, led by half a million Irish workers.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 22 June 1948 troopship <strong>HMT Empire Windrush</strong> docked at Tilbury, symbolising 500,000 Caribbean newcomers by 1971. British NHS and transport bosses recruited directly in Barbados, while 1947 Indian Partition and 1960s Mangla Dam displacement sent Punjabi, Mirpuri, and Sylheti workers north.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Rebuilding bombed cities and factories after 1945 left Britain short of over one million workers. Simultaneously, the end of the British Empire, rapid <strong>decolonisation</strong> from 1947 Indian Partition onward, and the development of the <strong>Commonwealth</strong> reshaped global links. Hundreds of thousands of migrants from Ireland, Europe, the British Empire and the Commonwealth arrived, with Irish workers forming the largest group.",
+            "<span class=\"para-ref\">[4.2]</span> On 22 June 1948 <strong>HMT Empire Windrush</strong> docked at Tilbury, symbolising a <strong>Windrush generation</strong> of roughly 500,000 Caribbean citizens by 1971. Caribbean unemployment and Jamaica’s 1951 hurricane met direct NHS and London Transport recruitment. Meanwhile, 1947 Partition and 1960s Mangla Dam displacement drew Punjabi, Gujarati, Mirpuri, and Sylheti workers to Midlands foundries and northern mills."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Post-Blitz rebuilding left Britain short of over one million workers in 1945. Meanwhile, the end of the British Empire, rapid <strong>decolonisation</strong> after 1947 India, and the new <strong>Commonwealth</strong> widened travel. Hundreds of thousands arrived from Ireland, Europe, the British Empire and the Commonwealth, led by half a million Irish workers.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 22 June 1948 troopship <strong>HMT Empire Windrush</strong> docked at Tilbury, symbolising 500,000 Caribbean newcomers by 1971. British NHS and transport bosses recruited directly in Barbados, while 1947 Indian Partition and 1960s Mangla Dam displacement sent Punjabi, Mirpuri, and Sylheti workers north.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Post-Blitz rebuilding left Britain short of over one million workers in 1945. Meanwhile, the end of the British Empire, rapid <strong>decolonisation</strong> after 1947 India, and the new <strong>Commonwealth</strong> widened travel. Hundreds of thousands arrived from Ireland, Europe, the British Empire and the Commonwealth, led by half a million Irish workers.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 22 June 1948 troopship <strong>HMT Empire Windrush</strong> docked at Tilbury, symbolising 500,000 Caribbean newcomers by 1971. British NHS and transport bosses recruited directly in Barbados, while 1947 Indian Partition and 1960s Mangla Dam displacement sent Punjabi, Mirpuri, and Sylheti workers north.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Rebuilding bombed cities and factories after 1945 left Britain short of over one million workers. Simultaneously, the end of the British Empire, rapid <strong>decolonisation</strong> from 1947 Indian Partition onward, and the development of the <strong>Commonwealth</strong> reshaped global links. Hundreds of thousands of migrants from Ireland, Europe, the British Empire and the Commonwealth arrived, with Irish workers forming the largest group.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 22 June 1948 <strong>HMT Empire Windrush</strong> docked at Tilbury, symbolising a <strong>Windrush generation</strong> of roughly 500,000 Caribbean citizens by 1971. Caribbean unemployment and Jamaica’s 1951 hurricane met direct NHS and London Transport recruitment. Meanwhile, 1947 Partition and 1960s Mangla Dam displacement drew Punjabi, Gujarati, Mirpuri, and Sylheti workers to Midlands foundries and northern mills.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Rebuilding bombed cities and factories after 1945 left Britain short of over one million workers. Simultaneously, the end of the British Empire, rapid <strong>decolonisation</strong> from 1947 Indian Partition onward, and the development of the <strong>Commonwealth</strong> reshaped global links. Hundreds of thousands of migrants from Ireland, Europe, the British Empire and the Commonwealth arrived, with Irish workers forming the largest group.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 22 June 1948 <strong>HMT Empire Windrush</strong> docked at Tilbury, symbolising a <strong>Windrush generation</strong> of roughly 500,000 Caribbean citizens by 1971. Caribbean unemployment and Jamaica’s 1951 hurricane met direct NHS and London Transport recruitment. Meanwhile, 1947 Partition and 1960s Mangla Dam displacement drew Punjabi, Gujarati, Mirpuri, and Sylheti workers to Midlands foundries and northern mills.</p>",
           "level_4": "Post-war reconstruction created a shortage of over one million workers just as the end of the British Empire, decolonisation, and the 1947 Partition of India displaced millions—drawing Irish builders, the Caribbean Windrush generation (from June 1948), and South Asian textile and foundry workers.",
           "isReversed": true,
           "image": "/images/migrants_britain/l13_b4_empire_windrush_arrival_june_1948.jpg",
@@ -17809,11 +17767,11 @@ export default {
           "theme_heading": "EU Membership, Brexit & Global Refugees and Asylum Seekers",
           "act_title": "Stage 5: EU Membership, Brexit & Global Refugees and Asylum Seekers — How did EU membership, Brexit, and refugees reshape settlement after 1973?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Joining Europe’s common market in 1973 led to <strong>EU membership</strong> and free movement. In May 2004 EU enlargement to eight Central and Eastern European ‘A8’ nations brought immediate labour-market access. Over 800,000 Polish and Baltic workers shaped <strong>patterns of settlement</strong> in Boston until <strong>Brexit</strong> introduced a 2021 points visa system.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Under the 1951 UN Convention, Britain also sheltered waves of <strong>refugees and asylum seekers</strong>. Families arrived fleeing Hungary (1956), Uganda (1972), and Vietnam (1979). Later waves brought Bosnians, Somalis, Syrians, Afghans, Hong Kong families, and Ukrainians.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Joining the EEC in 1973—later <strong>EU membership</strong>—introduced European free movement. When eight Eastern European countries joined the EU in May 2004, Britain opened its labour market immediately. Over 800,000 Polish, Lithuanian, and Slovak workers arrived, changing <strong>patterns of settlement</strong> across rural farming towns like Boston. Following the 2016 <strong>Brexit</strong> vote, Britain introduced a global points visa system in 2021.",
+            "<span class=\"para-ref\">[5.2]</span> Under the 1951 UN Convention, Britain also sheltered waves of <strong>refugees and asylum seekers</strong>. Hungarians arrived in 1956, Ugandan Asians in 1972, and Vietnamese families after 1979. Later conflicts brought Bosnians and Somalis in the 1990s. Since 2015 Syrians, Afghans, Hong Kong families, and Ukrainians have found refuge, even as Asylum Acts tightened dispersal rules."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Joining Europe’s common market in 1973 led to <strong>EU membership</strong> and free movement. In May 2004 EU enlargement to eight Central and Eastern European ‘A8’ nations brought immediate labour-market access. Over 800,000 Polish and Baltic workers shaped <strong>patterns of settlement</strong> in Boston until <strong>Brexit</strong> introduced a 2021 points visa system.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Under the 1951 UN Convention, Britain also sheltered waves of <strong>refugees and asylum seekers</strong>. Families arrived fleeing Hungary (1956), Uganda (1972), and Vietnam (1979). Later waves brought Bosnians, Somalis, Syrians, Afghans, Hong Kong families, and Ukrainians.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Joining Europe’s common market in 1973 led to <strong>EU membership</strong> and free movement. In May 2004 EU enlargement to eight Central and Eastern European ‘A8’ nations brought immediate labour-market access. Over 800,000 Polish and Baltic workers shaped <strong>patterns of settlement</strong> in Boston until <strong>Brexit</strong> introduced a 2021 points visa system.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Under the 1951 UN Convention, Britain also sheltered waves of <strong>refugees and asylum seekers</strong>. Families arrived fleeing Hungary (1956), Uganda (1972), and Vietnam (1979). Later waves brought Bosnians, Somalis, Syrians, Afghans, Hong Kong families, and Ukrainians.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Joining the EEC in 1973—later <strong>EU membership</strong>—introduced European free movement. When eight Eastern European countries joined the EU in May 2004, Britain opened its labour market immediately. Over 800,000 Polish, Lithuanian, and Slovak workers arrived, changing <strong>patterns of settlement</strong> across rural farming towns like Boston. Following the 2016 <strong>Brexit</strong> vote, Britain introduced a global points visa system in 2021.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Under the 1951 UN Convention, Britain also sheltered waves of <strong>refugees and asylum seekers</strong>. Hungarians arrived in 1956, Ugandan Asians in 1972, and Vietnamese families after 1979. Later conflicts brought Bosnians and Somalis in the 1990s. Since 2015 Syrians, Afghans, Hong Kong families, and Ukrainians have found refuge, even as Asylum Acts tightened dispersal rules.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Joining the EEC in 1973—later <strong>EU membership</strong>—introduced European free movement. When eight Eastern European countries joined the EU in May 2004, Britain opened its labour market immediately. Over 800,000 Polish, Lithuanian, and Slovak workers arrived, changing <strong>patterns of settlement</strong> across rural farming towns like Boston. Following the 2016 <strong>Brexit</strong> vote, Britain introduced a global points visa system in 2021.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Under the 1951 UN Convention, Britain also sheltered waves of <strong>refugees and asylum seekers</strong>. Hungarians arrived in 1956, Ugandan Asians in 1972, and Vietnamese families after 1979. Later conflicts brought Bosnians and Somalis in the 1990s. Since 2015 Syrians, Afghans, Hong Kong families, and Ukrainians have found refuge, even as Asylum Acts tightened dispersal rules.</p>",
           "level_4": "Joining the EEC/EU (1973) and opening labour markets to eight Eastern European states in 2004 brought over a million Polish, Lithuanian, and Romanian workers—often to rural farming towns like Boston—before Brexit ended EU free movement in 2020 alongside ongoing arrivals of global refugees and asylum seekers.",
           "isReversed": false,
           "image": "/images/migrants_britain/l13_b5_polish_sklep_boston_lincolnshire.jpg",
@@ -17836,7 +17794,7 @@ export default {
           "trigger": "11 August 1905 Aliens Act, introducing Britain’s first modern peacetime border checks.",
           "desc": "Aliens Act (1905) • undesirable immigrants • asylum clause • 1914–19 tightening",
           "connective": "Ended eighty years of open borders and established the state framework for all twentieth-century immigration laws.",
-          "prose_hash": "aa9dd9d2d4"
+          "prose_hash": "98d48377cc"
         },
         {
           "stage": 2,
@@ -17852,7 +17810,7 @@ export default {
           "trigger": "1914 Invasion of Belgium, 1938 Kristallnacht & 1945 Soviet Takeover of Poland.",
           "desc": "World Wars • 250,000 Belgians • Kindertransport • 1947 Polish Resettlement Act",
           "connective": "Brought hundreds of thousands of allied soldiers, empire seamen, and Nazi-era refugees to fight and rebuild in Britain.",
-          "prose_hash": "2b52b05423"
+          "prose_hash": "11945b275e"
         },
         {
           "stage": 3,
@@ -17868,7 +17826,7 @@ export default {
           "trigger": "1948 British Nationality Act Followed by 1962, 1968, 1971 & 1981 Restrictions.",
           "desc": "British Nationality Acts • 1962 & 1968 Commonwealth Acts • 1971 Patriality",
           "connective": "Reversed 1948 Commonwealth free entry step by step until citizenship depended on British parentage rather than birthplace.",
-          "prose_hash": "475fd2dcaf"
+          "prose_hash": "5e52e71c48"
         },
         {
           "stage": 4,
@@ -17884,7 +17842,7 @@ export default {
           "trigger": "1.3m Post-War Labour Shortage, 1947 Indian Partition & Caribbean Hurricane/Sugar Slump.",
           "desc": "end of the British Empire • decolonisation • Commonwealth • Empire Windrush",
           "connective": "Brought Caribbean, Irish, Indian, Pakistani, and Bangladeshi families to rebuild bombed cities, mills, and hospitals.",
-          "prose_hash": "46f159eef7"
+          "prose_hash": "5242094076"
         },
         {
           "stage": 5,
@@ -17900,7 +17858,7 @@ export default {
           "trigger": "1973 EEC Entry, 2004 EU Enlargement, 2016 Brexit Vote & Global Humanitarian Crises.",
           "desc": "EU membership • 2004 Polish/A8 wave • refugees and asylum seekers • rural towns",
           "connective": "Shifted migration toward European free movement across rural market towns before Brexit introduced a global points system.",
-          "prose_hash": "f7186618b9"
+          "prose_hash": "5f9372cc94"
         }
       ],
       "causal_domino_spine": {
@@ -17918,7 +17876,7 @@ export default {
             "desc": "Aliens Act (1905) • undesirable immigrants • asylum clause • 1914–19 tightening",
             "connective": "Ended eighty years of open borders and established the state framework for all twentieth-century immigration laws.",
             "question": "How did the Aliens Act (1905) change British government control over migration?",
-            "prose_hash": "aa9dd9d2d4"
+            "prose_hash": "98d48377cc"
           },
           {
             "step": 2,
@@ -17931,7 +17889,7 @@ export default {
             "desc": "World Wars • 250,000 Belgians • Kindertransport • 1947 Polish Resettlement Act",
             "connective": "Brought hundreds of thousands of allied soldiers, empire seamen, and Nazi-era refugees to fight and rebuild in Britain.",
             "question": "How did the two World Wars bring refugees and allied servicemen to Britain?",
-            "prose_hash": "2b52b05423"
+            "prose_hash": "11945b275e"
           },
           {
             "step": 3,
@@ -17944,7 +17902,7 @@ export default {
             "desc": "British Nationality Acts • 1962 & 1968 Commonwealth Acts • 1971 Patriality",
             "connective": "Reversed 1948 Commonwealth free entry step by step until citizenship depended on British parentage rather than birthplace.",
             "question": "How did laws between 1948 and 1981 curb free Commonwealth entry?",
-            "prose_hash": "475fd2dcaf"
+            "prose_hash": "5e52e71c48"
           },
           {
             "step": 4,
@@ -17957,7 +17915,7 @@ export default {
             "desc": "end of the British Empire • decolonisation • Commonwealth • Empire Windrush",
             "connective": "Brought Caribbean, Irish, Indian, Pakistani, and Bangladeshi families to rebuild bombed cities, mills, and hospitals.",
             "question": "Why did decolonisation and labour shortages draw Commonwealth migrants after 1947?",
-            "prose_hash": "46f159eef7"
+            "prose_hash": "5242094076"
           },
           {
             "step": 5,
@@ -17970,7 +17928,7 @@ export default {
             "desc": "EU membership • 2004 Polish/A8 wave • refugees and asylum seekers • rural towns",
             "connective": "Shifted migration toward European free movement across rural market towns before Brexit introduced a global points system.",
             "question": "How did EU membership, Brexit, and refugees reshape settlement after 1973?",
-            "prose_hash": "f7186618b9"
+            "prose_hash": "5f9372cc94"
           }
         ]
       },
@@ -19009,8 +18967,7 @@ export default {
             "def": "Post-war Labour law granting citizenship pathways, housing camps, and jobs to ~160,000 P."
           }
         ]
-      },
-      "narrative_audio_pending": true
+      }
     },
     {
       "id": "lesson_14",
@@ -19024,9 +18981,9 @@ export default {
       "prefix": "KT 4.2",
       "thematic_strand": "NHS, Anti-Racism, Race Relations Acts & Culture",
       "title": "KT 4.2: Experience & Impact — Public Services, Anti-Racism & Race Relations Acts, c1900–present",
-      "enquiry": "How did migrants fight racism for equal rights while transforming Britain’s services and culture?",
-      "enquiryQuestion": "How did migrants fight racism for equal rights while transforming Britain’s services and culture?",
-      "enquiry_question": "How did migrants fight racism for equal rights while transforming Britain’s services and culture?",
+      "enquiry": "How did migrants confront twentieth-century racism to win equal rights laws while transforming Britain’s NHS, politics, and culture?",
+      "enquiryQuestion": "How did migrants confront twentieth-century racism to win equal rights laws while transforming Britain’s NHS, politics, and culture?",
+      "enquiry_question": "How did migrants confront twentieth-century racism to win equal rights laws while transforming Britain’s NHS, politics, and culture?",
       "specification_anchor": "4.2 The experience and impact of migrants: the experience of migrants in Britain: their relations with the authorities and the existing population, including anti-immigration and equal rights movements; the Race Relations Act (1965); the role of the media; the impact of migrants in Britain, including culture, politics, the urban environment, public services and the economy.",
       "card_image": "/images/migrants_britain/l14_banner_bevan_nhs_launch_july_1948.jpg",
       "card_position": "center center",
@@ -19053,11 +19010,11 @@ export default {
           "theme_heading": "Building the NHS, Public Services & the Post-War Economy",
           "act_title": "Stage 1: Building the NHS, Public Services & the Post-War Economy — How did migrants sustain Britain’s NHS, public transport, and post-war economy?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> The post-war <strong>impact of migrants in Britain</strong> shone clearest in <strong>public services</strong> and the <strong>economy</strong>. Launching on 5 July 1948, thirteen days after Windrush, the NHS needed 50,000 nurses. Irish and Caribbean women staffed hospital wards, and by 1975 over 30 per cent of hospital doctors had trained in South Asia.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> From 1956 <strong>London Transport</strong> opened a Bridgetown, Barbados office, lending fares to 4,500 bus and Tube staff. Irish navvies paved motorways, Poles mined coal, and South Asian night shifts kept Yorkshire wool mills and Midlands engineering foundries competitive.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Nowhere was the <strong>impact of migrants in Britain</strong> clearer than across <strong>public services</strong> and the post-war <strong>economy</strong>. Launched on 5 July 1948, thirteen days after Windrush, the NHS lacked 50,000 nurses. Tens of thousands of Irish and Caribbean women trained on hospital wards. By the 1970s over thirty per cent of NHS hospital doctors had qualified in South Asia.",
+            "<span class=\"para-ref\">[1.2]</span> From 1956 <strong>London Transport</strong> recruited directly in Bridgetown, Barbados, lending fares to over 4,500 bus conductors and Tube staff. Meanwhile, Irish labourers built Britain’s motorways, and Polish and Italian workers staffed brickworks and mines. Across Yorkshire and the Midlands, South Asian night shifts kept wool mills and engineering foundries competitive."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> The post-war <strong>impact of migrants in Britain</strong> shone clearest in <strong>public services</strong> and the <strong>economy</strong>. Launching on 5 July 1948, thirteen days after Windrush, the NHS needed 50,000 nurses. Irish and Caribbean women staffed hospital wards, and by 1975 over 30 per cent of hospital doctors had trained in South Asia.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> From 1956 <strong>London Transport</strong> opened a Bridgetown, Barbados office, lending fares to 4,500 bus and Tube staff. Irish navvies paved motorways, Poles mined coal, and South Asian night shifts kept Yorkshire wool mills and Midlands engineering foundries competitive.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> The post-war <strong>impact of migrants in Britain</strong> shone clearest in <strong>public services</strong> and the <strong>economy</strong>. Launching on 5 July 1948, thirteen days after Windrush, the NHS needed 50,000 nurses. Irish and Caribbean women staffed hospital wards, and by 1975 over 30 per cent of hospital doctors had trained in South Asia.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> From 1956 <strong>London Transport</strong> opened a Bridgetown, Barbados office, lending fares to 4,500 bus and Tube staff. Irish navvies paved motorways, Poles mined coal, and South Asian night shifts kept Yorkshire wool mills and Midlands engineering foundries competitive.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Nowhere was the <strong>impact of migrants in Britain</strong> clearer than across <strong>public services</strong> and the post-war <strong>economy</strong>. Launched on 5 July 1948, thirteen days after Windrush, the NHS lacked 50,000 nurses. Tens of thousands of Irish and Caribbean women trained on hospital wards. By the 1970s over thirty per cent of NHS hospital doctors had qualified in South Asia.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> From 1956 <strong>London Transport</strong> recruited directly in Bridgetown, Barbados, lending fares to over 4,500 bus conductors and Tube staff. Meanwhile, Irish labourers built Britain’s motorways, and Polish and Italian workers staffed brickworks and mines. Across Yorkshire and the Midlands, South Asian night shifts kept wool mills and engineering foundries competitive.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Nowhere was the <strong>impact of migrants in Britain</strong> clearer than across <strong>public services</strong> and the post-war <strong>economy</strong>. Launched on 5 July 1948, thirteen days after Windrush, the NHS lacked 50,000 nurses. Tens of thousands of Irish and Caribbean women trained on hospital wards. By the 1970s over thirty per cent of NHS hospital doctors had qualified in South Asia.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> From 1956 <strong>London Transport</strong> recruited directly in Bridgetown, Barbados, lending fares to over 4,500 bus conductors and Tube staff. Meanwhile, Irish labourers built Britain’s motorways, and Polish and Italian workers staffed brickworks and mines. Across Yorkshire and the Midlands, South Asian night shifts kept wool mills and engineering foundries competitive.</p>",
           "level_4": "Launched two weeks after Windrush in July 1948, the NHS relied heavily on Irish, Caribbean, and Filipino nurses alongside South Asian doctors (over 30 per cent of hospital doctors by the 1970s), while Barbados recruits ran London Transport and Asian workers revived northern textile mills.",
           "isReversed": false,
           "image": "/images/migrants_britain/l14_b1_london_transport_putney_garage_1966.jpg",
@@ -19072,11 +19029,11 @@ export default {
           "theme_heading": "Anti-Immigration Hostility, Media, Policing & Institutional Racism",
           "act_title": "Stage 2: Anti-Immigration Hostility, Media, Policing & Institutional Racism — What anti-immigration hostility and policing failures hit migrants after 1919?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Still, the <strong>experience of migrants in Britain</strong> brought bitter clashes in relations with the authorities and the existing population. In 1919 white sailors rioted across nine ports, killing Jamaican seaman Charles Wotten before a 1925 Order registered Black Britons as aliens. Post-1948 signs read ‘No Blacks, No Dogs, No Irish’.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Fierce <strong>anti-immigration</strong> politics surged in 1968 when Tory MP <strong>Enoch Powell</strong> made his ‘Rivers of Blood’ speech, emboldening the National Front as tabloid media fuelled fears. Police ‘sus’ stops triggered 1981 Brixton riots, 1999 Macpherson exposed police institutional racism, and Hostile Environment laws caused the 2018 Windrush Scandal.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Across the century, the <strong>experience of migrants in Britain</strong> brought sharp friction in relations with the authorities and the existing population. In 1919 white sailors rioted across nine ports, killing Jamaican seaman Charles Wotten in Liverpool, before a 1925 Order registered Black Britons as aliens. Post-1948 newcomers met ‘No Blacks, No Dogs, No Irish’ signs.",
+            "<span class=\"para-ref\">[2.2]</span> Organised <strong>anti-immigration</strong> politics surged in April 1968 when Tory MP <strong>Enoch Powell</strong> gave his ‘Rivers of Blood’ speech. His rhetoric emboldened the National Front while tabloid <strong>media</strong> later stoked asylum fears. Heavy police ‘sus’ stops sparked the 1981 Brixton uprising. Later, the 1999 Macpherson Report exposed police ‘institutional racism’, and the ‘Hostile Environment’ caused the 2018 Windrush Scandal."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Still, the <strong>experience of migrants in Britain</strong> brought bitter clashes in relations with the authorities and the existing population. In 1919 white sailors rioted across nine ports, killing Jamaican seaman Charles Wotten before a 1925 Order registered Black Britons as aliens. Post-1948 signs read ‘No Blacks, No Dogs, No Irish’.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Fierce <strong>anti-immigration</strong> politics surged in 1968 when Tory MP <strong>Enoch Powell</strong> made his ‘Rivers of Blood’ speech, emboldening the National Front as tabloid media fuelled fears. Police ‘sus’ stops triggered 1981 Brixton riots, 1999 Macpherson exposed police institutional racism, and Hostile Environment laws caused the 2018 Windrush Scandal.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Still, the <strong>experience of migrants in Britain</strong> brought bitter clashes in relations with the authorities and the existing population. In 1919 white sailors rioted across nine ports, killing Jamaican seaman Charles Wotten before a 1925 Order registered Black Britons as aliens. Post-1948 signs read ‘No Blacks, No Dogs, No Irish’.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Fierce <strong>anti-immigration</strong> politics surged in 1968 when Tory MP <strong>Enoch Powell</strong> made his ‘Rivers of Blood’ speech, emboldening the National Front as tabloid media fuelled fears. Police ‘sus’ stops triggered 1981 Brixton riots, 1999 Macpherson exposed police institutional racism, and Hostile Environment laws caused the 2018 Windrush Scandal.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Across the century, the <strong>experience of migrants in Britain</strong> brought sharp friction in relations with the authorities and the existing population. In 1919 white sailors rioted across nine ports, killing Jamaican seaman Charles Wotten in Liverpool, before a 1925 Order registered Black Britons as aliens. Post-1948 newcomers met ‘No Blacks, No Dogs, No Irish’ signs.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Organised <strong>anti-immigration</strong> politics surged in April 1968 when Tory MP <strong>Enoch Powell</strong> gave his ‘Rivers of Blood’ speech. His rhetoric emboldened the National Front while tabloid <strong>media</strong> later stoked asylum fears. Heavy police ‘sus’ stops sparked the 1981 Brixton uprising. Later, the 1999 Macpherson Report exposed police ‘institutional racism’, and the ‘Hostile Environment’ caused the 2018 Windrush Scandal.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Across the century, the <strong>experience of migrants in Britain</strong> brought sharp friction in relations with the authorities and the existing population. In 1919 white sailors rioted across nine ports, killing Jamaican seaman Charles Wotten in Liverpool, before a 1925 Order registered Black Britons as aliens. Post-1948 newcomers met ‘No Blacks, No Dogs, No Irish’ signs.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Organised <strong>anti-immigration</strong> politics surged in April 1968 when Tory MP <strong>Enoch Powell</strong> gave his ‘Rivers of Blood’ speech. His rhetoric emboldened the National Front while tabloid <strong>media</strong> later stoked asylum fears. Heavy police ‘sus’ stops sparked the 1981 Brixton uprising. Later, the 1999 Macpherson Report exposed police ‘institutional racism’, and the ‘Hostile Environment’ caused the 2018 Windrush Scandal.</p>",
           "level_4": "Migrants faced the deadly 1919 port race riots, informal ‘colour bars’, Enoch Powell’s 1968 ‘Rivers of Blood’ speech, 1970s National Front marches, tabloid asylum panics, police ‘sus’ stops exposed by the 1981 Scarman and 1999 Macpherson reports, and the 2018 Windrush Scandal.",
           "isReversed": true,
           "concept_widget": {
@@ -19108,7 +19065,7 @@ export default {
             "title": "Hostility and Institutional Friction Across Modern Britain",
             "placement": "stage",
             "continuity_anchor": "Across the century, migrant communities repeatedly faced sharp friction with policing, state policy, and public hostility.",
-            "prose_hash": "e6f864018eff"
+            "prose_hash": "d0b3ee68139a"
           }
         },
         {
@@ -19119,11 +19076,11 @@ export default {
           "theme_heading": "Equal Rights Movements & the Race Relations Acts (1965–1976)",
           "act_title": "Stage 3: Equal Rights Movements & the Race Relations Acts (1965–1976) — How did equal rights movements win Race Relations laws between 1965 and 1976?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Determined <strong>equal rights movements</strong> like CARD and the Indian Workers’ Association fought back. Following Bristol’s 1963 bus victory, Harold Wilson passed the <strong>Race Relations Act (1965)</strong>. It outlawed discrimination in public places while omitting housing and jobs, and banned race hatred speech.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Because the 1965 law omitted housing and jobs, campaigners pushed for the 1968 Act and the tough 1976 Act banning indirect bias under the Commission for Racial Equality. On the streets, locals fought the National Front at the 1977 Battle of Lewisham, and <strong>Rock Against Racism</strong> united 100,000 fans in 1978.</p>"
+            "<span class=\"para-ref\">[3.1]</span> Migrants built determined <strong>equal rights movements</strong>, including the Indian Workers’ Association, West Indian Standing Conference, and CARD (1964). Following Bristol’s 1963 bus boycott, Harold Wilson passed the landmark <strong>Race Relations Act (1965)</strong>. It outlawed discrimination in public places like pubs and hotels, banned incitement to hatred, and created the Race Relations Board.",
+            "<span class=\"para-ref\">[3.2]</span> Because the 1965 Act relied on civil conciliation and omitted housing and jobs, campaigners pressed further. The <strong>1968 Act</strong> outlawed housing and employment discrimination, while the <strong>1976 Act</strong> banned indirect discrimination under the Commission for Racial Equality. On the streets, anti-fascists blocked the National Front at Lewisham (1977), and <strong>Rock Against Racism</strong> united 100,000 music fans in 1978."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Determined <strong>equal rights movements</strong> like CARD and the Indian Workers’ Association fought back. Following Bristol’s 1963 bus victory, Harold Wilson passed the <strong>Race Relations Act (1965)</strong>. It outlawed discrimination in public places while omitting housing and jobs, and banned race hatred speech.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Because the 1965 law omitted housing and jobs, campaigners pushed for the 1968 Act and the tough 1976 Act banning indirect bias under the Commission for Racial Equality. On the streets, locals fought the National Front at the 1977 Battle of Lewisham, and <strong>Rock Against Racism</strong> united 100,000 fans in 1978.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Determined <strong>equal rights movements</strong> like CARD and the Indian Workers’ Association fought back. Following Bristol’s 1963 bus victory, Harold Wilson passed the <strong>Race Relations Act (1965)</strong>. It outlawed discrimination in public places while omitting housing and jobs, and banned race hatred speech.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Because the 1965 law omitted housing and jobs, campaigners pushed for the 1968 Act and the tough 1976 Act banning indirect bias under the Commission for Racial Equality. On the streets, locals fought the National Front at the 1977 Battle of Lewisham, and <strong>Rock Against Racism</strong> united 100,000 fans in 1978.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Migrants built determined <strong>equal rights movements</strong>, including the Indian Workers’ Association, West Indian Standing Conference, and CARD (1964). Following Bristol’s 1963 bus boycott, Harold Wilson passed the landmark <strong>Race Relations Act (1965)</strong>. It outlawed discrimination in public places like pubs and hotels, banned incitement to hatred, and created the Race Relations Board.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Because the 1965 Act relied on civil conciliation and omitted housing and jobs, campaigners pressed further. The <strong>1968 Act</strong> outlawed housing and employment discrimination, while the <strong>1976 Act</strong> banned indirect discrimination under the Commission for Racial Equality. On the streets, anti-fascists blocked the National Front at Lewisham (1977), and <strong>Rock Against Racism</strong> united 100,000 music fans in 1978.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Migrants built determined <strong>equal rights movements</strong>, including the Indian Workers’ Association, West Indian Standing Conference, and CARD (1964). Following Bristol’s 1963 bus boycott, Harold Wilson passed the landmark <strong>Race Relations Act (1965)</strong>. It outlawed discrimination in public places like pubs and hotels, banned incitement to hatred, and created the Race Relations Board.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Because the 1965 Act relied on civil conciliation and omitted housing and jobs, campaigners pressed further. The <strong>1968 Act</strong> outlawed housing and employment discrimination, while the <strong>1976 Act</strong> banned indirect discrimination under the Commission for Racial Equality. On the streets, anti-fascists blocked the National Front at Lewisham (1977), and <strong>Rock Against Racism</strong> united 100,000 music fans in 1978.</p>",
           "level_4": "Inspired by the 1963 Bristol Bus Boycott and Campaign Against Racial Discrimination (CARD), Parliament passed the Race Relations Act (1965) banning public-place colour bars, extended it to housing and jobs in 1968, and banned indirect discrimination in 1976 alongside Rock Against Racism.",
           "isReversed": false,
           "image": "/images/migrants_britain/l14_b3_rock_against_racism_badge.jpg",
@@ -19138,11 +19095,11 @@ export default {
           "theme_heading": "Political Impact — Jayaben Desai, Grunwick & Modern Representation",
           "act_title": "Stage 4: Political Impact — Jayaben Desai, Grunwick & Modern Representation — How did Jayaben Desai’s Grunwick Strike and post-1987 MPs change British politics?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Migrant workers reshaped British trade unions and parliamentary <strong>politics</strong>. Earlier Leicester and London strikes lacked white union backing. Everything turned in August 1976 when Ugandan Asian worker <strong>Jayaben Desai</strong> led Willesden’s <strong>Grunwick</strong> film-lab strike, rallying miners, postmen, and 20,000 unionists to back ‘Strikers in Saris’.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Westminster shifted in 1987 when Labour voters elected <strong>Diane Abbott</strong>, Paul Boateng, Bernie Grant, and Keith Vaz together as Britain’s first Black and Asian MPs since the 1920s. Today over sixty-five minority MPs sit at Westminster, Sadiq Khan governs London, and Rishi Sunak became Prime Minister in 2022.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Migrant activism reshaped British labour and parliamentary <strong>politics</strong>. Earlier strikes in 1965 and 1974 Leicester had lacked white union backing. That changed in August 1976 when Ugandan-Indian worker <strong>Jayaben Desai</strong> led the <strong>Grunwick</strong> walkout in Willesden over low pay and dignity. For two years ‘Strikers in Saris’ drew miners, postmen, and 20,000 unionists onto solidarity pickets.",
+            "<span class=\"para-ref\">[4.2]</span> At Westminster, the 1987 General Election broke decades without minority MPs when <strong>Diane Abbott</strong>, Paul Boateng, Bernie Grant, and Keith Vaz won seats together. By the 2020s over sixty-five MPs came from minority backgrounds. Sadiq Khan won three terms as Mayor of London, and British Asian MP Rishi Sunak served as Prime Minister."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Migrant workers reshaped British trade unions and parliamentary <strong>politics</strong>. Earlier Leicester and London strikes lacked white union backing. Everything turned in August 1976 when Ugandan Asian worker <strong>Jayaben Desai</strong> led Willesden’s <strong>Grunwick</strong> film-lab strike, rallying miners, postmen, and 20,000 unionists to back ‘Strikers in Saris’.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Westminster shifted in 1987 when Labour voters elected <strong>Diane Abbott</strong>, Paul Boateng, Bernie Grant, and Keith Vaz together as Britain’s first Black and Asian MPs since the 1920s. Today over sixty-five minority MPs sit at Westminster, Sadiq Khan governs London, and Rishi Sunak became Prime Minister in 2022.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Migrant workers reshaped British trade unions and parliamentary <strong>politics</strong>. Earlier Leicester and London strikes lacked white union backing. Everything turned in August 1976 when Ugandan Asian worker <strong>Jayaben Desai</strong> led Willesden’s <strong>Grunwick</strong> film-lab strike, rallying miners, postmen, and 20,000 unionists to back ‘Strikers in Saris’.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Westminster shifted in 1987 when Labour voters elected <strong>Diane Abbott</strong>, Paul Boateng, Bernie Grant, and Keith Vaz together as Britain’s first Black and Asian MPs since the 1920s. Today over sixty-five minority MPs sit at Westminster, Sadiq Khan governs London, and Rishi Sunak became Prime Minister in 2022.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Migrant activism reshaped British labour and parliamentary <strong>politics</strong>. Earlier strikes in 1965 and 1974 Leicester had lacked white union backing. That changed in August 1976 when Ugandan-Indian worker <strong>Jayaben Desai</strong> led the <strong>Grunwick</strong> walkout in Willesden over low pay and dignity. For two years ‘Strikers in Saris’ drew miners, postmen, and 20,000 unionists onto solidarity pickets.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> At Westminster, the 1987 General Election broke decades without minority MPs when <strong>Diane Abbott</strong>, Paul Boateng, Bernie Grant, and Keith Vaz won seats together. By the 2020s over sixty-five MPs came from minority backgrounds. Sadiq Khan won three terms as Mayor of London, and British Asian MP Rishi Sunak served as Prime Minister.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Migrant activism reshaped British labour and parliamentary <strong>politics</strong>. Earlier strikes in 1965 and 1974 Leicester had lacked white union backing. That changed in August 1976 when Ugandan-Indian worker <strong>Jayaben Desai</strong> led the <strong>Grunwick</strong> walkout in Willesden over low pay and dignity. For two years ‘Strikers in Saris’ drew miners, postmen, and 20,000 unionists onto solidarity pickets.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> At Westminster, the 1987 General Election broke decades without minority MPs when <strong>Diane Abbott</strong>, Paul Boateng, Bernie Grant, and Keith Vaz won seats together. By the 2020s over sixty-five MPs came from minority backgrounds. Sadiq Khan won three terms as Mayor of London, and British Asian MP Rishi Sunak served as Prime Minister.</p>",
           "level_4": "East African Asian worker Jayaben Desai’s two-year Grunwick Strike (1976–78) won mass postal-worker and miners’ solidarity for migrant women’s rights, while the 1987 election of four Black and Asian MPs launched diverse representation up to twenty-first-century Cabinets and Prime Ministers.",
           "isReversed": true,
           "image": "/images/migrants_britain/l14_b4_jayaben_desai_grunwick_mural.jpg",
@@ -19157,11 +19114,11 @@ export default {
           "theme_heading": "Reshaping Culture & the Urban Environment Across Modern Britain",
           "act_title": "Stage 5: Reshaping Culture & the Urban Environment Across Modern Britain — How have modern migrants reshaped British culture and urban high streets?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Modern migrants transformed British <strong>culture</strong>, science, and sport. German-Jewish refugee Ernst Chain co-made penicillin, and neurologist <strong>Sir Ludwig Guttmann</strong> started the Paralympics at Stoke Mandeville in 1948. Curry houses, ska, bhangra, grime, author Zadie Smith, and four-time Olympic star <strong>Sir Mo Farah</strong> remade British life.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Across Britain’s <strong>urban environment</strong>, streets turned into living cultural landmarks: Brixton’s Windrush Square, Southall Broadway, Manchester’s ‘Curry Mile’, and Brick Lane’s ‘Banglatown’. Regent’s Park Mosque (1977), Southall’s Gurdwara, and Neasden’s hand-carved stone <strong>Swaminarayan Mandir</strong> (1995) reshaped city skylines.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Post-war newcomers revolutionised British <strong>culture</strong>, medical science, and sport. Refugee biochemist Ernst Chain co-developed life-saving penicillin, and German-Jewish neurologist <strong>Sir Ludwig Guttmann</strong> founded the Paralympic Games movement at Stoke Mandeville in 1948. Bangladeshi curry houses, Italian espresso bars, Two-Tone ska, bhangra, grime, novelists like Zadie Smith, and four-time Olympic champion <strong>Sir Mo Farah</strong> redefined modern British life.",
+            "<span class=\"para-ref\">[5.2]</span> Across Britain’s <strong>urban environment</strong>, inner-city streets blossomed into famous cultural hubs: Brixton’s Windrush Square, Southall’s Broadway, Manchester’s ‘Curry Mile’, and Brick Lane’s ‘Banglatown’. Purpose-built sacred landmarks—including Regent’s Park Mosque (1977), Southall’s Gurdwara, and Neasden’s hand-carved stone <strong>Swaminarayan Mandir</strong> (1995)—permanently enriched British skylines."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Modern migrants transformed British <strong>culture</strong>, science, and sport. German-Jewish refugee Ernst Chain co-made penicillin, and neurologist <strong>Sir Ludwig Guttmann</strong> started the Paralympics at Stoke Mandeville in 1948. Curry houses, ska, bhangra, grime, author Zadie Smith, and four-time Olympic star <strong>Sir Mo Farah</strong> remade British life.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Across Britain’s <strong>urban environment</strong>, streets turned into living cultural landmarks: Brixton’s Windrush Square, Southall Broadway, Manchester’s ‘Curry Mile’, and Brick Lane’s ‘Banglatown’. Regent’s Park Mosque (1977), Southall’s Gurdwara, and Neasden’s hand-carved stone <strong>Swaminarayan Mandir</strong> (1995) reshaped city skylines.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Modern migrants transformed British <strong>culture</strong>, science, and sport. German-Jewish refugee Ernst Chain co-made penicillin, and neurologist <strong>Sir Ludwig Guttmann</strong> started the Paralympics at Stoke Mandeville in 1948. Curry houses, ska, bhangra, grime, author Zadie Smith, and four-time Olympic star <strong>Sir Mo Farah</strong> remade British life.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Across Britain’s <strong>urban environment</strong>, streets turned into living cultural landmarks: Brixton’s Windrush Square, Southall Broadway, Manchester’s ‘Curry Mile’, and Brick Lane’s ‘Banglatown’. Regent’s Park Mosque (1977), Southall’s Gurdwara, and Neasden’s hand-carved stone <strong>Swaminarayan Mandir</strong> (1995) reshaped city skylines.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Post-war newcomers revolutionised British <strong>culture</strong>, medical science, and sport. Refugee biochemist Ernst Chain co-developed life-saving penicillin, and German-Jewish neurologist <strong>Sir Ludwig Guttmann</strong> founded the Paralympic Games movement at Stoke Mandeville in 1948. Bangladeshi curry houses, Italian espresso bars, Two-Tone ska, bhangra, grime, novelists like Zadie Smith, and four-time Olympic champion <strong>Sir Mo Farah</strong> redefined modern British life.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Across Britain’s <strong>urban environment</strong>, inner-city streets blossomed into famous cultural hubs: Brixton’s Windrush Square, Southall’s Broadway, Manchester’s ‘Curry Mile’, and Brick Lane’s ‘Banglatown’. Purpose-built sacred landmarks—including Regent’s Park Mosque (1977), Southall’s Gurdwara, and Neasden’s hand-carved stone <strong>Swaminarayan Mandir</strong> (1995)—permanently enriched British skylines.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Post-war newcomers revolutionised British <strong>culture</strong>, medical science, and sport. Refugee biochemist Ernst Chain co-developed life-saving penicillin, and German-Jewish neurologist <strong>Sir Ludwig Guttmann</strong> founded the Paralympic Games movement at Stoke Mandeville in 1948. Bangladeshi curry houses, Italian espresso bars, Two-Tone ska, bhangra, grime, novelists like Zadie Smith, and four-time Olympic champion <strong>Sir Mo Farah</strong> redefined modern British life.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Across Britain’s <strong>urban environment</strong>, inner-city streets blossomed into famous cultural hubs: Brixton’s Windrush Square, Southall’s Broadway, Manchester’s ‘Curry Mile’, and Brick Lane’s ‘Banglatown’. Purpose-built sacred landmarks—including Regent’s Park Mosque (1977), Southall’s Gurdwara, and Neasden’s hand-carved stone <strong>Swaminarayan Mandir</strong> (1995)—permanently enriched British skylines.</p>",
           "level_4": "Modern migrants transformed British culture and the urban environment: turning Brick Lane (‘Banglatown’), Southall, Brixton, and Rusholme into vibrant commercial hubs, making curry and Caribbean dishes national favourites, pioneering ska, Two-Tone, bhangra, and grime, and excelling in literature and Olympic sport.",
           "isReversed": false,
           "concept_widget": {
@@ -19192,7 +19149,7 @@ export default {
             "eyebrow": "Modern British Identity",
             "title": "How Post-War Migrants Reshaped British Culture and Cities",
             "placement": "stage",
-            "prose_hash": "2cba7a1ce4f4"
+            "prose_hash": "3bb93accb169"
           }
         }
       ],
@@ -19211,7 +19168,7 @@ export default {
           "trigger": "5 July 1948 NHS Founding & 1956 Barbados Transport Scheme, staffing vital public services.",
           "desc": "public services • economy • NHS doctors & nurses • London Transport",
           "connective": "Made overseas-born nurses, doctors, bus crews, and factory workers indispensable to everyday British life.",
-          "prose_hash": "0b0753cc0e"
+          "prose_hash": "67593573c7"
         },
         {
           "stage": 2,
@@ -19227,7 +19184,7 @@ export default {
           "trigger": "Post-WWI Job Slumps, 1968 ‘Rivers of Blood’ Speech, Sus Laws & 2018 Windrush Scandal.",
           "desc": "experience of migrants • anti-immigration • media • authorities • Macpherson 1999",
           "connective": "Exposed Black, Asian, and Eastern European Britons to colour bars, hostile tabloids, far-right marches, and state failures.",
-          "prose_hash": "e6f864018e"
+          "prose_hash": "d0b3ee6813"
         },
         {
           "stage": 3,
@@ -19243,7 +19200,7 @@ export default {
           "trigger": "1963 Bristol Boycott & Civil Rights Lobbying, winning statutory anti-discrimination laws.",
           "desc": "equal rights movements • Race Relations Act (1965) • 1968 & 1976 Acts • RAR",
           "connective": "Outlawed racial discrimination step by step across public venues, housing, jobs, and indirect institutional rules.",
-          "prose_hash": "1c9978d4a1"
+          "prose_hash": "ae8351614e"
         },
         {
           "stage": 4,
@@ -19259,7 +19216,7 @@ export default {
           "trigger": "August 1976 Grunwick Walkout, uniting British trade unions behind migrant women workers.",
           "desc": "politics • Jayaben Desai • Grunwick Strike 1976–78 • 1987 MPs",
           "connective": "Turned trade unions from lukewarm bystanders into allies and opened Westminster and City Halls to diverse leaders.",
-          "prose_hash": "bcf7fb3471"
+          "prose_hash": "ad8e087dcc"
         },
         {
           "stage": 5,
@@ -19274,8 +19231,8 @@ export default {
           "tag": "🎵 CULTURE, CUISINE, SPORT & CITIES",
           "trigger": "Generational Cultural Synthesis, weaving global heritage into mainstream British identity.",
           "desc": "culture • urban environment • Brick Lane & Southall • music, food & sport",
-          "connective": "Transformed British culture, penicillin research, Paralympics, music, sport, and urban landmarks like Windrush Square and Southall.",
-          "prose_hash": "2cba7a1ce4"
+          "connective": "Redefined what British food, music, literature, high streets, and national sporting teams look and sound like.",
+          "prose_hash": "3bb93accb1"
         }
       ],
       "causal_domino_spine": {
@@ -19293,7 +19250,7 @@ export default {
             "desc": "public services • economy • NHS doctors & nurses • London Transport",
             "connective": "Made overseas-born nurses, doctors, bus crews, and factory workers indispensable to everyday British life.",
             "question": "How did migrants sustain Britain’s NHS, public transport, and post-war economy?",
-            "prose_hash": "0b0753cc0e"
+            "prose_hash": "67593573c7"
           },
           {
             "step": 2,
@@ -19306,7 +19263,7 @@ export default {
             "desc": "experience of migrants • anti-immigration • media • authorities • Macpherson 1999",
             "connective": "Exposed Black, Asian, and Eastern European Britons to colour bars, hostile tabloids, far-right marches, and state failures.",
             "question": "What anti-immigration hostility and policing failures hit migrants after 1919?",
-            "prose_hash": "e6f864018e"
+            "prose_hash": "d0b3ee6813"
           },
           {
             "step": 3,
@@ -19319,7 +19276,7 @@ export default {
             "desc": "equal rights movements • Race Relations Act (1965) • 1968 & 1976 Acts • RAR",
             "connective": "Outlawed racial discrimination step by step across public venues, housing, jobs, and indirect institutional rules.",
             "question": "How did equal rights movements win Race Relations laws between 1965 and 1976?",
-            "prose_hash": "1c9978d4a1"
+            "prose_hash": "ae8351614e"
           },
           {
             "step": 4,
@@ -19332,7 +19289,7 @@ export default {
             "desc": "politics • Jayaben Desai • Grunwick Strike 1976–78 • 1987 MPs",
             "connective": "Turned trade unions from lukewarm bystanders into allies and opened Westminster and City Halls to diverse leaders.",
             "question": "How did Jayaben Desai’s Grunwick Strike and post-1987 MPs change British politics?",
-            "prose_hash": "bcf7fb3471"
+            "prose_hash": "ad8e087dcc"
           },
           {
             "step": 5,
@@ -19343,9 +19300,9 @@ export default {
             "tag": "🎵 CULTURE, CUISINE, SPORT & CITIES",
             "trigger": "Generational Cultural Synthesis, weaving global heritage into mainstream British identity.",
             "desc": "culture • urban environment • Brick Lane & Southall • music, food & sport",
-            "connective": "Transformed British culture, penicillin research, Paralympics, music, sport, and urban landmarks like Windrush Square and Southall.",
+            "connective": "Redefined what British food, music, literature, high streets, and national sporting teams look and sound like.",
             "question": "How have modern migrants reshaped British culture and urban high streets?",
-            "prose_hash": "2cba7a1ce4"
+            "prose_hash": "3bb93accb1"
           }
         ]
       },
@@ -19878,13 +19835,13 @@ export default {
           "question": "How did post-war migration reshape everyday British public services, science, and urban culture?",
           "q": "How did post-war migration reshape everyday British public services, science, and urban culture?",
           "options": [
-            "Migrants staffed hospitals and buses, co-made penicillin, started the Paralympics, and transformed British culture",
+            "Migrants staffed NHS wards and buses while pioneering penicillin, Paralympics, music, and cultural hubs",
             "Migrants remained restricted to brickworks and coal mines without entering medicine or sport",
             "Refugee scientists returned to continental Europe before penicillin or the Paralympics began",
             "Inner-city streets banned curry houses, espresso bars, and purpose-built mosques after 1977"
           ],
-          "answer": "Migrants staffed hospitals and buses, co-made penicillin, started the Paralympics, and transformed British culture",
-          "a": "Migrants staffed hospitals and buses, co-made penicillin, started the Paralympics, and transformed British culture",
+          "answer": "Migrants staffed NHS wards and buses while pioneering penicillin, Paralympics, music, and cultural hubs",
+          "a": "Migrants staffed NHS wards and buses while pioneering penicillin, Paralympics, music, and cultural hubs",
           "explanation": "Post-war arrivals rebuilt public transport and healthcare while transforming British science, literature, music, and city skylines."
         }
       ],
@@ -20388,8 +20345,7 @@ export default {
             "def": "Informal but widespread pre-1968 practice whereby landlords, pubs, dance halls, or emplo."
           }
         ]
-      },
-      "narrative_audio_pending": true
+      }
     },
     {
       "id": "lesson_15",
@@ -20432,11 +20388,11 @@ export default {
           "theme_heading": "Post-War Recruitment, Housing Bars & St Paul’s Community",
           "act_title": "Stage 1: Post-War Recruitment, Housing Bars & St Paul’s Community — Why did Caribbean migrants settle in St Paul’s in mid-twentieth-century Bristol?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Post-war building left <strong>Bristol in the mid-twentieth century</strong> short of staff across NHS hospitals, British Rail, Avonmouth docks, and factories. Around 3,000 Caribbean British citizens, roughly 90 per cent from Jamaica, settled by 1962, holding legal citizenship rights.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Daily <strong>experiences of migrants</strong> met harsh housing bars. Council waiting-list rules favoured locals, Clifton landlords hung ‘No Coloureds’ cards, and banks refused mortgages. Pooling weekly <em>pardner</em> savings, families bought bomb-damaged terraces in <strong>St Paul’s</strong>, opening Pentecostal churches and Grosvenor Road shops.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Post-Blitz rebuilding created urgent labour shortages across Bristol’s NHS hospitals, railways, Avonmouth docks, and tobacco factories. Studying <strong>Bristol in the mid-twentieth century</strong> shows how around 3,000 Caribbean British citizens—ninety per cent from Jamaica—settled in the city by 1962. Although eighteenth-century Bristol had profited from slave trading, post-war arrivals came legally as fellow citizens.",
+            "<span class=\"para-ref\">[1.2]</span> Daily <strong>experiences of migrants</strong> were shaped immediately by housing exclusion. Council waiting-list rules favoured long-term locals, while private landlords in Clifton and Redland posted ‘No Coloureds’ cards and banks refused mortgages. Families therefore pooled weekly <em>pardner</em> savings to buy bomb-damaged Georgian terraces in <strong>St Paul’s</strong>, opening Pentecostal churches and lively Grosvenor Road shops."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Post-war building left <strong>Bristol in the mid-twentieth century</strong> short of staff across NHS hospitals, British Rail, Avonmouth docks, and factories. Around 3,000 Caribbean British citizens, roughly 90 per cent from Jamaica, settled by 1962, holding legal citizenship rights.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Daily <strong>experiences of migrants</strong> met harsh housing bars. Council waiting-list rules favoured locals, Clifton landlords hung ‘No Coloureds’ cards, and banks refused mortgages. Pooling weekly <em>pardner</em> savings, families bought bomb-damaged terraces in <strong>St Paul’s</strong>, opening Pentecostal churches and Grosvenor Road shops.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Post-war building left <strong>Bristol in the mid-twentieth century</strong> short of staff across NHS hospitals, British Rail, Avonmouth docks, and factories. Around 3,000 Caribbean British citizens, roughly 90 per cent from Jamaica, settled by 1962, holding legal citizenship rights.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Daily <strong>experiences of migrants</strong> met harsh housing bars. Council waiting-list rules favoured locals, Clifton landlords hung ‘No Coloureds’ cards, and banks refused mortgages. Pooling weekly <em>pardner</em> savings, families bought bomb-damaged terraces in <strong>St Paul’s</strong>, opening Pentecostal churches and Grosvenor Road shops.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Post-Blitz rebuilding created urgent labour shortages across Bristol’s NHS hospitals, railways, Avonmouth docks, and tobacco factories. Studying <strong>Bristol in the mid-twentieth century</strong> shows how around 3,000 Caribbean British citizens—ninety per cent from Jamaica—settled in the city by 1962. Although eighteenth-century Bristol had profited from slave trading, post-war arrivals came legally as fellow citizens.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Daily <strong>experiences of migrants</strong> were shaped immediately by housing exclusion. Council waiting-list rules favoured long-term locals, while private landlords in Clifton and Redland posted ‘No Coloureds’ cards and banks refused mortgages. Families therefore pooled weekly <em>pardner</em> savings to buy bomb-damaged Georgian terraces in <strong>St Paul’s</strong>, opening Pentecostal churches and lively Grosvenor Road shops.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Post-Blitz rebuilding created urgent labour shortages across Bristol’s NHS hospitals, railways, Avonmouth docks, and tobacco factories. Studying <strong>Bristol in the mid-twentieth century</strong> shows how around 3,000 Caribbean British citizens—ninety per cent from Jamaica—settled in the city by 1962. Although eighteenth-century Bristol had profited from slave trading, post-war arrivals came legally as fellow citizens.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Daily <strong>experiences of migrants</strong> were shaped immediately by housing exclusion. Council waiting-list rules favoured long-term locals, while private landlords in Clifton and Redland posted ‘No Coloureds’ cards and banks refused mortgages. Families therefore pooled weekly <em>pardner</em> savings to buy bomb-damaged Georgian terraces in <strong>St Paul’s</strong>, opening Pentecostal churches and lively Grosvenor Road shops.</p>",
           "level_4": "Recruited after 1948 to staff Bristol’s NHS hospitals, railways, Avonmouth docks, and factories, around 3,000 Caribbean migrants—mostly from Jamaica—faced council residency rules and private ‘No Coloureds’ housing bars that concentrated families in war-damaged St Paul’s.",
           "isReversed": false,
           "image": "/images/migrants_britain/l15_b1_grosvenor_road_st_pauls_bristol.jpg",
@@ -20451,11 +20407,11 @@ export default {
           "theme_heading": "The Bristol Omnibus Company & TGWU ‘Colour Bar’",
           "act_title": "Stage 2: The Bristol Omnibus Company & TGWU ‘Colour Bar’ — How did the Bristol Omnibus Company and local union enforce a colour bar?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Work bias showed sharpest on Bristol’s green double-deckers. Owned since 1950 by the state’s Transport Holding Company, the <strong>Bristol Omnibus Company</strong> badly needed drivers and conductors. Bosses willingly hired Black workers in low-paid hidden canteens and garages yet barred them from better-paid platform crews.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1955 local bus members of the <strong>TGWU</strong> union voted to strike if any ‘coloured’ conductor rode a bus. White staff feared losing overtime pay and backed racist bars. General Manager <strong>Ian Patey</strong> openly defended the colour bar in April 1963.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Job discrimination was sharpest on Bristol’s iconic green double-decker buses. Ironically, the <strong>Bristol Omnibus Company</strong> had been state-owned since 1950 under the Transport Holding Company and suffered severe shortages of drivers and conductors. Management willingly hired Caribbean workers in low-paid hidden canteens and garages, yet rejected every Black applicant for better-paid platform crews.",
+            "<span class=\"para-ref\">[2.2]</span> In 1955 the local passenger branch of the <strong>TGWU</strong> union had voted to strike if a single ‘coloured’ conductor boarded a bus. Union officials feared losing overtime earnings and repeated racist smears. General Manager <strong>Ian Patey</strong> openly defended the colour bar in April 1963, claiming white crews would quit if Black staff were hired."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Work bias showed sharpest on Bristol’s green double-deckers. Owned since 1950 by the state’s Transport Holding Company, the <strong>Bristol Omnibus Company</strong> badly needed drivers and conductors. Bosses willingly hired Black workers in low-paid hidden canteens and garages yet barred them from better-paid platform crews.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1955 local bus members of the <strong>TGWU</strong> union voted to strike if any ‘coloured’ conductor rode a bus. White staff feared losing overtime pay and backed racist bars. General Manager <strong>Ian Patey</strong> openly defended the colour bar in April 1963.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Work bias showed sharpest on Bristol’s green double-deckers. Owned since 1950 by the state’s Transport Holding Company, the <strong>Bristol Omnibus Company</strong> badly needed drivers and conductors. Bosses willingly hired Black workers in low-paid hidden canteens and garages yet barred them from better-paid platform crews.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1955 local bus members of the <strong>TGWU</strong> union voted to strike if any ‘coloured’ conductor rode a bus. White staff feared losing overtime pay and backed racist bars. General Manager <strong>Ian Patey</strong> openly defended the colour bar in April 1963.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Job discrimination was sharpest on Bristol’s iconic green double-decker buses. Ironically, the <strong>Bristol Omnibus Company</strong> had been state-owned since 1950 under the Transport Holding Company and suffered severe shortages of drivers and conductors. Management willingly hired Caribbean workers in low-paid hidden canteens and garages, yet rejected every Black applicant for better-paid platform crews.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1955 the local passenger branch of the <strong>TGWU</strong> union had voted to strike if a single ‘coloured’ conductor boarded a bus. Union officials feared losing overtime earnings and repeated racist smears. General Manager <strong>Ian Patey</strong> openly defended the colour bar in April 1963, claiming white crews would quit if Black staff were hired.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Job discrimination was sharpest on Bristol’s iconic green double-decker buses. Ironically, the <strong>Bristol Omnibus Company</strong> had been state-owned since 1950 under the Transport Holding Company and suffered severe shortages of drivers and conductors. Management willingly hired Caribbean workers in low-paid hidden canteens and garages, yet rejected every Black applicant for better-paid platform crews.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1955 the local passenger branch of the <strong>TGWU</strong> union had voted to strike if a single ‘coloured’ conductor boarded a bus. Union officials feared losing overtime earnings and repeated racist smears. General Manager <strong>Ian Patey</strong> openly defended the colour bar in April 1963, claiming white crews would quit if Black staff were hired.</p>",
           "level_4": "Despite being nationalised by the British government and suffering severe crew shortages, the Bristol Omnibus Company under manager Ian Patey and local Transport and General Workers’ Union (TGWU) crews enforced a strict colour bar excluding Black drivers and conductors.",
           "isReversed": true,
           "image": "/images/migrants_britain/l15_b2_bristol_omnibus_lodekka_mshed.jpg",
@@ -20470,11 +20426,11 @@ export default {
           "theme_heading": "WIDC, Paul Stephenson & Guy Bailey’s Test Interview",
           "act_title": "Stage 3: WIDC, Paul Stephenson & Guy Bailey’s Test Interview — How did Paul Stephenson and Guy Bailey expose the bus colour bar in 1963?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Jamaican Bristolians <strong>Roy Hackett</strong>, Owen Henry, Audley Evans, and Prince Brown formed the West Indian Development Council (WIDC). Naming youth worker <strong>Paul Stephenson</strong> spokesman, they copied Rosa Parks’s Montgomery Bus Boycott. Stephenson booked an interview for eighteen-year-old <strong>Guy Bailey</strong> without mentioning his race.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Seeing Bailey was Black, managers rejected him on sight despite urgent job ads. On 29 April 1963 Stephenson called the <strong>Bristol Bus Boycott</strong>. Black citizens walked, students marched, and MP Tony Benn plus Sir Learie Constantine publicly backed the boycott.</p>"
+            "<span class=\"para-ref\">[3.1]</span> Jamaican Bristolians <strong>Roy Hackett</strong>, Owen Henry, Audley Evans, and Prince Brown formed the West Indian Development Council to fight back. Appointing young youth worker <strong>Paul Stephenson</strong> as spokesman, they adapted Rosa Parks’s Montgomery strategy. In April 1963 Stephenson phoned to book a conductor’s interview for qualified Boys’ Brigade officer <strong>Guy Bailey</strong> without mentioning his race.",
+            "<span class=\"para-ref\">[3.2]</span> Seeing Bailey was Black, managers instantly claimed vacancies were full despite newspaper adverts begging for staff. On 29 April Stephenson launched the <strong>Bristol Bus Boycott</strong>. Nearly all Black Bristolians walked to work, and Bristol University students marched to the bus station. MP <strong>Tony Benn</strong>, Harold Wilson, and Trinidad High Commissioner Learie Constantine publicly backed the campaign."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Jamaican Bristolians <strong>Roy Hackett</strong>, Owen Henry, Audley Evans, and Prince Brown formed the West Indian Development Council (WIDC). Naming youth worker <strong>Paul Stephenson</strong> spokesman, they copied Rosa Parks’s Montgomery Bus Boycott. Stephenson booked an interview for eighteen-year-old <strong>Guy Bailey</strong> without mentioning his race.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Seeing Bailey was Black, managers rejected him on sight despite urgent job ads. On 29 April 1963 Stephenson called the <strong>Bristol Bus Boycott</strong>. Black citizens walked, students marched, and MP Tony Benn plus Sir Learie Constantine publicly backed the boycott.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Jamaican Bristolians <strong>Roy Hackett</strong>, Owen Henry, Audley Evans, and Prince Brown formed the West Indian Development Council (WIDC). Naming youth worker <strong>Paul Stephenson</strong> spokesman, they copied Rosa Parks’s Montgomery Bus Boycott. Stephenson booked an interview for eighteen-year-old <strong>Guy Bailey</strong> without mentioning his race.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Seeing Bailey was Black, managers rejected him on sight despite urgent job ads. On 29 April 1963 Stephenson called the <strong>Bristol Bus Boycott</strong>. Black citizens walked, students marched, and MP Tony Benn plus Sir Learie Constantine publicly backed the boycott.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Jamaican Bristolians <strong>Roy Hackett</strong>, Owen Henry, Audley Evans, and Prince Brown formed the West Indian Development Council to fight back. Appointing young youth worker <strong>Paul Stephenson</strong> as spokesman, they adapted Rosa Parks’s Montgomery strategy. In April 1963 Stephenson phoned to book a conductor’s interview for qualified Boys’ Brigade officer <strong>Guy Bailey</strong> without mentioning his race.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Seeing Bailey was Black, managers instantly claimed vacancies were full despite newspaper adverts begging for staff. On 29 April Stephenson launched the <strong>Bristol Bus Boycott</strong>. Nearly all Black Bristolians walked to work, and Bristol University students marched to the bus station. MP <strong>Tony Benn</strong>, Harold Wilson, and Trinidad High Commissioner Learie Constantine publicly backed the campaign.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Jamaican Bristolians <strong>Roy Hackett</strong>, Owen Henry, Audley Evans, and Prince Brown formed the West Indian Development Council to fight back. Appointing young youth worker <strong>Paul Stephenson</strong> as spokesman, they adapted Rosa Parks’s Montgomery strategy. In April 1963 Stephenson phoned to book a conductor’s interview for qualified Boys’ Brigade officer <strong>Guy Bailey</strong> without mentioning his race.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Seeing Bailey was Black, managers instantly claimed vacancies were full despite newspaper adverts begging for staff. On 29 April Stephenson launched the <strong>Bristol Bus Boycott</strong>. Nearly all Black Bristolians walked to work, and Bristol University students marched to the bus station. MP <strong>Tony Benn</strong>, Harold Wilson, and Trinidad High Commissioner Learie Constantine publicly backed the campaign.</p>",
           "level_4": "Working with the West Indian Development Council (Roy Hackett, Owen Henry, Audley Evans, and Prince Brown), youth worker Paul Stephenson booked an interview for qualified eighteen-year-old Guy Bailey without mentioning race; when managers cancelled on seeing Bailey was Black, WIDC launched the Bristol Bus Boycott.",
           "isReversed": false,
           "concept_widget": {
@@ -20508,7 +20464,7 @@ export default {
             "eyebrow": "Civil Rights Strategy",
             "title": "How WIDC Organised the 1963 Bristol Bus Boycott",
             "placement": "stage",
-            "prose_hash": "2a567d67960a"
+            "prose_hash": "941d33a727ad"
           }
         },
         {
@@ -20519,11 +20475,11 @@ export default {
           "theme_heading": "Victory on 28 August 1963 & Conductor Raghbir Singh",
           "act_title": "Stage 4: Victory on 28 August 1963 & Conductor Raghbir Singh — How was the Bristol bus colour bar defeated in August and September 1963?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> National press shame, lost passenger fares, church letters, and pressure from TGWU General Secretary <strong>Frank Cousins</strong> cracked the colour bar. On 27 August 1963 five hundred Bristol busmen voted to end the ban. Next day, <strong>28 August 1963</strong>, as Martin Luther King Jr spoke in Washington, Ian Patey ended the bar.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 17 September 1963, Punjabi Sikh graduate <strong>Raghbir Singh</strong> stepped onto a Lodekka as Bristol’s first non-white bus conductor. Jamaican conductors Norman Samuels and Norris Edwards soon joined him beside Pakistani crews across city routes.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Four months of national press shame, lost passenger fares, church letters, and pressure from national TGWU leader Frank Cousins finally broke local resistance. On 27 August 1963 five hundred Bristol busmen voted at Transport House to drop all racial bars. Next afternoon—<strong>28 August 1963</strong>, the exact day of Martin Luther King Jr’s Washington speech—Ian Patey declared the colour bar dead.",
+            "<span class=\"para-ref\">[4.2]</span> Two weeks later, on 17 September 1963, Punjabi-born Sikh university graduate <strong>Raghbir Singh</strong> stepped onto a Lodekka as Bristol’s first non-white bus conductor. Days later Jamaican conductors Norman Samuels and Norris Edwards joined him alongside Pakistani crews. Within months dozens of Black and Asian staff worked bus routes across Bristol."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> National press shame, lost passenger fares, church letters, and pressure from TGWU General Secretary <strong>Frank Cousins</strong> cracked the colour bar. On 27 August 1963 five hundred Bristol busmen voted to end the ban. Next day, <strong>28 August 1963</strong>, as Martin Luther King Jr spoke in Washington, Ian Patey ended the bar.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 17 September 1963, Punjabi Sikh graduate <strong>Raghbir Singh</strong> stepped onto a Lodekka as Bristol’s first non-white bus conductor. Jamaican conductors Norman Samuels and Norris Edwards soon joined him beside Pakistani crews across city routes.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> National press shame, lost passenger fares, church letters, and pressure from TGWU General Secretary <strong>Frank Cousins</strong> cracked the colour bar. On 27 August 1963 five hundred Bristol busmen voted to end the ban. Next day, <strong>28 August 1963</strong>, as Martin Luther King Jr spoke in Washington, Ian Patey ended the bar.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 17 September 1963, Punjabi Sikh graduate <strong>Raghbir Singh</strong> stepped onto a Lodekka as Bristol’s first non-white bus conductor. Jamaican conductors Norman Samuels and Norris Edwards soon joined him beside Pakistani crews across city routes.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Four months of national press shame, lost passenger fares, church letters, and pressure from national TGWU leader Frank Cousins finally broke local resistance. On 27 August 1963 five hundred Bristol busmen voted at Transport House to drop all racial bars. Next afternoon—<strong>28 August 1963</strong>, the exact day of Martin Luther King Jr’s Washington speech—Ian Patey declared the colour bar dead.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Two weeks later, on 17 September 1963, Punjabi-born Sikh university graduate <strong>Raghbir Singh</strong> stepped onto a Lodekka as Bristol’s first non-white bus conductor. Days later Jamaican conductors Norman Samuels and Norris Edwards joined him alongside Pakistani crews. Within months dozens of Black and Asian staff worked bus routes across Bristol.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Four months of national press shame, lost passenger fares, church letters, and pressure from national TGWU leader Frank Cousins finally broke local resistance. On 27 August 1963 five hundred Bristol busmen voted at Transport House to drop all racial bars. Next afternoon—<strong>28 August 1963</strong>, the exact day of Martin Luther King Jr’s Washington speech—Ian Patey declared the colour bar dead.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Two weeks later, on 17 September 1963, Punjabi-born Sikh university graduate <strong>Raghbir Singh</strong> stepped onto a Lodekka as Bristol’s first non-white bus conductor. Days later Jamaican conductors Norman Samuels and Norris Edwards joined him alongside Pakistani crews. Within months dozens of Black and Asian staff worked bus routes across Bristol.</p>",
           "level_4": "After four months of lost fares and pressure from national TGWU leader Frank Cousins, 500 Bristol busworkers voted on 27 August 1963 to end the colour bar; on 28 August Ian Patey declared race restrictions dead, and Sikh graduate Raghbir Singh became Bristol’s first non-white conductor.",
           "isReversed": true,
           "image": "/images/migrants_britain/l15_b4_bristol_bus_boycott_plaque.jpg",
@@ -20538,11 +20494,11 @@ export default {
           "theme_heading": "Impact on Society — The 1965 Act, St Paul’s Carnival & Legacy",
           "act_title": "Stage 5: Impact on Society — The 1965 Act, St Paul’s Carnival & Legacy — What lasting impact did Bristol’s campaigners have on law and Carnival?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Bristol’s victory brought a huge national <strong>impact on society</strong>. Paul Stephenson’s 1964 one-man sit-in at Bristol’s Bay Horse pub exposed pub colour bars too. Fulfilling pledges made during the boycott, Prime Minister Harold Wilson passed the <strong>1965 and 1968 Race Relations Acts</strong> banning public, job, and housing bias.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Locally, nurse Carmen Beckford MBE joined Roy Hackett in 1968 to launch the <strong>St Paul’s Carnival</strong>. The Bamboo Club welcomed Bob Marley, seeding Bristol music, while 2013 brought a formal union apology.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Beyond winning bus jobs, Bristol’s campaigners achieved a lasting national <strong>impact on society</strong> across Britain. Paul Stephenson’s 1964 one-man sit-in at Bristol’s Bay Horse pub exposed public-house colour bars too. Fulfilling pledges made during the boycott, Prime Minister Harold Wilson passed the <strong>Race Relations Act (1965)</strong> and the 1968 Act outlawing job and housing bars.",
+            "<span class=\"para-ref\">[5.2]</span> Locally, Jamaican midwife and race officer <strong>Carmen Beckford</strong> joined Roy Hackett and Owen Henry in 1968 to launch the annual <strong>St Paul’s Festival</strong>, now Carnival. Meanwhile, the Bamboo Club hosted Bob Marley and seeded Bristol’s sound-system culture. Despite the 1980 St Paul’s police-raid uprising, boycott pioneers won OBEs and a formal 2013 union apology."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Bristol’s victory brought a huge national <strong>impact on society</strong>. Paul Stephenson’s 1964 one-man sit-in at Bristol’s Bay Horse pub exposed pub colour bars too. Fulfilling pledges made during the boycott, Prime Minister Harold Wilson passed the <strong>1965 and 1968 Race Relations Acts</strong> banning public, job, and housing bias.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Locally, nurse Carmen Beckford MBE joined Roy Hackett in 1968 to launch the <strong>St Paul’s Carnival</strong>. The Bamboo Club welcomed Bob Marley, seeding Bristol music, while 2013 brought a formal union apology.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Bristol’s victory brought a huge national <strong>impact on society</strong>. Paul Stephenson’s 1964 one-man sit-in at Bristol’s Bay Horse pub exposed pub colour bars too. Fulfilling pledges made during the boycott, Prime Minister Harold Wilson passed the <strong>1965 and 1968 Race Relations Acts</strong> banning public, job, and housing bias.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Locally, nurse Carmen Beckford MBE joined Roy Hackett in 1968 to launch the <strong>St Paul’s Carnival</strong>. The Bamboo Club welcomed Bob Marley, seeding Bristol music, while 2013 brought a formal union apology.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Beyond winning bus jobs, Bristol’s campaigners achieved a lasting national <strong>impact on society</strong> across Britain. Paul Stephenson’s 1964 one-man sit-in at Bristol’s Bay Horse pub exposed public-house colour bars too. Fulfilling pledges made during the boycott, Prime Minister Harold Wilson passed the <strong>Race Relations Act (1965)</strong> and the 1968 Act outlawing job and housing bars.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Locally, Jamaican midwife and race officer <strong>Carmen Beckford</strong> joined Roy Hackett and Owen Henry in 1968 to launch the annual <strong>St Paul’s Festival</strong>, now Carnival. Meanwhile, the Bamboo Club hosted Bob Marley and seeded Bristol’s sound-system culture. Despite the 1980 St Paul’s police-raid uprising, boycott pioneers won OBEs and a formal 2013 union apology.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Beyond winning bus jobs, Bristol’s campaigners achieved a lasting national <strong>impact on society</strong> across Britain. Paul Stephenson’s 1964 one-man sit-in at Bristol’s Bay Horse pub exposed public-house colour bars too. Fulfilling pledges made during the boycott, Prime Minister Harold Wilson passed the <strong>Race Relations Act (1965)</strong> and the 1968 Act outlawing job and housing bars.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Locally, Jamaican midwife and race officer <strong>Carmen Beckford</strong> joined Roy Hackett and Owen Henry in 1968 to launch the annual <strong>St Paul’s Festival</strong>, now Carnival. Meanwhile, the Bamboo Club hosted Bob Marley and seeded Bristol’s sound-system culture. Despite the 1980 St Paul’s police-raid uprising, boycott pioneers won OBEs and a formal 2013 union apology.</p>",
           "level_4": "Bristol’s 1963 Bus Boycott directly propelled Harold Wilson’s Race Relations Acts of 1965 and 1968, while St Paul’s migrants enriched society through the annual St Paul’s Festival/Carnival (from 1968), the Bamboo Club, sound-system music, and civic leadership.",
           "isReversed": false,
           "concept_widget": {
@@ -20568,7 +20524,7 @@ export default {
                 "title": "Civic Honours and Union Apology"
               }
             ],
-            "prose_hash": "525f05216862"
+            "prose_hash": "0e22758500bd"
           }
         }
       ],
@@ -20587,7 +20543,7 @@ export default {
           "trigger": "Post-Blitz Labour Shortages & Private Landlord Colour Bars, clustering 3,000 residents in St Paul’s.",
           "desc": "Bristol in the mid-twentieth century • experiences of migrants • St Paul’s",
           "connective": "Built a close-knit Caribbean neighbourhood of churches, clubs, and pardner savings inside inner-city Bristol.",
-          "prose_hash": "f25f798405"
+          "prose_hash": "819ce60c0a"
         },
         {
           "stage": 2,
@@ -20603,7 +20559,7 @@ export default {
           "trigger": "1955 TGWU Passenger Group Resolution, barring Black drivers and conductors despite crew shortages.",
           "desc": "Bristol Omnibus Company • Ian Patey • TGWU colour bar • low-paid workshops",
           "connective": "Exposed naked racial discrimination inside a publicly owned bus company even while routes ran short of staff.",
-          "prose_hash": "72c8dab161"
+          "prose_hash": "a9a3c8d99a"
         },
         {
           "stage": 3,
@@ -20619,7 +20575,7 @@ export default {
           "trigger": "April 1963 Cancelled Interview for Guy Bailey, launching the Bristol Bus Boycott on 30 April.",
           "desc": "West Indian Development Council • Paul Stephenson • Guy Bailey • Tony Benn",
           "connective": "Proved beyond doubt that rejection was purely racial and rallied Caribbean residents, students, and national allies.",
-          "prose_hash": "2a567d6796"
+          "prose_hash": "941d33a727"
         },
         {
           "stage": 4,
@@ -20635,7 +20591,7 @@ export default {
           "trigger": "27–28 August 1963 TGWU Vote & Company Announcement Ending All Racial Bars.",
           "desc": "28 August 1963 • Raghbir Singh • Norman Samuels • MLK parallel",
           "connective": "Shattered overt employment discrimination in Bristol on the exact day Martin Luther King Jr spoke in Washington.",
-          "prose_hash": "afb3819480"
+          "prose_hash": "349bbe654f"
         },
         {
           "stage": 5,
@@ -20651,7 +20607,7 @@ export default {
           "trigger": "1964 Labour Election Victory & 1968 St Paul’s Festival, turning local struggle into national reform.",
           "desc": "impact on society • Race Relations Act 1965 • St Paul’s Carnival (1968)",
           "connective": "Directly inspired Britain’s first Race Relations Laws and forged St Paul’s proud cultural and civic legacy.",
-          "prose_hash": "525f052168"
+          "prose_hash": "0e22758500"
         }
       ],
       "causal_domino_spine": {
@@ -20669,7 +20625,7 @@ export default {
             "desc": "Bristol in the mid-twentieth century • experiences of migrants • St Paul’s",
             "connective": "Built a close-knit Caribbean neighbourhood of churches, clubs, and pardner savings inside inner-city Bristol.",
             "question": "Why did Caribbean migrants settle in St Paul’s in mid-twentieth-century Bristol?",
-            "prose_hash": "f25f798405"
+            "prose_hash": "819ce60c0a"
           },
           {
             "step": 2,
@@ -20682,7 +20638,7 @@ export default {
             "desc": "Bristol Omnibus Company • Ian Patey • TGWU colour bar • low-paid workshops",
             "connective": "Exposed naked racial discrimination inside a publicly owned bus company even while routes ran short of staff.",
             "question": "How did the Bristol Omnibus Company and local union enforce a colour bar?",
-            "prose_hash": "72c8dab161"
+            "prose_hash": "a9a3c8d99a"
           },
           {
             "step": 3,
@@ -20695,7 +20651,7 @@ export default {
             "desc": "West Indian Development Council • Paul Stephenson • Guy Bailey • Tony Benn",
             "connective": "Proved beyond doubt that rejection was purely racial and rallied Caribbean residents, students, and national allies.",
             "question": "How did Paul Stephenson and Guy Bailey expose the bus colour bar in 1963?",
-            "prose_hash": "2a567d6796"
+            "prose_hash": "941d33a727"
           },
           {
             "step": 4,
@@ -20708,7 +20664,7 @@ export default {
             "desc": "28 August 1963 • Raghbir Singh • Norman Samuels • MLK parallel",
             "connective": "Shattered overt employment discrimination in Bristol on the exact day Martin Luther King Jr spoke in Washington.",
             "question": "How was the Bristol bus colour bar defeated in August and September 1963?",
-            "prose_hash": "afb3819480"
+            "prose_hash": "349bbe654f"
           },
           {
             "step": 5,
@@ -20721,7 +20677,7 @@ export default {
             "desc": "impact on society • Race Relations Act 1965 • St Paul’s Carnival (1968)",
             "connective": "Directly inspired Britain’s first Race Relations Laws and forged St Paul’s proud cultural and civic legacy.",
             "question": "What lasting impact did Bristol’s campaigners have on law and Carnival?",
-            "prose_hash": "525f052168"
+            "prose_hash": "0e22758500"
           }
         ]
       },
@@ -20963,7 +20919,7 @@ export default {
             "stage": 5,
             "tier": "schema",
             "question": "How did post-war migration reshape everyday British public services, science, and urban culture?",
-            "answer": "Migrants staffed hospitals and buses, co-made penicillin, started the Paralympics, and transformed British culture",
+            "answer": "Migrants staffed NHS wards and buses while pioneering penicillin, Paralympics, music, and cultural hubs",
             "explanation": "Post-war arrivals rebuilt public transport and healthcare while transforming British science, literature, music, and city skylines."
           }
         ]
@@ -21763,8 +21719,7 @@ export default {
             "def": "Bristol grassroots action group founded by Roy Hackett, Owen Henry, Audley Evans, and Pr."
           }
         ]
-      },
-      "narrative_audio_pending": true
+      }
     },
     {
       "id": "lesson_16",
@@ -21778,9 +21733,9 @@ export default {
       "prefix": "KT 4.3",
       "thematic_strand": "Case Study: Asian Migrants in Post-1945 Leicester",
       "title": "KT 4.3 Case Study: Experience of Asian Migrants in Leicester from 1945",
-      "enquiry": "How did South Asian and Ugandan Asian migrants rebuild Leicester after 1945?",
-      "enquiryQuestion": "How did South Asian and Ugandan Asian migrants rebuild Leicester after 1945?",
-      "enquiry_question": "How did South Asian and Ugandan Asian migrants rebuild Leicester after 1945?",
+      "enquiry": "How did South Asian and Ugandan Asian migrants overcome council hostility and industrial exclusion to transform post-1945 Leicester?",
+      "enquiryQuestion": "How did South Asian and Ugandan Asian migrants overcome council hostility and industrial exclusion to transform post-1945 Leicester?",
+      "enquiry_question": "How did South Asian and Ugandan Asian migrants overcome council hostility and industrial exclusion to transform post-1945 Leicester?",
       "specification_anchor": "4.3 Case studies: The experience of Asian migrants in Leicester from 1945.",
       "card_image": "/images/migrants_britain/l16_banner_belgrave_road_diwali_leicester.jpg",
       "card_position": "center center",
@@ -21807,11 +21762,11 @@ export default {
           "theme_heading": "Post-War Hosiery & Foundry Labour in Highfields",
           "act_title": "Stage 1: Post-War Hosiery & Foundry Labour in Highfields — Why did South Asian migrants first settle in Leicester between 1945 and 1967?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Understanding the experience of <strong>Asian migrants</strong> in Leicester from 1945 splits into two clear waves. Right after 1945, hosiery, knitwear, boot-and-shoe, and engineering plants lacked staff. Former Indian soldiers and Punjabi, Gujarati, and Kashmiri men worked shopfloors while renting Victorian terraces in <strong>Highfields</strong> and Spinney Hills.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When 1962’s voucher law loomed, pioneer men brought wives and children permanently to reunite families. Together they opened Leicester’s earliest Sikh gurdwara, mosque, Hindu temple, and spice grocers. By 1967 about 12,000 South Asian residents lived peacefully in Leicester.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Tracing the experience of Asian migrants in Leicester from 1945 requires distinguishing two distinct waves. Immediately after 1945, prosperous East Midlands hosiery, knitwear, boot-and-shoe, and engineering factories lacked workers. Former Indian Army soldiers and young men from Punjab, Gujarat, and Kashmir took foundry and textile shifts. Newcomers rented affordable Victorian terraces around <strong>Highfields</strong> and Spinney Hills.",
+            "<span class=\"para-ref\">[1.2]</span> When the 1962 Commonwealth Immigrants Act introduced work vouchers, pioneer men brought wives and children permanently to reunite families in Leicester. Together they opened Leicester’s earliest Sikh gurdwara, mosque, Hindu temple, and spice grocers. By 1967 around 12,000 South Asian residents lived peacefully in the city, working mainly on factory shopfloors."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Understanding the experience of <strong>Asian migrants</strong> in Leicester from 1945 splits into two clear waves. Right after 1945, hosiery, knitwear, boot-and-shoe, and engineering plants lacked staff. Former Indian soldiers and Punjabi, Gujarati, and Kashmiri men worked shopfloors while renting Victorian terraces in <strong>Highfields</strong> and Spinney Hills.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When 1962’s voucher law loomed, pioneer men brought wives and children permanently to reunite families. Together they opened Leicester’s earliest Sikh gurdwara, mosque, Hindu temple, and spice grocers. By 1967 about 12,000 South Asian residents lived peacefully in Leicester.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Understanding the experience of <strong>Asian migrants</strong> in Leicester from 1945 splits into two clear waves. Right after 1945, hosiery, knitwear, boot-and-shoe, and engineering plants lacked staff. Former Indian soldiers and Punjabi, Gujarati, and Kashmiri men worked shopfloors while renting Victorian terraces in <strong>Highfields</strong> and Spinney Hills.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When 1962’s voucher law loomed, pioneer men brought wives and children permanently to reunite families. Together they opened Leicester’s earliest Sikh gurdwara, mosque, Hindu temple, and spice grocers. By 1967 about 12,000 South Asian residents lived peacefully in Leicester.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Tracing the experience of Asian migrants in Leicester from 1945 requires distinguishing two distinct waves. Immediately after 1945, prosperous East Midlands hosiery, knitwear, boot-and-shoe, and engineering factories lacked workers. Former Indian Army soldiers and young men from Punjab, Gujarat, and Kashmir took foundry and textile shifts. Newcomers rented affordable Victorian terraces around <strong>Highfields</strong> and Spinney Hills.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When the 1962 Commonwealth Immigrants Act introduced work vouchers, pioneer men brought wives and children permanently to reunite families in Leicester. Together they opened Leicester’s earliest Sikh gurdwara, mosque, Hindu temple, and spice grocers. By 1967 around 12,000 South Asian residents lived peacefully in the city, working mainly on factory shopfloors.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Tracing the experience of Asian migrants in Leicester from 1945 requires distinguishing two distinct waves. Immediately after 1945, prosperous East Midlands hosiery, knitwear, boot-and-shoe, and engineering factories lacked workers. Former Indian Army soldiers and young men from Punjab, Gujarat, and Kashmir took foundry and textile shifts. Newcomers rented affordable Victorian terraces around <strong>Highfields</strong> and Spinney Hills.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When the 1962 Commonwealth Immigrants Act introduced work vouchers, pioneer men brought wives and children permanently to reunite families in Leicester. Together they opened Leicester’s earliest Sikh gurdwara, mosque, Hindu temple, and spice grocers. By 1967 around 12,000 South Asian residents lived peacefully in the city, working mainly on factory shopfloors.</p>",
           "level_4": "Between 1945 and 1967, steady employment in Leicester’s booming hosiery, knitwear, boot-and-shoe, and engineering factories drew Punjabi Sikh, Gujarati Hindu, and Muslim men (joined by families around the 1962 Act) to affordable Victorian terraces in Highfields and Spinney Hills.",
           "isReversed": false,
           "image": "/images/migrants_britain/l16_b1_golden_mile_belgrave_leicester.jpg",
@@ -21826,11 +21781,11 @@ export default {
           "theme_heading": "Idi Amin’s Expulsion & Leicester Council’s Uganda Argus Advert",
           "act_title": "Stage 2: Idi Amin’s Expulsion & Leicester Council’s Uganda Argus Advert — Why did Leicester Council’s 1972 Uganda Argus advert famously backfire?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> From 1968 to 1972 a second wave of ‘twice migrants’ came from East Africa. Gujarati and Punjabi clerks and shopkeepers had settled there under British rule. After 6,000 Kenyans arrived in 1968, Ugandan dictator <strong>Idi Amin</strong> gave <strong>Ugandan Asians</strong> ninety days to flee with £55; Britain took 27,000 passport holders.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Fearing stretched schools and housing, Leicester City Council placed an advert in Kampala’s <strong>Uganda Argus</strong> on 15 September 1972 warning refugees away. That advert backfired: families learned Leicester held a settled Asian community, bringing 10,000 arrivals by 1978.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Between 1968 and 1972 a second, middle-class wave of ‘twice migrants’ arrived from East Africa. Under earlier British colonial rule, Gujarati and Punjabi clerks, teachers, and traders had settled there. Kenyan ‘Africanisation’ brought 6,000 arrivals in 1968. Then in August 1972 dictator <strong>Idi Amin</strong> gave <strong>Ugandan Asians</strong> ninety days to leave with £55; Britain admitted 27,000 passport holders.",
+            "<span class=\"para-ref\">[2.2]</span> Fearing strain on housing and schools, Labour-led <strong>Leicester City Council</strong> placed an advert in Kampala’s <strong>Uganda Argus</strong> on 15 September 1972. It urged refugees not to come to Leicester. The notice backfired famously: families learned Leicester already had a settled Asian community, so 6,000 arrived within months and over 10,000 by 1978."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> From 1968 to 1972 a second wave of ‘twice migrants’ came from East Africa. Gujarati and Punjabi clerks and shopkeepers had settled there under British rule. After 6,000 Kenyans arrived in 1968, Ugandan dictator <strong>Idi Amin</strong> gave <strong>Ugandan Asians</strong> ninety days to flee with £55; Britain took 27,000 passport holders.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Fearing stretched schools and housing, Leicester City Council placed an advert in Kampala’s <strong>Uganda Argus</strong> on 15 September 1972 warning refugees away. That advert backfired: families learned Leicester held a settled Asian community, bringing 10,000 arrivals by 1978.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> From 1968 to 1972 a second wave of ‘twice migrants’ came from East Africa. Gujarati and Punjabi clerks and shopkeepers had settled there under British rule. After 6,000 Kenyans arrived in 1968, Ugandan dictator <strong>Idi Amin</strong> gave <strong>Ugandan Asians</strong> ninety days to flee with £55; Britain took 27,000 passport holders.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Fearing stretched schools and housing, Leicester City Council placed an advert in Kampala’s <strong>Uganda Argus</strong> on 15 September 1972 warning refugees away. That advert backfired: families learned Leicester held a settled Asian community, bringing 10,000 arrivals by 1978.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Between 1968 and 1972 a second, middle-class wave of ‘twice migrants’ arrived from East Africa. Under earlier British colonial rule, Gujarati and Punjabi clerks, teachers, and traders had settled there. Kenyan ‘Africanisation’ brought 6,000 arrivals in 1968. Then in August 1972 dictator <strong>Idi Amin</strong> gave <strong>Ugandan Asians</strong> ninety days to leave with £55; Britain admitted 27,000 passport holders.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Fearing strain on housing and schools, Labour-led <strong>Leicester City Council</strong> placed an advert in Kampala’s <strong>Uganda Argus</strong> on 15 September 1972. It urged refugees not to come to Leicester. The notice backfired famously: families learned Leicester already had a settled Asian community, so 6,000 arrived within months and over 10,000 by 1978.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Between 1968 and 1972 a second, middle-class wave of ‘twice migrants’ arrived from East Africa. Under earlier British colonial rule, Gujarati and Punjabi clerks, teachers, and traders had settled there. Kenyan ‘Africanisation’ brought 6,000 arrivals in 1968. Then in August 1972 dictator <strong>Idi Amin</strong> gave <strong>Ugandan Asians</strong> ninety days to leave with £55; Britain admitted 27,000 passport holders.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Fearing strain on housing and schools, Labour-led <strong>Leicester City Council</strong> placed an advert in Kampala’s <strong>Uganda Argus</strong> on 15 September 1972. It urged refugees not to come to Leicester. The notice backfired famously: families learned Leicester already had a settled Asian community, so 6,000 arrived within months and over 10,000 by 1978.</p>",
           "level_4": "When Ugandan dictator Idi Amin gave 60,000 Asians ninety days to leave in August 1972, Leicester City Council placed an advert in the Uganda Argus on 15 September warning families NOT to come because schools and housing were ‘stretched’—inadvertently putting Leicester on the map so 10,000+ arrived by 1978.",
           "isReversed": true,
           "image": "/images/migrants_britain/l16_b2_belgrave_road_shops_leicester.jpg",
@@ -21845,11 +21800,11 @@ export default {
           "theme_heading": "Imperial Typewriters Strike (1974) & Defeating the National Front",
           "act_title": "Stage 3: Imperial Typewriters Strike (1974) & Defeating the National Front — How did Leicester’s workers fight factory quotas and the National Front?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Arriving broke, former Kampala shopkeepers took factory work. In May 1974 five hundred Asian workers struck twelve weeks at <strong>Imperial Typewriters</strong> over higher output quotas, lower bonuses, and banned Asian shop stewards. Local TGWU leaders refused strike pay while far-right National Front marchers jeered.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Targeting 1972 arrivals, the <strong>National Front</strong> won 18.5 per cent of Leicester votes in May 1976, missing a council seat by sixty-three votes. By April 1979, the Indian Workers’ Association, youth groups, churches, and 5,000 Anti-Nazi League marchers united to defeat them cleanly.</p>"
+            "<span class=\"para-ref\">[3.1]</span> Stripped of savings, former Kampala shopkeepers initially took repetitive assembly-line jobs in Leicester factories. In May 1974 five hundred South Asian women and men walked out for twelve weeks at <strong>Imperial Typewriters</strong>. Management had set higher output quotas, paid lower bonuses, and barred Asian stewards. Local TGWU officials refused strike pay while far-right <strong>National Front</strong> marchers jeered outside.",
+            "<span class=\"para-ref\">[3.2]</span> Exploiting the 1972 influx, the National Front targeted Leicester in May 1976. Winning 18.5 per cent of local votes, they missed a council seat by just sixty-three votes. In response, the Indian Workers’ Association, youth groups, churches, and 5,000 Anti-Nazi League marchers united in April 1979. The NF collapsed as younger councillors steered Leicester toward multiculturalism."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Arriving broke, former Kampala shopkeepers took factory work. In May 1974 five hundred Asian workers struck twelve weeks at <strong>Imperial Typewriters</strong> over higher output quotas, lower bonuses, and banned Asian shop stewards. Local TGWU leaders refused strike pay while far-right National Front marchers jeered.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Targeting 1972 arrivals, the <strong>National Front</strong> won 18.5 per cent of Leicester votes in May 1976, missing a council seat by sixty-three votes. By April 1979, the Indian Workers’ Association, youth groups, churches, and 5,000 Anti-Nazi League marchers united to defeat them cleanly.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Arriving broke, former Kampala shopkeepers took factory work. In May 1974 five hundred Asian workers struck twelve weeks at <strong>Imperial Typewriters</strong> over higher output quotas, lower bonuses, and banned Asian shop stewards. Local TGWU leaders refused strike pay while far-right National Front marchers jeered.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Targeting 1972 arrivals, the <strong>National Front</strong> won 18.5 per cent of Leicester votes in May 1976, missing a council seat by sixty-three votes. By April 1979, the Indian Workers’ Association, youth groups, churches, and 5,000 Anti-Nazi League marchers united to defeat them cleanly.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Stripped of savings, former Kampala shopkeepers initially took repetitive assembly-line jobs in Leicester factories. In May 1974 five hundred South Asian women and men walked out for twelve weeks at <strong>Imperial Typewriters</strong>. Management had set higher output quotas, paid lower bonuses, and barred Asian stewards. Local TGWU officials refused strike pay while far-right <strong>National Front</strong> marchers jeered outside.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Exploiting the 1972 influx, the National Front targeted Leicester in May 1976. Winning 18.5 per cent of local votes, they missed a council seat by just sixty-three votes. In response, the Indian Workers’ Association, youth groups, churches, and 5,000 Anti-Nazi League marchers united in April 1979. The NF collapsed as younger councillors steered Leicester toward multiculturalism.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Stripped of savings, former Kampala shopkeepers initially took repetitive assembly-line jobs in Leicester factories. In May 1974 five hundred South Asian women and men walked out for twelve weeks at <strong>Imperial Typewriters</strong>. Management had set higher output quotas, paid lower bonuses, and barred Asian stewards. Local TGWU officials refused strike pay while far-right <strong>National Front</strong> marchers jeered outside.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Exploiting the 1972 influx, the National Front targeted Leicester in May 1976. Winning 18.5 per cent of local votes, they missed a council seat by just sixty-three votes. In response, the Indian Workers’ Association, youth groups, churches, and 5,000 Anti-Nazi League marchers united in April 1979. The NF collapsed as younger councillors steered Leicester toward multiculturalism.</p>",
           "level_4": "In May–July 1974, 500 mostly East African Asian women and men struck for twelve weeks at Imperial Typewriters against unequal targets and local TGWU hostility, while cross-community anti-racist mobilisation defeated National Front marches and 1976 council bids (where the NF won 18.5% of votes but zero seats).",
           "isReversed": false,
           "concept_widget": {
@@ -21880,7 +21835,7 @@ export default {
             "outcome": "Multi-ethnic solidarity broke the National Front and shifted Leicester toward multiculturalism.",
             "title": "Hostility Versus Solidarity in 1970s Leicester",
             "placement": "stage",
-            "prose_hash": "d6c926c55811"
+            "prose_hash": "ee39ed9e85e9"
           }
         },
         {
@@ -21891,11 +21846,11 @@ export default {
           "theme_heading": "Entrepreneurial Revival — Belgrave Road’s ‘Golden Mile’",
           "act_title": "Stage 4: Entrepreneurial Revival — Belgrave Road’s ‘Golden Mile’ — How did East African Asian businesses turn Belgrave Road into the ‘Golden Mile’?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Though Amin stole their savings, East African families brought fluent English, higher education, accounting skill, and retail experience. Shut out of council housing queues, extended families worked night shifts and pooled multiple wages to buy cheap run-down terraces in <strong>Belgrave</strong> scheduled for slum-clearance demolition.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Fixing homes with council grants, shopkeepers reopened boarded rows along <strong>Belgrave Road</strong>. Soon called Britain’s <strong>‘Golden Mile’</strong>, it shone with 22-carat gold jewellers, silk sari boutiques, and Gujarati restaurants. Asian-owned knitwear firms also rescued Leicester’s declining textile trade.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Although Idi Amin had seized their Ugandan bank accounts, East African Asians brought fluent English, higher education, accounting skill, and family retail experience. Shut out of council-flat queues in 1972, extended families worked night shifts and pooled multiple wages to buy cheap terraces in <strong>Belgrave</strong>. Ironically, the council had earmarked run-down Belgrave for slum-clearance demolition.",
+            "<span class=\"para-ref\">[4.2]</span> Renovating Victorian homes with council improvement grants, entrepreneurs reopened boarded-up shops along <strong>Belgrave Road</strong>. Within ten years the street became Britain’s famous <strong>‘Golden Mile’</strong> of 22-carat gold jewellers, silk sari boutiques, and Gujarati restaurants. Weekend shopping coaches arrived from across Britain, while Asian-owned knitwear firms rescued Leicester’s declining textile trade."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Though Amin stole their savings, East African families brought fluent English, higher education, accounting skill, and retail experience. Shut out of council housing queues, extended families worked night shifts and pooled multiple wages to buy cheap run-down terraces in <strong>Belgrave</strong> scheduled for slum-clearance demolition.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Fixing homes with council grants, shopkeepers reopened boarded rows along <strong>Belgrave Road</strong>. Soon called Britain’s <strong>‘Golden Mile’</strong>, it shone with 22-carat gold jewellers, silk sari boutiques, and Gujarati restaurants. Asian-owned knitwear firms also rescued Leicester’s declining textile trade.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Though Amin stole their savings, East African families brought fluent English, higher education, accounting skill, and retail experience. Shut out of council housing queues, extended families worked night shifts and pooled multiple wages to buy cheap run-down terraces in <strong>Belgrave</strong> scheduled for slum-clearance demolition.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Fixing homes with council grants, shopkeepers reopened boarded rows along <strong>Belgrave Road</strong>. Soon called Britain’s <strong>‘Golden Mile’</strong>, it shone with 22-carat gold jewellers, silk sari boutiques, and Gujarati restaurants. Asian-owned knitwear firms also rescued Leicester’s declining textile trade.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Although Idi Amin had seized their Ugandan bank accounts, East African Asians brought fluent English, higher education, accounting skill, and family retail experience. Shut out of council-flat queues in 1972, extended families worked night shifts and pooled multiple wages to buy cheap terraces in <strong>Belgrave</strong>. Ironically, the council had earmarked run-down Belgrave for slum-clearance demolition.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Renovating Victorian homes with council improvement grants, entrepreneurs reopened boarded-up shops along <strong>Belgrave Road</strong>. Within ten years the street became Britain’s famous <strong>‘Golden Mile’</strong> of 22-carat gold jewellers, silk sari boutiques, and Gujarati restaurants. Weekend shopping coaches arrived from across Britain, while Asian-owned knitwear firms rescued Leicester’s declining textile trade.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Although Idi Amin had seized their Ugandan bank accounts, East African Asians brought fluent English, higher education, accounting skill, and family retail experience. Shut out of council-flat queues in 1972, extended families worked night shifts and pooled multiple wages to buy cheap terraces in <strong>Belgrave</strong>. Ironically, the council had earmarked run-down Belgrave for slum-clearance demolition.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Renovating Victorian homes with council improvement grants, entrepreneurs reopened boarded-up shops along <strong>Belgrave Road</strong>. Within ten years the street became Britain’s famous <strong>‘Golden Mile’</strong> of 22-carat gold jewellers, silk sari boutiques, and Gujarati restaurants. Weekend shopping coaches arrived from across Britain, while Asian-owned knitwear firms rescued Leicester’s declining textile trade.</p>",
           "level_4": "Using commercial experience, fluent English, and pooled family loans, Ugandan and Kenyan Asians bought run-down properties scheduled for demolition around Belgrave, turning boarded-up Belgrave Road into the thriving ‘Golden Mile’ of sari, 22-carat gold, and restaurant businesses while founding new knitwear firms.",
           "isReversed": true,
           "image": "/images/migrants_britain/l16_b4_golden_mile_belgrave_sign.jpg",
@@ -21910,11 +21865,11 @@ export default {
           "theme_heading": "Diwali, Keith Vaz MP & Britain’s Plural City",
           "act_title": "Stage 5: Diwali, Keith Vaz MP & Britain’s Plural City — How had Asian migration transformed Leicester’s Diwali and politics by 1987?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Within one generation Leicester’s public life transformed. From 1983 the council backed Belgrave Road’s official <strong>Diwali</strong> lights, now the largest Diwali festival outside India with over 35,000 spectators. Empty shoe plants became temples, mosques, and the Western world’s first consecrated Jain temple, the 1988 <strong>Jain Centre</strong>.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In 1987 Leicester named Gordhan Parmar its first Asian Lord Mayor and elected MP <strong>Keith Vaz</strong>. By 2021 roughly 43 per cent of Leicester residents were British Asian, showing how refugees once warned away rebuilt the whole city.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Cultural and civic life in Leicester transformed within one generation of the 1972 crisis. From 1983 the council co-funded Belgrave Road’s official <strong>Diwali</strong> lights switch-on, now the largest Diwali festival outside India with over 35,000 spectators. Empty shoe warehouses were converted into Hindu mandirs, Sikh gurdwaras, mosques, and the Western world’s first <strong>Jain Centre</strong> (1988).",
+            "<span class=\"para-ref\">[5.2]</span> In 1987 Leicester inaugurated its first Asian Lord Mayor, Gordhan Parmar, and elected <strong>Keith Vaz</strong> MP for Leicester East. By the 2021 Census roughly forty-three per cent of Leicester residents identified as British Asian, joined by Somali-Dutch families. Remarkably, the very refugees warned away in 1972 had regenerated Leicester’s housing stock and economy."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Within one generation Leicester’s public life transformed. From 1983 the council backed Belgrave Road’s official <strong>Diwali</strong> lights, now the largest Diwali festival outside India with over 35,000 spectators. Empty shoe plants became temples, mosques, and the Western world’s first consecrated Jain temple, the 1988 <strong>Jain Centre</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In 1987 Leicester named Gordhan Parmar its first Asian Lord Mayor and elected MP <strong>Keith Vaz</strong>. By 2021 roughly 43 per cent of Leicester residents were British Asian, showing how refugees once warned away rebuilt the whole city.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Within one generation Leicester’s public life transformed. From 1983 the council backed Belgrave Road’s official <strong>Diwali</strong> lights, now the largest Diwali festival outside India with over 35,000 spectators. Empty shoe plants became temples, mosques, and the Western world’s first consecrated Jain temple, the 1988 <strong>Jain Centre</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In 1987 Leicester named Gordhan Parmar its first Asian Lord Mayor and elected MP <strong>Keith Vaz</strong>. By 2021 roughly 43 per cent of Leicester residents were British Asian, showing how refugees once warned away rebuilt the whole city.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Cultural and civic life in Leicester transformed within one generation of the 1972 crisis. From 1983 the council co-funded Belgrave Road’s official <strong>Diwali</strong> lights switch-on, now the largest Diwali festival outside India with over 35,000 spectators. Empty shoe warehouses were converted into Hindu mandirs, Sikh gurdwaras, mosques, and the Western world’s first <strong>Jain Centre</strong> (1988).</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In 1987 Leicester inaugurated its first Asian Lord Mayor, Gordhan Parmar, and elected <strong>Keith Vaz</strong> MP for Leicester East. By the 2021 Census roughly forty-three per cent of Leicester residents identified as British Asian, joined by Somali-Dutch families. Remarkably, the very refugees warned away in 1972 had regenerated Leicester’s housing stock and economy.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Cultural and civic life in Leicester transformed within one generation of the 1972 crisis. From 1983 the council co-funded Belgrave Road’s official <strong>Diwali</strong> lights switch-on, now the largest Diwali festival outside India with over 35,000 spectators. Empty shoe warehouses were converted into Hindu mandirs, Sikh gurdwaras, mosques, and the Western world’s first <strong>Jain Centre</strong> (1988).</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In 1987 Leicester inaugurated its first Asian Lord Mayor, Gordhan Parmar, and elected <strong>Keith Vaz</strong> MP for Leicester East. By the 2021 Census roughly forty-three per cent of Leicester residents identified as British Asian, joined by Somali-Dutch families. Remarkably, the very refugees warned away in 1972 had regenerated Leicester’s housing stock and economy.</p>",
           "level_4": "By the twenty-first century, Leicester hosted the largest Diwali celebrations outside India (35,000+ visitors), elected Asian councillors, Lord Mayors, and MP Keith Vaz (1987), housed Britain’s first Jain Centre alongside major mandirs, gurdwaras, and mosques, and became one of Britain’s first plural ‘majority-minority’ cities.",
           "isReversed": false,
           "concept_widget": {
@@ -21940,7 +21895,7 @@ export default {
                 "title": "Demographic and Economic Renewal"
               }
             ],
-            "prose_hash": "23a8a328efc2"
+            "prose_hash": "f27676f35f51"
           }
         }
       ],
@@ -21959,7 +21914,7 @@ export default {
           "trigger": "Post-1945 Labour Shortages & 1947 Partition, drawing South Asian workers to Highfields.",
           "desc": "Asian migrants in Leicester from 1945 • Highfields • hosiery & footwear",
           "connective": "Established Leicester’s earliest gurdwaras, mosques, temples, and South Asian neighbourhoods before 1968.",
-          "prose_hash": "d6f82e0687"
+          "prose_hash": "1391f4a6d3"
         },
         {
           "stage": 2,
@@ -21975,7 +21930,7 @@ export default {
           "trigger": "4 August 1972 Idi Amin’s 90-Day Expulsion Order & 15 Sept Council Advert.",
           "desc": "Ugandan Asians (1972) • Idi Amin • Uganda Argus advert • 10,000+ arrivals",
           "connective": "Backfired famously on Leicester City Council by advertising the city’s existing Asian community to 10,000+ refugees!",
-          "prose_hash": "53db9fe8f5"
+          "prose_hash": "51862402fd"
         },
         {
           "stage": 3,
@@ -21991,7 +21946,7 @@ export default {
           "trigger": "May 1974 Walkout Over Unequal Bonuses & 1976/1979 National Front Marches.",
           "desc": "Imperial Typewriters Strike 1974 • TGWU friction • National Front 1976–79",
           "connective": "Challenged workplace and trade-union racism while halting the National Front’s bid to make Leicester its stronghold.",
-          "prose_hash": "d6c926c558"
+          "prose_hash": "ee39ed9e85"
         },
         {
           "stage": 4,
@@ -22007,7 +21962,7 @@ export default {
           "trigger": "Family Pooling of Capital & Commercial Know-How in Run-Down Belgrave.",
           "desc": "Belgrave Road • Golden Mile • hosiery revival • family businesses",
           "connective": "Saved north Leicester from slum clearance and turned boarded-up streets into a regional shopping magnet.",
-          "prose_hash": "f889de2f9f"
+          "prose_hash": "6891cc2bb6"
         },
         {
           "stage": 5,
@@ -22023,7 +21978,7 @@ export default {
           "trigger": "1983 Official Diwali Switch-On, 1987 Election & 2011–21 Plural Milestone.",
           "desc": "Diwali celebrations • Keith Vaz MP (1987) • mandirs, gurdwaras & mosques",
           "connective": "Turned the city that had printed the 1972 Uganda Argus warning into Europe’s showcase of civic diversity.",
-          "prose_hash": "23a8a328ef"
+          "prose_hash": "f27676f35f"
         }
       ],
       "causal_domino_spine": {
@@ -22041,7 +21996,7 @@ export default {
             "desc": "Asian migrants in Leicester from 1945 • Highfields • hosiery & footwear",
             "connective": "Established Leicester’s earliest gurdwaras, mosques, temples, and South Asian neighbourhoods before 1968.",
             "question": "Why did South Asian migrants first settle in Leicester between 1945 and 1967?",
-            "prose_hash": "d6f82e0687"
+            "prose_hash": "1391f4a6d3"
           },
           {
             "step": 2,
@@ -22054,7 +22009,7 @@ export default {
             "desc": "Ugandan Asians (1972) • Idi Amin • Uganda Argus advert • 10,000+ arrivals",
             "connective": "Backfired famously on Leicester City Council by advertising the city’s existing Asian community to 10,000+ refugees!",
             "question": "Why did Leicester Council’s 1972 Uganda Argus advert famously backfire?",
-            "prose_hash": "53db9fe8f5"
+            "prose_hash": "51862402fd"
           },
           {
             "step": 3,
@@ -22067,7 +22022,7 @@ export default {
             "desc": "Imperial Typewriters Strike 1974 • TGWU friction • National Front 1976–79",
             "connective": "Challenged workplace and trade-union racism while halting the National Front’s bid to make Leicester its stronghold.",
             "question": "How did Leicester’s workers fight factory quotas and the National Front?",
-            "prose_hash": "d6c926c558"
+            "prose_hash": "ee39ed9e85"
           },
           {
             "step": 4,
@@ -22080,7 +22035,7 @@ export default {
             "desc": "Belgrave Road • Golden Mile • hosiery revival • family businesses",
             "connective": "Saved north Leicester from slum clearance and turned boarded-up streets into a regional shopping magnet.",
             "question": "How did East African Asian businesses turn Belgrave Road into the ‘Golden Mile’?",
-            "prose_hash": "f889de2f9f"
+            "prose_hash": "6891cc2bb6"
           },
           {
             "step": 5,
@@ -22093,7 +22048,7 @@ export default {
             "desc": "Diwali celebrations • Keith Vaz MP (1987) • mandirs, gurdwaras & mosques",
             "connective": "Turned the city that had printed the 1972 Uganda Argus warning into Europe’s showcase of civic diversity.",
             "question": "How had Asian migration transformed Leicester’s Diwali and politics by 1987?",
-            "prose_hash": "23a8a328ef"
+            "prose_hash": "f27676f35f"
           }
         ]
       },
@@ -23330,8 +23285,7 @@ export default {
             "def": "15 September 1972 newspaper notice placed by Leicester City Council warning Ugandan Asia."
           }
         ]
-      },
-      "narrative_audio_pending": true
+      }
     },
     {
       "id": "lesson_17",
@@ -23345,9 +23299,9 @@ export default {
       "prefix": "KT 5.1",
       "thematic_strand": "Historic Environment: Housing, Rachman & Portobello Road",
       "title": "KT 5.1: Post-War Notting Hill — Caribbean Arrival, HMOs, Peter Rachman, Bruce Kenrick & Portobello Road",
-      "enquiry": "Why did Caribbean workers settle in Notting Hill, and how did HMOs shape W11?",
-      "enquiryQuestion": "Why did Caribbean workers settle in Notting Hill, and how did HMOs shape W11?",
-      "enquiry_question": "Why did Caribbean workers settle in Notting Hill, and how did HMOs shape W11?",
+      "enquiry": "Why did Caribbean migrants settle in post-war Notting Hill, and how did slum HMOs, Peter Rachman, Bruce Kenrick, and Portobello Road shape W11?",
+      "enquiryQuestion": "Why did Caribbean migrants settle in post-war Notting Hill, and how did slum HMOs, Peter Rachman, Bruce Kenrick, and Portobello Road shape W11?",
+      "enquiry_question": "Why did Caribbean migrants settle in post-war Notting Hill, and how did slum HMOs, Peter Rachman, Bruce Kenrick, and Portobello Road shape W11?",
       "specification_anchor": "5.1 Notting Hill, c1948–c1970: the local context of Notting Hill; reasons for Caribbean migration to the area; the problems of housing: houses of multiple occupation (HMOs), overcrowding and slum landlords, e.g. Peter Rachman; Bruce Kenrick and the Notting Hill Housing Trust; the development of Portobello Road market; the national and regional context: Britain after the Second World War, reconstruction and demand for labour; connection to the British Empire and Commonwealth; poverty in London.",
       "card_image": "/images/migrants_britain/l17_banner_portobello_road_market_notting_hill.jpg",
       "card_position": "center center",
@@ -23374,11 +23328,11 @@ export default {
           "theme_heading": "Post-War Reconstruction, Commonwealth Links & Notting Hill Context",
           "act_title": "Stage 1: Post-War Reconstruction, Commonwealth Links & Notting Hill Context — Why did post-war Caribbean migrants settle heavily in Notting Hill after 1948?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Britain after the Second World War needed <strong>demand for labour</strong> for bomb <strong>reconstruction</strong>. Paddington Station, St Mary’s Hospital, and London Transport recruited staff. From 1948, the connection to the British Empire and Commonwealth let Jamaicans and people from Trinidad land as citizens, forming key <strong>reasons for Caribbean migration</strong>.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Inside this <strong>regional context</strong>, working-class North Kensington contrasted starkly with rich South Kensington. Run-down W11 terraces showed grim <strong>poverty in London</strong> beside Irish and Gypsy neighbours, yet <strong>Notting Hill</strong> rooming houses accepted Black rail staff turned away elsewhere.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Understanding the <strong>reasons for Caribbean migration</strong> starts with the national and regional context of Britain after the Second World War. Bomb damage and economic <strong>reconstruction</strong> created urgent demand for labour at Paddington Station, St Mary’s Hospital, and London Transport. Through Britain’s connection to the British Empire and Commonwealth under the 1948 Act, Trinidadians, Jamaicans, and Antiguans arrived as citizens.",
+            "<span class=\"para-ref\">[1.2]</span> Locally, the <strong>local context of Notting Hill</strong> in North Kensington contrasted sharply with rich South Kensington. Tall 1850s Victorian terraces around Ladbroke Grove, Colville, and Golborne had decayed into working-class <strong>poverty in London</strong> beside Irish and Gypsy neighbours. Crucially, W11 rooming houses accepted Black rail and bus workers when landlords elsewhere posted ‘No Blacks’ signs."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Britain after the Second World War needed <strong>demand for labour</strong> for bomb <strong>reconstruction</strong>. Paddington Station, St Mary’s Hospital, and London Transport recruited staff. From 1948, the connection to the British Empire and Commonwealth let Jamaicans and people from Trinidad land as citizens, forming key <strong>reasons for Caribbean migration</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Inside this <strong>regional context</strong>, working-class North Kensington contrasted starkly with rich South Kensington. Run-down W11 terraces showed grim <strong>poverty in London</strong> beside Irish and Gypsy neighbours, yet <strong>Notting Hill</strong> rooming houses accepted Black rail staff turned away elsewhere.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Britain after the Second World War needed <strong>demand for labour</strong> for bomb <strong>reconstruction</strong>. Paddington Station, St Mary’s Hospital, and London Transport recruited staff. From 1948, the connection to the British Empire and Commonwealth let Jamaicans and people from Trinidad land as citizens, forming key <strong>reasons for Caribbean migration</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Inside this <strong>regional context</strong>, working-class North Kensington contrasted starkly with rich South Kensington. Run-down W11 terraces showed grim <strong>poverty in London</strong> beside Irish and Gypsy neighbours, yet <strong>Notting Hill</strong> rooming houses accepted Black rail staff turned away elsewhere.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Understanding the <strong>reasons for Caribbean migration</strong> starts with the national and regional context of Britain after the Second World War. Bomb damage and economic <strong>reconstruction</strong> created urgent demand for labour at Paddington Station, St Mary’s Hospital, and London Transport. Through Britain’s connection to the British Empire and Commonwealth under the 1948 Act, Trinidadians, Jamaicans, and Antiguans arrived as citizens.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Locally, the <strong>local context of Notting Hill</strong> in North Kensington contrasted sharply with rich South Kensington. Tall 1850s Victorian terraces around Ladbroke Grove, Colville, and Golborne had decayed into working-class <strong>poverty in London</strong> beside Irish and Gypsy neighbours. Crucially, W11 rooming houses accepted Black rail and bus workers when landlords elsewhere posted ‘No Blacks’ signs.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Understanding the <strong>reasons for Caribbean migration</strong> starts with the national and regional context of Britain after the Second World War. Bomb damage and economic <strong>reconstruction</strong> created urgent demand for labour at Paddington Station, St Mary’s Hospital, and London Transport. Through Britain’s connection to the British Empire and Commonwealth under the 1948 Act, Trinidadians, Jamaicans, and Antiguans arrived as citizens.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Locally, the <strong>local context of Notting Hill</strong> in North Kensington contrasted sharply with rich South Kensington. Tall 1850s Victorian terraces around Ladbroke Grove, Colville, and Golborne had decayed into working-class <strong>poverty in London</strong> beside Irish and Gypsy neighbours. Crucially, W11 rooming houses accepted Black rail and bus workers when landlords elsewhere posted ‘No Blacks’ signs.</p>",
           "level_4": "Britain’s post-war reconstruction and demand for labour at Paddington Station, St Mary’s Hospital, and Westbourne Park bus garage combined with Empire and Commonwealth ties to draw migrants, while Notting Hill’s cheap subdivided rooms accepted Black tenants barred elsewhere.",
           "isReversed": false,
           "image": "/images/migrants_britain/l17_b1_colville_terrace_notting_hill.jpg",
@@ -23393,11 +23347,11 @@ export default {
           "theme_heading": "Houses of Multiple Occupation (HMOs) & Severe Overcrowding",
           "act_title": "Stage 2: Houses of Multiple Occupation (HMOs) & Severe Overcrowding — What severe problems of housing did families face inside W11’s HMOs?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Life in 1950s W11 revolved around harsh <strong>problems of housing</strong>. Kensington council required five years’ local residency even to join its waiting list, while banks refused street mortgages. Newcomers therefore crowded into single furnished rooms inside Victorian houses of multiple occupation, or <strong>HMOs</strong>.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Behind flaking plaster on Powis Square and Talbot Road, <strong>overcrowding</strong> squeezed families beside smoky paraffin stoves. Pearl Jephcott’s 1964 report <em>A Troubled Area</em> saw fifteen to twenty-five tenants queuing for one basement tap and gas rings, while infant mortality ran five times South Kensington’s rate.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Daily life in 1950s W11 revolved around severe <strong>problems of housing</strong>. Kensington Borough Council required five years’ local residency even to join its waiting list, while building societies refused mortgages on multi-occupied streets. Newcomers therefore had to rent single furnished rooms inside subdivided Victorian townhouses known as houses of multiple occupation, or <strong>HMOs</strong>.",
+            "<span class=\"para-ref\">[2.2]</span> Behind peeling stucco on Powis Square and Talbot Road, acute <strong>overcrowding</strong> packed whole families into one damp room warmed by paraffin heaters. Pearl Jephcott’s 1964 survey <em>A Troubled Area</em> documented fifteen to twenty-five tenants queuing for one cold basement tap and landing gas rings. Families shared one broken yard toilet, and infant mortality ran five times South Kensington’s rate."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Life in 1950s W11 revolved around harsh <strong>problems of housing</strong>. Kensington council required five years’ local residency even to join its waiting list, while banks refused street mortgages. Newcomers therefore crowded into single furnished rooms inside Victorian houses of multiple occupation, or <strong>HMOs</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Behind flaking plaster on Powis Square and Talbot Road, <strong>overcrowding</strong> squeezed families beside smoky paraffin stoves. Pearl Jephcott’s 1964 report <em>A Troubled Area</em> saw fifteen to twenty-five tenants queuing for one basement tap and gas rings, while infant mortality ran five times South Kensington’s rate.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Life in 1950s W11 revolved around harsh <strong>problems of housing</strong>. Kensington council required five years’ local residency even to join its waiting list, while banks refused street mortgages. Newcomers therefore crowded into single furnished rooms inside Victorian houses of multiple occupation, or <strong>HMOs</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Behind flaking plaster on Powis Square and Talbot Road, <strong>overcrowding</strong> squeezed families beside smoky paraffin stoves. Pearl Jephcott’s 1964 report <em>A Troubled Area</em> saw fifteen to twenty-five tenants queuing for one basement tap and gas rings, while infant mortality ran five times South Kensington’s rate.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Daily life in 1950s W11 revolved around severe <strong>problems of housing</strong>. Kensington Borough Council required five years’ local residency even to join its waiting list, while building societies refused mortgages on multi-occupied streets. Newcomers therefore had to rent single furnished rooms inside subdivided Victorian townhouses known as houses of multiple occupation, or <strong>HMOs</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Behind peeling stucco on Powis Square and Talbot Road, acute <strong>overcrowding</strong> packed whole families into one damp room warmed by paraffin heaters. Pearl Jephcott’s 1964 survey <em>A Troubled Area</em> documented fifteen to twenty-five tenants queuing for one cold basement tap and landing gas rings. Families shared one broken yard toilet, and infant mortality ran five times South Kensington’s rate.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Daily life in 1950s W11 revolved around severe <strong>problems of housing</strong>. Kensington Borough Council required five years’ local residency even to join its waiting list, while building societies refused mortgages on multi-occupied streets. Newcomers therefore had to rent single furnished rooms inside subdivided Victorian townhouses known as houses of multiple occupation, or <strong>HMOs</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Behind peeling stucco on Powis Square and Talbot Road, acute <strong>overcrowding</strong> packed whole families into one damp room warmed by paraffin heaters. Pearl Jephcott’s 1964 survey <em>A Troubled Area</em> documented fifteen to twenty-five tenants queuing for one cold basement tap and landing gas rings. Families shared one broken yard toilet, and infant mortality ran five times South Kensington’s rate.</p>",
           "level_4": "Shut out of Kensington council flats by five-year residency rules and refused bank mortgages, Caribbean families crowded into houses of multiple occupation (HMOs), paying steep weekly rents for damp single rooms sharing one basement tap, landing stove, and toilet among fifteen to twenty-five people.",
           "isReversed": true,
           "image": "/images/migrants_britain/l17_b2_powis_square_terraces_w11.jpg",
@@ -23412,11 +23366,11 @@ export default {
           "theme_heading": "The 1957 Rent Act & Slum Landlord Peter Rachman",
           "act_title": "Stage 3: The 1957 Rent Act & Slum Landlord Peter Rachman — How did slum landlord Peter Rachman exploit the 1957 Rent Act?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Crooked <strong>slum landlords</strong> profited from racial bars and the <strong>1957 Rent Act</strong>, which lifted rent caps whenever controlled sitting tenants left. Most notorious was <strong>Peter Rachman</strong>, buying eighty houses around Colville Road and Powis Square behind fake shell companies to dodge council repair orders.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To drive out protected £1 tenants, Rachman’s thugs used guard dogs, smashed toilets, or stripped roof tiles. He placed broken furniture inside empty rooms to strip legal security and charged excluded Caribbean workers £4 to £6 weekly. Exposed in 1963, ‘Rachmanism’ drove criminal harassment bans in the 1964–65 Rent Acts.</p>"
+            "<span class=\"para-ref\">[3.1]</span> Ruthless <strong>slum landlords</strong> profited from racial exclusion and the Conservative <strong>1957 Rent Act</strong>, which lifted rent caps whenever controlled sitting tenants left. Most notorious was <strong>Peter Rachman</strong>, who bought over eighty houses around St Stephen’s Gardens, Powis Square, and Colville Road. Shadowy shell companies hid Rachman’s true ownership whenever council sanitary inspectors served repair notices.",
+            "<span class=\"para-ref\">[3.2]</span> To ‘winkle’ out £1-a-week protected white tenants, Rachman’s men used Alsatian guard dogs, smashed toilets, or removed roof tiles. Vacant rooms received broken furniture—denying legal security—and cost excluded Caribbean workers £4 to £6 weekly. Exposed nationally in 1963, ‘Rachmanism’ entered the dictionary and forced criminal bans on harassment in the 1964–65 Rent Acts."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Crooked <strong>slum landlords</strong> profited from racial bars and the <strong>1957 Rent Act</strong>, which lifted rent caps whenever controlled sitting tenants left. Most notorious was <strong>Peter Rachman</strong>, buying eighty houses around Colville Road and Powis Square behind fake shell companies to dodge council repair orders.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To drive out protected £1 tenants, Rachman’s thugs used guard dogs, smashed toilets, or stripped roof tiles. He placed broken furniture inside empty rooms to strip legal security and charged excluded Caribbean workers £4 to £6 weekly. Exposed in 1963, ‘Rachmanism’ drove criminal harassment bans in the 1964–65 Rent Acts.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Crooked <strong>slum landlords</strong> profited from racial bars and the <strong>1957 Rent Act</strong>, which lifted rent caps whenever controlled sitting tenants left. Most notorious was <strong>Peter Rachman</strong>, buying eighty houses around Colville Road and Powis Square behind fake shell companies to dodge council repair orders.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To drive out protected £1 tenants, Rachman’s thugs used guard dogs, smashed toilets, or stripped roof tiles. He placed broken furniture inside empty rooms to strip legal security and charged excluded Caribbean workers £4 to £6 weekly. Exposed in 1963, ‘Rachmanism’ drove criminal harassment bans in the 1964–65 Rent Acts.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Ruthless <strong>slum landlords</strong> profited from racial exclusion and the Conservative <strong>1957 Rent Act</strong>, which lifted rent caps whenever controlled sitting tenants left. Most notorious was <strong>Peter Rachman</strong>, who bought over eighty houses around St Stephen’s Gardens, Powis Square, and Colville Road. Shadowy shell companies hid Rachman’s true ownership whenever council sanitary inspectors served repair notices.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To ‘winkle’ out £1-a-week protected white tenants, Rachman’s men used Alsatian guard dogs, smashed toilets, or removed roof tiles. Vacant rooms received broken furniture—denying legal security—and cost excluded Caribbean workers £4 to £6 weekly. Exposed nationally in 1963, ‘Rachmanism’ entered the dictionary and forced criminal bans on harassment in the 1964–65 Rent Acts.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Ruthless <strong>slum landlords</strong> profited from racial exclusion and the Conservative <strong>1957 Rent Act</strong>, which lifted rent caps whenever controlled sitting tenants left. Most notorious was <strong>Peter Rachman</strong>, who bought over eighty houses around St Stephen’s Gardens, Powis Square, and Colville Road. Shadowy shell companies hid Rachman’s true ownership whenever council sanitary inspectors served repair notices.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To ‘winkle’ out £1-a-week protected white tenants, Rachman’s men used Alsatian guard dogs, smashed toilets, or removed roof tiles. Vacant rooms received broken furniture—denying legal security—and cost excluded Caribbean workers £4 to £6 weekly. Exposed nationally in 1963, ‘Rachmanism’ entered the dictionary and forced criminal bans on harassment in the 1964–65 Rent Acts.</p>",
           "level_4": "Conservative legislation in the 1957 Rent Act lifted rent caps whenever controlled sitting tenants vacated; slum landlord Peter Rachman bought over eighty W11 houses, used thugs, guard dogs, and cut utilities to force out protected white tenants, then charged desperate Caribbean tenants £4–£6 per room without Rent Tribunal rights.",
           "isReversed": false,
           "concept_widget": {
@@ -23453,7 +23407,7 @@ export default {
             ],
             "title": "How the 1957 Rent Act Fuelled Exploitation in W11",
             "placement": "stage",
-            "prose_hash": "ef367e3bba93"
+            "prose_hash": "913d927f7e96"
           }
         },
         {
@@ -23464,11 +23418,11 @@ export default {
           "theme_heading": "Bruce Kenrick, the Notting Hill Housing Trust & 1967 Summer Project",
           "act_title": "Stage 4: Bruce Kenrick, the Notting Hill Housing Trust & 1967 Summer Project — How did Bruce Kenrick’s Notting Hill Housing Trust reform slum homes?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Local housing action in W11 started years before Parliament stepped in. Moving there in 1962, Church of Scotland minister <strong>Bruce Kenrick</strong> saw workers paying steep rents for rat-ridden basements. Borrowing £10 for a December 1963 appeal, he launched the <strong>Notting Hill Housing Trust</strong>.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Using public gifts and council loans, the Trust bought crumbling Colville and Golborne houses to fit clean kitchens and baths. Within five years NHHT rehoused nearly 1,000 Black, Irish, and English residents into fair-rent flats. Kenrick co-founded <strong>Shelter</strong> in 1966, and 1967 volunteers surveyed 5,000 homes.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Practical housing reform began on the ground in W11 before Westminster acted. Moving to Notting Hill in 1962, Church of Scotland minister <strong>Bruce Kenrick</strong> saw working families paying extortionate rents for rat-infested basements. Borrowing £10 to print a December 1963 appeal, Kenrick and interfaith colleagues founded the charitable <strong>Notting Hill Housing Trust</strong>.",
+            "<span class=\"para-ref\">[4.2]</span> Combining public donations with council mortgage loans, the Trust bought decaying Colville and Golborne houses and installed modern kitchens and bathrooms. Within five years NHHT rehoused nearly 1,000 Black, Irish, and English residents in clean, fair-rent self-contained flats. Building on W11, Kenrick co-founded national charity <strong>Shelter</strong> in 1966, and the 1967 Summer Project surveyed 5,000 homes."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Local housing action in W11 started years before Parliament stepped in. Moving there in 1962, Church of Scotland minister <strong>Bruce Kenrick</strong> saw workers paying steep rents for rat-ridden basements. Borrowing £10 for a December 1963 appeal, he launched the <strong>Notting Hill Housing Trust</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Using public gifts and council loans, the Trust bought crumbling Colville and Golborne houses to fit clean kitchens and baths. Within five years NHHT rehoused nearly 1,000 Black, Irish, and English residents into fair-rent flats. Kenrick co-founded <strong>Shelter</strong> in 1966, and 1967 volunteers surveyed 5,000 homes.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Local housing action in W11 started years before Parliament stepped in. Moving there in 1962, Church of Scotland minister <strong>Bruce Kenrick</strong> saw workers paying steep rents for rat-ridden basements. Borrowing £10 for a December 1963 appeal, he launched the <strong>Notting Hill Housing Trust</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Using public gifts and council loans, the Trust bought crumbling Colville and Golborne houses to fit clean kitchens and baths. Within five years NHHT rehoused nearly 1,000 Black, Irish, and English residents into fair-rent flats. Kenrick co-founded <strong>Shelter</strong> in 1966, and 1967 volunteers surveyed 5,000 homes.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Practical housing reform began on the ground in W11 before Westminster acted. Moving to Notting Hill in 1962, Church of Scotland minister <strong>Bruce Kenrick</strong> saw working families paying extortionate rents for rat-infested basements. Borrowing £10 to print a December 1963 appeal, Kenrick and interfaith colleagues founded the charitable <strong>Notting Hill Housing Trust</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Combining public donations with council mortgage loans, the Trust bought decaying Colville and Golborne houses and installed modern kitchens and bathrooms. Within five years NHHT rehoused nearly 1,000 Black, Irish, and English residents in clean, fair-rent self-contained flats. Building on W11, Kenrick co-founded national charity <strong>Shelter</strong> in 1966, and the 1967 Summer Project surveyed 5,000 homes.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Practical housing reform began on the ground in W11 before Westminster acted. Moving to Notting Hill in 1962, Church of Scotland minister <strong>Bruce Kenrick</strong> saw working families paying extortionate rents for rat-infested basements. Borrowing £10 to print a December 1963 appeal, Kenrick and interfaith colleagues founded the charitable <strong>Notting Hill Housing Trust</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Combining public donations with council mortgage loans, the Trust bought decaying Colville and Golborne houses and installed modern kitchens and bathrooms. Within five years NHHT rehoused nearly 1,000 Black, Irish, and English residents in clean, fair-rent self-contained flats. Building on W11, Kenrick co-founded national charity <strong>Shelter</strong> in 1966, and the 1967 Summer Project surveyed 5,000 homes.</p>",
           "level_4": "Shocked by Colville slum conditions after moving to Notting Hill in 1962, Christian minister Bruce Kenrick founded the Notting Hill Housing Trust (NHHT) in 1963—raising public donations and council loans to buy dilapidated townhouses, convert them into clean self-contained flats at fair rents, and co-founding Shelter in 1966.",
           "isReversed": true,
           "image": "/images/migrants_britain/l17_b4_colville_gardens_w11.jpg",
@@ -23483,11 +23437,11 @@ export default {
           "theme_heading": "Development of Portobello Road Market & Everyday W11",
           "act_title": "Stage 5: Development of Portobello Road Market & Everyday W11 — How did Caribbean migration and the 1960s transform Portobello Road market?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Stretching north from Chepstow Villas toward Golborne, the <strong>development of Portobello Road market</strong> mirrored changing W11 life. Central food stalls adapted rapidly during the 1950s as costermongers and new <strong>Caribbean</strong> grocers stocked green bananas, yams, sweet potatoes, dasheen, okra, and salted cod.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, Portobello’s southern antique arcades became a hub of London’s <strong>Swinging Sixties</strong>, drawing fashion stalls, photographers, and bohemian music fans. Within half a mile, wealthy boutique shoppers brushed past families returning to damp Colville HMOs, highlighting W11’s sharp gulf.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Running a mile north from Chepstow Villas to Golborne Road, the <strong>development of Portobello Road market</strong> mirrored W11’s changing face. Founded as a Victorian street market, its central fruit-and-vegetable stalls adapted rapidly in the 1950s. Costermongers and new grocers stocked green bananas, yams, sweet potatoes, dasheen, okra, and salted cod for Caribbean households.",
+            "<span class=\"para-ref\">[5.2]</span> Meanwhile, Portobello’s southern antique arcades became a fashionable magnet of London’s <strong>Swinging Sixties</strong>. Collectors, photographers, actors, and musicians browsed vintage military jackets and Jamaican ska records every Saturday morning. Within half a mile, affluent boutique shoppers brushed past families returning to damp Colville HMOs, highlighting London’s stark divide between glamour and slum poverty."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Stretching north from Chepstow Villas toward Golborne, the <strong>development of Portobello Road market</strong> mirrored changing W11 life. Central food stalls adapted rapidly during the 1950s as costermongers and new <strong>Caribbean</strong> grocers stocked green bananas, yams, sweet potatoes, dasheen, okra, and salted cod.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, Portobello’s southern antique arcades became a hub of London’s <strong>Swinging Sixties</strong>, drawing fashion stalls, photographers, and bohemian music fans. Within half a mile, wealthy boutique shoppers brushed past families returning to damp Colville HMOs, highlighting W11’s sharp gulf.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Stretching north from Chepstow Villas toward Golborne, the <strong>development of Portobello Road market</strong> mirrored changing W11 life. Central food stalls adapted rapidly during the 1950s as costermongers and new <strong>Caribbean</strong> grocers stocked green bananas, yams, sweet potatoes, dasheen, okra, and salted cod.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, Portobello’s southern antique arcades became a hub of London’s <strong>Swinging Sixties</strong>, drawing fashion stalls, photographers, and bohemian music fans. Within half a mile, wealthy boutique shoppers brushed past families returning to damp Colville HMOs, highlighting W11’s sharp gulf.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Running a mile north from Chepstow Villas to Golborne Road, the <strong>development of Portobello Road market</strong> mirrored W11’s changing face. Founded as a Victorian street market, its central fruit-and-vegetable stalls adapted rapidly in the 1950s. Costermongers and new grocers stocked green bananas, yams, sweet potatoes, dasheen, okra, and salted cod for Caribbean households.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, Portobello’s southern antique arcades became a fashionable magnet of London’s <strong>Swinging Sixties</strong>. Collectors, photographers, actors, and musicians browsed vintage military jackets and Jamaican ska records every Saturday morning. Within half a mile, affluent boutique shoppers brushed past families returning to damp Colville HMOs, highlighting London’s stark divide between glamour and slum poverty.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Running a mile north from Chepstow Villas to Golborne Road, the <strong>development of Portobello Road market</strong> mirrored W11’s changing face. Founded as a Victorian street market, its central fruit-and-vegetable stalls adapted rapidly in the 1950s. Costermongers and new grocers stocked green bananas, yams, sweet potatoes, dasheen, okra, and salted cod for Caribbean households.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, Portobello’s southern antique arcades became a fashionable magnet of London’s <strong>Swinging Sixties</strong>. Collectors, photographers, actors, and musicians browsed vintage military jackets and Jamaican ska records every Saturday morning. Within half a mile, affluent boutique shoppers brushed past families returning to damp Colville HMOs, highlighting London’s stark divide between glamour and slum poverty.</p>",
           "level_4": "Running a mile through Notting Hill, the development of Portobello Road market saw traditional fruit-and-veg stalls around Colville and Golborne stock yams, green bananas, sweet potatoes, dasheen, and saltfish for Caribbean cooks, while its southern end drew ‘Swinging Sixties’ antique hunters and boutiques.",
           "isReversed": false,
           "concept_widget": {
@@ -23514,7 +23468,7 @@ export default {
             "title": "How Portobello Road Market Changed in Post-War W11",
             "placement": "stage",
             "continuity_anchor": "Affluent Saturday shoppers still brushed past families returning half a mile away to damp Colville HMOs, preserving W11’s stark divide between glamour and slum poverty.",
-            "prose_hash": "819a0ddaa361"
+            "prose_hash": "f23d41ef9e82"
           }
         }
       ],
@@ -23533,7 +23487,7 @@ export default {
           "trigger": "Post-WWII Labour Demand + W11 Rooming Houses Near Paddington & Transport Depots.",
           "desc": "local context of Notting Hill • reasons for Caribbean migration • reconstruction",
           "connective": "Made North Kensington’s decaying Victorian terraces West London’s main entry hub for Caribbean British citizens.",
-          "prose_hash": "46051ba81b"
+          "prose_hash": "4920382fd5"
         },
         {
           "stage": 2,
@@ -23549,7 +23503,7 @@ export default {
           "trigger": "Council 5-Year Residency Bars + Subdivided Single Rooms Without Bathrooms.",
           "desc": "problems of housing • houses of multiple occupation (HMOs) • overcrowding",
           "connective": "Trapped hardworking families in damp single rooms sharing one cold tap and outdoor toilet among twenty residents.",
-          "prose_hash": "4516b976ea"
+          "prose_hash": "e784d92612"
         },
         {
           "stage": 3,
@@ -23565,7 +23519,7 @@ export default {
           "trigger": "1957 Rent Act Decontrol, rewarding landlords who drove out protected tenants.",
           "desc": "slum landlords • Peter Rachman • 1957 Rent Act • St Stephen’s Gardens",
           "connective": "Turned Rachman’s name into the dictionary word ‘Rachmanism’ for ruthless extortion and tenant intimidation.",
-          "prose_hash": "ef367e3bba"
+          "prose_hash": "913d927f7e"
         },
         {
           "stage": 4,
@@ -23581,7 +23535,7 @@ export default {
           "trigger": "1963 Founding of the Notting Hill Housing Trust, buying houses to renovate for fair rents.",
           "desc": "Bruce Kenrick • Notting Hill Housing Trust (1963) • Shelter (1966)",
           "connective": "Rehoused nearly a thousand people within five years and directly inspired Britain’s national homelessness charity Shelter.",
-          "prose_hash": "3a2c0a4080"
+          "prose_hash": "2e2ac1a79c"
         },
         {
           "stage": 5,
@@ -23597,7 +23551,7 @@ export default {
           "trigger": "Caribbean Culinary Demand + 1950s–60s Antiques Boom Along Portobello Road.",
           "desc": "development of Portobello Road market • yams & saltfish • Swinging Sixties",
           "connective": "Turned a traditional Victorian street market into a world-famous cross-cultural spine linking Golborne slums to fashionable Westbourne Grove.",
-          "prose_hash": "819a0ddaa3"
+          "prose_hash": "f23d41ef9e"
         }
       ],
       "causal_domino_spine": {
@@ -23615,7 +23569,7 @@ export default {
             "desc": "local context of Notting Hill • reasons for Caribbean migration • reconstruction",
             "connective": "Made North Kensington’s decaying Victorian terraces West London’s main entry hub for Caribbean British citizens.",
             "question": "Why did post-war Caribbean migrants settle heavily in Notting Hill after 1948?",
-            "prose_hash": "46051ba81b"
+            "prose_hash": "4920382fd5"
           },
           {
             "step": 2,
@@ -23628,7 +23582,7 @@ export default {
             "desc": "problems of housing • houses of multiple occupation (HMOs) • overcrowding",
             "connective": "Trapped hardworking families in damp single rooms sharing one cold tap and outdoor toilet among twenty residents.",
             "question": "What severe problems of housing did families face inside W11’s HMOs?",
-            "prose_hash": "4516b976ea"
+            "prose_hash": "e784d92612"
           },
           {
             "step": 3,
@@ -23641,7 +23595,7 @@ export default {
             "desc": "slum landlords • Peter Rachman • 1957 Rent Act • St Stephen’s Gardens",
             "connective": "Turned Rachman’s name into the dictionary word ‘Rachmanism’ for ruthless extortion and tenant intimidation.",
             "question": "How did slum landlord Peter Rachman exploit the 1957 Rent Act?",
-            "prose_hash": "ef367e3bba"
+            "prose_hash": "913d927f7e"
           },
           {
             "step": 4,
@@ -23654,7 +23608,7 @@ export default {
             "desc": "Bruce Kenrick • Notting Hill Housing Trust (1963) • Shelter (1966)",
             "connective": "Rehoused nearly a thousand people within five years and directly inspired Britain’s national homelessness charity Shelter.",
             "question": "How did Bruce Kenrick’s Notting Hill Housing Trust reform slum homes?",
-            "prose_hash": "3a2c0a4080"
+            "prose_hash": "2e2ac1a79c"
           },
           {
             "step": 5,
@@ -23667,7 +23621,7 @@ export default {
             "desc": "development of Portobello Road market • yams & saltfish • Swinging Sixties",
             "connective": "Turned a traditional Victorian street market into a world-famous cross-cultural spine linking Golborne slums to fashionable Westbourne Grove.",
             "question": "How did Caribbean migration and the 1960s transform Portobello Road market?",
-            "prose_hash": "819a0ddaa3"
+            "prose_hash": "f23d41ef9e"
           }
         ]
       },
@@ -24943,8 +24897,7 @@ export default {
         ]
       },
       "workbook_badge": "Notting Hill Workbook (20p) • Pages 4–7",
-      "key_individual": "org_notting_hill_housing_trust",
-      "narrative_audio_pending": true
+      "key_individual": "org_notting_hill_housing_trust"
     },
     {
       "id": "lesson_18",
@@ -24958,9 +24911,9 @@ export default {
       "prefix": "KT 5.1",
       "thematic_strand": "Historic Environment: All Saints Road, Music, Shebeens & Pardner",
       "title": "KT 5.1: Caribbean Culture in Notting Hill — All Saints Road, Shebeens, Music & ‘Pardner’ Schemes",
-      "enquiry": "How did Caribbean shops, shebeens, calypso, ska, and pardners transform Notting Hill?",
-      "enquiryQuestion": "How did Caribbean shops, shebeens, calypso, ska, and pardners transform Notting Hill?",
-      "enquiry_question": "How did Caribbean shops, shebeens, calypso, ska, and pardners transform Notting Hill?",
+      "enquiry": "How did Caribbean food shops, cafes, basement shebeens, calypso and ska music, and ‘pardner’ savings transform Notting Hill?",
+      "enquiryQuestion": "How did Caribbean food shops, cafes, basement shebeens, calypso and ska music, and ‘pardner’ savings transform Notting Hill?",
+      "enquiry_question": "How did Caribbean food shops, cafes, basement shebeens, calypso and ska music, and ‘pardner’ savings transform Notting Hill?",
       "specification_anchor": "5.1 Notting Hill, c1948–c1970: the influence of Caribbean cultures in the area, in particular the development of shops, markets, cafes and restaurants, shebeens, nightclubs and entertainment; Caribbean food and music; the development of All Saints Road; mutual self-help organisations, e.g. ‘pardner’ schemes; the ‘Swinging Sixties’.",
       "card_image": "/images/migrants_britain/l18_banner_all_saints_road_48_50_w11.jpg",
       "card_position": "center center",
@@ -24987,11 +24940,11 @@ export default {
           "theme_heading": "Caribbean Food, Shops, Markets & Early Cafes",
           "act_title": "Stage 1: Caribbean Food, Shops, Markets & Early Cafes — Why did Caribbean shops, grocers, and cafes flourish across W11?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Tiny single rooms with stair gas rings made entertaining hard, while many pubs shut Black guests out. Out of that bar grew the rich <strong>influence of Caribbean cultures</strong> across W11, in particular the development of shops, markets, cafes and restaurants. Shelves stocked plantain, ackee, callaloo, and pepper sauces.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Warm cafes and barbershops became community living rooms for shift workers. Neighbours traded letters and ate hot plates of <strong>Caribbean food</strong> like Trinidadian roti, curried goat, and rice and peas. In 1959 Trinidadian <strong>Frank Crichlow</strong> opened the famed <strong>El Rio</strong> coffee bar on Westbourne Park Road.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Cramped single rooms with one stair gas ring made home entertaining almost impossible, while many local pubs operated colour bars. Out of that exclusion grew the rich <strong>influence of Caribbean cultures</strong>, in particular the development of shops, markets, cafes and restaurants across W11. Portobello and Golborne grocers imported green plantain, ackee, callaloo, coconut oil, and pepper sauces.",
+            "<span class=\"para-ref\">[1.2]</span> Warm cafes, barbershops, and tailors quickly became community living rooms for shift workers. Neighbours shared letters from home, job tips, and hot plates of <strong>Caribbean food</strong> like Trinidadian roti, curried goat, and rice and peas. In 1959 Trinidadian veteran <strong>Frank Crichlow</strong> opened the popular <strong>El Rio</strong> coffee bar at 127 Westbourne Park Road."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Tiny single rooms with stair gas rings made entertaining hard, while many pubs shut Black guests out. Out of that bar grew the rich <strong>influence of Caribbean cultures</strong> across W11, in particular the development of shops, markets, cafes and restaurants. Shelves stocked plantain, ackee, callaloo, and pepper sauces.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Warm cafes and barbershops became community living rooms for shift workers. Neighbours traded letters and ate hot plates of <strong>Caribbean food</strong> like Trinidadian roti, curried goat, and rice and peas. In 1959 Trinidadian <strong>Frank Crichlow</strong> opened the famed <strong>El Rio</strong> coffee bar on Westbourne Park Road.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Tiny single rooms with stair gas rings made entertaining hard, while many pubs shut Black guests out. Out of that bar grew the rich <strong>influence of Caribbean cultures</strong> across W11, in particular the development of shops, markets, cafes and restaurants. Shelves stocked plantain, ackee, callaloo, and pepper sauces.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Warm cafes and barbershops became community living rooms for shift workers. Neighbours traded letters and ate hot plates of <strong>Caribbean food</strong> like Trinidadian roti, curried goat, and rice and peas. In 1959 Trinidadian <strong>Frank Crichlow</strong> opened the famed <strong>El Rio</strong> coffee bar on Westbourne Park Road.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Cramped single rooms with one stair gas ring made home entertaining almost impossible, while many local pubs operated colour bars. Out of that exclusion grew the rich <strong>influence of Caribbean cultures</strong>, in particular the development of shops, markets, cafes and restaurants across W11. Portobello and Golborne grocers imported green plantain, ackee, callaloo, coconut oil, and pepper sauces.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Warm cafes, barbershops, and tailors quickly became community living rooms for shift workers. Neighbours shared letters from home, job tips, and hot plates of <strong>Caribbean food</strong> like Trinidadian roti, curried goat, and rice and peas. In 1959 Trinidadian veteran <strong>Frank Crichlow</strong> opened the popular <strong>El Rio</strong> coffee bar at 127 Westbourne Park Road.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Cramped single rooms with one stair gas ring made home entertaining almost impossible, while many local pubs operated colour bars. Out of that exclusion grew the rich <strong>influence of Caribbean cultures</strong>, in particular the development of shops, markets, cafes and restaurants across W11. Portobello and Golborne grocers imported green plantain, ackee, callaloo, coconut oil, and pepper sauces.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Warm cafes, barbershops, and tailors quickly became community living rooms for shift workers. Neighbours shared letters from home, job tips, and hot plates of <strong>Caribbean food</strong> like Trinidadian roti, curried goat, and rice and peas. In 1959 Trinidadian veteran <strong>Frank Crichlow</strong> opened the popular <strong>El Rio</strong> coffee bar at 127 Westbourne Park Road.</p>",
           "level_4": "Because overcrowded HMOs lacked proper kitchens and many white pubs operated colour bars, Caribbean entrepreneurs opened specialist grocers, barbershops, and welcoming cafes and restaurants serving curried goat, rice and peas, roti, and saltfish across Westbourne Park Road and Portobello.",
           "isReversed": false,
           "image": "/images/migrants_britain/l18_b1_westbourne_park_road_w11.jpg",
@@ -25006,11 +24959,11 @@ export default {
           "theme_heading": "The Development of All Saints Road as W11’s Frontline Hub",
           "act_title": "Stage 2: The Development of All Saints Road as W11’s Frontline Hub — How did All Saints Road and the Mangrove anchor community life?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Just north of Westbourne Park, the <strong>development of All Saints Road</strong> turned a drab terrace into ‘the Frontline’. Black-owned barbershops, island travel shops, tailors, and ska record stalls lined the street where Caribbean voices set daily life.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In March 1968 Frank Crichlow opened the <strong>Mangrove Restaurant</strong> at <strong>8 All Saints Road</strong>. Serving spicy Trinidadian food late at night, it doubled as a friendly welfare desk helping tenants find rooms or lawyers. Stars like Nina Simone, Jimi Hendrix, and Vanessa Redgrave dined beside bus drivers.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Just north of Westbourne Park Road, the <strong>development of All Saints Road</strong> turned a run-down street into ‘the Village’ or ‘the Frontline’. Black-owned barbershops, island travel agents, tailors, and ska and calypso record stalls lined its pavements. Newcomers stepped onto a proud street where Caribbean voices and businesses set the daily rhythm.",
+            "<span class=\"para-ref\">[2.2]</span> In March 1968 Frank Crichlow moved round the corner to open the <strong>Mangrove Restaurant</strong> at <strong>8 All Saints Road</strong>. Serving spicy Trinidadian meals late at night, the Mangrove doubled as an informal welfare desk helping tenants find rooms or lawyers. Celebrities including Nina Simone, Diana Ross, Jimi Hendrix, and C.L.R. James dined beside bus conductors and nurses."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Just north of Westbourne Park, the <strong>development of All Saints Road</strong> turned a drab terrace into ‘the Frontline’. Black-owned barbershops, island travel shops, tailors, and ska record stalls lined the street where Caribbean voices set daily life.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In March 1968 Frank Crichlow opened the <strong>Mangrove Restaurant</strong> at <strong>8 All Saints Road</strong>. Serving spicy Trinidadian food late at night, it doubled as a friendly welfare desk helping tenants find rooms or lawyers. Stars like Nina Simone, Jimi Hendrix, and Vanessa Redgrave dined beside bus drivers.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Just north of Westbourne Park, the <strong>development of All Saints Road</strong> turned a drab terrace into ‘the Frontline’. Black-owned barbershops, island travel shops, tailors, and ska record stalls lined the street where Caribbean voices set daily life.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In March 1968 Frank Crichlow opened the <strong>Mangrove Restaurant</strong> at <strong>8 All Saints Road</strong>. Serving spicy Trinidadian food late at night, it doubled as a friendly welfare desk helping tenants find rooms or lawyers. Stars like Nina Simone, Jimi Hendrix, and Vanessa Redgrave dined beside bus drivers.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Just north of Westbourne Park Road, the <strong>development of All Saints Road</strong> turned a run-down street into ‘the Village’ or ‘the Frontline’. Black-owned barbershops, island travel agents, tailors, and ska and calypso record stalls lined its pavements. Newcomers stepped onto a proud street where Caribbean voices and businesses set the daily rhythm.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In March 1968 Frank Crichlow moved round the corner to open the <strong>Mangrove Restaurant</strong> at <strong>8 All Saints Road</strong>. Serving spicy Trinidadian meals late at night, the Mangrove doubled as an informal welfare desk helping tenants find rooms or lawyers. Celebrities including Nina Simone, Diana Ross, Jimi Hendrix, and C.L.R. James dined beside bus conductors and nurses.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Just north of Westbourne Park Road, the <strong>development of All Saints Road</strong> turned a run-down street into ‘the Village’ or ‘the Frontline’. Black-owned barbershops, island travel agents, tailors, and ska and calypso record stalls lined its pavements. Newcomers stepped onto a proud street where Caribbean voices and businesses set the daily rhythm.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In March 1968 Frank Crichlow moved round the corner to open the <strong>Mangrove Restaurant</strong> at <strong>8 All Saints Road</strong>. Serving spicy Trinidadian meals late at night, the Mangrove doubled as an informal welfare desk helping tenants find rooms or lawyers. Celebrities including Nina Simone, Diana Ross, Jimi Hendrix, and C.L.R. James dined beside bus conductors and nurses.</p>",
           "level_4": "Stretching north from Westbourne Park Road, the development of All Saints Road created a self-sustaining Caribbean high street of barbershops, ska record shops, Domino clubs, and Frank Crichlow’s Mangrove Restaurant at No. 8 (opened March 1968), visited by local workers and international stars alike.",
           "isReversed": true,
           "image": "/images/migrants_britain/l18_b2_18_all_saints_road_w11.jpg",
@@ -25025,11 +24978,11 @@ export default {
           "theme_heading": "Basement Shebeens, Blues Parties, Nightclubs & Police Friction",
           "act_title": "Stage 3: Basement Shebeens, Blues Parties, Nightclubs & Police Friction — Why did basement shebeens and clubs emerge, and why did police raid them?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> West End colour bars and 11 p.m. pub closing shut out late-shift hospital and bus staff. W11 built lively <strong>shebeens, nightclubs and entertainment</strong>, which featured Caribbean food and music. Basement ‘blues dances’ sold rum punch, Red Stripe, and hot goat curry all night.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Jamaican selector <strong>Duke Vin</strong> built Britain’s first custom sound system in 1955, while <strong>Count Suckle</strong> ran famous Soho and Paddington clubs drawing Swinging Sixties Mods. Yet police hostility toward mixed crowds triggered frequent Notting Hill raids that smashed speakers.</p>"
+            "<span class=\"para-ref\">[3.1]</span> West End dancehall colour bars and 11 p.m. pub closing hours shut out late-shift hospital and bus staff. W11 residents therefore created their own vibrant world of <strong>shebeens, nightclubs and entertainment</strong> which featured Caribbean food and music. Every weekend hosts cleared basement flats for ‘blues dances’ and unlicensed shebeens selling rum punch, Red Stripe, and curried goat.",
+            "<span class=\"para-ref\">[3.2]</span> Jamaican pioneer <strong>Duke Vin</strong> built Britain’s first custom sound system in 1955, and <strong>Count Suckle</strong> spun imported Kingston 45s. Their clubs magnetised white Mods and musicians during the <strong>Swinging Sixties</strong>. Yet noise complaints and police hostility toward interracial nightlife triggered heavy Notting Hill police raids that smashed speakers and seized records."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> West End colour bars and 11 p.m. pub closing shut out late-shift hospital and bus staff. W11 built lively <strong>shebeens, nightclubs and entertainment</strong>, which featured Caribbean food and music. Basement ‘blues dances’ sold rum punch, Red Stripe, and hot goat curry all night.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Jamaican selector <strong>Duke Vin</strong> built Britain’s first custom sound system in 1955, while <strong>Count Suckle</strong> ran famous Soho and Paddington clubs drawing Swinging Sixties Mods. Yet police hostility toward mixed crowds triggered frequent Notting Hill raids that smashed speakers.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> West End colour bars and 11 p.m. pub closing shut out late-shift hospital and bus staff. W11 built lively <strong>shebeens, nightclubs and entertainment</strong>, which featured Caribbean food and music. Basement ‘blues dances’ sold rum punch, Red Stripe, and hot goat curry all night.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Jamaican selector <strong>Duke Vin</strong> built Britain’s first custom sound system in 1955, while <strong>Count Suckle</strong> ran famous Soho and Paddington clubs drawing Swinging Sixties Mods. Yet police hostility toward mixed crowds triggered frequent Notting Hill raids that smashed speakers.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> West End dancehall colour bars and 11 p.m. pub closing hours shut out late-shift hospital and bus staff. W11 residents therefore created their own vibrant world of <strong>shebeens, nightclubs and entertainment</strong> which featured Caribbean food and music. Every weekend hosts cleared basement flats for ‘blues dances’ and unlicensed shebeens selling rum punch, Red Stripe, and curried goat.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Jamaican pioneer <strong>Duke Vin</strong> built Britain’s first custom sound system in 1955, and <strong>Count Suckle</strong> spun imported Kingston 45s. Their clubs magnetised white Mods and musicians during the <strong>Swinging Sixties</strong>. Yet noise complaints and police hostility toward interracial nightlife triggered heavy Notting Hill police raids that smashed speakers and seized records.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> West End dancehall colour bars and 11 p.m. pub closing hours shut out late-shift hospital and bus staff. W11 residents therefore created their own vibrant world of <strong>shebeens, nightclubs and entertainment</strong> which featured Caribbean food and music. Every weekend hosts cleared basement flats for ‘blues dances’ and unlicensed shebeens selling rum punch, Red Stripe, and curried goat.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Jamaican pioneer <strong>Duke Vin</strong> built Britain’s first custom sound system in 1955, and <strong>Count Suckle</strong> spun imported Kingston 45s. Their clubs magnetised white Mods and musicians during the <strong>Swinging Sixties</strong>. Yet noise complaints and police hostility toward interracial nightlife triggered heavy Notting Hill police raids that smashed speakers and seized records.</p>",
           "level_4": "Excluded by West End nightclub colour bars and strict 11 p.m. pub closing laws, Caribbean hosts ran unlicensed basement ‘shebeens’ and blues parties with custom sound systems alongside clubs like Count Suckle’s Cue Club, drawing ‘Swinging Sixties’ youth but facing hostile police raids.",
           "isReversed": false,
           "concept_widget": {
@@ -25063,7 +25016,7 @@ export default {
             "eyebrow": "Exclusion to Flashpoint",
             "title": "Why W11 Shebeens and Sound Systems Triggered Raids",
             "placement": "stage",
-            "prose_hash": "d680939e6c4b"
+            "prose_hash": "1a570575bb0b"
           }
         },
         {
@@ -25074,11 +25027,11 @@ export default {
           "theme_heading": "Calypso, Steel Pan, Ska & Island Records’ Musical Impact",
           "act_title": "Stage 4: Calypso, Steel Pan, Ska & Island Records’ Musical Impact — How did calypso, steel pan, and ska music reshape Notting Hill’s soundscape?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Alongside island food, <strong>Caribbean food and music</strong> brought Trinidad and Jamaica together on vinyl and street corners. Calypso star <strong>Lord Kitchener</strong> arrived on <em>Windrush</em> in 1948 singing <em>London Is the Place for Me</em>, and his 1950s songs about London landladies spun in every Notting Hill barbershop.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Fellow Trinidadians <strong>Russ Henderson</strong> and Sterling Betancourt played tuned oil-drum steelpans. At Rhaune Laslett’s September 1966 fayre, Henderson’s trio spontaneously led a thousand neighbours dancing down Portobello Road. Meanwhile, <strong>Island Records</strong> launched ska studios on Basing Street off Ladbroke Grove.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Alongside island cooking, <strong>Caribbean food and music</strong> gave Notting Hill a vibrant soundtrack uniting Trinidadian and Jamaican traditions. Trinidadian calypso star <strong>Lord Kitchener</strong> had sung <em>London Is the Place for Me</em> on Windrush’s deck in 1948. Throughout the 1950s he recorded witty calypsos about London landladies and Tube trains that played across every W11 barbershop.",
+            "<span class=\"para-ref\">[4.2]</span> Fellow Trinidadian musicians <strong>Russ Henderson</strong> and Sterling Betancourt played tuned oil-drum steelpans across Kensington pubs. At Rhaune Laslett’s September 1966 street fayre, Henderson’s trio spontaneously led a thousand neighbours dancing down Portobello Road. Meanwhile, Jamaican <strong>bluebeat</strong>, ska, and reggae boomed from Island Records’ Basing Street studios just off Ladbroke Grove."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Alongside island food, <strong>Caribbean food and music</strong> brought Trinidad and Jamaica together on vinyl and street corners. Calypso star <strong>Lord Kitchener</strong> arrived on <em>Windrush</em> in 1948 singing <em>London Is the Place for Me</em>, and his 1950s songs about London landladies spun in every Notting Hill barbershop.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Fellow Trinidadians <strong>Russ Henderson</strong> and Sterling Betancourt played tuned oil-drum steelpans. At Rhaune Laslett’s September 1966 fayre, Henderson’s trio spontaneously led a thousand neighbours dancing down Portobello Road. Meanwhile, <strong>Island Records</strong> launched ska studios on Basing Street off Ladbroke Grove.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Alongside island food, <strong>Caribbean food and music</strong> brought Trinidad and Jamaica together on vinyl and street corners. Calypso star <strong>Lord Kitchener</strong> arrived on <em>Windrush</em> in 1948 singing <em>London Is the Place for Me</em>, and his 1950s songs about London landladies spun in every Notting Hill barbershop.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Fellow Trinidadians <strong>Russ Henderson</strong> and Sterling Betancourt played tuned oil-drum steelpans. At Rhaune Laslett’s September 1966 fayre, Henderson’s trio spontaneously led a thousand neighbours dancing down Portobello Road. Meanwhile, <strong>Island Records</strong> launched ska studios on Basing Street off Ladbroke Grove.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Alongside island cooking, <strong>Caribbean food and music</strong> gave Notting Hill a vibrant soundtrack uniting Trinidadian and Jamaican traditions. Trinidadian calypso star <strong>Lord Kitchener</strong> had sung <em>London Is the Place for Me</em> on Windrush’s deck in 1948. Throughout the 1950s he recorded witty calypsos about London landladies and Tube trains that played across every W11 barbershop.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Fellow Trinidadian musicians <strong>Russ Henderson</strong> and Sterling Betancourt played tuned oil-drum steelpans across Kensington pubs. At Rhaune Laslett’s September 1966 street fayre, Henderson’s trio spontaneously led a thousand neighbours dancing down Portobello Road. Meanwhile, Jamaican <strong>bluebeat</strong>, ska, and reggae boomed from Island Records’ Basing Street studios just off Ladbroke Grove.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Alongside island cooking, <strong>Caribbean food and music</strong> gave Notting Hill a vibrant soundtrack uniting Trinidadian and Jamaican traditions. Trinidadian calypso star <strong>Lord Kitchener</strong> had sung <em>London Is the Place for Me</em> on Windrush’s deck in 1948. Throughout the 1950s he recorded witty calypsos about London landladies and Tube trains that played across every W11 barbershop.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Fellow Trinidadian musicians <strong>Russ Henderson</strong> and Sterling Betancourt played tuned oil-drum steelpans across Kensington pubs. At Rhaune Laslett’s September 1966 street fayre, Henderson’s trio spontaneously led a thousand neighbours dancing down Portobello Road. Meanwhile, Jamaican <strong>bluebeat</strong>, ska, and reggae boomed from Island Records’ Basing Street studios just off Ladbroke Grove.</p>",
           "level_4": "Trinidadian calypsonian Lord Kitchener sang of Notting Hill rooming life, pianist Russ Henderson’s steelband trio led the historic 1966 Portobello street parade, and Jamaican bluebeat, ska, rocksteady, and reggae labels (such as Island Records on Basing Street) transformed British popular music.",
           "isReversed": true,
           "image": "/images/migrants_britain/l18_b4_steel_pan_band_notting_hill.jpg",
@@ -25093,11 +25046,11 @@ export default {
           "theme_heading": "Mutual Self-Help Organisations & ‘Pardner’ Savings Schemes",
           "act_title": "Stage 5: Mutual Self-Help Organisations & ‘Pardner’ Savings Schemes — How did mutual ‘pardner’ schemes help Black workers buy W11 houses?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Buying houses demanded smart mutual aid because high-street banks routinely refused loans to Black workers. Residents built <strong>mutual self-help organisations</strong> and rotating savings clubs called <strong>pardner schemes</strong> in Jamaica or <em>sou-sou</em> in Trinidad, built strictly on community trust.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Each Friday payday, trusted earners paid a weekly ‘hand’ like £5 to a respected community ‘banker’. Weekly one member took the full £100–£150 interest-free lump-sum ‘draw’. Disciplined pardner draws funded W11 freehold house deposits, boat fares, and All Saints Road shops.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Escaping slum landlords required financial ingenuity because high-street banks routinely refused loans to Black workers. Residents formed <strong>mutual self-help organisations</strong>, island leagues, credit unions, and rotating savings pools called <strong>pardner schemes</strong> by Jamaicans and <em>sou-sou</em> by Trinidadians. Rooted in West African community tradition, pardner pools relied on personal honour rather than banks.",
+            "<span class=\"para-ref\">[5.2]</span> Each Friday payday, ten to thirty trusted earners paid a fixed cash ‘hand’, such as £5, to an honest community ‘banker’. Every week one member collected the full £100–£150 lump-sum ‘draw’ completely interest-free until everyone had taken a turn. Disciplined pardner draws funded W11 freehold house deposits, children’s boat fares, and All Saints Road shops."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Buying houses demanded smart mutual aid because high-street banks routinely refused loans to Black workers. Residents built <strong>mutual self-help organisations</strong> and rotating savings clubs called <strong>pardner schemes</strong> in Jamaica or <em>sou-sou</em> in Trinidad, built strictly on community trust.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Each Friday payday, trusted earners paid a weekly ‘hand’ like £5 to a respected community ‘banker’. Weekly one member took the full £100–£150 interest-free lump-sum ‘draw’. Disciplined pardner draws funded W11 freehold house deposits, boat fares, and All Saints Road shops.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Buying houses demanded smart mutual aid because high-street banks routinely refused loans to Black workers. Residents built <strong>mutual self-help organisations</strong> and rotating savings clubs called <strong>pardner schemes</strong> in Jamaica or <em>sou-sou</em> in Trinidad, built strictly on community trust.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Each Friday payday, trusted earners paid a weekly ‘hand’ like £5 to a respected community ‘banker’. Weekly one member took the full £100–£150 interest-free lump-sum ‘draw’. Disciplined pardner draws funded W11 freehold house deposits, boat fares, and All Saints Road shops.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Escaping slum landlords required financial ingenuity because high-street banks routinely refused loans to Black workers. Residents formed <strong>mutual self-help organisations</strong>, island leagues, credit unions, and rotating savings pools called <strong>pardner schemes</strong> by Jamaicans and <em>sou-sou</em> by Trinidadians. Rooted in West African community tradition, pardner pools relied on personal honour rather than banks.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Each Friday payday, ten to thirty trusted earners paid a fixed cash ‘hand’, such as £5, to an honest community ‘banker’. Every week one member collected the full £100–£150 lump-sum ‘draw’ completely interest-free until everyone had taken a turn. Disciplined pardner draws funded W11 freehold house deposits, children’s boat fares, and All Saints Road shops.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Escaping slum landlords required financial ingenuity because high-street banks routinely refused loans to Black workers. Residents formed <strong>mutual self-help organisations</strong>, island leagues, credit unions, and rotating savings pools called <strong>pardner schemes</strong> by Jamaicans and <em>sou-sou</em> by Trinidadians. Rooted in West African community tradition, pardner pools relied on personal honour rather than banks.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Each Friday payday, ten to thirty trusted earners paid a fixed cash ‘hand’, such as £5, to an honest community ‘banker’. Every week one member collected the full £100–£150 lump-sum ‘draw’ completely interest-free until everyone had taken a turn. Disciplined pardner draws funded W11 freehold house deposits, children’s boat fares, and All Saints Road shops.</p>",
           "level_4": "Because British high-street banks and building societies routinely refused loans and mortgages to Black workers, Caribbean residents organised mutual self-help ‘pardner’ (partner/sou-sou) schemes: ten to twenty trusted earners paid fixed weekly ‘hands’ to an honest ‘banker’, taking turns to receive the lump-sum ‘draw’ for house deposits.",
           "isReversed": false,
           "concept_widget": {
@@ -25128,7 +25081,7 @@ export default {
             "eyebrow": "Community Economics",
             "title": "How Caribbean ‘Pardner’ and ‘Sou-Sou’ Savings Schemes Worked",
             "placement": "stage",
-            "prose_hash": "77098a10d070"
+            "prose_hash": "de76fe506538"
           }
         }
       ],
@@ -25147,7 +25100,7 @@ export default {
           "trigger": "Cold HMO Kitchens + Pub Colour Bars, inspiring warm Caribbean cafes and grocers.",
           "desc": "influence of Caribbean cultures • shops, markets, cafes and restaurants • Caribbean food",
           "connective": "Gave W11 workers affordable hot island meals, haircuts, newspapers, and safe social warmth away from damp single rooms.",
-          "prose_hash": "0259d48140"
+          "prose_hash": "552a0e832f"
         },
         {
           "stage": 2,
@@ -25163,7 +25116,7 @@ export default {
           "trigger": "Cluster of Black-Owned Enterprises Along All Saints Road, Anchored by the Mangrove (1968).",
           "desc": "development of All Saints Road • Mangrove Restaurant • Apollo Barber • village hub",
           "connective": "Turned one short North Kensington street into the cultural, commercial, and political beating heart of Black Britain.",
-          "prose_hash": "8ceee15629"
+          "prose_hash": "d81574fcf5"
         },
         {
           "stage": 3,
@@ -25179,7 +25132,7 @@ export default {
           "trigger": "West End Nightclub Colour Bars, sparking vibrant W11 basement blues parties and clubs.",
           "desc": "shebeens, nightclubs and entertainment • blues parties • Count Suckle • raids",
           "connective": "Created legendary underground nightlife for Britain’s ‘Swinging Sixties’—while triggering frequent police licensing raids.",
-          "prose_hash": "d680939e6c"
+          "prose_hash": "1a570575bb"
         },
         {
           "stage": 4,
@@ -25195,7 +25148,7 @@ export default {
           "trigger": "Trinidadian Calypso & Steelband Fusion With Jamaican Ska & Bluebeat in W11.",
           "desc": "Caribbean food and music • Lord Kitchener • Russ Henderson • ska & reggae",
           "connective": "Made Ladbroke Grove and Portobello Road the launchpad for Trinidadian steel-pan street parades and British reggae.",
-          "prose_hash": "65d16339d2"
+          "prose_hash": "f1aba3f19c"
         },
         {
           "stage": 5,
@@ -25210,8 +25163,8 @@ export default {
           "tag": "🤝 MUTUAL SELF-HELP & ‘PARDNER’ SCHEMES",
           "trigger": "High-Street Bank Mortgage Refusals, answered by rotating West African-Caribbean credit pools.",
           "desc": "mutual self-help organisations • pardner schemes • house deposits • community trust",
-          "connective": "Built mutual self-help organisations and rotating pardner savings schemes so excluded Black workers bought W11 homes and shops.",
-          "prose_hash": "77098a10d0"
+          "connective": "Enabled excluded bus conductors and nurses to escape Rachman’s slums and become proud Notting Hill homeowners.",
+          "prose_hash": "de76fe5065"
         }
       ],
       "causal_domino_spine": {
@@ -25229,7 +25182,7 @@ export default {
             "desc": "influence of Caribbean cultures • shops, markets, cafes and restaurants • Caribbean food",
             "connective": "Gave W11 workers affordable hot island meals, haircuts, newspapers, and safe social warmth away from damp single rooms.",
             "question": "Why did Caribbean shops, grocers, and cafes flourish across W11?",
-            "prose_hash": "0259d48140"
+            "prose_hash": "552a0e832f"
           },
           {
             "step": 2,
@@ -25242,7 +25195,7 @@ export default {
             "desc": "development of All Saints Road • Mangrove Restaurant • Apollo Barber • village hub",
             "connective": "Turned one short North Kensington street into the cultural, commercial, and political beating heart of Black Britain.",
             "question": "How did All Saints Road and the Mangrove anchor community life?",
-            "prose_hash": "8ceee15629"
+            "prose_hash": "d81574fcf5"
           },
           {
             "step": 3,
@@ -25255,7 +25208,7 @@ export default {
             "desc": "shebeens, nightclubs and entertainment • blues parties • Count Suckle • raids",
             "connective": "Created legendary underground nightlife for Britain’s ‘Swinging Sixties’—while triggering frequent police licensing raids.",
             "question": "Why did basement shebeens and clubs emerge, and why did police raid them?",
-            "prose_hash": "d680939e6c"
+            "prose_hash": "1a570575bb"
           },
           {
             "step": 4,
@@ -25268,7 +25221,7 @@ export default {
             "desc": "Caribbean food and music • Lord Kitchener • Russ Henderson • ska & reggae",
             "connective": "Made Ladbroke Grove and Portobello Road the launchpad for Trinidadian steel-pan street parades and British reggae.",
             "question": "How did calypso, steel pan, and ska music reshape Notting Hill’s soundscape?",
-            "prose_hash": "65d16339d2"
+            "prose_hash": "f1aba3f19c"
           },
           {
             "step": 5,
@@ -25279,9 +25232,9 @@ export default {
             "tag": "🤝 MUTUAL SELF-HELP & ‘PARDNER’ SCHEMES",
             "trigger": "High-Street Bank Mortgage Refusals, answered by rotating West African-Caribbean credit pools.",
             "desc": "mutual self-help organisations • pardner schemes • house deposits • community trust",
-            "connective": "Built mutual self-help organisations and rotating pardner savings schemes so excluded Black workers bought W11 homes and shops.",
+            "connective": "Enabled excluded bus conductors and nurses to escape Rachman’s slums and become proud Notting Hill homeowners.",
             "question": "How did mutual ‘pardner’ schemes help Black workers buy W11 houses?",
-            "prose_hash": "77098a10d0"
+            "prose_hash": "de76fe5065"
           }
         ]
       },
@@ -25609,13 +25562,13 @@ export default {
           "question": "Alongside local bus conductors, nurses, and activists, which international figures dined at the Mangrove Restaurant?",
           "q": "Alongside local bus conductors, nurses, and activists, which international figures dined at the Mangrove Restaurant?",
           "options": [
-            "Nina Simone, Jimi Hendrix, Vanessa Redgrave, activists, bus drivers, and nurses",
+            "Nina Simone, Diana Ross, Sammy Davis Jr, Jimi Hendrix, Vanessa Redgrave, and C.L.R. James",
             "King Edward III and Flemish master weaver John Kempe in 1337",
             "Conservative politicians Arthur Balfour and Major Evans-Gordon",
             "Manchester Hallé conductor Charles Hallé, chemist Ludwig Mond, and financier Nathan Mayer Rothschild"
           ],
-          "answer": "Nina Simone, Jimi Hendrix, Vanessa Redgrave, activists, bus drivers, and nurses",
-          "a": "Nina Simone, Jimi Hendrix, Vanessa Redgrave, activists, bus drivers, and nurses",
+          "answer": "Nina Simone, Diana Ross, Sammy Davis Jr, Jimi Hendrix, Vanessa Redgrave, and C.L.R. James",
+          "a": "Nina Simone, Diana Ross, Sammy Davis Jr, Jimi Hendrix, Vanessa Redgrave, and C.L.R. James",
           "explanation": "The Mangrove united grassroots W11 working life with global Black music, literature, and bohemian culture."
         },
         {
@@ -26554,8 +26507,7 @@ export default {
           }
         ]
       },
-      "workbook_badge": "Notting Hill Workbook (20p) • Pages 8–11",
-      "narrative_audio_pending": true
+      "workbook_badge": "Notting Hill Workbook (20p) • Pages 8–11"
     },
     {
       "id": "lesson_19",
@@ -26569,9 +26521,9 @@ export default {
       "prefix": "KT 5.1",
       "thematic_strand": "Historic Environment: 1958 Riots, Kelso Cochrane & Mosley 1959",
       "title": "KT 5.1: Racism, Policing, the 1958 Notting Hill Riots, Kelso Cochrane & Mosley’s 1959 Campaign",
-      "enquiry": "Why did racist violence hit Notting Hill in 1958–59, and how did locals respond?",
-      "enquiryQuestion": "Why did racist violence hit Notting Hill in 1958–59, and how did locals respond?",
-      "enquiry_question": "Why did racist violence hit Notting Hill in 1958–59, and how did locals respond?",
+      "enquiry": "Why did racist violence hit Notting Hill in 1958–59, and how did residents answer Kelso Cochrane’s murder and Mosley?",
+      "enquiryQuestion": "Why did racist violence hit Notting Hill in 1958–59, and how did residents answer Kelso Cochrane’s murder and Mosley?",
+      "enquiry_question": "Why did racist violence hit Notting Hill in 1958–59, and how did residents answer Kelso Cochrane’s murder and Mosley?",
       "specification_anchor": "5.1 Notting Hill, c1948–c1970: racism and policing; the Notting Hill Riots (1958); the murder of Kelso Cochrane and the reaction of the local community; the impact of anti-immigrant groups, including Oswald Mosley’s Union Movement and his 1959 election campaign; policing in London.",
       "card_image": "/images/migrants_britain/l19_banner_kensal_green_cemetery_avenue.jpg",
       "card_position": "center center",
@@ -26598,11 +26550,11 @@ export default {
           "theme_heading": "Racism, ‘Sus’ Policing & Far-Right Agitation in W11",
           "act_title": "Stage 1: Racism, ‘Sus’ Policing & Far-Right Agitation in W11 — How did ‘sus’ policing and fascist groups raise tension in W11?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Late-1950s North Kensington simmered with rising <strong>racism and policing</strong> anger. Inside wider habits of <strong>policing in London</strong>, officers from Ladbroke Road targeted Black shift workers. Using the 1824 <strong>‘sus’ law</strong>, police arrested men merely on suspicion while dismissing white assaults as rows.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Fascist <strong>anti-immigrant groups</strong> stoked hatred across W11 streets. Oswald Mosley’s Union Movement held Latimer Road rallies, and Colin Jordan’s <strong>White Defence League</strong> set up offices at 74 Princedale Road. Slogans incited white working-class youths in drape coats, called <strong>Teddy Boys</strong>, to hunt Black residents at night.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Late-1950s North Kensington was shadowed by growing <strong>racism and policing</strong> friction. Shaped by wider habits of <strong>policing in London</strong>, white officers from Ladbroke Road’s Notting Hill Police Station frequently targeted Black shift workers. Patrols used the 1824 <strong>‘sus’ law</strong> to arrest men merely on ‘suspicion’, while dismissing racist street assaults as ‘ordinary rows’.",
+            "<span class=\"para-ref\">[1.2]</span> Simultaneously, fascist <strong>anti-immigrant groups</strong> targeted overcrowded W11 streets. Oswald Mosley’s Union Movement held loud corner rallies at Latimer Road, and Colin Jordan’s <strong>White Defence League</strong> opened headquarters at 74 Princedale Road. Plastering ‘Keep Britain White’ slogans, fascists incited white working-class <strong>Teddy Boys</strong> in drape coats to hunt Black residents after pub closing."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Late-1950s North Kensington simmered with rising <strong>racism and policing</strong> anger. Inside wider habits of <strong>policing in London</strong>, officers from Ladbroke Road targeted Black shift workers. Using the 1824 <strong>‘sus’ law</strong>, police arrested men merely on suspicion while dismissing white assaults as rows.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Fascist <strong>anti-immigrant groups</strong> stoked hatred across W11 streets. Oswald Mosley’s Union Movement held Latimer Road rallies, and Colin Jordan’s <strong>White Defence League</strong> set up offices at 74 Princedale Road. Slogans incited white working-class youths in drape coats, called <strong>Teddy Boys</strong>, to hunt Black residents at night.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Late-1950s North Kensington simmered with rising <strong>racism and policing</strong> anger. Inside wider habits of <strong>policing in London</strong>, officers from Ladbroke Road targeted Black shift workers. Using the 1824 <strong>‘sus’ law</strong>, police arrested men merely on suspicion while dismissing white assaults as rows.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Fascist <strong>anti-immigrant groups</strong> stoked hatred across W11 streets. Oswald Mosley’s Union Movement held Latimer Road rallies, and Colin Jordan’s <strong>White Defence League</strong> set up offices at 74 Princedale Road. Slogans incited white working-class youths in drape coats, called <strong>Teddy Boys</strong>, to hunt Black residents at night.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Late-1950s North Kensington was shadowed by growing <strong>racism and policing</strong> friction. Shaped by wider habits of <strong>policing in London</strong>, white officers from Ladbroke Road’s Notting Hill Police Station frequently targeted Black shift workers. Patrols used the 1824 <strong>‘sus’ law</strong> to arrest men merely on ‘suspicion’, while dismissing racist street assaults as ‘ordinary rows’.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Simultaneously, fascist <strong>anti-immigrant groups</strong> targeted overcrowded W11 streets. Oswald Mosley’s Union Movement held loud corner rallies at Latimer Road, and Colin Jordan’s <strong>White Defence League</strong> opened headquarters at 74 Princedale Road. Plastering ‘Keep Britain White’ slogans, fascists incited white working-class <strong>Teddy Boys</strong> in drape coats to hunt Black residents after pub closing.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Late-1950s North Kensington was shadowed by growing <strong>racism and policing</strong> friction. Shaped by wider habits of <strong>policing in London</strong>, white officers from Ladbroke Road’s Notting Hill Police Station frequently targeted Black shift workers. Patrols used the 1824 <strong>‘sus’ law</strong> to arrest men merely on ‘suspicion’, while dismissing racist street assaults as ‘ordinary rows’.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Simultaneously, fascist <strong>anti-immigrant groups</strong> targeted overcrowded W11 streets. Oswald Mosley’s Union Movement held loud corner rallies at Latimer Road, and Colin Jordan’s <strong>White Defence League</strong> opened headquarters at 74 Princedale Road. Plastering ‘Keep Britain White’ slogans, fascists incited white working-class <strong>Teddy Boys</strong> in drape coats to hunt Black residents after pub closing.</p>",
           "level_4": "Before 1958, policing in London relied heavily on the 1824 Vagrancy Act (‘sus’ law) to stop Black men on suspicion while dismissing racist assaults as ordinary brawls; meanwhile, anti-immigrant groups like Colin Jordan’s White Defence League and Oswald Mosley’s Union Movement egged on ‘Teddy Boy’ gangs.",
           "isReversed": false,
           "image": "/images/migrants_britain/l19_b1_notting_hill_police_station_ladbroke_rd.jpg",
@@ -26617,11 +26569,11 @@ export default {
           "theme_heading": "The Notting Hill Riots (August–September 1958)",
           "act_title": "Stage 2: The Notting Hill Riots (August–September 1958) — What sparked the August 1958 Notting Hill Riots, and how did events unfold?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Days after Nottingham violence, the <strong>Notting Hill Riots (1958)</strong> broke out on 29 August outside Latimer Road Station. White youths harassed Swedish woman <strong>Majbritt Morrison</strong> and her Jamaican husband Raymond. Next night mobs of 300 to 400 white men marched down Bramley Road smashing Black-occupied windows.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Across seven nights to 5 September, gangs hurled bricks and petrol bombs. Police initially denied racial motives and arrested home defenders beside rioters. Gathering inside <strong>Blenheim Crescent</strong> cafés, Caribbean residents drove the mob back until heavy police patrols ended the disorder after 140 arrests.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Days after racist clashes in Nottingham, the <strong>Notting Hill Riots (1958)</strong> began on 29 August outside Latimer Road Station. White youths abused Swedish woman <strong>Majbritt Morrison</strong> and her Jamaican husband Raymond, returning next evening with iron bars and milk bottles. Soon mobs of 300 to 400 white men marched down Bramley Road smashing Black-occupied windows.",
+            "<span class=\"para-ref\">[2.2]</span> Across seven nights until 5 September, gangs threw bricks and homemade petrol bombs, leaving Black commuters afraid to leave Tube stations alone. Police initially denied racial motives and arrested home defenders alongside attackers. Gathering inside <strong>Blenheim Crescent</strong> cafés, Caribbean residents drove the mob back, forcing heavy police reinforcements to restore calm after 140 arrests."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Days after Nottingham violence, the <strong>Notting Hill Riots (1958)</strong> broke out on 29 August outside Latimer Road Station. White youths harassed Swedish woman <strong>Majbritt Morrison</strong> and her Jamaican husband Raymond. Next night mobs of 300 to 400 white men marched down Bramley Road smashing Black-occupied windows.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Across seven nights to 5 September, gangs hurled bricks and petrol bombs. Police initially denied racial motives and arrested home defenders beside rioters. Gathering inside <strong>Blenheim Crescent</strong> cafés, Caribbean residents drove the mob back until heavy police patrols ended the disorder after 140 arrests.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Days after Nottingham violence, the <strong>Notting Hill Riots (1958)</strong> broke out on 29 August outside Latimer Road Station. White youths harassed Swedish woman <strong>Majbritt Morrison</strong> and her Jamaican husband Raymond. Next night mobs of 300 to 400 white men marched down Bramley Road smashing Black-occupied windows.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Across seven nights to 5 September, gangs hurled bricks and petrol bombs. Police initially denied racial motives and arrested home defenders beside rioters. Gathering inside <strong>Blenheim Crescent</strong> cafés, Caribbean residents drove the mob back until heavy police patrols ended the disorder after 140 arrests.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Days after racist clashes in Nottingham, the <strong>Notting Hill Riots (1958)</strong> began on 29 August outside Latimer Road Station. White youths abused Swedish woman <strong>Majbritt Morrison</strong> and her Jamaican husband Raymond, returning next evening with iron bars and milk bottles. Soon mobs of 300 to 400 white men marched down Bramley Road smashing Black-occupied windows.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Across seven nights until 5 September, gangs threw bricks and homemade petrol bombs, leaving Black commuters afraid to leave Tube stations alone. Police initially denied racial motives and arrested home defenders alongside attackers. Gathering inside <strong>Blenheim Crescent</strong> cafés, Caribbean residents drove the mob back, forcing heavy police reinforcements to restore calm after 140 arrests.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Days after racist clashes in Nottingham, the <strong>Notting Hill Riots (1958)</strong> began on 29 August outside Latimer Road Station. White youths abused Swedish woman <strong>Majbritt Morrison</strong> and her Jamaican husband Raymond, returning next evening with iron bars and milk bottles. Soon mobs of 300 to 400 white men marched down Bramley Road smashing Black-occupied windows.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Across seven nights until 5 September, gangs threw bricks and homemade petrol bombs, leaving Black commuters afraid to leave Tube stations alone. Police initially denied racial motives and arrested home defenders alongside attackers. Gathering inside <strong>Blenheim Crescent</strong> cafés, Caribbean residents drove the mob back, forcing heavy police reinforcements to restore calm after 140 arrests.</p>",
           "level_4": "Following racist attacks on Nottingham earlier in August, the Notting Hill Riots (29 August–5 September 1958) began after white youths abused Swedish wife Majbritt Morrison and Jamaican husband Raymond at Latimer Road; mobs of 300–400 armed with iron bars and petrol bombs attacked Black homes until Caribbean residents defended Blenheim Crescent.",
           "isReversed": true,
           "image": "/images/migrants_britain/l19_b2_elgin_crescent_notting_hill_w11.jpg",
@@ -26636,11 +26588,11 @@ export default {
           "theme_heading": "Justice Salmon’s Sentences & Official Denial vs Reality",
           "act_title": "Stage 3: Justice Salmon’s Sentences & Official Denial vs Reality — How did the courts and politicians react to the 1958 Notting Hill Riots?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Shockwaves from the <strong>Notting Hill</strong> riots brought Caribbean leaders straight to London. Jamaican Chief Minister <strong>Norman Manley</strong> flew in to demand protection for British citizens. On 15 September 1958 at the Old Bailey, <strong>Mr Justice Cyril Salmon</strong> jailed nine white teenage rioters for four years’ imprisonment each, defending peaceful streets for all.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Still, official blind spots stayed wide. Internal Scotland Yard reports dismissed the riots as mere ‘hooliganism’ by ‘ruffians of both colours’. Worse, anti-immigration MPs and tabloids blamed Black migration numbers rather than racism, building pressure for the 1962 Immigrants Act.</p>"
+            "<span class=\"para-ref\">[3.1]</span> Shockwaves from W11 reached courtrooms and Caribbean capitals alike. Jamaican Chief Minister <strong>Norman Manley</strong> flew straight to Notting Hill to demand protection for British citizens. On 15 September 1958 at the Old Bailey, <strong>Mr Justice Cyril Salmon</strong> jailed nine white teenage attackers for four years each. Everyone, whatever their skin colour, he declared, had the right to walk in peace.",
+            "<span class=\"para-ref\">[3.2]</span> Yet official blind spots endured at Scotland Yard and Westminster. Internal police reports dismissed the riots as mere ‘hooliganism’ by ‘ruffians of both colours’, noting forty Black men were arrested carrying defensive weapons. Worse still, tabloids and MPs blamed Black migration numbers rather than racism, building pressure for the restrictive 1962 Commonwealth Immigrants Act."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Shockwaves from the <strong>Notting Hill</strong> riots brought Caribbean leaders straight to London. Jamaican Chief Minister <strong>Norman Manley</strong> flew in to demand protection for British citizens. On 15 September 1958 at the Old Bailey, <strong>Mr Justice Cyril Salmon</strong> jailed nine white teenage rioters for four years’ imprisonment each, defending peaceful streets for all.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Still, official blind spots stayed wide. Internal Scotland Yard reports dismissed the riots as mere ‘hooliganism’ by ‘ruffians of both colours’. Worse, anti-immigration MPs and tabloids blamed Black migration numbers rather than racism, building pressure for the 1962 Immigrants Act.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Shockwaves from the <strong>Notting Hill</strong> riots brought Caribbean leaders straight to London. Jamaican Chief Minister <strong>Norman Manley</strong> flew in to demand protection for British citizens. On 15 September 1958 at the Old Bailey, <strong>Mr Justice Cyril Salmon</strong> jailed nine white teenage rioters for four years’ imprisonment each, defending peaceful streets for all.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Still, official blind spots stayed wide. Internal Scotland Yard reports dismissed the riots as mere ‘hooliganism’ by ‘ruffians of both colours’. Worse, anti-immigration MPs and tabloids blamed Black migration numbers rather than racism, building pressure for the 1962 Immigrants Act.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Shockwaves from W11 reached courtrooms and Caribbean capitals alike. Jamaican Chief Minister <strong>Norman Manley</strong> flew straight to Notting Hill to demand protection for British citizens. On 15 September 1958 at the Old Bailey, <strong>Mr Justice Cyril Salmon</strong> jailed nine white teenage attackers for four years each. Everyone, whatever their skin colour, he declared, had the right to walk in peace.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Yet official blind spots endured at Scotland Yard and Westminster. Internal police reports dismissed the riots as mere ‘hooliganism’ by ‘ruffians of both colours’, noting forty Black men were arrested carrying defensive weapons. Worse still, tabloids and MPs blamed Black migration numbers rather than racism, building pressure for the restrictive 1962 Commonwealth Immigrants Act.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Shockwaves from W11 reached courtrooms and Caribbean capitals alike. Jamaican Chief Minister <strong>Norman Manley</strong> flew straight to Notting Hill to demand protection for British citizens. On 15 September 1958 at the Old Bailey, <strong>Mr Justice Cyril Salmon</strong> jailed nine white teenage attackers for four years each. Everyone, whatever their skin colour, he declared, had the right to walk in peace.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Yet official blind spots endured at Scotland Yard and Westminster. Internal police reports dismissed the riots as mere ‘hooliganism’ by ‘ruffians of both colours’, noting forty Black men were arrested carrying defensive weapons. Worse still, tabloids and MPs blamed Black migration numbers rather than racism, building pressure for the restrictive 1962 Commonwealth Immigrants Act.</p>",
           "level_4": "At the Old Bailey on 15 September 1958, Judge Cyril Salmon handed exemplary four-year prison sentences to nine white youths who had gone ‘hunting’ with iron bars—deterring further riots—yet London police reports still downplayed racism and MPs began arguing for immigration controls.",
           "isReversed": false,
           "concept_widget": {
@@ -26671,7 +26623,7 @@ export default {
             "eyebrow": "Four Reactions to 1958",
             "title": "How Courts, Police, Politicians and Caribbean Leaders Responded",
             "placement": "stage",
-            "prose_hash": "8e02bdc7165f"
+            "prose_hash": "3ad52506360f"
           }
         },
         {
@@ -26682,11 +26634,11 @@ export default {
           "theme_heading": "The Murder of Kelso Cochrane & Reaction of the Local Community",
           "act_title": "Stage 4: The Murder of Kelso Cochrane & Reaction of the Local Community — How did the local community react to the murder of Kelso Cochrane in May 1959?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Nine months on, past midnight on 17 May 1959, thirty-two-year-old Antiguan carpenter <strong>Kelso Cochrane</strong> walked home from hospital with a bandaged thumb. At Southam Street, six white youths cornered and fatally stabbed him. Though he carried no cash and fascist slogans lined nearby walls, detectives claimed ‘robbery’ and convicted nobody.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Outraged at the <strong>murder of Kelso Cochrane</strong>, the <strong>reaction of the local community</strong> chose unity over revenge. Activists formed the Interracial Committee, and on 6 June 1,200 Black and white mourners marched silently to Kensal Green Cemetery.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Nine months later, shortly after midnight on 17 May 1959, thirty-two-year-old Antiguan carpenter <strong>Kelso Cochrane</strong> walked home from hospital with a bandaged thumb. At Southam Street and Golborne Road, six white youths surrounded him and stabbed him fatally. Although Cochrane carried no cash and fascist slogans covered nearby walls, detectives claimed ‘attempted robbery’ and convicted nobody.",
+            "<span class=\"para-ref\">[4.2]</span> Despite anger at the <strong>murder of Kelso Cochrane</strong>, the <strong>reaction of the local community</strong> chose dignified unity over revenge. Claudia Jones, Amy Ashwood Garvey, and Dr David Pitt formed the Interracial Committee to press the Home Office. On 6 June 1959 over 1,200 Black and white mourners marched silently up Ladbroke Grove to <strong>Kensal Green Cemetery</strong>."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Nine months on, past midnight on 17 May 1959, thirty-two-year-old Antiguan carpenter <strong>Kelso Cochrane</strong> walked home from hospital with a bandaged thumb. At Southam Street, six white youths cornered and fatally stabbed him. Though he carried no cash and fascist slogans lined nearby walls, detectives claimed ‘robbery’ and convicted nobody.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Outraged at the <strong>murder of Kelso Cochrane</strong>, the <strong>reaction of the local community</strong> chose unity over revenge. Activists formed the Interracial Committee, and on 6 June 1,200 Black and white mourners marched silently to Kensal Green Cemetery.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Nine months on, past midnight on 17 May 1959, thirty-two-year-old Antiguan carpenter <strong>Kelso Cochrane</strong> walked home from hospital with a bandaged thumb. At Southam Street, six white youths cornered and fatally stabbed him. Though he carried no cash and fascist slogans lined nearby walls, detectives claimed ‘robbery’ and convicted nobody.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Outraged at the <strong>murder of Kelso Cochrane</strong>, the <strong>reaction of the local community</strong> chose unity over revenge. Activists formed the Interracial Committee, and on 6 June 1,200 Black and white mourners marched silently to Kensal Green Cemetery.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Nine months later, shortly after midnight on 17 May 1959, thirty-two-year-old Antiguan carpenter <strong>Kelso Cochrane</strong> walked home from hospital with a bandaged thumb. At Southam Street and Golborne Road, six white youths surrounded him and stabbed him fatally. Although Cochrane carried no cash and fascist slogans covered nearby walls, detectives claimed ‘attempted robbery’ and convicted nobody.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Despite anger at the <strong>murder of Kelso Cochrane</strong>, the <strong>reaction of the local community</strong> chose dignified unity over revenge. Claudia Jones, Amy Ashwood Garvey, and Dr David Pitt formed the Interracial Committee to press the Home Office. On 6 June 1959 over 1,200 Black and white mourners marched silently up Ladbroke Grove to <strong>Kensal Green Cemetery</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Nine months later, shortly after midnight on 17 May 1959, thirty-two-year-old Antiguan carpenter <strong>Kelso Cochrane</strong> walked home from hospital with a bandaged thumb. At Southam Street and Golborne Road, six white youths surrounded him and stabbed him fatally. Although Cochrane carried no cash and fascist slogans covered nearby walls, detectives claimed ‘attempted robbery’ and convicted nobody.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Despite anger at the <strong>murder of Kelso Cochrane</strong>, the <strong>reaction of the local community</strong> chose dignified unity over revenge. Claudia Jones, Amy Ashwood Garvey, and Dr David Pitt formed the Interracial Committee to press the Home Office. On 6 June 1959 over 1,200 Black and white mourners marched silently up Ladbroke Grove to <strong>Kensal Green Cemetery</strong>.</p>",
           "level_4": "Shortly after midnight on 17 May 1959, thirty-two-year-old Antiguan carpenter Kelso Cochrane was stabbed to death by a gang of white youths at Southam Street and Golborne Road; when police claimed ‘robbery’ and made zero convictions, activists formed the Interracial Friendship Co-ordinating Council and 1,200 Black and white mourners marched to Kensal Green Cemetery.",
           "isReversed": true,
           "image": "/images/migrants_britain/l19_b4_kensal_green_memorials.jpg",
@@ -26701,11 +26653,11 @@ export default {
           "theme_heading": "Oswald Mosley’s Union Movement & the 1959 Election Defeat",
           "act_title": "Stage 5: Oswald Mosley’s Union Movement & the 1959 Election Defeat — Why did North Kensington voters reject Oswald Mosley in October 1959?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Hoping fear would rescue his political career, 1930s fascist Sir Oswald Mosley stood in North Kensington in autumn 1959. Leading <strong>Oswald Mosley’s Union Movement</strong> in the October <strong>1959 election campaign</strong>, he called for an end to Black migration and compulsory repatriation across loudspeaker vans.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Voters crushed him at the polls. Caribbean citizens held voting rights under the 1948 Act and united with anti-fascist Irish and English neighbours who remembered Hitler’s Blitz. On 8 October 1959 Mosley finished dead last with <strong>8.1 per cent</strong> (2,821 votes) and lost his deposit.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Hoping racial tension would revive his political career, former 1930s fascist leader Sir Oswald Mosley targeted North Kensington in autumn 1959. Leading <strong>Oswald Mosley’s Union Movement</strong> into the October <strong>1959 election campaign</strong>, he demanded an end to Black migration and compulsory repatriation. Mosley toured Golborne and Latimer Road with loudspeaker vans and smear leaflets.",
+            "<span class=\"para-ref\">[5.2]</span> Local voters delivered a crushing humiliation at the ballot box. Because Caribbean migrants held full British citizenship under the 1948 Act, activists registered Black voters alongside anti-fascist Irish and English neighbours who remembered Hitler’s Blitz. On 8 October 1959 Labour’s George Rogers won easily while Mosley finished dead last with <strong>8.1 per cent</strong> (2,821 votes), losing his deposit."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Hoping fear would rescue his political career, 1930s fascist Sir Oswald Mosley stood in North Kensington in autumn 1959. Leading <strong>Oswald Mosley’s Union Movement</strong> in the October <strong>1959 election campaign</strong>, he called for an end to Black migration and compulsory repatriation across loudspeaker vans.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Voters crushed him at the polls. Caribbean citizens held voting rights under the 1948 Act and united with anti-fascist Irish and English neighbours who remembered Hitler’s Blitz. On 8 October 1959 Mosley finished dead last with <strong>8.1 per cent</strong> (2,821 votes) and lost his deposit.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Hoping fear would rescue his political career, 1930s fascist Sir Oswald Mosley stood in North Kensington in autumn 1959. Leading <strong>Oswald Mosley’s Union Movement</strong> in the October <strong>1959 election campaign</strong>, he called for an end to Black migration and compulsory repatriation across loudspeaker vans.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Voters crushed him at the polls. Caribbean citizens held voting rights under the 1948 Act and united with anti-fascist Irish and English neighbours who remembered Hitler’s Blitz. On 8 October 1959 Mosley finished dead last with <strong>8.1 per cent</strong> (2,821 votes) and lost his deposit.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Hoping racial tension would revive his political career, former 1930s fascist leader Sir Oswald Mosley targeted North Kensington in autumn 1959. Leading <strong>Oswald Mosley’s Union Movement</strong> into the October <strong>1959 election campaign</strong>, he demanded an end to Black migration and compulsory repatriation. Mosley toured Golborne and Latimer Road with loudspeaker vans and smear leaflets.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Local voters delivered a crushing humiliation at the ballot box. Because Caribbean migrants held full British citizenship under the 1948 Act, activists registered Black voters alongside anti-fascist Irish and English neighbours who remembered Hitler’s Blitz. On 8 October 1959 Labour’s George Rogers won easily while Mosley finished dead last with <strong>8.1 per cent</strong> (2,821 votes), losing his deposit.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Hoping racial tension would revive his political career, former 1930s fascist leader Sir Oswald Mosley targeted North Kensington in autumn 1959. Leading <strong>Oswald Mosley’s Union Movement</strong> into the October <strong>1959 election campaign</strong>, he demanded an end to Black migration and compulsory repatriation. Mosley toured Golborne and Latimer Road with loudspeaker vans and smear leaflets.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Local voters delivered a crushing humiliation at the ballot box. Because Caribbean migrants held full British citizenship under the 1948 Act, activists registered Black voters alongside anti-fascist Irish and English neighbours who remembered Hitler’s Blitz. On 8 October 1959 Labour’s George Rogers won easily while Mosley finished dead last with <strong>8.1 per cent</strong> (2,821 votes), losing his deposit.</p>",
           "level_4": "Convinced the 1958 riots and Kelso Cochrane’s murder would let him ride anti-immigrant anger back into Parliament, fascist leader Sir Oswald Mosley stood for his Union Movement in North Kensington in the October 1959 General Election on compulsory repatriation—finishing bottom with just 2,821 votes (8.1%) and losing his election deposit.",
           "isReversed": false,
           "concept_widget": {
@@ -26736,7 +26688,7 @@ export default {
             "outcome": "On 8 October 1959 Labour’s George Rogers won easily; Mosley finished last (8.1%, 2,821 votes) and lost his deposit.",
             "title": "Oswald Mosley’s Union Movement vs North Kensington Voters",
             "placement": "stage",
-            "prose_hash": "6e15e9367eae"
+            "prose_hash": "72f741ee263d"
           }
         }
       ],
@@ -26755,7 +26707,7 @@ export default {
           "trigger": "1824 ‘Sus’ Stops + Fascist Street Meetings Stirring ‘Keep Britain White’ Attacks.",
           "desc": "racism and policing • policing in London • anti-immigrant groups • Teddy Boys",
           "connective": "Left Black residents feeling doubly targeted—harassed on the streets by Teddy Boys and doubted at Notting Hill Police Station.",
-          "prose_hash": "7c9045cdf2"
+          "prose_hash": "82e031cb7f"
         },
         {
           "stage": 2,
@@ -26771,7 +26723,7 @@ export default {
           "trigger": "29–30 August Attacks on Majbritt Morrison at Latimer Road, igniting a week of street violence.",
           "desc": "Notting Hill Riots (1958) • Majbritt Morrison • Bramley Rd & Blenheim Crescent",
           "connective": "Shattered British complacency with seven nights of racist mob attacks and determined Caribbean self-defence.",
-          "prose_hash": "bd74874af1"
+          "prose_hash": "4d370feecb"
         },
         {
           "stage": 3,
@@ -26787,7 +26739,7 @@ export default {
           "trigger": "15 September 1958 Old Bailey Trial of Nine White Teenagers for ‘N*****-Hunting’.",
           "desc": "Justice Salmon • 4-year sentences • Jamaican leaders • 1962 Act debate",
           "connective": "Deterred mass Teddy Boy rampages through four-year sentences, yet perversely fuelled Whitehall talk of curbing Black immigration.",
-          "prose_hash": "8e02bdc716"
+          "prose_hash": "3ad5250636"
         },
         {
           "stage": 4,
@@ -26803,7 +26755,7 @@ export default {
           "trigger": "17 May 1959 Unsolved Stabbing on Southam Street & Golborne Road.",
           "desc": "murder of Kelso Cochrane • reaction of the local community • Kensal Green",
           "connective": "United Black and white neighbours in a 1,200-strong funeral procession rather than the race war fascists hoped for.",
-          "prose_hash": "361bc3c118"
+          "prose_hash": "9425b29c63"
         },
         {
           "stage": 5,
@@ -26819,7 +26771,7 @@ export default {
           "trigger": "8 October 1959 General Election in North Kensington, testing fascist support at the ballot box.",
           "desc": "Oswald Mosley’s Union Movement • 1959 election campaign • 8.1% lost deposit",
           "connective": "Humiliated Britain’s pre-war fascist leader with bottom place and a lost deposit, driving him into permanent exile.",
-          "prose_hash": "6e15e9367e"
+          "prose_hash": "72f741ee26"
         }
       ],
       "causal_domino_spine": {
@@ -26837,7 +26789,7 @@ export default {
             "desc": "racism and policing • policing in London • anti-immigrant groups • Teddy Boys",
             "connective": "Left Black residents feeling doubly targeted—harassed on the streets by Teddy Boys and doubted at Notting Hill Police Station.",
             "question": "How did ‘sus’ policing and fascist groups raise tension in W11?",
-            "prose_hash": "7c9045cdf2"
+            "prose_hash": "82e031cb7f"
           },
           {
             "step": 2,
@@ -26850,7 +26802,7 @@ export default {
             "desc": "Notting Hill Riots (1958) • Majbritt Morrison • Bramley Rd & Blenheim Crescent",
             "connective": "Shattered British complacency with seven nights of racist mob attacks and determined Caribbean self-defence.",
             "question": "What sparked the August 1958 Notting Hill Riots, and how did events unfold?",
-            "prose_hash": "bd74874af1"
+            "prose_hash": "4d370feecb"
           },
           {
             "step": 3,
@@ -26863,7 +26815,7 @@ export default {
             "desc": "Justice Salmon • 4-year sentences • Jamaican leaders • 1962 Act debate",
             "connective": "Deterred mass Teddy Boy rampages through four-year sentences, yet perversely fuelled Whitehall talk of curbing Black immigration.",
             "question": "How did the courts and politicians react to the 1958 Notting Hill Riots?",
-            "prose_hash": "8e02bdc716"
+            "prose_hash": "3ad5250636"
           },
           {
             "step": 4,
@@ -26876,7 +26828,7 @@ export default {
             "desc": "murder of Kelso Cochrane • reaction of the local community • Kensal Green",
             "connective": "United Black and white neighbours in a 1,200-strong funeral procession rather than the race war fascists hoped for.",
             "question": "How did the local community react to the murder of Kelso Cochrane in May 1959?",
-            "prose_hash": "361bc3c118"
+            "prose_hash": "9425b29c63"
           },
           {
             "step": 5,
@@ -26889,7 +26841,7 @@ export default {
             "desc": "Oswald Mosley’s Union Movement • 1959 election campaign • 8.1% lost deposit",
             "connective": "Humiliated Britain’s pre-war fascist leader with bottom place and a lost deposit, driving him into permanent exile.",
             "question": "Why did North Kensington voters reject Oswald Mosley in October 1959?",
-            "prose_hash": "6e15e9367e"
+            "prose_hash": "72f741ee26"
           }
         ]
       },
@@ -27091,7 +27043,7 @@ export default {
           {
             "stage": 2,
             "question": "Alongside local bus conductors, nurses, and activists, which international figures dined at the Mangrove Restaurant?",
-            "answer": "Nina Simone, Jimi Hendrix, Vanessa Redgrave, activists, bus drivers, and nurses",
+            "answer": "Nina Simone, Diana Ross, Sammy Davis Jr, Jimi Hendrix, Vanessa Redgrave, and C.L.R. James",
             "explanation": "The Mangrove united grassroots W11 working life with global Black music, literature, and bohemian culture."
           },
           {
@@ -28162,8 +28114,7 @@ export default {
           }
         ]
       },
-      "workbook_badge": "Notting Hill Workbook (20p) • Pages 12–15",
-      "narrative_audio_pending": true
+      "workbook_badge": "Notting Hill Workbook (20p) • Pages 12–15"
     },
     {
       "id": "lesson_20",
@@ -28177,9 +28128,9 @@ export default {
       "prefix": "KT 5.1 & 5.2",
       "thematic_strand": "Historic Environment: Activism, Carnival, Mangrove Nine & Source Enquiries",
       "title": "KT 5.1–5.2: Black Activism & Enquiries — Claudia Jones, Carnival, Panthers, Mangrove Nine & Sources",
-      "enquiry": "How did Black activism and Carnival transform Britain, and which archives show Notting Hill?",
-      "enquiryQuestion": "How did Black activism and Carnival transform Britain, and which archives show Notting Hill?",
-      "enquiry_question": "How did Black activism and Carnival transform Britain, and which archives show Notting Hill?",
+      "enquiry": "How did Claudia Jones, Carnival, the British Black Panthers, and the Mangrove Nine transform Britain—and how do historians investigate Notting Hill using archival sources?",
+      "enquiryQuestion": "How did Claudia Jones, Carnival, the British Black Panthers, and the Mangrove Nine transform Britain—and how do historians investigate Notting Hill using archival sources?",
+      "enquiry_question": "How did Claudia Jones, Carnival, the British Black Panthers, and the Mangrove Nine transform Britain—and how do historians investigate Notting Hill using archival sources?",
       "specification_anchor": "5.1 & 5.2 Black activism in the Notting Hill area: Claudia Jones and the West Indian Gazette; the 1959 Caribbean Carnival and the later development of the Notting Hill Carnival; Frank Crichlow and the Mangrove Restaurant; the British Black Panthers; the ‘Mangrove Nine’. Knowledge, selection and use of sources for historical enquiries: local and national source types, evaluating strengths and limitations, and formulating follow-up investigations.",
       "card_image": "/images/migrants_britain/l20_banner_notting_hill_carnival_1989.jpg",
       "card_position": "center center",
@@ -28206,11 +28157,11 @@ export default {
           "theme_heading": "Claudia Jones, the West Indian Gazette & ‘A People’s Art’",
           "act_title": "Stage 1: Claudia Jones, the West Indian Gazette & ‘A People’s Art’ — How did Claudia Jones and the West Indian Gazette lead Black activism after 1958?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Out of the scars of 1958–59 rose bold <strong>Black activism in the Notting Hill area</strong>. Its tireless founder was Trinidadian journalist <strong>Claudia Jones</strong>, deported to London from McCarthy-era America in 1955. In March 1958 Jones and veteran Pan-Africanist <strong>Amy Ashwood Garvey</strong> launched Britain’s monthly <strong>West Indian Gazette</strong>.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Reaching 15,000 readers, the Gazette united Caribbean islands as one British voice. Across 1958–62 Jones’s office led community defence after riots and Kelso Cochrane’s murder while opposing the 1962 Immigration Bill before her early death in December 1964.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Out of the trauma of 1958–59 surged organised Black activism in the Notting Hill area. Its tireless pioneer was Trinidad-born feminist journalist <strong>Claudia Jones</strong>, deported to London from McCarthy-era America in 1955. In March 1958 Jones and Pan-Africanist Amy Ashwood Garvey launched Britain’s first major monthly Black newspaper, the <strong>West Indian Gazette</strong>.",
+            "<span class=\"para-ref\">[1.2]</span> Reaching 15,000 readers nationwide, the Gazette united Jamaicans, Trinidadians, Barbadians, and Antiguans as one British community. During the 1958 riots and after Kelso Cochrane’s murder, Jones’s office coordinated community defence and Home Office deputations. She also led campaigns against the 1962 Immigration Bill before dying aged forty-nine in December 1964."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Out of the scars of 1958–59 rose bold <strong>Black activism in the Notting Hill area</strong>. Its tireless founder was Trinidadian journalist <strong>Claudia Jones</strong>, deported to London from McCarthy-era America in 1955. In March 1958 Jones and veteran Pan-Africanist <strong>Amy Ashwood Garvey</strong> launched Britain’s monthly <strong>West Indian Gazette</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Reaching 15,000 readers, the Gazette united Caribbean islands as one British voice. Across 1958–62 Jones’s office led community defence after riots and Kelso Cochrane’s murder while opposing the 1962 Immigration Bill before her early death in December 1964.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Out of the scars of 1958–59 rose bold <strong>Black activism in the Notting Hill area</strong>. Its tireless founder was Trinidadian journalist <strong>Claudia Jones</strong>, deported to London from McCarthy-era America in 1955. In March 1958 Jones and veteran Pan-Africanist <strong>Amy Ashwood Garvey</strong> launched Britain’s monthly <strong>West Indian Gazette</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Reaching 15,000 readers, the Gazette united Caribbean islands as one British voice. Across 1958–62 Jones’s office led community defence after riots and Kelso Cochrane’s murder while opposing the 1962 Immigration Bill before her early death in December 1964.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Out of the trauma of 1958–59 surged organised Black activism in the Notting Hill area. Its tireless pioneer was Trinidad-born feminist journalist <strong>Claudia Jones</strong>, deported to London from McCarthy-era America in 1955. In March 1958 Jones and Pan-Africanist Amy Ashwood Garvey launched Britain’s first major monthly Black newspaper, the <strong>West Indian Gazette</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Reaching 15,000 readers nationwide, the Gazette united Jamaicans, Trinidadians, Barbadians, and Antiguans as one British community. During the 1958 riots and after Kelso Cochrane’s murder, Jones’s office coordinated community defence and Home Office deputations. She also led campaigns against the 1962 Immigration Bill before dying aged forty-nine in December 1964.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Out of the trauma of 1958–59 surged organised Black activism in the Notting Hill area. Its tireless pioneer was Trinidad-born feminist journalist <strong>Claudia Jones</strong>, deported to London from McCarthy-era America in 1955. In March 1958 Jones and Pan-Africanist Amy Ashwood Garvey launched Britain’s first major monthly Black newspaper, the <strong>West Indian Gazette</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Reaching 15,000 readers nationwide, the Gazette united Jamaicans, Trinidadians, Barbadians, and Antiguans as one British community. During the 1958 riots and after Kelso Cochrane’s murder, Jones’s office coordinated community defence and Home Office deputations. She also led campaigns against the 1962 Immigration Bill before dying aged forty-nine in December 1964.</p>",
           "level_4": "Trinidad-born journalist Claudia Jones (deported from McCarthy-era America in 1955) founded Britain’s first major commercial Black newspaper, the West Indian Gazette, in March 1958—driving Black activism in the Notting Hill area after the 1958 riots, exposing police bias over Kelso Cochrane, and lobbying against the 1962 Immigration Act.",
           "isReversed": false,
           "image": "/images/migrants_britain/l20_b1_claudia_jones_plaque_w11.jpg",
@@ -28225,11 +28176,11 @@ export default {
           "theme_heading": "From the 1959 Caribbean Carnival to the Notting Hill Carnival",
           "act_title": "Stage 2: From the 1959 Caribbean Carnival to the Notting Hill Carnival — How did the 1959 Carnival and 1966 street fayre create Notting Hill Carnival?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Claudia Jones wrote that ‘a people’s art is the genesis of their freedom’. On 30 January 1959 she staged the indoor <strong>1959 Caribbean Carnival</strong> at St Pancras Town Hall. Partly aired on BBC TV, steelbands and Mighty Sparrow lifted pride and paid youth fines.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In September 1966 community worker <strong>Rhaune Laslett</strong> held an outdoor Notting Hill Fayre where <strong>Russ Henderson</strong>’s steelband led crowds dancing down Portobello Road. Expanded with Jamaican sound systems in the 1970s by Leslie Palmer, it became Europe’s iconic <strong>Notting Hill Carnival</strong>.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Claudia Jones famously wrote that ‘a people’s art is the genesis of their freedom’. On 30 January 1959 she staged the indoor <strong>1959 Caribbean Carnival</strong> at St Pancras Town Hall to heal community morale. Broadcast partly on BBC Television, it featured steelbands, calypso star Mighty Sparrow, and a Carnival Queen contest while paying arrested youths’ fines.",
+            "<span class=\"para-ref\">[2.2]</span> In September 1966 community worker <strong>Rhaune Laslett</strong> organised an outdoor multi-ethnic Notting Hill Fayre and invited <strong>Russ Henderson</strong>’s Trinidadian steelband trio. Their spontaneous road-march down Portobello Road drew a thousand dancing neighbours onto the streets. Expanded with Jamaican sound systems in the 1970s by Leslie Palmer, it became Europe’s iconic <strong>Notting Hill Carnival</strong>."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Claudia Jones wrote that ‘a people’s art is the genesis of their freedom’. On 30 January 1959 she staged the indoor <strong>1959 Caribbean Carnival</strong> at St Pancras Town Hall. Partly aired on BBC TV, steelbands and Mighty Sparrow lifted pride and paid youth fines.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In September 1966 community worker <strong>Rhaune Laslett</strong> held an outdoor Notting Hill Fayre where <strong>Russ Henderson</strong>’s steelband led crowds dancing down Portobello Road. Expanded with Jamaican sound systems in the 1970s by Leslie Palmer, it became Europe’s iconic <strong>Notting Hill Carnival</strong>.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Claudia Jones wrote that ‘a people’s art is the genesis of their freedom’. On 30 January 1959 she staged the indoor <strong>1959 Caribbean Carnival</strong> at St Pancras Town Hall. Partly aired on BBC TV, steelbands and Mighty Sparrow lifted pride and paid youth fines.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In September 1966 community worker <strong>Rhaune Laslett</strong> held an outdoor Notting Hill Fayre where <strong>Russ Henderson</strong>’s steelband led crowds dancing down Portobello Road. Expanded with Jamaican sound systems in the 1970s by Leslie Palmer, it became Europe’s iconic <strong>Notting Hill Carnival</strong>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Claudia Jones famously wrote that ‘a people’s art is the genesis of their freedom’. On 30 January 1959 she staged the indoor <strong>1959 Caribbean Carnival</strong> at St Pancras Town Hall to heal community morale. Broadcast partly on BBC Television, it featured steelbands, calypso star Mighty Sparrow, and a Carnival Queen contest while paying arrested youths’ fines.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In September 1966 community worker <strong>Rhaune Laslett</strong> organised an outdoor multi-ethnic Notting Hill Fayre and invited <strong>Russ Henderson</strong>’s Trinidadian steelband trio. Their spontaneous road-march down Portobello Road drew a thousand dancing neighbours onto the streets. Expanded with Jamaican sound systems in the 1970s by Leslie Palmer, it became Europe’s iconic <strong>Notting Hill Carnival</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Claudia Jones famously wrote that ‘a people’s art is the genesis of their freedom’. On 30 January 1959 she staged the indoor <strong>1959 Caribbean Carnival</strong> at St Pancras Town Hall to heal community morale. Broadcast partly on BBC Television, it featured steelbands, calypso star Mighty Sparrow, and a Carnival Queen contest while paying arrested youths’ fines.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In September 1966 community worker <strong>Rhaune Laslett</strong> organised an outdoor multi-ethnic Notting Hill Fayre and invited <strong>Russ Henderson</strong>’s Trinidadian steelband trio. Their spontaneous road-march down Portobello Road drew a thousand dancing neighbours onto the streets. Expanded with Jamaican sound systems in the 1970s by Leslie Palmer, it became Europe’s iconic <strong>Notting Hill Carnival</strong>.</p>",
           "level_4": "To heal morale after the 1958 riots and showcase Caribbean pride on BBC TV, Claudia Jones staged the indoor 1959 Caribbean Carnival at St Pancras Town Hall (30 January 1959); in September 1966 Rhaune Laslett’s multi-ethnic Notting Hill Fayre and Russ Henderson’s steelband brought celebration outdoors onto W11 streets as the Notting Hill Carnival.",
           "isReversed": true,
           "image": "/images/migrants_britain/l20_b2_notting_hill_carnival_costumes_1989.jpg",
@@ -28244,11 +28195,11 @@ export default {
           "theme_heading": "The British Black Panthers & Police Raids on the Mangrove",
           "act_title": "Stage 3: The British Black Panthers & Police Raids on the Mangrove — Why did Frank Crichlow and the British Black Panthers march on 9 August 1970?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By 1968 younger activists formed the <strong>British Black Panthers</strong>. Led by Trinidadian chemist <strong>Altheia Jones-LeCointe</strong>, writer <strong>Darcus Howe</strong>, and Barbara Beese, they ran youth schools and police patrols. Meanwhile, PC Frank Pulley raided Frank Crichlow’s Mangrove Restaurant twelve times in eighteen months—finding zero illegal drugs.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> After Kensington stripped his night licence too, Crichlow allied with the Panthers. On Sunday 9 August 1970, 150 marchers carrying ‘Hands Off the Mangrove’ signs marched past three police stations. Over 500 officers surrounded 150 marchers, clashes broke out, and nine faced riot charges.</p>"
+            "<span class=\"para-ref\">[3.1]</span> By 1968 a younger generation formed the <strong>British Black Panthers</strong>. Led from 1969 by Trinidadian PhD biochemist <strong>Altheia Jones-LeCointe</strong> alongside journalist <strong>Darcus Howe</strong> and Barbara Beese, they ran youth schools, bookshops, and police-monitoring patrols. Meanwhile on All Saints Road, PC Frank Pulley raided Frank Crichlow’s Mangrove Restaurant twelve times in eighteen months—finding zero illegal drugs.",
+            "<span class=\"para-ref\">[3.2]</span> After Kensington stripped his night licence too, Crichlow allied with the Panthers’ Action Committee. On Sunday 9 August 1970, 150 demonstrators carrying ‘Hands Off the Mangrove’ placards marched past Notting Hill, Notting Dale, and Harrow Road police stations. Over 500 officers surrounded the march, violent clashes erupted, and nine organisers faced riot charges."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By 1968 younger activists formed the <strong>British Black Panthers</strong>. Led by Trinidadian chemist <strong>Altheia Jones-LeCointe</strong>, writer <strong>Darcus Howe</strong>, and Barbara Beese, they ran youth schools and police patrols. Meanwhile, PC Frank Pulley raided Frank Crichlow’s Mangrove Restaurant twelve times in eighteen months—finding zero illegal drugs.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> After Kensington stripped his night licence too, Crichlow allied with the Panthers. On Sunday 9 August 1970, 150 marchers carrying ‘Hands Off the Mangrove’ signs marched past three police stations. Over 500 officers surrounded 150 marchers, clashes broke out, and nine faced riot charges.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By 1968 younger activists formed the <strong>British Black Panthers</strong>. Led by Trinidadian chemist <strong>Altheia Jones-LeCointe</strong>, writer <strong>Darcus Howe</strong>, and Barbara Beese, they ran youth schools and police patrols. Meanwhile, PC Frank Pulley raided Frank Crichlow’s Mangrove Restaurant twelve times in eighteen months—finding zero illegal drugs.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> After Kensington stripped his night licence too, Crichlow allied with the Panthers. On Sunday 9 August 1970, 150 marchers carrying ‘Hands Off the Mangrove’ signs marched past three police stations. Over 500 officers surrounded 150 marchers, clashes broke out, and nine faced riot charges.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By 1968 a younger generation formed the <strong>British Black Panthers</strong>. Led from 1969 by Trinidadian PhD biochemist <strong>Altheia Jones-LeCointe</strong> alongside journalist <strong>Darcus Howe</strong> and Barbara Beese, they ran youth schools, bookshops, and police-monitoring patrols. Meanwhile on All Saints Road, PC Frank Pulley raided Frank Crichlow’s Mangrove Restaurant twelve times in eighteen months—finding zero illegal drugs.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> After Kensington stripped his night licence too, Crichlow allied with the Panthers’ Action Committee. On Sunday 9 August 1970, 150 demonstrators carrying ‘Hands Off the Mangrove’ placards marched past Notting Hill, Notting Dale, and Harrow Road police stations. Over 500 officers surrounded the march, violent clashes erupted, and nine organisers faced riot charges.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By 1968 a younger generation formed the <strong>British Black Panthers</strong>. Led from 1969 by Trinidadian PhD biochemist <strong>Altheia Jones-LeCointe</strong> alongside journalist <strong>Darcus Howe</strong> and Barbara Beese, they ran youth schools, bookshops, and police-monitoring patrols. Meanwhile on All Saints Road, PC Frank Pulley raided Frank Crichlow’s Mangrove Restaurant twelve times in eighteen months—finding zero illegal drugs.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> After Kensington stripped his night licence too, Crichlow allied with the Panthers’ Action Committee. On Sunday 9 August 1970, 150 demonstrators carrying ‘Hands Off the Mangrove’ placards marched past Notting Hill, Notting Dale, and Harrow Road police stations. Over 500 officers surrounded the march, violent clashes erupted, and nine organisers faced riot charges.</p>",
           "level_4": "Founded in 1968 and led from 1969 by Trinidadian PhD biochemist Altheia Jones-LeCointe with Darcus Howe and Barbara Beese, the British Black Panthers ran Saturday schools and legal defence; after PC Frank Pulley’s Notting Hill police raided Frank Crichlow’s Mangrove Restaurant twelve times in eighteen months without finding drugs, 150 protesters marched on 9 August 1970.",
           "isReversed": false,
           "image": "/images/migrants_britain/l20_b3_frank_crichlow_mangrove_plaque.jpg",
@@ -28263,11 +28214,11 @@ export default {
           "theme_heading": "The Trial of the ‘Mangrove Nine’ at the Old Bailey (1971)",
           "act_title": "Stage 4: The Trial of the ‘Mangrove Nine’ at the Old Bailey (1971) — Why was the 1971 Old Bailey trial of the ‘Mangrove Nine’ a landmark legal victory?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> A magistrate tossed the initial riot charge, yet state lawyers charged the <strong>Mangrove Nine</strong> at the Old Bailey. In October 1971 defendants challenged sixty-three jurors to seat two Black Londoners while <strong>Darcus Howe</strong> and Altheia Jones-LeCointe stood as their own barristers.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Cross-examining PC Pulley over fifty-five days exposed police witness collusion and twelve fruitless raids. On 16 December 1971 the jury acquitted all nine of incitement to riot. Summing up, <strong>Judge Edward Clarke</strong> noted ‘evidence of racial hatred on both sides’—Britain’s first judicial admission of police racism.</p>"
+            "<span class=\"para-ref\">[4.1]</span> A Marylebone magistrate dismissed the initial riot charge for lack of evidence. Yet national prosecutors reinstated incitement to riot at the Old Bailey against Crichlow, Howe, Jones-LeCointe, Beese, and five comrades—the <strong>Mangrove Nine</strong>. In October 1971 defendants challenged sixty-three jurors to seat two Black Londoners, while <strong>Darcus Howe</strong> and Altheia Jones-LeCointe acted as their own barristers.",
+            "<span class=\"para-ref\">[4.2]</span> Across fifty-five days they cross-examined PC Pulley directly, exposing police witness collusion and twelve fruitless raids. On 16 December 1971 the jury acquitted all nine of incitement to riot, clearing five of every charge. Summing up, <strong>Judge Edward Clarke</strong> noted ‘evidence of racial hatred on both sides’—Britain’s first judicial admission of police racism."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> A magistrate tossed the initial riot charge, yet state lawyers charged the <strong>Mangrove Nine</strong> at the Old Bailey. In October 1971 defendants challenged sixty-three jurors to seat two Black Londoners while <strong>Darcus Howe</strong> and Altheia Jones-LeCointe stood as their own barristers.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Cross-examining PC Pulley over fifty-five days exposed police witness collusion and twelve fruitless raids. On 16 December 1971 the jury acquitted all nine of incitement to riot. Summing up, <strong>Judge Edward Clarke</strong> noted ‘evidence of racial hatred on both sides’—Britain’s first judicial admission of police racism.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> A magistrate tossed the initial riot charge, yet state lawyers charged the <strong>Mangrove Nine</strong> at the Old Bailey. In October 1971 defendants challenged sixty-three jurors to seat two Black Londoners while <strong>Darcus Howe</strong> and Altheia Jones-LeCointe stood as their own barristers.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Cross-examining PC Pulley over fifty-five days exposed police witness collusion and twelve fruitless raids. On 16 December 1971 the jury acquitted all nine of incitement to riot. Summing up, <strong>Judge Edward Clarke</strong> noted ‘evidence of racial hatred on both sides’—Britain’s first judicial admission of police racism.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> A Marylebone magistrate dismissed the initial riot charge for lack of evidence. Yet national prosecutors reinstated incitement to riot at the Old Bailey against Crichlow, Howe, Jones-LeCointe, Beese, and five comrades—the <strong>Mangrove Nine</strong>. In October 1971 defendants challenged sixty-three jurors to seat two Black Londoners, while <strong>Darcus Howe</strong> and Altheia Jones-LeCointe acted as their own barristers.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Across fifty-five days they cross-examined PC Pulley directly, exposing police witness collusion and twelve fruitless raids. On 16 December 1971 the jury acquitted all nine of incitement to riot, clearing five of every charge. Summing up, <strong>Judge Edward Clarke</strong> noted ‘evidence of racial hatred on both sides’—Britain’s first judicial admission of police racism.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> A Marylebone magistrate dismissed the initial riot charge for lack of evidence. Yet national prosecutors reinstated incitement to riot at the Old Bailey against Crichlow, Howe, Jones-LeCointe, Beese, and five comrades—the <strong>Mangrove Nine</strong>. In October 1971 defendants challenged sixty-three jurors to seat two Black Londoners, while <strong>Darcus Howe</strong> and Altheia Jones-LeCointe acted as their own barristers.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Across fifty-five days they cross-examined PC Pulley directly, exposing police witness collusion and twelve fruitless raids. On 16 December 1971 the jury acquitted all nine of incitement to riot, clearing five of every charge. Summing up, <strong>Judge Edward Clarke</strong> noted ‘evidence of racial hatred on both sides’—Britain’s first judicial admission of police racism.</p>",
           "level_4": "Charged with incitement to riot after a magistrate threw out the charge only for the Director of Public Prosecutions to reinstate it, the ‘Mangrove Nine’—with Darcus Howe and Altheia Jones-LeCointe defending themselves and demanding Black jurors under Magna Carta—exposed police fabrication across 55 days at the Old Bailey, winning acquittal on riot for all nine and forcing Judge Edward Clarke’s historic admission of ‘racial hatred on both sides’.",
           "isReversed": true,
           "concept_widget": {
@@ -28293,7 +28244,7 @@ export default {
                 "title": "Acquittals & Judicial Admission"
               }
             ],
-            "prose_hash": "a2b286bf1d13"
+            "prose_hash": "e2f90ce3621f"
           }
         },
         {
@@ -28304,11 +28255,11 @@ export default {
           "theme_heading": "Investigating Notting Hill Using Local & National Archival Sources",
           "act_title": "Stage 5: Investigating Notting Hill Using Local & National Archival Sources — How do historians combine local and national sources to investigate Notting Hill?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Studying Notting Hill needs <strong>local source types</strong> such as <strong>local newspapers</strong> and publications written for the Caribbean community like the <em>West Indian Gazette</em>. Local council and police records sit alongside Housing Trust housing and bus garage employment records.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Cross-checking with <strong>national source types</strong>—national newspapers, government records, census data, opinion polls, television, and memoirs—exposes census undercounting and police defensive bias. Evaluating source strengths and limitations guides formulating targeted follow-up questions and selecting relevant archival sources.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Uncovering Notting Hill’s story requires rich <strong>local source types</strong> such as <strong>local newspapers</strong> like the <em>Kensington News</em>. Historians also read publications written for the Caribbean community, above all the <em>West Indian Gazette</em>. They cross-check <strong>local council and police records</strong> alongside housing and employment records from the Housing Trust and bus garages. Finally, oral and written memoirs of local residents and street photographs capture everyday life.",
+            "<span class=\"para-ref\">[5.2]</span> Those local voices sit alongside <strong>national source types</strong>, including national newspapers and Home Office <strong>government records</strong>. Researchers also test 1951–71 <strong>census data</strong>, Gallup opinion polls, and BBC or ITN television reports. Good historians focus on evaluating source strengths and limitations, such as police defensive bias or census undercounting. That guides formulating targeted follow-up questions for historical enquiries and selecting relevant archival sources for follow-up investigations."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Studying Notting Hill needs <strong>local source types</strong> such as <strong>local newspapers</strong> and publications written for the Caribbean community like the <em>West Indian Gazette</em>. Local council and police records sit alongside Housing Trust housing and bus garage employment records.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Cross-checking with <strong>national source types</strong>—national newspapers, government records, census data, opinion polls, television, and memoirs—exposes census undercounting and police defensive bias. Evaluating source strengths and limitations guides formulating targeted follow-up questions and selecting relevant archival sources.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Studying Notting Hill needs <strong>local source types</strong> such as <strong>local newspapers</strong> and publications written for the Caribbean community like the <em>West Indian Gazette</em>. Local council and police records sit alongside Housing Trust housing and bus garage employment records.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Cross-checking with <strong>national source types</strong>—national newspapers, government records, census data, opinion polls, television, and memoirs—exposes census undercounting and police defensive bias. Evaluating source strengths and limitations guides formulating targeted follow-up questions and selecting relevant archival sources.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Uncovering Notting Hill’s story requires rich <strong>local source types</strong> such as <strong>local newspapers</strong> like the <em>Kensington News</em>. Historians also read publications written for the Caribbean community, above all the <em>West Indian Gazette</em>. They cross-check <strong>local council and police records</strong> alongside housing and employment records from the Housing Trust and bus garages. Finally, oral and written memoirs of local residents and street photographs capture everyday life.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Those local voices sit alongside <strong>national source types</strong>, including national newspapers and Home Office <strong>government records</strong>. Researchers also test 1951–71 <strong>census data</strong>, Gallup opinion polls, and BBC or ITN television reports. Good historians focus on evaluating source strengths and limitations, such as police defensive bias or census undercounting. That guides formulating targeted follow-up questions for historical enquiries and selecting relevant archival sources for follow-up investigations.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Uncovering Notting Hill’s story requires rich <strong>local source types</strong> such as <strong>local newspapers</strong> like the <em>Kensington News</em>. Historians also read publications written for the Caribbean community, above all the <em>West Indian Gazette</em>. They cross-check <strong>local council and police records</strong> alongside housing and employment records from the Housing Trust and bus garages. Finally, oral and written memoirs of local residents and street photographs capture everyday life.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Those local voices sit alongside <strong>national source types</strong>, including national newspapers and Home Office <strong>government records</strong>. Researchers also test 1951–71 <strong>census data</strong>, Gallup opinion polls, and BBC or ITN television reports. Good historians focus on evaluating source strengths and limitations, such as police defensive bias or census undercounting. That guides formulating targeted follow-up questions for historical enquiries and selecting relevant archival sources for follow-up investigations.</p>",
           "level_4": "Historians investigate Notting Hill by cross-checking local source types (local newspapers, Caribbean community publications, council/police/housing records, resident memoirs, and photographs) against national source types (national newspapers, government records, census data, opinion polls, and television reports), evaluating strengths and limitations and selecting targeted archives for follow-up.",
           "isReversed": false,
           "concept_widget": {
@@ -28339,7 +28290,7 @@ export default {
             "outcome": "Combining both levels lets historians frame targeted follow-up questions and pick exact archival records.",
             "title": "Local vs National Sources for Notting Hill Enquiries",
             "placement": "stage",
-            "prose_hash": "73ef4b3b1815"
+            "prose_hash": "8d859f895427"
           }
         }
       ],
@@ -28358,7 +28309,7 @@ export default {
           "trigger": "March 1958 Launch of the West Indian Gazette & Aug–Sept 1958 Riot Aftermath.",
           "desc": "Black activism in the Notting Hill area • Claudia Jones • West Indian Gazette",
           "connective": "Gave Britain’s scattered island communities a fearless national newspaper and anti-racist campaigning voice.",
-          "prose_hash": "095477a997"
+          "prose_hash": "f8d0e03f23"
         },
         {
           "stage": 2,
@@ -28374,7 +28325,7 @@ export default {
           "trigger": "30 Jan 1959 Televised St Pancras Carnival + Sept 1966 Portobello Street Fayre.",
           "desc": "1959 Caribbean Carnival • Notting Hill Carnival • Rhaune Laslett • steelpan & mas",
           "connective": "Turned defiant cultural healing after racist violence into Europe’s largest annual street celebration.",
-          "prose_hash": "1aaa367360"
+          "prose_hash": "34db15a369"
         },
         {
           "stage": 3,
@@ -28390,7 +28341,7 @@ export default {
           "trigger": "12 No-Evidence Police Raids on 8 All Saints Road Between Jan 1969 and July 1970.",
           "desc": "Frank Crichlow • Mangrove Restaurant • British Black Panthers • PC Frank Pulley",
           "connective": "United an All Saints Road restaurateur and disciplined Black Power activists to march openly on local police stations.",
-          "prose_hash": "44c820b7b6"
+          "prose_hash": "984e296b5d"
         },
         {
           "stage": 4,
@@ -28406,7 +28357,7 @@ export default {
           "trigger": "55-Day Old Bailey Riot Trial (Oct–Dec 1971), turning prosecution into a trial of police racism.",
           "desc": "Mangrove Nine • self-representation • Black jurors demand • first judicial admission",
           "connective": "Won acquittal for all nine on incitement to riot and forced the first judicial acknowledgement of racial hatred inside London policing.",
-          "prose_hash": "a2b286bf1d"
+          "prose_hash": "e2f90ce362"
         },
         {
           "stage": 5,
@@ -28422,7 +28373,7 @@ export default {
           "trigger": "Evaluating Source Strengths, Limitations & Targeted Follow-Up Investigations.",
           "desc": "local source types • national source types • strengths and limitations • follow-up",
           "connective": "Equips historians to weigh police and press bias against Caribbean memoirs, council registers, and census data.",
-          "prose_hash": "73ef4b3b18"
+          "prose_hash": "8d859f8954"
         }
       ],
       "causal_domino_spine": {
@@ -28440,7 +28391,7 @@ export default {
             "desc": "Black activism in the Notting Hill area • Claudia Jones • West Indian Gazette",
             "connective": "Gave Britain’s scattered island communities a fearless national newspaper and anti-racist campaigning voice.",
             "question": "How did Claudia Jones and the West Indian Gazette lead Black activism after 1958?",
-            "prose_hash": "095477a997"
+            "prose_hash": "f8d0e03f23"
           },
           {
             "step": 2,
@@ -28453,7 +28404,7 @@ export default {
             "desc": "1959 Caribbean Carnival • Notting Hill Carnival • Rhaune Laslett • steelpan & mas",
             "connective": "Turned defiant cultural healing after racist violence into Europe’s largest annual street celebration.",
             "question": "How did the 1959 Carnival and 1966 street fayre create Notting Hill Carnival?",
-            "prose_hash": "1aaa367360"
+            "prose_hash": "34db15a369"
           },
           {
             "step": 3,
@@ -28466,7 +28417,7 @@ export default {
             "desc": "Frank Crichlow • Mangrove Restaurant • British Black Panthers • PC Frank Pulley",
             "connective": "United an All Saints Road restaurateur and disciplined Black Power activists to march openly on local police stations.",
             "question": "Why did Frank Crichlow and the British Black Panthers march on 9 August 1970?",
-            "prose_hash": "44c820b7b6"
+            "prose_hash": "984e296b5d"
           },
           {
             "step": 4,
@@ -28479,7 +28430,7 @@ export default {
             "desc": "Mangrove Nine • self-representation • Black jurors demand • first judicial admission",
             "connective": "Won acquittal for all nine on incitement to riot and forced the first judicial acknowledgement of racial hatred inside London policing.",
             "question": "Why was the 1971 Old Bailey trial of the ‘Mangrove Nine’ a landmark legal victory?",
-            "prose_hash": "a2b286bf1d"
+            "prose_hash": "e2f90ce362"
           },
           {
             "step": 5,
@@ -28492,7 +28443,7 @@ export default {
             "desc": "local source types • national source types • strengths and limitations • follow-up",
             "connective": "Equips historians to weigh police and press bias against Caribbean memoirs, council registers, and census data.",
             "question": "How do historians combine local and national sources to investigate Notting Hill?",
-            "prose_hash": "73ef4b3b18"
+            "prose_hash": "8d859f8954"
           }
         ]
       },
@@ -29766,9 +29717,7 @@ export default {
         ]
       },
       "workbook_badge": "Notting Hill Workbook (20p) • Pages 16–19",
-      "key_individual": "org_mangrove_black_panthers",
-      "narrative_audio_pending": true
+      "key_individual": "org_mangrove_black_panthers"
     }
-  ],
-  "narrative_audio_pending": true
+  ]
 }

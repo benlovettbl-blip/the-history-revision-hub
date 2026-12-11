@@ -5,21 +5,21 @@
     "lesson_1_1": [
       {
         "stage": 1,
-        "prose_hash": "821ff87203",
-        "prose_fp": "7b206512",
+        "prose_hash": "066c42427d",
+        "prose_fp": "340d3e5c",
         "question_hash": "ae6ea01a42",
         "passage": [
           {
             "hint": "Aeneas flees Troy",
-            "bullet": "Together, the Aeneas and Romulus foundation myths gave Rome proud Greek links and fierce local roots."
+            "bullet": "Trojan prince Aeneas fled burning Troy around 1184 BC → sailed to Latium with his elderly father Anchises"
           },
           {
             "hint": "Peace with King Latinus",
-            "bullet": "After Greeks burned Troy around 1184 BC, prince Aeneas fled carrying his old father Anchises."
+            "bullet": "King Latinus married his daughter Lavinia to Aeneas → united Trojans and locals into one Latin people at Lavinium"
           },
           {
             "hint": "Kings of Alba Longa",
-            "bullet": "Reaching Latium’s coast, his troops fought until King Latinus made peace and wed Lavinia to Aeneas."
+            "bullet": "Aeneas' son Ascanius founded Alba Longa → its long list of kings bridged the 400-year gap to 753 BC"
           }
         ],
         "context": [
@@ -50,21 +50,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "cd46ab4528",
-        "prose_fp": "cc83c0f1",
+        "prose_hash": "346e684be6",
+        "prose_fp": "7809293c",
         "question_hash": "493a58db6d",
         "passage": [
           {
             "hint": "She-wolf rescues twins",
-            "bullet": "Centuries later at Alba Longa."
+            "bullet": "Cruel Amulius ordered Rhea Silvia's twins drowned in the Tiber → a she-wolf fed them until Faustulus raised them"
           },
           {
             "hint": "Bird-watching contest",
-            "bullet": "Still, she bore twin boys, Romulus and Remus, fathered by war-god Mars."
+            "bullet": "Remus spotted six vultures on the Aventine Hill → Romulus claimed twelve on the Palatine Hill during augury"
           },
           {
             "hint": "Murder at the wall",
-            "bullet": "Amulius ordered them drowned in the Tiber, yet a she-wolf fed them until shepherd Faustulus saved them."
+            "bullet": "Remus mockingly leaped over Romulus' low wall → furious Romulus struck his twin brother dead on the spot"
           }
         ],
         "context": [
@@ -95,21 +95,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "75e52a20be",
-        "prose_fp": "426fa68c",
+        "prose_hash": "2807c65e35",
+        "prose_fp": "04bfd729",
         "question_hash": "8caf435373",
         "passage": [
           {
             "hint": "Seven-century time gap",
-            "bullet": "Weighing the nature and origin of the historical evidence for this period."
+            "bullet": "Livy and Dionysius wrote under Augustus after 30 BC → stood seven hundred years after Rome's traditional birth"
           },
           {
             "hint": "Thin early records",
-            "bullet": "Neither Livy nor Greek writer Dionysius of Halicarnassus saw early Rome."
+            "bullet": "Both historians relied on oral songs, priestly lists, and Fabius Pictor → earliest written history began around 200 BC"
           },
           {
             "hint": "Different author aims",
-            "bullet": "Both wrote under Augustus after 30 BC, seven centuries after 753 BC, using songs, priest lists."
+            "bullet": "Livy admitted early myths were poetic moral tales → Dionysius reshaped stories to prove Romans had noble Greek roots"
           }
         ],
         "context": [
@@ -140,21 +140,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "b1e9366720",
-        "prose_fp": "3fe4db71",
+        "prose_hash": "b7cafb69fc",
+        "prose_fp": "a4d0df0a",
         "question_hash": "91ce0e99c7",
         "passage": [
           {
             "hint": "Bronze Age hill farms",
-            "bullet": "Digging in Roman soil tells a slower tale than one day in 753 BC."
+            "bullet": "Pottery shards in the Forum valley date to 1200–1000 BC → prove early farmers lived there long before 753 BC"
           },
           {
             "hint": "Palatine timber huts",
-            "bullet": "Shards under the Forum show Bronze Age herdsmen lived on Rome’s hills by 1200–1000 BC."
+            "bullet": "Eighth-century post-holes on the Palatine Hill and Villanovan hut urns → reveal simple thatched huts, not marble palaces"
           },
           {
             "hint": "Hilltop villages merge",
-            "bullet": "Villanovan Iron Age clans burned their dead and hid ashes."
+            "bullet": "Around 800–700 BC villages stopped burying dead in the Forum → turned it into a shared marketplace through synoecism"
           }
         ],
         "context": [
@@ -185,21 +185,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "af9bf40938",
-        "prose_fp": "87546dfb",
+        "prose_hash": "09ee76b5a0",
+        "prose_fp": "0287182c",
         "question_hash": "13bc319384",
         "passage": [
           {
             "hint": "Defensible volcanic hills",
-            "bullet": "Geography explains why those merged hill villages grew rich."
+            "bullet": "Steep Palatine and Capitoline tufa bluffs rose above marshes → gave settlers fresh springs and easily defended high ground"
           },
           {
             "hint": "Tiber Island river crossing",
-            "bullet": "Steep tufa cliffs on the Palatine and Capitoline hills stayed."
+            "bullet": "Tiber Island formed the lowest shallow river ford → forced Etruscan and Latin traders to cross right beneath Rome"
           },
           {
             "hint": "Salt road inland safety",
-            "bullet": "Just below them lay Tiber Island, forming the lowest shallow ford across the River Tiber."
+            "bullet": "The Via Salaria carried coastal salt inland through Rome → fifteen miles upriver kept townsfolk safe from sea pirates"
           }
         ],
         "context": [
@@ -226,27 +226,27 @@
             "stem": "Because Rome's hilltop villages sat ____________ miles upriver, they stayed safe from sudden sea ____________."
           }
         ],
-        "watch_out": "Rome was not built right on the coast—sitting fifteen miles."
+        "watch_out": "Rome was not built right on the coast—sitting fifteen miles inland protected it from pirates while still giving river access."
       }
     ],
     "lesson_1_2": [
       {
         "stage": 1,
-        "prose_hash": "01e9ed129e",
-        "prose_fp": "8dc6d50b",
+        "prose_hash": "1464c7e7b7",
+        "prose_fp": "e62ab1b9",
         "question_hash": "e6fde3272b",
         "passage": [
           {
             "hint": "Capitoline Asylum for outsiders",
-            "bullet": "Romulus’ political initiatives solved a blunt need: his Palatine town lacked men."
+            "bullet": "Needing citizens, Romulus opened a Capitoline Asylum → welcomed landless men, debtors, and runaways as free Romans"
           },
           {
             "hint": "Twelve Etruscan lictors",
-            "bullet": "Opening a sacred Asylum on the Capitoline Hill, Romulus welcomed debtors, landless men, and exiles as citizens."
+            "bullet": "To look royal and awe crowds → Romulus walked with twelve Etruscan lictors carrying bundles of rods called fasces"
           },
           {
             "hint": "Hundred Senate fathers",
-            "bullet": "Livy called them rough outcasts, though Dionysius claimed they were Greek nobles."
+            "bullet": "Romulus chose one hundred patres as a lifelong Senate → their descendants formed Rome's noble patrician class"
           }
         ],
         "context": [
@@ -277,21 +277,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "1940dfa48b",
-        "prose_fp": "eee9b172",
+        "prose_hash": "a83798ae3a",
+        "prose_fp": "df4b78af",
         "question_hash": "dcdf7aa090",
         "passage": [
           {
             "hint": "Consualia festival seizure",
-            "bullet": "With few women, Rome faced ruin within one lifetime, yet neighbours scorned marriage pacts."
+            "bullet": "Neighbours refused marriage ties → Romans seized unmarried Sabine women during the Consualia harvest games"
           },
           {
             "hint": "Tarpeia betrays the citadel",
-            "bullet": "Romulus’ relationship with the Sabines turned dark when he invited families to the Consualia games."
+            "bullet": "Sabine king Titus Tatius took the Capitoline citadel → Tarpeia opened the gate for gold rings and died under shields"
           },
           {
             "hint": "Sabine mothers bring peace",
-            "bullet": "At his signal, young Romans seized Sabine women and promised true marriage."
+            "bullet": "Hersilia and Sabine mothers stepped between armies with their babies → Romulus and Tatius shared kingship and united both peoples"
           }
         ],
         "context": [
@@ -318,25 +318,25 @@
             "stem": "Moved when mothers led by ____________ stepped between flying spears, Romulus and Tatius united Sabines as ____________."
           }
         ],
-        "watch_out": "The Sabine war did not end with Roman conquest—it ended."
+        "watch_out": "The Sabine war did not end with Roman conquest—it ended in a compromise where Romulus and Titus Tatius ruled together."
       },
       {
         "stage": 3,
-        "prose_hash": "e2f6196efb",
-        "prose_fp": "9ca7ce6d",
+        "prose_hash": "041cdedfd0",
+        "prose_fp": "cd09b76a",
         "question_hash": "a8e26a2ce7",
         "passage": [
           {
             "hint": "Three tribes, thirty wards",
-            "bullet": "Next came Romulus’ organisation of the Roman army around civic wards."
+            "bullet": "Romulus grouped citizens into Ramnes, Tities, and Luceres tribes → split them into thirty voting wards called curiae"
           },
           {
             "hint": "First Roman legion",
-            "bullet": "Tradition says he split citizens into three tribes Ramnes, Tities."
+            "bullet": "Each tribe supplied a thousand foot soldiers and hundred riders → built an early legion of 3,300 men"
           },
           {
             "hint": "Swift royal bodyguard",
-            "bullet": "Gathering in the Comitia Curiata, those thirty curiae voted by ward and sent soldiers to war."
+            "bullet": "Three hundred mounted Celeres guarded Romulus constantly → archaeologists say real eighth-century warbands were much smaller"
           }
         ],
         "context": [
@@ -367,21 +367,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "15a4e3f8e7",
-        "prose_fp": "3eefe13e",
+        "prose_hash": "6216672f53",
+        "prose_fp": "612e5089",
         "question_hash": "98a64fb220",
         "passage": [
           {
             "hint": "Richest spoils to Jupiter",
-            "bullet": "Romulus’ religious initiatives bound gods tightly to victory and royal right."
+            "bullet": "Romulus killed King Acron in single combat → carried his armour to Jupiter Feretrius as Rome's first spolia opima"
           },
           {
             "hint": "Gods rallied Roman troops",
-            "bullet": "After killing King Acron of Caenina in single combat."
+            "bullet": "Romulus vowed temples like Jupiter Stator during battle → tied military survival tightly to Roman religion"
           },
           {
             "hint": "Defeating Fidenae and Veii",
-            "bullet": "Against Tatius he vowed Jupiter Stator to halt flight, and honoured Hercules."
+            "bullet": "Romulus beat Etruscan Fidenae and Veii → won Tiber farmland, salt-works, and a hundred-year peace truce"
           }
         ],
         "context": [
@@ -412,21 +412,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "baef421471",
-        "prose_fp": "de532d87",
+        "prose_hash": "808cb1fdc2",
+        "prose_fp": "374e12f2",
         "question_hash": "0cbfc6341b",
         "passage": [
           {
             "hint": "Vanished in a storm",
-            "bullet": "After thirty-seven years, Romulus’ death around 716 BC exposed sharp anger over royal power."
+            "bullet": "During a sudden thunderstorm at the Goat's Marsh → Romulus vanished while reviewing his troops around 716 BC"
           },
           {
             "hint": "God Quirinus or murder?",
-            "bullet": "As he reviewed troops near the Goat’s Marsh on the Campus Martius, a fierce storm hid him."
+            "bullet": "Proculus Julius claimed Romulus rose as god Quirinus → dark rumours said angry senators tore him limb from limb"
           },
           {
             "hint": "One-year Senate rule",
-            "bullet": "Fearing foul play, Proculus Julius swore Romulus rose as war-god Quirinus, bidding Romans conquer."
+            "bullet": "The hundred patres ruled a year in five-day turns → plebeians grumbled that one king became a hundred masters"
           }
         ],
         "context": [
@@ -453,27 +453,27 @@
             "stem": "Afterward, the hundred patres ruled for a year in an ____________, making ____________ grumble they had a hundred masters."
           }
         ],
-        "watch_out": "Livy deliberately printed both the god Quirinus story and the."
+        "watch_out": "Livy deliberately printed both the god Quirinus story and the senatorial murder rumour—do not treat either version as proven fact."
       }
     ],
     "lesson_1_3": [
       {
         "stage": 1,
-        "prose_hash": "44b1d20a3e",
-        "prose_fp": "0d062014",
+        "prose_hash": "16acd27937",
+        "prose_fp": "9c6d79c2",
         "question_hash": "12bf74b1f3",
         "passage": [
           {
             "hint": "Sabine king chosen",
-            "bullet": "The succession of Numa ended the tense *interregnum* when senators picked a wise Sabine ruler."
+            "bullet": "Senators chose Sabine Numa Pompilius to end the interregnum → he insisted on bird augury before taking the crown"
           },
           {
             "hint": "New Roman priesthoods",
-            "bullet": "Numa Pompilius of Cures took bird augury before claiming the throne."
+            "bullet": "Guided by goddess Egeria, Numa created the Pontifex Maximus → also set up Vestal Virgins, Salii, and a lunar calendar"
           },
           {
             "hint": "Forty-three peaceful years",
-            "bullet": "Seeing warlike Romans needed restraint."
+            "bullet": "Numa shared spare farmland with poor citizens → shut the Temple of Janus doors across forty-three years of peace"
           }
         ],
         "context": [
@@ -504,21 +504,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "e2bb3a196a",
-        "prose_fp": "bf9b869e",
+        "prose_hash": "5b7a334711",
+        "prose_fp": "c3a46326",
         "question_hash": "b4910851d4",
         "passage": [
           {
             "hint": "Triplet brothers duel",
-            "bullet": "Fearing long peace made Rome soft."
+            "bullet": "Rome's Horatii triplets fought Alba Longa's Curiatii → surviving Publius Horatius ran to split and kill three wounded foes"
           },
           {
             "hint": "Treachery and brutal revenge",
-            "bullet": "Since Veii watched closely, Tullus and Alban chief Mettius Fufetius bet rule on triplet brothers."
+            "bullet": "Alban leader Mettius Fufetius tricked Rome against Fidenae and Veii → Tullus had him torn apart between four chariots"
           },
           {
             "hint": "Alba Longa destroyed",
-            "bullet": "Two Romans fell fast."
+            "bullet": "Tullus flattened Alba Longa except its temples → moved its people to the Caelian Hill and built Curia Hostilia"
           }
         ],
         "context": [
@@ -549,21 +549,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "97730ce8ea",
-        "prose_fp": "8952f38c",
+        "prose_hash": "4d4b7d47cc",
+        "prose_fp": "81ceec14",
         "question_hash": "9825dd04a9",
         "passage": [
           {
             "hint": "Sister killed at gate",
-            "bullet": "That victory sparked a trial shaping the legal system in the reign of Tullus Hostilius."
+            "bullet": "Publius Horatius saw sister Horatia weeping for her dead Alban fiancé → stabbed her dead at the Capena Gate"
           },
           {
             "hint": "Judges sentence Rome's hero",
-            "bullet": "Carrying triple spoils home past the Capena Gate, Publius Horatius met his sister Horatia weeping."
+            "bullet": "Tullus appointed two duumviri judges for treason → they condemned Horatius to death for murdering his own sister"
           },
           {
             "hint": "Birth of citizen appeal",
-            "bullet": "She saw a cloak she had woven on her slain Alban fiancé."
+            "bullet": "Tullus allowed provocatio appeal to the people → the citizen assembly freed Horatius after his father begged for mercy"
           }
         ],
         "context": [
@@ -590,25 +590,25 @@
             "stem": "Tullus saved himself from blame by allowing ____________, letting the ____________ spare Horatius after his father pleaded."
           }
         ],
-        "watch_out": "Provocatio did not mean Horatius was innocent—it meant the Roman."
+        "watch_out": "Provocatio did not mean Horatius was innocent—it meant the Roman citizen assembly had the final say over a death sentence."
       },
       {
         "stage": 4,
-        "prose_hash": "d4c07b8fa4",
-        "prose_fp": "8e30db6c",
+        "prose_hash": "ea47b80cfa",
+        "prose_fp": "f46b6b8d",
         "question_hash": "7d57137b35",
         "passage": [
           {
             "hint": "Oak-board public laws",
-            "bullet": "Chosen in 642 BC, fourth king Ancus Marcius."
+            "bullet": "Fourth king Ancus Marcius posted Numa's sacred rituals on whitewashed oak boards → made religious rules public in the Forum"
           },
           {
             "hint": "Strict fetial war rules",
-            "bullet": "Ancus ordered the Pontifex Maximus to post Numa’s public rites on white oak boards in the Forum."
+            "bullet": "Adopting fetial rites, envoys demanded stolen goods within thirty-three days → threw a bloody spear before starting war"
           },
           {
             "hint": "Conquered Latins move in",
-            "bullet": "When Latins raided farms thinking him weak."
+            "bullet": "Ancus captured Politorium and three Latin towns → settled thousands of conquered Latins on Rome's Aventine Hill"
           }
         ],
         "context": [
@@ -639,21 +639,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "616b558042",
-        "prose_fp": "18c0dba8",
+        "prose_hash": "dfdd8b9f7f",
+        "prose_fp": "d15c960f",
         "question_hash": "57de954323",
         "passage": [
           {
             "hint": "Guarding the western bank",
-            "bullet": "Finishing Ancus Marcius’ expansion of Rome, the king pushed across the Tiber down to the sea."
+            "bullet": "Ancus fortified the Janiculum Hill across the Tiber → stopped northern Etruscans seizing high ground overlooking Rome"
           },
           {
             "hint": "Nail-free wooden bridge",
-            "bullet": "To stop northern Etruscans seizing high ground opposite Rome, Ancus walled the Janiculum Hill."
+            "bullet": "He built the Pons Sublicius without iron nails → defenders could pull up planks swiftly during an attack"
           },
           {
             "hint": "Port of Ostia founded",
-            "bullet": "He linked it to Rome by the city’s first wooden bridge, the Pons Sublicius."
+            "bullet": "Taking the Maesian Forest from Veii → Ancus reached the Tiber mouth, founded Ostia, and laid out salt pans"
           }
         ],
         "context": [
@@ -680,27 +680,27 @@
             "stem": "Pushing sixteen miles downriver to the sea, Ancus founded the port of ____________ and laid out coastal ____________."
           }
         ],
-        "watch_out": "Ancus built the Pons Sublicius completely out of wood without iron."
+        "watch_out": "Ancus built the Pons Sublicius completely out of wood without iron nails so Romans could dismantle it fast in an emergency."
       }
     ],
     "lesson_2_1": [
       {
         "stage": 1,
-        "prose_hash": "fd661ec19e",
-        "prose_fp": "e8b144d5",
+        "prose_hash": "04062ba853",
+        "prose_fp": "9e93657f",
         "question_hash": "aeaebee1b1",
         "passage": [
           {
             "hint": "Rich outsider moves south",
-            "bullet": "Looking at the manner in which each monarch gained."
+            "bullet": "Barred from office in Etruscan Tarquinii → wealthy Lucumo and his wife Tanaquil moved to open-minded Rome"
           },
           {
             "hint": "Eagle cap omen",
-            "bullet": "Rich Lucumo inherited wealth from Demaratus of Corinth, an exiled Greek trader."
+            "bullet": "At the Janiculum Hill an eagle lifted and replaced Lucumo's cap → Tanaquil hailed it as Jupiter's promise of kingship"
           },
           {
             "hint": "Wealth buys the vote",
-            "bullet": "Shut out of high posts at Tarquinii as a migrant’s son."
+            "bullet": "As Lucius Tarquinius Priscus, he funded wars and aided plebeians → sent Ancus' sons hunting and campaigned to win election"
           }
         ],
         "context": [
@@ -731,21 +731,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "b951d2aefe",
-        "prose_fp": "76743423",
+        "prose_hash": "e3df3eb00a",
+        "prose_fp": "0a71ea09",
         "question_hash": "1af8f43a6f",
         "passage": [
           {
             "hint": "Doubling the Senate",
-            "bullet": "Once chosen, the methods adopted by the Etruscan Kings to secure their power shifted Roman politics fast."
+            "bullet": "Old clans resented the outsider king → Priscus added one hundred loyal patres minores to double the Senate to 200"
           },
           {
             "hint": "Royal Etruscan symbols",
-            "bullet": "Old clans resented an outsider pushing Ancus’ sons aside."
+            "bullet": "Priscus adopted Etruscan gold crowns, purple robes, and ivory chairs → projected royal majesty with twelve fasces"
           },
           {
             "hint": "Rival views on gifts",
-            "bullet": "Called patres minores 'lesser houses', this bloc doubled the Senate to two hundred and backed his bills."
+            "bullet": "Livy attacked Priscus' gifts as bribery → Dionysius praised his generosity for uniting soldiers and plebeians behind the throne"
           }
         ],
         "context": [
@@ -776,21 +776,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "bdba31b60a",
-        "prose_fp": "5c7bdcef",
+        "prose_hash": "dc238ac0e3",
+        "prose_fp": "844ebcc0",
         "question_hash": "dc9634a5a7",
         "passage": [
           {
             "hint": "Draining the Forum swamp",
-            "bullet": "The development of the city of Rome sped up under Etruscan skill."
+            "bullet": "Priscus dug the stone-lined Cloaca Maxima drain → emptied Tiber floods and turned marshland into a paved Roman Forum"
           },
           {
             "hint": "Shops and more Vestals",
-            "bullet": "Before 616 BC, winter Tiber floods turned the basin between the Palatine and Capitoline hills into mud."
+            "bullet": "Around the dry square he built craft shops and wooden porticoes → raised Vestal Virgins from four to six"
           },
           {
             "hint": "Marking the Circus Maximus",
-            "bullet": "Priscus dug stone drains, the Cloaca Maxima 'Greatest Sewer', into the Tiber."
+            "bullet": "Between the Palatine and Aventine hills, he laid out the Circus Maximus → hosted chariot races and boxers at Roman Games"
           }
         ],
         "context": [
@@ -821,21 +821,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "9e822e2622",
-        "prose_fp": "d0c994c3",
+        "prose_hash": "1010432e8d",
+        "prose_fp": "9c7b097d",
         "question_hash": "acb7ac8524",
         "passage": [
           {
             "hint": "Plunder funds great games",
-            "bullet": "The political and economic significance of Tarquinius Priscus’ victories lay."
+            "bullet": "Priscus stormed rich Latin Apiolae → used captured plunder to pay for Circus Maximus stands and Roman Games"
           },
           {
             "hint": "Burning rafts defeat Sabines",
-            "bullet": "When Latins tested him."
+            "bullet": "Floating burning rafts down the Anio smashed the Sabine bridge → forced rich Collatia into total deditio surrender"
           },
           {
             "hint": "Winning farmland and prestige",
-            "bullet": "Taking Corniculum, Crustumerium, and Nomentum won new farmland without needless slaughter."
+            "bullet": "Taking Corniculum and nearby towns expanded Roman farmland → war spoils paid for Rome's stone wall foundations"
           }
         ],
         "context": [
@@ -866,21 +866,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "ccba08d905",
-        "prose_fp": "ca4d90a0",
+        "prose_hash": "aaf06ddffa",
+        "prose_fp": "b7548c5c",
         "question_hash": "728f96c2e8",
         "passage": [
           {
             "hint": "Augur blocks royal plan",
-            "bullet": "Even a rich conqueror met religious limits."
+            "bullet": "Venerated augur Attus Navius blocked Priscus from renaming cavalry tribes → proved religious rules bound even powerful kings"
           },
           {
             "hint": "Razor cuts stone whetstone",
-            "bullet": "Needing more horse troops against Sabines, Priscus planned three new squadrons bearing his name."
+            "bullet": "Navius sliced a stone whetstone with a razor → Priscus kept old tribe names and doubled cavalry to 1,800 equites"
           },
           {
             "hint": "Shepherds murder aging king",
-            "bullet": "Wise augur Attus Navius stopped him, ruling Romulus’ bird-blessed tribes could not change without fresh auspices."
+            "bullet": "Angry that Priscus favoured Servius Tullius → Ancus' bitter sons hired axe-wielding shepherds to murder the king in 579 BC"
           }
         ],
         "context": [
@@ -913,20 +913,21 @@
     "lesson_2_2": [
       {
         "stage": 1,
-        "prose_hash": "485f3c2528",
+        "prose_hash": "060656b8e6",
+        "prose_fp": "f5154c54",
         "question_hash": "f2f17ae9b8",
         "passage": [
           {
-            "hint": "Sleeping Flames and Tanaquil's",
-            "bullet": "The influence of omens ascribed to Servius Tullius helped explain how a palace-raised boy took the throne."
+            "hint": "Flames around sleeping boy",
+            "bullet": "Harmless flames ringed young Servius' sleeping head → convinced Queen Tanaquil the gods marked him to protect the throne"
           },
           {
-            "hint": "Sleeping Flames and Tanaquil's",
-            "bullet": "Gossip called him slave-born, though Livy preferred calling his mother captured noble Ocresia of Corniculum."
+            "hint": "Tanaquil's upper-window trick",
+            "bullet": "Hiding Priscus' murder behind bolted palace doors → Tanaquil told crowds from a window to obey Servius as deputy"
           },
           {
-            "hint": "Sleeping Flames and Tanaquil's",
-            "bullet": "While young Servius slept, gentle flames danced round his head."
+            "hint": "King without a vote",
+            "bullet": "Servius judged cases with royal lictors before death leaked out → became Rome's first king without a popular vote"
           }
         ],
         "context": [
@@ -941,38 +942,37 @@
         ],
         "stems": [
           {
-            "badge": "CAUSE & IMPACT",
-            "stem": "Before this shift, ____________ stood out because..."
+            "badge": "DIVINE FIRE OMEN",
+            "stem": "While young Servius slept in the palace, harmless ____________ blazed round his head and convinced ____________ he was chosen."
           },
           {
-            "badge": "SCALE OF IMPACT",
-            "stem": "When ____________ changed, people felt its effects through..."
+            "badge": "UPPER WINDOW TRICK",
+            "stem": "After Priscus was axed in 579 BC, Tanaquil bolted palace doors and spoke from an ____________, naming ____________ acting deputy."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Over time, ____________ reshaped life here because..."
+            "badge": "UNVOTED ACCESSION",
+            "stem": "Ruling behind royal lictors before Priscus' death was announced, Servius became Rome's first king without a ____________."
           }
         ],
-        "watch_out": "",
-        "prose_fp": "0a26a5f6"
+        "watch_out": "Servius Tullius never stood for election at first—he took power through Tanaquil's palace trick and only won approval later."
       },
       {
         "stage": 2,
-        "prose_hash": "a4f16ffcd3",
-        "prose_fp": "7dc6b088",
+        "prose_hash": "46ec55f602",
+        "prose_fp": "1e979337",
         "question_hash": "8e993b77b3",
         "passage": [
           {
             "hint": "First wealth census",
-            "bullet": "At the core of Servius Tullius’ reforms stood the Census."
+            "bullet": "Servius created the Census to measure male citizens' property → tied each man's armour and army role to wealth"
           },
           {
             "hint": "Bronze hoplite wall",
-            "bullet": "Driving reorganisation of the army on Greek and Etruscan lines."
+            "bullet": "Replacing loose clan warbands with a hoplite phalanx → richer citizens fought shoulder-to-shoulder behind interlocking shields"
           },
           {
             "hint": "Five graded army classes",
-            "bullet": "Richer men fought tight together in bronze armour behind locked shields."
+            "bullet": "Class I bought full bronze armour while Class V carried slings → eighteen equites centuries formed elite cavalry"
           }
         ],
         "context": [
@@ -999,25 +999,25 @@
             "stem": "The Census sorted infantry into ____________ property classes by wealth, while ____________ equites centuries served as elite horsemen."
           }
         ],
-        "watch_out": "Romans bought their own weapons—so Class I paid for full."
+        "watch_out": "Romans bought their own weapons—so Class I paid for full bronze armour while poor Class V men carried simple slings."
       },
       {
         "stage": 3,
-        "prose_hash": "a48b0a75d1",
-        "prose_fp": "883445a9",
+        "prose_hash": "b2ff8c5c2d",
+        "prose_fp": "16dde457",
         "question_hash": "5662fd1c04",
         "passage": [
           {
             "hint": "One vote per century",
-            "bullet": "Rewarding rich men who paid heavy war costs, Servius set up a 193-century assembly."
+            "bullet": "Servius built the 193-century Comitia Centuriata → each century cast one block vote regardless of how many men it held"
           },
           {
             "hint": "Richest vote first",
-            "bullet": "Unlike Romulus’ head-count curiae."
+            "bullet": "Eighteen cavalry and eighty Class I centuries held 98 votes → reached a 193-vote majority before poorer men spoke"
           },
           {
             "hint": "Poor rarely got heard",
-            "bullet": "Voting from richest down."
+            "bullet": "Livy praised this wealth order as fair → Dionysius argued Servius cleverly tricked poor citizens out of real voting power"
           }
         ],
         "context": [
@@ -1044,25 +1044,25 @@
             "stem": "If the rich agreed, voting stopped before Classes II–V or the single 193rd century of ____________ ever spoke."
           }
         ],
-        "watch_out": "Do not call the Comitia Centuriata democratic—poor citizens outnumbered the rich."
+        "watch_out": "Do not call the Comitia Centuriata democratic—poor citizens outnumbered the rich, yet the 98 richest centuries voted first and decided everything."
       },
       {
         "stage": 4,
-        "prose_hash": "633cdfb035",
-        "prose_fp": "f96588ff",
+        "prose_hash": "f182f8f535",
+        "prose_fp": "fb09d43c",
         "question_hash": "38a71363c5",
         "passage": [
           {
             "hint": "Four residence-based tribes",
-            "bullet": "Extending Servius Tullius’ reforms across the town."
+            "bullet": "Servius replaced old family tribes with four urban tribes by address → weakened clan bosses on tax rolls"
           },
           {
             "hint": "Eastern rampart defends city",
-            "bullet": "Adding Quirinal, Viminal."
+            "bullet": "Adding three eastern hills, he built the ditch and agger rampart → stone blocks seen later date from 300s BC"
           },
           {
             "hint": "Temple of Diana trick",
-            "bullet": "Politically, he led Latins to build a joint Temple of Diana on the Aventine Hill."
+            "bullet": "Latin towns co-built Diana's Aventine temple → Rome's priest tricked a Sabine owner to sacrifice the giant heifer first"
           }
         ],
         "context": [
@@ -1093,21 +1093,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "0b1b576cf3",
-        "prose_fp": "0336512e",
+        "prose_hash": "2769b6330c",
+        "prose_fp": "c341a411",
         "question_hash": "253a7b4247",
         "passage": [
           {
             "hint": "Victory silences noble critics",
-            "bullet": "When the hundred-year truce ended."
+            "bullet": "Beating Etruscan Veii after the truce ended → silenced critics of Servius' unvoted accession and won popular ratification"
           },
           {
             "hint": "Land and debt relief",
-            "bullet": "Battlefield wins hushed critics of his unvoted palace coup."
+            "bullet": "Servius gave captured Veii land to poor citizens and cut debts → angered rich senators but thrilled plebeians"
           },
           {
             "hint": "Etruscan Mastarna tomb fresco",
-            "bullet": "He seized Veientine soil for landless Roman citizens, eased poor debts."
+            "bullet": "Emperor Claudius and Vulci's François Tomb call Servius Mastarna → reveal an Etruscan warlord story very different from Livy"
           }
         ],
         "context": [
@@ -1140,21 +1140,21 @@
     "lesson_2_3": [
       {
         "stage": 1,
-        "prose_hash": "9b3ab68cab",
-        "prose_fp": "cfdbf61c",
+        "prose_hash": "928223e8bf",
+        "prose_fp": "228b048a",
         "question_hash": "d725865de0",
         "passage": [
           {
             "hint": "King murdered at Curia",
-            "bullet": "The tyranny of Tarquinius Superbus began in 534 BC with open murder."
+            "bullet": "In 534 BC Tarquin hurled Servius down the Curia steps → Tullia drove her carriage over her father's body"
           },
           {
             "hint": "Proud tyrant refuses burial",
-            "bullet": "Urged on by fierce wife Tullia, who killed her sister and spouse to wed him."
+            "bullet": "Refusing Servius burial earned the name Superbus → he seized power without election, citizen vote, or Senate consent"
           },
           {
             "hint": "Bodyguards and terror trials",
-            "bullet": "Storming the Senate House, Tarquin flung aged Servius down the steps for assassins to finish."
+            "bullet": "Guarded by armed soldiers, Superbus judged death trials alone → executed rich senators for their land and cut Senate numbers"
           }
         ],
         "context": [
@@ -1185,21 +1185,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "278c152e7b",
-        "prose_fp": "743e4ac6",
+        "prose_hash": "02ebca4438",
+        "prose_fp": "9898327d",
         "question_hash": "485baa48a9",
         "passage": [
           {
             "hint": "Framing a Latin critic",
-            "bullet": "Across Latium, Superbus wed his daughter to Octavius Mamilius of Tusculum and ruled through terror."
+            "bullet": "Superbus hid swords in Latin critic Turnus Herdonius' room → drowned him and merged Latin troops under Roman command"
           },
           {
             "hint": "Harsh taxes, forced labour",
-            "bullet": "When Turnus Herdonius of Aricia spoke out at Ferentina’s grove."
+            "bullet": "He brought in flat head-taxes and banned meetings → forced plebeians into dangerous quarry and sewer digging"
           },
           {
             "hint": "Buying the Sibylline Books",
-            "bullet": "Dionysius notes Superbus swapped wealth taxes for flat head-taxes and banned country meetings lest plots form."
+            "bullet": "After a prophetess burned six of nine scrolls → Superbus bought the last three Sibylline Books for Rome's Capitol"
           }
         ],
         "context": [
@@ -1230,21 +1230,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "b2b619709b",
-        "prose_fp": "477b0e5d",
+        "prose_hash": "5831b1cf85",
+        "prose_fp": "0df0dadf",
         "question_hash": "b11101d9d7",
         "passage": [
           {
             "hint": "Great Capitoline temple rises",
-            "bullet": "Even angry critics owned that Superbus left Rome physically grand."
+            "bullet": "Forty talents of Volscian plunder paid sculptor Vulca of Veii → built the vast Capitoline Temple of Jupiter"
           },
           {
             "hint": "Omens of lasting empire",
-            "bullet": "Using forty talents from Volscian Suessa Pometia, he hired Etruscan master craftsmen."
+            "bullet": "Boundary-god Terminus stayed put and workers dug up a human head → read as omens of unbeatable Roman power"
           },
           {
             "hint": "Vaulted sewer and suffering",
-            "bullet": "Driven by forced pleb sweat."
+            "bullet": "Forced plebeian gangs vaulted the underground Cloaca Maxima → Pliny claimed shirkers were crucified to drive workers on"
           }
         ],
         "context": [
@@ -1271,25 +1271,25 @@
             "stem": "Exhausted plebeian gangs vaulted the underground ____________ sewer, while Pliny claimed Superbus ____________ shirkers in public."
           }
         ],
-        "watch_out": "Notice the contrast."
+        "watch_out": "Notice the contrast: Superbus built Rome's grandest sixth-century landmarks, yet his cruel forced labour turned Roman workers against the crown."
       },
       {
         "stage": 4,
-        "prose_hash": "61dcaa7812",
-        "prose_fp": "42e78509",
+        "prose_hash": "8579a6096e",
+        "prose_fp": "bd8bcc83",
         "question_hash": "a9eb8b98fc",
         "passage": [
           {
             "hint": "Tallest poppies trick Gabii",
-            "bullet": "Gauging the impact of Tarquinius Superbus’ military record shows a."
+            "bullet": "Superbus chopped off his garden's tallest poppy-heads → signalled son Sextus to kill Gabii's leaders and hand over the town"
           },
           {
             "hint": "Colonies guard southern borders",
-            "bullet": "When strong Gabii held out, prince Sextus Tarquinius faked a whipping to gain Gabii’s trust."
+            "bullet": "He planted frontier colonies at Signia and Circeii → gave landless plebeians garrison farms while making peace with neighbours"
           },
           {
             "hint": "Siege of rich Ardea",
-            "bullet": "Superbus knocked off his garden’s tallest poppy-heads, silently bidding Sextus kill Gabii’s chiefs."
+            "bullet": "Empty temple treasuries drove Superbus to besiege wealthy Ardea in 509 BC → sparked the revolt that ended kingship"
           }
         ],
         "context": [
@@ -1316,25 +1316,25 @@
             "stem": "With his treasury drained by temple costs, Superbus besieged wealthy Rutulian ____________ in ____________ to seize fresh plunder."
           }
         ],
-        "watch_out": "Superbus was not militarily weak—he was a skilled commander whose."
+        "watch_out": "Superbus was not militarily weak—he was a skilled commander whose expensive temples forced him into the fatal siege of Ardea."
       },
       {
         "stage": 5,
-        "prose_hash": "376ecc8821",
-        "prose_fp": "109785e2",
+        "prose_hash": "01105fa64d",
+        "prose_fp": "3092cc7a",
         "question_hash": "809c9452ab",
         "passage": [
           {
             "hint": "Greek tyrant stories borrowed",
-            "bullet": "Testing the nature and origin of the historical evidence for this period."
+            "bullet": "Livy and Dionysius borrowed Greek tyrant tales like Herodotus' corn-ears → coloured Roman kings with familiar Greek villains"
           },
           {
             "hint": "Oxhide treaty and shrines",
-            "bullet": "Writing five centuries later, Livy and Dionysius copied Greek tyrant tropes."
+            "bullet": "Dionysius read the Gabii treaty on an oxhide shield → Capitoline temple foundations and Sant'Omobono prove sixth-century wealth"
           },
           {
             "hint": "Stones name a king",
-            "bullet": "Yet Dionysius read Superbus’ real Gabii treaty written on an oxhide shield in Sancus’ shrine."
+            "bullet": "The Forum's Lapis Niger stone names a sacred king → Pyrgi Gold Tablets confirm real monarchs traded with Carthage"
           }
         ],
         "context": [
@@ -1361,27 +1361,27 @@
             "stem": "In the Roman Forum, the sixth-century ____________ stone names a sacred king, while the ____________ prove ties with Carthage."
           }
         ],
-        "watch_out": "Do not reject the whole Etruscan period as fiction—even though stories copy Herodotus."
+        "watch_out": "Do not reject the whole Etruscan period as fiction—even though stories copy Herodotus, sixth-century stones and temple bases prove royal power."
       }
     ],
     "lesson_3_1": [
       {
         "stage": 1,
-        "prose_hash": "5cf014a80d",
-        "prose_fp": "dcb92c1e",
+        "prose_hash": "0a5efe5e16",
+        "prose_fp": "be2aeb97",
         "question_hash": "59fd890d3a",
         "passage": [
           {
             "hint": "Sextus attacks virtuous Lucretia",
-            "bullet": "During the slow 509 BC siege of Ardea."
+            "bullet": "During the 509 BC siege of Ardea → Prince Sextus Tarquinius assaulted loyal wife Lucretia at night in Collatia"
           },
           {
             "hint": "Lucretia takes her life",
-            "bullet": "Riding unannounced to Collatia, they found Lucretia, wife of Tarquinius Collatinus."
+            "bullet": "After telling her father, husband Collatinus, Valerius, and Brutus → Lucretia stabbed herself so none could copy dishonour"
           },
           {
             "hint": "Brutus swears royal oath",
-            "bullet": "Days later, Prince Sextus Tarquinius came back with a drawn sword."
+            "bullet": "Dropping his foolish survival mask, Brutus raised the bloody knife → swore to drive Tarquinius Superbus out of Rome"
           }
         ],
         "context": [
@@ -1408,25 +1408,25 @@
             "stem": "Throwing off the foolish ____________ he had worn to survive, Brutus raised the bloody blade and swore to remove ____________."
           }
         ],
-        "watch_out": "Lucretia's assault was the trigger."
+        "watch_out": "Lucretia's assault was the trigger, not the sole cause—hatred of Superbus' executions and forced ditch labour had been building for years."
       },
       {
         "stage": 2,
-        "prose_hash": "c8b6e82a7b",
-        "prose_fp": "3feb0a60",
+        "prose_hash": "92e81a4ddc",
+        "prose_fp": "60fa3f23",
         "question_hash": "ff6c6e656c",
         "passage": [
           {
             "hint": "Legal summons in Forum",
-            "bullet": "Carrying Lucretia’s body into Collatia’s square, Brutus raised armed townsmen and marched on Rome."
+            "bullet": "As Tribune of the Celeres, Brutus lawfully called citizens to the Forum → condemned Sextus' crime and Superbus' forced labour"
           },
           {
             "hint": "Assembly strips royal power",
-            "bullet": "As Tribune of the Celeres cavalry guard, Brutus could lawfully call crowds into the Forum."
+            "bullet": "Citizens voted to strip Tarquinius Superbus of kingship and banish his family → Spurius Lucretius guarded Rome's gates"
           },
           {
             "hint": "Side road to army",
-            "bullet": "Before angry citizens."
+            "bullet": "Brutus rode a side road to win over the Ardea legions → barred gates forced the Tarquins into exile at Caere"
           }
         ],
         "context": [
@@ -1453,25 +1453,25 @@
             "stem": "While Rome barred its gates, Brutus won over the army at ____________ and drove the Tarquins to Etruscan ____________."
           }
         ],
-        "watch_out": "Notice why there was no street battle inside Rome—Brutus held legal."
+        "watch_out": "Notice why there was no street battle inside Rome—Brutus held legal command of the royal guard and took the Ardea army first."
       },
       {
         "stage": 3,
-        "prose_hash": "d34a8588e2",
-        "prose_fp": "5021f91e",
+        "prose_hash": "153c6a3195",
+        "prose_fp": "0ab3cb60",
         "question_hash": "36e8762e2c",
         "passage": [
           {
             "hint": "Oath against one king",
-            "bullet": "Hatred of one-man tyranny steered the creation of the early."
+            "bullet": "Brutus made citizens swear never again to allow one-man regnum → replaced lifetime kings with two annual elected consuls"
           },
           {
             "hint": "Shared power and veto",
-            "bullet": "Brutus bound citizens by sacred oath never to permit a king regnum in Rome again."
+            "bullet": "Consuls served one year and could veto each other → swapped the twelve axe-bearing fasces every month"
           },
           {
             "hint": "Priest and rebuilt Senate",
-            "bullet": "The Comitia Centuriata chose two equal consuls, starting with Brutus and Collatinus, for strictly one-year terms."
+            "bullet": "A non-political Rex Sacrorum handled royal sacrifices → new conscripti horsemen rebuilt the shrunk Senate back to 300 advisers"
           }
         ],
         "context": [
@@ -1502,21 +1502,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "cc255477bc",
-        "prose_fp": "c0797c4d",
+        "prose_hash": "0498c6b276",
+        "prose_fp": "a1886afb",
         "question_hash": "d153b93931",
         "passage": [
           {
             "hint": "Collatinus steps down peacefully",
-            "bullet": "Young freedom soon met danger inside Rome’s own ruling circle."
+            "bullet": "Citizens feared the Tarquin family name → Brutus urged co-consul Collatinus to resign peacefully and replace him with Valerius"
           },
           {
             "hint": "Treason plot uncovered",
-            "bullet": "Citizens grew wary that consul Tarquinius Collatinus shared the hated royal name."
+            "bullet": "Tarquin envoys plotted with young nobles → enslaved witness Vindicius caught Brutus' own sons writing treasonous letters"
           },
           {
             "hint": "Brutus executes his sons",
-            "bullet": "Urged by Brutus to calm public fear."
+            "bullet": "Sitting on his magistrate chair, Brutus watched his sons beheaded → Rome freed Vindicius and dedicated Tarquin land to Mars"
           }
         ],
         "context": [
@@ -1547,21 +1547,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "ed524c1c78",
-        "prose_fp": "0128c385",
+        "prose_hash": "1c68f7087f",
+        "prose_fp": "e0c5ecab",
         "question_hash": "0cc48237a3",
         "passage": [
           {
             "hint": "Tearing down hilltop house",
-            "bullet": "Later in 509 BC."
+            "bullet": "Valerius tore down his hilltop house overnight → ended rumours he wanted to act like a king"
           },
           {
             "hint": "Axes removed inside city",
-            "bullet": "Overnight he hired builders to pull it down and rebuilt low in the valley."
+            "bullet": "He ordered lictors to lower fasces and remove axes inside Rome → earned the nickname Publicola, Friend of the People"
           },
           {
             "hint": "Citizen appeal law passed",
-            "bullet": "Walking before citizens, he made lictors dip their fasces and drop execution axes inside Rome."
+            "bullet": "Valerius banned taking office without election and granted provocatio → let citizens appeal a consul's death sentence in Rome"
           }
         ],
         "context": [
@@ -1594,21 +1594,21 @@
     "lesson_3_2": [
       {
         "stage": 1,
-        "prose_hash": "20a276b04c",
-        "prose_fp": "06af9f12",
+        "prose_hash": "a3e04f2c27",
+        "prose_fp": "fd967ffb",
         "question_hash": "085d72982b",
         "passage": [
           {
             "hint": "Veii and Tarquinii march",
-            "bullet": "When palace plots failed inside Rome, exiled Tarquin sought Etruscan troops."
+            "bullet": "Exiled Superbus persuaded Etruscan Veii and Tarquinii to attack in 509 BC → clashed with Rome near Silva Arsia"
           },
           {
             "hint": "Mutual death of leaders",
-            "bullet": "Military challenges to the early Republic and the Roman response followed."
+            "bullet": "Consul Brutus and royal prince Arruns Tarquinius charged straight at each other → both speared through and died together"
           },
           {
             "hint": "Etruscans flee before dawn",
-            "bullet": "Persuading Veii and Tarquinii to back an exiled king, Superbus marched on Rome in 509 BC."
+            "bullet": "Hearing god Silvanus announce one extra Etruscan dead → panicked invaders fled at night while Valerius claimed victory"
           }
         ],
         "context": [
@@ -1639,21 +1639,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "a0cb3b32b7",
-        "prose_fp": "1fac113a",
+        "prose_hash": "09ce0dd6ee",
+        "prose_fp": "2c1bdf87",
         "question_hash": "f9642cac00",
         "passage": [
           {
             "hint": "Horatius holds the bridge",
-            "bullet": "Next, Superbus sought Lars Porsena, king of Clusium, who stormed the Janiculum Hill around 508 BC."
+            "bullet": "When Clusium's Lars Porsena stormed the Janiculum in 508 BC → Horatius Cocles held the wooden bridge until it fell"
           },
           {
             "hint": "Scaevola burns his hand",
-            "bullet": "While men hacked down the Pons Sublicius bridge."
+            "bullet": "Caught after stabbing a clerk, Gaius Mucius burned his right hand → warned 300 Romans swore to kill Porsena"
           },
           {
             "hint": "Cloelia swims the Tiber",
-            "bullet": "Starving under siege, Gaius Mucius crept into Porsena’s tent, killed his clerk by error."
+            "bullet": "Hostage Cloelia swam the Tiber leading girls home → impressed Porsena freed her and Rome raised her horseback statue"
           }
         ],
         "context": [
@@ -1680,25 +1680,25 @@
             "stem": "Refusing to stay captive, young hostage ____________ swam the Tiber with Roman girls and earned a statue on the ____________."
           }
         ],
-        "watch_out": "Notice who impressed Porsena too."
+        "watch_out": "Notice who impressed Porsena too: Cloelia was a Roman girl hostage whose bravery earned her an equestrian statue on the Sacred Way."
       },
       {
         "stage": 3,
-        "prose_hash": "7944f2dc90",
-        "prose_fp": "fb7cd65e",
+        "prose_hash": "988aba59c6",
+        "prose_fp": "d2d97549",
         "question_hash": "241a410907",
         "passage": [
           {
             "hint": "Polybius and Tacitus contradict",
-            "bullet": "Modern scholars think Livy’s proud hero stories hid a grim Roman defeat."
+            "bullet": "Polybius wrote Horatius drowned in full armour → Roman senator Tacitus openly admitted Rome actually surrendered to Porsena"
           },
           {
             "hint": "Harsh iron weapon ban",
-            "bullet": "Earlier Greek writer Polybius stated Horatius drowned in the Tiber wearing armour."
+            "bullet": "Pliny quoted a treaty banning Romans from iron except in farming → strong proof that Porsena disarmed Rome"
           },
           {
             "hint": "Aricia frees Rome",
-            "bullet": "Worse, senator Tacitus openly admitted Rome surrendered to Lars Porsena."
+            "bullet": "Around 504 BC Latins and Aristodemus of Cumae routed Porsena's son at Aricia → broke Etruscan power and freed Rome"
           }
         ],
         "context": [
@@ -1725,25 +1725,25 @@
             "stem": "Around 504 BC, Latin cities backed by Greek general ____________ routed Clusium's army at ____________, freeing Rome."
           }
         ],
-        "watch_out": "Livy vs Tacitus is a classic source clash—Tacitus and Pliny."
+        "watch_out": "Livy vs Tacitus is a classic source clash—Tacitus and Pliny give hard evidence that Porsena actually conquered and disarmed Rome."
       },
       {
         "stage": 4,
-        "prose_hash": "924a5d06ed",
-        "prose_fp": "4bc4d14f",
+        "prose_hash": "6a5984bdcd",
+        "prose_fp": "42162df4",
         "question_hash": "2b1a45b039",
         "passage": [
           {
             "hint": "Thirty Latin cities attack",
-            "bullet": "Dropped by Porsena."
+            "bullet": "Dropped by Porsena, Superbus rallied thirty Latin League cities → joined his son-in-law Octavius Mamilius against Rome"
           },
           {
             "hint": "Six-month emergency Dictator",
-            "bullet": "Around 501–496 BC the Senate named an emergency sole ruler."
+            "bullet": "The Senate created a temporary six-month Dictator above citizen appeal → let one general command swiftly in crisis"
           },
           {
             "hint": "Horsemen dismount to win",
-            "bullet": "Titus Larcius held it first before Aulus Postumius marched out."
+            "bullet": "At Lake Regillus, Dictator Aulus Postumius ordered cavalry to fight on foot → vowed Castor and Pollux a temple and won"
           }
         ],
         "context": [
@@ -1770,25 +1770,25 @@
             "stem": "During the fierce Battle of ____________, Dictator Aulus Postumius ordered elite horsemen to ____________ and help tired infantry."
           }
         ],
-        "watch_out": "A Roman Dictator was not a permanent tyrant like Superbus—his emergency."
+        "watch_out": "A Roman Dictator was not a permanent tyrant like Superbus—his emergency power strictly ended after six months or once the crisis passed."
       },
       {
         "stage": 5,
-        "prose_hash": "8452ee7730",
-        "prose_fp": "8277efa5",
+        "prose_hash": "99025e1e71",
+        "prose_fp": "1e563283",
         "question_hash": "84b2e4c0df",
         "passage": [
           {
             "hint": "Superbus dies in exile",
-            "bullet": "Beaten at Regillus."
+            "bullet": "Defeated Superbus fled to Greek Cumae and died in 495 BC → ended royal plots to retake Rome"
           },
           {
             "hint": "Fair Latin peace pact",
-            "bullet": "Meanwhile, Volscian and Aequian hill tribes raided the Latin plain."
+            "bullet": "Facing hill-tribe raids, Consul Spurius Cassius forged the 493 BC Foedus Cassianum → promised mutual help and equal war spoils"
           },
           {
             "hint": "External safety sparks rift",
-            "bullet": "Rather than crushing beaten Latins."
+            "bullet": "Once Superbus died, patricians stopped fearing plebeian betrayal → harsh lenders quickly turned on common Roman soldiers"
           }
         ],
         "context": [
@@ -1815,27 +1815,27 @@
             "stem": "Once news of Superbus' death arrived, patrician ____________ stopped courting ____________ soldiers and sparked trouble inside Rome."
           }
         ],
-        "watch_out": "Notice the irony."
+        "watch_out": "Notice the irony: Superbus' death in 495 BC saved the Republic from kings, yet immediately worsened life for poor Roman plebeians."
       }
     ],
     "lesson_3_3": [
       {
         "stage": 1,
-        "prose_hash": "1c9fd92d39",
-        "prose_fp": "4b85e983",
+        "prose_hash": "601cd177fd",
+        "prose_fp": "5480a01e",
         "question_hash": "39bcdf0baf",
         "passage": [
           {
             "hint": "Nobles close their ranks",
-            "bullet": "The impact of the foundation of the Republic upon the plebeian and patrician class."
+            "bullet": "After admitting Sabine Appius Claudius Sabinus around 504 BC → patrician families shut outsiders out of their noble circle"
           },
           {
             "hint": "Monopoly on top power",
-            "bullet": "Kings like Servius and Superbus had checked proud clans."
+            "bullet": "Patricians kept every consulship, Senate seat, and priesthood → claimed only their clans could read divine auspices"
           },
           {
             "hint": "Rich plebeians also barred",
-            "bullet": "Ending monarchy gave total control to noble patricians claiming blood ties from Romulus’ first hundred fathers."
+            "bullet": "Both poor farmers and wealthy non-noble plebeians were shut out → faced unwritten laws judged solely by patrician consuls"
           }
         ],
         "context": [
@@ -1862,24 +1862,25 @@
             "stem": "Under noble rule, even wealthy non-noble ____________ stood barred from high office and faced ____________ laws."
           }
         ],
-        "watch_out": "Do not confuse plebeians with only the poorest beggars—many plebeians."
+        "watch_out": "Do not confuse plebeians with only the poorest beggars—many plebeians were wealthy landowners who were still barred from top offices."
       },
       {
         "stage": 2,
-        "prose_hash": "f60bdf525c",
+        "prose_hash": "8ac6c1a126",
+        "prose_fp": "bff23544",
         "question_hash": "be4fac70a6",
         "passage": [
           {
-            "hint": "Unpaid Campaigns, Tributum Tax,",
-            "bullet": "While exiled Tarquinius Superbus still lived."
+            "hint": "Unpaid soldiers buy gear",
+            "bullet": "Citizen-farmers fought summer wars unpaid and bought their own armour → missed harvest while raiders burned their cottages"
           },
           {
-            "hint": "Unpaid Campaigns, Tributum Tax,",
-            "bullet": "Once Superbus died at Cumae in 495 BC, noble care ended right as Sabine, Volscian."
+            "hint": "Wartime taxes trap farmers",
+            "bullet": "Returning to ruined farms, plebeians borrowed at high interest → had to pay seed costs and wartime tributum property tax"
           },
           {
-            "hint": "Unpaid Campaigns, Tributum Tax,",
-            "bullet": "Lenders enforced harsh debt bonds at once without fear."
+            "hint": "Chained by nexum debt",
+            "bullet": "Unable to repay steep loans, ruined farmers fell into nexum → worked in chains inside patrician creditors' private dungeons"
           }
         ],
         "context": [
@@ -1894,38 +1895,37 @@
         ],
         "stems": [
           {
-            "badge": "REGIONAL OR SOCIAL DIVIDE",
-            "stem": "While ____________ favoured ____________, rival groups demanded..."
+            "badge": "UNPAID FARMER SOLDIERS",
+            "stem": "Rome's hoplite army relied on unpaid ____________ who bought their own bronze ____________ while missing summer harvests."
           },
           {
-            "badge": "AVOIDING CRISIS",
-            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+            "badge": "TAX AND LOANS",
+            "stem": "With cottages burned by raiders, poor farmers borrowed at steep interest to buy seed and pay wartime ____________ tax."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Combined with earlier challenges over ____________, this meant..."
+            "badge": "CHAINED DEBT SLAVERY",
+            "stem": "Once Superbus died in ____________, ruined Roman debtors fell into ____________, labouring in chains inside private creditor dungeons."
           }
         ],
-        "watch_out": "",
-        "prose_fp": "655296e6"
+        "watch_out": "Nexum was not just owing money—it physically handed a Roman farmer's body into chains inside his lender's private prison."
       },
       {
         "stage": 3,
-        "prose_hash": "995d2cf4d8",
-        "prose_fp": "cf55b509",
+        "prose_hash": "cd0100fc33",
+        "prose_fp": "d64f5040",
         "question_hash": "94d925ac08",
         "passage": [
           {
             "hint": "Scarred veteran shocks Forum",
-            "bullet": "Anger boiled over in the Roman Forum in 495 BC."
+            "bullet": "A scarred former centurion burst into the 495 BC Forum → showed twenty-eight war wounds alongside fresh creditor whip-marks"
           },
           {
             "hint": "Servilius pauses debt arrests",
-            "bullet": "Bystanders knew a brave former centurion showing twenty-eight chest battle scars beside fresh whip-marks across his back."
+            "bullet": "As Volscian armies attacked, moderate consul Publius Servilius paused debt arrests → grateful debtors enlisted and defeated the Volsci"
           },
           {
             "hint": "Appius re-chains returning heroes",
-            "bullet": "Sabine raids burned his farm, wartime tributum forced loans, and nexum chained him."
+            "bullet": "Hardline consul Appius Claudius Sabinus chained victorious veterans on their return → shattered plebeian trust in the Senate"
           }
         ],
         "context": [
@@ -1956,21 +1956,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "8cc5ac0bb5",
-        "prose_fp": "8f0b43df",
+        "prose_hash": "67fbaacf48",
+        "prose_fp": "44a9b808",
         "question_hash": "485e2baa7c",
         "passage": [
           {
             "hint": "Gallic fire burned records",
-            "bullet": "Testing the nature and origin of the historical evidence for this era shows why scholars read carefully."
+            "bullet": "Livy and Dionysius wrote five hundred years later → blamed the 390 BC Gallic Sack for destroying early records"
           },
           {
             "hint": "Biased noble family speeches",
-            "bullet": "Livy and Dionysius wrote under Augustus five centuries after 509 BC."
+            "bullet": "Later annalists copied boastful noble funeral speeches → praised every Valerius as good and painted every Appius Claudius evil"
           },
           {
             "hint": "Gracchan politics copied back",
-            "bullet": "Livy notes early consul lists clash and blames the c."
+            "bullet": "Writers after 133 BC saw Gracchan land fights → pushed second-century homeless veteran issues back onto fifth-century Rome"
           }
         ],
         "context": [
@@ -2001,21 +2001,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "856356bbb0",
-        "prose_fp": "7f01cd16",
+        "prose_hash": "0e8f949e96",
+        "prose_fp": "63b322be",
         "question_hash": "354069fc90",
         "passage": [
           {
             "hint": "Non-patricians on early lists",
-            "bullet": "Still, stones and ruins confirm real strain around 500–484 BC."
+            "bullet": "Early Fasti Consulares lists include plebeian names before 485 BC → prove patricians closed their monopoly slowly, not in 509 BC"
           },
           {
             "hint": "Temples and trade slump",
-            "bullet": "Early *Fasti Consulares* lists hold non-patrician plebeian names before 485 BC, showing the noble monopoly closed slowly."
+            "bullet": "Temples like Saturn and Ceres match dated archaeology → followed by a drop in Greek pottery imports showing hard times"
           },
           {
             "hint": "Lapis Satricanus proves Valerius",
-            "bullet": "Temple dates for Saturn 497 BC, Castor."
+            "bullet": "Found in 1977, the 500 BC Lapis Satricanus names Poplios Valesios → proves Publius Valerius really existed with armed companions"
           }
         ],
         "context": [
@@ -2042,27 +2042,27 @@
             "stem": "Discovered at Satricum in 1977, the ____________ stone names the armed companions of ____________, proving Publius Valerius was real."
           }
         ],
-        "watch_out": "The Lapis Satricanus proves Publius Valerius was real—yet shows him leading a private clan warband."
+        "watch_out": "The Lapis Satricanus proves Publius Valerius was real—yet shows him leading a private clan warband, not just a neat state office."
       }
     ],
     "lesson_4_1": [
       {
         "stage": 1,
-        "prose_hash": "60b37b67c7",
-        "prose_fp": "5d7020f9",
+        "prose_hash": "a12e382424",
+        "prose_fp": "551594af",
         "question_hash": "8b6f2bc692",
         "passage": [
           {
             "hint": "Levy boycott forces Dictator",
-            "bullet": "Secret meetings filled the Aventine and Esquiline hills in 494 BC."
+            "bullet": "Plebeians boycotted the 494 BC call-up as three enemies attacked → Senate named trusted Manius Valerius Dictator"
           },
           {
             "hint": "Senate blocks debt relief",
-            "bullet": "Refusing call-ups showed the military implications of plebeian revolts and the role of soldiers in those revolts."
+            "bullet": "After ten legions beat all three foes → Appius Claudius led hardline senators to reject freeing veterans from nexum"
           },
           {
             "hint": "Consuls trap troops outside",
-            "bullet": "Ringed by Sabine, Volscian."
+            "bullet": "Valerius resigned in disgust → consuls kept armed legions outside Rome under their military oath to block protests"
           }
         ],
         "context": [
@@ -2093,21 +2093,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "1fbb6f4656",
-        "prose_fp": "68430f5b",
+        "prose_hash": "6a61208c24",
+        "prose_fp": "186801ae",
         "question_hash": "ef865047b0",
         "passage": [
           {
             "hint": "Sicinius stops camp murder",
-            "bullet": "Keeping armed, bitter troops in camp backfired, sparking Sicinius and the First Secession of the Plebeians."
+            "bullet": "Angry soldiers bound by their military oath debated killing consuls → veteran Lucius Sicinius Vellutus stopped them from crime"
           },
           {
             "hint": "March to Mons Sacer",
-            "bullet": "Bound by military oath *sacramentum* to obey consuls, hotheads even talked of killing commanders."
+            "bullet": "Sicinius led legions across the River Anio to Mons Sacer → dug a disciplined camp taking only daily bread"
           },
           {
             "hint": "Artisans leave Rome empty",
-            "bullet": "Veteran Lucius Sicinius Vellutus warned that free liberty could never start with murder."
+            "bullet": "Town workers slipped out to join the soldiers → left terrified patricians inside an unguarded, empty city"
           }
         ],
         "context": [
@@ -2138,21 +2138,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "c48c6fc20b",
-        "prose_fp": "12123333",
+        "prose_hash": "d8d317ca4e",
+        "prose_fp": "aebd2cda",
         "question_hash": "938a7947ff",
         "passage": [
           {
             "hint": "Moderates choose peace talks",
-            "bullet": "Inside halted Rome, shops shut and lords feared enemy attack at any hour."
+            "bullet": "With shops shut and enemies near, moderate senators overruled Appius Claudius → sent ten envoys under Menenius Agrippa"
           },
           {
             "hint": "Fable of the Belly",
-            "bullet": "Calm senators overruled Appius Claudius’ urge to starve the camp."
+            "bullet": "Menenius told of hands and teeth starving the idle belly → every limb grew weak when food stopped flowing"
           },
           {
             "hint": "Soldiers agree to negotiate",
-            "bullet": "Survival needed fair give-and-take from Rome’s fathers."
+            "bullet": "Seeing that Senate and soldiers needed each other to survive → Sicinius agreed to open talks for legal protection"
           }
         ],
         "context": [
@@ -2183,21 +2183,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "4362a6c59c",
-        "prose_fp": "0aa81bd1",
+        "prose_hash": "0c2bf7a07b",
+        "prose_fp": "e5546698",
         "question_hash": "03d5fc2607",
         "passage": [
           {
             "hint": "First Tribunes of Plebs",
-            "bullet": "Peace talks launched Plebeian influence on government."
+            "bullet": "Plebeians elected annual Tribunes closed to patricians → gave ordinary Romans their own leaders including Sicinius"
           },
           {
             "hint": "Rescue and veto powers",
-            "bullet": "Plebeians elected their own yearly officers, two at first and soon five including Sicinius."
+            "bullet": "Tribunes used auxilium to rescue citizens from lictors → used intercessio veto to block unfair magistrate orders"
           },
           {
             "hint": "Sacred protection and Aediles",
-            "bullet": "Having no *fasces*."
+            "bullet": "The lex sacrata oath made tribunes sacrosanct under curse → two Plebeian Aediles guarded archives and grain at Ceres' temple"
           }
         ],
         "context": [
@@ -2228,21 +2228,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "6b5fa66063",
-        "prose_fp": "12e5e084",
+        "prose_hash": "ef7f0c8b6c",
+        "prose_fp": "1719e16d",
         "question_hash": "890a1c2003",
         "passage": [
           {
             "hint": "Secession sparks 492 famine",
-            "bullet": "After 494 BC, change and continuity in patrician and plebeian lives ran side by side."
+            "bullet": "Unploughed fields during the walkout triggered severe famine in 492 BC → left poor plebeians desperate for grain"
           },
           {
             "hint": "Coriolanus attacks with Volsci",
-            "bullet": "Since the power of the patricians relative to the plebeians stayed high."
+            "bullet": "Exiled after demanding plebs give up Tribunes for grain → Coriolanus led Volscian armies right to Rome's gates"
           },
           {
             "hint": "Limits of 494 gains",
-            "bullet": "Unploughed fields during the strike soon brought harsh famine in 492 BC."
+            "bullet": "Veturia and Volumnia shamed Coriolanus back → yet patricians still kept every consulship, unwritten law, and conquered acre"
           }
         ],
         "context": [
@@ -2275,21 +2275,21 @@
     "lesson_4_2": [
       {
         "stage": 1,
-        "prose_hash": "e91a305779",
-        "prose_fp": "19f60c5f",
+        "prose_hash": "cb0ea43301",
+        "prose_fp": "dfa705b9",
         "question_hash": "c223791d0d",
         "passage": [
           {
             "hint": "Spurius Cassius executed",
-            "bullet": "For twenty years after Mons Sacer, rich lords fenced off state ager publicus farmland."
+            "bullet": "Three-time consul Spurius Cassius proposed sharing public land in 486 BC → senators accused him of kingship and executed him"
           },
           {
             "hint": "Patrons rig tribune votes",
-            "bullet": "Beating the Hernici in 486 BC."
+            "bullet": "Patricians sent loyal clientes into the Comitia Curiata → elected tame tribunes to veto colleagues trying to help plebeians"
           },
           {
             "hint": "Mystery death of Genucius",
-            "bullet": "Stirring fear over Latin shares, senators charged Cassius with plotting regnum and executed him in 485 BC."
+            "bullet": "In 473 BC, tribune Gnaeus Genucius was found dead on trial morning → terrified surviving tribunes into silence"
           }
         ],
         "context": [
@@ -2316,25 +2316,25 @@
             "stem": "In 473 BC, land-reform tribune ____________ was found ____________ on trial morning, terrifying every other tribune into silence."
           }
         ],
-        "watch_out": "Notice the trap."
+        "watch_out": "Notice the trap: even though plebeians elected Tribunes after 494 BC, patricians could still rig votes through dependent clientes in the Curiae."
       },
       {
         "stage": 2,
-        "prose_hash": "6872831a53",
-        "prose_fp": "3ea03b99",
+        "prose_hash": "05f79fa41b",
+        "prose_fp": "f6546c78",
         "question_hash": "10f656cf3e",
         "passage": [
           {
             "hint": "Centurion refuses army demotion",
-            "bullet": "Scared tribunes sparked the Volero Publilius uprising and the reforms of 471."
+            "bullet": "Ordered to serve as a common soldier in 473 BC → former centurion Volero Publilius refused demotion and resisted arrest"
           },
           {
             "hint": "Crowd snaps royal fasces",
-            "bullet": "Drafted as a low footman despite past rank as centurion, Volero Publilius refused demotion in 473 BC."
+            "bullet": "Volero hurled back the lictor trying to flog him → angry citizens snapped the fasces and chased consuls indoors"
           },
           {
             "hint": "Elected Tribune for 472",
-            "bullet": "When a lictor moved to strip and whip him."
+            "bullet": "Voters elected Volero Tribune of the Plebs for 472 BC → he chose voting reform instead of bloody revenge"
           }
         ],
         "context": [
@@ -2365,21 +2365,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "234511b590",
-        "prose_fp": "4429d17a",
+        "prose_hash": "2697e26475",
+        "prose_fp": "cbf5fa67",
         "question_hash": "ec939c8200",
         "passage": [
           {
             "hint": "Moving votes to Concilium",
-            "bullet": "Passing up revenge trials, Volero Publilius struck at noble election rigging in 472 BC."
+            "bullet": "Volero moved tribune elections into the Concilium Plebis by home district → barred patricians and ended patron rigging"
           },
           {
             "hint": "Five Tribunes and Aediles",
-            "bullet": "He sought to move tribune votes out of the clan-packed *Comitia Curiata* into the *Concilium Plebis*."
+            "bullet": "Re-elected for 471 BC with Gaius Laetorius → added Aedile elections, plebiscita debates, and five Tribunes of the Plebs"
           },
           {
             "hint": "Senators pick Appius Claudius",
-            "bullet": "Voting by neighbourhood barred nobles and needed no auspices, ending patron control via clientes."
+            "bullet": "Alarmed senators blocked Volero in 472 BC → elected fierce hardliner Appius Claudius as consul to fight back in 471 BC"
           }
         ],
         "context": [
@@ -2406,25 +2406,25 @@
             "stem": "Alarmed by Volero's voting reform, Roman senators elected their fiercest hardliner ____________ as consul for ____________."
           }
         ],
-        "watch_out": "The Lex Publilia of 471 BC did not give plebeians consulships—it."
+        "watch_out": "The Lex Publilia of 471 BC did not give plebeians consulships—it freed their own Tribune elections from patrician patrons and clientes."
       },
       {
         "stage": 4,
-        "prose_hash": "02b1ca44ff",
-        "prose_fp": "eb54369e",
+        "prose_hash": "1eb312a992",
+        "prose_fp": "350a9831",
         "question_hash": "f85ef573ef",
         "passage": [
           {
             "hint": "Generational Claudian hostility",
-            "bullet": "Across decades."
+            "bullet": "Like his father in 495 BC, young Appius Claudius insulted plebeians → clashed head-on with blunt tribune Gaius Laetorius"
           },
           {
             "hint": "Consul and tribune clash",
-            "bullet": "Just as Appius Claudius Sabinus chained veterans in 495 BC and fought Mons Sacer."
+            "bullet": "Appius sent a lictor to arrest Laetorius → Laetorius sent attendants to arrest the consul as plebs seized the Capitol"
           },
           {
             "hint": "Co-consul calms the Senate",
-            "bullet": "In the Forum he jeered plebs and mocked veteran Gaius Laetorius."
+            "bullet": "Calm co-consul Titus Quinctius Capitolinus led Appius inside the Curia → convinced senators to pass the Lex Publilia peacefully"
           }
         ],
         "context": [
@@ -2451,25 +2451,25 @@
             "stem": "Inside the Senate House, Titus Quinctius persuaded frightened senators to let the ____________ pass ____________."
           }
         ],
-        "watch_out": "Notice the contrast in 471 BC."
+        "watch_out": "Notice the contrast in 471 BC: Appius Claudius nearly started street fighting, while moderate co-consul Titus Quinctius saved the peace."
       },
       {
         "stage": 5,
-        "prose_hash": "4f9bddf8ca",
-        "prose_fp": "71ee6f6e",
+        "prose_hash": "6e2abe2f20",
+        "prose_fp": "f5d1dfd9",
         "question_hash": "a7aab5cfc5",
         "passage": [
           {
             "hint": "Soldiers stage passive mutiny",
-            "bullet": "Stung in the Forum, Appius Claudius drove his troops hard against the Volsci."
+            "bullet": "To deny hated Appius a triumph against the Volsci → Roman soldiers threw weapons away and retreated to camp"
           },
           {
             "hint": "Appius inflicts brutal decimation",
-            "bullet": "Refusing hated Appius a triumph, his troops ran a passive mutiny."
+            "bullet": "Outside Rome's provocatio zone, Appius beheaded centurions → executed every tenth soldier by lot in brutal decimation"
           },
           {
             "hint": "Prosecuted and dies proud",
-            "bullet": "Lined up for war, they dropped standards, tossed spears down."
+            "bullet": "Tribunes put Appius on trial in 470 BC → refusing to beg for mercy, he died before judgment day"
           }
         ],
         "context": [
@@ -2502,21 +2502,21 @@
     "lesson_4_3": [
       {
         "stage": 1,
-        "prose_hash": "54ca19890c",
-        "prose_fp": "98aa6647",
+        "prose_hash": "45f4e0364c",
+        "prose_fp": "f2e8d8fd",
         "question_hash": "88c885c4ae",
         "passage": [
           {
             "hint": "Demand for written laws",
-            "bullet": "From 462 to 449 BC, Rome saw the Decemvirates, Second Secession and Twelve Tables."
+            "bullet": "In 462 BC, Tribune Terentilius Harsa demanded written laws → envoys later sailed to Athens to study Solon's code"
           },
           {
             "hint": "Ten patrician lawgivers chosen",
-            "bullet": "Tired of arbitrary consular rulings, Tribune Gaius Terentilius Harsa sought written laws in 462 BC."
+            "bullet": "Rome paused consuls and tribunes in 451 BC → appointed the First Decemvirate under seemingly gentle Appius Claudius Crassus"
           },
           {
             "hint": "Ten fair law tables",
-            "bullet": "Raising Tribunes to ten in 457 BC."
+            "bullet": "Rotating twelve fasces fairly, they published Ten Tables → citizens voted a Second Decemvirate in 450 BC to finish"
           }
         ],
         "context": [
@@ -2543,25 +2543,25 @@
             "stem": "Sharing twelve fasces fairly, the ten men published ____________ covering theft and debt, prompting a vote for a ____________."
           }
         ],
-        "watch_out": "Notice the trap."
+        "watch_out": "Notice the trap: citizens willingly suspended Tribunes and consuls in 451 BC because the First Decemvirate ruled fairly at first."
       },
       {
         "stage": 2,
-        "prose_hash": "54002036c4",
-        "prose_fp": "20e5592c",
+        "prose_hash": "fe796b99b0",
+        "prose_fp": "fea51f72",
         "question_hash": "63f5d2379a",
         "passage": [
           {
             "hint": "Ten Tarquins refuse exit",
-            "bullet": "Running the 450 BC vote, Appius Claudius Crassus stacked the Second Decemvirate with loyal allies."
+            "bullet": "In 450 BC Appius Crassus packed the Second Decemvirate → paraded 120 armed lictors, banned intermarriage, and kept power"
           },
           {
             "hint": "Murder and rigged trial",
-            "bullet": "All ten marched behind 120 lictors carrying axes like \"ten Tarquins\"."
+            "bullet": "Decemvirs murdered outspoken hero Siccius Dentatus → Appius rigged a fake slavery ruling to seize plebeian girl Verginia"
           },
           {
             "hint": "Father kills daughter Verginia",
-            "bullet": "Closed trials crushed plebs without appeal."
+            "bullet": "To save her freedom, centurion father Lucius Verginius stabbed Verginia → rode straight to the army at Mount Algidus"
           }
         ],
         "context": [
@@ -2592,21 +2592,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "a0b25e1985",
-        "prose_fp": "9e21c9e1",
+        "prose_hash": "9281ea2961",
+        "prose_fp": "c0876911",
         "question_hash": "346d0f3933",
         "passage": [
           {
             "hint": "Two armies march home",
-            "bullet": "Raising bloody hands before stunned troops at Mount Algidus."
+            "bullet": "Roused by Verginius and Icilius, both frontier legions marched back → occupied Rome's Aventine Hill in united defiance"
           },
           {
             "hint": "Refusing talks with tyrants",
-            "bullet": "Raising their standards, legions marched home onto Rome’s Aventine Hill."
+            "bullet": "Soldiers trusted only patrician critics Valerius Potitus and Horatius Barbatus → refused to deal with stubborn Decemvirs"
           },
           {
             "hint": "Ghost town forces abdication",
-            "bullet": "Two whole camps stood together against tyranny."
+            "bullet": "Both armies and civilians marched across the Anio to Mons Sacer → terrified senators forced the Decemvirs to resign"
           }
         ],
         "context": [
@@ -2637,21 +2637,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "68c8cdac7f",
-        "prose_fp": "17487c91",
+        "prose_hash": "e076ca4369",
+        "prose_fp": "8e0ed77d",
         "question_hash": "9a76aadc3e",
         "passage": [
           {
             "hint": "Valerio-Horatian laws 449 BC",
-            "bullet": "Bringing back ten tribunes, new consuls passed the Valerio-Horatian laws and the reforms of the 440s."
+            "bullet": "Valerius and Horatius restored Tribunes and provocatio by law → made plebiscita binding and mounted the bronze Twelve Tables"
           },
           {
             "hint": "Intermarriage and consular tribunes",
-            "bullet": "Valerius and Horatius 449 BC made *plebiscita* binding, outlawed offices exempt from provocatio appeal."
+            "bullet": "In 445 BC Lex Canuleia allowed patrician-plebeian marriage → 444 BC compromise created Military Tribunes with Consular Power"
           },
           {
             "hint": "Patrician Censors guard power",
-            "bullet": "They filed Senate acts at Ceres’ shrine and hung."
+            "bullet": "Patricians kept citizen lists under new Censors in 443 BC → 440 BC famine soon tested fragile Roman unity"
           }
         ],
         "context": [
@@ -2678,25 +2678,25 @@
             "stem": "Patricians kept control of citizen rolls under new ____________ in 443 BC before a severe ____________ struck in 440 BC."
           }
         ],
-        "watch_out": "Plebeians still did not become Consuls in 444 BC—Military Tribunes with."
+        "watch_out": "Plebeians still did not become Consuls in 444 BC—Military Tribunes with Consular Power were a compromise while patricians kept the Censors."
       },
       {
         "stage": 5,
-        "prose_hash": "9b7591bdb5",
-        "prose_fp": "cacca799",
+        "prose_hash": "4e5704c2de",
+        "prose_fp": "4e4cc45f",
         "question_hash": "b8e7fa1204",
         "passage": [
           {
             "hint": "Schoolboys memorised real laws",
-            "bullet": "Testing the nature and origin of the historical evidence for."
+            "bullet": "Although the 390 BC Gallic fire melted the bronzes → Cicero's generation still memorised harsh fifth-century Twelve Tables clauses"
           },
           {
             "hint": "Drama copies 509 BC",
-            "bullet": "Even though the 390 BC Gallic fire melted the original tablets."
+            "bullet": "Verginia's knife tragedy mirrors Lucretia in 509 BC → shows Livy shaped stories using neat repeating patterns"
           },
           {
             "hint": "Later laws copied back",
-            "bullet": "Crisp early Latin rules on thirty-day debt grace, 15-pound chains, and *paterfamilias* rights prove genuine codification."
+            "bullet": "Making plebiscita binding on all Romans in 449 BC → likely copies the much later 287 BC Lex Hortensia"
           }
         ],
         "context": [
@@ -2723,7 +2723,7 @@
             "stem": "Historians suspect the 449 BC rule making ____________ binding on everyone actually copies the later 287 BC ____________."
           }
         ],
-        "watch_out": "Even when Livy exaggerates Verginia's drama."
+        "watch_out": "Even when Livy exaggerates Verginia's drama, the harsh Latin clauses of the Twelve Tables prove written laws were genuinely passed."
       }
     ]
   }

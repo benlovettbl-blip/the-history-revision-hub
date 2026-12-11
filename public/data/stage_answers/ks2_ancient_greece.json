@@ -7,15 +7,15 @@
         "passage": [
           {
             "hint": "Mainland barriers",
-            "bullet": "Long ago in Ancient Greece, two Bronze Age peoples thrived by blue seas."
+            "bullet": "Steep mountains sliced mainland Greece into narrow valleys → slow mountain tracks kept towns apart"
           },
           {
             "hint": "Scattered coastline",
-            "bullet": "On Crete, Minoan sailors built bright palaces and sailed trade ships."
+            "bullet": "Over a thousand Aegean islands lay scattered offshore → separating towns across open water"
           },
           {
             "hint": "Independent towns",
-            "bullet": "Later, Mycenaean kings built stone forts behind the Lion Gate."
+            "bullet": "Towns formed rival poleis like Athens and Sparta → guarding their own laws and coins"
           }
         ],
         "context": [
@@ -43,8 +43,8 @@
           }
         ],
         "watch_out": "Ancient Greece was never one single united country under one king—it was a patchwork of rival independent city-states called poleis.",
-        "prose_hash": "8a378a204a",
-        "prose_fp": "3ba8de1f",
+        "prose_hash": "cfc78050ad",
+        "prose_fp": "abe67c87",
         "question_hash": "81f285754f"
       },
       {
@@ -52,15 +52,15 @@
         "passage": [
           {
             "hint": "Hilltop stronghold",
-            "bullet": "Rival Greek towns argued often, yet almost every polis shared two spots."
+            "bullet": "Walled Acropolis rose high above town roofs → sheltered families safely whenever enemy armies attacked"
           },
           {
             "hint": "Sacred skyline",
-            "bullet": "Above houses rose a walled hill called the Acropolis, meaning high city."
+            "bullet": "Citizens built marble temples atop the Acropolis → honoured the patron god protecting their polis"
           },
           {
             "hint": "Lowland marketplace",
-            "bullet": "Folk ran behind thick stone walls in danger."
+            "bullet": "Sunny lowland Agora hosted food and pottery stalls → men gathered daily to debate laws"
           }
         ],
         "context": [
@@ -88,8 +88,8 @@
           }
         ],
         "watch_out": "Do not mix up the two Greek names. The Acropolis was the high temple hill, while the Agora was the open marketplace below.",
-        "prose_hash": "254b0fe22c",
-        "prose_fp": "7553975e",
+        "prose_hash": "420076ac8e",
+        "prose_fp": "34a99283",
         "question_hash": "421c29c07b"
       },
       {
@@ -97,15 +97,15 @@
         "passage": [
           {
             "hint": "Shared identity",
-            "bullet": "Across hills and waves, Greeks called themselves Hellenes of one kin."
+            "bullet": "Greeks called themselves Hellenes → spoke one shared language and worshipped the same Olympian gods"
           },
           {
             "hint": "Written signs",
-            "bullet": "Greeks shared one tongue and worshipped the same gods."
+            "bullet": "Greeks adapted Phoenician signs into a twenty-four-letter alphabet → vowels let towns carve readable laws"
           },
           {
             "hint": "Overseas cargo",
-            "bullet": "Near 800 BC, sailors turned Phoenician signs into the twenty-four-letter Greek alphabet."
+            "bullet": "Ships exported olive oil and painted jars → brought home vital wheat for rocky towns"
           }
         ],
         "context": [
@@ -133,8 +133,8 @@
           }
         ],
         "watch_out": "Ancient Greeks did not call themselves Greeks—they called themselves Hellenes and named their homeland Hellas, sharing culture rather than one government.",
-        "prose_hash": "704bde44c4",
-        "prose_fp": "717d1d26",
+        "prose_hash": "38b02a2c46",
+        "prose_fp": "8582045c",
         "question_hash": "5e1771c09c"
       }
     ],
@@ -144,15 +144,15 @@
         "passage": [
           {
             "hint": "Hillside voting",
-            "bullet": "Near 508 BC, men in port Athens tried demokratia, meaning people-power!"
+            "bullet": "Adult male citizens met on the Pnyx hill → voted by hand on every law"
           },
           {
             "hint": "Checks on power",
-            "bullet": "Instead of obeying kings, male citizens climbed the rocky Pnyx hill often to speak and vote on laws."
+            "bullet": "Ostrakon shards banished bossy leaders → kleroterion machines picked five hundred jurors fairly by chance"
           },
           {
             "hint": "Excluded residents",
-            "bullet": "Voters scratched bossy men's names on broken ostrakon pot shards to send them away for ten years."
+            "bullet": "Athenian democracy barred women, enslaved people, and foreign metics → most adults had zero vote"
           }
         ],
         "context": [
@@ -180,8 +180,8 @@
           }
         ],
         "watch_out": "Athenian democracy was very different from modern voting. Citizens voted on laws in person, but women, enslaved people, and foreigners could not vote.",
-        "prose_hash": "f06dc6ff32",
-        "prose_fp": "f152eae6",
+        "prose_hash": "6b387f1533",
+        "prose_fp": "70077ce1",
         "question_hash": "bbd94d8d68"
       },
       {
@@ -189,15 +189,15 @@
         "passage": [
           {
             "hint": "Army leadership",
-            "bullet": "Far inland below snowy Mount Taygetos lay stern Sparta."
+            "bullet": "Two kings ruled beside older nobles → Sparta prized strict obedience over open debate"
           },
           {
             "hint": "Forced farm labour",
-            "bullet": "Spartans cared scant for speeches, coins, or stages."
+            "bullet": "Conquered helots worked the fields → freed Spartan citizen men to train full-time for war"
           },
           {
             "hint": "Childhood barracks",
-            "bullet": "Citizens prized iron willpower and crisp obedience."
+            "bullet": "Seven-year-old boys entered the harsh agoge → went barefoot, slept on reeds, and practised stealth"
           }
         ],
         "context": [
@@ -225,8 +225,8 @@
           }
         ],
         "watch_out": "Sparta did not have just one all-powerful king. Two kings ruled side by side with a council of older nobles.",
-        "prose_hash": "a4762c712d",
-        "prose_fp": "f9b6d493",
+        "prose_hash": "02c1aafe78",
+        "prose_fp": "fbc619a8",
         "question_hash": "285a2b1d21"
       },
       {
@@ -234,15 +234,15 @@
         "passage": [
           {
             "hint": "Athenian indoors",
-            "bullet": "Childhood looked worlds apart between Athens and Sparta!"
+            "bullet": "Athenian girls rarely attended school → stayed indoors learning weaving under male guardians"
           },
           {
             "hint": "Outdoor athletics",
-            "bullet": "Rich Athenian boys paid tutors for reading, shapes, songs, pipes, and sport."
+            "bullet": "Spartan girls trained outdoors in running and wrestling → fit mothers raised strong soldiers"
           },
           {
             "hint": "Land and voice",
-            "bullet": "Athenian girls, though, rarely sat in class, learning spinning, wool weaving, and home tasks indoors under fathers."
+            "bullet": "Husbands lived in barracks → Spartan women owned land, ran estates, and spoke publicly"
           }
         ],
         "context": [
@@ -270,8 +270,8 @@
           }
         ],
         "watch_out": "Do not assume Athens gave women more freedom. Spartan women could own land and exercise outdoors, unlike Athenian women.",
-        "prose_hash": "e6bfc6a87f",
-        "prose_fp": "e21c2f5e",
+        "prose_hash": "7d66379424",
+        "prose_fp": "77278cb5",
         "question_hash": "41b4057826"
       }
     ],
@@ -281,15 +281,15 @@
         "passage": [
           {
             "hint": "Mountain rulers",
-            "bullet": "Faith touched each hour of Greek life!"
+            "bullet": "Twelve Olympian gods ruled from Mount Olympus → governing forces like thunder, seas, and wisdom"
           },
           {
             "hint": "Marble god-homes",
-            "bullet": "People held twelve deathless gods ruled from snowy Mount Olympus."
+            "bullet": "Cities built marble temples like the Parthenon → sheltered towering statues of their patron god"
           },
           {
             "hint": "Open-air offerings",
-            "bullet": "Zeus threw bolts beside Queen Hera while Poseidon shook seas."
+            "bullet": "Worshippers gathered outdoors at stone altars → poured wine and burned meat offerings for gods"
           }
         ],
         "context": [
@@ -317,8 +317,8 @@
           }
         ],
         "watch_out": "Greek temples like the Parthenon were not churches for big crowds. They held the god’s statue, while people worshipped at outdoor altars.",
-        "prose_hash": "dbd1733e45",
-        "prose_fp": "55633650",
+        "prose_hash": "cbce605e10",
+        "prose_fp": "c04c72bf",
         "question_hash": "7e188b9cca"
       },
       {
@@ -326,15 +326,15 @@
         "passage": [
           {
             "hint": "Sacred mountain advice",
-            "bullet": "Ahead of wars or sails, kings climbed high Delphi to ask Apollo's Oracle shrine."
+            "bullet": "Generals and sailors climbed Delphi before big decisions → priestess Pythia spoke Apollo’s mysterious riddles"
           },
           {
             "hint": "Spoken hero tales",
-            "bullet": "Inside, priestess Pythia spoke strange clues!"
+            "bullet": "Poets chanted myths of Heracles and Odysseus → taught bravery and wit through monster quests"
           },
           {
             "hint": "Everyday pottery art",
-            "bullet": "Chiefs weighed every riddle carefully before leading troops out."
+            "bullet": "Potters painted black-figure and red-figure myths on jars → brought hero stories to supper tables"
           }
         ],
         "context": [
@@ -362,8 +362,8 @@
           }
         ],
         "watch_out": "The Pythia at Delphi never gave plain yes-or-no instructions—she spoke puzzling riddles from Apollo that kings and generals could easily misread.",
-        "prose_hash": "e8a6760bb7",
-        "prose_fp": "268be52e",
+        "prose_hash": "fa9d5f2c75",
+        "prose_fp": "d1951c1c",
         "question_hash": "e59bb2d218"
       },
       {
@@ -371,15 +371,15 @@
         "passage": [
           {
             "hint": "Peace for travel",
-            "bullet": "Faith also built Earth's greatest games!"
+            "bullet": "Messengers declared a Sacred Truce across Greece → paused wars so athletes travelled safely"
           },
           {
             "hint": "Religious sport",
-            "bullet": "Every four summers from 776 BC, Greeks met at Olympia for Zeus at the Ancient Olympic Games."
+            "bullet": "Athletes swore fair-play oaths to Zeus → raced barefoot and competed in wrestling and chariots"
           },
           {
             "hint": "Shared honour",
-            "bullet": "Runners carried word of a Sacred Truce so fighting stopped across Greece and crowds came safe."
+            "bullet": "Winners wore a wild-olive kotinos crown → earned lasting glory for their home polis"
           }
         ],
         "context": [
@@ -407,8 +407,8 @@
           }
         ],
         "watch_out": "Do not confuse Olympia with Mount Olympus. The Olympic Games happened in a valley in southern Greece, and winners wore olive wreaths.",
-        "prose_hash": "6fde150554",
-        "prose_fp": "efd45b4d",
+        "prose_hash": "ed8b5880f9",
+        "prose_fp": "aba82aa2",
         "question_hash": "d946d999c9"
       }
     ],
@@ -418,15 +418,15 @@
         "passage": [
           {
             "hint": "Armoured wall",
-            "bullet": "East across sea waves, King Darius I ruled Persia's vast realm."
+            "bullet": "Athenian citizen hoplites locked bronze shields and spears together → formed an unbroken fighting phalanx"
           },
           {
             "hint": "Surprise charge",
-            "bullet": "In 490 BC, Darius sent warships to punish Athens for aiding rebel towns."
+            "bullet": "Greek phalanx charged fast across Marathon plain → smashed lighter Persian archers at close range"
           },
           {
             "hint": "Victory run",
-            "bullet": "Persian bowmen landed on flat Marathon north of Athens."
+            "bullet": "Legend says Pheidippides ran twenty-six miles to warn Athens → inspired today’s long-distance marathon race"
           }
         ],
         "context": [
@@ -454,8 +454,8 @@
           }
         ],
         "watch_out": "Spartan soldiers did not win the Battle of Marathon in 490 BC—Athenian citizen hoplites defeated Darius’s Persians before Sparta’s army arrived.",
-        "prose_hash": "d44dcef7c6",
-        "prose_fp": "01d7c34a",
+        "prose_hash": "31b8e4de53",
+        "prose_fp": "235c0d5d",
         "question_hash": "c57381b912"
       },
       {
@@ -463,15 +463,15 @@
         "passage": [
           {
             "hint": "Natural bottleneck",
-            "bullet": "Ten years on in 480 BC, Darius's son King Xerxes led a huge host south to take Greece."
+            "bullet": "Steep cliffs and crashing sea squeezed Thermopylae narrow → cancelled out King Xerxes’s huge numbers"
           },
           {
             "hint": "Spartan discipline",
-            "bullet": "Rival Greek towns joined hands at last to shield their homes."
+            "bullet": "Leonidas’s Spartans and Greek allies locked shields → held off elite Immortals for three days"
           },
           {
             "hint": "Betrayed rear path",
-            "bullet": "Spartan King Leonidas marched to block the tight cliff pass at Thermopylae."
+            "bullet": "A traitor showed Xerxes a mountain track → Leonidas stayed behind so Greek allies escaped"
           }
         ],
         "context": [
@@ -499,8 +499,8 @@
           }
         ],
         "watch_out": "Thermopylae was a Persian victory, not a Greek win. The 300 Spartans did not fight alone; thousands of Greek allies guarded the pass too.",
-        "prose_hash": "5389a8b6a5",
-        "prose_fp": "4d6ff144",
+        "prose_hash": "56cd78902b",
+        "prose_fp": "ce969086",
         "question_hash": "cf5d229bed"
       },
       {
@@ -508,15 +508,15 @@
         "passage": [
           {
             "hint": "False message",
-            "bullet": "Persian troops burned empty Athens after townsfolk sailed away."
+            "bullet": "Themistocles sent Xerxes a trick message → lured the Persian fleet into narrow Salamis"
           },
           {
             "hint": "Jammed sea channel",
-            "bullet": "Sharp sea chief Themistocles trusted fast wooden ships called triremes."
+            "bullet": "Narrow strait jammed Persian warships together → crowded crews crashed without room to turn"
           },
           {
             "hint": "Warship design",
-            "bullet": "Each sleek trireme held 170 rowers along three decks, capped by a fierce bronze sea ram."
+            "bullet": "Fast triremes rowed by 170 oarsmen → smashed trapped Persian hulls with waterline bronze rams"
           }
         ],
         "context": [
@@ -544,8 +544,8 @@
           }
         ],
         "watch_out": "Greek triremes did not have cannons or gunpowder. Three rows of oarsmen rowed fast to smash enemy ships with a bronze ram.",
-        "prose_hash": "c128230e8a",
-        "prose_fp": "4325fcf7",
+        "prose_hash": "990114e319",
+        "prose_fp": "818eb35b",
         "question_hash": "f1228ebc59"
       }
     ],
@@ -555,15 +555,15 @@
         "passage": [
           {
             "hint": "Hillside acoustics",
-            "bullet": "Free of Persia, Greece bloomed with plays and fresh thoughts."
+            "bullet": "Curved hillside stone rows at Epidaurus → carried actors’ whispers clearly to fourteen thousand spectators"
           },
           {
             "hint": "Masks and genres",
-            "bullet": "Masons carved curved stone seats into sunny hills, like Epidaurus."
+            "bullet": "Actors wore bold wide-mouthed masks → back rows spotted sad tragedies and funny comedies"
           },
           {
             "hint": "Tickets for all",
-            "bullet": "Rows held 14,000 folk beneath blue skies, carrying quiet whispers clear to top steps!"
+            "bullet": "City coin tokens let poor citizens attend → everyone watched and debated justice together"
           }
         ],
         "context": [
@@ -591,8 +591,8 @@
           }
         ],
         "watch_out": "Ancient Greek theatres had no roofs, electric lights, or women actors. Men wore painted masks in daylight to play every role.",
-        "prose_hash": "afb2ee4f2a",
-        "prose_fp": "24e4cb5e",
+        "prose_hash": "b0028cd2d7",
+        "prose_fp": "c6853294",
         "question_hash": "bebbe6c2fe"
       },
       {
@@ -600,15 +600,15 @@
         "passage": [
           {
             "hint": "Questioning habits",
-            "bullet": "Inside busy Athens, wise teachers called philosophers lovers of wisdom asked how folk should live."
+            "bullet": "Barefoot Socrates questioned citizens daily in the Agora → pushed Athenians to test unproven beliefs"
           },
           {
             "hint": "Courage for truth",
-            "bullet": "Barefoot Socrates walked daily through the Agora asking sharp questions that tested folk's views."
+            "bullet": "Condemned by jurors in 399 BC, Socrates drank poison → refused to abandon honest questioning"
           },
           {
             "hint": "Observing nature",
-            "bullet": "In 399 BC, angry jurors voted him guilty, yet he drank poison bravely."
+            "bullet": "Aristotle observed and grouped hundreds of plants and animals → built early roots for science"
           }
         ],
         "context": [
@@ -636,8 +636,8 @@
           }
         ],
         "watch_out": "Socrates never wrote a single book himself. We know his questioning style because his pupil Plato wrote down their talks.",
-        "prose_hash": "bfe2af88be",
-        "prose_fp": "d610234f",
+        "prose_hash": "c062a85ef5",
+        "prose_fp": "fd113bf2",
         "question_hash": "703102bbd6"
       },
       {
@@ -645,15 +645,15 @@
         "passage": [
           {
             "hint": "Bedside medicine",
-            "bullet": "Long before science, sick folk blamed angry gods and begged magic cures."
+            "bullet": "Hippocrates studied natural symptoms and bedside notes → replaced magic cures with careful observation"
           },
           {
             "hint": "Doctors' promise",
-            "bullet": "On Kos island, doctor Hippocrates taught clear new rules."
+            "bullet": "Hippocrates’s ethical Oath bound doctors to help patients → shaped medical duty for centuries"
           },
           {
             "hint": "Shapes and levers",
-            "bullet": "He checked body signs and kept neat bed notes, praising clean food, fresh air, and the Hippocratic Oath."
+            "bullet": "Pythagoras and Euclid unlocked triangle and geometry rules → Archimedes mastered levers and water displacement"
           }
         ],
         "context": [
@@ -681,8 +681,8 @@
           }
         ],
         "watch_out": "Hippocrates did not know about modern germs. His breakthrough was studying real body symptoms instead of blaming angry gods.",
-        "prose_hash": "ee0cdbb764",
-        "prose_fp": "4b50d92e",
+        "prose_hash": "a79417e9db",
+        "prose_fp": "37b9b2f2",
         "question_hash": "9729f05f03"
       }
     ],
@@ -692,15 +692,15 @@
         "passage": [
           {
             "hint": "Northern springboard",
-            "bullet": "North of old Greek towns rose steep Macedon."
+            "bullet": "Crowned king of Macedon in 336 BC → young Alexander united Greece before marching east"
           },
           {
             "hint": "Unbeaten campaigns",
-            "bullet": "There, Aristotle taught young prince Alexander science and tales."
+            "bullet": "Bold cavalry charges rode undefeated for eleven years → conquered Egypt, Persia, and north-west India"
           },
           {
             "hint": "Cultural blending",
-            "bullet": "Boy Alexander also tamed a wild black warhorse named Bucephalus."
+            "bullet": "New Alexandria cities mixed Greek speech with eastern customs → created the connected Hellenistic world"
           }
         ],
         "context": [
@@ -728,8 +728,8 @@
           }
         ],
         "watch_out": "Alexander the Great was not born in Athens or Sparta. He ruled the northern kingdom of Macedon before uniting Greece.",
-        "prose_hash": "7998fe06f3",
-        "prose_fp": "6406a4a0",
+        "prose_hash": "8363927256",
+        "prose_fp": "8588a579",
         "question_hash": "bb3dc81d89"
       },
       {
@@ -737,15 +737,15 @@
         "passage": [
           {
             "hint": "Egyptian wonder-port",
-            "bullet": "Egypt's port of Alexandria gleamed with its white Pharos Lighthouse."
+            "bullet": "Alexandria’s Great Library held vast papyrus scrolls → scholars studied stars, maps, and Euclid’s geometry"
           },
           {
             "hint": "Military conquest",
-            "bullet": "Inside its Great Library, scholars stored stacks of fine papyrus scrolls."
+            "bullet": "Roman legions conquered mainland Greece in 146 BC → ended independent rule for old poleis"
           },
           {
             "hint": "Cultural admiration",
-            "bullet": "Thinkers from afar read stars, maps, and Euclid's shape rules in Greek."
+            "bullet": "Dazzled Romans copied marble statues, hired Greek tutors, and matched their own gods to Olympians"
           }
         ],
         "context": [
@@ -773,8 +773,8 @@
           }
         ],
         "watch_out": "Alexandria’s Great Library and Lighthouse stood in Egypt, not mainland Greece. Roman conquest spread Greek ideas instead of wiping them out.",
-        "prose_hash": "7bea628f05",
-        "prose_fp": "699f91ad",
+        "prose_hash": "b290c91a0a",
+        "prose_fp": "51c7f6d5",
         "question_hash": "4db1b4a7f9"
       },
       {
@@ -782,15 +782,15 @@
         "passage": [
           {
             "hint": "Law and voting",
-            "bullet": "Two thousand years on, Ancient Greece's rich legacy still shapes daily life."
+            "bullet": "Modern elections and twelve-person courtroom juries → echo Athens’s bold experiments in citizen democracy"
           },
           {
             "hint": "Words and buildings",
-            "bullet": "When citizens mark ballots or sit on juries, they echo Athenian democracy."
+            "bullet": "Everyday English words like school and planet join Doric, Ionic, and Corinthian columns on public buildings"
           },
           {
             "hint": "Revived games",
-            "bullet": "English words grew straight from Greek: school, dinosaur, planet, music, theatre, and history!"
+            "bullet": "Fourteen nations gathered in Athens in 1896 → revived Olympia’s festival as the Modern Olympics"
           }
         ],
         "context": [
@@ -818,8 +818,8 @@
           }
         ],
         "watch_out": "Modern democracy improved on ancient Athens instead of copying it. Today all adults can vote for leaders, not just free men.",
-        "prose_hash": "f06c5fe61f",
-        "prose_fp": "c680334c",
+        "prose_hash": "8e5fdde8f3",
+        "prose_fp": "0f512797",
         "question_hash": "12c2591471"
       }
     ]

@@ -237,17 +237,17 @@ export default {
           "explanation": "Sir Henry McMahon promised British backing for Arab independence in return for an uprising against Ottoman rule."
         },
         {
-          "stage": 1,
+          "stage": 2,
           "question": "In the 1915–1916 McMahon-Hussein Correspondence, what did the British government promise to Sharif Hussein of Mecca in exchange for an Arab revolt against the Ottoman Empire?",
           "q": "In the 1915–1916 McMahon-Hussein Correspondence, what did the British government promise to Sharif Hussein of Mecca in exchange for an Arab revolt against the Ottoman Empire?",
           "options": [
             "Direct British colonial rule over Mecca and Medina",
-            "British backing for an independent Arab state",
+            "British support for an independent Arab state across the Middle East",
             "An immediate partition of Palestine between Arabs and Zionists",
             "Financial subsidies in exchange for Arab neutrality in World War One"
           ],
-          "answer": "British backing for an independent Arab state",
-          "a": "British backing for an independent Arab state",
+          "answer": "British support for an independent Arab state across the Middle East",
+          "a": "British support for an independent Arab state across the Middle East",
           "explanation": "Sir Henry McMahon promised British backing for Arab independence to persuade Sharif Hussein to launch the Arab Revolt against the Ottoman Turks during the First World War."
         },
         {
@@ -316,13 +316,13 @@ export default {
           "question": "Why did Britain’s 1917 pledge to Zionists trigger violent clashes inside Mandatory Palestine?",
           "q": "Why did Britain’s 1917 pledge to Zionists trigger violent clashes inside Mandatory Palestine?",
           "options": [
-            "Jewish homeland immigration clashed with rights of Arab locals over 90% strong",
+            "Promoting Jewish immigration clashed with protecting civil rights of an Arab majority",
             "League of Nations officials banned both Jewish land sales and Arab farming completely",
             "British troops expelled all European refugees immediately upon capturing Jerusalem in 1917",
             "Zionist settlers refused to buy farmland from wealthy absentee landlords under the Mandate"
           ],
-          "answer": "Jewish homeland immigration clashed with rights of Arab locals over 90% strong",
-          "a": "Jewish homeland immigration clashed with rights of Arab locals over 90% strong",
+          "answer": "Promoting Jewish immigration clashed with protecting civil rights of an Arab majority",
+          "a": "Promoting Jewish immigration clashed with protecting civil rights of an Arab majority",
           "explanation": "Supporting a Jewish national home through immigration threatened Palestinian Arab majority rule and displaced tenant farmers."
         },
         {
@@ -863,13 +863,13 @@ export default {
         {
           "title": "The McMahon-Hussein Correspondence",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> For four centuries, Arab lands in the Middle East lay under the Turkish **Ottoman Empire**. When Turkish armies joined Germany in 1914, they threatened Egypt’s **Suez Canal**, Britain’s sea **chokepoint** to India. Desperate to guard that waterway, Sir **Henry McMahon** wrote in secret from Cairo to Sharif Hussein in Mecca.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> McMahon pledged British backing for an independent Arab state if Arabs rose against Turkish rule. Trusting Palestine lay inside that promise, Arab fighters launched the **Arab Revolt** in June 1916. Yet McMahon slipped vague border limits into his letters, leaving a bitter dispute over what land Britain had pledged.</p>"
+            "<span class=\"para-ref\">[1.1]</span> For over four centuries, the Middle East lay under the rule of the Turkish **Ottoman Empire**. When Ottoman leaders joined Imperial Germany in 1914, Turkish armies threatened the **Suez Canal** in Egypt, Britain’s vital sea link to India. Desperate to guard that waterway, Sir **Henry McMahon**, the British High Commissioner in Cairo, wrote secretly to Sharif Hussein, the Arab ruler of Mecca.",
+            "<span class=\"para-ref\">[1.2]</span> McMahon promised British support for an independent Arab state across the Middle East in return for an armed rising against Ottoman rule. Trusting that Palestine formed part of this promised land, Arab fighters launched the **Arab Revolt** in June 1916. However, McMahon slipped vague geographical exceptions into his letters. Those blurred lines sparked a bitter dispute over whether Britain had pledged Palestine to the Arabs."
           ],
           "act": 1,
           "act_title": "Stage 1: The McMahon-Hussein Correspondence — Why did Arabs believe Britain promised them independent sovereignty in 1915?",
           "theme_heading": "The McMahon-Hussein Correspondence",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> For four centuries, Arab lands in the Middle East lay under the Turkish **Ottoman Empire**. When Turkish armies joined Germany in 1914, they threatened Egypt’s **Suez Canal**, Britain’s sea **chokepoint** to India. Desperate to guard that waterway, Sir **Henry McMahon** wrote in secret from Cairo to Sharif Hussein in Mecca.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> McMahon pledged British backing for an independent Arab state if Arabs rose against Turkish rule. Trusting Palestine lay inside that promise, Arab fighters launched the **Arab Revolt** in June 1916. Yet McMahon slipped vague border limits into his letters, leaving a bitter dispute over what land Britain had pledged.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> For over four centuries, the Middle East lay under the rule of the Turkish **Ottoman Empire**. When Ottoman leaders joined Imperial Germany in 1914, Turkish armies threatened the **Suez Canal** in Egypt, Britain’s vital sea link to India. Desperate to guard that waterway, Sir **Henry McMahon**, the British High Commissioner in Cairo, wrote secretly to Sharif Hussein, the Arab ruler of Mecca.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> McMahon promised British support for an independent Arab state across the Middle East in return for an armed rising against Ottoman rule. Trusting that Palestine formed part of this promised land, Arab fighters launched the **Arab Revolt** in June 1916. However, McMahon slipped vague geographical exceptions into his letters. Those blurred lines sparked a bitter dispute over whether Britain had pledged Palestine to the Arabs.</p>",
           "sources": [
             {
               "id": "cme_l1_source_a",
@@ -903,18 +903,18 @@ export default {
           "image_alt": "Arab Revolt camel-mounted flag-bearer carrying the Sharifian banner alongside armed Arab fighters in the Hejaz desert, July 1917",
           "caption": "An Arab Revolt camel-mounted standard-bearer carries the Sharifian banner across the Hejaz desert as armed Arab fighters advance toward Aqaba against Ottoman forces, photographed by T. E. Lawrence in July 1917.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> For four centuries, Arab lands in the Middle East lay under the Turkish **Ottoman Empire**. When Turkish armies joined Germany in 1914, they threatened Egypt’s **Suez Canal**, Britain’s sea **chokepoint** to India. Desperate to guard that waterway, Sir **Henry McMahon** wrote in secret from Cairo to Sharif Hussein in Mecca.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> McMahon pledged British backing for an independent Arab state if Arabs rose against Turkish rule. Trusting Palestine lay inside that promise, Arab fighters launched the **Arab Revolt** in June 1916. Yet McMahon slipped vague border limits into his letters, leaving a bitter dispute over what land Britain had pledged.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> For over four centuries, the Middle East lay under the rule of the Turkish **Ottoman Empire**. When Ottoman leaders joined Imperial Germany in 1914, Turkish armies threatened the **Suez Canal** in Egypt, Britain’s vital sea link to India. Desperate to guard that waterway, Sir **Henry McMahon**, the British High Commissioner in Cairo, wrote secretly to Sharif Hussein, the Arab ruler of Mecca.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> McMahon promised British support for an independent Arab state across the Middle East in return for an armed rising against Ottoman rule. Trusting that Palestine formed part of this promised land, Arab fighters launched the **Arab Revolt** in June 1916. However, McMahon slipped vague geographical exceptions into his letters. Those blurred lines sparked a bitter dispute over whether Britain had pledged Palestine to the Arabs.</p>"
         },
         {
           "title": "The Secret Sykes-Picot Agreement",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Even as McMahon wrote to Mecca, Britain and France drew their own map of the Middle East. In May 1916, Sir Mark Sykes and French envoy François Georges-Picot signed the secret **Sykes-Picot Agreement**. Ruling straight lines past the **River Jordan** and **Negev Desert**, they carved Arab lands for oil and trade.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> France claimed Syria and Lebanon, while Britain took Iraq and Transjordan. Holy sites in Palestine were placed under joint Allied rule. When Russian rebels printed the secret deals in late 1917, Arab leaders stared at lines that broke Britain’s wartime word and cried **imperial betrayal**.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Even while McMahon wrote to Mecca, Britain and France quietly planned to divide the Arab Middle East between themselves. In May 1916, British diplomat Sir Mark Sykes and French envoy François Georges-Picot signed the secret **Sykes-Picot Agreement**. Drawing straight lines across maps from Syria past the **River Jordan** and **Negev Desert**, they carved Ottoman lands into colonial spheres for oil and trade.",
+            "<span class=\"para-ref\">[2.2]</span> Under their deal, France claimed Syria and Lebanon, while Britain took Iraq and Transjordan. Because Palestine held holy sites sacred to Muslims, Christians, and Jews, the diplomats placed it under **joint Allied administration**. Russian revolutionaries published the secret treaties in late 1917. Arab leaders reacted with fury at what they saw as an outright betrayal of Britain’s wartime word."
           ],
           "act": 2,
           "act_title": "Stage 2: The Secret Sykes-Picot Agreement — Why was the secret Sykes-Picot Agreement viewed as an imperial betrayal?",
           "theme_heading": "The Secret Sykes-Picot Agreement",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Even as McMahon wrote to Mecca, Britain and France drew their own map of the Middle East. In May 1916, Sir Mark Sykes and French envoy François Georges-Picot signed the secret **Sykes-Picot Agreement**. Ruling straight lines past the **River Jordan** and **Negev Desert**, they carved Arab lands for oil and trade.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> France claimed Syria and Lebanon, while Britain took Iraq and Transjordan. Holy sites in Palestine were placed under joint Allied rule. When Russian rebels printed the secret deals in late 1917, Arab leaders stared at lines that broke Britain’s wartime word and cried **imperial betrayal**.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Even while McMahon wrote to Mecca, Britain and France quietly planned to divide the Arab Middle East between themselves. In May 1916, British diplomat Sir Mark Sykes and French envoy François Georges-Picot signed the secret **Sykes-Picot Agreement**. Drawing straight lines across maps from Syria past the **River Jordan** and **Negev Desert**, they carved Ottoman lands into colonial spheres for oil and trade.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Under their deal, France claimed Syria and Lebanon, while Britain took Iraq and Transjordan. Because Palestine held holy sites sacred to Muslims, Christians, and Jews, the diplomats placed it under **joint Allied administration**. Russian revolutionaries published the secret treaties in late 1917. Arab leaders reacted with fury at what they saw as an outright betrayal of Britain’s wartime word.</p>",
           "sources": [
             {
               "id": "cme_l1_source_b",
@@ -944,18 +944,18 @@ export default {
           "image_alt": "British War Office 'Sketch Map of Arabia' annotated to compare the Hussein–McMahon boundary, the Sykes-Picot line and the Palestine Mandate area",
           "caption": "Conflicting promises on one map: a British War Office 'Sketch Map of Arabia', annotated after the war to compare the Arab state boundary from the Hussein–McMahon letters (red), the Anglo-French Sykes-Picot line (blue dashes, zones A and B) and the later Mandate area of Palestine (yellow).",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Even as McMahon wrote to Mecca, Britain and France drew their own map of the Middle East. In May 1916, Sir Mark Sykes and French envoy François Georges-Picot signed the secret **Sykes-Picot Agreement**. Ruling straight lines past the **River Jordan** and **Negev Desert**, they carved Arab lands for oil and trade.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> France claimed Syria and Lebanon, while Britain took Iraq and Transjordan. Holy sites in Palestine were placed under joint Allied rule. When Russian rebels printed the secret deals in late 1917, Arab leaders stared at lines that broke Britain’s wartime word and cried **imperial betrayal**.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Even while McMahon wrote to Mecca, Britain and France quietly planned to divide the Arab Middle East between themselves. In May 1916, British diplomat Sir Mark Sykes and French envoy François Georges-Picot signed the secret **Sykes-Picot Agreement**. Drawing straight lines across maps from Syria past the **River Jordan** and **Negev Desert**, they carved Ottoman lands into colonial spheres for oil and trade.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Under their deal, France claimed Syria and Lebanon, while Britain took Iraq and Transjordan. Because Palestine held holy sites sacred to Muslims, Christians, and Jews, the diplomats placed it under **joint Allied administration**. Russian revolutionaries published the secret treaties in late 1917. Arab leaders reacted with fury at what they saw as an outright betrayal of Britain’s wartime word.</p>"
         },
         {
           "title": "The Balfour Declaration",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By late 1917, heavy losses on the Western Front led London to court Jewish support abroad. Foreign Secretary **Arthur Balfour** backed **Zionism**, the movement seeking a Jewish homeland in Palestine. On **2 November 1917**, Balfour sent a short official letter to British Jewish leader **Lord Rothschild**.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> This **Balfour Declaration** backed setting up \"a national home for the Jewish people\" in Palestine. It promised not to harm the civil and religious rights of non-Jewish locals. Yet Muslim and Christian Arabs formed **over 90%** of Palestine’s people. Britain had made two promises that could not both hold.</p>"
+            "<span class=\"para-ref\">[3.1]</span> By late 1917, Britain faced exhausting losses on the Western Front and sought Jewish support in America and Russia. Prime Minister David Lloyd George and Foreign Secretary **Arthur Balfour** courted the Zionist movement, which campaigned for a Jewish homeland in Palestine. On **2 November 1917**, Balfour sent a brief official letter to the British Jewish leader **Lord Rothschild**.",
+            "<span class=\"para-ref\">[3.2]</span> Known as the **Balfour Declaration**, the letter pledged British support for establishing in Palestine \"a national home for the Jewish people.\" It added that nothing should be done to prejudice the civil and religious rights of existing non-Jewish communities. Yet Muslim and Christian Arabs made up **over 90%** of Palestine’s population. Britain had locked itself into two irreconcilable promises over the exact same land."
           ],
           "act": 3,
           "act_title": "Stage 3: The Balfour Declaration — How did the Balfour Declaration create contradictory British commitments?",
           "theme_heading": "The Balfour Declaration",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By late 1917, heavy losses on the Western Front led London to court Jewish support abroad. Foreign Secretary **Arthur Balfour** backed **Zionism**, the movement seeking a Jewish homeland in Palestine. On **2 November 1917**, Balfour sent a short official letter to British Jewish leader **Lord Rothschild**.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> This **Balfour Declaration** backed setting up \"a national home for the Jewish people\" in Palestine. It promised not to harm the civil and religious rights of non-Jewish locals. Yet Muslim and Christian Arabs formed **over 90%** of Palestine’s people. Britain had made two promises that could not both hold.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By late 1917, Britain faced exhausting losses on the Western Front and sought Jewish support in America and Russia. Prime Minister David Lloyd George and Foreign Secretary **Arthur Balfour** courted the Zionist movement, which campaigned for a Jewish homeland in Palestine. On **2 November 1917**, Balfour sent a brief official letter to the British Jewish leader **Lord Rothschild**.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Known as the **Balfour Declaration**, the letter pledged British support for establishing in Palestine \"a national home for the Jewish people.\" It added that nothing should be done to prejudice the civil and religious rights of existing non-Jewish communities. Yet Muslim and Christian Arabs made up **over 90%** of Palestine’s population. Britain had locked itself into two irreconcilable promises over the exact same land.</p>",
           "sources": [
             {
               "id": "cme_l1_source_c",
@@ -989,18 +989,18 @@ export default {
           "image_alt": "Zionist leader Chaim Weizmann and Arab leader Emir Faisal meeting near Aqaba in June 1918",
           "caption": "Zionist leader Chaim Weizmann (left) wearing an Arab headcloth alongside Emir Faisal (son of Sharif Hussein) near Aqaba in June 1918, illustrating Britain’s attempt to reconcile competing wartime Zionist and Arab national promises after the 1917 Balfour Declaration.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By late 1917, heavy losses on the Western Front led London to court Jewish support abroad. Foreign Secretary **Arthur Balfour** backed **Zionism**, the movement seeking a Jewish homeland in Palestine. On **2 November 1917**, Balfour sent a short official letter to British Jewish leader **Lord Rothschild**.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> This **Balfour Declaration** backed setting up \"a national home for the Jewish people\" in Palestine. It promised not to harm the civil and religious rights of non-Jewish locals. Yet Muslim and Christian Arabs formed **over 90%** of Palestine’s people. Britain had made two promises that could not both hold.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By late 1917, Britain faced exhausting losses on the Western Front and sought Jewish support in America and Russia. Prime Minister David Lloyd George and Foreign Secretary **Arthur Balfour** courted the Zionist movement, which campaigned for a Jewish homeland in Palestine. On **2 November 1917**, Balfour sent a brief official letter to the British Jewish leader **Lord Rothschild**.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Known as the **Balfour Declaration**, the letter pledged British support for establishing in Palestine \"a national home for the Jewish people.\" It added that nothing should be done to prejudice the civil and religious rights of existing non-Jewish communities. Yet Muslim and Christian Arabs made up **over 90%** of Palestine’s population. Britain had locked itself into two irreconcilable promises over the exact same land.</p>"
         },
         {
           "title": "The British Mandate & Rising Immigration",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> General **Edmund Allenby** captured Jerusalem in December 1917. In 1922, the **League of Nations** gave London formal rule over **Mandatory Palestine** under a **Mandate**. Britain had to prepare self-rule while keeping Balfour’s pledge, so officials let the Jewish Agency bring in settlers and buy land.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> **Arab Nationalism** surged as Palestinian Arabs watched farms pass from rich absentee owners to Zionist groups, forcing tenant families off plots worked for generations. Deadly riots hit **Jaffa and Jerusalem**. In the 1930s, Jews fleeing Nazi rule lifted Palestine’s Jewish share to **nearly 30%** by 1936.</p>"
+            "<span class=\"para-ref\">[4.1]</span> In December 1917, British soldiers under General **Edmund Allenby** captured Jerusalem from retreating Ottoman troops. Five years later, in 1922, the newly created **League of Nations** granted London formal authority over **Mandatory Palestine**. Britain had to prepare the country for self-government while honouring the Balfour pledge. Officials therefore permitted Jewish immigration and land settlement through the Jewish Agency.",
+            "<span class=\"para-ref\">[4.2]</span> Palestinian Arabs viewed rising immigration as a direct threat to majority rule in their homeland. When Zionist organisations bought farmland from absentee landlords, Arab tenant families lost plots worked for generations. Deadly communal riots soon broke out in **Jaffa and Jerusalem**. During the 1930s, tens of thousands of European Jews fled Nazi Germany, lifting the Jewish share of Palestine’s population to **nearly 30%** by 1936."
           ],
           "act": 4,
           "act_title": "Stage 4: The British Mandate & Rising Immigration — Why did rising Jewish immigration spark communal violence under the Mandate?",
           "theme_heading": "The British Mandate & Rising Immigration",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> General **Edmund Allenby** captured Jerusalem in December 1917. In 1922, the **League of Nations** gave London formal rule over **Mandatory Palestine** under a **Mandate**. Britain had to prepare self-rule while keeping Balfour’s pledge, so officials let the Jewish Agency bring in settlers and buy land.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> **Arab Nationalism** surged as Palestinian Arabs watched farms pass from rich absentee owners to Zionist groups, forcing tenant families off plots worked for generations. Deadly riots hit **Jaffa and Jerusalem**. In the 1930s, Jews fleeing Nazi rule lifted Palestine’s Jewish share to **nearly 30%** by 1936.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In December 1917, British soldiers under General **Edmund Allenby** captured Jerusalem from retreating Ottoman troops. Five years later, in 1922, the newly created **League of Nations** granted London formal authority over **Mandatory Palestine**. Britain had to prepare the country for self-government while honouring the Balfour pledge. Officials therefore permitted Jewish immigration and land settlement through the Jewish Agency.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Palestinian Arabs viewed rising immigration as a direct threat to majority rule in their homeland. When Zionist organisations bought farmland from absentee landlords, Arab tenant families lost plots worked for generations. Deadly communal riots soon broke out in **Jaffa and Jerusalem**. During the 1930s, tens of thousands of European Jews fled Nazi Germany, lifting the Jewish share of Palestine’s population to **nearly 30%** by 1936.</p>",
           "sources": [
             {
               "id": "cme_l1_source_d",
@@ -1030,18 +1030,18 @@ export default {
           "image_alt": "Map of Mandatory Palestine 1922–47 showing the British Mandate border, the Transjordan boundary, major Arab and Jewish towns and population change",
           "caption": "Reference Map: Mandatory Palestine, 1922–47: the League of Nations gave Britain control of Palestine in 1922. The Jewish share of the population grew from about 11% in 1922 to about a third by 1947.",
           "isReversed": true,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> General **Edmund Allenby** captured Jerusalem in December 1917. In 1922, the **League of Nations** gave London formal rule over **Mandatory Palestine** under a **Mandate**. Britain had to prepare self-rule while keeping Balfour’s pledge, so officials let the Jewish Agency bring in settlers and buy land.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> **Arab Nationalism** surged as Palestinian Arabs watched farms pass from rich absentee owners to Zionist groups, forcing tenant families off plots worked for generations. Deadly riots hit **Jaffa and Jerusalem**. In the 1930s, Jews fleeing Nazi rule lifted Palestine’s Jewish share to **nearly 30%** by 1936.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In December 1917, British soldiers under General **Edmund Allenby** captured Jerusalem from retreating Ottoman troops. Five years later, in 1922, the newly created **League of Nations** granted London formal authority over **Mandatory Palestine**. Britain had to prepare the country for self-government while honouring the Balfour pledge. Officials therefore permitted Jewish immigration and land settlement through the Jewish Agency.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Palestinian Arabs viewed rising immigration as a direct threat to majority rule in their homeland. When Zionist organisations bought farmland from absentee landlords, Arab tenant families lost plots worked for generations. Deadly communal riots soon broke out in **Jaffa and Jerusalem**. During the 1930s, tens of thousands of European Jews fled Nazi Germany, lifting the Jewish share of Palestine’s population to **nearly 30%** by 1936.</p>"
         },
         {
           "title": "The Arab Revolt & The 1939 White Paper",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In 1936, Arab anger broke into a three-year **Arab Revolt** demanding self-rule and zero Jewish entry. **Haj Amin al-Husseini** led the strike while rebels blew up the **IPC oil pipeline** to Haifa. After the 1937 Peel plan backed splitting the land, Britain sent 20,000 troops to crush the rising.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> With Nazi war near in May 1939, Britain needed calm Arab oil fields. London’s **1939 White Paper** (also called the **MacDonald White Paper**) capped Jewish entry at 75,000 over five years and promised Arab rule in ten. Furious Zionists saw London shutting the door on Europe’s threatened Jews.</p>"
+            "<span class=\"para-ref\">[5.1]</span> In 1936, Arab anger erupted into a three-year **Arab Revolt** demanding independence and an end to Jewish immigration. **Haj Amin al-Husseini**, the Grand Mufti of Jerusalem, led the Arab Higher Committee at the head of the rising. Rebels called a six-month strike and repeatedly blew up the **IPC oil pipeline** to Haifa. After the 1937 Peel Commission proposed partition, Britain shipped in 20,000 troops to crush the revolt.",
+            "<span class=\"para-ref\">[5.2]</span> With war against Nazi Germany looming in May 1939, London needed calm across Arab lands and secure Gulf oil. Ministers issued the **1939 White Paper** (the **MacDonald White Paper**), capping Jewish immigration at 75,000 over five years and promising statehood within ten. Outraged Zionists condemned the quota as a betrayal of European Jews, turning former allies into armed opponents of British rule."
           ],
           "act": 5,
           "act_title": "Stage 5: The Arab Revolt & The 1939 White Paper — Why did the 1939 White Paper turn Zionists against British rule?",
           "theme_heading": "The Arab Revolt & The 1939 White Paper",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In 1936, Arab anger broke into a three-year **Arab Revolt** demanding self-rule and zero Jewish entry. **Haj Amin al-Husseini** led the strike while rebels blew up the **IPC oil pipeline** to Haifa. After the 1937 Peel plan backed splitting the land, Britain sent 20,000 troops to crush the rising.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> With Nazi war near in May 1939, Britain needed calm Arab oil fields. London’s **1939 White Paper** (also called the **MacDonald White Paper**) capped Jewish entry at 75,000 over five years and promised Arab rule in ten. Furious Zionists saw London shutting the door on Europe’s threatened Jews.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In 1936, Arab anger erupted into a three-year **Arab Revolt** demanding independence and an end to Jewish immigration. **Haj Amin al-Husseini**, the Grand Mufti of Jerusalem, led the Arab Higher Committee at the head of the rising. Rebels called a six-month strike and repeatedly blew up the **IPC oil pipeline** to Haifa. After the 1937 Peel Commission proposed partition, Britain shipped in 20,000 troops to crush the revolt.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> With war against Nazi Germany looming in May 1939, London needed calm across Arab lands and secure Gulf oil. Ministers issued the **1939 White Paper** (the **MacDonald White Paper**), capping Jewish immigration at 75,000 over five years and promising statehood within ten. Outraged Zionists condemned the quota as a betrayal of European Jews, turning former allies into armed opponents of British rule.</p>",
           "sources": [
             {
               "id": "cme_l1_source_e",
@@ -1092,7 +1092,7 @@ export default {
           "image_alt": "Armed Palestinian Arab rebels mounted on horseback beneath their national banner during the 1936–1939 Great Arab Revolt",
           "caption": "Armed Palestinian Arab fighters mounted on horseback beneath their national banner in 1938 during the Great Arab Revolt (1936–1939) against British rule and rising Jewish immigration, which pushed London toward the restrictive May 1939 White Paper.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In 1936, Arab anger broke into a three-year **Arab Revolt** demanding self-rule and zero Jewish entry. **Haj Amin al-Husseini** led the strike while rebels blew up the **IPC oil pipeline** to Haifa. After the 1937 Peel plan backed splitting the land, Britain sent 20,000 troops to crush the rising.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> With Nazi war near in May 1939, Britain needed calm Arab oil fields. London’s **1939 White Paper** (also called the **MacDonald White Paper**) capped Jewish entry at 75,000 over five years and promised Arab rule in ten. Furious Zionists saw London shutting the door on Europe’s threatened Jews.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In 1936, Arab anger erupted into a three-year **Arab Revolt** demanding independence and an end to Jewish immigration. **Haj Amin al-Husseini**, the Grand Mufti of Jerusalem, led the Arab Higher Committee at the head of the rising. Rebels called a six-month strike and repeatedly blew up the **IPC oil pipeline** to Haifa. After the 1937 Peel Commission proposed partition, Britain shipped in 20,000 troops to crush the revolt.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> With war against Nazi Germany looming in May 1939, London needed calm across Arab lands and secure Gulf oil. Ministers issued the **1939 White Paper** (the **MacDonald White Paper**), capping Jewish immigration at 75,000 over five years and promising statehood within ten. Outraged Zionists condemned the quota as a betrayal of European Jews, turning former allies into armed opponents of British rule.</p>"
         }
       ],
       "hide_phase_titles": true,
@@ -1206,7 +1206,7 @@ export default {
             "connective": "While promising independence to Arab leaders, Britain secretly made a conflicting partition deal with its European ally...",
             "exam_link": "Q1 Consequence: Created lasting Arab distrust of British imperial motives when contradictory promises were later revealed.",
             "question": "Why did Arab leaders believe McMahon promised them independence?",
-            "prose_hash": "a4739cd9dc"
+            "prose_hash": "717872e7e4"
           },
           {
             "step": 2,
@@ -1220,7 +1220,7 @@ export default {
             "connective": "Britain then issued a third, fateful pledge to win international wartime support...",
             "exam_link": "Q2 Narrative Account: Formed the second conflicting imperial pledge that made competing territorial claims in Palestine inevitable.",
             "question": "Why was the secret Sykes-Picot Agreement viewed as an imperial betrayal?",
-            "prose_hash": "929dbc5797"
+            "prose_hash": "930c87c1a0"
           },
           {
             "step": 3,
@@ -1234,7 +1234,7 @@ export default {
             "connective": "Following Allied victory, Britain was given international authority to govern Palestine and manage these rival promises...",
             "exam_link": "Q1 Consequence: Provided the international legal backing for the Zionist movement to establish a national Jewish homeland in Palestine.",
             "question": "How did the Balfour Declaration create contradictory British commitments?",
-            "prose_hash": "752cdc8189"
+            "prose_hash": "1bc5108fe6"
           },
           {
             "step": 4,
@@ -1248,7 +1248,7 @@ export default {
             "connective": "Simmering Arab anger boiled over into a full-scale armed rebellion against British rule...",
             "exam_link": "Q2 Narrative Account: Demographic transformation and land purchases created the grassroots friction that triggered the 1936 Arab Revolt.",
             "question": "Why did rising Jewish immigration spark communal violence under the Mandate?",
-            "prose_hash": "698a822f8e"
+            "prose_hash": "4ea0caa4ff"
           },
           {
             "step": 5,
@@ -1262,7 +1262,7 @@ export default {
             "connective": "The 1939 White Paper convinced Jewish groups that Britain had broken its promises, leading to post-war armed insurgency...",
             "exam_link": "Q1 Consequence: Convinced Zionist leaders that only armed resistance against Britain could secure an independent Jewish state.",
             "question": "Why did the 1939 White Paper turn Zionists against British rule?",
-            "prose_hash": "3fe10b11c6"
+            "prose_hash": "0ed07f612a"
           }
         ]
       },
@@ -1350,7 +1350,7 @@ export default {
           "dates": "1915–1916",
           "question": "Why did Arab leaders believe McMahon promised them independence?",
           "questionHeading": "Why did Arab leaders believe McMahon promised them independence?",
-          "prose_hash": "a4739cd9dc"
+          "prose_hash": "717872e7e4"
         },
         {
           "step": 2,
@@ -1376,7 +1376,7 @@ export default {
           "dates": "May 1916",
           "question": "Why was the secret Sykes-Picot Agreement viewed as an imperial betrayal?",
           "questionHeading": "Why was the secret Sykes-Picot Agreement viewed as an imperial betrayal?",
-          "prose_hash": "929dbc5797"
+          "prose_hash": "930c87c1a0"
         },
         {
           "step": 3,
@@ -1402,7 +1402,7 @@ export default {
           "dates": "November 1917",
           "question": "How did the Balfour Declaration create contradictory British commitments?",
           "questionHeading": "How did the Balfour Declaration create contradictory British commitments?",
-          "prose_hash": "752cdc8189"
+          "prose_hash": "1bc5108fe6"
         },
         {
           "step": 4,
@@ -1428,7 +1428,7 @@ export default {
           "dates": "1920–1936",
           "question": "Why did rising Jewish immigration spark communal violence under the Mandate?",
           "questionHeading": "Why did rising Jewish immigration spark communal violence under the Mandate?",
-          "prose_hash": "698a822f8e"
+          "prose_hash": "4ea0caa4ff"
         },
         {
           "step": 5,
@@ -1454,7 +1454,7 @@ export default {
           "dates": "1936–1939",
           "question": "Why did the 1939 White Paper turn Zionists against British rule?",
           "questionHeading": "Why did the 1939 White Paper turn Zionists against British rule?",
-          "prose_hash": "3fe10b11c6"
+          "prose_hash": "0ed07f612a"
         }
       ],
       "slug": "kt1.0-imperial-background",
@@ -1669,8 +1669,7 @@ export default {
       "hero_image": "/images/cme_new/kt1/cme_l0_banner_damascus_gate_jerusalem.jpg",
       "banner_caption": "Pedestrians and street vendors outside Damascus Gate in the sixteenth-century Old City walls of Jerusalem during the British Mandate in Palestine (c. 1920–1936).",
       "prologue_audio": "/audio/lessons/cme_new/lesson_0_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_1",
@@ -2029,7 +2028,7 @@ export default {
             "connective": "When peaceful appeals failed, Zionist underground paramilitaries joined forces to launch an armed insurgency...",
             "exam_link": "Q1 Consequence: Convinced Zionist leaders that Britain had abandoned its Balfour pledges, leading directly to armed resistance.",
             "question": "Why could Britain satisfy neither Jewish nor Arab demands after 1945?",
-            "prose_hash": "6a403e0de8"
+            "prose_hash": "7ce5373e3a"
           },
           {
             "step": 2,
@@ -2043,7 +2042,7 @@ export default {
             "connective": "The arrest of Zionist leaders during Operation Agatha prompted the Irgun to strike at the very heart of British administration...",
             "exam_link": "Q2 Narrative Account: Marked the collapse of Anglo-Zionist cooperation and initiated the cycle of armed escalation that broke British control.",
             "question": "How did the Haganah, Irgun, and Lehi disrupt British rule across Palestine?",
-            "prose_hash": "9270680a3c"
+            "prose_hash": "142d55d434"
           },
           {
             "step": 3,
@@ -2057,7 +2056,7 @@ export default {
             "connective": "As British authority retreated into fortified zones, the Irgun escalated its retaliation against British military personnel...",
             "exam_link": "Q3 Explain the Importance: Crucial turning point proving to the British government that Palestine could not be maintained without unsustainable military costs.",
             "question": "Why was the Irgun bombing of the King David Hotel a turning point for Britain?",
-            "prose_hash": "37ff5f6a25"
+            "prose_hash": "3cd5ceb9b0"
           },
           {
             "step": 4,
@@ -2071,7 +2070,7 @@ export default {
             "connective": "Domestic outrage in Britain coincided with a global international public relations disaster on the high seas...",
             "exam_link": "Q1 Consequence: Hardened British domestic opinion against remaining in Palestine, accelerating the decision to withdraw.",
             "question": "How did post-war debt and the Sergeants Affair fuel British demands to leave?",
-            "prose_hash": "631f4e2ad7"
+            "prose_hash": "14aadab869"
           },
           {
             "step": 5,
@@ -2085,7 +2084,7 @@ export default {
             "connective": "Having announced its intention to surrender the Mandate, Britain left the fate of Palestine in the hands of the United Nations...",
             "exam_link": "Q1 Consequence: Decisively influenced UNSCOP delegates visiting Palestine to recommend immediate termination of British rule and partition.",
             "question": "How did SS Exodus damage Britain, and what did UN Resolution 181 propose?",
-            "prose_hash": "e2429fbdd8"
+            "prose_hash": "477832c98a"
           }
         ]
       },
@@ -2276,13 +2275,13 @@ export default {
         {
           "title": "Holocaust Survivors & The 1,500 Monthly Limit",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> When war ended in 1945, 250,000 Jewish camp survivors remained trapped in Europe. US President **Harry S. Truman** pressed Britain to take 100,000 refugees into Palestine at once. Backed by the **Jewish Agency**, Zionists fought for open entry and an independent Jewish state.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Palestinian leaders in the Arab Higher Committee urged the opposite: zero Jewish entry and Arab rule. Britain stood trapped between conflicting **demands of Jews** and **Arabs within the British Mandate**. Foreign Secretary **Ernest Bevin** kept the **1939 White Paper** cap of 1,500 arrivals monthly, fearing revolts would cut British oil.</p>"
+            "<span class=\"para-ref\">[1.1]</span> When the Second World War ended in 1945, approximately 250,000 Jewish Holocaust survivors remained stranded in European **Displaced Persons camps**. Refusing to return to ruined towns, survivors demanded passage to Palestine. US President **Harry S. Truman** urged Britain to admit 100,000 Jewish refugees immediately. Backed by the **Jewish Agency**, Zionists campaigned for open immigration and an independent Jewish state.",
+            "<span class=\"para-ref\">[1.2]</span> Palestinian Arabs led by the **Arab Higher Committee** demanded an immediate halt to Jewish immigration and majority-rule Arab independence instead. Caught between these rival demands of Jews and Arabs across the **British Mandate**, Foreign Secretary **Ernest Bevin** kept the 1939 White Paper limit of 1,500 arrivals a month. Bevin feared an Arab revolt would threaten British oil supplies and Suez bases."
           ],
           "act": 1,
           "act_title": "Stage 1: Holocaust Survivors & The 1,500 Monthly Limit — Why could Britain satisfy neither Jewish nor Arab demands after 1945?",
           "theme_heading": "Holocaust Survivors & The 1,500 Monthly Limit",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> When war ended in 1945, 250,000 Jewish camp survivors remained trapped in Europe. US President **Harry S. Truman** pressed Britain to take 100,000 refugees into Palestine at once. Backed by the **Jewish Agency**, Zionists fought for open entry and an independent Jewish state.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Palestinian leaders in the Arab Higher Committee urged the opposite: zero Jewish entry and Arab rule. Britain stood trapped between conflicting **demands of Jews** and **Arabs within the British Mandate**. Foreign Secretary **Ernest Bevin** kept the **1939 White Paper** cap of 1,500 arrivals monthly, fearing revolts would cut British oil.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> When the Second World War ended in 1945, approximately 250,000 Jewish Holocaust survivors remained stranded in European **Displaced Persons camps**. Refusing to return to ruined towns, survivors demanded passage to Palestine. US President **Harry S. Truman** urged Britain to admit 100,000 Jewish refugees immediately. Backed by the **Jewish Agency**, Zionists campaigned for open immigration and an independent Jewish state.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Palestinian Arabs led by the **Arab Higher Committee** demanded an immediate halt to Jewish immigration and majority-rule Arab independence instead. Caught between these rival demands of Jews and Arabs across the **British Mandate**, Foreign Secretary **Ernest Bevin** kept the 1939 White Paper limit of 1,500 arrivals a month. Bevin feared an Arab revolt would threaten British oil supplies and Suez bases.</p>",
           "sources": [
             {
               "id": "cme_l2_source_a",
@@ -2308,18 +2307,18 @@ export default {
               "question": "This woman and child survived Bergen-Belsen. Why did survivors like them put Britain under pressure over Palestine in 1945?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> When war ended in 1945, 250,000 Jewish camp survivors remained trapped in Europe. US President **Harry S. Truman** pressed Britain to take 100,000 refugees into Palestine at once. Backed by the **Jewish Agency**, Zionists fought for open entry and an independent Jewish state.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Palestinian leaders in the Arab Higher Committee urged the opposite: zero Jewish entry and Arab rule. Britain stood trapped between conflicting **demands of Jews** and **Arabs within the British Mandate**. Foreign Secretary **Ernest Bevin** kept the **1939 White Paper** cap of 1,500 arrivals monthly, fearing revolts would cut British oil.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> When the Second World War ended in 1945, approximately 250,000 Jewish Holocaust survivors remained stranded in European **Displaced Persons camps**. Refusing to return to ruined towns, survivors demanded passage to Palestine. US President **Harry S. Truman** urged Britain to admit 100,000 Jewish refugees immediately. Backed by the **Jewish Agency**, Zionists campaigned for open immigration and an independent Jewish state.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Palestinian Arabs led by the **Arab Higher Committee** demanded an immediate halt to Jewish immigration and majority-rule Arab independence instead. Caught between these rival demands of Jews and Arabs across the **British Mandate**, Foreign Secretary **Ernest Bevin** kept the 1939 White Paper limit of 1,500 arrivals a month. Bevin feared an Arab revolt would threaten British oil supplies and Suez bases.</p>"
         },
         {
           "title": "The Zionist Paramilitary Insurgency",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Furious at Bevin’s blockade on survivors, three Jewish armed groups joined forces in October 1945 inside the United Resistance Movement. It linked the main **Haganah** militia with Menachem Begin’s **Irgun** and the fierce **Lehi** (Stern Gang). Together they set out to break British rule from within.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Squads blew up rail tracks, bridges, police forts, and radar posts watching migrant boats. London sent **100,000 troops** across **Palestine** to keep order. In June 1946, **Operation Agatha** put towns under curfew and jailed thousands of suspects, driving angry locals closer to the Irgun.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Angered by Bevin’s blockade on Holocaust survivors, three Jewish underground militias united in October 1945 inside the **United Resistance Movement** (the Hebrew Resistance Movement, <em>Tenuat HaMeri</em>). It linked the mainstream **Haganah** with two radical splinter groups: Menachem Begin’s **Irgun** and the militant Lehi, or Stern Gang. Together they aimed to make Palestine ungovernable through sabotage.",
+            "<span class=\"para-ref\">[2.2]</span> Sabotage squads blew up railway tracks, bridges, police forts, and coastal radar stations used to intercept migrant ships. Britain stationed **100,000 soldiers** across Palestine to restore order. In June 1946, troops imposed strict curfews and arrested thousands of Jewish suspects during **Operation Agatha**. Mass arrests alienated ordinary Jewish residents and pushed the Irgun toward an even deadlier strike."
           ],
           "act": 2,
           "act_title": "Stage 2: The Zionist Paramilitary Insurgency — How did the Haganah, Irgun, and Lehi disrupt British rule across Palestine?",
           "theme_heading": "The Zionist Paramilitary Insurgency",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Furious at Bevin’s blockade on survivors, three Jewish armed groups joined forces in October 1945 inside the United Resistance Movement. It linked the main **Haganah** militia with Menachem Begin’s **Irgun** and the fierce **Lehi** (Stern Gang). Together they set out to break British rule from within.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Squads blew up rail tracks, bridges, police forts, and radar posts watching migrant boats. London sent **100,000 troops** across **Palestine** to keep order. In June 1946, **Operation Agatha** put towns under curfew and jailed thousands of suspects, driving angry locals closer to the Irgun.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Angered by Bevin’s blockade on Holocaust survivors, three Jewish underground militias united in October 1945 inside the **United Resistance Movement** (the Hebrew Resistance Movement, <em>Tenuat HaMeri</em>). It linked the mainstream **Haganah** with two radical splinter groups: Menachem Begin’s **Irgun** and the militant Lehi, or Stern Gang. Together they aimed to make Palestine ungovernable through sabotage.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Sabotage squads blew up railway tracks, bridges, police forts, and coastal radar stations used to intercept migrant ships. Britain stationed **100,000 soldiers** across Palestine to restore order. In June 1946, troops imposed strict curfews and arrested thousands of Jewish suspects during **Operation Agatha**. Mass arrests alienated ordinary Jewish residents and pushed the Irgun toward an even deadlier strike.</p>",
           "sources": [
             {
               "id": "cme_l2_source_b",
@@ -2368,18 +2367,18 @@ export default {
           "image": "/images/cme_plate_jerusalem_bevingrad_1948.jpg",
           "image_alt": "Barbed-wire fortified British security zone known as Bevingrad on Princess Mary Avenue in central Jerusalem",
           "caption": "Coils of barbed wire sealing off Princess Mary Avenue inside \"Bevingrad\"—the heavily fortified British security zone in central Jerusalem named after Foreign Secretary Ernest Bevin—as 100,000 British troops struggled to contain the post-1945 Zionist paramilitary insurgency.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Furious at Bevin’s blockade on survivors, three Jewish armed groups joined forces in October 1945 inside the United Resistance Movement. It linked the main **Haganah** militia with Menachem Begin’s **Irgun** and the fierce **Lehi** (Stern Gang). Together they set out to break British rule from within.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Squads blew up rail tracks, bridges, police forts, and radar posts watching migrant boats. London sent **100,000 troops** across **Palestine** to keep order. In June 1946, **Operation Agatha** put towns under curfew and jailed thousands of suspects, driving angry locals closer to the Irgun.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Angered by Bevin’s blockade on Holocaust survivors, three Jewish underground militias united in October 1945 inside the **United Resistance Movement** (the Hebrew Resistance Movement, <em>Tenuat HaMeri</em>). It linked the mainstream **Haganah** with two radical splinter groups: Menachem Begin’s **Irgun** and the militant Lehi, or Stern Gang. Together they aimed to make Palestine ungovernable through sabotage.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Sabotage squads blew up railway tracks, bridges, police forts, and coastal radar stations used to intercept migrant ships. Britain stationed **100,000 soldiers** across Palestine to restore order. In June 1946, troops imposed strict curfews and arrested thousands of Jewish suspects during **Operation Agatha**. Mass arrests alienated ordinary Jewish residents and pushed the Irgun toward an even deadlier strike.</p>"
         },
         {
           "title": "The King David Hotel Bombing",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> On **22 July 1946**, Begin’s **Irgun** carried out the bombing of the **King David Hotel** in Jerusalem. Its south wing held Britain’s army command and civil offices in Palestine. Dressed as Arab waiters and milkmen, Irgun fighters wheeled seven milk churns packed with 350 kilograms of high explosive into the basement café.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> The blast tore down all six floors and killed **91 people**, including Britons, Arabs, and Jews. Appalled by the dead civilians, **David Ben-Gurion** broke off the Haganah’s ties with the Irgun. Across Jerusalem, British staff drew back behind barbed-wire forts nicknamed \"Bevingrads.\"</p>"
+            "<span class=\"para-ref\">[3.1]</span> On **22 July 1946**, Menachem Begin’s **Irgun** carried out the devastating bombing of the **King David Hotel** in Jerusalem. Its southern wing housed the central headquarters of British military command and the civil Secretariat in Palestine. Disguised as Arab hotel staff and milkmen, Irgun fighters rolled milk churns into the basement café. Inside sat 350 kilograms of high explosive.",
+            "<span class=\"para-ref\">[3.2]</span> The blast collapsed all six floors of the wing and killed **91 people**, including Britons, Arabs, and Jews. Shocked by the civilian death toll, **David Ben-Gurion**—who would read Israel’s Declaration of Independence in May 1948—ended the Haganah’s pact with the Irgun. Across Jerusalem, British officials retreated behind fortified barbed-wire zones nicknamed \"Bevingrads.\""
           ],
           "act": 3,
           "act_title": "Stage 3: The King David Hotel Bombing — Why was the Irgun bombing of the King David Hotel a turning point for Britain?",
           "theme_heading": "The King David Hotel Bombing",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> On **22 July 1946**, Begin’s **Irgun** carried out the bombing of the **King David Hotel** in Jerusalem. Its south wing held Britain’s army command and civil offices in Palestine. Dressed as Arab waiters and milkmen, Irgun fighters wheeled seven milk churns packed with 350 kilograms of high explosive into the basement café.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> The blast tore down all six floors and killed **91 people**, including Britons, Arabs, and Jews. Appalled by the dead civilians, **David Ben-Gurion** broke off the Haganah’s ties with the Irgun. Across Jerusalem, British staff drew back behind barbed-wire forts nicknamed \"Bevingrads.\"</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> On **22 July 1946**, Menachem Begin’s **Irgun** carried out the devastating bombing of the **King David Hotel** in Jerusalem. Its southern wing housed the central headquarters of British military command and the civil Secretariat in Palestine. Disguised as Arab hotel staff and milkmen, Irgun fighters rolled milk churns into the basement café. Inside sat 350 kilograms of high explosive.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> The blast collapsed all six floors of the wing and killed **91 people**, including Britons, Arabs, and Jews. Shocked by the civilian death toll, **David Ben-Gurion**—who would read Israel’s Declaration of Independence in May 1948—ended the Haganah’s pact with the Irgun. Across Jerusalem, British officials retreated behind fortified barbed-wire zones nicknamed \"Bevingrads.\"</p>",
           "sources": [
             {
               "id": "cme_l2_source_c",
@@ -2409,18 +2408,18 @@ export default {
           "image_alt": "British rescue soldiers searching through the collapsed masonry of the King David Hotel in Jerusalem on 22 July 1946",
           "caption": "British military rescue teams digging through the collapsed stone masonry at the base of the King David Hotel’s south wing in Jerusalem following the 22 July 1946 Irgun bombing, which killed 91 British, Arab, and Jewish personnel.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> On **22 July 1946**, Begin’s **Irgun** carried out the bombing of the **King David Hotel** in Jerusalem. Its south wing held Britain’s army command and civil offices in Palestine. Dressed as Arab waiters and milkmen, Irgun fighters wheeled seven milk churns packed with 350 kilograms of high explosive into the basement café.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> The blast tore down all six floors and killed **91 people**, including Britons, Arabs, and Jews. Appalled by the dead civilians, **David Ben-Gurion** broke off the Haganah’s ties with the Irgun. Across Jerusalem, British staff drew back behind barbed-wire forts nicknamed \"Bevingrads.\"</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> On **22 July 1946**, Menachem Begin’s **Irgun** carried out the devastating bombing of the **King David Hotel** in Jerusalem. Its southern wing housed the central headquarters of British military command and the civil Secretariat in Palestine. Disguised as Arab hotel staff and milkmen, Irgun fighters rolled milk churns into the basement café. Inside sat 350 kilograms of high explosive.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> The blast collapsed all six floors of the wing and killed **91 people**, including Britons, Arabs, and Jews. Shocked by the civilian death toll, **David Ben-Gurion**—who would read Israel’s Declaration of Independence in May 1948—ended the Haganah’s pact with the Irgun. Across Jerusalem, British officials retreated behind fortified barbed-wire zones nicknamed \"Bevingrads.\"</p>"
         },
         {
           "title": "The Sergeants Affair & Public Backlash",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Fighting turned uglier in July 1947 after British courts hanged three Irgun prisoners. In revenge, Irgun fighters seized two British sergeants, **Clifford Martin** and **Mervyn Paice**, holding them in a cellar. When the British hangings went ahead, the Irgun hanged both men in a grove and booby-trapped one body.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Front-page photos of the **Sergeants Affair** shocked Britain and sparked anti-Jewish riots in **London, Liverpool, and Manchester**. Voters asked why young British soldiers were dying in Palestine while Britain still rationed bread under crushing war debt. Prime Minister Attlee’s cabinet decided British rule could not last.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Violence worsened in July 1947 after British military courts executed three captured Irgun men. In retaliation, Irgun gunmen kidnapped two off-duty British intelligence sergeants, **Clifford Martin** and **Mervyn Paice**, hiding them in a Netanya cellar. When the British executions went ahead, the Irgun hanged both sergeants in an eucalyptus grove. Fighters even rigged one hanging body with a landmine.",
+            "<span class=\"para-ref\">[4.2]</span> Front-page photographs of the **Sergeants Affair** sparked outrage across Britain and anti-Jewish riots in **London, Liverpool, and Manchester**. Newspapers and MPs asked why young British conscripts were dying in an unwinnable policing mission. At home, post-war Britain still rationed bread and owed billions in wartime debt. Exhausted financially and politically, Prime Minister Clement Attlee’s cabinet resolved to leave."
           ],
           "act": 4,
           "act_title": "Stage 4: The Sergeants Affair & Public Backlash — How did post-war debt and the Sergeants Affair fuel British demands to leave?",
           "theme_heading": "The Sergeants Affair & Public Backlash",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Fighting turned uglier in July 1947 after British courts hanged three Irgun prisoners. In revenge, Irgun fighters seized two British sergeants, **Clifford Martin** and **Mervyn Paice**, holding them in a cellar. When the British hangings went ahead, the Irgun hanged both men in a grove and booby-trapped one body.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Front-page photos of the **Sergeants Affair** shocked Britain and sparked anti-Jewish riots in **London, Liverpool, and Manchester**. Voters asked why young British soldiers were dying in Palestine while Britain still rationed bread under crushing war debt. Prime Minister Attlee’s cabinet decided British rule could not last.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Violence worsened in July 1947 after British military courts executed three captured Irgun men. In retaliation, Irgun gunmen kidnapped two off-duty British intelligence sergeants, **Clifford Martin** and **Mervyn Paice**, hiding them in a Netanya cellar. When the British executions went ahead, the Irgun hanged both sergeants in an eucalyptus grove. Fighters even rigged one hanging body with a landmine.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Front-page photographs of the **Sergeants Affair** sparked outrage across Britain and anti-Jewish riots in **London, Liverpool, and Manchester**. Newspapers and MPs asked why young British conscripts were dying in an unwinnable policing mission. At home, post-war Britain still rationed bread and owed billions in wartime debt. Exhausted financially and politically, Prime Minister Clement Attlee’s cabinet resolved to leave.</p>",
           "sources": [
             {
               "id": "cme_l2_source_d",
@@ -2450,18 +2449,18 @@ export default {
           "image": "/images/cme_plate_irgun_lehi_wanted_poster_1947.jpg",
           "image_alt": "Official trilingual Palestine Police Force Wanted poster issued in July 1947 displaying photographs of fugitive Irgun and Lehi fighters after the Acre Prison break",
           "caption": "Official trilingual Palestine Police Force \"Wanted\" poster issued in July 1947 offering rewards for fugitive Irgun and Lehi fighters following the 4 May 1947 Acre Prison break, amid the escalating spiral of executions, hostage-taking, and reprisals.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Fighting turned uglier in July 1947 after British courts hanged three Irgun prisoners. In revenge, Irgun fighters seized two British sergeants, **Clifford Martin** and **Mervyn Paice**, holding them in a cellar. When the British hangings went ahead, the Irgun hanged both men in a grove and booby-trapped one body.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Front-page photos of the **Sergeants Affair** shocked Britain and sparked anti-Jewish riots in **London, Liverpool, and Manchester**. Voters asked why young British soldiers were dying in Palestine while Britain still rationed bread under crushing war debt. Prime Minister Attlee’s cabinet decided British rule could not last.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Violence worsened in July 1947 after British military courts executed three captured Irgun men. In retaliation, Irgun gunmen kidnapped two off-duty British intelligence sergeants, **Clifford Martin** and **Mervyn Paice**, hiding them in a Netanya cellar. When the British executions went ahead, the Irgun hanged both sergeants in an eucalyptus grove. Fighters even rigged one hanging body with a landmine.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Front-page photographs of the **Sergeants Affair** sparked outrage across Britain and anti-Jewish riots in **London, Liverpool, and Manchester**. Newspapers and MPs asked why young British conscripts were dying in an unwinnable policing mission. At home, post-war Britain still rationed bread and owed billions in wartime debt. Exhausted financially and politically, Prime Minister Clement Attlee’s cabinet resolved to leave.</p>"
         },
         {
           "title": "The SS Exodus Crisis & Handover to the UN",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Days later in July 1947, Royal Navy ships seized the **SS Exodus**, a crowded steamer carrying 4,500 camp survivors without permits. **Ernest Bevin** shipped them back to camps in British-held Germany. Newsreels filmed soldiers dragging weeping survivors ashore at Hamburg, ruining Britain’s moral standing around the world.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Exhausted, London brought the end of the **British Mandate** to the United Nations in February 1947, where **UNSCOP** urged splitting the land. On 29 November 1947, **UN Resolution 181** voted for **partition** into Arab and Jewish states with Jerusalem run by the UN. Jews cheered; Arabs rejected it, sparking civil war.</p>"
+            "<span class=\"para-ref\">[5.1]</span> That same July 1947, Royal Navy warships boarded the **SS Exodus 1947**, a steamer carrying 4,500 Holocaust survivors toward Palestine without visas. Foreign Secretary **Ernest Bevin** ordered the refugees shipped all the way back to displaced persons camps in British-occupied Germany. Watching reporters filmed their forced removal at Hamburg. Overnight, the spectacle wrecked Britain’s moral authority around the globe.",
+            "<span class=\"para-ref\">[5.2]</span> Unable to reconcile rival claims, London had handed Palestine to the United Nations in **February 1947**, where its special committee (**UNSCOP**) recommended partition. On 29 November 1947, the General Assembly passed **UN Resolution 181**, partitioning Palestine into separate Arab and Jewish states with Jerusalem under international control. The Jewish Agency accepted partition, whereas the Arab Higher Committee rejected it completely, sparking civil war."
           ],
           "act": 5,
           "act_title": "Stage 5: The SS Exodus Crisis & Handover to the UN — How did SS Exodus damage Britain, and what did UN Resolution 181 propose?",
           "theme_heading": "The SS Exodus Crisis & Handover to the UN",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Days later in July 1947, Royal Navy ships seized the **SS Exodus**, a crowded steamer carrying 4,500 camp survivors without permits. **Ernest Bevin** shipped them back to camps in British-held Germany. Newsreels filmed soldiers dragging weeping survivors ashore at Hamburg, ruining Britain’s moral standing around the world.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Exhausted, London brought the end of the **British Mandate** to the United Nations in February 1947, where **UNSCOP** urged splitting the land. On 29 November 1947, **UN Resolution 181** voted for **partition** into Arab and Jewish states with Jerusalem run by the UN. Jews cheered; Arabs rejected it, sparking civil war.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> That same July 1947, Royal Navy warships boarded the **SS Exodus 1947**, a steamer carrying 4,500 Holocaust survivors toward Palestine without visas. Foreign Secretary **Ernest Bevin** ordered the refugees shipped all the way back to displaced persons camps in British-occupied Germany. Watching reporters filmed their forced removal at Hamburg. Overnight, the spectacle wrecked Britain’s moral authority around the globe.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Unable to reconcile rival claims, London had handed Palestine to the United Nations in **February 1947**, where its special committee (**UNSCOP**) recommended partition. On 29 November 1947, the General Assembly passed **UN Resolution 181**, partitioning Palestine into separate Arab and Jewish states with Jerusalem under international control. The Jewish Agency accepted partition, whereas the Arab Higher Committee rejected it completely, sparking civil war.</p>",
           "sources": [
             {
               "id": "cme_l2_source_e",
@@ -2510,7 +2509,7 @@ export default {
           "image_alt": "The eleven international delegates of the United Nations Special Committee on Palestine (UNSCOP) seated behind country placards during formal hearings at the Jerusalem YMCA, 8 July 1947",
           "caption": "The eleven international delegates of the United Nations Special Committee on Palestine (UNSCOP)—representing states including Sweden, Canada, India, Guatemala, Czechoslovakia, Yugoslavia, Uruguay, and Iran—in session at the Jerusalem YMCA on 8 July 1947 before recommending the partition plan adopted as UN Resolution 181.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Days later in July 1947, Royal Navy ships seized the **SS Exodus**, a crowded steamer carrying 4,500 camp survivors without permits. **Ernest Bevin** shipped them back to camps in British-held Germany. Newsreels filmed soldiers dragging weeping survivors ashore at Hamburg, ruining Britain’s moral standing around the world.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Exhausted, London brought the end of the **British Mandate** to the United Nations in February 1947, where **UNSCOP** urged splitting the land. On 29 November 1947, **UN Resolution 181** voted for **partition** into Arab and Jewish states with Jerusalem run by the UN. Jews cheered; Arabs rejected it, sparking civil war.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> That same July 1947, Royal Navy warships boarded the **SS Exodus 1947**, a steamer carrying 4,500 Holocaust survivors toward Palestine without visas. Foreign Secretary **Ernest Bevin** ordered the refugees shipped all the way back to displaced persons camps in British-occupied Germany. Watching reporters filmed their forced removal at Hamburg. Overnight, the spectacle wrecked Britain’s moral authority around the globe.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Unable to reconcile rival claims, London had handed Palestine to the United Nations in **February 1947**, where its special committee (**UNSCOP**) recommended partition. On 29 November 1947, the General Assembly passed **UN Resolution 181**, partitioning Palestine into separate Arab and Jewish states with Jerusalem under international control. The Jewish Agency accepted partition, whereas the Arab Higher Committee rejected it completely, sparking civil war.</p>",
           "stage_hook_map": {
             "id": "cme-l1-partition-map",
             "title": "UN Partition Plan for Palestine (Resolution 181)",
@@ -2748,11 +2747,11 @@ export default {
           "options": [
             "It was the private residence of the British High Commissioner",
             "It was being used as an internment camp for captured Zionist prisoners",
-            "It held Britain’s army command and civil offices in Palestine",
+            "It housed the central headquarters of British military command and the civil Secretariat in Palestine",
             "It was the venue where the United Nations was drafting the partition plan"
           ],
-          "answer": "It held Britain’s army command and civil offices in Palestine",
-          "a": "It held Britain’s army command and civil offices in Palestine",
+          "answer": "It housed the central headquarters of British military command and the civil Secretariat in Palestine",
+          "a": "It housed the central headquarters of British military command and the civil Secretariat in Palestine",
           "explanation": "The southern wing of the luxury hotel had been requisitioned by Britain as the administrative nerve centre of its colonial government and military forces in Mandatory Palestine."
         },
         {
@@ -2765,13 +2764,13 @@ export default {
           "question": "How did the 1946 hotel bombing and 1947 hangings shatter British willingness to remain?",
           "q": "How did the 1946 hotel bombing and 1947 hangings shatter British willingness to remain?",
           "options": [
-            "Dead civilians and British riots showed exhausted ministers rule could not last",
+            "Civilian death tolls and outraged home riots convinced exhausted ministers ruling was unwinnable",
             "British troops withdrew immediately in July 1946 without arresting any underground suspects",
             "American banks paid off Britain’s wartime debt in exchange for keeping troops in Jerusalem",
             "Anti-Jewish riots forced Palestinian leaders to sign a joint truce with the Irgun"
           ],
-          "answer": "Dead civilians and British riots showed exhausted ministers rule could not last",
-          "a": "Dead civilians and British riots showed exhausted ministers rule could not last",
+          "answer": "Civilian death tolls and outraged home riots convinced exhausted ministers ruling was unwinnable",
+          "a": "Civilian death tolls and outraged home riots convinced exhausted ministers ruling was unwinnable",
           "explanation": "Heavy losses, humiliating barbed-wire zones, and domestic outrage made an expensive Mandate politically unsustainable for Attlee’s cabinet."
         },
         {
@@ -2835,13 +2834,13 @@ export default {
           "question": "What did United Nations Resolution 181 (passed on 29 November 1947) propose for Palestine?",
           "q": "What did United Nations Resolution 181 (passed on 29 November 1947) propose for Palestine?",
           "options": [
-            "Splitting land into Arab and Jewish states with Jerusalem run by the UN",
+            "Partitioning Palestine into separate Arab and Jewish states with Jerusalem under international control",
             "A unified binational state with a joint Arab-Jewish rotating presidency",
             "Placing all of Palestine under indefinite United Nations military administration",
             "Incorporating Palestine into a Greater Jordanian Hashemite kingdom"
           ],
-          "answer": "Splitting land into Arab and Jewish states with Jerusalem run by the UN",
-          "a": "Splitting land into Arab and Jewish states with Jerusalem run by the UN",
+          "answer": "Partitioning Palestine into separate Arab and Jewish states with Jerusalem under international control",
+          "a": "Partitioning Palestine into separate Arab and Jewish states with Jerusalem under international control",
           "explanation": "UN Resolution 181 voted 33 to 13 to partition Mandatory Palestine into two independent sovereign states bound by economic union, with Jerusalem governed as a special international regime (corpus separatum)."
         },
         {
@@ -2854,13 +2853,13 @@ export default {
           "question": "Why did intercepting survivor ships in 1947 push Britain to hand Palestine to the UN?",
           "q": "Why did intercepting survivor ships in 1947 push Britain to hand Palestine to the UN?",
           "options": [
-            "Shipping survivors back to Germany ruined Britain’s standing amid war debt",
+            "Forcibly returning refugees to German camps wrecked British moral authority amid mounting debt",
             "UN peacekeepers offered to fund British military bases along the Suez Canal permanently",
             "Arab and Jewish leaders agreed jointly to accept UN partition before Britain withdrew",
             "Royal Navy officers refused orders to patrol eastern Mediterranean coastal waters after July 1947"
           ],
-          "answer": "Shipping survivors back to Germany ruined Britain’s standing amid war debt",
-          "a": "Shipping survivors back to Germany ruined Britain’s standing amid war debt",
+          "answer": "Forcibly returning refugees to German camps wrecked British moral authority amid mounting debt",
+          "a": "Forcibly returning refugees to German camps wrecked British moral authority amid mounting debt",
           "explanation": "Global revulsion over deporting Holocaust survivors back to Germany destroyed Britain’s standing and forced UN referral."
         },
         {
@@ -3400,7 +3399,7 @@ export default {
           "dates": "1945–1946",
           "question": "Why could Britain satisfy neither Jewish nor Arab demands after 1945?",
           "questionHeading": "Why could Britain satisfy neither Jewish nor Arab demands after 1945?",
-          "prose_hash": "6a403e0de8"
+          "prose_hash": "7ce5373e3a"
         },
         {
           "step": 2,
@@ -3426,7 +3425,7 @@ export default {
           "dates": "Oct 1945–1946",
           "question": "How did the Haganah, Irgun, and Lehi disrupt British rule across Palestine?",
           "questionHeading": "How did the Haganah, Irgun, and Lehi disrupt British rule across Palestine?",
-          "prose_hash": "9270680a3c"
+          "prose_hash": "142d55d434"
         },
         {
           "step": 3,
@@ -3452,7 +3451,7 @@ export default {
           "dates": "22 July 1946",
           "question": "Why was the Irgun bombing of the King David Hotel a turning point for Britain?",
           "questionHeading": "Why was the Irgun bombing of the King David Hotel a turning point for Britain?",
-          "prose_hash": "37ff5f6a25"
+          "prose_hash": "3cd5ceb9b0"
         },
         {
           "step": 4,
@@ -3478,7 +3477,7 @@ export default {
           "dates": "July 1947",
           "question": "How did post-war debt and the Sergeants Affair fuel British demands to leave?",
           "questionHeading": "How did post-war debt and the Sergeants Affair fuel British demands to leave?",
-          "prose_hash": "631f4e2ad7"
+          "prose_hash": "14aadab869"
         },
         {
           "step": 5,
@@ -3504,7 +3503,7 @@ export default {
           "dates": "July–Nov 1947",
           "question": "How did SS Exodus damage Britain, and what did UN Resolution 181 propose?",
           "questionHeading": "How did SS Exodus damage Britain, and what did UN Resolution 181 propose?",
-          "prose_hash": "e2429fbdd8"
+          "prose_hash": "477832c98a"
         }
       ],
       "slug": "kt1.1-end-of-mandate",
@@ -3721,8 +3720,7 @@ export default {
       "hero_image": "/images/cme_new/kt1/cme_l1_banner_jerusalem_king_david_ymca.jpg",
       "banner_caption": "Aerial photograph of Jerusalem in 1931 showing the King David Hotel—later headquarters of the British Mandate administration bombed by the Irgun in July 1946—beside the YMCA tower.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_1_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2",
@@ -3850,14 +3848,14 @@ export default {
             "stage": 3,
             "tier": "schema",
             "question": "How did the 1946 hotel bombing and 1947 hangings shatter British willingness to remain?",
-            "answer": "Dead civilians and British riots showed exhausted ministers rule could not last",
+            "answer": "Civilian death tolls and outraged home riots convinced exhausted ministers ruling was unwinnable",
             "explanation": "Heavy losses, humiliating barbed-wire zones, and domestic outrage made an expensive Mandate politically unsustainable for Attlee’s cabinet."
           },
           {
             "stage": 5,
             "tier": "schema",
             "question": "Why did intercepting survivor ships in 1947 push Britain to hand Palestine to the UN?",
-            "answer": "Shipping survivors back to Germany ruined Britain’s standing amid war debt",
+            "answer": "Forcibly returning refugees to German camps wrecked British moral authority amid mounting debt",
             "explanation": "Global revulsion over deporting Holocaust survivors back to Germany destroyed Britain’s standing and forced UN referral."
           }
         ]
@@ -3992,7 +3990,7 @@ export default {
             "connective": "Desperately short of heavy ammunition and weapons, Israeli forces urgently needed an international ceasefire to regroup and rearm...",
             "exam_link": "Q2 Narrative Account: Explains the causal trigger for the outbreak of regular interstate warfare in May 1948.",
             "question": "Why did Ben-Gurion declare Israel on 14 May, and why did Arab armies invade?",
-            "prose_hash": "f1cad1e464"
+            "prose_hash": "13a43b201b"
           },
           {
             "step": 2,
@@ -4006,7 +4004,7 @@ export default {
             "connective": "As intense combat swept through towns and agricultural villages, hundreds of thousands of civilians were caught in the crossfire...",
             "exam_link": "Q2 Narrative Account: Explains how the first UN truce and Czech weaponry transformed the military balance of power.",
             "question": "How did the first UN truce, Czech arms, and a unified IDF turn the war?",
-            "prose_hash": "4803d05080"
+            "prose_hash": "425aa2b4e2"
           },
           {
             "step": 3,
@@ -4020,7 +4018,7 @@ export default {
             "connective": "Active battlefield combat was formally concluded by separate bilateral armistice agreements signed on the island of Rhodes...",
             "exam_link": "Q1 Consequence: Created the enduring refugee dilemma (Al-Nakba) that remains central to Arab-Israeli conflict.",
             "question": "How did the 1948–49 war create the Palestinian refugee crisis and UNRWA?",
-            "prose_hash": "128fea0cd6"
+            "prose_hash": "0243c7e21c"
           },
           {
             "step": 4,
@@ -4034,7 +4032,7 @@ export default {
             "connective": "With armistice borders established, Israel moved swiftly to populate vulnerable frontier zones with arriving immigrants...",
             "exam_link": "Q1 Consequence: Established the geopolitical map and borders of the Middle East that persisted until the 1967 Six-Day War.",
             "question": "How did the Rhodes Armistices redraw borders while leaving tension unsolved?",
-            "prose_hash": "314118cbc9"
+            "prose_hash": "75516acd90"
           },
           {
             "step": 5,
@@ -4048,7 +4046,7 @@ export default {
             "connective": "The demographic consolidation of Israel and ongoing border tensions set the stage for escalating confrontation with Egypt...",
             "exam_link": "Q3 Explain the Importance: Crucial for understanding how demographic growth and military conscription secured Israel’s survival.",
             "question": "How did the Law of Return (1950), conscription, and US aid consolidate Israel?",
-            "prose_hash": "5fca6692ab"
+            "prose_hash": "4f29540794"
           }
         ]
       },
@@ -4088,10 +4086,10 @@ export default {
           "image_alt": "David Ben-Gurion standing beneath a portrait of Theodor Herzl to read the Declaration of the Establishment of the State of Israel at the Tel Aviv Museum, 14 May 1948",
           "caption": "David Ben-Gurion reading the Declaration of the Establishment of the State of Israel beneath a portrait of Theodor Herzl at the Tel Aviv Museum on 14 May 1948, hours before the British Mandate expired.",
           "isReversed": false,
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On **14 May 1948**, hours before British rule ran out at midnight, **David Ben-Gurion** stood in Tel Aviv and proclaimed the **Declaration of the State of Israel**. **Harry S. Truman** and the Soviet Union both recognised the creation of Israel at once, crowning decades of Zionist hope after the Holocaust.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Statehood triggered the **Arab-Israeli war** of **1948–49**. At dawn on 15 May, armies from five Arab states (Egypt, Transjordan, Syria, Lebanon, and Iraq) invaded without one joint plan. Short of heavy guns and aircraft, outnumbered Israelis dug in while Transjordan’s **Arab Legion** seized East Jerusalem’s Old City.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On **14 May 1948**, hours before British rule ended at midnight, Zionist leader **David Ben-Gurion** proclaimed the independent State of Israel in Tel Aviv. US President **Harry S. Truman** and the Soviet Union both recognised the new state within hours. For Jewish citizens, independence fulfilled decades of Zionist struggle in the shadow of the Holocaust.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Statehood immediately sparked the full-scale **Arab-Israeli war** of 1948–49. At dawn on 15 May 1948, regular armies from five **Arab League** states—Egypt, Transjordan, Syria, Lebanon, and Iraq—invaded without a unified military command. Short of heavy artillery, tanks, and combat aircraft, outnumbered Israelis held desperate lines. Meanwhile, Transjordan’s British-trained **Arab Legion** captured East Jerusalem’s Old City.</p>",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On **14 May 1948**, hours before British rule ran out at midnight, **David Ben-Gurion** stood in Tel Aviv and proclaimed the **Declaration of the State of Israel**. **Harry S. Truman** and the Soviet Union both recognised the creation of Israel at once, crowning decades of Zionist hope after the Holocaust.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Statehood triggered the **Arab-Israeli war** of **1948–49**. At dawn on 15 May, armies from five Arab states (Egypt, Transjordan, Syria, Lebanon, and Iraq) invaded without one joint plan. Short of heavy guns and aircraft, outnumbered Israelis dug in while Transjordan’s **Arab Legion** seized East Jerusalem’s Old City.</p>"
+            "<span class=\"para-ref\">[1.1]</span> On **14 May 1948**, hours before British rule ended at midnight, Zionist leader **David Ben-Gurion** proclaimed the independent State of Israel in Tel Aviv. US President **Harry S. Truman** and the Soviet Union both recognised the new state within hours. For Jewish citizens, independence fulfilled decades of Zionist struggle in the shadow of the Holocaust.",
+            "<span class=\"para-ref\">[1.2]</span> Statehood immediately sparked the full-scale **Arab-Israeli war** of 1948–49. At dawn on 15 May 1948, regular armies from five **Arab League** states—Egypt, Transjordan, Syria, Lebanon, and Iraq—invaded without a unified military command. Short of heavy artillery, tanks, and combat aircraft, outnumbered Israelis held desperate lines. Meanwhile, Transjordan’s British-trained **Arab Legion** captured East Jerusalem’s Old City."
           ],
           "sources": [
             {
@@ -4137,14 +4135,14 @@ export default {
               "question": "The map shows five Arab armies entering on 15 May 1948. How did each side justify what happened that week?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On **14 May 1948**, hours before British rule ran out at midnight, **David Ben-Gurion** stood in Tel Aviv and proclaimed the **Declaration of the State of Israel**. **Harry S. Truman** and the Soviet Union both recognised the creation of Israel at once, crowning decades of Zionist hope after the Holocaust.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Statehood triggered the **Arab-Israeli war** of **1948–49**. At dawn on 15 May, armies from five Arab states (Egypt, Transjordan, Syria, Lebanon, and Iraq) invaded without one joint plan. Short of heavy guns and aircraft, outnumbered Israelis dug in while Transjordan’s **Arab Legion** seized East Jerusalem’s Old City.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On **14 May 1948**, hours before British rule ended at midnight, Zionist leader **David Ben-Gurion** proclaimed the independent State of Israel in Tel Aviv. US President **Harry S. Truman** and the Soviet Union both recognised the new state within hours. For Jewish citizens, independence fulfilled decades of Zionist struggle in the shadow of the Holocaust.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Statehood immediately sparked the full-scale **Arab-Israeli war** of 1948–49. At dawn on 15 May 1948, regular armies from five **Arab League** states—Egypt, Transjordan, Syria, Lebanon, and Iraq—invaded without a unified military command. Short of heavy artillery, tanks, and combat aircraft, outnumbered Israelis held desperate lines. Meanwhile, Transjordan’s British-trained **Arab Legion** captured East Jerusalem’s Old City.</p>"
         },
         {
           "title": "The First UN Truce & The Czech Arms Supply",
           "theme_heading": "The First UN Truce & The Czech Arms Supply",
           "act": 2,
           "act_title": "Stage 2: The First UN Truce & The Czech Arms Supply — How did the first UN truce, Czech arms, and a unified IDF turn the war?",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Four weeks of hard fighting left Israeli brigades almost out of bullets. In June 1948, Swedish UN envoy **Count Folke Bernadotte** arranged the **four-week** **First Truce**. Though a UN ban blocked new weapons for all sides, divided Arab kings wasted the pause while Ben-Gurion moved fast to rearm.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Ignoring the ban with Soviet backing, Israeli agents sealed the secret **Czech arms** deal, flying rifles, machine guns, and fighter planes from Prague. At the same time, Ben-Gurion fused Haganah, Irgun, and Lehi into a unified **Israeli Defence Forces** (**IDF**). When fighting resumed in July, the IDF pushed Arab armies back.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> After four weeks of costly fighting left Israeli units short of ammunition, Swedish UN mediator **Count Folke Bernadotte** arranged a **four-week** First Truce in June 1948. Although a UN embargo barred weapons deliveries to every side, Ben-Gurion used the lull far more decisively than the divided Arab states. He moved fast to reorganise and rearm.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Bypassing the embargo with Soviet approval, Israeli agents clinched the secret **Czech arms deal**. Cargo planes flew thousands of rifles, machine guns, and **Avia S-199** fighter aircraft from Czechoslovakia into Israel. Simultaneously, Ben-Gurion merged the Haganah, Irgun, and Lehi into the unified **Israeli Defence Forces** (IDF). When combat resumed in July, reinforced IDF brigades broke Egyptian lines.</p>",
           "sources": [
             {
               "id": "cme_l3_source_b",
@@ -4174,10 +4172,10 @@ export default {
           "image_alt": "United Nations Mediator Count Folke Bernadotte walking with truce officers in Jerusalem during the June 1948 UN truce",
           "caption": "United Nations Mediator Count Folke Bernadotte (centre, in white peaked cap) walking with truce officers in Jerusalem during the June 1948 First UN Truce—the critical four-week pause during which Israel reorganised the IDF and imported decisive Czechoslovak arms shipments.",
           "isReversed": true,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Four weeks of hard fighting left Israeli brigades almost out of bullets. In June 1948, Swedish UN envoy **Count Folke Bernadotte** arranged the **four-week** **First Truce**. Though a UN ban blocked new weapons for all sides, divided Arab kings wasted the pause while Ben-Gurion moved fast to rearm.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Ignoring the ban with Soviet backing, Israeli agents sealed the secret **Czech arms** deal, flying rifles, machine guns, and fighter planes from Prague. At the same time, Ben-Gurion fused Haganah, Irgun, and Lehi into a unified **Israeli Defence Forces** (**IDF**). When fighting resumed in July, the IDF pushed Arab armies back.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> After four weeks of costly fighting left Israeli units short of ammunition, Swedish UN mediator **Count Folke Bernadotte** arranged a **four-week** First Truce in June 1948. Although a UN embargo barred weapons deliveries to every side, Ben-Gurion used the lull far more decisively than the divided Arab states. He moved fast to reorganise and rearm.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Bypassing the embargo with Soviet approval, Israeli agents clinched the secret **Czech arms deal**. Cargo planes flew thousands of rifles, machine guns, and **Avia S-199** fighter aircraft from Czechoslovakia into Israel. Simultaneously, Ben-Gurion merged the Haganah, Irgun, and Lehi into the unified **Israeli Defence Forces** (IDF). When combat resumed in July, reinforced IDF brigades broke Egyptian lines.</p>",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Four weeks of hard fighting left Israeli brigades almost out of bullets. In June 1948, Swedish UN envoy **Count Folke Bernadotte** arranged the **four-week** **First Truce**. Though a UN ban blocked new weapons for all sides, divided Arab kings wasted the pause while Ben-Gurion moved fast to rearm.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Ignoring the ban with Soviet backing, Israeli agents sealed the secret **Czech arms** deal, flying rifles, machine guns, and fighter planes from Prague. At the same time, Ben-Gurion fused Haganah, Irgun, and Lehi into a unified **Israeli Defence Forces** (**IDF**). When fighting resumed in July, the IDF pushed Arab armies back.</p>"
+            "<span class=\"para-ref\">[2.1]</span> After four weeks of costly fighting left Israeli units short of ammunition, Swedish UN mediator **Count Folke Bernadotte** arranged a **four-week** First Truce in June 1948. Although a UN embargo barred weapons deliveries to every side, Ben-Gurion used the lull far more decisively than the divided Arab states. He moved fast to reorganise and rearm.",
+            "<span class=\"para-ref\">[2.2]</span> Bypassing the embargo with Soviet approval, Israeli agents clinched the secret **Czech arms deal**. Cargo planes flew thousands of rifles, machine guns, and **Avia S-199** fighter aircraft from Czechoslovakia into Israel. Simultaneously, Ben-Gurion merged the Haganah, Irgun, and Lehi into the unified **Israeli Defence Forces** (IDF). When combat resumed in July, reinforced IDF brigades broke Egyptian lines."
           ]
         },
         {
@@ -4189,7 +4187,7 @@ export default {
           "image_alt": "Displaced Palestinian refugees evacuating with belongings during the 1948 Nakba",
           "caption": "A column of displaced Palestinian refugees evacuating their ancestral village along a rural highway during the 1948 war, an event commemorated in Arabic as Al-Nakba ('The Catastrophe').",
           "isReversed": true,
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For **Palestinian Arabs**, the war brought disaster remembered as **Al-Nakba** (\"the Catastrophe\"). From April 1948, Haganah **Plan Dalet** forces cleared key roads. Panic raced across towns after 9 April, when Irgun and Lehi fighters killed over 100 villagers at **Deir Yassin** near Jerusalem. Fear drove whole families onto the roads.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> By 1949, around **700,000** **Palestinian Arabs** had fled or been forced from over 400 villages into lasting **refugee status**. Tent camps grew across Gaza, Jordan, Syria, and Lebanon under **UNRWA**, created in December 1949. Israel barred refugees from returning so the new state kept a clear Jewish majority.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For Palestinian Arabs, the war brought social collapse remembered as the **Nakba**, meaning \"Catastrophe.\" From April 1948, Haganah commanders carried out **Plan Dalet**, capturing villages along strategic roads to secure Jewish settlements. Panic spread after 9 April, when Irgun and Lehi fighters killed over 100 villagers at **Deir Yassin** west of Jerusalem. Fearing further attacks, whole families fled their homes.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> By early 1949, approximately **700,000** Palestinian Arabs had fled or been expelled, leaving over 400 villages empty and locking families into permanent refugee status. Tent camps spread across Gaza, the West Bank, Jordan, Syria, and Lebanon under **UNRWA** (United Nations Relief and Works Agency), founded in December 1949. Israel barred refugees from returning so the young state would keep a clear Jewish majority.</p>",
           "sources": [
             {
               "id": "cme_l3_source_c",
@@ -4234,10 +4232,10 @@ export default {
               "question": "Families in this camp at Khan Yunis hoped to return home soon. Why did their exile become permanent?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For **Palestinian Arabs**, the war brought disaster remembered as **Al-Nakba** (\"the Catastrophe\"). From April 1948, Haganah **Plan Dalet** forces cleared key roads. Panic raced across towns after 9 April, when Irgun and Lehi fighters killed over 100 villagers at **Deir Yassin** near Jerusalem. Fear drove whole families onto the roads.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> By 1949, around **700,000** **Palestinian Arabs** had fled or been forced from over 400 villages into lasting **refugee status**. Tent camps grew across Gaza, Jordan, Syria, and Lebanon under **UNRWA**, created in December 1949. Israel barred refugees from returning so the new state kept a clear Jewish majority.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For Palestinian Arabs, the war brought social collapse remembered as the **Nakba**, meaning \"Catastrophe.\" From April 1948, Haganah commanders carried out **Plan Dalet**, capturing villages along strategic roads to secure Jewish settlements. Panic spread after 9 April, when Irgun and Lehi fighters killed over 100 villagers at **Deir Yassin** west of Jerusalem. Fearing further attacks, whole families fled their homes.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> By early 1949, approximately **700,000** Palestinian Arabs had fled or been expelled, leaving over 400 villages empty and locking families into permanent refugee status. Tent camps spread across Gaza, the West Bank, Jordan, Syria, and Lebanon under **UNRWA** (United Nations Relief and Works Agency), founded in December 1949. Israel barred refugees from returning so the young state would keep a clear Jewish majority.</p>",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> For **Palestinian Arabs**, the war brought disaster remembered as **Al-Nakba** (\"the Catastrophe\"). From April 1948, Haganah **Plan Dalet** forces cleared key roads. Panic raced across towns after 9 April, when Irgun and Lehi fighters killed over 100 villagers at **Deir Yassin** near Jerusalem. Fear drove whole families onto the roads.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> By 1949, around **700,000** **Palestinian Arabs** had fled or been forced from over 400 villages into lasting **refugee status**. Tent camps grew across Gaza, Jordan, Syria, and Lebanon under **UNRWA**, created in December 1949. Israel barred refugees from returning so the new state kept a clear Jewish majority.</p>"
+            "<span class=\"para-ref\">[3.1]</span> For Palestinian Arabs, the war brought social collapse remembered as the **Nakba**, meaning \"Catastrophe.\" From April 1948, Haganah commanders carried out **Plan Dalet**, capturing villages along strategic roads to secure Jewish settlements. Panic spread after 9 April, when Irgun and Lehi fighters killed over 100 villagers at **Deir Yassin** west of Jerusalem. Fearing further attacks, whole families fled their homes.",
+            "<span class=\"para-ref\">[3.2]</span> By early 1949, approximately **700,000** Palestinian Arabs had fled or been expelled, leaving over 400 villages empty and locking families into permanent refugee status. Tent camps spread across Gaza, the West Bank, Jordan, Syria, and Lebanon under **UNRWA** (United Nations Relief and Works Agency), founded in December 1949. Israel barred refugees from returning so the young state would keep a clear Jewish majority."
           ]
         },
         {
@@ -4245,10 +4243,10 @@ export default {
           "theme_heading": "The 1949 Armistice Agreements (The Green Line)",
           "act": 4,
           "act_title": "Stage 4: The 1949 Armistice Agreements (The Green Line) — How did the Rhodes Armistices redraw borders while leaving tension unsolved?",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Between February and July 1949, UN mediator **Dr Ralph Bunche** ran separate talks on **Rhodes**. Israel signed **Rhodes Armistices** with Egypt, Lebanon, Jordan, and Syria, while Iraq pulled out unsigned. Fighting stopped, yet Arab states refused formal peace, keeping Israel’s **relations with Egypt** tense as Cairo shut Suez to Israeli ships.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Drawn in green pencil, the **Green Line** marked huge **territorial changes**. Israel now held **78%** of former Palestine instead of the UN’s 55%. **Jordan** took the West Bank and East Jerusalem, giving local refugees citizenship, while Egypt ran crowded Gaza—leaving millions angry on both sides of the wire.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Between February and July 1949, acting UN mediator **Dr Ralph Bunche** chaired separate bilateral talks on the island of **Rhodes**. Israel signed four armistices with Egypt, Lebanon, Jordan, and Syria, while Iraq withdrew without signing. Open combat ended, yet Arab states refused formal peace treaties. Egypt barred Israeli ships from Suez, keeping Israel’s relations with **Egypt** locked in hostility.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Drawn on military maps in green crayon, the **Green Line** sealed sweeping territorial changes across former Palestine. Israel now held **78%** of Mandatory Palestine rather than the 55% proposed under UN partition. Meanwhile, **Jordan** annexed the West Bank and East Jerusalem, granting Palestinian refugees inside its borders full citizenship, while Egypt administered Gaza.</p>",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Between February and July 1949, UN mediator **Dr Ralph Bunche** ran separate talks on **Rhodes**. Israel signed **Rhodes Armistices** with Egypt, Lebanon, Jordan, and Syria, while Iraq pulled out unsigned. Fighting stopped, yet Arab states refused formal peace, keeping Israel’s **relations with Egypt** tense as Cairo shut Suez to Israeli ships.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Drawn in green pencil, the **Green Line** marked huge **territorial changes**. Israel now held **78%** of former Palestine instead of the UN’s 55%. **Jordan** took the West Bank and East Jerusalem, giving local refugees citizenship, while Egypt ran crowded Gaza—leaving millions angry on both sides of the wire.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Between February and July 1949, acting UN mediator **Dr Ralph Bunche** chaired separate bilateral talks on the island of **Rhodes**. Israel signed four armistices with Egypt, Lebanon, Jordan, and Syria, while Iraq withdrew without signing. Open combat ended, yet Arab states refused formal peace treaties. Egypt barred Israeli ships from Suez, keeping Israel’s relations with **Egypt** locked in hostility.",
+            "<span class=\"para-ref\">[4.2]</span> Drawn on military maps in green crayon, the **Green Line** sealed sweeping territorial changes across former Palestine. Israel now held **78%** of Mandatory Palestine rather than the 55% proposed under UN partition. Meanwhile, **Jordan** annexed the West Bank and East Jerusalem, granting Palestinian refugees inside its borders full citizenship, while Egypt administered Gaza."
           ],
           "sources": [
             {
@@ -4287,17 +4285,17 @@ export default {
             },
             "caption": "Drag the divider to see how the 1948–49 war redrew the UN map: Israel ended with about 78% of Mandatory Palestine instead of about 55%, Jordan held the West Bank and East Jerusalem, Egypt held Gaza — and no Palestinian Arab state was created."
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Between February and July 1949, UN mediator **Dr Ralph Bunche** ran separate talks on **Rhodes**. Israel signed **Rhodes Armistices** with Egypt, Lebanon, Jordan, and Syria, while Iraq pulled out unsigned. Fighting stopped, yet Arab states refused formal peace, keeping Israel’s **relations with Egypt** tense as Cairo shut Suez to Israeli ships.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Drawn in green pencil, the **Green Line** marked huge **territorial changes**. Israel now held **78%** of former Palestine instead of the UN’s 55%. **Jordan** took the West Bank and East Jerusalem, giving local refugees citizenship, while Egypt ran crowded Gaza—leaving millions angry on both sides of the wire.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Between February and July 1949, acting UN mediator **Dr Ralph Bunche** chaired separate bilateral talks on the island of **Rhodes**. Israel signed four armistices with Egypt, Lebanon, Jordan, and Syria, while Iraq withdrew without signing. Open combat ended, yet Arab states refused formal peace treaties. Egypt barred Israeli ships from Suez, keeping Israel’s relations with **Egypt** locked in hostility.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Drawn on military maps in green crayon, the **Green Line** sealed sweeping territorial changes across former Palestine. Israel now held **78%** of Mandatory Palestine rather than the 55% proposed under UN partition. Meanwhile, **Jordan** annexed the West Bank and East Jerusalem, granting Palestinian refugees inside its borders full citizenship, while Egypt administered Gaza.</p>"
         },
         {
           "title": "The Israeli Law of Return & Demographic Surge",
           "theme_heading": "The Israeli Law of Return & Demographic Surge",
           "act": 5,
           "act_title": "Stage 5: The Israeli Law of Return & Demographic Surge — How did the Law of Return (1950), conscription, and US aid consolidate Israel?",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To cement the young state, Israel passed the **Law of Return** in **1950**, giving every Jew worldwide the right to immigrate and gain citizenship. Ben-Gurion paired open entry with forced army service and reserve call-ups so small frontier farms could fight within hours.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Airlifts like **Operation Magic Carpet** from Yemen and Iraq doubled Israel’s Jewish population to **over 1.4 million** by 1952, crowding newcomers into canvas transit camps. Crucial **US aid** to Israel, including a $100 million American bank loan, built homes and roads just across the border from displaced Arab camps.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To strengthen the fragile state, Israel’s Knesset passed the landmark **Law of Return** on 5 July 1950. Every Jewish person worldwide gained the legal right to immigrate to Israel and claim citizenship. Ben-Gurion paired open immigration with compulsory IDF service and reserve duty so vulnerable frontier settlements could mobilise within hours.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> State airlifts such as **Operation Magic Carpet** from Yemen and Iraq doubled the Jewish population from 650,000 to over **1.4 million** citizens by 1952. Newcomers endured rationing inside crowded canvas transit camps called <em>ma’abarot</em>. Vital **US aid** to Israel, including a $100 million Export-Import Bank loan, funded housing while dispossessed refugees watched from just across the ceasefire wire.</p>",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To cement the young state, Israel passed the **Law of Return** in **1950**, giving every Jew worldwide the right to immigrate and gain citizenship. Ben-Gurion paired open entry with forced army service and reserve call-ups so small frontier farms could fight within hours.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Airlifts like **Operation Magic Carpet** from Yemen and Iraq doubled Israel’s Jewish population to **over 1.4 million** by 1952, crowding newcomers into canvas transit camps. Crucial **US aid** to Israel, including a $100 million American bank loan, built homes and roads just across the border from displaced Arab camps.</p>"
+            "<span class=\"para-ref\">[5.1]</span> To strengthen the fragile state, Israel’s Knesset passed the landmark **Law of Return** on 5 July 1950. Every Jewish person worldwide gained the legal right to immigrate to Israel and claim citizenship. Ben-Gurion paired open immigration with compulsory IDF service and reserve duty so vulnerable frontier settlements could mobilise within hours.",
+            "<span class=\"para-ref\">[5.2]</span> State airlifts such as **Operation Magic Carpet** from Yemen and Iraq doubled the Jewish population from 650,000 to over **1.4 million** citizens by 1952. Newcomers endured rationing inside crowded canvas transit camps called <em>ma’abarot</em>. Vital **US aid** to Israel, including a $100 million Export-Import Bank loan, funded housing while dispossessed refugees watched from just across the ceasefire wire."
           ],
           "sources": [
             {
@@ -4332,7 +4330,7 @@ export default {
           "image_alt": "Rows of canvas tents at the Beit Lid maabara immigrant transit camp in Israel in 1950",
           "caption": "Canvas tents stretching across the Beit Lid ma’abara (immigrant transit camp) in 1950, where tens of thousands of Holocaust survivors and Mizrahi Jewish refugees lived under strict rationing as the July 1950 Law of Return doubled Israel’s Jewish population.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To cement the young state, Israel passed the **Law of Return** in **1950**, giving every Jew worldwide the right to immigrate and gain citizenship. Ben-Gurion paired open entry with forced army service and reserve call-ups so small frontier farms could fight within hours.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Airlifts like **Operation Magic Carpet** from Yemen and Iraq doubled Israel’s Jewish population to **over 1.4 million** by 1952, crowding newcomers into canvas transit camps. Crucial **US aid** to Israel, including a $100 million American bank loan, built homes and roads just across the border from displaced Arab camps.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To strengthen the fragile state, Israel’s Knesset passed the landmark **Law of Return** on 5 July 1950. Every Jewish person worldwide gained the legal right to immigrate to Israel and claim citizenship. Ben-Gurion paired open immigration with compulsory IDF service and reserve duty so vulnerable frontier settlements could mobilise within hours.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> State airlifts such as **Operation Magic Carpet** from Yemen and Iraq doubled the Jewish population from 650,000 to over **1.4 million** citizens by 1952. Newcomers endured rationing inside crowded canvas transit camps called <em>ma’abarot</em>. Vital **US aid** to Israel, including a $100 million Export-Import Bank loan, funded housing while dispossessed refugees watched from just across the ceasefire wire.</p>"
         }
       ],
       "quiz": [
@@ -4341,13 +4339,13 @@ export default {
           "question": "What major military weakness undermined the five Arab League armies that invaded Palestine in May 1948?",
           "q": "What major military weakness undermined the five Arab League armies that invaded Palestine in May 1948?",
           "options": [
-            "Five Arab armies invaded without one joint plan",
+            "They lacked a unified military command",
             "They had no tanks, artillery, or combat aircraft",
             "The Soviet Union imposed a naval blockade on Egypt",
             "The United Nations deployed peacekeeping troops to stop them"
           ],
-          "answer": "Five Arab armies invaded without one joint plan",
-          "a": "Five Arab armies invaded without one joint plan",
+          "answer": "They lacked a unified military command",
+          "a": "They lacked a unified military command",
           "explanation": "Although five Arab League nations invaded Palestine on 15 May 1948, their armies operated without a unified military command, weakening their assault against outnumbered Israeli defenders."
         },
         {
@@ -4444,13 +4442,13 @@ export default {
           "question": "How did the June 1948 truce reverse the military balance during the first Arab-Israeli war?",
           "q": "How did the June 1948 truce reverse the military balance during the first Arab-Israeli war?",
           "options": [
-            "Czech arms flew fighter planes while Haganah, Irgun, and Lehi formed a unified IDF",
+            "Israel bypassed the embargo with secret European weapons while unifying three militias",
             "Five Arab armies merged under a single general staff and captured Tel Aviv",
             "United Nations mediators lifted the arms embargo exclusively for invading Egyptian forces",
             "British officers re-entered Jerusalem to disarm both Israeli and Arab Legion brigades"
           ],
-          "answer": "Czech arms flew fighter planes while Haganah, Irgun, and Lehi formed a unified IDF",
-          "a": "Czech arms flew fighter planes while Haganah, Irgun, and Lehi formed a unified IDF",
+          "answer": "Israel bypassed the embargo with secret European weapons while unifying three militias",
+          "a": "Israel bypassed the embargo with secret European weapons while unifying three militias",
           "explanation": "While Arab states remained divided, Israel used the truce to import Czech arms and forge the unified IDF."
         },
         {
@@ -5420,7 +5418,7 @@ export default {
           "dates": "14–15 May 1948",
           "question": "Why did Ben-Gurion declare Israel on 14 May, and why did Arab armies invade?",
           "questionHeading": "Why did Ben-Gurion declare Israel on 14 May, and why did Arab armies invade?",
-          "prose_hash": "f1cad1e464"
+          "prose_hash": "13a43b201b"
         },
         {
           "step": 2,
@@ -5451,7 +5449,7 @@ export default {
           "dates": "June–July 1948",
           "question": "How did the first UN truce, Czech arms, and a unified IDF turn the war?",
           "questionHeading": "How did the first UN truce, Czech arms, and a unified IDF turn the war?",
-          "prose_hash": "4803d05080"
+          "prose_hash": "425aa2b4e2"
         },
         {
           "step": 3,
@@ -5482,7 +5480,7 @@ export default {
           "dates": "1948–1949",
           "question": "How did the 1948–49 war create the Palestinian refugee crisis and UNRWA?",
           "questionHeading": "How did the 1948–49 war create the Palestinian refugee crisis and UNRWA?",
-          "prose_hash": "128fea0cd6"
+          "prose_hash": "0243c7e21c"
         },
         {
           "step": 4,
@@ -5513,7 +5511,7 @@ export default {
           "dates": "Feb–July 1949",
           "question": "How did the Rhodes Armistices redraw borders while leaving tension unsolved?",
           "questionHeading": "How did the Rhodes Armistices redraw borders while leaving tension unsolved?",
-          "prose_hash": "314118cbc9"
+          "prose_hash": "75516acd90"
         },
         {
           "step": 5,
@@ -5544,7 +5542,7 @@ export default {
           "dates": "1950–1954",
           "question": "How did the Law of Return (1950), conscription, and US aid consolidate Israel?",
           "questionHeading": "How did the Law of Return (1950), conscription, and US aid consolidate Israel?",
-          "prose_hash": "5fca6692ab"
+          "prose_hash": "4f29540794"
         }
       ],
       "slug": "kt1.2-1948-war-aftermath",
@@ -5757,8 +5755,7 @@ export default {
       "hero_image": "/images/cme_new/kt1/cme_l2_banner_jerusalem_judean_hills.jpg",
       "banner_caption": "Panoramic view across the Mount of Olives and the surrounding Judean Hills in Jerusalem, strategic high ground fiercely contested during the 1948–1949 Arab-Israeli War.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_2_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -5801,12 +5798,12 @@ export default {
           "q": "What political union was formed in February 1958, uniting Egypt and Syria under President Nasser's single leadership?",
           "options": [
             "The Arab Federation of Iraq and Jordan",
-            "The UAR",
+            "The United Arab Republic (UAR)",
             "The League of Arab States",
             "The Gulf Cooperation Council"
           ],
-          "answer": "The UAR",
-          "a": "The UAR",
+          "answer": "The United Arab Republic (UAR)",
+          "a": "The United Arab Republic (UAR)",
           "explanation": "Syria's leaders feared a Communist takeover and sought union with Cairo. The UAR lasted until September 1961, when Syrian army officers staged a coup and seceded from Egyptian domination."
         },
         {
@@ -5974,12 +5971,12 @@ export default {
           "q": "What was Operation Kadesh launched on 29 October 1956?",
           "options": [
             "The British Royal Air Force bombing of Cairo international airport",
-            "Operation Kadesh across Sinai racing toward Suez",
+            "The Israeli military invasion of the Sinai Peninsula, advancing rapidly toward the Suez Canal",
             "The Egyptian amphibious assault across the Straits of Tiran",
             "A combined Arab invasion of northern Israel from Syria and Jordan"
           ],
-          "answer": "Operation Kadesh across Sinai racing toward Suez",
-          "a": "Operation Kadesh across Sinai racing toward Suez",
+          "answer": "The Israeli military invasion of the Sinai Peninsula, advancing rapidly toward the Suez Canal",
+          "a": "The Israeli military invasion of the Sinai Peninsula, advancing rapidly toward the Suez Canal",
           "explanation": "Israeli paratroopers dropped near the Mitla Pass under Colonel Ariel Sharon, and mechanised columns swept through the Sinai, routing Egyptian defenders in less than a week."
         },
         {
@@ -6006,13 +6003,13 @@ export default {
           "question": "Why did Britain and France use an Israeli desert attack as cover for invading Egypt?",
           "q": "Why did Britain and France use an Israeli desert attack as cover for invading Egypt?",
           "options": [
-            "Israel would invade Sinai so Britain and France could march in as peacekeepers",
+            "The secret villa plot let Anglo-French forces pose as peacekeepers seizing the waterway",
             "United Nations observers invited European paratroopers to occupy Egyptian airfields in October",
             "President Eisenhower urged London and Paris to overthrow Nasser before November elections",
             "Israeli brigades lacked transport aircraft and needed French pilots to reach Gaza"
           ],
-          "answer": "Israel would invade Sinai so Britain and France could march in as peacekeepers",
-          "a": "Israel would invade Sinai so Britain and France could march in as peacekeepers",
+          "answer": "The secret villa plot let Anglo-French forces pose as peacekeepers seizing the waterway",
+          "a": "The secret villa plot let Anglo-French forces pose as peacekeepers seizing the waterway",
           "explanation": "Under the Sèvres collusion, Israel’s Sinai advance gave Britain and France a fabricated pretext to seize Port Said."
         },
         {
@@ -6067,13 +6064,13 @@ export default {
           "question": "How did superpower pressure transform the outcome of the 1956 invasion for Egypt and Britain?",
           "q": "How did superpower pressure transform the outcome of the 1956 invasion for Egypt and Britain?",
           "options": [
-            "American threats to crash the pound forced retreat and left Nasser triumphant",
+            "American financial threats forced British withdrawal, turning military defeat into Egyptian political triumph",
             "Soviet nuclear strikes forced Israeli tanks back from Port Said within forty-eight hours",
             "IMF emergency loans allowed Britain to keep control of Suez until late 1958",
             "United Nations troops closed the Gulf of Aqaba to all Israeli commercial tankers"
           ],
-          "answer": "American threats to crash the pound forced retreat and left Nasser triumphant",
-          "a": "American threats to crash the pound forced retreat and left Nasser triumphant",
+          "answer": "American financial threats forced British withdrawal, turning military defeat into Egyptian political triumph",
+          "a": "American financial threats forced British withdrawal, turning military defeat into Egyptian political triumph",
           "explanation": "US threats to collapse sterling forced Eden’s retreat, shattering British imperial prestige while elevating Nasser across Arab capitals."
         }
       ],
@@ -6124,7 +6121,7 @@ export default {
           {
             "stage": 1,
             "question": "What major military weakness undermined the five Arab League armies that invaded Palestine in May 1948?",
-            "answer": "Five Arab armies invaded without one joint plan",
+            "answer": "They lacked a unified military command",
             "explanation": "Although five Arab League nations invaded Palestine on 15 May 1948, their armies operated without a unified military command, weakening their assault against outnumbered Israeli defenders."
           },
           {
@@ -6167,7 +6164,7 @@ export default {
             "stage": 2,
             "tier": "schema",
             "question": "How did the June 1948 truce reverse the military balance during the first Arab-Israeli war?",
-            "answer": "Czech arms flew fighter planes while Haganah, Irgun, and Lehi formed a unified IDF",
+            "answer": "Israel bypassed the embargo with secret European weapons while unifying three militias",
             "explanation": "While Arab states remained divided, Israel used the truce to import Czech arms and forge the unified IDF."
           },
           {
@@ -6343,7 +6340,7 @@ export default {
             "connective": "Blocked from buying weapons by Western powers, Nasser turned directly to the Communist Eastern Bloc...",
             "exam_link": "Q1 Consequence: Convinced Nasser to buy Soviet weapons, which brought Cold War rivalries directly into the Middle East conflict.",
             "question": "How did Israel’s Gaza raid humiliate Nasser and escalate border hostility?",
-            "prose_hash": "f113de0d25"
+            "prose_hash": "9add9d8d52"
           },
           {
             "step": 2,
@@ -6359,7 +6356,7 @@ export default {
             "connective": "Alarmed by Egypt’s friendship with the Soviet Union, the United States retaliated economically...",
             "exam_link": "Q2 Narrative Account: Led the USA to cancel financial funding for the Aswan High Dam, triggering the Suez nationalisation.",
             "question": "Why did Nasser sign the Czech arms deal and blockade the Straits of Tiran?",
-            "prose_hash": "b43b036ece"
+            "prose_hash": "e56632a1b4"
           },
           {
             "step": 3,
@@ -6375,7 +6372,7 @@ export default {
             "connective": "Britain and France secretly allied with Israel to launch an unprovoked military invasion...",
             "exam_link": "Q1 Consequence: Sparked the military crisis by giving Britain and France an excuse to plan an invasion to reclaim the canal.",
             "question": "Why did losing Aswan Dam loans lead Nasser to nationalise the Suez Canal?",
-            "prose_hash": "2af5992c90"
+            "prose_hash": "f9aee30918"
           },
           {
             "step": 4,
@@ -6391,7 +6388,7 @@ export default {
             "connective": "The invasion provoked intense fury from the superpowers, bringing immediate international pressure...",
             "exam_link": "Q2 Narrative Account: Showed how the imperial conspiracy collapsed under diplomatic and financial pressure from the superpowers.",
             "question": "How did Israel, Britain, and France collude in the secret Sèvres invasion?",
-            "prose_hash": "f15f9af79c"
+            "prose_hash": "b71751e20f"
           },
           {
             "step": 5,
@@ -6407,7 +6404,7 @@ export default {
             "connective": "UN peacekeepers kept the border peaceful for a decade, until rising Arab nationalism triggered the 1967 crisis...",
             "exam_link": "Q1 Consequence: Ended British imperial dominance in the Middle East and made Nasser the undisputed hero of Arab nationalism.",
             "question": "How did US pressure force retreat, deploy UNEF, and lead to the UAR (1958)?",
-            "prose_hash": "2df8c998d8"
+            "prose_hash": "0cacb7bacc"
           }
         ]
       },
@@ -6415,13 +6412,13 @@ export default {
         {
           "title": "The Gaza Raid",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Taking power in Cairo in 1954, Colonel **Gamal Abdel Nasser** claimed **leadership of the Arab world** through bold **Pan-Arabism**, urging Arabs to unite free of Western rule. Pressing Britain out of Suez, Nasser also let Palestinian fighters in Gaza launch raids into southern Israel.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Israeli leaders decided to hit back hard. On 28 February 1955, paratroopers launched **Operation Black Arrow**, an Israeli attack on Gaza that killed **38 Egyptian soldiers**. That bloody **Gaza raid** exposed Egypt’s weak army and stung **Nasser** before his officers. He resolved to buy modern tanks and jets at once.</p>"
+            "<span class=\"para-ref\">[1.1]</span> In 1954, ambitious colonel **Gamal Abdel Nasser** took power in Cairo and asserted Egypt’s leadership of the Arab world through bold **Pan-Arabism**. He championed Arab political, cultural, and economic unity free from Western colonial control. Pressing Britain to quit its Suez bases, Nasser also allowed Palestinian <em>fedayeen</em> guerrillas in Egyptian-held Gaza to raid southern Israel.",
+            "<span class=\"para-ref\">[1.2]</span> Israeli leaders resolved to answer cross-border raids with overwhelming force. On 28 February 1955, Israeli paratroopers launched **Operation Black Arrow**, a major Israeli attack on Gaza that killed **38 Egyptian soldiers**. The bloody strike exposed Egypt’s military weakness and stung Nasser’s pride before his officers. He concluded that Cairo urgently needed modern tanks and jet aircraft."
           ],
           "act": 1,
           "act_title": "Stage 1: The Gaza Raid — How did Israel’s Gaza raid humiliate Nasser and escalate border hostility?",
           "theme_heading": "The Gaza Raid",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Taking power in Cairo in 1954, Colonel **Gamal Abdel Nasser** claimed **leadership of the Arab world** through bold **Pan-Arabism**, urging Arabs to unite free of Western rule. Pressing Britain out of Suez, Nasser also let Palestinian fighters in Gaza launch raids into southern Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Israeli leaders decided to hit back hard. On 28 February 1955, paratroopers launched **Operation Black Arrow**, an Israeli attack on Gaza that killed **38 Egyptian soldiers**. That bloody **Gaza raid** exposed Egypt’s weak army and stung **Nasser** before his officers. He resolved to buy modern tanks and jets at once.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In 1954, ambitious colonel **Gamal Abdel Nasser** took power in Cairo and asserted Egypt’s leadership of the Arab world through bold **Pan-Arabism**. He championed Arab political, cultural, and economic unity free from Western colonial control. Pressing Britain to quit its Suez bases, Nasser also allowed Palestinian <em>fedayeen</em> guerrillas in Egyptian-held Gaza to raid southern Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Israeli leaders resolved to answer cross-border raids with overwhelming force. On 28 February 1955, Israeli paratroopers launched **Operation Black Arrow**, a major Israeli attack on Gaza that killed **38 Egyptian soldiers**. The bloody strike exposed Egypt’s military weakness and stung Nasser’s pride before his officers. He concluded that Cairo urgently needed modern tanks and jet aircraft.</p>",
           "sources": [
             {
               "id": "cme_l4_source_a",
@@ -6466,7 +6463,7 @@ export default {
               "question": "Israel called the Gaza Raid a reprisal; Nasser called it aggression. Why did the same raid push Egypt to rearm?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Taking power in Cairo in 1954, Colonel **Gamal Abdel Nasser** claimed **leadership of the Arab world** through bold **Pan-Arabism**, urging Arabs to unite free of Western rule. Pressing Britain out of Suez, Nasser also let Palestinian fighters in Gaza launch raids into southern Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Israeli leaders decided to hit back hard. On 28 February 1955, paratroopers launched **Operation Black Arrow**, an Israeli attack on Gaza that killed **38 Egyptian soldiers**. That bloody **Gaza raid** exposed Egypt’s weak army and stung **Nasser** before his officers. He resolved to buy modern tanks and jets at once.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In 1954, ambitious colonel **Gamal Abdel Nasser** took power in Cairo and asserted Egypt’s leadership of the Arab world through bold **Pan-Arabism**. He championed Arab political, cultural, and economic unity free from Western colonial control. Pressing Britain to quit its Suez bases, Nasser also allowed Palestinian <em>fedayeen</em> guerrillas in Egyptian-held Gaza to raid southern Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Israeli leaders resolved to answer cross-border raids with overwhelming force. On 28 February 1955, Israeli paratroopers launched **Operation Black Arrow**, a major Israeli attack on Gaza that killed **38 Egyptian soldiers**. The bloody strike exposed Egypt’s military weakness and stung Nasser’s pride before his officers. He concluded that Cairo urgently needed modern tanks and jet aircraft.</p>",
           "image": "/images/cme_nasser_1956.jpg",
           "image_alt": "Portrait photograph of Egyptian President Gamal Abdel Nasser in 1956 during his rise as champion of Pan-Arabism.",
           "caption": "Egyptian President Gamal Abdel Nasser in 1956. His bold Pan-Arab leadership and backing for cross-border fedayeen raids from Gaza brought Egypt into escalating confrontation with Israel and Britain."
@@ -6474,13 +6471,13 @@ export default {
         {
           "title": "The Czech Arms Deal",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Nasser asked London and Washington for modern arms first, yet both demanded Cairo join anti-Soviet military pacts. Refusing Western strings, Nasser backed neutrality at Bandung in 1955 inside the **Non-Aligned Movement**. He also tightened Egypt’s blockade on Israeli ships at the **Straits of Tiran**.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In September 1955, Nasser stunned the West by unveiling the **Czech Arms Deal**. Trading **Egyptian cotton** for 200 Soviet MiG jets and 300 tanks through Prague, Moscow broke the West’s grip on Middle East arms. Alarmed Israeli generals pressed to strike before Egyptian crews learned the new kit.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Nasser first asked Washington and London to sell him modern weapons, but Western powers demanded that Cairo join anti-Soviet Cold War pacts. Refusing foreign strings, Nasser championed neutralism at Bandung inside the **Non-Aligned Movement** in April 1955. He also tightened Egypt’s naval blockade at the **Straits of Tiran**, cutting off Israeli shipping bound for Eilat.",
+            "<span class=\"para-ref\">[2.2]</span> In September 1955, Nasser stunned Western capitals by unveiling the **Czechoslovak Arms Deal**. Egypt traded **Egyptian cotton** for 200 Soviet MiG-15 fighter jets and 300 heavy tanks routed through Prague. Overnight, Moscow shattered the Western arms monopoly to become Cairo’s chief supplier. Alarmed Israeli generals pressed to strike before Egyptian crews mastered the new weapons."
           ],
           "act": 2,
           "act_title": "Stage 2: The Czech Arms Deal — Why did Nasser sign the Czech arms deal and blockade the Straits of Tiran?",
           "theme_heading": "The Czech Arms Deal",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Nasser asked London and Washington for modern arms first, yet both demanded Cairo join anti-Soviet military pacts. Refusing Western strings, Nasser backed neutrality at Bandung in 1955 inside the **Non-Aligned Movement**. He also tightened Egypt’s blockade on Israeli ships at the **Straits of Tiran**.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In September 1955, Nasser stunned the West by unveiling the **Czech Arms Deal**. Trading **Egyptian cotton** for 200 Soviet MiG jets and 300 tanks through Prague, Moscow broke the West’s grip on Middle East arms. Alarmed Israeli generals pressed to strike before Egyptian crews learned the new kit.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Nasser first asked Washington and London to sell him modern weapons, but Western powers demanded that Cairo join anti-Soviet Cold War pacts. Refusing foreign strings, Nasser championed neutralism at Bandung inside the **Non-Aligned Movement** in April 1955. He also tightened Egypt’s naval blockade at the **Straits of Tiran**, cutting off Israeli shipping bound for Eilat.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In September 1955, Nasser stunned Western capitals by unveiling the **Czechoslovak Arms Deal**. Egypt traded **Egyptian cotton** for 200 Soviet MiG-15 fighter jets and 300 heavy tanks routed through Prague. Overnight, Moscow shattered the Western arms monopoly to become Cairo’s chief supplier. Alarmed Israeli generals pressed to strike before Egyptian crews mastered the new weapons.</p>",
           "sources": [
             {
               "id": "cme_l4_source_b",
@@ -6514,18 +6511,18 @@ export default {
           "image": "/images/cme_plate_egyptian_mig15_fighter.jpg",
           "image_alt": "Soviet-built Egyptian Air Force MiG-15UTI swept-wing jet aircraft on an airfield apron",
           "caption": "An Egyptian Air Force Soviet-built MiG-15UTI swept-wing jet aircraft—symbolising Nasser’s September 1955 Czech Arms Deal, which shattered Western arms rationing in the Middle East and alarmed Israeli military planners.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Nasser asked London and Washington for modern arms first, yet both demanded Cairo join anti-Soviet military pacts. Refusing Western strings, Nasser backed neutrality at Bandung in 1955 inside the **Non-Aligned Movement**. He also tightened Egypt’s blockade on Israeli ships at the **Straits of Tiran**.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In September 1955, Nasser stunned the West by unveiling the **Czech Arms Deal**. Trading **Egyptian cotton** for 200 Soviet MiG jets and 300 tanks through Prague, Moscow broke the West’s grip on Middle East arms. Alarmed Israeli generals pressed to strike before Egyptian crews learned the new kit.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Nasser first asked Washington and London to sell him modern weapons, but Western powers demanded that Cairo join anti-Soviet Cold War pacts. Refusing foreign strings, Nasser championed neutralism at Bandung inside the **Non-Aligned Movement** in April 1955. He also tightened Egypt’s naval blockade at the **Straits of Tiran**, cutting off Israeli shipping bound for Eilat.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In September 1955, Nasser stunned Western capitals by unveiling the **Czechoslovak Arms Deal**. Egypt traded **Egyptian cotton** for 200 Soviet MiG-15 fighter jets and 300 heavy tanks routed through Prague. Overnight, Moscow shattered the Western arms monopoly to become Cairo’s chief supplier. Alarmed Israeli generals pressed to strike before Egyptian crews mastered the new weapons.</p>"
         },
         {
           "title": "Dam Loans Cancelled & Suez Canal Nationalised",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At home, Nasser pinned his name on building the **Aswan High Dam** across the Nile to stop floods and power factories. At first, Britain and America offered $56 million in dam loans. When Nasser bought Soviet arms and backed **Communist China** in 1956, US envoy **John Foster Dulles** pulled the **Aswan Dam loans** back.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Nasser hit back before a roaring crowd in Alexandria on **26 July 1956**. Using **nationalisation**, he seized the British- and French-owned **Suez Canal** Company on the spot, declaring shipping tolls would build the dam instead. Furious leaders in London and Paris began plotting war to take back the canal.</p>"
+            "<span class=\"para-ref\">[3.1]</span> At home, Nasser staked his prestige on building the **Aswan High Dam** across the River Nile to control floods and industrialise Egypt with hydroelectric power. Initially, Washington and London offered a $56 million World Bank loan to keep Cairo friendly. However, Nasser bought Soviet arms and officially recognised **Communist China** in May 1956. US Secretary of State **John Foster Dulles** angrily cancelled the loan.",
+            "<span class=\"para-ref\">[3.2]</span> Nasser struck back before a roaring crowd in Alexandria on **26 July 1956**. He nationalised the British- and French-owned **Suez Canal** Company on the spot. Canal transit tolls, he announced, would fund the Aswan High Dam instead. Outraged ministers in London and Paris compared Nasser to Mussolini and began plotting military force to retake the waterway."
           ],
           "act": 3,
           "act_title": "Stage 3: Dam Loans Cancelled & Suez Canal Nationalised — Why did losing Aswan Dam loans lead Nasser to nationalise the Suez Canal?",
           "theme_heading": "Dam Loans Cancelled & Suez Canal Nationalised",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At home, Nasser pinned his name on building the **Aswan High Dam** across the Nile to stop floods and power factories. At first, Britain and America offered $56 million in dam loans. When Nasser bought Soviet arms and backed **Communist China** in 1956, US envoy **John Foster Dulles** pulled the **Aswan Dam loans** back.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Nasser hit back before a roaring crowd in Alexandria on **26 July 1956**. Using **nationalisation**, he seized the British- and French-owned **Suez Canal** Company on the spot, declaring shipping tolls would build the dam instead. Furious leaders in London and Paris began plotting war to take back the canal.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At home, Nasser staked his prestige on building the **Aswan High Dam** across the River Nile to control floods and industrialise Egypt with hydroelectric power. Initially, Washington and London offered a $56 million World Bank loan to keep Cairo friendly. However, Nasser bought Soviet arms and officially recognised **Communist China** in May 1956. US Secretary of State **John Foster Dulles** angrily cancelled the loan.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Nasser struck back before a roaring crowd in Alexandria on **26 July 1956**. He nationalised the British- and French-owned **Suez Canal** Company on the spot. Canal transit tolls, he announced, would fund the Aswan High Dam instead. Outraged ministers in London and Paris compared Nasser to Mussolini and began plotting military force to retake the waterway.</p>",
           "sources": [
             {
               "id": "cme_l4_source_c",
@@ -6555,18 +6552,18 @@ export default {
           "image_alt": "Egyptian President Gamal Abdel Nasser waving from an open car to jubilant crowds in Cairo after nationalising the Suez Canal Company in July 1956",
           "caption": "President Gamal Abdel Nasser waves to ecstatic crowds in Cairo after announcing the nationalisation of the Suez Canal Company on 26 July 1956—using canal tolls to fund the Aswan High Dam after the USA and Britain cancelled their loans.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At home, Nasser pinned his name on building the **Aswan High Dam** across the Nile to stop floods and power factories. At first, Britain and America offered $56 million in dam loans. When Nasser bought Soviet arms and backed **Communist China** in 1956, US envoy **John Foster Dulles** pulled the **Aswan Dam loans** back.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Nasser hit back before a roaring crowd in Alexandria on **26 July 1956**. Using **nationalisation**, he seized the British- and French-owned **Suez Canal** Company on the spot, declaring shipping tolls would build the dam instead. Furious leaders in London and Paris began plotting war to take back the canal.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At home, Nasser staked his prestige on building the **Aswan High Dam** across the River Nile to control floods and industrialise Egypt with hydroelectric power. Initially, Washington and London offered a $56 million World Bank loan to keep Cairo friendly. However, Nasser bought Soviet arms and officially recognised **Communist China** in May 1956. US Secretary of State **John Foster Dulles** angrily cancelled the loan.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Nasser struck back before a roaring crowd in Alexandria on **26 July 1956**. He nationalised the British- and French-owned **Suez Canal** Company on the spot. Canal transit tolls, he announced, would fund the Aswan High Dam instead. Outraged ministers in London and Paris compared Nasser to Mussolini and began plotting military force to retake the waterway.</p>"
         },
         {
           "title": "The Secret Sèvres Plot & Invasion",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In October 1956, British Prime Minister Sir Anthony Eden and French leaders met Ben-Gurion quietly outside Paris. They signed the **secret Sèvres** agreement launching the **Suez Crisis**: Israel would invade Sinai in 1956 so Britain and France could march in as \"peacekeepers\" and grab the **Suez Canal**.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 29 October, Israel launched **Operation Kadesh** across Sinai and raced toward Suez. Right on cue, London and Paris told both sides to pull back. When Nasser refused, Anglo-French bombers hit Egyptian airfields and troops landed at Port Said—yet Washington was watching with cold fury.</p>"
+            "<span class=\"para-ref\">[4.1]</span> In late October 1956, British Prime Minister **Sir Anthony Eden** and French ministers met David Ben-Gurion secretly at a villa outside Paris. Together they signed the **secret Sèvres agreement** at the heart of the **Suez Crisis**. Under their plot, Israel would attack across Sinai in 1956 so Britain and France could step in as \"peacekeepers\" and seize the canal.",
+            "<span class=\"para-ref\">[4.2]</span> On 29 October 1956, Israel launched **Operation Kadesh**, the Israeli military invasion of the **Sinai** Peninsula. Paratroopers dropped near the Mitla Pass as columns advanced rapidly toward the Suez Canal. Right on cue, London and Paris ordered both armies back; when Nasser refused, Anglo-French bombers struck Egyptian airfields and paratroopers landed at **Port Said**."
           ],
           "act": 4,
           "act_title": "Stage 4: The Secret Sèvres Plot & Invasion — How did Israel, Britain, and France collude in the secret Sèvres invasion?",
           "theme_heading": "The Secret Sèvres Plot & Invasion",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In October 1956, British Prime Minister Sir Anthony Eden and French leaders met Ben-Gurion quietly outside Paris. They signed the **secret Sèvres** agreement launching the **Suez Crisis**: Israel would invade Sinai in 1956 so Britain and France could march in as \"peacekeepers\" and grab the **Suez Canal**.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 29 October, Israel launched **Operation Kadesh** across Sinai and raced toward Suez. Right on cue, London and Paris told both sides to pull back. When Nasser refused, Anglo-French bombers hit Egyptian airfields and troops landed at Port Said—yet Washington was watching with cold fury.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In late October 1956, British Prime Minister **Sir Anthony Eden** and French ministers met David Ben-Gurion secretly at a villa outside Paris. Together they signed the **secret Sèvres agreement** at the heart of the **Suez Crisis**. Under their plot, Israel would attack across Sinai in 1956 so Britain and France could step in as \"peacekeepers\" and seize the canal.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 29 October 1956, Israel launched **Operation Kadesh**, the Israeli military invasion of the **Sinai** Peninsula. Paratroopers dropped near the Mitla Pass as columns advanced rapidly toward the Suez Canal. Right on cue, London and Paris ordered both armies back; when Nasser refused, Anglo-French bombers struck Egyptian airfields and paratroopers landed at **Port Said**.</p>",
           "sources": [
             {
               "id": "cme_l4_source_d",
@@ -6593,7 +6590,7 @@ export default {
             }
           ],
           "isReversed": true,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In October 1956, British Prime Minister Sir Anthony Eden and French leaders met Ben-Gurion quietly outside Paris. They signed the **secret Sèvres** agreement launching the **Suez Crisis**: Israel would invade Sinai in 1956 so Britain and France could march in as \"peacekeepers\" and grab the **Suez Canal**.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 29 October, Israel launched **Operation Kadesh** across Sinai and raced toward Suez. Right on cue, London and Paris told both sides to pull back. When Nasser refused, Anglo-French bombers hit Egyptian airfields and troops landed at Port Said—yet Washington was watching with cold fury.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In late October 1956, British Prime Minister **Sir Anthony Eden** and French ministers met David Ben-Gurion secretly at a villa outside Paris. Together they signed the **secret Sèvres agreement** at the heart of the **Suez Crisis**. Under their plot, Israel would attack across Sinai in 1956 so Britain and France could step in as \"peacekeepers\" and seize the canal.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 29 October 1956, Israel launched **Operation Kadesh**, the Israeli military invasion of the **Sinai** Peninsula. Paratroopers dropped near the Mitla Pass as columns advanced rapidly toward the Suez Canal. Right on cue, London and Paris ordered both armies back; when Nasser refused, Anglo-French bombers struck Egyptian airfields and paratroopers landed at **Port Said**.</p>",
           "concept_widget": {
             "discussion_prompt": "Why did Britain and France disguise their invasion as peacekeeping instead of attacking Egypt openly?",
             "nodes": [
@@ -6619,7 +6616,7 @@ export default {
             "eyebrow": "Secret Collusion • Oct–Nov 1956",
             "title": "How the Secret Sèvres Plot Triggered Invasion",
             "placement": "stage",
-            "prose_hash": "2c2b2ea57885"
+            "prose_hash": "1670c5eaae26"
           },
           "stage_hook_map": {
             "id": "cme-l3-suez-map",
@@ -6681,13 +6678,13 @@ export default {
         {
           "title": "US Ultimatum & British Retreat",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> US President **Dwight D. Eisenhower** was outraged that close allies had deceived him while Soviet tanks crushed Hungary. America threatened to block vital loans and crash the pound unless fighting stopped at once. Facing ruin, Eden ordered a ceasefire on **6 November 1956**.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By March 1957, invading troops retreated as **UNEF** peacekeepers guarded Gaza and the **Straits of Tiran** reopened for Israel. Defeated in battle yet triumphant at home, Nasser kept the canal and backed the formation of the **UAR** with Syria in **1958**—ending Britain’s old grip on the Middle East.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Instead of restoring imperial power, the secret plot provoked furious superpower anger. US President **Dwight D. Eisenhower** was outraged that his allies had deceived him during the Soviet crushing of Hungary. Washington threatened to block IMF loans and collapse the pound unless Britain halted immediately. Faced with financial ruin, Eden called a ceasefire on **6 November 1956**.",
+            "<span class=\"para-ref\">[5.2]</span> By March 1957, US pressure forced invading troops out as **UNEF** (United Nations Emergency Force) deployed along the border. Simultaneously, the **Straits of Tiran** reopened to Israeli shipping. Turning military defeat into political triumph, Nasser kept the canal and united Egypt and Syria in February 1958 into the **United Arab Republic** (UAR), leaving Britain’s Middle Eastern empire broken."
           ],
           "act": 5,
           "act_title": "Stage 5: US Ultimatum & British Retreat — How did US pressure force retreat, deploy UNEF, and lead to the UAR (1958)?",
           "theme_heading": "US Ultimatum & British Retreat",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> US President **Dwight D. Eisenhower** was outraged that close allies had deceived him while Soviet tanks crushed Hungary. America threatened to block vital loans and crash the pound unless fighting stopped at once. Facing ruin, Eden ordered a ceasefire on **6 November 1956**.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By March 1957, invading troops retreated as **UNEF** peacekeepers guarded Gaza and the **Straits of Tiran** reopened for Israel. Defeated in battle yet triumphant at home, Nasser kept the canal and backed the formation of the **UAR** with Syria in **1958**—ending Britain’s old grip on the Middle East.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Instead of restoring imperial power, the secret plot provoked furious superpower anger. US President **Dwight D. Eisenhower** was outraged that his allies had deceived him during the Soviet crushing of Hungary. Washington threatened to block IMF loans and collapse the pound unless Britain halted immediately. Faced with financial ruin, Eden called a ceasefire on **6 November 1956**.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By March 1957, US pressure forced invading troops out as **UNEF** (United Nations Emergency Force) deployed along the border. Simultaneously, the **Straits of Tiran** reopened to Israeli shipping. Turning military defeat into political triumph, Nasser kept the canal and united Egypt and Syria in February 1958 into the **United Arab Republic** (UAR), leaving Britain’s Middle Eastern empire broken.</p>",
           "sources": [
             {
               "id": "cme_l4_source_e",
@@ -6717,7 +6714,7 @@ export default {
           "image_alt": "Yugoslav and Swedish soldiers of the United Nations Emergency Force (UNEF) patrolling the Sinai desert on 15 January 1957",
           "caption": "Yugoslav and Swedish peacekeepers of the newly created United Nations Emergency Force (UNEF) patrolling the Sinai Peninsula on 15 January 1957, deployed to police the Egyptian–Israeli frontier and reopen the Straits of Tiran after US financial pressure forced Anglo-French and Israeli withdrawal.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> US President **Dwight D. Eisenhower** was outraged that close allies had deceived him while Soviet tanks crushed Hungary. America threatened to block vital loans and crash the pound unless fighting stopped at once. Facing ruin, Eden ordered a ceasefire on **6 November 1956**.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By March 1957, invading troops retreated as **UNEF** peacekeepers guarded Gaza and the **Straits of Tiran** reopened for Israel. Defeated in battle yet triumphant at home, Nasser kept the canal and backed the formation of the **UAR** with Syria in **1958**—ending Britain’s old grip on the Middle East.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Instead of restoring imperial power, the secret plot provoked furious superpower anger. US President **Dwight D. Eisenhower** was outraged that his allies had deceived him during the Soviet crushing of Hungary. Washington threatened to block IMF loans and collapse the pound unless Britain halted immediately. Faced with financial ruin, Eden called a ceasefire on **6 November 1956**.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By March 1957, US pressure forced invading troops out as **UNEF** (United Nations Emergency Force) deployed along the border. Simultaneously, the **Straits of Tiran** reopened to Israeli shipping. Turning military defeat into political triumph, Nasser kept the canal and united Egypt and Syria in February 1958 into the **United Arab Republic** (UAR), leaving Britain’s Middle Eastern empire broken.</p>"
         }
       ],
       "draw_tasks": [],
@@ -7502,7 +7499,7 @@ export default {
           "questionHeading": "How did Israel’s Gaza raid humiliate Nasser and escalate border hostility?",
           "para_ref": "[4.2]",
           "paraRef": "[4.2]",
-          "prose_hash": "f113de0d25"
+          "prose_hash": "9add9d8d52"
         },
         {
           "step": 2,
@@ -7530,7 +7527,7 @@ export default {
           "questionHeading": "Why did Nasser sign the Czech arms deal and blockade the Straits of Tiran?",
           "para_ref": "[4.2]",
           "paraRef": "[4.2]",
-          "prose_hash": "b43b036ece"
+          "prose_hash": "e56632a1b4"
         },
         {
           "step": 3,
@@ -7558,7 +7555,7 @@ export default {
           "questionHeading": "Why did losing Aswan Dam loans lead Nasser to nationalise the Suez Canal?",
           "para_ref": "[4.3]",
           "paraRef": "[4.3]",
-          "prose_hash": "2af5992c90"
+          "prose_hash": "f9aee30918"
         },
         {
           "step": 4,
@@ -7586,7 +7583,7 @@ export default {
           "questionHeading": "How did Israel, Britain, and France collude in the secret Sèvres invasion?",
           "para_ref": "[4.5]",
           "paraRef": "[4.5]",
-          "prose_hash": "f15f9af79c"
+          "prose_hash": "b71751e20f"
         },
         {
           "step": 5,
@@ -7614,7 +7611,7 @@ export default {
           "questionHeading": "How did US pressure force retreat, deploy UNEF, and lead to the UAR (1958)?",
           "para_ref": "[4.6]",
           "paraRef": "[4.6]",
-          "prose_hash": "2df8c998d8"
+          "prose_hash": "0cacb7bacc"
         }
       ],
       "slug": "kt1.3-suez-crisis",
@@ -7845,8 +7842,7 @@ export default {
       "hero_image": "/images/cme_new/kt1/cme_l3_banner_suez_canal_transit.jpg",
       "banner_caption": "Merchant cargo vessel Jalagouri and a pilot launch transiting the Suez Canal (1976), the strategic waterway whose July 1956 nationalisation by President Nasser sparked the Suez Crisis.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_3_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_4",
@@ -8035,7 +8031,7 @@ export default {
           {
             "stage": 5,
             "question": "What political union was formed in February 1958, uniting Egypt and Syria under President Nasser's single leadership?",
-            "answer": "The UAR",
+            "answer": "The United Arab Republic (UAR)",
             "explanation": "Syria's leaders feared a Communist takeover and sought union with Cairo. The UAR lasted until September 1961, when Syrian army officers staged a coup and seceded from Egyptian domination."
           },
           {
@@ -8055,14 +8051,14 @@ export default {
             "stage": 4,
             "tier": "schema",
             "question": "Why did Britain and France use an Israeli desert attack as cover for invading Egypt?",
-            "answer": "Israel would invade Sinai so Britain and France could march in as peacekeepers",
+            "answer": "The secret villa plot let Anglo-French forces pose as peacekeepers seizing the waterway",
             "explanation": "Under the Sèvres collusion, Israel’s Sinai advance gave Britain and France a fabricated pretext to seize Port Said."
           },
           {
             "stage": 5,
             "tier": "schema",
             "question": "How did superpower pressure transform the outcome of the 1956 invasion for Egypt and Britain?",
-            "answer": "American threats to crash the pound forced retreat and left Nasser triumphant",
+            "answer": "American financial threats forced British withdrawal, turning military defeat into Egyptian political triumph",
             "explanation": "US threats to collapse sterling forced Eden’s retreat, shattering British imperial prestige while elevating Nasser across Arab capitals."
           }
         ]
@@ -8116,13 +8112,13 @@ export default {
         {
           "title": "The 1964 Cairo Conference & Founding of the PLO",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In January **1964**, Nasser invited thirteen Arab leaders to the **Cairo Conference**. **Escalating tension between Israel, Syria** and **Jordan** over the River Jordan risked sparking war before Arab armies were ready. Nasser urged fellow rulers to hold back until their forces grew stronger.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> To steer Palestinian hopes without losing control, the summit backed a new political body. Meeting in East Jerusalem in May 1964, veteran diplomat **Ahmad Shukeiri** launched the **PLO** (**Palestine Liberation Organisation**). Its charter rejected Israel and gave camp refugees their first official national voice.</p>"
+            "<span class=\"para-ref\">[1.1]</span> In January **1964**, President Nasser hosted thirteen Arab monarchs and presidents at the **Cairo Conference** to oppose Israeli water plans without stumbling into premature war. Escalating tension between Israel, Syria, and Jordan centred on the shared waters of the River Jordan. Even so, Nasser warned fellow leaders that Arab regular armies were not yet strong enough for open battle.",
+            "<span class=\"para-ref\">[1.2]</span> To channel Palestinian resistance under Arab League supervision, the summit backed a dedicated political body. Meeting in Jordanian-ruled East Jerusalem in May 1964, veteran diplomat **Ahmad Shukeiri** founded the **Palestine Liberation Organisation** (PLO). Its National Charter declared Israel’s creation invalid and gave displaced camp refugees an official national voice for the first time."
           ],
           "act": 1,
           "act_title": "Stage 1: The 1964 Cairo Conference & Founding of the PLO — Why did Arab leaders meet in Cairo and establish the PLO in January 1964?",
           "theme_heading": "The 1964 Cairo Conference & Founding of the PLO",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In January **1964**, Nasser invited thirteen Arab leaders to the **Cairo Conference**. **Escalating tension between Israel, Syria** and **Jordan** over the River Jordan risked sparking war before Arab armies were ready. Nasser urged fellow rulers to hold back until their forces grew stronger.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> To steer Palestinian hopes without losing control, the summit backed a new political body. Meeting in East Jerusalem in May 1964, veteran diplomat **Ahmad Shukeiri** launched the **PLO** (**Palestine Liberation Organisation**). Its charter rejected Israel and gave camp refugees their first official national voice.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In January **1964**, President Nasser hosted thirteen Arab monarchs and presidents at the **Cairo Conference** to oppose Israeli water plans without stumbling into premature war. Escalating tension between Israel, Syria, and Jordan centred on the shared waters of the River Jordan. Even so, Nasser warned fellow leaders that Arab regular armies were not yet strong enough for open battle.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> To channel Palestinian resistance under Arab League supervision, the summit backed a dedicated political body. Meeting in Jordanian-ruled East Jerusalem in May 1964, veteran diplomat **Ahmad Shukeiri** founded the **Palestine Liberation Organisation** (PLO). Its National Charter declared Israel’s creation invalid and gave displaced camp refugees an official national voice for the first time.</p>",
           "sources": [
             {
               "id": "cme_l5_source_a",
@@ -8173,18 +8169,18 @@ export default {
           "image_alt": "Egyptian President Gamal Abdel Nasser shaking hands with Syrian President Amin al-Hafiz at Cairo Airport ahead of the First Arab League Summit in January 1964",
           "caption": "Egyptian President Gamal Abdel Nasser (right) greets Syrian President Amin al-Hafiz (left) in Cairo ahead of the January 1964 First Arab League Summit—convened to coordinate Jordan headwater diversion plans against Israel’s National Water Carrier and authorise the founding of the PLO.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In January **1964**, Nasser invited thirteen Arab leaders to the **Cairo Conference**. **Escalating tension between Israel, Syria** and **Jordan** over the River Jordan risked sparking war before Arab armies were ready. Nasser urged fellow rulers to hold back until their forces grew stronger.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> To steer Palestinian hopes without losing control, the summit backed a new political body. Meeting in East Jerusalem in May 1964, veteran diplomat **Ahmad Shukeiri** launched the **PLO** (**Palestine Liberation Organisation**). Its charter rejected Israel and gave camp refugees their first official national voice.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In January **1964**, President Nasser hosted thirteen Arab monarchs and presidents at the **Cairo Conference** to oppose Israeli water plans without stumbling into premature war. Escalating tension between Israel, Syria, and Jordan centred on the shared waters of the River Jordan. Even so, Nasser warned fellow leaders that Arab regular armies were not yet strong enough for open battle.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> To channel Palestinian resistance under Arab League supervision, the summit backed a dedicated political body. Meeting in Jordanian-ruled East Jerusalem in May 1964, veteran diplomat **Ahmad Shukeiri** founded the **Palestine Liberation Organisation** (PLO). Its National Charter declared Israel’s creation invalid and gave displaced camp refugees an official national voice for the first time.</p>"
         },
         {
           "title": "The Dispute Over the River Jordan Waterways",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Rival water schemes soon turned angry speeches into border gunfire. Later in 1964, Israel turned on its **National Water Carrier**, pumping fresh water south from the **Sea of Galilee** through huge pipes to water Negev desert farms. Israeli planners saw the line as essential to growth.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Neighbouring Arab states called it theft of shared **River Jordan** streams. Under their rival Headwater Diversion Plan, **Syria**, Lebanon, and Jordan dug northern ditches to turn water away from Israel. Through 1965 and 1966, Israeli tanks and jets shelled Syrian earthworks until Damascus stopped digging.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Rival water schemes soon turned diplomatic anger into gunfire along Israel’s northern frontier. Later in 1964, Israel switched on its **National Water Carrier**. Giant pipes, canals, and pumping stations drew fresh water south from the **Sea of Galilee** to irrigate farms across the dry Negev desert. Israeli planners treated the national pipeline as vital to economic survival.",
+            "<span class=\"para-ref\">[2.2]</span> Neighbouring Arab states condemned the carrier as unilateral theft of shared **River Jordan** headwaters. Under the rival **Headwater Diversion Plan**, Syrian, Lebanese, and Jordanian engineers began digging canals to redirect northern streams away from Israel. Between 1965 and 1966, Israeli tanks and jets repeatedly shelled Syrian bulldozers until Damascus abandoned the diversion works."
           ],
           "act": 2,
           "act_title": "Stage 2: The Dispute Over the River Jordan Waterways — How did rival River Jordan water plans trigger cross-border military strikes?",
           "theme_heading": "The Dispute Over the River Jordan Waterways",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Rival water schemes soon turned angry speeches into border gunfire. Later in 1964, Israel turned on its **National Water Carrier**, pumping fresh water south from the **Sea of Galilee** through huge pipes to water Negev desert farms. Israeli planners saw the line as essential to growth.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Neighbouring Arab states called it theft of shared **River Jordan** streams. Under their rival Headwater Diversion Plan, **Syria**, Lebanon, and Jordan dug northern ditches to turn water away from Israel. Through 1965 and 1966, Israeli tanks and jets shelled Syrian earthworks until Damascus stopped digging.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Rival water schemes soon turned diplomatic anger into gunfire along Israel’s northern frontier. Later in 1964, Israel switched on its **National Water Carrier**. Giant pipes, canals, and pumping stations drew fresh water south from the **Sea of Galilee** to irrigate farms across the dry Negev desert. Israeli planners treated the national pipeline as vital to economic survival.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Neighbouring Arab states condemned the carrier as unilateral theft of shared **River Jordan** headwaters. Under the rival **Headwater Diversion Plan**, Syrian, Lebanese, and Jordanian engineers began digging canals to redirect northern streams away from Israel. Between 1965 and 1966, Israeli tanks and jets repeatedly shelled Syrian bulldozers until Damascus abandoned the diversion works.</p>",
           "sources": [
             {
               "id": "cme_l5_source_b",
@@ -8214,18 +8210,18 @@ export default {
           "image_alt": "Heavy earth-moving tractor and giant 108-inch concrete pipeline sections being laid for Israel's Jordan-Negev National Water Carrier, watched by local Arab villagers",
           "caption": "Israel's National Water Carrier (completed 1964): Giant 108-inch pre-stressed concrete pipeline sections laid to pump fresh water from the Sea of Galilee (Lake Kinneret) south to irrigate the Negev desert, triggering Arab League attempts to divert the Jordan headwaters.",
           "isReversed": true,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Rival water schemes soon turned angry speeches into border gunfire. Later in 1964, Israel turned on its **National Water Carrier**, pumping fresh water south from the **Sea of Galilee** through huge pipes to water Negev desert farms. Israeli planners saw the line as essential to growth.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Neighbouring Arab states called it theft of shared **River Jordan** streams. Under their rival Headwater Diversion Plan, **Syria**, Lebanon, and Jordan dug northern ditches to turn water away from Israel. Through 1965 and 1966, Israeli tanks and jets shelled Syrian earthworks until Damascus stopped digging.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Rival water schemes soon turned diplomatic anger into gunfire along Israel’s northern frontier. Later in 1964, Israel switched on its **National Water Carrier**. Giant pipes, canals, and pumping stations drew fresh water south from the **Sea of Galilee** to irrigate farms across the dry Negev desert. Israeli planners treated the national pipeline as vital to economic survival.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Neighbouring Arab states condemned the carrier as unilateral theft of shared **River Jordan** headwaters. Under the rival **Headwater Diversion Plan**, Syrian, Lebanese, and Jordanian engineers began digging canals to redirect northern streams away from Israel. Between 1965 and 1966, Israeli tanks and jets repeatedly shelled Syrian bulldozers until Damascus abandoned the diversion works.</p>"
         },
         {
           "title": "Syrian Support for Fatah Border Raids",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Meanwhile, younger militants led by **Yasser Arafat** refused to wait for Arab kings and formed **Fatah**. Launching sabotage raids into Israel in January 1965, Fatah laid landmines and struck water pumps. Arafat gambled that harsh Israeli counter-strikes would drag Arab armies into full war.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> A February 1966 military coup in Damascus boosted **Syria’s support for Fatah** with weapons, cash, and safe camps. Raiders often crossed through Jordan while Syrian guns dug into the high **Golan Heights** shelled Israeli border **kibbutzim** below. Israeli leaders warned Damascus that heavy strikes would follow.</p>"
+            "<span class=\"para-ref\">[3.1]</span> Meanwhile, younger Palestinian militants led by **Yasser Arafat** refused to wait on cautious Arab governments and built an independent guerrilla group called **Fatah**. Launching its first sabotage raid into Israel in January 1965, Fatah planted landmines and targeted water pumps. Arafat calculated that fierce Israeli counter-strikes would drag Arab states into full-scale war.",
+            "<span class=\"para-ref\">[3.2]</span> In February 1966, a radical Ba’athist military coup in Damascus transformed Syria’s support for **Fatah**, supplying guerrillas with weapons, money, and safe training camps. Although raiders often crossed through Jordan, Syrian gunners dug into the high **Golan Heights** shelled Israeli border **kibbutzim**—collective farming communities—in the valley below. Israeli commanders warned Damascus of heavy military retaliation."
           ],
           "act": 3,
           "act_title": "Stage 3: Syrian Support for Fatah Border Raids — Why did Fatah launch raids into Israel, and how did Syria’s regime back them?",
           "theme_heading": "Syrian Support for Fatah Border Raids",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Meanwhile, younger militants led by **Yasser Arafat** refused to wait for Arab kings and formed **Fatah**. Launching sabotage raids into Israel in January 1965, Fatah laid landmines and struck water pumps. Arafat gambled that harsh Israeli counter-strikes would drag Arab armies into full war.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> A February 1966 military coup in Damascus boosted **Syria’s support for Fatah** with weapons, cash, and safe camps. Raiders often crossed through Jordan while Syrian guns dug into the high **Golan Heights** shelled Israeli border **kibbutzim** below. Israeli leaders warned Damascus that heavy strikes would follow.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Meanwhile, younger Palestinian militants led by **Yasser Arafat** refused to wait on cautious Arab governments and built an independent guerrilla group called **Fatah**. Launching its first sabotage raid into Israel in January 1965, Fatah planted landmines and targeted water pumps. Arafat calculated that fierce Israeli counter-strikes would drag Arab states into full-scale war.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In February 1966, a radical Ba’athist military coup in Damascus transformed Syria’s support for **Fatah**, supplying guerrillas with weapons, money, and safe training camps. Although raiders often crossed through Jordan, Syrian gunners dug into the high **Golan Heights** shelled Israeli border **kibbutzim**—collective farming communities—in the valley below. Israeli commanders warned Damascus of heavy military retaliation.</p>",
           "sources": [
             {
               "id": "cme_l5_source_c",
@@ -8252,7 +8248,7 @@ export default {
             }
           ],
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Meanwhile, younger militants led by **Yasser Arafat** refused to wait for Arab kings and formed **Fatah**. Launching sabotage raids into Israel in January 1965, Fatah laid landmines and struck water pumps. Arafat gambled that harsh Israeli counter-strikes would drag Arab armies into full war.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> A February 1966 military coup in Damascus boosted **Syria’s support for Fatah** with weapons, cash, and safe camps. Raiders often crossed through Jordan while Syrian guns dug into the high **Golan Heights** shelled Israeli border **kibbutzim** below. Israeli leaders warned Damascus that heavy strikes would follow.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Meanwhile, younger Palestinian militants led by **Yasser Arafat** refused to wait on cautious Arab governments and built an independent guerrilla group called **Fatah**. Launching its first sabotage raid into Israel in January 1965, Fatah planted landmines and targeted water pumps. Arafat calculated that fierce Israeli counter-strikes would drag Arab states into full-scale war.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In February 1966, a radical Ba’athist military coup in Damascus transformed Syria’s support for **Fatah**, supplying guerrillas with weapons, money, and safe training camps. Although raiders often crossed through Jordan, Syrian gunners dug into the high **Golan Heights** shelled Israeli border **kibbutzim**—collective farming communities—in the valley below. Israeli commanders warned Damascus of heavy military retaliation.</p>",
           "stage_hook_map": {
             "id": "cme-l4-escalation-map",
             "title": "Water Politics, Fatah Raids & Pre-War Escalation (1964–May 1967)",
@@ -8351,19 +8347,19 @@ export default {
             "eyebrow": "Northern Tensions • 1964–1966",
             "title": "Four Pressures Driving Border Escalation Before 1967",
             "placement": "stage",
-            "prose_hash": "bd9ec2d9507d"
+            "prose_hash": "95f655301125"
           }
         },
         {
           "title": "The Israeli Raid on Samu",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In November 1966, a Fatah mine killed three Israeli border soldiers. Determined to force **King Hussein** to patrol **Jordan**’s border, commanders ordered **Israel’s raid on Samu** on 13 November 1966. Four thousand troops backed by tanks and jets crossed into the West Bank town of **Samu** in daylight.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Fierce fighting killed fifteen Jordanian troops. Israeli soldiers blew up **over 100 village houses**, a clinic, and a school before pulling back. Instead of securing the border, the raid shamed Jordan’s pro-Western king and triggered angry Palestinian protests across West Bank towns.</p>"
+            "<span class=\"para-ref\">[4.1]</span> In November 1966, a Fatah landmine killed three Israeli paratroopers patrolling near Israel’s southern border. Determined to force **King Hussein** to police **Jordan**’s frontier, Israeli commanders ordered Israel’s raid on **Samu** on 13 November 1966. Four thousand Israeli troops backed by Centurion tanks and Mirage jets crossed into the Jordanian-controlled West Bank town in broad daylight.",
+            "<span class=\"para-ref\">[4.2]</span> When Jordanian units rushed to defend Samu, fierce fighting killed fifteen Jordanian soldiers. Israeli engineers flattened **over 100 village houses** alongside a clinic and school before pulling back across the armistice line. Far from calming the border, the raid humiliated Jordan’s pro-Western monarch and sparked furious Palestinian riots across West Bank cities, badly shaking Hussein’s throne."
           ],
           "act": 4,
           "act_title": "Stage 4: The Israeli Raid on Samu — Why did Israel’s reprisal raid on Samu destabilise King Hussein in Jordan?",
           "theme_heading": "The Israeli Raid on Samu",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In November 1966, a Fatah mine killed three Israeli border soldiers. Determined to force **King Hussein** to patrol **Jordan**’s border, commanders ordered **Israel’s raid on Samu** on 13 November 1966. Four thousand troops backed by tanks and jets crossed into the West Bank town of **Samu** in daylight.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Fierce fighting killed fifteen Jordanian troops. Israeli soldiers blew up **over 100 village houses**, a clinic, and a school before pulling back. Instead of securing the border, the raid shamed Jordan’s pro-Western king and triggered angry Palestinian protests across West Bank towns.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In November 1966, a Fatah landmine killed three Israeli paratroopers patrolling near Israel’s southern border. Determined to force **King Hussein** to police **Jordan**’s frontier, Israeli commanders ordered Israel’s raid on **Samu** on 13 November 1966. Four thousand Israeli troops backed by Centurion tanks and Mirage jets crossed into the Jordanian-controlled West Bank town in broad daylight.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> When Jordanian units rushed to defend Samu, fierce fighting killed fifteen Jordanian soldiers. Israeli engineers flattened **over 100 village houses** alongside a clinic and school before pulling back across the armistice line. Far from calming the border, the raid humiliated Jordan’s pro-Western monarch and sparked furious Palestinian riots across West Bank cities, badly shaking Hussein’s throne.</p>",
           "sources": [
             {
               "id": "cme_l5_source_d",
@@ -8397,18 +8393,18 @@ export default {
           "image_alt": "Israeli Prime Minister Levi Eshkol seated with IDF senior commanders",
           "caption": "Israeli Prime Minister and Defence Minister Levi Eshkol (front row, centre) seated with senior IDF commanders—whose November 1966 authorisation of the massive daylight reprisal at Samu in the Jordanian West Bank destabilised King Hussein and drew sharp US censure.",
           "isReversed": true,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In November 1966, a Fatah mine killed three Israeli border soldiers. Determined to force **King Hussein** to patrol **Jordan**’s border, commanders ordered **Israel’s raid on Samu** on 13 November 1966. Four thousand troops backed by tanks and jets crossed into the West Bank town of **Samu** in daylight.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Fierce fighting killed fifteen Jordanian troops. Israeli soldiers blew up **over 100 village houses**, a clinic, and a school before pulling back. Instead of securing the border, the raid shamed Jordan’s pro-Western king and triggered angry Palestinian protests across West Bank towns.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In November 1966, a Fatah landmine killed three Israeli paratroopers patrolling near Israel’s southern border. Determined to force **King Hussein** to police **Jordan**’s frontier, Israeli commanders ordered Israel’s raid on **Samu** on 13 November 1966. Four thousand Israeli troops backed by Centurion tanks and Mirage jets crossed into the Jordanian-controlled West Bank town in broad daylight.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> When Jordanian units rushed to defend Samu, fierce fighting killed fifteen Jordanian soldiers. Israeli engineers flattened **over 100 village houses** alongside a clinic and school before pulling back across the armistice line. Far from calming the border, the raid humiliated Jordan’s pro-Western monarch and sparked furious Palestinian riots across West Bank cities, badly shaking Hussein’s throne.</p>"
         },
         {
           "title": "The Aerial Battle of 7 April 1967",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Northern border clashes broke open on **7 April 1967** below the **Golan Heights**. When an armoured Israeli tractor ploughed disputed fields beside the Sea of Galilee, Syrian guns shelled farmers from the ridge above. Israel scrambled French **Mirage jets** to silence the Syrian batteries.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Syrian MiG-21 jets rose to fight, sparking a supersonic air battle. Those **events of 7 April 1967** saw Israeli pilots shoot down **six** Syrian MiGs without loss and roar low over **Damascus**. Stung above its own capital, Syria pressed Cairo to honour their shared defence treaty.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Northern border clashes reached flashpoint on **7 April 1967** below the **Golan Heights**. When an Israeli armoured tractor began ploughing disputed fields in the demilitarised zone beside the Sea of Galilee, Syrian artillery shelled Israeli farmers from the ridge above. Israel immediately scrambled French-built **Mirage jets** to silence the Syrian gun pits along the heights.",
+            "<span class=\"para-ref\">[5.2]</span> Syria sent Soviet-built MiG-21 fighters into the sky to intercept them, sparking a sweeping supersonic aerial battle across the frontier. Skilled Israeli pilots shot down **six** Syrian MiGs without losing a single plane and roared low over the Syrian capital, **Damascus**. Stung by public humiliation above its own capital, Damascus demanded that Cairo honour their mutual defence pact."
           ],
           "act": 5,
           "act_title": "Stage 5: The Aerial Battle of 7 April 1967 — How did the 7 April 1967 air battle humiliate Syria and escalate tension?",
           "theme_heading": "The Aerial Battle of 7 April 1967",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Northern border clashes broke open on **7 April 1967** below the **Golan Heights**. When an armoured Israeli tractor ploughed disputed fields beside the Sea of Galilee, Syrian guns shelled farmers from the ridge above. Israel scrambled French **Mirage jets** to silence the Syrian batteries.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Syrian MiG-21 jets rose to fight, sparking a supersonic air battle. Those **events of 7 April 1967** saw Israeli pilots shoot down **six** Syrian MiGs without loss and roar low over **Damascus**. Stung above its own capital, Syria pressed Cairo to honour their shared defence treaty.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Northern border clashes reached flashpoint on **7 April 1967** below the **Golan Heights**. When an Israeli armoured tractor began ploughing disputed fields in the demilitarised zone beside the Sea of Galilee, Syrian artillery shelled Israeli farmers from the ridge above. Israel immediately scrambled French-built **Mirage jets** to silence the Syrian gun pits along the heights.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Syria sent Soviet-built MiG-21 fighters into the sky to intercept them, sparking a sweeping supersonic aerial battle across the frontier. Skilled Israeli pilots shot down **six** Syrian MiGs without losing a single plane and roared low over the Syrian capital, **Damascus**. Stung by public humiliation above its own capital, Damascus demanded that Cairo honour their mutual defence pact.</p>",
           "sources": [
             {
               "id": "cme_l5_source_e",
@@ -8457,7 +8453,7 @@ export default {
           "image_alt": "Kibbutz Ein Gev harbour on the eastern shore of the Sea of Galilee directly beneath the Golan Heights",
           "caption": "The harbour of Kibbutz Ein Gev on the eastern shore of the Sea of Galilee, overshadowed by the Syrian Golan escarpment where the 7 April 1967 demilitarised-zone ploughing clash escalated into an aerial battle that downed six Syrian MiG-21s.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Northern border clashes broke open on **7 April 1967** below the **Golan Heights**. When an armoured Israeli tractor ploughed disputed fields beside the Sea of Galilee, Syrian guns shelled farmers from the ridge above. Israel scrambled French **Mirage jets** to silence the Syrian batteries.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Syrian MiG-21 jets rose to fight, sparking a supersonic air battle. Those **events of 7 April 1967** saw Israeli pilots shoot down **six** Syrian MiGs without loss and roar low over **Damascus**. Stung above its own capital, Syria pressed Cairo to honour their shared defence treaty.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Northern border clashes reached flashpoint on **7 April 1967** below the **Golan Heights**. When an Israeli armoured tractor began ploughing disputed fields in the demilitarised zone beside the Sea of Galilee, Syrian artillery shelled Israeli farmers from the ridge above. Israel immediately scrambled French-built **Mirage jets** to silence the Syrian gun pits along the heights.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Syria sent Soviet-built MiG-21 fighters into the sky to intercept them, sparking a sweeping supersonic aerial battle across the frontier. Skilled Israeli pilots shot down **six** Syrian MiGs without losing a single plane and roared low over the Syrian capital, **Damascus**. Stung by public humiliation above its own capital, Damascus demanded that Cairo honour their mutual defence pact.</p>"
         }
       ],
       "sources": [
@@ -8949,7 +8945,7 @@ export default {
             "connective": "Disputes over vital water supplies soon escalated border clashes between Israel and Syria...",
             "exam_link": "Q2 Narrative Account: Marked the formal revival of Palestinian national resistance, leading to cross-border guerrilla raids.",
             "question": "Why did Arab leaders meet in Cairo and establish the PLO in January 1964?",
-            "prose_hash": "910e012371"
+            "prose_hash": "4d4cd549f8"
           },
           {
             "step": 2,
@@ -8963,7 +8959,7 @@ export default {
             "connective": "A radical new government in Syria began actively funding guerrilla attacks against Israel...",
             "exam_link": "Q1 Consequence: Escalated border tensions between Israel and Syria, making military clashes frequent on the northern frontier.",
             "question": "How did rival River Jordan water plans trigger cross-border military strikes?",
-            "prose_hash": "f5dec85725"
+            "prose_hash": "3b9a24f7d7"
           },
           {
             "step": 3,
@@ -8977,7 +8973,7 @@ export default {
             "connective": "Israel launched a large retaliatory raid across the Jordanian border to deter infiltrators...",
             "exam_link": "Q2 Narrative Account: Syrian state backing for Fatah provoked heavy Israeli retaliation, bringing the region closer to war.",
             "question": "Why did Fatah launch raids into Israel, and how did Syria’s regime back them?",
-            "prose_hash": "fb42f8489f"
+            "prose_hash": "656c14b0a3"
           },
           {
             "step": 4,
@@ -8991,7 +8987,7 @@ export default {
             "connective": "Tensions reached boiling point in a major aerial clash over the Syrian border...",
             "exam_link": "Q1 Consequence: Deepened divisions between Arab leaders and pressured Nasser into taking aggressive action to restore his leadership.",
             "question": "Why did Israel’s reprisal raid on Samu destabilise King Hussein in Jordan?",
-            "prose_hash": "fafae63b45"
+            "prose_hash": "78cc69b3ae"
           },
           {
             "step": 5,
@@ -9005,7 +9001,7 @@ export default {
             "connective": "Desperate to deter another Israeli attack on Syria, the Soviet Union issued a fateful false warning to Nasser...",
             "exam_link": "Q2 Narrative Account: The destruction of Syrian jets pushed Syria and the USSR to provoke the crisis that started the Six-Day War.",
             "question": "How did the 7 April 1967 air battle humiliate Syria and escalate tension?",
-            "prose_hash": "7faa267f11"
+            "prose_hash": "636f66d096"
           }
         ]
       },
@@ -9151,13 +9147,13 @@ export default {
           "question": "Why did Arab leaders respond with rival canal plans rather than immediate war during the water dispute?",
           "q": "Why did Arab leaders respond with rival canal plans rather than immediate war during the water dispute?",
           "options": [
-            "Arab armies were not ready, so Arab states dug ditches to turn water",
+            "Regular Arab armies remained too weak, so leaders tried diverting shared northern headwaters",
             "Egyptian troops already controlled the Golan Heights and blocked Israeli pumping stations",
             "United Nations engineers banned Israel from irrigating farmland across the Negev desert",
             "Yasser Arafat persuaded Cairo that guerrilla raids alone could win peace within months"
           ],
-          "answer": "Arab armies were not ready, so Arab states dug ditches to turn water",
-          "a": "Arab armies were not ready, so Arab states dug ditches to turn water",
+          "answer": "Regular Arab armies remained too weak, so leaders tried diverting shared northern headwaters",
+          "a": "Regular Arab armies remained too weak, so leaders tried diverting shared northern headwaters",
           "explanation": "Warning that Arab armies were unprepared for battle, Nasser backed the PLO and river-diversion schemes to counter Israel."
         },
         {
@@ -9437,7 +9433,7 @@ export default {
           "dates": "Jan 1964",
           "question": "Why did Arab leaders meet in Cairo and establish the PLO in January 1964?",
           "questionHeading": "Why did Arab leaders meet in Cairo and establish the PLO in January 1964?",
-          "prose_hash": "910e012371"
+          "prose_hash": "4d4cd549f8"
         },
         {
           "step": 2,
@@ -9463,7 +9459,7 @@ export default {
           "dates": "1964–1966",
           "question": "How did rival River Jordan water plans trigger cross-border military strikes?",
           "questionHeading": "How did rival River Jordan water plans trigger cross-border military strikes?",
-          "prose_hash": "f5dec85725"
+          "prose_hash": "3b9a24f7d7"
         },
         {
           "step": 3,
@@ -9489,7 +9485,7 @@ export default {
           "dates": "1965–1966",
           "question": "Why did Fatah launch raids into Israel, and how did Syria’s regime back them?",
           "questionHeading": "Why did Fatah launch raids into Israel, and how did Syria’s regime back them?",
-          "prose_hash": "fb42f8489f"
+          "prose_hash": "656c14b0a3"
         },
         {
           "step": 4,
@@ -9529,7 +9525,7 @@ export default {
           "dates": "13 Nov 1966",
           "question": "Why did Israel’s reprisal raid on Samu destabilise King Hussein in Jordan?",
           "questionHeading": "Why did Israel’s reprisal raid on Samu destabilise King Hussein in Jordan?",
-          "prose_hash": "fafae63b45"
+          "prose_hash": "78cc69b3ae"
         },
         {
           "step": 5,
@@ -9569,7 +9565,7 @@ export default {
           "dates": "7 April 1967",
           "question": "How did the 7 April 1967 air battle humiliate Syria and escalate tension?",
           "questionHeading": "How did the 7 April 1967 air battle humiliate Syria and escalate tension?",
-          "prose_hash": "7faa267f11"
+          "prose_hash": "636f66d096"
         }
       ],
       "slug": "kt2.1-water-wars",
@@ -9794,8 +9790,7 @@ export default {
       "enquiry": "Why did border tensions spiral towards another war by 1967?",
       "banner_caption": "Looking west from the Golan Heights escarpment across the Sea of Galilee (Lake Kinneret), flashpoint of the 1964–1967 Jordan headwaters dispute and cross-border shelling before the Six-Day War.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_4_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_5",
@@ -9999,7 +9994,7 @@ export default {
             "stage": 2,
             "tier": "schema",
             "question": "Why did Arab leaders respond with rival canal plans rather than immediate war during the water dispute?",
-            "answer": "Arab armies were not ready, so Arab states dug ditches to turn water",
+            "answer": "Regular Arab armies remained too weak, so leaders tried diverting shared northern headwaters",
             "explanation": "Warning that Arab armies were unprepared for battle, Nasser backed the PLO and river-diversion schemes to counter Israel."
           },
           {
@@ -10067,13 +10062,13 @@ export default {
         {
           "title": "Soviet Warning, UNEF Expelled & Straits of Tiran Closed",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On 13 May 1967, the **Soviet Union** (**USSR**) passed a false report to Cairo claiming Israel had massed troops near Syria. UN observers saw no build-up, yet **Nasser** could not look weak as Arab champion. Sending 100,000 troops into Sinai, he ordered **UNEF** peacekeepers out on 16 May.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When UN chief U Thant pulled peacekeepers out, Egyptian paratroopers seized Sharm el-Sheikh. On **22 May 1967**, Nasser shut the **Straits of Tiran** to all Israeli ships and oil tankers. Blocking Eilat crossed the exact red line Israel had warned meant war.</p>"
+            "<span class=\"para-ref\">[1.1]</span> On 13 May 1967, the **Soviet Union** (USSR) passed a false intelligence warning to Cairo claiming Israel had massed brigades near Syria’s border. UN Truce observers found no troop build-up, yet **Nasser** could not risk looking weak as champion of Pan-Arabism. Marching 100,000 troops and 1,000 tanks into Sinai, he expelled **UNEF** (UN Emergency Force) peacekeepers on 16 May.",
+            "<span class=\"para-ref\">[1.2]</span> Once UN Secretary-General U Thant withdrew UNEF without Security Council debate, Egyptian paratroopers occupied Sharm el-Sheikh overlooking the Gulf of Aqaba. On **22 May 1967**, Nasser closed the **Straits of Tiran** to all Israeli shipping and oil tankers bound for Eilat. He had crossed the explicit red line Israel had warned since 1957 would mean war."
           ],
           "act": 1,
           "act_title": "Stage 1: Soviet Warning, UNEF Expelled & Straits of Tiran Closed — Why did false Soviet reports lead Nasser to expel UNEF and close Tiran?",
           "theme_heading": "Soviet Warning, UNEF Expelled & Straits of Tiran Closed",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On 13 May 1967, the **Soviet Union** (**USSR**) passed a false report to Cairo claiming Israel had massed troops near Syria. UN observers saw no build-up, yet **Nasser** could not look weak as Arab champion. Sending 100,000 troops into Sinai, he ordered **UNEF** peacekeepers out on 16 May.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When UN chief U Thant pulled peacekeepers out, Egyptian paratroopers seized Sharm el-Sheikh. On **22 May 1967**, Nasser shut the **Straits of Tiran** to all Israeli ships and oil tankers. Blocking Eilat crossed the exact red line Israel had warned meant war.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On 13 May 1967, the **Soviet Union** (USSR) passed a false intelligence warning to Cairo claiming Israel had massed brigades near Syria’s border. UN Truce observers found no troop build-up, yet **Nasser** could not risk looking weak as champion of Pan-Arabism. Marching 100,000 troops and 1,000 tanks into Sinai, he expelled **UNEF** (UN Emergency Force) peacekeepers on 16 May.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Once UN Secretary-General U Thant withdrew UNEF without Security Council debate, Egyptian paratroopers occupied Sharm el-Sheikh overlooking the Gulf of Aqaba. On **22 May 1967**, Nasser closed the **Straits of Tiran** to all Israeli shipping and oil tankers bound for Eilat. He had crossed the explicit red line Israel had warned since 1957 would mean war.</p>",
           "sources": [
             {
               "id": "cme_l6_source_a",
@@ -10175,7 +10170,7 @@ export default {
               }
             ]
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On 13 May 1967, the **Soviet Union** (**USSR**) passed a false report to Cairo claiming Israel had massed troops near Syria. UN observers saw no build-up, yet **Nasser** could not look weak as Arab champion. Sending 100,000 troops into Sinai, he ordered **UNEF** peacekeepers out on 16 May.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When UN chief U Thant pulled peacekeepers out, Egyptian paratroopers seized Sharm el-Sheikh. On **22 May 1967**, Nasser shut the **Straits of Tiran** to all Israeli ships and oil tankers. Blocking Eilat crossed the exact red line Israel had warned meant war.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On 13 May 1967, the **Soviet Union** (USSR) passed a false intelligence warning to Cairo claiming Israel had massed brigades near Syria’s border. UN Truce observers found no troop build-up, yet **Nasser** could not risk looking weak as champion of Pan-Arabism. Marching 100,000 troops and 1,000 tanks into Sinai, he expelled **UNEF** (UN Emergency Force) peacekeepers on 16 May.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Once UN Secretary-General U Thant withdrew UNEF without Security Council debate, Egyptian paratroopers occupied Sharm el-Sheikh overlooking the Gulf of Aqaba. On **22 May 1967**, Nasser closed the **Straits of Tiran** to all Israeli shipping and oil tankers bound for Eilat. He had crossed the explicit red line Israel had warned since 1957 would mean war.</p>",
           "image": "/units/cme_new/assets/nasser_1958.jpg",
           "image_alt": "President Gamal Abdel Nasser addressing massed Egyptian soldiers in Sinai.",
           "caption": "Egyptian President Gamal Abdel Nasser addressing troops in Sinai. In May 1967, false Soviet warnings of an Israeli build-up against Syria led Nasser to march 100,000 troops into Sinai and close the Straits of Tiran."
@@ -10183,13 +10178,13 @@ export default {
         {
           "title": "The Jordan Defence Pact & National Unity Cabinet",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Israel’s ring of foes closed tighter on **30 May 1967** when Jordan’s **King Hussein** signed a Cairo defence pact placing Jordanian forces under Egypt. Meanwhile, the **USA** urged calm, yet **President Johnson** failed to gather a naval fleet to reopen the closed waterway.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Surrounded on three fronts while full call-ups shut shops, worried citizens dug trenches in Tel Aviv parks. On 1 June, Israel formed a unity cabinet naming **Moshe Dayan** Defence Minister. Seeing Washington hesitate, ministers voted for a **pre-emptive strike** rather than wait under siege.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Israel’s encirclement tightened on **30 May 1967** when Jordan’s King Hussein flew to Cairo and signed a mutual **Joint Defence Pact**. Jordanian forces came under an Egyptian general while Iraqi troops entered Jordan. Meanwhile, the USA urged restraint, yet **President Johnson** failed to assemble an international naval convoy to reopen the Straits of Tiran.",
+            "<span class=\"para-ref\">[2.2]</span> Surrounded on three borders while full reserve call-ups froze the economy, anxious citizens dug trenches in Tel Aviv parks. On 1 June 1967, Prime Minister Levi Eshkol formed a national unity cabinet and appointed war hero **Moshe Dayan** Minister of Defence. Convinced diplomacy had stalled and Washington would not block action, ministers voted for a pre-emptive strike."
           ],
           "act": 2,
           "act_title": "Stage 2: The Jordan Defence Pact & National Unity Cabinet — How did the Jordan Pact and failed US diplomacy convince Israel to strike?",
           "theme_heading": "The Jordan Defence Pact & National Unity Cabinet",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Israel’s ring of foes closed tighter on **30 May 1967** when Jordan’s **King Hussein** signed a Cairo defence pact placing Jordanian forces under Egypt. Meanwhile, the **USA** urged calm, yet **President Johnson** failed to gather a naval fleet to reopen the closed waterway.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Surrounded on three fronts while full call-ups shut shops, worried citizens dug trenches in Tel Aviv parks. On 1 June, Israel formed a unity cabinet naming **Moshe Dayan** Defence Minister. Seeing Washington hesitate, ministers voted for a **pre-emptive strike** rather than wait under siege.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Israel’s encirclement tightened on **30 May 1967** when Jordan’s King Hussein flew to Cairo and signed a mutual **Joint Defence Pact**. Jordanian forces came under an Egyptian general while Iraqi troops entered Jordan. Meanwhile, the USA urged restraint, yet **President Johnson** failed to assemble an international naval convoy to reopen the Straits of Tiran.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Surrounded on three borders while full reserve call-ups froze the economy, anxious citizens dug trenches in Tel Aviv parks. On 1 June 1967, Prime Minister Levi Eshkol formed a national unity cabinet and appointed war hero **Moshe Dayan** Minister of Defence. Convinced diplomacy had stalled and Washington would not block action, ministers voted for a pre-emptive strike.</p>",
           "sources": [
             {
               "id": "cme_l6_source_b",
@@ -10236,7 +10231,7 @@ export default {
             }
           ],
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Israel’s ring of foes closed tighter on **30 May 1967** when Jordan’s **King Hussein** signed a Cairo defence pact placing Jordanian forces under Egypt. Meanwhile, the **USA** urged calm, yet **President Johnson** failed to gather a naval fleet to reopen the closed waterway.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Surrounded on three fronts while full call-ups shut shops, worried citizens dug trenches in Tel Aviv parks. On 1 June, Israel formed a unity cabinet naming **Moshe Dayan** Defence Minister. Seeing Washington hesitate, ministers voted for a **pre-emptive strike** rather than wait under siege.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Israel’s encirclement tightened on **30 May 1967** when Jordan’s King Hussein flew to Cairo and signed a mutual **Joint Defence Pact**. Jordanian forces came under an Egyptian general while Iraqi troops entered Jordan. Meanwhile, the USA urged restraint, yet **President Johnson** failed to assemble an international naval convoy to reopen the Straits of Tiran.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Surrounded on three borders while full reserve call-ups froze the economy, anxious citizens dug trenches in Tel Aviv parks. On 1 June 1967, Prime Minister Levi Eshkol formed a national unity cabinet and appointed war hero **Moshe Dayan** Minister of Defence. Convinced diplomacy had stalled and Washington would not block action, ministers voted for a pre-emptive strike.</p>",
           "concept_widget": {
             "discussion_prompt": "Did Nasser’s Tiran blockade or the false Soviet warning make war more unavoidable?",
             "nodes": [
@@ -10268,19 +10263,19 @@ export default {
             "eyebrow": "May–June 1967",
             "title": "How Brinkmanship Led to Israel’s Strike Vote",
             "placement": "stage",
-            "prose_hash": "e7d57facb253"
+            "prose_hash": "26e67fd3bcf9"
           }
         },
         {
           "title": "Operation Focus: Pre-Emptive Air Supremacy",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At **7:45 am** on **5 June 1967**, nearly 200 Israeli jets lifted off in **Operation Focus**, a surprise **pre-emptive strike** against Egypt’s airfields. Pilots skimmed low over the Mediterranean in radio silence to beat radar, striking just as dawn patrols landed and Egyptian officers sat in Cairo traffic.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> First-wave jets dropped French bombs tearing up concrete runways and trapping planes on the ground, while later waves shot parked MiGs with cannon fire. Within three hours, Israel wrecked **over 300** Egyptian jets, soon knocking out Syrian and Jordanian bases to win total **air supremacy**.</p>"
+            "<span class=\"para-ref\">[3.1]</span> At **7:45 am** on **5 June 1967**, nearly 200 Israeli aircraft roared off runways to launch **Operation Focus**, a surprise pre-emptive air strike on Egypt’s airfields. Pilots skimmed just metres above the Mediterranean under strict radio silence to evade radar. Squadrons struck just as Egyptian dawn patrols landed and senior commanders sat stuck in Cairo traffic.",
+            "<span class=\"para-ref\">[3.2]</span> First-wave jets dropped French **runway-cratering penetration bombs** that tore up concrete strips and trapped Egyptian planes on the tarmac. Follow-up waves then strafed parked bombers and MiGs with cannon fire. Within three hours, Israel destroyed **over 300** Egyptian combat aircraft—and crippled Jordanian and Syrian airbases that afternoon—winning total air supremacy for the entire war."
           ],
           "act": 3,
           "act_title": "Stage 3: Operation Focus: Pre-Emptive Air Supremacy — How did Israel’s pre-emptive air strike win total air supremacy on 5 June?",
           "theme_heading": "Operation Focus: Pre-Emptive Air Supremacy",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At **7:45 am** on **5 June 1967**, nearly 200 Israeli jets lifted off in **Operation Focus**, a surprise **pre-emptive strike** against Egypt’s airfields. Pilots skimmed low over the Mediterranean in radio silence to beat radar, striking just as dawn patrols landed and Egyptian officers sat in Cairo traffic.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> First-wave jets dropped French bombs tearing up concrete runways and trapping planes on the ground, while later waves shot parked MiGs with cannon fire. Within three hours, Israel wrecked **over 300** Egyptian jets, soon knocking out Syrian and Jordanian bases to win total **air supremacy**.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At **7:45 am** on **5 June 1967**, nearly 200 Israeli aircraft roared off runways to launch **Operation Focus**, a surprise pre-emptive air strike on Egypt’s airfields. Pilots skimmed just metres above the Mediterranean under strict radio silence to evade radar. Squadrons struck just as Egyptian dawn patrols landed and senior commanders sat stuck in Cairo traffic.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> First-wave jets dropped French **runway-cratering penetration bombs** that tore up concrete strips and trapped Egyptian planes on the tarmac. Follow-up waves then strafed parked bombers and MiGs with cannon fire. Within three hours, Israel destroyed **over 300** Egyptian combat aircraft—and crippled Jordanian and Syrian airbases that afternoon—winning total air supremacy for the entire war.</p>",
           "sources": [
             {
               "id": "cme_l6_source_c",
@@ -10310,18 +10305,18 @@ export default {
           "image_alt": "Israeli officers inspecting the charred wreckage of an Egyptian combat aircraft destroyed on the ground beside a desert sand blast wall during Operation Focus, 5 June 1967",
           "caption": "Operation Focus (5 June 1967): Israeli officers inspect a destroyed Egyptian combat jet beside a Sinai blast wall after Israel’s pre-emptive air strike wiped out over 300 Egyptian aircraft on the ground in three hours.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At **7:45 am** on **5 June 1967**, nearly 200 Israeli jets lifted off in **Operation Focus**, a surprise **pre-emptive strike** against Egypt’s airfields. Pilots skimmed low over the Mediterranean in radio silence to beat radar, striking just as dawn patrols landed and Egyptian officers sat in Cairo traffic.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> First-wave jets dropped French bombs tearing up concrete runways and trapping planes on the ground, while later waves shot parked MiGs with cannon fire. Within three hours, Israel wrecked **over 300** Egyptian jets, soon knocking out Syrian and Jordanian bases to win total **air supremacy**.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At **7:45 am** on **5 June 1967**, nearly 200 Israeli aircraft roared off runways to launch **Operation Focus**, a surprise pre-emptive air strike on Egypt’s airfields. Pilots skimmed just metres above the Mediterranean under strict radio silence to evade radar. Squadrons struck just as Egyptian dawn patrols landed and senior commanders sat stuck in Cairo traffic.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> First-wave jets dropped French **runway-cratering penetration bombs** that tore up concrete strips and trapped Egyptian planes on the tarmac. Follow-up waves then strafed parked bombers and MiGs with cannon fire. Within three hours, Israel destroyed **over 300** Egyptian combat aircraft—and crippled Jordanian and Syrian airbases that afternoon—winning total air supremacy for the entire war.</p>"
         },
         {
           "title": "Sinai Blitzkrieg & Capture of East Jerusalem",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Under clear skies between 5 and 8 June, Israeli tank columns broke Egyptian lines across **Gaza** and **Sinai**. Panicked Egyptian commanders ordered a hurried retreat toward the **Suez Canal**, leaving jammed truck columns open to Israeli jets until Israeli tanks reached the water.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> To the east, **Jordan** held the West Bank and East Jerusalem. Fooled by false Cairo radio claims of victory, Hussein shelled West Jerusalem despite Israeli warnings to stay neutral. Israeli troops pushed Jordanian brigades back, capturing East Jerusalem and the **Western Wall** (Kotel) on **7 June 1967**.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Shielded by clear skies between 5 and 8 June, Israeli armoured divisions under Generals Israel Tal and Ariel Sharon smashed through Egyptian defences in Gaza and Sinai. Panicking, Egyptian Field Marshal Amer ordered a general, uncoordinated retreat across the **Suez Canal**. Israeli jets wrecked jammed vehicle columns in desert passes until Israeli tanks reached the canal bank.",
+            "<span class=\"para-ref\">[4.2]</span> On the eastern front, **Jordan** controlled the West Bank and East Jerusalem prior to 5 June. Misled by false Cairo radio broadcasts claiming Egyptian victories, King Hussein ordered artillery to shell West Jerusalem despite Israeli appeals to stay out. Israeli brigades drove Jordanian troops back across the West Bank, capturing East Jerusalem and the **Western Wall** (Kotel) on **7 June 1967**."
           ],
           "act": 4,
           "act_title": "Stage 4: Sinai Blitzkrieg & Capture of East Jerusalem — How did Israel capture Sinai, Gaza, East Jerusalem, and the West Bank?",
           "theme_heading": "Sinai Blitzkrieg & Capture of East Jerusalem",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Under clear skies between 5 and 8 June, Israeli tank columns broke Egyptian lines across **Gaza** and **Sinai**. Panicked Egyptian commanders ordered a hurried retreat toward the **Suez Canal**, leaving jammed truck columns open to Israeli jets until Israeli tanks reached the water.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> To the east, **Jordan** held the West Bank and East Jerusalem. Fooled by false Cairo radio claims of victory, Hussein shelled West Jerusalem despite Israeli warnings to stay neutral. Israeli troops pushed Jordanian brigades back, capturing East Jerusalem and the **Western Wall** (Kotel) on **7 June 1967**.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Shielded by clear skies between 5 and 8 June, Israeli armoured divisions under Generals Israel Tal and Ariel Sharon smashed through Egyptian defences in Gaza and Sinai. Panicking, Egyptian Field Marshal Amer ordered a general, uncoordinated retreat across the **Suez Canal**. Israeli jets wrecked jammed vehicle columns in desert passes until Israeli tanks reached the canal bank.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On the eastern front, **Jordan** controlled the West Bank and East Jerusalem prior to 5 June. Misled by false Cairo radio broadcasts claiming Egyptian victories, King Hussein ordered artillery to shell West Jerusalem despite Israeli appeals to stay out. Israeli brigades drove Jordanian troops back across the West Bank, capturing East Jerusalem and the **Western Wall** (Kotel) on **7 June 1967**.</p>",
           "sources": [
             {
               "id": "cme_l6_source_d",
@@ -10351,18 +10346,18 @@ export default {
           "image": "/images/cme_1967_sinai_campaign_map.jpg",
           "image_alt": "Military campaign map of the Six-Day War Sinai penetrations on 5–6 June 1967 showing Israeli armoured divisions under Generals Tal, Yoffe, and Sharon advancing into Gaza, Rafah, and Abu Ageila",
           "caption": "Reference Map: Sinai Penetrations (5–6 June 1967) — Israeli armoured divisions led by Generals Tal, Yoffe, and Sharon broke through Gaza, Rafah, and Abu Ageila toward the Mitla Pass and Suez Canal.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Under clear skies between 5 and 8 June, Israeli tank columns broke Egyptian lines across **Gaza** and **Sinai**. Panicked Egyptian commanders ordered a hurried retreat toward the **Suez Canal**, leaving jammed truck columns open to Israeli jets until Israeli tanks reached the water.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> To the east, **Jordan** held the West Bank and East Jerusalem. Fooled by false Cairo radio claims of victory, Hussein shelled West Jerusalem despite Israeli warnings to stay neutral. Israeli troops pushed Jordanian brigades back, capturing East Jerusalem and the **Western Wall** (Kotel) on **7 June 1967**.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Shielded by clear skies between 5 and 8 June, Israeli armoured divisions under Generals Israel Tal and Ariel Sharon smashed through Egyptian defences in Gaza and Sinai. Panicking, Egyptian Field Marshal Amer ordered a general, uncoordinated retreat across the **Suez Canal**. Israeli jets wrecked jammed vehicle columns in desert passes until Israeli tanks reached the canal bank.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On the eastern front, **Jordan** controlled the West Bank and East Jerusalem prior to 5 June. Misled by false Cairo radio broadcasts claiming Egyptian victories, King Hussein ordered artillery to shell West Jerusalem despite Israeli appeals to stay out. Israeli brigades drove Jordanian troops back across the West Bank, capturing East Jerusalem and the **Western Wall** (Kotel) on **7 June 1967**.</p>"
         },
         {
           "title": "Storming the Golan Heights & Six-Day Victory",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> With Egypt and Jordan beaten, Defence Minister Moshe Dayan ordered a fierce northern attack on **9–10 June 1967** up Syria’s fortified **Golan Heights**. Backed by jets and armoured bulldozers clearing minefields under fire, soldiers fought uphill through concrete bunkers to seize Quneitra before a **10 June** ceasefire.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Losing **fewer than 1,000** troops in six days, Israel tripled its land and placed **over one million Palestinians** under army rule. Yet defeat sparked anger, not peace: at **Khartoum**, defeated Arab rulers soon vowed no peace, no talks, and no recognition.</p>"
+            "<span class=\"para-ref\">[5.1]</span> With Egypt and Jordan beaten, Defence Minister Moshe Dayan ordered a final northern assault on **9–10 June 1967** up Syria’s fortified **Golan Heights**. Backed by dive-bombers and armoured bulldozers clearing minefields under fire, Israeli infantry fought uphill through concrete bunkers. Troops captured Quneitra on the plateau just before a UN Security Council ceasefire took effect on 10 June.",
+            "<span class=\"para-ref\">[5.2]</span> Losing **fewer than 1,000** soldiers in six days, Israel shattered three Arab armies, tripled the territory under its control, and brought **over one million Palestinians** under military occupation. Defeat hardened Arab defiance rather than bringing peace: meeting at Khartoum in September 1967, Arab leaders vowed no peace with Israel, no recognition of Israel, and no negotiations with Israel."
           ],
           "act": 5,
           "act_title": "Stage 5: Storming the Golan Heights & Six-Day Victory — How did storming the Golan Heights complete Israel’s victory by 10 June?",
           "theme_heading": "Storming the Golan Heights & Six-Day Victory",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> With Egypt and Jordan beaten, Defence Minister Moshe Dayan ordered a fierce northern attack on **9–10 June 1967** up Syria’s fortified **Golan Heights**. Backed by jets and armoured bulldozers clearing minefields under fire, soldiers fought uphill through concrete bunkers to seize Quneitra before a **10 June** ceasefire.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Losing **fewer than 1,000** troops in six days, Israel tripled its land and placed **over one million Palestinians** under army rule. Yet defeat sparked anger, not peace: at **Khartoum**, defeated Arab rulers soon vowed no peace, no talks, and no recognition.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> With Egypt and Jordan beaten, Defence Minister Moshe Dayan ordered a final northern assault on **9–10 June 1967** up Syria’s fortified **Golan Heights**. Backed by dive-bombers and armoured bulldozers clearing minefields under fire, Israeli infantry fought uphill through concrete bunkers. Troops captured Quneitra on the plateau just before a UN Security Council ceasefire took effect on 10 June.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Losing **fewer than 1,000** soldiers in six days, Israel shattered three Arab armies, tripled the territory under its control, and brought **over one million Palestinians** under military occupation. Defeat hardened Arab defiance rather than bringing peace: meeting at Khartoum in September 1967, Arab leaders vowed no peace with Israel, no recognition of Israel, and no negotiations with Israel.</p>",
           "sources": [
             {
               "id": "cme_l6_source_e",
@@ -10392,7 +10387,7 @@ export default {
           "image_alt": "Captured Syrian reinforced concrete bunker and anti-tank obstacles atop the Golan Heights after the June 1967 Six-Day War",
           "caption": "Captured Syrian steel anti-tank obstacles and reinforced concrete fortifications atop the Golan Heights, stormed by Israeli forces on 9–10 June 1967 on the final front of the Six-Day War.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> With Egypt and Jordan beaten, Defence Minister Moshe Dayan ordered a fierce northern attack on **9–10 June 1967** up Syria’s fortified **Golan Heights**. Backed by jets and armoured bulldozers clearing minefields under fire, soldiers fought uphill through concrete bunkers to seize Quneitra before a **10 June** ceasefire.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Losing **fewer than 1,000** troops in six days, Israel tripled its land and placed **over one million Palestinians** under army rule. Yet defeat sparked anger, not peace: at **Khartoum**, defeated Arab rulers soon vowed no peace, no talks, and no recognition.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> With Egypt and Jordan beaten, Defence Minister Moshe Dayan ordered a final northern assault on **9–10 June 1967** up Syria’s fortified **Golan Heights**. Backed by dive-bombers and armoured bulldozers clearing minefields under fire, Israeli infantry fought uphill through concrete bunkers. Troops captured Quneitra on the plateau just before a UN Security Council ceasefire took effect on 10 June.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Losing **fewer than 1,000** soldiers in six days, Israel shattered three Arab armies, tripled the territory under its control, and brought **over one million Palestinians** under military occupation. Defeat hardened Arab defiance rather than bringing peace: meeting at Khartoum in September 1967, Arab leaders vowed no peace with Israel, no recognition of Israel, and no negotiations with Israel.</p>"
         }
       ],
       "sources": [
@@ -10754,7 +10749,7 @@ export default {
             "connective": "Jordan then signed a joint defence pact with Egypt, encircling Israel on three fronts...",
             "exam_link": "Q2 Narrative Account: Triggered the rapid chain of events in May 1967 that made a pre-emptive strike by Israel inevitable.",
             "question": "Why did false Soviet reports lead Nasser to expel UNEF and close Tiran?",
-            "prose_hash": "ea95cb06cf"
+            "prose_hash": "cfd704b5db"
           },
           {
             "step": 2,
@@ -10768,7 +10763,7 @@ export default {
             "connective": "At dawn on 5 June 1967, Israeli jets launched Operation Focus...",
             "exam_link": "Q1 Consequence: Closing the Straits of Tiran cut off vital oil supplies and provided Israel with the immediate justification for war.",
             "question": "Why did the Jordan Pact and failed US diplomacy convince Israel to strike?",
-            "prose_hash": "f3a261074a"
+            "prose_hash": "7dc93bbf75"
           },
           {
             "step": 3,
@@ -10782,7 +10777,7 @@ export default {
             "connective": "Shielded by total air supremacy, Israeli tanks and paratroopers advanced rapidly...",
             "exam_link": "Q2 Narrative Account: Convinced Israeli leaders that waiting would lead to national destruction, prompting the pre-emptive air strike.",
             "question": "How did Operation Focus win total air supremacy within three hours on 5 June?",
-            "prose_hash": "90780abffc"
+            "prose_hash": "ad62a1f790"
           },
           {
             "step": 4,
@@ -10796,7 +10791,7 @@ export default {
             "connective": "With Egypt and Jordan defeated, Moshe Dayan turned north toward Syria...",
             "exam_link": "Q1 Consequence: Destroyed Arab air power in three hours, guaranteeing Israel’s total battlefield victory in the Six-Day War.",
             "question": "How did Israeli forces capture Gaza, East Jerusalem, and the West Bank?",
-            "prose_hash": "8c69dd98bb"
+            "prose_hash": "49e23223f2"
           },
           {
             "step": 5,
@@ -10810,7 +10805,7 @@ export default {
             "connective": "This dramatic six-day conquest reshaped diplomacy around the fate of the occupied lands...",
             "exam_link": "Q1 Consequence: Transformed the geography of the conflict by giving Israel the occupied territories of Sinai, Gaza, the West Bank, and Golan Heights.",
             "question": "How did storming the Golan Heights complete Israel’s victory by 10 June?",
-            "prose_hash": "dbe310407b"
+            "prose_hash": "401f7c26d4"
           }
         ]
       },
@@ -10937,13 +10932,13 @@ export default {
           "question": "Why did Israel’s cabinet choose a pre-emptive military strike by early June 1967?",
           "q": "Why did Israel’s cabinet choose a pre-emptive military strike by early June 1967?",
           "options": [
-            "Jordan’s pact, blocked Tiran shipping, and US hesitation led ministers to strike",
+            "Arab encirclement, blocked southern shipping, and weak American naval action closed diplomatic options",
             "Soviet troops landed in Sinai to rebuild Egyptian airbases along the Suez Canal",
             "Jordan’s King Hussein offered to withdraw Iraqi brigades if Israel disarmed its reserves",
             "UNEF peacekeepers stayed along the border and urged Israel to attack Cairo first"
           ],
-          "answer": "Jordan’s pact, blocked Tiran shipping, and US hesitation led ministers to strike",
-          "a": "Jordan’s pact, blocked Tiran shipping, and US hesitation led ministers to strike",
+          "answer": "Arab encirclement, blocked southern shipping, and weak American naval action closed diplomatic options",
+          "a": "Arab encirclement, blocked southern shipping, and weak American naval action closed diplomatic options",
           "explanation": "With troops mobilised on three fronts and no US naval convoy reopening Eilat’s shipping lane, ministers backed Dayan’s strike."
         },
         {
@@ -10966,12 +10961,12 @@ export default {
           "q": "What military agreement did Jordan's King Hussein sign with Nasser in Cairo on 30 May 1967?",
           "options": [
             "The Treaty of Washington",
-            "A Cairo defence pact placing Jordanian forces under Egypt",
+            "A mutual Joint Defence Pact",
             "The Khartoum Resolution",
             "The Rhodes Armistice"
           ],
-          "answer": "A Cairo defence pact placing Jordanian forces under Egypt",
-          "a": "A Cairo defence pact placing Jordanian forces under Egypt",
+          "answer": "A mutual Joint Defence Pact",
+          "a": "A mutual Joint Defence Pact",
           "explanation": "King Hussein’s 30 May 1967 Joint Defence Pact placed Jordan’s army under Egyptian command, encircling Israel on three fronts."
         },
         {
@@ -11009,11 +11004,11 @@ export default {
           "options": [
             "Chemical gas shells",
             "Torpedoes",
-            "French bombs tearing up concrete runways",
+            "Runway-cratering penetration bombs",
             "Napalm incendiary flares"
           ],
-          "answer": "French bombs tearing up concrete runways",
-          "a": "French bombs tearing up concrete runways",
+          "answer": "Runway-cratering penetration bombs",
+          "a": "Runway-cratering penetration bombs",
           "explanation": "Rocket-boosted concrete-penetration bombs cratered runways, preventing jets from taking off."
         },
         {
@@ -11082,13 +11077,13 @@ export default {
           "question": "How did Israel’s opening air strike decide the rapid ground victories across Sinai?",
           "q": "How did Israel’s opening air strike decide the rapid ground victories across Sinai?",
           "options": [
-            "Total air supremacy left jammed Egyptian truck columns open to Israeli tanks",
+            "Total air supremacy let armoured divisions smash desert defences and retreating columns",
             "Paratroopers bombed Egyptian bridges before Soviet ships could enter the Red Sea",
             "Jordanian fighter jets escorted Israeli tanks across the West Bank on 5 June",
             "UN ceasefires forced Egyptian soldiers to abandon tanks without firing a single shot"
           ],
-          "answer": "Total air supremacy left jammed Egyptian truck columns open to Israeli tanks",
-          "a": "Total air supremacy left jammed Egyptian truck columns open to Israeli tanks",
+          "answer": "Total air supremacy let armoured divisions smash desert defences and retreating columns",
+          "a": "Total air supremacy let armoured divisions smash desert defences and retreating columns",
           "explanation": "Destroying over 300 Arab aircraft on the ground left exposed desert armies vulnerable to relentless Israeli air and tank assaults."
         },
         {
@@ -11129,13 +11124,13 @@ export default {
           "question": "Why did Israel’s sweeping military victory in June 1967 deepen political hostility instead of securing peace?",
           "q": "Why did Israel’s sweeping military victory in June 1967 deepen political hostility instead of securing peace?",
           "options": [
-            "Tripling land and ruling over a million Palestinians brought Arab refusal at Khartoum",
+            "Tripling territory and ruling over a million civilians hardened regional defiance at Khartoum",
             "Returning the Golan Heights immediately persuaded Syria to sign a full peace treaty",
             "Palestinian refugees voluntarily emigrated from East Jerusalem under a UN agreement",
             "Israeli forces lost fewer soldiers than expected and dismantled all border defences"
           ],
-          "answer": "Tripling land and ruling over a million Palestinians brought Arab refusal at Khartoum",
-          "a": "Tripling land and ruling over a million Palestinians brought Arab refusal at Khartoum",
+          "answer": "Tripling territory and ruling over a million civilians hardened regional defiance at Khartoum",
+          "a": "Tripling territory and ruling over a million civilians hardened regional defiance at Khartoum",
           "explanation": "Occupying Sinai, Gaza, the West Bank, East Jerusalem, and the Golan Heights provoked the Three Noes and prolonged conflict."
         },
         {
@@ -11232,7 +11227,7 @@ export default {
           "dates": "13–22 May 1967",
           "question": "Why did false Soviet reports lead Nasser to expel UNEF and close Tiran?",
           "questionHeading": "Why did false Soviet reports lead Nasser to expel UNEF and close Tiran?",
-          "prose_hash": "ea95cb06cf"
+          "prose_hash": "cfd704b5db"
         },
         {
           "step": 2,
@@ -11272,7 +11267,7 @@ export default {
           "dates": "30 May–4 June 1967",
           "question": "Why did the Jordan Pact and failed US diplomacy convince Israel to strike?",
           "questionHeading": "Why did the Jordan Pact and failed US diplomacy convince Israel to strike?",
-          "prose_hash": "f3a261074a"
+          "prose_hash": "7dc93bbf75"
         },
         {
           "step": 3,
@@ -11312,7 +11307,7 @@ export default {
             }
           ],
           "questionHeading": "How did Operation Focus win total air supremacy within three hours on 5 June?",
-          "prose_hash": "90780abffc"
+          "prose_hash": "ad62a1f790"
         },
         {
           "step": 4,
@@ -11352,7 +11347,7 @@ export default {
             }
           ],
           "questionHeading": "How did Israeli forces capture Gaza, East Jerusalem, and the West Bank?",
-          "prose_hash": "8c69dd98bb"
+          "prose_hash": "49e23223f2"
         },
         {
           "step": 5,
@@ -11392,7 +11387,7 @@ export default {
             }
           ],
           "questionHeading": "How did storming the Golan Heights complete Israel’s victory by 10 June?",
-          "prose_hash": "dbe310407b"
+          "prose_hash": "401f7c26d4"
         }
       ],
       "slug": "kt2.2-six-day-war",
@@ -11637,8 +11632,7 @@ export default {
       "enquiry": "How did the May 1967 crisis end in a six-day Israeli victory?",
       "banner_caption": "Desert highway winding through the rugged southern Sinai mountains toward the Gulf of Aqaba, where Egypt’s May 1967 closure of the Straits of Tiran precipitated the Six-Day War.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_5_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_6",
@@ -11812,7 +11806,7 @@ export default {
           {
             "stage": 2,
             "question": "What military agreement did Jordan's King Hussein sign with Nasser in Cairo on 30 May 1967?",
-            "answer": "A Cairo defence pact placing Jordanian forces under Egypt",
+            "answer": "A mutual Joint Defence Pact",
             "explanation": "King Hussein’s 30 May 1967 Joint Defence Pact placed Jordan’s army under Egyptian command, encircling Israel on three fronts."
           },
           {
@@ -11843,21 +11837,21 @@ export default {
             "stage": 2,
             "tier": "schema",
             "question": "Why did Israel’s cabinet choose a pre-emptive military strike by early June 1967?",
-            "answer": "Jordan’s pact, blocked Tiran shipping, and US hesitation led ministers to strike",
+            "answer": "Arab encirclement, blocked southern shipping, and weak American naval action closed diplomatic options",
             "explanation": "With troops mobilised on three fronts and no US naval convoy reopening Eilat’s shipping lane, ministers backed Dayan’s strike."
           },
           {
             "stage": 4,
             "tier": "schema",
             "question": "How did Israel’s opening air strike decide the rapid ground victories across Sinai?",
-            "answer": "Total air supremacy left jammed Egyptian truck columns open to Israeli tanks",
+            "answer": "Total air supremacy let armoured divisions smash desert defences and retreating columns",
             "explanation": "Destroying over 300 Arab aircraft on the ground left exposed desert armies vulnerable to relentless Israeli air and tank assaults."
           },
           {
             "stage": 5,
             "tier": "schema",
             "question": "Why did Israel’s sweeping military victory in June 1967 deepen political hostility instead of securing peace?",
-            "answer": "Tripling land and ruling over a million Palestinians brought Arab refusal at Khartoum",
+            "answer": "Tripling territory and ruling over a million civilians hardened regional defiance at Khartoum",
             "explanation": "Occupying Sinai, Gaza, the West Bank, East Jerusalem, and the Golan Heights provoked the Three Noes and prolonged conflict."
           }
         ]
@@ -11911,13 +11905,13 @@ export default {
         {
           "title": "The Capture of East Jerusalem",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Victory in June 1967 left Israel holding vast **occupied territories**: Sinai, the Gaza Strip, the West Bank, the Golan Heights, and **East Jerusalem**. During the fighting, **between 300,000 and 350,000** Palestinians fled east into Jordan or Syria, many losing homes for the second time since 1948.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In **East Jerusalem**, where troops reached the Western Wall on 7 June, Israel’s parliament, the **Knesset**, moved fast. Within weeks, lawmakers brought East Jerusalem under Israeli law and called the whole city Israel’s capital. United Nations delegates condemned the takeover as illegal.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Victory in June 1967 left Israel governing vast **occupied territories**: Sinai, the Gaza Strip, the West Bank, the Golan Heights, and **East Jerusalem**. Amid the six-day fighting, **between 300,000 and 350,000** Palestinian refugees fled across the River Jordan or into Syria. Many displaced families lost their homes and livelihoods for the second time since 1948.",
+            "<span class=\"para-ref\">[1.2]</span> In East Jerusalem, where paratroopers had seized the Old City and Western Wall on 7 June, Prime Minister Levi Eshkol’s government acted immediately. Within weeks, Israel’s parliament, the **Knesset**, formally annexed East Jerusalem and declared the city unified under Israeli law. The United Nations General Assembly swiftly condemned the unilateral annexation as invalid under international law."
           ],
           "act": 1,
           "act_title": "Stage 1: The Capture of East Jerusalem — How did annexing East Jerusalem and new refugees transform the conflict?",
           "theme_heading": "The Capture of East Jerusalem",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Victory in June 1967 left Israel holding vast **occupied territories**: Sinai, the Gaza Strip, the West Bank, the Golan Heights, and **East Jerusalem**. During the fighting, **between 300,000 and 350,000** Palestinians fled east into Jordan or Syria, many losing homes for the second time since 1948.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In **East Jerusalem**, where troops reached the Western Wall on 7 June, Israel’s parliament, the **Knesset**, moved fast. Within weeks, lawmakers brought East Jerusalem under Israeli law and called the whole city Israel’s capital. United Nations delegates condemned the takeover as illegal.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Victory in June 1967 left Israel governing vast **occupied territories**: Sinai, the Gaza Strip, the West Bank, the Golan Heights, and **East Jerusalem**. Amid the six-day fighting, **between 300,000 and 350,000** Palestinian refugees fled across the River Jordan or into Syria. Many displaced families lost their homes and livelihoods for the second time since 1948.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In East Jerusalem, where paratroopers had seized the Old City and Western Wall on 7 June, Prime Minister Levi Eshkol’s government acted immediately. Within weeks, Israel’s parliament, the **Knesset**, formally annexed East Jerusalem and declared the city unified under Israeli law. The United Nations General Assembly swiftly condemned the unilateral annexation as invalid under international law.</p>",
           "sources": [
             {
               "id": "cme_l7_source_a",
@@ -11947,18 +11941,18 @@ export default {
           "image_alt": "Three Israeli paratroopers in helmets look up at the stones of the Western Wall in Jerusalem's Old City.",
           "caption": "Israeli paratroopers at the Western Wall shortly after capturing Jerusalem's Old City, 7 June 1967 (photo: David Rubinger, Israel Government Press Office). For many Israelis it became the defining image of the war.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Victory in June 1967 left Israel holding vast **occupied territories**: Sinai, the Gaza Strip, the West Bank, the Golan Heights, and **East Jerusalem**. During the fighting, **between 300,000 and 350,000** Palestinians fled east into Jordan or Syria, many losing homes for the second time since 1948.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In **East Jerusalem**, where troops reached the Western Wall on 7 June, Israel’s parliament, the **Knesset**, moved fast. Within weeks, lawmakers brought East Jerusalem under Israeli law and called the whole city Israel’s capital. United Nations delegates condemned the takeover as illegal.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Victory in June 1967 left Israel governing vast **occupied territories**: Sinai, the Gaza Strip, the West Bank, the Golan Heights, and **East Jerusalem**. Amid the six-day fighting, **between 300,000 and 350,000** Palestinian refugees fled across the River Jordan or into Syria. Many displaced families lost their homes and livelihoods for the second time since 1948.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In East Jerusalem, where paratroopers had seized the Old City and Western Wall on 7 June, Prime Minister Levi Eshkol’s government acted immediately. Within weeks, Israel’s parliament, the **Knesset**, formally annexed East Jerusalem and declared the city unified under Israeli law. The United Nations General Assembly swiftly condemned the unilateral annexation as invalid under international law.</p>"
         },
         {
           "title": "The Khartoum Summit & The \"Three No’s\"",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Reeling from heavy territorial losses after **Syria** lost the Golan Heights, eight Arab leaders met at Sudan’s capital, **Khartoum**, in late August **1967**. Angry leaders in Damascus stayed away to urge immediate war. Oil-rich Gulf kingdoms lifted their brief oil ban and pledged huge cash grants so Egypt and Jordan could rebuild armies.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> On 1 September 1967, the **Khartoum Summit** passed the tough **Three Noes**: \"No peace with Israel, no recognition of Israel, no negotiations with Israel.\" Those blunt words hardened Israeli opinion too, killing immediate hopes of swapping captured land for lasting peace across the region.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Shaken by catastrophic territorial losses—including **Syria** losing the Golan Heights—eight Arab heads of state met in Sudan’s capital, **Khartoum**, in late August 1967. Hardline Damascus boycotted the summit to demand immediate guerrilla war against Israel. Meanwhile, oil-rich Gulf monarchies lifted their brief oil boycott and pledged generous financial subsidies so Egypt and Jordan could rebuild their shattered armies.",
+            "<span class=\"para-ref\">[2.2]</span> On 1 September 1967, delegates passed the **Khartoum Resolution** built around the uncompromising **Three Noes**: \"No peace with Israel, no recognition of Israel, no negotiations with Israel.\" In Jerusalem, that blunt refusal hardened Israeli opinion and ended immediate hopes of trading land for peace. Diplomatic deadlock deepened across the entire region."
           ],
           "act": 2,
           "act_title": "Stage 2: The Khartoum Summit & The \"Three No’s\" — Why did Arab leaders adopt the \"Three Noes\" at the Khartoum Summit in 1967?",
           "theme_heading": "The Khartoum Summit & The \"Three No’s\"",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Reeling from heavy territorial losses after **Syria** lost the Golan Heights, eight Arab leaders met at Sudan’s capital, **Khartoum**, in late August **1967**. Angry leaders in Damascus stayed away to urge immediate war. Oil-rich Gulf kingdoms lifted their brief oil ban and pledged huge cash grants so Egypt and Jordan could rebuild armies.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> On 1 September 1967, the **Khartoum Summit** passed the tough **Three Noes**: \"No peace with Israel, no recognition of Israel, no negotiations with Israel.\" Those blunt words hardened Israeli opinion too, killing immediate hopes of swapping captured land for lasting peace across the region.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Shaken by catastrophic territorial losses—including **Syria** losing the Golan Heights—eight Arab heads of state met in Sudan’s capital, **Khartoum**, in late August 1967. Hardline Damascus boycotted the summit to demand immediate guerrilla war against Israel. Meanwhile, oil-rich Gulf monarchies lifted their brief oil boycott and pledged generous financial subsidies so Egypt and Jordan could rebuild their shattered armies.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> On 1 September 1967, delegates passed the **Khartoum Resolution** built around the uncompromising **Three Noes**: \"No peace with Israel, no recognition of Israel, no negotiations with Israel.\" In Jerusalem, that blunt refusal hardened Israeli opinion and ended immediate hopes of trading land for peace. Diplomatic deadlock deepened across the entire region.</p>",
           "sources": [
             {
               "id": "cme_l7_source_b",
@@ -12004,7 +11998,7 @@ export default {
             }
           ],
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Reeling from heavy territorial losses after **Syria** lost the Golan Heights, eight Arab leaders met at Sudan’s capital, **Khartoum**, in late August **1967**. Angry leaders in Damascus stayed away to urge immediate war. Oil-rich Gulf kingdoms lifted their brief oil ban and pledged huge cash grants so Egypt and Jordan could rebuild armies.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> On 1 September 1967, the **Khartoum Summit** passed the tough **Three Noes**: \"No peace with Israel, no recognition of Israel, no negotiations with Israel.\" Those blunt words hardened Israeli opinion too, killing immediate hopes of swapping captured land for lasting peace across the region.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Shaken by catastrophic territorial losses—including **Syria** losing the Golan Heights—eight Arab heads of state met in Sudan’s capital, **Khartoum**, in late August 1967. Hardline Damascus boycotted the summit to demand immediate guerrilla war against Israel. Meanwhile, oil-rich Gulf monarchies lifted their brief oil boycott and pledged generous financial subsidies so Egypt and Jordan could rebuild their shattered armies.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> On 1 September 1967, delegates passed the **Khartoum Resolution** built around the uncompromising **Three Noes**: \"No peace with Israel, no recognition of Israel, no negotiations with Israel.\" In Jerusalem, that blunt refusal hardened Israeli opinion and ended immediate hopes of trading land for peace. Diplomatic deadlock deepened across the entire region.</p>",
           "concept_widget": {
             "cards": [
               {
@@ -12033,19 +12027,19 @@ export default {
             "eyebrow": "Deadlock • Sept–Nov 1967",
             "title": "Why “Land for Peace” Stalled After June 1967",
             "placement": "post_stage_5",
-            "prose_hash": "0f376636ce4d"
+            "prose_hash": "3eecf380ff58"
           }
         },
         {
           "title": "UN Resolution 242: \"Land for Peace\"",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> To break this deadlock on 22 November 1967, the UN Security Council backed **UN Resolution 242**, written by British envoy **Lord Caradon**. It set out **\"Land for Peace\"**: Israel would pull back from land seized in war while every state gained secure, agreed borders.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Yet one tiny word split both sides. Leaving out **\"the\"** before \"territories occupied\" in English let Israel argue it could keep strategic borders, while Arab states read the French text as total withdrawal. Meanwhile, the **PLO** rejected 242 outright for calling Palestinians merely \"the refugee problem.\"</p>"
+            "<span class=\"para-ref\">[3.1]</span> To break the diplomatic deadlock on 22 November 1967, the UN Security Council unanimously adopted **Resolution 242**, drafted by British diplomat **Lord Caradon**. It established the famous **\"Land for Peace\"** formula at the UN. Israeli military withdrawal from occupied land was linked directly to every regional state’s right to live in peace within secure and recognised borders.",
+            "<span class=\"para-ref\">[3.2]</span> Crucially, Caradon omitted the word **\"the\"** before \"territories occupied\" in the English text, allowing Israel to argue for defensible border adjustments. Arab governments cited the French translation (<em>des territoires occupés</em>) as requiring withdrawal from all occupied territories. Meanwhile, the **PLO** rejected Resolution 242 outright because it referred to stateless Palestinians merely as \"the refugee problem.\""
           ],
           "act": 3,
           "act_title": "Stage 3: UN Resolution 242: \"Land for Peace\" — How did UN Resolution 242 define \"Land for Peace\", and why was it disputed?",
           "theme_heading": "UN Resolution 242: \"Land for Peace\"",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> To break this deadlock on 22 November 1967, the UN Security Council backed **UN Resolution 242**, written by British envoy **Lord Caradon**. It set out **\"Land for Peace\"**: Israel would pull back from land seized in war while every state gained secure, agreed borders.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Yet one tiny word split both sides. Leaving out **\"the\"** before \"territories occupied\" in English let Israel argue it could keep strategic borders, while Arab states read the French text as total withdrawal. Meanwhile, the **PLO** rejected 242 outright for calling Palestinians merely \"the refugee problem.\"</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> To break the diplomatic deadlock on 22 November 1967, the UN Security Council unanimously adopted **Resolution 242**, drafted by British diplomat **Lord Caradon**. It established the famous **\"Land for Peace\"** formula at the UN. Israeli military withdrawal from occupied land was linked directly to every regional state’s right to live in peace within secure and recognised borders.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Crucially, Caradon omitted the word **\"the\"** before \"territories occupied\" in the English text, allowing Israel to argue for defensible border adjustments. Arab governments cited the French translation (<em>des territoires occupés</em>) as requiring withdrawal from all occupied territories. Meanwhile, the **PLO** rejected Resolution 242 outright because it referred to stateless Palestinians merely as \"the refugee problem.\"</p>",
           "sources": [
             {
               "id": "cme_l7_source_c",
@@ -12096,18 +12090,18 @@ export default {
           "image_alt": "Israeli Foreign Minister Abba Eban seated behind the Israel nameplate at the United Nations Security Council in 1967",
           "caption": "Israeli Foreign Minister Abba Eban seated behind the \"ISRAEL\" delegation placard at the United Nations Security Council in 1967 during the intense diplomatic debates that produced UN Resolution 242 and its contested \"withdrawal from territories occupied\" wording.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> To break this deadlock on 22 November 1967, the UN Security Council backed **UN Resolution 242**, written by British envoy **Lord Caradon**. It set out **\"Land for Peace\"**: Israel would pull back from land seized in war while every state gained secure, agreed borders.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Yet one tiny word split both sides. Leaving out **\"the\"** before \"territories occupied\" in English let Israel argue it could keep strategic borders, while Arab states read the French text as total withdrawal. Meanwhile, the **PLO** rejected 242 outright for calling Palestinians merely \"the refugee problem.\"</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> To break the diplomatic deadlock on 22 November 1967, the UN Security Council unanimously adopted **Resolution 242**, drafted by British diplomat **Lord Caradon**. It established the famous **\"Land for Peace\"** formula at the UN. Israeli military withdrawal from occupied land was linked directly to every regional state’s right to live in peace within secure and recognised borders.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Crucially, Caradon omitted the word **\"the\"** before \"territories occupied\" in the English text, allowing Israel to argue for defensible border adjustments. Arab governments cited the French translation (<em>des territoires occupés</em>) as requiring withdrawal from all occupied territories. Meanwhile, the **PLO** rejected Resolution 242 outright because it referred to stateless Palestinians merely as \"the refugee problem.\"</p>"
         },
         {
           "title": "The Beginning of Israeli Settlements",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> As talks stalled, Israel’s consolidation of control over the **occupied territories** grew deeper under military rule. Deputy Premier Yigal Allon drew up the **Allon Plan** for border defence. It placed farm settlements along the Jordan Valley while offering to return Arab towns to Jordan.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Yet religious-nationalists in **Gush Emunim** urged settling biblical West Bank hills for good. After Likud won power in 1977, state grants spread Jewish **Israeli settlements** across West Bank hilltops. New settler towns and army roads carved up the land needed for a Palestinian state.</p>"
+            "<span class=\"para-ref\">[4.1]</span> As diplomacy stalled, Israel’s consolidation of control over the occupied territories gathered pace under **Israeli Military Rule** in the West Bank and Gaza. Deputy Prime Minister Yigal Allon drew up the **Allon Plan** for frontier security. Labour built farming settlements along the Jordan Valley as security buffers while offering to return crowded Arab hill towns to Jordan in future talks.",
+            "<span class=\"para-ref\">[4.2]</span> Soon, however, religious-nationalist activists inside **Gush Emunim** (\"Bloc of the Faithful\") campaigned to settle the biblical hills of Judea and Samaria permanently. After Menachem Begin’s Likud party took office in 1977, state subsidies expanded Jewish settlements rapidly across occupied West Bank hilltops. New settlements and army roads sliced up the land Palestinians claimed for an independent state."
           ],
           "act": 4,
           "act_title": "Stage 4: The Beginning of Israeli Settlements — How did the Allon Plan and West Bank settlements obstruct a two-state deal?",
           "theme_heading": "The Beginning of Israeli Settlements",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> As talks stalled, Israel’s consolidation of control over the **occupied territories** grew deeper under military rule. Deputy Premier Yigal Allon drew up the **Allon Plan** for border defence. It placed farm settlements along the Jordan Valley while offering to return Arab towns to Jordan.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Yet religious-nationalists in **Gush Emunim** urged settling biblical West Bank hills for good. After Likud won power in 1977, state grants spread Jewish **Israeli settlements** across West Bank hilltops. New settler towns and army roads carved up the land needed for a Palestinian state.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> As diplomacy stalled, Israel’s consolidation of control over the occupied territories gathered pace under **Israeli Military Rule** in the West Bank and Gaza. Deputy Prime Minister Yigal Allon drew up the **Allon Plan** for frontier security. Labour built farming settlements along the Jordan Valley as security buffers while offering to return crowded Arab hill towns to Jordan in future talks.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Soon, however, religious-nationalist activists inside **Gush Emunim** (\"Bloc of the Faithful\") campaigned to settle the biblical hills of Judea and Samaria permanently. After Menachem Begin’s Likud party took office in 1977, state subsidies expanded Jewish settlements rapidly across occupied West Bank hilltops. New settlements and army roads sliced up the land Palestinians claimed for an independent state.</p>",
           "sources": [
             {
               "id": "cme_l7_source_d",
@@ -12137,18 +12131,18 @@ export default {
           "image_alt": "Hebrew entrance sign at Kfar Etzion in the occupied West Bank, re-established in September 1967",
           "caption": "The entrance gate to Kfar Etzion between Bethlehem and Hebron—re-established in September 1967 as the very first post-Six-Day War Israeli settlement in the occupied West Bank, foreshadowing wider religious-nationalist settlement expansion beyond the Allon Plan.",
           "isReversed": true,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> As talks stalled, Israel’s consolidation of control over the **occupied territories** grew deeper under military rule. Deputy Premier Yigal Allon drew up the **Allon Plan** for border defence. It placed farm settlements along the Jordan Valley while offering to return Arab towns to Jordan.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Yet religious-nationalists in **Gush Emunim** urged settling biblical West Bank hills for good. After Likud won power in 1977, state grants spread Jewish **Israeli settlements** across West Bank hilltops. New settler towns and army roads carved up the land needed for a Palestinian state.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> As diplomacy stalled, Israel’s consolidation of control over the occupied territories gathered pace under **Israeli Military Rule** in the West Bank and Gaza. Deputy Prime Minister Yigal Allon drew up the **Allon Plan** for frontier security. Labour built farming settlements along the Jordan Valley as security buffers while offering to return crowded Arab hill towns to Jordan in future talks.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Soon, however, religious-nationalist activists inside **Gush Emunim** (\"Bloc of the Faithful\") campaigned to settle the biblical hills of Judea and Samaria permanently. After Menachem Begin’s Likud party took office in 1977, state subsidies expanded Jewish settlements rapidly across occupied West Bank hilltops. New settlements and army roads sliced up the land Palestinians claimed for an independent state.</p>"
         },
         {
           "title": "The Bar-Lev Line on the Suez Canal",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Far south, a continued dispute over the **Suez Canal** turned Sinai’s west edge into an armed trench line. Blocked by sunken ships and mines since June 1967, the vital waterway stayed shut. Between 1968 and 1969, Israel built the **Bar-Lev Line**, a twenty-metre sand wall guarding the east bank.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Refusing to let that sand wall freeze into a fixed border, Nasser started the **War of Attrition** in March 1969. Heavy shells and raids battered Israeli bunkers daily. Behind their high sand ramparts grew a dangerous Israeli faith in fixed forts that October 1973 would shatter.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Far to the south, the continued dispute over the **Suez Canal** turned Israel’s new western armistice boundary in Sinai into a fortified trench line. Blocked by sunken ships and naval mines since June 1967, the vital international waterway stood completely closed. Between 1968 and 1969, Chief of Staff Haim Bar-Lev built the **Bar-Lev Line**, a 20-metre-high sand rampart along the east bank.",
+            "<span class=\"para-ref\">[5.2]</span> Refusing to let that fortified canal bank harden into a permanent border, Egyptian President Nasser launched the **War of Attrition** in March 1969. Heavy artillery shelling and commando raids battered Israeli posts daily. Behind those tall sand ramparts grew a dangerous Israeli faith in fixed defences that October 1973 would shatter."
           ],
           "act": 5,
           "act_title": "Stage 5: The Bar-Lev Line on the Suez Canal — How did the blocked Suez Canal and Bar-Lev Line fuel the War of Attrition?",
           "theme_heading": "The Bar-Lev Line on the Suez Canal",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Far south, a continued dispute over the **Suez Canal** turned Sinai’s west edge into an armed trench line. Blocked by sunken ships and mines since June 1967, the vital waterway stayed shut. Between 1968 and 1969, Israel built the **Bar-Lev Line**, a twenty-metre sand wall guarding the east bank.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Refusing to let that sand wall freeze into a fixed border, Nasser started the **War of Attrition** in March 1969. Heavy shells and raids battered Israeli bunkers daily. Behind their high sand ramparts grew a dangerous Israeli faith in fixed forts that October 1973 would shatter.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Far to the south, the continued dispute over the **Suez Canal** turned Israel’s new western armistice boundary in Sinai into a fortified trench line. Blocked by sunken ships and naval mines since June 1967, the vital international waterway stood completely closed. Between 1968 and 1969, Chief of Staff Haim Bar-Lev built the **Bar-Lev Line**, a 20-metre-high sand rampart along the east bank.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Refusing to let that fortified canal bank harden into a permanent border, Egyptian President Nasser launched the **War of Attrition** in March 1969. Heavy artillery shelling and commando raids battered Israeli posts daily. Behind those tall sand ramparts grew a dangerous Israeli faith in fixed defences that October 1973 would shatter.</p>",
           "sources": [
             {
               "id": "cme_l7_source_e",
@@ -12178,7 +12172,7 @@ export default {
           "image_alt": "Archival photograph of Israeli soldiers manning fortified bunkers and high sand ramparts along the Bar-Lev Line on the Suez Canal in 1970",
           "caption": "The Bar-Lev Line on the Suez Canal (c. 1970): Israeli troops manning the massive chain of fortified sand ramparts and concrete bunkers constructed along the canal's eastern bank to defend the occupied Sinai Peninsula.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Far south, a continued dispute over the **Suez Canal** turned Sinai’s west edge into an armed trench line. Blocked by sunken ships and mines since June 1967, the vital waterway stayed shut. Between 1968 and 1969, Israel built the **Bar-Lev Line**, a twenty-metre sand wall guarding the east bank.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Refusing to let that sand wall freeze into a fixed border, Nasser started the **War of Attrition** in March 1969. Heavy shells and raids battered Israeli bunkers daily. Behind their high sand ramparts grew a dangerous Israeli faith in fixed forts that October 1973 would shatter.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Far to the south, the continued dispute over the **Suez Canal** turned Israel’s new western armistice boundary in Sinai into a fortified trench line. Blocked by sunken ships and naval mines since June 1967, the vital international waterway stood completely closed. Between 1968 and 1969, Chief of Staff Haim Bar-Lev built the **Bar-Lev Line**, a 20-metre-high sand rampart along the east bank.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Refusing to let that fortified canal bank harden into a permanent border, Egyptian President Nasser launched the **War of Attrition** in March 1969. Heavy artillery shelling and commando raids battered Israeli posts daily. Behind those tall sand ramparts grew a dangerous Israeli faith in fixed defences that October 1973 would shatter.</p>"
         }
       ],
       "sources": [
@@ -12478,7 +12472,7 @@ export default {
             "connective": "Stunned by their catastrophic battlefield defeat, Arab leaders gathered to coordinate a response...",
             "exam_link": "Q1 Consequence: Made Jerusalem the most sacred and intractable dispute between Israelis and Palestinians.",
             "question": "How did annexing East Jerusalem and new refugees transform the conflict?",
-            "prose_hash": "66c2cecaa6"
+            "prose_hash": "41d9366ed7"
           },
           {
             "step": 2,
@@ -12492,7 +12486,7 @@ export default {
             "connective": "To break the diplomatic deadlock, the United Nations drafted a historic peace formula...",
             "exam_link": "Q1 Consequence: Blocked early peace negotiations and entrenched the diplomatic stalemate after the 1967 war.",
             "question": "Why did Arab leaders adopt the \"Three Noes\" at the Khartoum Summit in 1967?",
-            "prose_hash": "281ef2de77"
+            "prose_hash": "55c3997c19"
           },
           {
             "step": 3,
@@ -12506,7 +12500,7 @@ export default {
             "connective": "Expecting no quick peace deal, Israel began establishing strategic civilian settlements inside the occupied territories...",
             "exam_link": "Q1 Consequence: Established the international framework of \"Land for Peace\" that underpinned all subsequent peace talks (Camp David and Oslo).",
             "question": "How did UN Resolution 242 define \"Land for Peace\", and why was it disputed?",
-            "prose_hash": "d89045895c"
+            "prose_hash": "d25e6d4576"
           },
           {
             "step": 4,
@@ -12520,7 +12514,7 @@ export default {
             "connective": "Alongside West Bank settlements, Israel built massive military fortifications along the blocked Suez Canal...",
             "exam_link": "Q1 Consequence: Created permanent Jewish settlements in Palestinian territory, which became a major barrier to a two-state solution.",
             "question": "How did the Allon Plan and West Bank settlements obstruct a two-state deal?",
-            "prose_hash": "ae6948f83b"
+            "prose_hash": "d3962d959d"
           },
           {
             "step": 5,
@@ -12534,7 +12528,7 @@ export default {
             "connective": "Along the fortified Suez front and across the occupied territories, stalemate soon erupted into the War of Attrition and armed Palestinian resistance...",
             "exam_link": "Q2 Narrative Account: Bred the military overconfidence that left Israeli forces unprepared for the surprise Egyptian canal crossing in 1973.",
             "question": "How did the blocked Suez Canal and Bar-Lev Line fuel the War of Attrition?",
-            "prose_hash": "08b348dbff"
+            "prose_hash": "67ad3f000b"
           }
         ]
       },
@@ -12703,13 +12697,13 @@ export default {
           "question": "Why did territorial losses in June 1967 produce uncompromising diplomatic deadlock at the August Arab summit?",
           "q": "Why did territorial losses in June 1967 produce uncompromising diplomatic deadlock at the August Arab summit?",
           "options": [
-            "Gulf kingdoms pledged cash grants for armies while Khartoum passed the Three Noes",
+            "Gulf subsidies helped defeated states rebuild armies while rejecting peace, recognition, or talks",
             "Syrian leaders attended Khartoum to propose immediate bilateral treaties with Prime Minister Eshkol",
             "Saudi oil embargoes forced Israel to withdraw from East Jerusalem before September 1967",
             "UN diplomats banned Arab heads of state from discussing any future border adjustments"
           ],
-          "answer": "Gulf kingdoms pledged cash grants for armies while Khartoum passed the Three Noes",
-          "a": "Gulf kingdoms pledged cash grants for armies while Khartoum passed the Three Noes",
+          "answer": "Gulf subsidies helped defeated states rebuild armies while rejecting peace, recognition, or talks",
+          "a": "Gulf subsidies helped defeated states rebuild armies while rejecting peace, recognition, or talks",
           "explanation": "Financial aid from Gulf monarchies kept Egypt and Jordan afloat while the Three Noes hardened Israeli resistance to withdrawal."
         },
         {
@@ -12971,7 +12965,7 @@ export default {
           "dates": "June 1967",
           "question": "How did annexing East Jerusalem and new refugees transform the conflict?",
           "questionHeading": "How did annexing East Jerusalem and new refugees transform the conflict?",
-          "prose_hash": "66c2cecaa6"
+          "prose_hash": "41d9366ed7"
         },
         {
           "step": 2,
@@ -12997,7 +12991,7 @@ export default {
           "dates": "1 Sept 1967",
           "question": "Why did Arab leaders adopt the \"Three Noes\" at the Khartoum Summit in 1967?",
           "questionHeading": "Why did Arab leaders adopt the \"Three Noes\" at the Khartoum Summit in 1967?",
-          "prose_hash": "281ef2de77"
+          "prose_hash": "55c3997c19"
         },
         {
           "step": 3,
@@ -13023,7 +13017,7 @@ export default {
           "dates": "22 Nov 1967",
           "question": "How did UN Resolution 242 define \"Land for Peace\", and why was it disputed?",
           "questionHeading": "How did UN Resolution 242 define \"Land for Peace\", and why was it disputed?",
-          "prose_hash": "d89045895c"
+          "prose_hash": "d25e6d4576"
         },
         {
           "step": 4,
@@ -13049,7 +13043,7 @@ export default {
           "dates": "1967–1970",
           "question": "How did the Allon Plan and West Bank settlements obstruct a two-state deal?",
           "questionHeading": "How did the Allon Plan and West Bank settlements obstruct a two-state deal?",
-          "prose_hash": "ae6948f83b"
+          "prose_hash": "d3962d959d"
         },
         {
           "step": 5,
@@ -13075,7 +13069,7 @@ export default {
           "dates": "1968–1970",
           "question": "How did the blocked Suez Canal and Bar-Lev Line fuel the War of Attrition?",
           "questionHeading": "How did the blocked Suez Canal and Bar-Lev Line fuel the War of Attrition?",
-          "prose_hash": "08b348dbff"
+          "prose_hash": "67ad3f000b"
         }
       ],
       "slug": "kt2.3-resolution-242",
@@ -13327,8 +13321,7 @@ export default {
       "enquiry": "Why did Israel’s 1967 victory make lasting peace even harder?",
       "banner_caption": "View from the Mount of Olives across East Jerusalem’s Old City walls and the Dome of the Rock on the Haram al-Sharif (Temple Mount), occupied in June 1967.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_6_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_7",
@@ -13528,10 +13521,11 @@ export default {
             "explanation": "Arab states argued the French text meant withdrawal from all lands captured in 1967."
           },
           {
-            "stage": 3,
-            "question": "How did UN Resolution 242 refer to the Palestinian population?",
-            "answer": "As \"the refugee problem\"",
-            "explanation": "Resolution 242 treated Palestinians purely as a humanitarian refugee issue, not a national group."
+            "stage": 2,
+            "tier": "schema",
+            "question": "Why did territorial losses in June 1967 produce uncompromising diplomatic deadlock at the August Arab summit?",
+            "answer": "Gulf subsidies helped defeated states rebuild armies while rejecting peace, recognition, or talks",
+            "explanation": "Financial aid from Gulf monarchies kept Egypt and Jordan afloat while the Three Noes hardened Israeli resistance to withdrawal."
           },
           {
             "stage": 3,
@@ -13598,13 +13592,13 @@ export default {
         {
           "title": "The Battle of Karameh",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> With regular Arab armies beaten in 1967, Palestinian guerrilla **fedayeen** stepped up raids from Jordan. On 21 March 1968, Israeli tanks crossed the River Jordan to wipe out **Yasser Arafat**’s Fatah base at **Karameh**. Warned ahead of time, Fatah fighters and Jordanian gunners stood fast in fierce house-to-house combat.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Israeli sappers blew up the camp, yet the IDF lost **28 soldiers** and left burned tanks before Arab TV crews. Hailed across camps as rare defiance, the **Battle of Karameh** lifted recruitment and handed guerrilla groups power over the **PLO**. In February **1969**, Arafat became PLO Chairman.</p>"
+            "<span class=\"para-ref\">[1.1]</span> With regular Arab armies crushed in 1967, Palestinian guerrilla fighters stepped forward to strike Israel from camps inside Jordan. On 21 March 1968, Israeli tanks and paratroopers crossed the River Jordan to destroy **Yasser Arafat**’s Fatah base at the Jordanian border town of **Karameh**. Forewarned by intelligence, Fatah fighters and Jordanian artillery units stood their ground in fierce street combat.",
+            "<span class=\"para-ref\">[1.2]</span> Israeli engineers demolished the camp, yet the IDF lost **28 soldiers** and left burned-out tanks behind before Arab television cameras. Celebrated across refugee camps as bold defiance, Karameh boosted Fatah recruitment and placed armed guerrilla factions in charge of the **PLO**. In February **1969**, Arafat was elected PLO Chairman."
           ],
           "act": 1,
           "act_title": "Stage 1: The Battle of Karameh — How did the Battle of Karameh boost Fatah and bring Arafat to lead the PLO?",
           "theme_heading": "The Battle of Karameh",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> With regular Arab armies beaten in 1967, Palestinian guerrilla **fedayeen** stepped up raids from Jordan. On 21 March 1968, Israeli tanks crossed the River Jordan to wipe out **Yasser Arafat**’s Fatah base at **Karameh**. Warned ahead of time, Fatah fighters and Jordanian gunners stood fast in fierce house-to-house combat.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Israeli sappers blew up the camp, yet the IDF lost **28 soldiers** and left burned tanks before Arab TV crews. Hailed across camps as rare defiance, the **Battle of Karameh** lifted recruitment and handed guerrilla groups power over the **PLO**. In February **1969**, Arafat became PLO Chairman.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> With regular Arab armies crushed in 1967, Palestinian guerrilla fighters stepped forward to strike Israel from camps inside Jordan. On 21 March 1968, Israeli tanks and paratroopers crossed the River Jordan to destroy **Yasser Arafat**’s Fatah base at the Jordanian border town of **Karameh**. Forewarned by intelligence, Fatah fighters and Jordanian artillery units stood their ground in fierce street combat.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Israeli engineers demolished the camp, yet the IDF lost **28 soldiers** and left burned-out tanks behind before Arab television cameras. Celebrated across refugee camps as bold defiance, Karameh boosted Fatah recruitment and placed armed guerrilla factions in charge of the **PLO**. In February **1969**, Arafat was elected PLO Chairman.</p>",
           "sources": [
             {
               "id": "cme_l8_source_a",
@@ -13634,18 +13628,18 @@ export default {
           "image_alt": "King Hussein of Jordan and Jordanian army officers standing atop a disabled Israeli M48 Patton tank inspecting its heavy machine gun after the Battle of Karameh, 22 March 1968",
           "caption": "Jordan’s King Hussein (wearing dark beret) and Jordanian army officers inspect the turret of a disabled Israeli M48 Patton tank following the Battle of Karameh on 21 March 1968, a clash celebrated by Fatah as a major propaganda victory.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> With regular Arab armies beaten in 1967, Palestinian guerrilla **fedayeen** stepped up raids from Jordan. On 21 March 1968, Israeli tanks crossed the River Jordan to wipe out **Yasser Arafat**’s Fatah base at **Karameh**. Warned ahead of time, Fatah fighters and Jordanian gunners stood fast in fierce house-to-house combat.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Israeli sappers blew up the camp, yet the IDF lost **28 soldiers** and left burned tanks before Arab TV crews. Hailed across camps as rare defiance, the **Battle of Karameh** lifted recruitment and handed guerrilla groups power over the **PLO**. In February **1969**, Arafat became PLO Chairman.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> With regular Arab armies crushed in 1967, Palestinian guerrilla fighters stepped forward to strike Israel from camps inside Jordan. On 21 March 1968, Israeli tanks and paratroopers crossed the River Jordan to destroy **Yasser Arafat**’s Fatah base at the Jordanian border town of **Karameh**. Forewarned by intelligence, Fatah fighters and Jordanian artillery units stood their ground in fierce street combat.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Israeli engineers demolished the camp, yet the IDF lost **28 soldiers** and left burned-out tanks behind before Arab television cameras. Celebrated across refugee camps as bold defiance, Karameh boosted Fatah recruitment and placed armed guerrilla factions in charge of the **PLO**. In February **1969**, Arafat was elected PLO Chairman.</p>"
         },
         {
           "title": "The PFLP Airplane Hijacks at Dawson’s Field",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Radical factions soon turned to **terrorism** abroad to put Palestine on world television. Led by **Dr George Habash**, the Marxist **PFLP** (Popular Front for the Liberation of Palestine) began **airplane hijacks**. Habash aimed to free jailed guerrillas and force Western capitals to notice camp refugees.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Attacks peaked on **6 September 1970** when PFLP teams including Leila Khaled seized **four Western passenger jets** at once. Fighters landed three jets on a desert strip at **Dawson’s Field** in Jordan, freed 300 hostages, and blew up the empty airliners on live TV.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Rival Marxist factions soon turned to international terrorism to force the Palestine question onto world television screens. Led by **Dr George Habash**, the **PFLP** (Popular Front for the Liberation of Palestine) pioneered international airplane hijacks in the late 1960s. Habash aimed to spotlight stateless camp refugees and compel Western governments to release jailed Palestinian guerrillas from European prisons.",
+            "<span class=\"para-ref\">[2.2]</span> The campaign peaked on 6 September 1970 when PFLP operatives including Leila Khaled hijacked **four Western passenger airliners** simultaneously. Militants forced three commercial jets onto a desert airstrip at **Dawson’s Field** in Jordan. After evacuating 300 civilian hostages into Amman, guerrillas blew up the empty airliners before global television crews, openly defying King Hussein."
           ],
           "act": 2,
           "act_title": "Stage 2: The PFLP Airplane Hijacks at Dawson’s Field — Why did the PFLP hijack four airliners to Dawson’s Field in September 1970?",
           "theme_heading": "The PFLP Airplane Hijacks at Dawson’s Field",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Radical factions soon turned to **terrorism** abroad to put Palestine on world television. Led by **Dr George Habash**, the Marxist **PFLP** (Popular Front for the Liberation of Palestine) began **airplane hijacks**. Habash aimed to free jailed guerrillas and force Western capitals to notice camp refugees.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Attacks peaked on **6 September 1970** when PFLP teams including Leila Khaled seized **four Western passenger jets** at once. Fighters landed three jets on a desert strip at **Dawson’s Field** in Jordan, freed 300 hostages, and blew up the empty airliners on live TV.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Rival Marxist factions soon turned to international terrorism to force the Palestine question onto world television screens. Led by **Dr George Habash**, the **PFLP** (Popular Front for the Liberation of Palestine) pioneered international airplane hijacks in the late 1960s. Habash aimed to spotlight stateless camp refugees and compel Western governments to release jailed Palestinian guerrillas from European prisons.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> The campaign peaked on 6 September 1970 when PFLP operatives including Leila Khaled hijacked **four Western passenger airliners** simultaneously. Militants forced three commercial jets onto a desert airstrip at **Dawson’s Field** in Jordan. After evacuating 300 civilian hostages into Amman, guerrillas blew up the empty airliners before global television crews, openly defying King Hussein.</p>",
           "sources": [
             {
               "id": "cme_l8_source_b",
@@ -13672,7 +13666,7 @@ export default {
             }
           ],
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Radical factions soon turned to **terrorism** abroad to put Palestine on world television. Led by **Dr George Habash**, the Marxist **PFLP** (Popular Front for the Liberation of Palestine) began **airplane hijacks**. Habash aimed to free jailed guerrillas and force Western capitals to notice camp refugees.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Attacks peaked on **6 September 1970** when PFLP teams including Leila Khaled seized **four Western passenger jets** at once. Fighters landed three jets on a desert strip at **Dawson’s Field** in Jordan, freed 300 hostages, and blew up the empty airliners on live TV.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Rival Marxist factions soon turned to international terrorism to force the Palestine question onto world television screens. Led by **Dr George Habash**, the **PFLP** (Popular Front for the Liberation of Palestine) pioneered international airplane hijacks in the late 1960s. Habash aimed to spotlight stateless camp refugees and compel Western governments to release jailed Palestinian guerrillas from European prisons.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> The campaign peaked on 6 September 1970 when PFLP operatives including Leila Khaled hijacked **four Western passenger airliners** simultaneously. Militants forced three commercial jets onto a desert airstrip at **Dawson’s Field** in Jordan. After evacuating 300 civilian hostages into Amman, guerrillas blew up the empty airliners before global television crews, openly defying King Hussein.</p>",
           "stage_hook_map": {
             "id": "cme-l7-black-september-map",
             "title": "Karameh, Black September & PLO Relocation to Lebanon (1968–72)",
@@ -13772,19 +13766,19 @@ export default {
             "outcome": "Ten days of Black September killed thousands and expelled the PLO to Lebanon by mid-1971.",
             "title": "Why King Hussein Crushed Armed Palestinian Militias",
             "placement": "post_stage_5",
-            "prose_hash": "9a64bdaaf44a"
+            "prose_hash": "2cf94ea23dd1"
           }
         },
         {
           "title": "Black September (Civil War in Jordan)",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By mid-1970, armed Palestinian fighters ran Amman streets like a rival state, manning checkpoints and ignoring royal police. Shamed by **September 1970**’s hijack display, **King Hussein** feared militants would topple Jordan’s throne. On **16 September 1970**, he ordered loyal army brigades to crush the militias.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Ten bloody days of **Black September** fighting killed thousands across Amman’s camps while Jordanian tanks beat back an invasion from **Syria**. Fighting ended with the expulsion of the **PLO** from **Jordan** (1970–71), forcing Arafat’s bases and fighters north into Lebanon.</p>"
+            "<span class=\"para-ref\">[3.1]</span> By mid-1970, armed Palestinian militias operated inside Jordan as an autonomous **state-within-a-state**, manning armed checkpoints in Amman, taxing residents, and clashing with royal police. Outraged by Dawson’s Field, **King Hussein of Jordan** feared guerrilla radicals would topple his Hashemite throne. On **16 September 1970**, he ordered his loyal Bedouin army to disarm and crush the militias.",
+            "<span class=\"para-ref\">[3.2]</span> Ten days of fierce urban shelling—remembered as **Black September**—claimed thousands of lives across Amman’s crowded camps. Jordanian armour also beat back tank columns sent across the northern border by **Syria**. Fighting ended with the complete expulsion of the **PLO** from Jordan by mid-1971, forcing Arafat’s headquarters and fighters to relocate to Lebanon."
           ],
           "act": 3,
           "act_title": "Stage 3: Black September (Civil War in Jordan) — Why did King Hussein expel the PLO in Black September, and where did it move?",
           "theme_heading": "Black September (Civil War in Jordan)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By mid-1970, armed Palestinian fighters ran Amman streets like a rival state, manning checkpoints and ignoring royal police. Shamed by **September 1970**’s hijack display, **King Hussein** feared militants would topple Jordan’s throne. On **16 September 1970**, he ordered loyal army brigades to crush the militias.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Ten bloody days of **Black September** fighting killed thousands across Amman’s camps while Jordanian tanks beat back an invasion from **Syria**. Fighting ended with the expulsion of the **PLO** from **Jordan** (1970–71), forcing Arafat’s bases and fighters north into Lebanon.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By mid-1970, armed Palestinian militias operated inside Jordan as an autonomous **state-within-a-state**, manning armed checkpoints in Amman, taxing residents, and clashing with royal police. Outraged by Dawson’s Field, **King Hussein of Jordan** feared guerrilla radicals would topple his Hashemite throne. On **16 September 1970**, he ordered his loyal Bedouin army to disarm and crush the militias.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Ten days of fierce urban shelling—remembered as **Black September**—claimed thousands of lives across Amman’s crowded camps. Jordanian armour also beat back tank columns sent across the northern border by **Syria**. Fighting ended with the complete expulsion of the **PLO** from Jordan by mid-1971, forcing Arafat’s headquarters and fighters to relocate to Lebanon.</p>",
           "sources": [
             {
               "id": "cme_l8_source_c",
@@ -13814,18 +13808,18 @@ export default {
           "image_alt": "Field Marshal Habis al-Majali (left, wearing beret), King Hussein of Jordan (centre, in military uniform), and senior Jordanian statesman Wasfi al-Tal (right) conferring on 17 September 1970 during Black September",
           "caption": "King Hussein Meets Key Advisers on the Outbreak of Black September (17 September 1970): Field Marshal Habis al-Majali (left, Commander-in-Chief and newly appointed Military Governor of Jordan), King Hussein (centre), and veteran royal statesman Wasfi al-Tal (right—soon reappointed Prime Minister and assassinated by Black September in Cairo in November 1971) conferring as Jordanian armoured units moved into Amman.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By mid-1970, armed Palestinian fighters ran Amman streets like a rival state, manning checkpoints and ignoring royal police. Shamed by **September 1970**’s hijack display, **King Hussein** feared militants would topple Jordan’s throne. On **16 September 1970**, he ordered loyal army brigades to crush the militias.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Ten bloody days of **Black September** fighting killed thousands across Amman’s camps while Jordanian tanks beat back an invasion from **Syria**. Fighting ended with the expulsion of the **PLO** from **Jordan** (1970–71), forcing Arafat’s bases and fighters north into Lebanon.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> By mid-1970, armed Palestinian militias operated inside Jordan as an autonomous **state-within-a-state**, manning armed checkpoints in Amman, taxing residents, and clashing with royal police. Outraged by Dawson’s Field, **King Hussein of Jordan** feared guerrilla radicals would topple his Hashemite throne. On **16 September 1970**, he ordered his loyal Bedouin army to disarm and crush the militias.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Ten days of fierce urban shelling—remembered as **Black September**—claimed thousands of lives across Amman’s crowded camps. Jordanian armour also beat back tank columns sent across the northern border by **Syria**. Fighting ended with the complete expulsion of the **PLO** from Jordan by mid-1971, forcing Arafat’s headquarters and fighters to relocate to Lebanon.</p>"
         },
         {
           "title": "The Munich Olympics Massacre",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Seeking bitter revenge after **Black September** in Jordan, secret Fatah agents formed an armed group carrying that same name. Before dawn on 5 September **1972**, eight **Black September** gunmen climbed the fence of the Olympic Village at the **Munich Olympics** in West Germany. Storming Israel’s block, they shot two men and seized nine hostages.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> West German police lacked trained rescue squads yet barred Israeli commandos from stepping in. That night at **Fürstenfeldbruck** airfield near Munich, German police tried a rescue ambush. Gunfire broke out in confusion. All nine bound hostages died with five gunmen, leaving **11 Israeli athletes and coaches** murdered.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Seeking vengeance after the **Black September** civil war in Jordan, Fatah intelligence chiefs formed a covert militant splinter group of the same name. Before dawn on 5 September 1972, eight **Black September** gunmen scaled the perimeter fence of the Olympic Village at the **Munich Summer Olympics** in West Germany. Storming the Israeli team quarters, they shot two Israelis dead and seized nine hostages.",
+            "<span class=\"para-ref\">[4.2]</span> West German officials lacked a specialist counter-terrorist unit yet barred Israeli commandos from operating on German soil. That night at **Fürstenfeldbruck** airbase near Munich, a bungled German police sniper ambush collapsed into a chaotic tarmac firefight. All nine bound hostages died alongside five gunmen, leaving **11 Israeli athletes and coaches** murdered in total."
           ],
           "act": 4,
           "act_title": "Stage 4: The Munich Olympics Massacre — What happened during the Black September attack at the 1972 Munich Olympics?",
           "theme_heading": "The Munich Olympics Massacre",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Seeking bitter revenge after **Black September** in Jordan, secret Fatah agents formed an armed group carrying that same name. Before dawn on 5 September **1972**, eight **Black September** gunmen climbed the fence of the Olympic Village at the **Munich Olympics** in West Germany. Storming Israel’s block, they shot two men and seized nine hostages.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> West German police lacked trained rescue squads yet barred Israeli commandos from stepping in. That night at **Fürstenfeldbruck** airfield near Munich, German police tried a rescue ambush. Gunfire broke out in confusion. All nine bound hostages died with five gunmen, leaving **11 Israeli athletes and coaches** murdered.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Seeking vengeance after the **Black September** civil war in Jordan, Fatah intelligence chiefs formed a covert militant splinter group of the same name. Before dawn on 5 September 1972, eight **Black September** gunmen scaled the perimeter fence of the Olympic Village at the **Munich Summer Olympics** in West Germany. Storming the Israeli team quarters, they shot two Israelis dead and seized nine hostages.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> West German officials lacked a specialist counter-terrorist unit yet barred Israeli commandos from operating on German soil. That night at **Fürstenfeldbruck** airbase near Munich, a bungled German police sniper ambush collapsed into a chaotic tarmac firefight. All nine bound hostages died alongside five gunmen, leaving **11 Israeli athletes and coaches** murdered in total.</p>",
           "sources": [
             {
               "id": "cme_l8_source_d",
@@ -13875,18 +13869,18 @@ export default {
           "image_alt": "Granite memorial plaque in German and Hebrew outside 31 Connollystraße in Munich naming the eleven murdered Israeli athletes, topped with remembrance stones",
           "caption": "Memorial plaque outside 31 Connollystraße in Munich remembering the eleven Israeli athletes and coaches murdered by the Palestinian militant group Black September during the 1972 Olympic Games (High Contrast, CC BY 3.0 DE).",
           "isReversed": true,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Seeking bitter revenge after **Black September** in Jordan, secret Fatah agents formed an armed group carrying that same name. Before dawn on 5 September **1972**, eight **Black September** gunmen climbed the fence of the Olympic Village at the **Munich Olympics** in West Germany. Storming Israel’s block, they shot two men and seized nine hostages.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> West German police lacked trained rescue squads yet barred Israeli commandos from stepping in. That night at **Fürstenfeldbruck** airfield near Munich, German police tried a rescue ambush. Gunfire broke out in confusion. All nine bound hostages died with five gunmen, leaving **11 Israeli athletes and coaches** murdered.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Seeking vengeance after the **Black September** civil war in Jordan, Fatah intelligence chiefs formed a covert militant splinter group of the same name. Before dawn on 5 September 1972, eight **Black September** gunmen scaled the perimeter fence of the Olympic Village at the **Munich Summer Olympics** in West Germany. Storming the Israeli team quarters, they shot two Israelis dead and seized nine hostages.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> West German officials lacked a specialist counter-terrorist unit yet barred Israeli commandos from operating on German soil. That night at **Fürstenfeldbruck** airbase near Munich, a bungled German police sniper ambush collapsed into a chaotic tarmac firefight. All nine bound hostages died alongside five gunmen, leaving **11 Israeli athletes and coaches** murdered in total.</p>"
         },
         {
           "title": "Israeli Retaliation (Operation Wrath of God)",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Watched live by 900 million television viewers, Munich stunned the globe. Leading **Israel’s response**, Prime Minister **Golda Meir** ordered air raids on PLO camps in **Lebanon** and Syria. She also backed Mossad’s covert **Operation Wrath of God** to hunt down Black September planners across Europe and Beirut.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Globally, international attitudes towards the **Palestine** issue split two ways at once. Western leaders fiercely condemned terrorist murder, tightened airport checks, and shut their doors to the PLO. Yet Munich’s broadcast ensured world powers could no longer ignore millions of stateless Palestinians waiting in camps.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Watched live on satellite television by 900 million viewers worldwide, the Munich massacre stunned international opinion. Shaping Israel’s response, Prime Minister **Golda Meir** ordered immediate air strikes against PLO camps in **Lebanon** and Syria. She also authorised Mossad’s covert **Operation Wrath of God** to track down and assassinate **Black September** planners across Europe and Beirut.",
+            "<span class=\"para-ref\">[5.2]</span> Globally, international attitudes towards the Palestine issue hardened in two opposite directions at once. Western governments fiercely condemned Palestinian terrorism, tightened airport security, and refused official diplomatic contact with the PLO. Yet Munich’s worldwide television broadcast ensured world leaders could never again dismiss millions of stateless Palestinians as a quiet humanitarian refugee footnote."
           ],
           "act": 5,
           "act_title": "Stage 5: Israeli Retaliation (Operation Wrath of God) — How did Israel retaliate, and how did Munich shape attitudes to Palestine?",
           "theme_heading": "Israeli Retaliation (Operation Wrath of God)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Watched live by 900 million television viewers, Munich stunned the globe. Leading **Israel’s response**, Prime Minister **Golda Meir** ordered air raids on PLO camps in **Lebanon** and Syria. She also backed Mossad’s covert **Operation Wrath of God** to hunt down Black September planners across Europe and Beirut.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Globally, international attitudes towards the **Palestine** issue split two ways at once. Western leaders fiercely condemned terrorist murder, tightened airport checks, and shut their doors to the PLO. Yet Munich’s broadcast ensured world powers could no longer ignore millions of stateless Palestinians waiting in camps.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Watched live on satellite television by 900 million viewers worldwide, the Munich massacre stunned international opinion. Shaping Israel’s response, Prime Minister **Golda Meir** ordered immediate air strikes against PLO camps in **Lebanon** and Syria. She also authorised Mossad’s covert **Operation Wrath of God** to track down and assassinate **Black September** planners across Europe and Beirut.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Globally, international attitudes towards the Palestine issue hardened in two opposite directions at once. Western governments fiercely condemned Palestinian terrorism, tightened airport security, and refused official diplomatic contact with the PLO. Yet Munich’s worldwide television broadcast ensured world leaders could never again dismiss millions of stateless Palestinians as a quiet humanitarian refugee footnote.</p>",
           "sources": [
             {
               "id": "cme_l8_source_e",
@@ -13916,7 +13910,7 @@ export default {
           "image_alt": "Mourners and Israeli officials gathered at the state memorial service for the eleven Israeli athletes killed at the 1972 Munich Olympics",
           "caption": "Grieving mourners and officials at the September 1972 memorial service for the eleven Israeli Olympic team members murdered by Black September in Munich—public shock that led Prime Minister Golda Meir to authorise air strikes in Lebanon and Mossad’s covert Operation Wrath of God.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Watched live by 900 million television viewers, Munich stunned the globe. Leading **Israel’s response**, Prime Minister **Golda Meir** ordered air raids on PLO camps in **Lebanon** and Syria. She also backed Mossad’s covert **Operation Wrath of God** to hunt down Black September planners across Europe and Beirut.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Globally, international attitudes towards the **Palestine** issue split two ways at once. Western leaders fiercely condemned terrorist murder, tightened airport checks, and shut their doors to the PLO. Yet Munich’s broadcast ensured world powers could no longer ignore millions of stateless Palestinians waiting in camps.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Watched live on satellite television by 900 million viewers worldwide, the Munich massacre stunned international opinion. Shaping Israel’s response, Prime Minister **Golda Meir** ordered immediate air strikes against PLO camps in **Lebanon** and Syria. She also authorised Mossad’s covert **Operation Wrath of God** to track down and assassinate **Black September** planners across Europe and Beirut.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Globally, international attitudes towards the Palestine issue hardened in two opposite directions at once. Western governments fiercely condemned Palestinian terrorism, tightened airport security, and refused official diplomatic contact with the PLO. Yet Munich’s worldwide television broadcast ensured world leaders could never again dismiss millions of stateless Palestinians as a quiet humanitarian refugee footnote.</p>"
         }
       ],
       "sources": [
@@ -14196,7 +14190,7 @@ export default {
             "connective": "Radical Palestinian factions turned to international terrorism to gain worldwide television attention...",
             "exam_link": "Q2 Narrative Account: Established Yasser Arafat and Fatah as the dominant leaders of the Palestinian national struggle.",
             "question": "How did the Battle of Karameh boost Fatah and bring Arafat to lead the PLO?",
-            "prose_hash": "c001be1ef6"
+            "prose_hash": "5e0ee703c1"
           },
           {
             "step": 2,
@@ -14210,7 +14204,7 @@ export default {
             "connective": "Furious at being humiliated in his own country, King Hussein ordered his army to crush the PLO...",
             "exam_link": "Q1 Consequence: Brought the Palestinian issue to global attention, but provoked King Hussein into launching military action against the PLO.",
             "question": "Why did the PFLP hijack four airliners to Dawson’s Field in September 1970?",
-            "prose_hash": "489663544a"
+            "prose_hash": "011aefacfa"
           },
           {
             "step": 3,
@@ -14224,7 +14218,7 @@ export default {
             "connective": "A vengeful new faction named after the Jordanian defeat carried out a shocking attack on the world stage...",
             "exam_link": "Q1 Consequence: Led to the expulsion of the PLO from Jordan and the relocation of their bases to Lebanon.",
             "question": "Why did King Hussein expel the PLO in Black September, and where did it move?",
-            "prose_hash": "fcd2dd20fa"
+            "prose_hash": "8f5bd04ac8"
           },
           {
             "step": 4,
@@ -14238,7 +14232,7 @@ export default {
             "connective": "In response to Munich, Israeli Prime Minister Golda Meir ordered a covert campaign against those responsible...",
             "exam_link": "Q1 Consequence: Branded the Palestinian cause with international terrorism and prompted Israel to launch covert retaliatory strikes.",
             "question": "What happened during the Black September attack at the 1972 Munich Olympics?",
-            "prose_hash": "fe03ebff7a"
+            "prose_hash": "f642668134"
           },
           {
             "step": 5,
@@ -14252,7 +14246,7 @@ export default {
             "connective": "While the covert war raged, Egypt and Syria prepared a massive conventional surprise attack on Israel...",
             "exam_link": "Q2 Narrative Account: Shows how Israel used targeted assassinations in Europe to restore deterrence after the Munich attack.",
             "question": "How did Israel retaliate, and how did Munich shape attitudes to Palestine?",
-            "prose_hash": "63de84ec6d"
+            "prose_hash": "6f30314b2a"
           }
         ]
       },
@@ -14466,10 +14460,10 @@ export default {
             "As unarmed Red Cross medical volunteers",
             "As royal bodyguards inside Amman palace",
             "As United Nations border observers",
-            "Militias ran streets like a rival state and ignored police"
+            "As an autonomous state-within-a-state"
           ],
-          "answer": "Militias ran streets like a rival state and ignored police",
-          "a": "Militias ran streets like a rival state and ignored police",
+          "answer": "As an autonomous state-within-a-state",
+          "a": "As an autonomous state-within-a-state",
           "explanation": "PLO checkpoints, tax collection, and defiance in Amman created a \"state-within-a-state\" that provoked Hussein’s September 1970 crackdown."
         },
         {
@@ -14482,13 +14476,13 @@ export default {
           "question": "How did the 1970 civil war in Jordan drive Palestinian militants toward international terror in Europe?",
           "q": "How did the 1970 civil war in Jordan drive Palestinian militants toward international terror in Europe?",
           "options": [
-            "Expulsion from Jordan pushed Fatah revenge agents to attack Munich’s Olympics",
+            "Expulsion from Amman shattered guerrilla bases, prompting covert vengeance against Israeli Olympic athletes",
             "King Hussein funded covert European cells to strike Syrian tank columns in Germany",
             "PFLP airliner hijackings persuaded West German police to release jailed guerrillas peacefully",
             "Lebanese militias barred armed PLO fighters from entering Beirut after September 1970"
           ],
-          "answer": "Expulsion from Jordan pushed Fatah revenge agents to attack Munich’s Olympics",
-          "a": "Expulsion from Jordan pushed Fatah revenge agents to attack Munich’s Olympics",
+          "answer": "Expulsion from Amman shattered guerrilla bases, prompting covert vengeance against Israeli Olympic athletes",
+          "a": "Expulsion from Amman shattered guerrilla bases, prompting covert vengeance against Israeli Olympic athletes",
           "explanation": "Crushed in Jordan and forced into Lebanon, Fatah intelligence chiefs launched Black September to retaliate globally."
         },
         {
@@ -14696,7 +14690,7 @@ export default {
           "dates": "March 1968–1969",
           "question": "How did the Battle of Karameh boost Fatah and bring Arafat to lead the PLO?",
           "questionHeading": "How did the Battle of Karameh boost Fatah and bring Arafat to lead the PLO?",
-          "prose_hash": "c001be1ef6"
+          "prose_hash": "5e0ee703c1"
         },
         {
           "step": 2,
@@ -14722,7 +14716,7 @@ export default {
           "dates": "6 Sept 1970",
           "question": "Why did the PFLP hijack four airliners to Dawson’s Field in September 1970?",
           "questionHeading": "Why did the PFLP hijack four airliners to Dawson’s Field in September 1970?",
-          "prose_hash": "489663544a"
+          "prose_hash": "011aefacfa"
         },
         {
           "step": 3,
@@ -14748,7 +14742,7 @@ export default {
           "dates": "Sept 1970–1971",
           "question": "Why did King Hussein expel the PLO in Black September, and where did it move?",
           "questionHeading": "Why did King Hussein expel the PLO in Black September, and where did it move?",
-          "prose_hash": "fcd2dd20fa"
+          "prose_hash": "8f5bd04ac8"
         },
         {
           "step": 4,
@@ -14788,7 +14782,7 @@ export default {
           "dates": "5–6 Sept 1972",
           "question": "What happened during the Black September attack at the 1972 Munich Olympics?",
           "questionHeading": "What happened during the Black September attack at the 1972 Munich Olympics?",
-          "prose_hash": "fe03ebff7a"
+          "prose_hash": "f642668134"
         },
         {
           "step": 5,
@@ -14814,7 +14808,7 @@ export default {
           "dates": "1972–1973",
           "question": "How did Israel retaliate, and how did Munich shape attitudes to Palestine?",
           "questionHeading": "How did Israel retaliate, and how did Munich shape attitudes to Palestine?",
-          "prose_hash": "63de84ec6d"
+          "prose_hash": "6f30314b2a"
         }
       ],
       "slug": "kt2.4-plo-munich",
@@ -15069,8 +15063,7 @@ export default {
       "enquiry": "Why did Palestinian groups turn to international violence, and did it work?",
       "banner_caption": "Sweeping tensile roof canopy of Munich’s Olympiapark, venue of the September 1972 Summer Olympics where the Black September hostage crisis thrust the Israeli-Palestinian conflict onto global television.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_7_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_8",
@@ -15250,12 +15243,6 @@ export default {
             "explanation": "Dr George Habash’s radical PFLP staged dramatic international aircraft hijackings to force the Palestinian issue onto world news."
           },
           {
-            "stage": 2,
-            "question": "How many Western passenger airliners did PFLP operatives hijack simultaneously on 6 September 1970?",
-            "answer": "Four Western passenger airliners",
-            "explanation": "PFLP hijackers targeted four Western airliners on 6 September 1970, blowing up three empty planes at Dawson’s Field."
-          },
-          {
             "stage": 3,
             "question": "Which Arab monarch ordered his army to crush armed Palestinian militias in September 1970?",
             "answer": "King Hussein of Jordan",
@@ -15285,6 +15272,13 @@ export default {
             "question": "How did guerrilla defiance in March 1968 change Palestinian strategy after regular Arab armies fell short?",
             "answer": "Resisting an Israeli raid boosted Fatah recruitment and placed armed guerrillas in charge",
             "explanation": "Inflicting Israeli casualties before Arab cameras made armed guerrilla movements dominant inside the PLO."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "How did the 1970 civil war in Jordan drive Palestinian militants toward international terror in Europe?",
+            "answer": "Expulsion from Amman shattered guerrilla bases, prompting covert vengeance against Israeli Olympic athletes",
+            "explanation": "Crushed in Jordan and forced into Lebanon, Fatah intelligence chiefs launched Black September to retaliate globally."
           },
           {
             "stage": 4,
@@ -15344,13 +15338,13 @@ export default {
         {
           "title": "The War of Attrition",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Refusing to accept Sinai’s loss, Nasser fought the bitter **War of Attrition** across the Suez Canal from **1969–1970**. Heavy Egyptian shells pounded Israeli forts daily so 1967’s ceasefire line would never freeze into a border. Cairo hoped steady casualties would push Washington or Moscow to demand an Israeli pullback.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When Israeli jets bombed bases deep near Cairo, rich Gulf funds kept Egypt fighting. Desperate to shield Egyptian cities, Nasser turned to Moscow. The USSR sent **surface-to-air missiles** and Soviet pilots, pushing the USA to broker an August 1970 truce—reshaping **Egyptian relations with Israel** and superpowers alike.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Refusing to accept defeat in Sinai, Egyptian President Nasser waged the static **War of Attrition** along the Suez Canal across **1969–1970**. Egyptian heavy artillery shelled Israeli bunkers daily to prevent the 1967 ceasefire line becoming permanent. Cairo calculated that steady casualties would exhaust Israel’s citizen reserves and compel Washington or Moscow to press Israel into pulling back.",
+            "<span class=\"para-ref\">[1.2]</span> When Israeli Phantom jets bombed radar sites and bases deep near Cairo, financial subsidies from other Arab states kept Egypt fighting. Desperate to shield Egyptian skies, Nasser appealed urgently to Moscow. Soviet leader Leonid Brezhnev deepened **USSR** involvement by deploying **surface-to-air missiles** and combat pilots, prompting the **USA** to broker an **August 1970** ceasefire."
           ],
           "act": 1,
           "act_title": "Stage 1: The War of Attrition — Why did Nasser wage the War of Attrition, and how did fighting end in 1970?",
           "theme_heading": "The War of Attrition",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Refusing to accept Sinai’s loss, Nasser fought the bitter **War of Attrition** across the Suez Canal from **1969–1970**. Heavy Egyptian shells pounded Israeli forts daily so 1967’s ceasefire line would never freeze into a border. Cairo hoped steady casualties would push Washington or Moscow to demand an Israeli pullback.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When Israeli jets bombed bases deep near Cairo, rich Gulf funds kept Egypt fighting. Desperate to shield Egyptian cities, Nasser turned to Moscow. The USSR sent **surface-to-air missiles** and Soviet pilots, pushing the USA to broker an August 1970 truce—reshaping **Egyptian relations with Israel** and superpowers alike.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Refusing to accept defeat in Sinai, Egyptian President Nasser waged the static **War of Attrition** along the Suez Canal across **1969–1970**. Egyptian heavy artillery shelled Israeli bunkers daily to prevent the 1967 ceasefire line becoming permanent. Cairo calculated that steady casualties would exhaust Israel’s citizen reserves and compel Washington or Moscow to press Israel into pulling back.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When Israeli Phantom jets bombed radar sites and bases deep near Cairo, financial subsidies from other Arab states kept Egypt fighting. Desperate to shield Egyptian skies, Nasser appealed urgently to Moscow. Soviet leader Leonid Brezhnev deepened **USSR** involvement by deploying **surface-to-air missiles** and combat pilots, prompting the **USA** to broker an **August 1970** ceasefire.</p>",
           "sources": [
             {
               "id": "cme_l9_source_a",
@@ -15395,7 +15389,7 @@ export default {
               "question": "Nasser wanted to wear Israel down; Israel wanted to prove its canal line could hold. Who gained most from this war?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Refusing to accept Sinai’s loss, Nasser fought the bitter **War of Attrition** across the Suez Canal from **1969–1970**. Heavy Egyptian shells pounded Israeli forts daily so 1967’s ceasefire line would never freeze into a border. Cairo hoped steady casualties would push Washington or Moscow to demand an Israeli pullback.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When Israeli jets bombed bases deep near Cairo, rich Gulf funds kept Egypt fighting. Desperate to shield Egyptian cities, Nasser turned to Moscow. The USSR sent **surface-to-air missiles** and Soviet pilots, pushing the USA to broker an August 1970 truce—reshaping **Egyptian relations with Israel** and superpowers alike.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Refusing to accept defeat in Sinai, Egyptian President Nasser waged the static **War of Attrition** along the Suez Canal across **1969–1970**. Egyptian heavy artillery shelled Israeli bunkers daily to prevent the 1967 ceasefire line becoming permanent. Cairo calculated that steady casualties would exhaust Israel’s citizen reserves and compel Washington or Moscow to press Israel into pulling back.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> When Israeli Phantom jets bombed radar sites and bases deep near Cairo, financial subsidies from other Arab states kept Egypt fighting. Desperate to shield Egyptian skies, Nasser appealed urgently to Moscow. Soviet leader Leonid Brezhnev deepened **USSR** involvement by deploying **surface-to-air missiles** and combat pilots, prompting the **USA** to broker an **August 1970** ceasefire.</p>",
           "image": "/images/cme_bar_lev_line_fortifications_1970.jpg",
           "image_alt": "Israeli military vehicles and fortified sandbank positions along the Bar-Lev Line on the east bank of the Suez Canal in 1970.",
           "caption": "Fortified Israeli sand ramparts and supply vehicles along the Bar-Lev Line on the Suez Canal during the War of Attrition, 1970."
@@ -15403,13 +15397,13 @@ export default {
         {
           "title": "Sadat Expels Soviet Advisers",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> When Nasser died suddenly in September 1970, **Anwar Sadat** took power over a strained economy. In February 1971, Sadat offered to reopen Suez if Israel pulled back in Sinai. Sure of Israeli military strength, Prime Minister **Golda Meir** brushed his offer aside, a misstep that later forced her to quit in 1974.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Angered that Moscow cared more for US trade talks than Sinai, Sadat shocked the world in July **1972** by sending **15,000 Soviet military advisers** home. Secretly he planned a limited war with Syria, shielding advancing Egyptian troops under mobile **SAM** anti-air missiles and hand-held tank rockets.</p>"
+            "<span class=\"para-ref\">[2.1]</span> After Nasser died suddenly of a heart attack in September 1970, his successor **Anwar Sadat** inherited a drained Egyptian economy. In February 1971, Sadat offered to reopen the Suez Canal if Israel pulled its forces back in Sinai. Confident in Israeli military superiority, Prime Minister **Golda Meir**—later forced to resign in 1974 over the war’s fallout—brushed Sadat’s peace proposal aside.",
+            "<span class=\"para-ref\">[2.2]</span> Frustrated that Moscow valued superpower détente above helping Egypt retake Sinai, Sadat stunned Washington in July 1972 by expelling **15,000 Soviet military advisers**. Secretly, he forged a limited war plan with Syria. Egyptian troops would advance beneath mobile surface-to-air (**SAM**) missile batteries and wire-guided anti-tank missiles to neutralise Israeli air and armoured superiority."
           ],
           "act": 2,
           "act_title": "Stage 2: Sadat Expels Soviet Advisers — Why did Sadat expel Soviet advisers in 1972 and plan a limited war in Sinai?",
           "theme_heading": "Sadat Expels Soviet Advisers",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> When Nasser died suddenly in September 1970, **Anwar Sadat** took power over a strained economy. In February 1971, Sadat offered to reopen Suez if Israel pulled back in Sinai. Sure of Israeli military strength, Prime Minister **Golda Meir** brushed his offer aside, a misstep that later forced her to quit in 1974.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Angered that Moscow cared more for US trade talks than Sinai, Sadat shocked the world in July **1972** by sending **15,000 Soviet military advisers** home. Secretly he planned a limited war with Syria, shielding advancing Egyptian troops under mobile **SAM** anti-air missiles and hand-held tank rockets.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> After Nasser died suddenly of a heart attack in September 1970, his successor **Anwar Sadat** inherited a drained Egyptian economy. In February 1971, Sadat offered to reopen the Suez Canal if Israel pulled its forces back in Sinai. Confident in Israeli military superiority, Prime Minister **Golda Meir**—later forced to resign in 1974 over the war’s fallout—brushed Sadat’s peace proposal aside.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Frustrated that Moscow valued superpower détente above helping Egypt retake Sinai, Sadat stunned Washington in July 1972 by expelling **15,000 Soviet military advisers**. Secretly, he forged a limited war plan with Syria. Egyptian troops would advance beneath mobile surface-to-air (**SAM**) missile batteries and wire-guided anti-tank missiles to neutralise Israeli air and armoured superiority.</p>",
           "sources": [
             {
               "id": "cme_l9_source_b",
@@ -15456,7 +15450,7 @@ export default {
             }
           ],
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> When Nasser died suddenly in September 1970, **Anwar Sadat** took power over a strained economy. In February 1971, Sadat offered to reopen Suez if Israel pulled back in Sinai. Sure of Israeli military strength, Prime Minister **Golda Meir** brushed his offer aside, a misstep that later forced her to quit in 1974.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Angered that Moscow cared more for US trade talks than Sinai, Sadat shocked the world in July **1972** by sending **15,000 Soviet military advisers** home. Secretly he planned a limited war with Syria, shielding advancing Egyptian troops under mobile **SAM** anti-air missiles and hand-held tank rockets.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> After Nasser died suddenly of a heart attack in September 1970, his successor **Anwar Sadat** inherited a drained Egyptian economy. In February 1971, Sadat offered to reopen the Suez Canal if Israel pulled its forces back in Sinai. Confident in Israeli military superiority, Prime Minister **Golda Meir**—later forced to resign in 1974 over the war’s fallout—brushed Sadat’s peace proposal aside.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Frustrated that Moscow valued superpower détente above helping Egypt retake Sinai, Sadat stunned Washington in July 1972 by expelling **15,000 Soviet military advisers**. Secretly, he forged a limited war plan with Syria. Egyptian troops would advance beneath mobile surface-to-air (**SAM**) missile batteries and wire-guided anti-tank missiles to neutralise Israeli air and armoured superiority.</p>",
           "concept_widget": {
             "discussion_prompt": "Why did expelling 15,000 Soviet advisers make an Egyptian attack more likely rather than less?",
             "shift_nodes": [
@@ -15481,19 +15475,19 @@ export default {
             "title": "How Sadat Pivoted From Soviet Backing to Limited War",
             "placement": "stage",
             "continuity_anchor": "Throughout every shift, Egypt refused to let the 1967 Suez line harden into a permanent border.",
-            "prose_hash": "b446f493267c"
+            "prose_hash": "c6fce3e0cb64"
           }
         },
         {
           "title": "The Surprise Attack on Yom Kippur",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At 2:00 pm on **6 October 1973**, Egypt and Syria launched a twin surprise attack. Strikes hit on **Yom Kippur**, Judaism’s holiest fast day, during the Muslim holy month of **Ramadan**. Blinded by post-1967 pride, Israeli spies misread huge Arab border movements as harmless autumn drills until hours before battle.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Under a roaring 2,000-gun barrage, 80,000 Egyptian troops paddled across the Suez Canal in rubber boats. Engineers pumped high-pressure water cannons to wash wide gaps straight through the **Bar-Lev Line** sand wall within hours. North in the **Golan Heights**, 1,400 Syrian tanks rolled forward at once.</p>"
+            "<span class=\"para-ref\">[3.1]</span> At 2:00 pm on **6 October 1973**, Egypt and Syria launched a coordinated surprise offensive across two fronts. The assault struck on **Yom Kippur**, Judaism’s holiest fast day, during the Islamic holy month of **Ramadan**. Blinded by post-1967 overconfidence, Israeli military intelligence misread massed Arab border deployments as routine autumn training exercises until hours before the attack.",
+            "<span class=\"para-ref\">[3.2]</span> Beneath a thunderous 2,000-gun artillery barrage, 80,000 Egyptian soldiers paddled across the Suez Canal in rubber assault boats. Combat engineers used high-pressure water turbines pumping canal water to wash wide breaches through the towering sand ramparts of the **Bar-Lev Line** within hours. Simultaneously in the north, 1,400 Syrian tanks surged across the **Golan Heights**."
           ],
           "act": 3,
           "act_title": "Stage 3: The Surprise Attack on Yom Kippur — How did Egypt and Syria achieve surprise on Yom Kippur and cross the canal?",
           "theme_heading": "The Surprise Attack on Yom Kippur",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At 2:00 pm on **6 October 1973**, Egypt and Syria launched a twin surprise attack. Strikes hit on **Yom Kippur**, Judaism’s holiest fast day, during the Muslim holy month of **Ramadan**. Blinded by post-1967 pride, Israeli spies misread huge Arab border movements as harmless autumn drills until hours before battle.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Under a roaring 2,000-gun barrage, 80,000 Egyptian troops paddled across the Suez Canal in rubber boats. Engineers pumped high-pressure water cannons to wash wide gaps straight through the **Bar-Lev Line** sand wall within hours. North in the **Golan Heights**, 1,400 Syrian tanks rolled forward at once.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At 2:00 pm on **6 October 1973**, Egypt and Syria launched a coordinated surprise offensive across two fronts. The assault struck on **Yom Kippur**, Judaism’s holiest fast day, during the Islamic holy month of **Ramadan**. Blinded by post-1967 overconfidence, Israeli military intelligence misread massed Arab border deployments as routine autumn training exercises until hours before the attack.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Beneath a thunderous 2,000-gun artillery barrage, 80,000 Egyptian soldiers paddled across the Suez Canal in rubber assault boats. Combat engineers used high-pressure water turbines pumping canal water to wash wide breaches through the towering sand ramparts of the **Bar-Lev Line** within hours. Simultaneously in the north, 1,400 Syrian tanks surged across the **Golan Heights**.</p>",
           "sources": [
             {
               "id": "cme_l9_source_c",
@@ -15523,7 +15517,7 @@ export default {
           "image_alt": "President Anwar Sadat and War Minister Ahmad Ismail Ali standing over tactical maps in the Egyptian Centre 10 Operations Room on 6 October 1973",
           "caption": "Egyptian President Anwar Sadat (centre-left) alongside War Minister General Ahmad Ismail Ali and Chief of Staff Saad el-Shazly inside the underground \"Center 10\" Operations Room on 6 October 1973 as Egyptian forces launched the surprise crossing of the Suez Canal on Yom Kippur.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At 2:00 pm on **6 October 1973**, Egypt and Syria launched a twin surprise attack. Strikes hit on **Yom Kippur**, Judaism’s holiest fast day, during the Muslim holy month of **Ramadan**. Blinded by post-1967 pride, Israeli spies misread huge Arab border movements as harmless autumn drills until hours before battle.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Under a roaring 2,000-gun barrage, 80,000 Egyptian troops paddled across the Suez Canal in rubber boats. Engineers pumped high-pressure water cannons to wash wide gaps straight through the **Bar-Lev Line** sand wall within hours. North in the **Golan Heights**, 1,400 Syrian tanks rolled forward at once.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> At 2:00 pm on **6 October 1973**, Egypt and Syria launched a coordinated surprise offensive across two fronts. The assault struck on **Yom Kippur**, Judaism’s holiest fast day, during the Islamic holy month of **Ramadan**. Blinded by post-1967 overconfidence, Israeli military intelligence misread massed Arab border deployments as routine autumn training exercises until hours before the attack.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Beneath a thunderous 2,000-gun artillery barrage, 80,000 Egyptian soldiers paddled across the Suez Canal in rubber assault boats. Combat engineers used high-pressure water turbines pumping canal water to wash wide breaches through the towering sand ramparts of the **Bar-Lev Line** within hours. Simultaneously in the north, 1,400 Syrian tanks surged across the **Golan Heights**.</p>",
           "stage_hook_map": {
             "id": "cme-l8-yomkippur-map",
             "title": "The October 1973 Yom Kippur War: Two-Front Assault & Counter-Crossing",
@@ -15584,13 +15578,13 @@ export default {
         {
           "title": "The US Emergency Airlift & Israeli Counter-Attack",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Early Israeli tank and jet counter-attacks took heavy losses beneath Egypt’s **SAM-6** missile shield and Sagger tank rockets. Running low on shells while Soviet planes resupplied Cairo, Israel pleaded for help. On 14 October, US President **Richard Nixon** ordered **Operation Nickel Grass**, flying 22,000 tonnes of arms to Israel.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> After pushing Syrian tanks off the Golan, General **Ariel Sharon** led a daring armoured counter-strike on 15–16 October. Crossing onto Suez’s west bank, Sharon trapped Egypt’s **Third Army** behind its lines. When Moscow threatened to drop paratroops and Nixon raised nuclear alert, both superpowers stepped in to halt fighting.</p>"
+            "<span class=\"para-ref\">[4.1]</span> In the opening days, counter-attacking Israeli tanks and Skyhawk jets suffered heavy losses beneath Egypt’s protective **SAM-6** missile umbrella and portable Sagger anti-tank rockets. Israeli shells ran dangerously low as Soviet planes resupplied Cairo and Damascus. On 14 October, US President **Richard Nixon** ordered **Operation Nickel Grass**, airlifting 22,000 tonnes of American arms to Israel.",
+            "<span class=\"para-ref\">[4.2]</span> Re-equipped and having driven Syrian armour back on the Golan, General **Ariel Sharon** led a bold armoured counter-offensive on 15–16 October. Crossing onto the west bank of the Suez Canal, Sharon trapped Egypt’s **Third Army** on the east bank. When Moscow threatened intervention and Nixon briefly raised US nuclear alert, both superpowers moved fast to halt fighting."
           ],
           "act": 4,
           "act_title": "Stage 4: The US Emergency Airlift & Israeli Counter-Attack — How did superpower airlifts and Sharon’s counter-attack bring nuclear alert?",
           "theme_heading": "The US Emergency Airlift & Israeli Counter-Attack",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Early Israeli tank and jet counter-attacks took heavy losses beneath Egypt’s **SAM-6** missile shield and Sagger tank rockets. Running low on shells while Soviet planes resupplied Cairo, Israel pleaded for help. On 14 October, US President **Richard Nixon** ordered **Operation Nickel Grass**, flying 22,000 tonnes of arms to Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> After pushing Syrian tanks off the Golan, General **Ariel Sharon** led a daring armoured counter-strike on 15–16 October. Crossing onto Suez’s west bank, Sharon trapped Egypt’s **Third Army** behind its lines. When Moscow threatened to drop paratroops and Nixon raised nuclear alert, both superpowers stepped in to halt fighting.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In the opening days, counter-attacking Israeli tanks and Skyhawk jets suffered heavy losses beneath Egypt’s protective **SAM-6** missile umbrella and portable Sagger anti-tank rockets. Israeli shells ran dangerously low as Soviet planes resupplied Cairo and Damascus. On 14 October, US President **Richard Nixon** ordered **Operation Nickel Grass**, airlifting 22,000 tonnes of American arms to Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Re-equipped and having driven Syrian armour back on the Golan, General **Ariel Sharon** led a bold armoured counter-offensive on 15–16 October. Crossing onto the west bank of the Suez Canal, Sharon trapped Egypt’s **Third Army** on the east bank. When Moscow threatened intervention and Nixon briefly raised US nuclear alert, both superpowers moved fast to halt fighting.</p>",
           "sources": [
             {
               "id": "cme_l9_source_d",
@@ -15620,18 +15614,18 @@ export default {
           "image_alt": "United States Air Force Military Airlift Command Lockheed C-5A Galaxy heavy strategic transport aircraft in flight",
           "caption": "A US Air Force Military Airlift Command Lockheed C-5A Galaxy strategic transport—the heavy airlifter type deployed during President Nixon’s Operation Nickel Grass in October 1973 to rush tanks, artillery, and ammunition to Israel.",
           "isReversed": true,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Early Israeli tank and jet counter-attacks took heavy losses beneath Egypt’s **SAM-6** missile shield and Sagger tank rockets. Running low on shells while Soviet planes resupplied Cairo, Israel pleaded for help. On 14 October, US President **Richard Nixon** ordered **Operation Nickel Grass**, flying 22,000 tonnes of arms to Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> After pushing Syrian tanks off the Golan, General **Ariel Sharon** led a daring armoured counter-strike on 15–16 October. Crossing onto Suez’s west bank, Sharon trapped Egypt’s **Third Army** behind its lines. When Moscow threatened to drop paratroops and Nixon raised nuclear alert, both superpowers stepped in to halt fighting.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In the opening days, counter-attacking Israeli tanks and Skyhawk jets suffered heavy losses beneath Egypt’s protective **SAM-6** missile umbrella and portable Sagger anti-tank rockets. Israeli shells ran dangerously low as Soviet planes resupplied Cairo and Damascus. On 14 October, US President **Richard Nixon** ordered **Operation Nickel Grass**, airlifting 22,000 tonnes of American arms to Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Re-equipped and having driven Syrian armour back on the Golan, General **Ariel Sharon** led a bold armoured counter-offensive on 15–16 October. Crossing onto the west bank of the Suez Canal, Sharon trapped Egypt’s **Third Army** on the east bank. When Moscow threatened intervention and Nixon briefly raised US nuclear alert, both superpowers moved fast to halt fighting.</p>"
         },
         {
           "title": "The Arab Oil Embargo & Ceasefire",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Meanwhile, on 17 October 1973, Arab **OAPEC** oil states slapped an **OPEC oil embargo** on Western backers of Israel, jumping crude prices fourfold. Long petrol queues and **stagflation** hammered American and European economies, handing Arab leaders sudden diplomatic weight in Washington.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 22 October, **UN Resolution 338** called a ceasefire in the **Yom Kippur War** (**1973**) and urged peace talks. As **its aftermath** unfolded, Israeli tanks stopped just 100 kilometres from Cairo, yet heavy losses smashed the myth of Israeli perfection and gave Sadat the pride needed to talk peace.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Meanwhile, on 17 October 1973, Arab oil ministers inside **OPEC** unleashed a punitive oil embargo and production cuts against Western nations supporting Israel, quadrupling world oil prices. Severe fuel shortages, long petrol queues, and sharp inflation hit Western economies across America and Europe. Overnight, the oil weapon gave Arab capitals unprecedented diplomatic leverage in Washington.",
+            "<span class=\"para-ref\">[5.2]</span> On 22 October, **UN Resolution 338** demanded an immediate ceasefire in the **Yom Kippur War** and direct peace talks built on Resolution 242. Israeli tanks finished just 100 kilometres from Cairo, yet heavy Israeli casualties shattered the myth of Israeli invulnerability and restored the pride Sadat needed to negotiate as an equal."
           ],
           "act": 5,
           "act_title": "Stage 5: The Arab Oil Embargo & Ceasefire — How did the OPEC oil embargo and Resolution 338 shatter the 1967 stalemate?",
           "theme_heading": "The Arab Oil Embargo & Ceasefire",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Meanwhile, on 17 October 1973, Arab **OAPEC** oil states slapped an **OPEC oil embargo** on Western backers of Israel, jumping crude prices fourfold. Long petrol queues and **stagflation** hammered American and European economies, handing Arab leaders sudden diplomatic weight in Washington.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 22 October, **UN Resolution 338** called a ceasefire in the **Yom Kippur War** (**1973**) and urged peace talks. As **its aftermath** unfolded, Israeli tanks stopped just 100 kilometres from Cairo, yet heavy losses smashed the myth of Israeli perfection and gave Sadat the pride needed to talk peace.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Meanwhile, on 17 October 1973, Arab oil ministers inside **OAPEC** unleashed a punitive oil embargo and production cuts against Western nations supporting Israel, quadrupling world oil prices. Severe fuel shortages, long petrol queues, and sharp inflation hit Western economies across America and Europe. Overnight, the oil weapon gave Arab capitals unprecedented diplomatic leverage in Washington.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 22 October, **UN Resolution 338** demanded an immediate ceasefire in the **Yom Kippur War** and direct peace talks built on Resolution 242. Israeli tanks finished just 100 kilometres from Cairo, yet heavy Israeli casualties shattered the myth of Israeli invulnerability and restored the pride Sadat needed to negotiate as an equal.</p>",
           "sources": [
             {
               "id": "cme_l9_source_e",
@@ -15661,7 +15655,7 @@ export default {
           "image_alt": "Egyptian and Israeli military delegations negotiating inside a UN tent at Kilometre 101 on the Cairo–Suez road in November 1973",
           "caption": "Egyptian Major General Mohamed Abdel Ghani el-Gamasy and Israeli Major General Aharon Yariv negotiating face-to-face inside a UN peacekeeping tent at Kilometre 101 on the Cairo–Suez highway following the UN Resolution 338 ceasefire.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Meanwhile, on 17 October 1973, Arab **OAPEC** oil states slapped an **OPEC oil embargo** on Western backers of Israel, jumping crude prices fourfold. Long petrol queues and **stagflation** hammered American and European economies, handing Arab leaders sudden diplomatic weight in Washington.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 22 October, **UN Resolution 338** called a ceasefire in the **Yom Kippur War** (**1973**) and urged peace talks. As **its aftermath** unfolded, Israeli tanks stopped just 100 kilometres from Cairo, yet heavy losses smashed the myth of Israeli perfection and gave Sadat the pride needed to talk peace.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Meanwhile, on 17 October 1973, Arab oil ministers inside **OAPEC** unleashed a punitive oil embargo and production cuts against Western nations supporting Israel, quadrupling world oil prices. Severe fuel shortages, long petrol queues, and sharp inflation hit Western economies across America and Europe. Overnight, the oil weapon gave Arab capitals unprecedented diplomatic leverage in Washington.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 22 October, **UN Resolution 338** demanded an immediate ceasefire in the **Yom Kippur War** and direct peace talks built on Resolution 242. Israeli tanks finished just 100 kilometres from Cairo, yet heavy Israeli casualties shattered the myth of Israeli invulnerability and restored the pride Sadat needed to negotiate as an equal.</p>"
         }
       ],
       "sources": [
@@ -16161,7 +16155,7 @@ export default {
             "connective": "Egypt’s new president tried diplomacy to regain Sinai, but his overtures were ignored...",
             "exam_link": "Q2 Narrative Account: Showed Egypt’s refusal to accept the loss of Sinai, setting the stage for the Yom Kippur War.",
             "question": "Why did Nasser wage the War of Attrition, and how did fighting end in 1970?",
-            "prose_hash": "c45d638dba"
+            "prose_hash": "7da75ff051"
           },
           {
             "step": 2,
@@ -16175,7 +16169,7 @@ export default {
             "connective": "Sadat coordinated with Syria to launch a shock attack on the holiest day of the Jewish year...",
             "exam_link": "Q1 Consequence: Convinced Sadat that war was the only way to shatter Israeli complacency and force diplomatic negotiations.",
             "question": "Why did Sadat expel Soviet advisers in 1972 and plan a limited war in Sinai?",
-            "prose_hash": "9c3f1935c3"
+            "prose_hash": "ae3765fa2f"
           },
           {
             "step": 3,
@@ -16189,7 +16183,7 @@ export default {
             "connective": "Facing catastrophic losses, Israel turned to the United States for an emergency resupply...",
             "exam_link": "Q1 Consequence: Shattered Israeli military overconfidence and proved that Arab armies could mount sophisticated, coordinated offensives.",
             "question": "How did Egypt and Syria achieve surprise on Yom Kippur and cross the canal?",
-            "prose_hash": "159ca2ad37"
+            "prose_hash": "23cab0f2ba"
           },
           {
             "step": 4,
@@ -16203,7 +16197,7 @@ export default {
             "connective": "To stop the Israeli advance and punish Western allies, Arab oil producers deployed an economic weapon...",
             "exam_link": "Q2 Narrative Account: Massive US military aid saved Israel from defeat, while Israeli counter-attacks forced the superpowers to broker a ceasefire.",
             "question": "How did superpower airlifts and Sharon’s counter-attack bring nuclear alert?",
-            "prose_hash": "d83018863c"
+            "prose_hash": "f73b26da66"
           },
           {
             "step": 5,
@@ -16217,7 +16211,7 @@ export default {
             "connective": "The oil shock forced the US government to lead intense diplomatic negotiations to prevent future wars...",
             "exam_link": "Q1 Consequence: The oil crisis made Middle Eastern peace an urgent priority for US foreign policy, leading directly to Kissinger’s shuttle diplomacy.",
             "question": "How did the OAPEC oil embargo and Resolution 338 push rivals toward talks?",
-            "prose_hash": "db0335cfcf"
+            "prose_hash": "598235241f"
           }
         ]
       },
@@ -16283,13 +16277,13 @@ export default {
           "question": "Why did President Nasser launch the War of Attrition along the Suez Canal in March 1969?",
           "q": "Why did President Nasser launch the War of Attrition along the Suez Canal in March 1969?",
           "options": [
-            "To stop 1967’s ceasefire line freezing into a border",
+            "To stop the ceasefire line becoming permanent",
             "To annex northern Cyprus and Crete into Egypt",
             "To expel United Nations troops from West Beirut",
             "To seize Saudi Arabian oilfields along the Gulf"
           ],
-          "answer": "To stop 1967’s ceasefire line freezing into a border",
-          "a": "To stop 1967’s ceasefire line freezing into a border",
+          "answer": "To stop the ceasefire line becoming permanent",
+          "a": "To stop the ceasefire line becoming permanent",
           "explanation": "Nasser used sustained canal artillery duels to inflict casualties and pressure superpowers to force an Israeli pullback."
         },
         {
@@ -16419,13 +16413,13 @@ export default {
           "question": "Why did Israel’s early defensive certainty collapse during the opening days of October 1973?",
           "q": "Why did Israel’s early defensive certainty collapse during the opening days of October 1973?",
           "options": [
-            "Israeli spies missed Arab moves as water cannons washed gaps in Bar-Lev sand",
+            "Overconfident intelligence missed massed crossings as water cannons breached canal sand defences",
             "Israeli armoured divisions abandoned the Golan Heights without awaiting US airlift supplies",
             "UN peacekeepers opened Sinai fortifications for 80,000 Egyptian troops on 6 October",
             "French fighter jets failed to take off because Syrian tanks shelled Tel Aviv runways"
           ],
-          "answer": "Israeli spies missed Arab moves as water cannons washed gaps in Bar-Lev sand",
-          "a": "Israeli spies missed Arab moves as water cannons washed gaps in Bar-Lev sand",
+          "answer": "Overconfident intelligence missed massed crossings as water cannons breached canal sand defences",
+          "a": "Overconfident intelligence missed massed crossings as water cannons breached canal sand defences",
           "explanation": "Misreading Arab build-ups, using water turbines to breach sand ramparts, and SAM-6 umbrellas shattered Israel’s faith in fixed defences."
         },
         {
@@ -16522,13 +16516,13 @@ export default {
           "question": "How did the October 1973 conflict break diplomatic stalemate despite Israel’s military recovery?",
           "q": "How did the October 1973 conflict break diplomatic stalemate despite Israel’s military recovery?",
           "options": [
-            "Heavy losses ended Israeli perfection while oil embargoes pushed Washington into talks",
+            "Heavy casualties shattered invulnerability while Arab oil cuts gave Washington urgent reason to mediate",
             "Israeli forces captured Cairo and forced Egypt to drop all Resolution 242 land claims",
             "OPEC lowered world oil prices to reward European nations supporting Israel’s counter-offensive",
             "Soviet nuclear strikes pushed American tanks back onto the eastern Sinai bank"
           ],
-          "answer": "Heavy losses ended Israeli perfection while oil embargoes pushed Washington into talks",
-          "a": "Heavy losses ended Israeli perfection while oil embargoes pushed Washington into talks",
+          "answer": "Heavy casualties shattered invulnerability while Arab oil cuts gave Washington urgent reason to mediate",
+          "a": "Heavy casualties shattered invulnerability while Arab oil cuts gave Washington urgent reason to mediate",
           "explanation": "Israel’s shock losses alongside OAPEC’s oil shock created both the Egyptian pride and US urgency required for diplomacy."
         },
         {
@@ -16625,7 +16619,7 @@ export default {
           "dates": "1969–Aug 1970",
           "question": "Why did Nasser wage the War of Attrition, and how did fighting end in 1970?",
           "questionHeading": "Why did Nasser wage the War of Attrition, and how did fighting end in 1970?",
-          "prose_hash": "c45d638dba"
+          "prose_hash": "7da75ff051"
         },
         {
           "step": 2,
@@ -16651,7 +16645,7 @@ export default {
           "dates": "1971–July 1972",
           "question": "Why did Sadat expel Soviet advisers in 1972 and plan a limited war in Sinai?",
           "questionHeading": "Why did Sadat expel Soviet advisers in 1972 and plan a limited war in Sinai?",
-          "prose_hash": "9c3f1935c3"
+          "prose_hash": "ae3765fa2f"
         },
         {
           "step": 3,
@@ -16691,7 +16685,7 @@ export default {
           "dates": "6 Oct 1973",
           "question": "How did Egypt and Syria achieve surprise on Yom Kippur and cross the canal?",
           "questionHeading": "How did Egypt and Syria achieve surprise on Yom Kippur and cross the canal?",
-          "prose_hash": "159ca2ad37"
+          "prose_hash": "23cab0f2ba"
         },
         {
           "step": 4,
@@ -16717,7 +16711,7 @@ export default {
           "dates": "14–22 Oct 1973",
           "question": "How did superpower airlifts and Sharon’s counter-attack bring nuclear alert?",
           "questionHeading": "How did superpower airlifts and Sharon’s counter-attack bring nuclear alert?",
-          "prose_hash": "d83018863c"
+          "prose_hash": "f73b26da66"
         },
         {
           "step": 5,
@@ -16757,7 +16751,7 @@ export default {
           "dates": "Oct 1973–1974",
           "question": "How did the OAPEC oil embargo and Resolution 338 push rivals toward talks?",
           "questionHeading": "How did the OAPEC oil embargo and Resolution 338 push rivals toward talks?",
-          "prose_hash": "db0335cfcf"
+          "prose_hash": "598235241f"
         }
       ],
       "slug": "kt2.5-yom-kippur-war",
@@ -17005,8 +16999,7 @@ export default {
       "enquiry": "How did war and oil in 1973 finally break the diplomatic deadlock?",
       "banner_caption": "Israeli tanks crossing a mobile roller pontoon bridge over the Suez Canal onto its Egyptian west bank during the decisive counter-offensive of the October 1973 Yom Kippur War.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_8_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_9",
@@ -17100,13 +17093,13 @@ export default {
           "question": "What historic offer did President Anwar Sadat make to Israel during his November 1977 address to the Knesset?",
           "q": "What historic offer did President Anwar Sadat make to Israel during his November 1977 address to the Knesset?",
           "options": [
-            "Peace for occupied Arab land",
+            "Full peace and diplomatic recognition in return for occupied Arab land",
             "Joint Egyptian-Israeli administration of East Jerusalem and Gaza",
             "An immediate military alliance against Syria and the Soviet Union",
             "Permanent Israeli control of the Sinai oil fields in exchange for US aid"
           ],
-          "answer": "Peace for occupied Arab land",
-          "a": "Peace for occupied Arab land",
+          "answer": "Full peace and diplomatic recognition in return for occupied Arab land",
+          "a": "Full peace and diplomatic recognition in return for occupied Arab land",
           "explanation": "Becoming the first Arab leader to visit Israel officially, Sadat offered full peace and diplomatic recognition in exchange for the return of occupied Arab land, shattering thirty years of taboo."
         },
         {
@@ -17147,13 +17140,13 @@ export default {
           "question": "Why did economic crisis at home push Egypt’s president to fly directly to Jerusalem in 1977?",
           "q": "Why did economic crisis at home push Egypt’s president to fly directly to Jerusalem in 1977?",
           "options": [
-            "Army bills, bread riots, and slow Geneva talks pushed Sadat straight to Jerusalem",
+            "Crushing military spending and bread riots convinced leaders slow Geneva talks would stall",
             "Superpower oil subsidies collapsed after the Suez Canal reopened in June 1975",
             "Israel’s Likud election victory promised immediate full withdrawal from Gaza and East Jerusalem",
             "Arab League ministers ordered Cairo to sign a separate peace treaty with Tel Aviv"
           ],
-          "answer": "Army bills, bread riots, and slow Geneva talks pushed Sadat straight to Jerusalem",
-          "a": "Army bills, bread riots, and slow Geneva talks pushed Sadat straight to Jerusalem",
+          "answer": "Crushing military spending and bread riots convinced leaders slow Geneva talks would stall",
+          "a": "Crushing military spending and bread riots convinced leaders slow Geneva talks would stall",
           "explanation": "Domestic unrest over food subsidies and distrust of stalled Geneva conferences led Sadat to break the thirty-year taboo directly."
         },
         {
@@ -17209,12 +17202,12 @@ export default {
           "q": "What limited arrangement did the second Camp David framework propose for Palestinians in the West Bank and Gaza?",
           "options": [
             "Immediate sovereign UN membership",
-            "Five years of self-rule without clear statehood",
+            "Five-year self-governing autonomy",
             "Complete annexation into Syria",
             "Direct British trusteeship"
           ],
-          "answer": "Five years of self-rule without clear statehood",
-          "a": "Five years of self-rule without clear statehood",
+          "answer": "Five-year self-governing autonomy",
+          "a": "Five-year self-governing autonomy",
           "explanation": "Rather than independent statehood, Camp David’s second framework offered vague five-year Palestinian self-governing autonomy."
         },
         {
@@ -17313,11 +17306,11 @@ export default {
           "options": [
             "They praised the agreement as a triumph for regional stability",
             "They formed an immediate military alliance with the United States",
-            "Arab states suspended Egypt from the Arab League and moved offices to Tunis",
+            "They suspended Egypt from the Arab League and severed diplomatic relations",
             "They signed identical peace treaties within six months"
           ],
-          "answer": "Arab states suspended Egypt from the Arab League and moved offices to Tunis",
-          "a": "Arab states suspended Egypt from the Arab League and moved offices to Tunis",
+          "answer": "They suspended Egypt from the Arab League and severed diplomatic relations",
+          "a": "They suspended Egypt from the Arab League and severed diplomatic relations",
           "explanation": "Arab states viewed Sadat's separate peace as a betrayal of the Palestinian cause, voting to expel Egypt from the Arab League, move its headquarters to Tunis, and cut diplomatic relations."
         },
         {
@@ -17480,12 +17473,6 @@ export default {
             "explanation": "The Bar-Lev Line was built by Israel after 1967 along the eastern bank of the Suez Canal."
           },
           {
-            "stage": 3,
-            "question": "On what Jewish holy fast day did Egypt and Syria launch their surprise attack in October 1973?",
-            "answer": "Yom Kippur",
-            "explanation": "The attack was launched on Yom Kippur, the Day of Atonement, on 6 October 1973."
-          },
-          {
             "stage": 4,
             "question": "Which Soviet-supplied anti-aircraft missile created a protective umbrella over Egyptian canal crossings?",
             "answer": "SAM-6",
@@ -17500,7 +17487,7 @@ export default {
           {
             "stage": 1,
             "question": "Why did President Nasser launch the War of Attrition along the Suez Canal in March 1969?",
-            "answer": "To stop 1967’s ceasefire line freezing into a border",
+            "answer": "To stop the ceasefire line becoming permanent",
             "explanation": "Nasser used sustained canal artillery duels to inflict casualties and pressure superpowers to force an Israeli pullback."
           },
           {
@@ -17511,10 +17498,17 @@ export default {
             "explanation": "Frustrated that Moscow prioritised US détente over Sinai, Sadat expelled advisers and planned a limited crossing beneath mobile SAM shields."
           },
           {
+            "stage": 3,
+            "tier": "schema",
+            "question": "Why did Israel’s early defensive certainty collapse during the opening days of October 1973?",
+            "answer": "Overconfident intelligence missed massed crossings as water cannons breached canal sand defences",
+            "explanation": "Misreading Arab build-ups, using water turbines to breach sand ramparts, and SAM-6 umbrellas shattered Israel’s faith in fixed defences."
+          },
+          {
             "stage": 5,
             "tier": "schema",
             "question": "How did the October 1973 conflict break diplomatic stalemate despite Israel’s military recovery?",
-            "answer": "Heavy losses ended Israeli perfection while oil embargoes pushed Washington into talks",
+            "answer": "Heavy casualties shattered invulnerability while Arab oil cuts gave Washington urgent reason to mediate",
             "explanation": "Israel’s shock losses alongside OAPEC’s oil shock created both the Egyptian pride and US urgency required for diplomacy."
           }
         ]
@@ -17575,7 +17569,7 @@ export default {
             "connective": "President Sadat decided to take a dramatic personal gamble to break thirty years of deadlock...",
             "exam_link": "Q2 Narrative Account: Restored civilian shipping through the Suez Canal and established the US as the primary mediator in Middle East diplomacy.",
             "question": "How did Kissinger’s shuttle diplomacy achieve pullbacks and reopen Suez?",
-            "prose_hash": "b7501de697"
+            "prose_hash": "a6ee6c5818"
           },
           {
             "step": 2,
@@ -17589,7 +17583,7 @@ export default {
             "connective": "When negotiations stalled over the details, the US President stepped in to force a breakthrough...",
             "exam_link": "Q1 Consequence: Shattered psychological barriers between Egypt and Israel, paving the way for the Camp David summit.",
             "question": "Why did Sadat visit Jerusalem in 1977, and how did Begin respond in Egypt?",
-            "prose_hash": "52b0860ac4"
+            "prose_hash": "5013e4967b"
           },
           {
             "step": 3,
@@ -17603,7 +17597,7 @@ export default {
             "connective": "The Camp David breakthrough culminated in a formal peace treaty signed on the White House lawn...",
             "exam_link": "Q1 Consequence: Established the framework that produced the first peace treaty between Israel and an Arab nation.",
             "question": "How did Jimmy Carter broker the two frameworks of the Camp David Accords?",
-            "prose_hash": "cadde7fddf"
+            "prose_hash": "6586d2ac94"
           },
           {
             "step": 4,
@@ -17617,7 +17611,7 @@ export default {
             "connective": "However, signing a separate peace treaty provoked fury across the rest of the Arab world...",
             "exam_link": "Q1 Consequence: Ended the military threat from Egypt, securing Israel’s southern border for the first time since 1948.",
             "question": "What territorial and aid terms were agreed in the 1979 Treaty of Washington?",
-            "prose_hash": "a79deb11c3"
+            "prose_hash": "174d205a73"
           },
           {
             "step": 5,
@@ -17631,7 +17625,7 @@ export default {
             "connective": "With Egypt at peace, the focus of the Arab-Israeli conflict shifted north to Lebanon and the Palestinian issue...",
             "exam_link": "Q1 Consequence: Left Egypt diplomatically isolated in the Arab world and showed the extreme danger facing leaders who compromised with Israel.",
             "question": "How did Arab states boycott Egypt, and why was Sadat assassinated in 1981?",
-            "prose_hash": "a28be951ac"
+            "prose_hash": "77774fe9e0"
           }
         ]
       },
@@ -17665,13 +17659,13 @@ export default {
         {
           "title": "Kissinger’s Shuttle Diplomacy",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Shaken by the 1973–74 **oil crisis** and stagflation, US Secretary of State **Henry Kissinger** moved fast to widen involvement of the USA while pushing the USSR aside. Flying back and forth between Jerusalem, Cairo, and Damascus, Kissinger pioneered tireless **shuttle diplomacy**, chasing practical two-state troop pullbacks rather than doomed summits.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Patient talks delivered the **Sinai I and Sinai II Agreement** pullbacks in 1974 and 1975 alongside a Golan buffer zone with Syria. Israeli troops pulled back east of Suez, letting Sadat celebrate the **reopening of the Suez Canal** in **June 1975**. Canal tolls brought cash back and anchored Egypt beside Washington.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Shocked by the 1973–74 **oil crisis** that quadrupled fuel prices, US Secretary of State **Henry Kissinger** moved fast to deepen USA involvement in Middle Eastern diplomacy and sideline the USSR. Boarding Air Force jets repeatedly between Jerusalem, Cairo, and Damascus, Kissinger pioneered tireless **‘shuttle diplomacy’**. Rather than risking a deadlocked multi-state conference, he pursued practical step-by-step bilateral troop pullbacks.",
+            "<span class=\"para-ref\">[1.2]</span> His persistence delivered the **Sinai I and Sinai II** disengagement agreements in 1974 and 1975 alongside a May 1974 Golan buffer zone with Syria. Pulling Israeli forces back from the canal banks allowed Sadat to celebrate the reopening of the **Suez Canal** in **June 1975**. Restored canal tolls revived Egyptian revenues and drew Cairo firmly into partnership with Washington."
           ],
           "act": 1,
           "act_title": "Stage 1: Kissinger’s Shuttle Diplomacy — How did Kissinger’s shuttle diplomacy achieve pullbacks and reopen Suez?",
           "theme_heading": "Kissinger’s Shuttle Diplomacy",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Shaken by the 1973–74 **oil crisis** and stagflation, US Secretary of State **Henry Kissinger** moved fast to widen involvement of the USA while pushing the USSR aside. Flying back and forth between Jerusalem, Cairo, and Damascus, Kissinger pioneered tireless **shuttle diplomacy**, chasing practical two-state troop pullbacks rather than doomed summits.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Patient talks delivered the **Sinai I and Sinai II Agreement** pullbacks in 1974 and 1975 alongside a Golan buffer zone with Syria. Israeli troops pulled back east of Suez, letting Sadat celebrate the **reopening of the Suez Canal** in **June 1975**. Canal tolls brought cash back and anchored Egypt beside Washington.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Shocked by the 1973–74 **oil crisis** that quadrupled fuel prices, US Secretary of State **Henry Kissinger** moved fast to deepen USA involvement in Middle Eastern diplomacy and sideline the USSR. Boarding Air Force jets repeatedly between Jerusalem, Cairo, and Damascus, Kissinger pioneered tireless **‘shuttle diplomacy’**. Rather than risking a deadlocked multi-state conference, he pursued practical step-by-step bilateral troop pullbacks.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> His persistence delivered the **Sinai I and Sinai II** disengagement agreements in 1974 and 1975 alongside a May 1974 Golan buffer zone with Syria. Pulling Israeli forces back from the canal banks allowed Sadat to celebrate the reopening of the **Suez Canal** in **June 1975**. Restored canal tolls revived Egyptian revenues and drew Cairo firmly into partnership with Washington.</p>",
           "sources": [
             {
               "id": "cme_l10_source_a",
@@ -17701,18 +17695,18 @@ export default {
           "image_alt": "Long queue of American motorists at a Shell petrol station in December 1973 with a red placard on the final car reading Sorry Temporarily Out of Gas during the OPEC oil embargo",
           "caption": "American motorists queue at a Shell station in December 1973 behind a placard reading \"SORRY! TEMPORARILY OUT OF GAS\" during the 1973–74 OPEC Arab oil embargo—the severe economic shock that drove Washington into Henry Kissinger’s urgent Shuttle Diplomacy.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Shaken by the 1973–74 **oil crisis** and stagflation, US Secretary of State **Henry Kissinger** moved fast to widen involvement of the USA while pushing the USSR aside. Flying back and forth between Jerusalem, Cairo, and Damascus, Kissinger pioneered tireless **shuttle diplomacy**, chasing practical two-state troop pullbacks rather than doomed summits.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Patient talks delivered the **Sinai I and Sinai II Agreement** pullbacks in 1974 and 1975 alongside a Golan buffer zone with Syria. Israeli troops pulled back east of Suez, letting Sadat celebrate the **reopening of the Suez Canal** in **June 1975**. Canal tolls brought cash back and anchored Egypt beside Washington.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Shocked by the 1973–74 **oil crisis** that quadrupled fuel prices, US Secretary of State **Henry Kissinger** moved fast to deepen USA involvement in Middle Eastern diplomacy and sideline the USSR. Boarding Air Force jets repeatedly between Jerusalem, Cairo, and Damascus, Kissinger pioneered tireless **‘shuttle diplomacy’**. Rather than risking a deadlocked multi-state conference, he pursued practical step-by-step bilateral troop pullbacks.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> His persistence delivered the **Sinai I and Sinai II** disengagement agreements in 1974 and 1975 alongside a May 1974 Golan buffer zone with Syria. Pulling Israeli forces back from the canal banks allowed Sadat to celebrate the reopening of the **Suez Canal** in **June 1975**. Restored canal tolls revived Egyptian revenues and drew Cairo firmly into partnership with Washington.</p>"
         },
         {
           "title": "Sadat’s Historic Visit to Jerusalem",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Still, vast army bills drained Egypt, and cutting food aid sparked deadly **January 1977 bread riots** across Cairo. That May, former Irgun chief **Menachem Begin** won office heading Israel’s right-wing Likud party. Fearing slow US-Soviet Geneva talks would fail, Sadat made a stunning promise to fly straight to **Jerusalem** himself.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In November **1977**, **Sadat’s visit to Israel** made him the first Arab head of state to address Israel’s Knesset, offering peace for occupied Arab land. **Begin’s visit to Egypt** at Ismailia followed in December **1977**, breaking thirty years of silence even as talks stuck over Sinai towns.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Even so, heavy military spending crushed Egypt’s economy, and cutting food subsidies sparked deadly **January 1977 bread riots** across Cairo. That May, former Irgun commander **Menachem Begin** led Israel’s right-wing Likud party to a historic election victory. Fearing joint US-Soviet Geneva talks would stall among hardliners, **Anwar Sadat** boldly announced he was ready to travel to Jerusalem himself.",
+            "<span class=\"para-ref\">[2.2]</span> In November 1977, Sadat’s historic visit to **Israel** made him the first Arab leader to address the Knesset officially. Speaking in Jerusalem, he offered full peace and diplomatic recognition in return for occupied Arab land. Begin’s return visit to **Egypt** at **Ismailia** followed in December 1977, breaking thirty years of taboo even as direct talks stalled over Sinai settlements."
           ],
           "act": 2,
           "act_title": "Stage 2: Sadat’s Historic Visit to Jerusalem — Why did Sadat visit Jerusalem in 1977, and how did Begin respond in Egypt?",
           "theme_heading": "Sadat’s Historic Visit to Jerusalem",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Still, vast army bills drained Egypt, and cutting food aid sparked deadly **January 1977 bread riots** across Cairo. That May, former Irgun chief **Menachem Begin** won office heading Israel’s right-wing Likud party. Fearing slow US-Soviet Geneva talks would fail, Sadat made a stunning promise to fly straight to **Jerusalem** himself.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In November **1977**, **Sadat’s visit to Israel** made him the first Arab head of state to address Israel’s Knesset, offering peace for occupied Arab land. **Begin’s visit to Egypt** at Ismailia followed in December **1977**, breaking thirty years of silence even as talks stuck over Sinai towns.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Even so, heavy military spending crushed Egypt’s economy, and cutting food subsidies sparked deadly **January 1977 bread riots** across Cairo. That May, former Irgun commander **Menachem Begin** led Israel’s right-wing Likud party to a historic election victory. Fearing joint US-Soviet Geneva talks would stall among hardliners, **Anwar Sadat** boldly announced he was ready to travel to Jerusalem himself.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In November 1977, Sadat’s historic visit to **Israel** made him the first Arab leader to address the Knesset officially. Speaking in Jerusalem, he offered full peace and diplomatic recognition in return for occupied Arab land. Begin’s return visit to **Egypt** at **Ismailia** followed in December 1977, breaking thirty years of taboo even as direct talks stalled over Sinai settlements.</p>",
           "sources": [
             {
               "id": "cme_l10_source_b",
@@ -17761,18 +17755,18 @@ export default {
           "image_alt": "Colour photograph of Menachem Begin, Moshe Dayan, Anwar Sadat and Hosni Mubarak seated at a press-conference table with microphones in front of an Israeli flag in Ismailia",
           "caption": "Begin's return visit: Menachem Begin, Moshe Dayan, Anwar Sadat and Hosni Mubarak at a joint press conference in Ismailia, Egypt, December 1977.",
           "isReversed": true,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Still, vast army bills drained Egypt, and cutting food aid sparked deadly **January 1977 bread riots** across Cairo. That May, former Irgun chief **Menachem Begin** won office heading Israel’s right-wing Likud party. Fearing slow US-Soviet Geneva talks would fail, Sadat made a stunning promise to fly straight to **Jerusalem** himself.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In November **1977**, **Sadat’s visit to Israel** made him the first Arab head of state to address Israel’s Knesset, offering peace for occupied Arab land. **Begin’s visit to Egypt** at Ismailia followed in December **1977**, breaking thirty years of silence even as talks stuck over Sinai towns.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Even so, heavy military spending crushed Egypt’s economy, and cutting food subsidies sparked deadly **January 1977 bread riots** across Cairo. That May, former Irgun commander **Menachem Begin** led Israel’s right-wing Likud party to a historic election victory. Fearing joint US-Soviet Geneva talks would stall among hardliners, **Anwar Sadat** boldly announced he was ready to travel to Jerusalem himself.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In November 1977, Sadat’s historic visit to **Israel** made him the first Arab leader to address the Knesset officially. Speaking in Jerusalem, he offered full peace and diplomatic recognition in return for occupied Arab land. Begin’s return visit to **Egypt** at **Ismailia** followed in December 1977, breaking thirty years of taboo even as direct talks stalled over Sinai settlements.</p>"
         },
         {
           "title": "The Camp David Summit",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> To save stalling talks in September 1978, US President Carter (**Jimmy Carter**) invited Sadat and Begin to the quiet forest retreat at **Camp David**, Maryland. Keeping both teams behind guarded fences for **thirteen days**, Carter carried fresh peace drafts from cabin to cabin whenever proud Begin and impatient Sadat clashed.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> On 17 September 1978, all three signed the **Camp David Accords** around two plans. One mapped full Egypt-Israel peace and phased Sinai withdrawal. The second offered West Bank and Gaza Palestinians only five years of self-rule, leaving statehood and East Jerusalem undecided.</p>"
+            "<span class=\"para-ref\">[3.1]</span> To rescue the stalled negotiations in September 1978, US **President Jimmy Carter** invited Sadat and Begin to the secluded presidential retreat at **Camp David**, Maryland. Sequestering both national delegations behind guarded fences for **thirteen days**, Carter saved the summit whenever stubborn Begin and impatient Sadat clashed. He carried fresh compromise drafts from cabin to cabin himself.",
+            "<span class=\"para-ref\">[3.2]</span> On 17 September 1978, the three leaders signed the landmark **Camp David Accords** built around two frameworks. The first agreed clear terms for full Egyptian-Israeli peace and phased Sinai withdrawal. By contrast, the second offered Palestinians in the West Bank and Gaza only five-year self-governing autonomy, leaving sovereign Palestinian statehood and the status of East Jerusalem unresolved."
           ],
           "act": 3,
           "act_title": "Stage 3: The Camp David Summit — How did Jimmy Carter broker the two frameworks of the Camp David Accords?",
           "theme_heading": "The Camp David Summit",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> To save stalling talks in September 1978, US President Carter (**Jimmy Carter**) invited Sadat and Begin to the quiet forest retreat at **Camp David**, Maryland. Keeping both teams behind guarded fences for **thirteen days**, Carter carried fresh peace drafts from cabin to cabin whenever proud Begin and impatient Sadat clashed.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> On 17 September 1978, all three signed the **Camp David Accords** around two plans. One mapped full Egypt-Israel peace and phased Sinai withdrawal. The second offered West Bank and Gaza Palestinians only five years of self-rule, leaving statehood and East Jerusalem undecided.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> To rescue the stalled negotiations in September 1978, US **President Jimmy Carter** invited Sadat and Begin to the secluded presidential retreat at **Camp David**, Maryland. Sequestering both national delegations behind guarded fences for **thirteen days**, Carter saved the summit whenever stubborn Begin and impatient Sadat clashed. He carried fresh compromise drafts from cabin to cabin himself.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> On 17 September 1978, the three leaders signed the landmark **Camp David Accords** built around two frameworks. The first agreed clear terms for full Egyptian-Israeli peace and phased Sinai withdrawal. By contrast, the second offered Palestinians in the West Bank and Gaza only five-year self-governing autonomy, leaving sovereign Palestinian statehood and the status of East Jerusalem unresolved.</p>",
           "image": "/images/cme_camp_david_1978.jpg",
           "image_alt": "US President Jimmy Carter sitting between Egyptian President Anwar Sadat and Israeli Prime Minister Menachem Begin at Camp David, September 1978",
           "caption": "The Camp David Summit (September 1978): Thirteen days of intensive, secluded diplomacy produced the historic framework for the first Arab-Israeli peace accord.",
@@ -17802,18 +17796,18 @@ export default {
               "question": "All three leaders smile at the signing. Why was the Palestinian part of the Accords far less settled than the Egyptian part?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> To save stalling talks in September 1978, US President Carter (**Jimmy Carter**) invited Sadat and Begin to the quiet forest retreat at **Camp David**, Maryland. Keeping both teams behind guarded fences for **thirteen days**, Carter carried fresh peace drafts from cabin to cabin whenever proud Begin and impatient Sadat clashed.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> On 17 September 1978, all three signed the **Camp David Accords** around two plans. One mapped full Egypt-Israel peace and phased Sinai withdrawal. The second offered West Bank and Gaza Palestinians only five years of self-rule, leaving statehood and East Jerusalem undecided.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> To rescue the stalled negotiations in September 1978, US **President Jimmy Carter** invited Sadat and Begin to the secluded presidential retreat at **Camp David**, Maryland. Sequestering both national delegations behind guarded fences for **thirteen days**, Carter saved the summit whenever stubborn Begin and impatient Sadat clashed. He carried fresh compromise drafts from cabin to cabin himself.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> On 17 September 1978, the three leaders signed the landmark **Camp David Accords** built around two frameworks. The first agreed clear terms for full Egyptian-Israeli peace and phased Sinai withdrawal. By contrast, the second offered Palestinians in the West Bank and Gaza only five-year self-governing autonomy, leaving sovereign Palestinian statehood and the status of East Jerusalem unresolved.</p>"
         },
         {
           "title": "The Egypt-Israel Peace Treaty",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> On **26 March 1979**, Sadat and Begin signed the formal peace treaty, named the **Treaty of Washington**, on the White House lawn beside President Carter. Ending thirty years of war, it pulled Egypt out of any future Arab war alliance. Both countries opened embassies, flights, and trade backed by billions in US aid.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Under strict stages, Israel gave back the **Sinai Peninsula** over three years. In April 1982, Israeli troops removed Jewish settlers and flattened the town of **Yamit**. In return, Egypt kept Sinai lightly armed and guaranteed Israeli ships safe passage through the **Suez Canal** and **Straits of Tiran**.</p>"
+            "<span class=\"para-ref\">[4.1]</span> On **26 March 1979**, Sadat and Begin signed the formal Egypt-Israel Peace Treaty—officially known as the **Treaty of Washington**—on the White House lawn beside President Carter. Ending thirty years of bitter warfare, it removed Egypt from any future Arab military coalition against Israel. Both neighbours opened embassies, direct flights, and trade backed by billions in annual US aid.",
+            "<span class=\"para-ref\">[4.2]</span> Under the treaty’s schedule, Israel returned the entire **Sinai Peninsula** to Egypt in three phased stages over three years. In April 1982, IDF troops forcibly evacuated and bulldozed the controversial northeastern Sinai settlement of **Yamit**. In return, Cairo demilitarised wide Sinai zones and guaranteed free Israeli shipping through the **Suez Canal** and **Straits of Tiran**."
           ],
           "act": 4,
           "act_title": "Stage 4: The Egypt-Israel Peace Treaty — What territorial and aid terms were agreed in the 1979 Treaty of Washington?",
           "theme_heading": "The Egypt-Israel Peace Treaty",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> On **26 March 1979**, Sadat and Begin signed the formal peace treaty, named the **Treaty of Washington**, on the White House lawn beside President Carter. Ending thirty years of war, it pulled Egypt out of any future Arab war alliance. Both countries opened embassies, flights, and trade backed by billions in US aid.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Under strict stages, Israel gave back the **Sinai Peninsula** over three years. In April 1982, Israeli troops removed Jewish settlers and flattened the town of **Yamit**. In return, Egypt kept Sinai lightly armed and guaranteed Israeli ships safe passage through the **Suez Canal** and **Straits of Tiran**.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> On **26 March 1979**, Sadat and Begin signed the formal Egypt-Israel Peace Treaty—officially known as the **Treaty of Washington**—on the White House lawn beside President Carter. Ending thirty years of bitter warfare, it removed Egypt from any future Arab military coalition against Israel. Both neighbours opened embassies, direct flights, and trade backed by billions in annual US aid.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Under the treaty’s schedule, Israel returned the entire **Sinai Peninsula** to Egypt in three phased stages over three years. In April 1982, IDF troops forcibly evacuated and bulldozed the controversial northeastern Sinai settlement of **Yamit**. In return, Cairo demilitarised wide Sinai zones and guaranteed free Israeli shipping through the **Suez Canal** and **Straits of Tiran**.</p>",
           "sources": [
             {
               "id": "cme_l10_source_d",
@@ -17843,18 +17837,18 @@ export default {
           "image_alt": "CIA map of the Sinai Peninsula titled International Boundary and the Lines of the Zones, showing Zones A, B, C and D and areas for UN forces",
           "caption": "Reference Map: US Central Intelligence Agency map (March 1979) of the zones created by the Egypt–Israel Peace Treaty: Israel withdrew from Sinai in phases by 1982, Egyptian forces were limited zone by zone, and international forces were stationed in the east.",
           "isReversed": true,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> On **26 March 1979**, Sadat and Begin signed the formal peace treaty, named the **Treaty of Washington**, on the White House lawn beside President Carter. Ending thirty years of war, it pulled Egypt out of any future Arab war alliance. Both countries opened embassies, flights, and trade backed by billions in US aid.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Under strict stages, Israel gave back the **Sinai Peninsula** over three years. In April 1982, Israeli troops removed Jewish settlers and flattened the town of **Yamit**. In return, Egypt kept Sinai lightly armed and guaranteed Israeli ships safe passage through the **Suez Canal** and **Straits of Tiran**.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> On **26 March 1979**, Sadat and Begin signed the formal Egypt-Israel Peace Treaty—officially known as the **Treaty of Washington**—on the White House lawn beside President Carter. Ending thirty years of bitter warfare, it removed Egypt from any future Arab military coalition against Israel. Both neighbours opened embassies, direct flights, and trade backed by billions in annual US aid.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Under the treaty’s schedule, Israel returned the entire **Sinai Peninsula** to Egypt in three phased stages over three years. In April 1982, IDF troops forcibly evacuated and bulldozed the controversial northeastern Sinai settlement of **Yamit**. In return, Cairo demilitarised wide Sinai zones and guaranteed free Israeli shipping through the **Suez Canal** and **Straits of Tiran**.</p>"
         },
         {
           "title": "Arab Boycott & The Assassination of Sadat",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across the Arab world, the separate deal sparked fury that Sadat had traded away stateless Palestinians to win back desert land. Arab states suspended Egypt from the **Arab League**, broke off ties, and shifted headquarters to **Tunis**. Meanwhile, Israel’s July 1980 **Jerusalem Law** froze Palestinian self-rule talks cold.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Inside Egypt, radical army Islamists hated Sadat’s peace treaty and police sweeps at home. During a Cairo military parade on **6 October 1981**, gunmen from Egyptian Islamic Jihad shot **Anwar Sadat** dead. Yet successor Hosni Mubarak kept peace alive as fighting shifted north to Lebanon.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Across the Arab world, the separate treaty provoked fury that Sadat had abandoned homeless Palestinians simply to recover Egyptian desert. Arab states suspended Egypt from the **Arab League**, severed diplomatic relations, and moved League headquarters to **Tunis**. Meanwhile, Israel’s July 1980 **Jerusalem Law** declaring Jerusalem its complete and united capital inflamed international opinion and froze autonomy talks.",
+            "<span class=\"para-ref\">[5.2]</span> Inside Egypt, Islamist militants in the army were outraged by Sadat’s peace treaty with Israel and domestic crackdowns. During a Cairo military victory parade on **6 October 1981**, **Anwar Sadat** was assassinated by radical Islamist soldiers belonging to Egyptian Islamic Jihad. Even so, his successor Hosni Mubarak kept Sinai’s peace intact as conflict shifted north to Lebanon."
           ],
           "act": 5,
           "act_title": "Stage 5: Arab Boycott & The Assassination of Sadat — How did Arab states boycott Egypt, and why was Sadat assassinated in 1981?",
           "theme_heading": "Arab Boycott & The Assassination of Sadat",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across the Arab world, the separate deal sparked fury that Sadat had traded away stateless Palestinians to win back desert land. Arab states suspended Egypt from the **Arab League**, broke off ties, and shifted headquarters to **Tunis**. Meanwhile, Israel’s July 1980 **Jerusalem Law** froze Palestinian self-rule talks cold.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Inside Egypt, radical army Islamists hated Sadat’s peace treaty and police sweeps at home. During a Cairo military parade on **6 October 1981**, gunmen from Egyptian Islamic Jihad shot **Anwar Sadat** dead. Yet successor Hosni Mubarak kept peace alive as fighting shifted north to Lebanon.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across the Arab world, the separate treaty provoked fury that Sadat had abandoned homeless Palestinians simply to recover Egyptian desert. Arab states suspended Egypt from the **Arab League**, severed diplomatic relations, and moved League headquarters to **Tunis**. Meanwhile, Israel’s July 1980 **Jerusalem Law** declaring Jerusalem its complete and united capital inflamed international opinion and froze autonomy talks.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Inside Egypt, Islamist militants in the army were outraged by Sadat’s peace treaty with Israel and domestic crackdowns. During a Cairo military victory parade on **6 October 1981**, **Anwar Sadat** was assassinated by radical Islamist soldiers belonging to Egyptian Islamic Jihad. Even so, his successor Hosni Mubarak kept Sinai’s peace intact as conflict shifted north to Lebanon.</p>",
           "isReversed": false,
           "sources": [
             {
@@ -17900,7 +17894,7 @@ export default {
               "question": "The Arab League suspended Egypt, while Sadat called the treaty a first step. Why did they judge it so differently?"
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across the Arab world, the separate deal sparked fury that Sadat had traded away stateless Palestinians to win back desert land. Arab states suspended Egypt from the **Arab League**, broke off ties, and shifted headquarters to **Tunis**. Meanwhile, Israel’s July 1980 **Jerusalem Law** froze Palestinian self-rule talks cold.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Inside Egypt, radical army Islamists hated Sadat’s peace treaty and police sweeps at home. During a Cairo military parade on **6 October 1981**, gunmen from Egyptian Islamic Jihad shot **Anwar Sadat** dead. Yet successor Hosni Mubarak kept peace alive as fighting shifted north to Lebanon.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across the Arab world, the separate treaty provoked fury that Sadat had abandoned homeless Palestinians simply to recover Egyptian desert. Arab states suspended Egypt from the **Arab League**, severed diplomatic relations, and moved League headquarters to **Tunis**. Meanwhile, Israel’s July 1980 **Jerusalem Law** declaring Jerusalem its complete and united capital inflamed international opinion and froze autonomy talks.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Inside Egypt, Islamist militants in the army were outraged by Sadat’s peace treaty with Israel and domestic crackdowns. During a Cairo military victory parade on **6 October 1981**, **Anwar Sadat** was assassinated by radical Islamist soldiers belonging to Egyptian Islamic Jihad. Even so, his successor Hosni Mubarak kept Sinai’s peace intact as conflict shifted north to Lebanon.</p>",
           "stage_hook_map": {
             "id": "cme-l9-peace-boycott-map",
             "title": "The Egypt–Israel Peace Treaty, Sinai Return & Arab League Boycott (1978–82)",
@@ -17997,7 +17991,7 @@ export default {
             },
             "title": "Sinai Peace Versus Arab and Islamist Backlash",
             "placement": "stage",
-            "prose_hash": "dc9fb7372ba3"
+            "prose_hash": "e31b50ad9173"
           }
         }
       ],
@@ -18717,7 +18711,7 @@ export default {
           "dates": "1973–1975",
           "question": "How did Kissinger’s shuttle diplomacy achieve pullbacks and reopen Suez?",
           "questionHeading": "How did Kissinger’s shuttle diplomacy achieve pullbacks and reopen Suez?",
-          "prose_hash": "b7501de697"
+          "prose_hash": "a6ee6c5818"
         },
         {
           "step": 2,
@@ -18743,7 +18737,7 @@ export default {
           "dates": "May–Dec 1977",
           "question": "Why did Sadat visit Jerusalem in 1977, and how did Begin respond in Egypt?",
           "questionHeading": "Why did Sadat visit Jerusalem in 1977, and how did Begin respond in Egypt?",
-          "prose_hash": "52b0860ac4"
+          "prose_hash": "5013e4967b"
         },
         {
           "step": 3,
@@ -18769,7 +18763,7 @@ export default {
           "dates": "Sept 1978",
           "question": "How did Jimmy Carter broker the two frameworks of the Camp David Accords?",
           "questionHeading": "How did Jimmy Carter broker the two frameworks of the Camp David Accords?",
-          "prose_hash": "cadde7fddf"
+          "prose_hash": "6586d2ac94"
         },
         {
           "step": 4,
@@ -18795,7 +18789,7 @@ export default {
           "dates": "26 March 1979",
           "question": "What territorial and aid terms were agreed in the 1979 Treaty of Washington?",
           "questionHeading": "What territorial and aid terms were agreed in the 1979 Treaty of Washington?",
-          "prose_hash": "a79deb11c3"
+          "prose_hash": "174d205a73"
         },
         {
           "step": 5,
@@ -18835,7 +18829,7 @@ export default {
           "dates": "1979–Oct 1981",
           "question": "How did Arab states boycott Egypt, and why was Sadat assassinated in 1981?",
           "questionHeading": "How did Arab states boycott Egypt, and why was Sadat assassinated in 1981?",
-          "prose_hash": "a28be951ac"
+          "prose_hash": "77774fe9e0"
         }
       ],
       "slug": "kt3.1-shuttle-camp-david",
@@ -19053,8 +19047,7 @@ export default {
       "hero_image": "/images/cme_new/kt3/cme_l9_banner_white_house_south_lawn.jpg",
       "banner_caption": "The South Portico and South Lawn of the White House in Washington, D.C., where Anwar Sadat and Menachem Begin signed the historic Egypt–Israel Peace Treaty on 26 March 1979.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_9_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_10",
@@ -19122,13 +19115,13 @@ export default {
         {
           "title": "Arafat’s 1974 Speech to the UN",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In October 1974, Arab states named the **PLO** sole voice of the Palestinian people. Weeks later, the UN asked **Yasser Arafat** to address New York’s General Assembly. In **Arafat’s speech to the UN** (**1974**), he warned leaders he held both \"an olive branch and a freedom fighter’s gun.\"</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Gaining **UN observer status** gave the PLO a global stage, offering foreign governments one clear Palestinian voice. Yet Israelis still refused talks: the PLO Charter denied Israel’s right to exist, while cross-border raids on northern Israeli towns kept blood flowing.</p>"
+            "<span class=\"para-ref\">[1.1]</span> In October 1974, Arab League leaders formally recognised the **PLO** as the sole legitimate representative of the Palestinian people. Weeks later, the United Nations invited **Yasser Arafat** to address the General Assembly in New York. In his famous **speech to the UN** in November **1974**, Arafat held up a choice between peace and war. He declared that he carried both \"an olive branch and a freedom fighter’s gun.\"",
+            "<span class=\"para-ref\">[1.2]</span> Winning official **UN observer status** gave the PLO a permanent voice on the world stage. Foreign governments now had one recognised Palestinian leader to deal with in UN debates. Even so, Israelis still refused to trust or negotiate with Arafat. The **PLO Charter** continued to deny Israel’s right to exist, and cross-border guerrilla attacks against Israeli civilians carried on."
           ],
           "act": 1,
           "act_title": "Stage 1: Arafat’s 1974 Speech to the UN — Why was Arafat’s 1974 UN speech significant, yet distrusted by Israel?",
           "theme_heading": "Arafat’s 1974 Speech to the UN",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In October 1974, Arab states named the **PLO** sole voice of the Palestinian people. Weeks later, the UN asked **Yasser Arafat** to address New York’s General Assembly. In **Arafat’s speech to the UN** (**1974**), he warned leaders he held both \"an olive branch and a freedom fighter’s gun.\"</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Gaining **UN observer status** gave the PLO a global stage, offering foreign governments one clear Palestinian voice. Yet Israelis still refused talks: the PLO Charter denied Israel’s right to exist, while cross-border raids on northern Israeli towns kept blood flowing.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In October 1974, Arab League leaders formally recognised the **PLO** as the sole legitimate representative of the Palestinian people. Weeks later, the United Nations invited **Yasser Arafat** to address the General Assembly in New York. In his famous **speech to the UN** in November **1974**, Arafat held up a choice between peace and war. He declared that he carried both \"an olive branch and a freedom fighter’s gun.\"</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Winning official **UN observer status** gave the PLO a permanent voice on the world stage. Foreign governments now had one recognised Palestinian leader to deal with in UN debates. Even so, Israelis still refused to trust or negotiate with Arafat. The **PLO Charter** continued to deny Israel’s right to exist, and cross-border guerrilla attacks against Israeli civilians carried on.</p>",
           "sources": [
             {
               "id": "cme_l10_source_a",
@@ -19160,18 +19153,18 @@ export default {
           "image": "/images/cme_fatah_fedayeen_lebanon_1979.jpg",
           "image_alt": "Uniformed Palestinian Fatah fighters wearing chequered keffiyehs marching on parade through Beirut beneath a Palestinian flag in 1979.",
           "caption": "Palestinian Fatah fighters marching in Beirut, 1979. After winning UN observer status in 1974, the PLO combined international diplomacy with armed bases inside Lebanon.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In October 1974, Arab states named the **PLO** sole voice of the Palestinian people. Weeks later, the UN asked **Yasser Arafat** to address New York’s General Assembly. In **Arafat’s speech to the UN** (**1974**), he warned leaders he held both \"an olive branch and a freedom fighter’s gun.\"</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Gaining **UN observer status** gave the PLO a global stage, offering foreign governments one clear Palestinian voice. Yet Israelis still refused talks: the PLO Charter denied Israel’s right to exist, while cross-border raids on northern Israeli towns kept blood flowing.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In October 1974, Arab League leaders formally recognised the **PLO** as the sole legitimate representative of the Palestinian people. Weeks later, the United Nations invited **Yasser Arafat** to address the General Assembly in New York. In his famous **speech to the UN** in November **1974**, Arafat held up a choice between peace and war. He declared that he carried both \"an olive branch and a freedom fighter’s gun.\"</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Winning official **UN observer status** gave the PLO a permanent voice on the world stage. Foreign governments now had one recognised Palestinian leader to deal with in UN debates. Even so, Israelis still refused to trust or negotiate with Arafat. The **PLO Charter** continued to deny Israel’s right to exist, and cross-border guerrilla attacks against Israeli civilians carried on.</p>"
         },
         {
           "title": "PLO Activities in Lebanon & Operation Litani",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Pushed out of Jordan by 1971, PLO fighters moved into **Lebanon**, home to 300,000 refugees. Across crowded camps, **PLO activities in Lebanon** built clinics, schools, and roads. Yet armed southern bases nicknamed **Fatahland** undermined weak Beirut rule and tipped Christian-Muslim tensions into the **Lebanese Civil War** in 1975.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Rocket raids across northern Israel brought fierce **Israeli reprisals**. After PLO fighters hijacked a bus near Tel Aviv on 11 March 1978, killing 38 Israelis, 26,000 Israeli soldiers invaded south Lebanon in **Operation Litani**. Troops held lines until **UNIFIL** peacekeepers stepped between both sides.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Expelled from Jordan by 1971, PLO leaders and fighters relocated to **Lebanon**, home to 300,000 Palestinian refugees. Inside the camps, **PLO activities in Lebanon** built schools, clinics, roads, and clean water supplies. However, PLO training bases in southern Lebanon—nicknamed **\"Fatahland\"**—challenged Lebanon’s weak government. They also upset the fragile balance between Christians and Muslims, helping spark the **Lebanese Civil War** in 1975.",
+            "<span class=\"para-ref\">[2.2]</span> Armed with Soviet rockets, PLO raids across Israel’s northern border repeatedly triggered heavy **Israeli reprisals**. Meanwhile, Syria and Israel backed rival Lebanese militias inside the civil war. On 11 March 1978, PLO militants hijacked a bus near Tel Aviv, killing 38 Israelis in the **Coastal Road Massacre**. Four days later, 26,000 Israeli troops invaded southern Lebanon in **Operation Litani** until UN peacekeepers (**UNIFIL**) deployed."
           ],
           "act": 2,
           "act_title": "Stage 2: PLO Activities in Lebanon & Operation Litani — How did PLO activities in Lebanon spark civil war and Operation Litani?",
           "theme_heading": "PLO Activities in Lebanon & Operation Litani",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Pushed out of Jordan by 1971, PLO fighters moved into **Lebanon**, home to 300,000 refugees. Across crowded camps, **PLO activities in Lebanon** built clinics, schools, and roads. Yet armed southern bases nicknamed **Fatahland** undermined weak Beirut rule and tipped Christian-Muslim tensions into the **Lebanese Civil War** in 1975.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Rocket raids across northern Israel brought fierce **Israeli reprisals**. After PLO fighters hijacked a bus near Tel Aviv on 11 March 1978, killing 38 Israelis, 26,000 Israeli soldiers invaded south Lebanon in **Operation Litani**. Troops held lines until **UNIFIL** peacekeepers stepped between both sides.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Expelled from Jordan by 1971, PLO leaders and fighters relocated to **Lebanon**, home to 300,000 Palestinian refugees. Inside the camps, **PLO activities in Lebanon** built schools, clinics, roads, and clean water supplies. However, PLO training bases in southern Lebanon—nicknamed **\"Fatahland\"**—challenged Lebanon’s weak government. They also upset the fragile balance between Christians and Muslims, helping spark the **Lebanese Civil War** in 1975.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Armed with Soviet rockets, PLO raids across Israel’s northern border repeatedly triggered heavy **Israeli reprisals**. Meanwhile, Syria and Israel backed rival Lebanese militias inside the civil war. On 11 March 1978, PLO militants hijacked a bus near Tel Aviv, killing 38 Israelis in the **Coastal Road Massacre**. Four days later, 26,000 Israeli troops invaded southern Lebanon in **Operation Litani** until UN peacekeepers (**UNIFIL**) deployed.</p>",
           "sources": [
             {
               "id": "cme_l11_source_b",
@@ -19200,18 +19193,18 @@ export default {
           "image": "/images/cme_gcse_map_1978_operation_litani.svg",
           "image_alt": "Historical map showing Southern Lebanon (Fatahland), the 11 March 1978 Coastal Road bus raid, Israel’s 15 March 1978 Operation Litani advance to the Litani River, and the UNIFIL peacekeeping buffer zone.",
           "caption": "Map of Southern Lebanon in March 1978: following the Coastal Road bus attack, 26,000 Israeli troops advanced to the Litani River before UNIFIL peacekeepers formed a buffer zone.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Pushed out of Jordan by 1971, PLO fighters moved into **Lebanon**, home to 300,000 refugees. Across crowded camps, **PLO activities in Lebanon** built clinics, schools, and roads. Yet armed southern bases nicknamed **Fatahland** undermined weak Beirut rule and tipped Christian-Muslim tensions into the **Lebanese Civil War** in 1975.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Rocket raids across northern Israel brought fierce **Israeli reprisals**. After PLO fighters hijacked a bus near Tel Aviv on 11 March 1978, killing 38 Israelis, 26,000 Israeli soldiers invaded south Lebanon in **Operation Litani**. Troops held lines until **UNIFIL** peacekeepers stepped between both sides.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Expelled from Jordan by 1971, PLO leaders and fighters relocated to **Lebanon**, home to 300,000 Palestinian refugees. Inside the camps, **PLO activities in Lebanon** built schools, clinics, roads, and clean water supplies. However, PLO training bases in southern Lebanon—nicknamed **\"Fatahland\"**—challenged Lebanon’s weak government. They also upset the fragile balance between Christians and Muslims, helping spark the **Lebanese Civil War** in 1975.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Armed with Soviet rockets, PLO raids across Israel’s northern border repeatedly triggered heavy **Israeli reprisals**. Meanwhile, Syria and Israel backed rival Lebanese militias inside the civil war. On 11 March 1978, PLO militants hijacked a bus near Tel Aviv, killing 38 Israelis in the **Coastal Road Massacre**. Four days later, 26,000 Israeli troops invaded southern Lebanon in **Operation Litani** until UN peacekeepers (**UNIFIL**) deployed.</p>"
         },
         {
           "title": "Operation Peace for Galilee & Siege of Beirut",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Despite UN patrols, PLO units still aimed heavy rockets from north of the Litani River. On 3 June **1982**, anti-PLO Palestinian gunmen shot Israel’s envoy in London. Seizing the chance three days later, Defence Minister **Ariel Sharon** launched **Operation Peace for Galilee**, sending tanks, infantry, and jets surging deep across Lebanon.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Pushing far beyond south Lebanon, Israeli shells hammered towns and PLO bases, killing thousands of Lebanese civilians. Troops surrounded **West Beirut** for two months, cutting water, power, and food. In August 1982, US envoy **Philip Habib** arranged safe sea evacuation for PLO fighters to **Tunis**.</p>"
+            "<span class=\"para-ref\">[3.1]</span> Despite the UN buffer, PLO forces still held new heavy weapons north of the Litani River. On 3 June **1982**, Palestinian extremists opposed to the PLO shot and gravely wounded Israel’s ambassador in London. Seizing the excuse three days later, Defence Minister **Ariel Sharon** launched **Operation Peace for Galilee**. Massive columns of Israeli tanks, infantry, and fighter jets pushed deep into Lebanon.",
+            "<span class=\"para-ref\">[3.2]</span> Advancing far beyond southern Lebanon, Israeli forces bombed towns and PLO bases, killing thousands of Lebanese civilians. Within a week, Israeli troops surrounded PLO headquarters in **West Beirut**. For two months they shelled the city and cut off food, water, and electricity. In August 1982, US envoy **Philip Habib** arranged for American, French, and Italian troops to oversee the PLO’s sea evacuation to **Tunis**."
           ],
           "act": 3,
           "act_title": "Stage 3: Operation Peace for Galilee & Siege of Beirut — How did Operation Peace for Galilee force the PLO out of Beirut in 1982?",
           "theme_heading": "Operation Peace for Galilee & Siege of Beirut",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Despite UN patrols, PLO units still aimed heavy rockets from north of the Litani River. On 3 June **1982**, anti-PLO Palestinian gunmen shot Israel’s envoy in London. Seizing the chance three days later, Defence Minister **Ariel Sharon** launched **Operation Peace for Galilee**, sending tanks, infantry, and jets surging deep across Lebanon.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Pushing far beyond south Lebanon, Israeli shells hammered towns and PLO bases, killing thousands of Lebanese civilians. Troops surrounded **West Beirut** for two months, cutting water, power, and food. In August 1982, US envoy **Philip Habib** arranged safe sea evacuation for PLO fighters to **Tunis**.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Despite the UN buffer, PLO forces still held new heavy weapons north of the Litani River. On 3 June **1982**, Palestinian extremists opposed to the PLO shot and gravely wounded Israel’s ambassador in London. Seizing the excuse three days later, Defence Minister **Ariel Sharon** launched **Operation Peace for Galilee**. Massive columns of Israeli tanks, infantry, and fighter jets pushed deep into Lebanon.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Advancing far beyond southern Lebanon, Israeli forces bombed towns and PLO bases, killing thousands of Lebanese civilians. Within a week, Israeli troops surrounded PLO headquarters in **West Beirut**. For two months they shelled the city and cut off food, water, and electricity. In August 1982, US envoy **Philip Habib** arranged for American, French, and Italian troops to oversee the PLO’s sea evacuation to **Tunis**.</p>",
           "sources": [
             {
               "id": "cme_l10_source_c",
@@ -19240,18 +19233,18 @@ export default {
           "image": "/images/cme_gcse_map_1982_lebanon_invasion.svg",
           "image_alt": "Historical map of the 1982 Israeli invasion of Lebanon showing Sharon’s stated 40 km limit, IDF advances to West Beirut, the two-month siege, Sabra and Shatila, and the PLO sea evacuation to Tunis.",
           "caption": "Operation Peace for Galilee (June–September 1982): Israeli forces pushed past their stated 40 km limit to besiege West Beirut, forcing the PLO to evacuate by sea to Tunis.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Despite UN patrols, PLO units still aimed heavy rockets from north of the Litani River. On 3 June **1982**, anti-PLO Palestinian gunmen shot Israel’s envoy in London. Seizing the chance three days later, Defence Minister **Ariel Sharon** launched **Operation Peace for Galilee**, sending tanks, infantry, and jets surging deep across Lebanon.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Pushing far beyond south Lebanon, Israeli shells hammered towns and PLO bases, killing thousands of Lebanese civilians. Troops surrounded **West Beirut** for two months, cutting water, power, and food. In August 1982, US envoy **Philip Habib** arranged safe sea evacuation for PLO fighters to **Tunis**.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Despite the UN buffer, PLO forces still held new heavy weapons north of the Litani River. On 3 June **1982**, Palestinian extremists opposed to the PLO shot and gravely wounded Israel’s ambassador in London. Seizing the excuse three days later, Defence Minister **Ariel Sharon** launched **Operation Peace for Galilee**. Massive columns of Israeli tanks, infantry, and fighter jets pushed deep into Lebanon.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Advancing far beyond southern Lebanon, Israeli forces bombed towns and PLO bases, killing thousands of Lebanese civilians. Within a week, Israeli troops surrounded PLO headquarters in **West Beirut**. For two months they shelled the city and cut off food, water, and electricity. In August 1982, US envoy **Philip Habib** arranged for American, French, and Italian troops to oversee the PLO’s sea evacuation to **Tunis**.</p>"
         },
         {
           "title": "The Sabra and Shatila Massacres",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Under Habib’s deal, foreign envoys pledged unarmed families left in Beirut’s camps would stay safe. Yet after Lebanon’s Christian president died in a September **1982** bomb blast, Israeli units ringed **Sabra and Shatila** camps. Blocking exits, commanders sent allied Lebanese **Christian Phalange** fighters inside to hunt PLO rebels.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Over two nights, Phalange gunmen murdered **between 800 and 3,500** mostly unarmed refugees while Israeli soldiers stood outside. Television footage sparked world outrage and massive protests in Tel Aviv. In February 1983, Israel’s **Kahan Commission** blamed Sharon for failing to stop the killings and forced him to quit.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Under Habib’s withdrawal deal, Western envoys promised that unarmed Palestinian families left behind in Beirut’s camps would be safe. However, in mid-September 1982, Lebanon’s newly elected Christian president was assassinated. Two days later, Israeli troops sealed off the **Sabra and Shatila** refugee camps. Preventing civilians from leaving, Israeli commanders allowed allied Lebanese **Christian Phalange** militiamen inside to hunt suspected PLO fighters.",
+            "<span class=\"para-ref\">[4.2]</span> Over two nights, Phalange militiamen murdered between **800 and 3,500** Palestinian refugees, mostly unarmed civilians. Surrounding Israeli soldiers failed to intervene to stop the killings. Television reports of the massacre triggered worldwide condemnation and huge street protests in Tel Aviv. In February 1983, Israel’s official **Kahan Commission** found Sharon bore indirect personal responsibility and forced him to resign."
           ],
           "act": 4,
           "act_title": "Stage 4: The Sabra and Shatila Massacres — Why did the Sabra and Shatila massacres provoke outrage around the world?",
           "theme_heading": "The Sabra and Shatila Massacres",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Under Habib’s deal, foreign envoys pledged unarmed families left in Beirut’s camps would stay safe. Yet after Lebanon’s Christian president died in a September **1982** bomb blast, Israeli units ringed **Sabra and Shatila** camps. Blocking exits, commanders sent allied Lebanese **Christian Phalange** fighters inside to hunt PLO rebels.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Over two nights, Phalange gunmen murdered **between 800 and 3,500** mostly unarmed refugees while Israeli soldiers stood outside. Television footage sparked world outrage and massive protests in Tel Aviv. In February 1983, Israel’s **Kahan Commission** blamed Sharon for failing to stop the killings and forced him to quit.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Under Habib’s withdrawal deal, Western envoys promised that unarmed Palestinian families left behind in Beirut’s camps would be safe. However, in mid-September 1982, Lebanon’s newly elected Christian president was assassinated. Two days later, Israeli troops sealed off the **Sabra and Shatila** refugee camps. Preventing civilians from leaving, Israeli commanders allowed allied Lebanese **Christian Phalange** militiamen inside to hunt suspected PLO fighters.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Over two nights, Phalange militiamen murdered between **800 and 3,500** Palestinian refugees, mostly unarmed civilians. Surrounding Israeli soldiers failed to intervene to stop the killings. Television reports of the massacre triggered worldwide condemnation and huge street protests in Tel Aviv. In February 1983, Israel’s official **Kahan Commission** found Sharon bore indirect personal responsibility and forced him to resign.</p>",
           "sources": [
             {
               "id": "cme_l10_source_d",
@@ -19283,18 +19276,18 @@ export default {
           "image": "/units/cme_new/assets/cme_idf_coastal_advance_1982.jpg",
           "image_alt": "IDF officers consulting operational maps on the ground beside an armoured carrier during the coastal advance in Lebanon in 1982.",
           "caption": "IDF officers consulting maps beside an armoured carrier during the coastal advance in Lebanon, 1982. Surrounding Sabra and Shatila while Phalange militiamen attacked civilians inside provoked fierce domestic and global condemnation.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Under Habib’s deal, foreign envoys pledged unarmed families left in Beirut’s camps would stay safe. Yet after Lebanon’s Christian president died in a September **1982** bomb blast, Israeli units ringed **Sabra and Shatila** camps. Blocking exits, commanders sent allied Lebanese **Christian Phalange** fighters inside to hunt PLO rebels.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Over two nights, Phalange gunmen murdered **between 800 and 3,500** mostly unarmed refugees while Israeli soldiers stood outside. Television footage sparked world outrage and massive protests in Tel Aviv. In February 1983, Israel’s **Kahan Commission** blamed Sharon for failing to stop the killings and forced him to quit.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Under Habib’s withdrawal deal, Western envoys promised that unarmed Palestinian families left behind in Beirut’s camps would be safe. However, in mid-September 1982, Lebanon’s newly elected Christian president was assassinated. Two days later, Israeli troops sealed off the **Sabra and Shatila** refugee camps. Preventing civilians from leaving, Israeli commanders allowed allied Lebanese **Christian Phalange** militiamen inside to hunt suspected PLO fighters.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Over two nights, Phalange militiamen murdered between **800 and 3,500** Palestinian refugees, mostly unarmed civilians. Surrounding Israeli soldiers failed to intervene to stop the killings. Television reports of the massacre triggered worldwide condemnation and huge street protests in Tel Aviv. In February 1983, Israel’s official **Kahan Commission** found Sharon bore indirect personal responsibility and forced him to resign.</p>"
         },
         {
           "title": "Results of the 1982 Invasion",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Checking **the results** of the **invasion of Lebanon** (1982) by 1985, Israel’s northern towns gained brief calm once Arafat’s PLO sat stranded far away in Tunis. Yet hopes of a Beirut peace treaty collapsed in 1984 as Lebanon’s civil war raged. Israeli troops withdrew in **January 1985**, keeping a narrow southern border zone.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Longer-term costs ran heavy. Brutal sieges and **Sabra and Shatila** bruised Israel’s standing among Western friends and bitterly split Israeli voters. Worse still, Israel’s southern occupation bred a fierce new Iranian-backed Shi’a militia called **Hezbollah**, turning south Lebanon into a long guerrilla trap.</p>"
+            "<span class=\"para-ref\">[5.1]</span> In the short term, Israel felt safer along its northern border because PLO rocket attacks from Lebanon stopped. Arafat’s PLO headquarters now sat stranded over a thousand miles away in **Tunis**. Yet Israel’s attempt to sign a lasting peace treaty with Lebanon collapsed in 1984 as civil war worsened. Israeli soldiers pulled back in **January 1985**, keeping a narrow **security buffer zone** across southern Lebanon.",
+            "<span class=\"para-ref\">[5.2]</span> Ultimately, the **invasion of Lebanon** in **1982** carried severe long-term costs for Israel. Heavy civilian suffering in Beirut and Sabra and Shatila damaged Israel’s moral standing among Western allies. It also divided Israeli society over a costly foreign war. Worse still, occupying southern Lebanon gave rise to a dangerous new Islamist guerrilla enemy backed by Iran: **Hezbollah**."
           ],
           "act": 5,
           "act_title": "Stage 5: Results of the 1982 Invasion — What were the main results of the 1982 Lebanon invasion by 1985?",
           "theme_heading": "Results of the 1982 Invasion",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Checking **the results** of the **invasion of Lebanon** (1982) by 1985, Israel’s northern towns gained brief calm once Arafat’s PLO sat stranded far away in Tunis. Yet hopes of a Beirut peace treaty collapsed in 1984 as Lebanon’s civil war raged. Israeli troops withdrew in **January 1985**, keeping a narrow southern border zone.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Longer-term costs ran heavy. Brutal sieges and **Sabra and Shatila** bruised Israel’s standing among Western friends and bitterly split Israeli voters. Worse still, Israel’s southern occupation bred a fierce new Iranian-backed Shi’a militia called **Hezbollah**, turning south Lebanon into a long guerrilla trap.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In the short term, Israel felt safer along its northern border because PLO rocket attacks from Lebanon stopped. Arafat’s PLO headquarters now sat stranded over a thousand miles away in **Tunis**. Yet Israel’s attempt to sign a lasting peace treaty with Lebanon collapsed in 1984 as civil war worsened. Israeli soldiers pulled back in **January 1985**, keeping a narrow **security buffer zone** across southern Lebanon.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Ultimately, the **invasion of Lebanon** in **1982** carried severe long-term costs for Israel. Heavy civilian suffering in Beirut and Sabra and Shatila damaged Israel’s moral standing among Western allies. It also divided Israeli society over a costly foreign war. Worse still, occupying southern Lebanon gave rise to a dangerous new Islamist guerrilla enemy backed by Iran: **Hezbollah**.</p>",
           "sources": [
             {
               "id": "cme_l11_source_e",
@@ -19343,9 +19336,9 @@ export default {
                 "title": "Buffer Zone & Hezbollah"
               }
             ],
-            "prose_hash": "b9ad40f1412a"
+            "prose_hash": "7ec5aa8ae35f"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Checking **the results** of the **invasion of Lebanon** (1982) by 1985, Israel’s northern towns gained brief calm once Arafat’s PLO sat stranded far away in Tunis. Yet hopes of a Beirut peace treaty collapsed in 1984 as Lebanon’s civil war raged. Israeli troops withdrew in **January 1985**, keeping a narrow southern border zone.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Longer-term costs ran heavy. Brutal sieges and **Sabra and Shatila** bruised Israel’s standing among Western friends and bitterly split Israeli voters. Worse still, Israel’s southern occupation bred a fierce new Iranian-backed Shi’a militia called **Hezbollah**, turning south Lebanon into a long guerrilla trap.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In the short term, Israel felt safer along its northern border because PLO rocket attacks from Lebanon stopped. Arafat’s PLO headquarters now sat stranded over a thousand miles away in **Tunis**. Yet Israel’s attempt to sign a lasting peace treaty with Lebanon collapsed in 1984 as civil war worsened. Israeli soldiers pulled back in **January 1985**, keeping a narrow **security buffer zone** across southern Lebanon.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Ultimately, the **invasion of Lebanon** in **1982** carried severe long-term costs for Israel. Heavy civilian suffering in Beirut and Sabra and Shatila damaged Israel’s moral standing among Western allies. It also divided Israeli society over a costly foreign war. Worse still, occupying southern Lebanon gave rise to a dangerous new Islamist guerrilla enemy backed by Iran: **Hezbollah**.</p>"
         }
       ],
       "sources": [
@@ -19494,7 +19487,7 @@ export default {
             }
           ],
           "questionHeading": "Why was Arafat’s 1974 UN speech significant, yet distrusted by Israel?",
-          "prose_hash": "64160edb43"
+          "prose_hash": "e5e53bd7f2"
         },
         {
           "step": 2,
@@ -19518,7 +19511,7 @@ export default {
             }
           ],
           "questionHeading": "How did PLO activities in Lebanon spark civil war and Operation Litani?",
-          "prose_hash": "1aecd5b509"
+          "prose_hash": "66db4857e8"
         },
         {
           "step": 3,
@@ -19542,7 +19535,7 @@ export default {
             }
           ],
           "questionHeading": "How did Operation Peace for Galilee force the PLO out of Beirut in 1982?",
-          "prose_hash": "2cacb15a8b"
+          "prose_hash": "bda1038942"
         },
         {
           "step": 4,
@@ -19566,7 +19559,7 @@ export default {
             }
           ],
           "questionHeading": "Why did the Sabra and Shatila massacres provoke outrage around the world?",
-          "prose_hash": "817a6effe6"
+          "prose_hash": "12a1a41a9e"
         },
         {
           "step": 5,
@@ -19590,7 +19583,7 @@ export default {
             }
           ],
           "questionHeading": "What were the main results of the 1982 Lebanon invasion by 1985?",
-          "prose_hash": "3d7561d0d7"
+          "prose_hash": "ef5ff435f9"
         }
       ],
       "causal_domino_spine": {
@@ -19606,7 +19599,7 @@ export default {
             "tag": "UN Observer Status",
             "question": "Why was Arafat’s 1974 UN speech significant, yet distrusted by Israel?",
             "summary": "Arab League recognition and Arafat’s \"olive branch and gun\" speech won UN observer status for the PLO, though Israel refused talks while raids continued.",
-            "prose_hash": "64160edb43"
+            "prose_hash": "e5e53bd7f2"
           },
           {
             "step": 2,
@@ -19616,7 +19609,7 @@ export default {
             "tag": "Fatahland & Litani",
             "question": "How did PLO activities in Lebanon spark civil war and Operation Litani?",
             "summary": "PLO bases in southern Lebanon fuelled Lebanon’s 1975 civil war, and the 1978 Coastal Road bus attack triggered Operation Litani and UNIFIL peacekeepers.",
-            "prose_hash": "1aecd5b509"
+            "prose_hash": "66db4857e8"
           },
           {
             "step": 3,
@@ -19626,7 +19619,7 @@ export default {
             "tag": "Siege & Evacuation",
             "question": "How did Operation Peace for Galilee force the PLO out of Beirut in 1982?",
             "summary": "After Israel’s London ambassador was shot in June 1982, Sharon besieged West Beirut for two months until US envoy Philip Habib oversaw the PLO’s sea removal to Tunis.",
-            "prose_hash": "2cacb15a8b"
+            "prose_hash": "bda1038942"
           },
           {
             "step": 4,
@@ -19636,7 +19629,7 @@ export default {
             "tag": "Camp Massacre",
             "question": "Why did the Sabra and Shatila massacres provoke outrage around the world?",
             "summary": "Israeli troops ringed Sabra and Shatila and let Christian Phalange militiamen inside, where hundreds of civilians were killed, sparking global outrage and Sharon’s resignation.",
-            "prose_hash": "817a6effe6"
+            "prose_hash": "12a1a41a9e"
           },
           {
             "step": 5,
@@ -19646,7 +19639,7 @@ export default {
             "tag": "Buffer & Hezbollah",
             "question": "What were the main results of the 1982 Lebanon invasion by 1985?",
             "summary": "PLO raids from Lebanon ended, yet Israel remained bogged down in a southern buffer zone from 1985 facing domestic division, damaged reputation, and Hezbollah.",
-            "prose_hash": "3d7561d0d7"
+            "prose_hash": "ef5ff435f9"
           }
         ]
       },
@@ -19738,7 +19731,7 @@ export default {
           {
             "stage": 2,
             "question": "What historic offer did President Anwar Sadat make to Israel during his November 1977 address to the Knesset?",
-            "answer": "Peace for occupied Arab land",
+            "answer": "Full peace and diplomatic recognition in return for occupied Arab land",
             "explanation": "Becoming the first Arab leader to visit Israel officially, Sadat offered full peace and diplomatic recognition in exchange for the return of occupied Arab land, shattering thirty years of taboo."
           },
           {
@@ -19769,7 +19762,7 @@ export default {
             "stage": 2,
             "tier": "schema",
             "question": "Why did economic crisis at home push Egypt’s president to fly directly to Jerusalem in 1977?",
-            "answer": "Army bills, bread riots, and slow Geneva talks pushed Sadat straight to Jerusalem",
+            "answer": "Crushing military spending and bread riots convinced leaders slow Geneva talks would stall",
             "explanation": "Domestic unrest over food subsidies and distrust of stalled Geneva conferences led Sadat to break the thirty-year taboo directly."
           },
           {
@@ -20403,13 +20396,13 @@ export default {
           "stage": 2,
           "question": "How did PLO bases in southern Lebanon help spark the Lebanese Civil War in 1975?",
           "options": [
-            "Armed Fatahland bases tipped Christian-Muslim tension into Lebanon’s 1975 civil war",
+            "They upset Lebanon’s Christian–Muslim balance",
             "They forced Lebanon to annex northern Galilee",
             "They united all Lebanese militias against Syria",
             "They halted foreign weapon shipments to Beirut"
           ],
-          "answer": "Armed Fatahland bases tipped Christian-Muslim tension into Lebanon’s 1975 civil war",
-          "a": "Armed Fatahland bases tipped Christian-Muslim tension into Lebanon’s 1975 civil war",
+          "answer": "They upset Lebanon’s Christian–Muslim balance",
+          "a": "They upset Lebanon’s Christian–Muslim balance",
           "explanation": "PLO bases challenged Lebanon’s weak government and upset the fragile balance between Christians and Muslims."
         },
         {
@@ -20578,17 +20571,16 @@ export default {
           "stage": 5,
           "question": "How did civilian suffering in Beirut and Sabra and Shatila affect Israel’s standing abroad?",
           "options": [
-            "Massacres bruised Israel’s standing among Western friends",
+            "Damaged Israel’s moral standing among Western allies",
             "Every Western government cut ties with the UN",
             "World media ignored Lebanon completely",
             "Arab states immediately recognised Israel"
           ],
-          "answer": "Massacres bruised Israel’s standing among Western friends",
-          "a": "Massacres bruised Israel’s standing among Western friends",
+          "answer": "Damaged Israel’s moral standing among Western allies",
+          "a": "Damaged Israel’s moral standing among Western allies",
           "explanation": "Heavy civilian suffering in Beirut and Sabra and Shatila damaged Israel’s moral standing among Western allies and divided Israeli society."
         }
-      ],
-      "narrative_audio_pending": true
+      ]
     },
     {
       "id": "lesson_11",
@@ -20656,13 +20648,13 @@ export default {
         {
           "title": "Tension in the Israeli Occupied Territories",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> By **1987**, Palestinians in Gaza and the West Bank had lived twenty years inside the **Israeli occupied territories** under military rule. Troops ran daily roadblocks, house raids, curfews, and arrests without trial to keep security tight. Most local families faced crowded camps and bleak job prospects.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Anger burned deeper over spreading **Jewish settlements** across Gaza and the West Bank. State cash and religious ties built modern settler towns with better water and roads while taking scarce Arab farmland. Young Palestinians saw peaceful life slipping away under permanent army rule.</p>"
+            "<span class=\"para-ref\">[1.1]</span> By 1987, Palestinians in the **Gaza Strip** and **West Bank** had lived inside the **Israeli occupied territories** for twenty years under military rule. Israeli leaders insisted tight army control was vital for national security. Soldiers enforced daily checkpoints, frequent house searches, curfews, beatings, and **arrest without trial**. Although some public services improved, most Palestinian families endured crowded camps and harsh economic limits.",
+            "<span class=\"para-ref\">[1.2]</span> Resentment deepened steadily over the continual expansion of **Jewish settlements** across Gaza and the West Bank. Backed by Israeli government subsidies, tax breaks, and **Promised Land** beliefs, new settler towns enjoyed superior housing, roads, and water supplies. Watching scarce Arab land and homes confiscated convinced young Palestinians that military occupation would never end peacefully."
           ],
           "act": 1,
           "act_title": "Stage 1: Tension in the Israeli Occupied Territories — Why had Palestinian anger boiled over in the occupied territories by 1987?",
           "theme_heading": "Tension in the Israeli Occupied Territories",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> By **1987**, Palestinians in Gaza and the West Bank had lived twenty years inside the **Israeli occupied territories** under military rule. Troops ran daily roadblocks, house raids, curfews, and arrests without trial to keep security tight. Most local families faced crowded camps and bleak job prospects.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Anger burned deeper over spreading **Jewish settlements** across Gaza and the West Bank. State cash and religious ties built modern settler towns with better water and roads while taking scarce Arab farmland. Young Palestinians saw peaceful life slipping away under permanent army rule.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> By 1987, Palestinians in the **Gaza Strip** and **West Bank** had lived inside the **Israeli occupied territories** for twenty years under military rule. Israeli leaders insisted tight army control was vital for national security. Soldiers enforced daily checkpoints, frequent house searches, curfews, beatings, and **arrest without trial**. Although some public services improved, most Palestinian families endured crowded camps and harsh economic limits.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Resentment deepened steadily over the continual expansion of **Jewish settlements** across Gaza and the West Bank. Backed by Israeli government subsidies, tax breaks, and **Promised Land** beliefs, new settler towns enjoyed superior housing, roads, and water supplies. Watching scarce Arab land and homes confiscated convinced young Palestinians that military occupation would never end peacefully.</p>",
           "sources": [
             {
               "id": "cme_l11_source_a",
@@ -20691,18 +20683,18 @@ export default {
           "image": "/images/cme_plate_jabalia_intifada_roadblock_1988.jpg",
           "image_alt": "Long line of Palestinian cars and vans waiting at an Israeli military roadblock where a soldier checks documents in 1988.",
           "caption": "Palestinian vehicles held up at an Israeli military roadblock, 1988. Daily checkpoints, searches, and expanding Jewish settlements across the West Bank and Gaza fuelled twenty years of mounting frustration (CC BY-SA 3.0).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> By **1987**, Palestinians in Gaza and the West Bank had lived twenty years inside the **Israeli occupied territories** under military rule. Troops ran daily roadblocks, house raids, curfews, and arrests without trial to keep security tight. Most local families faced crowded camps and bleak job prospects.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Anger burned deeper over spreading **Jewish settlements** across Gaza and the West Bank. State cash and religious ties built modern settler towns with better water and roads while taking scarce Arab farmland. Young Palestinians saw peaceful life slipping away under permanent army rule.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> By 1987, Palestinians in the **Gaza Strip** and **West Bank** had lived inside the **Israeli occupied territories** for twenty years under military rule. Israeli leaders insisted tight army control was vital for national security. Soldiers enforced daily checkpoints, frequent house searches, curfews, beatings, and **arrest without trial**. Although some public services improved, most Palestinian families endured crowded camps and harsh economic limits.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Resentment deepened steadily over the continual expansion of **Jewish settlements** across Gaza and the West Bank. Backed by Israeli government subsidies, tax breaks, and **Promised Land** beliefs, new settler towns enjoyed superior housing, roads, and water supplies. Watching scarce Arab land and homes confiscated convinced young Palestinians that military occupation would never end peacefully.</p>"
         },
         {
           "title": "Outbreak of the First Palestinian Intifada",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Fury boiled over in **December 1987** after an Israeli trader died in Gaza and, next day, an Israeli army lorry smashed into Arab vans, killing four workers. Rumours of payback raced through camps. Mass funerals sparked the **First Palestinian Intifada** (**1987–93**), meaning \"shaking off\" Israeli control across Gaza and the West Bank.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Street youth piled burning tyres, threw stones, and stunned exiled PLO chiefs in Tunis. Inside towns, quiet community organisers formed the underground **UNLU** leadership. Printed flyers ran boycotts of Israeli goods, shop strikes, and refusals to pay taxes or carry ID cards.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Anger erupted in **December 1987** after an Israeli trader was stabbed in Gaza. The very next day, an **Israeli army lorry** crashed into vans carrying Palestinian workers, killing four men. Rumours swept the camps that the crash was deliberate revenge. Mass funeral protests spread within days from Gaza across the West Bank into the **First Palestinian Intifada**—Arabic for \"shaking off\" Israeli control.",
+            "<span class=\"para-ref\">[2.2]</span> What began as spontaneous street rioting with burning barricades, stones, and petrol bombs took the exiled PLO in Tunis completely by surprise. Inside the territories, local community leaders quickly formed the underground **UNLU** (Unified National Leadership of the Uprising). Printed leaflets organised disciplined **boycotts of Israeli goods**, shop strikes, and refusals to pay Israeli taxes or carry identity cards."
           ],
           "act": 2,
           "act_title": "Stage 2: Outbreak of the First Palestinian Intifada — How did the First Intifada break out and spread across Gaza and the West Bank?",
           "theme_heading": "Outbreak of the First Palestinian Intifada",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Fury boiled over in **December 1987** after an Israeli trader died in Gaza and, next day, an Israeli army lorry smashed into Arab vans, killing four workers. Rumours of payback raced through camps. Mass funerals sparked the **First Palestinian Intifada** (**1987–93**), meaning \"shaking off\" Israeli control across Gaza and the West Bank.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Street youth piled burning tyres, threw stones, and stunned exiled PLO chiefs in Tunis. Inside towns, quiet community organisers formed the underground **UNLU** leadership. Printed flyers ran boycotts of Israeli goods, shop strikes, and refusals to pay taxes or carry ID cards.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Anger erupted in **December 1987** after an Israeli trader was stabbed in Gaza. The very next day, an **Israeli army lorry** crashed into vans carrying Palestinian workers, killing four men. Rumours swept the camps that the crash was deliberate revenge. Mass funeral protests spread within days from Gaza across the West Bank into the **First Palestinian Intifada**—Arabic for \"shaking off\" Israeli control.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> What began as spontaneous street rioting with burning barricades, stones, and petrol bombs took the exiled PLO in Tunis completely by surprise. Inside the territories, local community leaders quickly formed the underground **UNLU** (Unified National Leadership of the Uprising). Printed leaflets organised disciplined **boycotts of Israeli goods**, shop strikes, and refusals to pay Israeli taxes or carry identity cards.</p>",
           "sources": [
             {
               "id": "cme_l12_source_b",
@@ -20731,18 +20723,18 @@ export default {
           "image": "/images/cme_new/kt3/cme_l10_b3_gaza_first_intifada_dec_1987.jpg",
           "image_alt": "Helmeted Israeli soldiers carrying wooden batons facing a crowd of Palestinian protesters waving a Palestinian flag behind barbed wire in Gaza in December 1987.",
           "caption": "Israeli soldiers carrying batons face Palestinian demonstrators waving the Palestinian flag across concertina wire in Gaza at the outbreak of the First Intifada, December 1987 (CC BY 4.0).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Fury boiled over in **December 1987** after an Israeli trader died in Gaza and, next day, an Israeli army lorry smashed into Arab vans, killing four workers. Rumours of payback raced through camps. Mass funerals sparked the **First Palestinian Intifada** (**1987–93**), meaning \"shaking off\" Israeli control across Gaza and the West Bank.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Street youth piled burning tyres, threw stones, and stunned exiled PLO chiefs in Tunis. Inside towns, quiet community organisers formed the underground **UNLU** leadership. Printed flyers ran boycotts of Israeli goods, shop strikes, and refusals to pay taxes or carry ID cards.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Anger erupted in **December 1987** after an Israeli trader was stabbed in Gaza. The very next day, an **Israeli army lorry** crashed into vans carrying Palestinian workers, killing four men. Rumours swept the camps that the crash was deliberate revenge. Mass funeral protests spread within days from Gaza across the West Bank into the **First Palestinian Intifada**—Arabic for \"shaking off\" Israeli control.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> What began as spontaneous street rioting with burning barricades, stones, and petrol bombs took the exiled PLO in Tunis completely by surprise. Inside the territories, local community leaders quickly formed the underground **UNLU** (Unified National Leadership of the Uprising). Printed leaflets organised disciplined **boycotts of Israeli goods**, shop strikes, and refusals to pay Israeli taxes or carry identity cards.</p>"
         },
         {
           "title": "Israel’s Response & Consequences of the Intifada",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Defence Minister **Yitzhak Rabin** met the **First Intifada** with a tough \"Iron Fist\" drive, bringing extra troops, curfews, house demolitions, mass jails, and live fire. Over five years up to 1993, forces killed around 1,200 Palestinians alongside 800 accused spies and 160 Israelis.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Tough crackdowns only united resistance and hurt both economies through boycotts and guard costs. In Gaza, Islamists launched **Hamas** in late 1987 against any peace deal. Most decisively, TV cameras showing unarmed boys facing tanks shocked Europe and America, swinging world sympathy toward Palestinians.</p>"
+            "<span class=\"para-ref\">[3.1]</span> Israeli Defence Minister **Yitzhak Rabin** answered the **Intifada** with a harsh **\"Iron Fist\"** crackdown. Thousands of extra troops enforced curfews, closed schools, demolished suspects’ homes, detained thousands without trial, and fired tear gas, rubber bullets, and live ammunition. Across five years up to **1993**, around 1,200 Palestinians were killed by Israeli forces—plus over 800 alleged collaborators—and 160 Israelis died.",
+            "<span class=\"para-ref\">[3.2]</span> Far from crushing resistance, harsh army tactics united local Palestinians and hurt both economies through boycotts and soaring security costs. In Gaza, Palestinian Islamists founded **Hamas** in late 1987, rejecting any peace deal. Crucially, **television broadcasts** showing unarmed children throwing stones at tanks shocked viewers in Europe and the **USA**, dividing Israelis and shifting global sympathy toward Palestinians."
           ],
           "act": 3,
           "act_title": "Stage 3: Israel’s Response & Consequences of the Intifada — How did Israel respond to the Intifada, and what were its main consequences?",
           "theme_heading": "Israel’s Response & Consequences of the Intifada",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Defence Minister **Yitzhak Rabin** met the **First Intifada** with a tough \"Iron Fist\" drive, bringing extra troops, curfews, house demolitions, mass jails, and live fire. Over five years up to 1993, forces killed around 1,200 Palestinians alongside 800 accused spies and 160 Israelis.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Tough crackdowns only united resistance and hurt both economies through boycotts and guard costs. In Gaza, Islamists launched **Hamas** in late 1987 against any peace deal. Most decisively, TV cameras showing unarmed boys facing tanks shocked Europe and America, swinging world sympathy toward Palestinians.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Israeli Defence Minister **Yitzhak Rabin** answered the **Intifada** with a harsh **\"Iron Fist\"** crackdown. Thousands of extra troops enforced curfews, closed schools, demolished suspects’ homes, detained thousands without trial, and fired tear gas, rubber bullets, and live ammunition. Across five years up to **1993**, around 1,200 Palestinians were killed by Israeli forces—plus over 800 alleged collaborators—and 160 Israelis died.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Far from crushing resistance, harsh army tactics united local Palestinians and hurt both economies through boycotts and soaring security costs. In Gaza, Palestinian Islamists founded **Hamas** in late 1987, rejecting any peace deal. Crucially, **television broadcasts** showing unarmed children throwing stones at tanks shocked viewers in Europe and the **USA**, dividing Israelis and shifting global sympathy toward Palestinians.</p>",
           "sources": [
             {
               "id": "cme_l11_source_c",
@@ -20820,20 +20812,20 @@ export default {
                 "value_label": "160"
               }
             ],
-            "prose_hash": "5f9408ce61db"
+            "prose_hash": "f17cc81178dd"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Defence Minister **Yitzhak Rabin** met the **First Intifada** with a tough \"Iron Fist\" drive, bringing extra troops, curfews, house demolitions, mass jails, and live fire. Over five years up to 1993, forces killed around 1,200 Palestinians alongside 800 accused spies and 160 Israelis.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Tough crackdowns only united resistance and hurt both economies through boycotts and guard costs. In Gaza, Islamists launched **Hamas** in late 1987 against any peace deal. Most decisively, TV cameras showing unarmed boys facing tanks shocked Europe and America, swinging world sympathy toward Palestinians.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Israeli Defence Minister **Yitzhak Rabin** answered the **Intifada** with a harsh **\"Iron Fist\"** crackdown. Thousands of extra troops enforced curfews, closed schools, demolished suspects’ homes, detained thousands without trial, and fired tear gas, rubber bullets, and live ammunition. Across five years up to **1993**, around 1,200 Palestinians were killed by Israeli forces—plus over 800 alleged collaborators—and 160 Israelis died.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Far from crushing resistance, harsh army tactics united local Palestinians and hurt both economies through boycotts and soaring security costs. In Gaza, Palestinian Islamists founded **Hamas** in late 1987, rejecting any peace deal. Crucially, **television broadcasts** showing unarmed children throwing stones at tanks shocked viewers in Europe and the **USA**, dividing Israelis and shifting global sympathy toward Palestinians.</p>"
         },
         {
           "title": "Arafat Renounces Terrorism at the UN (1988)",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Watching from Tunis, **Yasser Arafat** had to move quickly to capture global sympathy before **Hamas** and local UNLU leaders eclipsed the PLO. In July 1988, Jordan’s **King Hussein** dropped Jordan’s claim to the West Bank, clearing space for Palestinian statehood while Egypt and America urged Arafat to deal.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Washington refused PLO talks until Arafat accepted Israel and ended violence. In November 1988, Arafat backed a **two-state solution**. Addressing the United Nations in Geneva in December 1988, he delivered **Arafat’s renunciation of terrorism** in a **speech at the UN** (**1988**) and accepted Resolution 242.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Watching from Tunis, **Yasser Arafat** realised he had to act fast to harness growing global media sympathy. Otherwise, local UNLU organisers and militant rivals like Hamas might eclipse the PLO’s authority. In **July 1988**, Jordan’s **King Hussein** gave up Jordan’s claim to the West Bank, clearing the path for a Palestinian state there. Meanwhile, Egypt and the USA pressed Arafat to accept Israel.",
+            "<span class=\"para-ref\">[4.2]</span> For years, Washington had refused to talk to the PLO unless it recognised Israel’s right to exist and abandoned violence. In November 1988, Arafat announced that the PLO backed a **two-state solution** alongside Israel. Addressing a special United Nations session in Geneva in **December 1988**, Arafat delivered his landmark **renunciation of terrorism** in a speech at the UN and accepted **UN Resolution 242**."
           ],
           "act": 4,
           "act_title": "Stage 4: Arafat Renounces Terrorism at the UN (1988) — Why did Yasser Arafat renounce terrorism at the United Nations in December 1988?",
           "theme_heading": "Arafat Renounces Terrorism at the UN (1988)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Watching from Tunis, **Yasser Arafat** had to move quickly to capture global sympathy before **Hamas** and local UNLU leaders eclipsed the PLO. In July 1988, Jordan’s **King Hussein** dropped Jordan’s claim to the West Bank, clearing space for Palestinian statehood while Egypt and America urged Arafat to deal.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Washington refused PLO talks until Arafat accepted Israel and ended violence. In November 1988, Arafat backed a **two-state solution**. Addressing the United Nations in Geneva in December 1988, he delivered **Arafat’s renunciation of terrorism** in a **speech at the UN** (**1988**) and accepted Resolution 242.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Watching from Tunis, **Yasser Arafat** realised he had to act fast to harness growing global media sympathy. Otherwise, local UNLU organisers and militant rivals like Hamas might eclipse the PLO’s authority. In **July 1988**, Jordan’s **King Hussein** gave up Jordan’s claim to the West Bank, clearing the path for a Palestinian state there. Meanwhile, Egypt and the USA pressed Arafat to accept Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> For years, Washington had refused to talk to the PLO unless it recognised Israel’s right to exist and abandoned violence. In November 1988, Arafat announced that the PLO backed a **two-state solution** alongside Israel. Addressing a special United Nations session in Geneva in **December 1988**, Arafat delivered his landmark **renunciation of terrorism** in a speech at the UN and accepted **UN Resolution 242**.</p>",
           "sources": [
             {
               "id": "cme_l11_source_e",
@@ -20865,18 +20857,18 @@ export default {
           "image": "/images/cme_plate_reagan_shultz_diplomacy_1988.jpg",
           "image_alt": "US President Ronald Reagan conferring with Secretary of State George Shultz behind the United States nameplate at an international summit in 1988.",
           "caption": "US President Ronald Reagan and Secretary of State George Shultz in 1988. Once Arafat explicitly accepted UN Resolution 242 and renounced terrorism in December 1988, Washington lifted its ban on official talks with the PLO (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Watching from Tunis, **Yasser Arafat** had to move quickly to capture global sympathy before **Hamas** and local UNLU leaders eclipsed the PLO. In July 1988, Jordan’s **King Hussein** dropped Jordan’s claim to the West Bank, clearing space for Palestinian statehood while Egypt and America urged Arafat to deal.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Washington refused PLO talks until Arafat accepted Israel and ended violence. In November 1988, Arafat backed a **two-state solution**. Addressing the United Nations in Geneva in December 1988, he delivered **Arafat’s renunciation of terrorism** in a **speech at the UN** (**1988**) and accepted Resolution 242.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Watching from Tunis, **Yasser Arafat** realised he had to act fast to harness growing global media sympathy. Otherwise, local UNLU organisers and militant rivals like Hamas might eclipse the PLO’s authority. In **July 1988**, Jordan’s **King Hussein** gave up Jordan’s claim to the West Bank, clearing the path for a Palestinian state there. Meanwhile, Egypt and the USA pressed Arafat to accept Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> For years, Washington had refused to talk to the PLO unless it recognised Israel’s right to exist and abandoned violence. In November 1988, Arafat announced that the PLO backed a **two-state solution** alongside Israel. Addressing a special United Nations session in Geneva in **December 1988**, Arafat delivered his landmark **renunciation of terrorism** in a speech at the UN and accepted **UN Resolution 242**.</p>"
         },
         {
           "title": "Significance of Arafat’s 1988 UN Speech",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Arafat’s **1988** UN pledge marked a huge shift. Because he met strict US tests at last, Washington opened direct talks with the PLO and pushed Israel to talk too. Over **80 countries** pledged support for a Palestinian state as global backing grew.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Peace did not arrive at once, however. Militants in **Hamas** and Islamic Jihad condemned compromise and kept attacking Israelis, feeding deep Israeli distrust of PLO words. Still, without the Intifada’s pressure and Arafat’s 1988 shift, the peace talks of 1991–93 could never have opened.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Arafat’s speech at the UN in **1988** was a vital diplomatic breakthrough. Having met Washington’s strict conditions at last, the **USA** immediately opened official talks with the **PLO** and pressed Israel to negotiate as well. Arafat’s international standing rose sharply—including an audience at the Vatican—and by 1989 **over 80 countries** had promised to recognise the proclaimed State of Palestine.",
+            "<span class=\"para-ref\">[5.2]</span> On the ground, however, peace did not follow at once. Extremists inside **Hamas** and Islamic Jihad angrily rejected Arafat’s compromise, vowing to destroy Israel. Continuing militant attacks made Israel’s government distrust PLO promises and reject talks. Even so, without the Intifada’s pressure and Arafat’s 1988 shift to a two-state policy, the peace talks of **1991–93** could never have happened."
           ],
           "act": 5,
           "act_title": "Stage 5: Significance of Arafat’s 1988 UN Speech — Why was Arafat’s 1988 UN speech so significant for attempts at peace?",
           "theme_heading": "Significance of Arafat’s 1988 UN Speech",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Arafat’s **1988** UN pledge marked a huge shift. Because he met strict US tests at last, Washington opened direct talks with the PLO and pushed Israel to talk too. Over **80 countries** pledged support for a Palestinian state as global backing grew.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Peace did not arrive at once, however. Militants in **Hamas** and Islamic Jihad condemned compromise and kept attacking Israelis, feeding deep Israeli distrust of PLO words. Still, without the Intifada’s pressure and Arafat’s 1988 shift, the peace talks of 1991–93 could never have opened.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Arafat’s speech at the UN in **1988** was a vital diplomatic breakthrough. Having met Washington’s strict conditions at last, the **USA** immediately opened official talks with the **PLO** and pressed Israel to negotiate as well. Arafat’s international standing rose sharply—including an audience at the Vatican—and by 1989 **over 80 countries** had promised to recognise the proclaimed State of Palestine.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On the ground, however, peace did not follow at once. Extremists inside **Hamas** and Islamic Jihad angrily rejected Arafat’s compromise, vowing to destroy Israel. Continuing militant attacks made Israel’s government distrust PLO promises and reject talks. Even so, without the Intifada’s pressure and Arafat’s 1988 shift to a two-state policy, the peace talks of **1991–93** could never have happened.</p>",
           "sources": [],
           "concept_widget": {
             "discussion_prompt": "Was Arafat’s December 1988 UN speech a genuine turning point or only a first diplomatic step?",
@@ -20902,9 +20894,9 @@ export default {
             "title": "How Arafat’s 1988 Pivot Unlocked US Talks—Yet Left Obstacles",
             "placement": "stage",
             "continuity_anchor": "Yet Hamas and Islamic Jihad kept attacking, leaving Israel’s government distrustful of PLO promises until 1991–93.",
-            "prose_hash": "066f8aa61f59"
+            "prose_hash": "81ce00c0c95d"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Arafat’s **1988** UN pledge marked a huge shift. Because he met strict US tests at last, Washington opened direct talks with the PLO and pushed Israel to talk too. Over **80 countries** pledged support for a Palestinian state as global backing grew.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Peace did not arrive at once, however. Militants in **Hamas** and Islamic Jihad condemned compromise and kept attacking Israelis, feeding deep Israeli distrust of PLO words. Still, without the Intifada’s pressure and Arafat’s 1988 shift, the peace talks of 1991–93 could never have opened.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Arafat’s speech at the UN in **1988** was a vital diplomatic breakthrough. Having met Washington’s strict conditions at last, the **USA** immediately opened official talks with the **PLO** and pressed Israel to negotiate as well. Arafat’s international standing rose sharply—including an audience at the Vatican—and by 1989 **over 80 countries** had promised to recognise the proclaimed State of Palestine.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On the ground, however, peace did not follow at once. Extremists inside **Hamas** and Islamic Jihad angrily rejected Arafat’s compromise, vowing to destroy Israel. Continuing militant attacks made Israel’s government distrust PLO promises and reject talks. Even so, without the Intifada’s pressure and Arafat’s 1988 shift to a two-state policy, the peace talks of **1991–93** could never have happened.</p>"
         }
       ],
       "sources": [
@@ -21048,7 +21040,7 @@ export default {
             }
           ],
           "questionHeading": "Why had Palestinian anger boiled over in the occupied territories by 1987?",
-          "prose_hash": "bc811b8788"
+          "prose_hash": "3538617318"
         },
         {
           "step": 2,
@@ -21072,7 +21064,7 @@ export default {
             }
           ],
           "questionHeading": "How did the First Intifada break out and spread across Gaza and the West Bank?",
-          "prose_hash": "90400b736e"
+          "prose_hash": "eed45aff2b"
         },
         {
           "step": 3,
@@ -21096,7 +21088,7 @@ export default {
             }
           ],
           "questionHeading": "How did Israel respond to the Intifada, and what were its main consequences?",
-          "prose_hash": "a2388f3032"
+          "prose_hash": "8b4fbaefb5"
         },
         {
           "step": 4,
@@ -21120,7 +21112,7 @@ export default {
             }
           ],
           "questionHeading": "Why did Yasser Arafat renounce terrorism at the United Nations in December 1988?",
-          "prose_hash": "d3d751bee8"
+          "prose_hash": "422c78d645"
         },
         {
           "step": 5,
@@ -21144,7 +21136,7 @@ export default {
             }
           ],
           "questionHeading": "Why was Arafat’s 1988 UN speech so significant for attempts at peace?",
-          "prose_hash": "75fb997c1b"
+          "prose_hash": "945fb14ca5"
         }
       ],
       "causal_domino_spine": {
@@ -21160,7 +21152,7 @@ export default {
             "tag": "Checkpoints & Settlements",
             "question": "Why had Palestinian anger boiled over in the occupied territories by 1987?",
             "summary": "Twenty years of checkpoints, detention without trial, and subsidised Jewish settlements on confiscated land built explosive resentment across Gaza and the West Bank.",
-            "prose_hash": "bc811b8788"
+            "prose_hash": "3538617318"
           },
           {
             "step": 2,
@@ -21170,7 +21162,7 @@ export default {
             "tag": "Grassroots Uprising",
             "question": "How did the First Intifada break out and spread across Gaza and the West Bank?",
             "summary": "After a Gaza IDF lorry crash killed four Palestinians in December 1987, riots spread across the territories while local UNLU leaflets organised boycotts and tax strikes.",
-            "prose_hash": "90400b736e"
+            "prose_hash": "eed45aff2b"
           },
           {
             "step": 3,
@@ -21180,7 +21172,7 @@ export default {
             "tag": "Crackdown & TV Impact",
             "question": "How did Israel respond to the Intifada, and what were its main consequences?",
             "summary": "Harsh curfews, demolitions, and shootings hurt both economies, divided Israelis, saw Hamas emerge, and shifted US and global sympathy via television news.",
-            "prose_hash": "a2388f3032"
+            "prose_hash": "8b4fbaefb5"
           },
           {
             "step": 4,
@@ -21190,7 +21182,7 @@ export default {
             "tag": "Two-State Pivot",
             "question": "Why did Yasser Arafat renounce terrorism at the United Nations in December 1988?",
             "summary": "After Jordan dropped its West Bank claim and local groups challenged Tunis, Arafat accepted a two-state solution, UN Resolution 242, and renounced terrorism at the UN.",
-            "prose_hash": "d3d751bee8"
+            "prose_hash": "422c78d645"
           },
           {
             "step": 5,
@@ -21200,7 +21192,7 @@ export default {
             "tag": "US Talks Opened",
             "question": "Why was Arafat’s 1988 UN speech so significant for attempts at peace?",
             "summary": "The USA immediately opened talks with the PLO and over 80 nations backed Palestinian statehood, laying essential groundwork for Madrid and Oslo despite Hamas violence.",
-            "prose_hash": "75fb997c1b"
+            "prose_hash": "945fb14ca5"
           }
         ]
       },
@@ -21875,39 +21867,39 @@ export default {
           "question": "Why did long-running military occupation in Gaza and the West Bank explode into mass revolt in 1987?",
           "q": "Why did long-running military occupation in Gaza and the West Bank explode into mass revolt in 1987?",
           "options": [
-            "Twenty years of army rule and growing Jewish settlements stoked Palestinian anger",
+            "Expanding subsidised settlements, curfews, and detention convinced youth occupation would never end peacefully",
             "Exiled PLO leaders in Tunis ordered armed tanks across the West Bank in December",
             "Jordan’s King Hussein sent royal troops into Gaza to organise tax strikes and riots",
             "Israeli courts granted Palestinians equal water supplies and halted all land confiscations"
           ],
-          "answer": "Twenty years of army rule and growing Jewish settlements stoked Palestinian anger",
-          "a": "Twenty years of army rule and growing Jewish settlements stoked Palestinian anger",
+          "answer": "Expanding subsidised settlements, curfews, and detention convinced youth occupation would never end peacefully",
+          "a": "Expanding subsidised settlements, curfews, and detention convinced youth occupation would never end peacefully",
           "explanation": "Twenty years of checkpoints, detention, and growing settlements primed Gaza and the West Bank to erupt after the fatal 1987 crash."
         },
         {
           "stage": 1,
           "question": "What daily military restrictions did soldiers enforce inside the occupied territories?",
           "options": [
-            "Daily roadblocks, house raids, curfews, and arrests without trial",
+            "Checkpoints, curfews, house searches, and detention",
             "Closing the Suez Canal to all commercial shipping",
             "Deploying armed UNIFIL peacekeepers inside Jerusalem",
             "Abolishing all Palestinian travel permits and IDs"
           ],
-          "answer": "Daily roadblocks, house raids, curfews, and arrests without trial",
-          "a": "Daily roadblocks, house raids, curfews, and arrests without trial",
+          "answer": "Checkpoints, curfews, house searches, and detention",
+          "a": "Checkpoints, curfews, house searches, and detention",
           "explanation": "Soldiers enforced daily checkpoints, frequent house searches, curfews, beatings, and arrest without trial."
         },
         {
           "stage": 1,
           "question": "Why did expanding Jewish settlements across Gaza and the West Bank deepen Palestinian resentment?",
           "options": [
-            "Modern settler towns took scarce Arab farmland and better water supplies",
+            "Arab land was seized for subsidised settler towns",
             "Settlers paid local taxes directly to the PLO in Tunis",
             "New settlements were built only across the Sinai desert",
             "The United Nations paid direct subsidies to build them"
           ],
-          "answer": "Modern settler towns took scarce Arab farmland and better water supplies",
-          "a": "Modern settler towns took scarce Arab farmland and better water supplies",
+          "answer": "Arab land was seized for subsidised settler towns",
+          "a": "Arab land was seized for subsidised settler towns",
           "explanation": "Subsidised settler towns enjoyed superior housing, roads, and water supplies on confiscated Arab land."
         },
         {
@@ -21933,13 +21925,13 @@ export default {
           "question": "Why did Israel’s Iron Fist crackdown fail to crush the grassroots 1987 uprising?",
           "q": "Why did Israel’s Iron Fist crackdown fail to crush the grassroots 1987 uprising?",
           "options": [
-            "Boycotts hurt both economies while TV images of boys fighting tanks shifted sympathy",
+            "Disciplined boycotts drained security budgets while televised stone-throwing shifted Western public sympathy",
             "Arab armies intervened militarily across Gaza to break curfews and reopen closed schools",
             "Hamas leaders signed a joint peace truce with Israeli troops inside refugee camps",
             "Live ammunition ended local protests within weeks without damaging either side’s economy"
           ],
-          "answer": "Boycotts hurt both economies while TV images of boys fighting tanks shifted sympathy",
-          "a": "Boycotts hurt both economies while TV images of boys fighting tanks shifted sympathy",
+          "answer": "Disciplined boycotts drained security budgets while televised stone-throwing shifted Western public sympathy",
+          "a": "Disciplined boycotts drained security budgets while televised stone-throwing shifted Western public sympathy",
           "explanation": "UNLU strikes and boycotts hurt Israel’s economy while stark images of tanks confronting stone-throwing youth turned international opinion."
         },
         {
@@ -22011,13 +22003,13 @@ export default {
           "stage": 3,
           "question": "How did television broadcasts of the Intifada affect viewers in Europe and the USA?",
           "options": [
-            "Unarmed boys facing tanks swung world sympathy toward Palestinians",
+            "Children throwing stones at tanks shifted global sympathy",
             "Major television networks refused to air footage from Gaza",
             "Broadcasts ended all US diplomatic involvement in the region",
             "Western viewers demanded that Israel immediately annex Jordan"
           ],
-          "answer": "Unarmed boys facing tanks swung world sympathy toward Palestinians",
-          "a": "Unarmed boys facing tanks swung world sympathy toward Palestinians",
+          "answer": "Children throwing stones at tanks shifted global sympathy",
+          "a": "Children throwing stones at tanks shifted global sympathy",
           "explanation": "Television broadcasts showing unarmed children throwing stones at tanks shocked viewers in Europe and the USA and divided Israelis."
         },
         {
@@ -22069,13 +22061,13 @@ export default {
           "question": "Why did the exiled PLO leadership pivot toward a two-state policy in December 1988?",
           "q": "Why did the exiled PLO leadership pivot toward a two-state policy in December 1988?",
           "options": [
-            "Hamas and UNLU risked eclipsing the PLO unless Arafat met strict US tests",
+            "Local rivals threatened authority while meeting strict American conditions ended Washington’s diplomatic boycott",
             "Over eighty Western countries demanded Hamas lead Palestinian peace talks at the Vatican",
             "Israeli troops withdrew completely from Gaza after Arafat addressed European leaders in Geneva",
             "Jordan’s King Hussein annexed the West Bank again to block independent Palestinian statehood"
           ],
-          "answer": "Hamas and UNLU risked eclipsing the PLO unless Arafat met strict US tests",
-          "a": "Hamas and UNLU risked eclipsing the PLO unless Arafat met strict US tests",
+          "answer": "Local rivals threatened authority while meeting strict American conditions ended Washington’s diplomatic boycott",
+          "a": "Local rivals threatened authority while meeting strict American conditions ended Washington’s diplomatic boycott",
           "explanation": "Fearing eclipse by UNLU and Hamas, Arafat renounced terrorism and accepted Resolution 242 to open direct US diplomacy."
         },
         {
@@ -22121,13 +22113,13 @@ export default {
           "stage": 5,
           "question": "How did extremists inside Hamas and Islamic Jihad react to Arafat’s 1988 compromise?",
           "options": [
-            "Hamas and Islamic Jihad condemned compromise and kept attacking Israelis",
+            "Rejected the deal and vowed to destroy Israel",
             "Merged peacefully into the Israeli Knesset parties",
             "Accepted UN Resolution 242 alongside Yasser Arafat",
             "Relocated their leadership to exiled bases in Tunis"
           ],
-          "answer": "Hamas and Islamic Jihad condemned compromise and kept attacking Israelis",
-          "a": "Hamas and Islamic Jihad condemned compromise and kept attacking Israelis",
+          "answer": "Rejected the deal and vowed to destroy Israel",
+          "a": "Rejected the deal and vowed to destroy Israel",
           "explanation": "Extremists inside Hamas and Islamic Jihad angrily rejected Arafat’s compromise, vowing to destroy Israel."
         },
         {
@@ -22143,8 +22135,7 @@ export default {
           "a": "Continuing attacks made Israel distrust PLO promises",
           "explanation": "Continuing militant attacks made Israel’s government distrust PLO promises and reject talks until the peace talks of 1991–93."
         }
-      ],
-      "narrative_audio_pending": true
+      ]
     },
     {
       "id": "lesson_12",
@@ -22305,7 +22296,7 @@ export default {
           {
             "stage": 1,
             "question": "What daily military restrictions did soldiers enforce inside the occupied territories?",
-            "answer": "Daily roadblocks, house raids, curfews, and arrests without trial",
+            "answer": "Checkpoints, curfews, house searches, and detention",
             "explanation": "Soldiers enforced daily checkpoints, frequent house searches, curfews, beatings, and arrest without trial."
           },
           {
@@ -22339,12 +22330,6 @@ export default {
             "explanation": "Having met Washington’s strict conditions, the USA immediately opened official talks with the PLO and pressed Israel to negotiate."
           },
           {
-            "stage": 5,
-            "question": "How many countries had promised to recognise the proclaimed State of Palestine by 1989?",
-            "answer": "Over 80 countries",
-            "explanation": "By 1989 over 80 countries had promised to recognise the proclaimed State of Palestine."
-          },
-          {
             "stage": 3,
             "question": "How did Israeli Defence Minister Yitzhak Rabin answer the Intifada?",
             "answer": "An \"Iron Fist\" crackdown of curfews and detentions",
@@ -22354,15 +22339,22 @@ export default {
             "stage": 1,
             "tier": "schema",
             "question": "Why did long-running military occupation in Gaza and the West Bank explode into mass revolt in 1987?",
-            "answer": "Twenty years of army rule and growing Jewish settlements stoked Palestinian anger",
+            "answer": "Expanding subsidised settlements, curfews, and detention convinced youth occupation would never end peacefully",
             "explanation": "Twenty years of checkpoints, detention, and growing settlements primed Gaza and the West Bank to erupt after the fatal 1987 crash."
           },
           {
             "stage": 2,
             "tier": "schema",
             "question": "Why did Israel’s Iron Fist crackdown fail to crush the grassroots 1987 uprising?",
-            "answer": "Boycotts hurt both economies while TV images of boys fighting tanks shifted sympathy",
+            "answer": "Disciplined boycotts drained security budgets while televised stone-throwing shifted Western public sympathy",
             "explanation": "UNLU strikes and boycotts hurt Israel’s economy while stark images of tanks confronting stone-throwing youth turned international opinion."
+          },
+          {
+            "stage": 4,
+            "tier": "schema",
+            "question": "Why did the exiled PLO leadership pivot toward a two-state policy in December 1988?",
+            "answer": "Local rivals threatened authority while meeting strict American conditions ended Washington’s diplomatic boycott",
+            "explanation": "Fearing eclipse by UNLU and Hamas, Arafat renounced terrorism and accepted Resolution 242 to open direct US diplomacy."
           }
         ]
       },
@@ -22422,7 +22414,7 @@ export default {
             "connective": "Frustrated by stalled public talks, Israeli and Palestinian negotiators opened a secret backchannel in Europe...",
             "exam_link": "Q2 Narrative Account: Brought Israeli and Arab leaders together for the first time, paving the way for secret bilateral negotiations.",
             "question": "How did the Soviet collapse and 1991 Gulf War lead to the Madrid talks?",
-            "prose_hash": "27298dd135"
+            "prose_hash": "653cf05a96"
           },
           {
             "step": 2,
@@ -22436,7 +22428,7 @@ export default {
             "connective": "The secret Norwegian breakthrough led to an unforgettable ceremony on the world stage...",
             "exam_link": "Q1 Consequence: Bypassed public political posturing and produced the historic Declaration of Principles.",
             "question": "Why did Rabin and the PLO open secret talks in Oslo, and what was agreed?",
-            "prose_hash": "267709128b"
+            "prose_hash": "abd6f136db"
           },
           {
             "step": 3,
@@ -22450,7 +22442,7 @@ export default {
             "connective": "The momentum of Oslo immediately unlocked a second peace treaty on Israel’s eastern border...",
             "exam_link": "Q1 Consequence: Created the Palestinian Authority and established the framework for Palestinian self-rule in Gaza and the West Bank.",
             "question": "What did the 1993 Oslo I Accord establish — and leave unresolved?",
-            "prose_hash": "d4790cb5a3"
+            "prose_hash": "456d627f0c"
           },
           {
             "step": 4,
@@ -22464,7 +22456,7 @@ export default {
             "connective": "Territorial compromises provoked violent anger from extremists on both fringes...",
             "exam_link": "Q1 Consequence: Secured Israel’s eastern frontier with Jordan and established the three administrative zones in the West Bank.",
             "question": "What did the 1994 Jordan Treaty and Oslo II (Areas A, B, and C) establish?",
-            "prose_hash": "00f09facd8"
+            "prose_hash": "61d1fb47c1"
           },
           {
             "step": 5,
@@ -22478,7 +22470,7 @@ export default {
             "connective": "Rabin’s murder on 4 November 1995 and extremist bus bombings fractured public trust and deeply polarised Israeli society, stalling Oslo II momentum.",
             "exam_link": "Q1 Consequence: Shattered the momentum of the Oslo peace process and deepened division within Israeli society.",
             "question": "How did suicide bombings, Hebron violence, and Rabin’s murder stall peace?",
-            "prose_hash": "c09b1ecc5b"
+            "prose_hash": "515cef3047"
           }
         ]
       },
@@ -22512,13 +22504,13 @@ export default {
         {
           "title": "The Madrid Peace Conference",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Between 1989 and 1991, changing **superpower policies** in the Middle East followed the **end of the Cold War** and the fall of the **Soviet Union**. Arab hardliners and the PLO lost Moscow’s aid. After Saddam Hussein invaded Kuwait, US involvement in the **Gulf War** (1991) built an Arab front while Arafat lost Gulf funds.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> With huge post-war weight in October 1991, President George H. W. Bush ran the **Madrid Conference** in Spain. Israeli, Palestinian, Jordanian, Syrian, and Lebanese teams met face to face for the first time. Still, hardline Premier Yitzhak Shamir refused to yield land.</p>"
+            "<span class=\"para-ref\">[1.1]</span> Between 1989 and 1991, the end of the **Cold War** and the collapse of the **Soviet Union** transformed superpower strategy across the Middle East. Arab hardliners and the PLO lost their superpower sponsor and diplomatic shield. When Iraq’s **Saddam Hussein** invaded Kuwait, US involvement in the 1991 **Gulf War** built a broad coalition, while Arafat’s backing for Baghdad cost the PLO vital Gulf funding.",
+            "<span class=\"para-ref\">[1.2]</span> Wielding unrivalled post-war leverage in October 1991, US President George H. W. Bush co-sponsored the **Madrid Peace Conference** in Spain. Madrid brought Israeli, Jordanian, Syrian, Lebanese, and Palestinian delegates face to face for the first time. Even so, hardline Likud Prime Minister **Yitzhak Shamir** refused to yield occupied land."
           ],
           "act": 1,
           "act_title": "Stage 1: The Madrid Peace Conference — How did the Soviet collapse and 1991 Gulf War lead to the Madrid talks?",
           "theme_heading": "The Madrid Peace Conference",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Between 1989 and 1991, changing **superpower policies** in the Middle East followed the **end of the Cold War** and the fall of the **Soviet Union**. Arab hardliners and the PLO lost Moscow’s aid. After Saddam Hussein invaded Kuwait, US involvement in the **Gulf War** (1991) built an Arab front while Arafat lost Gulf funds.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> With huge post-war weight in October 1991, President George H. W. Bush ran the **Madrid Conference** in Spain. Israeli, Palestinian, Jordanian, Syrian, and Lebanese teams met face to face for the first time. Still, hardline Premier Yitzhak Shamir refused to yield land.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Between 1989 and 1991, the end of the **Cold War** and the collapse of the **Soviet Union** transformed superpower strategy across the Middle East. Arab hardliners and the PLO lost their superpower sponsor and diplomatic shield. When Iraq’s **Saddam Hussein** invaded Kuwait, US involvement in the 1991 **Gulf War** built a broad coalition, while Arafat’s backing for Baghdad cost the PLO vital Gulf funding.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Wielding unrivalled post-war leverage in October 1991, US President George H. W. Bush co-sponsored the **Madrid Peace Conference** in Spain. Madrid brought Israeli, Jordanian, Syrian, Lebanese, and Palestinian delegates face to face for the first time. Even so, hardline Likud Prime Minister **Yitzhak Shamir** refused to yield occupied land.</p>",
           "sources": [
             {
               "id": "cme_l12_source_a",
@@ -22600,7 +22592,7 @@ export default {
               }
             ]
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Between 1989 and 1991, changing **superpower policies** in the Middle East followed the **end of the Cold War** and the fall of the **Soviet Union**. Arab hardliners and the PLO lost Moscow’s aid. After Saddam Hussein invaded Kuwait, US involvement in the **Gulf War** (1991) built an Arab front while Arafat lost Gulf funds.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> With huge post-war weight in October 1991, President George H. W. Bush ran the **Madrid Conference** in Spain. Israeli, Palestinian, Jordanian, Syrian, and Lebanese teams met face to face for the first time. Still, hardline Premier Yitzhak Shamir refused to yield land.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Between 1989 and 1991, the end of the **Cold War** and the collapse of the **Soviet Union** transformed superpower strategy across the Middle East. Arab hardliners and the PLO lost their superpower sponsor and diplomatic shield. When Iraq’s **Saddam Hussein** invaded Kuwait, US involvement in the 1991 **Gulf War** built a broad coalition, while Arafat’s backing for Baghdad cost the PLO vital Gulf funding.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Wielding unrivalled post-war leverage in October 1991, US President George H. W. Bush co-sponsored the **Madrid Peace Conference** in Spain. Madrid brought Israeli, Jordanian, Syrian, Lebanese, and Palestinian delegates face to face for the first time. Even so, hardline Likud Prime Minister **Yitzhak Shamir** refused to yield occupied land.</p>",
           "image": "/images/gcse_cold_war/kt3/cw_l11_b4_bush_gorbachev_malta_1989.jpg",
           "image_alt": "Soviet leader Mikhail Gorbachev and US President George H. W. Bush seated across the summit table at Malta in December 1989 as the Cold War ended.",
           "caption": "Soviet leader Mikhail Gorbachev and US President George H. W. Bush at the 1989 Malta Summit. The end of the Cold War and America’s 1991 Gulf War victory left the USA as sole superpower able to press Middle Eastern rivals into peace talks (Public Domain)."
@@ -22608,13 +22600,13 @@ export default {
         {
           "title": "The Secret Oslo Negotiations",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Logjams broke in June 1992 when Israelis elected **Yitzhak Rabin**’s Labour government promising to pause new settlements and chase a peace deal. As official Washington talks dragged before cameras, Foreign Minister Shimon Peres backed quiet talks between Israeli scholars and PLO envoys in **Oslo**, Norway.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Hosted by Norwegian diplomats in country houses across fourteen secret rounds in 1993, both small teams built personal trust away from headlines. Together they drafted a **two-state solution** step: mutual paper recognition first, then Palestinian self-rule starting in **Gaza and Jericho**.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Deadlock eased in June 1992 when Israelis elected the Labour Party led by **Yitzhak Rabin**. Labour campaigned on halting settlement construction and reaching an interim peace deal with the Palestinians. While official Washington talks stalled before reporters, Foreign Minister **Shimon Peres** quietly backed secret backchannel negotiations between Israeli academics and PLO officials in **Oslo**, Norway.",
+            "<span class=\"para-ref\">[2.2]</span> Hosted by Norwegian diplomats in secluded country houses across fourteen secret rounds in 1993, small negotiating teams built rare personal trust completely away from media posturing. Together they drafted a phased five-year bargain: mutual diplomatic recognition on paper first, followed by Palestinian interim self-government beginning in **Gaza and Jericho**."
           ],
           "act": 2,
           "act_title": "Stage 2: The Secret Oslo Negotiations — Why did Rabin and the PLO open secret talks in Oslo, and what was agreed?",
           "theme_heading": "The Secret Oslo Negotiations",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Logjams broke in June 1992 when Israelis elected **Yitzhak Rabin**’s Labour government promising to pause new settlements and chase a peace deal. As official Washington talks dragged before cameras, Foreign Minister Shimon Peres backed quiet talks between Israeli scholars and PLO envoys in **Oslo**, Norway.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Hosted by Norwegian diplomats in country houses across fourteen secret rounds in 1993, both small teams built personal trust away from headlines. Together they drafted a **two-state solution** step: mutual paper recognition first, then Palestinian self-rule starting in **Gaza and Jericho**.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Deadlock eased in June 1992 when Israelis elected the Labour Party led by **Yitzhak Rabin**. Labour campaigned on halting settlement construction and reaching an interim peace deal with the Palestinians. While official Washington talks stalled before reporters, Foreign Minister **Shimon Peres** quietly backed secret backchannel negotiations between Israeli academics and PLO officials in **Oslo**, Norway.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Hosted by Norwegian diplomats in secluded country houses across fourteen secret rounds in 1993, small negotiating teams built rare personal trust completely away from media posturing. Together they drafted a phased five-year bargain: mutual diplomatic recognition on paper first, followed by Palestinian interim self-government beginning in **Gaza and Jericho**.</p>",
           "sources": [
             {
               "id": "cme_l12_source_b",
@@ -22641,7 +22633,7 @@ export default {
             }
           ],
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Logjams broke in June 1992 when Israelis elected **Yitzhak Rabin**’s Labour government promising to pause new settlements and chase a peace deal. As official Washington talks dragged before cameras, Foreign Minister Shimon Peres backed quiet talks between Israeli scholars and PLO envoys in **Oslo**, Norway.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Hosted by Norwegian diplomats in country houses across fourteen secret rounds in 1993, both small teams built personal trust away from headlines. Together they drafted a **two-state solution** step: mutual paper recognition first, then Palestinian self-rule starting in **Gaza and Jericho**.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Deadlock eased in June 1992 when Israelis elected the Labour Party led by **Yitzhak Rabin**. Labour campaigned on halting settlement construction and reaching an interim peace deal with the Palestinians. While official Washington talks stalled before reporters, Foreign Minister **Shimon Peres** quietly backed secret backchannel negotiations between Israeli academics and PLO officials in **Oslo**, Norway.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Hosted by Norwegian diplomats in secluded country houses across fourteen secret rounds in 1993, small negotiating teams built rare personal trust completely away from media posturing. Together they drafted a phased five-year bargain: mutual diplomatic recognition on paper first, followed by Palestinian interim self-government beginning in **Gaza and Jericho**.</p>",
           "concept_widget": {
             "cards": [
               {
@@ -22670,19 +22662,19 @@ export default {
             "eyebrow": "Causes Of The Breakthrough • 1989–1993",
             "title": "Why Superpower Shifts and Secret Oslo Talks Unlocked Peace",
             "placement": "stage",
-            "prose_hash": "b86f10bb1d42"
+            "prose_hash": "ee9539925dd7"
           }
         },
         {
           "title": "The Oslo I Accord & The White House Handshake",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> After exchanging letters of mutual recognition, US President Bill Clinton brought Arafat, Rabin, and Peres together on 13 September 1993. Signing the **Oslo Accords** (**Oslo I Accords**) on the White House lawn, a stiff Rabin shook Arafat’s hand—an image that later won all three the Nobel Peace Prize.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> **1993’s Oslo I Accord** set a **five-year** timetable starting with Israeli troop withdrawals from Gaza and Jericho in May 1994. That step saw **founding the Palestinian National Authority** to run schools, taxes, and police, while delaying hard disputes over Jerusalem, refugees, settlements, and borders for five years.</p>"
+            "<span class=\"para-ref\">[3.1]</span> Days after Israel and the PLO exchanged formal letters of mutual recognition, US President **Bill Clinton** hosted Yitzhak Rabin, Shimon Peres, and Yasser Arafat on **13 September 1993**. After signing the **Oslo Accords** (Oslo I) on the White House lawn, a hesitant Rabin shook Arafat’s hand. Their groundbreaking work won Rabin, Peres, and Arafat the 1994 Nobel Peace Prize.",
+            "<span class=\"para-ref\">[3.2]</span> Oslo I set a **five-year** interim timetable under which Israeli troops withdrew from Gaza and Jericho in May 1994. That pullback established the **Palestinian National Authority** (PNA) to run schools, taxes, and local police as Arafat returned from exile. Crucially, negotiators postponed the hardest final-status issues—Jerusalem, refugees, settlements, and borders—for five years."
           ],
           "act": 3,
           "act_title": "Stage 3: The Oslo I Accord & The White House Handshake — What did Oslo I and setting up the PNA in 1994 change — and leave unsolved?",
           "theme_heading": "The Oslo I Accord & The White House Handshake",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> After exchanging letters of mutual recognition, US President Bill Clinton brought Arafat, Rabin, and Peres together on 13 September 1993. Signing the **Oslo Accords** (**Oslo I Accords**) on the White House lawn, a stiff Rabin shook Arafat’s hand—an image that later won all three the Nobel Peace Prize.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> **1993’s Oslo I Accord** set a **five-year** timetable starting with Israeli troop withdrawals from Gaza and Jericho in May 1994. That step saw **founding the Palestinian National Authority** to run schools, taxes, and police, while delaying hard disputes over Jerusalem, refugees, settlements, and borders for five years.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Days after Israel and the PLO exchanged formal letters of mutual recognition, US President **Bill Clinton** hosted Yitzhak Rabin, Shimon Peres, and Yasser Arafat on **13 September 1993**. After signing the **Oslo Accords** (Oslo I) on the White House lawn, a hesitant Rabin shook Arafat’s hand. Their groundbreaking work won Rabin, Peres, and Arafat the 1994 Nobel Peace Prize.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Oslo I set a **five-year** interim timetable under which Israeli troops withdrew from Gaza and Jericho in May 1994. That pullback established the **Palestinian National Authority** (PNA) to run schools, taxes, and local police as Arafat returned from exile. Crucially, negotiators postponed the hardest final-status issues—Jerusalem, refugees, settlements, and borders—for five years.</p>",
           "sources": [
             {
               "id": "cme_l12_source_c",
@@ -22712,18 +22704,18 @@ export default {
           "image_alt": "Mahmoud Abbas signing the Oslo I Declaration of Principles at the White House desk as Rabin, Clinton, and Arafat applaud on 13 September 1993",
           "caption": "PLO negotiator Mahmoud Abbas signs the Oslo I Declaration of Principles on the White House South Lawn on 13 September 1993 as Israeli Prime Minister Yitzhak Rabin (left), US President Bill Clinton (centre), and PLO Chairman Yasser Arafat (right) look on.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> After exchanging letters of mutual recognition, US President Bill Clinton brought Arafat, Rabin, and Peres together on 13 September 1993. Signing the **Oslo Accords** (**Oslo I Accords**) on the White House lawn, a stiff Rabin shook Arafat’s hand—an image that later won all three the Nobel Peace Prize.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> **1993’s Oslo I Accord** set a **five-year** timetable starting with Israeli troop withdrawals from Gaza and Jericho in May 1994. That step saw **founding the Palestinian National Authority** to run schools, taxes, and police, while delaying hard disputes over Jerusalem, refugees, settlements, and borders for five years.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Days after Israel and the PLO exchanged formal letters of mutual recognition, US President **Bill Clinton** hosted Yitzhak Rabin, Shimon Peres, and Yasser Arafat on **13 September 1993**. After signing the **Oslo Accords** (Oslo I) on the White House lawn, a hesitant Rabin shook Arafat’s hand. Their groundbreaking work won Rabin, Peres, and Arafat the 1994 Nobel Peace Prize.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Oslo I set a **five-year** interim timetable under which Israeli troops withdrew from Gaza and Jericho in May 1994. That pullback established the **Palestinian National Authority** (PNA) to run schools, taxes, and local police as Arafat returned from exile. Crucially, negotiators postponed the hardest final-status issues—Jerusalem, refugees, settlements, and borders—for five years.</p>"
         },
         {
           "title": "Israel-Jordan Peace Treaty & Oslo II",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** governed parts of Gaza and the West Bank, Jordan turned secret links into formal peace. On 26 October 1994, Rabin and King Hussein signed the **Israel-Jordan peace treaty** (**1994**), settling water and border rows as the second Arab peace deal with Israel.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed Oslo II Accords (Oslo II, 1995) in Washington, splitting the West Bank into **Areas A, B, and C**. Palestinian police ran Area A towns and shared Area B villages, while **Area C** kept 73% of land and all Jewish settlements under Israeli control.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** (PNA / PA) began governing parts of Gaza and the West Bank, Jordan moved quickly to turn quiet contacts into open peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed the **Israel-Jordan Peace Treaty** at the Arava border crossing. Settling border and water disputes, it made Jordan only the second Arab state to make peace with Israel.",
+            "<span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed the Interim Agreement (**Oslo II**) in Washington, dividing the West Bank into three distinct administrative categories: **Areas A, B, and C**. Palestinian officials ran Area A cities and shared Area B villages. By contrast, **Area C** left 60% of the West Bank—including Jewish settlements—under full Israeli control."
           ],
           "act": 4,
           "act_title": "Stage 4: Israel-Jordan Peace Treaty & Oslo II — What did the 1994 Jordan Treaty and Oslo II (Areas A, B, and C) establish?",
           "theme_heading": "Israel-Jordan Peace Treaty & Oslo II",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** governed parts of Gaza and the West Bank, Jordan turned secret links into formal peace. On 26 October 1994, Rabin and King Hussein signed the **Israel-Jordan peace treaty** (**1994**), settling water and border rows as the second Arab peace deal with Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed Oslo II Accords (Oslo II, 1995) in Washington, splitting the West Bank into **Areas A, B, and C**. Palestinian police ran Area A towns and shared Area B villages, while **Area C** kept 73% of land and all Jewish settlements under Israeli control.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** (PNA / PA) began governing parts of Gaza and the West Bank, Jordan moved quickly to turn quiet contacts into open peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed the **Israel-Jordan Peace Treaty** at the Arava border crossing. Settling border and water disputes, it made Jordan only the second Arab state to make peace with Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed the Interim Agreement (**Oslo II**) in Washington, dividing the West Bank into three distinct administrative categories: **Areas A, B, and C**. Palestinian officials ran Area A cities and shared Area B villages. By contrast, **Area C** left roughly 73% of the West Bank—including Jewish settlements—under full Israeli control.</p>",
           "sources": [
             {
               "id": "cme_l12_source_d",
@@ -22776,7 +22768,7 @@ export default {
           "image": "/images/cme_plate_israel_jordan_treaty_1994.jpg",
           "image_alt": "King Hussein of Jordan, US President Bill Clinton, and Israeli Prime Minister Yitzhak Rabin at the signing of the Israel–Jordan Peace Treaty in October 1994",
           "caption": "Israeli Prime Minister Yitzhak Rabin (left), US President Bill Clinton (centre), and Jordan’s King Hussein (right) wave at the Arava border crossing on 26 October 1994 after signing the Israel–Jordan Peace Treaty—making Jordan the second Arab state after Egypt to normalise relations with Israel.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** governed parts of Gaza and the West Bank, Jordan turned secret links into formal peace. On 26 October 1994, Rabin and King Hussein signed the **Israel-Jordan peace treaty** (**1994**), settling water and border rows as the second Arab peace deal with Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed Oslo II Accords (Oslo II, 1995) in Washington, splitting the West Bank into **Areas A, B, and C**. Palestinian police ran Area A towns and shared Area B villages, while **Area C** kept 73% of land and all Jewish settlements under Israeli control.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** (PNA / PA) began governing parts of Gaza and the West Bank, Jordan moved quickly to turn quiet contacts into open peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed the **Israel-Jordan Peace Treaty** at the Arava border crossing. Settling border and water disputes, it made Jordan only the second Arab state to make peace with Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed the Interim Agreement (**Oslo II**) in Washington, dividing the West Bank into three distinct administrative categories: **Areas A, B, and C**. Palestinian officials ran Area A cities and shared Area B villages. By contrast, **Area C** left roughly 73% of the West Bank—including Jewish settlements—under full Israeli control.</p>",
           "stage_hook_map": {
             "id": "cme-l11-oslo-areas-map",
             "title": "The 1993–1995 Oslo Accords: Gaza & West Bank Areas A, B & C",
@@ -22837,13 +22829,13 @@ export default {
         {
           "title": "Extremist Violence & The Assassination of Rabin",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Every territorial compromise sparked furious killings from extremists trying to wreck peace. In February 1994, Jewish settler **Baruch Goldstein** gunned down 29 Muslims praying at **Hebron** mosque. **Hamas** and Islamic Jihad hit back with deadly **suicide bus bombings** across Tel Aviv and Jerusalem, draining Israeli trust.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, far-right Israeli protesters called **Rabin** a traitor for trading biblical land. Stepping away from a huge Tel Aviv peace rally on **4 November 1995**, Yitzhak Rabin was shot dead by Israeli extremist **Yigal Amir**. His murder crippled Oslo hopes and left a deep, bitter divide behind.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Every step toward territorial compromise provoked ruthless violence from extremists on both sides determined to derail peace. In February 1994, radical Jewish settler **Baruch Goldstein** murdered 29 Palestinian worshippers inside a Hebron mosque. Hamas and Islamic Jihad retaliated with deadly waves of **suicide bus bombings** across Tel Aviv and Jerusalem, eroding Israeli public trust.",
+            "<span class=\"para-ref\">[5.2]</span> Meanwhile, right-wing religious nationalists branded Rabin a traitor at angry street rallies for ceding biblical land. Leaving a packed Tel Aviv peace rally on **4 November 1995**, Rabin was assassinated by **Yigal Amir**, an Israeli extremist opposed to ceding land. His murder dealt a severe blow to the Oslo peace process and deepened Israeli political divisions."
           ],
           "act": 5,
           "act_title": "Stage 5: Extremist Violence & The Assassination of Rabin — How did Hamas bombings, settler violence, and Rabin’s murder threaten Oslo?",
           "theme_heading": "Extremist Violence & The Assassination of Rabin",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Every territorial compromise sparked furious killings from extremists trying to wreck peace. In February 1994, Jewish settler **Baruch Goldstein** gunned down 29 Muslims praying at **Hebron** mosque. **Hamas** and Islamic Jihad hit back with deadly **suicide bus bombings** across Tel Aviv and Jerusalem, draining Israeli trust.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, far-right Israeli protesters called **Rabin** a traitor for trading biblical land. Stepping away from a huge Tel Aviv peace rally on **4 November 1995**, Yitzhak Rabin was shot dead by Israeli extremist **Yigal Amir**. His murder crippled Oslo hopes and left a deep, bitter divide behind.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Every step toward territorial compromise provoked ruthless violence from extremists on both sides determined to derail peace. In February 1994, radical Jewish settler **Baruch Goldstein** murdered 29 Palestinian worshippers inside a Hebron mosque. Hamas and Islamic Jihad retaliated with deadly waves of **suicide bus bombings** across Tel Aviv and Jerusalem, eroding Israeli public trust.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, right-wing religious nationalists branded Rabin a traitor at angry street rallies for ceding biblical land. Leaving a packed Tel Aviv peace rally on **4 November 1995**, Rabin was assassinated by **Yigal Amir**, an Israeli extremist opposed to ceding land. His murder dealt a severe blow to the Oslo peace process and deepened Israeli political divisions.</p>",
           "sources": [
             {
               "id": "cme_l12_source_e",
@@ -22873,7 +22865,7 @@ export default {
           "image_alt": "Israeli teenagers lighting memorial candles in Tel Aviv after the assassination of Prime Minister Yitzhak Rabin in November 1995",
           "caption": "Shocked Israeli teenagers gather around hundreds of memorial candles at Kings of Israel Square (now Rabin Square) in Tel Aviv after right-wing extremist Yigal Amir assassinated Prime Minister Yitzhak Rabin on 4 November 1995, dealing a devastating blow to the Oslo peace process.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Every territorial compromise sparked furious killings from extremists trying to wreck peace. In February 1994, Jewish settler **Baruch Goldstein** gunned down 29 Muslims praying at **Hebron** mosque. **Hamas** and Islamic Jihad hit back with deadly **suicide bus bombings** across Tel Aviv and Jerusalem, draining Israeli trust.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, far-right Israeli protesters called **Rabin** a traitor for trading biblical land. Stepping away from a huge Tel Aviv peace rally on **4 November 1995**, Yitzhak Rabin was shot dead by Israeli extremist **Yigal Amir**. His murder crippled Oslo hopes and left a deep, bitter divide behind.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Every step toward territorial compromise provoked ruthless violence from extremists on both sides determined to derail peace. In February 1994, radical Jewish settler **Baruch Goldstein** murdered 29 Palestinian worshippers inside a Hebron mosque. Hamas and Islamic Jihad retaliated with deadly waves of **suicide bus bombings** across Tel Aviv and Jerusalem, eroding Israeli public trust.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, right-wing religious nationalists branded Rabin a traitor at angry street rallies for ceding biblical land. Leaving a packed Tel Aviv peace rally on **4 November 1995**, Rabin was assassinated by **Yigal Amir**, an Israeli extremist opposed to ceding land. His murder dealt a severe blow to the Oslo peace process and deepened Israeli political divisions.</p>"
         }
       ],
       "quiz": [
@@ -22990,13 +22982,13 @@ export default {
           "question": "Why did secret talks in Norway succeed where public Washington conferences had stalled?",
           "q": "Why did secret talks in Norway succeed where public Washington conferences had stalled?",
           "options": [
-            "Fourteen quiet country-house rounds built trust away from headlines",
+            "Secluded rounds built personal trust away from media posturing by deferring final disputes",
             "Norwegian diplomats imposed binding borders for East Jerusalem and refugees within two weeks",
             "Bill Clinton forced both delegations to sign Oslo I before exchanging recognition letters",
             "Right-wing Israeli parties joined academic envoys to grant immediate statehood in Area C"
           ],
-          "answer": "Fourteen quiet country-house rounds built trust away from headlines",
-          "a": "Fourteen quiet country-house rounds built trust away from headlines",
+          "answer": "Secluded rounds built personal trust away from media posturing by deferring final disputes",
+          "a": "Secluded rounds built personal trust away from media posturing by deferring final disputes",
           "explanation": "Privacy let negotiators forge mutual recognition and interim self-rule in Gaza and Jericho while postponing thorny final-status issues."
         },
         {
@@ -23019,12 +23011,12 @@ export default {
           "q": "Who were the three leaders jointly awarded the 1994 Nobel Peace Prize for their groundbreaking work on the Oslo Accords?",
           "options": [
             "Bill Clinton, Jimmy Carter, and Anwar Sadat",
-            "Rabin, Peres, and Arafat",
+            "Yitzhak Rabin, Shimon Peres, and Yasser Arafat",
             "Yitzhak Shamir, King Hussein, and Hafez al-Assad",
             "Ariel Sharon, Menachem Begin, and King Hussein"
           ],
-          "answer": "Rabin, Peres, and Arafat",
-          "a": "Rabin, Peres, and Arafat",
+          "answer": "Yitzhak Rabin, Shimon Peres, and Yasser Arafat",
+          "a": "Yitzhak Rabin, Shimon Peres, and Yasser Arafat",
           "explanation": "The award generated controversy worldwide due to Arafat's past guerrilla background and the unresolved nature of the conflict, but celebrated their historic breakthrough toward peace."
         },
         {
@@ -23088,13 +23080,13 @@ export default {
           "question": "How was the territory of the West Bank divided under the September 1995 Interim Agreement (Oslo II / Taba Accord)?",
           "q": "How was the territory of the West Bank divided under the September 1995 Interim Agreement (Oslo II / Taba Accord)?",
           "options": [
-            "Splitting West Bank land into Areas A, B, and C",
+            "Into three distinct administrative categories: Areas A, B, and C",
             "Into two independent sovereign states with concrete walls",
             "Into four equal quadrants administered by NATO peacekeepers",
             "Into a single binational federation governed by the United Nations"
           ],
-          "answer": "Splitting West Bank land into Areas A, B, and C",
-          "a": "Splitting West Bank land into Areas A, B, and C",
+          "answer": "Into three distinct administrative categories: Areas A, B, and C",
+          "a": "Into three distinct administrative categories: Areas A, B, and C",
           "explanation": "Oslo II divided the West Bank: Area A (Palestinian civil & security control; 3% of land, major cities); Area B (Palestinian civil, joint Israeli security; 24%); Area C (full Israeli civil & military control; 73% of land, settlements, roads)."
         },
         {
@@ -23151,11 +23143,11 @@ export default {
           "options": [
             "It accelerated the immediate creation of an independent Palestinian state",
             "It led Jordan to cancel its 1994 peace treaty with Israel",
-            "His murder crippled Oslo hopes and left a deep, bitter divide",
+            "It dealt a severe blow to the Oslo peace process and deepened Israeli political divisions",
             "It prompted the United Nations to take over administration of Gaza"
           ],
-          "answer": "His murder crippled Oslo hopes and left a deep, bitter divide",
-          "a": "His murder crippled Oslo hopes and left a deep, bitter divide",
+          "answer": "It dealt a severe blow to the Oslo peace process and deepened Israeli political divisions",
+          "a": "It dealt a severe blow to the Oslo peace process and deepened Israeli political divisions",
           "explanation": "Rabin's murder by an Israeli extremist dealt a catastrophic psychological blow to the peace process, slowing Oslo's implementation and deepening divisions within Israeli society."
         },
         {
@@ -24272,7 +24264,7 @@ export default {
           "dates": "1989–Oct 1991",
           "question": "How did the Soviet collapse and 1991 Gulf War lead to the Madrid talks?",
           "questionHeading": "How did the Soviet collapse and 1991 Gulf War lead to the Madrid talks?",
-          "prose_hash": "27298dd135"
+          "prose_hash": "653cf05a96"
         },
         {
           "step": 2,
@@ -24298,7 +24290,7 @@ export default {
           "dates": "1992–Aug 1993",
           "question": "Why did Rabin and the PLO open secret talks in Oslo, and what was agreed?",
           "questionHeading": "Why did Rabin and the PLO open secret talks in Oslo, and what was agreed?",
-          "prose_hash": "267709128b"
+          "prose_hash": "abd6f136db"
         },
         {
           "step": 3,
@@ -24324,7 +24316,7 @@ export default {
           "dates": "1993–1994",
           "question": "What did the 1993 Oslo I Accord establish — and leave unresolved?",
           "questionHeading": "What did the 1993 Oslo I Accord establish — and leave unresolved?",
-          "prose_hash": "d4790cb5a3"
+          "prose_hash": "456d627f0c"
         },
         {
           "step": 4,
@@ -24350,7 +24342,7 @@ export default {
           "dates": "1994–Sept 1995",
           "question": "What did the 1994 Jordan Treaty and Oslo II (Areas A, B, and C) establish?",
           "questionHeading": "What did the 1994 Jordan Treaty and Oslo II (Areas A, B, and C) establish?",
-          "prose_hash": "00f09facd8"
+          "prose_hash": "61d1fb47c1"
         },
         {
           "step": 5,
@@ -24376,7 +24368,7 @@ export default {
           "dates": "1994–Nov 1995",
           "question": "How did suicide bombings, Hebron violence, and Rabin’s murder stall peace?",
           "questionHeading": "How did suicide bombings, Hebron violence, and Rabin’s murder stall peace?",
-          "prose_hash": "c09b1ecc5b"
+          "prose_hash": "515cef3047"
         }
       ],
       "slug": "kt3.3-oslo-accords",
@@ -24617,8 +24609,7 @@ export default {
       "hero_image": "/images/cme_new/kt3/cme_l11_banner_oslo_city_hall.jpg",
       "banner_caption": "Twin red-brick towers of Oslo City Hall in Norway, host city of the secret 1993 Oslo diplomatic channel and venue of the 1994 Nobel Peace Prize ceremony.",
       "prologue_audio": "/audio/lessons/cme_new/lesson_12_prologue.mp3",
-      "prologue_voice_label": "Studio Cold-Open · Historian",
-      "narrative_audio_pending": true
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ],
   "exam_blocks": [
@@ -27144,6 +27135,5 @@ export default {
     "curriculum_focus": "Pearson Edexcel GCSE (9–1) History Paper 2 Option P5: Conflict in the Middle East, 1945–95.",
     "disciplinary_threads": "Consequences (2×4m = 8m), Analytical Narrative Causation (8m), and Importance to the Conflict / International Relations (2×8m = 16m).",
     "non_specialist_summary": "This Period Study traces fifty years of Arab-Israeli conflict and diplomacy from the end of the British Mandate and the 1948–49 War, through Suez (1956), the Six-Day War (1967), and Yom Kippur (1973), to Camp David (1978–79), the First Intifada (1987–93), and the Oslo Accords (1993–95), supported by essential 1915–39 Mandate context. Paper 2 rewards precise chronological sequencing across causal links ('Explain an analytical narrative') and explicit focus on why events mattered for superpower involvement, regional stability, or peace negotiations."
-  },
-  "narrative_audio_pending": true
+  }
 };

@@ -5,21 +5,21 @@
     "lesson_1": [
       {
         "stage": 1,
-        "prose_hash": "cae280f648",
-        "prose_fp": "549723ce",
+        "prose_hash": "10c60c037e",
+        "prose_fp": "fe8a5b04",
         "question_hash": "5a1d775561",
         "passage": [
           {
             "hint": "Wilhelm's personal rule",
-            "bullet": "When twenty-nine-year-old Kaiser Wilhelm II took the throne in 1888."
+            "bullet": "Wilhelm II dismissed Bismarck in 1890 → ruled directly with impulsive speeches and military display"
           },
           {
             "hint": "Kaiser's vast powers",
-            "bullet": "Born with a damaged left arm, he wore smart military coats and gave loud speeches."
+            "bullet": "The imperial constitution let Wilhelm choose the Chancellor and command troops → parliament could not pick ministers"
           },
           {
             "hint": "Prussian upper house",
-            "bullet": "In 1890, Wilhelm sacked veteran Chancellor Otto von Bismarck so."
+            "bullet": "Although men over twenty-five elected the Reichstag → conservative Prussia led the Bundesrat and could veto bills"
           }
         ],
         "context": [
@@ -46,25 +46,25 @@
             "stem": "While all men over twenty-five elected the ____________, the Prussian-led ____________ could veto any democratic bills."
           }
         ],
-        "watch_out": "Germany was not an absolute monarchy—men over twenty-five voted for the Reichstag."
+        "watch_out": "Germany was not an absolute monarchy—men over twenty-five voted for the Reichstag, though the Kaiser and Bundesrat held real power."
       },
       {
         "stage": 2,
-        "prose_hash": "b7e38a39fb",
-        "prose_fp": "1305345c",
+        "prose_hash": "e8a5415927",
+        "prose_fp": "b8052bff",
         "question_hash": "338e7af40d",
         "passage": [
           {
             "hint": "Steel and chemicals",
-            "bullet": "From 1890 to 1914, Germany went through rapid industrialisation on a giant scale."
+            "bullet": "Firms like Krupp and Siemens drove rapid industrialisation → Germany produced twice Britain's steel by 1914"
           },
           {
             "hint": "Rich Junker elites",
-            "bullet": "Giant firms such as Krupp in Essen and Siemens in Berlin led Europe in steel, electrical power."
+            "bullet": "Wealthy factory owners and Prussian Junkers guarded low taxes → blocked reforms that threatened their wealth"
           },
           {
             "hint": "Harsh factory life",
-            "bullet": "By 1914, German blast furnaces poured twice as much steel as Britain."
+            "bullet": "Workers endured twelve-hour shifts and cramped city flats → demanded fairer wages, shorter hours, and a political voice"
           }
         ],
         "context": [
@@ -95,21 +95,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "83edf7ed1d",
-        "prose_fp": "3115b330",
+        "prose_hash": "2f38a18deb",
+        "prose_fp": "d0fd0290",
         "question_hash": "be3f85b813",
         "passage": [
           {
             "hint": "Rising socialist party",
-            "bullet": "Factory growth swelled the Social Democratic Party, known as the SPD."
+            "bullet": "Led by August Bebel, the SPD won union backing → campaigned for higher wages and parliamentary government"
           },
           {
             "hint": "1912 election breakthrough",
-            "bullet": "Led by former woodturner August Bebel, the SPD pushed for fair wages, shorter shifts."
+            "bullet": "One in three voters backed the SPD in 1912 → won 110 seats as the largest Reichstag party"
           },
           {
             "hint": "Alarmed royal elites",
-            "bullet": "Trade union rolls passed three million, giving workers united power."
+            "bullet": "Wilhelm II called socialists unpatriotic enemies → conservative elites feared Germany was sliding toward democracy"
           }
         ],
         "context": [
@@ -136,25 +136,25 @@
             "stem": "Because over three million ____________ backed the SPD, conservative elites feared Germany was sliding toward ____________."
           }
         ],
-        "watch_out": "Although the SPD won the most Reichstag seats in 1912."
+        "watch_out": "Although the SPD won the most Reichstag seats in 1912, they could not form a government without the Kaiser's backing."
       },
       {
         "stage": 4,
-        "prose_hash": "c72eed5ad0",
-        "prose_fp": "f197f8b0",
+        "prose_hash": "edc9a094a2",
+        "prose_fp": "60ad80f7",
         "question_hash": "801e37cecb",
         "passage": [
           {
             "hint": "Army above civilians",
-            "bullet": "To hold back socialist demands, Wilhelm leaned hard on Prussian militarism."
+            "bullet": "Prussian militarism let officers outrank politicians → the 1913 Zabern Affair proved the Kaiser shielded the army"
           },
           {
             "hint": "World policy ambition",
-            "bullet": "Across Germany, army officers outranked elected leaders at court, schoolboys marched on feast days."
+            "bullet": "Wilhelm demanded colonies under Weltpolitik → hoped patriotic pride would unite voters against socialism at home"
           },
           {
             "hint": "Encircled by rivals",
-            "bullet": "The 1913 Zabern Affair showed officers could insult townsfolk."
+            "bullet": "Challenges over Morocco in 1905 and 1911 backfired → pushed Britain, France, and Russia into the Triple Entente"
           }
         ],
         "context": [
@@ -185,21 +185,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "e9b317b201",
-        "prose_fp": "aee6865a",
+        "prose_hash": "6437b170ee",
+        "prose_fp": "e455e937",
         "question_hash": "a5086bbfda",
         "passage": [
           {
             "hint": "Five Navy Laws",
-            "bullet": "The core plank of Weltpolitik was Admiral Alfred von Tirpitz’s fleet drive."
+            "bullet": "Admiral Tirpitz passed five Navy Laws between 1898 and 1912 → built modern battleships backed by the Navy League"
           },
           {
             "hint": "British naval race",
-            "bullet": "Starting with the First Navy Law 1898 and Second Navy Law 1900."
+            "bullet": "Britain launched HMS Dreadnought in 1906 and outbuilt Germany → turned London into a suspicious naval rival"
           },
           {
             "hint": "Five billion debt",
-            "bullet": "Backed by the million-strong Navy League, fleet plans delighted steel bosses and thrilled flag-wavers."
+            "bullet": "Warship spending pushed debt to five billion marks by 1913 → forced Wilhelm to ask the SPD for taxes"
           }
         ],
         "context": [
@@ -232,21 +232,21 @@
     "lesson_2": [
       {
         "stage": 1,
-        "prose_hash": "df7dfefa91",
-        "prose_fp": "70616385",
+        "prose_hash": "b1e2e32a48",
+        "prose_fp": "7307daf2",
         "question_hash": "bb7131f0f2",
         "passage": [
           {
             "hint": "Heavy trench losses",
-            "bullet": "Proud cheers in August 1914 soon died as the First World War sank into bloody trench deadlock."
+            "bullet": "Two million German soldiers died and four million were wounded → deep war weariness gripped factories and homes"
           },
           {
             "hint": "British naval blockade",
-            "bullet": "Over two million German troops died and four million suffered wounds."
+            "bullet": "Britain's North Sea blockade cut food and fertiliser imports → caused the freezing 1916–17 Turnip Winter"
           },
           {
             "hint": "Debt and starvation",
-            "bullet": "At home, deep war weariness spread as plants switched from coats and shoes to shells."
+            "bullet": "Debt tripled to 150 billion marks → starvation and 1918 flu killed over four hundred thousand civilians"
           }
         ],
         "context": [
@@ -277,21 +277,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "b2ebf2f4de",
-        "prose_fp": "f83dfcfc",
+        "prose_hash": "6494c750e8",
+        "prose_fp": "2bc82b1a",
         "question_hash": "b12ca2206b",
         "passage": [
           {
             "hint": "Suicidal fleet order",
-            "bullet": "By autumn 1918, Allied tanks and fresh US troops drove German lines backward on the Western Front."
+            "bullet": "Naval admirals ordered a hopeless final battle in October 1918 → Wilhelmshaven sailors put out boilers and refused"
           },
           {
             "hint": "Kiel Mutiny spreads",
-            "bullet": "General Erich Ludendorff owned up privately to defeat, urging civilian ministers to seek peace."
+            "bullet": "Sailors launched the 1918 Kiel Mutiny → freed comrades, disarmed officers, and hoisted red flags"
           },
           {
             "hint": "Councils seize cities",
-            "bullet": "Yet in late October."
+            "bullet": "Workers' and soldiers' councils took Hamburg, Cologne, and Munich → Bavaria declared a republic on 7 November"
           }
         ],
         "context": [
@@ -322,21 +322,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "99b506be10",
-        "prose_fp": "8aa81e09",
+        "prose_hash": "85a9aec276",
+        "prose_fp": "7df63db1",
         "question_hash": "62b2b77395",
         "passage": [
           {
             "hint": "Berlin general strike",
-            "bullet": "On 9 November 1918, huge crowds of striking workers filled central Berlin beside mutinous troops."
+            "bullet": "Hundreds of thousands of strikers and mutinous troops filled Berlin on 9 November → generals refused to fight them"
           },
           {
             "hint": "Kaiser flees abroad",
-            "bullet": "At Spa headquarters."
+            "bullet": "Chancellor Prince Max announced Wilhelm II's abdication → the Kaiser fled by train to lifelong exile in Holland"
           },
           {
             "hint": "Republic proclaimed first",
-            "bullet": "Without waiting for his signature, Chancellor Prince Max von Baden declared the abdication of Kaiser Wilhelm II."
+            "bullet": "SPD politician Philipp Scheidemann proclaimed a German Republic → beat communist Karl Liebknecht by just two hours"
           }
         ],
         "context": [
@@ -367,21 +367,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "461a4b9cdf",
-        "prose_fp": "8a52daa6",
+        "prose_hash": "0fcc85050e",
+        "prose_fp": "ad03a12f",
         "question_hash": "0a366a3d41",
         "passage": [
           {
             "hint": "Signing the armistice",
-            "bullet": "Two days after the Kaiser fled."
+            "bullet": "Civilian Matthias Erzberger signed the armistice on 11 November 1918 → starving armies could no longer hold the front"
           },
           {
             "hint": "Generals hide defeat",
-            "bullet": "Germany had no choice left."
+            "bullet": "Because Allied troops had not entered Germany → Hindenburg and Ludendorff invented the stab in the back myth"
           },
           {
             "hint": "November Criminals slur",
-            "bullet": "At eleven o’clock on 11 November, guns fell silent."
+            "bullet": "Right-wing nationalists mocked Ebert's ministers as November Criminals → claimed socialists and Jews betrayed an undefeated army"
           }
         ],
         "context": [
@@ -412,21 +412,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "372ac94526",
-        "prose_fp": "2999fc53",
+        "prose_hash": "4a8116f207",
+        "prose_fp": "c3e23463",
         "question_hash": "effa31864d",
         "passage": [
           {
             "hint": "Ebert-Groener Pact",
-            "bullet": "Faced with street riots and bare larders, Friedrich Ebert struck fast deals to steady Germany."
+            "bullet": "General Groener promised army backing against communists → Ebert agreed to protect traditional army officers' authority"
           },
           {
             "hint": "Eight-hour work deal",
-            "bullet": "In the secret Ebert-Groener Pact."
+            "bullet": "Ebert promised trade unions an eight-hour working day → calmed factory unrest before January 1919 elections"
           },
           {
             "hint": "Assembly at Weimar",
-            "bullet": "Ebert also granted trade unions an eight-hour working day to calm factory hands."
+            "bullet": "Women voted nationally for the first time → moderate parties won three-quarters and met safely in Weimar"
           }
         ],
         "context": [
@@ -459,21 +459,21 @@
     "lesson_3": [
       {
         "stage": 1,
-        "prose_hash": "51563a4d54",
-        "prose_fp": "101f5bca",
+        "prose_hash": "9d35fdc9c3",
+        "prose_fp": "a53806ea",
         "question_hash": "912a6a716d",
         "passage": [
           {
             "hint": "World-leading freedoms",
-            "bullet": "Signed in August 1919, the Weimar Constitution rank-listed among Europe’s freest charters."
+            "bullet": "Men and women aged twenty and over voted → gained free speech, religious freedom, and an elected President"
           },
           {
             "hint": "Proportional representation",
-            "bullet": "All men and women aged twenty and over could vote, winning free speech, faith rights."
+            "bullet": "Seats matched exact vote shares → tiny extremist groups forced nine weak coalitions between 1919 and 1923"
           },
           {
             "hint": "Emergency Article 48",
-            "bullet": "Power sat split between an elected President, serving seven-year terms, and a Chancellor who needed Reichstag backing."
+            "bullet": "Article 48 allowed the President to suspend democracy → let leaders pass laws without Reichstag votes"
           }
         ],
         "context": [
@@ -504,21 +504,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "5155407a85",
-        "prose_fp": "64d0e8ce",
+        "prose_hash": "6e5bad4946",
+        "prose_fp": "350b1c78",
         "question_hash": "11ddcf3968",
         "passage": [
           {
             "hint": "Unfair dictated peace",
-            "bullet": "On 28 June 1919, German ministers signed the Treaty of Versailles with zero chance to bargain."
+            "bullet": "Germans called Versailles a Diktat signed without talks → lost thirteen per cent of land and all colonies"
           },
           {
             "hint": "Armed forces slashed",
-            "bullet": "Its territorial terms cut thirteen per cent of German soil and took all overseas colonies."
+            "bullet": "The army fell to 100,000 men with zero tanks or planes → the Rhineland border was demilitarised"
           },
           {
             "hint": "War guilt and bill",
-            "bullet": "Alsace-Lorraine returned to France, while the Polish Corridor cut East Prussia away from Berlin."
+            "bullet": "Article 231 forced sole war guilt onto Germany → justified huge £6.6 billion reparations set in 1921"
           }
         ],
         "context": [
@@ -549,21 +549,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "5d9e240a14",
-        "prose_fp": "756ca5b1",
+        "prose_hash": "a5b7a6e235",
+        "prose_fp": "a9f499fc",
         "question_hash": "e1e1997e4f",
         "passage": [
           {
             "hint": "Communist Spartacist rising",
-            "bullet": "Fierce political uprisings battered the young state from left and right."
+            "bullet": "Luxemburg and Liebknecht seized Berlin's press district in January 1919 → right-wing Freikorps crushed and murdered them"
           },
           {
             "hint": "Right-wing Kapp Putsch",
-            "bullet": "In January 1919, Rosa Luxemburg and Karl Liebknecht led the communist Spartacist Uprising."
+            "bullet": "Five thousand armed veterans seized Berlin under Wolfgang Kapp in March 1920 → army generals refused to fire"
           },
           {
             "hint": "Workers save Berlin",
-            "bullet": "Short of loyal troops, Ebert used the Freikorps, tough anti-red war veterans."
+            "bullet": "A massive Berlin workers' general strike cut power and water → collapsed Kapp's rebellion in four days"
           }
         ],
         "context": [
@@ -594,21 +594,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "e29c584c58",
-        "prose_fp": "c627b6b3",
+        "prose_hash": "81cd3a9f9f",
+        "prose_fp": "8f122047",
         "question_hash": "bdc7eaea33",
         "passage": [
           {
             "hint": "Ruhr invasion 1923",
-            "bullet": "In January 1923, Germany missed timber and coal reparations."
+            "bullet": "Sixty thousand French and Belgian troops seized the Ruhr in January 1923 → Germany had missed coal payments"
           },
           {
             "hint": "Printing worthless money",
-            "bullet": "Sixty thousand French and Belgian troops marched into Germany’s."
+            "bullet": "Berlin paid striking Ruhr workers by printing trillions of paper marks → sparked runaway 1923 hyperinflation"
           },
           {
             "hint": "Savers lose everything",
-            "bullet": "Unable to fight, Weimar ordered workers into \"passive resistance\"."
+            "bullet": "Bread hit 200 billion marks by November → pensioners and middle-class savers lost everything and blamed Weimar"
           }
         ],
         "context": [
@@ -639,21 +639,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "11c1e231a3",
-        "prose_fp": "bf6e5465",
+        "prose_hash": "889e1699f1",
+        "prose_fp": "3d4d0604",
         "question_hash": "fde3cd6351",
         "passage": [
           {
             "hint": "Munich Beer Hall",
-            "bullet": "Hoping Weimar would fall at peak hyperinflation, Adolf Hitler struck on 8 November 1923."
+            "bullet": "Hitler and Ludendorff stormed a Munich beer hall on 8 November 1923 → forced Bavarian leaders at gunpoint"
           },
           {
             "hint": "Gunfire at Odeonsplatz",
-            "bullet": "With armed SA thugs and war hero General Ludendorff, Hitler stormed a Munich beer hall."
+            "bullet": "Released leaders alerted police → Bavarian police fired on marching Nazis, killing sixteen rebels and jailing Hitler"
           },
           {
             "hint": "Treason trial boost",
-            "bullet": "At gunpoint, he forced Bavarian chiefs Gustav von Kahr and Otto von."
+            "bullet": "Sympathetic judges gave Hitler a national platform and light nine-month term → he wrote Mein Kampf and turned to votes"
           }
         ],
         "context": [
@@ -686,21 +686,21 @@
     "lesson_4": [
       {
         "stage": 1,
-        "prose_hash": "3ae4cc2fc0",
-        "prose_fp": "76fe8c47",
+        "prose_hash": "7db806980f",
+        "prose_fp": "ef0f6a6f",
         "question_hash": "ddc26fbe02",
         "passage": [
           {
             "hint": "Ending Ruhr strike",
-            "bullet": "In August 1923, realistic leader Gustav Stresemann became Chancellor in Germany’s darkest hour."
+            "bullet": "Chancellor Gustav Stresemann halted Ruhr passive resistance in 1923 → resumed reparations talks to calm foreign anger"
           },
           {
             "hint": "Launching the Rentenmark",
-            "bullet": "After one hundred days as Chancellor, he served as Foreign Minister until dying in 1929."
+            "bullet": "Stresemann and Hjalmar Schacht scrapped paper marks in November 1923 → issued the strictly limited Rentenmark"
           },
           {
             "hint": "New permanent currency",
-            "bullet": "Leading fast economic recovery, Stresemann made the brave choice to halt Ruhr strikes and restart reparations talks."
+            "bullet": "Replaced by the Reichsmark in 1924 → halted hyperinflation instantly, though wiped-out savings stayed lost"
           }
         ],
         "context": [
@@ -731,21 +731,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "6a6a0fa3a7",
-        "prose_fp": "214e4a77",
+        "prose_hash": "2e8faf5a5b",
+        "prose_fp": "aae690ea",
         "question_hash": "740ae888f0",
         "passage": [
           {
             "hint": "1924 Dawes Plan",
-            "bullet": "To restart German plants, Stresemann struck the Dawes Plan in 1924 with US banker Charles Dawes."
+            "bullet": "The 1924 Dawes Plan cut yearly bills and cleared French troops → brought 800 million gold marks in US loans"
           },
           {
             "hint": "1929 Young Plan",
-            "bullet": "Yearly bills fell, French troops left the Ruhr, and US banks lent Germany 800 million gold marks."
+            "bullet": "The 1929 Young Plan cut total reparations from £6.6 billion to £2 billion → stretched payments until 1988"
           },
           {
             "hint": "Dancing on a volcano",
-            "bullet": "By 1928, foreign loans built new plants, homes, and schools, lifting output past 1913 levels."
+            "bullet": "Foreign loans lifted industry past 1913 output → yet Stresemann warned short-term US loans could vanish overnight"
           }
         ],
         "context": [
@@ -776,21 +776,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "8a366db009",
-        "prose_fp": "ffc7a911",
+        "prose_hash": "2090939526",
+        "prose_fp": "7fe9b95f",
         "question_hash": "64f77f55fc",
         "passage": [
           {
             "hint": "1925 Locarno Pact",
-            "bullet": "Alongside cash rescue, Stresemann won Germany’s international rehabilitation through patient talks."
+            "bullet": "Germany voluntarily accepted western borders with France and Belgium at Locarno → earned Stresemann the 1926 Nobel Peace Prize"
           },
           {
             "hint": "League of Nations",
-            "bullet": "In the 1925 Locarno Pact, Germany freely accepted its western Versailles lines with France and Belgium."
+            "bullet": "Germany joined the League of Nations in September 1926 → won a permanent seat on its top Council"
           },
           {
             "hint": "Kellogg-Briand Pact",
-            "bullet": "Cleverly, Stresemann gave no pledge on eastern lines with Poland, leaving peaceful talks open."
+            "bullet": "Sixty-one nations signed the 1928 Kellogg-Briand Pact rejecting war → Nazi Reichstag seats shrank to just twelve"
           }
         ],
         "context": [
@@ -821,21 +821,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "b92ce12021",
-        "prose_fp": "ef67a72e",
+        "prose_hash": "a87346ca26",
+        "prose_fp": "514a84d4",
         "question_hash": "0e98602a17",
         "passage": [
           {
             "hint": "Modern Bauhaus design",
-            "bullet": "Freed from the Kaiser’s tight censors, Weimar culture burst into bold new forms."
+            "bullet": "Freed from strict censorship, Walter Gropius's Bauhaus → created clean glass, steel, and concrete designs worldwide"
           },
           {
             "hint": "World-famous UFA films",
-            "bullet": "Builder Walter Gropius led the Bauhaus architecture movement in Weimar and Dessau."
+            "bullet": "German UFA studios stunned audiences worldwide → directors like Fritz Lang created Metropolis in 1927"
           },
           {
             "hint": "Cabaret and New Women",
-            "bullet": "Turning away from heavy imperial stone, Bauhaus used clean glass, steel."
+            "bullet": "Berlin cabaret clubs played jazz and satire → urban New Women bobbed hair, worked offices, and lived independently"
           }
         ],
         "context": [
@@ -866,21 +866,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "2252494e1c",
-        "prose_fp": "a6f5bb5e",
+        "prose_hash": "4816cbb7ab",
+        "prose_fp": "7f522825",
         "question_hash": "cf0bed21c2",
         "passage": [
           {
             "hint": "Conservative moral backlash",
-            "bullet": "Beneath Berlin’s bright \"Golden Twenties\", angry traditionalist opposition simmered in small towns and villages."
+            "bullet": "Churches and the DNVP condemned jazz, cabaret, and Bauhaus as un-German decay → wanted women kept at home"
           },
           {
             "hint": "Monarchist president elected",
-            "bullet": "Churches, war veterans, and right-wing groups like the DNVP attacked cabaret, jazz."
+            "bullet": "Voters elected monarchist Field Marshal Hindenburg President in 1925 → kept a leader who disliked democracy"
           },
           {
             "hint": "Farmers and 1929 shock",
-            "bullet": "Traditionalists also hated the \"New Woman\", claiming wives belonged strictly at home."
+            "bullet": "Falling food prices indebted farmers from 1927 → Stresemann's October 1929 death left Weimar exposed to crisis"
           }
         ],
         "context": [
@@ -913,21 +913,21 @@
     "lesson_5": [
       {
         "stage": 1,
-        "prose_hash": "b371cebe4d",
-        "prose_fp": "f2cd0bea",
+        "prose_hash": "2d1cb8f426",
+        "prose_fp": "cd7a2dd2",
         "question_hash": "505f9b7dd7",
         "passage": [
           {
             "hint": "New York crash",
-            "bullet": "Three weeks after Gustav Stresemann died, his warning about \"dancing on a volcano\" came true."
+            "bullet": "The October 1929 Wall Street Crash sparked the Great Depression → panicked US banks demanded cash back fast"
           },
           {
             "hint": "Ninety-day loan recalls",
-            "bullet": "In October 1929, share prices crashed in New York in the Wall Street Crash."
+            "bullet": "US banks gave German firms ninety days to repay Dawes loans → hit loan-dependent Germany hardest in Europe"
           },
           {
             "hint": "Exports and output plunge",
-            "bullet": "Panicked US banks demanded cash back fast."
+            "bullet": "Foreign tariff walls blocked German steel and chemicals → industrial production fell over forty per cent by 1932"
           }
         ],
         "context": [
@@ -954,25 +954,25 @@
             "stem": "As rival nations raised ____________ walls, German industrial output plunged by more than ____________ per cent."
           }
         ],
-        "watch_out": "The Wall Street Crash started in America."
+        "watch_out": "The Wall Street Crash started in America, yet hit Germany harder than Britain or France because Germany relied on US loans."
       },
       {
         "stage": 2,
-        "prose_hash": "053f7b83e9",
-        "prose_fp": "d23cf5be",
+        "prose_hash": "f61532f43d",
+        "prose_fp": "839e0ba0",
         "question_hash": "51c5dccbb9",
         "passage": [
           {
             "hint": "Danat Bank collapse",
-            "bullet": "Panic deepened into major bank failures in July 1931 when the giant Danat Bank collapsed."
+            "bullet": "The giant Danat Bank collapsed in July 1931 → panicked queues wiped out small shops and middle-class savings again"
           },
           {
             "hint": "Six million jobless",
-            "bullet": "Fearful savers queued down Berlin streets to pull cash out."
+            "bullet": "Factory closures pushed unemployment to 6 million by early 1932 → nearly one in three workers lost jobs"
           },
           {
             "hint": "Evictions and shantytowns",
-            "bullet": "Having lost savings in 1923 hyperinflation, middle-class Germans saw remaining security vanish twice over."
+            "bullet": "Unpaid rent forced families into parks and makeshift shantytowns → thousands queued hours at charity soup kitchens"
           }
         ],
         "context": [
@@ -1003,21 +1003,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "3b8e6f9793",
-        "prose_fp": "e73de52b",
+        "prose_hash": "4bba4e0d83",
+        "prose_fp": "4140c6b2",
         "question_hash": "4e07e42329",
         "passage": [
           {
             "hint": "Müller coalition breaks",
-            "bullet": "Germany’s Weimar governments failed badly to deal with the Depression."
+            "bullet": "SPD Chancellor Hermann Müller resigned in March 1930 → partners split over cutting or funding jobless benefits"
           },
           {
             "hint": "Brüning's harsh cuts",
-            "bullet": "In March 1930, SPD chief Hermann Müller led the last cabinet with a Reichstag majority."
+            "bullet": "Without a Reichstag majority, Chancellor Heinrich Brüning raised taxes and slashed benefits → feared repeating 1923 inflation"
           },
           {
             "hint": "Hated Hunger Chancellor",
-            "bullet": "When joblessness emptied insurance funds."
+            "bullet": "Brüning's cuts shrank spending and worsened unemployment → earned him public hatred as the Hunger Chancellor"
           }
         ],
         "context": [
@@ -1048,21 +1048,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "26db6fa13a",
-        "prose_fp": "56869ef6",
+        "prose_hash": "a75a97f6fc",
+        "prose_fp": "c58a7517",
         "question_hash": "346253814b",
         "passage": [
           {
             "hint": "Rule by decree",
-            "bullet": "When the Reichstag voted down Brüning’s budget in July 1930, he used President Hindenburg’s decree powers instead."
+            "bullet": "When parliament rejected Brüning's 1930 budget → Hindenburg passed laws using Article 48 emergency decrees"
           },
           {
             "hint": "Reichstag sidelined",
-            "bullet": "From 1930 to 1932, democracy slid into rule by reliance on Article 48."
+            "bullet": "Article 48 decrees soared from five in 1930 to sixty-six in 1932 → parliament met only thirteen days"
           },
           {
             "hint": "Unelected aristocratic rulers",
-            "bullet": "Presidential decrees jumped from five in 1930 to forty-four in 1931 and sixty-six in 1932."
+            "bullet": "Hindenburg sacked Brüning in May 1932 → appointed unelected insiders Franz von Papen and Kurt von Schleicher"
           }
         ],
         "context": [
@@ -1093,21 +1093,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "3b7221756f",
-        "prose_fp": "26f5a6d1",
+        "prose_hash": "730e2e8420",
+        "prose_fp": "8fefb602",
         "question_hash": "03d367c2e2",
         "passage": [
           {
             "hint": "Trust collapses completely",
-            "bullet": "As four cabinets failed to reopen plants or save farms, public faith in Weimar parties died."
+            "bullet": "Four failed cabinets lost middle-class and worker trust → voters saw moderate parties as helpless talking shops"
           },
           {
             "hint": "Weekly street battles",
-            "bullet": "Struggling shopkeepers, indebted farmers, and hungry city hands decided talking-shop MPs cared nothing for pain."
+            "bullet": "Nazi SA stormtroopers and communist Red Front fighters fought weekly → turned German towns into violent battlegrounds"
           },
           {
             "hint": "Extremists win majority",
-            "bullet": "Street fights raged weekly between Nazi SA stormtroopers and Communist Red Front fighters across German towns."
+            "bullet": "Nazi seats jumped from 12 to 107 in 1930 → by July 1932 Nazis and Communists held over half"
           }
         ],
         "context": [
@@ -1140,21 +1140,21 @@
     "lesson_6": [
       {
         "stage": 1,
-        "prose_hash": "d6a40497a9",
-        "prose_fp": "488509c9",
+        "prose_hash": "d1fca31368",
+        "prose_fp": "f6d1bff4",
         "question_hash": "30450e4478",
         "passage": [
           {
             "hint": "Hitler's dramatic speeches",
-            "bullet": "Amid Great Depression misery, the appeal of Adolf Hitler became the Nazi Party’s strongest weapon."
+            "bullet": "As a First World War veteran, Hitler spoke with fierce emotion → blamed Versailles, Weimar, communists, and Jews"
           },
           {
             "hint": "25-Point Programme",
-            "bullet": "Unlike stiff Berlin ministers, Hitler spoke with raw passion as a wartime corporal."
+            "bullet": "The 1920 25-Point Programme mixed nationalism and social aid → vowed to scrap Versailles and boost pensions"
           },
           {
             "hint": "Flexible Work and Bread",
-            "bullet": "He blamed Versailles, Weimar leaders, reds, and Jews while promising proud national revival."
+            "bullet": "Hitler softened anti-business points in 1928 to win donors → promised Work and Bread to almost everyone"
           }
         ],
         "context": [
@@ -1185,21 +1185,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "227ea1deb1",
-        "prose_fp": "cac8e11c",
+        "prose_hash": "bc593c3262",
+        "prose_fp": "3e4425db",
         "question_hash": "f7583e1b20",
         "passage": [
           {
             "hint": "Bold symbols over texts",
-            "bullet": "Turning Hitler’s voice into votes was the work of propaganda under Goebbels."
+            "bullet": "Appointed in 1929, Joseph Goebbels replaced dense manifestos → flooded towns with swastika posters and newsreels"
           },
           {
             "hint": "Tailored vague promises",
-            "bullet": "Named propaganda chief in 1929, Joseph Goebbels knew desperate voters ignored long leaflets and followed bold images."
+            "bullet": "Goebbels tailored messages to each group → promised jobs to workers, family values in towns, farm relief in villages"
           },
           {
             "hint": "1932 flying campaign",
-            "bullet": "Local branches flooded streets with striking swastika posters, cheap papers, loudspeakers, and cinema newsreels."
+            "bullet": "Goebbels chartered a plane for Hitler Over Germany → visited fifty cities in fifteen days to show modern energy"
           }
         ],
         "context": [
@@ -1230,21 +1230,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "c5fcb3224a",
-        "prose_fp": "206b5cda",
+        "prose_hash": "11fa455561",
+        "prose_fp": "bc6ce4bd",
         "question_hash": "b32140d8eb",
         "passage": [
           {
             "hint": "400,000 brownshirts",
-            "bullet": "Equally crucial was the two-sided role of the SA, or brownshirt Stormtroopers under Ernst Röhm."
+            "bullet": "Ernst Röhm's SA grew to 400,000 brownshirts by 1932 → gave jobless youths free uniforms, beds, and hot soup"
           },
           {
             "hint": "Order and brass bands",
-            "bullet": "By 1932, four hundred thousand men filled SA ranks."
+            "bullet": "Crisp marches with brass bands showed strength and discipline → impressed fearful conservatives craving order"
           },
           {
             "hint": "Ruthless street terror",
-            "bullet": "Taking in jobless youths and veterans, the SA gave free uniforms, hostel beds, and hot soup."
+            "bullet": "Armed SA thugs smashed rival SPD and KPD meetings → killed nearly one hundred Germans in July 1932 alone"
           }
         ],
         "context": [
@@ -1275,21 +1275,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "f1fc7bc3f8",
-        "prose_fp": "13b959aa",
+        "prose_hash": "b5da48a4c4",
+        "prose_fp": "e320fd66",
         "question_hash": "38397ff220",
         "passage": [
           {
             "hint": "Protestant middle class",
-            "bullet": "Unlike rivals tied to one class, different social groups backed the Nazis by 1932."
+            "bullet": "Shopkeepers, teachers, and clerks formed core Nazi support → feared poverty and hated Berlin's modern cabaret"
           },
           {
             "hint": "Farmers and big bosses",
-            "bullet": "Their core strength lay with Protestant middle classes—shopkeepers, clerks, and teachers fearing ruin and hating Berlin cabaret."
+            "bullet": "Indebted farmers backed Blood and Soil promises → industrialists like Fritz Thyssen funded Hitler to crush unions"
           },
           {
             "hint": "Who resisted most",
-            "bullet": "Indebted northern farmers backed Hitler too after he praised rural \"Blood and Soil\" and promised farm tariffs."
+            "bullet": "Unionised workers stayed loyal to SPD or KPD → devout Catholics and Marxists resisted Nazi votes strongest"
           }
         ],
         "context": [
@@ -1316,25 +1316,25 @@
             "stem": "Despite Nazi gains among non-union workers, devout ____________ and committed ____________ resisted the Nazi tide."
           }
         ],
-        "watch_out": "Even at their 1932 election peak."
+        "watch_out": "Even at their 1932 election peak, Nazis never won a majority—over sixty per cent of Germans still voted for other parties."
       },
       {
         "stage": 5,
-        "prose_hash": "9b9b336cab",
-        "prose_fp": "d5c49fdf",
+        "prose_hash": "007b36e9d0",
+        "prose_fp": "1e3ade71",
         "question_hash": "4828a50835",
         "passage": [
           {
             "hint": "Surging Communist seats",
-            "bullet": "The Nazis were not alone in gaining votes during the slump."
+            "bullet": "Ernst Thälmann's Communist KPD jumped from 54 seats in 1928 to 100 in November 1932 → drew bitter jobless miners"
           },
           {
             "hint": "Red fear helps Hitler",
-            "bullet": "Led by Ernst Thälmann."
+            "bullet": "KPD threats to seize land and factories scared farms and boardrooms → Hitler posed as Germany's shield against Bolshevism"
           },
           {
             "hint": "Fatal left-wing split",
-            "bullet": "KPD seats rose from fifty-four in 1928 to eighty-nine in July 1932 and one hundred by November."
+            "bullet": "Moscow ordered the KPD to call the SPD social fascists → blocked any united front against Hitler"
           }
         ],
         "context": [
@@ -1367,21 +1367,21 @@
     "lesson_7": [
       {
         "stage": 1,
-        "prose_hash": "d943e574ab",
-        "prose_fp": "823cab04",
+        "prose_hash": "1574046c27",
+        "prose_fp": "2ebdf2f8",
         "question_hash": "2ae30dd3fa",
         "passage": [
           {
             "hint": "1930 seat surge",
-            "bullet": "Germany’s political quake began with sharp electoral breakthroughs in 1930 and 1932."
+            "bullet": "Nazi seats leapt from 12 in 1928 to 107 in September 1930 → Hitler won thirteen million presidential votes"
           },
           {
             "hint": "July 1932 peak",
-            "bullet": "Nazi seats leaped from twelve in 1928 to 107 in September 1930."
+            "bullet": "In July 1932, the Nazis won 230 seats and 37.3 per cent → became the largest Reichstag party"
           },
           {
             "hint": "Hindenburg blocks Hitler",
-            "bullet": "In spring 1932, Hitler challenged eighty-four-year-old President Hindenburg."
+            "bullet": "President Hindenburg scorned Hitler as an uncouth Bohemian corporal → kept his favourite Franz von Papen in office"
           }
         ],
         "context": [
@@ -1412,21 +1412,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "46286b3e06",
-        "prose_fp": "c8aee545",
+        "prose_hash": "509c09cb41",
+        "prose_fp": "a734cb67",
         "question_hash": "9594458e07",
         "passage": [
           {
             "hint": "No-confidence humiliation",
-            "bullet": "Keeping Franz von Papen in post locked total political deadlock across parliament."
+            "bullet": "Deputies crushed Papen 512 to 42 in September 1932 → Hindenburg called fresh November elections to break deadlock"
           },
           {
             "hint": "Nazi vote drops",
-            "bullet": "Papen’s aristocratic \"Cabinet of Barons\" had almost no Reichstag support."
+            "bullet": "Voters tired of SA violence gave Nazis two million fewer votes in November → seats fell from 230 to 196"
           },
           {
             "hint": "Party crisis remains",
-            "bullet": "In September 1932, MPs crushed Papen 512 to 42 in a no-confidence vote."
+            "bullet": "Nazis ran short of cash as Goebbels wrote grimly → yet Nazis and Communists still paralysed parliament"
           }
         ],
         "context": [
@@ -1453,25 +1453,25 @@
             "stem": "Although Nazi funds ran dry and ____________ wrote grimly, Nazis and ____________ still blocked any parliamentary majority."
           }
         ],
-        "watch_out": "Hitler did not ride an unstoppable vote wave into office—Nazi."
+        "watch_out": "Hitler did not ride an unstoppable vote wave into office—Nazi support actually fell by two million votes in November 1932."
       },
       {
         "stage": 3,
-        "prose_hash": "9d885502c6",
-        "prose_fp": "d53655b7",
+        "prose_hash": "11d1c20e22",
+        "prose_fp": "16d8e35a",
         "question_hash": "d499d7878f",
         "passage": [
           {
             "hint": "Army warns Hindenburg",
-            "bullet": "In late November 1932, army general Kurt von Schleicher warned President Hindenburg bluntly."
+            "bullet": "General Kurt von Schleicher warned Papen's rule risked civil war → Hindenburg made Schleicher Chancellor in December 1932"
           },
           {
             "hint": "Failed party split",
-            "bullet": "Keeping hated Papen risked open civil war between the SA and red gangs."
+            "bullet": "Schleicher offered unions jobs and Gregor Strasser Vice-Chancellor → furious Hitler forced Strasser out of the party"
           },
           {
             "hint": "Landowners sink Schleicher",
-            "bullet": "Reluctantly, Hindenburg fired Papen and picked Schleicher as Chancellor on 2 December 1932."
+            "bullet": "Prussian landowners panicked over Schleicher's eastern estate plans → denied emergency powers, he resigned on 28 January 1933"
           }
         ],
         "context": [
@@ -1502,21 +1502,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "505bf37394",
-        "prose_fp": "c5fff5cc",
+        "prose_hash": "bce4f3420b",
+        "prose_fp": "1af61402",
         "question_hash": "49caf72cdd",
         "passage": [
           {
             "hint": "Secret Cologne meeting",
-            "bullet": "What handed Hitler rule was not a majority vote, but quiet backstairs intrigue among conservative insiders."
+            "bullet": "Papen met Hitler at banker Kurt von Schröder's house on 4 January 1933 → bankers cleared Nazi campaign debts"
           },
           {
             "hint": "Winning Hindenburg over",
-            "bullet": "Bitter at Schleicher."
+            "bullet": "Papen, Oskar von Hindenburg, and Alfred Hugenberg wore down the President → proposed Hitler as Chancellor with Papen watching"
           },
           {
             "hint": "Boxing Hitler in",
-            "bullet": "Bankers cleared Nazi debts while Papen proposed Hitler as Chancellor and himself as Vice-Chancellor."
+            "bullet": "Papen boasted they had hired Hitler and would push him into a corner → only three ministers were Nazis"
           }
         ],
         "context": [
@@ -1547,21 +1547,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "a783d39e71",
-        "prose_fp": "9aee0d0c",
+        "prose_hash": "bd2eed4be1",
+        "prose_fp": "963ca0b3",
         "question_hash": "a47953f93f",
         "passage": [
           {
             "hint": "Sworn in legally",
-            "bullet": "Before noon on 30 January 1933, Hindenburg swore Adolf Hitler in as Chancellor legally under Weimar rules."
+            "bullet": "Hindenburg swore Hitler in as Chancellor on 30 January 1933 → SA and SS marched past with blazing torches"
           },
           {
             "hint": "Key police levers",
-            "bullet": "That evening."
+            "bullet": "Nazis held only three seats → yet Wilhelm Frick ran Interior and Hermann Göring controlled Prussia's police"
           },
           {
             "hint": "Fresh elections called",
-            "bullet": "Papen’s boast to \"box Hitler in\" proved a catastrophic error."
+            "bullet": "Holding police power across two-thirds of Germany → Hitler called March elections within hours to crush democracy"
           }
         ],
         "context": [
@@ -1594,21 +1594,21 @@
     "lesson_8": [
       {
         "stage": 1,
-        "prose_hash": "a5f990598a",
-        "prose_fp": "8a38fa19",
+        "prose_hash": "a6684ba880",
+        "prose_fp": "1eb8d9f1",
         "question_hash": "346251ec36",
         "passage": [
           {
             "hint": "Parliament in flames",
-            "bullet": "Six days before March 1933 polls."
+            "bullet": "Fire gutted the Reichstag on 27 February 1933 → police caught lone Dutch communist Marinus van der Lubbe"
           },
           {
             "hint": "Emergency Fire Decree",
-            "bullet": "Police caught lone Dutch communist Marinus van der Lubbe inside the ruins."
+            "bullet": "Claiming a communist revolt, Hitler got Hindenburg's Reichstag Fire Decree → suspended free speech, press, and privacy"
           },
           {
             "hint": "Police and SA raids",
-            "bullet": "With zero inquiry, Hitler and Göring claimed the blaze signalled an armed red revolt."
+            "bullet": "Göring's police and 50,000 SA officers jailed four thousand Communists → Nazis still won just 43.9 per cent"
           }
         ],
         "context": [
@@ -1639,21 +1639,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "aaac2dfaae",
-        "prose_fp": "680f95b6",
+        "prose_hash": "6e4d5a13e8",
+        "prose_fp": "e1b3cb47",
         "question_hash": "f276268e3f",
         "passage": [
           {
             "hint": "Kroll Opera vote",
-            "bullet": "Determined to rule without Hindenburg or Reichstag votes."
+            "bullet": "On 23 March 1933, Hitler sought the Enabling Act → barred eighty-one Communist deputies while armed SA chanted threats"
           },
           {
             "hint": "False church promises",
-            "bullet": "Needing a two-thirds vote, Hitler barred all eighty-one Communist MPs, jailing or chasing them."
+            "bullet": "Hitler promised to protect church schools to win the Centre Party → only ninety-four SPD deputies voted against"
           },
           {
             "hint": "Power without parliament",
-            "bullet": "Outside and along the aisles, armed SA and SS guards chanted."
+            "bullet": "Passing 444 to 94, the Enabling Act let Hitler make any law → ended German democracy legally"
           }
         ],
         "context": [
@@ -1684,21 +1684,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "6643d21e3f",
-        "prose_fp": "ef4e328b",
+        "prose_hash": "847e6b9f0c",
+        "prose_fp": "6d625206",
         "question_hash": "911c9767d0",
         "passage": [
           {
             "hint": "Bringing into line",
-            "bullet": "Backed by the Enabling Act, Hitler pushed Gleichschaltung, forcing every German body into Nazi line."
+            "bullet": "Gleichschaltung let Nazi governors take over state parliaments → purged Jewish and democratic officials and opened Dachau camp"
           },
           {
             "hint": "Unions crushed in May",
-            "bullet": "That spring, Nazi governors took regional states and purged Jewish and democratic clerks."
+            "bullet": "On 2 May 1933, SA squads seized union offices and banned strikes → forced workers into the DAF"
           },
           {
             "hint": "One-party Nazi state",
-            "bullet": "Heinrich Himmler also opened Germany’s first concentration camp at Dachau near Munich for political captives."
+            "bullet": "The SPD was banned in June and rivals dissolved → a 14 July 1933 law made NSDAP the sole party"
           }
         ],
         "context": [
@@ -1729,21 +1729,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "2ec3773432",
-        "prose_fp": "ea710222",
+        "prose_hash": "d0a2514fcb",
+        "prose_fp": "8cb2236c",
         "question_hash": "78a84b2e5f",
         "passage": [
           {
             "hint": "Restless SA threat",
-            "bullet": "By spring 1934, one obstacle stayed inside Hitler’s camp."
+            "bullet": "By 1934, Ernst Röhm's three-million SA demanded a second revolution → wanted to absorb the regular German Army"
           },
           {
             "hint": "Generals force choice",
-            "bullet": "Army chiefs and Hindenburg warned Hitler sharply that unless he curbed the SA."
+            "bullet": "Generals and Hindenburg threatened martial law unless Hitler tamed the SA → Himmler and Göring urged action"
           },
           {
             "hint": "30 June bloodbath",
-            "bullet": "Needing trained generals for future war, and pushed by Himmler and Göring, Hitler picked the army."
+            "bullet": "On 30 June 1934, SS squads shot Röhm and eighty-five rivals → tamed the SA and raised the SS"
           }
         ],
         "context": [
@@ -1774,21 +1774,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "768935d61a",
-        "prose_fp": "95ffb4f6",
+        "prose_hash": "0ab03ebc2a",
+        "prose_fp": "4658de5f",
         "question_hash": "973f6bffb6",
         "passage": [
           {
             "hint": "Hindenburg dies August",
-            "bullet": "One month later, the last legal barrier fell with the death of Hindenburg on 2 August 1934."
+            "bullet": "President Hindenburg died on 2 August 1934 → removed the last constitutional leader who could sack Hitler"
           },
           {
             "hint": "Supreme Führer title",
-            "bullet": "Within hours, Hitler fused President and Chancellor into one supreme office: Führer and Reich Chancellor."
+            "bullet": "Within hours, Hitler merged President and Chancellor → became supreme Führer and Reich Chancellor with unchecked power"
           },
           {
             "hint": "Personal Army Oath",
-            "bullet": "No body remained in Germany with legal power to sack him."
+            "bullet": "Every soldier swore an unconditional Army Oath to Adolf Hitler → ninety per cent backed the merger in August"
           }
         ],
         "context": [
@@ -1821,21 +1821,21 @@
     "lesson_9": [
       {
         "stage": 1,
-        "prose_hash": "b5bc05dabe",
-        "prose_fp": "0be06e8e",
+        "prose_hash": "41fa7cc0a1",
+        "prose_fp": "b39c3475",
         "question_hash": "347e29a783",
         "passage": [
           {
             "hint": "Autobahns and RAD",
-            "bullet": "Promising \"Work and Bread\" to six million jobless Germans."
+            "bullet": "The 1933 Reinhardt Programme built schools and autobahns → from 1935, young men served six months in the RAD"
           },
           {
             "hint": "Schacht's New Plan",
-            "bullet": "Men built schools, halls, and seven thousand kilometres of modern autobahns."
+            "bullet": "Schacht's 1934 New Plan cut imports and struck Balkan barter deals → funded early arms with Mefo bills"
           },
           {
             "hint": "Invisible unemployment",
-            "bullet": "From 1935, youths aged eighteen to twenty-five served six months in the Reich Labour Service RAD."
+            "bullet": "Official joblessness fell under one million by 1937 → Nazis hid numbers by firing women and Jewish citizens"
           }
         ],
         "context": [
@@ -1866,21 +1866,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "cd001ee295",
-        "prose_fp": "801d9eb8",
+        "prose_hash": "b72f4d7d96",
+        "prose_fp": "ffb6eb31",
         "question_hash": "45b764a1ff",
         "passage": [
           {
             "hint": "Conscription and arms",
-            "bullet": "The biggest engine cutting joblessness was rapid rearmament."
+            "bullet": "Hitler restored conscription in 1935 → armed forces grew to 1.4 million and arms spending reached 26 billion marks"
           },
           {
             "hint": "Göring's Four-Year Plan",
-            "bullet": "Breaking Versailles in 1935, Hitler brought back military conscription."
+            "bullet": "When Schacht warned of bankruptcy, Göring ran the 1936 Four-Year Plan → ordered industry ready for war"
           },
           {
             "hint": "Push for autarky",
-            "bullet": "4 million by 1939."
+            "bullet": "Göring chased economic self-sufficiency through synthetic rubber and coal oil → yet Germany still imported one-third in 1939"
           }
         ],
         "context": [
@@ -1911,21 +1911,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "ab9ad203bc",
-        "prose_fp": "4224d93f",
+        "prose_hash": "611380c9cf",
+        "prose_fp": "08ea86ae",
         "question_hash": "8883e6fb8a",
         "passage": [
           {
             "hint": "Strict DAF control",
-            "bullet": "With free unions banned in 1933."
+            "bullet": "Robert Ley's DAF replaced banned unions → outlawed strikes, froze wages, and required workbooks to change jobs"
           },
           {
             "hint": "Strength Through Joy",
-            "bullet": "Strikes stayed illegal, pay hovered near slump levels, and staff needed state workbooks to change jobs."
+            "bullet": "Longer forty-nine-hour weeks came with Strength Through Joy rewards → offered cheap concerts, cruises, and Volkswagen savings"
           },
           {
             "hint": "Beauty of Labour",
-            "bullet": "Average weeks stretched from forty-three hours in 1933 to forty-nine by 1939 while food prices rose."
+            "bullet": "Beauty of Labour improved factory canteens and washrooms → yet workers often built upgrades unpaid after shifts"
           }
         ],
         "context": [
@@ -1956,21 +1956,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "7f25018659",
-        "prose_fp": "c4355af4",
+        "prose_hash": "bccf38b81f",
+        "prose_fp": "925f0e73",
         "question_hash": "a253cc6262",
         "passage": [
           {
             "hint": "Immediate 1939 rationing",
-            "bullet": "When Germany invaded Poland in September 1939, starting the Second World War 1939–1945, civilians met immediate rationing."
+            "bullet": "Invading Poland in September 1939 brought instant food and soap rationing → hot water lasted two days weekly"
           },
           {
             "hint": "1943 total war",
-            "bullet": "Families used paper stamps for meat, butter, bread, soap, and cloth, with hot baths two days weekly."
+            "bullet": "After defeat at Stalingrad in February 1943, Goebbels declared total war → non-essential shops and theatres closed"
           },
           {
             "hint": "Speer's sixty-hour shifts",
-            "bullet": "Quick wins over France brought loot home, keeping calm until Germany invaded Soviet Russia in 1941."
+            "bullet": "Albert Speer extended shifts to sixty hours → three million women joined seven million enslaved foreign workers"
           }
         ],
         "context": [
@@ -2001,21 +2001,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "2df3b1e7ab",
-        "prose_fp": "b302d31e",
+        "prose_hash": "3651cc42b5",
+        "prose_fp": "26a4563b",
         "question_hash": "c4f0cc19cb",
         "passage": [
           {
             "hint": "Allied firestorm raids",
-            "bullet": "From 1942 onward, heavy Allied bombing brought war straight into German towns."
+            "bullet": "From 1942, Allied bombers hit cities → firestorms killed forty thousand in Hamburg and twenty-five thousand in Dresden"
           },
           {
             "hint": "Half million civilians killed",
-            "bullet": "British RAF night raids and US day fleets hit works, rails, and cities to break morale."
+            "bullet": "Air raids killed half a million civilians and ruined 3.6 million homes → forced families into damp cellars"
           },
           {
             "hint": "Refugees and 1945 collapse",
-            "bullet": "Firestorms killed forty thousand in Hamburg in July 1943 and twenty-five thousand in Dresden in February 1945."
+            "bullet": "Millions of eastern refugees fled Soviet troops → Volkssturm boys fought until Hitler's suicide and May 1945 surrender"
           }
         ],
         "context": [
@@ -2048,21 +2048,21 @@
     "lesson_10": [
       {
         "stage": 1,
-        "prose_hash": "df9cd43435",
-        "prose_fp": "6c87e4b2",
+        "prose_hash": "5abba77796",
+        "prose_fp": "176ef865",
         "question_hash": "2aa8bc256e",
         "passage": [
           {
             "hint": "Kinder, Küche, Kirche",
-            "bullet": "Rejecting Weimar’s modern \"New Woman\", Nazi rules told every wife her sacred family duty lay in Kinder."
+            "bullet": "Nazis dismissed female doctors and judges from 1933 → preached women's duty was children, kitchen, and church"
           },
           {
             "hint": "Marriage loans and crosses",
-            "bullet": "Female judges, doctors, and civil servants lost posts from 1933."
+            "bullet": "Marriage loans of 1,000 marks cancelled a quarter per baby → Mother's Crosses rewarded four, six, or eight children"
           },
           {
             "hint": "Lebensborn homes",
-            "bullet": "Posters mocked makeup and trousers, praising mothers raising future soldiers."
+            "bullet": "From 1935, Himmler's Lebensborn homes housed unmarried Aryan mothers → raised racially pure infants for the state"
           }
         ],
         "context": [
@@ -2089,25 +2089,25 @@
             "stem": "Starting in 1935, Himmler's ____________ homes housed unmarried ____________ mothers to raise racially pure infants."
           }
         ],
-        "watch_out": "Marriage loans were only paid if the bride left her."
+        "watch_out": "Marriage loans were only paid if the bride left her paid job—though that ban had to be dropped in 1937."
       },
       {
         "stage": 2,
-        "prose_hash": "77c70475f5",
-        "prose_fp": "5ed05eaa",
+        "prose_hash": "c370732619",
+        "prose_fp": "746d8d26",
         "question_hash": "95bbb03984",
         "passage": [
           {
             "hint": "Births rise then reverse",
-            "bullet": "Though births climbed from 970,000 in 1933 to 1."
+            "bullet": "Births rose to 1.41 million by 1939 → yet rearmament forced Nazis to drop the work ban in 1937"
           },
           {
             "hint": "Pre-war female workers",
-            "bullet": "41 million in 1939, Nazi rules for women saw a sharp wartime reversal."
+            "bullet": "Female employment climbed from 11.6 million to 14.6 million by 1939 → men left jobs for the army"
           },
           {
             "hint": "1943 war work order",
-            "bullet": "Ironically, shifts began before war hit."
+            "bullet": "From January 1943, women aged seventeen to forty-five registered for war work → ran trams, farms, and munitions"
           }
         ],
         "context": [
@@ -2138,21 +2138,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "5b3d748182",
-        "prose_fp": "e16dd5b0",
+        "prose_hash": "31aa3222f0",
+        "prose_fp": "fe1d27c0",
         "question_hash": "5a5d8c2e49",
         "passage": [
           {
             "hint": "Teachers purged and joined",
-            "bullet": "Hitler boasted that whoever controlled German youth owned the future."
+            "bullet": "Bernhard Rust purged Jewish and disloyal teachers → by 1937, 97 per cent joined the Nazi Teachers' League"
           },
           {
             "hint": "Nazi rewritten textbooks",
-            "bullet": "Education chief Bernhard Rust quickly fired Jewish and critical teachers, sending remaining staff to Nazi camps."
+            "bullet": "Lessons opened with Heil Hitler → history blamed Jews for 1918 while geography taught eastern Lebensraum"
           },
           {
             "hint": "Maths, race, and PE",
-            "bullet": "By 1937, ninety-seven per cent belonged to the Nazi Teachers’ League."
+            "bullet": "Maths calculated bombing or disability costs → biology taught Aryan Race Studies while PE reached fifteen per cent"
           }
         ],
         "context": [
@@ -2183,21 +2183,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "b753e28981",
-        "prose_fp": "25461cec",
+        "prose_hash": "25944d4a93",
+        "prose_fp": "33589215",
         "question_hash": "6427a1a0e0",
         "passage": [
           {
             "hint": "Rival youth clubs banned",
-            "bullet": "Beyond school gates, Nazis shut Scout, church, and sport clubs, herding youth into Baldur von Schirach’s groups."
+            "bullet": "Nazis banned Scout and church clubs → Baldur von Schirach's compulsory youth groups reached eight million by 1939"
           },
           {
             "hint": "Hitler Youth military drill",
-            "bullet": "Rolls reached eight million after 1936 and 1939 laws made joining compulsory."
+            "bullet": "Hitler Youth boys aged fourteen to eighteen swapped campfires → drilled in marching, digging, and rifle practice"
           },
           {
             "hint": "BDM girls' training",
-            "bullet": "Boys aged fourteen to eighteen joined the Hitler Youth."
+            "bullet": "Girls in the BDM enjoyed summer camps → also drilled in sewing, cooking, nursing, and racial hygiene"
           }
         ],
         "context": [
@@ -2228,21 +2228,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "97dcc17a7e",
-        "prose_fp": "7b21b0fa",
+        "prose_hash": "6e0592294a",
+        "prose_fp": "9726927c",
         "question_hash": "52216b32e2",
         "passage": [
           {
             "hint": "1933 Catholic Concordat",
-            "bullet": "Because over ninety per cent of Germans were Christian, Nazi control of religion began quietly."
+            "bullet": "Hitler signed the July 1933 Concordat protecting Catholic schools → then broke it, sparking Pope Pius XI's 1937 protest"
           },
           {
             "hint": "Pro-Nazi Reich Church",
-            "bullet": "In July 1933, Hitler signed a Concordat with the Catholic Church."
+            "bullet": "German Christians formed Bishop Ludwig Müller's Reich Church → put swastikas on altars and banned the Old Testament"
           },
           {
             "hint": "Niemöller's Confessional Church",
-            "bullet": "Soon Hitler broke his pledge, shutting youth clubs, closing schools."
+            "bullet": "Pastor Martin Niemöller founded the Confessional Church in 1934 → won six thousand pastors despite camp arrest"
           }
         ],
         "context": [
@@ -2275,21 +2275,21 @@
     "lesson_11": [
       {
         "stage": 1,
-        "prose_hash": "4a4eb06b93",
-        "prose_fp": "b4722a93",
+        "prose_hash": "1f98fa2a28",
+        "prose_fp": "817b2c43",
         "question_hash": "f262907350",
         "passage": [
           {
             "hint": "False Aryan myth",
-            "bullet": "At the core of Nazi racial ideology lay the false."
+            "bullet": "Nazis claimed Germans were a superior Aryan master race → targeted disabled citizens first through 1933 forced sterilisations"
           },
           {
             "hint": "Secret T4 killings",
-            "bullet": "Guided by cruel eugenics, Nazis struck disabled citizens first."
+            "bullet": "From 1939, the secret T4 programme murdered 70,000 disabled adults and 5,000 children → Bishop von Galen forced pauses"
           },
           {
             "hint": "Roma and gay victims",
-            "bullet": "A July 1933 law forced surgical cuts so 350,000 disabled people could not have children."
+            "bullet": "Around 30,000 German Roma lost citizenship and faced Auschwitz → 50,000 gay men were arrested under Paragraph 175"
           }
         ],
         "context": [
@@ -2320,21 +2320,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "cad6cbb44f",
-        "prose_fp": "4078e21a",
+        "prose_hash": "dfdc104f57",
+        "prose_fp": "b1011c59",
         "question_hash": "2442bd1bfc",
         "passage": [
           {
             "hint": "1933 boycotts and bans",
-            "bullet": "Around 500,000 German Jews formed under one per cent of the people."
+            "bullet": "On 1 April 1933, SA pickets staged shop boycotts → new laws barred Jews from civil service, law, and parks"
           },
           {
             "hint": "1935 Nuremberg Laws",
-            "bullet": "Even so, Hitler placed antisemitism at the heart of his state."
+            "bullet": "The September 1935 Nuremberg Laws stripped German Jews of citizenship and voting → turned them into second-class subjects"
           },
           {
             "hint": "Ancestry charts and bans",
-            "bullet": "On 1 April 1933, SA pickets ran 1933 boycotts outside Jewish shops."
+            "bullet": "A second law banned Jewish-non-Jewish marriage → Nazi charts defined Jewishness strictly by grandparents' blood"
           }
         ],
         "context": [
@@ -2365,21 +2365,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "d95a5da2d2",
-        "prose_fp": "d7d4574f",
+        "prose_hash": "e1744a4355",
+        "prose_fp": "d823baad",
         "question_hash": "bf147d2ef3",
         "passage": [
           {
             "hint": "Kristallnacht terror",
-            "bullet": "State terror exploded during Kristallnacht \"Night of Broken Glass\" on 9–10 November 1938."
+            "bullet": "Using a Paris shooting as pretext, Goebbels launched Kristallnacht on 9–10 November 1938 → mobs murdered nearly one hundred Jews"
           },
           {
             "hint": "Synagogues and arrests",
-            "bullet": "After a Jewish youth shot a German aide in Paris."
+            "bullet": "Attackers burned 250 synagogues and smashed 7,500 shops → police sent 30,000 Jewish men into camps"
           },
           {
             "hint": "Billion-mark fine",
-            "bullet": "While police watched idly, mobs killed nearly one hundred Jews, burned over 250 synagogues."
+            "bullet": "Göring fined Jews one billion Reichsmarks and shut schools → 10,000 children escaped to Britain via Kindertransport"
           }
         ],
         "context": [
@@ -2410,21 +2410,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "8375ad0092",
-        "prose_fp": "63f9dc0a",
+        "prose_hash": "b1ed965a1c",
+        "prose_fp": "1c0aed95",
         "question_hash": "9fbc4cf51b",
         "passage": [
           {
             "hint": "Overcrowded Polish ghettos",
-            "bullet": "War in September 1939 brought deadly wartime escalation."
+            "bullet": "Conquering Poland in 1939 trapped three million Polish Jews in walled ghettos → under three hundred calories caused starvation"
           },
           {
             "hint": "1941 Soviet invasion",
-            "bullet": "Taking western Poland put three million Polish Jews under Nazi grip once borders shut."
+            "bullet": "Invading the Soviet Union in June 1941 began open mass murder → four mobile SS Einsatzgruppen followed German armies"
           },
           {
             "hint": "Ravine mass shootings",
-            "bullet": "SS guards locked whole families inside walled, starving ghettos like Warsaw and Łódź."
+            "bullet": "At ravines like Babi Yar near Kyiv → SS squads and helpers shot over one million victims"
           }
         ],
         "context": [
@@ -2455,21 +2455,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "cc422e4f08",
-        "prose_fp": "de7ce9e6",
+        "prose_hash": "7562aadc2f",
+        "prose_fp": "c621e83b",
         "question_hash": "d3bedc7d72",
         "passage": [
           {
             "hint": "1942 Wannsee Conference",
-            "bullet": "Seeking a faster, hidden way to kill than open shootings, Nazi chiefs chose poison gas."
+            "bullet": "On 20 January 1942, Reinhard Heydrich gathered fifteen officials at Wannsee → coordinated railways and ministries for mass murder"
           },
           {
             "hint": "Six death camps",
-            "bullet": "On 20 January 1942."
+            "bullet": "Seeking the Final Solution for eleven million Jews → the SS built six extermination camps across occupied Poland"
           },
           {
             "hint": "Auschwitz and six million",
-            "bullet": "In ninety chill minutes, they lined up rail cars, police."
+            "bullet": "Families arrived in cattle trucks for ramp selections and gas chambers → six million Jews were murdered by 1945"
           }
         ],
         "context": [
@@ -2502,21 +2502,21 @@
     "lesson_12": [
       {
         "stage": 1,
-        "prose_hash": "d4318c921a",
-        "prose_fp": "e228a195",
+        "prose_hash": "34786ecadb",
+        "prose_fp": "7826f327",
         "question_hash": "ae6a13e613",
         "passage": [
           {
             "hint": "Himmler's SS and SD",
-            "bullet": "Keeping dictatorship alive rested first on a grim police state under Heinrich Himmler."
+            "bullet": "Heinrich Himmler's SS grew to 240,000 men → ran Heydrich's SD intelligence and camps jailing 225,000 political prisoners"
           },
           {
             "hint": "Gestapo and informers",
-            "bullet": "At its core stood the black-shirted SS, growing from bodyguards into 240,000 fanatical men."
+            "bullet": "Fewer than 30,000 Gestapo officers relied on block wardens and unpaid informers → jailed suspects without warrants"
           },
           {
             "hint": "Nazi People's Court",
-            "bullet": "The SS ran spying via Heydrich’s SD, racial terror, and harsh concentration camps like Dachau, Buchenwald."
+            "bullet": "Nazi judges like Roland Freisler scrapped juries → People's Court handed down thousands of political death sentences"
           }
         ],
         "context": [
@@ -2547,21 +2547,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "d22219e7d9",
-        "prose_fp": "2a4e0acd",
+        "prose_hash": "dc3bc61b6d",
+        "prose_fp": "ec0076c2",
         "question_hash": "17c5b2f6b4",
         "passage": [
           {
             "hint": "Controlled press and radio",
-            "bullet": "Fear alone could not run a modern land, so propaganda and censorship under Goebbels chased loyal consent."
+            "bullet": "Goebbels shut 1,600 papers by 1935 → cheap Volksempfänger radios reached 70 per cent of homes without BBC access"
           },
           {
             "hint": "Nuremberg mass rallies",
-            "bullet": "Daily orders told Germany’s press what to print, shutting sixteen hundred rival papers by 1935."
+            "bullet": "Goebbels and Albert Speer staged huge Nuremberg rallies → bright searchlights created a dramatic Cathedral of Light"
           },
           {
             "hint": "Cinema fun and hate",
-            "bullet": "Cheap radio sets, called People’s Receivers."
+            "bullet": "Goebbels mixed light comedies with newsreels and epics → audiences absorbed hateful propaganda almost effortlessly"
           }
         ],
         "context": [
@@ -2592,21 +2592,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "0fc4a32f55",
-        "prose_fp": "30099b0f",
+        "prose_hash": "35f372f40b",
+        "prose_fp": "286e4d7c",
         "question_hash": "c36a6676b2",
         "passage": [
           {
             "hint": "1936 Berlin Olympics",
-            "bullet": "Goebbels’s grandest showpiece was the 1936 Berlin Olympics."
+            "bullet": "Nazis hid anti-Jewish signs for the 1936 Berlin Olympics → topped the medal table despite Jesse Owens's four golds"
           },
           {
             "hint": "May 1933 book burnings",
-            "bullet": "To charm foreign guests and mask terror, Berlin hid anti-Jewish signs, raised a 110,000-seat stadium."
+            "bullet": "In May 1933, students burned 25,000 Jewish and anti-war books → Goebbels's Reich Chamber controlled all arts"
           },
           {
             "hint": "Exile and Degenerate Art",
-            "bullet": "Black US sprinter Jesse Owens shamed Nazi race lies by."
+            "bullet": "Jazz and Bauhaus closed while modern art was mocked in 1937 → Einstein and Marlene Dietrich fled into exile"
           }
         ],
         "context": [
@@ -2637,21 +2637,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "3b780a91d8",
-        "prose_fp": "eb83f0fc",
+        "prose_hash": "333105b9bf",
+        "prose_fp": "0d1b96db",
         "question_hash": "8916bf76b8",
         "passage": [
           {
             "hint": "Edelweiss Pirates fight",
-            "bullet": "Despite fear and media control, brave opposition and resistance never vanished."
+            "bullet": "Working-class Edelweiss Pirates sang mocking songs and fought Hitler Youth → twelve Cologne leaders were hanged in 1944"
           },
           {
             "hint": "Hamburg Swing Youth",
-            "bullet": "Working-class Edelweiss Pirates in Cologne wore checked shirts, hiked free of camp rules, sang cheeky songs."
+            "bullet": "Wealthier Swing Youth in Hamburg defied rules → danced to banned American jazz, wore English clothes, and grew long hair"
           },
           {
             "hint": "Dietrich Bonhoeffer's plot",
-            "bullet": "Some sheltered army deserters until Gestapo squads hanged twelve Cologne youths publicly in 1944."
+            "bullet": "Lutheran Dietrich Bonhoeffer smuggled Jews to Switzerland and joined coup plotters → executed at Flossenbürg in April 1945"
           }
         ],
         "context": [
@@ -2682,21 +2682,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "5e7f80043d",
-        "prose_fp": "12cbfafc",
+        "prose_hash": "47b62973a6",
+        "prose_fp": "0f41701e",
         "question_hash": "b8c5b17753",
         "passage": [
           {
             "hint": "White Rose leaflets",
-            "bullet": "As war crimes mounted, brave resisters risked everything."
+            "bullet": "Sophie and Hans Scholl's White Rose printed six leaflets exposing Jewish mass murder → guillotined in Munich in 1943"
           },
           {
             "hint": "1944 July Bomb Plot",
-            "bullet": "In Munich during 1942–43, students Sophie and Hans Scholl led the White Rose group."
+            "bullet": "Appalled by eastern atrocities, Colonel Stauffenberg planted a briefcase bomb → tried to kill Hitler on 20 July 1944"
           },
           {
             "hint": "Table leg saves Hitler",
-            "bullet": "Secretly printing six leaflets exposing Jewish mass murder."
+            "bullet": "An oak table leg shielded Hitler from the blast → 5,000 suspects were executed and Allied armies ended Nazi rule"
           }
         ],
         "context": [

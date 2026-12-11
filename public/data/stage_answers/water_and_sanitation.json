@@ -7,15 +7,15 @@
         "passage": [
           {
             "hint": "Iron Age farms",
-            "bullet": "Before Rome’s ships landed, Celtic Britons lived in small, spaced farm groups of timber roundhouses."
+            "bullet": "Small Celtic roundhouse villages dug cesspits in open fields → waste rotted safely away from streams"
           },
           {
             "hint": "Roman invasion",
-            "bullet": "With few folk packed in one spot, villagers dug shallow cesspits in open fields."
+            "bullet": "Emperor Claudius invaded in AD 43 → Romans built crowded walled towns like Londinium and Eboracum"
           },
           {
             "hint": "Crowded towns",
-            "bullet": "Waste broke down cleanly in soil far from clear streams."
+            "bullet": "Thousands packed together without drains → created a high risk of deadly town epidemics"
           }
         ],
         "context": [
@@ -43,8 +43,8 @@
           }
         ],
         "watch_out": "Iron Age Britons were not dirtier than Romans—their tiny, scattered villages simply kept human waste far away from drinking streams.",
-        "prose_hash": "465fc163c0",
-        "prose_fp": "adf6f1da",
+        "prose_hash": "ddd367f484",
+        "prose_fp": "edcd74bf",
         "question_hash": "7c9f2d7c11"
       },
       {
@@ -52,15 +52,15 @@
         "passage": [
           {
             "hint": "Clean hill springs",
-            "bullet": "Because town rivers soon fouled with urban filth, Roman army builders surveyed clean hill springs far outside walls."
+            "bullet": "Local town rivers grew filthy → Roman army engineers found pure springs in distant hills"
           },
           {
             "hint": "Gravity slope",
-            "bullet": "Lacking steam pumps, engineers at towns like Lincoln used natural gravity."
+            "bullet": "Stone aqueducts followed a gentle downward slope → carried fresh water into high castella tanks"
           },
           {
             "hint": "Town water pipes",
-            "bullet": "They built stone aqueducts running down a mild slope toward each city."
+            "bullet": "Pressurised clay and lead pipes fed street fountains, public thermae baths, and rich villas"
           }
         ],
         "context": [
@@ -88,8 +88,8 @@
           }
         ],
         "watch_out": "Roman aqueducts did not pump water uphill with engines—they relied entirely on gravity along a carefully measured downward slope.",
-        "prose_hash": "4dd6fd9cdc",
-        "prose_fp": "33b4eb4d",
+        "prose_hash": "dc0ecff1e4",
+        "prose_fp": "502b983b",
         "question_hash": "bde876d83b"
       },
       {
@@ -97,15 +97,15 @@
         "passage": [
           {
             "hint": "Cheap entry",
-            "bullet": "At Roman towns like Aquae Sulis in Bath, citizens paid one small copper coin to enter public bathhouses called thermae."
+            "bullet": "Citizens paid a tiny copper coin → made public thermae bathhouses open to rich and poor"
           },
           {
             "hint": "Oil and scraper",
-            "bullet": "Under raised tiled floors, an underground hypocaust furnace burned wood to heat rooms."
+            "bullet": "Bathers rubbed olive oil onto skin → scraped away sweat and dirt with a bronze strigil"
           },
           {
             "hint": "Hot and cold pools",
-            "bullet": "Hot air rushed through brick stacks to warm steaming pools."
+            "bullet": "Underground hypocaust furnaces heated steam rooms before bathers jumped into the icy frigidarium pool"
           }
         ],
         "context": [
@@ -133,8 +133,8 @@
           }
         ],
         "watch_out": "Romans did not wash with bars of soap in the bathhouse—they oiled their skin and scraped dirt off with a bronze strigil.",
-        "prose_hash": "0cc42bb341",
-        "prose_fp": "2c53fcb2",
+        "prose_hash": "ace030a719",
+        "prose_fp": "3732a3d9",
         "question_hash": "72e39af2b6"
       },
       {
@@ -142,15 +142,15 @@
         "passage": [
           {
             "hint": "Shared toilet sponge",
-            "bullet": "At stone forts like Housesteads on Hadrian’s Wall, soldiers sat side by side on shared latrines flushed by spare bath water."
+            "bullet": "Soldiers and townsfolk shared a tersorium sponge stick in latrines → passed stomach germs between users"
           },
           {
             "hint": "Dirty bathwater",
-            "bullet": "Without toilet paper, Romans wiped with a tersorium."
+            "bullet": "Warm bath pools were rarely drained → stagnant water spread whipworm and deadly dysentery"
           },
           {
             "hint": "Toxic lead pipes",
-            "bullet": "Unseen threats lurked behind gleaming Roman stone."
+            "bullet": "Drinking water flowed through lead pipes → caused slow lead poisoning known as plumbism"
           }
         ],
         "context": [
@@ -178,8 +178,8 @@
           }
         ],
         "watch_out": "Gleaming stone toilets and warm baths did not make Roman towns germ-free—archaeologists still find whipworm and dysentery in Roman drains.",
-        "prose_hash": "d42910d00b",
-        "prose_fp": "6cd6311e",
+        "prose_hash": "e30060e1f2",
+        "prose_fp": "da9a4454",
         "question_hash": "405d7b5073"
       },
       {
@@ -187,15 +187,15 @@
         "passage": [
           {
             "hint": "Showing off power",
-            "bullet": "Roman governors built proud aqueducts and marble baths to show off power and fine living."
+            "bullet": "Governors built grand aqueducts and baths to show Romanitas pride rather than fight unseen germs"
           },
           {
             "hint": "Centralised rule",
-            "bullet": "Across Britain, costly stone pipes depended wholly on Rome’s central rule, army builders, and imperial tax."
+            "bullet": "Costly stone water systems relied completely on Roman taxes, army engineers, and centralised rule"
           },
           {
             "hint": "Army leaves in AD 410",
-            "bullet": "Once Roman legions sailed away in AD 410, skilled masons and tax funds vanished overnight."
+            "bullet": "Roman legions withdrew in AD 410 → skilled repairs ended and stone aqueducts crumbled"
           }
         ],
         "context": [
@@ -222,9 +222,9 @@
             "stem": "When the legions left in ____________, skilled upkeep ended and aqueducts..."
           }
         ],
-        "watch_out": "Roman aqueducts did not fail because later Britons disliked washing—the Roman taxes. And army engineers needed to repair them left in AD 410.",
-        "prose_hash": "183d2f0c5a",
-        "prose_fp": "b5af68f9",
+        "watch_out": "Roman aqueducts did not fail because later Britons disliked washing—the Roman taxes and army engineers needed to repair them left in AD 410.",
+        "prose_hash": "984b3e93cd",
+        "prose_fp": "eb3ea643",
         "question_hash": "1babead9cc"
       }
     ],
@@ -234,15 +234,15 @@
         "passage": [
           {
             "hint": "Crowded market lanes",
-            "bullet": "Centuries after Roman pipes crumbled, bustling trade grew walled market towns holding royal charters, each named a borough."
+            "bullet": "Growing medieval boroughs packed thousands into narrow, muddy lanes with no underground sewers"
           },
           {
             "hint": "Messy street trades",
-            "bullet": "By 1200, growing crowds jammed narrow muddy lanes lined with overhanging timber tenements and zero drains."
+            "bullet": "Butchers tossed offal into street gutters, while tanners soaked leather hides in vats of urine"
           },
           {
             "hint": "Polluted rivers",
-            "bullet": "Shallow drinking wells stood steps from leaking yard privies while street trades like butchers, tanners, and dyers choked streams."
+            "bullet": "Cloth dyers poured toxic dyes into rivers → poisoned drinking water used by townsfolk downstream"
           }
         ],
         "context": [
@@ -270,8 +270,8 @@
           }
         ],
         "watch_out": "Medieval craft workers did not dump waste near rivers out of laziness—tanning, dyeing, and butchery all needed flowing water to work.",
-        "prose_hash": "5bedb886cd",
-        "prose_fp": "333843fa",
+        "prose_hash": "6c2cf18684",
+        "prose_fp": "8b37facf",
         "question_hash": "28f6aa7691"
       },
       {
@@ -279,15 +279,15 @@
         "passage": [
           {
             "hint": "Night pit cleaners",
-            "bullet": "Behind packed wooden houses in London, York, and Coventry, homes set plank seats over a deep backyard pit called a cesspit."
+            "bullet": "Families hired night-time gong farmers to dig out backyard cesspits and cart waste to fields"
           },
           {
             "hint": "Street sweepers",
-            "bullet": "Past midnight, paid workers named gong farmers nightmen dug out waste by torchlight and carted it to farm fields."
+            "bullet": "Town bailiffs in London, York, and Coventry paid street rakers to clear horse dung and rubbish"
           },
           {
             "hint": "Local court fines",
-            "bullet": "By day, town bailiffs paid street rakers to scoop horse dung and scrap from shared lanes."
+            "bullet": "Local Court Leet magistrates fined landlords, butchers, and householders caught dumping filth in streets"
           }
         ],
         "context": [
@@ -314,27 +314,27 @@
             "stem": "Through local ____________ courts, councils fined traders caught illegally dumping ____________ in streets."
           }
         ],
-        "watch_out": "Gong farmers worked strictly at night by town law so citizens did. Not have to smell or dodge open sewage carts in daylight.",
-        "prose_hash": "ea9d4c8d6c",
-        "prose_fp": "4ff1ac7a",
+        "watch_out": "Gong farmers worked strictly at night by town law so citizens did not have to smell or dodge open sewage carts in daylight.",
+        "prose_hash": "ed746d262c",
+        "prose_fp": "4aa87e8a",
         "question_hash": "72aca6296c"
       },
       {
         "stage": 3,
-        "prose_hash": "b87ae2e45e",
+        "prose_hash": "875fea9f93",
         "question_hash": "9d926d2258",
         "passage": [
           {
             "hint": "Spring water pipes",
-            "bullet": "Inside quiet stone walls at Christchurch Priory in Canterbury, monks drank far cleaner water than townsfolk outside."
+            "bullet": "Hillside spring water flowed through underground lead pipes into Christchurch Priory in Canterbury"
           },
           {
             "hint": "Five settling tanks",
-            "bullet": "Pure hillside spring water ran through underground lead conduits straight into abbey roofs."
+            "bullet": "Water passed through five settling tanks to trap grit before reaching the monks' kitchens"
           },
           {
             "hint": "Flushed stone toilets",
-            "bullet": "It passed five stepped settling tanks to trap sand before hitting kitchens."
+            "bullet": "Monks built stone toilets over diverted streams → running water flushed waste away cleanly"
           }
         ],
         "context": [
@@ -362,24 +362,24 @@
           }
         ],
         "watch_out": "Medieval builders did know how to engineer clean water—monasteries had better hygiene than towns mainly because the Church could afford it.",
-        "prose_fp": "031b37bf"
+        "prose_fp": "863bbd6c"
       },
       {
         "stage": 4,
-        "prose_hash": "8774af79d7",
+        "prose_hash": "bc3f847be3",
         "question_hash": "7cedd9e309",
         "passage": [
           {
             "hint": "Fleas on black rats",
-            "bullet": "In summer 1348, cargo ships carried the dreaded Black Death into English ports."
+            "bullet": "In summer 1348, Yersinia pestis bacteria in rat fleas killed up to half of Britain's people"
           },
           {
             "hint": "Blaming bad air",
-            "bullet": "Caused by the germ Yersinia pestis riding on rat fleas, plague killed up to half of Britain inside eighteen months."
+            "bullet": "Doctors knew nothing of germs → blamed angry stars, God's anger, and poisonous miasma air"
           },
           {
             "hint": "Desperate council action",
-            "bullet": "Blind to tiny germs, medieval doctors blamed angry stars, God’s wrath, and miasma theory."
+            "bullet": "Town councils lit street bonfires, set forty-day ship quarantines, and dug deep plague pits"
           }
         ],
         "context": [
@@ -406,23 +406,23 @@
             "stem": "To fight the outbreak, desperate councils lit bonfires, dug pits at ____________, and enforced..."
           }
         ],
-        "watch_out": "Medieval councils did not sit back and do nothing—they lit bonfires and set forty-day quarantines. But blaming bad air missed the rat fleas.",
-        "prose_fp": "f5c3bcd0"
+        "watch_out": "Medieval councils did not sit back and do nothing—they lit bonfires and set forty-day quarantines, but blaming bad air missed the rat fleas.",
+        "prose_fp": "7b4557cf"
       },
       {
         "stage": 5,
         "passage": [
           {
             "hint": "First national law",
-            "bullet": "Horrified by rotting waste between plague waves, Parliament met in 1388 and passed England’s first health statute, the Statute of Cambridge."
+            "bullet": "Parliament passed the 1388 Statute of Cambridge → set £20 fines for dumping offal in rivers"
           },
           {
             "hint": "Coventry river ban",
-            "bullet": "It threatened steep £20 fines against anyone throwing animal guts, offal, or dung into town streams and ditches."
+            "bullet": "Coventry aldermen banned waste in the River Sherbourne and built rubbish dumps outside town walls"
           },
           {
             "hint": "Council money limits",
-            "bullet": "Court books in Coventry record elders banning waste in the River Sherbourne and setting rubbish heaps outside walls."
+            "bullet": "Small medieval boroughs lacked tax money, mechanical pumps, and full-time inspectors to keep streets clean"
           }
         ],
         "context": [
@@ -450,28 +450,28 @@
           }
         ],
         "watch_out": "Do not assume medieval leaders ignored dirt—the 1388 Statute of Cambridge proves they fought pollution despite having weak tools.",
-        "prose_hash": "03b7dedbf0",
-        "prose_fp": "78aae448",
+        "prose_hash": "915de52530",
+        "prose_fp": "d0a4c4e5",
         "question_hash": "57426c0dc8"
       }
     ],
     "lesson_3": [
       {
         "stage": 1,
-        "prose_hash": "8bd5e22287",
+        "prose_hash": "33374ba9f0",
         "question_hash": "0ddd230085",
         "passage": [
           {
             "hint": "Population doubled",
-            "bullet": "From 1500 to 1700, England’s people doubled from 2."
+            "bullet": "Between 1500 and 1700, England's population doubled from 2.5 million to over 5 million"
           },
           {
             "hint": "500,000 in London",
-            "bullet": "5 million past 5 million."
+            "bullet": "London swelled past 500,000 people packed into overhanging wooden houses along narrow alleys"
           },
           {
             "hint": "Overwhelmed drains",
-            "bullet": "Country migrants packed Tudor and Stuart London past 500,000 folk squeezed inside leaning timber tenements along narrow lanes."
+            "bullet": "Crowding overwhelmed backyard cesspits and leaky elm-trunk pipes → damp cellars filled with waste"
           }
         ],
         "context": [
@@ -499,22 +499,22 @@
           }
         ],
         "watch_out": "Tudor London's filth worsened not because people stopped caring, but because a huge population boom overwhelmed small medieval cesspits.",
-        "prose_fp": "f17e37b9"
+        "prose_fp": "4b15b94c"
       },
       {
         "stage": 2,
         "passage": [
           {
             "hint": "Palace invention",
-            "bullet": "Inside Richmond Palace in 1596, Queen Elizabeth I checked a smart device built by her witty godson, Sir John Harington."
+            "bullet": "Sir John Harington built his brass-valved 'Ajax' flush toilet for Queen Elizabeth I at Richmond Palace"
           },
           {
             "hint": "No street pipes",
-            "bullet": "Harington drew his invention inside his funny book The Metamorphosis of Ajax."
+            "bullet": "Tudor towns had no pressurised water mains or street sewers → ordinary homes could not connect"
           },
           {
             "hint": "Chamber pots stayed",
-            "bullet": "Pulling a brass handle dumped water from a high tank, making the world’s first flush toilet."
+            "bullet": "Harington's flush toilet stayed a royal novelty while ordinary families used chamber pots for 200 years"
           }
         ],
         "context": [
@@ -542,26 +542,26 @@
           }
         ],
         "watch_out": "Inventing a gadget is not enough to change society—without mains water and sewers, Harington's 1596 toilet served only a royal palace.",
-        "prose_hash": "a10d8910d6",
-        "prose_fp": "8a899a01",
+        "prose_hash": "9df0ca0113",
+        "prose_fp": "6250648d",
         "question_hash": "3a413f1a79"
       },
       {
         "stage": 3,
-        "prose_hash": "f91e90275c",
+        "prose_hash": "3c45ca554d",
         "question_hash": "842e5678ad",
         "passage": [
           {
             "hint": "King backed plan",
-            "bullet": "Shallow London wells tasted foul by 1609, so King James I backed rich goldsmith Sir Hugh Myddelton’s water plan."
+            "bullet": "Shallow London wells tasted foul by 1609 → King James I backed Sir Hugh Myddelton's plan"
           },
           {
             "hint": "38-mile New River",
-            "bullet": "Opened in 1613, the hand-dug New River wound 38 miles from clear springs in Hertfordshire Amwell and Chadwell down into Islington."
+            "bullet": "Opened in 1613, the hand-dug New River carried Hertfordshire spring water 38 miles to Islington"
           },
           {
             "hint": "Only for the rich",
-            "bullet": "Hollow elm pipes carried fresh spring water across London, yet solely into wealthy homes paying yearly fees."
+            "bullet": "Hollowed elm pipes brought clean water to paying homes → poor families still drank dirty water"
           }
         ],
         "context": [
@@ -588,23 +588,23 @@
             "stem": "Hollowed ____________ pipes served wealthy homes paying fees, while poorer families still drank..."
           }
         ],
-        "watch_out": "The New River brought clean water into London in 1613. But because it charged yearly fees, poor families stayed stuck with dirty water.",
-        "prose_fp": "8c24b9ca"
+        "watch_out": "The New River brought clean water into London in 1613, but because it charged yearly fees, poor families stayed stuck with dirty water.",
+        "prose_fp": "c25d04f9"
       },
       {
         "stage": 4,
         "passage": [
           {
             "hint": "Pepys's cellar shock",
-            "bullet": "Even well-off 1600s houses suffered foul leaks below stairs."
+            "bullet": "On 20 October 1660, Samuel Pepys stepped into raw sewage after his neighbour's cesspit leaked"
           },
           {
             "hint": "Cracked brick pits",
-            "bullet": "On 20 October 1660, naval clerk and diarist Samuel Pepys carried a candle down into his London cellar."
+            "bullet": "Fractured brick cesspits leaked raw waste underground → polluted nearby cellars and shallow drinking wells"
           },
           {
             "hint": "Midnight waste carts",
-            "bullet": "He stepped straight into raw sewage after his neighbour’s brick cesspit split through the shared wall."
+            "bullet": "Rich and poor households paid nightsoil men with carts at midnight to shovel out deep vaults"
           }
         ],
         "context": [
@@ -632,26 +632,26 @@
           }
         ],
         "watch_out": "Even wealthy officials like Samuel Pepys could not escape London's sewage—a neighbour's cracked cesspit leaked straight through his cellar wall.",
-        "prose_hash": "c45bde2437",
-        "prose_fp": "bbd8d6aa",
+        "prose_hash": "0455283059",
+        "prose_fp": "e0cb6a37",
         "question_hash": "55bbe39322"
       },
       {
         "stage": 5,
-        "prose_hash": "7b166020a8",
+        "prose_hash": "821185908e",
         "question_hash": "29d6ff2039",
         "passage": [
           {
             "hint": "100,000 plague deaths",
-            "bullet": "During the 1600s science boom, royal doctor William Harvey mapped blood flow and Robert Hooke built fine scopes."
+            "bullet": "The 1665 Great Plague killed nearly 100,000 Londoners → officials still blamed foul night air"
           },
           {
             "hint": "Locked-up houses",
-            "bullet": "Yet plague care stayed stuck in old miasma ideas."
+            "bullet": "Watchmen locked infected families behind red-cross doors, while Eton boys smoked tobacco against bad air"
           },
           {
             "hint": "Killing pets backfired",
-            "bullet": "When the Great Plague killed almost 100,000 Londoners in 1665, rulers still blamed bad night air."
+            "bullet": "Slaughtering cats and dogs helped black rats and plague fleas spread even faster"
           }
         ],
         "context": [
@@ -679,26 +679,26 @@
           }
         ],
         "watch_out": "Despite breakthroughs by Harvey and Hooke, 1665 doctors still blamed bad air—killing cats and dogs actually made rat-flea plague worse.",
-        "prose_fp": "d3b64e0a"
+        "prose_fp": "23570ec1"
       }
     ],
     "lesson_4": [
       {
         "stage": 1,
-        "prose_hash": "4dfe2b2c0d",
+        "prose_hash": "6e8ff4668c",
         "question_hash": "e05db6e541",
         "passage": [
           {
             "hint": "Factory boomtowns",
-            "bullet": "During the Industrial Revolution from 1780 to 1850."
+            "bullet": "Between 1780 and 1850, steam mills drew millions into crowded towns like Manchester, Birmingham, and Leeds"
           },
           {
             "hint": "Airless back-to-backs",
-            "bullet": "Builders packed families inside damp basements and airless back-to-back slums round muddy courts with zero taps or drains."
+            "bullet": "Builders packed families into damp cellars and back-to-back slums with no taps or drains"
           },
           {
             "hint": "Poisoned street pumps",
-            "bullet": "Sixty folk in one yard often shared one toilet above a spilling dung heap."
+            "bullet": "Sixty people shared one privy over an overflowing midden → sewage cut Manchester life spans to nineteen"
           }
         ],
         "context": [
@@ -726,22 +726,22 @@
           }
         ],
         "watch_out": "Industrial workers did not die young only from factory accidents—sewage leaking from shared privies into street pumps killed thousands.",
-        "prose_fp": "b7cdbef7"
+        "prose_fp": "92cd867f"
       },
       {
         "stage": 2,
         "passage": [
           {
             "hint": "Waterborne killer",
-            "bullet": "In October 1831, ships off the Baltic Sea carried a lethal waterborne killer into Sunderland port: Asiatic cholera."
+            "bullet": "Asiatic cholera reached Sunderland in October 1831 → killed over 52,000 Britons through severe dehydration"
           },
           {
             "hint": "Useless tar fires",
-            "bullet": "Brutal fluid loss thickened blood and turned victims’ skin blue, earning the grim name \"Blue Death\"."
+            "bullet": "Councils burned barrels of pitch and tar in streets because doctors still blamed foul miasma"
           },
           {
             "hint": "Leaking water pumps",
-            "bullet": "By 1832, over 52,000 deaths struck across Britain."
+            "bullet": "Tar smoke could not stop cholera bacteria seeping from leaking cesspools into shared water pumps"
           }
         ],
         "context": [
@@ -769,8 +769,8 @@
           }
         ],
         "watch_out": "Unlike plague carried by rat fleas, Asiatic cholera spread through tiny bacteria swallowed in sewage-polluted drinking water.",
-        "prose_hash": "51c0f8cae1",
-        "prose_fp": "4e17142e",
+        "prose_hash": "ff6fbde871",
+        "prose_fp": "48e43a12",
         "question_hash": "03b005c1f4"
       },
       {
@@ -778,15 +778,15 @@
         "passage": [
           {
             "hint": "1842 death report",
-            "bullet": "Keen to prove dirt caused want, clerk Edwin Chadwick printed his 1842 Sanitary Condition report."
+            "bullet": "Edwin Chadwick's 1842 report used death tables to link filthy slums with disease and poverty"
           },
           {
             "hint": "Optional 1848 law",
-            "bullet": "With grim death charts, Chadwick showed clean pipes would save tax cash by cutting sickness and workhouse costs."
+            "bullet": "Parliament's 1848 Public Health Act was permissive rather than compulsory → councils could ignore it"
           },
           {
             "hint": "Councils refused taxes",
-            "bullet": "As cholera returned, MPs passed the 1848 Public Health Act and set up a General Board of Health."
+            "bullet": "Guided by laissez-faire attitudes, local councils refused to spend taxpayers' money on new sewers"
           }
         ],
         "context": [
@@ -814,26 +814,26 @@
           }
         ],
         "watch_out": "Edwin Chadwick did not know about germs—he still blamed bad smells, yet he still pushed for the right fix of clean drains.",
-        "prose_hash": "e7e196f211",
-        "prose_fp": "70860abe",
+        "prose_hash": "f7e0a0bf18",
+        "prose_fp": "4d70bc77",
         "question_hash": "6cfbdf83c0"
       },
       {
         "stage": 4,
-        "prose_hash": "d34ab1b579",
+        "prose_hash": "d661fd7631",
         "question_hash": "b210dfb2e1",
         "passage": [
           {
             "hint": "200,000 flush toilets",
-            "bullet": "By 1855, London homes held over 200,000 flush toilets pouring raw waste through street drains into the River Thames."
+            "bullet": "By 1855, 200,000 flushing water closets poured raw sewage through storm drains straight into the Thames"
           },
           {
             "hint": "June 1858 heatwave",
-            "bullet": "Chemist Michael Faraday dropped white cards that vanished instantly into dark muck feeding London taps."
+            "bullet": "Heat above 35°C baked river waste into The Great Stink right outside Parliament"
           },
           {
             "hint": "MPs voted £3m",
-            "bullet": "In June 1858, summer heat past 35°C cooked river filth and unleashed The Great Stink round Parliament."
+            "bullet": "Lime-soaked curtains failed to block the smell → choked MPs voted £3m for drains in 18 days"
           }
         ],
         "context": [
@@ -861,22 +861,22 @@
           }
         ],
         "watch_out": "The 1858 Great Stink did not make MPs suddenly accept Germ Theory—they funded new sewers because the smell hit Parliament itself.",
-        "prose_fp": "955a714d"
+        "prose_fp": "dd0f3366"
       },
       {
         "stage": 5,
         "passage": [
           {
             "hint": "Waterproof brick tunnels",
-            "bullet": "Armed with Parliament’s grant, chief builder Joseph Bazalgette remade London’s drains from 1859 to 1875."
+            "bullet": "Joseph Bazalgette built 82 miles of brick intercepting sewers using waterproof Portland cement"
           },
           {
             "hint": "Flowing east past town",
-            "bullet": "Behind tall stone embankments."
+            "bullet": "Gently sloped tunnels caught sewage before it hit central London's river and carried it east"
           },
           {
             "hint": "Giant steam pumps",
-            "bullet": "Gentle slopes caught filth before it touched central river water."
+            "bullet": "Huge steam pumping stations at Abbey Mills and Crossness lifted waste into the outgoing tide"
           }
         ],
         "context": [
@@ -904,8 +904,8 @@
           }
         ],
         "watch_out": "Bazalgette's sewers did not chemically clean sewage in the 1860s—they carried waste past central London and pumped it onto the outgoing tide.",
-        "prose_hash": "cbff5b6456",
-        "prose_fp": "40dfcb47",
+        "prose_hash": "f13530a6cf",
+        "prose_fp": "0b53cb19",
         "question_hash": "9aa7fb7367"
       }
     ],
@@ -915,15 +915,15 @@
         "passage": [
           {
             "hint": "Ten-day Soho deaths",
-            "bullet": "Late in August 1854, sudden cholera tore through crowded Soho in central London."
+            "bullet": "In August 1854, cholera killed over 500 people in ten days near Broad Street"
           },
           {
             "hint": "Blaming bad air",
-            "bullet": "Over 500 deaths struck inside ten days within 250 yards of Broad Street."
+            "bullet": "Health officials blamed poisonous miasma vapours rising from decaying waste in Soho cesspools"
           },
           {
             "hint": "Water pumps ignored",
-            "bullet": "Panic swept dark alleys as three-quarters of neighbours packed carts and fled."
+            "bullet": "Clinging to bad-air theory blinded senior doctors to polluted water from the street pump"
           }
         ],
         "context": [
@@ -950,9 +950,9 @@
             "stem": "Blaming foul air stopped health officials from checking the contaminated water in ____________."
           }
         ],
-        "watch_out": "Check your timeline. John Snow investigated Soho in 1854, four years before the 1858 Great Stink and seven years before Pasteur's 1861 Germ Theory.",
-        "prose_hash": "6ee4f5ee20",
-        "prose_fp": "116d8f31",
+        "watch_out": "Check your timeline: John Snow investigated Soho in 1854, four years before the 1858 Great Stink and seven years before Pasteur's 1861 Germ Theory.",
+        "prose_hash": "e4185ce8e8",
+        "prose_fp": "d4d0d4f8",
         "question_hash": "3769890608"
       },
       {
@@ -960,15 +960,15 @@
         "passage": [
           {
             "hint": "Stomach not lungs",
-            "bullet": "Local doctor John Snow rejected old miasma views."
+            "bullet": "Cholera attacked the stomach rather than the lungs → Dr John Snow reasoned victims swallowed poison"
           },
           {
             "hint": "Street death map",
-            "bullet": "Seeing cholera hit the gut rather than lungs, Snow reasoned victims had swallowed dirty water."
+            "bullet": "Snow's street spot map showed cholera deaths clustering tightly around the Broad Street pump"
           },
           {
             "hint": "Safe brewery workers",
-            "bullet": "Pacing Soho’s streets, he marked each death with a black bar on a clear cholera spot map."
+            "bullet": "All 70 Lion Brewery workers drank free beer instead of pump water → zero died of cholera"
           }
         ],
         "context": [
@@ -995,9 +995,9 @@
             "stem": "All 70 workers at the ____________ escaped cholera because they drank ____________ instead of pump water."
           }
         ],
-        "watch_out": "John Snow did not see the cholera germ under a microscope—he proved. Water carried cholera through detective fieldwork and his Soho spot map.",
-        "prose_hash": "a460a59e43",
-        "prose_fp": "ca10f41b",
+        "watch_out": "John Snow did not see the cholera germ under a microscope—he proved water carried cholera through detective fieldwork and his Soho spot map.",
+        "prose_hash": "1ce647c47c",
+        "prose_fp": "0ab77bab",
         "question_hash": "c0d1cc2cfe"
       },
       {
@@ -1005,15 +1005,15 @@
         "passage": [
           {
             "hint": "Pump handle removed",
-            "bullet": "Snow showed his street map to vestry elders, and on 8 September 1854 workmen took off the Broad Street pump handle."
+            "bullet": "Parish officials removed the Broad Street pump handle on 8 September 1854 → Soho deaths faded"
           },
           {
             "hint": "Curate's detective work",
-            "bullet": "Soho’s deaths quickly slowed, yet doubters asked how sickness got down the well."
+            "bullet": "Reverend Henry Whitehead checked burial records → traced the first victim to baby Frances Lewis"
           },
           {
             "hint": "Three-foot sewage leak",
-            "bullet": "Parish priest Reverend Henry Whitehead checked church records and found the first case at 40 Broad Street."
+            "bullet": "Soiled nappy water poured into a cracked cesspool seeped three feet into the public well"
           }
         ],
         "context": [
@@ -1041,8 +1041,8 @@
           }
         ],
         "watch_out": "Snow did not smash the pump himself—he convinced parish leaders with his map, and Reverend Henry Whitehead later found the leaking cesspool.",
-        "prose_hash": "ecfd5af60d",
-        "prose_fp": "115d8722",
+        "prose_hash": "eb17b4d060",
+        "prose_fp": "e0123291",
         "question_hash": "32631e4ca4"
       },
       {
@@ -1050,15 +1050,15 @@
         "passage": [
           {
             "hint": "Why doctors doubted",
-            "bullet": "Bosses still doubted Snow since no lens had yet spotted any killer germ."
+            "bullet": "Stubborn officials still doubted John Snow because no microscope had yet shown the cholera germ"
           },
           {
             "hint": "1861 flask proof",
-            "bullet": "In 1861, French chemist Louis Pasteur proved his Germ Theory of Disease."
+            "bullet": "Louis Pasteur's 1861 swan-neck flasks proved dust microbes caused decay → disproved spontaneous generation"
           },
           {
             "hint": "1884 germ discovery",
-            "bullet": "Using bent glass swan-neck flasks to trap airborne dust germs, Pasteur disproved old tales of spontaneous generation."
+            "bullet": "Robert Koch isolated the comma-shaped Vibrio cholerae bacterium in 1884 → ended miasma theory forever"
           }
         ],
         "context": [
@@ -1086,26 +1086,26 @@
           }
         ],
         "watch_out": "Do not mix up Pasteur and Koch: Pasteur proved Germ Theory in 1861, while Koch spotted the cholera germ in 1884.",
-        "prose_hash": "4490125ee3",
-        "prose_fp": "fd282f1b",
+        "prose_hash": "af43a740bc",
+        "prose_fp": "45cf3b23",
         "question_hash": "9dc3b7ae5a"
       },
       {
         "stage": 5,
-        "prose_hash": "a55af4bb88",
+        "prose_hash": "8cd52c2c2a",
         "question_hash": "431deb9e83",
         "passage": [
           {
             "hint": "1867 vote and germ proof",
-            "bullet": "Once urban working men won the vote in 1867 beside Pasteur’s germ proof, MPs could no more ignore filthy slums."
+            "bullet": "Working-class town men won the vote in 1867 alongside Pasteur's germ proof → MPs had to act"
           },
           {
             "hint": "Compulsory 1875 law",
-            "bullet": "In 1875, Prime Minister Benjamin Disraeli drove the Public Health Act of 1875 into law, ending lazy excuses."
+            "bullet": "Prime Minister Benjamin Disraeli passed the 1875 Public Health Act → strictly compulsory unlike 1848"
           },
           {
             "hint": "Duties for every council",
-            "bullet": "Unlike 1848’s weak text, this law worked because it was strictly compulsory across Great Britain."
+            "bullet": "Councils had to hire health officers and water inspectors and provide clean water and covered sewers"
           }
         ],
         "context": [
@@ -1133,7 +1133,7 @@
           }
         ],
         "watch_out": "The 1875 Act succeeded where 1848 failed because it was compulsory—councils could no longer refuse to build sewers to save tax money.",
-        "prose_fp": "7634e26f"
+        "prose_fp": "2d4dab45"
       }
     ],
     "lesson_6": [
@@ -1142,15 +1142,15 @@
         "passage": [
           {
             "hint": "1800 slum danger",
-            "bullet": "In 1800, Britain’s smoky mill cities were deadly traps where infant deaths topped 50%."
+            "bullet": "In 1800, smoky factory towns were filthy death traps where infant deaths topped 50%"
           },
           {
             "hint": "1900 cleaner cities",
-            "bullet": "Under hands-off laissez-faire rule, private firms pumped brown river water into town taps while poor families shared overflowing yard pits."
+            "bullet": "By 1900, British cities had clean piped water, covered sewers, and rising working-class life spans"
           },
           {
             "hint": "Four linked causes",
-            "bullet": "By 1900, British towns ran on clean piped water and covered sewers, lifting worker life spans steadily."
+            "bullet": "Rapid progress rested on disease mapping, civil engineering, germ science, and compulsory national law"
           }
         ],
         "context": [
@@ -1178,8 +1178,8 @@
           }
         ],
         "watch_out": "Public health did not improve because of one hero alone—disease mapping, engineering, germ science, and compulsory law all worked together.",
-        "prose_hash": "6a048f6dac",
-        "prose_fp": "4ddd27b4",
+        "prose_hash": "d81aa23546",
+        "prose_fp": "e5c05ec8",
         "question_hash": "701622672a"
       },
       {
@@ -1187,15 +1187,15 @@
         "passage": [
           {
             "hint": "Soho death map",
-            "bullet": "Smart detective work cracked the first wall during Soho’s 1854 cholera blast."
+            "bullet": "Dr John Snow plotted 616 Soho cholera deaths in 1854 around the Broad Street pump"
           },
           {
             "hint": "Brewery proof",
-            "bullet": "While medical elders clung to miasma theory, Dr John Snow mapped 616 deaths circling the Broad Street water pump."
+            "bullet": "Zero deaths among beer-drinking Lion Brewery workers strengthened Snow's case against polluted pump water"
           },
           {
             "hint": "Focus shifts to water",
-            "bullet": "His spot map proved cholera moved through tainted water."
+            "bullet": "Removing the pump handle halted the outbreak → shifted reform from cleaning air to cleaning water"
           }
         ],
         "context": [
@@ -1223,8 +1223,8 @@
           }
         ],
         "watch_out": "Remember Snow's limit too: because he could not show the germ under a microscope, many officials ignored him until Pasteur and Koch.",
-        "prose_hash": "002052a1d0",
-        "prose_fp": "39592779",
+        "prose_hash": "cbe25671d5",
+        "prose_fp": "12c45ae3",
         "question_hash": "4badddb3bc"
       },
       {
@@ -1232,15 +1232,15 @@
         "passage": [
           {
             "hint": "1858 Great Stink",
-            "bullet": "Before 1858, 200,000 flush toilets poured raw waste straight into the Thames until June 1858 heat brought The Great Stink round Parliament."
+            "bullet": "After 200,000 water closets fouled the Thames, the June 1858 Great Stink panicked Westminster MPs"
           },
           {
             "hint": "82 miles of sewers",
-            "bullet": "Driven from river halls by thick stench, MPs ended laissez-faire delay and voted £3 million for new drains."
+            "bullet": "MPs voted £3 million for Sir Joseph Bazalgette to build 82 miles of intercepting sewers"
           },
           {
             "hint": "Clean drinking water",
-            "bullet": "Chief builder Sir Joseph Bazalgette laid eighty-two miles of brick intercepting sewers bound with waterproof Portland cement."
+            "bullet": "Carrying 420 million gallons daily past central London kept sewage out of water and ended cholera"
           }
         ],
         "context": [
@@ -1268,8 +1268,8 @@
           }
         ],
         "watch_out": "Explain Bazalgette's limit clearly: his sewers saved London, whereas northern towns like Manchester and Leeds still needed the 1875 Act.",
-        "prose_hash": "90c3f7fdc4",
-        "prose_fp": "90ea3f8e",
+        "prose_hash": "89b9ed2d59",
+        "prose_fp": "7d8714f6",
         "question_hash": "1041266b5d"
       },
       {
@@ -1277,15 +1277,15 @@
         "passage": [
           {
             "hint": "1861 flask proof",
-            "bullet": "Before 1861, tight-fisted ratepayers fought sewer bills, claiming illness sprang out of rot by spontaneous generation."
+            "bullet": "Louis Pasteur kept sterilised broth pure in swan-neck flasks → proved tiny microbes caused decay"
           },
           {
             "hint": "1884 microscope proof",
-            "bullet": "In 1861, French chemist Louis Pasteur backed Germ Theory after clear broth stayed pure inside bent swan-neck flasks."
+            "bullet": "Robert Koch isolated the comma-shaped Vibrio cholerae bacterium in 1884 under his microscope"
           },
           {
             "hint": "No more excuses",
-            "bullet": "Twenty-three years later, in 1884, German scientist Robert Koch spotted the comma-shaped cholera germ beneath his lab glass."
+            "bullet": "Hard laboratory proof confirmed John Snow's findings and left councils no scientific excuse to delay"
           }
         ],
         "context": [
@@ -1313,8 +1313,8 @@
           }
         ],
         "watch_out": "Watch your dates carefully: Koch spotted the cholera bacterium in 1884, nine years after the 1875 Public Health Act had already passed.",
-        "prose_hash": "0e416cc03b",
-        "prose_fp": "d90622c4",
+        "prose_hash": "3200486d77",
+        "prose_fp": "19c4e6b6",
         "question_hash": "1fb2d55619"
       },
       {
@@ -1322,15 +1322,15 @@
         "passage": [
           {
             "hint": "1867 vote change",
-            "bullet": "Voter reform sealed the last turn in 1867 when town working men won the right to vote."
+            "bullet": "Working-class town men won the vote in 1867 → pushed Disraeli's government to tackle slum health"
           },
           {
             "hint": "Compulsory new law",
-            "bullet": "Whereas Edwin Chadwick’s 1848 Act had failed because town health boards were permissive."
+            "bullet": "Chadwick's 1848 law failed because rules were permissive, whereas the 1875 Act was compulsory"
           },
           {
             "hint": "Duties for every town",
-            "bullet": "Every council now had to appoint a medical officer of health, pave lanes, collect refuse, and lay clean piped water."
+            "bullet": "Every council had to appoint a health officer, pave streets, collect rubbish, and pipe clean water"
           }
         ],
         "context": [
@@ -1358,8 +1358,8 @@
           }
         ],
         "watch_out": "Show how factors worked together: science and engineering proved how to beat cholera, while the 1875 Act forced every town to act.",
-        "prose_hash": "a15d1d4dc0",
-        "prose_fp": "9a92ba06",
+        "prose_hash": "e8063df395",
+        "prose_fp": "afd06d22",
         "question_hash": "c0e2049e6e"
       }
     ]

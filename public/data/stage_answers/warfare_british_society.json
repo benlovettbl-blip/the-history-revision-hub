@@ -11,15 +11,15 @@
         "passage": [
           {
             "hint": "Birth decided command",
-            "bullet": "Across medieval England, war mirrored everyday society."
+            "bullet": "Kings, earls, and barons led armies by noble birth → wealth and rank controlled military command"
           },
           {
             "hint": "Knights paid own gear",
-            "bullet": "The composition of the army split into aristocratic cavalry, peasant infantry, and foot archers."
+            "bullet": "Mounted knights used estate rents to buy horses and armour → fought with chivalric honour and lances"
           },
           {
             "hint": "Peasant foot soldiers",
-            "bullet": "Top army command went to barons, earls, and the king by noble birth."
+            "bullet": "Poor peasants served on foot with bills and spears → outnumbered rich knights in every army"
           }
         ],
         "context": [
@@ -56,15 +56,15 @@
         "passage": [
           {
             "hint": "Scottish spear circles",
-            "bullet": "Before 1300, most medieval generals relied on a thundering cavalry charge to shatter enemy morale."
+            "bullet": "Scottish armies formed dense schiltrons with twelve-foot spears → terrified charging warhorses into swerving away"
           },
           {
             "hint": "Six-foot yew longbow",
-            "bullet": "Yet two tactical shifts overturned old strategy, tight formations, and hand-to-hand combat."
+            "bullet": "English kings hired foot archers with the six-foot yew longbow → turned common yeomen into battle winners"
           },
           {
             "hint": "Fast deadly shooting",
-            "bullet": "First, Scottish armies perfected dense hedgehog circles called schiltrons, holding long twelve-foot spears outward so warhorses swerved."
+            "bullet": "Trained archers fired 10 to 15 iron arrows per minute → hit targets from 250 yards"
           }
         ],
         "context": [
@@ -95,21 +95,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "2cd740764c",
-        "prose_fp": "930718e8",
+        "prose_hash": "482597a35c",
+        "prose_fp": "d50a7003",
         "question_hash": "9a2198c3b2",
         "passage": [
           {
             "hint": "Explosive powder mix",
-            "bullet": "While bows ruled fields, gunpowder mixed saltpetre, charcoal."
+            "bullet": "Gunpowder mixed saltpetre, charcoal, and sulphur after 1320 → launched early English cannon despite crude designs"
           },
           {
             "hint": "Dangerous slow bombards",
-            "bullet": "Early pots fired bolts inaccurately, and cast-iron hoops could burst and kill the crew."
+            "bullet": "Early guns could burst and kill crews → giant bombards like Mons Meg crawled on ox carts"
           },
           {
             "hint": "Smashing castle walls",
-            "bullet": "Later smiths bound thick staves to forge siege bombards like Mons Meg."
+            "bullet": "Heavy iron and stone shot battered tall curtain walls → ended months-long starvation sieges in days"
           }
         ],
         "context": [
@@ -136,7 +136,7 @@
             "stem": "Heavy cannon shot battered down tall stone ____________ in days rather than waiting through long ____________."
           }
         ],
-        "watch_out": "Early cannon changed castle sieges much faster than open battles—heavy."
+        "watch_out": "Early cannon changed castle sieges much faster than open battles—heavy guns were far too slow to aim at moving armies."
       },
       {
         "stage": 4,
@@ -146,15 +146,15 @@
         "passage": [
           {
             "hint": "Expensive horse losses",
-            "bullet": "By 1340, defeats in Scotland taught English leaders about cavalry vulnerability."
+            "bullet": "Defeats in Scotland killed costly trained destriers → English generals stopped blind frontal horse charges by 1340"
           },
           {
             "hint": "Fighting on foot",
-            "bullet": "Trained destriers cost years of peasant rent to replace, so generals stopped blind frontal charges."
+            "bullet": "Commanders told knights to dismount beside archers and billmen → steel plate replaced chainmail against arrows"
           },
           {
             "hint": "New scouting roles",
-            "bullet": "Instead, war saw the steady decline of the mounted knight."
+            "bullet": "By 1460 mounted riders mostly scouted, raided flanks, and chased fleeing foes → ended knight dominance"
           }
         ],
         "context": [
@@ -181,7 +181,7 @@
             "stem": "By the late medieval year ____________, mounted riders mainly handled ____________, flank raids, and chasing broken enemies."
           }
         ],
-        "watch_out": "Mounted knights did not disappear by 1500—they still fought on."
+        "watch_out": "Mounted knights did not disappear by 1500—they still fought on foot in plate armour and rode on raids and scouting."
       },
       {
         "stage": 5,
@@ -191,15 +191,15 @@
         "passage": [
           {
             "hint": "Nobles still led",
-            "bullet": "Across English warfare from 1250 to 1500, continuity sat beside sharp change."
+            "bullet": "High social rank still decided army command → kings trusted rich landowners to lead armed retainers"
           },
           {
             "hint": "Archers filled armies",
-            "bullet": "High social rank still determined army command as kings trusted wealthy landowners to lead retainers."
+            "bullet": "Foot archers formed three-quarters to four-fifths of Henry V’s Agincourt army → yeomen toppled proud knights"
           },
           {
             "hint": "Sieges changed fastest",
-            "bullet": "Yet beneath royal banners, the actual shape of combat turned upside down."
+            "bullet": "Slow cannon suited static walls better than moving troops → changed sieges faster than field battles"
           }
         ],
         "context": [
@@ -238,15 +238,15 @@
         "passage": [
           {
             "hint": "Forty-day land duty",
-            "bullet": "In 1250, raising a medieval feudal army rested on land duties."
+            "bullet": "Barons owed forty days of knight service each year → Commissioners of Array drafted villagers by wealth"
           },
           {
             "hint": "Distant wars broke limits",
-            "bullet": "Under strict feudal duties, barons owed forty-day service limits with their knights each year."
+            "bullet": "Long campaigns in Scotland and France outlasted six weeks → feudal service ran out mid-campaign"
           },
           {
             "hint": "Bribes and scutage tax",
-            "bullet": "Meanwhile, Commissioners of Array under the Assize of Arms drafted villagers matched to property wealth."
+            "bullet": "Barons paid scutage tax instead of fighting → reluctant peasants bribed officials or slipped straight home"
           }
         ],
         "context": [
@@ -277,21 +277,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "f18f1b693b",
-        "prose_fp": "5410190b",
+        "prose_hash": "5c6385a082",
+        "prose_fp": "31fc325b",
         "question_hash": "4f9ff41f9e",
         "passage": [
           {
             "hint": "Written army contracts",
-            "bullet": "Faced with French wars."
+            "bullet": "After 1327 kings signed written indentures with noble captains → hired fixed bands of archers and knights"
           },
           {
             "hint": "Double daily wages",
-            "bullet": "Royal clerks signed formal written indentures with noble captains promising fixed numbers of mounted archers and men-at-arms."
+            "bullet": "Archers earned 6 pence a day → double a carpenter’s pay plus a share of enemy ransoms"
           },
           {
             "hint": "Tougher loyal retinues",
-            "bullet": "Regular pay transformed recruitment and loyalty."
+            "bullet": "Paid contract armies served for months without forty-day limits → stayed much tougher and better disciplined"
           }
         ],
         "context": [
@@ -328,15 +328,15 @@
         "passage": [
           {
             "hint": "Noble knightly training",
-            "bullet": "England had no barracks or drill sergeants between 1250 and 1500."
+            "bullet": "Noble boys served as pages at seven and then squires → tournaments hardened knights for lance charges"
           },
           {
             "hint": "No group drill",
-            "bullet": "Noble sons entered great households at seven, serving as pages before training as squires."
+            "bullet": "England had no barracks or drill sergeants → village troops lacked practice moving cleanly as large units"
           },
           {
             "hint": "Sunday archery laws",
-            "bullet": "Riding in full armour, tilting at targets."
+            "bullet": "In 1363 Edward III banned football and bowls → forced men aged fifteen to sixty onto archery butts"
           }
         ],
         "context": [
@@ -373,15 +373,15 @@
         "passage": [
           {
             "hint": "Taxes and food seizure",
-            "bullet": "Even civilians far from battle suffered heavy burdens from war taxes and compulsory purveyance."
+            "bullet": "Heavy poll taxes sparked the 1381 Peasants’ Revolt → royal purveyors seized villagers’ grain at low prices"
           },
           {
             "hint": "Chevauchée raids in France",
-            "bullet": "Parliament voted flat poll taxes—triggering the 1381 Peasants’ Revolt."
+            "bullet": "English knights led chevauchée raids to burn farms → aimed to wreck the French king’s tax base"
           },
           {
             "hint": "Enemy border attacks",
-            "bullet": "Worse still, royal purveyors used compulsory purchase or seizure to take villagers’ carts, grain."
+            "bullet": "Scottish raiders hit northern English villages → French ships attacked and burned south-coast ports like Southampton"
           }
         ],
         "context": [
@@ -418,15 +418,15 @@
         "passage": [
           {
             "hint": "Craft guilds profited",
-            "bullet": "Between 1250 and 1500, not every civilian stood on the losing side."
+            "bullet": "Bowyers, fletchers, armourers, and ship crews profited from royal contracts → ransom gold built grand manor halls"
           },
           {
             "hint": "Town wall tolls",
-            "bullet": "Guilds of bowyers, fletchers, armourers, and merchant mariners profited from royal war contracts."
+            "bullet": "Towns collected a local market toll called murage → spent cash repairing strong defensive stone walls"
           },
           {
             "hint": "Villagers suffered most",
-            "bullet": "Towns collected a local market toll called murage spent repairing defensive stone walls."
+            "bullet": "Coastal families watched for French ships → northern villages sheltered cattle inside fortified church towers"
           }
         ],
         "context": [
@@ -465,15 +465,15 @@
         "passage": [
           {
             "hint": "Revenge for Stirling",
-            "bullet": "In September 1297."
+            "bullet": "Wallace beat England at Stirling Bridge in 1297 → Edward I marched north in 1298 for revenge"
           },
           {
             "hint": "Scorched earth retreat",
-            "bullet": "Furious, King Edward I marched north the following summer determined to crush Scottish resistance."
+            "bullet": "Wallace burned crops to starve Edward’s huge army → two Scottish nobles betrayed his camp near Falkirk"
           },
           {
             "hint": "Heavily outnumbered Scots",
-            "bullet": "Wallace wisely burned crops ahead of the invaders."
+            "bullet": "Edward brought around 15,000 soldiers with Welsh longbows → Wallace fielded barely 6,000 Scots on foot"
           }
         ],
         "context": [
@@ -500,7 +500,7 @@
             "stem": "On 22 July 1298, Edward I commanded around ____________ troops against Wallace’s smaller force of barely ____________ Scots."
           }
         ],
-        "watch_out": "Wallace did not plan to meet Edward in open battle—he."
+        "watch_out": "Wallace did not plan to meet Edward in open battle—he only stood at Falkirk after Scottish nobles betrayed his position."
       },
       {
         "stage": 2,
@@ -510,15 +510,15 @@
         "passage": [
           {
             "hint": "Hill and bog barrier",
-            "bullet": "Knowing his horsemen could never match Edward’s chivalry, William Wallace chose defensive ground brilliantly."
+            "bullet": "Wallace picked a hillside near Falkirk Wood behind a boggy stream → trapped charging English horses in mud"
           },
           {
             "hint": "Braced spear circles",
-            "bullet": "He arrayed his army along a rising hillside near Falkirk Wood."
+            "bullet": "Four tight circular schiltrons used stakes and ropes → braced front ranks against heavy warhorses"
           },
           {
             "hint": "Archers between rings",
-            "bullet": "Horses galloping blindly down and up that marsh risked sinking belly-deep under arrow fire."
+            "bullet": "Lightly armoured bowmen from Ettrick Forest filled gaps → few Scottish knights waited behind the ridge"
           }
         ],
         "context": [
@@ -555,15 +555,15 @@
         "passage": [
           {
             "hint": "Reckless English earls",
-            "bullet": "Before combat opened at Falkirk, King Edward wanted his men fed."
+            "bullet": "Impatient English earls ignored Edward’s wait for food → raced round the bog to grab battle glory"
           },
           {
             "hint": "Scottish cavalry fled",
-            "bullet": "Charging round both sides of the swamp, English knights immediately struck Scotland’s small noble cavalry."
+            "bullet": "Jealous Scottish knights fled without fighting → left unarmoured archers from Ettrick Forest cut down quickly"
           },
           {
             "hint": "Schiltrons stopped horses",
-            "bullet": "Jealous of Wallace, those Scottish riders fled the battlefield without charging to support the schiltrons."
+            "bullet": "English knights charged the twelve-foot spear walls → warhorses refused the spikes and the attack stalled"
           }
         ],
         "context": [
@@ -600,15 +600,15 @@
         "passage": [
           {
             "hint": "Calling up Welsh bows",
-            "bullet": "At this stalemate, Edward I showed why he ranked among England’s ablest war kings."
+            "bullet": "Edward pulled horsemen back and ordered Welsh longbows forward → shot arrows cleanly into packed rings"
           },
           {
             "hint": "Trapped inside circles",
-            "bullet": "He pulled cavalry clear and brought up skilled Welsh longbows."
+            "bullet": "Scots dare not break circles to chase archers → waiting English knights would cut scattered men down"
           },
           {
             "hint": "Knights broke gaps",
-            "bullet": "Because the Scots lacked bowmen, arrows ripped cleanly into crowded formations."
+            "bullet": "Once arrows tore fatal gaps in the rings → regrouped English knights charged in and shattered resistance"
           }
         ],
         "context": [
@@ -645,15 +645,15 @@
         "passage": [
           {
             "hint": "Heavy Scottish losses",
-            "bullet": "Over two thousand Scots died at Falkirk."
+            "bullet": "Over two thousand Scots died at Falkirk → Wallace resigned as Guardian before his 1305 capture"
           },
           {
             "hint": "Why Wallace lost",
-            "bullet": "Even so, Wallace used terrain and schiltrons brilliantly before being undone by army size and betrayal."
+            "bullet": "Wallace picked strong ground and schiltrons → beaten by smaller numbers, missing horse support, and noble betrayal"
           },
           {
             "hint": "Combined arms lesson",
-            "bullet": "Above all, the Battle of Falkirk 1298 revealed exact reasons for its outcome."
+            "bullet": "Edward proved longbows plus armoured knights beat static spears → set England’s winning battle pattern"
           }
         ],
         "context": [
@@ -692,15 +692,15 @@
         "passage": [
           {
             "hint": "Disease at Harfleur",
-            "bullet": "To press English royal claims to French lands and the throne."
+            "bullet": "Sieging Harfleur took five weeks in damp marshes → dysentery killed or weakened thousands of English soldiers"
           },
           {
             "hint": "Hungry march north",
-            "bullet": "Taking Harfleur cost five miserable weeks as damp marshes spread deadly dysentery."
+            "bullet": "Henry marched 150 miles toward Calais → flooded Somme crossings trapped hungry men without bread"
           },
           {
             "hint": "Three-to-one odds",
-            "bullet": "Refusing empty retreat, Henry gambled on marching 150 miles north to English-held Calais."
+            "bullet": "Around 20,000 to 25,000 French troops blocked Henry’s army → outnumbered 6,000 English archers and 1,000 men-at-arms"
           }
         ],
         "context": [
@@ -737,15 +737,15 @@
         "passage": [
           {
             "hint": "Narrowed by woods",
-            "bullet": "Facing three-to-one odds on crisp St Crispin’s morning at Agincourt, Henry V used terrain brilliantly."
+            "bullet": "Henry wedged his thin line between thick woods → stopped huge French forces wrapping round his flanks"
           },
           {
             "hint": "Rain-soaked ploughed clay",
-            "bullet": "He squeezed his thin line between thick woods at Agincourt and Tramecourt."
+            "bullet": "Heavy rain turned freshly ploughed fields into deep mud → slowed heavily armoured French attackers down"
           },
           {
             "hint": "Angled oak stakes",
-            "bullet": "Dismounted men-at-arms fought in steady blocks beside the archers."
+            "bullet": "Every archer hammered a pointed six-foot oak stake into mud → built a spiky wall against horses"
           }
         ],
         "context": [
@@ -782,15 +782,15 @@
         "passage": [
           {
             "hint": "Provoking French attack",
-            "bullet": "For three tense hours at Agincourt neither side moved, while hungry Englishmen hoped France would attack first."
+            "bullet": "After three tense hours, Sir Thomas Erpingham gave the order → English archers moved forward in range"
           },
           {
             "hint": "60,000 arrows per minute",
-            "bullet": "Suddenly, veteran commander Sir Thomas Erpingham gave the advance order under Henry’s orders."
+            "bullet": "Archers loosed over 60,000 arrows a minute from 250 yards → forced angry French nobles to charge"
           },
           {
             "hint": "Horses crashed back",
-            "bullet": "Proud French nobles shoved common crossbowmen to the rear."
+            "bullet": "Impaled on stakes in muddy furrows, panicked horses bolted back → smashed straight into advancing French footmen"
           }
         ],
         "context": [
@@ -827,15 +827,15 @@
         "passage": [
           {
             "hint": "Exhausted in heavy steel",
-            "bullet": "Trudging through mire churned by fleeing horses."
+            "bullet": "Trudging through churned mud in 60 to 80 pounds of plate → French knights reached lines exhausted"
           },
           {
             "hint": "Crushed between woods",
-            "bullet": "Woodland and flanking arrows crushed soldiers too tightly together in deep mud to raise swords."
+            "bullet": "Flanking arrows and narrow woods jammed French troops too tightly → men fell in suffocating heaps"
           },
           {
             "hint": "Bitter close-up fight",
-            "bullet": "Fallen knights piled in suffocating heaps."
+            "bullet": "Henry fought in front despite an axe blow → archers ran in with hammers, mallets, and daggers"
           }
         ],
         "context": [
@@ -872,15 +872,15 @@
         "passage": [
           {
             "hint": "Slaying French captives",
-            "bullet": "Late in the afternoon at Agincourt."
+            "bullet": "Fearing a baggage raid would free captives, Henry ordered prisoners killed → showed ruthless battlefield command"
           },
           {
             "hint": "Lopsided death toll",
-            "bullet": "He ruthlessly ordered most prisoners slain until danger passed."
+            "bullet": "Around 6,000 French soldiers died against barely 500 English dead → shattered France’s noble leadership"
           },
           {
             "hint": "Treaty of Troyes",
-            "bullet": "Final counts recorded up to 6,000 French dead against barely five hundred English dead."
+            "bullet": "Mud, woods, stakes, longbows, and French mistakes won Normandy → Treaty of Troyes named Henry heir to France"
           }
         ],
         "context": [
@@ -919,15 +919,15 @@
         "passage": [
           {
             "hint": "Retiring bows in 1595",
-            "bullet": "Early in the sixteenth century, English kings prized the longbow."
+            "bullet": "In 1595 Queen Elizabeth ordered militias to swap bows for muskets → cut training from ten years to three weeks"
           },
           {
             "hint": "Heavy prop-rested guns",
-            "bullet": "In 1595, Queen Elizabeth ordered county militias to retire bows for new muskets."
+            "bullet": "Matchlocks weighed twenty pounds and needed wooden props → still pierced steel armour at eighty yards"
           },
           {
             "hint": "Slow weather-shy firing",
-            "bullet": "Archers needed ten years of growth."
+            "bullet": "Rain and wind ruined loose powder and glowing match → forty-two steps allowed one shot per minute"
           }
         ],
         "context": [
@@ -964,15 +964,15 @@
         "passage": [
           {
             "hint": "Pikemen shielded gunners",
-            "bullet": "Because a musketeer stood helpless while swabbing his barrel for a minute, infantry needed bodyguards."
+            "bullet": "Sixteen-to-eighteen-foot pikes guarded helpless reloading musketeers → blocked charging cavalry behind steel hedges"
           },
           {
             "hint": "Dutch rolling fire",
-            "bullet": "Generals therefore teamed musketeers with heavy squares of pikemen."
+            "bullet": "Under the Dutch countermarch, six ranks stepped forward in turns → kept steady shooting going without gaps"
           },
           {
             "hint": "Swedish triple shot",
-            "bullet": "Carrying ash spears sixteen to eighteen feet long."
+            "bullet": "By the 1630s Gustavus Adolphus lined up three firing ranks → blasted foes together before charging"
           }
         ],
         "context": [
@@ -1009,15 +1009,15 @@
         "passage": [
           {
             "hint": "Lighter rider armour",
-            "bullet": "Horsemen changed almost as drastically as foot troops."
+            "bullet": "Heavy steel slowed horses down → seventeenth-century cavalry wore thick buff coats, breastplates, and lobster-pot helmets"
           },
           {
             "hint": "Sword beat pistol trot",
-            "bullet": "Full steel slowed horses down, so seventeenth-century cavalry wore thick leather buff coats, breastplate, backplate."
+            "bullet": "Slow German caracole pistol trots lacked punch → bold sword charges broke enemy flanks much faster"
           },
           {
             "hint": "Fast-riding dragoons",
-            "bullet": "Early German caracole tactics saw riders trotting gently to fire short-range pistols."
+            "bullet": "Dragoons rode quick ponies to hedges or bridges → dismounted to fire crisp musket volleys from cover"
           }
         ],
         "context": [
@@ -1054,15 +1054,15 @@
         "passage": [
           {
             "hint": "Safer faster flintlock",
-            "bullet": "Three shifts reshaped late Stuart armies after 1660."
+            "bullet": "Spring-fired flintlock muskets struck flint on steel → ditched dangerous glowing ropes and tripled shots per minute"
           },
           {
             "hint": "Bayonets ended pikes",
-            "bullet": "First, flintlock new muskets replaced glowing ropes."
+            "bullet": "The socket bayonet locked round the outside of musket muzzles → ended sixteen-foot pikes by 1700"
           },
           {
             "hint": "Permanent paid regiments",
-            "bullet": "A spring hammer struck flint on steel in the pan."
+            "bullet": "Fear of Cromwell made MPs distrust soldiers → yet Charles II kept permanent Horse and Guards regiments"
           }
         ],
         "context": [
@@ -1099,15 +1099,15 @@
         "passage": [
           {
             "hint": "40,000 redcoat regulars",
-            "bullet": "Comparing 1500 with 1700 shows sharp change from seasonal medieval levies to bayonet-armed redcoats."
+            "bullet": "By 1697 William III kept 40,000+ permanent soldiers → paid through taxes, credit, and Bank of England loans"
           },
           {
             "hint": "Uniforms and cartridges",
-            "bullet": "Feudal bows and sixteen-foot pikes vanished as William III sustained 40,000+ regulars in 1697."
+            "bullet": "Redcoats used state uniforms and pre-measured paper cartridges → made loading faster and armies tidier"
           },
           {
             "hint": "Stubborn noble continuity",
-            "bullet": "Armies relied on regular Parliamentary taxation, Bank of England credit, state uniforms."
+            "bullet": "Smoothbore muskets still wobbled badly → wealthy nobles still bought and kept almost every top officer rank"
           }
         ],
         "context": [
@@ -1146,15 +1146,15 @@
         "passage": [
           {
             "hint": "Tudor county militias",
-            "bullet": "Under Tudor Queen Elizabeth’s Militia Act 1558, county Lords Lieutenant took charge of shire readiness."
+            "bullet": "Under the 1558 Militia Act, Lords Lieutenant ran county defence → from 1573 picked locals drilled in Trained Bands"
           },
           {
             "hint": "Forcing poor men abroad",
-            "bullet": "From 1573, the Crown picked sturdy locals for monthly drill inside elite Trained Bands."
+            "bullet": "For foreign wars, magistrates pressed poor unemployed beggars → kept wealthier townsmen safely at home"
           },
           {
             "hint": "Musters failed in 1642",
-            "bullet": "For foreign wars, magistrates forced poor unemployed beggars into ranks."
+            "bullet": "Except in London, country Trained Bands drank and refused to leave shires → forced conscripts deserted both sides"
           }
         ],
         "context": [
@@ -1191,15 +1191,15 @@
         "passage": [
           {
             "hint": "Removing noble commanders",
-            "bullet": "By late 1644, bloody draws proved noble Parliamentary generals lacked the ruthless will to beat King Charles."
+            "bullet": "Noble generals drew indecisive battles → 1645 Self-Denying Ordinance forced MPs and Lords to quit army posts"
           },
           {
             "hint": "22,000 national regulars",
-            "bullet": "Parliament passed the Self-Denying Ordinance in 1645."
+            "bullet": "Parliament created the 22,000-strong New Model Army in February 1645 → paid centrally from Westminster taxes"
           },
           {
             "hint": "Fairfax and Cromwell lead",
-            "bullet": "This law forced MPs and Lords to resign military commands so professional officers could take over."
+            "bullet": "Sir Thomas Fairfax commanded the army → Oliver Cromwell got an exemption to lead disciplined Ironsides horse"
           }
         ],
         "context": [
@@ -1230,21 +1230,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "8f2da4603a",
-        "prose_fp": "7f49e49d",
+        "prose_hash": "40df795d08",
+        "prose_fp": "36b6962b",
         "question_hash": "6f530d4a93",
         "passage": [
           {
             "hint": "Promotion by skill",
-            "bullet": "Choosing merit ahead of noble birth."
+            "bullet": "Cromwell promoted skilled yeomen and tradesmen on merit → put dedicated captains ahead of idle earls"
           },
           {
             "hint": "Strict redcoat rules",
-            "bullet": "Cromwell promoted skilled, committed men on merit ahead of noble birth."
+            "bullet": "Troops wore Venetian red coats under strict Laws of War → punished swearing, drunkenness, looting, and desertion"
           },
           {
             "hint": "Steady daily wages",
-            "bullet": "Foot troops wore Venetian red coats Redcoats under strict Laws of War banning camp vices."
+            "bullet": "Regular 8 pence daily pay kept soldiers fed and honest → sharply cut desertion and village theft"
           }
         ],
         "context": [
@@ -1271,7 +1271,7 @@
             "stem": "Paying soldiers a reliable ____________ every day helped reduce ____________ across Parliament’s new army."
           }
         ],
-        "watch_out": "Redcoats began as a cheap dye choice for the New."
+        "watch_out": "Redcoats began as a cheap dye choice for the New Model Army—only later did red become Britain’s iconic army colour."
       },
       {
         "stage": 4,
@@ -1281,15 +1281,15 @@
         "passage": [
           {
             "hint": "Printed picture drill",
-            "bullet": "Modern war forced New Model training of combatants into strict collective teamwork."
+            "bullet": "Sergeants drilled troops daily using Jacob de Gheyn’s Exercise of Arms → soldiers wheeled pikes and fired cleanly"
           },
           {
             "hint": "Puritan pocket bibles",
-            "bullet": "Using illustrated printed books like Jacob de Gheyn’s Exercise of Arms."
+            "bullet": "Soldiers carried the 16-page Souldiers Pocket Bible → believed God backed their cause and fought bravely"
           },
           {
             "hint": "Half were conscripted",
-            "bullet": "Faith powered New Model drill further."
+            "bullet": "About half the footmen were drafted by county quotas → tough camp training quickly turned them sharp"
           }
         ],
         "context": [
@@ -1316,7 +1316,7 @@
             "stem": "Even though roughly half its infantry was ____________ through ____________, constant camp drill made every unit sharp."
           }
         ],
-        "watch_out": "Not every New Model soldier was a keen Puritan volunteer—around."
+        "watch_out": "Not every New Model soldier was a keen Puritan volunteer—around half its footmen were pressed conscripts shaped by hard drill."
       },
       {
         "stage": 5,
@@ -1326,15 +1326,15 @@
         "passage": [
           {
             "hint": "Putney army debates",
-            "bullet": "Turning weavers and cobblers into full-time regulars brought political shocks."
+            "bullet": "When MPs refused back pay in 1647, soldiers debated Cromwell at Putney → demanded wider voting rights"
           },
           {
             "hint": "Disbanded in 1660",
-            "bullet": "When MPs tried disbanding the army in 1647 without back wages."
+            "bullet": "Fearing a radical Puritan army, Parliament and Charles II disbanded most units in 1660 → nobles bought ranks again"
           },
           {
             "hint": "Lasting military legacy",
-            "bullet": "Later, Parliament and the restored king feared a politically active."
+            "bullet": "Fairfax’s army left three traditions → redcoats, national tax funding, and collective daily drill"
           }
         ],
         "context": [
@@ -1373,15 +1373,15 @@
         "passage": [
           {
             "hint": "Fighting on English soil",
-            "bullet": "Under Tudor monarchs Henry VIII and Elizabeth, foreign fighting took place overseas, sparing English farms direct pillage."
+            "bullet": "Tudor wars stayed overseas, whereas Civil War armies marched across English shires → hit farms directly"
           },
           {
             "hint": "One in four men",
-            "bullet": "After 1642, however, English Civil War armies marched directly across home shires."
+            "bullet": "Roughly one in four adult men fought between 1642 and 1651 → harvests failed without ploughmen"
           },
           {
             "hint": "Disease killed thousands",
-            "bullet": "Roughly one in four adult men served between 1642 and 1651."
+            "bullet": "Camp typhus and dysentery swept villages → around 200,000 deaths wiped out roughly 3.7% of England"
           }
         ],
         "context": [
@@ -1418,15 +1418,15 @@
         "passage": [
           {
             "hint": "Weekly property tax",
-            "bullet": "Maintaining 22,000 New Model soldiers plus Royalist armies cost vast sums."
+            "bullet": "In 1643 Parliament launched the weekly Assessment → raised £60,000 monthly, up to ten times 1630s taxes"
           },
           {
             "hint": "Everyday sales tax",
-            "bullet": "In 1643, Westminster launched a weekly property levy called the Assessment."
+            "bullet": "Parliament added the Excise tax on beer, salt, meat, and soap → hit poor households every single day"
           },
           {
             "hint": "Border county pain",
-            "bullet": "Worse for poor households, Parliament added the Excise—a daily sales tax on beer, salt, meat, and soap."
+            "bullet": "Families in border counties like Oxfordshire often paid double taxes → squeezed by both Royalist and Parliament garrisons"
           }
         ],
         "context": [
@@ -1453,7 +1453,7 @@
             "stem": "Landlords living in border shires such as ____________ often had to pay ____________ to both rival garrisons."
           }
         ],
-        "watch_out": "Parliament taxed people far more heavily than King Charles ever."
+        "watch_out": "Parliament taxed people far more heavily than King Charles ever had—yet regular tax money kept its soldiers paid and disciplined."
       },
       {
         "stage": 3,
@@ -1463,15 +1463,15 @@
         "passage": [
           {
             "hint": "Seized carts and lead",
-            "bullet": "Through military requisitioning, captains forced nearby parishes to hand over carts, sheep, horses."
+            "bullet": "Officers seized parish carts, sheep, horses, and church roof lead → melted roofs down into musket bullets"
           },
           {
             "hint": "Living on free quarter",
-            "bullet": "Around Oxford, Charles’s troops burned crops to supply horses and deny forage to approaching Parliamentary armies."
+            "bullet": "Unpaid troops took free quarter inside homes → handed out worthless IOUs and burned furniture for firewood"
           },
           {
             "hint": "Cash eased anger",
-            "bullet": "When treasuries emptied, forced buying turned into theft."
+            "bullet": "Once steady taxes flowed, New Model officers paid in cash → reduced bitter village theft and anger"
           }
         ],
         "context": [
@@ -1508,15 +1508,15 @@
         "passage": [
           {
             "hint": "Cleared town suburbs",
-            "bullet": "Over 150 town sieges reduced historic suburbs to ashes when governors cleared outer houses."
+            "bullet": "Over 150 sieges burned outer suburbs flat → governors cleared houses so gunners had clear lines of fire"
           },
           {
             "hint": "Starving inside Colchester",
-            "bullet": "During Colchester’s 1648 eleven-week starving siege, citizens survived by eating horses, dogs, cats."
+            "bullet": "During Colchester’s eleven-week 1648 siege → starving residents ate horses, dogs, cats, and tallow candles under fire"
           },
           {
             "hint": "Armed Clubmen bands",
-            "bullet": "Outraged western farmers eventually formed armed neutrality bands called Clubmen—up to 20."
+            "bullet": "Up to 20,000 western Clubmen peasants armed themselves → tried stopping looting by both King and Parliament"
           }
         ],
         "context": [
@@ -1553,15 +1553,15 @@
         "passage": [
           {
             "hint": "Widows and wounded men",
-            "bullet": "After 1650, grief lingered."
+            "bullet": "After 1650 maimed soldiers and thousands of war widows begged on roads → strained local parish poor relief"
           },
           {
             "hint": "Fighting moved overseas",
-            "bullet": "Fortunately, once fighting ended in 1651."
+            "bullet": "Once fighting stopped in 1651, battles moved back overseas to Ireland and Europe → spared English farms"
           },
           {
             "hint": "1689 legal shields",
-            "bullet": "Legal shields followed the 1688 Glorious Revolution."
+            "bullet": "The 1689 Bill of Rights banned unvoted taxes → forced soldiers into public inns instead of family homes"
           }
         ],
         "context": [
@@ -1600,15 +1600,15 @@
         "passage": [
           {
             "hint": "Parliament held more troops",
-            "bullet": "By June 1645, King Charles I needed one clear victory against Parliament’s new force."
+            "bullet": "On 14 June 1645 at Naseby → 14,000 New Model soldiers faced roughly 9,000 veteran Royalists"
           },
           {
             "hint": "Hidden behind ridge",
-            "bullet": "Near Naseby on 14 June, around 9,000 veteran Royalists faced 14."
+            "bullet": "Fairfax and Cromwell lined a grassy ridge → pulled reserves back down slope to hide full numbers"
           },
           {
             "hint": "Dragoons behind hedges",
-            "bullet": "Fairfax and Oliver Cromwell drew their lines on a grassy ridge across a shallow valley."
+            "bullet": "Colonel John Okey dismounted a thousand dragoons behind Sulby Hedges → lined up to rake Royalist horse"
           }
         ],
         "context": [
@@ -1645,15 +1645,15 @@
         "passage": [
           {
             "hint": "Rupert broke left flank",
-            "bullet": "Uphill Royalist advances brought Parliament’s field cannon shots overshooting harmlessly above enemy heads."
+            "bullet": "Prince Rupert shrugged off Okey’s dragoon fire → charged uphill and routed Henry Ireton’s cavalry wing"
           },
           {
             "hint": "Chasing baggage wagons",
-            "bullet": "On the Royalist right wing, dashing Prince Rupert charged boldly against Henry Ireton’s left-wing cavalry."
+            "bullet": "Instead of turning onto enemy footmen, Rupert chased Parliament’s baggage train → disobeyed strict battle discipline"
           },
           {
             "hint": "Lost for vital hour",
-            "bullet": "Rupert’s charge routed Ireton’s troopers and wounded Ireton himself, yet proved fatal for the king."
+            "bullet": "Rupert’s best horsemen stayed away looting wagons for an hour → left King Charles without cavalry help"
           }
         ],
         "context": [
@@ -1680,7 +1680,7 @@
             "stem": "Due to poor discipline, King Charles’s best horse stayed missing for at least ____________ while battle raged."
           }
         ],
-        "watch_out": "Prince Rupert easily won his side of the cavalry fight."
+        "watch_out": "Prince Rupert easily won his side of the cavalry fight at Naseby—he failed by chasing loot instead of turning back."
       },
       {
         "stage": 3,
@@ -1690,15 +1690,15 @@
         "passage": [
           {
             "hint": "Sudden thirty-pace clash",
-            "bullet": "Across the central crest, battle swung violently on a knife-edge."
+            "bullet": "A slight ridge hid lines until thirty paces apart → gave one volley before clubbing musket butts and pikes"
           },
           {
             "hint": "Royalist infantry pushed forward",
-            "bullet": "A slight ridge hid lines until thirty paces apart, forcing one volley before close combat."
+            "bullet": "Outnumbered two to one, tough Royalist veterans shoved forward → pushed Parliament’s front line backward"
           },
           {
             "hint": "Fairfax rallied reserves",
-            "bullet": "Musketeers swung heavy wooden musket butts like clubs alongside sixteen-foot pikes."
+            "bullet": "Bareheaded without his helmet, Sir Thomas Fairfax rode through gunfire → brought second-line reserves up to hold"
           }
         ],
         "context": [
@@ -1729,21 +1729,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "580929a750",
-        "prose_fp": "fa6b5bac",
+        "prose_hash": "fc249df629",
+        "prose_fp": "405168a0",
         "question_hash": "387104babc",
         "passage": [
           {
             "hint": "Tightly drilled Ironsides",
-            "bullet": "While Parliament rocked at the centre, Oliver Cromwell proved at Naseby why drill beat noble recklessness."
+            "bullet": "Riding knee-to-knee, Cromwell’s Ironsides beat Langdale’s northern horse within twenty minutes → drill beat noble pride"
           },
           {
             "hint": "Halting after the chase",
-            "bullet": "With tight knee-to-knee riding and superior numbers."
+            "bullet": "Unlike Rupert, Cromwell halted half his riders and wheeled left → slammed into exposed Royalist foot flanks"
           },
           {
             "hint": "Trapped from two sides",
-            "bullet": "Here came victory."
+            "bullet": "With Okey’s dragoons closing in from the left, Royalist footmen lost all horse cover → surrendered or broke"
           }
         ],
         "context": [
@@ -1780,15 +1780,15 @@
         "passage": [
           {
             "hint": "Royalist army wiped out",
-            "bullet": "King Charles I escaped Naseby alive, yet his army lay broken."
+            "bullet": "Around 1,000 Royalists died and 5,000 veterans surrendered → Charles never built another veteran field army"
           },
           {
             "hint": "Captured secret letters",
-            "bullet": "Around 1,000 Royalists died and 5,000 veterans surrendered—almost every trained Royalist infantryman left in England."
+            "bullet": "Parliament seized Charles’s baggage chest full of coded letters → published them as The King’s Cabinet Opened"
           },
           {
             "hint": "Trust ruined forever",
-            "bullet": "Fairfax’s troopers also seized Charles’s baggage chest holding private coded letters."
+            "bullet": "Letters proved Charles planned hiring foreign Catholic troops → turned neutral Britons against him and settled the war"
           }
         ],
         "context": [
@@ -1827,15 +1827,15 @@
         "passage": [
           {
             "hint": "Hand-filed parts before",
-            "bullet": "Before 1800, gunsmiths filed every Brown Bess lock by hand."
+            "bullet": "Before 1800 gunsmiths hand-filed every Brown Bess lock → broken gun parts could never be swapped across rifles"
           },
           {
             "hint": "Factory machines at Enfield",
-            "bullet": "No two gun locks matched, so broken parts could not be swapped across rifles."
+            "bullet": "Lathes at Enfield and Woolwich Arsenal stamped identical triggers and stocks → launched cheap mass production of weapons"
           },
           {
             "hint": "Bessemer steel barrels",
-            "bullet": "Between 1750 and 1870."
+            "bullet": "Henry Bessemer’s 1856 process forged tough cheap steel → stopped brittle gun bursts and strengthened barrels"
           }
         ],
         "context": [
@@ -1872,15 +1872,15 @@
         "passage": [
           {
             "hint": "Slow early rifles",
-            "bullet": "Until 1850, most British soldiers still fired inaccurate smoothbore Brown Bess muskets limited to eighty yards."
+            "bullet": "Brown Bess muskets missed past eighty yards → early Baker rifles took minutes to hammer tight lead balls down"
           },
           {
             "hint": "Spinning Minié bullets",
-            "bullet": "Specialist Baker rifles were slow to load because hammering tight balls down spiral grooves took minutes."
+            "bullet": "Minié’s hollow conical bullets dropped in fast and expanded on firing → 1853 Enfield stayed deadly past 600 yards"
           },
           {
             "hint": "Rear-loading rapid rifles",
-            "bullet": "That changed when Claude-Étienne Minié’s hollow conical lead bullets."
+            "bullet": "After 1866 brass cartridges in Snider and Lee-Metford rifles → troops loaded lying flat and fired ten rounds a minute"
           }
         ],
         "context": [
@@ -1917,15 +1917,15 @@
         "passage": [
           {
             "hint": "Armstrong’s steel gun",
-            "bullet": "Between 1700 and 1900, the impact on warfare of changes in weaponry transformed cannons fastest."
+            "bullet": "Waterloo brass guns reached barely 1,000 yards → from 1855 William Armstrong built rifled steel guns loaded from behind"
           },
           {
             "hint": "Steady hidden cannons",
-            "bullet": "At Waterloo 1815, brass field guns fired barely 1,000 yards."
+            "bullet": "Recoil buffers stopped guns jumping off aim → smokeless cordite kept batteries hidden without white smoke clouds"
           },
           {
             "hint": "Ten-kilometre shelling",
-            "bullet": "From 1855, William Armstrong’s field gun combined rifled steel barrels with rear-loading for far longer accuracy."
+            "bullet": "By 1900 heavy artillery fired accurately at 10 kilometres → hit targets far out of direct human sight"
           }
         ],
         "context": [
@@ -1956,21 +1956,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "a209368b6f",
-        "prose_fp": "49174b76",
+        "prose_hash": "c6c81e3fed",
+        "prose_fp": "5c8e44c9",
         "question_hash": "1fca64c1db",
         "passage": [
           {
             "hint": "Steamships beat winds",
-            "bullet": "Napoleon’s armies still marched on foot behind horse wagons, just like medieval soldiers."
+            "bullet": "Iron steamships crossed the Mediterranean in two weeks regardless of headwinds → electric telegraphs flashed orders from London"
           },
           {
             "hint": "First war railway",
-            "bullet": "Between 1840 and 1900, coal-fired steam-powered transport shattered those ocean supply limits."
+            "bullet": "Mud starved Crimean pack horses in 1854 → Samuel Morton Peto built the Grand Crimean Central Railway"
           },
           {
             "hint": "Tied to railheads",
-            "bullet": "Iron steamships carried troops safely across the Mediterranean in two weeks despite headwinds."
+            "bullet": "Trains brought vast winter shells and rations inland → tied huge modern armies tightly to fragile rail lines"
           }
         ],
         "context": [
@@ -2007,15 +2007,15 @@
         "passage": [
           {
             "hint": "Foot troops stayed biggest",
-            "bullet": "Tracking continuity & change in composition of the army from 1700."
+            "bullet": "From 1700 to 1900 foot soldiers still made up three-quarters of British forces → showed strong army continuity"
           },
           {
             "hint": "Guns cut riders down",
-            "bullet": "Back at Waterloo in 1815, heavy cavalry could still shatter broken units when smoothbore volleys missed."
+            "bullet": "Rifles, shells, and 500-round Maxim guns fired past 1,000 yards → swept tall horse targets off battlefields"
           },
           {
             "hint": "Khaki scouts in Africa",
-            "bullet": "By 1900, however, the steady decline of the cavalry had arrived."
+            "bullet": "In the 1899–1902 Boer War, riders swapped scarlet for khaki → fought mostly as mobile mounted scouts"
           }
         ],
         "context": [
@@ -2054,15 +2054,15 @@
         "passage": [
           {
             "hint": "Grim long-service life",
-            "bullet": "Before 1870, Britain avoided conscription and relied on volunteer recruitment."
+            "bullet": "Recruiting sergeants tricked poor men into twelve or twenty-one years → harsh flogging and low pay bred bad reputations"
           },
           {
             "hint": "Rich dukes bought ranks",
-            "bullet": "Recruiting sergeants tricked poor men into twenty-one years later twelve years inside grim barracks."
+            "bullet": "Wealthy nobles bought army commissions for thousands of pounds → kept skilled poorer officers out of command"
           },
           {
             "hint": "Shocking army failures",
-            "bullet": "Harsh flogging, low pay, and heavy barrack drinking bred rough reputations."
+            "bullet": "Crimean failures, Indian Mutiny shocks, and Prussia’s rapid victory over France → proved amateur leadership needed urgent reform"
           }
         ],
         "context": [
@@ -2099,15 +2099,15 @@
         "passage": [
           {
             "hint": "Better soldier conditions",
-            "bullet": "War Secretary Edward Cardwell launched Cardwell’s army reforms from 1868 to 1874."
+            "bullet": "Edward Cardwell banned peacetime flogging in 1868 and ended ration stoppages → made army life much fairer"
           },
           {
             "hint": "Six-year reserve plan",
-            "bullet": "He banned peacetime flogging in 1868 and ended unfair ration stoppages."
+            "bullet": "The 1870 Enlistment Act brought six years active service plus six in paid Reserve → built trained backups"
           },
           {
             "hint": "Merit exams and counties",
-            "bullet": "His 1870 Enlistment Act created short 6-year active service followed by 6 paid years in civilian Reserve."
+            "bullet": "In 1871 Cardwell ended rank purchase via Sandhurst exams → linked twin battalions to proud local county depots"
           }
         ],
         "context": [
@@ -2144,15 +2144,15 @@
         "passage": [
           {
             "hint": "No battles at home",
-            "bullet": "Between 1700 and 1900, mainland Britons escaped direct battles after the Battle of Culloden 1746."
+            "bullet": "After Culloden in 1746, mainland Britons faced no land battles → new barracks at Aldershot ended forced home lodging"
           },
           {
             "hint": "Income tax began 1799",
-            "bullet": "Harsh domestic requisitioning of family beds or horses stopped after 1700."
+            "bullet": "William Pitt launched Income Tax in 1799 to beat France → ballots drafted locals into coastal volunteer militias"
           },
           {
             "hint": "Hard peace after 1815",
-            "bullet": "Paid contracts and barracks out on Aldershot moors kept troops clear of village cottages."
+            "bullet": "When peace returned in 1815, iron and cloth orders collapsed → threw thousands of workers and veterans out of work"
           }
         ],
         "context": [
@@ -2179,7 +2179,7 @@
             "stem": "When the Napoleonic Wars finally ended in ____________, falling iron and cloth orders caused sudden mass ____________."
           }
         ],
-        "watch_out": "Even without enemy armies in Britain after 1746, wars still hit families through Income Tax, militia ballots."
+        "watch_out": "Even without enemy armies in Britain after 1746, wars still hit families through Income Tax, militia ballots, and postwar slumps."
       },
       {
         "stage": 4,
@@ -2189,15 +2189,15 @@
         "passage": [
           {
             "hint": "First live war reports",
-            "bullet": "The growth of newspaper reporting and photography in the nineteenth century reshaped public mood."
+            "bullet": "Telegraph wires carried William Howard Russell’s uncensored Times reports → told breakfast readers the grim truth from Crimea"
           },
           {
             "hint": "Scandal toppled minister",
-            "bullet": "Until 1850, Britons read polished official letters weeks late."
+            "bullet": "Russell exposed freezing camps and filthy Scutari wards → Lord Aberdeen resigned and public funds backed Florence Nightingale"
           },
           {
             "hint": "Staged calm photos",
-            "bullet": "During the Crimean War."
+            "bullet": "Sent by Queen Victoria, Roger Fenton’s slow wet glass plates needed stillness → showed calm views without dead bodies"
           }
         ],
         "context": [
@@ -2234,15 +2234,15 @@
         "passage": [
           {
             "hint": "Penny press war fever",
-            "bullet": "By the Crimean and Boer Wars 1899–1902, impact on popular attitudes ran wider still."
+            "bullet": "Cheap penny papers like the Daily Mail stoked fierce war cheer → crowds went wild when Mafeking was relieved"
           },
           {
             "hint": "Camp scandal exposed",
-            "bullet": "Exemplified in cheap penny papers like the Daily Mail."
+            "bullet": "Emily Hobhouse exposed burned Boer farms and camps holding 115,000 civilians → around 28,000 died of disease"
           },
           {
             "hint": "Shocking fitness crisis",
-            "bullet": "Yet popular attitudes swung back toward shock."
+            "bullet": "Over half of poor city volunteers failed height and teeth checks → pushed Britain toward welfare reforms"
           }
         ],
         "context": [
@@ -2281,15 +2281,15 @@
         "passage": [
           {
             "hint": "Holding for Prussian help",
-            "bullet": "Escaping Elba in March 1815, French Emperor Napoleon rushed into Belgium to split British and Prussian forces."
+            "bullet": "Wellington’s 68,000 Allied troops faced 72,000 French at Waterloo → aimed to hold until Blücher’s 48,000 Prussians arrived"
           },
           {
             "hint": "Hiding behind the ridge",
-            "bullet": "At Waterloo on 18 June, roughly 72,000 French veterans faced 68,000 British, Dutch, Belgian, and German troops."
+            "bullet": "Wellington hid troops on Mont-Saint-Jean’s back reverse slope → sheltered redcoats safely from direct French cannon sight"
           },
           {
             "hint": "Rain delayed French attack",
-            "bullet": "The Duke of Wellington aimed simply to hold on until Marshal Blücher’s 48."
+            "bullet": "Heavy overnight rain soaked clay fields → forced Napoleon to delay attacking until 11:30am, buying Wellington vital hours"
           }
         ],
         "context": [
@@ -2326,15 +2326,15 @@
         "passage": [
           {
             "hint": "Walled farm diversion",
-            "bullet": "Napoleon began by attacking walled farmhouses along Wellington’s front."
+            "bullet": "Coldstream Guards slammed Hougoumont’s timber gates → walled farm soaked up thousands of French attackers all day"
           },
           {
             "hint": "Mud deadened cannon fire",
-            "bullet": "Meant as a distraction."
+            "bullet": "Wet mud swallowed French cannonballs instead of letting them bounce → saved hidden Allied ranks from heavy losses"
           },
           {
             "hint": "Scots Greys charged far",
-            "bullet": "Meanwhile, soft soaked mud swallowed cannonballs rather than letting them bounce through British lines."
+            "bullet": "Scots Greys smashed d’Erlon’s 18,000 columns and took 3,000 prisoners → galloped too far and fell to French lancers"
           }
         ],
         "context": [
@@ -2371,15 +2371,15 @@
         "passage": [
           {
             "hint": "Ney misread wounded carts",
-            "bullet": "Seeing wounded carts move back at four o’clock, Marshal Michel Ney thought Wellington was retreating."
+            "bullet": "Seeing wounded carts move back at four o’clock, Marshal Ney mistook it for retreat → ordered 9,000 riders uphill"
           },
           {
             "hint": "Hollow bayonet squares",
-            "bullet": "Ney attacked without infantry or close horse-artillery to blast open the squares, hurling 9,000 horsemen blindly uphill."
+            "bullet": "Twenty hollow four-deep squares bristled with Brown Bess muskets and socket bayonets → horses swerved between walls"
           },
           {
             "hint": "Twelve doomed charges",
-            "bullet": "Waiting above stood twenty hollow four-deep infantry squares armed."
+            "bullet": "Charging without infantry or horse-artillery support → French horsemen broke across twelve doomed waves under British fire"
           }
         ],
         "context": [
@@ -2416,15 +2416,15 @@
         "passage": [
           {
             "hint": "La Haye Sainte fell",
-            "bullet": "Crisis hit the Allied centre at 6pm when brave riflemen at."
+            "bullet": "At 6pm riflemen at La Haye Sainte ran out of bullets → French cannon rolled close to pound Wellington’s centre"
           },
           {
             "hint": "Prussians hit Napoleon’s rear",
-            "bullet": "Yet Prussian Field Marshal Gebhard von Blücher slammed 48,000 troops into Plancenoit behind Napoleon."
+            "bullet": "Blücher slammed 48,000 Prussians into Plancenoit behind Napoleon → Marshal Grouchy stayed twenty miles away chasing a decoy"
           },
           {
             "hint": "Imperial Guard broken",
-            "bullet": "At 7:30pm, Napoleon gambled everything on his undefeated Imperial Guard climbing Mont-Saint-Jean."
+            "bullet": "At 7:30pm hidden Foot Guards stood up in tall wheat → point-blank volleys broke Napoleon’s elite Imperial Guard"
           }
         ],
         "context": [
@@ -2461,15 +2461,15 @@
         "passage": [
           {
             "hint": "50,000 killed or wounded",
-            "bullet": "Dawn after 18 June 1815 revealed roughly 50,000 total casualties killed or wounded across two square miles."
+            "bullet": "Roughly 50,000 soldiers fell across two square miles → Britain exiled abdicated Napoleon permanently to distant St Helena"
           },
           {
             "hint": "Nearest-run thing",
-            "bullet": "Forced to abdicate and exiled permanently by Britain to distant St Helena, Napoleon left Europe at peace."
+            "bullet": "Wellington called Waterloo the nearest-run thing → France nearly broke his thin centre line at 6pm"
           },
           {
             "hint": "Teamwork won the day",
-            "bullet": "Weighing reasons for its outcome confirms Wellington’s words: Waterloo was \"the nearest-run thing you ever saw."
+            "bullet": "Reverse-slope shelter, steady infantry squares, and Blücher’s Prussians → together decided Allied victory at Waterloo"
           }
         ],
         "context": [
@@ -2508,15 +2508,15 @@
         "passage": [
           {
             "hint": "Vital supply docks",
-            "bullet": "In 1854, Britain and France joined Turkey to besiege Russia’s naval base at Sevastopol."
+            "bullet": "Balaclava port fed troops besieging Sevastopol → on 25 October 1854, 25,000 Russians attacked to seize those docks"
           },
           {
             "hint": "Out-of-practice commander",
-            "bullet": "Balaclava was Britain’s narrow supply port feeding troops besieging Sevastopol with every biscuit and shell."
+            "bullet": "Sixty-six-year-old Lord Raglan had not led battle troops since 1815 → watched high from 600ft Sapouné Ridge"
           },
           {
             "hint": "Blind valley views",
-            "bullet": "On 25 October 1854, 25,000 Russians attacked across two parallel valleys to capture those docks."
+            "bullet": "Cavalry chiefs Lucan and Cardigan sat in blind valley dips → could not see over hills like Raglan"
           }
         ],
         "context": [
@@ -2543,7 +2543,7 @@
             "stem": "Down below the cliffs, cavalry generals ____________ and ____________ sat in blind valley dips unable to see Russian moves."
           }
         ],
-        "watch_out": "The Charge of the Light Brigade did not begin in."
+        "watch_out": "The Charge of the Light Brigade did not begin in confusion for nothing—high ridges hid Russian guns from generals below."
       },
       {
         "stage": 2,
@@ -2553,15 +2553,15 @@
         "passage": [
           {
             "hint": "Forts fell early",
-            "bullet": "Morning fighting began badly when Russians overran Turkish hill forts."
+            "bullet": "Russians took Turkish forts on Causeway Heights → started dragging captured British naval guns away down the ridge"
           },
           {
             "hint": "Highlanders stood firm",
-            "bullet": "Charging toward Balaclava supply port came Russian horse."
+            "bullet": "Campbell’s 93rd Highlanders stood in two lines → Minié rifles halted Russian cavalry at three times Waterloo range"
           },
           {
             "hint": "Heavy Brigade routed horse",
-            "bullet": "Their new Minié rifles killed enemy riders accurately at three times Waterloo musket range."
+            "bullet": "General Scarlett led 800 Heavy Brigade riders uphill → scattered 2,000 surprised Russian horsemen in eight minutes"
           }
         ],
         "context": [
@@ -2598,15 +2598,15 @@
         "passage": [
           {
             "hint": "Feuding rich relatives",
-            "bullet": "The tragic Charge sprang from wealthy family purchase of aristocratic commissions rather than merit exams."
+            "bullet": "Untrained brothers-in-law Lucan and Cardigan bought their ranks → hated each other fiercely in the blind valleys"
           },
           {
             "hint": "Vague written note",
-            "bullet": "Cavalry Chief Lord Lucan and Light Brigade leader Lord Cardigan were untrained brothers-in-law."
+            "bullet": "At 11am Lord Raglan sent a vague order to save the guns → forgot to name Causeway Heights"
           },
           {
             "hint": "Wrong valley pointed",
-            "bullet": "Seeing Russians move guns at 11am."
+            "bullet": "Angry aide Captain Nolan failed to explain and pointed down North Valley → Lucan ordered Cardigan straight ahead"
           }
         ],
         "context": [
@@ -2643,15 +2643,15 @@
         "passage": [
           {
             "hint": "Deadly three-sided trap",
-            "bullet": "Leading the Charge of the Light Brigade down North Valley."
+            "bullet": "Lord Cardigan led ~670 Light Brigade riders down a 1.25-mile valley → Russian guns fired from three sides"
           },
           {
             "hint": "Nolan killed turning",
-            "bullet": "25-mile crossfire gauntlet."
+            "bullet": "Captain Nolan rode across trying to stop the wrong turn → shrapnel killed him within seconds"
           },
           {
             "hint": "French riders saved survivors",
-            "bullet": "Russian artillery and riflemen fired directly from both left and."
+            "bullet": "Despite ~245 casualties and 360 dead horses, riders reached the guns → French Chasseurs d’Afrique covered their retreat"
           }
         ],
         "context": [
@@ -2678,7 +2678,7 @@
             "stem": "After losing ~245 casualties and over ____________ horses, Light Brigade survivors escaped under cover from ____________."
           }
         ],
-        "watch_out": "The Light Brigade was not wiped out to the last man—over 400 riders made it back."
+        "watch_out": "The Light Brigade was not wiped out to the last man—over 400 riders made it back, helped by French cavalry."
       },
       {
         "stage": 5,
@@ -2688,15 +2688,15 @@
         "passage": [
           {
             "hint": "Battle ended in draw",
-            "bullet": "Tactically, the Battle of Balaclava 1854 ended in stalemate."
+            "bullet": "Balaclava ended in stalemate → Britain saved its supply port while Russia kept Causeway Heights and paved roads"
           },
           {
             "hint": "Poem praised brave obedience",
-            "bullet": "Britain saved Balaclava port to feed its army, while Russia held Causeway Heights and paved roads."
+            "bullet": "Alfred Tennyson’s famous poem honoured soldiers’ courage → turned a military blunder into a tale of noble duty"
           },
           {
             "hint": "Scandal fuelled 1871 reform",
-            "bullet": "Later, Alfred Tennyson immortalised troopers’ obedience in The Charge of the Light Brigade."
+            "bullet": "Peers protected Lord Cardigan from trial → public outrage discredited bought ranks and backed Cardwell’s 1871 merit reforms"
           }
         ],
         "context": [
@@ -2723,27 +2723,27 @@
             "stem": "Although peers protected Cardigan from trial, the scandal discredited bought ranks and fuelled support for ____________."
           }
         ],
-        "watch_out": "Do not call Balaclava a pure defeat—Britain kept its vital supply port open."
+        "watch_out": "Do not call Balaclava a pure defeat—Britain kept its vital supply port open, though losing the paved hills caused winter misery."
       }
     ],
     "lesson_13": [
       {
         "stage": 1,
-        "prose_hash": "7bc1c7a0cf",
-        "prose_fp": "cd8065d3",
+        "prose_hash": "a001e86fc1",
+        "prose_fp": "41f5d2fe",
         "question_hash": "a3ba0d39c8",
         "passage": [
           {
             "hint": "500-round machine guns",
-            "bullet": "By 1914, modern weapons turned open battlefields deadly."
+            "bullet": "By 1914 Vickers machine guns fired ~500 bullets per minute → swept upright infantry off open battlefields"
           },
           {
             "hint": "Poison gas and masks",
-            "bullet": "A single Vickers machine gun fired ~500 bullets a minute, scything upright footmen across no-man’s-land."
+            "bullet": "From 1915 chlorine and mustard gas choked troops → shifting winds and fast gas masks limited its impact"
           },
           {
             "hint": "Tanks and combat planes",
-            "bullet": "From 1915, chemical weapons such as chlorine and mustard gas choked soldiers."
+            "bullet": "Britain unveiled tanks in 1916 to crush wire → aircraft grew from scouts into fighters and bombers"
           }
         ],
         "context": [
@@ -2770,25 +2770,25 @@
             "stem": "In 1916 British forces introduced tracked ____________ to crush barbed wire while ____________ grew into fighters and bombers."
           }
         ],
-        "watch_out": "Early WWI tanks broke down often in mud."
+        "watch_out": "Early WWI tanks broke down often in mud, yet alongside better planes and masks they showed how war was mechanising."
       },
       {
         "stage": 2,
-        "prose_hash": "f3ca97265e",
-        "prose_fp": "344c6677",
+        "prose_hash": "039e332604",
+        "prose_fp": "77938275",
         "question_hash": "ee7b4c4bb3",
         "passage": [
           {
             "hint": "Support troops outnumber fighters",
-            "bullet": "Tracking composition of the army since 1900 shows horse."
+            "bullet": "Horse cavalry became tank regiments while support staff grew huge → today’s Royal logistics corps feeds high-tech armies"
           },
           {
             "hint": "Lorries and giant airlifts",
-            "bullet": "Motor vehicles, jets, and rapid artillery demand ceaseless fuel, spare parts, food."
+            "bullet": "Motor convoys and giant airlift planes move troops and fuel worldwide → replaced slow horse-drawn supply wagons"
           },
           {
             "hint": "Blitz bomb disposal",
-            "bullet": "Modern motor and air transport reshaped troop movement as heavy convoys."
+            "bullet": "During the 1940–41 Blitz, Britain formed specialist bomb disposal units → defused unexploded delayed-action German bombs beneath cities"
           }
         ],
         "context": [
@@ -2819,21 +2819,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "41b28040db",
-        "prose_fp": "28438cad",
+        "prose_hash": "ec29527fbc",
+        "prose_fp": "92addafb",
         "question_hash": "17c9efdfe8",
         "passage": [
           {
             "hint": "Radar saved Spitfires",
-            "bullet": "From 1939 onward, radio waves and jet engines altered battle strategy."
+            "bullet": "Chain Home coastal radar spotted German bombers in 1940 → guided Spitfires cleanly to win air superiority"
           },
           {
             "hint": "1945 nuclear bombs",
-            "bullet": "Britain’s coastal Chain Home radar tracked incoming German bombers in 1940, letting outnumbered Spitfires intercept cleanly."
+            "bullet": "Nuclear bombs hit Hiroshima and Nagasaki in August 1945 → ended World War Two in days"
           },
           {
             "hint": "Fear stopped superpower war",
-            "bullet": "Soon control of the skies, known as air superiority."
+            "bullet": "Once Britain in 1952 and the USSR built atomic bombs → mutual fear stopped direct all-out war"
           }
         ],
         "context": [
@@ -2864,21 +2864,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "87303b90aa",
-        "prose_fp": "45ca3f5d",
+        "prose_hash": "b0a2ca547b",
+        "prose_fp": "4754ac97",
         "question_hash": "07f6f702fb",
         "passage": [
           {
             "hint": "Digital battle gear",
-            "bullet": "Since 1990, microprocessors transformed how Britain fights through computerised high-tech warfare."
+            "bullet": "Since 1990 night-vision goggles, GPS maps, and digital links connect squads → stealth planes slip past enemy radar"
           },
           {
             "hint": "Pinpoint guided bombs",
-            "bullet": "Night-vision optics, GPS maps, body armour, and live digital comms connect squads to HQ."
+            "bullet": "GPS and laser locks guide bombs onto exact targets → cut civilian misses compared with WWII carpet bombing"
           },
           {
             "hint": "Pilotless spy drones",
-            "bullet": "Just as stark are precision strikes."
+            "bullet": "Unmanned drones like the MQ-9 Reaper watch targets for hours and fire missiles → risk zero onboard pilots"
           }
         ],
         "context": [
@@ -2909,21 +2909,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "726e73de09",
-        "prose_fp": "ed0094c5",
+        "prose_hash": "046c2e017c",
+        "prose_fp": "afa491ed",
         "question_hash": "f855cb3d1a",
         "passage": [
           {
             "hint": "Stealth useless in towns",
-            "bullet": "Despite satellites and stealth jets."
+            "bullet": "Open tank battles vanished → guerrilla fighters hid inside crowded towns where heavy airstrikes risked killing civilians"
           },
           {
             "hint": "Mobile-triggered roadside bombs",
-            "bullet": "Open mass formations would be wiped out swiftly by aircraft, drones, and GPS shells."
+            "bullet": "Insurgents buried roadside IEDs triggered by mobile phones → hit patrols across Iraqi and Afghan streets"
           },
           {
             "hint": "Back to foot patrols",
-            "bullet": "Fighters hid inside civilian towns where heavy bombing risked killing innocents and breeding fresh anger."
+            "bullet": "Armies relied on foot patrols, local talks, EOD teams, and armour → aimed to win trust and spot bombs"
           }
         ],
         "context": [
@@ -2962,15 +2962,15 @@
         "passage": [
           {
             "hint": "1916 military call-up",
-            "bullet": "Britain kept a traditional dislike of compulsory state drafts until."
+            "bullet": "After heavy 1915 losses shrank volunteers, Parliament brought in conscription in January 1916 → kept armies full"
           },
           {
             "hint": "Protected wartime jobs",
-            "bullet": "Parliament reacted by introducing conscription in January 1916."
+            "bullet": "In 1939 ministers called up ages calmly → kept vital miners and farmers safe in reserved occupations"
           },
           {
             "hint": "End of National Service",
-            "bullet": "Ahead of WWII in 1939."
+            "bullet": "Compulsory National Service ran from 1948 to 1960 → high-tech jets needed career volunteers from 1963 onward"
           }
         ],
         "context": [
@@ -3007,15 +3007,15 @@
         "passage": [
           {
             "hint": "Shell makers and auxiliaries",
-            "bullet": "From 1914 onward."
+            "bullet": "In WWI over 900,000 munitionettes filled dangerous TNT shells → 100,000 women joined WAAC, WRNS, and WRAF support corps"
           },
           {
             "hint": "1941 female call-up",
-            "bullet": "Over 900,000 \"munitionettes\" filled artillery shells in dangerous TNT factories."
+            "bullet": "In December 1941 Britain conscripted unmarried women → ~640,000 ran ATS, WAAF, and WRNS radar and gun posts"
           },
           {
             "hint": "Full equality in 2018",
-            "bullet": "In December 1941, Parliament introduced conscription for unmarried British women into forces or war work."
+            "bullet": "In 2018 Britain opened every front-line role → women qualified as combat pilots, tank crews, and infantry"
           }
         ],
         "context": [
@@ -3052,15 +3052,15 @@
         "passage": [
           {
             "hint": "Harsh 1916 punishment",
-            "bullet": "Attitudes to Conscientious Objectors shifted sharply between world wars."
+            "bullet": "In 1916 ~16,500 objectors got white feathers and hostile military tribunals → absolutists faced Dartmoor hard labour"
           },
           {
             "hint": "Stripped of voting rights",
-            "bullet": "In 1916, ~16,500 \"conchies\" received white feathers in streets and faced hostile military tribunals."
+            "bullet": "Britain treated WWI objectors as cowards → stripped jailed absolutists of voting rights until 1926"
           },
           {
             "hint": "Fairer 1939 tribunals",
-            "bullet": "Unyielding \"absolutists\" were sent to brutal hard-labour prisons like Dartmoor and stripped of voting rights until 1926."
+            "bullet": "In 1939 Churchill protected sincere faith → civilian judges gave ~60,000 objectors peaceful farm, ambulance, or hospital work"
           }
         ],
         "context": [
@@ -3097,15 +3097,15 @@
         "passage": [
           {
             "hint": "Total War rules",
-            "bullet": "Total War blurred lines between troops and civilians."
+            "bullet": "From 1914 DORA controlled work and pubs → U-boat sinkings brought food rationing as bombers struck British cities"
           },
           {
             "hint": "Cold War bomb fear",
-            "bullet": "The organisation of a Home Front during the First & Second World."
+            "bullet": "Superpower hydrogen bombs spread dread after 1945 → thousands marched with CND from Aldermaston starting in 1958"
           },
           {
             "hint": "1980s nuclear protests",
-            "bullet": "Food rationing arrived because German U-boat submarines sank Atlantic supply ships carrying vital imported wheat and sugar."
+            "bullet": "Advice leaflets like Protect and Survive in 1980 sparked anger → women camped at Greenham Common to protest"
           }
         ],
         "context": [
@@ -3142,15 +3142,15 @@
         "passage": [
           {
             "hint": "State spin 1914–1945",
-            "bullet": "From 1914 to 1945, survival hardened the government use of censorship & propaganda in wartime."
+            "bullet": "From 1914 to 1945 officials hid gloomy losses and staged upbeat films → prevented panic and kept recruits coming"
           },
           {
             "hint": "Live TV broke spin",
-            "bullet": "Officials withheld gloomy casualty totals and staged upbeat films/posters to stop panic and keep recruits flowing."
+            "bullet": "Uncensored television footage from the Falklands, Baghdad, and Afghanistan → brought raw war deaths into living rooms"
           },
           {
             "hint": "2003 anti-war march",
-            "bullet": "Over time, Total War Home Fronts and nuclear dread yielded to pro forces."
+            "bullet": "Rising horror over casualties broke official spin → over one million people marched against the 2003 Iraq War"
           }
         ],
         "context": [
@@ -3183,21 +3183,21 @@
     "lesson_15": [
       {
         "stage": 1,
-        "prose_hash": "6579add3e5",
-        "prose_fp": "cb134feb",
+        "prose_hash": "1710e5204a",
+        "prose_fp": "59e7abb1",
         "question_hash": "8854c21530",
         "passage": [
           {
             "hint": "400 miles of trenches",
-            "bullet": "By late 1914, along the Western Front, machine guns and rapid artillery halted open movement."
+            "bullet": "Machine guns and artillery stopped open war by late 1914 → forced armies into 400 miles of trenches"
           },
           {
             "hint": "Grinding attrition war",
-            "bullet": "Strategy shifted into a war of attrition—slowly wearing away the enemy’s soldiers, shells."
+            "bullet": "War of attrition meant wearing down enemy men and shells → launched on the Somme to relieve Verdun"
           },
           {
             "hint": "Green Pals volunteers",
-            "bullet": "In February 1916, urgent French pleas urged Britain to pull German artillery pressure off bleeding Verdun."
+            "bullet": "General Haig attacked on 1 July 1916 with lightly trained Pals civilians → carried heavy 66lb packs"
           }
         ],
         "context": [
@@ -3234,15 +3234,15 @@
         "passage": [
           {
             "hint": "Shells failed on wire",
-            "bullet": "Confident his artillery would clear no-man’s-land before 1 July 1916, Haig ordered a seven-day barrage of 1."
+            "bullet": "Britain fired 1.7 million shells over seven days → 30% duds and light shrapnel left thick barbed wire intact"
           },
           {
             "hint": "Deep German bunkers held",
-            "bullet": "7 million shells."
+            "bullet": "Germans sheltered 30ft deep in chalk bunkers → Hawthorn Ridge mine at 7:20am warned gunners to climb up"
           },
           {
             "hint": "Bloodiest British day",
-            "bullet": "Yet roughly 30% were faulty duds, most were light shrapnel."
+            "bullet": "Weighted with 66lb packs, Pals walked into machine guns at 7:30am → 57,470 casualties and 19,240 dead"
           }
         ],
         "context": [
@@ -3279,15 +3279,15 @@
         "passage": [
           {
             "hint": "Flexible small platoons",
-            "bullet": "Shocked by July’s slaughter on the Somme, British commanders adapted tactics between July and November 1916."
+            "bullet": "After July losses, troops swapped walking lines for small platoons → carried light Lewis guns and rifle grenades"
           },
           {
             "hint": "Moving shell curtains",
-            "bullet": "Instead of slow straight walking lines."
+            "bullet": "Gunners fired a creeping barrage fifty yards ahead of infantry → kept German machine gunners pinned down underground"
           },
           {
             "hint": "World’s first tanks",
-            "bullet": "Gunners perfected the deadly \"creeping barrage\"—dropping a moving curtain of shells."
+            "bullet": "On 15 September 1916 Mark I tanks rolled out at Flers-Courcelette → broke down often yet terrified defenders"
           }
         ],
         "context": [
@@ -3314,7 +3314,7 @@
             "stem": "During fighting at Flers-Courcelette on ____________, General Haig unveiled the world’s first ____________ to crush wire."
           }
         ],
-        "watch_out": "British tactics improved dramatically between July and November 1916—do not."
+        "watch_out": "British tactics improved dramatically between July and November 1916—do not treat the whole Somme as a repeat of Day One."
       },
       {
         "stage": 4,
@@ -3324,15 +3324,15 @@
         "passage": [
           {
             "hint": "Critics slam rigid Haig",
-            "bullet": "With 420,000 British Somme casualties gained for barely six miles approx 10 km forward by November 1916."
+            "bullet": "420,000 British casualties gained barely six miles → critics blame Haig’s rigid optimism and wasted autumn attacks"
           },
           {
             "hint": "Defenders praise attrition",
-            "bullet": "Critics say he maintained rigid optimism, repeated high-cost assaults into autumn mud."
+            "bullet": "Haig relieved Verdun and bled 450,000 German veterans → defenders say Somme fighting forged modern 1918 tactics"
           },
           {
             "hint": "Forced German retreat",
-            "bullet": "Yet revisionists argue 1916 attrition reality left few easy options."
+            "bullet": "Heavy 1916 Somme manpower losses weakened Germany badly → forced German armies onto the defensive Hindenburg Line"
           }
         ],
         "context": [
@@ -3359,7 +3359,7 @@
             "stem": "Defenders point out the Somme relieved Verdun, bled ____________ German veterans, and forced retreat onto the ____________."
           }
         ],
-        "watch_out": "Balance both views of Haig."
+        "watch_out": "Balance both views of Haig: critics note huge British losses for six miles, while defenders cite Verdun relief and 450,000 German losses."
       },
       {
         "stage": 5,
@@ -3369,15 +3369,15 @@
         "passage": [
           {
             "hint": "Towns shattered by lists",
-            "bullet": "Shocking Pals lists and cinematic film tore innocent Edwardian myths to shreds after 1."
+            "bullet": "Single-street Pals losses shocked towns → 20 million Britons watched real trench horror in The Battle of the Somme film"
           },
           {
             "hint": "450,000 German losses",
-            "bullet": "Around 20 million Britons saw real battlefield mud in The Battle of the Somme documentary."
+            "bullet": "Germany lost around 450,000 troops across five months → never replaced its best pre-war veteran NCOs"
           },
           {
             "hint": "Tactics won in 1918",
-            "bullet": "Strategically, Germany suffered around 450,000 casualties across five months."
+            "bullet": "Creeping barrages, reliable tanks, air support, and nimble platoons learned on the Somme → won victory in 1918"
           }
         ],
         "context": [
@@ -3410,21 +3410,21 @@
     "lesson_16": [
       {
         "stage": 1,
-        "prose_hash": "8a149450ac",
-        "prose_fp": "ef2a968f",
+        "prose_hash": "a30fe77778",
+        "prose_fp": "50b9f713",
         "question_hash": "8a8fb95941",
         "passage": [
           {
             "hint": "Invasion without UN vote",
-            "bullet": "In March 2003, US President Bush and PM Tony Blair invaded Iraq without a new UN vote."
+            "bullet": "Bush and Blair invaded Iraq in March 2003 over WMD fears → acted without a new UN vote"
           },
           {
             "hint": "All-professional British force",
-            "bullet": "Claiming Saddam Hussein hid Weapons of Mass Destruction WMD, allies sent ~250."
+            "bullet": "Britain sent 46,000 career professionals under Operation Telic alongside 250,000 US troops → zero wartime conscripts"
           },
           {
             "hint": "Outdated Iraqi army",
-            "bullet": "All 2003 British troops were full-time trained career professionals rather than wartime conscripts or Pals."
+            "bullet": "UN sanctions left Saddam’s 350,000 troops with old 1970s Soviet kit → British forces targeted southern Basra"
           }
         ],
         "context": [
@@ -3461,15 +3461,15 @@
         "passage": [
           {
             "hint": "Precision air strikes",
-            "bullet": "Opening \"Shock and Awe\" on 20 March delivered intense opening precision."
+            "bullet": "On 20 March Shock and Awe used stealth planes and Tomahawk missiles → over 65% of bombs were guided"
           },
           {
             "hint": "Tanks fought in dust",
-            "bullet": "Over 65% of bombs dropped were laser- or GPS-guided, up sharply from under 10% in 1991."
+            "bullet": "Challenger 2 thermal computers saw through dark sandstorms → hit Iraqi tanks miles past their firing range"
           },
           {
             "hint": "Three-week regular win",
-            "bullet": "On desert sands."
+            "bullet": "Backed by helicopter support, Coalition troops took Basra and Baghdad → crushed Iraq’s regular army in three weeks"
           }
         ],
         "context": [
@@ -3496,7 +3496,7 @@
             "stem": "Backed by helicopter aerial support, Coalition armies took Basra and entered ____________ on 9 April 2003 within ____________."
           }
         ],
-        "watch_out": "High-tech Shock and Awe crushed Iraq’s regular army in three."
+        "watch_out": "High-tech Shock and Awe crushed Iraq’s regular army in three weeks—yet could not prevent six years of guerrilla war later."
       },
       {
         "stage": 3,
@@ -3506,15 +3506,15 @@
         "passage": [
           {
             "hint": "Satellites saw through dust",
-            "bullet": "Coalition victory owed just as much to surveillance techniques."
+            "bullet": "Radar and orbital sensors tracked Iraqi tank convoys straight through sandstorms → guided GPS bombs onto moving columns"
           },
           {
             "hint": "Unmanned Predator drones",
-            "bullet": "During raging sandstorms."
+            "bullet": "Predator drones loitered silently above highways → beamed live video and fired precision missiles without risking pilots"
           },
           {
             "hint": "Digital friendly tracking",
-            "bullet": "Above highways."
+            "bullet": "Blue Force digital screens tracked allied positions live → cut friendly-fire crashes while jammers drowned Iraqi radios"
           }
         ],
         "context": [
@@ -3551,15 +3551,15 @@
         "passage": [
           {
             "hint": "Jobless Iraqi soldiers",
-            "bullet": "Securing peace after May 2003 proved far harder."
+            "bullet": "Zero active WMD ruined trust → disbanding Iraq’s 400,000-man army left angry trained fighters armed and jobless"
           },
           {
             "hint": "Thin Land Rovers hit",
-            "bullet": "Inspectors found zero active Weapons of Mass Destruction, ruining trust."
+            "bullet": "Guerrilla fighters hid roadside IED bombs in streets → thin British Snatch Land Rovers gave almost no blast protection"
           },
           {
             "hint": "Heavy Iraqi death toll",
-            "bullet": "Worse, US officials disbanded Iraq’s 400,000-man army overnight, turning angry armed soldiers jobless."
+            "bullet": "179 British troops and 100,000+ Iraqis died → bitter six-year occupation scarred southern Basra until 2009"
           }
         ],
         "context": [
@@ -3586,25 +3586,25 @@
             "stem": "Before leaving Basra in ____________, bitter occupation fighting cost ____________ British lives and over 100,000 Iraqi deaths."
           }
         ],
-        "watch_out": "Compare the scales carefully."
+        "watch_out": "Compare the scales carefully: 179 British deaths in six years shocked modern Britain, unlike 19,240 dead in one 1916 morning."
       },
       {
         "stage": 5,
-        "prose_hash": "bf175acdf7",
-        "prose_fp": "a3b243d8",
+        "prose_hash": "0f0e9b2f9a",
+        "prose_fp": "3ab6ac15",
         "question_hash": "f12d54d466",
         "passage": [
           {
             "hint": "Fast win, messy peace",
-            "bullet": "Weighing the reasons for its outcome splits the 2003 Iraq War cleanly."
+            "bullet": "A brilliant 21-day high-tech invasion victory → turned into a messy 6-year guerrilla occupation"
           },
           {
             "hint": "Tech cannot rebuild states",
-            "bullet": "Precision high-tech weaponry and surveillance techniques beat regular troops swiftly."
+            "bullet": "Precision bombs beat regular tanks fast → failed against street roadside bombs and broken post-war planning"
           },
           {
             "hint": "MPs blocked 2013 strikes",
-            "bullet": "Shaken by the 2016 Chilcot Inquiry and light-patrol lessons."
+            "bullet": "The 2016 Chilcot Inquiry criticised flawed WMD intelligence → distrust led MPs to block Syrian strikes in 2013"
           }
         ],
         "context": [
@@ -3637,21 +3637,21 @@
     "lesson_17": [
       {
         "stage": 1,
-        "prose_hash": "2dea292988",
-        "prose_fp": "30d951ad",
+        "prose_hash": "6dfce9bbac",
+        "prose_fp": "e5f12b09",
         "question_hash": "48efc7e555",
         "passage": [
           {
             "hint": "Heart of British rule",
-            "bullet": "On 3 September 1939, air-raid theorists warned bombers would always get through and destroy cities swiftly."
+            "bullet": "Westminster held Parliament, Whitehall ministries, Buckingham Palace, and the Bank of England → made London Britain’s nerve centre"
           },
           {
             "hint": "8.6 million residents",
-            "bullet": "Nowhere concentrated power like London."
+            "bullet": "London held 8.6 million people, over one in five Britons → bombing the capital threatened national panic"
           },
           {
             "hint": "Hub of vital links",
-            "bullet": "As the seat of national government, Westminster held Parliament, Whitehall war ministries, Buckingham Palace."
+            "bullet": "Knocking out London’s railways, power stations, and phone links → threatened to paralyse Britain’s entire war effort"
           }
         ],
         "context": [
@@ -3682,21 +3682,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "6194e85f38",
-        "prose_fp": "c135b3fb",
+        "prose_hash": "6db6e87131",
+        "prose_fp": "dab3e7b4",
         "question_hash": "7b7a534494",
         "passage": [
           {
             "hint": "East End war docks",
-            "bullet": "East of Tower Bridge stretched East End docks Stepney, Poplar, West Ham, docks, mills, and war factories."
+            "bullet": "East End docks in Stepney, Poplar, and West Ham handled over 40% of UK sea imports → vital war hub"
           },
           {
             "hint": "Thirty-minute flight path",
-            "bullet": "Handling 40%+ nearly half of UK seaborne imports."
+            "bullet": "Conquering France and Belgium in June 1940 → put German airfields just 30 minutes across the Channel"
           },
           {
             "hint": "Thames guided night crews",
-            "bullet": "Geography gave heightened accessibility for German bombers after Germany conquered France and Belgium in June 1940."
+            "bullet": "Bright moonlight bounced straight off the winding loops of the River Thames → led German bombers straight to docks"
           }
         ],
         "context": [
@@ -3733,15 +3733,15 @@
         "passage": [
           {
             "hint": "Operation Pied Piper",
-            "bullet": "Officials launched plans for evacuation Operation Pied Piper on 1."
+            "bullet": "From 1 September 1939 Operation Pied Piper moved 600,000+ Londoners → sent tagged evacuees to Devon, Norfolk, and Wales"
           },
           {
             "hint": "Culture shock in countryside",
-            "bullet": "Around 600,000+ Londoners out of ~1."
+            "bullet": "Country hosts were shocked by inner-city child poverty, thin clothes, and head lice → sparked sharp social friction"
           },
           {
             "hint": "Half drifted back home",
-            "bullet": "5 million nationwide carried tags safely onto trains bound for Devon, Norfolk, and Wales."
+            "bullet": "Homesickness and zero bombing during the quiet Phoney War → lured half of evacuated children back by 1940"
           }
         ],
         "context": [
@@ -3778,15 +3778,15 @@
         "passage": [
           {
             "hint": "Gas masks and balloons",
-            "bullet": "Alongside evacuation, Air Raid Precautions equipped those staying put."
+            "bullet": "Councils gave out 38 million gas masks → barrage balloons forced German dive-bombers higher where aim grew worse"
           },
           {
             "hint": "Backyard steel dugouts",
-            "bullet": "Councils issued 38 million rubber gas masks nationwide, though poison gas stayed unused."
+            "bullet": "Curved corrugated steel Anderson shelters buried under garden earth → shielded backyard families cleanly from blast splinters"
           },
           {
             "hint": "No East End gardens",
-            "bullet": "Overhead, barrage balloons blocked low dive-bombing planes and forced bombers higher up where accuracy dropped."
+            "bullet": "Crowded brick flats had zero gardens → damp marsh clay flooded backyard trenches across low-lying East London"
           }
         ],
         "context": [
@@ -3817,21 +3817,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "7199a2d902",
-        "prose_fp": "8db3a67b",
+        "prose_hash": "11cd1c7927",
+        "prose_fp": "a7af04e4",
         "question_hash": "5384f8374b",
         "passage": [
           {
             "hint": "Crumbly street brick boxes",
-            "bullet": "To guard gardenless streets, councils built brick pavement \"surface shelters."
+            "bullet": "Brick street surface shelters used weak lime mortar that cracked easily → terrified locals refused to trust them"
           },
           {
             "hint": "Deadly blackout darkness",
-            "bullet": "Strict Blackout darkness also caused fatal traffic accidents and walkers stumbling over kerbs or into canals."
+            "bullet": "Strict Blackout rules caused fatal road accidents and canal falls → officials still locked Tube gates against shelterers"
           },
           {
             "hint": "Mixed September 1940 readiness",
-            "bullet": "Meanwhile, officials locked Tube stations because they feared crowding, hygiene epidemics, ticket disruption."
+            "bullet": "Suburbs held Anderson shelters and fire volunteers → returning children and missing East End deep shelters left deadly gaps"
           }
         ],
         "context": [
@@ -3870,15 +3870,15 @@
         "passage": [
           {
             "hint": "348 bombers hit docks",
-            "bullet": "Saturday 7 September 1940 dawned warm before changing London forever."
+            "bullet": "On 7 September 1940 Göring hit Stepney and Silvertown docks → sent 348 bombers and 600 fighters"
           },
           {
             "hint": "Blazing rum and timber",
-            "bullet": "Hermann Göring sent 348 German bombers and over 600 fighters."
+            "bullet": "Timber wharves, rum barrels, sugar, and paint burned sky-high → Black Saturday killed ~436 civilians in one raid"
           },
           {
             "hint": "57 nights of bombing",
-            "bullet": "On Black Saturday 7 September 1940, packed timber wharves, rum barrels, sugar."
+            "bullet": "Next came fifty-seven consecutive nights of raids → Luftwaffe dropped ~18,000 tonnes of bombs across London"
           }
         ],
         "context": [
@@ -3909,21 +3909,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "9c980042e6",
-        "prose_fp": "e0ab9318",
+        "prose_hash": "1b2416712a",
+        "prose_fp": "96388324",
         "question_hash": "7ec73c62a3",
         "passage": [
           {
             "hint": "Blasts and drifting mines",
-            "bullet": "German bombers paired two deadly types of bomb used in 1940–41."
+            "bullet": "High-explosive bombs and drifting parachute mines flattened whole streets above ground → cracked underground gas and water pipes"
           },
           {
             "hint": "Water flared blazing magnesium",
-            "bullet": "Huge high-explosive bombs and drifting parachute mines detonated right above rooftops."
+            "bullet": "Thousands of 1,300°C magnesium incendiaries sparked violently if sprayed with water → forced crews to smother flames with sand"
           },
           {
             "hint": "Mandatory rooftop fire-watchers",
-            "bullet": "Defenders also faced acute problems dealing with incendiaries—magnesium sticks dropped by the thousand."
+            "bullet": "After shattered mains and low tide on 29 December 1940 → Britain ordered compulsory rooftop fire-watchers with stirrup pumps"
           }
         ],
         "context": [
@@ -3954,21 +3954,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "5ed0a293fe",
-        "prose_fp": "e014ad4a",
+        "prose_hash": "25881e4b98",
+        "prose_fp": "6a879601",
         "question_hash": "e8db68cea0",
         "passage": [
           {
             "hint": "Pilotless V1 Doodlebugs",
-            "bullet": "After 1940–41 Blitz raids eased in May 1941, Hitler hit back with the early 1944 \"Little Blitz."
+            "bullet": "One week after D-Day in June 1944 → unmanned V1 flying bombs rattled across London skies at 400 mph"
           },
           {
             "hint": "Dreaded engine cut-out",
-            "bullet": "\" One week after D-Day in June 1944."
+            "bullet": "A V1 buzzed loudly until its engine cut out silently → gave terrified listeners seconds before impact, killing 6,000+"
           },
           {
             "hint": "Radar guns beat 70%",
-            "bullet": "Rattling across skies at 400 mph, a V1 buzzed steadily in flight."
+            "bullet": "Coastal radar proximity guns, barrage balloons, and fast RAF fighters tipping V1 wings → shot down over 70%"
           }
         ],
         "context": [
@@ -3995,25 +3995,25 @@
             "stem": "Using coastal radar guns, barrage balloons, and fighters tipping V1 wings, defenders destroyed over ____________ of flying bombs."
           }
         ],
-        "watch_out": "The Blitz did not end forever in May 1941—V1 and."
+        "watch_out": "The Blitz did not end forever in May 1941—V1 and V2 raids in 1944–45 killed nearly ten thousand more Londoners."
       },
       {
         "stage": 4,
-        "prose_hash": "cc6aad19f7",
-        "prose_fp": "10a227fb",
+        "prose_hash": "aa55ed3a63",
+        "prose_fp": "d3b8b6e1",
         "question_hash": "3388df30ae",
         "passage": [
           {
             "hint": "Faster than sound rockets",
-            "bullet": "From 8 September 1944, V2 rockets plunged straight down from space at 3."
+            "bullet": "From September 1944 V2 rockets fell from space at 3,500 mph → faster than sound and impossible to stop"
           },
           {
             "hint": "No sirens sounded",
-            "bullet": "No warning sirens sounded at all—impact happened silently before its boom arrived."
+            "bullet": "V2 strikes hit silently before their boom arrived → only stopped in March 1945 when troops took Dutch launch sites"
           },
           {
             "hint": "Deptford Woolworths disaster",
-            "bullet": "Attacks ended only in March 1945 Orpington, as Allied troops captured Dutch launch zones."
+            "bullet": "On 25 November 1944 a V2 hit Woolworths on New Cross Road, Deptford → killed 168 shoppers in seconds"
           }
         ],
         "context": [
@@ -4040,25 +4040,25 @@
             "stem": "On 25 November 1944, a V2 hit ____________ on New Cross Road in Deptford, killing ____________ shoppers instantly."
           }
         ],
-        "watch_out": "V1s and V2s were completely different."
+        "watch_out": "V1s and V2s were completely different: V1s buzzed slowly enough for RAF fighters, while V2 rockets struck silently at 3,500 mph."
       },
       {
         "stage": 5,
-        "prose_hash": "ae2914fd4b",
-        "prose_fp": "f5e33ab4",
+        "prose_hash": "9c52dbffa6",
+        "prose_fp": "66081e1e",
         "question_hash": "bf6f15651f",
         "passage": [
           {
             "hint": "30,000 dead across London",
-            "bullet": "Measuring total scale of attack & extent of devastation across 1940–45 reveals over 30."
+            "bullet": "By 1945 London lost over 30,000 dead and 50,000+ injured → over one million homes damaged and 116,000 flattened"
           },
           {
             "hint": "Gas-main cover stories",
-            "bullet": "Press censorship stopped German intelligence correcting rocket aim AND prevented panic—claiming \"gas mains burst."
+            "bullet": "Censors claimed burst gas mains caused V2 blasts → kept German spies from fixing rocket aim onto central Whitehall"
           },
           {
             "hint": "East London scarred",
-            "bullet": "\" By May 1945."
+            "bullet": "City streets round St Paul’s burned flat → Stepney and West Ham lost two-fifths of all housing stock"
           }
         ],
         "context": [
@@ -4085,27 +4085,27 @@
             "stem": "By May 1945, City offices near ____________ had burned flat and ____________ and West Ham lost two-fifths of homes."
           }
         ],
-        "watch_out": "Censors blamed V2 hits on gas mains not just to."
+        "watch_out": "Censors blamed V2 hits on gas mains not just to calm crowds—they stopped German spies adjusting rocket aim onto Whitehall."
       }
     ],
     "lesson_19": [
       {
         "stage": 1,
-        "prose_hash": "11a84577c8",
-        "prose_fp": "a689d121",
+        "prose_hash": "9c5a96bcc8",
+        "prose_fp": "b27aea57",
         "question_hash": "19cdf454af",
         "passage": [
           {
             "hint": "Forcing Tube stations open",
-            "bullet": "Days after Black Saturday blasted homes, Londoners forced open underground stations."
+            "bullet": "Londoners bought cheap 1½d tickets and camped in Aldwych, Elephant and Castle, and Swiss Cottage → pushed Tube gates open"
           },
           {
             "hint": "Under 5% slept below",
-            "bullet": "Citizens bought cheap 1½d platform tickets calmly and stayed packed."
+            "bullet": "Tube sleepers peaked at ~177,000 → still under 5% of Londoners, as most stayed in homes or garden shelters"
           },
           {
             "hint": "Bunks and Morrison cages",
-            "bullet": "Peak numbers hit ~177,000 peak sleepers still under 5% of London’s population."
+            "bullet": "Ministers fitted Tube bunks and WVS canteens → in 1941 Herbert Morrison issued indoor steel-plate table shelters"
           }
         ],
         "context": [
@@ -4132,25 +4132,25 @@
             "stem": "Inside terrace houses without gardens, Home Secretary ____________ distributed steel-plate ____________ bolted inside living rooms in 1941."
           }
         ],
-        "watch_out": "Do not imagine all Londoners slept in the Underground—even at its peak."
+        "watch_out": "Do not imagine all Londoners slept in the Underground—even at its peak, Tube sleepers were under 5% of the city."
       },
       {
         "stage": 2,
-        "prose_hash": "4766f3c1c6",
-        "prose_fp": "65801f48",
+        "prose_hash": "3cf0200e58",
+        "prose_fp": "d41aa3e0",
         "question_hash": "a76b6df69c",
         "passage": [
           {
             "hint": "5,000 under warehouse arches",
-            "bullet": "Before officials acted, Stepney locals organised the Fruit and Wool Exchange cellar—called ‘Mickey’s shelter’."
+            "bullet": "Up to 5,000 Stepney locals packed the Fruit and Wool Exchange cellar → trusted thick concrete over crumbling street sheds"
           },
           {
             "hint": "Mickey and Doris Davis",
-            "bullet": "Up to 5,000 East Enders squeezed inside because they felt far."
+            "bullet": "Bombed-out optician Mickey Davis and wife Doris raised funds → added a clean clinic, canteen, and tiered bunks"
           },
           {
             "hint": "Model for government rules",
-            "bullet": "A bombed-out local optician and his wife, Mickey and Doris Davis."
+            "bullet": "Their calm local self-help impressed Lord Horder’s team → persuaded ministers to fund marshals, toilets, and bunks across London"
           }
         ],
         "context": [
@@ -4187,15 +4187,15 @@
         "passage": [
           {
             "hint": "Late evacuation buses",
-            "bullet": "Tragedy struck South Hallsville School 1940 in West Ham when 600+ bombed-out residents were waiting."
+            "bullet": "Over 600 bombed-out West Ham residents waited at South Hallsville School → promised evacuation buses failed to arrive"
           },
           {
             "hint": "Parachute mine hit school",
-            "bullet": "A massive German parachute mine blasting straight through concrete floors killed scores 77 bodies recovered."
+            "bullet": "A huge German parachute mine tore through concrete floors → killed scores with 77 bodies recovered from rubble"
           },
           {
             "hint": "Journalist exposed neglect",
-            "bullet": "Strict press censorship withheld exact death counts and targets to prevent civilian morale collapse."
+            "bullet": "Press censors hid deaths → journalist Ritchie Calder slammed dry bully-beef handouts and forced warm official Rest Centres"
           }
         ],
         "context": [
@@ -4232,15 +4232,15 @@
         "passage": [
           {
             "hint": "Startled by rocket boom",
-            "bullet": "On 3 March 1943."
+            "bullet": "On 3 March 1943 a Victoria Park Z-rocket boomed → scared crowds rushed down wet dim Bethnal Green steps"
           },
           {
             "hint": "173 crushed in dark",
-            "bullet": "Suddenly, a new anti-aircraft Z-rocket battery in Victoria Park boomed loudly."
+            "bullet": "A woman with a child tripped on stairs with one rope rail → 173 suffocated, including 62 children"
           },
           {
             "hint": "Censorship bred wild rumours",
-            "bullet": "Crowds rushed onto wet narrow steps lit by one dim bulb with only a rope handrail."
+            "bullet": "Britain’s worst civilian death toll happened without a single bomb → heavy censorship sparked angry rumours against wardens"
           }
         ],
         "context": [
@@ -4277,15 +4277,15 @@
         "passage": [
           {
             "hint": "Public pressure forced change",
-            "bullet": "Across London up to 1945."
+            "bullet": "Tube sit-ins and Mickey’s shelter forced change → pushed Churchill to appoint Herbert Morrison and MP Ellen Wilkinson"
           },
           {
             "hint": "Deep tunnels and aid",
-            "bullet": "Tube sit-ins and Mickey’s shelter pushed Churchill to appoint Herbert Morrison and \"Shelter Queen\" MP Ellen Wilkinson."
+            "bullet": "They added deep shelters, Morrison cages, and warm Rest Centres → gave cash grants and replacement ration books"
           },
           {
             "hint": "New stair crush rails",
-            "bullet": "Together they reshaped London air-raid precautions with deep tunnels, Morrison cages."
+            "bullet": "After Bethnal Green, stations fitted strong central steel tubular rails → divided broad staircases safely against future falls"
           }
         ],
         "context": [
@@ -4324,15 +4324,15 @@
         "passage": [
           {
             "hint": "Bank moved to Hampshire",
-            "bullet": "The scale of Blitz disruption to daily life and work transformed routines overnight."
+            "bullet": "To guard gold reserves, the Bank of England moved staff to Hampshire → shops shut early before dusk sirens"
           },
           {
             "hint": "Balham Tube flood disaster",
-            "bullet": "To protect Britain’s financial heart and gold reserves from threatened London destruction."
+            "bullet": "On 14 October 1940 a bomb burst pipes into Balham Tube → drowned ~66 shelterers beneath a cratered No. 88 bus"
           },
           {
             "hint": "Firms kept advertising",
-            "bullet": "Shops closed early so workers and shoppers could walk or catch buses home before dusk sirens."
+            "bullet": "Bombed companies printed cheerful reminder adverts → wanted loyal customers to come back once peace arrived"
           }
         ],
         "context": [
@@ -4369,15 +4369,15 @@
         "passage": [
           {
             "hint": "Wapping family pulled together",
-            "bullet": "East London families worked doggedly to keep London going."
+            "bullet": "In Wapping’s Duggan family, Dad gathered pig food and girls packed tea → boys fought dock fires"
           },
           {
             "hint": "Clerks worked through raids",
-            "bullet": "In Wapping’s Duggan household, Dad gathered kitchen pig food, girls packed tea or farmed."
+            "bullet": "During sirens, City clerks carried tin deed-boxes straight into fireproof basement strongrooms → kept offices running"
           },
           {
             "hint": "Cheeky shop chalkboards",
-            "bullet": "City clerks also dashed downstairs carrying tin deed-boxes straight into fireproof basement strongrooms during alarms."
+            "bullet": "Glass and stock shortages hit shops hard → wrecked shopkeepers nailed signs reading More Open Than Usual"
           }
         ],
         "context": [
@@ -4414,15 +4414,15 @@
         "passage": [
           {
             "hint": "Cinemas reopened quickly",
-            "bullet": "Whitehall shut British cinemas and theatres briefly in 1939."
+            "bullet": "Closed briefly in 1939, cinemas reopened on 12 September → packed crowds watched films like In Which We Serve"
           },
           {
             "hint": "Concerts inside the Gallery",
-            "bullet": "Soon the continuance of leisure activities in London filled cinemas showing."
+            "bullet": "Dame Myra Hess played National Gallery lunchtime concerts → Noël Coward’s Blithe Spirit ran for years"
           },
           {
             "hint": "The Windmill stayed open",
-            "bullet": "Live West End theatre thrived on matinee escape."
+            "bullet": "Near Piccadilly, the Windmill theatre proudly stayed open right through bombs → famed for its slogan We Never Closed"
           }
         ],
         "context": [
@@ -4459,15 +4459,15 @@
         "passage": [
           {
             "hint": "Crowded dancehall escape",
-            "bullet": "Between 1940 and 1944."
+            "bullet": "Young Londoners packed dancehalls like Hammersmith Palais → on 8 March 1941 a bomb hit Café de Paris, killing 35"
           },
           {
             "hint": "Women gained pub freedom",
-            "bullet": "Yet peril struck on 8 March 1941 when a bomb shattered Café de Paris."
+            "bullet": "Earning independent war wages, young women visited pubs more freely → brought own jars during glass shortages"
           },
           {
             "hint": "V1 hit Wapping pub",
-            "bullet": "Pubs changed too."
+            "bullet": "In July 1944 soldier Patsy Duggan played pub piano on leave → a V1 bomb wrecked his house"
           }
         ],
         "context": [
@@ -4504,15 +4504,15 @@
         "passage": [
           {
             "hint": "No mass panic surrender",
-            "bullet": "Secretly inside Whitehall, government concerns about morale ran deep."
+            "bullet": "Pre-war fears of hysterical factory panic never happened → yet Home Intelligence logged deep tiredness behind cheerful posters"
           },
           {
             "hint": "Crime and black markets",
-            "bullet": "Pre-war experts feared mass hysterical panic collapsing factories and forcing Britain into instant surrender—which never happened."
+            "bullet": "Unequal shelters bred class anger → reports logged black-market trading and 2,500+ blackout looting cases in 1940"
           },
           {
             "hint": "Stepney crowds booed relief",
-            "bullet": "Even so, Home Intelligence exposed cracks in endurance beneath cheerful \"Blitz Spirit\" posters."
+            "bullet": "Angry Stepney crowds demanded safe deep Tubes → refused to settle for flimsy sheds while rich hotels had basements"
           }
         ],
         "context": [
@@ -4545,21 +4545,21 @@
     "lesson_21": [
       {
         "stage": 1,
-        "prose_hash": "85b93a9e05",
-        "prose_fp": "d86411e8",
+        "prose_hash": "5a3d20ac9c",
+        "prose_fp": "526d0abf",
         "question_hash": "65fcc3d345",
         "passage": [
           {
             "hint": "Evacuation drill failed 1938",
-            "bullet": "Pre-war clerks drafted 1938 plans to move leaders."
+            "bullet": "A chaotic 1938 test showed moving leaders broke communication → King George VI and Queen Elizabeth stayed in London"
           },
           {
             "hint": "Palace hit nine times",
-            "bullet": "Princesses Elizabeth and Margaret moved just outside central London to Windsor Castle in Berkshire."
+            "bullet": "Princesses stayed at Windsor Castle → nine German bombs struck Buckingham Palace itself during 1940–41"
           },
           {
             "hint": "Queen visited East End",
-            "bullet": "This continued presence of the Royal Family at Buckingham Palace forged priceless solidarity."
+            "bullet": "After Palace hits, Queen Elizabeth said she could look East Enders in the face → boosted royal respect"
           }
         ],
         "context": [
@@ -4596,15 +4596,15 @@
         "passage": [
           {
             "hint": "Parliament kept debating",
-            "bullet": "Prime Minister Winston Churchill and Britain’s government ministers also stayed working in Westminster."
+            "bullet": "May 1941 bombs wrecked the Commons chamber → MPs moved straight to Church House without missing one debate"
           },
           {
             "hint": "Churchill walked bomb rubble",
-            "bullet": "After May 1941 bombs gutted the Commons chamber."
+            "bullet": "Ignoring bunker warnings, Winston Churchill toured smoking rubble flashing V-signs → lifted ordinary Londoners’ spirits"
           },
           {
             "hint": "Secret Whitehall bunker",
-            "bullet": "Meanwhile, Churchill toured steaming bomb rubble flashing V-signs beside ordinary citizens despite bunker warnings."
+            "bullet": "Beneath five feet of concrete in Whitehall → the Cabinet War Rooms ran Britain’s war 24 hours a day"
           }
         ],
         "context": [
@@ -4635,21 +4635,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "4db4cd19d4",
-        "prose_fp": "22fa5dec",
+        "prose_hash": "3cd6652dc7",
+        "prose_fp": "60ec9a4e",
         "question_hash": "77e5356290",
         "passage": [
           {
             "hint": "U-boats threatened starvation",
-            "bullet": "Because German U-boats sank Atlantic supply ships threatening starvation unless Britons grew home vegetables."
+            "bullet": "German U-boats sank Atlantic food ships → Dig for Victory allotments doubled from 700,000 toward two million by 1945"
           },
           {
             "hint": "Palace parks grew potatoes",
-            "bullet": "Plots doubled from 700,000 toward two million by 1945."
+            "bullet": "Hyde Park, Kensington Gardens, and the dry Tower moat → dug up by Londoners to grow potatoes and carrots"
           },
           {
             "hint": "Victoria Park pigs",
-            "bullet": "Nowhere showed wartime use of public spaces clearer than London."
+            "bullet": "In Bethnal Green, Victoria Park hosted vegetable plots → even kept a council pig farm fed on scraps"
           }
         ],
         "context": [
@@ -4680,21 +4680,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "1c82941b7b",
-        "prose_fp": "52704e3b",
+        "prose_hash": "c77b16f0a7",
+        "prose_fp": "fe0a9236",
         "question_hash": "26994959c9",
         "passage": [
           {
             "hint": "Farming bomb craters",
-            "bullet": "Gardenless East Enders joined in creatively."
+            "bullet": "Gardenless East Enders cleared bricks with War Debris lorries → grew vegetables in craters through local plot clubs"
           },
           {
             "hint": "Freeing trains and ships",
-            "bullet": "Clever locals cleared bomb rubble off wrecked terrace rows with War Debris."
+            "bullet": "Growing local crops freed scarce trains and ships → carried tanks, weapons, and fuel instead of bulky potatoes"
           },
           {
             "hint": "Queen’s 1943 crater tour",
-            "bullet": "Growing vegetables locally also freed scarce railway wagons and sea freighters for weapons, tanks."
+            "bullet": "Leaflets and BBC shows taught gardening → on 17 June 1943 Queen Elizabeth praised six East End crater plots"
           }
         ],
         "context": [
@@ -4725,21 +4725,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "3f6c9abb90",
-        "prose_fp": "7e910f9d",
+        "prose_hash": "26688ec690",
+        "prose_fp": "0ca04e52",
         "question_hash": "773a7d3087",
         "passage": [
           {
             "hint": "Top and bottom united",
-            "bullet": "Judging London’s wartime response proves visible solidarity and practical action defeated invasion and blockade goals together."
+            "bullet": "Royal solidarity, secret Cabinet War Rooms command, and extra calories → defeated Hitler’s invasion and blockade together"
           },
           {
             "hint": "VE Day Whitehall cheers",
-            "bullet": "Symbolic leadership steadied morale while concrete logistics, secret bunker command in Cabinet War Rooms."
+            "bullet": "In May 1945 huge VE Day crowds packed Whitehall → cheered King George VI and Winston Churchill"
           },
           {
             "hint": "Hard work behind art",
-            "bullet": "In May 1945, massive crowds packed Whitehall cheering King George VI and Churchill on VE Day."
+            "bullet": "Adrian Allinson painted thriving square allotments → yet Mass Observation logged gripes over pricey seeds and stony rubble soil"
           }
         ],
         "context": [
@@ -4778,15 +4778,15 @@
         "passage": [
           {
             "hint": "Breaking morale before invasion",
-            "bullet": "After the September 1940 Battle of Britain stalemate."
+            "bullet": "After Battle of Britain stalemate → Hitler bombed London’s docks and morale ahead of planned Operation Sealion"
           },
           {
             "hint": "RAF Kent bases recovered",
-            "bullet": "Hitler targeted London to wreck key docks and shatter civilian morale before invasion."
+            "bullet": "Switching German bombers off Kent → gave battered RAF airfields vital weeks to recover and beat invasion"
           },
           {
             "hint": "Later 1944 revenge strikes",
-            "bullet": "Switching off Kent gave battered RAF Kent airfields and."
+            "bullet": "In 1944–45 V1 and V2 strikes hit back for Allied bombing → tried hurting D-Day morale late in war"
           }
         ],
         "context": [
@@ -4823,15 +4823,15 @@
         "passage": [
           {
             "hint": "Staged milkman grit",
-            "bullet": "Ministry of Information MOI uplift campaigns framed ordinary grit as patriotic duty through."
+            "bullet": "Ministry of Information posters and Fred Morley’s staged milkman photo → turned everyday endurance into patriotic duty"
           },
           {
             "hint": "Upbeat cinema newsreels",
-            "bullet": "Photographer Fred Morley posed an assistant dressed in a milkman’s white coat stepping cheerfully over rubble."
+            "bullet": "Roaring cinema newsreels celebrated brave firemen → showed St Paul’s standing tall above thick Blitz smoke"
           },
           {
             "hint": "Viewers welcomed cheerful reels",
-            "bullet": "Roaring cinema newsreels celebrated firemen and St Paul’s surviving Blitz smoke."
+            "bullet": "On 7 October 1940 Mass Observation noted weary Londoners welcomed cheering reels → lifted spirits during heavy raids"
           }
         ],
         "context": [
@@ -4868,15 +4868,15 @@
         "passage": [
           {
             "hint": "Quiet D-Notice secrecy",
-            "bullet": "Alongside Blitz propaganda ran quiet censorship."
+            "bullet": "Editors followed confidential D-Notice requests → hid real disaster tolls at South Hallsville School and Bethnal Green"
           },
           {
             "hint": "Hiding V2 rocket aim",
-            "bullet": "Through confidential \"D-Notice\" requests and voluntary self-censorship."
+            "bullet": "In 1944–45 censors hid V2 impact streets → stopped German spies aiming rockets onto central Whitehall"
           },
           {
             "hint": "Secrecy fuelled rumours",
-            "bullet": "In 1944–45, censors hid V2 target streets to prevent German intelligence."
+            "bullet": "Hiding disaster tolls backfired locally → citizens stopped trusting vague papers and spread wilder rumours in shops and Tubes"
           }
         ],
         "context": [
@@ -4913,15 +4913,15 @@
         "passage": [
           {
             "hint": "Four local street sources",
-            "bullet": "Paper 1 Section A tests investigating London 1939–45 through real archives."
+            "bullet": "Accounts, photos, council records, and local papers like the East London Advertiser → reveal real street experiences"
           },
           {
             "hint": "Unbiased repair maps",
-            "bullet": "Four local source types uncover street experiences."
+            "bullet": "Borough surveyors drew LCC Bomb Damage Maps purely to plan real repairs → not to spin public morale"
           },
           {
             "hint": "Five national archive types",
-            "bullet": "Notably, LCC Bomb Damage Maps were drawn carefully by professional borough."
+            "bullet": "Whitehall files, national papers, Mass Observation diaries, newsreels, and memoirs → reveal wider policy and public mood"
           }
         ],
         "context": [
@@ -4958,15 +4958,15 @@
         "passage": [
           {
             "hint": "Weave three source steps",
-            "bullet": "Locking 16/16 marks in Section A pairs dual-source utility Q2a with airtight follow-ups Q2b."
+            "bullet": "Strong utility answers weave Source Content, London context, and Provenance → match every point to the enquiry"
           },
           {
             "hint": "Biased sources stay useful",
-            "bullet": "Every Q2a paragraph weaves Source Content + accurate London historical context."
+            "bullet": "Even staged propaganda stays useful → bias itself gives direct evidence of official morale aims"
           },
           {
             "hint": "Four-step follow-up chain",
-            "bullet": "Even staged propaganda stays useful because when investigating official morale aims, bias itself provides direct primary evidence."
+            "bullet": "Copy one source detail and ask a question → name a real primary archive and state expected evidence"
           }
         ],
         "context": [

@@ -5,21 +5,21 @@
     "lesson_1": [
       {
         "stage": 1,
-        "prose_hash": "1c7cc3f9f1",
-        "prose_fp": "c52e08a6",
+        "prose_hash": "abe1d9b84c",
+        "prose_fp": "00463d8c",
         "question_hash": "a53f4d9f97",
         "passage": [
           {
             "hint": "Illness as God's punishment",
-            "bullet": "Across medieval villages and towns, church bells tolled whenever fever hit."
+            "bullet": "The Christian Church taught God sent disease to punish sin → sick pilgrims prayed, fasted, and visited shrines"
           },
           {
             "hint": "Astrology and star charts",
-            "bullet": "Most folk explained sickness through supernatural causes."
+            "bullet": "Educated doctors studied astrology and planets → checked star positions before cutting a vein or mixing medicine"
           },
           {
             "hint": "Zodiac Man almanacs",
-            "bullet": "The Christian Church taught that God guided every breath."
+            "bullet": "Physicians carried Zodiac Man folding charts → linked each star sign to a specific body part"
           }
         ],
         "context": [
@@ -50,21 +50,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "3bd4155d9f",
-        "prose_fp": "836dd82c",
+        "prose_hash": "b1efc09c3f",
+        "prose_fp": "8fa268cd",
         "question_hash": "4e9b39b0d5",
         "passage": [
           {
             "hint": "Natural causes, not myths",
-            "bullet": "Alongside Christian faith, learned doctors trusted natural ideas from ancient Greece."
+            "bullet": "Around 400 BC, Hippocrates rejected supernatural myths → argued sickness came from physical changes inside the body"
           },
           {
             "hint": "Careful bedside observation",
-            "bullet": "Around 400 BC."
+            "bullet": "Hippocrates told doctors to record daily symptoms → created the Hippocratic Oath to protect patients from harm"
           },
           {
             "hint": "Four bodily liquids",
-            "bullet": "He taught doctors to watch patients closely, log daily symptoms."
+            "bullet": "Four Humours theory listed blood, phlegm, yellow bile, and black bile → illness struck when one humour grew excessive"
           }
         ],
         "context": [
@@ -95,21 +95,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "f7aeea770d",
-        "prose_fp": "7faac202",
+        "prose_hash": "66af467530",
+        "prose_fp": "a8d89bd0",
         "question_hash": "b381d0406e",
         "passage": [
           {
             "hint": "Galen's Theory of Opposites",
-            "bullet": "Five centuries after Hippocrates, Roman doctor Claudius Galen built humours into a full system."
+            "bullet": "Roman physician Claudius Galen created the Theory of Opposites → treated cold phlegm with pepper and fever with cucumber"
           },
           {
             "hint": "Flawed animal dissections",
-            "bullet": "His Galenic rules taught the Theory of Opposites."
+            "bullet": "Galen dissected pigs and apes instead of humans → passed anatomical mistakes down for over a thousand years"
           },
           {
             "hint": "Church backing and miasma",
-            "bullet": "A cold, wet phlegm cough called for hot, dry pepper; a hot fever called for cool cucumber."
+            "bullet": "The Christian Church approved Galen's belief in one Creator → Britons also blamed deadly fevers on foul-smelling miasma"
           }
         ],
         "context": [
@@ -140,21 +140,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "cc269471c9",
-        "prose_fp": "34c7e09c",
+        "prose_hash": "845d535b41",
+        "prose_fp": "a87be4e0",
         "question_hash": "0b23cf6ffd",
         "passage": [
           {
             "hint": "Long university theory",
-            "bullet": "Becoming one of England’s licensed medieval doctors took seven to ten costly years at Oxford."
+            "bullet": "Licensed doctors studied seven to ten years at Oxford or Cambridge → memorised Latin texts with almost no practical training"
           },
           {
             "hint": "Rare guided dissections",
-            "bullet": "Students spent those years learning Latin versions of Hippocrates, Galen, and Arab scholars by heart."
+            "bullet": "During rare dissections, a barber cut the corpse → the university professor read Galen aloud from a high desk"
           },
           {
             "hint": "Urine charts and pulse",
-            "bullet": "Real bedside practice stayed rare."
+            "bullet": "Physicians examined a glass urine flask against a chart → felt the pulse and checked stars for rich patients"
           }
         ],
         "context": [
@@ -185,21 +185,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "00c8b52ad1",
-        "prose_fp": "c47dc7eb",
+        "prose_hash": "2a9254f5e1",
+        "prose_fp": "8b2dfa0d",
         "question_hash": "30f0fafc48",
         "passage": [
           {
             "hint": "Bloodletting to drain excess",
-            "bullet": "Once a doctor judged which humour ran high, he ordered sharp steps to drain it out."
+            "bullet": "Doctors ordered bloodletting to drain excess humours → barber-surgeons used sharp lancets, live leeches, or heated glass cups"
           },
           {
             "hint": "Vomiting and bowel purging",
-            "bullet": "Bloodletting stood as the main Galenic cure."
+            "bullet": "Patients swallowed bitter emetics, strong laxatives, or clyster-pipe enemas → emptied stomachs and bowels to restore balance"
           },
           {
             "hint": "Costly herbal theriac",
-            "bullet": "Barber-surgeons slit a vein with a sharp lancet, set live leeches to draw blood slowly."
+            "bullet": "Wealthy families bought theriac made with seventy spices → trusted ancient rituals though bleeding weakened sick bodies further"
           }
         ],
         "context": [
@@ -232,21 +232,21 @@
     "lesson_2": [
       {
         "stage": 1,
-        "prose_hash": "1ed6a83e92",
-        "prose_fp": "29feb9d5",
+        "prose_hash": "c98a112de4",
+        "prose_fp": "0c29bba7",
         "question_hash": "8148aba850",
         "passage": [
           {
             "hint": "Clean public bimaristans",
-            "bullet": "While western Europe lost Greek texts after Rome fell."
+            "bullet": "Caliphs across Baghdad, Cairo, and Córdoba funded clean bimaristans → separated infectious wards and trained doctors at the bedside"
           },
           {
             "hint": "Rhazes challenges Galen",
-            "bullet": "Guided by Islamic duties of charity and study, caliphs funded libraries and clean public bimaristan hospitals."
+            "bullet": "Rhazes stressed clinical observation and wrote 150 books → first distinguished smallpox from measles and challenged Galen's errors"
           },
           {
             "hint": "Avicenna's massive Canon",
-            "bullet": "Those wards kept contagious cases apart, treated rich and poor alike."
+            "bullet": "Avicenna wrote the million-word Canon of Medicine → listed 760 drugs and described conditions from diabetes to anorexia"
           }
         ],
         "context": [
@@ -277,21 +277,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "ec3abbb85b",
-        "prose_fp": "8f4bad03",
+        "prose_hash": "90827da861",
+        "prose_fp": "13976f51",
         "question_hash": "a7d5484c81",
         "passage": [
           {
             "hint": "Abulcasis's surgical drawings",
-            "bullet": "Across Islamic Spain, Córdoba surgeon Abulcasis Al-Zahrawi, 936–1013 transformed hands-on surgery."
+            "bullet": "Córdoba surgeon Abulcasis wrote thirty-volume Al-Tasrif → illustrated over two hundred instruments including forceps, scalpels, and bone saws"
           },
           {
             "hint": "Catgut and silk thread",
-            "bullet": "His thirty-book guide, Al-Tasrif, showed clear drawings of over two hundred surgical tools."
+            "bullet": "Abulcasis pioneered dissolving animal catgut stitches → tied bleeding arteries with silk thread centuries before Western Europe"
           },
           {
             "hint": "Translation into Latin",
-            "bullet": "He pioneered dissolving animal catgut stitches, reset shoulders, and tied bleeding arteries with silk long before Europe."
+            "bullet": "Trade and Crusades carried Arabic books to Toledo and Salerno → Latin translations made Avicenna required Oxford reading"
           }
         ],
         "context": [
@@ -318,25 +318,25 @@
             "stem": "Through trade and the Crusades, translators in ____________ and Salerno turned Arabic medical books into ____________ for European universities."
           }
         ],
-        "watch_out": "The Crusades were bloody wars."
+        "watch_out": "The Crusades were bloody wars, yet peaceful trade and translation centres in Spain and Italy mattered just as much for sharing knowledge."
       },
       {
         "stage": 3,
-        "prose_hash": "50a19850e1",
-        "prose_fp": "b406c297",
+        "prose_hash": "6546e1cdc1",
+        "prose_fp": "a7a3669b",
         "question_hash": "ccde8b6cea",
         "passage": [
           {
             "hint": "Apprentice barber-surgeons",
-            "bullet": "In medieval Britain."
+            "bullet": "Barber-surgeons learned through apprenticeships, not universities → pulled teeth, lanced boils, set bones, and cut soldiers' wounds"
           },
           {
             "hint": "Wound men and painkillers",
-            "bullet": "Alongside shaving hair and pulling teeth, their surgical techniques included lancing boils, setting bones."
+            "bullet": "Army surgeons used wound men diagrams and mild wine antiseptics → dulled pain with risky opium or hemlock sponges"
           },
           {
             "hint": "Cauterisation and deep risk",
-            "bullet": "Army surgeons packed wound men drawings showing arrow, blade, and club blows to guide fast battle care."
+            "bullet": "Red-hot cauterisation irons and skull trepanning caused agonising pain → shock, bleeding, and infection made deep surgery fatal"
           }
         ],
         "context": [
@@ -367,21 +367,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "426957f2a6",
-        "prose_fp": "dd5afefd",
+        "prose_hash": "00bb436236",
+        "prose_fp": "8a1c088d",
         "question_hash": "3139b64c4a",
         "passage": [
           {
             "hint": "Hundred Years' War",
-            "bullet": "One rare English healer stood far above common barber-surgeons."
+            "bullet": "Army surgeon John of Arderne treated saddle-caused anal fistulas → relied on steady hands and bedside experience over ancient books"
           },
           {
             "hint": "Custom probes and ointment",
-            "bullet": "John of Arderne worked as an army surgeon in the."
+            "bullet": "Arderne built custom surgical probes and soothing herbal ointment → avoided harsh burning and saved over half his patients"
           },
           {
             "hint": "1376 Practica manual",
-            "bullet": "He cured painful anal fistulas earned by long hours riding warhorses."
+            "bullet": "In 1376 Arderne wrote Practica in English → urged cleanliness, charged rich nobles heavily, and treated poor patients free"
           }
         ],
         "context": [
@@ -412,21 +412,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "db1e232d7f",
-        "prose_fp": "24f32419",
+        "prose_hash": "027083f026",
+        "prose_fp": "6041a8d6",
         "question_hash": "509426f877",
         "passage": [
           {
             "hint": "Affordable town apothecaries",
-            "bullet": "Since college doctors stayed rare and costly, most town folk visited apothecaries."
+            "bullet": "Townspeople bought syrups and ointments from guild-trained apothecaries → offered affordable remedies without seven years of Latin theory"
           },
           {
             "hint": "Village wise women",
-            "bullet": "Trained through guild masters, apothecaries mixed imported spices, tree sap, and local herbs into syrups and salves."
+            "bullet": "Barred from universities, mothers and wise women ran rural healthcare → passed proven herbal remedies from mother to daughter"
           },
           {
             "hint": "Effective natural plants",
-            "bullet": "Though university doctors sneered at them as shopkeepers."
+            "bullet": "Bald's Leechbook garlic salve killed bacteria, honey slowed infection → willow bark eased fevers safer than aggressive bloodletting"
           }
         ],
         "context": [
@@ -459,21 +459,21 @@
     "lesson_3": [
       {
         "stage": 1,
-        "prose_hash": "2d8b99e6a5",
-        "prose_fp": "48f0d788",
+        "prose_hash": "e4aebee693",
+        "prose_fp": "ada37198",
         "question_hash": "16cb09fff4",
         "passage": [
           {
             "hint": "Preserving books and care",
-            "bullet": "Weighing the contribution of Christianity in medieval medicine reveals two mixed sides."
+            "bullet": "Monks copied Greek and Arabic books and founded universities → taught caring for sick poor was a Christian duty"
           },
           {
             "hint": "Protecting Galen's books",
-            "bullet": "On the bright side."
+            "bullet": "Church leaders endorsed Galen's single-Creator ideas as unchallengeable fact → slowed fresh questioning across European medical schools"
           },
           {
             "hint": "Dissection limits and Bacon",
-            "bullet": "The Church also built Europe’s first colleges and taught Christians had."
+            "bullet": "The Church restricted human dissection for Judgement Day → imprisoned Roger Bacon in the 1260s for urging experiments"
           }
         ],
         "context": [
@@ -504,21 +504,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "81ffba3c0a",
-        "prose_fp": "23ce21bd",
+        "prose_hash": "cf6f250091",
+        "prose_fp": "d5293e2c",
         "question_hash": "f80616b1ef",
         "passage": [
           {
             "hint": "Over 1,100 English hospitals",
-            "bullet": "From 1000 to 1500, the Church built over 1,100 hospitals across England."
+            "bullet": "The Church founded over 1,100 hospitals like St Bartholomew's → mostly tiny twelve-bed hospices run by monks and nuns"
           },
           {
             "hint": "Care, not cure",
-            "bullet": "Big sites like St Bartholomew’s in London 1123 and St Leonard’s in York held dozens of beds."
+            "bullet": "Hospitals offered care, not cure, with clean linen and herbal soups → placed beds facing an altar for daily Mass"
           },
           {
             "hint": "Strict entry exclusions",
-            "bullet": "Many sheltered tired walkers, orphans, and frail old folk rather than trauma victims."
+            "bullet": "Hospitals turned away pregnant women and infectious sufferers → sent leprosy victims to isolated leper houses outside town walls"
           }
         ],
         "context": [
@@ -549,21 +549,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "9e17526ee5",
-        "prose_fp": "31c7b21a",
+        "prose_hash": "f9085fd5b4",
+        "prose_fp": "482c5947",
         "question_hash": "968d1be03b",
         "passage": [
           {
             "hint": "River sites and wealth",
-            "bullet": "While crowded towns fought dirt, rich monasteries reached high health levels."
+            "bullet": "Wealthy abbeys stood beside fast rivers away from towns → separated clean upstream drinking water from dirty waste downstream"
           },
           {
             "hint": "Canterbury's 1165 waterworks",
-            "bullet": "Abbey rules linked cleanliness closely to godliness, and monks owned rich farmlands to pay skilled builders."
+            "bullet": "Christ Church Priory's 1165 waterworks used lead pipes and settling tanks → filtered fresh water to kitchens and wash-basins"
           },
           {
             "hint": "Flushed latrines and herbs",
-            "bullet": "Most abbeys sat far from tight city walls beside fast rivers."
+            "bullet": "Underground channels flushed communal rere-dorter latrines → monastic herb gardens supplied fresh medicinal plants for infirmaries"
           }
         ],
         "context": [
@@ -594,21 +594,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "395f46fdf4",
-        "prose_fp": "1ce485af",
+        "prose_hash": "537100d055",
+        "prose_fp": "fac867fe",
         "question_hash": "d2c0f75f5f",
         "passage": [
           {
             "hint": "Crowded dirty town lanes",
-            "bullet": "Medieval towns stayed far dirtier than abbeys, though councils did try to act."
+            "bullet": "Growing London, York, and Bristol packed houses inside walls → butchers and tanners dumped blood, guts, and chemicals into streams"
           },
           {
             "hint": "Cesspits poisoning wells",
-            "bullet": "As London, York, and Bristol grew, timber houses crowded tight inside stone walls."
+            "bullet": "Stone-lined cesspits sat right beside shallow drinking wells → human sewage seeped invisibly into townspeople's water supplies"
           },
           {
             "hint": "Council privies and rakers",
-            "bullet": "Pigs roamed narrow lanes, butchers tipped guts into gutters, and leather tanners poisoned streams."
+            "bullet": "Town councils built river privies, paid night-time gong farmers → hired street rakers to cart dung outside town walls"
           }
         ],
         "context": [
@@ -639,21 +639,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "266f5e6c5d",
-        "prose_fp": "1c058a27",
+        "prose_hash": "bce6a42b9f",
+        "prose_fp": "a5acc668",
         "question_hash": "f36ce8cf70",
         "passage": [
           {
             "hint": "Royal laws and fines",
-            "bullet": "Medieval leaders tried fighting town filth through town councils and king’s ordinances."
+            "bullet": "Edward III's 1349 order and the 1388 Statute of Cambridge → fined people for dumping guts and rubbish into rivers"
           },
           {
             "hint": "No taxes or inspectors",
-            "bullet": "Councils fined folk who tipped chamber-pots out windows or piled dung outside doors."
+            "bullet": "Councils lacked regular local taxes, police, or sanitary inspectors → fines went unpaid once an epidemic passed"
           },
           {
             "hint": "Blaming miasma, not germs",
-            "bullet": "In 1349, King Edward III bade London’s Mayor clear rotting waste."
+            "bullet": "Because rulers blamed miasma instead of invisible germs → laws chased bad smells while leaking cesspits kept poisoning wells"
           }
         ],
         "context": [
@@ -686,21 +686,21 @@
     "lesson_4": [
       {
         "stage": 1,
-        "prose_hash": "8333985330",
-        "prose_fp": "1dfb0e61",
+        "prose_hash": "91a6eaf44d",
+        "prose_fp": "9a5a6e30",
         "question_hash": "d9449671d4",
         "passage": [
           {
             "hint": "Dorset ship in 1348",
-            "bullet": "In June 1348, a French trade ship docked at Dorset port Melcombe Regis carrying a grim passenger."
+            "bullet": "A French trading ship brought the Black Death to Melcombe Regis in June 1348 → spread across Britain by 1349"
           },
           {
             "hint": "Rat fleas and coughs",
-            "bullet": "Within weeks, the Black Death raced along roads and rivers through Bristol, London."
+            "bullet": "Plague bacteria spread via fleas on black rats → airborne pneumonic coughs killed even faster between close neighbours"
           },
           {
             "hint": "Painful buboes and death",
-            "bullet": "Unseen by medieval eyes, rat fleas spread bubonic plague while winter coughs spread deadly airborne plague."
+            "bullet": "Victims suffered high fevers, vomiting, and apple-sized armpit buboes → black skin blotches preceded death within three to five days"
           }
         ],
         "context": [
@@ -731,21 +731,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "8fae646070",
-        "prose_fp": "96f3668e",
+        "prose_hash": "3eafc934ba",
+        "prose_fp": "a68923a5",
         "question_hash": "c6102cc3c4",
         "passage": [
           {
             "hint": "Divine wrath for sin",
-            "bullet": "Shocked by mass death, medieval Britons searched frantically for causes."
+            "bullet": "Bishops and villagers blamed God's anger at human sin → Paris scholars blamed a 1345 alignment of three planets"
           },
           {
             "hint": "Poisonous miasma corrupts humours",
-            "bullet": "Most of all, bishops and villagers blamed God, sure greed and sin had drawn divine wrath."
+            "bullet": "Doctors blamed poisonous miasma from swamps and earthquakes → believed bad air corrupted humours into dark blood inside buboes"
           },
           {
             "hint": "Cruel European scapegoating",
-            "bullet": "College thinkers pointed to planets too."
+            "bullet": "Panic sparked violent attacks on Jewish communities across Europe → England had already expelled its Jewish population in 1290"
           }
         ],
         "context": [
@@ -776,21 +776,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "94da7f4338",
-        "prose_fp": "c7e6e518",
+        "prose_hash": "015c11b693",
+        "prose_fp": "d3bcb51c",
         "question_hash": "65645f4644",
         "passage": [
           {
             "hint": "Prayers, fasting, and relics",
-            "bullet": "Since most Britons felt God sent the plague, faith actions filled 1348 and 1349."
+            "bullet": "Archbishops ordered fasting, Masses, and barefoot relic processions → families lit tall candles and wore charms to beg God's mercy"
           },
           {
             "hint": "Self-whipping flagellant bands",
-            "bullet": "Church leaders called for fasts, special Masses, and solemn barefoot marches bearing relics through sick streets."
+            "bullet": "Stripped-waist flagellants marched between towns whipping themselves with spiked leather → hoped self-punishment would turn away God's anger"
           },
           {
             "hint": "Crowds spread airborne plague",
-            "bullet": "Families lit child-sized wax candles, said urgent prayers, and wore written charms hoping to calm God’s anger."
+            "bullet": "Huge crowds gathered to watch flagellant processions → packed streets accidentally spread airborne pneumonic plague even faster"
           }
         ],
         "context": [
@@ -821,21 +821,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "ff6aa71221",
-        "prose_fp": "190c05a6",
+        "prose_hash": "268788f5e8",
+        "prose_fp": "e641a535",
         "question_hash": "ea908c3bba",
         "passage": [
           {
             "hint": "Harmful bleeding and poultices",
-            "bullet": "Medical cures failed badly."
+            "bullet": "Doctors bled patients, lanced buboes, and strapped shaved chickens onto sores → bleeding and cutting only accelerated fatal infection"
           },
           {
             "hint": "Herbal posies and fires",
-            "bullet": "Doctors cut veins to drain dark humours, sliced swollen buboes with blades."
+            "bullet": "Citizens carried lavender posies and lit street fires against miasma → rich landowners fled cities for isolated country estates"
           },
           {
             "hint": "Forty-day quarantine rules",
-            "bullet": "Some healers tied plucked live chickens onto buboes to."
+            "bullet": "Ports isolated ships and councils shut infected families inside for forty days → early quarantine genuinely slowed person-to-person spread"
           }
         ],
         "context": [
@@ -866,21 +866,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "67c8f9c5c7",
-        "prose_fp": "45f369b0",
+        "prose_hash": "59bca84dc1",
+        "prose_fp": "e4739158",
         "question_hash": "b4241ff835",
         "passage": [
           {
             "hint": "Massive population collapse",
-            "bullet": "By 1350 the Black Death killed thirty to forty percent of Britain’s people—up to two million lives."
+            "bullet": "By 1350 plague killed thirty to forty per cent of Britons → abandoned villages and rotting crops created labour shortages"
           },
           {
             "hint": "Peasant wages and revolt",
-            "bullet": "Villages emptied, crops rotted in fields, and living farmhands gained strong bargaining power."
+            "bullet": "Surviving workers demanded double wages despite the 1351 Statute of Labourers → anger helped spark the 1381 Peasants' Revolt"
           },
           {
             "hint": "Brief rules, unchanged theory",
-            "bullet": "Peasants sought double wages and better food."
+            "bullet": "Edward III and Parliament passed street-cleaning laws against miasma → yet medical beliefs stayed unchanged for three hundred years"
           }
         ],
         "context": [
@@ -913,21 +913,21 @@
     "lesson_5": [
       {
         "stage": 1,
-        "prose_hash": "297d460409",
-        "prose_fp": "fae01810",
+        "prose_hash": "25ff308b97",
+        "prose_fp": "82eea8f5",
         "question_hash": "776d659cf1",
         "passage": [
           {
             "hint": "Gutenberg's printing press",
-            "bullet": "From 1500, Europe’s Renaissance \"rebirth\" urged thinkers to question old books rather than copy them blindly."
+            "bullet": "Renaissance printing reproduced thousands of cheap, identical books with woodcuts → spread new ideas fast outside Church control"
           },
           {
             "hint": "Scientific method and experiment",
-            "bullet": "Gutenberg’s printing press sped up medical talk."
+            "bullet": "Scholars embraced the scientific method of direct observation → tested old theories through repeatable experiments instead of copying blindly"
           },
           {
             "hint": "Royal Society in 1660",
-            "bullet": "Instead of slow monk hand-copies full of errors."
+            "bullet": "Charles II backed the Royal Society in 1660 → its journal shared microscope discoveries like Robert Hooke's Micrographia"
           }
         ],
         "context": [
@@ -958,21 +958,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "72fd6db548",
-        "prose_fp": "d443164f",
+        "prose_hash": "1b28610fa6",
+        "prose_fp": "763a41a8",
         "question_hash": "006cae6174",
         "passage": [
           {
             "hint": "Hands-on criminal dissections",
-            "bullet": "The first challenge to medical authority in anatomy hit Galen hard."
+            "bullet": "At Padua, Andreas Vesalius left the lecture throne to dissect criminals himself → trusted his eyes over Galen's books"
           },
           {
             "hint": "1543 Fabrica diagrams",
-            "bullet": "At Padua University in Italy."
+            "bullet": "Vesalius's 1543 book On the Fabric of the Human Body → used detailed Renaissance art to expose over 300 Galenic errors"
           },
           {
             "hint": "Jawbone, breastbone, and heart",
-            "bullet": "Trusting his own eyes above Galen’s text, he hired skilled Renaissance painters to draw every bone, muscle."
+            "bullet": "Vesalius proved the human jaw had one bone and heart walls lacked holes → Thomas Geminus spread his work in England"
           }
         ],
         "context": [
@@ -999,25 +999,25 @@
             "stem": "Vesalius proved the human jaw was ____________ bone, the breastbone had three parts, and the heart wall held no ____________."
           }
         ],
-        "watch_out": "Vesalius proved Galen wrong on bones and organs."
+        "watch_out": "Vesalius proved Galen wrong on bones and organs, yet he still did not know how blood circulated or what caused disease."
       },
       {
         "stage": 3,
-        "prose_hash": "5e4d80838c",
-        "prose_fp": "7c38c48d",
+        "prose_hash": "9467ce9f61",
+        "prose_fp": "76fe3440",
         "question_hash": "056377fbf0",
         "passage": [
           {
             "hint": "Turin oil shortage, 1536",
-            "bullet": "While Vesalius mapped human bones, French army surgeon Ambroise Paré rebuilt surgery through war and luck."
+            "bullet": "Out of boiling oil at Turin in 1536, Paré mixed egg yolk, rose oil, and turpentine → soldiers healed calmly"
           },
           {
             "hint": "Silk ligatures and limbs",
-            "bullet": "Surgeons usually poured boiling oil into gunshot wounds to burn away supposed poison."
+            "bullet": "Paré replaced hot cauterisation irons with silk thread ligatures → also designed mechanical artificial limbs for wounded veterans"
           },
           {
             "hint": "Spread and wound limits",
-            "bullet": "At 1536’s siege of Turin."
+            "bullet": "English translations spread Paré's 1575 book across Britain → yet slow ligatures and unwashed silk threads still carried fatal infection"
           }
         ],
         "context": [
@@ -1048,21 +1048,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "831c7a6370",
-        "prose_fp": "8b42d418",
+        "prose_hash": "735b1091b6",
+        "prose_fp": "028cfc29",
         "question_hash": "0858bc8bfe",
         "passage": [
           {
             "hint": "Challenging Galen's liver myth",
-            "bullet": "English physician William Harvey led the next attack on Galenic physiology—how living organs work."
+            "bullet": "Padua-trained royal doctor William Harvey challenged Galen's claim → proved the liver could never make endless new blood burned as fuel"
           },
           {
             "hint": "Pump experiments and valves",
-            "bullet": "Trained at Padua under Fabricius, who spotted tiny vein valves, Harvey became royal doctor to Stuart kings."
+            "bullet": "Inspired by water pumps, Harvey timed lizard hearts and probed vein valves → showed blood flowed one way towards the heart"
           },
           {
             "hint": "1628 circulation book",
-            "bullet": "Galen claimed the liver kept making fresh blood that human bodies burned away like fuel."
+            "bullet": "Harvey's 1628 De Motu Cordis measured heart output → proved the heart pumped one fixed blood supply round a closed loop"
           }
         ],
         "context": [
@@ -1089,25 +1089,25 @@
             "stem": "In his 1628 book De Motu Cordis, Harvey proved the heart pumped one fixed ____________ supply continuously round a closed ____________."
           }
         ],
-        "watch_out": "Harvey proved blood circulated."
+        "watch_out": "Harvey proved blood circulated, yet he could not see tiny capillaries linking arteries and veins until Malpighi used microscopes in 1661."
       },
       {
         "stage": 5,
-        "prose_hash": "0c35c38d08",
-        "prose_fp": "4f501759",
+        "prose_hash": "d2fe5f2917",
+        "prose_fp": "3684ff56",
         "question_hash": "efaed02f17",
         "passage": [
           {
             "hint": "Stubborn medical resistance",
-            "bullet": "Even after such breakthroughs, ordinary sick folk felt little fast gain in daily care."
+            "bullet": "Conservative doctors mocked Harvey and patients stayed away → universities took decades to drop Galen, and capillaries stayed hidden until 1661"
           },
           {
             "hint": "No link to infection",
-            "bullet": "Older doctors called Harvey \"crack-brained,\" costing him rich clients."
+            "bullet": "Better anatomy and circulation never explained infectious disease → doctors bled dying King Charles II in 1685 using old humours"
           },
           {
             "hint": "Long-term scientific shift",
-            "bullet": "Universities kept teaching Galen for decades after Harvey died."
+            "bullet": "Yet Vesalius, Paré, and Harvey shattered blind ancient obedience → proved direct observation and experiment drove medical progress"
           }
         ],
         "context": [
@@ -1146,15 +1146,15 @@
         "passage": [
           {
             "hint": "Old herbs, new imports",
-            "bullet": "Between 1500 and 1750, British sickrooms blended traditional and new methods of treatment."
+            "bullet": "Families kept using Culpeper's Complete Herbal alongside overseas imports → Peruvian cinchona bark genuinely cured deadly malaria fevers"
           },
           {
             "hint": "Sydenham watches patients",
-            "bullet": "Ordinary families still relied on bleeding, purging, and printed English herbals like Nicholas Culpeper’s Complete Herbal 1653."
+            "bullet": "Nicknamed the English Hippocrates, Thomas Sydenham ignored dusty books → watched bedside symptoms closely to separate scarlet fever from measles"
           },
           {
             "hint": "Iron and cool therapy",
-            "bullet": "Yet overseas exploration brought dramatic new substances from the Americas and Asia."
+            "bullet": "Sydenham gave iron pills for anaemia and cool fresh air for smallpox → replaced stifling heated sickrooms"
           }
         ],
         "context": [
@@ -1185,21 +1185,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "4b2f295ba1",
-        "prose_fp": "cec2f95d",
+        "prose_hash": "46cc8786ba",
+        "prose_fp": "346c917e",
         "question_hash": "5048b09abf",
         "passage": [
           {
             "hint": "Travelling market quacks",
-            "bullet": "As British cities grew fast, a loud and risky trade boomed: quackery."
+            "bullet": "Untrained quack salesmen wore bright coats at market fairs → promised instant cures while qualified doctors stayed far too costly"
           },
           {
             "hint": "Newspaper patent medicine ads",
-            "bullet": "\"Quacks\" were untrained roving salesmen setting up market stalls in bright."
+            "bullet": "Growing newspapers advertised branded bottles like Daffy's Elixir and Turlington's Balsam → no law banned false claims or fake ingredients"
           },
           {
             "hint": "Hidden alcohol and poison",
-            "bullet": "With trained doctors dear and no law against fake bottles, worried poor and middling folk bought gladly."
+            "bullet": "Opium and strong alcohol numbed pain temporarily to fool buyers → toxic mercury and antimony frequently poisoned trusting patients"
           }
         ],
         "context": [
@@ -1230,21 +1230,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "d1885b8f39",
-        "prose_fp": "092ef778",
+        "prose_hash": "cce10bbd1d",
+        "prose_fp": "0955a6da",
         "question_hash": "0fa0add226",
         "passage": [
           {
             "hint": "Death toll in 1665",
-            "bullet": "In hot summer 1665, the Great Plague of London killed between 70."
+            "bullet": "London's 1665 Great Plague killed 70,000 to 100,000 people → Bills of Mortality peaked above 7,000 deaths in one week"
           },
           {
             "hint": "Same beliefs as 1348",
-            "bullet": "Weekly printed Bills of Mortality tracked parish deaths climbing past 7,000 in one September week."
+            "bullet": "Britons still blamed God's anger, comets, humours, and miasma → rich citizens fled while poor workers remained trapped inside"
           },
           {
             "hint": "Beak-masked plague doctors",
-            "bullet": "King Charles II and rich lords fled to country estates, leaving poor workers shut inside tight slums."
+            "bullet": "Plague doctors wore waxed leather coats and herb-stuffed beak masks → waxed leather accidentally blocked fleas, though germs remained unknown"
           }
         ],
         "context": [
@@ -1275,21 +1275,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "5eb84397de",
-        "prose_fp": "4163e8d7",
+        "prose_hash": "6e153a6011",
+        "prose_fp": "684e5ae3",
         "question_hash": "4df325491f",
         "passage": [
           {
             "hint": "Searchers and red crosses",
-            "bullet": "While theories lagged behind 1348, city policing grew much tighter in 1665."
+            "bullet": "The Lord Mayor hired female searchers and armed watchmen → nailed infected homes shut for forty days behind painted red crosses"
           },
           {
             "hint": "Banning crowds and fires",
-            "bullet": "London’s Lord Mayor’s orders sent elderly \"searchers\" to check corpses and log plague homes."
+            "bullet": "Officials banned theatres, fairs, and big funerals, swept streets daily → lit smoky coal fires to clear supposed bad air"
           },
           {
             "hint": "Deadly animal cull",
-            "bullet": "Sick houses were nailed shut for forty days under armed guards."
+            "bullet": "Councils slaughtered 40,000 dogs and 200,000 cats blaming foul air → accidentally killed off the animals hunting plague-carrying rats"
           }
         ],
         "context": [
@@ -1320,21 +1320,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "3c64c819b8",
-        "prose_fp": "363b5efe",
+        "prose_hash": "2ea895fc2f",
+        "prose_fp": "bea95671",
         "question_hash": "5e1098fa35",
         "passage": [
           {
             "hint": "Rebuilding after monastery closures",
-            "bullet": "When King Henry VIII shut abbeys in the 1530s."
+            "bullet": "After Henry VIII shut medieval hospitals, rich merchants funded voluntary hospitals → opened Guy's, Westminster, St George's, and London Hospital"
           },
           {
             "hint": "Coram's 1741 Foundling Hospital",
-            "bullet": "Across the 1700s, rich merchants and kind donors backed new voluntary hospitals paid by private gifts."
+            "bullet": "Captain Thomas Coram opened London's Foundling Hospital in 1741 → gave abandoned babies nursing, food, and basic schooling"
           },
           {
             "hint": "Curing patients and training",
-            "bullet": "London gained Westminster 1720, Guy’s Hospital 1724, St George’s 1733."
+            "bullet": "Voluntary hospitals employed real doctors to cure the deserving poor → became vital training wards where students observed live cases"
           }
         ],
         "context": [
@@ -1367,21 +1367,21 @@
     "lesson_7": [
       {
         "stage": 1,
-        "prose_hash": "e5e2a2b8ee",
-        "prose_fp": "990e9c5e",
+        "prose_hash": "a25ca62c38",
+        "prose_fp": "681db9d1",
         "question_hash": "49a508d334",
         "passage": [
           {
             "hint": "Breaking away from barbers",
-            "bullet": "Across the 1700s, wide shifts raised the training and standing of surgeons and physicians."
+            "bullet": "London surgeons split from hairdressers to form the 1745 Company of Surgeons → won Royal College of Surgeons status in 1800"
           },
           {
             "hint": "Walking real hospital wards",
-            "bullet": "For ages, London’s college doctors sneered at cutters as rough tradesmen tied to hairdressers."
+            "bullet": "Students left dry Latin lectures to walk voluntary hospital wards → watched live operations and studied real human anatomy"
           },
           {
             "hint": "Edinburgh's clinical lead",
-            "bullet": "In 1745, London cutters split from barbers to build their own Company of Surgeons."
+            "bullet": "Edinburgh University became Europe's leading medical school → trained practical British doctors who valued bedside evidence over old dogma"
           }
         ],
         "context": [
@@ -1412,21 +1412,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "1640eedd41",
-        "prose_fp": "f1ef0f3d",
+        "prose_hash": "c5adf75860",
+        "prose_fp": "c6152b69",
         "question_hash": "55b43bc7e2",
         "passage": [
           {
             "hint": "War wound lessons",
-            "bullet": "Nobody made British surgery a tested science more than Scottish cutter John Hunter 1728–1793."
+            "bullet": "Army surgeon John Hunter studied Seven Years' War gunshot wounds → advised leaving deep bullets undisturbed rather than probing recklessly"
           },
           {
             "hint": "1785 knee artery cure",
-            "bullet": "Moving to London in 1748 to aid brother William."
+            "bullet": "Using deer-antler blood-flow tests, Hunter tied off a coachman's thigh artery → saved his leg without knee amputation in 1785"
           },
           {
             "hint": "Daring self-experiment tests",
-            "bullet": "Watching bullet tracks closely."
+            "bullet": "Hunter insisted on testing every surgical theory before cutting → even ran risky experiments on himself for venereal disease"
           }
         ],
         "context": [
@@ -1457,21 +1457,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "362775134d",
-        "prose_fp": "6deaf690",
+        "prose_hash": "41af7b981b",
+        "prose_fp": "17964e22",
         "question_hash": "df8f9a9b7d",
         "passage": [
           {
             "hint": "14,000 preserved specimens",
-            "bullet": "To learn how sickness reshaped organs."
+            "bullet": "Hunter preserved nearly 14,000 human and animal specimens in Leicester Square → Parliament bought his archive for surgeons to study"
           },
           {
             "hint": "Shortage of legal corpses",
-            "bullet": "By 1793 he kept almost 14,000 human and animal jars—hurt hearts, bent bones, whales, crocodiles."
+            "bullet": "British law restricted dissection to executed murderers' bodies → forced anatomy teachers to buy fresh corpses from night-time grave-robbers"
           },
           {
             "hint": "1832 Anatomy Act reform",
-            "bullet": "Parliament bought his museum for the Royal College of Surgeons."
+            "bullet": "Public horror at resurrection men body-snatching forced change → Parliament's 1832 Anatomy Act let schools use unclaimed workhouse bodies"
           }
         ],
         "context": [
@@ -1498,7 +1498,7 @@
             "stem": "Public anger over grave-robbing pushed Parliament to pass the 1832 ____________ Act allowing schools to dissect unclaimed ____________ bodies."
           }
         ],
-        "watch_out": "The 1832 Anatomy Act stopped grave-robbing."
+        "watch_out": "The 1832 Anatomy Act stopped grave-robbing, yet poor people hated it because unclaimed pauper bodies went straight to dissecting tables."
       },
       {
         "stage": 4,
@@ -1508,15 +1508,15 @@
         "passage": [
           {
             "hint": "George III's royal surgeon",
-            "bullet": "Beyond his own operations, Hunter transformed training British surgeons."
+            "bullet": "Elected to the Royal Society and appointed King George III's surgeon → Hunter lectured hundreds of eager British and American students"
           },
           {
             "hint": "Don't think, try experiment",
-            "bullet": "He was elected to the Royal Society in 1767."
+            "bullet": "Hunter urged star pupil Edward Jenner to test ideas by experiment → insisted trainees master normal anatomy before cutting living patients"
           },
           {
             "hint": "Groundbreaking English books",
-            "bullet": "Hunter lectured to hundreds of eager British and American students."
+            "bullet": "Hunter published clear English works on teeth, blood, and gunshot wounds → raised British surgeons to equal intellectual rank with physicians"
           }
         ],
         "context": [
@@ -1547,21 +1547,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "cebd611376",
-        "prose_fp": "0f514cc8",
+        "prose_hash": "d1f50c9f02",
+        "prose_fp": "ae9d2650",
         "question_hash": "ec63f0a2f3",
         "passage": [
           {
             "hint": "Agony and unwashed tools",
-            "bullet": "Even after Hunter’s gains, 1700s surgery hit cruel walls."
+            "bullet": "With no anaesthetics, assistants strapped screaming patients down during fast amputations → blood-stained coats left half dying of infection"
           },
           {
             "hint": "Women barred from training",
-            "bullet": "Cutters still had no safe anaesthetics against agony."
+            "bullet": "Raising college entry rules formally excluded women from medical qualifications → kept female students out of British universities and guilds"
           },
           {
             "hint": "Male midwives replace women",
-            "bullet": "Nobody knew germs yet either."
+            "bullet": "Wealthy families hired male midwives armed with steel forceps → pushed experienced female midwives out of well-paid childbirth care"
           }
         ],
         "context": [
@@ -1594,21 +1594,21 @@
     "lesson_8": [
       {
         "stage": 1,
-        "prose_hash": "c10b706f09",
-        "prose_fp": "c4540c02",
+        "prose_hash": "de6737ed6b",
+        "prose_fp": "e3fd938e",
         "question_hash": "f393eb0e1e",
         "passage": [
           {
             "hint": "Deadly eighteenth-century killer",
-            "bullet": "In eighteenth-century Britain, smallpox ranked as the worst killer of all."
+            "bullet": "Smallpox killed thirty per cent of victims and scarred survivors → Lady Mary Montagu saw Turkish women inoculating children in 1717"
           },
           {
             "hint": "1721 London demonstration",
-            "bullet": "Hitting rich palaces and slums alike."
+            "bullet": "Montagu had her daughter inoculated in London in 1721 → convinced royal doctors, the royal family, and wealthy clients"
           },
           {
             "hint": "Dangerous live smallpox pus",
-            "bullet": "Scarred herself."
+            "bullet": "Inoculation used live smallpox pus, killing around one in fifty patients → isolated patients sometimes sparked full-blown village outbreaks"
           }
         ],
         "context": [
@@ -1639,21 +1639,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "e46162e6cd",
-        "prose_fp": "7f618a77",
+        "prose_hash": "227be11844",
+        "prose_fp": "a8baaa3b",
         "question_hash": "ed293369b6",
         "passage": [
           {
             "hint": "Milkmaids and cowpox folklore",
-            "bullet": "Gloucestershire village doctor Edward Jenner had trained in London under John Hunter."
+            "bullet": "Hunter-trained country doctor Edward Jenner tested local folklore → noticed milkmaids catching harmless cowpox never caught deadly smallpox"
           },
           {
             "hint": "1796 James Phipps experiment",
-            "bullet": "He heard farm tales claiming milkmaids who caught mild cowpox never caught deadly smallpox."
+            "bullet": "On 14 May 1796, Jenner put Sarah Nelmes's cowpox pus into James Phipps → exposed him to smallpox safely"
           },
           {
             "hint": "1798 publication and vacca",
-            "bullet": "Remembering Hunter’s rule to test ideas carefully, Jenner ran a bold trial on 14 May 1796."
+            "bullet": "After testing twenty-three more cases, Jenner published his 1798 findings → coined the word vaccination from vacca, Latin for cow"
           }
         ],
         "context": [
@@ -1684,20 +1684,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "e3003ec69a",
+        "prose_hash": "85bb7a6242",
+        "prose_fp": "6adbe0e5",
         "question_hash": "fea6176865",
         "passage": [
           {
-            "hint": "Opposition to Vaccination",
-            "bullet": "Despite clear wins, Jenner’s breakthrough sparked bitter opposition to vaccination."
+            "hint": "Inoculators feared lost income",
+            "bullet": "Wealthy smallpox inoculators attacked Jenner bitterly → cheap cowpox vaccination threatened to destroy their profitable private trade"
           },
           {
-            "hint": "Opposition to Vaccination",
-            "bullet": "First, rich London smallpox inoculators fought hard because cheap cowpox threatened their big fees."
+            "hint": "Religious fear and Gillray",
+            "bullet": "Clergy called injecting animal matter ungodly → Gillray's 1802 cartoon showed terrified patients sprouting tiny cows from skin"
           },
           {
-            "hint": "Opposition to Vaccination",
-            "bullet": "Second, church voices cried putting animal sickness inside God’s human bodies was wicked."
+            "hint": "No germ explanation yet",
+            "bullet": "The Royal Society initially rejected Jenner's paper because microbes stayed unknown → dirty lancets caused accidental deaths that fuelled distrust"
           }
         ],
         "context": [
@@ -1712,20 +1713,19 @@
         ],
         "stems": [
           {
-            "badge": "REGIONAL OR SOCIAL DIVIDE",
-            "stem": "While ____________ favoured ____________, rival groups demanded..."
+            "badge": "PROTECTING PROFITS",
+            "stem": "Wealthy London smallpox doctors called ____________ attacked Jenner fiercely because cheap cowpox threatened to ruin their lucrative ____________."
           },
           {
-            "badge": "AVOIDING CRISIS",
-            "stem": "Without careful action over ____________, the threat of ____________ would have..."
+            "badge": "CARTOON TERROR",
+            "stem": "Religious critics called animal matter sinful, while satirist James ____________ drew vaccinated patients sprouting tiny ____________."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Combined with earlier challenges over ____________, this meant..."
+            "badge": "SCIENTIFIC DOUBTS",
+            "stem": "The Royal Society rejected Jenner's first paper because ____________ remained unknown and dirty ____________ caused accidental deaths."
           }
         ],
-        "watch_out": "Delayed rapid adoption across Britain because Jenner had proved vaccination worked without knowing the scientific reason why.",
-        "prose_fp": "062cbf1b"
+        "watch_out": "Opposition to Jenner came from real practical worries too—dirty tools and mixed-up pus genuinely killed some early patients."
       },
       {
         "stage": 4,
@@ -1735,15 +1735,15 @@
         "passage": [
           {
             "hint": "£30,000 grants from Parliament",
-            "bullet": "Over time, undeniable results won over powerful allies."
+            "bullet": "Impressed by falling smallpox rates, Parliament voted Jenner £10,000 in 1802 and £20,000 in 1807 → funded a national clinic"
           },
           {
             "hint": "Free 1803 London clinic",
-            "bullet": "Impressed by plummeting smallpox rates, Parliament granted Jenner £10."
+            "bullet": "The 1803 Royal Jennerian Society vaccinated 12,000 poor Londoners free → slashed London's smallpox deaths by two-thirds in eighteen months"
           },
           {
             "hint": "1840 free vaccine Act",
-            "bullet": "In 1803, royal patrons and London doctors launched the Royal Jennerian Society to vaccinate poor families free."
+            "bullet": "Napoleon vaccinated French troops, while Britain's 1840 Vaccination Act banned risky inoculation → gave infants free cowpox vaccination"
           }
         ],
         "context": [
@@ -1774,21 +1774,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "bc019e6c45",
-        "prose_fp": "4d1b0452",
+        "prose_hash": "b0c98a0678",
+        "prose_fp": "e95777fc",
         "question_hash": "062f6f883d",
         "passage": [
           {
             "hint": "First compulsory infant law",
-            "bullet": "Since many parents skipped free clinics, Parliament passed the 1853 compulsory Vaccination Act."
+            "bullet": "Britain's 1853 Vaccination Act forced every infant to receive cowpox vaccination or face fines → cracked Victorian laissez-faire attitudes"
           },
           {
             "hint": "Anti-Vaccination League protests",
-            "bullet": "It required every British infant to get cowpox shots or."
+            "bullet": "Campaigners formed the Anti-Vaccination League claiming state invasion of family liberty → lax fines held until 1871 Vaccination Officers"
           },
           {
             "hint": "Worldwide smallpox defeat",
-            "bullet": "Angry critics formed the Anti-Vaccination League crying the state had no right inside family homes."
+            "bullet": "Pasteur explained immunity in the 1870s → Jenner's discovery let the World Health Organization wipe out smallpox worldwide in 1980"
           }
         ],
         "context": [
@@ -1821,21 +1821,21 @@
     "lesson_9": [
       {
         "stage": 1,
-        "prose_hash": "a3d133c5a5",
-        "prose_fp": "d66e07ff",
+        "prose_hash": "93a9754afe",
+        "prose_fp": "cfec91ef",
         "question_hash": "01a0d28b1f",
         "passage": [
           {
             "hint": "Three deadly surgical killers",
-            "bullet": "In 1800, surgery stayed a frantic fight against three killers: agony, blood loss, and infection."
+            "bullet": "In 1800, agony, blood loss, and infection haunted operations → speed-surgeon Robert Liston cut legs off in thirty seconds"
           },
           {
             "hint": "Weak laughing gas",
-            "bullet": "Fast Scots cutter Robert Liston could saw off a."
+            "bullet": "Chemist Humphry Davy spotted nitrous oxide numbed toothache in 1799 → proved far too weak for deep major amputations"
           },
           {
             "hint": "Flammable irritating ether",
-            "bullet": "In 1799, chemist Humphry Davy saw nitrous oxide \"laughing gas\" eased tooth pain."
+            "bullet": "Liston operated using American ether in December 1846 → yet ether irritated lungs, caused vomiting, and burned near gas lamps"
           }
         ],
         "context": [
@@ -1866,21 +1866,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "33fd7c3bf0",
-        "prose_fp": "361698a0",
+        "prose_hash": "da3cc93203",
+        "prose_fp": "a7d20f42",
         "question_hash": "cfec824928",
         "passage": [
           {
             "hint": "Simpson's 1847 discovery",
-            "bullet": "In November 1847."
+            "bullet": "In November 1847, Edinburgh doctor James Simpson sniffed chemicals after dinner → discovered smooth, non-flammable chloroform"
           },
           {
             "hint": "Greener death and opposition",
-            "bullet": "Smooth and spark-free, it spread fast."
+            "bullet": "Fifteen-year-old Hannah Greener died from an 1848 chloroform overdose → army generals and strict clergy fiercely opposed pain relief"
           },
           {
             "hint": "Snow, Victoria, Black Period",
-            "bullet": "Still, setbacks hit: fifteen-year-old Hannah Greener died from chloroform in 1848."
+            "bullet": "John Snow's inhaler and Queen Victoria's 1853 birth made chloroform respectable → deeper cutting caused the deadly Black Period of Surgery"
           }
         ],
         "context": [
@@ -1911,21 +1911,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "ffab853750",
-        "prose_fp": "35ba4919",
+        "prose_hash": "2cada11646",
+        "prose_fp": "bb1a90fd",
         "question_hash": "7819a80dc5",
         "passage": [
           {
             "hint": "Linking sewage and Pasteur",
-            "bullet": "The fix for ward rot came from Glasgow surgeon Joseph Lister."
+            "bullet": "Reading Louis Pasteur's 1861 Germ Theory, Glasgow surgeon Joseph Lister realised microbes rotted wounds → tested sewage-cleaning carbolic acid"
           },
           {
             "hint": "Jamie Greenlees, August 1865",
-            "bullet": "Shocked half his limb-cut patients died of ward sepsis."
+            "bullet": "In August 1865, Lister soaked eleven-year-old Jamie Greenlees's crushed leg in carbolic acid → the boy healed without amputation"
           },
           {
             "hint": "Wards slash infection deaths",
-            "bullet": "Knowing towns sprayed carbolic acid on sewage to stop smells, Lister tried it as a germ-killing antiseptic."
+            "bullet": "Lister added carbolic hand-washing, sterile catgut, and a mist spray → cut ward deaths from 46% to 15% by 1867"
           }
         ],
         "context": [
@@ -1956,21 +1956,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "3c497abf57",
-        "prose_fp": "82f1d43e",
+        "prose_hash": "993b7619c8",
+        "prose_fp": "dcc07cd1",
         "question_hash": "4cc6765da4",
         "passage": [
           {
             "hint": "Burnt skin, extra work",
-            "bullet": "Even after printing bold death drops in The Lancet in 1867."
+            "bullet": "Carbolic acid smelled awful, cracked surgeons' skin, and made knives slippery → nurses hated soaking bandages while old surgeons resisted"
           },
           {
             "hint": "Changing gear and pride",
-            "bullet": "Hands-on gripes came first."
+            "bullet": "Quiet Lister kept adjusting his carbolic spray and routines → proud senior surgeons mocked his fussiness and uneven method"
           },
           {
             "hint": "Doubting invisible germs",
-            "bullet": "Nurses hated soaking heaps of cloth, and brisk older surgeons disliked slowing operations down."
+            "bullet": "Even James Simpson doubted Pasteur's invisible germs caused sepsis → opposition crumbled only after Robert Koch proved wound bacteria in 1878"
           }
         ],
         "context": [
@@ -2001,21 +2001,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "101f79ace9",
-        "prose_fp": "422d91d0",
+        "prose_hash": "89d54b5e51",
+        "prose_fp": "ba76a597",
         "question_hash": "6c7cdcf531",
         "passage": [
           {
             "hint": "Steam sterilisers and gloves",
-            "bullet": "By the 1880s, Lister’s choking sprays yielded to aseptic surgery—keeping all germs out of operating rooms beforehand."
+            "bullet": "German surgeon Ernst von Bergmann boiled instruments in 1886 steam autoclaves → William Halsted introduced thin rubber gloves in 1889"
           },
           {
             "hint": "White-tiled aseptic theatres",
-            "bullet": "In 1886, German surgeon Ernst von Bergmann boiled steel knives and cloths germ-free in high-pressure steam heaters."
+            "bullet": "By 1900, scrubbed white-tiled rooms, sterile gowns, and gauze masks replaced bloody wood → let surgeons safely reach appendices and hearts"
           },
           {
             "hint": "Women doctors and nurses",
-            "bullet": "In 1889, US surgeon William Halsted ordered thin rubber gloves to shield nurse Caroline Hampton’s burned hands."
+            "bullet": "Elizabeth Garrett Anderson qualified as Britain's first woman doctor in 1865 → Florence Nightingale transformed clean hospital nursing"
           }
         ],
         "context": [
@@ -2048,21 +2048,21 @@
     "lesson_10": [
       {
         "stage": 1,
-        "prose_hash": "3bee933eb0",
-        "prose_fp": "92640d49",
+        "prose_hash": "1371f4ca35",
+        "prose_fp": "ca78a64c",
         "question_hash": "d3e85d7a04",
         "passage": [
           {
             "hint": "Rotting wine mystery",
-            "bullet": "In 1860, most British doctors blamed sickness on bad air or spontaneous."
+            "bullet": "In 1860 doctors still blamed miasma or spontaneous generation → French brewers asked chemist Louis Pasteur why beer turned sour"
           },
           {
             "hint": "Swan-neck flask test",
-            "bullet": "Everything shifted when French brewers asked chemist Louis Pasteur why beer and wine vats went sour."
+            "bullet": "In 1861 Pasteur boiled broth inside curved swan-neck flasks → broth stayed clear until snapped necks admitted airborne microbes"
           },
           {
             "hint": "Germs rot and sicken",
-            "bullet": "Looking through better Victorian lenses, Pasteur spotted living germs inside spoiled drinks."
+            "bullet": "Publishing Germ Theory in 1861, Pasteur proved invisible germs came from the air → soon proved germs caused silkworm disease"
           }
         ],
         "context": [
@@ -2093,21 +2093,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "ebcfc4b8c3",
-        "prose_fp": "2d37025d",
+        "prose_hash": "9b049464fa",
+        "prose_fp": "1fa9f0a8",
         "question_hash": "300f1d2817",
         "passage": [
           {
             "hint": "Franco-German science rivalry",
-            "bullet": "Pasteur proved germs rotted food, yet had not tied one germ to one human ill."
+            "bullet": "Spurred by Franco-Prussian War rivalry and German state money → country doctor Robert Koch turned Pasteur's idea into microbe hunting"
           },
           {
             "hint": "Agar dishes and dyes",
-            "bullet": "German country doctor Robert Koch took that step."
+            "bullet": "Koch grew bacteria on potato slices and agar dishes → stained clear germs with chemical dyes to photograph them"
           },
           {
             "hint": "Anthrax, TB, and cholera",
-            "bullet": "Koch founded microbe hunting by growing pure germ spots on."
+            "bullet": "Koch isolated anthrax in 1876, wound sepsis in 1878, tuberculosis in 1882, and cholera in 1883 → inspired global microbe hunters"
           }
         ],
         "context": [
@@ -2134,25 +2134,25 @@
             "stem": "Koch proved specific microbes caused specific diseases by isolating anthrax in 1876, ____________ in 1882, and ____________ in 1883."
           }
         ],
-        "watch_out": "Keep Pasteur and Koch distinct."
+        "watch_out": "Keep Pasteur and Koch distinct: Pasteur discovered Germ Theory in 1861, while Koch proved which exact germ caused each disease."
       },
       {
         "stage": 3,
-        "prose_hash": "e6cd7c0fea",
-        "prose_fp": "6b81867f",
+        "prose_hash": "289c35070e",
+        "prose_fp": "266c608d",
         "question_hash": "5d346962e0",
         "passage": [
           {
             "hint": "1879 chicken cholera luck",
-            "bullet": "Pushed by Koch’s triumphs, Pasteur turned microbe hunting into vaccines."
+            "bullet": "In 1879 assistant Charles Chamberland left chicken cholera germs out → weakened germs protected hens and explained Jenner's 1796 vaccine"
           },
           {
             "hint": "Anthrax and rabies vaccines",
-            "bullet": "In 1879, helper Charles Chamberland accidentally left chicken cholera germs sitting out on summer break."
+            "bullet": "Realising weak microbes trained body defences, Pasteur created vaccines for anthrax in 1881 → saved human lives from rabies in 1885"
           },
           {
             "hint": "Britain converts by 1890s",
-            "bullet": "Given to hens, weak old germs spared them and guarded birds from fresh lethal shots!"
+            "bullet": "Despite Henry Bastian's opposition, Tyndall, Lister, and Koch converted British doctors → Almroth Wright made a 1896 army typhoid vaccine"
           }
         ],
         "context": [
@@ -2183,21 +2183,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "4474742a47",
-        "prose_fp": "dfd0b63b",
+        "prose_hash": "4a7692fab2",
+        "prose_fp": "90d9b74a",
         "question_hash": "65d430960f",
         "passage": [
           {
             "hint": "Chemical magic bullet dream",
-            "bullet": "Vaccines kept healthy folk safe, yet doctors lacked pills to cure people already sick with bacteria."
+            "bullet": "Koch's colleague Paul Ehrlich saw chemical dyes stain only germs → dreamed of magic bullets killing bacteria inside blood safely"
           },
           {
             "hint": "605 failures before 1909",
-            "bullet": "German researcher Paul Ehrlich, once Robert Koch’s colleague."
+            "bullet": "Ehrlich tested hundreds of arsenic compounds against syphilis and failed 605 times → searched patiently for one safe chemical cure"
           },
           {
             "hint": "Hata finds Salvarsan 606",
-            "bullet": "He chased chemical \"magic bullets\"—drugs speeding through blood to."
+            "bullet": "In 1909 Japanese bacteriologist Sahachiro Hata re-tested compound 606 → Salvarsan 606 cured syphilis despite careful arsenic dosing"
           }
         ],
         "context": [
@@ -2228,21 +2228,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "e7ac5c0c43",
-        "prose_fp": "085ae270",
+        "prose_hash": "766bd1ee82",
+        "prose_fp": "b8645fce",
         "question_hash": "82713db7fe",
         "passage": [
           {
             "hint": "Sweeping away ancient myths",
-            "bullet": "Germ Theory marked the greatest turning point in British medical history."
+            "bullet": "Within forty years Pasteur, Koch, and Ehrlich → ended two thousand years of Four Humours and spontaneous generation"
           },
           {
             "hint": "Clean surgery, laws, vaccines",
-            "bullet": "Within forty years, Pasteur, Koch."
+            "bullet": "Knowing exact microbes powered Lister's wards, clean-water laws, and vaccines → stopped deadly diseases like anthrax, rabies, and typhoid"
           },
           {
             "hint": "Limits before 1940s antibiotics",
-            "bullet": "Finding germs drove Lister’s clean theatres, proved why MPs needed clean-water laws."
+            "bullet": "Salvarsan treated only syphilis, while viruses stayed invisible → TB and pneumonia kept killing until Prontosil and penicillin arrived"
           }
         ],
         "context": [
@@ -2275,21 +2275,21 @@
     "lesson_11": [
       {
         "stage": 1,
-        "prose_hash": "443b12bb3c",
-        "prose_fp": "33b5fb0c",
+        "prose_hash": "ceb74157a0",
+        "prose_fp": "c83f38d4",
         "question_hash": "c8630001ac",
         "passage": [
           {
             "hint": "Cheap back-to-back slums",
-            "bullet": "Between 1800 and 1850, factory growth pulled millions from farms into booming northern mill towns and London."
+            "bullet": "Millions crowded into Manchester, Leeds, and Liverpool mills → greedy builders packed damp back-to-back houses without back windows or plumbing"
           },
           {
             "hint": "Shared privies beside pumps",
-            "bullet": "To house hands cheaply near pits and looms."
+            "bullet": "Twenty or thirty houses shared one courtyard privy beside a water pump → raw sewage seeped straight into drinking wells"
           },
           {
             "hint": "Seventeen-year life expectancy",
-            "bullet": "Without rear windows or indoor taps, whole families slept on damp straw in earth cellars."
+            "bullet": "By the 1840s Manchester labourers averaged just seventeen years → typhoid, TB, and diarrhoea killed half of children under five"
           }
         ],
         "context": [
@@ -2320,21 +2320,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "57291c39a1",
-        "prose_fp": "52548a64",
+        "prose_hash": "48929156f8",
+        "prose_fp": "e49099ae",
         "question_hash": "11b8af0a71",
         "passage": [
           {
             "hint": "Terrifying new cholera killer",
-            "bullet": "In October 1831, a terrifying killer landed at Sunderland and swept across Britain: cholera."
+            "bullet": "Landing at Sunderland in 1831, cholera killed within hours → hit 1831–32, 1848–49, and 1853–54 across Britain"
           },
           {
             "hint": "Belief in laissez-faire",
-            "bullet": "Sick victims faced violent cramps and gut water loss so."
+            "bullet": "Victorian MPs believed in laissez-faire → argued councils should keep taxes low and expect poor families to help themselves"
           },
           {
             "hint": "Only rich voters mattered",
-            "bullet": "Harsh cholera epidemics hit in 1831–32 30,000 dead, 1848–49 53,000."
+            "bullet": "Before 1867 only wealthy property-owners could vote → MPs refused to raise local taxes to build sewers for voiceless slums"
           }
         ],
         "context": [
@@ -2365,21 +2365,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "2f79730503",
-        "prose_fp": "f453c722",
+        "prose_hash": "fc29311c38",
+        "prose_fp": "18fe2736",
         "question_hash": "6b580558da",
         "passage": [
           {
             "hint": "Bestselling 1842 slum survey",
-            "bullet": "The first major blow against laissez-faire came from civil servant Edwin Chadwick."
+            "bullet": "Poor Law official Edwin Chadwick sent doctors into slums → his 1842 Report sold 10,000 copies with shocking life-expectancy tables"
           },
           {
             "hint": "Appealing to taxpayers' wallets",
-            "bullet": "Probing why local poor taxes kept climbing, Chadwick sent doctors across British slums."
+            "bullet": "Chadwick proved filthy streets killed young fathers, dumping families into costly workhouses → clean drains would cut local poor rates"
           },
           {
             "hint": "Right cure, wrong theory",
-            "bullet": "In 1842 he printed his bestselling Report on the Sanitary Condition of the Labouring Population."
+            "bullet": "Chadwick urged glazed clay sewer pipes and piped water → though blaming miasma, his clean-water remedy worked brilliantly"
           }
         ],
         "context": [
@@ -2406,25 +2406,25 @@
             "stem": "Even though Chadwick still wrongly blamed ____________ instead of germs, his call for clay ____________ pipes and fresh water worked."
           }
         ],
-        "watch_out": "Chadwick was a miasmatist."
+        "watch_out": "Chadwick was a miasmatist, not a germ scientist—he demanded clean water and sewers to clear bad smells and save tax money."
       },
       {
         "stage": 4,
-        "prose_hash": "2d34d7a877",
-        "prose_fp": "27286bd8",
+        "prose_hash": "dd31720656",
+        "prose_fp": "7854ef3c",
         "question_hash": "688d9ab208",
         "passage": [
           {
             "hint": "1848 cholera panic law",
-            "bullet": "At first MPs ignored Chadwick’s 1842 Report."
+            "bullet": "After 53,000 cholera deaths in 1848, Parliament passed the 1848 Public Health Act → created Chadwick's Central Board of Health"
           },
           {
             "hint": "Fatal voluntary loophole",
-            "bullet": "Then 1848’s deadly cholera wave killed 53,000 Britons, forcing Parliament to pass the 1848 Public Health Act."
+            "bullet": "Unless death rates topped 23 per 1,000, action stayed voluntary → towns chose whether to hire Medical Officers"
           },
           {
             "hint": "Dirty Party kills Board",
-            "bullet": "It set up a national Central Board of Health led by Chadwick."
+            "bullet": "Landlords and water firms nicknamed the Dirty Party fought back → MPs sacked Chadwick and closed the Board in 1854"
           }
         ],
         "context": [
@@ -2455,21 +2455,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "5276347bb6",
-        "prose_fp": "cf542bb8",
+        "prose_hash": "29701f59eb",
+        "prose_fp": "8dc0c76f",
         "question_hash": "d272f4f770",
         "passage": [
           {
             "hint": "Soho spot map, 1854",
-            "bullet": "In late August 1854, cholera hit Soho in London."
+            "bullet": "When 500 died in Soho in 1854, doctor John Snow mapped victims → deaths clustered round the Broad Street water pump"
           },
           {
             "hint": "Brewery workers stayed well",
-            "bullet": "Local doctor John Snow doubted bad smells and suspected dirty well water."
+            "bullet": "Lion Brewery workers drinking beer and workhouse inmates stayed healthy → removing the pump handle ended deaths near a leaking cesspit"
           },
           {
             "hint": "Ignored without visible germ",
-            "bullet": "Mapping victims street by street on his famous spot map."
+            "bullet": "Snow proved Southwark customers died fourteen times faster than Lambeth → yet the Board kept blaming miasma without visible germs"
           }
         ],
         "context": [
@@ -2496,27 +2496,27 @@
             "stem": "Because Snow could not show the invisible ____________ under a microscope, the Board of ____________ rejected his waterborne report."
           }
         ],
-        "watch_out": "Snow proved water carried cholera in 1854."
+        "watch_out": "Snow proved water carried cholera in 1854, yet Parliament did not pass nationwide clean-water laws right away—miasma belief held on."
       }
     ],
     "lesson_12": [
       {
         "stage": 1,
-        "prose_hash": "992e2008b2",
-        "prose_fp": "eb3431e6",
+        "prose_hash": "6c121c2038",
+        "prose_fp": "a06aa993",
         "question_hash": "ccbf21ed31",
         "passage": [
           {
             "hint": "Hot summer bakes Thames",
-            "bullet": "What fifty thousand poor cholera deaths never forced, one blazing London summer changed in days."
+            "bullet": "Flushing toilets poured raw sewage into the Thames → July 1858 heat baked stinking mud right outside Parliament's new windows"
           },
           {
             "hint": "Lime curtains and Punch",
-            "bullet": "By 1858, new flush toilets emptied rivers of raw sewage into the River Thames."
+            "bullet": "MPs soaked curtains in chloride of lime while Disraeli fled → Punch's Father Thames cartoon linked river filth to cholera"
           },
           {
             "hint": "£3 million voted fast",
-            "bullet": "In July’s 1858 heatwave."
+            "bullet": "Fearing deadly miasma at Westminster, MPs ignored laissez-faire → approved £3 million in eighteen days to build London's sewers"
           }
         ],
         "context": [
@@ -2543,25 +2543,25 @@
             "stem": "Terrified of foul river ____________ reaching Parliament, MPs brushed aside laissez-faire and voted ____________ million pounds in eighteen days."
           }
         ],
-        "watch_out": "Ironically, MPs funded London's sewers in 1858 out of fear."
+        "watch_out": "Ironically, MPs funded London's sewers in 1858 out of fear of bad smells—not because they accepted John Snow's germ proof."
       },
       {
         "stage": 2,
-        "prose_hash": "d25d37d05f",
-        "prose_fp": "5ba039e0",
+        "prose_hash": "cb531aef5e",
+        "prose_fp": "32f851ef",
         "question_hash": "e4f9c81780",
         "passage": [
           {
             "hint": "Bricks and Portland cement",
-            "bullet": "Parliament gave the huge build to chief builder Joseph Bazalgette of the Metropolitan Board of Works."
+            "bullet": "Bazalgette built 1,100 miles of drains and 83 miles of interceptor sewers → used 318 million bricks and Portland cement"
           },
           {
             "hint": "Pumping stations and embankments",
-            "bullet": "Bazalgette built a smart slope-fed London sewer network out of 318 million bricks and tough Portland cement."
+            "bullet": "Steam pumps at Abbey Mills and Crossness lifted waste eastward → hid giant sewers beneath new Thames Embankments"
           },
           {
             "hint": "Double-wide future tunnels",
-            "bullet": "Crews dug 1,100 miles of lane pipes feeding 83 miles."
+            "bullet": "Bazalgette built tunnels twice as wide as requested → after an 1866 East End gap, cholera never struck London again"
           }
         ],
         "context": [
@@ -2592,21 +2592,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "b15a410a67",
-        "prose_fp": "2bea5302",
+        "prose_hash": "55b9f084a2",
+        "prose_fp": "5080a1ed",
         "question_hash": "1fad1a4a91",
         "passage": [
           {
             "hint": "1861 Germ Theory proof",
-            "bullet": "While London built sewers, northern factory cities still lacked strict town health laws."
+            "bullet": "Louis Pasteur's 1861 Germ Theory proved filth carried killer microbes → silenced Dirty Party claims that reformers chased harmless smells"
           },
           {
             "hint": "1867 Reform Act voters",
-            "bullet": "Two big shifts reshaped politics during the 1860s."
+            "bullet": "The 1867 Reform Act doubled the electorate → gave one million skilled urban working-class men the vote"
           },
           {
             "hint": "Parties compete for votes",
-            "bullet": "First, Louis Pasteur’s Germ Theory 1861 gave solid science proof tying sewage to killer germs."
+            "bullet": "Conservatives and Liberals needed working-class town votes to win elections → competed eagerly to promise clean water and housing"
           }
         ],
         "context": [
@@ -2637,21 +2637,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "8b193ba1ba",
-        "prose_fp": "a4570caa",
+        "prose_hash": "3a44c5e7f8",
+        "prose_fp": "85a2af71",
         "question_hash": "26517cf878",
         "passage": [
           {
             "hint": "Disraeli's compulsory 1875 law",
-            "bullet": "Winning 1874’s vote on \"sanitary reform."
+            "bullet": "Prime Minister Disraeli's 1875 Public Health Act legally forced every council to act → replaced weak voluntary 1848 rules permanently"
           },
           {
             "hint": "Clean water, sewers, officers",
-            "bullet": "Unlike 1848’s weak optional law, 1875 forced every British council to act."
+            "bullet": "Councils had to provide piped water, sewers, street lighting, and rubbish collection → hired Medical Officers of Health and inspectors"
           },
           {
             "hint": "Slums and pure food",
-            "bullet": "Towns had to give clean piped water, brick sewers, lit paved streets, rubbish carts, public toilets."
+            "bullet": "Partner 1875 laws let Birmingham's Joseph Chamberlain clear slums → banned watered-down milk and chalk mixed into bread"
           }
         ],
         "context": [
@@ -2682,21 +2682,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "c689d6441c",
-        "prose_fp": "f5ad1439",
+        "prose_hash": "5c1e5ae3c8",
+        "prose_fp": "b92a24e8",
         "question_hash": "f9066e8259",
         "passage": [
           {
             "hint": "Health beats landlord rights",
-            "bullet": "Together, 1875’s laws sealed the clear end of laissez-faire across British public health."
+            "bullet": "Parliament put citizens' health above landlords' freedom to rent slums → councils built reservoirs, piped water, and flushed sewers nationwide"
           },
           {
             "hint": "Cholera gone, longer lives",
-            "bullet": "Westminster finally ranked citizen safety from germs above landlords’ freedom to pack slums or dodge rates."
+            "bullet": "Cholera vanished permanently and typhoid deaths fell → life expectancy rose from forty to nearly fifty by 1900"
           },
           {
             "hint": "Poverty still blocked doctors",
-            "bullet": "Over twenty-five years, councils dug reservoirs, piped fresh water into side streets, paved lanes."
+            "bullet": "Clean streets could not cure hunger or pay steep doctors' bills → set up twentieth-century welfare reforms and the NHS"
           }
         ],
         "context": [
@@ -2723,27 +2723,27 @@
             "stem": "Although sewers cleaned streets, workers still suffered hunger and unaffordable ____________ bills, setting up twentieth-century ____________ reforms."
           }
         ],
-        "watch_out": "The 1875 Act ended laissez-faire on drains and water."
+        "watch_out": "The 1875 Act ended laissez-faire on drains and water, yet the state still did not pay for poor families' doctors or hospital bills."
       }
     ],
     "lesson_13": [
       {
         "stage": 1,
-        "prose_hash": "6be2783260",
-        "prose_fp": "ecf56a40",
+        "prose_hash": "4a6b98979f",
+        "prose_fp": "73a33837",
         "question_hash": "c06b109b2b",
         "passage": [
           {
             "hint": "1928 messy lab dish",
-            "bullet": "Haunted by WWI troops dying from infected cuts."
+            "bullet": "Returning from holiday in September 1928, Alexander Fleming spotted blue-green mould → dissolved deadly Staphylococcus bacteria on his dish"
           },
           {
             "hint": "Penicillin paper in 1929",
-            "bullet": "Back from break in September 1928, Fleming spotted blue-green mould growing on an unwashed glass plate."
+            "bullet": "Fleming named the mould juice penicillin and published in 1929 → hoped his natural germ-killer could stop wound infection"
           },
           {
             "hint": "Ignored for ten years",
-            "bullet": "Around that mould lay a clear ring where deadly Staphylococcus bacteria had dissolved."
+            "bullet": "Not a chemist, Fleming could not purify penicillin or test animals → lacked funding for ten years"
           }
         ],
         "context": [
@@ -2770,25 +2770,25 @@
             "stem": "Because Fleming was not a ____________ and never tested living animals or secured ____________, his paper sat forgotten for ten years."
           }
         ],
-        "watch_out": "Fleming discovered penicillin by chance in 1928."
+        "watch_out": "Fleming discovered penicillin by chance in 1928, yet he never turned it into a usable medicine—Oxford scientists did that later."
       },
       {
         "stage": 2,
-        "prose_hash": "02832023cf",
-        "prose_fp": "cb23ce75",
+        "prose_hash": "b772aad28b",
+        "prose_fp": "01c05e59",
         "question_hash": "707bf8ce66",
         "passage": [
           {
             "hint": "Oxford 1938 rescue team",
-            "bullet": "In 1938, Australian doctor Howard Florey and German-Jewish biochemist."
+            "bullet": "In 1938 Howard Florey, Ernst Chain, and Norman Heatley revived Fleming's paper → brewed mould inside milk churns and bedpans"
           },
           {
             "hint": "May 1940 mice test",
-            "bullet": "With small grants and clever helper Norman Heatley, the team grew mould inside milk churns, bath tubs."
+            "bullet": "In May 1940, four untreated mice died of lethal bacteria → all four mice given pure brown penicillin survived"
           },
           {
             "hint": "Albert Alexander human trial",
-            "bullet": "In May 1940, four treated mice lived through lethal germ doses while four untreated mice died."
+            "bullet": "Policeman Albert Alexander recovered fast after 1941 penicillin injections → died only when their tiny handmade supply ran dry"
           }
         ],
         "context": [
@@ -2819,21 +2819,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "e8014abaa0",
-        "prose_fp": "a400ff74",
+        "prose_hash": "a68c95fc45",
+        "prose_fp": "1415e085",
         "question_hash": "6230d0df64",
         "passage": [
           {
             "hint": "$80 million US loans",
-            "bullet": "Bombed wartime Britain lacked factories to brew mould, so Florey flew to America in July 1941."
+            "bullet": "Under Blitz bombing, Florey flew to America in 1941 → the US government lent $80 million to Pfizer, Merck, and Squibb"
           },
           {
             "hint": "Peoria melon and vats",
-            "bullet": "Once the US joined the war in December 1941, saving troops from gangrene topped military goals."
+            "bullet": "Engineers bred mould in huge fermentation tanks fed corn-steep liquor → found a super-strain on a rotten Peoria cantaloupe melon"
           },
           {
             "hint": "D-Day doses and Nobel",
-            "bullet": "US chiefs lent $80 million tax-free to giant chemical firms like Pfizer, Merck."
+            "bullet": "Medics carried 2.3 million doses to D-Day, saving 15% of wounded → Fleming, Florey, and Chain won the Nobel"
           }
         ],
         "context": [
@@ -2864,21 +2864,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "1d7f8203c9",
-        "prose_fp": "db83587a",
+        "prose_hash": "4c5241f751",
+        "prose_fp": "f523f404",
         "question_hash": "f3c8297920",
         "passage": [
           {
             "hint": "Booming global drug firms",
-            "bullet": "Penicillin’s war triumph, following Gerhard Domagk’s 1932 sulfa pill Prontosil, built the global pharmaceutical industry."
+            "bullet": "Building on 1932 Prontosil and penicillin → drug firms created streptomycin, insulin, and mass childhood vaccines"
           },
           {
             "hint": "Thalidomide pregnancy tragedy",
-            "bullet": "Funded by sales and college labs, firms crafted streptomycin 1943’s TB cure, heart drugs, insulin."
+            "bullet": "Weakly tested morning-sickness pill thalidomide → caused over 10,000 babies worldwide to be born with missing limbs"
           },
           {
             "hint": "Strict 1968 Medicines Act",
-            "bullet": "Simple chest ills and scratched knees ceased killing healthy folk."
+            "bullet": "Public outrage forced Britain's 1968 Medicines Act → legally required years of strict clinical trials before any drug reaches pharmacies"
           }
         ],
         "context": [
@@ -2909,21 +2909,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "8849926e2a",
-        "prose_fp": "af07b18b",
+        "prose_hash": "c81677d5f4",
+        "prose_fp": "86480fad",
         "question_hash": "8b453cabfa",
         "passage": [
           {
             "hint": "Superbugs beat overuse",
-            "bullet": "In 1945, Alexander Fleming already warned of looming antibiotic resistance."
+            "bullet": "Over-prescribing for viral colds, farm animal use, and unfinished pill courses let tough bacteria survive → spawned MRSA superbugs"
           },
           {
             "hint": "Hospital hand hygiene rules",
-            "bullet": "When doctors gave penicillin for viral colds that pills cannot kill, farmers fed drugs to pigs."
+            "bullet": "Hospital superbugs forced strict NHS hand-washing and careful prescribing → echoing Fleming's 1945 Nobel speech warning"
           },
           {
             "hint": "Rise of alternative therapies",
-            "bullet": "Late-century hospital \"superbugs\" like MRSA forced tight NHS hand scrubs and strict pill rules."
+            "bullet": "Worried by drug side-effects, millions tried acupuncture, herbalism, and homeopathy → NHS clinics use proven pain relief alongside antibiotics"
           }
         ],
         "context": [
@@ -2962,15 +2962,15 @@
         "passage": [
           {
             "hint": "Mobile X-rays and splint",
-            "bullet": "Industrial warfare in the First World War 1914–1918 flooded British surgeons with horrific shrapnel wounds."
+            "bullet": "Mobile X-ray lorries helped WWI surgeons spot deep shrapnel → the Thomas Splint cut broken thigh deaths from 80% to 20%"
           },
           {
             "hint": "First chilled blood banks",
-            "bullet": "Building on Wilhelm Röntgen’s 1895 discovery."
+            "bullet": "Using Landsteiner's blood groups and sodium citrate → Oswald Robertson built the first chilled blood bank in 1917"
           },
           {
             "hint": "Recognising shell shock",
-            "bullet": "Meanwhile, the Thomas Splint slashed deaths from broken thigh bones from 80% down to 20%."
+            "bullet": "Reluctant generals began treating traumatised shell shock soldiers at hospitals like Craiglockhart → moved slowly beyond accusing cowardice"
           }
         ],
         "context": [
@@ -3001,21 +3001,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "579c812601",
-        "prose_fp": "1a9d033f",
+        "prose_hash": "bce665e0c6",
+        "prose_fp": "cd8d8c5c",
         "question_hash": "359d850de1",
         "passage": [
           {
             "hint": "Gillies's Sidcup tubed pedicles",
-            "bullet": "Two New Zealand cousins built modern plastic surgery across two World Wars."
+            "bullet": "At Sidcup in 1917, Harold Gillies rebuilt faces using living tubed pedicle skin grafts → performed over 11,000 WWI operations"
           },
           {
             "hint": "McIndoe's WWII burn care",
-            "bullet": "In 1917, army surgeon Harold Gillies opened Queen’s Hospital in."
+            "bullet": "At East Grinstead, Archibald McIndoe treated burned RAF pilots with gentle saline baths → replaced painful tannic acid dressings"
           },
           {
             "hint": "Guinea Pig Club dignity",
-            "bullet": "Gillies crafted the tubed pedicle skin flap, rolling live skin into tubes fed by blood."
+            "bullet": "McIndoe rebuilt eyelids and hands, let pilots wear uniforms in town → backed their Guinea Pig Club to restore confidence"
           }
         ],
         "context": [
@@ -3046,21 +3046,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "48ad4536bf",
-        "prose_fp": "fd35bbcc",
+        "prose_hash": "d5c753ab6b",
+        "prose_fp": "1430b0d9",
         "question_hash": "812aba0806",
         "passage": [
           {
             "hint": "1953 DNA double helix",
-            "bullet": "While Germ Theory caught infections, doctors lacked clues to inherited ills like cystic fibrosis or Down’s syndrome."
+            "bullet": "In 1953 Crick and Watson uncovered DNA's double-helix structure → relied crucially on Rosalind Franklin's X-ray Photograph 51"
           },
           {
             "hint": "Human Genome Project map",
-            "bullet": "In 1953 at Cambridge, Francis Crick and James Watson mapped the double-helix twist of DNA, life’s code."
+            "bullet": "Fast computers mapped all three billion DNA letters in the 1990–2003 Human Genome Project → unlocked causes of inherited disease"
           },
           {
             "hint": "Gene tests and screening",
-            "bullet": "Their win leaned directly on sharp X-ray photo 51 snapped."
+            "bullet": "Doctors screen embryos for cystic fibrosis and test high-risk BRCA cancer genes → design targeted therapies for exact DNA"
           }
         ],
         "context": [
@@ -3091,21 +3091,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "32af6c37b3",
-        "prose_fp": "0c1a82c2",
+        "prose_hash": "bc4be83fbf",
+        "prose_fp": "fa57ec27",
         "question_hash": "ea967fb9ae",
         "passage": [
           {
             "hint": "CT and MRI scanning",
-            "bullet": "Before the 1970s, cutters often opened bellies just to see inside."
+            "bullet": "Godfrey Hounsfield's 1971 CT scanner built 3D X-ray slices → MRI used magnets without radiation alongside ultrasound and flexible endoscopes"
           },
           {
             "hint": "Ending blind exploratory cuts",
-            "bullet": "Modern scanners ended blind exploratory cuts."
+            "bullet": "Crisp internal scans ended blind exploratory cuts → doctors no longer opened bodies just to see inside"
           },
           {
             "hint": "Focused cancer radiotherapy",
-            "bullet": "In 1971, British engineer Sir Godfrey Hounsfield built the CT."
+            "bullet": "Building on Marie Curie's radium work, computer-guided linear accelerators target tumours cleanly → paired with chemotherapy and immunotherapy"
           }
         ],
         "context": [
@@ -3136,21 +3136,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "bddf51c1c6",
-        "prose_fp": "f845f719",
+        "prose_hash": "95d73f143c",
+        "prose_fp": "1d6201b6",
         "question_hash": "59cf035ce8",
         "passage": [
           {
             "hint": "Heart transplants and drugs",
-            "bullet": "Modern surgical rooms mastered feats unimagined in 1900."
+            "bullet": "Christiaan Barnard did the first human heart transplant in 1967 → 1980s drug cyclosporine stopped organ rejection to save thousands"
           },
           {
             "hint": "Keyhole camera operations",
-            "bullet": "After 1950s kidney swaps, South African surgeon Christiaan Barnard ran 1967’s first human heart transplant."
+            "bullet": "Fibre-optic cameras let surgeons thread slender keyhole tools through tiny cuts → slashed blood loss, infection risk, and pain"
           },
           {
             "hint": "Lasers and robotic precision",
-            "bullet": "Early grafts died fast when patient bodies rejected new tissue."
+            "bullet": "Laser eye surgery and tremor-free robotic arms cut scarring sharply → patients leave hospital in days instead of weeks"
           }
         ],
         "context": [
@@ -3183,21 +3183,21 @@
     "lesson_15": [
       {
         "stage": 1,
-        "prose_hash": "71f003e851",
-        "prose_fp": "a6691196",
+        "prose_hash": "cca0ebfe88",
+        "prose_fp": "984863dd",
         "question_hash": "5466879c67",
         "passage": [
           {
             "hint": "London and York surveys",
-            "bullet": "By 1900, clean sewers stopped cholera, yet rich folk claimed slums stayed poor from drink or sloth."
+            "bullet": "Charles Booth found 30% poverty in London → Seebohm Rowntree's 1901 York survey blamed low pay and illness, not laziness"
           },
           {
             "hint": "Forty per cent unfit",
-            "bullet": "Two poverty surveys smashed that myth."
+            "bullet": "In the 1899–1902 Boer War, army doctors rejected 40% of British recruits → rickets, bad teeth, and poor diet alarmed MPs"
           },
           {
             "hint": "National efficiency scare",
-            "bullet": "From 1889 to 1903, Charles Booth mapped London lanes showing thirty percent lived in deep poverty."
+            "bullet": "Fearing Britain could not defend its empire against Germany → politicians accepted the state had to fight hunger and illness"
           }
         ],
         "context": [
@@ -3224,25 +3224,25 @@
             "stem": "During South Africa's 1899–1902 ____________ War, doctors rejected roughly ____________ per cent of volunteers as unfit due to malnutrition."
           }
         ],
-        "watch_out": "MPs did not back 1906 welfare laws out of pure kindness—fear."
+        "watch_out": "MPs did not back 1906 welfare laws out of pure kindness—fear of losing future wars against Germany pushed them to act."
       },
       {
         "stage": 2,
-        "prose_hash": "d735a21581",
-        "prose_fp": "4aaa4af0",
+        "prose_hash": "a2eaebe6b4",
+        "prose_fp": "6ba8068e",
         "question_hash": "f29ca6f59a",
         "passage": [
           {
             "hint": "Free meals and check-ups",
-            "bullet": "After 1906’s landslide win, facing Labour rivals."
+            "bullet": "The 1906 Free School Meals Act served 14 million meals by 1914 → 1907 checks spotted childhood illness early"
           },
           {
             "hint": "1908 Old Age Pensions",
-            "bullet": "They began with children."
+            "bullet": "The 1908 Old Age Pensions Act paid five shillings weekly to poor over-70s → rescued elderly Britons from hated workhouses"
           },
           {
             "hint": "1909 People's Budget taxes",
-            "bullet": "The 1906 Free School Meals Act let councils feed hungry pupils, serving 14 million meals by 1914."
+            "bullet": "Lloyd George's 1909 People's Budget raised land taxes to pay pensions → broke laissez-faire even though over-70 was high"
           }
         ],
         "context": [
@@ -3273,21 +3273,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "9b026224c6",
-        "prose_fp": "21713f3e",
+        "prose_hash": "0e811ada92",
+        "prose_fp": "83a24793",
         "question_hash": "c301c173ef",
         "passage": [
           {
             "hint": "Ninepence for fourpence plan",
-            "bullet": "In 1911, Lloyd George passed his boldest reform: the 1911 National Insurance Act."
+            "bullet": "The 1911 National Insurance Act took 4d from workers, 3d from employers, 2d state → paid sick pay and GP visits"
           },
           {
             "hint": "Wives, children left out",
-            "bullet": "Pitched as \"ninepence for fourpence,\" it covered staff earning under £160 yearly."
+            "bullet": "Insurance covered only wage-earners under £160 → left wives, children, and elderly relatives paying doctors' fees or going untreated"
           },
           {
             "hint": "No hospital or dentists",
-            "bullet": "Workers paid 4d weekly, bosses paid 3d, and the state added 2d."
+            "bullet": "Benefits excluded operations, spectacles, and dentists → millions suffered untreated illness during the 1930s Great Depression"
           }
         ],
         "context": [
@@ -3318,21 +3318,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "adf382016d",
-        "prose_fp": "cacf0a80",
+        "prose_hash": "feb0566e03",
+        "prose_fp": "209ea36e",
         "question_hash": "b9cf892f11",
         "passage": [
           {
             "hint": "Evacuation exposes urban poverty",
-            "bullet": "The Second World War 1939–1945 cracked old class walls and reshaped expectations of state welfare."
+            "bullet": "In 1939, 1.5 million evacuated city children arrived barefoot with lice and rickets → shocked rural hosts saw slum poverty firsthand"
           },
           {
             "hint": "Rationing improves child health",
-            "bullet": "In September 1939, 1."
+            "bullet": "Food rationing with free cod-liver oil and orange juice → made working-class children taller and healthier"
           },
           {
             "hint": "Free Emergency Medical Service",
-            "bullet": "5 million city kids evacuated to country cottages."
+            "bullet": "The government's Emergency Medical Service ran hospitals free for Blitz victims → united classes demanded a fairer post-war Britain"
           }
         ],
         "context": [
@@ -3363,21 +3363,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "74bd940320",
-        "prose_fp": "db41f117",
+        "prose_hash": "20ee042135",
+        "prose_fp": "7b875cee",
         "question_hash": "8601405e2c",
         "passage": [
           {
             "hint": "Slaying Five Giants",
-            "bullet": "In December 1942, civil servant Sir William Beveridge printed the 1942 Beveridge Report."
+            "bullet": "Sir William Beveridge's 1942 Report sold 600,000 copies → urged slaying Five Giants: Want, Disease, Ignorance, Squalor, and Idleness"
           },
           {
             "hint": "Cradle to grave plan",
-            "bullet": "People queued outside shops to buy 600,000 copies while leaflets cheered Allied soldiers abroad."
+            "bullet": "Beveridge proposed cradle-to-grave insurance → funded pensions, allowances, homes, jobs, and a free National Health Service"
           },
           {
             "hint": "1945 Labour election win",
-            "bullet": "Beveridge declared post-war Britain must defeat Five Giants blocking progress."
+            "bullet": "Vowing to build Beveridge's vision immediately → Clement Attlee's Labour Party won a huge 1945 general election landslide"
           }
         ],
         "context": [
@@ -3404,27 +3404,27 @@
             "stem": "Promising to turn Beveridge's plan into reality, Clement ____________ Labour Party won a huge general election landslide in ____________."
           }
         ],
-        "watch_out": "Beveridge wrote the 1942 blueprint."
+        "watch_out": "Beveridge wrote the 1942 blueprint, yet he did not build the NHS—Labour's Aneurin Bevan turned it into law in 1946–1948."
       }
     ],
     "lesson_16": [
       {
         "stage": 1,
-        "prose_hash": "0d1c44dc65",
-        "prose_fp": "2c42ed5a",
+        "prose_hash": "dda97a93b4",
+        "prose_fp": "916d0bde",
         "question_hash": "e9bbf3c6d9",
         "passage": [
           {
             "hint": "1946 Act alarms BMA",
-            "bullet": "Former Welsh miner Aneurin Bevan became Health Minister in Attlee’s 1945 Labour cabinet."
+            "bullet": "Health Minister Aneurin Bevan drafted the 1946 NHS Act to nationalise 2,600 hospitals → 90% of BMA doctors voted against it"
           },
           {
             "hint": "Consultants and GP compromise",
-            "bullet": "He framed 1946’s National Health Service Act to take over 2."
+            "bullet": "Doctors feared losing private fees and becoming state employees → Bevan allowed private hospital beds, merit awards, and GP fees"
           },
           {
             "hint": "NHS launches July 1948",
-            "bullet": "At once, Bevan faced sharp opposition from the BMA British Medical Association."
+            "bullet": "Resistance crumbled after Bevan stuffed mouths with gold → launched the NHS on 5 July 1948 in Manchester"
           }
         ],
         "context": [
@@ -3455,20 +3455,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "55eeb2d844",
+        "prose_hash": "253b5bcb91",
+        "prose_fp": "c4f1c8e5",
         "question_hash": "b5575b3e7d",
         "passage": [
           {
-            "hint": "Immediate Impact of the",
-            "bullet": "The quick impact of the NHS was striking—above all for."
+            "hint": "Free spectacles and dentists",
+            "bullet": "Women and children visited doctors freely for the first time → year one saw 5 million spectacles and 187 million prescriptions"
           },
           {
-            "hint": "Immediate Impact of the",
-            "bullet": "Millions saw GPs, dentists, and eye clinics for the first time."
+            "hint": "Windrush nurses, longer lives",
+            "bullet": "Windrush nurses strengthened NHS wards → free maternity care and vaccines pushed life expectancy past eighty"
           },
           {
-            "hint": "Immediate Impact of the",
-            "bullet": "Year one gave five million free glasses, 8."
+            "hint": "1951–52 charges spark resignation",
+            "bullet": "Soaring demand forced dental and spectacle charges in 1951 and prescriptions in 1952 → Bevan resigned in protest"
           }
         ],
         "context": [
@@ -3483,38 +3484,37 @@
         ],
         "stems": [
           {
-            "badge": "CAUSE & IMPACT",
-            "stem": "Before this shift, ____________ stood out because..."
+            "badge": "SOARING DEMAND",
+            "stem": "In its first year, the NHS gave out five million pairs of free ____________ and 187 million ____________ to grateful families."
           },
           {
-            "badge": "SCALE OF IMPACT",
-            "stem": "When ____________ changed, people felt its effects through..."
+            "badge": "WINDRUSH NURSES",
+            "stem": "Later NHS wards relied heavily on nurses from the Caribbean ____________ generation while life expectancy climbed from sixty-six to over ____________."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Over time, ____________ reshaped life here because..."
+            "badge": "BUDGET CHARGES",
+            "stem": "Facing huge costs, ministers added charges for spectacles and ____________ in 1951 and prescriptions in 1952, causing ____________ to resign."
           }
         ],
-        "watch_out": "Pushing life spans past eighty, soaring NHS demand broke state budgets and brought 1951–52 charges.",
-        "prose_fp": "c48bb994"
+        "watch_out": "Free healthcare revealed huge hidden need immediately—soaring NHS bills forced small charges within just three years."
       },
       {
         "stage": 3,
-        "prose_hash": "242c72909d",
-        "prose_fp": "3f665044",
+        "prose_hash": "2fbd5e8fc7",
+        "prose_fp": "a19546ad",
         "question_hash": "9300663118",
         "passage": [
           {
             "hint": "Living into old age",
-            "bullet": "Ironically, the NHS suffered from its own amazing success."
+            "bullet": "Vaccines and antibiotics created an ageing population → millions living past eighty need costly dementia, arthritis, and heart care"
           },
           {
             "hint": "Expensive scanners and drugs",
-            "bullet": "Vaccines, penicillin, and heart care created an ageing population."
+            "bullet": "Simple 1948 GP bags → gave way to costly CT/MRI scanners, robotic theatres, and targeted cancer drugs"
           },
           {
             "hint": "£437m to £180bn spending",
-            "bullet": "Longer lives bring slow chronic ills like dementia, stiff hips."
+            "bullet": "Annual UK health spending soared from £437 million in 1948 to £180 billion → sparked debates over taxes and waiting lists"
           }
         ],
         "context": [
@@ -3545,21 +3545,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "2a0a64c2a4",
-        "prose_fp": "1be922ea",
+        "prose_hash": "500e279c14",
+        "prose_fp": "e75031df",
         "question_hash": "732b3f2c14",
         "passage": [
           {
             "hint": "Doll's lung cancer proof",
-            "bullet": "Stopping sickness stayed cheaper than curing it, sparking bold modern public health campaigns."
+            "bullet": "Doll proved smoking caused lung cancer in 1950 → warnings, 2007 bans, and plain packs cut smoking below 15%"
           },
           {
             "hint": "Change4Life and sugar tax",
-            "bullet": "In 1950 Sir Richard Doll proved smoking caused lung cancer."
+            "bullet": "To cut rising obesity rates → governments launched Change4Life, food labels, and the 2018 Soft Drinks Sugar Tax"
           },
           {
             "hint": "AIDS leaflets, COVID vaccines",
-            "bullet": "Beating tobacco lobbies, ministers added packet warnings 1971, banned ads 2003, outlawed indoor smoking 2007."
+            "bullet": "Britain tackled HIV/AIDS with 1987 household leaflets → fought 2020 COVID-19 using lockdowns, Test and Trace, and rapid NHS vaccines"
           }
         ],
         "context": [
@@ -3590,21 +3590,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "dddade5f3c",
-        "prose_fp": "7135765c",
+        "prose_hash": "3c0c89cc6d",
+        "prose_fp": "57dccd9d",
         "question_hash": "d5cc56faf4",
         "passage": [
           {
             "hint": "Religion, individuals, and print",
-            "bullet": "Tracing a thousand years proves none of AQA’s seven factors acted alone."
+            "bullet": "Religion preserved books yet locked Galen in → individuals like Vesalius, Jenner, and Lister spread discoveries via print and journals"
           },
           {
             "hint": "Chance sparks, war accelerates",
-            "bullet": "In medieval Britain, Superstition and Religion saved books and built 1,100 hospitals while locking Galen unchallenged."
+            "bullet": "Chance sparks like Paré's oil and Fleming's mould met war's urgency → WWI blood banks and WWII mass penicillin"
           },
           {
             "hint": "Science plus government action",
-            "bullet": "From 1500, Role of the Individual Vesalius, Paré, Harvey, Hunter, Jenner, Snow, Lister."
+            "bullet": "Science unlocked Germ Theory and DNA → government laws like 1875 and 1948 NHS delivered healthcare to all"
           }
         ],
         "context": [
@@ -3631,7 +3631,7 @@
             "stem": "While modern science and ____________ unlocked Germ Theory and DNA, compulsory laws like the 1875 Act and 1948 ____________ delivered progress."
           }
         ],
-        "watch_out": "Never argue one factor worked alone in 16-mark essays—always show how science, individuals, war."
+        "watch_out": "Never argue one factor worked alone in 16-mark essays—always show how science, individuals, war, and government depended on each other."
       }
     ]
   }

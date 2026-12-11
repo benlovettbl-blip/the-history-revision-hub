@@ -159,31 +159,6 @@ window.UNIT_DATA = {
             "question": "Around AD 900, which groups were living and farming across Britain?",
             "answer": "Anglo-Saxons and Viking settlers",
             "explanation": "While Anglo-Saxons and Vikings lived mostly in timber halls and small villages, Classic Maya cities gleamed with tall stone pyramids!"
-          },
-          {
-            "question": "What kind of houses did many Anglo-Saxon villagers live in across England around AD 900?",
-            "answer": "Thatched timber halls and small wooden cottages",
-            "explanation": "Anglo-Saxon farming villages built oak and thatch homes while keeping stone mainly for churches."
-          },
-          {
-            "question": "What metal did Iron Age and Anglo-Saxon farmers in Britain fit onto their ploughs to turn heavy soil?",
-            "answer": "Iron",
-            "explanation": "Hard iron ploughshares sliced wet clay fields across lowland Britain."
-          },
-          {
-            "question": "When historians look at two places in the world around the same date (such as AD 900), what skill are they using?",
-            "answer": "Comparing civilisations side by side across the same time period",
-            "explanation": "Side-by-side comparison shows what different societies built and valued simultaneously."
-          },
-          {
-            "question": "Which ancient civilisation built stone pyramids in Egypt and wrote with carved picture signs called hieroglyphs?",
-            "answer": "Ancient Egypt",
-            "explanation": "Both Egyptians and Mesopotamian city-states invented early stone monuments and scripts thousands of miles from America."
-          },
-          {
-            "question": "Why can archaeological digs in soil and overgrown ruins challenge old myths about lost cities?",
-            "answer": "Buried walls, pottery, and tools show real daily life even where paper books did not survive",
-            "explanation": "Physical remains provide reliable evidence about food, trade, and craft skills."
           }
         ]
       },
@@ -229,8 +204,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "c. 2000 BC–AD 250: Mesoamerica’s Three Zones & Early Villages",
-          "text": "<span class=\"para-ref\">[1.1]</span> Near 2000 BC, **Maya** kin settled **Mesoamerica** across southern Mexico, Guatemala, Belize, Honduras, and El Salvador. Three rich land zones traded along forest paths. In volcanic hills, workers dug black **obsidian** and green jade, while mist woods held bright emerald quetzal birds.<br><br><span class=\"para-ref\">[1.2]</span> North lay hot rainforest lowlands where spotted jaguars walked. Beyond stretched the flat **Yucatán Peninsula** on soft porous rock. Small huts grew into stone cities with no metal ploughs or carts!",
-          "content": "<span class=\"para-ref\">[1.1]</span> Near 2000 BC, **Maya** kin settled **Mesoamerica** across southern Mexico, Guatemala, Belize, Honduras, and El Salvador. Three rich land zones traded along forest paths. In volcanic hills, workers dug black **obsidian** and green jade, while mist woods held bright emerald quetzal birds.<br><br><span class=\"para-ref\">[1.2]</span> North lay hot rainforest lowlands where spotted jaguars walked. Beyond stretched the flat **Yucatán Peninsula** on soft porous rock. Small huts grew into stone cities with no metal ploughs or carts!",
+          "text": "<span class=\"para-ref\">[1.1]</span> Around 2000 BC, **Maya** families settled across **Mesoamerica** — Central America — in southern Mexico, Guatemala, Belize, Honduras, and El Salvador. Three contrasting zones traded goods along trails and rivers. In the volcanic highlands, workers dug black **obsidian** and green jade. Cloud forests held resplendent quetzal birds with emerald feathers.<br><br><span class=\"para-ref\">[1.2]</span> North lay the hot rainforest lowlands, where jaguars prowled beneath tall trees. Beyond stretched the flat **Yucatán Peninsula** [yoo-kah-TAHN] on sponge-like porous limestone rock. Gradually, small villages grew into stone cities without metal ploughs or wheeled carts!",
+          "content": "<span class=\"para-ref\">[1.1]</span> Around 2000 BC, **Maya** families settled across **Mesoamerica** — Central America — in southern Mexico, Guatemala, Belize, Honduras, and El Salvador. Three contrasting zones traded goods along trails and rivers. In the volcanic highlands, workers dug black **obsidian** and green jade. Cloud forests held resplendent quetzal birds with emerald feathers.<br><br><span class=\"para-ref\">[1.2]</span> North lay the hot rainforest lowlands, where jaguars prowled beneath tall trees. Beyond stretched the flat **Yucatán Peninsula** [yoo-kah-TAHN] on sponge-like porous limestone rock. Gradually, small villages grew into stone cities without metal ploughs or wheeled carts!",
           "image": "/units/ks2_maya_civilisation/assets/maya_mesoamerica_cities_map_ks2.png",
           "image_alt": "Key Stage 2 illustrated map of Mesoamerica showing the northern limestone Yucatán, central rainforest lowlands, and southern volcanic highlands",
           "caption": "Key Stage 2 map of Mesoamerica showing the three Maya zones and major city-states across southern Mexico, Guatemala, Belize, Honduras, and El Salvador.",
@@ -263,8 +238,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "c. 1000 BC–AD 600: Cenotes, Stone Reservoirs & Three Sisters Farming",
-          "text": "<span class=\"para-ref\">[1.3]</span> Dry months tested **Maya** builders since rain drained straight through porous rock. Folk across Yucatán drew water from deep natural sinkholes called **cenotes**. At Tikal, masons coated stone pools and deep pits called **chultuns** to trap rain. Farmers also banked wet plots and terraced hills.<br><br><span class=\"para-ref\">[1.4]</span> Smart **Three Sisters** crop planting fed packed towns yearly. Tall maize stems gave poles for climbing beans to twist. Bean roots fed soil while wide squash leaves shaded damp ground and stopped weeds!",
-          "content": "<span class=\"para-ref\">[1.3]</span> Dry months tested **Maya** builders since rain drained straight through porous rock. Folk across Yucatán drew water from deep natural sinkholes called **cenotes**. At Tikal, masons coated stone pools and deep pits called **chultuns** to trap rain. Farmers also banked wet plots and terraced hills.<br><br><span class=\"para-ref\">[1.4]</span> Smart **Three Sisters** crop planting fed packed towns yearly. Tall maize stems gave poles for climbing beans to twist. Bean roots fed soil while wide squash leaves shaded damp ground and stopped weeds!",
+          "text": "<span class=\"para-ref\">[1.3]</span> Dry months tested Maya builders because rain sank straight through porous limestone. Families across Yucatán drew water from deep natural sinkholes called **cenotes** [seh-NOH-tayz]. At Tikal, engineers plastered huge stone reservoirs and underground **chultuns** [chool-TOONZ] to store monsoon rain. Farmers also built raised wetland fields and carved stepped terraces onto hillsides.<br><br><span class=\"para-ref\">[1.4]</span> Clever **Three Sisters** companion planting fed tens of thousands of townspeople each year. Tall maize stalks gave sturdy poles for climbing beans to twist up. Bean roots enriched the soil, while wide squash leaves shaded damp earth and blocked weeds!",
+          "content": "<span class=\"para-ref\">[1.3]</span> Dry months tested Maya builders because rain sank straight through porous limestone. Families across Yucatán drew water from deep natural sinkholes called **cenotes** [seh-NOH-tayz]. At Tikal, engineers plastered huge stone reservoirs and underground **chultuns** [chool-TOONZ] to store monsoon rain. Farmers also built raised wetland fields and carved stepped terraces onto hillsides.<br><br><span class=\"para-ref\">[1.4]</span> Clever **Three Sisters** companion planting fed tens of thousands of townspeople each year. Tall maize stalks gave sturdy poles for climbing beans to twist up. Bean roots enriched the soil, while wide squash leaves shaded damp earth and blocked weeds!",
           "image": "/units/ks2_maya_civilisation/assets/sacred_cenote_limestone_sinkhole.jpg",
           "image_alt": "Deep circular limestone cenote sinkhole with hanging vines and fresh green water in Yucatán",
           "caption": "A deep natural limestone cenote sinkhole in northern Yucatán — vital year-round freshwater wells where porous rock left no surface rivers.",
@@ -316,14 +291,14 @@ window.UNIT_DATA = {
                 "title": "Three Sisters Companion Planting"
               }
             ],
-            "prose_hash": "0744a02f2852"
+            "prose_hash": "cb17784320e4"
           }
         },
         {
           "act": 3,
           "title": "c. AD 600–900: Stone Rainforest Cities vs Anglo-Saxon Britain",
-          "text": "<span class=\"para-ref\">[1.5]</span> Everyday Maya families raised palm roofs over cool whitewashed limestone walls. Downtown at **Uxmal** and Tikal, masons stacked limestone into tall **step-pyramids**. Bright stone squares ran markets trading cacao beans, woven cotton, salt, flint blades, and honey.<br><br><span class=\"para-ref\">[1.6]</span> Contrast that world with **Anglo-Saxon Britain** near **AD 900**! Most British homes sat in small wood hamlets using iron-tipped ploughs. British kings kept wood halls while Maya towns shone with stone shrines.",
-          "content": "<span class=\"para-ref\">[1.5]</span> Everyday Maya families raised palm roofs over cool whitewashed limestone walls. Downtown at **Uxmal** and Tikal, masons stacked limestone into tall **step-pyramids**. Bright stone squares ran markets trading cacao beans, woven cotton, salt, flint blades, and honey.<br><br><span class=\"para-ref\">[1.6]</span> Contrast that world with **Anglo-Saxon Britain** near **AD 900**! Most British homes sat in small wood hamlets using iron-tipped ploughs. British kings kept wood halls while Maya towns shone with stone shrines.",
+          "text": "<span class=\"para-ref\">[1.5]</span> Ordinary Maya families built palm-thatched homes with whitewashed limestone walls around sunny courtyards. Downtown at **Uxmal** [oosh-MAHL] and Tikal, masons stacked pale limestone into tall **step-pyramids**. Bright plazas hosted noisy markets trading cacao beans, woven cotton, salt, flint blades, and wild honey.<br><br><span class=\"para-ref\">[1.6]</span> Compare that busy world with **Anglo-Saxon Britain** around **AD 900** across the Atlantic Ocean! Most families in Britain lived in small timber villages and used iron-tipped ploughs. Anglo-Saxon kings ruled wooden halls, whereas Maya cities gleamed with painted stone plazas and observatories!",
+          "content": "<span class=\"para-ref\">[1.5]</span> Ordinary Maya families built palm-thatched homes with whitewashed limestone walls around sunny courtyards. Downtown at **Uxmal** [oosh-MAHL] and Tikal, masons stacked pale limestone into tall **step-pyramids**. Bright plazas hosted noisy markets trading cacao beans, woven cotton, salt, flint blades, and wild honey.<br><br><span class=\"para-ref\">[1.6]</span> Compare that busy world with **Anglo-Saxon Britain** around **AD 900** across the Atlantic Ocean! Most families in Britain lived in small timber villages and used iron-tipped ploughs. Anglo-Saxon kings ruled wooden halls, whereas Maya cities gleamed with painted stone plazas and observatories!",
           "image": "/units/ks2_maya_civilisation/assets/uxmal_pyramid_of_the_magician.jpg",
           "image_alt": "Stepped pale limestone Pyramid of the Magician rising at the Maya city of Uxmal in Yucatán",
           "caption": "The towering limestone Pyramid of the Magician at Uxmal — built by Maya masons without metal tools, pack horses, or wheeled carts.",
@@ -433,7 +408,7 @@ window.UNIT_DATA = {
             "trigger": "Families settled across volcanic highlands, central rainforest lowlands, and northern limestone Yucatán, trading obsidian, jade, and quetzal feathers.",
             "connective": "Dry seasons and porous limestone forced growing towns to invent clever water storage.",
             "question": "How did Mesoamerica’s three zones help early Maya villages grow?",
-            "prose_hash": "af5d202b1b",
+            "prose_hash": "0f1f2a750b",
             "questionHeading": "How did Mesoamerica’s three zones help early Maya villages grow?",
             "focusClue": "How did Mesoamerica’s three zones help early Maya villages grow?",
             "dates": "c. 2000 BC–AD 250",
@@ -449,7 +424,7 @@ window.UNIT_DATA = {
             "trigger": "Builders tapped cenotes, plastered stone reservoirs and chultuns, terraced hills, and planted maize, climbing beans, and squash together.",
             "connective": "Bountiful harvests fed tens of thousands of masons, traders, and city families.",
             "question": "How did Maya water systems and Three Sisters farming feed huge cities?",
-            "prose_hash": "62ee9e5eee",
+            "prose_hash": "a3fab555d4",
             "questionHeading": "How did Maya water systems and Three Sisters farming feed huge cities?",
             "focusClue": "How did Maya water systems and Three Sisters farming feed huge cities?",
             "dates": "c. 1000 BC–AD 600",
@@ -465,7 +440,7 @@ window.UNIT_DATA = {
             "trigger": "Cities like Tikal and Uxmal raised limestone step-pyramids and markets while Anglo-Saxon Britain farmed around small timber halls.",
             "connective": "Showed that brilliant stone cities flourished in America without metal ploughs or wheels.",
             "question": "How did Maya cities around AD 900 contrast with Anglo-Saxon Britain?",
-            "prose_hash": "1d4958db5b",
+            "prose_hash": "1b270cd49b",
             "questionHeading": "How did Maya cities around AD 900 contrast with Anglo-Saxon Britain?",
             "focusClue": "How did Maya cities around AD 900 contrast with Anglo-Saxon Britain?",
             "dates": "c. AD 600–900",
@@ -501,7 +476,7 @@ window.UNIT_DATA = {
           "dates": "c. 2000 BC–AD 250",
           "para_ref": "[1.1]",
           "paraRef": "[1.1]",
-          "prose_hash": "af5d202b1b"
+          "prose_hash": "0f1f2a750b"
         },
         {
           "step": 2,
@@ -530,7 +505,7 @@ window.UNIT_DATA = {
           "dates": "c. 1000 BC–AD 600",
           "para_ref": "[1.3]",
           "paraRef": "[1.3]",
-          "prose_hash": "62ee9e5eee"
+          "prose_hash": "a3fab555d4"
         },
         {
           "step": 3,
@@ -559,7 +534,7 @@ window.UNIT_DATA = {
           "dates": "c. AD 600–900",
           "para_ref": "[1.5]",
           "paraRef": "[1.5]",
-          "prose_hash": "1d4958db5b"
+          "prose_hash": "1b270cd49b"
         }
       ],
       "tasks": [
@@ -699,11 +674,11 @@ window.UNIT_DATA = {
             "The snowy owl",
             "The emperor penguin",
             "The golden eagle",
-            "The bright emerald quetzal bird"
+            "The resplendent quetzal"
           ],
           "correct": 3,
-          "answer": "The bright emerald quetzal bird",
-          "a": "The bright emerald quetzal bird",
+          "answer": "The resplendent quetzal",
+          "a": "The resplendent quetzal",
           "explanation": "Resplendent quetzal birds lived in cool highland cloud forests and grew shimmering green tail feathers."
         },
         {
@@ -761,13 +736,13 @@ window.UNIT_DATA = {
           "q": "How did Maya farmers grow crops on steep hillsides and swampy ground?",
           "options": [
             "By driving iron ploughs pulled by heavy farm horses across swamps",
-            "By building raised wet plots and terraced hillsides",
+            "By building raised wetland fields and stepped hillside terraces",
             "By importing sacks of wheat and barley across the Atlantic Ocean",
             "By pumping salty ocean water through bronze pipes onto dry hills"
           ],
           "correct": 1,
-          "answer": "By building raised wet plots and terraced hillsides",
-          "a": "By building raised wet plots and terraced hillsides",
+          "answer": "By building raised wetland fields and stepped hillside terraces",
+          "a": "By building raised wetland fields and stepped hillside terraces",
           "explanation": "Raised wetland fields lifted roots above swamps, while stepped stone terraces held soil on hillsides."
         },
         {
@@ -790,14 +765,14 @@ window.UNIT_DATA = {
           "question": "In companion farming, how did wide squash leaves help maize and climbing beans?",
           "q": "In companion farming, how did wide squash leaves help maize and climbing beans?",
           "options": [
-            "They shaded damp ground and blocked weeds",
+            "They shaded damp earth and blocked weeds",
             "They grew iron tools inside their roots",
             "They frightened jaguars out of the jungle",
             "They melted winter snow on hilltops"
           ],
           "correct": 0,
-          "answer": "They shaded damp ground and blocked weeds",
-          "a": "They shaded damp ground and blocked weeds",
+          "answer": "They shaded damp earth and blocked weeds",
+          "a": "They shaded damp earth and blocked weeds",
           "explanation": "Broad squash leaves shaded the soil to keep moisture in and stop weeds choking young plants."
         },
         {
@@ -825,13 +800,13 @@ window.UNIT_DATA = {
           "question": "How did Three Sisters farming allow stone cities like Tikal and Uxmal to grow so large?",
           "q": "How did Three Sisters farming allow stone cities like Tikal and Uxmal to grow so large?",
           "options": [
-            "Maize, beans, and squash fed packed stone towns yearly",
+            "Maize, beans, and squash fed tens of thousands of townspeople",
             "Anglo-Saxon iron ploughs cleared thick rainforest trails around Uxmal",
             "Wild honey and salt kept porous limestone fields watered all year",
             "Wheeled carts carried green jade straight into city plazas"
           ],
-          "answer": "Maize, beans, and squash fed packed stone towns yearly",
-          "a": "Maize, beans, and squash fed packed stone towns yearly",
+          "answer": "Maize, beans, and squash fed tens of thousands of townspeople",
+          "a": "Maize, beans, and squash fed tens of thousands of townspeople",
           "explanation": "Smart companion farming—beans enriching soil for maize while squash shaded out weeds—produced steady surpluses feeding huge stone rainforest cities."
         },
         {
@@ -842,11 +817,11 @@ window.UNIT_DATA = {
             "Heavy woollen cloaks, iron swords, horseshoes, and sacks of oats",
             "Chinese silk robes, gunpowder barrels, and dried green tea leaves",
             "Clear glass bottles, coal sacks, steel nails, and bronze coins",
-            "Cacao beans, woven cotton, salt, flint blades, and honey"
+            "Cacao beans, woven cotton, salt, flint blades, and wild honey"
           ],
           "correct": 3,
-          "answer": "Cacao beans, woven cotton, salt, flint blades, and honey",
-          "a": "Cacao beans, woven cotton, salt, flint blades, and honey",
+          "answer": "Cacao beans, woven cotton, salt, flint blades, and wild honey",
+          "a": "Cacao beans, woven cotton, salt, flint blades, and wild honey",
           "explanation": "Maya plaza markets buzzed with traders swapping cacao beans, woven cotton, salt, flint blades, and wild honey."
         },
         {
@@ -1065,8 +1040,7 @@ window.UNIT_DATA = {
           "block_index": 3,
           "teacher_guidance": "Compares palm-thatched Maya family homes with grand limestone palaces and plazas built across Classic rainforest cities."
         }
-      ],
-      "narrative_audio_pending": true
+      ]
     },
     {
       "id": "lesson_2",
@@ -1195,13 +1169,13 @@ window.UNIT_DATA = {
           {
             "stage": 3,
             "question": "Which goods could shoppers trade in a busy Maya city plaza market?",
-            "answer": "Cacao beans, woven cotton, salt, flint blades, and honey",
+            "answer": "Cacao beans, woven cotton, salt, flint blades, and wild honey",
             "explanation": "Maya plaza markets buzzed with traders swapping cacao beans, woven cotton, salt, flint blades, and wild honey."
           },
           {
             "stage": 2,
             "question": "How did Maya farmers grow crops on steep hillsides and swampy ground?",
-            "answer": "By building raised wet plots and terraced hillsides",
+            "answer": "By building raised wetland fields and stepped hillside terraces",
             "explanation": "Raised wetland fields lifted roots above swamps, while stepped stone terraces held soil on hillsides."
           },
           {
@@ -1221,7 +1195,7 @@ window.UNIT_DATA = {
             "stage": 3,
             "tier": "schema",
             "question": "How did Three Sisters farming allow stone cities like Tikal and Uxmal to grow so large?",
-            "answer": "Maize, beans, and squash fed packed stone towns yearly",
+            "answer": "Maize, beans, and squash fed tens of thousands of townspeople",
             "explanation": "Smart companion farming—beans enriching soil for maize while squash shaded out weeds—produced steady surpluses feeding huge stone rainforest cities."
           }
         ]
@@ -1268,8 +1242,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Rival City-States, Step-Pyramids & Holy Ajaw Kings",
-          "text": "<span class=\"para-ref\">[2.1]</span> From AD 250 to 900, the Classic Maya never formed one big realm. Like Greece, over forty free **city-states** vied for trade and land. Strong rivals like **Tikal**, **Calakmul**, and Palenque made pacts and fought wars. Each city obeyed a sacred lord titled **K'uhul Ajaw** (holy lord).<br><br><span class=\"para-ref\">[2.2]</span> Folk trusted their Ajaw spoke with gods for rain and crops. On feast days, kings stood high atop step-pyramids above red plazas under stepped stone roofs.",
-          "content": "<span class=\"para-ref\">[2.1]</span> From AD 250 to 900, the Classic Maya never formed one big realm. Like Greece, over forty free **city-states** vied for trade and land. Strong rivals like **Tikal**, **Calakmul**, and Palenque made pacts and fought wars. Each city obeyed a sacred lord titled **K'uhul Ajaw** (holy lord).<br><br><span class=\"para-ref\">[2.2]</span> Folk trusted their Ajaw spoke with gods for rain and crops. On feast days, kings stood high atop step-pyramids above red plazas under stepped stone roofs.",
+          "text": "<span class=\"para-ref\">[2.1]</span> From AD 250 to 900, the Classic Maya never formed one single empire. Like Ancient Greece, over forty independent **city-states** competed for land and trade. Rival powers like **Tikal**, **Calakmul**, and Palenque forged alliances and fought wars. Each city-state obeyed a sacred ruler titled **K'uhul Ajaw**, meaning holy lord.<br><br><span class=\"para-ref\">[2.2]</span> Citizens believed their Ajaw [ah-HOW] spoke with the gods to bring rain and harvests. On festival days, rulers stood high atop limestone step-pyramids above red stucco plazas. Narrow stone temples crowned each pyramid beneath stepped stone arches called corbelled vaults.",
+          "content": "<span class=\"para-ref\">[2.1]</span> From AD 250 to 900, the Classic Maya never formed one single empire. Like Ancient Greece, over forty independent **city-states** competed for land and trade. Rival powers like **Tikal**, **Calakmul**, and Palenque forged alliances and fought wars. Each city-state obeyed a sacred ruler titled **K'uhul Ajaw**, meaning holy lord.<br><br><span class=\"para-ref\">[2.2]</span> Citizens believed their Ajaw [ah-HOW] spoke with the gods to bring rain and harvests. On festival days, rulers stood high atop limestone step-pyramids above red stucco plazas. Narrow stone temples crowned each pyramid beneath stepped stone arches called corbelled vaults.",
           "image": "/units/ks2_maya_civilisation/assets/palenque_temple_of_inscriptions.jpg",
           "image_alt": "Stepped limestone Temple of the Inscriptions rising against green jungle hills at Palenque",
           "caption": "The stepped limestone Temple of the Inscriptions at Palenque — built as a towering royal monument and sacred tomb for King Pakal.",
@@ -1302,8 +1276,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "King Pakal the Great & Palenque’s Jade Mask",
-          "text": "<span class=\"para-ref\">[2.3]</span> Sacred Maya kings wore green **jade** beads, ear rings, and tall quetzal feather crowns. At **Palenque**, twelve-year-old **K'inich Janaab' Pakal** took power in AD 615. Guided first by his mother, Pakal ruled sixty-eight peaceful years and raised white courts plus a four-storey stone watchtower.<br><br><span class=\"para-ref\">[2.4]</span> When Pakal died in AD 683, builders hid his tomb beneath the **Temple of the Inscriptions**. Diggers later found steps down to a coffin bearing a green jade face mask!",
-          "content": "<span class=\"para-ref\">[2.3]</span> Sacred Maya kings wore green **jade** beads, ear rings, and tall quetzal feather crowns. At **Palenque**, twelve-year-old **K'inich Janaab' Pakal** took power in AD 615. Guided first by his mother, Pakal ruled sixty-eight peaceful years and raised white courts plus a four-storey stone watchtower.<br><br><span class=\"para-ref\">[2.4]</span> When Pakal died in AD 683, builders hid his tomb beneath the **Temple of the Inscriptions**. Diggers later found steps down to a coffin bearing a green jade face mask!",
+          "text": "<span class=\"para-ref\">[2.3]</span> Sacred Maya kings wore green **jade** collars, earflares, and sweeping quetzal feather headdresses. At **Palenque**, twelve-year-old **K'inich Janaab' Pakal** [pah-KAHL] took the throne in AD 615. Guided first by his mother, Pakal the Great ruled peacefully for sixty-eight years. His masons built white palaces and a four-storey stone observation tower.<br><br><span class=\"para-ref\">[2.4]</span> When King Pakal died in AD 683, workers sealed his tomb beneath the **Temple of the Inscriptions**. Archaeologists later found a hidden stairway leading down to his stone coffin. Over Pakal's face shone a life-sized mosaic mask of green jade!",
+          "content": "<span class=\"para-ref\">[2.3]</span> Sacred Maya kings wore green **jade** collars, earflares, and sweeping quetzal feather headdresses. At **Palenque**, twelve-year-old **K'inich Janaab' Pakal** [pah-KAHL] took the throne in AD 615. Guided first by his mother, Pakal the Great ruled peacefully for sixty-eight years. His masons built white palaces and a four-storey stone observation tower.<br><br><span class=\"para-ref\">[2.4]</span> When King Pakal died in AD 683, workers sealed his tomb beneath the **Temple of the Inscriptions**. Archaeologists later found a hidden stairway leading down to his stone coffin. Over Pakal's face shone a life-sized mosaic mask of green jade!",
           "image": "/units/ks2_maya_civilisation/assets/palenque_four_storey_palace_tower.jpg",
           "image_alt": "Four-storey stone observation tower rising above the royal Palace courtyards at Palenque",
           "caption": "The unique four-storey stone tower of the royal Palace at Palenque, raised during the prosperous reigns of King Pakal and his sons.",
@@ -1336,8 +1310,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "Royal Maya Women & Painted Palace Courts",
-          "text": "<span class=\"para-ref\">[2.5]</span> Royal Maya women also ruled cities as regents, envoys, and bold queens. At Palenque, **Lady Sak K'uk'** led well and crowned young Pakal. In AD 682, **Lady Six Sky** left Dos Pilas to rebuild Naranjo, standing proud like a king on tall stone **stelae**!<br><br><span class=\"para-ref\">[2.6]</span> Inside rooms at **Bonampak**, bright blue wall art captured grand court feasts. Players blew long wood horns and beat turtle shells with antlers while lords danced in jaguar skins!",
-          "content": "<span class=\"para-ref\">[2.5]</span> Royal Maya women also ruled cities as regents, envoys, and bold queens. At Palenque, **Lady Sak K'uk'** led well and crowned young Pakal. In AD 682, **Lady Six Sky** left Dos Pilas to rebuild Naranjo, standing proud like a king on tall stone **stelae**!<br><br><span class=\"para-ref\">[2.6]</span> Inside rooms at **Bonampak**, bright blue wall art captured grand court feasts. Players blew long wood horns and beat turtle shells with antlers while lords danced in jaguar skins!",
+          "text": "<span class=\"para-ref\">[2.5]</span> Royal Maya women also shaped kingdoms as regents, diplomats, and warrior queens. At Palenque, **Lady Sak K'uk'** governed wisely and crowned young Pakal. In AD 682, **Lady Six Sky** left Dos Pilas to rebuild the city-state of Naranjo. Tall carved limestone monuments called **stelae** [STEE-lee] show her standing victorious like a king!<br><br><span class=\"para-ref\">[2.6]</span> Inside palace rooms at **Bonampak**, vivid blue and red murals captured royal feasts. Musicians blew long wooden horns while drummers beat turtle shells with deer antlers. Nearby, nobles danced in white cotton robes and spotted jaguar pelts!",
+          "content": "<span class=\"para-ref\">[2.5]</span> Royal Maya women also shaped kingdoms as regents, diplomats, and warrior queens. At Palenque, **Lady Sak K'uk'** governed wisely and crowned young Pakal. In AD 682, **Lady Six Sky** left Dos Pilas to rebuild the city-state of Naranjo. Tall carved limestone monuments called **stelae** [STEE-lee] show her standing victorious like a king!<br><br><span class=\"para-ref\">[2.6]</span> Inside palace rooms at **Bonampak**, vivid blue and red murals captured royal feasts. Musicians blew long wooden horns while drummers beat turtle shells with deer antlers. Nearby, nobles danced in white cotton robes and spotted jaguar pelts!",
           "image": "/units/ks2_maya_civilisation/assets/calakmul_stela_and_jungle_pyramid.jpg",
           "image_alt": "Carved limestone stela standing before the giant jungle-fringed Structure II pyramid at Calakmul",
           "caption": "A carved royal limestone stela at the foot of Structure II in Calakmul — Tikal’s fiercest Classic Maya rival superpower.",
@@ -1447,7 +1421,7 @@ window.UNIT_DATA = {
             "trigger": "Over forty independent Maya city-states competed like Ancient Greece, each led by a K'uhul Ajaw atop corbel-vaulted step-pyramids.",
             "connective": "Ambitious rulers commissioned grand palaces and tombs to prove divine favour.",
             "question": "How were rival Classic Maya city-states ruled between AD 250 and 900?",
-            "prose_hash": "a0095a9a15",
+            "prose_hash": "1b3275861c",
             "questionHeading": "How were rival Classic Maya city-states ruled between AD 250 and 900?",
             "focusClue": "How were rival Classic Maya city-states ruled between AD 250 and 900?",
             "dates": "City-States & Ajaws",
@@ -1464,7 +1438,7 @@ window.UNIT_DATA = {
             "trigger": "Crowned aged twelve in AD 615, Pakal ruled Palenque for sixty-eight years and was buried under the Temple of the Inscriptions in a jade mask.",
             "connective": "Royal succession and alliances also depended on wise regents and warrior queens.",
             "question": "What does King Pakal’s tomb at Palenque reveal about Maya kingship?",
-            "prose_hash": "5448dd81ab",
+            "prose_hash": "f386b2dc8e",
             "questionHeading": "What does King Pakal’s tomb at Palenque reveal about Maya kingship?",
             "focusClue": "What does King Pakal’s tomb at Palenque reveal about Maya kingship?",
             "dates": "King Pakal’s Tomb",
@@ -1481,7 +1455,7 @@ window.UNIT_DATA = {
             "trigger": "Leaders like Lady Sak K'uk' and Lady Six Sky of Naranjo appeared on royal stelae while palace murals at Bonampak recorded music and feasts.",
             "connective": "Carved monuments and painted courts demanded brilliant scribes to record every royal deed.",
             "question": "What roles did royal women and palace courts play in Maya kingdoms?",
-            "prose_hash": "022bfcc500",
+            "prose_hash": "89175a69d7",
             "questionHeading": "What roles did royal women and palace courts play in Maya kingdoms?",
             "focusClue": "What roles did royal women and palace courts play in Maya kingdoms?",
             "dates": "Queens & Courts",
@@ -1518,7 +1492,7 @@ window.UNIT_DATA = {
           "dates": "City-States & Ajaws",
           "para_ref": "[2.1]",
           "paraRef": "[2.1]",
-          "prose_hash": "a0095a9a15",
+          "prose_hash": "1b3275861c",
           "theme": "City-States & Ajaws"
         },
         {
@@ -1548,7 +1522,7 @@ window.UNIT_DATA = {
           "dates": "King Pakal’s Tomb",
           "para_ref": "[2.3]",
           "paraRef": "[2.3]",
-          "prose_hash": "5448dd81ab",
+          "prose_hash": "f386b2dc8e",
           "theme": "King Pakal’s Tomb"
         },
         {
@@ -1578,7 +1552,7 @@ window.UNIT_DATA = {
           "dates": "Queens & Courts",
           "para_ref": "[2.5]",
           "paraRef": "[2.5]",
-          "prose_hash": "022bfcc500",
+          "prose_hash": "89175a69d7",
           "theme": "Queens & Courts"
         }
       ],
@@ -1719,11 +1693,11 @@ window.UNIT_DATA = {
             "To guide iron sailing ships safely across the Atlantic Ocean",
             "To freeze shallow jungle rivers solid for winter frost fairs",
             "To print shiny gold coins and paper banknotes for markets",
-            "To speak with gods for rain and rich crops"
+            "To speak with the gods and bring rain and rich harvests"
           ],
           "correct": 3,
-          "answer": "To speak with gods for rain and rich crops",
-          "a": "To speak with gods for rain and rich crops",
+          "answer": "To speak with the gods and bring rain and rich harvests",
+          "a": "To speak with the gods and bring rain and rich harvests",
           "explanation": "Citizens trusted their sacred Ajaw to please the gods so gentle rains fed the maize fields."
         },
         {
@@ -1736,13 +1710,13 @@ window.UNIT_DATA = {
           "question": "Why did Maya citizens obey sacred Ajaw kings who stood atop tall step-pyramids?",
           "q": "Why did Maya citizens obey sacred Ajaw kings who stood atop tall step-pyramids?",
           "options": [
-            "Folk trusted rulers spoke with gods for rain and crops",
+            "People believed rulers spoke with gods for rain and harvests",
             "Kings closed every red stucco plaza unless farmers wore jade",
             "Corbelled vaults hid sixty-eight years of royal family history",
             "Four-storey observation towers kept rival city-states from trading feathers"
           ],
-          "answer": "Folk trusted rulers spoke with gods for rain and crops",
-          "a": "Folk trusted rulers spoke with gods for rain and crops",
+          "answer": "People believed rulers spoke with gods for rain and harvests",
+          "a": "People believed rulers spoke with gods for rain and harvests",
           "explanation": "Maya citizens saw their K’uhul Ajaw as a sacred link to the gods whose prayers atop high temple pyramids ensured life-giving rains and harvests."
         },
         {
@@ -1765,14 +1739,14 @@ window.UNIT_DATA = {
           "question": "What unusual four-storey stone building did King Pakal's masons raise at Palenque's royal palace?",
           "q": "What unusual four-storey stone building did King Pakal's masons raise at Palenque's royal palace?",
           "options": [
-            "A four-storey stone watchtower",
+            "An observation tower",
             "A lighthouse by the sea",
             "A railway station",
             "An iron castle keep"
           ],
           "correct": 0,
-          "answer": "A four-storey stone watchtower",
-          "a": "A four-storey stone watchtower",
+          "answer": "An observation tower",
+          "a": "An observation tower",
           "explanation": "Palenque's glittering white palace featured courtyards and a unique four-storey stone observation tower."
         },
         {
@@ -1796,13 +1770,13 @@ window.UNIT_DATA = {
           "q": "What dazzling treasure covered King Pakal's face inside his stone coffin?",
           "options": [
             "A heavy bronze and iron Viking battle helmet",
-            "A green jade mosaic face mask",
+            "A life-sized green jade mosaic funerary mask",
             "A hammered solid silver crown brought from Spain",
             "A carved cedarwood shield painted with red ochre"
           ],
           "correct": 1,
-          "answer": "A green jade mosaic face mask",
-          "a": "A green jade mosaic face mask",
+          "answer": "A life-sized green jade mosaic funerary mask",
+          "a": "A life-sized green jade mosaic funerary mask",
           "explanation": "Over two hundred polished green jade tiles with shell and obsidian eyes formed Pakal's royal funerary mask!"
         },
         {
@@ -1810,14 +1784,14 @@ window.UNIT_DATA = {
           "question": "Which precious materials did Maya kings wear in necklaces, earflares, and sweeping headdresses?",
           "q": "Which precious materials did Maya kings wear in necklaces, earflares, and sweeping headdresses?",
           "options": [
-            "Green jade and bright quetzal feathers",
+            "Green jade and emerald quetzal feathers",
             "Sparkling diamonds and spun English sheep wool",
             "Heavy hammered iron chains and golden eagle claws",
             "Clear glass beads and Chinese woven silk ribbons"
           ],
           "correct": 0,
-          "answer": "Green jade and bright quetzal feathers",
-          "a": "Green jade and bright quetzal feathers",
+          "answer": "Green jade and emerald quetzal feathers",
+          "a": "Green jade and emerald quetzal feathers",
           "explanation": "Green jade and shimmering highland quetzal feathers symbolised breath, maize, and sacred royal power."
         },
         {
@@ -1860,13 +1834,13 @@ window.UNIT_DATA = {
           "question": "What do Palenque’s rulers and Lady Six Sky’s stelae prove about power in Classic Maya courts?",
           "q": "What do Palenque’s rulers and Lady Six Sky’s stelae prove about power in Classic Maya courts?",
           "options": [
-            "Royal women ruled wisely as regents, envoys, and queens",
+            "Royal women also governed wisely as regents, diplomats, and queens",
             "Only twelve-year-old boys could rule city-states for sixty-eight years",
             "Musicians blowing horns held higher rank than K’uhul Ajaw kings",
             "Palace murals at Bonampak showed women banned from court feasts"
           ],
-          "answer": "Royal women ruled wisely as regents, envoys, and queens",
-          "a": "Royal women ruled wisely as regents, envoys, and queens",
+          "answer": "Royal women also governed wisely as regents, diplomats, and queens",
+          "a": "Royal women also governed wisely as regents, diplomats, and queens",
           "explanation": "Lady Sak K’uk’ governed Palenque and crowned Pakal, while Lady Six Sky rebuilt Naranjo and stood victorious on carved stelae."
         },
         {
@@ -2057,8 +2031,7 @@ window.UNIT_DATA = {
           "moment": "Lesson Recap",
           "teacher_guidance": "Archaeological lecture exploring King Pakal the Great's Temple of the Inscriptions, royal tombs, and carved monuments at Palenque."
         }
-      ],
-      "narrative_audio_pending": true
+      ]
     },
     {
       "id": "lesson_3",
@@ -2170,7 +2143,7 @@ window.UNIT_DATA = {
           {
             "stage": 2,
             "question": "What unusual four-storey stone building did King Pakal's masons raise at Palenque's royal palace?",
-            "answer": "A four-storey stone watchtower",
+            "answer": "An observation tower",
             "explanation": "Palenque's glittering white palace featured courtyards and a unique four-storey stone observation tower."
           },
           {
@@ -2178,12 +2151,6 @@ window.UNIT_DATA = {
             "question": "Beneath which stepped pyramid at Palenque did workers seal King Pakal's royal tomb in AD 683?",
             "answer": "The Temple of the Inscriptions",
             "explanation": "Archaeologist Alberto Ruz Lhuillier followed a hidden stairway inside the Temple of the Inscriptions to Pakal's coffin."
-          },
-          {
-            "stage": 2,
-            "question": "What dazzling treasure covered King Pakal's face inside his stone coffin?",
-            "answer": "A green jade mosaic face mask",
-            "explanation": "Over two hundred polished green jade tiles with shell and obsidian eyes formed Pakal's royal funerary mask!"
           },
           {
             "stage": 3,
@@ -2206,14 +2173,21 @@ window.UNIT_DATA = {
           {
             "stage": 1,
             "question": "Why did Maya citizens believe they needed their Ajaw's prayers on festival days?",
-            "answer": "To speak with gods for rain and rich crops",
+            "answer": "To speak with the gods and bring rain and rich harvests",
             "explanation": "Citizens trusted their sacred Ajaw to please the gods so gentle rains fed the maize fields."
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why did Maya citizens obey sacred Ajaw kings who stood atop tall step-pyramids?",
+            "answer": "People believed rulers spoke with gods for rain and harvests",
+            "explanation": "Maya citizens saw their K’uhul Ajaw as a sacred link to the gods whose prayers atop high temple pyramids ensured life-giving rains and harvests."
           },
           {
             "stage": 3,
             "tier": "schema",
             "question": "What do Palenque’s rulers and Lady Six Sky’s stelae prove about power in Classic Maya courts?",
-            "answer": "Royal women ruled wisely as regents, envoys, and queens",
+            "answer": "Royal women also governed wisely as regents, diplomats, and queens",
             "explanation": "Lady Sak K’uk’ governed Palenque and crowned Pakal, while Lady Six Sky rebuilt Naranjo and stood victorious on carved stelae."
           }
         ]
@@ -2260,8 +2234,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Maya Hieroglyphs, Stone Stelae & Bark-Paper Codices",
-          "text": "<span class=\"para-ref\">[3.1]</span> Across early America, Maya scholars built the richest word script. Skilled scribes learned over 800 carved or painted **glyphs** for whole words and sounds. Blending signs let scribes write any spoken line. Masons chiselled kingly deeds onto tall limestone stelae.<br><br><span class=\"para-ref\">[3.2]</span> At Copán, carvers cut two thousand glyphs up the 63-step **Hieroglyphic Stairway**! Scribes beat fig tree bark smooth with lime paste. With quill brushes they painted folding **codices**, like the **Dresden Codex**.",
-          "content": "<span class=\"para-ref\">[3.1]</span> Across early America, Maya scholars built the richest word script. Skilled scribes learned over 800 carved or painted **glyphs** for whole words and sounds. Blending signs let scribes write any spoken line. Masons chiselled kingly deeds onto tall limestone stelae.<br><br><span class=\"para-ref\">[3.2]</span> At Copán, carvers cut two thousand glyphs up the 63-step **Hieroglyphic Stairway**! Scribes beat fig tree bark smooth with lime paste. With quill brushes they painted folding **codices**, like the **Dresden Codex**.",
+          "text": "<span class=\"para-ref\">[3.1]</span> Across ancient America, Maya scholars created the fullest system of hieroglyphic writing. Skilled scribes mastered over 800 carved or painted **glyphs** for words and syllables. Mixing word signs with sound signs let writers spell any Mayan sentence. Carvers chiselled royal births and victories onto tall limestone stelae.<br><br><span class=\"para-ref\">[3.2]</span> At Copán, masons carved over two thousand glyphs onto the 63-step **Hieroglyphic Stairway**! Scribes also beat inner fig-tree bark into sheets coated with white lime paste. Using turkey-quill brushes, they painted accordion-folded books called **codices**, like the **Dresden Codex**.",
+          "content": "<span class=\"para-ref\">[3.1]</span> Across ancient America, Maya scholars created the fullest system of hieroglyphic writing. Skilled scribes mastered over 800 carved or painted **glyphs** for words and syllables. Mixing word signs with sound signs let writers spell any Mayan sentence. Carvers chiselled royal births and victories onto tall limestone stelae.<br><br><span class=\"para-ref\">[3.2]</span> At Copán, masons carved over two thousand glyphs onto the 63-step **Hieroglyphic Stairway**! Scribes also beat inner fig-tree bark into sheets coated with white lime paste. Using turkey-quill brushes, they painted accordion-folded books called **codices**, like the **Dresden Codex**.",
           "image": "/units/ks2_maya_civilisation/assets/copan_hieroglyphic_stairway_stela.jpg",
           "image_alt": "Carved stone Stela M standing before the sixty-three-step Hieroglyphic Stairway at Copán in Honduras",
           "caption": "Royal Stela M and the 63-step Hieroglyphic Stairway at Copán — carved with over 2,200 Maya glyphs, the longest stone text in ancient America.",
@@ -2294,8 +2268,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "Shell, Dot & Bar — Inventing Place-Value Zero",
-          "text": "<span class=\"para-ref\">[3.3]</span> Clever Maya thinkers changed maths by making **place-value zero** alone! Rome and Britain still stuck with clunky Roman letters and zero zero. Meanwhile, Maya scholars used **base-20**, counting ten fingers and ten toes with three simple signs.<br><br><span class=\"para-ref\">[3.4]</span> A carved **shell** meant zero, a dot meant one, and a bar stood for five. Scribes stacked stacks upwards on bark sheets. Shoppers counted cacao fast while builders measured steep shrines.",
-          "content": "<span class=\"para-ref\">[3.3]</span> Clever Maya thinkers changed maths by making **place-value zero** alone! Rome and Britain still stuck with clunky Roman letters and zero zero. Meanwhile, Maya scholars used **base-20**, counting ten fingers and ten toes with three simple signs.<br><br><span class=\"para-ref\">[3.4]</span> A carved **shell** meant zero, a dot meant one, and a bar stood for five. Scribes stacked stacks upwards on bark sheets. Shoppers counted cacao fast while builders measured steep shrines.",
+          "text": "<span class=\"para-ref\">[3.3]</span> Clever Maya mathematicians made history by inventing **place-value zero** all on their own! Rome and Britain still used clumsy Roman numerals without any zero. Meanwhile, Maya scholars used **base-20**, matching ten fingers and ten toes, with three clear symbols.<br><br><span class=\"para-ref\">[3.4]</span> A carved **shell** meant zero, a pebble dot meant one, and a wooden bar equalled five. Scribes stacked numbers upward in vertical columns of ones, twenties, and four hundreds on bark paper. Market traders tallied cacao beans swiftly. Architects also measured giant stone pyramids accurately!",
+          "content": "<span class=\"para-ref\">[3.3]</span> Clever Maya mathematicians made history by inventing **place-value zero** all on their own! Rome and Britain still used clumsy Roman numerals without any zero. Meanwhile, Maya scholars used **base-20**, matching ten fingers and ten toes, with three clear symbols.<br><br><span class=\"para-ref\">[3.4]</span> A carved **shell** meant zero, a pebble dot meant one, and a wooden bar equalled five. Scribes stacked numbers upward in vertical columns of ones, twenties, and four hundreds on bark paper. Market traders tallied cacao beans swiftly. Architects also measured giant stone pyramids accurately!",
           "image": "/units/ks2_maya_civilisation/assets/maya_number_calendar_system_ks2.png",
           "image_alt": "Key Stage 2 diagram showing Maya shell-dot-bar base-20 numbers from 0 to 20 alongside interlocking Tzolk'in and Haab' calendar wheels",
           "caption": "Key Stage 2 diagram of Maya shell-dot-bar base-20 numbers (shell = 0, dot = 1, bar = 5) and the interlocking 260-day Tzolk'in and 365-day Haab' calendars.",
@@ -2328,8 +2302,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "El Caracol Observatory & Two Interlocking Calendars",
-          "text": "<span class=\"para-ref\">[3.5]</span> With zero glass lenses, Maya sky watchers tracked planets and stars closely. At **Chichén Itzá**, priests climbed the round stone tower of **El Caracol**. Narrow wall slits lined up straight with bright Venus, linking two interlocking calendars like gear wheels.<br><br><span class=\"para-ref\">[3.6]</span> The 260-day **Tzolk'in** marked holy feasts and birth names. Beside it ran the 365-day **Haab'** guiding corn planting and harvest. Every 52 years, both wheels met back on day one!",
-          "content": "<span class=\"para-ref\">[3.5]</span> With zero glass lenses, Maya sky watchers tracked planets and stars closely. At **Chichén Itzá**, priests climbed the round stone tower of **El Caracol**. Narrow wall slits lined up straight with bright Venus, linking two interlocking calendars like gear wheels.<br><br><span class=\"para-ref\">[3.6]</span> The 260-day **Tzolk'in** marked holy feasts and birth names. Beside it ran the 365-day **Haab'** guiding corn planting and harvest. Every 52 years, both wheels met back on day one!",
+          "text": "<span class=\"para-ref\">[3.5]</span> Without glass telescopes, Maya astronomers tracked stars, planets, and eclipses with sharp care. At **Chichén Itzá** [chee-CHEN eet-SAH], priests climbed the round stone tower of **El Caracol**. Narrow windows inside its thick dome lined up with bright Venus. Watching the sky helped scholars link two interlocking calendars like cogwheels.<br><br><span class=\"para-ref\">[3.6]</span> The 260-day sacred **Tzolk'in** [TSOHL-keen] calendar guided holy festivals and lucky names. Alongside it turned the 365-day solar **Haab'** [HAHB], guiding maize planting and harvest. Every 52 years, both calendars clicked back to the exact same starting day!",
+          "content": "<span class=\"para-ref\">[3.5]</span> Without glass telescopes, Maya astronomers tracked stars, planets, and eclipses with sharp care. At **Chichén Itzá** [chee-CHEN eet-SAH], priests climbed the round stone tower of **El Caracol**. Narrow windows inside its thick dome lined up with bright Venus. Watching the sky helped scholars link two interlocking calendars like cogwheels.<br><br><span class=\"para-ref\">[3.6]</span> The 260-day sacred **Tzolk'in** [TSOHL-keen] calendar guided holy festivals and lucky names. Alongside it turned the 365-day solar **Haab'** [HAHB], guiding maize planting and harvest. Every 52 years, both calendars clicked back to the exact same starting day!",
           "image": "/units/ks2_maya_civilisation/assets/catherwood_copan_jungle_stela_1844.jpg",
           "image_alt": "Frederick Catherwood’s 1844 painting of an intricately carved Maya stela and altar surrounded by rainforest trees at Copán",
           "caption": "Explorer-artist Frederick Catherwood’s 1844 painting of Copán’s carved stelae emerging from rainforest vines — sparking modern efforts to crack Maya glyphs.",
@@ -2439,7 +2413,7 @@ window.UNIT_DATA = {
             "trigger": "Scribes combined over 800 word and syllable glyphs on Copán’s Hieroglyphic Stairway and painted fig-bark codices like the Dresden Codex.",
             "connective": "Recording royal dates and sky cycles required a fast, accurate number system.",
             "question": "How did Maya scribes record spoken words on stone and bark paper?",
-            "prose_hash": "716ff455c6",
+            "prose_hash": "82b26422bb",
             "questionHeading": "How did Maya scribes record spoken words on stone and bark paper?",
             "focusClue": "How did Maya scribes record spoken words on stone and bark paper?",
             "dates": "Maya Hieroglyphs",
@@ -2456,7 +2430,7 @@ window.UNIT_DATA = {
             "trigger": "Mathematicians independently invented place-value zero in base-20 maths using just a shell (0), a pebble dot (1), and a wooden bar (5).",
             "connective": "Vertical base-20 sums let astronomers calculate planetary paths across centuries.",
             "question": "How did Maya base-20 maths and place-value zero work?",
-            "prose_hash": "addca19274",
+            "prose_hash": "32fd4214f2",
             "questionHeading": "How did Maya base-20 maths and place-value zero work?",
             "focusClue": "How did Maya base-20 maths and place-value zero work?",
             "dates": "Base-20 & Zero",
@@ -2473,7 +2447,7 @@ window.UNIT_DATA = {
             "trigger": "Sighting Venus from El Caracol without glass telescopes, astronomers meshed the 260-day Tzolk'in and 365-day Haab' calendars every 52 years.",
             "connective": "Guided every planting season, harvest festival, and sacred ritual across Maya cities.",
             "question": "How did Maya astronomers track Venus to link two calendars?",
-            "prose_hash": "c7c3d8d503",
+            "prose_hash": "84f7c228ef",
             "questionHeading": "How did Maya astronomers track Venus to link two calendars?",
             "focusClue": "How did Maya astronomers track Venus to link two calendars?",
             "dates": "Venus & Calendars",
@@ -2510,7 +2484,7 @@ window.UNIT_DATA = {
           "dates": "Maya Hieroglyphs",
           "para_ref": "[3.1]",
           "paraRef": "[3.1]",
-          "prose_hash": "716ff455c6",
+          "prose_hash": "82b26422bb",
           "theme": "Maya Hieroglyphs"
         },
         {
@@ -2540,7 +2514,7 @@ window.UNIT_DATA = {
           "dates": "Base-20 & Zero",
           "para_ref": "[3.3]",
           "paraRef": "[3.3]",
-          "prose_hash": "addca19274",
+          "prose_hash": "32fd4214f2",
           "theme": "Base-20 & Zero"
         },
         {
@@ -2570,7 +2544,7 @@ window.UNIT_DATA = {
           "dates": "Venus & Calendars",
           "para_ref": "[3.5]",
           "paraRef": "[3.5]",
-          "prose_hash": "c7c3d8d503",
+          "prose_hash": "84f7c228ef",
           "theme": "Venus & Calendars"
         }
       ],
@@ -2695,12 +2669,12 @@ window.UNIT_DATA = {
           "options": [
             "Rolled parchment scrolls woven from spun sheep wool and goat hair",
             "Heavy wet river-clay tablets stamped with wedges and baked in kilns",
-            "Codices made from fig bark smoothed with lime paste",
+            "Codices made from inner fig-tree bark coated with white lime paste",
             "Stitched modern notebooks printed on machine-rolled wood-pulp paper"
           ],
           "correct": 2,
-          "answer": "Codices made from fig bark smoothed with lime paste",
-          "a": "Codices made from fig bark smoothed with lime paste",
+          "answer": "Codices made from inner fig-tree bark coated with white lime paste",
+          "a": "Codices made from inner fig-tree bark coated with white lime paste",
           "explanation": "Scribes beat inner fig-tree bark flat, coated it in smooth white lime paste, and folded codices like an accordion."
         },
         {
@@ -2711,11 +2685,11 @@ window.UNIT_DATA = {
             "Iron nib pens",
             "Plastic markers",
             "Stiff horsehair brooms",
-            "Quill brushes"
+            "Fine turkey-quill brushes"
           ],
           "correct": 3,
-          "answer": "Quill brushes",
-          "a": "Quill brushes",
+          "answer": "Fine turkey-quill brushes",
+          "a": "Fine turkey-quill brushes",
           "explanation": "Royal Maya scribes painted delicate calligraphy and numbers using fine turkey-quill brushes."
         },
         {
@@ -2728,13 +2702,13 @@ window.UNIT_DATA = {
           "question": "How did hieroglyphic codices and base-20 maths both help Maya cities run smoothly?",
           "q": "How did hieroglyphic codices and base-20 maths both help Maya cities run smoothly?",
           "options": [
-            "Scribes painted bark books while base-20 counted cacao and shrines",
+            "Scribes recorded history while vertical numbers tallied cacao and pyramids",
             "Both used clumsy Roman numerals without any sign for zero",
             "Turkey-quill brushes carved 2,000 steps into Chichén Itzá’s observatory",
             "Codices banned traders from counting with pebble dots and bars"
           ],
-          "answer": "Scribes painted bark books while base-20 counted cacao and shrines",
-          "a": "Scribes painted bark books while base-20 counted cacao and shrines",
+          "answer": "Scribes recorded history while vertical numbers tallied cacao and pyramids",
+          "a": "Scribes recorded history while vertical numbers tallied cacao and pyramids",
           "explanation": "Combining 800 word-and-syllable glyphs with shell-dot-bar maths let scribes record royal reigns, tally market goods, and measure stone temples."
         },
         {
@@ -2775,11 +2749,11 @@ window.UNIT_DATA = {
             "Shell = 10, pebble dot = 5, wooden bar = 100",
             "Shell = 1, pebble dot = 0, wooden bar = 20",
             "Shell = 5, pebble dot = 10, wooden bar = 0",
-            "Shell = 0, dot = 1, wooden bar = 5"
+            "Shell = 0, pebble dot = 1, wooden bar = 5"
           ],
           "correct": 3,
-          "answer": "Shell = 0, dot = 1, wooden bar = 5",
-          "a": "Shell = 0, dot = 1, wooden bar = 5",
+          "answer": "Shell = 0, pebble dot = 1, wooden bar = 5",
+          "a": "Shell = 0, pebble dot = 1, wooden bar = 5",
           "explanation": "Using just a shell (0), a pebble dot (1), and a wooden bar (5), scribes could write any sum!"
         },
         {
@@ -2802,14 +2776,14 @@ window.UNIT_DATA = {
           "question": "How did base-20 maths help practical workers in Maya cities every day?",
           "q": "How did base-20 maths help practical workers in Maya cities every day?",
           "options": [
-            "Shoppers counted cacao beans fast and builders measured tall shrines",
+            "Traders tallied cacao beans swiftly and architects measured giant pyramids accurately",
             "Sailors steered steam-powered iron submarines safely across the stormy Atlantic Ocean",
             "Village blacksmiths weighed heavy steel horseshoes and iron ploughshares on metal scales",
             "Country millers timed spinning wind-powered flour mills across windy highland valleys"
           ],
           "correct": 0,
-          "answer": "Shoppers counted cacao beans fast and builders measured tall shrines",
-          "a": "Shoppers counted cacao beans fast and builders measured tall shrines",
+          "answer": "Traders tallied cacao beans swiftly and architects measured giant pyramids accurately",
+          "a": "Traders tallied cacao beans swiftly and architects measured giant pyramids accurately",
           "explanation": "Market traders used shell-dot-bar sums to count cacao beans while architects planned precise stone pyramids."
         },
         {
@@ -2820,11 +2794,11 @@ window.UNIT_DATA = {
             "A deep underground limestone mine dug to extract sea salt",
             "A sheltered stone sea harbour built for tall wooden ships",
             "A royal stepped-stone kitchen built for roasting sacred maize",
-            "A round stone sky tower lined up with Venus"
+            "A round stone astronomical observatory aligned with Venus"
           ],
           "correct": 3,
-          "answer": "A round stone sky tower lined up with Venus",
-          "a": "A round stone sky tower lined up with Venus",
+          "answer": "A round stone astronomical observatory aligned with Venus",
+          "a": "A round stone astronomical observatory aligned with Venus",
           "explanation": "Priests climbed the round stone dome of El Caracol to sight bright Venus through narrow viewing windows."
         },
         {
@@ -2853,12 +2827,12 @@ window.UNIT_DATA = {
           "options": [
             "A 100-day calendar",
             "A 52-day calendar",
-            "A 260-day sacred feast and name calendar",
+            "A 260-day sacred calendar",
             "A 500-day calendar"
           ],
           "correct": 2,
-          "answer": "A 260-day sacred feast and name calendar",
-          "a": "A 260-day sacred feast and name calendar",
+          "answer": "A 260-day sacred calendar",
+          "a": "A 260-day sacred calendar",
           "explanation": "The 260-day sacred Tzolk'in calendar guided holy ceremonies, offerings, and lucky baby names."
         },
         {
@@ -2866,14 +2840,14 @@ window.UNIT_DATA = {
           "question": "What did the 365-day solar Haab' calendar guide across Maya communities?",
           "q": "What did the 365-day solar Haab' calendar guide across Maya communities?",
           "options": [
-            "Corn planting and harvest seasons",
+            "Maize planting and harvest seasons",
             "Train timetables between cities",
             "Ocean tides in Europe",
             "Iron-mining shifts in winter"
           ],
           "correct": 0,
-          "answer": "Corn planting and harvest seasons",
-          "a": "Corn planting and harvest seasons",
+          "answer": "Maize planting and harvest seasons",
+          "a": "Maize planting and harvest seasons",
           "explanation": "Matching the 365-day solar year, the Haab' calendar told Maya farmers when to plant and harvest maize."
         },
         {
@@ -3062,8 +3036,7 @@ window.UNIT_DATA = {
           "block_index": 3,
           "teacher_guidance": "Connects Maya storytelling with the precise naked-eye tracking of the planet Venus recorded in Maya bark-paper codices and observatories."
         }
-      ],
-      "narrative_audio_pending": true
+      ]
     },
     {
       "id": "lesson_4",
@@ -3174,7 +3147,7 @@ window.UNIT_DATA = {
           {
             "stage": 1,
             "question": "What name do historians give Maya accordion-folded books, and what were their pages made from?",
-            "answer": "Codices made from fig bark smoothed with lime paste",
+            "answer": "Codices made from inner fig-tree bark coated with white lime paste",
             "explanation": "Scribes beat inner fig-tree bark flat, coated it in smooth white lime paste, and folded codices like an accordion."
           },
           {
@@ -3186,19 +3159,19 @@ window.UNIT_DATA = {
           {
             "stage": 2,
             "question": "In Maya base-20 maths, what number values did a shell, a pebble dot, and a wooden bar stand for?",
-            "answer": "Shell = 0, dot = 1, wooden bar = 5",
+            "answer": "Shell = 0, pebble dot = 1, wooden bar = 5",
             "explanation": "Using just a shell (0), a pebble dot (1), and a wooden bar (5), scribes could write any sum!"
           },
           {
             "stage": 3,
             "question": "What was \"El Caracol\" at the Maya city of Chichén Itzá?",
-            "answer": "A round stone sky tower lined up with Venus",
+            "answer": "A round stone astronomical observatory aligned with Venus",
             "explanation": "Priests climbed the round stone dome of El Caracol to sight bright Venus through narrow viewing windows."
           },
           {
             "stage": 3,
             "question": "How long was the sacred Maya Tzolk'in calendar used for festivals and lucky names?",
-            "answer": "A 260-day sacred feast and name calendar",
+            "answer": "A 260-day sacred calendar",
             "explanation": "The 260-day sacred Tzolk'in calendar guided holy ceremonies, offerings, and lucky baby names."
           },
           {
@@ -3211,7 +3184,7 @@ window.UNIT_DATA = {
             "stage": 1,
             "tier": "schema",
             "question": "How did hieroglyphic codices and base-20 maths both help Maya cities run smoothly?",
-            "answer": "Scribes painted bark books while base-20 counted cacao and shrines",
+            "answer": "Scribes recorded history while vertical numbers tallied cacao and pyramids",
             "explanation": "Combining 800 word-and-syllable glyphs with shell-dot-bar maths let scribes record royal reigns, tally market goods, and measure stone temples."
           },
           {
@@ -3265,8 +3238,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Limewater Maize, Stone Metates & Frothy Cacao",
-          "text": "<span class=\"para-ref\">[4.1]</span> Each Maya dawn began with stone grain grinding. Cooks soaked dried corn kernels in warm limewater overnight. That smart **nixtamal** wash unlocked food strength keeping families well. Kneeling at stone metates, cooks crushed soft corn into dough.<br><br><span class=\"para-ref\">[4.2]</span> Bakers cooked flat **tortillas** on clay pans and steamed tamales in husks. Farmers picked ripe **cacao** pods and roasted bitter beans. Servers poured tall cups of frothy cacao spiced with chilli and sweet honey!",
-          "content": "<span class=\"para-ref\">[4.1]</span> Each Maya dawn began with stone grain grinding. Cooks soaked dried corn kernels in warm limewater overnight. That smart **nixtamal** wash unlocked food strength keeping families well. Kneeling at stone metates, cooks crushed soft corn into dough.<br><br><span class=\"para-ref\">[4.2]</span> Bakers cooked flat **tortillas** on clay pans and steamed tamales in husks. Farmers picked ripe **cacao** pods and roasted bitter beans. Servers poured tall cups of frothy cacao spiced with chilli and sweet honey!",
+          "text": "<span class=\"para-ref\">[4.1]</span> Every Maya morning began before dawn with the crunch of grinding stones. Cooks soaked dried maize kernels overnight in limewater to soften tough skins. This clever **nixtamal** soaking unlocked vital nutrients that kept families strong. Kneeling at a volcanic stone **metate** [meh-TAH-tay], cooks crushed corn into smooth dough.<br><br><span class=\"para-ref\">[4.2]</span> Families baked flat **tortillas** on clay griddles or steamed tamales in husks. Growers also picked ripe **cacao** [kuh-KOW] pods and roasted the bitter seeds inside. Servers poured cacao from tall vases, whipping frothy drinks spiced with chilli and honey!",
+          "content": "<span class=\"para-ref\">[4.1]</span> Every Maya morning began before dawn with the crunch of grinding stones. Cooks soaked dried maize kernels overnight in limewater to soften tough skins. This clever **nixtamal** soaking unlocked vital nutrients that kept families strong. Kneeling at a volcanic stone **metate** [meh-TAH-tay], cooks crushed corn into smooth dough.<br><br><span class=\"para-ref\">[4.2]</span> Families baked flat **tortillas** on clay griddles or steamed tamales in husks. Growers also picked ripe **cacao** [kuh-KOW] pods and roasted the bitter seeds inside. Servers poured cacao from tall vases, whipping frothy drinks spiced with chilli and honey!",
           "image": "/units/ks2_maya_civilisation/assets/stone_metate_maize_grinding_troughs.jpg",
           "image_alt": "Volcanic stone metate grinding troughs and rolling hand-stones used by Maya cooks to crush soaked maize into dough",
           "caption": "Volcanic stone metates and rolling hand-stones used every morning to grind lime-soaked maize kernels into soft dough.",
@@ -3299,8 +3272,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "Cacao Bean Money, Obsidian Blades & Jade Trade",
-          "text": "<span class=\"para-ref\">[4.3]</span> Shaded Maya squares buzzed with folk using dried **cacao beans** like coins. Ten beans bought a plump rabbit, and a hundred bought a turkey! Cheats sometimes packed shells with wet clay, so market judges checked beans hard.<br><br><span class=\"para-ref\">[4.4]</span> Maya lands had zero pack horses, oxen, or wheeled carts. Strong **porters** hauled heavy loads using head straps along raised roads. Canoes paddled salt, cloth, and bright feathers while hill traders sold black **obsidian** knives and jade.",
-          "content": "<span class=\"para-ref\">[4.3]</span> Shaded Maya squares buzzed with folk using dried **cacao beans** like coins. Ten beans bought a plump rabbit, and a hundred bought a turkey! Cheats sometimes packed shells with wet clay, so market judges checked beans hard.<br><br><span class=\"para-ref\">[4.4]</span> Maya lands had zero pack horses, oxen, or wheeled carts. Strong **porters** hauled heavy loads using head straps along raised roads. Canoes paddled salt, cloth, and bright feathers while hill traders sold black **obsidian** knives and jade.",
+          "text": "<span class=\"para-ref\">[4.3]</span> Busy Maya plazas hummed with shaded markets where dried **cacao beans** worked as cash. Ten cacao beans bought a plump rabbit, while one hundred bought a turkey! Cheats sometimes filled empty bean shells with wet clay. Sharp-eyed market judges checked beans carefully.<br><br><span class=\"para-ref\">[4.4]</span> Mesoamerica had no pack horses, oxen, or wheeled carts for heavy loads. Strong human **porters** carried heavy packs along stone causeways using forehead straps. Dugout canoes paddled salt, cotton, and quetzal feathers, while highland merchants traded black **obsidian** blades and green jade.",
+          "content": "<span class=\"para-ref\">[4.3]</span> Busy Maya plazas hummed with shaded markets where dried **cacao beans** worked as cash. Ten cacao beans bought a plump rabbit, while one hundred bought a turkey! Cheats sometimes filled empty bean shells with wet clay. Sharp-eyed market judges checked beans carefully.<br><br><span class=\"para-ref\">[4.4]</span> Mesoamerica had no pack horses, oxen, or wheeled carts for heavy loads. Strong human **porters** carried heavy packs along stone causeways using forehead straps. Dugout canoes paddled salt, cotton, and quetzal feathers, while highland merchants traded black **obsidian** blades and green jade.",
           "image": "/units/ks2_maya_civilisation/assets/maya_jade_royal_earflares.jpg",
           "image_alt": "Pair of polished bright green Classic Maya jade royal earflare ornaments",
           "caption": "Polished green jade earflares worn by Classic Maya rulers — traded across hundreds of miles without horses or carts.",
@@ -3333,8 +3306,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "Roaring Stone Ballcourts & Sacred Pok-ta-Pok",
-          "text": "<span class=\"para-ref\">[4.5]</span> Next to tall shrines sat sloping stone courts for Maya **Pok-ta-Pok**. Carved bird heads watched two teams chase a solid **rubber ball**. Weighing four kilos, that hard bouncing ball easily bruised ribs!<br><br><span class=\"para-ref\">[4.6]</span> Players strapped thick leather **hip yokes** round their waists cleanly. Hands and feet could never touch the ball. Athletes dived low to bounce balls off hips towards high stone rings, praising gods of sun and rain!",
-          "content": "<span class=\"para-ref\">[4.5]</span> Next to tall shrines sat sloping stone courts for Maya **Pok-ta-Pok**. Carved bird heads watched two teams chase a solid **rubber ball**. Weighing four kilos, that hard bouncing ball easily bruised ribs!<br><br><span class=\"para-ref\">[4.6]</span> Players strapped thick leather **hip yokes** round their waists cleanly. Hands and feet could never touch the ball. Athletes dived low to bounce balls off hips towards high stone rings, praising gods of sun and rain!",
+          "text": "<span class=\"para-ref\">[4.5]</span> Beside tall pyramids stood sloping limestone ballcourts for sacred **Pok-ta-Pok** [pok-tah-POK] matches. Carved scarlet macaw heads watched two Maya teams chase a solid **rubber ball**. Weighing up to four kilograms, that fast bouncing ball could easily bruise ribs!<br><br><span class=\"para-ref\">[4.6]</span> Athletes strapped thick leather-and-wood **hip yokes** tightly around their waists for safety. Touching the ball with hands or feet broke strict ballcourt rules. Players dived low to bounce the ball off padded hips towards high stone rings. Every match honoured the gods of sun and rain!",
+          "content": "<span class=\"para-ref\">[4.5]</span> Beside tall pyramids stood sloping limestone ballcourts for sacred **Pok-ta-Pok** [pok-tah-POK] matches. Carved scarlet macaw heads watched two Maya teams chase a solid **rubber ball**. Weighing up to four kilograms, that fast bouncing ball could easily bruise ribs!<br><br><span class=\"para-ref\">[4.6]</span> Athletes strapped thick leather-and-wood **hip yokes** tightly around their waists for safety. Touching the ball with hands or feet broke strict ballcourt rules. Players dived low to bounce the ball off padded hips towards high stone rings. Every match honoured the gods of sun and rain!",
           "image": "/units/ks2_maya_civilisation/assets/copan_ballcourt_macaw_marker.jpg",
           "image_alt": "Carved stone scarlet macaw head marker beside the sloping walls of the Classic Maya ballcourt at Copán",
           "caption": "Carved stone scarlet macaw marker beside the sloping limestone ballcourt at Copán, where Maya crowds watched Pok-ta-Pok.",
@@ -3444,7 +3417,7 @@ window.UNIT_DATA = {
             "trigger": "Cooks soaked maize in limewater, ground dough on stone metates for tortillas, and whipped chilli-spiced cacao.",
             "connective": "Surplus cacao beans and lowland harvests fuelled busy markets across every Maya plaza.",
             "question": "How did Maya kitchens turn maize and cacao into daily meals and royal drinks?",
-            "prose_hash": "3bb0c2bf00",
+            "prose_hash": "7ed15d96d7",
             "questionHeading": "How did Maya kitchens turn maize and cacao into daily meals and royal drinks?",
             "focusClue": "How did Maya kitchens turn maize and cacao into daily meals and royal drinks?",
             "dates": "Daily Maize & Cacao",
@@ -3461,7 +3434,7 @@ window.UNIT_DATA = {
             "trigger": "Without horses or carts, porters and river canoes traded volcanic obsidian, green jade, salt, and cacao-bean money.",
             "connective": "Bustling market days gathered crowds right beside the city’s grand stone ballcourt.",
             "question": "How did Maya merchants trade valuable goods without pack animals or coins?",
-            "prose_hash": "c2ec524ef8",
+            "prose_hash": "5801364b17",
             "questionHeading": "How did Maya merchants trade valuable goods without pack animals or coins?",
             "focusClue": "How did Maya merchants trade valuable goods without pack animals or coins?",
             "dates": "Trade & Currency",
@@ -3478,7 +3451,7 @@ window.UNIT_DATA = {
             "trigger": "Wearing thick hip yokes, athletes bounced a heavy rubber ball without hands or feet towards high stone rings.",
             "connective": "Connected everyday sport directly to sacred stories of Maya gods and the underworld.",
             "question": "How was Pok-ta-Pok played, and why was it sacred to the Maya?",
-            "prose_hash": "4c1326f283",
+            "prose_hash": "7c326ceee6",
             "questionHeading": "How was Pok-ta-Pok played, and why was it sacred to the Maya?",
             "focusClue": "How was Pok-ta-Pok played, and why was it sacred to the Maya?",
             "dates": "Sacred Pok-ta-Pok",
@@ -3515,7 +3488,7 @@ window.UNIT_DATA = {
           "dates": "Daily Maize & Cacao",
           "para_ref": "[4.1]",
           "paraRef": "[4.1]",
-          "prose_hash": "3bb0c2bf00",
+          "prose_hash": "7ed15d96d7",
           "theme": "Daily Maize & Cacao"
         },
         {
@@ -3545,7 +3518,7 @@ window.UNIT_DATA = {
           "dates": "Trade & Currency",
           "para_ref": "[4.3]",
           "paraRef": "[4.3]",
-          "prose_hash": "c2ec524ef8",
+          "prose_hash": "5801364b17",
           "theme": "Trade & Currency"
         },
         {
@@ -3575,7 +3548,7 @@ window.UNIT_DATA = {
           "dates": "Sacred Pok-ta-Pok",
           "para_ref": "[4.5]",
           "paraRef": "[4.5]",
-          "prose_hash": "4c1326f283",
+          "prose_hash": "7c326ceee6",
           "theme": "Sacred Pok-ta-Pok"
         }
       ],
@@ -3670,12 +3643,12 @@ window.UNIT_DATA = {
           "options": [
             "To harden the dried maize kernels into shiny yellow beads for jewellery",
             "To freeze the fresh corn cobs solid before long highland journeys",
-            "To soften skins and unlock food strength for dough",
+            "To soften tough skins and unlock vital nutrients for dough",
             "To brew bright turquoise dye for colouring woven cotton robes"
           ],
           "correct": 2,
-          "answer": "To soften skins and unlock food strength for dough",
-          "a": "To soften skins and unlock food strength for dough",
+          "answer": "To soften tough skins and unlock vital nutrients for dough",
+          "a": "To soften tough skins and unlock vital nutrients for dough",
           "explanation": "Nixtamal soaking in limewater loosened tough corn skins and unlocked extra vitamins that kept families healthy."
         },
         {
@@ -3699,13 +3672,13 @@ window.UNIT_DATA = {
           "q": "Which everyday foods did Maya families make from fresh maize dough?",
           "options": [
             "Crusty wheat loaves baked in brick ovens and sweet oat biscuits",
-            "Flat tortillas on clay pans and steamed tamales in husks",
+            "Flat tortillas baked on clay griddles and steamed tamales in husks",
             "Boiled white rice noodles and thick barley cakes cooked in iron pans",
             "Salty fried potato crisps and baked cow-cheese pies for markets"
           ],
           "correct": 1,
-          "answer": "Flat tortillas on clay pans and steamed tamales in husks",
-          "a": "Flat tortillas on clay pans and steamed tamales in husks",
+          "answer": "Flat tortillas baked on clay griddles and steamed tamales in husks",
+          "a": "Flat tortillas baked on clay griddles and steamed tamales in husks",
           "explanation": "Maize dough was patted into flat tortillas on clay griddles or steamed inside husks as tasty tamales!"
         },
         {
@@ -3733,13 +3706,13 @@ window.UNIT_DATA = {
           "question": "Why were roasted bitter beans valued in both kitchens and busy plaza markets?",
           "q": "Why were roasted bitter beans valued in both kitchens and busy plaza markets?",
           "options": [
-            "Folk drank frothy cacao spiced with honey and spent dried beans like coins",
+            "Market traders used seeds as cash while cooks whipped frothy drinks",
             "Cacao trees grew only inside dark limestone caves beside ballcourts",
             "Human porters used bitter husks to soften tough maize dough",
             "Cheats melted green jade into bean pods to buy turkeys"
           ],
-          "answer": "Folk drank frothy cacao spiced with honey and spent dried beans like coins",
-          "a": "Folk drank frothy cacao spiced with honey and spent dried beans like coins",
+          "answer": "Market traders used seeds as cash while cooks whipped frothy drinks",
+          "a": "Market traders used seeds as cash while cooks whipped frothy drinks",
           "explanation": "Cacao served a dual role: dried beans acted as everyday market money, while roasted beans whipped into frothy spiced drinks for feasts."
         },
         {
@@ -3795,11 +3768,11 @@ window.UNIT_DATA = {
             "Loaded onto tall camel caravans marching across dry highland deserts",
             "Hauled on noisy iron steam trains chugging through stone mountain tunnels",
             "Pulled in heavy four-wheeled wooden wagons by teams of highland elephants",
-            "Strong porters with head straps and canoes along raised roads"
+            "Carried by human porters with forehead straps and paddled in dugout canoes"
           ],
           "correct": 3,
-          "answer": "Strong porters with head straps and canoes along raised roads",
-          "a": "Strong porters with head straps and canoes along raised roads",
+          "answer": "Carried by human porters with forehead straps and paddled in dugout canoes",
+          "a": "Carried by human porters with forehead straps and paddled in dugout canoes",
           "explanation": "Porters walked stone causeways using forehead straps while dugout canoes paddled rivers and coasts."
         },
         {
@@ -3809,12 +3782,12 @@ window.UNIT_DATA = {
           "options": [
             "Sea salt and whalebone",
             "Iron ploughs and sheep wool",
-            "Black obsidian knives and green jade",
+            "Black volcanic obsidian blades and green jade",
             "Clear glass window panes and silk rugs"
           ],
           "correct": 2,
-          "answer": "Black obsidian knives and green jade",
-          "a": "Black obsidian knives and green jade",
+          "answer": "Black volcanic obsidian blades and green jade",
+          "a": "Black volcanic obsidian blades and green jade",
           "explanation": "Highland traders supplied razor-sharp volcanic obsidian blades and precious green jade for royal ornaments."
         },
         {
@@ -3838,13 +3811,13 @@ window.UNIT_DATA = {
           "q": "Roughly how heavy was the solid bouncing rubber ball used in the sacred team game?",
           "options": [
             "Light as a table-tennis ball",
-            "Four kilograms",
+            "Up to four kilograms",
             "Fifty kilograms of solid stone",
             "Filled with air and feathers"
           ],
           "correct": 1,
-          "answer": "Four kilograms",
-          "a": "Four kilograms",
+          "answer": "Up to four kilograms",
+          "a": "Up to four kilograms",
           "explanation": "Made from tree rubber latex, the solid bouncing ball weighed up to four kilograms and could bruise ribs!"
         },
         {
@@ -3855,11 +3828,11 @@ window.UNIT_DATA = {
             "To carry emergency dried maize snacks and gourds of fresh water during long matches",
             "To help players float upright whenever courts flooded from deep cenotes",
             "To hold heavy iron broadswords and wooden shields ready for royal battles",
-            "To guard ribs and bounce the ball without hands or feet"
+            "To protect their ribs and bounce the heavy rubber ball without hands or feet"
           ],
           "correct": 3,
-          "answer": "To guard ribs and bounce the ball without hands or feet",
-          "a": "To guard ribs and bounce the ball without hands or feet",
+          "answer": "To protect their ribs and bounce the heavy rubber ball without hands or feet",
+          "a": "To protect their ribs and bounce the heavy rubber ball without hands or feet",
           "explanation": "Touching the ball with hands or feet broke the rules, so players slammed it off padded hip yokes!"
         },
         {
@@ -3872,13 +3845,13 @@ window.UNIT_DATA = {
           "question": "What do human porter packs and padded hip yokes show about Maya resourcefulness?",
           "q": "What do human porter packs and padded hip yokes show about Maya resourcefulness?",
           "options": [
-            "With zero horses or carts, porters and canoes hauled goods cleanly",
+            "Without horses or wheeled carts, porters and canoes moved goods",
             "Pack oxen carried solid rubber balls along stone highland causeways",
             "Athletes wore green jade crowns to catch balls with their hands",
             "Dugout canoes banned obsidian blades from reaching lowland stone ballcourts"
           ],
-          "answer": "With zero horses or carts, porters and canoes hauled goods cleanly",
-          "a": "With zero horses or carts, porters and canoes hauled goods cleanly",
+          "answer": "Without horses or wheeled carts, porters and canoes moved goods",
+          "a": "Without horses or wheeled carts, porters and canoes moved goods",
           "explanation": "With no pack animals or wheeled carts, Maya merchants used forehead straps and dugout canoes, while athletes engineered padded yokes for fast rubber balls."
         },
         {
@@ -3886,14 +3859,14 @@ window.UNIT_DATA = {
           "question": "What deeper meaning did fierce ballcourt matches hold for Maya watchers?",
           "q": "What deeper meaning did fierce ballcourt matches hold for Maya watchers?",
           "options": [
-            "Athletes praised the gods of sun and rain",
+            "Every match was a sacred ceremony honouring the gods of sun and rain",
             "Match winners were always sent sailing across the Atlantic Ocean",
             "It was only a playground game for five-year-olds",
             "It decided how many coins to mint in iron furnaces"
           ],
           "correct": 0,
-          "answer": "Athletes praised the gods of sun and rain",
-          "a": "Athletes praised the gods of sun and rain",
+          "answer": "Every match was a sacred ceremony honouring the gods of sun and rain",
+          "a": "Every match was a sacred ceremony honouring the gods of sun and rain",
           "explanation": "Built right beside step-pyramids, Pok-ta-Pok courts linked athletic skill to honouring Maya gods."
         }
       ],
@@ -4073,8 +4046,7 @@ window.UNIT_DATA = {
           "block_index": 2,
           "teacher_guidance": "Explains how tropical cacao trees grow pods filled with beans that must be harvested, fermented, dried, and roasted to make chocolate."
         }
-      ],
-      "narrative_audio_pending": true
+      ]
     },
     {
       "id": "lesson_5",
@@ -4179,7 +4151,7 @@ window.UNIT_DATA = {
           {
             "stage": 1,
             "question": "Which everyday foods did Maya families make from fresh maize dough?",
-            "answer": "Flat tortillas on clay pans and steamed tamales in husks",
+            "answer": "Flat tortillas baked on clay griddles and steamed tamales in husks",
             "explanation": "Maize dough was patted into flat tortillas on clay griddles or steamed inside husks as tasty tamales!"
           },
           {
@@ -4197,20 +4169,14 @@ window.UNIT_DATA = {
           {
             "stage": 3,
             "question": "Roughly how heavy was the solid bouncing rubber ball used in the sacred team game?",
-            "answer": "Four kilograms",
+            "answer": "Up to four kilograms",
             "explanation": "Made from tree rubber latex, the solid bouncing ball weighed up to four kilograms and could bruise ribs!"
           },
           {
             "stage": 1,
             "question": "Why did Maya cooks soak dried maize kernels overnight in warm limewater (nixtamal)?",
-            "answer": "To soften skins and unlock food strength for dough",
+            "answer": "To soften tough skins and unlock vital nutrients for dough",
             "explanation": "Nixtamal soaking in limewater loosened tough corn skins and unlocked extra vitamins that kept families healthy."
-          },
-          {
-            "stage": 1,
-            "question": "How did royal Maya servers prepare and flavour frothy cacao drinks?",
-            "answer": "Poured from tall vases for foam and spiced with chilli and honey",
-            "explanation": "Royal servers poured roasted cacao from tall cylinder vases to whip thick foam spiced with chilli and wild honey!"
           },
           {
             "stage": 2,
@@ -4221,14 +4187,21 @@ window.UNIT_DATA = {
           {
             "stage": 3,
             "question": "Why did athletes strap thick leather-and-wood hip yokes around their waists?",
-            "answer": "To guard ribs and bounce the ball without hands or feet",
+            "answer": "To protect their ribs and bounce the heavy rubber ball without hands or feet",
             "explanation": "Touching the ball with hands or feet broke the rules, so players slammed it off padded hip yokes!"
+          },
+          {
+            "stage": 1,
+            "tier": "schema",
+            "question": "Why were roasted bitter beans valued in both kitchens and busy plaza markets?",
+            "answer": "Market traders used seeds as cash while cooks whipped frothy drinks",
+            "explanation": "Cacao served a dual role: dried beans acted as everyday market money, while roasted beans whipped into frothy spiced drinks for feasts."
           },
           {
             "stage": 3,
             "tier": "schema",
             "question": "What do human porter packs and padded hip yokes show about Maya resourcefulness?",
-            "answer": "With zero horses or carts, porters and canoes hauled goods cleanly",
+            "answer": "Without horses or wheeled carts, porters and canoes moved goods",
             "explanation": "With no pack animals or wheeled carts, Maya merchants used forehead straps and dugout canoes, while athletes engineered padded yokes for fast rubber balls."
           }
         ]
@@ -4275,8 +4248,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Maize-Dough Humans, Xibalba & Rain God Chaac",
-          "text": "<span class=\"para-ref\">[5.1]</span> Old Maya stories lived on inside a sacred book named the **Popol Vuh**. First, gods made mud folk who melted in rain. Next, wood folk walked yet forgot thanks! At last, gods shaped yellow and white **maize dough** into thankful humans.<br><br><span class=\"para-ref\">[5.2]</span> In another tale, Hero Twins beat dark lords of **Xibalba** at ballgame, helping corn grow. Priests walked into caves and cenotes linked to Xibalba, burning sweet resin for rain god **Chaac**.",
-          "content": "<span class=\"para-ref\">[5.1]</span> Old Maya stories lived on inside a sacred book named the **Popol Vuh**. First, gods made mud folk who melted in rain. Next, wood folk walked yet forgot thanks! At last, gods shaped yellow and white **maize dough** into thankful humans.<br><br><span class=\"para-ref\">[5.2]</span> In another tale, Hero Twins beat dark lords of **Xibalba** at ballgame, helping corn grow. Priests walked into caves and cenotes linked to Xibalba, burning sweet resin for rain god **Chaac**.",
+          "text": "<span class=\"para-ref\">[5.1]</span> Sacred Maya stories survived in a creation book called the **Popol Vuh** [poh-POHL VOO]. First, the gods shaped mud humans, yet they crumbled in rain. Next, wooden people walked, yet forgot to thank their makers! Finally, the gods kneaded yellow and white **maize dough** into grateful humans.<br><br><span class=\"para-ref\">[5.2]</span> In another tale, the Hero Twins beat the lords of **Xibalba** [shee-bal-BAH] at Pok-ta-Pok! Their win helped the Maize God rise like sprouting corn. Priests entered deep caves and cenotes — seen as doorways to Xibalba — burning copal resin for rain god **Chaac** [CHAHK].",
+          "content": "<span class=\"para-ref\">[5.1]</span> Sacred Maya stories survived in a creation book called the **Popol Vuh** [poh-POHL VOO]. First, the gods shaped mud humans, yet they crumbled in rain. Next, wooden people walked, yet forgot to thank their makers! Finally, the gods kneaded yellow and white **maize dough** into grateful humans.<br><br><span class=\"para-ref\">[5.2]</span> In another tale, the Hero Twins beat the lords of **Xibalba** [shee-bal-BAH] at Pok-ta-Pok! Their win helped the Maize God rise like sprouting corn. Priests entered deep caves and cenotes — seen as doorways to Xibalba — burning copal resin for rain god **Chaac** [CHAHK].",
           "image": "/units/ks2_maya_civilisation/assets/kabah_codz_poop_chaac_rain_masks.jpg",
           "image_alt": "Wall of repeating carved stone masks with hooked noses representing the Maya rain god Chaac at Kabah in Yucatán",
           "caption": "Carved stone masks of long-nosed rain god Chaac covering the palace wall at Kabah in dry northern Yucatán.",
@@ -4309,8 +4282,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "El Castillo — A 365-Day Calendar Carved in Stone",
-          "text": "<span class=\"para-ref\">[5.3]</span> Every Maya temple tied Earth, sky, and time cleanly together. At Chichén Itzá, builders raised a grand stepped shrine called **El Castillo**. Built for serpent god **Kukulkan**, four steep stairs hold ninety-one steps each.<br><br><span class=\"para-ref\">[5.4]</span> Times ninety-one steps by four sides and add one top floor: **365**! Wise builders cut one giant stone year counting every sun day. Priests climbed up to read stars and call corn planting across the square.",
-          "content": "<span class=\"para-ref\">[5.3]</span> Every Maya temple tied Earth, sky, and time cleanly together. At Chichén Itzá, builders raised a grand stepped shrine called **El Castillo**. Built for serpent god **Kukulkan**, four steep stairs hold ninety-one steps each.<br><br><span class=\"para-ref\">[5.4]</span> Times ninety-one steps by four sides and add one top floor: **365**! Wise builders cut one giant stone year counting every sun day. Priests climbed up to read stars and call corn planting across the square.",
+          "text": "<span class=\"para-ref\">[5.3]</span> Every Maya temple linked Earth, sky, and the calendar together. At northern Chichén Itzá, royal builders raised a great step-pyramid nicknamed **El Castillo**. Dedicated to the feathered serpent god **Kukulkan** [koo-kool-KAHN], its four steep staircases hold ninety-one stone steps each.<br><br><span class=\"para-ref\">[5.4]</span> Multiply ninety-one steps by four sides and add one top platform: **365**! Clever Maya architects carved a giant stone calendar matching every day of the solar year. Priests climbed those steep stairs to watch the stars. From the top, they announced maize planting dates across the plaza.",
+          "content": "<span class=\"para-ref\">[5.3]</span> Every Maya temple linked Earth, sky, and the calendar together. At northern Chichén Itzá, royal builders raised a great step-pyramid nicknamed **El Castillo**. Dedicated to the feathered serpent god **Kukulkan** [koo-kool-KAHN], its four steep staircases hold ninety-one stone steps each.<br><br><span class=\"para-ref\">[5.4]</span> Multiply ninety-one steps by four sides and add one top platform: **365**! Clever Maya architects carved a giant stone calendar matching every day of the solar year. Priests climbed those steep stairs to watch the stars. From the top, they announced maize planting dates across the plaza.",
           "image": "/units/ks2_maya_civilisation/assets/chichen_itza_equinox_serpent_shadow.jpg",
           "image_alt": "Seven sunlit triangles casting a wriggling serpent body shadow down the northern staircase of El Castillo at Chichén Itzá during the equinox",
           "caption": "Every spring and autumn equinox, afternoon sunlight casts seven triangles down El Castillo’s balustrade like a wriggling serpent!",
@@ -4343,8 +4316,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "Spring & Autumn Equinox: Kukulkan’s Sunlit Serpent Descends",
-          "text": "<span class=\"para-ref\">[5.5]</span> Twice each year on the spring and autumn **equinox**, day and night share equal hours. When late sun hits El Castillo's steps, a bright **serpent shadow** forms. Seven glowing shapes creep down the north stair wall.<br><br><span class=\"para-ref\">[5.6]</span> Below waits a stone head of **Kukulkan** with wide jaws! Crowds gasped as the sunlit snake slid down to Earth. Painters mixed blue indigo leaves with clay for bright **Maya Blue** gifts praising rains and harvests!",
-          "content": "<span class=\"para-ref\">[5.5]</span> Twice each year on the spring and autumn **equinox**, day and night share equal hours. When late sun hits El Castillo's steps, a bright **serpent shadow** forms. Seven glowing shapes creep down the north stair wall.<br><br><span class=\"para-ref\">[5.6]</span> Below waits a stone head of **Kukulkan** with wide jaws! Crowds gasped as the sunlit snake slid down to Earth. Painters mixed blue indigo leaves with clay for bright **Maya Blue** gifts praising rains and harvests!",
+          "text": "<span class=\"para-ref\">[5.5]</span> Twice each year, on the spring and autumn **equinox**, day and night last equal hours. As afternoon sunlight strikes El Castillo's nine terraces, a **serpent shadow** appears. Seven sunlit triangles ripple slowly down the northern staircase wall.<br><br><span class=\"para-ref\">[5.6]</span> At the bottom waits a carved stone head of **Kukulkan** with open jaws! Watchers gasped in awe as the sunlit snake seemed to glide down to Earth. Makers also heated indigo leaves with white clay for unfading **Maya Blue** gifts. Those festivals celebrated spring rains and autumn maize harvests!",
+          "content": "<span class=\"para-ref\">[5.5]</span> Twice each year, on the spring and autumn **equinox**, day and night last equal hours. As afternoon sunlight strikes El Castillo's nine terraces, a **serpent shadow** appears. Seven sunlit triangles ripple slowly down the northern staircase wall.<br><br><span class=\"para-ref\">[5.6]</span> At the bottom waits a carved stone head of **Kukulkan** with open jaws! Watchers gasped in awe as the sunlit snake seemed to glide down to Earth. Makers also heated indigo leaves with white clay for unfading **Maya Blue** gifts. Those festivals celebrated spring rains and autumn maize harvests!",
           "image": "/units/ks2_maya_civilisation/assets/kukulkan_feathered_serpent_head.jpg",
           "image_alt": "Carved limestone head of feathered serpent god Kukulkan with open jaws at the base of El Castillo at Chichén Itzá",
           "caption": "Carved stone head of Kukulkan waiting at the base of El Castillo, where the sunlit serpent shadow joins its jaws at equinox.",
@@ -4454,7 +4427,7 @@ window.UNIT_DATA = {
             "trigger": "The Popol Vuh told how gods shaped humans from maize dough, while priests honoured rain god Chaac in caves leading to Xibalba.",
             "connective": "Tracking Chaac’s rains for sacred maize inspired sky-aligned stone pyramids.",
             "question": "How did the Popol Vuh and rain god Chaac shape Maya worship?",
-            "prose_hash": "92134f16a6",
+            "prose_hash": "f85c7f839d",
             "questionHeading": "How did the Popol Vuh and rain god Chaac shape Maya worship?",
             "focusClue": "How did the Popol Vuh and rain god Chaac shape Maya worship?",
             "dates": "Creation & Rain Gods",
@@ -4468,16 +4441,15 @@ window.UNIT_DATA = {
             "title": "El Castillo’s 365 Solar Steps",
             "actor": "Chichén Itzá Architects & Astronomers",
             "tag": "🏛️ 365-STEP PYRAMID",
-            "trigger": "At Chichén Itzá, El Castillo's four 91-step stairs plus one top floor equal 365 sun days where priests read stars and called corn planting.",
+            "trigger": "Builders at Chichén Itzá gave El Castillo four 91-step staircases plus one top platform to match all 365 solar days.",
             "connective": "Clever terrace angles turned afternoon equinox sunlight into a moving temple spectacle.",
             "question": "How did Maya builders turn El Castillo into a 365-day calendar?",
-            "prose_hash": "53958c14f1",
+            "prose_hash": "403ae77bc2",
             "questionHeading": "How did Maya builders turn El Castillo into a 365-day calendar?",
             "focusClue": "How did Maya builders turn El Castillo into a 365-day calendar?",
             "dates": "El Castillo’s 365 Steps",
             "paraRef": "[5.3]",
-            "theme": "El Castillo’s 365 Steps",
-            "desc": "At Chichén Itzá, El Castillo's four 91-step stairs plus one top floor equal 365 sun days where priests read stars and called corn planting."
+            "theme": "El Castillo’s 365 Steps"
           },
           {
             "step": 3,
@@ -4489,7 +4461,7 @@ window.UNIT_DATA = {
             "trigger": "Every spring and autumn equinox, seven sunlit triangles slithered down El Castillo to join Kukulkan’s carved stone head.",
             "connective": "Marked the sacred rhythm of spring planting rains and autumn maize harvests.",
             "question": "What happened on El Castillo’s steps every spring and autumn equinox?",
-            "prose_hash": "fdc2d08a23",
+            "prose_hash": "d3a1eabf90",
             "questionHeading": "What happened on El Castillo’s steps every spring and autumn equinox?",
             "focusClue": "What happened on El Castillo’s steps every spring and autumn equinox?",
             "dates": "Equinox Serpent",
@@ -4526,7 +4498,7 @@ window.UNIT_DATA = {
           "dates": "Creation & Rain Gods",
           "para_ref": "[5.1]",
           "paraRef": "[5.1]",
-          "prose_hash": "92134f16a6",
+          "prose_hash": "f85c7f839d",
           "theme": "Creation & Rain Gods"
         },
         {
@@ -4556,7 +4528,7 @@ window.UNIT_DATA = {
           "dates": "El Castillo’s 365 Steps",
           "para_ref": "[5.3]",
           "paraRef": "[5.3]",
-          "prose_hash": "53958c14f1",
+          "prose_hash": "403ae77bc2",
           "theme": "El Castillo’s 365 Steps"
         },
         {
@@ -4586,7 +4558,7 @@ window.UNIT_DATA = {
           "dates": "Equinox Serpent",
           "para_ref": "[5.5]",
           "paraRef": "[5.5]",
-          "prose_hash": "fdc2d08a23",
+          "prose_hash": "d3a1eabf90",
           "theme": "Equinox Serpent"
         }
       ],
@@ -4694,14 +4666,14 @@ window.UNIT_DATA = {
           "question": "In the sacred creation book, what happened when the gods first tried making humans out of mud and wood?",
           "q": "In the sacred creation book, what happened when the gods first tried making humans out of mud and wood?",
           "options": [
-            "Mud folk melted in rain, and wood folk forgot thanks",
+            "Mud people crumbled in rain, and wooden people forgot to thank their makers",
             "Mud people grew wings and flew away, while wooden people sailed off in iron ships",
             "Both groups melted into solid gold statues and sank into cenote pools",
             "They swam across the ocean to Britain"
           ],
           "correct": 0,
-          "answer": "Mud folk melted in rain, and wood folk forgot thanks",
-          "a": "Mud folk melted in rain, and wood folk forgot thanks",
+          "answer": "Mud people crumbled in rain, and wooden people forgot to thank their makers",
+          "a": "Mud people crumbled in rain, and wooden people forgot to thank their makers",
           "explanation": "Mud humans washed away and wooden humans forgot the gods, so the gods tried a third sacred ingredient!"
         },
         {
@@ -4739,13 +4711,13 @@ window.UNIT_DATA = {
           "question": "Why did Maya priests enter deep limestone caves and cenotes burning sweet copal resin?",
           "q": "Why did Maya priests enter deep limestone caves and cenotes burning sweet copal resin?",
           "options": [
-            "Caves and cenotes linked to Xibalba for rain prayers",
+            "Caves and cenotes were doorways to Xibalba for rain prayers",
             "Deep limestone caves stored maize dough for winter feasts",
             "Priests hid turquoise pigment inside dark underwater rooms",
             "Hero Twins played ballcourt matches inside flooded caves"
           ],
-          "answer": "Caves and cenotes linked to Xibalba for rain prayers",
-          "a": "Caves and cenotes linked to Xibalba for rain prayers",
+          "answer": "Caves and cenotes were doorways to Xibalba for rain prayers",
+          "a": "Caves and cenotes were doorways to Xibalba for rain prayers",
           "explanation": "Seen as doorways to the watery underworld Xibalba, caves and cenotes were sacred places where priests burned copal resin for rain god Chaac."
         },
         {
@@ -4768,14 +4740,14 @@ window.UNIT_DATA = {
           "question": "How many steps sit on each of El Castillo's four staircases, and what do they total with the top platform?",
           "q": "How many steps sit on each of El Castillo's four staircases, and what do they total with the top platform?",
           "options": [
-            "Four stairs of ninety-one steps plus one top floor equal 365",
+            "Four staircases of ninety-one stone steps plus one top platform equal 365",
             "Four wide staircases of fifty stone steps plus one platform equal 201",
             "Four staircases of ten steps plus one top platform equal 41",
             "Four staircases of twenty steps plus one top platform equal 81"
           ],
           "correct": 0,
-          "answer": "Four stairs of ninety-one steps plus one top floor equal 365",
-          "a": "Four stairs of ninety-one steps plus one top floor equal 365",
+          "answer": "Four staircases of ninety-one stone steps plus one top platform equal 365",
+          "a": "Four staircases of ninety-one stone steps plus one top platform equal 365",
           "explanation": "Ninety-one steps times four sides equals 364, plus the top temple platform makes all 365 days of the solar year!"
         },
         {
@@ -4786,11 +4758,11 @@ window.UNIT_DATA = {
             "Because exactly 365 past rulers lived inside hidden limestone rooms below",
             "To measure the 365 miles of forest trails leading north to the Caribbean Sea",
             "Because the Maya base-20 number system could never count past 365",
-            "Builders cut one stone year counting every sun day"
+            "To turn the pyramid into a giant stone calendar matching the solar year"
           ],
           "correct": 3,
-          "answer": "Builders cut one stone year counting every sun day",
-          "a": "Builders cut one stone year counting every sun day",
+          "answer": "To turn the pyramid into a giant stone calendar matching the solar year",
+          "a": "To turn the pyramid into a giant stone calendar matching the solar year",
           "explanation": "El Castillo blended sacred temple design with solar astronomy to mark all 365 days of the year."
         },
         {
@@ -4803,13 +4775,13 @@ window.UNIT_DATA = {
           "question": "How did Maya beliefs about maize and rain shape the design of El Castillo?",
           "q": "How did Maya beliefs about maize and rain shape the design of El Castillo?",
           "options": [
-            "Cave rain prayers met 365 steps guiding corn planting",
+            "Prayers in caves met 365 steps guiding maize planting dates",
             "Priests closed stone temples whenever wooden people forgot to speak",
             "Four staircases of ninety steps counted every cacao bean harvested",
             "Chaac banned priests from watching bright stars atop pyramids"
           ],
-          "answer": "Cave rain prayers met 365 steps guiding corn planting",
-          "a": "Cave rain prayers met 365 steps guiding corn planting",
+          "answer": "Prayers in caves met 365 steps guiding maize planting dates",
+          "a": "Prayers in caves met 365 steps guiding maize planting dates",
           "explanation": "Just as Popol Vuh tales tied maize to survival and caves to Chaac’s rain, El Castillo’s 365 steps let priests announce maize planting dates."
         },
         {
@@ -4818,13 +4790,13 @@ window.UNIT_DATA = {
           "q": "Why did Maya priests climb steep temple pyramids like El Castillo throughout the year?",
           "options": [
             "To launch painted woven-cotton hot-air balloons across the morning sky",
-            "To read stars and call corn planting days",
+            "To watch the stars, lead offerings, and announce maize planting dates",
             "To spread damp cotton fishing nets out across high sunny limestone roofs",
             "To ring giant cast-iron church bells echoing out across surrounding valleys"
           ],
           "correct": 1,
-          "answer": "To read stars and call corn planting days",
-          "a": "To read stars and call corn planting days",
+          "answer": "To watch the stars, lead offerings, and announce maize planting dates",
+          "a": "To watch the stars, lead offerings, and announce maize planting dates",
           "explanation": "From high temple tops, priests read the sky and guided farming communities through planting and harvest rituals."
         },
         {
@@ -4849,12 +4821,12 @@ window.UNIT_DATA = {
           "options": [
             "A foaming white waterfall pumped from a deep cenote rushing down the northern stone stairway",
             "A huge dark shadow shaped like an ocean dugout canoe gliding down the stone terraces",
-            "Seven sunlit shapes forming a serpent shadow meeting Kukulkan's stone head",
+            "Seven sunlit triangles forming a serpent shadow that meets Kukulkan's carved stone head",
             "Bright red gunpowder fireworks launched high above the top temple roof at sunset"
           ],
           "correct": 2,
-          "answer": "Seven sunlit shapes forming a serpent shadow meeting Kukulkan's stone head",
-          "a": "Seven sunlit shapes forming a serpent shadow meeting Kukulkan's stone head",
+          "answer": "Seven sunlit triangles forming a serpent shadow that meets Kukulkan's carved stone head",
+          "a": "Seven sunlit triangles forming a serpent shadow that meets Kukulkan's carved stone head",
           "explanation": "Afternoon sun hits El Castillo's nine terraces to cast seven sunlit triangles slithering into Kukulkan's stone jaws!"
         },
         {
@@ -4877,13 +4849,13 @@ window.UNIT_DATA = {
           "q": "How did Maya craftworkers make their famous unfading turquoise \"Maya Blue\" pigment?",
           "options": [
             "By crushing rare purple Mediterranean sea snails in bowls",
-            "Mixing blue indigo leaves with clay",
+            "By heating indigo plant leaves with special white clay",
             "By mixing green copper rust powder with warm cow's milk",
             "By grinding blue sapphires imported from European mines"
           ],
           "correct": 1,
-          "answer": "Mixing blue indigo leaves with clay",
-          "a": "Mixing blue indigo leaves with clay",
+          "answer": "By heating indigo plant leaves with special white clay",
+          "a": "By heating indigo plant leaves with special white clay",
           "explanation": "Heating blue indigo leaves with white clay created weatherproof turquoise Maya Blue honouring rain god Chaac!"
         },
         {
@@ -4896,13 +4868,13 @@ window.UNIT_DATA = {
           "question": "Why did El Castillo’s staircase shadow turn astronomy into a dramatic religious spectacle?",
           "q": "Why did El Castillo’s staircase shadow turn astronomy into a dramatic religious spectacle?",
           "options": [
-            "Late sunlight sent seven glowing shapes creeping down the stairs",
+            "Afternoon sunlight sent seven triangles rippling down the northern staircase",
             "Moonlight froze seven stone triangles across deep cenote waterholes",
             "Maya Blue paint turned night skies turquoise during dry seasons",
             "Hero Twins carved ninety-one steps onto caves inside Xibalba"
           ],
-          "answer": "Late sunlight sent seven glowing shapes creeping down the stairs",
-          "a": "Late sunlight sent seven glowing shapes creeping down the stairs",
+          "answer": "Afternoon sunlight sent seven triangles rippling down the northern staircase",
+          "a": "Afternoon sunlight sent seven triangles rippling down the northern staircase",
           "explanation": "By aligning nine terraces with equinox sunlight, Maya architects made seven sunlit triangles ripple down to meet the carved stone serpent head."
         }
       ],
@@ -5077,8 +5049,7 @@ window.UNIT_DATA = {
           "block_index": 3,
           "teacher_guidance": "Captures the spring and autumn equinox sunlight casting the undulating shadow of the feathered serpent Kukulkan down El Castillo's staircase."
         }
-      ],
-      "narrative_audio_pending": true
+      ]
     },
     {
       "id": "lesson_6",
@@ -5183,7 +5154,7 @@ window.UNIT_DATA = {
           {
             "stage": 1,
             "question": "In the sacred creation book, what happened when the gods first tried making humans out of mud and wood?",
-            "answer": "Mud folk melted in rain, and wood folk forgot thanks",
+            "answer": "Mud people crumbled in rain, and wooden people forgot to thank their makers",
             "explanation": "Mud humans washed away and wooden humans forgot the gods, so the gods tried a third sacred ingredient!"
           },
           {
@@ -5201,7 +5172,7 @@ window.UNIT_DATA = {
           {
             "stage": 2,
             "question": "How many steps sit on each of El Castillo's four staircases, and what do they total with the top platform?",
-            "answer": "Four stairs of ninety-one steps plus one top floor equal 365",
+            "answer": "Four staircases of ninety-one stone steps plus one top platform equal 365",
             "explanation": "Ninety-one steps times four sides equals 364, plus the top temple platform makes all 365 days of the solar year!"
           },
           {
@@ -5219,21 +5190,21 @@ window.UNIT_DATA = {
           {
             "stage": 2,
             "question": "Why did Maya builders design El Castillo's steps to add up to 365?",
-            "answer": "Builders cut one stone year counting every sun day",
+            "answer": "To turn the pyramid into a giant stone calendar matching the solar year",
             "explanation": "El Castillo blended sacred temple design with solar astronomy to mark all 365 days of the year."
           },
           {
             "stage": 2,
             "tier": "schema",
             "question": "How did Maya beliefs about maize and rain shape the design of El Castillo?",
-            "answer": "Cave rain prayers met 365 steps guiding corn planting",
+            "answer": "Prayers in caves met 365 steps guiding maize planting dates",
             "explanation": "Just as Popol Vuh tales tied maize to survival and caves to Chaac’s rain, El Castillo’s 365 steps let priests announce maize planting dates."
           },
           {
             "stage": 3,
             "tier": "schema",
             "question": "Why did El Castillo’s staircase shadow turn astronomy into a dramatic religious spectacle?",
-            "answer": "Late sunlight sent seven glowing shapes creeping down the stairs",
+            "answer": "Afternoon sunlight sent seven triangles rippling down the northern staircase",
             "explanation": "By aligning nine terraces with equinox sunlight, Maya architects made seven sunlit triangles ripple down to meet the carved stone serpent head."
           }
         ]
@@ -5280,8 +5251,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "c. AD 800–950: Empty Plazas in the South — Testing Linked Clues",
-          "text": "<span class=\"para-ref\">[6.1]</span> Between AD 800 and 950, vast change swept southern Maya towns. Scribes stopped cutting dates at Tikal, Palenque, and Copán. Families packed grinding stones and walked off into deep forest. Old writers once wondered if one sharp blast wiped folk away!<br><br><span class=\"para-ref\">[6.2]</span> Old lake snail shells prove a fierce **drought** dried water pools. Heavy tree cutting (**deforestation**) for white wall lime let farm soil wash away, while **warfare** cut trade.",
-          "content": "<span class=\"para-ref\">[6.1]</span> Between AD 800 and 950, vast change swept southern Maya towns. Scribes stopped cutting dates at Tikal, Palenque, and Copán. Families packed grinding stones and walked off into deep forest. Old writers once wondered if one sharp blast wiped folk away!<br><br><span class=\"para-ref\">[6.2]</span> Old lake snail shells prove a fierce **drought** dried water pools. Heavy tree cutting (**deforestation**) for white wall lime let farm soil wash away, while **warfare** cut trade.",
+          "text": "<span class=\"para-ref\">[6.1]</span> Around AD 900, big changes struck southern Maya cities between AD 800 and 950. Royal scribes stopped carving dates at Tikal, Palenque, and Copán. Farming families packed their metates and walked away into the forest. Explorers once wondered if one sudden disaster had wiped everyone out!<br><br><span class=\"para-ref\">[6.2]</span> Lake-bed snail shells prove a severe multi-year **drought** dried up stone reservoirs. Heavy **deforestation** to burn pyramid lime plaster let fertile hillside soil wash away. Fierce royal **warfare** also blocked trade, showing historians a **multi-causal** answer of three linked causes!",
+          "content": "<span class=\"para-ref\">[6.1]</span> Around AD 900, big changes struck southern Maya cities between AD 800 and 950. Royal scribes stopped carving dates at Tikal, Palenque, and Copán. Farming families packed their metates and walked away into the forest. Explorers once wondered if one sudden disaster had wiped everyone out!<br><br><span class=\"para-ref\">[6.2]</span> Lake-bed snail shells prove a severe multi-year **drought** dried up stone reservoirs. Heavy **deforestation** to burn pyramid lime plaster let fertile hillside soil wash away. Fierce royal **warfare** also blocked trade, showing historians a **multi-causal** answer of three linked causes!",
           "image": "/units/ks2_maya_civilisation/assets/tikal_north_acropolis_limestone_ruins.jpg",
           "image_alt": "Mossy stepped limestone temples of the North Acropolis at Tikal surrounded by tall Guatemalan rainforest trees",
           "caption": "Stepped limestone temples of the North Acropolis at Tikal, gradually left behind by families between AD 800 and 950.",
@@ -5314,8 +5285,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "c. AD 950–1520: Rival Warfare & Thriving Northern Sea Cities",
-          "text": "<span class=\"para-ref\">[6.3]</span> As southern harvests fell and wars raged, folk lost faith in southern kings. Crucially, the Maya never vanished near AD 900! Crowds moved north toward Yucatán cities blessed with deep **cenotes**, like Chichén Itzá and Uxmal.<br><br><span class=\"para-ref\">[6.4]</span> Through this **Postclassic** age from AD 950 to 1520, northern ports thrived for years. High cliffs at walled **Tulum** greeted giant sea canoes carrying salt, honey, cloth, and bright feathers.",
-          "content": "<span class=\"para-ref\">[6.3]</span> As southern harvests fell and wars raged, folk lost faith in southern kings. Crucially, the Maya never vanished near AD 900! Crowds moved north toward Yucatán cities blessed with deep **cenotes**, like Chichén Itzá and Uxmal.<br><br><span class=\"para-ref\">[6.4]</span> Through this **Postclassic** age from AD 950 to 1520, northern ports thrived for years. High cliffs at walled **Tulum** greeted giant sea canoes carrying salt, honey, cloth, and bright feathers.",
+          "text": "<span class=\"para-ref\">[6.3]</span> As southern harvests shrank and wars raged, hungry families lost trust in southern kings. Crucially, the Maya people never vanished when southern plazas fell quiet after AD 900! Thousands moved north towards Yucatán cities with deep **cenotes**, like Chichén Itzá and Uxmal.<br><br><span class=\"para-ref\">[6.4]</span> During this vibrant **Postclassic** era from AD 950 to 1520, northern towns boomed for centuries. Stone temples rose beside busy coastal harbours and salt flats. Along the Caribbean coast, walled cliffside **Tulum** welcomed giant sea canoes. Merchants traded salt, honey, cotton, and bright feathers!",
+          "content": "<span class=\"para-ref\">[6.3]</span> As southern harvests shrank and wars raged, hungry families lost trust in southern kings. Crucially, the Maya people never vanished when southern plazas fell quiet after AD 900! Thousands moved north towards Yucatán cities with deep **cenotes**, like Chichén Itzá and Uxmal.<br><br><span class=\"para-ref\">[6.4]</span> During this vibrant **Postclassic** era from AD 950 to 1520, northern towns boomed for centuries. Stone temples rose beside busy coastal harbours and salt flats. Along the Caribbean coast, walled cliffside **Tulum** welcomed giant sea canoes. Merchants traded salt, honey, cotton, and bright feathers!",
           "image": "/units/ks2_maya_civilisation/assets/tikal_temple_ii_great_plaza.jpg",
           "image_alt": "Steep limestone staircase and roof comb of Temple II overlooking the grassy Great Plaza at Tikal",
           "caption": "Temple II on Tikal’s Great Plaza — as southern reservoirs dried up, Maya families moved towards northern cenotes and sea trade.",
@@ -5348,8 +5319,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "AD 1500s–Today: Shattering the Myth — Seven Million Living Maya!",
-          "text": "<span class=\"para-ref\">[6.5]</span> Across the 1500s, Spanish raiders landed bringing steel swords, horses, and new plagues. Spanish priests burned bark books, leaving four old Maya codices alive. Even so, island Maya towns held off foreign armies right to **1697**!<br><br><span class=\"para-ref\">[6.6]</span> Today, over **seven million** Maya people thrive across Mexico and Central lands. Families speak thirty living **Mayan languages**, farm golden corn, weave bright **huipil** tops, and read old stone glyphs anew!",
-          "content": "<span class=\"para-ref\">[6.5]</span> Across the 1500s, Spanish raiders landed bringing steel swords, horses, and new plagues. Spanish priests burned bark books, leaving four old Maya codices alive. Even so, island Maya towns held off foreign armies right to **1697**!<br><br><span class=\"para-ref\">[6.6]</span> Today, over **seven million** Maya people thrive across Mexico and Central lands. Families speak thirty living **Mayan languages**, farm golden corn, weave bright **huipil** tops, and read old stone glyphs anew!",
+          "text": "<span class=\"para-ref\">[6.5]</span> Across the 1500s, Spanish invaders arrived bringing steel swords, warhorses, and deadly Old World diseases. Spanish friars burned precious bark-paper books, leaving just four ancient Maya codices surviving. Even so, independent island Maya towns bravely resisted foreign conquest right until **1697**!<br><br><span class=\"para-ref\">[6.6]</span> Today, over **seven million** Maya people live proudly across Mexico and Central America. Families speak more than thirty **Mayan languages** and farm golden maize. Skilled weavers craft bright **huipil** [wee-PEEL] blouses on backstrap looms. Modern Maya scholars also read ancient stone glyphs aloud once again!",
+          "content": "<span class=\"para-ref\">[6.5]</span> Across the 1500s, Spanish invaders arrived bringing steel swords, warhorses, and deadly Old World diseases. Spanish friars burned precious bark-paper books, leaving just four ancient Maya codices surviving. Even so, independent island Maya towns bravely resisted foreign conquest right until **1697**!<br><br><span class=\"para-ref\">[6.6]</span> Today, over **seven million** Maya people live proudly across Mexico and Central America. Families speak more than thirty **Mayan languages** and farm golden maize. Skilled weavers craft bright **huipil** [wee-PEEL] blouses on backstrap looms. Modern Maya scholars also read ancient stone glyphs aloud once again!",
           "image": "/units/ks2_maya_civilisation/assets/tulum_cliffside_coastal_maya_temple.jpg",
           "image_alt": "Walled Postclassic Maya stone temple of Tulum perched on rocky cliffs above turquoise Caribbean waves",
           "caption": "Cliffside Maya port of Tulum on the Caribbean coast — still bustling with sea-canoe merchants centuries after AD 900!",
@@ -5402,7 +5373,7 @@ window.UNIT_DATA = {
             "placement": "post_stage_5",
             "eyebrow": "Change and Survival",
             "title": "Did the Maya Vanish After AD 900?",
-            "prose_hash": "322e25b5a18c"
+            "prose_hash": "6d0e66ea114c"
           }
         }
       ],
@@ -5485,7 +5456,7 @@ window.UNIT_DATA = {
             "trigger": "Lake-bed shells prove severe droughts struck just as deforestation eroded hillside soil and rival wars blocked trade.",
             "connective": "Families left southern reservoirs behind to settle near reliable northern water and coasts.",
             "question": "Which three linked causes emptied southern cities like Tikal around AD 900?",
-            "prose_hash": "d410d0a00b",
+            "prose_hash": "c0c49d767c",
             "questionHeading": "Which three linked causes emptied southern cities like Tikal around AD 900?",
             "focusClue": "Which three linked causes emptied southern cities like Tikal around AD 900?",
             "dates": "c. AD 800–950",
@@ -5501,7 +5472,7 @@ window.UNIT_DATA = {
             "trigger": "Northern cities near cenotes like Chichén Itzá and Uxmal — plus cliffside Caribbean ports like Tulum — flourished for centuries.",
             "connective": "Resilient Maya communities endured 16th-century Spanish invasion and protected their heritage.",
             "question": "Where did Maya cities flourish for centuries after AD 900?",
-            "prose_hash": "06faa7d143",
+            "prose_hash": "d9b4c15e3e",
             "questionHeading": "Where did Maya cities flourish for centuries after AD 900?",
             "focusClue": "Where did Maya cities flourish for centuries after AD 900?",
             "dates": "c. AD 950–1520",
@@ -5517,7 +5488,7 @@ window.UNIT_DATA = {
             "trigger": "Over seven million Maya people today speak 30+ Mayan languages, grow maize, weave huipil cloth, and read ancient glyphs.",
             "connective": "Proves beyond doubt that the \"vanished Maya\" story is a complete myth!",
             "question": "How do over seven million Maya people today prove the Maya never vanished?",
-            "prose_hash": "eaeaa7ffc0",
+            "prose_hash": "1ed43ee9b0",
             "questionHeading": "How do over seven million Maya people today prove the Maya never vanished?",
             "focusClue": "How do over seven million Maya people today prove the Maya never vanished?",
             "dates": "1500s to Today",
@@ -5553,7 +5524,7 @@ window.UNIT_DATA = {
           "dates": "c. AD 800–950",
           "para_ref": "[6.1]",
           "paraRef": "[6.1]",
-          "prose_hash": "d410d0a00b"
+          "prose_hash": "c0c49d767c"
         },
         {
           "step": 2,
@@ -5582,7 +5553,7 @@ window.UNIT_DATA = {
           "dates": "c. AD 950–1520",
           "para_ref": "[6.3]",
           "paraRef": "[6.3]",
-          "prose_hash": "06faa7d143"
+          "prose_hash": "d9b4c15e3e"
         },
         {
           "step": 3,
@@ -5611,7 +5582,7 @@ window.UNIT_DATA = {
           "dates": "1500s to Today",
           "para_ref": "[6.5]",
           "paraRef": "[6.5]",
-          "prose_hash": "eaeaa7ffc0"
+          "prose_hash": "1ed43ee9b0"
         }
       ],
       "tasks": [
@@ -5720,12 +5691,12 @@ window.UNIT_DATA = {
           "options": [
             "A sudden freezing Ice Age blizzard sweeping across the tropics",
             "A giant Pacific tidal wave flooding highland volcanic cities",
-            "Severe droughts that dried up stone water pools",
+            "Severe multi-year droughts that dried up stone reservoirs",
             "Rivers of red-hot volcanic lava burying every lowland plaza"
           ],
           "correct": 2,
-          "answer": "Severe droughts that dried up stone water pools",
-          "a": "Severe droughts that dried up stone water pools",
+          "answer": "Severe multi-year droughts that dried up stone reservoirs",
+          "a": "Severe multi-year droughts that dried up stone reservoirs",
           "explanation": "Tiny snail shells from lake mud proved severe multi-year droughts struck southern Maya cities around AD 900."
         },
         {
@@ -5733,14 +5704,14 @@ window.UNIT_DATA = {
           "question": "How did burning huge amounts of white lime plaster for giant pyramids accidentally harm Maya farmland?",
           "q": "How did burning huge amounts of white lime plaster for giant pyramids accidentally harm Maya farmland?",
           "options": [
-            "Heavy tree cutting for wall lime let farm soil wash away",
+            "Heavy deforestation to burn pyramid lime plaster let fertile hillside soil wash away",
             "Smoke from plaster kilns blocked the sun and froze every lowland rainforest river",
             "White lime dust settled on fields and turned growing green maize stalks into hard rock",
             "Bright kiln fires attracted herds of hungry wild elephants straight into maize mounds"
           ],
           "correct": 0,
-          "answer": "Heavy tree cutting for wall lime let farm soil wash away",
-          "a": "Heavy tree cutting for wall lime let farm soil wash away",
+          "answer": "Heavy deforestation to burn pyramid lime plaster let fertile hillside soil wash away",
+          "a": "Heavy deforestation to burn pyramid lime plaster let fertile hillside soil wash away",
           "explanation": "Chopping down hillside forests to fuel hot lime-plaster fires stripped slopes bare so soil washed away!"
         },
         {
@@ -5748,13 +5719,13 @@ window.UNIT_DATA = {
           "question": "Alongside drought and soil erosion, how did royal warfare worsen life in southern Maya cities?",
           "q": "Alongside drought and soil erosion, how did royal warfare worsen life in southern Maya cities?",
           "options": [
-            "Fierce royal warfare cut trade",
+            "Fierce royal warfare blocked trade",
             "Warriors burned every northern cenote",
             "Spanish soldiers marched into Tikal around 800",
             "Kings threw jade masks into lakes"
           ],
-          "answer": "Fierce royal warfare cut trade",
-          "a": "Fierce royal warfare cut trade",
+          "answer": "Fierce royal warfare blocked trade",
+          "a": "Fierce royal warfare blocked trade",
           "explanation": "Fierce warfare between rival southern kings disrupted vital trade routes alongside drought and deforestation."
         },
         {
@@ -5781,14 +5752,14 @@ window.UNIT_DATA = {
           "question": "Did all Maya people vanish when southern rainforest plazas fell quiet around AD 900?",
           "q": "Did all Maya people vanish when southern rainforest plazas fell quiet around AD 900?",
           "options": [
-            "No — crowds moved north to Yucatán cities near cenotes and ports",
+            "No — thousands moved north to Yucatán cities near cenotes and Caribbean trading ports",
             "Yes — every single Maya person across Central America disappeared completely overnight",
             "Yes — every family boarded giant canoes and sailed across the Atlantic Ocean to Britain",
             "No — every family hid underground inside plastered chultuns and never farmed again"
           ],
           "correct": 0,
-          "answer": "No — crowds moved north to Yucatán cities near cenotes and ports",
-          "a": "No — crowds moved north to Yucatán cities near cenotes and ports",
+          "answer": "No — thousands moved north to Yucatán cities near cenotes and Caribbean trading ports",
+          "a": "No — thousands moved north to Yucatán cities near cenotes and Caribbean trading ports",
           "explanation": "The Maya never vanished! Families shifted north where deep cenotes and coastal trade kept cities thriving."
         },
         {
@@ -5826,13 +5797,13 @@ window.UNIT_DATA = {
           "question": "Why could northern Yucatán cities like Chichén Itzá keep thriving when southern reservoirs dried up?",
           "q": "Why could northern Yucatán cities like Chichén Itzá keep thriving when southern reservoirs dried up?",
           "options": [
-            "Crowds moved north to Yucatán cities with deep cenotes",
+            "Thousands moved north to Yucatán cities with deep cenotes",
             "Northern hills stayed rainy because of thick pine forests",
             "Caribbean sea canoes brought fresh snowmelt from mountains",
             "Postclassic kings built giant stone dams across dry rivers"
           ],
-          "answer": "Crowds moved north to Yucatán cities with deep cenotes",
-          "a": "Crowds moved north to Yucatán cities with deep cenotes",
+          "answer": "Thousands moved north to Yucatán cities with deep cenotes",
+          "a": "Thousands moved north to Yucatán cities with deep cenotes",
           "explanation": "Unlike southern cities reliant on rain reservoirs, northern Yucatán towns drew water from deep natural limestone cenotes."
         },
         {
@@ -5841,13 +5812,13 @@ window.UNIT_DATA = {
           "q": "Which goods did Postclassic sea canoes trade along the Caribbean coast at ports like Tulum?",
           "options": [
             "Black coal, iron ploughs, and glass bottles",
-            "Salt, honey, cloth, and bright feathers",
+            "Salt, honey, woven cotton, and bright feathers",
             "Woollen kilts, oats, and tin",
             "Silk scrolls, tea, and porcelain"
           ],
           "correct": 1,
-          "answer": "Salt, honey, cloth, and bright feathers",
-          "a": "Salt, honey, cloth, and bright feathers",
+          "answer": "Salt, honey, woven cotton, and bright feathers",
+          "a": "Salt, honey, woven cotton, and bright feathers",
           "explanation": "Giant dugout sea canoes paddled salt, wild honey, cotton cloth, and feathers along Mesoamerican coasts."
         },
         {
@@ -5855,14 +5826,14 @@ window.UNIT_DATA = {
           "question": "What happened in the 1500s when Spanish invaders arrived in Maya lands, and how long did island Maya towns resist?",
           "q": "What happened in the 1500s when Spanish invaders arrived in Maya lands, and how long did island Maya towns resist?",
           "options": [
-            "Spanish priests burned most books, yet island towns resisted until 1697",
+            "Spanish friars burned most codices, yet independent Maya island towns resisted conquest until 1697",
             "Every single Maya town across Yucatán surrendered peacefully to Spanish soldiers on the very first day",
             "Spanish sailors helped Maya scribes paint thousands of brand-new fig-bark books for libraries",
             "Spanish soldiers turned their ships around and sailed home permanently in 1501 without landing"
           ],
           "correct": 0,
-          "answer": "Spanish priests burned most books, yet island towns resisted until 1697",
-          "a": "Spanish priests burned most books, yet island towns resisted until 1697",
+          "answer": "Spanish friars burned most codices, yet independent Maya island towns resisted conquest until 1697",
+          "a": "Spanish friars burned most codices, yet independent Maya island towns resisted conquest until 1697",
           "explanation": "Despite steel weapons, diseases, and burned codices leaving four books, Maya islanders resisted until 1697!"
         },
         {
@@ -5901,13 +5872,13 @@ window.UNIT_DATA = {
           "q": "What is a traditional colourful patterned blouse hand-woven by Maya women on a backstrap loom called?",
           "options": [
             "A toga",
-            "A bright woven huipil top",
+            "A huipil",
             "A tunic of mail",
             "A kimono"
           ],
           "correct": 1,
-          "answer": "A bright woven huipil top",
-          "a": "A bright woven huipil top",
+          "answer": "A huipil",
+          "a": "A huipil",
           "explanation": "Using a portable wooden backstrap loom over 2,000 years old, Maya weavers craft vibrant huipil blouses!"
         },
         {
@@ -6117,8 +6088,7 @@ window.UNIT_DATA = {
           "block_index": 3,
           "teacher_guidance": "Celebrates the millions of living Maya people across Mexico and Central America who speak Mayan languages and keep ancestral traditions thriving today."
         }
-      ],
-      "narrative_audio_pending": true
+      ]
     }
   ],
   "key_individuals": [
@@ -6938,6 +6908,5 @@ window.UNIT_DATA = {
       "pronunciation": "TSOHL-keen",
       "definition": "The 260-day sacred Maya ritual calendar that meshed like a cogwheel with the 365-day solar Haab' once every fifty-two years."
     }
-  ],
-  "narrative_audio_pending": true
+  ]
 };

@@ -158,31 +158,6 @@ window.UNIT_DATA = {
             "question": "What do historians mean when they call a group of many lands governed by one supreme ruler an \"empire\"?",
             "answer": "A large collection of countries, peoples, and cities united under a single ruler or government",
             "explanation": "In the early Islamic world, this vast empire was called a Caliphate and was led by a ruler known as a Caliph."
-          },
-          {
-            "question": "How did Ancient Egyptian farmers use the annual flood of the River Nile to grow food?",
-            "answer": "Floodwater and canals brought rich black silt to thirsty riverside fields",
-            "explanation": "Like the Tigris and Euphrates, the Nile watered dry desert soils so cities could feed thousands of people."
-          },
-          {
-            "question": "What kind of writing did scholars in Ancient Greece use for science, philosophy, and history books?",
-            "answer": "Ancient Greek alphabet script written on papyrus scrolls",
-            "explanation": "Hundreds of ancient Greek scrolls were later collected, guarded, and studied by scholars in cities across Asia and the Middle East."
-          },
-          {
-            "question": "Why did Roman builders invent arched aqueducts and straight paved stone roads?",
-            "answer": "To carry clean fresh water into towns and move troops and goods swiftly",
-            "explanation": "Great empires from Rome to Britain needed reliable water supplies and fast roads to connect towns and borders."
-          },
-          {
-            "question": "Which precious spice and luxury cloth arrived in Roman and medieval Europe from India and China?",
-            "answer": "Pepper and spices from India alongside silk from China",
-            "explanation": "Long before modern ships, overland camel caravans carried luxury Indian spices and Chinese silk across Asia."
-          },
-          {
-            "question": "What does a primary source or archaeological find, such as an old coin, tell historians about past trade?",
-            "answer": "Where merchants travelled, who ruled, and which goods people trusted",
-            "explanation": "Coins found hundreds of miles from where they were minted give physical proof of ancient long-distance trade links."
           }
         ]
       },
@@ -228,8 +203,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "AD 750–762: Rapid Spread of Early Islam & Choosing the River Tigris",
-          "text": "<span class=\"para-ref\">[1.1]</span> Beginning in Arabia, **Islam** spread swiftly across wide lands. In AD 750, the Abbasid family took charge under a ruler called a Caliph. In AD 762, **Caliph al-Mansur** picked a green bend beside the **River Tigris** for his capital.<br><br><span class=\"para-ref\">[1.2]</span> Deep canals linked the Tigris straight to the River Euphrates. River water fed date palms and rich wheat fields. Round **quffa boats** woven from reeds bore silk and spice beside camel caravans.",
-          "content": "<span class=\"para-ref\">[1.1]</span> Beginning in Arabia, **Islam** spread swiftly across wide lands. In AD 750, the Abbasid family took charge under a ruler called a Caliph. In AD 762, **Caliph al-Mansur** picked a green bend beside the **River Tigris** for his capital.<br><br><span class=\"para-ref\">[1.2]</span> Deep canals linked the Tigris straight to the River Euphrates. River water fed date palms and rich wheat fields. Round **quffa boats** woven from reeds bore silk and spice beside camel caravans.",
+          "text": "<span class=\"para-ref\">[1.1]</span> Beginning in Arabia, the faith of **Islam** spread swiftly across wide lands. In AD 750, the Abbasid [uh-BASS-id] family took charge of this empire, led by a Caliph. In AD 762, **Caliph al-Mansur** [al-man-SOOR] searched for a safe central spot for his capital. He chose a fertile green bend on the **River Tigris**.<br><br><span class=\"para-ref\">[1.2]</span> Deep canals linked the Tigris straight to the River Euphrates. Fresh water fed lush date palms and golden wheat fields. Round woven-reed **quffa** [KOOF-uh] boats brought silk and spices, while Silk Road camel caravans met there.",
+          "content": "<span class=\"para-ref\">[1.1]</span> Beginning in Arabia, the faith of **Islam** spread swiftly across wide lands. In AD 750, the Abbasid [uh-BASS-id] family took charge of this empire, led by a Caliph. In AD 762, **Caliph al-Mansur** [al-man-SOOR] searched for a safe central spot for his capital. He chose a fertile green bend on the **River Tigris**.<br><br><span class=\"para-ref\">[1.2]</span> Deep canals linked the Tigris straight to the River Euphrates. Fresh water fed lush date palms and golden wheat fields. Round woven-reed **quffa** [KOOF-uh] boats brought silk and spices, while Silk Road camel caravans met there.",
           "image": "/units/ks2_early_islamic_baghdad/assets/quffa_round_boats_tigris_baghdad.jpg",
           "image_alt": "Traditional circular woven-reed quffa boats floating along the River Tigris in Baghdad",
           "caption": "Traditional round woven-reed quffa river boats on the River Tigris in Baghdad — a river craft used in Iraq since ancient times.",
@@ -263,8 +238,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "AD 762–766: 100,000 Builders & the Round City of Peace",
-          "text": "<span class=\"para-ref\">[1.3]</span> Al-Mansur called 100,000 workers to raise the **Round City** of **Baghdad**. Planners marked a wide ring two kilometres across using burning cotton seeds! Workers then baked mud bricks for twin walls and a deep moat. He named his town **Madinat al-Salam**, meaning City of Peace.<br><br><span class=\"para-ref\">[1.4]</span> Four iron gates faced out to Kufa, Basra, Khorasan, and Syria. Straight lanes met at an open hub holding the **Great Mosque** beside the Green Dome Palace.",
-          "content": "<span class=\"para-ref\">[1.3]</span> Al-Mansur called 100,000 workers to raise the **Round City** of **Baghdad**. Planners marked a wide ring two kilometres across using burning cotton seeds! Workers then baked mud bricks for twin walls and a deep moat. He named his town **Madinat al-Salam**, meaning City of Peace.<br><br><span class=\"para-ref\">[1.4]</span> Four iron gates faced out to Kufa, Basra, Khorasan, and Syria. Straight lanes met at an open hub holding the **Great Mosque** beside the Green Dome Palace.",
+          "text": "<span class=\"para-ref\">[1.3]</span> Al-Mansur gathered 100,000 bricklayers and diggers to raise the circular **Round City** of **Baghdad**. Architects first traced a circle two kilometres wide in flaming cotton seeds! Builders then baked millions of mud bricks for thick double walls and a deep moat. Al-Mansur named his capital **Madinat al-Salam** [mah-DEE-nat al-sah-LAHM], meaning City of Peace.<br><br><span class=\"para-ref\">[1.4]</span> Four guarded iron gates pointed out towards distant lands: Kufa, Basra, Khorasan, and Syria. Straight market streets led towards the open centre. Right at the heart stood the **Great Mosque** beside the Green Dome Palace.",
+          "content": "<span class=\"para-ref\">[1.3]</span> Al-Mansur gathered 100,000 bricklayers and diggers to raise the circular **Round City** of **Baghdad**. Architects first traced a circle two kilometres wide in flaming cotton seeds! Builders then baked millions of mud bricks for thick double walls and a deep moat. Al-Mansur named his capital **Madinat al-Salam** [mah-DEE-nat al-sah-LAHM], meaning City of Peace.<br><br><span class=\"para-ref\">[1.4]</span> Four guarded iron gates pointed out towards distant lands: Kufa, Basra, Khorasan, and Syria. Straight market streets led towards the open centre. Right at the heart stood the **Great Mosque** beside the Green Dome Palace.",
           "image": "/units/ks2_early_islamic_baghdad/assets/baghdad_round_city_silk_road_map_ks2.png",
           "image_alt": "Illustrated Key Stage 2 map showing Baghdad on the River Tigris along the Silk Roads with an inset plan of the Round City",
           "caption": "Key Stage 2 map of Baghdad at the crossroads of the Silk Roads, with an inset diagram of Caliph al-Mansur’s circular Round City.",
@@ -298,8 +273,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "c. AD 900: One Million Citizens vs Anglo-Saxon Britain",
-          "text": "<span class=\"para-ref\">[1.5]</span> Busy stalls, stone baths, and shady gardens soon grew outside the Round City walls. By **AD 900**, bustling Baghdad held nearly **one million people**! Families walked down paved lanes beside cool canals and read inside **grand libraries**.<br><br><span class=\"para-ref\">[1.6]</span> Towns in **Anglo-Saxon Britain** around AD 900 looked tiny beside Baghdad. Even big English towns like London or Winchester held just 5,000 to 10,000 people. Most British homes were smoky huts with straw thatch along muddy tracks, showing how vast Baghdad had grown.",
-          "content": "<span class=\"para-ref\">[1.5]</span> Busy stalls, stone baths, and shady gardens soon grew outside the Round City walls. By **AD 900**, bustling Baghdad held nearly **one million people**! Families walked down paved lanes beside cool canals and read inside **grand libraries**.<br><br><span class=\"para-ref\">[1.6]</span> Towns in **Anglo-Saxon Britain** around AD 900 looked tiny beside Baghdad. Even big English towns like London or Winchester held just 5,000 to 10,000 people. Most British homes were smoky huts with straw thatch along muddy tracks, showing how vast Baghdad had grown.",
+          "text": "<span class=\"para-ref\">[1.5]</span> Busy markets, bathhouses, and gardens soon spread beyond the Round City walls. By **AD 900**, bustling Baghdad was home to nearly **one million people**! Families strolled down paved streets beside cool canals and studied inside grand libraries.<br><br><span class=\"para-ref\">[1.6]</span> Meanwhile, towns in **Anglo-Saxon Britain** around AD 900 looked tiny by comparison. Even major English towns like London or Winchester held only 5,000 to 10,000 people. Most British families lived in smoky timber huts with thatched roofs. Muddy village lanes showed how huge Baghdad truly was!",
+          "content": "<span class=\"para-ref\">[1.5]</span> Busy markets, bathhouses, and gardens soon spread beyond the Round City walls. By **AD 900**, bustling Baghdad was home to nearly **one million people**! Families strolled down paved streets beside cool canals and studied inside grand libraries.<br><br><span class=\"para-ref\">[1.6]</span> Meanwhile, towns in **Anglo-Saxon Britain** around AD 900 looked tiny by comparison. Even major English towns like London or Winchester held only 5,000 to 10,000 people. Most British families lived in smoky timber huts with thatched roofs. Muddy village lanes showed how huge Baghdad truly was!",
           "image": "/units/ks2_early_islamic_baghdad/assets/abbasid_palace_muqarnas_arch_baghdad.jpg",
           "image_alt": "Intricately carved brick honeycomb muqarnas archway inside the medieval Abbasid Palace in Baghdad",
           "caption": "Carved baked-brick honeycomb archway inside the medieval Abbasid Palace in Baghdad, showcasing master Islamic brickwork.",
@@ -356,7 +331,7 @@ window.UNIT_DATA = {
             "layout": "clash",
             "eyebrow": "Two Worlds Compared",
             "placement": "stage",
-            "prose_hash": "eda8044b483d"
+            "prose_hash": "7cfee3fcd191"
           }
         }
       ],
@@ -442,7 +417,7 @@ window.UNIT_DATA = {
             "trigger": "After Islam spread rapidly from Arabia, Abbasid Caliph al-Mansur chose a fertile River Tigris bend linked by canals to the Euphrates.",
             "connective": "Waterways and Silk Road caravans brought rich food and trade to fund a planned capital.",
             "question": "Why did Caliph al-Mansur build his capital on the River Tigris?",
-            "prose_hash": "ec58575b4a",
+            "prose_hash": "b9b1d51869",
             "questionHeading": "Why did Caliph al-Mansur build his capital on the River Tigris?",
             "focusClue": "Why did Caliph al-Mansur build his capital on the River Tigris?",
             "dates": "AD 750–762",
@@ -458,7 +433,7 @@ window.UNIT_DATA = {
             "trigger": "100,000 builders baked millions of bricks for a 2km circular city (*Madinat al-Salam*) with double walls, four gates, the Great Mosque, and the Green Dome Palace.",
             "connective": "Peaceful security and busy trade drew merchants, craftworkers, and scholars from across the world.",
             "question": "How was the circular Round City of Baghdad designed and built?",
-            "prose_hash": "5b45208dd5",
+            "prose_hash": "8a61876838",
             "questionHeading": "How was the circular Round City of Baghdad designed and built?",
             "focusClue": "How was the circular Round City of Baghdad designed and built?",
             "dates": "AD 762–766",
@@ -474,7 +449,7 @@ window.UNIT_DATA = {
             "trigger": "By AD 900, Baghdad held nearly one million people with paved streets, canals, and libraries, whereas Anglo-Saxon towns held 5,000–10,000 in timber huts.",
             "connective": "Turned Baghdad into the wealthiest, largest centre of learning in the western world.",
             "question": "How did Baghdad around AD 900 compare with towns in Anglo-Saxon Britain?",
-            "prose_hash": "448004b5ba",
+            "prose_hash": "d6aab9142f",
             "questionHeading": "How did Baghdad around AD 900 compare with towns in Anglo-Saxon Britain?",
             "focusClue": "How did Baghdad around AD 900 compare with towns in Anglo-Saxon Britain?",
             "dates": "c. AD 900",
@@ -510,7 +485,7 @@ window.UNIT_DATA = {
           "dates": "AD 750–762",
           "para_ref": "[1.1]",
           "paraRef": "[1.1]",
-          "prose_hash": "ec58575b4a"
+          "prose_hash": "b9b1d51869"
         },
         {
           "step": 2,
@@ -539,7 +514,7 @@ window.UNIT_DATA = {
           "dates": "AD 762–766",
           "para_ref": "[1.3]",
           "paraRef": "[1.3]",
-          "prose_hash": "5b45208dd5"
+          "prose_hash": "8a61876838"
         },
         {
           "step": 3,
@@ -568,7 +543,7 @@ window.UNIT_DATA = {
           "dates": "c. AD 900",
           "para_ref": "[1.5]",
           "paraRef": "[1.5]",
-          "prose_hash": "448004b5ba"
+          "prose_hash": "d6aab9142f"
         }
       ],
       "tasks": [
@@ -708,11 +683,11 @@ window.UNIT_DATA = {
             "Triremes",
             "Longships",
             "Galleons",
-            "Quffa boats woven from reeds"
+            "Quffa boats"
           ],
           "correct": 3,
-          "answer": "Quffa boats woven from reeds",
-          "a": "Quffa boats woven from reeds",
+          "answer": "Quffa boats",
+          "a": "Quffa boats",
           "explanation": "Round woven-reed quffa boats carried cargos of silk, spices, and bowls smoothly along the River Tigris."
         },
         {
@@ -752,12 +727,12 @@ window.UNIT_DATA = {
           "options": [
             "With white chalk boulders",
             "With iron railway tracks",
-            "With a ring of burning cotton seeds",
+            "With a ring of flaming cotton seeds",
             "With painted wooden fences"
           ],
           "correct": 2,
-          "answer": "With a ring of burning cotton seeds",
-          "a": "With a ring of burning cotton seeds",
+          "answer": "With a ring of flaming cotton seeds",
+          "a": "With a ring of flaming cotton seeds",
           "explanation": "Architects traced a giant two-kilometre circle in cotton seeds and lit them at night so Caliph al-Mansur could see the exact plan!"
         },
         {
@@ -800,13 +775,13 @@ window.UNIT_DATA = {
           "question": "Why did Caliph al-Mansur build his Round City beside the River Tigris?",
           "q": "Why did Caliph al-Mansur build his Round City beside the River Tigris?",
           "options": [
-            "Canals fed wheat fields and boats bore silk and spice beside caravans",
+            "Canals fed crops while boats brought trade and mud bricks",
             "Tall mountain cliffs guarded the Round City from every storm",
             "Anglo-Saxon merchants shipped oak timber down the River Tigris",
             "Desert sand stopped rival armies from crossing dry river beds"
           ],
-          "answer": "Canals fed wheat fields and boats bore silk and spice beside caravans",
-          "a": "Canals fed wheat fields and boats bore silk and spice beside caravans",
+          "answer": "Canals fed crops while boats brought trade and mud bricks",
+          "a": "Canals fed crops while boats brought trade and mud bricks",
           "explanation": "Choosing a fertile bend on the River Tigris connected Baghdad to the Euphrates by canal, fed date and wheat fields, and supplied trade and mud bricks."
         },
         {
@@ -844,13 +819,13 @@ window.UNIT_DATA = {
           "question": "How did everyday homes and streets in Anglo-Saxon Britain contrast with Baghdad around AD 900?",
           "q": "How did everyday homes and streets in Anglo-Saxon Britain contrast with Baghdad around AD 900?",
           "options": [
-            "British homes were smoky huts along muddy tracks",
+            "British families lived in smoky thatched huts along muddy lanes",
             "London held one million citizens inside double brick walls",
             "Winchester built four iron gates leading to grand mosques",
             "English towns dug deep canals lined with date palms"
           ],
-          "answer": "British homes were smoky huts along muddy tracks",
-          "a": "British homes were smoky huts along muddy tracks",
+          "answer": "British families lived in smoky thatched huts along muddy lanes",
+          "a": "British families lived in smoky thatched huts along muddy lanes",
           "explanation": "Around AD 900, most families in Anglo-Saxon Britain lived in smoky thatched timber huts along muddy lanes while Baghdad shone with paved streets."
         },
         {
@@ -858,13 +833,13 @@ window.UNIT_DATA = {
           "question": "What spread beyond the Round City walls as Baghdad grew by AD 900?",
           "q": "What spread beyond the Round City walls as Baghdad grew by AD 900?",
           "options": [
-            "Busy stalls, stone baths, gardens, and grand libraries",
+            "Busy markets, bathhouses, gardens, and grand libraries",
             "Smoky timber huts with thatched roofs along muddy lanes",
             "Flaming cotton seeds traced by royal architects",
             "Four guarded iron gates pointing toward Anglo-Saxon villages"
           ],
-          "answer": "Busy stalls, stone baths, gardens, and grand libraries",
-          "a": "Busy stalls, stone baths, gardens, and grand libraries",
+          "answer": "Busy markets, bathhouses, gardens, and grand libraries",
+          "a": "Busy markets, bathhouses, gardens, and grand libraries",
           "explanation": "By AD 900, nearly one million people lived in Baghdad, strolling down paved streets beside cool canals, bathhouses, markets, and grand libraries."
         },
         {
@@ -877,13 +852,13 @@ window.UNIT_DATA = {
           "question": "How did Baghdad around AD 900 compare with towns in Anglo-Saxon Britain?",
           "q": "How did Baghdad around AD 900 compare with towns in Anglo-Saxon Britain?",
           "options": [
-            "Paved lanes and grand libraries stood against smoky huts",
+            "Paved streets and grand libraries contrasted with smoky thatched huts",
             "Both cities held five thousand people inside thatched timber huts",
             "London and Winchester built larger brick walls than Baghdad",
             "Muddy English lanes held more libraries than Baghdad’s city centre"
           ],
-          "answer": "Paved lanes and grand libraries stood against smoky huts",
-          "a": "Paved lanes and grand libraries stood against smoky huts",
+          "answer": "Paved streets and grand libraries contrasted with smoky thatched huts",
+          "a": "Paved streets and grand libraries contrasted with smoky thatched huts",
           "explanation": "While nearly one million people enjoyed paved streets and libraries in Baghdad, London and Winchester held just 5,000 to 10,000 people in thatched huts."
         }
       ],
@@ -1058,8 +1033,7 @@ window.UNIT_DATA = {
           "block_index": 3,
           "teacher_guidance": "Follows young residents inside medieval Baghdad to illustrate daily study, markets, and civic life in a city of nearly one million people."
         }
-      ],
-      "narrative_audio_pending": true
+      ]
     },
     {
       "id": "lesson_2",
@@ -1200,20 +1174,20 @@ window.UNIT_DATA = {
           {
             "stage": 2,
             "question": "How did architects trace the two-kilometre circular outline of Baghdad on the ground before building?",
-            "answer": "With a ring of burning cotton seeds",
+            "answer": "With a ring of flaming cotton seeds",
             "explanation": "Architects traced a giant two-kilometre circle in cotton seeds and lit them at night so Caliph al-Mansur could see the exact plan!"
           },
           {
             "stage": 3,
             "question": "How did everyday homes and streets in Anglo-Saxon Britain contrast with Baghdad around AD 900?",
-            "answer": "British homes were smoky huts along muddy tracks",
+            "answer": "British families lived in smoky thatched huts along muddy lanes",
             "explanation": "Around AD 900, most families in Anglo-Saxon Britain lived in smoky thatched timber huts along muddy lanes while Baghdad shone with paved streets."
           },
           {
             "stage": 3,
             "tier": "schema",
             "question": "How did Baghdad around AD 900 compare with towns in Anglo-Saxon Britain?",
-            "answer": "Paved lanes and grand libraries stood against smoky huts",
+            "answer": "Paved streets and grand libraries contrasted with smoky thatched huts",
             "explanation": "While nearly one million people enjoyed paved streets and libraries in Baghdad, London and Winchester held just 5,000 to 10,000 people in thatched huts."
           }
         ]
@@ -1260,8 +1234,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Harun al-Rashid, Al-Ma’mun & the Paper Revolution",
-          "text": "<span class=\"para-ref\">[2.1]</span> Under Caliph Harun al-Rashid and his son al-Ma'mun, Baghdad drew thinkers from afar. Both built a royal book hall into the **House of Wisdom**, or **Bayt al-Hikma**. Via the Silk Road town of **Samarkand**, folk learned Chinese **paper-making**. Mills beat old cotton and linen rags into smooth white sheets.<br><br><span class=\"para-ref\">[2.2]</span> In Europe, monks still scraped costly calfskin parchment from cattle herds! Cheap rag paper changed markets fast, as over 100 bookshops sold poems and star maps.",
-          "content": "<span class=\"para-ref\">[2.1]</span> Under Caliph Harun al-Rashid and his son al-Ma'mun, Baghdad drew thinkers from afar. Both built a royal book hall into the **House of Wisdom**, or **Bayt al-Hikma**. Via the Silk Road town of **Samarkand**, folk learned Chinese **paper-making**. Mills beat old cotton and linen rags into smooth white sheets.<br><br><span class=\"para-ref\">[2.2]</span> In Europe, monks still scraped costly calfskin parchment from cattle herds! Cheap rag paper changed markets fast, as over 100 bookshops sold poems and star maps.",
+          "text": "<span class=\"para-ref\">[2.1]</span> Under Caliph Harun al-Rashid and his son Caliph al-Ma'mun [al-mah-MOON], Baghdad drew thinkers from afar. Together they expanded a royal library into the **House of Wisdom**, or **Bayt al-Hikma** [bayt al-HIK-mah]. Via the Silk Road city of **Samarkand**, craftworkers learned Chinese **paper-making**. Watermills beat old cotton and linen rags into smooth, cheap paper.<br><br><span class=\"para-ref\">[2.2]</span> Across Europe, scribes still scraped costly calfskin parchment from whole cattle herds! Cheap rag paper transformed Baghdad's book markets. Soon over 100 bookshops buzzed in the Paper Sellers' Market with poetry and star charts.",
+          "content": "<span class=\"para-ref\">[2.1]</span> Under Caliph Harun al-Rashid and his son Caliph al-Ma'mun [al-mah-MOON], Baghdad drew thinkers from afar. Together they expanded a royal library into the **House of Wisdom**, or **Bayt al-Hikma** [bayt al-HIK-mah]. Via the Silk Road city of **Samarkand**, craftworkers learned Chinese **paper-making**. Watermills beat old cotton and linen rags into smooth, cheap paper.<br><br><span class=\"para-ref\">[2.2]</span> Across Europe, scribes still scraped costly calfskin parchment from whole cattle herds! Cheap rag paper transformed Baghdad's book markets. Soon over 100 bookshops buzzed in the Paper Sellers' Market with poetry and star charts.",
           "image": "/units/ks2_early_islamic_baghdad/assets/yahya_al_wasiti_baghdad_library.jpg",
           "image_alt": "1237 Baghdad manuscript painting by Yahya al-Wasiti showing scholars discussing books beneath stacked library shelves",
           "caption": "A 1237 Baghdad painting by artist Yahya al-Wasiti showing eager scholars reading and debating beneath rows of stacked paper books.",
@@ -1295,8 +1269,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "The Translation Movement & Hunayn ibn Ishaq",
-          "text": "<span class=\"para-ref\">[2.3]</span> Al-Ma'mun sent scouts out to buy rare scrolls from Greece, Persia, and India. Inside the House of Wisdom, the **Translation Movement** saved old books before pages tore. **Muslim, Christian, and Jewish scholars** worked side by side turning Greek, Persian, and Sanskrit scrolls into **Arabic**.<br><br><span class=\"para-ref\">[2.4]</span> Their finest writer was **Hunayn ibn Ishaq**, a gifted Christian doctor. Old tales say al-Ma'mun paid him the weight of each book in pure gold! Thinkers tested each claim and fixed faults rather than copying blindly.",
-          "content": "<span class=\"para-ref\">[2.3]</span> Al-Ma'mun sent scouts out to buy rare scrolls from Greece, Persia, and India. Inside the House of Wisdom, the **Translation Movement** saved old books before pages tore. **Muslim, Christian, and Jewish scholars** worked side by side turning Greek, Persian, and Sanskrit scrolls into **Arabic**.<br><br><span class=\"para-ref\">[2.4]</span> Their finest writer was **Hunayn ibn Ishaq**, a gifted Christian doctor. Old tales say al-Ma'mun paid him the weight of each book in pure gold! Thinkers tested each claim and fixed faults rather than copying blindly.",
+          "text": "<span class=\"para-ref\">[2.3]</span> Al-Ma'mun sent messengers to buy rare ancient scrolls from Greece, Persia, and India. Inside the House of Wisdom, the **Translation Movement** rescued fragile books before they crumbled. Muslim, Christian, and Jewish scholars worked together turning Greek, Persian, and Sanskrit texts into **Arabic**.<br><br><span class=\"para-ref\">[2.4]</span> Their star translator was **Hunayn ibn Ishaq** [hoo-NAYN ib-in is-HAHK], a gifted Christian doctor. Stories say al-Ma'mun paid him the weight of every finished book in gold! Baghdad's scholars never copied old writers blindly. Instead, they tested every claim and fixed mistakes.",
+          "content": "<span class=\"para-ref\">[2.3]</span> Al-Ma'mun sent messengers to buy rare ancient scrolls from Greece, Persia, and India. Inside the House of Wisdom, the **Translation Movement** rescued fragile books before they crumbled. Muslim, Christian, and Jewish scholars worked together turning Greek, Persian, and Sanskrit texts into **Arabic**.<br><br><span class=\"para-ref\">[2.4]</span> Their star translator was **Hunayn ibn Ishaq** [hoo-NAYN ib-in is-HAHK], a gifted Christian doctor. Stories say al-Ma'mun paid him the weight of every finished book in gold! Baghdad's scholars never copied old writers blindly. Instead, they tested every claim and fixed mistakes.",
           "image": "/units/ks2_early_islamic_baghdad/assets/qarawiyyin_courtyard_fountain_fez.jpg",
           "image_alt": "Tiled courtyard, marble fountain, and carved arches of al-Qarawiyyin in Fez, founded by Fatima al-Fihri in AD 859",
           "caption": "The peaceful courtyard and fountain of al-Qarawiyyin in Fez, Morocco — founded by patron Fatima al-Fihri in AD 859.",
@@ -1330,8 +1304,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "Visionary Women Patrons — Fatima al-Fihri & Queen Zubayda",
-          "text": "<span class=\"para-ref\">[2.5]</span> Kind women shaped the Islamic Golden Age too as wise **patrons** backing good works. In AD 859, **Fatima al-Fihri** spent her family gold in Fez, Morocco. She built **al-Qarawiyyin**, a great mosque and teaching college where learners still study maths, star maps, and law today.<br><br><span class=\"para-ref\">[2.6]</span> Years earlier in Baghdad, **Queen Zubayda**, wife of Harun al-Rashid, built a desert lifeline. Walkers along the hot Hajj road to Mecca needed drink, so she paid masons to dig cool stone wells and pools.",
-          "content": "<span class=\"para-ref\">[2.5]</span> Kind women shaped the Islamic Golden Age too as wise **patrons** backing good works. In AD 859, **Fatima al-Fihri** spent her family gold in Fez, Morocco. She built **al-Qarawiyyin**, a great mosque and teaching college where learners still study maths, star maps, and law today.<br><br><span class=\"para-ref\">[2.6]</span> Years earlier in Baghdad, **Queen Zubayda**, wife of Harun al-Rashid, built a desert lifeline. Walkers along the hot Hajj road to Mecca needed drink, so she paid masons to dig cool stone wells and pools.",
+          "text": "<span class=\"para-ref\">[2.5]</span> Generous women also shaped the Islamic Golden Age as visionary patrons funding public works. In AD 859, **Fatima al-Fihri** spent her family wealth in Fez, Morocco. She founded **al-Qarawiyyin** [al-kah-rah-wee-YEEN], a grand mosque and teaching college. Students still gather there today to study maths, star maps, and law!<br><br><span class=\"para-ref\">[2.6]</span> Earlier in Baghdad, **Queen Zubayda** [zoo-BAY-dah], wife of Harun al-Rashid, planned a desert water lifeline. Thirsty pilgrims walking the hot **Hajj road** to Mecca needed water. Zubayda paid masons to dig stone wells and pools that saved thousands!",
+          "content": "<span class=\"para-ref\">[2.5]</span> Generous women also shaped the Islamic Golden Age as visionary patrons funding public works. In AD 859, **Fatima al-Fihri** spent her family wealth in Fez, Morocco. She founded **al-Qarawiyyin** [al-kah-rah-wee-YEEN], a grand mosque and teaching college. Students still gather there today to study maths, star maps, and law!<br><br><span class=\"para-ref\">[2.6]</span> Earlier in Baghdad, **Queen Zubayda** [zoo-BAY-dah], wife of Harun al-Rashid, planned a desert water lifeline. Thirsty pilgrims walking the hot **Hajj road** to Mecca needed water. Zubayda paid masons to dig stone wells and pools that saved thousands!",
           "image": "/units/ks2_early_islamic_baghdad/assets/house_of_wisdom_inventions_ks2.png",
           "image_alt": "Key Stage 2 illustrated diagram highlighting four Golden Age breakthroughs linked to Baghdad’s House of Wisdom",
           "caption": "Key Stage 2 summary diagram showing how paper, translation, star observation, and patronage powered Golden Age breakthroughs.",
@@ -1445,7 +1419,7 @@ window.UNIT_DATA = {
             "trigger": "Caliphs Harun al-Rashid and al-Ma’mun expanded the House of Wisdom while cotton-and-rag paper from Samarkand replaced costly parchment.",
             "connective": "Cheap, smooth paper made copying and sharing thousands of new Arabic books rapid and affordable.",
             "question": "How did Samarkand paper-making transform Baghdad’s book markets?",
-            "prose_hash": "1f87711379",
+            "prose_hash": "94d2391a39",
             "questionHeading": "How did Samarkand paper-making transform Baghdad’s book markets?",
             "focusClue": "How did Samarkand paper-making transform Baghdad’s book markets?",
             "dates": "Paper & Book Markets",
@@ -1462,7 +1436,7 @@ window.UNIT_DATA = {
             "trigger": "Muslim, Christian, and Jewish scholars like Hunayn ibn Ishaq translated Greek, Persian, and Sanskrit books into Arabic and tested every claim.",
             "connective": "Rescued world science in one shared Arabic language and sparked fresh discoveries across Islamic lands.",
             "question": "How did the Translation Movement rescue and improve ancient world knowledge?",
-            "prose_hash": "e14bec5261",
+            "prose_hash": "492968dffd",
             "questionHeading": "How did the Translation Movement rescue and improve ancient world knowledge?",
             "focusClue": "How did the Translation Movement rescue and improve ancient world knowledge?",
             "dates": "Translation Movement",
@@ -1479,7 +1453,7 @@ window.UNIT_DATA = {
             "trigger": "Fatima al-Fihri founded al-Qarawiyyin in Fez (AD 859), and Queen Zubayda built stone wells and reservoirs along the desert Hajj road.",
             "connective": "Spread higher education and safe travel routes right across the Islamic world.",
             "question": "How did Fatima al-Fihri and Queen Zubayda shape the Islamic Golden Age?",
-            "prose_hash": "977ea20fd1",
+            "prose_hash": "d510e7df40",
             "questionHeading": "How did Fatima al-Fihri and Queen Zubayda shape the Islamic Golden Age?",
             "focusClue": "How did Fatima al-Fihri and Queen Zubayda shape the Islamic Golden Age?",
             "dates": "Women Patrons",
@@ -1516,7 +1490,7 @@ window.UNIT_DATA = {
           "dates": "Paper & Book Markets",
           "para_ref": "[2.1]",
           "paraRef": "[2.1]",
-          "prose_hash": "1f87711379",
+          "prose_hash": "94d2391a39",
           "theme": "Paper & Book Markets"
         },
         {
@@ -1546,7 +1520,7 @@ window.UNIT_DATA = {
           "dates": "Translation Movement",
           "para_ref": "[2.3]",
           "paraRef": "[2.3]",
-          "prose_hash": "e14bec5261",
+          "prose_hash": "492968dffd",
           "theme": "Translation Movement"
         },
         {
@@ -1576,7 +1550,7 @@ window.UNIT_DATA = {
           "dates": "Women Patrons",
           "para_ref": "[2.5]",
           "paraRef": "[2.5]",
-          "prose_hash": "977ea20fd1",
+          "prose_hash": "d510e7df40",
           "theme": "Women Patrons"
         }
       ],
@@ -1789,13 +1763,13 @@ window.UNIT_DATA = {
           "question": "What did Baghdad’s scholars do instead of copying ancient writers blindly?",
           "q": "What did Baghdad’s scholars do instead of copying ancient writers blindly?",
           "options": [
-            "Thinkers tested each claim and fixed faults",
+            "They tested every claim and fixed mistakes",
             "They burned Greek and Sanskrit scrolls after reading them",
             "They paid pilgrims to carry books along the Hajj road",
             "They banned Christian and Jewish doctors from translating books"
           ],
-          "answer": "Thinkers tested each claim and fixed faults",
-          "a": "Thinkers tested each claim and fixed faults",
+          "answer": "They tested every claim and fixed mistakes",
+          "a": "They tested every claim and fixed mistakes",
           "explanation": "Scholars in the House of Wisdom did not accept old ideas without checking; they tested claims carefully and corrected errors."
         },
         {
@@ -1808,13 +1782,13 @@ window.UNIT_DATA = {
           "question": "Why did cheap rag paper make the Translation Movement in Baghdad spread so quickly?",
           "q": "Why did cheap rag paper make the Translation Movement in Baghdad spread so quickly?",
           "options": [
-            "Cheap paper beat costly parchment so bookshops and translations grew",
+            "Cheap paper replaced costly parchment so bookshops and translations boomed",
             "Watermills printed Greek scrolls without needing any human translators",
             "Hunayn ibn Ishaq banned old cattle parchment across Samarkand",
             "Christian scholars copied books onto stone walls along the Silk Road"
           ],
-          "answer": "Cheap paper beat costly parchment so bookshops and translations grew",
-          "a": "Cheap paper beat costly parchment so bookshops and translations grew",
+          "answer": "Cheap paper replaced costly parchment so bookshops and translations boomed",
+          "a": "Cheap paper replaced costly parchment so bookshops and translations boomed",
           "explanation": "Learning Chinese rag paper-making via Samarkand gave Baghdad cheap paper, fuelling over 100 bookshops and the rescue of Greek, Persian, and Sanskrit texts."
         },
         {
@@ -1852,13 +1826,13 @@ window.UNIT_DATA = {
           "question": "How did Queen Zubayda of Baghdad help thousands of thirsty travellers?",
           "q": "How did Queen Zubayda of Baghdad help thousands of thirsty travellers?",
           "options": [
-            "Digging stone wells and pools along the hot Hajj road",
+            "Funding stone wells and pools along the hot Hajj road",
             "Building rag paper mills along the River Tigris",
             "Opening grand colleges across Fez in Morocco",
             "Translating Greek star charts into Latin and Sanskrit"
           ],
-          "answer": "Digging stone wells and pools along the hot Hajj road",
-          "a": "Digging stone wells and pools along the hot Hajj road",
+          "answer": "Funding stone wells and pools along the hot Hajj road",
+          "a": "Funding stone wells and pools along the hot Hajj road",
           "explanation": "Queen Zubayda funded stone wells and water pools along the scorching desert Hajj road to Mecca, saving thousands of thirsty pilgrims."
         },
         {
@@ -1866,13 +1840,13 @@ window.UNIT_DATA = {
           "question": "How did Queen Zubayda’s desert building project protect travellers walking to Mecca?",
           "q": "How did Queen Zubayda’s desert building project protect travellers walking to Mecca?",
           "options": [
-            "She paid masons to dig cool stone wells and pools",
+            "She paid masons to dig stone wells and pools",
             "She built watermills to beat cotton rags into paper",
             "She opened over one hundred bookshops in Fez, Morocco",
             "She paid translators the weight of every book in gold"
           ],
-          "answer": "She paid masons to dig cool stone wells and pools",
-          "a": "She paid masons to dig cool stone wells and pools",
+          "answer": "She paid masons to dig stone wells and pools",
+          "a": "She paid masons to dig stone wells and pools",
           "explanation": "Along the scorching Hajj desert road to Mecca, Queen Zubayda funded stone wells and water pools that saved thousands of thirsty pilgrims."
         },
         {
@@ -1885,13 +1859,13 @@ window.UNIT_DATA = {
           "question": "How did caliphs and wealthy women patrons work in similar ways to support learning?",
           "q": "How did caliphs and wealthy women patrons work in similar ways to support learning?",
           "options": [
-            "They spent royal wealth backing colleges and water pools",
+            "They spent royal wealth funding libraries, colleges, and water lifelines",
             "Both groups stopped travellers from studying maths and star maps",
             "Only caliphs built mosques while women worked inside paper watermills",
             "Patrons in Morocco closed bookshops across Baghdad’s Paper Sellers’ Market"
           ],
-          "answer": "They spent royal wealth backing colleges and water pools",
-          "a": "They spent royal wealth backing colleges and water pools",
+          "answer": "They spent royal wealth funding libraries, colleges, and water lifelines",
+          "a": "They spent royal wealth funding libraries, colleges, and water lifelines",
           "explanation": "Just as caliphs expanded the House of Wisdom, visionary women like Fatima al-Fihri and Queen Zubayda used their wealth to fund learning and public works."
         }
       ],
@@ -2064,8 +2038,7 @@ window.UNIT_DATA = {
           "block_index": 2,
           "teacher_guidance": "Physicist Jim Al-Khalili explores Baghdad's Translation Movement, Hunayn ibn Ishaq, and how Arabic scholarship preserved and expanded ancient manuscripts."
         }
-      ],
-      "narrative_audio_pending": true
+      ]
     },
     {
       "id": "lesson_3",
@@ -2213,14 +2186,14 @@ window.UNIT_DATA = {
             "stage": 2,
             "tier": "schema",
             "question": "Why did cheap rag paper make the Translation Movement in Baghdad spread so quickly?",
-            "answer": "Cheap paper beat costly parchment so bookshops and translations grew",
+            "answer": "Cheap paper replaced costly parchment so bookshops and translations boomed",
             "explanation": "Learning Chinese rag paper-making via Samarkand gave Baghdad cheap paper, fuelling over 100 bookshops and the rescue of Greek, Persian, and Sanskrit texts."
           },
           {
             "stage": 3,
             "tier": "schema",
             "question": "How did caliphs and wealthy women patrons work in similar ways to support learning?",
-            "answer": "They spent royal wealth backing colleges and water pools",
+            "answer": "They spent royal wealth funding libraries, colleges, and water lifelines",
             "explanation": "Just as caliphs expanded the House of Wisdom, visionary women like Fatima al-Fihri and Queen Zubayda used their wealth to fund learning and public works."
           }
         ]
@@ -2267,8 +2240,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Zero, Algebra, Astrolabes & the Elephant Clock",
-          "text": "<span class=\"para-ref\">[3.1]</span> In Baghdad's House of Wisdom, **al-Khwarizmi** shared digits 0 to 9 from India. Using **zero**, called sifr, made big sums far easier than hard Roman numbers! His maths book *al-Jabr* gave English the word **algebra**, while his own name gave us algorithm.<br><br><span class=\"para-ref\">[3.2]</span> Makers like **Mariam al-Asturlabi** shaped brass astrolabes to map bright night stars. Sailors held them up to check prayer times, sail seas, and face Mecca. Clockmaker al-Jazari built his Elephant Water Clock, striking brass cymbals every half hour.",
-          "content": "<span class=\"para-ref\">[3.1]</span> In Baghdad's House of Wisdom, **al-Khwarizmi** shared digits 0 to 9 from India. Using **zero**, called sifr, made big sums far easier than hard Roman numbers! His maths book *al-Jabr* gave English the word **algebra**, while his own name gave us algorithm.<br><br><span class=\"para-ref\">[3.2]</span> Makers like **Mariam al-Asturlabi** shaped brass astrolabes to map bright night stars. Sailors held them up to check prayer times, sail seas, and face Mecca. Clockmaker al-Jazari built his Elephant Water Clock, striking brass cymbals every half hour.",
+          "text": "<span class=\"para-ref\">[3.1]</span> In Baghdad's House of Wisdom, **Muhammad al-Khwarizmi** [al-kwah-RIZ-mee] championed Hindu-Arabic numerals from 0 to 9. Using zero, called **sifr** [SIF-er], made big sums far easier than clumsy Roman numerals! His maths book al-Jabr gave us algebra, and his own name gave us algorithm.<br><br><span class=\"para-ref\">[3.2]</span> Makers like **Mariam al-Asturlabi** [al-as-toor-LAH-bee] crafted brass **astrolabes** to map bright stars. Travellers held them up to check prayer times, sail seas, and find Mecca. Engineer al-Jazari [al-jah-ZAH-ree] also built clocks like his Elephant Water Clock. Hidden floats clashed brass cymbals every half hour to advance science!",
+          "content": "<span class=\"para-ref\">[3.1]</span> In Baghdad's House of Wisdom, **Muhammad al-Khwarizmi** [al-kwah-RIZ-mee] championed Hindu-Arabic numerals from 0 to 9. Using zero, called **sifr** [SIF-er], made big sums far easier than clumsy Roman numerals! His maths book al-Jabr gave us algebra, and his own name gave us algorithm.<br><br><span class=\"para-ref\">[3.2]</span> Makers like **Mariam al-Asturlabi** [al-as-toor-LAH-bee] crafted brass **astrolabes** to map bright stars. Travellers held them up to check prayer times, sail seas, and find Mecca. Engineer al-Jazari [al-jah-ZAH-ree] also built clocks like his Elephant Water Clock. Hidden floats clashed brass cymbals every half hour to advance science!",
           "image": "/units/ks2_early_islamic_baghdad/assets/al_jazari_elephant_water_clock.jpg",
           "image_alt": "Colourful medieval manuscript painting of al-Jazari’s mechanical Elephant Water Clock with figures and dragon levers",
           "caption": "Engineer al-Jazari’s mechanical Elephant Water Clock, combining Indian, Greek, Chinese, and Islamic ideas to strike every half hour.",
@@ -2321,14 +2294,14 @@ window.UNIT_DATA = {
                 "title": "Engineer al-Jazari"
               }
             ],
-            "prose_hash": "f2d7678e5675"
+            "prose_hash": "1ad3f7348fd2"
           }
         },
         {
           "act": 2,
           "title": "Ibn al-Haytham’s Light Proof & Free Bimaristans",
-          "text": "<span class=\"para-ref\">[3.3]</span> Old Greek writers once claimed magic rays shot out of our eyes to see! Thinker **Ibn al-Haytham** doubted that guess and ran a real test. Inside a dark room with one tiny pinhole, he built a **camera obscura**. He proved light moves straight into our eyes, sparking modern cameras.<br><br><span class=\"para-ref\">[3.4]</span> Islamic towns also built free teaching clinics called **bimaristans** for rich and poor alike. Wards held cool fountains and drug shelves, giving healing guests clean clothes and coins to rest.",
-          "content": "<span class=\"para-ref\">[3.3]</span> Old Greek writers once claimed magic rays shot out of our eyes to see! Thinker **Ibn al-Haytham** doubted that guess and ran a real test. Inside a dark room with one tiny pinhole, he built a **camera obscura**. He proved light moves straight into our eyes, sparking modern cameras.<br><br><span class=\"para-ref\">[3.4]</span> Islamic towns also built free teaching clinics called **bimaristans** for rich and poor alike. Wards held cool fountains and drug shelves, giving healing guests clean clothes and coins to rest.",
+          "text": "<span class=\"para-ref\">[3.3]</span> Ancient Greek writers once claimed invisible rays shot out of human eyes to see! Scientist **Ibn al-Haytham** [IB-in al-HAY-thum] doubted that story and tested light carefully. Inside a dark room with a tiny hole, he built a pinhole **camera obscura**. He proved light travels in straight lines into our eyes, inspiring modern cameras!<br><br><span class=\"para-ref\">[3.4]</span> Islamic cities also built free teaching hospitals called **bimaristans** [bee-MAH-rih-stahnz] for rich and poor alike. Each bimaristan had clean wards, cool fountains, and a stocked pharmacy. Recovering patients even got clean clothes and pocket money to rest at home!",
+          "content": "<span class=\"para-ref\">[3.3]</span> Ancient Greek writers once claimed invisible rays shot out of human eyes to see! Scientist **Ibn al-Haytham** [IB-in al-HAY-thum] doubted that story and tested light carefully. Inside a dark room with a tiny hole, he built a pinhole **camera obscura**. He proved light travels in straight lines into our eyes, inspiring modern cameras!<br><br><span class=\"para-ref\">[3.4]</span> Islamic cities also built free teaching hospitals called **bimaristans** [bee-MAH-rih-stahnz] for rich and poor alike. Each bimaristan had clean wards, cool fountains, and a stocked pharmacy. Recovering patients even got clean clothes and pocket money to rest at home!",
           "image": "/units/ks2_early_islamic_baghdad/assets/nuri_bimaristan_hospital_portal.jpg",
           "image_alt": "Carved stone muqarnas entrance portal of the medieval Nuri Bimaristan teaching hospital",
           "caption": "The carved stone doorway of the medieval Nuri Bimaristan — a famous free teaching hospital and medical school.",
@@ -2362,8 +2335,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "Master Doctors Al-Razi & Al-Zahrawi",
-          "text": "<span class=\"para-ref\">[3.5]</span> Before choosing land for Baghdad's hospital, chief doctor **al-Razi** hung fresh meat across town. He picked the spot where meat stayed clean longest because the breeze was freshest! Careful bedside notes helped al-Razi tell **measles and smallpox** apart. Trained nurses brought warm food so sick guests could mend.<br><br><span class=\"para-ref\">[3.6]</span> In Spain near AD 1000, royal doctor **al-Zahrawi** drew over 200 surgical tools: blades, pincers, and fine bone saws. He also found natural **catgut thread** stitches that faded safely inside flesh as wounds healed.",
-          "content": "<span class=\"para-ref\">[3.5]</span> Before choosing land for Baghdad's hospital, chief doctor **al-Razi** hung fresh meat across town. He picked the spot where meat stayed clean longest because the breeze was freshest! Careful bedside notes helped al-Razi tell **measles and smallpox** apart. Trained nurses brought warm food so sick guests could mend.<br><br><span class=\"para-ref\">[3.6]</span> In Spain near AD 1000, royal doctor **al-Zahrawi** drew over 200 surgical tools: blades, pincers, and fine bone saws. He also found natural **catgut thread** stitches that faded safely inside flesh as wounds healed.",
+          "text": "<span class=\"para-ref\">[3.5]</span> Before building Baghdad's hospital, chief doctor **al-Razi** [al-RAH-zee] hung fresh meat across town. He picked the spot where meat rotted slowest because the air was cleanest! Careful bedside notes helped al-Razi tell measles apart from smallpox. Trained nurses served healthy meals to help sick people recover.<br><br><span class=\"para-ref\">[3.6]</span> In Spain around AD 1000, royal surgeon **al-Zahrawi** [al-zah-RAH-wee] wrote an illustrated medical guide. He drew over 200 surgical tools, including forceps, scalpels, and delicate bone saws. He also discovered **catgut stitches** that dissolved safely inside wounds as patients began to heal!",
+          "content": "<span class=\"para-ref\">[3.5]</span> Before building Baghdad's hospital, chief doctor **al-Razi** [al-RAH-zee] hung fresh meat across town. He picked the spot where meat rotted slowest because the air was cleanest! Careful bedside notes helped al-Razi tell measles apart from smallpox. Trained nurses served healthy meals to help sick people recover.<br><br><span class=\"para-ref\">[3.6]</span> In Spain around AD 1000, royal surgeon **al-Zahrawi** [al-zah-RAH-wee] wrote an illustrated medical guide. He drew over 200 surgical tools, including forceps, scalpels, and delicate bone saws. He also discovered **catgut stitches** that dissolved safely inside wounds as patients began to heal!",
           "image": "/units/ks2_early_islamic_baghdad/assets/dioscorides_honey_medicine_baghdad.jpg",
           "image_alt": "1224 Baghdad manuscript illustration showing an Arab physician stirring honey medicine over a brazier",
           "caption": "An AD 1224 Baghdad manuscript painting showing a doctor carefully preparing soothing honey medicine for a patient.",
@@ -2477,7 +2450,7 @@ window.UNIT_DATA = {
             "trigger": "Al-Khwarizmi championed 0–9 numerals (*sifr*), algebra, and algorithms, while Mariam al-Asturlabi made brass astrolabes and al-Jazari built water clocks.",
             "connective": "Accurate numbers and measuring tools empowered scientists to test nature with real experiments.",
             "question": "How did Baghdad’s maths, astrolabes, and clocks advance world science?",
-            "prose_hash": "ff22136c01",
+            "prose_hash": "01153ac040",
             "questionHeading": "How did Baghdad’s maths, astrolabes, and clocks advance world science?",
             "focusClue": "How did Baghdad’s maths, astrolabes, and clocks advance world science?",
             "dates": "Maths, Stars & Clocks",
@@ -2494,7 +2467,7 @@ window.UNIT_DATA = {
             "trigger": "Ibn al-Haytham used a pinhole *camera obscura* to prove light enters our eyes in straight lines, while cities built free *bimaristan* hospitals.",
             "connective": "Careful observation and public hospital wards allowed doctors to study illnesses and surgery systematically.",
             "question": "What did Ibn al-Haytham prove about light, and how did bimaristans help?",
-            "prose_hash": "272d8d63f3",
+            "prose_hash": "4574cbe049",
             "questionHeading": "What did Ibn al-Haytham prove about light, and how did bimaristans help?",
             "focusClue": "What did Ibn al-Haytham prove about light, and how did bimaristans help?",
             "dates": "Optics & Bimaristans",
@@ -2511,7 +2484,7 @@ window.UNIT_DATA = {
             "trigger": "Al-Razi tested Baghdad’s cleanest air and told measles from smallpox, while al-Zahrawi designed 200 surgical tools and dissolving catgut stitches.",
             "connective": "Set medical and surgical standards studied across the Islamic world and Europe for centuries.",
             "question": "How did al-Razi and al-Zahrawi help sick people heal well?",
-            "prose_hash": "70765ab039",
+            "prose_hash": "30b9e88cf6",
             "questionHeading": "How did al-Razi and al-Zahrawi help sick people heal well?",
             "focusClue": "How did al-Razi and al-Zahrawi help sick people heal well?",
             "dates": "Doctors & Surgery",
@@ -2548,7 +2521,7 @@ window.UNIT_DATA = {
           "dates": "Maths, Stars & Clocks",
           "para_ref": "[3.1]",
           "paraRef": "[3.1]",
-          "prose_hash": "ff22136c01",
+          "prose_hash": "01153ac040",
           "theme": "Maths, Stars & Clocks"
         },
         {
@@ -2578,7 +2551,7 @@ window.UNIT_DATA = {
           "dates": "Optics & Bimaristans",
           "para_ref": "[3.3]",
           "paraRef": "[3.3]",
-          "prose_hash": "272d8d63f3",
+          "prose_hash": "4574cbe049",
           "theme": "Optics & Bimaristans"
         },
         {
@@ -2608,7 +2581,7 @@ window.UNIT_DATA = {
           "dates": "Doctors & Surgery",
           "para_ref": "[3.5]",
           "paraRef": "[3.5]",
-          "prose_hash": "70765ab039",
+          "prose_hash": "30b9e88cf6",
           "theme": "Doctors & Surgery"
         }
       ],
@@ -2701,14 +2674,14 @@ window.UNIT_DATA = {
           "question": "Which number system (including zero, called sifr) did Baghdad mathematician Muhammad al-Khwarizmi champion?",
           "q": "Which number system (including zero, called sifr) did Baghdad mathematician Muhammad al-Khwarizmi champion?",
           "options": [
-            "Digits 0 to 9 from India, using zero (sifr)",
+            "Hindu-Arabic numerals (0 to 9)",
             "Roman numerals (I, V, X, C)",
             "Babylonian wedge marks",
             "Greek alphabet tallies"
           ],
           "correct": 0,
-          "answer": "Digits 0 to 9 from India, using zero (sifr)",
-          "a": "Digits 0 to 9 from India, using zero (sifr)",
+          "answer": "Hindu-Arabic numerals (0 to 9)",
+          "a": "Hindu-Arabic numerals (0 to 9)",
           "explanation": "Al-Khwarizmi championed Hindu-Arabic numerals from 0 to 9, including zero (sifr), making big calculations clear and fast."
         },
         {
@@ -2776,13 +2749,13 @@ window.UNIT_DATA = {
           "q": "What wrong ancient Greek idea about human eyesight did scientist Ibn al-Haytham challenge?",
           "options": [
             "That people could see through solid brick walls",
-            "That magic rays shot out of our eyes to see",
+            "That invisible rays shot out of human eyes to touch objects",
             "That human eyes glowed bright green in the dark",
             "That sunlight travelled in zig-zag circles"
           ],
           "correct": 1,
-          "answer": "That magic rays shot out of our eyes to see",
-          "a": "That magic rays shot out of our eyes to see",
+          "answer": "That invisible rays shot out of human eyes to touch objects",
+          "a": "That invisible rays shot out of human eyes to touch objects",
           "explanation": "For centuries ancient writers claimed rays beamed out of our eyes, until Ibn al-Haytham tested light experimentally."
         },
         {
@@ -2792,12 +2765,12 @@ window.UNIT_DATA = {
           "options": [
             "That oil lamps burn just as brightly inside airless glass jars",
             "That thunder always travels faster than flashes of lightning",
-            "That light moves straight into our eyes",
+            "That light travels in straight lines directly into our eyes",
             "That polished bronze mirrors reflect heat but block daylight"
           ],
           "correct": 2,
-          "answer": "That light moves straight into our eyes",
-          "a": "That light moves straight into our eyes",
+          "answer": "That light travels in straight lines directly into our eyes",
+          "a": "That light travels in straight lines directly into our eyes",
           "explanation": "Inside a pitch-dark room with a tiny pinhole, Ibn al-Haytham proved light travels in straight lines into the eye."
         },
         {
@@ -2808,11 +2781,11 @@ window.UNIT_DATA = {
             "A walled desert inn where Silk Road camel trains rested overnight",
             "A shaded covered bazaar selling Indian spices and white porcelain",
             "A royal paper mill beating cotton rags beside the River Tigris",
-            "A free teaching clinic welcoming both rich and poor guests"
+            "A free teaching hospital welcoming both rich and poor patients"
           ],
           "correct": 3,
-          "answer": "A free teaching clinic welcoming both rich and poor guests",
-          "a": "A free teaching clinic welcoming both rich and poor guests",
+          "answer": "A free teaching hospital welcoming both rich and poor patients",
+          "a": "A free teaching hospital welcoming both rich and poor patients",
           "explanation": "Islamic bimaristans were clean, free teaching hospitals where rich and poor citizens alike received medical care."
         },
         {
@@ -2820,14 +2793,14 @@ window.UNIT_DATA = {
           "question": "How did a bimaristan care for recovering patients even as they left to go home?",
           "q": "How did a bimaristan care for recovering patients even as they left to go home?",
           "options": [
-            "Healing guests got clean clothes and coins to rest",
+            "Patients received clean clothes and pocket money to rest at home while recovering",
             "Recovering patients had to bake mud bricks for a week to pay off their medical bill",
             "Only wealthy nobles were treated inside while poor townspeople waited by the gates",
             "Doctors sent recovering patients straight back to work on canal boats the same day"
           ],
           "correct": 0,
-          "answer": "Healing guests got clean clothes and coins to rest",
-          "a": "Healing guests got clean clothes and coins to rest",
+          "answer": "Patients received clean clothes and pocket money to rest at home while recovering",
+          "a": "Patients received clean clothes and pocket money to rest at home while recovering",
           "explanation": "Bimaristans featured separate clean wards, cooling fountains, an inspected pharmacy, and recovery money for poorer patients."
         },
         {
@@ -2840,13 +2813,13 @@ window.UNIT_DATA = {
           "question": "How did thinkers like Ibn al-Haytham and al-Khwarizmi improve on older methods?",
           "q": "How did thinkers like Ibn al-Haytham and al-Khwarizmi improve on older methods?",
           "options": [
-            "Ibn al-Haytham tested light while al-Khwarizmi shared zero and digits",
+            "Ibn al-Haytham tested light while al-Khwarizmi championed zero",
             "Both scholars proved invisible rays shot out of human eyes",
             "Roman numerals replaced Hindu-Arabic digits inside every free hospital",
             "Bimaristans used brass astrolabes to cure patients without pharmacies"
           ],
-          "answer": "Ibn al-Haytham tested light while al-Khwarizmi shared zero and digits",
-          "a": "Ibn al-Haytham tested light while al-Khwarizmi shared zero and digits",
+          "answer": "Ibn al-Haytham tested light while al-Khwarizmi championed zero",
+          "a": "Ibn al-Haytham tested light while al-Khwarizmi championed zero",
           "explanation": "Al-Khwarizmi replaced clumsy Roman numerals with 0–9 and algebra, while Ibn al-Haytham tested Greek sight claims with his dark-room pinhole experiment."
         },
         {
@@ -2854,13 +2827,13 @@ window.UNIT_DATA = {
           "question": "Why did chief doctor al-Razi hang pieces of fresh meat across different parts of Baghdad?",
           "q": "Why did chief doctor al-Razi hang pieces of fresh meat across different parts of Baghdad?",
           "options": [
-            "To pick the spot where meat stayed clean longest",
+            "To pick the cleanest air where meat rotted slowest",
             "To feed stray cats guarding the hospital pharmacy",
             "To dry meat rations for travelling Silk Road caravans",
             "To test how straight light rays warmed dark rooms"
           ],
-          "answer": "To pick the spot where meat stayed clean longest",
-          "a": "To pick the spot where meat stayed clean longest",
+          "answer": "To pick the cleanest air where meat rotted slowest",
+          "a": "To pick the cleanest air where meat rotted slowest",
           "explanation": "Al-Razi hung fresh meat around Baghdad and built the new hospital where meat rotted slowest because the air was cleanest."
         },
         {
@@ -2883,13 +2856,13 @@ window.UNIT_DATA = {
           "question": "Around AD 1000 in Spain, how many surgical tools did royal surgeon al-Zahrawi draw in his medical guide?",
           "q": "Around AD 1000 in Spain, how many surgical tools did royal surgeon al-Zahrawi draw in his medical guide?",
           "options": [
-            "Over 200 surgical tools, including blades, pincers, and bone saws",
+            "Over 200 surgical tools, including forceps, scalpels, and bone saws",
             "Only twelve bronze knives carved from cedar wood",
             "Fifty brass astrolabes used to map bright stars",
             "Thirty water clocks powered by hidden floats"
           ],
-          "answer": "Over 200 surgical tools, including blades, pincers, and bone saws",
-          "a": "Over 200 surgical tools, including blades, pincers, and bone saws",
+          "answer": "Over 200 surgical tools, including forceps, scalpels, and bone saws",
+          "a": "Over 200 surgical tools, including forceps, scalpels, and bone saws",
           "explanation": "In Spain around AD 1000, royal surgeon al-Zahrawi drew over 200 medical tools—including forceps, scalpels, and bone saws—in his illustrated surgical guide."
         },
         {
@@ -2898,13 +2871,13 @@ window.UNIT_DATA = {
           "q": "What clever discovery did surgeon al-Zahrawi make using natural catgut thread?",
           "options": [
             "Strong woven strings for tying brass star plates onto sea astrolabes",
-            "Catgut stitches that faded safely inside flesh as wounds healed",
+            "Internal stitches that dissolved safely inside the body as wounds healed",
             "Tough waterproof cord for stitching wooden dhow ship planks at Basra",
             "Fine braided wicks for burning scented olive oil inside mosque glass lamps"
           ],
           "correct": 1,
-          "answer": "Catgut stitches that faded safely inside flesh as wounds healed",
-          "a": "Catgut stitches that faded safely inside flesh as wounds healed",
+          "answer": "Internal stitches that dissolved safely inside the body as wounds healed",
+          "a": "Internal stitches that dissolved safely inside the body as wounds healed",
           "explanation": "Al-Zahrawi discovered that natural catgut stitches dissolved harmlessly inside the body without needing a second cut!"
         },
         {
@@ -2917,13 +2890,13 @@ window.UNIT_DATA = {
           "question": "How did Islamic bimaristans and doctors like al-Razi and al-Zahrawi improve patient care?",
           "q": "How did Islamic bimaristans and doctors like al-Razi and al-Zahrawi improve patient care?",
           "options": [
-            "Clean hospitals, bedside notes, and fading stitches helped healing",
+            "Clean airy hospitals, careful notes, and dissolving stitches helped recovery",
             "Patients paid gold coins before nurses served healthy hospital meals",
             "Al-Zahrawi built water clocks instead of writing medical tool guides",
             "Free hospitals turned away poor citizens and treated royal soldiers only"
           ],
-          "answer": "Clean hospitals, bedside notes, and fading stitches helped healing",
-          "a": "Clean hospitals, bedside notes, and fading stitches helped healing",
+          "answer": "Clean airy hospitals, careful notes, and dissolving stitches helped recovery",
+          "a": "Clean airy hospitals, careful notes, and dissolving stitches helped recovery",
           "explanation": "Bimaristans treated rich and poor in clean wards, al-Razi picked clean air and wrote bedside notes, and al-Zahrawi created dissolving catgut stitches."
         }
       ],
@@ -3097,8 +3070,7 @@ window.UNIT_DATA = {
           "block_index": 2,
           "teacher_guidance": "Examines Ibn al-Haytham's camera obscura experiments proving light travels in straight lines into the eye alongside Golden Age medical science."
         }
-      ],
-      "narrative_audio_pending": true
+      ]
     },
     {
       "id": "lesson_4",
@@ -3197,7 +3169,7 @@ window.UNIT_DATA = {
           {
             "stage": 1,
             "question": "Which number system (including zero, called sifr) did Baghdad mathematician Muhammad al-Khwarizmi champion?",
-            "answer": "Digits 0 to 9 from India, using zero (sifr)",
+            "answer": "Hindu-Arabic numerals (0 to 9)",
             "explanation": "Al-Khwarizmi championed Hindu-Arabic numerals from 0 to 9, including zero (sifr), making big calculations clear and fast."
           },
           {
@@ -3215,19 +3187,19 @@ window.UNIT_DATA = {
           {
             "stage": 2,
             "question": "What wrong ancient Greek idea about human eyesight did scientist Ibn al-Haytham challenge?",
-            "answer": "That magic rays shot out of our eyes to see",
+            "answer": "That invisible rays shot out of human eyes to touch objects",
             "explanation": "For centuries ancient writers claimed rays beamed out of our eyes, until Ibn al-Haytham tested light experimentally."
           },
           {
             "stage": 2,
             "question": "What did Ibn al-Haytham prove inside his dark-room pinhole \"camera obscura\"?",
-            "answer": "That light moves straight into our eyes",
+            "answer": "That light travels in straight lines directly into our eyes",
             "explanation": "Inside a pitch-dark room with a tiny pinhole, Ibn al-Haytham proved light travels in straight lines into the eye."
           },
           {
             "stage": 2,
             "question": "What was a \"bimaristan\" in Baghdad and other Golden Age Islamic cities?",
-            "answer": "A free teaching clinic welcoming both rich and poor guests",
+            "answer": "A free teaching hospital welcoming both rich and poor patients",
             "explanation": "Islamic bimaristans were clean, free teaching hospitals where rich and poor citizens alike received medical care."
           },
           {
@@ -3239,21 +3211,21 @@ window.UNIT_DATA = {
           {
             "stage": 3,
             "question": "Why did chief doctor al-Razi hang pieces of fresh meat across different parts of Baghdad?",
-            "answer": "To pick the spot where meat stayed clean longest",
+            "answer": "To pick the cleanest air where meat rotted slowest",
             "explanation": "Al-Razi hung fresh meat around Baghdad and built the new hospital where meat rotted slowest because the air was cleanest."
           },
           {
             "stage": 2,
             "tier": "schema",
             "question": "How did thinkers like Ibn al-Haytham and al-Khwarizmi improve on older methods?",
-            "answer": "Ibn al-Haytham tested light while al-Khwarizmi shared zero and digits",
+            "answer": "Ibn al-Haytham tested light while al-Khwarizmi championed zero",
             "explanation": "Al-Khwarizmi replaced clumsy Roman numerals with 0–9 and algebra, while Ibn al-Haytham tested Greek sight claims with his dark-room pinhole experiment."
           },
           {
             "stage": 3,
             "tier": "schema",
             "question": "How did Islamic bimaristans and doctors like al-Razi and al-Zahrawi improve patient care?",
-            "answer": "Clean hospitals, bedside notes, and fading stitches helped healing",
+            "answer": "Clean airy hospitals, careful notes, and dissolving stitches helped recovery",
             "explanation": "Bimaristans treated rich and poor in clean wards, al-Razi picked clean air and wrote bedside notes, and al-Zahrawi created dissolving catgut stitches."
           }
         ]
@@ -3300,8 +3272,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Covered Bazaars, Silk Caravans & Roadside Caravanserais",
-          "text": "<span class=\"para-ref\">[4.1]</span> Baghdad stood where Asia, Africa, and Europe met, filling stalls with rare treasures. Covered market halls called **bazaars** and **souks** smelled of Indian pepper, spice, and sweet cloves. Chests shone with Chinese silk, white clay bowls, Persian rugs, and blown glass.<br><br><span class=\"para-ref\">[4.2]</span> Long camel trains crossed hot **Silk Road** tracks to supply the city. Every thirty miles stood a brick inn called a **caravanserai**. Locked high gates kept crews safe from thieves overnight while beasts drank at cool wells.",
-          "content": "<span class=\"para-ref\">[4.1]</span> Baghdad stood where Asia, Africa, and Europe met, filling stalls with rare treasures. Covered market halls called **bazaars** and **souks** smelled of Indian pepper, spice, and sweet cloves. Chests shone with Chinese silk, white clay bowls, Persian rugs, and blown glass.<br><br><span class=\"para-ref\">[4.2]</span> Long camel trains crossed hot **Silk Road** tracks to supply the city. Every thirty miles stood a brick inn called a **caravanserai**. Locked high gates kept crews safe from thieves overnight while beasts drank at cool wells.",
+          "text": "<span class=\"para-ref\">[4.1]</span> Baghdad sat where Asia, Africa, and Europe met, making its markets world famous. Shaded **bazaars**, or souks, smelled of Indian pepper, cardamom, and sweet cinnamon. Stalls gleamed with Chinese silk, white porcelain, Persian rugs, and blown glass. Long caravans of two-humped camels crossed hot **Silk Road** desert trails.<br><br><span class=\"para-ref\">[4.2]</span> Every thirty kilometres along the road stood a walled inn called a **caravanserai** [kar-uh-VAN-suh-ry]. Locked brick gates kept traders safe from desert bandits at night. Tired camels drank cool well water while merchants shared spiced stews by firelight!",
+          "content": "<span class=\"para-ref\">[4.1]</span> Baghdad sat where Asia, Africa, and Europe met, making its markets world famous. Shaded **bazaars**, or souks, smelled of Indian pepper, cardamom, and sweet cinnamon. Stalls gleamed with Chinese silk, white porcelain, Persian rugs, and blown glass. Long caravans of two-humped camels crossed hot **Silk Road** desert trails.<br><br><span class=\"para-ref\">[4.2]</span> Every thirty kilometres along the road stood a walled inn called a **caravanserai** [kar-uh-VAN-suh-ry]. Locked brick gates kept traders safe from desert bandits at night. Tired camels drank cool well water while merchants shared spiced stews by firelight!",
           "image": "/units/ks2_early_islamic_baghdad/assets/wasiti_camel_caravan_silk_road.jpg",
           "image_alt": "Medieval Baghdad manuscript painting by Yahya al-Wasiti showing travellers and pack camels on a Silk Road caravan",
           "caption": "A Silk Road camel caravan painted in Baghdad by Yahya al-Wasiti in AD 1237, showing pack camels hauling goods between desert stops.",
@@ -3335,8 +3307,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "Indian Ocean Dhow Ships & Paper Sakk Cheques",
-          "text": "<span class=\"para-ref\">[4.3]</span> River skiffs hauled heavy packs down the Tigris to the port of **Basra**. Sailors filled wood **dhow ships** made from planks sewn tight with coconut rope! Tall sails caught winds across the **Indian Ocean** to India and China. Pilots steered safely by stars with brass astrolabes.<br><br><span class=\"para-ref\">[4.4]</span> Heavy sacks of silver coins drew sea raiders and highway thieves. Smart Baghdad banks wrote signed note slips called a **sakk**. Traders cashed those safe slips afar, giving English our word cheque.",
-          "content": "<span class=\"para-ref\">[4.3]</span> River skiffs hauled heavy packs down the Tigris to the port of **Basra**. Sailors filled wood **dhow ships** made from planks sewn tight with coconut rope! Tall sails caught winds across the **Indian Ocean** to India and China. Pilots steered safely by stars with brass astrolabes.<br><br><span class=\"para-ref\">[4.4]</span> Heavy sacks of silver coins drew sea raiders and highway thieves. Smart Baghdad banks wrote signed note slips called a **sakk**. Traders cashed those safe slips afar, giving English our word cheque.",
+          "text": "<span class=\"para-ref\">[4.3]</span> River boats also carried crates south down the Tigris to the busy sea port of **Basra**. Sailors loaded wooden **dhow** [DOW] ships built from planks stitched tightly with coconut rope! Tall triangular sails caught ocean winds across the Indian Ocean towards India and China. Captains steered safely at night by checking star heights with brass astrolabes.<br><br><span class=\"para-ref\">[4.4]</span> Carrying heavy coin sacks on long-distance trade risked bandit or pirate attacks. Clever Baghdad bankers solved this by writing signed paper slips called a **sakk** [SAHK]. Merchants cashed them safely afar, giving English our word **cheque**!",
+          "content": "<span class=\"para-ref\">[4.3]</span> River boats also carried crates south down the Tigris to the busy sea port of **Basra**. Sailors loaded wooden **dhow** [DOW] ships built from planks stitched tightly with coconut rope! Tall triangular sails caught ocean winds across the Indian Ocean towards India and China. Captains steered safely at night by checking star heights with brass astrolabes.<br><br><span class=\"para-ref\">[4.4]</span> Carrying heavy coin sacks on long-distance trade risked bandit or pirate attacks. Clever Baghdad bankers solved this by writing signed paper slips called a **sakk** [SAHK]. Merchants cashed them safely afar, giving English our word **cheque**!",
           "image": "/units/ks2_early_islamic_baghdad/assets/brick_silk_road_caravanserai.jpg",
           "image_alt": "Arched brick courtyard of a fortified Silk Road caravanserai roadside inn where camel caravans rested safely",
           "caption": "Arched brick courtyard of a Silk Road caravanserai — walled roadside inns built a day’s camel march (about 30 km) apart.",
@@ -3370,8 +3342,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "Viking Silver Dirhams in Jorvik & King Offa’s Gold Coin",
-          "text": "<span class=\"para-ref\">[4.5]</span> Silver trade coins struck in Baghdad even reached snow lands and Britain! Pure Abbasid **silver dirhams** bearing crisp Arabic script sailed north up wild river routes. Vikings prized those bright coins for buying furs and swords, burying coin hoards near **Jorvik**, now **York**.<br><br><span class=\"para-ref\">[4.6]</span> Years earlier in England, **King Offa of Mercia** admired Islamic gold pieces too. Near AD 774, Offa struck a famous gold coin copying an Abbasid Arabic dinar beside his own name.",
-          "content": "<span class=\"para-ref\">[4.5]</span> Silver trade coins struck in Baghdad even reached snow lands and Britain! Pure Abbasid **silver dirhams** bearing crisp Arabic script sailed north up wild river routes. Vikings prized those bright coins for buying furs and swords, burying coin hoards near **Jorvik**, now **York**.<br><br><span class=\"para-ref\">[4.6]</span> Years earlier in England, **King Offa of Mercia** admired Islamic gold pieces too. Near AD 774, Offa struck a famous gold coin copying an Abbasid Arabic dinar beside his own name.",
+          "text": "<span class=\"para-ref\">[4.5]</span> Silver trade coins struck for Baghdad's caliphs even reached snowy Scandinavia and Britain! Pure Abbasid silver **dirhams** [DEER-hamz] with Arabic script flowed north up Russian rivers. Vikings prized this trusted silver for buying furs and swords. They even buried shining dirham hoards near **Jorvik** [YOR-vik], modern York!<br><br><span class=\"para-ref\">[4.6]</span> Even earlier, in Anglo-Saxon Britain, **King Offa of Mercia** admired Islamic gold coins. Around AD 774, Offa minted a famous gold coin copying an Abbasid Arabic **dinar**. Swirling Arabic letters beside Offa's name prove how far Baghdad's trade reached!",
+          "content": "<span class=\"para-ref\">[4.5]</span> Silver trade coins struck for Baghdad's caliphs even reached snowy Scandinavia and Britain! Pure Abbasid silver **dirhams** [DEER-hamz] with Arabic script flowed north up Russian rivers. Vikings prized this trusted silver for buying furs and swords. They even buried shining dirham hoards near **Jorvik** [YOR-vik], modern York!<br><br><span class=\"para-ref\">[4.6]</span> Even earlier, in Anglo-Saxon Britain, **King Offa of Mercia** admired Islamic gold coins. Around AD 774, Offa minted a famous gold coin copying an Abbasid Arabic **dinar**. Swirling Arabic letters beside Offa's name prove how far Baghdad's trade reached!",
           "image": "/units/ks2_early_islamic_baghdad/assets/viking_europe_dirham_hoard_map.jpg",
           "image_alt": "Map showing archaeological finds of Islamic silver dirham coin hoards across Viking Russia, Scandinavia, and Britain",
           "caption": "Map of Islamic silver dirham hoards uncovered across Viking trade routes from Russia and Scandinavia right into Britain.",
@@ -3485,7 +3457,7 @@ window.UNIT_DATA = {
             "trigger": "Camel caravans trekked across deserts, resting every 30 km inside walled caravanserais to bring Chinese silk, porcelain, and Persian rugs to Baghdad’s souks.",
             "connective": "Connected overland Silk Road trails directly to Iraq’s rivers and southern sea ports.",
             "question": "How did camel trails and walled inns supply Baghdad’s busy markets?",
-            "prose_hash": "0ab1222cb3",
+            "prose_hash": "c8c64e5fb2",
             "questionHeading": "How did camel trails and walled inns supply Baghdad’s busy markets?",
             "focusClue": "How did camel trails and walled inns supply Baghdad’s busy markets?",
             "dates": "Silk Road Caravans",
@@ -3502,7 +3474,7 @@ window.UNIT_DATA = {
             "trigger": "Triangular-sailed wooden dhows sailed from Basra across the Indian Ocean using astrolabes, while bankers invented paper sakk cheques.",
             "connective": "Flooded Abbasid markets with silver wealth that soon flowed north along river routes towards Europe.",
             "question": "How did wooden dhows and paper sakk cheques boost long-distance trade?",
-            "prose_hash": "221b72bba4",
+            "prose_hash": "f9a03f741b",
             "questionHeading": "How did wooden dhows and paper sakk cheques boost long-distance trade?",
             "focusClue": "How did wooden dhows and paper sakk cheques boost long-distance trade?",
             "dates": "Dhows & Sakk Banking",
@@ -3519,7 +3491,7 @@ window.UNIT_DATA = {
             "trigger": "Thousands of pure Abbasid silver dirhams reached Viking Scandinavia and Jorvik (York), while King Offa of Mercia copied an Arabic gold dinar.",
             "connective": "Proves Baghdad’s Golden Age trade network reached all the way to medieval Britain.",
             "question": "What proves Baghdad’s trade coins reached Viking Jorvik and Anglo-Saxon Britain?",
-            "prose_hash": "1ea030881f",
+            "prose_hash": "ade1f9a9f4",
             "questionHeading": "What proves Baghdad’s trade coins reached Viking Jorvik and Anglo-Saxon Britain?",
             "focusClue": "What proves Baghdad’s trade coins reached Viking Jorvik and Anglo-Saxon Britain?",
             "dates": "Global Coin Links",
@@ -3556,7 +3528,7 @@ window.UNIT_DATA = {
           "dates": "Silk Road Caravans",
           "para_ref": "[4.1]",
           "paraRef": "[4.1]",
-          "prose_hash": "0ab1222cb3",
+          "prose_hash": "c8c64e5fb2",
           "theme": "Silk Road Caravans"
         },
         {
@@ -3586,7 +3558,7 @@ window.UNIT_DATA = {
           "dates": "Dhows & Sakk Banking",
           "para_ref": "[4.3]",
           "paraRef": "[4.3]",
-          "prose_hash": "221b72bba4",
+          "prose_hash": "f9a03f741b",
           "theme": "Dhows & Sakk Banking"
         },
         {
@@ -3616,7 +3588,7 @@ window.UNIT_DATA = {
           "dates": "Global Coin Links",
           "para_ref": "[4.5]",
           "paraRef": "[4.5]",
-          "prose_hash": "1ea030881f",
+          "prose_hash": "ade1f9a9f4",
           "theme": "Global Coin Links"
         }
       ],
@@ -3710,13 +3682,13 @@ window.UNIT_DATA = {
           "q": "What were Baghdad’s shaded covered marketplaces called?",
           "options": [
             "Agoras and forums",
-            "Bazaars and souks",
+            "Bazaars (or souks)",
             "Amphitheatres",
             "Barracks"
           ],
           "correct": 1,
-          "answer": "Bazaars and souks",
-          "a": "Bazaars and souks",
+          "answer": "Bazaars (or souks)",
+          "a": "Bazaars (or souks)",
           "explanation": "Baghdad’s shaded covered market streets were called bazaars or souks, fragrant with spices and stacked with silk and glass."
         },
         {
@@ -3726,12 +3698,12 @@ window.UNIT_DATA = {
           "options": [
             "Potatoes, yellow sweetcorn, red tomatoes, and dried blocks of tree rubber",
             "British mined coal, iron railway tracks, and steam-powered weaving looms",
-            "Indian pepper, Chinese silk, white clay bowls, and Persian rugs",
+            "Indian pepper and spices, Chinese silk and porcelain, and Persian rugs",
             "Norwegian whale bone, Scottish woollen tartans, and thick oak barrels"
           ],
           "correct": 2,
-          "answer": "Indian pepper, Chinese silk, white clay bowls, and Persian rugs",
-          "a": "Indian pepper, Chinese silk, white clay bowls, and Persian rugs",
+          "answer": "Indian pepper and spices, Chinese silk and porcelain, and Persian rugs",
+          "a": "Indian pepper and spices, Chinese silk and porcelain, and Persian rugs",
           "explanation": "Two-humped camel caravans trekked across Asia carrying Indian spices, Chinese silk and white porcelain, and Persian carpets."
         },
         {
@@ -3742,11 +3714,11 @@ window.UNIT_DATA = {
             "Every five hundred kilometres across wide deserts",
             "Every two kilometres just outside Baghdad's gates",
             "Only inside major coastal sea ports such as Basra",
-            "Every thirty miles (one day's camel march)"
+            "Every thirty kilometres (about one day’s camel march)"
           ],
           "correct": 3,
-          "answer": "Every thirty miles (one day's camel march)",
-          "a": "Every thirty miles (one day's camel march)",
+          "answer": "Every thirty kilometres (about one day’s camel march)",
+          "a": "Every thirty kilometres (about one day’s camel march)",
           "explanation": "Spacing walled caravanserais 30 km apart meant camel caravans could reach locked gates, water wells, and hot food before nightfall."
         },
         {
@@ -3754,13 +3726,13 @@ window.UNIT_DATA = {
           "question": "How did a roadside caravanserai protect merchants and their camels overnight?",
           "q": "How did a roadside caravanserai protect merchants and their camels overnight?",
           "options": [
-            "Locked high gates kept crews safe from thieves overnight",
+            "Locked brick gates kept traders safe from desert bandits",
             "Armed warships patrolled along dry Silk Road desert trails",
             "Paper cheques stopped thieves from stealing camel caravans",
             "Brass astrolabes warned travellers whenever storms approached"
           ],
-          "answer": "Locked high gates kept crews safe from thieves overnight",
-          "a": "Locked high gates kept crews safe from thieves overnight",
+          "answer": "Locked brick gates kept traders safe from desert bandits",
+          "a": "Locked brick gates kept traders safe from desert bandits",
           "explanation": "Built every thirty kilometres along the Silk Road, walled caravanserais locked their brick gates at night so bandits could not attack merchants."
         },
         {
@@ -3768,13 +3740,13 @@ window.UNIT_DATA = {
           "question": "What aromatic spices and luxury goods arrived in Baghdad’s shaded bazaars?",
           "q": "What aromatic spices and luxury goods arrived in Baghdad’s shaded bazaars?",
           "options": [
-            "Indian pepper, sweet spice, Chinese silk, and white clay bowls",
+            "Indian pepper, cardamom, cinnamon, Chinese silk, and porcelain",
             "Scandinavian furs, walrus ivory, and Anglo-Saxon silver pennies",
             "Coconut-rope dhow planks and heavy gold chests from York",
             "Sweet rosewater syrups and glazed bowls from Basra’s mosques"
           ],
-          "answer": "Indian pepper, sweet spice, Chinese silk, and white clay bowls",
-          "a": "Indian pepper, sweet spice, Chinese silk, and white clay bowls",
+          "answer": "Indian pepper, cardamom, cinnamon, Chinese silk, and porcelain",
+          "a": "Indian pepper, cardamom, cinnamon, Chinese silk, and porcelain",
           "explanation": "Sitting where Asia, Africa, and Europe met, Baghdad’s souks sold spices from India alongside silk, porcelain, Persian rugs, and blown glass."
         },
         {
@@ -3797,13 +3769,13 @@ window.UNIT_DATA = {
           "question": "How were the wooden hull planks of an Arab \"dhow\" trading ship held together?",
           "q": "How were the wooden hull planks of an Arab \"dhow\" trading ship held together?",
           "options": [
-            "Sewn tight with coconut rope",
+            "Stitched tightly with coconut rope",
             "Pinned together with heavy brass rivets",
             "Glued using melted beeswax from caravans",
             "Locked inside stone river canals"
           ],
-          "answer": "Sewn tight with coconut rope",
-          "a": "Sewn tight with coconut rope",
+          "answer": "Stitched tightly with coconut rope",
+          "a": "Stitched tightly with coconut rope",
           "explanation": "At Basra, shipbuilders stitched wooden dhow planks tightly together with coconut rope and raised tall triangular sails for the Indian Ocean."
         },
         {
@@ -3827,13 +3799,13 @@ window.UNIT_DATA = {
           "q": "What was an Abbasid paper \"sakk\", and which modern English banking word comes from it?",
           "options": [
             "A heavy leather silk-merchant saddlebag; gave English the word \"sack\"",
-            "A signed paper slip cashed afar; it gave us cheque",
+            "A signed paper payment slip cashed in another city; gave us \"cheque\"",
             "A stamped pure silver trade coin used in markets; gave us \"shilling\"",
             "A sealed leather pouch for carrying nutmeg; gave us the word \"satchel\""
           ],
           "correct": 1,
-          "answer": "A signed paper slip cashed afar; it gave us cheque",
-          "a": "A signed paper slip cashed afar; it gave us cheque",
+          "answer": "A signed paper payment slip cashed in another city; gave us \"cheque\"",
+          "a": "A signed paper payment slip cashed in another city; gave us \"cheque\"",
           "explanation": "Instead of hauling heavy coin bags past bandits or pirates, merchants carried a signed paper sakk — ancestor of our word \"cheque\"!"
         },
         {
@@ -3846,13 +3818,13 @@ window.UNIT_DATA = {
           "question": "How did caravanserais and paper sakk cheques solve the dangers of long-distance trade?",
           "q": "How did caravanserais and paper sakk cheques solve the dangers of long-distance trade?",
           "options": [
-            "Locked inns guarded camels while signed slips swapped heavy coin bags",
+            "Locked inns protected caravans while paper slips replaced heavy coins",
             "Two-humped camels swam across the Indian Ocean carrying gold sacks",
             "Desert bandits guarded Silk Road trails every thirty kilometres safely",
             "Brass astrolabes locked brick gates inside every Baghdad bazaar"
           ],
-          "answer": "Locked inns guarded camels while signed slips swapped heavy coin bags",
-          "a": "Locked inns guarded camels while signed slips swapped heavy coin bags",
+          "answer": "Locked inns protected caravans while paper slips replaced heavy coins",
+          "a": "Locked inns protected caravans while paper slips replaced heavy coins",
           "explanation": "Walled caravanserais sheltered Silk Road caravans overnight from bandits, while signed sakk cheques saved sea merchants from carrying heavy coin sacks."
         },
         {
@@ -3880,13 +3852,13 @@ window.UNIT_DATA = {
           "question": "How do coin hoards in York and King Offa’s gold dinar prove Baghdad’s global reach?",
           "q": "How do coin hoards in York and King Offa’s gold dinar prove Baghdad’s global reach?",
           "options": [
-            "Islamic coins and gold copies reached north to snow lands and Britain",
+            "Islamic coins and designs travelled north to Scandinavia and Britain",
             "Anglo-Saxon kings sailed wooden dhows straight into Basra’s harbour",
             "Vikings taught Baghdad bankers how to write Arabic paper cheques",
             "King Offa banned Russian river merchants from trading silver hoards"
           ],
-          "answer": "Islamic coins and gold copies reached north to snow lands and Britain",
-          "a": "Islamic coins and gold copies reached north to snow lands and Britain",
+          "answer": "Islamic coins and designs travelled north to Scandinavia and Britain",
+          "a": "Islamic coins and designs travelled north to Scandinavia and Britain",
           "explanation": "Pure Abbasid dirhams travelled up Russian rivers to Viking Jorvik, and King Offa even copied an Abbasid Arabic gold dinar around AD 774."
         },
         {
@@ -3895,13 +3867,13 @@ window.UNIT_DATA = {
           "q": "Why did Vikings in Jorvik and Scandinavia prize Abbasid dirhams even though they could not read Arabic?",
           "options": [
             "They used the coins as arrowheads",
-            "They prized the high, pure silver weight of Abbasid coins",
+            "They trusted the high, pure silver weight of Abbasid coins",
             "They thought the coins were magical sun discs",
             "They melted them to make wooden shields"
           ],
           "correct": 1,
-          "answer": "They prized the high, pure silver weight of Abbasid coins",
-          "a": "They prized the high, pure silver weight of Abbasid coins",
+          "answer": "They trusted the high, pure silver weight of Abbasid coins",
+          "a": "They trusted the high, pure silver weight of Abbasid coins",
           "explanation": "Viking silver traders weighed silver on folding scales and trusted the reliable purity of Abbasid dirhams."
         },
         {
@@ -4109,8 +4081,7 @@ window.UNIT_DATA = {
           "block_index": 3,
           "teacher_guidance": "British Museum curators present early medieval trade treasures, including Abbasid silver dirhams carried north to Viking Scandinavia and Anglo-Saxon Britain."
         }
-      ],
-      "narrative_audio_pending": true
+      ]
     },
     {
       "id": "lesson_5",
@@ -4209,19 +4180,19 @@ window.UNIT_DATA = {
           {
             "stage": 1,
             "question": "What were Baghdad’s shaded covered marketplaces called?",
-            "answer": "Bazaars and souks",
+            "answer": "Bazaars (or souks)",
             "explanation": "Baghdad’s shaded covered market streets were called bazaars or souks, fragrant with spices and stacked with silk and glass."
           },
           {
             "stage": 1,
             "question": "Which luxury goods arrived in Baghdad’s bazaars along overland Silk Road trails?",
-            "answer": "Indian pepper, Chinese silk, white clay bowls, and Persian rugs",
+            "answer": "Indian pepper and spices, Chinese silk and porcelain, and Persian rugs",
             "explanation": "Two-humped camel caravans trekked across Asia carrying Indian spices, Chinese silk and white porcelain, and Persian carpets."
           },
           {
             "stage": 1,
             "question": "Roughly how far apart were walled roadside caravanserai inns built along the Silk Road?",
-            "answer": "Every thirty miles (one day's camel march)",
+            "answer": "Every thirty kilometres (about one day’s camel march)",
             "explanation": "Spacing walled caravanserais 30 km apart meant camel caravans could reach locked gates, water wells, and hot food before nightfall."
           },
           {
@@ -4245,27 +4216,27 @@ window.UNIT_DATA = {
           {
             "stage": 2,
             "question": "How were the wooden hull planks of an Arab \"dhow\" trading ship held together?",
-            "answer": "Sewn tight with coconut rope",
+            "answer": "Stitched tightly with coconut rope",
             "explanation": "At Basra, shipbuilders stitched wooden dhow planks tightly together with coconut rope and raised tall triangular sails for the Indian Ocean."
           },
           {
             "stage": 3,
             "question": "Why did Vikings in Jorvik and Scandinavia prize Abbasid dirhams even though they could not read Arabic?",
-            "answer": "They prized the high, pure silver weight of Abbasid coins",
+            "answer": "They trusted the high, pure silver weight of Abbasid coins",
             "explanation": "Viking silver traders weighed silver on folding scales and trusted the reliable purity of Abbasid dirhams."
           },
           {
             "stage": 2,
             "tier": "schema",
             "question": "How did caravanserais and paper sakk cheques solve the dangers of long-distance trade?",
-            "answer": "Locked inns guarded camels while signed slips swapped heavy coin bags",
+            "answer": "Locked inns protected caravans while paper slips replaced heavy coins",
             "explanation": "Walled caravanserais sheltered Silk Road caravans overnight from bandits, while signed sakk cheques saved sea merchants from carrying heavy coin sacks."
           },
           {
             "stage": 3,
             "tier": "schema",
             "question": "How do coin hoards in York and King Offa’s gold dinar prove Baghdad’s global reach?",
-            "answer": "Islamic coins and gold copies reached north to snow lands and Britain",
+            "answer": "Islamic coins and designs travelled north to Scandinavia and Britain",
             "explanation": "Pure Abbasid dirhams travelled up Russian rivers to Viking Jorvik, and King Offa even copied an Abbasid Arabic gold dinar around AD 774."
           }
         ]
@@ -4312,8 +4283,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Cool Courtyard Houses, Windcatchers & Public Hammams",
-          "text": "<span class=\"para-ref\">[5.1]</span> Summer days in Iraq blazed fierce, yet Baghdad builders kept family homes cool. Thick brick walls hid green inner **courtyards** splashed by cold fountains and orange trees. Tall roof wind towers called **badgirs** faced evening winds, scooping cool air indoors while pushing hot air out!<br><br><span class=\"para-ref\">[5.2]</span> Keeping clean mattered deeply before daily prayers and meals. Every street held steamed public bathhouses called **hammams** with hot and cool rooms. Bathers washed with olive-oil soap and splashed **sweet rosewater**.",
-          "content": "<span class=\"para-ref\">[5.1]</span> Summer days in Iraq blazed fierce, yet Baghdad builders kept family homes cool. Thick brick walls hid green inner **courtyards** splashed by cold fountains and orange trees. Tall roof wind towers called **badgirs** faced evening winds, scooping cool air indoors while pushing hot air out!<br><br><span class=\"para-ref\">[5.2]</span> Keeping clean mattered deeply before daily prayers and meals. Every street held steamed public bathhouses called **hammams** with hot and cool rooms. Bathers washed with olive-oil soap and splashed **sweet rosewater**.",
+          "text": "<span class=\"para-ref\">[5.1]</span> Summer afternoons in Iraq blazed hot, yet Baghdad's builders kept homes wonderfully cool. Thick brick walls sheltered shaded inner **courtyards** splashed by stone fountains and orange trees. Above the roofs rose tall windcatcher towers, called **badgirs** [bad-GEERZ], facing the breeze. They scooped cool outdoor air down indoors while pushing hot air out!<br><br><span class=\"para-ref\">[5.2]</span> Keeping clean mattered deeply before daily prayers and families' meals. Every district had steamed public bathhouses called **hammams** [hah-MAHMZ] with tiled hot and cool rooms. Bathers scrubbed with olive-oil soap bars and splashed sweet rosewater!",
+          "content": "<span class=\"para-ref\">[5.1]</span> Summer afternoons in Iraq blazed hot, yet Baghdad's builders kept homes wonderfully cool. Thick brick walls sheltered shaded inner **courtyards** splashed by stone fountains and orange trees. Above the roofs rose tall windcatcher towers, called **badgirs** [bad-GEERZ], facing the breeze. They scooped cool outdoor air down indoors while pushing hot air out!<br><br><span class=\"para-ref\">[5.2]</span> Keeping clean mattered deeply before daily prayers and families' meals. Every district had steamed public bathhouses called **hammams** [hah-MAHMZ] with tiled hot and cool rooms. Bathers scrubbed with olive-oil soap bars and splashed sweet rosewater!",
           "image": "/units/ks2_early_islamic_baghdad/assets/courtyard_house_windcatcher_tower.jpg",
           "image_alt": "Traditional brick courtyard house topped by a tall windcatcher cooling tower funneling breezes indoors",
           "caption": "A shaded courtyard house crowned with a tall windcatcher (badgir) tower — ancient natural air-conditioning for scorching summers!",
@@ -4347,8 +4318,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "Citrus Orchards, Spiced Kitchens & Geometric Mosque Art",
-          "text": "<span class=\"para-ref\">[5.3]</span> By AD 900, waterwheels fed lush orchards round Baghdad bursting with fresh foods. Farmers picked tart **lemons**, sweet oranges, dark plums, crisp greens, and red figs. Cooks simmered rich stews served on bright glazed **lustreware** bowls.<br><br><span class=\"para-ref\">[5.4]</span> Inside mosques, artists painted no carved people or beasts so all eyes honoured God alone. Tilers fit sharp **star tiles**, curling leaf vines, and flowing **Arabic writing** across walls in calm balance.",
-          "content": "<span class=\"para-ref\">[5.3]</span> By AD 900, waterwheels fed lush orchards round Baghdad bursting with fresh foods. Farmers picked tart **lemons**, sweet oranges, dark plums, crisp greens, and red figs. Cooks simmered rich stews served on bright glazed **lustreware** bowls.<br><br><span class=\"para-ref\">[5.4]</span> Inside mosques, artists painted no carved people or beasts so all eyes honoured God alone. Tilers fit sharp **star tiles**, curling leaf vines, and flowing **Arabic writing** across walls in calm balance.",
+          "text": "<span class=\"para-ref\">[5.3]</span> Around AD 900, canal waterwheels fed lush orchards around Baghdad filled with tasty new foods. Farmers grew tangy lemons, sweet oranges, purple aubergines, green spinach, and ruby pomegranates. Cooks simmered spiced stews with crushed almonds and cane sugar. Families served warm dishes on shiny metallic **lustreware** bowls.<br><br><span class=\"para-ref\">[5.4]</span> Inside mosques, art styles avoided human or animal statues so worshippers honoured God alone. Using compasses, tilers made eight-pointed **geometric** stars and curling **arabesque** [ar-uh-BESK] leaf vines. Sacred **Arabic calligraphy** from the Qur'an completed every wall in calm symmetry!",
+          "content": "<span class=\"para-ref\">[5.3]</span> Around AD 900, canal waterwheels fed lush orchards around Baghdad filled with tasty new foods. Farmers grew tangy lemons, sweet oranges, purple aubergines, green spinach, and ruby pomegranates. Cooks simmered spiced stews with crushed almonds and cane sugar. Families served warm dishes on shiny metallic **lustreware** bowls.<br><br><span class=\"para-ref\">[5.4]</span> Inside mosques, art styles avoided human or animal statues so worshippers honoured God alone. Using compasses, tilers made eight-pointed **geometric** stars and curling **arabesque** [ar-uh-BESK] leaf vines. Sacred **Arabic calligraphy** from the Qur'an completed every wall in calm symmetry!",
           "image": "/units/ks2_early_islamic_baghdad/assets/islamic_geometric_star_tilework.jpg",
           "image_alt": "Intricate green, blue, and gold Islamic eight-pointed geometric star mosaic tilework",
           "caption": "Dazzling eight-pointed Islamic geometric star mosaic tilework laid out using compasses, rulers, and symmetry.",
@@ -4382,8 +4353,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "Silk Tiraz Robes, Glass Mosque Lamps & Shatranj Chess",
-          "text": "<span class=\"para-ref\">[5.5]</span> Craft guilds helped Baghdad folk dress richly and light their rooms with pride. Royal looms wove bright **silk robes** trimmed with woven name bands called **tiraz**. Skilled glass blowers painted gold onto curved **glass lamps** glowing with holy words at dusk.<br><br><span class=\"para-ref\">[5.6]</span> On breezy evenings, families sat on thick rugs sipping fruit drinks and playing **shatranj**, the board game that grew into chess. Happy winners cried *Shah mat*, giving English our word checkmate!",
-          "content": "<span class=\"para-ref\">[5.5]</span> Craft guilds helped Baghdad folk dress richly and light their rooms with pride. Royal looms wove bright **silk robes** trimmed with woven name bands called **tiraz**. Skilled glass blowers painted gold onto curved **glass lamps** glowing with holy words at dusk.<br><br><span class=\"para-ref\">[5.6]</span> On breezy evenings, families sat on thick rugs sipping fruit drinks and playing **shatranj**, the board game that grew into chess. Happy winners cried *Shah mat*, giving English our word checkmate!",
+          "text": "<span class=\"para-ref\">[5.5]</span> Skilled workshops helped people in Baghdad dress finely and light their homes. Royal looms wove bright silk robes trimmed with embroidered Arabic name bands called **tiraz** [tee-RAHZ]. Master glassblowers also gilded enamelled glass **mosque lamps** inscribed with glowing verses.<br><br><span class=\"para-ref\">[5.6]</span> When evening breezes cooled the courtyard, families sat on woven carpets. Guests sipped sweet fruit syrups with rosewater and loved to play strategy games! Everyone prized **shatranj** [shat-RANJ], the ancient board game that became chess. Clever winners cried *Shah mat*, giving English our word **checkmate**!",
+          "content": "<span class=\"para-ref\">[5.5]</span> Skilled workshops helped people in Baghdad dress finely and light their homes. Royal looms wove bright silk robes trimmed with embroidered Arabic name bands called **tiraz** [tee-RAHZ]. Master glassblowers also gilded enamelled glass **mosque lamps** inscribed with glowing verses.<br><br><span class=\"para-ref\">[5.6]</span> When evening breezes cooled the courtyard, families sat on woven carpets. Guests sipped sweet fruit syrups with rosewater and loved to play strategy games! Everyone prized **shatranj** [shat-RANJ], the ancient board game that became chess. Clever winners cried *Shah mat*, giving English our word **checkmate**!",
           "image": "/units/ks2_early_islamic_baghdad/assets/gilded_enameled_mosque_lamp_met.jpg",
           "image_alt": "Gilded and enamelled Islamic glass mosque lamp inscribed with flowing Arabic calligraphy",
           "caption": "A gilded and enamelled Islamic glass mosque lamp inscribed with sacred Arabic calligraphy that glowed softly when lit with oil.",
@@ -4497,7 +4468,7 @@ window.UNIT_DATA = {
             "trigger": "Families beat scorching Iraqi heat inside shaded courtyard homes cooled by tall windcatcher (badgir) towers and washed in public hammams with soap and rosewater.",
             "connective": "Canal water also irrigated lush new orchards and gardens all around Baghdad.",
             "question": "How did Baghdad’s homes and hammams keep families cool and clean?",
-            "prose_hash": "a45ffaee1c",
+            "prose_hash": "5772ebb3b6",
             "questionHeading": "How did Baghdad’s homes and hammams keep families cool and clean?",
             "focusClue": "How did Baghdad’s homes and hammams keep families cool and clean?",
             "dates": "Homes & Hammams",
@@ -4514,7 +4485,7 @@ window.UNIT_DATA = {
             "trigger": "Orchards grew lemons, oranges, aubergines, spinach, pomegranates, almonds, and cane sugar, while mosque artists mastered geometric stars, arabesque vines, and calligraphy.",
             "connective": "Inspired potters, weavers, and glassmakers to decorate everyday objects with symmetry and script.",
             "question": "What new foods and art styles flourished in Baghdad around AD 900?",
-            "prose_hash": "d2513a48be",
+            "prose_hash": "c7011d9fb9",
             "questionHeading": "What new foods and art styles flourished in Baghdad around AD 900?",
             "focusClue": "What new foods and art styles flourished in Baghdad around AD 900?",
             "dates": "Food & Mosque Art",
@@ -4531,7 +4502,7 @@ window.UNIT_DATA = {
             "trigger": "Workshops crafted silk tiraz robes, gilded mosque lamps, and metallic lustreware bowls, while families played shatranj (chess) on evening carpets.",
             "connective": "Created a vibrant urban culture admired across Europe, Africa, and Asia.",
             "question": "How did people in Baghdad dress, light their homes, and play?",
-            "prose_hash": "c6d322edc1",
+            "prose_hash": "a53a1ca660",
             "questionHeading": "How did people in Baghdad dress, light their homes, and play?",
             "focusClue": "How did people in Baghdad dress, light their homes, and play?",
             "dates": "Dress, Lamps & Chess",
@@ -4568,7 +4539,7 @@ window.UNIT_DATA = {
           "dates": "Homes & Hammams",
           "para_ref": "[5.1]",
           "paraRef": "[5.1]",
-          "prose_hash": "a45ffaee1c",
+          "prose_hash": "5772ebb3b6",
           "theme": "Homes & Hammams"
         },
         {
@@ -4598,7 +4569,7 @@ window.UNIT_DATA = {
           "dates": "Food & Mosque Art",
           "para_ref": "[5.3]",
           "paraRef": "[5.3]",
-          "prose_hash": "d2513a48be",
+          "prose_hash": "c7011d9fb9",
           "theme": "Food & Mosque Art"
         },
         {
@@ -4628,7 +4599,7 @@ window.UNIT_DATA = {
           "dates": "Dress, Lamps & Chess",
           "para_ref": "[5.5]",
           "paraRef": "[5.5]",
-          "prose_hash": "c6d322edc1",
+          "prose_hash": "a53a1ca660",
           "theme": "Dress, Lamps & Chess"
         }
       ],
@@ -4721,14 +4692,14 @@ window.UNIT_DATA = {
           "question": "How did a tall rooftop windcatcher tower (badgir) cool a Baghdad house without electricity?",
           "q": "How did a tall rooftop windcatcher tower (badgir) cool a Baghdad house without electricity?",
           "options": [
-            "It scooped cool winds indoors while pushing hot air out",
+            "It scooped cool high breezes down indoors while pushing hot air out",
             "It burned coal to spin iron ceiling fans",
             "It pumped freezing seawater from the Atlantic Ocean",
             "It sealed every room underground in total darkness"
           ],
           "correct": 0,
-          "answer": "It scooped cool winds indoors while pushing hot air out",
-          "a": "It scooped cool winds indoors while pushing hot air out",
+          "answer": "It scooped cool high breezes down indoors while pushing hot air out",
+          "a": "It scooped cool high breezes down indoors while pushing hot air out",
           "explanation": "Facing into the breeze above the roof, badgir windcatcher towers funnelled cool air down into shaded courtyard rooms."
         },
         {
@@ -4737,13 +4708,13 @@ window.UNIT_DATA = {
           "q": "What stood at the centre of a traditional Baghdad family courtyard home to keep the air pleasant?",
           "options": [
             "A smoky iron forge",
-            "Cold fountains and shady orange trees",
+            "Stone fountains and fragrant orange trees",
             "A herd of two-humped camels",
             "A wooden siege catapult"
           ],
           "correct": 1,
-          "answer": "Cold fountains and shady orange trees",
-          "a": "Cold fountains and shady orange trees",
+          "answer": "Stone fountains and fragrant orange trees",
+          "a": "Stone fountains and fragrant orange trees",
           "explanation": "Thick outer brick walls shaded peaceful inner courtyards cooled by splashing fountains and citrus trees."
         },
         {
@@ -4769,11 +4740,11 @@ window.UNIT_DATA = {
             "Cool river silt mixed with wood hearth ash",
             "Coarse desert sand rubbed with sour vinegar",
             "Warm whale blubber rubbed with sticky dark pine tar",
-            "Olive-oil soap and sweet rosewater"
+            "Scented olive-oil soap bars and sweet rosewater"
           ],
           "correct": 3,
-          "answer": "Olive-oil soap and sweet rosewater",
-          "a": "Olive-oil soap and sweet rosewater",
+          "answer": "Scented olive-oil soap bars and sweet rosewater",
+          "a": "Scented olive-oil soap bars and sweet rosewater",
           "explanation": "Cleanliness mattered deeply in daily Islamic life, and bathers washed with olive-oil soap and splashed fragrant rosewater."
         },
         {
@@ -4797,13 +4768,13 @@ window.UNIT_DATA = {
           "q": "Which delicious crops watered by canal wheels flourished in orchards around Baghdad?",
           "options": [
             "Potatoes, bright red tomatoes, sweetcorn, and pumpkins",
-            "Lemons, oranges, dark plums, crisp greens, and red figs",
+            "Lemons, oranges, aubergines, spinach, and pomegranates",
             "Hard winter turnips, pale cabbages, and coarse oats only",
             "Tropical coconuts, ripe bananas, and bitter cocoa beans"
           ],
           "correct": 1,
-          "answer": "Lemons, oranges, dark plums, crisp greens, and red figs",
-          "a": "Lemons, oranges, dark plums, crisp greens, and red figs",
+          "answer": "Lemons, oranges, aubergines, spinach, and pomegranates",
+          "a": "Lemons, oranges, aubergines, spinach, and pomegranates",
           "explanation": "Canal waterwheels irrigated orchards bursting with lemons, oranges, aubergines, spinach, and ruby pomegranates introduced across Asia."
         },
         {
@@ -4811,13 +4782,13 @@ window.UNIT_DATA = {
           "question": "What shimmering glazed pottery did Iraqi potters use to serve warm stews on dinner tables?",
           "q": "What shimmering glazed pottery did Iraqi potters use to serve warm stews on dinner tables?",
           "options": [
-            "Bright glazed lustreware bowls",
+            "Shiny metallic lustreware bowls",
             "Heavy clay crucibles from Basra",
             "Rough unglazed reed baskets",
             "Carved stone trays from Samarkand"
           ],
-          "answer": "Bright glazed lustreware bowls",
-          "a": "Bright glazed lustreware bowls",
+          "answer": "Shiny metallic lustreware bowls",
+          "a": "Shiny metallic lustreware bowls",
           "explanation": "Families served spiced stews simmered with almonds and cane sugar on shiny metallic lustreware bowls crafted by Baghdad’s potters."
         },
         {
@@ -4828,11 +4799,11 @@ window.UNIT_DATA = {
             "They had no chisels or hammers",
             "Stone crumbled instantly in warm weather",
             "Caliphs banned all colours except grey",
-            "Artists painted no carved people or beasts so eyes honoured God alone"
+            "So worshippers honoured God alone without idol statues"
           ],
           "correct": 3,
-          "answer": "Artists painted no carved people or beasts so eyes honoured God alone",
-          "a": "Artists painted no carved people or beasts so eyes honoured God alone",
+          "answer": "So worshippers honoured God alone without idol statues",
+          "a": "So worshippers honoured God alone without idol statues",
           "explanation": "To focus worship solely on God, mosque decoration celebrated mathematical geometry, plant patterns, and sacred script instead of statues."
         },
         {
@@ -4840,14 +4811,14 @@ window.UNIT_DATA = {
           "question": "Which three non-figurative art styles decorated mosques, bowls, and books across the Islamic world?",
           "q": "Which three non-figurative art styles decorated mosques, bowls, and books across the Islamic world?",
           "options": [
-            "Sharp star tiles, curling leaf vines, and flowing Arabic writing",
+            "Geometric star patterns, flowing leafy arabesque vines, and Arabic calligraphy",
             "Framed oil portraits, bronze warhorses, and painted wooden theatre masks",
             "Charcoal cave handprints, carved mammoth tusks, and white chalk hill horses",
             "Stained-glass cathedral saints, carved stone gargoyles, and knights' battle shields"
           ],
           "correct": 0,
-          "answer": "Sharp star tiles, curling leaf vines, and flowing Arabic writing",
-          "a": "Sharp star tiles, curling leaf vines, and flowing Arabic writing",
+          "answer": "Geometric star patterns, flowing leafy arabesque vines, and Arabic calligraphy",
+          "a": "Geometric star patterns, flowing leafy arabesque vines, and Arabic calligraphy",
           "explanation": "Using rulers and compasses, craftworkers combined interlocking geometric stars, curling arabesque vines, and balanced Arabic calligraphy."
         },
         {
@@ -4860,13 +4831,13 @@ window.UNIT_DATA = {
           "question": "How did Baghdad’s builders and artists design both homes and mosques to suit local life?",
           "q": "How did Baghdad’s builders and artists design both homes and mosques to suit local life?",
           "options": [
-            "Wind towers cooled houses while star tiles and writing honoured God",
+            "Windcatchers cooled houses while geometric stars and calligraphy honoured God",
             "Courtyard fountains heated winter baths while statues filled mosque walls",
             "Orange orchards replaced stone bathhouses across every city neighbourhood",
             "Olive-oil soap bars were painted with eight-pointed stars for kings"
           ],
-          "answer": "Wind towers cooled houses while star tiles and writing honoured God",
-          "a": "Wind towers cooled houses while star tiles and writing honoured God",
+          "answer": "Windcatchers cooled houses while geometric stars and calligraphy honoured God",
+          "a": "Windcatchers cooled houses while geometric stars and calligraphy honoured God",
           "explanation": "Practical badgir windcatchers and courtyards cooled blazing Iraqi summers, while mosque art used geometric stars, arabesques, and calligraphy without statues."
         },
         {
@@ -4874,13 +4845,13 @@ window.UNIT_DATA = {
           "question": "What were \"tiraz\" bands woven onto luxury silk robes in Baghdad?",
           "q": "What were \"tiraz\" bands woven onto luxury silk robes in Baghdad?",
           "options": [
-            "Woven Arabic name bands sewn on royal silk robes",
+            "Embroidered Arabic name bands woven on royal looms",
             "Tall rooftop windcatcher towers facing evening breezes",
             "Eight-pointed geometric stars carved on mosque fountains",
             "Sweet fruit syrups served with rosewater on woven carpets"
           ],
-          "answer": "Woven Arabic name bands sewn on royal silk robes",
-          "a": "Woven Arabic name bands sewn on royal silk robes",
+          "answer": "Embroidered Arabic name bands woven on royal looms",
+          "a": "Embroidered Arabic name bands woven on royal looms",
           "explanation": "Royal Baghdad looms wove shimmering silk robes trimmed with embroidered Arabic name bands called tiraz."
         },
         {
@@ -4891,11 +4862,11 @@ window.UNIT_DATA = {
             "By bright glowing gas pipes connected beneath Baghdad's main market streets",
             "By tall iron braziers burning smoky Welsh coal chunks beside courtyard doors",
             "By bundles of damp river reeds dipped in mud and dried in courtyard ovens",
-            "Gold-painted glass lamps glowing with holy words at dusk"
+            "By gilded and enamelled glass lamps lit with oil and inscribed with verses"
           ],
           "correct": 3,
-          "answer": "Gold-painted glass lamps glowing with holy words at dusk",
-          "a": "Gold-painted glass lamps glowing with holy words at dusk",
+          "answer": "By gilded and enamelled glass lamps lit with oil and inscribed with verses",
+          "a": "By gilded and enamelled glass lamps lit with oil and inscribed with verses",
           "explanation": "Master glassblowers crafted enamelled glass mosque lamps inscribed with verses about light that glowed warmly when lit with oil."
         },
         {
@@ -4937,13 +4908,13 @@ window.UNIT_DATA = {
           "question": "How did cooling architecture and evening games fit together inside Baghdad family homes?",
           "q": "How did cooling architecture and evening games fit together inside Baghdad family homes?",
           "options": [
-            "Breezy evenings let families sit on rugs for shatranj chess",
+            "Breezy courtyards let families gather on carpets for shatranj chess",
             "Steamed hammams locked guests indoors away from cool evening breezes",
             "Royal looms wove silk robes to block moonlight from mosque lamps",
             "Waterwheels flooded inner courtyards so families sailed wooden boats"
           ],
-          "answer": "Breezy evenings let families sit on rugs for shatranj chess",
-          "a": "Breezy evenings let families sit on rugs for shatranj chess",
+          "answer": "Breezy courtyards let families gather on carpets for shatranj chess",
+          "a": "Breezy courtyards let families gather on carpets for shatranj chess",
           "explanation": "Thick walls, fountains, and windcatchers kept courtyards comfortable so families could relax on carpets at dusk sipping syrups and playing shatranj."
         }
       ],
@@ -5118,8 +5089,7 @@ window.UNIT_DATA = {
           "block_index": 2,
           "teacher_guidance": "Reveals how Islamic craftspeople used only a ruler and compass to construct intricate geometric tilework and repeating star patterns."
         }
-      ],
-      "narrative_audio_pending": true
+      ]
     },
     {
       "id": "lesson_6",
@@ -5218,7 +5188,7 @@ window.UNIT_DATA = {
           {
             "stage": 1,
             "question": "What stood at the centre of a traditional Baghdad family courtyard home to keep the air pleasant?",
-            "answer": "Cold fountains and shady orange trees",
+            "answer": "Stone fountains and fragrant orange trees",
             "explanation": "Thick outer brick walls shaded peaceful inner courtyards cooled by splashing fountains and citrus trees."
           },
           {
@@ -5230,51 +5200,51 @@ window.UNIT_DATA = {
           {
             "stage": 2,
             "question": "Which delicious crops watered by canal wheels flourished in orchards around Baghdad?",
-            "answer": "Lemons, oranges, dark plums, crisp greens, and red figs",
+            "answer": "Lemons, oranges, aubergines, spinach, and pomegranates",
             "explanation": "Canal waterwheels irrigated orchards bursting with lemons, oranges, aubergines, spinach, and ruby pomegranates introduced across Asia."
           },
           {
             "stage": 2,
             "question": "What shimmering glazed pottery did Iraqi potters use to serve warm stews on dinner tables?",
-            "answer": "Bright glazed lustreware bowls",
+            "answer": "Shiny metallic lustreware bowls",
             "explanation": "Families served spiced stews simmered with almonds and cane sugar on shiny metallic lustreware bowls crafted by Baghdad’s potters."
           },
           {
             "stage": 3,
             "question": "What were \"tiraz\" bands woven onto luxury silk robes in Baghdad?",
-            "answer": "Woven Arabic name bands sewn on royal silk robes",
+            "answer": "Embroidered Arabic name bands woven on royal looms",
             "explanation": "Royal Baghdad looms wove shimmering silk robes trimmed with embroidered Arabic name bands called tiraz."
           },
           {
             "stage": 1,
             "question": "How did a tall rooftop windcatcher tower (badgir) cool a Baghdad house without electricity?",
-            "answer": "It scooped cool winds indoors while pushing hot air out",
+            "answer": "It scooped cool high breezes down indoors while pushing hot air out",
             "explanation": "Facing into the breeze above the roof, badgir windcatcher towers funnelled cool air down into shaded courtyard rooms."
           },
           {
             "stage": 2,
             "question": "Why did artists avoid placing human or animal statues inside mosques?",
-            "answer": "Artists painted no carved people or beasts so eyes honoured God alone",
+            "answer": "So worshippers honoured God alone without idol statues",
             "explanation": "To focus worship solely on God, mosque decoration celebrated mathematical geometry, plant patterns, and sacred script instead of statues."
           },
           {
             "stage": 3,
             "question": "How were mosques and grand rooms lit softly in the evening?",
-            "answer": "Gold-painted glass lamps glowing with holy words at dusk",
+            "answer": "By gilded and enamelled glass lamps lit with oil and inscribed with verses",
             "explanation": "Master glassblowers crafted enamelled glass mosque lamps inscribed with verses about light that glowed warmly when lit with oil."
           },
           {
             "stage": 2,
             "tier": "schema",
             "question": "How did Baghdad’s builders and artists design both homes and mosques to suit local life?",
-            "answer": "Wind towers cooled houses while star tiles and writing honoured God",
+            "answer": "Windcatchers cooled houses while geometric stars and calligraphy honoured God",
             "explanation": "Practical badgir windcatchers and courtyards cooled blazing Iraqi summers, while mosque art used geometric stars, arabesques, and calligraphy without statues."
           },
           {
             "stage": 3,
             "tier": "schema",
             "question": "How did cooling architecture and evening games fit together inside Baghdad family homes?",
-            "answer": "Breezy evenings let families sit on rugs for shatranj chess",
+            "answer": "Breezy courtyards let families gather on carpets for shatranj chess",
             "explanation": "Thick walls, fountains, and windcatchers kept courtyards comfortable so families could relax on carpets at dusk sipping syrups and playing shatranj."
           }
         ]
@@ -5321,8 +5291,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Hulagu Khan & the Mongol Siege of Baghdad",
-          "text": "<span class=\"para-ref\">[6.1]</span> Over five hundred years, the huge Abbasid state split into weak small realms. Baghdad kept proud schools, yet its thinned troops could not guard long lines. In January 1258, a vast **Mongol host** led by **Hulagu Khan** rode west from grassy plains. Riders surrounded Baghdad along both banks of the Tigris.<br><br><span class=\"para-ref\">[6.2]</span> Siege teams built huge wood **trebuchets** to hurl heavy rocks at Baghdad's brick walls. In February 1258, Mongol troops broke inside, burning homes, canals, and the House of Wisdom.",
-          "content": "<span class=\"para-ref\">[6.1]</span> Over five hundred years, the huge Abbasid state split into weak small realms. Baghdad kept proud schools, yet its thinned troops could not guard long lines. In January 1258, a vast **Mongol host** led by **Hulagu Khan** rode west from grassy plains. Riders surrounded Baghdad along both banks of the Tigris.<br><br><span class=\"para-ref\">[6.2]</span> Siege teams built huge wood **trebuchets** to hurl heavy rocks at Baghdad's brick walls. In February 1258, Mongol troops broke inside, burning homes, canals, and the House of Wisdom.",
+          "text": "<span class=\"para-ref\">[6.1]</span> Over centuries, the huge Abbasid Empire split into smaller rival kingdoms. Baghdad stayed proud in learning, yet its weak army could not guard wide borders. In January 1258, a vast **Mongol army** led by **Hulagu Khan** [hoo-LAH-goo KAHN] marched from Central Asia. Thousands of horsemen surrounded Baghdad along both banks of the River Tigris.<br><br><span class=\"para-ref\">[6.2]</span> Mongol engineers built giant wooden catapults called **trebuchets** [TREB-yoo-shets] that hurled heavy boulders at Baghdad's brick walls. In **February 1258**, Mongol troops stormed through the broken walls. Fires ruined palaces, canals, and the House of Wisdom, ending Abbasid rule.",
+          "content": "<span class=\"para-ref\">[6.1]</span> Over centuries, the huge Abbasid Empire split into smaller rival kingdoms. Baghdad stayed proud in learning, yet its weak army could not guard wide borders. In January 1258, a vast **Mongol army** led by **Hulagu Khan** [hoo-LAH-goo KAHN] marched from Central Asia. Thousands of horsemen surrounded Baghdad along both banks of the River Tigris.<br><br><span class=\"para-ref\">[6.2]</span> Mongol engineers built giant wooden catapults called **trebuchets** [TREB-yoo-shets] that hurled heavy boulders at Baghdad's brick walls. In **February 1258**, Mongol troops stormed through the broken walls. Fires ruined palaces, canals, and the House of Wisdom, ending Abbasid rule.",
           "image": "/units/ks2_early_islamic_baghdad/assets/hulagu_mongol_siege_baghdad_1258.jpg",
           "image_alt": "14th-century Persian manuscript painting showing Hulagu Khan’s Mongol army besieging walled Baghdad beside a boat bridge on the Tigris in 1258",
           "caption": "A 14th-century Persian manuscript showing Hulagu Khan’s Mongol army and siege engines surrounding Baghdad on the River Tigris in AD 1258.",
@@ -5356,8 +5326,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "Cairo, Córdoba & Toledo: Why Golden Age Knowledge Survived",
-          "text": "<span class=\"para-ref\">[6.3]</span> Did Baghdad's Golden Age knowledge die in 1258 when walls fell to flame? Luckily no, because paper books already sat safe in Cairo, Damascus, and Samarkand! Far west in Muslim Spain, called **Al-Andalus**, bright **Córdoba** shone with street lamps and seventy book halls.<br><br><span class=\"para-ref\">[6.4]</span> Soon **Toledo** formed Europe's bridge for Arabic craft and science. Scribes of three faiths turned al-Khwarizmi, Ibn al-Haytham, and Ibn Sina into **Latin**. Their pages helped spark Europe's bright Renaissance!",
-          "content": "<span class=\"para-ref\">[6.3]</span> Did Baghdad's Golden Age knowledge die in 1258 when walls fell to flame? Luckily no, because paper books already sat safe in Cairo, Damascus, and Samarkand! Far west in Muslim Spain, called **Al-Andalus**, bright **Córdoba** shone with street lamps and seventy book halls.<br><br><span class=\"para-ref\">[6.4]</span> Soon **Toledo** formed Europe's bridge for Arabic craft and science. Scribes of three faiths turned al-Khwarizmi, Ibn al-Haytham, and Ibn Sina into **Latin**. Their pages helped spark Europe's bright Renaissance!",
+          "text": "<span class=\"para-ref\">[6.3]</span> Did Golden Age knowledge vanish in 1258 when Baghdad's library burned? Thankfully not, because paper copies sat safely in cities like Cairo, Damascus, and Samarkand! Far west in Islamic Spain, called **Al-Andalus** [al-AN-duh-loos], **Córdoba** [KOR-doh-bah] shone with street lamps and seventy libraries. Rulers there also built Granada's carved Alhambra palace.<br><br><span class=\"para-ref\">[6.4]</span> Next, Spanish **Toledo** became Europe's bridge for rescuing Arabic science. Muslim, Jewish, and Christian translators worked side by side there. Turning al-Khwarizmi, Ibn al-Haytham, and Ibn Sina [IB-in SEE-nah] into Latin helped spark Europe's **Renaissance**!",
+          "content": "<span class=\"para-ref\">[6.3]</span> Did Golden Age knowledge vanish in 1258 when Baghdad's library burned? Thankfully not, because paper copies sat safely in cities like Cairo, Damascus, and Samarkand! Far west in Islamic Spain, called **Al-Andalus** [al-AN-duh-loos], **Córdoba** [KOR-doh-bah] shone with street lamps and seventy libraries. Rulers there also built Granada's carved Alhambra palace.<br><br><span class=\"para-ref\">[6.4]</span> Next, Spanish **Toledo** became Europe's bridge for rescuing Arabic science. Muslim, Jewish, and Christian translators worked side by side there. Turning al-Khwarizmi, Ibn al-Haytham, and Ibn Sina [IB-in SEE-nah] into Latin helped spark Europe's **Renaissance**!",
           "image": "/units/ks2_early_islamic_baghdad/assets/cordoba_great_mosque_gold_arches.jpg",
           "image_alt": "Glowing gold and blue floral mosaics framing scalloped arches inside the Great Mosque of Córdoba in Spain",
           "caption": "Gold and blue mosaics inside the Great Mosque of Córdoba in Spain (Al-Andalus), where hundreds of thousands of Arabic books thrived.",
@@ -5391,8 +5361,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "Arabic Words & Ideas in Our Everyday Lives",
-          "text": "<span class=\"para-ref\">[6.5]</span> Today, the Early Islamic Golden Age still shapes our school days and homes! Writing digits 0 to 9, cracking **algebra**, and running phone code use **algorithms** named after al-Khwarizmi. **Ibn al-Haytham**'s light tests led straight to glasses, lens scopes, and phone cameras. Clean clinics use Islamic care rules too.<br><br><span class=\"para-ref\">[6.6]</span> You even speak daily Arabic words like **zero**, sugar, lemon, and orange! Cosy house words like sofa and cotton sailed west on trade ships too.",
-          "content": "<span class=\"para-ref\">[6.5]</span> Today, the Early Islamic Golden Age still shapes our school days and homes! Writing digits 0 to 9, cracking **algebra**, and running phone code use **algorithms** named after al-Khwarizmi. **Ibn al-Haytham**'s light tests led straight to glasses, lens scopes, and phone cameras. Clean clinics use Islamic care rules too.<br><br><span class=\"para-ref\">[6.6]</span> You even speak daily Arabic words like **zero**, sugar, lemon, and orange! Cosy house words like sofa and cotton sailed west on trade ships too.",
+          "text": "<span class=\"para-ref\">[6.5]</span> Today, the Early Islamic Golden Age still shapes our lives at school and home! Writing digits 0 to 9, solving **algebra**, or running a phone **algorithm** uses Baghdad's maths. Ibn al-Haytham's light tests led straight to glasses, microscopes, and smartphone cameras. Clean hospital wards and pharmacies also build on Islamic medicine.<br><br><span class=\"para-ref\">[6.6]</span> You even speak everyday Arabic words like **zero**, chemistry, sugar, lemon, and orange! Cosy home words like sofa and cotton arrived through Arabic trade too. Though Baghdad's walls fell in 1258, Golden Age ideas live on!",
+          "content": "<span class=\"para-ref\">[6.5]</span> Today, the Early Islamic Golden Age still shapes our lives at school and home! Writing digits 0 to 9, solving **algebra**, or running a phone **algorithm** uses Baghdad's maths. Ibn al-Haytham's light tests led straight to glasses, microscopes, and smartphone cameras. Clean hospital wards and pharmacies also build on Islamic medicine.<br><br><span class=\"para-ref\">[6.6]</span> You even speak everyday Arabic words like **zero**, chemistry, sugar, lemon, and orange! Cosy home words like sofa and cotton arrived through Arabic trade too. Though Baghdad's walls fell in 1258, Golden Age ideas live on!",
           "image": "/units/ks2_early_islamic_baghdad/assets/alhambra_carved_stucco_courtyard.jpg",
           "image_alt": "Slender marble columns and finely carved stucco arches surrounding a sunlit courtyard at the Alhambra palace in Granada, Spain",
           "caption": "Carved arches and slender marble columns at the Alhambra palace in Granada, Spain — built even after 1258 as Islamic art shone on.",
@@ -5506,7 +5476,7 @@ window.UNIT_DATA = {
             "trigger": "After the Abbasid Empire weakened into rival states, Hulagu Khan’s Mongol army breached Baghdad’s walls with counterweight trebuchets in February 1258 and destroyed the House of Wisdom.",
             "connective": "Ended Abbasid rule in Baghdad, yet copies of Arabic books already lived safely in other great cities.",
             "question": "Why did Baghdad fall to Hulagu Khan’s Mongol army in February 1258?",
-            "prose_hash": "c913412b33",
+            "prose_hash": "d1e8c19adf",
             "questionHeading": "Why did Baghdad fall to Hulagu Khan’s Mongol army in February 1258?",
             "focusClue": "Why did Baghdad fall to Hulagu Khan’s Mongol army in February 1258?",
             "dates": "1258 Mongol Siege",
@@ -5523,7 +5493,7 @@ window.UNIT_DATA = {
             "trigger": "Copies of Arabic books survived in Cairo, Damascus, Samarkand, and Córdoba, while translators in Toledo turned them into Latin.",
             "connective": "Carried al-Khwarizmi, Ibn al-Haytham, and Ibn Sina into European universities to spark the Renaissance.",
             "question": "How did cities like Cairo, Córdoba, and Toledo rescue Golden Age knowledge?",
-            "prose_hash": "c8f1ced854",
+            "prose_hash": "94eb114280",
             "questionHeading": "How did cities like Cairo, Córdoba, and Toledo rescue Golden Age knowledge?",
             "focusClue": "How did cities like Cairo, Córdoba, and Toledo rescue Golden Age knowledge?",
             "dates": "Saved Across Libraries",
@@ -5540,7 +5510,7 @@ window.UNIT_DATA = {
             "trigger": "Digits 0–9, algebra, algorithms, camera optics, hospital wards, and words like zero, chemistry, sugar, lemon, orange, sofa, and cotton live on today.",
             "connective": "Proves ideas and books outlasted empires and still shape our everyday lives.",
             "question": "How does the Early Islamic Golden Age still shape our lives today?",
-            "prose_hash": "df5a73e65f",
+            "prose_hash": "4d9c4b3d45",
             "questionHeading": "How does the Early Islamic Golden Age still shape our lives today?",
             "focusClue": "How does the Early Islamic Golden Age still shape our lives today?",
             "dates": "Living Arabic Legacy",
@@ -5577,7 +5547,7 @@ window.UNIT_DATA = {
           "dates": "1258 Mongol Siege",
           "para_ref": "[6.1]",
           "paraRef": "[6.1]",
-          "prose_hash": "c913412b33",
+          "prose_hash": "d1e8c19adf",
           "theme": "1258 Mongol Siege"
         },
         {
@@ -5607,7 +5577,7 @@ window.UNIT_DATA = {
           "dates": "Saved Across Libraries",
           "para_ref": "[6.3]",
           "paraRef": "[6.3]",
-          "prose_hash": "c8f1ced854",
+          "prose_hash": "94eb114280",
           "theme": "Saved Across Libraries"
         },
         {
@@ -5637,7 +5607,7 @@ window.UNIT_DATA = {
           "dates": "Living Arabic Legacy",
           "para_ref": "[6.5]",
           "paraRef": "[6.5]",
-          "prose_hash": "df5a73e65f",
+          "prose_hash": "4d9c4b3d45",
           "theme": "Living Arabic Legacy"
         }
       ],
@@ -5730,14 +5700,14 @@ window.UNIT_DATA = {
           "question": "Why had the Abbasid Empire grown harder for Baghdad’s Caliph to defend by the 1250s?",
           "q": "Why had the Abbasid Empire grown harder for Baghdad’s Caliph to defend by the 1250s?",
           "options": [
-            "It had slowly split into weak small realms with thinned troops",
+            "It had slowly split into smaller rival kingdoms with a weakened army",
             "The River Tigris had frozen into solid ice",
             "Everyone in Baghdad had moved to Anglo-Saxon Britain",
             "Caliphs banned brick walls around cities"
           ],
           "correct": 0,
-          "answer": "It had slowly split into weak small realms with thinned troops",
-          "a": "It had slowly split into weak small realms with thinned troops",
+          "answer": "It had slowly split into smaller rival kingdoms with a weakened army",
+          "a": "It had slowly split into smaller rival kingdoms with a weakened army",
           "explanation": "Over several centuries, the vast Abbasid Empire fragmented into smaller rival states, leaving Baghdad’s defences weakened."
         },
         {
@@ -5762,12 +5732,12 @@ window.UNIT_DATA = {
           "options": [
             "Heavy bronze battering rams mounted on wooden triremes",
             "Mobile iron cannons fired using gunpowder and steam",
-            "Huge wood trebuchets hurling heavy rocks at the brick walls",
+            "Counterweight trebuchets hurling heavy stone boulders",
             "Tall brick windcatcher towers dropping flaming oil jars"
           ],
           "correct": 2,
-          "answer": "Huge wood trebuchets hurling heavy rocks at the brick walls",
-          "a": "Huge wood trebuchets hurling heavy rocks at the brick walls",
+          "answer": "Counterweight trebuchets hurling heavy stone boulders",
+          "a": "Counterweight trebuchets hurling heavy stone boulders",
           "explanation": "Mongol siege engineers built towering wooden counterweight trebuchets that flung heavy boulders until Baghdad’s walls cracked."
         },
         {
@@ -5790,14 +5760,14 @@ window.UNIT_DATA = {
           "question": "What ended in Baghdad as a result of the devastating Mongol siege of February 1258?",
           "q": "What ended in Baghdad as a result of the devastating Mongol siege of February 1258?",
           "options": [
-            "Abbasid rule ended as Mongol troops burned Baghdad",
+            "Five centuries of Abbasid Caliphate rule in Baghdad",
             "All star-gazing anywhere in the world",
             "The use of digits 0 to 9 in mathematics",
             "All trade along the Mediterranean Sea"
           ],
           "correct": 0,
-          "answer": "Abbasid rule ended as Mongol troops burned Baghdad",
-          "a": "Abbasid rule ended as Mongol troops burned Baghdad",
+          "answer": "Five centuries of Abbasid Caliphate rule in Baghdad",
+          "a": "Five centuries of Abbasid Caliphate rule in Baghdad",
           "explanation": "Fires ruined palaces, libraries, and canals, ending Abbasid rule in Baghdad — though copies of books survived elsewhere!"
         },
         {
@@ -5821,12 +5791,12 @@ window.UNIT_DATA = {
           "options": [
             "Madinat al-Salam",
             "Bayt al-Hikma",
-            "Seventy book halls and street lamps shone in Muslim Spain",
+            "Al-Andalus",
             "Jorvik"
           ],
           "correct": 2,
-          "answer": "Seventy book halls and street lamps shone in Muslim Spain",
-          "a": "Seventy book halls and street lamps shone in Muslim Spain",
+          "answer": "Al-Andalus",
+          "a": "Al-Andalus",
           "explanation": "In Al-Andalus (Islamic Spain), Córdoba boasted paved, lit streets and seventy libraries, alongside Granada’s Alhambra palace."
         },
         {
@@ -5839,13 +5809,13 @@ window.UNIT_DATA = {
           "question": "How did cities in Islamic Spain help save Baghdad’s science after the 1258 siege?",
           "q": "How did cities in Islamic Spain help save Baghdad’s science after the 1258 siege?",
           "options": [
-            "Scribes in Córdoba and Toledo turned Arabic books into Latin",
+            "Translators in Córdoba and Toledo turned Arabic books into Latin",
             "Hulagu Khan saved every House of Wisdom scroll before marching away",
             "Mongol trebuchets carried Arabic paper books straight into western Europe",
             "Al-Andalus banned Latin translators from reading Ibn Sina and al-Khwarizmi"
           ],
-          "answer": "Scribes in Córdoba and Toledo turned Arabic books into Latin",
-          "a": "Scribes in Córdoba and Toledo turned Arabic books into Latin",
+          "answer": "Translators in Córdoba and Toledo turned Arabic books into Latin",
+          "a": "Translators in Córdoba and Toledo turned Arabic books into Latin",
           "explanation": "Although Baghdad’s library burned in 1258, seventy libraries in Córdoba and multi-faith translators in Toledo turned Arabic science into Latin."
         },
         {
@@ -5883,13 +5853,13 @@ window.UNIT_DATA = {
           "question": "Which everyday school maths skills in our classrooms today build on Baghdad’s scholars?",
           "q": "Which everyday school maths skills in our classrooms today build on Baghdad’s scholars?",
           "options": [
-            "Digits 0 to 9, algebra, and phone algorithms",
+            "Writing digits 0 to 9, solving algebra, and running phone algorithms",
             "Reading clumsy Roman numerals without any symbol for zero",
             "Building wooden catapults to protect medieval European brick walls",
             "Translating Spanish poetry inside Córdoba’s street-lit libraries"
           ],
-          "answer": "Digits 0 to 9, algebra, and phone algorithms",
-          "a": "Digits 0 to 9, algebra, and phone algorithms",
+          "answer": "Writing digits 0 to 9, solving algebra, and running phone algorithms",
+          "a": "Writing digits 0 to 9, solving algebra, and running phone algorithms",
           "explanation": "Modern schoolchildren still use Hindu-Arabic digits 0 to 9, algebra, and step-by-step computer algorithms rooted in Baghdad’s Golden Age."
         },
         {
@@ -5900,11 +5870,11 @@ window.UNIT_DATA = {
             "School, dinosaur, planet, theatre, library, and old museum",
             "Window, sky, egg, husband, knife, and wooden longship",
             "Gladiator, marble villa, floor mosaic, and stone forum hall",
-            "Zero, sugar, lemon, orange, sofa, and cotton"
+            "Zero, chemistry, sugar, lemon, orange, sofa, and cotton"
           ],
           "correct": 3,
-          "answer": "Zero, sugar, lemon, orange, sofa, and cotton",
-          "a": "Zero, sugar, lemon, orange, sofa, and cotton",
+          "answer": "Zero, chemistry, sugar, lemon, orange, sofa, and cotton",
+          "a": "Zero, chemistry, sugar, lemon, orange, sofa, and cotton",
           "explanation": "Every time you say zero, chemistry, sugar, lemon, orange, sofa, or cotton, you echo words carried through the Arabic-speaking world!"
         },
         {
@@ -5917,13 +5887,13 @@ window.UNIT_DATA = {
           "question": "How did work in cities like Toledo still shape our daily lives centuries after 1258?",
           "q": "How did work in cities like Toledo still shape our daily lives centuries after 1258?",
           "options": [
-            "Latin pages sparked Europe's Renaissance, leaving maths, care, and words",
+            "Latin translations sparked Europe’s Renaissance, leaving maths, medicine, and words",
             "Christian rulers erased Arabic numerals so Europe returned to Roman letters",
             "Toledo closed its seventy libraries and sent translators back to Baghdad",
             "Modern smartphone cameras stopped using straight-line optics after 1480"
           ],
-          "answer": "Latin pages sparked Europe's Renaissance, leaving maths, care, and words",
-          "a": "Latin pages sparked Europe's Renaissance, leaving maths, care, and words",
+          "answer": "Latin translations sparked Europe’s Renaissance, leaving maths, medicine, and words",
+          "a": "Latin translations sparked Europe’s Renaissance, leaving maths, medicine, and words",
           "explanation": "Translating Arabic science into Latin at Toledo helped ignite Europe’s Renaissance, passing on 0–9 maths, optics, hospital care, and everyday Arabic words."
         },
         {
@@ -5931,13 +5901,13 @@ window.UNIT_DATA = {
           "question": "Which everyday inventions trace back to Ibn al-Haytham’s light tests in Baghdad?",
           "q": "Which everyday inventions trace back to Ibn al-Haytham’s light tests in Baghdad?",
           "options": [
-            "Glasses, lens scopes, and phone cameras",
+            "Glasses, microscopes, and smartphone cameras",
             "Steam railway engines and electric telegraphs",
             "Cast-iron aqueducts and hot-air balloons",
             "Two-humped Silk Road caravans and trebuchets"
           ],
-          "answer": "Glasses, lens scopes, and phone cameras",
-          "a": "Glasses, lens scopes, and phone cameras",
+          "answer": "Glasses, microscopes, and smartphone cameras",
+          "a": "Glasses, microscopes, and smartphone cameras",
           "explanation": "Ibn al-Haytham’s discovery that light travels in straight lines into our eyes led straight to eyeglasses, microscopes, and cameras."
         },
         {
@@ -6126,8 +6096,7 @@ window.UNIT_DATA = {
           "block_index": 3,
           "teacher_guidance": "Traces how Indian chaturanga evolved into shatranj across the Islamic world and entered Europe via Islamic Spain alongside enduring Arabic words and ideas."
         }
-      ],
-      "narrative_audio_pending": true
+      ]
     }
   ],
   "key_individuals": [
@@ -6947,6 +6916,5 @@ window.UNIT_DATA = {
       "pronunciation": "WIND-kach-er",
       "definition": "A tall rooftop cooling tower, called a badgir, built to scoop fresh outdoor breezes down into shaded Baghdad courtyard homes."
     }
-  ],
-  "narrative_audio_pending": true
+  ]
 };

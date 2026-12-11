@@ -159,31 +159,6 @@ window.UNIT_DATA = {
             "question": "If a past society did not print paper history books, what clues can still tell us about their lives?",
             "answer": "Archaeological earthworks, sculptures, tools, spoken stories, and visitors’ accounts",
             "explanation": "Physical artefacts and oral traditions are vital historical sources alongside written texts."
-          },
-          {
-            "question": "Around AD 900, why did King Alfred and Anglo-Saxon rulers build fortified burh towns in England?",
-            "answer": "To shelter nearby villagers and defend against Viking raids",
-            "explanation": "Walled burhs guarded English shires with earth banks and wooden palisades."
-          },
-          {
-            "question": "What precious West African or medieval material was valued across ancient trade routes for salt and spices?",
-            "answer": "Iron, copper, gold, or fine cloth traded along caravan and river routes",
-            "explanation": "Long-distance overland and coastal trade linked distant towns long before steamships."
-          },
-          {
-            "question": "During the Stone Age to Iron Age, how did blacksmiths shape sharp hoes, axes, and blades from metal ore?",
-            "answer": "By heating ore in hot charcoal fires and hammering it on a stone or anvil",
-            "explanation": "Master ironworkers controlled high furnace heat to forge farming tools and weapons."
-          },
-          {
-            "question": "Which sea routes allowed European sailors in the 1400s to travel along the coast of Africa for the first time?",
-            "answer": "Ocean routes down the Atlantic coast around West Africa",
-            "explanation": "Portuguese ships built sturdy caravels capable of sailing far south down Atlantic shores."
-          },
-          {
-            "question": "What does it mean when a king or ruler is honoured as both a political leader and a spiritual figure?",
-            "answer": "People believe the ruler links the living community to ancestors and gods",
-            "explanation": "Sacred kingship combined daily law-making with religious ceremonies."
           }
         ]
       },
@@ -229,8 +204,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Edo Rainforest Towns and Ogiso Kings",
-          "text": "<span class=\"para-ref\">[1.1]</span> Near AD 900, the <strong>Edo</strong> people built strong forest towns in <strong>southern Nigeria</strong>, east of today’s Republic of Benin. Beneath tall trees, folk cleared warm plots to grow white yams, plantains, and spicy pepper.<br><br><span class=\"para-ref\">[1.2]</span> Wild palms gave red palm oil for meals and lamps. Local smiths beat iron ore into sharp hoes! Early rulers called the <strong>Ogiso</strong>, or <strong>Kings of the Sky</strong>, led villages and kept peace.",
-          "content": "<span class=\"para-ref\">[1.1]</span> Near AD 900, the <strong>Edo</strong> people built strong forest towns in <strong>southern Nigeria</strong>, east of today’s Republic of Benin. Beneath tall trees, folk cleared warm plots to grow white yams, plantains, and spicy pepper.<br><br><span class=\"para-ref\">[1.2]</span> Wild palms gave red palm oil for meals and lamps. Local smiths beat iron ore into sharp hoes! Early rulers called the <strong>Ogiso</strong>, or <strong>Kings of the Sky</strong>, led villages and kept peace.",
+          "text": "<span class=\"para-ref\">[1.1]</span> Around AD 900, the <strong>Edo</strong> people built thriving forest towns in modern <strong>southern Nigeria</strong>. That homeland lay east of the modern country called Republic of Benin! Beneath giant mahogany trees, families cleared sunny plots to grow white yams, plantains, and spicy pepper.<br><br><span class=\"para-ref\">[1.2]</span> Tall palms gave rich red palm oil for cooking and night lamps. Local blacksmiths smelted iron ore into strong farming hoes! Thirty-one early rulers called the <strong>Ogiso</strong>, meaning <strong>Kings of the Sky</strong>, united separate villages and settled disputes.",
+          "content": "<span class=\"para-ref\">[1.1]</span> Around AD 900, the <strong>Edo</strong> people built thriving forest towns in modern <strong>southern Nigeria</strong>. That homeland lay east of the modern country called Republic of Benin! Beneath giant mahogany trees, families cleared sunny plots to grow white yams, plantains, and spicy pepper.<br><br><span class=\"para-ref\">[1.2]</span> Tall palms gave rich red palm oil for cooking and night lamps. Local blacksmiths smelted iron ore into strong farming hoes! Thirty-one early rulers called the <strong>Ogiso</strong>, meaning <strong>Kings of the Sky</strong>, united separate villages and settled disputes.",
           "image": "/units/ks2_kingdom_of_benin/assets/benin_west_africa_edo_map_ks2.png",
           "image_alt": "Key Stage 2 map of the Kingdom of Benin in modern southern Nigeria showing Edo, the 16,000 km Iya earthworks, sacred Ife, and Gwato river port",
           "caption": "Reference Map: The Kingdom of Benin (Edo) in modern southern Nigeria — surrounded by 16,000 km of Iya earthworks between Ife and the Niger Delta.",
@@ -263,8 +238,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "Digging 16,000 Kilometres of Red-Clay Iya",
-          "text": "<span class=\"para-ref\">[1.3]</span> Without wheels or trucks, Edo teams dug huge deep ditches and steep red walls called <strong>Iya</strong>. Diggers cut damp <strong>red laterite clay</strong> using iron hoes, passing woven reed baskets up by hand.<br><br><span class=\"para-ref\">[1.4]</span> Dry-season sun baked piled clay hard as stone. Banks towered higher than two-storey homes! Linked rings wrapped five hundred towns across <strong>sixteen thousand kilometres</strong>, four times China’s Great Wall.",
-          "content": "<span class=\"para-ref\">[1.3]</span> Without wheels or trucks, Edo teams dug huge deep ditches and steep red walls called <strong>Iya</strong>. Diggers cut damp <strong>red laterite clay</strong> using iron hoes, passing woven reed baskets up by hand.<br><br><span class=\"para-ref\">[1.4]</span> Dry-season sun baked piled clay hard as stone. Banks towered higher than two-storey homes! Linked rings wrapped five hundred towns across <strong>sixteen thousand kilometres</strong>, four times China’s Great Wall.",
+          "text": "<span class=\"para-ref\">[1.3]</span> Without wheeled carts or machines, Edo villagers dug a vast network of deep ditches and steep banks called <strong>Iya</strong>. Diggers chopped damp <strong>red laterite clay</strong> with iron hoes. Chains of helpers passed woven reed baskets up to the top!<br><br><span class=\"para-ref\">[1.4]</span> Hot dry-season sun baked the piled red clay as hard as stone walls. Many banks rose higher than a two-storey house! Over centuries, linked Iya rings enclosed over five hundred settlements across <strong>sixteen thousand kilometres</strong>, four times longer than China’s Great Wall.",
+          "content": "<span class=\"para-ref\">[1.3]</span> Without wheeled carts or machines, Edo villagers dug a vast network of deep ditches and steep banks called <strong>Iya</strong>. Diggers chopped damp <strong>red laterite clay</strong> with iron hoes. Chains of helpers passed woven reed baskets up to the top!<br><br><span class=\"para-ref\">[1.4]</span> Hot dry-season sun baked the piled red clay as hard as stone walls. Many banks rose higher than a two-storey house! Over centuries, linked Iya rings enclosed over five hundred settlements across <strong>sixteen thousand kilometres</strong>, four times longer than China’s Great Wall.",
           "image": "/units/ks2_kingdom_of_benin/assets/benin_red_earth_moat_iya.jpg",
           "image_alt": "Historical 1954 photographs showing the towering overgrown red-earth ramparts of Benin City’s inner Iya earthworks with people walking below",
           "caption": "Benin’s towering inner Iya earthwork walls photographed in the 1950s — dug entirely by hand from iron-red laterite clay.",
@@ -297,8 +272,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "Rainforest Edo Contrasted With Anglo-Saxon Britain",
-          "text": "<span class=\"para-ref\">[1.5]</span> What went on in Britain near <strong>AD 900</strong> while the Ogiso ruled Edo? Fighting Viking raids, Anglo-Saxon farms raised sheep and grain round smoky wood halls behind small <strong>timber burhs</strong>.<br><br><span class=\"para-ref\">[1.6]</span> British monks wrote Latin and Old English on sheepskin. Meanwhile, Edo kept past deeds alive through court storytellers, wood carvings, and vast <strong>earthwork walls</strong>! Both lands prized fine smiths.",
-          "content": "<span class=\"para-ref\">[1.5]</span> What went on in Britain near <strong>AD 900</strong> while the Ogiso ruled Edo? Fighting Viking raids, Anglo-Saxon farms raised sheep and grain round smoky wood halls behind small <strong>timber burhs</strong>.<br><br><span class=\"para-ref\">[1.6]</span> British monks wrote Latin and Old English on sheepskin. Meanwhile, Edo kept past deeds alive through court storytellers, wood carvings, and vast <strong>earthwork walls</strong>! Both lands prized fine smiths.",
+          "text": "<span class=\"para-ref\">[1.5]</span> What was happening in Britain around <strong>AD 900</strong> while the Ogiso ruled Edo? Facing fierce Viking raids, Anglo-Saxon villages farmed barley and sheep around smoky thatched halls. Rulers defended smaller walled towns called <strong>timber burhs</strong>.<br><br><span class=\"para-ref\">[1.6]</span> Early medieval monks in Britain wrote Latin and Old English on sheepskin. Meanwhile, Edo passed laws and history down through royal storytellers, sacred carvings, and vast <strong>earthwork walls</strong>! Both societies valued skilled ironworkers and strong community defence.",
+          "content": "<span class=\"para-ref\">[1.5]</span> What was happening in Britain around <strong>AD 900</strong> while the Ogiso ruled Edo? Facing fierce Viking raids, Anglo-Saxon villages farmed barley and sheep around smoky thatched halls. Rulers defended smaller walled towns called <strong>timber burhs</strong>.<br><br><span class=\"para-ref\">[1.6]</span> Early medieval monks in Britain wrote Latin and Old English on sheepskin. Meanwhile, Edo passed laws and history down through royal storytellers, sacred carvings, and vast <strong>earthwork walls</strong>! Both societies valued skilled ironworkers and strong community defence.",
           "image": "/units/ks2_kingdom_of_benin/assets/anglo_saxon_west_stow_contrast.jpg",
           "image_alt": "Reconstructed Anglo-Saxon thatched timber village halls at West Stow in Suffolk",
           "caption": "Reconstructed AD 900 Anglo-Saxon timber halls at West Stow — far smaller in scale than Benin’s 16,000-kilometre rainforest earthwork network.",
@@ -408,7 +383,7 @@ window.UNIT_DATA = {
             "trigger": "In southern Nigeria’s rainforest, Edo villages grew yams and oil palms and united under thirty-one early Ogiso (\"Kings of the Sky\") rulers.",
             "connective": "United leadership let villages organise huge building teams.",
             "question": "How did the Ogiso rule early Edo communities in southern Nigeria?",
-            "prose_hash": "359e0b4f7f",
+            "prose_hash": "25aa8c8aff",
             "questionHeading": "How did the Ogiso rule early Edo communities in southern Nigeria?",
             "focusClue": "How did the Ogiso rule early Edo communities in southern Nigeria?",
             "dates": "Edo Towns & Ogiso",
@@ -425,7 +400,7 @@ window.UNIT_DATA = {
             "trigger": "Using iron hoes and baskets, Edo communities dug 16,000 kilometres of deep Iya ditches and sun-baked red laterite walls around 500+ settlements.",
             "connective": "Meanwhile, communities in AD 900 Britain lived on a very different scale.",
             "question": "Why did Edo villagers dig giant red-clay Iya ditches by hand?",
-            "prose_hash": "ddd4aaa5f3",
+            "prose_hash": "e145fd9337",
             "questionHeading": "Why did Edo villagers dig giant red-clay Iya ditches by hand?",
             "focusClue": "Why did Edo villagers dig giant red-clay Iya ditches by hand?",
             "dates": "16,000 km Earthworks",
@@ -442,7 +417,7 @@ window.UNIT_DATA = {
             "trigger": "While Anglo-Saxon Britain built smaller timber burhs and wrote on parchment, Edo created monumental rainforest earthworks and oral court traditions.",
             "connective": "Around AD 1180, Edo elders invited a new royal dynasty from sacred Ife.",
             "question": "What made AD 900 Edo so different from Anglo-Saxon Britain?",
-            "prose_hash": "58129c43b6",
+            "prose_hash": "20a1bc9aac",
             "questionHeading": "What made AD 900 Edo so different from Anglo-Saxon Britain?",
             "focusClue": "What made AD 900 Edo so different from Anglo-Saxon Britain?",
             "dates": "Edo vs Britain",
@@ -479,7 +454,7 @@ window.UNIT_DATA = {
           "dates": "Edo Towns & Ogiso",
           "para_ref": "[1.1]",
           "paraRef": "[1.1]",
-          "prose_hash": "359e0b4f7f",
+          "prose_hash": "25aa8c8aff",
           "theme": "Edo Towns & Ogiso"
         },
         {
@@ -509,7 +484,7 @@ window.UNIT_DATA = {
           "dates": "16,000 km Earthworks",
           "para_ref": "[1.3]",
           "paraRef": "[1.3]",
-          "prose_hash": "ddd4aaa5f3",
+          "prose_hash": "e145fd9337",
           "theme": "16,000 km Earthworks"
         },
         {
@@ -539,7 +514,7 @@ window.UNIT_DATA = {
           "dates": "Edo vs Britain",
           "para_ref": "[1.5]",
           "paraRef": "[1.5]",
-          "prose_hash": "58129c43b6",
+          "prose_hash": "20a1bc9aac",
           "theme": "Edo vs Britain"
         }
       ],
@@ -737,13 +712,13 @@ window.UNIT_DATA = {
           "question": "What happened to Benin’s red laterite clay when baked by the hot dry-season sun?",
           "q": "What happened to Benin’s red laterite clay when baked by the hot dry-season sun?",
           "options": [
-            "Dry-season sun baked piled clay hard as stone",
+            "Hot dry-season sun baked the piled red clay as hard as stone walls",
             "Heavy rain washed the mud ditches away before villages were built",
             "Blacksmiths melted the clay inside iron furnaces to forge spears",
             "Timber halls collapsed beneath the weight of wet rainforest moss"
           ],
-          "answer": "Dry-season sun baked piled clay hard as stone",
-          "a": "Dry-season sun baked piled clay hard as stone",
+          "answer": "Hot dry-season sun baked the piled red clay as hard as stone walls",
+          "a": "Hot dry-season sun baked the piled red clay as hard as stone walls",
           "explanation": "Once helpers piled damp red laterite clay high up, the dry-season sun baked the earthwork banks rock-hard like stone walls."
         },
         {
@@ -771,13 +746,13 @@ window.UNIT_DATA = {
           "question": "How did Edo villagers build 16,000 kilometres of Iya walls without wheels or machines?",
           "q": "How did Edo villagers build 16,000 kilometres of Iya walls without wheels or machines?",
           "options": [
-            "Smiths beat iron hoes while chains passed clay baskets up by hand",
+            "Blacksmiths forged iron hoes while chains of helpers passed clay baskets",
             "Anglo-Saxon monks sent wooden carts across the sea to Nigeria",
             "Thirty-one Ogiso kings carved stone blocks from coastal marble quarries",
             "Farmers stacked giant mahogany trunks around five hundred forest towns"
           ],
-          "answer": "Smiths beat iron hoes while chains passed clay baskets up by hand",
-          "a": "Smiths beat iron hoes while chains passed clay baskets up by hand",
+          "answer": "Blacksmiths forged iron hoes while chains of helpers passed clay baskets",
+          "a": "Blacksmiths forged iron hoes while chains of helpers passed clay baskets",
           "explanation": "Skilled ironworkers smelted hoes so diggers could chop damp red clay, passing woven reed baskets up human chains to bake hard in the sun."
         },
         {
@@ -830,14 +805,14 @@ window.UNIT_DATA = {
           "question": "How did early Edo communities pass down history and laws without paper books?",
           "q": "How did early Edo communities pass down history and laws without paper books?",
           "options": [
-            "Through court storytellers, wood carvings, and vast earthworks",
+            "Through royal storytellers, sacred carvings, and earthwork landmarks",
             "Through printed paper law books stored inside stone village libraries",
             "Through Latin and Greek stone tablets buried under village halls",
             "Through weekly town newsletters nailed onto wooden market gates"
           ],
           "correct": 0,
-          "answer": "Through court storytellers, wood carvings, and vast earthworks",
-          "a": "Through court storytellers, wood carvings, and vast earthworks",
+          "answer": "Through royal storytellers, sacred carvings, and earthwork landmarks",
+          "a": "Through royal storytellers, sacred carvings, and earthwork landmarks",
           "explanation": "Trained royal oral historians and court sculptors preserved centuries of Edo memory accurately."
         },
         {
@@ -1031,8 +1006,7 @@ window.UNIT_DATA = {
           "moment": "Lesson Recap",
           "teacher_guidance": "Guided museum walkthrough examining Edo royal artefacts and specialist craft guilds that flourished in West Africa."
         }
-      ],
-      "narrative_audio_pending": true
+      ]
     },
     {
       "id": "lesson_2",
@@ -1162,7 +1136,7 @@ window.UNIT_DATA = {
           {
             "stage": 2,
             "question": "What happened to Benin’s red laterite clay when baked by the hot dry-season sun?",
-            "answer": "Dry-season sun baked piled clay hard as stone",
+            "answer": "Hot dry-season sun baked the piled red clay as hard as stone walls",
             "explanation": "Once helpers piled damp red laterite clay high up, the dry-season sun baked the earthwork banks rock-hard like stone walls."
           },
           {
@@ -1234,8 +1208,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "c. AD 1180: Sacred Ife, Prince Oranmiyan and Oba Eweka I",
-          "text": "<span class=\"para-ref\">[2.1]</span> Near AD 1180, wise chiefs called <strong>Uzama elders</strong> sent away the last cruel Ogiso king. Seeking just rule, those elders asked the holy town of <strong>sacred Ife</strong> for help. Soon a young prince came south.<br><br><span class=\"para-ref\">[2.2]</span> <strong>Prince Oranmiyan</strong> came from Ife and wed an Edo lord’s daughter. Their Edo son became <strong>Oba Eweka I</strong>, the first sacred King of Benin, beginning an Oba line lasting eight hundred years.",
-          "content": "<span class=\"para-ref\">[2.1]</span> Near AD 1180, wise chiefs called <strong>Uzama elders</strong> sent away the last cruel Ogiso king. Seeking just rule, those elders asked the holy town of <strong>sacred Ife</strong> for help. Soon a young prince came south.<br><br><span class=\"para-ref\">[2.2]</span> <strong>Prince Oranmiyan</strong> came from Ife and wed an Edo lord’s daughter. Their Edo son became <strong>Oba Eweka I</strong>, the first sacred King of Benin, beginning an Oba line lasting eight hundred years.",
+          "text": "<span class=\"para-ref\">[2.1]</span> Around AD 1180, senior chiefs called <strong>Uzama elders</strong> banished the last cruel Ogiso ruler. Seeking fair rule, those kingmakers asked the holy city of <strong>sacred Ife</strong> for help. Soon a young prince travelled south to Benin.<br><br><span class=\"para-ref\">[2.2]</span> <strong>Prince Oranmiyan</strong> arrived from Ife and married an Edo noblewoman. Their Edo-born son was crowned <strong>Oba Eweka I</strong>, the sacred King of Benin. His royal Oba line has lasted more than eight hundred years right up to today.",
+          "content": "<span class=\"para-ref\">[2.1]</span> Around AD 1180, senior chiefs called <strong>Uzama elders</strong> banished the last cruel Ogiso ruler. Seeking fair rule, those kingmakers asked the holy city of <strong>sacred Ife</strong> for help. Soon a young prince travelled south to Benin.<br><br><span class=\"para-ref\">[2.2]</span> <strong>Prince Oranmiyan</strong> arrived from Ife and married an Edo noblewoman. Their Edo-born son was crowned <strong>Oba Eweka I</strong>, the sacred King of Benin. His royal Oba line has lasted more than eight hundred years right up to today.",
           "image": "/units/ks2_kingdom_of_benin/assets/ife_brass_royal_head_nigeria.jpg",
           "image_alt": "Crowned copper-alloy royal head from sacred Ife in Nigeria with fine vertical facial lines",
           "caption": "Masterpiece copper-alloy royal head from sacred Ife (12th–15th century) — spiritual neighbour tied to the founding of Benin’s Oba dynasty.",
@@ -1268,8 +1242,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "c. AD 1440–1473: Oba Ewuare’s Nine Gates and Palm-Oil Lamps",
-          "text": "<span class=\"para-ref\">[2.3]</span> Near AD 1440, warrior-king <strong>Oba Ewuare the Great</strong> rebuilt Benin City and named it Edo. Crews dug a vast inner moat round town while guards took tolls at <strong>nine fortified gates</strong>.<br><br><span class=\"para-ref\">[2.4]</span> Inside city walls, Ewuare laid wide straight roads and clean markets. Clever stone drains swept heavy rain cleanly away. After dusk, tall iron <strong>palm-oil lamps</strong> lit streets long before London had lights!",
-          "content": "<span class=\"para-ref\">[2.3]</span> Near AD 1440, warrior-king <strong>Oba Ewuare the Great</strong> rebuilt Benin City and named it Edo. Crews dug a vast inner moat round town while guards took tolls at <strong>nine fortified gates</strong>.<br><br><span class=\"para-ref\">[2.4]</span> Inside city walls, Ewuare laid wide straight roads and clean markets. Clever stone drains swept heavy rain cleanly away. After dusk, tall iron <strong>palm-oil lamps</strong> lit streets long before London had lights!",
+          "text": "<span class=\"para-ref\">[2.3]</span> Around AD 1440, warrior-king <strong>Oba Ewuare the Great</strong> rebuilt burned Benin City and named the capital Edo. Thousands of workers dug a massive inner moat around the town. Guards checked visitors and collected tolls at <strong>nine fortified gates</strong>!<br><br><span class=\"para-ref\">[2.4]</span> Inside the walls, Oba Ewuare planned broad straight avenues and busy markets. Clever underground channels carried storm rain away cleanly. At night, tall iron <strong>palm-oil lamps</strong> lit the streets centuries before London had regular street lights!",
+          "content": "<span class=\"para-ref\">[2.3]</span> Around AD 1440, warrior-king <strong>Oba Ewuare the Great</strong> rebuilt burned Benin City and named the capital Edo. Thousands of workers dug a massive inner moat around the town. Guards checked visitors and collected tolls at <strong>nine fortified gates</strong>!<br><br><span class=\"para-ref\">[2.4]</span> Inside the walls, Oba Ewuare planned broad straight avenues and busy markets. Clever underground channels carried storm rain away cleanly. At night, tall iron <strong>palm-oil lamps</strong> lit the streets centuries before London had regular street lights!",
           "image": "/units/ks2_kingdom_of_benin/assets/benin_palace_oba_dignitaries_plaque.jpg",
           "image_alt": "Sixteenth-century Benin cast brass triad showing the Oba in beaded regalia flanked by two kneeling dignitaries holding his arms",
           "caption": "Benin cast brass triad of the Oba supported by two kneeling court chiefs — reflecting the royal court splendour expanded under Oba Ewuare.",
@@ -1302,8 +1276,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "c. AD 1450–1500: Palace Courtyards, Coral Crowns and Craft Guilds",
-          "text": "<span class=\"para-ref\">[2.5]</span> At Edo’s heart stood a huge palace of yards and sleek red-clay halls. Atop wooden roofs perched cast <strong>brass palace birds</strong> spreading wide metal wings proudly over town.<br><br><span class=\"para-ref\">[2.6]</span> Oba Ewuare wore <strong>red coral beads</strong> so heavy two helpers propped his arms. He began the yearly <strong>Igue festival</strong> and set forty <strong>craft guilds</strong> where families taught fine skills to sons and kin.",
-          "content": "<span class=\"para-ref\">[2.5]</span> At Edo’s heart stood a huge palace of yards and sleek red-clay halls. Atop wooden roofs perched cast <strong>brass palace birds</strong> spreading wide metal wings proudly over town.<br><br><span class=\"para-ref\">[2.6]</span> Oba Ewuare wore <strong>red coral beads</strong> so heavy two helpers propped his arms. He began the yearly <strong>Igue festival</strong> and set forty <strong>craft guilds</strong> where families taught fine skills to sons and kin.",
+          "text": "<span class=\"para-ref\">[2.5]</span> At the heart of Edo rose a vast walled palace of courtyards and red-clay galleries. High atop wooden roof turrets perched cast <strong>brass palace birds</strong> with outstretched wings. Their shining metal wings watched proudly over the capital.<br><br><span class=\"para-ref\">[2.6]</span> Oba Ewuare wore polished <strong>red coral beads</strong> so heavy that two attendants supported his arms. He also started the annual <strong>Igue festival</strong>. Around the palace, he organised forty <strong>craft guilds</strong> where families passed secret skills down to their children.",
+          "content": "<span class=\"para-ref\">[2.5]</span> At the heart of Edo rose a vast walled palace of courtyards and red-clay galleries. High atop wooden roof turrets perched cast <strong>brass palace birds</strong> with outstretched wings. Their shining metal wings watched proudly over the capital.<br><br><span class=\"para-ref\">[2.6]</span> Oba Ewuare wore polished <strong>red coral beads</strong> so heavy that two attendants supported his arms. He also started the annual <strong>Igue festival</strong>. Around the palace, he organised forty <strong>craft guilds</strong> where families passed secret skills down to their children.",
           "image": "/units/ks2_kingdom_of_benin/assets/benin_coral_bead_crown_collar.jpg",
           "image_alt": "Benin cast brass waist pendant showing the Oba in a high coral-bead collar and crown flanked by two royal attendants",
           "caption": "Royal Benin cast brass waist pendant (Brooklyn Museum) — showing the woven coral crown and high collar worn at court ceremonies.",
@@ -1413,7 +1387,7 @@ window.UNIT_DATA = {
             "trigger": "After banishing the last Ogiso, Uzama elders welcomed Prince Oranmiyan from sacred Ife, whose Edo-born son became Oba Eweka I.",
             "connective": "Three centuries later, a bold warrior-king transformed the capital.",
             "question": "How did Prince Oranmiyan of Ife link to Oba Eweka?",
-            "prose_hash": "b860a93489",
+            "prose_hash": "84aebbf803",
             "questionHeading": "How did Prince Oranmiyan of Ife link to Oba Eweka?",
             "focusClue": "How did Prince Oranmiyan of Ife link to Oba Eweka?",
             "dates": "c. AD 1180",
@@ -1429,7 +1403,7 @@ window.UNIT_DATA = {
             "trigger": "Oba Ewuare dug a huge inner city moat with nine guarded toll gates and built wide avenues with drains and palm-oil street lamps.",
             "connective": "Safe, wealthy avenues supported dazzling palace art and guilds.",
             "question": "Why did Oba Ewuare build nine gates and palm-oil street lamps?",
-            "prose_hash": "346fba8d45",
+            "prose_hash": "863bd009cd",
             "questionHeading": "Why did Oba Ewuare build nine gates and palm-oil street lamps?",
             "focusClue": "Why did Oba Ewuare build nine gates and palm-oil street lamps?",
             "dates": "c. AD 1440–1473",
@@ -1445,7 +1419,7 @@ window.UNIT_DATA = {
             "trigger": "Topped by giant brass palace birds, Ewuare’s court shone with red coral beads and forty organised guilds of carvers, weavers, and casters.",
             "connective": "Among all forty guilds, Igun Street’s brass-casters won world fame.",
             "question": "What royal guilds and coral treasures filled Edo’s grand palace?",
-            "prose_hash": "60067bdcdc",
+            "prose_hash": "9057eb93fe",
             "questionHeading": "What royal guilds and coral treasures filled Edo’s grand palace?",
             "focusClue": "What royal guilds and coral treasures filled Edo’s grand palace?",
             "dates": "c. AD 1450–1500",
@@ -1481,7 +1455,7 @@ window.UNIT_DATA = {
           "dates": "c. AD 1180",
           "para_ref": "[2.1]",
           "paraRef": "[2.1]",
-          "prose_hash": "b860a93489"
+          "prose_hash": "84aebbf803"
         },
         {
           "step": 2,
@@ -1510,7 +1484,7 @@ window.UNIT_DATA = {
           "dates": "c. AD 1440–1473",
           "para_ref": "[2.3]",
           "paraRef": "[2.3]",
-          "prose_hash": "346fba8d45"
+          "prose_hash": "863bd009cd"
         },
         {
           "step": 3,
@@ -1539,7 +1513,7 @@ window.UNIT_DATA = {
           "dates": "c. AD 1450–1500",
           "para_ref": "[2.5]",
           "paraRef": "[2.5]",
-          "prose_hash": "60067bdcdc"
+          "prose_hash": "9057eb93fe"
         }
       ],
       "tasks": [
@@ -1695,13 +1669,13 @@ window.UNIT_DATA = {
           "question": "Why did Benin’s rulers rebuild Edo with nine gates and underground channels after the Oba line began?",
           "q": "Why did Benin’s rulers rebuild Edo with nine gates and underground channels after the Oba line began?",
           "options": [
-            "Nine gates checked tolls while hidden drains swept storm rain cleanly",
+            "Nine gates guarded tolls while underground channels carried storm rain",
             "To invite the banished Ogiso kings back from sacred Ife",
             "To copy London’s palm-oil street lights after AD 1473",
             "To flood the inner moat whenever heavy tropical rains fell"
           ],
-          "answer": "Nine gates checked tolls while hidden drains swept storm rain cleanly",
-          "a": "Nine gates checked tolls while hidden drains swept storm rain cleanly",
+          "answer": "Nine gates guarded tolls while underground channels carried storm rain",
+          "a": "Nine gates guarded tolls while underground channels carried storm rain",
           "explanation": "Building on the stable Oba dynasty founded around AD 1180, Oba Ewuare fortified nine toll gates, wide avenues, and storm drains around AD 1440."
         },
         {
@@ -1739,14 +1713,14 @@ window.UNIT_DATA = {
           "question": "How did Oba Ewuare’s engineers stop heavy tropical rainstorms flooding Benin City’s wide streets?",
           "q": "How did Oba Ewuare’s engineers stop heavy tropical rainstorms flooding Benin City’s wide streets?",
           "options": [
-            "With hidden drains that swept heavy storm rain cleanly away",
+            "With underground channels that carried storm rain away cleanly",
             "By building raised wooden bridges over deep permanent muddy swamps",
             "By digging shallow puddles beside the royal market stalls",
             "By stacking dry palm leaves across every flat rooftop"
           ],
           "correct": 0,
-          "answer": "With hidden drains that swept heavy storm rain cleanly away",
-          "a": "With hidden drains that swept heavy storm rain cleanly away",
+          "answer": "With underground channels that carried storm rain away cleanly",
+          "a": "With underground channels that carried storm rain away cleanly",
           "explanation": "Clever sunken drainage channels kept Benin City’s broad avenues dry and firm."
         },
         {
@@ -2033,8 +2007,7 @@ window.UNIT_DATA = {
           "moment": "Lesson Recap",
           "teacher_guidance": "Spoken-word investigation filmed inside the British Museum exploring how royal Benin brass plaques projected the Oba's leadership and organisation."
         }
-      ],
-      "narrative_audio_pending": true
+      ]
     },
     {
       "id": "lesson_3",
@@ -2182,7 +2155,7 @@ window.UNIT_DATA = {
           {
             "stage": 2,
             "question": "How did Oba Ewuare’s engineers stop heavy tropical rainstorms flooding Benin City’s wide streets?",
-            "answer": "With hidden drains that swept heavy storm rain cleanly away",
+            "answer": "With underground channels that carried storm rain away cleanly",
             "explanation": "Clever sunken drainage channels kept Benin City’s broad avenues dry and firm."
           },
           {
@@ -2236,8 +2209,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Golden Brass and the Royal Igun Street Guild",
-          "text": "<span class=\"para-ref\">[3.1]</span> Museums today show thousands of royal works nicknamed the <strong>Benin Bronzes</strong>. Science shows most are bright gleaming <strong>brass</strong>! Copper mixed with zinc made gold-toned metal shining like sunbeams across yards.<br><br><span class=\"para-ref\">[3.2]</span> By strict royal rule, only the sacred <strong>Oba</strong> kept brass works or gave them to chiefs. Master smiths lived on <strong>Igun Street</strong>, passing secret skills down to apprentices.",
-          "content": "<span class=\"para-ref\">[3.1]</span> Museums today show thousands of royal works nicknamed the <strong>Benin Bronzes</strong>. Science shows most are bright gleaming <strong>brass</strong>! Copper mixed with zinc made gold-toned metal shining like sunbeams across yards.<br><br><span class=\"para-ref\">[3.2]</span> By strict royal rule, only the sacred <strong>Oba</strong> kept brass works or gave them to chiefs. Master smiths lived on <strong>Igun Street</strong>, passing secret skills down to apprentices.",
+          "text": "<span class=\"para-ref\">[3.1]</span> Visitors today admire thousands of royal sculptures known worldwide as the <strong>Benin Bronzes</strong>. Yet modern tests show most are actually gleaming <strong>brass</strong>! Mixing copper and zinc created a bright golden metal that shone like sunlight inside palace courtyards.<br><br><span class=\"para-ref\">[3.2]</span> By strict royal law, only the sacred <strong>Oba</strong> could own brass sculptures or gift them to chiefs. Master metalworkers lived together on <strong>Igun Street</strong> in Benin. Inside their royal guild, parents passed secret casting skills down to young apprentices.",
+          "content": "<span class=\"para-ref\">[3.1]</span> Visitors today admire thousands of royal sculptures known worldwide as the <strong>Benin Bronzes</strong>. Yet modern tests show most are actually gleaming <strong>brass</strong>! Mixing copper and zinc created a bright golden metal that shone like sunlight inside palace courtyards.<br><br><span class=\"para-ref\">[3.2]</span> By strict royal law, only the sacred <strong>Oba</strong> could own brass sculptures or gift them to chiefs. Master metalworkers lived together on <strong>Igun Street</strong> in Benin. Inside their royal guild, parents passed secret casting skills down to young apprentices.",
           "image": "/units/ks2_kingdom_of_benin/assets/beeswax_honeycomb_lost_wax.jpg",
           "image_alt": "Natural pale golden honeycomb beeswax built by honeybees between wooden hive bars",
           "caption": "Natural golden beeswax — carved with bone knives by Igun Street artists to form every fine bead and feather before casting.",
@@ -2270,8 +2243,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "Three Steps of Lost-Wax Brass Casting",
-          "text": "<span class=\"para-ref\">[3.3]</span> <strong>Igun Street</strong> casters mastered <strong>lost-wax casting</strong> long before European sails arrived! First, an artist built a rough clay core spread with soft yellow beeswax. Next, bone picks cut tiny beads onto the <strong>beeswax model</strong>.<br><br><span class=\"para-ref\">[3.4]</span> Men packed wet clay over the wax and warmed it till wax dripped clean out! Wood fires blown by goat-skin bellows melted brass inside a <strong>clay crucible</strong>. Hot brass filled the hollow mould!",
-          "content": "<span class=\"para-ref\">[3.3]</span> <strong>Igun Street</strong> casters mastered <strong>lost-wax casting</strong> long before European sails arrived! First, an artist built a rough clay core spread with soft yellow beeswax. Next, bone picks cut tiny beads onto the <strong>beeswax model</strong>.<br><br><span class=\"para-ref\">[3.4]</span> Men packed wet clay over the wax and warmed it till wax dripped clean out! Wood fires blown by goat-skin bellows melted brass inside a <strong>clay crucible</strong>. Hot brass filled the hollow mould!",
+          "text": "<span class=\"para-ref\">[3.3]</span> West African smiths mastered <strong>lost-wax casting</strong> centuries before European ships arrived! First, an Igun sculptor shaped a rough clay core and covered it with soft yellow wax. Next, bone tools carved every tiny bead into the <strong>beeswax model</strong>.<br><br><span class=\"para-ref\">[3.4]</span> Workers then packed fine wet clay round the wax and heated the dried mould until melted beeswax drained out! Charcoal furnaces pumped by goat-skin bellows melted brass inside a <strong>clay crucible</strong>. After pouring liquid brass in, casters cracked the cool clay open!",
+          "content": "<span class=\"para-ref\">[3.3]</span> West African smiths mastered <strong>lost-wax casting</strong> centuries before European ships arrived! First, an Igun sculptor shaped a rough clay core and covered it with soft yellow wax. Next, bone tools carved every tiny bead into the <strong>beeswax model</strong>.<br><br><span class=\"para-ref\">[3.4]</span> Workers then packed fine wet clay round the wax and heated the dried mould until melted beeswax drained out! Charcoal furnaces pumped by goat-skin bellows melted brass inside a <strong>clay crucible</strong>. After pouring liquid brass in, casters cracked the cool clay open!",
           "image": "/units/ks2_kingdom_of_benin/assets/benin_brass_commemorative_oba_head.jpg",
           "image_alt": "Early Benin cast brass commemorative head of an Oba wearing a woven coral cap and wide beaded collar",
           "caption": "Cast brass commemorative head of an Oba (Metropolitan Museum) — hollow-cast in one piece using lost-wax moulds on Igun Street.",
@@ -2323,14 +2296,14 @@ window.UNIT_DATA = {
                 "title": "Pour Liquid Brass"
               }
             ],
-            "prose_hash": "7e47a5a1f3fc"
+            "prose_hash": "7608faf2c45d"
           }
         },
         {
           "act": 3,
           "title": "Palace Pillar Plaques and Carved Ivory Tusks",
-          "text": "<span class=\"para-ref\">[3.5]</span> Round nail holes still mark corners of Benin plates. Over nine hundred brass plates nailed tall <strong>wooden palace pillars</strong>. Smiths set the Oba largest in front, shaping a proud <strong>visual history record</strong>.<br><br><span class=\"para-ref\">[3.6]</span> On altars sat two-metre <strong>carved ivory tusks</strong> cut by the <strong>Igbesanmwan</strong> tusk guild. River leaves honoured water-god Olokun, keeping centuries of Benin wars and feasts alive without paper books.",
-          "content": "<span class=\"para-ref\">[3.5]</span> Round nail holes still mark corners of Benin plates. Over nine hundred brass plates nailed tall <strong>wooden palace pillars</strong>. Smiths set the Oba largest in front, shaping a proud <strong>visual history record</strong>.<br><br><span class=\"para-ref\">[3.6]</span> On altars sat two-metre <strong>carved ivory tusks</strong> cut by the <strong>Igbesanmwan</strong> tusk guild. River leaves honoured water-god Olokun, keeping centuries of Benin wars and feasts alive without paper books.",
+          "text": "<span class=\"para-ref\">[3.5]</span> Round nail holes still pierce the corners of rectangular plaques from Benin. Over nine hundred plaques were nailed onto tall <strong>wooden palace pillars</strong>. Artists cast the Oba largest in the middle as a shining <strong>visual history archive</strong>.<br><br><span class=\"para-ref\">[3.6]</span> On royal altars stood two-metre <strong>carved ivory tusks</strong> made by the <strong>Igbesanmwan</strong> ivory-carvers’ guild. Four-petalled river leaves honoured water-god Olokun. Together with court singers, plaques and tusks preserved centuries of royal history, battles, and ceremonies without paper books.",
+          "content": "<span class=\"para-ref\">[3.5]</span> Round nail holes still pierce the corners of rectangular plaques from Benin. Over nine hundred plaques were nailed onto tall <strong>wooden palace pillars</strong>. Artists cast the Oba largest in the middle as a shining <strong>visual history archive</strong>.<br><br><span class=\"para-ref\">[3.6]</span> On royal altars stood two-metre <strong>carved ivory tusks</strong> made by the <strong>Igbesanmwan</strong> ivory-carvers’ guild. Four-petalled river leaves honoured water-god Olokun. Together with court singers, plaques and tusks preserved centuries of royal history, battles, and ceremonies without paper books.",
           "image": "/units/ks2_kingdom_of_benin/assets/benin_carved_altar_ivory_tusk.jpg",
           "image_alt": "Full view and close-up detail of an intricately carved royal Benin elephant tusk covered with relief figures of Obas and warriors",
           "caption": "Royal Benin carved elephant tusk (Cleveland Museum of Art) — placed atop a cast brass Oba head on a sacred palace altar.",
@@ -2440,7 +2413,7 @@ window.UNIT_DATA = {
             "trigger": "Most \"Benin Bronzes\" were cast from golden brass (copper and zinc) exclusively for the Oba by the hereditary royal guild on Igun Street.",
             "connective": "Generations of guild families perfected a three-stage casting method.",
             "question": "Why are most famous Benin Bronzes really made of golden brass?",
-            "prose_hash": "f93ff964d5",
+            "prose_hash": "9ac30cf14e",
             "questionHeading": "Why are most famous Benin Bronzes really made of golden brass?",
             "focusClue": "Why are most famous Benin Bronzes really made of golden brass?",
             "dates": "Royal Brass Guild",
@@ -2457,7 +2430,7 @@ window.UNIT_DATA = {
             "trigger": "Artists carved a beeswax model over clay, baked outer clay so wax melted out, poured brass from a clay crucible, and cracked the mould open.",
             "connective": "Finished plaques and heads joined carved ivory tusks inside the palace.",
             "question": "How did Igun sculptors pour liquid brass using melted beeswax moulds?",
-            "prose_hash": "7e47a5a1f3",
+            "prose_hash": "7608faf2c4",
             "questionHeading": "How did Igun sculptors pour liquid brass using melted beeswax moulds?",
             "focusClue": "How did Igun sculptors pour liquid brass using melted beeswax moulds?",
             "dates": "Lost-Wax Casting",
@@ -2474,7 +2447,7 @@ window.UNIT_DATA = {
             "trigger": "Over 900 brass plaques nailed to wooden palace pillars worked alongside two-metre carved ivory tusks as Benin’s visual history archive.",
             "connective": "Every symbol on those plaques and tusks reflected sacred Edo beliefs.",
             "question": "What stories did carved tusks and palace plaques keep for Benin?",
-            "prose_hash": "09222a7801",
+            "prose_hash": "abfd8fd170",
             "questionHeading": "What stories did carved tusks and palace plaques keep for Benin?",
             "focusClue": "What stories did carved tusks and palace plaques keep for Benin?",
             "dates": "Palace Plaques & Ivory",
@@ -2511,7 +2484,7 @@ window.UNIT_DATA = {
           "dates": "Royal Brass Guild",
           "para_ref": "[3.1]",
           "paraRef": "[3.1]",
-          "prose_hash": "f93ff964d5",
+          "prose_hash": "9ac30cf14e",
           "theme": "Royal Brass Guild"
         },
         {
@@ -2541,7 +2514,7 @@ window.UNIT_DATA = {
           "dates": "Lost-Wax Casting",
           "para_ref": "[3.3]",
           "paraRef": "[3.3]",
-          "prose_hash": "7e47a5a1f3",
+          "prose_hash": "7608faf2c4",
           "theme": "Lost-Wax Casting"
         },
         {
@@ -2571,7 +2544,7 @@ window.UNIT_DATA = {
           "dates": "Palace Plaques & Ivory",
           "para_ref": "[3.5]",
           "paraRef": "[3.5]",
-          "prose_hash": "09222a7801",
+          "prose_hash": "abfd8fd170",
           "theme": "Palace Plaques & Ivory"
         }
       ],
@@ -2684,13 +2657,13 @@ window.UNIT_DATA = {
           "question": "Why was brass work controlled so strictly on Igun Street by royal Edo law?",
           "q": "Why was brass work controlled so strictly on Igun Street by royal Edo law?",
           "options": [
-            "Brass works kept sacred royal tales strictly for the Oba",
+            "Plaques and tusks recorded sacred royal history for the Oba",
             "Copper and zinc were too weak to hang on wooden pillars",
             "Only Igbesanmwan ivory carvers were allowed to light charcoal furnaces",
             "Ordinary villagers melted palace plaques into iron farming hoes"
           ],
-          "answer": "Brass works kept sacred royal tales strictly for the Oba",
-          "a": "Brass works kept sacred royal tales strictly for the Oba",
+          "answer": "Plaques and tusks recorded sacred royal history for the Oba",
+          "a": "Plaques and tusks recorded sacred royal history for the Oba",
           "explanation": "Only the Oba could own or gift golden brass art because over 900 pillar plaques and carved tusks served as Benin’s living royal history archive."
         },
         {
@@ -2728,13 +2701,13 @@ window.UNIT_DATA = {
           "question": "How did young Igun Street apprentices learn secret brass-casting skills inside the royal guild?",
           "q": "How did young Igun Street apprentices learn secret brass-casting skills inside the royal guild?",
           "options": [
-            "Master smiths passed secret skills down to young apprentices",
+            "Parents passed secret casting skills down to young apprentices",
             "European ships delivered printed casting manuals in 1485",
             "Ivory carvers taught villages across the rainforest freely",
             "Stone masons carved beeswax rules onto palace gates"
           ],
-          "answer": "Master smiths passed secret skills down to young apprentices",
-          "a": "Master smiths passed secret skills down to young apprentices",
+          "answer": "Parents passed secret casting skills down to young apprentices",
+          "a": "Parents passed secret casting skills down to young apprentices",
           "explanation": "Living together on Igun Street in Benin City, master metalworkers passed secret brass-casting skills down through families to young apprentices."
         },
         {
@@ -2742,14 +2715,14 @@ window.UNIT_DATA = {
           "question": "In Step 1 of lost-wax casting, what soft natural material did sculptors carve over a dry clay core?",
           "q": "In Step 1 of lost-wax casting, what soft natural material did sculptors carve over a dry clay core?",
           "options": [
-            "Soft yellow beeswax",
+            "Warm yellow beeswax",
             "Soft river gravel",
             "Woven reed thatch",
             "Smooth oak timber"
           ],
           "correct": 0,
-          "answer": "Soft yellow beeswax",
-          "a": "Soft yellow beeswax",
+          "answer": "Warm yellow beeswax",
+          "a": "Warm yellow beeswax",
           "explanation": "Soft beeswax let sculptors carve tiny coral beads, feathers, and braided patterns cleanly."
         },
         {
@@ -2757,14 +2730,14 @@ window.UNIT_DATA = {
           "question": "Why is this metalworking method called \"lost-wax\" casting?",
           "q": "Why is this metalworking method called \"lost-wax\" casting?",
           "options": [
-            "Warming the dried clay mould melted beeswax cleanly out",
+            "Because heating the dried clay mould melts the beeswax so it drains out",
             "Because sculptors forgot where they hid the wax models inside the workshop",
             "Because molten brass stayed soft like beeswax for several weeks afterwards",
             "Because beeswax was painted onto the finished brass plaque as shiny polish"
           ],
           "correct": 0,
-          "answer": "Warming the dried clay mould melted beeswax cleanly out",
-          "a": "Warming the dried clay mould melted beeswax cleanly out",
+          "answer": "Because heating the dried clay mould melts the beeswax so it drains out",
+          "a": "Because heating the dried clay mould melts the beeswax so it drains out",
           "explanation": "Melting and draining out the beeswax left an exact hollow gap inside the baked clay mould!"
         },
         {
@@ -2772,14 +2745,14 @@ window.UNIT_DATA = {
           "question": "What was a heat-proof clay \"crucible\" used for in Benin’s brass-casting guild?",
           "q": "What was a heat-proof clay \"crucible\" used for in Benin’s brass-casting guild?",
           "options": [
-            "Melting brass inside roaring fires",
+            "Melting solid brass inside a roaring charcoal furnace",
             "Mixing red laterite clay with cold rainwater for bricks",
             "Storing spicy Benin pepper and palm oil for the market",
             "Carving smooth ivory tusks and coral beads for crowns"
           ],
           "correct": 0,
-          "answer": "Melting brass inside roaring fires",
-          "a": "Melting brass inside roaring fires",
+          "answer": "Melting solid brass inside a roaring charcoal furnace",
+          "a": "Melting solid brass inside a roaring charcoal furnace",
           "explanation": "Thick clay crucibles held molten brass at over 1,000°C ready for pouring."
         },
         {
@@ -2787,14 +2760,14 @@ window.UNIT_DATA = {
           "question": "How did furnace workers pump extra oxygen into charcoal fires to reach brass-melting heat?",
           "q": "How did furnace workers pump extra oxygen into charcoal fires to reach brass-melting heat?",
           "options": [
-            "Goat-skin bellows blown by hand",
+            "With hand-pumped goat-skin bellows",
             "With stone chimneys facing the sea wind",
             "With long hollow bamboo blowpipes",
             "With large woven palm-leaf fans"
           ],
           "correct": 0,
-          "answer": "Goat-skin bellows blown by hand",
-          "a": "Goat-skin bellows blown by hand",
+          "answer": "With hand-pumped goat-skin bellows",
+          "a": "With hand-pumped goat-skin bellows",
           "explanation": "Rhythmic pumping of skin bellows made charcoal furnaces glow white-hot."
         },
         {
@@ -2866,14 +2839,14 @@ window.UNIT_DATA = {
           "question": "What background plant pattern was punched onto many Benin plaques as a symbol of water-god Olokun?",
           "q": "What background plant pattern was punched onto many Benin plaques as a symbol of water-god Olokun?",
           "options": [
-            "River leaves honouring water-god Olokun",
+            "Four-petalled river leaves",
             "Smooth river pebbles",
             "Curved palm branches",
             "Tall savanna grass"
           ],
           "correct": 0,
-          "answer": "River leaves honouring water-god Olokun",
-          "a": "River leaves honouring water-god Olokun",
+          "answer": "Four-petalled river leaves",
+          "a": "Four-petalled river leaves",
           "explanation": "Tiny four-petalled river leaves honoured Olokun, god of rivers, seas, and royal wealth."
         },
         {
@@ -2881,14 +2854,14 @@ window.UNIT_DATA = {
           "question": "How did brass plaques, carved tusks, and court singers work together inside Benin City?",
           "q": "How did brass plaques, carved tusks, and court singers work together inside Benin City?",
           "options": [
-            "Brass plates, carved tusks, and singers kept old battles and feasts alive",
+            "They preserved centuries of royal history, battles, and ceremonies without paper books",
             "They recorded daily market taxes in Latin script on sheepskin scrolls for Benin’s treasury",
             "They taught foreign ship captains how to speak Edo and carve red coral beads for trade",
             "They replaced all yam farming and palm-oil pressing inside Benin City’s outer villages"
           ],
           "correct": 0,
-          "answer": "Brass plates, carved tusks, and singers kept old battles and feasts alive",
-          "a": "Brass plates, carved tusks, and singers kept old battles and feasts alive",
+          "answer": "They preserved centuries of royal history, battles, and ceremonies without paper books",
+          "a": "They preserved centuries of royal history, battles, and ceremonies without paper books",
           "explanation": "Visual palace art and trained oral historians reinforced one another to keep Edo history alive."
         }
       ],
@@ -3068,8 +3041,7 @@ window.UNIT_DATA = {
           "block_index": 3,
           "teacher_guidance": "Curator Kathryn Wysocki Gunsch examines corner nail holes, relief depth, and how hundreds of brass plaques recorded court history on palace pillars."
         }
-      ],
-      "narrative_audio_pending": true
+      ]
     },
     {
       "id": "lesson_4",
@@ -3179,21 +3151,15 @@ window.UNIT_DATA = {
             "explanation": "Royal brass belonged strictly to the Oba, making every plaque and head a sacred treasure."
           },
           {
-            "stage": 1,
-            "question": "On which famous street in Benin City did the hereditary royal guild of brass-casters live and work?",
-            "answer": "Igun Street",
-            "explanation": "Master brass-casting families have lived and worked on Igun Street for hundreds of years!"
-          },
-          {
             "stage": 2,
             "question": "In Step 1 of lost-wax casting, what soft natural material did sculptors carve over a dry clay core?",
-            "answer": "Soft yellow beeswax",
+            "answer": "Warm yellow beeswax",
             "explanation": "Soft beeswax let sculptors carve tiny coral beads, feathers, and braided patterns cleanly."
           },
           {
             "stage": 2,
             "question": "What was a heat-proof clay \"crucible\" used for in Benin’s brass-casting guild?",
-            "answer": "Melting brass inside roaring fires",
+            "answer": "Melting solid brass inside a roaring charcoal furnace",
             "explanation": "Thick clay crucibles held molten brass at over 1,000°C ready for pouring."
           },
           {
@@ -3217,14 +3183,21 @@ window.UNIT_DATA = {
           {
             "stage": 2,
             "question": "Why is this metalworking method called \"lost-wax\" casting?",
-            "answer": "Warming the dried clay mould melted beeswax cleanly out",
+            "answer": "Because heating the dried clay mould melts the beeswax so it drains out",
             "explanation": "Melting and draining out the beeswax left an exact hollow gap inside the baked clay mould!"
           },
           {
             "stage": 2,
             "question": "How did furnace workers pump extra oxygen into charcoal fires to reach brass-melting heat?",
-            "answer": "Goat-skin bellows blown by hand",
+            "answer": "With hand-pumped goat-skin bellows",
             "explanation": "Rhythmic pumping of skin bellows made charcoal furnaces glow white-hot."
+          },
+          {
+            "stage": 2,
+            "tier": "schema",
+            "question": "How did the lost-wax process let Igun Street artists show fine details like beads and river leaves?",
+            "answer": "Bone tools carved soft beeswax before hot brass filled the mould",
+            "explanation": "Shaping soft beeswax with fine bone tools let sculptors capture tiny coral beads and river leaves before melting the wax out and pouring molten brass."
           }
         ]
       },
@@ -3270,8 +3243,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Leopard of the House and Sea-God Olokun",
-          "text": "<span class=\"para-ref\">[4.1]</span> Edo folk honoured sky maker Osanobua beside <strong>Olokun</strong>, kind god of deep rivers, white chalk, and wealth. People saw their Oba as a living spiritual bridge linking dry earth to unseen spirits.<br><br><span class=\"para-ref\">[4.2]</span> Singers praised their ruler as <strong>Leopard of the House</strong> beside tame spotted cats at court. Plaques also showed coiled <strong>mudfish</strong> because mudfish swim in rivers and glide across wet mud.",
-          "content": "<span class=\"para-ref\">[4.1]</span> Edo folk honoured sky maker Osanobua beside <strong>Olokun</strong>, kind god of deep rivers, white chalk, and wealth. People saw their Oba as a living spiritual bridge linking dry earth to unseen spirits.<br><br><span class=\"para-ref\">[4.2]</span> Singers praised their ruler as <strong>Leopard of the House</strong> beside tame spotted cats at court. Plaques also showed coiled <strong>mudfish</strong> because mudfish swim in rivers and glide across wet mud.",
+          "text": "<span class=\"para-ref\">[4.1]</span> Edo people honoured supreme creator god Osanobua alongside <strong>Olokun</strong>, generous god of rivers, deep oceans, white chalk, and wealth. Citizens revered their sacred Oba as the living spiritual bridge between human land and the unseen spirit world!<br><br><span class=\"para-ref\">[4.2]</span> Just like the fearless forest king, singers praised the ruler as <strong>Leopard of the House</strong> and kept tame leopards at court. Royal plaques also carved coiled <strong>mudfish</strong>! Because mudfish swim in rivers and wriggle across damp mud, they linked dry land to Olokun.",
+          "content": "<span class=\"para-ref\">[4.1]</span> Edo people honoured supreme creator god Osanobua alongside <strong>Olokun</strong>, generous god of rivers, deep oceans, white chalk, and wealth. Citizens revered their sacred Oba as the living spiritual bridge between human land and the unseen spirit world!<br><br><span class=\"para-ref\">[4.2]</span> Just like the fearless forest king, singers praised the ruler as <strong>Leopard of the House</strong> and kept tame leopards at court. Royal plaques also carved coiled <strong>mudfish</strong>! Because mudfish swim in rivers and wriggle across damp mud, they linked dry land to Olokun.",
           "image": "/units/ks2_kingdom_of_benin/assets/benin_oba_mudfish_legs_plaque.jpg",
           "image_alt": "Eighteenth-century Benin cast brass plaque showing two coiled mudfish framed by geometric borders",
           "caption": "Benin cast brass plaque of two coiled mudfish (MAA Cambridge) — linking the Oba’s earthly kingdom to sea-god Olokun.",
@@ -3304,8 +3277,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "Oba Esigie and Wise Queen Mother Idia",
-          "text": "<span class=\"para-ref\">[4.3]</span> Around AD 1504, young <strong>Oba Esigie</strong> faced fierce foes marching south from Idah. His brave, smart mother <strong>Idia</strong> roused troops and bowmen for war! Her sharp plans won Benin a huge triumph.<br><br><span class=\"para-ref\">[4.4]</span> Grateful Esigie created the high title <strong>Iyoba</strong>, meaning Queen Mother. He raised Idia her own grand palace at Uselu and wore a pale <strong>carved ivory mask</strong> of her face on his hip.",
-          "content": "<span class=\"para-ref\">[4.3]</span> Around AD 1504, young <strong>Oba Esigie</strong> faced fierce foes marching south from Idah. His brave, smart mother <strong>Idia</strong> roused troops and bowmen for war! Her sharp plans won Benin a huge triumph.<br><br><span class=\"para-ref\">[4.4]</span> Grateful Esigie created the high title <strong>Iyoba</strong>, meaning Queen Mother. He raised Idia her own grand palace at Uselu and wore a pale <strong>carved ivory mask</strong> of her face on his hip.",
+          "text": "<span class=\"para-ref\">[4.3]</span> Around AD 1504, young <strong>Oba Esigie</strong> faced dangerous rival armies marching south from Idah. His wise, fearless mother <strong>Idia</strong> rallied royal troops and archers for battle! Her sharp political advice helped Benin win a famous victory.<br><br><span class=\"para-ref\">[4.4]</span> In deep gratitude, Esigie created the high royal title of <strong>Iyoba</strong>, meaning Queen Mother. He built Idia her own grand Uselu palace with chiefs just outside the walls! At sacred ceremonies he wore a pale <strong>carved ivory mask</strong> of her calm face on his hip.",
+          "content": "<span class=\"para-ref\">[4.3]</span> Around AD 1504, young <strong>Oba Esigie</strong> faced dangerous rival armies marching south from Idah. His wise, fearless mother <strong>Idia</strong> rallied royal troops and archers for battle! Her sharp political advice helped Benin win a famous victory.<br><br><span class=\"para-ref\">[4.4]</span> In deep gratitude, Esigie created the high royal title of <strong>Iyoba</strong>, meaning Queen Mother. He built Idia her own grand Uselu palace with chiefs just outside the walls! At sacred ceremonies he wore a pale <strong>carved ivory mask</strong> of her calm face on his hip.",
           "image": "/units/ks2_kingdom_of_benin/assets/benin_ancestral_altar_shrine_1891.jpg",
           "image_alt": "May 1891 photograph of a royal ancestral altar inside the Oba’s palace in Benin City with brass heads, carved tusks, and bells",
           "caption": "Rare May 1891 photograph inside the Oba’s Palace — showing a real ancestral altar with brass heads supporting carved tusks beside square bells.",
@@ -3338,8 +3311,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "Everyday Edo Farming, Weaving and Igue Feasts",
-          "text": "<span class=\"para-ref\">[4.5]</span> Everyday Edo homes sat in neat villages built from smooth red clay round open yards. Men cleared bright plots for <strong>white yams</strong> and plantains while women cooked spicy stews and wove <strong>cotton cloth</strong>!<br><br><span class=\"para-ref\">[4.6]</span> Youths hauled stream water, swept clean yards, and heard evening tales. Brass heads and square bells graced home shrines before crowds met each winter for the joyful <strong>Igue festival</strong>.",
-          "content": "<span class=\"para-ref\">[4.5]</span> Everyday Edo homes sat in neat villages built from smooth red clay round open yards. Men cleared bright plots for <strong>white yams</strong> and plantains while women cooked spicy stews and wove <strong>cotton cloth</strong>!<br><br><span class=\"para-ref\">[4.6]</span> Youths hauled stream water, swept clean yards, and heard evening tales. Brass heads and square bells graced home shrines before crowds met each winter for the joyful <strong>Igue festival</strong>.",
+          "text": "<span class=\"para-ref\">[4.5]</span> Most Edo families lived in neat rainforest villages built from smooth red clay around open courtyards. Men cleared sunlit forest plots to grow <strong>white yams</strong> and sweet plantains. Women tended vegetable gardens, cooked spicy palm-oil stews, and wove fine <strong>cotton cloth</strong>!<br><br><span class=\"para-ref\">[4.6]</span> Children helped fetch fresh stream water, sweep courtyards clean, and hear evening folktales under starlight. Brass heads, carved tusks, and square bells stood on ancestral altars. Every winter, families gathered in Benin City to dance at the joyful <strong>Igue festival</strong>!",
+          "content": "<span class=\"para-ref\">[4.5]</span> Most Edo families lived in neat rainforest villages built from smooth red clay around open courtyards. Men cleared sunlit forest plots to grow <strong>white yams</strong> and sweet plantains. Women tended vegetable gardens, cooked spicy palm-oil stews, and wove fine <strong>cotton cloth</strong>!<br><br><span class=\"para-ref\">[4.6]</span> Children helped fetch fresh stream water, sweep courtyards clean, and hear evening folktales under starlight. Brass heads, carved tusks, and square bells stood on ancestral altars. Every winter, families gathered in Benin City to dance at the joyful <strong>Igue festival</strong>!",
           "image": "/units/ks2_kingdom_of_benin/assets/west_african_yams_harvest.jpg",
           "image_alt": "Harvested West African white yam tubers stacked in a Nigerian market",
           "caption": "West African white yam tubers — staple crop grown in rainforest clearings and celebrated with thanksgiving offerings at harvest time.",
@@ -3449,7 +3422,7 @@ window.UNIT_DATA = {
             "trigger": "Revered as \"Leopard of the House\", the Oba linked earthly rule with water-god Olokun—symbolised by spotted brass leopards and coiled mudfish.",
             "connective": "Beside the Oba stood Benin’s most honoured royal woman.",
             "question": "Why were spotted leopards and mudfish sacred symbols of the Oba?",
-            "prose_hash": "3d7293af2a",
+            "prose_hash": "ced19989ff",
             "questionHeading": "Why were spotted leopards and mudfish sacred symbols of the Oba?",
             "focusClue": "Why were spotted leopards and mudfish sacred symbols of the Oba?",
             "dates": "Sacred Oba Symbols",
@@ -3466,7 +3439,7 @@ window.UNIT_DATA = {
             "trigger": "After his mother Idia’s wise counsel helped defeat invading rivals from Idah, Oba Esigie created the office of Iyoba, Uselu palace, and her ivory mask.",
             "connective": "Outside royal palaces, hardworking villages fed the whole kingdom.",
             "question": "How did Oba Esigie honour his wise mother Idia at court?",
-            "prose_hash": "b5ba882a9a",
+            "prose_hash": "5e73ca2cd9",
             "questionHeading": "How did Oba Esigie honour his wise mother Idia at court?",
             "focusClue": "How did Oba Esigie honour his wise mother Idia at court?",
             "dates": "Queen Mother Idia",
@@ -3483,7 +3456,7 @@ window.UNIT_DATA = {
             "trigger": "Living in red-clay courtyard compounds, families farmed white yams and plantains, wove fine cotton cloth, and gathered each winter for the Igue festival.",
             "connective": "Surplus pepper, cloth, and ivory soon attracted ocean ships from Europe.",
             "question": "What food and cloth did Edo village farmers make each year?",
-            "prose_hash": "9d99f29989",
+            "prose_hash": "7dd9fc8f20",
             "questionHeading": "What food and cloth did Edo village farmers make each year?",
             "focusClue": "What food and cloth did Edo village farmers make each year?",
             "dates": "Edo Igue Feasts",
@@ -3520,7 +3493,7 @@ window.UNIT_DATA = {
           "dates": "Sacred Oba Symbols",
           "para_ref": "[4.1]",
           "paraRef": "[4.1]",
-          "prose_hash": "3d7293af2a",
+          "prose_hash": "ced19989ff",
           "theme": "Sacred Oba Symbols"
         },
         {
@@ -3550,7 +3523,7 @@ window.UNIT_DATA = {
           "dates": "Queen Mother Idia",
           "para_ref": "[4.3]",
           "paraRef": "[4.3]",
-          "prose_hash": "b5ba882a9a",
+          "prose_hash": "5e73ca2cd9",
           "theme": "Queen Mother Idia"
         },
         {
@@ -3580,7 +3553,7 @@ window.UNIT_DATA = {
           "dates": "Edo Igue Feasts",
           "para_ref": "[4.5]",
           "paraRef": "[4.5]",
-          "prose_hash": "9d99f29989",
+          "prose_hash": "7dd9fc8f20",
           "theme": "Edo Igue Feasts"
         }
       ],
@@ -3673,14 +3646,14 @@ window.UNIT_DATA = {
           "question": "In Edo religion, who was Olokun?",
           "q": "In Edo religion, who was Olokun?",
           "options": [
-            "The kind god of rivers, oceans, and wealth",
+            "The revered god of rivers, oceans, and wealth",
             "The supreme chief of Benin’s royal blacksmiths",
             "A famous Portuguese sea captain from Lisbon",
             "A legendary warrior king who built the Iya"
           ],
           "correct": 0,
-          "answer": "The kind god of rivers, oceans, and wealth",
-          "a": "The kind god of rivers, oceans, and wealth",
+          "answer": "The revered god of rivers, oceans, and wealth",
+          "a": "The revered god of rivers, oceans, and wealth",
           "explanation": "Olokun was honoured across Benin as god of great waters, ocean trade, and prosperity."
         },
         {
@@ -3703,13 +3676,13 @@ window.UNIT_DATA = {
           "question": "Why was the West African mudfish chosen as a sacred royal symbol on Benin plaques?",
           "q": "Why was the West African mudfish chosen as a sacred royal symbol on Benin plaques?",
           "options": [
-            "It swims in rivers and glides across wet land",
+            "It swims in rivers and wriggles across damp land",
             "It guards rainforest yam plots from hungry leopards",
             "It carried white clay down to Olokun’s coral palace",
             "It chased rival armies away from Uselu’s outer gates"
           ],
-          "answer": "It swims in rivers and glides across wet land",
-          "a": "It swims in rivers and glides across wet land",
+          "answer": "It swims in rivers and wriggles across damp land",
+          "a": "It swims in rivers and wriggles across damp land",
           "explanation": "Because mudfish move between water and damp land, they symbolised the sacred Oba bridging human earth and water-god Olokun’s spirit world."
         },
         {
@@ -3782,13 +3755,13 @@ window.UNIT_DATA = {
           "question": "Why was Queen Mother Idia honoured with the royal title Iyoba and a carved ivory mask?",
           "q": "Why was Queen Mother Idia honoured with the royal title Iyoba and a carved ivory mask?",
           "options": [
-            "She roused troops and gave sharp plans to win war",
+            "She rallied troops and gave sharp advice to win a battle",
             "She hunted tame spotted leopards inside the sacred forest alone",
             "She carved square brass bells for every Edo village courtyard",
             "She sailed across deep oceans to trade chalk with Olokun"
           ],
-          "answer": "She roused troops and gave sharp plans to win war",
-          "a": "She roused troops and gave sharp plans to win war",
+          "answer": "She rallied troops and gave sharp advice to win a battle",
+          "a": "She rallied troops and gave sharp advice to win a battle",
           "explanation": "Around AD 1504, Queen Mother Idia helped rally troops and gave sharp political advice against Idah, earning the new Iyoba title and Uselu palace."
         },
         {
@@ -3796,14 +3769,14 @@ window.UNIT_DATA = {
           "question": "Where did the king build a grand royal palace of her own for the first Iyoba?",
           "q": "Where did the king build a grand royal palace of her own for the first Iyoba?",
           "options": [
-            "Her own grand palace at Uselu",
+            "At Uselu just outside Benin City",
             "Beside Gwato harbour docks",
             "Inside sacred Ife’s walled town",
             "On an island in Lagos Lagoon"
           ],
           "correct": 0,
-          "answer": "Her own grand palace at Uselu",
-          "a": "Her own grand palace at Uselu",
+          "answer": "At Uselu just outside Benin City",
+          "a": "At Uselu just outside Benin City",
           "explanation": "Every Queen Mother (Iyoba) of Benin was granted her own royal court and chiefs at Uselu."
         },
         {
@@ -3811,14 +3784,14 @@ window.UNIT_DATA = {
           "question": "Where did the ruler wear a carved pale ivory mask of his mother’s face during ceremonies?",
           "q": "Where did the ruler wear a carved pale ivory mask of his mother’s face during ceremonies?",
           "options": [
-            "On his hip",
+            "As a sacred pendant on his hip",
             "Hung above the palace gateway",
             "Pinned onto his woven cloak",
             "Strapped across a war drum"
           ],
           "correct": 0,
-          "answer": "On his hip",
-          "a": "On his hip",
+          "answer": "As a sacred pendant on his hip",
+          "a": "As a sacred pendant on his hip",
           "explanation": "Measuring around 24 cm tall, Idia’s carved ivory mask hung as a sacred belt pendant on the Oba’s hip!"
         },
         {
@@ -3856,14 +3829,14 @@ window.UNIT_DATA = {
           "question": "What material were neat Edo village courtyard houses built from?",
           "q": "What material were neat Edo village courtyard houses built from?",
           "options": [
-            "Smooth red clay round open yards",
+            "Smooth sun-baked red clay around open courtyards",
             "Imported grey granite blocks mortared with white lime",
             "Baked yellow sand bricks stacked in narrow lanes",
             "Rough wooden logs thatched with northern reeds"
           ],
           "correct": 0,
-          "answer": "Smooth red clay round open yards",
-          "a": "Smooth red clay round open yards",
+          "answer": "Smooth sun-baked red clay around open courtyards",
+          "a": "Smooth sun-baked red clay around open courtyards",
           "explanation": "Families polished smooth red laterite clay walls around airy central courtyards."
         },
         {
@@ -3891,13 +3864,13 @@ window.UNIT_DATA = {
           "question": "How did religion tie everyday Edo village life together with the Oba’s royal court?",
           "q": "How did religion tie everyday Edo village life together with the Oba’s royal court?",
           "options": [
-            "Home shrines and the winter Igue festival honoured gods and elders",
+            "Family altars and the winter Igue festival honoured gods and ancestors",
             "Villagers stopped farming white yams whenever tame leopards visited courts",
             "Only Uselu chiefs were allowed to sweep clay courtyards before winter",
             "Women wove cotton cloth exclusively inside Osanobua’s ocean temples"
           ],
-          "answer": "Home shrines and the winter Igue festival honoured gods and elders",
-          "a": "Home shrines and the winter Igue festival honoured gods and elders",
+          "answer": "Family altars and the winter Igue festival honoured gods and ancestors",
+          "a": "Family altars and the winter Igue festival honoured gods and ancestors",
           "explanation": "Homes kept ancestral altars with brass bells and tusks, while villagers joined the Oba’s Benin City court every winter for the Igue festival."
         }
       ],
@@ -4089,8 +4062,7 @@ window.UNIT_DATA = {
           "block_index": 3,
           "teacher_guidance": "Highlights royal court photographs at the Smithsonian National Museum of African Art documenting Edo palace festivals, Obas, and Queen Mothers."
         }
-      ],
-      "narrative_audio_pending": true
+      ]
     },
     {
       "id": "lesson_5",
@@ -4190,7 +4162,7 @@ window.UNIT_DATA = {
           {
             "stage": 1,
             "question": "In Edo religion, who was Olokun?",
-            "answer": "The kind god of rivers, oceans, and wealth",
+            "answer": "The revered god of rivers, oceans, and wealth",
             "explanation": "Olokun was honoured across Benin as god of great waters, ocean trade, and prosperity."
           },
           {
@@ -4226,27 +4198,27 @@ window.UNIT_DATA = {
           {
             "stage": 3,
             "question": "What material were neat Edo village courtyard houses built from?",
-            "answer": "Smooth red clay round open yards",
+            "answer": "Smooth sun-baked red clay around open courtyards",
             "explanation": "Families polished smooth red laterite clay walls around airy central courtyards."
           },
           {
             "stage": 1,
             "question": "Why was the West African mudfish chosen as a sacred royal symbol on Benin plaques?",
-            "answer": "It swims in rivers and glides across wet land",
+            "answer": "It swims in rivers and wriggles across damp land",
             "explanation": "Because mudfish move between water and damp land, they symbolised the sacred Oba bridging human earth and water-god Olokun’s spirit world."
           },
           {
             "stage": 2,
             "tier": "schema",
             "question": "Why was Queen Mother Idia honoured with the royal title Iyoba and a carved ivory mask?",
-            "answer": "She roused troops and gave sharp plans to win war",
+            "answer": "She rallied troops and gave sharp advice to win a battle",
             "explanation": "Around AD 1504, Queen Mother Idia helped rally troops and gave sharp political advice against Idah, earning the new Iyoba title and Uselu palace."
           },
           {
             "stage": 3,
             "tier": "schema",
             "question": "How did religion tie everyday Edo village life together with the Oba’s royal court?",
-            "answer": "Home shrines and the winter Igue festival honoured gods and elders",
+            "answer": "Family altars and the winter Igue festival honoured gods and ancestors",
             "explanation": "Homes kept ancestral altars with brass bells and tusks, while villagers joined the Oba’s Benin City court every winter for the Igue festival."
           }
         ]
@@ -4293,8 +4265,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "Portuguese Ships, Gwato Port and Lisbon Envoys",
-          "text": "<span class=\"para-ref\">[5.1]</span> Long before sea ships came, Benin traded north across trails for copper, beads, and salt. In <strong>AD 1485</strong>, Portuguese sailor <strong>João Afonso de Aveiro</strong> landed at <strong>Gwato port</strong> to meet the Oba.<br><br><span class=\"para-ref\">[5.2]</span> Benin met Europe cleanly as an equal state. Foreign ships needed the Oba’s pass and fixed prices. Soon Benin sent envoys to <strong>Lisbon</strong> in Portugal, and an Oba spoke fluent Portuguese by 1553.",
-          "content": "<span class=\"para-ref\">[5.1]</span> Long before sea ships came, Benin traded north across trails for copper, beads, and salt. In <strong>AD 1485</strong>, Portuguese sailor <strong>João Afonso de Aveiro</strong> landed at <strong>Gwato port</strong> to meet the Oba.<br><br><span class=\"para-ref\">[5.2]</span> Benin met Europe cleanly as an equal state. Foreign ships needed the Oba’s pass and fixed prices. Soon Benin sent envoys to <strong>Lisbon</strong> in Portugal, and an Oba spoke fluent Portuguese by 1553.",
+          "text": "<span class=\"para-ref\">[5.1]</span> Long before ocean ships arrived, Benin traded north across savanna trails for copper, beads, and salt. In <strong>AD 1485</strong>, Portuguese explorer <strong>João Afonso de Aveiro</strong> sailed up to <strong>Gwato port</strong> and visited the Oba’s court.<br><br><span class=\"para-ref\">[5.2]</span> Benin met Europe as a proud, independent equal. Foreign captains could not trade without the Oba’s licence and fixed prices. Soon Benin sent royal ambassadors to <strong>Lisbon</strong> in Portugal, and in 1553 English sailors met an Oba speaking fluent Portuguese.",
+          "content": "<span class=\"para-ref\">[5.1]</span> Long before ocean ships arrived, Benin traded north across savanna trails for copper, beads, and salt. In <strong>AD 1485</strong>, Portuguese explorer <strong>João Afonso de Aveiro</strong> sailed up to <strong>Gwato port</strong> and visited the Oba’s court.<br><br><span class=\"para-ref\">[5.2]</span> Benin met Europe as a proud, independent equal. Foreign captains could not trade without the Oba’s licence and fixed prices. Soon Benin sent royal ambassadors to <strong>Lisbon</strong> in Portugal, and in 1553 English sailors met an Oba speaking fluent Portuguese.",
           "image": "/units/ks2_kingdom_of_benin/assets/benin_portuguese_soldier_musket_plaque.jpg",
           "image_alt": "Sixteenth-century Benin cast brass plaque showing a bearded Portuguese visitor in helmet and pleated doublet holding a staff and sword",
           "caption": "Benin cast brass plaque of a bearded 16th-century Portuguese visitor (MARKK Hamburg) — sculpted through Edo artists’ sharp eyes.",
@@ -4327,8 +4299,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "Pepper, Brass Manillas and Cowrie-Shell Money",
-          "text": "<span class=\"para-ref\">[5.3]</span> Ships from Europe bought hot <strong>Benin pepper</strong>, striped cotton cloth, leopard skins, and carved salt jars. Early in the 1500s, the Oba strictly banned selling male Edo folk to slave ships.<br><br><span class=\"para-ref\">[5.4]</span> In swap, ships poured out smooth white <strong>cowrie shells</strong> for small coins plus curved copper and brass bracelets called <strong>manillas</strong>. Igun Street fires melted manillas down, sparking a great boom in brass wall plates.",
-          "content": "<span class=\"para-ref\">[5.3]</span> Ships from Europe bought hot <strong>Benin pepper</strong>, striped cotton cloth, leopard skins, and carved salt jars. Early in the 1500s, the Oba strictly banned selling male Edo folk to slave ships.<br><br><span class=\"para-ref\">[5.4]</span> In swap, ships poured out smooth white <strong>cowrie shells</strong> for small coins plus curved copper and brass bracelets called <strong>manillas</strong>. Igun Street fires melted manillas down, sparking a great boom in brass wall plates.",
+          "text": "<span class=\"para-ref\">[5.3]</span> European merchants were eager to buy fiery <strong>Benin pepper</strong>, striped cotton cloth, and leopard pelts. Royal carvers also made fine ivory saltcellars for foreign buyers! Early in the 1500s, the Oba strictly banned selling male Edo citizens to foreign slave ships.<br><br><span class=\"para-ref\">[5.4]</span> In return, ships unloaded glossy white <strong>cowrie shells</strong> for everyday market coins alongside heavy chests of horseshoe-shaped <strong>brass manillas</strong>. Hot furnaces on Igun Street melted thousands of imported manillas down! That fresh metal sparked a golden boom in palace plaques across Benin.",
+          "content": "<span class=\"para-ref\">[5.3]</span> European merchants were eager to buy fiery <strong>Benin pepper</strong>, striped cotton cloth, and leopard pelts. Royal carvers also made fine ivory saltcellars for foreign buyers! Early in the 1500s, the Oba strictly banned selling male Edo citizens to foreign slave ships.<br><br><span class=\"para-ref\">[5.4]</span> In return, ships unloaded glossy white <strong>cowrie shells</strong> for everyday market coins alongside heavy chests of horseshoe-shaped <strong>brass manillas</strong>. Hot furnaces on Igun Street melted thousands of imported manillas down! That fresh metal sparked a golden boom in palace plaques across Benin.",
           "image": "/units/ks2_kingdom_of_benin/assets/west_african_brass_manillas_ring.jpg",
           "image_alt": "Archaeological multi-angle photograph with centimetre scale bar showing a curved copper-alloy West African manilla trade bracelet",
           "caption": "Cast copper-alloy horseshoe manilla bracelet — imported in tens of thousands by ship and melted in Igun Street crucibles to cast Benin plaques!",
@@ -4380,14 +4352,14 @@ window.UNIT_DATA = {
             "eyebrow": "Global Trade Exchange",
             "placement": "stage",
             "outcome": "Fresh brass manillas sparked a golden boom in Benin palace plaques.",
-            "prose_hash": "32411c154607"
+            "prose_hash": "3c4b191b4d33"
           }
         },
         {
           "act": 3,
           "title": "Olfert Dapper Praises Thirty Wide Clean Streets",
-          "text": "<span class=\"para-ref\">[5.5]</span> By the 1600s, Dutch and English sails joined Portuguese ships off West Africa. In <strong>1668</strong>, Dutch writer <strong>Olfert Dapper</strong> gathered sailor notes praising grand Benin City.<br><br><span class=\"para-ref\">[5.6]</span> Dapper noted <strong>thirty straight streets</strong> roughly 120 feet wide. Its palace matched the Dutch <strong>town of Haarlem</strong> in span. Folks washed smooth clay walls shining like mirrors while London lanes stayed muddy.",
-          "content": "<span class=\"para-ref\">[5.5]</span> By the 1600s, Dutch and English sails joined Portuguese ships off West Africa. In <strong>1668</strong>, Dutch writer <strong>Olfert Dapper</strong> gathered sailor notes praising grand Benin City.<br><br><span class=\"para-ref\">[5.6]</span> Dapper noted <strong>thirty straight streets</strong> roughly 120 feet wide. Its palace matched the Dutch <strong>town of Haarlem</strong> in span. Folks washed smooth clay walls shining like mirrors while London lanes stayed muddy.",
+          "text": "<span class=\"para-ref\">[5.5]</span> By the 1600s, Dutch and English traders joined Portuguese ships along the West African coast. In <strong>1668</strong>, Dutch writer <strong>Olfert Dapper</strong> stayed in Holland and compiled eyewitness merchant diaries praising great Benin City.<br><br><span class=\"para-ref\">[5.6]</span> Dapper reported <strong>thirty straight streets</strong> around one hundred and twenty feet wide. Its walled palace covered as much ground as the Dutch <strong>town of Haarlem</strong>. Families washed and rubbed polished clay walls like mirrors while Stuart London still had muddy lanes.",
+          "content": "<span class=\"para-ref\">[5.5]</span> By the 1600s, Dutch and English traders joined Portuguese ships along the West African coast. In <strong>1668</strong>, Dutch writer <strong>Olfert Dapper</strong> stayed in Holland and compiled eyewitness merchant diaries praising great Benin City.<br><br><span class=\"para-ref\">[5.6]</span> Dapper reported <strong>thirty straight streets</strong> around one hundred and twenty feet wide. Its walled palace covered as much ground as the Dutch <strong>town of Haarlem</strong>. Families washed and rubbed polished clay walls like mirrors while Stuart London still had muddy lanes.",
           "image": "/units/ks2_kingdom_of_benin/assets/monetaria_moneta_cowrie_shells.jpg",
           "image_alt": "Glossy cream-white Monetaria moneta cowrie shell used as West African market currency",
           "caption": "Glossy white money cowrie shell (Tropenmuseum) — counted on strings as everyday market small change across Benin City’s clean streets.",
@@ -4497,7 +4469,7 @@ window.UNIT_DATA = {
             "trigger": "After João Afonso de Aveiro reached Gwato port in 1485, the Oba regulated foreign trade strictly, sent ambassadors to Lisbon, and learned Portuguese.",
             "connective": "Controlled ocean trade brought huge metal supplies into Benin.",
             "question": "How did Benin rule trade when Portuguese ships arrived in 1485?",
-            "prose_hash": "119d3d5f6e",
+            "prose_hash": "e566d293b6",
             "questionHeading": "How did Benin rule trade when Portuguese ships arrived in 1485?",
             "focusClue": "How did Benin rule trade when Portuguese ships arrived in 1485?",
             "dates": "Gwato Port & Envoys",
@@ -4514,7 +4486,7 @@ window.UNIT_DATA = {
             "trigger": "Benin swapped spicy pepper, cotton cloth, and ivory for cowrie-shell coins and thousands of brass manillas—melted on Igun Street into palace plaques!",
             "connective": "Visiting Dutch merchants marvelled at the wealth and order of Benin City.",
             "question": "Why did Benin swap spicy pepper and cloth for brass bracelets?",
-            "prose_hash": "32411c1546",
+            "prose_hash": "3c4b191b4d",
             "questionHeading": "Why did Benin swap spicy pepper and cloth for brass bracelets?",
             "focusClue": "Why did Benin swap spicy pepper and cloth for brass bracelets?",
             "dates": "Manillas & Cowries",
@@ -4531,7 +4503,7 @@ window.UNIT_DATA = {
             "trigger": "In 1668, Olfert Dapper published Dutch eyewitness accounts praising Benin City’s thirty 120-foot straight streets, polished walls, and Haarlem-sized palace.",
             "connective": "Two centuries later, British empire-building shattered peaceful trade.",
             "question": "What amazed Olfert Dapper about Benin’s wide clean streets in 1668?",
-            "prose_hash": "351dbb69fd",
+            "prose_hash": "85d4f8200b",
             "questionHeading": "What amazed Olfert Dapper about Benin’s wide clean streets in 1668?",
             "focusClue": "What amazed Olfert Dapper about Benin’s wide clean streets in 1668?",
             "dates": "1668 Dapper Account",
@@ -4568,7 +4540,7 @@ window.UNIT_DATA = {
           "dates": "Gwato Port & Envoys",
           "para_ref": "[5.1]",
           "paraRef": "[5.1]",
-          "prose_hash": "119d3d5f6e",
+          "prose_hash": "e566d293b6",
           "theme": "Gwato Port & Envoys"
         },
         {
@@ -4598,7 +4570,7 @@ window.UNIT_DATA = {
           "dates": "Manillas & Cowries",
           "para_ref": "[5.3]",
           "paraRef": "[5.3]",
-          "prose_hash": "32411c1546",
+          "prose_hash": "3c4b191b4d",
           "theme": "Manillas & Cowries"
         },
         {
@@ -4628,7 +4600,7 @@ window.UNIT_DATA = {
           "dates": "1668 Dapper Account",
           "para_ref": "[5.5]",
           "paraRef": "[5.5]",
-          "prose_hash": "351dbb69fd",
+          "prose_hash": "85d4f8200b",
           "theme": "1668 Dapper Account"
         }
       ],
@@ -4786,13 +4758,13 @@ window.UNIT_DATA = {
           "question": "How do trade rules at Gwato port show Benin dealt with European sailors as an equal power?",
           "q": "How do trade rules at Gwato port show Benin dealt with European sailors as an equal power?",
           "options": [
-            "Ships needed a royal pass, fixed prices, and faced slave bans",
+            "Captains needed a royal licence, fixed prices, and faced slave-trade bans",
             "Portuguese explorers seized Gwato port and closed Benin’s savanna trails",
             "English captains forced the Oba to pay cowrie shells for pepper",
             "European ships unloaded cheap ivory saltcellars without paying any tolls"
           ],
-          "answer": "Ships needed a royal pass, fixed prices, and faced slave bans",
-          "a": "Ships needed a royal pass, fixed prices, and faced slave bans",
+          "answer": "Captains needed a royal licence, fixed prices, and faced slave-trade bans",
+          "a": "Captains needed a royal licence, fixed prices, and faced slave-trade bans",
           "explanation": "Foreign captains could only trade with the Oba’s licence at fixed prices, Benin sent ambassadors to Lisbon, and the Oba banned selling male Edo citizens."
         },
         {
@@ -4815,14 +4787,14 @@ window.UNIT_DATA = {
           "question": "What were \"manillas\" brought on European trade ships to Benin?",
           "q": "What were \"manillas\" brought on European trade ships to Benin?",
           "options": [
-            "Curved copper and brass bracelets",
+            "Heavy horseshoe-shaped bracelets made of brass and copper",
             "Large woven linen sacks stuffed with dry Mediterranean grain",
             "Tall stoneware jugs filled with sweet red wine and oil",
             "Large wooden barrels packed with salted dried herring"
           ],
           "correct": 0,
-          "answer": "Curved copper and brass bracelets",
-          "a": "Curved copper and brass bracelets",
+          "answer": "Heavy horseshoe-shaped bracelets made of brass and copper",
+          "a": "Heavy horseshoe-shaped bracelets made of brass and copper",
           "explanation": "Shaped like open bracelets for stacking in ship holds, manillas supplied tons of brass and copper!"
         },
         {
@@ -4830,13 +4802,13 @@ window.UNIT_DATA = {
           "question": "What did Benin’s royal guild on Igun Street do with thousands of imported brass manillas?",
           "q": "What did Benin’s royal guild on Igun Street do with thousands of imported brass manillas?",
           "options": [
-            "Fires melted manillas down, sparking a boom in wall plates",
+            "Hot furnaces melted manillas down, sparking a boom in palace plaques",
             "Traders buried them under clay floors as small-change market coins",
             "Captains hammered them into anchors for wooden ocean ships",
             "Royal carvers wore heavy brass horseshoes around their elbows"
           ],
-          "answer": "Fires melted manillas down, sparking a boom in wall plates",
-          "a": "Fires melted manillas down, sparking a boom in wall plates",
+          "answer": "Hot furnaces melted manillas down, sparking a boom in palace plaques",
+          "a": "Hot furnaces melted manillas down, sparking a boom in palace plaques",
           "explanation": "Igun Street metalworkers melted thousands of imported brass manillas in hot furnaces, fuelling a golden boom in cast palace plaques."
         },
         {
@@ -4919,14 +4891,14 @@ window.UNIT_DATA = {
           "question": "How did Dapper describe the smooth red-clay walls of Benin City’s houses?",
           "q": "How did Dapper describe the smooth red-clay walls of Benin City’s houses?",
           "options": [
-            "Washed and smoothed until they shone like mirrors",
+            "Washed and rubbed until they shone like mirrors",
             "Covered in thick wooden planks nailed over grey slate",
             "Left rough and cracked by heavy tropical rain",
             "Painted bright blue with imported ocean dye"
           ],
           "correct": 0,
-          "answer": "Washed and smoothed until they shone like mirrors",
-          "a": "Washed and smoothed until they shone like mirrors",
+          "answer": "Washed and rubbed until they shone like mirrors",
+          "a": "Washed and rubbed until they shone like mirrors",
           "explanation": "Every household polished its smooth red laterite walls and swept the avenue outside spotless."
         },
         {
@@ -4939,13 +4911,13 @@ window.UNIT_DATA = {
           "question": "Why does Olfert Dapper’s 1668 description challenge later myths that Benin was backward?",
           "q": "Why does Olfert Dapper’s 1668 description challenge later myths that Benin was backward?",
           "options": [
-            "Sailor notes praised thirty wide streets and mirror-smooth walls",
+            "Merchant diaries praised thirty wide streets and shining mirror-smooth walls",
             "Dapper sailed down muddy Stuart London lanes before discovering Gwato",
             "Dutch traders taught Benin builders how to wash red clay houses",
             "Brass manillas stopped Benin from weaving cotton or polishing courtyards"
           ],
-          "answer": "Sailor notes praised thirty wide streets and mirror-smooth walls",
-          "a": "Sailor notes praised thirty wide streets and mirror-smooth walls",
+          "answer": "Merchant diaries praised thirty wide streets and shining mirror-smooth walls",
+          "a": "Merchant diaries praised thirty wide streets and shining mirror-smooth walls",
           "explanation": "Compiled from eyewitness Dutch merchant diaries, Dapper described thirty broad avenues and polished clay walls while London still had muddy lanes."
         }
       ],
@@ -5108,8 +5080,7 @@ window.UNIT_DATA = {
           "moment": "Lesson Recap",
           "teacher_guidance": "Examines global museum collections of Benin brass and ivory works and how maritime trade and diplomacy shaped Edo royal art."
         }
-      ],
-      "narrative_audio_pending": true
+      ]
     },
     {
       "id": "lesson_6",
@@ -5233,13 +5204,13 @@ window.UNIT_DATA = {
           {
             "stage": 2,
             "question": "What were \"manillas\" brought on European trade ships to Benin?",
-            "answer": "Curved copper and brass bracelets",
+            "answer": "Heavy horseshoe-shaped bracelets made of brass and copper",
             "explanation": "Shaped like open bracelets for stacking in ship holds, manillas supplied tons of brass and copper!"
           },
           {
             "stage": 2,
             "question": "What did Benin’s royal guild on Igun Street do with thousands of imported brass manillas?",
-            "answer": "Fires melted manillas down, sparking a boom in wall plates",
+            "answer": "Hot furnaces melted manillas down, sparking a boom in palace plaques",
             "explanation": "Igun Street metalworkers melted thousands of imported brass manillas in hot furnaces, fuelling a golden boom in cast palace plaques."
           },
           {
@@ -5310,8 +5281,8 @@ window.UNIT_DATA = {
         {
           "act": 1,
           "title": "1888–February 1897: Palm-Oil Clash and the British Invasion",
-          "text": "<span class=\"para-ref\">[6.1]</span> By 1890, British firms wanted southern Nigeria’s rich <strong>palm oil and rubber</strong> for home mills. <strong>Oba Ovonramwen</strong> fought to guard Benin’s free trade and royal <strong>customs tolls</strong>.<br><br><span class=\"para-ref\">[6.2]</span> In January 1897, Ovonramwen held sacred Igue rites when foreign guests were barred. An unasked British group marched on and was attacked by chiefs without his word. In <strong>February 1897</strong>, Britain sent 1,200 armed troops to crush Benin.",
-          "content": "<span class=\"para-ref\">[6.1]</span> By 1890, British firms wanted southern Nigeria’s rich <strong>palm oil and rubber</strong> for home mills. <strong>Oba Ovonramwen</strong> fought to guard Benin’s free trade and royal <strong>customs tolls</strong>.<br><br><span class=\"para-ref\">[6.2]</span> In January 1897, Ovonramwen held sacred Igue rites when foreign guests were barred. An unasked British group marched on and was attacked by chiefs without his word. In <strong>February 1897</strong>, Britain sent 1,200 armed troops to crush Benin.",
+          "text": "<span class=\"para-ref\">[6.1]</span> By the 1890s, the expanding British Empire wanted southern Nigeria’s rich <strong>palm oil and rubber</strong> for Victorian factories. <strong>Oba Ovonramwen</strong> firmly defended Benin’s trade independence and royal <strong>customs tolls</strong>, or border taxes.<br><br><span class=\"para-ref\">[6.2]</span> In January 1897, Ovonramwen was holding sacred Igue rituals when foreign visitors were forbidden. An uninvited British party marched on anyway and was ambushed by chiefs without his order. In <strong>February 1897</strong>, Britain struck back with twelve hundred troops in a harsh, punishing invasion.",
+          "content": "<span class=\"para-ref\">[6.1]</span> By the 1890s, the expanding British Empire wanted southern Nigeria’s rich <strong>palm oil and rubber</strong> for Victorian factories. <strong>Oba Ovonramwen</strong> firmly defended Benin’s trade independence and royal <strong>customs tolls</strong>, or border taxes.<br><br><span class=\"para-ref\">[6.2]</span> In January 1897, Ovonramwen was holding sacred Igue rituals when foreign visitors were forbidden. An uninvited British party marched on anyway and was ambushed by chiefs without his order. In <strong>February 1897</strong>, Britain struck back with twelve hundred troops in a harsh, punishing invasion.",
           "image": "/units/ks2_kingdom_of_benin/assets/british_punitive_expedition_1897_troops.jpg",
           "image_alt": "Contemporary 1897 illustration of the British Naval Brigade of HMS St George advancing through dense Benin bush",
           "caption": "1897 illustration by C. J. Staniland showing British Naval Brigade troops advancing on Benin City during the February 1897 expedition.",
@@ -5344,8 +5315,8 @@ window.UNIT_DATA = {
         {
           "act": 2,
           "title": "1897–1900s: Four Thousand Looted Bronzes Sold Around the World",
-          "text": "<span class=\"para-ref\">[6.3]</span> In <strong>February 1897</strong>, British soldiers seized Benin City and sent Oba Ovonramwen away to Calabar. Three days on, fierce flames swept wooden palace roofs! Inside <strong>palace storehouses</strong>, troops tore down plaques and ivory tusks.<br><br><span class=\"para-ref\">[6.4]</span> Over <strong>four thousand artworks</strong> of brass, ivory, and coral filled London crates to pay army bills. Sales spread Benin art across 160 <strong>world museums</strong>, stunning scholars who doubted African skill.",
-          "content": "<span class=\"para-ref\">[6.3]</span> In <strong>February 1897</strong>, British soldiers seized Benin City and sent Oba Ovonramwen away to Calabar. Three days on, fierce flames swept wooden palace roofs! Inside <strong>palace storehouses</strong>, troops tore down plaques and ivory tusks.<br><br><span class=\"para-ref\">[6.4]</span> Over <strong>four thousand artworks</strong> of brass, ivory, and coral filled London crates to pay army bills. Sales spread Benin art across 160 <strong>world museums</strong>, stunning scholars who doubted African skill.",
+          "text": "<span class=\"para-ref\">[6.3]</span> In <strong>February 1897</strong>, invading soldiers captured Benin City and sent Oba Ovonramwen into sad exile in Calabar. Three days later, a fierce fire swept the palace roofs! Entering <strong>palace storehouses</strong>, troops stripped plaques from pillars and tusks from altars.<br><br><span class=\"para-ref\">[6.4]</span> More than <strong>four thousand artworks</strong> of brass, ivory, and coral were packed into crates for London to pay war costs. Auctions scattered them across over one hundred and sixty <strong>world museums</strong>! Their lost-wax skill stunned experts who had doubted African history.",
+          "content": "<span class=\"para-ref\">[6.3]</span> In <strong>February 1897</strong>, invading soldiers captured Benin City and sent Oba Ovonramwen into sad exile in Calabar. Three days later, a fierce fire swept the palace roofs! Entering <strong>palace storehouses</strong>, troops stripped plaques from pillars and tusks from altars.<br><br><span class=\"para-ref\">[6.4]</span> More than <strong>four thousand artworks</strong> of brass, ivory, and coral were packed into crates for London to pay war costs. Auctions scattered them across over one hundred and sixty <strong>world museums</strong>! Their lost-wax skill stunned experts who had doubted African history.",
           "image": "/units/ks2_kingdom_of_benin/assets/horniman_cambridge_benin_bronzes_museum.jpg",
           "image_alt": "Golden Benin cast brass warrior chief plaque displayed at the Horniman Museum in London",
           "caption": "Royal Benin brass warrior plaque at London’s Horniman Museum — one of the UK museums that formally returned ownership of its Benin collection to Nigeria in 2022.",
@@ -5378,8 +5349,8 @@ window.UNIT_DATA = {
         {
           "act": 3,
           "title": "1914–Present: Modern Restitution and Living Edo Culture Today",
-          "text": "<span class=\"para-ref\">[6.5]</span> Benin’s crown came back under Oba Eweka II in <strong>AD 1914</strong>, waking old guilds. Since 2021, Cambridge, London’s Horniman Museum, and German and US halls began <strong>restitution</strong>, handing looted treasures back home to <strong>Nigeria</strong>.<br><br><span class=\"para-ref\">[6.6]</span> Today, proud Edo culture lives on in Benin City. Wearing red coral, <strong>Oba Ewuare II</strong> leads yearly Igue rites while Igun Street smiths still pour hot brass by hand.",
-          "content": "<span class=\"para-ref\">[6.5]</span> Benin’s crown came back under Oba Eweka II in <strong>AD 1914</strong>, waking old guilds. Since 2021, Cambridge, London’s Horniman Museum, and German and US halls began <strong>restitution</strong>, handing looted treasures back home to <strong>Nigeria</strong>.<br><br><span class=\"para-ref\">[6.6]</span> Today, proud Edo culture lives on in Benin City. Wearing red coral, <strong>Oba Ewuare II</strong> leads yearly Igue rites while Igun Street smiths still pour hot brass by hand.",
+          "text": "<span class=\"para-ref\">[6.5]</span> Benin’s throne was restored under Oba Eweka II in <strong>AD 1914</strong>, reviving palace guilds. Since 2021, Cambridge University, London’s Horniman Museum, and American and German museums have begun <strong>restitution</strong>. That means rightfully returning looted plaques and heads home to <strong>Nigeria</strong>.<br><br><span class=\"para-ref\">[6.6]</span> Today, living Edo culture thrives across modern Benin City. Wearing red coral, <strong>Oba Ewuare II</strong> leads the annual Igue festival. Nearby on Igun Street, hereditary brass-casting families still pour molten brass using the ancient lost-wax method.",
+          "content": "<span class=\"para-ref\">[6.5]</span> Benin’s throne was restored under Oba Eweka II in <strong>AD 1914</strong>, reviving palace guilds. Since 2021, Cambridge University, London’s Horniman Museum, and American and German museums have begun <strong>restitution</strong>. That means rightfully returning looted plaques and heads home to <strong>Nigeria</strong>.<br><br><span class=\"para-ref\">[6.6]</span> Today, living Edo culture thrives across modern Benin City. Wearing red coral, <strong>Oba Ewuare II</strong> leads the annual Igue festival. Nearby on Igun Street, hereditary brass-casting families still pour molten brass using the ancient lost-wax method.",
           "image": "/units/ks2_kingdom_of_benin/assets/modern_benin_city_national_museum_edo.jpg",
           "image_alt": "Circular terracotta-red National Museum building flying the green-white-green Nigerian flag in Benin City, Edo State",
           "caption": "The National Museum at Ring Road in modern Benin City, Edo State, Nigeria — celebrating over a thousand years of Edo history and artistry.",
@@ -5489,7 +5460,7 @@ window.UNIT_DATA = {
             "trigger": "Clashing with Oba Ovonramwen over southern Nigeria’s palm oil and rubber trade, 1,200 British troops invaded Benin City in February 1897.",
             "connective": "Capturing the palace led to mass looting of sacred royal art.",
             "question": "Why did British troops invade Oba Ovonramwen’s kingdom in 1897?",
-            "prose_hash": "2d8ba8a0cb",
+            "prose_hash": "f101c71162",
             "questionHeading": "Why did British troops invade Oba Ovonramwen’s kingdom in 1897?",
             "focusClue": "Why did British troops invade Oba Ovonramwen’s kingdom in 1897?",
             "dates": "1888–Feb 1897",
@@ -5505,7 +5476,7 @@ window.UNIT_DATA = {
             "trigger": "After exiling Oba Ovonramwen and burning the palace, Britain shipped over 4,000 plaques, heads, and tusks from palace storehouses to sell across 160+ world museums.",
             "connective": "More than a century later, calls for fair return gained global support.",
             "question": "What happened to Benin’s sacred palace plaques after February 1897?",
-            "prose_hash": "a75f06323f",
+            "prose_hash": "f100bbae19",
             "questionHeading": "What happened to Benin’s sacred palace plaques after February 1897?",
             "focusClue": "What happened to Benin’s sacred palace plaques after February 1897?",
             "dates": "1897–1900s",
@@ -5521,7 +5492,7 @@ window.UNIT_DATA = {
             "trigger": "Since 2021, Cambridge, London’s Horniman Museum, and Germany have begun restitution to Nigeria, where Oba Ewuare II and Igun Street casters keep Edo culture thriving!",
             "connective": "Across 1,000 years, Benin’s earthworks, bronzes, and living heritage inspire the world.",
             "question": "How do restitution returns and Igun casters keep Benin’s story alive?",
-            "prose_hash": "7805be1771",
+            "prose_hash": "4f80d2503d",
             "questionHeading": "How do restitution returns and Igun casters keep Benin’s story alive?",
             "focusClue": "How do restitution returns and Igun casters keep Benin’s story alive?",
             "dates": "1914–Present",
@@ -5557,7 +5528,7 @@ window.UNIT_DATA = {
           "dates": "1888–Feb 1897",
           "para_ref": "[6.1]",
           "paraRef": "[6.1]",
-          "prose_hash": "2d8ba8a0cb"
+          "prose_hash": "f101c71162"
         },
         {
           "step": 2,
@@ -5586,7 +5557,7 @@ window.UNIT_DATA = {
           "dates": "1897–1900s",
           "para_ref": "[6.3]",
           "paraRef": "[6.3]",
-          "prose_hash": "a75f06323f"
+          "prose_hash": "f100bbae19"
         },
         {
           "step": 3,
@@ -5615,7 +5586,7 @@ window.UNIT_DATA = {
           "dates": "1914–Present",
           "para_ref": "[6.5]",
           "paraRef": "[6.5]",
-          "prose_hash": "7805be1771"
+          "prose_hash": "4f80d2503d"
         }
       ],
       "tasks": [
@@ -5737,14 +5708,14 @@ window.UNIT_DATA = {
           "question": "Why was it disrespectful for a British column to march toward Benin City uninvited in January 1897?",
           "q": "Why was it disrespectful for a British column to march toward Benin City uninvited in January 1897?",
           "options": [
-            "Oba Ovonramwen held sacred Igue rites when foreign guests were barred",
+            "Oba Ovonramwen was holding sacred Igue rituals when foreign visitors were forbidden",
             "The royal brass-casters had invited European soldiers to inspect secret Igun clay moulds",
             "Benin City’s nine fortified gates were closed because of a severe summer flood",
             "Portuguese trading ships had already blocked Gwato port with heavy iron chains"
           ],
           "correct": 0,
-          "answer": "Oba Ovonramwen held sacred Igue rites when foreign guests were barred",
-          "a": "Oba Ovonramwen held sacred Igue rites when foreign guests were barred",
+          "answer": "Oba Ovonramwen was holding sacred Igue rituals when foreign visitors were forbidden",
+          "a": "Oba Ovonramwen was holding sacred Igue rituals when foreign visitors were forbidden",
           "explanation": "Ignoring royal warnings during sacred rituals, the uninvited column was ambushed by chiefs without Ovonramwen’s order."
         },
         {
@@ -5772,13 +5743,13 @@ window.UNIT_DATA = {
           "question": "Why did Britain invade Benin City in February 1897 and seize the royal treasury?",
           "q": "Why did Britain invade Benin City in February 1897 and seize the royal treasury?",
           "options": [
-            "Clashes over customs tolls and an unasked group sparked force",
+            "Clashes over customs tolls and an uninvited party sparked invasion",
             "Oba Ovonramwen attacked London docks with twelve hundred troops first",
             "Cambridge museums ordered British soldiers to burn the palace roofs",
             "Edo chiefs invited twelve hundred Victorian soldiers to join Igue rituals"
           ],
-          "answer": "Clashes over customs tolls and an unasked group sparked force",
-          "a": "Clashes over customs tolls and an unasked group sparked force",
+          "answer": "Clashes over customs tolls and an uninvited party sparked invasion",
+          "a": "Clashes over customs tolls and an uninvited party sparked invasion",
           "explanation": "Seeking Nigeria’s resources while clashing over Benin’s customs tolls and an uninvited party during Igue rituals, Britain invaded with 1,200 troops."
         },
         {
@@ -5806,13 +5777,13 @@ window.UNIT_DATA = {
           "question": "How have attitudes toward the 1897 looted Benin Bronzes changed between 1897 and today?",
           "q": "How have attitudes toward the 1897 looted Benin Bronzes changed between 1897 and today?",
           "options": [
-            "Sales spread plaques across museums before returns home began",
+            "Auctions scattered plaques across museums before returns home began",
             "World museums locked away every plaque in London to pay war costs",
             "Igun Street families stopped casting brass after Oba Eweka II returned",
             "Victorian experts refused to believe lost-wax plaques came from West Africa"
           ],
-          "answer": "Sales spread plaques across museums before returns home began",
-          "a": "Sales spread plaques across museums before returns home began",
+          "answer": "Auctions scattered plaques across museums before returns home began",
+          "a": "Auctions scattered plaques across museums before returns home began",
           "explanation": "After 1897 auctions scattered looted treasures across 160 world museums, institutions since 2021 have begun returning them while Edo art thrives."
         },
         {
@@ -5820,14 +5791,14 @@ window.UNIT_DATA = {
           "question": "Across roughly how many museums around the world were the 1897 Benin Bronzes eventually scattered?",
           "q": "Across roughly how many museums around the world were the 1897 Benin Bronzes eventually scattered?",
           "options": [
-            "Over 160 world museums",
+            "Over one hundred and sixty museums",
             "Roughly four English town halls",
             "Exactly twelve royal galleries",
             "Only the British Museum alone"
           ],
           "correct": 0,
-          "answer": "Over 160 world museums",
-          "a": "Over 160 world museums",
+          "answer": "Over one hundred and sixty museums",
+          "a": "Over one hundred and sixty museums",
           "explanation": "Museums in London, Berlin, Hamburg, Vienna, Paris, New York, and Boston bought hundreds of pieces."
         },
         {
@@ -5835,14 +5806,14 @@ window.UNIT_DATA = {
           "question": "How did European art experts react when they first inspected Benin’s lost-wax brass plaques in 1897?",
           "q": "How did European art experts react when they first inspected Benin’s lost-wax brass plaques in 1897?",
           "options": [
-            "Scholars were stunned by Benin’s lost-wax skill after doubting Africa",
+            "They were stunned by Benin’s lost-wax skill after doubting African history",
             "They ignored every brass plaque because they thought the metal was soft clay",
             "They melted every plaque straight down into Victorian railway track metal",
             "They believed Portuguese sailors had cast all the plaques inside Lisbon"
           ],
           "correct": 0,
-          "answer": "Scholars were stunned by Benin’s lost-wax skill after doubting Africa",
-          "a": "Scholars were stunned by Benin’s lost-wax skill after doubting Africa",
+          "answer": "They were stunned by Benin’s lost-wax skill after doubting African history",
+          "a": "They were stunned by Benin’s lost-wax skill after doubting African history",
           "explanation": "Benin’s centuries-old lost-wax mastery shattered racist Victorian myths that Africa lacked advanced history!"
         },
         {
@@ -5850,14 +5821,14 @@ window.UNIT_DATA = {
           "question": "What tragic disaster struck the Oba’s wooden palace courtyards three days after British troops entered?",
           "q": "What tragic disaster struck the Oba’s wooden palace courtyards three days after British troops entered?",
           "options": [
-            "Fierce flames swept across wooden palace roofs",
+            "A fierce fire swept across the palace roofs and scorched courtyard galleries",
             "A violent river flood washed away the nine inner city gates and stone bridges",
             "A swarm of rainforest locusts stripped every farm around Uselu in one night",
             "A sudden summer earthquake cracked the brass roof birds and red clay walls"
           ],
           "correct": 0,
-          "answer": "Fierce flames swept across wooden palace roofs",
-          "a": "Fierce flames swept across wooden palace roofs",
+          "answer": "A fierce fire swept across the palace roofs and scorched courtyard galleries",
+          "a": "A fierce fire swept across the palace roofs and scorched courtyard galleries",
           "explanation": "The February 1897 fire burned palace roofs and scorched many carved ivory tusks."
         },
         {
@@ -5865,14 +5836,14 @@ window.UNIT_DATA = {
           "question": "What word means rightfully returning looted cultural treasures from foreign museums back to their home country?",
           "q": "What word means rightfully returning looted cultural treasures from foreign museums back to their home country?",
           "options": [
-            "Rightfully handing looted treasures back to their home country",
+            "Restitution",
             "Transportation",
             "Deterrence",
             "Wergild"
           ],
           "correct": 0,
-          "answer": "Rightfully handing looted treasures back to their home country",
-          "a": "Rightfully handing looted treasures back to their home country",
+          "answer": "Restitution",
+          "a": "Restitution",
           "explanation": "Restitution returns seized heritage—such as 1897 Benin Bronzes—to Nigeria."
         },
         {
@@ -5880,14 +5851,14 @@ window.UNIT_DATA = {
           "question": "Which institutions have begun returning ownership or physical Benin Bronzes to Nigeria since 2021?",
           "q": "Which institutions have begun returning ownership or physical Benin Bronzes to Nigeria since 2021?",
           "options": [
-            "Cambridge, London’s Horniman Museum, and US and German halls",
+            "Cambridge University, London’s Horniman Museum, American, and German museums",
             "Only private royal palaces in Portugal, Spain, and nineteenth-century Vienna today",
             "No foreign museums have agreed to return any Benin Bronzes to Nigeria yet",
             "Just two local town libraries in northern England and coastal West Africa"
           ],
           "correct": 0,
-          "answer": "Cambridge, London’s Horniman Museum, and US and German halls",
-          "a": "Cambridge, London’s Horniman Museum, and US and German halls",
+          "answer": "Cambridge University, London’s Horniman Museum, American, and German museums",
+          "a": "Cambridge University, London’s Horniman Museum, American, and German museums",
           "explanation": "Jesus College Cambridge returned its brass cockerel in 2021, followed by Aberdeen, Horniman, Smithsonian, and German returns!"
         },
         {
@@ -5925,14 +5896,14 @@ window.UNIT_DATA = {
           "question": "What can visitors walking down Igun Street in Benin City, Nigeria, STILL see happening today?",
           "q": "What can visitors walking down Igun Street in Benin City, Nigeria, STILL see happening today?",
           "options": [
-            "Igun Street smiths still pour hot brass by hand",
+            "Hereditary brass-casting families pouring molten brass using the ancient lost-wax method",
             "Portuguese sailmakers repairing tall wooden caravels inside dry docks along the Benin River",
             "British colonial soldiers guarding the nine fortified city gates and market toll houses",
             "Stone masons carving tall grey marble columns for European-style royal town halls"
           ],
           "correct": 0,
-          "answer": "Igun Street smiths still pour hot brass by hand",
-          "a": "Igun Street smiths still pour hot brass by hand",
+          "answer": "Hereditary brass-casting families pouring molten brass using the ancient lost-wax method",
+          "a": "Hereditary brass-casting families pouring molten brass using the ancient lost-wax method",
           "explanation": "Listed as a cultural heritage site, Igun Street’s living guild still casts shining brass in Benin City today!"
         }
       ],
@@ -6106,8 +6077,7 @@ window.UNIT_DATA = {
           "moment": "Lesson Recap",
           "teacher_guidance": "Explains why the University of Aberdeen agreed to return a sculpted head of an Oba taken during the 1897 British expedition."
         }
-      ],
-      "narrative_audio_pending": true
+      ]
     }
   ],
   "key_individuals": [
@@ -6927,6 +6897,5 @@ window.UNIT_DATA = {
       "pronunciation": "res-tih-TYOO-shun",
       "definition": "Rightfully returning looted cultural treasures—such as 1897 Benin Bronzes—from foreign museums back to their home country."
     }
-  ],
-  "narrative_audio_pending": true
+  ]
 };

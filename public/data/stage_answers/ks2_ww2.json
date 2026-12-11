@@ -7,15 +7,15 @@
         "passage": [
           {
             "hint": "Morning announcement",
-            "bullet": "On Sunday morning, 3 September 1939, British homes grew quiet by dark wood wireless sets."
+            "bullet": "At 11:15am, Prime Minister Neville Chamberlain announced over wireless radios that Britain was at war"
           },
           {
             "hint": "Trigger in Europe",
-            "bullet": "Two days back, Adolf Hitler’s German army had sent troops into Poland."
+            "bullet": "Hitler's German army invaded Poland on 1 September → Britain declared war two days later"
           },
           {
             "hint": "Fifteen minutes later",
-            "bullet": "At 11:15am, Neville Chamberlain spoke from 10 Downing Street: \"This country is at war with Germany."
+            "bullet": "A false-alarm air raid siren wailed across London → families realised modern war threatened ordinary homes"
           }
         ],
         "context": [
@@ -43,8 +43,8 @@
           }
         ],
         "watch_out": "That first air raid siren on 3 September 1939 was a false alarm. Heavy Blitz bombing did not hit London until September 1940.",
-        "prose_hash": "ffae8a3750",
-        "prose_fp": "50db5991",
+        "prose_hash": "7b43dc0900",
+        "prose_fp": "18401a08",
         "question_hash": "941445ab3a"
       },
       {
@@ -52,15 +52,15 @@
         "passage": [
           {
             "hint": "Past war memories",
-            "bullet": "Folk still knew poison gas from the First World War."
+            "bullet": "Memories of First World War poison gas → officials feared enemy bombers would gas crowded towns"
           },
           {
             "hint": "Everyday adult kit",
-            "bullet": "Chiefs feared German planes might drop gas bombs on packed towns."
+            "bullet": "38 million free rubber respirators were carried inside square cardboard boxes on shoulder strings"
           },
           {
             "hint": "Youngest children",
-            "bullet": "Soon the state gave out 38 million free gas masks."
+            "bullet": "Toddlers received bright red-and-blue Mickey Mouse masks and babies used hand-pumped gas helmets"
           }
         ],
         "context": [
@@ -88,8 +88,8 @@
           }
         ],
         "watch_out": "Millions of people carried gas masks everywhere in 1939. Thankfully, poison gas bombs were never dropped on British towns.",
-        "prose_hash": "77f006fee9",
-        "prose_fp": "4d2c0758",
+        "prose_hash": "db72d9b956",
+        "prose_fp": "c44c2731",
         "question_hash": "cd1b2bd505"
       },
       {
@@ -97,15 +97,15 @@
         "passage": [
           {
             "hint": "Windows and vehicles",
-            "bullet": "On 1 September 1939, Britain shut off lights under tight Blackout laws."
+            "bullet": "Families hung thick black curtains and dimmed headlamps → German night bombers could not spot cities"
           },
           {
             "hint": "Preventing dark crashes",
-            "bullet": "Street lamps went dark, and car lights wore slotted hoods."
+            "bullet": "Councils painted white stripes on kerbs, trees, and lampposts → guided walkers safely in pitch darkness"
           },
           {
             "hint": "Street patrols",
-            "bullet": "Homes hung thick black drapes so night bombers missed cities below."
+            "bullet": "1.4 million volunteer ARP wardens in white-W helmets checked windows and shouted to put lights out"
           }
         ],
         "context": [
@@ -133,8 +133,8 @@
           }
         ],
         "watch_out": "The Blackout began on 1 September 1939, two nights before war started. ARP wardens were local volunteers, not armed soldiers.",
-        "prose_hash": "a9864977ed",
-        "prose_fp": "bae248bb",
+        "prose_hash": "2c2032d2e6",
+        "prose_fp": "f5fc3072",
         "question_hash": "337d42427f"
       }
     ],
@@ -144,15 +144,15 @@
         "passage": [
           {
             "hint": "Protecting vulnerable groups",
-            "bullet": "Two days shy of war, Britain ran Operation Pied Piper."
+            "bullet": "Crowded cities faced expected bombing → 1.5 million children, teachers, and mothers moved to safer countryside"
           },
           {
             "hint": "Pinned to coats",
-            "bullet": "It proved the biggest move of folk in British history."
+            "bullet": "Children carried gas masks and wore cardboard luggage labels showing their name, school, and address"
           },
           {
             "hint": "Station barrier rule",
-            "bullet": "Starting 1 September 1939, near 1."
+            "bullet": "Parents kissed children goodbye outside station barriers → prevented dangerous platform crushing and panic"
           }
         ],
         "context": [
@@ -180,26 +180,26 @@
           }
         ],
         "watch_out": "Operation Pied Piper was voluntary for parents rather than forced by law, and it moved teachers and mothers with infants alongside schoolchildren.",
-        "prose_hash": "71ba552dac",
-        "prose_fp": "9e2b6a59",
+        "prose_hash": "24d87ce990",
+        "prose_fp": "76b9a2c4",
         "question_hash": "bcf3f9bb36"
       },
       {
         "stage": 2,
-        "prose_hash": "ef2c24b900",
+        "prose_hash": "eeaf57a5b0",
         "question_hash": "6fe84fbd41",
         "passage": [
           {
             "hint": "Waiting in the hall",
-            "bullet": "Steam trains took worn kids to quiet shires like Devon, Cornwall, Norfolk, or Wales."
+            "bullet": "Tired evacuees walked to a village hall or church → waited anxiously for strangers to choose them"
           },
           {
             "hint": "Matched by an officer",
-            "bullet": "Guests walked straight to the local church or village hall for warm tea and biscuits."
+            "bullet": "A volunteer Billeting Officer matched each child to a host family → householders with spare rooms had to help by law"
           },
           {
             "hint": "Fear of splitting up",
-            "bullet": "There, a Billeting Officer paired each kid with a host family."
+            "bullet": "Brothers and sisters worried most about being split up → moving into strangers’ homes felt scary"
           }
         ],
         "context": [
@@ -227,22 +227,22 @@
           }
         ],
         "watch_out": "Not every host family volunteered freely. People with spare bedrooms had to take evacuees by law and got a small food payment.",
-        "prose_fp": "119cc5ca"
+        "prose_fp": "39ed76aa"
       },
       {
         "stage": 3,
         "passage": [
           {
             "hint": "First farmyard sights",
-            "bullet": "Country lanes brought sharp shocks for city youths and farm hosts alike."
+            "bullet": "Inner-city children saw live cows milked, muddy pigs, and apples on trees for the first time"
           },
           {
             "hint": "Contrasting households",
-            "bullet": "Many kids from dark streets had never seen live cows milked or green apples on trees."
+            "bullet": "Many found loving hosts and fresh air, while others felt homesick in strict, unfamiliar homes"
           },
           {
             "hint": "Quiet late 1939",
-            "bullet": "Farm hosts stared at how thin poorer inner-city kids looked."
+            "bullet": "No bombs fell during the Phoney War → thousands drifted back home before 1940 raids began"
           }
         ],
         "context": [
@@ -270,8 +270,8 @@
           }
         ],
         "watch_out": "Evacuation was never just one story. Many children loved warm country homes, while others felt homesick and went back early.",
-        "prose_hash": "b8b07b67cc",
-        "prose_fp": "40a54212",
+        "prose_hash": "cc0490642d",
+        "prose_fp": "750272ad",
         "question_hash": "f88b91f265"
       }
     ],
@@ -281,15 +281,15 @@
         "passage": [
           {
             "hint": "Long-settled families",
-            "bullet": "Before the Second World War, over 9 million Jewish folk lived across Europe."
+            "bullet": "Over 9 million Jewish people lived across Europe, including proud German families settled for centuries"
           },
           {
             "hint": "After-school clubs",
-            "bullet": "In Germany, Jewish homes made up less than one percent of folk."
+            "bullet": "Jewish children rode bicycles, joined scout groups, played in local football teams, and took holidays"
           },
           {
             "hint": "Starting school tradition",
-            "bullet": "For long years, they worked as shop clerks, doctors, teachers, players, and mill hands."
+            "bullet": "Six-year-olds carried a bright cardboard Schultüte cone packed with sweets, fruit, and new pencils"
           }
         ],
         "context": [
@@ -317,8 +317,8 @@
           }
         ],
         "watch_out": "Jewish families in Germany were not outsiders. They made up under one percent of people and had lived as German citizens for centuries.",
-        "prose_hash": "184ae35dc0",
-        "prose_fp": "e1ffd42a",
+        "prose_hash": "4c0e22b479",
+        "prose_fp": "06cd31c5",
         "question_hash": "33c2de41e8"
       },
       {
@@ -326,15 +326,15 @@
         "passage": [
           {
             "hint": "Hundreds of decrees",
-            "bullet": "Everything turned dark in January 1933, when Adolf Hitler and the Nazi Party took charge in Germany."
+            "bullet": "After January 1933, Hitler's Nazi government passed over 400 laws stripping Jewish civil rights"
           },
           {
             "hint": "1935 legal turning point",
-            "bullet": "Spreading lies, Nazi rulers passed over 400 anti-Jewish laws stripping away fair rights."
+            "bullet": "Stormtroopers boycotted Jewish shops in 1933, and the 1935 Nuremberg Laws removed German citizenship"
           },
           {
             "hint": "Everyday childhood bans",
-            "bullet": "Stormtroopers barred Jewish shops, and 1935 Nuremberg Laws took away German Jews’ full rights as citizens."
+            "bullet": "Families were barred from parks, pools, and cinemas, and forced to surrender bicycles, radios, and pets"
           }
         ],
         "context": [
@@ -362,8 +362,8 @@
           }
         ],
         "watch_out": "Nazi persecution did not start overnight with camps. After 1933, over 400 laws took away jobs, rights, and freedoms step by step.",
-        "prose_hash": "62d6557508",
-        "prose_fp": "4d303aa4",
+        "prose_hash": "77427b4887",
+        "prose_fp": "2d76fcbe",
         "question_hash": "a295cab502"
       },
       {
@@ -371,15 +371,15 @@
         "passage": [
           {
             "hint": "Inside state classrooms",
-            "bullet": "Prejudice came straight into school rooms."
+            "bullet": "Jewish teachers were sacked and Jewish pupils were forced onto separate classroom benches"
           },
           {
             "hint": "Organised street terror",
-            "bullet": "Jewish teachers lost jobs, and scared classmates stopped speaking to Jewish pals."
+            "bullet": "During the November Pogrom, Nazi gangs burned synagogues, smashed shops, and arrested 30,000 Jewish men"
           },
           {
             "hint": "Mid-November school rule",
-            "bullet": "Jewish pupils sat pushed onto back benches."
+            "bullet": "On 15 November 1938, the Nazi Education Minister banned all Jewish children from German state schools"
           }
         ],
         "context": [
@@ -407,8 +407,8 @@
           }
         ],
         "watch_out": "The November Pogrom, or Kristallnacht, was not an accidental riot. Nazi gangs organised attacks across Germany and Austria, followed by a school ban.",
-        "prose_hash": "71008610a6",
-        "prose_fp": "81e41ecc",
+        "prose_hash": "28b5aef084",
+        "prose_fp": "7b02f47d",
         "question_hash": "22a902f60a"
       }
     ],
@@ -418,15 +418,15 @@
         "passage": [
           {
             "hint": "News and appeals",
-            "bullet": "British press lines printed grim news of the November Pogrom Kristallnacht in November 1938."
+            "bullet": "Shocking reports of the November Pogrom and charity appeals moved Parliament to speed up permits"
           },
           {
             "hint": "Ten-month rescue",
-            "bullet": "Jewish, Quaker, and church aid groups begged Britain to act."
+            "bullet": "Between December 1938 and September 1939, nearly 10,000 children under seventeen reached Britain"
           },
           {
             "hint": "Strict entry conditions",
-            "bullet": "Moved by those pleas, Parliament sped travel passes for young children under seventeen."
+            "bullet": "Parents were barred from travelling with them, and each child needed a £50 British sponsor"
           }
         ],
         "context": [
@@ -454,8 +454,8 @@
           }
         ],
         "watch_out": "Do not mix up the Kindertransport with British evacuation. Kindertransport children were refugees fleeing Nazi danger in Europe without their parents.",
-        "prose_hash": "4c8e825ad6",
-        "prose_fp": "bd95b645",
+        "prose_hash": "71233cd604",
+        "prose_fp": "56d9db6a",
         "question_hash": "ebc36efab3"
       },
       {
@@ -463,15 +463,15 @@
         "passage": [
           {
             "hint": "March 1939 occupation",
-            "bullet": "Among those near 10,000 youths was nine-year-old Vera Löwyová later Vera Schaufeld from Czech lands."
+            "bullet": "Nazi soldiers occupied Prague in March 1939 → Vera's parents chose to send her to safety"
           },
           {
             "hint": "Strict Nazi limits",
-            "bullet": "After Nazi troops marched into Prague in March 1939, her parents booked a rescue train seat to England."
+            "bullet": "Nazi rules allowed only one small suitcase and ten Reichsmarks, banning family jewellery or valuables"
           },
           {
             "hint": "Treasured keepsakes",
-            "bullet": "Each child packed just one small suitcase and ten coins."
+            "bullet": "Nine-year-old Vera packed warm clothes, a signed autograph diary, and her English porcelain doll"
           }
         ],
         "context": [
@@ -499,8 +499,8 @@
           }
         ],
         "watch_out": "Vera’s parents did not send her away easily. Nazi troops occupied Prague in March 1939, and strict rules stopped parents boarding rescue trains.",
-        "prose_hash": "0be8e6f0cf",
-        "prose_fp": "8e690865",
+        "prose_hash": "f2456b2258",
+        "prose_fp": "09b48ff2",
         "question_hash": "9bd7dde6d7"
       },
       {
@@ -508,15 +508,15 @@
         "passage": [
           {
             "hint": "First safe border",
-            "bullet": "For two days, Vera's train rolled through Germany into the Netherlands."
+            "bullet": "Crossing from Germany into the Netherlands, Dutch volunteers welcomed relieved children with hot chocolate and bread"
           },
           {
             "hint": "North Sea crossing",
-            "bullet": "Kind Dutch helpers met young guests with hot cocoa and soft white bread."
+            "bullet": "Refugees sailed overnight by ferry from the Hook of Holland across to Harwich in Essex"
           },
           {
             "hint": "Final rail arrival",
-            "bullet": "From the Hook of Holland, ferries sailed all night to Harwich in Essex."
+            "bullet": "Steam trains carried the children into Liverpool Street Station, where British foster families welcomed them"
           }
         ],
         "context": [
@@ -544,8 +544,8 @@
           }
         ],
         "watch_out": "Kindertransport children did not fly to Britain. They rode trains across Germany to the Netherlands, sailed to Harwich, and reached London by rail.",
-        "prose_hash": "855c35c424",
-        "prose_fp": "3b6c9d80",
+        "prose_hash": "7da7b115fb",
+        "prose_fp": "9fe31d62",
         "question_hash": "dc08132fae"
       }
     ],
@@ -555,15 +555,15 @@
         "passage": [
           {
             "hint": "Urgent friend's call",
-            "bullet": "In late 1938, 29-year-old London stockbroker Nicholas Winton packed bags to ski in Swiss snow."
+            "bullet": "Friend Martin Blake phoned from Prague → Winton cancelled his Swiss skiing holiday to help"
           },
           {
             "hint": "Winter camp crisis",
-            "bullet": "Just before leaving, his pal Martin Blake phoned sharply from Prague, urging Winton to skip snow slopes and aid child refugees."
+            "bullet": "Tens of thousands of Jewish and anti-Nazi families were trapped in freezing camps around Prague"
           },
           {
             "hint": "Hotel table lists",
-            "bullet": "Crowds of Jewish and anti-Nazi kin lived cold in tent camps round Prague."
+            "bullet": "Choosing to be an upstander, Winton recorded children's names and photographs inside his Prague hotel"
           }
         ],
         "context": [
@@ -591,8 +591,8 @@
           }
         ],
         "watch_out": "Nicholas Winton was not a politician or soldier. He was a 29-year-old London stockbroker who gave up his skiing holiday to help.",
-        "prose_hash": "d0893927cc",
-        "prose_fp": "d5ad0db5",
+        "prose_hash": "adf64bf310",
+        "prose_fp": "0b0f04eb",
         "question_hash": "fc6324f874"
       },
       {
@@ -600,15 +600,15 @@
         "passage": [
           {
             "hint": "Team on ground",
-            "bullet": "Saving youths took brave helpers from the British Committee for Refugees from Czechoslovakia."
+            "bullet": "Doreen Warriner coordinated Prague relief while teacher Trevor Chadwick led children past armed Nazi guards"
           },
           {
             "hint": "Evening paperwork push",
-            "bullet": "Doreen Warriner ran vital food and camp aid across Prague."
+            "bullet": "After daytime Stock Exchange work, Winton and his mother Babi pressed officials for entry visas"
           },
           {
             "hint": "Newspaper photo appeals",
-            "bullet": "Dorset Latin teacher Trevor Chadwick stayed on under Nazi soldiers and walked kids past armed guards onto trains."
+            "bullet": "Printing children's photographs in British newspapers secured hundreds of foster families and £50 sponsors"
           }
         ],
         "context": [
@@ -636,8 +636,8 @@
           }
         ],
         "watch_out": "Nicholas Winton never claimed he worked alone. Brave teammates in Prague like Doreen Warriner and Trevor Chadwick put children onto trains.",
-        "prose_hash": "2bd1be26dd",
-        "prose_fp": "e3953a17",
+        "prose_hash": "25decf862f",
+        "prose_fp": "7fe0f7bc",
         "question_hash": "cff3f71a15"
       },
       {
@@ -645,15 +645,15 @@
         "passage": [
           {
             "hint": "Spring-to-summer rescues",
-            "bullet": "From March to August 1939, eight trains from Prague brought 669 children safely into Liverpool Street Station, including Vera."
+            "bullet": "Eight trains between March and August 1939 brought 669 children safely to Liverpool Street Station"
           },
           {
             "hint": "First September tragedy",
-            "bullet": "A huge ninth train got halted on 1 September 1939, as Germany hit Poland and gates shut."
+            "bullet": "Closed borders on 1 September 1939 stopped a ninth train due to carry 250 children"
           },
           {
             "hint": "1988 attic find",
-            "bullet": "For fifty quiet years, Winton told nobody."
+            "bullet": "Wife Grete found his 1939 scrapbook in 1988 → BBC television reunited Winton with rescued adults"
           }
         ],
         "context": [
@@ -681,28 +681,28 @@
           }
         ],
         "watch_out": "Eight trains saved 669 children from Prague. The largest ninth train on 1 September 1939 was stopped when Germany invaded Poland.",
-        "prose_hash": "dab80999cc",
-        "prose_fp": "e7ef8378",
+        "prose_hash": "857101afc3",
+        "prose_fp": "7b02ce9f",
         "question_hash": "7776fbb5bc"
       }
     ],
     "lesson_6": [
       {
         "stage": 1,
-        "prose_hash": "8a01fbe0c5",
+        "prose_hash": "4368f37496",
         "question_hash": "88f58d3333",
         "passage": [
           {
             "hint": "Black Saturday bombing",
-            "bullet": "On Saturday 7 September 1940, named \"Black Saturday\", over 300 German planes struck London's East End docks."
+            "bullet": "On 7 September 1940, over 300 German bombers attacked London’s East End docks → began the Blitz"
           },
           {
             "hint": "Cities bombed across Britain",
-            "bullet": "So began The Blitz, from Blitzkrieg \"lightning war\", as Hitler tried to force Britain to give up."
+            "bullet": "London was bombed for 57 nights in a row → raids also hit Coventry, Liverpool, Plymouth, Clydebank, and Belfast"
           },
           {
             "hint": "Saving St Paul’s Cathedral",
-            "bullet": "Bombs pounded London for 57 nights straight."
+            "bullet": "Volunteer firewatchers guarded the dome of St Paul’s Cathedral → kept the famous landmark standing through smoke and fire"
           }
         ],
         "context": [
@@ -730,24 +730,20 @@
           }
         ],
         "watch_out": "The Blitz did not only hit London. Cities right across the UK, including Coventry, Liverpool, Clydebank, and Belfast, suffered heavy raids.",
-        "prose_fp": "3f1b752e"
+        "prose_fp": "c2d80820"
       },
       {
         "stage": 2,
-        "prose_hash": "810e2cab80",
+        "prose_hash": "d2cca5d287",
         "question_hash": "908f03dfbd",
         "passage": [
           {
             "hint": "Garden steel shelter",
-            "bullet": "Across Britain, councils gave out over 2 million curved steel Anderson shelters."
+            "bullet": "Over two million families dug a 3-foot pit for a steel Anderson shelter → piled 15 inches of soil on top"
           },
           {
             "hint": "Indoor table shelter",
-            "bullet": "Poor homes with small yards got them free."
-          },
-          {
-            "hint": "Anderson & Morrison Shelters at",
-            "bullet": "Kin dug pits 3 feet deep and heaped 15 inches of dirt on top to block bomb blasts."
+            "bullet": "Homes without gardens got an indoor steel Morrison shelter → worked as a dining table by day and bed cage at night"
           }
         ],
         "context": [
@@ -775,22 +771,22 @@
           }
         ],
         "watch_out": "Do not mix up the two shelters. Anderson shelters went outside in back gardens, while Morrison shelters stood indoors like a steel table.",
-        "prose_fp": "27d7c4f3"
+        "prose_fp": "92043ad5"
       },
       {
         "stage": 3,
         "passage": [
           {
             "hint": "Underground night routines",
-            "bullet": "In London, over 150,000 folk slept deep underground each night on Tube station platforms."
+            "bullet": "Over 150,000 Londoners slept on Tube platforms equipped with triple bunks, first aid, and libraries"
           },
           {
             "hint": "Tackling night blazes",
-            "bullet": "Curved tunnels held triple bunks, first-aid kits, and book stalls."
+            "bullet": "Auxiliary firefighters battled dock blazes while rooftop firewatchers smothered fire bombs with sandbags and stirrup pumps"
           },
           {
             "hint": "Morning street support",
-            "bullet": "Up top, brave crews worked through raids."
+            "bullet": "Women's Voluntary Services volunteers drove mobile canteens into bombed streets with hot tea and rehousing help"
           }
         ],
         "context": [
@@ -818,8 +814,8 @@
           }
         ],
         "watch_out": "Home Anderson and Morrison shelters blocked flying shrapnel and rubble. Neither could stop a direct hit, so 150,000 Londoners slept in Tube stations.",
-        "prose_hash": "407972fd60",
-        "prose_fp": "130368e4",
+        "prose_hash": "65fd4c1fbc",
+        "prose_fp": "40f894d7",
         "question_hash": "9401dfb927"
       }
     ],
@@ -829,15 +825,15 @@
         "passage": [
           {
             "hint": "Needing food by sea",
-            "bullet": "In 1939, island Britain brought over 70% more than two-thirds of its food across Atlantic sea lanes."
+            "bullet": "Island Britain imported over seventy percent of its food across the Atlantic on merchant ships"
           },
           {
             "hint": "Danger at sea",
-            "bullet": "Cargo ships hauled wheat, sugar, butter, bacon, and tea."
+            "bullet": "German U-boat submarines sank hundreds of supply ships → threatened to starve Britain into surrender"
           },
           {
             "hint": "Preventing unfair prices",
-            "bullet": "German U-boat submarines soon hunted ships to starve British ports."
+            "bullet": "Rationing from January 1940 stopped high prices letting wealthy shoppers buy up scarce food"
           }
         ],
         "context": [
@@ -865,8 +861,8 @@
           }
         ],
         "watch_out": "Rationing did not give out free food. Families still paid shopkeepers with money and handed over coupons from their ration books.",
-        "prose_hash": "2fedf951a9",
-        "prose_fp": "77817232",
+        "prose_hash": "524e8251fb",
+        "prose_fp": "263aac74",
         "question_hash": "77dc647cbf"
       },
       {
@@ -874,15 +870,15 @@
         "passage": [
           {
             "hint": "Shop registration rules",
-            "bullet": "Each folk held a paper ration book filled with coupons for local shops."
+            "bullet": "Shopkeepers snipped or stamped coupons in registered ration books so nobody could buy extra shares"
           },
           {
             "hint": "Adult weekly portions",
-            "bullet": "Grocers snipped one coupon each week."
+            "bullet": "Adults received one fresh egg, two bacon rashers, and 50g of butter and cheese weekly"
           },
           {
             "hint": "Extra vitamin support",
-            "bullet": "One adult's weekly share gave one fresh egg, 50g of butter, and two bacon slices, plus 50g of cheese and tinned meat."
+            "bullet": "Green ration books gave under-fives and expectant mothers extra milk, cod liver oil, and orange juice"
           }
         ],
         "context": [
@@ -910,8 +906,8 @@
           }
         ],
         "watch_out": "Not every ration book looked the same. Expectant mothers and young children got green books for extra milk and vitamins.",
-        "prose_hash": "51b284e061",
-        "prose_fp": "ca5b4770",
+        "prose_hash": "e69189a154",
+        "prose_fp": "531180d8",
         "question_hash": "e5a422d746"
       },
       {
@@ -919,15 +915,15 @@
         "passage": [
           {
             "hint": "Unrationed garden plots",
-            "bullet": "Home-grown crops stayed unrationed, so Britain pushed \"Dig for Victory\"."
+            "bullet": "Home-grown vegetables were unrationed → families planted 1.4 million allotments across parks, schools, and moats"
           },
           {
             "hint": "Ministry kitchen swaps",
-            "bullet": "Folk dug lawns, parks, and even the Tower moat, growing 1."
+            "bullet": "Potato Pete, Doctor Carrot, and meat-free Lord Woolton Pie swapped imported wheat for British vegetables"
           },
           {
             "hint": "Diet and growth",
-            "bullet": "4 million allotments by 1943."
+            "bullet": "Eating far less sugar alongside fresh vegetables and vitamins helped wartime children grow taller and healthier"
           }
         ],
         "context": [
@@ -955,8 +951,8 @@
           }
         ],
         "watch_out": "Fresh home-grown fruit and vegetables were never rationed, and wartime rationing actually improved British children's health rather than making them weaker.",
-        "prose_hash": "8e9df00c81",
-        "prose_fp": "bfe31ed8",
+        "prose_hash": "bb689eb1f8",
+        "prose_fp": "46e14972",
         "question_hash": "5eed9e4275"
       }
     ],
@@ -966,15 +962,15 @@
         "passage": [
           {
             "hint": "Empty workplaces",
-            "bullet": "Before 1939, wives often left paid jobs to run family homes."
+            "bullet": "Millions of men left to fight overseas → farms, shipyards, railways, and factories lacked workers"
           },
           {
             "hint": "December 1941 law",
-            "bullet": "Once men sailed off to war, farms, rail tracks, and tool works ran short of hands."
+            "bullet": "The National Service Act conscripted unmarried women aged twenty to thirty into essential war work"
           },
           {
             "hint": "Three service paths",
-            "bullet": "In December 1941, Parliament passed the National Service Act, calling up single women aged 20 to 30."
+            "bullet": "Conscripted women entered farming, factories, or uniformed services, where Princess Elizabeth trained as a mechanic"
           }
         ],
         "context": [
@@ -1002,8 +998,8 @@
           }
         ],
         "watch_out": "The 1941 National Service Act called up unmarried women aged twenty to thirty. They joined factories, farms, or support units, not frontline combat.",
-        "prose_hash": "be0c85ad9d",
-        "prose_fp": "a6ea8d34",
+        "prose_hash": "9ddd052310",
+        "prose_fp": "e3e6d6ec",
         "question_hash": "170cca9726"
       },
       {
@@ -1011,15 +1007,15 @@
         "passage": [
           {
             "hint": "All-weather farm tasks",
-            "bullet": "To keep Britain fed, over 80,000 young helpers joined the Land Army as \"Land Girls\"."
+            "bullet": "Over 80,000 Land Girls ploughed fields, drove tractors, milked cows, and harvested wheat in all weathers"
           },
           {
             "hint": "Heavy forest tools",
-            "bullet": "In green wool jumpers, brown trousers, and tough boots, they ploughed clay, milked herds, cut wheat, and caught rats."
+            "bullet": "Lumberjills in the Women's Timber Corps felled tall pine trees using axes and two-person saws"
           },
           {
             "hint": "Uses for timber",
-            "bullet": "Crowds more joined the Wood Corps as tough \"Lumberjills\"."
+            "bullet": "Home-cut timber supplied coal-mine pit props, telegraph poles, and packing crates for military gear"
           }
         ],
         "context": [
@@ -1047,8 +1043,8 @@
           }
         ],
         "watch_out": "Do not mix up the two countryside teams. Land Girls grew food on farms, while Lumberjills felled trees in forests for timber.",
-        "prose_hash": "c5a932dbb8",
-        "prose_fp": "4a2e8fd4",
+        "prose_hash": "a3361b441d",
+        "prose_fp": "7cdeba43",
         "question_hash": "d5e144d482"
       },
       {
@@ -1056,15 +1052,15 @@
         "passage": [
           {
             "hint": "Toxic shell chemicals",
-            "bullet": "Near a million women packed blast shells in munitions works."
+            "bullet": "Munitions workers packing toxic TNT and cordite turned bright yellow, earning the nickname Canary Girls"
           },
           {
             "hint": "Strict spark safety",
-            "bullet": "Workers handling sharp dust were dubbed \"Canary Girls\" when fumes stained their skin and hair gold."
+            "bullet": "Factory workers wore wooden-soled shoes without metal hairpins because one tiny spark could explode shells"
           },
           {
             "hint": "Delivering new aircraft",
-            "bullet": "Since one tiny metal spark meant disaster, staff wore wood soles and zero hairpins."
+            "bullet": "168 Air Transport Auxiliary women pilots ferried Spitfires and Lancaster bombers using maps without radios"
           }
         ],
         "context": [
@@ -1092,8 +1088,8 @@
           }
         ],
         "watch_out": "ATA women pilots did not fly armed combat dogfights. They ferried Spitfires and Lancaster bombers solo from factories to airfields without radios.",
-        "prose_hash": "fff4554b77",
-        "prose_fp": "75a3a33e",
+        "prose_hash": "4e688492fe",
+        "prose_fp": "4b3d5303",
         "question_hash": "700987af32"
       }
     ],
@@ -1103,15 +1099,15 @@
         "passage": [
           {
             "hint": "Scrambled radio Morse",
-            "bullet": "German chiefs and U-boat boats sent war orders in Morse code beeps through airwaves."
+            "bullet": "British listeners intercepted German Morse radio messages, yet portable Enigma machines scrambled every letter"
           },
           {
             "hint": "Moving inner parts",
-            "bullet": "British ears heard every beep, yet the small German Enigma machine mixed letters into nonsense."
+            "bullet": "Spinning wired rotors and a front plugboard created over 158 million million million possible settings"
           },
           {
             "hint": "Daily clock reset",
-            "bullet": "Inside Enigma spun wired rotors and a plugboard."
+            "bullet": "German operators switched Enigma settings every midnight → codebreakers had under twenty-four hours each day"
           }
         ],
         "context": [
@@ -1139,8 +1135,8 @@
           }
         ],
         "watch_out": "Breaking Enigma once did not solve it forever—German operators changed the rotor and plugboard settings every single night at midnight.",
-        "prose_hash": "b9082ec471",
-        "prose_fp": "c787d032",
+        "prose_hash": "3ee804bc25",
+        "prose_fp": "5289694c",
         "question_hash": "b67cf10c75"
       },
       {
@@ -1148,15 +1144,15 @@
         "passage": [
           {
             "hint": "Early Polish help",
-            "bullet": "Prior to war, sharp Polish maths minds gave Britain vital Enigma clues."
+            "bullet": "Polish mathematicians shared early breakthroughs before codebreakers gathered at Bletchley Park, codenamed Station X"
           },
           {
             "hint": "Fast electric checking",
-            "bullet": "Code teams met in Buckinghamshire at Bletchley Park, dubbed \"Station X\"."
+            "bullet": "Alan Turing and Gordon Welchman's Bombe machine used weather-forecast clues to rule out wrong settings fast"
           },
           {
             "hint": "1944 computing leap",
-            "bullet": "Testing sums by hand failed."
+            "bullet": "In 1944, engineer Tommy Flowers built Colossus at Bletchley — the world's first programmable electronic computer"
           }
         ],
         "context": [
@@ -1184,8 +1180,8 @@
           }
         ],
         "watch_out": "Do not mix up the two Bletchley machines. Turing and Welchman built the Bombe for Enigma, while Tommy Flowers built Colossus in 1944.",
-        "prose_hash": "b9418b659e",
-        "prose_fp": "3b242048",
+        "prose_hash": "8cba8d2f39",
+        "prose_fp": "42ed0584",
         "question_hash": "1667c2c6fc"
       },
       {
@@ -1193,15 +1189,15 @@
         "passage": [
           {
             "hint": "Huts day and night",
-            "bullet": "By 1945, 10,000 hands served at Bletchley Park, and near 75% 7,500 were women in navy, air, and home teams."
+            "bullet": "Around 7,500 women, including naval Wrens, wired Bombe drums, logged signals, and translated German messages"
           },
           {
             "hint": "Decades of silence",
-            "bullet": "On eight-hour turns, they wired the Bombe, logged radio code, and read German lines."
+            "bullet": "Staff kept the Official Secrets Act until the 1970s → Germany never knew Enigma was cracked"
           },
           {
             "hint": "Impact of Ultra",
-            "bullet": "Staff signed the Official Secrets Act and kept quiet till the 1970s."
+            "bullet": "Ultra intelligence steered food convoys past U-boats and aided D-Day, shortening war by two years"
           }
         ],
         "context": [
@@ -1229,28 +1225,24 @@
           }
         ],
         "watch_out": "If even one worker boasted about Station X, Germany would have changed Enigma. Strict silence under the Official Secrets Act saved lives.",
-        "prose_hash": "c8fd7f8f31",
-        "prose_fp": "af98f7f5",
+        "prose_hash": "42a6db483d",
+        "prose_fp": "8849b520",
         "question_hash": "23ea92a32c"
       }
     ],
     "lesson_10": [
       {
         "stage": 1,
-        "prose_hash": "abb70dc934",
+        "prose_hash": "3f207d57fe",
         "question_hash": "73ba017b4d",
         "passage": [
           {
             "hint": "Victory in Europe Day",
-            "bullet": "After six grim war years in Europe, Nazi Germany gave up completely."
+            "bullet": "On 8 May 1945, Nazi Germany surrendered unconditionally → Winston Churchill announced the news on radio at 3:00pm"
           },
           {
             "hint": "Outdoor street parties",
-            "bullet": "Tuesday 8 May 1945 became Victory in Europe Day VE Day."
-          },
-          {
-            "hint": "Victory in Europe Day",
-            "bullet": "At 3:00pm, Prime Minister Winston Churchill told wireless listeners war in Europe was won."
+            "bullet": "Blackout curtains came down and crowds cheered → neighbours held street parties with bunting, cakes, and bonfires"
           }
         ],
         "context": [
@@ -1278,24 +1270,20 @@
           }
         ],
         "watch_out": "VE Day did not end the whole Second World War. Fighting against Japan continued in Asia until VJ Day on 15 August 1945.",
-        "prose_fp": "62016847"
+        "prose_fp": "e14a50f7"
       },
       {
         "stage": 2,
-        "prose_hash": "b1bbe3f0a9",
+        "prose_hash": "bb065b9d32",
         "question_hash": "d0aa82a472",
         "passage": [
           {
             "hint": "Two million bombed homes",
-            "bullet": "Amid cheers, kin grieved over 380,000 service troops and 67,000 town folk lost across Britain."
+            "bullet": "Bombs had wrecked over 2 million homes and rationing lasted until 1954 → Britain built council and prefab houses"
           },
           {
             "hint": "Free healthcare in 1948",
-            "bullet": "Millions more died round Europe and the British Commonwealth."
-          },
-          {
-            "hint": "Joy Mixed with Sorrow &",
-            "bullet": "Fixing shattered streets took long years."
+            "bullet": "In 1948, the government launched the National Health Service → everyone could see a doctor for free"
           }
         ],
         "context": [
@@ -1323,22 +1311,22 @@
           }
         ],
         "watch_out": "Hardship did not end on VE Day in 1945. Rebuilding two million damaged homes took years, and food rationing lasted until 1954.",
-        "prose_fp": "338a3926"
+        "prose_fp": "b742eec4"
       },
       {
         "stage": 3,
         "passage": [
           {
             "hint": "November gatherings",
-            "bullet": "Each autumn on 11 November and Remembrance Sunday, crowds meet by stone crosses across the United Kingdom."
+            "bullet": "Communities gather at local memorials and Whitehall's Cenotaph on 11 November and Remembrance Sunday"
           },
           {
             "hint": "Eleven o'clock traditions",
-            "bullet": "People pause on London’s Whitehall beside The Cenotaph, meaning \"empty tomb\"."
+            "bullet": "At 11:00am people keep a two-minute silence and wear red poppies honouring all war service"
           },
           {
             "hint": "Purpose for today",
-            "bullet": "At 11:00am, Britain keeps a quiet two-minute pause and wears the red poppy."
+            "bullet": "Remembering wartime sacrifice teaches new generations about ordinary courage and protecting future peace"
           }
         ],
         "context": [
@@ -1366,8 +1354,8 @@
           }
         ],
         "watch_out": "Red poppies began after the First World War in 1918. Today, Remembrance Sunday honours everyone from Britain and the Commonwealth who served.",
-        "prose_hash": "ac4d669e1e",
-        "prose_fp": "03d8bffc",
+        "prose_hash": "1f276dc016",
+        "prose_fp": "d674e1eb",
         "question_hash": "6524cabc4a"
       }
     ],
@@ -1377,15 +1365,15 @@
         "passage": [
           {
             "hint": "May 1945 liberation",
-            "bullet": "In May 1945, Allied troops freed Nazi camps and found starved Jewish young folk left alone."
+            "bullet": "Freed from Nazi camps in May 1945, orphaned Holocaust survivors had lost families and homes"
           },
           {
             "hint": "August airlift",
-            "bullet": "Their mums and dads had been killed and old towns lay gone, leaving them no safe home."
+            "bullet": "Backed by the Central British Fund, ten converted RAF bombers flew 300 children from Prague"
           },
           {
             "hint": "Touchdown in Cumbria",
-            "bullet": "Backed by the Central British Fund, Britain gave safe shelter."
+            "bullet": "Landing at RAF Crosby-on-Eden on 14 August 1945, coaches carried them to peaceful Lake Windermere"
           }
         ],
         "context": [
@@ -1413,8 +1401,8 @@
           }
         ],
         "watch_out": "Do not confuse the 1945 Windermere Children with the earlier Kindertransport. The Windermere group were older orphans flown in after surviving Nazi camps.",
-        "prose_hash": "04c6c0ef99",
-        "prose_fp": "35d5977d",
+        "prose_hash": "d33f818229",
+        "prose_fp": "2f24093a",
         "question_hash": "7d67081bee"
       },
       {
@@ -1422,15 +1410,15 @@
         "passage": [
           {
             "hint": "Lasting hunger fears",
-            "bullet": "Youths stayed inside wooden huts on the Calgarth Estate, built earlier for plane crews."
+            "bullet": "Haunted by camp hunger, children hid bread under pillows until trusting meals would come daily"
           },
           {
             "hint": "Patient adult team",
-            "bullet": "Kind carer Dr Oscar Friedman and art teacher Marie Paneth never forced sore talks."
+            "bullet": "Dr Oscar Friedman and art teacher Marie Paneth used art, sport, and patience without forcing talk"
           },
           {
             "hint": "Local Cumbrian gift",
-            "bullet": "Kids tucked dry bread beneath pillows, unsure if breakfast would come next day."
+            "bullet": "Locals donated shiny red bicycles → children rode freely down country lanes after years behind wire"
           }
         ],
         "context": [
@@ -1458,8 +1446,8 @@
           }
         ],
         "watch_out": "Hiding bread under pillows was not greed or bad behaviour. After years of starvation in camps, children feared food might vanish tomorrow.",
-        "prose_hash": "d47f807953",
-        "prose_fp": "bfe3de25",
+        "prose_hash": "85ea9bc2fa",
+        "prose_fp": "bb71675c",
         "question_hash": "a4d3659661"
       },
       {
@@ -1467,15 +1455,15 @@
         "passage": [
           {
             "hint": "Close lifelong bond",
-            "bullet": "Calling their tight group \"The Boys\" for girls and boys alike, the Windermere Children stayed warm friends for life."
+            "bullet": "Calling both boys and girls The Boys, survivors became doctors, teachers, engineers, and Olympian Ben Helfgott"
           },
           {
             "hint": "1963 charity group",
-            "bullet": "Starting with zero, they became doctors, teachers, mums, dads, and Olympic lifter Sir Ben Helfgott."
+            "bullet": "In 1963 they founded The '45 Aid Society to raise charity funds thanking Britain"
           },
           {
             "hint": "School testimonies",
-            "bullet": "In 1963, they started The '45 Aid Society to thank Britain."
+            "bullet": "Survivors like Arek Hersh and Sam Laskier shared oral history in schools and guided Tom Palmer"
           }
         ],
         "context": [
@@ -1503,8 +1491,8 @@
           }
         ],
         "watch_out": "Although the Windermere survivors called their lifelong group The Boys, that affectionate nickname included the girls rescued alongside them in August 1945.",
-        "prose_hash": "352b214e3f",
-        "prose_fp": "2e4ab51d",
+        "prose_hash": "2b04a64ea8",
+        "prose_fp": "86899623",
         "question_hash": "87dca801d1"
       }
     ]

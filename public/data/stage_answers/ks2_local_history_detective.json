@@ -7,15 +7,15 @@
         "passage": [
           {
             "hint": "Roman fort word",
-            "bullet": "Every British town sign hides clues from old settlers."
+            "bullet": "Roman castra forts → Town endings like Chester and Lancaster prove a walled Roman fort stood there."
           },
           {
             "hint": "Saxon farm endings",
-            "bullet": "Celts named streams like Avon, while Roman forts called castra gave us Chester and Lancaster."
+            "bullet": "Anglo-Saxon -ham, -ton, -ford, and -ley → These show old homesteads, fenced farms, river crossings, and clearings."
           },
           {
             "hint": "Viking village clues",
-            "bullet": "Later Saxons left -ham homes, -ton farms, -ford shallow river crossings, and -ley clearings."
+            "bullet": "Viking -by and -thorpe endings → Northern and eastern names like Whitby mark where Viking families settled."
           }
         ],
         "context": [
@@ -43,8 +43,8 @@
           }
         ],
         "watch_out": "Match each settler group to the right ending. Remember castra is Roman, -ham and -ton are Anglo-Saxon, and -by is Viking.",
-        "prose_hash": "6187c7c57e",
-        "prose_fp": "aab4d1e7",
+        "prose_hash": "6187e6d735",
+        "prose_fp": "1ce9dc9c",
         "question_hash": "5271d16c75"
       },
       {
@@ -52,15 +52,15 @@
         "passage": [
           {
             "hint": "National map makers",
-            "bullet": "Begun in 1791, Britain’s Ordnance Survey sent teams to map every parish."
+            "bullet": "Ordnance Survey founded in 1791 → Surveyors drew detailed 1880s plans of every parish, pump, and church."
           },
           {
             "hint": "Gloucester map check",
-            "bullet": "By the 1880s in the 19th century, detailed Victorian plans showed each wall, pump, smithy, and church."
+            "bullet": "Comparing 1880s Gloucester with today → Putting maps side by side shows what stayed and what changed."
           },
           {
             "hint": "Lost local landmarks",
-            "bullet": "Free web maps now let schools view their street."
+            "bullet": "Vanished mills, ponds, and fields → Old maps reveal green fields and workplaces now covered by houses."
           }
         ],
         "context": [
@@ -88,8 +88,8 @@
           }
         ],
         "watch_out": "Look for both change and continuity. Old maps show lost mills and fields, but they also show old churches and lanes still standing.",
-        "prose_hash": "8945ee3798",
-        "prose_fp": "18ffa4fb",
+        "prose_hash": "b88527b7f6",
+        "prose_fp": "1bf60ec6",
         "question_hash": "65e67ea7d9"
       },
       {
@@ -97,15 +97,15 @@
         "passage": [
           {
             "hint": "Carved wall arrows",
-            "bullet": "Map teams also cut real stone clues outside."
+            "bullet": "Stone benchmarks with a broad arrow → Surveyors chiselled cut lines into walls to mark exact height."
           },
           {
             "hint": "White hilltop columns",
-            "bullet": "Cut low onto old churches, bridges, and brick walls sit benchmarks."
+            "bullet": "Over 6,500 concrete trig pillars → Built on hilltops from 1936, these gave surveyors steady sighting points."
           },
           {
             "hint": "Measuring land angles",
-            "bullet": "Each mark shows a bar above an upward broad arrow giving exact sea height."
+            "bullet": "Telescope-like theodolite on top → Teams measured exact triangle angles across miles of British countryside."
           }
         ],
         "context": [
@@ -133,8 +133,8 @@
           }
         ],
         "watch_out": "Explain the job of each clue separately. Stone benchmarks recorded height above sea level, while hilltop trig pillars measured exact angles.",
-        "prose_hash": "86bd4f9ad1",
-        "prose_fp": "5b6fdbd4",
+        "prose_hash": "fb402417b0",
+        "prose_fp": "ec085f28",
         "question_hash": "fb34e4c1b6"
       }
     ],
@@ -144,15 +144,15 @@
         "passage": [
           {
             "hint": "Look above shops",
-            "bullet": "To read a high street, detectives look up above new shop signs."
+            "bullet": "Old floors above modern glass → Shopkeepers update ground fronts, leaving medieval and Tudor upper stories untouched."
           },
           {
             "hint": "Oak timber frames",
-            "bullet": "Shops fit fresh glass below while old top floors stay whole above."
+            "bullet": "Tudor oak beams and wattle and daub → Builders filled timber gaps with woven sticks, mud, and lime."
           },
           {
             "hint": "Overhanging top floor",
-            "bullet": "Often the oldest wall is the medieval church, near Tudor homes built of oak beams."
+            "bullet": "Overhanging upper jetties → Top floors jutted out over narrow streets, like Cheshire’s Little Moreton Hall."
           }
         ],
         "context": [
@@ -180,8 +180,8 @@
           }
         ],
         "watch_out": "Do not confuse wattle and daub with a jetty. Wattle and daub is the wall filling, while a jetty is the overhanging upper floor.",
-        "prose_hash": "588947854c",
-        "prose_fp": "ebb0b0cc",
+        "prose_hash": "19a4915061",
+        "prose_fp": "60fd8497",
         "question_hash": "a7a1cb2200"
       },
       {
@@ -189,15 +189,15 @@
         "passage": [
           {
             "hint": "Calm Georgian rows",
-            "bullet": "After big town fires, folk switched to brick and stone."
+            "bullet": "Georgian streets like Bath → Builders used calm symmetry, sliding sash windows, and curved glass fanlights."
           },
           {
             "hint": "Bright railway bricks",
-            "bullet": "Georgian rows, as at Bath, prized calm balance and neat sliding sash glass."
+            "bullet": "Victorian red brick and Welsh slate → Cheap railways carried colourful machine-made bricks across every town."
           },
           {
             "hint": "Ornate Victorian halls",
-            "bullet": "Half-round glass fanlights over front doors lit halls inside."
+            "bullet": "Liverpool’s 1892 Victoria Building → Victorians loved moulded terracotta, pointed arches, and big bay windows."
           }
         ],
         "context": [
@@ -225,8 +225,8 @@
           }
         ],
         "watch_out": "Contrast both eras clearly. Georgian streets look neat, balanced, and calm, whereas Victorian buildings burst with bright red brick and clay decoration.",
-        "prose_hash": "a61653143a",
-        "prose_fp": "be5eb941",
+        "prose_hash": "9578d112de",
+        "prose_fp": "36cd174e",
         "question_hash": "a6f48004cc"
       },
       {
@@ -234,15 +234,15 @@
         "passage": [
           {
             "hint": "Monarch letters on boxes",
-            "bullet": "Street gear dates a lane too."
+            "bullet": "Red postbox royal cyphers → Initials like VR, GR, E.IIR, or CIIIR reveal which monarch reigned."
           },
           {
             "hint": "Carved building dates",
-            "bullet": "Cast-iron postboxes began in 1852 and turned red in 1874 so folk saw them in fog."
+            "bullet": "Doorway stone datestones → Carved plaques above doors tell the exact year builders finished a building."
           },
           {
             "hint": "Faded wall adverts",
-            "bullet": "Each bears a monarch’s initials, or royal cypher, like VR *Victoria Regina*, GR, E."
+            "bullet": "Painted brick ghost signs → Faded lettering high on walls reveals lost Victorian tea and cocoa shops."
           }
         ],
         "context": [
@@ -270,8 +270,8 @@
           }
         ],
         "watch_out": "Include all three street clues in your answer. Explain what postbox cyphers, doorway datestones, and faded ghost signs each reveal.",
-        "prose_hash": "fb579e2fc5",
-        "prose_fp": "396b681b",
+        "prose_hash": "8756b88a23",
+        "prose_fp": "a590c9e3",
         "question_hash": "7dd0868458"
       }
     ],
@@ -281,15 +281,15 @@
         "passage": [
           {
             "hint": "Ten-year head count",
-            "bullet": "Every ten years since 1801, Britain has counted folk in the Census."
+            "bullet": "The UK Census since 1801 → Every ten years, Britain counted everyone living inside every home."
           },
           {
             "hint": "Door-to-door officers",
-            "bullet": "Led by Dr William Farr from 1841, clerks called enumerators wrote each home’s names, ages, birth spots, and jobs."
+            "bullet": "Dr William Farr and enumerators → From 1841, officers listed each person’s name, age, birthplace, and job."
           },
           {
             "hint": "Vanished Victorian jobs",
-            "bullet": "Books stay shut for 100 years to guard folks' rights."
+            "bullet": "Opened 1881 Census pages → Sheets show lost jobs like ostlers, gas lamplighters, and washerwomen."
           }
         ],
         "context": [
@@ -317,8 +317,8 @@
           }
         ],
         "watch_out": "List the exact facts recorded on the form: name, age, birthplace, and job. Mentioning a vanished job like an ostler makes your answer shine.",
-        "prose_hash": "15ba1bbb8a",
-        "prose_fp": "6385b811",
+        "prose_hash": "8afc8eaf38",
+        "prose_fp": "c4c71901",
         "question_hash": "db1626779b"
       },
       {
@@ -326,15 +326,15 @@
         "passage": [
           {
             "hint": "Church books since 1538",
-            "bullet": "Before 1801, detectives read church books."
+            "bullet": "Handwritten parish registers → Since 1538, vicars wrote down local baptisms, marriages, and burials."
           },
           {
             "hint": "Old quill spellings",
-            "bullet": "Since 1538, churches kept neat parish registers of births, weddings, and deaths."
+            "bullet": "Vicars’ quill-pen entries → Registers survive dry inside church chests, sometimes spelling January as IANUARY."
           },
           {
             "hint": "Carved stone graves",
-            "bullet": "Clerks wrote with quill pens, spelling January as *IANUARY*."
+            "bullet": "Churchyard gravestones → Outdoor memorials add family names and ages, though rain and frost wear them down."
           }
         ],
         "context": [
@@ -362,8 +362,8 @@
           }
         ],
         "watch_out": "Explain both church books and gravestones. Also note why parish registers locked inside churches often survive better than weathered outdoor stone.",
-        "prose_hash": "4901b6761e",
-        "prose_fp": "b2d62f3c",
+        "prose_hash": "ba533c4d0e",
+        "prose_fp": "ed8caab5",
         "question_hash": "ab3e6cf99c"
       },
       {
@@ -371,15 +371,15 @@
         "passage": [
           {
             "hint": "Weekly school diaries",
-            "bullet": "From 1862, rules made heads in British schools write a weekly School Logbook."
+            "bullet": "School Logbooks from 1862 → Rules required headteachers to write weekly records for visiting school inspectors."
           },
           {
             "hint": "Why desks sat empty",
-            "bullet": "Kept now in local County Record Office halls, books tracked daily school life for visiting chiefs."
+            "bullet": "Harvests, snowstorms, and measles → Logbooks explain why children missed lessons during busy or sick weeks."
           },
           {
             "hint": "Daily classroom clues",
-            "bullet": "Pages tell why desks stayed bare."
+            "bullet": "Slate boards beside coal stoves → Pages kept in County Record Offices show how pupils practised sums."
           }
         ],
         "context": [
@@ -407,8 +407,8 @@
           }
         ],
         "watch_out": "Answer why teachers wrote them first: rules required weekly logs for visiting inspectors. Then add examples of what those pages reveal.",
-        "prose_hash": "8387d78263",
-        "prose_fp": "3a65cfcf",
+        "prose_hash": "394d85fba0",
+        "prose_fp": "0c38906b",
         "question_hash": "d38baffeae"
       }
     ],
@@ -418,15 +418,15 @@
         "passage": [
           {
             "hint": "Roofed market shelters",
-            "bullet": "Most towns grew round weekly markets selling wool, butter, cheese, and corn."
+            "bullet": "1618 Wymondham Market Cross → Covered halls at crossroads kept farm traders dry selling wool and butter."
           },
           {
             "hint": "Paid toll highways",
-            "bullet": "Roofed halls like Norfolk’s 1618 Wymondham Market Cross kept goods dry in rain."
+            "bullet": "1700s turnpike trusts → Gate tolls paid to keep coach roads smooth and fill horse water troughs."
           },
           {
             "hint": "Roadside distance stones",
-            "bullet": "In the 1700s, turnpike gates took small road tolls to fund smooth lanes and troughs."
+            "bullet": "Carved stone milestones → Verge stones still show exact miles to local market towns and London."
           }
         ],
         "context": [
@@ -454,8 +454,8 @@
           }
         ],
         "watch_out": "Link both market halls and milestones to travel. Markets stood at busy crossroads, while milestones guided travellers along paid turnpike roads.",
-        "prose_hash": "003913bb68",
-        "prose_fp": "de07f66b",
+        "prose_hash": "d442760703",
+        "prose_fp": "1fc5b506",
         "question_hash": "fb721f4972"
       },
       {
@@ -463,15 +463,15 @@
         "passage": [
           {
             "hint": "River-powered mills",
-            "bullet": "Fast water turned large waterwheels at river mills."
+            "bullet": "Fast river waterwheels → Flowing streams turned heavy mill wheels before steam engines arrived."
           },
           {
             "hint": "Smooth water boats",
-            "bullet": "Heavy coal and pots broke on wet ruts, so men dug smooth canals across Britain."
+            "bullet": "One horse pulling a 30-tonne narrowboat → Smooth canals carried heavy coal and china without breaking pottery."
           },
           {
             "hint": "Water steps and bridges",
-            "bullet": "One horse on the towpath towed a 30-tonne narrowboat safe and calm."
+            "bullet": "Gated locks and iron aqueducts → Locks lifted boats uphill, while aqueducts carried canals over deep valleys."
           }
         ],
         "context": [
@@ -499,8 +499,8 @@
           }
         ],
         "watch_out": "Make sure you mention both riversides and canals. Fast rivers powered mill waterwheels, while calm canals moved heavy coal and fragile china.",
-        "prose_hash": "4dd05fce13",
-        "prose_fp": "233a9392",
+        "prose_hash": "1ab9e3b3cf",
+        "prose_fp": "a1ff2af1",
         "question_hash": "74237f8e95"
       },
       {
@@ -508,15 +508,15 @@
         "passage": [
           {
             "hint": "Fast Victorian trains",
-            "bullet": "From the 1830s, Victorian steam railways joined towns fast."
+            "bullet": "Steam railways from the 1830s → Trains brought fresh milk, vegetables, and fish to town stations same day."
           },
           {
             "hint": "Closed country lines",
-            "bullet": "Trains brought fresh milk, greens, and sea fish to brick stations the same day."
+            "bullet": "1960s branch line closures → Vanished tracks left behind dead-straight walking paths and old brick bridges."
           },
           {
             "hint": "Old work street names",
-            "bullet": "Small country branch lines shut in the 1960s, leaving straight bike paths and brick arches."
+            "bullet": "Station Road, Mill Lane, Tannery Row → Street signs still map vanished stations, mills, and docks."
           }
         ],
         "context": [
@@ -544,8 +544,8 @@
           }
         ],
         "watch_out": "Give clear physical clues for closed tracks. Dead-straight footpaths, brick bridges, and names like Station Road all point to vanished railways.",
-        "prose_hash": "0267881597",
-        "prose_fp": "75c996ec",
+        "prose_hash": "cf19500386",
+        "prose_fp": "2b7d3efc",
         "question_hash": "ed0ed9044f"
       }
     ],
@@ -555,15 +555,15 @@
         "passage": [
           {
             "hint": "Buried near battlefields",
-            "bullet": "During the Great War from 1914 to 1918, British dead lay buried near far battlefields."
+            "bullet": "Fallen personnel buried overseas → During 1914 to 1918, families had no local grave to visit."
           },
           {
             "hint": "100,000 local memorials",
-            "bullet": "Kin needed a home stone to honour them."
+            "bullet": "Neighbours raised pennies after 1918 → Towns built stone crosses and church plaques across Britain."
           },
           {
             "hint": "Carved family surnames",
-            "bullet": "Towns saved pennies to raise over 100,000 War Memorials."
+            "bullet": "Brothers from one street → Memorials listed local surnames, and towns added 1945 war names later."
           }
         ],
         "context": [
@@ -591,8 +591,8 @@
           }
         ],
         "watch_out": "Explain the main reason clearly. Because fallen soldiers were buried overseas near the battlefields, grieving families needed a local place to remember them.",
-        "prose_hash": "ac8c82385e",
-        "prose_fp": "2ef415a5",
+        "prose_hash": "53d20c29c5",
+        "prose_fp": "1b19e58d",
         "question_hash": "695e9533fe"
       },
       {
@@ -600,15 +600,15 @@
         "passage": [
           {
             "hint": "Saving fading names",
-            "bullet": "Overseas, Red Cross man Sir Fabian Ware saw rain wash ink off wood crosses."
+            "bullet": "Sir Fabian Ware in 1917 → Seeing rain wash wooden crosses, he founded the Commonwealth War Graves Commission."
           },
           {
             "hint": "No grand rich tombs",
-            "bullet": "He logged graves, and in 1917 founded the Commonwealth War Graves Commission."
+            "bullet": "Equal rule for all ranks → Wealthy families could not buy bigger monuments than poorer soldiers."
           },
           {
             "hint": "Identical white stone",
-            "bullet": "Rich kin could not buy grander tombs over poorer troops."
+            "bullet": "White Portland limestone headstones → Generals and privates received matching stones carved with regimental badges."
           }
         ],
         "context": [
@@ -636,8 +636,8 @@
           }
         ],
         "watch_out": "Highlight the equality rule. Wealthy families were not allowed to build grand tombs, so every fallen soldier received the exact same white headstone.",
-        "prose_hash": "c126b47bd3",
-        "prose_fp": "eea34652",
+        "prose_hash": "b442e69914",
+        "prose_fp": "7b8e52cf",
         "question_hash": "6d8847ee9c"
       },
       {
@@ -645,15 +645,15 @@
         "passage": [
           {
             "hint": "Free grave registers",
-            "bullet": "Free grave lists turn one carved name back into a live neighbour."
+            "bullet": "Online War Graves registers → Pupils can look up a soldier’s age, unit, parents, and home street."
           },
           {
             "hint": "Bronze family plaques",
-            "bullet": "Kids can look up a boy’s age, unit, parents, and home street."
+            "bullet": "Medals and the Dead Man’s Penny → Round bronze plaques were sent to every fallen soldier’s family."
           },
           {
             "hint": "Censuses and local papers",
-            "bullet": "Kin kept silver medals and round bronze Dead Man’s Penny discs sent equally to all ranks."
+            "bullet": "1911 censuses and wartime newspapers → Checking both records traces a carved name back to one street."
           }
         ],
         "context": [
@@ -681,8 +681,8 @@
           }
         ],
         "watch_out": "Name at least three records from the passage: War Graves registers, the 1911 census, and local wartime newspapers.",
-        "prose_hash": "c52fa5b6bd",
-        "prose_fp": "6ff3ebe9",
+        "prose_hash": "a7c4eed52d",
+        "prose_fp": "efef02db",
         "question_hash": "8d5c3d202a"
       }
     ],
@@ -692,15 +692,15 @@
         "passage": [
           {
             "hint": "Spoken living memories",
-            "bullet": "Census books stay shut for 100 years, so teams study life since 1945 via oral history."
+            "bullet": "Oral history since 1945 → Because recent Censuses stay locked for 100 years, detectives interview older neighbours."
           },
           {
             "hint": "Asking kind permission",
-            "bullet": "Pupils ask clear leave, called consent, first and tape calm chats with older neighbours."
+            "bullet": "Getting clear consent first → Polite interviewers ask permission and record memories of grocers and shillings."
           },
           {
             "hint": "Checking against photos",
-            "bullet": "Elders recall corner sweet shops and pre-1971 silver shillings before decimal 100p coins."
+            "bullet": "Dated old street photos → Memories can muddle years, so historians check spoken stories against photos."
           }
         ],
         "context": [
@@ -728,8 +728,8 @@
           }
         ],
         "watch_out": "Explain why you need BOTH spoken stories and old photos. Interviews share living memories, while dated photographs check the exact years.",
-        "prose_hash": "2587f02e67",
-        "prose_fp": "7221a3f3",
+        "prose_hash": "745f5802c3",
+        "prose_fp": "1fff91b7",
         "question_hash": "6cfcddff3f"
       },
       {
@@ -737,15 +737,15 @@
         "passage": [
           {
             "hint": "Ceramic house plaques",
-            "bullet": "Old walls stay safe when folk protect them."
+            "bullet": "Blue Plaques from 1866 → London fixed ceramic plaques onto notable homes to mark local history."
           },
           {
             "hint": "Protecting green spaces",
-            "bullet": "In 1866, London placed bright Blue Plaques on famed homes."
+            "bullet": "Octavia Hill’s 1895 National Trust → This charity was co-founded to guard historic places and green spaces."
           },
           {
             "hint": "Protected historic buildings",
-            "bullet": "In 1895, kind Octavia Hill helped start the National Trust to guard green land across Britain."
+            "bullet": "1947 Listed Buildings laws → Led by Grade I, these laws stop historic buildings being knocked down."
           }
         ],
         "context": [
@@ -773,8 +773,8 @@
           }
         ],
         "watch_out": "Give each step its right job. Blue Plaques mark notable homes, the National Trust cares for places, and Listed Building laws stop demolition.",
-        "prose_hash": "e0f931f982",
-        "prose_fp": "1d3988f2",
+        "prose_hash": "4c731f4a6a",
+        "prose_fp": "0c7e301b",
         "question_hash": "dbfc52d5f7"
       },
       {
@@ -782,15 +782,15 @@
         "passage": [
           {
             "hint": "Mapped walking routes",
-            "bullet": "Now young detectives can map outdoor Heritage Trails tying local walls, plaques, and tales."
+            "bullet": "Outdoor Heritage Trails → Young detectives link local buildings, plaques, and stories into one walking guide."
           },
           {
             "hint": "Sharing with locals",
-            "bullet": "Sharing trail maps with the town library or County Record Office lets neighbours walk history too."
+            "bullet": "Local library and County Record Office → Sharing your trail guide helps the whole community explore."
           },
           {
             "hint": "Using all clues",
-            "bullet": "Each doorstep street hides settler place-names, clues on 1880s maps, and dated stone walls."
+            "bullet": "Place-names, 1880s maps, and War Memorials → Every doorstep holds clues from early settlers to living memory."
           }
         ],
         "context": [
@@ -818,8 +818,8 @@
           }
         ],
         "watch_out": "Show how a trail brings your whole detective toolkit together. Name at least three kinds of doorstep clues you would include on the walk.",
-        "prose_hash": "5f0fb0f0d2",
-        "prose_fp": "58e2292a",
+        "prose_hash": "d7fadf9b13",
+        "prose_fp": "6cdadfdd",
         "question_hash": "00702caf60"
       }
     ]

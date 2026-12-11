@@ -5,21 +5,21 @@
     "lesson_1": [
       {
         "stage": 1,
-        "prose_hash": "a816305d55",
-        "prose_fp": "9046aba0",
+        "prose_hash": "22f996e9b0",
+        "prose_fp": "b58a388f",
         "question_hash": "8f09f25110",
         "passage": [
           {
             "hint": "11 November ceasefire",
-            "bullet": "At eleven in the morning on 11 November 1918, guns along the Western Front fell silent."
+            "bullet": "German delegates signed the Armistice on 11 November 1918 → surrendered weapons, ships, and occupied land"
           },
           {
             "hint": "Millions killed and hurt",
-            "bullet": "Inside a quiet rail car in Compiègne Forest."
+            "bullet": "Four years of fighting killed ten million soldiers and wounded twenty million → left Europe exhausted"
           },
           {
             "hint": "Collapsed empires and famine",
-            "bullet": "Across London, Paris, and New York, weary crowds cheered and wept in the streets."
+            "bullet": "Four empires collapsed across Europe → spread famine, revolution, and the deadly Spanish flu"
           }
         ],
         "context": [
@@ -50,21 +50,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "1cf1e00f2f",
-        "prose_fp": "9b0cfef7",
+        "prose_hash": "5256501dd4",
+        "prose_fp": "9ff00f8b",
         "question_hash": "cfe1948e4d",
         "passage": [
           {
             "hint": "Untouched American homeland",
-            "bullet": "When winning leaders met in Paris in January 1919, three statesmen led talks: the Big Three."
+            "bullet": "America joined in 1917 with cities untouched → let Woodrow Wilson push an idealistic peace plan"
           },
           {
             "hint": "Wilson Fourteen Points",
-            "bullet": "US President Woodrow Wilson arrived keen to forge lasting peace."
+            "bullet": "Wilson used his Fourteen Points to demand self-determination, free trade, and disarmament → aimed to prevent future wars"
           },
           {
             "hint": "New world parliament",
-            "bullet": "Since America joined late in 1917 and faced no enemy invasion."
+            "bullet": "Wilson championed a League of Nations → wanted countries to settle arguments peacefully through talks"
           }
         ],
         "context": [
@@ -95,21 +95,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "68b15ada51",
-        "prose_fp": "16a6b900",
+        "prose_hash": "3c8d757b41",
+        "prose_fp": "0ef73d2e",
         "question_hash": "c00ef96516",
         "passage": [
           {
             "hint": "Two German invasions",
-            "bullet": "French Prime Minister Georges Clemenceau, known as \"The Tiger,\" viewed Wilson’s hopes with sharp doubt."
+            "bullet": "Germany invaded France in 1870 and 1914 → left Georges Clemenceau determined to prevent another attack"
           },
           {
             "hint": "Ruined northern France",
-            "bullet": "Germany had invaded France twice within living memory, in 1870 and 1914."
+            "bullet": "Nearly 1.4 million French soldiers died and northern mines lay wrecked → drove demands for huge reparations"
           },
           {
             "hint": "Buffer state plan",
-            "bullet": "Near 1."
+            "bullet": "Clemenceau wanted Germany’s army crushed, Alsace-Lorraine returned, and the Rhineland split away → kept France safe"
           }
         ],
         "context": [
@@ -140,21 +140,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "ec5f059d9a",
-        "prose_fp": "67c29955",
+        "prose_hash": "34b820d2e9",
+        "prose_fp": "797ac7bd",
         "question_hash": "ffb52dc6ce",
         "passage": [
           {
             "hint": "Tough election promises",
-            "bullet": "British Prime Minister David Lloyd George stood awkwardly between Wilson and Clemenceau."
+            "bullet": "Lloyd George won the 1918 election promising to make Germany pay → needed reparations and German colonies"
           },
           {
             "hint": "Trade and jobs",
-            "bullet": "Britain lost over 750,000 empire troops."
+            "bullet": "Germany had been Britain’s second-largest trading partner → ruining Germany would cost British factory jobs"
           },
           {
             "hint": "Fear of Communism",
-            "bullet": "\" Just elected in December 1918 on tough pledges, Lloyd George sought cash payouts, German colonies."
+            "bullet": "Lloyd George feared starving Germans might turn Communist → warned harsh terms risked war within twenty years"
           }
         ],
         "context": [
@@ -185,21 +185,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "eecd464e07",
-        "prose_fp": "2c0b25ef",
+        "prose_hash": "161b4120f4",
+        "prose_fp": "e0633821",
         "question_hash": "c00344a1e3",
         "passage": [
           {
             "hint": "Clashes over sea freedom",
-            "bullet": "Through spring 1919, sharp clashes nearly broke the Paris Peace talks."
+            "bullet": "Clemenceau mocked Wilson’s Fourteen Points → Lloyd George blocked freedom of the seas to guard Britain’s Royal Navy"
           },
           {
             "hint": "Rhineland occupation deal",
-            "bullet": "Clemenceau mocked Wilson’s Fourteen Points, joking God needed only ten rules."
+            "bullet": "Wilson stopped France splitting Germany apart → Clemenceau accepted fifteen years of Allied Rhineland occupation instead"
           },
           {
             "hint": "Colonies become mandates",
-            "bullet": "Lloyd George turned down Wilson’s call for free seas because it threatened Britain’s Royal Navy."
+            "bullet": "Wilson let Britain and France govern German colonies as mandates → secured his League inside the treaty"
           }
         ],
         "context": [
@@ -232,21 +232,21 @@
     "lesson_2": [
       {
         "stage": 1,
-        "prose_hash": "6bda60a0ce",
-        "prose_fp": "0a5d0684",
+        "prose_hash": "be6befe5ee",
+        "prose_fp": "ccaebfa0",
         "question_hash": "57022905b9",
         "passage": [
           {
             "hint": "Symbolic palace room",
-            "bullet": "On 28 June 1919, five years to the day after Sarajevo’s murder."
+            "bullet": "Allies forced Germany to sign on 28 June 1919 in the Hall of Mirrors → echoed 1871 defeat"
           },
           {
             "hint": "Germans shut out",
-            "bullet": "Allied chiefs picked that room on purpose."
+            "bullet": "Excluded from peace talks, Germans received the 440-clause treaty in May 1919 → branded it a Diktat"
           },
           {
             "hint": "Blockade forced signature",
-            "bullet": "Ringed by silent victors, German delegates put ink to paper."
+            "bullet": "Facing the ongoing British naval blockade and invasion threats → German ministers signed under protest"
           }
         ],
         "context": [
@@ -277,21 +277,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "575a610bb5",
-        "prose_fp": "a1d06b9a",
+        "prose_hash": "e862125998",
+        "prose_fp": "0c297a31",
         "question_hash": "cdfbff199b",
         "passage": [
           {
             "hint": "Sole blame Article 231",
-            "bullet": "No clause stirred sharper German rage than Article 231, called the War Guilt clause."
+            "bullet": "Article 231 forced Germany to accept sole war guilt → enraged Germans who blamed Russia and Serbia too"
           },
           {
             "hint": "Legal trigger for fines",
-            "bullet": "It forced Germany and allies to accept full legal blame."
+            "bullet": "War guilt gave the Allies legal grounds to demand payment → led directly to £6.6 billion reparations in 1921"
           },
           {
             "hint": "Decades of payments",
-            "bullet": "Most Germans felt Russia, Serbia, and rival pacts shared fault, making lone guilt sting deeply."
+            "bullet": "Yearly instalments in cash and raw materials stretched until 1984 → threatened Germany’s fragile post-war economy"
           }
         ],
         "context": [
@@ -318,25 +318,25 @@
             "stem": "Germany had to pay yearly cash and ____________ instalments until ____________, despite losing coalmines and merchant ships."
           }
         ],
-        "watch_out": "Article 231 did not pick the £6."
+        "watch_out": "Article 231 did not pick the £6.6 billion figure itself—it created the legal duty, and a commission set the sum in 1921."
       },
       {
         "stage": 3,
-        "prose_hash": "95e88a3d4f",
-        "prose_fp": "be0fa078",
+        "prose_hash": "26a8aa99a3",
+        "prose_fp": "c42c2d66",
         "question_hash": "7dd7e90ae9",
         "passage": [
           {
             "hint": "Western land and Saar",
-            "bullet": "Under Versailles, Germany’s territorial losses cut away 13 percent of its European land."
+            "bullet": "Alsace-Lorraine returned to France while the Saar coalfields came under League control → France took the coal"
           },
           {
             "hint": "Polish Corridor split",
-            "bullet": "Westward, Alsace-Lorraine went back to France."
+            "bullet": "The Polish Corridor gave Poland sea access and cut off East Prussia → turned Danzig into a Free City"
           },
           {
             "hint": "Colonies and Austria barred",
-            "bullet": "Belgium took Eupen-Malmedy and Denmark won North Schleswig."
+            "bullet": "Germany lost all overseas colonies as League mandates → a strict ban on Anschluss forbade union with Austria"
           }
         ],
         "context": [
@@ -363,25 +363,25 @@
             "stem": "Beyond losing its African and Pacific ____________, a strict ban on ____________ stopped Germany uniting with Austria."
           }
         ],
-        "watch_out": "Germany kept 87 per cent of its European land—its biggest anger."
+        "watch_out": "Germany kept 87 per cent of its European land—its biggest anger in the east focused on the Polish Corridor and Danzig."
       },
       {
         "stage": 4,
-        "prose_hash": "ff5a0e5dce",
-        "prose_fp": "9b2aae30",
+        "prose_hash": "906912c2e8",
+        "prose_fp": "6115cbd5",
         "question_hash": "5483922ac8",
         "passage": [
           {
             "hint": "Tiny 100,000-man army",
-            "bullet": "To calm French dread of fresh raids, Versailles imposed strict military restrictions."
+            "bullet": "Versailles banned conscription and capped Germany’s army at 100,000 men → outlawed tanks and armoured cars"
           },
           {
             "hint": "No air force",
-            "bullet": "Germany could keep only a small 100,000 army of long-term volunteers, with conscription outlawed."
+            "bullet": "Germany was forbidden any air force or submarines → its navy shrank to six old battleships and 15,000 sailors"
           },
           {
             "hint": "Buffer along the Rhine",
-            "bullet": "Tanks and heavy armed cars were banned."
+            "bullet": "The Rhineland became permanently demilitarised with no forts or troops → Allied soldiers policed it for fifteen years"
           }
         ],
         "context": [
@@ -412,21 +412,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "bc0da4e4eb",
-        "prose_fp": "8c3325e6",
+        "prose_hash": "8245499982",
+        "prose_fp": "62384af1",
         "question_hash": "8c07722fab",
         "passage": [
           {
             "hint": "League tied to Versailles",
-            "bullet": "Woodrow Wilson made sure the League of Nations Covenant sat inside Versailles’s first twenty-six articles."
+            "bullet": "Wilson placed the League Covenant inside the first 26 treaty articles → tied peacekeeping directly to Versailles"
           },
           {
             "hint": "Germany barred from joining",
-            "bullet": "He hoped Geneva’s new court could soften harsh lines later once wartime anger cooled."
+            "bullet": "Allied leaders refused to let Germany join the League in 1919 → made Geneva look like a victors’ club"
           },
           {
             "hint": "Unfair border rules",
-            "bullet": "Even so, Allied winners shut defeated Germany out at first, telling Berlin to earn trust first."
+            "bullet": "Poles and Czechs won self-determination while Germans in Czechoslovakia and Austria did not → looked like double standards"
           }
         ],
         "context": [
@@ -459,21 +459,21 @@
     "lesson_3": [
       {
         "stage": 1,
-        "prose_hash": "76c42f17bd",
-        "prose_fp": "eb17860f",
+        "prose_hash": "12b6436f54",
+        "prose_fp": "5754209a",
         "question_hash": "2b21534010",
         "passage": [
           {
             "hint": "Fleet sunk Scapa Flow",
-            "bullet": "News of signed Versailles terms set off furious German outrage from left to right."
+            "bullet": "German naval officers sank their own High Seas Fleet at Scapa Flow → refused to hand warships to Britain"
           },
           {
             "hint": "Stab in back myth",
-            "bullet": "Crowds packed streets outside Berlin’s Reichstag carrying black protest flags."
+            "bullet": "Generals spread the stab in the back myth → branded Weimar leaders traitors and November Criminals"
           },
           {
             "hint": "Armed right-wing attacks",
-            "bullet": "At Scapa Flow in Scotland, German captains sank their own High Seas Fleet rather than yield it."
+            "bullet": "Freikorps soldiers launched the 1920 Kapp Putsch in Berlin → extremists murdered over three hundred moderate politicians"
           }
         ],
         "context": [
@@ -500,25 +500,25 @@
             "stem": "In March 1920, right-wing ____________ troops marched into Berlin during the ____________ while extremists murdered moderate politicians."
           }
         ],
-        "watch_out": "Germany’s army had already lost on the Western Front in."
+        "watch_out": "Germany’s army had already lost on the Western Front in 1918—the stab in the back myth was a political lie."
       },
       {
         "stage": 2,
-        "prose_hash": "9bd036b160",
-        "prose_fp": "8f4c96b3",
+        "prose_hash": "bfdb3426dc",
+        "prose_fp": "284f781f",
         "question_hash": "27dd66970f",
         "passage": [
           {
             "hint": "French troops enter Ruhr",
-            "bullet": "Rows over unpaid bills boiled over in January 1923."
+            "bullet": "When Germany missed coal and timber deliveries in January 1923 → 60,000 French and Belgian troops seized the Ruhr"
           },
           {
             "hint": "Strikes and printed money",
-            "bullet": "Short of cash, Germany fell behind on coal and timber owed to France."
+            "bullet": "Weimar backed passive resistance strikes and printed trillions of marks → caused ruinous hyperinflation by November 1923"
           },
           {
             "hint": "Savings wiped out",
-            "bullet": "Keen to enforce Versailles strictly, sixty thousand French and Belgian troops marched into the Ruhr."
+            "bullet": "Bread reached 200 billion marks and middle-class savings vanished → tempted Hitler into his 1923 Munich Putsch"
           }
         ],
         "context": [
@@ -545,25 +545,25 @@
             "stem": "By November 1923 a loaf of bread cost ____________, wiping out savings and tempting Hitler into the ____________."
           }
         ],
-        "watch_out": "French and Belgian troops entered the Ruhr in 1923 over."
+        "watch_out": "French and Belgian troops entered the Ruhr in 1923 over missed coal and timber deliveries—not to start a new war."
       },
       {
         "stage": 3,
-        "prose_hash": "558260266a",
-        "prose_fp": "292daa1e",
+        "prose_hash": "255b1509e2",
+        "prose_fp": "87210ef6",
         "question_hash": "99a5868cb3",
         "passage": [
           {
             "hint": "Clemenceau voted out",
-            "bullet": "Surprisingly, Versailles also sparked mixed Allied reactions."
+            "bullet": "French voters thought Clemenceau had been too soft for leaving Germany united → voted him out in January 1920"
           },
           {
             "hint": "Lloyd George fears war",
-            "bullet": "Georges Clemenceau cheered winning back Alsace-Lorraine, Saar coal, and small German forces."
+            "bullet": "Lloyd George cheered ending Germany’s navy → yet warned harsh eastern borders would trigger another European war"
           },
           {
             "hint": "US Senate rejects treaty",
-            "bullet": "Yet angry French voters felt he left Germany whole and voted him out in January 1920."
+            "bullet": "Wilson hated Allied greed over colonies → isolationist US senators refused to ratify Versailles in 1919–20"
           }
         ],
         "context": [
@@ -594,21 +594,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "782c03325e",
-        "prose_fp": "e1021690",
+        "prose_hash": "c027ef8b8d",
+        "prose_fp": "43bf1262",
         "question_hash": "c7ab0946c2",
         "passage": [
           {
             "hint": "Austria and Hungary shrunk",
-            "bullet": "Versailles led five other peace treaties drafted round Paris to close the whole war."
+            "bullet": "Saint-Germain broke up Austria-Hungary → Trianon stripped Hungary of two-thirds of its land and three million Hungarians"
           },
           {
             "hint": "Bulgaria cut back",
-            "bullet": "The Treaty of Saint-Germain September 1919 broke up Austria-Hungary."
+            "bullet": "The 1919 Treaty of Neuilly cut Bulgaria’s army to 20,000 men → removed its Aegean Sea coastline"
           },
           {
             "hint": "Turkey forces new deal",
-            "bullet": "Trianon June 1920 stripped Hungary of two-thirds of its land and three million Hungarians."
+            "bullet": "Sèvres carved up Ottoman lands into mandates → Mustafa Kemal rebelled and won the fairer 1923 Lausanne treaty"
           }
         ],
         "context": [
@@ -639,21 +639,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "c5b904ae1f",
-        "prose_fp": "ada9abf2",
+        "prose_hash": "dab516bc35",
+        "prose_fp": "de24b890",
         "question_hash": "7b35ec88a6",
         "passage": [
           {
             "hint": "New nations on map",
-            "bullet": "Out of four broken empires, Paris envoys confirmed new European states."
+            "bullet": "Poland, Czechoslovakia, Yugoslavia, and Baltic states emerged from four fallen empires → brought freedom for millions"
           },
           {
             "hint": "Germans inside Czechoslovakia",
-            "bullet": "Poland returned after over a century of foreign rule, alongside Czechoslovakia, Yugoslavia, Finland, Estonia, Latvia, and Lithuania."
+            "bullet": "Czechoslovakia needed mountain frontiers and factories → placed three million German speakers inside its western Sudetenland border"
           },
           {
             "hint": "Weak borders and trade",
-            "bullet": "For millions of Poles, Czechs, and Slovaks, 1919 brought long-sought national freedom."
+            "bullet": "Trade tariffs divided old imperial markets → left weak new states trapped between Germany and Communist Russia"
           }
         ],
         "context": [
@@ -686,21 +686,21 @@
     "lesson_4": [
       {
         "stage": 1,
-        "prose_hash": "0b3dbd968a",
-        "prose_fp": "b40eae11",
+        "prose_hash": "de8880ca3c",
+        "prose_fp": "a753cc9d",
         "question_hash": "ca5695a651",
         "passage": [
           {
             "hint": "Keynes resigns in disgust",
-            "bullet": "Leaders and writers began debating whether the Treaty of Versailles."
+            "bullet": "British adviser John Maynard Keynes quit Paris in 1919 → wrote a bestseller attacking the treaty"
           },
           {
             "hint": "Ruinous Carthaginian peace",
-            "bullet": "Its sharpest early critic was British adviser John Maynard Keynes."
+            "bullet": "Keynes called Versailles a Carthaginian peace → warned seizing coal, iron, and reparations would starve central Europe"
           },
           {
             "hint": "Fuel for later guilt",
-            "bullet": "Keynes blasted Versailles as a cruel peace meant to ruin a rival for good."
+            "bullet": "Keynes convinced British leaders the treaty was unfair → later encouraged Appeasement toward Hitler"
           }
         ],
         "context": [
@@ -737,15 +737,15 @@
         "passage": [
           {
             "hint": "Harsh German 1918 treaty",
-            "bullet": "Defenders of the peacemakers point to a stark comparison."
+            "bullet": "In March 1918 Germany imposed Brest-Litovsk on Russia → took 34 per cent of people and 89 per cent of coalmines"
           },
           {
             "hint": "Versailles left more intact",
-            "bullet": "Under Brest-Litovsk."
+            "bullet": "By comparison Versailles left Germany with 87 per cent of its land → kept its Ruhr industrial heartland intact"
           },
           {
             "hint": "Wrecked mines during retreat",
-            "bullet": "It also seized 54 per cent of Russia’s industry, 89 per cent of its coalmines."
+            "bullet": "Retreating German troops flooded French coalmines and smashed Belgian factories in 1918 → hardened Allied demands"
           }
         ],
         "context": [
@@ -776,21 +776,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "ab40cbbb7b",
-        "prose_fp": "8a8b944c",
+        "prose_hash": "6c5081b63c",
+        "prose_fp": "d39dbaf2",
         "question_hash": "0e38f5696b",
         "passage": [
           {
             "hint": "Voters demanded punishment",
-            "bullet": "Modern scholars note Versailles must be weighed strictly in the context of 1919, never using 1939 hindsight."
+            "bullet": "Wilson, Clemenceau, and Lloyd George led mass democracies → grieving voters and loud newspapers demanded visible punishment"
           },
           {
             "hint": "Revolts and border wars",
-            "bullet": "Unlike calm kings of old, Wilson, Clemenceau, and Lloyd George answered mass voters."
+            "bullet": "Food collapsed while Communist revolts and border clashes flared → peacemakers had to act at frantic speed"
           },
           {
             "hint": "Five frantic months",
-            "bullet": "Millions of grieving families and loud papers demanded tough payback after four grim trench years."
+            "bullet": "Working twelve-hour days for five months → leaders drafted five treaties to stop wider civil war"
           }
         ],
         "context": [
@@ -821,21 +821,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "edb1fdac46",
-        "prose_fp": "3dd0deed",
+        "prose_hash": "6c8db5dd9a",
+        "prose_fp": "30a922db",
         "question_hash": "3d125acef1",
         "passage": [
           {
             "hint": "Dawes loans boost industry",
-            "bullet": "Was Versailles truly unworkable?"
+            "bullet": "The 1924 Dawes Plan brought American loans and lower payments → pushed German output past 1913 levels"
           },
           {
             "hint": "Young Plan cuts debt",
-            "bullet": "Events from 1924 to 1929 sharply test Keynes’s gloom."
+            "bullet": "Germany paid under a quarter of original reparations by 1929 → the Young Plan cut the debt to £2 billion"
           },
           {
             "hint": "Calm politics by 1928",
-            "bullet": "Once 1924’s Dawes Plan brought US loans and smaller annual bills, German factories passed 1913 output."
+            "bullet": "Stresemann signed Locarno in 1925 and joined the League in 1926 → Nazi support fell to twelve seats"
           }
         ],
         "context": [
@@ -872,15 +872,15 @@
         "passage": [
           {
             "hint": "Neither gentle nor crushing",
-            "bullet": "Modern historians such as Margaret MacMillan argue the Big Three made reasonable compromises under impossible 1919 pressures."
+            "bullet": "Versailles was too harsh to win German forgiveness → yet too mild to destroy Germany’s population and factories"
           },
           {
             "hint": "Grievances left simmering",
-            "bullet": "Yet Versailles suffered one dangerous structural flaw."
+            "bullet": "Germany stayed intact at Europe’s heart → nursed lasting anger over Article 231, Danzig, and disarmament"
           },
           {
             "hint": "Two fragile peace pillars",
-            "bullet": "It was too harsh to win German forgiveness."
+            "bullet": "Peace rested on economic growth and firm Allied enforcement → both pillars cracked during the Great Depression"
           }
         ],
         "context": [
@@ -913,21 +913,21 @@
     "lesson_5": [
       {
         "stage": 1,
-        "prose_hash": "e637a51d13",
-        "prose_fp": "e2698494",
+        "prose_hash": "ae723c38e0",
+        "prose_fp": "7259e625",
         "question_hash": "d9394c71dc",
         "passage": [
           {
             "hint": "Forty-two founding states",
-            "bullet": "In January 1920."
+            "bullet": "In January 1920, forty-two nations met beside Lake Geneva → vowed to settle disputes openly without secret alliances"
           },
           {
             "hint": "Collective security pledge",
-            "bullet": "Written inside Versailles’s charter, the Covenant pledged a fresh rule for world politics."
+            "bullet": "The Covenant promised collective security and worldwide disarmament → an attack on one meant an attack on all"
           },
           {
             "hint": "Welfare and peace borders",
-            "bullet": "The Covenant had four core goals."
+            "bullet": "Members vowed to fight disease, poverty, and slavery → also tasked the League with upholding Versailles borders"
           }
         ],
         "context": [
@@ -958,21 +958,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "f0072629cb",
-        "prose_fp": "c4e01eea",
+        "prose_hash": "39575913ec",
+        "prose_fp": "8201a09b",
         "question_hash": "e01eb52344",
         "passage": [
           {
             "hint": "Once-yearly Assembly parliament",
-            "bullet": "The League worked through four main bodies."
+            "bullet": "Every member had one vote in the Assembly → met only once a year in September on budgets and membership"
           },
           {
             "hint": "Four permanent Council powers",
-            "bullet": "The Assembly acted as a world hall where each."
+            "bullet": "The smaller Council handled urgent crises → led by Britain, France, Italy, and Japan as permanent members"
           },
           {
             "hint": "World Court and staff",
-            "bullet": "Urgent fights went to the smaller Council, meeting often under four lasting powers."
+            "bullet": "Fifteen judges in The Hague gave legal rulings without force → an underfunded Secretariat handled records and commissions"
           }
         ],
         "context": [
@@ -1003,21 +1003,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "0c030b76c3",
-        "prose_fp": "fdf0d951",
+        "prose_hash": "30e829cf51",
+        "prose_fp": "717a6ac4",
         "question_hash": "cf0e2631d9",
         "passage": [
           {
             "hint": "Moral pressure Article 16",
-            "bullet": "To stop bullies, Covenant Article 16 gave Geneva a stepped ladder of tools."
+            "bullet": "Under Article 16 the Council offered mediation and moral condemnation → shamed smaller states into backing down"
           },
           {
             "hint": "Cutting trade and loans",
-            "bullet": "First, the Council could call rivals to Geneva talks or."
+            "bullet": "If talks failed, members could impose economic sanctions → cut off trade, loans, and raw materials to aggressors"
           },
           {
             "hint": "No League army",
-            "bullet": "For smaller European states needing goodwill, public blame carried real weight."
+            "bullet": "The League owned no standing army → relied on Britain and France volunteering reluctant troops in distant crises"
           }
         ],
         "context": [
@@ -1048,21 +1048,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "1cb7b3228c",
-        "prose_fp": "a4c988b6",
+        "prose_hash": "cad68b3a50",
+        "prose_fp": "ae258f67",
         "question_hash": "5d8ae875f8",
         "passage": [
           {
             "hint": "Absent American giant",
-            "bullet": "Geneva’s deepest birth flaw lay in who stayed outside its doors."
+            "bullet": "The US Senate refused to join in 1919–20 → aggressors kept trading with America to dodge League sanctions"
           },
           {
             "hint": "Germany and Russia barred",
-            "bullet": "Worst was the absence of the USA."
+            "bullet": "Germany was shut out until 1926 and Communist Russia until 1934 → made Geneva look like a victors’ club"
           },
           {
             "hint": "Britain and France divided",
-            "bullet": "Though Woodrow Wilson crafted the League, the US Senate voted against joining in 1919–20."
+            "bullet": "Leaving exhausted Britain and France in charge → exposed constant quarrels over whether to punish or rebuild Germany"
           }
         ],
         "context": [
@@ -1093,21 +1093,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "1cb09a4ec0",
-        "prose_fp": "8292cecb",
+        "prose_hash": "0349e6e5a2",
+        "prose_fp": "3f7d3b1d",
         "question_hash": "89da5ecc5d",
         "passage": [
           {
             "hint": "Every member agreed",
-            "bullet": "Built-in structural weaknesses slowed the League to a crawl too."
+            "bullet": "The unanimity rule forced every voting member to agree → let a single objection block urgent decisions"
           },
           {
             "hint": "Great-power Council vetoes",
-            "bullet": "Both the Assembly and Council used a unanimity rule."
+            "bullet": "Britain, France, Italy, and Japan each held a Council veto → could block action threatening their own interests"
           },
           {
             "hint": "Slow meetings and budgets",
-            "bullet": "Permanent Council seats Britain, France, Italy."
+            "bullet": "Annual Assembly meetings and an underfunded Secretariat slowed responses → let aggressors grab land before Geneva acted"
           }
         ],
         "context": [
@@ -1140,21 +1140,21 @@
     "lesson_6": [
       {
         "stage": 1,
-        "prose_hash": "f84796b146",
-        "prose_fp": "fed91928",
+        "prose_hash": "bb52e457e1",
+        "prose_fp": "c18880a2",
         "question_hash": "5fd4adec72",
         "passage": [
           {
             "hint": "Baltic island compromise",
-            "bullet": "In its early years, Geneva scored genuine wins when both rivals backed peaceful talks."
+            "bullet": "In 1921 the League awarded the Aaland Islands to Finland with Swedish rights protected → Sweden accepted peacefully"
           },
           {
             "hint": "Upper Silesia vote",
-            "bullet": "In 1921, Sweden and Finland nearly fought over Baltic Aaland Islands."
+            "bullet": "British and French troops oversaw a 1921 Upper Silesia vote → League split rural areas and industrial towns fairly"
           },
           {
             "hint": "Shared local services",
-            "bullet": "Asking the League to judge."
+            "bullet": "League safeguards protected shared railways and water → kept Upper Silesia peaceful for eighteen years"
           }
         ],
         "context": [
@@ -1185,21 +1185,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "baf5042b2f",
-        "prose_fp": "3f33634d",
+        "prose_hash": "0ac4e1adc3",
+        "prose_fp": "35aa078e",
         "question_hash": "d71f4bcbcf",
         "passage": [
           {
             "hint": "Polish seizure of Vilna",
-            "bullet": "Yet whenever big-power aims clashed with fairness, Geneva failed fast."
+            "bullet": "In October 1920 a Polish army seized Vilna from Lithuania → Lithuania begged the League for help"
           },
           {
             "hint": "Warsaw ignores League order",
-            "bullet": "In October 1920, Polish forces marched into Vilna."
+            "bullet": "Geneva ordered Poland to withdraw from Vilna → Warsaw refused and kept the city until 1939"
           },
           {
             "hint": "French alliance blocks action",
-            "bullet": "Lithuania called on the League under Article 10 expecting group backing to halt an illegal land grab."
+            "bullet": "France refused to punish its Polish ally against Germany and Russia → Britain would not send troops alone"
           }
         ],
         "context": [
@@ -1230,21 +1230,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "2bf3995f42",
-        "prose_fp": "b064e556",
+        "prose_hash": "caf0b62f5d",
+        "prose_fp": "d38cde6b",
         "question_hash": "443307635e",
         "passage": [
           {
             "hint": "Italian shelling of Corfu",
-            "bullet": "A sharper blow struck at Corfu in August 1923."
+            "bullet": "After an Italian general was murdered in 1923 → Mussolini bombarded Corfu and killed fifteen civilians"
           },
           {
             "hint": "Geneva bypassed for Paris",
-            "bullet": "When an Italian map-maker general was shot on Greek soil."
+            "bullet": "Mussolini threatened to quit the League → moved talks to the Conference of Ambassadors in Paris"
           },
           {
             "hint": "Greece forced to pay",
-            "bullet": "Demanding huge pay, Mussolini sent Italian ships to shell and seize Greek Corfu."
+            "bullet": "Britain and France sided with Italy → forced Greece to apologise and pay fifty million lire"
           }
         ],
         "context": [
@@ -1275,21 +1275,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "b457114afb",
-        "prose_fp": "fd587e0b",
+        "prose_hash": "0a0c477707",
+        "prose_fp": "3b38a38b",
         "question_hash": "17df3535f7",
         "passage": [
           {
             "hint": "Greece invades Bulgaria",
-            "bullet": "Two years on, Geneva regained face during October 1925’s border clash with Bulgaria."
+            "bullet": "After frontier sentries died in October 1925, Greek troops invaded Bulgaria → Bulgaria asked Geneva for urgent help"
           },
           {
             "hint": "Rapid ceasefire and monitors",
-            "bullet": "When Greek border guards died, Greek soldiers crossed into Bulgaria."
+            "bullet": "The Council ordered an immediate ceasefire, sent neutral observers, and threatened sanctions → Greece pulled out swiftly"
           },
           {
             "hint": "Bitter Greek complaint",
-            "bullet": "Sofia wired Geneva at once and ordered troops to give."
+            "bullet": "Greece paid £45,000 compensation → complained the League bullied small countries while bowing to strong powers like Italy"
           }
         ],
         "context": [
@@ -1320,21 +1320,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "3ec4658c69",
-        "prose_fp": "2acd9f6e",
+        "prose_hash": "3b9f0435fb",
+        "prose_fp": "f9b0f6c6",
         "question_hash": "b233b07ba4",
         "passage": [
           {
             "hint": "Nansen helps 400,000 prisoners",
-            "bullet": "Even doubters praised the League’s humanitarian commissions for vast quiet good."
+            "bullet": "Fridtjof Nansen returned 400,000 prisoners of war → created the Nansen Passport for stateless refugees"
           },
           {
             "hint": "Fighting disease and slavery",
-            "bullet": "Norwegian polar leader Fridtjof Nansen ran the refugees board, bringing 400."
+            "bullet": "League doctors fought typhus and leprosy → the Slavery Commission freed 200,000 people in Sierra Leone"
           },
           {
             "hint": "Safer workplaces through ILO",
-            "bullet": "Dame Rachel Crowdy led social teams fighting drug rings and slave trades."
+            "bullet": "The International Labour Organisation banned poisonous white lead in paint → campaigned for eight-hour working days"
           }
         ],
         "context": [
@@ -1367,21 +1367,21 @@
     "lesson_7": [
       {
         "stage": 1,
-        "prose_hash": "f4a82a63c5",
-        "prose_fp": "2700222a",
+        "prose_hash": "4a5feeb7b6",
+        "prose_fp": "09642695",
         "question_hash": "b74b648ec2",
         "passage": [
           {
             "hint": "Western borders agreed",
-            "bullet": "By 1925, European strain seemed to melt."
+            "bullet": "At Locarno in 1925, Germany voluntarily accepted its western borders with France and Belgium → kept the Rhineland unarmed"
           },
           {
             "hint": "Germany joins Council",
-            "bullet": "In October 1925, Germany’s Gustav Stresemann, France’s Aristide Briand."
+            "bullet": "Locarno Spirit won Nobel Peace Prizes → welcomed Germany onto the League Council in September 1926"
           },
           {
             "hint": "Dangerous eastern silence",
-            "bullet": "Under the Locarno Treaties 1925."
+            "bullet": "Stresemann refused to guarantee eastern borders with Poland and Czechoslovakia → left Danzig and the Polish Corridor open"
           }
         ],
         "context": [
@@ -1412,21 +1412,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "6166d4851f",
-        "prose_fp": "ab52ad89",
+        "prose_hash": "9ffdeee2a4",
+        "prose_fp": "6e73c2a2",
         "question_hash": "98ff554416",
         "passage": [
           {
             "hint": "Sixty-five nations sign",
-            "bullet": "Optimism peaked in August 1928 with the Kellogg-Briand Pact 1928."
+            "bullet": "In 1928 sixty-five nations signed the Kellogg-Briand Pact → promised never to use war to settle disputes"
           },
           {
             "hint": "No penalties or force",
-            "bullet": "Sixty-five states—including Germany, Japan, Italy."
+            "bullet": "Signed outside the League, the pact held zero sanctions or military penalties → left a huge self-defence loophole"
           },
           {
             "hint": "Geneva pushed aside",
-            "bullet": "Papers hailed a warless age, though sharp diplomats knew its limits."
+            "bullet": "Both Locarno and Kellogg-Briand bypassed Geneva → taught powers that real deals happened outside the League"
           }
         ],
         "context": [
@@ -1457,21 +1457,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "b2add14337",
-        "prose_fp": "627891e8",
+        "prose_hash": "d59bcd37f8",
+        "prose_fp": "8a88b772",
         "question_hash": "13b7afa3c0",
         "passage": [
           {
             "hint": "American loans recalled",
-            "bullet": "Weeks after Gustav Stresemann died in October 1929, New York’s share crash sparked the global Great Depression."
+            "bullet": "After the 1929 Wall Street Crash, US banks recalled Dawes loans → closed factories from Berlin to Tokyo"
           },
           {
             "hint": "Trade shrinks by half",
-            "bullet": "Panicked US banks called back short-term Dawes loans that powered European plants."
+            "bullet": "Panicked governments raised high import tariffs → slashed world trade by more than half and destroyed teamwork"
           },
           {
             "hint": "Defence and sanctions cut",
-            "bullet": "Mills shut from Berlin to Tokyo, banks folded, and tens of millions lost daily wages."
+            "bullet": "Britain and France cut defence spending → feared League trade sanctions would kill their own remaining export jobs"
           }
         ],
         "context": [
@@ -1498,25 +1498,25 @@
             "stem": "By slashing their defence budgets, Britain and France grew terrified that League ____________ would cost remaining ____________."
           }
         ],
-        "watch_out": "The Great Depression hurt the peacemakers as much as the dictators—making."
+        "watch_out": "The Great Depression hurt the peacemakers as much as the dictators—making Britain and France far less willing to risk sanctions or war."
       },
       {
         "stage": 4,
-        "prose_hash": "d295db9869",
-        "prose_fp": "4ecd7b67",
+        "prose_hash": "e7c4aab074",
+        "prose_fp": "9d768a69",
         "question_hash": "18169e3d54",
         "passage": [
           {
             "hint": "Japan eyes Chinese land",
-            "bullet": "Across Europe and Asia, the Great Depression directly fed armed aggression."
+            "bullet": "American tariffs ruined silk exports → Japanese generals argued seizing coal-rich Chinese land would save Japan"
           },
           {
             "hint": "Mussolini dreams of empire",
-            "bullet": "In Japan, US trade taxes ruined silk sales and starved mill hands."
+            "bullet": "Falling wages in Italy drove Mussolini to boost arms spending → looked toward African conquest for distraction"
           },
           {
             "hint": "Six million jobless Germans",
-            "bullet": "In Italy, Mussolini boosted weapons output and planned African conquest to quiet falling pay."
+            "bullet": "Six million unemployed Germans shattered Weimar democracy → brought Adolf Hitler to power in January 1933"
           }
         ],
         "context": [
@@ -1543,25 +1543,25 @@
             "stem": "Recalled American credit pushed German unemployment to ____________ by 1932, helping ____________ become Chancellor in January 1933."
           }
         ],
-        "watch_out": "Japan, Italy."
+        "watch_out": "Japan, Italy, and Germany did not turn aggressive by chance—each regime used foreign conquest or rearmament to tackle Depression crises."
       },
       {
         "stage": 5,
-        "prose_hash": "cc24135653",
-        "prose_fp": "f07539e2",
+        "prose_hash": "99ef0b8632",
+        "prose_fp": "f072ccce",
         "question_hash": "ff5677b323",
         "passage": [
           {
             "hint": "Twelve-year delay to 1932",
-            "bullet": "Geneva’s Covenant had pledged disarmament back in 1920."
+            "bullet": "Delayed until February 1932, the World Disarmament Conference banned gas and civilian bombing → kept tanks and warships"
           },
           {
             "hint": "French-German deadlock",
-            "bullet": "By then, slump panic and Japan’s Manchurian raid soured talks."
+            "bullet": "Germany demanded equal army levels while France refused to disarm → trapped talks in bitter deadlock"
           },
           {
             "hint": "Hitler walks out 1933",
-            "bullet": "Envoys banned gas war on paper while refusing to cut their own guns or warships."
+            "bullet": "In October 1933 Hitler stormed out of the Conference and the League → triggered an unstoppable arms race"
           }
         ],
         "context": [
@@ -1588,27 +1588,27 @@
             "stem": "When rival nations refused to disarm to Germany’s 100,000-man limit, Hitler quit the ____________ and the ____________ in October 1933."
           }
         ],
-        "watch_out": "Hitler did not refuse to talk at first—he walked out in."
+        "watch_out": "Hitler did not refuse to talk at first—he walked out in October 1933 using France’s refusal to disarm as his excuse."
       }
     ],
     "lesson_8": [
       {
         "stage": 1,
-        "prose_hash": "89d7d8991b",
-        "prose_fp": "5feaeffe",
+        "prose_hash": "7cdcbf940c",
+        "prose_fp": "3c46e2c4",
         "question_hash": "9ee2027073",
         "passage": [
           {
             "hint": "Staged railway explosion",
-            "bullet": "In September 1931, collective safety hit its first great test in north-east China."
+            "bullet": "In September 1931 Japanese Kwantung officers blew up their own railway at Mukden → blamed Chinese saboteurs"
           },
           {
             "hint": "Manchukuo puppet state",
-            "bullet": "Hurt by trade barriers and hungry for coal, iron."
+            "bullet": "Japanese forces conquered Manchuria by February 1932 → created puppet state Manchukuo under deposed emperor Pu Yi"
           },
           {
             "hint": "Distance and trade fears",
-            "bullet": "Blaming Chinese raiders in the Mukden Incident 1931."
+            "bullet": "China begged Geneva for Article 16 help → Britain and France feared Pacific war and lost Asian trade"
           }
         ],
         "context": [
@@ -1639,21 +1639,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "55400d8f45",
-        "prose_fp": "702b9a98",
+        "prose_hash": "9628261a6d",
+        "prose_fp": "0366effb",
         "question_hash": "90ab846105",
         "passage": [
           {
             "hint": "Slow year-long inquiry",
-            "bullet": "Instead of quick trade bans."
+            "bullet": "Lord Lytton sailed to China for a year-long inquiry → ruled in October 1932 that Japan acted illegally"
           },
           {
             "hint": "No sanctions imposed",
-            "bullet": "Taking an entire year."
+            "bullet": "The Assembly voted 42 to 1 against Japan → imposed zero sanctions because America was absent and colonies looked exposed"
           },
           {
             "hint": "Japan walks out 1933",
-            "bullet": "In February 1933, the Assembly voted 42–1 backing the Lytton Report against Japanese gains."
+            "bullet": "Delegate Yosuke Matsuoka marched out as Japan left the League in 1933 → troops pushed deeper into China"
           }
         ],
         "context": [
@@ -1684,21 +1684,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "44e7d0fb31",
-        "prose_fp": "15599a3f",
+        "prose_hash": "6b5a773aca",
+        "prose_fp": "06438d34",
         "question_hash": "77f98b77bb",
         "passage": [
           {
             "hint": "Walwal clash pretext",
-            "bullet": "Cheered by Geneva’s weak show in Asia."
+            "bullet": "Using a 1934 Walwal clash, Mussolini invaded Abyssinia in 1935 → used bombers, tanks, and illegal mustard gas"
           },
           {
             "hint": "Haile Selassie warning",
-            "bullet": "Abyssinia modern Ethiopia stood as Africa’s oldest free League state."
+            "bullet": "Emperor Haile Selassie appealed in Geneva → warned ignoring Abyssinia put every other nation next in line"
           },
           {
             "hint": "Suez and oil open",
-            "bullet": "Craving empire and payback for Italy’s 1896 Adowa loss, Mussolini sent bombers, tanks."
+            "bullet": "Britain and France refused to ban oil exports or close the Suez Canal → feared sparking war with Mussolini"
           }
         ],
         "context": [
@@ -1725,25 +1725,25 @@
             "stem": "Although Britain and France held vital pressure points, they refused to ban ____________ or close the ____________ to troopships."
           }
         ],
-        "watch_out": "Britain and France did impose minor arms and loan sanctions."
+        "watch_out": "Britain and France did impose minor arms and loan sanctions on Italy—yet leaving oil and Suez open let Italy win."
       },
       {
         "stage": 4,
-        "prose_hash": "c79805ea7f",
-        "prose_fp": "d74e4572",
+        "prose_hash": "6a8e5206a8",
+        "prose_fp": "d777a3f2",
         "question_hash": "0e7e7ff771",
         "passage": [
           {
             "hint": "Secret two-thirds giveaway",
-            "bullet": "Worse than half-baked trade bans came open betrayal."
+            "bullet": "Behind the League’s back in 1935 → the Hoare-Laval Pact offered Mussolini two-thirds of Abyssinia’s richest land"
           },
           {
             "hint": "Leaked deal sparks fury",
-            "bullet": "London and Paris feared losing Italy as an anti-Hitler ally from April 1935’s Stresa Front."
+            "bullet": "French journalists leaked the plan → public outrage forced Samuel Hoare and Pierre Laval to resign"
           },
           {
             "hint": "Italy joins Hitler",
-            "bullet": "British chief Samuel Hoare and French Premier Pierre Laval secretly."
+            "bullet": "Mussolini conquered Addis Ababa in May 1936 and formed the Rome-Berlin Axis → Hitler seized the Rhineland distraction"
           }
         ],
         "context": [
@@ -1774,21 +1774,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "11f55df2bf",
-        "prose_fp": "d74b93af",
+        "prose_hash": "3dda3463b2",
+        "prose_fp": "20ef5c31",
         "question_hash": "28cf810ecd",
         "passage": [
           {
             "hint": "Sanctions lifted in 1936",
-            "bullet": "By summer 1936, the League of Nations stood dead as a trusted peacekeeping body."
+            "bullet": "By July 1936 Geneva dropped its weak sanctions → Belgium and Switzerland fled back to neutrality"
           },
           {
             "hint": "Ignored in later crises",
-            "bullet": "In July 1936, Geneva quietly dropped weak Italian bans."
+            "bullet": "Trust in Article 16 vanished after 1936 → nobody asked Geneva for help in later European crises"
           },
           {
             "hint": "Self-interest killed peace",
-            "bullet": "Health and refugee teams worked on, yet zero crises returned to Geneva."
+            "bullet": "Structural flaws met Depression aggression → Britain and France put national self-interest above collective security"
           }
         ],
         "context": [
@@ -1821,21 +1821,21 @@
     "lesson_9": [
       {
         "stage": 1,
-        "prose_hash": "96e6484d15",
-        "prose_fp": "0955854b",
+        "prose_hash": "b9e9836e64",
+        "prose_fp": "063ebe49",
         "question_hash": "17b51edf54",
         "passage": [
           {
             "hint": "Blueprint in Mein Kampf",
-            "bullet": "When Adolf Hitler took power in January 1933."
+            "bullet": "Hitler’s 1925 book Mein Kampf promised to overturn Versailles → tear up army limits, reparations, and border losses"
           },
           {
             "hint": "Unite all ethnic Germans",
-            "bullet": "First, he pledged to boost home support by overturning Versailles, tearing up troop caps, bills."
+            "bullet": "Hitler wanted Grossdeutschland → planned to unite German speakers in Austria, Czechoslovakia, and Poland"
           },
           {
             "hint": "Living space and anti-Communism",
-            "bullet": "Second, he wanted Grossdeutschland, uniting German speakers across Austria, Czechoslovakia, and Poland."
+            "bullet": "Hitler demanded eastern Lebensraum across Poland and Russia → wanted to enslave Slavs and destroy Communism"
           }
         ],
         "context": [
@@ -1866,21 +1866,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "e46b2fa33d",
-        "prose_fp": "3046ac8a",
+        "prose_hash": "3febc71953",
+        "prose_fp": "7b2736b1",
         "question_hash": "fdb74162ea",
         "passage": [
           {
             "hint": "Secret rearmament in 1933",
-            "bullet": "In 1933, Germany’s small army made Hitler speak peacefully while moving gently."
+            "bullet": "After quitting Disarmament talks and the League in October 1933 → Hitler secretly grew the army to 300,000 men"
           },
           {
             "hint": "Austrian Chancellor murdered",
-            "bullet": "In October 1933, he left the Disarmament Conference 1933 and League."
+            "bullet": "In July 1934 Austrian Nazis murdered Chancellor Engelbert Dollfuss → tried to force union with Germany"
           },
           {
             "hint": "Mussolini blocks Hitler",
-            "bullet": "Behind shut doors, he quietly boosted the army toward 300."
+            "bullet": "Mussolini rushed troops to the Brenner Pass → forced a weak Hitler to deny involvement and back down"
           }
         ],
         "context": [
@@ -1911,21 +1911,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "d244b84835",
-        "prose_fp": "13c9dc03",
+        "prose_hash": "c0313a721b",
+        "prose_fp": "c21eaf40",
         "question_hash": "848b48cf7d",
         "passage": [
           {
             "hint": "Ninety percent Saar vote",
-            "bullet": "January 1935 handed Hitler a clean legal propaganda win."
+            "bullet": "In January 1935, ninety per cent of Saar voters chose Germany → legally restored rich coalfields to Hitler"
           },
           {
             "hint": "Air force and draft",
-            "bullet": "Following Versailles’s fifteen-year rule."
+            "bullet": "Emboldened by the Saar, Hitler unveiled Göring’s Luftwaffe and conscription in March 1935 → built a 550,000-man army"
           },
           {
             "hint": "Words at Stresa only",
-            "bullet": "Under world monitors, ninety percent voted to rejoin Germany, handing Hitler vital coal."
+            "bullet": "Britain, France, and Italy issued only a verbal protest at April’s Stresa Front → moved zero soldiers"
           }
         ],
         "context": [
@@ -1956,21 +1956,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "6348a485ae",
-        "prose_fp": "6deafaf1",
+        "prose_hash": "7922017667",
+        "prose_fp": "f7c733e7",
         "question_hash": "b7e35056d4",
         "passage": [
           {
             "hint": "Secret June 1935 deal",
-            "bullet": "Just two months after Stresa talks, London signed the Anglo-German Naval Agreement 1935 in June."
+            "bullet": "Britain signed the June 1935 Anglo-German Naval Agreement → kept France and Italy completely in the dark"
           },
           {
             "hint": "Warships and U-boats allowed",
-            "bullet": "Struck in private without telling France or Italy."
+            "bullet": "The 1935 naval pact allowed German warships at 35 per cent → submarines at 45 per cent of British levels"
           },
           {
             "hint": "Stresa Front shattered",
-            "bullet": "It also allowed up to 45 percent of Britain’s submarine strength."
+            "bullet": "Breaking Versailles naval limits alone → infuriated Paris and destroyed the anti-Hitler Stresa Front"
           }
         ],
         "context": [
@@ -2001,21 +2001,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "1b96b1b0ec",
-        "prose_fp": "79ba8af7",
+        "prose_hash": "2911c83cce",
+        "prose_fp": "ea3449f5",
         "question_hash": "c663e9a85c",
         "passage": [
           {
             "hint": "Small force crosses Rhine",
-            "bullet": "On 7 March 1936, Hitler took his boldest gamble: the Remilitarisation of the Rhineland March 1936."
+            "bullet": "On 7 March 1936, Hitler sent 22,000 lightly armed troops into the Rhineland → carried orders to retreat if challenged"
           },
           {
             "hint": "Allies do nothing",
-            "bullet": "Citing a new Franco-Soviet pact while Britain and France watched Abyssinia."
+            "bullet": "Distracted by Abyssinia and elections, France stayed still → Britain called it walking into Germany’s backyard"
           },
           {
             "hint": "Turning point for Hitler",
-            "bullet": "Terrified German generals carried secret orders to pull back fast if French forces fired."
+            "bullet": "Fortifying the Rhine silenced doubting German generals → convinced Hitler that Britain and France would never risk war"
           }
         ],
         "context": [
@@ -2048,21 +2048,21 @@
     "lesson_10": [
       {
         "stage": 1,
-        "prose_hash": "71904b88ee",
-        "prose_fp": "25e2a976",
+        "prose_hash": "b57ca9d9b0",
+        "prose_fp": "81f00891",
         "question_hash": "f688b20177",
         "passage": [
           {
             "hint": "Dictators back Franco",
-            "bullet": "In July 1936."
+            "bullet": "While Britain and France stayed neutral in Spain’s 1936 civil war → Hitler and Mussolini sent troops and aircraft to Franco"
           },
           {
             "hint": "Guernica bombed in 1937",
-            "bullet": "Britain and France kept neutral via a non-interference pact."
+            "bullet": "In April 1937 Germany’s Condor Legion carpet-bombed Guernica → killed hundreds of civilians in an undefended market town"
           },
           {
             "hint": "Terror of air raids",
-            "bullet": "Hitler and Mussolini broke pledges openly, pouring soldiers, tanks."
+            "bullet": "Photos of Guernica horrified London and Paris → fear of city bombing hardened democratic efforts to avoid war"
           }
         ],
         "context": [
@@ -2093,21 +2093,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "a2d0d2cc5a",
-        "prose_fp": "8e745f57",
+        "prose_hash": "b812bb2a72",
+        "prose_fp": "95f93761",
         "question_hash": "59690b74f2",
         "passage": [
           {
             "hint": "Axis formed in 1936",
-            "bullet": "Fighting together in Spain built a tight tie between Hitler and Mussolini."
+            "bullet": "Fighting together in Spain cemented the 1936 Rome-Berlin Axis → united Hitler and Mussolini across Europe"
           },
           {
             "hint": "Global anti-Soviet pact",
-            "bullet": "In autumn 1936, both rulers signed the Rome-Berlin Axis, pledging close policy steps across Europe."
+            "bullet": "Germany, Japan, and Italy joined the Anti-Comintern Pact by November 1937 → aimed against the Soviet Union"
           },
           {
             "hint": "Britain faces three foes",
-            "bullet": "Weeks later, Germany and Japan signed the Anti-Comintern Pact 1936–37 against Soviet Communism."
+            "bullet": "Mussolini dropped his promise to guard Austria → British chiefs warned London could not fight three empires at once"
           }
         ],
         "context": [
@@ -2138,21 +2138,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "da2443d922",
-        "prose_fp": "04e69e09",
+        "prose_hash": "3aeef5c6d2",
+        "prose_fp": "1ef5d0e7",
         "question_hash": "94be1d766d",
         "passage": [
           {
             "hint": "Bullied at Berchtesgaden",
-            "bullet": "With Mussolini now an Axis partner, Hitler turned toward his homeland, Austria, to break Versailles’s union ban."
+            "bullet": "In February 1938 Hitler bullied Chancellor Schuschnigg at Berchtesgaden → forced him to give Austrian police to Nazi Seyss-Inquart"
           },
           {
             "hint": "Sudden independence vote",
-            "bullet": "In February 1938, Hitler called Austrian Chancellor Kurt Schuschnigg to mountain villa Berchtesgaden."
+            "bullet": "On 9 March Schuschnigg gambled on a national plebiscite → asked Austrians whether they wanted to stay independent"
           },
           {
             "hint": "Forced out 11 March",
-            "bullet": "Surrounded by stern German generals."
+            "bullet": "Hitler massed troops on the frontier → abandoned by Britain, France, and Italy, Schuschnigg resigned on 11 March"
           }
         ],
         "context": [
@@ -2183,21 +2183,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "de4c6d50d0",
-        "prose_fp": "bf01ad6a",
+        "prose_hash": "26fa7427d2",
+        "prose_fp": "12febb65",
         "question_hash": "828d82934b",
         "passage": [
           {
             "hint": "Troops roll into Vienna",
-            "bullet": "On 12 March 1938, German forces crossed Austria’s frontier to complete the Anschluss with Austria March 1938."
+            "bullet": "German troops marched into Austria on 12 March 1938 → Gestapo arrested 70,000 opponents and targeted Austrian Jews"
           },
           {
             "hint": "Rigged 99.7% vote",
-            "bullet": "Cheering crowds met Hitler at Heldenplatz."
+            "bullet": "Hitler rigged an April ballot with a giant Ja circle → delivered a 99.7 per cent vote for Anschluss"
           },
           {
             "hint": "Allies offer weak protests",
-            "bullet": "In April, a rigged Nazi ballot delivered a 99."
+            "bullet": "Britain and France sent only polite protests → Hitler gained Austria’s gold reserves, iron ore, and 100,000 soldiers"
           }
         ],
         "context": [
@@ -2224,25 +2224,25 @@
             "stem": "Making only polite protests, Britain and France let Hitler seize Austria’s ____________, iron ore, and ____________ army."
           }
         ],
-        "watch_out": "Do not treat the 99."
+        "watch_out": "Do not treat the 99.7 per cent vote as genuine proof of free support—the ballot was rigged under Gestapo terror."
       },
       {
         "stage": 5,
-        "prose_hash": "728bcf6218",
-        "prose_fp": "2cfcb817",
+        "prose_hash": "b59201cf3d",
+        "prose_fp": "a2c37860",
         "question_hash": "b8cec13b6b",
         "passage": [
           {
             "hint": "Surrounded on three sides",
-            "bullet": "Checking the map after Vienna, Czech President Edvard Beneš knew his country stood in dire peril."
+            "bullet": "Absorbing Austria left democratic Czechoslovakia surrounded on three sides → put its forts and Škoda arms works in danger"
           },
           {
             "hint": "Henlein stirs Sudetenland",
-            "bullet": "Czechoslovakia was Central Europe’s last free democracy, guarded by trained armies, mountain forts."
+            "bullet": "Hitler told local Nazi Konrad Henlein to make endless demands → stirred Sudetenland crisis for three million German speakers"
           },
           {
             "hint": "Treaties risk world war",
-            "bullet": "Hitler lit the Sudetenland Crisis at once."
+            "bullet": "Czechoslovakia held defence treaties with France and the USSR → made a German attack threaten general European war"
           }
         ],
         "context": [
@@ -2269,27 +2269,27 @@
             "stem": "Unlike Austria, Czechoslovakia held mutual defence treaties with ____________ and the ____________, threatening general war."
           }
         ],
-        "watch_out": "Hitler did not really want better rights for Sudeten Germans—he."
+        "watch_out": "Hitler did not really want better rights for Sudeten Germans—he ordered Henlein to block any deal so Germany could invade."
       }
     ],
     "lesson_11": [
       {
         "stage": 1,
-        "prose_hash": "7495013352",
-        "prose_fp": "3f769e37",
+        "prose_hash": "fafac918f4",
+        "prose_fp": "58183c0f",
         "question_hash": "3ae5ba10bc",
         "passage": [
           {
             "hint": "Dread of war bombing",
-            "bullet": "Named British Prime Minister in May 1937, Neville Chamberlain pushed Appeasement—giving Hitler calm concessions to keep peace."
+            "bullet": "Mourning 1918 losses and fearing Guernica-style air raids → British families and Empire Dominions strongly wanted peace"
           },
           {
             "hint": "Buying time to rearm",
-            "bullet": "Weighing arguments for and against needs 1938 eyes."
+            "bullet": "Defence chiefs warned Britain was unready in 1938 → Appeasement bought twelve months for radar, Spitfires, and Hurricanes"
           },
           {
             "hint": "Guilt and fear Stalin",
-            "bullet": "Grieving UK families recalled 1918’s slaughter, Guernica stoked dread of city air raids."
+            "bullet": "Guilt over Versailles and fear of Stalin’s USSR → made many Britons view a strong Germany as useful"
           }
         ],
         "context": [
@@ -2320,21 +2320,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "0aef7debe7",
-        "prose_fp": "d201a540",
+        "prose_hash": "90a08452d7",
+        "prose_fp": "b1a7da34",
         "question_hash": "99a49ffa36",
         "passage": [
           {
             "hint": "Churchill and Eden protest",
-            "bullet": "Blunt critics—including Tory rebel Winston Churchill, Foreign Secretary Anthony Eden who quit in February 1938."
+            "bullet": "Winston Churchill and Anthony Eden pointed to Mein Kampf → warned concessions only convinced Hitler Britain was cowardly"
           },
           {
             "hint": "Germany gained time too",
-            "bullet": "Pointing to Mein Kampf and broken deals."
+            "bullet": "Germany rearmed faster and seized neighbours’ arms works → tore holes in Chamberlain’s claim of buying time"
           },
           {
             "hint": "Rathbone defends honour",
-            "bullet": "Critics also tore into the \"buy time\" claim."
+            "bullet": "MP Eleanor Rathbone campaigned for Czech refugees → warned abandoning democracies broke Britain’s honour and left it isolated"
           }
         ],
         "context": [
@@ -2365,21 +2365,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "a012acd352",
-        "prose_fp": "abede7dc",
+        "prose_hash": "7cb28de096",
+        "prose_fp": "54982cb1",
         "question_hash": "2fc14440fc",
         "passage": [
           {
             "hint": "London prepares for war",
-            "bullet": "By September 1938, the Sudetenland Crisis brought Europe to war’s brink."
+            "bullet": "Londoners dug Hyde Park trenches and fitted gas masks → Chamberlain flew twice to Germany to stop invasion"
           },
           {
             "hint": "Four leaders cut deal",
-            "bullet": "Londoners dug air trenches in Hyde Park and fitted gas masks while Hitler threatened Prague."
+            "bullet": "At September’s Munich Conference, Hitler, Mussolini, Chamberlain, and Daladier → handed the Sudetenland to Germany"
           },
           {
             "hint": "Peace for our time",
-            "bullet": "Hoping to halt war, Chamberlain flew on planes for the first time to Berchtesgaden and Bad Godesberg."
+            "bullet": "Chamberlain flew home to Heston Aerodrome waving Hitler’s signed paper → promised cheering crowds peace for our time"
           }
         ],
         "context": [
@@ -2410,21 +2410,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "91b4b68847",
-        "prose_fp": "a1ae9b69",
+        "prose_hash": "b0c5b5022f",
+        "prose_fp": "180fe21e",
         "question_hash": "2812154d1d",
         "passage": [
           {
             "hint": "Czechs locked outside",
-            "bullet": "Munich’s darkest scandal was the deliberate exclusion of Czechoslovakia and the USSR from the talks."
+            "bullet": "Shut out of the Munich room, President Beneš surrendered the Sudetenland → lost vital mountain forts, railways, and mines"
           },
           {
             "hint": "Stalin snubbed at Munich",
-            "bullet": "Czech envoys sat locked in a Munich hotel while Britain and France carved up their map."
+            "bullet": "Stalin held a defence treaty with Czechoslovakia → Britain and France still barred him from Munich"
           },
           {
             "hint": "Pushing Moscow toward Berlin",
-            "bullet": "Ordered to yield or fight Hitler alone, President Beneš surrendered mountain forts, rail tracks, and coalmines overnight."
+            "bullet": "Stalin suspected Britain wanted Hitler attacking east → began seeking his own deal with Berlin from October 1938"
           }
         ],
         "context": [
@@ -2455,21 +2455,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "cff7eefb38",
-        "prose_fp": "a8bd3553",
+        "prose_hash": "42fe58d0a4",
+        "prose_fp": "b1475e69",
         "question_hash": "f55cbecbd6",
         "passage": [
           {
             "hint": "Tanks enter Prague",
-            "bullet": "Chamberlain’s \"peace for our time\" died inside six months."
+            "bullet": "On 15 March 1939 German tanks occupied Prague → Hitler tore up Munich and seized the huge Škoda arms works"
           },
           {
             "hint": "Zero Versailles excuse",
-            "bullet": "On 15 March 1939."
+            "bullet": "Absorbing non-German Czechs stripped away Hitler’s last Versailles excuse → proved he aimed at conquering Europe"
           },
           {
             "hint": "Britain prepares for war",
-            "bullet": "Without a shot, Hitler tore up his Munich paper, ruled non-German Czechs."
+            "bullet": "Declaring Hitler’s word worthless, Chamberlain ended Appeasement → sped up conscription and war plans to guard Poland"
           }
         ],
         "context": [
@@ -2502,21 +2502,21 @@
     "lesson_12": [
       {
         "stage": 1,
-        "prose_hash": "3788844cd1",
-        "prose_fp": "4f5d6e89",
+        "prose_hash": "2b4cbd0028",
+        "prose_fp": "6457dfd0",
         "question_hash": "86224a95dc",
         "passage": [
           {
             "hint": "Guarantee to Poland",
-            "bullet": "Stung by Prague’s fall, Chamberlain drew a sharp red line."
+            "bullet": "On 31 March 1939 Britain and France pledged to defend Poland → yet sat too far away to help fast"
           },
           {
             "hint": "Slow Western talks",
-            "bullet": "On 31 March 1939."
+            "bullet": "Chamberlain distrusted Communism and sent low-ranking officials slowly by boat → stalled Moscow talks without signing powers"
           },
           {
             "hint": "Poland bars Soviet troops",
-            "bullet": "Geography stayed bleak."
+            "bullet": "Poland refused to let Soviet soldiers cross its land → convinced Stalin to invite Hitler’s minister to Moscow"
           }
         ],
         "context": [
@@ -2547,21 +2547,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "7017788201",
-        "prose_fp": "fe9486ef",
+        "prose_hash": "dc6b4f271c",
+        "prose_fp": "b1ffa710",
         "question_hash": "1616a83395",
         "passage": [
           {
             "hint": "Shocking 1939 alliance",
-            "bullet": "On 23 August 1939."
+            "bullet": "Sworn enemies Nazi Germany and the USSR signed the 23 August 1939 Nazi-Soviet Pact → promised ten years without attacking"
           },
           {
             "hint": "Secret Polish carve-up",
-            "bullet": "Publicly, both pledged ten peaceful years."
+            "bullet": "A secret agreement carved Poland in half → promised Stalin eastern Poland and the Baltic states"
           },
           {
             "hint": "Why both dictators signed",
-            "bullet": "Privately, they signed a ruthless secret Polish partition carving free Poland."
+            "bullet": "Hitler dodged a two-front war → Stalin bought rearmament time after army purges and gained a buffer zone"
           }
         ],
         "context": [
@@ -2588,25 +2588,25 @@
             "stem": "While Hitler dodged a ____________ war, Stalin bought time after Red Army ____________ and gained a western buffer."
           }
         ],
-        "watch_out": "The Nazi-Soviet Pact was not a real friendship—it was a ruthless."
+        "watch_out": "The Nazi-Soviet Pact was not a real friendship—it was a ruthless deal that secretly divided Poland and bought both dictators time."
       },
       {
         "stage": 3,
-        "prose_hash": "516088071b",
-        "prose_fp": "f3316912",
+        "prose_hash": "f668a2c93b",
+        "prose_fp": "cee74c8f",
         "question_hash": "d53d9f654f",
         "passage": [
           {
             "hint": "Fake Gleiwitz attack",
-            "bullet": "Free from Soviet guns, Hitler faked a Polish border raid at Gleiwitz and claimed Danzig."
+            "bullet": "Hitler staged a fake attack at Gleiwitz → launched the invasion of Poland on 1 September 1939"
           },
           {
             "hint": "Lightning war onslaught",
-            "bullet": "At dawn on 1 September 1939, German battleship Schleswig-Holstein shelled Polish guards at Westerplatte in Danzig."
+            "bullet": "Over 1.5 million German troops, tanks, and Stukas → crushed Polish defences in devastating Blitzkrieg attacks"
           },
           {
             "hint": "Soviet strike from east",
-            "bullet": "Over 1."
+            "bullet": "Stalin sent the Red Army into eastern Poland on 17 September → trapped brave Polish defenders from two sides"
           }
         ],
         "context": [
@@ -2633,25 +2633,25 @@
             "stem": "Polish troops fought bravely until Joseph ____________ sent the Red Army into eastern Poland on ____________."
           }
         ],
-        "watch_out": "Poland was invaded by both dictators in September 1939—Germany from west on 1 September."
+        "watch_out": "Poland was invaded by both dictators in September 1939—Germany from west on 1 September, Russia from east on 17 September."
       },
       {
         "stage": 4,
-        "prose_hash": "966983139a",
-        "prose_fp": "3932e9ab",
+        "prose_hash": "f9f6a37228",
+        "prose_fp": "734fcf40",
         "question_hash": "ddfb5debac",
         "passage": [
           {
             "hint": "Eleven oclock deadline",
-            "bullet": "This time Hitler misread Britain completely."
+            "bullet": "When Hitler ignored Britain’s eleven o’clock Sunday ultimatum → Neville Chamberlain declared war over BBC radio on 3 September 1939"
           },
           {
             "hint": "France follows Britain",
-            "bullet": "As furious MPs demanded action."
+            "bullet": "France declared war hours later → left a stunned Hitler asking Ribbentrop what to do next"
           },
           {
             "hint": "Churchill returns to Cabinet",
-            "bullet": "Receiving zero reply, Chamberlain told BBC radio at 11."
+            "bullet": "Chamberlain brought anti-appeaser Winston Churchill back → made him First Lord of the Admiralty"
           }
         ],
         "context": [
@@ -2682,21 +2682,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "beb9273fc6",
-        "prose_fp": "54935c61",
+        "prose_hash": "567022715c",
+        "prose_fp": "80a36994",
         "question_hash": "b9587fd3d6",
         "passage": [
           {
             "hint": "Long-term 1920s roots",
-            "bullet": "Looking back from 1918 to 1939, historians link five joined causes behind World War Two."
+            "bullet": "Versailles left Germany bitter → 1929 Depression and League failures in Manchuria and Abyssinia broke collective security"
           },
           {
             "hint": "Short-term missteps",
-            "bullet": "Roots lay in a flawed Versailles leaving Germany whole yet resentful."
+            "bullet": "Appeasement sacrificed Czechoslovakia → Stalin’s August 1939 Nazi-Soviet Pact gave Germany a green light for Poland"
           },
           {
             "hint": "Hitler driving ambition",
-            "bullet": "The 1929 Great Depression wrecked trade, before Manchuria and Abyssinia proved Geneva’s collective safety lay dead."
+            "bullet": "Without Hitler’s determination to tear up Versailles and conquer Lebensraum → those crises would not have sparked global war"
           }
         ],
         "context": [

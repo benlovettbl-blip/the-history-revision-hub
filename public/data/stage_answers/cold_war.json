@@ -4,20 +4,20 @@
     "lesson_1": [
       {
         "stage": 1,
-        "prose_hash": "ad54a645d0",
+        "prose_hash": "3aa90d9fd5",
         "question_hash": "343567aeb7",
         "passage": [
           {
             "hint": "1918 Allied troops",
-            "bullet": "Mistrust between Moscow and the West began long before 1945."
+            "bullet": "After Russia’s 1917 revolution, Britain, France, and America backed anti-Bolshevik White armies → left deep distrust"
           },
           {
             "hint": "US free-market system",
-            "bullet": "In 1917, Russia's Bolshevik rise brought Vladimir Lenin's rule to power."
+            "bullet": "America championed free-market capitalism → private owners ran businesses for profit"
           },
           {
             "hint": "Soviet state planning",
-            "bullet": "Next year, Britain, France, and the US sent troops to Russian ports to aid White armies against Lenin."
+            "bullet": "Soviet command socialism ended private ownership → Moscow planners controlled every factory, farm, and bank"
           }
         ],
         "context": [
@@ -45,24 +45,24 @@
           }
         ],
         "watch_out": "Cold War rivalry did not begin in 1945. Deep distrust stretched back to Russia’s 1917 revolution and the 1918 Allied intervention.",
-        "prose_fp": "23d5aff3"
+        "prose_fp": "7c2ac6f3"
       },
       {
         "stage": 2,
-        "prose_hash": "3fe3ca2acc",
+        "prose_hash": "6d78c9e231",
         "question_hash": "f252a40b5c",
         "passage": [
           {
             "hint": "US free elections",
-            "bullet": "Inside Soviet polling halls, voters got a single paper listing state-picked names under police watch."
+            "bullet": "The United States was a liberal democracy → guaranteed multi-party elections, independent courts, and an uncensored press"
           },
           {
             "hint": "Soviet one-party rule",
-            "bullet": "In contrast, the United States was a free multi-party democracy with fair courts and an open press."
+            "bullet": "The Communist Party ruled the USSR alone → voters got one approved candidate while secret police watched"
           },
           {
             "hint": "Clashing views",
-            "bullet": "Western crowds viewed permanent one-party control as harsh tyranny."
+            "bullet": "Western voters saw one-party rule as tyranny → Soviet leaders called Western democracy a trick for rich owners"
           }
         ],
         "context": [
@@ -90,24 +90,24 @@
           }
         ],
         "watch_out": "Soviet citizens did go to voting halls, so do not say there were zero elections. The catch was that only Communist Party candidates appeared on the ballot.",
-        "prose_fp": "34c73bd3"
+        "prose_fp": "66a1f92a"
       },
       {
         "stage": 3,
-        "prose_hash": "4099bdb5a4",
+        "prose_hash": "b4061f84d4",
         "question_hash": "ab69485fd0",
         "passage": [
           {
             "hint": "1938 Munich betrayal",
-            "bullet": "Talks before 1945 soured trust even more."
+            "bullet": "Britain and France gave Czech land to Hitler without inviting Stalin → convinced Moscow they steered Hitler east"
           },
           {
             "hint": "1939 Nazi-Soviet Pact",
-            "bullet": "In September 1938, Britain and France signed the Munich pact handing Czech border lands to Hitler without asking Joseph Stalin."
+            "bullet": "Stalin signed a shock deal with Hitler in August 1939 → stunned Western democracies"
           },
           {
             "hint": "Dividing Poland",
-            "bullet": "That policy of Western appeasement led Stalin to think London and Paris wanted Nazi armies to march east toward Russia."
+            "bullet": "Secret clauses split Poland in half and sent Soviet oil and grain to Germany → left lasting bitterness"
           }
         ],
         "context": [
@@ -135,22 +135,22 @@
           }
         ],
         "watch_out": "Blame ran both ways before the war. Stalin distrusted the West over 1938 Munich, while the West distrusted Stalin over the 1939 Nazi-Soviet Pact.",
-        "prose_fp": "db995ccc"
+        "prose_fp": "95bf3967"
       },
       {
         "stage": 4,
         "passage": [
           {
             "hint": "1945 atomic monopoly",
-            "bullet": "Before dawn on 16 July 1945 in New Mexico, US teams set off the world's first nuclear test at Alamogordo."
+            "bullet": "Bombing Hiroshima and Nagasaki in August 1945 → gave President Truman a temporary US nuclear monopoly"
           },
           {
             "hint": "Stalin’s reaction",
-            "bullet": "Weeks later in August 1945, President Harry S."
+            "bullet": "Stalin viewed America’s bomb as atomic blackmail → refused to back down in post-war Europe"
           },
           {
             "hint": "Soviet bomb race",
-            "bullet": "Truman dropped atom bombs on Japanese cities Hiroshima and Nagasaki."
+            "bullet": "Stalin ordered Soviet physicists to build an atom bomb fast → sparked a dangerous superpower arms race"
           }
         ],
         "context": [
@@ -178,26 +178,26 @@
           }
         ],
         "watch_out": "America’s nuclear monopoly did not last long. It ended just four years later when the USSR tested its own atomic bomb in 1949.",
-        "prose_hash": "02e0911af0",
-        "prose_fp": "e7a68727",
+        "prose_hash": "7a962dcd94",
+        "prose_fp": "a175d301",
         "question_hash": "8318d73351"
       },
       {
         "stage": 5,
-        "prose_hash": "45d9ac87cb",
+        "prose_hash": "e799a763e0",
         "question_hash": "0f777ffc19",
         "passage": [
           {
             "hint": "Ruined European powers",
-            "bullet": "By late 1945, bombed cities and tired old empires left a wide power gap across central Europe."
+            "bullet": "Bombed cities and exhausted empires left a huge power vacuum across Central Europe → only two superpowers stood strong"
           },
           {
             "hint": "Two-sided rivalry",
-            "bullet": "Along the River Elbe in Germany, US and Soviet troops shook hands, yet generals watched each other with cold doubt."
+            "bullet": "World politics split into a tense bipolar rivalry → each capital read the other’s defence moves as attack plans"
           },
           {
             "hint": "Fear of nuclear war",
-            "bullet": "Every border move by one side looked like an attack plan to the other."
+            "bullet": "Total nuclear destruction risked wiping out both sides → kept rivalry cold rather than an all-out shooting war"
           }
         ],
         "context": [
@@ -225,7 +225,7 @@
           }
         ],
         "watch_out": "Europe’s 1945 power vacuum happened because Britain, France, and Germany were exhausted by war, leaving the USA and USSR face to face.",
-        "prose_fp": "66636358"
+        "prose_fp": "112302cc"
       }
     ],
     "lesson_2": [
@@ -234,15 +234,15 @@
         "passage": [
           {
             "hint": "Four-zone Germany",
-            "bullet": "In February 1945, US President Franklin D."
+            "bullet": "The Big Three agreed to divide defeated Germany and Berlin → created four occupation zones"
           },
           {
             "hint": "United Nations pledge",
-            "bullet": "Roosevelt, British leader Winston Churchill, and Joseph Stalin met at the Livadia Palace in Yalta."
+            "bullet": "Stalin agreed to join the new United Nations → kept hopes alive for post-war peace"
           },
           {
             "hint": "War against Japan",
-            "bullet": "Called the \"Big Three\", the allies stayed warm since Hitler still fought on."
+            "bullet": "Stalin promised to join the war against Japan after Germany fell → met Roosevelt’s key goal in Asia"
           }
         ],
         "context": [
@@ -270,8 +270,8 @@
           }
         ],
         "watch_out": "Yalta happened in February 1945 before Nazi Germany surrendered. Do not mix up its calmer deals with the tense Potsdam summit in July.",
-        "prose_hash": "96cb6de903",
-        "prose_fp": "c0d6f362",
+        "prose_hash": "f15102d3ca",
+        "prose_fp": "bfabafbc",
         "question_hash": "5c3c6ad52f"
       },
       {
@@ -279,15 +279,15 @@
         "passage": [
           {
             "hint": "Soviet buffer zone",
-            "bullet": "Behind Yalta's warm smiles, fierce fights over Poland cracked trust."
+            "bullet": "After 27 million Soviet wartime deaths → Stalin demanded a friendly Polish buffer zone against future invasions"
           },
           {
             "hint": "Rival Polish leaders",
-            "bullet": "Britain had gone to war in 1939 to save free Poland and backed the exiled London Poles."
+            "bullet": "Britain backed the democratic London Poles → Stalin backed the communist Lublin government instead"
           },
           {
             "hint": "Arresting democrats",
-            "bullet": "Stalin pointed to Russia's 27 million war dead and asked for a safe Polish buffer zone against fresh attacks."
+            "bullet": "Stalin signed the Declaration on Liberated Europe yet arrested sixteen non-communist Polish leaders → broke Western trust"
           }
         ],
         "context": [
@@ -315,26 +315,26 @@
           }
         ],
         "watch_out": "The London Poles were democratic exiles in Britain. The Lublin Poles were pro-Soviet communists backed by Stalin.",
-        "prose_hash": "6f53bbbc25",
-        "prose_fp": "baec9d24",
+        "prose_hash": "1eb46b5709",
+        "prose_fp": "054c4d64",
         "question_hash": "08a3b9fab4"
       },
       {
         "stage": 3,
-        "prose_hash": "e1ad2bc785",
+        "prose_hash": "b4a4acc886",
         "question_hash": "f787dc9135",
         "passage": [
           {
             "hint": "Truman replaces Roosevelt",
-            "bullet": "After Roosevelt died in April 1945, blunt Vice President Harry S."
+            "bullet": "Roosevelt died in April 1945 → plain-speaking Harry S. Truman took a far tougher line against communism"
           },
           {
             "hint": "Attlee replaces Churchill",
-            "bullet": "Truman took charge with a much harder stance against Moscow."
+            "bullet": "Labour’s Clement Attlee replaced Churchill midway through Potsdam → left Stalin facing two new Western leaders"
           },
           {
             "hint": "Common enemy gone",
-            "bullet": "Days later, Truman snapped at Soviet Foreign Minister Molotov over broken Polish pledges."
+            "bullet": "With Hitler dead by July 1945 → wartime unity quickly turned into open superpower rivalry"
           }
         ],
         "context": [
@@ -362,22 +362,22 @@
           }
         ],
         "watch_out": "Only Stalin attended both Yalta and Potsdam from start to finish. Roosevelt died in April, and Attlee replaced Churchill midway through Potsdam.",
-        "prose_fp": "d46eab58"
+        "prose_fp": "b9b44926"
       },
       {
         "stage": 4,
         "passage": [
           {
             "hint": "Trinity test success",
-            "bullet": "On 16 July 1945, a secret note told Harry S."
+            "bullet": "News of the 16 July Trinity atomic test → gave Truman confidence to take a tougher line with Stalin"
           },
           {
             "hint": "Truman’s casual hint",
-            "bullet": "Truman that the Trinity atom test had worked in New Mexico."
+            "bullet": "On 24 July Truman mentioned a new weapon of unusual destructive force → aimed to pressure Moscow"
           },
           {
             "hint": "Spies and suspicion",
-            "bullet": "Joseph Stalin stood as the sole original Big Three leader left at Potsdam."
+            "bullet": "Soviet spies had already told Stalin about the bomb → Western secrecy convinced Stalin Washington planned to bully him"
           }
         ],
         "context": [
@@ -405,8 +405,8 @@
           }
         ],
         "watch_out": "Stalin stayed calm at Potsdam not because he missed Truman’s hint. Soviet spies inside America’s bomb project had already briefed him.",
-        "prose_hash": "6e20b5b97f",
-        "prose_fp": "a3ab3ce4",
+        "prose_hash": "18a7d4e4a5",
+        "prose_fp": "28e738ec",
         "question_hash": "e4012cc61f"
       },
       {
@@ -414,15 +414,15 @@
         "passage": [
           {
             "hint": "Stalin’s war bill",
-            "bullet": "Across east Germany in summer 1945, Soviet crews tore up mills and rail tracks to ship home as war payback, or reparations."
+            "bullet": "After Nazi invasion ruined western Russia → Stalin demanded $20 billion in reparations, with half for the USSR"
           },
           {
             "hint": "1919 Weimar lesson",
-            "bullet": "With western Russia wrecked by Nazis, Stalin sought $20 billion in German payback, half for the USSR."
+            "bullet": "Truman and Attlee remembered harsh 1919 reparations wrecking Weimar Germany → refused to cripple German recovery"
           },
           {
             "hint": "Split by zone",
-            "bullet": "Truman and Attlee said no, recalling how heavy debts had broken Weimar Germany after 1919."
+            "bullet": "Each power took reparations from its own zone → split Germany’s economy and ended the Grand Alliance"
           }
         ],
         "context": [
@@ -450,8 +450,8 @@
           }
         ],
         "watch_out": "Potsdam did not create two separate German countries right away. It split reparations by zone, setting up the 1949 divide.",
-        "prose_hash": "ac18eb3565",
-        "prose_fp": "33e321b3",
+        "prose_hash": "229eed9f38",
+        "prose_fp": "3df73960",
         "question_hash": "88708d9bf3"
       }
     ],
@@ -461,15 +461,15 @@
         "passage": [
           {
             "hint": "Salami tactics",
-            "bullet": "From 1945 to 1947, Hungarian communist chief Rákosi boasted of cutting down democratic rivals slice by slice using \"salami tactics\"."
+            "bullet": "Communists used rigged votes and secret police arrests → removed rival parties slice by slice across Eastern Europe"
           },
           {
             "hint": "Fulton warning",
-            "bullet": "Through rigged polls and secret police raids, Stalin set up loyal puppet states in Poland, Romania, Bulgaria, Hungary, and Albania."
+            "bullet": "Churchill warned at Fulton in March 1946 that an \"iron curtain\" divided Europe → exposed Soviet satellite rule"
           },
           {
             "hint": "Stalin’s angry reply",
-            "bullet": "Free election pledges lay dead."
+            "bullet": "Stalin attacked Churchill in Soviet newspapers as a Hitler-like warmonger → turned wartime allies into open rivals"
           }
         ],
         "context": [
@@ -497,26 +497,26 @@
           }
         ],
         "watch_out": "Churchill’s 1946 Iron Curtain was a political border dividing Europe, not the brick-and-concrete Berlin Wall built in 1961.",
-        "prose_hash": "de2173ab42",
-        "prose_fp": "d9925257",
+        "prose_hash": "a568d55828",
+        "prose_fp": "3433e570",
         "question_hash": "ce3cd3a480"
       },
       {
         "stage": 2,
-        "prose_hash": "f1395edae0",
+        "prose_hash": "ba360e29d4",
         "question_hash": "05ac766e14",
         "passage": [
           {
             "hint": "Truman Doctrine",
-            "bullet": "Early in 1947, broke Britain told Washington it could no longer aid Greece and Turkey against rebel communists."
+            "bullet": "On 12 March 1947 Truman pledged money and arms to threatened free nations → launched US containment against communism"
           },
           {
             "hint": "Fighting poverty",
-            "bullet": "On 12 March 1947, Truman shared his Truman Doctrine with Congress."
+            "bullet": "Truman believed hunger and despair fed communism → saw economic recovery as vital defence"
           },
           {
             "hint": "Marshall Plan aid",
-            "bullet": "Offering cash and guns to threatened free states, America chose containment to block communism from spreading."
+            "bullet": "George Marshall launched over $13 billion in economic aid in June 1947 → revived Western European trade and jobs"
           }
         ],
         "context": [
@@ -544,24 +544,24 @@
           }
         ],
         "watch_out": "Containment did not mean invading Eastern Europe to remove communism. It meant stopping communism from spreading into any new countries.",
-        "prose_fp": "9d1d1e1c"
+        "prose_fp": "550c5f77"
       },
       {
         "stage": 3,
-        "prose_hash": "0b2c13f6d0",
+        "prose_hash": "c1201eddc1",
         "question_hash": "c9cf394a9b",
         "passage": [
           {
             "hint": "Banning Marshall Aid",
-            "bullet": "When Polish and Czech leaders looked closely at Marshall's aid offer in 1947, Stalin barred them from taking a cent."
+            "bullet": "Stalin blocked Poland and Czechoslovakia from Marshall Aid → called it American economic imperialism"
           },
           {
             "hint": "Cominform control",
-            "bullet": "He slammed US cash as a trick to buy control of Europe."
+            "bullet": "In September 1947 Stalin set up Cominform → kept Eastern European communist parties strictly obedient to Moscow"
           },
           {
             "hint": "1948 Prague Coup",
-            "bullet": "In September 1947, he formed Cominform to lock eastern parties tightly under Moscow's line."
+            "bullet": "Armed Czech communists seized power in February 1948 and Jan Masaryk died → ended Eastern Europe’s last democracy"
           }
         ],
         "context": [
@@ -589,22 +589,22 @@
           }
         ],
         "watch_out": "Stalin’s 1948 Prague Coup backfired in Washington. Shock at Czechoslovakia’s fall convinced the US Congress to approve full Marshall Aid.",
-        "prose_fp": "68fd4eaf"
+        "prose_fp": "4f8a319f"
       },
       {
         "stage": 4,
         "passage": [
           {
             "hint": "New Western currency",
-            "bullet": "In June 1948, Britain, France."
+            "bullet": "Creating Trizonia and launching the Deutsche Mark in June 1948 → alarmed Stalin into blockading West Berlin"
           },
           {
             "hint": "Cutting land routes",
-            "bullet": "Fearing a strong West Germany, Stalin tried to starve the Allies out of West Berlin deep inside his zone."
+            "bullet": "On 24 June 1948 Stalin cut all road, rail, and canal links → tried to starve the Allies out"
           },
           {
             "hint": "324-day airlift",
-            "bullet": "On 24 June 1948, his blockade cut every road, rail, and canal link into the city."
+            "bullet": "Operation Vittles flew in 2.3 million tons of food and coal → beat Stalin peacefully by May 1949"
           }
         ],
         "context": [
@@ -632,8 +632,8 @@
           }
         ],
         "watch_out": "The 1948–49 Berlin Blockade cut road, rail, and canal links. Do not confuse it with the concrete Berlin Wall built in 1961.",
-        "prose_hash": "b2b1d64e4d",
-        "prose_fp": "696cc176",
+        "prose_hash": "1e98d13cd0",
+        "prose_fp": "840ad8a6",
         "question_hash": "3838ef8a14"
       },
       {
@@ -641,15 +641,15 @@
         "passage": [
           {
             "hint": "Two German states",
-            "bullet": "Stalin's failed Berlin blockade turned Germany's four zones into two armed states in 1949."
+            "bullet": "In 1949 the occupation zones split into two countries → democratic West Germany and communist East Germany"
           },
           {
             "hint": "NATO formed",
-            "bullet": "In May, the western zones became the democratic Federal Republic of Germany FRG, West Germany with Bonn as its capital."
+            "bullet": "Twelve Western nations founded NATO in April 1949 → promised joint defence against any Soviet attack"
           },
           {
             "hint": "1955 Warsaw Pact",
-            "bullet": "That October, Moscow formed the communist German Democratic Republic GDR, East Germany."
+            "bullet": "When West Germany joined NATO in 1955 → Moscow answered with its own rival alliance, the Warsaw Pact"
           }
         ],
         "context": [
@@ -677,8 +677,8 @@
           }
         ],
         "watch_out": "NATO formed in 1949 during the Berlin Blockade. The Soviet Warsaw Pact formed six years later in 1955 after West Germany joined NATO.",
-        "prose_hash": "5528c3431d",
-        "prose_fp": "a7023015",
+        "prose_hash": "c8e4b37bc9",
+        "prose_fp": "e0725fb5",
         "question_hash": "8f2c57602d"
       }
     ],
@@ -688,15 +688,15 @@
         "passage": [
           {
             "hint": "Trade ban",
-            "bullet": "In January 1959, young rebel Fidel Castro threw out US-backed ruler Fulgencio Batista in Cuba, just ninety miles off Florida."
+            "bullet": "Castro took state control of US sugar and oil firms → Washington’s trade ban drove Cuba to Soviet aid"
           },
           {
             "hint": "Bay of Pigs failure",
-            "bullet": "When Castro took over American sugar fields, oil plants, and phone lines, Washington froze Cuban trade."
+            "bullet": "Castro’s troops crushed the CIA-backed landing of 1,400 exiles in three days → embarrassed President Kennedy"
           },
           {
             "hint": "Asking Moscow",
-            "bullet": "Castro turned to Soviet chief Nikita Khrushchev, swapping sugar for Russian oil and arms."
+            "bullet": "Fearing a full American invasion after April 1961 → Castro asked Khrushchev for Soviet military protection"
           }
         ],
         "context": [
@@ -724,26 +724,26 @@
           }
         ],
         "watch_out": "The April 1961 Bay of Pigs landing used CIA-trained Cuban exiles, not regular US Army combat troops.",
-        "prose_hash": "e30f6fe0a7",
-        "prose_fp": "45471dbd",
+        "prose_hash": "8a39e1308c",
+        "prose_fp": "44f60196",
         "question_hash": "0b6270874e"
       },
       {
         "stage": 2,
-        "prose_hash": "67f088937e",
+        "prose_hash": "b62254d515",
         "question_hash": "039af74a4e",
         "passage": [
           {
             "hint": "Secret missile shipments",
-            "bullet": "In summer 1962, Nikita Khrushchev secretly shipped 40,000 troops and nuclear rockets to Cuba in Operation Anadyr."
+            "bullet": "In summer 1962 Khrushchev secretly shipped 40,000 troops and nuclear missiles to Cuba under Operation Anadyr"
           },
           {
             "hint": "Balancing US power",
-            "bullet": "The US then held a huge 17-to-1 lead in long-range nuclear bombs and kept Jupiter rockets in Turkey beside Russia's border."
+            "bullet": "America held a 17-to-1 warhead lead and Jupiter missiles in Turkey → Cuban missiles shielded Castro and balanced US power"
           },
           {
             "hint": "U-2 spy photos",
-            "bullet": "Putting rockets in Cuba guarded Castro and levelled the score fast."
+            "bullet": "On 14 October Major Richard Heyser photographed launch pads at San Cristóbal → missiles could hit US cities in minutes"
           }
         ],
         "context": [
@@ -771,24 +771,24 @@
           }
         ],
         "watch_out": "Khrushchev did not send missiles to Cuba purely to start a war. He wanted to protect Castro and balance American Jupiter missiles in Turkey.",
-        "prose_fp": "d8f7bed4"
+        "prose_fp": "76c6dba0"
       },
       {
         "stage": 3,
-        "prose_hash": "37dd636af4",
+        "prose_hash": "ea1a0fbb8f",
         "question_hash": "6b8bd3a188",
         "passage": [
           {
             "hint": "ExComm debate",
-            "bullet": "From 16 October 1962, Kennedy met daily with his twelve-man team, ExComm."
+            "bullet": "Kennedy met his twelve-member ExComm team from 16 October → military chiefs urged airstrikes and an invasion"
           },
           {
             "hint": "Avoiding escalation",
-            "bullet": "Top generals urged sharp air strikes and an all-out landing before Cuban pads worked."
+            "bullet": "Kennedy rejected air raids → feared killing Russian crews would spark a Soviet attack on West Berlin"
           },
           {
             "hint": "Naval quarantine",
-            "bullet": "Kennedy said no, fearing bombs would kill Russian crews and spark a Soviet thrust against West Berlin."
+            "bullet": "On 22 October he ordered a US Navy \"quarantine\" stopping weapon ships → avoided declaring war while moving to DEFCON 2"
           }
         ],
         "context": [
@@ -816,22 +816,22 @@
           }
         ],
         "watch_out": "Kennedy called the naval blockade a \"quarantine\" on purpose. Under international law, a blockade counted as an act of war.",
-        "prose_fp": "de206d83"
+        "prose_fp": "c5af18f3"
       },
       {
         "stage": 4,
         "passage": [
           {
             "hint": "Black Saturday restraint",
-            "bullet": "Tension peaked on \"Black Saturday\", 27 October 1962, when a U-2 spy plane was shot down over Cuba."
+            "bullet": "After a U-2 shoot-down on 27 October, Vasili Arkhipov blocked a nuclear torpedo on submarine B-59 → averted war"
           },
           {
             "hint": "Public Cuba pledge",
-            "bullet": "Below the waves, US warships dropped test blasts above Soviet submarine B-59, whose trapped skipper readied a nuclear torpedo."
+            "bullet": "Khrushchev removed Soviet missiles under UN checks → won America’s public promise never to invade Cuba"
           },
           {
             "hint": "Secret Turkey trade",
-            "bullet": "Second officer Vasili Arkhipov calmly refused, saving the world from accidental war."
+            "bullet": "Robert Kennedy privately promised Ambassador Dobrynin to withdraw US Jupiter missiles from Turkey → sealed peace"
           }
         ],
         "context": [
@@ -859,8 +859,8 @@
           }
         ],
         "watch_out": "The crisis did not end in a one-sided Soviet surrender. Kennedy secretly traded US Jupiter missiles in Turkey to secure peace.",
-        "prose_hash": "90e7730095",
-        "prose_fp": "79591132",
+        "prose_hash": "20efc21377",
+        "prose_fp": "334a1dcc",
         "question_hash": "f45df32f23"
       },
       {
@@ -868,15 +868,15 @@
         "passage": [
           {
             "hint": "Direct teletype link",
-            "bullet": "Across those Cuban Missile Crisis days at DEFCON 2, urgent notes between Moscow and Washington took long hours to decode and pass."
+            "bullet": "In June 1963 Washington and Moscow installed a direct \"hotline\" → replaced slow decoded messages during crises"
           },
           {
             "hint": "Test Ban Treaty",
-            "bullet": "Shaken by how close both sides had come to total death, leaders moved to fix slow links."
+            "bullet": "August 1963’s Partial Test Ban Treaty outlawed nuclear blasts in the air, sea, and space → cut fallout"
           },
           {
             "hint": "Stepping back",
-            "bullet": "In June 1963, both capitals wired a direct hotline phone link for instant crisis talks."
+            "bullet": "Coming within one step of nuclear war at DEFCON 2 → pushed both superpowers toward calmer restraint"
           }
         ],
         "context": [
@@ -904,28 +904,28 @@
           }
         ],
         "watch_out": "The 1963 hotline was a fast teletype text link, not a red telephone. Also, underground nuclear tests were still allowed.",
-        "prose_hash": "a09fc4d28a",
-        "prose_fp": "bbdf741c",
+        "prose_hash": "32bd9858d0",
+        "prose_fp": "3c65457a",
         "question_hash": "46874899a4"
       }
     ],
     "lesson_5": [
       {
         "stage": 1,
-        "prose_hash": "bb5a216f00",
+        "prose_hash": "88c66ff602",
         "question_hash": "3b367eebc3",
         "passage": [
           {
             "hint": "Two 1949 shocks",
-            "bullet": "Two late-1949 shocks turned the Cold War worldwide: Moscow's first atom test RDS-1 and Mao Zedong's victory in China."
+            "bullet": "The Soviet atomic bomb test and Mao Zedong’s communist victory in China → turned the Cold War global"
           },
           {
             "hint": "NSC-68 spending",
-            "bullet": "Beating Chiang Kai-shek in civil war, Mao stood in Beijing in October 1949 to launch the People's Republic of China."
+            "bullet": "Early 1950 secret paper NSC-68 urged Truman to quadruple US defence spending → prepared America to fight worldwide"
           },
           {
             "hint": "Domino Theory",
-            "bullet": "Early in 1950, top-secret US paper NSC-68 urged Truman to grow US arms spending fourfold worldwide."
+            "bullet": "US leaders feared if one Asian nation fell to communism → neighbours would topple like falling dominoes"
           }
         ],
         "context": [
@@ -953,22 +953,22 @@
           }
         ],
         "watch_out": "NSC-68 was a secret US strategy paper, not a treaty. It pushed America from European aid to huge global military spending.",
-        "prose_fp": "2ef7f369"
+        "prose_fp": "0d94e37b"
       },
       {
         "stage": 2,
         "passage": [
           {
             "hint": "June 1950 invasion",
-            "bullet": "Since 1945, Korea had split along the 38th Parallel into a communist North and US-backed South."
+            "bullet": "Kim Il-sung’s Soviet-armed North Korean army crossed the 38th Parallel → pinned defenders around Pusan"
           },
           {
             "hint": "Inchon and China",
-            "bullet": "On 25 June 1950, northern chief Kim Il-sung sent Soviet-supplied tanks south, starting a bitter proxy war."
+            "bullet": "MacArthur’s bold Inchon sea landing drove north near China’s border → provoked a huge Chinese counter-attack"
           },
           {
             "hint": "1953 armistice",
-            "bullet": "Northern forces swept through Seoul and penned defenders around Pusan."
+            "bullet": "Over three million people died by July 1953 → ended in stalemate along the 38th Parallel Demilitarised Zone"
           }
         ],
         "context": [
@@ -996,8 +996,8 @@
           }
         ],
         "watch_out": "The Korean War ended with a 1953 ceasefire along the Demilitarised Zone, not a final peace treaty.",
-        "prose_hash": "cffa1a56a4",
-        "prose_fp": "2b2b42e7",
+        "prose_hash": "99eb44d833",
+        "prose_fp": "a7cec262",
         "question_hash": "cbe718bc95"
       },
       {
@@ -1005,15 +1005,15 @@
         "passage": [
           {
             "hint": "French defeat",
-            "bullet": "In French Indochina, nationalist leader Ho Chi Minh led Viet Minh rebels fighting French rule."
+            "bullet": "Ho Chi Minh’s Viet Minh beat France at Dien Bien Phu in May 1954 → Geneva Accords split Vietnam"
           },
           {
             "hint": "Cancelled vote",
-            "bullet": "Hauling heavy guns up steep jungle hills by bike, Viet Minh forces beat France at Dien Bien Phu in May 1954."
+            "bullet": "Fearing Ho would win unity elections → America backed an anti-communist government in South Vietnam"
           },
           {
             "hint": "Gulf of Tonkin",
-            "bullet": "Summer's Geneva talks split Vietnam for a time along the 17th parallel."
+            "bullet": "August 1964 naval clashes gave President Johnson sweeping war powers → sent over 500,000 US troops"
           }
         ],
         "context": [
@@ -1041,26 +1041,26 @@
           }
         ],
         "watch_out": "Vietnam was split along the 17th Parallel in 1954. Do not mix it up with Korea’s 38th Parallel.",
-        "prose_hash": "b4a5a22204",
-        "prose_fp": "b0496ad2",
+        "prose_hash": "5ca7bc0d36",
+        "prose_fp": "1793b9e1",
         "question_hash": "25615cdbfe"
       },
       {
         "stage": 4,
-        "prose_hash": "2d3c2ccd84",
+        "prose_hash": "99fabfa097",
         "question_hash": "33061af521",
         "passage": [
           {
             "hint": "Guerrilla ambushes",
-            "bullet": "Across South Vietnam, communist fighters known as the Vietcong fought to topple Saigon's US-backed rule."
+            "bullet": "Vietcong fighters used hidden jungle trails, ambushes, and booby traps → avoided open battles with US armies"
           },
           {
             "hint": "Cu Chi tunnels",
-            "bullet": "Supplied down hidden jungle trails from North Vietnam, guerrillas waged guerrilla warfare with quick raids and deadly traps."
+            "bullet": "Outside Saigon, guerrillas hid inside 250km of hand-dug Cu Chi tunnels → survived heavy American bombing"
           },
           {
             "hint": "Firepower backfires",
-            "bullet": "Near Saigon at Cu Chi, fighters hid inside 250km of hand-dug tunnels."
+            "bullet": "Napalm, Agent Orange, and burned villages angered rural farmers → pushed locals toward the Vietcong while TV shocked Americans"
           }
         ],
         "context": [
@@ -1088,22 +1088,22 @@
           }
         ],
         "watch_out": "Massive US firepower did not win in Vietnam. Bombing villages drove angry farmers to support the Vietcong instead.",
-        "prose_fp": "71183b26"
+        "prose_fp": "4e4f6089"
       },
       {
         "stage": 5,
         "passage": [
           {
             "hint": "1968 Tet shock",
-            "bullet": "During New Year feasts in January 1968, Vietcong squads launched the surprise Tet Offensive across over a hundred southern towns."
+            "bullet": "Surprise Tet attacks hit over a hundred cities → televised US Embassy fighting shattered American public support"
           },
           {
             "hint": "US troop pullout",
-            "bullet": "Even though US troops won back every town, TV footage of fighting inside the US Embassy broke Washington's nerve."
+            "bullet": "Nixon’s Vietnamisation and the 1973 Paris Peace Accords → pulled American combat troops out of Vietnam"
           },
           {
             "hint": "Saigon falls 1975",
-            "bullet": "New President Richard Nixon started Vietnamisation, handing combat back to southern troops."
+            "bullet": "North Vietnamese tanks entered Saigon in April 1975 → proved nuclear firepower could not beat local nationalism"
           }
         ],
         "context": [
@@ -1131,8 +1131,8 @@
           }
         ],
         "watch_out": "The 1968 Tet Offensive was a military defeat for the Vietcong, yet it became a decisive political defeat for Washington.",
-        "prose_hash": "fdecf80e81",
-        "prose_fp": "da10c071",
+        "prose_hash": "5566218f97",
+        "prose_fp": "af106226",
         "question_hash": "9868b5fc30"
       }
     ],
@@ -1142,15 +1142,15 @@
         "passage": [
           {
             "hint": "Brain drain",
-            "bullet": "From 1949 to 1961, over 2."
+            "bullet": "Over 2.7 million East Germans fled west through Berlin → drained doctors, teachers, and engineers"
           },
           {
             "hint": "August 1961 Wall",
-            "bullet": "7 million East Germans left communist rule through open streets into West Berlin."
+            "bullet": "On 13 August 1961 Walter Ulbricht’s guards sealed West Berlin → used barbed wire and concrete walls"
           },
           {
             "hint": "Ruled by fear",
-            "bullet": "East German boss Walter Ulbricht begged Nikita Khrushchev to seal the line and stop losing doctors, teachers, and builders."
+            "bullet": "After 1968 Moscow added the Brezhnev Doctrine → warned Soviet tanks would crush any eastern revolt"
           }
         ],
         "context": [
@@ -1178,8 +1178,8 @@
           }
         ],
         "watch_out": "East Germany built the Berlin Wall to stop its own people escaping west, not to keep Western armies out.",
-        "prose_hash": "10735c3793",
-        "prose_fp": "e25f9126",
+        "prose_hash": "82455a1f65",
+        "prose_fp": "2a9bf698",
         "question_hash": "c74acd339e"
       },
       {
@@ -1187,15 +1187,15 @@
         "passage": [
           {
             "hint": "Failing economy",
-            "bullet": "By 1982, tired Moscow families queued outside bare shops after eighteen slow years under Leonid Brezhnev."
+            "bullet": "Under Brezhnev, farms missed grain targets and factories lagged behind computers → left families queueing at empty shops"
           },
           {
             "hint": "Ten-year Afghan war",
-            "bullet": "State farms missed grain targets and mills trailed Western tech, while keeping up the arms race drained a quarter of Soviet wealth."
+            "bullet": "Invading Afghanistan in December 1979 → trapped Soviet troops in a costly ten-year war against US-armed mujahideen"
           },
           {
             "hint": "Star Wars pressure",
-            "bullet": "Worse struck after Moscow sent troops into Afghanistan in December 1979, bogged down for ten years fighting US-armed mujahideen rebels."
+            "bullet": "Weapons swallowed a quarter of Soviet wealth → Reagan’s \"Star Wars\" space shield stretched Moscow past breaking point"
           }
         ],
         "context": [
@@ -1223,26 +1223,26 @@
           }
         ],
         "watch_out": "Reagan’s \"Star Wars\" shield was never actually built in space. Even the threat of a high-tech race drained Soviet budgets.",
-        "prose_hash": "4393db3b1d",
-        "prose_fp": "64fd589e",
+        "prose_hash": "601065ed07",
+        "prose_fp": "612a31b1",
         "question_hash": "44a58edc61"
       },
       {
         "stage": 3,
-        "prose_hash": "2821665eb3",
+        "prose_hash": "543da39f74",
         "question_hash": "1f18ec9c26",
         "passage": [
           {
             "hint": "Glasnost openness",
-            "bullet": "When fifty-four-year-old Mikhail Gorbachev took power in March 1985, he hoped to mend communism, not end it."
+            "bullet": "In 1985 Gorbachev introduced Glasnost → eased censorship to allow free public debate and honest newspapers"
           },
           {
             "hint": "Perestroika reform",
-            "bullet": "He brought in Glasnost \"openness\", lifting harsh press bans so papers printed honest truths."
+            "bullet": "Perestroika allowed small private businesses → disrupted state supplies and weakened Communist Party control"
           },
           {
             "hint": "Sinatra Doctrine",
-            "bullet": "Beside it came Perestroika \"rebuilding\", letting small private shops open yet disrupting state plans and party grip."
+            "bullet": "Gorbachev scrapped the Brezhnev Doctrine → let Eastern Europe choose its own path without Soviet tanks"
           }
         ],
         "context": [
@@ -1270,22 +1270,22 @@
           }
         ],
         "watch_out": "Gorbachev did not set out to destroy the Soviet Union. He wanted to save communism, but ending censorship and force sped its collapse.",
-        "prose_fp": "9c8c25b0"
+        "prose_fp": "9223ac31"
       },
       {
         "stage": 4,
         "passage": [
           {
             "hint": "Solidarity wins",
-            "bullet": "Peaceful change swept Eastern Europe in June 1989 when Lech Wałęsa's free union Solidarity swept free votes in Poland."
+            "bullet": "Lech Wałęsa’s Solidarity union won free elections in Poland in June 1989 → proved peaceful change worked"
           },
           {
             "hint": "Hungary cuts wire",
-            "bullet": "That September, reform leaders in Hungary cut their border wire with Austria."
+            "bullet": "Hungary opened its border with Austria in September 1989 → let thousands of East Germans escape west"
           },
           {
             "hint": "Live TV blunder",
-            "bullet": "On 9 November 1989."
+            "bullet": "Schabowski’s mistaken 9 November broadcast sent crowds to Berlin checkpoints → guards opened the Wall"
           }
         ],
         "context": [
@@ -1313,8 +1313,8 @@
           }
         ],
         "watch_out": "The Berlin Wall fell in November 1989, but the Soviet Union lasted two more years until December 1991.",
-        "prose_hash": "224770f5d9",
-        "prose_fp": "e76228bb",
+        "prose_hash": "1a8964c301",
+        "prose_fp": "8a0e4b38",
         "question_hash": "abe4b2e2a9"
       },
       {
@@ -1322,15 +1322,15 @@
         "passage": [
           {
             "hint": "August 1991 coup",
-            "bullet": "By 1991, breakaway bids spread across the USSR's fifteen republics from the Baltic states to Ukraine."
+            "bullet": "Hardline plotters put Gorbachev under house arrest in August 1991 → tried to save communist rule"
           },
           {
             "hint": "Yeltsin on a tank",
-            "bullet": "Trying to save hardline rule, plotters launched an August 1991 coup and shut Gorbachev in his summer house."
+            "bullet": "Russian President Boris Yeltsin climbed onto a tank outside parliament → rallied crowds and defeated the plotters"
           },
           {
             "hint": "Christmas Day end",
-            "bullet": "Outside Moscow's parliament, Russian President Boris Yeltsin climbed onto a tank and rallied crowds to break the plot."
+            "bullet": "Fifteen republics broke away → Gorbachev resigned on 25 December 1991 and the Soviet flag came down"
           }
         ],
         "context": [
@@ -1358,28 +1358,28 @@
           }
         ],
         "watch_out": "Hardliners launched the August 1991 coup to save the USSR. Instead, their failure broke Communist Party power and sped up collapse.",
-        "prose_hash": "0fda4aea4d",
-        "prose_fp": "8c571fbc",
+        "prose_hash": "d6070be643",
+        "prose_fp": "fc722cb2",
         "question_hash": "7d596644be"
       }
     ],
     "lesson_7": [
       {
         "stage": 1,
-        "prose_hash": "fd98bc7c5e",
+        "prose_hash": "09eb61ad32",
         "question_hash": "3a6e4181d2",
         "passage": [
           {
             "hint": "Traditional view",
-            "bullet": "From 1945 to 1991, US and Soviet tanks faced off across Berlin without firing one shell in Europe."
+            "bullet": "Traditional historians like John Lewis Gaddis called 1945–1991 the \"Long Peace\" → nuclear deterrence prevented war in Europe"
           },
           {
             "hint": "Too Europe-focused",
-            "bullet": "Because nuclear fear stopped another European world war."
+            "bullet": "Modern global historians call this label Eurocentric → focuses too narrowly on quiet capitals like Paris and Berlin"
           },
           {
             "hint": "Hot proxy wars",
-            "bullet": "Under the modern view, global historians reject that label as too narrow and Eurocentric."
+            "bullet": "Looking beyond Europe reveals deadly proxy conflicts → Washington and Moscow fuelled bloodshed across Asia, Africa, and Latin America"
           }
         ],
         "context": [
@@ -1407,24 +1407,22 @@
           }
         ],
         "watch_out": "The \"Long Peace\" label only fits Europe. Across Asia, Africa, and Latin America, the Cold War brought brutal hot wars.",
-        "prose_fp": "14adaddc"
+        "prose_fp": "7473b24f"
       },
       {
         "stage": 2,
-        "prose_hash": "d0528d0adc",
-        "question_hash": "62fc374c04",
         "passage": [
           {
-            "hint": "twenty million human beings lost",
-            "bullet": "Far from a bloodless contest, hot fighting moved into Asia, Africa, the Middle East, and Latin America."
+            "hint": "Twenty million dead",
+            "bullet": "Over twenty million people died across the Global South → including three million in Korea and two million in Vietnam"
           },
           {
-            "hint": "Post-Colonial Nations & Proxy Armies",
-            "bullet": "Across these lands between 1945 and 1991, over twenty million people died."
+            "hint": "Arming local sides",
+            "bullet": "Competing for regional control, both superpowers armed dictatorships and rebel groups from Angola to Afghanistan"
           },
           {
-            "hint": "Superpower",
-            "bullet": "Heavy bombs and rifles killed three million in Korea and over two million in Vietnam."
+            "hint": "Lasting scars",
+            "bullet": "Even after foreign advisers left → newly independent nations faced ruined villages, refugee camps, and hidden landmines"
           }
         ],
         "context": [
@@ -1439,35 +1437,37 @@
         ],
         "stems": [
           {
-            "badge": "DEFINING FEATURE",
-            "stem": "A central feature of the human cost of proxy war: twenty million dead across four continents was ____________, which led to..."
+            "badge": "HUGE DEATH TOLL",
+            "stem": "Between 1945 and 1991, over ____________ people died across ____________, proving the era was far from bloodless."
           },
           {
-            "badge": "HISTORICAL IMPACT",
-            "stem": "As a consequence of ____________, ____________ changed markedly."
+            "badge": "ARMING RIVALS",
+            "stem": "Competing for regional control, Washington and Moscow supplied weapons to ____________ in nations from..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Connecting this to wider developments in ____________ demonstrates that..."
+            "badge": "LASTING SCARS",
+            "stem": "Long after foreign advisers went home, newly independent countries were left with ____________ and..."
           }
         ],
-        "watch_out": "Proved that for developing nations in the Global South, the Cold War was as devastating and lethal as traditional total warfare.",
-        "prose_fp": "748a12a2"
+        "watch_out": "Superpowers rarely invented local quarrels from scratch. Instead, Washington and Moscow poured modern weapons into post-colonial conflicts.",
+        "prose_hash": "38ca1d43c1",
+        "prose_fp": "01a31244",
+        "question_hash": "62fc374c04"
       },
       {
         "stage": 3,
         "passage": [
           {
             "hint": "CIA secret coups",
-            "bullet": "Beyond open battles, a hidden spy war of espionage raged between America's CIA and Moscow's KGB."
+            "bullet": "CIA agents ran secret coups in 1953 and 1954 → toppled elected governments in Iran and Guatemala"
           },
           {
             "hint": "KGB spy rings",
-            "bullet": "Working below open war, CIA teams backed secret coups in 1953 and 1954 that toppled elected rulers in Iran and Guatemala."
+            "bullet": "Moscow’s KGB ran global spy rings and secret weapon shipments → backed rebel groups overseas"
           },
           {
             "hint": "East German Stasi",
-            "bullet": "Moscow's KGB hit back with global spy rings and secret arms drops to rebels abroad."
+            "bullet": "East Germany’s Stasi kept huge spy files on millions → pressured neighbours to inform on friends and family"
           }
         ],
         "context": [
@@ -1495,26 +1495,26 @@
           }
         ],
         "watch_out": "Do not mix up the KGB and the Stasi. The KGB was the Soviet intelligence agency, while the Stasi was East Germany’s secret police.",
-        "prose_hash": "8519e68722",
-        "prose_fp": "fa639c82",
+        "prose_hash": "4884362766",
+        "prose_fp": "fce590d9",
         "question_hash": "337b9ac731"
       },
       {
         "stage": 4,
-        "prose_hash": "f2189ba8e1",
+        "prose_hash": "f69a28b26f",
         "question_hash": "78c106629f",
         "passage": [
           {
             "hint": "Soviet space firsts",
-            "bullet": "In October 1957, radios worldwide picked up the steady beep of Sputnik 1, the first man-made moon launched by Soviet engineers."
+            "bullet": "Sputnik 1 in 1957 and Yuri Gagarin in 1961 → let Moscow claim a technological lead over capitalism"
           },
           {
             "hint": "American reply",
-            "bullet": "When Yuri Gagarin flew into space in April 1961, Moscow claimed world science leadership."
+            "bullet": "Washington backed NASA to land Apollo 11 on the Moon in July 1969 → later proposed Reagan’s Star Wars shield"
           },
           {
             "hint": "Deadly missile race",
-            "bullet": "Vowing to beat them, Washington built NASA, put astronauts on the Moon on Apollo 11 in July 1969."
+            "bullet": "Space rockets doubled as military tech → drove rapid advances in missiles carrying nuclear warheads"
           }
         ],
         "context": [
@@ -1542,22 +1542,22 @@
           }
         ],
         "watch_out": "The Space Race was not just peaceful science. The same rocket technology built stronger missiles for nuclear warheads.",
-        "prose_fp": "027b58b9"
+        "prose_fp": "6246d82d"
       },
       {
         "stage": 5,
         "passage": [
           {
             "hint": "Collective suicide",
-            "bullet": "From 1953's CIA Operation Ajax against Iran's leader Mossaddegh to Latin America's cruel \"Dirty Wars\", superpower meddling scarred four continents."
+            "bullet": "Mutually Assured Destruction guaranteed massive nuclear retaliation → turned direct US–Soviet war into mutual suicide"
           },
           {
             "hint": "Limits of détente",
-            "bullet": "Open war between the US and USSR stayed blocked only by MAD Mutually Assured Destruction."
+            "bullet": "Calmer 1970s détente slowed missile building → failed to stop proxy wars and covert plots"
           },
           {
             "hint": "Shifted violence",
-            "bullet": "Even during calmer 1970s détente talks that slowed missile counts, both capitals still backed plots and proxy wars abroad."
+            "bullet": "Nuclear fear kept Europe’s border cold for 46 years → pushed superpower violence onto four other continents"
           }
         ],
         "context": [
@@ -1585,8 +1585,8 @@
           }
         ],
         "watch_out": "1970s détente eased nuclear tensions for a time, but it never stopped Cold War spying or proxy wars overseas.",
-        "prose_hash": "1a8e58abc9",
-        "prose_fp": "88fd9854",
+        "prose_hash": "9d8be1ec22",
+        "prose_fp": "1c4e01ec",
         "question_hash": "3d008c8495"
       }
     ]

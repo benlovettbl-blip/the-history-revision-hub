@@ -5,8 +5,8 @@
     "lesson_1_enlistment": [
       {
         "stage": 1,
-        "prose_hash": "b86e423298",
-        "prose_fp": "e272d0bc",
+        "prose_hash": "4c245adcf9",
+        "prose_fp": "0d728f1a",
         "question_hash": "99f096e7ad",
         "passage": [
           {
@@ -50,8 +50,8 @@
       },
       {
         "stage": 2,
-        "prose_hash": "df0cf2d60c",
-        "prose_fp": "a1f6823f",
+        "prose_hash": "f350615672",
+        "prose_fp": "c8bcaafb",
         "question_hash": "fdf001774d",
         "passage": [
           {
@@ -95,8 +95,8 @@
       },
       {
         "stage": 3,
-        "prose_hash": "1716b30feb",
-        "prose_fp": "f2d2aa8e",
+        "prose_hash": "667606dc55",
+        "prose_fp": "46f2d6fa",
         "question_hash": "09ba2da86b",
         "passage": [
           {
@@ -140,8 +140,8 @@
       },
       {
         "stage": 4,
-        "prose_hash": "81204e4a34",
-        "prose_fp": "1efc0911",
+        "prose_hash": "1fae1bffce",
+        "prose_fp": "b01f6a8c",
         "question_hash": "13f74858ba",
         "passage": [
           {
@@ -185,8 +185,8 @@
       },
       {
         "stage": 5,
-        "prose_hash": "1a58012ff4",
-        "prose_fp": "82fb9cbd",
+        "prose_hash": "d869bfca98",
+        "prose_fp": "685ddf43",
         "question_hash": "fef4540f8e",
         "passage": [
           {
@@ -232,25 +232,21 @@
     "lesson_2_trenches_haig": [
       {
         "stage": 1,
-        "prose_hash": "1cbdef0ce4",
-        "prose_fp": "06c334a4",
+        "prose_hash": "8982a04b90",
+        "prose_fp": "1ad4a353",
         "question_hash": "a383921244",
         "passage": [
           {
-            "hint": "Flanders mud",
-            "bullet": "Cold rain turned Belgian farm fields into mud as Maxim guns pinned British horsemen down in October 1914"
-          },
-          {
             "hint": "Race to the Sea",
-            "bullet": "Fast open war ended in the Race to the Sea as armies reached the Channel coast"
+            "bullet": "Both armies tried to march round each other until hitting the English Channel → ended open mobile warfare"
           },
           {
-            "hint": "Machine guns & shells",
-            "bullet": "Rapid machine guns and sharp artillery shells made walking in the open mean quick death"
+            "hint": "Deadly modern weapons",
+            "bullet": "Rapid-firing machine guns and bursting shrapnel swept open fields → made standing or charging above ground suicidal"
           },
           {
-            "hint": "400-mile trench wall",
-            "bullet": "Scared troops dug deep mud ditches, forming two linked trench walls 400 miles from the sea to the Swiss border"
+            "hint": "400-mile trench line",
+            "bullet": "Soldiers dug into the earth to survive → created 400 miles of trenches from the North Sea to Switzerland"
           }
         ],
         "context": [
@@ -281,8 +277,8 @@
       },
       {
         "stage": 2,
-        "prose_hash": "bcc3c313c9",
-        "prose_fp": "e181109a",
+        "prose_hash": "0d14e8df7e",
+        "prose_fp": "52ec4418",
         "question_hash": "194d7870dd",
         "passage": [
           {
@@ -326,8 +322,8 @@
       },
       {
         "stage": 3,
-        "prose_hash": "f2e8f2a0f5",
-        "prose_fp": "f44bb192",
+        "prose_hash": "6815605857",
+        "prose_fp": "f6b00595",
         "question_hash": "a33f27c3d1",
         "passage": [
           {
@@ -371,8 +367,8 @@
       },
       {
         "stage": 4,
-        "prose_hash": "661abba7a2",
-        "prose_fp": "56e792a1",
+        "prose_hash": "1898c644f0",
+        "prose_fp": "d97ddfa9",
         "question_hash": "f919cc0416",
         "passage": [
           {
@@ -416,8 +412,8 @@
       },
       {
         "stage": 5,
-        "prose_hash": "77493258b8",
-        "prose_fp": "53f4acff",
+        "prose_hash": "530900e00d",
+        "prose_fp": "fa46f2c2",
         "question_hash": "84bf07bcc1",
         "passage": [
           {
@@ -463,8 +459,8 @@
     "lesson_3_empire_troops": [
       {
         "stage": 1,
-        "prose_hash": "e6bf5a6c59",
-        "prose_fp": "4b26fe65",
+        "prose_hash": "66145cc9ab",
+        "prose_fp": "99ac2bcf",
         "question_hash": "db988b532b",
         "passage": [
           {
@@ -508,8 +504,8 @@
       },
       {
         "stage": 2,
-        "prose_hash": "4519d9780e",
-        "prose_fp": "e7e1569e",
+        "prose_hash": "62fb7c5c13",
+        "prose_fp": "b4eea09c",
         "question_hash": "b46539b8f7",
         "passage": [
           {
@@ -553,8 +549,8 @@
       },
       {
         "stage": 3,
-        "prose_hash": "b3e02b0399",
-        "prose_fp": "c42d2739",
+        "prose_hash": "70c4d3ea8c",
+        "prose_fp": "6e9c65d0",
         "question_hash": "ea5565660f",
         "passage": [
           {
@@ -598,8 +594,8 @@
       },
       {
         "stage": 4,
-        "prose_hash": "233d374848",
-        "prose_fp": "f0df74ca",
+        "prose_hash": "fcbc35d0d7",
+        "prose_fp": "0f23addd",
         "question_hash": "5958e4b707",
         "passage": [
           {
@@ -643,8 +639,8 @@
       },
       {
         "stage": 5,
-        "prose_hash": "24cf94fee2",
-        "prose_fp": "aef225f5",
+        "prose_hash": "d369001e16",
+        "prose_fp": "37042efb",
         "question_hash": "136fee9da5",
         "passage": [
           {
@@ -690,8 +686,8 @@
     "lesson_4_home_front_dora": [
       {
         "stage": 1,
-        "prose_hash": "46498f15ab",
-        "prose_fp": "9cc74fd6",
+        "prose_hash": "eaaab84354",
+        "prose_fp": "f0fd429b",
         "question_hash": "eeeae8a971",
         "passage": [
           {
@@ -735,8 +731,8 @@
       },
       {
         "stage": 2,
-        "prose_hash": "f3642abe66",
-        "prose_fp": "5bc960ae",
+        "prose_hash": "8f3aafd3f2",
+        "prose_fp": "4aff7a74",
         "question_hash": "8e8e8d6c69",
         "passage": [
           {
@@ -780,8 +776,8 @@
       },
       {
         "stage": 3,
-        "prose_hash": "7f73c133cf",
-        "prose_fp": "700469bb",
+        "prose_hash": "48ccd7bfec",
+        "prose_fp": "cb5dc443",
         "question_hash": "784464c47a",
         "passage": [
           {
@@ -825,8 +821,8 @@
       },
       {
         "stage": 4,
-        "prose_hash": "8aa3df99b7",
-        "prose_fp": "b1d25cae",
+        "prose_hash": "0faeee3f89",
+        "prose_fp": "aca9692b",
         "question_hash": "95c8cae325",
         "passage": [
           {
@@ -870,8 +866,8 @@
       },
       {
         "stage": 5,
-        "prose_hash": "8830c9e741",
-        "prose_fp": "1ba09b99",
+        "prose_hash": "f79e0a4ca0",
+        "prose_fp": "db457ae1",
         "question_hash": "ecdfca29b7",
         "passage": [
           {
@@ -917,8 +913,8 @@
     "lesson_5_versailles": [
       {
         "stage": 1,
-        "prose_hash": "5f355ff578",
-        "prose_fp": "13b68e64",
+        "prose_hash": "5d04f8ac38",
+        "prose_fp": "f61d1e1a",
         "question_hash": "9f4171f6ff",
         "passage": [
           {
@@ -962,8 +958,8 @@
       },
       {
         "stage": 2,
-        "prose_hash": "633312a157",
-        "prose_fp": "8e32f5e7",
+        "prose_hash": "231828ca3d",
+        "prose_fp": "fe970f9b",
         "question_hash": "09bc845362",
         "passage": [
           {
@@ -1007,8 +1003,8 @@
       },
       {
         "stage": 3,
-        "prose_hash": "3abfe8624d",
-        "prose_fp": "730b5c3b",
+        "prose_hash": "61b8e3e258",
+        "prose_fp": "0e923d52",
         "question_hash": "c58d3ae63b",
         "passage": [
           {
@@ -1052,8 +1048,8 @@
       },
       {
         "stage": 4,
-        "prose_hash": "417c81a337",
-        "prose_fp": "e464614d",
+        "prose_hash": "0c93091f99",
+        "prose_fp": "35f48492",
         "question_hash": "c195a54619",
         "passage": [
           {
@@ -1097,8 +1093,8 @@
       },
       {
         "stage": 5,
-        "prose_hash": "d069f045c7",
-        "prose_fp": "3c5b02ea",
+        "prose_hash": "5b38a676fe",
+        "prose_fp": "8bb7a467",
         "question_hash": "020c0f8dc0",
         "passage": [
           {

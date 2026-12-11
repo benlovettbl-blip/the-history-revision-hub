@@ -114,6 +114,11 @@ const KS2_KS3_SHORTHAND_RE =
 
 const MONARCH_SHORTHAND_RE = /\b(marian|henrician|jacobean|wilhelmine|antebellum)\b/gi;
 
+// Natural-English guard against aggressive syllable-shedding swaps
+const CLIPPED_ENGLISH_ALL_RE =
+  /\b(swim\s+pools?|film\s+halls?|dark\s+dawn|young\s+lungs|meal\s+tables?|gun\s+guard|coin\s+shifts?|rising\s+numbers|faith\s+critics|halt\s+the\s+raid|tiny\s+coastal\s+ring|calm\s+church|scant|(?:German|British|Soviet|US|American|steel|car|war|new|big|old|armaments|munition)\s+plants|(?:yearly|annual|war)\s+bills)\b/gi;
+const CLIPPED_ENGLISH_KS2_RE = /\b(folk|kin|lads|kids|chaps|bards)\b/gi;
+
 // Additional shorthand banned in KS2/KS3 Spotlight stage_answers without blocking pre-existing narrative prose
 const SPOTLIGHT_KS2_KS3_SHORTHAND_RE = /\b(precedents?)\b/gi;
 
@@ -1194,6 +1199,16 @@ function auditUnit(unitId, auditOpts = {}) {
           `${ref}: Off-spec clinical/Latin jargon (${uniqOffspec.join(', ')}) — use student-writable plain English`
         );
       }
+      const unquotedClippedTarget = stripQuotedSpeech(txt).replace(/\*+/g, '').replace(/\u2013/g, '-');
+      const clippedMatches = [
+        ...(unquotedClippedTarget.match(CLIPPED_ENGLISH_ALL_RE) || []),
+        ...(cohort === 'KS2' ? unquotedClippedTarget.match(CLIPPED_ENGLISH_KS2_RE) || [] : []),
+      ];
+      if (clippedMatches.length > 0) {
+        languageWarnings.push(
+          `L${lIdx + 1} B${bIdx + 1}: Clipped/unnatural syllable-swap phrasing [${[...new Set(clippedMatches.map((m) => m.trim()))].join(', ')}] — use natural plain British English instead`
+        );
+      }
       const emGlossMatches = txt.match(/\u2014[^.\u2014]{3,50}\u2014/g) || [];
       emGlossMatches.forEach((m) => {
         oralWarnings.push(`${ref}: Mid-sentence em-dash aside/gloss "${m}" (check oral read-aloud rhythm)`);
@@ -1302,11 +1317,7 @@ function auditUnit(unitId, auditOpts = {}) {
       `Unit Prose-Only FK ${proseReadingAge.toFixed(1)} exceeds ${cohort} ceiling (${rules.maxProseFk})`
     );
   }
-  if (unitWords > 0 && complexPct > rules.maxComplexPct) {
-    languageWarnings.push(
-      `Unit 3+ syllable density ${complexPct.toFixed(1)}% exceeds ${cohort} ceiling (${rules.maxComplexPct}%)`
-    );
-  }
+  // Track 3+ syllable density as an informational metric only (no hard failure/triage trigger so authentic history vocabulary is preserved)
   if (auditOpts.languageStrict && languageWarnings.length > 0) {
     violations.push(...languageWarnings.map((w) => `[LANGUAGE] ${w}`));
   }
@@ -1406,10 +1417,9 @@ function main() {
       );
       for (const r of sub) {
         const overProse = r.proseReadingAge - maxProseFk;
-        const overComplex = r.complexPct - maxComplexPct;
         let tier = '🟢 GREEN';
-        if (overProse >= 1.5 || r.offspecJargonHits >= 3 || overComplex >= 5.0) tier = '🔴 RED  ';
-        else if (overProse > 0 || overComplex > 0 || r.offspecJargonHits > 0 || r.bloatedBlocks >= 10) tier = '🟠 AMBER';
+        if (overProse >= 1.5 || r.offspecJargonHits >= 3) tier = '🔴 RED  ';
+        else if (overProse > 0 || r.offspecJargonHits > 0 || r.bloatedBlocks >= 10) tier = '🟠 AMBER';
         console.log(
           `  ${tier} | ${r.unitId.padEnd(30)} | ProseFK ${String(r.proseReadingAge).padStart(4)} (cap ${maxProseFk}) | RawFK ${String(r.readingAge).padStart(4)} | 3+syl ${String(r.complexPct).padStart(4)}% | ${String(r.avgBlockWords).padStart(3)}w/blk | bloat:${String(r.bloatedBlocks).padStart(2)} | jarg:${String(r.offspecJargonHits).padStart(2)}`
         );

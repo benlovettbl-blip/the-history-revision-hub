@@ -5,21 +5,21 @@
     "lesson_1": [
       {
         "stage": 1,
-        "prose_hash": "c47ca87b29",
-        "prose_fp": "e2d2fd03",
+        "prose_hash": "160570f91c",
+        "prose_fp": "121d05a8",
         "question_hash": "406cf0a761",
         "passage": [
           {
             "hint": "Crown owns all land",
-            "bullet": "Beneath the oak roof of Westminster Hall, power depended on earth and oaths."
+            "bullet": "Every acre in England belonged in law to the Crown → monarch kept a fifth and granted blocks to barons"
           },
           {
             "hint": "Oath of homage",
-            "bullet": "Every acre in England belonged to the Crown."
+            "bullet": "Around two hundred barons and bishops knelt bareheaded for homage → swore to be loyal vassals for life"
           },
           {
             "hint": "Sub-dividing estates",
-            "bullet": "To grasp the nature of feudalism, picture a strict feudal hierarchy."
+            "bullet": "Barons split land among local knights and peasants → built a strict feudal hierarchy down every shire"
           }
         ],
         "context": [
@@ -50,21 +50,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "e7ecd32513",
-        "prose_fp": "8124211f",
+        "prose_hash": "6423d49ea1",
+        "prose_fp": "a0fc0944",
         "question_hash": "f7436104a1",
         "passage": [
           {
             "hint": "Baron knight quotas",
-            "bullet": "Land meant military strength."
+            "bullet": "Monarchs attached strict warrior quotas to barons' estates → often thirty, fifty, or even a hundred armed knights"
           },
           {
             "hint": "Five thousand manors",
-            "bullet": "Crown estates carried fixed quotas of armed warriors, often thirty or a hundred knights."
+            "bullet": "One lord could not fight in fifty saddles → barons carved estates into roughly five thousand knight's fees"
           },
           {
             "hint": "Shift toward cash",
-            "bullet": "Because one baron could not ride in fifty saddles, lords carved estates into smaller manors."
+            "bullet": "Manors paid for costly armour and warhorses → later kings took cash payments to hire trained mercenaries"
           }
         ],
         "context": [
@@ -95,21 +95,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "c38f030e4e",
-        "prose_fp": "18d2bbd3",
+        "prose_hash": "9f681f7766",
+        "prose_fp": "5b2820cb",
         "question_hash": "8043befddf",
         "passage": [
           {
             "hint": "Forty unpaid days",
-            "bullet": "Strict daily duties lay beneath every feudal grant."
+            "bullet": "Under knight service, a mounted soldier owed forty days of unpaid combat → plus castle-guard at Dover or Windsor"
           },
           {
             "hint": "Costly longer wars",
-            "bullet": "Under knight service, a mounted soldier owed forty days of unpaid war duty each year."
+            "bullet": "Campaigns lasting beyond forty days forced the Crown to pay daily wages → quickly strained royal coffers"
           },
           {
             "hint": "Peasant week-work",
-            "bullet": "He might also guard royal castles like Dover or Windsor."
+            "bullet": "Unfree villeins owed two or three unpaid days weekly plus harvest boon-work → paid for knights' horses and armour"
           }
         ],
         "context": [
@@ -140,21 +140,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "84028fa9f9",
-        "prose_fp": "3801c866",
+        "prose_hash": "648d5fcd53",
+        "prose_fp": "2aa2369a",
         "question_hash": "6403aa4330",
         "passage": [
           {
             "hint": "Breaking feudal oaths",
-            "bullet": "Breaking a feudal oath brought a dreaded penalty: forfeiture."
+            "bullet": "If a baron rebelled, refused a summons, or betrayed a castle → the king seized every acre through forfeiture"
           },
           {
             "hint": "Rewarding loyal allies",
-            "bullet": "Any baron who rebelled lost every acre back to the Crown under treason law."
+            "bullet": "Kings took rebel lands under treason law → handed confiscated estates straight to loyal followers"
           },
           {
             "hint": "Wardships and marriages",
-            "bullet": "Kings could hand seized estates straight to loyal allies if a lord betrayed a castle or ignored a summons."
+            "bullet": "Kings took profits from underage heirs and sold noble marriages → abusing these controls bred baronial anger"
           }
         ],
         "context": [
@@ -185,21 +185,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "a785554344",
-        "prose_fp": "4c6ad624",
+        "prose_hash": "d6271f6bab",
+        "prose_fp": "87dd4a95",
         "question_hash": "aefb5d8626",
         "passage": [
           {
             "hint": "Fear of Hell",
-            "bullet": "Beyond castles towered an even stronger force: the role and influence of the Church."
+            "bullet": "Every English person feared Hell and sought salvation → parish priests, prayers, and pilgrimages shaped daily life"
           },
           {
             "hint": "Rich Church landlords",
-            "bullet": "From birth to burial, villagers feared Heaven and Hell."
+            "bullet": "Monasteries and cathedrals owned a fifth of England's farmland → bishops and abbots owed knight service like earls"
           },
           {
             "hint": "Literate royal ministers",
-            "bullet": "Abbeys and cathedrals owned a fifth of English farmland."
+            "bullet": "Few outside the Church could read Latin → archbishops like Hubert Walter ran England's treasury and law courts"
           }
         ],
         "context": [
@@ -232,21 +232,21 @@
     "lesson_2": [
       {
         "stage": 1,
-        "prose_hash": "4f00d411fe",
-        "prose_fp": "b93dede2",
+        "prose_hash": "8f4138a3b6",
+        "prose_fp": "ef875fd7",
         "question_hash": "cdc49923de",
         "passage": [
           {
             "hint": "Three royal duties",
-            "bullet": "Becoming king meant far more than wearing gold."
+            "bullet": "A medieval king had three strict duties → defend the realm in war, protect the Church, and give justice"
           },
           {
             "hint": "Powers of the Crown",
-            "bullet": "Every chronicler judged the nature of kingship by clear duties, rights, and sacred rituals."
+            "bullet": "In return, kings held clear rights → could levy taxes, summon barons, and command royal courts"
           },
           {
             "hint": "Holy coronation ritual",
-            "bullet": "Kings held rights to levy taxes, summon armies, control justice, and seize lands by forfeiture."
+            "bullet": "Bishops anointed the king with chrism oil → threefold oath made royal rule seem chosen by God"
           }
         ],
         "context": [
@@ -277,21 +277,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "130fea9f8d",
-        "prose_fp": "93afef96",
+        "prose_hash": "97667d01e3",
+        "prose_fp": "f5191de7",
         "question_hash": "544c6a087a",
         "passage": [
           {
             "hint": "Eldest surviving son",
-            "bullet": "When Henry II died at Chinon in July 1189, thirty-one-year-old Duke Richard held a clear claim to the throne."
+            "bullet": "When Henry II died in July 1189, thirty-one-year-old Richard was eldest surviving son → barons backed his claim"
           },
           {
             "hint": "Eleanor freed to help",
-            "bullet": "Both older brothers were already dead, leaving him eldest surviving son."
+            "bullet": "Richard freed Eleanor of Aquitaine from house arrest → she travelled England gathering loyalty oaths before his arrival"
           },
           {
             "hint": "Winning key supporters",
-            "bullet": "Even though Richard had fought alongside Philip II against his dying father, English barons backed him at once."
+            "bullet": "Richard kept loyal officials like William Marshal and gave John six counties → crowned smoothly in September 1189"
           }
         ],
         "context": [
@@ -322,21 +322,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "e1aab9a48e",
-        "prose_fp": "3ed36a7e",
+        "prose_hash": "79dc830d3d",
+        "prose_fp": "534862da",
         "question_hash": "8d1b2a6a9a",
         "passage": [
           {
             "hint": "Warrior king ideal",
-            "bullet": "Tall, red-gold haired, and fearless, Richard embodied medieval knighthood."
+            "bullet": "Richard combined fierce battlefield courage, piety, and cold ruthlessness → embodied the medieval knightly ideal"
           },
           {
             "hint": "Mercy and cruelty",
-            "bullet": "His character mixed fierce courage with deep piety and cold ruthlessness."
+            "bullet": "He spared loyal William Marshal, yet executed three thousand Muslim prisoners outside Acre → mixed chivalry with hard terror"
           },
           {
             "hint": "Absent yet admired",
-            "bullet": "He pardoned loyal William Marshal despite him unhorsing the king in battle."
+            "bullet": "Richard spent barely six months in England → barons forgave war taxes because he won glory and held France"
           }
         ],
         "context": [
@@ -367,21 +367,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "8b3f8f5d6d",
-        "prose_fp": "8154f8d3",
+        "prose_hash": "3a32005958",
+        "prose_fp": "18c5b19c",
         "question_hash": "c2151075b0",
         "passage": [
           {
             "hint": "Rival nephew Arthur",
-            "bullet": "When a crossbow bolt killed Richard at Châlus in April 1199, no fixed rule settled the crown."
+            "bullet": "When Richard died in April 1199, Anjou and French nobles backed twelve-year-old Arthur → son of older brother Geoffrey"
           },
           {
             "hint": "Eleanor backed John",
-            "bullet": "Unlike Richard, John held a shaky claim to the throne."
+            "bullet": "Eighty-year-old Eleanor rallied southern France for John → Richard's deathbed wish also named John his heir"
           },
           {
             "hint": "Crown won at Northampton",
-            "bullet": "Their dead elder brother Geoffrey had left a twelve-year-old son."
+            "bullet": "Hubert Walter and William Marshal persuaded barons at Northampton → adult John beat young Arthur and was crowned"
           }
         ],
         "context": [
@@ -412,21 +412,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "ee33832aa4",
-        "prose_fp": "6be1ed84",
+        "prose_hash": "685dabaf9c",
+        "prose_fp": "bc757964",
         "question_hash": "61ecae5202",
         "passage": [
           {
             "hint": "Clever yet cruel",
-            "bullet": "King John was neither lazy nor dim."
+            "bullet": "John mastered law courts and tax rolls → yet was moody, deeply suspicious of earls, and dangerously cruel"
           },
           {
             "hint": "Arthur vanished in 1203",
-            "bullet": "Unlike absent Richard, John’s character showed sharp brains, tireless work in law courts, and tight control of tax rolls."
+            "bullet": "Captured at Mirebeau and held at Rouen in April 1203 → teenage Prince Arthur vanished completely from the world"
           },
           {
             "hint": "Shocked Christian Europe",
-            "bullet": "Yet John’s character was also deeply cruel and suspicious."
+            "bullet": "Chroniclers accused drunken John of stabbing Arthur and dumping him in the Seine → French and Norman lords deserted"
           }
         ],
         "context": [
@@ -459,21 +459,21 @@
     "lesson_3": [
       {
         "stage": 1,
-        "prose_hash": "6ba852b8f7",
-        "prose_fp": "82e6a569",
+        "prose_hash": "9c5fb50f50",
+        "prose_fp": "93c9e57a",
         "question_hash": "55d0a5fe14",
         "passage": [
           {
             "hint": "Longchamp expelled in 1191",
-            "bullet": "Ruling England from thousands of miles away stretched Angevin government hard."
+            "bullet": "Richard first trusted arrogant William Longchamp → Prince John and angry barons drove Longchamp out in 1191"
           },
           {
             "hint": "Steady Chief Justiciars",
-            "bullet": "How was England governed when Richard was absent, 1189–99?"
+            "bullet": "Hubert Walter in 1193 and Geoffrey fitz Peter in 1198 → governed England smoothly while Richard fought abroad"
           },
           {
             "hint": "Trained royal machine",
-            "bullet": "At first Richard trusted arrogant chancellor William Longchamp."
+            "bullet": "Clerks sealed Latin writs, judges toured shires, and coroners checked deaths → funded Richard's wars and ransom safely"
           }
         ],
         "context": [
@@ -504,21 +504,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "4ac5e32c55",
-        "prose_fp": "8e58dc2a",
+        "prose_hash": "849d1b87ea",
+        "prose_fp": "6fd1c0fb",
         "question_hash": "e9a2f98300",
         "passage": [
           {
             "hint": "Confined after 1204",
-            "bullet": "Everything shifted during King John’s continued presence in England, 1199–1216, especially after Normandy fell in 1204."
+            "bullet": "Once France took Normandy in 1204, John stayed in Britain → rode thirty miles daily auditing every shire"
           },
           {
             "hint": "New Chancery Rolls",
-            "bullet": "Confined mostly to Britain, John rode tirelessly across counties up to fifteen times a month."
+            "bullet": "Royal clerks copied every king's letter onto parchment Chancery Rolls → built a strict written record of rule"
           },
           {
             "hint": "No buffer for barons",
-            "bullet": "His clerks kept neat parchment copies of royal letters on Chancery Rolls and John personally sat in court."
+            "bullet": "Townsfolk liked royal courts, yet great earls felt suffocated → blamed John personally for every unpopular tax"
           }
         ],
         "context": [
@@ -549,21 +549,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "6b75ad4c78",
-        "prose_fp": "cb4c60db",
+        "prose_hash": "db27179674",
+        "prose_fp": "0ad7d832",
         "question_hash": "dc8bc4d0c2",
         "passage": [
           {
             "hint": "Crown farms and forests",
-            "bullet": "Before asking for war taxes, kings lived on steady royal revenues from the royal demesne."
+            "bullet": "Kings drew regular income from the royal demesne → villagers paid rents and forest courts fined poachers heavily"
           },
           {
             "hint": "Exchequer tally sticks",
-            "bullet": "These Crown lands covered farms, forests, ports, and castles kept directly under the king."
+            "bullet": "Sheriffs brought silver bags to Westminster's Exchequer twice yearly → balanced county accounts using notched wooden tally sticks"
           },
           {
             "hint": "Greedy sold sheriffdoms",
-            "bullet": "Villagers paid silver and grain rents, while forest courts imposed steep cash fines for hunting Crown deer or clearing trees."
+            "bullet": "Richard and John sold sheriff offices to foreign captains → sheriffs squeezed villagers hard to make a profit"
           }
         ],
         "context": [
@@ -594,21 +594,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "41828d45b2",
-        "prose_fp": "e284ffd7",
+        "prose_hash": "e808909cdb",
+        "prose_fp": "8c3e8718",
         "question_hash": "49ce881177",
         "passage": [
           {
             "hint": "Crushing inheritance reliefs",
-            "bullet": "Kings also leaned hard on rich feudal incidents."
+            "bullet": "Heirs paid a relief to inherit land, plus wardship and marriage fees → John turned traditional sums into crushing penalties"
           },
           {
             "hint": "Shield money payments",
-            "bullet": "When a tenant-in-chief died, his heir paid a heavy relief fee before claiming family land."
+            "bullet": "Scutage let barons pay cash per knight's fee instead of fighting → paid for trained mercenary soldiers"
           },
           {
             "hint": "Eleven John scutages",
-            "bullet": "Monarchs also sold widows’ and heiresses’ marriages and pocketed underage wardships."
+            "bullet": "John demanded eleven brutal scutages in sixteen years → even charged barons when no army sailed abroad"
           }
         ],
         "context": [
@@ -639,21 +639,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "00554c6b4d",
-        "prose_fp": "bb9465a7",
+        "prose_hash": "b791339b9e",
+        "prose_fp": "7cc5b298",
         "question_hash": "6f9ec58047",
         "passage": [
           {
             "hint": "Taxing goods and pay",
-            "bullet": "After losing Normandy, John needed cash far beyond old land rents."
+            "bullet": "Following the 1188 Saladin Tithe, John won a 1207 tax on moveables → taxed personal goods and yearly pay"
           },
           {
             "hint": "Record sixty thousand pounds",
-            "bullet": "Guided by the 1188 Saladin Tithe, he persuaded an Oxford council to grant taxes on moveables and income in 1207."
+            "bullet": "Assessors took one shilling in thirteen on cattle, ploughs, and grain → raised a record sixty thousand pounds"
           },
           {
             "hint": "Broken invasion promise",
-            "bullet": "Every layman, including barons, merchants, and villagers, had to swear the value of goods and pay."
+            "bullet": "John spent the fortune on home security rather than invading France → English taxpayers never forgave the deceit"
           }
         ],
         "context": [
@@ -686,21 +686,21 @@
     "lesson_4": [
       {
         "stage": 1,
-        "prose_hash": "bf5d95703a",
-        "prose_fp": "1e486f90",
+        "prose_hash": "9a7a85d8b3",
+        "prose_fp": "dc73b950",
         "question_hash": "59165d5b7e",
         "passage": [
           {
             "hint": "Open strip fields",
-            "bullet": "Nine out of ten English subjects lived in the countryside, waking early in smoky timber cottages beside winter livestock."
+            "bullet": "Nine out of ten people farmed open hedgeless strips → rotated wheat, barley or oats, and fallow rest fields"
           },
           {
             "hint": "Manor fees and work",
-            "bullet": "To grasp the nature of agriculture, imagine hedgeless open fields split into narrow village strips."
+            "bullet": "Villein families ploughed the lord's fields → paid extra fees to grind corn at his mill or bake bread"
           },
           {
             "hint": "Constant famine risk",
-            "bullet": "Farmers rotated wheat, barley, and rested fallow fields each year so soil could recover."
+            "bullet": "One wet summer could ruin village grain → forced poor families onto bean pottage and coarse black rye bread"
           }
         ],
         "context": [
@@ -731,21 +731,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "ce68b4c341",
-        "prose_fp": "b09cf28e",
+        "prose_hash": "8ff89f9dcf",
+        "prose_fp": "9348fa93",
         "question_hash": "cbcf00b1c1",
         "passage": [
           {
             "hint": "Town air brings freedom",
-            "bullet": "By contrast, life in towns pulsed with trade, bustle, and freedom."
+            "bullet": "Any runaway villein living unclaimed in a chartered town for a year and a day → legally won freedom"
           },
           {
             "hint": "Guilds and wool trade",
-            "bullet": "London, York, Norwich, Bristol, and Lincoln crowded bakers, smiths, tanners, and weavers into narrow cobbled lanes."
+            "bullet": "Craft guilds checked weights and wages while Flemish looms bought English wool → filled towns with silver coin"
           },
           {
             "hint": "Selling town charters",
-            "bullet": "Any unfree runaway peasant living unclaimed in a chartered town for a year and a day won legal freedom."
+            "bullet": "Richard and John sold dozens of town charters for cash → swapped local self-government for ready royal money"
           }
         ],
         "context": [
@@ -776,21 +776,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "eb6d671b4c",
-        "prose_fp": "bf3a51df",
+        "prose_hash": "08e9d94322",
+        "prose_fp": "f0ef78d7",
         "question_hash": "e299a86c29",
         "passage": [
           {
             "hint": "Property of the king",
-            "bullet": "Living in stone houses across London, Lincoln, Norwich, and York sat roughly four thousand Jews in Medieval England."
+            "bullet": "Barred from guilds and landholding, England's four thousand Jews belonged to the king → relied on royal castle protection"
           },
           {
             "hint": "Christian lending ban",
-            "bullet": "Their legal status set them apart."
+            "bullet": "Church law forbade Christians from charging loan interest → forced knights and abbots to borrow from Jewish lenders"
           },
           {
             "hint": "Debt bred resentment",
-            "bullet": "Barred from Christian guilds and feudal land, Jewish families belonged directly to the king."
+            "bullet": "Creditors like Aaron of Lincoln funded stone abbeys → indebted barons grew bitter and looked to wipe out debts"
           }
         ],
         "context": [
@@ -821,21 +821,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "314d9ea421",
-        "prose_fp": "8e9637e1",
+        "prose_hash": "9fbd2952ff",
+        "prose_fp": "054442b0",
         "question_hash": "92c2215a3a",
         "passage": [
           {
             "hint": "Crusade hate and debts",
-            "bullet": "Deep antisemitism exploded violently as crusading armies formed."
+            "bullet": "Preachers accused Jews of killing Christ while indebted nobles sought to burn bonds → sparked violent antisemitic attacks"
           },
           {
             "hint": "Coronation riot in London",
-            "bullet": "Preachers falsely blamed Jews for Christ’s death while indebted nobles eyed loan bonds."
+            "bullet": "Guards barred Jewish elders at Richard's September 1189 coronation → false rumours led London crowds to kill thirty"
           },
           {
             "hint": "York Clifford's Tower 1190",
-            "bullet": "Outside the September 1189 coronation of Richard I at Westminster, guards turned Jewish elders away."
+            "bullet": "Mobs hit Norwich, Stamford, and Lynn → 150 Jews died at York Castle while rioters burned debt records"
           }
         ],
         "context": [
@@ -866,21 +866,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "dd01099473",
-        "prose_fp": "7aeaf4e2",
+        "prose_hash": "8bd0304d0c",
+        "prose_fp": "62cacb10",
         "question_hash": "727dbc9fce",
         "passage": [
           {
             "hint": "Locked debt chests",
-            "bullet": "Angered by lost royal debt records at York, Hubert Walter built tight controls in 1194."
+            "bullet": "In 1194, Hubert Walter locked Jewish loan copies inside town archae → built a special Exchequer of the Jews"
           },
           {
             "hint": "Guarding royal silver",
-            "bullet": "Clerks locked copies of all Jewish loans inside town chests called archae under a new Exchequer of the Jews."
+            "bullet": "Recording every loan let the Crown tax debts cleanly → protecting Jewish townsfolk meant protecting royal silver"
           },
           {
             "hint": "John's 1210 Bristol torture",
-            "bullet": "Guarding Jewish records protected the Crown’s own taxable silver."
+            "bullet": "John slapped sudden tallages on Jews → arrested them in 1210 and pulled one merchant's tooth daily for coin"
           }
         ],
         "context": [
@@ -913,21 +913,21 @@
     "lesson_5": [
       {
         "stage": 1,
-        "prose_hash": "2fee308fb9",
-        "prose_fp": "c963ad8b",
+        "prose_hash": "defd717abe",
+        "prose_fp": "b56941e8",
         "question_hash": "2805f5e6ad",
         "passage": [
           {
             "hint": "Pilgrimage plus holy war",
-            "bullet": "Inside stone naves across Europe, knights knelt to sew woollen crosses onto their shoulders."
+            "bullet": "Knights sewed woollen crosses on shoulders → crusade combined a devout pilgrimage to Jerusalem with papal holy war"
           },
           {
             "hint": "Full pardon of sins",
-            "bullet": "The concept of crusade fused two mighty ideas: a devout pilgrimage and a papal holy war."
+            "bullet": "Pope Gregory VIII promised a full indulgence wiping out sin penance → dying crusaders believed souls reached Heaven"
           },
           {
             "hint": "Church guarded homes",
-            "bullet": "Taking the cross meant sacred soldiering to rescue Christ’s tomb in Jerusalem."
+            "bullet": "While crusaders marched east → the Church promised to protect their English manors, wives, and journey home"
           }
         ],
         "context": [
@@ -958,21 +958,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "d6fafc1636",
-        "prose_fp": "beb29a85",
+        "prose_hash": "117e42f38a",
+        "prose_fp": "88352276",
         "question_hash": "b6d33bf108",
         "passage": [
           {
             "hint": "Preaching across Britain",
-            "bullet": "Everyday attitudes in England to the crusades mixed fervent awe with doubt."
+            "bullet": "After Jerusalem fell in 1187, Archbishop Baldwin and Gerald of Wales preached → three thousand Welshmen took the cross"
           },
           {
             "hint": "Doubts among elders",
-            "bullet": "When riders brought news that Jerusalem and the True Cross had fallen in 1187, church bells tolled across shires."
+            "bullet": "Older barons and wealthy London merchants hesitated → worried about sailing three thousand miles over stormy seas"
           },
           {
             "hint": "Bitter Saladin Tithe",
-            "bullet": "Archbishop Baldwin of Canterbury preached across Wales beside Gerald of Wales, moving three thousand men to take the cross."
+            "bullet": "Non-crusaders paid the steep 1188 Saladin Tithe → taking a tenth of income sparked bitter tax complaints"
           }
         ],
         "context": [
@@ -1003,21 +1003,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "c9b3b5d9d5",
-        "prose_fp": "b044f64b",
+        "prose_hash": "a190637171",
+        "prose_fp": "f1ccae47",
         "question_hash": "0e8b6aa350",
         "passage": [
           {
             "hint": "Earls, clerks, and knights",
-            "bullet": "Richard I’s 1190 expedition revealed wide variety inside his English crusading army."
+            "bullet": "Earls like Robert of Leicester and bishops sailed alongside household knights → brought warhorses and fine chainmail"
           },
           {
             "hint": "Foot soldiers and miners",
-            "bullet": "Answering who they were means looking past shining nobles."
+            "bullet": "Thousands of archers, crossbowmen, siege miners, and carpenters → formed the practical backbone of the 1190 army"
           },
           {
             "hint": "Sailors and camp women",
-            "bullet": "Great earls like Robert of Leicester rode beside Archbishop Baldwin and Hubert Walter."
+            "bullet": "Coastal sailors steered over a hundred ships → women sailed as pilgrims, water carriers, and licensed camp laundresses"
           }
         ],
         "context": [
@@ -1048,21 +1048,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "44f000b0a2",
-        "prose_fp": "ace0f1d5",
+        "prose_hash": "7f91d2a0cd",
+        "prose_fp": "830170ca",
         "question_hash": "6095a20a29",
         "passage": [
           {
             "hint": "Sincere religious faith",
-            "bullet": "Asking historians why they went uncovers mixed motives across England."
+            "bullet": "Above all stood sincere religious faith → papal indulgences offered priceless soul protection against Hell"
           },
           {
             "hint": "Duty to local lords",
-            "bullet": "Above everything stood genuine religious faith."
+            "bullet": "Feudal ties pulled knights, squires, and grooms east → followed their earl or bishop into battle"
           },
           {
             "hint": "Debts frozen and pay",
-            "bullet": "In an age terrified of Hell, rescuing Christ’s empty tomb felt like supreme Christian love."
+            "bullet": "Crusader vows froze interest on mortgaged English debts → sailors and archers joined for steady wages and glory"
           }
         ],
         "context": [
@@ -1093,21 +1093,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "8739a314a8",
-        "prose_fp": "0d3c7e93",
+        "prose_hash": "5529435ebd",
+        "prose_fp": "985ba87e",
         "question_hash": "e932888cce",
         "passage": [
           {
             "hint": "Harsh Chinon sea laws",
-            "bullet": "Sailing three thousand miles risked mutiny or hunger before swords were drawn."
+            "bullet": "Richard issued strict naval laws at Chinon → tied killers to corpses and tarred thieves to prevent mutiny"
           },
           {
             "hint": "Warrior-monks and bankers",
-            "bullet": "At Chinon, Richard placed his crusading host under brutal naval law."
+            "bullet": "Knights Templar and Hospitaller acted as warrior-monks and international bankers → safely guarded English crusade silver"
           },
           {
             "hint": "Desert castle experts",
-            "bullet": "Any killer was tied to his victim’s corpse and thrown overboard."
+            "bullet": "Military orders built stone desert castles and knew Syria's coast → guided Richard toward his clash with Saladin"
           }
         ],
         "context": [
@@ -1140,21 +1140,21 @@
     "lesson_6": [
       {
         "stage": 1,
-        "prose_hash": "ebaf093d1f",
-        "prose_fp": "d53909c8",
+        "prose_hash": "9bd81f857c",
+        "prose_fp": "4ee7f98a",
         "question_hash": "3d8fa4a9a4",
         "passage": [
           {
             "hint": "Disaster at Hattin 1187",
-            "bullet": "Three grim months forged the immediate causes of the Third Crusade."
+            "bullet": "Saladin trapped Christians without water at Hattin in July 1187 → seized Jerusalem in October, leaving only Tyre"
           },
           {
             "hint": "Faith and blood ties",
-            "bullet": "In July 1187, Muslim Sultan Saladin trapped the Christian army at the Horns of Hattin and took Jerusalem in October."
+            "bullet": "Richard was first to take the cross → revered relics and shared blood ties to Jerusalem's royal family"
           },
           {
             "hint": "Glory and Cyprus 1191",
-            "bullet": "Horrified western princes vowed rescue; Duke Richard took the cross first."
+            "bullet": "Seeking glory beyond Philip II, Richard conquered Cyprus in May 1191 → gained grain and married Berengaria"
           }
         ],
         "context": [
@@ -1185,21 +1185,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "1f739eda7c",
-        "prose_fp": "2b8b90ba",
+        "prose_hash": "e211fd1540",
+        "prose_fp": "a5a1f3e9",
         "question_hash": "cae55be044",
         "passage": [
           {
             "hint": "Broken marriage and rivalry",
-            "bullet": "Bitter rivalry sparked a quarrel with Philip II before Syria even came into view."
+            "bullet": "Richard jilted Philip's sister Alice, boasted twice the troops, kept Cyprus alone → backed rival Guy for Jerusalem"
           },
           {
             "hint": "Acre fell July 1191",
-            "bullet": "Engaged for twenty years to Philip’s sister Alice, Richard jilted her in Sicily for Berengaria."
+            "bullet": "Paying miners with Sicilian gold, Richard shattered Acre's Cursed Tower → the city surrendered on 12 July 1191"
           },
           {
             "hint": "Philip left; prisoners killed",
-            "bullet": "He also fielded twice Philip’s soldiers, conquered Cyprus alone, and backed rival Guy of Lusignan."
+            "bullet": "Insulted Philip sailed home while Leopold fumed over his torn banner → Richard executed 2,700 prisoners when ransom stalled"
           }
         ],
         "context": [
@@ -1230,21 +1230,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "87f7748442",
-        "prose_fp": "b6338840",
+        "prose_hash": "b4e71f242b",
+        "prose_fp": "442b2ddb",
         "question_hash": "1d5bb465be",
         "passage": [
           {
             "hint": "Tight coastal marching box",
-            "bullet": "Marching eighty miles down the baking coast from Acre to Jaffa showed Richard’s command brilliance."
+            "bullet": "Supply ships hugged the coast while knights rode inside padded crossbowmen → blocked Saladin's fast horse-archers"
           },
           {
             "hint": "Turning an early charge",
-            "bullet": "His supply fleet carried salted pork, biscuit, and fresh water just offshore."
+            "bullet": "At Arsuf on 7 September 1191, Hospitallers charged early → Richard unleashed the full cavalry wedge to smash Saladin"
           },
           {
             "hint": "Jaffa won; fame cemented",
-            "bullet": "Inside a tight moving box, baggage hugged the waves, knights rode sheltered behind padded crossbowmen, and trumpets strictly controlled charges."
+            "bullet": "Scattering Saladin's centre won Jaffa → proved Richard's tactical skill and cemented his fearsome military fame"
           }
         ],
         "context": [
@@ -1275,21 +1275,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "8b26fb72b2",
-        "prose_fp": "f171e70b",
+        "prose_hash": "2c2b8cd8d7",
+        "prose_fp": "93dc78d8",
         "question_hash": "38a2bec83d",
         "passage": [
           {
             "hint": "Retreats at Beit Nuba",
-            "bullet": "Twice, in January 1192 and June 1192, English soldiers camped at Beit Nuba just twelve miles from Jerusalem’s golden domes."
+            "bullet": "Twice in 1192, English troops stood twelve miles from Jerusalem at Beit Nuba → Richard ordered painful retreats"
           },
           {
             "hint": "Poisoned wells and rain",
-            "bullet": "Both times Richard turned back, breaking his men’s hearts."
+            "bullet": "Saladin poisoned wells and burned pastures while freezing rain rotted biscuits → Templars warned summer sieges would fail"
           },
           {
             "hint": "Impossible to hold long",
-            "bullet": "Understanding his failure to recapture Jerusalem reveals cold military logic rather than weak nerve."
+            "bullet": "Homesick crusaders would sail home by winter, leaving too few defenders → plus John and Philip threatened Normandy"
           }
         ],
         "context": [
@@ -1320,21 +1320,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "ad8ed959b4",
-        "prose_fp": "6b0f7923",
+        "prose_hash": "1900cdbf48",
+        "prose_fp": "86f4dfc0",
         "question_hash": "5cbcfc1b5d",
         "passage": [
           {
             "hint": "Surf charge at Jaffa",
-            "bullet": "Before leaving Syria, Richard pulled off one last breathtaking feat."
+            "bullet": "When Saladin retook Jaffa in July 1192, feverish Richard waded ashore → drove Muslim troops out in shock"
           },
           {
             "hint": "Both sides needed peace",
-            "bullet": "When Saladin briefly stormed Jaffa town in July 1192, fever-stricken Richard leaped waist-deep into the surf from his galley."
+            "bullet": "Worsening fever forced Richard home while Saladin's tired emirs demanded rest → signed the 2 September 1192 Treaty of Jaffa"
           },
           {
             "hint": "Coast and pilgrim access",
-            "bullet": "Leading a tiny charge of knights and crossbows, he drove startled Muslim soldiers straight back out."
+            "bullet": "Three-year truce gave Christians the coast from Tyre to Jaffa → unarmed pilgrims gained safe entry to Jerusalem"
           }
         ],
         "context": [
@@ -1367,21 +1367,21 @@
     "lesson_7": [
       {
         "stage": 1,
-        "prose_hash": "db03c2b93f",
-        "prose_fp": "8ea42042",
+        "prose_hash": "a16bf31d8b",
+        "prose_fp": "1e2883ee",
         "question_hash": "00c1adc292",
         "passage": [
           {
             "hint": "French ports blocked",
-            "bullet": "Sailing from Acre in October 1192, Richard faced a perilous trap on his return from the Holy Land."
+            "bullet": "Sailing from Acre in October 1192, Richard avoided Marseille → vengeful Philip II and southern lords waited to trap him"
           },
           {
             "hint": "Shipwrecked in Adriatic",
-            "bullet": "Queen Berengaria landed safely in Rome."
+            "bullet": "Richard sailed up the stormy Adriatic Sea instead → wrecked near Aquileia and crept north disguised as a pilgrim"
           },
           {
             "hint": "Walking into Austria's trap",
-            "bullet": "Vengeful Philip II and southern lords plotted to capture Richard at Marseille."
+            "bullet": "Fever and winter snow slowed Richard and two companions → headed straight into angry Austrian Duke Leopold's duchy"
           }
         ],
         "context": [
@@ -1412,21 +1412,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "9737fdd089",
-        "prose_fp": "d885b6a7",
+        "prose_hash": "f38d7ae66a",
+        "prose_fp": "1ab4441a",
         "question_hash": "9f7c5092b7",
         "passage": [
           {
             "hint": "Gold coins betrayed him",
-            "bullet": "Hunger blew their disguise days before Christmas."
+            "bullet": "At an Erdberg inn near Vienna, Richard's servant flashed eastern gold coins and royal gloves → guards caught Richard"
           },
           {
             "hint": "Acre banner grudge",
-            "bullet": "Resting in a humble inn at Erdberg near Vienna, Richard turned roasting meat by the fire."
+            "bullet": "Ignoring Pope Celestine III's excommunication threat, Duke Leopold avenged his Acre banner → locked Richard in Dürnstein Castle"
           },
           {
             "hint": "Sold to German Emperor",
-            "bullet": "His servant paid with eastern gold coins while flaunting royal embroidered gloves."
+            "bullet": "In February 1193, Leopold sold Richard to Emperor Henry VI → held at Trifels while Philip II offered bribes"
           }
         ],
         "context": [
@@ -1457,21 +1457,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "8943bc7d52",
-        "prose_fp": "51f65c85",
+        "prose_hash": "4d09985984",
+        "prose_fp": "736e05d0",
         "question_hash": "65f9bcd5cc",
         "passage": [
           {
             "hint": "Philip and John plotted",
-            "bullet": "Standing before German princes at Speyer in spring 1193, Richard spoke with proud dignity."
+            "bullet": "At Speyer in spring 1193, Philip II and Prince John offered bribes → wanted Richard kept locked past Michaelmas"
           },
           {
             "hint": "150,000 silver marks",
-            "bullet": "Yet Emperor Henry held all the cards."
+            "bullet": "Henry VI demanded 150,000 silver marks, or £100,000 → more than twice England's entire yearly Crown income"
           },
           {
             "hint": "Hostages and German homage",
-            "bullet": "Philip II and treacherous John offered bribes to keep Richard jailed until 1194."
+            "bullet": "England gave two hundred noble hostages → proud Richard had to do homage as an imperial German vassal"
           }
         ],
         "context": [
@@ -1502,21 +1502,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "2d27c1670b",
-        "prose_fp": "24c7afd4",
+        "prose_hash": "c744ab9a4b",
+        "prose_fp": "40b13a37",
         "question_hash": "460dc54015",
         "passage": [
           {
             "hint": "Four relentless tax waves",
-            "bullet": "Paying that ransom placed the heaviest burden on England since 1066."
+            "bullet": "Eleanor and Hubert Walter ran four tax waves across 1193–94 → took twenty-five per cent of rents and goods"
           },
           {
             "hint": "Churches melted silver",
-            "bullet": "Aged Eleanor of Aquitaine and Chief Justiciar Hubert Walter organised four harsh tax waves across 1193–94."
+            "bullet": "Knights paid scutage and churches melted altar crosses → Cistercian abbeys like Rievaulx gave a whole year's wool"
           },
           {
             "hint": "Jewish communities squeezed",
-            "bullet": "Every free layman paid twenty-five per cent one-quarter of goods and income."
+            "bullet": "Treasure piled inside St Paul's Cathedral → London even squeezed five thousand marks from tiny scarred Jewish communities"
           }
         ],
         "context": [
@@ -1547,21 +1547,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "380b169739",
-        "prose_fp": "a2a89ba3",
+        "prose_hash": "38e0914100",
+        "prose_fp": "2c804c42",
         "question_hash": "543359c490",
         "passage": [
           {
             "hint": "Nottingham fell in days",
-            "bullet": "In February 1194, Eleanor reached Germany with wagons of weighed silver and hostages, freeing Richard despite French bribes."
+            "bullet": "Eleanor delivered silver and hostages in February 1194 → Richard landed in March and took rebel Nottingham within days"
           },
           {
             "hint": "Forgiving plotting John",
-            "bullet": "Landing at Sandwich on 13 March, Richard marched north against John’s rebels."
+            "bullet": "Eleanor begged mercy for treacherous John → Richard scoffed John was a child misled by wicked advisers and spared him"
           },
           {
             "hint": "Winchester second crown",
-            "bullet": "Within three days Nottingham Castle surrendered to royal force."
+            "bullet": "Richard wore his crown at Winchester and sold sheriffdoms for cash → sailed to France in May 1194 forever"
           }
         ],
         "context": [
@@ -1594,21 +1594,21 @@
     "lesson_8": [
       {
         "stage": 1,
-        "prose_hash": "121d028954",
-        "prose_fp": "62de62a9",
+        "prose_hash": "4c291316b9",
+        "prose_fp": "3ace98d1",
         "question_hash": "eda23367c4",
         "passage": [
           {
             "hint": "Philip's Seine Valley aim",
-            "bullet": "Landing in Normandy in May 1194, Richard fought five fierce years to win back lost castles."
+            "bullet": "French King Philip II felt boxed into Paris by Angevin lands → aimed to conquer Normandy and the Seine Valley"
           },
           {
             "hint": "Richard's five-year fight",
-            "bullet": "At bottom lay the competing aims of Richard and John and Philip II in Normandy."
+            "bullet": "Richard vowed to yield not one inch → beat Philip at Fréteval in 1194 and Gisors in 1198"
           },
           {
             "hint": "John's Le Goulet mistake",
-            "bullet": "French King Philip II drove toward the sea, challenging Plantagenet encirclement of Paris along the Seine valley toward Rouen."
+            "bullet": "John paid twenty thousand marks at Le Goulet in 1200 → rashly marrying Isabella gave Philip an excuse to invade"
           }
         ],
         "context": [
@@ -1639,21 +1639,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "48a00a4c3a",
-        "prose_fp": "6d7bb4ff",
+        "prose_hash": "805bed349d",
+        "prose_fp": "ae402fc2",
         "question_hash": "bf0355527b",
         "passage": [
           {
             "hint": "Built in two years",
-            "bullet": "After yielding Gisors during his ransom, Richard built Europe’s finest castle above a limestone cliff beside the Seine."
+            "bullet": "After yielding Gisors, Richard directed masons from 1196 to 1198 → built Chateau Gaillard high above a Seine cliff"
           },
           {
             "hint": "Twelve thousand pounds spent",
-            "bullet": "He called it Chateau Gaillard, boasting he could hold butter walls."
+            "bullet": "Pipe Rolls show twelve thousand pounds spent in twenty-four months → twice England's normal castle budget for ten years"
           },
           {
             "hint": "Scalloped stone defences",
-            "bullet": "Rouen’s archbishop laid an Interdict because Richard seized church land at Les Andelys without permission."
+            "bullet": "Concentric baileys, curved scalloped towers, and rock-dropping galleries → deflected catapult stones and crushed siege miners"
           }
         ],
         "context": [
@@ -1684,21 +1684,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "a64dc46858",
-        "prose_fp": "328c7e3f",
+        "prose_hash": "76b5dd6105",
+        "prose_fp": "48db7842",
         "question_hash": "2297129bda",
         "passage": [
           {
             "hint": "Three hundred feet high",
-            "bullet": "Measuring Chateau Gaillard’s importance starts with Normandy’s map."
+            "bullet": "Towering three hundred feet above a tight Seine bend → cliff towers linked to river bridges and sunken stakes"
           },
           {
             "hint": "Blocking river ships",
-            "bullet": "Towering three hundred feet above a Seine bend, the fortress linked cliff towers to a fortified river bridge, sunken stakes."
+            "bullet": "River stockades and chains blocked French warships → stopped Philip II sailing downstream toward Normandy's capital, Rouen"
           },
           {
             "hint": "Forward attack base",
-            "bullet": "Those barriers stopped French warships sailing downstream toward Rouen."
+            "bullet": "Stocked beside a walled town forty miles from Paris → brave constable Roger de Lacy threatened Philip's rear"
           }
         ],
         "context": [
@@ -1729,21 +1729,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "c85cb2af5f",
-        "prose_fp": "3da30923",
+        "prose_hash": "b2894116d9",
+        "prose_fp": "e7f0f853",
         "question_hash": "09adb690a9",
         "passage": [
           {
             "hint": "Botched night rescue",
-            "bullet": "Even after Arthur’s death turned lords away, Roger de Lacy defended Chateau Gaillard heroically from September 1203 through freezing winter."
+            "bullet": "Roger de Lacy held out through winter 1203 → John mistimed a night rescue, stranding William Marshal and losing seventy boats"
           },
           {
             "hint": "John sailed back home",
-            "bullet": "Yet John and the fall of Chateau Gaillard exposed clumsy royal errors."
+            "bullet": "John returned to England in December 1203 promising help that never came → starving refugees died in the ditch"
           },
           {
             "hint": "Chapel latrine breach",
-            "bullet": "Ordering a night rescue, John mistimed the tide, stranding William Marshal while Philip smashed the relief boats."
+            "bullet": "French swimmers burned river barriers and mined walls → climbers entered a chapel latrine chute on 6 March 1204"
           }
         ],
         "context": [
@@ -1770,25 +1770,25 @@
             "stem": "On the sixth of March ____________, French climbers scaled a chapel ____________ chute and lowered the drawbridge."
           }
         ],
-        "watch_out": "Chateau Gaillard did not fail from weak masonry—it fell after six."
+        "watch_out": "Chateau Gaillard did not fail from weak masonry—it fell after six months because John sailed home and failed to relieve it."
       },
       {
         "stage": 5,
-        "prose_hash": "2b4b9d9b6e",
-        "prose_fp": "d93f65fb",
+        "prose_hash": "c86fa3f096",
+        "prose_fp": "62948bf4",
         "question_hash": "f3994ffc56",
         "passage": [
           {
             "hint": "Norman towns surrendered",
-            "bullet": "Once Chateau Gaillard fell, northern Normandy crumpled fast."
+            "bullet": "Once Chateau Gaillard fell, Falaise, Caen, and Rouen opened gates by June 1204 → ended 138 years of union"
           },
           {
             "hint": "Half revenue lost",
-            "bullet": "Proud capital Rouen opened its gates on 24 June 1204 as disgusted Norman and Breton barons."
+            "bullet": "Mocked as John Lackland and Softsword, John lost half his continental income → never stopped planning costly invasions"
           },
           {
             "hint": "Permanent English taxes",
-            "bullet": "The loss of Normandy 1204 ended 138 years of cross-Channel union."
+            "bullet": "Forced to live in England and tax barons sharply for mercenaries → 1204 lit the fuse toward 1215 revolt"
           }
         ],
         "context": [
@@ -1821,21 +1821,21 @@
     "lesson_9": [
       {
         "stage": 1,
-        "prose_hash": "13b9d28765",
-        "prose_fp": "bb4f20f2",
+        "prose_hash": "982e714ff8",
+        "prose_fp": "9b411595",
         "question_hash": "cf9f206099",
         "passage": [
           {
             "hint": "Rival monk elections",
-            "bullet": "When Archbishop Hubert Walter died in July 1205, John expected to choose Canterbury’s next leader like his father and brother."
+            "bullet": "After Hubert Walter died in July 1205, monks backed Reginald → John forced older monks to pick John de Gray"
           },
           {
             "hint": "Pope chose Langton 1207",
-            "bullet": "Younger monks secretly elected sub-prior Reginald instead."
+            "bullet": "Both sides appealed to Rome → strong Pope Innocent III rejected both and chose scholar Stephen Langton in 1207"
           },
           {
             "hint": "Monks expelled by John",
-            "bullet": "John then bullied senior monks into backing royal treasurer Bishop John de Gray of Norwich."
+            "bullet": "John viewed Langton as an imposed outsider insulting royal rights → seized Canterbury wealth and expelled the monks"
           }
         ],
         "context": [
@@ -1866,21 +1866,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "de6469b556",
-        "prose_fp": "61b183b5",
+        "prose_hash": "06ce0bbac0",
+        "prose_fp": "1f3c4d28",
         "question_hash": "7e276f2591",
         "passage": [
           {
             "hint": "Church doors locked 1208",
-            "bullet": "Determined to break royal defiance, Pope Innocent III laid an Interdict across England and Wales in March 1208."
+            "bullet": "Innocent III laid an Interdict on England and Wales in March 1208 → church bells and altar candles stopped"
           },
           {
             "hint": "Services halted five years",
-            "bullet": "Across thousands of parishes, bells stayed silent and altar candles unlit."
+            "bullet": "Regular Sunday Mass, public weddings, and church-door funerals halted → lasted for more than five long years"
           },
           {
             "hint": "Ditch burials and fear",
-            "bullet": "Normal public Mass, church weddings, ringing bells, and burials in consecrated churchyards halted for over five years."
+            "bullet": "Only emergency baptisms and dying confessions remained → corpses buried silently in ditches made villagers fear eternal Hell"
           }
         ],
         "context": [
@@ -1911,21 +1911,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "e73dcdca93",
-        "prose_fp": "d6058f2a",
+        "prose_hash": "9093f97fb1",
+        "prose_fp": "91c271aa",
         "question_hash": "07171c4c9a",
         "passage": [
           {
             "hint": "Seized Church estates",
-            "bullet": "Still, the Interdict did not break John fast."
+            "bullet": "John ordered sheriffs to seize estates of bishops closing churches → drained £100,000 from vacant Church lands"
           },
           {
             "hint": "Excommunicated November 1209",
-            "bullet": "Sheriffs swiftly confiscated estates from any bishop or abbey that shut parish doors, letting clergy buy royal peace back."
+            "bullet": "Innocent III excommunicated John personally in November 1209 → only Bishop Peter des Roches stayed openly at court"
           },
           {
             "hint": "Strong military strikes",
-            "bullet": "Seized bishoprics poured roughly £100,000 of unexpected Church cash into royal coffers."
+            "bullet": "Rich from Church cash, John crushed Irish and Welsh rivals in 1210–11 → survived papal fury for years"
           }
         ],
         "context": [
@@ -1956,21 +1956,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "93b7c2afe5",
-        "prose_fp": "5a364b80",
+        "prose_hash": "ef63f17bd3",
+        "prose_fp": "7f28276c",
         "question_hash": "f1d822c319",
         "passage": [
           {
             "hint": "Double threat in 1213",
-            "bullet": "By early 1213, royal fortune turned grim."
+            "bullet": "By early 1213, barons plotted John's murder → Innocent III threatened deposition and backed a French holy invasion"
           },
           {
             "hint": "Surrender at Temple Ewell",
-            "bullet": "Spies warned John that English barons were plotting his murder while Innocent III threatened."
+            "bullet": "At Temple Ewell near Dover in May 1213, John knelt to envoy Pandulf → accepted Stephen Langton and repaid Church cash"
           },
           {
             "hint": "England as papal fief",
-            "bullet": "Facing double ruin, John moved quickly to split his foes."
+            "bullet": "John surrendered England and Ireland to Rome → received them back as papal fiefs for 1,000 marks a year"
           }
         ],
         "context": [
@@ -2001,21 +2001,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "6440320f5e",
-        "prose_fp": "ed9d5bb3",
+        "prose_hash": "1f9d1db43e",
+        "prose_fp": "508fbb9a",
         "question_hash": "d58aa9f557",
         "passage": [
           {
             "hint": "French fleet halted",
-            "bullet": "Monastic chroniclers sneered that surrendering the crown for yearly rent humiliated England’s independence."
+            "bullet": "Envoy Pandulf immediately ordered Philip II to halt his invasion → English ships smashed grounded French boats at Damme"
           },
           {
             "hint": "Pope became legal shield",
-            "bullet": "Pandulf ordered King Philip II to abandon his invasion fleet."
+            "bullet": "Becoming the Pope's sworn feudal vassal gave John a strong protector → chroniclers mocked him as Rome's rent-paying tenant"
           },
           {
             "hint": "Magna Carta annulled 1215",
-            "bullet": "Becoming Rome’s sworn vassal gave John a powerful legal shield."
+            "bullet": "Even though Stephen Langton mediated for barons → Innocent III annulled Magna Carta in 1215 to shield his vassal"
           }
         ],
         "context": [
@@ -2048,21 +2048,21 @@
     "lesson_10": [
       {
         "stage": 1,
-        "prose_hash": "278088288d",
-        "prose_fp": "81339910",
+        "prose_hash": "8c87fa9fc1",
+        "prose_fp": "2fcbc204",
         "question_hash": "f4ff504ad0",
         "passage": [
           {
             "hint": "England paid for France",
-            "bullet": "Before 1204, Angevin kings shared war bills between wealthy Normandy and England."
+            "bullet": "Losing Normandy trapped John in England → demanded eleven scutages and the 1207 tax to pay for war"
           },
           {
             "hint": "Outrageous marriage fines",
-            "bullet": "Losing Rouen left John trapped inside England needing war taxes."
+            "bullet": "John charged Geoffrey de Mandeville 20,000 marks to marry an heiress → demanded 7,000 marks from Nicholas de Stuteville"
           },
           {
             "hint": "Debt trapped noble families",
-            "bullet": "He piled on growing financial impositions and taxation to raise money for French war."
+            "bullet": "Keeping barons crushed under Crown debt → turned loyal landlords into desperate men with nothing left to lose"
           }
         ],
         "context": [
@@ -2093,21 +2093,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "9546ee588e",
-        "prose_fp": "5db8333c",
+        "prose_hash": "806c90a4d7",
+        "prose_fp": "634ad8b7",
         "question_hash": "d2a0e0c92b",
         "passage": [
           {
             "hint": "Seizing castles and sons",
-            "bullet": "Steep taxes drained barons’ chests, yet John’s arbitrary power exercised outside custom and due law terrified households."
+            "bullet": "John seized castles without trial, forced heiresses to wed foreign captains → took nobles' young sons as court hostages"
           },
           {
             "hint": "The de Braose horror",
-            "bullet": "Constant suspicion, sudden confiscations, and cruel mocking jokes ruined trust."
+            "bullet": "Former favourite William de Braose fell behind on a fine → Maud hinted John had killed Prince Arthur"
           },
           {
             "hint": "Starved in dungeon 1210",
-            "bullet": "John seized castles without trial, wed heiresses to foreign Poitevin captains, and demanded noble sons as pledges."
+            "bullet": "Royal troops hunted them down in 1210 → starved Maud and her son William inside dark dungeon cells"
           }
         ],
         "context": [
@@ -2138,21 +2138,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "0e757dcc87",
-        "prose_fp": "72e012c1",
+        "prose_hash": "ab9f9b9196",
+        "prose_fp": "6f9acefc",
         "question_hash": "76ebdebfb7",
         "passage": [
           {
             "hint": "Nottingham murder plot",
-            "bullet": "Hidden rage exploded into the plot of 1212 while John gathered an army at Nottingham that August."
+            "bullet": "In August 1212, secret letters warned John at Nottingham → FitzWalter and de Vesci plotted his murder in Wales"
           },
           {
             "hint": "John hanged hostages",
-            "bullet": "Secret warnings named Essex baron Robert FitzWalter and northern lord Eustace de Vesci as."
+            "bullet": "John cancelled the Welsh campaign, hanged twenty-eight Welsh hostages → demanded fresh noble sons as loyalty pledges"
           },
           {
             "hint": "Rebels fled to France",
-            "bullet": "Rattled and furious, John dropped his Welsh march, hanged twenty-eight Welsh hostages, and demanded fresh noble sons as pledges."
+            "bullet": "FitzWalter and Eustace de Vesci bolted into French exile → returned in May 1213 only under papal pardons"
           }
         ],
         "context": [
@@ -2179,25 +2179,25 @@
             "stem": "Leading plotters fled into ____________ exile, returning in May 1213 only after Pope ____________ forced pardons at Dover."
           }
         ],
-        "watch_out": "The 1212 plot failed before fighting began."
+        "watch_out": "The 1212 plot failed before fighting began, yet it proved deep hatred had already spread among northern and eastern barons."
       },
       {
         "stage": 4,
-        "prose_hash": "4cc6067c39",
-        "prose_fp": "a16d63c5",
+        "prose_hash": "544bd41551",
+        "prose_fp": "f4d59a2c",
         "question_hash": "64b54cce82",
         "passage": [
           {
             "hint": "Forty thousand pound gamble",
-            "bullet": "Across 1213–14, John poured roughly £40,000 into a bold two-pronged war to smash France."
+            "bullet": "John poured £40,000 into a 1213–14 pincer war → hit Poitou himself while Otto IV marched from north"
           },
           {
             "hint": "Crushed at Bouvines 1214",
-            "bullet": "John sailed personally to Poitou to pull Philip II south."
+            "bullet": "Allies deserted John at La Roche-aux-Moines → Philip II smashed Otto's northern army at Bouvines on 27 July 1214"
           },
           {
             "hint": "Ten years' tax wasted",
-            "bullet": "Both armies broke apart in July 1214."
+            "bullet": "Total defeat proved ten years of heavy taxes bought nothing → shattered fear of John overnight across England"
           }
         ],
         "context": [
@@ -2228,21 +2228,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "341c5b2f80",
-        "prose_fp": "e74fd2a9",
+        "prose_hash": "966d9468f7",
+        "prose_fp": "0d82ebc1",
         "question_hash": "8e892cdaf8",
         "passage": [
           {
             "hint": "Stay-at-home scutage fight",
-            "bullet": "Returning home in October 1214, stubborn John immediately demanded a steep three-mark scutage from stay-at-home knights."
+            "bullet": "Back in October 1214, John demanded a three-mark scutage → northern and eastern barons refused to fund French wars"
           },
           {
             "hint": "John's 1215 crusader shield",
-            "bullet": "Northern barons under FitzWalter and de Vesci defied him, arguing English feudal custom barred taxing knights for failed foreign wars."
+            "bullet": "Winter talks failed despite John taking a crusader vow in March 1215 → rebels renounced homage on 5 May"
           },
           {
             "hint": "London opened its gates",
-            "bullet": "Winter talks collapsed even after John took a crusader cross in March."
+            "bullet": "Calling themselves the Army of God, rebels besieged Northampton → triumphantly entered London on 17 May 1215"
           }
         ],
         "context": [
@@ -2275,21 +2275,21 @@
     "lesson_11": [
       {
         "stage": 1,
-        "prose_hash": "663959573d",
-        "prose_fp": "87f5b92a",
+        "prose_hash": "11a1d0a666",
+        "prose_fp": "ab44c24c",
         "question_hash": "7e7f6520d2",
         "passage": [
           {
             "hint": "Northampton failure, Lincoln win",
-            "bullet": "Open fighting began clumsily for rebel knights."
+            "bullet": "Lacking siege engines, rebels failed at Northampton in May 1215 → shifted east and seized Lincoln more easily"
           },
           {
             "hint": "Sunday entry through Aldgate",
-            "bullet": "Gathering in May 1215 without heavy siege engines, they wasted two weeks outside royal Northampton before pulling back."
+            "bullet": "On 17 May 1215, Londoners opened Aldgate while citizens sat in church → FitzWalter took England's richest port"
           },
           {
             "hint": "Cornered at Runnymede",
-            "bullet": "Moving east, they captured Lincoln, yet victory stayed uncertain until southern friends opened London’s gates."
+            "bullet": "Exeter and Worcester joined the revolt → left cashless John little choice except meeting barons at Runnymede"
           }
         ],
         "context": [
@@ -2320,21 +2320,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "4e9478caab",
-        "prose_fp": "419fe8b5",
+        "prose_hash": "dc4ab0bcd1",
+        "prose_fp": "d8d100bc",
         "question_hash": "2d21078692",
         "passage": [
           {
             "hint": "Langton and Marshal mediated",
-            "bullet": "Meeting between Windsor and Staines from 10 June 1215, Archbishop Stephen Langton and veteran William Marshal mediated talks."
+            "bullet": "From 10 June 1215 between Windsor and Staines → Stephen Langton and William Marshal moderated peace talks"
           },
           {
             "hint": "Barons wanted written limits",
-            "bullet": "Both camps had sharp reasons for Magna Carta."
+            "bullet": "Barons wanted binding written rules → aimed to stop extortionate scutages, arrests without trial, and foreign sheriffs"
           },
           {
             "hint": "John bought time secretly",
-            "bullet": "Presenting the Articles of the Barons, rebels sought binding limits stopping heavy scutages, arbitrary arrests, and greedy foreign sheriffs."
+            "bullet": "John sealed Magna Carta on 15 June 1215 to regain London → secretly asked Pope Innocent III to scrap it"
           }
         ],
         "context": [
@@ -2361,25 +2361,25 @@
             "stem": "Sealing Magna Carta on 15 June 1215 to win back ____________, John secretly begged Pope ____________ to cancel it."
           }
         ],
-        "watch_out": "King John did not sign Magna Carta with a pen or."
+        "watch_out": "King John did not sign Magna Carta with a pen or mean to keep it—he sealed it just to buy time."
       },
       {
         "stage": 3,
-        "prose_hash": "b3c154519f",
-        "prose_fp": "8c6e8e00",
+        "prose_hash": "65895c37a4",
+        "prose_fp": "63ee6c74",
         "question_hash": "7c1fb0fa09",
         "passage": [
           {
             "hint": "Church, reliefs, and taxes",
-            "bullet": "Across sixty-three Latin clauses in 1215, the key provisions of Magna Carta struck cleanly at royal abuses."
+            "bullet": "Clause 1 protected Church freedom, Clause 2 capped reliefs at £100 → Clause 12 required common counsel for scutage"
           },
           {
             "hint": "Fair trial for freemen",
-            "bullet": "Clause 1 promised Church freedom, while Clause 2 capped a baron’s inheritance relief at £100."
+            "bullet": "Clauses 39 and 40 barred unlawful jailing or delayed justice → yet excluded unfree peasant villeins"
           },
           {
             "hint": "Twenty-five rebel enforcers",
-            "bullet": "Clause 12 barred extraordinary scutages without common counsel of earls and bishops."
+            "bullet": "Explosive Clause 61 let twenty-five elected barons seize royal castles → if John broke any promise"
           }
         ],
         "context": [
@@ -2410,21 +2410,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "94cd76efc8",
-        "prose_fp": "62cd94cb",
+        "prose_hash": "7b3485c004",
+        "prose_fp": "8fcf7158",
         "question_hash": "69274da076",
         "passage": [
           {
             "hint": "Pope voided Magna Carta",
-            "bullet": "Peace lasted barely nine weeks."
+            "bullet": "When rebels kept London, John hired Flemish mercenaries → Innocent III annulled Magna Carta in August 1215, sparking war"
           },
           {
             "hint": "London to Dover road",
-            "bullet": "Rebels refused to surrender London while John hired Flemish mercenaries."
+            "bullet": "Fighting focused on Rochester Castle guarding the London-to-Dover road → rebel William d'Albini held out stubbornly"
           },
           {
             "hint": "Forty burning fat pigs",
-            "bullet": "In late August 1215, Pope Innocent III annulled Magna Carta, triggering the bitter outbreak of the First Barons’ War."
+            "bullet": "John's sappers dug under the keep and burned forty fat pigs → collapsed half the tower in November 1215"
           }
         ],
         "context": [
@@ -2455,21 +2455,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "4b7fe72e2c",
-        "prose_fp": "3804f9ec",
+        "prose_hash": "5d4ea5b360",
+        "prose_fp": "983a93a5",
         "question_hash": "da81c309f9",
         "passage": [
           {
             "hint": "Rebels deposed King John",
-            "bullet": "Seeing Rochester fall and winter mercenaries ravage northern shires toward Berwick, cornered rebels needed help."
+            "bullet": "As John's mercenaries ravaged north to Berwick → desperate barons deposed John and invited French Prince Louis"
           },
           {
             "hint": "Stormy seas helped Louis",
-            "bullet": "Deposing John in London, they invited the invasion of Prince Louis, King Philip II’s eldest son."
+            "bullet": "Storms blew John's fleet away → let Philip II's son Louis land freely in Kent on 21 May 1216"
           },
           {
             "hint": "Three castles held out",
-            "bullet": "Fierce Channel storms scattered John’s ships, letting Louis cross to Kent on 21 May 1216."
+            "bullet": "London, Alexander II, and two-thirds of earls backed Louis → only Windsor, Lincoln, and Dover held out"
           }
         ],
         "context": [
@@ -2502,21 +2502,21 @@
     "lesson_12": [
       {
         "stage": 1,
-        "prose_hash": "0d9ffa9760",
-        "prose_fp": "5a40c084",
+        "prose_hash": "62be2472f6",
+        "prose_fp": "638c009a",
         "question_hash": "4df40e79a4",
         "passage": [
           {
             "hint": "War scorched English shires",
-            "bullet": "At the time of John’s death in October 1216, the condition of England looked bleak."
+            "bullet": "Civil war scorched Kent and East Anglia harvests → law courts stopped across rebel counties in autumn 1216"
           },
           {
             "hint": "French held rich towns",
-            "bullet": "Eighteen months of civil war burned harvests, stalled law courts in rebel shires, and let mercenaries plunder towns."
+            "bullet": "Prince Louis ruled London and Winchester → loyalists held only Windsor, Dover, and Nicola de la Haye's Lincoln Castle"
           },
           {
             "hint": "Fragile nine-year-old heir",
-            "bullet": "Prince Louis ruled London, Winchester, and two-thirds of barons."
+            "bullet": "John's son Henry was barely nine with Westminster in French hands → barons doubted a boy could beat Louis"
           }
         ],
         "context": [
@@ -2547,21 +2547,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "a19e44ba10",
-        "prose_fp": "e09acf46",
+        "prose_hash": "75ce7f9b77",
+        "prose_fp": "da319012",
         "question_hash": "2fb3030325",
         "passage": [
           {
             "hint": "Treasure lost in Wash",
-            "bullet": "Marching to save Lincoln on 11 October 1216, John hit disaster in tidal Wash sands near King’s Lynn."
+            "bullet": "Marching from Norfolk on 11 October 1216 → John's baggage train carrying gold and silver sank in Wash tides"
           },
           {
             "hint": "Died at Newark Castle",
-            "bullet": "Slow baggage wagons carrying crown gold and silver sank in quicksand tides."
+            "bullet": "Suffering fierce dysentery, John reached Newark Castle → died during a midnight storm on 18–19 October 1216"
           },
           {
             "hint": "Hatred died with John",
-            "bullet": "Exhausted and soaked, John battled deadly dysentery as troops dragged inland."
+            "bullet": "John's death saved his son's crown → barons hated a tyrant adult, never a blameless nine-year-old boy"
           }
         ],
         "context": [
@@ -2588,25 +2588,25 @@
             "stem": "John's death proved his child's salvation because barons had fought a ____________ adult, never a blameless ____________ son."
           }
         ],
-        "watch_out": "John did not drown in the Wash—he lost his baggage train there."
+        "watch_out": "John did not drown in the Wash—he lost his baggage train there, then died days later of dysentery at Newark."
       },
       {
         "stage": 3,
-        "prose_hash": "011c8c6aec",
-        "prose_fp": "d7623ce5",
+        "prose_hash": "4103059691",
+        "prose_fp": "4234d0e9",
         "question_hash": "fcdef4abcc",
         "passage": [
           {
             "hint": "No Westminster Abbey crown",
-            "bullet": "Speed meant survival while French troops held London and England’s ancient crown."
+            "bullet": "French troops held London and Westminster's royal regalia → loyalists buried John at Worcester and rushed to Gloucester"
           },
           {
             "hint": "Crowned with plain circlet",
-            "bullet": "Loyalist lords buried John at Worcester Cathedral before hurrying west to Gloucester Abbey."
+            "bullet": "On 28 October 1216 at Gloucester Abbey → bishops placed Queen Isabella's plain golden circlet on nine-year-old Henry III"
           },
           {
             "hint": "Legate Guala backed him",
-            "bullet": "Every week without an anointed English king risked losing loyal shires to Prince Louis."
+            "bullet": "Papal Legate Guala stood beside the altar as Henry renewed papal homage → put Catholic Europe behind the boy-king"
           }
         ],
         "context": [
@@ -2637,21 +2637,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "9aa016bd10",
-        "prose_fp": "88cb0164",
+        "prose_hash": "9eebacbd22",
+        "prose_fp": "ca5ee35f",
         "question_hash": "46bc8085cf",
         "passage": [
           {
             "hint": "Respected seventy-year-old Protector",
-            "bullet": "Crowning a boy needed a regent respected by royalist captains and rebels alike."
+            "bullet": "Nearly seventy, famed warrior William Marshal accepted office as Rector or Protector → trusted by loyalists and rebels alike"
           },
           {
             "hint": "Bristol charter November 1216",
-            "bullet": "Near seventy, knightly legend William Marshal carried forty years of chivalric fame serving Henry II, Richard, and John without corruption."
+            "bullet": "At Bristol in November 1216, Marshal reissued Magna Carta → cut rebellious Clause 61 while keeping Clause 39 protections"
           },
           {
             "hint": "Won back doubting rebels",
-            "bullet": "Reluctantly, he accepted post as *Rector* or Protector of Henry III."
+            "bullet": "Promising fair law under young Henry III → removed the main reason English barons kept fighting for Prince Louis"
           }
         ],
         "context": [
@@ -2682,21 +2682,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "c4ffe9753f",
-        "prose_fp": "cd96ded5",
+        "prose_hash": "4afc15289c",
+        "prose_fp": "cee4f9c4",
         "question_hash": "c0ed439608",
         "passage": [
           {
             "hint": "Barons deserted Prince Louis",
-            "bullet": "Marshal’s Bristol charter promised baronial liberties under Henry III and weakened French support."
+            "bullet": "Marshal's Bristol charter split Louis's camp → English nobles distrusted French knights and rejoined Henry III in winter 1216"
           },
           {
             "hint": "Papal crusade white crosses",
-            "bullet": "Disillusioned English barons distrusted French knights receiving English castles and feared Louis as a foreign conqueror."
+            "bullet": "Papal Legate Guala declared a crusade against Louis → royalist soldiers wore white crusader crosses on chests"
           },
           {
             "hint": "Lincoln Castle held out",
-            "bullet": "Legate Guala turned royalist troops into crusaders wearing white crosses."
+            "bullet": "Castellan Nicola de la Haye defended Lincoln Castle all winter → preserved eastern routes until 1217 victories ended Louis's claim"
           }
         ],
         "context": [
@@ -2723,7 +2723,7 @@
             "stem": "Loyal castellan Nicola de la Haye defended ____________ Castle all winter, keeping eastern links open for ____________."
           }
         ],
-        "watch_out": "Stay sharp on dates—the Edexcel exam unit ends in 1216."
+        "watch_out": "Stay sharp on dates—the Edexcel exam unit ends in 1216, though the final battles at Lincoln and Sandwich came in 1217."
       }
     ]
   }
