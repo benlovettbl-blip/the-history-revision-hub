@@ -603,7 +603,7 @@ function renderModelTiersHTML(modelTiers) {
   `;
 }
 
-function renderWorkbookAndExamKeyHTML(lesson, isGcse) {
+function renderWorkbookAndExamKeyHTML(lesson, isGcse, unitId = '') {
   const isThematic = lesson?.spine_mode === 'thematic';
   const wbStages = Array.isArray(lesson?.workbook_stages) ? lesson.workbook_stages : [];
   const spineStages = Array.isArray(lesson?.causal_domino_spine?.stages)
@@ -1027,7 +1027,7 @@ function printSecondaryTeacherGuide({ unitId, unitData, lesson, meta, tn, isGcse
   ${tn.hinge_question ? `<div class="box" style="background:#eff6ff;border-left:4px solid #2563eb;"><strong>Discussion Question:</strong> ${formatRichText(tn.hinge_question)}${tn.hinge_guidance ? `<br/><strong>What to Listen For:</strong> ${formatRichText(tn.hinge_guidance)}` : ''}</div>` : ''}
   ${miscHtml}
   <h2>4. Workbook &amp; Exam Answer Key</h2>
-  ${renderWorkbookAndExamKeyHTML(lesson, isGcse).replace(/<details\b/g, '<details open')}
+  ${renderWorkbookAndExamKeyHTML(lesson, isGcse, unitId).replace(/<details\b/g, '<details open')}
   <h2>5. Interactive Whiteboard (IWB) Lesson Answer Key</h2>
   ${renderSecondaryIwbAnswersHTML(lesson, tn)}
 </body>
@@ -1328,7 +1328,7 @@ export async function openUnifiedTeacherGuidance(lessonId, lessonIndex, unitId, 
 
         <!-- TAB 4: WORKBOOK & EXAM KEY -->
         <div id="tg-answers" class="tg-section" style="display: none;">
-          ${renderWorkbookAndExamKeyHTML(lesson, isGcse)}
+          ${renderWorkbookAndExamKeyHTML(lesson, isGcse, resolvedUnitId)}
         </div>
 
         <!-- TAB 5: IWB LESSON ANSWERS -->

@@ -11,7 +11,6 @@
 import { ensureUnitLoaded } from '../storage.js';
 import {
   getCanonicalGcsePaperCode,
-  getNonDuplicateExtraMockQuestions,
 } from './lesson_exam_practice_panel.js';
 import { normalizeLessonExamPractice } from './exam_practice_adapter.js';
 import { buildBoardExaminerDrillOverride } from './examiner_cap_rules.js';
@@ -1048,31 +1047,6 @@ function parseLessonKeyTopicMeta(unitId, lesson, lessonIndex, groupings = []) {
     ktNum = parseInt(titleKtMatch[1], 10) || 1;
     lessonCode = `KT ${titleKtMatch[1]}.${titleKtMatch[2]}`;
     cleanTitle = titleKtMatch[3].trim();
-  } else if (qInfo.family === 'aqa_in_what_ways_8') {
-    step3Label = '3. Select the strongest complexity link (comparing groups or change over time):';
-    conclusions = [
-      {
-        id: 'conc_best',
-        text: clippedClincher,
-        isBest: true,
-        feedback:
-          'Level 4 Complexity: contrasts differing social groups or short-term vs long-term impacts rather than simply listing causes.',
-      },
-      {
-        id: 'conc_causes',
-        text: 'This development was mainly caused by long-term background events earlier in the decade rather than changing how people lived.',
-        isBest: false,
-        feedback:
-          'Examiner trap: explaining causes instead of EFFECTS ("in what ways were lives affected") earns zero credit on Q5.',
-      },
-      {
-        id: 'conc_vague',
-        text: 'Overall, people’s lives changed a lot and everybody experienced things slightly differently during this time.',
-        isBest: false,
-        feedback:
-          'Level 1 assertion: lacks concrete social groups, laws, statistics, or regional contrast.',
-      },
-    ];
   } else {
     const idKtMatch = lessonId.match(/lesson_(\d+)_(\d+)/i);
     if (idKtMatch) {
@@ -2622,7 +2596,7 @@ export async function buildUnitExamDirectory(rawUnitId, { forceRefresh = false }
           rawQ,
           lesson,
           epContainer,
-          rawPrimaryQs,
+          normEp.questions,
         );
 
         const indicativeContent = Array.isArray(rawQ.indicativeContent)

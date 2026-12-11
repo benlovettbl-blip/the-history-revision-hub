@@ -1809,7 +1809,21 @@ export async function renderMobileExamTrainer(rawUnitId, options = {}) {
     `;
   }
 
-  const directory = await buildUnitExamDirectory(resolvedUnitId);
+  let directory;
+  try {
+    directory = await buildUnitExamDirectory(resolvedUnitId);
+  } catch (err) {
+    console.error('[MobileExamTrainer] Failed to build unit exam directory:', resolvedUnitId, err);
+    if (mainEl) {
+      mainEl.innerHTML = `
+        <div class="met-root ${trainerState.embeddedInHub ? 'is-hub-embedded' : ''}" style="padding:28px 16px;text-align:center;">
+          <p style="font-weight:700;color:#b91c1c;margin-bottom:10px;">Could not load exam questions for this unit.</p>
+          <button type="button" class="met-btn met-btn-primary" onclick="window.location.reload()">Reload Page</button>
+        </div>
+      `;
+    }
+    return;
+  }
   trainerState.directory = directory;
 
   // Resolve incoming lessonIndex / ?lesson= / questionNum deep-link options
@@ -1892,7 +1906,7 @@ export async function renderMobileExamTrainer(rawUnitId, options = {}) {
     }
   } else if ((urlSlot || Array.isArray(options.familyFilter)) && Array.isArray(trainerState.familyFilter) && trainerState.familyFilter.length > 0) {
     const firstSlotMatch = directory.allQuestions.find((q) =>
-      trainerState.familyFilter.includes(q.familyKey),
+      trainerState.familyFilter.includes(q.family),
     );
     if (firstSlotMatch) {
       getOrCreateCardState(firstSlotMatch).openPanel = 'wagoll';
@@ -1918,7 +1932,19 @@ export async function renderSlideOverQuestionCards(
   if (!containerEl) return;
   const resolvedUnitId = resolveGcseExamUnitId(rawUnitId);
   trainerState.unitId = resolvedUnitId;
-  const directory = await buildUnitExamDirectory(resolvedUnitId);
+  let directory;
+  try {
+    directory = await buildUnitExamDirectory(resolvedUnitId);
+  } catch (err) {
+    console.error('[MobileExamTrainer] Failed to build slide-over exam directory:', resolvedUnitId, err);
+    containerEl.innerHTML = `
+      <div class="met-root" style="padding:24px 16px;text-align:center;">
+        <p style="font-weight:700;color:#b91c1c;margin-bottom:10px;">Could not load exam questions for this unit.</p>
+        <button type="button" class="met-btn met-btn-primary" onclick="window.location.reload()">Reload Page</button>
+      </div>
+    `;
+    return;
+  }
   trainerState.directory = directory;
 
   let matches = [];
