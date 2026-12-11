@@ -532,7 +532,7 @@ function renderVisualOrganiserBodyHTML(norm, { isEnlarged = false, isKs2 = false
     `;
   } else if (norm.layout === 'domino') {
     inner = `
-      <div class="vo-domino-track">
+      <div class="vo-domino-track" data-vo-count="${norm.nodes.length}">
         ${norm.nodes
           .map(
             (n, idx) => `
@@ -544,11 +544,18 @@ function renderVisualOrganiserBodyHTML(norm, { isEnlarged = false, isKs2 = false
               </div>
               <div class="vo-node-title">${escHtml(n.title)}</div>
               <p class="vo-node-detail vo-maskable" data-vo-mask="1">${escHtml(n.detail)}</p>
+              ${
+                n.hinge
+                  ? `<div class="vo-hinge-chip">
+                      <span class="vo-hinge-arrow" aria-hidden="true">&rarr;</span>
+                      <span class="vo-hinge-text">${escHtml(n.hinge)}</span>
+                    </div>`
+                  : ''
+              }
             </div>
             ${
               idx < norm.nodes.length - 1
                 ? `<div class="vo-domino-connector" aria-hidden="true">
-                    ${n.hinge ? `<span class="vo-hinge-chip">${escHtml(n.hinge)}</span>` : ''}
                     ${CHEVRON_SVG}
                   </div>`
                 : ''
