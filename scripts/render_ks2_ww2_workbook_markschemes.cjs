@@ -429,7 +429,6 @@ const ILLUSTRATED_KEYS = {
       'Reading decoded U-boat positions let the Royal Navy steer food convoys safely around German wolf packs, keeping vital bread and supplies reaching British ports.',
     ],
     t3: [
-      'Cipher Challenge Key: Code I V U  F J H I U (+1 forward shift) decodes to: <strong>HUT EIGHT</strong> (Alan Turing’s wooden office at Bletchley Park!).',
       'Every key press clicked one rotor forward by one step, changing the electrical path completely so pressing the same letter twice lit up two different coded letters.',
       'Around 75% of Bletchley Park’s 10,000 workers were women—especially Wrens operating clattering Bombe machines, sorting index cards, and translating thousands of messages daily.',
       'If Germany had guessed Britain could read Enigma, German commanders would immediately have changed their cipher machines and cut off Britain’s lifesaving intelligence.',
@@ -845,7 +844,7 @@ function buildIllustratedTeacherHtml() {
         <tr>
           <td style="width: 28%; font-weight: 700;">${esc(r.title)}</td>
           <td style="width: 30%; font-weight: 600;">${esc(r.prompt)}</td>
-          <td>${esc(key.t3[i] || '')}</td>
+          <td>${sanitizeInlineModelHtml(key.t3[i] || '')}</td>
         </tr>`,
       )
       .join('\n');

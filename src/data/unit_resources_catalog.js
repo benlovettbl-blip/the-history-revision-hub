@@ -64,6 +64,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_stone_to_iron_age/pupil_workbook.html',
       pdfUrl: '/pdfs/ks2_stone_to_iron_age_pupil_workbook.pdf',
       downloadName: 'KS2_Stone_Age_to_Iron_Age_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_stone_to_iron_age/workbook_markscheme_illustrated.html',
+      markSchemePdfUrl: '/pdfs/ks2_stone_to_iron_age_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     spineWorkbook: {
@@ -75,6 +77,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_stone_to_iron_age/pupil_workbook_spine.html',
       pdfUrl: '/pdfs/ks2_stone_to_iron_age_pupil_workbook_spine.pdf',
       downloadName: 'KS2_Stone_Age_to_Iron_Age_Structured_Spine_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_stone_to_iron_age/workbook_markscheme_spine.html',
+      markSchemePdfUrl: '/pdfs/ks2_stone_to_iron_age_pupil_workbook_spine_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
@@ -154,6 +158,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_ancient_egypt/pupil_workbook.html',
       pdfUrl: '/pdfs/ks2_ancient_egypt_pupil_workbook.pdf',
       downloadName: 'KS2_Ancient_Egypt_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_ancient_egypt/workbook_markscheme_illustrated.html',
+      markSchemePdfUrl: '/pdfs/ks2_ancient_egypt_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     spineWorkbook: {
@@ -165,6 +171,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_ancient_egypt/pupil_workbook_spine.html',
       pdfUrl: '/pdfs/ks2_ancient_egypt_pupil_workbook_spine.pdf',
       downloadName: 'KS2_Ancient_Egypt_Structured_Spine_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_ancient_egypt/workbook_markscheme_spine.html',
+      markSchemePdfUrl: '/pdfs/ks2_ancient_egypt_pupil_workbook_spine_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
@@ -244,6 +252,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_ancient_greece/pupil_workbook.html',
       pdfUrl: '/pdfs/ks2_ancient_greece_pupil_workbook.pdf',
       downloadName: 'KS2_Ancient_Greece_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_ancient_greece/workbook_markscheme_illustrated.html',
+      markSchemePdfUrl: '/pdfs/ks2_ancient_greece_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     spineWorkbook: {
@@ -255,6 +265,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_ancient_greece/pupil_workbook_spine.html',
       pdfUrl: '/pdfs/ks2_ancient_greece_pupil_workbook_spine.pdf',
       downloadName: 'KS2_Ancient_Greece_Structured_Spine_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_ancient_greece/workbook_markscheme_spine.html',
+      markSchemePdfUrl: '/pdfs/ks2_ancient_greece_pupil_workbook_spine_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
@@ -334,6 +346,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_early_islamic_baghdad/pupil_workbook.html',
       pdfUrl: '/pdfs/ks2_early_islamic_baghdad_pupil_workbook.pdf',
       downloadName: 'KS2_Early_Islamic_Baghdad_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_early_islamic_baghdad/workbook_markscheme_illustrated.html',
+      markSchemePdfUrl: '/pdfs/ks2_early_islamic_baghdad_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     spineWorkbook: {
@@ -345,6 +359,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_early_islamic_baghdad/pupil_workbook_spine.html',
       pdfUrl: '/pdfs/ks2_early_islamic_baghdad_pupil_workbook_spine.pdf',
       downloadName: 'KS2_Early_Islamic_Baghdad_Structured_Spine_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_early_islamic_baghdad/workbook_markscheme_spine.html',
+      markSchemePdfUrl: '/pdfs/ks2_early_islamic_baghdad_pupil_workbook_spine_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
@@ -424,6 +440,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_maya_civilisation/pupil_workbook.html',
       pdfUrl: '/pdfs/ks2_maya_civilisation_pupil_workbook.pdf',
       downloadName: 'KS2_Ancient_Maya_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_maya_civilisation/workbook_markscheme_illustrated.html',
+      markSchemePdfUrl: '/pdfs/ks2_maya_civilisation_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     spineWorkbook: {
@@ -435,6 +453,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_maya_civilisation/pupil_workbook_spine.html',
       pdfUrl: '/pdfs/ks2_maya_civilisation_pupil_workbook_spine.pdf',
       downloadName: 'KS2_Ancient_Maya_Structured_Spine_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_maya_civilisation/workbook_markscheme_spine.html',
+      markSchemePdfUrl: '/pdfs/ks2_maya_civilisation_pupil_workbook_spine_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
@@ -514,6 +534,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_crime_and_punishment/pupil_workbook.html',
       pdfUrl: '/pdfs/ks2_crime_and_punishment_pupil_workbook.pdf',
       downloadName: 'KS2_Crime_and_Punishment_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_crime_and_punishment/workbook_markscheme_illustrated.html',
+      markSchemePdfUrl: '/pdfs/ks2_crime_and_punishment_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     spineWorkbook: {
@@ -525,6 +547,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_crime_and_punishment/pupil_workbook_spine.html',
       pdfUrl: '/pdfs/ks2_crime_and_punishment_pupil_workbook_spine.pdf',
       downloadName: 'KS2_Crime_and_Punishment_Structured_Spine_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_crime_and_punishment/workbook_markscheme_spine.html',
+      markSchemePdfUrl: '/pdfs/ks2_crime_and_punishment_pupil_workbook_spine_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
@@ -604,6 +628,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_kingdom_of_benin/pupil_workbook.html',
       pdfUrl: '/pdfs/ks2_kingdom_of_benin_pupil_workbook.pdf',
       downloadName: 'KS2_Kingdom_of_Benin_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_kingdom_of_benin/workbook_markscheme_illustrated.html',
+      markSchemePdfUrl: '/pdfs/ks2_kingdom_of_benin_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     spineWorkbook: {
@@ -615,6 +641,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_kingdom_of_benin/pupil_workbook_spine.html',
       pdfUrl: '/pdfs/ks2_kingdom_of_benin_pupil_workbook_spine.pdf',
       downloadName: 'KS2_Kingdom_of_Benin_Structured_Spine_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_kingdom_of_benin/workbook_markscheme_spine.html',
+      markSchemePdfUrl: '/pdfs/ks2_kingdom_of_benin_pupil_workbook_spine_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
@@ -694,6 +722,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_victorian_britain/pupil_workbook.html',
       pdfUrl: '/pdfs/ks2_victorian_britain_pupil_workbook.pdf',
       downloadName: 'KS2_Victorian_Britain_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_victorian_britain/workbook_markscheme_illustrated.html',
+      markSchemePdfUrl: '/pdfs/ks2_victorian_britain_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     spineWorkbook: {
@@ -705,6 +735,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_victorian_britain/pupil_workbook_spine.html',
       pdfUrl: '/pdfs/ks2_victorian_britain_pupil_workbook_spine.pdf',
       downloadName: 'KS2_Victorian_Britain_Structured_Spine_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_victorian_britain/workbook_markscheme_spine.html',
+      markSchemePdfUrl: '/pdfs/ks2_victorian_britain_pupil_workbook_spine_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
@@ -784,6 +816,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_local_history_detective/pupil_workbook.html',
       pdfUrl: '/pdfs/ks2_local_history_detective_pupil_workbook.pdf',
       downloadName: 'KS2_Local_History_Detective_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_local_history_detective/workbook_markscheme_illustrated.html',
+      markSchemePdfUrl: '/pdfs/ks2_local_history_detective_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     spineWorkbook: {
@@ -795,6 +829,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_local_history_detective/pupil_workbook_spine.html',
       pdfUrl: '/pdfs/ks2_local_history_detective_pupil_workbook_spine.pdf',
       downloadName: 'KS2_Local_History_Detective_Structured_Spine_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_local_history_detective/workbook_markscheme_spine.html',
+      markSchemePdfUrl: '/pdfs/ks2_local_history_detective_pupil_workbook_spine_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
@@ -874,6 +910,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_romans/pupil_workbook.html',
       pdfUrl: '/pdfs/ks2_romans_pupil_workbook.pdf',
       downloadName: 'KS2_Romans_in_Britain_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_romans/workbook_markscheme_illustrated.html',
+      markSchemePdfUrl: '/pdfs/ks2_romans_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     spineWorkbook: {
@@ -885,6 +923,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_romans/pupil_workbook_spine.html',
       pdfUrl: '/pdfs/ks2_romans_pupil_workbook_spine.pdf',
       downloadName: 'KS2_Romans_in_Britain_Structured_Spine_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_romans/workbook_markscheme_spine.html',
+      markSchemePdfUrl: '/pdfs/ks2_romans_pupil_workbook_spine_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
@@ -964,6 +1004,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_anglo_saxons_vikings/pupil_workbook.html',
       pdfUrl: '/pdfs/ks2_anglo_saxons_vikings_pupil_workbook.pdf',
       downloadName: 'KS2_Anglo_Saxons_and_Vikings_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_anglo_saxons_vikings/workbook_markscheme_illustrated.html',
+      markSchemePdfUrl: '/pdfs/ks2_anglo_saxons_vikings_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     spineWorkbook: {
@@ -975,6 +1017,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_anglo_saxons_vikings/pupil_workbook_spine.html',
       pdfUrl: '/pdfs/ks2_anglo_saxons_vikings_pupil_workbook_spine.pdf',
       downloadName: 'KS2_Anglo_Saxons_and_Vikings_Structured_Spine_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_anglo_saxons_vikings/workbook_markscheme_spine.html',
+      markSchemePdfUrl: '/pdfs/ks2_anglo_saxons_vikings_pupil_workbook_spine_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
