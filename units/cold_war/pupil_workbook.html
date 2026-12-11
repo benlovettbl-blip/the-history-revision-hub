@@ -411,6 +411,108 @@
     }
   
     
+    /* === SHARED KS3 CLEAN EXTENDED WRITING RECTO (ZERO PRINT GIVEAWAYS) === */
+    .kew-body {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .kew-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      border-bottom: 2px solid #000000;
+      padding-bottom: 4px;
+      margin-bottom: 5px;
+    }
+    .kew-kicker {
+      font-size: 7.2pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: #000000;
+    }
+    .kew-stem {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 10.8pt;
+      font-weight: 900;
+      line-height: 1.22;
+      margin-top: 2px;
+      color: #000000;
+    }
+    .kew-pill {
+      border: 1.2px solid #000000;
+      padding: 2.5px 7px;
+      font-size: 7.0pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      white-space: nowrap;
+      flex-shrink: 0;
+      color: #000000;
+    }
+    .kew-connectives {
+      border: 1.2px solid #000000;
+      border-left: 3.5px solid #000000;
+      padding: 4px 8px;
+      margin-bottom: 4px;
+      font-size: 7.2pt;
+      line-height: 1.32;
+      color: #000000;
+    }
+    .kew-col-legend {
+      display: flex;
+      border-bottom: 1.2px solid #000000;
+      font-size: 6.7pt;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.25px;
+      color: #000000;
+    }
+    .kew-col-margin-hdr {
+      width: 26mm;
+      flex-shrink: 0;
+      padding: 2px 4px 2px 0;
+      border-right: 1.3px solid #000000;
+    }
+    .kew-col-body-hdr {
+      flex: 1;
+      padding: 2px 0 2px 7px;
+    }
+    .kew-ruled-stack {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+    .kew-margin-rule {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 26mm;
+      width: 1.3px;
+      background: #000000;
+    }
+    .kew-line {
+      height: 8.5mm;
+      min-height: 8.5mm;
+      max-height: 8.5mm;
+      flex: none;
+      border-bottom: 0.85px solid #000000;
+    }
+    .kew-selfcheck {
+      border-top: 1px solid #000000;
+      padding: 3px 0 2px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7.0pt;
+      font-weight: 800;
+      color: #000000;
+    }
+  
+    
     /* === SHARED KS3 EDITORIAL BACK COVER (V3 HOME READ-ALOUD + ALIGNED BANDS) === */
     .kbc-page {
       padding: 6mm 9mm 6mm 6mm !important;
@@ -612,7 +714,7 @@
     }
     .kbc-signoff {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) auto 15.5mm auto 44.5mm;
+      grid-template-columns: minmax(0, 1fr) auto 14.5mm auto 37mm;
       align-items: baseline;
       column-gap: 1.4mm;
       margin-top: 0.95mm;
@@ -1521,7 +1623,7 @@
         </div>
       </div>
       <div>
-        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task 1B &bull; Defend Your Largest Slice: Which Driver Turned Wartime Allies Into Rivals in 1945?</div>
+        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task 1B (5 mins &bull; Short 5–6 Line Defence) &bull; Which Driver Turned Wartime Allies Into Rivals in 1945?</div>
         <div style="font-size: 7.4pt; font-style: italic; margin-bottom: 3px;">The factor deserving my largest slice is... because... Even though [other factor] created suspicion, it was [largest factor] that made rivalry unavoidable because...</div>
         <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
       </div>
@@ -1529,50 +1631,36 @@
       <div class="page-footer-strip"><span class="footer-page-num">Page 4 of 36 &bull; The History Revision Hub</span><span class="footer-quip">Enquiry 1: Thinking Lab • Now turn across the gutter to write your answer on Page 5.</span></div>
     </div>
   </div>
-  <div class="page page-container recto-page" id="page-5">
-    <div class="page-body-full">
+  <div class="page page-container recto-page" id="page-5" data-ks3-writing-layout="clean-recto-v1">
+    <div class="kew-body page-body-full">
       <div>
-        <div class="wb-header-bar">
-          <div style="flex: 1;">
-            <div class="wb-kicker">Enquiry 1 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</div>
-            <div class="recto-task-stem" style="font-family: 'Playfair Display', Georgia, serif; font-size: 11pt; font-weight: 900; line-height: 1.22; margin-top: 2px;">
-              Explain why rival ideologies and the 1945 nuclear monopoly turned the USA and USSR into bitter enemies.
-            </div>
+        <div class="kew-header">
+          <div style="flex: 1; min-width: 0;">
+            <div class="kew-kicker">Enquiry 1 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</div>
+            <div class="kew-stem recto-task-stem">Explain why rival ideologies and the 1945 nuclear monopoly turned the USA and USSR into bitter enemies.</div>
           </div>
-          <div class="wb-pill-box">Use pp. 2–4 Evidence</div>
+          <div class="kew-pill">Use pp. 2–3 &amp; Lab p. 4</div>
         </div>
 
-        <div style="border: 1.2px solid #000000; padding: 5px 8px; margin-bottom: 5px;">
-          <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 5px;">
-            
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">PEEL Paragraph 1:</strong> Explain how opposite economic and political systems—plus 1917–1939 mistrust—prevented lasting post-war cooperation.
-      </div>
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">PEEL Paragraph 2:</strong> Explain how America’s July 1945 Alamogordo test and Hiroshima bombs triggered Soviet fear and a nuclear arms race across Europe’s power vacuum.
-      </div>
-          </div>
-          <div style="border-top: 0.9px solid #000000; padding-top: 4px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px;">
-            <span style="font-size: 6.9pt; font-weight: 900; text-transform: uppercase; margin-right: 3px;">Word Bank:</span>
-            <span class="wb-word-chip">free-market capitalism</span><span class="wb-word-chip">command socialism</span><span class="wb-word-chip">liberal democracy</span><span class="wb-word-chip">one-party dictatorship</span><span class="wb-word-chip">Nazi-Soviet Pact (1939)</span><span class="wb-word-chip">Alamogordo test (July 1945)</span><span class="wb-word-chip">nuclear monopoly</span><span class="wb-word-chip">power vacuum</span>
-          </div>
-          <div style="border-top: 0.8px dashed #64748b; margin-top: 4px; padding-top: 3px; font-size: 6.9pt; font-style: italic;">
-            <strong>Connectives:</strong> The factor deserving my largest slice is... because... • This interacted with... meaning that... • Overall, the deepest driver of rivalry was...
-          </div>
+        <div class="kew-connectives">
+          <strong>Analytical Connectives:</strong> One key reason was... because... &bull; This mattered because it led directly to... &bull; Furthermore, a second decisive driver was... &bull; Consequently, ...
         </div>
 
-        
-      <div class="wb-ruled-stack" style="position: relative;">
-        <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.3px; background: #000000;"></div>
-        <div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div>
-      </div>
+        <div class="kew-col-legend">
+          <div class="kew-col-margin-hdr">Para / Plan</div>
+          <div class="kew-col-body-hdr">Extended Disciplinary Response &bull; Argument, Evidence From Notes &amp; Judgement</div>
+        </div>
+        <div class="kew-ruled-stack">
+          <div class="kew-margin-rule"></div>
+          <div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div>
+        </div>
       </div>
 
       <div>
-        <div style="display: flex; justify-content: space-between; font-size: 7pt; font-weight: 800; border-top: 1px solid #000000; padding: 3px 0 2px 0;">
+        <div class="kew-selfcheck">
           <span>Self-Check: &#9744; Clear Opening Point</span>
-          <span>&#9744; Precise Dates &amp; Word-Bank Evidence</span>
-          <span>&#9744; Causal Link &ldquo;Because / Consequently&rdquo;</span>
+          <span>&#9744; Precise Dates &amp; Evidence From Notes</span>
+          <span>&#9744; Causal Link &amp; Clear Judgement</span>
         </div>
         <div class="page-footer-strip"><span class="footer-quip">Enquiry 1 Extended Writing • Log your key takeaway on the Mind-Map Spine (pp. 32–33).</span><span class="footer-page-num">The History Revision Hub &bull; Page 5 of 36</span></div>
       </div>
@@ -2017,7 +2105,7 @@
         </div>
 
       <div>
-        <div style="font-size: 8.2pt; font-weight: 900; margin-bottom: 2px;">Task 2C &bull; Which Shift Shattered the Grand Alliance Fastest—and What Do Truman &amp; Dr Hachiya Reveal?</div>
+        <div style="font-size: 8.2pt; font-weight: 900; margin-bottom: 2px;">Task 2C (5 mins &bull; Short 5–6 Line Defence) &bull; Which Shift Shattered the Grand Alliance Fastest—and What Do Truman &amp; Dr Hachiya Reveal?</div>
         <div style="font-size: 7.2pt; font-style: italic; margin-bottom: 3px;">Which single shift between February and August 1945—leaders, Poland, atomic power, or reparations—shattered the Grand Alliance fastest, and how do Truman’s and Dr Hachiya’s diaries reveal both superpower rivalry and its human cost?</div>
         <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
       </div>
@@ -2025,53 +2113,36 @@
       <div class="page-footer-strip"><span class="footer-page-num">Page 8 of 36 &bull; The History Revision Hub</span><span class="footer-quip">Enquiry 2: Thinking Lab • Now turn across the gutter to write your answer on Page 9.</span></div>
     </div>
   </div>
-  <div class="page page-container recto-page" id="page-9">
-    <div class="page-body-full">
+  <div class="page page-container recto-page" id="page-9" data-ks3-writing-layout="clean-recto-v1">
+    <div class="kew-body page-body-full">
       <div>
-        <div class="wb-header-bar">
-          <div style="flex: 1;">
-            <div class="wb-kicker">Enquiry 2 &bull; Chronological Narrative • Beginning, Middle &amp; Outcome (3 Short Paragraphs • 10 mins)</div>
-            <div class="recto-task-stem" style="font-family: 'Playfair Display', Georgia, serif; font-size: 11pt; font-weight: 900; line-height: 1.22; margin-top: 2px;">
-              Write a narrative account analysing how relations between the Grand Alliance broke down between Yalta and Potsdam (February–August 1945).
-            </div>
+        <div class="kew-header">
+          <div style="flex: 1; min-width: 0;">
+            <div class="kew-kicker">Enquiry 2 &bull; Chronological Narrative • Beginning, Middle &amp; Outcome (3 Short Paragraphs • 10 mins)</div>
+            <div class="kew-stem recto-task-stem">Write a narrative account analysing how relations between the Grand Alliance broke down between Yalta and Potsdam (February–August 1945).</div>
           </div>
-          <div class="wb-pill-box">Use pp. 6–8 Evidence</div>
+          <div class="kew-pill">Use pp. 6–7 &amp; Lab p. 8</div>
         </div>
 
-        <div style="border: 1.2px solid #000000; padding: 5px 8px; margin-bottom: 5px;">
-          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 5px;">
-            
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">Step 1 (Beginning — Feb 1945): Yalta Cooperation:</strong> Describe the wartime compromises reached by Churchill, Roosevelt, and Stalin at Yalta over four German zones, the UN, and free elections [2.1].
-      </div>
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">Step 2 (Turning Point — Spring 1945): Poland &amp; Truman:</strong> Explain how Stalin installing the pro-Soviet Lublin regime in Poland and Truman replacing Roosevelt after April 1945 soured relations [2.2, 2.3].
-      </div>
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">Step 3 (Outcome — July–Aug 1945): Potsdam Deadlock:</strong> Show how the US Trinity atomic test and clashes over German reparations at Potsdam left Europe divided into rival camps [2.4, 2.5].
-      </div>
-          </div>
-          <div style="border-top: 0.9px solid #000000; padding-top: 4px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px;">
-            <span style="font-size: 6.9pt; font-weight: 900; text-transform: uppercase; margin-right: 3px;">Word Bank:</span>
-            <span class="wb-word-chip">Yalta Conference (Feb 1945)</span><span class="wb-word-chip">Declaration on Liberated Europe</span><span class="wb-word-chip">Lublin Poles</span><span class="wb-word-chip">Harry S. Truman</span><span class="wb-word-chip">Clement Attlee</span><span class="wb-word-chip">Trinity atomic test</span><span class="wb-word-chip">Potsdam Conference</span><span class="wb-word-chip">reparations</span>
-          </div>
-          <div style="border-top: 0.8px dashed #64748b; margin-top: 4px; padding-top: 3px; font-size: 6.9pt; font-style: italic;">
-            <strong>Connectives:</strong> At first in February 1945, Allies agreed... • Relations shifted sharply between April and July because... • Consequently, by August 1945 cooperation failed because...
-          </div>
+        <div class="kew-connectives">
+          <strong>Analytical Connectives:</strong> At first, events began when... &bull; This triggered a sharp turning point because... &bull; As a consequence, tensions escalated when... &bull; Ultimately, this resulted in...
         </div>
 
-        
-      <div class="wb-ruled-stack" style="position: relative;">
-        <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.3px; background: #000000;"></div>
-        <div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div>
-      </div>
+        <div class="kew-col-legend">
+          <div class="kew-col-margin-hdr">Para / Plan</div>
+          <div class="kew-col-body-hdr">Extended Disciplinary Response &bull; Argument, Evidence From Notes &amp; Judgement</div>
+        </div>
+        <div class="kew-ruled-stack">
+          <div class="kew-margin-rule"></div>
+          <div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div>
+        </div>
       </div>
 
       <div>
-        <div style="display: flex; justify-content: space-between; font-size: 7pt; font-weight: 800; border-top: 1px solid #000000; padding: 3px 0 2px 0;">
+        <div class="kew-selfcheck">
           <span>Self-Check: &#9744; Clear Opening Point</span>
-          <span>&#9744; Precise Dates &amp; Word-Bank Evidence</span>
-          <span>&#9744; Causal Link &ldquo;Because / Consequently&rdquo;</span>
+          <span>&#9744; Precise Dates &amp; Evidence From Notes</span>
+          <span>&#9744; Causal Link &amp; Clear Judgement</span>
         </div>
         <div class="page-footer-strip"><span class="footer-quip">Enquiry 2 Extended Writing • Log your key takeaway on the Mind-Map Spine (pp. 32–33).</span><span class="footer-page-num">The History Revision Hub &bull; Page 9 of 36</span></div>
       </div>
@@ -2481,7 +2552,7 @@
       </div>
 
       <div>
-        <div style="font-size: 8.2pt; font-weight: 900; margin-bottom: 2px;">Task 3C &bull; Using Both the Map &amp; Mayor Reuter’s Speech, Why Did Berlin Divide Europe?</div>
+        <div style="font-size: 8.2pt; font-weight: 900; margin-bottom: 2px;">Task 3C (5 mins &bull; Short 5–6 Line Defence) &bull; Using Both the Map &amp; Mayor Reuter’s Speech, Why Did Berlin Divide Europe?</div>
         <div style="font-size: 7.3pt; font-style: italic; margin-bottom: 3px;">Quote one phrase from Reuter and link it to Berlin’s geographical isolation inside the Soviet zone.</div>
         <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
       </div>
@@ -2489,50 +2560,36 @@
       <div class="page-footer-strip"><span class="footer-page-num">Page 12 of 36 &bull; The History Revision Hub</span><span class="footer-quip">Enquiry 3: Thinking Lab • Now turn across the gutter to write your answer on Page 13.</span></div>
     </div>
   </div>
-  <div class="page page-container recto-page" id="page-13">
-    <div class="page-body-full">
+  <div class="page page-container recto-page" id="page-13" data-ks3-writing-layout="clean-recto-v1">
+    <div class="kew-body page-body-full">
       <div>
-        <div class="wb-header-bar">
-          <div style="flex: 1;">
-            <div class="wb-kicker">Enquiry 3 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</div>
-            <div class="recto-task-stem" style="font-family: 'Playfair Display', Georgia, serif; font-size: 11pt; font-weight: 900; line-height: 1.22; margin-top: 2px;">
-              Explain why American containment and the Berlin Blockade (1948–1949) divided Europe into permanent rival blocs.
-            </div>
+        <div class="kew-header">
+          <div style="flex: 1; min-width: 0;">
+            <div class="kew-kicker">Enquiry 3 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</div>
+            <div class="kew-stem recto-task-stem">Explain why American containment and the Berlin Blockade (1948–1949) divided Europe into permanent rival blocs.</div>
           </div>
-          <div class="wb-pill-box">Use pp. 10–12 Evidence</div>
+          <div class="kew-pill">Use pp. 10–11 &amp; Lab p. 12</div>
         </div>
 
-        <div style="border: 1.2px solid #000000; padding: 5px 8px; margin-bottom: 5px;">
-          <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 5px;">
-            
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">PEEL Paragraph 1:</strong> Explain how Soviet salami tactics, Churchill’s Iron Curtain warning, the Truman Doctrine, and $13bn Marshall Aid sparked Cominform and split Europe economically and politically.
-      </div>
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">PEEL Paragraph 2:</strong> Explain how the 1948 Deutsche Mark triggered Stalin’s Berlin Blockade, how Operation Vittles defeated it peacefully, and why Germany and Europe hardened into FRG, GDR, NATO, and the Warsaw Pact.
-      </div>
-          </div>
-          <div style="border-top: 0.9px solid #000000; padding-top: 4px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px;">
-            <span style="font-size: 6.9pt; font-weight: 900; text-transform: uppercase; margin-right: 3px;">Word Bank:</span>
-            <span class="wb-word-chip">Iron Curtain</span><span class="wb-word-chip">Truman Doctrine</span><span class="wb-word-chip">Marshall Plan</span><span class="wb-word-chip">Cominform</span><span class="wb-word-chip">Deutsche Mark</span><span class="wb-word-chip">Berlin Blockade (1948–49)</span><span class="wb-word-chip">Operation Vittles</span><span class="wb-word-chip">NATO (1949)</span>
-          </div>
-          <div style="border-top: 0.8px dashed #64748b; margin-top: 4px; padding-top: 3px; font-size: 6.9pt; font-style: italic;">
-            <strong>Connectives:</strong> In this primary source, the phrase “...” reveals that... • On the map, this connected directly to... • Consequently, events escalated because...
-          </div>
+        <div class="kew-connectives">
+          <strong>Analytical Connectives:</strong> One key reason was... because... &bull; This mattered because it led directly to... &bull; Furthermore, a second decisive driver was... &bull; Consequently, ...
         </div>
 
-        
-      <div class="wb-ruled-stack" style="position: relative;">
-        <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.3px; background: #000000;"></div>
-        <div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div>
-      </div>
+        <div class="kew-col-legend">
+          <div class="kew-col-margin-hdr">Para / Plan</div>
+          <div class="kew-col-body-hdr">Extended Disciplinary Response &bull; Argument, Evidence From Notes &amp; Judgement</div>
+        </div>
+        <div class="kew-ruled-stack">
+          <div class="kew-margin-rule"></div>
+          <div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div>
+        </div>
       </div>
 
       <div>
-        <div style="display: flex; justify-content: space-between; font-size: 7pt; font-weight: 800; border-top: 1px solid #000000; padding: 3px 0 2px 0;">
+        <div class="kew-selfcheck">
           <span>Self-Check: &#9744; Clear Opening Point</span>
-          <span>&#9744; Precise Dates &amp; Word-Bank Evidence</span>
-          <span>&#9744; Causal Link &ldquo;Because / Consequently&rdquo;</span>
+          <span>&#9744; Precise Dates &amp; Evidence From Notes</span>
+          <span>&#9744; Causal Link &amp; Clear Judgement</span>
         </div>
         <div class="page-footer-strip"><span class="footer-quip">Enquiry 3 Extended Writing • Log your key takeaway on the Mind-Map Spine (pp. 32–33).</span><span class="footer-page-num">The History Revision Hub &bull; Page 13 of 36</span></div>
       </div>
@@ -2964,7 +3021,7 @@
         </svg>
       </div>
       <div>
-        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task 4B &bull; Defend Your Peak Spike: How Close Did Humanity Come—and Who Saved Peace on 27–28 October?</div>
+        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task 4B (5 mins &bull; Short 5–6 Line Defence) &bull; Defend Your Peak Spike: How Close Did Humanity Come—and Who Saved Peace on 27–28 October?</div>
         <div style="font-size: 7.4pt; font-style: italic; margin-bottom: 4px;">Weigh Kennedy’s quarantine, Vasili Arkhipov aboard Sub B-59, and the secret Turkey Jupiter missile swap.</div>
         <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
       </div>
@@ -2972,53 +3029,36 @@
       <div class="page-footer-strip"><span class="footer-page-num">Page 16 of 36 &bull; The History Revision Hub</span><span class="footer-quip">Enquiry 4: Thinking Lab • Now turn across the gutter to write your answer on Page 17.</span></div>
     </div>
   </div>
-  <div class="page page-container recto-page" id="page-17">
-    <div class="page-body-full">
+  <div class="page page-container recto-page" id="page-17" data-ks3-writing-layout="clean-recto-v1">
+    <div class="kew-body page-body-full">
       <div>
-        <div class="wb-header-bar">
-          <div style="flex: 1;">
-            <div class="wb-kicker">Enquiry 4 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (Agree / Disagree / Verdict • 15 mins)</div>
-            <div class="recto-task-stem" style="font-family: 'Playfair Display', Georgia, serif; font-size: 11pt; font-weight: 900; line-height: 1.22; margin-top: 2px;">
-              ‘President Kennedy’s decisive leadership and naval quarantine were the main reasons the Cuban Missile Crisis was resolved peacefully.’ How far do you agree?
-            </div>
+        <div class="kew-header">
+          <div style="flex: 1; min-width: 0;">
+            <div class="kew-kicker">Enquiry 4 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (Agree / Disagree / Verdict • 15 mins)</div>
+            <div class="kew-stem recto-task-stem">‘President Kennedy’s decisive leadership and naval quarantine were the main reasons the Cuban Missile Crisis was resolved peacefully.’ How far do you agree?</div>
           </div>
-          <div class="wb-pill-box">Use pp. 14–16 Evidence</div>
+          <div class="kew-pill">Use pp. 14–15 &amp; Lab p. 16</div>
         </div>
 
-        <div style="border: 1.2px solid #000000; padding: 5px 8px; margin-bottom: 5px;">
-          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 5px;">
-            
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">PEEL Paragraph 1 (Agree): Kennedy’s Naval Quarantine:</strong> Explain how Kennedy overruled military chiefs demanding airstrikes on Cuba and chose a naval quarantine that bought vital time for talks [4.2, 4.3].
-      </div>
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">PEEL Paragraph 2 (Disagree): Khrushchev &amp; Secret Turkey Swap:</strong> Challenge the statement by explaining Khrushchev’s willingness to pull back and Robert Kennedy’s secret deal removing US Jupiter missiles from Turkey, driven by shared fear of nuclear war [4.4, 4.5].
-      </div>
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">Final Verdict (2–3 Sentences):</strong> State clearly how far you agree overall (avoid 50/50), judging why either Kennedy’s restraint or mutual compromise under nuclear fear mattered most.
-      </div>
-          </div>
-          <div style="border-top: 0.9px solid #000000; padding-top: 4px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px;">
-            <span style="font-size: 6.9pt; font-weight: 900; text-transform: uppercase; margin-right: 3px;">Word Bank:</span>
-            <span class="wb-word-chip">Cuban Missile Crisis (1962)</span><span class="wb-word-chip">ExComm</span><span class="wb-word-chip">naval quarantine</span><span class="wb-word-chip">Operation Anadyr</span><span class="wb-word-chip">DEFCON 2</span><span class="wb-word-chip">Vasili Arkhipov (B-59)</span><span class="wb-word-chip">Jupiter missiles (Turkey)</span><span class="wb-word-chip">Moscow-Washington Hotline</span>
-          </div>
-          <div style="border-top: 0.8px dashed #64748b; margin-top: 4px; padding-top: 3px; font-size: 6.9pt; font-style: italic;">
-            <strong>Connectives:</strong> Nuclear tension peaked most dangerously at Stage... because... • Earlier moves heightened suspicion because... • Crucially, catastrophe was avoided when...
-          </div>
+        <div class="kew-connectives">
+          <strong>Analytical Connectives:</strong> There is strong evidence to agree that... because... &bull; However, a powerful counter-argument is... &bull; Weighing both sides, ... was more decisive because... &bull; Overall, I agree / disagree because...
         </div>
 
-        
-      <div class="wb-ruled-stack" style="position: relative;">
-        <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.3px; background: #000000;"></div>
-        <div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div>
-      </div>
+        <div class="kew-col-legend">
+          <div class="kew-col-margin-hdr">Para / Plan</div>
+          <div class="kew-col-body-hdr">Extended Disciplinary Response &bull; Argument, Evidence From Notes &amp; Judgement</div>
+        </div>
+        <div class="kew-ruled-stack">
+          <div class="kew-margin-rule"></div>
+          <div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div>
+        </div>
       </div>
 
       <div>
-        <div style="display: flex; justify-content: space-between; font-size: 7pt; font-weight: 800; border-top: 1px solid #000000; padding: 3px 0 2px 0;">
+        <div class="kew-selfcheck">
           <span>Self-Check: &#9744; Clear Opening Point</span>
-          <span>&#9744; Precise Dates &amp; Word-Bank Evidence</span>
-          <span>&#9744; Causal Link &ldquo;Because / Consequently&rdquo;</span>
+          <span>&#9744; Precise Dates &amp; Evidence From Notes</span>
+          <span>&#9744; Causal Link &amp; Clear Judgement</span>
         </div>
         <div class="page-footer-strip"><span class="footer-quip">Enquiry 4 Extended Writing • Log your key takeaway on the Mind-Map Spine (pp. 32–33).</span><span class="footer-page-num">The History Revision Hub &bull; Page 17 of 36</span></div>
       </div>
@@ -3048,9 +3088,9 @@
               1. LOOK &bull; Circle &amp; Label 3 Clues On This Poster
             </div>
             <div style="font-size: 7.6pt; line-height: 1.44;">
-              <div style="margin-bottom: 3px;"><strong>&#9711; Clue 1 (Tunic &amp; Star):</strong> Marshal’s uniform &amp; Hero Gold Star recall 1945 victory.</div>
+              <div style="margin-bottom: 3px;"><strong>&#9711; Clue 1 (Uniform &amp; Star):</strong> Stalin’s military uniform &amp; Hero Gold Star recall 1945 victory.</div>
               <div style="margin-bottom: 3px;"><strong>&#9711; Clue 2 (Serene Face):</strong> Gentle, calm gaze disguises secret-police dictatorship.</div>
-              <div><strong>&#9711; Clue 3 (Crimson Footer):</strong> Slogan calls Stalin “teacher, father, leader” (single ballot).</div>
+              <div><strong>&#9711; Clue 3 (Bottom Banner &mdash; Red in Original):</strong> Slogan calls Stalin “teacher, father, leader” (single ballot).</div>
             </div>
           </div>
 
@@ -3060,7 +3100,7 @@
               <div style="font-size: 7.3pt; line-height: 1.3;">
                 <div style="font-weight: 900; text-transform: uppercase; font-size: 7.6pt;">2. LISTEN &bull; Tour A</div>
                 <div style="font-weight: 700;">Male Historian (~69s)</div>
-                <div style="font-size: 6.9pt;">Opens <em>Stalin Poster 1946</em> straight onto your phone.</div>
+                <div style="font-size: 6.9pt;">Scan at home or listen on the class board.</div>
               </div>
             </div>
             <div style="border: 1.1px solid #000000; padding: 6px 8px; font-size: 7.2pt; line-height: 1.34; flex: 1; display: flex; align-items: center;">
@@ -3113,7 +3153,7 @@
               <div style="font-size: 7.3pt; line-height: 1.3;">
                 <div style="font-weight: 900; text-transform: uppercase; font-size: 7.6pt;">2. LISTEN &bull; Tour B</div>
                 <div style="font-weight: 700;">Female Historian (~64s)</div>
-                <div style="font-size: 6.9pt;">Opens <em>Berryman 1947</em> straight onto your phone.</div>
+                <div style="font-size: 6.9pt;">Scan at home or listen on the class board.</div>
               </div>
             </div>
             <div style="border: 1.1px solid #000000; padding: 6px 8px; font-size: 7.2pt; line-height: 1.34; flex: 1; display: flex; align-items: center;">
@@ -3535,7 +3575,7 @@
       </div>
 
       <div>
-        <div style="font-size: 8.2pt; font-weight: 900; margin-bottom: 2px;">Task 5C &bull; Contrast Eisenhower’s Domino Fear With Dr Trâm’s Diary: Why Did Stalemate Happen?</div>
+        <div style="font-size: 8.2pt; font-weight: 900; margin-bottom: 2px;">Task 5C (5 mins &bull; Short 5–6 Line Defence) &bull; Contrast Eisenhower’s Domino Fear With Dr Trâm’s Diary: Why Did Stalemate Happen?</div>
         <div style="font-size: 7.3pt; font-style: italic; margin-bottom: 3px;">Quote one phrase from each voice and connect it to either Korea (38th Parallel) or Vietnam’s tunnels and jungle supply routes.</div>
         <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
       </div>
@@ -3543,53 +3583,36 @@
       <div class="page-footer-strip"><span class="footer-page-num">Page 22 of 36 &bull; The History Revision Hub</span><span class="footer-quip">Enquiry 5: Thinking Lab • Now turn across the gutter to write your answer on Page 23.</span></div>
     </div>
   </div>
-  <div class="page page-container recto-page" id="page-23">
-    <div class="page-body-full">
+  <div class="page page-container recto-page" id="page-23" data-ks3-writing-layout="clean-recto-v1">
+    <div class="kew-body page-body-full">
       <div>
-        <div class="wb-header-bar">
-          <div style="flex: 1;">
-            <div class="wb-kicker">Enquiry 5 &bull; Chronological Narrative • Beginning, Middle &amp; Outcome (3 Short Paragraphs • 10 mins)</div>
-            <div class="recto-task-stem" style="font-family: 'Playfair Display', Georgia, serif; font-size: 11pt; font-weight: 900; line-height: 1.22; margin-top: 2px;">
-              Write a narrative account analysing the key events in the escalation of American involvement in the Vietnam War between 1954 and 1968.
-            </div>
+        <div class="kew-header">
+          <div style="flex: 1; min-width: 0;">
+            <div class="kew-kicker">Enquiry 5 &bull; Chronological Narrative • Beginning, Middle &amp; Outcome (3 Short Paragraphs • 10 mins)</div>
+            <div class="kew-stem recto-task-stem">Write a narrative account analysing the key events in the escalation of American involvement in the Vietnam War between 1954 and 1968.</div>
           </div>
-          <div class="wb-pill-box">Use pp. 20–22 Evidence</div>
+          <div class="kew-pill">Use pp. 20–21 &amp; Lab p. 22</div>
         </div>
 
-        <div style="border: 1.2px solid #000000; padding: 5px 8px; margin-bottom: 5px;">
-          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 5px;">
-            
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">Step 1 (Beginning, 1954–1960): Geneva &amp; Domino Theory:</strong> Describe Vietnam’s division along the 17th Parallel in 1954 and why Eisenhower funded Ngo Dinh Diem in South Vietnam under the Domino Theory [5.1].
-      </div>
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">Step 2 (Turning Point, 1961–1964): Advisers &amp; Gulf of Tonkin:</strong> Explain how Kennedy sent 16,000 military advisers and how the August 1964 Gulf of Tonkin Incident gave President Johnson open war powers [5.2, 5.3].
-      </div>
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">Step 3 (Outcome, 1965–1968): Rolling Thunder &amp; Ground War:</strong> Show how Johnson launched Operation Rolling Thunder and sent over 500,000 US combat troops, culminating in the shock of the 1968 Tet Offensive [5.4, 5.5].
-      </div>
-          </div>
-          <div style="border-top: 0.9px solid #000000; padding-top: 4px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px;">
-            <span style="font-size: 6.9pt; font-weight: 900; text-transform: uppercase; margin-right: 3px;">Word Bank:</span>
-            <span class="wb-word-chip">Dien Bien Phu (1954)</span><span class="wb-word-chip">Geneva Accords (1954)</span><span class="wb-word-chip">17th Parallel</span><span class="wb-word-chip">Domino Theory</span><span class="wb-word-chip">Ho Chi Minh &amp; Viet Minh</span><span class="wb-word-chip">Gulf of Tonkin Incident (1964)</span><span class="wb-word-chip">Operation Rolling Thunder</span><span class="wb-word-chip">Tet Offensive (1968)</span>
-          </div>
-          <div style="border-top: 0.8px dashed #64748b; margin-top: 4px; padding-top: 3px; font-size: 6.9pt; font-style: italic;">
-            <strong>Connectives:</strong> In this primary source, the phrase “...” reveals that... • On the map, this connected directly to... • Consequently, events escalated because...
-          </div>
+        <div class="kew-connectives">
+          <strong>Analytical Connectives:</strong> At first, events began when... &bull; This triggered a sharp turning point because... &bull; As a consequence, tensions escalated when... &bull; Ultimately, this resulted in...
         </div>
 
-        
-      <div class="wb-ruled-stack" style="position: relative;">
-        <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.3px; background: #000000;"></div>
-        <div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div>
-      </div>
+        <div class="kew-col-legend">
+          <div class="kew-col-margin-hdr">Para / Plan</div>
+          <div class="kew-col-body-hdr">Extended Disciplinary Response &bull; Argument, Evidence From Notes &amp; Judgement</div>
+        </div>
+        <div class="kew-ruled-stack">
+          <div class="kew-margin-rule"></div>
+          <div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div>
+        </div>
       </div>
 
       <div>
-        <div style="display: flex; justify-content: space-between; font-size: 7pt; font-weight: 800; border-top: 1px solid #000000; padding: 3px 0 2px 0;">
+        <div class="kew-selfcheck">
           <span>Self-Check: &#9744; Clear Opening Point</span>
-          <span>&#9744; Precise Dates &amp; Word-Bank Evidence</span>
-          <span>&#9744; Causal Link &ldquo;Because / Consequently&rdquo;</span>
+          <span>&#9744; Precise Dates &amp; Evidence From Notes</span>
+          <span>&#9744; Causal Link &amp; Clear Judgement</span>
         </div>
         <div class="page-footer-strip"><span class="footer-quip">Enquiry 5 Extended Writing • Log your key takeaway on the Mind-Map Spine (pp. 32–33).</span><span class="footer-page-num">The History Revision Hub &bull; Page 23 of 36</span></div>
       </div>
@@ -4023,7 +4046,7 @@
       </div>
 
       <div>
-        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task 6B &bull; Defend Your #1 Peak Cause Before Writing Your Essay Across the Gutter</div>
+        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task 6B (5 mins &bull; Short 5–6 Line Defence) &bull; Defend Your #1 Peak Cause Before Writing Your Essay Across the Gutter</div>
         <div style="font-size: 7.4pt; font-style: italic; margin-bottom: 3px;">Justify your #1 Peak Driver and show how top-down Gorbachev reforms collided with Solidarity &amp; Leipzig protest.</div>
         <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
       </div>
@@ -4031,53 +4054,36 @@
       <div class="page-footer-strip"><span class="footer-page-num">Page 26 of 36 &bull; The History Revision Hub</span><span class="footer-quip">Enquiry 6: Thinking Lab • Now turn across the gutter to write your answer on Page 27.</span></div>
     </div>
   </div>
-  <div class="page page-container recto-page" id="page-27">
-    <div class="page-body-full">
+  <div class="page page-container recto-page" id="page-27" data-ks3-writing-layout="clean-recto-v1">
+    <div class="kew-body page-body-full">
       <div>
-        <div class="wb-header-bar">
-          <div style="flex: 1;">
-            <div class="wb-kicker">Enquiry 6 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (Agree / Disagree / Verdict • 15 mins)</div>
-            <div class="recto-task-stem" style="font-family: 'Playfair Display', Georgia, serif; font-size: 11pt; font-weight: 900; line-height: 1.22; margin-top: 2px;">
-              ‘The reform policies of Mikhail Gorbachev were the main reason for the collapse of Soviet power in Eastern Europe between 1985 and 1989.’ How far do you agree?
-            </div>
+        <div class="kew-header">
+          <div style="flex: 1; min-width: 0;">
+            <div class="kew-kicker">Enquiry 6 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (Agree / Disagree / Verdict • 15 mins)</div>
+            <div class="kew-stem recto-task-stem">‘The reform policies of Mikhail Gorbachev were the main reason for the collapse of Soviet power in Eastern Europe between 1985 and 1989.’ How far do you agree?</div>
           </div>
-          <div class="wb-pill-box">Use pp. 24–26 Evidence</div>
+          <div class="kew-pill">Use pp. 24–25 &amp; Lab p. 26</div>
         </div>
 
-        <div style="border: 1.2px solid #000000; padding: 5px 8px; margin-bottom: 5px;">
-          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 5px;">
-            
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">PEEL Paragraph 1 (Agree): Gorbachev’s Reforms &amp; Sinatra Doctrine:</strong> Explain how Glasnost (&quot;openness&quot;), Perestroika (&quot;restructuring&quot;), and ending the Brezhnev Doctrine meant Soviet tanks no longer crushed Eastern European protests [6.1, 6.2].
-      </div>
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">PEEL Paragraph 2 (Disagree): Economic Bankruptcy &amp; People Power:</strong> Challenge the statement by showing how Soviet economic shortages, the costly Afghan war, and Poland’s Solidarity union had already hollowed out communist rule [6.3–6.5].
-      </div>
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">Final Verdict (2–3 Sentences):</strong> State clearly how far you agree overall (avoid 50/50) and explain how long-term weakness and Gorbachev’s choices interacted to topple the Berlin Wall in 1989.
-      </div>
-          </div>
-          <div style="border-top: 0.9px solid #000000; padding-top: 4px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px;">
-            <span style="font-size: 6.9pt; font-weight: 900; text-transform: uppercase; margin-right: 3px;">Word Bank:</span>
-            <span class="wb-word-chip">Mikhail Gorbachev (1985)</span><span class="wb-word-chip">Glasnost</span><span class="wb-word-chip">Perestroika</span><span class="wb-word-chip">Sinatra Doctrine</span><span class="wb-word-chip">Solidarity (Solidarność)</span><span class="wb-word-chip">Lech Wałęsa</span><span class="wb-word-chip">Strategic Defence Initiative (SDI)</span><span class="wb-word-chip">Fall of the Berlin Wall (9 Nov 1989)</span>
-          </div>
-          <div style="border-top: 0.8px dashed #64748b; margin-top: 4px; padding-top: 3px; font-size: 6.9pt; font-style: italic;">
-            <strong>Connectives:</strong> At the peak of my pyramid stands... because... • This interacted closely with... by... • Taken together, communist rule collapsed because...
-          </div>
+        <div class="kew-connectives">
+          <strong>Analytical Connectives:</strong> There is strong evidence to agree that... because... &bull; However, a powerful counter-argument is... &bull; Weighing both sides, ... was more decisive because... &bull; Overall, I agree / disagree because...
         </div>
 
-        
-      <div class="wb-ruled-stack" style="position: relative;">
-        <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.3px; background: #000000;"></div>
-        <div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div>
-      </div>
+        <div class="kew-col-legend">
+          <div class="kew-col-margin-hdr">Para / Plan</div>
+          <div class="kew-col-body-hdr">Extended Disciplinary Response &bull; Argument, Evidence From Notes &amp; Judgement</div>
+        </div>
+        <div class="kew-ruled-stack">
+          <div class="kew-margin-rule"></div>
+          <div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div>
+        </div>
       </div>
 
       <div>
-        <div style="display: flex; justify-content: space-between; font-size: 7pt; font-weight: 800; border-top: 1px solid #000000; padding: 3px 0 2px 0;">
+        <div class="kew-selfcheck">
           <span>Self-Check: &#9744; Clear Opening Point</span>
-          <span>&#9744; Precise Dates &amp; Word-Bank Evidence</span>
-          <span>&#9744; Causal Link &ldquo;Because / Consequently&rdquo;</span>
+          <span>&#9744; Precise Dates &amp; Evidence From Notes</span>
+          <span>&#9744; Causal Link &amp; Clear Judgement</span>
         </div>
         <div class="page-footer-strip"><span class="footer-quip">Enquiry 6 Extended Writing • Log your key takeaway on the Mind-Map Spine (pp. 32–33).</span><span class="footer-page-num">The History Revision Hub &bull; Page 27 of 36</span></div>
       </div>
@@ -4515,7 +4521,7 @@
     </div>
 
     <div>
-      <div style="font-size: 8.2pt; font-weight: 900; margin-bottom: 2px;">Task 7B &bull; Prove Your Capstone Verdict [X]: Why Was the Cold War Only “Cold” in Europe?</div>
+      <div style="font-size: 8.2pt; font-weight: 900; margin-bottom: 2px;">Task 7B (5 mins &bull; Short 5–6 Line Defence) &bull; Prove Your Capstone Verdict [X]: Why Was the Cold War Only “Cold” in Europe?</div>
       <div style="font-size: 7.3pt; font-style: italic; margin-bottom: 3px;">Cite two numbered clues above to weigh Eurocentric peace against 20 million global proxy casualties.</div>
       <div class="wb-ruled-stack"><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div></div>
     </div>
@@ -4523,53 +4529,36 @@
       <div class="page-footer-strip"><span class="footer-page-num">Page 30 of 36 &bull; The History Revision Hub</span><span class="footer-quip">Enquiry 7: Thinking Lab • Now turn across the gutter to write your answer on Page 31.</span></div>
     </div>
   </div>
-  <div class="page page-container recto-page" id="page-31">
-    <div class="page-body-full">
+  <div class="page page-container recto-page" id="page-31" data-ks3-writing-layout="clean-recto-v1">
+    <div class="kew-body page-body-full">
       <div>
-        <div class="wb-header-bar">
-          <div style="flex: 1;">
-            <div class="wb-kicker">Enquiry 7 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (Agree / Disagree / Verdict • 15 mins)</div>
-            <div class="recto-task-stem" style="font-family: 'Playfair Display', Georgia, serif; font-size: 11pt; font-weight: 900; line-height: 1.22; margin-top: 2px;">
-              ‘The Cold War was characterised far more by brutal global violence than by peaceful superpower coexistence.’ How far do you agree?
-            </div>
+        <div class="kew-header">
+          <div style="flex: 1; min-width: 0;">
+            <div class="kew-kicker">Enquiry 7 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (Agree / Disagree / Verdict • 15 mins)</div>
+            <div class="kew-stem recto-task-stem">‘The Cold War was characterised far more by brutal global violence than by peaceful superpower coexistence.’ How far do you agree?</div>
           </div>
-          <div class="wb-pill-box">Use pp. 28–30 Evidence</div>
+          <div class="kew-pill">Use pp. 28–29 &amp; Lab p. 30</div>
         </div>
 
-        <div style="border: 1.2px solid #000000; padding: 5px 8px; margin-bottom: 5px;">
-          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 5px;">
-            
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">PEEL Paragraph 1 (Agree): Deadly Proxy Wars Across the Globe:</strong> Explain how superpower rivalry fuelled devastating wars in Korea (3m dead), Vietnam (3.8m dead), and Afghanistan (1.5m dead), plus covert coups across Asia, Africa, and Latin America [7.1–7.3].
-      </div>
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">PEEL Paragraph 2 (Disagree): Nuclear Deterrence &amp; Arms Treaties:</strong> Challenge the statement by explaining how Mutually Assured Destruction (MAD), the 1963 Hotline, SALT I (1972), and the INF Treaty (1987) prevented World War Three between the USA and USSR [7.4, 7.5].
-      </div>
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">Final Verdict (2–3 Sentences):</strong> State clearly how far you agree overall (avoid 50/50), proving why the war was only &quot;cold&quot; in Europe and North America while deadly hot across the wider world.
-      </div>
-          </div>
-          <div style="border-top: 0.9px solid #000000; padding-top: 4px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px;">
-            <span style="font-size: 6.9pt; font-weight: 900; text-transform: uppercase; margin-right: 3px;">Word Bank:</span>
-            <span class="wb-word-chip">Eurocentric myth</span><span class="wb-word-chip">Proxy wars</span><span class="wb-word-chip">Korean War (3 million dead)</span><span class="wb-word-chip">Vietnam War (3.8 million dead)</span><span class="wb-word-chip">Soviet-Afghan War</span><span class="wb-word-chip">Mutually Assured Destruction (MAD)</span><span class="wb-word-chip">SALT I (1972)</span><span class="wb-word-chip">INF Treaty (1987)</span>
-          </div>
-          <div style="border-top: 0.8px dashed #64748b; margin-top: 4px; padding-top: 3px; font-size: 6.9pt; font-style: italic;">
-            <strong>Connectives:</strong> While Gaddis contends that..., Westad demonstrates that... • Evidence from global proxy conflicts shows... • Overall, my judgement [X] sits at ... / 10 because...
-          </div>
+        <div class="kew-connectives">
+          <strong>Analytical Connectives:</strong> There is strong evidence to agree that... because... &bull; However, a powerful counter-argument is... &bull; Weighing both sides, ... was more decisive because... &bull; Overall, I agree / disagree because...
         </div>
 
-        
-      <div class="wb-ruled-stack" style="position: relative;">
-        <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.3px; background: #000000;"></div>
-        <div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div>
-      </div>
+        <div class="kew-col-legend">
+          <div class="kew-col-margin-hdr">Para / Plan</div>
+          <div class="kew-col-body-hdr">Extended Disciplinary Response &bull; Argument, Evidence From Notes &amp; Judgement</div>
+        </div>
+        <div class="kew-ruled-stack">
+          <div class="kew-margin-rule"></div>
+          <div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div>
+        </div>
       </div>
 
       <div>
-        <div style="display: flex; justify-content: space-between; font-size: 7pt; font-weight: 800; border-top: 1px solid #000000; padding: 3px 0 2px 0;">
+        <div class="kew-selfcheck">
           <span>Self-Check: &#9744; Clear Opening Point</span>
-          <span>&#9744; Precise Dates &amp; Word-Bank Evidence</span>
-          <span>&#9744; Causal Link &ldquo;Because / Consequently&rdquo;</span>
+          <span>&#9744; Precise Dates &amp; Evidence From Notes</span>
+          <span>&#9744; Causal Link &amp; Clear Judgement</span>
         </div>
         <div class="page-footer-strip"><span class="footer-quip">Enquiry 7 Extended Writing • Log your key takeaway on the Mind-Map Spine (pp. 32–33).</span><span class="footer-page-num">The History Revision Hub &bull; Page 31 of 36</span></div>
       </div>
@@ -4945,11 +4934,11 @@
             </div>
             <div class="kbc-enq-q">Why did rival ideas turn the USA and USSR into enemies after 1945?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Snow in Moscow, Thunder in Missouri</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>Kennan &amp; Fulton (1946)</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
-              <span class="kbc-initials-cell"><span>Parent / Carer Initials:</span><span class="kbc-sig-line"></span></span>
+              <span class="kbc-initials-cell"><span>Parent / Carer:</span><span class="kbc-sig-line"></span></span>
             </div>
           </div>
 
@@ -4994,11 +4983,11 @@
             </div>
             <div class="kbc-enq-q">Why did wartime allies turn into bitter rivals between Yalta and Potsdam?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>President Harry S. Truman’s Private Potsdam Diary</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>Truman’s Potsdam Diary</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
-              <span class="kbc-initials-cell"><span>Parent / Carer Initials:</span><span class="kbc-sig-line"></span></span>
+              <span class="kbc-initials-cell"><span>Parent / Carer:</span><span class="kbc-sig-line"></span></span>
             </div>
           </div>
 
@@ -5047,7 +5036,7 @@
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
-              <span class="kbc-initials-cell"><span>Parent / Carer Initials:</span><span class="kbc-sig-line"></span></span>
+              <span class="kbc-initials-cell"><span>Parent / Carer:</span><span class="kbc-sig-line"></span></span>
             </div>
           </div>
 
@@ -5096,7 +5085,7 @@
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
-              <span class="kbc-initials-cell"><span>Parent / Carer Initials:</span><span class="kbc-sig-line"></span></span>
+              <span class="kbc-initials-cell"><span>Parent / Carer:</span><span class="kbc-sig-line"></span></span>
             </div>
           </div>
 
@@ -5141,11 +5130,11 @@
             </div>
             <div class="kbc-enq-q">Why did the Cold War turn into deadly wars in Korea and Vietnam?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>&quot;A Row of Dominoes&quot; vs The Burning Forest</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>Dominoes &amp; Proxy Voices</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
-              <span class="kbc-initials-cell"><span>Parent / Carer Initials:</span><span class="kbc-sig-line"></span></span>
+              <span class="kbc-initials-cell"><span>Parent / Carer:</span><span class="kbc-sig-line"></span></span>
             </div>
           </div>
 
@@ -5190,11 +5179,11 @@
             </div>
             <div class="kbc-enq-q">Why did Soviet rule in Eastern Europe—and the USSR itself—collapse by 1991?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>&quot;Immediately, Without Delay!&quot;</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>Night the Wall Opened</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
-              <span class="kbc-initials-cell"><span>Parent / Carer Initials:</span><span class="kbc-sig-line"></span></span>
+              <span class="kbc-initials-cell"><span>Parent / Carer:</span><span class="kbc-sig-line"></span></span>
             </div>
           </div>
 
@@ -5239,11 +5228,11 @@
             </div>
             <div class="kbc-enq-q">Why do historians argue the ‘Cold War’ was never truly cold outside Europe?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Was the Cold War Ever Truly 'Cold'? Gaddis’s &quot;Long Peace&quot; vs Westad’s &quot;Global Cold War&quot;</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>Gaddis vs Westad Debate</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
-              <span class="kbc-initials-cell"><span>Parent / Carer Initials:</span><span class="kbc-sig-line"></span></span>
+              <span class="kbc-initials-cell"><span>Parent / Carer:</span><span class="kbc-sig-line"></span></span>
             </div>
           </div>
 

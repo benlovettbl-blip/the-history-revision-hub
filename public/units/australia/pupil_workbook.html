@@ -449,6 +449,108 @@
     }
   
     
+    /* === SHARED KS3 CLEAN EXTENDED WRITING RECTO (ZERO PRINT GIVEAWAYS) === */
+    .kew-body {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .kew-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      border-bottom: 2px solid #000000;
+      padding-bottom: 4px;
+      margin-bottom: 5px;
+    }
+    .kew-kicker {
+      font-size: 7.2pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: #000000;
+    }
+    .kew-stem {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 10.8pt;
+      font-weight: 900;
+      line-height: 1.22;
+      margin-top: 2px;
+      color: #000000;
+    }
+    .kew-pill {
+      border: 1.2px solid #000000;
+      padding: 2.5px 7px;
+      font-size: 7.0pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      white-space: nowrap;
+      flex-shrink: 0;
+      color: #000000;
+    }
+    .kew-connectives {
+      border: 1.2px solid #000000;
+      border-left: 3.5px solid #000000;
+      padding: 4px 8px;
+      margin-bottom: 4px;
+      font-size: 7.2pt;
+      line-height: 1.32;
+      color: #000000;
+    }
+    .kew-col-legend {
+      display: flex;
+      border-bottom: 1.2px solid #000000;
+      font-size: 6.7pt;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.25px;
+      color: #000000;
+    }
+    .kew-col-margin-hdr {
+      width: 26mm;
+      flex-shrink: 0;
+      padding: 2px 4px 2px 0;
+      border-right: 1.3px solid #000000;
+    }
+    .kew-col-body-hdr {
+      flex: 1;
+      padding: 2px 0 2px 7px;
+    }
+    .kew-ruled-stack {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+    .kew-margin-rule {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 26mm;
+      width: 1.3px;
+      background: #000000;
+    }
+    .kew-line {
+      height: 8.5mm;
+      min-height: 8.5mm;
+      max-height: 8.5mm;
+      flex: none;
+      border-bottom: 0.85px solid #000000;
+    }
+    .kew-selfcheck {
+      border-top: 1px solid #000000;
+      padding: 3px 0 2px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7.0pt;
+      font-weight: 800;
+      color: #000000;
+    }
+  
+    
     /* === SHARED KS3 EDITORIAL BACK COVER (V3 HOME READ-ALOUD + ALIGNED BANDS) === */
     .kbc-page {
       padding: 6mm 9mm 6mm 6mm !important;
@@ -650,7 +752,7 @@
     }
     .kbc-signoff {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) auto 15.5mm auto 44.5mm;
+      grid-template-columns: minmax(0, 1fr) auto 14.5mm auto 37mm;
       align-items: baseline;
       column-gap: 1.4mm;
       margin-top: 0.95mm;
@@ -917,6 +1019,28 @@
       white-space: nowrap;
       flex-shrink: 0;
     }
+    /* Solemn Optional Advisory & Pastoral Support Banners (>= 7.5pt floor) */
+    .kbc-solemn-banner {
+      border: 1.1px solid #0f284e;
+      border-left: 3.2px solid #0f284e;
+      border-radius: 3.5px;
+      background: #f8fafc;
+      padding: 1.2mm 2.4mm;
+      margin-bottom: 1.4mm;
+      font-size: 7.55pt;
+      line-height: 1.2;
+      color: #0f172a;
+    }
+    .kbc-pastoral-bar {
+      border: 1px solid #94a3b8;
+      border-radius: 3.5px;
+      background: #ffffff;
+      padding: 1.1mm 2.4mm;
+      margin-top: 1.2mm;
+      font-size: 7.55pt;
+      line-height: 1.18;
+      color: #1e293b;
+    }
   
   </style>
 </head>
@@ -1153,7 +1277,7 @@
         <div class="kc-col-legend">
           <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>Lesson Notes &bull; Key Evidence &amp; Causes</span>
             <span>Continues onto Page 3 &#8594;</span>
           </div>
         </div>
@@ -1284,7 +1408,7 @@
         <div class="kc-col-legend">
           <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes (Continued) &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>Lesson Notes (Continued)</span>
             <span></span>
           </div>
         </div>
@@ -1483,28 +1607,28 @@
               <div style="border: 1.1px solid #000000; border-left: 3.5px solid #000000; padding: 5px 7px;">
                 <div style="display: flex; justify-content: space-between; align-items: baseline; font-size: 7.9pt; font-weight: 900; margin-bottom: 2px; gap: 4px;">
                   <span>[A] French Pacific Rivalry</span>
-                  <span style="border: 1px solid #000000; padding: 0 4px; font-size: 7.4pt; min-width: 11mm; text-align: right; flex-shrink: 0;">____%</span>
+                  <span style="display: inline-flex; align-items: baseline; gap: 2px; font-size: 9pt; font-weight: 900; flex-shrink: 0; white-space: nowrap;"><span style="display: inline-block; width: 14mm; border-bottom: 1.3px solid #000000;"></span>%</span>
                 </div>
                 <div style="font-size: 7.1pt; line-height: 1.25;">Imperial competition with France to control Pacific sea routes and bases [1.1]</div>
               </div>
               <div style="border: 1.1px solid #000000; border-left: 3.5px solid #000000; padding: 5px 7px;">
                 <div style="display: flex; justify-content: space-between; align-items: baseline; font-size: 7.9pt; font-weight: 900; margin-bottom: 2px; gap: 4px;">
                   <span>[B] Secret 1768 Admiralty Orders</span>
-                  <span style="border: 1px solid #000000; padding: 0 4px; font-size: 7.4pt; min-width: 11mm; text-align: right; flex-shrink: 0;">____%</span>
+                  <span style="display: inline-flex; align-items: baseline; gap: 2px; font-size: 9pt; font-weight: 900; flex-shrink: 0; white-space: nowrap;"><span style="display: inline-block; width: 14mm; border-bottom: 1.3px solid #000000;"></span>%</span>
                 </div>
                 <div style="font-size: 7.1pt; line-height: 1.25;">Cook’s sealed orders and the Possession Island claim without consent [1.1, 1.4]</div>
               </div>
               <div style="border: 1.1px solid #000000; border-left: 3.5px solid #000000; padding: 5px 7px;">
                 <div style="display: flex; justify-content: space-between; align-items: baseline; font-size: 7.9pt; font-weight: 900; margin-bottom: 2px; gap: 4px;">
                   <span>[C] Banks’s Botany Bay Reports</span>
-                  <span style="border: 1px solid #000000; padding: 0 4px; font-size: 7.4pt; min-width: 11mm; text-align: right; flex-shrink: 0;">____%</span>
+                  <span style="display: inline-flex; align-items: baseline; gap: 2px; font-size: 9pt; font-weight: 900; flex-shrink: 0; white-space: nowrap;"><span style="display: inline-block; width: 14mm; border-bottom: 1.3px solid #000000;"></span>%</span>
                 </div>
                 <div style="font-size: 7.1pt; line-height: 1.25;">Joseph Banks’s glowing accounts of fertile coastal land at Kamay [1.2–1.3]</div>
               </div>
               <div style="border: 1.1px solid #000000; border-left: 3.5px solid #000000; padding: 5px 7px;">
                 <div style="display: flex; justify-content: space-between; align-items: baseline; font-size: 7.9pt; font-weight: 900; margin-bottom: 2px; gap: 4px;">
                   <span>[D] European Property Law</span>
-                  <span style="border: 1px solid #000000; padding: 0 4px; font-size: 7.4pt; min-width: 11mm; text-align: right; flex-shrink: 0;">____%</span>
+                  <span style="display: inline-flex; align-items: baseline; gap: 2px; font-size: 9pt; font-weight: 900; flex-shrink: 0; white-space: nowrap;"><span style="display: inline-block; width: 14mm; border-bottom: 1.3px solid #000000;"></span>%</span>
                 </div>
                 <div style="font-size: 7.1pt; line-height: 1.25;">The legal fiction of terra nullius erasing 65,000 years of custodianship [1.5]</div>
               </div>
@@ -1521,50 +1645,36 @@
       <div class="page-footer-strip"><span class="footer-page-num">Page 4 of 28 &bull; The History Revision Hub</span><span class="footer-quip">Enquiry 1: Thinking Lab • Turn across the gutter to write your answer on Page 5.</span></div>
     </div>
   </div>
-  <div class="page page-container recto-page" id="page-5">
-    <div class="page-body-full">
+  <div class="page page-container recto-page" id="page-5" data-ks3-writing-layout="clean-recto-v1">
+    <div class="kew-body page-body-full">
       <div>
-        <div class="wb-header-bar">
-          <div style="flex: 1;">
-            <div class="wb-kicker">Enquiry 1 &bull; Part 2: Extended Disciplinary Writing &bull; KS3 PEEL</div>
-            <div class="recto-task-stem" style="font-family: 'Playfair Display', Georgia, serif; font-size: 11.2pt; font-weight: 900; line-height: 1.22; margin-top: 2px;">
-              Explain why the British Empire claimed eastern Australia and declared it terra nullius between 1768 and 1788.
-            </div>
+        <div class="kew-header">
+          <div style="flex: 1; min-width: 0;">
+            <div class="kew-kicker">Enquiry 1 &bull; Part 2: Extended Disciplinary Writing • KS3 PEEL</div>
+            <div class="kew-stem recto-task-stem">Explain why the British Empire claimed eastern Australia and declared it terra nullius between 1768 and 1788.</div>
           </div>
-          <div class="wb-pill-box">Use pp. 2–4 Evidence</div>
+          <div class="kew-pill">Use pp. 2–3 &amp; Lab p. 4</div>
         </div>
 
-        <div style="border: 1.2px solid #000000; padding: 5.5px 8px; margin-bottom: 4px;">
-          <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 4px;">
-            
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">PEEL Paragraph 1: Naval Rivalry &amp; Pacific Strategy:</strong> Explain how competition with France, secret Admiralty orders, and Joseph Banks’s reports of Botany Bay drove Britain to claim a Pacific base [1.1–1.3].
-      </div>
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">PEEL Paragraph 2: The Myth of Terra Nullius:</strong> Explain how British officials ignored 65,000 years of First Nations land care because there were no European-style fences or stone towns, claiming the land as &quot;nobody’s land&quot; [1.4, 1.5].
-      </div>
-          </div>
-          <div style="border-top: 0.9px solid #000000; padding-top: 3.5px; display: flex; align-items: center; flex-wrap: wrap; gap: 3px 4px;">
-            <span style="font-size: 6.9pt; font-weight: 900; text-transform: uppercase; margin-right: 3px;">Word Bank:</span>
-            <span class="wb-word-chip">Captain James Cook</span><span class="wb-word-chip">Admiralty secret orders</span><span class="wb-word-chip">Tupaia</span><span class="wb-word-chip">Endeavour</span><span class="wb-word-chip">Botany Bay</span><span class="wb-word-chip">Gweagal clan</span><span class="wb-word-chip">Possession Island</span><span class="wb-word-chip">King George III</span><span class="wb-word-chip">terra nullius</span>
-          </div>
-          <div style="border-top: 0.8px dashed #64748b; margin-top: 3.5px; padding-top: 2.5px; font-size: 7.1pt; font-weight: 700;">
-            <strong>Analytical Connectives:</strong> Consequently &bull; Furthermore &bull; Ultimately
-          </div>
+        <div class="kew-connectives">
+          <strong>Analytical Connectives:</strong> One key reason was... because... &bull; This mattered because it led directly to... &bull; Furthermore, a second decisive driver was... &bull; Consequently, ...
         </div>
 
-        
-      <div class="wb-ruled-stack" style="position: relative;">
-        <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.3px; background: #000000;"></div>
-        <div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div>
-      </div>
+        <div class="kew-col-legend">
+          <div class="kew-col-margin-hdr">Para / Plan</div>
+          <div class="kew-col-body-hdr">Extended Disciplinary Response &bull; Argument, Evidence From Notes &amp; Judgement</div>
+        </div>
+        <div class="kew-ruled-stack">
+          <div class="kew-margin-rule"></div>
+          <div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div>
+        </div>
       </div>
 
       <div>
-        <div style="display: flex; justify-content: space-between; font-size: 7pt; font-weight: 800; border-top: 1px solid #000000; padding: 3px 0 2px 0;">
+        <div class="kew-selfcheck">
           <span>Self-Check: &#9744; Clear Opening Point</span>
-          <span>&#9744; 2–3 Dates / Terms From Word Bank</span>
-          <span>&#9744; Causal Link “Because / This Meant That”</span>
+          <span>&#9744; Precise Dates &amp; Evidence From Notes</span>
+          <span>&#9744; Causal Link &amp; Clear Judgement</span>
         </div>
         <div class="page-footer-strip"><span class="footer-quip">Enquiry 1 Extended Writing • Record your top takeaway on the Mind-Map Spine (pp. 24–25).</span><span class="footer-page-num">The History Revision Hub &bull; Page 5 of 28</span></div>
       </div>
@@ -1597,7 +1707,7 @@
         <div class="kc-roadmap-box" data-cornell-roadmap>
           <div class="kc-roadmap-head">
             <span>5-Stage Narrative Roadmap &bull; Paragraphs [2.1]–[2.5]</span>
-            <span>Jot [2.1]–[2.5], Dates &amp; Recall Cues in Left Margin</span>
+            
           </div>
           <div class="kc-roadmap-list">
             
@@ -1630,9 +1740,9 @@
         </div>
 
         <div class="kc-col-legend">
-          <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
+          <div class="kc-col-cue-hdr">Cues &amp; Dates</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>Lesson Notes</span>
             <span>Continues onto Page 7 &#8594;</span>
           </div>
         </div>
@@ -1761,9 +1871,9 @@
         </div>
 
         <div class="kc-col-legend">
-          <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
+          <div class="kc-col-cue-hdr">Cues &amp; Dates</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes (Continued) &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>Lesson Notes (Continued)</span>
             <span></span>
           </div>
         </div>
@@ -1986,50 +2096,36 @@
       <div class="page-footer-strip"><span class="footer-page-num">Page 8 of 28 &bull; The History Revision Hub</span><span class="footer-quip">Enquiry 2: Thinking Lab • Turn across the gutter to write your answer on Page 9.</span></div>
     </div>
   </div>
-  <div class="page page-container recto-page" id="page-9">
-    <div class="page-body-full">
+  <div class="page page-container recto-page" id="page-9" data-ks3-writing-layout="clean-recto-v1">
+    <div class="kew-body page-body-full">
       <div>
-        <div class="wb-header-bar">
-          <div style="flex: 1;">
-            <div class="wb-kicker">Enquiry 2 &bull; Part 2: Extended Disciplinary Writing &bull; KS3 PEEL</div>
-            <div class="recto-task-stem" style="font-family: 'Playfair Display', Georgia, serif; font-size: 11.2pt; font-weight: 900; line-height: 1.22; margin-top: 2px;">
-              Explain why Britain launched the First Fleet in 1787 and why survival at Sydney Cove proved so difficult between 1788 and 1790.
-            </div>
+        <div class="kew-header">
+          <div style="flex: 1; min-width: 0;">
+            <div class="kew-kicker">Enquiry 2 &bull; Part 2: Extended Disciplinary Writing • KS3 PEEL</div>
+            <div class="kew-stem recto-task-stem">Explain why Britain launched the First Fleet in 1787 and why survival at Sydney Cove proved so difficult between 1788 and 1790.</div>
           </div>
-          <div class="wb-pill-box">Use pp. 6–8 Evidence</div>
+          <div class="kew-pill">Use pp. 6–7 &amp; Lab p. 8</div>
         </div>
 
-        <div style="border: 1.2px solid #000000; padding: 5.5px 8px; margin-bottom: 4px;">
-          <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 4px;">
-            
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">PEEL Paragraph 1: Why Britain Launched the First Fleet:</strong> Explain how the Bloody Code, the 1783 loss of American prisons, and typhus on rotting Thames hulks led Prime Minister William Pitt and Captain Arthur Phillip to sail in 1787 [2.1–2.2].
-      </div>
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">PEEL Paragraph 2: Why Survival at Sydney Cove Was Difficult:</strong> Explain why shallow sandy Botany Bay failed, why urban convicts lacked farming skills with snapped tools at Sydney Cove, and how the 1789 wreck of HMS Guardian forced ration cuts [2.3–2.4].
-      </div>
-          </div>
-          <div style="border-top: 0.9px solid #000000; padding-top: 3.5px; display: flex; align-items: center; flex-wrap: wrap; gap: 3px 4px;">
-            <span style="font-size: 6.9pt; font-weight: 900; text-transform: uppercase; margin-right: 3px;">Word Bank:</span>
-            <span class="wb-word-chip">Bloody Code</span><span class="wb-word-chip">Thames hulks</span><span class="wb-word-chip">William Pitt</span><span class="wb-word-chip">Captain Arthur Phillip</span><span class="wb-word-chip">First Fleet</span><span class="wb-word-chip">Sydney Cove</span><span class="wb-word-chip">HMS Guardian</span><span class="wb-word-chip">Norfolk Island</span><span class="wb-word-chip">emancipists</span>
-          </div>
-          <div style="border-top: 0.8px dashed #64748b; margin-top: 3.5px; padding-top: 2.5px; font-size: 7.1pt; font-weight: 700;">
-            <strong>Analytical Connectives:</strong> Consequently &bull; Furthermore &bull; Ultimately
-          </div>
+        <div class="kew-connectives">
+          <strong>Analytical Connectives:</strong> One key reason was... because... &bull; This mattered because it led directly to... &bull; Furthermore, a second decisive driver was... &bull; Consequently, ...
         </div>
 
-        
-      <div class="wb-ruled-stack" style="position: relative;">
-        <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.3px; background: #000000;"></div>
-        <div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div>
-      </div>
+        <div class="kew-col-legend">
+          <div class="kew-col-margin-hdr">Para / Plan</div>
+          <div class="kew-col-body-hdr">Extended Disciplinary Response &bull; Argument, Evidence From Notes &amp; Judgement</div>
+        </div>
+        <div class="kew-ruled-stack">
+          <div class="kew-margin-rule"></div>
+          <div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div>
+        </div>
       </div>
 
       <div>
-        <div style="display: flex; justify-content: space-between; font-size: 7pt; font-weight: 800; border-top: 1px solid #000000; padding: 3px 0 2px 0;">
+        <div class="kew-selfcheck">
           <span>Self-Check: &#9744; Clear Opening Point</span>
-          <span>&#9744; 2–3 Dates / Terms From Word Bank</span>
-          <span>&#9744; Causal Link “Because / This Meant That”</span>
+          <span>&#9744; Precise Dates &amp; Evidence From Notes</span>
+          <span>&#9744; Causal Link &amp; Clear Judgement</span>
         </div>
         <div class="page-footer-strip"><span class="footer-quip">Enquiry 2 Extended Writing • Record your top takeaway on the Mind-Map Spine (pp. 24–25).</span><span class="footer-page-num">The History Revision Hub &bull; Page 9 of 28</span></div>
       </div>
@@ -2062,7 +2158,7 @@
         <div class="kc-roadmap-box" data-cornell-roadmap>
           <div class="kc-roadmap-head">
             <span>5-Stage Narrative Roadmap &bull; Paragraphs [3.1]–[3.5]</span>
-            <span>Jot [3.1]–[3.5], Dates &amp; Recall Cues in Left Margin</span>
+            
           </div>
           <div class="kc-roadmap-list">
             
@@ -2095,9 +2191,9 @@
         </div>
 
         <div class="kc-col-legend">
-          <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
+          <div class="kc-col-cue-hdr">Cues &amp; Dates</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>Lesson Notes</span>
             <span>Continues onto Page 11 &#8594;</span>
           </div>
         </div>
@@ -2226,9 +2322,9 @@
         </div>
 
         <div class="kc-col-legend">
-          <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
+          <div class="kc-col-cue-hdr">Cues &amp; Dates</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes (Continued) &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>Lesson Notes (Continued)</span>
             <span></span>
           </div>
         </div>
@@ -2472,53 +2568,36 @@
       <div class="page-footer-strip"><span class="footer-page-num">Page 12 of 28 &bull; The History Revision Hub</span><span class="footer-quip">Enquiry 3: Thinking Lab • Turn across the gutter to write your answer on Page 13.</span></div>
     </div>
   </div>
-  <div class="page page-container recto-page" id="page-13">
-    <div class="page-body-full">
+  <div class="page page-container recto-page" id="page-13" data-ks3-writing-layout="clean-recto-v1">
+    <div class="kew-body page-body-full">
       <div>
-        <div class="wb-header-bar">
-          <div style="flex: 1;">
-            <div class="wb-kicker">Enquiry 3 &bull; Part 2: Extended Disciplinary Writing &bull; Chronological Narrative</div>
-            <div class="recto-task-stem" style="font-family: 'Playfair Display', Georgia, serif; font-size: 11.2pt; font-weight: 900; line-height: 1.22; margin-top: 2px;">
-              Write a narrative account analysing the key events of Indigenous resistance and frontier conflict in New South Wales between 1788 and 1802.
-            </div>
+        <div class="kew-header">
+          <div style="flex: 1; min-width: 0;">
+            <div class="kew-kicker">Enquiry 3 &bull; Part 2: Extended Disciplinary Writing • Chronological Narrative</div>
+            <div class="kew-stem recto-task-stem">Write a narrative account analysing the key events of Indigenous resistance and frontier conflict in New South Wales between 1788 and 1802.</div>
           </div>
-          <div class="wb-pill-box">Use pp. 10–12 Evidence</div>
+          <div class="kew-pill">Use pp. 10–11 &amp; Lab p. 12</div>
         </div>
 
-        <div style="border: 1.2px solid #000000; padding: 5.5px 8px; margin-bottom: 4px;">
-          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 4px;">
-            
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">Step 1 (Beginning, 1788–1790): Land Loss &amp; Smallpox:</strong> Describe how British settlement cut off Eora fishing coves and how the 1789 smallpox outbreak devastated coastal clans [3.1, 3.2].
-      </div>
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">Step 2 (Turning Point, 1790–1797): Pemulwuy’s Raids:</strong> Explain how Bidjigal warrior Pemulwuy led guerrilla raids on settler crops, peaking at the 1797 Battle of Parramatta [3.3, 3.4].
-      </div>
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">Step 3 (Outcome, 1797–1802): Colonial Retaliation:</strong> Show how Governor King outlawed Pemulwuy, leading to his killing in 1802 and continued British expansion inland [3.4, 3.5].
-      </div>
-          </div>
-          <div style="border-top: 0.9px solid #000000; padding-top: 3.5px; display: flex; align-items: center; flex-wrap: wrap; gap: 3px 4px;">
-            <span style="font-size: 6.9pt; font-weight: 900; text-transform: uppercase; margin-right: 3px;">Word Bank:</span>
-            <span class="wb-word-chip">Pemulwuy</span><span class="wb-word-chip">Bidjigal clan</span><span class="wb-word-chip">smallpox epidemic (1789)</span><span class="wb-word-chip">Bennelong</span><span class="wb-word-chip">Governor Arthur Phillip</span><span class="wb-word-chip">Battle of Parramatta (1797)</span><span class="wb-word-chip">guerrilla warfare</span><span class="wb-word-chip">Hawkesbury River</span><span class="wb-word-chip">Frontier Wars</span>
-          </div>
-          <div style="border-top: 0.8px dashed #64748b; margin-top: 3.5px; padding-top: 2.5px; font-size: 7.1pt; font-weight: 700;">
-            <strong>Analytical Connectives:</strong> Initially &bull; Consequently &bull; Ultimately
-          </div>
+        <div class="kew-connectives">
+          <strong>Analytical Connectives:</strong> At first, events began when... &bull; This triggered a sharp turning point because... &bull; As a consequence, tensions escalated when... &bull; Ultimately, this resulted in...
         </div>
 
-        
-      <div class="wb-ruled-stack" style="position: relative;">
-        <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.3px; background: #000000;"></div>
-        <div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div>
-      </div>
+        <div class="kew-col-legend">
+          <div class="kew-col-margin-hdr">Para / Plan</div>
+          <div class="kew-col-body-hdr">Extended Disciplinary Response &bull; Argument, Evidence From Notes &amp; Judgement</div>
+        </div>
+        <div class="kew-ruled-stack">
+          <div class="kew-margin-rule"></div>
+          <div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div>
+        </div>
       </div>
 
       <div>
-        <div style="display: flex; justify-content: space-between; font-size: 7pt; font-weight: 800; border-top: 1px solid #000000; padding: 3px 0 2px 0;">
+        <div class="kew-selfcheck">
           <span>Self-Check: &#9744; Clear Opening Point</span>
-          <span>&#9744; 2–3 Dates / Terms From Word Bank</span>
-          <span>&#9744; Clear Sequence &amp; Turning Point Link</span>
+          <span>&#9744; Precise Dates &amp; Evidence From Notes</span>
+          <span>&#9744; Causal Link &amp; Clear Judgement</span>
         </div>
         <div class="page-footer-strip"><span class="footer-quip">Enquiry 3 Extended Writing • Record your top takeaway on the Mind-Map Spine (pp. 24–25).</span><span class="footer-page-num">The History Revision Hub &bull; Page 13 of 28</span></div>
       </div>
@@ -2666,7 +2745,7 @@
         <div class="kc-roadmap-box" data-cornell-roadmap>
           <div class="kc-roadmap-head">
             <span>5-Stage Narrative Roadmap &bull; Paragraphs [4.1]–[4.5]</span>
-            <span>Jot [4.1]–[4.5], Dates &amp; Recall Cues in Left Margin</span>
+            
           </div>
           <div class="kc-roadmap-list">
             
@@ -2699,9 +2778,9 @@
         </div>
 
         <div class="kc-col-legend">
-          <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
+          <div class="kc-col-cue-hdr">Cues &amp; Dates</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>Lesson Notes</span>
             <span>Continues onto Page 17 &#8594;</span>
           </div>
         </div>
@@ -2830,9 +2909,9 @@
         </div>
 
         <div class="kc-col-legend">
-          <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
+          <div class="kc-col-cue-hdr">Cues &amp; Dates</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes (Continued) &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>Lesson Notes (Continued)</span>
             <span></span>
           </div>
         </div>
@@ -3081,53 +3160,36 @@
       <div class="page-footer-strip"><span class="footer-page-num">Page 18 of 28 &bull; The History Revision Hub</span><span class="footer-quip">Enquiry 4: Thinking Lab • Turn across the gutter to write your answer on Page 19.</span></div>
     </div>
   </div>
-  <div class="page page-container recto-page" id="page-19">
-    <div class="page-body-full">
+  <div class="page page-container recto-page" id="page-19" data-ks3-writing-layout="clean-recto-v1">
+    <div class="kew-body page-body-full">
       <div>
-        <div class="wb-header-bar">
-          <div style="flex: 1;">
-            <div class="wb-kicker">Enquiry 4 &bull; Part 2: Extended Disciplinary Writing &bull; Judgement Essay</div>
-            <div class="recto-task-stem" style="font-family: 'Playfair Display', Georgia, serif; font-size: 11.2pt; font-weight: 900; line-height: 1.22; margin-top: 2px;">
-              ‘British colonisation of Van Diemen’s Land and the Australian interior between 1803 and 1840 was peaceful settlement rather than frontier warfare.’ How far do you agree? Explain your answer.
-            </div>
+        <div class="kew-header">
+          <div style="flex: 1; min-width: 0;">
+            <div class="kew-kicker">Enquiry 4 &bull; Part 2: Extended Disciplinary Writing • Judgement Essay</div>
+            <div class="kew-stem recto-task-stem">‘British colonisation of Van Diemen’s Land and the Australian interior between 1803 and 1840 was peaceful settlement rather than frontier warfare.’ How far do you agree? Explain your answer.</div>
           </div>
-          <div class="wb-pill-box">Use pp. 16–18 Evidence</div>
+          <div class="kew-pill">Use pp. 16–17 &amp; Lab p. 18</div>
         </div>
 
-        <div style="border: 1.2px solid #000000; padding: 5.5px 8px; margin-bottom: 4px;">
-          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 4px;">
-            
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">Paragraph 1: Arguments Supporting Peaceful Settlement:</strong> Examine why some writers focus on negotiation (Robinson &amp; Truganini, 1830–35), economic pastoral expansion with Merino sheep, and the 1838 Myall Creek prosecutions [4.3–4.5].
-      </div>
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">Paragraph 2: Evidence of Frontier Warfare:</strong> Show why most historians agree warfare raged: Risdon Cove (1804), Governor Arthur’s 1828 martial law, the 1830 Black Line, squatter land grabs, and the 1838 Myall Creek killings [4.1–4.2, 4.4–4.5].
-      </div>
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">Paragraph 3: Overall Judgement:</strong> State clearly how far you agree, weighing Reynolds’s warfare evidence against Windschuttle’s narrower court-record count.
-      </div>
-          </div>
-          <div style="border-top: 0.9px solid #000000; padding-top: 3.5px; display: flex; align-items: center; flex-wrap: wrap; gap: 3px 4px;">
-            <span style="font-size: 6.9pt; font-weight: 900; text-transform: uppercase; margin-right: 3px;">Word Bank:</span>
-            <span class="wb-word-chip">Van Diemen’s Land</span><span class="wb-word-chip">Risdon Cove</span><span class="wb-word-chip">Governor George Arthur</span><span class="wb-word-chip">martial law</span><span class="wb-word-chip">Black Line</span><span class="wb-word-chip">Truganini</span><span class="wb-word-chip">Merino sheep</span><span class="wb-word-chip">Myall Creek</span>
-          </div>
-          <div style="border-top: 0.8px dashed #64748b; margin-top: 3.5px; padding-top: 2.5px; font-size: 7.1pt; font-weight: 700;">
-            <strong>Analytical Connectives:</strong> Consequently &bull; In contrast &bull; Ultimately
-          </div>
+        <div class="kew-connectives">
+          <strong>Analytical Connectives:</strong> There is strong evidence to agree that... because... &bull; However, a powerful counter-argument is... &bull; Weighing both sides, ... was more decisive because... &bull; Overall, I agree / disagree because...
         </div>
 
-        
-      <div class="wb-ruled-stack" style="position: relative;">
-        <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.3px; background: #000000;"></div>
-        <div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div>
-      </div>
+        <div class="kew-col-legend">
+          <div class="kew-col-margin-hdr">Para / Plan</div>
+          <div class="kew-col-body-hdr">Extended Disciplinary Response &bull; Argument, Evidence From Notes &amp; Judgement</div>
+        </div>
+        <div class="kew-ruled-stack">
+          <div class="kew-margin-rule"></div>
+          <div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div>
+        </div>
       </div>
 
       <div>
-        <div style="display: flex; justify-content: space-between; font-size: 7pt; font-weight: 800; border-top: 1px solid #000000; padding: 3px 0 2px 0;">
+        <div class="kew-selfcheck">
           <span>Self-Check: &#9744; Clear Opening Point</span>
-          <span>&#9744; 2–3 Dates / Terms From Word Bank</span>
-          <span>&#9744; Balanced Agree, Disagree &amp; Final Verdict</span>
+          <span>&#9744; Precise Dates &amp; Evidence From Notes</span>
+          <span>&#9744; Causal Link &amp; Clear Judgement</span>
         </div>
         <div class="page-footer-strip"><span class="footer-quip">Enquiry 4 Extended Writing • Record your top takeaway on the Mind-Map Spine (pp. 24–25).</span><span class="footer-page-num">The History Revision Hub &bull; Page 19 of 28</span></div>
       </div>
@@ -3160,7 +3222,7 @@
         <div class="kc-roadmap-box" data-cornell-roadmap>
           <div class="kc-roadmap-head">
             <span>5-Stage Narrative Roadmap &bull; Paragraphs [5.1]–[5.5]</span>
-            <span>Jot [5.1]–[5.5], Dates &amp; Recall Cues in Left Margin</span>
+            
           </div>
           <div class="kc-roadmap-list">
             
@@ -3193,9 +3255,9 @@
         </div>
 
         <div class="kc-col-legend">
-          <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
+          <div class="kc-col-cue-hdr">Cues &amp; Dates</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>Lesson Notes</span>
             <span>Continues onto Page 21 &#8594;</span>
           </div>
         </div>
@@ -3324,9 +3386,9 @@
         </div>
 
         <div class="kc-col-legend">
-          <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
+          <div class="kc-col-cue-hdr">Cues &amp; Dates</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes (Continued) &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>Lesson Notes (Continued)</span>
             <span></span>
           </div>
         </div>
@@ -3569,53 +3631,36 @@
       <div class="page-footer-strip"><span class="footer-page-num">Page 22 of 28 &bull; The History Revision Hub</span><span class="footer-quip">Enquiry 5: Thinking Lab • Turn across the gutter to write your answer on Page 23.</span></div>
     </div>
   </div>
-  <div class="page page-container recto-page" id="page-23">
-    <div class="page-body-full">
+  <div class="page page-container recto-page" id="page-23" data-ks3-writing-layout="clean-recto-v1">
+    <div class="kew-body page-body-full">
       <div>
-        <div class="wb-header-bar">
-          <div style="flex: 1;">
-            <div class="wb-kicker">Enquiry 5 &bull; Part 2: Extended Disciplinary Writing &bull; Judgement Essay</div>
-            <div class="recto-task-stem" style="font-family: 'Playfair Display', Georgia, serif; font-size: 11.2pt; font-weight: 900; line-height: 1.22; margin-top: 2px;">
-              ‘The discovery of gold and the Eureka Stockade were the most important turning points in 19th-century Australian history.’ How far do you agree? Explain your answer.
-            </div>
+        <div class="kew-header">
+          <div style="flex: 1; min-width: 0;">
+            <div class="kew-kicker">Enquiry 5 &bull; Part 2: Extended Disciplinary Writing • Judgement Essay</div>
+            <div class="kew-stem recto-task-stem">‘The discovery of gold and the Eureka Stockade were the most important turning points in 19th-century Australian history.’ How far do you agree? Explain your answer.</div>
           </div>
-          <div class="wb-pill-box">Use pp. 20–22 Evidence</div>
+          <div class="kew-pill">Use pp. 20–21 &amp; Lab p. 22</div>
         </div>
 
-        <div style="border: 1.2px solid #000000; padding: 5.5px 8px; margin-bottom: 4px;">
-          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 4px;">
-            
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">PEEL Paragraph 1 (Agree): Gold Rush &amp; Eureka Democracy:</strong> Explain how the 1851 gold rush trebled population and how the 1854 Eureka Stockade rebellion won the vote for male miners and transformed Melbourne [5.1–5.3].
-      </div>
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">PEEL Paragraph 2 (Disagree): Wool Boom &amp; Dispossession:</strong> Challenge the statement by explaining how squatter sheep stations and the Frontier Wars seized millions of acres of First Nations land across the whole century [4.1, 5.4].
-      </div>
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">Final Verdict (2–3 Sentences):</strong> State clearly how far you agree overall (avoid 50/50) and justify whether democratic reform or permanent Indigenous land loss was the deeper turning point.
-      </div>
-          </div>
-          <div style="border-top: 0.9px solid #000000; padding-top: 3.5px; display: flex; align-items: center; flex-wrap: wrap; gap: 3px 4px;">
-            <span style="font-size: 6.9pt; font-weight: 900; text-transform: uppercase; margin-right: 3px;">Word Bank:</span>
-            <span class="wb-word-chip">Edward Hargraves</span><span class="wb-word-chip">Ballarat</span><span class="wb-word-chip">30-shilling licence</span><span class="wb-word-chip">Southern Cross flag</span><span class="wb-word-chip">Peter Lalor</span><span class="wb-word-chip">manhood suffrage</span><span class="wb-word-chip">squatter pastoralists</span><span class="wb-word-chip">Merino wool</span><span class="wb-word-chip">Myall Creek</span>
-          </div>
-          <div style="border-top: 0.8px dashed #64748b; margin-top: 3.5px; padding-top: 2.5px; font-size: 7.1pt; font-weight: 700;">
-            <strong>Analytical Connectives:</strong> Consequently &bull; In contrast &bull; Ultimately
-          </div>
+        <div class="kew-connectives">
+          <strong>Analytical Connectives:</strong> There is strong evidence to agree that... because... &bull; However, a powerful counter-argument is... &bull; Weighing both sides, ... was more decisive because... &bull; Overall, I agree / disagree because...
         </div>
 
-        
-      <div class="wb-ruled-stack" style="position: relative;">
-        <div style="position: absolute; top: 0; bottom: 0; left: 26mm; width: 1.3px; background: #000000;"></div>
-        <div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div><div class="wb-ruled-line ruled-line"></div>
-      </div>
+        <div class="kew-col-legend">
+          <div class="kew-col-margin-hdr">Para / Plan</div>
+          <div class="kew-col-body-hdr">Extended Disciplinary Response &bull; Argument, Evidence From Notes &amp; Judgement</div>
+        </div>
+        <div class="kew-ruled-stack">
+          <div class="kew-margin-rule"></div>
+          <div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div>
+        </div>
       </div>
 
       <div>
-        <div style="display: flex; justify-content: space-between; font-size: 7pt; font-weight: 800; border-top: 1px solid #000000; padding: 3px 0 2px 0;">
+        <div class="kew-selfcheck">
           <span>Self-Check: &#9744; Clear Opening Point</span>
-          <span>&#9744; 2–3 Dates / Terms From Word Bank</span>
-          <span>&#9744; Balanced Agree, Disagree &amp; Final Verdict</span>
+          <span>&#9744; Precise Dates &amp; Evidence From Notes</span>
+          <span>&#9744; Causal Link &amp; Clear Judgement</span>
         </div>
         <div class="page-footer-strip"><span class="footer-quip">Enquiry 5 Extended Writing • Record your top takeaway on the Mind-Map Spine (pp. 24–25).</span><span class="footer-page-num">The History Revision Hub &bull; Page 23 of 28</span></div>
       </div>
@@ -3979,6 +4024,7 @@
           <div class="kbc-sec-title">ENQUIRY PROGRESS &amp; HOME READ-ALOUD PASSPORT</div>
           <div class="kbc-sec-hint">Scan Story QR at home (no login) &bull; Tick working band on right</div>
         </div>
+        
         <div class="kbc-stack">
           
         <div class="kbc-card">
@@ -3990,11 +4036,11 @@
             </div>
             <div class="kbc-enq-q">Why did Britain claim eastern Australia and declare the land ‘terra nullius’?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>The Endeavour Journal of Sir Joseph Banks at Kamay / Botany Bay</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>Banks: Kamay (1770)</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
-              <span class="kbc-initials-cell"><span>Parent / Carer Initials:</span><span class="kbc-sig-line"></span></span>
+              <span class="kbc-initials-cell"><span>Parent / Carer:</span><span class="kbc-sig-line"></span></span>
             </div>
           </div>
 
@@ -4039,11 +4085,11 @@
             </div>
             <div class="kbc-enq-q">Whose story do we tell about the founding of the first British penal colony in Australia?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>From Rotting Hulks to Sandstone Rock</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>Hulks &amp; First Fleet</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
-              <span class="kbc-initials-cell"><span>Parent / Carer Initials:</span><span class="kbc-sig-line"></span></span>
+              <span class="kbc-initials-cell"><span>Parent / Carer:</span><span class="kbc-sig-line"></span></span>
             </div>
           </div>
 
@@ -4088,11 +4134,11 @@
             </div>
             <div class="kbc-enq-q">Was the colonisation of Australia a story of ‘amity and kindness’ or violent frontier resistance?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>The Warrior Who Defied Muskets</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>Pemulwuy’s Resistance</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
-              <span class="kbc-initials-cell"><span>Parent / Carer Initials:</span><span class="kbc-sig-line"></span></span>
+              <span class="kbc-initials-cell"><span>Parent / Carer:</span><span class="kbc-sig-line"></span></span>
             </div>
           </div>
 
@@ -4137,11 +4183,11 @@
             </div>
             <div class="kbc-enq-q">How did pastoral expansion and frontier conflict transform colonial Australia?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>&quot;Clancy of the Overflow&quot; (1889) &amp; &quot;Waltzing Matilda&quot; (1895)</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>Paterson: Bush Ballads</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
-              <span class="kbc-initials-cell"><span>Parent / Carer Initials:</span><span class="kbc-sig-line"></span></span>
+              <span class="kbc-initials-cell"><span>Parent / Carer:</span><span class="kbc-sig-line"></span></span>
             </div>
           </div>
 
@@ -4190,7 +4236,7 @@
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
-              <span class="kbc-initials-cell"><span>Parent / Carer Initials:</span><span class="kbc-sig-line"></span></span>
+              <span class="kbc-initials-cell"><span>Parent / Carer:</span><span class="kbc-sig-line"></span></span>
             </div>
           </div>
 
@@ -4325,6 +4371,7 @@
       </div>
         </div>
       </div>
+      
       </div>
 
       <!-- 6. Footer Strip -->
@@ -4345,12 +4392,16 @@
         var paras = Array.from(heroRight.querySelectorAll('.cover-blurb-p'));
         if (!blurbBox || paras.length === 0 || heroRight.clientHeight <= 0) return;
 
-        for (var pt = 11.4; pt >= 9.0; pt = Math.round((pt - 0.15) * 100) / 100) {
-          var drop = 11.4 - pt;
-          var headPt = Math.max(11.2, 13.2 - drop * 0.65);
-          var lh = Math.max(1.30, 1.44 - drop * 0.045);
-          var mb = Math.max(3.5, 6.5 - drop * 1.1);
-          var kqPt = Math.max(7.8, 8.4 - drop * 0.25);
+        blurbBox.style.justifyContent = 'flex-start';
+
+        var chosenLh = 1.44;
+        var chosenMb = 6.5;
+
+        for (var pt = 12.6; pt >= 9.0; pt = Math.round((pt - 0.15) * 100) / 100) {
+          var headPt = pt >= 11.4 ? Math.min(14.2, 13.2 + (pt - 11.4) * 0.75) : Math.max(11.4, 13.2 - (11.4 - pt) * 0.65);
+          var lh = pt >= 11.4 ? Math.min(1.50, 1.44 + (pt - 11.4) * 0.04) : Math.max(1.30, 1.44 - (11.4 - pt) * 0.045);
+          var mb = pt >= 11.4 ? Math.min(8.5, 6.5 + (pt - 11.4) * 1.2) : Math.max(3.5, 6.5 - (11.4 - pt) * 1.1);
+          var kqPt = pt >= 11.4 ? 8.5 : Math.max(7.8, 8.4 - (11.4 - pt) * 0.25);
 
           if (heading) {
             heading.style.fontSize = headPt.toFixed(2) + 'pt';
@@ -4365,18 +4416,100 @@
             kqBox.style.fontSize = kqPt.toFixed(2) + 'pt';
             kqBox.style.lineHeight = '1.30';
           }
+          chosenLh = lh;
+          chosenMb = mb;
           if (heroRight.scrollHeight <= heroRight.clientHeight + 1 && blurbBox.scrollHeight <= blurbBox.clientHeight + 1) {
             break;
           }
         }
+
+        // Second micro-pass: expand line-height and paragraph gap if residual space > 12px
+        if (blurbBox.clientHeight - blurbBox.scrollHeight > 12) {
+          var curLh = chosenLh;
+          var curMb = chosenMb;
+          for (var step = 0; step < 12; step++) {
+            var nextLh = Math.min(1.58, Math.round((curLh + 0.03) * 100) / 100);
+            var nextMb = Math.min(11, Math.round((curMb + 0.8) * 10) / 10);
+            if (nextLh === curLh && nextMb === curMb) break;
+            paras.forEach(function (pEl, idx) {
+              pEl.style.lineHeight = nextLh.toFixed(2);
+              pEl.style.marginBottom = idx < paras.length - 1 ? nextMb.toFixed(1) + 'px' : '0px';
+            });
+            if (heroRight.scrollHeight > heroRight.clientHeight + 1 || blurbBox.scrollHeight > blurbBox.clientHeight + 1) {
+              paras.forEach(function (pEl, idx) {
+                pEl.style.lineHeight = curLh.toFixed(2);
+                pEl.style.marginBottom = idx < paras.length - 1 ? curMb.toFixed(1) + 'px' : '0px';
+              });
+              break;
+            }
+            curLh = nextLh;
+            curMb = nextMb;
+            if (blurbBox.clientHeight - blurbBox.scrollHeight <= 10) break;
+          }
+        }
       });
 
-      // 2. Auto-size Front Cover Official Spec Topic Checklist (zero ellipsis, full vertical balance)
+      // 2. Auto-size Front Cover Official Spec Topic Checklist / Enquiry Directory
       document.querySelectorAll('[data-cover-checklist-box]').forEach(function (box) {
         var table = box.querySelector('[data-cover-checklist-table]');
         if (!table || box.clientHeight <= 0) return;
 
         table.style.height = 'auto';
+
+        // 2a. Enquiry Directory variant (title + enquiry question rows)
+        var enqTitles = Array.from(table.querySelectorAll('[data-cover-enq-title]'));
+        if (enqTitles.length > 0) {
+          var enqQs = Array.from(table.querySelectorAll('[data-cover-enq-q]'));
+          var enqPages = Array.from(table.querySelectorAll('[data-cover-enq-pages]'));
+          var enqCells = Array.from(table.querySelectorAll('[data-cover-enq-cell]'));
+          var enqChks = Array.from(table.querySelectorAll('[data-cover-enq-chk]'));
+          var enqFitted = false;
+
+          function applyEnqStyle(titlePt, overridePad) {
+            var qPt = Math.max(7.6, titlePt - 1.35);
+            var pgPt = Math.max(8.0, titlePt - 1.05);
+            var vPad = typeof overridePad === 'number' ? overridePad : (titlePt >= 10.6 ? 5.5 : titlePt >= 9.6 ? 4.2 : 2.8);
+            var chkPx = titlePt >= 9.6 ? 14 : 13;
+            enqTitles.forEach(function (el) {
+              el.style.fontSize = titlePt.toFixed(2) + 'pt';
+              el.style.lineHeight = '1.15';
+            });
+            enqQs.forEach(function (el) {
+              el.style.fontSize = qPt.toFixed(2) + 'pt';
+              el.style.lineHeight = '1.18';
+              el.style.marginTop = '1.5px';
+            });
+            enqPages.forEach(function (el) {
+              el.style.fontSize = pgPt.toFixed(2) + 'pt';
+            });
+            enqCells.forEach(function (td) {
+              td.style.padding = vPad.toFixed(1) + 'px 8px';
+            });
+            enqChks.forEach(function (cBox) {
+              cBox.style.width = chkPx + 'px';
+              cBox.style.height = chkPx + 'px';
+            });
+          }
+
+          for (var tPt = 11.8; tPt >= 8.4; tPt = Math.round((tPt - 0.15) * 100) / 100) {
+            applyEnqStyle(tPt);
+            if (table.getBoundingClientRect().height <= box.clientHeight - 1) {
+              enqFitted = true;
+              break;
+            }
+          }
+          if (!enqFitted) {
+            var enqPads = [2.2, 1.5];
+            for (var pIdx = 0; pIdx < enqPads.length; pIdx++) {
+              applyEnqStyle(8.4, enqPads[pIdx]);
+              if (table.getBoundingClientRect().height <= box.clientHeight - 1) break;
+            }
+          }
+          table.style.height = '100%';
+          return;
+        }
+
+        // 2b. Standard GCSE / Topic Checklist variant (td.spec-chk-item)
         var items = Array.from(table.querySelectorAll('td.spec-chk-item'));
         var subHdrs = Array.from(table.querySelectorAll('td.spec-chk-subhdr'));
         var subRows = Array.from(table.querySelectorAll('tr.spec-chk-subrow'));

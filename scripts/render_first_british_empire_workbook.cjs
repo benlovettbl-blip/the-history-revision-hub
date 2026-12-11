@@ -34,6 +34,7 @@ const puppeteer = require('puppeteer');
 const { generateQrSvg, getCoverAutoFitScript } = require('./components/render_standard_cover.cjs');
 const { renderKs3CentrefoldSpine, assertPdfPageCount } = require('./components/render_ks3_centrefold_spine.cjs');
 const { getKs3CornellSpreadCss, renderKs3CornellSpread } = require('./components/render_ks3_cornell_spread.cjs');
+const { getKs3ExtendedWritingRectoCss, renderKs3ExtendedWritingRecto } = require('./components/render_ks3_extended_writing_recto.cjs');
 const {
   getKs3EditorialBackCoverCss,
   getKs3BackCoverCustomizerScript,
@@ -631,54 +632,20 @@ function getExtendedJudgementPrompt(r) {
 
 function renderExtendedJudgementRectoPage(lesson, lessonNum, pageNum) {
   const r = lesson.workbook_recto;
-  const cleanTitle = String(lesson.title || '').replace(/^Enquiry\s*\d+\s*:\s*/i, '');
   const promptText = getExtendedJudgementPrompt(r);
-  const stems = NEUTRAL_CONNECTIVES[r.archetype] || NEUTRAL_CONNECTIVES.causal_pie;
-  const judgementLines = ({ 1: 27, 2: 26, 3: 27, 4: 26, 5: 26, 6: 27, 7: 26 })[lessonNum] || 26;
-
-  return `
-  <!-- PAGE ${pageNum}: ENQUIRY ${lessonNum} EXTENDED HISTORICAL JUDGEMENT (RIGHT RECTO) -->
-  <div class="page page-container recto-page" id="page-${pageNum}">
-    <div class="page-body-full">
-      <div>
-        <div class="wb-header-bar">
-          <div style="flex: 1;">
-            <div class="wb-kicker">Enquiry ${lessonNum} &bull; Extended Historical Judgement</div>
-            <h2 class="wb-h1" style="font-size: 12.6pt;">${esc(cleanTitle)}</h2>
-            <div style="font-size: 7.3pt; font-weight: 600; margin-top: 2px;">
-              <strong>Use Facing Thinking Lab (p. ${pageNum - 1}) &amp; Cornell Notes (pp. ${pageNum - 3}–${pageNum - 2}):</strong> Ground every claim in dates, names &amp; Tier-3 terms.
-            </div>
-          </div>
-          <div class="wb-pill-box">26mm Margin &bull; 8.5mm Lines</div>
-        </div>
-
-        <div style="border: 1.5px solid #000000; border-left: 4.5px solid #000000; padding: 5px 9px; margin-bottom: 4px; background: #f8fafc;">
-          <div class="recto-task-stem" style="font-size: 9.5pt; font-weight: 800; line-height: 1.32; color: #000000; margin-bottom: 3.5px;">
-            ${esc(promptText)}
-          </div>
-          <div style="font-size: 7.4pt; line-height: 1.3; color: #000000; border-top: 0.9px solid #cbd5e1; padding-top: 3px;">
-            <strong>Analytical Connectives:</strong> ${esc(stems)}
-          </div>
-        </div>
-
-        <div style="display: flex; border-bottom: 1.2px solid #000000; font-size: 6.7pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.25px;">
-          <div style="width: 26mm; flex-shrink: 0; padding: 2px 4px 2px 0; border-right: 1.3px solid #000000;">Para / Plan</div>
-          <div style="flex: 1; padding: 2px 0 2px 7px;">Extended Disciplinary Response &bull; Argument, Precise Evidence &amp; Sustained Judgement</div>
-        </div>
-        ${renderRuledLines(judgementLines, true)}
-
-        <div style="border: 1.2px solid #000000; padding: 3px 8px; margin-top: 5px; background: #f8fafc; display: flex; justify-content: space-between; align-items: center; font-size: 7.0pt; font-weight: 800;">
-          <span><strong>SELF-CHECK:</strong></span>
-          <span>&#9744; Specific Dates &amp; Names</span>
-          <span>&#9744; Tier-3 Vocabulary Used</span>
-          <span>&#9744; Links / Contrasts Explained</span>
-          <span>&#9744; Clear Overall Judgement</span>
-        </div>
-      </div>
-
-      ${renderFooterStrip(pageNum, `Enquiry ${lessonNum} Extended Judgement • Add your key takeaways to the Unit Mind-Map Spine on Pages 32–33.`)}
-    </div>
-  </div>`;
+  const task0 = (lesson.tasks || [])[0] || {};
+  return renderKs3ExtendedWritingRecto({
+    pageNum,
+    totalPages: TOTAL_PAGES,
+    lessonNum,
+    tariff: task0.tariff || 'Extended Historical Judgement • KS3',
+    question: promptText,
+    notesPages: `pp. ${pageNum - 3}–${pageNum - 2}`,
+    labPage: pageNum - 1,
+    taskType: task0.type || '',
+    footerQuip: `Enquiry ${lessonNum} Extended Judgement • Add your key takeaways to the Unit Mind-Map Spine on Pages 32–33.`,
+    renderFooterStrip: (p, q, t) => renderFooterStrip(p, q, t),
+  });
 }
 
 // ============================================================================
@@ -994,6 +961,7 @@ function compileEmpireWorkbook() {
     .footer-quip { font-style: italic; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .footer-page-num { font-weight: 800; white-space: nowrap; font-size: 7pt; }
     ${getKs3CornellSpreadCss()}
+    ${getKs3ExtendedWritingRectoCss()}
     ${getKs3EditorialBackCoverCss()}
   </style>
 </head>

@@ -100,15 +100,21 @@ function generateNavyQrSvg(url) {
 function deriveShortStoryTitle(comp) {
   if (!comp || typeof comp !== 'object') return 'Home Read-Aloud Story';
   const rawBook = String(comp.book_title || comp.short_tab_title || 'Home Read-Aloud Story').trim();
+  const shortTab = String(comp.short_tab_title || '').replace(/^\d+\.\s*/, '').trim();
   // Prefer English parenthetical translation if title starts with Latin ("De ...")
   const parenMatch = rawBook.match(/\(([^)]+)\)/);
+  let derived = '';
   if (parenMatch && /^[A-Za-z]/.test(parenMatch[1]) && /^De\s+/i.test(rawBook)) {
-    return parenMatch[1].trim();
+    derived = parenMatch[1].trim();
+  } else if (rawBook.includes(':')) {
+    derived = rawBook.split(':')[0].trim();
+  } else {
+    derived = rawBook.replace(/\s*\([^)]*\)\s*/g, '').trim();
   }
-  if (rawBook.includes(':')) {
-    return rawBook.split(':')[0].trim();
+  if (derived.length > 28 && shortTab && shortTab.length <= 32) {
+    return shortTab;
   }
-  return rawBook.replace(/\s*\([^)]*\)\s*/g, '').trim();
+  return derived;
 }
 
 function loadLiteraryCompanionsSync(unitId) {
@@ -325,7 +331,7 @@ function getKs3EditorialBackCoverCss() {
     }
     .kbc-signoff {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) auto 15.5mm auto 44.5mm;
+      grid-template-columns: minmax(0, 1fr) auto 14.5mm auto 37mm;
       align-items: baseline;
       column-gap: 1.4mm;
       margin-top: 0.95mm;
@@ -713,6 +719,7 @@ function renderKs3EditorialBackCover({
   pastoralFooterNote = null,
   wwwLines: wwwLinesOverride = null,
   greenPenLines: greenPenLinesOverride = null,
+  quizScoreSuffix = '/3',
 }) {
   const unitData = loadUnitDataSync(unitId);
   const canonicalLessons = unitData && Array.isArray(unitData.lessons) ? unitData.lessons : [];
@@ -770,9 +777,9 @@ function renderKs3EditorialBackCover({
             <div class="kbc-signoff">
               <span class="kbc-story-tag">&#9744; ${esc(storyPrefix)} <em>${esc(resolvedStory)}</em></span>
               <span class="kbc-sep">|</span>
-              <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
+              ${quizScoreSuffix ? `<span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;${esc(quizScoreSuffix)}</strong></span>` : `<span class="kbc-quiz-cell">Quiz:<span class="kbc-sig-line" style="display:inline-block;width:9.5mm;margin:0 2px 0 3px;"></span></span>`}
               <span class="kbc-sep">|</span>
-              <span class="kbc-initials-cell"><span>Parent / Carer Initials:</span><span class="kbc-sig-line"></span></span>
+              <span class="kbc-initials-cell"><span>Parent / Carer:</span><span class="kbc-sig-line"></span></span>
             </div>
           </div>
 

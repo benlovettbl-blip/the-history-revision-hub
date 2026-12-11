@@ -631,6 +631,67 @@ function renderSolemnWitnessPreview(r) {
   `;
 }
 
+function renderSummitShiftMatrixPreview(r) {
+  const items = Array.isArray(r.items) ? r.items : [];
+  const voices = Array.isArray(r.voices) ? r.voices : [];
+  const tableRows = items
+    .map(
+      (it, idx) => `
+      <tr style="background: ${idx % 2 === 0 ? '#ffffff' : '#f8fafc'}; border-bottom: 1px solid #cbd5e1;">
+        <td style="padding: 8px 10px; font-weight: 800; color: #0f284e; border-right: 1px solid #cbd5e1;">${esc(it.label || '')}</td>
+        <td style="padding: 8px 10px; color: #1e293b; border-right: 1px solid #cbd5e1;">${esc(it.yalta || '')}</td>
+        <td style="padding: 8px 10px; color: #1e293b;">${esc(it.potsdam || '')}</td>
+      </tr>`,
+    )
+    .join('');
+
+  const voicesHtml =
+    voices.length > 0
+      ? `<div class="ks3-tlab-2col" style="margin-bottom: 12px;">
+          ${voices
+            .map(
+              (v) => `
+            <div class="ks3-tlab-source-box" style="display: flex; flex-direction: column; justify-content: space-between; gap: 6px;">
+              <div>
+                <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #9a3412;">${esc(v.badge || '')}</div>
+                <div style="font-size: 0.78rem; font-weight: 700; color: #0f284e; border-bottom: 1px solid #cbd5e1; padding-bottom: 4px; margin-bottom: 6px;">${esc(v.attribution || '')}</div>
+                <div style="font-family: 'Lora', 'Georgia', serif; font-size: 0.88rem; line-height: 1.5; color: #0f172a;">${esc(v.extract || '')}</div>
+              </div>
+              <div style="border-top: 1px dashed #94a3b8; padding-top: 6px; font-size: 0.78rem; color: #334155;">
+                <strong>Underline task:</strong> ${esc(v.prompt || '')}
+              </div>
+            </div>`,
+            )
+            .join('')}
+        </div>`
+      : r.extract
+        ? `<blockquote style="margin: 0 0 12px 0; font-family: 'Lora', 'Georgia', serif; font-size: 0.9rem; line-height: 1.5; padding: 10px 12px; border-left: 3.5px solid #0f284e; background: #f8fafc; border-radius: 6px;">${esc(r.extract)}</blockquote>`
+        : '';
+
+  return `
+    <div>
+      ${
+        tableRows
+          ? `<div style="overflow-x: auto; border: 1.2px solid #cbd5e1; border-radius: 8px; margin-bottom: 12px;">
+               <table style="width: 100%; border-collapse: collapse; font-size: 0.82rem; line-height: 1.38;">
+                 <thead>
+                   <tr style="background: #0f284e; color: #ffffff;">
+                     <th style="padding: 8px 10px; text-align: left; font-weight: 800; border-right: 1px solid rgba(255,255,255,0.2);">Summit Issue</th>
+                     <th style="padding: 8px 10px; text-align: left; font-weight: 800; border-right: 1px solid rgba(255,255,255,0.2);">Yalta (Feb 1945)</th>
+                     <th style="padding: 8px 10px; text-align: left; font-weight: 800;">Potsdam (Jul–Aug 1945)</th>
+                   </tr>
+                 </thead>
+                 <tbody>${tableRows}</tbody>
+               </table>
+             </div>`
+          : ''
+      }
+      ${voicesHtml}
+      ${r.question ? `<div class="ks3-tlab-source-box" style="border-left-color: #9a3412; font-size: 0.85rem; font-weight: 700; color: #0f172a; line-height: 1.45;">${esc(r.question)}</div>` : ''}
+    </div>
+  `;
+}
+
 function renderGenericThinkingLabFallback(r) {
   const svgUrl = r.svg_url || r.map_svg_url || r.graphic_url || '';
   const items = Array.isArray(r.items)
@@ -678,6 +739,9 @@ export function renderKs3ThinkingLabWorkspaceHTML(lesson, unitId, lessonIndex, t
   switch (r.archetype) {
     case 'causal_pie':
       bodyHtml = renderCausalPiePreview(r);
+      break;
+    case 'summit_shift_matrix':
+      bodyHtml = renderSummitShiftMatrixPreview(r);
       break;
     case 'map_and_source':
       bodyHtml = renderMapAndSourcePreview(r);

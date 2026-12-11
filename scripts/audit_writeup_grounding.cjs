@@ -264,6 +264,65 @@ function auditUnit(unitId) {
         }
       });
     });
+
+    // 4. Clean KS3 Print Extended Writing Guard (Zero Print Word Banks, Structure Strips, or Graphic-Mismatched Connectives)
+    const CLEAN_PRINT_KS3_UNITS = new Set([
+      'first_british_empire',
+      'second_british_empire',
+      'industrialisation_and_empire',
+      'australia',
+      'water_and_sanitation',
+      'great_war',
+      'cold_war',
+      'post_war_britain',
+    ]);
+    if (CLEAN_PRINT_KS3_UNITS.has(unitId)) {
+      const wbHtmlRaw = fs.readFileSync(wbHtmlPath, 'utf8');
+      const pages = wbHtmlRaw.split(/<div class="page page-container\b/i).slice(1);
+      pages.forEach((pgHtml, pIdx) => {
+        if (!pgHtml.includes('recto-task-stem')) return;
+        const pageNumMatch = pgHtml.match(/id="page-(\d+)"/i);
+        const pageNum = pageNumMatch ? Number(pageNumMatch[1]) : pIdx + 1;
+        const pageLabel = `Workbook Page ${pageNum}`;
+        const giveaways = [
+          [/Word Bank:/i, 'printed Word Bank:'],
+          [/Grounded Key Terms:/i, 'printed Grounded Key Terms:'],
+          [/PEEL PARAGRAPH 1:/i, 'printed PEEL PARAGRAPH 1: scaffold'],
+          [/You May Use Stimulus Point/i, 'printed Stimulus Point scaffold'],
+          [/class="wb-word-chip"/i, 'printed word chip (.wb-word-chip)'],
+        ];
+        const foundGiveaways = giveaways
+          .filter(([rx]) => rx.test(pgHtml))
+          .map(([, label]) => label);
+        if (foundGiveaways.length > 0) {
+          issues.push({
+            type: 'PRINT_SCAFFOLD_GIVEAWAY',
+            lessonNum: pageNum,
+            lessonTitle: pageLabel,
+            where: pageLabel,
+            question: 'Extended Writing Recto should keep Word Banks & Structure Strips in the App, not print',
+            badChips: foundGiveaways.map((g) => ({ chip: g, reason: 'print giveaway on clean Extended Writing Recto' })),
+          });
+        }
+        const connBlock = (pgHtml.match(/class="kew-connectives">([\s\S]*?)<\/div>/i) || [])[1] || pgHtml;
+        const badConnectives = [
+          [/largest slice/i, 'Causal Pie connective ("largest slice") on essay page'],
+          [/peak of my pyramid/i, 'Priority Pyramid connective ("peak of my pyramid") on essay page'],
+          [/peaked most dangerously at stage/i, 'Living Graph connective ("peaked most dangerously at stage") on essay page'],
+        ];
+        const foundConn = badConnectives.filter(([rx]) => rx.test(connBlock)).map(([, msg]) => msg);
+        if (foundConn.length > 0) {
+          issues.push({
+            type: 'CONNECTIVE_MISMATCH',
+            lessonNum: pageNum,
+            lessonTitle: pageLabel,
+            where: pageLabel,
+            question: 'Extended Writing Recto connectives must match essay type',
+            badChips: foundConn.map((m) => ({ chip: 'Connectives bar', reason: m })),
+          });
+        }
+      });
+    }
   }
 
   return { unitId, checkedBanks, issues };

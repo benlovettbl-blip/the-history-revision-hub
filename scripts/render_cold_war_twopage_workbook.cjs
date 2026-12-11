@@ -33,6 +33,7 @@ const { loadCanonicalUnitLessons, applyCanonicalStageOverrides } = require('./co
 const { generateQrSvg, getCoverAutoFitScript } = require('./components/render_standard_cover.cjs');
 const { renderKs3CentrefoldSpine, assertPdfPageCount } = require('./components/render_ks3_centrefold_spine.cjs');
 const { getKs3CornellSpreadCss, renderKs3CornellSpread } = require('./components/render_ks3_cornell_spread.cjs');
+const { getKs3ExtendedWritingRectoCss, renderKs3ExtendedWritingRecto } = require('./components/render_ks3_extended_writing_recto.cjs');
 const {
   getKs3EditorialBackCoverCss,
   getKs3BackCoverCustomizerScript,
@@ -50,23 +51,25 @@ function getLessonBasePage(idx) {
   return idx < 4 ? 2 + idx * 4 : 4 + idx * 4;
 }
 
-// Content-neutral analytical connectives (zero factual giveaways in print)
-const NEUTRAL_CONNECTIVES = {
-  causal_pie:
-    'The factor deserving my largest slice is... because... • This interacted with... meaning that... • Overall, the deepest driver of rivalry was...',
-  summit_shift_matrix:
-    'At first in February 1945, Allies agreed... • Relations shifted sharply between April and July because... • Consequently, by August 1945 cooperation failed because...',
-  map_and_source:
-    'In this primary source, the phrase “...” reveals that... • On the map, this connected directly to... • Consequently, events escalated because...',
-  living_graph:
-    'Nuclear tension peaked most dangerously at Stage... because... • Earlier moves heightened suspicion because... • Crucially, catastrophe was avoided when...',
-  weighing_pyramid:
-    'At the peak of my pyramid stands... because... • This interacted closely with... by... • Taken together, communist rule collapsed because...',
-  historiography_spectrum:
-    'While Gaddis contends that..., Westad demonstrates that... • Evidence from global proxy conflicts shows... • Overall, my judgement [X] sits at ... / 10 because...',
+// Content-neutral analytical connectives matched 1-to-1 to the essay stem
+const ESSAY_STEM_CONNECTIVES = {
+  explain_why:
+    'One key reason was... because... • This mattered because it led directly to... • Furthermore, a second decisive driver was... • Consequently, ...',
+  narrative_account:
+    'At first, events began when... • This triggered a sharp turning point because... • As a consequence, tensions escalated when... • Ultimately, this resulted in...',
+  how_far_agree:
+    'There is strong evidence to agree that... because... • However, a powerful counter-argument is... • Weighing both sides, ... was more decisive because... • Overall, I agree / disagree because...',
   default:
     'One key reason was... because... • For example... • This meant that... • Furthermore... • Overall, ...',
 };
+
+function selectEssayConnectives(questionText) {
+  const q = String(questionText || '');
+  if (/^Explain why/i.test(q)) return ESSAY_STEM_CONNECTIVES.explain_why;
+  if (/^Write a narrative account/i.test(q)) return ESSAY_STEM_CONNECTIVES.narrative_account;
+  if (/How far do you agree/i.test(q)) return ESSAY_STEM_CONNECTIVES.how_far_agree;
+  return ESSAY_STEM_CONNECTIVES.default;
+}
 
 const ENQUIRY1_WORKED_STAGE1_MODEL = [
   {
@@ -180,9 +183,8 @@ function buildLessonConfigs() {
       recto: lesson.workbook_recto || {},
       rightPage: {
         tariff: task0.tariff || task0.title || 'Enquiry Writing • KS3 Year 9',
+        type: task0.type || 'extended_writing',
         question: task0.question || lesson.enquiry || '',
-        structureStrip: task0.scaffolding?.structure_strip || [],
-        wordBank: task0.word_bank || task0.scaffolding?.word_bank || [],
       },
     };
   });
@@ -265,7 +267,7 @@ function renderThinkingLabGraphicHtml(cfg) {
         </div>
       </div>
       <div>
-        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task ${n}B &bull; Defend Your Largest Slice: Which Driver Turned Wartime Allies Into Rivals in 1945?</div>
+        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task ${n}B (5 mins &bull; Short 5–6 Line Defence) &bull; Which Driver Turned Wartime Allies Into Rivals in 1945?</div>
         <div style="font-size: 7.4pt; font-style: italic; margin-bottom: 3px;">${esc(r.stems || '')}</div>
         ${renderRuledLines(21, false)}
       </div>`;
@@ -334,7 +336,7 @@ function renderThinkingLabGraphicHtml(cfg) {
       ${voicesHtml}
 
       <div>
-        <div style="font-size: 8.2pt; font-weight: 900; margin-bottom: 2px;">Task ${n}C &bull; Which Shift Shattered the Grand Alliance Fastest—and What Do Truman &amp; Dr Hachiya Reveal?</div>
+        <div style="font-size: 8.2pt; font-weight: 900; margin-bottom: 2px;">Task ${n}C (5 mins &bull; Short 5–6 Line Defence) &bull; Which Shift Shattered the Grand Alliance Fastest—and What Do Truman &amp; Dr Hachiya Reveal?</div>
         <div style="font-size: 7.2pt; font-style: italic; margin-bottom: 3px;">${esc(r.question || '')}</div>
         ${renderRuledLines(18, false)}
       </div>`;
@@ -351,8 +353,8 @@ function renderThinkingLabGraphicHtml(cfg) {
         : 'KS3 GIS Atlas: Cold War Proxy Wars in Korea &amp; Vietnam (1949–1975)';
     const task3CHeading =
       n === 3
-        ? 'Task 3C &bull; Using Both the Map &amp; Mayor Reuter’s Speech, Why Did Berlin Divide Europe?'
-        : 'Task 5C &bull; Contrast Eisenhower’s Domino Fear With Dr Trâm’s Diary: Why Did Stalemate Happen?';
+        ? `Task 3C (5 mins &bull; Short 5–6 Line Defence) &bull; Using Both the Map &amp; Mayor Reuter’s Speech, Why Did Berlin Divide Europe?`
+        : `Task 5C (5 mins &bull; Short 5–6 Line Defence) &bull; Contrast Eisenhower’s Domino Fear With Dr Trâm’s Diary: Why Did Stalemate Happen?`;
     const task3CHint =
       n === 3
         ? 'Quote one phrase from Reuter and link it to Berlin’s geographical isolation inside the Soviet zone.'
@@ -443,7 +445,7 @@ function renderThinkingLabGraphicHtml(cfg) {
         </svg>
       </div>
       <div>
-        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task ${n}B &bull; Defend Your Peak Spike: How Close Did Humanity Come—and Who Saved Peace on 27–28 October?</div>
+        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task ${n}B (5 mins &bull; Short 5–6 Line Defence) &bull; Defend Your Peak Spike: How Close Did Humanity Come—and Who Saved Peace on 27–28 October?</div>
         <div style="font-size: 7.4pt; font-style: italic; margin-bottom: 4px;">Weigh Kennedy’s quarantine, Vasili Arkhipov aboard Sub B-59, and the secret Turkey Jupiter missile swap.</div>
         ${renderRuledLines(18, false)}
       </div>`;
@@ -499,7 +501,7 @@ function renderThinkingLabGraphicHtml(cfg) {
       </div>
 
       <div>
-        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task ${n}B &bull; Defend Your #1 Peak Cause Before Writing Your Essay Across the Gutter</div>
+        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task ${n}B (5 mins &bull; Short 5–6 Line Defence) &bull; Defend Your #1 Peak Cause Before Writing Your Essay Across the Gutter</div>
         <div style="font-size: 7.4pt; font-style: italic; margin-bottom: 3px;">Justify your #1 Peak Driver and show how top-down Gorbachev reforms collided with Solidarity &amp; Leipzig protest.</div>
         ${renderRuledLines(19, false)}
       </div>`;
@@ -556,7 +558,7 @@ function renderThinkingLabGraphicHtml(cfg) {
     </div>
 
     <div>
-      <div style="font-size: 8.2pt; font-weight: 900; margin-bottom: 2px;">Task ${n}B &bull; Prove Your Capstone Verdict [X]: Why Was the Cold War Only “Cold” in Europe?</div>
+      <div style="font-size: 8.2pt; font-weight: 900; margin-bottom: 2px;">Task ${n}B (5 mins &bull; Short 5–6 Line Defence) &bull; Prove Your Capstone Verdict [X]: Why Was the Cold War Only “Cold” in Europe?</div>
       <div style="font-size: 7.3pt; font-style: italic; margin-bottom: 3px;">Cite two numbered clues above to weigh Eurocentric peace against 20 million global proxy casualties.</div>
       ${renderRuledLines(19, false)}
     </div>`;
@@ -591,64 +593,18 @@ function renderThinkingLabVersoPage(cfg) {
 function renderExtendedWritingRectoPage(cfg) {
   const pageNum = cfg.basePage + 3;
   const rp = cfg.rightPage;
-  const archKey = (cfg.recto && cfg.recto.archetype) || 'default';
-  const connectives = NEUTRAL_CONNECTIVES[archKey] || NEUTRAL_CONNECTIVES.default;
-  const wbChips = (rp.wordBank || [])
-    .map((w) => `<span class="wb-word-chip">${esc(w)}</span>`)
-    .join('');
-
-  const stripHtml = (rp.structureStrip || [])
-    .slice(0, 3)
-    .map(
-      (st) => `
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7pt; line-height: 1.22;">
-        <strong style="text-transform: uppercase;">${esc(st.col)}:</strong> ${esc(st.prompt)}
-      </div>`,
-    )
-    .join('');
-
-  const lineCount = rp.structureStrip.length >= 3 ? 25 : 26;
-
-  return `
-  <div class="page page-container recto-page" id="page-${pageNum}">
-    <div class="page-body-full">
-      <div>
-        <div class="wb-header-bar">
-          <div style="flex: 1;">
-            <div class="wb-kicker">Enquiry ${cfg.lessonNum} &bull; ${esc(rp.tariff)}</div>
-            <div class="recto-task-stem" style="font-family: 'Playfair Display', Georgia, serif; font-size: 11pt; font-weight: 900; line-height: 1.22; margin-top: 2px;">
-              ${esc(rp.question)}
-            </div>
-          </div>
-          <div class="wb-pill-box">Use pp. ${cfg.basePage}–${cfg.basePage + 2} Evidence</div>
-        </div>
-
-        <div style="border: 1.2px solid #000000; padding: 5px 8px; margin-bottom: 5px;">
-          <div style="display: grid; grid-template-columns: repeat(${Math.min(3, Math.max(1, rp.structureStrip.length))}, 1fr); gap: 8px; margin-bottom: 5px;">
-            ${stripHtml}
-          </div>
-          <div style="border-top: 0.9px solid #000000; padding-top: 4px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px;">
-            <span style="font-size: 6.9pt; font-weight: 900; text-transform: uppercase; margin-right: 3px;">Word Bank:</span>
-            ${wbChips}
-          </div>
-          <div style="border-top: 0.8px dashed #64748b; margin-top: 4px; padding-top: 3px; font-size: 6.9pt; font-style: italic;">
-            <strong>Connectives:</strong> ${connectives}
-          </div>
-        </div>
-
-        ${renderRuledLines(lineCount, true)}
-      </div>
-
-      <div>
-        <div style="display: flex; justify-content: space-between; font-size: 7pt; font-weight: 800; border-top: 1px solid #000000; padding: 3px 0 2px 0;">
-          <span>Self-Check: &#9744; Clear Opening Point</span>
-          <span>&#9744; Precise Dates &amp; Word-Bank Evidence</span>
-          <span>&#9744; Causal Link &ldquo;Because / Consequently&rdquo;</span>
-        </div>
-        ${renderFooterStrip(pageNum, `Enquiry ${cfg.lessonNum} Extended Writing • Log your key takeaway on the Mind-Map Spine (pp. 32–33).`)}
-      </div>
-    </div>
-  </div>`;
+  return renderKs3ExtendedWritingRecto({
+    pageNum,
+    totalPages: TOTAL_PAGES,
+    lessonNum: cfg.lessonNum,
+    tariff: rp.tariff,
+    question: rp.question,
+    notesPages: `pp. ${cfg.basePage}–${cfg.basePage + 1}`,
+    labPage: cfg.basePage + 2,
+    taskType: rp.type,
+    footerQuip: `Enquiry ${cfg.lessonNum} Extended Writing • Log your key takeaway on the Mind-Map Spine (pp. 32–33).`,
+    renderFooterStrip: (p, q, t) => renderFooterStrip(p, q, t),
+  });
 }
 
 // ============================================================================
@@ -687,9 +643,9 @@ function renderCentrefoldArtworksSpread() {
               1. LOOK &bull; Circle &amp; Label 3 Clues On This Poster
             </div>
             <div style="font-size: 7.6pt; line-height: 1.44;">
-              <div style="margin-bottom: 3px;"><strong>&#9711; Clue 1 (Tunic &amp; Star):</strong> Marshal’s uniform &amp; Hero Gold Star recall 1945 victory.</div>
+              <div style="margin-bottom: 3px;"><strong>&#9711; Clue 1 (Uniform &amp; Star):</strong> Stalin’s military uniform &amp; Hero Gold Star recall 1945 victory.</div>
               <div style="margin-bottom: 3px;"><strong>&#9711; Clue 2 (Serene Face):</strong> Gentle, calm gaze disguises secret-police dictatorship.</div>
-              <div><strong>&#9711; Clue 3 (Crimson Footer):</strong> Slogan calls Stalin “teacher, father, leader” (single ballot).</div>
+              <div><strong>&#9711; Clue 3 (Bottom Banner &mdash; Red in Original):</strong> Slogan calls Stalin “teacher, father, leader” (single ballot).</div>
             </div>
           </div>
 
@@ -699,7 +655,7 @@ function renderCentrefoldArtworksSpread() {
               <div style="font-size: 7.3pt; line-height: 1.3;">
                 <div style="font-weight: 900; text-transform: uppercase; font-size: 7.6pt;">2. LISTEN &bull; Tour A</div>
                 <div style="font-weight: 700;">Male Historian (~69s)</div>
-                <div style="font-size: 6.9pt;">Opens <em>Stalin Poster 1946</em> straight onto your phone.</div>
+                <div style="font-size: 6.9pt;">Scan at home or listen on the class board.</div>
               </div>
             </div>
             <div style="border: 1.1px solid #000000; padding: 6px 8px; font-size: 7.2pt; line-height: 1.34; flex: 1; display: flex; align-items: center;">
@@ -754,7 +710,7 @@ function renderCentrefoldArtworksSpread() {
               <div style="font-size: 7.3pt; line-height: 1.3;">
                 <div style="font-weight: 900; text-transform: uppercase; font-size: 7.6pt;">2. LISTEN &bull; Tour B</div>
                 <div style="font-weight: 700;">Female Historian (~64s)</div>
-                <div style="font-size: 6.9pt;">Opens <em>Berryman 1947</em> straight onto your phone.</div>
+                <div style="font-size: 6.9pt;">Scan at home or listen on the class board.</div>
               </div>
             </div>
             <div style="border: 1.1px solid #000000; padding: 6px 8px; font-size: 7.2pt; line-height: 1.34; flex: 1; display: flex; align-items: center;">
@@ -997,6 +953,7 @@ function compileWorkbookHtml() {
     .footer-quip { font-style: italic; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .footer-page-num { font-weight: 800; white-space: nowrap; font-size: 7pt; }
     ${getKs3CornellSpreadCss()}
+    ${getKs3ExtendedWritingRectoCss()}
     ${getKs3EditorialBackCoverCss()}
   </style>
 </head>

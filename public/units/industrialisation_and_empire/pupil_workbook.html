@@ -844,6 +844,108 @@
     }
   
     
+    /* === SHARED KS3 CLEAN EXTENDED WRITING RECTO (ZERO PRINT GIVEAWAYS) === */
+    .kew-body {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .kew-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      border-bottom: 2px solid #000000;
+      padding-bottom: 4px;
+      margin-bottom: 5px;
+    }
+    .kew-kicker {
+      font-size: 7.2pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: #000000;
+    }
+    .kew-stem {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 10.8pt;
+      font-weight: 900;
+      line-height: 1.22;
+      margin-top: 2px;
+      color: #000000;
+    }
+    .kew-pill {
+      border: 1.2px solid #000000;
+      padding: 2.5px 7px;
+      font-size: 7.0pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      white-space: nowrap;
+      flex-shrink: 0;
+      color: #000000;
+    }
+    .kew-connectives {
+      border: 1.2px solid #000000;
+      border-left: 3.5px solid #000000;
+      padding: 4px 8px;
+      margin-bottom: 4px;
+      font-size: 7.2pt;
+      line-height: 1.32;
+      color: #000000;
+    }
+    .kew-col-legend {
+      display: flex;
+      border-bottom: 1.2px solid #000000;
+      font-size: 6.7pt;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.25px;
+      color: #000000;
+    }
+    .kew-col-margin-hdr {
+      width: 26mm;
+      flex-shrink: 0;
+      padding: 2px 4px 2px 0;
+      border-right: 1.3px solid #000000;
+    }
+    .kew-col-body-hdr {
+      flex: 1;
+      padding: 2px 0 2px 7px;
+    }
+    .kew-ruled-stack {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+    .kew-margin-rule {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 26mm;
+      width: 1.3px;
+      background: #000000;
+    }
+    .kew-line {
+      height: 8.5mm;
+      min-height: 8.5mm;
+      max-height: 8.5mm;
+      flex: none;
+      border-bottom: 0.85px solid #000000;
+    }
+    .kew-selfcheck {
+      border-top: 1px solid #000000;
+      padding: 3px 0 2px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7.0pt;
+      font-weight: 800;
+      color: #000000;
+    }
+  
+    
     /* === SHARED KS3 EDITORIAL BACK COVER (V3 HOME READ-ALOUD + ALIGNED BANDS) === */
     .kbc-page {
       padding: 6mm 9mm 6mm 6mm !important;
@@ -1045,7 +1147,7 @@
     }
     .kbc-signoff {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) auto 15.5mm auto 44.5mm;
+      grid-template-columns: minmax(0, 1fr) auto 14.5mm auto 37mm;
       align-items: baseline;
       column-gap: 1.4mm;
       margin-top: 0.95mm;
@@ -1312,6 +1414,28 @@
       white-space: nowrap;
       flex-shrink: 0;
     }
+    /* Solemn Optional Advisory & Pastoral Support Banners (>= 7.5pt floor) */
+    .kbc-solemn-banner {
+      border: 1.1px solid #0f284e;
+      border-left: 3.2px solid #0f284e;
+      border-radius: 3.5px;
+      background: #f8fafc;
+      padding: 1.2mm 2.4mm;
+      margin-bottom: 1.4mm;
+      font-size: 7.55pt;
+      line-height: 1.2;
+      color: #0f172a;
+    }
+    .kbc-pastoral-bar {
+      border: 1px solid #94a3b8;
+      border-radius: 3.5px;
+      background: #ffffff;
+      padding: 1.1mm 2.4mm;
+      margin-top: 1.2mm;
+      font-size: 7.55pt;
+      line-height: 1.18;
+      color: #1e293b;
+    }
   
   </style>
 </head>
@@ -1528,7 +1652,7 @@
         <div class="kc-col-legend">
           <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>Lesson Notes &bull; Key Evidence &amp; Causes</span>
             <span>Continues onto Page 3 &#8594;</span>
           </div>
         </div>
@@ -1666,7 +1790,7 @@
         <div class="kc-col-legend">
           <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes (Continued) &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>Lesson Notes (Continued)</span>
             <span></span>
           </div>
         </div>
@@ -1933,85 +2057,45 @@
     </div>
   </div>
 
-  <div class="page page-container recto-page" id="page-5">
-    <div class="page-body-full">
-      <div class="recto-top-bar">
-        <div>
-          <div class="recto-pill">Enquiry 1 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</div>
-          <h2 class="recto-title">Steam, Coal &amp; Henry Cort’s Iron Revolution (1750–1800)</h2>
+  <div class="page page-container recto-page" id="page-5" data-ks3-writing-layout="clean-recto-v1">
+    <div class="kew-body page-body-full">
+      <div>
+        <div class="kew-header">
+          <div style="flex: 1; min-width: 0;">
+            <div class="kew-kicker">Enquiry 1 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</div>
+            <div class="kew-stem recto-task-stem">Explain why Henry Cort achieved his metallurgical breakthrough in wrought iron production at Funtley in 1784.</div>
+          </div>
+          <div class="kew-pill">Use pp. 2–3 &amp; Lab p. 4</div>
         </div>
-        <div style="font-size: 7.0pt; font-weight: 800; text-align: right; white-space: nowrap;">
-          Notes pp. 2&ndash;3<br>Lab p. 4
+
+        <div class="kew-connectives">
+          <strong>Analytical Connectives:</strong> One key reason was... because... &bull; This mattered because it led directly to... &bull; Furthermore, a second decisive driver was... &bull; Consequently, ...
+        </div>
+
+        <div class="kew-col-legend">
+          <div class="kew-col-margin-hdr">Para / Plan</div>
+          <div class="kew-col-body-hdr">Extended Disciplinary Response &bull; Argument, Evidence From Notes &amp; Judgement</div>
+        </div>
+        <div class="kew-ruled-stack">
+          <div class="kew-margin-rule"></div>
+          <div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div>
         </div>
       </div>
 
-      <div class="recto-task-stem">Explain why Henry Cort achieved his metallurgical breakthrough in wrought iron production at Funtley in 1784.</div>
-
-      <div class="stimulus-row">
-               
-                 <div class="stimulus-chip">
-                   <strong>You May Use Stimulus Point 1</strong>
-                   The urgent naval demand for tough iron from Portsmouth Royal Dockyard
-                 </div>
-                 <div class="stimulus-chip">
-                   <strong>You May Use Stimulus Point 2</strong>
-                   The innovative combination of the puddling furnace and grooved rollers
-                 </div>
-             </div>
-
-      <div class="scaffold-grid ">
-               
-                 <div class="scaffold-card">
-                   <div class="scaffold-card-head">PEEL Paragraph 1: Urgent Royal Navy Demand</div>
-                   <div>Explain how timber shortages and risky reliance on imported Swedish iron drove Portsmouth Royal Dockyard and the Admiralty to seek tough British wrought iron [1.1, 1.5].</div>
-                 </div>
-                 <div class="scaffold-card">
-                   <div class="scaffold-card-head">PEEL Paragraph 2: Cort’s Funtley Technical Breakthrough</div>
-                   <div>Explain how Henry Cort combined his coal-fired puddling furnace (burning off impurities) with water-driven grooved rollers to shape iron 15 times faster than hammers [1.3, 1.4].</div>
-                 </div>
-             </div>
-
-      <div class="bank-strip">
-        <strong>Grounded Key Terms:</strong>
-        Henry Cort &bull; Funtley Ironworks &bull; River Meon &bull; puddling furnace &bull; grooved rollers &bull; wrought iron &bull; pig iron &bull; Portsmouth Dockyard &bull; Royal Navy &bull; Swedish Orgrounds iron &bull; purifying coal-smelted metal
-      </div>
-
-      <div class="connective-strip">
-               <strong style="text-transform: uppercase;">Sentence Connectives:</strong>
-               One key reason... &bull; For example... &bull; This meant that... &bull; Furthermore... &bull; Therefore...
-             </div>
-
-      <div class="open-lines-zone">
-        <div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-      </div>
-    </div>
-    
+      <div>
+        <div class="kew-selfcheck">
+          <span>Self-Check: &#9744; Clear Opening Point</span>
+          <span>&#9744; Precise Dates &amp; Evidence From Notes</span>
+          <span>&#9744; Causal Link &amp; Clear Judgement</span>
+        </div>
+        
     <div class="page-footer-strip footer-mono">
       <div class="footer-brand">The History Revision Hub &bull; Year 8 Industrialisation</div>
       <div class="footer-right">
-        <span class="footer-quip">Completed Enquiry 1 Essay? Self-check Word Bank terms.</span>
+        <span class="footer-quip">Enquiry 1 Extended Writing • Log your key takeaway on the Mind-Map Spine (pp. 24–25).</span>
         <span class="footer-page-num">Page 5 of 28</span>
+      </div>
+    </div>
       </div>
     </div>
   </div>
@@ -2043,7 +2127,7 @@
         <div class="kc-roadmap-box" data-cornell-roadmap>
           <div class="kc-roadmap-head">
             <span>5-Stage Narrative Roadmap &bull; Paragraphs [2.1]–[2.5]</span>
-            <span>Jot [2.1]–[2.5], Dates &amp; Recall Cues in Left Margin</span>
+            
           </div>
           <div class="kc-roadmap-list">
             
@@ -2076,9 +2160,9 @@
         </div>
 
         <div class="kc-col-legend">
-          <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
+          <div class="kc-col-cue-hdr">Cues &amp; Dates</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>Lesson Notes</span>
             <span>Continues onto Page 7 &#8594;</span>
           </div>
         </div>
@@ -2214,9 +2298,9 @@
         </div>
 
         <div class="kc-col-legend">
-          <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
+          <div class="kc-col-cue-hdr">Cues &amp; Dates</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes (Continued) &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>Lesson Notes (Continued)</span>
             <span></span>
           </div>
         </div>
@@ -2474,85 +2558,45 @@
     </div>
   </div>
 
-  <div class="page page-container recto-page" id="page-9">
-    <div class="page-body-full">
-      <div class="recto-top-bar">
-        <div>
-          <div class="recto-pill">Enquiry 2 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</div>
-          <h2 class="recto-title">Factory Mills, Child Labour &amp; The 1833 Factory Act</h2>
+  <div class="page page-container recto-page" id="page-9" data-ks3-writing-layout="clean-recto-v1">
+    <div class="kew-body page-body-full">
+      <div>
+        <div class="kew-header">
+          <div style="flex: 1; min-width: 0;">
+            <div class="kew-kicker">Enquiry 2 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</div>
+            <div class="kew-stem recto-task-stem">Explain why Parliament eventually passed the 1833 Factory Act despite resistance from mill owners.</div>
+          </div>
+          <div class="kew-pill">Use pp. 6–7 &amp; Lab p. 8</div>
         </div>
-        <div style="font-size: 7.0pt; font-weight: 800; text-align: right; white-space: nowrap;">
-          Notes pp. 6&ndash;7<br>Lab p. 8
+
+        <div class="kew-connectives">
+          <strong>Analytical Connectives:</strong> One key reason was... because... &bull; This mattered because it led directly to... &bull; Furthermore, a second decisive driver was... &bull; Consequently, ...
+        </div>
+
+        <div class="kew-col-legend">
+          <div class="kew-col-margin-hdr">Para / Plan</div>
+          <div class="kew-col-body-hdr">Extended Disciplinary Response &bull; Argument, Evidence From Notes &amp; Judgement</div>
+        </div>
+        <div class="kew-ruled-stack">
+          <div class="kew-margin-rule"></div>
+          <div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div>
         </div>
       </div>
 
-      <div class="recto-task-stem">Explain why Parliament eventually passed the 1833 Factory Act despite resistance from mill owners.</div>
-
-      <div class="stimulus-row">
-               
-                 <div class="stimulus-chip">
-                   <strong>You May Use Stimulus Point 1</strong>
-                   Matthew Crabtree’s 1832 testimony to Michael Sadler’s parliamentary committee
-                 </div>
-                 <div class="stimulus-chip">
-                   <strong>You May Use Stimulus Point 2</strong>
-                   Lord Ashley’s campaign and the appointment of four statutory factory inspectors
-                 </div>
-             </div>
-
-      <div class="scaffold-grid ">
-               
-                 <div class="scaffold-card">
-                   <div class="scaffold-card-head">PEEL Paragraph 1: Shocking Evidence of Mill Cruelty</div>
-                   <div>Explain how child scavengers under spinning mules, cotton-dust byssinosis, leather-strap beatings, and Matthew Crabtree’s 1832 Sadler Committee testimony shocked MPs [2.2–2.4].</div>
-                 </div>
-                 <div class="scaffold-card">
-                   <div class="scaffold-card-head">PEEL Paragraph 2: Parliamentary Campaigning &amp; Enforcement</div>
-                   <div>Explain how Lord Ashley, Earl of Shaftesbury, turned public shame into the 1833 Factory Act, banning under-nines and appointing four statutory factory inspectors [2.5].</div>
-                 </div>
-             </div>
-
-      <div class="bank-strip">
-        <strong>Grounded Key Terms:</strong>
-        1833 Factory Act &bull; Michael Sadler &bull; Matthew Crabtree &bull; Lord Shaftesbury &bull; spinning mules &bull; pauper apprentices &bull; overlookers &bull; byssinosis &bull; leather strap &bull; four factory inspectors
-      </div>
-
-      <div class="connective-strip">
-               <strong style="text-transform: uppercase;">Sentence Connectives:</strong>
-               One reason... &bull; For example... &bull; This meant that... &bull; Furthermore... &bull; Therefore...
-             </div>
-
-      <div class="open-lines-zone">
-        <div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-      </div>
-    </div>
-    
+      <div>
+        <div class="kew-selfcheck">
+          <span>Self-Check: &#9744; Clear Opening Point</span>
+          <span>&#9744; Precise Dates &amp; Evidence From Notes</span>
+          <span>&#9744; Causal Link &amp; Clear Judgement</span>
+        </div>
+        
     <div class="page-footer-strip footer-mono">
       <div class="footer-brand">The History Revision Hub &bull; Year 8 Industrialisation</div>
       <div class="footer-right">
-        <span class="footer-quip">Completed Enquiry 2 Essay? Self-check Word Bank terms.</span>
+        <span class="footer-quip">Enquiry 2 Extended Writing • Log your key takeaway on the Mind-Map Spine (pp. 24–25).</span>
         <span class="footer-page-num">Page 9 of 28</span>
+      </div>
+    </div>
       </div>
     </div>
   </div>
@@ -2584,7 +2628,7 @@
         <div class="kc-roadmap-box" data-cornell-roadmap>
           <div class="kc-roadmap-head">
             <span>5-Stage Narrative Roadmap &bull; Paragraphs [3.1]–[3.5]</span>
-            <span>Jot [3.1]–[3.5], Dates &amp; Recall Cues in Left Margin</span>
+            
           </div>
           <div class="kc-roadmap-list">
             
@@ -2617,9 +2661,9 @@
         </div>
 
         <div class="kc-col-legend">
-          <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
+          <div class="kc-col-cue-hdr">Cues &amp; Dates</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>Lesson Notes</span>
             <span>Continues onto Page 11 &#8594;</span>
           </div>
         </div>
@@ -2755,9 +2799,9 @@
         </div>
 
         <div class="kc-col-legend">
-          <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
+          <div class="kc-col-cue-hdr">Cues &amp; Dates</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes (Continued) &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>Lesson Notes (Continued)</span>
             <span></span>
           </div>
         </div>
@@ -3027,85 +3071,45 @@
     </div>
   </div>
 
-  <div class="page page-container recto-page" id="page-13">
-    <div class="page-body-full">
-      <div class="recto-top-bar">
-        <div>
-          <div class="recto-pill">Enquiry 3 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</div>
-          <h2 class="recto-title">Industrial Boomtowns, Cholera &amp; Sanitary Reform (1800–1865)</h2>
+  <div class="page page-container recto-page" id="page-13" data-ks3-writing-layout="clean-recto-v1">
+    <div class="kew-body page-body-full">
+      <div>
+        <div class="kew-header">
+          <div style="flex: 1; min-width: 0;">
+            <div class="kew-kicker">Enquiry 3 &bull; Enquiry Writing • Causal Explanation (2 PEEL Paragraphs • 12 mins)</div>
+            <div class="kew-stem recto-task-stem">Explain why politicians eventually abandoned laissez-faire and funded major sanitary reform in Victorian cities between 1831 and 1865.</div>
+          </div>
+          <div class="kew-pill">Use pp. 10–11 &amp; Lab p. 12</div>
         </div>
-        <div style="font-size: 7.0pt; font-weight: 800; text-align: right; white-space: nowrap;">
-          Notes pp. 10&ndash;11<br>Lab p. 12
+
+        <div class="kew-connectives">
+          <strong>Analytical Connectives:</strong> One key reason was... because... &bull; This mattered because it led directly to... &bull; Furthermore, a second decisive driver was... &bull; Consequently, ...
+        </div>
+
+        <div class="kew-col-legend">
+          <div class="kew-col-margin-hdr">Para / Plan</div>
+          <div class="kew-col-body-hdr">Extended Disciplinary Response &bull; Argument, Evidence From Notes &amp; Judgement</div>
+        </div>
+        <div class="kew-ruled-stack">
+          <div class="kew-margin-rule"></div>
+          <div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div>
         </div>
       </div>
 
-      <div class="recto-task-stem">Explain why politicians eventually abandoned laissez-faire and funded major sanitary reform in Victorian cities between 1831 and 1865.</div>
-
-      <div class="stimulus-row">
-               
-                 <div class="stimulus-chip">
-                   <strong>You May Use Stimulus Point 1</strong>
-                   Asiatic cholera outbreaks (from 1831) and Edwin Chadwick’s 1842 Sanitary Report
-                 </div>
-                 <div class="stimulus-chip">
-                   <strong>You May Use Stimulus Point 2</strong>
-                   The July 1858 Great Stink at Westminster and Joseph Bazalgette’s interceptor sewers
-                 </div>
-             </div>
-
-      <div class="scaffold-grid ">
-               
-                 <div class="scaffold-card">
-                   <div class="scaffold-card-head">PEEL Paragraph 1: Cholera Fear &amp; Chadwick’s Financial Proof</div>
-                   <div>Explain how Asiatic cholera struck affluent districts alongside slums, while Edwin Chadwick’s 1842 Sanitary Report proved poor sanitation drained Poor Law taxes [3.3, 3.4].</div>
-                 </div>
-                 <div class="scaffold-card">
-                   <div class="scaffold-card-head">PEEL Paragraph 2: The July 1858 Great Stink &amp; Parliament’s Vote</div>
-                   <div>Explain how raw Thames sewage drove MPs from Westminster Palace in July 1858, prompting a £3 million vote in eighteen days for Joseph Bazalgette’s sewers [3.5].</div>
-                 </div>
-             </div>
-
-      <div class="bank-strip">
-        <strong>Grounded Key Terms:</strong>
-        laissez-faire &bull; Asiatic cholera &bull; miasma &bull; nightsoil &bull; Edwin Chadwick &bull; 1842 Sanitary Report &bull; Poor Law taxes &bull; Great Stink &bull; £3 million &bull; Joseph Bazalgette
-      </div>
-
-      <div class="connective-strip">
-               <strong style="text-transform: uppercase;">Sentence Connectives:</strong>
-               One reason... &bull; For example... &bull; This meant that... &bull; Consequently... &bull; Therefore...
-             </div>
-
-      <div class="open-lines-zone">
-        <div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-      </div>
-    </div>
-    
+      <div>
+        <div class="kew-selfcheck">
+          <span>Self-Check: &#9744; Clear Opening Point</span>
+          <span>&#9744; Precise Dates &amp; Evidence From Notes</span>
+          <span>&#9744; Causal Link &amp; Clear Judgement</span>
+        </div>
+        
     <div class="page-footer-strip footer-mono">
       <div class="footer-brand">The History Revision Hub &bull; Year 8 Industrialisation</div>
       <div class="footer-right">
-        <span class="footer-quip">Completed Enquiry 3 Essay? Self-check Word Bank terms.</span>
+        <span class="footer-quip">Enquiry 3 Extended Writing • Log your key takeaway on the Mind-Map Spine (pp. 24–25).</span>
         <span class="footer-page-num">Page 13 of 28</span>
+      </div>
+    </div>
       </div>
     </div>
   </div>
@@ -3279,7 +3283,7 @@
         <div class="kc-roadmap-box" data-cornell-roadmap>
           <div class="kc-roadmap-head">
             <span>5-Stage Narrative Roadmap &bull; Paragraphs [4.1]–[4.5]</span>
-            <span>Jot [4.1]–[4.5], Dates &amp; Recall Cues in Left Margin</span>
+            
           </div>
           <div class="kc-roadmap-list">
             
@@ -3312,9 +3316,9 @@
         </div>
 
         <div class="kc-col-legend">
-          <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
+          <div class="kc-col-cue-hdr">Cues &amp; Dates</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>Lesson Notes</span>
             <span>Continues onto Page 17 &#8594;</span>
           </div>
         </div>
@@ -3450,9 +3454,9 @@
         </div>
 
         <div class="kc-col-legend">
-          <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
+          <div class="kc-col-cue-hdr">Cues &amp; Dates</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes (Continued) &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>Lesson Notes (Continued)</span>
             <span></span>
           </div>
         </div>
@@ -3696,87 +3700,45 @@
     </div>
   </div>
 
-  <div class="page page-container recto-page" id="page-19">
-    <div class="page-body-full">
-      <div class="recto-top-bar">
-        <div>
-          <div class="recto-pill">Enquiry 4 &bull; Chronological Narrative • Beginning, Middle &amp; Outcome (3 Short Paragraphs • 10 mins)</div>
-          <h2 class="recto-title">Luddites, Peterloo, Swing Riots &amp; Tolpuddle (1811–1834)</h2>
+  <div class="page page-container recto-page" id="page-19" data-ks3-writing-layout="clean-recto-v1">
+    <div class="kew-body page-body-full">
+      <div>
+        <div class="kew-header">
+          <div style="flex: 1; min-width: 0;">
+            <div class="kew-kicker">Enquiry 4 &bull; Chronological Narrative • Beginning, Middle &amp; Outcome (3 Short Paragraphs • 10 mins)</div>
+            <div class="kew-stem recto-task-stem">Write a narrative account analysing the key events leading from the Peterloo Massacre (1819) and Hampshire Swing Riots (1830) to the Tolpuddle Martyrs (1834).</div>
+          </div>
+          <div class="kew-pill">Use pp. 16–17 &amp; Lab p. 18</div>
         </div>
-        <div style="font-size: 7.0pt; font-weight: 800; text-align: right; white-space: nowrap;">
-          Notes pp. 16&ndash;17<br>Lab p. 18
+
+        <div class="kew-connectives">
+          <strong>Analytical Connectives:</strong> At first, events began when... &bull; This triggered a sharp turning point because... &bull; As a consequence, tensions escalated when... &bull; Ultimately, this resulted in...
+        </div>
+
+        <div class="kew-col-legend">
+          <div class="kew-col-margin-hdr">Para / Plan</div>
+          <div class="kew-col-body-hdr">Extended Disciplinary Response &bull; Argument, Evidence From Notes &amp; Judgement</div>
+        </div>
+        <div class="kew-ruled-stack">
+          <div class="kew-margin-rule"></div>
+          <div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div>
         </div>
       </div>
 
-      <div class="recto-task-stem">Write a narrative account analysing the key events leading from the Peterloo Massacre (1819) and Hampshire Swing Riots (1830) to the Tolpuddle Martyrs (1834).</div>
-
-      <div class="stimulus-row">
-               
-                 <div class="stimulus-chip">
-                   <strong>You May Use Stimulus Point 1</strong>
-                   The cavalry charge at St Peter’s Field, Manchester (1819)
-                 </div>
-                 <div class="stimulus-chip">
-                   <strong>You May Use Stimulus Point 2</strong>
-                   The destruction of threshing machines across Hampshire (1830)
-                 </div>
-             </div>
-
-      <div class="scaffold-grid three-col">
-               
-                 <div class="scaffold-card">
-                   <div class="scaffold-card-head">Step 1 (Beginning — 1819): Peterloo &amp; the Six Acts</div>
-                   <div>Describe the cavalry charge on 60,000 peaceful reformers at St Peter’s Field, Manchester, and the repressive Six Acts that followed.</div>
-                 </div>
-                 <div class="scaffold-card">
-                   <div class="scaffold-card-head">Step 2 (Turning Point — 1830): Hampshire Swing Riots</div>
-                   <div>Explain how winter hunger and threshing machines sparked &quot;Captain Swing&quot; machine-breaking, met by hangings and transportation at Winchester [4.3, 4.4].</div>
-                 </div>
-                 <div class="scaffold-card">
-                   <div class="scaffold-card-head">Step 3 (Outcome — 1834): The Tolpuddle Martyrs</div>
-                   <div>Show how harsh repression led Dorset farmworkers under George Loveless to form a peaceful union, whose transportation sparked mass petitions and full pardons.</div>
-                 </div>
-             </div>
-
-      <div class="bank-strip">
-        <strong>Grounded Key Terms:</strong>
-        Peterloo Massacre (1819) &bull; St Peter’s Field &bull; Manchester Yeomanry &bull; Six Acts &bull; Captain Swing (1830) &bull; threshing machines &bull; Winchester Special Assizes &bull; Henry Cook &bull; penal transportation &bull; Tolpuddle Martyrs (1834) &bull; George Loveless &bull; unlawful secret oaths
-      </div>
-
-      <div class="connective-strip">
-               <strong style="text-transform: uppercase;">Sentence Connectives:</strong>
-               First, ... &bull; Following this... &bull; This led directly to... &bull; As a result... &bull; Finally...
-             </div>
-
-      <div class="open-lines-zone">
-        <div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-      </div>
-    </div>
-    
+      <div>
+        <div class="kew-selfcheck">
+          <span>Self-Check: &#9744; Clear Opening Point</span>
+          <span>&#9744; Precise Dates &amp; Evidence From Notes</span>
+          <span>&#9744; Causal Link &amp; Clear Judgement</span>
+        </div>
+        
     <div class="page-footer-strip footer-mono">
       <div class="footer-brand">The History Revision Hub &bull; Year 8 Industrialisation</div>
       <div class="footer-right">
-        <span class="footer-quip">Completed Enquiry 4 Essay? Self-check Word Bank terms.</span>
+        <span class="footer-quip">Enquiry 4 Extended Writing • Log your key takeaway on the Mind-Map Spine (pp. 24–25).</span>
         <span class="footer-page-num">Page 19 of 28</span>
+      </div>
+    </div>
       </div>
     </div>
   </div>
@@ -3808,7 +3770,7 @@
         <div class="kc-roadmap-box" data-cornell-roadmap>
           <div class="kc-roadmap-head">
             <span>5-Stage Narrative Roadmap &bull; Paragraphs [5.1]–[5.5]</span>
-            <span>Jot [5.1]–[5.5], Dates &amp; Recall Cues in Left Margin</span>
+            
           </div>
           <div class="kc-roadmap-list">
             
@@ -3841,9 +3803,9 @@
         </div>
 
         <div class="kc-col-legend">
-          <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
+          <div class="kc-col-cue-hdr">Cues &amp; Dates</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>Lesson Notes</span>
             <span>Continues onto Page 21 &#8594;</span>
           </div>
         </div>
@@ -3979,9 +3941,9 @@
         </div>
 
         <div class="kc-col-legend">
-          <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
+          <div class="kc-col-cue-hdr">Cues &amp; Dates</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes (Continued) &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>Lesson Notes (Continued)</span>
             <span></span>
           </div>
         </div>
@@ -4236,87 +4198,45 @@
     </div>
   </div>
 
-  <div class="page page-container recto-page" id="page-23">
-    <div class="page-body-full">
-      <div class="recto-top-bar">
-        <div>
-          <div class="recto-pill">Enquiry 5 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (Balanced Arguments + Verdict • 15 mins)</div>
-          <h2 class="recto-title">Rotten Boroughs, Chartism &amp; Winning the Vote (1800–1872)</h2>
+  <div class="page page-container recto-page" id="page-23" data-ks3-writing-layout="clean-recto-v1">
+    <div class="kew-body page-body-full">
+      <div>
+        <div class="kew-header">
+          <div style="flex: 1; min-width: 0;">
+            <div class="kew-kicker">Enquiry 5 &bull; Judgement Essay • Agree, Disagree &amp; Verdict (Balanced Arguments + Verdict • 15 mins)</div>
+            <div class="kew-stem recto-task-stem">“The 1832 Great Reform Act was passed because the ruling aristocracy feared violent revolution, rather than from a desire for democratic justice.” How far do you agree with this statement? Explain your answer.</div>
+          </div>
+          <div class="kew-pill">Use pp. 20–21 &amp; Lab p. 22</div>
         </div>
-        <div style="font-size: 7.0pt; font-weight: 800; text-align: right; white-space: nowrap;">
-          Notes pp. 20&ndash;21<br>Lab p. 22
+
+        <div class="kew-connectives">
+          <strong>Analytical Connectives:</strong> There is strong evidence to agree that... because... &bull; However, a powerful counter-argument is... &bull; Weighing both sides, ... was more decisive because... &bull; Overall, I agree / disagree because...
+        </div>
+
+        <div class="kew-col-legend">
+          <div class="kew-col-margin-hdr">Para / Plan</div>
+          <div class="kew-col-body-hdr">Extended Disciplinary Response &bull; Argument, Evidence From Notes &amp; Judgement</div>
+        </div>
+        <div class="kew-ruled-stack">
+          <div class="kew-margin-rule"></div>
+          <div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div><div class="kew-line wb-ruled-line ruled-line"></div>
         </div>
       </div>
 
-      <div class="recto-task-stem">“The 1832 Great Reform Act was passed because the ruling aristocracy feared violent revolution, rather than from a desire for democratic justice.” How far do you agree with this statement? Explain your answer.</div>
-
-      <div class="stimulus-row">
-               
-                 <div class="stimulus-chip">
-                   <strong>You May Use Stimulus Point 1</strong>
-                   The burning of Bristol and the &quot;Days of May&quot; run on the Bank of England (1831–1832)
-                 </div>
-                 <div class="stimulus-chip">
-                   <strong>You May Use Stimulus Point 2</strong>
-                   Earl Grey’s £10 property qualification deliberately excluding the working class
-                 </div>
-             </div>
-
-      <div class="scaffold-grid three-col">
-               
-                 <div class="scaffold-card">
-                   <div class="scaffold-card-head">PEEL Paragraph 1 (Agree): Fear of Riots &amp; Bank Run</div>
-                   <div>Explain how the Bristol riots, burning Nottingham Castle, and the May 1832 &quot;Stop the Duke, Go for Gold!&quot; bank run terrified rulers into passing the Act [5.2].</div>
-                 </div>
-                 <div class="scaffold-card">
-                   <div class="scaffold-card-head">PEEL Paragraph 2 (Disagree): Preserving Elite Power (&quot;£10 Vote&quot;)</div>
-                   <div>Challenge the statement: Earl Grey aimed to &quot;reform in order to preserve&quot;, giving middle-class £10 householders the vote to detach them from working-class radicals [5.1, 5.3].</div>
-                 </div>
-                 <div class="scaffold-card">
-                   <div class="scaffold-card-head">Final Verdict (2–3 Sentences)</div>
-                   <div>State clearly how far you agree overall (avoid 50/50) and explain how fear of revolution triggered an Act deliberately shaped to protect landowner power, not full democracy.</div>
-                 </div>
-             </div>
-
-      <div class="bank-strip">
-        <strong>Grounded Key Terms:</strong>
-        Earl Grey &bull; Great Reform Act (1832) &bull; rotten boroughs &bull; Old Sarum &bull; Bristol Reform Riots &bull; Days of May &bull; Francis Place (&quot;Go for Gold&quot;) &bull; £10 property qualification &bull; Great Betrayal &bull; People’s Charter (1838) &bull; Secret Ballot Act (1872)
-      </div>
-
-      <div class="connective-strip">
-               <strong style="text-transform: uppercase;">Sentence Connectives:</strong>
-               On the one hand... &bull; For example... &bull; This meant that... &bull; On the other hand... &bull; Overall, I mostly...
-             </div>
-
-      <div class="open-lines-zone">
-        <div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-<div class="open-line"></div>
-      </div>
-    </div>
-    
+      <div>
+        <div class="kew-selfcheck">
+          <span>Self-Check: &#9744; Clear Opening Point</span>
+          <span>&#9744; Precise Dates &amp; Evidence From Notes</span>
+          <span>&#9744; Causal Link &amp; Clear Judgement</span>
+        </div>
+        
     <div class="page-footer-strip footer-mono">
       <div class="footer-brand">The History Revision Hub &bull; Year 8 Industrialisation</div>
       <div class="footer-right">
-        <span class="footer-quip">Completed Enquiry 5 Essay? Self-check Word Bank terms.</span>
+        <span class="footer-quip">Enquiry 5 Extended Writing • Log your key takeaway on the Mind-Map Spine (pp. 24–25).</span>
         <span class="footer-page-num">Page 23 of 28</span>
+      </div>
+    </div>
       </div>
     </div>
   </div>
@@ -4723,6 +4643,7 @@
           <div class="kbc-sec-title">ENQUIRY PROGRESS &amp; HOME READ-ALOUD PASSPORT</div>
           <div class="kbc-sec-hint">Scan Story QR at home (no login) &bull; Tick working band on right</div>
         </div>
+        
         <div class="kbc-stack">
           
         <div class="kbc-card">
@@ -4738,7 +4659,7 @@
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
-              <span class="kbc-initials-cell"><span>Parent / Carer Initials:</span><span class="kbc-sig-line"></span></span>
+              <span class="kbc-initials-cell"><span>Parent / Carer:</span><span class="kbc-sig-line"></span></span>
             </div>
           </div>
 
@@ -4787,7 +4708,7 @@
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
-              <span class="kbc-initials-cell"><span>Parent / Carer Initials:</span><span class="kbc-sig-line"></span></span>
+              <span class="kbc-initials-cell"><span>Parent / Carer:</span><span class="kbc-sig-line"></span></span>
             </div>
           </div>
 
@@ -4836,7 +4757,7 @@
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
-              <span class="kbc-initials-cell"><span>Parent / Carer Initials:</span><span class="kbc-sig-line"></span></span>
+              <span class="kbc-initials-cell"><span>Parent / Carer:</span><span class="kbc-sig-line"></span></span>
             </div>
           </div>
 
@@ -4881,11 +4802,11 @@
             </div>
             <div class="kbc-enq-q">Why did working people protest between 1811 and 1834, and how did rulers respond?</div>
             <div class="kbc-signoff">
-              <span class="kbc-story-tag">&#9744; Story: <em>Clean Sunday Suits &amp; Drawn Sabres</em></span>
+              <span class="kbc-story-tag">&#9744; Story: <em>Bamford at Peterloo</em></span>
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
-              <span class="kbc-initials-cell"><span>Parent / Carer Initials:</span><span class="kbc-sig-line"></span></span>
+              <span class="kbc-initials-cell"><span>Parent / Carer:</span><span class="kbc-sig-line"></span></span>
             </div>
           </div>
 
@@ -4934,7 +4855,7 @@
               <span class="kbc-sep">|</span>
               <span class="kbc-quiz-cell">Quiz: <strong>&nbsp;&nbsp;&nbsp;/3</strong></span>
               <span class="kbc-sep">|</span>
-              <span class="kbc-initials-cell"><span>Parent / Carer Initials:</span><span class="kbc-sig-line"></span></span>
+              <span class="kbc-initials-cell"><span>Parent / Carer:</span><span class="kbc-sig-line"></span></span>
             </div>
           </div>
 
@@ -5069,6 +4990,7 @@
       </div>
         </div>
       </div>
+      
       </div>
 
       <!-- 6. Footer Strip -->
@@ -5089,12 +5011,16 @@
         var paras = Array.from(heroRight.querySelectorAll('.cover-blurb-p'));
         if (!blurbBox || paras.length === 0 || heroRight.clientHeight <= 0) return;
 
-        for (var pt = 11.4; pt >= 9.0; pt = Math.round((pt - 0.15) * 100) / 100) {
-          var drop = 11.4 - pt;
-          var headPt = Math.max(11.2, 13.2 - drop * 0.65);
-          var lh = Math.max(1.30, 1.44 - drop * 0.045);
-          var mb = Math.max(3.5, 6.5 - drop * 1.1);
-          var kqPt = Math.max(7.8, 8.4 - drop * 0.25);
+        blurbBox.style.justifyContent = 'flex-start';
+
+        var chosenLh = 1.44;
+        var chosenMb = 6.5;
+
+        for (var pt = 12.6; pt >= 9.0; pt = Math.round((pt - 0.15) * 100) / 100) {
+          var headPt = pt >= 11.4 ? Math.min(14.2, 13.2 + (pt - 11.4) * 0.75) : Math.max(11.4, 13.2 - (11.4 - pt) * 0.65);
+          var lh = pt >= 11.4 ? Math.min(1.50, 1.44 + (pt - 11.4) * 0.04) : Math.max(1.30, 1.44 - (11.4 - pt) * 0.045);
+          var mb = pt >= 11.4 ? Math.min(8.5, 6.5 + (pt - 11.4) * 1.2) : Math.max(3.5, 6.5 - (11.4 - pt) * 1.1);
+          var kqPt = pt >= 11.4 ? 8.5 : Math.max(7.8, 8.4 - (11.4 - pt) * 0.25);
 
           if (heading) {
             heading.style.fontSize = headPt.toFixed(2) + 'pt';
@@ -5109,18 +5035,100 @@
             kqBox.style.fontSize = kqPt.toFixed(2) + 'pt';
             kqBox.style.lineHeight = '1.30';
           }
+          chosenLh = lh;
+          chosenMb = mb;
           if (heroRight.scrollHeight <= heroRight.clientHeight + 1 && blurbBox.scrollHeight <= blurbBox.clientHeight + 1) {
             break;
           }
         }
+
+        // Second micro-pass: expand line-height and paragraph gap if residual space > 12px
+        if (blurbBox.clientHeight - blurbBox.scrollHeight > 12) {
+          var curLh = chosenLh;
+          var curMb = chosenMb;
+          for (var step = 0; step < 12; step++) {
+            var nextLh = Math.min(1.58, Math.round((curLh + 0.03) * 100) / 100);
+            var nextMb = Math.min(11, Math.round((curMb + 0.8) * 10) / 10);
+            if (nextLh === curLh && nextMb === curMb) break;
+            paras.forEach(function (pEl, idx) {
+              pEl.style.lineHeight = nextLh.toFixed(2);
+              pEl.style.marginBottom = idx < paras.length - 1 ? nextMb.toFixed(1) + 'px' : '0px';
+            });
+            if (heroRight.scrollHeight > heroRight.clientHeight + 1 || blurbBox.scrollHeight > blurbBox.clientHeight + 1) {
+              paras.forEach(function (pEl, idx) {
+                pEl.style.lineHeight = curLh.toFixed(2);
+                pEl.style.marginBottom = idx < paras.length - 1 ? curMb.toFixed(1) + 'px' : '0px';
+              });
+              break;
+            }
+            curLh = nextLh;
+            curMb = nextMb;
+            if (blurbBox.clientHeight - blurbBox.scrollHeight <= 10) break;
+          }
+        }
       });
 
-      // 2. Auto-size Front Cover Official Spec Topic Checklist (zero ellipsis, full vertical balance)
+      // 2. Auto-size Front Cover Official Spec Topic Checklist / Enquiry Directory
       document.querySelectorAll('[data-cover-checklist-box]').forEach(function (box) {
         var table = box.querySelector('[data-cover-checklist-table]');
         if (!table || box.clientHeight <= 0) return;
 
         table.style.height = 'auto';
+
+        // 2a. Enquiry Directory variant (title + enquiry question rows)
+        var enqTitles = Array.from(table.querySelectorAll('[data-cover-enq-title]'));
+        if (enqTitles.length > 0) {
+          var enqQs = Array.from(table.querySelectorAll('[data-cover-enq-q]'));
+          var enqPages = Array.from(table.querySelectorAll('[data-cover-enq-pages]'));
+          var enqCells = Array.from(table.querySelectorAll('[data-cover-enq-cell]'));
+          var enqChks = Array.from(table.querySelectorAll('[data-cover-enq-chk]'));
+          var enqFitted = false;
+
+          function applyEnqStyle(titlePt, overridePad) {
+            var qPt = Math.max(7.6, titlePt - 1.35);
+            var pgPt = Math.max(8.0, titlePt - 1.05);
+            var vPad = typeof overridePad === 'number' ? overridePad : (titlePt >= 10.6 ? 5.5 : titlePt >= 9.6 ? 4.2 : 2.8);
+            var chkPx = titlePt >= 9.6 ? 14 : 13;
+            enqTitles.forEach(function (el) {
+              el.style.fontSize = titlePt.toFixed(2) + 'pt';
+              el.style.lineHeight = '1.15';
+            });
+            enqQs.forEach(function (el) {
+              el.style.fontSize = qPt.toFixed(2) + 'pt';
+              el.style.lineHeight = '1.18';
+              el.style.marginTop = '1.5px';
+            });
+            enqPages.forEach(function (el) {
+              el.style.fontSize = pgPt.toFixed(2) + 'pt';
+            });
+            enqCells.forEach(function (td) {
+              td.style.padding = vPad.toFixed(1) + 'px 8px';
+            });
+            enqChks.forEach(function (cBox) {
+              cBox.style.width = chkPx + 'px';
+              cBox.style.height = chkPx + 'px';
+            });
+          }
+
+          for (var tPt = 11.8; tPt >= 8.4; tPt = Math.round((tPt - 0.15) * 100) / 100) {
+            applyEnqStyle(tPt);
+            if (table.getBoundingClientRect().height <= box.clientHeight - 1) {
+              enqFitted = true;
+              break;
+            }
+          }
+          if (!enqFitted) {
+            var enqPads = [2.2, 1.5];
+            for (var pIdx = 0; pIdx < enqPads.length; pIdx++) {
+              applyEnqStyle(8.4, enqPads[pIdx]);
+              if (table.getBoundingClientRect().height <= box.clientHeight - 1) break;
+            }
+          }
+          table.style.height = '100%';
+          return;
+        }
+
+        // 2b. Standard GCSE / Topic Checklist variant (td.spec-chk-item)
         var items = Array.from(table.querySelectorAll('td.spec-chk-item'));
         var subHdrs = Array.from(table.querySelectorAll('td.spec-chk-subhdr'));
         var subRows = Array.from(table.querySelectorAll('tr.spec-chk-subrow'));

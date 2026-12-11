@@ -35,6 +35,7 @@ const { loadCanonicalUnitLessons, applyCanonicalStageOverrides } = require('./co
 const { generateQrSvg, getCoverAutoFitScript } = require('./components/render_standard_cover.cjs');
 const { renderKs3CentrefoldSpine, assertPdfPageCount } = require('./components/render_ks3_centrefold_spine.cjs');
 const { getKs3CornellSpreadCss, renderKs3CornellSpread } = require('./components/render_ks3_cornell_spread.cjs');
+const { getKs3ExtendedWritingRectoCss, renderKs3ExtendedWritingRecto } = require('./components/render_ks3_extended_writing_recto.cjs');
 const {
   getKs3EditorialBackCoverCss,
   getKs3BackCoverCustomizerScript,
@@ -230,7 +231,7 @@ function renderThinkingLabGraphicHtml(cfg) {
               <div style="border: 1.1px solid #000000; border-left: 3.5px solid #000000; padding: 5px 7px;">
                 <div style="display: flex; justify-content: space-between; align-items: baseline; font-size: 8pt; font-weight: 900; margin-bottom: 2px;">
                   <span>[${esc(f.code)}] ${esc(f.label)}</span>
-                  <span style="border: 1px solid #000000; padding: 0 4px; font-size: 7.4pt; min-width: 11mm; text-align: right;">____%</span>
+                  <span style="display: inline-flex; align-items: baseline; gap: 2px; font-size: 9pt; font-weight: 900; flex-shrink: 0; white-space: nowrap;"><span style="display: inline-block; width: 14mm; border-bottom: 1.3px solid #000000;"></span>%</span>
                 </div>
                 <div style="font-size: 7.1pt; line-height: 1.25;">${esc(f.hint)}</div>
               </div>`,
@@ -495,63 +496,18 @@ function renderExtendedWritingRectoPage(cfg) {
   const pageNum = cfg.basePage + 3;
   const rp = cfg.rightPage;
   const isJudgement = rp.type === 'evaluative_essay' || /how far do you agree/i.test(rp.question || '');
-  const connectives = isJudgement ? CONNECTIVE_SETS.judgement : CONNECTIVE_SETS.causal;
-  const wbChips = (rp.wordBank || [])
-    .map((w) => `<span class="wb-word-chip">${esc(w)}</span>`)
-    .join('');
-
-  const stripHtml = (rp.structureStrip || [])
-    .slice(0, 3)
-    .map(
-      (st) => `
-      <div style="border-left: 2.5px solid #000000; padding-left: 5px; font-size: 7.1pt; line-height: 1.24;">
-        <strong style="text-transform: uppercase;">${esc(st.col)}:</strong> ${esc(st.prompt)}
-      </div>`,
-    )
-    .join('');
-
-  const lineCount = isJudgement ? 25 : 26;
-
-  return `
-  <div class="page page-container recto-page" id="page-${pageNum}">
-    <div class="page-body-full">
-      <div>
-        <div class="wb-header-bar">
-          <div style="flex: 1;">
-            <div class="wb-kicker">Enquiry ${cfg.lessonNum} &bull; Part 2: Extended Disciplinary Writing &bull; ${isJudgement ? 'Judgement Essay' : 'KS3 PEEL'}</div>
-            <div class="recto-task-stem" style="font-family: 'Playfair Display', Georgia, serif; font-size: 11.2pt; font-weight: 900; line-height: 1.22; margin-top: 2px;">
-              ${esc(rp.question)}
-            </div>
-          </div>
-          <div class="wb-pill-box">Use pp. ${cfg.basePage}–${cfg.basePage + 2} Evidence</div>
-        </div>
-
-        <div style="border: 1.2px solid #000000; padding: 6px 8px; margin-bottom: 5px;">
-          <div style="display: grid; grid-template-columns: repeat(${Math.min(3, Math.max(1, rp.structureStrip.length))}, 1fr); gap: 8px; margin-bottom: 4px;">
-            ${stripHtml}
-          </div>
-          <div style="border-top: 0.9px solid #000000; padding-top: 4px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px;">
-            <span style="font-size: 6.9pt; font-weight: 900; text-transform: uppercase; margin-right: 3px;">Word Bank:</span>
-            ${wbChips}
-          </div>
-          <div style="border-top: 0.8px dashed #64748b; margin-top: 4px; padding-top: 3px; font-size: 7.1pt; font-weight: 700;">
-            <strong>Analytical Connectives:</strong> ${connectives}
-          </div>
-        </div>
-
-        ${renderRuledLines(lineCount, true)}
-      </div>
-
-      <div>
-        <div style="display: flex; justify-content: space-between; font-size: 7pt; font-weight: 800; border-top: 1px solid #000000; padding: 3px 0 2px 0;">
-          <span>Self-Check: &#9744; Clear Opening Point</span>
-          <span>&#9744; 2–3 Dates / Terms From Word Bank</span>
-          <span>&#9744; ${isJudgement ? 'Balanced Agree, Disagree &amp; Final Verdict' : 'Causal Link “Because / This Meant That”'}</span>
-        </div>
-        ${renderFooterStrip(pageNum, `Enquiry ${cfg.lessonNum} Extended Writing • Record your top takeaway on the Mind-Map Spine (pp. 24–25).`)}
-      </div>
-    </div>
-  </div>`;
+  return renderKs3ExtendedWritingRecto({
+    pageNum,
+    totalPages: TOTAL_PAGES,
+    lessonNum: cfg.lessonNum,
+    tariff: `Part 2: Extended Disciplinary Writing • ${isJudgement ? 'Judgement Essay' : 'KS3 PEEL'}`,
+    question: rp.question,
+    notesPages: `pp. ${cfg.basePage}–${cfg.basePage + 1}`,
+    labPage: cfg.basePage + 2,
+    taskType: rp.type || '',
+    footerQuip: `Enquiry ${cfg.lessonNum} Extended Writing • Record your top takeaway on the Mind-Map Spine (pp. 24–25).`,
+    renderFooterStrip: (p, q, t) => renderFooterStrip(p, q, t),
+  });
 }
 
 // ============================================================================
@@ -944,6 +900,7 @@ function compileWorkbookHtml() {
     .footer-quip { font-style: italic; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .footer-page-num { font-weight: 800; white-space: nowrap; font-size: 7pt; }
     ${getKs3CornellSpreadCss()}
+    ${getKs3ExtendedWritingRectoCss()}
     ${getKs3EditorialBackCoverCss()}
   </style>
 </head>

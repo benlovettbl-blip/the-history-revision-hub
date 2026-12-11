@@ -30,6 +30,10 @@ const {
   renderKs3CornellSpread,
 } = require('./components/render_ks3_cornell_spread.cjs');
 const {
+  getKs3ExtendedWritingRectoCss,
+  renderKs3ExtendedWritingRecto,
+} = require('./components/render_ks3_extended_writing_recto.cjs');
+const {
   renderKs3CentrefoldSpine,
   assertPdfPageCount,
 } = require('./components/render_ks3_centrefold_spine.cjs');
@@ -820,6 +824,7 @@ function getGlobalCss() {
       margin-bottom: 2px;
     }
     ${getKs3CornellSpreadCss()}
+    ${getKs3ExtendedWritingRectoCss()}
     ${getKs3EditorialBackCoverCss()}
   `;
 }
@@ -1186,80 +1191,18 @@ function renderExtendedWritingRectoPage(cfg, pageNum) {
   if (!task) {
     throw new Error(`[render_industrialisation_workbook] Missing task[0] on lesson ${cfg.id}`);
   }
-  const stim = Array.isArray(task.stimulus) ? task.stimulus.slice(0, 2) : [];
-  const strip = Array.isArray(task.scaffolding?.structure_strip) ? task.scaffolding.structure_strip : [];
-  const wordBank = Array.isArray(task.scaffolding?.word_bank) ? task.scaffolding.word_bank : [];
-  const connectives = Array.isArray(task.scaffolding?.connective_bank) ? task.scaffolding.connective_bank : [];
-  const isThreeCol = strip.length >= 3;
-  const lineCount = isThreeCol ? 20 : 22;
-
-  return `
-  <div class="page page-container recto-page" id="page-${pageNum}">
-    <div class="page-body-full">
-      <div class="recto-top-bar">
-        <div>
-          <div class="recto-pill">Enquiry ${cfg.lessonNum} &bull; ${esc(task.tariff || 'Extended Writing')}</div>
-          <h2 class="recto-title">${esc(cfg.title)}</h2>
-        </div>
-        <div style="font-size: 7.0pt; font-weight: 800; text-align: right; white-space: nowrap;">
-          Notes pp. ${cfg.startPage}&ndash;${cfg.startPage + 1}<br>Lab p. ${pageNum - 1}
-        </div>
-      </div>
-
-      <div class="recto-task-stem">${esc(task.question)}</div>
-
-      ${
-        stim.length > 0
-          ? `<div class="stimulus-row">
-               ${stim
-                 .map(
-                   (s, idx) => `
-                 <div class="stimulus-chip">
-                   <strong>You May Use Stimulus Point ${idx + 1}</strong>
-                   ${esc(s)}
-                 </div>`,
-                 )
-                 .join('')}
-             </div>`
-          : ''
-      }
-
-      ${
-        strip.length > 0
-          ? `<div class="scaffold-grid ${isThreeCol ? 'three-col' : ''}">
-               ${strip
-                 .map(
-                   (step) => `
-                 <div class="scaffold-card">
-                   <div class="scaffold-card-head">${esc(step.col)}</div>
-                   <div>${esc(step.prompt)}</div>
-                 </div>`,
-                 )
-                 .join('')}
-             </div>`
-          : ''
-      }
-
-      <div class="bank-strip">
-        <strong>Grounded Key Terms:</strong>
-        ${wordBank.map((w) => esc(w)).join(' &bull; ')}
-      </div>
-
-      ${
-        connectives.length > 0
-          ? `<div class="connective-strip">
-               <strong style="text-transform: uppercase;">Sentence Connectives:</strong>
-               ${connectives.map((c) => esc(c)).join(' &bull; ')}
-             </div>`
-          : ''
-      }
-
-      <div class="open-lines-zone">
-        ${renderOpenLines(lineCount)}
-      </div>
-    </div>
-    ${renderFooterStrip(pageNum, `Completed Enquiry ${cfg.lessonNum} Essay? Self-check Word Bank terms.`)}
-  </div>`;
+  return renderKs3ExtendedWritingRecto({
+    pageNum,
+    totalPages: TOTAL_PAGES,
+    lessonNum: cfg.lessonNum,
+    tariff: task.tariff || 'Extended Disciplinary Writing • KS3',
+    question: task.question || '',
+    notesPages: `pp. ${cfg.startPage}–${cfg.startPage + 1}`,
+    labPage: pageNum - 1,
+    taskType: task.type || '',
+    footerQuip: `Enquiry ${cfg.lessonNum} Extended Writing • Log your key takeaway on the Mind-Map Spine (pp. 24–25).`,
+    renderFooterStrip: (p, q) => renderFooterStrip(p, q),
+  });
 }
 
 // ---------------------------------------------------------------------------

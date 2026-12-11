@@ -2061,72 +2061,72 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "focus": "Incompatible Worldviews & Pre-War Grievances (Stages 1–3)",
+            "title": "Lesson 1: Incompatible Worldviews & Pre-War Grievances (Stages 1–3) (50 mins)",
+            "focus": "Capitalism vs Communism, 1918–1939 Mistrust & Open Cornell Notes (pp. 2–3)",
             "phases": [
               {
                 "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
-                "activity": "Retrieve synoptic Year 9 prior knowledge from The Second World War & The Holocaust: Operation Barbarossa (June 1941), totalitarian dictatorship, and the Allied defeat of Nazi Germany in May 1945 (zero testing of new Cold War terminology).",
                 "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Retrieve synoptic Year 9 prior knowledge from The Second World War & The Holocaust: Operation Barbarossa (June 1941), totalitarian dictatorship, and the Allied defeat of Nazi Germany in May 1945 (zero testing of new Cold War terminology)."
+                "instruction": "Retrieve synoptic Year 9 prior knowledge from WWII & the Russian Revolution (1917, Operation Barbarossa June 1941, Grand Alliance) without pre-testing Lesson 1 terms.",
+                "activity": "Retrieve synoptic Year 9 prior knowledge from WWII & the Russian Revolution (1917, Operation Barbarossa June 1941, Grand Alliance) without pre-testing Lesson 1 terms."
               },
               {
-                "phase": "Phase 2: Teacher Exposition & Dual-Coding (15 mins)",
-                "activity": "Model the structural opposition between US liberal democracy/free-market capitalism and Soviet one-party command socialism, then trace the chain of pre-1941 mistrust from the 1918 Allied intervention to the 1939 Nazi-Soviet Pact.",
+                "phase": "Phase 2: Teacher Exposition & Clash Organiser (15 mins)",
                 "time": "15m",
                 "label": "Teacher Exposition & Dual-Coding",
-                "instruction": "Model the structural opposition between US liberal democracy/free-market capitalism and Soviet one-party command socialism, then trace the chain of pre-1941 mistrust from the 1918 Allied intervention to the 1939 Nazi-Soviet Pact."
+                "instruction": "Open Workbook pp. 2–3 and model Stage 1 worked Cornell shorthand lines 1–3 on the board; unpack US free-market capitalism vs Soviet command socialism using the Stage 1 Clash drawer.",
+                "activity": "Open Workbook pp. 2–3 and model Stage 1 worked Cornell shorthand lines 1–3 on the board; unpack US free-market capitalism vs Soviet command socialism using the Stage 1 Clash drawer."
               },
               {
-                "phase": "Phase 3: Chronology Spine & Reading Check (17 mins)",
-                "activity": "Read Narrative Stages 1–3 aloud and complete Verso Chronology Spine Stages 1–3 in the Pupil Workbook, checking precise understanding of Ideology, Proletariat, and Coexistence.",
+                "phase": "Phase 3: Narrative Stages 1–3 & Sources A–B (17 mins)",
                 "time": "17m",
-                "label": "Chronology Spine & Reading Check",
-                "instruction": "Read Narrative Stages 1–3 aloud and complete Verso Chronology Spine Stages 1–3 in the Pupil Workbook, checking precise understanding of Ideology, Proletariat, and Coexistence."
+                "label": "Cornell Notes (pp. 2–3) & Sources A–B",
+                "instruction": "Read Stages 1–3 aloud, guide pupils to continue blank Open Cornell lines on pp. 2–3, and compare Stalin’s 1946 Bolshoi speech (Source A) with Lenin on democratic centralism (Source B).",
+                "activity": "Read Stages 1–3 aloud, guide pupils to continue blank Open Cornell lines on pp. 2–3, and compare Stalin’s 1946 Bolshoi speech (Source A) with Lenin on democratic centralism (Source B)."
               },
               {
-                "phase": "Phase 4: Hinge Diagnostic Check (10 mins)",
-                "activity": "Whole-class mini-whiteboard hinge check on why wartime cooperation between 1941 and 1945 was a marriage of military convenience rather than genuine friendship.",
+                "phase": "Phase 4: Class Discussion Check (10 mins)",
                 "time": "10m",
-                "label": "Hinge Diagnostic Check",
-                "instruction": "Whole-class mini-whiteboard hinge check on why wartime cooperation between 1941 and 1945 was a marriage of military convenience rather than genuine friendship."
+                "label": "Class Discussion Check",
+                "instruction": "Mini-whiteboard check: Why did mistrust between Washington and Moscow date back to 1917–1939 rather than starting in 1945?",
+                "activity": "Mini-whiteboard check: Why did mistrust between Washington and Moscow date back to 1917–1939 rather than starting in 1945?"
               }
-            ],
-            "title": "Lesson 1: Incompatible Worldviews & Pre-War Grievances (Stages 1–3) (50 mins)"
+            ]
           },
           "lesson_2": {
-            "focus": "1945–46 Power Vacuum, Primary Sources & Consequence/Narrative Writing (Stages 4–5)",
+            "title": "Lesson 2: 1945 Nuclear Vacuum, Causal Pie (p. 4) & Extended Writing (p. 5) (50 mins)",
+            "focus": "Stages 4–5, Causal Pie Thinking Lab (p. 4, Live Lab COLD1) & PEEL Writing (p. 5)",
             "phases": [
               {
                 "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
-                "activity": "Retrieve Lesson 1 Part 1 concepts (capitalist vs command economies, 1918 Russian Civil War intervention, Munich 1938) alongside synoptic WWII alliance turning points.",
                 "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Retrieve Lesson 1 Part 1 concepts (capitalist vs command economies, 1918 Russian Civil War intervention, Munich 1938) alongside synoptic WWII alliance turning points."
+                "instruction": "Quick 2-min fold-margin Cornell check on p. 3 covering Stage 1–3 capitalism/communism, 1918 intervention, Munich 1938, and the 1939 Nazi-Soviet Pact.",
+                "activity": "Quick 2-min fold-margin Cornell check on p. 3 covering Stage 1–3 capitalism/communism, 1918 intervention, Munich 1938, and the 1939 Nazi-Soviet Pact."
               },
               {
-                "phase": "Phase 2: Narrative Completion & Source Investigation (17 mins)",
-                "activity": "Read Stages 4–5 and interrogate Sources A–E—contrasting Stalin’s Bolshoi speech (9 Feb 1946), the March 1946 Truman–Churchill Fulton train photograph, and Kennan’s Long Telegram (22 Feb 1946).",
-                "time": "17m",
-                "label": "Narrative Completion & Source Investigation",
-                "instruction": "Read Stages 4–5 and interrogate Sources A–E—contrasting Stalin’s Bolshoi speech (9 Feb 1946), the March 1946 Truman–Churchill Fulton train photograph, and Kennan’s Long Telegram (22 Feb 1946)."
+                "phase": "Phase 2: Stages 4–5 & Sources C–E (14 mins)",
+                "time": "14m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5, complete pp. 2–3 Cornell notes plus the Tier-3 Vocab strip, and interrogate the Fulton train plate (Source C), Kennan’s Long Telegram (Source D), and the 1946 Soviet poster (Source E).",
+                "activity": "Read Stages 4–5, complete pp. 2–3 Cornell notes plus the Tier-3 Vocab strip, and interrogate the Fulton train plate (Source C), Kennan’s Long Telegram (Source D), and the 1946 Soviet poster (Source E)."
               },
               {
-                "phase": "Phase 3: Guided Modelling & Extended Writing (20 mins)",
-                "activity": "Model how to structure a crisp single-paragraph consequence explanation and a 3-paragraph chronological narrative of wartime relations (1941–44) on the Recto Pupil Workbook page.",
-                "time": "20m",
-                "label": "Guided Modelling & Extended Writing",
-                "instruction": "Model how to structure a crisp single-paragraph consequence explanation and a 3-paragraph chronological narrative of wartime relations (1941–44) on the Recto Pupil Workbook page."
+                "phase": "Phase 3: Thinking Lab Causal Pie (p. 4 • Room COLD1) (10 mins)",
+                "time": "10m",
+                "label": "Thinking Lab (p. 4 • Room COLD1)",
+                "instruction": "Divide the 100% Causal Pie across [A]–[D] on Workbook p. 4 (optional Live Lab COLD1), then complete the 5-minute defence underneath.",
+                "activity": "Divide the 100% Causal Pie across [A]–[D] on Workbook p. 4 (optional Live Lab COLD1), then complete the 5-minute defence underneath."
               },
               {
-                "phase": "Phase 4: Exit Review & Self-Assessment (5 mins)",
-                "activity": "Compare pupil paragraphs against the Core Disciplinary Vocabulary Bank (Capitalism, Communism, Ideology, Containment) using green-pen refinement.",
-                "time": "5m",
-                "label": "Exit Review & Self-Assessment",
-                "instruction": "Compare pupil paragraphs against the Core Disciplinary Vocabulary Bank (Capitalism, Communism, Ideology, Containment) using green-pen refinement."
+                "phase": "Phase 4: Extended Writing (p. 5) & Home Story Prep (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 5)",
+                "instruction": "Write two PEEL paragraphs on Workbook p. 5 (12–15 mins) explaining why rival ideologies and the 1945 nuclear monopoly turned allies into enemies; assign Back Cover (p. 36) Enq 1 Home Story QR.",
+                "activity": "Write two PEEL paragraphs on Workbook p. 5 (12–15 mins) explaining why rival ideologies and the 1945 nuclear monopoly turned allies into enemies; assign Back Cover (p. 36) Enq 1 Home Story QR."
               }
-            ],
-            "title": "Lesson 2: 1945–46 Power Vacuum, Primary Sources & Consequence/Narrative Writing (Stages 4–5) (50 mins)"
+            ]
           }
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Ideological clash between US liberal capitalism and Soviet Marxist-Leninist command socialism, pre-1945 grievances, and the 1945 European power vacuum — Consequence Explanation.",
@@ -3799,72 +3799,72 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "focus": "Yalta Compromises, the Polish Question & Potsdam Leadership Shift (Stages 1–3)",
+            "title": "Lesson 1: Yalta Compromises, Poland & Potsdam Shift (Stages 1–3) (50 mins)",
+            "focus": "Feb–Jul 1945 Summits, Open Cornell Notes (pp. 6–7) & Sources A–C",
             "phases": [
               {
                 "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
-                "activity": "Retrieve Enquiry 1 core knowledge (Capitalism vs Communism, Kennan’s Long Telegram, Allied intervention in 1918, and why the Grand Alliance formed in 1941).",
                 "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Retrieve Enquiry 1 core knowledge (Capitalism vs Communism, Kennan’s Long Telegram, Allied intervention in 1918, and why the Grand Alliance formed in 1941)."
+                "instruction": "Retrieve Enquiry 1 knowledge (Capitalism vs Communism, 1918 intervention, Nazi-Soviet Pact 1939, Kennan’s Long Telegram).",
+                "activity": "Retrieve Enquiry 1 knowledge (Capitalism vs Communism, 1918 intervention, Nazi-Soviet Pact 1939, Kennan’s Long Telegram)."
               },
               {
-                "phase": "Phase 2: Teacher Exposition & Map Walkthrough (15 mins)",
-                "activity": "Map the military frontline in February 1945 showing Red Army control of Warsaw and eastern Germany, explaining why Stalin demanded a security buffer zone along the USSR’s western border.",
+                "phase": "Phase 2: Strategic Frontline Framing (15 mins)",
                 "time": "15m",
-                "label": "Teacher Exposition & Map Walkthrough",
-                "instruction": "Map the military frontline in February 1945 showing Red Army control of Warsaw and eastern Germany, explaining why Stalin demanded a security buffer zone along the USSR’s western border."
+                "label": "Strategic Framing",
+                "instruction": "Map Red Army control of Poland and eastern Germany in February 1945, explaining why Stalin demanded a security buffer zone while Churchill and Roosevelt pushed for free elections.",
+                "activity": "Map Red Army control of Poland and eastern Germany in February 1945, explaining why Stalin demanded a security buffer zone while Churchill and Roosevelt pushed for free elections."
               },
               {
-                "phase": "Phase 3: Narrative Stages 1–3 & Chronology Spine (17 mins)",
-                "activity": "Read Stages 1–3 and complete the corresponding Verso Chronology Spine stages, contrasting Yalta’s fragile consensus with Potsdam’s open clashes.",
+                "phase": "Phase 3: Stages 1–3 & Cornell Notes (pp. 6–7) (17 mins)",
                 "time": "17m",
-                "label": "Narrative Stages 1–3 & Chronology Spine",
-                "instruction": "Read Stages 1–3 and complete the corresponding Verso Chronology Spine stages, contrasting Yalta’s fragile consensus with Potsdam’s open clashes."
+                "label": "Cornell Notes (pp. 6–7) & Sources A–C",
+                "instruction": "Read Stages 1–3, record dated cues on Workbook pp. 6–7, and compare the Livadia Courtyard photo (Source A), Yalta Protocol (Source B), and Polish Government-in-Exile protest (Source C).",
+                "activity": "Read Stages 1–3, record dated cues on Workbook pp. 6–7, and compare the Livadia Courtyard photo (Source A), Yalta Protocol (Source B), and Polish Government-in-Exile protest (Source C)."
               },
               {
-                "phase": "Phase 4: Hinge Diagnostic Check (10 mins)",
-                "activity": "Compare Sources A and B (Yalta Courtyard photograph and Protocol on Poland) using the Source Hinge Questions.",
+                "phase": "Phase 4: Class Discussion Check (10 mins)",
                 "time": "10m",
-                "label": "Hinge Diagnostic Check",
-                "instruction": "Compare Sources A and B (Yalta Courtyard photograph and Protocol on Poland) using the Source Hinge Questions."
+                "label": "Class Discussion Check",
+                "instruction": "Pair check: Why did Yalta’s wording on Poland leave both superpowers claiming the other broke its word?",
+                "activity": "Pair check: Why did Yalta’s wording on Poland leave both superpowers claiming the other broke its word?"
               }
-            ],
-            "title": "Lesson 1: Yalta Compromises, the Polish Question & Potsdam Leadership Shift (Stages 1–3) (50 mins)"
+            ]
           },
           "lesson_2": {
-            "focus": "Atomic Diplomacy, German Reparations & Chronological Narrative Writing (Stages 4–5)",
+            "title": "Lesson 2: Atomic Diplomacy, Shift Matrix (p. 8) & Narrative Writing (p. 9) (50 mins)",
+            "focus": "Stages 4–5, Potsdam vs Hiroshima Voices (p. 8) & Analytical Narrative (p. 9)",
             "phases": [
               {
                 "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
-                "activity": "Retrieve Yalta agreements (Feb 1945) alongside Enquiry 1 concepts (Ideology, Containment, Proletariat).",
                 "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Retrieve Yalta agreements (Feb 1945) alongside Enquiry 1 concepts (Ideology, Containment, Proletariat)."
+                "instruction": "2-minute Cornell fold check on pp. 6–7 covering Yalta compromises, the Lublin Poles, and leadership changes at Potsdam.",
+                "activity": "2-minute Cornell fold check on pp. 6–7 covering Yalta compromises, the Lublin Poles, and leadership changes at Potsdam."
               },
               {
-                "phase": "Phase 2: Stages 4–5 & Potsdam Primary Sources (17 mins)",
-                "activity": "Read Stages 4–5 on the Trinity test (16 July 1945) and reparations deadlock; analyse Sources C, D, and E from Cecilienhof Palace.",
-                "time": "17m",
-                "label": "Stages 4–5 & Potsdam Primary Sources",
-                "instruction": "Read Stages 4–5 on the Trinity test (16 July 1945) and reparations deadlock; analyse Sources C, D, and E from Cecilienhof Palace."
+                "phase": "Phase 2: Stages 4–5 & Sources D–E (12 mins)",
+                "time": "12m",
+                "label": "Stages 4–5 & Sources D–E",
+                "instruction": "Read Stages 4–5 on the Trinity test (16 July 1945) and German reparations, completing p. 7 Cornell notes and Tier-3 Vocab ticks.",
+                "activity": "Read Stages 4–5 on the Trinity test (16 July 1945) and German reparations, completing p. 7 Cornell notes and Tier-3 Vocab ticks."
               },
               {
-                "phase": "Phase 3: Structured Historical Writing (20 mins)",
-                "activity": "Complete the Pupil Workbook writing tasks: explaining consequences of Yalta and the atomic bomb, followed by a 3-paragraph narrative account of the breakdown between February and August 1945.",
-                "time": "20m",
-                "label": "Structured Historical Writing",
-                "instruction": "Complete the Pupil Workbook writing tasks: explaining consequences of Yalta and the atomic bomb, followed by a 3-paragraph narrative account of the breakdown between February and August 1945."
+                "phase": "Phase 3: Summit Shift Matrix & Dual Voices (p. 8) (12 mins)",
+                "time": "12m",
+                "label": "Thinking Lab (p. 8)",
+                "instruction": "Tick the decisive Yalta-to-Potsdam shift in Task 2A, complete the side-by-side underline tasks for Truman’s Potsdam Diary (Source D) and Dr Hachiya’s Hiroshima Diary (Source E), and write a 5-min defence in Task 2C.",
+                "activity": "Tick the decisive Yalta-to-Potsdam shift in Task 2A, complete the side-by-side underline tasks for Truman’s Potsdam Diary (Source D) and Dr Hachiya’s Hiroshima Diary (Source E), and write a 5-min defence in Task 2C."
               },
               {
-                "phase": "Phase 4: Plenary Verdict (5 mins)",
-                "activity": "Class vote with historical evidence: Did personalities (Truman vs Roosevelt), territory (Poland), or technology (the atomic bomb) do the most to destroy the Grand Alliance?",
-                "time": "5m",
-                "label": "Plenary Verdict",
-                "instruction": "Class vote with historical evidence: Did personalities (Truman vs Roosevelt), territory (Poland), or technology (the atomic bomb) do the most to destroy the Grand Alliance?"
+                "phase": "Phase 4: Narrative Account Writing (p. 9) (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 9)",
+                "instruction": "Write the 3-stage narrative account on Workbook p. 9 (Feb–Aug 1945 breakdown); log Enq 2 Home Story QR on Back Cover p. 36.",
+                "activity": "Write the 3-stage narrative account on Workbook p. 9 (Feb–Aug 1945 breakdown); log Enq 2 Home Story QR on Back Cover p. 36."
               }
-            ],
-            "title": "Lesson 2: Atomic Diplomacy, German Reparations & Chronological Narrative Writing (Stages 4–5) (50 mins)"
+            ]
           }
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): The Yalta (February 1945) and Potsdam (July–August 1945) Conferences, Poland's borders, leadership changes, and atomic diplomacy — Consequence & Diplomatic Scrutiny.",
@@ -4391,7 +4391,40 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Stalin’s failed Berlin Blockade turned Germany’s temporary zones into two rival states in 1949. In May, the western zones formed the democratic Federal Republic of Germany (FRG, or West Germany), with its capital in Bonn. That October, Moscow turned its eastern zone into the communist German Democratic Republic (GDR, or East Germany).</p><p class=\"prose-p\">To deter Soviet attack, twelve Western nations founded the North Atlantic Treaty Organisation (NATO) in April 1949 on collective defence. When West Germany joined NATO in 1955, Moscow answered with its own military alliance, the Warsaw Pact. Europe now stood locked behind two armed military shields.</p>",
           "image": "/images/ks3_cold_war/cw_l3_b4_adenauer_pinay_nato_1955.jpg",
           "image_alt": "May 1955 diplomatic photograph showing West German Chancellor Konrad Adenauer on the right shaking hands with French Foreign Minister Antoine Pinay outdoors as the Federal Republic of Germany joins NATO",
-          "caption": "Two German States & Two Armed Alliances — West German Chancellor Konrad Adenauer Shaking Hands with French Foreign Minister Antoine Pinay (May 1955): Following the 1949 split into West Germany (FRG) and East Germany (GDR) and the founding of NATO, West Germany’s entry into NATO in 1955 prompted Moscow to form the rival Warsaw Pact."
+          "caption": "Two German States & Two Armed Alliances — West German Chancellor Konrad Adenauer Shaking Hands with French Foreign Minister Antoine Pinay (May 1955): Following the 1949 split into West Germany (FRG) and East Germany (GDR) and the founding of NATO, West Germany’s entry into NATO in 1955 prompted Moscow to form the rival Warsaw Pact.",
+          "concept_widget": {
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Escalation Chain • 1948–1955",
+            "title": "From Currency Reform to Two Armed Blocs",
+            "nodes": [
+              {
+                "date": "June 1948",
+                "title": "Trizonia & the Deutsche Mark",
+                "detail": "Western Allies united their occupation zones and launched a new currency to rebuild western trade.",
+                "hinge": "Alarmed Stalin about a revived West Germany"
+              },
+              {
+                "date": "24 June 1948",
+                "title": "Stalin Severed Land & Canal Routes",
+                "detail": "Moscow cut road, rail, and canal links into West Berlin inside the Soviet zone.",
+                "hinge": "Forced Allies to choose between retreat or airlift"
+              },
+              {
+                "date": "1948–1949",
+                "title": "Operation Vittles (324-Day Airlift)",
+                "detail": "Allied aircraft landed every ninety seconds delivering 2.3 million tons of food and coal until Stalin lifted the blockade.",
+                "hinge": "Proved containment could hold without firing a shot"
+              },
+              {
+                "date": "1949–1955",
+                "title": "FRG, GDR, NATO & Warsaw Pact",
+                "detail": "Germany split permanently into West and East states while twelve Western nations formed NATO (1949) and Moscow answered with the Warsaw Pact (1955)."
+              }
+            ],
+            "discussion_prompt": "At which domino—currency reform, blockade, or NATO—did Europe’s division become impossible to reverse?",
+            "prose_hash": "ece21ad2ccd7"
+          }
         }
       ],
       "video": [
@@ -5655,72 +5688,72 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "focus": "The Iron Curtain, Truman Doctrine, Marshall Aid & Salami Tactics (Stages 1–3)",
+            "title": "Lesson 1: Iron Curtain, Containment & Salami Tactics (Stages 1–3) (50 mins)",
+            "focus": "1946–48 Escalation, Open Cornell Notes (pp. 10–11) & Centrefold Intro (pp. 18–19)",
             "phases": [
               {
                 "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
-                "activity": "Retrieve Enquiries 1–2: Yalta vs Potsdam differences, Polish buffer zone, Trinity test (July 1945), and Kennan’s Long Telegram.",
                 "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Retrieve Enquiries 1–2: Yalta vs Potsdam differences, Polish buffer zone, Trinity test (July 1945), and Kennan’s Long Telegram."
+                "instruction": "Retrieve Enquiries 1–2: Yalta vs Potsdam clashes, Lublin Poles, Trinity test (16 July 1945), and Kennan’s Long Telegram.",
+                "activity": "Retrieve Enquiries 1–2: Yalta vs Potsdam clashes, Lublin Poles, Trinity test (16 July 1945), and Kennan’s Long Telegram."
               },
               {
-                "phase": "Phase 2: Exposition & Action-Reaction Chain (15 mins)",
-                "activity": "Build the 1946–48 escalation ladder on the board: Fulton Speech -> Truman Doctrine -> Marshall Plan -> Cominform & Czechoslovak coup (Feb 1948).",
+                "phase": "Phase 2: Action–Reaction Chain & Centrefold Hook (15 mins)",
                 "time": "15m",
-                "label": "Exposition & Action-Reaction Chain",
-                "instruction": "Build the 1946–48 escalation ladder on the board: Fulton Speech -> Truman Doctrine -> Marshall Plan -> Cominform & Czechoslovak coup (Feb 1948)."
+                "label": "Exposition & Centrefold Tour A/B Preview",
+                "instruction": "Trace Fulton Speech -> Truman Doctrine -> Marshall Plan -> Cominform & Feb 1948 Prague Coup; optionally preview Sheet 9 Centrefold (pp. 18–19) Tour A (1946 Stalin Poster) vs Tour B (1947 Berryman Aid Cartoon) on the class board.",
+                "activity": "Trace Fulton Speech -> Truman Doctrine -> Marshall Plan -> Cominform & Feb 1948 Prague Coup; optionally preview Sheet 9 Centrefold (pp. 18–19) Tour A (1946 Stalin Poster) vs Tour B (1947 Berryman Aid Cartoon) on the class board."
               },
               {
-                "phase": "Phase 3: Narrative Stages 1–3 & Sources A–B (17 mins)",
-                "activity": "Read Stages 1–3, complete Verso Spine Stages 1–3, and interrogate Churchill’s annotated Fulton speech copy (Source A) alongside Truman’s address to Congress (Source B).",
+                "phase": "Phase 3: Stages 1–3, Cornell Notes (pp. 10–11) & Sources A–B (17 mins)",
                 "time": "17m",
-                "label": "Narrative Stages 1–3 & Sources A–B",
-                "instruction": "Read Stages 1–3, complete Verso Spine Stages 1–3, and interrogate Churchill’s annotated Fulton speech copy (Source A) alongside Truman’s address to Congress (Source B)."
+                "label": "Cornell Notes (pp. 10–11) & Sources A–B",
+                "instruction": "Read Stages 1–3, complete Cornell notes on pp. 10–11, and interrogate Churchill’s annotated Fulton draft (Source A) alongside Truman’s speech to Congress (Source B).",
+                "activity": "Read Stages 1–3, complete Cornell notes on pp. 10–11, and interrogate Churchill’s annotated Fulton draft (Source A) alongside Truman’s speech to Congress (Source B)."
               },
               {
-                "phase": "Phase 4: Hinge Check (10 mins)",
-                "activity": "Check pupil grasp of why economic poverty in post-war Europe was viewed by Washington as a national security threat.",
+                "phase": "Phase 4: Class Discussion Check (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
-                "instruction": "Check pupil grasp of why economic poverty in post-war Europe was viewed by Washington as a national security threat."
+                "label": "Class Discussion Check",
+                "instruction": "Check pupil grasp of why Washington viewed post-war European poverty as a national security threat.",
+                "activity": "Check pupil grasp of why Washington viewed post-war European poverty as a national security threat."
               }
-            ],
-            "title": "Lesson 1: The Iron Curtain, Truman Doctrine, Marshall Aid & Salami Tactics (Stages 1–3) (50 mins)"
+            ]
           },
           "lesson_2": {
-            "focus": "The Berlin Blockade, Operation Vittles & Rival Alliances (Stages 4–5)",
+            "title": "Lesson 2: Berlin Blockade, GIS Map Lab (p. 12) & Block Division Essay (p. 13) (50 mins)",
+            "focus": "Stages 4–5, GIS Europe Map & Mayor Reuter (p. 12) + Sheet 9 Centrefold (pp. 18–19)",
             "phases": [
               {
                 "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
-                "activity": "Retrieve Truman Doctrine, Marshall Plan, Buffer Zone, and Reparations from prior lessons.",
                 "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Retrieve Truman Doctrine, Marshall Plan, Buffer Zone, and Reparations from prior lessons."
+                "instruction": "2-minute Cornell fold check on pp. 10–11 covering Rákosi’s salami tactics, Truman Doctrine ($400m aid), and Czechoslovakia 1948.",
+                "activity": "2-minute Cornell fold check on pp. 10–11 covering Rákosi’s salami tactics, Truman Doctrine ($400m aid), and Czechoslovakia 1948."
               },
               {
-                "phase": "Phase 2: Cartographic & Photographic Source Enquiry (17 mins)",
-                "activity": "Read Stages 4–5 and examine the Three Allied Air Corridors map (Source C), Lt. Gail Halvorsen’s \"Candy Bomber\" photograph (Source D), and the NATO signing (Source E).",
-                "time": "17m",
-                "label": "Cartographic & Photographic Source Enquiry",
-                "instruction": "Read Stages 4–5 and examine the Three Allied Air Corridors map (Source C), Lt. Gail Halvorsen’s \"Candy Bomber\" photograph (Source D), and the NATO signing (Source E)."
+                "phase": "Phase 2: Stages 4–5, Domino Organiser & Sources C–E (12 mins)",
+                "time": "12m",
+                "label": "Stages 4–5 & Sources C–D",
+                "instruction": "Read Stages 4–5 on Trizonia, Operation Vittles, FRG/GDR, NATO & Warsaw Pact; step through the Stage 5 Domino drawer and finish Cornell notes + Vocab ticks on p. 11.",
+                "activity": "Read Stages 4–5 on Trizonia, Operation Vittles, FRG/GDR, NATO & Warsaw Pact; step through the Stage 5 Domino drawer and finish Cornell notes + Vocab ticks on p. 11."
               },
               {
-                "phase": "Phase 3: Workbook Analytical & Narrative Writing (20 mins)",
-                "activity": "Write the 3-paragraph chronological narrative of the 1948–49 Berlin Crisis and explain the historical importance of NATO (1949) in the Pupil Workbook.",
-                "time": "20m",
-                "label": "Workbook Analytical & Narrative Writing",
-                "instruction": "Write the 3-paragraph chronological narrative of the 1948–49 Berlin Crisis and explain the historical importance of NATO (1949) in the Pupil Workbook."
+                "phase": "Phase 3: GIS Europe Map & Reuter Source Lab (p. 12) (12 mins)",
+                "time": "12m",
+                "label": "Thinking Lab (p. 12) & Centrefold Bridge",
+                "instruction": "Complete the Task 3A GIS Europe map proof boxes and highlight Mayor Ernst Reuter’s speech (Source E) on Workbook p. 12 (5-min Task 3C defence); play Centrefold Tour B (cw_cf_berryman_aid_1947) on board if comparing 1946–47 art (pp. 18–19).",
+                "activity": "Complete the Task 3A GIS Europe map proof boxes and highlight Mayor Ernst Reuter’s speech (Source E) on Workbook p. 12 (5-min Task 3C defence); play Centrefold Tour B (cw_cf_berryman_aid_1947) on board if comparing 1946–47 art (pp. 18–19)."
               },
               {
-                "phase": "Phase 4: Self-Check Against Model Response (5 mins)",
-                "activity": "Verify chronological linkage (Currency Reform -> Blockade -> Airlift -> FRG/GDR & NATO) in pupil narratives.",
-                "time": "5m",
-                "label": "Self-Check Against Model Response",
-                "instruction": "Verify chronological linkage (Currency Reform -> Blockade -> Airlift -> FRG/GDR & NATO) in pupil narratives."
+                "phase": "Phase 4: Extended Writing (p. 13) & Synthesis Check (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 13)",
+                "instruction": "Write two PEEL paragraphs on Workbook p. 13 explaining why containment and the Berlin Blockade divided Europe into permanent blocs.",
+                "activity": "Write two PEEL paragraphs on Workbook p. 13 explaining why containment and the Berlin Blockade divided Europe into permanent blocs."
               }
-            ],
-            "title": "Lesson 2: The Berlin Blockade, Operation Vittles & Rival Alliances (Stages 4–5) (50 mins)"
+            ]
           }
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Soviet satellite states, Churchill's 1946 Iron Curtain speech, the 1947 Truman Doctrine & Marshall Plan, the 1948–49 Berlin Airlift, and NATO vs the Warsaw Pact — Consequence Analysis.",
@@ -7535,72 +7568,72 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "focus": "Castro’s Revolution, Bay of Pigs, U-2 Discovery & Naval Quarantine (Stages 1–3)",
+            "title": "Lesson 1: Castro, Bay of Pigs, U-2 Photos & Quarantine (Stages 1–3) (50 mins)",
+            "focus": "1959–Oct 1962 Escalation, Open Cornell Notes (pp. 14–15) & Sheet 9 Centrefold Check",
             "phases": [
               {
                 "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
-                "activity": "Retrieve Enquiries 1–3: Berlin Blockade & Airlift (1948–49), NATO (1949), Truman Doctrine, and Atomic Monopoly.",
                 "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Retrieve Enquiries 1–3: Berlin Blockade & Airlift (1948–49), NATO (1949), Truman Doctrine, and Atomic Monopoly."
+                "instruction": "Retrieve Enquiries 1–3: Berlin Blockade & Airlift (1948–49), NATO (1949), Warsaw Pact (1955), and Containment.",
+                "activity": "Retrieve Enquiries 1–3: Berlin Blockade & Airlift (1948–49), NATO (1949), Warsaw Pact (1955), and Containment."
               },
               {
-                "phase": "Phase 2: Strategic Map & Decision Briefing (15 mins)",
-                "activity": "Show Cuba’s 90-mile proximity to Florida alongside US Jupiter bases in Turkey; unpack ExComm’s five options in October 1962.",
+                "phase": "Phase 2: Map Briefing & Sheet 9 Centrefold Bridge (15 mins)",
                 "time": "15m",
-                "label": "Strategic Map & Decision Briefing",
-                "instruction": "Show Cuba’s 90-mile proximity to Florida alongside US Jupiter bases in Turkey; unpack ExComm’s five options in October 1962."
+                "label": "Strategic Map & Centrefold pp. 18–19",
+                "instruction": "Map Cuba’s 90-mile proximity to Florida vs US Jupiter missiles in Turkey; consolidate Sheet 9 Centrefold (pp. 18–19) Look->Listen->Compare contrasting Soviet one-party propaganda (Tour A) with US containment politics (Tour B).",
+                "activity": "Map Cuba’s 90-mile proximity to Florida vs US Jupiter missiles in Turkey; consolidate Sheet 9 Centrefold (pp. 18–19) Look->Listen->Compare contrasting Soviet one-party propaganda (Tour A) with US containment politics (Tour B)."
               },
               {
-                "phase": "Phase 3: Narrative Stages 1–3 & Sources A–C (17 mins)",
-                "activity": "Read Stages 1–3, complete Verso Spine Stages 1–3, and inspect the San Cristóbal U-2 reconnaissance photograph (Source A), the US Navy photograph of USS Barry inspecting the departing Soviet freighter Metallurg Anosov (Source B), and JFK’s 22 October broadcast (Source C).",
+                "phase": "Phase 3: Stages 1–3, Cornell Notes (pp. 14–15) & Sources A–C (17 mins)",
                 "time": "17m",
-                "label": "Narrative Stages 1–3 & Sources A–C",
-                "instruction": "Read Stages 1–3, complete Verso Spine Stages 1–3, and inspect the San Cristóbal U-2 reconnaissance photograph (Source A), the US Navy photograph of USS Barry inspecting the departing Soviet freighter Metallurg Anosov (Source B), and JFK’s 22 October broadcast (Source C)."
+                "label": "Cornell Notes (pp. 14–15) & Sources A–C",
+                "instruction": "Read Stages 1–3, log Cornell cues on pp. 14–15, and inspect the San Cristóbal U-2 reconnaissance plate (Source A), Castro’s 26 October telegram (Source B), and JFK’s 22 October broadcast (Source C).",
+                "activity": "Read Stages 1–3, log Cornell cues on pp. 14–15, and inspect the San Cristóbal U-2 reconnaissance plate (Source A), Castro’s 26 October telegram (Source B), and JFK’s 22 October broadcast (Source C)."
               },
               {
-                "phase": "Phase 4: Hinge Check (10 mins)",
-                "activity": "Test understanding of Brinkmanship, DEFCON 2, and Naval Quarantine.",
+                "phase": "Phase 4: Class Discussion Check (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
-                "instruction": "Test understanding of Brinkmanship, DEFCON 2, and Naval Quarantine."
+                "label": "Class Discussion Check",
+                "instruction": "Quick comparison: Why did Kennedy call the US naval blockade a ‘quarantine’ and hold ExComm at DEFCON 2?",
+                "activity": "Quick comparison: Why did Kennedy call the US naval blockade a ‘quarantine’ and hold ExComm at DEFCON 2?"
               }
-            ],
-            "title": "Lesson 1: Castro’s Revolution, Bay of Pigs, U-2 Discovery & Naval Quarantine (Stages 1–3) (50 mins)"
+            ]
           },
           "lesson_2": {
-            "focus": "Submarine B-59, Secret Turkey Deal & 1963 De-Escalation (Stages 4–5)",
+            "title": "Lesson 2: Sub B-59, Living Tension Graph (p. 16) & Resolution Judgement (p. 17) (50 mins)",
+            "focus": "Stages 4–5, Living Tension Graph (p. 16, Live Lab CUBA) & Evaluation Essay (p. 17)",
             "phases": [
               {
                 "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
-                "activity": "Retrieve Bay of Pigs (1961), Operation Anadyr, U-2 discovery, and Berlin Blockade comparisons.",
                 "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Retrieve Bay of Pigs (1961), Operation Anadyr, U-2 discovery, and Berlin Blockade comparisons."
+                "instruction": "2-minute Cornell fold check on pp. 14–15 covering Bay of Pigs (1961), Operation Anadyr, and 14 October U-2 discovery.",
+                "activity": "2-minute Cornell fold check on pp. 14–15 covering Bay of Pigs (1961), Operation Anadyr, and 14 October U-2 discovery."
               },
               {
-                "phase": "Phase 2: Stages 4–5 & Sources D–E (17 mins)",
-                "activity": "Read Stages 4–5 and examine Kennedy’s correspondence with Khrushchev (Source D) alongside Vasili Arkhipov’s refusal to authorise a nuclear torpedo launch on B-59 (Source E).",
-                "time": "17m",
+                "phase": "Phase 2: Stages 4–5 & Sources D–E (12 mins)",
+                "time": "12m",
                 "label": "Stages 4–5 & Sources D–E",
-                "instruction": "Read Stages 4–5 and examine Kennedy’s correspondence with Khrushchev (Source D) alongside Vasili Arkhipov’s refusal to authorise a nuclear torpedo launch on B-59 (Source E)."
+                "instruction": "Read Stages 4–5 on Sub B-59, the secret Turkey swap, and 1963 Hotline/Test Ban treaties; review the Ripple organiser and complete Cornell notes + Vocab ticks on p. 15.",
+                "activity": "Read Stages 4–5 on Sub B-59, the secret Turkey swap, and 1963 Hotline/Test Ban treaties; review the Ripple organiser and complete Cornell notes + Vocab ticks on p. 15."
               },
               {
-                "phase": "Phase 3: Extended Historical Writing (20 mins)",
-                "activity": "Complete the Recto Pupil Workbook tasks: explaining consequences of 1959/1961, narrating the October 1962 crisis, and explaining its importance for superpower relations.",
-                "time": "20m",
-                "label": "Extended Historical Writing",
-                "instruction": "Complete the Recto Pupil Workbook tasks: explaining consequences of 1959/1961, narrating the October 1962 crisis, and explaining its importance for superpower relations."
+                "phase": "Phase 3: Living Tension Graph (p. 16 • Room CUBA) (12 mins)",
+                "time": "12m",
+                "label": "Thinking Lab (p. 16 • Room CUBA)",
+                "instruction": "Plot 0–10 nuclear escalation risk across Cuba’s 5 stages on Workbook p. 16 (Live Lab CUBA), circle the point of no return, and complete the 5-min Task 4B defence.",
+                "activity": "Plot 0–10 nuclear escalation risk across Cuba’s 5 stages on Workbook p. 16 (Live Lab CUBA), circle the point of no return, and complete the 5-min Task 4B defence."
               },
               {
-                "phase": "Phase 4: Plenary Debate (5 mins)",
-                "activity": "Evaluate who won the Cuban Missile Crisis: Kennedy publicly, Khrushchev strategically (Cuba safe + Turkey missiles removed), or both superpowers through nuclear restraint?",
-                "time": "5m",
-                "label": "Plenary Debate",
-                "instruction": "Evaluate who won the Cuban Missile Crisis: Kennedy publicly, Khrushchev strategically (Cuba safe + Turkey missiles removed), or both superpowers through nuclear restraint?"
+                "phase": "Phase 4: Judgement Essay (p. 17) & Plenary (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 17)",
+                "instruction": "Write the balanced ‘How far do you agree?’ essay on Workbook p. 17 weighing Kennedy’s quarantine, Vasili Arkhipov aboard Sub B-59 (Source E), and Khrushchev’s compromise.",
+                "activity": "Write the balanced ‘How far do you agree?’ essay on Workbook p. 17 weighing Kennedy’s quarantine, Vasili Arkhipov aboard Sub B-59 (Source E), and Khrushchev’s compromise."
               }
-            ],
-            "title": "Lesson 2: Submarine B-59, Secret Turkey Deal & 1963 De-Escalation (Stages 4–5) (50 mins)"
+            ]
           }
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Castro's Cuban Revolution, the 1961 Bay of Pigs, Operation Anadyr, the October 1962 Thirteen Days, Mutually Assured Destruction, and 1963 arms-control steps — Consequence & Statecraft.",
@@ -8084,7 +8117,37 @@ export default {
           "caption": "Air Mobility vs Guerrilla Tunnels — U.S. Infantrymen Disembarking Under Fire From UH-1D Huey Helicopters in South Vietnam (U.S. National Archives): Despite helicopter \"search-and-destroy\" raids, napalm, and Agent Orange, U.S. technology struggled to defeat Vietcong fighters supplied down the Ho Chi Minh Trail and hidden in 250 km of Cu Chi tunnels.",
           "act_title": "Stage 4: Asymmetric Warfare and Jungle Tunnels — How did Vietcong tunnels and guerrilla tactics blunt US firepower?",
           "date_badge": "1965–1968",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Across South Vietnam, communist fighters known as the Vietcong fought to overthrow the US-backed Saigon government. Supplied from North Vietnam down hidden jungle trails, fighters waged asymmetric guerrilla warfare using ambushes and booby traps. Outside Saigon at Cu Chi, guerrillas hid inside a 250km complex of hand-dug tunnels.</p><p class=\"prose-p\">American generals answered with massive firepower, sending helicopter raids and dropping napalm firebombs and Agent Orange chemical spray to strip jungle leaves. Burning rural villages drove angry farming families toward the guerrillas instead of breaking them. Meanwhile, nightly television footage of casualties turned millions of Americans against the war.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Across South Vietnam, communist fighters known as the Vietcong fought to overthrow the US-backed Saigon government. Supplied from North Vietnam down hidden jungle trails, fighters waged asymmetric guerrilla warfare using ambushes and booby traps. Outside Saigon at Cu Chi, guerrillas hid inside a 250km complex of hand-dug tunnels.</p><p class=\"prose-p\">American generals answered with massive firepower, sending helicopter raids and dropping napalm firebombs and Agent Orange chemical spray to strip jungle leaves. Burning rural villages drove angry farming families toward the guerrillas instead of breaking them. Meanwhile, nightly television footage of casualties turned millions of Americans against the war.</p>",
+          "concept_widget": {
+            "layout": "clash",
+            "placement": "stage",
+            "eyebrow": "Asymmetric Warfare • 1964–1975",
+            "title": "US Firepower vs Vietcong Guerrilla Warfare",
+            "sides": {
+              "a": "US Military Strategy",
+              "b": "Vietcong Guerrilla Strategy"
+            },
+            "rows": [
+              {
+                "criterion": "Terrain & Supply",
+                "a": "Relied on helicopter air mobility and fortified bases across South Vietnam.",
+                "b": "Moved supplies down hidden jungle trails and hid inside Cu Chi’s 250km underground tunnel complex."
+              },
+              {
+                "criterion": "Combat Tactics",
+                "a": "Dropped napalm firebombs and Agent Orange chemical spray to strip jungle cover.",
+                "b": "Waged hit-and-run ambushes and booby traps against patrols before vanishing underground."
+              },
+              {
+                "criterion": "Civilian Impact",
+                "a": "Burning rural villages pushed frightened farming families toward the guerrillas while nightly TV casualties eroded US support.",
+                "b": "Operated among rural communities, turning overwhelming US firepower into a strategic liability."
+              }
+            ],
+            "outcome": "Industrial firepower could win set-piece firefights, yet failed to break a hidden insurgency rooted in the countryside.",
+            "discussion_prompt": "Why did helicopters, napalm, and chemical defoliants drive more South Vietnamese villagers toward the Vietcong instead of defeating them?",
+            "prose_hash": "cbc1ce192e76"
+          }
         },
         {
           "act": 5,
@@ -9380,72 +9443,72 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "focus": "NSC-68, The Domino Theory & The Korean War 1950–1953 (Stages 1–3)",
+            "title": "Lesson 1: Domino Theory & The Korean War 1950–53 (Stages 1–3) (50 mins)",
+            "focus": "1949 China/RDS-1 Shocks, Open Cornell Notes (pp. 20–21) & Sources A–B",
             "phases": [
               {
                 "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
-                "activity": "Retrieve Enquiries 1–4: Containment, Truman Doctrine (1947), NATO (1949), and Cuban Missile Crisis (1962) deterrence.",
                 "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Retrieve Enquiries 1–4: Containment, Truman Doctrine (1947), NATO (1949), and Cuban Missile Crisis (1962) deterrence."
+                "instruction": "Retrieve Enquiries 1–4: Containment (1947), NATO (1949), Cuban Missile Crisis (1962), and Vasili Arkhipov aboard Sub B-59.",
+                "activity": "Retrieve Enquiries 1–4: Containment (1947), NATO (1949), Cuban Missile Crisis (1962), and Vasili Arkhipov aboard Sub B-59."
               },
               {
-                "phase": "Phase 2: Geopolitical Map Exposition (15 mins)",
-                "activity": "Trace the shift of containment from Europe to Asia after 1949; map the 38th Parallel in Korea and the 17th Parallel in Vietnam.",
+                "phase": "Phase 2: Asia Proxy Atlas Briefing (15 mins)",
                 "time": "15m",
                 "label": "Geopolitical Map Exposition",
-                "instruction": "Trace the shift of containment from Europe to Asia after 1949; map the 38th Parallel in Korea and the 17th Parallel in Vietnam."
+                "instruction": "Show why late-1949 Soviet A-bomb testing and Mao’s PRC victory globalised Cold War containment to the 38th Parallel (Korea) and 17th Parallel (Vietnam).",
+                "activity": "Show why late-1949 Soviet A-bomb testing and Mao’s PRC victory globalised Cold War containment to the 38th Parallel (Korea) and 17th Parallel (Vietnam)."
               },
               {
-                "phase": "Phase 3: Narrative Stages 1–3 & Sources A–B (17 mins)",
-                "activity": "Read Stages 1–3, complete Verso Spine Stages 1–3, and analyse NSC-68 (Source A) alongside Premier Zhou Enlai’s October 1950 warning (Source B).",
+                "phase": "Phase 3: Stages 1–3, Cornell Notes (pp. 20–21) & Sources A–B (17 mins)",
                 "time": "17m",
-                "label": "Narrative Stages 1–3 & Sources A–B",
-                "instruction": "Read Stages 1–3, complete Verso Spine Stages 1–3, and analyse NSC-68 (Source A) alongside Premier Zhou Enlai’s October 1950 warning (Source B)."
+                "label": "Cornell Notes (pp. 20–21) & Sources A–B",
+                "instruction": "Read Stages 1–3, complete Cornell notes on Workbook pp. 20–21 (right after the pp. 18–19 Centrefold), and compare Rev. Chang-Soon Lee’s oral history (Source A) with Zhou Enlai’s 1950 warning (Source B).",
+                "activity": "Read Stages 1–3, complete Cornell notes on Workbook pp. 20–21 (right after the pp. 18–19 Centrefold), and compare Rev. Chang-Soon Lee’s oral history (Source A) with Zhou Enlai’s 1950 warning (Source B)."
               },
               {
-                "phase": "Phase 4: Hinge Diagnostic Check (10 mins)",
-                "activity": "Check pupil distinction between a direct superpower war and a Proxy War.",
+                "phase": "Phase 4: Class Discussion Check (10 mins)",
                 "time": "10m",
-                "label": "Hinge Diagnostic Check",
-                "instruction": "Check pupil distinction between a direct superpower war and a Proxy War."
+                "label": "Class Discussion Check",
+                "instruction": "Check pupil distinction between direct superpower confrontation (Cuba/Berlin) and a ‘hot’ proxy war costing millions of Asian lives.",
+                "activity": "Check pupil distinction between direct superpower confrontation (Cuba/Berlin) and a ‘hot’ proxy war costing millions of Asian lives."
               }
-            ],
-            "title": "Lesson 1: NSC-68, The Domino Theory & The Korean War 1950–1953 (Stages 1–3) (50 mins)"
+            ]
           },
           "lesson_2": {
-            "focus": "Asymmetric Guerrilla Warfare in Vietnam & Proxy War Writing (Stages 4–5)",
+            "title": "Lesson 2: Vietnam Asymmetric War, Asia Map Lab (p. 22) & Narrative (p. 23) (50 mins)",
+            "focus": "Stages 4–5, Clash Organiser, Asia GIS Map & Dr Trâm’s Diary (p. 22) & Writing (p. 23)",
             "phases": [
               {
                 "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
-                "activity": "Retrieve Korean War 38th Parallel/DMZ, Domino Theory, and earlier Berlin/Cuba flashpoints.",
                 "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Retrieve Korean War 38th Parallel/DMZ, Domino Theory, and earlier Berlin/Cuba flashpoints."
+                "instruction": "2-minute Cornell fold check on pp. 20–21 covering NSC-68, Domino Theory, Inchon (1950), and the 38th Parallel DMZ.",
+                "activity": "2-minute Cornell fold check on pp. 20–21 covering NSC-68, Domino Theory, Inchon (1950), and the 38th Parallel DMZ."
               },
               {
-                "phase": "Phase 2: Stages 4–5 & Vietnam Primary Sources C–E (17 mins)",
-                "activity": "Read Stages 4–5 and interrogate medical evacuation photography (Source C), the Cu Chi \"Tunnel Rat\" photograph (Source D), and the Tet Offensive / Ho Chi Minh Trail map (Source E).",
-                "time": "17m",
-                "label": "Stages 4–5 & Vietnam Primary Sources C–E",
-                "instruction": "Read Stages 4–5 and interrogate medical evacuation photography (Source C), the Cu Chi \"Tunnel Rat\" photograph (Source D), and the Tet Offensive / Ho Chi Minh Trail map (Source E)."
+                "phase": "Phase 2: Stages 4–5, Clash Organiser & Sources C–E (12 mins)",
+                "time": "12m",
+                "label": "Stages 4–5 & Sources C–E",
+                "instruction": "Read Stages 4–5, inspect the Stage 4 Asymmetric Warfare Clash drawer, and analyse Dr Đặng Thùy Trâm’s bunker diary (Source C), Cu Chi tunnel warfare (Source D), and the Tet Offensive (Source E); complete p. 21 Vocab ticks.",
+                "activity": "Read Stages 4–5, inspect the Stage 4 Asymmetric Warfare Clash drawer, and analyse Dr Đặng Thùy Trâm’s bunker diary (Source C), Cu Chi tunnel warfare (Source D), and the Tet Offensive (Source E); complete p. 21 Vocab ticks."
               },
               {
-                "phase": "Phase 3: Workbook Extended Writing (20 mins)",
-                "activity": "Complete the Pupil Workbook tasks on the Korean War, Gulf of Tonkin (1964), US escalation in Vietnam (1964–68), and the importance of the Domino Theory.",
-                "time": "20m",
-                "label": "Workbook Extended Writing",
-                "instruction": "Complete the Pupil Workbook tasks on the Korean War, Gulf of Tonkin (1964), US escalation in Vietnam (1964–68), and the importance of the Domino Theory."
+                "phase": "Phase 3: Asia GIS Map & Source Cross-Check (p. 22) (12 mins)",
+                "time": "12m",
+                "label": "Thinking Lab (p. 22)",
+                "instruction": "Fill the Task 5A Asia map proof boxes on Workbook p. 22, highlight Eisenhower vs Dr Trâm’s contrasting voices in Task 5B, and write a 5-min defence in Task 5C.",
+                "activity": "Fill the Task 5A Asia map proof boxes on Workbook p. 22, highlight Eisenhower vs Dr Trâm’s contrasting voices in Task 5B, and write a 5-min defence in Task 5C."
               },
               {
-                "phase": "Phase 4: Exit Reflection (5 mins)",
-                "activity": "Compare why containment succeeded in holding South Korea in 1953 but failed to prevent the fall of Saigon in April 1975.",
-                "time": "5m",
-                "label": "Exit Reflection",
-                "instruction": "Compare why containment succeeded in holding South Korea in 1953 but failed to prevent the fall of Saigon in April 1975."
+                "phase": "Phase 4: Analytical Narrative Writing (p. 23) (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 23)",
+                "instruction": "Write the analytical narrative on Workbook p. 23 tracing how Domino Theory dragged superpowers into stalemates in Korea and Vietnam.",
+                "activity": "Write the analytical narrative on Workbook p. 23 tracing how Domino Theory dragged superpowers into stalemates in Korea and Vietnam."
               }
-            ],
-            "title": "Lesson 2: Asymmetric Guerrilla Warfare in Vietnam & Proxy War Writing (Stages 4–5) (50 mins)"
+            ]
           }
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Mao's 1949 victory, NSC-68, the Domino Theory, the Korean War (1950–53), and asymmetric guerrilla warfare in Vietnam (1954–1975) — Global Proxy Conflict & Consequence.",
@@ -11111,72 +11174,72 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "focus": "1961 Berlin Wall, Soviet Economic Strain & Gorbachev’s Reforms (Stages 1–3)",
+            "title": "Lesson 1: 1961 Berlin Wall, Soviet Strain & Gorbachev (Stages 1–3) (50 mins)",
+            "focus": "Checkpoint Charlie to Glasnost/Perestroika & Open Cornell Notes (pp. 24–25)",
             "phases": [
               {
                 "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
-                "activity": "Retrieve Berlin Blockade (1948–49), FRG vs GDR division, NATO/Warsaw Pact, and Proxy Wars in Korea and Vietnam.",
                 "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Retrieve Berlin Blockade (1948–49), FRG vs GDR division, NATO/Warsaw Pact, and Proxy Wars in Korea and Vietnam."
+                "instruction": "Retrieve Berlin Blockade (1948–49), FRG/GDR division, Domino Theory, Korea (1950–53), and Vietnam’s Cu Chi tunnels.",
+                "activity": "Retrieve Berlin Blockade (1948–49), FRG/GDR division, Domino Theory, Korea (1950–53), and Vietnam’s Cu Chi tunnels."
               },
               {
-                "phase": "Phase 2: Visual Comparison & Structural Explanation (15 mins)",
-                "activity": "Compare Berlin in 1948–49 with August 1961 (Sources A–B), then explain why the Soviet command economy stalled by the early 1980s (Source C).",
+                "phase": "Phase 2: Berlin Wall & Soviet Stagnation Framing (15 mins)",
                 "time": "15m",
-                "label": "Visual Comparison & Structural Explanation",
-                "instruction": "Compare Berlin in 1948–49 with August 1961 (Sources A–B), then explain why the Soviet command economy stalled by the early 1980s (Source C)."
+                "label": "Visual & Economic Framing",
+                "instruction": "Compare 1948 West Berlin blockade with 1961 Bernauer Straße wire & Checkpoint Charlie tanks (Sources A–B), then unpack Soviet economic stagnation and the Soviet–Afghan quagmire.",
+                "activity": "Compare 1948 West Berlin blockade with 1961 Bernauer Straße wire & Checkpoint Charlie tanks (Sources A–B), then unpack Soviet economic stagnation and the Soviet–Afghan quagmire."
               },
               {
-                "phase": "Phase 3: Narrative Stages 1–3 & Chronology Spine (17 mins)",
-                "activity": "Read Stages 1–3 and complete Verso Chronology Spine Stages 1–3, defining Glasnost, Perestroika, Satellite State, and Solidarity.",
+                "phase": "Phase 3: Stages 1–3, Cornell Notes (pp. 24–25) & Sources A–C (17 mins)",
                 "time": "17m",
-                "label": "Narrative Stages 1–3 & Chronology Spine",
-                "instruction": "Read Stages 1–3 and complete Verso Chronology Spine Stages 1–3, defining Glasnost, Perestroika, Satellite State, and Solidarity."
+                "label": "Cornell Notes (pp. 24–25) & Sources A–C",
+                "instruction": "Read Stages 1–3, record cues on Workbook pp. 24–25, and connect Sources A–B to Leipzig’s 1989 protest leaflet (Source C).",
+                "activity": "Read Stages 1–3, record cues on Workbook pp. 24–25, and connect Sources A–B to Leipzig’s 1989 protest leaflet (Source C)."
               },
               {
-                "phase": "Phase 4: Hinge Check (10 mins)",
-                "activity": "Mini-whiteboard check: Did Gorbachev intend Glasnost and Perestroika to destroy communism or to save and modernise it?",
+                "phase": "Phase 4: Class Discussion Check (10 mins)",
                 "time": "10m",
-                "label": "Hinge Check",
-                "instruction": "Mini-whiteboard check: Did Gorbachev intend Glasnost and Perestroika to destroy communism or to save and modernise it?"
+                "label": "Class Discussion Check",
+                "instruction": "Mini-whiteboard check: Did Mikhail Gorbachev introduce Glasnost and Perestroika to end communism or to rescue and reform the USSR?",
+                "activity": "Mini-whiteboard check: Did Mikhail Gorbachev introduce Glasnost and Perestroika to end communism or to rescue and reform the USSR?"
               }
-            ],
-            "title": "Lesson 1: 1961 Berlin Wall, Soviet Economic Strain & Gorbachev’s Reforms (Stages 1–3) (50 mins)"
+            ]
           },
           "lesson_2": {
-            "focus": "9 November 1989, Velvet Revolutions & Dissolution of the USSR (Stages 4–5)",
+            "title": "Lesson 2: 9 Nov 1989, Priority Pyramid (p. 26) & Collapse Essay (p. 27) (50 mins)",
+            "focus": "Stages 4–5, Priority Pyramid (p. 26, Live Lab WALL) & Collapse Evaluation (p. 27)",
             "phases": [
               {
                 "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
-                "activity": "Retrieve August 1961 Wall construction, Glasnost vs Perestroika, and earlier Cold War summits.",
                 "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Retrieve August 1961 Wall construction, Glasnost vs Perestroika, and earlier Cold War summits."
+                "instruction": "2-minute Cornell fold check on pp. 24–25 covering 1961 refugee flight, Glasnost, Perestroika, and the Sinatra Doctrine.",
+                "activity": "2-minute Cornell fold check on pp. 24–25 covering 1961 refugee flight, Glasnost, Perestroika, and the Sinatra Doctrine."
               },
               {
-                "phase": "Phase 2: Stages 4–5 & Turning-Point Sources D–E (17 mins)",
-                "activity": "Read Stages 4–5 and examine Schabowski’s 9 November 1989 press conference (Source D) alongside Gorbachev’s 25 December 1991 Kremlin farewell address (Source E).",
-                "time": "17m",
-                "label": "Stages 4–5 & Turning-Point Sources D–E",
-                "instruction": "Read Stages 4–5 and examine Schabowski’s 9 November 1989 press conference (Source D) alongside Gorbachev’s 25 December 1991 Kremlin farewell address (Source E)."
+                "phase": "Phase 2: Stages 4–5 & Sources D–E (12 mins)",
+                "time": "12m",
+                "label": "Stages 4–5 & Sources D–E",
+                "instruction": "Read Stages 4–5 on Solidarity, Leipzig, Schabowski’s 9 November 1989 slip (Source D), and Gorbachev’s December 1991 resignation (Source E); complete p. 25 Vocab ticks.",
+                "activity": "Read Stages 4–5 on Solidarity, Leipzig, Schabowski’s 9 November 1989 slip (Source D), and Gorbachev’s December 1991 resignation (Source E); complete p. 25 Vocab ticks."
               },
               {
-                "phase": "Phase 3: Workbook Narrative & Importance Writing (20 mins)",
-                "activity": "Write the 3-paragraph chronological narrative of the collapse of Soviet control in Eastern Europe (1988–90) and explain the importance of the Reagan–Gorbachev summits (1985–88).",
-                "time": "20m",
-                "label": "Workbook Narrative & Importance Writing",
-                "instruction": "Write the 3-paragraph chronological narrative of the collapse of Soviet control in Eastern Europe (1988–90) and explain the importance of the Reagan–Gorbachev summits (1985–88)."
+                "phase": "Phase 3: USSR Collapse Priority Pyramid (p. 26 • Room WALL) (12 mins)",
+                "time": "12m",
+                "label": "Thinking Lab (p. 26 • Room WALL)",
+                "instruction": "Rank the six collapse drivers into your 3-tier Priority Pyramid on Workbook p. 26 (Live Lab WALL) and justify your #1 peak cause in 5 mins.",
+                "activity": "Rank the six collapse drivers into your 3-tier Priority Pyramid on Workbook p. 26 (Live Lab WALL) and justify your #1 peak cause in 5 mins."
               },
               {
-                "phase": "Phase 4: Plenary Synthesis (5 mins)",
-                "activity": "Weigh structural economic weakness, Gorbachev’s choices, Reagan’s pressure, and Eastern European people power.",
-                "time": "5m",
-                "label": "Plenary Synthesis",
-                "instruction": "Weigh structural economic weakness, Gorbachev’s choices, Reagan’s pressure, and Eastern European people power."
+                "phase": "Phase 4: Evaluation Essay (p. 27) & Mind-Map Spine Preview (18 mins)",
+                "time": "18m",
+                "label": "Extended Writing (p. 27)",
+                "instruction": "Write the balanced ‘How far do you agree?’ essay on Workbook p. 27 weighing Gorbachev’s reforms against Solidarity, Leipzig protesters, Reagan’s SDI pressure, and economic stagnation.",
+                "activity": "Write the balanced ‘How far do you agree?’ essay on Workbook p. 27 weighing Gorbachev’s reforms against Solidarity, Leipzig protesters, Reagan’s SDI pressure, and economic stagnation."
               }
-            ],
-            "title": "Lesson 2: 9 November 1989, Velvet Revolutions & Dissolution of the USSR (Stages 4–5) (50 mins)"
+            ]
           }
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): The 1961 Berlin Wall, Soviet economic stagnation & Afghanistan (1979–89), Gorbachev's Glasnost, Perestroika & 'Sinatra Doctrine', 9 November 1989, and the 1991 dissolution of the USSR — Causation & Consequence.",
@@ -12838,72 +12901,72 @@ export default {
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
           "lesson_1": {
-            "focus": "European Deterrence vs Global Proxy Bloodshed & Covert Warfare (Stages 1–3)",
+            "title": "Lesson 1: ‘Long Peace’ vs ‘Global Cold War’ (Stages 1–3) (50 mins)",
+            "focus": "Nuclear Civil Defence, Global Proxy Costs & Open Cornell Notes (pp. 28–29)",
             "phases": [
               {
                 "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
-                "activity": "Synoptic retrieval across Enquiries 1–6: Berlin Airlift (1948–49), Cuban Missile Crisis (1962), Korea/Vietnam proxy wars, and the Fall of the Berlin Wall (1989).",
                 "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Synoptic retrieval across Enquiries 1–6: Berlin Airlift (1948–49), Cuban Missile Crisis (1962), Korea/Vietnam proxy wars, and the Fall of the Berlin Wall (1989)."
+                "instruction": "Synoptic retrieval across Enquiries 1–6: Yalta/Potsdam (1945), Berlin Airlift (1948–49), Cuba (1962), Vietnam (1964–75), and 9 Nov 1989.",
+                "activity": "Synoptic retrieval across Enquiries 1–6: Yalta/Potsdam (1945), Berlin Airlift (1948–49), Cuba (1962), Vietnam (1964–75), and 9 Nov 1989."
               },
               {
-                "phase": "Phase 2: Historical Framing (15 mins)",
-                "activity": "Introduce the Traditional European \"Long Peace\" view versus the Modern Global Cold War view (Odd Arne Westad), mapping Cold War interventions across four continents.",
+                "phase": "Phase 2: Historiography Framing (Gaddis vs Westad) (15 mins)",
                 "time": "15m",
-                "label": "Historical Framing",
-                "instruction": "Introduce the Traditional European \"Long Peace\" view versus the Modern Global Cold War view (Odd Arne Westad), mapping Cold War interventions across four continents."
+                "label": "Historiography Framing",
+                "instruction": "Contrast John Lewis Gaddis’s European ‘Long Peace’ interpretation against Odd Arne Westad’s ‘Global Cold War’ view counting 20 million casualties across Asia, Africa, and Latin America.",
+                "activity": "Contrast John Lewis Gaddis’s European ‘Long Peace’ interpretation against Odd Arne Westad’s ‘Global Cold War’ view counting 20 million casualties across Asia, Africa, and Latin America."
               },
               {
-                "phase": "Phase 3: Narrative Stages 1–3 & Nuclear Civil Defence Sources A–C (17 mins)",
-                "activity": "Read Stages 1–3, complete Verso Spine Stages 1–3, and interrogate Castle Bravo (Source A), \"Protect and Survive\" (Source B), and the York Cold War Bunker (Source C).",
+                "phase": "Phase 3: Stages 1–3, Cornell Notes (pp. 28–29) & Sources A–C (17 mins)",
                 "time": "17m",
-                "label": "Narrative Stages 1–3 & Nuclear Civil Defence Sources A–C",
-                "instruction": "Read Stages 1–3, complete Verso Spine Stages 1–3, and interrogate Castle Bravo (Source A), \"Protect and Survive\" (Source B), and the York Cold War Bunker (Source C)."
+                "label": "Cornell Notes (pp. 28–29) & Sources A–C",
+                "instruction": "Read Stages 1–3, record cues on pp. 28–29, and interrogate Castle Bravo (Source A), Protect and Survive (Source B), and the Marshallese UN petition (Source C).",
+                "activity": "Read Stages 1–3, record cues on pp. 28–29, and interrogate Castle Bravo (Source A), Protect and Survive (Source B), and the Marshallese UN petition (Source C)."
               },
               {
-                "phase": "Phase 4: Hinge Diagnostic Check (10 mins)",
-                "activity": "Mini-whiteboard spectrum line: From 1 (completely cold) to 10 (global hot war), place the conflict and justify with two dated examples.",
+                "phase": "Phase 4: Class Discussion Check (10 mins)",
                 "time": "10m",
-                "label": "Hinge Diagnostic Check",
-                "instruction": "Mini-whiteboard spectrum line: From 1 (completely cold) to 10 (global hot war), place the conflict and justify with two dated examples."
+                "label": "Class Discussion Check",
+                "instruction": "Spectrum line on mini-whiteboards: Score 0–10 whether nuclear deterrence kept Europe safe or export of proxy conflict made the era globally violent.",
+                "activity": "Spectrum line on mini-whiteboards: Score 0–10 whether nuclear deterrence kept Europe safe or export of proxy conflict made the era globally violent."
               }
-            ],
-            "title": "Lesson 1: European Deterrence vs Global Proxy Bloodshed & Covert Warfare (Stages 1–3) (50 mins)"
+            ]
           },
           "lesson_2": {
-            "focus": "Space Race, Détente & Synoptic Cold War Writing (Stages 4–5)",
+            "title": "Lesson 2: Historiography Spectrum (p. 30), Capstone Essay (p. 31) & Spine (pp. 32–36) (50 mins)",
+            "focus": "Stages 4–5, Gaddis vs Westad Spectrum (p. 30), Capstone Essay (p. 31) & Mind-Map Spine (pp. 32–36)",
             "phases": [
               {
                 "phase": "Phase 1: Spaced Retrieval Starter (8 mins)",
-                "activity": "Retrieve key Cold War turning points (1945, 1948–49, 1950–53, 1961, 1962, 1979, 1989, 1991) and core vocabulary (Détente, Arms Race, Bipolar World).",
                 "time": "8m",
                 "label": "Spaced Retrieval Starter",
-                "instruction": "Retrieve key Cold War turning points (1945, 1948–49, 1950–53, 1961, 1962, 1979, 1989, 1991) and core vocabulary (Détente, Arms Race, Bipolar World)."
+                "instruction": "2-minute Cornell fold check on pp. 28–29 covering MAD, Castle Bravo (1954), SALT I (1972), and the INF Treaty (1987).",
+                "activity": "2-minute Cornell fold check on pp. 28–29 covering MAD, Castle Bravo (1954), SALT I (1972), and the INF Treaty (1987)."
               },
               {
-                "phase": "Phase 2: Stages 4–5 & Sources D–E (15 mins)",
-                "activity": "Read Stages 4–5 and analyse Apollo 11 lunar propaganda (Source D) alongside the Global Cold War map (Source E).",
-                "time": "15m",
+                "phase": "Phase 2: Stages 4–5 & Sources D–E (10 mins)",
+                "time": "10m",
                 "label": "Stages 4–5 & Sources D–E",
-                "instruction": "Read Stages 4–5 and analyse Apollo 11 lunar propaganda (Source D) alongside the Global Cold War map (Source E)."
+                "instruction": "Read Stages 4–5 on the Space Race, Détente, and Cold War legacies; analyse Buzz Aldrin on the Moon (Source D) alongside Patrice Lumumba in Congo 1960 (Source E), completing p. 29 Vocab ticks.",
+                "activity": "Read Stages 4–5 on the Space Race, Détente, and Cold War legacies; analyse Buzz Aldrin on the Moon (Source D) alongside Patrice Lumumba in Congo 1960 (Source E), completing p. 29 Vocab ticks."
               },
               {
-                "phase": "Phase 3: Synoptic Extended Writing (22 mins)",
-                "activity": "Complete the Recto Pupil Workbook tasks explaining consequences of the 1961 Berlin Wall and 1991 Soviet dissolution, plus extended explanations on 1970s Détente and global proxy wars.",
-                "time": "22m",
-                "label": "Synoptic Extended Writing",
-                "instruction": "Complete the Recto Pupil Workbook tasks explaining consequences of the 1961 Berlin Wall and 1991 Soviet dissolution, plus extended explanations on 1970s Détente and global proxy wars."
+                "phase": "Phase 3: Historiography Spectrum (p. 30) (12 mins)",
+                "time": "12m",
+                "label": "Thinking Lab (p. 30)",
+                "instruction": "Compare Gaddis vs Westad on Workbook p. 30, score Clues [1]–[6] from 0 to 10, plot [G], [W], and your [X] on the scale, and write a 5-min defence in Task 7B.",
+                "activity": "Compare Gaddis vs Westad on Workbook p. 30, score Clues [1]–[6] from 0 to 10, plot [G], [W], and your [X] on the scale, and write a 5-min defence in Task 7B."
               },
               {
-                "phase": "Phase 4: Unit Capstone Review (5 mins)",
-                "activity": "Final synoptic class reflection connecting 1945–1991 Cold War legacies to the post-1991 world.",
-                "time": "5m",
-                "label": "Unit Capstone Review",
-                "instruction": "Final synoptic class reflection connecting 1945–1991 Cold War legacies to the post-1991 world."
+                "phase": "Phase 4: Capstone Essay (p. 31), Spine (pp. 32–33) & DIRT Back Cover (p. 36) (20 mins)",
+                "time": "20m",
+                "label": "Capstone Essay (p. 31) & Unit Synthesis",
+                "instruction": "Write the capstone essay on Workbook p. 31 using at least two numbered spectrum clues, then log unit synthesis nodes on Mind-Map Spine pp. 32–33 (revision notes pp. 34–35) and complete Back Cover p. 36 DIRT reflection.",
+                "activity": "Write the capstone essay on Workbook p. 31 using at least two numbered spectrum clues, then log unit synthesis nodes on Mind-Map Spine pp. 32–33 (revision notes pp. 34–35) and complete Back Cover p. 36 DIRT reflection."
               }
-            ],
-            "title": "Lesson 2: Space Race, Détente & Synoptic Cold War Writing (Stages 4–5) (50 mins)"
+            ]
           }
         },
         "curriculum_link": "KS3 National Curriculum (Challenges 1901–Present): Synoptic reassessment of 1945–1991 — Eurocentric 'Long Peace' vs Global South proxy bloodshed, CIA/KGB covert action, the Space Race, civil defence, and MAD.",

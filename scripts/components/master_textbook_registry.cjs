@@ -567,11 +567,12 @@ const TEXTBOOK_UNIT_REGISTRY = {
 
   cold_war: {
     unitId: 'cold_war',
-    template: '16p_spreads',
+    template: '20p_7spreads',
+    includeAssessmentLessons: true,
     seriesKicker: 'KEY STAGE 3 / GCSE BRIDGE · YEAR 9 CLASSROOM TEXTBOOK',
     unitKicker: 'YEAR 9 HISTORY · SUPERPOWER RELATIONS & THE COLD WAR (1945–1991)',
     coverTitle: 'The Cold War',
-    coverSubtitle: 'Ideological Clash, Iron Curtain, Cuban Brinkmanship, Proxy Wars & Soviet Collapse',
+    coverSubtitle: 'Ideological Clash, Iron Curtain, Cuban Brinkmanship, Proxy Wars, Soviet Collapse & Synoptic Verdict',
     period: '1945–1991',
     accent: '#0f766e',
     accentDark: '#115e59',
