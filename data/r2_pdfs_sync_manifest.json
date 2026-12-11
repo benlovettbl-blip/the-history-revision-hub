@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-11T00:28:03.786Z",
+  "updatedAt": "2026-12-11T00:39:35.608Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "dda4c851576d8c4e555340f67c0f014ea17bffae85bcc24b65c181dcb4df8279",
@@ -4820,53 +4820,53 @@
       "uploadedAt": "2026-12-09T23:55:02.896Z"
     },
     "pdfs/ks2_ancient_egypt_pupil_workbook_spine.pdf": {
-      "sha256": "591b48ef6d95b828e9579fae6904dfb9feb120d3d5ebe213bd086f66b2b4fac1",
-      "md5": "5d8545bddc4fc5388b9f2cabd37e1d0d",
-      "bytes": 2002559,
-      "mtimeMs": 1796058867838,
-      "uploadedAt": "2026-12-09T23:55:02.982Z"
+      "sha256": "1e94439db3710662646460c8032f71b9100a01db32effe5fdc56e173ccd6a577",
+      "md5": "2a967dedd93c80be307fda45acf8305f",
+      "bytes": 2004745,
+      "mtimeMs": 1796949351134,
+      "uploadedAt": "2026-12-11T00:39:33.413Z"
     },
     "pdfs/ks2_ancient_egypt_retrieval_answer_key.pdf": {
-      "sha256": "58a08317b1070f75dae1c7d569fa5f003a8891eef85b3b985bd71912435d6c73",
-      "md5": "92359ea3f393a72948ea674aa6e010f6",
-      "bytes": 364738,
-      "mtimeMs": 1796858442547,
-      "uploadedAt": "2026-12-09T23:55:03.136Z"
+      "sha256": "e626efddfd1750be050715c45e37f90b79dcc3617a7b5ab4079154883cdbbc29",
+      "md5": "7c9d85510e3edba9437aeb77f0ce7802",
+      "bytes": 364468,
+      "mtimeMs": 1796949401224,
+      "uploadedAt": "2026-12-11T00:39:33.399Z"
     },
     "pdfs/ks2_ancient_egypt_scheme_of_work.pdf": {
-      "sha256": "6c76577e8e07217e1d56a2a787250e36a66bc83dc2cd78bdbadf83a84f7f478c",
-      "md5": "65ed0f3a0dd70cf5ef6ccec2e0280dfb",
-      "bytes": 636627,
-      "mtimeMs": 1796058867846,
-      "uploadedAt": "2026-12-09T23:55:03.162Z"
+      "sha256": "d226ec8988d09f3d16e51143c02098a38aef91f9d36919c200dbbf55cadb47c6",
+      "md5": "54559ca5ac0f20124eacb6ddbba39c70",
+      "bytes": 636355,
+      "mtimeMs": 1796949366104,
+      "uploadedAt": "2026-12-11T00:39:33.632Z"
     },
     "pdfs/ks2_ancient_egypt_textbook.pdf": {
-      "sha256": "85cdfd7d439dec0a16aa43d1ca9901f54b7ef6d75172c20c4e852f4c322588fa",
-      "md5": "4baad46289a8e65297f41bdc7b171c0a",
-      "bytes": 1279194,
-      "mtimeMs": 1796058867854,
-      "uploadedAt": "2026-12-09T23:55:03.183Z"
+      "sha256": "bfa22635fc4ff4098b835ebe1113959042b2b9d25b794b090c83ec858c8edd33",
+      "md5": "08ce047228bef4b018893c06578088b6",
+      "bytes": 1899630,
+      "mtimeMs": 1796949355770,
+      "uploadedAt": "2026-12-11T00:39:33.532Z"
     },
     "pdfs/ks2_ancient_egypt_pupil_workbook.pdf": {
-      "sha256": "c56c060994e11ade6e8586da0c54d00e514a946c13a408410ee58080dbb2c5e0",
-      "md5": "bdfb192a592ca57797939c3a7264e560",
-      "bytes": 4756780,
-      "mtimeMs": 1796058867824,
-      "uploadedAt": "2026-12-09T23:55:03.195Z"
+      "sha256": "0732080e6ab291de0966ea952c40df5d1802998d4bc27d7cab5e74dd2698847d",
+      "md5": "7ca1729e99a98115d8b88e3beb47bddc",
+      "bytes": 4448165,
+      "mtimeMs": 1796949365546,
+      "uploadedAt": "2026-12-11T00:39:33.596Z"
     },
     "pdfs/ks2_ancient_egypt_retrieval_companion.pdf": {
-      "sha256": "252b4f5124bb36689834d5929705748c749d756fe7921b117878cb3cf3af983e",
-      "md5": "c5dffc7dcba9d7922bde48e6f9ba76ea",
-      "bytes": 700579,
-      "mtimeMs": 1796858440840,
-      "uploadedAt": "2026-12-09T23:55:03.236Z"
+      "sha256": "b42d9bb1910a0a51fe75674c3b123ed814b68b8c5dfcec8c462de0a81fabfcf3",
+      "md5": "30eb69570b00c9eca89359c2a0592b5f",
+      "bytes": 717767,
+      "mtimeMs": 1796949399929,
+      "uploadedAt": "2026-12-11T00:39:33.382Z"
     },
     "pdfs/ks2_ancient_egypt/ks2_ancient_egypt_pupil_workbook_spine.pdf": {
-      "sha256": "591b48ef6d95b828e9579fae6904dfb9feb120d3d5ebe213bd086f66b2b4fac1",
-      "md5": "5d8545bddc4fc5388b9f2cabd37e1d0d",
-      "bytes": 2002559,
-      "mtimeMs": 1796058867618,
-      "uploadedAt": "2026-12-09T23:55:03.271Z"
+      "sha256": "1e94439db3710662646460c8032f71b9100a01db32effe5fdc56e173ccd6a577",
+      "md5": "2a967dedd93c80be307fda45acf8305f",
+      "bytes": 2004745,
+      "mtimeMs": 1796949351134,
+      "uploadedAt": "2026-12-11T00:39:33.609Z"
     },
     "pdfs/ks2_ancient_egypt/ks2_ancient_egypt_Guided_Quick_Story_Pack.pdf": {
       "sha256": "9460a263666ccd20f995bc0f73764a2aded32e49c51a6dcc3e3d3d6cec6a4c2a",
@@ -4876,81 +4876,81 @@
       "uploadedAt": "2026-12-09T23:55:03.311Z"
     },
     "pdfs/ks2_ancient_egypt/ks2_ancient_egypt_scheme_of_work.pdf": {
-      "sha256": "6c76577e8e07217e1d56a2a787250e36a66bc83dc2cd78bdbadf83a84f7f478c",
-      "md5": "65ed0f3a0dd70cf5ef6ccec2e0280dfb",
-      "bytes": 636627,
-      "mtimeMs": 1796058867652,
-      "uploadedAt": "2026-12-09T23:55:03.356Z"
+      "sha256": "d226ec8988d09f3d16e51143c02098a38aef91f9d36919c200dbbf55cadb47c6",
+      "md5": "54559ca5ac0f20124eacb6ddbba39c70",
+      "bytes": 636355,
+      "mtimeMs": 1796949366104,
+      "uploadedAt": "2026-12-11T00:39:33.576Z"
     },
     "pdfs/ks2_ancient_egypt/ks2_ancient_egypt_quiz_pack.pdf": {
-      "sha256": "252b4f5124bb36689834d5929705748c749d756fe7921b117878cb3cf3af983e",
-      "md5": "c5dffc7dcba9d7922bde48e6f9ba76ea",
-      "bytes": 700579,
-      "mtimeMs": 1796858440840,
-      "uploadedAt": "2026-12-09T23:55:03.383Z"
+      "sha256": "b42d9bb1910a0a51fe75674c3b123ed814b68b8c5dfcec8c462de0a81fabfcf3",
+      "md5": "30eb69570b00c9eca89359c2a0592b5f",
+      "bytes": 717767,
+      "mtimeMs": 1796949399929,
+      "uploadedAt": "2026-12-11T00:39:33.652Z"
     },
     "pdfs/ks2_ancient_egypt/ks2_ancient_egypt_source_bibliography.pdf": {
-      "sha256": "63240c8913535891334391c848877f85070b4f5da10c89de84f22812e953f34a",
-      "md5": "8d5758bb4ec87f3e8b3b70d6ced23329",
+      "sha256": "58aa8ec63b7f025435b18e8258c7d25107191876912da4e4995f195df9491cb0",
+      "md5": "1949d0d91268a9866651524f454ab828",
       "bytes": 192555,
-      "mtimeMs": 1796058867656,
-      "uploadedAt": "2026-12-09T23:55:03.411Z"
+      "mtimeMs": 1796949366308,
+      "uploadedAt": "2026-12-11T00:39:33.563Z"
     },
     "pdfs/ks2_ancient_egypt/ks2_ancient_egypt_pupil_workbook.pdf": {
-      "sha256": "c56c060994e11ade6e8586da0c54d00e514a946c13a408410ee58080dbb2c5e0",
-      "md5": "bdfb192a592ca57797939c3a7264e560",
-      "bytes": 4756780,
-      "mtimeMs": 1796058867523,
-      "uploadedAt": "2026-12-09T23:55:03.440Z"
+      "sha256": "0732080e6ab291de0966ea952c40df5d1802998d4bc27d7cab5e74dd2698847d",
+      "md5": "7ca1729e99a98115d8b88e3beb47bddc",
+      "bytes": 4448165,
+      "mtimeMs": 1796949365548,
+      "uploadedAt": "2026-12-11T00:39:33.497Z"
     },
     "pdfs/ks2_ancient_egypt/ks2_ancient_egypt_textbook.pdf": {
-      "sha256": "85cdfd7d439dec0a16aa43d1ca9901f54b7ef6d75172c20c4e852f4c322588fa",
-      "md5": "4baad46289a8e65297f41bdc7b171c0a",
-      "bytes": 1279194,
-      "mtimeMs": 1796058867686,
-      "uploadedAt": "2026-12-09T23:55:03.523Z"
+      "sha256": "bfa22635fc4ff4098b835ebe1113959042b2b9d25b794b090c83ec858c8edd33",
+      "md5": "08ce047228bef4b018893c06578088b6",
+      "bytes": 1899630,
+      "mtimeMs": 1796949355771,
+      "uploadedAt": "2026-12-11T00:39:33.702Z"
     },
     "pdfs/ks2_ancient_egypt/lesson_02_giza_pyramids_sphinx_worksheet.pdf": {
-      "sha256": "dc935c4ac9b2f2adabb79327b74ec0b2f4d088a62f602142a8391ae4a0ea587f",
-      "md5": "1d59a8710655fd1b2b1034ec7b701845",
-      "bytes": 887882,
-      "mtimeMs": 1796216428336,
-      "uploadedAt": "2026-12-09T23:55:03.585Z"
+      "sha256": "2cda42625cd2cc3aa440069291298a3b53c960b8eaf7118bca4a2817ff7425ff",
+      "md5": "a9c73c53f5f4a4c73cbd8dd1cbcb78dd",
+      "bytes": 888895,
+      "mtimeMs": 1796949358786,
+      "uploadedAt": "2026-12-11T00:39:33.769Z"
     },
     "pdfs/ks2_ancient_egypt/lesson_01_nile_cradles_worksheet.pdf": {
-      "sha256": "c35025c4153209c8a0930971f2c9ec27a53f6db963141041f67e2a2ead86c81e",
-      "md5": "b501b4b2f447c695af8e0e502e7d8ad8",
-      "bytes": 985750,
-      "mtimeMs": 1796216427104,
-      "uploadedAt": "2026-12-09T23:55:03.784Z"
+      "sha256": "cc605d71b51a767d8fe4201bdf93c390f7d14b95f720bdee19f30ecda17134c5",
+      "md5": "61c425370b37ecf48e8497e043587693",
+      "bytes": 985925,
+      "mtimeMs": 1796949357433,
+      "uploadedAt": "2026-12-11T00:39:33.763Z"
     },
     "pdfs/ks2_ancient_egypt/lesson_03_scribes_hieroglyphs_rosetta_worksheet.pdf": {
-      "sha256": "8102d7271b3c1e6b290dea60ab3ea6fbfa1c746afc5c5a64dc5d451486e5ab3a",
-      "md5": "fe8286876180a9178f65c6a3929032a2",
-      "bytes": 1218795,
-      "mtimeMs": 1796216429672,
-      "uploadedAt": "2026-12-09T23:55:03.806Z"
+      "sha256": "e04630690c6df61c0976a3a2089edaa964050889f62a94d1031f4a2a54ade581",
+      "md5": "4ef8c61f3d461f986cdc76f7e3659956",
+      "bytes": 1219008,
+      "mtimeMs": 1796949360047,
+      "uploadedAt": "2026-12-11T00:39:33.780Z"
     },
     "pdfs/ks2_ancient_egypt/lesson_05_hatshepsut_ramesses_pharaohs_worksheet.pdf": {
-      "sha256": "20cc4926013735676f7404051a4f5a457fa46c705a044774e02431fa1a87af63",
-      "md5": "36910ae838420cd97fbc0bd3c68e9f43",
-      "bytes": 983688,
-      "mtimeMs": 1796216432159,
-      "uploadedAt": "2026-12-09T23:55:03.840Z"
+      "sha256": "010ead88161c020afd299886114c5bbec1226e802ee5f1857795d9df0090da9d",
+      "md5": "5d84b13278d1d2d9d9e2c3a8d8f66f77",
+      "bytes": 983633,
+      "mtimeMs": 1796949362612,
+      "uploadedAt": "2026-12-11T00:39:33.816Z"
     },
     "pdfs/ks2_ancient_egypt/lesson_04_gods_mummies_afterlife_worksheet.pdf": {
-      "sha256": "bb297a06a21f7e992d2b113f333fc695678e2b778ff3d6863f4959ad55838e23",
-      "md5": "28599fb3eef9428be4775160e236b7cb",
-      "bytes": 745242,
-      "mtimeMs": 1796216430898,
-      "uploadedAt": "2026-12-09T23:55:03.870Z"
+      "sha256": "8ae61de52c94ceed44f7899343b2f9d8bc4709c7328f7e3825423ab5911c8e46",
+      "md5": "c185cabe83639989181de672408798d2",
+      "bytes": 747276,
+      "mtimeMs": 1796949361366,
+      "uploadedAt": "2026-12-11T00:39:33.785Z"
     },
     "pdfs/ks2_ancient_egypt/lesson_06_tutankhamun_cleopatra_worksheet.pdf": {
-      "sha256": "76988982c0703ad01bf9e674a5914415ca63bb38df4fe9e94429d5dad4888b74",
-      "md5": "d10cedf3e2c717cc797ad63a13129769",
-      "bytes": 1150596,
-      "mtimeMs": 1796216433401,
-      "uploadedAt": "2026-12-09T23:55:03.928Z"
+      "sha256": "f656d062e31f5baccf26109135e97fae06c730c786f78eff1311d21b2be4a126",
+      "md5": "002e497ba0a642d41ba9ecd7b06fe0e3",
+      "bytes": 1151310,
+      "mtimeMs": 1796949363856,
+      "uploadedAt": "2026-12-11T00:39:33.853Z"
     },
     "pdfs/ks2_ancient_greece_literary_companion.pdf": {
       "sha256": "383bfd5a6279099fd3fd5949e9b680a16f70e6c01e9e8614a6b18c2366bbaad8",
@@ -4960,53 +4960,53 @@
       "uploadedAt": "2026-12-09T23:55:04.186Z"
     },
     "pdfs/ks2_ancient_greece_pupil_workbook_spine.pdf": {
-      "sha256": "b76136c6d10f258d043007fa79d1734c0fe0239fae7e835c128a80a16baa36b1",
-      "md5": "d661b60c6f17b429eb02826dfcb92661",
-      "bytes": 2041744,
-      "mtimeMs": 1796058868356,
-      "uploadedAt": "2026-12-09T23:55:04.263Z"
+      "sha256": "3ba3ba5e3bf21f1512bb51f48b1674428771f5fee3a64485815b924879342cc6",
+      "md5": "8a61d52fca190225c40685b8720b434c",
+      "bytes": 2043981,
+      "mtimeMs": 1796949416059,
+      "uploadedAt": "2026-12-11T00:39:33.923Z"
     },
     "pdfs/ks2_ancient_greece_retrieval_answer_key.pdf": {
-      "sha256": "3ecedbde659d65d1bc9b189bd55943dc98b521996d0bc97d95d3112219d80a26",
-      "md5": "bb2653c3c3f8173640fe696653968b0a",
-      "bytes": 307140,
-      "mtimeMs": 1796858446412,
-      "uploadedAt": "2026-12-09T23:55:04.511Z"
+      "sha256": "2b29e140b0ad296548b473776b4f53d87e0f5570165849b57347916c1091c004",
+      "md5": "30ea89ee4b9c2e684cd8083744849852",
+      "bytes": 307736,
+      "mtimeMs": 1796949472623,
+      "uploadedAt": "2026-12-11T00:39:33.941Z"
     },
     "pdfs/ks2_ancient_greece_scheme_of_work.pdf": {
-      "sha256": "7ebc7d7bb6c25963a7089592f02fa314ea9b608429b4a4869f8f61cc63e3acfa",
-      "md5": "05b9ce0d097375c8bf36b843dfd77a9c",
+      "sha256": "b89300e017fc644615de4c3c12e71cf2a696f7fad5e06f4d1f90552c1a1d12f6",
+      "md5": "482a744ccd34f3fd13aea6d5e1b9820e",
       "bytes": 626795,
-      "mtimeMs": 1796058868369,
-      "uploadedAt": "2026-12-09T23:55:04.534Z"
+      "mtimeMs": 1796949436879,
+      "uploadedAt": "2026-12-11T00:39:34.479Z"
     },
     "pdfs/ks2_ancient_greece_pupil_workbook.pdf": {
-      "sha256": "b859c91e4ae05cba0b6c2b76699a4431f4e54ef94bf14885aa1df77d38909fe2",
-      "md5": "8e41f4c650032d7f1dba09b5608a30d9",
-      "bytes": 6294796,
-      "mtimeMs": 1796058868341,
-      "uploadedAt": "2026-12-09T23:55:04.566Z"
+      "sha256": "757cc54af92e4ea8b42092befc2afad9c9fbe2ef3c3b6c6a21aabeff9e06c2ed",
+      "md5": "b80460df155eebde7a04ffa168d0f1c8",
+      "bytes": 4130601,
+      "mtimeMs": 1796949436145,
+      "uploadedAt": "2026-12-11T00:39:34.185Z"
     },
     "pdfs/ks2_ancient_greece_retrieval_companion.pdf": {
-      "sha256": "288f4af02bd3634aeaa56a890e723bf95501459809417fce1534cf79e26f3313",
-      "md5": "87f2ebb228e0df01251e9e35fd40e356",
+      "sha256": "5e6d135e1cfdc9b99722894b5476413c63abe7e77e7a6837ce0c432109e467c3",
+      "md5": "76c6c20798e69b4d5107bb33bc6017ed",
       "bytes": 712987,
-      "mtimeMs": 1796858444834,
-      "uploadedAt": "2026-12-09T23:55:04.583Z"
+      "mtimeMs": 1796949471442,
+      "uploadedAt": "2026-12-11T00:39:34.172Z"
     },
     "pdfs/ks2_ancient_greece_textbook.pdf": {
-      "sha256": "93314cd723be93328b01f555ee23e1290df3f6f8d2c17ca5bf9344d99c94ec84",
-      "md5": "e90a657cc578592dafb59663cbc496a1",
-      "bytes": 2025330,
-      "mtimeMs": 1796058868376,
-      "uploadedAt": "2026-12-09T23:55:04.708Z"
+      "sha256": "7063ee171009a18d233aab8005e2df7dcd0f4e63e1f70edc6fcbf827c0940aa9",
+      "md5": "e52a066685e9b7e692bbb6f107ee4054",
+      "bytes": 2020337,
+      "mtimeMs": 1796949425982,
+      "uploadedAt": "2026-12-11T00:39:34.231Z"
     },
     "pdfs/ks2_ancient_greece/ks2_ancient_greece_pupil_workbook_spine.pdf": {
-      "sha256": "b76136c6d10f258d043007fa79d1734c0fe0239fae7e835c128a80a16baa36b1",
-      "md5": "d661b60c6f17b429eb02826dfcb92661",
-      "bytes": 2041744,
-      "mtimeMs": 1796058868103,
-      "uploadedAt": "2026-12-09T23:55:04.757Z"
+      "sha256": "3ba3ba5e3bf21f1512bb51f48b1674428771f5fee3a64485815b924879342cc6",
+      "md5": "8a61d52fca190225c40685b8720b434c",
+      "bytes": 2043981,
+      "mtimeMs": 1796949416059,
+      "uploadedAt": "2026-12-11T00:39:34.040Z"
     },
     "pdfs/ks2_ancient_greece/ks2_ancient_greece_Guided_Quick_Story_Pack.pdf": {
       "sha256": "475be0ff9836071df1b2932116bae3276c48b9a03d21d4563df63956a053108b",
@@ -5016,74 +5016,74 @@
       "uploadedAt": "2026-12-09T23:55:04.868Z"
     },
     "pdfs/ks2_ancient_greece/ks2_ancient_greece_quiz_pack.pdf": {
-      "sha256": "288f4af02bd3634aeaa56a890e723bf95501459809417fce1534cf79e26f3313",
-      "md5": "87f2ebb228e0df01251e9e35fd40e356",
+      "sha256": "5e6d135e1cfdc9b99722894b5476413c63abe7e77e7a6837ce0c432109e467c3",
+      "md5": "76c6c20798e69b4d5107bb33bc6017ed",
       "bytes": 712987,
-      "mtimeMs": 1796858444834,
-      "uploadedAt": "2026-12-09T23:55:04.895Z"
+      "mtimeMs": 1796949471442,
+      "uploadedAt": "2026-12-11T00:39:34.219Z"
     },
     "pdfs/ks2_ancient_greece/ks2_ancient_greece_source_bibliography.pdf": {
-      "sha256": "92c2edc2ba0368c3815800d6a9edc04fd8c7a93b10a25f665ed9b74f7ff24b5a",
-      "md5": "5efce6338f9b0e006cb0f7acd7fd203f",
+      "sha256": "39e03a2d3069e446992e8c6f52991c9a0f9b75fac9ba3988bf980356c0a59916",
+      "md5": "bcd8803e19ddb0890700d1b7c9cfdb01",
       "bytes": 195005,
-      "mtimeMs": 1796058868118,
-      "uploadedAt": "2026-12-09T23:55:04.937Z"
+      "mtimeMs": 1796949437255,
+      "uploadedAt": "2026-12-11T00:39:34.202Z"
     },
     "pdfs/ks2_ancient_greece/ks2_ancient_greece_scheme_of_work.pdf": {
-      "sha256": "7ebc7d7bb6c25963a7089592f02fa314ea9b608429b4a4869f8f61cc63e3acfa",
-      "md5": "05b9ce0d097375c8bf36b843dfd77a9c",
+      "sha256": "b89300e017fc644615de4c3c12e71cf2a696f7fad5e06f4d1f90552c1a1d12f6",
+      "md5": "482a744ccd34f3fd13aea6d5e1b9820e",
       "bytes": 626795,
-      "mtimeMs": 1796058868116,
-      "uploadedAt": "2026-12-09T23:55:04.974Z"
+      "mtimeMs": 1796949436879,
+      "uploadedAt": "2026-12-11T00:39:34.117Z"
     },
     "pdfs/ks2_ancient_greece/ks2_ancient_greece_pupil_workbook.pdf": {
-      "sha256": "b859c91e4ae05cba0b6c2b76699a4431f4e54ef94bf14885aa1df77d38909fe2",
-      "md5": "8e41f4c650032d7f1dba09b5608a30d9",
-      "bytes": 6294796,
-      "mtimeMs": 1796058868056,
-      "uploadedAt": "2026-12-09T23:55:05.019Z"
+      "sha256": "757cc54af92e4ea8b42092befc2afad9c9fbe2ef3c3b6c6a21aabeff9e06c2ed",
+      "md5": "b80460df155eebde7a04ffa168d0f1c8",
+      "bytes": 4130601,
+      "mtimeMs": 1796949436147,
+      "uploadedAt": "2026-12-11T00:39:34.151Z"
     },
     "pdfs/ks2_ancient_greece/ks2_ancient_greece_textbook.pdf": {
-      "sha256": "93314cd723be93328b01f555ee23e1290df3f6f8d2c17ca5bf9344d99c94ec84",
-      "md5": "e90a657cc578592dafb59663cbc496a1",
-      "bytes": 2025330,
-      "mtimeMs": 1796058868193,
-      "uploadedAt": "2026-12-09T23:55:05.124Z"
+      "sha256": "7063ee171009a18d233aab8005e2df7dcd0f4e63e1f70edc6fcbf827c0940aa9",
+      "md5": "e52a066685e9b7e692bbb6f107ee4054",
+      "bytes": 2020337,
+      "mtimeMs": 1796949425984,
+      "uploadedAt": "2026-12-11T00:39:34.464Z"
     },
     "pdfs/ks2_ancient_greece/lesson_01_mountains_city_states_worksheet.pdf": {
-      "sha256": "547231d14b05ceb4f5e0ac67c3dd3e6625672227ce47d918177723f227c5d6fb",
-      "md5": "03b3b00056f21d41501bd9bcb9c85fac",
+      "sha256": "8ed4cd0dab8daf1b9111c89c9238e38a4976cd2eaab57e87ee96026bbe167fad",
+      "md5": "7655d828bd3025efc1fdcce6ee34353c",
       "bytes": 1127097,
-      "mtimeMs": 1796216434683,
-      "uploadedAt": "2026-12-09T23:55:05.206Z"
+      "mtimeMs": 1796949427470,
+      "uploadedAt": "2026-12-11T00:39:34.337Z"
     },
     "pdfs/ks2_ancient_greece/lesson_05_theatre_philosophy_medicine_worksheet.pdf": {
-      "sha256": "2192307cfa2ac726d57d24f5c87f4fd2470c0eb8d3a78c4835c1c0c9fc37f0b1",
-      "md5": "cb759a2dd01e55d79571d4df68c0ae6d",
-      "bytes": 735940,
-      "mtimeMs": 1796216440842,
-      "uploadedAt": "2026-12-09T23:55:05.405Z"
+      "sha256": "cd3ed531a010779a696054a7de4fe9983a38308dc14b0c6ddd6a961aa66be640",
+      "md5": "170643f35a2c1467901d472e1c737cc0",
+      "bytes": 735927,
+      "mtimeMs": 1796949432701,
+      "uploadedAt": "2026-12-11T00:39:34.494Z"
     },
     "pdfs/ks2_ancient_greece/lesson_04_marathon_thermopylae_salamis_worksheet.pdf": {
-      "sha256": "ca4d715b114e445bdc40c2a184d071330480b8663f327ac1ee493768f2b3b65e",
-      "md5": "fb142d88c67f242a14e6bc75903d0824",
+      "sha256": "6ca3a7ff629aecf80f8e3b777468c88936e6b62e5fbb709fb97498e6511aa772",
+      "md5": "862061fa1ac5e6d525a1b25127722ffc",
       "bytes": 908078,
-      "mtimeMs": 1796216439586,
-      "uploadedAt": "2026-12-09T23:55:05.440Z"
+      "mtimeMs": 1796949431437,
+      "uploadedAt": "2026-12-11T00:39:34.484Z"
     },
     "pdfs/ks2_ancient_greece/lesson_06_alexander_greek_legacy_worksheet.pdf": {
-      "sha256": "a1612bf3dc87f4cc24ca02d9cdb30f74be00cfefde6f17c17fdc78da204a699d",
-      "md5": "593a96323d599f3dcfa94f103df44faa",
+      "sha256": "038e0b7517cc4b26481288c6c8e0a8ca56f332b9b47d651b1c5a62625e560ca2",
+      "md5": "17be52e5e5007357d1d11108fca44d56",
       "bytes": 906497,
-      "mtimeMs": 1796216442154,
-      "uploadedAt": "2026-12-09T23:55:05.487Z"
+      "mtimeMs": 1796949434154,
+      "uploadedAt": "2026-12-11T00:39:34.551Z"
     },
     "pdfs/ks2_ancient_greece/lesson_02_athens_vs_sparta_worksheet.pdf": {
-      "sha256": "208f2f11361b61337659cc8594d88c74925788a6d7326582a816750453bedeb3",
-      "md5": "4f2f9f10e76cf87d27ffab1ff452095b",
-      "bytes": 2639783,
-      "mtimeMs": 1796216436987,
-      "uploadedAt": "2026-12-09T23:55:05.520Z"
+      "sha256": "66f0c063b0425230ccdc96042db8838678930b1dab710dcbad7909d4070fe9cf",
+      "md5": "a1529e12b5b2f1fed1568e6e9648152d",
+      "bytes": 784262,
+      "mtimeMs": 1796949428769,
+      "uploadedAt": "2026-12-11T00:39:34.457Z"
     },
     "pdfs/ks2_anglo_saxons_vikings_literary_companion.pdf": {
       "sha256": "3255a1dd9b7ba9848916fa3d062bee417d0c8971b334584271475275366cfc3c",
@@ -5191,11 +5191,11 @@
       "uploadedAt": "2026-12-09T23:55:06.554Z"
     },
     "pdfs/ks2_ancient_greece/lesson_03_olympian_gods_olympics_worksheet.pdf": {
-      "sha256": "38dc27683b60e2b17ca71e4b7cdc5ecbfda484c0f389832e2fd40d90b1b39427",
-      "md5": "73528bbbae319b7f1b094dabcf34d624",
+      "sha256": "c273d4bf3c74dc1abd18fd80834b4283348757b369a04eeee60b47ba546bbbdc",
+      "md5": "49b50ce4b418a9de013d8988761b0741",
       "bytes": 974999,
-      "mtimeMs": 1796216438356,
-      "uploadedAt": "2026-12-09T23:55:06.616Z"
+      "mtimeMs": 1796949430116,
+      "uploadedAt": "2026-12-11T00:39:34.391Z"
     },
     "pdfs/ks2_anglo_saxons_vikings/ks2_anglo_saxons_vikings_textbook.pdf": {
       "sha256": "de9cf6c3de9c5630c369dd67fb2a1aa207d33945aa427b0ff06bf230a718d146",
@@ -5520,46 +5520,46 @@
       "uploadedAt": "2026-12-11T00:02:31.292Z"
     },
     "pdfs/ks2_kingdom_of_benin_pupil_workbook_spine.pdf": {
-      "sha256": "6cbeff0a700438147e2607a8c313c15b9ed30e05b3da8acc902658c364f16e70",
-      "md5": "00a85b9bf7db220b55e32d6c96720583",
-      "bytes": 2067118,
-      "mtimeMs": 1796058869761,
-      "uploadedAt": "2026-12-09T23:55:09.784Z"
+      "sha256": "fd74fdda80171e0dfc1e8997755ca21e2e7e6c48b0541e432774860322038260",
+      "md5": "a746c12059cfa59f1efd85b4ccdaf20e",
+      "bytes": 2069295,
+      "mtimeMs": 1796949523543,
+      "uploadedAt": "2026-12-11T00:39:34.618Z"
     },
     "pdfs/ks2_kingdom_of_benin_retrieval_answer_key.pdf": {
-      "sha256": "5ba67aa6210a1ba5bfdf52b06ac9a43de5e00c4defa109eac38287d131f49acf",
-      "md5": "76b41819c5ba3cd8b55d40cbd9a97bef",
-      "bytes": 311955,
-      "mtimeMs": 1796858463923,
-      "uploadedAt": "2026-12-09T23:55:09.914Z"
+      "sha256": "8a07feb80c7a0bc0e16a563e9ae63ee5495accae4e7cbcc1cb01e87c80961840",
+      "md5": "543a72ea2fe948a8edf2f2469b7cd86f",
+      "bytes": 312199,
+      "mtimeMs": 1796949556324,
+      "uploadedAt": "2026-12-11T00:39:34.635Z"
     },
     "pdfs/ks2_kingdom_of_benin_scheme_of_work.pdf": {
-      "sha256": "0e74c9f6f29a061bc1c2182897d2c10c2a0f5815c30710edf182f71683c342ed",
-      "md5": "5a50011e917b806f631a44262f0ebbc9",
-      "bytes": 635335,
-      "mtimeMs": 1796058869776,
-      "uploadedAt": "2026-12-09T23:55:09.949Z"
+      "sha256": "333354c4e3c8d9e16a00e5d636453868a58c779db74f63077e0780b390718680",
+      "md5": "a84ddd5f7e8341d60dd50e25f0a2d5d4",
+      "bytes": 654797,
+      "mtimeMs": 1796949535993,
+      "uploadedAt": "2026-12-11T00:39:34.904Z"
     },
     "pdfs/ks2_kingdom_of_benin_pupil_workbook.pdf": {
-      "sha256": "40bab103e3b9aefb686df659c47923cbb4e94de5a99bb49d4dc475bd0e974661",
-      "md5": "5e17d4c7a536f205d5d31489c74744e0",
-      "bytes": 4540344,
-      "mtimeMs": 1796058869757,
-      "uploadedAt": "2026-12-09T23:55:09.983Z"
+      "sha256": "184445ec51e5017c576ffaae0d29c2038a8af56569c7862772c91d0a3620b56e",
+      "md5": "3695aafabe73bcc9fad3513ebba53650",
+      "bytes": 3989107,
+      "mtimeMs": 1796949535582,
+      "uploadedAt": "2026-12-11T00:39:34.782Z"
     },
     "pdfs/ks2_kingdom_of_benin_retrieval_companion.pdf": {
-      "sha256": "627b22c124af485bec637638d0dbbf38a8970850dd1e690332e2d0da31c39b84",
-      "md5": "a0d4b484346fe12967ab569a58f583cb",
-      "bytes": 893790,
-      "mtimeMs": 1796858462267,
-      "uploadedAt": "2026-12-09T23:55:10.016Z"
+      "sha256": "78e665adb294ee85a6e65b8c7ff188c1e23926aab6210a45bde510a112f6174c",
+      "md5": "870e371ed013e45d0aab14b5794c33c5",
+      "bytes": 893706,
+      "mtimeMs": 1796949555121,
+      "uploadedAt": "2026-12-11T00:39:34.648Z"
     },
     "pdfs/ks2_kingdom_of_benin_textbook.pdf": {
-      "sha256": "85ff9a285f3015360b505d5401cfc0b9351339c0a4c293840d842ea0eb93135e",
-      "md5": "a835a4f44197a4a5e616fcd36910c202",
-      "bytes": 1847753,
-      "mtimeMs": 1796058869790,
-      "uploadedAt": "2026-12-09T23:55:10.092Z"
+      "sha256": "79697594135ec595aacaf3edffab65823ff2ecf7e448861a2dab1b898bef76d2",
+      "md5": "8b2ebd2539aa3ab11438d01c81d58b59",
+      "bytes": 1843546,
+      "mtimeMs": 1796949526900,
+      "uploadedAt": "2026-12-11T00:39:34.919Z"
     },
     "pdfs/ks2_kingdom_of_benin/ks2_kingdom_of_benin_Guided_Quick_Story_Pack.pdf": {
       "sha256": "8cdfe5921cbe58fb765fcd75a81af57843599e33d067e2c6654ea182b3027caa",
@@ -5569,88 +5569,88 @@
       "uploadedAt": "2026-12-09T23:55:10.146Z"
     },
     "pdfs/ks2_kingdom_of_benin/ks2_kingdom_of_benin_pupil_workbook_spine.pdf": {
-      "sha256": "6cbeff0a700438147e2607a8c313c15b9ed30e05b3da8acc902658c364f16e70",
-      "md5": "00a85b9bf7db220b55e32d6c96720583",
-      "bytes": 2067118,
-      "mtimeMs": 1796058869606,
-      "uploadedAt": "2026-12-09T23:55:10.196Z"
+      "sha256": "fd74fdda80171e0dfc1e8997755ca21e2e7e6c48b0541e432774860322038260",
+      "md5": "a746c12059cfa59f1efd85b4ccdaf20e",
+      "bytes": 2069295,
+      "mtimeMs": 1796949523543,
+      "uploadedAt": "2026-12-11T00:39:34.752Z"
     },
     "pdfs/ks2_kingdom_of_benin/ks2_kingdom_of_benin_quiz_pack.pdf": {
-      "sha256": "627b22c124af485bec637638d0dbbf38a8970850dd1e690332e2d0da31c39b84",
-      "md5": "a0d4b484346fe12967ab569a58f583cb",
-      "bytes": 893790,
-      "mtimeMs": 1796858462267,
-      "uploadedAt": "2026-12-09T23:55:10.259Z"
+      "sha256": "78e665adb294ee85a6e65b8c7ff188c1e23926aab6210a45bde510a112f6174c",
+      "md5": "870e371ed013e45d0aab14b5794c33c5",
+      "bytes": 893706,
+      "mtimeMs": 1796949555121,
+      "uploadedAt": "2026-12-11T00:39:34.802Z"
     },
     "pdfs/ks2_kingdom_of_benin/ks2_kingdom_of_benin_scheme_of_work.pdf": {
-      "sha256": "0e74c9f6f29a061bc1c2182897d2c10c2a0f5815c30710edf182f71683c342ed",
-      "md5": "5a50011e917b806f631a44262f0ebbc9",
-      "bytes": 635335,
-      "mtimeMs": 1796058869623,
-      "uploadedAt": "2026-12-09T23:55:10.312Z"
+      "sha256": "333354c4e3c8d9e16a00e5d636453868a58c779db74f63077e0780b390718680",
+      "md5": "a84ddd5f7e8341d60dd50e25f0a2d5d4",
+      "bytes": 654797,
+      "mtimeMs": 1796949535993,
+      "uploadedAt": "2026-12-11T00:39:34.837Z"
     },
     "pdfs/ks2_kingdom_of_benin/ks2_kingdom_of_benin_source_bibliography.pdf": {
-      "sha256": "3f072c46899f0ce8089bda19953c14835a1593d78b65650859fb802d5cc49e28",
-      "md5": "84acb40cb1be9fefb749caeeac2603f3",
-      "bytes": 888824,
-      "mtimeMs": 1796778940669,
-      "uploadedAt": "2026-12-09T23:55:10.362Z"
+      "sha256": "21aa213072480e7dd86e18f3a381656208614bcc744df10d8baea6e165dde5db",
+      "md5": "4cf6550386a1af9ecdc331e622f49bd3",
+      "bytes": 190018,
+      "mtimeMs": 1796949536177,
+      "uploadedAt": "2026-12-11T00:39:34.819Z"
     },
     "pdfs/ks2_kingdom_of_benin/ks2_kingdom_of_benin_pupil_workbook.pdf": {
-      "sha256": "40bab103e3b9aefb686df659c47923cbb4e94de5a99bb49d4dc475bd0e974661",
-      "md5": "5e17d4c7a536f205d5d31489c74744e0",
-      "bytes": 4540344,
-      "mtimeMs": 1796058869601,
-      "uploadedAt": "2026-12-09T23:55:10.415Z"
+      "sha256": "184445ec51e5017c576ffaae0d29c2038a8af56569c7862772c91d0a3620b56e",
+      "md5": "3695aafabe73bcc9fad3513ebba53650",
+      "bytes": 3989107,
+      "mtimeMs": 1796949535584,
+      "uploadedAt": "2026-12-11T00:39:34.859Z"
     },
     "pdfs/ks2_kingdom_of_benin/lesson_01_ogiso_earthworks_rainforest_worksheet.pdf": {
-      "sha256": "acbb62f6439a8426c18129ad7b6585c300295c7bc89a4297c15d0a3d461f9a87",
-      "md5": "149f6582a6ffb07f3ff1b0892df0bf94",
+      "sha256": "8f313552efd3f725c686b2f0cd9267a9e0abb1d42c5752d556cbb869e2e690dc",
+      "md5": "ecb5ebb32dc4099d6cbb6aebcb97105b",
       "bytes": 848500,
-      "mtimeMs": 1796216474315,
-      "uploadedAt": "2026-12-09T23:55:10.533Z"
+      "mtimeMs": 1796949528246,
+      "uploadedAt": "2026-12-11T00:39:34.953Z"
     },
     "pdfs/ks2_kingdom_of_benin/ks2_kingdom_of_benin_textbook.pdf": {
-      "sha256": "85ff9a285f3015360b505d5401cfc0b9351339c0a4c293840d842ea0eb93135e",
-      "md5": "a835a4f44197a4a5e616fcd36910c202",
-      "bytes": 1847753,
-      "mtimeMs": 1796058869652,
-      "uploadedAt": "2026-12-09T23:55:10.631Z"
+      "sha256": "79697594135ec595aacaf3edffab65823ff2ecf7e448861a2dab1b898bef76d2",
+      "md5": "8b2ebd2539aa3ab11438d01c81d58b59",
+      "bytes": 1843546,
+      "mtimeMs": 1796949526902,
+      "uploadedAt": "2026-12-11T00:39:35.026Z"
     },
     "pdfs/ks2_kingdom_of_benin/lesson_02_oba_ewuare_golden_city_worksheet.pdf": {
-      "sha256": "b9b39f12f7436c16e5ad3ea6e4fb5b3fd4f2ce6844331550d7e5b72e4cd0ff62",
-      "md5": "3327c6946ca3a9127bc2837637dfc386",
+      "sha256": "88af9b5a096ef7e9e29061768c2c018b8f7d147e00b99c63c6a27e0ed11c1f8f",
+      "md5": "d45df33215ca673bb5c2eab2ece9f329",
       "bytes": 1011399,
-      "mtimeMs": 1796216475575,
-      "uploadedAt": "2026-12-09T23:55:10.854Z"
+      "mtimeMs": 1796949529460,
+      "uploadedAt": "2026-12-11T00:39:35.038Z"
     },
     "pdfs/ks2_kingdom_of_benin/lesson_03_lost_wax_igun_bronzes_worksheet.pdf": {
-      "sha256": "7ca3e61a8bd9e3342a6b61f44e69d6e2836b8371a161ac36a4c829b713c2fadb",
-      "md5": "68ee057b50f9766d3c1b884cc258a407",
-      "bytes": 1161738,
-      "mtimeMs": 1796216478844,
-      "uploadedAt": "2026-12-09T23:55:10.880Z"
+      "sha256": "6e405328d7d7e06ba805e673622ea7aa898b0d63a1251065f96e23d018004c26",
+      "md5": "6c7cbef2807151fdfd1df2bc55b174af",
+      "bytes": 1162969,
+      "mtimeMs": 1796949530685,
+      "uploadedAt": "2026-12-11T00:39:35.057Z"
     },
     "pdfs/ks2_kingdom_of_benin/lesson_04_sacred_court_idia_everyday_worksheet.pdf": {
-      "sha256": "0f7fefef8f41ddd070ddc38416bd283b9d50388b981bd8cf9de5947b64461869",
-      "md5": "bd2d7dadc83d293a3121647efd7f14e5",
+      "sha256": "7f58de00138a1ba303b9d556a75dd5a81e37a755e7b56e6b3f2bc98b1b649f11",
+      "md5": "229f24ddec8c2c063c47010ee7b2c532",
       "bytes": 801711,
-      "mtimeMs": 1796216480078,
-      "uploadedAt": "2026-12-09T23:55:10.923Z"
+      "mtimeMs": 1796949531921,
+      "uploadedAt": "2026-12-11T00:39:35.070Z"
     },
     "pdfs/ks2_kingdom_of_benin/lesson_05_global_traders_manillas_dapper_worksheet.pdf": {
-      "sha256": "14f8f76868e330ff674d80d65b9c87bd0a0a795d791eeaada9992f300541a0aa",
-      "md5": "ea679b23074c43b594ab41c7f7e289e2",
+      "sha256": "4921fc38d12118fc85ed779d3740f993f36ddab08ea2284a19aa7e7f3f20d69f",
+      "md5": "b3743b99e0286dc18595c8471fdbe28c",
       "bytes": 834441,
-      "mtimeMs": 1796216481330,
-      "uploadedAt": "2026-12-09T23:55:10.961Z"
+      "mtimeMs": 1796949533128,
+      "uploadedAt": "2026-12-11T00:39:35.098Z"
     },
     "pdfs/ks2_kingdom_of_benin/lesson_06_1897_invasion_restitution_today_worksheet.pdf": {
-      "sha256": "8d8176be80d352f349a7c00901f6ef3ccb6a4a5d27271df8f5c54cac91154f3b",
-      "md5": "20e59b0b8328b7b086ffe42f6f136cdf",
+      "sha256": "3642665de16c535b02dc8168377204d42eef08c90adddf7931680841378a719e",
+      "md5": "76a62f1c852abd435447c8ad59f709f4",
       "bytes": 879180,
-      "mtimeMs": 1796216483549,
-      "uploadedAt": "2026-12-09T23:55:11.059Z"
+      "mtimeMs": 1796949534400,
+      "uploadedAt": "2026-12-11T00:39:35.137Z"
     },
     "pdfs/ks2_local_history_detective_literary_companion.pdf": {
       "sha256": "1f6a1fbf6b18be5d4c2b9734b1fb669d753e4d440ac8df8b45e42ff71e9a4972",
@@ -5800,53 +5800,53 @@
       "uploadedAt": "2026-12-09T23:55:12.546Z"
     },
     "pdfs/ks2_maya_civilisation_pupil_workbook_spine.pdf": {
-      "sha256": "cfa8bd5b5f887e0574666db57705a8332d09355fc765fca4165a9b38d50f0b2a",
-      "md5": "13fbf6f3b66fe4c32b10b0344a80d172",
-      "bytes": 1983820,
-      "mtimeMs": 1796058870594,
-      "uploadedAt": "2026-12-09T23:55:12.609Z"
+      "sha256": "4b41c4df7482014c74e34074e504d798b76231999cb64c28ff236261f636c4f8",
+      "md5": "5aa4bd93edd785adbe5f1ff946ad9842",
+      "bytes": 1985967,
+      "mtimeMs": 1796949480894,
+      "uploadedAt": "2026-12-11T00:39:35.224Z"
     },
     "pdfs/ks2_maya_civilisation_retrieval_companion.pdf": {
-      "sha256": "7f5a762482e7b46f539aba62dae9b30c95ef29794ceed3c76e8d8386ff3a68d7",
-      "md5": "75687640d9184003e8223be4ccd011cb",
-      "bytes": 717977,
-      "mtimeMs": 1796858470560,
-      "uploadedAt": "2026-12-09T23:55:12.798Z"
+      "sha256": "80a3eaeb72130a18c4b82cef6ca17d45286f9fcdcfa0a20eb340808b6572cefd",
+      "md5": "66082f6fd7b690a116eb024678e48154",
+      "bytes": 717975,
+      "mtimeMs": 1796949513464,
+      "uploadedAt": "2026-12-11T00:39:35.289Z"
     },
     "pdfs/ks2_maya_civilisation_retrieval_answer_key.pdf": {
-      "sha256": "3370f12ab36dc7baa82ab0a9fad544c8e8a5127a8789dca65117d2601f455788",
-      "md5": "a26b8bad93dd17303c52c16694b74d0e",
-      "bytes": 319823,
-      "mtimeMs": 1796858472087,
-      "uploadedAt": "2026-12-09T23:55:12.838Z"
+      "sha256": "84921133ac17f33bc550e90848bc024ce0b613dac5caaa2d3d95c8edda8a6113",
+      "md5": "05a2d41130748837f0832064e3190b19",
+      "bytes": 380868,
+      "mtimeMs": 1796949514691,
+      "uploadedAt": "2026-12-11T00:39:35.250Z"
     },
     "pdfs/ks2_maya_civilisation_scheme_of_work.pdf": {
-      "sha256": "dde6d8c0531c0fbf1e20130f485cb235809a6de7256e391fcc4fc70e302e0157",
-      "md5": "6bec86258bbf3ec0d5bd37d403edaf6b",
-      "bytes": 634826,
-      "mtimeMs": 1796058870611,
-      "uploadedAt": "2026-12-09T23:55:12.870Z"
+      "sha256": "4eba7e15a1951898473918aa0598ded66dfdfb545b36c4cdf07fdb9a779abfcf",
+      "md5": "dce2d252716c7cc5affbb84612fef94e",
+      "bytes": 634556,
+      "mtimeMs": 1796949494126,
+      "uploadedAt": "2026-12-11T00:39:35.239Z"
     },
     "pdfs/ks2_maya_civilisation_textbook.pdf": {
-      "sha256": "71f6f2a3e2c34c169c6fd18e1cf2a401a72bbef11e348f0a6ba76a0d7d0fd2c9",
-      "md5": "d1ee557667abd96ba6733d18fa308f7e",
-      "bytes": 1854731,
-      "mtimeMs": 1796058870614,
-      "uploadedAt": "2026-12-09T23:55:12.888Z"
+      "sha256": "8713924559219fd0455b5f8987bfbc4431c18c321eb7d31797ff1de3b6658119",
+      "md5": "1b254cc6a22de97f2913f732aa4eb606",
+      "bytes": 1847075,
+      "mtimeMs": 1796949484836,
+      "uploadedAt": "2026-12-11T00:39:35.312Z"
     },
     "pdfs/ks2_maya_civilisation_pupil_workbook.pdf": {
-      "sha256": "3716d7529609014c43b886cc89ca999089af27e6ef6bfc433ec67f997d15bc99",
-      "md5": "88832af72ce07439745eebe618c6172a",
-      "bytes": 5783161,
-      "mtimeMs": 1796058870585,
-      "uploadedAt": "2026-12-09T23:55:12.964Z"
+      "sha256": "6a71b3ec897e25fbf1469396b60182e429e04415da09b34c1fb2c45ba3afd6ed",
+      "md5": "61e36180d6401c7af9f9b04d11472afc",
+      "bytes": 4378430,
+      "mtimeMs": 1796949493710,
+      "uploadedAt": "2026-12-11T00:39:35.257Z"
     },
     "pdfs/ks2_maya_civilisation/ks2_maya_civilisation_pupil_workbook_spine.pdf": {
-      "sha256": "cfa8bd5b5f887e0574666db57705a8332d09355fc765fca4165a9b38d50f0b2a",
-      "md5": "13fbf6f3b66fe4c32b10b0344a80d172",
-      "bytes": 1983820,
-      "mtimeMs": 1796058870405,
-      "uploadedAt": "2026-12-09T23:55:13.007Z"
+      "sha256": "4b41c4df7482014c74e34074e504d798b76231999cb64c28ff236261f636c4f8",
+      "md5": "5aa4bd93edd785adbe5f1ff946ad9842",
+      "bytes": 1985967,
+      "mtimeMs": 1796949480894,
+      "uploadedAt": "2026-12-11T00:39:35.337Z"
     },
     "pdfs/ks2_maya_civilisation/ks2_maya_civilisation_Guided_Quick_Story_Pack.pdf": {
       "sha256": "9f36719cd7c0d394f95236d101561634a80e78be2aca4fd841b0c8db1030ba7f",
@@ -5856,81 +5856,81 @@
       "uploadedAt": "2026-12-09T23:55:13.058Z"
     },
     "pdfs/ks2_maya_civilisation/ks2_maya_civilisation_quiz_pack.pdf": {
-      "sha256": "7f5a762482e7b46f539aba62dae9b30c95ef29794ceed3c76e8d8386ff3a68d7",
-      "md5": "75687640d9184003e8223be4ccd011cb",
-      "bytes": 717977,
-      "mtimeMs": 1796858470560,
-      "uploadedAt": "2026-12-09T23:55:13.155Z"
+      "sha256": "80a3eaeb72130a18c4b82cef6ca17d45286f9fcdcfa0a20eb340808b6572cefd",
+      "md5": "66082f6fd7b690a116eb024678e48154",
+      "bytes": 717975,
+      "mtimeMs": 1796949513464,
+      "uploadedAt": "2026-12-11T00:39:35.406Z"
     },
     "pdfs/ks2_maya_civilisation/ks2_maya_civilisation_source_bibliography.pdf": {
-      "sha256": "2385706bbaff1780a27aa40e681804bd37f501a528a40aacea6d68ea90360d92",
-      "md5": "10bcb988ab683a1411a859e56d084381",
+      "sha256": "9d2eaaf5dbc353ede9737586ae7de908f57c68b375f2cbc301cf686c7a81c029",
+      "md5": "5d458c42573ddbecea6d9e5d9718dd93",
       "bytes": 197979,
-      "mtimeMs": 1796058870422,
-      "uploadedAt": "2026-12-09T23:55:13.197Z"
+      "mtimeMs": 1796949494286,
+      "uploadedAt": "2026-12-11T00:39:35.468Z"
     },
     "pdfs/ks2_maya_civilisation/ks2_maya_civilisation_pupil_workbook.pdf": {
-      "sha256": "3716d7529609014c43b886cc89ca999089af27e6ef6bfc433ec67f997d15bc99",
-      "md5": "88832af72ce07439745eebe618c6172a",
-      "bytes": 5783161,
-      "mtimeMs": 1796058870372,
-      "uploadedAt": "2026-12-09T23:55:13.254Z"
+      "sha256": "6a71b3ec897e25fbf1469396b60182e429e04415da09b34c1fb2c45ba3afd6ed",
+      "md5": "61e36180d6401c7af9f9b04d11472afc",
+      "bytes": 4378430,
+      "mtimeMs": 1796949493710,
+      "uploadedAt": "2026-12-11T00:39:35.456Z"
     },
     "pdfs/ks2_maya_civilisation/ks2_maya_civilisation_scheme_of_work.pdf": {
-      "sha256": "dde6d8c0531c0fbf1e20130f485cb235809a6de7256e391fcc4fc70e302e0157",
-      "md5": "6bec86258bbf3ec0d5bd37d403edaf6b",
-      "bytes": 634826,
-      "mtimeMs": 1796058870420,
-      "uploadedAt": "2026-12-09T23:55:13.285Z"
+      "sha256": "4eba7e15a1951898473918aa0598ded66dfdfb545b36c4cdf07fdb9a779abfcf",
+      "md5": "dce2d252716c7cc5affbb84612fef94e",
+      "bytes": 634556,
+      "mtimeMs": 1796949494126,
+      "uploadedAt": "2026-12-11T00:39:35.433Z"
     },
     "pdfs/ks2_maya_civilisation/ks2_maya_civilisation_textbook.pdf": {
-      "sha256": "71f6f2a3e2c34c169c6fd18e1cf2a401a72bbef11e348f0a6ba76a0d7d0fd2c9",
-      "md5": "d1ee557667abd96ba6733d18fa308f7e",
-      "bytes": 1854731,
-      "mtimeMs": 1796058870467,
-      "uploadedAt": "2026-12-09T23:55:13.372Z"
+      "sha256": "8713924559219fd0455b5f8987bfbc4431c18c321eb7d31797ff1de3b6658119",
+      "md5": "1b254cc6a22de97f2913f732aa4eb606",
+      "bytes": 1847075,
+      "mtimeMs": 1796949484838,
+      "uploadedAt": "2026-12-11T00:39:35.511Z"
     },
     "pdfs/ks2_maya_civilisation/lesson_02_step_pyramids_pakal_palenque_worksheet.pdf": {
-      "sha256": "e9092a6bb1783378ea88106271b007308c667ef7469f7822ef645bbfdd89602a",
-      "md5": "9a96ecb46b3023ae4752c8e0bd4e21b6",
+      "sha256": "f238b315df0d1c21183dcf468b849e24680a5fa1f7f95cf58eb813db1444c7e3",
+      "md5": "d27b7a0b51ac279dfe3dc37d984e8f49",
       "bytes": 1030701,
-      "mtimeMs": 1796216455228,
-      "uploadedAt": "2026-12-09T23:55:13.465Z"
+      "mtimeMs": 1796949487461,
+      "uploadedAt": "2026-12-11T00:39:35.532Z"
     },
     "pdfs/ks2_maya_civilisation/lesson_03_maya_glyphs_codices_zero_worksheet.pdf": {
-      "sha256": "014966f65588d21df454677fc2634c536b953433942ca81dfb509d81871b20e1",
-      "md5": "89f246fc4f6ee6711fec3ecc3f52e8a7",
-      "bytes": 2167320,
-      "mtimeMs": 1796216456512,
-      "uploadedAt": "2026-12-09T23:55:13.617Z"
+      "sha256": "a7afd0dfa1acb12e4853b13bd71990bef4982a7ab5b8de4b4a99646af10bbc85",
+      "md5": "4f117456f49699ad02f4f4c9255645bc",
+      "bytes": 1096689,
+      "mtimeMs": 1796949488698,
+      "uploadedAt": "2026-12-11T00:39:35.521Z"
     },
     "pdfs/ks2_maya_civilisation/lesson_04_tortillas_cacao_pok_ta_pok_worksheet.pdf": {
-      "sha256": "9a037104ff49eeeb30164b7cf3ce510ce66d556bbab7d91d70f9a128af00adf3",
-      "md5": "832824f5f9a97d58730c12c5ad8a0351",
+      "sha256": "a3afb9e44334beef0e9114e7b8562b709f917706f3917eaddd7acbdfbe45a615",
+      "md5": "35067b57fe60f58e3214e4c8006db9fa",
       "bytes": 826430,
-      "mtimeMs": 1796216457833,
-      "uploadedAt": "2026-12-09T23:55:13.648Z"
+      "mtimeMs": 1796949489928,
+      "uploadedAt": "2026-12-11T00:39:35.542Z"
     },
     "pdfs/ks2_maya_civilisation/lesson_01_rainforest_cenotes_maize_worksheet.pdf": {
-      "sha256": "630ff52b02f2845d06ec9eaed5562f4d8ebebfa3b4ca65142a5bfd16a1ca97df",
-      "md5": "1b3e6ecd805122b72ec560c28ea9fead",
-      "bytes": 1054222,
-      "mtimeMs": 1796216453991,
-      "uploadedAt": "2026-12-09T23:55:13.684Z"
+      "sha256": "c9d7a30edb88e449667379f94f95d3b2877ca771d25e889f002e62e4b3d6f184",
+      "md5": "f66d8dab55eef8e217d92baa010eb0cb",
+      "bytes": 1053330,
+      "mtimeMs": 1796949486226,
+      "uploadedAt": "2026-12-11T00:39:35.468Z"
     },
     "pdfs/ks2_maya_civilisation/lesson_05_maize_gods_chichen_itza_worksheet.pdf": {
-      "sha256": "d610e6dd386695dae99bd3194a41f7279086fd72371c2a52e406fb882607d721",
-      "md5": "466bf9b94e73717e8f24d43cb02377a6",
+      "sha256": "10d49b16286615b166b2c6b2296dc87fa9eaf192d44a26437a62f55e7fc1f721",
+      "md5": "d39bb042f1e65e6a0fa4efbb8d0e9864",
       "bytes": 1164888,
-      "mtimeMs": 1796216460087,
-      "uploadedAt": "2026-12-09T23:55:13.712Z"
+      "mtimeMs": 1796949491144,
+      "uploadedAt": "2026-12-11T00:39:35.589Z"
     },
     "pdfs/ks2_maya_civilisation/lesson_06_ad_900_mystery_living_maya_worksheet.pdf": {
-      "sha256": "276e227a45388fd643b99966d4102abdab62f72e646e618bd33c2bc14b295301",
-      "md5": "a02599b44c3240fcb25edff32081caa0",
-      "bytes": 717074,
-      "mtimeMs": 1796216461336,
-      "uploadedAt": "2026-12-09T23:55:13.787Z"
+      "sha256": "cb1fa7ca8c391b5596bcfd827f79cdb86566f86d11f354014988d139364e8d2c",
+      "md5": "d856e06dc9a81da7104e77c5227cbb7b",
+      "bytes": 717068,
+      "mtimeMs": 1796949492382,
+      "uploadedAt": "2026-12-11T00:39:35.608Z"
     },
     "pdfs/ks2_romans_literary_companion.pdf": {
       "sha256": "8a9db68c5f7e33700318bcf31accc439e8ec30aadcb9b4f7b43fa85327bf065b",

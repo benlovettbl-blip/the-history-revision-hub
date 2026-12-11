@@ -7,15 +7,15 @@
         "passage": [
           {
             "hint": "Four river cradles",
-            "bullet": "Sumer, the Indus Valley, Shang China, and Egypt all grew beside life-giving rivers"
+            "bullet": "Around 3500 BC, four early civilisations grew beside wide rivers in Africa and Asia."
           },
           {
             "hint": "Summer river flood",
-            "bullet": "Yearly summer inundation floods soaked dry banks → stopped desert sand burying Egypt"
+            "bullet": "Farmers built cities in Ancient Sumer between the Tigris and Euphrates rivers, and in the Indus Valley."
           },
           {
             "hint": "Black versus Red",
-            "bullet": "Sinking floodwaters left fertile Kemet black silt → created farmland beside barren Deshret desert"
+            "bullet": "China's Shang Dynasty rose by the Yellow River, while Ancient Egypt grew along the Nile."
           }
         ],
         "context": [
@@ -43,8 +43,8 @@
           }
         ],
         "watch_out": "Kemet meant fertile Black Land from dark river mud, whereas Deshret meant the scorching Red Land desert.",
-        "prose_hash": "2709df651f",
-        "prose_fp": "99a7426b",
+        "prose_hash": "0bd17dde1f",
+        "prose_fp": "c0eb7ceb",
         "question_hash": "1eb643d2bd"
       },
       {
@@ -52,15 +52,15 @@
         "passage": [
           {
             "hint": "Water-lifting lever",
-            "bullet": "Wooden shaduf levers with mud counterweights lifted Nile water → watered higher garden plots"
+            "bullet": "As dark mud dried, villagers ploughed land and dug irrigation ditches."
           },
           {
             "hint": "Food and fibres",
-            "bullet": "Fertile Kemet fields grew wheat and barley → marshes gave flax and papyrus reeds"
+            "bullet": "Farmers swung a tall wooden lever called a shaduf to lift cool Nile water."
           },
           {
             "hint": "Two-way river highway",
-            "bullet": "Wooden boats drifted north on the current and sailed south → linked trading towns"
+            "bullet": "Its mud weight filled high gardens fast!"
           }
         ],
         "context": [
@@ -88,8 +88,8 @@
           }
         ],
         "watch_out": "The Nile flows northwards to the sea, so boats drifted north on the current and sailed south with the wind.",
-        "prose_hash": "8e941509f4",
-        "prose_fp": "415f9bc8",
+        "prose_hash": "869082696e",
+        "prose_fp": "41a814c5",
         "question_hash": "bc15056fc3"
       },
       {
@@ -97,15 +97,15 @@
         "passage": [
           {
             "hint": "Two rival kingdoms",
-            "bullet": "Hilly southern Upper Egypt and marshy northern Lower Egypt → ruled separately for centuries"
+            "bullet": "On a map of Egypt, old names look upside down!"
           },
           {
             "hint": "Southern king's march",
-            "bullet": "Southern warrior King Narmer conquered Lower Egypt around 3100 BC → recorded on the Narmer Palette"
+            "bullet": "High southern hills formed narrow Upper Egypt, since the Nile flows downhill northwards."
           },
           {
             "hint": "Joined royal symbol",
-            "bullet": "Rulers combined the white and red crowns into one Double Crown → united one kingdom"
+            "bullet": "Near the sea, it split into marshy Lower Egypt."
           }
         ],
         "context": [
@@ -133,8 +133,8 @@
           }
         ],
         "watch_out": "Upper Egypt is in the south and Lower Egypt is in the north because the River Nile flows downhill northwards.",
-        "prose_hash": "e84f4bc424",
-        "prose_fp": "933ad6d7",
+        "prose_hash": "051a2b1540",
+        "prose_fp": "09bafc97",
         "question_hash": "a061c0d569"
       }
     ],
@@ -144,15 +144,15 @@
         "passage": [
           {
             "hint": "Divine royal tombs",
-            "bullet": "Old Kingdom Egyptians honoured pharaohs as living gods → demanded grander eternal tombs"
+            "bullet": "During Egypt's Old Kingdom, folk saw each Pharaoh as a living god on Earth!"
           },
           {
             "hint": "First stone layers",
-            "bullet": "Architect Imhotep stacked six stone layers at Saqqara → created Djoser's Step Pyramid around 2670 BC"
+            "bullet": "Praising the Pharaoh kept order and brought safe floods."
           },
           {
             "hint": "Giza record-breaker",
-            "bullet": "Khufu's Great Pyramid used 2.3 million limestone blocks → stood 146 metres tall at Giza"
+            "bullet": "Early kings lay under low mud tombs till master builder Imhotep drew a bold plan."
           }
         ],
         "context": [
@@ -180,8 +180,8 @@
           }
         ],
         "watch_out": "Pyramids were giant royal tombs built for the afterlife rather than palaces where living families stayed.",
-        "prose_hash": "adbfad98fe",
-        "prose_fp": "2ef1af7c",
+        "prose_hash": "f0f8c2dbe0",
+        "prose_fp": "29a99c32",
         "question_hash": "0c98362dd7"
       },
       {
@@ -189,15 +189,15 @@
         "passage": [
           {
             "hint": "Splitting quarry rock",
-            "bullet": "Masons tapped copper chisels and soaked expanding wooden wedges → split heavy limestone cleanly"
+            "bullet": "Egyptians raised huge pyramids with no iron tools, tall cranes, or trucks!"
           },
           {
             "hint": "Floodwater river transport",
-            "bullet": "Wooden barges floated smooth white Tura limestone across the flooded Nile → reached Giza harbour"
+            "bullet": "Inside hot rock pits, masons tapped copper chisels with wood mallets to split rock."
           },
           {
             "hint": "Slippery desert sand",
-            "bullet": "Crews poured water ahead of wooden sledges → halved sand friction up sloping ramps"
+            "bullet": "Bright white Tura limestone rode across the flooded Nile on wood barges."
           }
         ],
         "context": [
@@ -225,8 +225,8 @@
           }
         ],
         "watch_out": "Pyramid builders had no iron tools or wheeled trucks—they used copper chisels, wooden sledges, and wet sand.",
-        "prose_hash": "b5897d8bfd",
-        "prose_fp": "47988281",
+        "prose_hash": "eb9da24134",
+        "prose_fp": "718fb721",
         "question_hash": "e07da5841d"
       },
       {
@@ -234,15 +234,15 @@
         "passage": [
           {
             "hint": "Workers' town rations",
-            "bullet": "Giza builders' villages held giant bakeries, cattle bones, and fish → fed valued workers well"
+            "bullet": "Old tales once claimed whipped slaves built Egypt's tombs."
           },
           {
             "hint": "Medical bone care",
-            "bullet": "Skeletons showed broken bones carefully set and healed → proved workers received skilled medical care"
+            "bullet": "New archaeology by Giza proved that tale false."
           },
           {
             "hint": "Rival team pride",
-            "bullet": "Paid farmers and craftworkers laboured in proud teams → Khafre also carved the Great Sphinx"
+            "bullet": "Diggers found neat walled builders' villages packed with bread ovens, beef bones, and daily fish shares."
           }
         ],
         "context": [
@@ -270,8 +270,8 @@
           }
         ],
         "watch_out": "Paid farmers and skilled craftworkers built the Giza pyramids—evidence of beef rations and medical care disproved the slave myth.",
-        "prose_hash": "6ee3b28385",
-        "prose_fp": "a57e55c1",
+        "prose_hash": "56c2c7199d",
+        "prose_fp": "7a8d632f",
         "question_hash": "69066d5258"
       }
     ],
@@ -281,15 +281,15 @@
         "passage": [
           {
             "hint": "Rulers and officials",
-            "bullet": "God-king Pharaoh ruled at the top → backed by viziers, nobles, and temple priests"
+            "bullet": "Ancient Egyptian society worked like a tall social pyramid topped by the god-king Pharaoh."
           },
           {
             "hint": "Record-keeping middle",
-            "bullet": "Educated scribes counted grain taxes above skilled craftworkers → workshops shaped treasures like blue-glazed William"
+            "bullet": "Beneath him stood chief aides called viziers, rich lords, and priests."
           },
           {
             "hint": "Wide farming base",
-            "bullet": "Millions of peasant farmers stood at the bottom → grew the grain feeding all Egypt"
+            "bullet": "Next came trained scribes who read scrolls, checked grain, and logged taxes."
           }
         ],
         "context": [
@@ -317,8 +317,8 @@
           }
         ],
         "watch_out": "Peasant farmers formed the largest group at the bottom of the social pyramid, yet their grain kept all Egypt alive.",
-        "prose_hash": "eed1f16daa",
-        "prose_fp": "c9a55c77",
+        "prose_hash": "1d995b89f7",
+        "prose_fp": "e626a22c",
         "question_hash": "f8ef9d1fee"
       },
       {
@@ -326,15 +326,15 @@
         "passage": [
           {
             "hint": "Cooling house design",
-            "bullet": "Whitewashed mud-brick walls and tiny high windows bounced heat away → flat roofs cooled sleepers"
+            "bullet": "Ordinary Egyptian homes stayed cool beneath fierce desert sun!"
           },
           {
             "hint": "Light river clothing",
-            "bullet": "Families wore airy white flax linen and papyrus sandals → stayed comfortable in desert heat"
+            "bullet": "Villagers shaped Nile mud and straw into mud-brick houses, painted white to bounce off heat."
           },
           {
             "hint": "Meals and leisure",
-            "bullet": "Villagers ate flatbread, lentils, onions, and figs → played thirty-square Senet games each evening"
+            "bullet": "High small vents kept rooms dark and cool while kin slept on flat roofs at night."
           }
         ],
         "context": [
@@ -362,8 +362,8 @@
           }
         ],
         "watch_out": "Ordinary Egyptians lived in whitewashed mud-brick houses rather than inside stone pyramids or limestone temples.",
-        "prose_hash": "8aaa1ecdda",
-        "prose_fp": "7be8dce1",
+        "prose_hash": "3ae311716a",
+        "prose_fp": "ccd08f04",
         "question_hash": "c79beafbd5"
       },
       {
@@ -371,15 +371,15 @@
         "passage": [
           {
             "hint": "Lost sacred script",
-            "bullet": "Scribes learned over 700 hieroglyphs → knowledge vanished completely centuries after ancient Egypt ended"
+            "bullet": "Few youths went to strict scribe school, where rich boys trained for years."
           },
           {
             "hint": "Three-script stone slab",
-            "bullet": "French soldiers found the 196 BC Rosetta Stone in 1799 → matched hieroglyphs with Ancient Greek"
+            "bullet": "Pupils copied over 700 hieroglyphs with reed pens on pot bits and papyrus rolls."
           },
           {
             "hint": "Royal name rings",
-            "bullet": "Jean-François Champollion compared Greek ruler names with oval cartouches → unlocked hieroglyphs in 1822"
+            "bullet": "Long after Egypt's rule fell, nobody alive could read those signs."
           }
         ],
         "context": [
@@ -407,8 +407,8 @@
           }
         ],
         "watch_out": "Do not mix up these three dates. The Rosetta Stone was carved in 196 BC, found in 1799, and decoded in 1822.",
-        "prose_hash": "9fb3df2a10",
-        "prose_fp": "2bbf6f1f",
+        "prose_hash": "d642089c46",
+        "prose_fp": "37864ed4",
         "question_hash": "6af9661cb6"
       }
     ],
@@ -418,15 +418,15 @@
         "passage": [
           {
             "hint": "Many specialised gods",
-            "bullet": "Polytheistic Egyptians worshipped Ra, Osiris, Isis, and Horus → jackal-headed Anubis guarded sandy tombs"
+            "bullet": "Ancient Egyptians were polytheistic, honouring scores of gods every day!"
           },
           {
             "hint": "Twin human spirits",
-            "bullet": "Every person possessed two spirits called the ka and the winged ba → survived after death"
+            "bullet": "Sun god Ra crossed bright skies while green Osiris ruled dark tombs beside wise Isis."
           },
           {
             "hint": "Need for preservation",
-            "bullet": "Both spirits needed a recognisable physical home → decayed bodies meant losing eternal afterlife"
+            "bullet": "Their brave falcon son Horus watched over every living king."
           }
         ],
         "context": [
@@ -454,8 +454,8 @@
           }
         ],
         "watch_out": "Polytheistic means worshipping many different gods and goddesses, unlike monotheism which worships only one god.",
-        "prose_hash": "ccf55bbecf",
-        "prose_fp": "26e5157c",
+        "prose_hash": "2c16b4042a",
+        "prose_fp": "6376a6d5",
         "question_hash": "5491a1e46d"
       },
       {
@@ -463,15 +463,15 @@
         "passage": [
           {
             "hint": "Organs and heart",
-            "bullet": "Four Canopic jars stored internal organs → priests kept the heart inside for judgement"
+            "bullet": "To keep dead flesh dry, priests led mummification over seventy days."
           },
           {
             "hint": "Forty-day drying step",
-            "bullet": "Dry natron salt absorbed moisture for forty days → stopped the body rotting before wrapping"
+            "bullet": "They sealed lungs, stomach, liver, and gut inside four carved Canopic jars."
           },
           {
             "hint": "Bandages and charms",
-            "bullet": "Priests wrapped oiled linen bandages with a heart scarab → added shabti figures to farm"
+            "bullet": "Priests kept the heart inside since they trusted it held true deeds!"
           }
         ],
         "context": [
@@ -499,8 +499,8 @@
           }
         ],
         "watch_out": "Priests never placed the heart into a Canopic jar—it stayed inside the chest so it could be weighed in the afterlife.",
-        "prose_hash": "d1c148f905",
-        "prose_fp": "34cd876e",
+        "prose_hash": "d77f1c0a5a",
+        "prose_fp": "0a3bae39",
         "question_hash": "0eb717a7b0"
       },
       {
@@ -508,15 +508,15 @@
         "passage": [
           {
             "hint": "Scales of judgement",
-            "bullet": "Book of the Dead spells guided spirits → Anubis weighed hearts against Ma'at's truth feather"
+            "bullet": "Painted Book of the Dead rolls led souls into the Hall of Two Truths."
           },
           {
             "hint": "Heavy wicked hearts",
-            "bullet": "Thoth recorded the verdict → monster Ammit devoured hearts weighed down by cruel deeds"
+            "bullet": "There, Anubis brought each soul for Weighing the Heart on gold scales!"
           },
           {
             "hint": "Light honest hearts",
-            "bullet": "Hearts lighter than the feather passed Osiris → entered the sunny Field of Reeds forever"
+            "bullet": "He weighed their heart against the feather of truth from Ma'at while Thoth marked scores."
           }
         ],
         "context": [
@@ -544,8 +544,8 @@
           }
         ],
         "watch_out": "The Book of the Dead was not one bound book. It was a painted papyrus scroll of spells placed inside a coffin.",
-        "prose_hash": "68074b7f74",
-        "prose_fp": "6a4c1584",
+        "prose_hash": "7fab376333",
+        "prose_fp": "d6a0c599",
         "question_hash": "8ea04db74f"
       }
     ],
@@ -555,15 +555,15 @@
         "passage": [
           {
             "hint": "Kingly royal symbols",
-            "bullet": "Hatshepsut crowned herself full pharaoh around 1479 BC → wore the striped headcloth and false beard"
+            "bullet": "Around 1550 BC, Egypt rose into a golden age ruled from Thebes beside huge Karnak temple."
           },
           {
             "hint": "Peaceful sea expedition",
-            "bullet": "Five trading ships sailed to Punt → returned with gold, ebony, and living frankincense trees"
+            "bullet": "Around 1479 BC, bold Hatshepsut crowned herself full pharaoh."
           },
           {
             "hint": "Cliffside temple carvings",
-            "bullet": "Grand reliefs at Deir el-Bahari celebrated her Punt voyage → showcased peaceful New Kingdom wealth"
+            "bullet": "Stone statues showed her wearing the striped cloth and royal false beard of kingship."
           }
         ],
         "context": [
@@ -591,8 +591,8 @@
           }
         ],
         "watch_out": "Hatshepsut ruled as a full crowned pharaoh in her own right rather than merely serving as a king's wife.",
-        "prose_hash": "92b2989aeb",
-        "prose_fp": "d377ebfd",
+        "prose_hash": "a56161d4ca",
+        "prose_fp": "cea04cee",
         "question_hash": "18622db1b1"
       },
       {
@@ -600,15 +600,15 @@
         "passage": [
           {
             "hint": "Single sun-disc worship",
-            "bullet": "Akhenaten and Nefertiti rejected traditional gods → worshipped only the golden sun-disc called Aten"
+            "bullet": "A hundred years on, King Akhenaten and Queen Nefertiti stunned Egypt's temple priests!"
           },
           {
             "hint": "New desert capital",
-            "bullet": "Royal court abandoned Thebes and Karnak's priests → built a brand-new Nile city at Amarna"
+            "bullet": "Leaving old gods behind, both praised one bright sun-disc called Aten."
           },
           {
             "hint": "Powerful royal partner",
-            "bullet": "Nefertiti led sun offerings and wore a tall blue crown → priests restored old gods afterwards"
+            "bullet": "Together they built a fresh desert town named Amarna beside the Nile."
           }
         ],
         "context": [
@@ -636,8 +636,8 @@
           }
         ],
         "watch_out": "Akhenaten's worship of the sun-disc Aten did not last permanently—priests restored Egypt's traditional gods soon after his death.",
-        "prose_hash": "06456ed03f",
-        "prose_fp": "3f428b03",
+        "prose_hash": "823edc2de2",
+        "prose_fp": "65bc0132",
         "question_hash": "2e977063f3"
       },
       {
@@ -645,15 +645,15 @@
         "passage": [
           {
             "hint": "Chariot clash and peace",
-            "bullet": "Clashed with Hittite chariots at Kadesh → sealed the world's oldest written peace treaty"
+            "bullet": "Next ruled Ramesses II, known as Ramesses the Great, for sixty-six years."
           },
           {
             "hint": "Long peaceful rule",
-            "bullet": "Ruled Egypt for sixty-six years → brought long stability after years of border warfare"
+            "bullet": "In 1274 BC, young Ramesses drove war chariots against the Hittite host at Kadesh."
           },
           {
             "hint": "Giant cliff statues",
-            "bullet": "Carved four twenty-metre statues at Abu Simbel → aligned inner chambers with twice-yearly sunbeams"
+            "bullet": "Neither side broke through, and border raids dragged on for years."
           }
         ],
         "context": [
@@ -681,8 +681,8 @@
           }
         ],
         "watch_out": "Ramesses II did not crush the Hittites outright at Kadesh—neither army won clearly, leading to their 1259 BC peace treaty.",
-        "prose_hash": "91b45a546c",
-        "prose_fp": "b2fed617",
+        "prose_hash": "70807408e5",
+        "prose_fp": "382bb1a2",
         "question_hash": "b260b79320"
       }
     ],
@@ -692,15 +692,15 @@
         "passage": [
           {
             "hint": "Hidden desert canyon",
-            "bullet": "Rulers abandoned visible pyramids → cut hidden rock tombs inside the Valley of the Kings"
+            "bullet": "Tall pyramids stood out on sand and lured grave thieves."
           },
           {
             "hint": "Sudden young death",
-            "bullet": "Tutankhamun died aged nineteen in 1323 BC → buried inside a modest underground tomb, KV62"
+            "bullet": "So later kings cut hidden cliff tombs in the Valley of the Kings."
           },
           {
             "hint": "Accidental rubble shield",
-            "bullet": "Later tomb builders dumped limestone chips over KV62's steps → hid his treasures from thieves"
+            "bullet": "Boy-king Tutankhamun took the throne aged nine near 1332 BC and brought back old gods."
           }
         ],
         "context": [
@@ -728,8 +728,8 @@
           }
         ],
         "watch_out": "Tutankhamun was buried in a small underground cliff tomb in the Valley of the Kings rather than inside a pyramid.",
-        "prose_hash": "0d13e36c67",
-        "prose_fp": "07cf191e",
+        "prose_hash": "458ebc168f",
+        "prose_fp": "e8fc7dc9",
         "question_hash": "8d21afe774"
       },
       {
@@ -737,15 +737,15 @@
         "passage": [
           {
             "hint": "Greek royal dynasty",
-            "bullet": "Alexander the Great founded Alexandria in 332 BC → general Ptolemy started Greek-speaking Ptolemaic rule"
+            "bullet": "Years later, Greek war chief Alexander the Great reached Egypt in 332 BC."
           },
           {
             "hint": "Queen of many languages",
-            "bullet": "Cleopatra VII ruled wisely from 51 BC → spoke Egyptian alongside eight other languages"
+            "bullet": "He built sea port Alexandria, famed for its white lighthouse and grand scroll hall."
           },
           {
             "hint": "Roman naval victory",
-            "bullet": "Roman forces defeated Cleopatra's fleet in 30 BC → ended pharaoh rule and made Egypt Roman"
+            "bullet": "Soon his aide Ptolemy started the Greek Ptolemaic dynasty, or royal line."
           }
         ],
         "context": [
@@ -773,26 +773,26 @@
           }
         ],
         "watch_out": "Cleopatra VII lived closer in time to us today than to Khufu's Great Pyramid—and came from the Greek Ptolemaic dynasty.",
-        "prose_hash": "843cae5a3c",
-        "prose_fp": "c582fe03",
+        "prose_hash": "79390611e8",
+        "prose_fp": "4af40f0e",
         "question_hash": "5be4043b2a"
       },
       {
         "stage": 3,
-        "prose_hash": "b8a4643bb4",
+        "prose_hash": "17bfc7e704",
         "question_hash": "9473ad2950",
         "passage": [
           {
             "hint": "Hidden steps in 1922",
-            "bullet": "Water-boy Hussein Abdel Rassoul found a hidden step in November 1922 → led to sixteen buried stairs and sealed doors"
+            "bullet": "Two thousand years on, Howard Carter dug beside local Egyptian workers in the valley."
           },
           {
             "hint": "Wonderful things inside",
-            "bullet": "Howard Carter peered inside and gasped \"Wonderful things!\" → over 5,000 treasures filled the small tomb"
+            "bullet": "In November 1922, water boy Hussein Abdel Rassoul spotted a buried stone step."
           },
           {
             "hint": "Solid gold death mask",
-            "bullet": "Inside the stone sarcophagus shone an 11-kilogram gold death mask → cataloguing the tomb took ten years"
+            "bullet": "Sixteen steps down stood sealed doors, where Carter breathed: \"Wonderful things!"
           }
         ],
         "context": [
@@ -820,7 +820,7 @@
           }
         ],
         "watch_out": "Howard Carter did not dig alone. Egyptian workers and water-boy Hussein Abdel Rassoul helped uncover Tutankhamun’s tomb.",
-        "prose_fp": "0e098644"
+        "prose_fp": "8c5ccaa0"
       }
     ]
   }
