@@ -7,15 +7,15 @@
         "passage": [
           {
             "hint": "London merchants",
-            "bullet": "218 London merchants pooled £68,000 → funded armed galleons without risking royal money"
+            "bullet": "On New Year’s Eve 1600, Queen Elizabeth I signed a royal charter for 218 London merchants."
           },
           {
             "hint": "Exclusive trading rights",
-            "bullet": "Elizabeth I granted an exclusive monopoly → no rival English ships could legally trade in Asia"
+            "bullet": "Asian pepper and fine cotton sold dear in Europe, yet long sea voyages risked wreck."
           },
           {
             "hint": "Huge spice profits",
-            "bullet": "Captain James Lancaster brought back pepper and cotton → delivered over 300% profit"
+            "bullet": "Elizabeth gave them an exclusive monopoly so rival English ships could not trade in Asia."
           }
         ],
         "context": [
@@ -43,8 +43,8 @@
           }
         ],
         "watch_out": "The East India Company began in 1600 as a private London trading firm, not a branch of the British army or government.",
-        "prose_hash": "9a00bd7318",
-        "prose_fp": "68e4c2a2",
+        "prose_hash": "ef4a3c1ce5",
+        "prose_fp": "cd86a3cf",
         "question_hash": "1f200dca3a"
       },
       {
@@ -52,15 +52,15 @@
         "passage": [
           {
             "hint": "Asking the Emperor",
-            "bullet": "Ambassador Sir Thomas Roe bowed to Emperor Jahangir → won permission to trade at Surat"
+            "bullet": "In 1615, King James I sent envoy Sir Thomas Roe to India."
           },
           {
             "hint": "Coastal warehouses",
-            "bullet": "Walled coastal warehouses called factories grew into armed forts at Surat, Madras, Bombay, and Calcutta"
+            "bullet": "Then, the wealthy Mughal Empire ruled most of India and made a quarter of the world’s goods."
           },
           {
             "hint": "Hired Indian guards",
-            "bullet": "Company bosses hired and trained local Indian soldiers called sepoys → turned depots into fortresses"
+            "bullet": "Roe bowed low before Mughal Emperor Jahangir and asked leave to open English trade posts."
           }
         ],
         "context": [
@@ -88,8 +88,8 @@
           }
         ],
         "watch_out": "Seventeenth-century Company factories were walled coastal warehouses run by trading agents, not industrial steam mills with machines.",
-        "prose_hash": "9b40260855",
-        "prose_fp": "a9d0196d",
+        "prose_hash": "1588dd17d5",
+        "prose_fp": "65760ab1",
         "question_hash": "1ee0b824d7"
       },
       {
@@ -97,15 +97,15 @@
         "passage": [
           {
             "hint": "Illegal fort cannons",
-            "bullet": "British traders mounted heavy cannons at Fort William without permission → defied Bengal's ruler"
+            "bullet": "After 1707, central Mughal rule faded, and local princes called Nawabs governed rich Bengal."
           },
           {
             "hint": "Defending Bengal's rule",
-            "bullet": "Nawab Siraj ud-Daulah marched 50,000 soldiers on Calcutta → captured Fort William in three days"
+            "bullet": "In 1756, British traders at Fort William in Calcutta set up big cannons without asking Bengal’s young Nawab Siraj ud-Daulah."
           },
           {
             "hint": "Exaggerated guardroom story",
-            "bullet": "Company writers exaggerated Black Hole guardroom deaths → stirred up London calls for conquest"
+            "bullet": "Angry at armed defiance inside his land, Siraj marched 50,000 soldiers on Calcutta."
           }
         ],
         "context": [
@@ -133,8 +133,8 @@
           }
         ],
         "watch_out": "Siraj ud-Daulah did not attack Calcutta for no reason—he marched to stop a foreign firm mounting illegal cannons inside his province.",
-        "prose_hash": "26c2e478f4",
-        "prose_fp": "324350a4",
+        "prose_hash": "6e23897ab4",
+        "prose_fp": "44cc72cc",
         "question_hash": "6bac79b1b6"
       },
       {
@@ -142,15 +142,15 @@
         "passage": [
           {
             "hint": "Secret bribery plot",
-            "bullet": "Outnumbered Robert Clive bribed Siraj's chief general Mir Jafar with the Nawab's throne"
+            "bullet": "To take back Calcutta, the Company sent commander Robert Clive north with warships and drilled sepoy troops."
           },
           {
             "hint": "Monsoon rain luck",
-            "bullet": "Tarpaulins kept British gunpowder dry during midday rain → Siraj's uncovered powder turned to mud"
+            "bullet": "Retaking the port, Clive met Siraj’s huge force by mango groves at Plassey on 23 June 1757."
           },
           {
             "hint": "Treason on the field",
-            "bullet": "Mir Jafar kept his troops motionless on 23 June 1757 → dry British cannons won Plassey"
+            "bullet": "Backed by wealthy Bengali bankers, Clive secretly bribed Siraj’s top general, Mir Jafar, with the Nawab’s throne."
           }
         ],
         "context": [
@@ -178,26 +178,26 @@
           }
         ],
         "watch_out": "Plassey was won mainly through secret bribery, Bengali banker backing, and Mir Jafar's treason rather than larger British numbers.",
-        "prose_hash": "229f0eec26",
-        "prose_fp": "813b8f9d",
+        "prose_hash": "e8e281d4c2",
+        "prose_fp": "325c71d2",
         "question_hash": "8d0ebc20ef"
       },
       {
         "stage": 5,
-        "prose_hash": "dd5fa6f661",
+        "prose_hash": "617d734d51",
         "question_hash": "3a4832025e",
         "passage": [
           {
             "hint": "Treaty of Allahabad",
-            "bullet": "After winning at Buxar, Clive met Emperor Shah Alam II in 1765 → gained the Diwani"
+            "bullet": "After winning the Battle of Buxar, Robert Clive met beaten Mughal Emperor Shah Alam II in 1765."
           },
           {
             "hint": "Company collects taxes",
-            "bullet": "The Diwani let a London trading firm collect land taxes across Bengal, Bihar, and Orissa"
+            "bullet": "Inside Clive’s tent, Shah Alam signed the Treaty of Allahabad, handing the Company the Diwani."
           },
           {
             "hint": "1770 Bengal famine",
-            "bullet": "Stripping tax from drought-hit villages triggered the 1770 Bengal famine → ten million people starved"
+            "bullet": "That prize gave London clerks the right to gather land taxes across Bengal, Bihar, and Orissa."
           }
         ],
         "context": [
@@ -225,26 +225,26 @@
           }
         ],
         "watch_out": "The 1770 Bengal famine was not caused by drought alone—Company collectors kept stripping land taxes from starving villages.",
-        "prose_fp": "9f335ed5"
+        "prose_fp": "454be188"
       }
     ],
     "lesson_2": [
       {
         "stage": 1,
-        "prose_hash": "1c539678bf",
+        "prose_hash": "2744a35504",
         "question_hash": "5ed99ab467",
         "passage": [
           {
             "hint": "Outward cargo",
-            "bullet": "Ships left Liverpool and Bristol with guns, brass pans, iron bars, and textiles for West Africa"
+            "bullet": "From docks in Liverpool and Bristol, British ships sailed south to West Africa packed with guns, brass pans, iron bars, and cloth."
           },
           {
             "hint": "Captives traded",
-            "bullet": "Captains swapped factory goods for kidnapped African men, women, and children along the coast"
+            "bullet": "This outward run launched the triangular trade."
           },
           {
             "hint": "Plantation profits",
-            "bullet": "Ships returned to Britain with slave-grown sugar, rum, tobacco, and cotton → enriched British ports"
+            "bullet": "On African shores, captains swapped metal wares with local rulers and raiders for kidnapped men, women, and children."
           }
         ],
         "context": [
@@ -272,22 +272,22 @@
           }
         ],
         "watch_out": "Triangular trade did not enrich only Caribbean planters—British factories, shipbuilders, banks, and port cities profited from every leg.",
-        "prose_fp": "24a30d2e"
+        "prose_fp": "83486c78"
       },
       {
         "stage": 2,
         "passage": [
           {
             "hint": "Royal family monopoly",
-            "bullet": "King Charles II and James, Duke of York launched the Royal African Company monopoly in 1672"
+            "bullet": "In 1672, King Charles II granted a royal charter creating the Royal African Company under his brother James, Duke of York."
           },
           {
             "hint": "Branded in sea forts",
-            "bullet": "Guards locked captives in stone barracoons and branded RAC on their chests → enforced ownership"
+            "bullet": "Guarded by Royal Navy guns, royal courtiers ran slave trading as a state monopoly."
           },
           {
             "hint": "1713 Spanish contract",
-            "bullet": "Winning the 1713 Spanish Asiento gave Britain the exclusive right to supply Spanish America"
+            "bullet": "Along West Africa’s coast, guards locked captives in stone prison forts called barracoons and branded RAC onto their chests."
           }
         ],
         "context": [
@@ -315,8 +315,8 @@
           }
         ],
         "watch_out": "British slave trading was not run only by rogue pirates—the Stuart royal family personally led and profited from the Royal African Company.",
-        "prose_hash": "e5b4a8d9b9",
-        "prose_fp": "bfb28e6b",
+        "prose_hash": "b66e2b3419",
+        "prose_fp": "2d08e473",
         "question_hash": "196f983057"
       },
       {
@@ -324,15 +324,15 @@
         "passage": [
           {
             "hint": "Packed below deck",
-            "bullet": "Hundreds lay chained on wooden shelves with sixteen inches of width → less room than a coffin"
+            "bullet": "The grim eight-week sea crossing from West Africa to the Americas was known as the Middle Passage."
           },
           {
             "hint": "Disease in the hold",
-            "bullet": "Iron shackles in stifling, filthy holds spread terrible seasickness, deadly dysentery, and fevers"
+            "bullet": "In pitch-black ship holds, hundreds of captives lay chained tight on wooden shelves below deck."
           },
           {
             "hint": "High death toll",
-            "bullet": "Roughly one in six captive Africans died at sea → sailors threw bodies into the Atlantic"
+            "bullet": "Each person received barely sixteen inches of space, narrower than a coffin."
           }
         ],
         "context": [
@@ -360,26 +360,26 @@
           }
         ],
         "watch_out": "Captive Africans were not passive on the Middle Passage—crews used nets and heavy chains precisely because shipboard revolts were frequent.",
-        "prose_hash": "13a07ab148",
-        "prose_fp": "650654b7",
+        "prose_hash": "8d7c70bb68",
+        "prose_fp": "d86be65e",
         "question_hash": "1d5ec65dc3"
       },
       {
         "stage": 4,
-        "prose_hash": "752178d4a2",
+        "prose_hash": "83457cd3e6",
         "question_hash": "11f57f7664",
         "passage": [
           {
             "hint": "Slavery inside Britain",
-            "bullet": "Returning planters, captains, and merchants brought enslaved Africans into London, Bristol, Liverpool, and Portsmouth"
+            "bullet": "Slavery reached far beyond distant plantations."
           },
           {
             "hint": "800 runaway adverts",
-            "bullet": "Over 800 British newspaper adverts offered gold guineas to catch escapees like Hannibal and Pembroke"
+            "bullet": "Across the 1700s, returning planters and sea captains brought enslaved Africans into London, Bristol, Liverpool, and Portsmouth."
           },
           {
             "hint": "1772 Somerset ruling",
-            "bullet": "Judge Lord Mansfield ruled masters in England could not force an escaped person onto a slave ship"
+            "bullet": "Over eight hundred British paper adverts offered gold coins to catch young runaways."
           }
         ],
         "context": [
@@ -407,24 +407,24 @@
           }
         ],
         "watch_out": "Lord Mansfield's 1772 Somerset ruling stopped forced removal onto slave ships from England, but it did not end slavery across the empire.",
-        "prose_fp": "24e7f41b"
+        "prose_fp": "93eafde9"
       },
       {
         "stage": 5,
-        "prose_hash": "e632a5ec1f",
+        "prose_hash": "092d212879",
         "question_hash": "317a399b32",
         "passage": [
           {
             "hint": "133 drowned off Zong",
-            "bullet": "After navigation mistakes near Jamaica in 1781, Captain Collingwood threw 133 chained captives overboard"
+            "bullet": "Out at sea, English law still counted captive humans as insured cargo."
           },
           {
             "hint": "Insurance claim",
-            "bullet": "Liverpool's Gregson owners claimed £30 per person → treated drowned human beings as insured cargo"
+            "bullet": "In November 1781, lost bearings slowed Liverpool ship Zong near Jamaica."
           },
           {
             "hint": "1783 court shock",
-            "bullet": "Equiano alerted Granville Sharp → Solicitor-General John Lee compared captives to horses with zero murder charges"
+            "bullet": "Even in rain, Captain Luke Collingwood ordered crewmen to cast 133 chained captives overboard."
           }
         ],
         "context": [
@@ -452,7 +452,7 @@
           }
         ],
         "watch_out": "The 1783 Zong hearing was an insurance dispute, not a murder trial—nobody was ever put on trial for killing the 133 captives.",
-        "prose_fp": "f00bf55b"
+        "prose_fp": "0f63bb65"
       }
     ],
     "lesson_3": [
@@ -461,15 +461,15 @@
         "passage": [
           {
             "hint": "1655 English invasion",
-            "bullet": "Oliver Cromwell's 1655 Western Design fleet seized Jamaica from Spain → shattered Spanish control"
+            "bullet": "In May 1655, English ruler Oliver Cromwell sent warships to the Caribbean under his Western Design raid."
           },
           {
             "hint": "Escape to the mountains",
-            "bullet": "Enslaved Africans seized the wartime chaos → fled into Jamaica's steep Blue Mountains"
+            "bullet": "English soldiers attacked and took Jamaica from the Spanish Empire."
           },
           {
             "hint": "Free Maroon towns",
-            "bullet": "Self-liberated Maroons grew crops and built independent towns → defended their freedom for decades"
+            "bullet": "As beaten Spanish planters fled into smoke, enslaved Africans seized the chaos to break free."
           }
         ],
         "context": [
@@ -497,8 +497,8 @@
           }
         ],
         "watch_out": "Jamaican Maroons did not wait for Europeans to free them—they freed themselves in 1655 and defended their towns for decades.",
-        "prose_hash": "e634bb37f5",
-        "prose_fp": "09da2d69",
+        "prose_hash": "50ab27b1a1",
+        "prose_fp": "5dcfabde",
         "question_hash": "636d2c125f"
       },
       {
@@ -506,15 +506,15 @@
         "passage": [
           {
             "hint": "Dawn-to-dusk gangs",
-            "bullet": "Armed overseers used cowhide whips to force field gangs to cut sugar cane all day"
+            "bullet": "Down on Jamaica’s coastal flats, British planters turned the island into a sugar mill run by enslaved field gangs."
           },
           {
             "hint": "Dangerous sugar mills",
-            "bullet": "Exhausted workers laboured eighteen-hour harvest shifts → heavy iron rollers easily crushed tired hands"
+            "bullet": "Armed overseers cracked cowhide whips to drive gangs cutting tall cane from dawn till dusk."
           },
           {
             "hint": "High death rates",
-            "bullet": "Starvation and brutal overwork killed thousands → rich absentee planters simply bought fresh captives yearly"
+            "bullet": "At harvest, tired workers toiled eighteen hours a day so cut cane would not spoil."
           }
         ],
         "context": [
@@ -542,8 +542,8 @@
           }
         ],
         "watch_out": "Sugar estates were not simple farms—they ran like deadly early factories combining brutal field gangs with dangerous crushing machinery.",
-        "prose_hash": "2563a86778",
-        "prose_fp": "3c188edf",
+        "prose_hash": "6ce6760405",
+        "prose_fp": "6368ed59",
         "question_hash": "5c30ad75f9"
       },
       {
@@ -551,15 +551,15 @@
         "passage": [
           {
             "hint": "Quiet daily sabotage",
-            "bullet": "Workers broke tool handles, worked slowly, faked sickness, and cracked copper pans to cut profits"
+            "bullet": "Even unarmed, enslaved folk resisted plantation control daily."
           },
           {
             "hint": "Keeping African culture",
-            "bullet": "Inside cabins at night, families preserved West African songs, spiritual rituals, and herbal medicine"
+            "bullet": "Field gangs used quiet sabotage by snapping tool handles, slowing pace, and faking sudden illness to shrink sugar output."
           },
           {
             "hint": "Anansi spider stories",
-            "bullet": "Elders told Anansi spider tales around fires → celebrated a small trickster outwitting cruel enemies"
+            "bullet": "Inside boiling houses, workers sometimes cracked copper pans or ruined pans of sweet syrup on purpose."
           }
         ],
         "context": [
@@ -587,8 +587,8 @@
           }
         ],
         "watch_out": "Resistance did not mean only armed revolts—quiet daily sabotage and keeping West African culture alive fought slavery every single day.",
-        "prose_hash": "f10bbf1767",
-        "prose_fp": "53101b6c",
+        "prose_hash": "49d4c20f11",
+        "prose_fp": "3035ddd7",
         "question_hash": "a4201e5646"
       },
       {
@@ -596,15 +596,15 @@
         "passage": [
           {
             "hint": "Queen Nanny's leadership",
-            "bullet": "Asante strategist Queen Nanny led eastern Windward Maroons with military skill and spiritual authority"
+            "bullet": "High in eastern Jamaica’s peaks, Windward Maroons fought under Queen Nanny, a bold Asante war chief and spiritual guide."
           },
           {
             "hint": "Forest leaf disguise",
-            "bullet": "Fighters hid head-to-toe in living branch camouflage → ambushed redcoats along narrow forest paths"
+            "bullet": "British redcoats climbing wet, narrow forest trails in bright wool coats made clear targets."
           },
           {
             "hint": "Abeng horn signals",
-            "bullet": "Lookouts blew coded calls on the curved abeng cow-horn → guided fast guerrilla ambushes"
+            "bullet": "Maroon scouts on high cliffs blew coded notes on a curved abeng horn."
           }
         ],
         "context": [
@@ -632,8 +632,8 @@
           }
         ],
         "watch_out": "Queen Nanny was a real Asante military leader recorded in colonial letters, though British officials tried to dismiss her as a witch.",
-        "prose_hash": "b6274273ce",
-        "prose_fp": "0ed9918f",
+        "prose_hash": "5a9f314871",
+        "prose_fp": "9ede3341",
         "question_hash": "a0990b92be"
       },
       {
@@ -641,15 +641,15 @@
         "passage": [
           {
             "hint": "British troops worn out",
-            "bullet": "Failed jungle marches and fevers forced Governor Edward Trelawny to ask for peace in 1739"
+            "bullet": "Worn out by years of failed jungle hunts and tropical fevers, Britain finally asked for peace."
           },
           {
             "hint": "Free Maroon land",
-            "bullet": "The 1739 peace treaty officially recognised Maroon freedom and guaranteed 1,500 acres of mountain land"
+            "bullet": "In 1739, Jamaica’s Governor Edward Trelawny sent envoys under a white truce flag up to Maroon camps."
           },
           {
             "hint": "Painful return rule",
-            "bullet": "British officials insisted Maroons must help return future runaway captives who escaped plantations"
+            "bullet": "That 1739 peace treaty formally owned Maroon freedom and granted 1,500 sovereign acres of hills."
           }
         ],
         "context": [
@@ -677,8 +677,8 @@
           }
         ],
         "watch_out": "The 1739 treaty won real freedom for existing Maroons, yet its runaway clause also helped stabilise British plantation slavery.",
-        "prose_hash": "0f0562e620",
-        "prose_fp": "012bd0f8",
+        "prose_hash": "6ea76eed35",
+        "prose_fp": "a714ab79",
         "question_hash": "a1163a82fb"
       }
     ],
@@ -688,15 +688,15 @@
         "passage": [
           {
             "hint": "Huge war debt",
-            "bullet": "Winning the Seven Years' War in 1763 left Britain £133m in debt → London sought cheaper defence"
+            "bullet": "Along North America’s east shore sat Britain’s Thirteen Colonies, home to two million settlers."
           },
           {
             "hint": "1763 western border",
-            "bullet": "King George III's Proclamation Line banned settlers west of the Appalachians → angered land-hungry colonists"
+            "bullet": "In 1763, colonists cheered beating France in the Seven Years’ War, yet victory left Britain with a giant £133m war debt."
           },
           {
             "hint": "Housing British troops",
-            "bullet": "Quartering Acts forced colonial towns to house and feed 10,000 redcoats during peacetime"
+            "bullet": "To stop costly frontier wars with Native American nations, King George III drew the Proclamation Line of 1763."
           }
         ],
         "context": [
@@ -724,8 +724,8 @@
           }
         ],
         "watch_out": "Winning the Seven Years' War actually weakened Britain's grip—defeating France meant colonists needed British troops less just as taxes rose.",
-        "prose_hash": "59fccfe845",
-        "prose_fp": "a1a17516",
+        "prose_hash": "072de79a2c",
+        "prose_fp": "18000bb0",
         "question_hash": "2bc2df84f5"
       },
       {
@@ -733,15 +733,15 @@
         "passage": [
           {
             "hint": "No tax without votes",
-            "bullet": "The 1765 Stamp Act taxed newspapers and cards → colonists protested taxation without representation"
+            "bullet": "To clear Britain’s war debt, Parliament passed the 1765 Stamp Act."
           },
           {
             "hint": "Sons of Liberty protests",
-            "bullet": "Sons of Liberty burned tax stamps and frightened stamp collectors into quitting their jobs"
+            "bullet": "Every colonial paper, legal deed, leaflet, and card pack needed a paid British tax stamp."
           },
           {
             "hint": "Refusing British goods",
-            "bullet": "Coordinated colonial import boycotts hurt British factories → forced MPs to repeal the tax in 1766"
+            "bullet": "Since settlers elected zero MPs to Westminster, they cried that taxation without representation broke British subject rights."
           }
         ],
         "context": [
@@ -769,8 +769,8 @@
           }
         ],
         "watch_out": "Colonists did not protest only because stamps cost money—they feared any tax passed without elected colonial MPs would destroy self-rule.",
-        "prose_hash": "c5e3b1a3fa",
-        "prose_fp": "d516a67b",
+        "prose_hash": "1ed8da41db",
+        "prose_fp": "9c63603a",
         "question_hash": "404c1a2165"
       },
       {
@@ -778,15 +778,15 @@
         "passage": [
           {
             "hint": "Chaotic street clash",
-            "bullet": "On 5 March 1770, panicked redcoats pelted with ice and shells shot five colonists dead"
+            "bullet": "Rage flared in Boston after Britain posted soldiers, called redcoats, outside the customs house."
           },
           {
             "hint": "One-sided print",
-            "bullet": "Paul Revere's engraving showed an ordered shooting into peaceful citizens → left out flying ice completely"
+            "bullet": "On a freezing night, 5 March 1770, crowds threw snowballs, ice, and sharp oyster shells at a lone guard on King Street."
           },
           {
             "hint": "Anger across colonies",
-            "bullet": "Revere's print turned Crispus Attucks and four others into martyrs → inflamed anti-British fury"
+            "bullet": "Amid shouts and clanging bells, rattled redcoats fired muskets straight into the crowd."
           }
         ],
         "context": [
@@ -814,26 +814,26 @@
           }
         ],
         "watch_out": "Paul Revere's print was propaganda rather than a true record—it left out the snowballs, ice, and chaos to look like planned murder.",
-        "prose_hash": "62414144cd",
-        "prose_fp": "0ea9a151",
+        "prose_hash": "b961ee8643",
+        "prose_fp": "5dbf5ecc",
         "question_hash": "cc395d8688"
       },
       {
         "stage": 4,
-        "prose_hash": "de82f9b349",
+        "prose_hash": "6b4a10e09e",
         "question_hash": "65799814d5",
         "passage": [
           {
             "hint": "Saving a failing firm",
-            "bullet": "In May 1773, MPs passed the Tea Act to sell 18 million pounds of unsold Company tea"
+            "bullet": "By May 1773, the struggling East India Company held 18m pounds of unsold surplus tea in London stores."
           },
           {
             "hint": "Cheaper tea monopoly",
-            "bullet": "The Company could sell straight to America cheaper than Dutch tea → bypassed local merchants"
+            "bullet": "Since many MPs owned Company shares, Parliament passed the Tea Act to save the firm."
           },
           {
             "hint": "Seen as a trap",
-            "bullet": "Colonists refused cheaper tea because it forced taxes without consent → crowds blocked tea ships"
+            "bullet": "It gave the Company a monopoly to sell straight to America, undercutting smuggled Dutch imports."
           }
         ],
         "context": [
@@ -860,23 +860,23 @@
             "stem": "Seeing a trap to enforce ____________ without consent, crowds across American ports..."
           }
         ],
-        "watch_out": "Colonists did not oppose the 1773 Tea Act because tea got dearer—it got cheaper, yet buying it meant accepting Parliament's right to tax.",
-        "prose_fp": "57216886"
+        "watch_out": "Colonists did not oppose the 1773 Tea Act because tea got dearer—it got cheaper. Buying it meant accepting Parliament's right to tax.",
+        "prose_fp": "254852ae"
       },
       {
         "stage": 5,
         "passage": [
           {
             "hint": "Boston Tea Party",
-            "bullet": "Disguised Sons of Liberty dumped 342 chests worth £10,000 into Boston Harbour on 16 December 1773"
+            "bullet": "At Boston docks, the royal governor refused to clear three tea ships without tax payment."
           },
           {
             "hint": "Closing Boston's port",
-            "bullet": "Parliament's 1774 Coercive Acts closed Boston's port to all trade until the tea was repaid"
+            "bullet": "On 16 December 1773, Sons of Liberty rebels in Mohawk paint and blankets crept onto the pier."
           },
           {
             "hint": "Ending local rule",
-            "bullet": "Britain shut down Massachusetts's elected government → united the other colonies behind Boston"
+            "bullet": "Boarding those vessels, they split 342 chests and dumped £10,000 of tea into Boston Harbour."
           }
         ],
         "context": [
@@ -904,8 +904,8 @@
           }
         ],
         "watch_out": "London passed the 1774 Coercive Acts to isolate Massachusetts, yet the harsh crackdown backfired by uniting the other colonies behind Boston.",
-        "prose_hash": "30f3eb41e9",
-        "prose_fp": "e60249a3",
+        "prose_hash": "549e47acc1",
+        "prose_fp": "e8ceaaac",
         "question_hash": "6aadf616c2"
       }
     ],
@@ -915,15 +915,15 @@
         "passage": [
           {
             "hint": "Shots at Lexington",
-            "bullet": "Redcoats marched for Concord weapon stores on 19 April 1775 → a shot on Lexington Green started war"
+            "bullet": "Before dawn on 19 April 1775, Boston rider Paul Revere galloped out to alert town militias."
           },
           {
             "hint": "Dunmore's freedom offer",
-            "bullet": "Lord Dunmore promised freedom to enslaved Black workers who fled rebel masters to join Britain"
+            "bullet": "British redcoats were marching toward Concord to seize rebel munitions stores."
           },
           {
             "hint": "Southern planters panic",
-            "bullet": "Thousands crossed British lines → drove furious southern slaveholders to back full independence"
+            "bullet": "On Lexington Green, armed colonial farmers blocked the road, and one sudden shot lit open war."
           }
         ],
         "context": [
@@ -951,8 +951,8 @@
           }
         ],
         "watch_out": "Lord Dunmore was not an anti-slavery hero—his 1775 offer was a war tactic aimed only at rebel masters while Loyalists kept captives.",
-        "prose_hash": "181bc18374",
-        "prose_fp": "7d5cbb4a",
+        "prose_hash": "a81bd7a0d6",
+        "prose_fp": "d7170625",
         "question_hash": "15c6f7f776"
       },
       {
@@ -960,15 +960,15 @@
         "passage": [
           {
             "hint": "Equal rights claim",
-            "bullet": "Thomas Jefferson's 1776 Declaration claimed all men were created equal with rights to life and liberty"
+            "bullet": "In July 1776, colonial delegates met at the Continental Congress in Philadelphia to break from King George III."
           },
           {
             "hint": "Founders owned people",
-            "bullet": "Forty-one of the fifty-six men who signed the Declaration owned enslaved people, including Jefferson"
+            "bullet": "Virginia planter Thomas Jefferson wrote the Declaration of Independence, claiming all men were created equal with rights to life and liberty."
           },
           {
             "hint": "Half a million enslaved",
-            "bullet": "When white colonists won freedom, half a million Black people remained trapped in chattel slavery"
+            "bullet": "Yet an enslaved teen named Robert Hemings waited on Jefferson right there."
           }
         ],
         "context": [
@@ -996,26 +996,26 @@
           }
         ],
         "watch_out": "People in 1776 noticed this hypocrisy straight away—critics like Samuel Johnson immediately mocked slaveholders demanding liberty.",
-        "prose_hash": "c061eb7793",
-        "prose_fp": "6ab26e91",
+        "prose_hash": "9e9aae7bbc",
+        "prose_fp": "be30e3f1",
         "question_hash": "0a1c99a3f7"
       },
       {
         "stage": 3,
-        "prose_hash": "a02086bffe",
+        "prose_hash": "7fe74f3403",
         "question_hash": "9b02e95109",
         "passage": [
           {
             "hint": "Saratoga victory 1777",
-            "bullet": "In October 1777, American soldiers trapped a British army at Saratoga → proved rebels could win"
+            "bullet": "Earlier in 1776, writer Thomas Paine printed a blunt booklet titled Common Sense, urging settlers to ditch kingship."
           },
           {
             "hint": "France joins in 1778",
-            "bullet": "Seeking revenge after losing Canada, France's King Louis XVI joined America with warships and troops"
+            "bullet": "Hungry rebel troops fought hard until October 1777, when Americans ringed a British force at Saratoga in New York."
           },
           {
             "hint": "Defending sugar islands",
-            "bullet": "Britain pulled vital warships away from North America to guard richer Caribbean sugar colonies"
+            "bullet": "Victory at Saratoga proved rebels could win."
           }
         ],
         "context": [
@@ -1043,24 +1043,24 @@
           }
         ],
         "watch_out": "Saratoga mattered not just for one battle—it convinced France to join the war and forced Britain to defend its Caribbean sugar islands.",
-        "prose_fp": "741399db"
+        "prose_fp": "f10c2ac9"
       },
       {
         "stage": 4,
-        "prose_hash": "0f02a64abe",
+        "prose_hash": "44b17a184b",
         "question_hash": "a44919d898",
         "passage": [
           {
             "hint": "Cornwallis camped at Yorktown",
-            "bullet": "In autumn 1781, Lord Cornwallis camped on a narrow Virginia coast expecting Royal Navy supply"
+            "bullet": "In autumn 1781, British general Lord Cornwallis camped on a tight spit at Yorktown, Virginia."
           },
           {
             "hint": "Trapped by sea and land",
-            "bullet": "French Admiral de Grasse blocked Chesapeake Bay with 24 warships while Washington surrounded Yorktown"
+            "bullet": "He counted on Royal Navy ships for sea rescue."
           },
           {
             "hint": "October 1781 surrender",
-            "bullet": "Battered by cannons, Cornwallis surrendered 8,000 troops on 19 October 1781 as bands played"
+            "bullet": "Instead, French Admiral de Grasse sailed twenty-four warships into Chesapeake Bay and sealed the coast while George Washington surrounded Yorktown by land."
           }
         ],
         "context": [
@@ -1088,24 +1088,24 @@
           }
         ],
         "watch_out": "George Washington did not defeat Cornwallis alone—French Admiral de Grasse's 24 warships blocking the sea made Yorktown impossible to escape.",
-        "prose_fp": "6bed85aa"
+        "prose_fp": "22dc047b"
       },
       {
         "stage": 5,
-        "prose_hash": "b29aa5f386",
+        "prose_hash": "16abd8d45a",
         "question_hash": "4420f709ac",
         "passage": [
           {
             "hint": "Carleton's refusal",
-            "bullet": "Sir Guy Carleton refused George Washington's 1783 demand to hand back escaped captives"
+            "bullet": "In September 1783, Britain signed peace in Paris owning United States freedom, and George Washington demanded escaped captives back."
           },
           {
             "hint": "3,000 in Book of Negroes",
-            "bullet": "New York clerks listed 3,000 free Black Loyalists including Boston King and Deborah Squash"
+            "bullet": "British chief Sir Guy Carleton refused to break wartime freedom pledges."
           },
           {
             "hint": "Nova Scotia to Freetown",
-            "bullet": "Broken land promises in cold Nova Scotia led Thomas Peters and 1,196 settlers to found Freetown"
+            "bullet": "At New York Harbour, clerks logged three thousand free Black Loyalists inside the official Book of Negroes ledger."
           }
         ],
         "context": [
@@ -1132,8 +1132,8 @@
             "stem": "After broken land promises in ____________, veteran ____________ led 1,196 settlers to found Freetown in 1792."
           }
         ],
-        "watch_out": "Freedom certificates saved 3,000 Black Loyalists from re-enslavement, yet broken land promises in Nova Scotia forced over 1,000 to sail to Sierra Leone.",
-        "prose_fp": "51648f79"
+        "watch_out": "Freedom certificates saved 3,000 Black Loyalists from re-enslavement. Broken land promises in Nova Scotia forced over 1,000 to sail to Sierra Leone.",
+        "prose_fp": "6643ef53"
       }
     ],
     "lesson_6": [
@@ -1142,15 +1142,15 @@
         "passage": [
           {
             "hint": "1787 London society",
-            "bullet": "Twelve campaigners including Granville Sharp and Thomas Clarkson formed the Abolition Society in May 1787"
+            "bullet": "On 22 May 1787."
           },
           {
             "hint": "35,000 miles of research",
-            "bullet": "Clarkson rode 35,000 miles across Bristol and Liverpool measuring ships and interviewing sailors"
+            "bullet": "Led by Granville Sharp and Thomas Clarkson, they sought to wake British voters."
           },
           {
             "hint": "Clarkson's wooden chest",
-            "bullet": "His chest paired iron shackles with African cloth and spices alongside 8,000 Brookes ship posters"
+            "bullet": "Clarkson rode 35,000 miles gathering dockside proof in Bristol and Liverpool."
           }
         ],
         "context": [
@@ -1178,26 +1178,26 @@
           }
         ],
         "watch_out": "Thomas Clarkson collected trade samples as well as shackles so abolitionists could defeat pro-slavery profit arguments as well as moral ones.",
-        "prose_hash": "f2568308d4",
-        "prose_fp": "1d570ac1",
+        "prose_hash": "9097f02302",
+        "prose_fp": "ed9f5c65",
         "question_hash": "ae0cb22172"
       },
       {
         "stage": 2,
-        "prose_hash": "99edfc0bf0",
+        "prose_hash": "f53ca44dd9",
         "question_hash": "73283d036c",
         "passage": [
           {
             "hint": "Equiano's 1789 book",
-            "bullet": "Freed writer Olaudah Equiano published his 1789 bestseller describing capture and the Middle Passage firsthand"
+            "bullet": "Bold leadership came from the Sons of Africa, a London band of freed Black writers led by Olaudah Equiano and Ottobah Cugoano."
           },
           {
             "hint": "300,000 Sugar Boycott",
-            "bullet": "After MPs rejected abolition in 1791, women led 300,000 British households refusing slave-grown sugar"
+            "bullet": "In 1789, Equiano published his hit life story detailing capture and the Middle Passage."
           },
           {
             "hint": "Medallions and petitions",
-            "bullet": "Josiah Wedgwood made famous anti-slavery medallions, and 519 petitions flooded Parliament in 1792"
+            "bullet": "Touring towns, Equiano proved to families that slave trading was a crime."
           }
         ],
         "context": [
@@ -1225,22 +1225,22 @@
           }
         ],
         "watch_out": "Abolition was not pushed only by male MPs in Westminster—Black writers like Equiano and 300,000 boycotting households drove mass pressure.",
-        "prose_fp": "f60bf90b"
+        "prose_fp": "5b0c5be6"
       },
       {
         "stage": 3,
         "passage": [
           {
             "hint": "August 1791 uprising",
-            "bullet": "Half a million enslaved Africans rose across northern Saint-Domingue, burning over 1,000 plantations"
+            "bullet": "Across ocean waves lay Saint-Domingue, France’s richest sugar colony, where half a million enslaved Africans grew 40% of Europe’s sugar."
           },
           {
             "hint": "Toussaint Louverture's army",
-            "bullet": "Formerly enslaved coachman Toussaint Louverture trained disciplined regiments skilled in mountain ambushes"
+            "bullet": "Stirred by French rights talk, workers met in secret woods on 22 August 1791."
           },
           {
             "hint": "France ends slavery",
-            "bullet": "Louverture outsmarted rival European armies and forced the French Republic to abolish slavery in 1794"
+            "bullet": "Soon their mass revolt burned over a thousand northern estates."
           }
         ],
         "context": [
@@ -1268,8 +1268,8 @@
           }
         ],
         "watch_out": "Enslaved Africans in Saint-Domingue did not wait for European politicians to free them—they won their freedom on the battlefield first.",
-        "prose_hash": "e4ca52bede",
-        "prose_fp": "fb6312f1",
+        "prose_hash": "16cc72bf6d",
+        "prose_fp": "32db0f18",
         "question_hash": "201f912893"
       },
       {
@@ -1277,15 +1277,15 @@
         "passage": [
           {
             "hint": "British army disaster",
-            "bullet": "Pitt's 1793 invasion lost 40,000 British troops to Louverture's army and yellow fever before retreating"
+            "bullet": "Hoping to grab France’s sugar ports and crush revolt, Prime Minister William Pitt sent British regiments to Saint-Domingue in 1793."
           },
           {
             "hint": "Napoleon's failed fleet",
-            "bullet": "Napoleon sent a fleet in 1802 to restore slavery and jailed Louverture in an icy mountain prison"
+            "bullet": "That raid turned to ruin."
           },
           {
             "hint": "Independent Haiti 1804",
-            "bullet": "General Jean-Jacques Dessalines crushed Napoleon's army and declared independent Haiti on 1 January 1804"
+            "bullet": "Over five grim years, Louverture’s fighters and yellow fever killed or maimed forty thousand British troops, forcing exit in 1798."
           }
         ],
         "context": [
@@ -1313,8 +1313,8 @@
           }
         ],
         "watch_out": "Britain invaded Saint-Domingue in 1793 to seize sugar wealth and keep slavery going—not to free captives—and suffered a massive defeat.",
-        "prose_hash": "6f712097a8",
-        "prose_fp": "9a453879",
+        "prose_hash": "403b461b25",
+        "prose_fp": "82fdfc15",
         "question_hash": "eb84427770"
       },
       {
@@ -1322,15 +1322,15 @@
         "passage": [
           {
             "hint": "Blocked eleven times",
-            "bullet": "Rich planter MPs in the West India Lobby blocked William Wilberforce's bills eleven times"
+            "bullet": "Inside Westminster, Yorkshire MP William Wilberforce tabled slave-trade bans almost yearly."
           },
           {
             "hint": "1806 and 1807 laws",
-            "bullet": "James Stephen's 1806 wartime law cleared the path for Parliament's March 1807 Abolition Act"
+            "bullet": "Wealthy sugar-planter MPs in the West India Lobby voted him down eleven times."
           },
           {
             "hint": "700,000 still enslaved",
-            "bullet": "Banning British slave ships still left 700,000 people trapped on British Caribbean plantations"
+            "bullet": "Haiti’s win in 1804 swayed minds, as MPs feared shipping new captives into Jamaica would spark another revolt."
           }
         ],
         "context": [
@@ -1358,8 +1358,8 @@
           }
         ],
         "watch_out": "The 1807 Act banned the transatlantic slave trade on British ships, but it did NOT free enslaved people on British plantations.",
-        "prose_hash": "b7dfa36266",
-        "prose_fp": "355b45cb",
+        "prose_hash": "ca86eefac6",
+        "prose_fp": "a00ad8f5",
         "question_hash": "f6ca542371"
       }
     ],
@@ -1369,15 +1369,15 @@
         "passage": [
           {
             "hint": "Royal Navy patrols",
-            "bullet": "West Africa Squadron ships like HMS Black Joke chased illegal slavers and freed 160,000 captives"
+            "bullet": "Outlawing slave ships in 1807 freed nobody working fields in Jamaica, Barbados, or Guiana."
           },
           {
             "hint": "Still trapped on estates",
-            "bullet": "Seven hundred thousand people remained enslaved across Jamaica, Barbados, and Guiana after 1807"
+            "bullet": "Swift Royal Navy ships of the West Africa Squadron, like HMS Black Joke, chased illegal slavers and freed 160,000 captives."
           },
           {
             "hint": "1823 Demerara protest",
-            "bullet": "Ten thousand Demerara workers protested peacefully for hidden rights → colonial troops shot hundreds"
+            "bullet": "Still, seven hundred thousand people stayed held on British farms."
           }
         ],
         "context": [
@@ -1405,26 +1405,26 @@
           }
         ],
         "watch_out": "Stopping slave ships off West Africa did not free enslaved families already trapped on British plantations in the Caribbean.",
-        "prose_hash": "472b6f096f",
-        "prose_fp": "156692d2",
+        "prose_hash": "fc951d4b29",
+        "prose_fp": "0511fde0",
         "question_hash": "a1394b72c3"
       },
       {
         "stage": 2,
-        "prose_hash": "9f7202d75e",
+        "prose_hash": "e92d52ea83",
         "question_hash": "22a76ea6cd",
         "passage": [
           {
             "hint": "Peaceful strike plan",
-            "bullet": "Enslaved Baptist deacon Samuel Sharpe used prayer meetings to plan a peaceful Christmas strike for wages"
+            "bullet": "By 1831, enslaved Jamaicans knew MPs were debating their fate."
           },
           {
             "hint": "Ten-day Baptist War",
-            "bullet": "When estate buildings burned on 27 December 1831, 60,000 workers rose across 200 Jamaican plantations"
+            "bullet": "Samuel Sharpe, a literate Baptist deacon in Montego Bay who studied news reports, used prayer nights to plan a peaceful Christmas strike."
           },
           {
             "hint": "Brutal punishment",
-            "bullet": "Troops killed 200 in combat and hanged 344 prisoners → Sharpe chose the gallows over slavery"
+            "bullet": "Workers vowed not to cut cane unless paid fair wages."
           }
         ],
         "context": [
@@ -1452,22 +1452,22 @@
           }
         ],
         "watch_out": "Sam Sharpe planned a peaceful general strike for wages first—it only turned into the Baptist War after estate buildings burned.",
-        "prose_fp": "84b12bc5"
+        "prose_fp": "107334b3"
       },
       {
         "stage": 3,
         "passage": [
           {
             "hint": "Demand for instant freedom",
-            "bullet": "Missionary William Knibb and Quaker writer Elizabeth Heyrick rallied women's groups for immediate emancipation"
+            "bullet": "Masters burned Baptist chapels and blamed preachers, sparking rage across Britain."
           },
           {
             "hint": "1832 Reform Act",
-            "bullet": "The 1832 Great Reform Act stripped 56 rotten boroughs away from absentee sugar barons"
+            "bullet": "Preacher William Knibb sailed home in 1832 and warned packed British halls that force could never hold slavery down."
           },
           {
             "hint": "1.3 million signatures",
-            "bullet": "Backed by 1.3 million petition signatures, MP Thomas Fowell Buxton passed the August 1833 Act"
+            "bullet": "Meanwhile, women’s groups guided by Quaker writer Elizabeth Heyrick demanded freedom at once, not slow delays."
           }
         ],
         "context": [
@@ -1495,26 +1495,26 @@
           }
         ],
         "watch_out": "Parliament passed the 1833 Act only after Sam Sharpe's Jamaican uprising and the 1832 Reform Act broke sugar planters' political power.",
-        "prose_hash": "00431e1ec4",
-        "prose_fp": "3a44ae1f",
+        "prose_hash": "838caaeb1a",
+        "prose_fp": "cbbf4b8f",
         "question_hash": "5b6e4ac962"
       },
       {
         "stage": 4,
-        "prose_hash": "7dc1473e92",
+        "prose_hash": "2d1b87b7d9",
         "question_hash": "5e05d36ffd",
         "passage": [
           {
             "hint": "£20m for slaveholders",
-            "bullet": "Britain borrowed £20 million — 40% of its yearly budget — to pay 46,000 slaveholders, not captives"
+            "bullet": "To buy support from slave-holding MPs, Parliament struck a bitter cash deal in 1833."
           },
           {
             "hint": "Who got paid",
-            "bullet": "Claims enriched MP John Gladstone, paid £106,769, plus British widows and vicars, while captives got £0"
+            "bullet": "Britain borrowed £20 million, 40% of its annual budget, to pay 46,000 slaveowners for lost \"property\"."
           },
           {
             "hint": "Unpaid Apprenticeship",
-            "bullet": "Adults worked 40+ unpaid hours weekly and faced prison treadmills until James Williams exposed it"
+            "bullet": "From 1835 to 1837, payouts enriched MP John Gladstone, paid £106,769, plus widows and priests, giving enslaved folk zero pence."
           }
         ],
         "context": [
@@ -1542,22 +1542,22 @@
           }
         ],
         "watch_out": "The 1833 Act did not free adults immediately—only children under six went free in 1834 while adults worked unpaid under Apprenticeship.",
-        "prose_fp": "7fbdd4c8"
+        "prose_fp": "f109916f"
       },
       {
         "stage": 5,
         "passage": [
           {
             "hint": "Apprenticeship ends early",
-            "bullet": "Williams's account, 500,000 new signatures, and Trinidad strikes ended Apprenticeship two years early"
+            "bullet": "James Williams’s grim booklet, half a million new names, and strikes in Trinidad pushed islands to scrap Apprenticeship two years early."
           },
           {
             "hint": "1 August 1838 freedom",
-            "bullet": "At midnight on 1 August 1838, 800,000 people celebrated full freedom and buried chains in coffins"
+            "bullet": "At midnight on 1 August 1838, bells rang across Falmouth as 800,000 people hailed full freedom."
           },
           {
             "hint": "Hardship after freedom",
-            "bullet": "Freed families got no land, votes, or fair pay as planters imported indentured Indian labourers"
+            "bullet": "Cheering crowds buried whips and iron chains inside wooden coffins."
           }
         ],
         "context": [
@@ -1585,8 +1585,8 @@
           }
         ],
         "watch_out": "Full legal freedom across the British Caribbean arrived on 1 August 1838—not in 1807 and not for adults in 1834.",
-        "prose_hash": "91b0ff4259",
-        "prose_fp": "0d6fcb33",
+        "prose_hash": "0737856d45",
+        "prose_fp": "fa5848e6",
         "question_hash": "b61adbdcc1"
       }
     ]
