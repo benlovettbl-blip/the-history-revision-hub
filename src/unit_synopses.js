@@ -649,11 +649,37 @@ export const unitSynopses = {
 };
 
 /**
- * Crisp, uniform 2-sentence desktop/mobile Home-tab hooks (30–45 words) for every KS3 & GCSE unit.
+ * Crisp, uniform 2-sentence desktop/mobile Home-tab hooks (30–46 words) for every KS2, KS3 & GCSE unit.
  * Preserves the full literary `synopsis` above for print textbooks and teacher guides while keeping
  * every unit Home tab concise, scannable, and visually uniform.
  */
 export const UNIT_HOME_HOOKS = {
+  // === KEY STAGE 2 ===
+  ks2_romans:
+    "How did the mighty Roman Empire conquer Britain and change life on our island forever? Step inside Iron Age hillforts before Emperor Claudius's army lands in AD 43, witness Queen Boudicca's fiery rebellion, and explore Hadrian's Wall, steam baths, and Roman roads.",
+  ks2_ww2:
+    "How did the Second World War transform children's lives across Britain and Europe? Carry a cardboard gas mask box during Operation Pied Piper, follow brave Kindertransport rescuers, shelter in the Blitz, crack Enigma codes at Bletchley Park, and meet the Windermere Children rebuilding their lives in 1945.",
+  ks2_stone_to_iron_age:
+    'How did life in Britain change across 800,000 years from Ice Age hunters to Celtic hillfort builders? Follow Stone Age families across sunken Doggerland and Skara Brae, haul giant stones at Stonehenge, and explore Bronze Age Must Farm and Iron Age Maiden Castle.',
+  ks2_anglo_saxons_vikings:
+    'How did rival Anglo-Saxon kingdoms and Viking fleets clash and unite to build the Kingdom of England? Uncover the Sutton Hoo ship burial, witness the AD 793 raid on Lindisfarne, stand with King Alfred the Great, and explore Viking Jorvik up to 1066.',
+  ks2_ancient_egypt:
+    "Why did one of the world's greatest ancient civilisations grow along the River Nile? Sail past the Great Pyramid at Giza, crack sacred hieroglyphs with the Rosetta Stone, meet Pharaohs Hatshepsut and Ramesses II, and peer into Tutankhamun's golden tomb.",
+  ks2_ancient_greece:
+    "How did a land of mountains and sunlit islands invent democracy, theatre, and the Olympic Games? Compare daily life in Athens and Sparta, sprint on Olympia's 776 BC track, lock bronze shields at Marathon and Thermopylae, and march with Alexander the Great.",
+  ks2_early_islamic_baghdad:
+    "How did the Round City of Baghdad become the world's brightest centre of science and learning around AD 900? Step inside the House of Wisdom where scholars invented algebra, craft brass astrolabes, visit free hospitals, and trace Baghdad silver coins to Viking York.",
+  ks2_maya_civilisation:
+    "How did the Ancient Maya build towering stone pyramids and invent zero deep inside the rainforest? Explore limestone cenotes and King Pakal's jade mask, decode bark-paper books, sip frothy cacao, play Pok-ta-Pok, and meet seven million Maya people thriving today.",
+  ks2_crime_and_punishment:
+    "How have crimes, trials, and punishments changed across two thousand years of British history? Follow Roman curse tablets, Anglo-Saxon Hue and Cry, Magna Carta, Guy Fawkes, and Elizabeth Fry through to Robert Peel's 1829 Bobbies, Scotland Yard fingerprints, and modern DNA.",
+  ks2_kingdom_of_benin:
+    "How did the West African rainforest Kingdom of Benin build 16,000 kilometres of earthworks and cast hundreds of royal brass plaques? Walk through Oba Ewuare's guarded city gates, meet Queen Mother Idia, and investigate the 1897 British invasion and museum return today.",
+  ks2_victorian_britain:
+    "How did sixty-four years under Queen Victoria transform Britain with steam trains, mills, and new schools? Ride Brunel's railways, hear eight-year-old coal-mine worker Sarah Gooder's real 1842 story, step into an 1880s classroom, and visit the dazzling 1851 Crystal Palace.",
+  ks2_local_history_detective:
+    'How can we become real history detectives and uncover two thousand years of hidden clues outside our own school gates? Crack place-name endings, compare 1880s street maps, read real 1881 Census pages and Victorian School Logbooks, and research your local War Memorial.',
+
   // === KEY STAGE 3 ===
   medieval_england:
     'Follow England’s violent transformation from the 1066 Norman Conquest through feudalism, castles, and royal clashes with the Church. Track how Magna Carta, the Black Death, and the Peasants’ Revolt challenged unchecked power.',
