@@ -307,6 +307,28 @@ async function runSync(preferDataJs = false) {
     }
   }
 
+  // Step 1d-ks2: KS2 2-Tab Workbook Tasks Extraction & Audit Gate
+  if (unitId.startsWith('ks2_')) {
+    console.log(
+      `\n[Step 1d-ks2/6] 📘 Syncing & auditing KS2 2-Tab Workbook Tasks (Illustrated + B&W Spine) for ${unitId}...`,
+    );
+    try {
+      execSync(`node scripts/build_ks2_workbook_tasks_data.cjs`, {
+        stdio: 'inherit',
+        cwd: ROOT_DIR,
+      });
+      execSync(`node scripts/audit_ks2_workbook_tasks.cjs`, {
+        stdio: 'inherit',
+        cwd: ROOT_DIR,
+      });
+    } catch (err) {
+      console.error(
+        `❌ Fatal: KS2 2-Tab Workbook Tasks sync/audit failed for ${unitId}. Build aborted.`,
+      );
+      return false;
+    }
+  }
+
   // Step 1e: Do Now & Quiz Stage Narrative-Grounding Gate + Auto-Derive Do Now
   if (unitId !== 'trip_ypres') {
     console.log(

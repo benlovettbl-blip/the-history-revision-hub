@@ -16,12 +16,17 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Source Detective — Inspect the Clue",
+            "title": "Historical Evidence Detective • Inspect the Clue",
             "sourceCaption": "Source A: Carved Stone Lion Gate at Bronze Age Mycenae (c. 1250 BC)",
             "sourceClue": "Bronze Age Clue: Giant Mycenaean stone citadels like the Lion Gate inspired Homer’s later epic stories of King Agamemnon and Troy!",
             "prompt": "Look at the giant blocks and lions in Source A. What message did this gate send visitors?",
             "starter": "Looking closely at Source A, the giant stone blocks and carved lions at Mycenae’s Lion Gate showed visitors...",
-            "wordBank": [],
+            "wordBank": [
+              "Mycenae",
+              "Lion Gate",
+              "limestone blocks",
+              "warrior king"
+            ],
             "modelAnswer": "The carved Greek stone inscription and silver Athenian owl coin show that while rival poleis minted their own proud symbols, they shared one clear 24-letter Greek alphabet and busy Mediterranean sea trade."
           },
           {
@@ -29,7 +34,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Greeks adapt Phoenician letters by adding vowels to write Homer’s Iliad and Odyssey (c. 800 BC)",
@@ -37,7 +42,7 @@
               "Athens mints silver owl coins and trades painted pottery across the Mediterranean (c. 520 BC)",
               "Mycenaean warrior-kings build the giant stone Lion Gate on mainland Greece (c. 1250 BC)"
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
               {
                 "num": 1,
@@ -64,10 +69,15 @@
             "side": "Side 2",
             "type": "investigation",
             "badge": "Investigation",
-            "title": "Why Did It Matter? — Cause & Consequence",
+            "title": "Historical Investigation • Cause, Consequence & Significance",
             "prompt": "Explain why geography split Ancient Greece into independent city-states instead of one united kingdom.",
             "starter": "Ancient Greece grew into hundreds of separate city-states rather than one single country because...",
-            "wordBank": [],
+            "wordBank": [
+              "mountains",
+              "Aegean Sea",
+              "poleis",
+              "olive oil"
+            ],
             "modelAnswer": "Divided by: mountains, sea straits, rival armies, different governments, and separate coins. United by: spoken Greek, 24-letter alphabet, shared Olympian gods, Homer’s stories, and the Olympic Games."
           },
           {
@@ -75,15 +85,15 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "Two Points of View — Thinking Heads",
+            "title": "\"Thinking Heads\" • Two Different Viewpoints",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Mainland Valley Farmer",
+                "name": "Person A: Mainland Valley Farmer",
                 "prompt": "Why did steep mountains lead your valley to rule itself as an independent polis?"
               },
               {
-                "name": "Aegean Sea Trader",
+                "name": "Person B: Aegean Sea Trader",
                 "prompt": "How did wooden ships and the 24-letter Greek alphabet connect distant islands?"
               }
             ],
@@ -104,11 +114,14 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Big Question Challenge — Show What You Know",
+            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
             "prompt": "Why was Ancient Greece split into rival city-states, yet united by culture?",
             "starter": "Although rugged geography divided Ancient Greece into rival city-states, all Greeks still shared a strong Hellene identity...",
             "wordBank": [
-              "poleis Acropolis Hellenes Greek alphabet"
+              "poleis",
+              "Acropolis",
+              "Hellenes",
+              "Greek alphabet"
             ],
             "modelAnswer": "Steep mountains and sea straits divided Ancient Greece into independent city-states called poleis, such as Athens, Sparta, and Corinth. Each polis guarded its freedom around a high rocky Acropolis and an open marketplace called the Agora, minting its own coins like Athens’s silver owl. Even so, all Greeks felt connected by their shared Greek language, 24-letter alphabet, sea trade in olive oil and pottery, and worship of the Olympian gods."
           }
@@ -165,12 +178,17 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Source Detective — Inspect the Clue",
+            "title": "Historical Evidence Detective • Inspect the Clue",
             "sourceCaption": "Source A: Marble Portrait Bust of Athenian Leader Pericles (c. 430 BC Copy)",
-            "sourceClue": "Artefact note: Beneath his neatly curled beard, three lines of Greek capitals carved into the marble block read: \"Pericles, son of Xanthippus, the Athenian.\" Notice the eye-holes of the battle helmet resting high above his brow.",
+            "sourceClue": "Democracy Clue: Elected strategos (general) by citizen vote on the Pnyx hill, Pericles led democratic Athens rather than ruling as a king.",
             "prompt": "Why does Pericles wear a raised soldier’s helmet instead of a king’s crown in Source A?",
             "starter": "Looking closely at Source A, Pericles wears a raised soldier’s helmet rather than a king’s crown because Athens...",
-            "wordBank": [],
+            "wordBank": [
+              "Pericles",
+              "strategos",
+              "citizen Assembly",
+              "no kings"
+            ],
             "modelAnswer": "The scratched ostrakon shard and slotted stone kleroterion prove Athenians invented practical tools to stop tyrants seizing power and to pick 500-citizen juries randomly without bribery."
           },
           {
@@ -178,7 +196,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Golden Age citizens gather on the Pnyx hill and use stone kleroterion jury machines (c. 440 BC)",
@@ -186,7 +204,7 @@
               "Sparta organises its strict agoge barracks system to train full-time hoplites (c. 650 BC)",
               "Athenians scratch Cimon’s name onto ostrakon pot shards to banish him for ten years (461 BC)"
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
               {
                 "num": 1,
@@ -213,10 +231,15 @@
             "side": "Side 2",
             "type": "investigation",
             "badge": "Investigation",
-            "title": "Why Did It Matter? — Cause & Consequence",
+            "title": "Historical Investigation • Cause, Consequence & Significance",
             "prompt": "Explain how Athenian democracy differed from modern British democracy — especially regarding who could vote!",
             "starter": "Although Athens gave us the word democracy around 508 BC, voting there worked very differently from today because...",
-            "wordBank": [],
+            "wordBank": [
+              "direct democracy",
+              "Pnyx",
+              "women",
+              "metics"
+            ],
             "modelAnswer": "Athenian Democracy Strengths: ordinary poor male citizens could speak, vote, and sit on paid juries. Limits: women, metics, and enslaved workers were completely shut out of voting."
           },
           {
@@ -224,15 +247,15 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "Two Points of View — Thinking Heads",
+            "title": "\"Thinking Heads\" • Two Different Viewpoints",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Athenian Citizen on the Pnyx",
+                "name": "Person A: Athenian Citizen on the Pnyx",
                 "prompt": "How does direct voting work in Athens—and who is unfairly left out?"
               },
               {
-                "name": "Spartan Girl Training Outdoors",
+                "name": "Person B: Spartan Girl Training Outdoors",
                 "prompt": "How is growing up in Sparta different for girls and boys compared with Athens?"
               }
             ],
@@ -253,11 +276,14 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Big Question Challenge — Show What You Know",
+            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
             "prompt": "How different was daily life in democratic Athens and warrior Sparta?",
             "starter": "Choosing whether to grow up in Ancient Athens or Ancient Sparta depends hugely on whether you were a boy or a girl...",
             "wordBank": [
-              "Pnyx agoge Athenian girls Spartan women"
+              "Pnyx",
+              "agoge",
+              "Athenian girls",
+              "Spartan women"
             ],
             "modelAnswer": "Growing up in Athens and Sparta felt like living in two different worlds. Athens invented direct democracy around 508 BC, letting male citizens debate on the Pnyx hill, scratch ostrakon shards, and pick random juries with a stone kleroterion—though women and enslaved people could not vote. Meanwhile, Sparta was ruled by two kings and trained boys from age seven in strict agoge barracks to become fearless hoplites, while giving Spartan girls outdoor athletics and far greater property rights than women in Athens."
           }
@@ -314,12 +340,17 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Source Detective — Inspect the Clue",
+            "title": "Historical Evidence Detective • Inspect the Clue",
             "sourceCaption": "Source A: Over-Life-Size Bronze Statue of Zeus or Poseidon (c. 460 BC)",
             "sourceClue": "Missing Weapon Clue: Raised empty right hand! Holding a thunderbolt would prove Zeus; holding a three-pronged trident would prove sea-god Poseidon!",
             "prompt": "Why can’t historians be certain whether Source A shows Zeus or Poseidon?",
             "starter": "Looking closely at Source A, historians cannot be certain whether this bronze statue is Zeus or Poseidon because...",
-            "wordBank": [],
+            "wordBank": [
+              "Zeus",
+              "Poseidon",
+              "thunderbolt or trident",
+              "shipwreck"
+            ],
             "modelAnswer": "The black-figure vases of Heracles fighting the Hydra and barefoot Olympic sprinters show how painted pottery preserved both heroic myths and real athletic technique from 2,500 years ago."
           },
           {
@@ -327,7 +358,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Spartan princess Cynisca’s four-horse chariot team wins the Olympic crown (396 BC)",
@@ -335,7 +366,7 @@
               "Modern international Olympic Games are revived in Athens’ marble stadium (AD 1896)",
               "Sculptor Phidias creates the giant statue of Zeus inside Olympia’s temple (c. 435 BC)"
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
               {
                 "num": 1,
@@ -362,10 +393,15 @@
             "side": "Side 2",
             "type": "investigation",
             "badge": "Investigation",
-            "title": "Why Did It Matter? — Cause & Consequence",
+            "title": "Historical Investigation • Cause, Consequence & Significance",
             "prompt": "Compare the Ancient Olympic Games of 776 BC at Olympia with our modern Olympic Games today!",
             "starter": "Although our modern Olympics were inspired by Ancient Greece, the Games starting in 776 BC had big similarities and differences...",
-            "wordBank": [],
+            "wordBank": [
+              "Zeus",
+              "Sacred Truce",
+              "stadion",
+              "kotinos"
+            ],
             "modelAnswer": "Gods & Temples: Greeks built columned marble houses like the Parthenon for giant god statues while holding sacrifices at outdoor altars."
           },
           {
@@ -373,15 +409,15 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "Two Points of View — Thinking Heads",
+            "title": "\"Thinking Heads\" • Two Different Viewpoints",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Barefoot Stadion Sprinter",
+                "name": "Person A: Barefoot Stadion Sprinter",
                 "prompt": "Why did the Sacred Truce matter, and what prize awaits you at Olympia?"
               },
               {
-                "name": "Princess Cynisca of Sparta (396 BC)",
+                "name": "Person B: Princess Cynisca of Sparta (396 BC)",
                 "prompt": "How did you become the very first female Olympic champion in history?"
               }
             ],
@@ -402,11 +438,14 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Big Question Challenge — Show What You Know",
+            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
             "prompt": "How did Greek gods inspire temples, myths, and the Olympic Games?",
             "starter": "Religion was never separate from everyday life in Ancient Greece — instead, honouring the gods shaped almost everything Greeks did...",
             "wordBank": [
-              "Mount Olympus Parthenon Delphi Sacred Truce"
+              "Mount Olympus",
+              "Parthenon",
+              "Delphi",
+              "Sacred Truce"
             ],
             "modelAnswer": "Religion and myth wove into every part of Ancient Greek life. Cities raised gleaming marble temples like Athens’s Parthenon for gods such as Athena and Zeus, while potters painted thrilling myths like Heracles and the Hydra onto clay jars. Best of all, every four years from 776 BC a Sacred Truce paused wars between rival city-states so Greeks could gather at Olympia to honour Zeus with sprinting, wrestling, discus, and chariot races."
           }
@@ -463,12 +502,17 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Source Detective — Inspect the Clue",
+            "title": "Historical Evidence Detective • Inspect the Clue",
             "sourceCaption": "Source A: Black-Figure Greek Vase Showing Hoplites in Battle (c. 510 BC)",
             "sourceClue": "Phalanx Clue: Locking heavy round shields side by side protected each hoplite’s neighbour at Marathon (490 BC) and narrow Thermopylae (480 BC).",
             "prompt": "Look closely at the warriors on Source A. What armour and weapons made a phalanx so tough?",
             "starter": "Looking closely at Source A, round bronze shields, helmets, and spears made a Greek phalanx tough by...",
-            "wordBank": [],
+            "wordBank": [
+              "hoplites",
+              "bronze shields",
+              "phalanx",
+              "long spears"
+            ],
             "modelAnswer": "The hoplite vase and Persian Immortals frieze contrast heavy Greek bronze armour and overlapping shields with Persia’s lightly armoured archers—explaining why Greeks excelled in tight close-quarters passes."
           },
           {
@@ -476,7 +520,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Greek bronze-rammed triremes defeat Persia’s fleet in the narrow Straits of Salamis (Sept 480 BC)",
@@ -484,7 +528,7 @@
               "Allied Greek armies win the final land battle at Plataea, ending Persia’s invasion (479 BC)",
               "King Leonidas, 300 Spartans, and Greek allies hold narrow Thermopylae for three days (Aug 480 BC)"
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
               {
                 "num": 1,
@@ -511,10 +555,15 @@
             "side": "Side 2",
             "type": "investigation",
             "badge": "Investigation",
-            "title": "Why Did It Matter? — Cause & Consequence",
+            "title": "Historical Investigation • Cause, Consequence & Significance",
             "prompt": "Explain how clever use of geography helped the Greeks at both Thermopylae and Salamis in 480 BC.",
             "starter": "Even though King Xerxes brought far more soldiers and ships in 480 BC, the Greeks used geography cleverly...",
-            "wordBank": [],
+            "wordBank": [
+              "Thermopylae",
+              "Leonidas",
+              "Strait of Salamis",
+              "triremes"
+            ],
             "modelAnswer": "In a hoplite phalanx, each soldier’s round shield protected his own left side AND his neighbour’s right side—if anyone broke ranks for personal glory, the whole bronze wall collapsed!"
           },
           {
@@ -522,15 +571,15 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "Two Points of View — Thinking Heads",
+            "title": "\"Thinking Heads\" • Two Different Viewpoints",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Hoplite in the Phalanx",
+                "name": "Person A: Hoplite in the Phalanx",
                 "prompt": "How do heavy bronze shields and narrow passes protect outnumbered Greeks?"
               },
               {
-                "name": "Trireme Oarsman at Salamis",
+                "name": "Person B: Trireme Oarsman at Salamis",
                 "prompt": "How did 170 rowers and narrow straits defeat King Xerxes’ giant Persian fleet?"
               }
             ],
@@ -551,11 +600,14 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Big Question Challenge — Show What You Know",
+            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
             "prompt": "How did tiny Greek city-states defeat the giant Persian Empire?",
             "starter": "Tiny Greek city-states defeated the mighty Persian Empire through three vital strengths: teamwork, weaponry, and clever tactics...",
             "wordBank": [
-              "Marathon phalanx Thermopylae Salamis"
+              "Marathon",
+              "phalanx",
+              "Thermopylae",
+              "Salamis"
             ],
             "modelAnswer": "Tiny Greek city-states defeated the mighty Persian Empire by setting aside rivalries, using clever geography, and fighting as disciplined teams. At Marathon in 490 BC, charging Athenian hoplites in a tight shield phalanx defeated King Darius’s landing force. When Xerxes returned in 480 BC, King Leonidas and Greek allies held the narrow pass of Thermopylae long enough for Athens’s families to escape, before Themistocles lured Persia’s giant fleet into the cramped Strait of Salamis where fast 170-oar wooden triremes rammed them to victory."
           }
@@ -612,12 +664,17 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Source Detective — Inspect the Clue",
-            "sourceCaption": "Source A: Ancient Greek Clay Theatre Mask With Open Mouth (c. 300 BC)",
+            "title": "Historical Evidence Detective • Inspect the Clue",
+            "sourceCaption": "Source A: Ancient Greek Clay Theatre Masks With Open Mouths (c. 300 BC)",
             "sourceClue": "Theatre Clue: Three masked actors could switch between many characters clearly visible to 14,000 spectators on hillside stone benches!",
             "prompt": "Inspect Source A. Mention two clever reasons Greek actors wore masks like these on stage.",
             "starter": "Looking closely at Source A, Greek actors wore expressive terracotta masks with wide open mouths for two clever reasons...",
-            "wordBank": [],
+            "wordBank": [
+              "terracotta masks",
+              "14,000 spectators",
+              "tragedy and comedy",
+              "three actors"
+            ],
             "modelAnswer": "The terracotta theatre mask, Socrates’s bust, and Hippocrates’s portrait show how Greeks explored human emotions on stage while testing truth through questions and bedside observation."
           },
           {
@@ -625,7 +682,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Architects carve the 14,000-seat acoustic limestone theatre at Epidaurus (c. 340 BC)",
@@ -633,7 +690,7 @@
               "Aristotle studies plants, animals, and logic before tutoring young Alexander (c. 343 BC)",
               "Philosopher Socrates questions Athenians in the Agora while Hippocrates teaches on Kos (c. 410 BC)"
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
               {
                 "num": 1,
@@ -660,10 +717,15 @@
             "side": "Side 2",
             "type": "investigation",
             "badge": "Investigation",
-            "title": "Why Did It Matter? — Cause & Consequence",
+            "title": "Historical Investigation • Cause, Consequence & Significance",
             "prompt": "Explain how Hippocrates of Kos changed medicine compared with older beliefs about angry gods.",
             "starter": "Before Hippocrates taught doctors on the island of Kos, many people misunderstood illness because...",
-            "wordBank": [],
+            "wordBank": [
+              "Kos",
+              "symptoms",
+              "diet",
+              "Hippocratic Oath"
+            ],
             "modelAnswer": "Tragedy vs Comedy: Tragedies told serious stories about pride, fate, and tough moral choices; Comedies poked bold, funny jokes at politicians and everyday habits."
           },
           {
@@ -671,15 +733,15 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "Two Points of View — Thinking Heads",
+            "title": "\"Thinking Heads\" • Two Different Viewpoints",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Masked Actor at Epidaurus",
+                "name": "Person A: Masked Actor at Epidaurus",
                 "prompt": "How do tragedies, comedies, and hillside acoustics teach 14,000 citizens?"
               },
               {
-                "name": "Doctor Trained by Hippocrates",
+                "name": "Person B: Doctor Trained by Hippocrates",
                 "prompt": "Why do you record natural symptoms and diet instead of blaming angry gods?"
               }
             ],
@@ -700,11 +762,14 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Big Question Challenge — Show What You Know",
+            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
             "prompt": "How did Greek thinkers, doctors, and writers change human knowledge?",
             "starter": "Ancient Greek thinkers transformed human knowledge across philosophy, medicine, and mathematics...",
             "wordBank": [
-              "philosophers Aristotle Hippocrates Euclid"
+              "philosophers",
+              "Aristotle",
+              "Hippocrates",
+              "Euclid"
             ],
             "modelAnswer": "Greek thinkers transformed human knowledge by asking brave questions and observing nature closely. Playwrights invented tragedy and comedy in acoustic stone theatres like Epidaurus, while philosophers Socrates, Plato, and Aristotle taught people to debate ethics and classify living things. At the same time, Pythagoras, Euclid, and Archimedes unlocked geometry and levers, and Hippocrates of Kos proved illnesses had natural causes rather than divine curses."
           }
@@ -760,12 +825,17 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Source Detective — Inspect the Clue",
+            "title": "Historical Evidence Detective • Inspect the Clue",
             "sourceCaption": "Source A: Silver Coin of Alexander Wearing Heracles’s Lion Skin (c. 325 BC)",
             "sourceClue": "Hellenistic Clue: Shared silver coinage and the Greek language linked cities from Greece and Egypt’s Alexandria all the way toward India.",
             "prompt": "Look closely at Source A. Why did minting coins like this help unite Alexander’s vast empire?",
             "starter": "Looking closely at Source A, minting silver coins of Alexander wearing Heracles’s lion skin helped unite his empire by...",
-            "wordBank": [],
+            "wordBank": [
+              "Alexander the Great",
+              "Heracles lion skin",
+              "silver tetradrachm",
+              "Greek trade"
+            ],
             "modelAnswer": "Alexander’s silver coin, Euclid’s geometry papyrus, and the Doric-Ionic-Corinthian capitals diagram prove how Greek rulers, mathematicians, and architects shaped currency, maths textbooks, and public buildings for over 2,000 years."
           },
           {
@@ -773,7 +843,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "First modern Olympic Games and marathon race take place in Athens (AD 1896)",
@@ -781,7 +851,7 @@
               "Roman legions conquer mainland Greece—yet Romans adopt Greek art and tutors (146 BC)",
               "Euclid and Eratosthenes study geometry and Earth’s size at Alexandria’s Great Library (c. 250 BC)"
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
               {
                 "num": 1,
@@ -808,10 +878,15 @@
             "side": "Side 2",
             "type": "investigation",
             "badge": "Investigation",
-            "title": "Why Did It Matter? — Cause & Consequence",
+            "title": "Historical Investigation • Cause, Consequence & Significance",
             "prompt": "Explain how Alexander the Great and the Romans both helped Greek ideas spread across the world.",
             "starter": "Greek ideas did not stay trapped inside tiny Aegean city-states because both Alexander and Rome spread them...",
-            "wordBank": [],
+            "wordBank": [
+              "Aristotle",
+              "Alexandria",
+              "Hellenistic",
+              "146 BC"
+            ],
             "modelAnswer": "Three Column Orders: Doric (plain, sturdy cushion top like the Parthenon), Ionic (twin curly ram-horn scrolls), and Corinthian (carved feathery acanthus leaves)."
           },
           {
@@ -819,15 +894,15 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "Two Points of View — Thinking Heads",
+            "title": "\"Thinking Heads\" • Two Different Viewpoints",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Scholar in Alexandria",
+                "name": "Person A: Scholar in Alexandria",
                 "prompt": "How did Alexander’s cities blend Greek, Egyptian, and Asian science together?"
               },
               {
-                "name": "Pupil in Britain Today",
+                "name": "Person B: Pupil in Britain Today",
                 "prompt": "Where can you see Greek democracy, words, columns, and sports around us now?"
               }
             ],
@@ -848,11 +923,14 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Big Question Challenge — Show What You Know",
+            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
             "prompt": "How did Alexander spread Greek ideas that still shape our world today?",
             "starter": "More than two thousand years on, Ancient Greece leaves an extraordinary legacy across our daily lives...",
             "wordBank": [
-              "democracy history columns Modern Olympic Games"
+              "democracy",
+              "history",
+              "columns",
+              "Modern Olympic Games"
             ],
             "modelAnswer": "Although Alexander the Great died aged thirty-two in 323 BC, his conquests spread Greek language, theatres, and libraries like Alexandria across three continents, and even conquering Romans copied Greek teachers and buildings. Today, Ancient Greece’s legacy surrounds us every single day: citizens voting in democracies and serving on juries, Doric, Ionic, and Corinthian columns on museums, Pythagoras and Euclid in maths lessons, Hippocrates in medicine, English words from \"school\" and \"history\" to \"dinosaur\", and the modern Olympic Games!"
           }

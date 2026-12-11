@@ -6,6 +6,7 @@
   "main": "index.html",
   "scripts": {
     "dev": "vite",
+    "prebuild": "node scripts/build_ks2_workbook_tasks_data.cjs && node scripts/audit_ks2_workbook_tasks.cjs",
     "build": "vite build",
     "engine": "node scripts/curriculum_engine.cjs",
     "engine:audit": "node scripts/curriculum_engine.cjs --audit",
@@ -97,6 +98,8 @@
     "booklet:yr7": "node scripts/generate_retrieval_companion.cjs water_and_sanitation",
     "build:ks2:worksheets": "node scripts/build_all_ks2_worksheets.cjs",
     "audit:ks2:worksheets": "node scripts/audit_ks2_worksheets.cjs",
+    "sync:ks2:workbooks": "node scripts/build_ks2_workbook_tasks_data.cjs && node scripts/audit_ks2_workbook_tasks.cjs",
+    "audit:ks2:workbooks": "node scripts/audit_ks2_workbook_tasks.cjs",
     "booklet:yr8": "node scripts/generate_retrieval_companion.cjs monarchy_religion_power",
     "booklet:yr9": "node scripts/generate_retrieval_companion.cjs great_war",
     "booklet:eee": "node scripts/generate_retrieval_companion.cjs eee",

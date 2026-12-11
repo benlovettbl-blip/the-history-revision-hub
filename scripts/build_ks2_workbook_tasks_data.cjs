@@ -15,6 +15,14 @@ const ROOT = path.resolve(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'public', 'data', 'ks2_workbook_tasks');
 fs.mkdirSync(OUT_DIR, { recursive: true });
 
+function writeJsonIfChanged(filePath, outObj) {
+  const nextJson = JSON.stringify(outObj, null, 2);
+  const existing = fs.existsSync(filePath) ? fs.readFileSync(filePath, 'utf8') : '';
+  if (existing !== nextJson) {
+    fs.writeFileSync(filePath, nextJson, 'utf8');
+  }
+}
+
 const spineT1Models = JSON.parse(
   fs.readFileSync(path.join(ROOT, 'data', 'ks2_spine_task1_models.json'), 'utf8'),
 );
@@ -425,7 +433,7 @@ function buildSixLessonUnit(unitCfg) {
     spinePdfUrl,
     lessons: lessonsObj,
   };
-  fs.writeFileSync(path.join(OUT_DIR, `${unitId}.json`), JSON.stringify(outObj, null, 2), 'utf8');
+  writeJsonIfChanged(path.join(OUT_DIR, `${unitId}.json`), outObj);
   return Object.keys(lessonsObj).length;
 }
 
@@ -649,7 +657,7 @@ function buildWw2Unit() {
     spinePdfUrl,
     lessons: lessonsObj,
   };
-  fs.writeFileSync(path.join(OUT_DIR, `${unitId}.json`), JSON.stringify(outObj, null, 2), 'utf8');
+  writeJsonIfChanged(path.join(OUT_DIR, `${unitId}.json`), outObj);
   return Object.keys(lessonsObj).length;
 }
 

@@ -16,12 +16,17 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Source Detective — Inspect the Clue",
-            "sourceCaption": "Source A: Multi-Coloured Mesoamerican Maize Cobs (Sacred Maya Staple Crop) (Domesticated before 2000 BC)",
+            "title": "Historical Evidence Detective • Inspect the Clue",
+            "sourceCaption": "Source A: Multi-Coloured Mesoamerican Maize Cobs (Sacred Maya Staple Crop)",
             "sourceClue": "Three Sisters Clue: Grown alongside climbing beans and squash, maize fed every Maya town—and the Popol Vuh said humans were made from maize dough!",
             "prompt": "Inspect Source A. Why was maize the most important crop across every Maya city?",
             "starter": "Looking closely at Source A, colourful Mesoamerican maize was the most important crop across Maya cities because...",
-            "wordBank": [],
+            "wordBank": [
+              "maize cobs",
+              "dried and stored",
+              "tortilla dough",
+              "Popol Vuh"
+            ],
             "modelAnswer": "The colourful maize cobs and Three Sisters botanical diagram show how Maya farmers grew maize, climbing beans, and ground-shading squash together to feed large cities without metal ploughs."
           },
           {
@@ -29,7 +34,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Large southern jungle cities engineer plastered plazas to fill deep stone reservoirs (c. 300 BC)",
@@ -37,7 +42,7 @@
               "Classic Maya trade networks carry highland obsidian, green jade, and coastal salt (c. AD 400)",
               "Northern Yucatán settlements cluster around deep freshwater limestone cenotes (c. 800 BC)"
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
               {
                 "num": 1,
@@ -64,10 +69,15 @@
             "side": "Side 2",
             "type": "investigation",
             "badge": "Investigation",
-            "title": "Why Did It Matter? — Cause & Consequence",
+            "title": "Historical Investigation • Cause, Consequence & Significance",
             "prompt": "Explain how Maya engineers solved water challenges across Yucatán and the rainforest lowlands.",
             "starter": "Maya engineers had to invent clever ways to collect and manage water because...",
-            "wordBank": [],
+            "wordBank": [
+              "cenotes",
+              "chultuns",
+              "reservoirs",
+              "terraces"
+            ],
             "modelAnswer": "Solving Water Challenges: Northern Yucatán cities clustered around deep natural cenote sinkholes, while central rainforest cities plastered whole stone plazas to channel rainy-season water into giant underground reservoirs!"
           },
           {
@@ -75,15 +85,15 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "Two Points of View — Thinking Heads",
+            "title": "\"Thinking Heads\" • Two Different Viewpoints",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Northern Yucatán Cenote Farmer",
+                "name": "Person A: Northern Yucatán Cenote Farmer",
                 "prompt": "How do limestone sinkholes and the Three Sisters crops feed your town?"
               },
               {
-                "name": "Tikal Reservoir Engineer",
+                "name": "Person B: Tikal Reservoir Engineer",
                 "prompt": "How do plastered plazas save monsoon rain for 60,000 jungle citizens?"
               }
             ],
@@ -104,11 +114,14 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Big Question Challenge — Show What You Know",
+            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
             "prompt": "How did the Maya build stone rainforest cities without metal or wheels?",
             "starter": "Around AD 900, travelling from Anglo-Saxon Britain to a Maya city in Mesoamerica would amaze any visitor because...",
             "wordBank": [
-              "Mesoamerica step-pyramids Three Sisters Anglo-Saxon Britain"
+              "Mesoamerica",
+              "step-pyramids",
+              "Three Sisters",
+              "Anglo-Saxon Britain"
             ],
             "modelAnswer": "The Ancient Maya built thriving cities across three Mesoamerican zones—volcanic highlands, tropical rainforests, and northern limestone plains—without iron tools, horses, or wheeled carts. Where northern rivers ran underground, cities used deep natural cenote sinkholes, while rainforest engineers plastered giant reservoirs and cut hillside terraces. Most cleverly, Three Sisters farming grew maize, beans, and squash together to keep soil fertile and feed tens of thousands."
           }
@@ -165,12 +178,17 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Source Detective — Inspect the Clue",
+            "title": "Historical Evidence Detective • Inspect the Clue",
             "sourceCaption": "Source A: Green Jade Mosaic Funerary Mask of King Pakal (AD 683)",
             "sourceClue": "Jade Clue (AD 683): More precious to the Maya than gold, green jade symbolised sprouting maize, royal breath, and eternal life for Pakal the Great!",
             "prompt": "Inspect Source A. What do the green jade tiles and eyes reveal about King Pakal’s status?",
             "starter": "Looking closely at Source A, the mosaic green jade tiles and shell-and-obsidian eyes on King Pakal’s mask show...",
-            "wordBank": [],
+            "wordBank": [
+              "King Pakal",
+              "200 jade tiles",
+              "K’uhul Ajaw",
+              "eternal breath"
+            ],
             "modelAnswer": "King Pakal’s green jade mosaic mask and the Bonampak court murals prove Maya rulers prized green jade (symbolising maize, water, and breath of life) and shimmering quetzal feathers far above yellow gold."
           },
           {
@@ -178,7 +196,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Archaeologist Alberto Ruz Lhuillier uncovers Pakal’s hidden tomb beneath Palenque (AD 1952)",
@@ -186,7 +204,7 @@
               "Masons raise 70-metre pyramid temples above the rainforest canopy at Tikal (c. AD 740)",
               "Pakal the Great is buried wearing his mosaic green jade funerary mask (AD 683)"
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
               {
                 "num": 1,
@@ -213,10 +231,15 @@
             "side": "Side 2",
             "type": "investigation",
             "badge": "Investigation",
-            "title": "Why Did It Matter? — Cause & Consequence",
+            "title": "Historical Investigation • Cause, Consequence & Significance",
             "prompt": "Explain why historians compare the Classic Maya to Ancient Greece rather than one single empire.",
             "starter": "Historians compare the Classic Maya world to Ancient Greece instead of one united empire because...",
-            "wordBank": [],
+            "wordBank": [
+              "city-states",
+              "Tikal",
+              "Calakmul",
+              "K'uhul Ajaw"
+            ],
             "modelAnswer": "Jade & Quetzal Feathers: Green matched sprouting maize and life-giving water; long iridescent green tail feathers of the cloud-forest quetzal were harvested carefully so sacred birds could fly free."
           },
           {
@@ -224,15 +247,15 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "Two Points of View — Thinking Heads",
+            "title": "\"Thinking Heads\" • Two Different Viewpoints",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Tikal Limestone Quarry Mason",
+                "name": "Person A: Tikal Limestone Quarry Mason",
                 "prompt": "How did your team build 70m pyramids and white sacbe roads without metal or wheels?"
               },
               {
-                "name": "Royal Carver at Palenque",
+                "name": "Person B: Royal Carver at Palenque",
                 "prompt": "What do Pakal’s jade mask and Lady Six Sky’s stelae reveal about Maya rulers?"
               }
             ],
@@ -253,11 +276,14 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Big Question Challenge — Show What You Know",
+            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
             "prompt": "How did powerful kings and queens rule rival Maya city-states?",
             "starter": "Archaeological discoveries across Mesoamerica reveal that Classic Maya kings and royal women held extraordinary power...",
             "wordBank": [
-              "K'uhul Ajaw Temple of the Inscriptions Lady Six Sky stelae"
+              "K'uhul Ajaw",
+              "Temple of the Inscriptions",
+              "Lady Six Sky",
+              "stelae"
             ],
             "modelAnswer": "Classic Maya civilisation was a network of rival city-states like Tikal, Calakmul, Copán, and Palenque, each governed by a holy ruler called a K’uhul Ajaw (alongside powerful royal queens like Lady Six Sky). Builders raised brightly painted limestone step-pyramids topped with sky temples. Beneath Palenque’s Temple of the Inscriptions, archaeologists in 1952 discovered the untouched tomb and 200-piece green jade mask of King Pakal, who ruled for 68 years."
           }
@@ -314,12 +340,17 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Source Detective — Inspect the Clue",
+            "title": "Historical Evidence Detective • Inspect the Clue",
             "sourceCaption": "Source A: Painted Fig-Bark Page from the Dresden Codex Showing Maya Numbers (c. AD 1200, Copied from Classic Maya Tables)",
             "sourceClue": "Zero Clue: Painted on lime-coated fig-bark paper, the Dresden Codex uses a shell symbol for zero—centuries before zero reached Europe!",
             "prompt": "Inspect Source A. How did the Maya scribe write numbers and sky tables on bark paper?",
             "starter": "Looking closely at Source A, the Maya scribe painted dots, bars, and red shell zeros on fig-bark paper to...",
-            "wordBank": [],
+            "wordBank": [
+              "Dresden Codex",
+              "dots and bars",
+              "red shell zero",
+              "Venus tables"
+            ],
             "modelAnswer": "The fig-bark Dresden Codex page and Palenque stucco glyphs show red-and-black bar-and-dot numbers alongside phonetic syllable blocks tracking Venus and eclipses."
           },
           {
@@ -327,7 +358,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Epigraphers Yuri Knorozov and Tatiana Proskouriakoff unlock phonetic Maya glyphs (AD 1950s–60s)",
@@ -335,7 +366,7 @@
               "Spanish Bishop Diego de Landa burns Maya codices—leaving only four surviving bark books (AD 1562)",
               "Maya astronomers paint accurate Venus and eclipse tables inside the Dresden Codex (c. AD 1200)"
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
               {
                 "num": 1,
@@ -362,10 +393,15 @@
             "side": "Side 2",
             "type": "investigation",
             "badge": "Investigation",
-            "title": "Why Did It Matter? — Cause & Consequence",
+            "title": "Historical Investigation • Cause, Consequence & Significance",
             "prompt": "Explain how Maya base-20 maths worked and why inventing place-value zero mattered so much.",
             "starter": "Maya mathematicians achieved one of world history’s greatest breakthroughs because...",
-            "wordBank": [],
+            "wordBank": [
+              "place-value zero",
+              "base-20",
+              "pebble dot",
+              "wooden bar"
+            ],
             "modelAnswer": "Maya Maths Check: 0 = 1 shell; 7 = 1 bar (5) + 2 dots (2); 14 = 2 bars (10) + 4 dots (4); 19 = 3 bars (15) + 4 dots (4)!"
           },
           {
@@ -373,15 +409,15 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "Two Points of View — Thinking Heads",
+            "title": "\"Thinking Heads\" • Two Different Viewpoints",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Maya Bark-Book Scribe (Aj Tz’ib)",
+                "name": "Person A: Maya Bark-Book Scribe (Aj Tz’ib)",
                 "prompt": "How do your 800+ glyphs, shell zero, and three calendars track time and stars?"
               },
               {
-                "name": "Scribe in Roman/Saxon Britain",
+                "name": "Person B: Scribe in Roman/Saxon Britain",
                 "prompt": "Why are you amazed that Maya maths has a zero symbol when Roman numerals do not?"
               }
             ],
@@ -402,11 +438,14 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Big Question Challenge — Show What You Know",
+            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
             "prompt": "Why were Maya writers, sky-watchers, and mathematicians so ahead of their time?",
             "starter": "Historians consider Maya scribes, mathematicians, and astronomers among the cleverest scholars in world history because...",
             "wordBank": [
-              "hieroglyphic writing place-value zero El Caracol 52 years"
+              "hieroglyphic writing",
+              "place-value zero",
+              "El Caracol",
+              "52 years"
             ],
             "modelAnswer": "Maya scribes and astronomers achieved extraordinary breakthroughs without metal tools or glass telescopes. Using over 800 hieroglyphic signs, they carved history onto stone stelae and painted accordion-folded fig-bark books called codices, four of which still survive. Even more remarkably, they independently invented place-value zero (drawn as a shell) in a base-20 number system of dots and bars, allowing astronomers at observatories like El Caracol to mesh 260-day and 365-day calendars with pinpoint accuracy."
           }
@@ -463,12 +502,17 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Source Detective — Inspect the Clue",
+            "title": "Historical Evidence Detective • Inspect the Clue",
             "sourceCaption": "Source A: Sliced Ripe Cacao Pods & Valuable Chocolate Beans (Classic Maya Period, c. AD 600–900)",
             "sourceClue": "Chocolate Clue: Cacao beans worked as real marketplace money to buy food and cloth—AND were whipped into frothy, chilli-spiced royal drinks!",
             "prompt": "Look closely at Source A. Mention two ways the Classic Maya used cacao beans.",
             "starter": "Looking closely at Source A, Classic Maya people used valuable cacao beans in two special ways: first...",
-            "wordBank": [],
+            "wordBank": [
+              "cacao beans",
+              "market money",
+              "100 for a turkey",
+              "frothy chilli drink"
+            ],
             "modelAnswer": "The ripe cacao pods, tall glyph-painted cacao vessel, and Chichén Itzá’s 4-foot carved stone ring show how cacao served as both sacred royal drink and currency while Pok-ta-Pok blended sport with cosmic ritual."
           },
           {
@@ -476,7 +520,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Modern chemists study how ancient Mesoamericans vulcanised bouncing rubber balls (AD 1990s)",
@@ -484,7 +528,7 @@
               "Classic Maya nobles drink frothy spiced cacao from painted cylinder vases (c. AD 750)",
               "Builders construct Chichén Itzá’s monumental Great Ballcourt with high stone rings (c. AD 900)"
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
               {
                 "num": 1,
@@ -511,10 +555,15 @@
             "side": "Side 2",
             "type": "investigation",
             "badge": "Investigation",
-            "title": "Why Did It Matter? — Cause & Consequence",
+            "title": "Historical Investigation • Cause, Consequence & Significance",
             "prompt": "Explain how Maya traders moved goods across Mesoamerica without horses, carts, or metal coins.",
             "starter": "Even without pack horses, wheeled carts, or metal coins, Maya trade thrived across Mesoamerica because...",
-            "wordBank": [],
+            "wordBank": [
+              "porters",
+              "canoes",
+              "cacao beans",
+              "obsidian"
+            ],
             "modelAnswer": "Foods Mesoamerica Gifted the World: Maize (sweetcorn/popcorn/tortillas), chocolate (cacao), tomatoes, avocados, chillies, vanilla, pumpkins/squash, and turkeys!"
           },
           {
@@ -522,15 +571,15 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "Two Points of View — Thinking Heads",
+            "title": "\"Thinking Heads\" • Two Different Viewpoints",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Maya Marketplace Cacao Trader",
+                "name": "Person A: Maya Marketplace Cacao Trader",
                 "prompt": "Why are cacao beans used as money AND whipped into frothy chilli drinks?"
               },
               {
-                "name": "Pok-ta-Pok Ballcourt Player",
+                "name": "Person B: Pok-ta-Pok Ballcourt Player",
                 "prompt": "How do you bounce the heavy rubber ball off padded hips without hands?"
               }
             ],
@@ -551,11 +600,14 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Big Question Challenge — Show What You Know",
+            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
             "prompt": "What did Maya families eat, trade, and play in everyday life?",
             "starter": "Everyday food, bustling trade, and sacred Pok-ta-Pok prove the Classic Maya were remarkably clever because...",
             "wordBank": [
-              "nixtamal metate obsidian Pok-ta-Pok"
+              "nixtamal",
+              "metate",
+              "obsidian",
+              "Pok-ta-Pok"
             ],
             "modelAnswer": "Everyday Maya life revolved around maize, clever trade, and sacred sport. Families soaked maize in limewater and ground it on stone metates into tortillas, tamales, and porridge alongside beans, avocados, tomatoes, and chillies. Wealthy nobles drank frothy, bitter chocolate spiced with chilli from painted vases, while everyone spent dried cacao beans as market money to buy volcanic obsidian blades and cotton. In stone ballcourts, padded athletes bounced heavy rubber balls off their hips in Pok-ta-Pok!"
           }
@@ -612,12 +664,17 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Source Detective — Inspect the Clue",
-            "sourceCaption": "Source A: Carved Greenstone Ceremonial Ballgame Yoke Showing the Maize God (Classic Period) (c. AD 600–900)",
+            "title": "Historical Evidence Detective • Inspect the Clue",
+            "sourceCaption": "Source A: Carved Greenstone Ceremonial Ballgame Yoke Showing the Maize God (Classic Period)",
             "sourceClue": "Sacred Sport Clue: Bouncing the rubber ball off padded hips honoured the Hero Twins and the rebirth of the Maize God from Xibalba!",
             "prompt": "Look at the carved face on Source A. How does it connect Pok-ta-Pok to Maya beliefs?",
             "starter": "Looking closely at Source A, carving the Maize God onto a stone Pok-ta-Pok ballgame yoke connects the game to...",
-            "wordBank": [],
+            "wordBank": [
+              "Maize God",
+              "greenstone yoke",
+              "Pok-ta-Pok",
+              "Popol Vuh rebirth"
+            ],
             "modelAnswer": "The greenstone Maize God carving, Palenque terracotta censer, and El Castillo’s equinox shadow photo show how Maya art, copal incense rituals, and precision pyramid geometry honoured maize, rain, and the solar year."
           },
           {
@@ -625,7 +682,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Equinox crowds gather at Chichén Itzá today to watch Kukulcán’s shadow serpent (21st Century)",
@@ -633,7 +690,7 @@
               "K’iche’ Maya scribes preserve the Popol Vuh creation story in alphabetic script (c. AD 1550)",
               "Astronomer-builders align El Castillo (365 steps) and El Caracol observatory at Chichén Itzá (c. AD 950)"
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
               {
                 "num": 1,
@@ -660,10 +717,15 @@
             "side": "Side 2",
             "type": "investigation",
             "badge": "Investigation",
-            "title": "Why Did It Matter? — Cause & Consequence",
+            "title": "Historical Investigation • Cause, Consequence & Significance",
             "prompt": "Explain how Chichén Itzá’s El Castillo pyramid blended Maya religion with clever solar astronomy.",
             "starter": "At Chichén Itzá, Maya architects proved they were master astronomers as well as temple builders because...",
-            "wordBank": [],
+            "wordBank": [
+              "El Castillo",
+              "365",
+              "equinox",
+              "Kukulkan"
+            ],
             "modelAnswer": "Architecture Maths: 4 sides × 91 steps = 364 steps + 1 top temple platform = 365 days of the Haab’ solar farming year!"
           },
           {
@@ -671,15 +733,15 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "Two Points of View — Thinking Heads",
+            "title": "\"Thinking Heads\" • Two Different Viewpoints",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Popol Vuh Storyteller",
+                "name": "Person A: Popol Vuh Storyteller",
                 "prompt": "Why do Maya families believe the gods shaped humans from sacred maize dough?"
               },
               {
-                "name": "Astronomer at Chichén Itzá",
+                "name": "Person B: Astronomer at Chichén Itzá",
                 "prompt": "How do El Castillo’s 365 steps cast Kukulcán’s shadow at the equinox?"
               }
             ],
@@ -700,11 +762,14 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Big Question Challenge — Show What You Know",
+            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
             "prompt": "How did Maya beliefs about gods and calendars shape their temples?",
             "starter": "Sacred beliefs about maize, rain caves, and sky gods shaped almost everything the Maya built and made...",
             "wordBank": [
-              "Popol Vuh Xibalba Chaac El Castillo"
+              "Popol Vuh",
+              "Xibalba",
+              "Chaac",
+              "El Castillo"
             ],
             "modelAnswer": "Maya beliefs connected nature, sport, and astronomy into one sacred story. In the Popol Vuh creation myth, the gods shaped humans from yellow and white maize dough, while the Hero Twins defeated the underworld lords of Xibalba at Pok-ta-Pok. Farmers honoured rain god Chaac at caves and sacred cenotes, and architects at Chichén Itzá built El Castillo with 365 steps so every spring and autumn equinox casts a wriggling sunlit serpent shadow down onto Kukulkan’s stone head!"
           }
@@ -761,12 +826,17 @@
             "side": "Side 1",
             "type": "source_detective",
             "badge": "Source Detective",
-            "title": "Source Detective — Inspect the Clue",
+            "title": "Historical Evidence Detective • Inspect the Clue",
             "sourceCaption": "Source A: Flaked Volcanic Obsidian Blades & Ceremonial Flint Eccentrics (c. AD 600–900)",
             "sourceClue": "Multi-Cause Clue: Alongside severe droughts and deforestation around AD 800–950, fierce warfare between rival southern kings pushed families north!",
-            "prompt": "What do the obsidian blades and flint spear points in Source A suggest about rival cities around AD 800?",
+            "prompt": "What do sharp obsidian spear points like Source A suggest happened between rival cities around AD 800?",
             "starter": "Looking closely at Source A, razor-sharp volcanic obsidian spear points suggest that around AD 800 rival Maya cities...",
-            "wordBank": [],
+            "wordBank": [
+              "obsidian spearheads",
+              "defensive walls",
+              "rival warfare",
+              "trade routes"
+            ],
             "modelAnswer": "Tikal’s overgrown limestone temples alongside the Guatemalan backstrap-loom weaver and rainbow Chichicastenango threads prove that while southern stone capitals were left to the jungle around AD 900, Maya people and artistry never disappeared."
           },
           {
@@ -774,7 +844,7 @@
             "side": "Side 1",
             "type": "chronology",
             "badge": "Chronology",
-            "title": "Put History in Order — Number 1 (Earliest) to 4 (Latest)",
+            "title": "Chronology Challenge • Number These Events from 1 (Earliest) to 4 (Latest)",
             "prompt": "Number these four events in chronological order from 1 (Earliest) to 4 (Latest).",
             "events": [
               "Airborne LiDAR lasers map over 60,000 hidden Maya structures beneath jungle leaves (AD 2018)",
@@ -782,7 +852,7 @@
               "Walled Caribbean sea-trading port of Tulum thrives right up to Spanish arrival (c. AD 1200–1520)",
               "Northern Yucatán cenote cities like Chichén Itzá and Uxmal flourish after AD 900 (c. AD 900–1100)"
             ],
-            "quickExplainPrompt": "Which of these four events mattered most, and why? (Start with: \"I think... because...\")",
+            "quickExplainPrompt": "Which of these four events mattered most, and why?",
             "chronoOrder": [
               {
                 "num": 1,
@@ -809,10 +879,15 @@
             "side": "Side 2",
             "type": "investigation",
             "badge": "Investigation",
-            "title": "Why Did It Matter? — Cause & Consequence",
+            "title": "Historical Investigation • Cause, Consequence & Significance",
             "prompt": "Give a multi-causal explanation for why southern cities like Tikal and Palenque were abandoned around AD 900.",
             "starter": "Historians do not blame just one single event for the AD 900 abandonment of Tikal and Palenque; instead...",
-            "wordBank": [],
+            "wordBank": [
+              "multi-causal",
+              "drought",
+              "deforestation",
+              "warfare"
+            ],
             "modelAnswer": "Linked Causes Web: Felling trees to clear fields and burn white pyramid plaster -> eroded soil & reduced local rainfall -> severe natural droughts dried southern reservoirs -> crop failure sparked wars & trade collapse -> families migrated to northern cenotes and coasts!"
           },
           {
@@ -820,15 +895,15 @@
             "side": "Side 2",
             "type": "thinking_heads",
             "badge": "Thinking Heads",
-            "title": "Two Points of View — Thinking Heads",
+            "title": "\"Thinking Heads\" • Two Different Viewpoints",
             "prompt": "Compare both historical viewpoints in full sentences.",
             "personas": [
               {
-                "name": "Climate & LiDAR Archaeologist",
+                "name": "Person A: Climate & LiDAR Archaeologist",
                 "prompt": "How did drought, tree-felling, and wars empty southern cities around AD 900?"
               },
               {
-                "name": "Living Maya Weaver Today",
+                "name": "Person B: Living Maya Weaver Today",
                 "prompt": "How do 7+ million Maya people keep 30 Mayan languages and traditions alive today?"
               }
             ],
@@ -849,11 +924,14 @@
             "side": "Side 2",
             "type": "big_question",
             "badge": "Big Question • WAGOLL",
-            "title": "Big Question Challenge — Show What You Know",
+            "title": "Mission Challenge • Answer Today's Big Enquiry Question",
             "prompt": "Why did southern Maya cities empty—and why didn’t the Maya vanish?",
             "starter": "Weighing archaeological and living evidence proves that the \"vanished Maya\" story is a complete myth...",
             "wordBank": [
-              "drought Tulum seven million huipil"
+              "drought",
+              "Tulum",
+              "seven million",
+              "huipil"
             ],
             "modelAnswer": "Historians no longer call AD 900 a single mystery: lake-mud science and archaeology show that severe multi-year droughts, deforestation from burning wood for lime plaster, and fierce warfare between rival kings emptied southern rainforest cities like Tikal and Palenque. Yet the Maya never vanished! Families thrived for centuries more in northern cenote cities like Chichén Itzá and coastal ports like Tulum, and today over seven million Maya people proudly speak Mayan languages, farm maize, and weave vibrant textiles across Central America and Mexico."
           }

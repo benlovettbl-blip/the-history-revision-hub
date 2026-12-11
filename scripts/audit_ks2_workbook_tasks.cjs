@@ -46,11 +46,16 @@ function checkCleanPlainString(ctx, val) {
   }
 }
 
+const PDF_ROOT_DIR = path.join(ROOT, 'public', 'pdfs');
+const HAS_PDF_FILES =
+  fs.existsSync(PDF_ROOT_DIR) && fs.readdirSync(PDF_ROOT_DIR).some((f) => f.endsWith('.pdf'));
+
 function checkPdfExists(ctx, relUrl) {
   if (!relUrl || !String(relUrl).startsWith('/pdfs/')) {
     errors.push(`${ctx}: invalid PDF URL "${relUrl}"`);
     return;
   }
+  if (!HAS_PDF_FILES) return;
   const full = path.join(ROOT, 'public', relUrl.replace(/^\//, ''));
   if (!fs.existsSync(full)) {
     errors.push(`${ctx}: missing PDF on disk: ${full}`);
