@@ -170,6 +170,7 @@ export const VERIFIED_PDFS = new Set([
   "/pdfs/aqa_conflict_ww1/aqa_conflict_ww1_lesson_11_workbook.pdf",
   "/pdfs/aqa_conflict_ww1/aqa_conflict_ww1_lesson_12_workbook.pdf",
   "/pdfs/aqa_conflict_ww1/aqa_conflict_ww1_source_bibliography.pdf",
+  "/pdfs/aqa_conflict_ww1_mastery_pack_FULL.pdf",
   "/pdfs/aqa_conflict_ww1_pupil_workbook.pdf",
   "/pdfs/aqa_conflict_ww1_pupil_workbook_markscheme.pdf",
   "/pdfs/aqa_conflict_ww1_retrieval_answer_key.pdf",

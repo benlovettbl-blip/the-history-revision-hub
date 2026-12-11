@@ -437,8 +437,8 @@ export default {
           "question": "Why did the Triple Alliance and Franco-Russian pact raise tension in Europe?",
           "questionHeading": "Why did the Triple Alliance and Franco-Russian pact raise tension in Europe?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> By the 1890s, Europe’s great powers were bound together by the <strong>Alliance System</strong>. In 1882, Germany, Austria-Hungary, and Italy had signed the defensive <strong>Triple Alliance</strong>. Germany’s leaders wanted to keep France isolated after taking French Alsace-Lorraine in 1871. However, Austria-Hungary and Russia competed fiercely for influence in south-eastern Europe, while France burned for revenge.</p>\n<p><span class=\"para-ref\">[1.2]</span> Everything shifted in <strong>1894</strong> when France and Russia signed the <strong>Franco-Russian Alliance</strong>. French banks poured loans into Russian railways and factories, while both armies promised to fight if Germany attacked either partner. For Berlin, this pact created an existential nightmare: the danger of fighting a <strong>two-front war</strong> against France in the west and Russia in the east.</p>",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> By the 1890s, Europe’s great powers were bound together by the <strong>Alliance System</strong>. In 1882, Germany, Austria-Hungary, and Italy had signed the defensive <strong>Triple Alliance</strong>. Germany’s leaders wanted to keep France isolated after taking French Alsace-Lorraine in 1871. However, Austria-Hungary and Russia competed fiercely for influence in south-eastern Europe, while France burned for revenge.</p>\n<p><span class=\"para-ref\">[1.2]</span> Everything shifted in <strong>1894</strong> when France and Russia signed the <strong>Franco-Russian Alliance</strong>. French banks poured loans into Russian railways and factories, while both armies promised to fight if Germany attacked either partner. For Berlin, this pact created an existential nightmare: the danger of fighting a <strong>two-front war</strong> against France in the west and Russia in the east.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> By the 1890s, Europe’s great powers stood split inside the <strong>Alliance System</strong>. In 1882, Germany, Austria-Hungary, and Italy signed the defensive <strong>Triple Alliance</strong>. Berlin wanted France kept alone after seizing Alsace-Lorraine in 1871. Meanwhile, Austria-Hungary and Russia fought bitterly for influence in south-eastern Europe, while France craved payback.</p><p><span class=\"para-ref\">[1.2]</span> Everything shifted in <strong>1894</strong> when France and Russia signed the <strong>Franco-Russian Alliance</strong>. French banks lent cash for Russian rails and plants, while both armies pledged to fight if Germany attacked either ally. For Berlin, that pact brought a grim fear: fighting a <strong>two-front war</strong> against France west and Russia east.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> By the 1890s, Europe’s great powers stood split inside the <strong>Alliance System</strong>. In 1882, Germany, Austria-Hungary, and Italy signed the defensive <strong>Triple Alliance</strong>. Berlin wanted France kept alone after seizing Alsace-Lorraine in 1871. Meanwhile, Austria-Hungary and Russia fought bitterly for influence in south-eastern Europe, while France craved payback.</p><p><span class=\"para-ref\">[1.2]</span> Everything shifted in <strong>1894</strong> when France and Russia signed the <strong>Franco-Russian Alliance</strong>. French banks lent cash for Russian rails and plants, while both armies pledged to fight if Germany attacked either ally. For Berlin, that pact brought a grim fear: fighting a <strong>two-front war</strong> against France west and Russia east.</p>",
           "level_4": "Germany, Austria-Hungary, and Italy formed the Triple Alliance in 1882 to isolate France, but France and Russia responded with the 1894 Franco-Russian Alliance, forcing Germany to fear a dangerous two-front war.",
           "prose_hash": "be3973ece5",
           "image": "/images/aqa_conflict_ww1/l01_b3_nine_sovereigns_1910.jpg",
@@ -475,8 +475,8 @@ export default {
           "question": "How did the 1907 Anglo-Russian Agreement complete the Triple Entente?",
           "questionHeading": "How did the 1907 Anglo-Russian Agreement complete the Triple Entente?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> For decades, Britain and Russia had clashed over Central Asia, especially threats to British India. Yet Russia’s humiliating defeat by Japan in 1905 weakened Russian power and alarmed London about Germany’s rising influence in the Ottoman Empire. Encouraged by France, British and Russian diplomats met to settle old colonial quarrels.</p>\n<p><span class=\"para-ref\">[3.2]</span> In August <strong>1907</strong>, they signed the <strong>Anglo-Russian Agreement</strong>, dividing influence in Persia and promising respect for Afghanistan and Tibet. Together with the 1904 Entente Cordiale and the 1894 Franco-Russian Alliance, this pact created the <strong>Triple Entente</strong>. Relations between the <strong>Entente</strong> powers remained informal on paper, yet joint naval and military planning grew tighter each year.</p>",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> For decades, Britain and Russia had clashed over Central Asia, especially threats to British India. Yet Russia’s humiliating defeat by Japan in 1905 weakened Russian power and alarmed London about Germany’s rising influence in the Ottoman Empire. Encouraged by France, British and Russian diplomats met to settle old colonial quarrels.</p>\n<p><span class=\"para-ref\">[3.2]</span> In August <strong>1907</strong>, they signed the <strong>Anglo-Russian Agreement</strong>, dividing influence in Persia and promising respect for Afghanistan and Tibet. Together with the 1904 Entente Cordiale and the 1894 Franco-Russian Alliance, this pact created the <strong>Triple Entente</strong>. Relations between the <strong>Entente</strong> powers remained informal on paper, yet joint naval and military planning grew tighter each year.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> For decades, Britain and Russia clashed across Central Asia over threats near India. Yet Russia’s sharp loss to Japan in 1905 weakened Russian power and worried London about German influence inside Ottoman lands. Backed by France, British and Russian envoys met to close old border disputes.</p><p><span class=\"para-ref\">[3.2]</span> In August <strong>1907</strong>, they signed the <strong>Anglo-Russian Agreement</strong> splitting spheres in Persia while keeping Afghanistan and Tibet free. Joined with 1904’s Entente Cordiale and 1894’s Franco-Russian pact, it formed the <strong>Triple Entente</strong>. Ties between <strong>Entente</strong> powers stayed informal on paper, yet joint army and navy talks grew tight.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> For decades, Britain and Russia clashed across Central Asia over threats near India. Yet Russia’s sharp loss to Japan in 1905 weakened Russian power and worried London about German influence inside Ottoman lands. Backed by France, British and Russian envoys met to close old border disputes.</p><p><span class=\"para-ref\">[3.2]</span> In August <strong>1907</strong>, they signed the <strong>Anglo-Russian Agreement</strong> splitting spheres in Persia while keeping Afghanistan and Tibet free. Joined with 1904’s Entente Cordiale and 1894’s Franco-Russian pact, it formed the <strong>Triple Entente</strong>. Ties between <strong>Entente</strong> powers stayed informal on paper, yet joint army and navy talks grew tight.</p>",
           "level_4": "Settling imperial rivalries over Persia and Afghanistan in the 1907 Anglo-Russian Agreement linked Britain, France, and Russia into the Triple Entente against German expansion.",
           "prose_hash": "5ccb6b3ae9",
           "concept_widget": {
@@ -504,7 +504,7 @@ export default {
             "eyebrow": "Alliance Architecture (1882–1907)",
             "title": "How Two Rival European Blocs Formed",
             "placement": "stage",
-            "prose_hash": "5ccb6b3ae900"
+            "prose_hash": "fa3e1923622a"
           }
         },
         {
@@ -517,8 +517,8 @@ export default {
           "question": "Why did German leaders fear encirclement by Britain, France, and Russia?",
           "questionHeading": "Why did German leaders fear encirclement by Britain, France, and Russia?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> While London and Paris claimed their agreements were purely defensive, Berlin saw a deliberate trap. From Kaiser Wilhelm II’s viewpoint, France, Russia, and Britain were tightening an iron ring around Germany—what Germans called <strong>fear of encirclement</strong>. With Italy’s loyalty doubtful, Germany felt increasingly reliant on a fragile Austria-Hungary.</p>\n<p><span class=\"para-ref\">[4.2]</span> This <strong>mutual suspicion</strong> poisoned every diplomatic meeting between 1907 and 1914. Because governments trusted treaties more than negotiation, generals drew up strict railway timetables for mobilisation. In Berlin, commanders believed any delay would allow France and Russia to crush Germany in a <strong>two-front war</strong>, turning future crises into hair-trigger emergencies.</p>",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> While London and Paris claimed their agreements were purely defensive, Berlin saw a deliberate trap. From Kaiser Wilhelm II’s viewpoint, France, Russia, and Britain were tightening an iron ring around Germany—what Germans called <strong>fear of encirclement</strong>. With Italy’s loyalty doubtful, Germany felt increasingly reliant on a fragile Austria-Hungary.</p>\n<p><span class=\"para-ref\">[4.2]</span> This <strong>mutual suspicion</strong> poisoned every diplomatic meeting between 1907 and 1914. Because governments trusted treaties more than negotiation, generals drew up strict railway timetables for mobilisation. In Berlin, commanders believed any delay would allow France and Russia to crush Germany in a <strong>two-front war</strong>, turning future crises into hair-trigger emergencies.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> While London and Paris called their pacts calm defence, Berlin saw a hostile ring. To Kaiser Wilhelm II, France, Russia, and Britain pulled a steel belt round Germany—a <strong>fear of encirclement</strong>. With Italy’s loyalty doubtful, Germany leaned heavily on shaky Austria-Hungary.</p><p><span class=\"para-ref\">[4.2]</span> This <strong>mutual suspicion</strong> soured talks from 1907 to 1914. Trusting war plans over calm talks, generals built strict rail timetables for quick troop calls. Berlin chiefs feared any pause let France and Russia crush Germany in a <strong>two-front war</strong>, turning local clashes into hair-trigger crises.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> While London and Paris called their pacts calm defence, Berlin saw a hostile ring. To Kaiser Wilhelm II, France, Russia, and Britain pulled a steel belt round Germany—a <strong>fear of encirclement</strong>. With Italy’s loyalty doubtful, Germany leaned heavily on shaky Austria-Hungary.</p><p><span class=\"para-ref\">[4.2]</span> This <strong>mutual suspicion</strong> soured talks from 1907 to 1914. Trusting war plans over calm talks, generals built strict rail timetables for quick troop calls. Berlin chiefs feared any pause let France and Russia crush Germany in a <strong>two-front war</strong>, turning local clashes into hair-trigger crises.</p>",
           "level_4": "German leaders viewed the Triple Entente as deliberate encirclement by Britain, France, and Russia, deepening mutual suspicion and forcing generals to rely on rigid two-front war timetables.",
           "prose_hash": "cc6ba80193",
           "image": "/images/aqa_conflict_ww1/atlas/aqa_conflict_ww1_era_1_alliances_balkans_1914.svg",
@@ -536,8 +536,8 @@ export default {
           "question": "How did rival alliances make a major war across Europe harder to contain?",
           "questionHeading": "How did rival alliances make a major war across Europe harder to contain?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Before 1914, many politicians claimed that two equal alliances deterred war through a balance of power. Yet in reality, alliances bred recklessness. Germany feared losing Austria-Hungary, its only reliable partner, while France feared losing Russian support against Germany’s huge army.</p>\n<p><span class=\"para-ref\">[5.2]</span> Consequently, leaders often backed reckless allies instead of restraining them. Secret military pledges—such as Britain’s 1912 naval agreement guarding France’s Atlantic coast—created expectations of automatic support even without formal parliamentary votes. When a real spark struck in summer 1914, Europe’s rival alliances snapped shut like a steel trap.</p>",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Before 1914, many politicians claimed that two equal alliances deterred war through a balance of power. Yet in reality, alliances bred recklessness. Germany feared losing Austria-Hungary, its only reliable partner, while France feared losing Russian support against Germany’s huge army.</p>\n<p><span class=\"para-ref\">[5.2]</span> Consequently, leaders often backed reckless allies instead of restraining them. Secret military pledges—such as Britain’s 1912 naval agreement guarding France’s Atlantic coast—created expectations of automatic support even without formal parliamentary votes. When a real spark struck in summer 1914, Europe’s rival alliances snapped shut like a steel trap.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Before 1914, many leaders claimed twin balanced pacts kept peace by deterrence. In truth, rival alliances bred rash moves. Germany feared losing Austria-Hungary, its sole firm ally, while France feared losing Russian help against Germany’s huge army.</p><p><span class=\"para-ref\">[5.2]</span> Thus states backed reckless allies rather than holding them back. Quiet pledges like Britain’s 1912 sea pact guarding France’s western coast raised hope of sure help even without Parliament votes. Once a real spark hit in 1914, Europe’s rival pacts snapped shut fast.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Before 1914, many leaders claimed twin balanced pacts kept peace by deterrence. In truth, rival alliances bred rash moves. Germany feared losing Austria-Hungary, its sole firm ally, while France feared losing Russian help against Germany’s huge army.</p><p><span class=\"para-ref\">[5.2]</span> Thus states backed reckless allies rather than holding them back. Quiet pledges like Britain’s 1912 sea pact guarding France’s western coast raised hope of sure help even without Parliament votes. Once a real spark hit in 1914, Europe’s rival pacts snapped shut fast.</p>",
           "level_4": "Because great powers feared losing prestige and abandoning vital allies, any local quarrel between Austria-Hungary and Russia risked pulling France, Germany, and Britain into general war.",
           "prose_hash": "68afe328f1",
           "concept_widget": {
@@ -568,7 +568,7 @@ export default {
             "outcome": "When a crisis struck in summer 1914, rival alliances dragged Europe’s great powers into war.",
             "title": "Did Alliances Keep Peace or Cause War?",
             "placement": "post_stage_5",
-            "prose_hash": "dacf2b7be735"
+            "prose_hash": "bfef6ab19dbf"
           }
         }
       ],
@@ -586,7 +586,7 @@ export default {
           "trigger": "Franco-Russian Alliance (1894), binding France and Russia against Germany.",
           "desc": "Triple Alliance • Franco-Russian Alliance (1894) • Alsace-Lorraine • two-front war",
           "connective": "Replaced flexible nineteenth-century diplomacy with two suspicious military blocs.",
-          "prose_hash": "be3973ece5",
+          "prose_hash": "d6a42342e6",
           "heading": "Why did the Triple Alliance and Franco-Russian pact raise tension in Europe?"
         },
         {
@@ -618,7 +618,7 @@ export default {
           "trigger": "Anglo-Russian Agreement (1907), completing the Triple Entente.",
           "desc": "Anglo-Russian Agreement (1907) • Triple Entente • Persia & Afghanistan • Entente powers",
           "connective": "Locked Britain, France, and Russia into a counter-bloc facing Germany and Austria-Hungary.",
-          "prose_hash": "5ccb6b3ae9",
+          "prose_hash": "fa3e192362",
           "heading": "How did the 1907 Anglo-Russian Agreement complete the Triple Entente?"
         },
         {
@@ -634,7 +634,7 @@ export default {
           "trigger": "German Encirclement Panic, viewing the Triple Entente as an offensive ring.",
           "desc": "fear of encirclement • mutual suspicion • two-front war • secret war plans",
           "connective": "Encouraged generals to prepare rapid mobilisation plans rather than flexible diplomacy.",
-          "prose_hash": "cc6ba80193",
+          "prose_hash": "c7439f0c35",
           "heading": "Why did German leaders fear encirclement by Britain, France, and Russia?"
         },
         {
@@ -650,7 +650,7 @@ export default {
           "trigger": "Chain-Reaction Commitments, turning regional quarrels into continental standoffs.",
           "desc": "blank-cheque loyalty • prestige • alliance domino effect • continental war",
           "connective": "Meant no great power dared back down in a crisis without losing its allies.",
-          "prose_hash": "68afe328f1",
+          "prose_hash": "335befa58a",
           "heading": "How did rival alliances make a major war across Europe harder to contain?"
         }
       ],
@@ -669,7 +669,7 @@ export default {
             "desc": "Triple Alliance • Franco-Russian Alliance (1894) • Alsace-Lorraine • two-front war",
             "connective": "Replaced flexible nineteenth-century diplomacy with two suspicious military blocs.",
             "question": "Why did the Triple Alliance and Franco-Russian pact raise tension in Europe?",
-            "prose_hash": "be3973ece5"
+            "prose_hash": "d6a42342e6"
           },
           {
             "step": 2,
@@ -695,7 +695,7 @@ export default {
             "desc": "Anglo-Russian Agreement (1907) • Triple Entente • Persia & Afghanistan • Entente powers",
             "connective": "Locked Britain, France, and Russia into a counter-bloc facing Germany and Austria-Hungary.",
             "question": "How did the 1907 Anglo-Russian Agreement complete the Triple Entente?",
-            "prose_hash": "5ccb6b3ae9"
+            "prose_hash": "fa3e192362"
           },
           {
             "step": 4,
@@ -708,7 +708,7 @@ export default {
             "desc": "fear of encirclement • mutual suspicion • two-front war • secret war plans",
             "connective": "Encouraged generals to prepare rapid mobilisation plans rather than flexible diplomacy.",
             "question": "Why did German leaders fear encirclement by Britain, France, and Russia?",
-            "prose_hash": "cc6ba80193"
+            "prose_hash": "c7439f0c35"
           },
           {
             "step": 5,
@@ -721,7 +721,7 @@ export default {
             "desc": "blank-cheque loyalty • prestige • alliance domino effect • continental war",
             "connective": "Meant no great power dared back down in a crisis without losing its allies.",
             "question": "How did rival alliances make a major war across Europe harder to contain?",
-            "prose_hash": "68afe328f1"
+            "prose_hash": "335befa58a"
           }
         ]
       },
@@ -1212,13 +1212,13 @@ export default {
           "question": "What did army commanders build across Europe between 1907 and 1914 that made crises hard to pause?",
           "q": "What did army commanders build across Europe between 1907 and 1914 that made crises hard to pause?",
           "options": [
-            "Strict railway timetables for mobilisation",
+            "Strict rail timetables for quick troop calls",
             "Concrete trenches along Belgium",
             "Nuclear submarines",
             "League peace courts"
           ],
-          "answer": "Strict railway timetables for mobilisation",
-          "a": "Strict railway timetables for mobilisation",
+          "answer": "Strict rail timetables for quick troop calls",
+          "a": "Strict rail timetables for quick troop calls",
           "explanation": "Generals built rigid railway mobilisation schedules that left little time for diplomacy."
         },
         {
@@ -1262,13 +1262,13 @@ export default {
           "question": "Why did rival alliances encourage reckless backing of allies rather than restraining crises?",
           "q": "Why did rival alliances encourage reckless backing of allies rather than restraining crises?",
           "options": [
-            "Reliant on fragile partners, powers made secret military pledges expecting automatic support",
+            "Fearing lost allies like shaky Austria-Hungary, states made quiet pledges and rushed into crises",
             "European monarchs signed public parliamentary laws banning any diplomatic talks during regional disputes",
             "Britain promised unlimited loans to Vienna while Germany guaranteed French colonial borders in Africa",
             "Smaller Balkan states commanded every major railway timetable across central Europe before 1914"
           ],
-          "answer": "Reliant on fragile partners, powers made secret military pledges expecting automatic support",
-          "a": "Reliant on fragile partners, powers made secret military pledges expecting automatic support",
+          "answer": "Fearing lost allies like shaky Austria-Hungary, states made quiet pledges and rushed into crises",
+          "a": "Fearing lost allies like shaky Austria-Hungary, states made quiet pledges and rushed into crises",
           "explanation": "Fear of losing their sole reliable allies drove great powers to pledge unconditional backing instead of urging caution."
         },
         {
@@ -1277,13 +1277,13 @@ export default {
           "question": "What 1912 arrangement quietly committed Britain closer to France without a formal treaty?",
           "q": "What 1912 arrangement quietly committed Britain closer to France without a formal treaty?",
           "options": [
-            "A naval agreement guarding France’s Atlantic coast",
+            "A 1912 sea pact guarding France’s western coast",
             "A joint invasion of Austria",
             "A shared German railway",
             "A peace treaty with Russia"
           ],
-          "answer": "A naval agreement guarding France’s Atlantic coast",
-          "a": "A naval agreement guarding France’s Atlantic coast",
+          "answer": "A 1912 sea pact guarding France’s western coast",
+          "a": "A 1912 sea pact guarding France’s western coast",
           "explanation": "Britain agreed to protect France’s northern and Atlantic coasts while French ships moved to the Mediterranean."
         },
         {
@@ -1916,7 +1916,8 @@ export default {
             "summary": "Bound Britain morally to France even without a formal treaty."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_2",
@@ -1962,8 +1963,8 @@ export default {
           "question": "What did Kaiser Wilhelm II aim to achieve through Weltpolitik?",
           "questionHeading": "What did Kaiser Wilhelm II aim to achieve through Weltpolitik?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Until 1890, Chancellor Otto von Bismarck kept Germany focused on European security rather than overseas expansion. That caution ended when young <strong>Kaiser Wilhelm II</strong> dismissed Bismarck and took personal charge. Proud, impulsive, and envious of his British cousins’ global empire, the Kaiser adopted <strong>Weltpolitik</strong>—\"World Policy\"—declaring that Germany deserved \"a place in the sun\".</p>\n<p><span class=\"para-ref\">[1.2]</span> Under <strong>Kaiser Wilhelm II’s foreign policy</strong>, Germany demanded colonial territory, overseas trade markets, and global respect equal to Britain. Wilhelm’s boastful speeches, including his 1896 telegram congratulating Boer rebels fighting British influence, convinced London that <strong>Splendid Isolation</strong> was no longer safe while an aggressive, unpredictable Germany sought world power.</p>",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Until 1890, Chancellor Otto von Bismarck kept Germany focused on European security rather than overseas expansion. That caution ended when young <strong>Kaiser Wilhelm II</strong> dismissed Bismarck and took personal charge. Proud, impulsive, and envious of his British cousins’ global empire, the Kaiser adopted <strong>Weltpolitik</strong>—\"World Policy\"—declaring that Germany deserved \"a place in the sun\".</p>\n<p><span class=\"para-ref\">[1.2]</span> Under <strong>Kaiser Wilhelm II’s foreign policy</strong>, Germany demanded colonial territory, overseas trade markets, and global respect equal to Britain. Wilhelm’s boastful speeches, including his 1896 telegram congratulating Boer rebels fighting British influence, convinced London that <strong>Splendid Isolation</strong> was no longer safe while an aggressive, unpredictable Germany sought world power.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Until 1890, Chancellor Otto von Bismarck kept Germany focused on safe European borders rather than distant lands. That calm ended when young <strong>Kaiser Wilhelm II</strong> sacked Bismarck to rule himself. Proud, rash, and jealous of British empire wealth, Wilhelm backed <strong>Weltpolitik</strong> (World Policy), claiming Germany earned \"a place in the sun.\"</p><p><span class=\"para-ref\">[1.2]</span> Under <strong>Kaiser Wilhelm II’s foreign policy</strong>, Berlin sought new colonies, foreign markets, and global respect matching Britain. Wilhelm’s loud boasts, including his 1896 note cheering Boer rebels fighting British control, taught London that <strong>Splendid Isolation</strong> grew unsafe as bold Germany hunted world clout.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Until 1890, Chancellor Otto von Bismarck kept Germany focused on safe European borders rather than distant lands. That calm ended when young <strong>Kaiser Wilhelm II</strong> sacked Bismarck to rule himself. Proud, rash, and jealous of British empire wealth, Wilhelm backed <strong>Weltpolitik</strong> (World Policy), claiming Germany earned \"a place in the sun.\"</p><p><span class=\"para-ref\">[1.2]</span> Under <strong>Kaiser Wilhelm II’s foreign policy</strong>, Berlin sought new colonies, foreign markets, and global respect matching Britain. Wilhelm’s loud boasts, including his 1896 note cheering Boer rebels fighting British control, taught London that <strong>Splendid Isolation</strong> grew unsafe as bold Germany hunted world clout.</p>",
           "level_4": "Kaiser Wilhelm II launched Weltpolitik to win Germany colonies, overseas trade, and great-power status equal to Britain, ending Bismarck’s cautious diplomacy and alarming London.",
           "prose_hash": "d5f2a5fefa",
           "image": "/images/aqa_conflict_ww1/ki_kaiser_wilhelm_ii.jpg",
@@ -1981,8 +1982,8 @@ export default {
           "question": "Why did colonial tensions grow between Germany, Britain, and France?",
           "questionHeading": "Why did colonial tensions grow between Germany, Britain, and France?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Because Germany unified only in 1871, it arrived late to Europe’s scramble for empires. Britain and France already controlled vast, wealthy territories across Africa and Asia, leaving Germany with smaller, less profitable colonies in East Africa, South-West Africa, and the Pacific. Yet <strong>colonial tensions</strong> flared whenever Berlin pushed for more.</p>\n<p><span class=\"para-ref\">[2.2]</span> German diplomats meddled in southern Africa, contested Pacific islands, and championed a German-built Berlin-Baghdad Railway into the Ottoman Empire. London feared that German railways and naval bases could threaten Suez and routes to India. Instead of winning Britain’s friendship, Germany’s colonial probing drove Britain closer to France.</p>",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Because Germany unified only in 1871, it arrived late to Europe’s scramble for empires. Britain and France already controlled vast, wealthy territories across Africa and Asia, leaving Germany with smaller, less profitable colonies in East Africa, South-West Africa, and the Pacific. Yet <strong>colonial tensions</strong> flared whenever Berlin pushed for more.</p>\n<p><span class=\"para-ref\">[2.2]</span> German diplomats meddled in southern Africa, contested Pacific islands, and championed a German-built Berlin-Baghdad Railway into the Ottoman Empire. London feared that German railways and naval bases could threaten Suez and routes to India. Instead of winning Britain’s friendship, Germany’s colonial probing drove Britain closer to France.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Since Germany formed only in 1871, it joined Europe’s empire race late. Britain and France already held rich lands across Africa and Asia, leaving Berlin smaller holdings in East Africa, South-West Africa, and Pacific islands. Still, <strong>colonial tensions</strong> flared whenever Germany pushed for more.</p><p><span class=\"para-ref\">[2.2]</span> Berlin meddled in southern Africa, eyed Pacific islands, and pushed a German-led Berlin-Baghdad Railway across Ottoman soil. London feared German tracks and ports threatened Suez and sea lanes to India. Instead of winning Britain over, German probing pushed London straight toward Paris.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Since Germany formed only in 1871, it joined Europe’s empire race late. Britain and France already held rich lands across Africa and Asia, leaving Berlin smaller holdings in East Africa, South-West Africa, and Pacific islands. Still, <strong>colonial tensions</strong> flared whenever Germany pushed for more.</p><p><span class=\"para-ref\">[2.2]</span> Berlin meddled in southern Africa, eyed Pacific islands, and pushed a German-led Berlin-Baghdad Railway across Ottoman soil. London feared German tracks and ports threatened Suez and sea lanes to India. Instead of winning Britain over, German probing pushed London straight toward Paris.</p>",
           "level_4": "Arriving late to imperial expansion, Germany sought African and Pacific colonies and backed projects like the Berlin-Baghdad Railway, clashing directly with established British and French empires.",
           "prose_hash": "3393176515",
           "image": "/images/aqa_conflict_ww1/l02_b1_spithead_fleet_1897.jpg",
@@ -2000,8 +2001,8 @@ export default {
           "question": "Why did Admiral Tirpitz’s German Naval Laws alarm Britain so deeply?",
           "questionHeading": "Why did Admiral Tirpitz’s German Naval Laws alarm Britain so deeply?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Nothing alarmed Britain more than Germany’s decision to challenge the seas. In 1898 and 1900, <strong>Admiral Tirpitz</strong> persuaded the German Reichstag to pass the <strong>German Naval Laws</strong>, ordering dozens of modern battleships. Tirpitz argued that if Germany built a fleet strong enough to cripple the Royal Navy, Britain would yield to German demands rather than risk battle.</p>\n<p><span class=\"para-ref\">[3.2]</span> To Britain, however, a German High Seas Fleet packed into the North Sea looked like a loaded pistol aimed straight at English ports. As an island importing most of its food and raw materials, Britain relied on the Royal Navy for survival. First Sea Lord Jackie Fisher moved British squadrons out of distant oceans to guard home waters against Germany.</p>",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Nothing alarmed Britain more than Germany’s decision to challenge the seas. In 1898 and 1900, <strong>Admiral Tirpitz</strong> persuaded the German Reichstag to pass the <strong>German Naval Laws</strong>, ordering dozens of modern battleships. Tirpitz argued that if Germany built a fleet strong enough to cripple the Royal Navy, Britain would yield to German demands rather than risk battle.</p>\n<p><span class=\"para-ref\">[3.2]</span> To Britain, however, a German High Seas Fleet packed into the North Sea looked like a loaded pistol aimed straight at English ports. As an island importing most of its food and raw materials, Britain relied on the Royal Navy for survival. First Sea Lord Jackie Fisher moved British squadrons out of distant oceans to guard home waters against Germany.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Nothing scared London more than Berlin chasing sea power. In 1898 and 1900, <strong>Admiral Tirpitz</strong> steered the <strong>German Naval Laws</strong> through Berlin, funding dozens of big warships. Tirpitz argued a fleet strong enough to hurt Britain’s Royal Navy would force London to yield rather than fight.</p><p><span class=\"para-ref\">[3.2]</span> To island Britain, a German battle fleet sitting across the North Sea looked like a gun pointed at English shores. Depending on ships for food and factory goods, Britain lived by sea trade. Naval chief Jackie Fisher moved Royal Navy fleets back home to guard North Sea waters.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Nothing scared London more than Berlin chasing sea power. In 1898 and 1900, <strong>Admiral Tirpitz</strong> steered the <strong>German Naval Laws</strong> through Berlin, funding dozens of big warships. Tirpitz argued a fleet strong enough to hurt Britain’s Royal Navy would force London to yield rather than fight.</p><p><span class=\"para-ref\">[3.2]</span> To island Britain, a German battle fleet sitting across the North Sea looked like a gun pointed at English shores. Depending on ships for food and factory goods, Britain lived by sea trade. Naval chief Jackie Fisher moved Royal Navy fleets back home to guard North Sea waters.</p>",
           "level_4": "Admiral Tirpitz’s 1898 and 1900 Naval Laws built a huge High Seas Fleet stationed in the North Sea, threatening Britain’s island food supplies and forcing London into an arms race.",
           "prose_hash": "c509666c24",
           "image": "/images/aqa_conflict_ww1/l02_b3_sms_nassau_fleet.jpg",
@@ -2038,8 +2039,8 @@ export default {
           "question": "How did European rearmament by 1914 increase the likelihood of war?",
           "questionHeading": "How did European rearmament by 1914 increase the likelihood of war?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Alongside warships, <strong>European rearmament</strong> exploded across the continent on land. Between 1910 and 1914, military spending jumped by 73% in Germany and roughly 40% in Russia. France extended compulsory military service from two years to three in 1913 to match Germany’s larger population, while German Krupp factories forged heavy siege cannons.</p>\n<p><span class=\"para-ref\">[5.2]</span> Worst of all, Russia launched a \"Great Programme\" in 1913—financed by French loans—to build strategic railways and expand its army by 1917. German commanders warned the Kaiser that Germany’s advantage was shrinking fast. Rather than creating safety, rearmament bred a fatal \"now or never\" mindset in Berlin.</p>",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Alongside warships, <strong>European rearmament</strong> exploded across the continent on land. Between 1910 and 1914, military spending jumped by 73% in Germany and roughly 40% in Russia. France extended compulsory military service from two years to three in 1913 to match Germany’s larger population, while German Krupp factories forged heavy siege cannons.</p>\n<p><span class=\"para-ref\">[5.2]</span> Worst of all, Russia launched a \"Great Programme\" in 1913—financed by French loans—to build strategic railways and expand its army by 1917. German commanders warned the Kaiser that Germany’s advantage was shrinking fast. Rather than creating safety, rearmament bred a fatal \"now or never\" mindset in Berlin.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Beside warships, <strong>European rearmament</strong> surged fast on land too. From 1910 to 1914, war budgets leaped 73% in Germany and 40% in Russia. France raised draft service from two years to three in 1913 to match German manpower, while Krupp works built huge siege guns.</p><p><span class=\"para-ref\">[5.2]</span> Worse still, Russia began a French-paid \"Great Programme\" in 1913 to expand rail lines and troop ranks by 1917. German commanders warned the Kaiser that Berlin’s edge was fading fast. Far from buying safety, rearmament bred a stark \"now or never\" rush in Berlin.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Beside warships, <strong>European rearmament</strong> surged fast on land too. From 1910 to 1914, war budgets leaped 73% in Germany and 40% in Russia. France raised draft service from two years to three in 1913 to match German manpower, while Krupp works built huge siege guns.</p><p><span class=\"para-ref\">[5.2]</span> Worse still, Russia began a French-paid \"Great Programme\" in 1913 to expand rail lines and troop ranks by 1917. German commanders warned the Kaiser that Berlin’s edge was fading fast. Far from buying safety, rearmament bred a stark \"now or never\" rush in Berlin.</p>",
           "level_4": "Massive defence spending created huge conscript armies in France, Russia, and Germany, leaving German generals convinced they had to fight by 1914 before Russian rearmament made Germany unbeatable.",
           "prose_hash": "8d3e852f89",
           "concept_widget": {
@@ -2078,7 +2079,7 @@ export default {
                 "value_label": "17 ships"
               }
             ],
-            "prose_hash": "8d3e852f898c"
+            "prose_hash": "dd88a7ccf347"
           }
         }
       ],
@@ -2096,7 +2097,7 @@ export default {
           "trigger": "Weltpolitik (\"World Policy\"), demanding colonies and global prestige for Germany.",
           "desc": "Kaiser Wilhelm II • Weltpolitik • place in the sun • challenge to Splendid Isolation",
           "connective": "Replaced Bismarck’s cautious continental diplomacy with unpredictable global ambition.",
-          "prose_hash": "d5f2a5fefa",
+          "prose_hash": "904e7b5844",
           "heading": "What did Kaiser Wilhelm II aim to achieve through Weltpolitik?"
         },
         {
@@ -2112,7 +2113,7 @@ export default {
           "trigger": "Scramble for Remaining Colonies, sparking suspicion across Africa and the Pacific.",
           "desc": "colonial tensions • German latecomer empire • Tanganyika & Namibia • Berlin-Baghdad Railway",
           "connective": "Turned distant overseas frontiers into constant friction between European cabinets.",
-          "prose_hash": "3393176515",
+          "prose_hash": "c1522b4de8",
           "heading": "Why did colonial tensions grow between Germany, Britain, and France?"
         },
         {
@@ -2128,7 +2129,7 @@ export default {
           "trigger": "German Naval Laws (1898 & 1900), ordering a massive North Sea battle fleet.",
           "desc": "Admiral Tirpitz • German Naval Laws • Risk Theory • High Seas Fleet",
           "connective": "Directly challenged Britain’s island survival and two-power naval standard.",
-          "prose_hash": "c509666c24",
+          "prose_hash": "a79e0a8d42",
           "heading": "Why did Admiral Tirpitz’s German Naval Laws alarm Britain so deeply?"
         },
         {
@@ -2160,7 +2161,7 @@ export default {
           "trigger": "Continental Conscription & Defence Spending Surge (1910–1914).",
           "desc": "European rearmament • Krupp artillery • Russian railways • Three-Year Service Law",
           "connective": "Left every major army expanded, armed, and eager to strike before rivals grew stronger.",
-          "prose_hash": "8d3e852f89",
+          "prose_hash": "dd88a7ccf3",
           "heading": "How did European rearmament by 1914 increase the likelihood of war?"
         }
       ],
@@ -2179,7 +2180,7 @@ export default {
             "desc": "Kaiser Wilhelm II • Weltpolitik • place in the sun • challenge to Splendid Isolation",
             "connective": "Replaced Bismarck’s cautious continental diplomacy with unpredictable global ambition.",
             "question": "What did Kaiser Wilhelm II aim to achieve through Weltpolitik?",
-            "prose_hash": "d5f2a5fefa"
+            "prose_hash": "904e7b5844"
           },
           {
             "step": 2,
@@ -2188,11 +2189,11 @@ export default {
             "title": "Colonial Tensions & Imperial Competition",
             "actor": "Britain, France & Germany",
             "tag": "🗺️ COLONIAL RIVALRY",
-            "trigger": "Scramble for Remaining Colonies, sparking suspicion across Africa and the Pacific.",
+            "trigger": "Germany joined the empire race late across Africa and Pacific islands, clashing with Britain and France.",
             "desc": "colonial tensions • German latecomer empire • Tanganyika & Namibia • Berlin-Baghdad Railway",
-            "connective": "Turned distant overseas frontiers into constant friction between European cabinets.",
+            "connective": "Berlin meddled in southern Africa and backed a Baghdad railway, pushing London closer toward Paris.",
             "question": "Why did colonial tensions grow between Germany, Britain, and France?",
-            "prose_hash": "3393176515"
+            "prose_hash": "c1522b4de8"
           },
           {
             "step": 3,
@@ -2205,7 +2206,7 @@ export default {
             "desc": "Admiral Tirpitz • German Naval Laws • Risk Theory • High Seas Fleet",
             "connective": "Directly challenged Britain’s island survival and two-power naval standard.",
             "question": "Why did Admiral Tirpitz’s German Naval Laws alarm Britain so deeply?",
-            "prose_hash": "c509666c24"
+            "prose_hash": "a79e0a8d42"
           },
           {
             "step": 4,
@@ -2231,7 +2232,7 @@ export default {
             "desc": "European rearmament • Krupp artillery • Russian railways • Three-Year Service Law",
             "connective": "Left every major army expanded, armed, and eager to strike before rivals grew stronger.",
             "question": "How did European rearmament by 1914 increase the likelihood of war?",
-            "prose_hash": "8d3e852f89"
+            "prose_hash": "dd88a7ccf3"
           }
         ]
       },
@@ -2483,7 +2484,7 @@ export default {
             "stage": 5,
             "tier": "schema",
             "question": "Why did rival alliances encourage reckless backing of allies rather than restraining crises?",
-            "answer": "Reliant on fragile partners, powers made secret military pledges expecting automatic support",
+            "answer": "Fearing lost allies like shaky Austria-Hungary, states made quiet pledges and rushed into crises",
             "explanation": "Fear of losing their sole reliable allies drove great powers to pledge unconditional backing instead of urging caution."
           }
         ]
@@ -2515,13 +2516,13 @@ export default {
           "question": "How did dismissing Otto von Bismarck transform Germany's approach to overseas competition?",
           "q": "How did dismissing Otto von Bismarck transform Germany's approach to overseas competition?",
           "options": [
-            "Germany abandoned European caution to demand colonial territory, overseas markets, and global respect",
+            "Wilhelm backed Weltpolitik seeking new colonies, foreign markets, and global respect",
             "Berlin sold all African and Pacific colonies to Britain in exchange for continental alliances",
             "German ministers focused solely on European border security and refused overseas trade treaties",
             "Parliament stripped the monarch of foreign policy powers and stopped funding railway projects abroad"
           ],
-          "answer": "Germany abandoned European caution to demand colonial territory, overseas markets, and global respect",
-          "a": "Germany abandoned European caution to demand colonial territory, overseas markets, and global respect",
+          "answer": "Wilhelm backed Weltpolitik seeking new colonies, foreign markets, and global respect",
+          "a": "Wilhelm backed Weltpolitik seeking new colonies, foreign markets, and global respect",
           "explanation": "Replacing Bismarck's European caution with Weltpolitik triggered colonial probing and Boer sympathy that alarmed London."
         },
         {
@@ -2605,13 +2606,13 @@ export default {
           "question": "How did Germany’s colonial probing affect British foreign policy?",
           "q": "How did Germany’s colonial probing affect British foreign policy?",
           "options": [
-            "It drove Britain closer to France",
+            "German probing pushed London straight toward Paris",
             "It persuaded Britain to join Germany",
             "It restored Splendid Isolation",
             "It ended the Boer War"
           ],
-          "answer": "It drove Britain closer to France",
-          "a": "It drove Britain closer to France",
+          "answer": "German probing pushed London straight toward Paris",
+          "a": "German probing pushed London straight toward Paris",
           "explanation": "German pressure pushed Britain toward the Entente Cordiale."
         },
         {
@@ -2650,13 +2651,13 @@ export default {
           "question": "Why did Britain view a German fleet in the North Sea as an existential threat?",
           "q": "Why did Britain view a German fleet in the North Sea as an existential threat?",
           "options": [
-            "Britain relied on sea imports for food and raw materials",
+            "Britain depended on ships for food and factory goods",
             "Germany bordered Scotland directly",
             "Britain had no land army at all",
             "British ports were frozen all winter"
           ],
-          "answer": "Britain relied on sea imports for food and raw materials",
-          "a": "Britain relied on sea imports for food and raw materials",
+          "answer": "Britain depended on ships for food and factory goods",
+          "a": "Britain depended on ships for food and factory goods",
           "explanation": "An island nation depended on open sea lanes to feed its population."
         },
         {
@@ -2795,13 +2796,13 @@ export default {
           "question": "Why did expanding French and Russian armies create a dangerous urgency in Berlin by 1914?",
           "q": "Why did expanding French and Russian armies create a dangerous urgency in Berlin by 1914?",
           "options": [
-            "Commanders warned Germany's advantage was shrinking fast, breeding a fatal now-or-never mindset",
+            "Commanders warned Berlin’s edge was fading fast, breeding a stark now-or-never rush",
             "French loans funded German Krupp cannon factories while Russia reduced its army service length",
             "European rearmament persuaded German generals that delaying war until 1917 guaranteed easy victory",
             "British dreadnought cuts convinced Berlin that western armies would stay neutral in Europe"
           ],
-          "answer": "Commanders warned Germany's advantage was shrinking fast, breeding a fatal now-or-never mindset",
-          "a": "Commanders warned Germany's advantage was shrinking fast, breeding a fatal now-or-never mindset",
+          "answer": "Commanders warned Berlin’s edge was fading fast, breeding a stark now-or-never rush",
+          "a": "Commanders warned Berlin’s edge was fading fast, breeding a stark now-or-never rush",
           "explanation": "With Russia expanding its railways and army by 1917, German generals feared losing their military edge if they waited."
         }
       ],
@@ -3424,7 +3425,8 @@ export default {
             "summary": "Threatened Suez routes and British imperial trade."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_3",
@@ -3439,9 +3441,9 @@ export default {
       "prefix": "KT 1.3",
       "thematic_strand": "International Crises 1905–1913",
       "title": "KT 1.3: International Crises: Morocco (1905 & 1911) & the Balkans (1908–1913)",
-      "enquiry": "How did crises in Morocco and the Balkans push Europe closer to general war between 1905 and 1913?",
-      "enquiryQuestion": "How did crises in Morocco and the Balkans push Europe closer to general war between 1905 and 1913?",
-      "enquiry_question": "How did crises in Morocco and the Balkans push Europe closer to general war between 1905 and 1913?",
+      "enquiry": "How did crises in Morocco and the Balkans bring Europe close to war?",
+      "enquiryQuestion": "How did crises in Morocco and the Balkans bring Europe close to war?",
+      "enquiry_question": "How did crises in Morocco and the Balkans bring Europe close to war?",
       "specification_anchor": "1.3 International Crises: The Moroccan Crises (Tangier 1905, Algeciras 1906, Agadir 1911) and their impact on international relations; The Balkan Crises (Bosnian Crisis 1908–09, First and Second Balkan Wars 1912–13) and rising Slav nationalism.",
       "card_image": "/images/aqa_conflict_ww1/l03_banner_algeciras_1906.jpg",
       "card_position": "center center",
@@ -3470,8 +3472,8 @@ export default {
           "question": "Why did the First Moroccan Crisis (1905–06) backfire on Germany?",
           "questionHeading": "Why did the First Moroccan Crisis (1905–06) backfire on Germany?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> In 1905, Germany launched the first of two <strong>Moroccan Crises</strong> to test whether Britain would truly stand by France. Riding a white horse into the port of <strong>Tangier (1905)</strong>, Kaiser Wilhelm II declared Morocco an independent nation and demanded an international conference. Berlin hoped Britain would abandon France and shatter the year-old Entente Cordiale.</p>\n<p><span class=\"para-ref\">[1.2]</span> Instead, Germany’s bullying backfired at the <strong>Algeciras (1906)</strong> Conference. Britain, Russia, Spain, and even Italy backed French rights in Morocco; only Austria-Hungary stood firmly with Berlin. Humiliated and feeling encircled, Germany watched Britain and France begin secret army staff talks—turning a friendly colonial deal into a real military understanding.</p>",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> In 1905, Germany launched the first of two <strong>Moroccan Crises</strong> to test whether Britain would truly stand by France. Riding a white horse into the port of <strong>Tangier (1905)</strong>, Kaiser Wilhelm II declared Morocco an independent nation and demanded an international conference. Berlin hoped Britain would abandon France and shatter the year-old Entente Cordiale.</p>\n<p><span class=\"para-ref\">[1.2]</span> Instead, Germany’s bullying backfired at the <strong>Algeciras (1906)</strong> Conference. Britain, Russia, Spain, and even Italy backed French rights in Morocco; only Austria-Hungary stood firmly with Berlin. Humiliated and feeling encircled, Germany watched Britain and France begin secret army staff talks—turning a friendly colonial deal into a real military understanding.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> In 1905, Berlin tested Britain’s support for France during the first of two <strong>Moroccan Crises</strong>. Riding a white horse into <strong>Tangier (1905)</strong>, Kaiser Wilhelm II called Morocco free and sought world talks. Berlin hoped Britain would drop France and crack the young Entente Cordiale.</p><p><span class=\"para-ref\">[1.2]</span> Germany’s pressure failed flatly at <strong>Algeciras (1906)</strong>. Britain, Russia, Spain, and Italy backed French rights in Morocco, leaving only Austria-Hungary beside Berlin. Stung and scared of encirclement, Germany watched British and French generals open quiet staff talks, turning colonial goodwill into army plans.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> In 1905, Berlin tested Britain’s support for France during the first of two <strong>Moroccan Crises</strong>. Riding a white horse into <strong>Tangier (1905)</strong>, Kaiser Wilhelm II called Morocco free and sought world talks. Berlin hoped Britain would drop France and crack the young Entente Cordiale.</p><p><span class=\"para-ref\">[1.2]</span> Germany’s pressure failed flatly at <strong>Algeciras (1906)</strong>. Britain, Russia, Spain, and Italy backed French rights in Morocco, leaving only Austria-Hungary beside Berlin. Stung and scared of encirclement, Germany watched British and French generals open quiet staff talks, turning colonial goodwill into army plans.</p>",
           "level_4": "When Kaiser Wilhelm II rode into Tangier in 1905 to challenge French control and split the Entente, the 1906 Algeciras Conference backed France with British and Russian support, isolating Germany.",
           "prose_hash": "83d33af02e",
           "image": "/images/aqa_conflict_ww1/l03_b1_wilhelm_tangier_1905.jpg",
@@ -3508,8 +3510,8 @@ export default {
           "question": "Why did the Bosnian Crisis (1908–09) leave Russia and Serbia bitterly resentful?",
           "questionHeading": "Why did the Bosnian Crisis (1908–09) leave Russia and Serbia bitterly resentful?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> While Morocco poisoned western Europe, explosive <strong>Balkan Crises</strong> tore at the south-east. As the old Ottoman Empire weakened, Austria-Hungary and Russia both coveted the Balkan crossroads. Meanwhile, independent <strong>Serbia</strong> championed <strong>Slav nationalism</strong>, hoping to unite Serbs, Croats, and Bosnians—including millions living inside Austria-Hungary.</p>\n<p><span class=\"para-ref\">[3.2]</span> In October 1908, Austria-Hungary sparked the <strong>Bosnian Crisis (1908–09)</strong> by formally annexing Bosnia-Herzegovina, shattering Serbian dreams of a Greater Serbia. Serbia appealed to Russia, fellow Slavs, for help. Yet when Germany threatened war alongside Vienna, a still-recovering Russia was forced to back down in humiliation—vowing silently never to yield again.</p>",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> While Morocco poisoned western Europe, explosive <strong>Balkan Crises</strong> tore at the south-east. As the old Ottoman Empire weakened, Austria-Hungary and Russia both coveted the Balkan crossroads. Meanwhile, independent <strong>Serbia</strong> championed <strong>Slav nationalism</strong>, hoping to unite Serbs, Croats, and Bosnians—including millions living inside Austria-Hungary.</p>\n<p><span class=\"para-ref\">[3.2]</span> In October 1908, Austria-Hungary sparked the <strong>Bosnian Crisis (1908–09)</strong> by formally annexing Bosnia-Herzegovina, shattering Serbian dreams of a Greater Serbia. Serbia appealed to Russia, fellow Slavs, for help. Yet when Germany threatened war alongside Vienna, a still-recovering Russia was forced to back down in humiliation—vowing silently never to yield again.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> While Morocco poisoned western talks, sharp <strong>Balkan Crises</strong> shook Europe’s south-east. As old Ottoman power faded, Austria-Hungary and Russia both eyed Balkan land. Independent <strong>Serbia</strong> led rising <strong>Slav nationalism</strong>, hoping to join Serbs, Croats, and Bosnians together, including millions inside Austrian rule.</p><p><span class=\"para-ref\">[3.2]</span> In October 1908, Vienna lit the <strong>Bosnian Crisis (1908–09)</strong> by seizing Bosnia-Herzegovina outright, crushing Serbian hopes. Serbia begged fellow Slavs in Russia for help. Yet when Germany threatened war beside Austria, still-weak Russia bowed out in shame—vowing never to back down again.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> While Morocco poisoned western talks, sharp <strong>Balkan Crises</strong> shook Europe’s south-east. As old Ottoman power faded, Austria-Hungary and Russia both eyed Balkan land. Independent <strong>Serbia</strong> led rising <strong>Slav nationalism</strong>, hoping to join Serbs, Croats, and Bosnians together, including millions inside Austrian rule.</p><p><span class=\"para-ref\">[3.2]</span> In October 1908, Vienna lit the <strong>Bosnian Crisis (1908–09)</strong> by seizing Bosnia-Herzegovina outright, crushing Serbian hopes. Serbia begged fellow Slavs in Russia for help. Yet when Germany threatened war beside Austria, still-weak Russia bowed out in shame—vowing never to back down again.</p>",
           "level_4": "Austria-Hungary annexed Bosnia in 1908 with German backing, forcing an unprepared Russia to back down while blocking Serbia’s dream of uniting Slavs, creating vows never to retreat again.",
           "prose_hash": "30eaf1fb99",
           "image": "/images/aqa_conflict_ww1/l03_b3_bosnian_crisis_1908.jpg",
@@ -3578,7 +3580,7 @@ export default {
             "eyebrow": "Crisis Impact Comparison (1905–1913)",
             "title": "Morocco vs the Balkans: Four Crises That Divided Europe",
             "placement": "post_stage_5",
-            "prose_hash": "0ff31de46374"
+            "prose_hash": "939456aae2e9"
           }
         }
       ],
@@ -3596,7 +3598,7 @@ export default {
           "trigger": "Kaiser’s Tangier Landing (1905), testing the new Entente Cordiale.",
           "desc": "Moroccan Crises • Tangier 1905 • Algeciras 1906 • Entente Cordiale strengthened",
           "connective": "Left Germany diplomatically isolated and pushed Britain and France into secret military talks.",
-          "prose_hash": "83d33af02e",
+          "prose_hash": "0bbe64044e",
           "heading": "Why did the First Moroccan Crisis (1905–06) backfire on Germany?"
         },
         {
@@ -3628,7 +3630,7 @@ export default {
           "trigger": "Austrian Annexation of Bosnia-Herzegovina (1908), humiliating Serbia and Russia.",
           "desc": "Bosnian Crisis (1908–09) • Slavic peoples • Serbian fury • Russian humiliation",
           "connective": "Left Russia determined never to back down again and pushed Serbian nationalists into terror plots.",
-          "prose_hash": "30eaf1fb99",
+          "prose_hash": "037aa1fe23",
           "heading": "Why did the Bosnian Crisis (1908–09) leave Russia and Serbia bitterly resentful?"
         },
         {
@@ -3679,7 +3681,7 @@ export default {
             "desc": "Moroccan Crises • Tangier 1905 • Algeciras 1906 • Entente Cordiale strengthened",
             "connective": "Left Germany diplomatically isolated and pushed Britain and France into secret military talks.",
             "question": "Why did the First Moroccan Crisis (1905–06) backfire on Germany?",
-            "prose_hash": "83d33af02e"
+            "prose_hash": "0bbe64044e"
           },
           {
             "step": 2,
@@ -3705,7 +3707,7 @@ export default {
             "desc": "Bosnian Crisis (1908–09) • Slavic peoples • Serbian fury • Russian humiliation",
             "connective": "Left Russia determined never to back down again and pushed Serbian nationalists into terror plots.",
             "question": "Why did the Bosnian Crisis (1908–09) leave Russia and Serbia bitterly resentful?",
-            "prose_hash": "30eaf1fb99"
+            "prose_hash": "037aa1fe23"
           },
           {
             "step": 4,
@@ -3968,7 +3970,7 @@ export default {
             "stage": 1,
             "tier": "schema",
             "question": "How did dismissing Otto von Bismarck transform Germany's approach to overseas competition?",
-            "answer": "Germany abandoned European caution to demand colonial territory, overseas markets, and global respect",
+            "answer": "Wilhelm backed Weltpolitik seeking new colonies, foreign markets, and global respect",
             "explanation": "Replacing Bismarck's European caution with Weltpolitik triggered colonial probing and Boer sympathy that alarmed London."
           },
           {
@@ -3982,7 +3984,7 @@ export default {
             "stage": 5,
             "tier": "schema",
             "question": "Why did expanding French and Russian armies create a dangerous urgency in Berlin by 1914?",
-            "answer": "Commanders warned Germany's advantage was shrinking fast, breeding a fatal now-or-never mindset",
+            "answer": "Commanders warned Berlin’s edge was fading fast, breeding a stark now-or-never rush",
             "explanation": "With Russia expanding its railways and army by 1917, German generals feared losing their military edge if they waited."
           }
         ]
@@ -4044,13 +4046,13 @@ export default {
           "question": "How did German diplomatic pressure in North Africa produce the exact opposite of Berlin's aim?",
           "q": "How did German diplomatic pressure in North Africa produce the exact opposite of Berlin's aim?",
           "options": [
-            "German bullying united rival powers behind France, turning colonial deals into military understanding",
+            "German pressure turned goodwill into quiet army plans and the 1912 naval pact",
             "London abandoned French claims in Morocco and signed a naval pact with Berlin",
             "Spanish and Italian diplomats left the conference to form a military alliance with Germany",
             "French troops withdrew from Fez immediately while Britain kept neutral over Atlantic harbours"
           ],
-          "answer": "German bullying united rival powers behind France, turning colonial deals into military understanding",
-          "a": "German bullying united rival powers behind France, turning colonial deals into military understanding",
+          "answer": "German pressure turned goodwill into quiet army plans and the 1912 naval pact",
+          "a": "German pressure turned goodwill into quiet army plans and the 1912 naval pact",
           "explanation": "Crises at Tangier and Agadir aimed to split Britain and France but instead drove them into army and naval coordination."
         },
         {
@@ -4907,7 +4909,8 @@ export default {
             "summary": "Doubled Serbia and convinced Vienna Serbia had to be crushed."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_4",
@@ -4922,9 +4925,9 @@ export default {
       "prefix": "KT 1.4",
       "thematic_strand": "International Crises 1905–1913",
       "title": "KT 1.4: Outbreak of War: Sarajevo, the July Crisis, Schlieffen Plan & Belgium (1914)",
-      "enquiry": "How did the assassination in Sarajevo escalate through the July Crisis into a European war in August 1914?",
-      "enquiryQuestion": "How did the assassination in Sarajevo escalate through the July Crisis into a European war in August 1914?",
-      "enquiry_question": "How did the assassination in Sarajevo escalate through the July Crisis into a European war in August 1914?",
+      "enquiry": "How did the Sarajevo assassination spark European war through the July Crisis?",
+      "enquiryQuestion": "How did the Sarajevo assassination spark European war through the July Crisis?",
+      "enquiry_question": "How did the Sarajevo assassination spark European war through the July Crisis?",
       "specification_anchor": "1.4 Outbreak of war: Slav nationalism and relations between Serbia and Austria-Hungary; The assassination of Archduke Franz Ferdinand in Sarajevo (28 June 1914) by Gavrilo Princip and the Black Hand; The July Crisis, German Blank Cheque, mobilisation, the Schlieffen Plan, and the invasion of neutral Belgium (1839 Treaty of London) and declarations of war.",
       "card_image": "/images/aqa_conflict_ww1/l04_banner_sarajevo_arrest_1914.jpg",
       "card_position": "center center",
@@ -4953,8 +4956,8 @@ export default {
           "question": "Why did the Black Hand target Archduke Franz Ferdinand on 28 June 1914?",
           "questionHeading": "Why did the Black Hand target Archduke Franz Ferdinand on 28 June 1914?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> By 1914, <strong>Slav nationalism</strong> had poisoned relations between Serbia and Austria-Hungary. In Belgrade, Serbian officers secretly funded the <strong>Black Hand</strong>, sworn to tear Bosnia from Vienna. Heir to the Austrian throne <strong>Archduke Franz Ferdinand</strong> announced a visit to Sarajevo on 28 June 1914. Because it was Serbia’s proudest national anniversary, Bosnian Serb militants saw an opportunity.</p>\n<p><span class=\"para-ref\">[1.2]</span> That morning, one Black Hand bomb bounced off the Archduke’s car, wounding officers behind him. Later, while visiting the injured men in hospital, Franz Ferdinand’s driver took a wrong turn and stalled right outside a café. Nineteen-year-old <strong>Gavrilo Princip</strong> stepped forward and fired two pistol shots, killing both the Archduke and his wife Sophie.</p>",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> By 1914, <strong>Slav nationalism</strong> had poisoned relations between Serbia and Austria-Hungary. In Belgrade, Serbian officers secretly funded the <strong>Black Hand</strong>, sworn to tear Bosnia from Vienna. Heir to the Austrian throne <strong>Archduke Franz Ferdinand</strong> announced a visit to Sarajevo on 28 June 1914. Because it was Serbia’s proudest national anniversary, Bosnian Serb militants saw an opportunity.</p>\n<p><span class=\"para-ref\">[1.2]</span> That morning, one Black Hand bomb bounced off the Archduke’s car, wounding officers behind him. Later, while visiting the injured men in hospital, Franz Ferdinand’s driver took a wrong turn and stalled right outside a café. Nineteen-year-old <strong>Gavrilo Princip</strong> stepped forward and fired two pistol shots, killing both the Archduke and his wife Sophie.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> By 1914, <strong>Slav nationalism</strong> tore ties between Serbia and Austria-Hungary. In Belgrade, Serbian officers quietly armed the <strong>Black Hand</strong> group to break Bosnia free. Heir <strong>Archduke Franz Ferdinand</strong> planned a trip to Sarajevo on 28 June 1914, Serbia’s proudest feast day, giving Serb militants a clear target.</p><p><span class=\"para-ref\">[1.2]</span> That morning, one Black Hand bomb bounced off the Archduke’s car onto guards behind. Heading to visit hurt aides in hospital, Franz Ferdinand’s driver stalled by a wrong turn outside a café. Nineteen-year-old <strong>Gavrilo Princip</strong> stepped up firing twice, killing both the Archduke and his wife Sophie.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> By 1914, <strong>Slav nationalism</strong> tore ties between Serbia and Austria-Hungary. In Belgrade, Serbian officers quietly armed the <strong>Black Hand</strong> group to break Bosnia free. Heir <strong>Archduke Franz Ferdinand</strong> planned a trip to Sarajevo on 28 June 1914, Serbia’s proudest feast day, giving Serb militants a clear target.</p><p><span class=\"para-ref\">[1.2]</span> That morning, one Black Hand bomb bounced off the Archduke’s car onto guards behind. Heading to visit hurt aides in hospital, Franz Ferdinand’s driver stalled by a wrong turn outside a café. Nineteen-year-old <strong>Gavrilo Princip</strong> stepped up firing twice, killing both the Archduke and his wife Sophie.</p>",
           "level_4": "Driven by Slav nationalism against Austrian rule, Bosnian Serb Gavrilo Princip of the Black Hand shot Archduke Franz Ferdinand in Sarajevo on 28 June 1914 to stop Austrian reforms and unite Bosnia with Serbia.",
           "prose_hash": "a5653cc6fa",
           "image": "/images/aqa_conflict_ww1/l04_b2_franz_ferdinand_car_1914.jpg",
@@ -4991,8 +4994,8 @@ export default {
           "question": "Why did Russian mobilisation in July trigger German declarations of war?",
           "questionHeading": "Why did Russian mobilisation in July trigger German declarations of war?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Remembering its 1908 Bosnian humiliation, Russia refused to abandon Serbia. On 30 July, Tsar Nicholas II ordered full Russian <strong>mobilisation</strong>—calling millions of reservists to railway stations. In Berlin, generals panicked: Germany’s entire strategy rested on striking France first while slow Russian railways were still gathering troops.</p>\n<p><span class=\"para-ref\">[3.2]</span> Because German commanders insisted mobilisation meant war, diplomacy collapsed within hours. Germany demanded Russia halt mobilisation, then issued rapid <strong>declarations of war</strong> against Russia on 1 August and France on 3 August. Now Berlin’s generals put their master war blueprint—the <strong>Schlieffen Plan</strong>—into immediate motion.</p>",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Remembering its 1908 Bosnian humiliation, Russia refused to abandon Serbia. On 30 July, Tsar Nicholas II ordered full Russian <strong>mobilisation</strong>—calling millions of reservists to railway stations. In Berlin, generals panicked: Germany’s entire strategy rested on striking France first while slow Russian railways were still gathering troops.</p>\n<p><span class=\"para-ref\">[3.2]</span> Because German commanders insisted mobilisation meant war, diplomacy collapsed within hours. Germany demanded Russia halt mobilisation, then issued rapid <strong>declarations of war</strong> against Russia on 1 August and France on 3 August. Now Berlin’s generals put their master war blueprint—the <strong>Schlieffen Plan</strong>—into immediate motion.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Recalling 1908’s Bosnian shame, Russia would not drop Serbia. On 30 July, Tsar Nicholas II ordered full Russian <strong>mobilisation</strong> calling millions of troops to trains. Berlin panicked: German plans relied completely on beating France fast before slow Russian rail lines massed eastern armies.</p><p><span class=\"para-ref\">[3.2]</span> Since German chiefs saw mobilisation as war itself, talks died in hours. Germany told Russia to stop, then issued sharp <strong>declarations of war</strong> on Russia (1 August) and France (3 August). Generals put their famed two-front blueprint, the <strong>Schlieffen Plan</strong>, into motion at once.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Recalling 1908’s Bosnian shame, Russia would not drop Serbia. On 30 July, Tsar Nicholas II ordered full Russian <strong>mobilisation</strong> calling millions of troops to trains. Berlin panicked: German plans relied completely on beating France fast before slow Russian rail lines massed eastern armies.</p><p><span class=\"para-ref\">[3.2]</span> Since German chiefs saw mobilisation as war itself, talks died in hours. Germany told Russia to stop, then issued sharp <strong>declarations of war</strong> on Russia (1 August) and France (3 August). Generals put their famed two-front blueprint, the <strong>Schlieffen Plan</strong>, into motion at once.</p>",
           "level_4": "When Russia ordered full mobilisation on 30 July to protect Serbia, German generals insisted mobilisation meant war, forcing Germany to activate the Schlieffen Plan and declare war on Russia and France.",
           "prose_hash": "dc85db510e",
           "image": "/images/aqa_conflict_ww1/l04_b4_mobilisation_trains_1914.jpg",
@@ -5010,8 +5013,8 @@ export default {
           "question": "Why did Germany’s invasion of neutral Belgium bring Britain into the war?",
           "questionHeading": "Why did Germany’s invasion of neutral Belgium bring Britain into the war?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Under the <strong>Schlieffen Plan</strong>, Germany aimed to defeat France in six weeks by bypassing heavy French border forts through <strong>neutral Belgium</strong>. On 2 August, Berlin demanded free passage for German troops. Brave King Albert I of Belgium refused, declaring his country was \"a nation, not a road\".</p>\n<p><span class=\"para-ref\">[4.2]</span> Germany’s <strong>invasion</strong> of neutral Belgium on 4 August gave Britain its decisive legal and moral trigger. Under the <strong>1839 Treaty of London</strong>, Britain had sworn to defend Belgian neutrality. German Chancellor Bethmann-Hollweg furiously called the treaty a mere \"scrap of paper\", yet Britain sent an ultimatum—and declared war at 11 p.m. that night.</p>",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Under the <strong>Schlieffen Plan</strong>, Germany aimed to defeat France in six weeks by bypassing heavy French border forts through <strong>neutral Belgium</strong>. On 2 August, Berlin demanded free passage for German troops. Brave King Albert I of Belgium refused, declaring his country was \"a nation, not a road\".</p>\n<p><span class=\"para-ref\">[4.2]</span> Germany’s <strong>invasion</strong> of neutral Belgium on 4 August gave Britain its decisive legal and moral trigger. Under the <strong>1839 Treaty of London</strong>, Britain had sworn to defend Belgian neutrality. German Chancellor Bethmann-Hollweg furiously called the treaty a mere \"scrap of paper\", yet Britain sent an ultimatum—and declared war at 11 p.m. that night.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Under the <strong>Schlieffen Plan</strong>, Germany aimed to beat France in six weeks by going around strong French forts through <strong>neutral Belgium</strong>. On 2 August, Berlin asked free road use for German soldiers. Brave King Albert I refused, saying Belgium was \"a nation, not a road.\"</p><p><span class=\"para-ref\">[4.2]</span> Germany’s <strong>invasion</strong> of Belgium on 4 August gave Britain its clear legal call to act. By the <strong>1839 Treaty of London</strong>, Britain pledged to guard Belgian neutrality. Chancellor Bethmann-Hollweg mocked the pact as a mere \"scrap of paper,\" yet Britain sent an ultimatum and declared war at 11 p.m.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Under the <strong>Schlieffen Plan</strong>, Germany aimed to beat France in six weeks by going around strong French forts through <strong>neutral Belgium</strong>. On 2 August, Berlin asked free road use for German soldiers. Brave King Albert I refused, saying Belgium was \"a nation, not a road.\"</p><p><span class=\"para-ref\">[4.2]</span> Germany’s <strong>invasion</strong> of Belgium on 4 August gave Britain its clear legal call to act. By the <strong>1839 Treaty of London</strong>, Britain pledged to guard Belgian neutrality. Chancellor Bethmann-Hollweg mocked the pact as a mere \"scrap of paper,\" yet Britain sent an ultimatum and declared war at 11 p.m.</p>",
           "level_4": "To swing rapidly around French border forts under the Schlieffen Plan, Germany invaded neutral Belgium on 4 August 1914, breaking the 1839 Treaty of London and forcing Britain to declare war.",
           "prose_hash": "a2dde3869e",
           "concept_widget": {
@@ -5039,7 +5042,7 @@ export default {
             "eyebrow": "Britain’s Decision (August 1914)",
             "title": "How Neutral Belgium Brought Britain Into the War",
             "placement": "stage",
-            "prose_hash": "a2dde3869eb1"
+            "prose_hash": "21f9f40b4cb6"
           }
         },
         {
@@ -5052,8 +5055,8 @@ export default {
           "question": "Why do historians still disagree over who was most to blame for war?",
           "questionHeading": "Why do historians still disagree over who was most to blame for war?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Within weeks of Sarajevo, five great powers and their global empires were locked in war. Historians still argue fiercely over blame. One school stresses German responsibility: issuing the Blank Cheque, declaring war on Russia and France, and invading Belgium under an inflexible Schlieffen Plan.</p>\n<p><span class=\"para-ref\">[5.2]</span> Other historians argue Europe \"sleepwalked\" into disaster together. Serbian intelligence officers armed the Black Hand; Austria-Hungary chose war on 28 July; Russia escalated first to general mobilisation; and British ambiguity failed to deter Berlin until too late. Across London, Paris, Berlin, and Vienna, cheering crowds greeted August—expecting victory by Christmas.</p>",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Within weeks of Sarajevo, five great powers and their global empires were locked in war. Historians still argue fiercely over blame. One school stresses German responsibility: issuing the Blank Cheque, declaring war on Russia and France, and invading Belgium under an inflexible Schlieffen Plan.</p>\n<p><span class=\"para-ref\">[5.2]</span> Other historians argue Europe \"sleepwalked\" into disaster together. Serbian intelligence officers armed the Black Hand; Austria-Hungary chose war on 28 July; Russia escalated first to general mobilisation; and British ambiguity failed to deter Berlin until too late. Across London, Paris, Berlin, and Vienna, cheering crowds greeted August—expecting victory by Christmas.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Weeks after Sarajevo, five great powers and wide empires stood at war. Scholars still clash over blame. One camp stresses German fault: giving the Blank Cheque, opening war on Russia and France, and crossing Belgium under a rigid Schlieffen Plan.</p><p><span class=\"para-ref\">[5.2]</span> Other writers argue Europe stumbled in together. Serb officers armed killers; Vienna picked war on 28 July; Russia escalated first to full call-ups; and vague British signals failed to warn Berlin early. Across London, Paris, and Berlin, cheering crowds expected peace by Christmas.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Weeks after Sarajevo, five great powers and wide empires stood at war. Scholars still clash over blame. One camp stresses German fault: giving the Blank Cheque, opening war on Russia and France, and crossing Belgium under a rigid Schlieffen Plan.</p><p><span class=\"para-ref\">[5.2]</span> Other writers argue Europe stumbled in together. Serb officers armed killers; Vienna picked war on 28 July; Russia escalated first to full call-ups; and vague British signals failed to warn Berlin early. Across London, Paris, and Berlin, cheering crowds expected peace by Christmas.</p>",
           "level_4": "Some historians blame Germany’s Blank Cheque and Schlieffen timetable most, while others argue Austria-Hungary’s attack on Serbia, Russian mobilisation, and the Entente’s misjudgements mean all powers sleepwalked into war.",
           "prose_hash": "bd38cd8813"
         }
@@ -5072,7 +5075,7 @@ export default {
           "trigger": "Assassination on 28 June 1914, killing the Austrian heir in Bosnia’s capital.",
           "desc": "Slav nationalism • Archduke Franz Ferdinand • Sarajevo • 28 June 1914 • Gavrilo Princip • Black Hand",
           "connective": "Gave Vienna the long-sought pretext to settle scores with Serbia by force.",
-          "prose_hash": "a5653cc6fa",
+          "prose_hash": "4127fb4b2b",
           "heading": "Why did the Black Hand target Archduke Franz Ferdinand on 28 June 1914?"
         },
         {
@@ -5104,7 +5107,7 @@ export default {
           "trigger": "Russian General Mobilisation (30 July), activating Germany’s Schlieffen timetable.",
           "desc": "Russian mobilisation • German declarations of war • France • Schlieffen Plan",
           "connective": "Put military railway schedules in charge of politics across Berlin, Paris, and St Petersburg.",
-          "prose_hash": "dc85db510e",
+          "prose_hash": "62a179ae64",
           "heading": "Why did Russian mobilisation in July trigger German declarations of war?"
         },
         {
@@ -5120,7 +5123,7 @@ export default {
           "trigger": "German Invasion of Neutral Belgium (4 August 1914), violating the 1839 Treaty of London.",
           "desc": "invasion of neutral Belgium • 1839 Treaty of London • scrap of paper • Britain enters war",
           "connective": "United a divided British Cabinet behind entering a continental war.",
-          "prose_hash": "a2dde3869e",
+          "prose_hash": "21f9f40b4c",
           "heading": "Why did Germany’s invasion of neutral Belgium bring Britain into the war?"
         },
         {
@@ -5136,7 +5139,7 @@ export default {
           "trigger": "August Guns & Cheering Crowds, plunging Europe into four years of world war.",
           "desc": "Fischer thesis vs Sleepwalkers • Blank Cheque • Russian mobilisation • shared blame",
           "connective": "Set the Central Powers against the Triple Entente across every continent by late August.",
-          "prose_hash": "bd38cd8813",
+          "prose_hash": "48d27e1327",
           "heading": "Why do historians still disagree over who was most to blame for war?"
         }
       ],
@@ -5155,7 +5158,7 @@ export default {
             "desc": "Slav nationalism • Archduke Franz Ferdinand • Sarajevo • 28 June 1914 • Gavrilo Princip • Black Hand",
             "connective": "Gave Vienna the long-sought pretext to settle scores with Serbia by force.",
             "question": "Why did the Black Hand target Archduke Franz Ferdinand on 28 June 1914?",
-            "prose_hash": "a5653cc6fa"
+            "prose_hash": "4127fb4b2b"
           },
           {
             "step": 2,
@@ -5181,7 +5184,7 @@ export default {
             "desc": "Russian mobilisation • German declarations of war • France • Schlieffen Plan",
             "connective": "Put military railway schedules in charge of politics across Berlin, Paris, and St Petersburg.",
             "question": "Why did Russian mobilisation in July trigger German declarations of war?",
-            "prose_hash": "dc85db510e"
+            "prose_hash": "62a179ae64"
           },
           {
             "step": 4,
@@ -5194,7 +5197,7 @@ export default {
             "desc": "invasion of neutral Belgium • 1839 Treaty of London • scrap of paper • Britain enters war",
             "connective": "United a divided British Cabinet behind entering a continental war.",
             "question": "Why did Germany’s invasion of neutral Belgium bring Britain into the war?",
-            "prose_hash": "a2dde3869e"
+            "prose_hash": "21f9f40b4c"
           },
           {
             "step": 5,
@@ -5207,7 +5210,7 @@ export default {
             "desc": "Fischer thesis vs Sleepwalkers • Blank Cheque • Russian mobilisation • shared blame",
             "connective": "Set the Central Powers against the Triple Entente across every continent by late August.",
             "question": "Why do historians still disagree over who was most to blame for war?",
-            "prose_hash": "bd38cd8813"
+            "prose_hash": "48d27e1327"
           }
         ]
       },
@@ -5444,7 +5447,7 @@ export default {
             "stage": 1,
             "tier": "schema",
             "question": "How did German diplomatic pressure in North Africa produce the exact opposite of Berlin's aim?",
-            "answer": "German bullying united rival powers behind France, turning colonial deals into military understanding",
+            "answer": "German pressure turned goodwill into quiet army plans and the 1912 naval pact",
             "explanation": "Crises at Tangier and Agadir aimed to split Britain and France but instead drove them into army and naval coordination."
           },
           {
@@ -5610,13 +5613,13 @@ export default {
           "question": "Why did Russian mobilisation panic German army commanders?",
           "q": "Why did Russian mobilisation panic German army commanders?",
           "options": [
-            "Germany needed to beat France before slow Russian railways gathered troops",
+            "Germany relied on beating France fast before slow Russian rail lines massed eastern troops",
             "Russia already held Berlin",
             "France had already invaded Munich",
             "Italy attacked Austria"
           ],
-          "answer": "Germany needed to beat France before slow Russian railways gathered troops",
-          "a": "Germany needed to beat France before slow Russian railways gathered troops",
+          "answer": "Germany relied on beating France fast before slow Russian rail lines massed eastern troops",
+          "a": "Germany relied on beating France fast before slow Russian rail lines massed eastern troops",
           "explanation": "German generals believed any delay ruined their Schlieffen Plan timetable."
         },
         {
@@ -5660,13 +5663,13 @@ export default {
           "question": "Why did Germany’s Schlieffen Plan send troops through neutral Belgium?",
           "q": "Why did Germany’s Schlieffen Plan send troops through neutral Belgium?",
           "options": [
-            "To bypass heavy French border forts and encircle Paris",
+            "To bypass strong French east forts through neutral Belgium",
             "To capture London first",
             "To attack Italy from the north",
             "To avoid the Alps"
           ],
-          "answer": "To bypass heavy French border forts and encircle Paris",
-          "a": "To bypass heavy French border forts and encircle Paris",
+          "answer": "To bypass strong French east forts through neutral Belgium",
+          "a": "To bypass strong French east forts through neutral Belgium",
           "explanation": "Germany aimed to knock out France in six weeks by swinging through Belgium."
         },
         {
@@ -5756,13 +5759,13 @@ export default {
           "question": "How did Serbian officials contribute to the July Crisis?",
           "q": "How did Serbian officials contribute to the July Crisis?",
           "options": [
-            "Serbian officers armed the Black Hand",
+            "Serb officers armed Sarajevo killers",
             "Serbia invaded Germany first",
             "Serbia rejected all ten ultimatum terms",
             "Serbia annexed Austria"
           ],
-          "answer": "Serbian officers armed the Black Hand",
-          "a": "Serbian officers armed the Black Hand",
+          "answer": "Serb officers armed Sarajevo killers",
+          "a": "Serb officers armed Sarajevo killers",
           "explanation": "Belgrade intelligence officers supplied weapons for the Sarajevo plot."
         },
         {
@@ -5771,13 +5774,13 @@ export default {
           "question": "What mistaken belief did cheering crowds across European capitals share in August 1914?",
           "q": "What mistaken belief did cheering crowds across European capitals share in August 1914?",
           "options": [
-            "That victory would arrive before Christmas",
+            "Cheering crowds expected peace by Christmas",
             "That trenches would last four years",
             "That America would invade France",
             "That tanks would end war in September"
           ],
-          "answer": "That victory would arrive before Christmas",
-          "a": "That victory would arrive before Christmas",
+          "answer": "Cheering crowds expected peace by Christmas",
+          "a": "Cheering crowds expected peace by Christmas",
           "explanation": "Almost everyone expected a swift, decisive campaign by autumn or Christmas."
         }
       ],
@@ -6410,7 +6413,8 @@ export default {
             "summary": "Violated the 1839 Treaty and brought Britain in."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_5",
@@ -6425,9 +6429,9 @@ export default {
       "prefix": "KT 2.1",
       "thematic_strand": "Trench Stalemate & Western Front",
       "title": "KT 2.1: The Schlieffen Plan: Reasons for Failure, Marne & Race to the Sea (1914)",
-      "enquiry": "Why did Germany’s Schlieffen Plan fail in 1914 and turn a war of movement into trench stalemate?",
-      "enquiryQuestion": "Why did Germany’s Schlieffen Plan fail in 1914 and turn a war of movement into trench stalemate?",
-      "enquiry_question": "Why did Germany’s Schlieffen Plan fail in 1914 and turn a war of movement into trench stalemate?",
+      "enquiry": "Why did Germany’s Schlieffen Plan fail and turn fighting into trench stalemate?",
+      "enquiryQuestion": "Why did Germany’s Schlieffen Plan fail and turn fighting into trench stalemate?",
+      "enquiry_question": "Why did Germany’s Schlieffen Plan fail and turn fighting into trench stalemate?",
       "specification_anchor": "2.1 The Schlieffen Plan: reasons for the plan and its failure; Moltke’s alterations, Belgian resistance at Liège, the BEF at Mons, rapid Russian mobilisation, and the Battle of the Marne (September 1914); The Race to the Sea and the establishment of trench stalemate across the Western Front.",
       "card_image": "/images/aqa_conflict_ww1/l05_banner_battle_marne_1914.jpg",
       "card_position": "center center",
@@ -6456,8 +6460,8 @@ export default {
           "question": "Why did Count Schlieffen design Germany’s risky two-front war plan?",
           "questionHeading": "Why did Count Schlieffen design Germany’s risky two-front war plan?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Following the 1894 Franco-Russian Alliance, German Chief of Staff Count Alfred von Schlieffen spent years solving Germany’s two-front problem. France’s eastern frontier was guarded by mighty concrete forts, so attacking directly would take months. Meanwhile, Schlieffen assumed huge, underdeveloped <strong>Russia</strong> would need six slow weeks to gather its vast army by rail.</p>\n<p><span class=\"para-ref\">[1.2]</span> Schlieffen’s solution—the <strong>Schlieffen Plan</strong>—gambled everything on speed. Nearly 90% of Germany’s army would wheel through flat neutral Belgium and Luxembourg, capture Paris from the west, and force <strong>France</strong> to surrender inside six weeks. German troops would then board trains east to defeat Russia before a real two-front war began.</p>",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Following the 1894 Franco-Russian Alliance, German Chief of Staff Count Alfred von Schlieffen spent years solving Germany’s two-front problem. France’s eastern frontier was guarded by mighty concrete forts, so attacking directly would take months. Meanwhile, Schlieffen assumed huge, underdeveloped <strong>Russia</strong> would need six slow weeks to gather its vast army by rail.</p>\n<p><span class=\"para-ref\">[1.2]</span> Schlieffen’s solution—the <strong>Schlieffen Plan</strong>—gambled everything on speed. Nearly 90% of Germany’s army would wheel through flat neutral Belgium and Luxembourg, capture Paris from the west, and force <strong>France</strong> to surrender inside six weeks. German troops would then board trains east to defeat Russia before a real two-front war began.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> After 1894’s Franco-Russian pact, German staff chief Count Alfred von Schlieffen spent years solving Germany’s two-front trap. Strong concrete forts lined France’s east border, making frontal raids slow. Meanwhile, Schlieffen bet vast, slow <strong>Russia</strong> would take six long weeks to move troops by rail.</p><p><span class=\"para-ref\">[1.2]</span> His gamble was the <strong>Schlieffen Plan</strong>, built on bold assumptions about France. Near 90% of German soldiers would sweep through Belgium to beat <strong>France</strong> in six weeks, before rail trains shifted armies east against Russia.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> After 1894’s Franco-Russian pact, German staff chief Count Alfred von Schlieffen spent years solving Germany’s two-front trap. Strong concrete forts lined France’s east border, making frontal raids slow. Meanwhile, Schlieffen bet vast, slow <strong>Russia</strong> would take six long weeks to move troops by rail.</p><p><span class=\"para-ref\">[1.2]</span> His gamble was the <strong>Schlieffen Plan</strong>, built on bold assumptions about France. Near 90% of German soldiers would sweep through Belgium to beat <strong>France</strong> in six weeks, before rail trains shifted armies east against Russia.</p>",
           "level_4": "To avoid fighting France and Russia simultaneously, Count Schlieffen planned to sweep through neutral Belgium and defeat France in six weeks while slow Russian railways were still mobilising.",
           "prose_hash": "1a934c59b2",
           "image": "/images/aqa_conflict_ww1/l05_b1_schlieffen_plan_map.jpg",
@@ -6494,8 +6498,8 @@ export default {
           "question": "How did the BEF at Mons and Russian mobilisation derail Germany’s plan?",
           "questionHeading": "How did the BEF at Mons and Russian mobilisation derail Germany’s plan?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Invading Belgium had brought Britain into the war, and its small professional army—the <strong>BEF</strong> (British Expeditionary Force)—landed in France within days. At <strong>Mons</strong> on 23 August, outnumbered British riflemen fired fifteen aimed rounds per minute. Their rapid fire sounded like machine guns, delaying Germany’s flank by a crucial day.</p>\n<p><span class=\"para-ref\">[3.2]</span> Simultaneously, Schlieffen’s biggest assumption collapsed in the east. Instead of taking six weeks, <strong>rapid Russian mobilisation</strong> put two Russian armies inside East Prussia within ten days. Panicking, Moltke stripped two army corps and a cavalry division from the Western Front and sent them east—right before the decisive battles outside Paris.</p>",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Invading Belgium had brought Britain into the war, and its small professional army—the <strong>BEF</strong> (British Expeditionary Force)—landed in France within days. At <strong>Mons</strong> on 23 August, outnumbered British riflemen fired fifteen aimed rounds per minute. Their rapid fire sounded like machine guns, delaying Germany’s flank by a crucial day.</p>\n<p><span class=\"para-ref\">[3.2]</span> Simultaneously, Schlieffen’s biggest assumption collapsed in the east. Instead of taking six weeks, <strong>rapid Russian mobilisation</strong> put two Russian armies inside East Prussia within ten days. Panicking, Moltke stripped two army corps and a cavalry division from the Western Front and sent them east—right before the decisive battles outside Paris.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Crossing Belgium brought Britain into war, sending its small trained <strong>BEF</strong> (British Expeditionary Force) straight to France. At <strong>Mons</strong> on 23 August, outnumbered British riflemen fired fifteen aimed rounds per minute. That fast hail sounded like machine guns, halting Germany’s edge a vital day.</p><p><span class=\"para-ref\">[3.2]</span> At the same time, Schlieffen’s eastern bet failed badly. Far from taking six weeks, <strong>rapid Russian mobilisation</strong> put two armies into East Prussia inside ten days. Rattled, Moltke pulled two infantry corps and cavalry from France east—right as fighting neared Paris.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Crossing Belgium brought Britain into war, sending its small trained <strong>BEF</strong> (British Expeditionary Force) straight to France. At <strong>Mons</strong> on 23 August, outnumbered British riflemen fired fifteen aimed rounds per minute. That fast hail sounded like machine guns, halting Germany’s edge a vital day.</p><p><span class=\"para-ref\">[3.2]</span> At the same time, Schlieffen’s eastern bet failed badly. Far from taking six weeks, <strong>rapid Russian mobilisation</strong> put two armies into East Prussia inside ten days. Rattled, Moltke pulled two infantry corps and cavalry from France east—right as fighting neared Paris.</p>",
           "level_4": "The professional BEF slowed Germany with rapid rifle fire at Mons, while rapid Russian mobilisation in just ten days forced Moltke to pull two corps from France to defend East Prussia.",
           "prose_hash": "3b0fe14f3c",
           "image": "/images/aqa_conflict_ww1/l05_b3_bef_mons_1914.jpg",
@@ -6558,8 +6562,8 @@ export default {
           "question": "How did the Race to the Sea create permanent trench stalemate in autumn 1914?",
           "questionHeading": "How did the Race to the Sea create permanent trench stalemate in autumn 1914?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Neither side planned to live underground for years. When Allied attacks stalled on high chalk ridges along the Aisne, both armies launched the <strong>Race to the Sea</strong>. Each side tried to swing north around its rival’s flank to reach Channel ports like Calais and Boulogne.</p>\n<p><span class=\"para-ref\">[5.2]</span> Throughout autumn 1914, British, French, Belgian, and Indian troops—including Sepoy Khudadad Khan’s 129th Baluchis—held Ypres against German breakthroughs. By winter, continuous zig-zagging trenches stretched 475 miles from Belgium to Switzerland, marking the establishment of <strong>trench stalemate</strong> across the <strong>Western Front</strong>.</p>",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Neither side planned to live underground for years. When Allied attacks stalled on high chalk ridges along the Aisne, both armies launched the <strong>Race to the Sea</strong>. Each side tried to swing north around its rival’s flank to reach Channel ports like Calais and Boulogne.</p>\n<p><span class=\"para-ref\">[5.2]</span> Throughout autumn 1914, British, French, Belgian, and Indian troops—including Sepoy Khudadad Khan’s 129th Baluchis—held Ypres against German breakthroughs. By winter, continuous zig-zagging trenches stretched 475 miles from Belgium to Switzerland, marking the establishment of <strong>trench stalemate</strong> across the <strong>Western Front</strong>.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Neither army planned to live underground for years. Once Allied strikes jammed along steep Aisne ridges, both sides launched the <strong>Race to the Sea</strong>. Each force tried looping north round its enemy flank to reach busy Channel ports like Calais and Boulogne.</p><p><span class=\"para-ref\">[5.2]</span> All autumn 1914, British, French, Belgian, and Indian troops including Sepoy Khudadad Khan’s unit held Ypres firm against German pushes. By winter, zig-zag ditches ran 475 miles from Belgium to Switzerland, forcing the establishment of <strong>trench stalemate</strong> across the <strong>Western Front</strong>.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Neither army planned to live underground for years. Once Allied strikes jammed along steep Aisne ridges, both sides launched the <strong>Race to the Sea</strong>. Each force tried looping north round its enemy flank to reach busy Channel ports like Calais and Boulogne.</p><p><span class=\"para-ref\">[5.2]</span> All autumn 1914, British, French, Belgian, and Indian troops including Sepoy Khudadad Khan’s unit held Ypres firm against German pushes. By winter, zig-zag ditches ran 475 miles from Belgium to Switzerland, forcing the establishment of <strong>trench stalemate</strong> across the <strong>Western Front</strong>.</p>",
           "level_4": "As both sides tried to outflank each other northward toward the Channel ports, desperate clashes at Ypres halted all movement and locked trenches from Switzerland to the North Sea.",
           "prose_hash": "ccbaf45f90",
           "image": "/images/aqa_conflict_ww1/l05_b5_baluchis_flanders_1914.jpg",
@@ -6582,7 +6586,7 @@ export default {
           "trigger": "Two-Front War Dilemma, prompting a six-week knock-out gamble against France.",
           "desc": "Schlieffen Plan • reasons for the plan • six weeks • France and Russia",
           "connective": "Gambled everything on unrealistic railway speed and weak resistance.",
-          "prose_hash": "1a934c59b2",
+          "prose_hash": "ff23bed77c",
           "heading": "Why did Count Schlieffen design Germany’s risky two-front war plan?"
         },
         {
@@ -6614,7 +6618,7 @@ export default {
           "trigger": "BEF Delay at Mons & 10-Day Russian Advance into East Prussia.",
           "desc": "BEF at Mons • rapid rifle fire • rapid Russian mobilisation • Tannenberg",
           "connective": "Forced Moltke to pull vital divisions west-to-east right before the decisive Paris battle.",
-          "prose_hash": "3b0fe14f3c",
+          "prose_hash": "50bd49d1ee",
           "heading": "How did the BEF at Mons and Russian mobilisation derail Germany’s plan?"
         },
         {
@@ -6646,7 +6650,7 @@ export default {
           "trigger": "Race to the Sea & First Battle of Ypres, locking a continuous trench line.",
           "desc": "Race to the Sea • trench stalemate • Western Front • Ypres & Channel ports",
           "connective": "Ended mobile warfare and condemned Europe to nearly four years of trench deadlock.",
-          "prose_hash": "ccbaf45f90",
+          "prose_hash": "c99f7273d2",
           "heading": "How did the Race to the Sea create permanent trench stalemate in autumn 1914?"
         }
       ],
@@ -6665,7 +6669,7 @@ export default {
             "desc": "Schlieffen Plan • reasons for the plan • six weeks • France and Russia",
             "connective": "Gambled everything on unrealistic railway speed and weak resistance.",
             "question": "Why did Count Schlieffen design Germany’s risky two-front war plan?",
-            "prose_hash": "1a934c59b2"
+            "prose_hash": "ff23bed77c"
           },
           {
             "step": 2,
@@ -6691,7 +6695,7 @@ export default {
             "desc": "BEF at Mons • rapid rifle fire • rapid Russian mobilisation • Tannenberg",
             "connective": "Forced Moltke to pull vital divisions west-to-east right before the decisive Paris battle.",
             "question": "How did the BEF at Mons and Russian mobilisation derail Germany’s plan?",
-            "prose_hash": "3b0fe14f3c"
+            "prose_hash": "50bd49d1ee"
           },
           {
             "step": 4,
@@ -6717,7 +6721,7 @@ export default {
             "desc": "Race to the Sea • trench stalemate • Western Front • Ypres & Channel ports",
             "connective": "Ended mobile warfare and condemned Europe to nearly four years of trench deadlock.",
             "question": "How did the Race to the Sea create permanent trench stalemate in autumn 1914?",
-            "prose_hash": "ccbaf45f90"
+            "prose_hash": "c99f7273d2"
           }
         ]
       },
@@ -6942,13 +6946,13 @@ export default {
           {
             "stage": 3,
             "question": "Why did Russian mobilisation panic German army commanders?",
-            "answer": "Germany needed to beat France before slow Russian railways gathered troops",
+            "answer": "Germany relied on beating France fast before slow Russian rail lines massed eastern troops",
             "explanation": "German generals believed any delay ruined their Schlieffen Plan timetable."
           },
           {
             "stage": 4,
             "question": "Why did Germany’s Schlieffen Plan send troops through neutral Belgium?",
-            "answer": "To bypass heavy French border forts and encircle Paris",
+            "answer": "To bypass strong French east forts through neutral Belgium",
             "explanation": "Germany aimed to knock out France in six weeks by swinging through Belgium."
           },
           {
@@ -7880,7 +7884,8 @@ export default {
             "summary": "Delayed Germany at Mons and broke the flank outside Paris."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_6",
@@ -7895,9 +7900,9 @@ export default {
       "prefix": "KT 2.2",
       "thematic_strand": "Trench Stalemate & Western Front",
       "title": "KT 2.2: The Western Front: Trench Warfare, War of Attrition & New Technology (1914–1917)",
-      "enquiry": "Why did trench warfare and new weapons turn the Western Front into a brutal war of attrition?",
-      "enquiryQuestion": "Why did trench warfare and new weapons turn the Western Front into a brutal war of attrition?",
-      "enquiry_question": "Why did trench warfare and new weapons turn the Western Front into a brutal war of attrition?",
+      "enquiry": "Why did trench defences and new weapons build a brutal war of attrition?",
+      "enquiryQuestion": "Why did trench defences and new weapons build a brutal war of attrition?",
+      "enquiry_question": "Why did trench defences and new weapons build a brutal war of attrition?",
       "specification_anchor": "2.2 The Western Front — Tactics & Technology: Trench warfare and living conditions on the Western Front (front-line, support, reserve, dugouts, no man’s land); The war of attrition and defensive advantages of barbed wire and machine guns; New military tactics and technology: heavy artillery, creeping barrage, poison gas, tanks, and aircraft reconnaissance.",
       "card_image": "/images/aqa_conflict_ww1/l06_banner_aerial_trenches_loos_1917.jpg",
       "card_position": "center center",
@@ -7926,8 +7931,8 @@ export default {
           "question": "How were trenches on the Western Front designed to stop enemy breakthroughs?",
           "questionHeading": "How were trenches on the Western Front designed to stop enemy breakthroughs?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> <strong>Trench warfare</strong> across the Western Front was never a single ditch; it was a deep fortress network. Facing the enemy across cratered <strong>no man’s land</strong> stood the <strong>front-line</strong> firing trench, dug in zig-zags so shell blasts or enemy raiders could not sweep straight down a whole row. Soldiers stood on a wooden fire-step and sheltered beneath sandbagged walls.</p>\n<p><span class=\"para-ref\">[1.2]</span> Behind the front lay <strong>support</strong> and <strong>reserve</strong> trenches connected by narrow communication trenches for food, ammunition, and stretchers. Deep underground <strong>dugouts</strong>—German concrete bunkers reached thirty feet down—shielded troops from shellfire. Even if attackers captured the front trench, fresh defenders poured forward from reserve lines to seal the breach.</p>",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> <strong>Trench warfare</strong> across the Western Front was never a single ditch; it was a deep fortress network. Facing the enemy across cratered <strong>no man’s land</strong> stood the <strong>front-line</strong> firing trench, dug in zig-zags so shell blasts or enemy raiders could not sweep straight down a whole row. Soldiers stood on a wooden fire-step and sheltered beneath sandbagged walls.</p>\n<p><span class=\"para-ref\">[1.2]</span> Behind the front lay <strong>support</strong> and <strong>reserve</strong> trenches connected by narrow communication trenches for food, ammunition, and stretchers. Deep underground <strong>dugouts</strong>—German concrete bunkers reached thirty feet down—shielded troops from shellfire. Even if attackers captured the front trench, fresh defenders poured forward from reserve lines to seal the breach.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> <strong>Trench warfare</strong> on the Western Front was no simple ditch; it built a deep fort chain. Facing foes across scarred <strong>no man’s land</strong> ran the <strong>front-line</strong> trench, cut in zig-zags so blasts or raids could not sweep down whole rows. Troops stood on wooden fire-steps behind stacked sandbags.</p><p><span class=\"para-ref\">[1.2]</span> Behind lay <strong>support</strong> and <strong>reserve</strong> lines linked by narrow supply trenches for rations, bullets, and stretchers. Deep <strong>dugouts</strong>—with German concrete shelters sunk thirty feet down—saved men from shells. Even when attackers won a front ditch, fresh troops rushed from reserve trenches to push them back.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> <strong>Trench warfare</strong> on the Western Front was no simple ditch; it built a deep fort chain. Facing foes across scarred <strong>no man’s land</strong> ran the <strong>front-line</strong> trench, cut in zig-zags so blasts or raids could not sweep down whole rows. Troops stood on wooden fire-steps behind stacked sandbags.</p><p><span class=\"para-ref\">[1.2]</span> Behind lay <strong>support</strong> and <strong>reserve</strong> lines linked by narrow supply trenches for rations, bullets, and stretchers. Deep <strong>dugouts</strong>—with German concrete shelters sunk thirty feet down—saved men from shells. Even when attackers won a front ditch, fresh troops rushed from reserve trenches to push them back.</p>",
           "level_4": "Armies built three connected rows—front-line, support, and reserve trenches—linked by communication trenches with deep dugouts for shelter, facing shell-pocked no man’s land.",
           "prose_hash": "2b67803e53",
           "image": "/images/aqa_conflict_ww1/l06_b1_fire_trench_diagram_1914.jpg",
@@ -7964,8 +7969,8 @@ export default {
           "question": "Why did barbed wire and machine guns create a brutal war of attrition?",
           "questionHeading": "Why did barbed wire and machine guns create a brutal war of attrition?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Technology gave huge defensive advantages between 1914 and 1917. Deep belts of thick <strong>barbed wire</strong> stretched across no man’s land, slowing advancing soldiers into easy targets. Behind sandbags, two-man teams operated water-cooled <strong>machine guns</strong> firing 500 to 600 bullets every minute—equal to dozens of riflemen—sweeping overlapping fields of fire across mud and shell holes.</p>\n<p><span class=\"para-ref\">[3.2]</span> Meanwhile, attacking generals lacked portable radios; telephone wires snapped under shellfire, leaving commanders blind once infantry went \"over the top\". Unable to outflank trenches, leaders shifted to a grim <strong>war of attrition</strong>—aiming to bleed enemy manpower, shells, and money dry until one side collapsed.</p>",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Technology gave huge defensive advantages between 1914 and 1917. Deep belts of thick <strong>barbed wire</strong> stretched across no man’s land, slowing advancing soldiers into easy targets. Behind sandbags, two-man teams operated water-cooled <strong>machine guns</strong> firing 500 to 600 bullets every minute—equal to dozens of riflemen—sweeping overlapping fields of fire across mud and shell holes.</p>\n<p><span class=\"para-ref\">[3.2]</span> Meanwhile, attacking generals lacked portable radios; telephone wires snapped under shellfire, leaving commanders blind once infantry went \"over the top\". Unable to outflank trenches, leaders shifted to a grim <strong>war of attrition</strong>—aiming to bleed enemy manpower, shells, and money dry until one side collapsed.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Weapons gave defenders huge defensive advantages from 1914 to 1917. Thick belts of <strong>barbed wire</strong> filled no man’s land, tangling walkers into slow targets. Behind sandbags, two-man teams fired water-cooled <strong>machine guns</strong> spraying 500 to 600 rounds each minute across mud and shell craters.</p><p><span class=\"para-ref\">[3.2]</span> Meanwhile, generals lacked hand radios while shells snapped field phone wires, leaving chiefs blind once men went \"over the top.\" Unable to flank deep ditches, armies waged a bleak <strong>war of attrition</strong> aiming to bleed enemy troops, shells, and cash dry.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Weapons gave defenders huge defensive advantages from 1914 to 1917. Thick belts of <strong>barbed wire</strong> filled no man’s land, tangling walkers into slow targets. Behind sandbags, two-man teams fired water-cooled <strong>machine guns</strong> spraying 500 to 600 rounds each minute across mud and shell craters.</p><p><span class=\"para-ref\">[3.2]</span> Meanwhile, generals lacked hand radios while shells snapped field phone wires, leaving chiefs blind once men went \"over the top.\" Unable to flank deep ditches, armies waged a bleak <strong>war of attrition</strong> aiming to bleed enemy troops, shells, and cash dry.</p>",
           "level_4": "Tangled barbed wire slowed infantry in no man’s land so rapid-firing machine guns could mow waves down, forcing commanders into a grim war of attrition to wear enemy armies out.",
           "prose_hash": "468ed8ca63",
           "concept_widget": {
@@ -7996,7 +8001,7 @@ export default {
             "outcome": "Unable to break through, commanders shifted to a grinding war of attrition.",
             "title": "Attack vs Defence: Why Trenches Created Deadlock",
             "placement": "stage",
-            "prose_hash": "468ed8ca633e"
+            "prose_hash": "12ddbb4b4b69"
           }
         },
         {
@@ -8009,8 +8014,8 @@ export default {
           "question": "How did heavy artillery and poison gas change trench fighting?",
           "questionHeading": "How did heavy artillery and poison gas change trench fighting?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> <strong>Heavy artillery</strong>—not rifles—was the biggest killer of the First World War, causing over 60% of casualties. Early week-long bombardments failed because they churned ground into mud and warned defenders where attacks were coming. By 1916–17, gunners perfected the <strong>creeping barrage</strong>, firing a moving curtain of shells just ahead of walking infantry so defenders could not leave dugouts in time.</p>\n<p><span class=\"para-ref\">[4.2]</span> Armies also turned to science for terror weapons. In April 1915 at Ypres, Germany released clouds of green chlorine <strong>poison gas</strong> that suffocated Allied troops, followed later by deadlier phosgene and blistering mustard gas. Yet changing winds blew gas back on attackers, and rapid issue of gas masks meant gas injured thousands without ever winning a breakthrough.</p>",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> <strong>Heavy artillery</strong>—not rifles—was the biggest killer of the First World War, causing over 60% of casualties. Early week-long bombardments failed because they churned ground into mud and warned defenders where attacks were coming. By 1916–17, gunners perfected the <strong>creeping barrage</strong>, firing a moving curtain of shells just ahead of walking infantry so defenders could not leave dugouts in time.</p>\n<p><span class=\"para-ref\">[4.2]</span> Armies also turned to science for terror weapons. In April 1915 at Ypres, Germany released clouds of green chlorine <strong>poison gas</strong> that suffocated Allied troops, followed later by deadlier phosgene and blistering mustard gas. Yet changing winds blew gas back on attackers, and rapid issue of gas masks meant gas injured thousands without ever winning a breakthrough.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> <strong>Heavy artillery</strong> caused over 60% of First World War losses, far outkilling rifles. Early week-long shelling backfired by turning earth into deep mud and warning foes cleanly. By 1916–17, gunners used the <strong>creeping barrage</strong>, firing a rolling wall of shells right ahead of walking infantry.</p><p><span class=\"para-ref\">[4.2]</span> Armies tested grim new science too. At Ypres in April 1915, Germany piped choking green chlorine <strong>poison gas</strong> toward Allied troops, adding deadlier phosgene and burning mustard gas later. Changing winds blew gas back on attackers, while swift gas masks kept gas from breaking stalemate.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> <strong>Heavy artillery</strong> caused over 60% of First World War losses, far outkilling rifles. Early week-long shelling backfired by turning earth into deep mud and warning foes cleanly. By 1916–17, gunners used the <strong>creeping barrage</strong>, firing a rolling wall of shells right ahead of walking infantry.</p><p><span class=\"para-ref\">[4.2]</span> Armies tested grim new science too. At Ypres in April 1915, Germany piped choking green chlorine <strong>poison gas</strong> toward Allied troops, adding deadlier phosgene and burning mustard gas later. Changing winds blew gas back on attackers, while swift gas masks kept gas from breaking stalemate.</p>",
           "level_4": "Heavy artillery caused over 60% of wounds and evolved into the creeping barrage to shield advancing infantry, while poison gas caused terror from 1915 before gas masks blunted its shock.",
           "prose_hash": "bd495d6e9e",
           "image": "/images/aqa_conflict_ww1/l06_b4_sargent_gassed_1919.jpg",
@@ -8028,8 +8033,8 @@ export default {
           "question": "How useful were tanks and aircraft in trench warfare between 1916 and 1917?",
           "questionHeading": "How useful were tanks and aircraft in trench warfare between 1916 and 1917?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> To crush barbed wire and cross trenches, Britain secretly developed armoured <strong>tanks</strong>. First used at the Somme in September 1916, early Mark I tanks moved at walking pace, overheated crews inside, and broke down in deep mud. Yet when 476 improved tanks attacked together without warning at Cambrai in November 1917, they smashed four miles through German lines in hours.</p>\n<p><span class=\"para-ref\">[5.2]</span> Above the mud, fragile biplanes proved even more consistently useful. <strong>Aircraft reconnaissance</strong> photographed every enemy trench, spotted hidden artillery batteries for counter-fire, and tracked troop trains. Armed scouts like the Sopwith Camel fought bitter dogfights for air superiority—turning sky and armour into essential partners for future victory.</p>",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> To crush barbed wire and cross trenches, Britain secretly developed armoured <strong>tanks</strong>. First used at the Somme in September 1916, early Mark I tanks moved at walking pace, overheated crews inside, and broke down in deep mud. Yet when 476 improved tanks attacked together without warning at Cambrai in November 1917, they smashed four miles through German lines in hours.</p>\n<p><span class=\"para-ref\">[5.2]</span> Above the mud, fragile biplanes proved even more consistently useful. <strong>Aircraft reconnaissance</strong> photographed every enemy trench, spotted hidden artillery batteries for counter-fire, and tracked troop trains. Armed scouts like the Sopwith Camel fought bitter dogfights for air superiority—turning sky and armour into essential partners for future victory.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> To crush wire and cross deep trenches, Britain built secret armoured <strong>tanks</strong>. First sent at the Somme in September 1916, early Mark I tanks crept at walking speed, baked crews inside, and bogged in mud. Yet 476 improved tanks attacking together at Cambrai in November 1917 smashed four miles through German lines fast.</p><p><span class=\"para-ref\">[5.2]</span> Above mud, light biplanes proved vital every week. <strong>Aircraft reconnaissance</strong> photographed enemy trenches, aimed big guns cleanly, and watched troop trains. Armed flyers in Sopwith Camels fought bitter air duels so sky power and tanks could unlock 1918’s wins.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> To crush wire and cross deep trenches, Britain built secret armoured <strong>tanks</strong>. First sent at the Somme in September 1916, early Mark I tanks crept at walking speed, baked crews inside, and bogged in mud. Yet 476 improved tanks attacking together at Cambrai in November 1917 smashed four miles through German lines fast.</p><p><span class=\"para-ref\">[5.2]</span> Above mud, light biplanes proved vital every week. <strong>Aircraft reconnaissance</strong> photographed enemy trenches, aimed big guns cleanly, and watched troop trains. Armed flyers in Sopwith Camels fought bitter air duels so sky power and tanks could unlock 1918’s wins.</p>",
           "level_4": "Early tanks broke down often at the Somme (1916) before proving their wire-crushing power at Cambrai (1917), while aircraft reconnaissance spotted enemy guns and trench maps from above.",
           "prose_hash": "7737fd5800",
           "image": "/images/aqa_conflict_ww1/l06_b5_tank_western_front_1916.jpg",
@@ -8052,7 +8057,7 @@ export default {
           "trigger": "Three-Line Defence-in-Depth, making any single breakthrough nearly impossible.",
           "desc": "trench warfare • front-line • support • reserve • dugouts • no man’s land",
           "connective": "Created deep layered fortresses separated by deadly strips of cratered ground.",
-          "prose_hash": "2b67803e53",
+          "prose_hash": "a1bbe992da",
           "heading": "How were trenches on the Western Front designed to stop enemy breakthroughs?"
         },
         {
@@ -8084,7 +8089,7 @@ export default {
           "trigger": "Defensive Firepower Dominance, turning offensives into costly attrition.",
           "desc": "war of attrition • barbed wire • machine guns • 600 rounds per minute",
           "connective": "Convinced generals that victory meant grinding down enemy manpower rather than quick encirclement.",
-          "prose_hash": "468ed8ca63",
+          "prose_hash": "12ddbb4b4b",
           "heading": "Why did barbed wire and machine guns create a brutal war of attrition?"
         },
         {
@@ -8100,7 +8105,7 @@ export default {
           "trigger": "Industrial Bombardment & Chemical Warfare, starting at Second Ypres (April 1915).",
           "desc": "heavy artillery • creeping barrage • poison gas • gas masks",
           "connective": "Inflicted most battlefield casualties while forcing armies to invent smarter artillery timing.",
-          "prose_hash": "bd495d6e9e",
+          "prose_hash": "1c4f82df62",
           "heading": "How did heavy artillery and poison gas change trench fighting?"
         },
         {
@@ -8116,7 +8121,7 @@ export default {
           "trigger": "First Tank Deployment (Somme 1916) & Massed Cambrai/Air Recon (1917).",
           "desc": "tanks • Flers & Cambrai • aircraft reconnaissance • dogfights",
           "connective": "Laid the mechanical groundwork for combined-arms breakthroughs in 1918.",
-          "prose_hash": "7737fd5800",
+          "prose_hash": "bdc6704ed7",
           "heading": "How useful were tanks and aircraft in trench warfare between 1916 and 1917?"
         }
       ],
@@ -8131,11 +8136,11 @@ export default {
             "title": "Anatomy of a Trench System",
             "actor": "Allied & German Infantrymen",
             "tag": "🪖 TRENCH SYSTEM",
-            "trigger": "Three-Line Defence-in-Depth, making any single breakthrough nearly impossible.",
+            "trigger": "Western Front trenches formed deep fort chains across no man’s land, dug in zig-zags behind sandbags.",
             "desc": "trench warfare • front-line • support • reserve • dugouts • no man’s land",
-            "connective": "Created deep layered fortresses separated by deadly strips of cratered ground.",
+            "connective": "Support lines, reserve ditches, and deep German concrete dugouts let fresh troops push attackers straight back.",
             "question": "How were trenches on the Western Front designed to stop enemy breakthroughs?",
-            "prose_hash": "2b67803e53"
+            "prose_hash": "a1bbe992da"
           },
           {
             "step": 2,
@@ -8157,11 +8162,11 @@ export default {
             "title": "Why Defence Beat Attack: Barbed Wire & Machine Guns",
             "actor": "Commanders & Infantry Battalions",
             "tag": "🔫 WAR OF ATTRITION",
-            "trigger": "Defensive Firepower Dominance, turning offensives into costly attrition.",
+            "trigger": "Barbed wire and machine guns firing 500 to 600 rounds gave defenders huge advantages.",
             "desc": "war of attrition • barbed wire • machine guns • 600 rounds per minute",
-            "connective": "Convinced generals that victory meant grinding down enemy manpower rather than quick encirclement.",
+            "connective": "With phone lines snapped and no hand radios, armies waged a bleak war of attrition.",
             "question": "Why did barbed wire and machine guns create a brutal war of attrition?",
-            "prose_hash": "468ed8ca63"
+            "prose_hash": "12ddbb4b4b"
           },
           {
             "step": 4,
@@ -8174,7 +8179,7 @@ export default {
             "desc": "heavy artillery • creeping barrage • poison gas • gas masks",
             "connective": "Inflicted most battlefield casualties while forcing armies to invent smarter artillery timing.",
             "question": "How did heavy artillery and poison gas change trench fighting?",
-            "prose_hash": "bd495d6e9e"
+            "prose_hash": "1c4f82df62"
           },
           {
             "step": 5,
@@ -8187,7 +8192,7 @@ export default {
             "desc": "tanks • Flers & Cambrai • aircraft reconnaissance • dogfights",
             "connective": "Laid the mechanical groundwork for combined-arms breakthroughs in 1918.",
             "question": "How useful were tanks and aircraft in trench warfare between 1916 and 1917?",
-            "prose_hash": "7737fd5800"
+            "prose_hash": "bdc6704ed7"
           }
         ]
       },
@@ -8590,13 +8595,13 @@ export default {
           "question": "How did belts of barbed wire help defending trench crews?",
           "q": "How did belts of barbed wire help defending trench crews?",
           "options": [
-            "Slowed advancing soldiers into easy targets",
+            "Tangled walkers into slow targets",
             "Hid tanks from pilots",
             "Stopped artillery shells",
             "Kept rain out of trenches"
           ],
-          "answer": "Slowed advancing soldiers into easy targets",
-          "a": "Slowed advancing soldiers into easy targets",
+          "answer": "Tangled walkers into slow targets",
+          "a": "Tangled walkers into slow targets",
           "explanation": "Thick wire forced attackers to bunch up under enemy fire."
         },
         {
@@ -8605,13 +8610,13 @@ export default {
           "question": "Why did attacking commanders lose touch with infantry once troops went \"over the top\"?",
           "q": "Why did attacking commanders lose touch with infantry once troops went \"over the top\"?",
           "options": [
-            "Shellfire snapped telephone wires and portable radios did not exist",
+            "Shells snapped field phone wires while generals lacked hand radios",
             "Commanders refused to use maps",
             "Carrier pigeons flew backwards",
             "Trench walls blocked whistles"
           ],
-          "answer": "Shellfire snapped telephone wires and portable radios did not exist",
-          "a": "Shellfire snapped telephone wires and portable radios did not exist",
+          "answer": "Shells snapped field phone wires while generals lacked hand radios",
+          "a": "Shells snapped field phone wires while generals lacked hand radios",
           "explanation": "Broken wires left generals blind to front-line progress."
         },
         {
@@ -8625,13 +8630,13 @@ export default {
           "question": "Why did military leaders shift from rapid breakthrough plans to wearing down enemy resources?",
           "q": "Why did military leaders shift from rapid breakthrough plans to wearing down enemy resources?",
           "options": [
-            "Barbed wire, rapid machine-gun fire, and snapped communications made infantry assaults fail repeatedly",
+            "Barbed wire, rapid machine guns, and snapped phone wires kept breaking infantry attacks",
             "Generals lacked heavy artillery shells and relied strictly on rifle fire across open fields",
             "Soldiers rotated every four weeks, leaving front lines unguarded against sudden cavalry charges",
             "Both alliances signed secret pledges forbidding outflanking manoeuvres after late 1914"
           ],
-          "answer": "Barbed wire, rapid machine-gun fire, and snapped communications made infantry assaults fail repeatedly",
-          "a": "Barbed wire, rapid machine-gun fire, and snapped communications made infantry assaults fail repeatedly",
+          "answer": "Barbed wire, rapid machine guns, and snapped phone wires kept breaking infantry attacks",
+          "a": "Barbed wire, rapid machine guns, and snapped phone wires kept breaking infantry attacks",
           "explanation": "Defensive firepower consistently beat infantry assaults, pushing commanders into a brutal war of attrition."
         },
         {
@@ -8690,13 +8695,13 @@ export default {
           "question": "Why did improved artillery coordination and massed armour eventually break deadlock better than chemical attacks?",
           "q": "Why did improved artillery coordination and massed armour eventually break deadlock better than chemical attacks?",
           "options": [
-            "Creeping barrages and combined tanks suppressed defenders, whereas wind and masks blunted gas",
+            "Creeping barrages and massed Cambrai tanks beat gas weakened by wind and masks",
             "Chlorine gas killed only livestock while Mark I tanks crossed Flanders mud at high speed",
             "Reconnaissance aircraft dropped gas masks to defending trenches before creeping barrages began",
             "Early tanks carried water-cooled machine guns that cleared barbed wire from thirty feet underground"
           ],
-          "answer": "Creeping barrages and combined tanks suppressed defenders, whereas wind and masks blunted gas",
-          "a": "Creeping barrages and combined tanks suppressed defenders, whereas wind and masks blunted gas",
+          "answer": "Creeping barrages and massed Cambrai tanks beat gas weakened by wind and masks",
+          "a": "Creeping barrages and massed Cambrai tanks beat gas weakened by wind and masks",
           "explanation": "Gas proved unpredictable once masks arrived, whereas synchronised shells, tanks, and aircraft broke trench defences."
         },
         {
@@ -8720,13 +8725,13 @@ export default {
           "question": "What major problem crippled early Mark I tanks in 1916?",
           "q": "What major problem crippled early Mark I tanks in 1916?",
           "options": [
-            "Moved at walking pace, overheated crews, and broke down in mud",
+            "Crept at walking speed, baked crews, and bogged in mud",
             "They flew too high",
             "They fired backwards",
             "They ran on sails"
           ],
-          "answer": "Moved at walking pace, overheated crews, and broke down in mud",
-          "a": "Moved at walking pace, overheated crews, and broke down in mud",
+          "answer": "Crept at walking speed, baked crews, and bogged in mud",
+          "a": "Crept at walking speed, baked crews, and bogged in mud",
           "explanation": "Early tanks stalled frequently and overheated crews inside."
         },
         {
@@ -8750,13 +8755,13 @@ export default {
           "question": "What vital job did reconnaissance aircraft perform above the Western Front?",
           "q": "What vital job did reconnaissance aircraft perform above the Western Front?",
           "options": [
-            "Photographed trenches and spotted hidden enemy artillery",
+            "Photographed trenches and aimed big guns cleanly",
             "Carried entire divisions",
             "Sank dreadnoughts",
             "Cleared barbed wire"
           ],
-          "answer": "Photographed trenches and spotted hidden enemy artillery",
-          "a": "Photographed trenches and spotted hidden enemy artillery",
+          "answer": "Photographed trenches and aimed big guns cleanly",
+          "a": "Photographed trenches and aimed big guns cleanly",
           "explanation": "Aerial photography and artillery spotting transformed battlefield intelligence."
         }
       ],
@@ -9389,7 +9394,8 @@ export default {
             "summary": "Gas masks and tank breakdowns stopped clean breakthroughs."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_7",
@@ -9435,8 +9441,8 @@ export default {
           "question": "Why did Germany attack Verdun in February 1916, and how did France hold out?",
           "questionHeading": "Why did Germany attack Verdun in February 1916, and how did France hold out?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> In February <strong>1916</strong>, German commander Erich von <strong>Falkenhayn</strong> launched the <strong>Battle of Verdun</strong> with a chilling attrition strategy: to \"bleed France white\". Verdun was an ancient French fortress ring surrounded by German guns on three sides. Falkenhayn knew French pride would force France to pour every reserve regiment into a meat-grinder.</p>\n<p><span class=\"para-ref\">[1.2]</span> General Philippe <strong>Pétain</strong> rallied French defenders with the cry \"They shall not pass!\" By trucking food, shells, and rotating troops day and night along one narrow mud road—the \"Sacred Way\"—Pétain kept Verdun alive for ten brutal months. Falkenhayn’s plan misfired: Germany suffered roughly 337,000 casualties alongside 377,000 French, gaining barely any ground.</p>",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> In February <strong>1916</strong>, German commander Erich von <strong>Falkenhayn</strong> launched the <strong>Battle of Verdun</strong> with a chilling attrition strategy: to \"bleed France white\". Verdun was an ancient French fortress ring surrounded by German guns on three sides. Falkenhayn knew French pride would force France to pour every reserve regiment into a meat-grinder.</p>\n<p><span class=\"para-ref\">[1.2]</span> General Philippe <strong>Pétain</strong> rallied French defenders with the cry \"They shall not pass!\" By trucking food, shells, and rotating troops day and night along one narrow mud road—the \"Sacred Way\"—Pétain kept Verdun alive for ten brutal months. Falkenhayn’s plan misfired: Germany suffered roughly 337,000 casualties alongside 377,000 French, gaining barely any ground.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> In February <strong>1916</strong>, German chief Erich von <strong>Falkenhayn</strong> opened the <strong>Battle of Verdun</strong> on a grim attrition strategy: \"bleed France white.\" Verdun was a proud French fort ring faced by German guns on three sides. Falkenhayn knew French honour would pull every spare brigade into his kill zone.</p><p><span class=\"para-ref\">[1.2]</span> General Philippe <strong>Pétain</strong> rallied French troops crying \"They shall not pass!\" Trucking food, shells, and fresh units day and night up one narrow supply track known as the \"Sacred Way,\" Pétain held Verdun ten long months. Falkenhayn’s bet failed: Germany lost 337,000 men alongside 377,000 French for scant earth.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> In February <strong>1916</strong>, German chief Erich von <strong>Falkenhayn</strong> opened the <strong>Battle of Verdun</strong> on a grim attrition strategy: \"bleed France white.\" Verdun was a proud French fort ring faced by German guns on three sides. Falkenhayn knew French honour would pull every spare brigade into his kill zone.</p><p><span class=\"para-ref\">[1.2]</span> General Philippe <strong>Pétain</strong> rallied French troops crying \"They shall not pass!\" Trucking food, shells, and fresh units day and night up one narrow supply track known as the \"Sacred Way,\" Pétain held Verdun ten long months. Falkenhayn’s bet failed: Germany lost 337,000 men alongside 377,000 French for scant earth.</p>",
           "level_4": "German commander Falkenhayn attacked historic Verdun to \"bleed France white\", yet General Pétain’s rotating supply line along the Sacred Way held out at a combined cost of over 700,000 casualties.",
           "prose_hash": "e7a5bad91c",
           "image": "/images/aqa_conflict_ww1/l07_b1_verdun_fort_douaumont_1916.jpg",
@@ -9454,8 +9460,8 @@ export default {
           "question": "Why did the British army suffer 57,470 casualties on 1 July 1916 at the Somme?",
           "questionHeading": "Why did the British army suffer 57,470 casualties on 1 July 1916 at the Somme?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> To relieve desperate French defenders at Verdun and try to break German lines, British commander <strong>General Haig</strong> launched the <strong>Battle of the Somme</strong> on <strong>1 July</strong> 1916. For seven days, 1.5 million British shells pounded German trenches. Haig confidently expected Kitchener’s enthusiastic civilian volunteers—including local \"Pals Battalions\"—to walk across no man’s land unopposed.</p>\n<p><span class=\"para-ref\">[2.2]</span> Tragically, a third of the shells were duds, failing to cut thick barbed wire or smash German dugouts forty feet below chalk. When artillery lifted at 7:30 a.m., German machine-gunners climbed up and mowed down walking waves weighed down by 66-pound packs. Britain suffered 57,470 casualties—including 19,240 dead—on that single bloodiest day.</p>",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> To relieve desperate French defenders at Verdun and try to break German lines, British commander <strong>General Haig</strong> launched the <strong>Battle of the Somme</strong> on <strong>1 July</strong> 1916. For seven days, 1.5 million British shells pounded German trenches. Haig confidently expected Kitchener’s enthusiastic civilian volunteers—including local \"Pals Battalions\"—to walk across no man’s land unopposed.</p>\n<p><span class=\"para-ref\">[2.2]</span> Tragically, a third of the shells were duds, failing to cut thick barbed wire or smash German dugouts forty feet below chalk. When artillery lifted at 7:30 a.m., German machine-gunners climbed up and mowed down walking waves weighed down by 66-pound packs. Britain suffered 57,470 casualties—including 19,240 dead—on that single bloodiest day.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> To ease pressure on Verdun and crack German lines, British chief <strong>General Haig</strong> launched the <strong>Battle of the Somme</strong> on <strong>1 July</strong> 1916. For seven days, 1.5 million British shells blasted German earth. Haig trusted volunteer units like town \"Pals Battalions\" could walk across no man’s land cleanly.</p><p><span class=\"para-ref\">[2.2]</span> Sadly, a third of British shells stayed duds, missing thick wire and forty-foot German chalk dugouts. When shells stopped at 7:30 a.m., German gunners climbed up and mowed walking rows carrying 66-pound packs. Britain took 57,470 hits with 19,240 dead on that bloodiest single day.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> To ease pressure on Verdun and crack German lines, British chief <strong>General Haig</strong> launched the <strong>Battle of the Somme</strong> on <strong>1 July</strong> 1916. For seven days, 1.5 million British shells blasted German earth. Haig trusted volunteer units like town \"Pals Battalions\" could walk across no man’s land cleanly.</p><p><span class=\"para-ref\">[2.2]</span> Sadly, a third of British shells stayed duds, missing thick wire and forty-foot German chalk dugouts. When shells stopped at 7:30 a.m., German gunners climbed up and mowed walking rows carrying 66-pound packs. Britain took 57,470 hits with 19,240 dead on that bloodiest single day.</p>",
           "level_4": "General Haig’s week-long barrage failed to cut thick German wire or crush deep chalk dugouts, leaving heavily laden British volunteers easy targets for German machine guns on 1 July 1916.",
           "prose_hash": "d9022517d3",
           "image": "/images/aqa_conflict_ww1/l07_b2_somme_hawthorn_ridge_1916.jpg",
@@ -9473,8 +9479,8 @@ export default {
           "question": "Why do historians disagree over General Haig’s leadership at the Somme?",
           "questionHeading": "Why do historians disagree over General Haig’s leadership at the Somme?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Fighting at the Somme dragged into November snow, sparking fierce <strong>tactical debates</strong> ever since. Critics condemn Haig as inflexible, noting Britain lost 420,000 casualties—and France 200,000—for seven miles of churned mud, while whole northern British towns mourned wiped-out Pals Battalions.</p>\n<p><span class=\"para-ref\">[3.2]</span> Defenders reply that Haig had no easy options. Britain’s attack saved France from collapse at Verdun and cost Germany roughly 465,000 veteran casualties. It also forced Haig’s commanders to adapt, introducing creeping barrages, light machine guns, and Mark I tanks by September 1916.</p>",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Fighting at the Somme dragged into November snow, sparking fierce <strong>tactical debates</strong> ever since. Critics condemn Haig as inflexible, noting Britain lost 420,000 casualties—and France 200,000—for seven miles of churned mud, while whole northern British towns mourned wiped-out Pals Battalions.</p>\n<p><span class=\"para-ref\">[3.2]</span> Defenders reply that Haig had no easy options. Britain’s attack saved France from collapse at Verdun and cost Germany roughly 465,000 veteran casualties. It also forced Haig’s commanders to adapt, introducing creeping barrages, light machine guns, and Mark I tanks by September 1916.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Fighting at the Somme lasted into November snow, stirring sharp <strong>tactical debates</strong> ever since. Critics slam Haig as blind and stubborn, pointing out Britain lost 420,000 casualties plus 200,000 French for seven miles of craters while northern UK towns lost whole street-fuls of Pals.</p><p><span class=\"para-ref\">[3.2]</span> Defenders note Haig held few safe paths. Britain’s push saved Verdun from collapse and cost Germany 465,000 veteran soldiers. It also taught Haig’s staff sharp lessons, bringing creeping barrages, light machine guns, and Mark I tanks into battle by September 1916.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Fighting at the Somme lasted into November snow, stirring sharp <strong>tactical debates</strong> ever since. Critics slam Haig as blind and stubborn, pointing out Britain lost 420,000 casualties plus 200,000 French for seven miles of craters while northern UK towns lost whole street-fuls of Pals.</p><p><span class=\"para-ref\">[3.2]</span> Defenders note Haig held few safe paths. Britain’s push saved Verdun from collapse and cost Germany 465,000 veteran soldiers. It also taught Haig’s staff sharp lessons, bringing creeping barrages, light machine guns, and Mark I tanks into battle by September 1916.</p>",
           "level_4": "Critics argue Haig wasted 420,000 British casualties for seven miles of mud using rigid tactics, while defenders argue the Somme saved Verdun, taught creeping-barrage tactics, and shattered Germany’s veteran army.",
           "prose_hash": "b91834ed05",
           "concept_widget": {
@@ -9504,7 +9510,7 @@ export default {
             },
             "title": "Was General Haig Inflexible or Adapting Under Pressure?",
             "placement": "post_stage_5",
-            "prose_hash": "e7c8fecf3e4b"
+            "prose_hash": "2661aca8df92"
           }
         },
         {
@@ -9560,7 +9566,7 @@ export default {
           "trigger": "German Assault on Verdun (February 1916), testing Falkenhayn’s attrition gamble.",
           "desc": "Battle of Verdun (1916) • Falkenhayn • Pétain • Voie Sacrée • 700,000 casualties",
           "connective": "Drained both French and German armies equally and forced Britain to strike early at the Somme.",
-          "prose_hash": "e7a5bad91c",
+          "prose_hash": "5a5d3a081b",
           "heading": "Why did Germany attack Verdun in February 1916, and how did France hold out?"
         },
         {
@@ -9576,7 +9582,7 @@ export default {
           "trigger": "1 July 1916 Assault, suffering 57,470 British casualties in a single day.",
           "desc": "Battle of the Somme (1916) • General Haig • 1 July casualties • uncut barbed wire",
           "connective": "Exposed deadly flaws in British artillery planning and inexperienced volunteer tactics.",
-          "prose_hash": "d9022517d3",
+          "prose_hash": "26f28f5ae8",
           "heading": "Why did the British army suffer 57,470 casualties on 1 July 1916 at the Somme?"
         },
         {
@@ -9592,7 +9598,7 @@ export default {
           "trigger": "Somme Attrition Debate, weighing 420,000 British losses against German exhaustion.",
           "desc": "tactical debates • creeping barrage • German army bled • Lions led by Donkeys",
           "connective": "Left historians bitterly divided over whether Haig was a callous butcher or a learning commander.",
-          "prose_hash": "b91834ed05",
+          "prose_hash": "8388a9dafe",
           "heading": "Why do historians disagree over General Haig’s leadership at the Somme?"
         },
         {
@@ -9643,7 +9649,7 @@ export default {
             "desc": "Battle of Verdun (1916) • Falkenhayn • Pétain • Voie Sacrée • 700,000 casualties",
             "connective": "Drained both French and German armies equally and forced Britain to strike early at the Somme.",
             "question": "Why did Germany attack Verdun in February 1916, and how did France hold out?",
-            "prose_hash": "e7a5bad91c"
+            "prose_hash": "5a5d3a081b"
           },
           {
             "step": 2,
@@ -9656,7 +9662,7 @@ export default {
             "desc": "Battle of the Somme (1916) • General Haig • 1 July casualties • uncut barbed wire",
             "connective": "Exposed deadly flaws in British artillery planning and inexperienced volunteer tactics.",
             "question": "Why did the British army suffer 57,470 casualties on 1 July 1916 at the Somme?",
-            "prose_hash": "d9022517d3"
+            "prose_hash": "26f28f5ae8"
           },
           {
             "step": 3,
@@ -9669,7 +9675,7 @@ export default {
             "desc": "tactical debates • creeping barrage • German army bled • Lions led by Donkeys",
             "connective": "Left historians bitterly divided over whether Haig was a callous butcher or a learning commander.",
             "question": "Why do historians disagree over General Haig’s leadership at the Somme?",
-            "prose_hash": "b91834ed05"
+            "prose_hash": "8388a9dafe"
           },
           {
             "step": 4,
@@ -9926,7 +9932,7 @@ export default {
           {
             "stage": 3,
             "question": "How did belts of barbed wire help defending trench crews?",
-            "answer": "Slowed advancing soldiers into easy targets",
+            "answer": "Tangled walkers into slow targets",
             "explanation": "Thick wire forced attackers to bunch up under enemy fire."
           },
           {
@@ -9940,14 +9946,14 @@ export default {
             "stage": 3,
             "tier": "schema",
             "question": "Why did military leaders shift from rapid breakthrough plans to wearing down enemy resources?",
-            "answer": "Barbed wire, rapid machine-gun fire, and snapped communications made infantry assaults fail repeatedly",
+            "answer": "Barbed wire, rapid machine guns, and snapped phone wires kept breaking infantry attacks",
             "explanation": "Defensive firepower consistently beat infantry assaults, pushing commanders into a brutal war of attrition."
           },
           {
             "stage": 4,
             "tier": "schema",
             "question": "Why did improved artillery coordination and massed armour eventually break deadlock better than chemical attacks?",
-            "answer": "Creeping barrages and combined tanks suppressed defenders, whereas wind and masks blunted gas",
+            "answer": "Creeping barrages and massed Cambrai tanks beat gas weakened by wind and masks",
             "explanation": "Gas proved unpredictable once masks arrived, whereas synchronised shells, tanks, and aircraft broke trench defences."
           }
         ]
@@ -10009,13 +10015,13 @@ export default {
           "question": "How did German pressure on an ancient French fortress ring shape Britain's July 1916 offensive?",
           "q": "How did German pressure on an ancient French fortress ring shape Britain's July 1916 offensive?",
           "options": [
-            "Britain attacked along the Somme to relieve exhausted French defenders fighting at Verdun",
+            "Britain attacked at the Somme to ease German pressure crushing Verdun",
             "British commanders abandoned northern France and sent Pals Battalions south into Verdun tunnels",
             "German forces captured the Sacred Way road, forcing Britain to delay attacking until autumn",
             "French generals halted British shell production so Verdun could receive every heavy artillery piece"
           ],
-          "answer": "Britain attacked along the Somme to relieve exhausted French defenders fighting at Verdun",
-          "a": "Britain attacked along the Somme to relieve exhausted French defenders fighting at Verdun",
+          "answer": "Britain attacked at the Somme to ease German pressure crushing Verdun",
+          "a": "Britain attacked at the Somme to ease German pressure crushing Verdun",
           "explanation": "French manpower losses at Verdun forced Britain to take the lead at the Somme earlier than planned."
         },
         {
@@ -10039,13 +10045,13 @@ export default {
           "question": "Why did Britain’s seven-day bombardment fail to clear German defences before 1 July?",
           "q": "Why did Britain’s seven-day bombardment fail to clear German defences before 1 July?",
           "options": [
-            "Many shells were duds and failed to cut wire or smash deep dugouts",
+            "A third of shells stayed duds, missing thick wire and deep chalk dugouts",
             "Guns fired backwards",
             "Germany had evacuated the Somme",
             "Heavy rain put shells out"
           ],
-          "answer": "Many shells were duds and failed to cut wire or smash deep dugouts",
-          "a": "Many shells were duds and failed to cut wire or smash deep dugouts",
+          "answer": "A third of shells stayed duds, missing thick wire and deep chalk dugouts",
+          "a": "A third of shells stayed duds, missing thick wire and deep chalk dugouts",
           "explanation": "Uncut barbed wire and forty-foot chalk dugouts left defenders intact."
         },
         {
@@ -10862,7 +10868,8 @@ export default {
             "summary": "Any commander faced defensive machine-gun deadlock."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_8",
@@ -10877,9 +10884,9 @@ export default {
       "prefix": "KT 2.4",
       "thematic_strand": "Wider Global War & War at Sea",
       "title": "KT 2.4: The Wider War: Gallipoli (1915), Other Fronts & the War at Sea (1914–1917)",
-      "enquiry": "Why did Britain fail at Gallipoli in 1915, and why did the War at Sea prove decisive?",
-      "enquiryQuestion": "Why did Britain fail at Gallipoli in 1915, and why did the War at Sea prove decisive?",
-      "enquiry_question": "Why did Britain fail at Gallipoli in 1915, and why did the War at Sea prove decisive?",
+      "enquiry": "Why did Gallipoli fail in 1915, and why did sea power prove decisive?",
+      "enquiryQuestion": "Why did Gallipoli fail in 1915, and why did sea power prove decisive?",
+      "enquiry_question": "Why did Gallipoli fail in 1915, and why did sea power prove decisive?",
       "specification_anchor": "2.4 The Wider War: The Gallipoli Campaign (1915): aims, ANZAC landings, Turkish resistance under Mustafa Kemal, and withdrawal; The war on other fronts (Eastern Front, Middle East, Africa) and the global struggle for supplies; The War at Sea: the British naval blockade, Battle of Jutland (1916), German U-boat campaign, Lusitania (1915), unrestricted submarine warfare, and convoys.",
       "card_image": "/images/aqa_conflict_ww1/l08_banner_anzac_cove_1915.jpg",
       "card_position": "center center",
@@ -10946,8 +10953,8 @@ export default {
           "question": "Why were Britain’s blockade and the Battle of Jutland (1916) so decisive?",
           "questionHeading": "Why were Britain’s blockade and the Battle of Jutland (1916) so decisive?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> In the <strong>War at Sea</strong>, dreadnoughts barely fought—yet sea power decided survival. From August 1914, Britain imposed a suffocating <strong>British naval blockade</strong> across the North Sea, blocking imports of food, nitrates for shells, oil, and rubber into Germany. Shortages hit German civilians hard by 1916.</p>\n<p><span class=\"para-ref\">[3.2]</span> To break the stranglehold, Germany’s High Seas Fleet sailed out for the war’s only giant battleship clash: the <strong>Battle of Jutland (1916)</strong>. German gunners sank fourteen British ships—including three battlecruisers—against eleven German losses. Yet Admiral Jellicoe’s Grand Fleet twice forced Germany to retreat. Never risking its capital ships again, Germany’s fleet stayed rusting in port while Britain’s blockade tightened.</p>",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> In the <strong>War at Sea</strong>, dreadnoughts barely fought—yet sea power decided survival. From August 1914, Britain imposed a suffocating <strong>British naval blockade</strong> across the North Sea, blocking imports of food, nitrates for shells, oil, and rubber into Germany. Shortages hit German civilians hard by 1916.</p>\n<p><span class=\"para-ref\">[3.2]</span> To break the stranglehold, Germany’s High Seas Fleet sailed out for the war’s only giant battleship clash: the <strong>Battle of Jutland (1916)</strong>. German gunners sank fourteen British ships—including three battlecruisers—against eleven German losses. Yet Admiral Jellicoe’s Grand Fleet twice forced Germany to retreat. Never risking its capital ships again, Germany’s fleet stayed rusting in port while Britain’s blockade tightened.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> In the <strong>War at Sea</strong>, big battleships rarely fought, yet sea power settled the war. From August 1914, the <strong>British naval blockade</strong> shut North Sea lanes, cutting German food, nitrates for shells, oil, and rubber. Harsh hunger hit German towns deeply by 1916.</p><p><span class=\"para-ref\">[3.2]</span> Seeking to break Britain’s grip, Germany’s fleet sailed out for 1916’s lone big ship duel: the <strong>Battle of Jutland (1916)</strong>. German gunners sank fourteen British ships including three battlecruisers for eleven losses. Yet Admiral Jellicoe’s Grand Fleet drove Germany back to port for good while tightening Britain’s stranglehold.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> In the <strong>War at Sea</strong>, big battleships rarely fought, yet sea power settled the war. From August 1914, the <strong>British naval blockade</strong> shut North Sea lanes, cutting German food, nitrates for shells, oil, and rubber. Harsh hunger hit German towns deeply by 1916.</p><p><span class=\"para-ref\">[3.2]</span> Seeking to break Britain’s grip, Germany’s fleet sailed out for 1916’s lone big ship duel: the <strong>Battle of Jutland (1916)</strong>. German gunners sank fourteen British ships including three battlecruisers for eleven losses. Yet Admiral Jellicoe’s Grand Fleet drove Germany back to port for good while tightening Britain’s stranglehold.</p>",
           "level_4": "Although Britain lost more ships at the 1916 Battle of Jutland, Germany’s High Seas Fleet retreated to port and never sailed again, leaving Britain’s naval blockade free to starve Germany.",
           "prose_hash": "f367212dbb",
           "image": "/images/aqa_conflict_ww1/l08_b4_battle_of_jutland_1916.jpg",
@@ -11062,7 +11069,7 @@ export default {
           "trigger": "North Sea Blockade & Battle of Jutland (May–June 1916).",
           "desc": "War at Sea • British naval blockade • Battle of Jutland (1916) • German fleet bottled up",
           "connective": "Left Britain in unbroken control of world oceans while slow starvation hit Germany.",
-          "prose_hash": "f367212dbb",
+          "prose_hash": "e080e016ab",
           "heading": "Why were Britain’s blockade and the Battle of Jutland (1916) so decisive?"
         },
         {
@@ -11139,7 +11146,7 @@ export default {
             "desc": "War at Sea • British naval blockade • Battle of Jutland (1916) • German fleet bottled up",
             "connective": "Left Britain in unbroken control of world oceans while slow starvation hit Germany.",
             "question": "Why were Britain’s blockade and the Battle of Jutland (1916) so decisive?",
-            "prose_hash": "f367212dbb"
+            "prose_hash": "e080e016ab"
           },
           {
             "step": 4,
@@ -11396,14 +11403,14 @@ export default {
           {
             "stage": 2,
             "question": "Why did Britain’s seven-day bombardment fail to clear German defences before 1 July?",
-            "answer": "Many shells were duds and failed to cut wire or smash deep dugouts",
+            "answer": "A third of shells stayed duds, missing thick wire and deep chalk dugouts",
             "explanation": "Uncut barbed wire and forty-foot chalk dugouts left defenders intact."
           },
           {
             "stage": 1,
             "tier": "schema",
             "question": "How did German pressure on an ancient French fortress ring shape Britain's July 1916 offensive?",
-            "answer": "Britain attacked along the Somme to relieve exhausted French defenders fighting at Verdun",
+            "answer": "Britain attacked at the Somme to ease German pressure crushing Verdun",
             "explanation": "French manpower losses at Verdun forced Britain to take the lead at the Somme earlier than planned."
           },
           {
@@ -11584,13 +11591,13 @@ export default {
           "question": "Why can Britain claim strategic victory at Jutland despite losing 14 ships to Germany’s 11?",
           "q": "Why can Britain claim strategic victory at Jutland despite losing 14 ships to Germany’s 11?",
           "options": [
-            "Germany’s High Seas Fleet retreated and never risked battle again",
+            "Admiral Jellicoe’s Grand Fleet drove Germany back to port while tightening Britain’s blockade",
             "Britain captured Berlin by sea",
             "All German U-boats surrendered",
             "Germany lost all 17 dreadnoughts"
           ],
-          "answer": "Germany’s High Seas Fleet retreated and never risked battle again",
-          "a": "Germany’s High Seas Fleet retreated and never risked battle again",
+          "answer": "Admiral Jellicoe’s Grand Fleet drove Germany back to port while tightening Britain’s blockade",
+          "a": "Admiral Jellicoe’s Grand Fleet drove Germany back to port while tightening Britain’s blockade",
           "explanation": "Britain’s blockade stayed unbroken for the rest of the war."
         },
         {
@@ -12368,7 +12375,8 @@ export default {
             "summary": "Failed to aid Russia and left Ottoman forces fighting till 1918."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_9",
@@ -12383,9 +12391,9 @@ export default {
       "prefix": "KT 3.1",
       "thematic_strand": "1917–1918 Turning Points & Allied Victory",
       "title": "KT 3.1: Changes in the Allied Forces: Bolshevik Revolution, Brest-Litovsk & US Entry (1917–1918)",
-      "enquiry": "How did Russia’s withdrawal and the entry of the USA transform the balance of the war in 1917–1918?",
-      "enquiryQuestion": "How did Russia’s withdrawal and the entry of the USA transform the balance of the war in 1917–1918?",
-      "enquiry_question": "How did Russia’s withdrawal and the entry of the USA transform the balance of the war in 1917–1918?",
+      "enquiry": "How did Russia’s exit and US entry transform the war in 1917–1918?",
+      "enquiryQuestion": "How did Russia’s exit and US entry transform the war in 1917–1918?",
+      "enquiry_question": "How did Russia’s exit and US entry transform the war in 1917–1918?",
       "specification_anchor": "3.1 Changes in the Allied Forces: Consequences of the Bolshevik Revolution (November 1917) and Russia’s withdrawal via the Treaty of Brest-Litovsk (March 1918); Reasons for the entry of the USA (April 1917): unrestricted submarine warfare and the Zimmermann Telegram; Impact of US entry: Woodrow Wilson, fresh manpower, finance, industrial supplies, and Allied morale.",
       "card_image": "/images/aqa_conflict_ww1/l09_banner_us_doughboys_france_1918.jpg",
       "card_position": "center center",
@@ -13837,7 +13845,8 @@ export default {
             "summary": "Convinced Allies—and Germans—that Germany could not outlast the West."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_10",
@@ -13883,8 +13892,8 @@ export default {
           "question": "Why did General Ludendorff launch the German Spring Offensive in March 1918?",
           "questionHeading": "Why did General Ludendorff launch the German Spring Offensive in March 1918?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> By March 1918, Germany’s top commander General Erich <strong>Ludendorff</strong> faced a stark truth: Germany was starving under Britain’s blockade, Austria-Hungary was crumbling, and American troops were landing daily in France. Yet Russia’s collapse at Brest-Litovsk had given Berlin one final gift—over fifty battle-ready divisions freed from the <strong>Eastern Front</strong>.</p>\n<p><span class=\"para-ref\">[1.2]</span> Moving swiftly, Ludendorff assembled nearly two million men using troops freed from the east for his <strong>Spring Offensive</strong> (March–July 1918). He aimed to drive a wedge between British and French forces on the Somme and push Britain toward Channel ports before American numbers crushed Germany.</p>",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> By March 1918, Germany’s top commander General Erich <strong>Ludendorff</strong> faced a stark truth: Germany was starving under Britain’s blockade, Austria-Hungary was crumbling, and American troops were landing daily in France. Yet Russia’s collapse at Brest-Litovsk had given Berlin one final gift—over fifty battle-ready divisions freed from the <strong>Eastern Front</strong>.</p>\n<p><span class=\"para-ref\">[1.2]</span> Moving swiftly, Ludendorff assembled nearly two million men using troops freed from the east for his <strong>Spring Offensive</strong> (March–July 1918). He aimed to drive a wedge between British and French forces on the Somme and push Britain toward Channel ports before American numbers crushed Germany.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> By March 1918, German war chief General Erich <strong>Ludendorff</strong> saw stark danger: civilians starved under Britain’s blockade, Austria-Hungary cracked, and fresh US troops landed daily in France. Russia’s Brest-Litovsk exit handed Berlin one final chance—over fifty veteran divisions freed from the <strong>Eastern Front</strong>.</p><p><span class=\"para-ref\">[1.2]</span> Moving fast, Ludendorff grouped almost two million men using troops freed from the east for his <strong>Spring Offensive</strong> (March–July 1918). He aimed to split British and French lines along the Somme and drive Britain toward Channel ports before American numbers won.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> By March 1918, German war chief General Erich <strong>Ludendorff</strong> saw stark danger: civilians starved under Britain’s blockade, Austria-Hungary cracked, and fresh US troops landed daily in France. Russia’s Brest-Litovsk exit handed Berlin one final chance—over fifty veteran divisions freed from the <strong>Eastern Front</strong>.</p><p><span class=\"para-ref\">[1.2]</span> Moving fast, Ludendorff grouped almost two million men using troops freed from the east for his <strong>Spring Offensive</strong> (March–July 1918). He aimed to split British and French lines along the Somme and drive Britain toward Channel ports before American numbers won.</p>",
           "level_4": "Using over fifty divisions freed from the Eastern Front by Brest-Litovsk, General Ludendorff launched the March 1918 Spring Offensive to split British and French armies before two million US troops arrived.",
           "prose_hash": "ac02023130",
           "image": "/images/aqa_conflict_ww1/ki_erich_ludendorff.jpg",
@@ -13902,8 +13911,8 @@ export default {
           "question": "How did stormtrooper tactics achieve breakthroughs in Operation Michael?",
           "questionHeading": "How did stormtrooper tactics achieve breakthroughs in Operation Michael?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> At dawn on 21 March 1918, Ludendorff opened <strong>Operation Michael</strong> with brilliant new <strong>stormtrooper tactics</strong>. Instead of week-long bombardments that warned defenders, German guns unleashed a sudden five-hour hurricane storm of high explosive, smoke, and gas onto British trenches shrouded in thick spring fog.</p>\n<p><span class=\"para-ref\">[2.2]</span> Behind the smoke crept elite <strong>stormtrooper</strong> squads carrying flamethrowers, light machine guns, and grenades. Slipping around strongpoints, they cut phone lines and overran artillery guns from behind. Within days, these initial breakthroughs carried Germans forty miles toward Amiens, bringing Paris under shellfire.</p>",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> At dawn on 21 March 1918, Ludendorff opened <strong>Operation Michael</strong> with brilliant new <strong>stormtrooper tactics</strong>. Instead of week-long bombardments that warned defenders, German guns unleashed a sudden five-hour hurricane storm of high explosive, smoke, and gas onto British trenches shrouded in thick spring fog.</p>\n<p><span class=\"para-ref\">[2.2]</span> Behind the smoke crept elite <strong>stormtrooper</strong> squads carrying flamethrowers, light machine guns, and grenades. Slipping around strongpoints, they cut phone lines and overran artillery guns from behind. Within days, these initial breakthroughs carried Germans forty miles toward Amiens, bringing Paris under shellfire.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> At dawn on 21 March 1918, Ludendorff opened <strong>Operation Michael</strong> with sharp <strong>stormtrooper tactics</strong>. Rather than slow week-long shelling that warned foes, German batteries fired a sudden five-hour hurricane blast of gas, smoke, and high shells onto British trenches hidden in thick spring mist.</p><p><span class=\"para-ref\">[2.2]</span> Behind smoke crept elite <strong>stormtrooper</strong> squads carrying flame gear, light guns, and hand bombs. Slipping past hard posts, they cut wires and took rear guns quickly. Initial breakthroughs drove Germans forty miles near Amiens, bringing Paris inside heavy gun range.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> At dawn on 21 March 1918, Ludendorff opened <strong>Operation Michael</strong> with sharp <strong>stormtrooper tactics</strong>. Rather than slow week-long shelling that warned foes, German batteries fired a sudden five-hour hurricane blast of gas, smoke, and high shells onto British trenches hidden in thick spring mist.</p><p><span class=\"para-ref\">[2.2]</span> Behind smoke crept elite <strong>stormtrooper</strong> squads carrying flame gear, light guns, and hand bombs. Slipping past hard posts, they cut wires and took rear guns quickly. Initial breakthroughs drove Germans forty miles near Amiens, bringing Paris inside heavy gun range.</p>",
           "level_4": "After a short five-hour hurricane barrage, lightly armed German stormtrooper squads used morning fog to bypass strongpoints and hit rear headquarters, advancing forty miles across Operation Michael’s Somme front.",
           "prose_hash": "7ce9652cee",
           "image": "/images/aqa_conflict_ww1/l10_b2_operation_michael_1918.jpg",
@@ -13969,8 +13978,8 @@ export default {
           "question": "How did 1918 casualties weaken Germany while uniting Allied command under Foch?",
           "questionHeading": "How did 1918 casualties weaken Germany while uniting Allied command under Foch?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Fighting outside deep trenches proved terribly expensive for Germany. Because elite stormtroopers led every assault in the open, they absorbed the worst machine-gun and air-bombing losses. Between March and July 1918, Germany suffered roughly 800,000 <strong>heavy German casualties</strong>—wiping out its bravest veteran troops and leaving tired teenagers and elderly reservists to hold stretched new lines.</p>\n<p><span class=\"para-ref\">[4.2]</span> Meanwhile, the emergency shocked Britain and France into fixing their biggest weakness: divided command. On 26 March at Doullens, British, French, and US leaders appointed French Marshal Ferdinand Foch as Allied Supreme Commander. As Haig rallied British troops with his \"Backs to the Wall\" order, fresh American divisions arrived to reinforce French lines.</p>",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Fighting outside deep trenches proved terribly expensive for Germany. Because elite stormtroopers led every assault in the open, they absorbed the worst machine-gun and air-bombing losses. Between March and July 1918, Germany suffered roughly 800,000 <strong>heavy German casualties</strong>—wiping out its bravest veteran troops and leaving tired teenagers and elderly reservists to hold stretched new lines.</p>\n<p><span class=\"para-ref\">[4.2]</span> Meanwhile, the emergency shocked Britain and France into fixing their biggest weakness: divided command. On 26 March at Doullens, British, French, and US leaders appointed French Marshal Ferdinand Foch as Allied Supreme Commander. As Haig rallied British troops with his \"Backs to the Wall\" order, fresh American divisions arrived to reinforce French lines.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Open fighting outside deep bunkers cost Germany grim losses. Leading every push in open fields, crack stormtroopers took terrible machine-gun and plane strikes. From March to July 1918, Germany lost 800,000 <strong>heavy German casualties</strong>, leaving tired boys and old reservists holding stretched lines.</p><p><span class=\"para-ref\">[4.2]</span> Meanwhile, panic pushed Britain and France to fix split command. On 26 March at Doullens, Allies named French Marshal Ferdinand Foch Supreme Chief. As Haig issued his stirring \"Backs to the Wall\" order, fresh US troops filled broken sectors smoothly.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Open fighting outside deep bunkers cost Germany grim losses. Leading every push in open fields, crack stormtroopers took terrible machine-gun and plane strikes. From March to July 1918, Germany lost 800,000 <strong>heavy German casualties</strong>, leaving tired boys and old reservists holding stretched lines.</p><p><span class=\"para-ref\">[4.2]</span> Meanwhile, panic pushed Britain and France to fix split command. On 26 March at Doullens, Allies named French Marshal Ferdinand Foch Supreme Chief. As Haig issued his stirring \"Backs to the Wall\" order, fresh US troops filled broken sectors smoothly.</p>",
           "level_4": "Germany suffered roughly 800,000 casualties—losing its finest trained stormtroopers and leaving raw teenage recruits behind—while Allied panic forced Britain, France, and the USA to unite under Marshal Foch.",
           "prose_hash": "6bbb979c63"
         },
@@ -14008,7 +14017,7 @@ export default {
           "trigger": "Transfer of 50+ Eastern Front Divisions, creating Germany’s final offensive.",
           "desc": "Ludendorff • Spring Offensive • troops freed from the Eastern Front • beat US arrival",
           "connective": "Launched Germany’s all-or-nothing blow before summer American reinforcements arrived.",
-          "prose_hash": "ac02023130",
+          "prose_hash": "bdf5f2e99d",
           "heading": "Why did General Ludendorff launch the German Spring Offensive in March 1918?"
         },
         {
@@ -14024,7 +14033,7 @@ export default {
           "trigger": "Operation Michael (21 March 1918), shattering three years of trench deadlock.",
           "desc": "Operation Michael • stormtrooper tactics • initial breakthroughs • 40-mile advance",
           "connective": "Restored open warfare across northern France for the first time since 1914.",
-          "prose_hash": "7ce9652cee",
+          "prose_hash": "a2f57d568b",
           "heading": "How did stormtrooper tactics achieve breakthroughs in Operation Michael?"
         },
         {
@@ -14056,7 +14065,7 @@ export default {
           "trigger": "Appointment of Marshal Ferdinand Foch (March 1918), uniting Allied command.",
           "desc": "heavy German casualties • 800,000 lost • Haig Backs to the Wall • Marshal Foch",
           "connective": "Turned Germany’s finest surviving assault troops into irreplaceable losses while Allies united.",
-          "prose_hash": "6bbb979c63",
+          "prose_hash": "c1c1cdc859",
           "heading": "How did 1918 casualties weaken Germany while uniting Allied command under Foch?"
         },
         {
@@ -14091,7 +14100,7 @@ export default {
             "desc": "Ludendorff • Spring Offensive • troops freed from the Eastern Front • beat US arrival",
             "connective": "Launched Germany’s all-or-nothing blow before summer American reinforcements arrived.",
             "question": "Why did General Ludendorff launch the German Spring Offensive in March 1918?",
-            "prose_hash": "ac02023130"
+            "prose_hash": "bdf5f2e99d"
           },
           {
             "step": 2,
@@ -14104,7 +14113,7 @@ export default {
             "desc": "Operation Michael • stormtrooper tactics • initial breakthroughs • 40-mile advance",
             "connective": "Restored open warfare across northern France for the first time since 1914.",
             "question": "How did stormtrooper tactics achieve breakthroughs in Operation Michael?",
-            "prose_hash": "7ce9652cee"
+            "prose_hash": "a2f57d568b"
           },
           {
             "step": 3,
@@ -14130,7 +14139,7 @@ export default {
             "desc": "heavy German casualties • 800,000 lost • Haig Backs to the Wall • Marshal Foch",
             "connective": "Turned Germany’s finest surviving assault troops into irreplaceable losses while Allies united.",
             "question": "How did 1918 casualties weaken Germany while uniting Allied command under Foch?",
-            "prose_hash": "6bbb979c63"
+            "prose_hash": "c1c1cdc859"
           },
           {
             "step": 5,
@@ -14450,13 +14459,13 @@ export default {
           "question": "What was Ludendorff’s strategic goal on the Somme sector?",
           "q": "What was Ludendorff’s strategic goal on the Somme sector?",
           "options": [
-            "Drive a wedge between British and French forces",
+            "Split British and French lines along the Somme",
             "March into Switzerland",
             "Capture Rome",
             "Defend Antwerp only"
           ],
-          "answer": "Drive a wedge between British and French forces",
-          "a": "Drive a wedge between British and French forces",
+          "answer": "Split British and French lines along the Somme",
+          "a": "Split British and French lines along the Somme",
           "explanation": "Separating British forces from French reserves aimed to force peace."
         },
         {
@@ -14495,13 +14504,13 @@ export default {
           "question": "How did German stormtrooper squads advance so rapidly in the morning fog?",
           "q": "How did German stormtrooper squads advance so rapidly in the morning fog?",
           "options": [
-            "Cut phone lines and overran artillery guns from behind",
+            "Slipped past hard posts, cut wires, and took rear guns",
             "Rode armoured horses",
             "Used 500 British tanks",
             "Marched slowly in straight lines"
           ],
-          "answer": "Cut phone lines and overran artillery guns from behind",
-          "a": "Cut phone lines and overran artillery guns from behind",
+          "answer": "Slipped past hard posts, cut wires, and took rear guns",
+          "a": "Slipped past hard posts, cut wires, and took rear guns",
           "explanation": "Small infiltration squads broke open three years of static trench lines."
         },
         {
@@ -14595,13 +14604,13 @@ export default {
           "question": "How did fighting outside trenches weaken Germany while forcing stronger Allied cooperation?",
           "q": "How did fighting outside trenches weaken Germany while forcing stronger Allied cooperation?",
           "options": [
-            "Germany suffered 800,000 casualties outside trenches while Britain and France fixed divided command",
+            "Germany lost 800,000 casualties in open fields while Allies fixed split command under Foch",
             "Deep trenches shielded stormtroopers from Allied bombing while Britain and France split command",
             "Elderly German reservists captured Amiens rail hubs after Haig refused unified Allied leadership",
             "German casualties remained tiny while American divisions refused to serve under French generals"
           ],
-          "answer": "Germany suffered 800,000 casualties outside trenches while Britain and France fixed divided command",
-          "a": "Germany suffered 800,000 casualties outside trenches while Britain and France fixed divided command",
+          "answer": "Germany lost 800,000 casualties in open fields while Allies fixed split command under Foch",
+          "a": "Germany lost 800,000 casualties in open fields while Allies fixed split command under Foch",
           "explanation": "Germany lost irreplaceable elite stormtroopers, whereas panic pushed the Allies to appoint Foch as Supreme Commander."
         },
         {
@@ -14640,13 +14649,13 @@ export default {
           "question": "Who replaced fallen veteran German stormtroopers by summer 1918?",
           "q": "Who replaced fallen veteran German stormtroopers by summer 1918?",
           "options": [
-            "Tired teenagers and elderly reservists",
+            "Tired boys and old reservists holding stretched lines",
             "Fresh American marines",
             "Spanish volunteers",
             "Ottoman cavalry"
           ],
-          "answer": "Tired teenagers and elderly reservists",
-          "a": "Tired teenagers and elderly reservists",
+          "answer": "Tired boys and old reservists holding stretched lines",
+          "a": "Tired boys and old reservists holding stretched lines",
           "explanation": "Germany could not replace its lost assault elite."
         },
         {
@@ -15334,7 +15343,8 @@ export default {
             "summary": "United Allied reserves smashed Germany at the Second Marne."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_11",
@@ -15380,8 +15390,8 @@ export default {
           "question": "Why did Ludendorff call Amiens (1918) “the black day of the German army”?",
           "questionHeading": "Why did Ludendorff call Amiens (1918) “the black day of the German army”?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Following the Second Marne, Supreme Allied Commander <strong>Marshal Ferdinand Foch</strong> established a unified Allied command with British leadership under <strong>Sir Douglas Haig</strong> and refused to let Germany recover. On 8 August 1918, Haig launched the surprise <strong>Battle of Amiens</strong>, spearheaded by crack Australian and Canadian corps alongside British and French troops.</p>\n<p><span class=\"para-ref\">[1.2]</span> Without any warning bombardment, 2,000 guns opened fire at 4:20 a.m. in morning mist as over 500 tanks rolled forward. By nightfall, Allied forces had advanced seven miles and captured 16,000 German soldiers—many surrendering in whole companies without fighting. General Ludendorff famously called 8 August \"the black day of the German army\".</p>",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Following the Second Marne, Supreme Allied Commander <strong>Marshal Ferdinand Foch</strong> established a unified Allied command with British leadership under <strong>Sir Douglas Haig</strong> and refused to let Germany recover. On 8 August 1918, Haig launched the surprise <strong>Battle of Amiens</strong>, spearheaded by crack Australian and Canadian corps alongside British and French troops.</p>\n<p><span class=\"para-ref\">[1.2]</span> Without any warning bombardment, 2,000 guns opened fire at 4:20 a.m. in morning mist as over 500 tanks rolled forward. By nightfall, Allied forces had advanced seven miles and captured 16,000 German soldiers—many surrendering in whole companies without fighting. General Ludendorff famously called 8 August \"the black day of the German army\".</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> After the Second Marne, Supreme Chief <strong>Marshal Ferdinand Foch</strong> led unified Allied forces with British leadership under <strong>Sir Douglas Haig</strong> to press Germany hard. On 8 August 1918, Haig struck in the surprise <strong>Battle of Amiens</strong> led by sharp Australian and Canadian corps beside British and French lines.</p><p><span class=\"para-ref\">[1.2]</span> Skipping warning fire completely, 2,000 guns roared at 4:20 a.m. in mist behind 500 rolling tanks. By night, Allies gained seven miles and took 16,000 prisoners—whole German units quitting flatly. Ludendorff famously called 8 August \"the black day of the German army.\"</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> After the Second Marne, Supreme Chief <strong>Marshal Ferdinand Foch</strong> led unified Allied forces with British leadership under <strong>Sir Douglas Haig</strong> to press Germany hard. On 8 August 1918, Haig struck in the surprise <strong>Battle of Amiens</strong> led by sharp Australian and Canadian corps beside British and French lines.</p><p><span class=\"para-ref\">[1.2]</span> Skipping warning fire completely, 2,000 guns roared at 4:20 a.m. in mist behind 500 rolling tanks. By night, Allies gained seven miles and took 16,000 prisoners—whole German units quitting flatly. Ludendorff famously called 8 August \"the black day of the German army.\"</p>",
           "level_4": "At the Battle of Amiens on 8 August 1918, Haig’s British, Canadian, and Australian forces launched a surprise attack under Foch’s unified plan, advancing seven miles in one day while 16,000 Germans surrendered.",
           "prose_hash": "e083a4d3d4",
           "image": "/images/aqa_conflict_ww1/ki_ferdinand_foch.jpg",
@@ -15399,8 +15409,8 @@ export default {
           "question": "How did combined-arms tactics and technology make Allied attacks succeed?",
           "questionHeading": "How did combined-arms tactics and technology make Allied attacks succeed?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Victory at Amiens was no lucky accident—it proved <strong>combined-arms</strong> warfare had finally matured. Instead of sending men walking blindly as on 1 July 1916, Allied planners synchronised four arms in tight harmony. Gunners used scientific sound-ranging to locate and silence German artillery silently at zero hour before rolling a precise <strong>creeping barrage</strong> forward.</p>\n<p><span class=\"para-ref\">[2.2]</span> Beside walking <strong>infantry</strong> platoons—now armed with portable Lewis machine guns and rifle grenades—improved Mark V <strong>tanks</strong> crushed wire while fast Whippet tanks raced ahead. Overhead, newly merged Royal Air Force (RAF) <strong>aircraft</strong> bombed retreats, spotted hidden anti-tank guns, and even dropped extra ammunition boxes by parachute.</p>",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Victory at Amiens was no lucky accident—it proved <strong>combined-arms</strong> warfare had finally matured. Instead of sending men walking blindly as on 1 July 1916, Allied planners synchronised four arms in tight harmony. Gunners used scientific sound-ranging to locate and silence German artillery silently at zero hour before rolling a precise <strong>creeping barrage</strong> forward.</p>\n<p><span class=\"para-ref\">[2.2]</span> Beside walking <strong>infantry</strong> platoons—now armed with portable Lewis machine guns and rifle grenades—improved Mark V <strong>tanks</strong> crushed wire while fast Whippet tanks raced ahead. Overhead, newly merged Royal Air Force (RAF) <strong>aircraft</strong> bombed retreats, spotted hidden anti-tank guns, and even dropped extra ammunition boxes by parachute.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Winning at Amiens was no lucky break; it showed mature <strong>combined-arms</strong> skill. Dropping 1916’s blind marches, Allied planners timed four forces cleanly. Gunners used scientific sound-checks to knock out hidden German batteries at zero hour before rolling a tight <strong>creeping barrage</strong> forward.</p><p><span class=\"para-ref\">[2.2]</span> Next to walking <strong>infantry</strong> carrying light Lewis guns and rifle grenades, Mark V <strong>tanks</strong> flattened barbed wire as fast Whippet tanks raced on. Overhead, newly formed Royal Air Force <strong>aircraft</strong> bombed retreating trucks, spotted anti-tank guns, and dropped spare ammo by chute.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Winning at Amiens was no lucky break; it showed mature <strong>combined-arms</strong> skill. Dropping 1916’s blind marches, Allied planners timed four forces cleanly. Gunners used scientific sound-checks to knock out hidden German batteries at zero hour before rolling a tight <strong>creeping barrage</strong> forward.</p><p><span class=\"para-ref\">[2.2]</span> Next to walking <strong>infantry</strong> carrying light Lewis guns and rifle grenades, Mark V <strong>tanks</strong> flattened barbed wire as fast Whippet tanks raced on. Overhead, newly formed Royal Air Force <strong>aircraft</strong> bombed retreating trucks, spotted anti-tank guns, and dropped spare ammo by chute.</p>",
           "level_4": "Instead of using weapons separately, 1918 Allied commanders synchronised sound-ranging creeping barrages, Whippet and Mark V tanks, low-flying RAF aircraft, and well-armed infantry platoons.",
           "prose_hash": "5bfceaf233",
           "concept_widget": {
@@ -15431,7 +15441,7 @@ export default {
             "eyebrow": "Combined-Arms Warfare",
             "title": "How Four Allied Arms Synchronised to Break Deadlock",
             "placement": "stage",
-            "prose_hash": "5bfceaf23323"
+            "prose_hash": "474bc5678064"
           }
         },
         {
@@ -15444,8 +15454,8 @@ export default {
           "question": "How did the Hundred Days Offensive break the mighty Hindenburg Line?",
           "questionHeading": "How did the Hundred Days Offensive break the mighty Hindenburg Line?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Rather than hammering one muddy field for months like 1917, Foch ordered rolling attacks across the whole front during the <strong>Hundred Days Offensive</strong> (August–November 1918). Whenever German resistance stiffened in one sector, Haig or Pershing paused there while another Allied army struck elsewhere—preventing exhausted German reserves from plugging every leak.</p>\n<p><span class=\"para-ref\">[3.2]</span> By late September, Allied troops faced Germany’s deepest concrete fortress belt: the Hindenburg Line, shielded by the steep St Quentin Canal. On 29 September, British Midlanders wearing lifebelts swam the canal under smoke and heavy fire alongside Australian and American divisions, <strong>breaking the Hindenburg Line</strong> cleanly. Further south, a million US soldiers battled through rugged Meuse-Argonne forests.</p>",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Rather than hammering one muddy field for months like 1917, Foch ordered rolling attacks across the whole front during the <strong>Hundred Days Offensive</strong> (August–November 1918). Whenever German resistance stiffened in one sector, Haig or Pershing paused there while another Allied army struck elsewhere—preventing exhausted German reserves from plugging every leak.</p>\n<p><span class=\"para-ref\">[3.2]</span> By late September, Allied troops faced Germany’s deepest concrete fortress belt: the Hindenburg Line, shielded by the steep St Quentin Canal. On 29 September, British Midlanders wearing lifebelts swam the canal under smoke and heavy fire alongside Australian and American divisions, <strong>breaking the Hindenburg Line</strong> cleanly. Further south, a million US soldiers battled through rugged Meuse-Argonne forests.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Rather than grinding at one muddy valley for months like 1917, Foch kept rolling strikes shifting during the <strong>Hundred Days Offensive</strong> (August–November 1918). When German defence stiffened on one line, Haig or Pershing paused there while another Allied army struck fresh—keeping tired foes off balance.</p><p><span class=\"para-ref\">[3.2]</span> Late in September, Allies hit Germany’s deep concrete Hindenburg Line behind the steep St Quentin Canal. On 29 September, British troops swam the canal in lifebelts under smoke beside Australian and US corps. They succeeded in <strong>breaking the Hindenburg Line</strong> cleanly as US doughboys fought through Meuse-Argonne woods.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Rather than grinding at one muddy valley for months like 1917, Foch kept rolling strikes shifting during the <strong>Hundred Days Offensive</strong> (August–November 1918). When German defence stiffened on one line, Haig or Pershing paused there while another Allied army struck fresh—keeping tired foes off balance.</p><p><span class=\"para-ref\">[3.2]</span> Late in September, Allies hit Germany’s deep concrete Hindenburg Line behind the steep St Quentin Canal. On 29 September, British troops swam the canal in lifebelts under smoke beside Australian and US corps. They succeeded in <strong>breaking the Hindenburg Line</strong> cleanly as US doughboys fought through Meuse-Argonne woods.</p>",
           "level_4": "During the Hundred Days Offensive, Foch launched staggered attacks along the entire front so German reserves could not rest, culminating in September 1918 when British, Australian, and US troops breached the fortified Hindenburg Line.",
           "prose_hash": "84b4dfbc93",
           "image": "/images/aqa_conflict_ww1/l11_b2_hindenburg_line_1918.jpg",
@@ -15463,8 +15473,8 @@ export default {
           "question": "Why could Allied logistics and labour outlast Germany’s war economy?",
           "questionHeading": "Why could Allied logistics and labour outlast Germany’s war economy?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Tactics alone could not win a hundred-day advance without vast industrial logistics. Behind advancing troops, Royal Engineers laid fresh narrow-gauge railways and bridged blown canals within hours. Thousands of petrol lorries—fuelled by American oil—kept shells, hot stew, and water flowing smoothly to the front.</p>\n<p><span class=\"para-ref\">[4.2]</span> Behind supply depots worked the British West Indies Regiment, Indian muleteers, and 140,000 Chinese Labour Corps workers unloading millions of shells at Channel docks. While Germany ran short of shell brass, lorry tyres, and horses, Allied factories buried German defences under unmatched industrial weight.</p>",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Tactics alone could not win a hundred-day advance without vast industrial logistics. Behind advancing troops, Royal Engineers laid fresh narrow-gauge railways and bridged blown canals within hours. Thousands of petrol lorries—fuelled by American oil—kept shells, hot stew, and water flowing smoothly to the front.</p>\n<p><span class=\"para-ref\">[4.2]</span> Behind supply depots worked the British West Indies Regiment, Indian muleteers, and 140,000 Chinese Labour Corps workers unloading millions of shells at Channel docks. While Germany ran short of shell brass, lorry tyres, and horses, Allied factories buried German defences under unmatched industrial weight.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Sharp tactics needed giant back-up logistics across hundred-day advances. Behind front units, Royal Engineers laid light rail lines and bridged blown canals within hours. Thousands of petrol lorries ran on US oil keeping fresh shells, hot stew, and water rolling smoothly forward.</p><p><span class=\"para-ref\">[4.2]</span> At coastal docks worked the British West Indies Regiment, Indian mule drivers, and 140,000 Chinese Labour Corps hands unloading millions of shells. While Germany lacked shell brass, rubber tyres, and healthy horses, Allied factories crushed German lines under huge material weight.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Sharp tactics needed giant back-up logistics across hundred-day advances. Behind front units, Royal Engineers laid light rail lines and bridged blown canals within hours. Thousands of petrol lorries ran on US oil keeping fresh shells, hot stew, and water rolling smoothly forward.</p><p><span class=\"para-ref\">[4.2]</span> At coastal docks worked the British West Indies Regiment, Indian mule drivers, and 140,000 Chinese Labour Corps hands unloading millions of shells. While Germany lacked shell brass, rubber tyres, and healthy horses, Allied factories crushed German lines under huge material weight.</p>",
           "level_4": "Backed by US factories, oil, and vast imperial labour including the Chinese Labour Corps, Allied engineers repaired railways and moved lorries steadily behind advancing troops, whereas Germany lacked fuel and shells.",
           "prose_hash": "01c4987ae8",
           "image": "/images/aqa_conflict_ww1/l11_b3_chinese_labour_corps_1917.jpg",
@@ -15482,8 +15492,8 @@ export default {
           "question": "How did the collapse of Germany’s allies seal Berlin’s final defeat?",
           "questionHeading": "How did the collapse of Germany’s allies seal Berlin’s final defeat?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Even as the Hindenburg Line cracked, the <strong>collapse of Germany’s allies</strong> struck Berlin in rapid succession. On 29 September, British, French, Serbian, and Greek armies broke out of Salonika and forced Bulgaria to sign an armistice. This opened a direct Allied road toward Austria and Germany’s southern border.</p>\n<p><span class=\"para-ref\">[5.2]</span> Weeks later, British, Australian, Indian, and Arab forces under General Allenby routed Ottoman armies across Syria, forcing Turkey out on 30 October. On 3 November, shattered at Vittorio Veneto by Italian, British, and French forces while subject nationalities broke away, Austria-Hungary surrendered too. Germany stood utterly alone, facing invasion from north, west, and south.</p>",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Even as the Hindenburg Line cracked, the <strong>collapse of Germany’s allies</strong> struck Berlin in rapid succession. On 29 September, British, French, Serbian, and Greek armies broke out of Salonika and forced Bulgaria to sign an armistice. This opened a direct Allied road toward Austria and Germany’s southern border.</p>\n<p><span class=\"para-ref\">[5.2]</span> Weeks later, British, Australian, Indian, and Arab forces under General Allenby routed Ottoman armies across Syria, forcing Turkey out on 30 October. On 3 November, shattered at Vittorio Veneto by Italian, British, and French forces while subject nationalities broke away, Austria-Hungary surrendered too. Germany stood utterly alone, facing invasion from north, west, and south.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Just as the Hindenburg Line broke, the <strong>collapse of Germany’s allies</strong> hit Berlin in fast waves. On 29 September, British, French, Serbian, and Greek forces broke out of Salonika, forcing Bulgaria out and opening southern roads straight toward Austria and Germany.</p><p><span class=\"para-ref\">[5.2]</span> Soon after, British, Australian, Indian, and Arab troops under General Allenby beat Ottoman armies across Syria, knocking Turkey out on 30 October. On 3 November, routed at Vittorio Veneto by Italian, British, and French armies, Austria-Hungary quit too, leaving Germany completely alone.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Just as the Hindenburg Line broke, the <strong>collapse of Germany’s allies</strong> hit Berlin in fast waves. On 29 September, British, French, Serbian, and Greek forces broke out of Salonika, forcing Bulgaria out and opening southern roads straight toward Austria and Germany.</p><p><span class=\"para-ref\">[5.2]</span> Soon after, British, Australian, Indian, and Arab troops under General Allenby beat Ottoman armies across Syria, knocking Turkey out on 30 October. On 3 November, routed at Vittorio Veneto by Italian, British, and French armies, Austria-Hungary quit too, leaving Germany completely alone.</p>",
           "level_4": "Between September and early November 1918, Allied victories forced Bulgaria, the Ottoman Empire, and Austria-Hungary to surrender, leaving Germany completely isolated with its southern border undefended.",
           "prose_hash": "c642c93a34"
         }
@@ -15502,7 +15512,7 @@ export default {
           "trigger": "Battle of Amiens (8 August 1918), shattering German morale in hours.",
           "desc": "Battle of Amiens (August 1918) • Marshal Ferdinand Foch • Sir Douglas Haig • Black Day",
           "connective": "Saw thousands of hungry German troops surrender instead of fighting to the death.",
-          "prose_hash": "e083a4d3d4",
+          "prose_hash": "c7f3a9c0fa",
           "heading": "Why did Ludendorff call Amiens (1918) “the black day of the German army”?"
         },
         {
@@ -15518,7 +15528,7 @@ export default {
           "trigger": "Mature Combined-Arms Doctrine, integrating tanks, planes, guns, and infantry.",
           "desc": "combined-arms • tanks • aircraft • creeping barrage • infantry",
           "connective": "Solved the trench deadlock that had baffled commanders from 1914 to 1917.",
-          "prose_hash": "5bfceaf233",
+          "prose_hash": "474bc56780",
           "heading": "How did combined-arms tactics and technology make Allied attacks succeed?"
         },
         {
@@ -15534,7 +15544,7 @@ export default {
           "trigger": "St Quentin Canal Crossing (29 September 1918), breaching the Hindenburg Line.",
           "desc": "Hundred Days Offensive • breaking the Hindenburg Line • Foch’s staggered blows • St Quentin Canal",
           "connective": "Shattered Germany’s strongest concrete defensive belt and triggered open retreat.",
-          "prose_hash": "84b4dfbc93",
+          "prose_hash": "348bc7c937",
           "heading": "How did the Hundred Days Offensive break the mighty Hindenburg Line?"
         },
         {
@@ -15550,7 +15560,7 @@ export default {
           "trigger": "Superior Allied Logistics, sustaining nonstop hundred-day movement.",
           "desc": "lorries • railways • Chinese Labour Corps • industrial superiority",
           "connective": "Kept guns, shells, and food rolling seamlessly behind advancing Allied divisions.",
-          "prose_hash": "01c4987ae8",
+          "prose_hash": "83d2f1eb66",
           "heading": "Why could Allied logistics and labour outlast Germany’s war economy?"
         },
         {
@@ -15566,7 +15576,7 @@ export default {
           "trigger": "Surrender of Bulgaria (Sept), Ottomans (Oct) & Austria-Hungary (Nov 1918).",
           "desc": "collapse of Germany’s allies • Bulgaria • Ottoman Empire • Austria-Hungary • Southern Front open",
           "connective": "Exposed Germany’s southern borders to invasion and forced Ludendorff to demand an armistice.",
-          "prose_hash": "c642c93a34",
+          "prose_hash": "6ae3e33979",
           "heading": "How did the collapse of Germany’s allies seal Berlin’s final defeat?"
         }
       ],
@@ -15585,7 +15595,7 @@ export default {
             "desc": "Battle of Amiens (August 1918) • Marshal Ferdinand Foch • Sir Douglas Haig • Black Day",
             "connective": "Saw thousands of hungry German troops surrender instead of fighting to the death.",
             "question": "Why did Ludendorff call Amiens (1918) “the black day of the German army”?",
-            "prose_hash": "e083a4d3d4"
+            "prose_hash": "c7f3a9c0fa"
           },
           {
             "step": 2,
@@ -15598,7 +15608,7 @@ export default {
             "desc": "combined-arms • tanks • aircraft • creeping barrage • infantry",
             "connective": "Solved the trench deadlock that had baffled commanders from 1914 to 1917.",
             "question": "How did combined-arms tactics and technology make Allied attacks succeed?",
-            "prose_hash": "5bfceaf233"
+            "prose_hash": "474bc56780"
           },
           {
             "step": 3,
@@ -15611,7 +15621,7 @@ export default {
             "desc": "Hundred Days Offensive • breaking the Hindenburg Line • Foch’s staggered blows • St Quentin Canal",
             "connective": "Shattered Germany’s strongest concrete defensive belt and triggered open retreat.",
             "question": "How did the Hundred Days Offensive break the mighty Hindenburg Line?",
-            "prose_hash": "84b4dfbc93"
+            "prose_hash": "348bc7c937"
           },
           {
             "step": 4,
@@ -15624,7 +15634,7 @@ export default {
             "desc": "lorries • railways • Chinese Labour Corps • industrial superiority",
             "connective": "Kept guns, shells, and food rolling seamlessly behind advancing Allied divisions.",
             "question": "Why could Allied logistics and labour outlast Germany’s war economy?",
-            "prose_hash": "01c4987ae8"
+            "prose_hash": "83d2f1eb66"
           },
           {
             "step": 5,
@@ -15637,7 +15647,7 @@ export default {
             "desc": "collapse of Germany’s allies • Bulgaria • Ottoman Empire • Austria-Hungary • Southern Front open",
             "connective": "Exposed Germany’s southern borders to invasion and forced Ludendorff to demand an armistice.",
             "question": "How did the collapse of Germany’s allies seal Berlin’s final defeat?",
-            "prose_hash": "c642c93a34"
+            "prose_hash": "6ae3e33979"
           }
         ]
       },
@@ -15881,7 +15891,7 @@ export default {
             "stage": 4,
             "tier": "schema",
             "question": "How did fighting outside trenches weaken Germany while forcing stronger Allied cooperation?",
-            "answer": "Germany suffered 800,000 casualties outside trenches while Britain and France fixed divided command",
+            "answer": "Germany lost 800,000 casualties in open fields while Allies fixed split command under Foch",
             "explanation": "Germany lost irreplaceable elite stormtroopers, whereas panic pushed the Allies to appoint Foch as Supreme Commander."
           },
           {
@@ -15920,13 +15930,13 @@ export default {
           "question": "Why did the surprise morning-mist attack outside Amiens shatter German morale so completely?",
           "q": "Why did the surprise morning-mist attack outside Amiens shatter German morale so completely?",
           "options": [
-            "Synchronised tanks, sound-ranged artillery, and aircraft overwhelmed defenders, causing whole companies to surrender",
+            "2,000 guns and 500 tanks gained seven miles at Amiens as whole German units quit",
             "Week-long heavy bombardments destroyed German bunkers before infantry crossed no man's land",
             "German troops panicked after Russian divisions landed behind their lines along the Somme",
             "Chemical gas clouds blew steadily eastward and cleared seven miles without tank support"
           ],
-          "answer": "Synchronised tanks, sound-ranged artillery, and aircraft overwhelmed defenders, causing whole companies to surrender",
-          "a": "Synchronised tanks, sound-ranged artillery, and aircraft overwhelmed defenders, causing whole companies to surrender",
+          "answer": "2,000 guns and 500 tanks gained seven miles at Amiens as whole German units quit",
+          "a": "2,000 guns and 500 tanks gained seven miles at Amiens as whole German units quit",
           "explanation": "Combined-arms shock without warning fire broke German confidence, prompting mass surrenders on 8 August."
         },
         {
@@ -15965,13 +15975,13 @@ export default {
           "question": "How did 1918 Allied artillery destroy 95% of German guns without warning barrages?",
           "q": "How did 1918 Allied artillery destroy 95% of German guns without warning barrages?",
           "options": [
-            "Scientific sound-ranging from aircraft and listening posts",
+            "Scientific sound-checks to knock out hidden batteries",
             "Seven-day bombardments",
             "Balloon bombs",
             "Secret tunnels only"
           ],
-          "answer": "Scientific sound-ranging from aircraft and listening posts",
-          "a": "Scientific sound-ranging from aircraft and listening posts",
+          "answer": "Scientific sound-checks to knock out hidden batteries",
+          "a": "Scientific sound-checks to knock out hidden batteries",
           "explanation": "Accurately locating German guns let artillery open surprise creeping barrages."
         },
         {
@@ -16025,13 +16035,13 @@ export default {
           "question": "How did Marshal Foch prevent German reserves resting during the Hundred Days Offensive?",
           "q": "How did Marshal Foch prevent German reserves resting during the Hundred Days Offensive?",
           "options": [
-            "Ordered rolling attacks across the whole front",
+            "Kept rolling strikes shifting so another army hit whenever German defence stiffened",
             "Paused for two months after each battle",
             "Attacked only one narrow mud field",
             "Waited for winter frost"
           ],
-          "answer": "Ordered rolling attacks across the whole front",
-          "a": "Ordered rolling attacks across the whole front",
+          "answer": "Kept rolling strikes shifting so another army hit whenever German defence stiffened",
+          "a": "Kept rolling strikes shifting so another army hit whenever German defence stiffened",
           "explanation": "Constant pressure across British, French, and US sectors stretched Germany thin."
         },
         {
@@ -16055,13 +16065,13 @@ export default {
           "question": "How did British 46th Division troops cross the steep St Quentin Canal on 29 September 1918?",
           "q": "How did British 46th Division troops cross the steep St Quentin Canal on 29 September 1918?",
           "options": [
-            "Swam the canal wearing lifebelts under smoke and heavy fire",
+            "Swam the canal in lifebelts under smoke beside Australian and US corps",
             "Flew over in passenger planes",
             "Drove submarines up the canal",
             "Walked over frozen ice"
           ],
-          "answer": "Swam the canal wearing lifebelts under smoke and heavy fire",
-          "a": "Swam the canal wearing lifebelts under smoke and heavy fire",
+          "answer": "Swam the canal in lifebelts under smoke beside Australian and US corps",
+          "a": "Swam the canal in lifebelts under smoke beside Australian and US corps",
           "explanation": "Bold engineering and smoke cover broke the Hindenburg Line."
         },
         {
@@ -16075,13 +16085,13 @@ export default {
           "question": "How did Allied commanders avoid repeating the costly stalled offensives of 1916 and 1917?",
           "q": "How did Allied commanders avoid repeating the costly stalled offensives of 1916 and 1917?",
           "options": [
-            "Combined-arms tactics and rolling attacks across sectors prevented exhausted German reserves from recovering",
+            "Rolling strikes across shifting fronts plus four-force timing kept tired foes off balance",
             "Allied armies focused strictly on one muddy Flemish field for four straight months",
             "Commanders banned tank assaults and waited for German troops to abandon fortified belts",
             "Infantry marched slowly in straight lines behind seven-day preliminary shell barrages"
           ],
-          "answer": "Combined-arms tactics and rolling attacks across sectors prevented exhausted German reserves from recovering",
-          "a": "Combined-arms tactics and rolling attacks across sectors prevented exhausted German reserves from recovering",
+          "answer": "Rolling strikes across shifting fronts plus four-force timing kept tired foes off balance",
+          "a": "Rolling strikes across shifting fronts plus four-force timing kept tired foes off balance",
           "explanation": "Shifting attacks whenever resistance stiffened stretched depleted German reserves beyond breaking point."
         },
         {
@@ -16200,13 +16210,13 @@ export default {
           "question": "How did Allied industrial supplies and the collapse of German allies combine by November 1918?",
           "q": "How did Allied industrial supplies and the collapse of German allies combine by November 1918?",
           "options": [
-            "Unmatched munitions and collapsing southern allies left Germany isolated and facing triple invasion",
+            "Allied factory output crushed German supplies just as Bulgaria, Turkey, and Austria quit",
             "German factories increased shell brass output while Austria-Hungary pushed Allied armies out of Italy",
             "American oil shortages stalled British lorries just as Ottoman armies recaptured Syria",
             "Bulgarian and Turkish victories forced Allied divisions to retreat back toward Salonika"
           ],
-          "answer": "Unmatched munitions and collapsing southern allies left Germany isolated and facing triple invasion",
-          "a": "Unmatched munitions and collapsing southern allies left Germany isolated and facing triple invasion",
+          "answer": "Allied factory output crushed German supplies just as Bulgaria, Turkey, and Austria quit",
+          "a": "Allied factory output crushed German supplies just as Bulgaria, Turkey, and Austria quit",
           "explanation": "Surrenders by Bulgaria, Turkey, and Austria-Hungary exposed Germany's southern flank while Allied logistics crushed resistance."
         }
       ],
@@ -16813,7 +16823,8 @@ export default {
             "summary": "Amiens surrenders plus Bulgaria, Turkey, and Austria falling."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_12",
@@ -16859,8 +16870,8 @@ export default {
           "question": "How did the British naval blockade weaken Germany’s home front by 1918?",
           "questionHeading": "How did the British naval blockade weaken Germany’s home front by 1918?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> While German armies crumbled in France, Germany’s home front collapsed from hunger. From August 1914, the <strong>British naval blockade</strong> choked off imported grain, meat, animal feed, nitrates for shells, oil, rubber, and fertilisers. During the freezing \"<strong>Turnip Winter</strong>\" of 1916–17, potato crops failed and desperate families ate turnips and sawdust-stretched bread.</p>\n<p><span class=\"para-ref\">[1.2]</span> By 1918, severe <strong>food shortages</strong> and coal scarcity crippled cities. Malnutrition, tuberculosis, and the deadly 1918 Spanish flu pandemic killed over 750,000 German civilians. Across Berlin and munitions towns, over a million angry workers went on strike in January 1918. When Ludendorff’s spring gamble failed, exhausted civilians lost all faith in military promises—leading straight to <strong>home-front collapse</strong>.</p>",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> While German armies crumbled in France, Germany’s home front collapsed from hunger. From August 1914, the <strong>British naval blockade</strong> choked off imported grain, meat, animal feed, nitrates for shells, oil, rubber, and fertilisers. During the freezing \"<strong>Turnip Winter</strong>\" of 1916–17, potato crops failed and desperate families ate turnips and sawdust-stretched bread.</p>\n<p><span class=\"para-ref\">[1.2]</span> By 1918, severe <strong>food shortages</strong> and coal scarcity crippled cities. Malnutrition, tuberculosis, and the deadly 1918 Spanish flu pandemic killed over 750,000 German civilians. Across Berlin and munitions towns, over a million angry workers went on strike in January 1918. When Ludendorff’s spring gamble failed, exhausted civilians lost all faith in military promises—leading straight to <strong>home-front collapse</strong>.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> As German armies broke in France, Germany’s home front fell to hunger. From August 1914, Britain’s <strong>naval blockade</strong> cut off imported grain, meat, animal feed, shell nitrates, oil, and rubber. During the bitter \"<strong>Turnip Winter</strong>\" of 1916–17, potato crops died and families chewed turnips and sawdust bread.</p><p><span class=\"para-ref\">[1.2]</span> By 1918, cruel <strong>food shortages</strong> and empty coal yards hit towns hard. Hunger, lung disease, and 1918 Spanish flu killed over 750,000 German civilians. Over a million workers struck across German plants in January 1918, sparking total <strong>home-front collapse</strong> once spring offensives failed.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> As German armies broke in France, Germany’s home front fell to hunger. From August 1914, Britain’s <strong>naval blockade</strong> cut off imported grain, meat, animal feed, shell nitrates, oil, and rubber. During the bitter \"<strong>Turnip Winter</strong>\" of 1916–17, potato crops died and families chewed turnips and sawdust bread.</p><p><span class=\"para-ref\">[1.2]</span> By 1918, cruel <strong>food shortages</strong> and empty coal yards hit towns hard. Hunger, lung disease, and 1918 Spanish flu killed over 750,000 German civilians. Over a million workers struck across German plants in January 1918, sparking total <strong>home-front collapse</strong> once spring offensives failed.</p>",
           "level_4": "Britain’s naval blockade cut off vital food, fertiliser, and fuel imports, causing severe food shortages from the 1916–17 Turnip Winter onward, killing hundreds of thousands via malnutrition and sparking strikes and home-front collapse.",
           "prose_hash": "dfcdad96bf",
           "image": "/images/aqa_conflict_ww1/l12_b1_berlin_revolution_1918.jpg",
@@ -16878,8 +16889,8 @@ export default {
           "question": "How did the Kiel Mutiny trigger the German Revolution in November 1918?",
           "questionHeading": "How did the Kiel Mutiny trigger the German Revolution in November 1918?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> By October 1918, Ludendorff realised defeat was certain and urged politicians to ask President Woodrow Wilson for an armistice—hoping civilian ministers would take the blame for surrender. When Wilson refused to negotiate with military dictators or the Kaiser, die-hard German admirals plotted one desperate final gesture of honour without telling Berlin.</p>\n<p><span class=\"para-ref\">[2.2]</span> Ordered to sail out into certain destruction against the Royal Navy on 29 October, sailors refused to stoke ship boilers. Spreading to <strong>Kiel</strong> on 3 November, the <strong>Kiel Mutiny</strong> erupted as sailors disarmed officers and formed revolutionary councils alongside dockworkers. Within days the <strong>German Revolution</strong> swept Hamburg, Munich, and Cologne—leaving Berlin powerless.</p>",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> By October 1918, Ludendorff realised defeat was certain and urged politicians to ask President Woodrow Wilson for an armistice—hoping civilian ministers would take the blame for surrender. When Wilson refused to negotiate with military dictators or the Kaiser, die-hard German admirals plotted one desperate final gesture of honour without telling Berlin.</p>\n<p><span class=\"para-ref\">[2.2]</span> Ordered to sail out into certain destruction against the Royal Navy on 29 October, sailors refused to stoke ship boilers. Spreading to <strong>Kiel</strong> on 3 November, the <strong>Kiel Mutiny</strong> erupted as sailors disarmed officers and formed revolutionary councils alongside dockworkers. Within days the <strong>German Revolution</strong> swept Hamburg, Munich, and Cologne—leaving Berlin powerless.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> By October 1918, Ludendorff saw defeat was sure and told civilian chiefs to seek an armistice from Woodrow Wilson, hoping elected ministers would take surrender blame. When Wilson refused talks with army chiefs or the Kaiser, stubborn admirals plotted one hopeless final sea clash secretly.</p><p><span class=\"para-ref\">[2.2]</span> Told to sail into sure death against Britain’s Royal Navy on 29 October, crews damped ship fires. At <strong>Kiel</strong> on 3 November, the <strong>Kiel Mutiny</strong> began as sailors seized officers and built councils with dock hands. In days the <strong>German Revolution</strong> swept Munich, Hamburg, and Cologne.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> By October 1918, Ludendorff saw defeat was sure and told civilian chiefs to seek an armistice from Woodrow Wilson, hoping elected ministers would take surrender blame. When Wilson refused talks with army chiefs or the Kaiser, stubborn admirals plotted one hopeless final sea clash secretly.</p><p><span class=\"para-ref\">[2.2]</span> Told to sail into sure death against Britain’s Royal Navy on 29 October, crews damped ship fires. At <strong>Kiel</strong> on 3 November, the <strong>Kiel Mutiny</strong> began as sailors seized officers and built councils with dock hands. In days the <strong>German Revolution</strong> swept Munich, Hamburg, and Cologne.</p>",
           "level_4": "When admirals ordered Germany’s idle fleet out for a suicidal last battle in late October 1918, sailors refused at Wilhelmshaven and Kiel—seizing the port, freeing prisoners, and sparking workers’ councils nationwide.",
           "prose_hash": "6bfa0680b6",
           "image": "/images/aqa_conflict_ww1/atlas/aqa_conflict_ww1_era_3_1918_offensives_armistice.svg",
@@ -16897,8 +16908,8 @@ export default {
           "question": "Why was Kaiser Wilhelm II forced to abdicate on 9 November 1918?",
           "questionHeading": "Why was Kaiser Wilhelm II forced to abdicate on 9 November 1918?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> By <strong>9 November 1918</strong>, armed workers and mutinous soldiers filled central Berlin demanding an end to war and monarchy. Generals at headquarters told <strong>Kaiser Wilhelm II</strong> bluntly that front-line regiments would no longer shoot German citizens to save his throne. Worse still, Woodrow Wilson insisted America would sign peace only with a democratic government.</p>\n<p><span class=\"para-ref\">[3.2]</span> At noon, Chancellor Prince Max of Baden announced the <strong>abdication</strong> of <strong>Kaiser Wilhelm II</strong> (9 November 1918) before the reluctant monarch signed papers. Wilhelm fled by train into Dutch exile. From a Reichstag balcony, Social Democrat Philipp Scheidemann proclaimed a democratic German Republic led by Friedrich Ebert.</p>",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> By <strong>9 November 1918</strong>, armed workers and mutinous soldiers filled central Berlin demanding an end to war and monarchy. Generals at headquarters told <strong>Kaiser Wilhelm II</strong> bluntly that front-line regiments would no longer shoot German citizens to save his throne. Worse still, Woodrow Wilson insisted America would sign peace only with a democratic government.</p>\n<p><span class=\"para-ref\">[3.2]</span> At noon, Chancellor Prince Max of Baden announced the <strong>abdication</strong> of <strong>Kaiser Wilhelm II</strong> (9 November 1918) before the reluctant monarch signed papers. Wilhelm fled by train into Dutch exile. From a Reichstag balcony, Social Democrat Philipp Scheidemann proclaimed a democratic German Republic led by Friedrich Ebert.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> By <strong>9 November 1918</strong>, armed workers and rebel soldiers packed central Berlin calling for peace and a free vote. Army chiefs told <strong>Kaiser Wilhelm II</strong> plainly that frontline troops would never shoot German citizens to guard his crown, while Wilson demanded talks strictly with elected chiefs.</p><p><span class=\"para-ref\">[3.2]</span> At noon, Chancellor Max of Baden proclaimed the <strong>abdication</strong> of <strong>Kaiser Wilhelm II</strong> (9 November 1918) before Wilhelm fled by night train to Dutch exile. From a Reichstag balcony, Social Democrat Philipp Scheidemann declared a new German Republic led by Friedrich Ebert.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> By <strong>9 November 1918</strong>, armed workers and rebel soldiers packed central Berlin calling for peace and a free vote. Army chiefs told <strong>Kaiser Wilhelm II</strong> plainly that frontline troops would never shoot German citizens to guard his crown, while Wilson demanded talks strictly with elected chiefs.</p><p><span class=\"para-ref\">[3.2]</span> At noon, Chancellor Max of Baden proclaimed the <strong>abdication</strong> of <strong>Kaiser Wilhelm II</strong> (9 November 1918) before Wilhelm fled by night train to Dutch exile. From a Reichstag balcony, Social Democrat Philipp Scheidemann declared a new German Republic led by Friedrich Ebert.</p>",
           "level_4": "With revolution sweeping Berlin, army commanders warning troops would no longer obey him, and President Wilson refusing peace with autocrats, Kaiser Wilhelm II abdicated on 9 November 1918 as politicians proclaimed a republic.",
           "prose_hash": "c6eda53d5b",
           "image": "/images/aqa_conflict_ww1/l12_b3_scheidemann_republic_1918.jpg",
@@ -16916,8 +16927,8 @@ export default {
           "question": "What did Germany agree to when signing the Armistice on 11 November 1918?",
           "questionHeading": "What did Germany agree to when signing the Armistice on 11 November 1918?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Crucially, Ludendorff and the Kaiser’s generals stepped aside so civilian politician Matthias Erzberger—not an army marshal—carried out the signing of the <strong>Armistice</strong> (11 November 1918). Inside Marshal Foch’s railway carriage in Compiègne Forest, shocked German delegates had 72 hours to accept uncompromising terms designed to prevent Germany ever restarting fighting.</p>\n<p><span class=\"para-ref\">[4.2]</span> Germany agreed to evacuate France, Belgium, and Alsace-Lorraine immediately and hand over 5,000 heavy guns, 1,700 aircraft, and the High Seas Fleet. Allies occupied the Rhineland while Britain’s blockade stayed until final peace. At five in the morning Erzberger signed; at eleven o’clock on 11 November 1918, the guns fell silent.</p>",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Crucially, Ludendorff and the Kaiser’s generals stepped aside so civilian politician Matthias Erzberger—not an army marshal—carried out the signing of the <strong>Armistice</strong> (11 November 1918). Inside Marshal Foch’s railway carriage in Compiègne Forest, shocked German delegates had 72 hours to accept uncompromising terms designed to prevent Germany ever restarting fighting.</p>\n<p><span class=\"para-ref\">[4.2]</span> Germany agreed to evacuate France, Belgium, and Alsace-Lorraine immediately and hand over 5,000 heavy guns, 1,700 aircraft, and the High Seas Fleet. Allies occupied the Rhineland while Britain’s blockade stayed until final peace. At five in the morning Erzberger signed; at eleven o’clock on 11 November 1918, the guns fell silent.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Shrewdly, Ludendorff and top generals stepped back so civilian leader Matthias Erzberger led the signing of the <strong>Armistice</strong> (11 November 1918). Inside Marshal Foch’s rail car in Compiègne Forest, shocked German envoys got seventy-two hours to accept tough terms blocking any restart of war.</p><p><span class=\"para-ref\">[4.2]</span> Germany had to quit France, Belgium, and Alsace-Lorraine fast and yield 5,000 big guns, 1,700 planes, and its High Seas Fleet. Allies occupied the Rhineland while Britain’s sea blockade held until peace treaties finished. At five in the morning Erzberger signed; at eleven, guns fell silent.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Shrewdly, Ludendorff and top generals stepped back so civilian leader Matthias Erzberger led the signing of the <strong>Armistice</strong> (11 November 1918). Inside Marshal Foch’s rail car in Compiègne Forest, shocked German envoys got seventy-two hours to accept tough terms blocking any restart of war.</p><p><span class=\"para-ref\">[4.2]</span> Germany had to quit France, Belgium, and Alsace-Lorraine fast and yield 5,000 big guns, 1,700 planes, and its High Seas Fleet. Allies occupied the Rhineland while Britain’s sea blockade held until peace treaties finished. At five in the morning Erzberger signed; at eleven, guns fell silent.</p>",
           "level_4": "Inside Marshal Foch’s railway carriage on 11 November 1918, German civilian delegates signed an Armistice surrendering occupied lands, warships, aircraft, and artillery as fighting stopped at 11:00 a.m.",
           "prose_hash": "39cbf4f033",
           "image": "/images/aqa_conflict_ww1/l12_b5_compiegne_armistice_1918.jpg",
@@ -16935,8 +16946,8 @@ export default {
           "question": "Which factor was most important in causing Germany to lose the First World War?",
           "questionHeading": "Which factor was most important in causing Germany to lose the First World War?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Later nationalists claimed German soldiers were \"stabbed in the back\" by 1918 revolutionaries. Evaluating the evidence demolishes that myth. Germany lost militarily first: after Ludendorff’s failed Spring Offensive lost 800,000 troops, Foch’s Hundred Days smashed the Hindenburg Line while Germany’s allies surrendered.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet battlefield defeat rested on deeper causes. Britain’s four-year naval blockade starved civilians into the Kiel Mutiny and German Revolution, staying active until final peace in 1919. Meanwhile, Germany’s 1917 U-boat gamble brought US finance and two million fresh doughboys. Together, sea power, economic weight, and combined-arms tactics ended the First World War.</p>",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Later nationalists claimed German soldiers were \"stabbed in the back\" by 1918 revolutionaries. Evaluating the evidence demolishes that myth. Germany lost militarily first: after Ludendorff’s failed Spring Offensive lost 800,000 troops, Foch’s Hundred Days smashed the Hindenburg Line while Germany’s allies surrendered.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet battlefield defeat rested on deeper causes. Britain’s four-year naval blockade starved civilians into the Kiel Mutiny and German Revolution, staying active until final peace in 1919. Meanwhile, Germany’s 1917 U-boat gamble brought US finance and two million fresh doughboys. Together, sea power, economic weight, and combined-arms tactics ended the First World War.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Right-wing nationalists later claimed German soldiers were \"stabbed in the back\" by home rebels. Evaluating why Germany lost the First World War crushes that myth. Germany lost in the field first: after Ludendorff’s spring pushes cost 800,000 troops, Foch’s Hundred Days broke the Hindenburg Line while Germany’s partners quit.</p><p><span class=\"para-ref\">[5.2]</span> Deep causes stood behind field defeat too. Four years of British sea blockade starved homes into Kiel’s mutiny and German Revolution while choking shells and tyres. Germany’s 1917 submarine bet brought US cash and two million fresh troops, sealing Allied victory by November 1918.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Right-wing nationalists later claimed German soldiers were \"stabbed in the back\" by home rebels. Evaluating why Germany lost the First World War crushes that myth. Germany lost in the field first: after Ludendorff’s spring pushes cost 800,000 troops, Foch’s Hundred Days broke the Hindenburg Line while Germany’s partners quit.</p><p><span class=\"para-ref\">[5.2]</span> Deep causes stood behind field defeat too. Four years of British sea blockade starved homes into Kiel’s mutiny and German Revolution while choking shells and tyres. Germany’s 1917 submarine bet brought US cash and two million fresh troops, sealing Allied victory by November 1918.</p>",
           "level_4": "Germany lost through linked military, economic, and political pressures: Britain’s naval blockade starved Germany’s home front, US entry ended all hope of outlasting the Allies, and Foch’s combined-arms Hundred Days broke Germany’s army.",
           "prose_hash": "b483027c44",
           "concept_widget": {
@@ -16967,7 +16978,7 @@ export default {
             "outcome": "Sea power, economic weight, and combined-arms tactics defeated Germany.",
             "title": "The \"Stab in the Back\" Myth vs Historical Evidence",
             "placement": "post_stage_5",
-            "prose_hash": "82a0867f3998"
+            "prose_hash": "e10cd8ee3a72"
           }
         }
       ],
@@ -16985,7 +16996,7 @@ export default {
           "trigger": "Four-Year North Sea Blockade, culminating in home-front starvation by 1918.",
           "desc": "British naval blockade • food shortages • Turnip Winter • home-front collapse",
           "connective": "Left working families starving, sick, and ready to revolt against the Kaiser’s war.",
-          "prose_hash": "dfcdad96bf",
+          "prose_hash": "d675416152",
           "heading": "How did the British naval blockade weaken Germany’s home front by 1918?"
         },
         {
@@ -17001,7 +17012,7 @@ export default {
           "trigger": "Kiel Mutiny (29 October–3 November 1918), sparking nationwide revolution.",
           "desc": "Kiel Mutiny • German Revolution • workers’ & soldiers’ councils • suicidal sortie refused",
           "connective": "Spread red flags and revolution across German ports and industrial cities within days.",
-          "prose_hash": "6bfa0680b6",
+          "prose_hash": "c451edb34f",
           "heading": "How did the Kiel Mutiny trigger the German Revolution in November 1918?"
         },
         {
@@ -17017,7 +17028,7 @@ export default {
           "trigger": "Abdication of Kaiser Wilhelm II (9 November 1918), ending imperial monarchy.",
           "desc": "abdication of Kaiser Wilhelm II (9 November 1918) • Scheidemann • Friedrich Ebert • Dutch exile",
           "connective": "Handed power to socialist civilian politicians forced to sign Germany’s surrender.",
-          "prose_hash": "c6eda53d5b",
+          "prose_hash": "f73b7bf3a9",
           "heading": "Why was Kaiser Wilhelm II forced to abdicate on 9 November 1918?"
         },
         {
@@ -17033,7 +17044,7 @@ export default {
           "trigger": "Signing of the Armistice (11 November 1918), silencing guns at 11 a.m.",
           "desc": "signing of the Armistice (11 November 1918) • Foch’s carriage • harsh truce terms • November Criminals myth",
           "connective": "Ended four years of world war while leaving fatal bitterness inside Germany.",
-          "prose_hash": "39cbf4f033",
+          "prose_hash": "60dfbf417f",
           "heading": "What did Germany agree to when signing the Armistice on 11 November 1918?"
         },
         {
@@ -17049,7 +17060,7 @@ export default {
           "trigger": "Combined Military, Naval & Economic Verdict, explaining Central Powers defeat.",
           "desc": "evaluating reasons • British blockade • US entry • 1918 Allied combined arms • home-front collapse",
           "connective": "Shows how battlefield skill, sea blockade, and US entry reinforced one another to end the war.",
-          "prose_hash": "b483027c44",
+          "prose_hash": "a2d5b2e635",
           "heading": "Which factor was most important in causing Germany to lose the First World War?"
         }
       ],
@@ -17068,7 +17079,7 @@ export default {
             "desc": "British naval blockade • food shortages • Turnip Winter • home-front collapse",
             "connective": "Left working families starving, sick, and ready to revolt against the Kaiser’s war.",
             "question": "How did the British naval blockade weaken Germany’s home front by 1918?",
-            "prose_hash": "dfcdad96bf"
+            "prose_hash": "d675416152"
           },
           {
             "step": 2,
@@ -17081,7 +17092,7 @@ export default {
             "desc": "Kiel Mutiny • German Revolution • workers’ & soldiers’ councils • suicidal sortie refused",
             "connective": "Spread red flags and revolution across German ports and industrial cities within days.",
             "question": "How did the Kiel Mutiny trigger the German Revolution in November 1918?",
-            "prose_hash": "6bfa0680b6"
+            "prose_hash": "c451edb34f"
           },
           {
             "step": 3,
@@ -17094,7 +17105,7 @@ export default {
             "desc": "abdication of Kaiser Wilhelm II (9 November 1918) • Scheidemann • Friedrich Ebert • Dutch exile",
             "connective": "Handed power to socialist civilian politicians forced to sign Germany’s surrender.",
             "question": "Why was Kaiser Wilhelm II forced to abdicate on 9 November 1918?",
-            "prose_hash": "c6eda53d5b"
+            "prose_hash": "f73b7bf3a9"
           },
           {
             "step": 4,
@@ -17107,7 +17118,7 @@ export default {
             "desc": "signing of the Armistice (11 November 1918) • Foch’s carriage • harsh truce terms • November Criminals myth",
             "connective": "Ended four years of world war while leaving fatal bitterness inside Germany.",
             "question": "What did Germany agree to when signing the Armistice on 11 November 1918?",
-            "prose_hash": "39cbf4f033"
+            "prose_hash": "60dfbf417f"
           },
           {
             "step": 5,
@@ -17116,11 +17127,11 @@ export default {
             "title": "Weighing the Main Reasons Why Germany Lost the War",
             "actor": "Historians & Key Factors (1914–1918)",
             "tag": "⚖️ WHY GERMANY LOST",
-            "trigger": "Combined Military, Naval & Economic Verdict, explaining Central Powers defeat.",
+            "trigger": "Evaluating why Germany lost the First World War combines battlefield defeat with blockade hunger and US strength.",
             "desc": "evaluating reasons • British blockade • US entry • 1918 Allied combined arms • home-front collapse",
-            "connective": "Shows how battlefield skill, sea blockade, and US entry reinforced one another to end the war.",
+            "connective": "Four years of British naval blockade starved German homes while Hundred Days troops and fresh US armies broke Germany.",
             "question": "Which factor was most important in causing Germany to lose the First World War?",
-            "prose_hash": "b483027c44"
+            "prose_hash": "a2d5b2e635"
           }
         ]
       },
@@ -17337,6 +17348,12 @@ export default {
             "explanation": "Allied logistics outpaced Germany’s starving supply system."
           },
           {
+            "stage": 4,
+            "question": "How many Chinese Labour Corps workers supported Allied docks, railways, and depots?",
+            "answer": "140,000 Chinese Labour Corps workers",
+            "explanation": "Imperial and Chinese workers unloaded millions of tons of munitions."
+          },
+          {
             "stage": 5,
             "question": "Which German ally was first to surrender on 29 September 1918 after Allied Salonika breakthroughs?",
             "answer": "Bulgaria",
@@ -17345,35 +17362,28 @@ export default {
           {
             "stage": 2,
             "question": "How did 1918 Allied artillery destroy 95% of German guns without warning barrages?",
-            "answer": "Scientific sound-ranging from aircraft and listening posts",
+            "answer": "Scientific sound-checks to knock out hidden batteries",
             "explanation": "Accurately locating German guns let artillery open surprise creeping barrages."
           },
           {
             "stage": 3,
             "question": "How did Marshal Foch prevent German reserves resting during the Hundred Days Offensive?",
-            "answer": "Ordered rolling attacks across the whole front",
+            "answer": "Kept rolling strikes shifting so another army hit whenever German defence stiffened",
             "explanation": "Constant pressure across British, French, and US sectors stretched Germany thin."
           },
           {
             "stage": 1,
             "tier": "schema",
             "question": "Why did the surprise morning-mist attack outside Amiens shatter German morale so completely?",
-            "answer": "Synchronised tanks, sound-ranged artillery, and aircraft overwhelmed defenders, causing whole companies to surrender",
+            "answer": "2,000 guns and 500 tanks gained seven miles at Amiens as whole German units quit",
             "explanation": "Combined-arms shock without warning fire broke German confidence, prompting mass surrenders on 8 August."
           },
           {
             "stage": 3,
             "tier": "schema",
             "question": "How did Allied commanders avoid repeating the costly stalled offensives of 1916 and 1917?",
-            "answer": "Combined-arms tactics and rolling attacks across sectors prevented exhausted German reserves from recovering",
+            "answer": "Rolling strikes across shifting fronts plus four-force timing kept tired foes off balance",
             "explanation": "Shifting attacks whenever resistance stiffened stretched depleted German reserves beyond breaking point."
-          },
-          {
-            "stage": 5,
-            "tier": "schema",
-            "question": "How did Allied industrial supplies and the collapse of German allies combine by November 1918?",
-            "answer": "Unmatched munitions and collapsing southern allies left Germany isolated and facing triple invasion",
-            "explanation": "Surrenders by Bulgaria, Turkey, and Austria-Hungary exposed Germany's southern flank while Allied logistics crushed resistance."
           }
         ]
       },
@@ -17419,13 +17429,13 @@ export default {
           "question": "What happened across Berlin and German munitions towns in January 1918?",
           "q": "What happened across Berlin and German munitions towns in January 1918?",
           "options": [
-            "Over a million angry workers went on strike",
+            "Over a million workers struck across German plants",
             "Civilians celebrated extra rations",
             "Russian armies entered Berlin",
             "The blockade was lifted"
           ],
-          "answer": "Over a million angry workers went on strike",
-          "a": "Over a million angry workers went on strike",
+          "answer": "Over a million workers struck across German plants",
+          "a": "Over a million workers struck across German plants",
           "explanation": "Strikes showed growing war weariness and hunger."
         },
         {
@@ -17464,13 +17474,13 @@ export default {
           "question": "What did mutinous sailors and workers set up across German cities in early November 1918?",
           "q": "What did mutinous sailors and workers set up across German cities in early November 1918?",
           "options": [
-            "Revolutionary councils alongside dockworkers",
+            "Sailors built councils with dock hands across German cities",
             "Prussian royal palaces",
             "British naval bases",
             "League offices"
           ],
-          "answer": "Revolutionary councils alongside dockworkers",
-          "a": "Revolutionary councils alongside dockworkers",
+          "answer": "Sailors built councils with dock hands across German cities",
+          "a": "Sailors built councils with dock hands across German cities",
           "explanation": "Revolutionary councils took over Kiel, Hamburg, Munich, and Cologne."
         },
         {
@@ -17479,13 +17489,13 @@ export default {
           "question": "Why did President Woodrow Wilson refuse to sign peace with German generals or the Kaiser?",
           "q": "Why did President Woodrow Wilson refuse to sign peace with German generals or the Kaiser?",
           "options": [
-            "Refused to negotiate with military dictators",
+            "Wilson refused talks with army chiefs or the Kaiser",
             "Wanted Germany to conquer France first",
             "Had never heard of Germany",
             "Supported the Kiel admirals"
           ],
-          "answer": "Refused to negotiate with military dictators",
-          "a": "Refused to negotiate with military dictators",
+          "answer": "Wilson refused talks with army chiefs or the Kaiser",
+          "a": "Wilson refused talks with army chiefs or the Kaiser",
           "explanation": "Wilson insisted on dealing with a democratic German government."
         },
         {
@@ -17529,13 +17539,13 @@ export default {
           "question": "What did army commanders tell Kaiser Wilhelm II when he considered crushing Berlin protests?",
           "q": "What did army commanders tell Kaiser Wilhelm II when he considered crushing Berlin protests?",
           "options": [
-            "Regiments would no longer shoot German citizens to save his throne",
+            "Frontline troops would never shoot German citizens to guard his crown",
             "Two million soldiers were marching to save his throne",
             "Britain would protect his palace",
             "Russia sent reinforcements"
           ],
-          "answer": "Regiments would no longer shoot German citizens to save his throne",
-          "a": "Regiments would no longer shoot German citizens to save his throne",
+          "answer": "Frontline troops would never shoot German citizens to guard his crown",
+          "a": "Frontline troops would never shoot German citizens to guard his crown",
           "explanation": "The German army refused to fight a civil war for the Kaiser."
         },
         {
@@ -17609,13 +17619,13 @@ export default {
           "question": "Why does historical evidence disprove the later nationalist claim that revolutionaries betrayed undefeated soldiers?",
           "q": "Why does historical evidence disprove the later nationalist claim that revolutionaries betrayed undefeated soldiers?",
           "options": [
-            "Failed offensives cost 800,000 troops while blockade starvation and US reinforcements ended resistance",
+            "Germany lost in the field first after spring losses, Foch’s Hundred Days, and blockade hunger",
             "Revolutionaries signed the Compiègne Armistice while German armies still advanced steadily outside Paris",
             "Allied navies lifted the North Sea blockade months before civilian delegates arrived in France",
             "German generals ordered front-line troops to keep fighting throughout winter after Austria surrendered"
           ],
-          "answer": "Failed offensives cost 800,000 troops while blockade starvation and US reinforcements ended resistance",
-          "a": "Failed offensives cost 800,000 troops while blockade starvation and US reinforcements ended resistance",
+          "answer": "Germany lost in the field first after spring losses, Foch’s Hundred Days, and blockade hunger",
+          "a": "Germany lost in the field first after spring losses, Foch’s Hundred Days, and blockade hunger",
           "explanation": "Germany's army was already broken militarily in the Hundred Days before civilian delegates signed the Armistice."
         },
         {
@@ -17624,13 +17634,13 @@ export default {
           "question": "What did Germany have to surrender immediately under the Armistice terms?",
           "q": "What did Germany have to surrender immediately under the Armistice terms?",
           "options": [
-            "Evacuate France and hand over 5,000 heavy guns, 1,700 aircraft, and fleet",
+            "Quit France and yield 5,000 big guns, 1,700 planes, and the High Seas Fleet",
             "Only twenty rifles",
             "Berlin and Munich",
             "All German railways"
           ],
-          "answer": "Evacuate France and hand over 5,000 heavy guns, 1,700 aircraft, and fleet",
-          "a": "Evacuate France and hand over 5,000 heavy guns, 1,700 aircraft, and fleet",
+          "answer": "Quit France and yield 5,000 big guns, 1,700 planes, and the High Seas Fleet",
+          "a": "Quit France and yield 5,000 big guns, 1,700 planes, and the High Seas Fleet",
           "explanation": "Harsh truce terms made it impossible for Germany to resume fighting."
         },
         {
@@ -17669,28 +17679,28 @@ export default {
           "question": "Which three linked factors together caused Germany’s defeat in 1918?",
           "q": "Which three linked factors together caused Germany’s defeat in 1918?",
           "options": [
-            "Naval blockade, US finance, and combined-arms tactics",
+            "Field combined arms, four years of British sea blockade, and fresh US cash and troops",
             "Belgian neutrality alone",
             "Gallipoli victory",
             "Russian victory in 1918"
           ],
-          "answer": "Naval blockade, US finance, and combined-arms tactics",
-          "a": "Naval blockade, US finance, and combined-arms tactics",
+          "answer": "Field combined arms, four years of British sea blockade, and fresh US cash and troops",
+          "a": "Field combined arms, four years of British sea blockade, and fresh US cash and troops",
           "explanation": "Sea power, economic weight, and battlefield skill reinforced one another."
         },
         {
           "id": "aqa_conflict_ww1_l12_q20",
           "stage": 5,
           "question": "Why did Britain keep its naval blockade active even after 11 November 1918?",
-          "q": "Why did Britain keep its naval blockade active even after 11 November 1918?",
+          "q": "How did Germany’s 1917 submarine bet backfire by November 1918?",
           "options": [
-            "Kept the blockade until final peace",
-            "Because radios broke",
-            "To stop US food reaching France",
-            "Because Japan attacked Kiel"
+            "It brought US cash and two million fresh troops against Germany",
+            "It forced Russia to rejoin France against Britain",
+            "It ended the British naval blockade permanently",
+            "It made Austria-Hungary invade France in November"
           ],
-          "answer": "Kept the blockade until final peace",
-          "a": "Kept the blockade until final peace",
+          "answer": "It brought US cash and two million fresh troops against Germany",
+          "a": "It brought US cash and two million fresh troops against Germany",
           "explanation": "Allies kept the blockade until the 1919 Treaty of Versailles."
         }
       ],
@@ -18302,7 +18312,9 @@ export default {
             "summary": "Bulgaria/Turkey/Austria fell as sailors toppled the Kaiser."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     }
-  ]
+  ],
+  "narrative_audio_pending": true
 };

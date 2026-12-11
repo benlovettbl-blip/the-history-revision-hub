@@ -86,10 +86,10 @@
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
-      "schemaQuestions": 36,
+      "schemaQuestions": 32,
       "answerBankLessonsPerPage": 2,
-      "minQuestionPt": 9.8,
-      "minAnswerPt": 9.5
+      "minQuestionPt": 10,
+      "minAnswerPt": 9.8
     },
     "aqa_conflict_interwar": {
       "unit": "aqa_conflict_interwar",
@@ -108,7 +108,7 @@
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
-      "schemaQuestions": 36,
+      "schemaQuestions": 32,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 9.8,
       "minAnswerPt": 9.8
@@ -130,7 +130,7 @@
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
-      "schemaQuestions": 36,
+      "schemaQuestions": 35,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 10,
       "minAnswerPt": 9.8
@@ -1243,5 +1243,5 @@
       "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-11T02:34:03.873Z"
+  "generatedAt": "2026-12-11T02:56:27.955Z"
 }

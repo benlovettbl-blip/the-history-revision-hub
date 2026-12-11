@@ -5,21 +5,21 @@
     "lesson_1": [
       {
         "stage": 1,
-        "prose_hash": "2d1b24a9ff",
-        "prose_fp": "7f5e6089",
+        "prose_hash": "9c2232070c",
+        "prose_fp": "c3b6b7c7",
         "question_hash": "dadd88f856",
         "passage": [
           {
             "hint": "Temporary wartime alliance",
-            "bullet": "Britain, America, and the Soviet Union joined the Grand Alliance in 1941 → shared defeat of Hitler held them together"
+            "bullet": "In April 1945, US and Soviet troops shook hands on a broken bridge over Germany’s River Elbe."
           },
           {
             "hint": "Capitalism against communism",
-            "bullet": "America and Britain backed capitalism and multi-party elections → Stalin ruled with communism, secret police, and state control"
+            "bullet": "Since 1941, Britain, the US, and the USSR had fought Nazi Germany inside the Grand Alliance."
           },
           {
             "hint": "Lingering 1918 mistrust",
-            "bullet": "Stalin remembered Western armies backing his enemies in 1918 → deep ideological mistrust stayed ready to erupt"
+            "bullet": "Yet their team-up stayed a harsh truce forced solely by Adolf Hitler’s attacks."
           }
         ],
         "context": [
@@ -50,21 +50,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "0a3519ce30",
-        "prose_fp": "2075fab2",
+        "prose_hash": "5a320b83af",
+        "prose_fp": "98dc744d",
         "question_hash": "1a2cf3b44d",
         "passage": [
           {
             "hint": "Big Three at Yalta",
-            "bullet": "Roosevelt, Churchill, and Stalin met at the February 1945 Yalta Conference → agreed to found the United Nations"
+            "bullet": "In February 1945, as Allied armies closed on Berlin."
           },
           {
             "hint": "Dividing defeated Germany",
-            "bullet": "Leaders agreed to split defeated Germany into four occupation zones → Stalin pledged to join the war against Japan"
+            "bullet": "Franklin D."
           },
           {
             "hint": "Bitter dispute over Poland",
-            "bullet": "Allies promised free democratic elections across liberated Europe → Stalin demanded friendly communist neighbours in Poland"
+            "bullet": "Roosevelt, Winston Churchill, and Stalin needed unity to end the war."
           }
         ],
         "context": [
@@ -95,21 +95,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "4547a3b51e",
-        "prose_fp": "963e2140",
+        "prose_hash": "9332a91c7b",
+        "prose_fp": "13373d09",
         "question_hash": "0bab68f943",
         "passage": [
           {
             "hint": "German surrender removes glue",
-            "bullet": "Germany surrendered on 8 May 1945 → removed the shared Nazi enemy while the Red Army held Eastern Europe"
+            "bullet": "Five dramatic months parted Yalta from the Potsdam Conference in July 1945."
           },
           {
             "hint": "Truman replaces Roosevelt",
-            "bullet": "Franklin Roosevelt died in April 1945 → blunt anti-communist Harry S. Truman took charge before Potsdam"
+            "bullet": "Germany yielded on 8 May 1945, ending the shared Nazi foe holding the allies close."
           },
           {
             "hint": "Attlee replaces Churchill",
-            "bullet": "Clement Attlee replaced Churchill halfway through the July 1945 Potsdam Conference → Truman and Stalin clashed over Poland"
+            "bullet": "Meanwhile, Soviet Red Army troops held Poland, Hungary."
           }
         ],
         "context": [
@@ -136,25 +136,25 @@
             "stem": "Halfway through the Potsdam talks, ____________ replaced Churchill after a British election, while Truman and Stalin argued over ____________."
           }
         ],
-        "watch_out": "Do not confuse Yalta and Potsdam—Churchill, Roosevelt, and Stalin met at Yalta, whereas Truman and Attlee joined Stalin at Potsdam."
+        "watch_out": "Do not confuse Yalta and Potsdam—Churchill, Roosevelt."
       },
       {
         "stage": 4,
-        "prose_hash": "8f82fed540",
-        "prose_fp": "2de9cfdd",
+        "prose_hash": "35da541335",
+        "prose_fp": "e0988606",
         "question_hash": "3683fdddfd",
         "passage": [
           {
             "hint": "Berlin split four ways",
-            "bullet": "Potsdam finalised four German occupation zones → Berlin was also split into four sectors inside the Soviet zone"
+            "bullet": "Meeting at Potsdam’s Cecilienhof Palace near Berlin."
           },
           {
             "hint": "Angry clash over reparations",
-            "bullet": "After losing twenty-seven million citizens, Stalin demanded huge German reparations → Truman feared repeating 1919 mistakes"
+            "bullet": "Berlin inside Soviet lines split into four sectors too."
           },
           {
             "hint": "Zonal reparations compromise",
-            "bullet": "Each power took reparations from its own zone → Stalin insisted on keeping Poland as a friendly buffer zone"
+            "bullet": "Yet Truman and Stalin argued hard over Germany’s post-war wealth."
           }
         ],
         "context": [
@@ -181,25 +181,25 @@
             "stem": "The powers compromised by taking reparations from each ____________, while Stalin kept ____________ as a friendly buffer zone."
           }
         ],
-        "watch_out": "Germany was divided into four occupation zones at Yalta and Potsdam, not two separate countries—FRG and GDR formed later in 1949."
+        "watch_out": "Germany was divided into four occupation zones at Yalta and Potsdam."
       },
       {
         "stage": 5,
-        "prose_hash": "bf532c55dc",
-        "prose_fp": "67f50e9b",
+        "prose_hash": "8fb30fa02f",
+        "prose_fp": "7641f1da",
         "question_hash": "17b223fbeb",
         "passage": [
           {
             "hint": "Secrecy at Potsdam",
-            "bullet": "Truman casually mentioned a destructive new weapon at Potsdam → Soviet spies had already alerted Stalin"
+            "bullet": "At Potsdam, Truman casually told Stalin America had tested a \"new weapon of unusual destructive force."
           },
           {
             "hint": "Atomic bombs on Japan",
-            "bullet": "On 6 and 9 August 1945, American atomic bombs hit Hiroshima and Nagasaki → killed over 200,000 civilians"
+            "bullet": "\" Stalin calmly wished him luck, though Soviet spies had already warned Moscow."
           },
           {
             "hint": "Soviet bomb race begins",
-            "bullet": "Truman hoped nuclear power would scare Stalin → Stalin feared nuclear blackmail and ordered a Soviet bomb"
+            "bullet": "On 6 and 9 August 1945, US planes dropped atomic bombs on Hiroshima and Nagasaki."
           }
         ],
         "context": [
@@ -226,27 +226,27 @@
             "stem": "Instead of backing down in Eastern Europe, Stalin feared ____________ and ordered Soviet scientists to build their own ____________."
           }
         ],
-        "watch_out": "The atomic bombs did not intimidate Stalin into retreat—his spies already knew, and he sped up the Soviet atomic programme."
+        "watch_out": "The atomic bombs did not intimidate Stalin into retreat—his spies already knew."
       }
     ],
     "lesson_2": [
       {
         "stage": 1,
-        "prose_hash": "f15957960a",
-        "prose_fp": "4bdfe795",
+        "prose_hash": "4ded395152",
+        "prose_fp": "70ea8631",
         "question_hash": "dae15d3f6a",
         "passage": [
           {
             "hint": "Fulton Missouri warning",
-            "bullet": "On 5 March 1946, Churchill spoke in Fulton, Missouri with Truman present → declared an iron curtain divided Europe"
+            "bullet": "On 5 March 1946, former British Prime Minister Winston Churchill stepped onto a college stage in Fulton."
           },
           {
             "hint": "Stettin to Trieste line",
-            "bullet": "Churchill warned Moscow installed police governments from Stettin to Trieste → urged an Anglo-American alliance to stop Soviet power"
+            "bullet": "Speaking before forty thousand listeners and world radio, Churchill’s Iron Curtain speech sounded a blunt alarm."
           },
           {
             "hint": "Stalin’s angry reply",
-            "bullet": "Stalin compared Churchill to Hitler and accused him of plotting war → ended polite wartime language forever"
+            "bullet": "He warned an \"iron curtain\" stretched from Stettin on the Baltic to Trieste on the Adriatic."
           }
         ],
         "context": [
@@ -273,25 +273,25 @@
             "stem": "Enraged by the speech, Stalin compared Churchill to ____________ and accused him of plotting ____________."
           }
         ],
-        "watch_out": "Churchill’s Iron Curtain was a metaphor for Soviet political control, not a literal concrete wall—the Berlin Wall came later in 1961."
+        "watch_out": "Churchill’s Iron Curtain was a metaphor for Soviet political control."
       },
       {
         "stage": 2,
-        "prose_hash": "3df9d33856",
-        "prose_fp": "93a0e932",
+        "prose_hash": "44632f4a34",
+        "prose_fp": "929e9187",
         "question_hash": "f87fc17446",
         "passage": [
           {
             "hint": "Red Army buffer zone",
-            "bullet": "Stalin used the occupying Red Army to build obedient satellite states → aimed to shield Soviet borders from invasion"
+            "bullet": "Churchill’s alert matched swift Soviet expansion in Eastern Europe."
           },
           {
             "hint": "Rákosi’s salami tactics",
-            "bullet": "Communists used salami tactics by joining coalitions first → grabbed police, army, and radio to slice away rivals"
+            "bullet": "Determined never again to let armies cross Soviet land."
           },
           {
             "hint": "Rigged elections and purges",
-            "bullet": "Monarchs fell in Romania and Bulgaria while Polish Peasant campaigners were jailed → Hungary fell to one-party rule by late 1947"
+            "bullet": "Rather than sudden overnight coups."
           }
         ],
         "context": [
@@ -322,21 +322,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "441e0f8b32",
-        "prose_fp": "79cd8a27",
+        "prose_hash": "74ac21b73d",
+        "prose_fp": "3a8af52a",
         "question_hash": "5855f21027",
         "passage": [
           {
             "hint": "Last Eastern democracy",
-            "bullet": "In early 1948, Czechoslovakia stayed the only Eastern democracy → had held fair 1946 elections"
+            "bullet": "By early 1948, only one nation east of Germany still kept genuine free voting: Czechoslovakia."
           },
           {
             "hint": "Gottwald’s February 1948 coup",
-            "bullet": "When democrats protested communist police packing in February 1948 → Gottwald sent armed militias into Prague"
+            "bullet": "Unlike neighbours, it had held fair 1946 polls and hoped to bridge East and West."
           },
           {
             "hint": "Masaryk’s death shocks West",
-            "bullet": "Twelve non-communist ministers resigned and Jan Masaryk died → London and Washington saw democracy in danger"
+            "bullet": "Yet when democratic ministers fought communist police packing in February 1948, Communist chief Klement Gottwald struck hard."
           }
         ],
         "context": [
@@ -367,21 +367,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "f3dc64ba09",
-        "prose_fp": "246bbf91",
+        "prose_hash": "09cb985649",
+        "prose_fp": "b630c97c",
         "question_hash": "cab7e0bed0",
         "passage": [
           {
             "hint": "Seven Soviet satellite states",
-            "bullet": "Seven states from East Germany to Albania formed a Soviet buffer → gave Moscow security yet looked like empire-building"
+            "bullet": "Look at Europe’s 1948 map."
           },
           {
             "hint": "Clashing East-West views",
-            "bullet": "Stalin saw the bloc as defensive insurance → Western leaders saw broken Yalta free-election promises"
+            "bullet": "Seven states East Germany, Poland, Czechoslovakia, Hungary, Romania, Bulgaria."
           },
           {
             "hint": "Independent Balkan outlier",
-            "bullet": "One Balkan communist leader freed his own country from Nazi rule → refused to take orders from Moscow"
+            "bullet": "Stalin called this defensive cover against Germany; Western leaders saw ruthless empire-building tearing up Yalta’s free-vote pledges."
           }
         ],
         "context": [
@@ -412,21 +412,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "d06d639037",
-        "prose_fp": "7551b55a",
+        "prose_hash": "5b98cf6c9f",
+        "prose_fp": "f1516910",
         "question_hash": "2ebb6e617c",
         "passage": [
           {
             "hint": "Tito’s wartime Partisans",
-            "bullet": "Marshal Tito’s Partisan guerrillas freed Yugoslavia without the Red Army → gave Tito huge popular support at home"
+            "bullet": "That rebel was Marshal Josip Broz Tito of Tito’s Yugoslavia."
           },
           {
             "hint": "Refusing Kremlin advisers",
-            "bullet": "Tito refused to let Soviet advisers run Yugoslav trade, foreign policy, or spies → furious Stalin vowed to break him"
+            "bullet": "In World War Two, Tito’s Partisan fighters beat German forces mostly alone."
           },
           {
             "hint": "June 1948 Yugoslavia split",
-            "bullet": "Moscow expelled Yugoslavia in June 1948 → Tito survived through Western trade while Stalin purged Eastern satellites"
+            "bullet": "So Tito barred Soviet aides from running Yugoslav trade, police, or spies."
           }
         ],
         "context": [
@@ -459,21 +459,21 @@
     "lesson_3": [
       {
         "stage": 1,
-        "prose_hash": "d896d10d74",
-        "prose_fp": "fe3d663c",
+        "prose_hash": "3222c86397",
+        "prose_fp": "348cdfc2",
         "question_hash": "c6c0d03b43",
         "passage": [
           {
             "hint": "Kennan’s Long Telegram",
-            "bullet": "In February 1946, George Kennan’s Long Telegram from Moscow → urged patient, firm Western resistance to stop Soviet expansion"
+            "bullet": "Before 1947, many Americans wished to dodge lasting foreign duties."
           },
           {
             "hint": "British Mediterranean crisis",
-            "bullet": "In February 1947, war-bankrupt Britain told Washington → could no longer fund troops in Greece or shield Turkey"
+            "bullet": "That mood shifted after US envoy George Kennan wired his 8."
           },
           {
             "hint": "Fear of regional collapse",
-            "bullet": "With Britain pulling out → two key Mediterranean nations risked falling under communist rule"
+            "bullet": "Kennan warned Stalin sought steady gains yet would yield to patient."
           }
         ],
         "context": [
@@ -504,21 +504,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "7e8834a62a",
-        "prose_fp": "1ad70022",
+        "prose_hash": "f87cba0cc8",
+        "prose_fp": "626e3931",
         "question_hash": "5f13e06aed",
         "passage": [
           {
             "hint": "12 March 1947 speech",
-            "bullet": "On 12 March 1947, Truman unveiled the Truman Doctrine → divided the world between free peoples and totalitarian regimes"
+            "bullet": "On 12 March 1947, President Truman addressed Congress to launch the Truman Doctrine."
           },
           {
             "hint": "$400 million emergency aid",
-            "bullet": "Congress voted $400 million in aid to Greece and Turkey → helped Greek royalists defeat communist rebels by 1949"
+            "bullet": "He painted the world as a stark choice between \"free peoples\" and \"totalitarian regimes."
           },
           {
             "hint": "End of US isolationism",
-            "bullet": "Truman ended America’s peacetime isolationism forever → committed Washington to global containment of communism"
+            "bullet": "\" Truman pledged United States policy must back free nations resisting armed minorities or outside pressure."
           }
         ],
         "context": [
@@ -549,21 +549,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "08ce02ccdc",
-        "prose_fp": "962d408a",
+        "prose_hash": "1c5260e202",
+        "prose_fp": "2fd10001",
         "question_hash": "9f8c18080a",
         "passage": [
           {
             "hint": "Hunger fuels communism",
-            "bullet": "In 1947, rationing, coal shortages, and unemployment hit France and Italy → local communist parties led opinion polls"
+            "bullet": "Truman knew soldiers alone could not beat communism while Western Europe stayed cold and hungry."
           },
           {
             "hint": "$13.3 billion recovery aid",
-            "bullet": "In June 1947, the Marshall Plan offered $13.3 billion in grants, tractors, and food → rebuilt sixteen Western European states"
+            "bullet": "In 1947, rationing, coal shortages."
           },
           {
             "hint": "Boom slashes red appeal",
-            "bullet": "Britain, France, Italy, and West Germany boomed → cut communist votes while giving American factories wealthy buyers"
+            "bullet": "US chief George Marshall warned starvation and chaos invited Soviet control."
           }
         ],
         "context": [
@@ -594,21 +594,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "106b9ea0c8",
-        "prose_fp": "49ff5d8a",
+        "prose_hash": "26139b9ca7",
+        "prose_fp": "71ae5b5b",
         "question_hash": "ae9b3afd7f",
         "passage": [
           {
             "hint": "Dollar imperialism charge",
-            "bullet": "Stalin condemned Marshall Aid as dollar imperialism → forced Czechoslovakia and Poland to cancel their aid requests"
+            "bullet": "Viewing the Truman Doctrine and Marshall Plan as clever traps, Stalin saw sharp danger."
           },
           {
             "hint": "Cominform founded in 1947",
-            "bullet": "In September 1947, Moscow formed Cominform → controlled European communist parties and sparked strikes against US aid"
+            "bullet": "Attacking US aid as \"dollar imperialism."
           },
           {
             "hint": "Comecon economic bloc 1949",
-            "bullet": "In January 1949, Stalin created Comecon → forced satellite states to trade mainly with the Soviet Union"
+            "bullet": "Next came swift Soviet retaliation."
           }
         ],
         "context": [
@@ -645,15 +645,15 @@
         "passage": [
           {
             "hint": "Rebuilding western Germany",
-            "bullet": "Britain, France, and America merged western zones economically → poured Marshall dollars into West German factories and West Berlin"
+            "bullet": "Nowhere did the Cold War clash between Marshall Aid."
           },
           {
             "hint": "Stark east-west contrast",
-            "bullet": "By spring 1948, West German shops refilled → Soviet-occupied eastern Germany still endured rationing and dismantled railways"
+            "bullet": "Britain, France."
           },
           {
             "hint": "Stalin targets West Berlin",
-            "bullet": "Alarmed by a capitalist magnet inside his zone → Stalin looked to pressure vulnerable West Berlin"
+            "bullet": "By spring 1948."
           }
         ],
         "context": [
@@ -680,27 +680,27 @@
             "stem": "Alarmed by a thriving ____________ growing inside his occupation zone, Stalin focused on squeezing vulnerable ____________."
           }
         ],
-        "watch_out": "West Berlin was not yet walled off in 1948—Marshall Aid turned it into a visible capitalist showcase inside the Soviet zone."
+        "watch_out": "West Berlin was not yet walled off in 1948—Marshall Aid turned."
       }
     ],
     "lesson_4": [
       {
         "stage": 1,
-        "prose_hash": "93d178a44c",
-        "prose_fp": "1141dc05",
+        "prose_hash": "1b1e5c05cb",
+        "prose_fp": "54bcccef",
         "question_hash": "b1aa584691",
         "passage": [
           {
             "hint": "Bizonia and the Deutschmark",
-            "bullet": "Allies formed Bizonia and Trizonia, then launched the Deutschmark on 20 June 1948 → angered Moscow without consultation"
+            "bullet": "By early 1948, joint Allied rule in Germany lay in ruins."
           },
           {
             "hint": "24 June 1948 blockade",
-            "bullet": "Four days later, Stalin launched the Berlin Blockade → cut all roads, railways, canals, and electricity into West Berlin"
+            "bullet": "Britain, France."
           },
           {
             "hint": "Starving two million people",
-            "bullet": "Trapping over two million West Berliners → Stalin hoped hunger would force the Western Allies out"
+            "bullet": "On 20 June 1948, they launched a strong new coin, the Deutschmark, without telling Moscow."
           }
         ],
         "context": [
@@ -737,15 +737,15 @@
         "passage": [
           {
             "hint": "Truman avoids ground war",
-            "bullet": "Truman rejected tank convoys that risked world war → chose to supply West Berlin from the sky"
+            "bullet": "President Truman faced an agonising dilemma."
           },
           {
             "hint": "277,000 cargo flights",
-            "bullet": "US and British crews flew 277,000 flights over eleven months → delivered 2.3 million tons of coal, flour, and medicine"
+            "bullet": "Truman turned to a bold third option—supplying the entire city."
           },
           {
             "hint": "Blockade lifted May 1949",
-            "bullet": "Planes landed every forty-five seconds at peak → humiliated Stalin lifted the blockade in May 1949"
+            "bullet": "During the Allied Berlin Airlift 1948–1949, American and British Royal Air Force crews flew over 277."
           }
         ],
         "context": [
@@ -772,25 +772,25 @@
             "stem": "With aircraft landing every ____________ seconds at Tempelhof or Gatow, a humiliated Stalin ended the blockade in ____________."
           }
         ],
-        "watch_out": "The Airlift did not use tanks or break Stalin’s barricades by force—unarmed cargo planes flew above them for nearly a year."
+        "watch_out": "The Airlift did not use tanks or break Stalin’s barricades by."
       },
       {
         "stage": 3,
-        "prose_hash": "70ddff4f48",
-        "prose_fp": "f604e5c8",
+        "prose_hash": "29b34d8067",
+        "prose_fp": "326f2739",
         "question_hash": "81ab55f114",
         "passage": [
           {
             "hint": "1945 air corridor rules",
-            "bullet": "Written 1945 deals protected three twenty-mile air corridors → shooting unarmed food planes meant starting nuclear war"
+            "bullet": "Why did Stalin back off after 324 days?"
           },
           {
             "hint": "B-29 nuclear bombers",
-            "bullet": "Truman sent nuclear-capable B-29 bombers to Britain in July 1948 → deterred Stalin from attacking airlift aircraft"
+            "bullet": "Written 1945 pacts guaranteed three twenty-mile air lanes across East Germany."
           },
           {
             "hint": "Candy Bombers win hearts",
-            "bullet": "West Berliners endured cold while Halvorsen dropped chocolate parachutes → turned the airlift into a Soviet propaganda disaster"
+            "bullet": "Shooting unarmed planes carrying flour and children’s medicine risked painting Russia as starting nuclear war."
           }
         ],
         "context": [
@@ -827,15 +827,15 @@
         "passage": [
           {
             "hint": "Reunification hopes die",
-            "bullet": "The blockade ended hopes of uniting Germany peacefully → Western Allies pushed ahead with a democratic German state"
+            "bullet": "The Berlin Blockade destroyed the last fragile dream of reuniting Germany peacefully."
           },
           {
             "hint": "FRG founded May 1949",
-            "bullet": "On 23 May 1949, western zones became West Germany → led by Chancellor Konrad Adenauer from Bonn"
+            "bullet": "Convinced Stalin could never be trusted with control of the whole country."
           },
           {
             "hint": "GDR founded October 1949",
-            "bullet": "On 7 October 1949, Moscow formed East Germany → led by loyal Stalinists Walter Ulbricht and Otto Grotewohl"
+            "bullet": "On 23 May 1949, their three zones became the Federal Republic of Germany FRG."
           }
         ],
         "context": [
@@ -862,25 +862,25 @@
             "stem": "Led in the East by ____________ and Otto Grotewohl, the 1945 occupation lines hardened into two separate ____________."
           }
         ],
-        "watch_out": "Remember the order in 1949: West Germany formed first in May 1949, and Moscow created East Germany five months later in October."
+        "watch_out": "Remember the order in 1949."
       },
       {
         "stage": 5,
-        "prose_hash": "5b307b8d34",
-        "prose_fp": "8d144a63",
+        "prose_hash": "e846d31fe0",
+        "prose_fp": "a9f29ee8",
         "question_hash": "928c153d2c",
         "passage": [
           {
             "hint": "Washington treaty April 1949",
-            "bullet": "On 4 April 1949, twelve nations signed the North Atlantic Treaty → created NATO for collective military defence"
+            "bullet": "While cargo planes still roared over Berlin, Western leaders built a lasting shield against Moscow."
           },
           {
             "hint": "Shared defence pledge",
-            "bullet": "NATO pledged an armed attack on any member hit all → broke America’s historic ban on European peacetime pacts"
+            "bullet": "On 4 April 1949, twelve nations including the USA, Canada, Britain."
           },
           {
             "hint": "Soviet atomic bomb 1949",
-            "bullet": "In August 1949, the USSR tested its first atomic bomb → ended America’s nuclear monopoly and globalised rivalry"
+            "bullet": "The formation of NATO pledged group defence: hitting any member meant fighting all."
           }
         ],
         "context": [
@@ -919,15 +919,15 @@
         "passage": [
           {
             "hint": "Mao wins China 1949",
-            "bullet": "On 1 October 1949, Mao Zedong proclaimed the People’s Republic of China → drove Chiang Kai-shek onto Taiwan"
+            "bullet": "On 1 October 1949."
           },
           {
             "hint": "1950 Sino-Soviet Treaty",
-            "bullet": "In February 1950, Mao and Stalin signed the Sino-Soviet Treaty → pledged mutual defence and Soviet industrial loans"
+            "bullet": "After years of bitter civil war."
           },
           {
             "hint": "Washington fears losing China",
-            "bullet": "Coming right after Moscow’s atomic bomb → critics accused Truman of losing China and pushed harder containment"
+            "bullet": "Overnight, a quarter of the world’s population entered the communist camp."
           }
         ],
         "context": [
@@ -964,15 +964,15 @@
         "passage": [
           {
             "hint": "Split at 38th Parallel",
-            "bullet": "After Japan’s 1945 defeat, Korea was split at the 38th Parallel → Kim Il-sung ruled North, Syngman Rhee ruled South"
+            "bullet": "Like Germany, Korea had been split temporarily along the 38th Parallel after Japan’s 1945 defeat."
           },
           {
             "hint": "Rival unification vows",
-            "bullet": "Both Kim Il-sung and Syngman Rhee vowed to reunite Korea → Kim begged Stalin for permission to attack"
+            "bullet": "In the North, Moscow backed hardline communist ruler Kim Il-sung."
           },
           {
             "hint": "Acheson’s defence speech",
-            "bullet": "Dean Acheson left Korea off America’s Pacific defence line → Stalin supplied North Korean tanks without Soviet troops"
+            "bullet": "Both leaders openly vowed to reunite Korea under their own rule."
           }
         ],
         "context": [
@@ -1003,21 +1003,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "f8b8dc0341",
-        "prose_fp": "42a676ff",
+        "prose_hash": "9528cb7b1c",
+        "prose_fp": "8c586c46",
         "question_hash": "c7df2b10a4",
         "passage": [
           {
             "hint": "June 1950 northern invasion",
-            "bullet": "On 25 June 1950, 100,000 Soviet-armed troops crossed the 38th Parallel → trapped defenders in the Pusan pocket"
+            "bullet": "On 25 June 1950, 100,000 Soviet-armed troops launched a huge North Korean invasion past the 38th Parallel."
           },
           {
             "hint": "Soviet Security Council boycott",
-            "bullet": "Stalin was boycotting the UN over Taiwan holding China’s seat → missed the vote and could not veto action"
+            "bullet": "Within weeks, South Korean and small US units held just a tiny coastal ring round Pusan."
           },
           {
             "hint": "MacArthur’s Inchon landing",
-            "bullet": "UN forces under General MacArthur landed at Inchon on 15 September 1950 → freed Seoul and pushed north"
+            "bullet": "Truman urgently asked the United Nations to halt the raid."
           }
         ],
         "context": [
@@ -1044,7 +1044,7 @@
             "stem": "Led by US General ____________, daring amphibious landings at ____________ on 15 September 1950 liberated Seoul."
           }
         ],
-        "watch_out": "The UN fought in Korea only because Stalin was boycotting the Security Council over Taiwan’s UN seat and missed the vote."
+        "watch_out": "The UN fought in Korea only because Stalin was boycotting the."
       },
       {
         "stage": 4,
@@ -1054,15 +1054,15 @@
         "passage": [
           {
             "hint": "Shift to rollback",
-            "bullet": "UN forces crossed the 38th Parallel toward China’s Yalu River → shifted from containment to rolling back communism"
+            "bullet": "Victory tempted Truman and MacArthur into changing goals from containment to rolling back communism entirely."
           },
           {
             "hint": "300,000 Chinese troops attack",
-            "bullet": "Fearing US strikes on Manchuria, Mao sent 300,000 troops in autumn 1950 → drove stunned UN forces south"
+            "bullet": "Ignoring blunt Chinese warnings."
           },
           {
             "hint": "Truman sacks MacArthur",
-            "bullet": "When MacArthur urged bombing China and atomic weapons → Truman sacked him in April 1951 to avoid world war"
+            "bullet": "Convinced American bombers would strike Manchuria next, Mao ordered massive Chinese entry into the conflict."
           }
         ],
         "context": [
@@ -1093,21 +1093,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "50e930de73",
-        "prose_fp": "e8e14f0e",
+        "prose_hash": "84a9f471b3",
+        "prose_fp": "fa4de76f",
         "question_hash": "56fce7f2e3",
         "passage": [
           {
             "hint": "Two years of deadlock",
-            "bullet": "Peace talks dragged at Panmunjom for two years → broke deadlock after Stalin died and Eisenhower hinted at nuclear use"
+            "bullet": "For two bitter years."
           },
           {
             "hint": "July 1953 armistice line",
-            "bullet": "On 27 July 1953, an armistice ended fighting → over three million died while the border stayed near the 38th Parallel"
+            "bullet": "Only after Stalin died in March 1953 and new US President Dwight D."
           },
           {
             "hint": "NSC-68 military surge",
-            "bullet": "America tripled military spending under NSC-68 → built new Pacific alliances to contain communism across Asia"
+            "bullet": "Eisenhower hinted at nuclear escalation did Beijing and Moscow press Pyongyang to compromise."
           }
         ],
         "context": [
@@ -1134,27 +1134,27 @@
             "stem": "Proving it would fight in Asia, Washington tripled military budgets under ____________ and forged new ____________ alliances."
           }
         ],
-        "watch_out": "Korea ended with an armistice ceasefire in July 1953, not a permanent peace treaty, and left Korea divided at the 38th Parallel."
+        "watch_out": "Korea ended with an armistice ceasefire in July 1953, not a permanent peace treaty."
       }
     ],
     "lesson_6": [
       {
         "stage": 1,
-        "prose_hash": "180b395ab5",
-        "prose_fp": "8687730b",
+        "prose_hash": "f9151a29f6",
+        "prose_fp": "b17fc983",
         "question_hash": "d4fd06b5a0",
         "passage": [
           {
             "hint": "Vietnam’s independence war",
-            "bullet": "After Japan fell in 1945, Ho Chi Minh declared Vietnam independent → France sent troops back against the Viet Minh"
+            "bullet": "Before 1945, France held Vietnam, Laos, and Cambodia as French Indochina."
           },
           {
             "hint": "Eisenhower’s Domino Theory",
-            "bullet": "With Mao arming the Viet Minh → Eisenhower warned of the Domino Theory if Vietnam fell to communism"
+            "bullet": "When Japan surrendered in 1945, Vietnamese communist and nationalist chief Ho Chi Minh proclaimed Vietnam free."
           },
           {
             "hint": "US funds French war",
-            "bullet": "By 1954, America paid nearly eighty per cent of France’s war costs → feared neighbouring countries would topple next"
+            "bullet": "Refusing to lose its empire, France sent troops back."
           }
         ],
         "context": [
@@ -1181,25 +1181,25 @@
             "stem": "By 1954, the United States was paying nearly ____________ per cent of ____________ war bill in Indochina."
           }
         ],
-        "watch_out": "American involvement in Vietnam started with cash and weapons for France long before US combat troops arrived in the 1960s."
+        "watch_out": "American involvement in Vietnam started with cash and weapons for."
       },
       {
         "stage": 2,
-        "prose_hash": "ce99cf2efb",
-        "prose_fp": "ca0a6604",
+        "prose_hash": "fb7401ea55",
+        "prose_fp": "a01e41f3",
         "question_hash": "4fee7dc1be",
         "passage": [
           {
             "hint": "Dien Bien Phu siege",
-            "bullet": "Viet Minh General Giáp hauled cannons onto jungle ridges → pounded French troops at Dien Bien Phu for fifty-six days"
+            "bullet": "In spring 1954, French army hopes died inside a deep jungle bowl at Dien Bien Phu."
           },
           {
             "hint": "Ten thousand French surrender",
-            "bullet": "On 7 May 1954, ten thousand French troops surrendered → humiliating defeat forced France out of Indochina"
+            "bullet": "Hauling dismantled big guns up steep peaks by bikes and ropes."
           },
           {
             "hint": "Geneva Accords divide Vietnam",
-            "bullet": "The July 1954 Geneva Accords freed Laos and Cambodia → split Vietnam at the 17th Parallel pending 1956 votes"
+            "bullet": "On 7 May 1954, ten thousand French soldiers surrendered in a crushing French defeat."
           }
         ],
         "context": [
@@ -1226,25 +1226,25 @@
             "stem": "While freeing Laos and Cambodia, Geneva divided Vietnam at the ____________ and promised reunification elections for ____________."
           }
         ],
-        "watch_out": "The 1954 Geneva Accords did not create two permanent countries—Vietnam’s split at the 17th Parallel was meant to end in 1956."
+        "watch_out": "The 1954 Geneva Accords did not create two permanent countries—Vietnam’s split."
       },
       {
         "stage": 3,
-        "prose_hash": "b5c7d3e854",
-        "prose_fp": "7a710b67",
+        "prose_hash": "35a0dace43",
+        "prose_fp": "3eab6986",
         "question_hash": "60fe875fbc",
         "passage": [
           {
             "hint": "1956 elections cancelled",
-            "bullet": "Fearing Ho Chi Minh would win easily → Eisenhower backed South Vietnamese ruler Ngo Dinh Diem in cancelling 1956 votes"
+            "bullet": "Those promised 1956 polls never took place."
           },
           {
             "hint": "Diem’s unpopular repression",
-            "bullet": "Wealthy Catholic Diem jailed critics and reversed land reform → forced Buddhist peasants into guarded Strategic Hamlets"
+            "bullet": "Knowing popular fighter Ho Chi Minh would win big."
           },
           {
             "hint": "Vietcong form in 1960",
-            "bullet": "In December 1960, southern rebels formed the Vietcong → supplied down the Ho Chi Minh Trail to win rural backing"
+            "bullet": "Yet Diem turned into Washington’s headache."
           }
         ],
         "context": [
@@ -1271,25 +1271,25 @@
             "stem": "In December 1960, southern fighters formed the ____________ and received supplies from the North along the ____________."
           }
         ],
-        "watch_out": "The Vietcong were southern Vietnamese rebels opposing Diem, supported and supplied from North Vietnam—not the regular North Vietnamese Army alone."
+        "watch_out": "The Vietcong were southern Vietnamese rebels opposing Diem."
       },
       {
         "stage": 4,
-        "prose_hash": "5e4b127207",
-        "prose_fp": "44557475",
+        "prose_hash": "9eb5793ba7",
+        "prose_fp": "5f1da087",
         "question_hash": "f74cbd67c9",
         "passage": [
           {
             "hint": "Eisenhower’s 900 advisers",
-            "bullet": "Eisenhower poured billions into Saigon’s army → sent roughly nine hundred US military advisers by 1960"
+            "bullet": "Step by step, Washington stepped into France’s empty boots."
           },
           {
             "hint": "Kennedy’s dramatic expansion",
-            "bullet": "After Cuba and Berlin crises, Kennedy raised stakes → sent helicopters, Green Berets, and over 16,300 US advisers"
+            "bullet": "Growing US involvement in Vietnam started under Eisenhower."
           },
           {
             "hint": "1963 coup against Diem",
-            "bullet": "After Buddhist monks protested Diem’s repression → Kennedy backed South Vietnamese generals overthrowing Diem in 1963"
+            "bullet": "Keen to look strong after Cuba and Berlin, President John F."
           }
         ],
         "context": [
@@ -1326,15 +1326,15 @@
         "passage": [
           {
             "hint": "Guerrillas avoid open battles",
-            "bullet": "Unlike Korea’s front lines, Vietcong fighters avoided big battles → struck ambushes and hid in underground tunnels"
+            "bullet": "By late 1963, Washington had learned the bitter lesson taught to France at Dien Bien Phu."
           },
           {
             "hint": "Peasants alienated by raids",
-            "bullet": "Heavy-handed raids and Saigon’s corruption angered villagers → made Americans look like France’s colonial replacements"
+            "bullet": "Wealth and modern weapons could not easily crush determined guerrilla fighters on their home soil."
           },
           {
             "hint": "Locked into slow escalation",
-            "bullet": "Modern weapons failed to crush local guerrillas → trapped 16,300 US troops inside a growing war by November 1963"
+            "bullet": "Unlike Korea’s open battlefronts, the Vietcong avoided large battles, striking ambushes, laying bamboo punji traps."
           }
         ],
         "context": [
@@ -1361,7 +1361,7 @@
             "stem": "Even with modern weapons by ____________, America could not crush local guerrillas, trapping ____________ US troops inside Vietnam."
           }
         ],
-        "watch_out": "Do not confuse Korea and Vietnam—in Vietnam there was no fixed front line like Korea, because Vietcong guerrillas fought inside southern villages."
+        "watch_out": "Do not confuse Korea and Vietnam—in Vietnam there was no fixed front line like Korea."
       }
     ],
     "lesson_7": [
@@ -1373,15 +1373,15 @@
         "passage": [
           {
             "hint": "1949 Soviet atomic test",
-            "bullet": "When the USSR tested its first atomic bomb in August 1949 → ended America’s nuclear shield and sparked an Arms Race"
+            "bullet": "For four years after Hiroshima, America relied on its nuclear monopoly to deter Soviet armies in Europe."
           },
           {
             "hint": "Deadlier hydrogen bombs",
-            "bullet": "America tested its first hydrogen bomb in 1952 and Moscow followed in 1953 → hundreds of times stronger than Hiroshima"
+            "bullet": "That shield vanished in August 1949 when the USSR tested its first atomic bomb."
           },
           {
             "hint": "1954 Castle Bravo fallout",
-            "bullet": "America’s fifteen-megaton Castle Bravo test in March 1954 → spread dangerous radioactive fallout across islands and civilians"
+            "bullet": "Fear gripped Washington, triggering an unstoppable nuclear Arms Race where neither superpower dared fall behind."
           }
         ],
         "context": [
@@ -1412,21 +1412,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "66a47e257e",
-        "prose_fp": "e5617ecf",
+        "prose_hash": "a0446bc0bb",
+        "prose_fp": "2a5d7216",
         "question_hash": "2ece7744d0",
         "passage": [
           {
             "hint": "West Germany joins NATO",
-            "bullet": "Fearing Soviet tanks, Western powers let West Germany rearm and join NATO on 5 May 1955 → alarmed Moscow deeply"
+            "bullet": "By 1955, nuclear terror hardened Europe’s rival blocs."
           },
           {
             "hint": "1955 Warsaw Pact",
-            "bullet": "Nine days later on 14 May 1955, eight communist states signed the Warsaw Pact → placed Eastern armies under Soviet command"
+            "bullet": "Fearing huge Soviet tank forces."
           },
           {
             "hint": "Soviet troops stay legal",
-            "bullet": "With Tito’s Yugoslavia staying out → the Warsaw Pact gave Red Army units legal rights to remain in satellite states"
+            "bullet": "Having lost 27 million dead fighting Germany, Russians viewed a rearmed West Germany in NATO with dread."
           }
         ],
         "context": [
@@ -1453,7 +1453,7 @@
             "stem": "While Marshal Tito’s independent ____________ stayed outside, the pact gave Soviet forces ____________ to remain stationed inside satellite states."
           }
         ],
-        "watch_out": "The Warsaw Pact was created in 1955 as a direct reply to West Germany joining NATO—not immediately after NATO formed in 1949."
+        "watch_out": "The Warsaw Pact was created in 1955 as a direct reply."
       },
       {
         "stage": 3,
@@ -1463,15 +1463,15 @@
         "passage": [
           {
             "hint": "1957 Soviet ICBM leap",
-            "bullet": "In August 1957, Soviet engineers tested the first ICBM → crossed the globe in thirty minutes instead of slow bombers"
+            "bullet": "Until the mid-1950s, nuclear weapons depended on slow bombers taking hours to cross oceans."
           },
           {
             "hint": "Minuteman and Polaris missiles",
-            "bullet": "America answered with Minuteman land rockets and submarine-launched Polaris missiles in 1960 → guaranteed second-strike survival"
+            "bullet": "Everything changed in August 1957 when Soviet engineers tested the."
           },
           {
             "hint": "Mutually Assured Destruction",
-            "bullet": "Hidden nuclear submarines meant no side could strike first without total ruin → created Mutually Assured Destruction"
+            "bullet": "Warning times shrank overnight inside the nuclear Arms Race."
           }
         ],
         "context": [
@@ -1498,25 +1498,25 @@
             "stem": "Guaranteed second-strike survival meant neither side could attack first without ____________, ensuring total destruction on ____________ sides."
           }
         ],
-        "watch_out": "MAD was not a signed treaty—it was the terrifying nuclear reality that launching a first strike guaranteed your own country’s destruction."
+        "watch_out": "MAD was not a signed treaty—it was the terrifying nuclear reality."
       },
       {
         "stage": 4,
-        "prose_hash": "3a838650f9",
-        "prose_fp": "776a6384",
+        "prose_hash": "38b907d38d",
+        "prose_fp": "b695baba",
         "question_hash": "fe9862b47c",
         "passage": [
           {
             "hint": "Sputnik shocks West 1957",
-            "bullet": "On 4 October 1957, Sergei Korolev launched Sputnik → showed Soviet rockets could also send nuclear ICBMs at US cities"
+            "bullet": "Rocket power turned the sky into the Cold War’s loudest boast: the Space Race."
           },
           {
             "hint": "Yuri Gagarin orbits Earth",
-            "bullet": "On 12 April 1961, Yuri Gagarin became the first human in space aboard Vostok 1 → stunned American pride"
+            "bullet": "On 4 October 1957, Soviet engineer Sergei Korolev launched Sputnik."
           },
           {
             "hint": "Tereshkova extends Soviet lead",
-            "bullet": "In 1963, Valentina Tereshkova became the first woman in orbit → gave Khrushchev huge propaganda bragging rights"
+            "bullet": "Americans panicked since Sputnik’s rocket could hurl nuclear warheads straight onto US towns."
           }
         ],
         "context": [
@@ -1543,7 +1543,7 @@
             "stem": "In 1963, Soviet space pioneer ____________ became the first woman in orbit, giving ____________ loud propaganda bragging rights."
           }
         ],
-        "watch_out": "Sputnik alarmed Americans not because it held bombs, but because its giant booster rocket proved the USSR could reach US cities."
+        "watch_out": "Sputnik alarmed Americans not because it held bombs."
       },
       {
         "stage": 5,
@@ -1553,15 +1553,15 @@
         "passage": [
           {
             "hint": "Kennedy’s 1961 Moon pledge",
-            "bullet": "Humiliated by Gagarin and Bay of Pigs → Kennedy vowed in May 1961 to land on the Moon before 1970"
+            "bullet": "Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster."
           },
           {
             "hint": "Twenty-five billion for Apollo",
-            "bullet": "Congress spent twenty-five billion dollars on NASA’s Apollo programme → backed by mathematicians such as Katherine Johnson"
+            "bullet": "In May 1961, President John F."
           },
           {
             "hint": "Apollo 11 Moon landing",
-            "bullet": "After Korolev died, Apollo 11 landed Armstrong and Aldrin on the Moon on 20 July 1969 → restored US prestige"
+            "bullet": "Kennedy announced a bold Cold War race: landing a human on the Moon before 1970."
           }
         ],
         "context": [
@@ -1588,7 +1588,7 @@
             "stem": "On 20 July 1969, ____________ landed Neil Armstrong and ____________ on the Moon before 600 million viewers."
           }
         ],
-        "watch_out": "The USSR dominated early space milestones from 1957 to 1963—America only overtook Soviet prestige with Apollo 11 in July 1969."
+        "watch_out": "The USSR dominated early space milestones from 1957 to 1963—America."
       }
     ],
     "lesson_8": [
@@ -1600,15 +1600,15 @@
         "passage": [
           {
             "hint": "Khrushchev’s Thaw after 1953",
-            "bullet": "After Stalin died in 1953, Khrushchev launched his Thaw → pulled troops from Austria in 1955 and preached peaceful coexistence"
+            "bullet": "Stalin’s death in March 1953 opened a brief breath of spring across the Cold War."
           },
           {
             "hint": "1956 Secret Speech shock",
-            "bullet": "In February 1956, Khrushchev’s Secret Speech denounced Stalin’s purges and terror → leaked rapidly across Eastern Europe"
+            "bullet": "Emerging as Soviet leader, Nikita Khrushchev launched Khrushchev’s ‘Thaw’."
           },
           {
             "hint": "False hopes of freedom",
-            "bullet": "Reformers in Poland and Hungary cheered the speech → wrongly believed Moscow would now permit real independence"
+            "bullet": "He pulled troops out of neutral Austria in 1955, met Eisenhower at Geneva."
           }
         ],
         "context": [
@@ -1645,15 +1645,15 @@
         "passage": [
           {
             "hint": "Anger against AVH terror",
-            "bullet": "Rákosi’s falling wages and brutal AVH secret police bred fury → Budapest crowds rose up on 23 October 1956"
+            "bullet": "Nowhere did the Thaw ignite faster than during the 1956 Hungarian Uprising."
           },
           {
             "hint": "Stalin statue pulled down",
-            "bullet": "Students and workers sawed down Stalin’s bronze statue → fighting erupted as AVH police fired on protesters"
+            "bullet": "On 23 October 1956, Budapest students and workers demanded free elections and Soviet withdrawal."
           },
           {
             "hint": "Nagy crosses red line",
-            "bullet": "Moscow named moderate Imre Nagy Prime Minister → Nagy then promised free elections and Warsaw Pact exit on 1 November"
+            "bullet": "Crowds sawed down Stalin’s bronze statue until only his boots remained."
           }
         ],
         "context": [
@@ -1690,15 +1690,15 @@
         "passage": [
           {
             "hint": "Dawn Soviet tank invasion",
-            "bullet": "To protect Moscow’s Warsaw Pact buffer → 200,000 Soviet troops and 4,000 tanks stormed Budapest on 4 November 1956"
+            "bullet": "Quitting the Warsaw Pact crossed Moscow’s absolute red line."
           },
           {
             "hint": "Heavy toll and execution",
-            "bullet": "Over 2,500 Hungarians died and 200,000 fled abroad → Nagy was later executed under pro-Soviet ruler János Kádár"
+            "bullet": "Fearing other satellites would follow and weaken the Soviet buffer, Khrushchev ordered 200."
           },
           {
             "hint": "West stays silent",
-            "bullet": "Distracted by the Suez Crisis and fearing nuclear war → Britain, France, and Eisenhower sent zero help to Hungary"
+            "bullet": "Heroic street fighters armed with petrol bombs fought fiercely for days."
           }
         ],
         "context": [
@@ -1725,25 +1725,25 @@
             "stem": "Britain and France were busy in the ____________, while President Eisenhower refused to risk ____________ inside Moscow’s sphere."
           }
         ],
-        "watch_out": "America did not send troops to rescue Hungary—Eisenhower condemned Moscow’s attack yet stayed out to avoid nuclear war during Suez."
+        "watch_out": "America did not send troops to rescue Hungary—Eisenhower condemned Moscow’s."
       },
       {
         "stage": 4,
-        "prose_hash": "e3b7ec257e",
-        "prose_fp": "c3a8a5ec",
+        "prose_hash": "a9f68b152b",
+        "prose_fp": "2199679c",
         "question_hash": "4ecd2747d7",
         "passage": [
           {
             "hint": "High-flying U-2 spying",
-            "bullet": "Since 1956, US U-2 spy planes photographed Soviet missile bases from 70,000 feet → thought safe from Soviet fighters"
+            "bullet": "Even after Hungary’s grief."
           },
           {
             "hint": "Gary Powers shot down",
-            "bullet": "On 1 May 1960, a Soviet missile downed CIA pilot Gary Powers → two weeks before the Paris Summit"
+            "bullet": "Yet hidden trouble lingered."
           },
           {
             "hint": "Washington caught lying",
-            "bullet": "Washington claimed a weather plane strayed off course → Khrushchev produced live pilot Powers and spy photos to trap Eisenhower"
+            "bullet": "Trouble exploded on 1 May 1960, just two weeks before Paris."
           }
         ],
         "context": [
@@ -1770,7 +1770,7 @@
             "stem": "After Washington lied about a drifting ____________ weather plane, Khrushchev revealed Powers was ____________ with intact spy cameras."
           }
         ],
-        "watch_out": "The biggest damage in the U-2 Crisis was not the lost plane—it was Eisenhower getting caught lying about a weather plane before Paris."
+        "watch_out": "The biggest damage in the U-2 Crisis was not the lost plane—it."
       },
       {
         "stage": 5,
@@ -1780,15 +1780,15 @@
         "passage": [
           {
             "hint": "Angry clash in Paris",
-            "bullet": "At Paris on 16 May 1960, Eisenhower halted U-2 flights → refused Khrushchev’s demand for a full public apology"
+            "bullet": "When leaders assembled in Paris on 16 May 1960, the mood was electric with anger."
           },
           {
             "hint": "Khrushchev storms out",
-            "bullet": "Pressured by Kremlin hardliners and Mao’s China → Khrushchev walked out after one session, killing the 1950s Thaw"
+            "bullet": "Eisenhower agreed to suspend further U-2 flights."
           },
           {
             "hint": "Quarrels passed to Kennedy",
-            "bullet": "Eisenhower cancelled his Moscow visit while Powers was jailed until a 1962 spy swap → left Berlin unsolved for Kennedy"
+            "bullet": "Facing pressure from Soviet military hardliners and criticism from Mao’s China, Khrushchev stormed out after one session."
           }
         ],
         "context": [
@@ -1815,27 +1815,27 @@
             "stem": "Eisenhower cancelled his trip to ____________, leaving unresolved quarrels over ____________ and nuclear weapons to John F. Kennedy."
           }
         ],
-        "watch_out": "Khrushchev did not storm out just over spying—Eisenhower refused a public apology, and Mao plus Kremlin hardliners pushed Khrushchev to walk."
+        "watch_out": "Khrushchev did not storm out just over spying—Eisenhower refused a public apology."
       }
     ],
     "lesson_9": [
       {
         "stage": 1,
-        "prose_hash": "92939dee82",
-        "prose_fp": "c55603f3",
+        "prose_hash": "7681fe69dd",
+        "prose_fp": "961712d4",
         "question_hash": "619ca67e28",
         "passage": [
           {
             "hint": "East-West street contrast",
-            "bullet": "West Berlin glowed with Marshall-Aid shops and higher wages → East Berlin suffered shortages and Stasi police surveillance"
+            "bullet": "Across the 1950s, a widening Refugee crisis showed communist weakness inside East Germany."
           },
           {
             "hint": "2.7 million flee west",
-            "bullet": "With country borders fenced in 1952 → 2.7 million East Germans escaped through Berlin between 1949 and 1961"
+            "bullet": "While West Berlin shone with bright shops, higher wages."
           },
           {
             "hint": "Loss of skilled workers",
-            "bullet": "Half the nation’s doctors and young engineers fled → Ulbricht warned Moscow in summer 1961 that East Germany faced collapse"
+            "bullet": "Residents compared rival worlds simply walking across neighbouring streets."
           }
         ],
         "context": [
@@ -1862,25 +1862,25 @@
             "stem": "Losing half the nation’s ____________ and young engineers led East German leader ____________ to warn Moscow of collapse."
           }
         ],
-        "watch_out": "The Berlin Wall was built to stop East Germans fleeing west—not to keep Western armies or shoppers out of East Berlin."
+        "watch_out": "The Berlin Wall was built to stop East Germans fleeing west—not."
       },
       {
         "stage": 2,
-        "prose_hash": "f204ae5c13",
-        "prose_fp": "bb788c38",
+        "prose_hash": "f63492e330",
+        "prose_fp": "34ecc018",
         "question_hash": "9d1b01899a",
         "passage": [
           {
             "hint": "1958 six-month ultimatum",
-            "bullet": "In November 1958, Khrushchev demanded Western troops quit West Berlin → warned it should become a demilitarised free city"
+            "bullet": "Hoping to close Berlin peacefully by pressure."
           },
           {
             "hint": "1961 Vienna Summit pressure",
-            "bullet": "At Vienna in June 1961, Khrushchev bullied young President Kennedy → threatened to give East Germany Western access routes by December"
+            "bullet": "\" When NATO stood firm, Khrushchev waited—testing new forty-three-year-old US leader John F."
           },
           {
             "hint": "Kennedy calls up reserves",
-            "bullet": "Kennedy refused retreat and called up 150,000 reserve soldiers → panicked 30,000 East Germans into fleeing in July 1961"
+            "bullet": "Kennedy right after Cuba’s Bay of Pigs failure."
           }
         ],
         "context": [
@@ -1911,21 +1911,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "39a8c723ba",
-        "prose_fp": "50b5c654",
+        "prose_hash": "dd5c339bec",
+        "prose_fp": "4a2fe524",
         "question_hash": "2ef6018eac",
         "passage": [
           {
             "hint": "Midnight border closure",
-            "bullet": "Just after midnight on 13 August 1961 → East German troops tore up streets, cut tunnels, and laid barbed wire"
+            "bullet": "Rather than spark nuclear war by blocking Western flights, Khrushchev let Ulbricht lock East Berlin’s half."
           },
           {
             "hint": "96-mile concrete barrier",
-            "bullet": "Concrete slabs replaced wire around all ninety-six miles enclosing West Berlin → backed by watchtowers, dogs, and death strips"
+            "bullet": "Past midnight on Sunday 13 August 1961."
           },
           {
             "hint": "Families cut off overnight",
-            "bullet": "Families woke separated on opposite sides → desperate citizens leaped from upper windows before escape routes closed forever"
+            "bullet": "Crews tore streets up, sealed subways, and rolled out miles of sharp barbed wire."
           }
         ],
         "context": [
@@ -1952,25 +1952,25 @@
             "stem": "Waking on opposite sides of the barrier, desperate East Berliners ____________ from upper windows before guards sealed ____________ forever."
           }
         ],
-        "watch_out": "The Berlin Wall ran around the entire 96-mile border enclosing West Berlin—not just a single line down the city centre."
+        "watch_out": "The Berlin Wall ran around the entire 96-mile border enclosing."
       },
       {
         "stage": 4,
-        "prose_hash": "db96f43929",
-        "prose_fp": "c3053887",
+        "prose_hash": "3cc9640683",
+        "prose_fp": "3b05657e",
         "question_hash": "fa824dc5ad",
         "passage": [
           {
             "hint": "Wall better than war",
-            "bullet": "Privately relieved Khrushchev left Western air corridors open → Kennedy launched no military strike and sent 1,500 US soldiers"
+            "bullet": "In private, Kennedy’s response showed clear relief."
           },
           {
             "hint": "Checkpoint Charlie tank standoff",
-            "bullet": "On 27 October 1961, East German guards checked a US diplomat → American and Soviet tanks faced off for sixteen hours"
+            "bullet": "\" Since Khrushchev built strictly on eastern soil without hitting air lanes."
           },
           {
             "hint": "Secret back-channel retreat",
-            "bullet": "Kennedy and Khrushchev sent secret back-channel messages → pulled both loaded tank columns back step by step"
+            "bullet": "Instead, Kennedy sent 1,500 US soldiers down the autobahn to calm West Berlin."
           }
         ],
         "context": [
@@ -1997,25 +1997,25 @@
             "stem": "To avoid sparking nuclear combat, secret ____________ messages between ____________ and Khrushchev pulled both tank columns back."
           }
         ],
-        "watch_out": "Kennedy did not try to knock the Wall down—he accepted it as better than war while defending Western rights at Checkpoint Charlie."
+        "watch_out": "Kennedy did not try to knock the Wall down—he accepted it."
       },
       {
         "stage": 5,
-        "prose_hash": "b33075f486",
-        "prose_fp": "92dcc992",
+        "prose_hash": "b912d7f515",
+        "prose_fp": "c28425a3",
         "question_hash": "caebbbf820",
         "passage": [
           {
             "hint": "Refugee crisis stopped overnight",
-            "bullet": "Sealing the border stopped East Germany’s brain drain overnight → Moscow dropped its threat to seize West Berlin by force"
+            "bullet": "The impact of the Berlin Wall on East–West relations pushed two opposite ways."
           },
           {
             "hint": "Cold War tensions cool",
-            "bullet": "With Germany’s split settled in concrete → dangerous crises over Berlin access routes cooled after October 1961"
+            "bullet": "Closing the border stopped East Germany’s refugee drain overnight."
           },
           {
             "hint": "Severe communist propaganda blow",
-            "bullet": "Needing guards to trap citizens embarrassed Moscow → Kennedy’s 1963 Berlin speech turned the Wall into a symbol of freedom"
+            "bullet": "With divided Germany frozen in stone, dangerous clashes over European roads cooled sharply after October 1961."
           }
         ],
         "context": [
@@ -2042,27 +2042,27 @@
             "stem": "Visiting West Berlin in June 1963, President Kennedy stood beside the Wall and declared ____________ before roaring ____________."
           }
         ],
-        "watch_out": "The Berlin Wall had two opposite effects: it cooled dangerous military tension over Berlin, yet dealt communism a huge propaganda defeat."
+        "watch_out": "The Berlin Wall had two opposite effects."
       }
     ],
     "lesson_10": [
       {
         "stage": 1,
-        "prose_hash": "ea4f28c4ae",
-        "prose_fp": "d68e0a8b",
+        "prose_hash": "6e32a5d8b1",
+        "prose_fp": "49d67036",
         "question_hash": "fc52cc431c",
         "passage": [
           {
             "hint": "Castro topples Batista 1959",
-            "bullet": "In January 1959, Fidel Castro overthrew US-backed dictator Fulgencio Batista → promised land reform and Cuban independence"
+            "bullet": "For decades, Cuba just ninety miles off Florida ran like an American business yard."
           },
           {
             "hint": "US ties break down",
-            "bullet": "Castro seized US-owned ranches and oil refineries → Eisenhower banned Cuban sugar imports and cut diplomatic ties by January 1961"
+            "bullet": "US firms owned Cuba’s sugar mills, phones, and trains under harsh dictator Fulgencio Batista."
           },
           {
             "hint": "Cuba turns to Moscow",
-            "bullet": "Needing markets and protection → Castro traded sugar with Khrushchev for Soviet oil, tractors, and weapons"
+            "bullet": "In January 1959, Fidel Castro’s 1959 Cuban Revolution ousted Batista after guerrilla war."
           }
         ],
         "context": [
@@ -2089,25 +2089,25 @@
             "stem": "Seeking markets and protection, Castro turned to ____________, who bought Cuban sugar and shipped Soviet oil and ____________."
           }
         ],
-        "watch_out": "Castro did not start his 1959 revolution as a loyal Soviet puppet—US sugar bans and isolation pushed Cuba toward Moscow."
+        "watch_out": "Castro did not start his 1959 revolution as a loyal."
       },
       {
         "stage": 2,
-        "prose_hash": "f9be280bcc",
-        "prose_fp": "92d3c631",
+        "prose_hash": "46c9bee751",
+        "prose_fp": "61fa56be",
         "question_hash": "10e6aaeef9",
         "passage": [
           {
             "hint": "CIA-backed exile landing",
-            "bullet": "On 17 April 1961, 1,400 CIA-trained Cuban exiles landed at the Bay of Pigs → expected Cubans to rise up"
+            "bullet": "Taking over a secret CIA scheme, Kennedy backed a covert raid to hide US hands."
           },
           {
             "hint": "Total Cuban defeat",
-            "bullet": "Villagers stayed loyal and Kennedy cancelled US airstrikes → 20,000 Cuban troops killed over a hundred invaders and captured the rest"
+            "bullet": "On 17 April 1961, 1."
           },
           {
             "hint": "Humiliation drives Soviet pact",
-            "bullet": "The defeat humiliated Kennedy before Khrushchev → Castro declared himself Marxist-Leninist and asked Moscow for weapons"
+            "bullet": "Villagers stayed loyal, and Kennedy halted US airstrikes to hide blame."
           }
         ],
         "context": [
@@ -2134,7 +2134,7 @@
             "stem": "Fearing another US attack after the defeat, Castro declared himself a ____________ and asked Moscow for ____________ protection."
           }
         ],
-        "watch_out": "Regular US soldiers did not invade at the Bay of Pigs—1,400 CIA-trained Cuban exiles landed without promised US air cover."
+        "watch_out": "Regular US soldiers did not invade at the Bay of Pigs—1."
       },
       {
         "stage": 3,
@@ -2144,15 +2144,15 @@
         "passage": [
           {
             "hint": "Three Soviet goals 1962",
-            "bullet": "Khrushchev placed missiles in Cuba to guard Castro → matched US Turkey missiles and doubled Soviet reach cheaply"
+            "bullet": "In spring 1962, Khrushchev saw a bold solution to three problems at once."
           },
           {
             "hint": "Secret summer build-up",
-            "bullet": "Over summer 1962, Soviet freighters smuggled 42,000 troops and nuclear warheads → hid missile sites inside Cuban forests"
+            "bullet": "Secretly placing medium-range nuclear missiles in Cuba would shield Castro from US invasion."
           },
           {
             "hint": "14 October U-2 photos",
-            "bullet": "On 14 October 1962, a US U-2 plane photographed launch pads at San Cristóbal → triggered Kennedy’s secret ExComm crisis talks"
+            "bullet": "They also offset American Jupiter nuclear missiles in Turkey."
           }
         ],
         "context": [
@@ -2179,25 +2179,25 @@
             "stem": "On 14 October 1962, an American ____________ photographed launch pads at San Cristóbal, unleashing the ____________."
           }
         ],
-        "watch_out": "Khrushchev did not place missiles in Cuba merely to provoke America—he wanted to protect Cuba and offset US missiles in Turkey."
+        "watch_out": "Khrushchev did not place missiles in Cuba merely to provoke America—he."
       },
       {
         "stage": 4,
-        "prose_hash": "e021261249",
-        "prose_fp": "d17826e2",
+        "prose_hash": "a358109178",
+        "prose_fp": "29d5c460",
         "question_hash": "3d26bd353f",
         "passage": [
           {
             "hint": "Quarantine around Cuba",
-            "bullet": "Rejecting ExComm calls to bomb Cuba → Kennedy ordered a naval blockade called a quarantine and put forces at DEFCON 2"
+            "bullet": "Through tense thirteen days, US hawks urged instant air raids, yet Kennedy picked a calmer middle path."
           },
           {
             "hint": "Black Saturday nuclear brink",
-            "bullet": "Soviet ships halted at the blockade line → yet a U-2 plane was shot down over Cuba on Black Saturday"
+            "bullet": "On television on 22 October."
           },
           {
             "hint": "Arkhipov stops nuclear torpedo",
-            "bullet": "Under US depth charges aboard submarine B-59 → deputy captain Vasili Arkhipov refused to fire a nuclear torpedo"
+            "bullet": "Nuclear bombers flew on DEFCON 2 while millions feared war."
           }
         ],
         "context": [
@@ -2224,25 +2224,25 @@
             "stem": "Aboard Soviet submarine B-59 under warning depth charges, deputy captain ____________ alone refused to fire a ____________."
           }
         ],
-        "watch_out": "Kennedy called his blockade a quarantine rather than a war blockade, and Soviet officer Vasili Arkhipov secretly prevented a nuclear torpedo launch."
+        "watch_out": "Kennedy called his blockade a quarantine rather than a war blockade."
       },
       {
         "stage": 5,
-        "prose_hash": "eb04bbfad2",
-        "prose_fp": "05ec24dc",
+        "prose_hash": "d02a351cbf",
+        "prose_fp": "7b6d2a26",
         "question_hash": "7041bf0537",
         "passage": [
           {
             "hint": "Public and secret trade",
-            "bullet": "Khrushchev removed Cuban missiles for a US pledge not to invade Cuba → America secretly agreed to remove Turkey missiles later"
+            "bullet": "Late on 27 October, Attorney General Robert Kennedy cut a quiet trade with Soviet envoy Dobrynin."
           },
           {
             "hint": "1963 Moscow–Washington Hotline",
-            "bullet": "Shaken by slow telegrams during the crisis → capitals built the 1963 Moscow–Washington Hotline for instant leader contact"
+            "bullet": "Publicly, Khrushchev promised to pull Cuban missiles out if Washington pledged never to invade Cuba."
           },
           {
             "hint": "Limited Test Ban Treaty",
-            "bullet": "In August 1963, the USA, USSR, and Britain signed the Limited Test Ban Treaty → ended open-air and underwater blasts"
+            "bullet": "Privately, America agreed to remove old Jupiter rockets from Turkey."
           }
         ],
         "context": [
@@ -2275,21 +2275,21 @@
     "lesson_11": [
       {
         "stage": 1,
-        "prose_hash": "2e716b9e23",
-        "prose_fp": "4bb4cb1d",
+        "prose_hash": "5e16852672",
+        "prose_fp": "59e1e664",
         "question_hash": "e3d995e90e",
         "passage": [
           {
             "hint": "Novotný’s harsh stagnation",
-            "bullet": "Twenty years of Novotný’s central planning drained living standards → Prague students protesting darkness were beaten in October 1967"
+            "bullet": "Before communism, Czechoslovakia boasted Central Europe’s richest plants and proud free rule."
           },
           {
             "hint": "Dubček elected January 1968",
-            "bullet": "Alarmed by strikes, the Czechoslovak Communist Party removed Novotný in January 1968 → elected Slovak reformer Alexander Dubček"
+            "bullet": "Yet twenty years of rigid Moscow plans under hardliner Antonín Novotný drained daily living standards."
           },
           {
             "hint": "Moscow misreads loyal reformer",
-            "bullet": "Moscow accepted Dubček as a lifelong communist raised partly in Russia → did not foresee the Prague Spring"
+            "bullet": "Pay stalled, shops lacked basics, and police beat Prague students protesting power cuts in October 1967."
           }
         ],
         "context": [
@@ -2320,21 +2320,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "c6fdd88b98",
-        "prose_fp": "dc0b767c",
+        "prose_hash": "91abd6e3f1",
+        "prose_fp": "d6f7af29",
         "question_hash": "f363629e3a",
         "passage": [
           {
             "hint": "Loyal to Warsaw Pact",
-            "bullet": "Avoiding Hungary’s 1956 walkout → Dubček stressed Czechoslovakia would stay loyal to Moscow and the Warsaw Pact"
+            "bullet": "Careful not to copy Hungary’s 1956 pact exit, Dubček stressed Czechoslovakia stayed loyal inside Moscow’s Warsaw Pact."
           },
           {
             "hint": "April 1968 Action Programme",
-            "bullet": "Dubček’s Action Programme sought socialism with a human face → ended censorship, curbed secret police, and allowed Western travel"
+            "bullet": "Even so, his April 1968 Action Programme launched bold."
           },
           {
             "hint": "Hardliner neighbours panic",
-            "bullet": "Vaculík’s Two Thousand Words urged faster democracy → Ulbricht and Gomułka begged Brezhnev to crush reforms before they spread"
+            "bullet": "Overnight, state press, radio, and TV bans ended, letting journalists expose Stalin-era crimes openly."
           }
         ],
         "context": [
@@ -2365,21 +2365,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "948f85c805",
-        "prose_fp": "72917919",
+        "prose_hash": "4764c4cc3d",
+        "prose_fp": "08933612",
         "question_hash": "521e089d1d",
         "passage": [
           {
             "hint": "500,000 invade August 1968",
-            "bullet": "On 20 August 1968, Brezhnev sent 500,000 Warsaw Pact troops into Czechoslovakia → seized Prague airport and arrested Dubček"
+            "bullet": "When summer talks failed to bring back press bans, Moscow’s patience snapped."
           },
           {
             "hint": "Peaceful civilian defiance",
-            "bullet": "Dubček ordered the Czech army not to fight → citizens painted over street signs and ran pirate radio broadcasts"
+            "bullet": "Late on 20 August 1968, Soviet leader Leonid Brezhnev sent the massive Warsaw Pact invasion August 1968."
           },
           {
             "hint": "Reforms reversed in Moscow",
-            "bullet": "Over one hundred civilians died in clashes → Dubček was forced in Moscow to sign a deal ending reforms"
+            "bullet": "Five hundred thousand Soviet, Polish, Hungarian, and Bulgarian troops entered Czechoslovakia while Romania refused to join."
           }
         ],
         "context": [
@@ -2406,25 +2406,25 @@
             "stem": "After over one hundred citizens died, Dubček was taken to ____________ and forced to sign a protocol ____________ his reforms."
           }
         ],
-        "watch_out": "The Czech army did not fight Soviet tanks like Hungary in 1956—Dubček ordered non-violence, so civilians used peaceful defiance instead."
+        "watch_out": "The Czech army did not fight Soviet tanks like Hungary in 1956—Dubček ordered non-violence."
       },
       {
         "stage": 4,
-        "prose_hash": "82342f71ce",
-        "prose_fp": "0147b344",
+        "prose_hash": "f081d3e4cc",
+        "prose_fp": "e6a839bc",
         "question_hash": "09991fc544",
         "passage": [
           {
             "hint": "Brezhnev Doctrine rule",
-            "bullet": "In November 1968, the Brezhnev Doctrine claimed Moscow’s right → could invade any socialist state drifting toward capitalism"
+            "bullet": "To defend crushing an ally that never left its pact."
           },
           {
             "hint": "Husák enforces normalisation",
-            "bullet": "Hardliner Gustáv Husák replaced Dubček in April 1969 → restored censorship and sacked half a million party workers"
+            "bullet": "Speaking in Warsaw."
           },
           {
             "hint": "Jan Palach’s tragic protest",
-            "bullet": "Student Jan Palach set himself on fire in Wenceslas Square → protested normalisation while Soviet tanks guaranteed hardline rule"
+            "bullet": "At home in Prague, hardliner Gustáv Husák replaced Dubček in April 1969 to run grim \"normalisation."
           }
         ],
         "context": [
@@ -2451,7 +2451,7 @@
             "stem": "To shake public conscience against the crackdown, student ____________ set himself on fire in ____________."
           }
         ],
-        "watch_out": "Do not confuse the Truman Doctrine with the Brezhnev Doctrine—Truman promised aid against communism, while Brezhnev justified invading communist allies."
+        "watch_out": "Do not confuse the Truman Doctrine with the Brezhnev Doctrine—Truman promised aid against communism."
       },
       {
         "stage": 5,
@@ -2461,15 +2461,15 @@
         "passage": [
           {
             "hint": "US avoids military action",
-            "bullet": "Bogged down in Vietnam, President Johnson condemned the invasion at the UN → took zero military action"
+            "bullet": "Western reaction followed the grim 1956 Hungarian pattern."
           },
           {
             "hint": "Communist allies condemn tanks",
-            "bullet": "Romania’s Ceaușescu and Yugoslavia’s Tito joined European communist parties → publicly condemned Moscow’s 1968 invasion"
+            "bullet": "Bogged down in the Vietnam War."
           },
           {
             "hint": "China turns toward Washington",
-            "bullet": "Fearing Brezhnev might use his invasion rule on Beijing → Mao’s China moved closer to Washington by 1972"
+            "bullet": "He denounced the August 1968 attack at the United Nations yet took zero action."
           }
         ],
         "context": [
@@ -2502,21 +2502,21 @@
     "lesson_12": [
       {
         "stage": 1,
-        "prose_hash": "03dcafa0d8",
-        "prose_fp": "dfb50661",
+        "prose_hash": "8d82052a88",
+        "prose_fp": "0bc67927",
         "question_hash": "4ca3595d39",
         "passage": [
           {
             "hint": "Nuclear parity stalemate",
-            "bullet": "Since 1968, both superpowers held enough missiles to destroy each other → reached nuclear parity stalemate yet stayed hostile"
+            "bullet": "By 1968, both superpowers held enough ICBMs and subs to."
           },
           {
             "hint": "Proxy wars keep burning",
-            "bullet": "Moscow armed Hanoi and Arab states after 1967 → Washington bombed Vietnam and armed Israel"
+            "bullet": "Still, deep causes of Cold War tension kept friction sharp."
           },
           {
             "hint": "Border clashes and spying",
-            "bullet": "Soviet and Chinese troops clashed along the Ussuri River in 1969 → CIA and KGB spies hunted secrets worldwide"
+            "bullet": "In Vietnam, US B-52 jets bombed Hanoi targets while Soviet freighters shipped anti-aircraft rockets north."
           }
         ],
         "context": [
@@ -2543,25 +2543,25 @@
             "stem": "Along the frozen Ussuri ____________ in 1969, Soviet and Chinese troops fought skirmishes while ____________ and KGB spies hunted secrets."
           }
         ],
-        "watch_out": "Nuclear parity by 1968 did not end Cold War hostility—proxy wars in Vietnam and the Middle East kept tension sharp."
+        "watch_out": "Nuclear parity by 1968 did not end Cold War hostility—proxy."
       },
       {
         "stage": 2,
-        "prose_hash": "70e6eba720",
-        "prose_fp": "7b2ae1d8",
+        "prose_hash": "05cdda0789",
+        "prose_fp": "d7a02957",
         "question_hash": "ebdf84a7f9",
         "passage": [
           {
             "hint": "KGB crackdown on critics",
-            "bullet": "Brezhnev blocked Jewish emigration, jammed Western radio → locked critics in Arctic camps or psychiatric hospitals"
+            "bullet": "Inside the USSR, Brezhnev ended Khrushchev’s book openness, tightening Soviet human rights abuses."
           },
           {
             "hint": "Red Square Prague protest",
-            "bullet": "On 25 August 1968, Natalya Gorbanevskaya and six protesters opposed the Prague invasion in Red Square → arrested by the KGB"
+            "bullet": "KGB agents jammed Western radio, blocked Jewish exit visas."
           },
           {
             "hint": "Sakharov and samizdat writers",
-            "bullet": "Andrei Sakharov founded the 1970 Moscow Human Rights Committee → Solzhenitsyn and underground samizdat exposed camp abuses"
+            "bullet": "On 25 August 1968."
           }
         ],
         "context": [
@@ -2592,21 +2592,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "06af58f730",
-        "prose_fp": "92954aa8",
+        "prose_hash": "5cf1ee705f",
+        "prose_fp": "e1469db2",
         "question_hash": "b42e9694b7",
         "passage": [
           {
             "hint": "America’s Vietnam drain",
-            "bullet": "Bleeding money and unity in Vietnam → Nixon and Kissinger hoped Soviet pressure on Hanoi would aid US exit"
+            "bullet": "By 1969, hard costs drove both sides toward Détente—a calmer cooling of Cold War clashes."
           },
           {
             "hint": "Soviet economic shortages",
-            "bullet": "Huge arms bills starved Soviet farms and shops → forced Moscow to buy American grain and Western technology"
+            "bullet": "America bled money and home unity in Vietnam amid inflation and campus riots."
           },
           {
             "hint": "Nixon’s 1972 Beijing visit",
-            "bullet": "In February 1972, Nixon visited Mao in Beijing → fearing a China–US tie, Brezhnev eagerly invited Nixon to Moscow"
+            "bullet": "President Richard Nixon and aide Henry Kissinger hoped Soviet."
           }
         ],
         "context": [
@@ -2637,21 +2637,21 @@
       },
       {
         "stage": 4,
-        "prose_hash": "0086e17393",
-        "prose_fp": "c642aef8",
+        "prose_hash": "5ebf358322",
+        "prose_fp": "468f30b0",
         "question_hash": "92f4f2e98e",
         "passage": [
           {
             "hint": "Brandt’s Ostpolitik treaties",
-            "bullet": "From 1969, West German Chancellor Willy Brandt’s Ostpolitik signed treaties with Moscow and Poland → accepted post-1945 borders"
+            "bullet": "Before Moscow handshakes in 1972, German friction needed peace to open Détente."
           },
           {
             "hint": "1971 Four-Power Berlin deal",
-            "bullet": "In September 1971, the Four-Power Berlin Agreement secured Western access → eased German tension before Moscow talks"
+            "bullet": "From 1969, West German leader Willy Brandt pushed Ostpolitik \"Eastern Policy\"."
           },
           {
             "hint": "ABM shield cost fears",
-            "bullet": "Nuclear parity meant costly anti-ballistic shields risked a ruinous new race → Apollo 8’s Earth photo stressed shared survival"
+            "bullet": "September 1971’s Four-Power Berlin pact locked safe Western roads into West Berlin."
           }
         ],
         "context": [
@@ -2678,25 +2678,25 @@
             "stem": "Under nuclear parity, expensive ____________ shields threatened a ruinous new spending race, making ____________ attractive by 1972."
           }
         ],
-        "watch_out": "Détente did not start suddenly in Moscow in May 1972—Willy Brandt’s Ostpolitik and the 1971 Berlin Agreement cleared the road first."
+        "watch_out": "Détente did not start suddenly in Moscow in May 1972—Willy Brandt’s."
       },
       {
         "stage": 5,
-        "prose_hash": "caae04e1e9",
-        "prose_fp": "a17df0f7",
+        "prose_hash": "e80d3c8044",
+        "prose_fp": "4e534c46",
         "question_hash": "b068387292",
         "passage": [
           {
             "hint": "Nixon’s historic Moscow visit",
-            "bullet": "In May 1972, Nixon became the first serving US president in Moscow → signed SALT I deals with Brezhnev"
+            "bullet": "In May 1972, Richard Nixon became the first sitting US president to visit Moscow."
           },
           {
             "hint": "ICBM freeze and ABMs",
-            "bullet": "SALT I froze land ICBMs and submarine launchers for five years → limited each side to two ABM defensive sites"
+            "bullet": "At Kremlin feasts, Nixon and Brezhnev signed historic Strategic Arms Limitation Talks SALT I, May 1972 pacts."
           },
           {
             "hint": "Clear limits remain",
-            "bullet": "Bombers, cruise missiles, and MIRV warheads stayed uncapped → Soviet human rights abuses also persisted beyond 1972"
+            "bullet": "An Interim pact froze land ICBMs and sub launchers for five years."
           }
         ],
         "context": [
@@ -2723,7 +2723,7 @@
             "stem": "Despite historic calm, bombers, cruise missiles, and multiple-warhead ____________ stayed uncapped alongside ongoing Soviet ____________."
           }
         ],
-        "watch_out": "SALT I did not abolish nuclear weapons or cap multiple MIRV warheads—it only froze missile launchers for five years and limited ABM sites."
+        "watch_out": "SALT I did not abolish nuclear weapons or cap multiple MIRV warheads—it."
       }
     ]
   }

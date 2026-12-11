@@ -85,7 +85,7 @@ const MOCK_PAPERS = [
         'If, in a crisis like this, we run away from obligations of honour and interest as regards the Belgian Treaty, I doubt whether whatever material force we might have at the end would be of much value in the face of the respect we should have lost. We have great interests in Belgium’s independence along the Channel coast, and we cannot stand idly by while Europe falls under one military power.',
     },
     q1: {
-      stem: 'Study Source A. Source A shows bitter French grief and hostility toward Germany over Alsace-Lorraine. How do you know? Explain your answer using Source A and your contextual knowledge.',
+      stem: 'Study Source A. Source A shows bitter French grief and hostility toward Germany over lost border lands. How do you know? Explain your answer using Source A and your contextual knowledge.',
       model:
         '<p>Source A vividly demonstrates lasting French grief and hostility toward Germany over Alsace-Lorraine because Alsatian artist Jean-Jacques Henner dresses a young Alsatian woman in stark black mourning clothes while pinning a small French tricolour cockade inside her traditional black Alsatian bow beneath the inscription “1871 — ELLE ATTEND” (“She Waits”). From contextual knowledge, France lost iron-rich Alsace-Lorraine after defeat by Prussia in 1871; Bismarck then forged the 1882 Triple Alliance to isolate France, pushing Paris to escape encirclement through the 1894 Franco-Russian Alliance and 1904 Entente Cordiale with Britain.</p>',
     },
