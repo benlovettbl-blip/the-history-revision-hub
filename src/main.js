@@ -640,6 +640,14 @@ const bootHistoryHubApp = async () => {
     ) {
       normView = 'research-labs';
       normUnit = null;
+    } else if (
+      normView === 'museum' ||
+      normView === 'artifacts' ||
+      normView === 'artefacts' ||
+      normView === 'museum-archive'
+    ) {
+      normView = 'museum';
+      normUnit = normUnit || 'ALL';
     } else if (normView === 'usa' || normView === 'gcse_usa' || normView === 'gcse_usa_1954_1975') {
       normView = 'lessons';
       normUnit = 'usa';

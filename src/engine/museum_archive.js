@@ -421,15 +421,13 @@ export function renderUnitMuseumGridHTML(
   const scoped = getScopedMuseumStats({ explicitUnitId: cleanUnit, externalIds });
   if (!col) {
     return `
-      <div class="hh-museum-shell">
-        <div class="hh-museum-header">
-          <div>
-            <h3 class="hh-museum-title">🏛️ Unit Museum Archive</h3>
-            <p class="hh-museum-subtitle">This unit does not have a bespoke Museum Archive yet. Explore the active exhibition archives below.</p>
-          </div>
+      <div class="hh-museum-header">
+        <div>
+          <h3 class="hh-museum-title">🏛️ Unit Museum Archive</h3>
+          <p class="hh-museum-subtitle">This unit does not have a bespoke Museum Archive yet. Explore the active exhibition archives below.</p>
         </div>
-        ${renderMultiUnitMuseumShelfHTML({ externalIds, explicitUnitId: cleanUnit })}
       </div>
+      ${renderMultiUnitMuseumShelfHTML({ externalIds, explicitUnitId: cleanUnit })}
     `;
   }
 
@@ -617,18 +615,25 @@ function ensureDialog(id, cls) {
   return dlg;
 }
 
-function renderCabinetDialogContent() {
-  const dlg = document.getElementById('hh-museum-cabinet-dialog');
-  if (!dlg) return;
-
-  const explicitScopeId = activeCabinetState.unitId && activeCabinetState.unitId !== 'ALL' ? activeCabinetState.unitId : '';
+function buildMuseumArchiveMarkup(unitId = 'ALL', externalIds = null) {
+  let cleanUnit = String(unitId || 'ALL').trim() || 'ALL';
+  if (isKs2MuseumScopeActive('') && cleanUnit && cleanUnit !== 'ALL' && !isKs2UnitId(cleanUnit)) {
+    cleanUnit = 'ALL';
+  }
+  const explicitScopeId = cleanUnit && cleanUnit !== 'ALL' ? cleanUnit : '';
   const scopedUnitIds = getScopedMuseumUnitIds({ explicitUnitId: explicitScopeId });
-  if (activeCabinetState.unitId !== 'ALL' && !scopedUnitIds.includes(activeCabinetState.unitId)) {
-    activeCabinetState.unitId = scopedUnitIds.length === 1 ? scopedUnitIds[0] : 'ALL';
+  let resolvedUnit =
+    cleanUnit !== 'ALL' && getUnitRelicCollection(cleanUnit) && scopedUnitIds.includes(cleanUnit)
+      ? cleanUnit
+      : 'ALL';
+  if (resolvedUnit === 'ALL' && scopedUnitIds.length === 1) {
+    resolvedUnit = scopedUnitIds[0];
   }
-  if (activeCabinetState.unitId === 'ALL' && scopedUnitIds.length === 1) {
-    activeCabinetState.unitId = scopedUnitIds[0];
-  }
+
+  activeCabinetState = {
+    unitId: resolvedUnit,
+    externalIds: Array.isArray(externalIds) ? externalIds : null,
+  };
 
   const tabsList = [
     ...(scopedUnitIds.length > 1 ? [{ id: 'ALL', label: 'All Units' }] : []),
@@ -657,12 +662,23 @@ function renderCabinetDialogContent() {
     activeCabinetState.unitId === 'ALL' || !getUnitRelicCollection(activeCabinetState.unitId)
       ? renderMultiUnitMuseumShelfHTML({
           externalIds: activeCabinetState.externalIds,
-          explicitUnitId: explicitScopeId,
+          explicitUnitId: activeCabinetState.unitId === 'ALL' ? '' : activeCabinetState.unitId,
         })
       : renderUnitMuseumGridHTML(activeCabinetState.unitId, {
           externalIds: activeCabinetState.externalIds,
           showAllUnitsBtn: false,
         });
+
+  return { tabsHtml, bodyHtml };
+}
+
+function renderCabinetDialogContent() {
+  const dlg = document.getElementById('hh-museum-cabinet-dialog');
+  if (!dlg) return;
+  const { tabsHtml, bodyHtml } = buildMuseumArchiveMarkup(
+    activeCabinetState.unitId,
+    activeCabinetState.externalIds,
+  );
 
   dlg.innerHTML = `
     <div class="hh-museum-dialog-inner">
@@ -677,34 +693,41 @@ function renderCabinetDialogContent() {
   `;
 }
 
+export function renderMuseumArchiveView(unitId = 'ALL', options = {}) {
+  if (typeof document === 'undefined') return;
+  const legacyDlg = document.getElementById('hh-museum-cabinet-dialog');
+  if (legacyDlg && legacyDlg.open) legacyDlg.close();
+
+  const mainContent = document.getElementById('main-content');
+  if (!mainContent) return;
+
+  const externalIds = Array.isArray(options?.externalIds) ? options.externalIds : null;
+  const { tabsHtml, bodyHtml } = buildMuseumArchiveMarkup(unitId, externalIds);
+
+  mainContent.innerHTML = `
+    <section class="hh-museum-page" id="hh-museum-page-root" aria-label="Museum Exhibition Archive">
+      <div class="hh-museum-page-topbar">
+        <div class="hh-museum-unit-tabs" style="margin-bottom:0;">${tabsHtml}</div>
+      </div>
+      ${bodyHtml}
+    </section>
+  `;
+}
+
 export function openMuseumCabinetModal({ unitId = '', externalIds = null } = {}) {
   if (typeof document === 'undefined') return;
-  let cleanUnit = String(unitId || '').trim();
+  const cleanUnit = String(unitId || '').trim() || 'ALL';
   if (isMuseumExcludedUnit(cleanUnit) && !externalIds) return;
-  if (isKs2MuseumScopeActive('') && cleanUnit && cleanUnit !== 'ALL' && !isKs2UnitId(cleanUnit)) {
-    cleanUnit = 'ALL';
-  }
-  const scopedUnitIds = getScopedMuseumUnitIds({
-    explicitUnitId: cleanUnit && cleanUnit !== 'ALL' ? cleanUnit : '',
-  });
-  let resolvedUnit = cleanUnit && getUnitRelicCollection(cleanUnit) && scopedUnitIds.includes(cleanUnit) ? cleanUnit : 'ALL';
-  if (resolvedUnit === 'ALL' && scopedUnitIds.length === 1) {
-    resolvedUnit = scopedUnitIds[0];
+
+  const legacyDlg = document.getElementById('hh-museum-cabinet-dialog');
+  if (legacyDlg && legacyDlg.open) legacyDlg.close();
+
+  if (!externalIds && typeof window.switchView === 'function') {
+    window.switchView('museum', cleanUnit);
+    return;
   }
 
-  activeCabinetState = {
-    unitId: resolvedUnit,
-    externalIds: Array.isArray(externalIds) ? externalIds : null,
-  };
-
-  const dlg = ensureDialog('hh-museum-cabinet-dialog', 'hh-museum-dialog');
-  if (!dlg) return;
-  renderCabinetDialogContent();
-  if (typeof dlg.showModal === 'function') {
-    if (!dlg.open) dlg.showModal();
-  } else {
-    dlg.setAttribute('open', 'open');
-  }
+  renderMuseumArchiveView(cleanUnit, { externalIds });
 }
 
 export function openMuseumExhibitLightbox(exhibitId, isCuratedHint = true) {
@@ -829,13 +852,28 @@ if (typeof window !== 'undefined') {
   window.hhOpenMuseumCabinet = openMuseumCabinetModal;
   window.hhOpenMuseumExhibit = openMuseumExhibitLightbox;
   window._hhSwitchCabinetUnit = function (unitId) {
-    activeCabinetState.unitId = unitId || 'ALL';
+    const nextUnit = unitId || 'ALL';
+    if (!activeCabinetState.externalIds && typeof window.switchView === 'function') {
+      window.switchView('museum', nextUnit);
+      return;
+    }
+    if (document.getElementById('hh-museum-page-root')) {
+      renderMuseumArchiveView(nextUnit, { externalIds: activeCabinetState.externalIds });
+      return;
+    }
+    activeCabinetState.unitId = nextUnit;
     renderCabinetDialogContent();
   };
   window._hhToggleMuseumTeacherPreview = function () {
     if (!isStaffModeDomActive()) return;
     teacherPreviewAllExhibits = !teacherPreviewAllExhibits;
-    renderCabinetDialogContent();
+    if (document.getElementById('hh-museum-page-root')) {
+      renderMuseumArchiveView(activeCabinetState.unitId, {
+        externalIds: activeCabinetState.externalIds,
+      });
+    } else {
+      renderCabinetDialogContent();
+    }
     if (typeof window.rfbRerenderIfOpen === 'function') {
       window.rfbRerenderIfOpen();
     }

@@ -1400,6 +1400,14 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
   ) {
     viewName = 'research-labs';
     param = null;
+  } else if (
+    rawView === 'museum' ||
+    rawView === 'artifacts' ||
+    rawView === 'artefacts' ||
+    rawView === 'museum-archive'
+  ) {
+    viewName = 'museum';
+    param = param || 'ALL';
   } else if (rawView === 'usa' || rawView === 'gcse_usa' || rawView === 'gcse_usa_1954_1975') {
     viewName = 'lessons';
     param = 'usa';
@@ -2064,6 +2072,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     viewName === 'chess' ||
     viewName === 'masterpiece' ||
     viewName === 'gallery' ||
+    (viewName === 'museum' && (!param || param === 'ALL')) ||
     (viewName === 'booklet' && (!param || param === 'all'));
 
   if (isGlobalView) {
@@ -2307,6 +2316,17 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
   } else if (viewName === 'chess') {
     const { renderChessHubView } = await import('./chess_zone.js');
     renderChessHubView();
+  } else if (viewName === 'museum') {
+    if (param && param !== 'ALL') {
+      await loadUnit(param);
+      document
+        .querySelectorAll('#sidebar-unit-workspace .nav-item')
+        .forEach((el) => el.classList.remove('active'));
+      const museumNavEl = document.getElementById('nav-unit-museum');
+      if (museumNavEl) museumNavEl.classList.add('active');
+    }
+    const { renderMuseumArchiveView } = await import('./engine/museum_archive.js');
+    renderMuseumArchiveView(param || 'ALL');
   } else if (viewName === 'masterpiece' || viewName === 'gallery') {
     await ensureFullDatabaseLoaded();
     await renderMasterpieceView();
@@ -2436,6 +2456,11 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         document.title = unitTitleClean
           ? `Marking Bank & Answers — ${unitTitleClean}`
           : 'Marking Bank & Answers — The History Revision Hub';
+      } else if (viewName === 'museum') {
+        document.title =
+          unitTitleClean && param && param !== 'ALL'
+            ? `Museum Archive — ${unitTitleClean}`
+            : 'Museum Archive — The History Revision Hub';
       } else if (viewName === 'homework-studio') {
         document.title = 'Homework Studio & Diary — The History Revision Hub';
       } else if (viewName === 'lessons' && unitTitleClean) {
@@ -2933,9 +2958,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
       navUnitMuseum.style.display = 'flex';
       navUnitMuseum.onclick = (e) => {
         if (e) e.stopPropagation();
-        if (typeof window.hhOpenMuseumCabinet === 'function') {
-          window.hhOpenMuseumCabinet({ unitId });
-        }
+        switchView('museum', unitId);
       };
     } else {
       navUnitMuseum.style.display = 'none';

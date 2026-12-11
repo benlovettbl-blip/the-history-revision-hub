@@ -507,7 +507,38 @@
   color: rgba(226, 232, 240, 0.8);
 }
 
-/* Native Dialog Modals (Cabinet & Placard Lightbox) */
+/* Clean Full-Page Museum View (#main-content) */
+.hh-museum-page {
+  max-width: 1120px;
+  margin: 16px auto 40px;
+  padding: 24px 24px 28px;
+  border-radius: 18px;
+  background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  color: #f8fafc;
+  box-shadow: 0 12px 36px rgba(2, 6, 23, 0.22);
+}
+
+.hh-museum-page-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+}
+
+@media (max-width: 760px) {
+  .hh-museum-page {
+    margin: 8px 8px 32px;
+    padding: 14px 12px 20px;
+    border-radius: 14px;
+  }
+}
+
+/* Native Dialog Modals (Placard Lightbox & Fallback) */
 dialog.hh-museum-dialog {
   width: min(920px, calc(100vw - 24px));
   max-width: 920px;

@@ -166,6 +166,7 @@ function escapeHtml(text) {
 export function isChessViewActive() {
   if (typeof document === 'undefined') return false;
   if (document.body?.dataset?.activeView === 'chess') return true;
+  if (document.getElementById('chess-hub-root')) return true;
   const chessView = document.getElementById('chess-view');
   return Boolean(chessView && !chessView.classList.contains('hidden') && chessView.offsetParent !== null);
 }
@@ -959,10 +960,19 @@ function ensureHandlersRegistered() {
 export function renderChessHubView(containerOrId) {
   if (typeof document === 'undefined') return;
   ensureHandlersRegistered();
-  const target =
-    typeof containerOrId === 'string'
-      ? document.getElementById(containerOrId)
-      : containerOrId || document.getElementById('chess-hub-root');
-  if (!target) return;
-  target.innerHTML = renderAllTabsHtml();
+  if (containerOrId) {
+    const explicit =
+      typeof containerOrId === 'string' ? document.getElementById(containerOrId) : containerOrId;
+    if (!explicit) return;
+    explicit.innerHTML = `<div id="chess-hub-root">${renderAllTabsHtml()}</div>`;
+    return;
+  }
+  const existingRoot = document.getElementById('chess-hub-root');
+  if (existingRoot) {
+    existingRoot.innerHTML = renderAllTabsHtml();
+    return;
+  }
+  const mainContent = document.getElementById('main-content');
+  if (!mainContent) return;
+  mainContent.innerHTML = `<div id="chess-hub-root">${renderAllTabsHtml()}</div>`;
 }
