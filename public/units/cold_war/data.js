@@ -3934,8 +3934,22 @@ export default {
             "potsdam": "Zones take own reparations → Western industrial split"
           }
         ],
-        "extract": "Polish Government-in-Exile (13 Feb 1945): “The decisions of the Three-Power conference concerning Poland cannot be recognized... and cannot bind the Polish Nation.”  •  Dr Michihiko Hachiya, Hiroshima Diary (6 Aug 1945): “Suddenly, a strong flash of light startled me... Garden shadows disappeared.”",
-        "question": "Which single shift between February and August 1945—leaders, Poland, atomic power, or reparations—shattered the Grand Alliance fastest, and how do these voices show people on the ground paid the price?"
+        "voices": [
+          {
+            "badge": "Voice A • Summit Power (USA)",
+            "attribution": "President Harry S. Truman, Potsdam Diary (25 July 1945)",
+            "prompt": "Underline one phrase showing Truman saw the bomb as political leverage over Stalin as well as Japan.",
+            "extract": "“We have discovered the most terrible bomb in the history of the world... This weapon is to be used against Japan between now and August 10th... It is certainly a good thing for the world that Hitler’s crowd or Stalin’s did not discover this atomic bomb. It seems to be the most terrible thing ever discovered, but it can be made the most useful.”"
+          },
+          {
+            "badge": "Voice B • Ground Zero (Japan)",
+            "attribution": "Dr Michihiko Hachiya, Hiroshima Diary (6 August 1945)",
+            "prompt": "Underline one phrase revealing the sudden human devastation inflicted on ordinary civilians.",
+            "extract": "“Suddenly, a strong flash of light startled me — and then another. Garden shadows disappeared. The view where a moment before had been so bright and sunny was now dark and hazy... A profound weakness overcame me, so I stopped to regain my strength. To my surprise I discovered that I was completely naked.”"
+          }
+        ],
+        "extract": "Voice A — President Harry S. Truman, Potsdam Diary (25 July 1945): “We have discovered the most terrible bomb in the history of the world... It is certainly a good thing for the world that Hitler’s crowd or Stalin’s did not discover this atomic bomb. It seems to be the most terrible thing ever discovered, but it can be made the most useful.”  •  Voice B — Dr Michihiko Hachiya, Hiroshima Diary (6 August 1945): “Suddenly, a strong flash of light startled me — and then another. Garden shadows disappeared. The view where a moment before had been so bright and sunny was now dark and hazy... To my surprise I discovered that I was completely naked.”",
+        "question": "Which single shift between February and August 1945—leaders, Poland, atomic power, or reparations—shattered the Grand Alliance fastest, and how do Truman’s and Dr Hachiya’s diaries reveal both superpower rivalry and its human cost?"
       }
     },
     {

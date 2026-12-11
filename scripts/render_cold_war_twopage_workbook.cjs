@@ -92,6 +92,14 @@ function esc(s) {
     .replace(/'/g, '&#39;');
 }
 
+function getBase64Font(relPath) {
+  const full = path.join(ROOT_DIR, 'public', 'fonts', relPath);
+  if (fs.existsSync(full) && fs.statSync(full).isFile()) {
+    return `data:font/woff2;base64,${fs.readFileSync(full).toString('base64')}`;
+  }
+  return '';
+}
+
 function getBase64Image(relPath) {
   if (!relPath) return '';
   const clean = String(relPath).replace(/^\/+/, '');
@@ -247,7 +255,7 @@ function renderThinkingLabGraphicHtml(cfg) {
               <div style="border: 1.1px solid #000000; border-left: 3.5px solid #000000; padding: 6px 8px;">
                 <div style="display: flex; justify-content: space-between; align-items: baseline; font-size: 8pt; font-weight: 900; margin-bottom: 3px; gap: 4px;">
                   <span>[${esc(f.code)}] ${esc(f.label)}</span>
-                  <span style="border: 1px solid #000000; padding: 0 4px; font-size: 7.3pt; min-width: 11mm; text-align: right;">____%</span>
+                  <span style="display: inline-flex; align-items: baseline; gap: 2px; font-size: 9pt; font-weight: 900; flex-shrink: 0; white-space: nowrap;"><span style="display: inline-block; width: 14mm; border-bottom: 1.3px solid #000000;"></span>%</span>
                 </div>
                 <div style="font-size: 7.1pt; line-height: 1.3;">${esc(f.hint)}</div>
               </div>`,
@@ -265,19 +273,42 @@ function renderThinkingLabGraphicHtml(cfg) {
 
   if (arch === 'summit_shift_matrix') {
     const items = r.items || [];
+    const voices = Array.isArray(r.voices) && r.voices.length > 0 ? r.voices : [];
+    const voicesHtml = voices.length > 0
+      ? `<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 7px;">
+          ${voices
+            .map(
+              (v) => `
+            <div style="border: 1.3px solid #000000; border-top: 3.5px solid #000000; padding: 5px 8px; display: flex; flex-direction: column; justify-content: space-between; gap: 3px;">
+              <div>
+                <div style="font-size: 7.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.3px;">${esc(v.badge || '')}</div>
+                <div style="font-size: 6.9pt; font-weight: 700; border-bottom: 0.8px solid #000000; padding-bottom: 2px; margin-bottom: 3px;">${esc(v.attribution || '')}</div>
+                <div style="font-family: 'Lora', Georgia, serif; font-size: 7.7pt; line-height: 1.33;">${esc(v.extract || '')}</div>
+              </div>
+              <div style="border-top: 0.8px dashed #000000; padding-top: 2.5px; font-size: 6.8pt; line-height: 1.24;">
+                <strong>Underline task:</strong> ${esc(v.prompt || '')}
+              </div>
+            </div>`,
+            )
+            .join('')}
+        </div>`
+      : `<div style="border: 1.4px solid #000000; border-left: 4px solid #000000; padding: 7px 10px; margin-bottom: 8px;">
+          <div style="font-family: 'Inter', sans-serif; font-size: 8.2pt; line-height: 1.42;">${esc(r.extract || '')}</div>
+        </div>`;
+
     return `
-      <div style="border: 1.4px solid #000000; margin-bottom: 8px;">
+      <div style="border: 1.4px solid #000000; margin-bottom: 7px;">
         <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1.2px solid #000000; padding: 5px 9px;">
           <span style="font-size: 8.2pt; font-weight: 900; text-transform: uppercase;">Task ${n}A &bull; Summit Shift Matrix (Tick &#9744; Which Flashpoint Poisoned Trust Most)</span>
           <span style="font-size: 7.2pt; font-weight: 800;">FEB 1945 &rarr; AUG 1945</span>
         </div>
-        <table style="width: 100%; border-collapse: collapse; font-size: 7.5pt; line-height: 1.3;">
+        <table style="width: 100%; border-collapse: collapse; font-size: 7.4pt; line-height: 1.28;">
           <thead>
             <tr style="border-bottom: 1.2px solid #000000;">
-              <th style="padding: 4px 7px; text-align: left; border-right: 1px solid #000000; width: 32%;">Summit Issue</th>
-              <th style="padding: 4px 7px; text-align: left; border-right: 1px solid #000000; width: 30%;">Yalta (Feb 1945)</th>
-              <th style="padding: 4px 7px; text-align: left; border-right: 1px solid #000000; width: 30%;">Potsdam (Jul–Aug 1945)</th>
-              <th style="padding: 4px 4px; text-align: center; width: 8%;">Worst</th>
+              <th style="padding: 3.5px 7px; text-align: left; border-right: 1px solid #000000; width: 32%;">Summit Issue</th>
+              <th style="padding: 3.5px 7px; text-align: left; border-right: 1px solid #000000; width: 30%;">Yalta (Feb 1945)</th>
+              <th style="padding: 3.5px 7px; text-align: left; border-right: 1px solid #000000; width: 30%;">Potsdam (Jul–Aug 1945)</th>
+              <th style="padding: 3.5px 4px; text-align: center; width: 8%;">Worst</th>
             </tr>
           </thead>
           <tbody>
@@ -285,10 +316,10 @@ function renderThinkingLabGraphicHtml(cfg) {
               .map(
                 (it, idx) => `
               <tr style="${idx < items.length - 1 ? 'border-bottom: 0.9px solid #000000;' : ''}">
-                <td style="padding: 5px 7px; font-weight: 900; border-right: 1px solid #000000;">${esc(it.label)}</td>
-                <td style="padding: 5px 7px; border-right: 1px solid #000000;">${esc(it.yalta || '')}</td>
-                <td style="padding: 5px 7px; border-right: 1px solid #000000;">${esc(it.potsdam || '')}</td>
-                <td style="padding: 5px 4px; text-align: center;"><span style="display: inline-block; width: 13px; height: 13px; border: 1.4px solid #000000;"></span></td>
+                <td style="padding: 4.5px 7px; font-weight: 900; border-right: 1px solid #000000;">${esc(it.label)}</td>
+                <td style="padding: 4.5px 7px; border-right: 1px solid #000000;">${esc(it.yalta || '')}</td>
+                <td style="padding: 4.5px 7px; border-right: 1px solid #000000;">${esc(it.potsdam || '')}</td>
+                <td style="padding: 4.5px 4px; text-align: center;"><span style="display: inline-block; width: 13px; height: 13px; border: 1.4px solid #000000;"></span></td>
               </tr>`,
               )
               .join('')}
@@ -296,20 +327,16 @@ function renderThinkingLabGraphicHtml(cfg) {
         </table>
       </div>
 
-      <div style="border: 1.4px solid #000000; border-left: 4px solid #000000; padding: 7px 10px; margin-bottom: 8px;">
-        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 0.9px solid #000000; padding-bottom: 3px; margin-bottom: 4px;">
-          <span style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase;">Task ${n}B &bull; Eyewitness Voices Cross-Check (Warsaw &amp; Hiroshima)</span>
-          <span style="font-size: 7.2pt; font-weight: 800;">Underline One Key Quote Per Voice</span>
-        </div>
-        <div style="font-family: 'Inter', sans-serif; font-size: 8.2pt; line-height: 1.42;">
-          ${esc(r.extract || '')}
-        </div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 3px;">
+        <span style="font-size: 7.8pt; font-weight: 900; text-transform: uppercase;">Task ${n}B &bull; Eyewitness Voices Cross-Check: Potsdam Diary vs Hiroshima Diary</span>
+        <span style="font-size: 7.1pt; font-weight: 800;">Complete Both Underline Tasks</span>
       </div>
+      ${voicesHtml}
 
       <div>
-        <div style="font-size: 8.3pt; font-weight: 900; margin-bottom: 2px;">Task ${n}C &bull; Which Shift Shattered the Grand Alliance Fastest—and What Do These Voices Prove?</div>
-        <div style="font-size: 7.3pt; font-style: italic; margin-bottom: 3px;">${esc(r.question || '')}</div>
-        ${renderRuledLines(20, false)}
+        <div style="font-size: 8.2pt; font-weight: 900; margin-bottom: 2px;">Task ${n}C &bull; Which Shift Shattered the Grand Alliance Fastest—and What Do Truman &amp; Dr Hachiya Reveal?</div>
+        <div style="font-size: 7.2pt; font-style: italic; margin-bottom: 3px;">${esc(r.question || '')}</div>
+        ${renderRuledLines(18, false)}
       </div>`;
   }
 
@@ -832,6 +859,8 @@ function compileWorkbookHtml() {
 
   const coverImg1 = getBase64Image('/images/checkpoint_charlie_tanks_1961.jpg');
   const coverImg2 = getBase64Image('/images/ks3_cold_war/cw_l7_b1_korean_war_refugees_dod.jpg');
+  const outfitFontB64 = getBase64Font('outfit-normal-latin-eNP4NJtEtq.woff2');
+  const jbMonoFontB64 = getBase64Font('jetbrains-mono-normal-latin-YRbKPxDcwg.woff2');
 
   let html = `<!DOCTYPE html>
 <html lang="en-GB">
@@ -842,6 +871,8 @@ function compileWorkbookHtml() {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
   <style>
+    ${outfitFontB64 ? `@font-face { font-family: 'Outfit'; font-style: normal; font-weight: 300 800; src: url(${outfitFontB64}) format('woff2'); }` : ''}
+    ${jbMonoFontB64 ? `@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400 800; src: url(${jbMonoFontB64}) format('woff2'); }` : ''}
     @page { size: A4 portrait; margin: 0; }
     * { box-sizing: border-box; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
     svg g { opacity: 1 !important; }
@@ -979,17 +1010,17 @@ function compileWorkbookHtml() {
       const endP = cfg.basePage + 3;
       return `
       <tr style="border-bottom: 0.9px solid #cbd5e1;">
-        <td style="padding: 3px 7px; border-right: 1px solid #cbd5e1;">
-          <div style="font-size: 8.4pt; font-weight: 900; color: #0f284e; line-height: 1.15;">
+        <td data-cover-enq-cell style="padding: 4px 8px; border-right: 1px solid #cbd5e1;">
+          <div data-cover-enq-title style="font-family: 'Outfit', 'Inter', sans-serif; font-size: 10.6pt; font-weight: 800; color: #0f284e; line-height: 1.15;">
             Enquiry ${cfg.lessonNum}: ${esc(cfg.title)}
           </div>
-          <div style="font-size: 7.6pt; font-weight: 600; color: #334155; line-height: 1.15; margin-top: 1px;">
+          <div data-cover-enq-q style="font-size: 9.2pt; font-weight: 500; color: #334155; line-height: 1.18; margin-top: 1.5px;">
             ${esc(cfg.enquiry)}
           </div>
         </td>
-        <td class="spec-chk-item" style="text-align: center; font-size: 8.1pt; font-weight: 800; color: #0f284e; border-right: 1px solid #cbd5e1; white-space: nowrap; padding: 2px 6px;">pp. ${cfg.basePage}–${endP}</td>
-        <td style="text-align: center; border-right: 1px solid #cbd5e1;"><div style="width: 13px; height: 13px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto;"></div></td>
-        <td style="text-align: center;"><div style="width: 13px; height: 13px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto;"></div></td>
+        <td data-cover-enq-pages style="font-family: 'JetBrains Mono', monospace; text-align: center; font-size: 9.2pt; font-weight: 700; color: #0f284e; border-right: 1px solid #cbd5e1; white-space: nowrap; padding: 3px 6px;">pp. ${cfg.basePage}–${endP}</td>
+        <td style="text-align: center; border-right: 1px solid #cbd5e1;"><div data-cover-enq-chk style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto;"></div></td>
+        <td style="text-align: center;"><div data-cover-enq-chk style="width: 14px; height: 14px; border: 1.5px solid #0f284e; border-radius: 2px; margin: 0 auto;"></div></td>
       </tr>`;
     })
     .join('');
@@ -1023,10 +1054,10 @@ function compileWorkbookHtml() {
       </div>
 
       <div style="text-align: center; flex-shrink: 0;">
-        <div style="display: inline-block; background: #0f284e; color: #ffffff; font-size: 7.7pt; font-weight: 800; padding: 1.5px 11px; border-radius: 3px; text-transform: uppercase; letter-spacing: 0.7px; margin-bottom: 1px;">
+        <div style="display: inline-block; background: #0f284e; color: #ffffff; font-family: 'JetBrains Mono', monospace; font-size: 7.8pt; font-weight: 700; padding: 2px 12px; border-radius: 3px; border-bottom: 2px solid #b91c1c; text-transform: uppercase; letter-spacing: 0.9px; margin-bottom: 2px;">
           36-Page Pupil Enquiry Workbook &bull; 1945–1991
         </div>
-        <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 20.5pt; line-height: 1.06; color: #0f284e; margin: 1px 0; font-weight: 900;">
+        <h1 style="font-family: 'Outfit', 'Inter', sans-serif; font-size: 23.5pt; line-height: 1.02; letter-spacing: -0.025em; text-transform: uppercase; color: #0f284e; margin: 1px 0 2px 0; font-weight: 800;">
           The Cold War &amp; Global Flashpoints
         </h1>
         <div style="font-family: 'Lora', Georgia, serif; font-size: 8.8pt; font-style: italic; font-weight: 600; color: #334155;">
@@ -1048,18 +1079,18 @@ function compileWorkbookHtml() {
           </div>
 
           <div data-cover-hero-right style="padding: 6px 10px; display: flex; flex-direction: column; justify-content: space-between; height: 100%; min-height: 0; overflow: hidden;">
-            <div data-cover-blurb-box style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; overflow: hidden;">
+            <div data-cover-blurb-box style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: flex-start; overflow: hidden;">
               <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0; padding-bottom: 2px; margin-bottom: 4px; flex-shrink: 0;">
-                <span style="font-size: 7.5pt; font-weight: 900; text-transform: uppercase; color: #0f284e;">Depth Study Overview</span>
-                <span style="font-size: 7.5pt; font-weight: 800; color: #0f284e; background: #f1f5f9; padding: 1px 6px;">1945–1991</span>
+                <span style="font-size: 7.6pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; color: #0f284e;">Depth Study Overview</span>
+                <span style="font-family: 'JetBrains Mono', monospace; font-size: 7.5pt; font-weight: 700; color: #0f284e; background: #f1f5f9; padding: 1px 6px;">1945–1991</span>
               </div>
-              <h2 class="cover-overview-heading" style="font-family: 'Playfair Display', Georgia, serif; font-size: 12pt; font-weight: 900; color: #0f284e; margin: 0 0 4px 0; line-height: 1.12;">
+              <h2 class="cover-overview-heading" style="font-family: 'Outfit', 'Inter', sans-serif; font-size: 13pt; font-weight: 800; letter-spacing: -0.015em; color: #0f284e; margin: 0 0 4px 0; line-height: 1.12;">
                 Why Was the “Cold War” Never Truly Cold?
               </h2>
-              <p class="cover-blurb-p" style="font-family: 'Lora', Georgia, serif; font-size: 9.8pt; line-height: 1.38; color: #1e293b; margin: 0 0 4px 0;">
+              <p class="cover-blurb-p" style="font-family: 'Lora', Georgia, serif; font-size: 10.6pt; line-height: 1.42; color: #1e293b; margin: 0 0 5px 0;">
                 ${esc(unitData.synopsis)}
               </p>
-              <p class="cover-blurb-p" style="font-family: 'Lora', Georgia, serif; font-size: 9.8pt; line-height: 1.38; color: #1e293b; margin: 0;">
+              <p class="cover-blurb-p" style="font-family: 'Lora', Georgia, serif; font-size: 10.6pt; line-height: 1.42; color: #1e293b; margin: 0;">
                 Weigh superpower brinkmanship in Berlin and Cuba against civilian suffering in Korea and Vietnam across seven enquiries and our Sheet 9 centrefold (pp. 18–19).
               </p>
             </div>
@@ -1070,7 +1101,7 @@ function compileWorkbookHtml() {
         </div>
         <div style="display: flex; justify-content: space-between; align-items: center; font-size: 7.5pt; color: #ffffff; padding: 2px 8px; background: #0f284e;">
           <span><strong>Cover Art:</strong> Checkpoint Charlie Tanks (1961, US Army PD) &bull; Korean War Civilian Refugees (1951, US Army PD)</span>
-          <span style="font-weight: 800; color: #bfdbfe;">CLEARED ARCHIVES</span>
+          <span style="font-family: 'JetBrains Mono', monospace; font-weight: 700; color: #bfdbfe;">CLEARED ARCHIVES</span>
         </div>
       </div>
 

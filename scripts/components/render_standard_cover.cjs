@@ -2889,12 +2889,16 @@ function getCoverAutoFitScript() {
         var paras = Array.from(heroRight.querySelectorAll('.cover-blurb-p'));
         if (!blurbBox || paras.length === 0 || heroRight.clientHeight <= 0) return;
 
-        for (var pt = 11.4; pt >= 9.0; pt = Math.round((pt - 0.15) * 100) / 100) {
-          var drop = 11.4 - pt;
-          var headPt = Math.max(11.2, 13.2 - drop * 0.65);
-          var lh = Math.max(1.30, 1.44 - drop * 0.045);
-          var mb = Math.max(3.5, 6.5 - drop * 1.1);
-          var kqPt = Math.max(7.8, 8.4 - drop * 0.25);
+        blurbBox.style.justifyContent = 'flex-start';
+
+        var chosenLh = 1.44;
+        var chosenMb = 6.5;
+
+        for (var pt = 12.6; pt >= 9.0; pt = Math.round((pt - 0.15) * 100) / 100) {
+          var headPt = pt >= 11.4 ? Math.min(14.2, 13.2 + (pt - 11.4) * 0.75) : Math.max(11.4, 13.2 - (11.4 - pt) * 0.65);
+          var lh = pt >= 11.4 ? Math.min(1.50, 1.44 + (pt - 11.4) * 0.04) : Math.max(1.30, 1.44 - (11.4 - pt) * 0.045);
+          var mb = pt >= 11.4 ? Math.min(8.5, 6.5 + (pt - 11.4) * 1.2) : Math.max(3.5, 6.5 - (11.4 - pt) * 1.1);
+          var kqPt = pt >= 11.4 ? 8.5 : Math.max(7.8, 8.4 - (11.4 - pt) * 0.25);
 
           if (heading) {
             heading.style.fontSize = headPt.toFixed(2) + 'pt';
@@ -2909,18 +2913,100 @@ function getCoverAutoFitScript() {
             kqBox.style.fontSize = kqPt.toFixed(2) + 'pt';
             kqBox.style.lineHeight = '1.30';
           }
+          chosenLh = lh;
+          chosenMb = mb;
           if (heroRight.scrollHeight <= heroRight.clientHeight + 1 && blurbBox.scrollHeight <= blurbBox.clientHeight + 1) {
             break;
           }
         }
+
+        // Second micro-pass: expand line-height and paragraph gap if residual space > 12px
+        if (blurbBox.clientHeight - blurbBox.scrollHeight > 12) {
+          var curLh = chosenLh;
+          var curMb = chosenMb;
+          for (var step = 0; step < 12; step++) {
+            var nextLh = Math.min(1.58, Math.round((curLh + 0.03) * 100) / 100);
+            var nextMb = Math.min(11, Math.round((curMb + 0.8) * 10) / 10);
+            if (nextLh === curLh && nextMb === curMb) break;
+            paras.forEach(function (pEl, idx) {
+              pEl.style.lineHeight = nextLh.toFixed(2);
+              pEl.style.marginBottom = idx < paras.length - 1 ? nextMb.toFixed(1) + 'px' : '0px';
+            });
+            if (heroRight.scrollHeight > heroRight.clientHeight + 1 || blurbBox.scrollHeight > blurbBox.clientHeight + 1) {
+              paras.forEach(function (pEl, idx) {
+                pEl.style.lineHeight = curLh.toFixed(2);
+                pEl.style.marginBottom = idx < paras.length - 1 ? curMb.toFixed(1) + 'px' : '0px';
+              });
+              break;
+            }
+            curLh = nextLh;
+            curMb = nextMb;
+            if (blurbBox.clientHeight - blurbBox.scrollHeight <= 10) break;
+          }
+        }
       });
 
-      // 2. Auto-size Front Cover Official Spec Topic Checklist (zero ellipsis, full vertical balance)
+      // 2. Auto-size Front Cover Official Spec Topic Checklist / Enquiry Directory
       document.querySelectorAll('[data-cover-checklist-box]').forEach(function (box) {
         var table = box.querySelector('[data-cover-checklist-table]');
         if (!table || box.clientHeight <= 0) return;
 
         table.style.height = 'auto';
+
+        // 2a. Enquiry Directory variant (title + enquiry question rows)
+        var enqTitles = Array.from(table.querySelectorAll('[data-cover-enq-title]'));
+        if (enqTitles.length > 0) {
+          var enqQs = Array.from(table.querySelectorAll('[data-cover-enq-q]'));
+          var enqPages = Array.from(table.querySelectorAll('[data-cover-enq-pages]'));
+          var enqCells = Array.from(table.querySelectorAll('[data-cover-enq-cell]'));
+          var enqChks = Array.from(table.querySelectorAll('[data-cover-enq-chk]'));
+          var enqFitted = false;
+
+          function applyEnqStyle(titlePt, overridePad) {
+            var qPt = Math.max(7.6, titlePt - 1.35);
+            var pgPt = Math.max(8.0, titlePt - 1.05);
+            var vPad = typeof overridePad === 'number' ? overridePad : (titlePt >= 10.6 ? 5.5 : titlePt >= 9.6 ? 4.2 : 2.8);
+            var chkPx = titlePt >= 9.6 ? 14 : 13;
+            enqTitles.forEach(function (el) {
+              el.style.fontSize = titlePt.toFixed(2) + 'pt';
+              el.style.lineHeight = '1.15';
+            });
+            enqQs.forEach(function (el) {
+              el.style.fontSize = qPt.toFixed(2) + 'pt';
+              el.style.lineHeight = '1.18';
+              el.style.marginTop = '1.5px';
+            });
+            enqPages.forEach(function (el) {
+              el.style.fontSize = pgPt.toFixed(2) + 'pt';
+            });
+            enqCells.forEach(function (td) {
+              td.style.padding = vPad.toFixed(1) + 'px 8px';
+            });
+            enqChks.forEach(function (cBox) {
+              cBox.style.width = chkPx + 'px';
+              cBox.style.height = chkPx + 'px';
+            });
+          }
+
+          for (var tPt = 11.8; tPt >= 8.4; tPt = Math.round((tPt - 0.15) * 100) / 100) {
+            applyEnqStyle(tPt);
+            if (table.getBoundingClientRect().height <= box.clientHeight - 1) {
+              enqFitted = true;
+              break;
+            }
+          }
+          if (!enqFitted) {
+            var enqPads = [2.2, 1.5];
+            for (var pIdx = 0; pIdx < enqPads.length; pIdx++) {
+              applyEnqStyle(8.4, enqPads[pIdx]);
+              if (table.getBoundingClientRect().height <= box.clientHeight - 1) break;
+            }
+          }
+          table.style.height = '100%';
+          return;
+        }
+
+        // 2b. Standard GCSE / Topic Checklist variant (td.spec-chk-item)
         var items = Array.from(table.querySelectorAll('td.spec-chk-item'));
         var subHdrs = Array.from(table.querySelectorAll('td.spec-chk-subhdr'));
         var subRows = Array.from(table.querySelectorAll('tr.spec-chk-subrow'));

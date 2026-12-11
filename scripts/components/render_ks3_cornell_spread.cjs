@@ -418,6 +418,10 @@ function renderKs3CornellSpread({
       ? renderFooterStrip
       : (p, q, t) => `<div class="page-footer-strip"><span class="footer-page-num">Page ${p} of ${t}</span><span class="footer-quip">${esc(q)}</span></div>`;
 
+  const cueHdr = lessonNum === 1 ? 'Cues &amp; Dates (Fold)' : 'Cues &amp; Dates';
+  const versoNoteHdr = lessonNum === 1 ? 'Lesson Notes &bull; Key Evidence &amp; Causes' : 'Lesson Notes';
+  const rectoNoteHdr = 'Lesson Notes (Continued)';
+
   const versoHtml = `
   <!-- PAGE ${versoPage}: ENQUIRY ${lessonNum} OPEN CORNELL NOTES (PART 1 OF 2 — ALL ${stageCount} STAGES AT TOP) -->
   <div class="page page-container verso-page" id="page-${versoPage}" data-ks3-cornell-layout="top-roadmap-v2">
@@ -438,7 +442,7 @@ function renderKs3CornellSpread({
         <div class="kc-roadmap-box" data-cornell-roadmap>
           <div class="kc-roadmap-head">
             <span>${stageCount}-Stage Narrative Roadmap &bull; Paragraphs [${lessonNum}.1]–[${lessonNum}.${stageCount}]</span>
-            <span>Jot [${lessonNum}.1]–[${lessonNum}.${stageCount}], Dates &amp; Recall Cues in Left Margin</span>
+            ${lessonNum === 1 ? `<span>Jot [${lessonNum}.1]–[${lessonNum}.${stageCount}], Dates &amp; Recall Cues in Left Margin</span>` : ''}
           </div>
           <div class="kc-roadmap-list">
             ${roadmapRowsHtml}
@@ -446,9 +450,9 @@ function renderKs3CornellSpread({
         </div>
 
         <div class="kc-col-legend">
-          <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
+          <div class="kc-col-cue-hdr">${cueHdr}</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>${versoNoteHdr}</span>
             <span>Continues onto Page ${rectoPage} &#8594;</span>
           </div>
         </div>
@@ -475,9 +479,9 @@ function renderKs3CornellSpread({
         </div>
 
         <div class="kc-col-legend">
-          <div class="kc-col-cue-hdr">Cues &amp; Dates (Fold)</div>
+          <div class="kc-col-cue-hdr">${cueHdr}</div>
           <div class="kc-col-note-hdr">
-            <span>Main Lesson Notes (Continued) &bull; Key People, Evidence, Causes &amp; Consequences</span>
+            <span>${rectoNoteHdr}</span>
             <span></span>
           </div>
         </div>
