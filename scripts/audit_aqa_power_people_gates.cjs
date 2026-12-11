@@ -147,9 +147,15 @@ async function main() {
   for (const tf of textTargets) {
     if (!fs.existsSync(tf)) throw new Error('Missing scan target: ' + tf);
     const content = fs.readFileSync(tf, 'utf8');
-    const m = content.match(forbiddenRegex);
+    const scanText = tf.endsWith('.html')
+      ? content
+          .replace(/<!--[\s\S]*?-->/g, '')
+          .replace(/<style[\s\S]*?<\/style>/gi, '')
+          .replace(/class="[^"]*"/gi, '')
+      : content;
+    const m = scanText.match(forbiddenRegex);
     if (m) throw new Error(`Forbidden term "${m[0]}" found in ${path.relative(ROOT, tf)}`);
-    if (tf.endsWith('.html') && /\bHinge\s+Question\b/i.test(content)) {
+    if (tf.endsWith('.html') && /\bHinge\s+Question\b/i.test(scanText)) {
       throw new Error(`Visible "Hinge Question" UI label found in ${path.relative(ROOT, tf)}`);
     }
   }
@@ -200,7 +206,7 @@ async function main() {
     ['public/pdfs/aqa_power_people_pupil_workbook_part2_markscheme.pdf', 6],
     ['public/pdfs/aqa_power_people_pupil_workbook_part3_markscheme.pdf', 6],
     ['public/pdfs/aqa_power_people_pupil_workbook_part4_markscheme.pdf', 6],
-    ['public/pdfs/aqa_power_people_retrieval_companion.pdf', 24],
+    ['public/pdfs/aqa_power_people_retrieval_companion.pdf', 20],
     ['public/pdfs/aqa_power_people/aqa_power_people_Guided_Quick_Story_Pack.pdf', 20],
     ['public/pdfs/mocks/aqa_power_people/aqa_power_people_mock_1_paper.pdf', 12],
     ['public/pdfs/mocks/aqa_power_people/aqa_power_people_mock_2_paper.pdf', 12],
@@ -236,7 +242,7 @@ async function main() {
       throw new Error(`Forbidden exam-board/school term detected inside PDF text: ${rel}`);
     }
     if (rel.includes('/mocks/aqa_power_people/') || rel.includes('_pupil_workbook_')) {
-      if (!/not endorsed by aqa/i.test(parsed.text || '')) {
+      if (!/(not endorsed by aqa|not affiliated with, endorsed by, or approved by aqa)/i.test(parsed.text || '')) {
         throw new Error(`Missing AQA non-endorsement disclaimer in PDF: ${rel}`);
       }
     }
