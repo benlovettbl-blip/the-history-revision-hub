@@ -982,9 +982,20 @@ export function normalizeExamTariff(qObj = {}) {
         family: 'features',
       };
     }
+    if (parsedNum === 2 || rawType === 'feature_2m') {
+      return {
+        marks: 2,
+        rawMarks: 2,
+        spagMarks: 0,
+        tariffKey: '4m',
+        badgeLabel: '2m Feature',
+        minsSuggested: 3,
+        family: 'features',
+      };
+    }
     return {
       marks: 4,
-      rawMarks: parsedNum === 2 ? 2 : 4,
+      rawMarks: 4,
       spagMarks: 0,
       tariffKey: '4m',
       badgeLabel: '4m Feature',
@@ -1477,6 +1488,50 @@ function classifySentenceRole(sentence, idx, totalInPara, isFinalJudgementPara, 
   return 'EVIDENCE';
 }
 
+function classifyStructuredShortRole(plainPara, pIdx, totalParas, sIdx, totalSents, family) {
+  const trimmed = String(plainPara || '').trim();
+  const partLetterMatch = trimmed.match(/^\(([a-d])\)\s*/i);
+  if (family === 'ocr_discrete_5' || (partLetterMatch && (family === 'features' || totalParas >= 2))) {
+    const letter = partLetterMatch
+      ? partLetterMatch[1].toLowerCase()
+      : String.fromCharCode(97 + Math.min(pIdx, 3));
+    return `PART (${letter})`;
+  }
+
+  if (family === 'followup') {
+    if (/^detail\s+in\s+source/i.test(trimmed)) return 'DETAIL';
+    if (/^question\s+i\s+would\s+ask/i.test(trimmed)) return 'QUESTION';
+    if (/^(?:what\s+)?type\s+of\s+source/i.test(trimmed)) return 'SOURCE';
+    if (/^how\s+this\s+might\s+help/i.test(trimmed)) return 'HOW IT HELPS';
+    const steps = ['DETAIL', 'QUESTION', 'SOURCE', 'HOW IT HELPS'];
+    return steps[Math.min(pIdx, steps.length - 1)];
+  }
+
+  if (family === 'features') {
+    if (/^alternatives?\b/i.test(trimmed)) return 'ALTERNATIVES';
+    if (sIdx > 0) return 'DETAIL';
+    if (totalParas >= 2) return `FEATURE ${pIdx + 1}`;
+    return totalSents <= 1 ? 'FEATURE + DETAIL' : 'FEATURE';
+  }
+
+  if (family === 'inference' || family === 'ocr_learn_5') {
+    if (sIdx > 0) return 'SOURCE DETAIL';
+    return totalParas >= 2 ? `INFERENCE ${pIdx + 1}` : 'INFERENCE';
+  }
+
+  if (family === 'aqa_describe_4') {
+    if (sIdx > 0) return 'DETAIL';
+    return totalParas >= 2 ? `POINT ${pIdx + 1}` : 'POINT';
+  }
+
+  if (family === 'consequence_4' && totalParas >= 2) {
+    if (sIdx === 0) return `CONSEQUENCE ${pIdx + 1}`;
+    return sIdx === totalSents - 1 && totalSents >= 3 ? 'EXPLAIN' : 'DETAIL';
+  }
+
+  return null;
+}
+
 function buildWagollSegments(modelHtml, vocabChips, family) {
   if (!modelHtml) return [];
   const rawParas = modelHtml
@@ -1502,8 +1557,30 @@ function buildWagollSegments(modelHtml, vocabChips, family) {
         /^(?:overall|ultimately|in\s+conclusion|on\s+balance)/i.test(plainPara));
 
     const sentences = splitSentencesSafe(plainPara);
-    if (sentences.length <= 1) {
-      const role = isFinalJudgementPara ? 'JUDGEMENT' : pIdx === 0 ? 'POINT' : 'EXPLAIN';
+    const keepWholeParaDiscrete =
+      family === 'followup' ||
+      family === 'ocr_discrete_5' ||
+      (/^\([a-d]\)\s*/i.test(plainPara) && family === 'features');
+
+    if (keepWholeParaDiscrete || sentences.length <= 1) {
+      const structuredRole = classifyStructuredShortRole(
+        plainPara,
+        pIdx,
+        rawParas.length,
+        0,
+        sentences.length || 1,
+        family,
+      );
+      const role =
+        structuredRole ||
+        (isFinalJudgementPara
+          ? 'JUDGEMENT'
+          : pIdx > 0 &&
+              /^(?:by\s+contrast|in\s+contrast|similarly|however|therefore|consequently|this\s+meant|as\s+a\s+result)\b/i.test(
+                plainPara,
+              )
+            ? 'EXPLAIN'
+            : 'POINT');
       segments.push({
         paraIndex: pIdx,
         role,
@@ -1513,9 +1590,19 @@ function buildWagollSegments(modelHtml, vocabChips, family) {
       return;
     }
 
-    // Group sentences into clean POINT -> EVIDENCE -> EXPLAIN / JUDGEMENT blocks per paragraph
+    // Group sentences into clean role blocks per paragraph
     sentences.forEach((sent, sIdx) => {
-      const role = classifySentenceRole(sent, sIdx, sentences.length, isFinalJudgementPara, family);
+      const structuredRole = classifyStructuredShortRole(
+        plainPara,
+        pIdx,
+        rawParas.length,
+        sIdx,
+        sentences.length,
+        family,
+      );
+      const role =
+        structuredRole ||
+        classifySentenceRole(sent, sIdx, sentences.length, isFinalJudgementPara, family);
       const prev = segments[segments.length - 1];
       if (prev && prev.paraIndex === pIdx && prev.role === role) {
         prev.text = `${prev.text} ${sent}`;
@@ -1607,10 +1694,22 @@ function buildPeelDrill(plainModel, questionStem, vocabChips = [], lessonStages 
     paras[0] ||
     String(plainModel || '').replace(/\s+/g, ' ').trim();
 
-  let sentences = splitSentencesSafe(bestPara);
-  if (sentences.length < 4 && paras.length >= 2) {
-    const combined = splitSentencesSafe(`${paras[0]} ${paras[1]}`);
-    if (combined.length >= 4) sentences = combined.slice(0, 4);
+  let sentences;
+  if (family === 'followup' && paras.length >= 4) {
+    sentences = paras.slice(0, 4);
+  } else {
+    sentences = splitSentencesSafe(bestPara);
+    if (sentences.length < 4 && paras.length >= 2) {
+      const combined = splitSentencesSafe(`${paras[0]} ${paras[1]}`);
+      if (combined.length >= 4) {
+        sentences = combined.slice(0, 4);
+      } else if (
+        (family === 'features' || family === 'inference' || family === 'aqa_describe_4') &&
+        combined.length >= 2
+      ) {
+        sentences = combined;
+      }
+    }
   }
 
   // Expand < 4 sentences cleanly via pivot splitting
@@ -1654,12 +1753,21 @@ function buildPeelDrill(plainModel, questionStem, vocabChips = [], lessonStages 
   }
 
   const useMiniJudgementRole = ['causation', 'importance', 'verdict', 'interp_verdict'].includes(family);
-  const roles = [
-    'POINT',
-    'EVIDENCE',
-    'EXPLAIN',
-    useMiniJudgementRole ? 'LINK / MINI-JUDGEMENT' : 'LINK / JUDGEMENT',
-  ];
+  const roles =
+    family === 'features'
+      ? ['FEATURE 1', 'DETAIL 1', 'FEATURE 2', 'DETAIL 2']
+      : family === 'followup'
+        ? ['DETAIL', 'QUESTION', 'SOURCE', 'HOW IT HELPS']
+        : family === 'inference' || family === 'ocr_learn_5'
+          ? ['INFERENCE 1', 'DETAIL 1', 'INFERENCE 2', 'DETAIL 2']
+          : family === 'aqa_describe_4'
+            ? ['POINT 1', 'DETAIL 1', 'POINT 2', 'DETAIL 2']
+            : [
+                'POINT',
+                'EVIDENCE',
+                'EXPLAIN',
+                useMiniJudgementRole ? 'LINK / MINI-JUDGEMENT' : 'LINK / JUDGEMENT',
+              ];
 
   // Extract 2–3 high-tariff dates or spec terms from the 4 tiles to turn into tap-to-fill blanks
   const blanks = [];

@@ -326,6 +326,14 @@ function renderDirectoryViewHTML() {
   `;
 }
 
+function getRoleBadgeToneClass(role = '') {
+  const upper = String(role || '').trim().toUpperCase();
+  if (upper.startsWith('LINK') || upper === 'JUDGEMENT' || upper === 'ALTERNATIVES') return 'link';
+  if (upper === 'EXPLAIN' || upper === 'HOW IT HELPS') return 'explain';
+  if (upper === 'EVIDENCE' || upper.includes('DETAIL') || upper === 'SOURCE') return 'evidence';
+  return 'point';
+}
+
 function renderPeelTileContentHTML(tile, peelState) {
   let html = escapeHtml(tile.textWithBlanks);
   for (const bId of tile.blankIds) {
@@ -368,7 +376,7 @@ function renderPeelDrillHTML(q, ui) {
           <div style="min-width:0;flex:1 1 auto;">
             ${
               ps.checked
-                ? `<span class="met-role-badge role-${tile.role.startsWith('LINK') ? 'link' : tile.role.toLowerCase()}">[${escapeHtml(tile.role)}]</span>`
+                ? `<span class="met-role-badge role-${getRoleBadgeToneClass(tile.role)}">[${escapeHtml(tile.role)}]</span>`
                 : ''
             }
             <span>${renderPeelTileContentHTML(tile, ps)}</span>
@@ -820,9 +828,7 @@ function renderWagollDrawerHTML(q, ui) {
 
   const segmentsHtml = q.wagollSegments
     .map((seg, idx) => {
-      const roleLower = seg.role.startsWith('LINK')
-        ? 'link'
-        : seg.role.toLowerCase().replace(/[^a-z]+/g, '-');
+      const roleLower = getRoleBadgeToneClass(seg.role);
       // Preserve individual chip reveal state if recallMode is active
       let segHtml = seg.html;
       if (ui.recallMode && ui.revealedChips.size > 0) {
