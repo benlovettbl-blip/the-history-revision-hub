@@ -5,6 +5,74 @@
  */
 
 import { isKs2UnitId, extractKs2ShortHook } from './utils/ks2_mode.js';
+import { resolveAudioUrl } from './engine/assets.js';
+
+const HOME_HOOK_AUDIO_UNITS = new Set(['ks2_ww2']);
+
+let activeHomeHookAudio = null;
+let activeHomeHookBtn = null;
+
+function resetHomeHookButton(btn) {
+  if (!btn) return;
+  btn.classList.remove('is-speaking');
+  btn.innerHTML = '<i class="fa-solid fa-volume-high"></i> Listen';
+}
+
+if (typeof window !== 'undefined') {
+  window.toggleHomeHookAudio = function (unitId, btnEl, fallbackText) {
+    // If clicking the currently playing button, stop playback cleanly
+    if (activeHomeHookAudio && activeHomeHookBtn === btnEl && !activeHomeHookAudio.paused) {
+      activeHomeHookAudio.pause();
+      activeHomeHookAudio.currentTime = 0;
+      activeHomeHookAudio = null;
+      resetHomeHookButton(btnEl);
+      activeHomeHookBtn = null;
+      return;
+    }
+
+    // Stop any previous home-hook audio or browser speech
+    if (activeHomeHookAudio) {
+      activeHomeHookAudio.pause();
+      activeHomeHookAudio.currentTime = 0;
+      activeHomeHookAudio = null;
+    }
+    if (activeHomeHookBtn) {
+      resetHomeHookButton(activeHomeHookBtn);
+      activeHomeHookBtn = null;
+    }
+    if ('speechSynthesis' in window) {
+      try {
+        window.speechSynthesis.cancel();
+      } catch (_) {}
+    }
+
+    if (unitId && HOME_HOOK_AUDIO_UNITS.has(unitId)) {
+      const src = resolveAudioUrl(`/audio/home_hooks/${unitId}.mp3`);
+      const audio = new Audio(src);
+      activeHomeHookAudio = audio;
+      activeHomeHookBtn = btnEl || null;
+      if (btnEl) {
+        btnEl.classList.add('is-speaking');
+        btnEl.innerHTML = '<i class="fa-solid fa-stop"></i> Stop';
+      }
+      const cleanup = () => {
+        if (activeHomeHookAudio === audio) {
+          activeHomeHookAudio = null;
+          activeHomeHookBtn = null;
+        }
+        resetHomeHookButton(btnEl);
+      };
+      audio.addEventListener('ended', cleanup);
+      audio.addEventListener('error', cleanup);
+      audio.play().catch(cleanup);
+      return;
+    }
+
+    if (fallbackText && window.speakVocabWord) {
+      window.speakVocabWord(fallbackText, btnEl);
+    }
+  };
+}
 
 export const unitSynopses = {
   // === KEY STAGE 3 CURRICULUM PILLARS ===
@@ -854,7 +922,7 @@ export function renderUnitSynopsis(data, unitId) {
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; flex-wrap: wrap; gap: 8px;">
           <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
             <span style="background:#dbeafe;color:#1d4ed8;font-family:'Inter',sans-serif;font-size:0.72rem;font-weight:800;letter-spacing:0.05em;text-transform:uppercase;padding:3px 9px;border-radius:6px;">🧭 What We Will Discover</span>
-            <button type="button" class="no-print" onclick="window.speakVocabWord && window.speakVocabWord('${safeSpeakHook}', this)" style="background:#f0f9ff;border:1px solid #bae6fd;color:#0369a1;border-radius:999px;padding:3px 10px;font-family:'Inter',sans-serif;font-size:0.74rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:5px;">
+            <button type="button" class="no-print" onclick="window.toggleHomeHookAudio && window.toggleHomeHookAudio('${effectiveUnitId}', this, '${safeSpeakHook}')" style="background:#f0f9ff;border:1px solid #bae6fd;color:#0369a1;border-radius:999px;padding:3px 10px;font-family:'Inter',sans-serif;font-size:0.74rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:5px;">
               <i class="fa-solid fa-volume-high"></i> Listen
             </button>
           </div>
