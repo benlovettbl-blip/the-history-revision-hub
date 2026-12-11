@@ -1,45 +1,28 @@
 /**
- * Rapid-Fire Solo Blitz — Gizmo-Style Active Recall, Historical Relic Cabinet & Zero-Login Leaderboard
+ * Rapid-Fire Solo Blitz — Gizmo-Style Active Recall & Local Historical Relic Cabinet
  * The History Revision Hub (historyrevisionhub.co.uk)
  *
  * - 100% Deterministic ($0.00 AI runtime cost): mines cloze blanks & plausible distractors directly
  *   from the active Do Now scope + prior taught lessons in the current unit.
  * - Spaced Repetition: syncs every answer with 5-Box Leitner storage (`updateLeitnerBox`) and
  *   re-queues missed cards 2–3 steps later as Redemption Cards until mastered.
- * - Addictive Reward Loop: Hearts (or KS2 Calm Shield), Combo Multipliers (x1–x5), Hub XP/Daily Streak,
- *   and 12 collectible Museum Relics stored locally (`hh_blitz_relics_v1`).
- * - Zero-Login Year-Group & House Leaderboard: shares Siege Defense's 3-Initials + Year Group + House +
- *   4-digit Claim PIN profile (`hh_siege_pupil_profile_v2`) backed by Cloudflare KV (`chess_sync.js`).
+ * - Local Reward Loop: Hearts (or KS2 Practice Boost), Combo Multipliers (x1–x5), Hub XP/Daily Streak,
+ *   collectible Museum Relics (`hh_blitz_relics_v1`), and Local Personal Bests (`hh_blitz_personal_best_v1`).
  */
 
 import './rapid_fire_blitz.css';
 import { getAssetUrl } from './assets.js';
 import { updateLeitnerBox, generateQuestionId } from '../storage.js';
 import { awardXp, getGamificationSummary } from '../mobile_gamification.js';
-import {
-  SIEGE_HOUSES,
-  checkSafeThreeInitials,
-  loadSavedPupilProfile,
-  savePupilProfile,
-} from '../arcade/games/siege_leaderboard.js';
-import { getScopedChessEndpoint } from './staff_auth.js';
-import { MASTER_HISTORICAL_CALLSIGNS } from '../data/historical_callsigns.js';
-import {
-  renderCallsignSelectOptionsHTML,
-  upsertLocalSchoolMirror,
-  loadUnifiedPupilPassport,
-} from './school_rankings.js';
-import { isRankingsBannerEnabledForSchool } from './school_config.js';
 import { getUnitRelicCollection, isMuseumExcludedUnit } from '../data/unit_relics.js';
 import {
   recordUnitRetrievalProgress,
-  getAllSyncedRelicIds,
   getUnitCabinetProgress,
   renderUnitMuseumGridHTML,
 } from './museum_archive.js';
 
 const RELICS_STORAGE_KEY = 'hh_blitz_relics_v1';
-const LOCAL_RECALL_BOARD_KEY = 'hh_recall_leaderboard_v1';
+const PERSONAL_BEST_STORAGE_KEY = 'hh_blitz_personal_best_v1';
 
 export const HISTORICAL_RELICS = [
   {
@@ -88,9 +71,9 @@ export const HISTORICAL_RELICS = [
   {
     id: 'house_standard',
     emoji: '🛡️',
-    name: 'House Champion Standard',
-    desc: 'Post an eligible score (60%+) to the Leaderboard.',
-    check: (stats) => Boolean(stats.hasPostedLeaderboard),
+    name: 'Scholar Champion Standard',
+    desc: 'Complete 3 Solo Blitz rounds with 60%+ accuracy.',
+    check: (stats) => Number(stats.qualifyingRuns || 0) >= 3 || Boolean(stats.hasPostedLeaderboard),
   },
   {
     id: 'revision_torch',
@@ -157,6 +140,7 @@ function shuffleList(arr) {
 export function loadBlitzStats() {
   const fallback = {
     totalRuns: 0,
+    qualifyingRuns: 0,
     totalCardsMastered: 0,
     bestCombo: 0,
     bestStreakDays: 1,
@@ -169,6 +153,7 @@ export function loadBlitzStats() {
     if (!raw || typeof raw !== 'object') return fallback;
     return {
       totalRuns: Math.max(0, Number(raw.totalRuns) || 0),
+      qualifyingRuns: Math.max(0, Number(raw.qualifyingRuns) || 0),
       totalCardsMastered: Math.max(0, Number(raw.totalCardsMastered) || 0),
       bestCombo: Math.max(0, Number(raw.bestCombo) || 0),
       bestStreakDays: Math.max(1, Number(raw.bestStreakDays) || 1),
@@ -206,298 +191,58 @@ export function getUnlockedRelicCount() {
 }
 
 /* ==========================================================================
-   CLOUDFLARE KV + LOCAL FALLBACK LEADERBOARD CLIENT
+   LOCAL PERSONAL BESTS STORAGE (100% ON-DEVICE)
    ========================================================================== */
 
-function getCurrentMondayIso() {
-  const d = new Date();
-  const dow = d.getUTCDay() || 7;
-  const mon = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() - dow + 1));
-  return mon.toISOString().slice(0, 10);
-}
-
-function isLocalDevWithoutFunctions() {
-  if (typeof window === 'undefined') return true;
-  const h = window.location.hostname;
-  return (h === 'localhost' || h === '127.0.0.1') && !window.__FORCE_CLOUD_SYNC__;
-}
-
-function resolveApiUrl(query = '') {
-  const base = '/api/chess_sync';
-  return typeof getScopedChessEndpoint === 'function'
-    ? getScopedChessEndpoint(base, query)
-    : `${base}${query ? `?${query}` : ''}`;
-}
-
-function readLocalRecallBoard() {
-  const weekKey = getCurrentMondayIso();
-  try {
-    const parsed = JSON.parse(localStorage.getItem(LOCAL_RECALL_BOARD_KEY) || 'null');
-    if (parsed && Array.isArray(parsed.entries)) {
-      if (parsed.weekKey && parsed.weekKey !== weekKey) {
-        parsed.entries = parsed.entries.map((e) => ({ ...e, weeklyPts: 0 }));
-        parsed.weekKey = weekKey;
-      }
-      return parsed;
-    }
-  } catch (_) {}
-  return {
-    entries: [],
-    houseTotals: { victory: 0, invincible: 0, warrior: 0, dreadnought: 0 },
-    dailyRuns: {},
-    weekKey,
-    updatedAt: 0,
+function readBlitzPersonalBests() {
+  const fallback = {
+    bestXp: 0,
+    bestAccuracy: 0,
+    bestCombo: 0,
+    totalRuns: 0,
+    recentRuns: [],
   };
-}
-
-function writeLocalRecallBoard(board) {
   try {
-    localStorage.setItem(LOCAL_RECALL_BOARD_KEY, JSON.stringify(board));
-  } catch (_) {}
-}
-
-function mergeRecallBoards(localB, remoteB) {
-  if (!remoteB || !Array.isArray(remoteB.entries)) return localB;
-  const map = new Map();
-  for (const item of [...(localB.entries || []), ...(remoteB.entries || [])]) {
-    if (!item || !item.callsign) continue;
-    const key = `${item.callsign.toLowerCase()}`;
-    const prev = map.get(key);
-    const curSeason = Number(item.seasonPts) || 0;
-    const prevSeason = prev ? Number(prev.seasonPts) || 0 : -1;
-    if (!prev || curSeason >= prevSeason) {
-      map.set(key, {
-        ...prev,
-        ...item,
-        seasonPts: Math.max(curSeason, prevSeason, 0),
-        weeklyPts: Math.max(Number(item.weeklyPts) || 0, Number(prev?.weeklyPts) || 0),
-        maxCombo: Math.max(Number(item.maxCombo) || 1, Number(prev?.maxCombo) || 1),
-        relicsCount: Math.max(Number(item.relicsCount) || 0, Number(prev?.relicsCount) || 0),
-      });
-    }
-  }
-  const entries = Array.from(map.values()).sort(
-    (a, b) => (b.seasonPts || 0) - (a.seasonPts || 0) || (b.maxCombo || 0) - (a.maxCombo || 0),
-  );
-  const houseTotals = {
-    victory: Math.max(Number(localB.houseTotals?.victory) || 0, Number(remoteB.houseTotals?.victory) || 0),
-    invincible: Math.max(Number(localB.houseTotals?.invincible) || 0, Number(remoteB.houseTotals?.invincible) || 0),
-    warrior: Math.max(Number(localB.houseTotals?.warrior) || 0, Number(remoteB.houseTotals?.warrior) || 0),
-    dreadnought: Math.max(Number(localB.houseTotals?.dreadnought) || 0, Number(remoteB.houseTotals?.dreadnought) || 0),
-  };
-  const merged = {
-    entries,
-    houseTotals,
-    dailyRuns: localB.dailyRuns || {},
-    weekKey: remoteB.weekKey || localB.weekKey || getCurrentMondayIso(),
-    updatedAt: Date.now(),
-  };
-  writeLocalRecallBoard(merged);
-  return merged;
-}
-
-export function computeBlitzLadderRewards(cardsMastered, maxCombo, accuracy) {
-  if (accuracy < 60) {
-    return { eligible: false, ladderPts: 0, housePts: 0, scholarBonus: false };
-  }
-  const safeCards = Math.max(1, Math.round(Number(cardsMastered) || 1));
-  const safeCombo = Math.max(1, Math.round(Number(maxCombo) || 1));
-  const scholarBonus = accuracy >= 85;
-  const basePts = Math.min(40, safeCards * 2 + Math.min(10, safeCombo));
-  const ladderPts = Math.round(basePts * (scholarBonus ? 1.5 : 1.0));
-  const housePts = safeCards >= 12 && scholarBonus ? 2 : 1;
-  return { eligible: true, ladderPts, housePts, scholarBonus };
-}
-
-export async function fetchRecallLeaderboard() {
-  const local = readLocalRecallBoard();
-  if (isLocalDevWithoutFunctions()) return local;
-  try {
-    const res = await fetch(resolveApiUrl('action=recall_leaderboard'), {
-      method: 'GET',
-      headers: { Accept: 'application/json' },
-    });
-    if (!res.ok) return local;
-    const data = await res.json();
-    if (data && data.ok) {
-      return mergeRecallBoards(local, data);
-    }
-  } catch (_) {}
-  return local;
-}
-
-export async function submitRecallBlitzScore({
-  callsign = '',
-  house = '',
-  yearGroup = '',
-  claimPin,
-  cardsMastered,
-  maxCombo,
-  accuracy,
-  relicsCount,
-  relicIds = null,
-  unitId,
-  allowLegacy = false,
-}) {
-  const rawCs = String(callsign || '').trim();
-  const isOfficial = MASTER_HISTORICAL_CALLSIGNS.includes(rawCs);
-  const cleanCallsign = isOfficial
-    ? rawCs
-    : allowLegacy && rawCs && rawCs.toLowerCase() !== 'sophie scholl'
-      ? rawCs
-      : '';
-  if (!cleanCallsign) return { ok: false, error: 'Please choose an official Historical Callsign from the list.' };
-  const cleanPin = String(claimPin || '').replace(/\D/g, '');
-  if (!/^\d{4}$/.test(cleanPin)) {
-    return { ok: false, error: 'Enter a 4-digit Claim PIN (e.g. 4829) so only you can update your score.' };
-  }
-  const rewards = computeBlitzLadderRewards(cardsMastered, maxCombo, accuracy);
-  if (!rewards.eligible) {
-    return { ok: false, error: 'Score at least 60% first-try accuracy to post to the Leaderboard!' };
-  }
-
-  if (isOfficial) {
-    savePupilProfile({ callsign: cleanCallsign, house, yearGroup, claimPin: cleanPin });
-  }
-
-  const local = readLocalRecallBoard();
-  const localTag = `${cleanCallsign.toLowerCase()}_${yearGroup}_${house}_${cleanPin}`;
-  const dayKey = new Date().toISOString().slice(0, 10);
-  const dailyRuns = local.dailyRuns && typeof local.dailyRuns === 'object' ? { ...local.dailyRuns } : {};
-  const runKey = `${dayKey}:${localTag}`;
-  const runsToday = Number(dailyRuns[runKey]) || 0;
-  const dailyCapped = runsToday >= 5;
-  const grantedLadderPts = dailyCapped ? 0 : rewards.ladderPts;
-  const grantedHousePts = dailyCapped ? 0 : rewards.housePts;
-
-  const stats = loadBlitzStats();
-  const syncedRelicIds = Array.isArray(relicIds) && relicIds.length > 0 ? relicIds : getAllSyncedRelicIds();
-  const effectiveRelicCount = Math.max(
-    Number(relicsCount) || 0,
-    syncedRelicIds.length,
-    Object.keys(stats.unlockedRelics || {}).length,
-  );
-
-  if (!isLocalDevWithoutFunctions()) {
-    try {
-      const res = await fetch(resolveApiUrl('action=recall_submit'), {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          action: 'recall_submit',
-          callsign: cleanCallsign,
-          house,
-          yearGroup,
-          claimPin: cleanPin,
-          cardsMastered,
-          maxCombo,
-          accuracy,
-          relicsCount: effectiveRelicCount,
-          relicIds: syncedRelicIds,
-          unitId,
-        }),
-      });
-      const remote = await res.json().catch(() => null);
-      if (!res.ok || (remote && remote.ok === false)) {
-        return { ok: false, error: remote?.error || 'Could not post score.' };
-      }
-      if (remote && remote.ok) {
-        stats.hasPostedLeaderboard = true;
-        stats.seasonBlitzPts += remote.grantedLadderPts ?? grantedLadderPts;
-        const newRelics = evaluateNewRelics(stats);
-        upsertLocalSchoolMirror({
-          callsign: cleanCallsign,
-          yearGroup,
-          house,
-          source: 'blitz',
-          grantedPts: remote.grantedLadderPts ?? grantedLadderPts,
-          grantedHousePts: remote.grantedHousePts ?? grantedHousePts,
-          maxCombo,
-          relicIds: syncedRelicIds,
-          relicsCount: effectiveRelicCount,
-        });
-        return {
-          ok: true,
-          pointsFrozen: Boolean(remote.pointsFrozen),
-          dailyCapped: Boolean(remote.dailyCapped),
-          grantedLadderPts: remote.grantedLadderPts ?? grantedLadderPts,
-          grantedHousePts: remote.grantedHousePts ?? grantedHousePts,
-          newRelics,
-          board: mergeRecallBoards(local, remote),
-        };
-      }
-    } catch (_) {}
-  }
-
-  if (!dailyCapped) {
-    dailyRuns[runKey] = runsToday + 1;
-    local.houseTotals = local.houseTotals || { victory: 0, invincible: 0, warrior: 0, dreadnought: 0 };
-    local.houseTotals[house] = (local.houseTotals[house] || 0) + grantedHousePts;
-  }
-
-  const existingIdx = local.entries.findIndex(
-    (e) => e.pinTag === localTag || `${(e.callsign || '').toLowerCase()}_${e.yearGroup}` === `${cleanCallsign.toLowerCase()}_${yearGroup}`,
-  );
-  if (existingIdx >= 0) {
-    const prev = local.entries[existingIdx];
-    local.entries[existingIdx] = {
-      ...prev,
-      pinTag: localTag,
-      callsign: cleanCallsign,
-      seasonPts: (Number(prev.seasonPts) || 0) + grantedLadderPts,
-      weeklyPts: (Number(prev.weeklyPts) || 0) + grantedLadderPts,
-      maxCombo: Math.max(Number(prev.maxCombo) || 1, maxCombo),
-      runs: (Number(prev.runs) || 1) + 1,
-      accuracy: Math.max(Number(prev.accuracy) || 0, accuracy),
-      relicsCount: Math.max(Number(prev.relicsCount) || 0, relicsCount),
-      unitId,
-      updatedAt: Date.now(),
+    const parsed = JSON.parse(localStorage.getItem(PERSONAL_BEST_STORAGE_KEY) || 'null');
+    if (!parsed || typeof parsed !== 'object') return fallback;
+    return {
+      bestXp: Math.max(0, Number(parsed.bestXp) || 0),
+      bestAccuracy: Math.max(0, Number(parsed.bestAccuracy) || 0),
+      bestCombo: Math.max(0, Number(parsed.bestCombo) || 0),
+      totalRuns: Math.max(0, Number(parsed.totalRuns) || 0),
+      recentRuns: Array.isArray(parsed.recentRuns) ? parsed.recentRuns.slice(0, 6) : [],
     };
-  } else {
-    local.entries.push({
-      id: `rb_${Date.now()}`,
-      pinTag: localTag,
-      callsign: cleanCallsign,
-      house,
-      yearGroup,
-      seasonPts: grantedLadderPts,
-      weeklyPts: grantedLadderPts,
-      maxCombo,
-      runs: 1,
-      accuracy,
-      relicsCount,
-      unitId,
-      createdAt: Date.now(),
-    });
+  } catch (_) {
+    return fallback;
   }
-  local.entries.sort((a, b) => (b.seasonPts || 0) - (a.seasonPts || 0) || (b.maxCombo || 0) - (a.maxCombo || 0));
-  local.dailyRuns = dailyRuns;
-  local.updatedAt = Date.now();
-  writeLocalRecallBoard(local);
+}
 
-  stats.hasPostedLeaderboard = true;
-  stats.seasonBlitzPts += grantedLadderPts;
-  const newRelics = evaluateNewRelics(stats);
-  upsertLocalSchoolMirror({
-    callsign: cleanCallsign,
-    yearGroup,
-    house,
-    source: 'blitz',
-    grantedPts: grantedLadderPts,
-    grantedHousePts,
-    maxCombo,
-    relicIds: syncedRelicIds,
-    relicsCount: effectiveRelicCount,
-  });
-
-  return {
-    ok: true,
-    dailyCapped,
-    grantedLadderPts,
-    grantedHousePts,
-    newRelics,
-    board: local,
+function recordBlitzPersonalBest({ accuracy, maxCombo, xpEarned, mastered, totalCards, subtitle }) {
+  const prev = readBlitzPersonalBests();
+  const isNewXpRecord = xpEarned > prev.bestXp;
+  const isNewAccRecord = accuracy > prev.bestAccuracy;
+  const next = {
+    bestXp: Math.max(prev.bestXp, xpEarned),
+    bestAccuracy: Math.max(prev.bestAccuracy, accuracy),
+    bestCombo: Math.max(prev.bestCombo, maxCombo),
+    totalRuns: prev.totalRuns + 1,
+    recentRuns: [
+      {
+        subtitle: String(subtitle || 'Solo Blitz').slice(0, 48),
+        accuracy,
+        maxCombo,
+        xpEarned,
+        mastered,
+        totalCards,
+        at: Date.now(),
+      },
+      ...prev.recentRuns,
+    ].slice(0, 6),
   };
+  try {
+    localStorage.setItem(PERSONAL_BEST_STORAGE_KEY, JSON.stringify(next));
+  } catch (_) {}
+  return { ...next, isNewXpRecord, isNewAccRecord };
 }
 
 /* ==========================================================================
@@ -796,8 +541,9 @@ function getComboMultiplier(combo) {
 
 export function initSoloBlitzSession({ questions, activeUnit, unitId, subtitle, isKs2 = false, initialTab = 'play' }) {
   const deck = buildBlitzDeck(questions, activeUnit, unitId);
+  const safeTab = initialTab === 'relics' || initialTab === 'bests' ? initialTab : 'play';
   blitzState = {
-    tab: initialTab, // 'play' | 'relics' | 'leaderboard'
+    tab: safeTab, // 'play' | 'relics' | 'bests'
     unitId: unitId || 'general',
     subtitle: subtitle || 'Solo Recall Blitz',
     isKs2: Boolean(isKs2),
@@ -820,21 +566,9 @@ export function initSoloBlitzSession({ questions, activeUnit, unitId, subtitle, 
     finishedAt: null,
     newlyUnlockedRelics: [],
     newlyUnlockedExhibits: [],
+    personalBestResult: null,
     runRecorded: false,
-    lbTimeframe: 'weekly', // 'weekly' | 'season'
-    lbYearFilter: 'ALL',
-    cachedBoard: readLocalRecallBoard(),
-    lastSubmitStatus: null,
   };
-
-  if (initialTab === 'leaderboard') {
-    fetchRecallLeaderboard().then((board) => {
-      if (blitzState) {
-        blitzState.cachedBoard = board;
-        if (blitzState.tab === 'leaderboard') renderSoloBlitzIntoStage();
-      }
-    });
-  }
 
   renderSoloBlitzIntoStage();
 }
@@ -879,24 +613,18 @@ function finalizeBlitzRunIfNeeded() {
   const elapsedSec = Math.max(1, Math.round((blitzState.finishedAt - blitzState.startedAt) / 1000));
   const completedCleanly = blitzState.masteredOrigIndices.size >= blitzState.totalInitial;
 
-  const savedPassport = loadUnifiedPupilPassport(blitzState.isKs2);
-  const activeCallsign = savedPassport.callsign || savedPassport.legacyCallsign || '';
-  const isLegacy = !savedPassport.callsign && Boolean(savedPassport.legacyCallsign);
-  const willAutoBankBlitzLadder = Boolean(
-    accuracy >= 60 &&
-      activeCallsign &&
-      /^\d{4}$/.test(savedPassport.claimPin) &&
-      !blitzState.lastSubmitStatus?.ok,
-  );
-
   const hubSummary = getGamificationSummary();
   const isExcludedUnit = isMuseumExcludedUnit(blitzState.unitId);
   const stats = loadBlitzStats();
   if (!isExcludedUnit) {
     stats.totalRuns += 1;
+    if (accuracy >= 60) {
+      stats.qualifyingRuns = Math.max(0, Number(stats.qualifyingRuns) || 0) + 1;
+    }
     stats.totalCardsMastered += blitzState.masteredOrigIndices.size;
     stats.bestCombo = Math.max(stats.bestCombo, blitzState.maxCombo);
     stats.bestStreakDays = Math.max(stats.bestStreakDays, Number(hubSummary?.streak) || 1);
+    stats.seasonBlitzPts += blitzState.xpEarned;
   }
 
   const unlocked = isExcludedUnit
@@ -910,6 +638,15 @@ function finalizeBlitzRunIfNeeded() {
       });
   blitzState.newlyUnlockedRelics = unlocked;
 
+  blitzState.personalBestResult = recordBlitzPersonalBest({
+    accuracy,
+    maxCombo: blitzState.maxCombo,
+    xpEarned: blitzState.xpEarned,
+    mastered: blitzState.masteredOrigIndices.size,
+    totalCards,
+    subtitle: blitzState.subtitle,
+  });
+
   const museumRes = recordUnitRetrievalProgress({
     unitId: blitzState.unitId,
     cardsAnswered: totalCards,
@@ -921,7 +658,6 @@ function finalizeBlitzRunIfNeeded() {
   });
   blitzState.newlyUnlockedExhibits = museumRes.newlyUnlocked || [];
 
-  // Sync with Hub global XP & Daily Streak without double-counting into Museum Archive
   try {
     awardXp({
       amount: Math.max(15, Math.min(120, Math.round(blitzState.xpEarned / 2))),
@@ -936,53 +672,6 @@ function finalizeBlitzRunIfNeeded() {
   } else {
     playBlitzTone('combo');
   }
-
-  // Auto-bank eligible 60%+ runs immediately for pupils already logged in with their Callsign & PIN (zero extra clicks!)
-  // (Desktop/laptop/Chromebook screens >= 933px have staff-mode-active by default, so gate on logged-in Callsign+PIN.)
-  if (willAutoBankBlitzLadder) {
-    const allSyncedIds = getAllSyncedRelicIds();
-    submitRecallBlitzScore({
-      callsign: activeCallsign,
-      yearGroup: savedPassport.yearGroup,
-      house: savedPassport.house,
-      claimPin: savedPassport.claimPin,
-      cardsMastered: Math.max(1, blitzState.masteredOrigIndices.size),
-      accuracy,
-      maxCombo: blitzState.maxCombo,
-      relicsCount: allSyncedIds.length,
-      relicIds: allSyncedIds,
-      unitId: blitzState.unitId,
-      allowLegacy: isLegacy,
-    }).then((res) => {
-      if (!blitzState) return;
-      if (res.ok) {
-        blitzState.lastSubmitStatus = {
-          ok: true,
-          autoBanked: true,
-          isLegacy,
-          grantedLadderPts: res.grantedLadderPts,
-          grantedHousePts: res.grantedHousePts,
-          dailyCapped: res.dailyCapped,
-        };
-        if (res.board) blitzState.cachedBoard = res.board;
-      } else {
-        blitzState.lastSubmitStatus = { ok: false, error: res.error || '' };
-      }
-      if (blitzState.cursor >= blitzState.queue.length || blitzState.tab === 'leaderboard') {
-        renderSoloBlitzIntoStage();
-      }
-    });
-  }
-
-  // Refresh live leaderboard in background for instant comparison
-  fetchRecallLeaderboard().then((board) => {
-    if (blitzState) {
-      blitzState.cachedBoard = board;
-      if (blitzState.cursor >= blitzState.queue.length || blitzState.tab === 'leaderboard') {
-        renderSoloBlitzIntoStage();
-      }
-    }
-  });
 }
 
 function renderRelicsTabHTML() {
@@ -1034,74 +723,57 @@ function renderRelicsTabHTML() {
   `;
 }
 
-function renderLeaderboardSectionHTML(allowBackBtn = false) {
-  const board = blitzState?.cachedBoard || readLocalRecallBoard();
-  const isKs2 = Boolean(blitzState?.isKs2);
-  const timeframe = blitzState?.lbTimeframe || 'weekly';
-  const profile = loadSavedPupilProfile(isKs2);
-  const meCallsignLower = String(profile.callsign || '').trim().toLowerCase();
-
-  const filtered = (board?.entries || [])
-    .filter((e) => (timeframe === 'weekly' ? (Number(e.weeklyPts) || 0) > 0 || (Number(e.seasonPts) || 0) > 0 : true))
-    .sort((a, b) => {
-      const pa = timeframe === 'weekly' ? Number(a.weeklyPts ?? a.seasonPts) || 0 : Number(a.seasonPts) || 0;
-      const pb = timeframe === 'weekly' ? Number(b.weeklyPts ?? b.seasonPts) || 0 : Number(b.seasonPts) || 0;
-      return pb - pa || (Number(b.maxCombo) || 0) - (Number(a.maxCombo) || 0);
-    })
-    .slice(0, 15);
+function renderPersonalBestsSectionHTML(allowBackBtn = false) {
+  const pb = blitzState?.personalBestResult || readBlitzPersonalBests();
+  const stats = loadBlitzStats();
 
   const rowsHtml =
-    filtered.length === 0
-      ? `<div style="padding:18px;text-align:center;font-size:0.84rem;color:#94a3b8;">
-          No scores posted yet — score 60%+ in Solo Blitz to claim <strong>#1</strong>!
+    pb.recentRuns.length === 0
+      ? `<div style="padding:16px;text-align:center;font-size:0.84rem;color:#94a3b8;">
+          Finish a Solo Blitz round to record your personal bests on this device.
         </div>`
-      : filtered
-          .map((e, i) => {
-            const rankStr = i === 0 ? '🥇 #1' : i === 1 ? '🥈 #2' : i === 2 ? '🥉 #3' : `#${i + 1}`;
-            const isMe = Boolean(meCallsignLower && e.callsign && e.callsign.toLowerCase() === meCallsignLower);
-            const pts = timeframe === 'weekly' ? Number(e.weeklyPts ?? e.seasonPts) || 0 : Number(e.seasonPts) || 0;
-            const handleHtml = escapeHtml(e.callsign || 'Historical Scholar');
-            return `
-              <div class="rfb-lb-row ${i === 0 ? 'top-one' : ''} ${isMe ? 'is-me' : ''}">
-                <span style="font-weight:900;">${rankStr}</span>
-                <span style="font-weight:800;color:#ffffff;overflow:hidden;text-overflow:ellipsis;">${handleHtml}</span>
-                <span class="rfb-lb-col-combo" style="color:#fde68a;font-weight:800;">🔥 ${Number(e.maxCombo) || 1}x</span>
-                <span style="text-align:right;font-weight:900;color:#ffffff;">${pts.toLocaleString()}</span>
+      : pb.recentRuns
+          .map(
+            (r, idx) => `
+              <div class="rfb-lb-row ${idx === 0 ? 'top-one' : ''}">
+                <span style="font-weight:900;">#${idx + 1}</span>
+                <span style="font-weight:700;color:#ffffff;overflow:hidden;text-overflow:ellipsis;">${escapeHtml(r.subtitle || 'Solo Blitz')}</span>
+                <span class="rfb-lb-col-combo" style="color:#fde68a;font-weight:800;">🔥 ${Number(r.maxCombo) || 0}x</span>
+                <span style="text-align:right;font-weight:900;color:#ffffff;">${Number(r.accuracy) || 0}% &middot; +${Number(r.xpEarned) || 0} XP</span>
               </div>
-            `;
-          })
+            `,
+          )
           .join('');
 
   return `
-    <div class="${allowBackBtn ? 'rfb-summary-card' : ''}">
+    <div class="${allowBackBtn ? 'rfb-summary-card' : ''}" style="margin-top:14px;">
       ${
         allowBackBtn
           ? `
         <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
           <div>
-            <h3 style="margin:0;font-size:1.22rem;color:#ffffff;">🏆 Recall Blitz Leaderboard</h3>
-            <p style="margin:3px 0 0;font-size:0.78rem;color:#94a3b8;">Zero logins — enter your Historical Callsign &amp; 4-digit Claim PIN after any 60%+ round.</p>
+            <h3 style="margin:0;font-size:1.22rem;color:#ffffff;">🏅 Your Personal Bests (This Device)</h3>
+            <p style="margin:3px 0 0;font-size:0.78rem;color:#94a3b8;">All scores and museum exhibits stay strictly on your own device — zero logins required.</p>
           </div>
           <button type="button" class="rfb-top-pill-btn" onclick="window.rfbSwitchSubTab('play');">
             <i class="fa-solid fa-play"></i> Back to Blitz
           </button>
         </div>
       `
-          : ''
+          : `<div style="font-size:0.86rem;font-weight:800;color:#fde68a;margin-bottom:8px;">🏅 Personal Bests on This Device (${pb.totalRuns} Blitz Runs &middot; ${stats.totalCardsMastered} Cards Mastered)</div>`
       }
-      <div class="rfb-filter-bar">
-        <div class="rfb-pill-row">
-          <button type="button" class="rfb-filter-pill ${timeframe === 'weekly' ? 'active' : ''}" onclick="window.rfbSetLbTimeframe('weekly');">🔥 This Week</button>
-          <button type="button" class="rfb-filter-pill ${timeframe === 'season' ? 'active' : ''}" onclick="window.rfbSetLbTimeframe('season');">🏆 All-Time Season</button>
-          ${isRankingsBannerEnabledForSchool() ? `<button type="button" class="rfb-filter-pill" style="border-color:#fbbf24;color:#fde68a;" onclick="window.openSchoolRankingsModal && window.openSchoolRankingsModal();">🌍 Whole-School Board</button>` : ''}
-        </div>
+      <div class="rfb-summary-stats-grid" style="margin-bottom:10px;">
+        <div class="rfb-stat-tile"><strong>${pb.bestAccuracy}%</strong><span>Best Accuracy</span></div>
+        <div class="rfb-stat-tile"><strong>🔥 ${pb.bestCombo}x</strong><span>Best Combo</span></div>
+        <div class="rfb-stat-tile"><strong>${pb.bestXp} XP</strong><span>Top Round XP</span></div>
+        <div class="rfb-stat-tile"><strong>${pb.totalRuns}</strong><span>Completed Runs</span></div>
       </div>
       <div class="rfb-lb-table">
         <div class="rfb-lb-head">
-          <span>Rank</span>
-          <span>Historical Callsign</span>
+          <span>Recent</span>
+          <span>Topic</span>
           <span class="rfb-lb-col-combo">Combo</span>
-          <span style="text-align:right;">${timeframe === 'weekly' ? 'Week Pts' : 'Season Pts'}</span>
+          <span style="text-align:right;">Score</span>
         </div>
         ${rowsHtml}
       </div>
@@ -1114,9 +786,6 @@ function renderEndSummaryHTML() {
   const totalCards = Math.max(1, blitzState.totalInitial);
   const mastered = blitzState.masteredOrigIndices.size;
   const accuracy = Math.round((blitzState.firstTryCorrect / totalCards) * 100);
-  const rewards = computeBlitzLadderRewards(mastered, blitzState.maxCombo, accuracy);
-  const profile = loadSavedPupilProfile(blitzState.isKs2);
-  const validYears = blitzState.isKs2 ? ['Y3', 'Y4', 'Y5', 'Y6'] : ['Y6', 'Y7', 'Y8', 'Y9', 'Y10', 'Y11'];
   const unlockedCount = getUnlockedRelicCount();
 
   const isExcluded = isMuseumExcludedUnit(blitzState.unitId);
@@ -1163,71 +832,6 @@ function renderEndSummaryHTML() {
     `,
           )
           .join('');
-
-  let submitBlockHtml = '';
-  if (blitzState.lastSubmitStatus?.ok) {
-    const st = blitzState.lastSubmitStatus;
-    submitBlockHtml = `
-      <div class="rfb-feedback-box correct" style="margin:12px 0;">
-        <strong>✅ ${st.autoBanked ? 'Automatically Banked to School Rankings!' : 'Score Posted to Leaderboard!'}</strong>
-        ${
-          st.dailyCapped
-            ? 'Daily point cap reached for today — great extra practice!'
-            : st.pointsFrozen
-              ? `🔒 Points are frozen at midnight — final standings are locked!`
-              : `Earned <strong>+${st.grantedLadderPts} Academic Blitz Pts</strong>!`
-        }
-        ${
-          st.isLegacy
-            ? ` <button type="button" onclick="window.openSchoolRankingsPage ? window.openSchoolRankingsPage({ openPassport: true }) : (window.switchView && window.switchView('rankings'));" style="border:none;background:none;color:#fbbf24;font-weight:800;padding:0;margin-left:6px;cursor:pointer;text-decoration:underline;">Swap to a new Historical Title &rarr;</button>`
-            : ''
-        }
-      </div>
-    `;
-  } else if (rewards.eligible) {
-    submitBlockHtml = `
-      <div class="rfb-submit-panel">
-        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
-          <strong style="font-size:0.9rem;color:#ffffff;">
-            🏆 Claim +${rewards.ladderPts} Blitz Pts ${rewards.scholarBonus ? '<span style="color:#fbbf24;">(1.5x Scholar Bonus!)</span>' : ''}
-          </strong>
-          <span style="font-size:0.72rem;color:#94a3b8;">Zero account needed — keep your 4-digit PIN to build your score</span>
-        </div>
-        ${
-          blitzState.lastSubmitStatus?.error
-            ? `<div style="color:#fda4af;font-size:0.78rem;font-weight:700;margin-top:6px;">⚠️ ${escapeHtml(blitzState.lastSubmitStatus.error)}</div>`
-            : ''
-        }
-        <div class="rfb-field" style="margin-top:8px;">
-          <label for="rfb-inp-callsign">
-            Historical Callsign (100% Anonymous — Zero Real Names or Initials)
-            <button type="button" onclick="window.wsrRollRandomCallsign && window.wsrRollRandomCallsign('rfb-inp-callsign');" style="border:none;background:none;color:#38bdf8;font-size:0.68rem;font-weight:800;cursor:pointer;padding:0;margin-left:6px;">🎲 Random</button>
-          </label>
-          <div style="display:grid;grid-template-columns:150px 1fr;gap:6px;">
-            <input type="search" placeholder="🔍 Search name…" oninput="window.wsrFilterCallsignSelect && window.wsrFilterCallsignSelect(this.value, 'rfb-inp-callsign');" />
-            <select id="rfb-inp-callsign" required>
-              ${renderCallsignSelectOptionsHTML(profile.callsign, '', blitzState.unitId)}
-            </select>
-          </div>
-        </div>
-        <form class="rfb-form-row" onsubmit="event.preventDefault(); window.rfbSubmitLeaderboardForm();">
-          <div class="rfb-field">
-            <label for="rfb-inp-pin">4-Digit PIN</label>
-            <input id="rfb-inp-pin" type="text" inputmode="numeric" maxlength="4" pattern="\\d{4}" value="${escapeHtml(profile.claimPin)}" required />
-          </div>
-          <button type="submit" class="rfb-post-btn" id="rfb-btn-submit-score">
-            Post Score &rarr;
-          </button>
-        </form>
-      </div>
-    `;
-  } else {
-    submitBlockHtml = `
-      <div class="rfb-feedback-box wrong" style="margin:12px 0;">
-        <strong>Almost on the Board!</strong> Score <strong>60%+ first-try accuracy</strong> (you got ${accuracy}%) to post to the Leaderboard. Hit <em>Play Shuffled Blitz</em> below to go again!
-      </div>
-    `;
-  }
 
   return `
     <div class="rfb-summary-card">
@@ -1277,8 +881,7 @@ function renderEndSummaryHTML() {
         </div>
       </div>
 
-      ${isRankingsBannerEnabledForSchool() ? submitBlockHtml : ''}
-      ${isRankingsBannerEnabledForSchool() ? renderLeaderboardSectionHTML(false) : ''}
+      ${renderPersonalBestsSectionHTML(false)}
     </div>
   `;
 }
@@ -1432,7 +1035,7 @@ function renderActiveCardHTML() {
         ${
           ansState
             ? `<button type="button" class="rfb-next-btn ${ansState.isCorrect ? '' : 'after-wrong'}" onclick="window.rfbAdvanceCard();">
-                <span>${blitzState.cursor >= blitzState.queue.length - 1 && ansState.isCorrect ? (isRankingsBannerEnabledForSchool() ? 'Finish & View Relics / Leaderboard 🏁' : 'Finish & View Summary 🏁') : 'Continue'}</span>
+                <span>${blitzState.cursor >= blitzState.queue.length - 1 && ansState.isCorrect ? 'Finish & View Summary 🏁' : 'Continue'}</span>
                 <i class="fa-solid fa-arrow-right"></i>
               </button>`
             : ''
@@ -1464,8 +1067,8 @@ export function renderSoloBlitzIntoStage() {
   let innerHtml = '';
   if (blitzState.tab === 'relics') {
     innerHtml = renderRelicsTabHTML();
-  } else if (blitzState.tab === 'leaderboard') {
-    innerHtml = renderLeaderboardSectionHTML(true);
+  } else if (blitzState.tab === 'bests') {
+    innerHtml = renderPersonalBestsSectionHTML(true);
   } else if (blitzState.cursor >= blitzState.queue.length) {
     innerHtml = renderEndSummaryHTML();
   } else {
@@ -1602,18 +1205,7 @@ if (typeof window !== 'undefined') {
 
   window.rfbSwitchSubTab = function (tab) {
     if (!blitzState) return;
-    if (tab === 'leaderboard' && !isRankingsBannerEnabledForSchool()) {
-      tab = 'play';
-    }
-    blitzState.tab = tab;
-    if (tab === 'leaderboard') {
-      fetchRecallLeaderboard().then((board) => {
-        if (blitzState) {
-          blitzState.cachedBoard = board;
-          renderSoloBlitzIntoStage();
-        }
-      });
-    }
+    blitzState.tab = tab === 'relics' || tab === 'bests' ? tab : 'play';
     renderSoloBlitzIntoStage();
   };
 
@@ -1621,60 +1213,5 @@ if (typeof window !== 'undefined') {
     if (isSoloBlitzActive()) {
       renderSoloBlitzIntoStage();
     }
-  };
-
-  window.rfbSetLbTimeframe = function (tf) {
-    if (!blitzState) return;
-    blitzState.lbTimeframe = tf === 'season' ? 'season' : 'weekly';
-    renderSoloBlitzIntoStage();
-  };
-
-  window.rfbSetLbYear = function (yg) {
-    if (!blitzState) return;
-    blitzState.lbYearFilter = yg || 'ALL';
-    renderSoloBlitzIntoStage();
-  };
-
-  window.rfbSubmitLeaderboardForm = async function () {
-    if (!blitzState) return;
-    const callsign = document.getElementById('rfb-inp-callsign')?.value || '';
-    const yearGroup = '';
-    const house = '';
-    const claimPin = document.getElementById('rfb-inp-pin')?.value || '';
-    const btn = document.getElementById('rfb-btn-submit-score');
-    if (btn) {
-      btn.disabled = true;
-      btn.textContent = 'Posting…';
-    }
-
-    const totalCards = Math.max(1, blitzState.totalInitial);
-    const mastered = Math.max(1, blitzState.masteredOrigIndices.size);
-    const accuracy = Math.round((blitzState.firstTryCorrect / totalCards) * 100);
-
-    const allSyncedIds = getAllSyncedRelicIds();
-    const res = await submitRecallBlitzScore({
-      callsign,
-      house,
-      yearGroup,
-      claimPin,
-      cardsMastered: mastered,
-      maxCombo: Math.max(1, blitzState.maxCombo),
-      accuracy,
-      relicsCount: allSyncedIds.length,
-      relicIds: allSyncedIds,
-      unitId: blitzState.unitId,
-    });
-
-    if (res.ok) {
-      blitzState.lastSubmitStatus = res;
-      blitzState.cachedBoard = res.board || blitzState.cachedBoard;
-      if (Array.isArray(res.newRelics) && res.newRelics.length > 0) {
-        blitzState.newlyUnlockedRelics = [...(blitzState.newlyUnlockedRelics || []), ...res.newRelics];
-        playBlitzTone('relic');
-      }
-    } else {
-      blitzState.lastSubmitStatus = { ok: false, error: res.error || 'Could not post score.' };
-    }
-    renderSoloBlitzIntoStage();
   };
 }

@@ -35,7 +35,6 @@ import {
 import { getUnitCatalogEntry, isStaffModeActive } from './data/unit_resources_catalog.js';
 import {
   isUnitAllowedForSchool,
-  isRankingsBannerEnabledForSchool,
   getActiveSchoolConfig,
   getActiveSchoolSlug,
   isStaffShowAllOverride,
@@ -43,7 +42,6 @@ import {
   applySchoolBrandingAndNavGuards,
 } from './engine/school_config.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
-import { MASTER_HISTORICAL_CALLSIGNS } from './data/historical_callsigns.js';
 import { getCleanPathForLesson as buildCleanLessonPath } from './data/seo_routes.js';
 import { isVerifiedPdf } from './verified_pdf_manifest.js';
 import './engine/modals.js'; // Side-effect: registers window.renderQuizQuestion, openGallery, etc.
@@ -87,50 +85,6 @@ export function renderDashboard() {
       ? 'hh-pinned-only-mode'
       : '';
   const parts = buildDashboardChromeParts(units, { isLockedKs2: isLockedKs2Dash });
-
-  let savedPassport = null;
-  try {
-    savedPassport = JSON.parse(localStorage.getItem('hh_pupil_passport_v1') || 'null');
-  } catch (_) {}
-  const rawPassportCallsign = String(savedPassport?.callsign || '').trim();
-  const hasPassportClaimed = Boolean(rawPassportCallsign && rawPassportCallsign.toLowerCase() !== 'sophie scholl');
-  const isLegacyPassport = hasPassportClaimed && !MASTER_HISTORICAL_CALLSIGNS.includes(rawPassportCallsign);
-  const passportLabel = hasPassportClaimed ? rawPassportCallsign : '';
-
-  let isChallengeDismissed = false;
-  try {
-    isChallengeDismissed = localStorage.getItem('hh_term_challenge_dismissed_v1') === '1';
-  } catch (_) {}
-
-  const termChallengeRailHtml =
-    isRankingsBannerEnabledForSchool() && !isLockedKs2Dash && !isChallengeDismissed
-      ? `
-      <div class="hh-rail-card hh-rail-challenge no-print" id="hh-rail-term-challenge">
-        <div class="hh-rail-card-head">
-          <span class="hh-rail-eyebrow">
-            <i class="fa-solid fa-trophy" style="color:#d97706;"></i>
-            <span>End-of-Term Challenge</span>
-          </span>
-          <button type="button" id="hh-dismiss-term-challenge" class="hh-rail-dismiss-btn" aria-label="Hide End-of-Term Challenge" title="Hide this card">
-            <i class="fa-solid fa-xmark"></i>
-          </button>
-        </div>
-        <p class="hh-rail-challenge-copy">
-          ${
-            isLegacyPassport
-              ? `Playing as <strong>${passportLabel}</strong> &mdash; your points are still banking safely! Swap to a new Historical Title whenever you’re ready (all points &amp; PIN carry straight across).`
-              : hasPassportClaimed
-                ? `Playing as <strong>${passportLabel}</strong> &mdash; build revision mastery across Quizzing, Rapid Blitz &amp; Siege Defense.`
-                : `Pick an anonymous Historical Callsign and track revision mastery across <strong>Quizzing</strong>, <strong>Rapid Blitz</strong> &amp; <strong>Siege Defense</strong>.`
-          }
-        </p>
-        <button type="button" class="hh-rail-challenge-cta" onclick="window.switchView ? window.switchView('rankings') : (window.openSchoolRankingsModal && window.openSchoolRankingsModal());">
-          <i class="fa-solid fa-trophy"></i>
-          <span>${isLegacyPassport ? 'Swap Title &amp; View Rankings' : hasPassportClaimed ? 'View School Rankings' : 'Claim Handle &amp; Rankings'}</span>
-        </button>
-      </div>
-  `
-      : '';
 
   const activeSchoolCfg = getActiveSchoolConfig();
   const activeSchoolSlug = getActiveSchoolSlug();
@@ -692,7 +646,6 @@ export function renderDashboard() {
           ${!isLockedKs2Dash ? parts.progressRailCardHtml : ''}
           <div id="homepage-gallery-spotlight-root" class="hh-rail-slot-gallery"></div>
           ${!isLockedKs2Dash ? parts.quickWarmupsRailCardHtml : ''}
-          ${termChallengeRailHtml}
           ${!isLockedKs2Dash ? parts.installScreenful2CardHtml : ''}
         </aside>
       </div>
@@ -707,16 +660,6 @@ export function renderDashboard() {
       if (typeof window.refreshSidebarUnits === 'function') window.refreshSidebarUnits();
       renderDashboard();
       applySchoolBrandingAndNavGuards();
-    });
-  }
-
-  const dismissChallengeBtn = container.querySelector('#hh-dismiss-term-challenge');
-  if (dismissChallengeBtn) {
-    dismissChallengeBtn.addEventListener('click', () => {
-      try {
-        localStorage.setItem('hh_term_challenge_dismissed_v1', '1');
-      } catch (_) {}
-      container.querySelector('#hh-rail-term-challenge')?.remove();
     });
   }
 
@@ -1046,7 +989,7 @@ function attachDashboardStageFilter(container, { isKs2OnlyPinned = false, onKs2M
       searchPlaceholder.textContent = 'Search keywords, lessons...';
     }
 
-    // Restore persisted dashboard filter OR derive initial filter from pupil passport year group
+    // Restore persisted dashboard filter
     let restored = false;
     try {
       const savedMode = localStorage.getItem('hh_dash_filter_v1');

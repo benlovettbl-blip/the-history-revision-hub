@@ -60,13 +60,6 @@ export function normalizeSchoolSlug(raw) {
   return cleaned;
 }
 
-const DEFAULT_CALLSIGN_GCSE_UNITS = [
-  'edexcel_medicine',
-  'cme_new',
-  'eee',
-  'weimar_nazi_germany',
-];
-
 function buildDefaultConfig(slug = 'default') {
   if (slug === 'demo') {
     return {
@@ -78,8 +71,6 @@ function buildDefaultConfig(slug = 'default') {
       escapeRoomsEnabled: true,
       chessClubEnabled: true,
       rankingsBannerEnabled: false,
-      courseMatchedCallsigns: true,
-      callsignGcseUnits: null,
       vivaEnabled: true,
       requireAccessCode: false,
       hasCustomStaffKey: false,
@@ -97,8 +88,6 @@ function buildDefaultConfig(slug = 'default') {
     escapeRoomsEnabled: true,
     chessClubEnabled: true,
     rankingsBannerEnabled: false,
-    courseMatchedCallsigns: true,
-    callsignGcseUnits: cleanSlug === 'default' ? [...DEFAULT_CALLSIGN_GCSE_UNITS] : null,
     vivaEnabled: true,
     requireAccessCode: false,
     hasCustomStaffKey: false,
@@ -125,20 +114,7 @@ function sanitizeClientConfig(raw, slug) {
       : null,
     escapeRoomsEnabled: raw.escapeRoomsEnabled !== false,
     chessClubEnabled: raw.chessClubEnabled !== false,
-    rankingsBannerEnabled:
-      typeof raw.rankingsBannerEnabled === 'boolean'
-        ? raw.rankingsBannerEnabled
-        : base.rankingsBannerEnabled,
-    courseMatchedCallsigns:
-      typeof raw.courseMatchedCallsigns === 'boolean'
-        ? raw.courseMatchedCallsigns
-        : base.courseMatchedCallsigns,
-    callsignGcseUnits:
-      raw.callsignGcseUnits === null
-        ? null
-        : Array.isArray(raw.callsignGcseUnits)
-          ? raw.callsignGcseUnits.filter((u) => typeof u === 'string' && /^[a-z0-9_]+$/.test(u))
-          : base.callsignGcseUnits,
+    rankingsBannerEnabled: false,
     vivaEnabled: raw.vivaEnabled !== false,
     requireAccessCode: Boolean(raw.requireAccessCode),
     hasCustomStaffKey: Boolean(raw.hasCustomStaffKey),
@@ -229,26 +205,6 @@ export function getSchoolConfigSource() {
 
 export function getActiveSchoolConfig() {
   return activeConfig || buildDefaultConfig(activeSlug);
-}
-
-/**
- * Resolves whether course-matched callsign prioritisation is active for this school
- * and which course IDs feed the top "Recommended for Your GCSE Courses" callsign group.
- * - If `callsignGcseUnits` is explicitly configured (non-empty array), uses those units.
- * - Otherwise, automatically feeds from the school's ticked `enabledUnits`.
- */
-export function getCallsignCourseFilterConfig() {
-  const cfg = getActiveSchoolConfig();
-  if (cfg.courseMatchedCallsigns === false) {
-    return { enabled: false, courseIds: [] };
-  }
-  if (Array.isArray(cfg.callsignGcseUnits) && cfg.callsignGcseUnits.length > 0) {
-    return { enabled: true, courseIds: [...cfg.callsignGcseUnits] };
-  }
-  if (Array.isArray(cfg.enabledUnits) && cfg.enabledUnits.length > 0) {
-    return { enabled: true, courseIds: [...cfg.enabledUnits] };
-  }
-  return { enabled: true, courseIds: [] };
 }
 
 // ============================================================================
@@ -400,18 +356,6 @@ export function isChessClubEnabledForSchool({ ignoreStaffOverride = false } = {}
   return cfg ? cfg.chessClubEnabled !== false : true;
 }
 
-export function isRankingsBannerEnabledForSchool({ ignoreStaffOverride = false } = {}) {
-  const cfg = getActiveSchoolConfig();
-  const slug = cfg?.slug || 'default';
-  // Keep Rankings & Callsign leaderboards strictly hidden on the public default portal
-  if (slug === 'default') {
-    if (ignoreStaffOverride) return false;
-    return hasVerifiedStaffSession() && cfg?.rankingsBannerEnabled === true;
-  }
-  if (!ignoreStaffOverride && isStaffShowAllOverride()) return true;
-  return cfg ? cfg.rankingsBannerEnabled === true : false;
-}
-
 export function isVivaEnabledForSchool({ ignoreStaffOverride = false } = {}) {
   if (!ignoreStaffOverride && isStaffShowAllOverride()) return true;
   const cfg = getActiveSchoolConfig();
@@ -455,7 +399,6 @@ export function applySchoolBrandingAndNavGuards() {
 
   const gamesOn = isGamesHubEnabledForSchool();
   const escapeOn = isEscapeRoomsEnabledForSchool();
-  const rankingsOn = isRankingsBannerEnabledForSchool();
   const chessOn = isChessClubEnabledForSchool();
 
   const toggleEl = (id, show) => {
@@ -480,9 +423,6 @@ export function applySchoolBrandingAndNavGuards() {
   toggleEl('nav-global-research-labs', escapeOn);
   toggleEl('nav-unit-escape-rooms', escapeOn);
   toggleEl('nav-unit-research-labs', escapeOn);
-  toggleEl('nav-school-rankings', rankingsOn);
-  toggleEl('nav-unit-school-rankings', rankingsOn);
-  toggleEl('btn-header-pupil-pill', rankingsOn);
   toggleEl('nav-chess', chessOn);
 
   const navArcade = document.getElementById('nav-arcade');
@@ -498,10 +438,8 @@ export function applySchoolBrandingAndNavGuards() {
   const exploreGroupLbl = document.getElementById('sidebar-unit-group-explore');
   if (exploreGroupLbl) {
     const labsEl = document.getElementById('nav-unit-research-labs');
-    const rankEl = document.getElementById('nav-unit-school-rankings');
     const labsVis = Boolean(labsEl && labsEl.style.display !== 'none');
-    const rankVis = Boolean(rankEl && rankEl.style.display !== 'none');
-    exploreGroupLbl.style.display = labsVis || rankVis ? '' : 'none';
+    exploreGroupLbl.style.display = labsVis ? '' : 'none';
   }
 }
 

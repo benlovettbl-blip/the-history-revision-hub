@@ -632,15 +632,9 @@ function shouldSuppressXpToast(source = '') {
     return true;
   }
 
-  // In Staff Mode (desktop/classroom board), suppress floating XP toasts unless a pupil Callsign+PIN is explicitly signed in
+  // In Staff Mode (desktop/classroom board), suppress floating pupil XP toasts
   if (document.body.classList.contains('staff-mode-active')) {
-    try {
-      const passport = JSON.parse(localStorage.getItem('hh_pupil_passport_v1') || 'null');
-      const hasSignedInPupil = Boolean(passport?.callsign && /^\d{4}$/.test(String(passport?.claimPin || '')));
-      if (!hasSignedInPupil) return true;
-    } catch (_) {
-      return true;
-    }
+    return true;
   }
 
   return false;

@@ -15,18 +15,67 @@ import {
   renderTopMissedDebriefHTML,
   wireTopMissedDebriefHandlers,
 } from '../arcade_learning_hub.js';
-import {
-  SIEGE_HOUSES,
-  checkSafeThreeInitials,
-  loadSavedPupilProfile,
-  fetchSiegeLeaderboard,
-  submitSiegeScore,
-  computeRunRewards,
-  renderLeaderboardHTML,
-} from './siege_leaderboard.js';
-import { MASTER_HISTORICAL_CALLSIGNS } from '../../data/historical_callsigns.js';
-import { renderCallsignSelectOptionsHTML, getSelectableCallsigns } from '../../engine/school_rankings.js';
-import { isRankingsBannerEnabledForSchool } from '../../engine/school_config.js';
+const SIEGE_PERSONAL_BEST_KEY = 'hh_siege_personal_best_v1';
+
+function readSiegePersonalBest() {
+  const fallback = { bestScore: 0, highestWave: 0, bestAccuracy: 0, recentRuns: [] };
+  try {
+    const raw = JSON.parse(localStorage.getItem(SIEGE_PERSONAL_BEST_KEY) || 'null');
+    if (!raw || typeof raw !== 'object') return fallback;
+    return {
+      bestScore: Math.max(0, Number(raw.bestScore) || 0),
+      highestWave: Math.max(0, Number(raw.highestWave) || 0),
+      bestAccuracy: Math.max(0, Number(raw.bestAccuracy) || 0),
+      recentRuns: Array.isArray(raw.recentRuns) ? raw.recentRuns.slice(0, 5) : [],
+    };
+  } catch (_) {
+    return fallback;
+  }
+}
+
+function recordSiegePersonalBest({ score, wave, acc, kills }) {
+  const prev = readSiegePersonalBest();
+  const next = {
+    bestScore: Math.max(prev.bestScore, Number(score) || 0),
+    highestWave: Math.max(prev.highestWave, Number(wave) || 0),
+    bestAccuracy: Math.max(prev.bestAccuracy, Number(acc) || 0),
+    recentRuns: [
+      { score: Number(score) || 0, wave: Number(wave) || 0, acc: Number(acc) || 0, kills: Number(kills) || 0, at: Date.now() },
+      ...prev.recentRuns,
+    ].slice(0, 5),
+  };
+  try {
+    localStorage.setItem(SIEGE_PERSONAL_BEST_KEY, JSON.stringify(next));
+  } catch (_) {}
+  return next;
+}
+
+function renderSiegePersonalBestHTML(stats) {
+  const s = stats || readSiegePersonalBest();
+  const runsHtml =
+    s.recentRuns.length === 0
+      ? `<div style="padding:12px;text-align:center;font-size:0.8rem;color:#94a3b8;">Complete a run to record your personal bests on this device.</div>`
+      : s.recentRuns
+          .map(
+            (r, i) => `
+              <div style="display:grid;grid-template-columns:36px 1fr 72px 72px;gap:8px;padding:6px 10px;border-radius:7px;background:${i === 0 ? 'rgba(234,179,8,0.14)' : 'rgba(15,23,42,0.45)'};font-size:0.78rem;align-items:center;">
+                <span style="font-weight:900;color:#fde047;">#${i + 1}</span>
+                <span style="font-weight:800;color:#ffffff;">${Number(r.score || 0).toLocaleString()} pts</span>
+                <span style="color:#93c5fd;font-weight:700;">Wave ${Number(r.wave || 0)}</span>
+                <span style="text-align:right;color:#86efac;font-weight:700;">${Number(r.acc || 0)}% acc</span>
+              </div>
+            `,
+          )
+          .join('');
+  return `
+    <div style="margin:10px 0 12px;padding:10px 12px;border-radius:10px;background:rgba(15,23,42,0.55);border:1px solid rgba(148,163,184,0.28);text-align:left;">
+      <div style="font-size:0.76rem;font-weight:900;color:#fde047;text-transform:uppercase;letter-spacing:0.04em;margin-bottom:8px;">
+        🏅 Personal Bests (This Device) &middot; Top ${s.bestScore.toLocaleString()} &middot; Wave ${s.highestWave} &middot; ${s.bestAccuracy}% Acc
+      </div>
+      <div style="display:flex;flex-direction:column;gap:4px;">${runsHtml}</div>
+    </div>
+  `;
+}
 
 const WORLD_W = 960;
 const WORLD_H = 540;
@@ -761,16 +810,6 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
 
   initRunDecks();
 
-  // Leaderboard Cache
-  let cachedBoard = {
-    entries: [],
-    houseTotals: { victory: 0, invincible: 0, warrior: 0, dreadnought: 0 },
-  };
-  let hasSubmittedThisRun = false;
-  fetchSiegeLeaderboard().then((b) => {
-    cachedBoard = b;
-  });
-
   const pb = getArcadePersonalBest(ctx.unitId, 'siege', ctx.scope);
 
   // Build Shell DOM (Overlay lives at .sd-shell root so it NEVER clips inside the small mobile canvas!)
@@ -794,8 +833,8 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
           <button type="button" class="sd-btn" id="sd-speed-btn" title="Toggle 1x / 2x wave speed">
             ⏩ 1×
           </button>
-          <button type="button" class="sd-btn" id="sd-lb-btn" title="View Season Ladder &amp; Top Scores">
-            🏆 Scores
+          <button type="button" class="sd-btn" id="sd-lb-btn" title="View Personal Bests">
+            🏅 Best Scores
           </button>
           <button type="button" class="sd-btn primary" id="sd-wave-btn">
             ▶ Start Wave 1
@@ -1170,7 +1209,7 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
           ⚔️ Deploy Defences
         </button>
         <button type="button" class="sd-btn gold-btn" id="sd-open-lb-title" style="padding:11px 18px;font-size:0.86rem;">
-          🏆 Season Ladder &amp; High Scores
+          🏅 Personal Bests
         </button>
       </div>
     `;
@@ -1200,20 +1239,18 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     modalEl.querySelector('#sd-open-lb-title').onclick = () => openStandaloneLeaderboard('TITLE');
   }
 
-  async function openStandaloneLeaderboard(returnTo) {
+  function openStandaloneLeaderboard(returnTo) {
     const prevPhase = returnTo || (phase === 'LEADERBOARD' ? 'BUILD' : phase);
     phase = 'LEADERBOARD';
     modalEl.classList.remove('is-quiz-mode');
     overlayEl.classList.remove('hidden');
     overlayEl.scrollTop = 0;
     modalEl.scrollTop = 0;
-    modalEl.innerHTML = `<p style="padding:20px 0;">Loading Season Ladder &amp; High Scores...</p>`;
-    cachedBoard = await fetchSiegeLeaderboard();
-    if (destroyed || phase !== 'LEADERBOARD') return;
+    const stats = readSiegePersonalBest();
     modalEl.innerHTML = `
-      <span class="sd-modal-kicker">🏆 Official Season Ladder &amp; Top Commanders</span>
-      <h3>Siege Defense Leaderboard</h3>
-      ${renderLeaderboardHTML(cachedBoard)}
+      <span class="sd-modal-kicker">🏅 Saved Strictly on This Device</span>
+      <h3>Siege Defense Personal Bests</h3>
+      ${renderSiegePersonalBestHTML(stats)}
       <button type="button" class="sd-btn primary" id="sd-close-lb-btn" style="padding:9px 22px;">
         ← Back to Game
       </button>
@@ -1261,7 +1298,6 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     spawnQueue = [];
     inspectedPadId = null;
     selectedTowerType = 'archer';
-    hasSubmittedThisRun = false;
     initRunDecks();
     // Kick off immediately with the 3-Question Opening War Chest (max 95g total — Ballistas only!)
     openGoldRushQuiz(3, 'BUILD', 'WAR_CHEST');
@@ -1930,15 +1966,15 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     }
   }
 
-  async function showEndOverlay(won) {
+  function showEndOverlay(won) {
     clearQuizTimers();
     awaitingLockIn = false;
     phase = won ? 'VICTORY' : 'GAMEOVER';
     aimingVolley = false;
     modalEl.classList.remove('is-quiz-mode');
     const acc = questionsTotal > 0 ? Math.round((questionsCorrect / questionsTotal) * 100) : 0;
-    const rewards = computeRunRewards(score, Math.max(1, wave), acc);
     saveArcadePersonalBest(ctx.unitId, 'siege', ctx.scope, score);
+    const pbStats = recordSiegePersonalBest({ score, wave: Math.max(1, wave), acc, kills });
     if (typeof ctx.onScoreUpdate === 'function') {
       ctx.onScoreUpdate({ gameId: 'siege', score, correct: questionsCorrect, total: questionsTotal });
     }
@@ -1948,200 +1984,42 @@ export function mountSiegeDefense(stageEl, pools, ctx) {
     overlayEl.classList.remove('hidden');
     overlayEl.scrollTop = 0;
     modalEl.scrollTop = 0;
-    const saved = loadSavedPupilProfile(isKs2);
-    let pickedCallsign = saved.callsign || '';
-    const autoBankCallsign = saved.callsign || saved.legacyCallsign || '';
-    const autoBankIsLegacy = !saved.callsign && Boolean(saved.legacyCallsign);
-    let currentPin = saved.claimPin;
-
-    cachedBoard = await fetchSiegeLeaderboard();
-    if (destroyed) return;
 
     const mistakesCardHtml = renderTopMissedDebriefHTML(missedFactsLog, {
       showUnitBadge: draftedUnitIds.size > 1,
       showZeroState: true,
     });
 
-    const renderEndModal = (highlightKey = '', postBanner = '') => {
-      const submitSection = !hasSubmittedThisRun
-        ? !rewards.eligible
-          ? `<div style="margin-bottom:10px;padding:9px 12px;border-radius:10px;background:rgba(127,29,29,0.28);border:1px solid rgba(248,113,113,0.45);color:#fecaca;font-size:0.78rem;font-weight:700;">
-              🎯 Accuracy was <strong>${acc}%</strong> — reach <strong>60%+ quiz accuracy</strong> to bank Season Ladder Points!
-            </div>`
-          : `
-        <div class="sd-submit-box">
-          <div style="font-size:0.78rem;font-weight:900;color:#fde047;margin-bottom:7px;">
-            🏅 Bank +${rewards.ladderPts} Season Ladder Pts ${rewards.bonusLabel ? `✨ (${rewards.bonusLabel})` : ''}
-          </div>
-          <div class="sd-submit-row" style="margin-bottom:6px;gap:6px;">
-            <label style="font-size:0.72rem;font-weight:800;color:#cbd5e1;flex:1 1 260px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-              Callsign:
-              <input type="search" id="sd-callsign-filter" placeholder="🔍 Filter ${MASTER_HISTORICAL_CALLSIGNS.length}…" style="font-size:16px;padding:4px 8px;border-radius:7px;background:#0f172a;color:#fff;border:1px solid rgba(148,163,184,0.4);width:128px;" />
-              <select id="sd-callsign-sel" style="font-size:16px;padding:5px 8px;border-radius:7px;background:#0f172a;color:#fff;border:1px solid rgba(148,163,184,0.4);max-width:230px;">
-                ${renderCallsignSelectOptionsHTML(pickedCallsign, '', ctx.unitId)}
-              </select>
-            </label>
-          </div>
-          <div class="sd-submit-row">
-            <label style="font-size:0.72rem;font-weight:800;color:#cbd5e1;" title="Keep this 4-digit PIN to preserve your anonymous callsign score across sessions">
-              Claim PIN:
-              <input type="text" id="sd-pin-inp" class="sd-pin-input" maxlength="4" inputmode="numeric" value="${currentPin}" />
-            </label>
-          </div>
-          <div class="sd-submit-row" style="justify-content:flex-end;">
-            <button type="button" class="sd-btn gold-btn" id="sd-post-score-btn">
-              🏆 Bank Points
-            </button>
-          </div>
-          <div style="font-size:0.68rem;color:#94a3b8;margin-bottom:4px;">
-            🔐 Save your Claim PIN (<strong style="color:#7dd3fc;">${currentPin}</strong>) — show it to your teacher if you finish #1! (Max 3 scoring runs/day.)
-          </div>
-          <div class="sd-submit-err" id="sd-submit-err"></div>
-        </div>
-      `
-        : `<div style="margin-bottom:10px;padding:7px 12px;border-radius:8px;background:rgba(16,185,129,0.18);border:1px solid #34d399;color:#a7f3d0;font-size:0.78rem;font-weight:800;">${postBanner || '✅ Points Banked onto Season Ladder!'}</div>`;
+    const standTitle =
+      wave >= 20
+        ? `💀 Legendary Stand — Wave ${wave}!`
+        : wave >= 12
+          ? `🔥 Heroic Stand — Wave ${wave}!`
+          : `Held Until Wave ${wave}`;
 
-      const standTitle =
-        wave >= 20
-          ? `💀 Legendary Stand — Wave ${wave}!`
-          : wave >= 12
-            ? `🔥 Heroic Stand — Wave ${wave}!`
-            : `Held Until Wave ${wave}`;
+    modalEl.innerHTML = `
+      <span class="sd-modal-kicker">💥 THE KEEP FELL</span>
+      <h3>${standTitle}</h3>
+      <div class="sd-stat-grid">
+        <div class="sd-stat-box"><strong>${score.toLocaleString()}</strong><span>Run Score</span></div>
+        <div class="sd-stat-box"><strong>W${wave}</strong><span>Wave</span></div>
+        <div class="sd-stat-box"><strong>${kills}</strong><span>Defeated</span></div>
+        <div class="sd-stat-box"><strong>${acc}%</strong><span>Quiz Acc.</span></div>
+      </div>
+      ${mistakesCardHtml}
+      ${renderSiegePersonalBestHTML(pbStats)}
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+        <button type="button" class="sd-btn primary" id="sd-replay-btn" style="padding:9px 22px;">
+          ↺ Play Again
+        </button>
+      </div>
+    `;
 
-      modalEl.innerHTML = `
-        <span class="sd-modal-kicker">💥 THE KEEP FELL</span>
-        <h3>${standTitle}</h3>
-        <div class="sd-stat-grid">
-          <div class="sd-stat-box"><strong>${score.toLocaleString()}</strong><span>Run Score</span></div>
-          <div class="sd-stat-box"><strong>W${wave}</strong><span>Wave</span></div>
-          <div class="sd-stat-box"><strong>${kills}</strong><span>Defeated</span></div>
-          <div class="sd-stat-box"><strong>${acc}%</strong><span>Quiz Acc.</span></div>
-        </div>
-        ${mistakesCardHtml}
-        ${isRankingsBannerEnabledForSchool() ? submitSection : ''}
-        ${isRankingsBannerEnabledForSchool() ? renderLeaderboardHTML(cachedBoard, highlightKey) : ''}
-        <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
-          <button type="button" class="sd-btn primary" id="sd-replay-btn" style="padding:9px 22px;">
-            ↺ Play Again
-          </button>
-        </div>
-      `;
+    const replayBtn = modalEl.querySelector('#sd-replay-btn');
+    if (replayBtn) replayBtn.onclick = () => resetGame();
 
-      const csSel = modalEl.querySelector('#sd-callsign-sel');
-      const csFilter = modalEl.querySelector('#sd-callsign-filter');
-      if (csSel) {
-        csSel.addEventListener('change', () => {
-          pickedCallsign = csSel.value;
-        });
-      }
-      if (csFilter && csSel) {
-        csFilter.addEventListener('input', () => {
-          const q = csFilter.value.trim().toLowerCase();
-          csSel.innerHTML = renderCallsignSelectOptionsHTML(pickedCallsign, q, ctx.unitId);
-          if (q) {
-            const { reserved, free } = getSelectableCallsigns(pickedCallsign, ctx.unitId);
-            const first = [...reserved, ...free].find((cs) => cs.toLowerCase().includes(q));
-            if (first) {
-              csSel.value = first;
-              pickedCallsign = first;
-            }
-          }
-        });
-      }
-      const inp = modalEl.querySelector('#sd-init-inp');
-      if (inp) {
-        inp.addEventListener('input', () => {
-          inp.value = inp.value.toUpperCase().replace(/[^A-Z]/g, '').slice(0, 3);
-          saved.initials = inp.value;
-        });
-      }
-      const pinInp = modalEl.querySelector('#sd-pin-inp');
-      if (pinInp) {
-        pinInp.addEventListener('input', () => {
-          pinInp.value = pinInp.value.replace(/\D/g, '').slice(0, 4);
-          currentPin = pinInp.value;
-        });
-      }
-
-      const postBtn = modalEl.querySelector('#sd-post-score-btn');
-      if (postBtn) {
-        postBtn.onclick = async () => {
-          const errEl = modalEl.querySelector('#sd-submit-err');
-          if (!pickedCallsign) {
-            if (errEl) errEl.textContent = 'Please choose an official Historical Callsign from the list.';
-            arcadeAudio.wrong();
-            return;
-          }
-          postBtn.disabled = true;
-          postBtn.textContent = 'Banking...';
-          const res = await submitSiegeScore({
-            callsign: pickedCallsign,
-            house: '',
-            yearGroup: '',
-            claimPin: currentPin,
-            score,
-            wave: Math.max(1, wave),
-            accuracy: acc,
-            unitId: ctx.unitId,
-          });
-          if (!res.ok) {
-            postBtn.disabled = false;
-            postBtn.textContent = '🏆 Bank Points';
-            if (errEl) errEl.textContent = res.error || 'Could not bank points.';
-            arcadeAudio.wrong();
-            return;
-          }
-          hasSubmittedThisRun = true;
-          cachedBoard = res.board;
-          arcadeAudio.levelUp();
-          const msg = res.dailyCapped
-            ? `✅ Run logged! (You've reached today's 3-run Season cap — come back tomorrow to stack more!)`
-            : res.pointsFrozen
-              ? `🔒 Points are frozen at midnight — final standings are locked! (Great practice run!)`
-              : `✅ Banked +${res.grantedLadderPts} Season Pts! (PIN: ${currentPin})`;
-          renderEndModal(pickedCallsign, msg);
-        };
-      }
-
-      const replayBtn = modalEl.querySelector('#sd-replay-btn');
-      if (replayBtn) replayBtn.onclick = () => resetGame();
-
-      wireTopMissedDebriefHandlers(modalEl, missedFactsLog);
-    };
-
-    renderEndModal();
+    wireTopMissedDebriefHandlers(modalEl, missedFactsLog);
     updateHud();
-
-    if (
-      isRankingsBannerEnabledForSchool() &&
-      rewards.eligible &&
-      !hasSubmittedThisRun &&
-      autoBankCallsign &&
-      /^\d{4}$/.test(String(currentPin || ''))
-    ) {
-      const autoRes = await submitSiegeScore({
-        callsign: autoBankCallsign,
-        house: '',
-        yearGroup: '',
-        claimPin: currentPin,
-        score,
-        wave: Math.max(1, wave),
-        accuracy: acc,
-        unitId: ctx.unitId,
-        allowLegacy: autoBankIsLegacy,
-      });
-      if (!destroyed && autoRes.ok) {
-        hasSubmittedThisRun = true;
-        cachedBoard = autoRes.board;
-        const legacyNote = autoBankIsLegacy ? ' (Swap to a new Historical Title in Rankings whenever you’re ready!)' : '';
-        const msg = autoRes.dailyCapped
-          ? `✅ Run logged! (You've reached today's 3-run Siege cap — try Quizzing or Rapid Blitz to stack more!)${legacyNote}`
-          : autoRes.pointsFrozen
-            ? `🔒 Points are frozen at midnight — final standings are locked! (Great practice run!)`
-            : `✅ Automatically banked +${autoRes.grantedLadderPts} Academic Pts to School Rankings!${legacyNote}`;
-        renderEndModal(autoBankCallsign, msg);
-      }
-    }
   }
 
   // Canvas Input

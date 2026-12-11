@@ -151,19 +151,39 @@ export function verifyStaffPasskeySync(rawInput, { persist = true } = {}) {
   return ok;
 }
 
+function resolveActiveSlugForAuth() {
+  if (typeof window === 'undefined') return 'default';
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const qSchool = params.get('school') || params.get('room') || '';
+    if (qSchool && qSchool !== 'reset' && qSchool !== 'default') {
+      const slug = String(qSchool).trim().toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 32);
+      if (slug) return slug;
+    }
+    const host = (window.location.hostname || '').toLowerCase();
+    if (host.endsWith('.historyrevisionhub.co.uk')) {
+      const sub = host.slice(0, -'.historyrevisionhub.co.uk'.length).split('.')[0];
+      if (sub && sub !== 'www' && sub !== 'demo' && sub !== 'pages') return sub;
+    }
+    const stored = sessionStorage.getItem('hh_session_school_slug') || localStorage.getItem('hh_active_school_slug') || '';
+    if (stored && stored !== 'default' && stored !== 'demo') return stored;
+  } catch (_) {}
+  return 'default';
+}
+
 export async function verifyStaffPasskeyAsync(rawInput, { persist = true } = {}) {
   const clean = String(rawInput || '').trim();
   if (!clean) return { ok: false, error: 'Enter the staff passkey.' };
 
   if (typeof window !== 'undefined' && typeof fetch === 'function') {
     try {
-      const res = await fetch(getScopedChessEndpoint('/api/chess_sync', 'action=verify_staff_passkey'), {
+      const slug = resolveActiveSlugForAuth();
+      const res = await fetch('/api/school_config', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          'x-teacher-passkey': clean,
         },
-        body: JSON.stringify({ action: 'verify_staff_passkey' }),
+        body: JSON.stringify({ action: 'verify_staff', slug, staffKey: clean }),
       });
       const contentType = (res.headers.get('content-type') || '').toLowerCase();
       if (contentType.includes('application/json')) {
@@ -209,40 +229,5 @@ export function clearStaffSyncAuthDigest() {
       localStorage.removeItem(LEGACY_DIGEST_STORAGE_KEY);
     } catch (e) {}
   }
-}
-
-export function getScopedChessEndpoint(baseEndpoint = '/api/chess_sync', extraQuery = '') {
-  const cleanExtra = String(extraQuery || '').replace(/^[?&]+/, '');
-  if (typeof window === 'undefined') {
-    return cleanExtra ? `${baseEndpoint}?${cleanExtra}` : baseEndpoint;
-  }
-  try {
-    const params = new URLSearchParams(window.location.search);
-    let rawRoom = params.get('room') || params.get('school') || localStorage.getItem('chess_room_slug') || '';
-    if (!rawRoom || rawRoom === 'reset' || rawRoom === 'default') {
-      const host = (window.location.hostname || '').toLowerCase();
-      if (host.endsWith('.historyrevisionhub.co.uk')) {
-        const sub = host.slice(0, -'.historyrevisionhub.co.uk'.length).split('.')[0];
-        if (sub && sub !== 'www' && sub !== 'demo') rawRoom = sub;
-      }
-    }
-    if (!rawRoom) {
-      const storedSchool = sessionStorage.getItem('hh_session_school_slug') || localStorage.getItem('hh_active_school_slug') || '';
-      if (storedSchool && storedSchool !== 'default' && storedSchool !== 'demo') {
-        rawRoom = storedSchool;
-      }
-    }
-    const slug = String(rawRoom)
-      .trim()
-      .toLowerCase()
-      .replace(/[^a-z0-9_-]+/g, '_')
-      .replace(/^_+|_+$/g, '')
-      .slice(0, 48);
-    if (slug && slug !== 'default' && slug !== 'reset') {
-      const roomPart = `room=${encodeURIComponent(slug)}`;
-      return `${baseEndpoint}?${roomPart}${cleanExtra ? `&${cleanExtra}` : ''}`;
-    }
-  } catch (e) {}
-  return cleanExtra ? `${baseEndpoint}?${cleanExtra}` : baseEndpoint;
 }
 

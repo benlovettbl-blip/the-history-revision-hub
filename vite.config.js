@@ -1174,67 +1174,6 @@ function serviceWorkerVersionPlugin() {
   };
 }
 
-function localChessSyncPlugin() {
-  let inMemoryState = null;
-  return {
-    name: 'local-chess-sync-middleware',
-    configureServer(server) {
-      server.middlewares.use((req, res, next) => {
-        if (req.url && req.url.startsWith('/.netlify/functions/chess_sync')) {
-          res.setHeader('Access-Control-Allow-Origin', '*');
-          res.setHeader('Access-Control-Allow-Headers', 'Content-Type, x-teacher-passkey');
-          res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
-          res.setHeader('Content-Type', 'application/json');
-          res.setHeader(
-            'Cache-Control',
-            'no-store, no-cache, must-revalidate, proxy-revalidate, max-age=0',
-          );
-          res.setHeader('Pragma', 'no-cache');
-          res.setHeader('Expires', '0');
-          res.setHeader('Surrogate-Control', 'no-store');
-          res.setHeader('X-Robots-Tag', 'noindex, nofollow, noarchive, nosnippet');
-
-          if (req.method === 'OPTIONS') {
-            res.statusCode = 204;
-            return res.end();
-          }
-
-          if (req.method === 'GET') {
-            res.statusCode = 200;
-            if (inMemoryState && Array.isArray(inMemoryState.players)) {
-              inMemoryState.players.forEach((p) => delete p.year);
-            }
-            return res.end(JSON.stringify(inMemoryState || null));
-          }
-
-          if (req.method === 'POST') {
-            let body = '';
-            req.on('data', (chunk) => {
-              body += chunk;
-            });
-            req.on('end', () => {
-              try {
-                const data = JSON.parse(body);
-                if (Array.isArray(data.players)) {
-                  data.players.forEach((p) => delete p.year);
-                }
-                inMemoryState = { ...data, syncedAt: Date.now() };
-                res.statusCode = 200;
-                return res.end(JSON.stringify({ success: true, syncedAt: inMemoryState.syncedAt }));
-              } catch (e) {
-                res.statusCode = 400;
-                return res.end(JSON.stringify({ error: e.message }));
-              }
-            });
-            return;
-          }
-        }
-        next();
-      });
-    },
-  };
-}
-
 function directPdfServePlugin() {
   return {
     name: 'direct-pdf-serve-middleware',
@@ -1511,7 +1450,6 @@ export default defineConfig({
     serviceWorkerVersionPlugin(),
     seoCoursePagesPlugin(),
     cloudflarePagesAssetGuardPlugin(),
-    localChessSyncPlugin(),
     localVivaTokenPlugin(),
     directPdfServePlugin(),
   ],
@@ -1660,23 +1598,18 @@ export default defineConfig({
               priority: 53,
             },
             {
-              name: 'chess-club-modes',
-              test: /src[\\/]chess_(?:club_modes|community|realtime)\.js/,
-              priority: 52,
-            },
-            {
               name: 'chess-core',
               test: /src[\\/]chess_zone\.js/,
               priority: 50,
             },
             {
               name: 'era-atlases-labs',
-              test: /src[\\/](cp_britain_whitechapel_atlas|live_thinking_lab)\.js/,
+              test: /src[\\/]cp_britain_whitechapel_atlas\.js/,
               priority: 46,
             },
             {
               name: 'classroom-reader-tools',
-              test: /src[\\/](digital_textbook_reader|live_war_room|fbe_empire_atlas|engine[\\/](classroom_spotlight_and_locator|teacher_guidance_modal)|interactive_labs[\\/]lab_registry)\.js/,
+              test: /src[\\/](digital_textbook_reader|fbe_empire_atlas|engine[\\/](classroom_spotlight_and_locator|teacher_guidance_modal)|interactive_labs[\\/]lab_registry)\.js/,
               priority: 45,
             },
             {

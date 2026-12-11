@@ -3,9 +3,8 @@
  * The History Revision Hub (historyrevisionhub.co.uk)
  *
  * - Per-unit 6-object archival museum cabinets (`hh_unit_museum_v1`).
- * - Unlocked across BOTH Solo Blitz and Unit/Lesson Quizzes.
- * - Cross-device synced to Cloudflare KV (`relicIds` array on school board entries).
- * - Read-only Teacher Inspection Shelf for any scholar on School Rankings.
+ * - Open-View Gallery: all 6 exhibits are open to inspect anytime on-device.
+ * - Completing Solo Blitz or Unit/Lesson Quizzes earns local "Curated" stamps.
  */
 
 import './museum_archive.css';
@@ -388,7 +387,7 @@ export function recordUnitRetrievalProgress({
 
 export function renderUnitMuseumGridHTML(
   unitId,
-  { externalIds = null, showBackToBlitz = false, viewerCallsign = '', showAllUnitsBtn = true } = {},
+  { externalIds = null, showBackToBlitz = false, showAllUnitsBtn = true } = {},
 ) {
   const cleanUnit = String(unitId || '').trim();
   if (isMuseumExcludedUnit(cleanUnit)) {
@@ -414,7 +413,7 @@ export function renderUnitMuseumGridHTML(
   }
 
   if (isKs2MuseumScopeActive('') && cleanUnit && !isKs2UnitId(cleanUnit)) {
-    return renderMultiUnitMuseumShelfHTML({ externalIds, viewerCallsign, explicitUnitId: 'ks2_ww2' });
+    return renderMultiUnitMuseumShelfHTML({ externalIds, explicitUnitId: 'ks2_ww2' });
   }
 
   const prog = getUnitCabinetProgress(cleanUnit, externalIds);
@@ -429,19 +428,15 @@ export function renderUnitMuseumGridHTML(
             <p class="hh-museum-subtitle">This unit does not have a bespoke Museum Archive yet. Explore the active exhibition archives below.</p>
           </div>
         </div>
-        ${renderMultiUnitMuseumShelfHTML({ externalIds, viewerCallsign, explicitUnitId: cleanUnit })}
+        ${renderMultiUnitMuseumShelfHTML({ externalIds, explicitUnitId: cleanUnit })}
       </div>
     `;
   }
 
-  const isExternalView = Array.isArray(externalIds);
-  const previewAllowed = isClassroomPreviewAllowed(isExternalView);
-  const previewActive = isClassroomPreviewActive(isExternalView);
   const tiers = getUnitRelicTiersForCollection(col);
   const cardsHtml = col.exhibits
     .map((ex) => {
-      const actuallyUnlocked = prog.unlockedSet.has(ex.id);
-      const isUnlocked = actuallyUnlocked || previewActive;
+      const isCurated = prog.unlockedSet.has(ex.id);
       const tierDef = tiers.find((t) => t.tier === ex.tier);
       const pInfo = !isExternalView && tierDef ? tierDef.progress(prog.stats) : null;
       const pct = pInfo && pInfo.target > 0 ? Math.min(100, Math.round((pInfo.current / pInfo.target) * 100)) : 0;
@@ -451,14 +446,14 @@ export function renderUnitMuseumGridHTML(
       return `
         <button
           type="button"
-          class="hh-museum-card ${isUnlocked ? 'unlocked' : 'locked'}"
-          onclick="window.hhOpenMuseumExhibit && window.hhOpenMuseumExhibit('${safeId}', ${isUnlocked ? 'true' : 'false'});"
+          class="hh-museum-card ${isCurated ? 'unlocked' : 'open-exhibit'}"
+          onclick="window.hhOpenMuseumExhibit && window.hhOpenMuseumExhibit('${safeId}', ${isCurated ? 'true' : 'false'});"
         >
           <div class="hh-museum-thumb-wrap">
             <img src="${imgUrl}" alt="${escapeHtml(ex.name)}" loading="lazy" decoding="async" />
             <span class="hh-museum-tier-corner">Exhibit ${ex.tier}</span>
-            <span class="hh-museum-badge-corner ${isUnlocked ? 'unlocked' : 'locked'}">
-              ${actuallyUnlocked ? '✓ Collected' : previewActive ? '👁️ Preview' : '🔒 Locked'}
+            <span class="hh-museum-badge-corner ${isCurated ? 'unlocked' : 'open-exhibit'}">
+              ${isCurated ? '✓ Curated' : 'Open Exhibit'}
             </span>
           </div>
           <div class="hh-museum-card-body">
@@ -466,16 +461,17 @@ export function renderUnitMuseumGridHTML(
             <div class="hh-museum-card-name">${escapeHtml(ex.name)}</div>
             <div class="hh-museum-card-archive">${escapeHtml(ex.archive)}</div>
             <div class="hh-museum-card-foot">
+              <span class="hh-museum-inspect-cue">Inspect Object &amp; Placard &rarr;</span>
               ${
-                isUnlocked
-                  ? `<span class="hh-museum-inspect-cue">Inspect Object &amp; Placard &rarr;</span>`
-                  : `<div class="hh-museum-req-text">${escapeHtml(tierDef?.requirement || '')}</div>
+                !isCurated
+                  ? `<div class="hh-museum-req-text">Curated stamp: ${escapeHtml(tierDef?.requirement || '')}</div>
                      ${
                        pInfo
                          ? `<div class="hh-museum-prog-track"><div class="hh-museum-prog-fill" style="width:${pct}%;"></div></div>
                             <div class="hh-museum-prog-label">${escapeHtml(pInfo.label)}</div>`
                          : ''
                      }`
+                  : ''
               }
             </div>
           </div>
@@ -488,23 +484,16 @@ export function renderUnitMuseumGridHTML(
     <div class="hh-museum-shell">
       <div class="hh-museum-header">
         <div>
-          <h3 class="hh-museum-title">🏛️ ${escapeHtml(col.title)} — Exhibition Archive (${prog.unlockedCount}/${prog.total})</h3>
+          <h3 class="hh-museum-title">🏛️ ${escapeHtml(col.title)} — Exhibition Archive (${prog.unlockedCount}/${prog.total} Curated)</h3>
           <p class="hh-museum-subtitle">
             ${
               col.keyStage === 'KS2'
-                ? `KS2 &bull; ${escapeHtml(col.era)} &bull; Complete Quick Recall or Quizzes to unlock all 6 real museum objects in order.`
-                : `${escapeHtml(col.keyStage)} &bull; ${escapeHtml(col.era)} &bull; Complete Solo Blitz or Unit Quizzes to unlock all 6 authentic archival objects in order.`
+                ? `KS2 &bull; ${escapeHtml(col.era)} &bull; Explore all 6 real museum objects anytime. Complete Quick Recall or Quizzes to earn a Curated stamp on each exhibit.`
+                : `${escapeHtml(col.keyStage)} &bull; ${escapeHtml(col.era)} &bull; Explore all 6 authentic archival objects anytime. Complete Solo Blitz or Unit Quizzes to earn a Curated stamp on each exhibit.`
             }
           </p>
         </div>
         <div class="hh-museum-header-actions">
-          ${
-            previewAllowed
-              ? `<button type="button" class="hh-museum-action-pill ${previewActive ? 'is-preview-active' : 'secondary'}" onclick="window._hhToggleMuseumTeacherPreview && window._hhToggleMuseumTeacherPreview();">
-                  ${previewActive ? '👁️ Exit Classroom Preview' : '👁️ Classroom Preview (Show All 6)'}
-                </button>`
-              : ''
-          }
           ${
             showAllUnitsBtn && scoped.unitIds.length > 1
               ? `<button type="button" class="hh-museum-action-pill secondary" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: 'ALL' });">
@@ -522,39 +511,23 @@ export function renderUnitMuseumGridHTML(
         </div>
       </div>
 
-      ${
-        previewActive
-          ? `<div class="hh-museum-preview-banner">
-              <span><strong>👁️ Classroom Preview Active</strong> — all 6 exhibits are open for whiteboard discussion. Pupil progress is not modified.</span>
-            </div>`
-          : ''
-      }
-
-      ${
-        viewerCallsign
-          ? `<div class="hh-museum-scholar-banner">
-              <span><strong>Scholar Archive Inspection:</strong> ${escapeHtml(viewerCallsign)}</span>
-              <span><strong>${prog.unlockedCount}/${prog.total}</strong> exhibits collected in this unit</span>
-            </div>`
-          : `<div class="hh-museum-stats-strip">
-              <div class="hh-museum-stat-item"><strong>${Math.max(0, Number(prog.stats.correctAnswered ?? prog.stats.cardsAnswered) || 0)}</strong><span>Correct Qs</span></div>
-              <div class="hh-museum-stat-item"><strong>${prog.stats.bestAccuracy}%</strong><span>Best Accuracy</span></div>
-              <div class="hh-museum-stat-item"><strong>${prog.stats.bestCombo}x</strong><span>Best Combo</span></div>
-              <div class="hh-museum-stat-item"><strong>${prog.stats.runs}</strong><span>Unit Rounds</span></div>
-            </div>`
-      }
+      <div class="hh-museum-stats-strip">
+        <div class="hh-museum-stat-item"><strong>${Math.max(0, Number(prog.stats.correctAnswered ?? prog.stats.cardsAnswered) || 0)}</strong><span>Correct Qs</span></div>
+        <div class="hh-museum-stat-item"><strong>${prog.stats.bestAccuracy}%</strong><span>Best Accuracy</span></div>
+        <div class="hh-museum-stat-item"><strong>${prog.stats.bestCombo}x</strong><span>Best Combo</span></div>
+        <div class="hh-museum-stat-item"><strong>${prog.stats.runs}</strong><span>Unit Rounds</span></div>
+      </div>
 
       <div class="hh-museum-grid">${cardsHtml}</div>
     </div>
   `;
 }
 
-export function renderMultiUnitMuseumShelfHTML({ externalIds = null, viewerCallsign = '', explicitUnitId = '' } = {}) {
+export function renderMultiUnitMuseumShelfHTML({ externalIds = null, explicitUnitId = '' } = {}) {
   const scoped = getScopedMuseumStats({ explicitUnitId, externalIds });
   const totalPossible = scoped.totalCount;
   const totalUnlocked = scoped.unlockedCount;
 
-  const previewActive = isClassroomPreviewActive(Boolean(externalIds));
   const cardsHtml = scoped.unitIds.map((uid) => {
     const prog = getUnitCabinetProgress(uid, externalIds);
     const col = prog.collection;
@@ -563,18 +536,17 @@ export function renderMultiUnitMuseumShelfHTML({ externalIds = null, viewerCalls
 
     const thumbsHtml = col.exhibits
       .map((ex) => {
-        const actuallyUnlocked = prog.unlockedSet.has(ex.id);
-        const unlocked = actuallyUnlocked || previewActive;
+        const isCurated = prog.unlockedSet.has(ex.id);
         const safeId = escapeHtml(ex.id).replace(/'/g, "\\'");
         return `
           <button
             type="button"
-            class="hh-museum-mini-slot ${unlocked ? 'unlocked' : 'locked'}"
-            title="${escapeHtml(ex.name)} (${unlocked ? 'Click to inspect' : 'Locked'})"
-            onclick="window.hhOpenMuseumExhibit && window.hhOpenMuseumExhibit('${safeId}', ${unlocked ? 'true' : 'false'});"
+            class="hh-museum-mini-slot ${isCurated ? 'unlocked' : 'open-exhibit'}"
+            title="${escapeHtml(ex.name)} (${isCurated ? 'Curated — click to inspect' : 'Open Exhibit — click to inspect'})"
+            onclick="window.hhOpenMuseumExhibit && window.hhOpenMuseumExhibit('${safeId}', ${isCurated ? 'true' : 'false'});"
           >
             <img src="${escapeHtml(resolveExhibitImgUrl(ex.image))}" alt="${escapeHtml(ex.name)}" loading="lazy" />
-            ${unlocked ? '' : '<span class="hh-museum-mini-lock">🔒</span>'}
+            ${isCurated ? '<span class="hh-museum-mini-stamp" aria-label="Curated">✓</span>' : ''}
           </button>
         `;
       })
@@ -589,7 +561,7 @@ export function renderMultiUnitMuseumShelfHTML({ externalIds = null, viewerCalls
               <span style="font-size:0.72rem;font-weight:700;color:#94a3b8;margin-left:6px;">${escapeHtml(col.keyStage)} &bull; ${escapeHtml(col.era)}</span>
             </div>
             <div style="font-size:0.76rem;color:#cbd5e1;margin-top:2px;">
-              <strong>${prog.unlockedCount}/${prog.total}</strong> archival objects collected
+              <strong>${prog.unlockedCount}/${prog.total}</strong> exhibits curated
             </div>
           </div>
           <button type="button" class="hh-museum-action-pill" onclick="window._hhSwitchCabinetUnit && window._hhSwitchCabinetUnit('${safeUid}');">
@@ -609,14 +581,10 @@ export function renderMultiUnitMuseumShelfHTML({ externalIds = null, viewerCalls
       <div class="hh-museum-header">
         <div>
           <h3 class="hh-museum-title">
-            🏛️ ${viewerCallsign ? `${escapeHtml(viewerCallsign)} — Museum Archive` : 'My Whole-Year Museum Archive'} (${totalUnlocked}/${totalPossible})
+            🏛️ Whole-Year Museum Archive (${totalUnlocked}/${totalPossible} Curated)
           </h3>
           <p class="hh-museum-subtitle">
-            ${
-              viewerCallsign
-                ? 'Unit-by-unit retrieval progress across active museum collections. Click any unlocked object to inspect its historical placard.'
-                : 'Your collected museum exhibits persist across the full academic year. Click any unit gallery or unlocked object below.'
-            }
+            Explore any unit gallery or archival object anytime. Your Curated stamps save automatically on this device.
           </p>
         </div>
       </div>
@@ -631,7 +599,6 @@ export function renderMultiUnitMuseumShelfHTML({ externalIds = null, viewerCalls
 
 let activeCabinetState = {
   unitId: 'ALL',
-  callsign: '',
   externalIds: null,
 };
 
@@ -690,12 +657,10 @@ function renderCabinetDialogContent() {
     activeCabinetState.unitId === 'ALL' || !getUnitRelicCollection(activeCabinetState.unitId)
       ? renderMultiUnitMuseumShelfHTML({
           externalIds: activeCabinetState.externalIds,
-          viewerCallsign: activeCabinetState.callsign,
           explicitUnitId: explicitScopeId,
         })
       : renderUnitMuseumGridHTML(activeCabinetState.unitId, {
           externalIds: activeCabinetState.externalIds,
-          viewerCallsign: activeCabinetState.callsign,
           showAllUnitsBtn: false,
         });
 
@@ -712,7 +677,7 @@ function renderCabinetDialogContent() {
   `;
 }
 
-export function openMuseumCabinetModal({ unitId = '', callsign = '', externalIds = null } = {}) {
+export function openMuseumCabinetModal({ unitId = '', externalIds = null } = {}) {
   if (typeof document === 'undefined') return;
   let cleanUnit = String(unitId || '').trim();
   if (isMuseumExcludedUnit(cleanUnit) && !externalIds) return;
@@ -729,7 +694,6 @@ export function openMuseumCabinetModal({ unitId = '', callsign = '', externalIds
 
   activeCabinetState = {
     unitId: resolvedUnit,
-    callsign: String(callsign || '').trim(),
     externalIds: Array.isArray(externalIds) ? externalIds : null,
   };
 
@@ -743,7 +707,7 @@ export function openMuseumCabinetModal({ unitId = '', callsign = '', externalIds
   }
 }
 
-export function openMuseumExhibitLightbox(exhibitId, isUnlocked = true) {
+export function openMuseumExhibitLightbox(exhibitId, isCuratedHint = true) {
   if (typeof document === 'undefined') return;
   const ex = getExhibitById(exhibitId);
   if (!ex) return;
@@ -752,16 +716,14 @@ export function openMuseumExhibitLightbox(exhibitId, isUnlocked = true) {
   const dlg = ensureDialog('hh-museum-exhibit-dialog', 'hh-museum-lightbox-dialog');
   if (!dlg) return;
 
-  const effectiveUnlocked = Boolean(
-    isUnlocked || isClassroomPreviewActive(Boolean(activeCabinetState.externalIds)),
-  );
+  const isCurated = Boolean(isCuratedHint || getUnlockedUnitExhibitIds().includes(ex.id));
   const tiers = getUnitRelicTiersForCollection(ex);
   const tierDef = tiers.find((t) => t.tier === ex.tier) || UNIT_RELIC_TIERS.find((t) => t.tier === ex.tier);
   const imgUrl = escapeHtml(resolveExhibitImgUrl(ex.image));
 
   dlg.innerHTML = `
     <div class="hh-museum-lightbox-plate">
-      <img src="${imgUrl}" alt="${escapeHtml(ex.name)}" style="${effectiveUnlocked ? '' : 'filter:grayscale(1) brightness(0.45);'}" />
+      <img src="${imgUrl}" alt="${escapeHtml(ex.name)}" />
     </div>
     <div class="hh-museum-lightbox-body">
       <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;">
@@ -770,6 +732,7 @@ export function openMuseumExhibitLightbox(exhibitId, isUnlocked = true) {
             <span class="hh-museum-action-pill" style="cursor:default;padding:3px 9px;font-size:0.68rem;">${escapeHtml(ex.unitTitle)}</span>
             <span class="hh-museum-action-pill secondary" style="cursor:default;padding:3px 9px;font-size:0.68rem;">${escapeHtml(ex.date)}</span>
             <span class="hh-museum-action-pill secondary" style="cursor:default;padding:3px 9px;font-size:0.68rem;">Exhibit ${ex.tier}/6</span>
+            <span class="hh-museum-action-pill ${isCurated ? '' : 'secondary'}" style="cursor:default;padding:3px 9px;font-size:0.68rem;">${isCurated ? '✓ Curated' : 'Open Exhibit'}</span>
           </div>
           <h3 style="margin:0;font-size:1.25rem;font-weight:900;color:#ffffff;">${escapeHtml(ex.name)}</h3>
           <div style="font-size:0.78rem;color:#94a3b8;margin-top:3px;">Holding Archive: ${escapeHtml(ex.archive)}</div>
@@ -779,15 +742,16 @@ export function openMuseumExhibitLightbox(exhibitId, isUnlocked = true) {
         </button>
       </div>
 
+      <p class="hh-museum-lightbox-placard">${escapeHtml(ex.placard)}</p>
+      <div class="hh-museum-lightbox-significance">
+        <strong style="color:#fbbf24;">Why This Object Matters:</strong> ${escapeHtml(ex.whyItMatters)}
+      </div>
       ${
-        effectiveUnlocked
-          ? `<p class="hh-museum-lightbox-placard">${escapeHtml(ex.placard)}</p>
-             <div class="hh-museum-lightbox-significance">
-               <strong style="color:#fbbf24;">Why This Object Matters:</strong> ${escapeHtml(ex.whyItMatters)}
+        !isCurated
+          ? `<div class="hh-museum-lightbox-significance" style="margin-top:10px;border-color:rgba(148,163,184,0.32);background:rgba(30,41,59,0.65);color:#cbd5e1;">
+               <strong style="color:#e2e8f0;">Curated Stamp Milestone:</strong> ${escapeHtml(tierDef?.requirement || 'Complete retrieval rounds in this unit to stamp this exhibit as Curated on this device.')}
              </div>`
-          : `<div class="hh-museum-lightbox-significance" style="margin-top:14px;border-color:rgba(148,163,184,0.35);background:rgba(30,41,59,0.72);color:#e2e8f0;">
-               <strong>🔒 Locked Exhibit:</strong> ${escapeHtml(tierDef?.requirement || 'Complete retrieval rounds in this unit to unlock the full archival placard.')}
-             </div>`
+          : ''
       }
     </div>
   `;
@@ -835,7 +799,7 @@ export function showExhibitUnlockToast(newlyUnlocked = []) {
     <img src="${escapeHtml(resolveExhibitImgUrl(first.image))}" alt="${escapeHtml(first.name)}" style="width:48px;height:36px;object-fit:cover;border-radius:7px;border:1px solid rgba(251,191,36,0.6);flex-shrink:0;" />
     <div style="min-width:0;flex:1;">
       <div style="font-size:0.68rem;font-weight:900;color:#fbbf24;text-transform:uppercase;letter-spacing:0.04em;">
-        🏛️ Added to ${escapeHtml(first.unitTitle || 'Unit')} Museum
+        🏛️ Curated in ${escapeHtml(first.unitTitle || 'Unit')} Museum
       </div>
       <div style="font-size:0.84rem;font-weight:800;color:#ffffff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
         ${escapeHtml(first.name)}${newlyUnlocked.length > 1 ? ` (+${newlyUnlocked.length - 1} more)` : ''}

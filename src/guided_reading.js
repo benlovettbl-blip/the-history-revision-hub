@@ -2,11 +2,7 @@ import { getAssetUrl } from './engine/assets.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import { LITERARY_FURTHER_READING } from './data/literary_further_reading.js';
 import {
-  loadUnifiedPupilPassport,
-  openSchoolRankingsModal,
-} from './engine/school_rankings.js';
-import {
-  isReadingStoryCreditedForCallsign,
+  isReadingStoryCreditedLocally,
   recordLiteraryCompanionXp,
 } from './engine/study_xp_tracker.js';
 import {
@@ -1205,60 +1201,18 @@ function escapeReadingHtml(str) {
 
 function buildReadingXpActionRowHtml(unitId, lessonIndex, statusOverride = null) {
   const cleanUnit = String(unitId || '').trim();
-  const isKs2 = cleanUnit.toLowerCase().startsWith('ks2_');
-  const passport = loadUnifiedPupilPassport(isKs2);
-  const activeCallsign = passport?.callsign || passport?.legacyCallsign || '';
-  const isLegacy = !passport?.callsign && Boolean(passport?.legacyCallsign);
-  const hasPassport = Boolean(activeCallsign && /^\d{4}$/.test(passport?.claimPin || ''));
   const storyKey = `lc:${cleanUnit}__${lessonIndex}`;
-  const switchBtnLabel = isLegacy ? 'Swap Title' : 'Switch Callsign';
-
-  if (statusOverride?.ks2CrossStageBlocked) {
-    return `
-      <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:0.81rem;color:#065f46;font-weight:700;">
-        <span>✓ Read-Aloud Complete! (KS2 stories are for Years 3–6 leaderboard points — great supporting reading!)</span>
-        <button type="button" class="lc-switch-callsign-btn" data-action="switch-callsign" style="border:none;background:none;color:#047857;font-size:0.78rem;font-weight:800;text-decoration:underline;cursor:pointer;padding:0;">${switchBtnLabel}</button>
-      </div>
-    `;
-  }
-
-  if (statusOverride?.dailyCapped) {
-    return `
-      <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:0.81rem;color:#065f46;font-weight:700;">
-        <span>✓ Read-Aloud Complete! (Daily Reading XP limit reached for today — brilliant effort!)</span>
-        <button type="button" class="lc-switch-callsign-btn" data-action="switch-callsign" style="border:none;background:none;color:#047857;font-size:0.78rem;font-weight:800;text-decoration:underline;cursor:pointer;padding:0;">${switchBtnLabel}</button>
-      </div>
-    `;
-  }
-
-  if (!hasPassport) {
-    return `
-      <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
-        <span style="font-size:0.82rem;font-weight:800;color:#065f46;">🏆 +25 Reading Points ready!</span>
-        <button type="button" class="lc-bank-xp-btn" data-action="bank-login" style="background:#059669;color:#ffffff;border:1px solid #047857;padding:8px 14px;border-radius:8px;font-size:0.82rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px;box-shadow:0 2px 6px rgba(5,150,105,0.22);">
-          🏆 Bank +25 Points to Your Callsign &rarr;
-        </button>
-      </div>
-    `;
-  }
-
-  const safeCallsign = escapeReadingHtml(activeCallsign);
-  const safeYear = escapeReadingHtml(passport.yearGroup || '');
   const alreadyCredited =
     Boolean(statusOverride?.alreadyCredited) ||
     Number(statusOverride?.grantedPts || 0) > 0 ||
-    isReadingStoryCreditedForCallsign(activeCallsign, storyKey);
+    isReadingStoryCreditedLocally(storyKey);
 
   if (alreadyCredited) {
-    const houseNote = Number(statusOverride?.grantedHousePts || 0) > 0 ? ` (+${statusOverride.grantedHousePts} House Pt!)` : '';
     return `
       <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
         <span style="font-size:0.82rem;font-weight:700;color:#065f46;">
-          ✅ +25 Reading Pts banked to <strong>${safeCallsign}</strong>${safeYear ? ` (${safeYear})` : ''}${houseNote}
+          ✅ Story Complete &middot; +25 Local XP saved on this device
         </span>
-        <button type="button" class="lc-switch-callsign-btn" data-action="switch-callsign" style="border:none;background:none;color:${isLegacy ? '#b45309' : '#047857'};font-size:0.78rem;font-weight:800;text-decoration:underline;cursor:pointer;padding:0;white-space:nowrap;">
-          ${switchBtnLabel}
-        </button>
       </div>
     `;
   }
@@ -1266,10 +1220,7 @@ function buildReadingXpActionRowHtml(unitId, lessonIndex, statusOverride = null)
   return `
     <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
       <button type="button" class="lc-bank-xp-btn" data-action="bank-now" style="background:#059669;color:#ffffff;border:1px solid #047857;padding:8px 14px;border-radius:8px;font-size:0.82rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px;box-shadow:0 2px 6px rgba(5,150,105,0.22);">
-        🏆 Bank +25 Reading Pts for ${safeCallsign}
-      </button>
-      <button type="button" class="lc-switch-callsign-btn" data-action="switch-callsign" style="border:none;background:none;color:${isLegacy ? '#b45309' : '#047857'};font-size:0.78rem;font-weight:800;text-decoration:underline;cursor:pointer;padding:0;white-space:nowrap;">
-        ${switchBtnLabel}
+        ✓ Mark Story Complete (+25 Local XP)
       </button>
     </div>
   `;
@@ -2438,16 +2389,11 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
 
       const wireXpActionButtons = () => {
         if (!xpActions) return;
-        xpActions.querySelectorAll('[data-action="bank-login"], [data-action="switch-callsign"]').forEach((btn) => {
-          btn.onclick = () => {
-            openSchoolRankingsModal('ALL', { openPassport: true, passportMode: 'login' });
-          };
-        });
         const bankNowBtn = xpActions.querySelector('[data-action="bank-now"]');
         if (bankNowBtn) {
           bankNowBtn.onclick = async () => {
             bankNowBtn.disabled = true;
-            bankNowBtn.textContent = 'Banking…';
+            bankNowBtn.textContent = 'Saving…';
             const res = await recordLiteraryCompanionXp({
               unitId: cardUnitId,
               lessonIndex: cardLessonIdx,
@@ -2464,18 +2410,6 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
       };
 
       wireXpActionButtons();
-
-      const onPassportOrReadingSync = () => {
-        if (!storyCard.isConnected) {
-          window.removeEventListener('hh-passport-updated', onPassportOrReadingSync);
-          window.removeEventListener('hh-reading-xp-banked', onPassportOrReadingSync);
-          return;
-        }
-        readingXpSubmittedForRender = false;
-        refreshXpPanel();
-      };
-      window.addEventListener('hh-passport-updated', onPassportOrReadingSync);
-      window.addEventListener('hh-reading-xp-banked', onPassportOrReadingSync);
 
       const checkCompletion = async () => {
         const allCorrect = blocks.every((b) => b.dataset.solved === '1');

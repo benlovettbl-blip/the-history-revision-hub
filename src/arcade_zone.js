@@ -1286,34 +1286,14 @@ export async function renderArcadeView(options = {}) {
     const chessClubSectionHtml =
       !isKs2Context && isChessClubEnabledForSchool()
         ? `
-        <section aria-labelledby="gh-club-heading" style="margin-top: 24px;">
-          <div class="gh-section-head">
-            <h2 id="gh-club-heading">Strategy &amp; Club Arena</h2>
-            <p>Play interactive chess against adaptive historical bots or solve tactical puzzles.</p>
-          </div>
-          <div class="gh-games-grid">
-            <article class="gh-card gh-card--game" style="--card-accent: #7c3aed;">
-              <header class="gh-game-head">
-                <div class="gh-game-icon" aria-hidden="true">
-                  <i class="fa-solid fa-chess-knight"></i>
-                </div>
-                <div class="gh-game-badges">
-                  <span class="gh-skill-pill">Strategy Club</span>
-                </div>
-              </header>
-              <div class="gh-game-body">
-                <h3>
-                  <button type="button" class="gh-card-launch gh-chess-club-launch">History Chess Club</button>
-                </h3>
-                <p>Play interactive chess against adaptive historical bots, solve daily tactical puzzles, or challenge a classmate over the board.</p>
-              </div>
-              <footer class="gh-card-footer">
-                <span class="gh-count-meta">Interactive Board &amp; Bots</span>
-                <span class="gh-play-cue">Open Chess Club <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
-              </footer>
-            </article>
-          </div>
-        </section>
+        <aside aria-label="Extra-Curricular Strategy Corner" style="margin-top: 22px; padding: 10px 14px; border: 1px solid #e2e8f0; border-radius: 10px; background: #f8fafc; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+          <span style="font-size: 0.82rem; color: #64748b; font-weight: 600;">
+            <i class="fa-solid fa-chess-knight" aria-hidden="true" style="margin-right: 6px;"></i>Extra-Curricular &middot; Solo Chess &amp; Physical Club Room
+          </span>
+          <button type="button" class="gh-chess-club-launch" style="padding: 5px 12px; border: 1px solid #cbd5e1; border-radius: 7px; background: #ffffff; color: #334155; font-size: 0.78rem; font-weight: 700; cursor: pointer;">
+            Open Chess
+          </button>
+        </aside>
       `
         : '';
 

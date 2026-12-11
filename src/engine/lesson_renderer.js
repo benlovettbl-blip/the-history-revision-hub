@@ -31,9 +31,7 @@ import {
 } from './video_utils.js';
 import { isStaffModeActive } from '../data/unit_resources_catalog.js';
 import { renderConsolidateStationHTML, initConsolidateStation } from './lesson_consolidate_station.js';
-import { renderMedievalWarRoomLessonCardHTML } from '../live_war_room.js';
-import { renderWorkbookThinkingLabBannerHTML } from '../live_thinking_lab.js';
-import { renderKs3ThinkingLabWorkspaceHTML, hasLiveThinkingLab } from './ks3_thinking_lab_preview.js';
+import { renderKs3ThinkingLabWorkspaceHTML } from './ks3_thinking_lab_preview.js';
 import {
   renderLessonExamPracticeHTML,
   initLessonExamPractice,
@@ -856,21 +854,7 @@ export function renderLesson(lesson) {
     typeof document !== 'undefined' &&
     document.body?.classList?.contains('hh-calm-reading-mode');
 
-  const contextualLabBtnHtml = (() => {
-    if (isTrip) return '';
-    let out = '';
-    if (hasLiveThinkingLab(lesson)) {
-      const topSpreadArg = topWbAnchor?.taskSpread || `pp. ${4 + currentIndex * 4}–${5 + currentIndex * 4}`;
-      out += `<button type="button" class="hh-bar-btn hh-bar-btn-context btn-thinking-lab-launcher no-print" onclick="${staffNow ? `window.openLiveThinkingLabHost && window.openLiveThinkingLabHost('${unitId}', ${currentIndex}, '${topSpreadArg}')` : 'window.openLiveThinkingLabPupil && window.openLiveThinkingLabPupil()'}" title="${staffNow ? 'Launch Live Collaborative Workbook Thinking Lab' : "In class? Enter your teacher's 4-digit Live Lab code"}"><i class="fa-solid fa-tower-broadcast"></i> <span class="hh-bar-lbl-desktop">${staffNow ? 'Live Lab' : 'Lab Code'}</span></button>`;
-    }
-    if (
-      (unitId === 'medieval_england' || (typeof window !== 'undefined' && window.currentUnitId === 'medieval_england')) &&
-      (currentIndex === 0 || currentIndex === 1)
-    ) {
-      out += `<button type="button" class="hh-bar-btn hh-bar-btn-context btn-warroom-launcher no-print" onclick="${staffNow ? `window.openLiveWarRoomHost && window.openLiveWarRoomHost({ scenarioId: '${currentIndex === 1 ? 'med7_l2' : 'med7_l1'}' })` : 'window.openLiveWarRoomJoin && window.openLiveWarRoomJoin()'}" title="Launch or Join 1066 Live Decision Room across Classroom Laptops"><i class="fa-solid fa-shield-halved"></i> <span class="hh-bar-lbl-desktop">${staffNow ? '1066 Decision Room' : 'Decision Room'}</span></button>`;
-    }
-    return out;
-  })();
+  const contextualLabBtnHtml = '';
 
   const ks2CalmBtnHtml =
     isKs2 && !isTrip
@@ -9000,15 +8984,6 @@ export function renderLesson(lesson) {
           </div>
         </div>
     `;
-  }
-
-  // --- LIVE CLASSROOM COLLABORATION WAR ROOM (Medieval England Lessons 1 & 2) ---
-  if (
-    (unitId === 'medieval_england' ||
-      (typeof window !== 'undefined' && window.currentUnitId === 'medieval_england')) &&
-    (currentIndex === 0 || currentIndex === 1)
-  ) {
-    html += renderMedievalWarRoomLessonCardHTML(currentIndex);
   }
 
   // --- EMBEDDED CHECK & CONSOLIDATE STATION (Quick Check 5 Qs / Deep Challenge 20 Qs / Vocab Flip Cards) ---

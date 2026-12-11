@@ -28,7 +28,6 @@ import {
   applySchoolBrandingAndNavGuards,
   ensureSchoolAccessGate,
   openSchoolCodeModal,
-  isRankingsBannerEnabledForSchool,
 } from './engine/school_config.js';
 import { openSchoolControlsModal } from './school_controls_modal.js';
 import {
@@ -45,40 +44,49 @@ import { initShareUtilsGlobals, shareCurrentPage } from './engine/share_utils.js
 import { initIosAudioUnlock } from './engine/ios_audio_unlock.js';
 import { yieldToMain } from './engine/yield_helper.js';
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
-import { MASTER_HISTORICAL_CALLSIGNS } from './data/historical_callsigns.js';
 import { initMobileAppShell } from './mobile_app_shell.js';
 import './mobile_app_shell.css';
 import './mobile_revision_tools.css';
 import './mobile_media_touch.css';
 initShareUtilsGlobals();
+
+// Silent one-time cleanup of retired Callsign, PIN, Rankings & online-chess localStorage keys
+(function scrubLegacyCallsignStorage() {
+  if (typeof window === 'undefined' || typeof localStorage === 'undefined') return;
+  const legacyKeys = [
+    'hh_pupil_passport_v1',
+    'hh_siege_pupil_profile_v2',
+    'hh_school_rankings_v1',
+    'hh_recall_leaderboard_v1',
+    'hh_siege_leaderboard_v2',
+    'hh_term_challenge_dismissed_v1',
+    'hh_local_xp_caught_up_v1',
+    'hh_reading_xp_credited_v1',
+    'hh_reading_xp_pending_v1',
+    'chess_active_pupil_id',
+    'chess_pending_join_v1',
+    'chess_active_online_room_v1',
+    'chess_guest_device_id_v1',
+    'history_chess_club_v5',
+    'history_chess_master_archive',
+    'history_chess_backup_snapshot',
+    'chess_club_v4',
+    'chess_club_v3',
+    'chess_club_v2',
+    'chess_club_v1',
+  ];
+  for (const k of legacyKeys) {
+    try {
+      localStorage.removeItem(k);
+    } catch (_) {}
+  }
+})();
+
 if (typeof window !== 'undefined') {
   window.openUnifiedTeacherGuidance = async (...args) => {
     const mod = await import('./engine/teacher_guidance_modal.js');
     window.openUnifiedTeacherGuidance = mod.openUnifiedTeacherGuidance;
     return mod.openUnifiedTeacherGuidance(...args);
-  };
-  window.openSchoolRankingsModal = async (...args) => {
-    if (!isRankingsBannerEnabledForSchool()) return null;
-    const mod = await import('./engine/school_rankings.js');
-    window.openSchoolRankingsModal = (...innerArgs) => {
-      if (!isRankingsBannerEnabledForSchool()) return null;
-      return mod.openSchoolRankingsModal(...innerArgs);
-    };
-    return mod.openSchoolRankingsModal(...args);
-  };
-  window.openSchoolRankingsPage = async (opts = {}) => {
-    if (!isRankingsBannerEnabledForSchool()) return null;
-    const isAlreadyOnRankings =
-      (window.currentView === 'rankings' || document.getElementById('wsr-page-root')) &&
-      typeof window.wsrOpenPassportEditor === 'function';
-    if (isAlreadyOnRankings && opts?.openPassport) {
-      window.wsrOpenPassportEditor();
-      return;
-    }
-    if (typeof window.switchView === 'function') {
-      return window.switchView('rankings', null, false, opts || {});
-    }
-    return window.openSchoolRankingsModal(opts?.year || 'ALL');
   };
   window.hhOpenMuseumCabinet = async (...args) => {
     const mod = await import('./engine/museum_archive.js');
@@ -89,166 +97,11 @@ if (typeof window !== 'undefined') {
     return mod.openMuseumExhibitLightbox(...args);
   };
 
-  const escapePillHtml = (val) =>
-    String(val ?? '')
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;')
-      .replace(/'/g, '&#39;');
-
-  window.refreshHeaderPupilPill = function refreshHeaderPupilPill({ pulse = false } = {}) {
-    if (typeof document === 'undefined') return;
-    const btn = document.getElementById('btn-header-pupil-pill');
-    const textEl = document.getElementById('hh-header-pupil-pill-text');
-    if (!btn || !textEl) return;
-
-    let passport = null;
-    try {
-      passport = JSON.parse(localStorage.getItem('hh_pupil_passport_v1') || 'null');
-    } catch (_) {}
-
-    let gami = { xp: 0, streak: 0 };
-    try {
-      const rawG = JSON.parse(localStorage.getItem('hh_gamification_v1') || 'null');
-      if (rawG && typeof rawG === 'object') {
-        gami.xp = Math.max(0, Math.floor(Number(rawG.xp) || 0));
-        gami.streak = Math.max(0, Math.floor(Number(rawG.streak) || 0));
-      } else {
-        const rawLeg = JSON.parse(localStorage.getItem('hh_revision_streak_v1') || 'null');
-        if (rawLeg && typeof rawLeg === 'object') {
-          gami.streak = Math.max(0, Math.floor(Number(rawLeg.streak) || 0));
-        }
-      }
-    } catch (_) {}
-
-    const rawCallsign = String(passport?.callsign || '').trim();
-    const hasHandle = Boolean(rawCallsign && rawCallsign.toLowerCase() !== 'sophie scholl');
-    const isLegacyHandle = hasHandle && !MASTER_HISTORICAL_CALLSIGNS.includes(rawCallsign);
-    const streakHtml =
-      gami.streak > 0 ? `<span class="hh-hp-streak">🔥${gami.streak}d</span>` : '';
-
-    if (hasHandle) {
-      let seasonPts = 0;
-      let chessPts = 0;
-      let matchedOnBoard = false;
-      try {
-        const board = JSON.parse(localStorage.getItem('hh_school_rankings_v1') || 'null');
-        const entries = Array.isArray(board?.entries) ? board.entries : [];
-        const match = entries.find(
-          (e) =>
-            e &&
-            e.callsign &&
-            e.callsign.toLowerCase() === rawCallsign.toLowerCase(),
-        );
-        if (match) {
-          matchedOnBoard = true;
-          seasonPts = Math.max(
-            0,
-            Math.floor(
-              (Number(match.blitzPts) || 0) +
-                (Number(match.siegePts) || 0) +
-                (Number(match.quizPts) || 0) +
-                (Number(match.studyPts) || 0) +
-                (Number(match.readingPts) || 0),
-            ),
-          );
-          chessPts = Math.max(0, Math.floor(Number(match.chessPts) || 0));
-        }
-      } catch (_) {}
-
-      const useChessOnly = matchedOnBoard && seasonPts === 0 && chessPts > 0;
-      const displayPts = useChessOnly ? chessPts : seasonPts;
-      const ptsSuffix = useChessOnly ? 'Chess XP' : 'pts';
-      const ptsSegmentHtml = matchedOnBoard
-        ? `<span class="hh-hp-callsign" aria-hidden="true"> &middot; </span><span class="hh-hp-pts">${displayPts.toLocaleString()}<span class="hh-hp-unit"> ${ptsSuffix}</span></span>`
-        : '';
-      const ptsTitlePart = matchedOnBoard ? ` • ${displayPts} ${ptsSuffix}` : '';
-      const legacyBadgeHtml = isLegacyHandle
-        ? `<span class="hh-hp-legacy" style="background:#f59e0b;color:#111827;padding:1px 6px;border-radius:999px;font-size:0.68rem;font-weight:800;margin-left:4px;">Swap Title</span>`
-        : '';
-
-      btn.classList.add('is-logged-in');
-      btn.removeAttribute('aria-label');
-      btn.title = isLegacyHandle
-        ? `Logged in as ${rawCallsign} (${passport.yearGroup || ''})${ptsTitlePart} — your points are still banking! Click to swap to a new Historical Title with zero point loss.`
-        : `Logged in as ${rawCallsign} (${passport.yearGroup || ''})${ptsTitlePart}${gami.streak > 0 ? ` • ${gami.streak}d streak` : ''} — Click to view School Rankings`;
-      textEl.innerHTML = `<span class="hh-hp-callsign">${escapePillHtml(rawCallsign)}</span>${ptsSegmentHtml}${streakHtml ? `<span class="hh-hp-sep"> &middot; </span>${streakHtml}` : ''}${legacyBadgeHtml}`;
-    } else {
-      btn.classList.remove('is-logged-in');
-      if (gami.xp > 0 || gami.streak > 0) {
-        btn.removeAttribute('aria-label');
-        btn.title = `Local progress: ${gami.xp} XP${gami.streak > 0 ? ` • ${gami.streak}d streak` : ''} — Click to Log In or Claim Handle for School Rankings`;
-        textEl.innerHTML = `<span class="hh-hp-pts">${gami.xp.toLocaleString()}<span class="hh-hp-unit"> XP</span></span>${streakHtml ? `<span class="hh-hp-sep"> &middot; </span>${streakHtml}` : ''}<span class="hh-hp-callsign"> &middot; Log In</span>`;
-      } else {
-        btn.setAttribute('aria-label', 'Log In — School Rankings and Pupil Handle');
-        btn.title = 'Log in with your Historical Callsign & 4-digit PIN, or claim a new handle for School Rankings';
-        textEl.innerHTML = `Log In<span class="hh-hp-callsign"> / Rankings</span>`;
-      }
-    }
-
-    if (pulse) {
-      btn.classList.remove('hh-hp-pop');
-      void btn.offsetWidth;
-      btn.classList.add('hh-hp-pop');
-      setTimeout(() => btn.classList.remove('hh-hp-pop'), 550);
-    }
-
-    // Keep Dashboard Term Challenge strip in sync immediately after login/claim (zero page reload needed)
-    const termStrip = document.querySelector('.hh-term-challenge-strip');
-    if (termStrip && hasHandle) {
-      const copyEl = termStrip.querySelector('div > div');
-      const ctaSpan = termStrip.querySelector('button span');
-      if (copyEl) {
-        const lbl = `${escapePillHtml(passport.callsign)} • ${escapePillHtml(passport.yearGroup || '')}`;
-        copyEl.innerHTML = `<strong style="color: #92400e;">Term Revision Challenge Active</strong> &bull; Playing as <strong>${lbl}</strong> &mdash; earn Academic points via <strong>Rapid Blitz</strong>, <strong>Reading Lessons</strong> &amp; <strong>Siege Defense</strong> to hold <strong>#1</strong> by the last day of term!`;
-      }
-      if (ctaSpan) ctaSpan.textContent = 'View School Rankings';
-    }
-  };
-
-  window.addEventListener('hh-gamification-updated', () => window.refreshHeaderPupilPill({ pulse: true }));
-  window.addEventListener('hh-rankings-updated', () => window.refreshHeaderPupilPill({ pulse: true }));
-  window.addEventListener('hh-passport-updated', () => window.refreshHeaderPupilPill({ pulse: true }));
-  window.addEventListener('storage', (ev) => {
-    if (
-      ev.key === 'hh_pupil_passport_v1' ||
-      ev.key === 'hh_school_rankings_v1' ||
-      ev.key === 'hh_gamification_v1'
-    ) {
-      window.refreshHeaderPupilPill();
-    }
-  });
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', () => window.refreshHeaderPupilPill(), { once: true });
-  } else {
-    window.refreshHeaderPupilPill();
-  }
   setTimeout(() => {
     import('./engine/study_xp_tracker.js')
       .then((mod) => mod.initStudyXpTracker?.())
       .catch(() => {});
   }, 250);
-  window.openLiveWarRoomJoin = async (...args) => {
-    const mod = await import('./live_war_room.js');
-    mod.registerLiveWarRoomGlobals();
-    return window.openLiveWarRoomJoin(...args);
-  };
-  window.openLiveWarRoomHost = async (...args) => {
-    const mod = await import('./live_war_room.js');
-    mod.registerLiveWarRoomGlobals();
-    return window.openLiveWarRoomHost(...args);
-  };
-  window.openLiveThinkingLabPupil = async (...args) => {
-    const mod = await import('./live_thinking_lab.js');
-    mod.registerLiveThinkingLabGlobals();
-    return window.openLiveThinkingLabPupil(...args);
-  };
-  window.openLiveThinkingLabHost = async (...args) => {
-    const mod = await import('./live_thinking_lab.js');
-    mod.registerLiveThinkingLabGlobals();
-    return window.openLiveThinkingLabHost(...args);
-  };
   window.mountAqaHistoricEnvironment = async (container, config) => {
     const mod = await import('./aqa_historic_environment.js');
     return mod.renderAqaHistoricEnvironmentStudio(container, config);
@@ -866,7 +719,7 @@ const bootHistoryHubApp = async () => {
       normView === 'house-cup' ||
       normView === 'house_cup'
     ) {
-      normView = 'rankings';
+      normView = 'dashboard';
       normUnit = null;
     } else if (
       normView === 'revision_guides' ||
@@ -1085,15 +938,6 @@ const bootHistoryHubApp = async () => {
     await switchView(view, unit, true, { initialTab: 'review' });
   } else {
     await switchView(view, unit, true);
-  }
-
-  const warroomParam = urlParams.get('warroom');
-  if (warroomParam && typeof window.openLiveWarRoomJoin === 'function') {
-    setTimeout(() => window.openLiveWarRoomJoin(warroomParam), 250);
-  }
-  const tlabParam = urlParams.get('tlab');
-  if (tlabParam && typeof window.openLiveThinkingLabPupil === 'function') {
-    setTimeout(() => window.openLiveThinkingLabPupil(tlabParam), 250);
   }
 
   if (view === 'lessons' && initialLesson !== null && !eqParam) {

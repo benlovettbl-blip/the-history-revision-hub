@@ -147,18 +147,35 @@ for (const jsPath of collectJsFiles(path.join(ROOT, 'src'))) {
   }
 }
 
-// 6. Backend & config privacy-by-default invariants
+// 6. Backend & config privacy-by-default invariants + retired leaderboard/callsign endpoints absent
 const clientCfg = readText('src/engine/school_config.js');
 const apiCfg = readText('functions/api/school_config.js');
-const chessApi = readText('functions/api/chess_sync.js');
 if (clientCfg && !clientCfg.includes('rankingsBannerEnabled: false')) {
   failures.push('src/engine/school_config.js must default rankingsBannerEnabled to false');
 }
 if (apiCfg && !apiCfg.includes('rankingsBannerEnabled: false')) {
   failures.push('functions/api/school_config.js must default rankingsBannerEnabled to false');
 }
-if (chessApi && !chessApi.includes('PUBLIC_RANKINGS_WRITE_ACTIONS')) {
-  failures.push('functions/api/chess_sync.js must keep PUBLIC_RANKINGS_WRITE_ACTIONS 403 gate');
+
+const retiredPaths = [
+  'functions/api/chess_sync.js',
+  'src/engine/school_rankings.js',
+  'src/data/historical_callsigns.js',
+  'src/live_war_room.js',
+  'src/live_thinking_lab.js',
+];
+for (const rel of retiredPaths) {
+  if (fs.existsSync(path.join(ROOT, rel))) {
+    failures.push(`Retired telemetry/leaderboard/live-room file must stay deleted: ${rel}`);
+  }
+}
+
+for (const jsPath of collectJsFiles(path.join(ROOT, 'src'))) {
+  const rel = path.relative(ROOT, jsPath);
+  const text = fs.readFileSync(jsPath, 'utf8');
+  if (/\/api\/chess_sync/.test(text)) {
+    failures.push(`Retired /api/chess_sync endpoint reference found in ${rel}`);
+  }
 }
 
 console.log('====================================================');

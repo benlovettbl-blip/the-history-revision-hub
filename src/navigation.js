@@ -28,7 +28,6 @@ import {
   isGamesHubEnabledForSchool,
   isEscapeRoomsEnabledForSchool,
   isChessClubEnabledForSchool,
-  isRankingsBannerEnabledForSchool,
   applySchoolBrandingAndNavGuards,
 } from './engine/school_config.js';
 import { getCanonicalUnitTitle, getSidebarUnitTitle } from './data/unit_titles.js';
@@ -76,7 +75,6 @@ function syncDynamicSeoMetadata(viewName, unitId, options = {}) {
   const isSchools = viewName === 'schools';
   const isEscapeGallery = viewName === 'escape-rooms';
   const isResearchLabs = viewName === 'research-labs';
-  const isRankings = viewName === 'rankings';
   const activeEscape =
     viewName === 'arcade' && options?.game ? getEscapeRoomById(options.game) : null;
   const activeResearchLab =
@@ -88,7 +86,6 @@ function syncDynamicSeoMetadata(viewName, unitId, options = {}) {
     !isEscapeGallery &&
     !isResearchLabs &&
     !activeEscape &&
-    !isRankings &&
     viewName !== 'dashboard' &&
     unitId
       ? getSeoRouteForUnit(unitId)
@@ -103,11 +100,9 @@ function syncDynamicSeoMetadata(viewName, unitId, options = {}) {
           : RESEARCH_LABS_HUB_SEO.seoTitle
         : activeEscape
           ? activeEscape.seoTitle
-          : isRankings
-            ? 'Hall of Fame & School Rankings | The History Revision Hub'
-            : route
-              ? route.seoTitle
-              : DEFAULT_DOCUMENT_TITLE;
+          : route
+            ? route.seoTitle
+            : DEFAULT_DOCUMENT_TITLE;
   const nextDesc = isSchools
     ? SCHOOLS_SEO_PAGE.metaDescription
     : isEscapeGallery
@@ -169,7 +164,6 @@ export function syncKs2PortalState(unitId = null, unitData = null, viewName = nu
   const isGlobalHubView =
     activeView === 'dashboard' ||
     activeView === 'schools' ||
-    activeView === 'rankings' ||
     activeView === 'curriculum' ||
     activeView === 'department-portal' ||
     activeView === 'competitions' ||
@@ -975,19 +969,12 @@ export function initNavigationUI() {
     });
     const isUnitBookletActive =
       viewName === 'booklet' && (state.selectedUnitId || window.currentUnitId);
-    const activeNavId =
-      viewName === 'rankings'
-        ? 'nav-school-rankings'
-        : isUnitBookletActive
-          ? 'nav-unit-booklet'
-          : `nav-${viewName}`;
+    const activeNavId = isUnitBookletActive
+      ? 'nav-unit-booklet'
+      : `nav-${viewName}`;
     const navItem =
       document.getElementById(activeNavId) || document.getElementById(`nav-${viewName}`);
     if (navItem) navItem.classList.add('active');
-    if (viewName === 'rankings') {
-      const unitRankNav = document.getElementById('nav-unit-school-rankings');
-      if (unitRankNav) unitRankNav.classList.add('active');
-    }
 
     // Update active mobile bottom nav item
     document.querySelectorAll('.mobile-bottom-nav .mob-nav-item').forEach((item) => {
@@ -1154,7 +1141,6 @@ export function updateBreadcrumbs(customTrail = null) {
     else if (viewName === 'homework-studio') currentSectionLabel = 'Homework Studio & Diary';
     else if (viewName === 'competitions') currentSectionLabel = 'Competitions & Awards';
     else if (viewName === 'chess') currentSectionLabel = 'Chess Club';
-    else if (viewName === 'rankings') currentSectionLabel = 'Hall of Fame & Rankings';
     else if (viewName === 'decisions') currentSectionLabel = 'Decisions Game';
     else if (viewName === 'taboo') currentSectionLabel = 'Taboo Recall';
     else if (viewName === 'individuals') {
@@ -1499,7 +1485,8 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     rawView === 'house-cup' ||
     rawView === 'house_cup'
   ) {
-    viewName = 'rankings';
+    viewName = 'dashboard';
+    param = null;
   } else if (
     rawView === 'revision_guides' ||
     rawView === 'revision-guides' ||
@@ -1616,9 +1603,6 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     param = null;
   } else if (viewName === 'schools') {
     // Commercial /schools/ licensing page is hidden from public access while the Hub operates as a free open-access study portal
-    viewName = 'dashboard';
-    param = null;
-  } else if (viewName === 'rankings' && !isRankingsBannerEnabledForSchool()) {
     viewName = 'dashboard';
     param = null;
   }
@@ -2060,12 +2044,9 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     } catch (e) {}
   }
 
-  // Always close any open Middle East regional map or School Rankings quick-peek modal on view transitions
+  // Always close any open Middle East regional map modal on view transitions
   if (typeof window.closeCmeTheaterMapModal === 'function') {
     window.closeCmeTheaterMapModal();
-  }
-  if (typeof window.closeSchoolRankingsModal === 'function') {
-    window.closeSchoolRankingsModal();
   }
 
   // Clean up unit-specific sidebar navigation on global views
@@ -2075,7 +2056,6 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     viewName === 'schools' ||
     viewName === 'escape-rooms' ||
     viewName === 'research-labs' ||
-    viewName === 'rankings' ||
     viewName === 'profile' ||
     viewName === 'curriculum' ||
     viewName === 'department-portal' ||
@@ -2132,17 +2112,15 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     const activeGlobalId =
       viewName === 'escape-rooms' || viewName === 'research-labs'
         ? 'nav-global-research-labs'
-        : viewName === 'rankings'
-          ? 'nav-school-rankings'
-          : viewName === 'department-portal' || viewName === 'curriculum'
-            ? 'nav-department-portal'
-            : viewName === 'masterpiece'
-              ? 'nav-masterpiece'
-              : viewName === 'competitions'
-                ? 'nav-competitions'
-                : viewName === 'chess'
-                  ? 'nav-global-games-hub'
-                  : 'nav-dashboard';
+        : viewName === 'department-portal' || viewName === 'curriculum'
+          ? 'nav-department-portal'
+          : viewName === 'masterpiece'
+            ? 'nav-masterpiece'
+            : viewName === 'competitions'
+              ? 'nav-competitions'
+              : viewName === 'chess'
+                ? 'nav-global-games-hub'
+                : 'nav-dashboard';
 
     const activeGlobalEl = document.getElementById(activeGlobalId);
     if (activeGlobalEl) activeGlobalEl.classList.add('active');
@@ -2329,9 +2307,6 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
   } else if (viewName === 'chess') {
     const { renderChessHubView } = await import('./chess_zone.js');
     renderChessHubView();
-  } else if (viewName === 'rankings') {
-    const { renderSchoolRankingsPage } = await import('./engine/school_rankings.js');
-    await renderSchoolRankingsPage(options || {});
   } else if (viewName === 'masterpiece' || viewName === 'gallery') {
     await ensureFullDatabaseLoaded();
     await renderMasterpieceView();
@@ -2943,11 +2918,6 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     }
     navUnitResearchLabs.style.display = showUnitResearchLabs ? 'flex' : 'none';
   }
-  const navUnitRankings = document.getElementById('nav-unit-school-rankings');
-  const showUnitRankings = !isLocked && isRankingsBannerEnabledForSchool();
-  if (navUnitRankings) {
-    navUnitRankings.style.display = showUnitRankings ? 'flex' : 'none';
-  }
   const navUnitMuseum = document.getElementById('nav-unit-museum');
   const showUnitMuseum = Boolean(
     !isLocked && unitId && !isMuseumExcludedUnit(unitId) && getUnitRelicCollection(unitId),
@@ -2979,7 +2949,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   const exploreGroupLbl = document.getElementById('sidebar-unit-group-explore');
   if (exploreGroupLbl) {
     exploreGroupLbl.style.display =
-      showUnitResearchLabs || showUnitRankings || showUnitMuseum ? '' : 'none';
+      showUnitResearchLabs || showUnitMuseum ? '' : 'none';
   }
   const reviseGroupLbl = document.getElementById('sidebar-unit-group-revise');
   if (reviseGroupLbl) {
