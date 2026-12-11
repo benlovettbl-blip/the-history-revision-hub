@@ -19,8 +19,12 @@
     .tariff-chip { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
     .stem-line { font-weight: 700; font-size: 0.92rem; color: #0f172a; margin-bottom: 7px; line-height: 1.38; }
     .clue-box { background: #f0fdf4; border-left: 4px solid #059669; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-bottom: 8px; color: #1e293b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 11px 13px; border-radius: 6px; font-size: 0.87rem; line-height: 1.56; color: #0f172a; }
-    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #047857; margin-bottom: 4px; letter-spacing: 0.03em; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.87rem; line-height: 1.58; color: #0f172a; }
+    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #047857; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 8px 11px; margin: 0 0 10px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 4px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
     .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
@@ -29,8 +33,8 @@
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-block { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
     }
   </style>
 </head>
@@ -133,9 +137,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing how factors interacted, integrating precise own knowledge beyond the two stimulus points.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, local communities carried the main burden of Anglo-Saxon law enforcement because eleventh-century monarchs lacked the tax revenue or administrative bureaucracy to fund a professional police force. Apart from a single royal shire reeve in each county, kings depended entirely on unpaid collective self-policing. Requiring every free male aged twelve and over to join a ten-man tithing—backed by collective fines if a member fled—and obliging entire villages to drop their farm tools whenever the hue and cry horn sounded ensured thieves were pursued immediately without costing the royal treasury.</p>
-<p style="margin: 0 0 8px 0;">Second, England’s overwhelmingly rural settlement pattern made neighbourly character testimony and compensation practical inside local hundred courts. Because roughly ninety percent of Anglo-Saxons lived in small farming villages of fifty to a hundred inhabitants where everyone knew each other’s reputation, courts could use compurgation, allowing respected oath-helpers to swear to an honest villager’s innocence. Likewise, enforcing the Saxon Wergild—paying 200 shillings for a ceorl or 1,200 shillings for a thane directly to bereaved families—mobilised kinship pressure to end destructive blood feuds peacefully. Thus, tight-knit rural villages made community character testimony and kinship compensation central to keeping order.</p>
-<p style="margin: 0 0 8px 0;">Finally, universal Christian belief in an all-seeing God made the Church indispensable whenever human witnesses or oath-helpers could not prove guilt. Anglo-Saxons genuinely believed Almighty God intervened on earth to protect the innocent and expose liars. Consequently, passing repeat offenders or disputed cases to parish priests for trial by hot iron, boiling water, or cold water—unwrapping bandaged burns after three days—gave verdicts supernatural authority that whole villages accepted without further violence.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>First, local communities carried the main burden of Anglo-Saxon law enforcement because eleventh-century monarchs lacked the tax revenue or administrative bureaucracy to fund a professional police force. Apart from a single royal shire reeve in each county, kings depended entirely on unpaid collective self-policing. Requiring every free male aged twelve and over to join a ten-man tithing—backed by collective fines if a member fled—and obliging entire villages to drop their farm tools whenever the hue and cry horn sounded ensured thieves were pursued immediately without costing the royal treasury.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Second, England’s overwhelmingly rural settlement pattern made neighbourly character testimony and compensation practical inside local hundred courts. Because roughly ninety percent of Anglo-Saxons lived in small farming villages of fifty to a hundred inhabitants where everyone knew each other’s reputation, courts could use compurgation, allowing respected oath-helpers to swear to an honest villager’s innocence. Likewise, enforcing the Saxon Wergild—paying 200 shillings for a ceorl or 1,200 shillings for a thane directly to bereaved families—mobilised kinship pressure to end destructive blood feuds peacefully. Thus, tight-knit rural villages made community character testimony and kinship compensation central to keeping order.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, universal Christian belief in an all-seeing God made the Church indispensable whenever human witnesses or oath-helpers could not prove guilt. Anglo-Saxons genuinely believed Almighty God intervened on earth to protect the innocent and expose liars. Consequently, passing repeat offenders or disputed cases to parish priests for trial by hot iron, boiling water, or cold water—unwrapping bandaged burns after three days—gave verdicts supernatural authority that whole villages accepted without further violence.</p>
+      </div>
         </div>
       </div>
 
@@ -150,7 +166,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One clear similarity was that in both periods unpaid local residents took collective responsibility for watching over their neighbourhood and reporting suspicious activity to help prevent crime. In Anglo-Saxon England (c1000–1066), every free male aged twelve or over belonged to a ten-man tithing and had a legal duty to raise and join the hue and cry whenever a theft occurred. Similarly, in modern Britain from 1982 onwards, millions of households joined voluntary Neighbourhood Watch schemes to look out for neighbours’ property and report crimes promptly to the police.</p>
+          <p class="wagoll-single-p">One clear similarity was that in both periods unpaid local residents took collective responsibility for watching over their neighbourhood and reporting suspicious activity to help prevent crime. In Anglo-Saxon England (c1000–1066), every free male aged twelve or over belonged to a ten-man tithing and had a legal duty to raise and join the hue and cry whenever a theft occurred. Similarly, in modern Britain from 1982 onwards, millions of households joined voluntary Neighbourhood Watch schemes to look out for neighbours’ property and report crimes promptly to the police.</p>
         </div>
       </div>
     </div>
@@ -226,7 +242,31 @@
        &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High performance with specialist historical terminology (4m).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;The Norman Conquest sharply changed how the monarch controlled justice—redefining crime around royal power, imposing hated Forest Laws, and ending the Saxon Wergild. Nevertheless, claiming it brought &quot;almost total change&quot; goes too far: when judging by everyday village thefts and local policing, Anglo-Saxon customs continued with remarkable stability.&lt;/p&gt;&lt;p&gt;On the one hand, William I introduced major changes to laws and royal punishments to help roughly ten thousand Normans control two million resentful English subjects. Most famously, William I’s Forest Laws turned nearly thirty percent of England—including the New Forest—into royal hunting reserves, turning traditional peasant hunting and wood-gathering into the ‘social’ crime of poaching, punished by foresters with blinding, castration, or hanging. Simultaneously, Normans widened crimes against authority through the collective Murdrum fine if a slain Norman’s killer escaped within five days, used the 1069–70 Harrying of the North to crush rebellion, introduced noble trial by combat, and ended the Saxon Wergild so all fines went to the royal treasury instead of victims’ kin. Therefore, at the level of royal authority and new laws, the Conquest brought sweeping change.&lt;/p&gt;&lt;p&gt;On the other hand, everyday local law enforcement showed overwhelming continuity because Anglo-Saxon community policing worked cheaply and effectively. Having no desire to fund a paid police force, Norman rulers kept ten-man tithings—simply renaming them frankpledge—and kept the compulsory hue and cry whenever village goods were stolen. Although Norman sheriffs replaced Saxon shire reeves and manor courts disciplined unfree villeins, ordinary villagers policed their neighbours just as before 1066.&lt;/p&gt;&lt;p&gt;Furthermore, courtroom trials for ordinary people and everyday punishments stayed rooted in Anglo-Saxon religious and deterrent traditions. Norman priests continued running trials by hot iron, boiling water, and cold water for another 150 years until 1215, while petty theft remained the most common crime and still brought wooden stocks, whipping, mutilation for repeat offenders, and crossroads hanging. Consequently, everyday trials and punishments show strong continuity rather than total change.&lt;/p&gt;&lt;p&gt;In conclusion, I only partially agree with the statement. Judging by royal control and new laws, the Normans brought major change by ending Wergild and punishing rural poaching harshly; yet for ordinary villagers, daily policing through tithings, the hue and cry, and trial by ordeal remained overwhelmingly Anglo-Saxon.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+        <p>The Norman Conquest sharply changed how the monarch controlled justice—redefining crime around royal power, imposing hated Forest Laws, and ending the Saxon Wergild. Nevertheless, claiming it brought &quot;almost total change&quot; goes too far: when judging by everyday village thefts and local policing, Anglo-Saxon customs continued with remarkable stability.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+        <p>On the one hand, William I introduced major changes to laws and royal punishments to help roughly ten thousand Normans control two million resentful English subjects. Most famously, William I’s Forest Laws turned nearly thirty percent of England—including the New Forest—into royal hunting reserves, turning traditional peasant hunting and wood-gathering into the ‘social’ crime of poaching, punished by foresters with blinding, castration, or hanging. Simultaneously, Normans widened crimes against authority through the collective Murdrum fine if a slain Norman’s killer escaped within five days, used the 1069–70 Harrying of the North to crush rebellion, introduced noble trial by combat, and ended the Saxon Wergild so all fines went to the royal treasury instead of victims’ kin. Therefore, at the level of royal authority and new laws, the Conquest brought sweeping change.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+        <p>On the other hand, everyday local law enforcement showed overwhelming continuity because Anglo-Saxon community policing worked cheaply and effectively. Having no desire to fund a paid police force, Norman rulers kept ten-man tithings—simply renaming them frankpledge—and kept the compulsory hue and cry whenever village goods were stolen. Although Norman sheriffs replaced Saxon shire reeves and manor courts disciplined unfree villeins, ordinary villagers policed their neighbours just as before 1066.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+        <p>Furthermore, courtroom trials for ordinary people and everyday punishments stayed rooted in Anglo-Saxon religious and deterrent traditions. Norman priests continued running trials by hot iron, boiling water, and cold water for another 150 years until 1215, while petty theft remained the most common crime and still brought wooden stocks, whipping, mutilation for repeat offenders, and crossroads hanging. Consequently, everyday trials and punishments show strong continuity rather than total change.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, I only partially agree with the statement. Judging by royal control and new laws, the Normans brought major change by ending Wergild and punishing rural poaching harshly; yet for ordinary villagers, daily policing through tithings, the hue and cry, and trial by ordeal remained overwhelmingly Anglo-Saxon.</p>
+      </div>
         </div>
       </div>
 
@@ -241,7 +281,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major difference was who received the money paid in criminal fines. In Anglo-Saxon England (c1000–1066), offenders paid the Saxon Wergild—such as 200 shillings for a ceorl or 1,200 shillings for a thane—directly to the injured victim or bereaved family to prevent blood feuds. In sharp contrast, after 1066 William I ended the Saxon Wergild and redirected all fines, including the collective Murdrum fine and Forest Law penalties, straight into the king’s royal treasury because crime was now treated as breaking the King’s Peace.</p>
+          <p class="wagoll-single-p">One major difference was who received the money paid in criminal fines. In Anglo-Saxon England (c1000–1066), offenders paid the Saxon Wergild—such as 200 shillings for a ceorl or 1,200 shillings for a thane—directly to the injured victim or bereaved family to prevent blood feuds. In sharp contrast, after 1066 William I ended the Saxon Wergild and redirected all fines, including the collective Murdrum fine and Forest Law penalties, straight into the king’s royal treasury because crime was now treated as breaking the King’s Peace.</p>
         </div>
       </div>
     </div>
@@ -316,7 +356,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing how factors interacted, integrating precise own knowledge beyond the two stimulus points.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;First, royal authority over law enforcement and courts increased from 1166 because King Henry II unified serious felony trials under one national Common Law. Determined to curb baronial disorder after civil war, Henry’s Assize of Clarendon divided England into circuits visited by travelling royal judges called justices in eyre, while county sheriffs built secure royal gaols. Requiring twelve-man juries of presentment to report suspected felons directly to royal judges ensured murder and robbery answered to the Crown rather than private manor courts. Therefore, Henry II’s reforms directly increased royal authority over courts nationwide.&lt;/p&gt;&lt;p&gt;Second, thirteenth-century monarchs passed national statutes that brought local community policing under royal supervision as towns grew. In 1194, King Richard I created county coroners to investigate unnatural deaths and check that sheriffs handed royal fines to Westminster. Later, Edward I’s 1285 Statute of Winchester required every parish to appoint an unpaid parish constable for one year to lead the hue and cry and oversee night watchmen at walled town gates. Consequently, although unpaid villagers still made arrests, their duties were strictly directed by royal statute, increasing royal authority over law enforcement.&lt;/p&gt;&lt;p&gt;Finally, fourteenth-century social and religious crises led monarchs to place permanent royal magistrates inside every county through the 1361 Justices of the Peace Act. After the 1348–49 Black Death, gentry JPs met four times a year at Quarter Sessions to enforce national laws such as the 1351 Statute of Labourers, the 1351 Treason Act, and later the 1401 Heresy Act against Lollards. As a result, permanent royal JPs replaced feudal manor courts and increased royal authority over law enforcement and courts across England by 1500.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>First, royal authority over law enforcement and courts increased from 1166 because King Henry II unified serious felony trials under one national Common Law. Determined to curb baronial disorder after civil war, Henry’s Assize of Clarendon divided England into circuits visited by travelling royal judges called justices in eyre, while county sheriffs built secure royal gaols. Requiring twelve-man juries of presentment to report suspected felons directly to royal judges ensured murder and robbery answered to the Crown rather than private manor courts. Therefore, Henry II’s reforms directly increased royal authority over courts nationwide.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Second, thirteenth-century monarchs passed national statutes that brought local community policing under royal supervision as towns grew. In 1194, King Richard I created county coroners to investigate unnatural deaths and check that sheriffs handed royal fines to Westminster. Later, Edward I’s 1285 Statute of Winchester required every parish to appoint an unpaid parish constable for one year to lead the hue and cry and oversee night watchmen at walled town gates. Consequently, although unpaid villagers still made arrests, their duties were strictly directed by royal statute, increasing royal authority over law enforcement.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, fourteenth-century social and religious crises led monarchs to place permanent royal magistrates inside every county through the 1361 Justices of the Peace Act. After the 1348–49 Black Death, gentry JPs met four times a year at Quarter Sessions to enforce national laws such as the 1351 Statute of Labourers, the 1351 Treason Act, and later the 1401 Heresy Act against Lollards. As a result, permanent royal JPs replaced feudal manor courts and increased royal authority over law enforcement and courts across England by 1500.</p>
+      </div>
         </div>
       </div>
 
@@ -331,7 +385,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One clear similarity was that both positions relied on unpaid ordinary local householders performing peacekeeping duties alongside their normal daytime trades rather than paid professionals. In later medieval England under the 1285 Statute of Winchester, a village farmer or tradesman had to serve unpaid for one year as parish constable, leading the hue and cry and arresting local suspects. Similarly, in early modern towns between c1500 and c1700, unpaid local householders were still required to take turns patrolling dark streets with a bell and lantern as town watchmen.</p>
+          <p class="wagoll-single-p">One clear similarity was that both positions relied on unpaid ordinary local householders performing peacekeeping duties alongside their normal daytime trades rather than paid professionals. In later medieval England under the 1285 Statute of Winchester, a village farmer or tradesman had to serve unpaid for one year as parish constable, leading the hue and cry and arresting local suspects. Similarly, in early modern towns between c1500 and c1700, unpaid local householders were still required to take turns patrolling dark streets with a bell and lantern as town watchmen.</p>
         </div>
       </div>
     </div>
@@ -406,7 +460,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing how factors interacted, integrating precise own knowledge beyond the two stimulus points.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;First, the Catholic Church had a major influence on crime and punishment in the early thirteenth century because it owned one-fifth of England’s wealth and ran separate Church courts outside royal control. Church courts judged parish moral sins like adultery and drunkenness alongside all felonies committed by clerics, favouring soul-saving penances and pilgrimages over hanging. After knights murdered Archbishop Thomas Becket in 1170, Henry II had to let clerical courts survive intact. Consequently, the Church’s independent court system directly limited royal authority over crime and punishment.&lt;/p&gt;&lt;p&gt;Second, sacred customs of Sanctuary and Benefit of Clergy allowed the Church to shield thousands of suspects from the king’s gallows. Any non-treasonous fugitive who struck a consecrated sanctuary knocker gained forty days’ immunity from the hue and cry before swearing before the coroner to abjure the realm barefoot with a wooden cross. Meanwhile, accused men in royal courts recited the Latin Psalm 51 &quot;neck verse&quot; to claim Benefit of Clergy and transfer to merciful Church courts—a loophole literate laymen exploited while women remained excluded. Therefore, Sanctuary and Benefit of Clergy gave the Church huge practical influence over who was punished.&lt;/p&gt;&lt;p&gt;Finally, papal authority over religious belief enabled Rome to transform English royal trial methods overnight in 1215. Because Church scholars warned that ordeals tempted God and risked bribery, Pope Innocent III banned priests from blessing hot iron, boiling water, cold water, or consecrated bread at the Fourth Lateran Council in November 1215. As a result, trial by ordeal collapsed immediately across England, forcing Henry III’s judges in 1219 to adopt twelve-man petty juries and proving the Church’s decisive influence on punishment and justice.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>First, the Catholic Church had a major influence on crime and punishment in the early thirteenth century because it owned one-fifth of England’s wealth and ran separate Church courts outside royal control. Church courts judged parish moral sins like adultery and drunkenness alongside all felonies committed by clerics, favouring soul-saving penances and pilgrimages over hanging. After knights murdered Archbishop Thomas Becket in 1170, Henry II had to let clerical courts survive intact. Consequently, the Church’s independent court system directly limited royal authority over crime and punishment.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Second, sacred customs of Sanctuary and Benefit of Clergy allowed the Church to shield thousands of suspects from the king’s gallows. Any non-treasonous fugitive who struck a consecrated sanctuary knocker gained forty days’ immunity from the hue and cry before swearing before the coroner to abjure the realm barefoot with a wooden cross. Meanwhile, accused men in royal courts recited the Latin Psalm 51 &quot;neck verse&quot; to claim Benefit of Clergy and transfer to merciful Church courts—a loophole literate laymen exploited while women remained excluded. Therefore, Sanctuary and Benefit of Clergy gave the Church huge practical influence over who was punished.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, papal authority over religious belief enabled Rome to transform English royal trial methods overnight in 1215. Because Church scholars warned that ordeals tempted God and risked bribery, Pope Innocent III banned priests from blessing hot iron, boiling water, cold water, or consecrated bread at the Fourth Lateran Council in November 1215. As a result, trial by ordeal collapsed immediately across England, forcing Henry III’s judges in 1219 to adopt twelve-man petty juries and proving the Church’s decisive influence on punishment and justice.</p>
+      </div>
         </div>
       </div>
 
@@ -421,7 +489,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One notable similarity was that both sought to reform and rehabilitate offenders so they could re-enter society rather than relying purely on harsh retribution or execution. In the early thirteenth century, separate Catholic Church courts refused to impose the death penalty even on clerics claiming Benefit of Clergy, ordering spiritual penances and pilgrimages to save and reform the sinner’s soul. Similarly, in twentieth-century Britain from the opening of the first Borstal in 1902, authorities separated young offenders from adult prisons to focus on education, trade training, and moral rehabilitation.</p>
+          <p class="wagoll-single-p">One notable similarity was that both sought to reform and rehabilitate offenders so they could re-enter society rather than relying purely on harsh retribution or execution. In the early thirteenth century, separate Catholic Church courts refused to impose the death penalty even on clerics claiming Benefit of Clergy, ordering spiritual penances and pilgrimages to save and reform the sinner’s soul. Similarly, in twentieth-century Britain from the opening of the first Borstal in 1902, authorities separated young offenders from adult prisons to focus on education, trade training, and moral rehabilitation.</p>
         </div>
       </div>
     </div>
@@ -655,7 +723,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing how factors interacted, integrating precise own knowledge beyond the two stimulus points.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;First, heresy and treason became prominent crimes against authority because Henry VIII’s 1534 Break with Rome fused religious belief with political loyalty to the monarch. By making himself Supreme Head of the Church of England, Henry turned any challenge to royal doctrine into an attack on his crown. Consequently, Henry beheaded Catholic Sir Thomas More for treason in 1535 while burning Protestant reformer Anne Askew for heresy in 1546. Therefore, Henry VIII’s Break with Rome directly made heresy and treason leading crimes against royal authority.&lt;/p&gt;&lt;p&gt;Second, rapid religious reversals between 1547 and 1558 repeatedly criminalised ordinary subjects’ faith during the Tudor &quot;religious rollercoaster&quot;. Boy-king Edward VI (1547–53) abolished the Latin Mass, smashed stone altars, and enforced an English Book of Common Prayer. When Catholic Queen Mary I took the throne in 1553, she revived medieval heresy laws and burned 283 Protestants—including Archbishop Cranmer and working weavers—at the stake, later immortalised in John Foxe’s 1563 Book of Martyrs. As a result, sharp changes between Protestant and Catholic monarchs kept heresy and treason at the centre of Tudor justice.&lt;/p&gt;&lt;p&gt;Finally, international plots after 1570 pushed Queen Elizabeth I’s Parliament to treat Catholic priests as political traitors rather than simple heretics. Although Elizabeth’s 1559 Religious Settlement began with small twelve-penny recusancy fines, the Pope’s 1570 excommunication and Catholic plots around Mary, Queen of Scots alarmed MPs. Parliament raised recusancy fines to £20 a month in 1581 and declared Jesuit priests—plus lay harbourers like Margaret Clitherow—guilty of high treason, executing around 180 people. Consequently, foreign threats made heresy and treason prominent crimes against authority.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>First, heresy and treason became prominent crimes against authority because Henry VIII’s 1534 Break with Rome fused religious belief with political loyalty to the monarch. By making himself Supreme Head of the Church of England, Henry turned any challenge to royal doctrine into an attack on his crown. Consequently, Henry beheaded Catholic Sir Thomas More for treason in 1535 while burning Protestant reformer Anne Askew for heresy in 1546. Therefore, Henry VIII’s Break with Rome directly made heresy and treason leading crimes against royal authority.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Second, rapid religious reversals between 1547 and 1558 repeatedly criminalised ordinary subjects’ faith during the Tudor &quot;religious rollercoaster&quot;. Boy-king Edward VI (1547–53) abolished the Latin Mass, smashed stone altars, and enforced an English Book of Common Prayer. When Catholic Queen Mary I took the throne in 1553, she revived medieval heresy laws and burned 283 Protestants—including Archbishop Cranmer and working weavers—at the stake, later immortalised in John Foxe’s 1563 Book of Martyrs. As a result, sharp changes between Protestant and Catholic monarchs kept heresy and treason at the centre of Tudor justice.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, international plots after 1570 pushed Queen Elizabeth I’s Parliament to treat Catholic priests as political traitors rather than simple heretics. Although Elizabeth’s 1559 Religious Settlement began with small twelve-penny recusancy fines, the Pope’s 1570 excommunication and Catholic plots around Mary, Queen of Scots alarmed MPs. Parliament raised recusancy fines to £20 a month in 1581 and declared Jesuit priests—plus lay harbourers like Margaret Clitherow—guilty of high treason, executing around 180 people. Consequently, foreign threats made heresy and treason prominent crimes against authority.</p>
+      </div>
         </div>
       </div>
 
@@ -670,7 +752,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major difference was whether monarchs allowed consecrated churches to shield fugitives from royal arrest. In medieval England (c1000–c1500), the independent Catholic Church protected non-treasonous felons for forty days under Sanctuary before they abjured the realm and let men reciting Psalm 51 transfer to lenient Church courts. In sharp contrast, after the Protestant Reformation broke papal power, Henry VIII closed monastic sanctuaries (1536–40), serious crimes were stripped from Benefit of Clergy, and King James I abolished Sanctuary altogether in 1623.</p>
+          <p class="wagoll-single-p">One major difference was whether monarchs allowed consecrated churches to shield fugitives from royal arrest. In medieval England (c1000–c1500), the independent Catholic Church protected non-treasonous felons for forty days under Sanctuary before they abjured the realm and let men reciting Psalm 51 transfer to lenient Church courts. In sharp contrast, after the Protestant Reformation broke papal power, Henry VIII closed monastic sanctuaries (1536–40), serious crimes were stripped from Benefit of Clergy, and King James I abolished Sanctuary altogether in 1623.</p>
         </div>
       </div>
     </div>
@@ -745,7 +827,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing how factors interacted, integrating precise own knowledge beyond the two stimulus points.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;First, vagabondage became a major crime concern in sixteenth-century England because rapid population growth and rural enclosures forced thousands of destitute people onto the roads. Between 1500 and 1600, England’s population nearly doubled from 2.4 million to 4.1 million, causing steep food inflation, falling real wages, and severe 1590s harvest failures. Simultaneously, landlords fenced off open arable strips for sheep enclosures requiring far fewer workers, evicting tenant families from their homes. Therefore, rising poverty and landlessness crowded Tudor highways with wandering strangers, alarming settled communities.&lt;/p&gt;&lt;p&gt;Second, closing monastic charity and lacking a professional police force made authorities terrified of wandering &quot;masterless men&quot;. Henry VIII’s 1536–40 Dissolution of the Monasteries shut the abbey kitchens that had traditionally fed poor travellers, shifting the burden onto resentful parish ratepayers. Because Tudor social order relied on every villager living under a lord or employer, authorities feared jobless migrants and disbanded soldiers as carriers of theft, plague, and disorder. Consequently, institutional breakdown turned homelessness into a perceived threat to authority, making vagabondage a major crime concern.&lt;/p&gt;&lt;p&gt;Finally, newly established London printing presses inflamed gentry fear by portraying beggars as deceitful career criminals. In 1567, Kent JP Thomas Harman published a bestselling pamphlet alleging that &quot;counterfeit cranks&quot; spoke secret slang (&quot;cant&quot;), smeared pig’s blood on bandages, and chewed soap to fake seizures. Convinced by print panics that vagrants were lazy fraudsters, MPs passed harsh laws from the 1572 Vagabonds Act (whipping, ear-piercing, and hanging) to the 1601 Poor Law locking &quot;sturdy beggars&quot; in Bridewells. As a result, print panic directly made vagabondage a major concern for Tudor authorities.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>First, vagabondage became a major crime concern in sixteenth-century England because rapid population growth and rural enclosures forced thousands of destitute people onto the roads. Between 1500 and 1600, England’s population nearly doubled from 2.4 million to 4.1 million, causing steep food inflation, falling real wages, and severe 1590s harvest failures. Simultaneously, landlords fenced off open arable strips for sheep enclosures requiring far fewer workers, evicting tenant families from their homes. Therefore, rising poverty and landlessness crowded Tudor highways with wandering strangers, alarming settled communities.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Second, closing monastic charity and lacking a professional police force made authorities terrified of wandering &quot;masterless men&quot;. Henry VIII’s 1536–40 Dissolution of the Monasteries shut the abbey kitchens that had traditionally fed poor travellers, shifting the burden onto resentful parish ratepayers. Because Tudor social order relied on every villager living under a lord or employer, authorities feared jobless migrants and disbanded soldiers as carriers of theft, plague, and disorder. Consequently, institutional breakdown turned homelessness into a perceived threat to authority, making vagabondage a major crime concern.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, newly established London printing presses inflamed gentry fear by portraying beggars as deceitful career criminals. In 1567, Kent JP Thomas Harman published a bestselling pamphlet alleging that &quot;counterfeit cranks&quot; spoke secret slang (&quot;cant&quot;), smeared pig’s blood on bandages, and chewed soap to fake seizures. Convinced by print panics that vagrants were lazy fraudsters, MPs passed harsh laws from the 1572 Vagabonds Act (whipping, ear-piercing, and hanging) to the 1601 Poor Law locking &quot;sturdy beggars&quot; in Bridewells. As a result, print panic directly made vagabondage a major concern for Tudor authorities.</p>
+      </div>
         </div>
       </div>
 
@@ -760,7 +856,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One clear similarity was the use of compulsory hard labour inside custodial institutions to deter idleness and instil strict work discipline. Under the late sixteenth-century Tudor Poor Laws (1597–1601), able-bodied &quot;sturdy beggars&quot; convicted of vagabondage were locked in Bridewell Houses of Correction and forced to beat tough hemp or spin wool. Similarly, in nineteenth-century Victorian prisons, inmates under the Separate and Silent Systems were forced to perform exhausting daily hard labour such as picking tarred oakum rope, turning the crank, or climbing the treadwheel.</p>
+          <p class="wagoll-single-p">One clear similarity was the use of compulsory hard labour inside custodial institutions to deter idleness and instil strict work discipline. Under the late sixteenth-century Tudor Poor Laws (1597–1601), able-bodied &quot;sturdy beggars&quot; convicted of vagabondage were locked in Bridewell Houses of Correction and forced to beat tough hemp or spin wool. Similarly, in nineteenth-century Victorian prisons, inmates under the Separate and Silent Systems were forced to perform exhausting daily hard labour such as picking tarred oakum rope, turning the crank, or climbing the treadwheel.</p>
         </div>
       </div>
     </div>
@@ -835,9 +931,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing how factors interacted, integrating precise own knowledge beyond the two stimulus points.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, the 1605 Gunpowder Plotters suffered gruesome public retribution because Robert Catesby and Guy Fawkes attempted the most catastrophic act of high treason in English history: hiding thirty-six barrels of gunpowder beneath Westminster to assassinate King James I, his heirs, bishops, and MPs at one stroke. After the Monteagle letter exposed the plot, the Stuart state used royal rack torture in the Tower, publicly hanged, drew, and quartered eight survivors in January 1606, and passed the 1605 Thanksgiving and 1606 Popish Recusants Acts. Thus, lacking a standing army or police force, the state relied on extreme public terror to deter future Catholic rebellion.</p>
-<p style="margin: 0 0 8px 0;">Second, King James I introduced transportation to North America from c1615 because England lacked a national prison system and needed a proportionate penalty between whipping and the gallows. County gaols were tiny, disease-ridden holding lock-ups unsuited to long sentences, yet judges hesitated to hang every petty thief. Shipping convicts for seven or fourteen years emptied crowded gaols cheaply while removing offenders 3,000 miles across the Atlantic. In this way, transportation was introduced to give judges a harsh yet non-lethal alternative between whipping and execution.</p>
-<p style="margin: 0 0 8px 0;">Finally, economic and imperial priorities shaped both overseas transportation and the start of the Bloody Code in 1688. Newly founded colonies in Virginia and Maryland desperately needed cheap indentured workers to clear forests and harvest tobacco, allowing private merchants to ship 50,000–80,000 convicts at almost zero state cost. Meanwhile, after 1688 wealthy landowner and merchant MPs—anxious to protect private shops, horses, and estates—multiplied capital statutes past fifty offences, launching the Bloody Code. Consequently, colonial labour needs and the protection of propertied wealth drove seventeenth-century shifts toward transportation and wider capital punishment.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>First, the 1605 Gunpowder Plotters suffered gruesome public retribution because Robert Catesby and Guy Fawkes attempted the most catastrophic act of high treason in English history: hiding thirty-six barrels of gunpowder beneath Westminster to assassinate King James I, his heirs, bishops, and MPs at one stroke. After the Monteagle letter exposed the plot, the Stuart state used royal rack torture in the Tower, publicly hanged, drew, and quartered eight survivors in January 1606, and passed the 1605 Thanksgiving and 1606 Popish Recusants Acts. Thus, lacking a standing army or police force, the state relied on extreme public terror to deter future Catholic rebellion.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Second, King James I introduced transportation to North America from c1615 because England lacked a national prison system and needed a proportionate penalty between whipping and the gallows. County gaols were tiny, disease-ridden holding lock-ups unsuited to long sentences, yet judges hesitated to hang every petty thief. Shipping convicts for seven or fourteen years emptied crowded gaols cheaply while removing offenders 3,000 miles across the Atlantic. In this way, transportation was introduced to give judges a harsh yet non-lethal alternative between whipping and execution.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, economic and imperial priorities shaped both overseas transportation and the start of the Bloody Code in 1688. Newly founded colonies in Virginia and Maryland desperately needed cheap indentured workers to clear forests and harvest tobacco, allowing private merchants to ship 50,000–80,000 convicts at almost zero state cost. Meanwhile, after 1688 wealthy landowner and merchant MPs—anxious to protect private shops, horses, and estates—multiplied capital statutes past fifty offences, launching the Bloody Code. Consequently, colonial labour needs and the protection of propertied wealth drove seventeenth-century shifts toward transportation and wider capital punishment.</p>
+      </div>
         </div>
       </div>
 
@@ -852,7 +960,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One striking similarity was that both mechanisms permanently removed convicted or confessed felons overseas from England as an alternative to execution on the gallows, backed by death if they returned illegally. In medieval England, a fugitive claiming forty days of Sanctuary could escape hanging by swearing before the coroner to abjure the realm from an assigned port forever. Similarly, from c1615 in early modern England, royal judges reprieved thousands of capital thieves by transporting them across the Atlantic to Virginia and Maryland for seven or fourteen years under pain of death if they returned early.</p>
+          <p class="wagoll-single-p">One striking similarity was that both mechanisms permanently removed convicted or confessed felons overseas from England as an alternative to execution on the gallows, backed by death if they returned illegally. In medieval England, a fugitive claiming forty days of Sanctuary could escape hanging by swearing before the coroner to abjure the realm from an assigned port forever. Similarly, from c1615 in early modern England, royal judges reprieved thousands of capital thieves by transporting them across the Atlantic to Virginia and Maryland for seven or fourteen years under pain of death if they returned early.</p>
         </div>
       </div>
     </div>
@@ -928,7 +1036,31 @@
        &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High performance with specialist historical terminology (4m).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;Matthew Hopkins was certainly the immediate trigger who turned scattered East Anglian suspicions into England’s deadliest witch-hunt, sending roughly 112 to 200 people to the gallows in 1645–47. However, I disagree that his actions were the main underlying reason: judging by what enabled his campaign to start and what stopped it, Hopkins only flourished because the English Civil War removed royal judges across an anxious, Puritan region already shaped by James I’s laws.&lt;/p&gt;&lt;p&gt;In support of the statement, Hopkins’s greed and harsh interrogation methods directly created mass convictions. Charging frightened towns up to £23 per visit alongside John Stearne, the self-styled &quot;Witchfinder General&quot; profited from uncovering large rings of witches. Starting with eighty-year-old widow Elizabeth Clarke at Manningtree in March 1645, Hopkins bypassed England’s ban on rack torture using days of sleep deprivation, pricking for painless &quot;Devil’s marks&quot;, and river swimming tests—extracting delirious confessions of animal familiars like &quot;Vinegar Tom&quot; and seeing eighteen hanged in one day at Bury St Edmunds. Therefore, Hopkins’s interrogation methods directly escalated the death toll.&lt;/p&gt;&lt;p&gt;However, Hopkins could never have operated unchecked without the judicial breakdown caused by the English Civil War (1642–49). Normally, sceptical royal assize judges restrained local panics; wartime fighting in 1644–45 suspended regular circuits across East Anglia, leaving local magistrates willing to accept sleep-starved confessions. Crucially, as soon as regular assize judges returned in 1646–47 and banned swimming tests alongside vicar John Gaule’s protests, mass trials collapsed immediately. This proves Hopkins’s actions depended entirely on Civil War disruption removing royal legal oversight.&lt;/p&gt;&lt;p&gt;Furthermore, long-standing laws, Puritan fear, and rural poverty supplied the accusations that invited Hopkins into towns. King James I’s Daemonologie (1597) and capital 1604 Witchcraft Act already ordered hanging for consulting evil spirits. Across strongly Puritan Essex, Suffolk, and Norfolk, wartime taxes and bad harvests strained village charity: when neighbours turned away destitute elderly widows—nearly nine in ten suspects—and then suffered sick cattle or ill children, they blamed witchcraft. Consequently, pre-existing laws, religious anxiety, and poverty created the intense suspicions Hopkins exploited.&lt;/p&gt;&lt;p&gt;In conclusion, while Hopkins’s mercenary tour and sleep deprivation explain why hangings spiked so sharply, he was not the main underlying reason. Judging by what made mass trials possible and ended them, the Civil War’s disruption of assize judges—working upon Puritan fear, poverty, and the 1604 Act—was far more decisive.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+        <p>Matthew Hopkins was certainly the immediate trigger who turned scattered East Anglian suspicions into England’s deadliest witch-hunt, sending roughly 112 to 200 people to the gallows in 1645–47. However, I disagree that his actions were the main underlying reason: judging by what enabled his campaign to start and what stopped it, Hopkins only flourished because the English Civil War removed royal judges across an anxious, Puritan region already shaped by James I’s laws.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+        <p>In support of the statement, Hopkins’s greed and harsh interrogation methods directly created mass convictions. Charging frightened towns up to £23 per visit alongside John Stearne, the self-styled &quot;Witchfinder General&quot; profited from uncovering large rings of witches. Starting with eighty-year-old widow Elizabeth Clarke at Manningtree in March 1645, Hopkins bypassed England’s ban on rack torture using days of sleep deprivation, pricking for painless &quot;Devil’s marks&quot;, and river swimming tests—extracting delirious confessions of animal familiars like &quot;Vinegar Tom&quot; and seeing eighteen hanged in one day at Bury St Edmunds. Therefore, Hopkins’s interrogation methods directly escalated the death toll.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+        <p>However, Hopkins could never have operated unchecked without the judicial breakdown caused by the English Civil War (1642–49). Normally, sceptical royal assize judges restrained local panics; wartime fighting in 1644–45 suspended regular circuits across East Anglia, leaving local magistrates willing to accept sleep-starved confessions. Crucially, as soon as regular assize judges returned in 1646–47 and banned swimming tests alongside vicar John Gaule’s protests, mass trials collapsed immediately. This proves Hopkins’s actions depended entirely on Civil War disruption removing royal legal oversight.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+        <p>Furthermore, long-standing laws, Puritan fear, and rural poverty supplied the accusations that invited Hopkins into towns. King James I’s Daemonologie (1597) and capital 1604 Witchcraft Act already ordered hanging for consulting evil spirits. Across strongly Puritan Essex, Suffolk, and Norfolk, wartime taxes and bad harvests strained village charity: when neighbours turned away destitute elderly widows—nearly nine in ten suspects—and then suffered sick cattle or ill children, they blamed witchcraft. Consequently, pre-existing laws, religious anxiety, and poverty created the intense suspicions Hopkins exploited.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, while Hopkins’s mercenary tour and sleep deprivation explain why hangings spiked so sharply, he was not the main underlying reason. Judging by what made mass trials possible and ended them, the Civil War’s disruption of assize judges—working upon Puritan fear, poverty, and the 1604 Act—was far more decisive.</p>
+      </div>
         </div>
       </div>
 
@@ -937,13 +1069,13 @@
           <span>Page 13 &bull; Question 3 • Similarity or Difference Across Eras (5 mins)</span>
           <span class="tariff-chip">4 Marks</span>
         </div>
-        <div class="stem-line">Explain one way in which the swimming test used during the 1645–47 witch-hunts was similar to trial by cold water in medieval England (before 1215). [4 marks]</div>
+        <div class="stem-line">Explain one way in which the swimming test used during the 1645–47 witch-hunts was similar to trial by cold water in medieval England before 1215. [4 marks]</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Q3 Similarity / Difference Tariff (4 Marks — AO1: 2, AO2: 2):</strong><br>
        &bull; <strong>1–2 Marks:</strong> Identifies one valid similarity or difference (1m) or supports ONLY ONE of the two named periods with specific detail (2m).<br>
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One clear similarity was the supernatural religious belief that pure water would reject a guilty sinner by making them float on the surface while accepting an innocent person who sank. In medieval England before Pope Innocent III’s 1215 ban, suspects in trial by cold water were lowered on a rope after a priest’s blessing, with floating judged as God’s proof of guilt. Similarly, during the 1645–47 East Anglian witch-hunts—drawing on King James I’s Daemonologie—Matthew Hopkins swam suspects bound cross-handed in rivers, claiming water rejected witches who had renounced Christian baptism.</p>
+          <p class="wagoll-single-p">One clear similarity was the supernatural religious belief that pure water would reject a guilty sinner by making them float on the surface while accepting an innocent person who sank. In medieval England before Pope Innocent III’s 1215 ban, suspects in trial by cold water were lowered on a rope after a priest’s blessing, with floating judged as God’s proof of guilt. Similarly, during the 1645–47 East Anglian witch-hunts—drawing on King James I’s Daemonologie—Matthew Hopkins swam suspects bound cross-handed in rivers, claiming water rejected witches who had renounced Christian baptism.</p>
         </div>
       </div>
     </div>
@@ -1177,7 +1309,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing how factors interacted, integrating precise own knowledge beyond the two stimulus points.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;First, highway robbery increased sharply in the eighteenth century because new turnpike toll roads carried far more wealthy stagecoach passengers across dark, unpoliced open heaths like Hounslow Heath. Because few provincial banks existed yet, travellers carried purses of gold guineas and jewellery in person. Meanwhile, cheaper horses and flintlock pistols enabled mounted robbers—including Dick Turpin, hanged at York in 1739—to hold up coaches and gallop past unpaid parish constables before the hue and cry could respond. Therefore, growing wealth on open roads and better weapons directly caused highway robbery to increase.&lt;/p&gt;&lt;p&gt;Second, highway robbery declined rapidly after 1800 because armed mounted patrols and modern banking removed both the ease and the reward of coach hold-ups. In 1805, Sir John Fielding’s Bow Street Office stationed an armed Horse Patrol along main turnpikes into London, providing effective deterrence where the 1772 Highway Robbery Act’s death penalty had failed. Simultaneously, expanding banks and numbered banknotes meant travellers stopped carrying gold coin, since stolen banknotes could be traced and blocked. Consequently, armed patrols and traceable banknotes directly drove highway robbery into rapid decline.&lt;/p&gt;&lt;p&gt;Finally, landscape enclosure and steam railways physically destroyed the highwayman’s operating environment by the early 1830s. Parliamentary Enclosure Acts and urban building fenced off open heaths with hedges and tollgates while JPs closed rogue taverns that hid stolen horses. Above all, fast steam railways from 1830 carried wealthy passengers and mail off turnpike roads altogether, ending Britain’s last mounted hold-up in 1831. As a result, enclosed land and railways explain why highway robbery declined so rapidly.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>First, highway robbery increased sharply in the eighteenth century because new turnpike toll roads carried far more wealthy stagecoach passengers across dark, unpoliced open heaths like Hounslow Heath. Because few provincial banks existed yet, travellers carried purses of gold guineas and jewellery in person. Meanwhile, cheaper horses and flintlock pistols enabled mounted robbers—including Dick Turpin, hanged at York in 1739—to hold up coaches and gallop past unpaid parish constables before the hue and cry could respond. Therefore, growing wealth on open roads and better weapons directly caused highway robbery to increase.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Second, highway robbery declined rapidly after 1800 because armed mounted patrols and modern banking removed both the ease and the reward of coach hold-ups. In 1805, Sir John Fielding’s Bow Street Office stationed an armed Horse Patrol along main turnpikes into London, providing effective deterrence where the 1772 Highway Robbery Act’s death penalty had failed. Simultaneously, expanding banks and numbered banknotes meant travellers stopped carrying gold coin, since stolen banknotes could be traced and blocked. Consequently, armed patrols and traceable banknotes directly drove highway robbery into rapid decline.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, landscape enclosure and steam railways physically destroyed the highwayman’s operating environment by the early 1830s. Parliamentary Enclosure Acts and urban building fenced off open heaths with hedges and tollgates while JPs closed rogue taverns that hid stolen horses. Above all, fast steam railways from 1830 carried wealthy passengers and mail off turnpike roads altogether, ending Britain’s last mounted hold-up in 1831. As a result, enclosed land and railways explain why highway robbery declined so rapidly.</p>
+      </div>
         </div>
       </div>
 
@@ -1192,7 +1338,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One clear similarity was that in both periods harsh hunting laws passed by the ruling elite turned poaching into a &quot;social crime&quot; that ordinary villagers refused to report despite severe penalties. After 1066 in Norman England, William I’s Forest Laws reserved nearly thirty percent of land for royal hunting and threatened poachers with blinding or hanging, yet neighbours hid offenders. Similarly, in eighteenth-century Britain, wealthy landowner MPs passed the 1723 Waltham Black Act making poaching with a blackened face or snares punishable by death under the Bloody Code, yet rural communities still sheltered local poachers.</p>
+          <p class="wagoll-single-p">One clear similarity was that in both periods harsh hunting laws passed by the ruling elite turned poaching into a &quot;social crime&quot; that ordinary villagers refused to report despite severe penalties. After 1066 in Norman England, William I’s Forest Laws reserved nearly thirty percent of land for royal hunting and threatened poachers with blinding or hanging, yet neighbours hid offenders. Similarly, in eighteenth-century Britain, wealthy landowner MPs passed the 1723 Waltham Black Act making poaching with a blackened face or snares punishable by death under the Bloody Code, yet rural communities still sheltered local poachers.</p>
         </div>
       </div>
     </div>
@@ -1267,7 +1413,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing how factors interacted, integrating precise own knowledge beyond the two stimulus points.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;First, definitions of crime changed between c1700 and c1850 because Enlightenment science persuaded educated lawmakers to decriminalise supernatural offences. Following the opening of the Royal Society in 1660 and greater political stability after the Civil Wars, judges and MPs stopped believing in Satanic pacts or animal familiars. As a result, Parliament passed the 1736 Witchcraft Act, repealing James I’s 1604 death penalty and treating anyone claiming magical powers as a petty fraudster facing at most one year in prison and the pillory. Therefore, scientific reason directly changed legal definitions of witchcraft crime.&lt;/p&gt;&lt;p&gt;Second, elite fear of working-class revolution prompted authorities in 1834 to stretch old laws to crush peaceful trade unionism. Haunted by the 1789 French Revolution and the 1830 Swing Riots, Dorset magistrate James Frampton and Home Secretary Lord Melbourne panicked when George Loveless and five Tolpuddle farmworkers formed a union after wages dropped to seven shillings. Although unions were legal after 1824, Dorchester Assizes misused the 1797 naval Unlawful Oaths Act to sentence the six men to seven years’ transportation to Australia as a deterrent. Consequently, elite fear drove an authoritarian official response in 1834.&lt;/p&gt;&lt;p&gt;Finally, growing literacy, newspapers, and peaceful mass protest gave public opinion the power to overturn harsh official treatment by 1836. Press campaigns hailed the six men as the &quot;Tolpuddle Martyrs&quot;, 100,000 marchers demonstrated calmly at Copenhagen Fields in April 1834, and 800,000 citizens signed petitions, forcing Lord John Russell to grant full free pardons in March 1836. In this way, organised public pressure transformed official responses between c1700 and c1850.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>First, definitions of crime changed between c1700 and c1850 because Enlightenment science persuaded educated lawmakers to decriminalise supernatural offences. Following the opening of the Royal Society in 1660 and greater political stability after the Civil Wars, judges and MPs stopped believing in Satanic pacts or animal familiars. As a result, Parliament passed the 1736 Witchcraft Act, repealing James I’s 1604 death penalty and treating anyone claiming magical powers as a petty fraudster facing at most one year in prison and the pillory. Therefore, scientific reason directly changed legal definitions of witchcraft crime.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Second, elite fear of working-class revolution prompted authorities in 1834 to stretch old laws to crush peaceful trade unionism. Haunted by the 1789 French Revolution and the 1830 Swing Riots, Dorset magistrate James Frampton and Home Secretary Lord Melbourne panicked when George Loveless and five Tolpuddle farmworkers formed a union after wages dropped to seven shillings. Although unions were legal after 1824, Dorchester Assizes misused the 1797 naval Unlawful Oaths Act to sentence the six men to seven years’ transportation to Australia as a deterrent. Consequently, elite fear drove an authoritarian official response in 1834.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, growing literacy, newspapers, and peaceful mass protest gave public opinion the power to overturn harsh official treatment by 1836. Press campaigns hailed the six men as the &quot;Tolpuddle Martyrs&quot;, 100,000 marchers demonstrated calmly at Copenhagen Fields in April 1834, and 800,000 citizens signed petitions, forcing Lord John Russell to grant full free pardons in March 1836. In this way, organised public pressure transformed official responses between c1700 and c1850.</p>
+      </div>
         </div>
       </div>
 
@@ -1282,7 +1442,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One striking similarity was that in both cases wealthy landowning authorities used the criminal law to stop agricultural labourers pushing for higher wages and to protect landlords’ profits. In later medieval England after the Black Death, landowner MPs passed the 1351 Statute of Labourers making it a crime enforced by JPs for peasants to demand wages above pre-plague rates. Similarly, in 1834 Dorset landowner-magistrate James Frampton and Home Secretary Lord Melbourne misused the 1797 Unlawful Oaths Act to sentence six Tolpuddle farmworkers to seven years’ transportation for uniting against wage cuts to seven shillings.</p>
+          <p class="wagoll-single-p">One striking similarity was that in both cases wealthy landowning authorities used the criminal law to stop agricultural labourers pushing for higher wages and to protect landlords’ profits. In later medieval England after the Black Death, landowner MPs passed the 1351 Statute of Labourers making it a crime enforced by JPs for peasants to demand wages above pre-plague rates. Similarly, in 1834 Dorset landowner-magistrate James Frampton and Home Secretary Lord Melbourne misused the 1797 Unlawful Oaths Act to sentence six Tolpuddle farmworkers to seven years’ transportation for uniting against wage cuts to seven shillings.</p>
         </div>
       </div>
     </div>
@@ -1358,11 +1518,31 @@
        &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High performance with specialist historical terminology (4m).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">Henry and Sir John Fielding deserve immense credit as eighteenth-century pioneers who proved that state-paid detectives, proactive road patrols, and shared intelligence could curb crime in London. Nevertheless, I disagree that their work was more important than Sir Robert Peel’s: whereas Bow Street remained a localised prototype, Peel’s 1829 Metropolitan Police Act overcame centuries of political hostility to establish Britain’s first large-scale, uniformed, preventative police service—subsequently extended nationwide by the 1856 Act and 1878 CID.</p>
-<p style="margin: 0 0 8px 0;">On the one hand, the Fielding brothers laid the indispensable intellectual and practical foundations at No. 4 Bow Street eighty years before Peel acted. Founding the six Bow Street Runners in 1749 and securing a modest Home Office grant, Henry Fielding broke away from corrupt private thief-takers like Jonathan Wild. His blind half-brother Sir John Fielding expanded foot patrols, established the armed 1805 Horse Patrol that drove highwaymen off London’s turnpikes, and launched The Hue and Cry newspaper (1772) to circulate fugitive descriptions nationwide—demonstrating that professional policing worked.</p>
-<p style="margin: 0 0 8px 0;">On the other hand, Home Secretary Sir Robert Peel achieved a far deeper institutional revolution in the 1820s by redesigning criminal law and creating a permanent city-wide police force. Recognising after repealing over 100 Bloody Code offences and passing the 1823 Gaols Act that reliable prevention mattered more than erratic hangings, Peel steered the 1829 Metropolitan Police Act through Parliament. Deploying 1,000 full-time salaried constables across seventeen divisions from Scotland Yard—dressed in civilian navy-blue rather than military red and armed only with wooden truncheons—Peel solved the crucial political obstacle by winning public consent.</p>
-<p style="margin: 0 0 8px 0;">Furthermore, neither the Fieldings nor Peel alone created nationwide detective policing without wider urbanisation and post-1850 government intervention. Rapid industrial growth (London passing 1.5 million by 1830) and railway crime displacement exposed the failure of voluntary 1835 and 1839 acts, prompting Parliament’s compulsory 1856 County and Borough Police Act backed by HM Inspectors and 25% Treasury grants. Finally, Howard Vincent’s creation of the plain-clothes CID in 1878 (250–800 detectives using electric telegraph links) added specialist investigation to Peel’s beat model. Therefore, nineteenth-century policing owed much to post-1850 compulsion and specialist detection, showing neither the Fieldings nor Peel transformed policing alone.</p>
-<p style="margin: 0 0 8px 0;">In conclusion, I strongly disagree with the statement. While the Fielding brothers built the brave eighteenth-century prototype at Bow Street (itself absorbed into the Met by 1839), Sir Robert Peel’s 1829 Metropolitan Police Force was decisively more important—creating the unarmed, preventative institutional model adopted across all of Britain in 1856.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+        <p>Henry and Sir John Fielding deserve immense credit as eighteenth-century pioneers who proved that state-paid detectives, proactive road patrols, and shared intelligence could curb crime in London. Nevertheless, I disagree that their work was more important than Sir Robert Peel’s: whereas Bow Street remained a localised prototype, Peel’s 1829 Metropolitan Police Act overcame centuries of political hostility to establish Britain’s first large-scale, uniformed, preventative police service—subsequently extended nationwide by the 1856 Act and 1878 CID.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+        <p>On the one hand, the Fielding brothers laid the indispensable intellectual and practical foundations at No. 4 Bow Street eighty years before Peel acted. Founding the six Bow Street Runners in 1749 and securing a modest Home Office grant, Henry Fielding broke away from corrupt private thief-takers like Jonathan Wild. His blind half-brother Sir John Fielding expanded foot patrols, established the armed 1805 Horse Patrol that drove highwaymen off London’s turnpikes, and launched The Hue and Cry newspaper (1772) to circulate fugitive descriptions nationwide—demonstrating that professional policing worked.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+        <p>On the other hand, Home Secretary Sir Robert Peel achieved a far deeper institutional revolution in the 1820s by redesigning criminal law and creating a permanent city-wide police force. Recognising after repealing over 100 Bloody Code offences and passing the 1823 Gaols Act that reliable prevention mattered more than erratic hangings, Peel steered the 1829 Metropolitan Police Act through Parliament. Deploying 1,000 full-time salaried constables across seventeen divisions from Scotland Yard—dressed in civilian navy-blue rather than military red and armed only with wooden truncheons—Peel solved the crucial political obstacle by winning public consent.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+        <p>Furthermore, neither the Fieldings nor Peel alone created nationwide detective policing without wider urbanisation and post-1850 government intervention. Rapid industrial growth (London passing 1.5 million by 1830) and railway crime displacement exposed the failure of voluntary 1835 and 1839 acts, prompting Parliament’s compulsory 1856 County and Borough Police Act backed by HM Inspectors and 25% Treasury grants. Finally, Howard Vincent’s creation of the plain-clothes CID in 1878 (250–800 detectives using electric telegraph links) added specialist investigation to Peel’s beat model. Therefore, nineteenth-century policing owed much to post-1850 compulsion and specialist detection, showing neither the Fieldings nor Peel transformed policing alone.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, I strongly disagree with the statement. While the Fielding brothers built the brave eighteenth-century prototype at Bow Street (itself absorbed into the Met by 1839), Sir Robert Peel’s 1829 Metropolitan Police Force was decisively more important—creating the unarmed, preventative institutional model adopted across all of Britain in 1856.</p>
+      </div>
         </div>
       </div>
 
@@ -1377,7 +1557,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One fundamental difference was that law enforcement shifted from unpaid part-time community duty to full-time, tax-funded professional forces. In early modern England (c1500–c1700), towns and villages still relied on unpaid local tradesmen serving one year as parish constables alongside night town watchmen carrying bells and lanterns. In sharp contrast, by 1880—following Peel’s 1829 Metropolitan Police Act and the compulsory 1856 County and Borough Police Act—every area in Britain had full-time salaried uniformed constables supported from 1878 by plain-clothes CID detectives.</p>
+          <p class="wagoll-single-p">One fundamental difference was that law enforcement shifted from unpaid part-time community duty to full-time, tax-funded professional forces. In early modern England (c1500–c1700), towns and villages still relied on unpaid local tradesmen serving one year as parish constables alongside night town watchmen carrying bells and lanterns. In sharp contrast, by 1880—following Peel’s 1829 Metropolitan Police Act and the compulsory 1856 County and Borough Police Act—every area in Britain had full-time salaried uniformed constables supported from 1878 by plain-clothes CID detectives.</p>
         </div>
       </div>
     </div>
@@ -1453,7 +1633,31 @@
        &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High performance with specialist historical terminology (4m).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;Humanitarian reformers—above all John Howard and Elizabeth Fry—played a vital role by exposing filthy eighteenth-century gaols and showing MPs that regulated prisons could reform offenders. Nevertheless, I disagree that they were the main reason prisons dominated nineteenth-century punishment: judging by why Britain needed a national prison estate and how Victorian jails were actually run, the collapse of the Bloody Code and Australian transportation forced central government to build harsh deterrent prisons.&lt;/p&gt;&lt;p&gt;In support of the statement, Howard and Fry rescued British gaols from squalor and made imprisonment acceptable to lawmakers. John Howard’s inspections in The State of the Prisons (1777) exposed fee-charging gaolers and deadly typhus, inspiring the 1774 Gaol Acts. Building on his work at Newgate Prison from 1813–17, Quaker Elizabeth Fry introduced schooling, sewing work, and female matrons for three hundred women and children, giving 1818 parliamentary evidence that directly shaped Robert Peel’s 1823 Gaols Act. Therefore, Howard and Fry made imprisonment appear orderly and reformative, encouraging wider use.&lt;/p&gt;&lt;p&gt;However, the decisive reason prisons replaced older penalties was the simultaneous collapse of both the Bloody Code and convict transportation. By 1810, the Bloody Code’s 222 capital offences were failing as sympathetic juries acquitted thieves and rowdy 50,000-strong crowds mocked public hangings, prompting Peel’s 1820s repeals and the 1868 end of public execution. Equally, after transporting over 160,000 convicts to Australia from 1787, Australian settler protests and the 1851 gold rush ended transportation by 1868, leaving domestic imprisonment as Britain’s sole serious non-capital penalty.&lt;/p&gt;&lt;p&gt;Furthermore, central government investment—driven increasingly by harsh deterrence rather than Fry’s gentle ethos—actually built and ran Victorian prisons. In 1842 the state opened Joshua Jebb’s 520-cell Pentonville &quot;Model Prison&quot; (copied by ninety jails) under the solitary Separate System, where cloth masks and isolation triggered twenty-two breakdowns and suicides. Then the 1865 Prisons Act and 1877 nationalisation saw Sir Edmund Du Cane reject Fry’s gentleness for the Silent System’s &quot;hard labour, hard fare, and a hard board&quot; using treadwheels, cranks, and oakum-picking. Consequently, state-funded deterrence rather than humanitarian reform shaped the nineteenth-century prison system.&lt;/p&gt;&lt;p&gt;In conclusion, while Howard and Fry cleaned up corrupt gaols and influenced Peel’s 1823 Act, they were not the main reason prisons became Britain’s dominant punishment. Judging by long-term causes and post-1865 practice, the failure of hangings and transportation forced the state to construct a harsh national prison network.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+        <p>Humanitarian reformers—above all John Howard and Elizabeth Fry—played a vital role by exposing filthy eighteenth-century gaols and showing MPs that regulated prisons could reform offenders. Nevertheless, I disagree that they were the main reason prisons dominated nineteenth-century punishment: judging by why Britain needed a national prison estate and how Victorian jails were actually run, the collapse of the Bloody Code and Australian transportation forced central government to build harsh deterrent prisons.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+        <p>In support of the statement, Howard and Fry rescued British gaols from squalor and made imprisonment acceptable to lawmakers. John Howard’s inspections in The State of the Prisons (1777) exposed fee-charging gaolers and deadly typhus, inspiring the 1774 Gaol Acts. Building on his work at Newgate Prison from 1813–17, Quaker Elizabeth Fry introduced schooling, sewing work, and female matrons for three hundred women and children, giving 1818 parliamentary evidence that directly shaped Robert Peel’s 1823 Gaols Act. Therefore, Howard and Fry made imprisonment appear orderly and reformative, encouraging wider use.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+        <p>However, the decisive reason prisons replaced older penalties was the simultaneous collapse of both the Bloody Code and convict transportation. By 1810, the Bloody Code’s 222 capital offences were failing as sympathetic juries acquitted thieves and rowdy 50,000-strong crowds mocked public hangings, prompting Peel’s 1820s repeals and the 1868 end of public execution. Equally, after transporting over 160,000 convicts to Australia from 1787, Australian settler protests and the 1851 gold rush ended transportation by 1868, leaving domestic imprisonment as Britain’s sole serious non-capital penalty.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+        <p>Furthermore, central government investment—driven increasingly by harsh deterrence rather than Fry’s gentle ethos—actually built and ran Victorian prisons. In 1842 the state opened Joshua Jebb’s 520-cell Pentonville &quot;Model Prison&quot; (copied by ninety jails) under the solitary Separate System, where cloth masks and isolation triggered twenty-two breakdowns and suicides. Then the 1865 Prisons Act and 1877 nationalisation saw Sir Edmund Du Cane reject Fry’s gentleness for the Silent System’s &quot;hard labour, hard fare, and a hard board&quot; using treadwheels, cranks, and oakum-picking. Consequently, state-funded deterrence rather than humanitarian reform shaped the nineteenth-century prison system.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, while Howard and Fry cleaned up corrupt gaols and influenced Peel’s 1823 Act, they were not the main reason prisons became Britain’s dominant punishment. Judging by long-term causes and post-1865 practice, the failure of hangings and transportation forced the state to construct a harsh national prison network.</p>
+      </div>
         </div>
       </div>
 
@@ -1468,7 +1672,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major difference was how convicts were managed on arrival and why each system ended. In early modern transportation (c1615–1776) to North America (c1615–1776), roughly 50,000 to 80,000 convicts were sold by private captains as indentured labourers on Virginia and Maryland tobacco plantations until the 1776 War of American Independence closed those colonies. In contrast, transportation to Australia (1787–1868) shipped over 160,000 convicts from river hulks to state-built penal settlements like New South Wales, ending in 1868 after settler protests, the 1851 gold rush, and new prisons like Pentonville.</p>
+          <p class="wagoll-single-p">One major difference was how convicts were managed on arrival and why each system ended. In early modern transportation (c1615–1776) to North America (c1615–1776), roughly 50,000 to 80,000 convicts were sold by private captains as indentured labourers on Virginia and Maryland tobacco plantations until the 1776 War of American Independence closed those colonies. In contrast, transportation to Australia (1787–1868) shipped over 160,000 convicts from river hulks to state-built penal settlements like New South Wales, ending in 1868 after settler protests, the 1851 gold rush, and new prisons like Pentonville.</p>
         </div>
       </div>
     </div>
@@ -1702,9 +1906,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing how factors interacted, integrating precise own knowledge beyond the two stimulus points.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, rapid advances in transport and computer technology forced Parliament to define entirely new statutory offences to protect public safety and property. As millions of petrol cars crowded British roads and annual fatalities topped 7,000, the 1934 Road Traffic Act introduced compulsory driving tests and a 30 mph urban speed limit, followed by mandatory MOTs, insurance, the 1967 Road Safety Act’s roadside breathalyser against drink-driving, and bans on hand-held mobile phones. Similarly, home internet access since the 1990s compelled lawmakers to criminalise computer hacking, phishing fraud, and digital copyright theft. Therefore, new transport and digital technologies repeatedly forced Parliament to define fresh statutory offences to protect public safety and property.</p>
-<p style="margin: 0 0 8px 0;">Second, Britain’s growth into a multicultural, more equal society prompted new race and hate-crime legislation to protect minority citizens. Following Commonwealth migration and civil-rights campaigning, Parliament passed the 1965 and 1968 Race Relations Acts making racial discrimination in housing, jobs, and public services unlawful. Public outrage over racist violence later produced the 2005 Criminal Justice Act—requiring courts to impose harsher sentences for hate crimes targeting race, religion, or sexuality—and the 2006 Racial and Religious Hatred Act. As a result, Britain’s shift toward racial equality directly expanded legal definitions of hate crime.</p>
-<p style="margin: 0 0 8px 0;">Finally, evolving twentieth-century attitudes toward public health and private morality both created drug offences and decriminalised formerly illegal acts. Rising alarm over youth addiction led to the 1971 Misuse of Drugs Act, criminalising possession and supply across Class A, B, and C substances. Conversely, more liberal attitudes toward adult privacy and women’s rights led MPs in 1967 to pass the Sexual Offences Act (decriminalising private homosexual acts for men over twenty-one) and the Abortion Act, proving shifting social values continually redrew legal boundaries.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>First, rapid advances in transport and computer technology forced Parliament to define entirely new statutory offences to protect public safety and property. As millions of petrol cars crowded British roads and annual fatalities topped 7,000, the 1934 Road Traffic Act introduced compulsory driving tests and a 30 mph urban speed limit, followed by mandatory MOTs, insurance, the 1967 Road Safety Act’s roadside breathalyser against drink-driving, and bans on hand-held mobile phones. Similarly, home internet access since the 1990s compelled lawmakers to criminalise computer hacking, phishing fraud, and digital copyright theft. Therefore, new transport and digital technologies repeatedly forced Parliament to define fresh statutory offences to protect public safety and property.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Second, Britain’s growth into a multicultural, more equal society prompted new race and hate-crime legislation to protect minority citizens. Following Commonwealth migration and civil-rights campaigning, Parliament passed the 1965 and 1968 Race Relations Acts making racial discrimination in housing, jobs, and public services unlawful. Public outrage over racist violence later produced the 2005 Criminal Justice Act—requiring courts to impose harsher sentences for hate crimes targeting race, religion, or sexuality—and the 2006 Racial and Religious Hatred Act. As a result, Britain’s shift toward racial equality directly expanded legal definitions of hate crime.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, evolving twentieth-century attitudes toward public health and private morality both created drug offences and decriminalised formerly illegal acts. Rising alarm over youth addiction led to the 1971 Misuse of Drugs Act, criminalising possession and supply across Class A, B, and C substances. Conversely, more liberal attitudes toward adult privacy and women’s rights led MPs in 1967 to pass the Sexual Offences Act (decriminalising private homosexual acts for men over twenty-one) and the Abortion Act, proving shifting social values continually redrew legal boundaries.</p>
+      </div>
         </div>
       </div>
 
@@ -1719,7 +1935,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One clear similarity is that in both periods high government import taxes encouraged criminals to smuggle everyday taxable goods that many ordinary buyers viewed as a minor &quot;social crime&quot;. In eighteenth-century Britain, duties of over 100% on tea and brandy led gangs like the Hawkhurst Gang to land contraband along coasts for willing villagers and gentry. Similarly, in modern Britain since 1900, organised gangs smuggle millions of untaxed cigarettes and alcohol inside lorries and shipping containers to dodge high excise duty, and many customers still buy cheap contraband tobacco without seeing it as morally wrong.</p>
+          <p class="wagoll-single-p">One clear similarity is that in both periods high government import taxes encouraged criminals to smuggle everyday taxable goods that many ordinary buyers viewed as a minor &quot;social crime&quot;. In eighteenth-century Britain, duties of over 100% on tea and brandy led gangs like the Hawkhurst Gang to land contraband along coasts for willing villagers and gentry. Similarly, in modern Britain since 1900, organised gangs smuggle millions of untaxed cigarettes and alcohol inside lorries and shipping containers to dodge high excise duty, and many customers still buy cheap contraband tobacco without seeing it as morally wrong.</p>
         </div>
       </div>
     </div>
@@ -1795,7 +2011,31 @@
        &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High performance with specialist historical terminology (4m).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;Science and technology transformed modern British policing, turning invisible genetic traces and nationwide digital databases into decisive investigative tools. Judging by both speed of response and courtroom proof, I largely agree that science and technology was the single most important factor, even though specialist police squads and community prevention remained vital partners.&lt;/p&gt;&lt;p&gt;In strong support of the statement, forensic science and digital communications revolutionised detection and response speed. In 1901 Scotland Yard’s Fingerprint Branch replaced guesswork with unique ridge matching, surpassed in 1984 when Sir Alec Jeffreys discovered DNA profiling at Leicester University—clearing an innocent teenager, convicting Colin Pitchfork in 1988, and launching the 1995 National DNA Database. Equally, 1930s radio patrol cars and the 1937 999 system cut emergency response times to minutes, while the 1974 Police National Computer, CCTV, motorway ANPR scanners, and 1967 breathalysers tracked offenders nationwide. Therefore, science and technology directly transformed police accuracy and speed.&lt;/p&gt;&lt;p&gt;However, scientific tools could only convict complex offenders alongside increasing police specialisation and wider recruitment. Recruiting women officers from 1919 enabled sensitive investigations of assaults on women and children. Moreover, modern threats required expert squads: Fraud and Cybercrime units trace online fraudsters, Armed Response and Dog units handle lethal weapons, and Special Branch alongside the National Crime Agency dismantle terror cells and trafficking rings. Even in the 1988 Pitchfork inquiry, DNA only caught the killer after detectives followed a human tip-off that he paid a colleague to fake his blood test. Consequently, technology still relied on skilled specialist detectives to secure convictions.&lt;/p&gt;&lt;p&gt;Moreover, community prevention stopped millions of offences before forensic tests were needed. Launched at Mollington in 1982, Neighbourhood Watch promoted property marking and local vigilance—though membership lagged in inner cities, prompting salaried PCSOs in 2002 to restore visible foot patrols lost to fast patrol cars. Similarly, electronic car immobilisers, home deadlocks, and school mentorship under Prevent deterred offences early. Thus, community partnerships prevented crimes without relying solely on laboratory technology.&lt;/p&gt;&lt;p&gt;In conclusion, I largely agree that science and technology was the most important factor in improving modern law enforcement. Judging by scale and courtroom impact, DNA profiling, the 1974 PNC, ANPR, and 999 systems achieved investigative reach unimaginable in 1900—while creating the very cyber and forensic specialists who used them.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+        <p>Science and technology transformed modern British policing, turning invisible genetic traces and nationwide digital databases into decisive investigative tools. Judging by both speed of response and courtroom proof, I largely agree that science and technology was the single most important factor, even though specialist police squads and community prevention remained vital partners.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+        <p>In strong support of the statement, forensic science and digital communications revolutionised detection and response speed. In 1901 Scotland Yard’s Fingerprint Branch replaced guesswork with unique ridge matching, surpassed in 1984 when Sir Alec Jeffreys discovered DNA profiling at Leicester University—clearing an innocent teenager, convicting Colin Pitchfork in 1988, and launching the 1995 National DNA Database. Equally, 1930s radio patrol cars and the 1937 999 system cut emergency response times to minutes, while the 1974 Police National Computer, CCTV, motorway ANPR scanners, and 1967 breathalysers tracked offenders nationwide. Therefore, science and technology directly transformed police accuracy and speed.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+        <p>However, scientific tools could only convict complex offenders alongside increasing police specialisation and wider recruitment. Recruiting women officers from 1919 enabled sensitive investigations of assaults on women and children. Moreover, modern threats required expert squads: Fraud and Cybercrime units trace online fraudsters, Armed Response and Dog units handle lethal weapons, and Special Branch alongside the National Crime Agency dismantle terror cells and trafficking rings. Even in the 1988 Pitchfork inquiry, DNA only caught the killer after detectives followed a human tip-off that he paid a colleague to fake his blood test. Consequently, technology still relied on skilled specialist detectives to secure convictions.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+        <p>Moreover, community prevention stopped millions of offences before forensic tests were needed. Launched at Mollington in 1982, Neighbourhood Watch promoted property marking and local vigilance—though membership lagged in inner cities, prompting salaried PCSOs in 2002 to restore visible foot patrols lost to fast patrol cars. Similarly, electronic car immobilisers, home deadlocks, and school mentorship under Prevent deterred offences early. Thus, community partnerships prevented crimes without relying solely on laboratory technology.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, I largely agree that science and technology was the most important factor in improving modern law enforcement. Judging by scale and courtroom impact, DNA profiling, the 1974 PNC, ANPR, and 999 systems achieved investigative reach unimaginable in 1900—while creating the very cyber and forensic specialists who used them.</p>
+      </div>
         </div>
       </div>
 
@@ -1808,7 +2048,21 @@
         <div class="clue-box"><strong>Edexcel Paper 1 Q4 Causation Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m) Simple statements &bull; Level 2 (4–6m) Descriptive causation &bull; Level 3 (7–9m) Explained reasons &bull; <strong>Level 4 (10–12m) Sustained multi-factor causal explanation with own knowledge beyond stimulus.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;First, police methods of catching criminals changed rapidly after 1900 because breakthroughs in forensic science gave detectives reliable courtroom proof without eyewitnesses. In 1901, Scotland Yard established the Metropolitan Fingerprint Branch using unique skin ridges, soon adding blood-type testing, firearm ballistics, and microscopic fibre analysis. Most decisively, in September 1984 Sir Alec Jeffreys at Leicester University discovered DNA profiling from tiny traces of blood, saliva, or hair—clearing an innocent teenager, convicting murderer Colin Pitchfork in 1988, and creating the 1995 National DNA Database. Therefore, forensic breakthroughs rapidly transformed police detection into scientific identification.&lt;/p&gt;&lt;p&gt;Second, revolutions in vehicles, communications, and computing dramatically speeded up police response and nationwide tracking. From the 1930s, motorised patrol cars, motorbikes, two-way radios, and London’s 1937 999 emergency call system let officers reach emergencies within minutes. Opened in 1974, the Police National Computer (PNC) gave patrols instant access to millions of criminal records and stolen vehicles, reinforced today by town-centre CCTV and motorway ANPR scanners. Consequently, faster transport and digital databases rapidly changed how police caught criminals and prevented crime.&lt;/p&gt;&lt;p&gt;Finally, complex modern offences and rising property crime forced forces to combine specialist units with proactive community prevention. Forces recruited women officers from 1919 and formed Fraud, Cybercrime, Armed Response, Special Branch, and National Crime Agency (NCA) squads. Simultaneously, authorities launched Neighbourhood Watch at Mollington in 1982, salaried PCSOs in 2002, electronic car immobilisers, and the Prevent programme with local schools to stop offences early. As a result, modern threats pushed police methods toward specialist detection and active crime prevention.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>First, police methods of catching criminals changed rapidly after 1900 because breakthroughs in forensic science gave detectives reliable courtroom proof without eyewitnesses. In 1901, Scotland Yard established the Metropolitan Fingerprint Branch using unique skin ridges, soon adding blood-type testing, firearm ballistics, and microscopic fibre analysis. Most decisively, in September 1984 Sir Alec Jeffreys at Leicester University discovered DNA profiling from tiny traces of blood, saliva, or hair—clearing an innocent teenager, convicting murderer Colin Pitchfork in 1988, and creating the 1995 National DNA Database. Therefore, forensic breakthroughs rapidly transformed police detection into scientific identification.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Second, revolutions in vehicles, communications, and computing dramatically speeded up police response and nationwide tracking. From the 1930s, motorised patrol cars, motorbikes, two-way radios, and London’s 1937 999 emergency call system let officers reach emergencies within minutes. Opened in 1974, the Police National Computer (PNC) gave patrols instant access to millions of criminal records and stolen vehicles, reinforced today by town-centre CCTV and motorway ANPR scanners. Consequently, faster transport and digital databases rapidly changed how police caught criminals and prevented crime.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, complex modern offences and rising property crime forced forces to combine specialist units with proactive community prevention. Forces recruited women officers from 1919 and formed Fraud, Cybercrime, Armed Response, Special Branch, and National Crime Agency (NCA) squads. Simultaneously, authorities launched Neighbourhood Watch at Mollington in 1982, salaried PCSOs in 2002, electronic car immobilisers, and the Prevent programme with local schools to stop offences early. As a result, modern threats pushed police methods toward specialist detection and active crime prevention.</p>
+      </div>
         </div>
       </div>
     </div>
@@ -1883,7 +2137,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing how factors interacted, integrating precise own knowledge beyond the two stimulus points.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;First, authorities treated conscientious objectors less harshly in the Second World War because politicians were ashamed of the cruel prison deaths caused in 1916–18. Under the March 1916 Military Service Act, roughly 1,500 absolutists were locked in solitary silence or forced into granite-quarry hard labour at Dartmoor and Dyce, leaving seventy-three dead and others stripped of the vote until 1926. Post-war accounts by Quakers like Stephen Hobhouse and Prison Commissioner Alexander Paterson convinced ministers that harsh imprisonment was morally wrong and ineffective. Therefore, learning from First World War brutality directly led authorities to treat objectors less harshly.&lt;/p&gt;&lt;p&gt;Second, in April 1939 the government redesigned the tribunal system so conscientious objectors faced impartial civilian judges rather than military officers. In 1916–18, pro-army tribunals dismissed moral objections as cowardice and gave unconditional exemption to barely 400 out of 16,000 applicants. By contrast, Second World War civilian tribunals banned military representatives completely, granting full or conditional exemption to nearly three-quarters of over 59,000 male and female applicants and using prison strictly as a last resort. Consequently, fairer civilian tribunals directly ensured objectors were treated less harshly in 1939–45.&lt;/p&gt;&lt;p&gt;Finally, fighting Nazi dictatorship and facing severe Home Front labour shortages made constructive war work far more sensible than jail. Ministers argued that respecting freedom of conscience contrasted British liberty with Nazi tyranny, while conditional exemptions placed objectors into vital farm work, hospitals, Blitz civil defence, ambulance crews, and bomb disposal. As a result, wartime labour needs and democratic values ensured conscientious objectors were treated less harshly by authorities.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>First, authorities treated conscientious objectors less harshly in the Second World War because politicians were ashamed of the cruel prison deaths caused in 1916–18. Under the March 1916 Military Service Act, roughly 1,500 absolutists were locked in solitary silence or forced into granite-quarry hard labour at Dartmoor and Dyce, leaving seventy-three dead and others stripped of the vote until 1926. Post-war accounts by Quakers like Stephen Hobhouse and Prison Commissioner Alexander Paterson convinced ministers that harsh imprisonment was morally wrong and ineffective. Therefore, learning from First World War brutality directly led authorities to treat objectors less harshly.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Second, in April 1939 the government redesigned the tribunal system so conscientious objectors faced impartial civilian judges rather than military officers. In 1916–18, pro-army tribunals dismissed moral objections as cowardice and gave unconditional exemption to barely 400 out of 16,000 applicants. By contrast, Second World War civilian tribunals banned military representatives completely, granting full or conditional exemption to nearly three-quarters of over 59,000 male and female applicants and using prison strictly as a last resort. Consequently, fairer civilian tribunals directly ensured objectors were treated less harshly in 1939–45.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, fighting Nazi dictatorship and facing severe Home Front labour shortages made constructive war work far more sensible than jail. Ministers argued that respecting freedom of conscience contrasted British liberty with Nazi tyranny, while conditional exemptions placed objectors into vital farm work, hospitals, Blitz civil defence, ambulance crews, and bomb disposal. As a result, wartime labour needs and democratic values ensured conscientious objectors were treated less harshly by authorities.</p>
+      </div>
         </div>
       </div>
 
@@ -1898,7 +2166,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major difference was that late nineteenth-century prisons enforced harsh physical deterrence, whereas twentieth-century prisons prioritised rehabilitation and preparation for work. Under the 1865 Prisons Act in late nineteenth-century Britain, inmates endured the Silent System’s &quot;hard labour, hard fare, and a hard board&quot;, climbing pointless treadwheels or picking oakum in strict silence. In contrast, twentieth-century reforms led by Commissioner Alexander Paterson abolished hard labour and prison flogging by 1948 and opened unlocked open prisons from 1933 (such as New Hall Camp and Ford Open Prison) alongside separate Borstals (1902) to educate offenders.</p>
+          <p class="wagoll-single-p">One major difference was that late nineteenth-century prisons enforced harsh physical deterrence, whereas twentieth-century prisons prioritised rehabilitation and preparation for work. Under the 1865 Prisons Act in late nineteenth-century Britain, inmates endured the Silent System’s &quot;hard labour, hard fare, and a hard board&quot;, climbing pointless treadwheels or picking oakum in strict silence. In contrast, twentieth-century reforms led by Commissioner Alexander Paterson abolished hard labour and prison flogging by 1948 and opened unlocked open prisons from 1933 (such as New Hall Camp and Ford Open Prison) alongside separate Borstals (1902) to educate offenders.</p>
         </div>
       </div>
     </div>
@@ -1974,7 +2242,31 @@
        &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High performance with specialist historical terminology (4m).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;The hanging of nineteen-year-old Derek Bentley at Wandsworth in January 1953 was an unforgettable shock that exposed the cruelty of mandatory death sentences and turned over 200 MPs against the Home Secretary’s reprieve system. Nevertheless, judging by how long executions continued afterwards and what finally secured the 1965 vote, I disagree that Bentley’s case alone was the main reason: abolition depended on cumulative 1950s scandals, the failed 1957 Homicide Act, and changing liberal attitudes led by Sydney Silverman.&lt;/p&gt;&lt;p&gt;In support of the statement, the Derek Bentley case dramatised the injustice of capital murder law vividly. On 2 November 1952, Bentley—who had epilepsy, severe learning difficulties, and a mental age of ten—was unarmed and already under arrest on a Croydon roof when sixteen-year-old Christopher Craig shot PC Sidney Miles after the disputed words, &quot;Let him have it, Chris&quot;. Because the 1933 Act barred hanging under-eighteens, gunman Craig was imprisoned while unarmed Bentley died under joint enterprise on 28 January 1953 despite the jury’s mercy plea and a 200-MP motion, exposing reprieves as a cruel lottery.&lt;/p&gt;&lt;p&gt;However, Bentley’s execution cannot be the sole main reason because hangings continued for eleven more years while two other 1950s cases and the failed 1957 Homicide Act destroyed faith in the gallows. Months after Bentley died, John Christie’s arrest at 10 Rillington Place proved Timothy Evans—hanged in 1950—had been completely innocent, proving hanging risked irreversible mistakes. Then in 1955, hanging abused mother Ruth Ellis shocked fifty thousand petitioners. Crucially, the compromise 1957 Homicide Act still kept hanging for five categories including killing a police officer, until absurd anomalies between panic shooting and cold-blooded poisoning discredited the law completely.&lt;/p&gt;&lt;p&gt;Above all, the decisive long-term driver was changing parliamentary values toward human rights and rehabilitation, steered by Labour MP Sydney Silverman. Building on age limits in 1908 and 1933, post-war MPs increasingly viewed execution as barbaric and ineffective at deterring murder. Tellingly, when Silverman’s 1965 Murder (Abolition of Death Penalty) Act passed on a free vote—made permanent in 1969 and completed in 1998—opinion polls still showed over sixty percent of voters backed hanging, proving principled MPs delivered legal change.&lt;/p&gt;&lt;p&gt;In conclusion, the Derek Bentley case was a vital emotional spark, yet because Parliament kept hanging until 1965, cumulative 1950s miscarriages, the broken 1957 Act, and changing liberal attitudes among MPs led by Sydney Silverman were the main reason abolition passed.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+        <p>The hanging of nineteen-year-old Derek Bentley at Wandsworth in January 1953 was an unforgettable shock that exposed the cruelty of mandatory death sentences and turned over 200 MPs against the Home Secretary’s reprieve system. Nevertheless, judging by how long executions continued afterwards and what finally secured the 1965 vote, I disagree that Bentley’s case alone was the main reason: abolition depended on cumulative 1950s scandals, the failed 1957 Homicide Act, and changing liberal attitudes led by Sydney Silverman.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+        <p>In support of the statement, the Derek Bentley case dramatised the injustice of capital murder law vividly. On 2 November 1952, Bentley—who had epilepsy, severe learning difficulties, and a mental age of ten—was unarmed and already under arrest on a Croydon roof when sixteen-year-old Christopher Craig shot PC Sidney Miles after the disputed words, &quot;Let him have it, Chris&quot;. Because the 1933 Act barred hanging under-eighteens, gunman Craig was imprisoned while unarmed Bentley died under joint enterprise on 28 January 1953 despite the jury’s mercy plea and a 200-MP motion, exposing reprieves as a cruel lottery.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+        <p>However, Bentley’s execution cannot be the sole main reason because hangings continued for eleven more years while two other 1950s cases and the failed 1957 Homicide Act destroyed faith in the gallows. Months after Bentley died, John Christie’s arrest at 10 Rillington Place proved Timothy Evans—hanged in 1950—had been completely innocent, proving hanging risked irreversible mistakes. Then in 1955, hanging abused mother Ruth Ellis shocked fifty thousand petitioners. Crucially, the compromise 1957 Homicide Act still kept hanging for five categories including killing a police officer, until absurd anomalies between panic shooting and cold-blooded poisoning discredited the law completely.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+        <p>Above all, the decisive long-term driver was changing parliamentary values toward human rights and rehabilitation, steered by Labour MP Sydney Silverman. Building on age limits in 1908 and 1933, post-war MPs increasingly viewed execution as barbaric and ineffective at deterring murder. Tellingly, when Silverman’s 1965 Murder (Abolition of Death Penalty) Act passed on a free vote—made permanent in 1969 and completed in 1998—opinion polls still showed over sixty percent of voters backed hanging, proving principled MPs delivered legal change.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, the Derek Bentley case was a vital emotional spark, yet because Parliament kept hanging until 1965, cumulative 1950s miscarriages, the broken 1957 Act, and changing liberal attitudes among MPs led by Sydney Silverman were the main reason abolition passed.</p>
+      </div>
         </div>
       </div>
 
@@ -1987,9 +2279,21 @@
         <div class="clue-box"><strong>Edexcel Paper 1 Q4 Causation Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m) Simple statements &bull; Level 2 (4–6m) Descriptive causation &bull; Level 3 (7–9m) Explained reasons &bull; <strong>Level 4 (10–12m) Sustained multi-factor causal explanation with own knowledge beyond stimulus.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, three deeply controversial 1950s executions shattered confidence that mandatory hanging was either safe or morally fair. In January 1953, unarmed nineteen-year-old Derek Bentley—who had epilepsy and a mental age of ten—was hanged at Wandsworth under joint enterprise despite a jury mercy plea, while sixteen-year-old gunman Christopher Craig lived, prompting 200 MPs to protest the Home Secretary’s reprieve &quot;lottery&quot;. That same year, serial killer John Christie’s arrest proved Timothy Evans (hanged in 1950) had been completely innocent, while the 1955 hanging of abused mother Ruth Ellis horrified newspapers and moderates. Therefore, these three shocking cases severely undermined parliamentary and public confidence in capital punishment.</p>
-<p style="margin: 0 0 8px 0;">Second, the failure of the government’s compromise 1957 Homicide Act convinced undecided MPs that capital punishment could not be fixed by half-measures. Hoping to save hanging, the 1957 Act introduced diminished responsibility and limited executions to five categories of capital murder, including shooting or killing a police officer. Instead, this produced indefensible legal anomalies—hanging someone who shot a victim in panic while sparing a cold-blooded poisoner—proving total abolition was the only coherent reform.</p>
-<p style="margin: 0 0 8px 0;">Finally, changing post-war liberal attitudes toward human rights and rehabilitation empowered parliamentary reformers led by Labour MP Sydney Silverman. Influenced by post-1945 human-rights values and statistics showing abolitionist countries suffered zero murder surge, cross-party MPs grew willing to lead rather than follow punitive opinion polls. Following Labour’s 1964 election victory, the government granted parliamentary time for Silverman’s Private Member’s Bill, passing the 1965 Murder (Abolition of Death Penalty) Act on a free vote (made permanent in 1969). Consequently, changing parliamentary values and Silverman’s persistence directly translated moral opposition into abolition in 1965.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>First, three deeply controversial 1950s executions shattered confidence that mandatory hanging was either safe or morally fair. In January 1953, unarmed nineteen-year-old Derek Bentley—who had epilepsy and a mental age of ten—was hanged at Wandsworth under joint enterprise despite a jury mercy plea, while sixteen-year-old gunman Christopher Craig lived, prompting 200 MPs to protest the Home Secretary’s reprieve &quot;lottery&quot;. That same year, serial killer John Christie’s arrest proved Timothy Evans (hanged in 1950) had been completely innocent, while the 1955 hanging of abused mother Ruth Ellis horrified newspapers and moderates. Therefore, these three shocking cases severely undermined parliamentary and public confidence in capital punishment.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Second, the failure of the government’s compromise 1957 Homicide Act convinced undecided MPs that capital punishment could not be fixed by half-measures. Hoping to save hanging, the 1957 Act introduced diminished responsibility and limited executions to five categories of capital murder, including shooting or killing a police officer. Instead, this produced indefensible legal anomalies—hanging someone who shot a victim in panic while sparing a cold-blooded poisoner—proving total abolition was the only coherent reform.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, changing post-war liberal attitudes toward human rights and rehabilitation empowered parliamentary reformers led by Labour MP Sydney Silverman. Influenced by post-1945 human-rights values and statistics showing abolitionist countries suffered zero murder surge, cross-party MPs grew willing to lead rather than follow punitive opinion polls. Following Labour’s 1964 election victory, the government granted parliamentary time for Silverman’s Private Member’s Bill, passing the 1965 Murder (Abolition of Death Penalty) Act on a free vote (made permanent in 1969). Consequently, changing parliamentary values and Silverman’s persistence directly translated moral opposition into abolition in 1965.</p>
+      </div>
         </div>
       </div>
     </div>
@@ -2223,7 +2527,16 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;&lt;strong&gt;Source A&lt;/strong&gt; is very useful for an enquiry into Whitechapel housing and poverty because its street-by-street colour coding maps exactly where extreme deprivation clustered. Behind red-shaded shops on Whitechapel High Street and Commercial Street lie solid black blocks covering Flower and Dean Street and Dorset Street, labelled &quot;lowest class: vicious, semi-criminal&quot;. From my own knowledge, Charles Booth’s 1886–89 survey proved 35.7% of East Londoners lived in poverty inside subdivided rookeries where desperate lodgers turned to petty theft or prostitution for 4d bed money. Compiled in 1889 from School Board visitor notebooks and police reports to measure poverty scientifically, Source A reliably shows street distribution—although an overhead map cannot reveal indoor damp, and Booth’s label &quot;vicious&quot; reflects Victorian middle-class prejudice.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source B&lt;/strong&gt; is equally useful because it captures the indoor sanitary squalor missing from Booth’s map. Medical Officer Dr John Liddle records &quot;seven or eight persons&quot; eating, working, and sleeping in one damp &quot;ten feet square&quot; room off Flower and Dean Street, sharing a twenty-minute daily standpipe and &quot;overflowing privies&quot;. This matches contextual knowledge of typhoid-ridden rookeries before demolitions under the 1875 Artisans’ Dwellings Act produced the 1881 Peabody Estate, whose 3s–6s rents remained too costly for casual hawkers. As an official 1881 report to the Whitechapel Board of Works, Liddle’s measurements are authoritative, even if he highlighted the worst condemned courts to persuade ratepayers to fund clearance.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+        <p><strong>Source A</strong> is very useful for an enquiry into Whitechapel housing and poverty because its street-by-street colour coding maps exactly where extreme deprivation clustered. Behind red-shaded shops on Whitechapel High Street and Commercial Street lie solid black blocks covering Flower and Dean Street and Dorset Street, labelled &quot;lowest class: vicious, semi-criminal&quot;. From my own knowledge, Charles Booth’s 1886–89 survey proved 35.7% of East Londoners lived in poverty inside subdivided rookeries where desperate lodgers turned to petty theft or prostitution for 4d bed money. Compiled in 1889 from School Board visitor notebooks and police reports to measure poverty scientifically, Source A reliably shows street distribution—although an overhead map cannot reveal indoor damp, and Booth’s label &quot;vicious&quot; reflects Victorian middle-class prejudice.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+        <p><strong>Source B</strong> is equally useful because it captures the indoor sanitary squalor missing from Booth’s map. Medical Officer Dr John Liddle records &quot;seven or eight persons&quot; eating, working, and sleeping in one damp &quot;ten feet square&quot; room off Flower and Dean Street, sharing a twenty-minute daily standpipe and &quot;overflowing privies&quot;. This matches contextual knowledge of typhoid-ridden rookeries before demolitions under the 1875 Artisans’ Dwellings Act produced the 1881 Peabody Estate, whose 3s–6s rents remained too costly for casual hawkers. As an official 1881 report to the Whitechapel Board of Works, Liddle’s measurements are authoritative, even if he highlighted the worst condemned courts to persuade ratepayers to fund clearance.</p>
+      </div>
         </div>
       </div>
 
@@ -2232,17 +2545,17 @@
           <span>Page 6 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
           <span class="tariff-chip">1m Valid Feature + 1m Supporting Detail (each)</span>
         </div>
-        <div class="stem-line">Describe two features of housing and poor relief in Whitechapel, c1870–c1900: (a) Describe one feature of the Peabody Estate. [2 marks] (b) Describe one feature of the Whitechapel workhouses. [2 marks] (c) Describe one feature of sweated trades (such as tailoring or matchbox making) in Whitechapel. [2 marks]</div>
+        <div class="stem-line">1 (a) Describe one feature of the Peabody Estate in Whitechapel. [2 marks] (b) Describe one feature of the Whitechapel workhouses. [2 marks] (c) Describe one feature of sweated trades (such as tailoring or matchbox making) in Whitechapel. [2 marks]</div>
         <div class="model-box">
           
       <div class="wagoll-label" style="">Part (a) — The 1881 Peabody Estate (Royal Mint Street) (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of the Peabody Estate was that it opened in 1881 on cleared slum land off Royal Mint Street under the 1875 Artisans’ Dwellings Act, providing 286 sanitary flats across eleven brick blocks with flushing toilets and shared laundries. However, weekly rents of 3s to 6s paid in advance were too expensive for Whitechapel’s poorest casual labourers.</p>
+      <p class="wagoll-single-p">One feature of the Peabody Estate was that it opened in 1881 on cleared slum land off Royal Mint Street under the 1875 Artisans’ Dwellings Act, providing 286 sanitary flats across eleven brick blocks with flushing toilets and shared laundries. However, weekly rents of 3s to 6s paid in advance were too expensive for Whitechapel’s poorest casual labourers.</p>
 
       <div class="wagoll-label" style="margin-top: 8px;">Part (b) — Whitechapel Workhouses &amp; Casual Wards (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of the Whitechapel workhouses (at South Grove and Baker’s Row casual wards) was that conditions were deliberately harsh to deter able-bodied paupers. Husbands, wives, and children were split into separate dormitories, forced to wear uniforms, and made to pick tarred oakum rope or break stones for a plank bed and gruel.</p>
+      <p class="wagoll-single-p">One feature of the Whitechapel workhouses (at South Grove and Baker’s Row casual wards) was that conditions were deliberately harsh to deter able-bodied paupers. Husbands, wives, and children were split into separate dormitories, forced to wear uniforms, and made to pick tarred oakum rope or break stones for a plank bed and gruel.</p>
 
       <div class="wagoll-label" style="margin-top: 8px;">Part (c) — Sweated Trades in Whitechapel (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of sweated trades in Whitechapel was long piecework hours in cramped garrets for starvation wages—for instance, women and children pasted matchboxes for 14–17 hours a day for around 2¼d per gross while supplying their own paste.</p>
+      <p class="wagoll-single-p">One feature of sweated trades in Whitechapel was long piecework hours in cramped garrets for starvation wages—for instance, women and children pasted matchboxes for 14–17 hours a day for around 2¼d per gross while supplying their own paste.</p>
         </div>
       </div>
 
@@ -2351,7 +2664,16 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;&lt;strong&gt;Source A&lt;/strong&gt; is very useful for an enquiry into Whitechapel’s common lodging houses because it provides unstaged visual proof of Dorset Street, notorious as &quot;the worst street in London&quot;. The photograph shows tall, packed brick lodging houses lining a narrow cobbled street, with women and infants sitting on the pavement outside dark, cramped rooms. From my own knowledge, over 200 common lodging houses across Dorset Street and Flower and Dean Street held around 8,500 beds—nearly a quarter of Whitechapel’s population. Taken c1900 for Jack London’s East End study before demolition, the photograph records the claustrophobic exterior accurately, though a daytime street shot cannot capture indoor 4d dormitories or midnight anonymity.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source B&lt;/strong&gt; is equally useful because it takes us inside a lodging house in September 1888. Hugh Edward Hoare describes the &quot;deputy&quot; collecting &quot;fourpence for the night’s lodging&quot; at a recessed window, twenty people crowded round a kitchen fire, 8d couple beds upstairs, and rapid turnover where &quot;few stay above two nights together, nor does any man ask his neighbour’s true name&quot;. This confirms contextual knowledge of how lodging houses created a fluctuating population with zero community ties, letting suspects slip past H Division police. Written by a philanthropist who ran a Whitechapel lodging house to inform National Review readers, Hoare possessed genuine insider knowledge—even if his managed house avoided the worst filth and 2d hangover ropes of unlicensed dens.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+        <p><strong>Source A</strong> is very useful for an enquiry into Whitechapel’s common lodging houses because it provides unstaged visual proof of Dorset Street, notorious as &quot;the worst street in London&quot;. The photograph shows tall, packed brick lodging houses lining a narrow cobbled street, with women and infants sitting on the pavement outside dark, cramped rooms. From my own knowledge, over 200 common lodging houses across Dorset Street and Flower and Dean Street held around 8,500 beds—nearly a quarter of Whitechapel’s population. Taken c1900 for Jack London’s East End study before demolition, the photograph records the claustrophobic exterior accurately, though a daytime street shot cannot capture indoor 4d dormitories or midnight anonymity.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+        <p><strong>Source B</strong> is equally useful because it takes us inside a lodging house in September 1888. Hugh Edward Hoare describes the &quot;deputy&quot; collecting &quot;fourpence for the night’s lodging&quot; at a recessed window, twenty people crowded round a kitchen fire, 8d couple beds upstairs, and rapid turnover where &quot;few stay above two nights together, nor does any man ask his neighbour’s true name&quot;. This confirms contextual knowledge of how lodging houses created a fluctuating population with zero community ties, letting suspects slip past H Division police. Written by a philanthropist who ran a Whitechapel lodging house to inform National Review readers, Hoare possessed genuine insider knowledge—even if his managed house avoided the worst filth and 2d hangover ropes of unlicensed dens.</p>
+      </div>
         </div>
       </div>
 
@@ -2360,17 +2682,17 @@
           <span>Page 10 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
           <span class="tariff-chip">1m Valid Feature + 1m Supporting Detail (each)</span>
         </div>
-        <div class="stem-line">Describe two features of Whitechapel’s population and accommodation, c1870–c1900: (a) Describe one feature of common lodging houses in Whitechapel. [2 marks] (b) Describe one feature of Jewish migration to Whitechapel during the 1880s. [2 marks] (c) Describe one feature of the settlement of migrants from Ireland and political tensions in Whitechapel, c1870–c1900. [2 marks]</div>
+        <div class="stem-line">1 (a) Describe one feature of common lodging houses in Whitechapel. [2 marks] (b) Describe one feature of Jewish migration to Whitechapel during the 1880s. [2 marks] (c) Describe one feature of the settlement of migrants from Ireland and political tensions in Whitechapel, c1870–c1900. [2 marks]</div>
         <div class="model-box">
           
       <div class="wagoll-label" style="">Part (a) — Common Lodging Houses (&quot;Doss-Houses&quot;) (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of Whitechapel’s common lodging houses was that over 200 houses provided around 8,500 nightly beds at 4d for a single bed, 8d for a double, or 2d over a stretched rope. Because temporary lodgers paid cash nightly under nicknames, they created a fluctuating population without ties to the community.</p>
+      <p class="wagoll-single-p">One feature of Whitechapel’s common lodging houses was that over 200 houses provided around 8,500 nightly beds at 4d for a single bed, 8d for a double, or 2d over a stretched rope. Because temporary lodgers paid cash nightly under nicknames, they created a fluctuating population without ties to the community.</p>
 
       <div class="wagoll-label" style="margin-top: 8px;">Part (b) — 1880s Eastern European Jewish Migration (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of 1880s Jewish migration was that over 30,000 Yiddish-speaking Russian and Polish Jews fled violent pogroms after Tsar Alexander II’s 1881 assassination and settled tightly around Spitalfields and Brick Lane, supported by the Jewish Board of Guardians and kosher soup kitchens.</p>
+      <p class="wagoll-single-p">One feature of 1880s Jewish migration was that over 30,000 Yiddish-speaking Russian and Polish Jews fled violent pogroms after Tsar Alexander II’s 1881 assassination and settled tightly around Spitalfields and Brick Lane, supported by the Jewish Board of Guardians and kosher soup kitchens.</p>
 
       <div class="wagoll-label" style="margin-top: 8px;">Part (c) — Irish Migration &amp; Political Tension (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of Irish migration and political tension in Whitechapel was that thousands of Irish families worked casual shifts at the London Docks while Special Branch monitored suspected Fenian Irish nationalists and foreign anarchist clubs in the East End.</p>
+      <p class="wagoll-single-p">One feature of Irish migration and political tension in Whitechapel was that thousands of Irish families worked casual shifts at the London Docks while Special Branch monitored suspected Fenian Irish nationalists and foreign anarchist clubs in the East End.</p>
         </div>
       </div>
 
@@ -2479,7 +2801,16 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;&lt;strong&gt;Source A&lt;/strong&gt; is very useful for an enquiry into policing difficulties in Whitechapel because it captures fierce public criticism of beat methods in September 1888. John Tenniel depicts a blindfolded constable groping helplessly beneath a &quot;MURDER&quot; poster while jeering East Enders duck around him. From my own knowledge, H Division had roughly 575 officers for 176,000 residents, and predictable 2.5 mph foot beats struggled to detect criminals vanishing into 8,500 anonymous lodging-house beds. Published in satirical Punch on 22 September 1888 after Annie Chapman’s murder, Source A reliably reveals educated middle-class frustration with Commissioner Sir Charles Warren—though as political satire drawn by an outsider, it exaggerates police incompetence and ignores the physical risks constables faced.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source B&lt;/strong&gt; is equally useful because it records those exact frontline dangers inside H Division. The 1888 night report explains that no lone constable dared enter dark courts off Flower and Dean Street after pub closing time because echoing &quot;regulation boots&quot; alerted window lookouts, thieves escaped through interconnecting back alleys, and hostile crowds threw &quot;brickbats or empty bottles&quot; at arresting officers. This matches contextual knowledge of unlit rookeries, winter pea-soup fogs, and working-class resentment deepened by Warren’s 1887 Bloody Sunday crackdown, which even led police to test quiet rubber boots. Originating from operational H Division Leman Street testimony, Source B gives authentic frontline insight, even if officers stressed street hostility when defending missed arrests to superiors.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+        <p><strong>Source A</strong> is very useful for an enquiry into policing difficulties in Whitechapel because it captures fierce public criticism of beat methods in September 1888. John Tenniel depicts a blindfolded constable groping helplessly beneath a &quot;MURDER&quot; poster while jeering East Enders duck around him. From my own knowledge, H Division had roughly 575 officers for 176,000 residents, and predictable 2.5 mph foot beats struggled to detect criminals vanishing into 8,500 anonymous lodging-house beds. Published in satirical Punch on 22 September 1888 after Annie Chapman’s murder, Source A reliably reveals educated middle-class frustration with Commissioner Sir Charles Warren—though as political satire drawn by an outsider, it exaggerates police incompetence and ignores the physical risks constables faced.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+        <p><strong>Source B</strong> is equally useful because it records those exact frontline dangers inside H Division. The 1888 night report explains that no lone constable dared enter dark courts off Flower and Dean Street after pub closing time because echoing &quot;regulation boots&quot; alerted window lookouts, thieves escaped through interconnecting back alleys, and hostile crowds threw &quot;brickbats or empty bottles&quot; at arresting officers. This matches contextual knowledge of unlit rookeries, winter pea-soup fogs, and working-class resentment deepened by Warren’s 1887 Bloody Sunday crackdown, which even led police to test quiet rubber boots. Originating from operational H Division Leman Street testimony, Source B gives authentic frontline insight, even if officers stressed street hostility when defending missed arrests to superiors.</p>
+      </div>
         </div>
       </div>
 
@@ -2488,17 +2819,17 @@
           <span>Page 14 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
           <span class="tariff-chip">1m Valid Feature + 1m Supporting Detail (each)</span>
         </div>
-        <div class="stem-line">Describe two features of policing in Whitechapel, c1870–c1900: (a) Describe one feature of the work of an H Division ‘beat constable’. [2 marks] (b) Describe one feature of protection rackets in Whitechapel. [2 marks] (c) Describe one feature of how alcohol, pubs, or criminal gangs made Whitechapel difficult to police, c1870–c1900. [2 marks]</div>
+        <div class="stem-line">1 (a) Describe one feature of the work of an H Division beat constable in Whitechapel. [2 marks] (b) Describe one feature of protection rackets in Whitechapel. [2 marks] (c) Describe one feature of how alcohol, pubs, or criminal gangs made Whitechapel difficult to police, c1870–c1900. [2 marks]</div>
         <div class="model-box">
           
       <div class="wagoll-label" style="">Part (a) — Work of an H Division ‘Beat Constable’ (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of an H Division beat constable’s work was marching a fixed route from Leman Street station at 2.5 mph carrying a wooden truncheon, brass whistle, and bullseye lantern to deter crime, check shop locks, question loiterers, and report to a patrol sergeant.</p>
+      <p class="wagoll-single-p">One feature of an H Division beat constable’s work was marching a fixed route from Leman Street station at 2.5 mph carrying a wooden truncheon, brass whistle, and bullseye lantern to deter crime, check shop locks, question loiterers, and report to a patrol sergeant.</p>
 
       <div class="wagoll-label" style="margin-top: 8px;">Part (b) — Protection Rackets in Whitechapel (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of protection rackets in Whitechapel was that violent gangs such as the Bessarabian Tigers and Odessians demanded weekly &quot;protection&quot; payments from local shopkeepers and market stalls, smashing property or assaulting traders who refused while intimidating witnesses into silence.</p>
+      <p class="wagoll-single-p">One feature of protection rackets in Whitechapel was that violent gangs such as the Bessarabian Tigers and Odessians demanded weekly &quot;protection&quot; payments from local shopkeepers and market stalls, smashing property or assaulting traders who refused while intimidating witnesses into silence.</p>
 
       <div class="wagoll-label" style="margin-top: 8px;">Part (c) — Pubs, Alcohol &amp; Gang Extortion (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature was that Whitechapel held dozens of pubs and gin palaces whose closing-time brawls tied up scarce beat constables, while gangs like the Bessarabian Tigers extorted &quot;protection&quot; money from Yiddish-speaking shopkeepers too frightened to testify.</p>
+      <p class="wagoll-single-p">One feature was that Whitechapel held dozens of pubs and gin palaces whose closing-time brawls tied up scarce beat constables, while gangs like the Bessarabian Tigers extorted &quot;protection&quot; money from Yiddish-speaking shopkeepers too frightened to testify.</p>
         </div>
       </div>
 
@@ -2607,7 +2938,16 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;&lt;strong&gt;Source A&lt;/strong&gt; is highly useful for an enquiry into why police failed to catch Jack the Ripper because it shows both the thoroughness and the forensic limits of 1888 detection. Dated 30 September 1888—the morning of the Stride and Eddowes &quot;Double Event&quot;—this handbill urges occupiers to report &quot;any person to whom suspicion is attached&quot;. From my own knowledge, Inspector Abberline’s detectives delivered 80,000 notices door-to-door and interviewed over 2,000 lodgers because Scotland Yard lacked fingerprinting (1901) or human blood-typing, leaving them dependent on public tips. As an official Metropolitan Police notice (MEPO 3/140), Source A reliably documents CID’s appeal strategy—yet printed solely in English, it could not overcome Yiddish language barriers, anonymous 4d doss-houses, or Met–City rivalry at Mitre Square and Goulston Street.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source B&lt;/strong&gt; is equally useful, not as the killer’s words, but as proof of how media sensationalism obstructed the enquiry. Written in dramatic red ink (&quot;My knife’s so nice and sharp... They say I’m a doctor now, ha ha&quot;) and signed &quot;Jack the Ripper&quot;, it echoed Coroner Wynne Baxter’s published inquest remarks. From my own knowledge, when newspapers printed this letter, it triggered over 300 copycat hoax letters alongside the &quot;From Hell&quot; box, forcing overstretched CID officers to waste hundreds of hours checking fake clues. Although unreliable as a confession because police judged it a journalist’s stunt, that commercial origin makes Source B invaluable evidence of press interference.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+        <p><strong>Source A</strong> is highly useful for an enquiry into why police failed to catch Jack the Ripper because it shows both the thoroughness and the forensic limits of 1888 detection. Dated 30 September 1888—the morning of the Stride and Eddowes &quot;Double Event&quot;—this handbill urges occupiers to report &quot;any person to whom suspicion is attached&quot;. From my own knowledge, Inspector Abberline’s detectives delivered 80,000 notices door-to-door and interviewed over 2,000 lodgers because Scotland Yard lacked fingerprinting (1901) or human blood-typing, leaving them dependent on public tips. As an official Metropolitan Police notice (MEPO 3/140), Source A reliably documents CID’s appeal strategy—yet printed solely in English, it could not overcome Yiddish language barriers, anonymous 4d doss-houses, or Met–City rivalry at Mitre Square and Goulston Street.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+        <p><strong>Source B</strong> is equally useful, not as the killer’s words, but as proof of how media sensationalism obstructed the enquiry. Written in dramatic red ink (&quot;My knife’s so nice and sharp... They say I’m a doctor now, ha ha&quot;) and signed &quot;Jack the Ripper&quot;, it echoed Coroner Wynne Baxter’s published inquest remarks. From my own knowledge, when newspapers printed this letter, it triggered over 300 copycat hoax letters alongside the &quot;From Hell&quot; box, forcing overstretched CID officers to waste hundreds of hours checking fake clues. Although unreliable as a confession because police judged it a journalist’s stunt, that commercial origin makes Source B invaluable evidence of press interference.</p>
+      </div>
         </div>
       </div>
 
@@ -2616,17 +2956,17 @@
           <span>Page 18 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
           <span class="tariff-chip">1m Valid Feature + 1m Supporting Detail (each)</span>
         </div>
-        <div class="stem-line">Describe two features of responses to the Whitechapel murders in 1888: (a) Describe one feature of CID investigative policing techniques in 1888. [2 marks] (b) Describe one feature of the Whitechapel Vigilance Committee. [2 marks] (c) Describe one feature of the rivalry between the Metropolitan Police and the City of London Police in 1888. [2 marks]</div>
+        <div class="stem-line">1 (a) Describe one feature of CID investigative policing techniques in Whitechapel in 1888. [2 marks] (b) Describe one feature of the Whitechapel Vigilance Committee (1888). [2 marks] (c) Describe one feature of the rivalry between the Metropolitan Police and the City of London Police in 1888. [2 marks]</div>
         <div class="model-box">
           
       <div class="wagoll-label" style="">Part (a) — CID Investigative Policing Techniques in 1888 (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of CID investigative techniques under Inspector Frederick Abberline was extensive ground-level enquiry without modern forensics: detectives distributed 80,000 house-to-house handbills, conducted over 2,000 lodging-house interviews, checked hospitals and slaughterhouses after coroners’ post-mortems, and took crime-scene sketches and photographs at Miller’s Court.</p>
+      <p class="wagoll-single-p">One feature of CID investigative techniques under Inspector Frederick Abberline was extensive ground-level enquiry without modern forensics: detectives distributed 80,000 house-to-house handbills, conducted over 2,000 lodging-house interviews, checked hospitals and slaughterhouses after coroners’ post-mortems, and took crime-scene sketches and photographs at Miller’s Court.</p>
 
       <div class="wagoll-label" style="margin-top: 8px;">Part (b) — The Whitechapel Vigilance Committee (1888) (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of the Whitechapel Vigilance Committee was that it was set up on 10 September 1888 by local businessmen led by builder George Lusk after the Home Secretary refused a government reward. It raised private reward money and hired night patrols with whistles and torches, though its noisy patrols and false leads disrupted CID work.</p>
+      <p class="wagoll-single-p">One feature of the Whitechapel Vigilance Committee was that it was set up on 10 September 1888 by local businessmen led by builder George Lusk after the Home Secretary refused a government reward. It raised private reward money and hired night patrols with whistles and torches, though its noisy patrols and false leads disrupted CID work.</p>
 
       <div class="wagoll-label" style="margin-top: 8px;">Part (c) — Met Police vs City Police Rivalry (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of police rivalry in 1888 was that Catherine Eddowes’s murder inside Mitre Square fell under the separate City of London Police, leading to slow intelligence sharing and fierce disputes when Commissioner Sir Charles Warren erased the Goulston Street chalk clue before City detectives could photograph it.</p>
+      <p class="wagoll-single-p">One feature of police rivalry in 1888 was that Catherine Eddowes’s murder inside Mitre Square fell under the separate City of London Police, leading to slow intelligence sharing and fierce disputes when Commissioner Sir Charles Warren erased the Goulston Street chalk clue before City detectives could photograph it.</p>
         </div>
       </div>
 

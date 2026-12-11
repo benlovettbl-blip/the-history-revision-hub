@@ -19,8 +19,12 @@
     .tariff-chip { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
     .stem-line { font-weight: 700; font-size: 0.92rem; color: #0f172a; margin-bottom: 7px; line-height: 1.38; }
     .clue-box { background: #f0fdf4; border-left: 4px solid #059669; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-bottom: 8px; color: #1e293b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 11px 13px; border-radius: 6px; font-size: 0.87rem; line-height: 1.56; color: #0f172a; }
-    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #047857; margin-bottom: 4px; letter-spacing: 0.03em; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.87rem; line-height: 1.58; color: #0f172a; }
+    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #047857; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 8px 11px; margin: 0 0 10px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 4px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
     .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
@@ -29,8 +33,8 @@
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-block { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
     }
   </style>
 </head>
@@ -133,9 +137,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing how factors interacted, integrating precise own knowledge beyond the two stimulus points.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, rapid advances in transport and computer technology forced Parliament to define entirely new statutory offences to protect public safety and property. As millions of petrol cars crowded British roads and annual fatalities topped 7,000, the 1934 Road Traffic Act introduced compulsory driving tests and a 30 mph urban speed limit, followed by mandatory MOTs, insurance, the 1967 Road Safety Act’s roadside breathalyser against drink-driving, and bans on hand-held mobile phones. Similarly, home internet access since the 1990s compelled lawmakers to criminalise computer hacking, phishing fraud, and digital copyright theft. Therefore, new transport and digital technologies repeatedly forced Parliament to define fresh statutory offences to protect public safety and property.</p>
-<p style="margin: 0 0 8px 0;">Second, Britain’s growth into a multicultural, more equal society prompted new race and hate-crime legislation to protect minority citizens. Following Commonwealth migration and civil-rights campaigning, Parliament passed the 1965 and 1968 Race Relations Acts making racial discrimination in housing, jobs, and public services unlawful. Public outrage over racist violence later produced the 2005 Criminal Justice Act—requiring courts to impose harsher sentences for hate crimes targeting race, religion, or sexuality—and the 2006 Racial and Religious Hatred Act. As a result, Britain’s shift toward racial equality directly expanded legal definitions of hate crime.</p>
-<p style="margin: 0 0 8px 0;">Finally, evolving twentieth-century attitudes toward public health and private morality both created drug offences and decriminalised formerly illegal acts. Rising alarm over youth addiction led to the 1971 Misuse of Drugs Act, criminalising possession and supply across Class A, B, and C substances. Conversely, more liberal attitudes toward adult privacy and women’s rights led MPs in 1967 to pass the Sexual Offences Act (decriminalising private homosexual acts for men over twenty-one) and the Abortion Act, proving shifting social values continually redrew legal boundaries.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>First, rapid advances in transport and computer technology forced Parliament to define entirely new statutory offences to protect public safety and property. As millions of petrol cars crowded British roads and annual fatalities topped 7,000, the 1934 Road Traffic Act introduced compulsory driving tests and a 30 mph urban speed limit, followed by mandatory MOTs, insurance, the 1967 Road Safety Act’s roadside breathalyser against drink-driving, and bans on hand-held mobile phones. Similarly, home internet access since the 1990s compelled lawmakers to criminalise computer hacking, phishing fraud, and digital copyright theft. Therefore, new transport and digital technologies repeatedly forced Parliament to define fresh statutory offences to protect public safety and property.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Second, Britain’s growth into a multicultural, more equal society prompted new race and hate-crime legislation to protect minority citizens. Following Commonwealth migration and civil-rights campaigning, Parliament passed the 1965 and 1968 Race Relations Acts making racial discrimination in housing, jobs, and public services unlawful. Public outrage over racist violence later produced the 2005 Criminal Justice Act—requiring courts to impose harsher sentences for hate crimes targeting race, religion, or sexuality—and the 2006 Racial and Religious Hatred Act. As a result, Britain’s shift toward racial equality directly expanded legal definitions of hate crime.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, evolving twentieth-century attitudes toward public health and private morality both created drug offences and decriminalised formerly illegal acts. Rising alarm over youth addiction led to the 1971 Misuse of Drugs Act, criminalising possession and supply across Class A, B, and C substances. Conversely, more liberal attitudes toward adult privacy and women’s rights led MPs in 1967 to pass the Sexual Offences Act (decriminalising private homosexual acts for men over twenty-one) and the Abortion Act, proving shifting social values continually redrew legal boundaries.</p>
+      </div>
         </div>
       </div>
 
@@ -150,7 +166,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One clear similarity is that in both periods high government import taxes encouraged criminals to smuggle everyday taxable goods that many ordinary buyers viewed as a minor &quot;social crime&quot;. In eighteenth-century Britain, duties of over 100% on tea and brandy led gangs like the Hawkhurst Gang to land contraband along coasts for willing villagers and gentry. Similarly, in modern Britain since 1900, organised gangs smuggle millions of untaxed cigarettes and alcohol inside lorries and shipping containers to dodge high excise duty, and many customers still buy cheap contraband tobacco without seeing it as morally wrong.</p>
+          <p class="wagoll-single-p">One clear similarity is that in both periods high government import taxes encouraged criminals to smuggle everyday taxable goods that many ordinary buyers viewed as a minor &quot;social crime&quot;. In eighteenth-century Britain, duties of over 100% on tea and brandy led gangs like the Hawkhurst Gang to land contraband along coasts for willing villagers and gentry. Similarly, in modern Britain since 1900, organised gangs smuggle millions of untaxed cigarettes and alcohol inside lorries and shipping containers to dodge high excise duty, and many customers still buy cheap contraband tobacco without seeing it as morally wrong.</p>
         </div>
       </div>
     </div>
@@ -226,7 +242,31 @@
        &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High performance with specialist historical terminology (4m).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;Science and technology transformed modern British policing, turning invisible genetic traces and nationwide digital databases into decisive investigative tools. Judging by both speed of response and courtroom proof, I largely agree that science and technology was the single most important factor, even though specialist police squads and community prevention remained vital partners.&lt;/p&gt;&lt;p&gt;In strong support of the statement, forensic science and digital communications revolutionised detection and response speed. In 1901 Scotland Yard’s Fingerprint Branch replaced guesswork with unique ridge matching, surpassed in 1984 when Sir Alec Jeffreys discovered DNA profiling at Leicester University—clearing an innocent teenager, convicting Colin Pitchfork in 1988, and launching the 1995 National DNA Database. Equally, 1930s radio patrol cars and the 1937 999 system cut emergency response times to minutes, while the 1974 Police National Computer, CCTV, motorway ANPR scanners, and 1967 breathalysers tracked offenders nationwide. Therefore, science and technology directly transformed police accuracy and speed.&lt;/p&gt;&lt;p&gt;However, scientific tools could only convict complex offenders alongside increasing police specialisation and wider recruitment. Recruiting women officers from 1919 enabled sensitive investigations of assaults on women and children. Moreover, modern threats required expert squads: Fraud and Cybercrime units trace online fraudsters, Armed Response and Dog units handle lethal weapons, and Special Branch alongside the National Crime Agency dismantle terror cells and trafficking rings. Even in the 1988 Pitchfork inquiry, DNA only caught the killer after detectives followed a human tip-off that he paid a colleague to fake his blood test. Consequently, technology still relied on skilled specialist detectives to secure convictions.&lt;/p&gt;&lt;p&gt;Moreover, community prevention stopped millions of offences before forensic tests were needed. Launched at Mollington in 1982, Neighbourhood Watch promoted property marking and local vigilance—though membership lagged in inner cities, prompting salaried PCSOs in 2002 to restore visible foot patrols lost to fast patrol cars. Similarly, electronic car immobilisers, home deadlocks, and school mentorship under Prevent deterred offences early. Thus, community partnerships prevented crimes without relying solely on laboratory technology.&lt;/p&gt;&lt;p&gt;In conclusion, I largely agree that science and technology was the most important factor in improving modern law enforcement. Judging by scale and courtroom impact, DNA profiling, the 1974 PNC, ANPR, and 999 systems achieved investigative reach unimaginable in 1900—while creating the very cyber and forensic specialists who used them.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+        <p>Science and technology transformed modern British policing, turning invisible genetic traces and nationwide digital databases into decisive investigative tools. Judging by both speed of response and courtroom proof, I largely agree that science and technology was the single most important factor, even though specialist police squads and community prevention remained vital partners.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+        <p>In strong support of the statement, forensic science and digital communications revolutionised detection and response speed. In 1901 Scotland Yard’s Fingerprint Branch replaced guesswork with unique ridge matching, surpassed in 1984 when Sir Alec Jeffreys discovered DNA profiling at Leicester University—clearing an innocent teenager, convicting Colin Pitchfork in 1988, and launching the 1995 National DNA Database. Equally, 1930s radio patrol cars and the 1937 999 system cut emergency response times to minutes, while the 1974 Police National Computer, CCTV, motorway ANPR scanners, and 1967 breathalysers tracked offenders nationwide. Therefore, science and technology directly transformed police accuracy and speed.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+        <p>However, scientific tools could only convict complex offenders alongside increasing police specialisation and wider recruitment. Recruiting women officers from 1919 enabled sensitive investigations of assaults on women and children. Moreover, modern threats required expert squads: Fraud and Cybercrime units trace online fraudsters, Armed Response and Dog units handle lethal weapons, and Special Branch alongside the National Crime Agency dismantle terror cells and trafficking rings. Even in the 1988 Pitchfork inquiry, DNA only caught the killer after detectives followed a human tip-off that he paid a colleague to fake his blood test. Consequently, technology still relied on skilled specialist detectives to secure convictions.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+        <p>Moreover, community prevention stopped millions of offences before forensic tests were needed. Launched at Mollington in 1982, Neighbourhood Watch promoted property marking and local vigilance—though membership lagged in inner cities, prompting salaried PCSOs in 2002 to restore visible foot patrols lost to fast patrol cars. Similarly, electronic car immobilisers, home deadlocks, and school mentorship under Prevent deterred offences early. Thus, community partnerships prevented crimes without relying solely on laboratory technology.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, I largely agree that science and technology was the most important factor in improving modern law enforcement. Judging by scale and courtroom impact, DNA profiling, the 1974 PNC, ANPR, and 999 systems achieved investigative reach unimaginable in 1900—while creating the very cyber and forensic specialists who used them.</p>
+      </div>
         </div>
       </div>
 
@@ -239,7 +279,21 @@
         <div class="clue-box"><strong>Edexcel Paper 1 Q4 Causation Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m) Simple statements &bull; Level 2 (4–6m) Descriptive causation &bull; Level 3 (7–9m) Explained reasons &bull; <strong>Level 4 (10–12m) Sustained multi-factor causal explanation with own knowledge beyond stimulus.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;First, police methods of catching criminals changed rapidly after 1900 because breakthroughs in forensic science gave detectives reliable courtroom proof without eyewitnesses. In 1901, Scotland Yard established the Metropolitan Fingerprint Branch using unique skin ridges, soon adding blood-type testing, firearm ballistics, and microscopic fibre analysis. Most decisively, in September 1984 Sir Alec Jeffreys at Leicester University discovered DNA profiling from tiny traces of blood, saliva, or hair—clearing an innocent teenager, convicting murderer Colin Pitchfork in 1988, and creating the 1995 National DNA Database. Therefore, forensic breakthroughs rapidly transformed police detection into scientific identification.&lt;/p&gt;&lt;p&gt;Second, revolutions in vehicles, communications, and computing dramatically speeded up police response and nationwide tracking. From the 1930s, motorised patrol cars, motorbikes, two-way radios, and London’s 1937 999 emergency call system let officers reach emergencies within minutes. Opened in 1974, the Police National Computer (PNC) gave patrols instant access to millions of criminal records and stolen vehicles, reinforced today by town-centre CCTV and motorway ANPR scanners. Consequently, faster transport and digital databases rapidly changed how police caught criminals and prevented crime.&lt;/p&gt;&lt;p&gt;Finally, complex modern offences and rising property crime forced forces to combine specialist units with proactive community prevention. Forces recruited women officers from 1919 and formed Fraud, Cybercrime, Armed Response, Special Branch, and National Crime Agency (NCA) squads. Simultaneously, authorities launched Neighbourhood Watch at Mollington in 1982, salaried PCSOs in 2002, electronic car immobilisers, and the Prevent programme with local schools to stop offences early. As a result, modern threats pushed police methods toward specialist detection and active crime prevention.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>First, police methods of catching criminals changed rapidly after 1900 because breakthroughs in forensic science gave detectives reliable courtroom proof without eyewitnesses. In 1901, Scotland Yard established the Metropolitan Fingerprint Branch using unique skin ridges, soon adding blood-type testing, firearm ballistics, and microscopic fibre analysis. Most decisively, in September 1984 Sir Alec Jeffreys at Leicester University discovered DNA profiling from tiny traces of blood, saliva, or hair—clearing an innocent teenager, convicting murderer Colin Pitchfork in 1988, and creating the 1995 National DNA Database. Therefore, forensic breakthroughs rapidly transformed police detection into scientific identification.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Second, revolutions in vehicles, communications, and computing dramatically speeded up police response and nationwide tracking. From the 1930s, motorised patrol cars, motorbikes, two-way radios, and London’s 1937 999 emergency call system let officers reach emergencies within minutes. Opened in 1974, the Police National Computer (PNC) gave patrols instant access to millions of criminal records and stolen vehicles, reinforced today by town-centre CCTV and motorway ANPR scanners. Consequently, faster transport and digital databases rapidly changed how police caught criminals and prevented crime.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, complex modern offences and rising property crime forced forces to combine specialist units with proactive community prevention. Forces recruited women officers from 1919 and formed Fraud, Cybercrime, Armed Response, Special Branch, and National Crime Agency (NCA) squads. Simultaneously, authorities launched Neighbourhood Watch at Mollington in 1982, salaried PCSOs in 2002, electronic car immobilisers, and the Prevent programme with local schools to stop offences early. As a result, modern threats pushed police methods toward specialist detection and active crime prevention.</p>
+      </div>
         </div>
       </div>
     </div>
@@ -314,7 +368,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing how factors interacted, integrating precise own knowledge beyond the two stimulus points.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;First, authorities treated conscientious objectors less harshly in the Second World War because politicians were ashamed of the cruel prison deaths caused in 1916–18. Under the March 1916 Military Service Act, roughly 1,500 absolutists were locked in solitary silence or forced into granite-quarry hard labour at Dartmoor and Dyce, leaving seventy-three dead and others stripped of the vote until 1926. Post-war accounts by Quakers like Stephen Hobhouse and Prison Commissioner Alexander Paterson convinced ministers that harsh imprisonment was morally wrong and ineffective. Therefore, learning from First World War brutality directly led authorities to treat objectors less harshly.&lt;/p&gt;&lt;p&gt;Second, in April 1939 the government redesigned the tribunal system so conscientious objectors faced impartial civilian judges rather than military officers. In 1916–18, pro-army tribunals dismissed moral objections as cowardice and gave unconditional exemption to barely 400 out of 16,000 applicants. By contrast, Second World War civilian tribunals banned military representatives completely, granting full or conditional exemption to nearly three-quarters of over 59,000 male and female applicants and using prison strictly as a last resort. Consequently, fairer civilian tribunals directly ensured objectors were treated less harshly in 1939–45.&lt;/p&gt;&lt;p&gt;Finally, fighting Nazi dictatorship and facing severe Home Front labour shortages made constructive war work far more sensible than jail. Ministers argued that respecting freedom of conscience contrasted British liberty with Nazi tyranny, while conditional exemptions placed objectors into vital farm work, hospitals, Blitz civil defence, ambulance crews, and bomb disposal. As a result, wartime labour needs and democratic values ensured conscientious objectors were treated less harshly by authorities.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>First, authorities treated conscientious objectors less harshly in the Second World War because politicians were ashamed of the cruel prison deaths caused in 1916–18. Under the March 1916 Military Service Act, roughly 1,500 absolutists were locked in solitary silence or forced into granite-quarry hard labour at Dartmoor and Dyce, leaving seventy-three dead and others stripped of the vote until 1926. Post-war accounts by Quakers like Stephen Hobhouse and Prison Commissioner Alexander Paterson convinced ministers that harsh imprisonment was morally wrong and ineffective. Therefore, learning from First World War brutality directly led authorities to treat objectors less harshly.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Second, in April 1939 the government redesigned the tribunal system so conscientious objectors faced impartial civilian judges rather than military officers. In 1916–18, pro-army tribunals dismissed moral objections as cowardice and gave unconditional exemption to barely 400 out of 16,000 applicants. By contrast, Second World War civilian tribunals banned military representatives completely, granting full or conditional exemption to nearly three-quarters of over 59,000 male and female applicants and using prison strictly as a last resort. Consequently, fairer civilian tribunals directly ensured objectors were treated less harshly in 1939–45.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, fighting Nazi dictatorship and facing severe Home Front labour shortages made constructive war work far more sensible than jail. Ministers argued that respecting freedom of conscience contrasted British liberty with Nazi tyranny, while conditional exemptions placed objectors into vital farm work, hospitals, Blitz civil defence, ambulance crews, and bomb disposal. As a result, wartime labour needs and democratic values ensured conscientious objectors were treated less harshly by authorities.</p>
+      </div>
         </div>
       </div>
 
@@ -329,7 +397,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major difference was that late nineteenth-century prisons enforced harsh physical deterrence, whereas twentieth-century prisons prioritised rehabilitation and preparation for work. Under the 1865 Prisons Act in late nineteenth-century Britain, inmates endured the Silent System’s &quot;hard labour, hard fare, and a hard board&quot;, climbing pointless treadwheels or picking oakum in strict silence. In contrast, twentieth-century reforms led by Commissioner Alexander Paterson abolished hard labour and prison flogging by 1948 and opened unlocked open prisons from 1933 (such as New Hall Camp and Ford Open Prison) alongside separate Borstals (1902) to educate offenders.</p>
+          <p class="wagoll-single-p">One major difference was that late nineteenth-century prisons enforced harsh physical deterrence, whereas twentieth-century prisons prioritised rehabilitation and preparation for work. Under the 1865 Prisons Act in late nineteenth-century Britain, inmates endured the Silent System’s &quot;hard labour, hard fare, and a hard board&quot;, climbing pointless treadwheels or picking oakum in strict silence. In contrast, twentieth-century reforms led by Commissioner Alexander Paterson abolished hard labour and prison flogging by 1948 and opened unlocked open prisons from 1933 (such as New Hall Camp and Ford Open Prison) alongside separate Borstals (1902) to educate offenders.</p>
         </div>
       </div>
     </div>
@@ -405,7 +473,31 @@
        &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High performance with specialist historical terminology (4m).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;The hanging of nineteen-year-old Derek Bentley at Wandsworth in January 1953 was an unforgettable shock that exposed the cruelty of mandatory death sentences and turned over 200 MPs against the Home Secretary’s reprieve system. Nevertheless, judging by how long executions continued afterwards and what finally secured the 1965 vote, I disagree that Bentley’s case alone was the main reason: abolition depended on cumulative 1950s scandals, the failed 1957 Homicide Act, and changing liberal attitudes led by Sydney Silverman.&lt;/p&gt;&lt;p&gt;In support of the statement, the Derek Bentley case dramatised the injustice of capital murder law vividly. On 2 November 1952, Bentley—who had epilepsy, severe learning difficulties, and a mental age of ten—was unarmed and already under arrest on a Croydon roof when sixteen-year-old Christopher Craig shot PC Sidney Miles after the disputed words, &quot;Let him have it, Chris&quot;. Because the 1933 Act barred hanging under-eighteens, gunman Craig was imprisoned while unarmed Bentley died under joint enterprise on 28 January 1953 despite the jury’s mercy plea and a 200-MP motion, exposing reprieves as a cruel lottery.&lt;/p&gt;&lt;p&gt;However, Bentley’s execution cannot be the sole main reason because hangings continued for eleven more years while two other 1950s cases and the failed 1957 Homicide Act destroyed faith in the gallows. Months after Bentley died, John Christie’s arrest at 10 Rillington Place proved Timothy Evans—hanged in 1950—had been completely innocent, proving hanging risked irreversible mistakes. Then in 1955, hanging abused mother Ruth Ellis shocked fifty thousand petitioners. Crucially, the compromise 1957 Homicide Act still kept hanging for five categories including killing a police officer, until absurd anomalies between panic shooting and cold-blooded poisoning discredited the law completely.&lt;/p&gt;&lt;p&gt;Above all, the decisive long-term driver was changing parliamentary values toward human rights and rehabilitation, steered by Labour MP Sydney Silverman. Building on age limits in 1908 and 1933, post-war MPs increasingly viewed execution as barbaric and ineffective at deterring murder. Tellingly, when Silverman’s 1965 Murder (Abolition of Death Penalty) Act passed on a free vote—made permanent in 1969 and completed in 1998—opinion polls still showed over sixty percent of voters backed hanging, proving principled MPs delivered legal change.&lt;/p&gt;&lt;p&gt;In conclusion, the Derek Bentley case was a vital emotional spark, yet because Parliament kept hanging until 1965, cumulative 1950s miscarriages, the broken 1957 Act, and changing liberal attitudes among MPs led by Sydney Silverman were the main reason abolition passed.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+        <p>The hanging of nineteen-year-old Derek Bentley at Wandsworth in January 1953 was an unforgettable shock that exposed the cruelty of mandatory death sentences and turned over 200 MPs against the Home Secretary’s reprieve system. Nevertheless, judging by how long executions continued afterwards and what finally secured the 1965 vote, I disagree that Bentley’s case alone was the main reason: abolition depended on cumulative 1950s scandals, the failed 1957 Homicide Act, and changing liberal attitudes led by Sydney Silverman.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+        <p>In support of the statement, the Derek Bentley case dramatised the injustice of capital murder law vividly. On 2 November 1952, Bentley—who had epilepsy, severe learning difficulties, and a mental age of ten—was unarmed and already under arrest on a Croydon roof when sixteen-year-old Christopher Craig shot PC Sidney Miles after the disputed words, &quot;Let him have it, Chris&quot;. Because the 1933 Act barred hanging under-eighteens, gunman Craig was imprisoned while unarmed Bentley died under joint enterprise on 28 January 1953 despite the jury’s mercy plea and a 200-MP motion, exposing reprieves as a cruel lottery.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+        <p>However, Bentley’s execution cannot be the sole main reason because hangings continued for eleven more years while two other 1950s cases and the failed 1957 Homicide Act destroyed faith in the gallows. Months after Bentley died, John Christie’s arrest at 10 Rillington Place proved Timothy Evans—hanged in 1950—had been completely innocent, proving hanging risked irreversible mistakes. Then in 1955, hanging abused mother Ruth Ellis shocked fifty thousand petitioners. Crucially, the compromise 1957 Homicide Act still kept hanging for five categories including killing a police officer, until absurd anomalies between panic shooting and cold-blooded poisoning discredited the law completely.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+        <p>Above all, the decisive long-term driver was changing parliamentary values toward human rights and rehabilitation, steered by Labour MP Sydney Silverman. Building on age limits in 1908 and 1933, post-war MPs increasingly viewed execution as barbaric and ineffective at deterring murder. Tellingly, when Silverman’s 1965 Murder (Abolition of Death Penalty) Act passed on a free vote—made permanent in 1969 and completed in 1998—opinion polls still showed over sixty percent of voters backed hanging, proving principled MPs delivered legal change.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, the Derek Bentley case was a vital emotional spark, yet because Parliament kept hanging until 1965, cumulative 1950s miscarriages, the broken 1957 Act, and changing liberal attitudes among MPs led by Sydney Silverman were the main reason abolition passed.</p>
+      </div>
         </div>
       </div>
 
@@ -418,9 +510,21 @@
         <div class="clue-box"><strong>Edexcel Paper 1 Q4 Causation Tariff (12 Marks — AO1: 6, AO2: 6):</strong> Level 1 (1–3m) Simple statements &bull; Level 2 (4–6m) Descriptive causation &bull; Level 3 (7–9m) Explained reasons &bull; <strong>Level 4 (10–12m) Sustained multi-factor causal explanation with own knowledge beyond stimulus.</strong></div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, three deeply controversial 1950s executions shattered confidence that mandatory hanging was either safe or morally fair. In January 1953, unarmed nineteen-year-old Derek Bentley—who had epilepsy and a mental age of ten—was hanged at Wandsworth under joint enterprise despite a jury mercy plea, while sixteen-year-old gunman Christopher Craig lived, prompting 200 MPs to protest the Home Secretary’s reprieve &quot;lottery&quot;. That same year, serial killer John Christie’s arrest proved Timothy Evans (hanged in 1950) had been completely innocent, while the 1955 hanging of abused mother Ruth Ellis horrified newspapers and moderates. Therefore, these three shocking cases severely undermined parliamentary and public confidence in capital punishment.</p>
-<p style="margin: 0 0 8px 0;">Second, the failure of the government’s compromise 1957 Homicide Act convinced undecided MPs that capital punishment could not be fixed by half-measures. Hoping to save hanging, the 1957 Act introduced diminished responsibility and limited executions to five categories of capital murder, including shooting or killing a police officer. Instead, this produced indefensible legal anomalies—hanging someone who shot a victim in panic while sparing a cold-blooded poisoner—proving total abolition was the only coherent reform.</p>
-<p style="margin: 0 0 8px 0;">Finally, changing post-war liberal attitudes toward human rights and rehabilitation empowered parliamentary reformers led by Labour MP Sydney Silverman. Influenced by post-1945 human-rights values and statistics showing abolitionist countries suffered zero murder surge, cross-party MPs grew willing to lead rather than follow punitive opinion polls. Following Labour’s 1964 election victory, the government granted parliamentary time for Silverman’s Private Member’s Bill, passing the 1965 Murder (Abolition of Death Penalty) Act on a free vote (made permanent in 1969). Consequently, changing parliamentary values and Silverman’s persistence directly translated moral opposition into abolition in 1965.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>First, three deeply controversial 1950s executions shattered confidence that mandatory hanging was either safe or morally fair. In January 1953, unarmed nineteen-year-old Derek Bentley—who had epilepsy and a mental age of ten—was hanged at Wandsworth under joint enterprise despite a jury mercy plea, while sixteen-year-old gunman Christopher Craig lived, prompting 200 MPs to protest the Home Secretary’s reprieve &quot;lottery&quot;. That same year, serial killer John Christie’s arrest proved Timothy Evans (hanged in 1950) had been completely innocent, while the 1955 hanging of abused mother Ruth Ellis horrified newspapers and moderates. Therefore, these three shocking cases severely undermined parliamentary and public confidence in capital punishment.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Second, the failure of the government’s compromise 1957 Homicide Act convinced undecided MPs that capital punishment could not be fixed by half-measures. Hoping to save hanging, the 1957 Act introduced diminished responsibility and limited executions to five categories of capital murder, including shooting or killing a police officer. Instead, this produced indefensible legal anomalies—hanging someone who shot a victim in panic while sparing a cold-blooded poisoner—proving total abolition was the only coherent reform.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, changing post-war liberal attitudes toward human rights and rehabilitation empowered parliamentary reformers led by Labour MP Sydney Silverman. Influenced by post-1945 human-rights values and statistics showing abolitionist countries suffered zero murder surge, cross-party MPs grew willing to lead rather than follow punitive opinion polls. Following Labour’s 1964 election victory, the government granted parliamentary time for Silverman’s Private Member’s Bill, passing the 1965 Murder (Abolition of Death Penalty) Act on a free vote (made permanent in 1969). Consequently, changing parliamentary values and Silverman’s persistence directly translated moral opposition into abolition in 1965.</p>
+      </div>
         </div>
       </div>
     </div>

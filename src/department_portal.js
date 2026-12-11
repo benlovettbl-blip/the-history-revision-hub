@@ -1075,6 +1075,10 @@ function renderTrackerTab(container) {
               if (cat.spineWorkbook) {
                 const spHref = cat.spineWorkbook.pdfUrl && isVerifiedPdf(cat.spineWorkbook.pdfUrl) ? cat.spineWorkbook.pdfUrl : cat.spineWorkbook.htmlUrl;
                 wbPills.push(pillLink(spHref, `<i class="fa-solid fa-file-lines"></i> Spine WB (${cat.spineWorkbook.pages || 'PDF'})`, '#f1f5f9', '#0f172a', '#94a3b8', cat.spineWorkbook.title));
+                if (cat.spineWorkbook.markSchemePdfUrl || cat.spineWorkbook.markSchemeHtmlUrl) {
+                  const spMsHref = cat.spineWorkbook.markSchemePdfUrl && isVerifiedPdf(cat.spineWorkbook.markSchemePdfUrl) ? cat.spineWorkbook.markSchemePdfUrl : cat.spineWorkbook.markSchemeHtmlUrl;
+                  wbPills.push(pillLink(spMsHref, `<i class="fa-solid fa-key"></i> Spine MS`, '#ecfdf5', '#065f46', '#a7f3d0', `${cat.spineWorkbook.title} — Teacher Copy`));
+                }
               }
 
               // Build Textbook links across all Editions / Key Topics or single unit + 2-Page Flipbook Reader launcher

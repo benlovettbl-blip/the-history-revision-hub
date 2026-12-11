@@ -1207,4 +1207,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { buildSpineWorkbookHtml };
+module.exports = { buildSpineWorkbookHtml, LESSON_WRITING_CONFIGS };

@@ -19,8 +19,12 @@
     .tariff-chip { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
     .stem-line { font-weight: 700; font-size: 0.92rem; color: #0f172a; margin-bottom: 7px; line-height: 1.38; }
     .clue-box { background: #f0fdf4; border-left: 4px solid #059669; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-bottom: 8px; color: #1e293b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 11px 13px; border-radius: 6px; font-size: 0.87rem; line-height: 1.56; color: #0f172a; }
-    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #047857; margin-bottom: 4px; letter-spacing: 0.03em; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.87rem; line-height: 1.58; color: #0f172a; }
+    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #047857; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 8px 11px; margin: 0 0 10px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 4px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
     .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
@@ -29,8 +33,8 @@
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-block { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
     }
   </style>
 </head>
@@ -133,7 +137,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing how factors interacted, integrating precise own knowledge beyond the two stimulus points.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;First, heresy and treason became prominent crimes against authority because Henry VIII’s 1534 Break with Rome fused religious belief with political loyalty to the monarch. By making himself Supreme Head of the Church of England, Henry turned any challenge to royal doctrine into an attack on his crown. Consequently, Henry beheaded Catholic Sir Thomas More for treason in 1535 while burning Protestant reformer Anne Askew for heresy in 1546. Therefore, Henry VIII’s Break with Rome directly made heresy and treason leading crimes against royal authority.&lt;/p&gt;&lt;p&gt;Second, rapid religious reversals between 1547 and 1558 repeatedly criminalised ordinary subjects’ faith during the Tudor &quot;religious rollercoaster&quot;. Boy-king Edward VI (1547–53) abolished the Latin Mass, smashed stone altars, and enforced an English Book of Common Prayer. When Catholic Queen Mary I took the throne in 1553, she revived medieval heresy laws and burned 283 Protestants—including Archbishop Cranmer and working weavers—at the stake, later immortalised in John Foxe’s 1563 Book of Martyrs. As a result, sharp changes between Protestant and Catholic monarchs kept heresy and treason at the centre of Tudor justice.&lt;/p&gt;&lt;p&gt;Finally, international plots after 1570 pushed Queen Elizabeth I’s Parliament to treat Catholic priests as political traitors rather than simple heretics. Although Elizabeth’s 1559 Religious Settlement began with small twelve-penny recusancy fines, the Pope’s 1570 excommunication and Catholic plots around Mary, Queen of Scots alarmed MPs. Parliament raised recusancy fines to £20 a month in 1581 and declared Jesuit priests—plus lay harbourers like Margaret Clitherow—guilty of high treason, executing around 180 people. Consequently, foreign threats made heresy and treason prominent crimes against authority.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>First, heresy and treason became prominent crimes against authority because Henry VIII’s 1534 Break with Rome fused religious belief with political loyalty to the monarch. By making himself Supreme Head of the Church of England, Henry turned any challenge to royal doctrine into an attack on his crown. Consequently, Henry beheaded Catholic Sir Thomas More for treason in 1535 while burning Protestant reformer Anne Askew for heresy in 1546. Therefore, Henry VIII’s Break with Rome directly made heresy and treason leading crimes against royal authority.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Second, rapid religious reversals between 1547 and 1558 repeatedly criminalised ordinary subjects’ faith during the Tudor &quot;religious rollercoaster&quot;. Boy-king Edward VI (1547–53) abolished the Latin Mass, smashed stone altars, and enforced an English Book of Common Prayer. When Catholic Queen Mary I took the throne in 1553, she revived medieval heresy laws and burned 283 Protestants—including Archbishop Cranmer and working weavers—at the stake, later immortalised in John Foxe’s 1563 Book of Martyrs. As a result, sharp changes between Protestant and Catholic monarchs kept heresy and treason at the centre of Tudor justice.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, international plots after 1570 pushed Queen Elizabeth I’s Parliament to treat Catholic priests as political traitors rather than simple heretics. Although Elizabeth’s 1559 Religious Settlement began with small twelve-penny recusancy fines, the Pope’s 1570 excommunication and Catholic plots around Mary, Queen of Scots alarmed MPs. Parliament raised recusancy fines to £20 a month in 1581 and declared Jesuit priests—plus lay harbourers like Margaret Clitherow—guilty of high treason, executing around 180 people. Consequently, foreign threats made heresy and treason prominent crimes against authority.</p>
+      </div>
         </div>
       </div>
 
@@ -148,7 +166,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major difference was whether monarchs allowed consecrated churches to shield fugitives from royal arrest. In medieval England (c1000–c1500), the independent Catholic Church protected non-treasonous felons for forty days under Sanctuary before they abjured the realm and let men reciting Psalm 51 transfer to lenient Church courts. In sharp contrast, after the Protestant Reformation broke papal power, Henry VIII closed monastic sanctuaries (1536–40), serious crimes were stripped from Benefit of Clergy, and King James I abolished Sanctuary altogether in 1623.</p>
+          <p class="wagoll-single-p">One major difference was whether monarchs allowed consecrated churches to shield fugitives from royal arrest. In medieval England (c1000–c1500), the independent Catholic Church protected non-treasonous felons for forty days under Sanctuary before they abjured the realm and let men reciting Psalm 51 transfer to lenient Church courts. In sharp contrast, after the Protestant Reformation broke papal power, Henry VIII closed monastic sanctuaries (1536–40), serious crimes were stripped from Benefit of Clergy, and King James I abolished Sanctuary altogether in 1623.</p>
         </div>
       </div>
     </div>
@@ -223,7 +241,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing how factors interacted, integrating precise own knowledge beyond the two stimulus points.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;First, vagabondage became a major crime concern in sixteenth-century England because rapid population growth and rural enclosures forced thousands of destitute people onto the roads. Between 1500 and 1600, England’s population nearly doubled from 2.4 million to 4.1 million, causing steep food inflation, falling real wages, and severe 1590s harvest failures. Simultaneously, landlords fenced off open arable strips for sheep enclosures requiring far fewer workers, evicting tenant families from their homes. Therefore, rising poverty and landlessness crowded Tudor highways with wandering strangers, alarming settled communities.&lt;/p&gt;&lt;p&gt;Second, closing monastic charity and lacking a professional police force made authorities terrified of wandering &quot;masterless men&quot;. Henry VIII’s 1536–40 Dissolution of the Monasteries shut the abbey kitchens that had traditionally fed poor travellers, shifting the burden onto resentful parish ratepayers. Because Tudor social order relied on every villager living under a lord or employer, authorities feared jobless migrants and disbanded soldiers as carriers of theft, plague, and disorder. Consequently, institutional breakdown turned homelessness into a perceived threat to authority, making vagabondage a major crime concern.&lt;/p&gt;&lt;p&gt;Finally, newly established London printing presses inflamed gentry fear by portraying beggars as deceitful career criminals. In 1567, Kent JP Thomas Harman published a bestselling pamphlet alleging that &quot;counterfeit cranks&quot; spoke secret slang (&quot;cant&quot;), smeared pig’s blood on bandages, and chewed soap to fake seizures. Convinced by print panics that vagrants were lazy fraudsters, MPs passed harsh laws from the 1572 Vagabonds Act (whipping, ear-piercing, and hanging) to the 1601 Poor Law locking &quot;sturdy beggars&quot; in Bridewells. As a result, print panic directly made vagabondage a major concern for Tudor authorities.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>First, vagabondage became a major crime concern in sixteenth-century England because rapid population growth and rural enclosures forced thousands of destitute people onto the roads. Between 1500 and 1600, England’s population nearly doubled from 2.4 million to 4.1 million, causing steep food inflation, falling real wages, and severe 1590s harvest failures. Simultaneously, landlords fenced off open arable strips for sheep enclosures requiring far fewer workers, evicting tenant families from their homes. Therefore, rising poverty and landlessness crowded Tudor highways with wandering strangers, alarming settled communities.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Second, closing monastic charity and lacking a professional police force made authorities terrified of wandering &quot;masterless men&quot;. Henry VIII’s 1536–40 Dissolution of the Monasteries shut the abbey kitchens that had traditionally fed poor travellers, shifting the burden onto resentful parish ratepayers. Because Tudor social order relied on every villager living under a lord or employer, authorities feared jobless migrants and disbanded soldiers as carriers of theft, plague, and disorder. Consequently, institutional breakdown turned homelessness into a perceived threat to authority, making vagabondage a major crime concern.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, newly established London printing presses inflamed gentry fear by portraying beggars as deceitful career criminals. In 1567, Kent JP Thomas Harman published a bestselling pamphlet alleging that &quot;counterfeit cranks&quot; spoke secret slang (&quot;cant&quot;), smeared pig’s blood on bandages, and chewed soap to fake seizures. Convinced by print panics that vagrants were lazy fraudsters, MPs passed harsh laws from the 1572 Vagabonds Act (whipping, ear-piercing, and hanging) to the 1601 Poor Law locking &quot;sturdy beggars&quot; in Bridewells. As a result, print panic directly made vagabondage a major concern for Tudor authorities.</p>
+      </div>
         </div>
       </div>
 
@@ -238,7 +270,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One clear similarity was the use of compulsory hard labour inside custodial institutions to deter idleness and instil strict work discipline. Under the late sixteenth-century Tudor Poor Laws (1597–1601), able-bodied &quot;sturdy beggars&quot; convicted of vagabondage were locked in Bridewell Houses of Correction and forced to beat tough hemp or spin wool. Similarly, in nineteenth-century Victorian prisons, inmates under the Separate and Silent Systems were forced to perform exhausting daily hard labour such as picking tarred oakum rope, turning the crank, or climbing the treadwheel.</p>
+          <p class="wagoll-single-p">One clear similarity was the use of compulsory hard labour inside custodial institutions to deter idleness and instil strict work discipline. Under the late sixteenth-century Tudor Poor Laws (1597–1601), able-bodied &quot;sturdy beggars&quot; convicted of vagabondage were locked in Bridewell Houses of Correction and forced to beat tough hemp or spin wool. Similarly, in nineteenth-century Victorian prisons, inmates under the Separate and Silent Systems were forced to perform exhausting daily hard labour such as picking tarred oakum rope, turning the crank, or climbing the treadwheel.</p>
         </div>
       </div>
     </div>
@@ -313,9 +345,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing how factors interacted, integrating precise own knowledge beyond the two stimulus points.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">First, the 1605 Gunpowder Plotters suffered gruesome public retribution because Robert Catesby and Guy Fawkes attempted the most catastrophic act of high treason in English history: hiding thirty-six barrels of gunpowder beneath Westminster to assassinate King James I, his heirs, bishops, and MPs at one stroke. After the Monteagle letter exposed the plot, the Stuart state used royal rack torture in the Tower, publicly hanged, drew, and quartered eight survivors in January 1606, and passed the 1605 Thanksgiving and 1606 Popish Recusants Acts. Thus, lacking a standing army or police force, the state relied on extreme public terror to deter future Catholic rebellion.</p>
-<p style="margin: 0 0 8px 0;">Second, King James I introduced transportation to North America from c1615 because England lacked a national prison system and needed a proportionate penalty between whipping and the gallows. County gaols were tiny, disease-ridden holding lock-ups unsuited to long sentences, yet judges hesitated to hang every petty thief. Shipping convicts for seven or fourteen years emptied crowded gaols cheaply while removing offenders 3,000 miles across the Atlantic. In this way, transportation was introduced to give judges a harsh yet non-lethal alternative between whipping and execution.</p>
-<p style="margin: 0 0 8px 0;">Finally, economic and imperial priorities shaped both overseas transportation and the start of the Bloody Code in 1688. Newly founded colonies in Virginia and Maryland desperately needed cheap indentured workers to clear forests and harvest tobacco, allowing private merchants to ship 50,000–80,000 convicts at almost zero state cost. Meanwhile, after 1688 wealthy landowner and merchant MPs—anxious to protect private shops, horses, and estates—multiplied capital statutes past fifty offences, launching the Bloody Code. Consequently, colonial labour needs and the protection of propertied wealth drove seventeenth-century shifts toward transportation and wider capital punishment.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>First, the 1605 Gunpowder Plotters suffered gruesome public retribution because Robert Catesby and Guy Fawkes attempted the most catastrophic act of high treason in English history: hiding thirty-six barrels of gunpowder beneath Westminster to assassinate King James I, his heirs, bishops, and MPs at one stroke. After the Monteagle letter exposed the plot, the Stuart state used royal rack torture in the Tower, publicly hanged, drew, and quartered eight survivors in January 1606, and passed the 1605 Thanksgiving and 1606 Popish Recusants Acts. Thus, lacking a standing army or police force, the state relied on extreme public terror to deter future Catholic rebellion.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Second, King James I introduced transportation to North America from c1615 because England lacked a national prison system and needed a proportionate penalty between whipping and the gallows. County gaols were tiny, disease-ridden holding lock-ups unsuited to long sentences, yet judges hesitated to hang every petty thief. Shipping convicts for seven or fourteen years emptied crowded gaols cheaply while removing offenders 3,000 miles across the Atlantic. In this way, transportation was introduced to give judges a harsh yet non-lethal alternative between whipping and execution.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, economic and imperial priorities shaped both overseas transportation and the start of the Bloody Code in 1688. Newly founded colonies in Virginia and Maryland desperately needed cheap indentured workers to clear forests and harvest tobacco, allowing private merchants to ship 50,000–80,000 convicts at almost zero state cost. Meanwhile, after 1688 wealthy landowner and merchant MPs—anxious to protect private shops, horses, and estates—multiplied capital statutes past fifty offences, launching the Bloody Code. Consequently, colonial labour needs and the protection of propertied wealth drove seventeenth-century shifts toward transportation and wider capital punishment.</p>
+      </div>
         </div>
       </div>
 
@@ -330,7 +374,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One striking similarity was that both mechanisms permanently removed convicted or confessed felons overseas from England as an alternative to execution on the gallows, backed by death if they returned illegally. In medieval England, a fugitive claiming forty days of Sanctuary could escape hanging by swearing before the coroner to abjure the realm from an assigned port forever. Similarly, from c1615 in early modern England, royal judges reprieved thousands of capital thieves by transporting them across the Atlantic to Virginia and Maryland for seven or fourteen years under pain of death if they returned early.</p>
+          <p class="wagoll-single-p">One striking similarity was that both mechanisms permanently removed convicted or confessed felons overseas from England as an alternative to execution on the gallows, backed by death if they returned illegally. In medieval England, a fugitive claiming forty days of Sanctuary could escape hanging by swearing before the coroner to abjure the realm from an assigned port forever. Similarly, from c1615 in early modern England, royal judges reprieved thousands of capital thieves by transporting them across the Atlantic to Virginia and Maryland for seven or fourteen years under pain of death if they returned early.</p>
         </div>
       </div>
     </div>
@@ -406,7 +450,31 @@
        &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High performance with specialist historical terminology (4m).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;Matthew Hopkins was certainly the immediate trigger who turned scattered East Anglian suspicions into England’s deadliest witch-hunt, sending roughly 112 to 200 people to the gallows in 1645–47. However, I disagree that his actions were the main underlying reason: judging by what enabled his campaign to start and what stopped it, Hopkins only flourished because the English Civil War removed royal judges across an anxious, Puritan region already shaped by James I’s laws.&lt;/p&gt;&lt;p&gt;In support of the statement, Hopkins’s greed and harsh interrogation methods directly created mass convictions. Charging frightened towns up to £23 per visit alongside John Stearne, the self-styled &quot;Witchfinder General&quot; profited from uncovering large rings of witches. Starting with eighty-year-old widow Elizabeth Clarke at Manningtree in March 1645, Hopkins bypassed England’s ban on rack torture using days of sleep deprivation, pricking for painless &quot;Devil’s marks&quot;, and river swimming tests—extracting delirious confessions of animal familiars like &quot;Vinegar Tom&quot; and seeing eighteen hanged in one day at Bury St Edmunds. Therefore, Hopkins’s interrogation methods directly escalated the death toll.&lt;/p&gt;&lt;p&gt;However, Hopkins could never have operated unchecked without the judicial breakdown caused by the English Civil War (1642–49). Normally, sceptical royal assize judges restrained local panics; wartime fighting in 1644–45 suspended regular circuits across East Anglia, leaving local magistrates willing to accept sleep-starved confessions. Crucially, as soon as regular assize judges returned in 1646–47 and banned swimming tests alongside vicar John Gaule’s protests, mass trials collapsed immediately. This proves Hopkins’s actions depended entirely on Civil War disruption removing royal legal oversight.&lt;/p&gt;&lt;p&gt;Furthermore, long-standing laws, Puritan fear, and rural poverty supplied the accusations that invited Hopkins into towns. King James I’s Daemonologie (1597) and capital 1604 Witchcraft Act already ordered hanging for consulting evil spirits. Across strongly Puritan Essex, Suffolk, and Norfolk, wartime taxes and bad harvests strained village charity: when neighbours turned away destitute elderly widows—nearly nine in ten suspects—and then suffered sick cattle or ill children, they blamed witchcraft. Consequently, pre-existing laws, religious anxiety, and poverty created the intense suspicions Hopkins exploited.&lt;/p&gt;&lt;p&gt;In conclusion, while Hopkins’s mercenary tour and sleep deprivation explain why hangings spiked so sharply, he was not the main underlying reason. Judging by what made mass trials possible and ended them, the Civil War’s disruption of assize judges—working upon Puritan fear, poverty, and the 1604 Act—was far more decisive.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+        <p>Matthew Hopkins was certainly the immediate trigger who turned scattered East Anglian suspicions into England’s deadliest witch-hunt, sending roughly 112 to 200 people to the gallows in 1645–47. However, I disagree that his actions were the main underlying reason: judging by what enabled his campaign to start and what stopped it, Hopkins only flourished because the English Civil War removed royal judges across an anxious, Puritan region already shaped by James I’s laws.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+        <p>In support of the statement, Hopkins’s greed and harsh interrogation methods directly created mass convictions. Charging frightened towns up to £23 per visit alongside John Stearne, the self-styled &quot;Witchfinder General&quot; profited from uncovering large rings of witches. Starting with eighty-year-old widow Elizabeth Clarke at Manningtree in March 1645, Hopkins bypassed England’s ban on rack torture using days of sleep deprivation, pricking for painless &quot;Devil’s marks&quot;, and river swimming tests—extracting delirious confessions of animal familiars like &quot;Vinegar Tom&quot; and seeing eighteen hanged in one day at Bury St Edmunds. Therefore, Hopkins’s interrogation methods directly escalated the death toll.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+        <p>However, Hopkins could never have operated unchecked without the judicial breakdown caused by the English Civil War (1642–49). Normally, sceptical royal assize judges restrained local panics; wartime fighting in 1644–45 suspended regular circuits across East Anglia, leaving local magistrates willing to accept sleep-starved confessions. Crucially, as soon as regular assize judges returned in 1646–47 and banned swimming tests alongside vicar John Gaule’s protests, mass trials collapsed immediately. This proves Hopkins’s actions depended entirely on Civil War disruption removing royal legal oversight.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+        <p>Furthermore, long-standing laws, Puritan fear, and rural poverty supplied the accusations that invited Hopkins into towns. King James I’s Daemonologie (1597) and capital 1604 Witchcraft Act already ordered hanging for consulting evil spirits. Across strongly Puritan Essex, Suffolk, and Norfolk, wartime taxes and bad harvests strained village charity: when neighbours turned away destitute elderly widows—nearly nine in ten suspects—and then suffered sick cattle or ill children, they blamed witchcraft. Consequently, pre-existing laws, religious anxiety, and poverty created the intense suspicions Hopkins exploited.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, while Hopkins’s mercenary tour and sleep deprivation explain why hangings spiked so sharply, he was not the main underlying reason. Judging by what made mass trials possible and ended them, the Civil War’s disruption of assize judges—working upon Puritan fear, poverty, and the 1604 Act—was far more decisive.</p>
+      </div>
         </div>
       </div>
 
@@ -415,13 +483,13 @@
           <span>Page 13 &bull; Question 3 • Similarity or Difference Across Eras (5 mins)</span>
           <span class="tariff-chip">4 Marks</span>
         </div>
-        <div class="stem-line">Explain one way in which the swimming test used during the 1645–47 witch-hunts was similar to trial by cold water in medieval England (before 1215). [4 marks]</div>
+        <div class="stem-line">Explain one way in which the swimming test used during the 1645–47 witch-hunts was similar to trial by cold water in medieval England before 1215. [4 marks]</div>
         <div class="clue-box"><strong>Edexcel Paper 1 Q3 Similarity / Difference Tariff (4 Marks — AO1: 2, AO2: 2):</strong><br>
        &bull; <strong>1–2 Marks:</strong> Identifies one valid similarity or difference (1m) or supports ONLY ONE of the two named periods with specific detail (2m).<br>
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One clear similarity was the supernatural religious belief that pure water would reject a guilty sinner by making them float on the surface while accepting an innocent person who sank. In medieval England before Pope Innocent III’s 1215 ban, suspects in trial by cold water were lowered on a rope after a priest’s blessing, with floating judged as God’s proof of guilt. Similarly, during the 1645–47 East Anglian witch-hunts—drawing on King James I’s Daemonologie—Matthew Hopkins swam suspects bound cross-handed in rivers, claiming water rejected witches who had renounced Christian baptism.</p>
+          <p class="wagoll-single-p">One clear similarity was the supernatural religious belief that pure water would reject a guilty sinner by making them float on the surface while accepting an innocent person who sank. In medieval England before Pope Innocent III’s 1215 ban, suspects in trial by cold water were lowered on a rope after a priest’s blessing, with floating judged as God’s proof of guilt. Similarly, during the 1645–47 East Anglian witch-hunts—drawing on King James I’s Daemonologie—Matthew Hopkins swam suspects bound cross-handed in rivers, claiming water rejected witches who had renounced Christian baptism.</p>
         </div>
       </div>
     </div>

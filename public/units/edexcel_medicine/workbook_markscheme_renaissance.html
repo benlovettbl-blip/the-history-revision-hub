@@ -19,8 +19,12 @@
     .tariff-chip { background: #fef2f2; color: #7f1d1d; border: 1px solid #fecaca; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
     .stem-line { font-weight: 700; font-size: 0.92rem; color: #0f172a; margin-bottom: 7px; line-height: 1.38; }
     .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-bottom: 8px; color: #1e293b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 11px 13px; border-radius: 6px; font-size: 0.87rem; line-height: 1.56; color: #0f172a; }
-    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #991b1b; margin-bottom: 4px; letter-spacing: 0.03em; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.87rem; line-height: 1.58; color: #0f172a; }
+    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #991b1b; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #991b1b; border-radius: 5px; padding: 8px 11px; margin: 0 0 10px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #991b1b; margin-bottom: 4px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
     .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
@@ -29,8 +33,8 @@
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-block { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
     }
   </style>
 </head>
@@ -215,7 +219,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing factor interaction, integrating precise own knowledge beyond stimulus.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major reason new ideas in medicine spread more rapidly in the period c1500–c1700 was Johannes Gutenberg’s movable metal-type printing press , introduced to Westminster by William Caxton in 1476. Previously, tired monks hand-copied manuscripts slowly inside monastic scriptoria, creating frequent transcription errors and letting the Church control what was copied. Mechanical printing produced thousands of identical editions of landmark texts—such as Andreas Vesalius’s De Humani Corporis Fabrica (1543)—complete with sharp woodcut anatomy diagrams that travelled rapidly across European universities. Therefore, new ideas in medicine were able to spread more rapidly because printing broke monastic censorship and made accurate books widely available. Furthermore, new medical ideas spread more rapidly following the founding of the Royal Society in 1660 and its monthly journal Philosophical Transactions (1665) . Granted a Royal Charter by King Charles II in 1662 under the motto Nullius in Verba (‘Take nobody’s word for it’), Fellows insisted on repeatable physical proof rather than ancient books. Secretary Henry Oldenburg’s 1665 periodical used expert peer review and published laboratory trials—including Robert Hooke’s Micrographia (1665)—in clear English and Latin, letting distant scholars replicate experiments within weeks. Consequently, new ideas in medicine spread more rapidly because organised scientific journals shared verified breakthroughs quickly across Europe. Finally, dissemination sped up through the shift from university Latin to vernacular English medical publishing . Royal engraver Thomas Geminus copied Vesalius’s illustrations onto sharp copperplates in London in 1545, and Nicholas Udall translated the guide into everyday English in 1553. Breaking the elite Latin barrier let non-Latinate barber-surgeons, apothecaries, and householders read and apply new anatomical findings directly. As a result, new ideas in medicine spread more rapidly throughout c1500–c1700.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>One major reason new ideas in medicine spread more rapidly in the period c1500–c1700 was <strong>Johannes Gutenberg’s movable metal-type printing press</strong>, introduced to Westminster by William Caxton in 1476. Previously, tired monks hand-copied manuscripts slowly inside monastic scriptoria, creating frequent transcription errors and letting the Church control what was copied. Mechanical printing produced thousands of identical editions of landmark texts—such as Andreas Vesalius’s <em>De Humani Corporis Fabrica</em> (1543)—complete with sharp woodcut anatomy diagrams that travelled rapidly across European universities. Therefore, new ideas in medicine were able to spread more rapidly because printing broke monastic censorship and made accurate books widely available.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Furthermore, new medical ideas spread more rapidly following the <strong>founding of the Royal Society in 1660 and its monthly journal <em>Philosophical Transactions</em> (1665)</strong>. Granted a Royal Charter by King Charles II in 1662 under the motto <em>Nullius in Verba</em> (‘Take nobody’s word for it’), Fellows insisted on repeatable physical proof rather than ancient books. Secretary Henry Oldenburg’s 1665 periodical used expert peer review and published laboratory trials—including Robert Hooke’s <em>Micrographia</em> (1665)—in clear English and Latin, letting distant scholars replicate experiments within weeks. Consequently, new ideas in medicine spread more rapidly because organised scientific journals shared verified breakthroughs quickly across Europe.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, dissemination sped up through the <strong>shift from university Latin to vernacular English medical publishing</strong>. Royal engraver Thomas Geminus copied Vesalius’s illustrations onto sharp copperplates in London in 1545, and Nicholas Udall translated the guide into everyday English in 1553. Breaking the elite Latin barrier let non-Latinate barber-surgeons, apothecaries, and householders read and apply new anatomical findings directly. As a result, new ideas in medicine spread more rapidly throughout c1500–c1700.</p>
+      </div>
         </div>
       </div>
 
@@ -232,7 +250,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One way in which ideas were similar was the enduring influence of the Theory of the Four Humours . In the Medieval period, physicians diagnosed illnesses by assessing imbalances between blood, phlegm, yellow bile, and black bile. Similarly, during the Renaissance, most practising physicians and domestic healers continued using humoral purging and bleeding to treat everyday sickness. Therefore, despite anatomical discoveries, ordinary medical practice remained grounded in ancient humoral theory across both centuries.</p>
+          <p class="wagoll-single-p">One way in which ideas were similar was the enduring influence of the <strong>Theory of the Four Humours</strong>. In the Medieval period, physicians diagnosed illnesses by assessing imbalances between blood, phlegm, yellow bile, and black bile. Similarly, during the Renaissance, most practising physicians and domestic healers continued using humoral purging and bleeding to treat everyday sickness. Therefore, despite anatomical discoveries, ordinary medical practice remained grounded in ancient humoral theory across both centuries.</p>
         </div>
       </div>
     </div>
@@ -307,7 +325,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing factor interaction, integrating precise own knowledge beyond stimulus.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major reason Thomas Sydenham was an important figure in seventeenth-century medicine was his insistence on bedside observation and classifying diseases into distinct species . Previously, Galenic theory taught that every patient suffered from a wholly personal humoral imbalance, so doctors relied on urine flasks and star charts. Known as the ‘English Hippocrates’, Sydenham tracked pulses, breathing, and rashes directly beside London sickbeds and used botanical taxonomy to prove different sufferers with the same illness shared uniform symptoms. Therefore, Thomas Sydenham was an important figure in the development of medicine because he shifted diagnosis away from bookish guesswork toward direct bedside evidence. Furthermore, Sydenham gained lasting importance through his clinical textbook Observationes Medicae (1676) . Drawing on careful daily case notes, he founded accurate differential diagnosis by separating measles and scarlet fever as distinct diseases for the first time, alongside precise descriptions of gout. Despite conservative opposition from the Royal College of Physicians, Observationes Medicae became a standard training manual for medical students across Britain and Europe for two hundred years. Consequently, Sydenham was an important figure in seventeenth-century medicine because his book taught generations of doctors how to identify specific diseases accurately. Finally, Sydenham was important because he championed practical treatments tested by clinical results rather than humoral rules . Rejecting traditional ‘sweating’ blankets that caused fatal heatstroke in smallpox sufferers, he opened bedroom windows and gave light broths and cool barley water, raising survival rates. He also popularised South American cinchona bark containing quinine to halt malaria fevers and liquid laudanum for pain relief, even though neither fitted Galenic categories. As a result, Thomas Sydenham was an important figure in seventeenth-century medicine because he proved real-world bedside results mattered more than ancient dogma.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>One major reason Thomas Sydenham was an important figure in seventeenth-century medicine was his <strong>insistence on bedside observation and classifying diseases into distinct species</strong>. Previously, Galenic theory taught that every patient suffered from a wholly personal humoral imbalance, so doctors relied on urine flasks and star charts. Known as the ‘English Hippocrates’, Sydenham tracked pulses, breathing, and rashes directly beside London sickbeds and used botanical taxonomy to prove different sufferers with the same illness shared uniform symptoms. Therefore, Thomas Sydenham was an important figure in the development of medicine because he shifted diagnosis away from bookish guesswork toward direct bedside evidence.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Furthermore, Sydenham gained lasting importance through his <strong>clinical textbook <em>Observationes Medicae</em> (1676)</strong>. Drawing on careful daily case notes, he founded accurate differential diagnosis by separating measles and scarlet fever as distinct diseases for the first time, alongside precise descriptions of gout. Despite conservative opposition from the Royal College of Physicians, <em>Observationes Medicae</em> became a standard training manual for medical students across Britain and Europe for two hundred years. Consequently, Sydenham was an important figure in seventeenth-century medicine because his book taught generations of doctors how to identify specific diseases accurately.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, Sydenham was important because he <strong>championed practical treatments tested by clinical results rather than humoral rules</strong>. Rejecting traditional ‘sweating’ blankets that caused fatal heatstroke in smallpox sufferers, he opened bedroom windows and gave light broths and cool barley water, raising survival rates. He also popularised South American cinchona bark containing quinine to halt malaria fevers and liquid laudanum for pain relief, even though neither fitted Galenic categories. As a result, Thomas Sydenham was an important figure in seventeenth-century medicine because he proved real-world bedside results mattered more than ancient dogma.</p>
+      </div>
         </div>
       </div>
 
@@ -324,7 +356,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One way in which ideas about treatment were different was the shift from universal humoral rebalancing to targeted remedies for specific diseases . In the Medieval period (c1250–c1500), doctors viewed every fever as an imbalance of the Four Humours and used bloodletting, purging, and Galenic opposites. In contrast, during the Renaissance (c1500–c1700), physicians like Thomas Sydenham grouped illnesses into distinct species and prescribed specific imported remedies like South American cinchona bark (containing quinine) to cure malaria fevers.</p>
+          <p class="wagoll-single-p">One way in which ideas about treatment were different was the shift from universal humoral rebalancing to <strong>targeted remedies for specific diseases</strong>. In the Medieval period (c1250–c1500), doctors viewed every fever as an imbalance of the Four Humours and used bloodletting, purging, and Galenic opposites. In contrast, during the Renaissance (c1500–c1700), physicians like Thomas Sydenham grouped illnesses into distinct species and prescribed specific imported remedies like South American cinchona bark (containing quinine) to cure malaria fevers.</p>
         </div>
       </div>
     </div>
@@ -399,7 +431,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing factor interaction, integrating precise own knowledge beyond stimulus.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One decisive reason Andreas Vesalius made significant breakthroughs in human anatomy was his insistence on personally dissecting human corpses rather than relying on animal texts . Breaking medieval custom where professors read Latin from high chairs while barber-surgeons cut below, twenty-two-year-old Vesalius held the scalpel himself inside Padua’s crowded dissection theatre from 1537. Checking fresh human cadavers supplied by Venetian judges against classical books exposed around 300 anatomical errors caused because Roman law had forced Galen to dissect pigs, dogs, and apes. Therefore, Andreas Vesalius made significant breakthroughs in understanding human anatomy because direct observation replaced blind obedience to ancient books. Furthermore, Vesalius achieved major breakthroughs by systematically disproving key Galenic errors about human bones and the heart . First-hand human dissection proved the human lower jaw was one fused bone rather than two halves and the breastbone (sternum) had three segments rather than seven. Most crucially, he showed the heart’s dividing wall (septum) was solid muscle with zero invisible pores through which blood could seep, directly paving the way for William Harvey’s work on circulation. Consequently, Vesalius made significant breakthroughs in sixteenth-century anatomy by establishing accurate facts about human structure. Finally, Vesalius turned his dissections into lasting European breakthroughs through De Humani Corporis Fabrica (1543) and Renaissance printing . Printed in Basel by Johannes Oporinus with over 200 lifelike woodcuts from Titian’s studio, the volume matched numbered diagrams to clear Latin notes—and was swiftly copied onto copperplates in London by Thomas Geminus (1545) and translated into English by Nicholas Udall (1553). As a result, Andreas Vesalius made significant breakthroughs in the understanding of human anatomy because mass-printed visual evidence trained students and barber-surgeons across Europe.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>One decisive reason Andreas Vesalius made significant breakthroughs in human anatomy was his <strong>insistence on personally dissecting human corpses rather than relying on animal texts</strong>. Breaking medieval custom where professors read Latin from high chairs while barber-surgeons cut below, twenty-two-year-old Vesalius held the scalpel himself inside Padua’s crowded dissection theatre from 1537. Checking fresh human cadavers supplied by Venetian judges against classical books exposed around 300 anatomical errors caused because Roman law had forced Galen to dissect pigs, dogs, and apes. Therefore, Andreas Vesalius made significant breakthroughs in understanding human anatomy because direct observation replaced blind obedience to ancient books.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Furthermore, Vesalius achieved major breakthroughs by <strong>systematically disproving key Galenic errors about human bones and the heart</strong>. First-hand human dissection proved the human lower jaw was one fused bone rather than two halves and the breastbone (sternum) had three segments rather than seven. Most crucially, he showed the heart’s dividing wall (septum) was solid muscle with zero invisible pores through which blood could seep, directly paving the way for William Harvey’s work on circulation. Consequently, Vesalius made significant breakthroughs in sixteenth-century anatomy by establishing accurate facts about human structure.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, Vesalius turned his dissections into lasting European breakthroughs through <strong><em>De Humani Corporis Fabrica</em> (1543) and Renaissance printing</strong>. Printed in Basel by Johannes Oporinus with over 200 lifelike woodcuts from Titian’s studio, the volume matched numbered diagrams to clear Latin notes—and was swiftly copied onto copperplates in London by Thomas Geminus (1545) and translated into English by Nicholas Udall (1553). As a result, Andreas Vesalius made significant breakthroughs in the understanding of human anatomy because mass-printed visual evidence trained students and barber-surgeons across Europe.</p>
+      </div>
         </div>
       </div>
 
@@ -416,7 +462,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One way in which anatomical training was similar was the central importance of first-hand human dissection . In the Renaissance, Andreas Vesalius established that medical students must dissect human cadavers personally rather than relying on ancient texts. Similarly, in eighteenth- and nineteenth-century surgical schools like William Hunter&#39;s Great Windmill Street school, students were required to dissect human bodies individually. Therefore, direct observation of the human body remained the universal foundation of anatomical education in both eras.</p>
+          <p class="wagoll-single-p">One way in which anatomical training was similar was the central importance of <strong>first-hand human dissection</strong>. In the Renaissance, Andreas Vesalius established that medical students must dissect human cadavers personally rather than relying on ancient texts. Similarly, in eighteenth- and nineteenth-century surgical schools like William Hunter&#39;s Great Windmill Street school, students were required to dissect human bodies individually. Therefore, direct observation of the human body remained the universal foundation of anatomical education in both eras.</p>
         </div>
       </div>
     </div>
@@ -491,7 +537,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing factor interaction, integrating precise own knowledge beyond stimulus.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major reason William Harvey’s discovery was a breakthrough in seventeenth-century medicine was his live experimental proof of heart pumping and one-way venous flow . Building on his Padua tutor Girolamo Fabricius’s discovery of pocket-like valves in veins, Harvey recognised those flaps ensured blood flowed strictly back toward the heart. Because mammal hearts beat too quickly to follow, he dissected cold-blooded frogs, toads, and snakes whose slow contractions showed the heart acted as a muscular pump driving blood outward into arteries. Therefore, William Harvey’s discovery was a major breakthrough in medicine because direct observation revealed the true mechanical working of the heart. Furthermore, Harvey’s work marked a major breakthrough because De Motu Cordis (1628) proved blood circulation using mathematics and live human tests . Measuring cardiac chambers, Harvey calculated that at two ounces per beat and seventy beats per minute, the heart pumped over 500 pints every hour—three times an adult’s weight—making it impossible for digested food in the liver to manufacture fresh blood continuously. His forearm tourniquet test on living volunteers visibly proved arterial blood entered the arm and returned strictly through valved veins. Consequently, Harvey’s discovery of the circulation of the blood was a major breakthrough because repeatable proof replaced ancient guesswork. Finally, Harvey’s discovery was a major breakthrough because it shattered Galen’s 1,400-year-old physiology and undermined humoral bloodletting . Proving a fixed volume of blood circulated in an endless closed loop disproved Galen’s claim that the liver burned food into blood and paved the way for Marcello Malpighi to spot microscopic capillaries in frog lungs in 1661. As a result, William Harvey’s discovery was a major breakthrough in seventeenth-century medicine because it transformed understanding of human physiology.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>One major reason William Harvey’s discovery was a breakthrough in seventeenth-century medicine was his <strong>live experimental proof of heart pumping and one-way venous flow</strong>. Building on his Padua tutor Girolamo Fabricius’s discovery of pocket-like valves in veins, Harvey recognised those flaps ensured blood flowed strictly back toward the heart. Because mammal hearts beat too quickly to follow, he dissected cold-blooded frogs, toads, and snakes whose slow contractions showed the heart acted as a muscular pump driving blood outward into arteries. Therefore, William Harvey’s discovery was a major breakthrough in medicine because direct observation revealed the true mechanical working of the heart.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Furthermore, Harvey’s work marked a major breakthrough because <strong><em>De Motu Cordis</em> (1628) proved blood circulation using mathematics and live human tests</strong>. Measuring cardiac chambers, Harvey calculated that at two ounces per beat and seventy beats per minute, the heart pumped over 500 pints every hour—three times an adult’s weight—making it impossible for digested food in the liver to manufacture fresh blood continuously. His forearm tourniquet test on living volunteers visibly proved arterial blood entered the arm and returned strictly through valved veins. Consequently, Harvey’s discovery of the circulation of the blood was a major breakthrough because repeatable proof replaced ancient guesswork.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, Harvey’s discovery was a major breakthrough because it <strong>shattered Galen’s 1,400-year-old physiology and undermined humoral bloodletting</strong>. Proving a fixed volume of blood circulated in an endless closed loop disproved Galen’s claim that the liver burned food into blood and paved the way for Marcello Malpighi to spot microscopic capillaries in frog lungs in 1661. As a result, William Harvey’s discovery was a major breakthrough in seventeenth-century medicine because it transformed understanding of human physiology.</p>
+      </div>
         </div>
       </div>
 
@@ -508,7 +568,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One way in which ideas were different was the understanding of blood movement and circulation . In the Medieval period, physicians accepted Galen&#39;s belief that venous blood was continuously produced by the liver and consumed by tissues as fuel. In contrast, in the Renaissance, William Harvey proved in 1628 that blood circulated continuously in a closed, one-way system pumped by the heart. Therefore, understanding changed from viewing the body as a consumption furnace to a mechanical circulatory system.</p>
+          <p class="wagoll-single-p">One way in which ideas were different was the understanding of <strong>blood movement and circulation</strong>. In the Medieval period, physicians accepted Galen&#39;s belief that venous blood was continuously produced by the liver and consumed by tissues as fuel. In contrast, in the Renaissance, William Harvey proved in 1628 that blood circulated continuously in a closed, one-way system pumped by the heart. Therefore, understanding changed from viewing the body as a consumption furnace to a mechanical circulatory system.</p>
         </div>
       </div>
     </div>
@@ -584,7 +644,31 @@
        &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High accuracy and specialist medical terminology (4m).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">I strongly disagree with the statement that approaches in 1665 were ‘completely different’: while London’s municipal authorities enforced vastly more organised quarantine and civic policing in 1665 than in 1348, medical treatments, miasma prevention, and supernatural fears showed deep continuity. On the one hand, civic regulation and public enforcement during the 1665 Great Plague went far beyond anything achieved during the 1348 Black Death. In 1348, King Edward III issued royal orders against London butchery dumping and Gloucester tried locking gates, yet local government largely collapsed under rapid death rates. By contrast, London’s 1665 Plague Orders established systematic bureaucracy: armed street watchmen nailed infected households shut for forty days behind a painted foot-high red cross and ‘Lord Have Mercy Upon Us!’, female parish Searchers logged night burials for weekly Bills of Mortality, public gatherings were banned, and parish pest houses opened outside city walls. Therefore, government policing and organised containment were genuinely transformed in 1665. On the other hand, attempts to prevent contagion through cleaning the air remained rooted in the exact same miasma theory as 1348. Just as medieval councils burned fragrant herbs and tar barrels in 1349, 1665 officials burned coal, pitch, and sulphur in smoky street braziers day and night while citizens held clove-stuffed pomanders to their noses and parents pushed children to smoke clay tobacco pipes. Worse still, blaming pet fur for carrying miasma led London’s Lord Mayor to order the slaughter of 200,000 dogs and cats—wiping out rat predators and letting flea-infested black rats spread plague faster. Consequently, preventative ideas stayed stuck in medieval miasma thinking. Furthermore, religious panic, flight, and useless sickbed cures remained virtually identical because neither era knew about bacteria or rat fleas. In 1665, Londoners read comets and eclipses as divine wrath and held fasts and church prayers just as 1348 communities had done, while Charles II, courtiers, and over thirty physicians fled to Oxford and Salisbury, leaving 400,000 poorer citizens trapped inside city walls. Folk healers even copied medieval desperate cures by strapping plucked live pigeons onto blackened buboes alongside useless bleeding. As a result, human panic and medical helplessness showed strong continuity. In conclusion, approaches in 1665 were certainly not ‘completely different’: only municipal enforcement and quarantine paperwork became far more systematic, whereas underlying medical beliefs, personal prevention, and religious reactions stayed fundamentally medieval until modern bacteriology.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+        <p>I strongly disagree with the statement that approaches in 1665 were ‘completely different’: while London’s municipal authorities enforced vastly more organised quarantine and civic policing in 1665 than in 1348, medical treatments, miasma prevention, and supernatural fears showed deep continuity.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+        <p>On the one hand, civic regulation and public enforcement during the 1665 Great Plague went far beyond anything achieved during the 1348 Black Death. In 1348, King Edward III issued royal orders against London butchery dumping and Gloucester tried locking gates, yet local government largely collapsed under rapid death rates. By contrast, London’s 1665 Plague Orders established systematic bureaucracy: armed street watchmen nailed infected households shut for forty days behind a painted foot-high red cross and ‘Lord Have Mercy Upon Us!’, female parish Searchers logged night burials for weekly Bills of Mortality, public gatherings were banned, and parish pest houses opened outside city walls. Therefore, government policing and organised containment were genuinely transformed in 1665.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+        <p>On the other hand, attempts to prevent contagion through cleaning the air remained rooted in the exact same miasma theory as 1348. Just as medieval councils burned fragrant herbs and tar barrels in 1349, 1665 officials burned coal, pitch, and sulphur in smoky street braziers day and night while citizens held clove-stuffed pomanders to their noses and parents pushed children to smoke clay tobacco pipes. Worse still, blaming pet fur for carrying miasma led London’s Lord Mayor to order the slaughter of 200,000 dogs and cats—wiping out rat predators and letting flea-infested black rats spread plague faster. Consequently, preventative ideas stayed stuck in medieval miasma thinking.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+        <p>Furthermore, religious panic, flight, and useless sickbed cures remained virtually identical because neither era knew about bacteria or rat fleas. In 1665, Londoners read comets and eclipses as divine wrath and held fasts and church prayers just as 1348 communities had done, while Charles II, courtiers, and over thirty physicians fled to Oxford and Salisbury, leaving 400,000 poorer citizens trapped inside city walls. Folk healers even copied medieval desperate cures by strapping plucked live pigeons onto blackened buboes alongside useless bleeding. As a result, human panic and medical helplessness showed strong continuity.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, approaches in 1665 were certainly not ‘completely different’: only municipal enforcement and quarantine paperwork became far more systematic, whereas underlying medical beliefs, personal prevention, and religious reactions stayed fundamentally medieval until modern bacteriology.</p>
+      </div>
         </div>
       </div>
 
@@ -601,7 +685,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One way in which government responses were different was the level of organised municipal enforcement . During the 1348 Black Death, local government collapsed and offered almost no coordinated national policy. In contrast, in 1665, the Lord Mayor of London implemented comprehensive Plague Orders: appointing searchers and wardens, killing 40,000 dogs and 200,000 cats, banning public assemblies, and burning fires in streets. Therefore, response changed from helpless municipal inaction to systematic civic regulation.</p>
+          <p class="wagoll-single-p">One way in which government responses were different was the level of <strong>organised municipal enforcement</strong>. During the 1348 Black Death, local government collapsed and offered almost no coordinated national policy. In contrast, in 1665, the Lord Mayor of London implemented comprehensive Plague Orders: appointing searchers and wardens, killing 40,000 dogs and 200,000 cats, banning public assemblies, and burning fires in streets. Therefore, response changed from helpless municipal inaction to systematic civic regulation.</p>
         </div>
       </div>
     </div>

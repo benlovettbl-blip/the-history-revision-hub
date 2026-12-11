@@ -19,8 +19,12 @@
     .tariff-chip { background: #fef2f2; color: #7f1d1d; border: 1px solid #fecaca; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
     .stem-line { font-weight: 700; font-size: 0.92rem; color: #0f172a; margin-bottom: 7px; line-height: 1.38; }
     .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-bottom: 8px; color: #1e293b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 11px 13px; border-radius: 6px; font-size: 0.87rem; line-height: 1.56; color: #0f172a; }
-    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #991b1b; margin-bottom: 4px; letter-spacing: 0.03em; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.87rem; line-height: 1.58; color: #0f172a; }
+    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #991b1b; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #991b1b; border-radius: 5px; padding: 8px 11px; margin: 0 0 10px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #991b1b; margin-bottom: 4px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
     .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
@@ -29,8 +33,8 @@
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-block { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
     }
   </style>
 </head>
@@ -139,7 +143,7 @@
       <tr>
         <td style="font-weight: 800; white-space: nowrap; width: 64px;">p.3 #7</td>
         <td style="font-weight: 700; width: 28%;">2007–24<div style="color: #991b1b;">Lung Cancer: Oncology &amp;amp; State Bans</div><span style="font-size: 0.72rem; color: #64748b;">(KT 4.5 &amp;bull; 4.2)</span></td>
-        <td><strong>&#9666; Left Branch:</strong> ◂ PET-CT, VATS &amp;amp; Immunotherapy</td>
+        <td><strong>&#9666; Left Branch:</strong> ◂ PET-CT, Keyhole &amp;amp; Immunotherapy</td>
         <td><strong>Right Branch &#9656;:</strong> 2007 Smoking Ban &amp;amp; Plain Packs ▸</td>
       </tr></tbody>
       </table>
@@ -215,7 +219,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing factor interaction, integrating precise own knowledge beyond stimulus.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major reason there was rapid progress in understanding the causes of disease from c1900 to the present was Rosalind Franklin’s Photograph 51 (1952) and Watson and Crick’s DNA double helix (1953) . Although Mendel’s 1900 rediscovery and microscopes showing chromosomes proved traits were inherited, researchers mistakenly thought bodily proteins carried heredity until Franklin used X-ray crystallography at King’s College London to reveal DNA’s helical X-pattern. Using her exact measurements, James Watson and Francis Crick worked out base-pairing rules in 1953, explaining how genetic blueprints copied across generations. Therefore, there was rapid progress in understanding the causes of disease because DNA unlocked hereditary conditions that Germ Theory could never explain. Furthermore, understanding of disease causes accelerated rapidly through automated supercomputers and the Human Genome Project (1990–2003) . Coordinated in Britain by the Wellcome Trust and Medical Research Council alongside international laboratories, automated sequencers decoded all three billion base pairs across 25,000 human genes by April 2003 and published data freely each night. Pinpointing over 4,000 faulty genes—including cystic fibrosis, sickle cell anaemia, and BRCA1/2 breast cancer mutations—let doctors identify inherited risk through simple blood or saliva swabs. Consequently, there was rapid progress in understanding the causes of disease because genetic screening revealed exact molecular faults early. Finally, medical understanding expanded rapidly through large-scale lifestyle and environmental studies . Once clean water and antibiotics lengthened British lifespans past seventy-five, population research proved that non-infectious habits—especially cigarette smoking causing lung cancer, alongside high-sugar diets, lack of exercise, and excessive alcohol driving coronary heart disease—were major killers. As a result, there was rapid progress in understanding the causes of disease in c1900–present because science mapped both genetic and lifestyle triggers.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>One major reason there was rapid progress in understanding the causes of disease from c1900 to the present was <strong>Rosalind Franklin’s Photograph 51 (1952) and Watson and Crick’s DNA double helix (1953)</strong>. Although Mendel’s 1900 rediscovery and microscopes showing chromosomes proved traits were inherited, researchers mistakenly thought bodily proteins carried heredity until Franklin used X-ray crystallography at King’s College London to reveal DNA’s helical X-pattern. Using her exact measurements, James Watson and Francis Crick worked out base-pairing rules in 1953, explaining how genetic blueprints copied across generations. Therefore, there was rapid progress in understanding the causes of disease because DNA unlocked hereditary conditions that Germ Theory could never explain.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Furthermore, understanding of disease causes accelerated rapidly through <strong>automated supercomputers and the Human Genome Project (1990–2003)</strong>. Coordinated in Britain by the Wellcome Trust and Medical Research Council alongside international laboratories, automated sequencers decoded all three billion base pairs across 25,000 human genes by April 2003 and published data freely each night. Pinpointing over 4,000 faulty genes—including cystic fibrosis, sickle cell anaemia, and BRCA1/2 breast cancer mutations—let doctors identify inherited risk through simple blood or saliva swabs. Consequently, there was rapid progress in understanding the causes of disease because genetic screening revealed exact molecular faults early.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, medical understanding expanded rapidly through <strong>large-scale lifestyle and environmental studies</strong>. Once clean water and antibiotics lengthened British lifespans past seventy-five, population research proved that non-infectious habits—especially cigarette smoking causing lung cancer, alongside high-sugar diets, lack of exercise, and excessive alcohol driving coronary heart disease—were major killers. As a result, there was rapid progress in understanding the causes of disease in c1900–present because science mapped both genetic and lifestyle triggers.</p>
+      </div>
         </div>
       </div>
 
@@ -232,7 +250,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One way in which scientific methods were different was the ability to observe sub-microscopic structures using advanced technology . In the nineteenth century, scientists relied on optical light microscopes, which could only view bacteria and could not resolve viruses. In contrast, the invention of the electron microscope in 1931 and DNA sequencing in 1953 allowed twentieth-century researchers to view viruses and map genetic causes of disease. Therefore, investigation advanced from cellular microbiology to molecular and genetic pathology.</p>
+          <p class="wagoll-single-p">One way in which scientific methods were different was the ability to observe sub-microscopic structures using <strong>advanced technology</strong>. In the nineteenth century, scientists relied on optical light microscopes, which could only view bacteria and could not resolve viruses. In contrast, the invention of the electron microscope in 1931 and DNA sequencing in 1953 allowed twentieth-century researchers to view viruses and map genetic causes of disease. Therefore, investigation advanced from cellular microbiology to molecular and genetic pathology.</p>
         </div>
       </div>
     </div>
@@ -308,7 +326,31 @@
        &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High accuracy and specialist medical terminology (4m).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">I slightly disagree with the statement: while technological innovations in medical diagnosis transformed hospital care for acute injuries and hidden internal illnesses, preventative public health lifestyle campaigns saved even more lives by tackling chronic diseases like lung cancer and heart disease before patients reached hospital. On the one hand, diagnostic technology gave doctors unprecedented ability to detect internal disease accurately and painlessly from c1900 onward. Building on Wilhelm Röntgen’s 1895 X-rays, John Macintyre’s 1896 Glasgow radiology unit, and WWI mobile X-ray vans, mid-century labs introduced routine blood tests and 1950s fibre-optic endoscopes that inspected stomachs and airways without open exploratory surgery. From 1971, Godfrey Hounsfield’s CT scanner assembled 3D organ slices to see past ribs and skulls, joined by 1980s MRI soft-tissue scans, electronic bedside monitors, and PET-CT radioactive glucose scans with bronchoscopy biopsies. Therefore, diagnostic technology drastically improved survival by catching internal tumours and trauma early. On the other hand, changing disease patterns after 1950 meant lifestyle prevention became vital as clean water and antibiotics pushed average British lifespans past seventy-five. Chronic illnesses—coronary heart disease, Type 2 diabetes, and smoking-related lung cancer—soon led national mortality, draining NHS budgets. Crucially, because lungs lack pain receptors, tumours often grew silently to late Stage 3 or 4 before patients visited a GP, limiting what even CT scans could cure. Consequently, statutory campaigns such as mandatory 1983 seatbelts, ‘5 a day’, Change4Life, the Soft Drinks Levy, England’s 2007 public smoking ban (which swiftly cut secondhand-smoke heart attacks), and 2016 plain tobacco packaging prevented hundreds of thousands of illnesses altogether. Furthermore, diagnostic advances achieved maximum health impact only when combined with genetic screening and NHS treatment pathways. Following the Human Genome Project (2003), simple BRCA1/2 DNA swabs let women with family risk choose preventative mastectomies before tumours formed, while early CT detection worked alongside VATS keyhole surgery, CyberKnife radiotherapy, and targeted genetic oncology tablets. As a result, modern diagnosis depended on prevention and clinical therapy to turn early detection into long-term survival. In conclusion, although X-rays, endoscopes, CT, and MRI scanners revolutionised clinical detection in hospitals, public health lifestyle campaigns—especially anti-smoking legislation—were slightly more important overall between c1900 and the present because stopping chronic disease at source saved far more lives than late hospital treatment.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+        <p>I slightly disagree with the statement: while technological innovations in medical diagnosis transformed hospital care for acute injuries and hidden internal illnesses, preventative public health lifestyle campaigns saved even more lives by tackling chronic diseases like lung cancer and heart disease before patients reached hospital.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+        <p>On the one hand, diagnostic technology gave doctors unprecedented ability to detect internal disease accurately and painlessly from c1900 onward. Building on Wilhelm Röntgen’s 1895 X-rays, John Macintyre’s 1896 Glasgow radiology unit, and WWI mobile X-ray vans, mid-century labs introduced routine blood tests and 1950s fibre-optic endoscopes that inspected stomachs and airways without open exploratory surgery. From 1971, Godfrey Hounsfield’s CT scanner assembled 3D organ slices to see past ribs and skulls, joined by 1980s MRI soft-tissue scans, electronic bedside monitors, and PET-CT radioactive glucose scans with bronchoscopy biopsies. Therefore, diagnostic technology drastically improved survival by catching internal tumours and trauma early.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+        <p>On the other hand, changing disease patterns after 1950 meant lifestyle prevention became vital as clean water and antibiotics pushed average British lifespans past seventy-five. Chronic illnesses—coronary heart disease, Type 2 diabetes, and smoking-related lung cancer—soon led national mortality, draining NHS budgets. Crucially, because lungs lack pain receptors, tumours often grew silently to late Stage 3 or 4 before patients visited a GP, limiting what even CT scans could cure. Consequently, statutory campaigns such as mandatory 1983 seatbelts, ‘5 a day’, Change4Life, the Soft Drinks Levy, England’s 2007 public smoking ban (which swiftly cut secondhand-smoke heart attacks), and 2016 plain tobacco packaging prevented hundreds of thousands of illnesses altogether.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+        <p>Furthermore, diagnostic advances achieved maximum health impact only when combined with genetic screening and NHS treatment pathways. Following the Human Genome Project (2003), simple BRCA1/2 DNA swabs let women with family risk choose preventative mastectomies before tumours formed, while early CT detection worked alongside keyhole lung surgery, CyberKnife radiotherapy, and targeted genetic oncology tablets. As a result, modern diagnosis depended on prevention and clinical therapy to turn early detection into long-term survival.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, although X-rays, endoscopes, CT, and MRI scanners revolutionised clinical detection in hospitals, public health lifestyle campaigns—especially anti-smoking legislation—were slightly more important overall between c1900 and the present because stopping chronic disease at source saved far more lives than late hospital treatment.</p>
+      </div>
         </div>
       </div>
 
@@ -325,7 +367,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One way in which diagnosing illness was different was the use of non-invasive internal imaging rather than external observation. For almost the entire nineteenth century—before Wilhelm Röntgen discovered X-rays in 1895—doctors could not see inside living bodies and relied on stethoscopes, pulse checks, and urine tests. In contrast, from the 1970s onward, Godfrey Hounsfield’s CT scanner (1971) and MRI scanners used computers, rotating X-ray beams, or magnetic fields to produce detailed 3D internal scans painlessly.</p>
+          <p class="wagoll-single-p">One way in which diagnosing illness was different was the use of <strong>non-invasive internal imaging</strong> rather than external observation. For almost the entire nineteenth century—before Wilhelm Röntgen discovered X-rays in 1895—doctors could not see inside living bodies and relied on stethoscopes, pulse checks, and urine tests. In contrast, from the 1970s onward, Godfrey Hounsfield’s <strong>CT scanner (1971)</strong> and <strong>MRI scanners</strong> used computers, rotating X-ray beams, or magnetic fields to produce detailed 3D internal scans painlessly.</p>
         </div>
       </div>
     </div>
@@ -401,7 +443,31 @@
        &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High accuracy and specialist medical terminology (4m).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">I strongly agree that establishing the National Health Service in 1948 was the most significant turning point in medical care between c1900 and the present, because universal free access finally ensured life-saving drugs and hospital technologies reached every citizen regardless of wealth. On the one hand, the launch of the NHS on 5 July 1948 ended centuries of unequal access to medical treatment in Britain. Before 1948, the 1911 National Insurance Act covered only insured male workers, forcing wives, children, and pensioners to pay steep private fees or rely on debt-ridden charity wards. Building on the Second World War’s state-run Emergency Medical Service and popular demand sparked by the 1942 Beveridge Report, Health Minister Aneurin Bevan overcame 90% initial BMA doctor opposition by granting GP capitation fees and hospital pay beds. Funded through central taxation and free at the point of delivery, the NHS rolled out mass childhood vaccinations against diphtheria and polio. Therefore, creating the NHS turned healthcare from a paid privilege into a universal right. On the other hand, administrative reform alone could never have cured illness without twentieth-century pharmaceutical breakthroughs. Following Robert Koch’s bacteriology, Paul Ehrlich and Sahachiro Hata tested 606 arsenic compounds to create Salvarsan 606 (1909), the world’s first chemical ‘magic bullet’ curing syphilis inside the bloodstream. In 1932 Gerhard Domagk discovered Prontosil—yielding sulphonamide tablets that slashed childbed fever and pneumonia deaths—before Fleming, Florey, Chain, and Heatley’s mass-produced penicillin (2.3 million doses by D-Day 1944) conquered lethal wound sepsis, scarlet fever, and bacterial infections. Consequently, chemical and antibiotic medicines provided the real curative weapons that transformed twentieth-century survival. Furthermore, post-war hospital care was revolutionised by high-tech medical and surgical innovations—though rising success created financial strain. Orthopaedic pioneer Sir John Charnley perfected low-friction hip replacements in 1962, alongside kidney dialysis units, organ transplants, minimally invasive keyhole operations, and CT/MRI scanners. Yet lengthening British lifespans into people’s eighties left an ageing population requiring costly chronic care, stretching finite NHS budgets relentlessly. As a result, ongoing scientific technology shaped what hospitals could treat while testing NHS funding. In conclusion, although magic bullets, penicillin, and high-tech surgery supplied the physical cures, I strongly agree that founding the NHS in 1948 was the single greatest turning point in medical care: without a free universal service, revolutionary drugs and surgeries would have remained restricted to wealthy patients rather than transforming the whole nation’s health.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+        <p>I strongly agree that establishing the National Health Service in 1948 was the most significant turning point in medical care between c1900 and the present, because universal free access finally ensured life-saving drugs and hospital technologies reached every citizen regardless of wealth.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+        <p>On the one hand, the launch of the NHS on 5 July 1948 ended centuries of unequal access to medical treatment in Britain. Before 1948, the 1911 National Insurance Act covered only insured male workers, forcing wives, children, and pensioners to pay steep private fees or rely on debt-ridden charity wards. Building on the Second World War’s state-run Emergency Medical Service and popular demand sparked by the 1942 Beveridge Report, Health Minister Aneurin Bevan overcame 90% initial BMA doctor opposition by granting GP capitation fees and hospital pay beds. Funded through central taxation and free at the point of delivery, the NHS rolled out mass childhood vaccinations against diphtheria and polio. Therefore, creating the NHS turned healthcare from a paid privilege into a universal right.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+        <p>On the other hand, administrative reform alone could never have cured illness without twentieth-century pharmaceutical breakthroughs. Following Robert Koch’s bacteriology, Paul Ehrlich and Sahachiro Hata tested 606 arsenic compounds to create Salvarsan 606 (1909), the world’s first chemical ‘magic bullet’ curing syphilis inside the bloodstream. In 1932 Gerhard Domagk discovered Prontosil—yielding sulphonamide tablets that slashed childbed fever and pneumonia deaths—before Fleming, Florey, Chain, and Heatley’s mass-produced penicillin (2.3 million doses by D-Day 1944) conquered lethal wound sepsis, scarlet fever, and bacterial infections. Consequently, chemical and antibiotic medicines provided the real curative weapons that transformed twentieth-century survival.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+        <p>Furthermore, post-war hospital care was revolutionised by high-tech medical and surgical innovations—though rising success created financial strain. Orthopaedic pioneer Sir John Charnley perfected low-friction hip replacements in 1962, alongside kidney dialysis units, organ transplants, minimally invasive keyhole operations, and CT/MRI scanners. Yet lengthening British lifespans into people’s eighties left an ageing population requiring costly chronic care, stretching finite NHS budgets relentlessly. As a result, ongoing scientific technology shaped what hospitals could treat while testing NHS funding.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, although magic bullets, penicillin, and high-tech surgery supplied the physical cures, I strongly agree that founding the NHS in 1948 was the single greatest turning point in medical care: without a free universal service, revolutionary drugs and surgeries would have remained restricted to wealthy patients rather than transforming the whole nation’s health.</p>
+      </div>
         </div>
       </div>
 
@@ -418,7 +484,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One way in which healthcare access was different was the principle of universal free care . In the early twentieth century, poorer workers relied on limited 1911 National Insurance (which excluded wives and children), while others paid private doctor fees or depended on charitable dispensaries. In contrast, the creation of the NHS in 1948 made medical care, hospitalisation, and prescriptions free at the point of delivery for all citizens. Therefore, healthcare changed from a privileged commodity into an equal universal right.</p>
+          <p class="wagoll-single-p">One way in which healthcare access was different was the principle of <strong>universal free care</strong>. In the early twentieth century, poorer workers relied on limited 1911 National Insurance (which excluded wives and children), while others paid private doctor fees or depended on charitable dispensaries. In contrast, the creation of the NHS in 1948 made medical care, hospitalisation, and prescriptions free at the point of delivery for all citizens. Therefore, healthcare changed from a privileged commodity into an equal universal right.</p>
         </div>
       </div>
     </div>
@@ -450,7 +516,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1928–1929</div></td>
           <td style="width: 34%; font-weight: 700;">Why could Fleming not turn mould into a clinical medicine?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Drifting Penicillium notatum mould dissolved nearby staphylococci → proved mould juice killed pathogenic bacteria</li><li>Fleming knew carbolic acid harmed white blood cells → recognised penicillin&#39;s rare non-toxic potential</li><li>Crude mould broth was unstable and hard to extract → remained an unpurified laboratory curiosity after 1929</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Drifting green Penicillium mould mould dissolved nearby staphylococci → proved mould juice killed pathogenic bacteria</li><li>Fleming knew carbolic acid harmed white blood cells → recognised penicillin&#39;s rare non-toxic potential</li><li>Crude mould broth was unstable and hard to extract → remained an unpurified laboratory curiosity after 1929</li></ul></td>
         </tr>
 
         <tr>
@@ -493,7 +559,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing factor interaction, integrating precise own knowledge beyond stimulus.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One foundational reason penicillin was successfully developed in the period 1928–1945 was Alexander Fleming’s accidental 1928 discovery at St Mary’s Hospital and his 1929 published paper . Having seen chemical antiseptics like carbolic acid damage white blood cells in First World War wounds, Fleming immediately recognised the significance when stray Penicillium notatum spores dissolved Staphylococcus bacteria on a discarded plate in September 1928. Although crude broth stayed unstable and Fleming lacked biochemical backing to purify it, publishing his findings in 1929 preserved the vital clue in medical journals. Therefore, penicillin was successfully developed because Fleming spotted its non-toxic potential and recorded it for future researchers. Furthermore, penicillin became a usable human cure through multidisciplinary research by Howard Florey, Ernst Chain, and Norman Heatley at Oxford University (1938–41) . Backed by the British Medical Research Council and American Rockefeller Foundation, the team improvised milk churns and bedpans to brew mould broth and freeze-dried fragile liquid into stable brown powder. Curing four streptococci-infected mice in May 1940 and sparking dramatic initial recovery in dying policeman Albert Alexander in February 1941—before scarce supplies ran out—proved penicillin cured systemic blood poisoning. Consequently, penicillin was successfully developed because the Oxford team solved purification and proved clinical safety. Finally, penicillin was mass-produced by 1945 through Second World War urgency and US government industrial funding (1941–45) . With bombed British chemical factories focused on munitions, Florey flew to Peoria, Illinois in July 1941, where corn-steep liquor and cantaloupe mould boosted yields 200-fold, and US government funding financed giant aerated deep-fermentation tanks supplying 2.3 million doses for D-Day in June 1944. As a result, penicillin was successfully developed and mass-produced in 1928–1945 because wartime state backing turned a fragile laboratory mould into a life-saving global drug.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>One foundational reason penicillin was successfully developed in the period 1928–1945 was <strong>Alexander Fleming’s accidental 1928 discovery at St Mary’s Hospital and his 1929 published paper</strong>. Having seen chemical antiseptics like carbolic acid damage white blood cells in First World War wounds, Fleming immediately recognised the significance when stray <em>green Penicillium mould</em> spores dissolved <em>Staphylococcus</em> bacteria on a discarded plate in September 1928. Although crude broth stayed unstable and Fleming lacked biochemical backing to purify it, publishing his findings in 1929 preserved the vital clue in medical journals. Therefore, penicillin was successfully developed because Fleming spotted its non-toxic potential and recorded it for future researchers.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Furthermore, penicillin became a usable human cure through <strong>multidisciplinary research by Howard Florey, Ernst Chain, and Norman Heatley at Oxford University (1938–41)</strong>. Backed by the British Medical Research Council and American Rockefeller Foundation, the team improvised milk churns and bedpans to brew mould broth and freeze-dried fragile liquid into stable brown powder. Curing four streptococci-infected mice in May 1940 and sparking dramatic initial recovery in dying policeman Albert Alexander in February 1941—before scarce supplies ran out—proved penicillin cured systemic blood poisoning. Consequently, penicillin was successfully developed because the Oxford team solved purification and proved clinical safety.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, penicillin was mass-produced by 1945 through <strong>Second World War urgency and US government industrial funding (1941–45)</strong>. With bombed British chemical factories focused on munitions, Florey flew to Peoria, Illinois in July 1941, where corn-steep liquor and cantaloupe mould boosted yields 200-fold, and US government funding financed giant aerated deep-fermentation tanks supplying 2.3 million doses for D-Day in June 1944. As a result, penicillin was successfully developed and mass-produced in 1928–1945 because wartime state backing turned a fragile laboratory mould into a life-saving global drug.</p>
+      </div>
         </div>
       </div>
 
@@ -510,7 +590,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One way in which the discoveries were similar was the crucial role of chance observation followed by scientific curiosity . In 1796, Jenner observed that milkmaids who contracted cowpox never caught smallpox, investigating this popular folklore. Similarly, in 1928, Fleming noticed that a stray Penicillium notatum mould spore had accidentally contaminated his staphylococci petri dish and killed the surrounding bacteria. Therefore, both breakthroughs began with an accidental observation that alert scientists recognised and investigated.</p>
+          <p class="wagoll-single-p">One way in which the discoveries were similar was the crucial role of <strong>chance observation followed by scientific curiosity</strong>. In 1796, Jenner observed that milkmaids who contracted cowpox never caught smallpox, investigating this popular folklore. Similarly, in 1928, Fleming noticed that a stray green Penicillium mould mould spore had accidentally contaminated his staphylococci petri dish and killed the surrounding bacteria. Therefore, both breakthroughs began with an accidental observation that alert scientists recognised and investigated.</p>
         </div>
       </div>
     </div>
@@ -553,8 +633,8 @@
 
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 3<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">High-Tech Surgery</div></td>
-          <td style="width: 34%; font-weight: 700;">How have VATS keyhole surgery and CyberKnife helped frail lung patients?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Traditional open-chest surgery cut chest muscles and spread ribs → caused severe pain and slow recovery</li><li>VATS keyhole lobectomy uses miniature cameras through tiny incisions → removes tumours with minimal surgical trauma</li><li>Robotic CyberKnife tracks lung movement and fires multi-angle radiation → destroys inoperable tumours while sparing healthy tissue</li></ul></td>
+          <td style="width: 34%; font-weight: 700;">How have keyhole lung surgery and CyberKnife helped frail lung patients?</td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Traditional open-chest surgery cut chest muscles and spread ribs → caused severe pain and slow recovery</li><li>keyhole lung surgery uses miniature cameras through tiny incisions → removes tumours with minimal surgical trauma</li><li>Robotic CyberKnife tracks lung movement and fires multi-angle radiation → destroys inoperable tumours while sparing healthy tissue</li></ul></td>
         </tr>
 
         <tr>
@@ -586,7 +666,31 @@
        &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High accuracy and specialist medical terminology (4m).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">I strongly agree that government action was the main reason for progress in combating lung cancer between c1900 and the present: because early lung cancer is so hard to detect before spreading, statutory laws deterring cigarette smoking saved far more lives than hospital technology alone could cure. On the one hand, government legislation tackled the root behavioural cause of Britain’s deadliest cancer epidemic—mass cigarette smoking. Once population studies proved smoking triggered lung cancer, Whitehall moved steadily beyond public health leaflets to strict statutory action. Following television and print cigarette advertising bans, England’s landmark 2007 smoking ban outlawed smoking in all enclosed workplaces, pubs, restaurants, and public transport, swiftly reducing hospital admissions caused by passive secondhand smoke. In 2016, Parliament enforced standardised plain tobacco packaging covered in graphic health warnings alongside banning smoking in cars carrying children, backed later by proposed smoke-free generation laws raising the legal age annually. Therefore, government intervention drastically cut smoking rates and prevented hundreds of thousands of cancers from ever starting. On the other hand, major progress also came from twenty-first-century diagnostic technology solving lung cancer’s silent early growth. Because spongy inner lung tissue contains few pain receptors and early wheezing mimics a harmless smoker’s cough, most patients visited GPs only after coughing blood at late Stage 3 or 4, while flat X-rays hid small nodules behind ribs and hearts. Modern NHS centres transformed diagnosis using high-resolution rotating CT scans, PET-CT scans with radioactive glucose highlighting tumour spread, and flexible bronchoscopy cameras taking biopsies under local anaesthetic. Consequently, high-tech scans enabled doctors to spot and stage millimetre-wide tumours far earlier. Furthermore, precision surgery and targeted genetic oncology improved survival and recovery for diagnosed patients. Thoracic surgeons replaced traumatic rib-spreading operations with VATS keyhole lobectomies, cutting hospital stays to days, while robotic CyberKnife radiotherapy tracked patients’ breathing to destroy inoperable tumours cleanly without harming healthy lung tissue. After the 2003 Human Genome Project, pathologists sequenced biopsy DNA for mutations like EGFR or ALK to prescribe targeted oral genetic tablets and immunotherapy drips without the harsh side effects of blunt chemotherapy. As a result, modern clinical treatments gave diagnosed sufferers far better quality and length of life. In conclusion, although CT, PET-CT, keyhole surgery, CyberKnife, and genetic oncology markedly improved hospital care, government anti-smoking action remains the decisive reason for progress in combating lung cancer because preventing tumours through tobacco regulation saves vastly more lives than treating advanced disease.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+        <p>I strongly agree that government action was the main reason for progress in combating lung cancer between c1900 and the present: because early lung cancer is so hard to detect before spreading, statutory laws deterring cigarette smoking saved far more lives than hospital technology alone could cure.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+        <p>On the one hand, government legislation tackled the root behavioural cause of Britain’s deadliest cancer epidemic—mass cigarette smoking. Once population studies proved smoking triggered lung cancer, Whitehall moved steadily beyond public health leaflets to strict statutory action. Following television and print cigarette advertising bans, England’s landmark 2007 smoking ban outlawed smoking in all enclosed workplaces, pubs, restaurants, and public transport, swiftly reducing hospital admissions caused by passive secondhand smoke. In 2016, Parliament enforced standardised plain tobacco packaging covered in graphic health warnings alongside banning smoking in cars carrying children, backed later by proposed smoke-free generation laws raising the legal age annually. Therefore, government intervention drastically cut smoking rates and prevented hundreds of thousands of cancers from ever starting.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+        <p>On the other hand, major progress also came from twenty-first-century diagnostic technology solving lung cancer’s silent early growth. Because spongy inner lung tissue contains few pain receptors and early wheezing mimics a harmless smoker’s cough, most patients visited GPs only after coughing blood at late Stage 3 or 4, while flat X-rays hid small nodules behind ribs and hearts. Modern NHS centres transformed diagnosis using high-resolution rotating CT scans, PET-CT scans with radioactive glucose highlighting tumour spread, and flexible bronchoscopy cameras taking biopsies under local anaesthetic. Consequently, high-tech scans enabled doctors to spot and stage millimetre-wide tumours far earlier.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+        <p>Furthermore, precision surgery and targeted genetic oncology improved survival and recovery for diagnosed patients. Thoracic surgeons replaced traumatic rib-spreading operations with keyhole lung lobectomies, cutting hospital stays to days, while robotic CyberKnife radiotherapy tracked patients’ breathing to destroy inoperable tumours cleanly without harming healthy lung tissue. After the 2003 Human Genome Project, pathologists sequenced biopsy DNA for mutations like EGFR or ALK to prescribe targeted oral genetic tablets and immunotherapy drips without the harsh side effects of blunt chemotherapy. As a result, modern clinical treatments gave diagnosed sufferers far better quality and length of life.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, although CT, PET-CT, keyhole surgery, CyberKnife, and genetic oncology markedly improved hospital care, government anti-smoking action remains the decisive reason for progress in combating lung cancer because preventing tumours through tobacco regulation saves vastly more lives than treating advanced disease.</p>
+      </div>
         </div>
       </div>
 
@@ -603,7 +707,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One way in which diagnosing lung cancer was different was the shift from external listening and post-mortem checks to high-tech internal scans . In the nineteenth century (before Röntgen’s 1895 X-ray), doctors could only tap the chest, listen with a wooden stethoscope, and confirm tumours after death during an autopsy. In contrast, twenty-first-century NHS specialists combine CT and PET-CT scans with flexible bronchoscopy biopsies to spot small early tumours and test tumour DNA while patients are alive.</p>
+          <p class="wagoll-single-p">One way in which diagnosing lung cancer was different was the shift from <strong>external listening and post-mortem checks to high-tech internal scans</strong>. In the nineteenth century (before Röntgen’s 1895 X-ray), doctors could only tap the chest, listen with a wooden stethoscope, and confirm tumours after death during an autopsy. In contrast, twenty-first-century NHS specialists combine <strong>CT and PET-CT scans</strong> with flexible <strong>bronchoscopy</strong> biopsies to spot small early tumours and test tumour DNA while patients are alive.</p>
         </div>
       </div>
     </div>

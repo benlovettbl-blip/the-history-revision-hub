@@ -19,8 +19,12 @@
     .tariff-chip { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
     .stem-line { font-weight: 700; font-size: 0.92rem; color: #0f172a; margin-bottom: 7px; line-height: 1.38; }
     .clue-box { background: #f0fdf4; border-left: 4px solid #059669; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-bottom: 8px; color: #1e293b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 11px 13px; border-radius: 6px; font-size: 0.87rem; line-height: 1.56; color: #0f172a; }
-    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #047857; margin-bottom: 4px; letter-spacing: 0.03em; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.87rem; line-height: 1.58; color: #0f172a; }
+    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #047857; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 8px 11px; margin: 0 0 10px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 4px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
     .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
@@ -29,8 +33,8 @@
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-block { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
     }
   </style>
 </head>
@@ -133,7 +137,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing how factors interacted, integrating precise own knowledge beyond the two stimulus points.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;First, highway robbery increased sharply in the eighteenth century because new turnpike toll roads carried far more wealthy stagecoach passengers across dark, unpoliced open heaths like Hounslow Heath. Because few provincial banks existed yet, travellers carried purses of gold guineas and jewellery in person. Meanwhile, cheaper horses and flintlock pistols enabled mounted robbers—including Dick Turpin, hanged at York in 1739—to hold up coaches and gallop past unpaid parish constables before the hue and cry could respond. Therefore, growing wealth on open roads and better weapons directly caused highway robbery to increase.&lt;/p&gt;&lt;p&gt;Second, highway robbery declined rapidly after 1800 because armed mounted patrols and modern banking removed both the ease and the reward of coach hold-ups. In 1805, Sir John Fielding’s Bow Street Office stationed an armed Horse Patrol along main turnpikes into London, providing effective deterrence where the 1772 Highway Robbery Act’s death penalty had failed. Simultaneously, expanding banks and numbered banknotes meant travellers stopped carrying gold coin, since stolen banknotes could be traced and blocked. Consequently, armed patrols and traceable banknotes directly drove highway robbery into rapid decline.&lt;/p&gt;&lt;p&gt;Finally, landscape enclosure and steam railways physically destroyed the highwayman’s operating environment by the early 1830s. Parliamentary Enclosure Acts and urban building fenced off open heaths with hedges and tollgates while JPs closed rogue taverns that hid stolen horses. Above all, fast steam railways from 1830 carried wealthy passengers and mail off turnpike roads altogether, ending Britain’s last mounted hold-up in 1831. As a result, enclosed land and railways explain why highway robbery declined so rapidly.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>First, highway robbery increased sharply in the eighteenth century because new turnpike toll roads carried far more wealthy stagecoach passengers across dark, unpoliced open heaths like Hounslow Heath. Because few provincial banks existed yet, travellers carried purses of gold guineas and jewellery in person. Meanwhile, cheaper horses and flintlock pistols enabled mounted robbers—including Dick Turpin, hanged at York in 1739—to hold up coaches and gallop past unpaid parish constables before the hue and cry could respond. Therefore, growing wealth on open roads and better weapons directly caused highway robbery to increase.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Second, highway robbery declined rapidly after 1800 because armed mounted patrols and modern banking removed both the ease and the reward of coach hold-ups. In 1805, Sir John Fielding’s Bow Street Office stationed an armed Horse Patrol along main turnpikes into London, providing effective deterrence where the 1772 Highway Robbery Act’s death penalty had failed. Simultaneously, expanding banks and numbered banknotes meant travellers stopped carrying gold coin, since stolen banknotes could be traced and blocked. Consequently, armed patrols and traceable banknotes directly drove highway robbery into rapid decline.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, landscape enclosure and steam railways physically destroyed the highwayman’s operating environment by the early 1830s. Parliamentary Enclosure Acts and urban building fenced off open heaths with hedges and tollgates while JPs closed rogue taverns that hid stolen horses. Above all, fast steam railways from 1830 carried wealthy passengers and mail off turnpike roads altogether, ending Britain’s last mounted hold-up in 1831. As a result, enclosed land and railways explain why highway robbery declined so rapidly.</p>
+      </div>
         </div>
       </div>
 
@@ -148,7 +166,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One clear similarity was that in both periods harsh hunting laws passed by the ruling elite turned poaching into a &quot;social crime&quot; that ordinary villagers refused to report despite severe penalties. After 1066 in Norman England, William I’s Forest Laws reserved nearly thirty percent of land for royal hunting and threatened poachers with blinding or hanging, yet neighbours hid offenders. Similarly, in eighteenth-century Britain, wealthy landowner MPs passed the 1723 Waltham Black Act making poaching with a blackened face or snares punishable by death under the Bloody Code, yet rural communities still sheltered local poachers.</p>
+          <p class="wagoll-single-p">One clear similarity was that in both periods harsh hunting laws passed by the ruling elite turned poaching into a &quot;social crime&quot; that ordinary villagers refused to report despite severe penalties. After 1066 in Norman England, William I’s Forest Laws reserved nearly thirty percent of land for royal hunting and threatened poachers with blinding or hanging, yet neighbours hid offenders. Similarly, in eighteenth-century Britain, wealthy landowner MPs passed the 1723 Waltham Black Act making poaching with a blackened face or snares punishable by death under the Bloody Code, yet rural communities still sheltered local poachers.</p>
         </div>
       </div>
     </div>
@@ -223,7 +241,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing how factors interacted, integrating precise own knowledge beyond the two stimulus points.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;First, definitions of crime changed between c1700 and c1850 because Enlightenment science persuaded educated lawmakers to decriminalise supernatural offences. Following the opening of the Royal Society in 1660 and greater political stability after the Civil Wars, judges and MPs stopped believing in Satanic pacts or animal familiars. As a result, Parliament passed the 1736 Witchcraft Act, repealing James I’s 1604 death penalty and treating anyone claiming magical powers as a petty fraudster facing at most one year in prison and the pillory. Therefore, scientific reason directly changed legal definitions of witchcraft crime.&lt;/p&gt;&lt;p&gt;Second, elite fear of working-class revolution prompted authorities in 1834 to stretch old laws to crush peaceful trade unionism. Haunted by the 1789 French Revolution and the 1830 Swing Riots, Dorset magistrate James Frampton and Home Secretary Lord Melbourne panicked when George Loveless and five Tolpuddle farmworkers formed a union after wages dropped to seven shillings. Although unions were legal after 1824, Dorchester Assizes misused the 1797 naval Unlawful Oaths Act to sentence the six men to seven years’ transportation to Australia as a deterrent. Consequently, elite fear drove an authoritarian official response in 1834.&lt;/p&gt;&lt;p&gt;Finally, growing literacy, newspapers, and peaceful mass protest gave public opinion the power to overturn harsh official treatment by 1836. Press campaigns hailed the six men as the &quot;Tolpuddle Martyrs&quot;, 100,000 marchers demonstrated calmly at Copenhagen Fields in April 1834, and 800,000 citizens signed petitions, forcing Lord John Russell to grant full free pardons in March 1836. In this way, organised public pressure transformed official responses between c1700 and c1850.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>First, definitions of crime changed between c1700 and c1850 because Enlightenment science persuaded educated lawmakers to decriminalise supernatural offences. Following the opening of the Royal Society in 1660 and greater political stability after the Civil Wars, judges and MPs stopped believing in Satanic pacts or animal familiars. As a result, Parliament passed the 1736 Witchcraft Act, repealing James I’s 1604 death penalty and treating anyone claiming magical powers as a petty fraudster facing at most one year in prison and the pillory. Therefore, scientific reason directly changed legal definitions of witchcraft crime.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Second, elite fear of working-class revolution prompted authorities in 1834 to stretch old laws to crush peaceful trade unionism. Haunted by the 1789 French Revolution and the 1830 Swing Riots, Dorset magistrate James Frampton and Home Secretary Lord Melbourne panicked when George Loveless and five Tolpuddle farmworkers formed a union after wages dropped to seven shillings. Although unions were legal after 1824, Dorchester Assizes misused the 1797 naval Unlawful Oaths Act to sentence the six men to seven years’ transportation to Australia as a deterrent. Consequently, elite fear drove an authoritarian official response in 1834.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, growing literacy, newspapers, and peaceful mass protest gave public opinion the power to overturn harsh official treatment by 1836. Press campaigns hailed the six men as the &quot;Tolpuddle Martyrs&quot;, 100,000 marchers demonstrated calmly at Copenhagen Fields in April 1834, and 800,000 citizens signed petitions, forcing Lord John Russell to grant full free pardons in March 1836. In this way, organised public pressure transformed official responses between c1700 and c1850.</p>
+      </div>
         </div>
       </div>
 
@@ -238,7 +270,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One striking similarity was that in both cases wealthy landowning authorities used the criminal law to stop agricultural labourers pushing for higher wages and to protect landlords’ profits. In later medieval England after the Black Death, landowner MPs passed the 1351 Statute of Labourers making it a crime enforced by JPs for peasants to demand wages above pre-plague rates. Similarly, in 1834 Dorset landowner-magistrate James Frampton and Home Secretary Lord Melbourne misused the 1797 Unlawful Oaths Act to sentence six Tolpuddle farmworkers to seven years’ transportation for uniting against wage cuts to seven shillings.</p>
+          <p class="wagoll-single-p">One striking similarity was that in both cases wealthy landowning authorities used the criminal law to stop agricultural labourers pushing for higher wages and to protect landlords’ profits. In later medieval England after the Black Death, landowner MPs passed the 1351 Statute of Labourers making it a crime enforced by JPs for peasants to demand wages above pre-plague rates. Similarly, in 1834 Dorset landowner-magistrate James Frampton and Home Secretary Lord Melbourne misused the 1797 Unlawful Oaths Act to sentence six Tolpuddle farmworkers to seven years’ transportation for uniting against wage cuts to seven shillings.</p>
         </div>
       </div>
     </div>
@@ -314,11 +346,31 @@
        &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High performance with specialist historical terminology (4m).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">Henry and Sir John Fielding deserve immense credit as eighteenth-century pioneers who proved that state-paid detectives, proactive road patrols, and shared intelligence could curb crime in London. Nevertheless, I disagree that their work was more important than Sir Robert Peel’s: whereas Bow Street remained a localised prototype, Peel’s 1829 Metropolitan Police Act overcame centuries of political hostility to establish Britain’s first large-scale, uniformed, preventative police service—subsequently extended nationwide by the 1856 Act and 1878 CID.</p>
-<p style="margin: 0 0 8px 0;">On the one hand, the Fielding brothers laid the indispensable intellectual and practical foundations at No. 4 Bow Street eighty years before Peel acted. Founding the six Bow Street Runners in 1749 and securing a modest Home Office grant, Henry Fielding broke away from corrupt private thief-takers like Jonathan Wild. His blind half-brother Sir John Fielding expanded foot patrols, established the armed 1805 Horse Patrol that drove highwaymen off London’s turnpikes, and launched The Hue and Cry newspaper (1772) to circulate fugitive descriptions nationwide—demonstrating that professional policing worked.</p>
-<p style="margin: 0 0 8px 0;">On the other hand, Home Secretary Sir Robert Peel achieved a far deeper institutional revolution in the 1820s by redesigning criminal law and creating a permanent city-wide police force. Recognising after repealing over 100 Bloody Code offences and passing the 1823 Gaols Act that reliable prevention mattered more than erratic hangings, Peel steered the 1829 Metropolitan Police Act through Parliament. Deploying 1,000 full-time salaried constables across seventeen divisions from Scotland Yard—dressed in civilian navy-blue rather than military red and armed only with wooden truncheons—Peel solved the crucial political obstacle by winning public consent.</p>
-<p style="margin: 0 0 8px 0;">Furthermore, neither the Fieldings nor Peel alone created nationwide detective policing without wider urbanisation and post-1850 government intervention. Rapid industrial growth (London passing 1.5 million by 1830) and railway crime displacement exposed the failure of voluntary 1835 and 1839 acts, prompting Parliament’s compulsory 1856 County and Borough Police Act backed by HM Inspectors and 25% Treasury grants. Finally, Howard Vincent’s creation of the plain-clothes CID in 1878 (250–800 detectives using electric telegraph links) added specialist investigation to Peel’s beat model. Therefore, nineteenth-century policing owed much to post-1850 compulsion and specialist detection, showing neither the Fieldings nor Peel transformed policing alone.</p>
-<p style="margin: 0 0 8px 0;">In conclusion, I strongly disagree with the statement. While the Fielding brothers built the brave eighteenth-century prototype at Bow Street (itself absorbed into the Met by 1839), Sir Robert Peel’s 1829 Metropolitan Police Force was decisively more important—creating the unarmed, preventative institutional model adopted across all of Britain in 1856.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+        <p>Henry and Sir John Fielding deserve immense credit as eighteenth-century pioneers who proved that state-paid detectives, proactive road patrols, and shared intelligence could curb crime in London. Nevertheless, I disagree that their work was more important than Sir Robert Peel’s: whereas Bow Street remained a localised prototype, Peel’s 1829 Metropolitan Police Act overcame centuries of political hostility to establish Britain’s first large-scale, uniformed, preventative police service—subsequently extended nationwide by the 1856 Act and 1878 CID.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+        <p>On the one hand, the Fielding brothers laid the indispensable intellectual and practical foundations at No. 4 Bow Street eighty years before Peel acted. Founding the six Bow Street Runners in 1749 and securing a modest Home Office grant, Henry Fielding broke away from corrupt private thief-takers like Jonathan Wild. His blind half-brother Sir John Fielding expanded foot patrols, established the armed 1805 Horse Patrol that drove highwaymen off London’s turnpikes, and launched The Hue and Cry newspaper (1772) to circulate fugitive descriptions nationwide—demonstrating that professional policing worked.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+        <p>On the other hand, Home Secretary Sir Robert Peel achieved a far deeper institutional revolution in the 1820s by redesigning criminal law and creating a permanent city-wide police force. Recognising after repealing over 100 Bloody Code offences and passing the 1823 Gaols Act that reliable prevention mattered more than erratic hangings, Peel steered the 1829 Metropolitan Police Act through Parliament. Deploying 1,000 full-time salaried constables across seventeen divisions from Scotland Yard—dressed in civilian navy-blue rather than military red and armed only with wooden truncheons—Peel solved the crucial political obstacle by winning public consent.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+        <p>Furthermore, neither the Fieldings nor Peel alone created nationwide detective policing without wider urbanisation and post-1850 government intervention. Rapid industrial growth (London passing 1.5 million by 1830) and railway crime displacement exposed the failure of voluntary 1835 and 1839 acts, prompting Parliament’s compulsory 1856 County and Borough Police Act backed by HM Inspectors and 25% Treasury grants. Finally, Howard Vincent’s creation of the plain-clothes CID in 1878 (250–800 detectives using electric telegraph links) added specialist investigation to Peel’s beat model. Therefore, nineteenth-century policing owed much to post-1850 compulsion and specialist detection, showing neither the Fieldings nor Peel transformed policing alone.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, I strongly disagree with the statement. While the Fielding brothers built the brave eighteenth-century prototype at Bow Street (itself absorbed into the Met by 1839), Sir Robert Peel’s 1829 Metropolitan Police Force was decisively more important—creating the unarmed, preventative institutional model adopted across all of Britain in 1856.</p>
+      </div>
         </div>
       </div>
 
@@ -333,7 +385,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One fundamental difference was that law enforcement shifted from unpaid part-time community duty to full-time, tax-funded professional forces. In early modern England (c1500–c1700), towns and villages still relied on unpaid local tradesmen serving one year as parish constables alongside night town watchmen carrying bells and lanterns. In sharp contrast, by 1880—following Peel’s 1829 Metropolitan Police Act and the compulsory 1856 County and Borough Police Act—every area in Britain had full-time salaried uniformed constables supported from 1878 by plain-clothes CID detectives.</p>
+          <p class="wagoll-single-p">One fundamental difference was that law enforcement shifted from unpaid part-time community duty to full-time, tax-funded professional forces. In early modern England (c1500–c1700), towns and villages still relied on unpaid local tradesmen serving one year as parish constables alongside night town watchmen carrying bells and lanterns. In sharp contrast, by 1880—following Peel’s 1829 Metropolitan Police Act and the compulsory 1856 County and Borough Police Act—every area in Britain had full-time salaried uniformed constables supported from 1878 by plain-clothes CID detectives.</p>
         </div>
       </div>
     </div>
@@ -409,7 +461,31 @@
        &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High performance with specialist historical terminology (4m).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;Humanitarian reformers—above all John Howard and Elizabeth Fry—played a vital role by exposing filthy eighteenth-century gaols and showing MPs that regulated prisons could reform offenders. Nevertheless, I disagree that they were the main reason prisons dominated nineteenth-century punishment: judging by why Britain needed a national prison estate and how Victorian jails were actually run, the collapse of the Bloody Code and Australian transportation forced central government to build harsh deterrent prisons.&lt;/p&gt;&lt;p&gt;In support of the statement, Howard and Fry rescued British gaols from squalor and made imprisonment acceptable to lawmakers. John Howard’s inspections in The State of the Prisons (1777) exposed fee-charging gaolers and deadly typhus, inspiring the 1774 Gaol Acts. Building on his work at Newgate Prison from 1813–17, Quaker Elizabeth Fry introduced schooling, sewing work, and female matrons for three hundred women and children, giving 1818 parliamentary evidence that directly shaped Robert Peel’s 1823 Gaols Act. Therefore, Howard and Fry made imprisonment appear orderly and reformative, encouraging wider use.&lt;/p&gt;&lt;p&gt;However, the decisive reason prisons replaced older penalties was the simultaneous collapse of both the Bloody Code and convict transportation. By 1810, the Bloody Code’s 222 capital offences were failing as sympathetic juries acquitted thieves and rowdy 50,000-strong crowds mocked public hangings, prompting Peel’s 1820s repeals and the 1868 end of public execution. Equally, after transporting over 160,000 convicts to Australia from 1787, Australian settler protests and the 1851 gold rush ended transportation by 1868, leaving domestic imprisonment as Britain’s sole serious non-capital penalty.&lt;/p&gt;&lt;p&gt;Furthermore, central government investment—driven increasingly by harsh deterrence rather than Fry’s gentle ethos—actually built and ran Victorian prisons. In 1842 the state opened Joshua Jebb’s 520-cell Pentonville &quot;Model Prison&quot; (copied by ninety jails) under the solitary Separate System, where cloth masks and isolation triggered twenty-two breakdowns and suicides. Then the 1865 Prisons Act and 1877 nationalisation saw Sir Edmund Du Cane reject Fry’s gentleness for the Silent System’s &quot;hard labour, hard fare, and a hard board&quot; using treadwheels, cranks, and oakum-picking. Consequently, state-funded deterrence rather than humanitarian reform shaped the nineteenth-century prison system.&lt;/p&gt;&lt;p&gt;In conclusion, while Howard and Fry cleaned up corrupt gaols and influenced Peel’s 1823 Act, they were not the main reason prisons became Britain’s dominant punishment. Judging by long-term causes and post-1865 practice, the failure of hangings and transportation forced the state to construct a harsh national prison network.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+        <p>Humanitarian reformers—above all John Howard and Elizabeth Fry—played a vital role by exposing filthy eighteenth-century gaols and showing MPs that regulated prisons could reform offenders. Nevertheless, I disagree that they were the main reason prisons dominated nineteenth-century punishment: judging by why Britain needed a national prison estate and how Victorian jails were actually run, the collapse of the Bloody Code and Australian transportation forced central government to build harsh deterrent prisons.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+        <p>In support of the statement, Howard and Fry rescued British gaols from squalor and made imprisonment acceptable to lawmakers. John Howard’s inspections in The State of the Prisons (1777) exposed fee-charging gaolers and deadly typhus, inspiring the 1774 Gaol Acts. Building on his work at Newgate Prison from 1813–17, Quaker Elizabeth Fry introduced schooling, sewing work, and female matrons for three hundred women and children, giving 1818 parliamentary evidence that directly shaped Robert Peel’s 1823 Gaols Act. Therefore, Howard and Fry made imprisonment appear orderly and reformative, encouraging wider use.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+        <p>However, the decisive reason prisons replaced older penalties was the simultaneous collapse of both the Bloody Code and convict transportation. By 1810, the Bloody Code’s 222 capital offences were failing as sympathetic juries acquitted thieves and rowdy 50,000-strong crowds mocked public hangings, prompting Peel’s 1820s repeals and the 1868 end of public execution. Equally, after transporting over 160,000 convicts to Australia from 1787, Australian settler protests and the 1851 gold rush ended transportation by 1868, leaving domestic imprisonment as Britain’s sole serious non-capital penalty.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+        <p>Furthermore, central government investment—driven increasingly by harsh deterrence rather than Fry’s gentle ethos—actually built and ran Victorian prisons. In 1842 the state opened Joshua Jebb’s 520-cell Pentonville &quot;Model Prison&quot; (copied by ninety jails) under the solitary Separate System, where cloth masks and isolation triggered twenty-two breakdowns and suicides. Then the 1865 Prisons Act and 1877 nationalisation saw Sir Edmund Du Cane reject Fry’s gentleness for the Silent System’s &quot;hard labour, hard fare, and a hard board&quot; using treadwheels, cranks, and oakum-picking. Consequently, state-funded deterrence rather than humanitarian reform shaped the nineteenth-century prison system.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, while Howard and Fry cleaned up corrupt gaols and influenced Peel’s 1823 Act, they were not the main reason prisons became Britain’s dominant punishment. Judging by long-term causes and post-1865 practice, the failure of hangings and transportation forced the state to construct a harsh national prison network.</p>
+      </div>
         </div>
       </div>
 
@@ -424,7 +500,7 @@
        &bull; <strong>3–4 Marks:</strong> Explains one clear analytical similarity/difference backed by specific factual detail from <strong>BOTH</strong> named historical periods.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major difference was how convicts were managed on arrival and why each system ended. In early modern transportation (c1615–1776) to North America (c1615–1776), roughly 50,000 to 80,000 convicts were sold by private captains as indentured labourers on Virginia and Maryland tobacco plantations until the 1776 War of American Independence closed those colonies. In contrast, transportation to Australia (1787–1868) shipped over 160,000 convicts from river hulks to state-built penal settlements like New South Wales, ending in 1868 after settler protests, the 1851 gold rush, and new prisons like Pentonville.</p>
+          <p class="wagoll-single-p">One major difference was how convicts were managed on arrival and why each system ended. In early modern transportation (c1615–1776) to North America (c1615–1776), roughly 50,000 to 80,000 convicts were sold by private captains as indentured labourers on Virginia and Maryland tobacco plantations until the 1776 War of American Independence closed those colonies. In contrast, transportation to Australia (1787–1868) shipped over 160,000 convicts from river hulks to state-built penal settlements like New South Wales, ending in 1868 after settler protests, the 1851 gold rush, and new prisons like Pentonville.</p>
         </div>
       </div>
     </div>

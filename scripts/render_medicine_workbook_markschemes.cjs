@@ -75,13 +75,83 @@ function stripTags(s) {
     .trim();
 }
 
-function formatProseHtml(text) {
-  return String(text || '')
-    .trim()
-    .split(/(?:<br\s*\/?>\s*){2,}|\n\s*\n/i)
-    .map((p) => p.trim())
-    .filter(Boolean)
-    .map((p) => `<p style="margin: 0 0 8px 0;">${esc(stripTags(p))}</p>`)
+function sanitizeInlineModelHtml(html) {
+  let s = String(html || '').trim();
+  if (!s) return '';
+  const tokens = [];
+  const keepTag = (tag) => {
+    const idx = tokens.length;
+    tokens.push(tag);
+    return `__SAFE_TAG_${idx}__`;
+  };
+  s = s.replace(/<\/?(strong|em|b|i)\s*>/gi, (m) => keepTag(m.toLowerCase()));
+  s = s.replace(/<br\s*\/?>/gi, () => keepTag('<br>'));
+  s = s.replace(/<[^>]+>/g, ' ');
+  s = s.replace(/\s+/g, ' ').trim();
+  s = s.replace(/\s+([.,;:!?])/g, '$1');
+  s = esc(s);
+  s = s.replace(/__SAFE_TAG_(\d+)__/g, (_, i) => tokens[Number(i)] || '');
+  return s.replace(/(?:\s*<br>\s*){3,}/g, '<br><br>').trim();
+}
+
+function getParagraphLabels(mode, count) {
+  if (mode === 'explain_why_12') {
+    const labels = [
+      'Paragraph 1 — Reason 1',
+      'Paragraph 2 — Reason 2',
+      'Paragraph 3 — Reason 3 (Own Knowledge)',
+    ];
+    return Array.from({ length: count }, (_, i) => labels[i] || `Paragraph ${i + 1}`);
+  }
+  if (mode === 'evaluative_essay_16m') {
+    const labels = [
+      'Introduction — Line of Argument',
+      'Paragraph 1 — Stated Factor',
+      'Paragraph 2 — Competing Factor',
+      'Paragraph 3 — Further Factor / Criteria',
+      'Conclusion — Sustained Verdict',
+    ];
+    return Array.from({ length: count }, (_, i) => labels[i] || `Paragraph ${i + 1}`);
+  }
+  if (mode === 'utility_8m') {
+    const labels = [
+      'Source A — Content, Provenance & Context',
+      'Source B — Content, Provenance & Context',
+      'Overall Comparison',
+    ];
+    return Array.from({ length: count }, (_, i) => labels[i] || `Paragraph ${i + 1}`);
+  }
+  return Array.from({ length: count }, (_, i) => `Paragraph ${i + 1}`);
+}
+
+function formatModelProseHtml(text, mode = 'short') {
+  const raw = String(text || '').trim();
+  if (!raw) return '';
+  let paras = [];
+  if (/<p\b/i.test(raw)) {
+    const matches = [...raw.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map((m) => m[1]);
+    if (matches.length) {
+      paras = matches;
+    } else {
+      paras = raw.split(/(?:<br\s*\/?>\s*){2,}|\n\s*\n/i);
+    }
+  } else {
+    paras = raw.split(/(?:<br\s*\/?>\s*){2,}|\n\s*\n/i);
+  }
+  const cleanParas = paras.map(sanitizeInlineModelHtml).filter(Boolean);
+  if (!cleanParas.length) return '';
+  if (cleanParas.length === 1) {
+    return `<p class="wagoll-single-p">${cleanParas[0]}</p>`;
+  }
+  const labels = getParagraphLabels(mode, cleanParas.length);
+  return cleanParas
+    .map(
+      (p, idx) => `
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">${esc(labels[idx])}</div>
+        <p>${p}</p>
+      </div>`,
+    )
     .join('\n');
 }
 
@@ -182,7 +252,7 @@ function renderThematicLessonMarkScheme(cfg, idxInEra, ktNum) {
         <div class="clue-box">${extLadderHtml}</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (${isEval16 ? '16 / 16 + 4 SPaG' : '12 / 12 Marks'}):</div>
-          ${formatProseHtml(qExt.model || '')}
+          ${formatModelProseHtml(qExt.model || '', isEval16 ? 'evaluative_essay_16m' : 'explain_why_12')}
         </div>
       </div>
 
@@ -199,7 +269,7 @@ function renderThematicLessonMarkScheme(cfg, idxInEra, ktNum) {
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          ${formatProseHtml(q4m.model || '')}
+          ${formatModelProseHtml(q4m.model || '', 'short')}
         </div>
       </div>
     </div>`;
@@ -376,7 +446,7 @@ function renderWesternFrontBody() {
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          ${formatProseHtml(q2a.model || '')}
+          ${formatModelProseHtml(q2a.model || '', 'utility_8m')}
         </div>
       </div>
 
@@ -388,7 +458,7 @@ function renderWesternFrontBody() {
         <div class="stem-line">Feature Drills Printed: 1(a) ${esc(q1a)} &bull; 1(b) ${esc(q1b)}${q1c ? ` &bull; 1(c) ${esc(q1c)}` : ''}</div>
         <div class="model-box">
           <div class="wagoll-label">Verified Grade 9 Feature Models (2m per feature):</div>
-          ${formatProseHtml(q1.model || '')}
+          ${formatModelProseHtml(q1.model || '', 'short')}
         </div>
       </div>
 
@@ -401,8 +471,8 @@ function renderWesternFrontBody() {
         ${q2b2.question || cfg.followUpD?.stem ? `<div class="stem-line" style="margin-top: 6px;">2(b)(ii) ${esc(q2b2.question || cfg.followUpD?.stem || '')}</div>` : ''}
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Follow-Up Models (4 / 4 Marks each):</div>
-          ${formatProseHtml(q2b1.model || '')}
-          ${q2b2.model ? `<div style="border-top: 1px dashed #cbd5e1; margin: 8px 0;"></div>${formatProseHtml(q2b2.model)}` : ''}
+          ${formatModelProseHtml(q2b1.model || '', 'short')}
+          ${q2b2.model ? `<div style="border-top: 1px dashed #cbd5e1; margin: 8px 0;"></div>${formatModelProseHtml(q2b2.model, 'short')}` : ''}
         </div>
       </div>
     </div>`;
@@ -433,8 +503,12 @@ function wrapMarkSchemeHtml(docTitle, innerBodyHtml) {
     .tariff-chip { background: #fef2f2; color: #7f1d1d; border: 1px solid #fecaca; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
     .stem-line { font-weight: 700; font-size: 0.92rem; color: #0f172a; margin-bottom: 7px; line-height: 1.38; }
     .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-bottom: 8px; color: #1e293b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 11px 13px; border-radius: 6px; font-size: 0.87rem; line-height: 1.56; color: #0f172a; }
-    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #991b1b; margin-bottom: 4px; letter-spacing: 0.03em; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.87rem; line-height: 1.58; color: #0f172a; }
+    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #991b1b; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #991b1b; border-radius: 5px; padding: 8px 11px; margin: 0 0 10px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #991b1b; margin-bottom: 4px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
     .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
@@ -443,8 +517,8 @@ function wrapMarkSchemeHtml(docTitle, innerBodyHtml) {
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-block { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
     }
   </style>
 </head>

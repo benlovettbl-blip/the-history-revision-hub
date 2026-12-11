@@ -19,8 +19,12 @@
     .tariff-chip { background: #fef2f2; color: #7f1d1d; border: 1px solid #fecaca; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
     .stem-line { font-weight: 700; font-size: 0.92rem; color: #0f172a; margin-bottom: 7px; line-height: 1.38; }
     .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-bottom: 8px; color: #1e293b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 11px 13px; border-radius: 6px; font-size: 0.87rem; line-height: 1.56; color: #0f172a; }
-    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #991b1b; margin-bottom: 4px; letter-spacing: 0.03em; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.87rem; line-height: 1.58; color: #0f172a; }
+    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #991b1b; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #991b1b; border-radius: 5px; padding: 8px 11px; margin: 0 0 10px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #991b1b; margin-bottom: 4px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
     .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
@@ -29,8 +33,8 @@
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-block { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
     }
   </style>
 </head>
@@ -172,7 +176,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 1<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">Divine Punishment</div></td>
           <td style="width: 34%; font-weight: 700;">Why did medieval Christians view epidemic disease as punishment from God?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Catholic Church dominated medieval thought → taught sickness expressed God&#39;s direct will rather than physical failure</li><li>Teachings on original sin → framed epidemic disease as divine punishment testing faith or purging wickedness</li><li>Patiently enduring illness shortened Purgatory → steered communities toward prayer, fasting, and penitential street processions</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Roman Catholic Church held huge power over daily life and learning → people turned to religious explanations when illness struck</li><li>Priests taught about original sin → ordinary Christians saw sickness as punishment sent by God to test faith</li><li>Bearing pain patiently cut time in Purgatory → towns turned to prayer, fasting, confessions, and barefoot marches</li></ul></td>
         </tr>
 
         <tr>
@@ -216,7 +220,31 @@
        &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High accuracy and specialist medical terminology (4m).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">I partly agree with the statement: religion deeply shaped how medieval people understood why God sent illness, especially during crises, yet everyday medical diagnosis relied just as heavily on rational classical ideas like the Four Humours and miasma. On the one hand, religious beliefs dominated popular explanations of disease because the Roman Catholic Church controlled medieval education and daily parish life. Priests taught that sickness stemmed from original sin or divine punishment to test faith and shorten a soul’s suffering in Purgatory. Moral stigma fell harshly on lepers, whom priests declared legally dead and exiled to grey-cloaked Lazar houses. During the 1348 Black Death, communities prioritised prayer, strict fasting, chantry masses, pilgrimages to relics at Canterbury and Walsingham, and barefoot flagellant processions. Therefore, ideas about the cause of illness were strongly based on religion whenever people sought spiritual reasons for epidemics. On the other hand, educated university physicians rejected purely supernatural causes and explained physical sickness through Galen’s Theory of the Four Humours. Studying Latin manuscripts copied in monastic scriptoria, doctors believed health depended on balancing blood, phlegm, yellow bile, and black bile. Using a pear-shaped glass matula and a twenty-shade urine wheel, physicians diagnosed humoral imbalances and prescribed bloodletting or Galen’s Theory of Opposites, such as hot pepper for winter phlegm. Because the Church backed Galen—even imprisoning Roger Bacon around 1277 for questioning authority—rational humoralism dominated bedside diagnosis. Consequently, medieval medical ideas were shaped equally by classical natural philosophy rather than religion alone. Furthermore, medieval communities relied on non-religious environmental and astrological explanations for widespread contagion. Physicians blamed poisonous bad air, or miasma, drifting from open cesspools and rotting butchery waste, prompting King Edward III in 1349 to ban London offal dumping and councils to burn fragrant tar barrels. Learned doctors also consulted Zodiac Man star charts before bloodletting, and University of Paris scholars famously blamed the 1348 plague on a 1345 planetary alignment in Aquarius. As a result, environmental and astrological theories sat alongside faith as major non-religious explanations. In conclusion, while the Church set strict boundaries on medieval thought and gave people a religious reason why disease struck, everyday diagnosis and public responses depended just as much on rational humoral, miasmatic, and astrological ideas—making medieval beliefs a dual system of faith and classical science.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+        <p>I partly agree with the statement: religion deeply shaped how medieval people understood <em>why</em> God sent illness, especially during crises, yet everyday medical diagnosis relied just as heavily on rational classical ideas like the Four Humours and miasma.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+        <p>On the one hand, religious beliefs dominated popular explanations of disease because the Roman Catholic Church controlled medieval education and daily parish life. Priests taught that sickness stemmed from original sin or divine punishment to test faith and shorten a soul’s suffering in Purgatory. Moral stigma fell harshly on lepers, whom priests declared legally dead and exiled to grey-cloaked Lazar houses. During the 1348 Black Death, communities prioritised prayer, strict fasting, chantry masses, pilgrimages to relics at Canterbury and Walsingham, and barefoot flagellant processions. Therefore, ideas about the cause of illness were strongly based on religion whenever people sought spiritual reasons for epidemics.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+        <p>On the other hand, educated university physicians rejected purely supernatural causes and explained physical sickness through Galen’s Theory of the Four Humours. Studying Latin manuscripts copied in monastic scriptoria, doctors believed health depended on balancing blood, phlegm, yellow bile, and black bile. Using a pear-shaped glass matula and a twenty-shade urine wheel, physicians diagnosed humoral imbalances and prescribed bloodletting or Galen’s Theory of Opposites, such as hot pepper for winter phlegm. Because the Church backed Galen—even imprisoning Roger Bacon around 1277 for questioning authority—rational humoralism dominated bedside diagnosis. Consequently, medieval medical ideas were shaped equally by classical natural philosophy rather than religion alone.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+        <p>Furthermore, medieval communities relied on non-religious environmental and astrological explanations for widespread contagion. Physicians blamed poisonous bad air, or miasma, drifting from open cesspools and rotting butchery waste, prompting King Edward III in 1349 to ban London offal dumping and councils to burn fragrant tar barrels. Learned doctors also consulted Zodiac Man star charts before bloodletting, and University of Paris scholars famously blamed the 1348 plague on a 1345 planetary alignment in Aquarius. As a result, environmental and astrological theories sat alongside faith as major non-religious explanations.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, while the Church set strict boundaries on medieval thought and gave people a religious reason why disease struck, everyday diagnosis and public responses depended just as much on rational humoral, miasmatic, and astrological ideas—making medieval beliefs a dual system of faith and classical science.</p>
+      </div>
         </div>
       </div>
 
@@ -233,7 +261,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One way in which ideas about the cause of disease were similar was the continuing belief in miasma (poisonous air) . In the Medieval period, people believed corrupt air from decaying filth caused epidemics like the Black Death (1348). Similarly, during the Renaissance, physicians and the public continued to blame miasma for the Great Plague of 1665, carrying pomanders to ward off bad smells. Therefore, because neither period understood microscopic germs, foul air remained the dominant rational explanation for epidemic disease in both eras.</p>
+          <p class="wagoll-single-p">One way in which ideas about the cause of disease were similar was the continuing belief in <strong>miasma (poisonous air)</strong>. In the Medieval period, people believed corrupt air from decaying filth caused epidemics like the Black Death (1348). Similarly, during the Renaissance, physicians and the public continued to blame miasma for the Great Plague of 1665, carrying pomanders to ward off bad smells. Therefore, because neither period understood microscopic germs, foul air remained the dominant rational explanation for epidemic disease in both eras.</p>
         </div>
       </div>
     </div>
@@ -308,7 +336,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing factor interaction, integrating precise own knowledge beyond stimulus.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major reason there was little change in medicine in England during the medieval period was the Catholic Church’s control over education and its endorsement of Claudius Galen . Monks copied Galen’s Latin manuscripts in monastic scriptoria while Church-controlled universities at Oxford and Cambridge trained physicians to memorise Galen’s books rather than investigate illness afresh. Because Galen taught that every organ was designed by a single purposeful Creator, his writings matched Christian theology, so challenging Galen was condemned as heresy—as shown when friar Roger Bacon was imprisoned around 1277 for urging practical experiments. Therefore, there was little change in medicine in England during the medieval period because religious censorship stopped doctors from questioning ancient ideas. Furthermore, there was little change in medicine because the Four Humours and Galen’s Theory of Opposites seemed logical at the sickbed. Physicians matched twenty shades on a urine wheel against blood, phlegm, yellow bile, and black bile, then prescribed bloodletting, emetics, or opposites such as hot pepper for cold winter phlegm. Because patients could visibly see vomit, sweat, and nosebleeds, humoral treatments appeared sensible even when they failed. Consequently, there was little change in medicine in England because widespread trust in humoral balance discouraged doctors from looking for new causes. Finally, medicine changed little due to restrictions on human dissection, lack of technology, and monastic ‘care rather than cure’ . Without microscopes, doctors knew nothing of microbes, while rare university dissections merely had a professor read Galen aloud, leaving over 300 animal-dissection errors—such as a two-bone jaw and pores in the heart’s septum—uncorrected. Meanwhile, over 1,100 monastic hospitals like St Bartholomew’s employed no doctors and focused on prayer and rest. As a result, there was little change in medicine in England between c1250 and c1500 because doctors lacked both the tools and clinical training to discover real cures.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>One major reason there was little change in medicine in England during the medieval period was the <strong>Catholic Church’s control over education and its endorsement of Claudius Galen</strong>. Monks copied Galen’s Latin manuscripts in monastic scriptoria while Church-controlled universities at Oxford and Cambridge trained physicians to memorise Galen’s books rather than investigate illness afresh. Because Galen taught that every organ was designed by a single purposeful Creator, his writings matched Christian theology, so challenging Galen was condemned as heresy—as shown when friar Roger Bacon was imprisoned around 1277 for urging practical experiments. Therefore, there was little change in medicine in England during the medieval period because religious censorship stopped doctors from questioning ancient ideas.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Furthermore, there was little change in medicine because the <strong>Four Humours and Galen’s Theory of Opposites</strong> seemed logical at the sickbed. Physicians matched twenty shades on a urine wheel against blood, phlegm, yellow bile, and black bile, then prescribed bloodletting, emetics, or opposites such as hot pepper for cold winter phlegm. Because patients could visibly see vomit, sweat, and nosebleeds, humoral treatments appeared sensible even when they failed. Consequently, there was little change in medicine in England because widespread trust in humoral balance discouraged doctors from looking for new causes.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, medicine changed little due to <strong>restrictions on human dissection, lack of technology, and monastic ‘care rather than cure’</strong>. Without microscopes, doctors knew nothing of microbes, while rare university dissections merely had a professor read Galen aloud, leaving over 300 animal-dissection errors—such as a two-bone jaw and pores in the heart’s septum—uncorrected. Meanwhile, over 1,100 monastic hospitals like St Bartholomew’s employed no doctors and focused on prayer and rest. As a result, there was little change in medicine in England between c1250 and c1500 because doctors lacked both the tools and clinical training to discover real cures.</p>
+      </div>
         </div>
       </div>
 
@@ -325,7 +367,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One way in which ideas were different was the shift from supernatural explanations to scientific bacteriology . In the Medieval period, illness was widely attributed to divine punishment from God, prompting prayers, fasting, and flagellation to appease divine wrath. In contrast, by the late nineteenth century, Louis Pasteur&#39;s 1861 Germ Theory proved that specific microscopic pathogens caused infectious disease. Therefore, understanding transitioned from an invisible religious judgment to observable biological bacteria.</p>
+          <p class="wagoll-single-p">One way in which ideas were different was the shift from supernatural explanations to <strong>scientific bacteriology</strong>. In the Medieval period, illness was widely attributed to divine punishment from God, prompting prayers, fasting, and flagellation to appease divine wrath. In contrast, by the late nineteenth century, Louis Pasteur&#39;s 1861 Germ Theory proved that specific microscopic pathogens caused infectious disease. Therefore, understanding transitioned from an invisible religious judgment to observable biological bacteria.</p>
         </div>
       </div>
     </div>
@@ -401,7 +443,31 @@
        &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High accuracy and specialist medical terminology (4m).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">I partially agree with the statement: basing medical care on Galen’s flawed humoral theories directly caused ineffective and often harmful sickbed treatments, yet Galenic ideas only survived because of Catholic Church control and a complete absence of modern scientific technology. On the one hand, relying on Galen’s Theory of the Four Humours and Theory of Opposites made medieval treatments medically ineffective. University-trained physicians blamed fevers and inflammation on excess blood or corrupted bile, ordering barber-surgeons to drain blood with iron fleams, leeches, or heated wet-cupping vessels—even scheduling routine spring bleeding as prevention. When bleeding failed, doctors gave violent vomiting emetics from black hellebore and bowel clysters via pig bladders, alongside costly seventy-ingredient theriac or crushed emeralds during the 1348 Black Death. Although opium and willow bark eased mild pain, draining blood and fluids dangerously weakened frail sufferers. Therefore, medical care was ineffective partly because Galenic treatments attacked imaginary fluid imbalances rather than real infections. On the other hand, Galen’s mistakes only remained unchallenged because the Catholic Church held strict control over universities and medical training. Monastic scriptoria hand-copied Galen’s Latin texts because his belief in a single Creator matched Christian scripture, while questioning Galen was condemned as heresy—shown when friar Roger Bacon was imprisoned around 1277 for urging practical observation. Human dissection was rare and used solely to read Galen aloud, leaving over 300 animal errors uncorrected, while over 1,100 monastic hospitals like St Bartholomew’s practised spiritual ‘care rather than cure’ through prayer, broth, and clean linen without physicians. Consequently, Church censorship and religious hospital aims froze medical innovation across c1250–c1500. Finally, the deepest reason medieval care remained ineffective was the complete absence of microscopes, anaesthetics, antiseptics, and germ theory. Even if doctors had rejected Galen, they could not see Yersinia pestis bacteria or understand how fleas spread bubonic plague, leaving town councils burning pitch and strapping live hens onto buboes. Likewise, barber-surgeons operated without anaesthetics or antiseptics, sealing stumps with boiling elderberry oil or red-hot cautery irons while hospital gangrene killed patients. As a result, lack of scientific tools trapped every healer in guesswork. In conclusion, while Galenic remedies directly failed patients at the sickbed, the main underlying reason medieval treatment was ineffective was the lack of scientific technology and germ knowledge—protected and prolonged by Catholic Church censorship.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+        <p>I partially agree with the statement: basing medical care on Galen’s flawed humoral theories directly caused ineffective and often harmful sickbed treatments, yet Galenic ideas only survived because of Catholic Church control and a complete absence of modern scientific technology.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+        <p>On the one hand, relying on Galen’s Theory of the Four Humours and Theory of Opposites made medieval treatments medically ineffective. University-trained physicians blamed fevers and inflammation on excess blood or corrupted bile, ordering barber-surgeons to drain blood with iron fleams, leeches, or heated wet-cupping vessels—even scheduling routine spring bleeding as prevention. When bleeding failed, doctors gave violent vomiting emetics from black hellebore and bowel clysters via pig bladders, alongside costly seventy-ingredient theriac or crushed emeralds during the 1348 Black Death. Although opium and willow bark eased mild pain, draining blood and fluids dangerously weakened frail sufferers. Therefore, medical care was ineffective partly because Galenic treatments attacked imaginary fluid imbalances rather than real infections.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+        <p>On the other hand, Galen’s mistakes only remained unchallenged because the Catholic Church held strict control over universities and medical training. Monastic scriptoria hand-copied Galen’s Latin texts because his belief in a single Creator matched Christian scripture, while questioning Galen was condemned as heresy—shown when friar Roger Bacon was imprisoned around 1277 for urging practical observation. Human dissection was rare and used solely to read Galen aloud, leaving over 300 animal errors uncorrected, while over 1,100 monastic hospitals like St Bartholomew’s practised spiritual ‘care rather than cure’ through prayer, broth, and clean linen without physicians. Consequently, Church censorship and religious hospital aims froze medical innovation across c1250–c1500.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+        <p>Finally, the deepest reason medieval care remained ineffective was the complete absence of microscopes, anaesthetics, antiseptics, and germ theory. Even if doctors had rejected Galen, they could not see <em>Yersinia pestis</em> bacteria or understand how fleas spread bubonic plague, leaving town councils burning pitch and strapping live hens onto buboes. Likewise, barber-surgeons operated without anaesthetics or antiseptics, sealing stumps with boiling elderberry oil or red-hot cautery irons while hospital gangrene killed patients. As a result, lack of scientific tools trapped every healer in guesswork.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, while Galenic remedies directly failed patients at the sickbed, the main underlying reason medieval treatment was ineffective was the lack of scientific technology and germ knowledge—protected and prolonged by Catholic Church censorship.</p>
+      </div>
         </div>
       </div>
 
@@ -418,7 +484,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One way in which prevention was similar was the continued reliance on the Regimen Sanitatis to preserve individual health. In the Medieval period, physicians instructed patients to maintain humoral balance by regulating diet, exercise, and sleep according to Galenic rules. Similarly, in the Renaissance, individuals continued to follow personal regimens and use herbal purges to maintain internal equilibrium. Therefore, both eras prioritised preventative lifestyle habits to prevent the body&#39;s internal humours becoming corrupted.</p>
+          <p class="wagoll-single-p">One way in which prevention was similar was the continued reliance on the <strong>Regimen Sanitatis</strong> to preserve individual health. In the Medieval period, physicians instructed patients to maintain humoral balance by regulating diet, exercise, and sleep according to Galenic rules. Similarly, in the Renaissance, individuals continued to follow personal regimens and use herbal purges to maintain internal equilibrium. Therefore, both eras prioritised preventative lifestyle habits to prevent the body&#39;s internal humours becoming corrupted.</p>
         </div>
       </div>
     </div>
@@ -493,7 +559,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing factor interaction, integrating precise own knowledge beyond stimulus.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major reason hospital care in medieval England was based on ‘care rather than cure’ was the influence of the Catholic Church and its focus on spiritual salvation . By 1500, monks and nuns ran over 1,100 charitable hospitals such as St Bartholomew’s and St Thomas’ in London, obeying Christ’s Seven Works of Mercy. Because medieval Christians believed sickness was sent by God to test faith or punish sin, hospital wards were built in direct view of a chapel altar so patients could watch the Mass, confess sins, and prepare their souls for heaven. Therefore, hospital care in medieval England was based on ‘care rather than cure’ because religious orders prioritised saving souls over risky physical medicine. Furthermore, hospital care remained ‘care rather than cure’ because of a shortage of trained physicians and a lack of effective medical knowledge . Fewer than one hundred university-educated physicians practised across England by 1300, and they charged steep fees to treat wealthy nobles privately rather than working in charity wards. Without microscopes or any germ theory, humoral bleeding and purging could not cure infections, so nuns sensibly provided warm beds, washed linen, quiet rest, and wholesome broth. Consequently, medieval hospital care was based on ‘care rather than cure’ because staff lacked both clinical doctors and real cures. Finally, medieval hospitals practised ‘care rather than cure’ because strict monastery rules excluded infectious and terminal patients . To protect resident monks and travellers from epidemics, hospitals turned away plague victims and sent lepers to segregated lazar houses outside town walls. Operating mainly as charitable hostels for weary pilgrims, travellers, and the elderly poor rather than treatment clinics, wards focused on comfort and recovery. As a result, hospital care in medieval England stayed centred on ‘care rather than cure’ throughout c1250–c1500.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>One major reason hospital care in medieval England was based on ‘care rather than cure’ was <strong>the influence of the Catholic Church and its focus on spiritual salvation</strong>. By 1500, monks and nuns ran over 1,100 charitable hospitals such as St Bartholomew’s and St Thomas’ in London, obeying Christ’s Seven Works of Mercy. Because medieval Christians believed sickness was sent by God to test faith or punish sin, hospital wards were built in direct view of a chapel altar so patients could watch the Mass, confess sins, and prepare their souls for heaven. Therefore, hospital care in medieval England was based on ‘care rather than cure’ because religious orders prioritised saving souls over risky physical medicine.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Furthermore, hospital care remained ‘care rather than cure’ because of a <strong>shortage of trained physicians and a lack of effective medical knowledge</strong>. Fewer than one hundred university-educated physicians practised across England by 1300, and they charged steep fees to treat wealthy nobles privately rather than working in charity wards. Without microscopes or any germ theory, humoral bleeding and purging could not cure infections, so nuns sensibly provided warm beds, washed linen, quiet rest, and wholesome broth. Consequently, medieval hospital care was based on ‘care rather than cure’ because staff lacked both clinical doctors and real cures.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, medieval hospitals practised ‘care rather than cure’ because <strong>strict monastery rules excluded infectious and terminal patients</strong>. To protect resident monks and travellers from epidemics, hospitals turned away plague victims and sent lepers to segregated lazar houses outside town walls. Operating mainly as charitable hostels for weary pilgrims, travellers, and the elderly poor rather than treatment clinics, wards focused on comfort and recovery. As a result, hospital care in medieval England stayed centred on ‘care rather than cure’ throughout c1250–c1500.</p>
+      </div>
         </div>
       </div>
 
@@ -510,7 +590,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One way in which hospital work was different was the shift from religious hospitality to active clinical treatment . In the Medieval period, monastic hospitals like St Bartholomew&#39;s focused on spiritual &#39;care rather than cure&#39;, offering rest, prayer, and warmth rather than medical cures, and routinely barring infectious patients. In contrast, by the nineteenth century, voluntary hospitals employed trained doctors, performed antiseptic surgeries, and admitted the sick to cure physical disease. Therefore, hospitals evolved from charitable shelters into scientific curative institutions.</p>
+          <p class="wagoll-single-p">One way in which hospital work was different was the shift from religious hospitality to <strong>active clinical treatment</strong>. In the Medieval period, monastic hospitals like St Bartholomew&#39;s focused on spiritual &#39;care rather than cure&#39;, offering rest, prayer, and warmth rather than medical cures, and routinely barring infectious patients. In contrast, by the nineteenth century, voluntary hospitals employed trained doctors, performed antiseptic surgeries, and admitted the sick to cure physical disease. Therefore, hospitals evolved from charitable shelters into scientific curative institutions.</p>
         </div>
       </div>
     </div>
@@ -586,7 +666,31 @@
        &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High accuracy and specialist medical terminology (4m).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">I largely agree with the statement: in practical terms, understanding of what actually caused infectious disease made very little progress between c1250 and c1700 because miasma and the Four Humours still dominated sickbeds in 1700, even though Renaissance pioneers transformed anatomy and scientific method. On the one hand, everyday beliefs about the causes of disease showed striking continuity from the Middle Ages through the 1665 Great Plague. During the 1348 Black Death, communities blamed God’s wrath, a 1345 planetary conjunction, and foul miasma rising from cesspools and street offal. Three hundred years later in 1665, terrified Londoners still read comets and eclipses as divine vengeance and blamed poisonous miasma—lighting coal and sulphur bonfires, smoking tobacco, carrying sweet pomanders, and slaughtering 200,000 dogs and cats while black rats multiplied unchecked. University doctors likewise continued diagnosing humoral imbalances. Therefore, practical understanding of what caused epidemics and fevers remained almost unchanged across 1250–1700. On the other hand, major breakthroughs in medical training and human anatomy broke Galen’s medieval grip after 1500. Aided by Gutenberg’s printing press and Renaissance Humanism, Andreas Vesalius personally dissected human corpses at Padua and published De Humani Corporis Fabrica (1543), exposing over 300 Galenic animal-dissection errors including invisible pores in the heart’s septum. In 1628, William Harvey’s De Motu Cordis used cold-blooded dissections, tourniquets, and mathematical pump calculations to disprove Galen’s claim that the liver made and burned blood. Consequently, Renaissance science destroyed ancient anatomical infallibility and proved direct observation outweighed blind medieval book-learning. Furthermore, seventeenth-century clinical observation and microscopy laid crucial groundwork for future discoveries about disease causes. Thomas Sydenham’s Observationes Medicae (1676) rejected unique personal humoral mixes, proving illnesses were distinct species with consistent symptoms and separating measles from scarlet fever. Meanwhile, the Royal Society (founded 1660, motto Nullius in Verba ) championed repeatable experiments, and Robert Hooke’s Micrographia (1665) alongside Antony van Leeuwenhoek’s 1670s animalcules proved unseen organisms existed—though blurry early lenses suffered chromatic colour fringes that hid how germs caused sickness. As a result, doctors gained better methods without yet spotting the microbial trigger. In conclusion, I largely agree with the statement regarding actual disease causes: although Vesalius, Harvey, Sydenham, and the Royal Society shattered medieval dogma and built empirical science, weak microscopes left miasma and humours undefeated until Pasteur’s 1861 Germ Theory.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+        <p>I largely agree with the statement: in practical terms, understanding of what actually caused infectious disease made very little progress between c1250 and c1700 because miasma and the Four Humours still dominated sickbeds in 1700, even though Renaissance pioneers transformed anatomy and scientific method.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+        <p>On the one hand, everyday beliefs about the causes of disease showed striking continuity from the Middle Ages through the 1665 Great Plague. During the 1348 Black Death, communities blamed God’s wrath, a 1345 planetary conjunction, and foul miasma rising from cesspools and street offal. Three hundred years later in 1665, terrified Londoners still read comets and eclipses as divine vengeance and blamed poisonous miasma—lighting coal and sulphur bonfires, smoking tobacco, carrying sweet pomanders, and slaughtering 200,000 dogs and cats while black rats multiplied unchecked. University doctors likewise continued diagnosing humoral imbalances. Therefore, practical understanding of what caused epidemics and fevers remained almost unchanged across 1250–1700.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+        <p>On the other hand, major breakthroughs in medical training and human anatomy broke Galen’s medieval grip after 1500. Aided by Gutenberg’s printing press and Renaissance Humanism, Andreas Vesalius personally dissected human corpses at Padua and published <em>De Humani Corporis Fabrica</em> (1543), exposing over 300 Galenic animal-dissection errors including invisible pores in the heart’s septum. In 1628, William Harvey’s <em>De Motu Cordis</em> used cold-blooded dissections, tourniquets, and mathematical pump calculations to disprove Galen’s claim that the liver made and burned blood. Consequently, Renaissance science destroyed ancient anatomical infallibility and proved direct observation outweighed blind medieval book-learning.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+        <p>Furthermore, seventeenth-century clinical observation and microscopy laid crucial groundwork for future discoveries about disease causes. Thomas Sydenham’s <em>Observationes Medicae</em> (1676) rejected unique personal humoral mixes, proving illnesses were distinct species with consistent symptoms and separating measles from scarlet fever. Meanwhile, the Royal Society (founded 1660, motto <em>Nullius in Verba</em>) championed repeatable experiments, and Robert Hooke’s <em>Micrographia</em> (1665) alongside Antony van Leeuwenhoek’s 1670s animalcules proved unseen organisms existed—though blurry early lenses suffered chromatic colour fringes that hid how germs caused sickness. As a result, doctors gained better methods without yet spotting the microbial trigger.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, I largely agree with the statement regarding actual disease causes: although Vesalius, Harvey, Sydenham, and the Royal Society shattered medieval dogma and built empirical science, weak microscopes left miasma and humours undefeated until Pasteur’s 1861 Germ Theory.</p>
+      </div>
         </div>
       </div>
 
@@ -603,7 +707,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One way in which responses were similar was the widespread reliance on quarantine and social isolation . During the 1348 Black Death, local authorities shut incoming travellers outside town walls, and families isolated inside their homes. Similarly, during the 1665 Great Plague, the Lord Mayor of London enforced household quarantine, locking infected families inside their houses and painting red crosses on doors. Therefore, in both epidemics, isolating the sick from the healthy remained the primary public strategy to halt contagion.</p>
+          <p class="wagoll-single-p">One way in which responses were similar was the widespread reliance on <strong>quarantine and social isolation</strong>. During the 1348 Black Death, local authorities shut incoming travellers outside town walls, and families isolated inside their homes. Similarly, during the 1665 Great Plague, the Lord Mayor of London enforced household quarantine, locking infected families inside their houses and painting red crosses on doors. Therefore, in both epidemics, isolating the sick from the healthy remained the primary public strategy to halt contagion.</p>
         </div>
       </div>
     </div>

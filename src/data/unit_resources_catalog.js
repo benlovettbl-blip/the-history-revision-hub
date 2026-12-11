@@ -1054,6 +1054,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_ww2/pupil_workbook.html',
       pdfUrl: '/pdfs/ks2_ww2_pupil_workbook.pdf',
       downloadName: 'KS2_WWII_Home_Front_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_ww2/workbook_markscheme_illustrated.html',
+      markSchemePdfUrl: '/pdfs/ks2_ww2_pupil_workbook_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     spineWorkbook: {
@@ -1065,6 +1067,8 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/ks2_ww2/pupil_workbook_spine.html',
       pdfUrl: '/pdfs/ks2_ww2_pupil_workbook_spine.pdf',
       downloadName: 'KS2_WWII_Structured_Spine_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/ks2_ww2/workbook_markscheme_spine.html',
+      markSchemePdfUrl: '/pdfs/ks2_ww2_pupil_workbook_spine_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     retrieval: {
@@ -4762,12 +4766,14 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/units/usa/pupil_workbook_KT1.html',
       pdfUrl: '/pdfs/usa_pupil_workbook_KT1.pdf',
       downloadName: 'GCSE_USA_1954_75_KT1_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/usa/workbook_markscheme_KT1.html',
+      markSchemePdfUrl: '/pdfs/usa_pupil_workbook_KT1_markscheme.pdf',
       printSpec: PRINT_SPEC_A3,
       editions: [
-        { id: 'KT1', label: 'KT1: Development of Civil Rights, 1954–60 (20p)', pages: '20 Pages', htmlUrl: '/units/usa/pupil_workbook_KT1.html', pdfUrl: '/pdfs/usa_pupil_workbook_KT1.pdf', downloadName: 'GCSE_USA_1954_75_KT1_Pupil_Workbook.pdf' },
-        { id: 'KT2', label: 'KT2: Protest, Progress & Radicalism, 1960–75 (20p)', pages: '20 Pages', htmlUrl: '/units/usa/pupil_workbook_KT2.html', pdfUrl: '/pdfs/usa_pupil_workbook_KT2.pdf', downloadName: 'GCSE_USA_1954_75_KT2_Pupil_Workbook.pdf' },
-        { id: 'KT3', label: 'KT3: US Involvement in Vietnam, 1954–75 (20p)', pages: '20 Pages', htmlUrl: '/units/usa/pupil_workbook_KT3.html', pdfUrl: '/pdfs/usa_pupil_workbook_KT3.pdf', downloadName: 'GCSE_USA_1954_75_KT3_Pupil_Workbook.pdf' },
-        { id: 'KT4', label: 'KT4: Reactions & US Withdrawal, 1964–75 (20p)', pages: '20 Pages', htmlUrl: '/units/usa/pupil_workbook_KT4.html', pdfUrl: '/pdfs/usa_pupil_workbook_KT4.pdf', downloadName: 'GCSE_USA_1954_75_KT4_Pupil_Workbook.pdf' },
+        { id: 'KT1', label: 'KT1: Development of Civil Rights, 1954–60 (20p)', pages: '20 Pages', htmlUrl: '/units/usa/pupil_workbook_KT1.html', pdfUrl: '/pdfs/usa_pupil_workbook_KT1.pdf', downloadName: 'GCSE_USA_1954_75_KT1_Pupil_Workbook.pdf', msHtmlUrl: '/units/usa/workbook_markscheme_KT1.html', msPdfUrl: '/pdfs/usa_pupil_workbook_KT1_markscheme.pdf', msDownloadName: 'GCSE_USA_1954_75_KT1_Workbook_Mark_Scheme.pdf' },
+        { id: 'KT2', label: 'KT2: Protest, Progress & Radicalism, 1960–75 (20p)', pages: '20 Pages', htmlUrl: '/units/usa/pupil_workbook_KT2.html', pdfUrl: '/pdfs/usa_pupil_workbook_KT2.pdf', downloadName: 'GCSE_USA_1954_75_KT2_Pupil_Workbook.pdf', msHtmlUrl: '/units/usa/workbook_markscheme_KT2.html', msPdfUrl: '/pdfs/usa_pupil_workbook_KT2_markscheme.pdf', msDownloadName: 'GCSE_USA_1954_75_KT2_Workbook_Mark_Scheme.pdf' },
+        { id: 'KT3', label: 'KT3: US Involvement in Vietnam, 1954–75 (20p)', pages: '20 Pages', htmlUrl: '/units/usa/pupil_workbook_KT3.html', pdfUrl: '/pdfs/usa_pupil_workbook_KT3.pdf', downloadName: 'GCSE_USA_1954_75_KT3_Pupil_Workbook.pdf', msHtmlUrl: '/units/usa/workbook_markscheme_KT3.html', msPdfUrl: '/pdfs/usa_pupil_workbook_KT3_markscheme.pdf', msDownloadName: 'GCSE_USA_1954_75_KT3_Workbook_Mark_Scheme.pdf' },
+        { id: 'KT4', label: 'KT4: Reactions & US Withdrawal, 1964–75 (20p)', pages: '20 Pages', htmlUrl: '/units/usa/pupil_workbook_KT4.html', pdfUrl: '/pdfs/usa_pupil_workbook_KT4.pdf', downloadName: 'GCSE_USA_1954_75_KT4_Pupil_Workbook.pdf', msHtmlUrl: '/units/usa/workbook_markscheme_KT4.html', msPdfUrl: '/pdfs/usa_pupil_workbook_KT4_markscheme.pdf', msDownloadName: 'GCSE_USA_1954_75_KT4_Workbook_Mark_Scheme.pdf' },
       ],
     },
     retrieval: {

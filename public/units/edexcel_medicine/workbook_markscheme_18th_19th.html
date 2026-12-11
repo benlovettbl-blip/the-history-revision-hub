@@ -19,8 +19,12 @@
     .tariff-chip { background: #fef2f2; color: #7f1d1d; border: 1px solid #fecaca; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
     .stem-line { font-weight: 700; font-size: 0.92rem; color: #0f172a; margin-bottom: 7px; line-height: 1.38; }
     .clue-box { background: #fffbeb; border-left: 4px solid #b45309; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-bottom: 8px; color: #1e293b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 11px 13px; border-radius: 6px; font-size: 0.87rem; line-height: 1.56; color: #0f172a; }
-    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #991b1b; margin-bottom: 4px; letter-spacing: 0.03em; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.87rem; line-height: 1.58; color: #0f172a; }
+    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #991b1b; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #991b1b; border-radius: 5px; padding: 8px 11px; margin: 0 0 10px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #991b1b; margin-bottom: 4px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
     .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
@@ -29,8 +33,8 @@
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-block { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
     }
   </style>
 </head>
@@ -196,7 +200,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1882–1884</div></td>
           <td style="width: 34%; font-weight: 700;">How did Koch’s discovery of TB (1882) and cholera (1883) end miasma?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Koch identified Mycobacterium tuberculosis in 1882 → proved Europe’s deadliest lung killer was bacterial, not hereditary</li><li>Isolating comma-shaped Vibrio cholerae in 1883 → vindicated John Snow’s waterborne theory over atmospheric miasma</li><li>High-resolution microphotography photographed stained bacilli through lenses → gave indisputable visual proof silencing miasma sceptics</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Koch identified tuberculosis in 1882 → proved Europe’s deadliest lung killer was bacterial, not hereditary</li><li>Isolating comma-shaped cholera in 1883 → vindicated John Snow’s waterborne theory over atmospheric miasma</li><li>High-resolution microphotography photographed stained germs through lenses → gave indisputable visual proof silencing miasma sceptics</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -215,7 +219,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing factor interaction, integrating precise own knowledge beyond stimulus.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major reason understanding of the causes of disease improved rapidly between c1800 and c1900 was Louis Pasteur’s publication of Germ Theory in 1861 . Before 1861, British doctors blamed miasma and believed spontaneous generation meant rotting matter created microbes. Hired by Lille distillers to find why beetroot alcohol soured, Pasteur used microscopes to find spoilage microbes and ran his swan-neck flask experiment: curved glass necks trapped dusty air so boiled broth stayed sterile until snapped open, proving external germs caused decay. Therefore, understanding of the causes of disease improved rapidly because Pasteur disproved spontaneous generation with clear laboratory evidence. Furthermore, understanding of disease causes improved rapidly because German doctor Robert Koch (1876–83) linked specific bacteria to specific human illnesses . Starting with anthrax in sheep in 1876, Koch stopped liquid broths cross-contaminating by growing pure colonies on solid agar jelly in Petri dishes and staining transparent cell walls with chemical dyes like methyl violet. His repeatable laboratory rules enabled his Berlin team to isolate the tuberculosis bacillus in 1882 and the comma-shaped cholera bacillus in 1883, vindicating John Snow’s waterborne findings. Consequently, understanding of the causes of disease improved rapidly because Koch turned Germ Theory into exact human bacteriology. Finally, progress accelerated through high-powered microscopy, microphotography, and British clinical support . Koch photographed stained bacilli through compound lenses, giving undeniable visual proof, while physicist John Tyndall’s 1870s light-beam lectures at the Royal Society and Joseph Lister’s antiseptic surgical cuts overcame conservative British sceptics like Dr Charlton Bastian. As a result, understanding of the causes of disease improved rapidly in c1800–c1900 because visual proof and surgical results swept miasma orthodoxy aside.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>One major reason understanding of the causes of disease improved rapidly between c1860 and c1890 was <strong>Louis Pasteur’s publication of Germ Theory in 1861</strong>. Before 1861, British doctors blamed miasma and believed spontaneous generation meant rotting matter created microbes. Hired by Lille distillers to find why beetroot alcohol soured, Pasteur used microscopes to find spoilage microbes and ran his swan-neck flask experiment: curved glass necks trapped dusty air so boiled broth stayed sterile until snapped open, proving external germs caused decay. Therefore, understanding of the causes of disease improved rapidly because Pasteur disproved spontaneous generation with clear laboratory evidence.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Furthermore, understanding of disease causes improved rapidly because <strong>German doctor Robert Koch (1876–83) linked specific bacteria to specific human illnesses</strong>. Starting with anthrax in sheep in 1876, Koch stopped liquid broths cross-contaminating by growing pure colonies on solid agar jelly in Petri dishes and staining transparent cell walls with chemical dyes like methyl violet. His repeatable laboratory rules enabled his Berlin team to isolate the tuberculosis germ in 1882 and the comma-shaped cholera germ in 1883, vindicating John Snow’s waterborne findings. Consequently, understanding of the causes of disease improved rapidly because Koch turned Germ Theory into exact human bacteriology.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, progress accelerated through <strong>high-powered microscopy, microphotography, and British clinical support</strong>. Koch photographed stained germs through compound lenses, giving undeniable visual proof, while physicist John Tyndall’s 1870s light-beam lectures at the Royal Society and Joseph Lister’s antiseptic surgical cuts overcame conservative British sceptics like Dr Charlton Bastian. As a result, understanding of the causes of disease improved rapidly in c1860–c1890 because visual proof and surgical results swept miasma orthodoxy aside.</p>
+      </div>
         </div>
       </div>
 
@@ -232,7 +250,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One way in which ideas were different was the transition from spontaneous generation and miasma to microbial specificity . In the eighteenth century, scientists believed rotting matter spontaneously generated disease through poisonous miasma. In contrast, by the late nineteenth century, Louis Pasteur&#39;s 1861 Germ Theory and Robert Koch&#39;s work proved that specific bacteria caused distinct diseases like anthrax and cholera. Therefore, belief shifted from atmospheric contamination to identifiable microscopic pathogens.</p>
+          <p class="wagoll-single-p">One way in which ideas were different was the transition from spontaneous generation and miasma to <strong>microbial specificity</strong>. In the eighteenth century, scientists believed rotting matter spontaneously generated disease through poisonous miasma. In contrast, by the late nineteenth century, Louis Pasteur&#39;s 1861 Germ Theory and Robert Koch&#39;s work proved that specific bacteria caused distinct diseases like anthrax and cholera. Therefore, belief shifted from atmospheric contamination to identifiable microscopic pathogens.</p>
         </div>
       </div>
     </div>
@@ -308,7 +326,31 @@
        &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High accuracy and specialist medical terminology (4m).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">I partly agree with the statement: Edward Jenner’s 1796 smallpox vaccine was the most decisive single breakthrough against Britain’s deadliest eighteenth-century epidemic killer, yet Louis Pasteur’s 1861 Germ Theory and Victorian public health reforms had a far broader long-term impact across all infectious diseases. On the one hand, Jenner’s discovery transformed prevention against smallpox, which claimed roughly 40,000 British lives annually and blinded or scarred survivors. Previously, Suttonian inoculation was costly and rubbed live smallpox pus into skin, killing 2–3% of patients and sparking fresh epidemics. Investigating Gloucestershire folklore in May 1796, Jenner took cowpox from milkmaid Sarah Nelmes to vaccinate eight-year-old James Phipps, proving six weeks later that the boy resisted live smallpox completely. Recognising its value, Parliament granted Jenner £30,000 across 1802–07, outlawed variolation while funding free infant vaccination in the 1840 Act, and enforced compulsory infant vaccination under the 1853 and 1871 Acts despite Anti-Vaccination League protests. Therefore, Jenner’s vaccine saved millions of lives and laid the foundation for eventual global eradication in 1980. On the other hand, Jenner’s breakthrough was scientifically limited because it was an isolated observation that could not be copied for other killers. Lacking any knowledge of viruses or the immune system, Jenner could not explain how vaccination worked, causing the Royal Society to reject his 1798 paper while satirist James Gillray mocked cow-headed patients in 1802 and dirty lancets caused early accidents. By contrast, Louis Pasteur’s 1861 Germ Theory—combined with Robert Koch’s bacteriology (1876–83)—revealed that specific microbes caused specific diseases. This universal principle enabled Pasteur to develop lab-cultivated vaccines for chicken cholera, anthrax, and rabies in the 1880s. Consequently, Germ Theory was far more significant scientifically because it unlocked systematic vaccine creation. Furthermore, nineteenth-century sanitary engineering and government public health laws prevented far more varied epidemic deaths than vaccination alone. John Snow’s 1854 Broad Street pump map proved cholera was waterborne, Joseph Bazalgette built 82 miles of underground intercepting sewers after the 1858 Great Stink, and Disraeli’s compulsory 1875 Public Health Act forced every town council to supply clean piped water and sewers, crushing cholera and typhoid nationwide. As a result, clean water and sanitation protected whole populations across multiple lethal diseases. In conclusion, while Jenner achieved the first safe vaccine and conquered Britain’s deadliest single killer, Germ Theory and compulsory public health reform were more significant breakthroughs overall between c1700 and c1900 because they explained and prevented dozens of infectious diseases rather than just one.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+        <p>I partly agree with the statement: Edward Jenner’s 1796 smallpox vaccine was the most decisive single breakthrough against Britain’s deadliest eighteenth-century epidemic killer, yet Louis Pasteur’s 1861 Germ Theory and Victorian public health reforms had a far broader long-term impact across all infectious diseases.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+        <p>On the one hand, Jenner’s discovery transformed prevention against smallpox, which claimed roughly 40,000 British lives annually and blinded or scarred survivors. Previously, Suttonian inoculation was costly and rubbed live smallpox pus into skin, killing 2–3% of patients and sparking fresh epidemics. Investigating Gloucestershire folklore in May 1796, Jenner took cowpox from milkmaid Sarah Nelmes to vaccinate eight-year-old James Phipps, proving six weeks later that the boy resisted live smallpox completely. Recognising its value, Parliament granted Jenner £30,000 across 1802–07, outlawed variolation while funding free infant vaccination in the 1840 Act, and enforced compulsory infant vaccination under the 1853 and 1871 Acts despite Anti-Vaccination League protests. Therefore, Jenner’s vaccine saved millions of lives and laid the foundation for eventual global eradication in 1980.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+        <p>On the other hand, Jenner’s breakthrough was scientifically limited because it was an isolated observation that could not be copied for other killers. Lacking any knowledge of viruses or the immune system, Jenner could not explain how vaccination worked, causing the Royal Society to reject his 1798 paper while satirist James Gillray mocked cow-headed patients in 1802 and dirty lancets caused early accidents. By contrast, Louis Pasteur’s 1861 Germ Theory—combined with Robert Koch’s bacteriology (1876–83)—revealed that specific microbes caused specific diseases. This universal principle enabled Pasteur to develop lab-cultivated vaccines for chicken cholera, anthrax, and rabies in the 1880s. Consequently, Germ Theory was far more significant scientifically because it unlocked systematic vaccine creation.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+        <p>Furthermore, nineteenth-century sanitary engineering and government public health laws prevented far more varied epidemic deaths than vaccination alone. John Snow’s 1854 Broad Street pump map proved cholera was waterborne, Joseph Bazalgette built 82 miles of underground intercepting sewers after the 1858 Great Stink, and Disraeli’s compulsory 1875 Public Health Act forced every town council to supply clean piped water and sewers, crushing cholera and typhoid nationwide. As a result, clean water and sanitation protected whole populations across multiple lethal diseases.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, while Jenner achieved the first safe vaccine and conquered Britain’s deadliest single killer, Germ Theory and compulsory public health reform were more significant breakthroughs overall between c1700 and c1900 because they explained and prevented dozens of infectious diseases rather than just one.</p>
+      </div>
         </div>
       </div>
 
@@ -325,7 +367,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One way in which methods were different was the development of safe vaccination . In the seventeenth century, people had no effective preventative methods against smallpox, relying on prayers, herbal charms, or isolation. In contrast, in 1796, Edward Jenner developed vaccination using cowpox matter, providing safe, reliable immunity without risking a fatal smallpox outbreak. Therefore, prevention advanced from helpless passivity to deliberate, scientifically proven biological immunisation.</p>
+          <p class="wagoll-single-p">One way in which methods were different was the development of <strong>safe vaccination</strong>. In the seventeenth century, people had no effective preventative methods against smallpox, relying on prayers, herbal charms, or isolation. In contrast, in 1796, Edward Jenner developed vaccination using cowpox matter, providing safe, reliable immunity without risking a fatal smallpox outbreak. Therefore, prevention advanced from helpless passivity to deliberate, scientifically proven biological immunisation.</p>
         </div>
       </div>
     </div>
@@ -400,7 +442,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing factor interaction, integrating precise own knowledge beyond stimulus.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major reason hospital care and nursing improved significantly in the second half of the nineteenth century was Florence Nightingale’s sanitary reform and statistical campaigning . Sent to Scutari during the 1854–56 Crimean War with thirty-eight nurses, Nightingale worked with the Sanitary Commission to scrub filthy wards, boil linen, and unblock drains, cutting death rates dramatically. Returning to Britain, she used stark polar-area coxcomb charts to prove to Queen Victoria and MPs that poor sanitation killed more men than wounds, while her 1859 bestseller Notes on Nursing demanded clean air, pure water, drainage, cleanliness, and light. Therefore, hospital care and nursing improved significantly because Nightingale proved cleanliness saved lives and forced charity trustees to reform wards. Furthermore, hospital care and nursing improved significantly because Nightingale turned nursing into a trained, respected profession through the Nightingale Training School (1860) . Previously, untrained poorhouse cleaners mocked as Charles Dickens’s drunken Betsy Prig spread cross-infection across pauper wards. Financed by the £44,000 public Nightingale Fund at St Thomas’ Hospital, educated probationer nurses trained under strict matrons to record temperatures and enforce strict ward hygiene before taking matron posts across Britain. Consequently, the standard of hospital care and nursing improved significantly because skilled, disciplined nurses replaced careless amateurs. Finally, standards improved significantly through pavilion-plan hospital architecture and antiseptic science . Guided by Notes on Hospitals (1859), new infirmaries like rebuilt St Thomas’ replaced cramped buildings with detached single-storey pavilion wings featuring opposite windows for cross-ventilation, washable tiled walls, and isolated fever wards—standards strengthened by Joseph Lister’s carbolic antiseptics after 1865. As a result, hospital care and nursing improved significantly by 1900 because clean buildings and trained staff stopped deadly hospital cross-infection.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>One major reason hospital care and nursing improved significantly in the second half of the nineteenth century was <strong>Florence Nightingale’s sanitary reform and statistical campaigning</strong>. Sent to Scutari during the 1854–56 Crimean War with thirty-eight nurses, Nightingale worked with the Sanitary Commission to scrub filthy wards, boil linen, and unblock drains, cutting death rates dramatically. Returning to Britain, she used stark polar-area coxcomb charts to prove to Queen Victoria and MPs that poor sanitation killed more men than wounds, while her 1859 bestseller <em>Notes on Nursing</em> demanded clean air, pure water, drainage, cleanliness, and light. Therefore, hospital care and nursing improved significantly because Nightingale proved cleanliness saved lives and forced charity trustees to reform wards.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Furthermore, hospital care and nursing improved significantly because Nightingale <strong>turned nursing into a trained, respected profession through the Nightingale Training School (1860)</strong>. Previously, untrained poorhouse cleaners mocked as Charles Dickens’s drunken Betsy Prig spread cross-infection across pauper wards. Financed by the £44,000 public Nightingale Fund at St Thomas’ Hospital, educated probationer nurses trained under strict matrons to record temperatures and enforce strict ward hygiene before taking matron posts across Britain. Consequently, the standard of hospital care and nursing improved significantly because skilled, disciplined nurses replaced careless amateurs.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, standards improved significantly through <strong>pavilion-plan hospital architecture and antiseptic science</strong>. Guided by <em>Notes on Hospitals</em> (1859), new infirmaries like rebuilt St Thomas’ replaced cramped buildings with detached single-storey pavilion wings featuring opposite windows for cross-ventilation, washable tiled walls, and isolated fever wards—standards strengthened by Joseph Lister’s carbolic antiseptics after 1865. As a result, hospital care and nursing improved significantly by 1900 because clean buildings and trained staff stopped deadly hospital cross-infection.</p>
+      </div>
         </div>
       </div>
 
@@ -417,7 +473,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One way in which hospital care was different was the shift from religious hospitality to sanitary, professionally staffed treatment . In the Medieval period, monastic hospitals such as St Bartholomew’s were staffed by monks and nuns practising ‘care not cure’ through prayer, warmth, and broth while barring infectious patients. In contrast, by the late nineteenth century, Florence Nightingale’s Training School (1860) and pavilion-plan wards provided trained secular nurses, cross-ventilated washable wards, and antiseptic surgery that actively cured sick patients.</p>
+          <p class="wagoll-single-p">One way in which hospital care was different was the shift from <strong>religious hospitality to sanitary, professionally staffed treatment</strong>. In the Medieval period, monastic hospitals such as St Bartholomew’s were staffed by monks and nuns practising ‘care not cure’ through prayer, warmth, and broth while barring infectious patients. In contrast, by the late nineteenth century, Florence Nightingale’s Training School (1860) and pavilion-plan wards provided trained secular nurses, cross-ventilated washable wards, and antiseptic surgery that actively cured sick patients.</p>
         </div>
       </div>
     </div>
@@ -473,7 +529,7 @@
         <tr>
           <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage 5<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">1880s–1890s</div></td>
           <td style="width: 34%; font-weight: 700;">What is the crucial difference between antiseptic and aseptic surgery?</td>
-          <td><ul style="margin: 0; padding-left: 16px;"><li>Antiseptic surgery used harsh chemicals to kill germs in wounds → aseptic surgery excluded all microbes beforehand</li><li>Caustic carbolic mist cracked hands, irritated lungs, and slickened tools → prompted cleaner sterile alternatives</li><li>140°C steam autoclaves, tiled theatres, sterile gowns, masks, and rubber gloves → achieved germ-free surgery by 1900</li></ul></td>
+          <td><ul style="margin: 0; padding-left: 16px;"><li>Antiseptic surgery used harsh chemicals to kill germs in wounds → aseptic surgery excluded all microbes beforehand</li><li>Caustic carbolic mist cracked hands, irritated lungs, and slickened tools → prompted cleaner sterile alternatives</li><li>140°C steam sterilisers, tiled theatres, sterile gowns, masks, and rubber gloves → achieved germ-free surgery by 1900</li></ul></td>
         </tr></tbody>
       </table>
     </div>
@@ -492,7 +548,21 @@
        &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-causal explanation showing factor interaction, integrating precise own knowledge beyond stimulus.</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One major reason surgery became significantly safer in the period c1800–c1900 was the conquest of operative pain and shock through anaesthetics, especially chloroform (1847) . Before 1846, unanaesthetised patients suffered agonising pain and fatal surgical shock while surgeons like Robert Liston amputated legs in under thirty seconds. After ether (1846) irritated lungs and caught fire easily, Edinburgh professor James Young Simpson discovered smoother chloroform in 1847, and Queen Victoria’s endorsement with Dr John Snow in 1853 overcame religious and safety doubts—allowing calm, unhurried operations even though unwashed hands initially triggered a deadly ‘Black Period’ of sepsis (1847–65). Therefore, surgery became significantly safer because chloroform removed lethal pain and shock. Furthermore, surgery became significantly safer through Joseph Lister’s introduction of carbolic acid antisepsis in 1865 . Reading Louis Pasteur’s 1861 Germ Theory, Lister realised airborne microbes—not miasma—caused hospital gangrene and pyaemia, which killed up to half of surgical patients. At Glasgow Royal Infirmary, Lister wrapped eleven-year-old Jamie Greenlees’s compound leg fracture in carbolic-soaked lint, soaked steel instruments in carbolic solution, and misted theatres with carbolic spray, slashing his ward mortality from 46% down to 15% within three years. Consequently, surgery became significantly safer because chemical antisepsis killed deadly wound bacteria. Finally, surgery became routinely safe by 1900 through the shift from harsh antiseptics to germ-free aseptic operating theatres . Because carbolic spray cracked surgeons’ hands and stung lungs, pioneers from the late 1880s excluded all microbes beforehand by sterilising steel knives in 140°C steam autoclaves and equipping scrubbed teams with sterile rubber gloves, face masks, and white gowns. As a result, surgery became significantly safer between 1800 and 1900 because aseptic hygiene prevented infection from entering wounds.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Reason 1</div>
+        <p>One major reason surgery became significantly safer in the period c1800–c1900 was the <strong>conquest of operative pain and shock through anaesthetics, especially chloroform (1847)</strong>. Before 1846, unanaesthetised patients suffered agonising pain and fatal surgical shock while surgeons like Robert Liston amputated legs in under thirty seconds. After ether (1846) irritated lungs and caught fire easily, Edinburgh professor James Young Simpson discovered smoother chloroform in 1847, and Queen Victoria’s endorsement with Dr John Snow in 1853 overcame religious and safety doubts—allowing calm, unhurried operations even though unwashed hands initially triggered a deadly ‘Black Period’ of sepsis (1847–65). Therefore, surgery became significantly safer because chloroform removed lethal pain and shock.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Reason 2</div>
+        <p>Furthermore, surgery became significantly safer through <strong>Joseph Lister’s introduction of carbolic acid antisepsis in 1865</strong>. Reading Louis Pasteur’s 1861 Germ Theory, Lister realised airborne microbes—not miasma—caused hospital gangrene and pyaemia, which killed up to half of surgical patients. At Glasgow Royal Infirmary, Lister wrapped eleven-year-old Jamie Greenlees’s open broken leg in carbolic-soaked lint, soaked steel instruments in carbolic solution, and misted theatres with carbolic spray, slashing his ward mortality from 46% down to 15% within three years. Consequently, surgery became significantly safer because chemical antisepsis killed deadly wound bacteria.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Reason 3 (Own Knowledge)</div>
+        <p>Finally, surgery became routinely safe by 1900 through the <strong>shift from harsh antiseptics to germ-free aseptic operating theatres</strong>. Because carbolic spray cracked surgeons’ hands and stung lungs, pioneers from the late 1880s excluded all microbes beforehand by sterilising steel knives in 140°C steam sterilisers and equipping scrubbed teams with sterile rubber gloves, face masks, and white gowns. As a result, surgery became significantly safer between 1800 and 1900 because aseptic hygiene prevented infection from entering wounds.</p>
+      </div>
         </div>
       </div>
 
@@ -509,7 +579,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One way in which surgical operations were similar was the critical constraint of pain and surgical shock . In both the Medieval period and the early nineteenth century (prior to Simpson&#39;s 1847 use of chloroform), surgeons had no effective anaesthetics. Patients had to be physically held down while surgeons amputated limbs within seconds to prevent fatal cardiac shock. Therefore, speed and endurance remained the defining requirements of surgery in both periods because pain could not be controlled.</p>
+          <p class="wagoll-single-p">One way in which surgical operations were similar was the critical constraint of <strong>pain and surgical shock</strong>. In both the Medieval period and the early nineteenth century (prior to Simpson&#39;s 1847 use of chloroform), surgeons had no effective anaesthetics. Patients had to be physically held down while surgeons amputated limbs within seconds to prevent fatal cardiac shock. Therefore, speed and endurance remained the defining requirements of surgery in both periods because pain could not be controlled.</p>
         </div>
       </div>
     </div>
@@ -585,7 +655,31 @@
        &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High accuracy and specialist medical terminology (4m).</div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Essay (16 / 16 + 4 SPaG):</div>
-          <p style="margin: 0 0 8px 0;">I disagree that John Snow was the main reason public health improved between c1700 and c1900: while Snow supplied crucial scientific proof in 1854 that cholera was waterborne, national improvements only happened because political self-interest in 1858, democratic votes in 1867, and Germ Theory forced Parliament to pass compulsory laws. On the one hand, John Snow’s 1854 Soho investigation gave reformers clear empirical proof that dirty drinking water—not miasma—spread deadly cholera. Following Edwin Chadwick’s 1842 report, Parliament’s permissive 1848 Public Health Act had stalled because laissez-faire politicians and ratepayers resisted higher taxes. During the August 1854 Soho outbreak, Snow plotted deaths on a spot map around the Broad Street pump, noted beer-drinking brewery workers stayed well, and had the handle removed on 8 September, halting local cases. Comparing Southwark and Vauxhall against Lambeth water pipes showed polluted Thames water caused eight times more deaths. Therefore, Snow proved clean piped water was essential to save lives. On the other hand, Snow’s discovery did not transform public health immediately because conservative doctors clung to miasma for thirty more years. Instead, political self-interest broke Westminster’s deadlock during the Great Stink of 1858, when summer heat baked untreated sewage in the River Thames until MPs hung chloride-of-lime curtains in Parliament and rushed £3 million through in eighteen days. Engineer Sir Joseph Bazalgette built 82 miles of underground intercepting sewers and over 1,000 miles of street sewers between 1859 and 1865, carrying waste eastward and ending London cholera after 1866. Consequently, political panic and engineering built London’s clean infrastructure. Finally, nationwide reform depended on working-class voting power and Germ Theory ending laissez-faire across Britain. The 1867 Reform Act gave urban working-class men the vote, pressuring politicians to win support with sanitation, while Pasteur’s 1861 Germ Theory and Koch’s 1883 cholera isolation proved waterborne bacteria caused illness. Prime Minister Disraeli passed the compulsory 1875 Public Health Act, forcing every council to provide sewers, clean piped water, street lighting, and Medical Officers of Health. As a result, democracy and compulsory law turned local theory into national action. In conclusion, I disagree that Snow was the main driver of reform: although his 1854 work proved clean water mattered, public health improved primarily because the 1858 Great Stink, 1867 franchise, Germ Theory, and 1875 Act compelled councils to act.</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Introduction — Line of Argument</div>
+        <p>I disagree that John Snow was the main reason public health improved between c1700 and c1900: while Snow supplied crucial scientific proof in 1854 that cholera was waterborne, national improvements only happened because political self-interest in 1858, democratic votes in 1867, and Germ Theory forced Parliament to pass compulsory laws.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 1 — Stated Factor</div>
+        <p>On the one hand, John Snow’s 1854 Soho investigation gave reformers clear empirical proof that dirty drinking water—not miasma—spread deadly cholera. Following Edwin Chadwick’s 1842 report, Parliament’s permissive 1848 Public Health Act had stalled because laissez-faire politicians and ratepayers resisted higher taxes. During the August 1854 Soho outbreak, Snow plotted deaths on a spot map around the Broad Street pump, noted beer-drinking brewery workers stayed well, and had the handle removed on 8 September, halting local cases. Comparing Southwark and Vauxhall against Lambeth water pipes showed polluted Thames water caused eight times more deaths. Therefore, Snow proved clean piped water was essential to save lives.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 2 — Competing Factor</div>
+        <p>On the other hand, Snow’s discovery did not transform public health immediately because conservative doctors clung to miasma for thirty more years. Instead, political self-interest broke Westminster’s deadlock during the Great Stink of 1858, when summer heat baked untreated sewage in the River Thames until MPs hung chloride-of-lime curtains in Parliament and rushed £3 million through in eighteen days. Engineer Sir Joseph Bazalgette built 82 miles of underground intercepting sewers and over 1,000 miles of street sewers between 1859 and 1865, carrying waste eastward and ending London cholera after 1866. Consequently, political panic and engineering built London’s clean infrastructure.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Paragraph 3 — Further Factor / Criteria</div>
+        <p>Finally, nationwide reform depended on working-class voting power and Germ Theory ending laissez-faire across Britain. The 1867 Reform Act gave urban working-class men the vote, pressuring politicians to win support with sanitation, while Pasteur’s 1861 Germ Theory and Koch’s 1883 cholera isolation proved waterborne bacteria caused illness. Prime Minister Disraeli passed the compulsory 1875 Public Health Act, forcing every council to provide sewers, clean piped water, street lighting, and Medical Officers of Health. As a result, democracy and compulsory law turned local theory into national action.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Conclusion — Sustained Verdict</div>
+        <p>In conclusion, I disagree that Snow was the main driver of reform: although his 1854 work proved clean water mattered, public health improved primarily because the 1858 Great Stink, 1867 franchise, Germ Theory, and 1875 Act compelled councils to act.</p>
+      </div>
         </div>
       </div>
 
@@ -602,7 +696,7 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          <p style="margin: 0 0 8px 0;">One way in which government action was different was the move from temporary crisis orders to permanent national laws . During the Renaissance, such as the 1665 Great Plague, town councils acted only during outbreaks by locking infected houses for forty days and burning street fires, without building lasting drainage. In contrast, under the compulsory 1875 Public Health Act , Parliament ended laissez-faire by legally forcing every council to maintain sewers, supply clean piped water, and appoint Medical Officers of Health.</p>
+          <p class="wagoll-single-p">One way in which government action was different was the move from <strong>temporary crisis orders to permanent national laws</strong>. During the Renaissance, such as the 1665 Great Plague, town councils acted only during outbreaks by locking infected houses for forty days and burning street fires, without building lasting drainage. In contrast, under the compulsory <strong>1875 Public Health Act</strong>, Parliament ended laissez-faire by legally forcing every council to maintain sewers, supply clean piped water, and appoint Medical Officers of Health.</p>
         </div>
       </div>
     </div>

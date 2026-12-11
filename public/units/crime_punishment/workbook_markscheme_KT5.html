@@ -19,8 +19,12 @@
     .tariff-chip { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
     .stem-line { font-weight: 700; font-size: 0.92rem; color: #0f172a; margin-bottom: 7px; line-height: 1.38; }
     .clue-box { background: #f0fdf4; border-left: 4px solid #059669; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-bottom: 8px; color: #1e293b; }
-    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 11px 13px; border-radius: 6px; font-size: 0.87rem; line-height: 1.56; color: #0f172a; }
-    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #047857; margin-bottom: 4px; letter-spacing: 0.03em; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 12px 14px; border-radius: 7px; font-size: 0.87rem; line-height: 1.58; color: #0f172a; }
+    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #047857; margin-bottom: 8px; padding-bottom: 5px; border-bottom: 1px solid #e2e8f0; letter-spacing: 0.03em; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 8px 11px; margin: 0 0 10px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 4px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.58; }
     .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
@@ -29,8 +33,8 @@
     @media print {
       .no-print { display: none !important; }
       body { padding: 0; background: #ffffff; max-width: none; }
-      .banner { break-inside: avoid; page-break-inside: avoid; }
-      .sub-q-block { break-inside: avoid; page-break-inside: avoid; }
+      .banner, .clue-box, .wagoll-para, tr { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line { break-after: avoid; page-break-after: avoid; }
     }
   </style>
 </head>
@@ -133,7 +137,16 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;&lt;strong&gt;Source A&lt;/strong&gt; is very useful for an enquiry into Whitechapel housing and poverty because its street-by-street colour coding maps exactly where extreme deprivation clustered. Behind red-shaded shops on Whitechapel High Street and Commercial Street lie solid black blocks covering Flower and Dean Street and Dorset Street, labelled &quot;lowest class: vicious, semi-criminal&quot;. From my own knowledge, Charles Booth’s 1886–89 survey proved 35.7% of East Londoners lived in poverty inside subdivided rookeries where desperate lodgers turned to petty theft or prostitution for 4d bed money. Compiled in 1889 from School Board visitor notebooks and police reports to measure poverty scientifically, Source A reliably shows street distribution—although an overhead map cannot reveal indoor damp, and Booth’s label &quot;vicious&quot; reflects Victorian middle-class prejudice.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source B&lt;/strong&gt; is equally useful because it captures the indoor sanitary squalor missing from Booth’s map. Medical Officer Dr John Liddle records &quot;seven or eight persons&quot; eating, working, and sleeping in one damp &quot;ten feet square&quot; room off Flower and Dean Street, sharing a twenty-minute daily standpipe and &quot;overflowing privies&quot;. This matches contextual knowledge of typhoid-ridden rookeries before demolitions under the 1875 Artisans’ Dwellings Act produced the 1881 Peabody Estate, whose 3s–6s rents remained too costly for casual hawkers. As an official 1881 report to the Whitechapel Board of Works, Liddle’s measurements are authoritative, even if he highlighted the worst condemned courts to persuade ratepayers to fund clearance.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+        <p><strong>Source A</strong> is very useful for an enquiry into Whitechapel housing and poverty because its street-by-street colour coding maps exactly where extreme deprivation clustered. Behind red-shaded shops on Whitechapel High Street and Commercial Street lie solid black blocks covering Flower and Dean Street and Dorset Street, labelled &quot;lowest class: vicious, semi-criminal&quot;. From my own knowledge, Charles Booth’s 1886–89 survey proved 35.7% of East Londoners lived in poverty inside subdivided rookeries where desperate lodgers turned to petty theft or prostitution for 4d bed money. Compiled in 1889 from School Board visitor notebooks and police reports to measure poverty scientifically, Source A reliably shows street distribution—although an overhead map cannot reveal indoor damp, and Booth’s label &quot;vicious&quot; reflects Victorian middle-class prejudice.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+        <p><strong>Source B</strong> is equally useful because it captures the indoor sanitary squalor missing from Booth’s map. Medical Officer Dr John Liddle records &quot;seven or eight persons&quot; eating, working, and sleeping in one damp &quot;ten feet square&quot; room off Flower and Dean Street, sharing a twenty-minute daily standpipe and &quot;overflowing privies&quot;. This matches contextual knowledge of typhoid-ridden rookeries before demolitions under the 1875 Artisans’ Dwellings Act produced the 1881 Peabody Estate, whose 3s–6s rents remained too costly for casual hawkers. As an official 1881 report to the Whitechapel Board of Works, Liddle’s measurements are authoritative, even if he highlighted the worst condemned courts to persuade ratepayers to fund clearance.</p>
+      </div>
         </div>
       </div>
 
@@ -142,17 +155,17 @@
           <span>Page 6 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
           <span class="tariff-chip">1m Valid Feature + 1m Supporting Detail (each)</span>
         </div>
-        <div class="stem-line">Describe two features of housing and poor relief in Whitechapel, c1870–c1900: (a) Describe one feature of the Peabody Estate. [2 marks] (b) Describe one feature of the Whitechapel workhouses. [2 marks] (c) Describe one feature of sweated trades (such as tailoring or matchbox making) in Whitechapel. [2 marks]</div>
+        <div class="stem-line">1 (a) Describe one feature of the Peabody Estate in Whitechapel. [2 marks] (b) Describe one feature of the Whitechapel workhouses. [2 marks] (c) Describe one feature of sweated trades (such as tailoring or matchbox making) in Whitechapel. [2 marks]</div>
         <div class="model-box">
           
       <div class="wagoll-label" style="">Part (a) — The 1881 Peabody Estate (Royal Mint Street) (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of the Peabody Estate was that it opened in 1881 on cleared slum land off Royal Mint Street under the 1875 Artisans’ Dwellings Act, providing 286 sanitary flats across eleven brick blocks with flushing toilets and shared laundries. However, weekly rents of 3s to 6s paid in advance were too expensive for Whitechapel’s poorest casual labourers.</p>
+      <p class="wagoll-single-p">One feature of the Peabody Estate was that it opened in 1881 on cleared slum land off Royal Mint Street under the 1875 Artisans’ Dwellings Act, providing 286 sanitary flats across eleven brick blocks with flushing toilets and shared laundries. However, weekly rents of 3s to 6s paid in advance were too expensive for Whitechapel’s poorest casual labourers.</p>
 
       <div class="wagoll-label" style="margin-top: 8px;">Part (b) — Whitechapel Workhouses &amp; Casual Wards (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of the Whitechapel workhouses (at South Grove and Baker’s Row casual wards) was that conditions were deliberately harsh to deter able-bodied paupers. Husbands, wives, and children were split into separate dormitories, forced to wear uniforms, and made to pick tarred oakum rope or break stones for a plank bed and gruel.</p>
+      <p class="wagoll-single-p">One feature of the Whitechapel workhouses (at South Grove and Baker’s Row casual wards) was that conditions were deliberately harsh to deter able-bodied paupers. Husbands, wives, and children were split into separate dormitories, forced to wear uniforms, and made to pick tarred oakum rope or break stones for a plank bed and gruel.</p>
 
       <div class="wagoll-label" style="margin-top: 8px;">Part (c) — Sweated Trades in Whitechapel (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of sweated trades in Whitechapel was long piecework hours in cramped garrets for starvation wages—for instance, women and children pasted matchboxes for 14–17 hours a day for around 2¼d per gross while supplying their own paste.</p>
+      <p class="wagoll-single-p">One feature of sweated trades in Whitechapel was long piecework hours in cramped garrets for starvation wages—for instance, women and children pasted matchboxes for 14–17 hours a day for around 2¼d per gross while supplying their own paste.</p>
         </div>
       </div>
 
@@ -261,7 +274,16 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;&lt;strong&gt;Source A&lt;/strong&gt; is very useful for an enquiry into Whitechapel’s common lodging houses because it provides unstaged visual proof of Dorset Street, notorious as &quot;the worst street in London&quot;. The photograph shows tall, packed brick lodging houses lining a narrow cobbled street, with women and infants sitting on the pavement outside dark, cramped rooms. From my own knowledge, over 200 common lodging houses across Dorset Street and Flower and Dean Street held around 8,500 beds—nearly a quarter of Whitechapel’s population. Taken c1900 for Jack London’s East End study before demolition, the photograph records the claustrophobic exterior accurately, though a daytime street shot cannot capture indoor 4d dormitories or midnight anonymity.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source B&lt;/strong&gt; is equally useful because it takes us inside a lodging house in September 1888. Hugh Edward Hoare describes the &quot;deputy&quot; collecting &quot;fourpence for the night’s lodging&quot; at a recessed window, twenty people crowded round a kitchen fire, 8d couple beds upstairs, and rapid turnover where &quot;few stay above two nights together, nor does any man ask his neighbour’s true name&quot;. This confirms contextual knowledge of how lodging houses created a fluctuating population with zero community ties, letting suspects slip past H Division police. Written by a philanthropist who ran a Whitechapel lodging house to inform National Review readers, Hoare possessed genuine insider knowledge—even if his managed house avoided the worst filth and 2d hangover ropes of unlicensed dens.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+        <p><strong>Source A</strong> is very useful for an enquiry into Whitechapel’s common lodging houses because it provides unstaged visual proof of Dorset Street, notorious as &quot;the worst street in London&quot;. The photograph shows tall, packed brick lodging houses lining a narrow cobbled street, with women and infants sitting on the pavement outside dark, cramped rooms. From my own knowledge, over 200 common lodging houses across Dorset Street and Flower and Dean Street held around 8,500 beds—nearly a quarter of Whitechapel’s population. Taken c1900 for Jack London’s East End study before demolition, the photograph records the claustrophobic exterior accurately, though a daytime street shot cannot capture indoor 4d dormitories or midnight anonymity.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+        <p><strong>Source B</strong> is equally useful because it takes us inside a lodging house in September 1888. Hugh Edward Hoare describes the &quot;deputy&quot; collecting &quot;fourpence for the night’s lodging&quot; at a recessed window, twenty people crowded round a kitchen fire, 8d couple beds upstairs, and rapid turnover where &quot;few stay above two nights together, nor does any man ask his neighbour’s true name&quot;. This confirms contextual knowledge of how lodging houses created a fluctuating population with zero community ties, letting suspects slip past H Division police. Written by a philanthropist who ran a Whitechapel lodging house to inform National Review readers, Hoare possessed genuine insider knowledge—even if his managed house avoided the worst filth and 2d hangover ropes of unlicensed dens.</p>
+      </div>
         </div>
       </div>
 
@@ -270,17 +292,17 @@
           <span>Page 10 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
           <span class="tariff-chip">1m Valid Feature + 1m Supporting Detail (each)</span>
         </div>
-        <div class="stem-line">Describe two features of Whitechapel’s population and accommodation, c1870–c1900: (a) Describe one feature of common lodging houses in Whitechapel. [2 marks] (b) Describe one feature of Jewish migration to Whitechapel during the 1880s. [2 marks] (c) Describe one feature of the settlement of migrants from Ireland and political tensions in Whitechapel, c1870–c1900. [2 marks]</div>
+        <div class="stem-line">1 (a) Describe one feature of common lodging houses in Whitechapel. [2 marks] (b) Describe one feature of Jewish migration to Whitechapel during the 1880s. [2 marks] (c) Describe one feature of the settlement of migrants from Ireland and political tensions in Whitechapel, c1870–c1900. [2 marks]</div>
         <div class="model-box">
           
       <div class="wagoll-label" style="">Part (a) — Common Lodging Houses (&quot;Doss-Houses&quot;) (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of Whitechapel’s common lodging houses was that over 200 houses provided around 8,500 nightly beds at 4d for a single bed, 8d for a double, or 2d over a stretched rope. Because temporary lodgers paid cash nightly under nicknames, they created a fluctuating population without ties to the community.</p>
+      <p class="wagoll-single-p">One feature of Whitechapel’s common lodging houses was that over 200 houses provided around 8,500 nightly beds at 4d for a single bed, 8d for a double, or 2d over a stretched rope. Because temporary lodgers paid cash nightly under nicknames, they created a fluctuating population without ties to the community.</p>
 
       <div class="wagoll-label" style="margin-top: 8px;">Part (b) — 1880s Eastern European Jewish Migration (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of 1880s Jewish migration was that over 30,000 Yiddish-speaking Russian and Polish Jews fled violent pogroms after Tsar Alexander II’s 1881 assassination and settled tightly around Spitalfields and Brick Lane, supported by the Jewish Board of Guardians and kosher soup kitchens.</p>
+      <p class="wagoll-single-p">One feature of 1880s Jewish migration was that over 30,000 Yiddish-speaking Russian and Polish Jews fled violent pogroms after Tsar Alexander II’s 1881 assassination and settled tightly around Spitalfields and Brick Lane, supported by the Jewish Board of Guardians and kosher soup kitchens.</p>
 
       <div class="wagoll-label" style="margin-top: 8px;">Part (c) — Irish Migration &amp; Political Tension (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of Irish migration and political tension in Whitechapel was that thousands of Irish families worked casual shifts at the London Docks while Special Branch monitored suspected Fenian Irish nationalists and foreign anarchist clubs in the East End.</p>
+      <p class="wagoll-single-p">One feature of Irish migration and political tension in Whitechapel was that thousands of Irish families worked casual shifts at the London Docks while Special Branch monitored suspected Fenian Irish nationalists and foreign anarchist clubs in the East End.</p>
         </div>
       </div>
 
@@ -389,7 +411,16 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;&lt;strong&gt;Source A&lt;/strong&gt; is very useful for an enquiry into policing difficulties in Whitechapel because it captures fierce public criticism of beat methods in September 1888. John Tenniel depicts a blindfolded constable groping helplessly beneath a &quot;MURDER&quot; poster while jeering East Enders duck around him. From my own knowledge, H Division had roughly 575 officers for 176,000 residents, and predictable 2.5 mph foot beats struggled to detect criminals vanishing into 8,500 anonymous lodging-house beds. Published in satirical Punch on 22 September 1888 after Annie Chapman’s murder, Source A reliably reveals educated middle-class frustration with Commissioner Sir Charles Warren—though as political satire drawn by an outsider, it exaggerates police incompetence and ignores the physical risks constables faced.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source B&lt;/strong&gt; is equally useful because it records those exact frontline dangers inside H Division. The 1888 night report explains that no lone constable dared enter dark courts off Flower and Dean Street after pub closing time because echoing &quot;regulation boots&quot; alerted window lookouts, thieves escaped through interconnecting back alleys, and hostile crowds threw &quot;brickbats or empty bottles&quot; at arresting officers. This matches contextual knowledge of unlit rookeries, winter pea-soup fogs, and working-class resentment deepened by Warren’s 1887 Bloody Sunday crackdown, which even led police to test quiet rubber boots. Originating from operational H Division Leman Street testimony, Source B gives authentic frontline insight, even if officers stressed street hostility when defending missed arrests to superiors.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+        <p><strong>Source A</strong> is very useful for an enquiry into policing difficulties in Whitechapel because it captures fierce public criticism of beat methods in September 1888. John Tenniel depicts a blindfolded constable groping helplessly beneath a &quot;MURDER&quot; poster while jeering East Enders duck around him. From my own knowledge, H Division had roughly 575 officers for 176,000 residents, and predictable 2.5 mph foot beats struggled to detect criminals vanishing into 8,500 anonymous lodging-house beds. Published in satirical Punch on 22 September 1888 after Annie Chapman’s murder, Source A reliably reveals educated middle-class frustration with Commissioner Sir Charles Warren—though as political satire drawn by an outsider, it exaggerates police incompetence and ignores the physical risks constables faced.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+        <p><strong>Source B</strong> is equally useful because it records those exact frontline dangers inside H Division. The 1888 night report explains that no lone constable dared enter dark courts off Flower and Dean Street after pub closing time because echoing &quot;regulation boots&quot; alerted window lookouts, thieves escaped through interconnecting back alleys, and hostile crowds threw &quot;brickbats or empty bottles&quot; at arresting officers. This matches contextual knowledge of unlit rookeries, winter pea-soup fogs, and working-class resentment deepened by Warren’s 1887 Bloody Sunday crackdown, which even led police to test quiet rubber boots. Originating from operational H Division Leman Street testimony, Source B gives authentic frontline insight, even if officers stressed street hostility when defending missed arrests to superiors.</p>
+      </div>
         </div>
       </div>
 
@@ -398,17 +429,17 @@
           <span>Page 14 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
           <span class="tariff-chip">1m Valid Feature + 1m Supporting Detail (each)</span>
         </div>
-        <div class="stem-line">Describe two features of policing in Whitechapel, c1870–c1900: (a) Describe one feature of the work of an H Division ‘beat constable’. [2 marks] (b) Describe one feature of protection rackets in Whitechapel. [2 marks] (c) Describe one feature of how alcohol, pubs, or criminal gangs made Whitechapel difficult to police, c1870–c1900. [2 marks]</div>
+        <div class="stem-line">1 (a) Describe one feature of the work of an H Division beat constable in Whitechapel. [2 marks] (b) Describe one feature of protection rackets in Whitechapel. [2 marks] (c) Describe one feature of how alcohol, pubs, or criminal gangs made Whitechapel difficult to police, c1870–c1900. [2 marks]</div>
         <div class="model-box">
           
       <div class="wagoll-label" style="">Part (a) — Work of an H Division ‘Beat Constable’ (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of an H Division beat constable’s work was marching a fixed route from Leman Street station at 2.5 mph carrying a wooden truncheon, brass whistle, and bullseye lantern to deter crime, check shop locks, question loiterers, and report to a patrol sergeant.</p>
+      <p class="wagoll-single-p">One feature of an H Division beat constable’s work was marching a fixed route from Leman Street station at 2.5 mph carrying a wooden truncheon, brass whistle, and bullseye lantern to deter crime, check shop locks, question loiterers, and report to a patrol sergeant.</p>
 
       <div class="wagoll-label" style="margin-top: 8px;">Part (b) — Protection Rackets in Whitechapel (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of protection rackets in Whitechapel was that violent gangs such as the Bessarabian Tigers and Odessians demanded weekly &quot;protection&quot; payments from local shopkeepers and market stalls, smashing property or assaulting traders who refused while intimidating witnesses into silence.</p>
+      <p class="wagoll-single-p">One feature of protection rackets in Whitechapel was that violent gangs such as the Bessarabian Tigers and Odessians demanded weekly &quot;protection&quot; payments from local shopkeepers and market stalls, smashing property or assaulting traders who refused while intimidating witnesses into silence.</p>
 
       <div class="wagoll-label" style="margin-top: 8px;">Part (c) — Pubs, Alcohol &amp; Gang Extortion (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature was that Whitechapel held dozens of pubs and gin palaces whose closing-time brawls tied up scarce beat constables, while gangs like the Bessarabian Tigers extorted &quot;protection&quot; money from Yiddish-speaking shopkeepers too frightened to testify.</p>
+      <p class="wagoll-single-p">One feature was that Whitechapel held dozens of pubs and gin palaces whose closing-time brawls tied up scarce beat constables, while gangs like the Bessarabian Tigers extorted &quot;protection&quot; money from Yiddish-speaking shopkeepers too frightened to testify.</p>
         </div>
       </div>
 
@@ -517,7 +548,16 @@
         </div>
         <div class="model-box">
           <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          <p style="margin: 0 0 8px 0;">&lt;p&gt;&lt;strong&gt;Source A&lt;/strong&gt; is highly useful for an enquiry into why police failed to catch Jack the Ripper because it shows both the thoroughness and the forensic limits of 1888 detection. Dated 30 September 1888—the morning of the Stride and Eddowes &quot;Double Event&quot;—this handbill urges occupiers to report &quot;any person to whom suspicion is attached&quot;. From my own knowledge, Inspector Abberline’s detectives delivered 80,000 notices door-to-door and interviewed over 2,000 lodgers because Scotland Yard lacked fingerprinting (1901) or human blood-typing, leaving them dependent on public tips. As an official Metropolitan Police notice (MEPO 3/140), Source A reliably documents CID’s appeal strategy—yet printed solely in English, it could not overcome Yiddish language barriers, anonymous 4d doss-houses, or Met–City rivalry at Mitre Square and Goulston Street.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source B&lt;/strong&gt; is equally useful, not as the killer’s words, but as proof of how media sensationalism obstructed the enquiry. Written in dramatic red ink (&quot;My knife’s so nice and sharp... They say I’m a doctor now, ha ha&quot;) and signed &quot;Jack the Ripper&quot;, it echoed Coroner Wynne Baxter’s published inquest remarks. From my own knowledge, when newspapers printed this letter, it triggered over 300 copycat hoax letters alongside the &quot;From Hell&quot; box, forcing overstretched CID officers to waste hundreds of hours checking fake clues. Although unreliable as a confession because police judged it a journalist’s stunt, that commercial origin makes Source B invaluable evidence of press interference.&lt;/p&gt;</p>
+          
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Source A — Content, Provenance &amp; Context</div>
+        <p><strong>Source A</strong> is highly useful for an enquiry into why police failed to catch Jack the Ripper because it shows both the thoroughness and the forensic limits of 1888 detection. Dated 30 September 1888—the morning of the Stride and Eddowes &quot;Double Event&quot;—this handbill urges occupiers to report &quot;any person to whom suspicion is attached&quot;. From my own knowledge, Inspector Abberline’s detectives delivered 80,000 notices door-to-door and interviewed over 2,000 lodgers because Scotland Yard lacked fingerprinting (1901) or human blood-typing, leaving them dependent on public tips. As an official Metropolitan Police notice (MEPO 3/140), Source A reliably documents CID’s appeal strategy—yet printed solely in English, it could not overcome Yiddish language barriers, anonymous 4d doss-houses, or Met–City rivalry at Mitre Square and Goulston Street.</p>
+      </div>
+
+      <div class="wagoll-para">
+        <div class="wagoll-para-tag">Source B — Content, Provenance &amp; Context</div>
+        <p><strong>Source B</strong> is equally useful, not as the killer’s words, but as proof of how media sensationalism obstructed the enquiry. Written in dramatic red ink (&quot;My knife’s so nice and sharp... They say I’m a doctor now, ha ha&quot;) and signed &quot;Jack the Ripper&quot;, it echoed Coroner Wynne Baxter’s published inquest remarks. From my own knowledge, when newspapers printed this letter, it triggered over 300 copycat hoax letters alongside the &quot;From Hell&quot; box, forcing overstretched CID officers to waste hundreds of hours checking fake clues. Although unreliable as a confession because police judged it a journalist’s stunt, that commercial origin makes Source B invaluable evidence of press interference.</p>
+      </div>
         </div>
       </div>
 
@@ -526,17 +566,17 @@
           <span>Page 18 &bull; Question 1(a), (b) &amp; (c): Describe One Feature [6 Marks — 3 &times; 2m]</span>
           <span class="tariff-chip">1m Valid Feature + 1m Supporting Detail (each)</span>
         </div>
-        <div class="stem-line">Describe two features of responses to the Whitechapel murders in 1888: (a) Describe one feature of CID investigative policing techniques in 1888. [2 marks] (b) Describe one feature of the Whitechapel Vigilance Committee. [2 marks] (c) Describe one feature of the rivalry between the Metropolitan Police and the City of London Police in 1888. [2 marks]</div>
+        <div class="stem-line">1 (a) Describe one feature of CID investigative policing techniques in Whitechapel in 1888. [2 marks] (b) Describe one feature of the Whitechapel Vigilance Committee (1888). [2 marks] (c) Describe one feature of the rivalry between the Metropolitan Police and the City of London Police in 1888. [2 marks]</div>
         <div class="model-box">
           
       <div class="wagoll-label" style="">Part (a) — CID Investigative Policing Techniques in 1888 (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of CID investigative techniques under Inspector Frederick Abberline was extensive ground-level enquiry without modern forensics: detectives distributed 80,000 house-to-house handbills, conducted over 2,000 lodging-house interviews, checked hospitals and slaughterhouses after coroners’ post-mortems, and took crime-scene sketches and photographs at Miller’s Court.</p>
+      <p class="wagoll-single-p">One feature of CID investigative techniques under Inspector Frederick Abberline was extensive ground-level enquiry without modern forensics: detectives distributed 80,000 house-to-house handbills, conducted over 2,000 lodging-house interviews, checked hospitals and slaughterhouses after coroners’ post-mortems, and took crime-scene sketches and photographs at Miller’s Court.</p>
 
       <div class="wagoll-label" style="margin-top: 8px;">Part (b) — The Whitechapel Vigilance Committee (1888) (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of the Whitechapel Vigilance Committee was that it was set up on 10 September 1888 by local businessmen led by builder George Lusk after the Home Secretary refused a government reward. It raised private reward money and hired night patrols with whistles and torches, though its noisy patrols and false leads disrupted CID work.</p>
+      <p class="wagoll-single-p">One feature of the Whitechapel Vigilance Committee was that it was set up on 10 September 1888 by local businessmen led by builder George Lusk after the Home Secretary refused a government reward. It raised private reward money and hired night patrols with whistles and torches, though its noisy patrols and false leads disrupted CID work.</p>
 
       <div class="wagoll-label" style="margin-top: 8px;">Part (c) — Met Police vs City Police Rivalry (2 / 2 Marks):</div>
-      <p style="margin: 0 0 8px 0;">One feature of police rivalry in 1888 was that Catherine Eddowes’s murder inside Mitre Square fell under the separate City of London Police, leading to slow intelligence sharing and fierce disputes when Commissioner Sir Charles Warren erased the Goulston Street chalk clue before City detectives could photograph it.</p>
+      <p class="wagoll-single-p">One feature of police rivalry in 1888 was that Catherine Eddowes’s murder inside Mitre Square fell under the separate City of London Police, leading to slow intelligence sharing and fierce disputes when Commissioner Sir Charles Warren erased the Goulston Street chalk clue before City detectives could photograph it.</p>
         </div>
       </div>
 
