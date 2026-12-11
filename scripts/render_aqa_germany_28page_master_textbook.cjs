@@ -179,9 +179,26 @@ function extractTemplateParts() {
     .isr-code { padding: 1.5px 6px !important; font-weight: 800 !important; }
     .ikt-badge { padding: 2px 7px !important; font-weight: 800 !important; }
     .block-header, .block-header *, .sec-head, .sec-head *, .block-title { text-align: left !important; }
+    .masthead-title, .masthead-badge, .cover-spec-pill, .cover-hero-caption, .cover-synopsis-badge, .cover-synopsis-tag { font-size: 7.6pt !important; }
+    .cover-hero-caption { padding: 2.5px 7px !important; line-height: 1.2 !important; }
+    .cover-synopsis-body p { font-size: 9.0pt !important; line-height: 1.32 !important; }
+    .qtm-title-group p, .qtm-badge, .quiz-instructions-banner, .quiz-card-title, .quiz-card-range, .quiz-q-item { font-size: 7.5pt !important; }
+    .quiz-instructions-banner { padding: 1.5mm 3mm !important; line-height: 1.24 !important; margin-bottom: 1.6mm !important; }
+    .quiz-grid { gap: 2.2mm 10px !important; }
+    .quiz-card { padding: 1.8mm 2.8mm !important; }
+    .quiz-card-head { margin-bottom: 1mm !important; padding-bottom: 0.6mm !important; }
+    .quiz-q-item { line-height: 1.14 !important; }
+    .quiz-card-title { white-space: nowrap !important; }
+    .quiz-card-range { white-space: nowrap !important; flex-shrink: 0 !important; }
+    .page-running-header span { white-space: nowrap !important; }
     </style>`,
   );
-  return { styleBlock: themedStyle, scriptBlock: scriptMatch[0] };
+  const tunedScript = scriptMatch[0]
+    .replace('let fs = 6.5;\n      let pad = 3.5;\n      let gap = 4.0;', 'let fs = 7.7;\n      let pad = 2.6;\n      let gap = 3.5;')
+    .replace('qs.forEach(q => { q.style.fontSize = (f - 0.65).toFixed(2) + \'pt\'; });', 'qs.forEach(q => { q.style.fontSize = Math.max(7.5, f - 0.2).toFixed(2) + \'pt\'; });')
+    .replace('&& fs > 5.0)', '&& fs > 7.5)')
+    .replace('let fs = 8.8;\n      while (page.scrollHeight > page.clientHeight && fs > 6.0)', 'let fs = 9.0;\n      while (page.scrollHeight > page.clientHeight && fs > 8.95)');
+  return { styleBlock: themedStyle, scriptBlock: tunedScript };
 }
 
 function buildAqaGermanyTextbookHtml() {
@@ -196,10 +213,10 @@ function buildAqaGermanyTextbookHtml() {
     return `
       <div class="aw-cov-enq-card" style="background: rgba(255,255,255,0.97); color: #0f172a; border-radius: 4px; border-left: 3.5px solid #b45309; padding: 6px 8px; display: flex; flex-direction: column; justify-content: center;">
         <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 6px;">
-          <span class="aw-cov-enq-title" style="font-family: var(--font-sans); font-size: 7.4pt; font-weight: 800; color: #0f172a;">${ed.ktCode}: ${esc(ed.shortTitle)}</span>
-          <span style="font-family: var(--font-sans); font-size: 6.3pt; font-weight: 800; color: #1e3a5f; white-space: nowrap;">pp. ${pStart}–${pStart + 1}</span>
+          <span class="aw-cov-enq-title" style="font-family: var(--font-sans); font-size: 7.6pt; font-weight: 800; color: #0f172a;">${ed.ktCode}: ${esc(ed.shortTitle)}</span>
+          <span style="font-family: var(--font-sans); font-size: 7.5pt; font-weight: 800; color: #1e3a5f; white-space: nowrap;">pp. ${pStart}–${pStart + 1}</span>
         </div>
-        <div class="aw-cov-enq-q" style="font-family: var(--font-body); font-style: italic; font-size: 6.5pt; color: #334155; line-height: 1.24; margin-top: 2px;">${esc(ed.enquiryQuestion)}</div>
+        <div class="aw-cov-enq-q" style="font-family: var(--font-body); font-style: italic; font-size: 7.5pt; color: #334155; line-height: 1.18; margin-top: 1.5px;">${esc(ed.enquiryQuestion)}</div>
       </div>`;
   }).join('');
 
@@ -292,12 +309,12 @@ function buildAqaGermanyTextbookHtml() {
   });
 
   const quizCardsConfig = [
-    { num: 1, range: 'pp. 4–7 • Enquiries 01–02', title: 'KAISER WILHELM II, NAVY LAWS & 1918 COLLAPSE', qKey: 'card1' },
-    { num: 2, range: 'pp. 8–11 • Enquiries 03–04', title: 'VERSAILLES, 1923 CRISIS & STRESEMANN RECOVERY', qKey: 'card2' },
-    { num: 3, range: 'pp. 12–15 • Enquiries 05–06', title: 'GREAT DEPRESSION, HITLER’S APPEAL & KPD FEAR', qKey: 'card3' },
-    { num: 4, range: 'pp. 16–19 • Enquiries 07–08', title: 'BACKSTAIRS INTRIGUE, ENABLING ACT & LONG KNIVES', qKey: 'card4' },
-    { num: 5, range: 'pp. 20–23 • Enquiries 09–10', title: 'NAZI ECONOMY, TOTAL WAR, WOMEN, YOUTH & CHURCHES', qKey: 'card5' },
-    { num: 6, range: 'pp. 24–27 • Enquiries 11–12', title: 'PERSECUTION, FINAL SOLUTION, TERROR & RESISTANCE', qKey: 'card6' },
+    { num: 1, range: 'pp. 4–7 • Enq 01–02', title: 'KAISER, NAVY LAWS & 1918', qKey: 'card1' },
+    { num: 2, range: 'pp. 8–11 • Enq 03–04', title: 'VERSAILLES, 1923 & STRESEMANN', qKey: 'card2' },
+    { num: 3, range: 'pp. 12–15 • Enq 05–06', title: 'DEPRESSION & HITLER’S APPEAL', qKey: 'card3' },
+    { num: 4, range: 'pp. 16–19 • Enq 07–08', title: 'ENABLING ACT & LONG KNIVES', qKey: 'card4' },
+    { num: 5, range: 'pp. 20–23 • Enq 09–10', title: 'ECONOMY, WOMEN, YOUTH & CHURCH', qKey: 'card5' },
+    { num: 6, range: 'pp. 24–27 • Enq 11–12', title: 'PERSECUTION, TERROR & RESIST', qKey: 'card6' },
   ];
 
   const quizCardsHtml = quizCardsConfig

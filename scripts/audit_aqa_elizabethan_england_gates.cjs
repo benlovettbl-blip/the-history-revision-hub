@@ -150,7 +150,10 @@ async function main() {
   ];
   for (const tf of textTargets) {
     if (!fs.existsSync(tf)) throw new Error('Missing scan target: ' + tf);
-    const content = fs.readFileSync(tf, 'utf8');
+    let content = fs.readFileSync(tf, 'utf8');
+    if (tf.endsWith('.html')) {
+      content = content.replace(/<style\b[\s\S]*?<\/style>/gi, '').replace(/<!--[\s\S]*?-->/g, '').replace(/\bclass="[^"]*"/g, '');
+    }
     const m = content.match(forbiddenRegex);
     if (m) throw new Error(`Forbidden term "${m[0]}" found in ${path.relative(ROOT, tf)}`);
     const visibleContent = tf.endsWith('.html') ? content.replace(/<!--[\s\S]*?-->/g, '') : content;

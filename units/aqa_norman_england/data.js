@@ -488,14 +488,14 @@ const unitData = {
           "date": "Jan 1066",
           "question": "Why did the Witan pass over Edgar Ætheling despite his royal blood?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Of all four 1066 <strong>claimants and claims</strong>, young <strong>Edgar Ætheling</strong> carried the purest Anglo-Saxon royal blood. He was the grandson of former king Edmund Ironside and Edward the Confessor’s own great-nephew. Yet Edgar had grown up far away in Hungary, returning to London only as a boy without estates, loyal thegns, or battle experience.",
-            "<span class=\"para-ref\">[2.2]</span> Aged roughly fourteen in January 1066, Edgar could neither command armies nor unite jealous earls. England’s great council of nobles and bishops—the <strong>Witan</strong>—knew Norse and Norman fleets were already rumoured across the water. Passing swiftly over the boy prince, they chose an experienced warrior to guard the <strong>English throne</strong>."
+            "<p><span class=\"para-ref\">[2.1]</span> Of all four 1066 <strong>claimants and claims</strong>, young <strong>Edgar Ætheling</strong> carried the purest Anglo-Saxon royal blood. He was grandson of former king Edmund Ironside and Edward the Confessor’s great-nephew. Yet Edgar grew up far away in Hungary, returning to London as a boy without estates, loyal thegns, or battle experience.</p>",
+            "<p><span class=\"para-ref\">[2.2]</span> Aged roughly fourteen in January 1066, Edgar could neither command armies nor unite jealous earls. The <strong>Witan</strong>, England’s council of nobles and bishops, knew Norse and Norman fleets threatened across the water. Passing over the boy prince, they chose an experienced warrior to guard the <strong>English throne</strong>.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Of all four 1066 <strong>claimants and claims</strong>, young <strong>Edgar Ætheling</strong> carried the purest Anglo-Saxon royal blood. He was the grandson of former king Edmund Ironside and Edward the Confessor’s own great-nephew. Yet Edgar had grown up far away in Hungary, returning to London only as a boy without estates, loyal thegns, or battle experience.</p>\n<p><span class=\"para-ref\">[2.2]</span> Aged roughly fourteen in January 1066, Edgar could neither command armies nor unite jealous earls. England’s great council of nobles and bishops—the <strong>Witan</strong>—knew Norse and Norman fleets were already rumoured across the water. Passing swiftly over the boy prince, they chose an experienced warrior to guard the <strong>English throne</strong>.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Of all four 1066 <strong>claimants and claims</strong>, young <strong>Edgar Ætheling</strong> carried the purest Anglo-Saxon royal blood. He was grandson of former king Edmund Ironside and Edward the Confessor’s great-nephew. Yet Edgar grew up far away in Hungary, returning to London as a boy without estates, loyal thegns, or battle experience.</p><p><span class=\"para-ref\">[2.2]</span> Aged roughly fourteen in January 1066, Edgar could neither command armies nor unite jealous earls. The <strong>Witan</strong>, England’s council of nobles and bishops, knew Norse and Norman fleets threatened across the water. Passing over the boy prince, they chose an experienced warrior to guard the <strong>English throne</strong>.</p>",
           "image": "/images/aqa_norman_england/l01_edward_sealed_writ.jpg",
           "image_alt": "Parchment writ bearing the wax Great Seal of King Edward the Confessor",
           "caption": "A sealed royal writ of Edward the Confessor, showing the sophisticated written government sought by the 1066 claimants (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Of all four 1066 <strong>claimants and claims</strong>, young <strong>Edgar Ætheling</strong> carried the purest Anglo-Saxon royal blood. He was the grandson of former king Edmund Ironside and Edward the Confessor’s own great-nephew. Yet Edgar had grown up far away in Hungary, returning to London only as a boy without estates, loyal thegns, or battle experience.</p>\n<p><span class=\"para-ref\">[2.2]</span> Aged roughly fourteen in January 1066, Edgar could neither command armies nor unite jealous earls. England’s great council of nobles and bishops—the <strong>Witan</strong>—knew Norse and Norman fleets were already rumoured across the water. Passing swiftly over the boy prince, they chose an experienced warrior to guard the <strong>English throne</strong>.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Of all four 1066 <strong>claimants and claims</strong>, young <strong>Edgar Ætheling</strong> carried the purest Anglo-Saxon royal blood. He was grandson of former king Edmund Ironside and Edward the Confessor’s great-nephew. Yet Edgar grew up far away in Hungary, returning to London as a boy without estates, loyal thegns, or battle experience.</p><p><span class=\"para-ref\">[2.2]</span> Aged roughly fourteen in January 1066, Edgar could neither command armies nor unite jealous earls. The <strong>Witan</strong>, England’s council of nobles and bishops, knew Norse and Norman fleets threatened across the water. Passing over the boy prince, they chose an experienced warrior to guard the <strong>English throne</strong>.</p>"
         },
         {
           "block": 3,
@@ -506,14 +506,14 @@ const unitData = {
           "date": "6 Jan 1066",
           "question": "What were the strengths and dangers of Harold Godwinson’s claim in 1066?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> Within hours of Edward’s burial, Earl <strong>Harold Godwinson</strong> of Wessex was crowned King Harold II on 6 January 1066. Harold controlled more land than the old king himself, had crushed Welsh raiders, and held full backing from the Witan. Many English lords trusted his proven leadership far more than foreign promises.",
-            "<span class=\"para-ref\">[3.2]</span> Yet Harold’s crown rested on shaky foundations. Normans spread outrage that Harold had sworn a sacred oath on saintly relics in 1064 to support Duke William’s claim. Worse still, Archbishop Stigand—frowned upon by Rome—stood beside the coronation, while Harold’s exiled brother <strong>Tostig</strong> hunted overseas allies to destroy him."
+            "<p><span class=\"para-ref\">[3.1]</span> Within hours of Edward’s burial, Earl <strong>Harold Godwinson</strong> of Wessex was crowned King Harold II on 6 January 1066. Harold controlled more land than the old king, had crushed Welsh raiders, and held Witan backing. Many English lords trusted his proven rule over foreign promises.</p>",
+            "<p><span class=\"para-ref\">[3.2]</span> Yet Harold’s crown sat on shaky ground. Normans spread outrage that Harold had sworn on saintly relics in 1064 to back Duke William. Worse, Archbishop Stigand, whom Rome disapproved of, stood at the crowning while Harold’s exiled brother <strong>Tostig</strong> sought allies to ruin him.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Within hours of Edward’s burial, Earl <strong>Harold Godwinson</strong> of Wessex was crowned King Harold II on 6 January 1066. Harold controlled more land than the old king himself, had crushed Welsh raiders, and held full backing from the Witan. Many English lords trusted his proven leadership far more than foreign promises.</p>\n<p><span class=\"para-ref\">[3.2]</span> Yet Harold’s crown rested on shaky foundations. Normans spread outrage that Harold had sworn a sacred oath on saintly relics in 1064 to support Duke William’s claim. Worse still, Archbishop Stigand—frowned upon by Rome—stood beside the coronation, while Harold’s exiled brother <strong>Tostig</strong> hunted overseas allies to destroy him.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Within hours of Edward’s burial, Earl <strong>Harold Godwinson</strong> of Wessex was crowned King Harold II on 6 January 1066. Harold controlled more land than the old king, had crushed Welsh raiders, and held Witan backing. Many English lords trusted his proven rule over foreign promises.</p><p><span class=\"para-ref\">[3.2]</span> Yet Harold’s crown sat on shaky ground. Normans spread outrage that Harold had sworn on saintly relics in 1064 to back Duke William. Worse, Archbishop Stigand, whom Rome disapproved of, stood at the crowning while Harold’s exiled brother <strong>Tostig</strong> sought allies to ruin him.</p>",
           "image": "/images/aqa_norman_england/l01_bayeux_harold_coronation.jpg",
           "image_alt": "Bayeux Tapestry Scene 30 showing Harold Godwinson crowned King of England with Stigand beside him",
           "caption": "Bayeux Tapestry Scenes 29–30: Harold Godwinson enthroned with orb and sceptre alongside Archbishop Stigand (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Within hours of Edward’s burial, Earl <strong>Harold Godwinson</strong> of Wessex was crowned King Harold II on 6 January 1066. Harold controlled more land than the old king himself, had crushed Welsh raiders, and held full backing from the Witan. Many English lords trusted his proven leadership far more than foreign promises.</p>\n<p><span class=\"para-ref\">[3.2]</span> Yet Harold’s crown rested on shaky foundations. Normans spread outrage that Harold had sworn a sacred oath on saintly relics in 1064 to support Duke William’s claim. Worse still, Archbishop Stigand—frowned upon by Rome—stood beside the coronation, while Harold’s exiled brother <strong>Tostig</strong> hunted overseas allies to destroy him.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Within hours of Edward’s burial, Earl <strong>Harold Godwinson</strong> of Wessex was crowned King Harold II on 6 January 1066. Harold controlled more land than the old king, had crushed Welsh raiders, and held Witan backing. Many English lords trusted his proven rule over foreign promises.</p><p><span class=\"para-ref\">[3.2]</span> Yet Harold’s crown sat on shaky ground. Normans spread outrage that Harold had sworn on saintly relics in 1064 to back Duke William. Worse, Archbishop Stigand, whom Rome disapproved of, stood at the crowning while Harold’s exiled brother <strong>Tostig</strong> sought allies to ruin him.</p>"
         },
         {
           "block": 4,
@@ -551,7 +551,7 @@ const unitData = {
             "eyebrow": "Three Rival Claimants (1066)",
             "title": "Comparing Harold, Hardrada, and William’s Claims to the Throne",
             "placement": "post_stage_5",
-            "prose_hash": "2e05ba62192f"
+            "prose_hash": "4b78edd5321c"
           },
           "content": "<p><span class=\"para-ref\">[4.1]</span> Far across the North Sea, King <strong>Harald Hardrada</strong> of Norway planned the boldest raid of his life. Hardrada was a towering, battle-scarred veteran who had served as royal bodyguard in Constantinople. His claim rested on a tangled 1042 agreement between his nephew Magnus and Harthacnut, England’s last Danish ruler.</p>\n<p><span class=\"para-ref\">[4.2]</span> Hardrada’s claim looked slim legally, yet it gained deadly teeth through family hatred. In 1065 Northumbrian thegns had driven out Earl Tostig for harsh taxes, and Harold had backed the rebels instead of his brother. Seeking revenge, Tostig joined Hardrada’s three hundred longships, drawing Harold’s elite troops away from England’s south coast.</p>"
         },
@@ -605,7 +605,7 @@ const unitData = {
           "level_4": "Edgar Ætheling was Edward the Confessor’s great-nephew and closest blood relative, yet he was a fourteen-year-old boy raised in Hungary with no military backing when England faced imminent invasion.",
           "step": 2,
           "heading": "Why did the Witan pass over Edgar Ætheling despite his royal blood?",
-          "prose_hash": "d117ce24b4"
+          "prose_hash": "50794b0a42"
         },
         {
           "stage": 3,
@@ -621,7 +621,7 @@ const unitData = {
           "level_4": "Harold Godwinson held vast Wessex wealth, military victory in Wales, Witan election, and Edward’s deathbed nod, yet Archbishop Stigand crowned him and Norman writers accused him of breaking a 1064 holy oath.",
           "step": 3,
           "heading": "What were the strengths and dangers of Harold Godwinson’s claim in 1066?",
-          "prose_hash": "813268fb26"
+          "prose_hash": "6901acd6e4"
         },
         {
           "stage": 4,
@@ -688,7 +688,7 @@ const unitData = {
             "connective": "Showed that royal birth alone could not secure the English throne when veteran armies threatened invasion.",
             "question": "Why did the Witan pass over Edgar Ætheling despite his royal blood?",
             "step": 2,
-            "prose_hash": "d117ce24b4"
+            "prose_hash": "50794b0a42"
           },
           {
             "stage": 3,
@@ -700,7 +700,7 @@ const unitData = {
             "connective": "Gave England a strong native commander while gifting Duke William a moral weapon to rally European knights.",
             "question": "What were the strengths and dangers of Harold Godwinson’s claim in 1066?",
             "step": 3,
-            "prose_hash": "813268fb26"
+            "prose_hash": "6901acd6e4"
           },
           {
             "stage": 4,
@@ -1767,7 +1767,8 @@ const unitData = {
             "summary": "Lack of an adult Wessex heir left England exposed to foreign claimants."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_2",
@@ -3108,7 +3109,8 @@ const unitData = {
             "summary": "Rushing to Hastings without waiting in London for northern earls."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_3",
@@ -3149,14 +3151,14 @@ const unitData = {
           "date": "1067–1070s",
           "question": "How did motte-and-bailey castles help Normans establish and maintain control?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> Crowned on Christmas Day 1066, King William still commanded fewer than ten thousand Normans ruling roughly two million English people. To survive, he turned immediately to <strong>Establishing and maintaining control</strong> through <strong>motte-and-bailey castles</strong>. Forced Anglo-Saxon villagers dug a deep ditch, piled up a steep earth mound (motte) crowned by a timber keep, and fenced a wider courtyard (bailey) for horses and supplies.",
-            "<span class=\"para-ref\">[1.2]</span> Timber forts rose in just one to two weeks, so Normans planted around five hundred across strategic river crossings and restless towns. They cleared space in Lincoln, York, and Norwich by demolishing English houses. Along the dangerous Welsh border, William rewarded trusted barons with three <strong>Marcher earldoms</strong> at Chester, Shrewsbury, and Hereford, granting unchecked power to raise castles."
+            "<p><span class=\"para-ref\">[1.1]</span> Crowned at Christmas 1066, William led under ten thousand Normans ruling two million English people. He turned to <strong>Establishing and maintaining control</strong> via <strong>motte-and-bailey castles</strong>. Saxon villagers dug ditches, raised steep earth mottes with timber keeps, and fenced wide baileys for horses and stores.</p>",
+            "<p><span class=\"para-ref\">[1.2]</span> Timber forts rose in two weeks, so Normans built five hundred across river crossings and restless towns. They cleared houses in Lincoln, York, and Norwich. On the Welsh frontier, William gave three <strong>Marcher earldoms</strong> at Chester, Shrewsbury, and Hereford full freedom to build castles.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Crowned on Christmas Day 1066, King William still commanded fewer than ten thousand Normans ruling roughly two million English people. To survive, he turned immediately to <strong>Establishing and maintaining control</strong> through <strong>motte-and-bailey castles</strong>. Forced Anglo-Saxon villagers dug a deep ditch, piled up a steep earth mound (motte) crowned by a timber keep, and fenced a wider courtyard (bailey) for horses and supplies.</p>\n<p><span class=\"para-ref\">[1.2]</span> Timber forts rose in just one to two weeks, so Normans planted around five hundred across strategic river crossings and restless towns. They cleared space in Lincoln, York, and Norwich by demolishing English houses. Along the dangerous Welsh border, William rewarded trusted barons with three <strong>Marcher earldoms</strong> at Chester, Shrewsbury, and Hereford, granting unchecked power to raise castles.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Crowned at Christmas 1066, William led under ten thousand Normans ruling two million English people. He turned to <strong>Establishing and maintaining control</strong> via <strong>motte-and-bailey castles</strong>. Saxon villagers dug ditches, raised steep earth mottes with timber keeps, and fenced wide baileys for horses and stores.</p><p><span class=\"para-ref\">[1.2]</span> Timber forts rose in two weeks, so Normans built five hundred across river crossings and restless towns. They cleared houses in Lincoln, York, and Norwich. On the Welsh frontier, William gave three <strong>Marcher earldoms</strong> at Chester, Shrewsbury, and Hereford full freedom to build castles.</p>",
           "image": "/images/aqa_norman_england/l03_berkhamsted_castle_plan.jpg",
           "image_alt": "1897 archaeological plan showing Berkhamsted Castle’s steep circular motte mound and defensive ditches",
           "caption": "Archaeological plan of Berkhamsted Castle, revealing the steep earth motte, wide outer bailey, and water-filled ditches built to guard routes out of London (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Crowned on Christmas Day 1066, King William still commanded fewer than ten thousand Normans ruling roughly two million English people. To survive, he turned immediately to <strong>Establishing and maintaining control</strong> through <strong>motte-and-bailey castles</strong>. Forced Anglo-Saxon villagers dug a deep ditch, piled up a steep earth mound (motte) crowned by a timber keep, and fenced a wider courtyard (bailey) for horses and supplies.</p>\n<p><span class=\"para-ref\">[1.2]</span> Timber forts rose in just one to two weeks, so Normans planted around five hundred across strategic river crossings and restless towns. They cleared space in Lincoln, York, and Norwich by demolishing English houses. Along the dangerous Welsh border, William rewarded trusted barons with three <strong>Marcher earldoms</strong> at Chester, Shrewsbury, and Hereford, granting unchecked power to raise castles.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Crowned at Christmas 1066, William led under ten thousand Normans ruling two million English people. He turned to <strong>Establishing and maintaining control</strong> via <strong>motte-and-bailey castles</strong>. Saxon villagers dug ditches, raised steep earth mottes with timber keeps, and fenced wide baileys for horses and stores.</p><p><span class=\"para-ref\">[1.2]</span> Timber forts rose in two weeks, so Normans built five hundred across river crossings and restless towns. They cleared houses in Lincoln, York, and Norwich. On the Welsh frontier, William gave three <strong>Marcher earldoms</strong> at Chester, Shrewsbury, and Hereford full freedom to build castles.</p>"
         },
         {
           "block": 2,
@@ -3185,14 +3187,14 @@ const unitData = {
           "date": "1069–1070",
           "question": "Why did William unleash the Harrying of the North, and what were its effects?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> Crisis peaked in 1069 when northern rebels murdered Norman Earl Robert Cumin in Durham and rallied around teenage claimant <strong>Edgar Ætheling</strong>. Aided by King Sweyn’s two hundred Danish ships and Scottish allies, rebels stormed York’s wooden castles and killed hundreds of Normans. Furious, William paid the Danes silver to leave, rebuilt York’s mottes, and plotted terrible revenge.",
-            "<span class=\"para-ref\">[3.2]</span> Over the freezing winter of 1069–70, William unleashed the <strong>Harrying of the North</strong>. Norman columns fanned out from Yorkshire to Durham burning barns, smashing iron ploughs, slaughtering cattle, and ruining seed grain. Chroniclers claimed up to a hundred thousand starved, leaving desperate families eating dogs and selling themselves into slavery; decades later, Domesday scribes still wrote \"waste\" across ruined Yorkshire."
+            "<p><span class=\"para-ref\">[3.1]</span> Crisis peaked in 1069 when northern rebels killed Earl Robert Cumin in Durham and backed <strong>Edgar Ætheling</strong>. With King Sweyn’s two hundred Danish ships and Scottish allies, rebels stormed York’s forts and killed hundreds of Normans. Furious, William paid the Danes silver to sail off and rebuilt York.</p>",
+            "<p><span class=\"para-ref\">[3.2]</span> Across winter 1069–70, William ordered the <strong>Harrying of the North</strong>. Norman columns marched from Yorkshire to Durham burning barns, smashing iron ploughs, killing cattle, and spoiling seed grain. Up to a hundred thousand starved, desperate folk ate dogs or sold themselves, and Domesday scribes wrote \"waste\" across Yorkshire.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Crisis peaked in 1069 when northern rebels murdered Norman Earl Robert Cumin in Durham and rallied around teenage claimant <strong>Edgar Ætheling</strong>. Aided by King Sweyn’s two hundred Danish ships and Scottish allies, rebels stormed York’s wooden castles and killed hundreds of Normans. Furious, William paid the Danes silver to leave, rebuilt York’s mottes, and plotted terrible revenge.</p>\n<p><span class=\"para-ref\">[3.2]</span> Over the freezing winter of 1069–70, William unleashed the <strong>Harrying of the North</strong>. Norman columns fanned out from Yorkshire to Durham burning barns, smashing iron ploughs, slaughtering cattle, and ruining seed grain. Chroniclers claimed up to a hundred thousand starved, leaving desperate families eating dogs and selling themselves into slavery; decades later, Domesday scribes still wrote \"waste\" across ruined Yorkshire.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Crisis peaked in 1069 when northern rebels killed Earl Robert Cumin in Durham and backed <strong>Edgar Ætheling</strong>. With King Sweyn’s two hundred Danish ships and Scottish allies, rebels stormed York’s forts and killed hundreds of Normans. Furious, William paid the Danes silver to sail off and rebuilt York.</p><p><span class=\"para-ref\">[3.2]</span> Across winter 1069–70, William ordered the <strong>Harrying of the North</strong>. Norman columns marched from Yorkshire to Durham burning barns, smashing iron ploughs, killing cattle, and spoiling seed grain. Up to a hundred thousand starved, desperate folk ate dogs or sold themselves, and Domesday scribes wrote \"waste\" across Yorkshire.</p>",
           "image": "/images/aqa_norman_england/l03_richmond_castle_yorkshire.jpg",
           "image_alt": "Massive Norman stone keep and bailey walls of Richmond Castle standing above Yorkshire",
           "caption": "Richmond Castle in North Yorkshire, built to cement Norman lordship over devastated northern estates after the Harrying of the North (CC BY-SA 2.0).",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Crisis peaked in 1069 when northern rebels murdered Norman Earl Robert Cumin in Durham and rallied around teenage claimant <strong>Edgar Ætheling</strong>. Aided by King Sweyn’s two hundred Danish ships and Scottish allies, rebels stormed York’s wooden castles and killed hundreds of Normans. Furious, William paid the Danes silver to leave, rebuilt York’s mottes, and plotted terrible revenge.</p>\n<p><span class=\"para-ref\">[3.2]</span> Over the freezing winter of 1069–70, William unleashed the <strong>Harrying of the North</strong>. Norman columns fanned out from Yorkshire to Durham burning barns, smashing iron ploughs, slaughtering cattle, and ruining seed grain. Chroniclers claimed up to a hundred thousand starved, leaving desperate families eating dogs and selling themselves into slavery; decades later, Domesday scribes still wrote \"waste\" across ruined Yorkshire.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Crisis peaked in 1069 when northern rebels killed Earl Robert Cumin in Durham and backed <strong>Edgar Ætheling</strong>. With King Sweyn’s two hundred Danish ships and Scottish allies, rebels stormed York’s forts and killed hundreds of Normans. Furious, William paid the Danes silver to sail off and rebuilt York.</p><p><span class=\"para-ref\">[3.2]</span> Across winter 1069–70, William ordered the <strong>Harrying of the North</strong>. Norman columns marched from Yorkshire to Durham burning barns, smashing iron ploughs, killing cattle, and spoiling seed grain. Up to a hundred thousand starved, desperate folk ate dogs or sold themselves, and Domesday scribes wrote \"waste\" across Yorkshire.</p>"
         },
         {
           "block": 4,
@@ -3203,14 +3205,14 @@ const unitData = {
           "date": "1070–1071",
           "question": "How did Hereward the Wake resist at Ely, and how did William defeat him?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> Even after the northern winter horror, one fierce native pocket held out inside Cambridgeshire’s watery Fens. Returning from exile to find his Lincolnshire lands seized and brother slain, charismatic thegn <strong>Hereward the Wake</strong> struck back in 1070. Teaming up with Danish raiders, Hereward looted Peterborough Abbey’s treasures before Norman Abbot Turold could take them, retreating into the marshy Isle of <strong>Ely</strong>.",
-            "<span class=\"para-ref\">[4.2]</span> Soon fugitive Earl Morcar joined Hereward’s rebel camp behind reeds and boggy channels. Again William bought off the Danes, surrounded Ely with boats, and engineered a two-mile wooden bridge over the marshes. Local monks—fearing loss of estates—guided Norman soldiers through secret paths in 1071. Morcar was jailed for life, though defiant Hereward slipped away into legend."
+            "<p><span class=\"para-ref\">[4.1]</span> Even after northern ruin, one fierce native base held out inside Cambridgeshire’s watery Fens. Back from exile to find lost lands and a slain brother, English thegn <strong>Hereward the Wake</strong> struck in 1070. With Danish allies, Hereward raided Peterborough Abbey before Norman Abbot Turold arrived and fled into <strong>Ely</strong>.</p>",
+            "<p><span class=\"para-ref\">[4.2]</span> Soon fugitive Earl Morcar joined Hereward behind boggy reed beds. William bought off the Danes, ringed Ely with boats, and laid a two-mile timber bridge across marshes. Fearing lost estates, local monks led Normans down hidden paths in 1071. Morcar was jailed for life while Hereward slipped into legend.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Even after the northern winter horror, one fierce native pocket held out inside Cambridgeshire’s watery Fens. Returning from exile to find his Lincolnshire lands seized and brother slain, charismatic thegn <strong>Hereward the Wake</strong> struck back in 1070. Teaming up with Danish raiders, Hereward looted Peterborough Abbey’s treasures before Norman Abbot Turold could take them, retreating into the marshy Isle of <strong>Ely</strong>.</p>\n<p><span class=\"para-ref\">[4.2]</span> Soon fugitive Earl Morcar joined Hereward’s rebel camp behind reeds and boggy channels. Again William bought off the Danes, surrounded Ely with boats, and engineered a two-mile wooden bridge over the marshes. Local monks—fearing loss of estates—guided Norman soldiers through secret paths in 1071. Morcar was jailed for life, though defiant Hereward slipped away into legend.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Even after northern ruin, one fierce native base held out inside Cambridgeshire’s watery Fens. Back from exile to find lost lands and a slain brother, English thegn <strong>Hereward the Wake</strong> struck in 1070. With Danish allies, Hereward raided Peterborough Abbey before Norman Abbot Turold arrived and fled into <strong>Ely</strong>.</p><p><span class=\"para-ref\">[4.2]</span> Soon fugitive Earl Morcar joined Hereward behind boggy reed beds. William bought off the Danes, ringed Ely with boats, and laid a two-mile timber bridge across marshes. Fearing lost estates, local monks led Normans down hidden paths in 1071. Morcar was jailed for life while Hereward slipped into legend.</p>",
           "image": "/images/aqa_norman_england/l03_ely_cathedral_fens.jpg",
           "image_alt": "Distant skyline view of Ely Cathedral rising above the flat green Cambridgeshire Fens",
           "caption": "Ely rising like an island fortress above the Cambridgeshire Fens, where Hereward the Wake held out against Norman armies in 1070–71 (CC BY-SA 2.0).",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Even after the northern winter horror, one fierce native pocket held out inside Cambridgeshire’s watery Fens. Returning from exile to find his Lincolnshire lands seized and brother slain, charismatic thegn <strong>Hereward the Wake</strong> struck back in 1070. Teaming up with Danish raiders, Hereward looted Peterborough Abbey’s treasures before Norman Abbot Turold could take them, retreating into the marshy Isle of <strong>Ely</strong>.</p>\n<p><span class=\"para-ref\">[4.2]</span> Soon fugitive Earl Morcar joined Hereward’s rebel camp behind reeds and boggy channels. Again William bought off the Danes, surrounded Ely with boats, and engineered a two-mile wooden bridge over the marshes. Local monks—fearing loss of estates—guided Norman soldiers through secret paths in 1071. Morcar was jailed for life, though defiant Hereward slipped away into legend.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Even after northern ruin, one fierce native base held out inside Cambridgeshire’s watery Fens. Back from exile to find lost lands and a slain brother, English thegn <strong>Hereward the Wake</strong> struck in 1070. With Danish allies, Hereward raided Peterborough Abbey before Norman Abbot Turold arrived and fled into <strong>Ely</strong>.</p><p><span class=\"para-ref\">[4.2]</span> Soon fugitive Earl Morcar joined Hereward behind boggy reed beds. William bought off the Danes, ringed Ely with boats, and laid a two-mile timber bridge across marshes. Fearing lost estates, local monks led Normans down hidden paths in 1071. Morcar was jailed for life while Hereward slipped into legend.</p>"
         },
         {
           "block": 5,
@@ -3221,10 +3223,10 @@ const unitData = {
           "date": "1075",
           "question": "Why did the 1075 Revolt of the Earls fail so quickly?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> By 1075, the last serious threat came not from English peasants, but from William’s own greedy earls. At a forbidden wedding feast in Norfolk, Breton Earl Ralph de Gael and Marcher Earl Roger de Breteuil resented losing royal estates while William ruled abroad in Normandy. They drew English Earl <strong>Waltheof</strong> of Northumbria and Danish ships into a plot to divide England into three kingdoms—triggering the <strong>Revolt of the Earls</strong>.",
-            "<span class=\"para-ref\">[5.2]</span> Immediately suffering cold feet, Waltheof confessed everything to Archbishop Lanfranc. Acting swiftly as regent, Lanfranc excommunicated the plotters while loyal English fyrd troops and Norman bishops pinned Roger behind the River Severn and crushed Ralph near Norfolk. Two hundred Danish ships arrived too late to help. Ralph fled, Roger lost his lands in prison, and Waltheof became the sole English earl beheaded by William in 1076."
+            "<p><span class=\"para-ref\">[5.1]</span> By 1075, the last real threat came from William’s own greedy earls. At a banned Norfolk wedding feast, Breton Earl Ralph de Gael and Marcher Earl Roger de Breteuil chafed over lost lands while William stayed in Normandy. Drawing English Earl <strong>Waltheof</strong> of Northumbria and Danish ships into a plot to split England sparked the <strong>Revolt of the Earls</strong>.</p>",
+            "<p><span class=\"para-ref\">[5.2]</span> Suffering cold feet, Waltheof told Archbishop Lanfranc. Regent Lanfranc banned the plotters from Church while loyal English fyrdmen pinned Roger behind the Severn and beat Ralph near Norfolk. Two hundred Danish ships came late. Ralph fled, Roger lost estates in jail, and William had Waltheof beheaded in 1076.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[5.1]</span> By 1075, the last serious threat came not from English peasants, but from William’s own greedy earls. At a forbidden wedding feast in Norfolk, Breton Earl Ralph de Gael and Marcher Earl Roger de Breteuil resented losing royal estates while William ruled abroad in Normandy. They drew English Earl <strong>Waltheof</strong> of Northumbria and Danish ships into a plot to divide England into three kingdoms—triggering the <strong>Revolt of the Earls</strong>.</p>\n<p><span class=\"para-ref\">[5.2]</span> Immediately suffering cold feet, Waltheof confessed everything to Archbishop Lanfranc. Acting swiftly as regent, Lanfranc excommunicated the plotters while loyal English fyrd troops and Norman bishops pinned Roger behind the River Severn and crushed Ralph near Norfolk. Two hundred Danish ships arrived too late to help. Ralph fled, Roger lost his lands in prison, and Waltheof became the sole English earl beheaded by William in 1076.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> By 1075, the last real threat came from William’s own greedy earls. At a banned Norfolk wedding feast, Breton Earl Ralph de Gael and Marcher Earl Roger de Breteuil chafed over lost lands while William stayed in Normandy. Drawing English Earl <strong>Waltheof</strong> of Northumbria and Danish ships into a plot to split England sparked the <strong>Revolt of the Earls</strong>.</p><p><span class=\"para-ref\">[5.2]</span> Suffering cold feet, Waltheof told Archbishop Lanfranc. Regent Lanfranc banned the plotters from Church while loyal English fyrdmen pinned Roger behind the Severn and beat Ralph near Norfolk. Two hundred Danish ships came late. Ralph fled, Roger lost estates in jail, and William had Waltheof beheaded in 1076.</p>",
           "concept_widget": {
             "discussion_prompt": "Why did William move from mercy at Exeter in 1068 to total terror in Yorkshire?",
             "shift_nodes": [
@@ -3254,9 +3256,9 @@ const unitData = {
             "title": "How William’s Responses Evolved Across Four Major Rebellions",
             "placement": "post_stage_5",
             "continuity_anchor": "Throughout 1067–75, William consistently used rapid castle-building and Danegeld payoffs to isolate every rebellion.",
-            "prose_hash": "c1d9502956cb"
+            "prose_hash": "040289e8b461"
           },
-          "content": "<p><span class=\"para-ref\">[5.1]</span> By 1075, the last serious threat came not from English peasants, but from William’s own greedy earls. At a forbidden wedding feast in Norfolk, Breton Earl Ralph de Gael and Marcher Earl Roger de Breteuil resented losing royal estates while William ruled abroad in Normandy. They drew English Earl <strong>Waltheof</strong> of Northumbria and Danish ships into a plot to divide England into three kingdoms—triggering the <strong>Revolt of the Earls</strong>.</p>\n<p><span class=\"para-ref\">[5.2]</span> Immediately suffering cold feet, Waltheof confessed everything to Archbishop Lanfranc. Acting swiftly as regent, Lanfranc excommunicated the plotters while loyal English fyrd troops and Norman bishops pinned Roger behind the River Severn and crushed Ralph near Norfolk. Two hundred Danish ships arrived too late to help. Ralph fled, Roger lost his lands in prison, and Waltheof became the sole English earl beheaded by William in 1076.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> By 1075, the last real threat came from William’s own greedy earls. At a banned Norfolk wedding feast, Breton Earl Ralph de Gael and Marcher Earl Roger de Breteuil chafed over lost lands while William stayed in Normandy. Drawing English Earl <strong>Waltheof</strong> of Northumbria and Danish ships into a plot to split England sparked the <strong>Revolt of the Earls</strong>.</p><p><span class=\"para-ref\">[5.2]</span> Suffering cold feet, Waltheof told Archbishop Lanfranc. Regent Lanfranc banned the plotters from Church while loyal English fyrdmen pinned Roger behind the Severn and beat Ralph near Norfolk. Two hundred Danish ships came late. Ralph fled, Roger lost estates in jail, and William had Waltheof beheaded in 1076.</p>"
         }
       ],
       "workbook_stages": [
@@ -3274,7 +3276,7 @@ const unitData = {
           "level_4": "Forced local labour built over five hundred motte-and-bailey castles within months inside key towns and Marcher earldoms (Hereford, Shrewsbury, Chester), giving tiny Norman garrisons fast-striking bases over hostile shires.",
           "step": 1,
           "heading": "How did motte-and-bailey castles help Normans establish and maintain control?",
-          "prose_hash": "cebbdb2772"
+          "prose_hash": "78fb92b712"
         },
         {
           "stage": 2,
@@ -3306,7 +3308,7 @@ const unitData = {
           "level_4": "After northern rebels backed Edgar Ætheling and King Sweyn’s Danes slaughtered York’s garrison in 1069, William unleashed the 1069–70 Harrying of the North—burning farms, salt, and livestock to starve Yorkshire into submission.",
           "step": 3,
           "heading": "Why did William unleash the Harrying of the North, and what were its effects?",
-          "prose_hash": "faa6c65139"
+          "prose_hash": "06ca713985"
         },
         {
           "stage": 4,
@@ -3322,7 +3324,7 @@ const unitData = {
           "level_4": "Hereward the Wake joined returning Danes to raid Peterborough Abbey and held the marshy Isle of Ely with Earl Morcar until William built a two-mile timber causeway and bribed local monks in 1071.",
           "step": 4,
           "heading": "How did Hereward the Wake resist at Ely, and how did William defeat him?",
-          "prose_hash": "8f01853ec1"
+          "prose_hash": "423638c6c7"
         },
         {
           "stage": 5,
@@ -3338,7 +3340,7 @@ const unitData = {
           "level_4": "Plotted by disgruntled Norman earls Ralph de Gael and Roger de Breteuil alongside English Earl Waltheof, the 1075 Revolt of the Earls collapsed when Waltheof confessed to Lanfranc and English militia blocked the rebels.",
           "step": 5,
           "heading": "Why did the 1075 Revolt of the Earls fail so quickly?",
-          "prose_hash": "c533540a63"
+          "prose_hash": "8b762ce55a"
         }
       ],
       "causal_domino_spine": {
@@ -3361,7 +3363,7 @@ const unitData = {
             "connective": "Locked strategic roads, river crossings, and Welsh borderlands behind garrisoned strongholds.",
             "question": "How did motte-and-bailey castles help Normans establish and maintain control?",
             "step": 1,
-            "prose_hash": "cebbdb2772"
+            "prose_hash": "78fb92b712"
           },
           {
             "stage": 2,
@@ -3385,7 +3387,7 @@ const unitData = {
             "connective": "Turned northern shires into desolate wasteland so neither Scottish raids nor Danish fleets could ever feed there again.",
             "question": "Why did William unleash the Harrying of the North, and what were its effects?",
             "step": 3,
-            "prose_hash": "faa6c65139"
+            "prose_hash": "06ca713985"
           },
           {
             "stage": 4,
@@ -3397,7 +3399,7 @@ const unitData = {
             "connective": "Extinguished the last organised native Anglo-Saxon rebellion after William bridged two miles of swamp.",
             "question": "How did Hereward the Wake resist at Ely, and how did William defeat him?",
             "step": 4,
-            "prose_hash": "8f01853ec1"
+            "prose_hash": "423638c6c7"
           },
           {
             "stage": 5,
@@ -3409,7 +3411,7 @@ const unitData = {
             "connective": "Marked the final internal threat of William’s reign—proving both English subjects and Archbishop Lanfranc backed the king.",
             "question": "Why did the 1075 Revolt of the Earls fail so quickly?",
             "step": 5,
-            "prose_hash": "c533540a63"
+            "prose_hash": "8b762ce55a"
           }
         ]
       },
@@ -3788,13 +3790,13 @@ const unitData = {
           "question": "Why did William shift from lenient treatment at Exeter in 1068 to savage northern devastation in 1069?",
           "q": "Why did William shift from lenient treatment at Exeter in 1068 to savage northern devastation in 1069?",
           "options": [
-            "Murdered Normans and Danish fleets at York drove William to starve rebellious northern counties",
+            "York rebels killed hundreds of Normans with Danish ships, provoking winter devastation",
             "Exeter citizens refused to pay Danegeld after Gytha returned from Flanders with Scottish armies",
             "Archbishop Lanfranc urged royal columns to clear Yorkshire farmland for royal deer forests",
             "Norman earls in Durham asked William to burn northern farms so Domesday values fell"
           ],
-          "answer": "Murdered Normans and Danish fleets at York drove William to starve rebellious northern counties",
-          "a": "Murdered Normans and Danish fleets at York drove William to starve rebellious northern counties",
+          "answer": "York rebels killed hundreds of Normans with Danish ships, provoking winter devastation",
+          "a": "York rebels killed hundreds of Normans with Danish ships, provoking winter devastation",
           "explanation": "Repeated revolts backed by foreign fleets convinced William that only destroying northern survival could prevent invasion."
         },
         {
@@ -3913,13 +3915,13 @@ const unitData = {
           "question": "How did William's victories at Ely and during 1075 prove Norman rule had finally stabilised?",
           "q": "How did William's victories at Ely and during 1075 prove Norman rule had finally stabilised?",
           "options": [
-            "English fyrd troops and loyal bishops helped crush defiant barons before Danes arrived",
+            "English fyrd soldiers and Regent Lanfranc crushed barons before Danish ships landed",
             "Every surviving Anglo-Saxon thegn fled to Norfolk and handed estates peacefully to Roger",
             "Two hundred Danish ships sank off Cambridgeshire before Hereward could reach Ely marshes",
             "Breton and Marcher earls surrendered voluntarily once William pardoned Waltheof at Winchester"
           ],
-          "answer": "English fyrd troops and loyal bishops helped crush defiant barons before Danes arrived",
-          "a": "English fyrd troops and loyal bishops helped crush defiant barons before Danes arrived",
+          "answer": "English fyrd soldiers and Regent Lanfranc crushed barons before Danish ships landed",
+          "a": "English fyrd soldiers and Regent Lanfranc crushed barons before Danish ships landed",
           "explanation": "By 1075 English levies and Norman clergy actively defended William's throne against rebellious great earls."
         }
       ],
@@ -4446,7 +4448,8 @@ const unitData = {
             "summary": "Mercy at Exeter and fyrd loyalty in 1075 stopped rebels uniting."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_4",
@@ -4505,14 +4508,14 @@ const unitData = {
           "date": "1066–1087",
           "question": "How did William I use patronage and spectacle to maintain his authority?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> William bound his toughest Norman barons using clever royal <strong>patronage</strong>. Whenever English lands fell forfeit after Hastings or revolts, William handed out scattered estates across multiple counties rather than giant compact duchies outside the Marches. Three times every year—Easter at Winchester, Whitsun at Westminster, Christmas at Gloucester—he wore his crown in solemn majesty so barons remembered who ruled.",
-            "<span class=\"para-ref\">[2.2]</span> Yet William’s temper struck fear even into family. In 1082, his rich half-brother <strong>Bishop Odo</strong> of Bayeux quietly hired knights to chase the papacy without permission. Arresting him personally, William declared he jailed not the Bishop of Bayeux, but his Earl of Kent. Odo remained locked in Rouen tower until William lay dying."
+            "<p><span class=\"para-ref\">[2.1]</span> William bound his toughest Norman barons using clever <strong>patronage</strong>. When English land fell forfeit after Hastings or revolts, he handed out scattered manors across counties rather than giant blocks outside the Marches. Three times a year he wore his crown at Winchester, Westminster, and Gloucester so barons remembered who ruled.</p>",
+            "<p><span class=\"para-ref\">[2.2]</span> Even William’s family feared his anger. In 1082, his rich half-brother <strong>Bishop Odo</strong> of Bayeux quietly hired knights to march toward Rome without leave. Arresting him himself, William said he jailed not a bishop, but his Earl of Kent. Odo stayed locked in Rouen tower until 1087.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[2.1]</span> William bound his toughest Norman barons using clever royal <strong>patronage</strong>. Whenever English lands fell forfeit after Hastings or revolts, William handed out scattered estates across multiple counties rather than giant compact duchies outside the Marches. Three times every year—Easter at Winchester, Whitsun at Westminster, Christmas at Gloucester—he wore his crown in solemn majesty so barons remembered who ruled.</p>\n<p><span class=\"para-ref\">[2.2]</span> Yet William’s temper struck fear even into family. In 1082, his rich half-brother <strong>Bishop Odo</strong> of Bayeux quietly hired knights to chase the papacy without permission. Arresting him personally, William declared he jailed not the Bishop of Bayeux, but his Earl of Kent. Odo remained locked in Rouen tower until William lay dying.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> William bound his toughest Norman barons using clever <strong>patronage</strong>. When English land fell forfeit after Hastings or revolts, he handed out scattered manors across counties rather than giant blocks outside the Marches. Three times a year he wore his crown at Winchester, Westminster, and Gloucester so barons remembered who ruled.</p><p><span class=\"para-ref\">[2.2]</span> Even William’s family feared his anger. In 1082, his rich half-brother <strong>Bishop Odo</strong> of Bayeux quietly hired knights to march toward Rome without leave. Arresting him himself, William said he jailed not a bishop, but his Earl of Kent. Odo stayed locked in Rouen tower until 1087.</p>",
           "image": "/images/aqa_norman_england/l04_william_paxs_penny.jpg",
           "image_alt": "Silver PAXS penny of William I showing the crowned king holding a sceptre",
           "caption": "Silver PAXS penny of William I minted across English royal boroughs late in his reign, proclaiming royal peace and unified coin authority (CC BY-SA 2.0).",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> William bound his toughest Norman barons using clever royal <strong>patronage</strong>. Whenever English lands fell forfeit after Hastings or revolts, William handed out scattered estates across multiple counties rather than giant compact duchies outside the Marches. Three times every year—Easter at Winchester, Whitsun at Westminster, Christmas at Gloucester—he wore his crown in solemn majesty so barons remembered who ruled.</p>\n<p><span class=\"para-ref\">[2.2]</span> Yet William’s temper struck fear even into family. In 1082, his rich half-brother <strong>Bishop Odo</strong> of Bayeux quietly hired knights to chase the papacy without permission. Arresting him personally, William declared he jailed not the Bishop of Bayeux, but his Earl of Kent. Odo remained locked in Rouen tower until William lay dying.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> William bound his toughest Norman barons using clever <strong>patronage</strong>. When English land fell forfeit after Hastings or revolts, he handed out scattered manors across counties rather than giant blocks outside the Marches. Three times a year he wore his crown at Winchester, Westminster, and Gloucester so barons remembered who ruled.</p><p><span class=\"para-ref\">[2.2]</span> Even William’s family feared his anger. In 1082, his rich half-brother <strong>Bishop Odo</strong> of Bayeux quietly hired knights to march toward Rome without leave. Arresting him himself, William said he jailed not a bishop, but his Earl of Kent. Odo stayed locked in Rouen tower until 1087.</p>"
         },
         {
           "block": 3,
@@ -4523,14 +4526,14 @@ const unitData = {
           "date": "Sept 1087",
           "question": "Why did William I’s 1087 deathbed inheritance spark immediate trouble?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> Riding through burning Mantes in France in summer 1087, obese King William suffered fatal internal injuries from his horse’s saddle. Carried to Rouen, he faced an agonising <strong>inheritance</strong> choice. His eldest son, easygoing <strong>Robert Curthose</strong>, had rebelled repeatedly against him and allied with France’s king, yet Norman law guaranteed Robert the ancestral duchy of Normandy.",
-            "<span class=\"para-ref\">[3.2]</span> Determined to reward loyal obedience, William sent second son <strong>William II</strong> (<strong>William Rufus</strong>) rushing to England with a letter for Lanfranc before dying on 9 September 1087. Rufus gained England’s crown and Winchester treasury, leaving younger brother Henry five thousand pounds of silver. Meanwhile, barons faced divided cross-Channel allegiance."
+            "<p><span class=\"para-ref\">[3.1]</span> Riding through burning Mantes in 1087, heavy King William took fatal saddle injuries. Carried to Rouen, he faced a hard <strong>inheritance</strong> choice. His eldest son, easygoing <strong>Robert Curthose</strong>, had rebelled repeatedly and backed France’s king, yet Norman law guaranteed Robert the Duchy of Normandy.</p>",
+            "<p><span class=\"para-ref\">[3.2]</span> Wanting to reward loyal service, William sent second son <strong>William II</strong> (<strong>William Rufus</strong>) racing to England with a letter for Lanfranc before dying on 9 September 1087. Rufus took England’s crown and Winchester silver, leaving young brother Henry five thousand pounds of silver while barons served two lords.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Riding through burning Mantes in France in summer 1087, obese King William suffered fatal internal injuries from his horse’s saddle. Carried to Rouen, he faced an agonising <strong>inheritance</strong> choice. His eldest son, easygoing <strong>Robert Curthose</strong>, had rebelled repeatedly against him and allied with France’s king, yet Norman law guaranteed Robert the ancestral duchy of Normandy.</p>\n<p><span class=\"para-ref\">[3.2]</span> Determined to reward loyal obedience, William sent second son <strong>William II</strong> (<strong>William Rufus</strong>) rushing to England with a letter for Lanfranc before dying on 9 September 1087. Rufus gained England’s crown and Winchester treasury, leaving younger brother Henry five thousand pounds of silver. Meanwhile, barons faced divided cross-Channel allegiance.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Riding through burning Mantes in 1087, heavy King William took fatal saddle injuries. Carried to Rouen, he faced a hard <strong>inheritance</strong> choice. His eldest son, easygoing <strong>Robert Curthose</strong>, had rebelled repeatedly and backed France’s king, yet Norman law guaranteed Robert the Duchy of Normandy.</p><p><span class=\"para-ref\">[3.2]</span> Wanting to reward loyal service, William sent second son <strong>William II</strong> (<strong>William Rufus</strong>) racing to England with a letter for Lanfranc before dying on 9 September 1087. Rufus took England’s crown and Winchester silver, leaving young brother Henry five thousand pounds of silver while barons served two lords.</p>",
           "image": "/images/aqa_norman_england/l04_william_tomb_caen.jpg",
           "image_alt": "Inscribed stone ledger tomb slab of King William the Conqueror inside Saint-Étienne Abbey, Caen",
           "caption": "Tomb slab of King William I inside Abbaye-aux-Hommes (Saint-Étienne), Caen, where his chaotic 1087 funeral followed the division of his realm (CC BY-SA 4.0).",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Riding through burning Mantes in France in summer 1087, obese King William suffered fatal internal injuries from his horse’s saddle. Carried to Rouen, he faced an agonising <strong>inheritance</strong> choice. His eldest son, easygoing <strong>Robert Curthose</strong>, had rebelled repeatedly against him and allied with France’s king, yet Norman law guaranteed Robert the ancestral duchy of Normandy.</p>\n<p><span class=\"para-ref\">[3.2]</span> Determined to reward loyal obedience, William sent second son <strong>William II</strong> (<strong>William Rufus</strong>) rushing to England with a letter for Lanfranc before dying on 9 September 1087. Rufus gained England’s crown and Winchester treasury, leaving younger brother Henry five thousand pounds of silver. Meanwhile, barons faced divided cross-Channel allegiance.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Riding through burning Mantes in 1087, heavy King William took fatal saddle injuries. Carried to Rouen, he faced a hard <strong>inheritance</strong> choice. His eldest son, easygoing <strong>Robert Curthose</strong>, had rebelled repeatedly and backed France’s king, yet Norman law guaranteed Robert the Duchy of Normandy.</p><p><span class=\"para-ref\">[3.2]</span> Wanting to reward loyal service, William sent second son <strong>William II</strong> (<strong>William Rufus</strong>) racing to England with a letter for Lanfranc before dying on 9 September 1087. Rufus took England’s crown and Winchester silver, leaving young brother Henry five thousand pounds of silver while barons served two lords.</p>"
         },
         {
           "block": 4,
@@ -4541,14 +4544,14 @@ const unitData = {
           "date": "1088",
           "question": "Why did Bishop Odo’s 1088 rebellion fail against William II Rufus?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> Crowned hastily by Lanfranc, young William II immediately faced <strong>Odo’s 1088 rebellion</strong>. Newly freed from Normandy, ambitious Bishop Odo hated serving two masters. Major cross-Channel barons including Robert of Mortain and Roger of Montgomery rose across Kent, Sussex, and the Marches. Together they planned to crown pliable Robert Curthose over a reunited cross-Channel empire.",
-            "<span class=\"para-ref\">[4.2]</span> Once again, English unity and swift royal leadership decided the war. Promising lower taxes, better laws, and hunting rights, William Rufus rallied thousands of native English fyrd troops alongside loyal bishops. While Robert Curthose lingered in Normandy without sending ships, Rufus starved Odo out of Pevensey and Rochester castles. Rufus banished his uncle and tried rebel bishop William of St Calais in a secular royal court."
+            "<p><span class=\"para-ref\">[4.1]</span> Crowned fast by Lanfranc, young William II soon met <strong>Odo’s 1088 rebellion</strong>. Freed from Normandy jail, <strong>Bishop Odo</strong> hated serving two masters. Top cross-Channel barons including Robert of Mortain and Roger of Montgomery rose across Kent, Sussex, and the Marches to crown Robert Curthose over one realm.</p>",
+            "<p><span class=\"para-ref\">[4.2]</span> Once more, English support saved the crown. Promising lower taxes, mild laws, and hunting rights, William Rufus rallied thousands of native fyrd troops. While Robert lingered in Normandy without sending ships, Rufus starved Odo out of Pevensey and Rochester castles. Rufus banished Odo and tried Bishop William of St Calais in royal court.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Crowned hastily by Lanfranc, young William II immediately faced <strong>Odo’s 1088 rebellion</strong>. Newly freed from Normandy, ambitious Bishop Odo hated serving two masters. Major cross-Channel barons including Robert of Mortain and Roger of Montgomery rose across Kent, Sussex, and the Marches. Together they planned to crown pliable Robert Curthose over a reunited cross-Channel empire.</p>\n<p><span class=\"para-ref\">[4.2]</span> Once again, English unity and swift royal leadership decided the war. Promising lower taxes, better laws, and hunting rights, William Rufus rallied thousands of native English fyrd troops alongside loyal bishops. While Robert Curthose lingered in Normandy without sending ships, Rufus starved Odo out of Pevensey and Rochester castles. Rufus banished his uncle and tried rebel bishop William of St Calais in a secular royal court.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Crowned fast by Lanfranc, young William II soon met <strong>Odo’s 1088 rebellion</strong>. Freed from Normandy jail, <strong>Bishop Odo</strong> hated serving two masters. Top cross-Channel barons including Robert of Mortain and Roger of Montgomery rose across Kent, Sussex, and the Marches to crown Robert Curthose over one realm.</p><p><span class=\"para-ref\">[4.2]</span> Once more, English support saved the crown. Promising lower taxes, mild laws, and hunting rights, William Rufus rallied thousands of native fyrd troops. While Robert lingered in Normandy without sending ships, Rufus starved Odo out of Pevensey and Rochester castles. Rufus banished Odo and tried Bishop William of St Calais in royal court.</p>",
           "image": "/images/aqa_norman_england/l04_rochester_castle.jpg",
           "image_alt": "Monumental Norman stone keep and Kentish river wall of Rochester Castle",
           "caption": "Rochester Castle overlooking the River Medway in Kent, where Bishop Odo surrendered to William II Rufus and English fyrd armies in 1088 (CC BY-SA 3.0).",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Crowned hastily by Lanfranc, young William II immediately faced <strong>Odo’s 1088 rebellion</strong>. Newly freed from Normandy, ambitious Bishop Odo hated serving two masters. Major cross-Channel barons including Robert of Mortain and Roger of Montgomery rose across Kent, Sussex, and the Marches. Together they planned to crown pliable Robert Curthose over a reunited cross-Channel empire.</p>\n<p><span class=\"para-ref\">[4.2]</span> Once again, English unity and swift royal leadership decided the war. Promising lower taxes, better laws, and hunting rights, William Rufus rallied thousands of native English fyrd troops alongside loyal bishops. While Robert Curthose lingered in Normandy without sending ships, Rufus starved Odo out of Pevensey and Rochester castles. Rufus banished his uncle and tried rebel bishop William of St Calais in a secular royal court.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Crowned fast by Lanfranc, young William II soon met <strong>Odo’s 1088 rebellion</strong>. Freed from Normandy jail, <strong>Bishop Odo</strong> hated serving two masters. Top cross-Channel barons including Robert of Mortain and Roger of Montgomery rose across Kent, Sussex, and the Marches to crown Robert Curthose over one realm.</p><p><span class=\"para-ref\">[4.2]</span> Once more, English support saved the crown. Promising lower taxes, mild laws, and hunting rights, William Rufus rallied thousands of native fyrd troops. While Robert lingered in Normandy without sending ships, Rufus starved Odo out of Pevensey and Rochester castles. Rufus banished Odo and tried Bishop William of St Calais in royal court.</p>"
         },
         {
           "block": 5,
@@ -4559,10 +4562,10 @@ const unitData = {
           "date": "1088–c1100",
           "question": "What were the main features of William II Rufus’s rule between 1088 and c1100?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> Once Odo fell, <strong>Rufus’s rule</strong> through <strong>c1100</strong> proved ruthlessly effective. A fearless soldier, William II forced Scottish King Malcolm III into submission, built Carlisle castle to lock down the northern frontier, and surrounded himself with well-paid mercenaries. In 1096 he raised massive taxes to pay Robert Curthose ten thousand marks for Normandy while Robert left on crusade.",
-            "<span class=\"para-ref\">[5.2]</span> To fund armies and London’s Tower curtain wall, Rufus broke his 1088 vows. Aided by despised minister <strong>Ranulf Flambard</strong>, he squeezed heirs for huge feudal reliefs, imposed heavy Danegeld, and left bishoprics empty to pocket Church rents. Chroniclers claimed monks rejoiced when an arrow killed Rufus while hunting in the New Forest on 2 August 1100, letting brother Henry seize Winchester’s treasury."
+            "<p><span class=\"para-ref\">[5.1]</span> Once Odo fell, <strong>Rufus’s rule</strong> up to <strong>c1100</strong> stayed ruthless. A fearless soldier, William II made Scottish King Malcolm III kneel, built Carlisle castle on the northern border, and paid foreign mercenaries well. In 1096 he raised heavy Danegeld to pay Robert ten thousand marks for Normandy while Robert went on crusade.</p>",
+            "<p><span class=\"para-ref\">[5.2]</span> To fund armies and London’s Tower wall, Rufus broke 1088 vows. With hated clerk <strong>Ranulf Flambard</strong>, he squeezed heirs for huge reliefs, taxed shires hard, and left bishoprics empty to keep Church rents. Monks cheered when a hunting arrow killed Rufus in the New Forest on 2 August 1100.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Once Odo fell, <strong>Rufus’s rule</strong> through <strong>c1100</strong> proved ruthlessly effective. A fearless soldier, William II forced Scottish King Malcolm III into submission, built Carlisle castle to lock down the northern frontier, and surrounded himself with well-paid mercenaries. In 1096 he raised massive taxes to pay Robert Curthose ten thousand marks for Normandy while Robert left on crusade.</p>\n<p><span class=\"para-ref\">[5.2]</span> To fund armies and London’s Tower curtain wall, Rufus broke his 1088 vows. Aided by despised minister <strong>Ranulf Flambard</strong>, he squeezed heirs for huge feudal reliefs, imposed heavy Danegeld, and left bishoprics empty to pocket Church rents. Chroniclers claimed monks rejoiced when an arrow killed Rufus while hunting in the New Forest on 2 August 1100, letting brother Henry seize Winchester’s treasury.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Once Odo fell, <strong>Rufus’s rule</strong> up to <strong>c1100</strong> stayed ruthless. A fearless soldier, William II made Scottish King Malcolm III kneel, built Carlisle castle on the northern border, and paid foreign mercenaries well. In 1096 he raised heavy Danegeld to pay Robert ten thousand marks for Normandy while Robert went on crusade.</p><p><span class=\"para-ref\">[5.2]</span> To fund armies and London’s Tower wall, Rufus broke 1088 vows. With hated clerk <strong>Ranulf Flambard</strong>, he squeezed heirs for huge reliefs, taxed shires hard, and left bishoprics empty to keep Church rents. Monks cheered when a hunting arrow killed Rufus in the New Forest on 2 August 1100.</p>",
           "concept_widget": {
             "discussion_prompt": "Was William II Rufus an effective ruler who kept order, or a tyrant who stretched Norman loyalty too far?",
             "layout": "clash",
@@ -4595,9 +4598,9 @@ const unitData = {
             },
             "title": "How Royal Government Shifted Under William II Rufus (1087–c1100)",
             "placement": "post_stage_5",
-            "prose_hash": "643a5f3fccdc"
+            "prose_hash": "d2403d3db1f8"
           },
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Once Odo fell, <strong>Rufus’s rule</strong> through <strong>c1100</strong> proved ruthlessly effective. A fearless soldier, William II forced Scottish King Malcolm III into submission, built Carlisle castle to lock down the northern frontier, and surrounded himself with well-paid mercenaries. In 1096 he raised massive taxes to pay Robert Curthose ten thousand marks for Normandy while Robert left on crusade.</p>\n<p><span class=\"para-ref\">[5.2]</span> To fund armies and London’s Tower curtain wall, Rufus broke his 1088 vows. Aided by despised minister <strong>Ranulf Flambard</strong>, he squeezed heirs for huge feudal reliefs, imposed heavy Danegeld, and left bishoprics empty to pocket Church rents. Chroniclers claimed monks rejoiced when an arrow killed Rufus while hunting in the New Forest on 2 August 1100, letting brother Henry seize Winchester’s treasury.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Once Odo fell, <strong>Rufus’s rule</strong> up to <strong>c1100</strong> stayed ruthless. A fearless soldier, William II made Scottish King Malcolm III kneel, built Carlisle castle on the northern border, and paid foreign mercenaries well. In 1096 he raised heavy Danegeld to pay Robert ten thousand marks for Normandy while Robert went on crusade.</p><p><span class=\"para-ref\">[5.2]</span> To fund armies and London’s Tower wall, Rufus broke 1088 vows. With hated clerk <strong>Ranulf Flambard</strong>, he squeezed heirs for huge reliefs, taxed shires hard, and left bishoprics empty to keep Church rents. Monks cheered when a hunting arrow killed Rufus in the New Forest on 2 August 1100.</p>"
         }
       ],
       "workbook_stages": [
@@ -4631,7 +4634,7 @@ const unitData = {
           "level_4": "William controlled noble loyalty via land patronage and grand crown-wearings at Gloucester, Winchester, and Westminster, yet ruthlessly jailed even his wealthy half-brother Bishop Odo in 1082 for defying royal authority.",
           "step": 2,
           "heading": "How did William I use patronage and spectacle to maintain his authority?",
-          "prose_hash": "bf14b4a77b"
+          "prose_hash": "0688f93b6a"
         },
         {
           "stage": 3,
@@ -4647,7 +4650,7 @@ const unitData = {
           "level_4": "On his deathbed in September 1087, William left Normandy to rebellious eldest son Robert Curthose and England to loyal second son William II (William Rufus), splitting Anglo-Norman barons’ cross-Channel loyalties.",
           "step": 3,
           "heading": "Why did William I’s 1087 deathbed inheritance spark immediate trouble?",
-          "prose_hash": "06968188e9"
+          "prose_hash": "bacec26a1f"
         },
         {
           "stage": 4,
@@ -4663,7 +4666,7 @@ const unitData = {
           "level_4": "In Odo’s 1088 rebellion, barons backed Robert Curthose to keep cross-Channel estates united, yet failed because Robert never sailed, Archbishop Lanfranc stayed loyal, and Rufus rallied English fyrd troops to take Pevensey and Rochester.",
           "step": 4,
           "heading": "Why did Bishop Odo’s 1088 rebellion fail against William II Rufus?",
-          "prose_hash": "2bc9721b26"
+          "prose_hash": "1c8c346974"
         },
         {
           "stage": 5,
@@ -4679,7 +4682,7 @@ const unitData = {
           "level_4": "Between 1088 and c1100, Rufus’s rule combined bold military grip over Normandy, Wales, and Scotland with harsh taxation and Church exploitation run by Ranulf Flambard, until Rufus died by an arrow in the New Forest in 1100.",
           "step": 5,
           "heading": "What were the main features of William II Rufus’s rule between 1088 and c1100?",
-          "prose_hash": "af4f6cf586"
+          "prose_hash": "14bca0325a"
         }
       ],
       "causal_domino_spine": {
@@ -4714,7 +4717,7 @@ const unitData = {
             "connective": "Kept ambitious Norman families tied to the king’s goodwill while crushing anyone—even his half-brother—who crossed him.",
             "question": "How did William I use patronage and spectacle to maintain his authority?",
             "step": 2,
-            "prose_hash": "bf14b4a77b"
+            "prose_hash": "0688f93b6a"
           },
           {
             "stage": 3,
@@ -4726,7 +4729,7 @@ const unitData = {
             "connective": "Forced Anglo-Norman barons holding estates on both sides of the Channel to choose between rival brothers.",
             "question": "Why did William I’s 1087 deathbed inheritance spark immediate trouble?",
             "step": 3,
-            "prose_hash": "06968188e9"
+            "prose_hash": "bacec26a1f"
           },
           {
             "stage": 4,
@@ -4738,7 +4741,7 @@ const unitData = {
             "connective": "Proved William II survived his first crisis by promising ordinary English subjects fair laws and lower taxes.",
             "question": "Why did Bishop Odo’s 1088 rebellion fail against William II Rufus?",
             "step": 4,
-            "prose_hash": "2bc9721b26"
+            "prose_hash": "1c8c346974"
           },
           {
             "stage": 5,
@@ -4750,7 +4753,7 @@ const unitData = {
             "connective": "Demonstrated ruthless Norman kingship through mercenaries and taxation before ending abruptly in the New Forest.",
             "question": "What were the main features of William II Rufus’s rule between 1088 and c1100?",
             "step": 5,
-            "prose_hash": "af4f6cf586"
+            "prose_hash": "14bca0325a"
           }
         ]
       },
@@ -4935,14 +4938,14 @@ const unitData = {
             "stage": 3,
             "tier": "schema",
             "question": "Why did William shift from lenient treatment at Exeter in 1068 to savage northern devastation in 1069?",
-            "answer": "Murdered Normans and Danish fleets at York drove William to starve rebellious northern counties",
+            "answer": "York rebels killed hundreds of Normans with Danish ships, provoking winter devastation",
             "explanation": "Repeated revolts backed by foreign fleets convinced William that only destroying northern survival could prevent invasion."
           },
           {
             "stage": 5,
             "tier": "schema",
             "question": "How did William's victories at Ely and during 1075 prove Norman rule had finally stabilised?",
-            "answer": "English fyrd troops and loyal bishops helped crush defiant barons before Danes arrived",
+            "answer": "English fyrd soldiers and Regent Lanfranc crushed barons before Danish ships landed",
             "explanation": "By 1075 English levies and Norman clergy actively defended William's throne against rebellious great earls."
           }
         ]
@@ -5787,7 +5790,8 @@ const unitData = {
             "summary": "Native English troops backed William I in 1075 and saved Rufus in 1088."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_5",
@@ -5828,14 +5832,14 @@ const unitData = {
           "date": "1066–1086",
           "question": "What were the roles and rights of the king and tenants-in-chief under feudalism?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> After 1066, Norman <strong>Feudalism and government</strong> reshaped who owned English soil and why. Under the new law of <strong>landholding</strong>, the <strong>king</strong> claimed personal ownership of every acre in England. William kept roughly a fifth for royal estates and split the rest into fiefs. About two hundred loyal <strong>tenants-in-chief</strong>—barons, earls, and rich bishops—knelt in homage swearing loyalty.",
-            "<span class=\"para-ref\">[1.2]</span> Clear <strong>roles, rights, and responsibilities</strong> bound top lords to the throne. Tenants-in-chief collected peasant rents, held manor courts, and gave royal counsel. In return for this privileged <strong>lordship</strong>, barons owed royal taxes and trained soldiers whenever war came. Landowners later renewed these loyalty oaths directly at Salisbury in 1086."
+            "<p><span class=\"para-ref\">[1.1]</span> After 1066, Norman <strong>Feudalism and government</strong> reshaped who owned English soil and why. Under the new law of <strong>landholding</strong>, the <strong>king</strong> claimed personal ownership of every acre in England. William kept roughly a fifth for royal estates and split the rest into fiefs. About two hundred loyal <strong>tenants-in-chief</strong>, including barons, earls, and bishops, knelt in homage swearing loyalty.</p>",
+            "<p><span class=\"para-ref\">[1.2]</span> Clear <strong>roles, rights, and responsibilities</strong> bound top lords to the throne. Tenants-in-chief collected peasant rents, held manor courts, and gave royal counsel. In return for this privileged <strong>lordship</strong>, barons owed royal taxes and trained soldiers whenever war came. Landowners later renewed these loyalty oaths directly at Salisbury in 1086.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[1.1]</span> After 1066, Norman <strong>Feudalism and government</strong> reshaped who owned English soil and why. Under the new law of <strong>landholding</strong>, the <strong>king</strong> claimed personal ownership of every acre in England. William kept roughly a fifth for royal estates and split the rest into fiefs. About two hundred loyal <strong>tenants-in-chief</strong>—barons, earls, and rich bishops—knelt in homage swearing loyalty.</p>\n<p><span class=\"para-ref\">[1.2]</span> Clear <strong>roles, rights, and responsibilities</strong> bound top lords to the throne. Tenants-in-chief collected peasant rents, held manor courts, and gave royal counsel. In return for this privileged <strong>lordship</strong>, barons owed royal taxes and trained soldiers whenever war came. Landowners later renewed these loyalty oaths directly at Salisbury in 1086.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> After 1066, Norman <strong>Feudalism and government</strong> reshaped who owned English soil and why. Under the new law of <strong>landholding</strong>, the <strong>king</strong> claimed personal ownership of every acre in England. William kept roughly a fifth for royal estates and split the rest into fiefs. About two hundred loyal <strong>tenants-in-chief</strong>, including barons, earls, and bishops, knelt in homage swearing loyalty.</p>\n<p><span class=\"para-ref\">[1.2]</span> Clear <strong>roles, rights, and responsibilities</strong> bound top lords to the throne. Tenants-in-chief collected peasant rents, held manor courts, and gave royal counsel. In return for this privileged <strong>lordship</strong>, barons owed royal taxes and trained soldiers whenever war came. Landowners later renewed these loyalty oaths directly at Salisbury in 1086.</p>",
           "image": "/images/aqa_norman_england/l05_paxs_lincoln_penny.jpg",
           "image_alt": "Hammered silver PAXS penny minted at Lincoln showing King William I holding a royal sceptre",
           "caption": "Lincoln silver PAXS penny of William I, highlighting royal control over town wealth and feudal tax revenues (CC BY-SA 2.0).",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> After 1066, Norman <strong>Feudalism and government</strong> reshaped who owned English soil and why. Under the new law of <strong>landholding</strong>, the <strong>king</strong> claimed personal ownership of every acre in England. William kept roughly a fifth for royal estates and split the rest into fiefs. About two hundred loyal <strong>tenants-in-chief</strong>—barons, earls, and rich bishops—knelt in homage swearing loyalty.</p>\n<p><span class=\"para-ref\">[1.2]</span> Clear <strong>roles, rights, and responsibilities</strong> bound top lords to the throne. Tenants-in-chief collected peasant rents, held manor courts, and gave royal counsel. In return for this privileged <strong>lordship</strong>, barons owed royal taxes and trained soldiers whenever war came. Landowners later renewed these loyalty oaths directly at Salisbury in 1086.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> After 1066, Norman <strong>Feudalism and government</strong> reshaped who owned English soil and why. Under the new law of <strong>landholding</strong>, the <strong>king</strong> claimed personal ownership of every acre in England. William kept roughly a fifth for royal estates and split the rest into fiefs. About two hundred loyal <strong>tenants-in-chief</strong>, including barons, earls, and bishops, knelt in homage swearing loyalty.</p>\n<p><span class=\"para-ref\">[1.2]</span> Clear <strong>roles, rights, and responsibilities</strong> bound top lords to the throne. Tenants-in-chief collected peasant rents, held manor courts, and gave royal counsel. In return for this privileged <strong>lordship</strong>, barons owed royal taxes and trained soldiers whenever war came. Landowners later renewed these loyalty oaths directly at Salisbury in 1086.</p>"
         },
         {
           "block": 2,
@@ -5884,7 +5888,7 @@ const unitData = {
             ],
             "title": "Roles, Rights, and Duties on the Norman Feudal Ladder",
             "placement": "post_stage_5",
-            "prose_hash": "8dc3157cd182"
+            "prose_hash": "712c500ff571"
           },
           "content": "<p><span class=\"para-ref\">[2.1]</span> Because no baron fought alone, tenants-in-chief practised subinfeudation—carving estates into smaller manors for loyal <strong>knights</strong>. Land paid for each warrior’s warhorses and iron chainmail. In return, each knight owed strict <strong>military service</strong> (<strong>knight service</strong>): forty days of unpaid cavalry fighting per year, plus extra weeks guarding castles like Dover or Rochester.</p>\n<p><span class=\"para-ref\">[2.2]</span> Together these knight fees gave Norman kings around five thousand elite horsemen ready at royal summons. By the 1090s under William II Rufus, barons and bishops increasingly paid a cash tax called scutage instead of sending knights. That silver let the king hire tougher professional mercenaries and tighten royal control.</p>"
         },
@@ -5958,7 +5962,7 @@ const unitData = {
           "level_4": "Under Norman Feudalism and government, the king owned all land and granted fiefs to roughly two hundred tenants-in-chief (barons and bishops), who held rights to manor income and local courts in return for taxes and knight service.",
           "step": 1,
           "heading": "What were the roles and rights of the king and tenants-in-chief under feudalism?",
-          "prose_hash": "acbabced97"
+          "prose_hash": "b52ad8547a"
         },
         {
           "stage": 2,
@@ -6045,7 +6049,7 @@ const unitData = {
             "connective": "Bound every great Norman baron directly to the king through sworn homage and strict legal duties.",
             "question": "What were the roles and rights of the king and tenants-in-chief under feudalism?",
             "step": 1,
-            "prose_hash": "acbabced97"
+            "prose_hash": "b52ad8547a"
           },
           {
             "stage": 2,
@@ -7128,7 +7132,8 @@ const unitData = {
             "summary": "Handing 95% of land to 200 Norman lords removed native leadership."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_6",
@@ -7169,14 +7174,14 @@ const unitData = {
           "date": "1066–c1100",
           "question": "Why did Normans keep much of the Anglo-Saxon government and justice system?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> Comparing <strong>Anglo-Saxon and Norman government systems</strong> reveals striking continuity alongside tough new controls. Pre-1066 England possessed Europe’s best-organised local policing. William kept shire courts, local hundred courts, and the tithing system—where every male villager over twelve belonged to a group of ten responsible for bringing criminals to court. Replacing native earls with Norman <strong>sheriffs</strong> kept tax and court machinery humming smoothly.",
-            "<span class=\"para-ref\">[1.2]</span> Everyday village <strong>justice</strong> also kept traditional <strong>trial by ordeal</strong> when witnesses clashed. Priests fasted and prayed before testing suspects with red-hot iron, bandaged for three days to see if God healed the burn. Alternatively, bound suspects entered cold water, where pure water supposedly rejected the guilty by floating them. Both peoples trusted God to expose truth."
+            "<p><span class=\"para-ref\">[1.1]</span> Studying <strong>Anglo-Saxon and Norman government systems</strong> shows strong continuity beside tight control. Pre-1066 England had Europe’s best local policing. William kept shire courts, hundred courts, and the tithing, where groups of ten men held each other to law. Putting Norman <strong>sheriffs</strong> above English courts kept tax and justice running smoothly.</p>",
+            "<p><span class=\"para-ref\">[1.2]</span> Village <strong>justice</strong> also kept <strong>trial by ordeal</strong> when witnesses clashed. Priests prayed before testing suspects with red-hot iron wrapped three days to check God’s healing. Or bound suspects entered cold water, where pure water supposedly floated the guilty. Both peoples trusted God to show truth.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Comparing <strong>Anglo-Saxon and Norman government systems</strong> reveals striking continuity alongside tough new controls. Pre-1066 England possessed Europe’s best-organised local policing. William kept shire courts, local hundred courts, and the tithing system—where every male villager over twelve belonged to a group of ten responsible for bringing criminals to court. Replacing native earls with Norman <strong>sheriffs</strong> kept tax and court machinery humming smoothly.</p>\n<p><span class=\"para-ref\">[1.2]</span> Everyday village <strong>justice</strong> also kept traditional <strong>trial by ordeal</strong> when witnesses clashed. Priests fasted and prayed before testing suspects with red-hot iron, bandaged for three days to see if God healed the burn. Alternatively, bound suspects entered cold water, where pure water supposedly rejected the guilty by floating them. Both peoples trusted God to expose truth.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Studying <strong>Anglo-Saxon and Norman government systems</strong> shows strong continuity beside tight control. Pre-1066 England had Europe’s best local policing. William kept shire courts, hundred courts, and the tithing, where groups of ten men held each other to law. Putting Norman <strong>sheriffs</strong> above English courts kept tax and justice running smoothly.</p><p><span class=\"para-ref\">[1.2]</span> Village <strong>justice</strong> also kept <strong>trial by ordeal</strong> when witnesses clashed. Priests prayed before testing suspects with red-hot iron wrapped three days to check God’s healing. Or bound suspects entered cold water, where pure water supposedly floated the guilty. Both peoples trusted God to show truth.</p>",
           "image": "/images/aqa_norman_england/l06_trial_by_ordeal_ms.jpg",
           "image_alt": "Twelfth-century manuscript illumination showing a priest blessing hot iron over fire for trial by ordeal",
           "caption": "Twelfth-century illuminated ritual (\"Benedictio ferri in igne\") showing a priest blessing red-hot iron for trial by ordeal as the accused approaches (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Comparing <strong>Anglo-Saxon and Norman government systems</strong> reveals striking continuity alongside tough new controls. Pre-1066 England possessed Europe’s best-organised local policing. William kept shire courts, local hundred courts, and the tithing system—where every male villager over twelve belonged to a group of ten responsible for bringing criminals to court. Replacing native earls with Norman <strong>sheriffs</strong> kept tax and court machinery humming smoothly.</p>\n<p><span class=\"para-ref\">[1.2]</span> Everyday village <strong>justice</strong> also kept traditional <strong>trial by ordeal</strong> when witnesses clashed. Priests fasted and prayed before testing suspects with red-hot iron, bandaged for three days to see if God healed the burn. Alternatively, bound suspects entered cold water, where pure water supposedly rejected the guilty by floating them. Both peoples trusted God to expose truth.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Studying <strong>Anglo-Saxon and Norman government systems</strong> shows strong continuity beside tight control. Pre-1066 England had Europe’s best local policing. William kept shire courts, hundred courts, and the tithing, where groups of ten men held each other to law. Putting Norman <strong>sheriffs</strong> above English courts kept tax and justice running smoothly.</p><p><span class=\"para-ref\">[1.2]</span> Village <strong>justice</strong> also kept <strong>trial by ordeal</strong> when witnesses clashed. Priests prayed before testing suspects with red-hot iron wrapped three days to check God’s healing. Or bound suspects entered cold water, where pure water supposedly floated the guilty. Both peoples trusted God to show truth.</p>"
         },
         {
           "block": 2,
@@ -7267,14 +7272,14 @@ const unitData = {
           "date": "Aug 1086–c1100",
           "question": "What was Domesday’s significance for Norman royal control?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> Edited onto two sheepskin volumes (Great and Little Domesday) at Winchester before William sailed away in late 1086, the survey carried huge <strong>significance</strong> for Norman <strong>royal control</strong>. Economically, commissioners spotted under-taxed manors immediately—enabling William and William II Rufus to squeeze every penny of Danegeld and feudal relief without letting barons hide hidden revenues.",
-            "<span class=\"para-ref\">[5.2]</span> Politically and legally, English people nicknamed it \"Domesday\"—Day of Final Judgement—because no appeal existed against its verdict. In August 1086 came the Oath of Salisbury, where major knights swore direct loyalty to William above their own lords. Together they permanently legalised twenty years of Norman land seizures."
+            "<p><span class=\"para-ref\">[5.1]</span> Copied onto two sheepskin volumes (Great and Little Domesday) at Winchester before William sailed late in 1086, the survey carried huge <strong>significance</strong> for <strong>royal control</strong>. Tax clerks spotted rich under-taxed manors at once. That let William and William II Rufus squeeze Danegeld and reliefs without letting barons hide rents.</p>",
+            "<p><span class=\"para-ref\">[5.2]</span> English folk called it \"Domesday\", the Day of Final Judgement, because no appeal stood against its word. In August 1086 came the Oath of Salisbury, where key knights swore direct loyalty to William above local lords, locking twenty years of Norman land grabs into law.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Edited onto two sheepskin volumes (Great and Little Domesday) at Winchester before William sailed away in late 1086, the survey carried huge <strong>significance</strong> for Norman <strong>royal control</strong>. Economically, commissioners spotted under-taxed manors immediately—enabling William and William II Rufus to squeeze every penny of Danegeld and feudal relief without letting barons hide hidden revenues.</p>\n<p><span class=\"para-ref\">[5.2]</span> Politically and legally, English people nicknamed it \"Domesday\"—Day of Final Judgement—because no appeal existed against its verdict. In August 1086 came the Oath of Salisbury, where major knights swore direct loyalty to William above their own lords. Together they permanently legalised twenty years of Norman land seizures.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Copied onto two sheepskin volumes (Great and Little Domesday) at Winchester before William sailed late in 1086, the survey carried huge <strong>significance</strong> for <strong>royal control</strong>. Tax clerks spotted rich under-taxed manors at once. That let William and William II Rufus squeeze Danegeld and reliefs without letting barons hide rents.</p><p><span class=\"para-ref\">[5.2]</span> English folk called it \"Domesday\", the Day of Final Judgement, because no appeal stood against its word. In August 1086 came the Oath of Salisbury, where key knights swore direct loyalty to William above local lords, locking twenty years of Norman land grabs into law.</p>",
           "image": "/images/aqa_norman_england/l06_domesday_chest.jpg",
           "image_alt": "Heavy triple-locked iron-bound medieval oak chest built to guard the Domesday Book in the royal treasury",
           "caption": "Triple-locked iron-bound oak Domesday Chest kept alongside the volumes in the royal treasury, symbolising final legal authority (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Edited onto two sheepskin volumes (Great and Little Domesday) at Winchester before William sailed away in late 1086, the survey carried huge <strong>significance</strong> for Norman <strong>royal control</strong>. Economically, commissioners spotted under-taxed manors immediately—enabling William and William II Rufus to squeeze every penny of Danegeld and feudal relief without letting barons hide hidden revenues.</p>\n<p><span class=\"para-ref\">[5.2]</span> Politically and legally, English people nicknamed it \"Domesday\"—Day of Final Judgement—because no appeal existed against its verdict. In August 1086 came the Oath of Salisbury, where major knights swore direct loyalty to William above their own lords. Together they permanently legalised twenty years of Norman land seizures.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Copied onto two sheepskin volumes (Great and Little Domesday) at Winchester before William sailed late in 1086, the survey carried huge <strong>significance</strong> for <strong>royal control</strong>. Tax clerks spotted rich under-taxed manors at once. That let William and William II Rufus squeeze Danegeld and reliefs without letting barons hide rents.</p><p><span class=\"para-ref\">[5.2]</span> English folk called it \"Domesday\", the Day of Final Judgement, because no appeal stood against its word. In August 1086 came the Oath of Salisbury, where key knights swore direct loyalty to William above local lords, locking twenty years of Norman land grabs into law.</p>"
         }
       ],
       "workbook_stages": [
@@ -7292,7 +7297,7 @@ const unitData = {
           "level_4": "Comparing Anglo-Saxon and Norman government systems shows wide continuity: Normans kept shire and hundred courts, tithing groups, local sheriffs (now French-speaking), and God-judging trial by ordeal by hot iron or cold water.",
           "step": 1,
           "heading": "Why did Normans keep much of the Anglo-Saxon government and justice system?",
-          "prose_hash": "2a367cef0f"
+          "prose_hash": "95e182840d"
         },
         {
           "stage": 2,
@@ -7356,7 +7361,7 @@ const unitData = {
           "level_4": "The Domesday Book held lasting significance for royal control: it maximised Danegeld taxes, settled disputed Norman land claims permanently in the king’s favour, backed up the 1086 Oath of Salisbury, and left English villagers feeling stripped of appeal.",
           "step": 5,
           "heading": "What was Domesday’s significance for Norman royal control?",
-          "prose_hash": "c0c693679a"
+          "prose_hash": "5ee1c06b7c"
         }
       ],
       "causal_domino_spine": {
@@ -7379,7 +7384,7 @@ const unitData = {
             "connective": "Showed Normans respected proven local policing and courts that kept order cheaply across every village.",
             "question": "Why did Normans keep much of the Anglo-Saxon government and justice system?",
             "step": 1,
-            "prose_hash": "2a367cef0f"
+            "prose_hash": "95e182840d"
           },
           {
             "stage": 2,
@@ -7427,7 +7432,7 @@ const unitData = {
             "connective": "Completed the conquest on parchment by locking tax dues, knight quotas, and Norman titles permanently under royal authority.",
             "question": "What was Domesday’s significance for Norman royal control?",
             "step": 5,
-            "prose_hash": "c0c693679a"
+            "prose_hash": "5ee1c06b7c"
           }
         ]
       },
@@ -8464,7 +8469,8 @@ const unitData = {
             "summary": "Tithings, sheriffs, and shire courts policed villages cheaply every day."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_7",
@@ -9794,7 +9800,8 @@ const unitData = {
             "summary": "Domesday shows Norman lords cranking up cash profits across intact manors."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_8",
@@ -9898,7 +9905,7 @@ const unitData = {
                 "title": "Stone Skylines, Credit & Language"
               }
             ],
-            "prose_hash": "c896db6fb964"
+            "prose_hash": "eb73de273d3b"
           },
           "content": "<p><span class=\"para-ref\">[3.1]</span> Towns offered rare legal freedom inside feudal England. Free townsfolk called burgesses held plots under <strong>burgage tenure</strong>, paying a fixed annual cash rent instead of unpaid farm labour. They could sell or pass on their workshops freely, while charters let boroughs collect their own taxes. Even runaway villeins living inside a chartered borough for a year and a day won freedom.</p>\n<p><span class=\"para-ref\">[3.2]</span> To protect livelihoods inside growing markets, townsmen formed early merchant and craft <strong>guilds</strong>. Grouping local weavers, shoemakers, bakers, and smiths, guilds inspected weights and cloth quality and stopped unfair trading. They also trained young apprentices and paid for sick members’ funerals, helping urban middle classes prosper.</p>"
         },
@@ -9911,14 +9918,14 @@ const unitData = {
           "date": "1070–c1100",
           "question": "How did Norman stone buildings and Jewish settlers change English towns?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> Walking into a major Norman borough after 1080 looked dramatically different from Edward’s wooden towns. Alongside timber workshops, monumental <strong>stone buildings</strong> dominated every skyline. Huge keeps like London’s White Tower, gleaming cathedral naves, and fireproof two-storey stone houses for rich traders transformed Lincoln and Southampton.",
-            "<span class=\"para-ref\">[4.2]</span> Building in stone required huge ready cash—bringing an important new urban minority into England. Because Church rules forbade Christians from lending money at interest, William I invited wealthy Jewish families across from Rouen in Normandy. Settling under royal protection in London, Lincoln, and Norwich, Jewish financiers lent vital credit funding castles, abbeys, and wool trade—though facing rising suspicion."
+            "<p><span class=\"para-ref\">[4.1]</span> Walking into a busy Norman town after 1080 looked sharp and new next to Edward’s wood streets. Beside timber shops, huge <strong>stone buildings</strong> stood high over every skyline. Keeps like London’s White Tower, fresh cathedrals, and fireproof stone townhouses for traders changed towns like Lincoln and Southampton.</p>",
+            "<p><span class=\"para-ref\">[4.2]</span> Building in stone needed ready silver, drawing an urgent new urban minority into England. Since Church rules banned Christians lending cash for interest, William I asked rich Jewish families from Rouen in Normandy to settle. Living under royal shield in London, Lincoln, and Norwich, Jewish lenders backed castles, abbeys, and wool.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Walking into a major Norman borough after 1080 looked dramatically different from Edward’s wooden towns. Alongside timber workshops, monumental <strong>stone buildings</strong> dominated every skyline. Huge keeps like London’s White Tower, gleaming cathedral naves, and fireproof two-storey stone houses for rich traders transformed Lincoln and Southampton.</p>\n<p><span class=\"para-ref\">[4.2]</span> Building in stone required huge ready cash—bringing an important new urban minority into England. Because Church rules forbade Christians from lending money at interest, William I invited wealthy Jewish families across from Rouen in Normandy. Settling under royal protection in London, Lincoln, and Norwich, Jewish financiers lent vital credit funding castles, abbeys, and wool trade—though facing rising suspicion.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Walking into a busy Norman town after 1080 looked sharp and new next to Edward’s wood streets. Beside timber shops, huge <strong>stone buildings</strong> stood high over every skyline. Keeps like London’s White Tower, fresh cathedrals, and fireproof stone townhouses for traders changed towns like Lincoln and Southampton.</p><p><span class=\"para-ref\">[4.2]</span> Building in stone needed ready silver, drawing an urgent new urban minority into England. Since Church rules banned Christians lending cash for interest, William I asked rich Jewish families from Rouen in Normandy to settle. Living under royal shield in London, Lincoln, and Norwich, Jewish lenders backed castles, abbeys, and wool.</p>",
           "image": "/images/aqa_norman_england/l08_lincoln_jews_house.jpg",
           "image_alt": "Surviving medieval limestone facade of the Jew’s House on Steep Hill in Lincoln with carved round-arched doorway",
           "caption": "Twelfth-century Norman stone merchant townhouse (known as the Jew’s House) on Steep Hill, Lincoln, featuring round Romanesque window arches (CC BY-SA 2.0).",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Walking into a major Norman borough after 1080 looked dramatically different from Edward’s wooden towns. Alongside timber workshops, monumental <strong>stone buildings</strong> dominated every skyline. Huge keeps like London’s White Tower, gleaming cathedral naves, and fireproof two-storey stone houses for rich traders transformed Lincoln and Southampton.</p>\n<p><span class=\"para-ref\">[4.2]</span> Building in stone required huge ready cash—bringing an important new urban minority into England. Because Church rules forbade Christians from lending money at interest, William I invited wealthy Jewish families across from Rouen in Normandy. Settling under royal protection in London, Lincoln, and Norwich, Jewish financiers lent vital credit funding castles, abbeys, and wool trade—though facing rising suspicion.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Walking into a busy Norman town after 1080 looked sharp and new next to Edward’s wood streets. Beside timber shops, huge <strong>stone buildings</strong> stood high over every skyline. Keeps like London’s White Tower, fresh cathedrals, and fireproof stone townhouses for traders changed towns like Lincoln and Southampton.</p><p><span class=\"para-ref\">[4.2]</span> Building in stone needed ready silver, drawing an urgent new urban minority into England. Since Church rules banned Christians lending cash for interest, William I asked rich Jewish families from Rouen in Normandy to settle. Living under royal shield in London, Lincoln, and Norwich, Jewish lenders backed castles, abbeys, and wool.</p>"
         },
         {
           "block": 5,
@@ -9929,14 +9936,14 @@ const unitData = {
           "date": "1066–c1100",
           "question": "What social and economic consequences reshaped language and society?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> Across <strong>Anglo-Saxon and Norman society</strong>, conquest produced lasting <strong>Social and economic consequences</strong>. Economically, England’s silver flowed toward Normandy’s wars and continental trade. Meanwhile, booming wool exports and stone building enriched port burgesses, French artisans, and royal treasurers while squeezing rural villeins.",
-            "<span class=\"para-ref\">[5.2]</span> Culturally, nothing showed this divide more clearly than <strong>language</strong>. Royal courts, baronial halls, and law courts spoke Anglo-Norman French; Church monks and treasury scribes abandoned Old English in favour of Latin. Meanwhile, over ninety per cent of people kept speaking Old English. Thus peasants tended \"cows\" and \"sheep\" in fields while barons dined on \"beef\" and \"mutton\" indoors."
+            "<p><span class=\"para-ref\">[5.1]</span> Across <strong>Anglo-Saxon and Norman society</strong>, conquest left deep <strong>Social and economic consequences</strong>. Silver taxes flowed steadily abroad toward Norman wars and Channel trade. Wool sales and stone sites enriched town burgesses, French craftsmen, and royal clerks while loading heavier fees onto village peasants.</p>",
+            "<p><span class=\"para-ref\">[5.2]</span> Nothing showed that gap clearer than <strong>language</strong>. Royal halls and law courts spoke Anglo-Norman French, while monks and treasury clerks dropped Old English for Latin. Over ninety percent of ordinary folk still spoke Old English. Peasants kept \"cows\" and \"sheep\" outside while barons ate \"beef\" and \"mutton\" indoors.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Across <strong>Anglo-Saxon and Norman society</strong>, conquest produced lasting <strong>Social and economic consequences</strong>. Economically, England’s silver flowed toward Normandy’s wars and continental trade. Meanwhile, booming wool exports and stone building enriched port burgesses, French artisans, and royal treasurers while squeezing rural villeins.</p>\n<p><span class=\"para-ref\">[5.2]</span> Culturally, nothing showed this divide more clearly than <strong>language</strong>. Royal courts, baronial halls, and law courts spoke Anglo-Norman French; Church monks and treasury scribes abandoned Old English in favour of Latin. Meanwhile, over ninety per cent of people kept speaking Old English. Thus peasants tended \"cows\" and \"sheep\" in fields while barons dined on \"beef\" and \"mutton\" indoors.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Across <strong>Anglo-Saxon and Norman society</strong>, conquest left deep <strong>Social and economic consequences</strong>. Silver taxes flowed steadily abroad toward Norman wars and Channel trade. Wool sales and stone sites enriched town burgesses, French craftsmen, and royal clerks while loading heavier fees onto village peasants.</p><p><span class=\"para-ref\">[5.2]</span> Nothing showed that gap clearer than <strong>language</strong>. Royal halls and law courts spoke Anglo-Norman French, while monks and treasury clerks dropped Old English for Latin. Over ninety percent of ordinary folk still spoke Old English. Peasants kept \"cows\" and \"sheep\" outside while barons ate \"beef\" and \"mutton\" indoors.</p>",
           "image": "/images/aqa_norman_england/l08_fuller_brooch.jpg",
           "image_alt": "Circular hammered Anglo-Saxon silver brooch inlaid with black niello depicting the five senses",
           "caption": "Anglo-Saxon silver Fuller Brooch, symbolising the skilled native craftsmanship and cultural heritage that endured beneath French-speaking lords (CC BY-SA 3.0).",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Across <strong>Anglo-Saxon and Norman society</strong>, conquest produced lasting <strong>Social and economic consequences</strong>. Economically, England’s silver flowed toward Normandy’s wars and continental trade. Meanwhile, booming wool exports and stone building enriched port burgesses, French artisans, and royal treasurers while squeezing rural villeins.</p>\n<p><span class=\"para-ref\">[5.2]</span> Culturally, nothing showed this divide more clearly than <strong>language</strong>. Royal courts, baronial halls, and law courts spoke Anglo-Norman French; Church monks and treasury scribes abandoned Old English in favour of Latin. Meanwhile, over ninety per cent of people kept speaking Old English. Thus peasants tended \"cows\" and \"sheep\" in fields while barons dined on \"beef\" and \"mutton\" indoors.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Across <strong>Anglo-Saxon and Norman society</strong>, conquest left deep <strong>Social and economic consequences</strong>. Silver taxes flowed steadily abroad toward Norman wars and Channel trade. Wool sales and stone sites enriched town burgesses, French craftsmen, and royal clerks while loading heavier fees onto village peasants.</p><p><span class=\"para-ref\">[5.2]</span> Nothing showed that gap clearer than <strong>language</strong>. Royal halls and law courts spoke Anglo-Norman French, while monks and treasury clerks dropped Old English for Latin. Over ninety percent of ordinary folk still spoke Old English. Peasants kept \"cows\" and \"sheep\" outside while barons ate \"beef\" and \"mutton\" indoors.</p>"
         }
       ],
       "workbook_stages": [
@@ -10002,7 +10009,7 @@ const unitData = {
           "level_4": "Monumental stone buildings—from the White Tower and great cathedrals to merchant stone townhouses like Lincoln’s—transformed timber towns, financed partly by Jewish merchants whom William I invited from Rouen to provide credit.",
           "step": 4,
           "heading": "How did Norman stone buildings and Jewish settlers change English towns?",
-          "prose_hash": "a7909ccc11"
+          "prose_hash": "83cfd75da4"
         },
         {
           "stage": 5,
@@ -10018,7 +10025,7 @@ const unitData = {
           "level_4": "Wide Social and economic consequences split Anglo-Saxon and Norman society by language and law: rulers spoke Anglo-Norman French (giving royal/food words like \"beef\", \"crown\", and \"justice\") and wrote in Latin, while ordinary folk spoke Old English.",
           "step": 5,
           "heading": "What social and economic consequences reshaped language and society?",
-          "prose_hash": "c0ae3f6eb6"
+          "prose_hash": "f35dee08c9"
         }
       ],
       "causal_domino_spine": {
@@ -10077,7 +10084,7 @@ const unitData = {
             "connective": "Transformed wooden English townscapes with monumental stone skylines and European credit networks.",
             "question": "How did Norman stone buildings and Jewish settlers change English towns?",
             "step": 4,
-            "prose_hash": "a7909ccc11"
+            "prose_hash": "83cfd75da4"
           },
           {
             "stage": 5,
@@ -10089,7 +10096,7 @@ const unitData = {
             "connective": "Revealed how conquest reshaped culture and daily speech into the divided roots of modern English.",
             "question": "What social and economic consequences reshaped language and society?",
             "step": 5,
-            "prose_hash": "c0ae3f6eb6"
+            "prose_hash": "f35dee08c9"
           }
         ]
       },
@@ -11124,7 +11131,8 @@ const unitData = {
             "summary": "New French quarters and Rouen Jewish financiers scaled up urban commerce."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_9",
@@ -11201,10 +11209,10 @@ const unitData = {
           "date": "1070–1089",
           "question": "What abuses did Archbishop Lanfranc attack through his Church reforms?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> To lead renewal, William summoned brilliant Italian scholar <strong>Archbishop Lanfranc</strong> from Caen’s abbey in 1070. Famous across Europe for sharp legal logic, Lanfranc launched sweeping <strong>Church reforms</strong>. He banned simony, pluralism, and nepotism outright, insisting bishops live cleanly inside their dioceses rather than treating cathedrals like family cash chests.",
-            "<span class=\"para-ref\">[3.2]</span> Just as boldly, Lanfranc championed strict <strong>clerical celibacy</strong> so priests devoted all care to God instead of raising heirs on parish land. Knowing hundreds of English village priests were already married, he struck a wise compromise in 1076. Existing rural married priests kept their wives for life, yet no future priest or cathedral canon could wed."
+            "<p><span class=\"para-ref\">[3.1]</span> To lead renewal, William brought bright scholar <strong>Archbishop Lanfranc</strong> from Caen in 1070. Famed across Europe for clear law, Lanfranc drove deep <strong>Church reforms</strong>. He banned simony, pluralism, and nepotism flat out. Bishops had to live cleanly inside their sees rather than run cathedrals like private family purses.</p>",
+            "<p><span class=\"para-ref\">[3.2]</span> Lanfranc also pushed strict <strong>clerical celibacy</strong> so priests gave full service to God rather than raising heirs on church glebe land. Knowing hundreds of village priests already had wives, he struck a smart deal in 1076. Current married rural priests kept wives for life, yet no future priest could marry.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[3.1]</span> To lead renewal, William summoned brilliant Italian scholar <strong>Archbishop Lanfranc</strong> from Caen’s abbey in 1070. Famous across Europe for sharp legal logic, Lanfranc launched sweeping <strong>Church reforms</strong>. He banned simony, pluralism, and nepotism outright, insisting bishops live cleanly inside their dioceses rather than treating cathedrals like family cash chests.</p>\n<p><span class=\"para-ref\">[3.2]</span> Just as boldly, Lanfranc championed strict <strong>clerical celibacy</strong> so priests devoted all care to God instead of raising heirs on parish land. Knowing hundreds of English village priests were already married, he struck a wise compromise in 1076. Existing rural married priests kept their wives for life, yet no future priest or cathedral canon could wed.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> To lead renewal, William brought bright scholar <strong>Archbishop Lanfranc</strong> from Caen in 1070. Famed across Europe for clear law, Lanfranc drove deep <strong>Church reforms</strong>. He banned simony, pluralism, and nepotism flat out. Bishops had to live cleanly inside their sees rather than run cathedrals like private family purses.</p><p><span class=\"para-ref\">[3.2]</span> Lanfranc also pushed strict <strong>clerical celibacy</strong> so priests gave full service to God rather than raising heirs on church glebe land. Knowing hundreds of village priests already had wives, he struck a smart deal in 1076. Current married rural priests kept wives for life, yet no future priest could marry.</p>",
           "concept_widget": {
             "cards": [
               {
@@ -11233,9 +11241,9 @@ const unitData = {
             "eyebrow": "Lanfranc’s Church Blueprint (1070–89)",
             "title": "Four Pillars of Archbishop Lanfranc’s English Church Reforms",
             "placement": "post_stage_5",
-            "prose_hash": "27f82e19e348"
+            "prose_hash": "bc37deb619ac"
           },
-          "content": "<p><span class=\"para-ref\">[3.1]</span> To lead renewal, William summoned brilliant Italian scholar <strong>Archbishop Lanfranc</strong> from Caen’s abbey in 1070. Famous across Europe for sharp legal logic, Lanfranc launched sweeping <strong>Church reforms</strong>. He banned simony, pluralism, and nepotism outright, insisting bishops live cleanly inside their dioceses rather than treating cathedrals like family cash chests.</p>\n<p><span class=\"para-ref\">[3.2]</span> Just as boldly, Lanfranc championed strict <strong>clerical celibacy</strong> so priests devoted all care to God instead of raising heirs on parish land. Knowing hundreds of English village priests were already married, he struck a wise compromise in 1076. Existing rural married priests kept their wives for life, yet no future priest or cathedral canon could wed.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> To lead renewal, William brought bright scholar <strong>Archbishop Lanfranc</strong> from Caen in 1070. Famed across Europe for clear law, Lanfranc drove deep <strong>Church reforms</strong>. He banned simony, pluralism, and nepotism flat out. Bishops had to live cleanly inside their sees rather than run cathedrals like private family purses.</p><p><span class=\"para-ref\">[3.2]</span> Lanfranc also pushed strict <strong>clerical celibacy</strong> so priests gave full service to God rather than raising heirs on church glebe land. Knowing hundreds of village priests already had wives, he struck a smart deal in 1076. Current married rural priests kept wives for life, yet no future priest could marry.</p>"
         },
         {
           "block": 4,
@@ -11246,14 +11254,14 @@ const unitData = {
           "date": "1072–1076",
           "question": "Why were councils, synods, and separate Church courts important reforms?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> Before 1066, English bishops seldom met together and sat beside earls inside ordinary shire courts. Lanfranc changed Church governance permanently by holding frequent national <strong>councils and synods</strong>. These assemblies of bishops and abbots issued binding rules on liturgy, clergy conduct, and fasting across every English diocese.",
-            "<span class=\"para-ref\">[4.2]</span> Equally historic, William’s 1072–76 decree removed spiritual cases from sheriffs into separate <strong>Church courts</strong> ruled by Roman Canon Law. Priests accused of crimes answered now to bishops and new archdeacons rather than local hundred courts, alongside layfolk charged with adultery, perjury, heresy, or disputed wills. This boosted Church independence while planting future crown disputes."
+            "<p><span class=\"para-ref\">[4.1]</span> Before 1066, English bishops met rarely and sat beside earls in ordinary shire courts. Lanfranc changed rule for good by calling regular national <strong>councils and synods</strong>. These meetings of bishops and abbots laid clear rules on liturgy, clergy conduct, and fasting across every diocese.</p>",
+            "<p><span class=\"para-ref\">[4.2]</span> Equally key, William’s 1072–76 order moved clergy cases off sheriffs’ benches into separate <strong>Church courts</strong> using Canon Law. Accused priests answered bishops and new archdeacons rather than local courts, alongside layfolk facing will, perjury, or heresy charges. That grew Church freedom while planting future crown rows.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Before 1066, English bishops seldom met together and sat beside earls inside ordinary shire courts. Lanfranc changed Church governance permanently by holding frequent national <strong>councils and synods</strong>. These assemblies of bishops and abbots issued binding rules on liturgy, clergy conduct, and fasting across every English diocese.</p>\n<p><span class=\"para-ref\">[4.2]</span> Equally historic, William’s 1072–76 decree removed spiritual cases from sheriffs into separate <strong>Church courts</strong> ruled by Roman Canon Law. Priests accused of crimes answered now to bishops and new archdeacons rather than local hundred courts, alongside layfolk charged with adultery, perjury, heresy, or disputed wills. This boosted Church independence while planting future crown disputes.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Before 1066, English bishops met rarely and sat beside earls in ordinary shire courts. Lanfranc changed rule for good by calling regular national <strong>councils and synods</strong>. These meetings of bishops and abbots laid clear rules on liturgy, clergy conduct, and fasting across every diocese.</p><p><span class=\"para-ref\">[4.2]</span> Equally key, William’s 1072–76 order moved clergy cases off sheriffs’ benches into separate <strong>Church courts</strong> using Canon Law. Accused priests answered bishops and new archdeacons rather than local courts, alongside layfolk facing will, perjury, or heresy charges. That grew Church freedom while planting future crown rows.</p>",
           "image": "/images/aqa_norman_england/l09_bayeux_odo_blessing.jpg",
           "image_alt": "Bayeux Tapestry Scene 43 showing tonsured Bishop Odo blessing Duke William’s table at Pevensey",
           "caption": "Bayeux Tapestry Scene 43: Tonsured Bishop Odo blessing Duke William’s feast—highlighting how Norman prelates fused Church leadership with royal governance (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Before 1066, English bishops seldom met together and sat beside earls inside ordinary shire courts. Lanfranc changed Church governance permanently by holding frequent national <strong>councils and synods</strong>. These assemblies of bishops and abbots issued binding rules on liturgy, clergy conduct, and fasting across every English diocese.</p>\n<p><span class=\"para-ref\">[4.2]</span> Equally historic, William’s 1072–76 decree removed spiritual cases from sheriffs into separate <strong>Church courts</strong> ruled by Roman Canon Law. Priests accused of crimes answered now to bishops and new archdeacons rather than local hundred courts, alongside layfolk charged with adultery, perjury, heresy, or disputed wills. This boosted Church independence while planting future crown disputes.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Before 1066, English bishops met rarely and sat beside earls in ordinary shire courts. Lanfranc changed rule for good by calling regular national <strong>councils and synods</strong>. These meetings of bishops and abbots laid clear rules on liturgy, clergy conduct, and fasting across every diocese.</p><p><span class=\"para-ref\">[4.2]</span> Equally key, William’s 1072–76 order moved clergy cases off sheriffs’ benches into separate <strong>Church courts</strong> using Canon Law. Accused priests answered bishops and new archdeacons rather than local courts, alongside layfolk facing will, perjury, or heresy charges. That grew Church freedom while planting future crown rows.</p>"
         },
         {
           "block": 5,
@@ -11321,7 +11329,7 @@ const unitData = {
           "level_4": "Appointed in 1070, Archbishop Lanfranc led sweeping Church reforms banning simony, pluralism, and nepotism, enforcing strict clerical celibacy so priests could not marry, and reorganising Church courts and councils.",
           "step": 3,
           "heading": "What abuses did Archbishop Lanfranc attack through his Church reforms?",
-          "prose_hash": "bc004e2c28"
+          "prose_hash": "c2786eacb6"
         },
         {
           "stage": 4,
@@ -11337,7 +11345,7 @@ const unitData = {
           "level_4": "Regular national councils and synods enforced uniform reform rules across England, while separate Church courts removed clergy and moral offences (adultery, blasphemy, wills) from secular shire courts into Canon Law.",
           "step": 4,
           "heading": "Why were councils, synods, and separate Church courts important reforms?",
-          "prose_hash": "4989beeb1c"
+          "prose_hash": "498788be52"
         },
         {
           "stage": 5,
@@ -11400,7 +11408,7 @@ const unitData = {
             "connective": "Aligned England cleanly with European Church standards while cementing loyal discipline across every parish.",
             "question": "What abuses did Archbishop Lanfranc attack through his Church reforms?",
             "step": 3,
-            "prose_hash": "bc004e2c28"
+            "prose_hash": "c2786eacb6"
           },
           {
             "stage": 4,
@@ -11412,7 +11420,7 @@ const unitData = {
             "connective": "Gave England’s Church uniform discipline and independent law courts supervised from Canterbury.",
             "question": "Why were councils, synods, and separate Church courts important reforms?",
             "step": 4,
-            "prose_hash": "4989beeb1c"
+            "prose_hash": "498788be52"
           },
           {
             "stage": 5,
@@ -11781,13 +11789,13 @@ const unitData = {
           "q": "Why did Church reformers insist strictly on clerical celibacy?",
           "question": "Why did Church reformers insist strictly on clerical celibacy?",
           "options": [
-            "So priests devoted themselves fully to God without passing church land to heirs",
+            "So priests gave full service to God rather than raising heirs on church land",
             "To shrink English towns",
             "To raise Danegeld faster",
             "Because castles banned families"
           ],
-          "a": "So priests devoted themselves fully to God without passing church land to heirs",
-          "answer": "So priests devoted themselves fully to God without passing church land to heirs",
+          "a": "So priests gave full service to God rather than raising heirs on church land",
+          "answer": "So priests gave full service to God rather than raising heirs on church land",
           "explanation": "Unmarried clergy protected Church estates from becoming private family inheritance."
         },
         {
@@ -11801,13 +11809,13 @@ const unitData = {
           "question": "How did Lanfranc enforce moral discipline without provoking rebellion among married English parish priests?",
           "q": "How did Lanfranc enforce moral discipline without provoking rebellion among married English parish priests?",
           "options": [
-            "Assemblies issued binding conduct rules and enforced future clerical celibacy by wise compromise",
+            "Councils banned abuses while letting married rural priests keep current wives for life",
             "Lanfranc expelled every married village priest immediately and replaced them with Italian novices",
             "Bishops allowed future cathedral canons to pass parish lands freely to their eldest sons",
             "Sheriffs fined unmarried rural priests inside shire courts until diocesan synods intervened"
           ],
-          "answer": "Assemblies issued binding conduct rules and enforced future clerical celibacy by wise compromise",
-          "a": "Assemblies issued binding conduct rules and enforced future clerical celibacy by wise compromise",
+          "answer": "Councils banned abuses while letting married rural priests keep current wives for life",
+          "a": "Councils banned abuses while letting married rural priests keep current wives for life",
           "explanation": "By grandfathering existing rural wives while banning new marriages, Lanfranc achieved lasting reform peacefully."
         },
         {
@@ -12459,7 +12467,8 @@ const unitData = {
             "summary": "Moved cathedrals into boroughs and bound York under Canterbury."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_10",
@@ -12500,14 +12509,14 @@ const unitData = {
           "date": "1066–c1100",
           "question": "Why did the Church hold such huge wealth and political power under Norman rule?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> Studying the <strong>wealth</strong> and role of the Church reveals why Norman kings guarded bishoprics so jealously. According to the 1086 Domesday Book, monasteries and bishops owned roughly twenty-six per cent of England’s land—more than the king’s own private estates. Every parish villager also paid compulsory annual tithes (a tenth of all crops and livestock) plus burial and feast dues.",
-            "<span class=\"para-ref\">[1.2]</span> Because Norman bishops held vast fiefs directly from the Crown as tenants-in-chief, they performed huge political roles. Bishops like Lanfranc, Odo of Bayeux, and Durham’s Prince-Bishop served as regents, judges, royal chancellors, and castle builders. Supplying hundreds of knights made Church loyalty essential to stable <strong>Norman rule</strong>."
+            "<p><span class=\"para-ref\">[1.1]</span> Checking the Church’s <strong>wealth</strong> shows why Norman kings watched every bishop’s chair closely. In the 1086 Domesday Book, monasteries and bishops owned roughly twenty-six percent of English land, more than the king’s private manors. Every villager also paid yearly tithes of a tenth of all grain and stock.</p>",
+            "<p><span class=\"para-ref\">[1.2]</span> Because Norman bishops held rich fiefs directly from the Crown as tenants-in-chief, they wielded huge political power. Leaders like Lanfranc, Odo of Bayeux, and Durham’s bishop acted as regents, judges, royal chancellors, and castle builders. Supplying hundreds of knights made Church loyalty key to <strong>Norman rule</strong>.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Studying the <strong>wealth</strong> and role of the Church reveals why Norman kings guarded bishoprics so jealously. According to the 1086 Domesday Book, monasteries and bishops owned roughly twenty-six per cent of England’s land—more than the king’s own private estates. Every parish villager also paid compulsory annual tithes (a tenth of all crops and livestock) plus burial and feast dues.</p>\n<p><span class=\"para-ref\">[1.2]</span> Because Norman bishops held vast fiefs directly from the Crown as tenants-in-chief, they performed huge political roles. Bishops like Lanfranc, Odo of Bayeux, and Durham’s Prince-Bishop served as regents, judges, royal chancellors, and castle builders. Supplying hundreds of knights made Church loyalty essential to stable <strong>Norman rule</strong>.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Checking the Church’s <strong>wealth</strong> shows why Norman kings watched every bishop’s chair closely. In the 1086 Domesday Book, monasteries and bishops owned roughly twenty-six percent of English land, more than the king’s private manors. Every villager also paid yearly tithes of a tenth of all grain and stock.</p><p><span class=\"para-ref\">[1.2]</span> Because Norman bishops held rich fiefs directly from the Crown as tenants-in-chief, they wielded huge political power. Leaders like Lanfranc, Odo of Bayeux, and Durham’s bishop acted as regents, judges, royal chancellors, and castle builders. Supplying hundreds of knights made Church loyalty key to <strong>Norman rule</strong>.</p>",
           "image": "/images/aqa_norman_england/l10_winchester_transept.jpg",
           "image_alt": "Massive multi-storey round-arched stone arcade of Winchester Cathedral’s Norman north transept",
           "caption": "Winchester Cathedral’s Norman north transept, paid for by one of England’s wealthiest bishoprics owing sixty royal knights (CC BY-SA 2.0).",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Studying the <strong>wealth</strong> and role of the Church reveals why Norman kings guarded bishoprics so jealously. According to the 1086 Domesday Book, monasteries and bishops owned roughly twenty-six per cent of England’s land—more than the king’s own private estates. Every parish villager also paid compulsory annual tithes (a tenth of all crops and livestock) plus burial and feast dues.</p>\n<p><span class=\"para-ref\">[1.2]</span> Because Norman bishops held vast fiefs directly from the Crown as tenants-in-chief, they performed huge political roles. Bishops like Lanfranc, Odo of Bayeux, and Durham’s Prince-Bishop served as regents, judges, royal chancellors, and castle builders. Supplying hundreds of knights made Church loyalty essential to stable <strong>Norman rule</strong>.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Checking the Church’s <strong>wealth</strong> shows why Norman kings watched every bishop’s chair closely. In the 1086 Domesday Book, monasteries and bishops owned roughly twenty-six percent of English land, more than the king’s private manors. Every villager also paid yearly tithes of a tenth of all grain and stock.</p><p><span class=\"para-ref\">[1.2]</span> Because Norman bishops held rich fiefs directly from the Crown as tenants-in-chief, they wielded huge political power. Leaders like Lanfranc, Odo of Bayeux, and Durham’s bishop acted as regents, judges, royal chancellors, and castle builders. Supplying hundreds of knights made Church loyalty key to <strong>Norman rule</strong>.</p>"
         },
         {
           "block": 2,
@@ -12518,14 +12527,14 @@ const unitData = {
           "date": "1070–c1100",
           "question": "Why did Normans launch massive cathedral-building programmes across England?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Between 1070 and c1100, England witnessed one of Europe’s fastest <strong>cathedral-building programmes</strong>. Newly appointed Norman bishops disliked smaller, darker Anglo-Saxon stone minsters. They swept away old churches at Canterbury, Winchester, Ely, Lincoln, Norwich, Peterborough, and Durham—replacing almost every English cathedral within one generation.",
-            "<span class=\"para-ref\">[2.2]</span> Raising these towering giants beside royal castles at Lincoln, Norwich, and Durham served both faith and conquest. Financed by rich English farmland and imported Barnack or Caen limestone, soaring bell towers announced God’s glory. They dwarfed wooden English cottages below, reminding townsfolk that heaven and stone architecture now spoke Norman."
+            "<p><span class=\"para-ref\">[2.1]</span> From 1070 to c1100, England saw one of Europe’s fastest <strong>cathedral-building programmes</strong>. New Norman bishops disliked darker, smaller Saxon minsters. They tore down old churches at Canterbury, Winchester, Ely, Lincoln, Norwich, Peterborough, and Durham, rebuilding nearly every major cathedral within one lifetime.</p>",
+            "<p><span class=\"para-ref\">[2.2]</span> Raising giant churches next to castles at Lincoln, Norwich, and Durham paired faith with rule. Paid by rich English estates and fine Barnack or Caen limestone, soaring bell towers stood high above timber Saxon huts, showing townsfolk heaven and stone spoke Norman now.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Between 1070 and c1100, England witnessed one of Europe’s fastest <strong>cathedral-building programmes</strong>. Newly appointed Norman bishops disliked smaller, darker Anglo-Saxon stone minsters. They swept away old churches at Canterbury, Winchester, Ely, Lincoln, Norwich, Peterborough, and Durham—replacing almost every English cathedral within one generation.</p>\n<p><span class=\"para-ref\">[2.2]</span> Raising these towering giants beside royal castles at Lincoln, Norwich, and Durham served both faith and conquest. Financed by rich English farmland and imported Barnack or Caen limestone, soaring bell towers announced God’s glory. They dwarfed wooden English cottages below, reminding townsfolk that heaven and stone architecture now spoke Norman.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> From 1070 to c1100, England saw one of Europe’s fastest <strong>cathedral-building programmes</strong>. New Norman bishops disliked darker, smaller Saxon minsters. They tore down old churches at Canterbury, Winchester, Ely, Lincoln, Norwich, Peterborough, and Durham, rebuilding nearly every major cathedral within one lifetime.</p><p><span class=\"para-ref\">[2.2]</span> Raising giant churches next to castles at Lincoln, Norwich, and Durham paired faith with rule. Paid by rich English estates and fine Barnack or Caen limestone, soaring bell towers stood high above timber Saxon huts, showing townsfolk heaven and stone spoke Norman now.</p>",
           "image": "/images/aqa_norman_england/l10_ely_norman_towers.jpg",
           "image_alt": "West front stone towers of Ely Cathedral towering above trees in Cambridgeshire",
           "caption": "Monumental stone western towers of Ely Cathedral, begun in the 1080s straight above the Fens where Hereward had defied Norman power (CC BY-SA 2.0).",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Between 1070 and c1100, England witnessed one of Europe’s fastest <strong>cathedral-building programmes</strong>. Newly appointed Norman bishops disliked smaller, darker Anglo-Saxon stone minsters. They swept away old churches at Canterbury, Winchester, Ely, Lincoln, Norwich, Peterborough, and Durham—replacing almost every English cathedral within one generation.</p>\n<p><span class=\"para-ref\">[2.2]</span> Raising these towering giants beside royal castles at Lincoln, Norwich, and Durham served both faith and conquest. Financed by rich English farmland and imported Barnack or Caen limestone, soaring bell towers announced God’s glory. They dwarfed wooden English cottages below, reminding townsfolk that heaven and stone architecture now spoke Norman.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> From 1070 to c1100, England saw one of Europe’s fastest <strong>cathedral-building programmes</strong>. New Norman bishops disliked darker, smaller Saxon minsters. They tore down old churches at Canterbury, Winchester, Ely, Lincoln, Norwich, Peterborough, and Durham, rebuilding nearly every major cathedral within one lifetime.</p><p><span class=\"para-ref\">[2.2]</span> Raising giant churches next to castles at Lincoln, Norwich, and Durham paired faith with rule. Paid by rich English estates and fine Barnack or Caen limestone, soaring bell towers stood high above timber Saxon huts, showing townsfolk heaven and stone spoke Norman now.</p>"
         },
         {
           "block": 3,
@@ -12536,14 +12545,14 @@ const unitData = {
           "date": "1070–c1100",
           "question": "What were the key physical features of Norman Romanesque architecture?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> Norman masons built in continental <strong>Romanesque architecture</strong>, inspired by Roman arches and Normandy’s great Abbey of Saint-Étienne at Caen. Rather than pointed Gothic spires, Romanesque buildings featured massive stone walls pierced by narrow windows. Clean symmetrical three-storey interiors displayed unmistakable rounded semicircular arches towering row upon row.",
-            "<span class=\"para-ref\">[3.2]</span> Inside naves like Durham and Peterborough, enormous cylindrical piers supported heavy stone galleries and vaulted ceilings—Durham’s 1093 stone rib vault became an engineering marvel across Europe. Outside, deep stepped stone doorways glowed with geometric zigzags (chevron), diamond patterns, and carved beasts reminding illiterate villagers of heaven, judgement, and Norman might."
+            "<p><span class=\"para-ref\">[3.1]</span> Norman masons built in continental <strong>Romanesque architecture</strong> copied from Roman ruins and Normandy’s Abbey at Caen. Instead of pointed Gothic spires, Romanesque churches held thick stone walls with slim round windows. Crisp three-storey bays lined up heavy rounded semicircular arches row upon row.</p>",
+            "<p><span class=\"para-ref\">[3.2]</span> Inside naves at Durham and Peterborough, huge drum piers held stone galleries and vaulted roofs. Durham’s 1093 stone rib vault stood as a marvel of European skill. Outside, deep doorways glowed with carved zigzag chevrons, diamonds, and beasts teaching unlettered villagers of judgement and Norman might.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Norman masons built in continental <strong>Romanesque architecture</strong>, inspired by Roman arches and Normandy’s great Abbey of Saint-Étienne at Caen. Rather than pointed Gothic spires, Romanesque buildings featured massive stone walls pierced by narrow windows. Clean symmetrical three-storey interiors displayed unmistakable rounded semicircular arches towering row upon row.</p>\n<p><span class=\"para-ref\">[3.2]</span> Inside naves like Durham and Peterborough, enormous cylindrical piers supported heavy stone galleries and vaulted ceilings—Durham’s 1093 stone rib vault became an engineering marvel across Europe. Outside, deep stepped stone doorways glowed with geometric zigzags (chevron), diamond patterns, and carved beasts reminding illiterate villagers of heaven, judgement, and Norman might.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Norman masons built in continental <strong>Romanesque architecture</strong> copied from Roman ruins and Normandy’s Abbey at Caen. Instead of pointed Gothic spires, Romanesque churches held thick stone walls with slim round windows. Crisp three-storey bays lined up heavy rounded semicircular arches row upon row.</p><p><span class=\"para-ref\">[3.2]</span> Inside naves at Durham and Peterborough, huge drum piers held stone galleries and vaulted roofs. Durham’s 1093 stone rib vault stood as a marvel of European skill. Outside, deep doorways glowed with carved zigzag chevrons, diamonds, and beasts teaching unlettered villagers of judgement and Norman might.</p>",
           "image": "/images/aqa_norman_england/l10_peterborough_cathedral_nave.jpg",
           "image_alt": "Interior view of Peterborough Cathedral showing three tiers of massive round Romanesque stone arches and thick piers",
           "caption": "Three-tiered Romanesque stone arcade inside Peterborough Cathedral, illustrating massive semicircular arches, thick piers, and symmetry (CC0).",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Norman masons built in continental <strong>Romanesque architecture</strong>, inspired by Roman arches and Normandy’s great Abbey of Saint-Étienne at Caen. Rather than pointed Gothic spires, Romanesque buildings featured massive stone walls pierced by narrow windows. Clean symmetrical three-storey interiors displayed unmistakable rounded semicircular arches towering row upon row.</p>\n<p><span class=\"para-ref\">[3.2]</span> Inside naves like Durham and Peterborough, enormous cylindrical piers supported heavy stone galleries and vaulted ceilings—Durham’s 1093 stone rib vault became an engineering marvel across Europe. Outside, deep stepped stone doorways glowed with geometric zigzags (chevron), diamond patterns, and carved beasts reminding illiterate villagers of heaven, judgement, and Norman might.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Norman masons built in continental <strong>Romanesque architecture</strong> copied from Roman ruins and Normandy’s Abbey at Caen. Instead of pointed Gothic spires, Romanesque churches held thick stone walls with slim round windows. Crisp three-storey bays lined up heavy rounded semicircular arches row upon row.</p><p><span class=\"para-ref\">[3.2]</span> Inside naves at Durham and Peterborough, huge drum piers held stone galleries and vaulted roofs. Durham’s 1093 stone rib vault stood as a marvel of European skill. Outside, deep doorways glowed with carved zigzag chevrons, diamonds, and beasts teaching unlettered villagers of judgement and Norman might.</p>"
         },
         {
           "block": 4,
@@ -12554,10 +12563,10 @@ const unitData = {
           "date": "1070–c1100",
           "question": "How did diocesan administration and parish priests operate under Norman rule?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> Keeping order across huge English sees required tighter <strong>diocesan administration</strong> under <strong>Norman rule</strong>. Following Lanfranc’s reforms, every bishop split his diocese into regional archdeaconries supervised by trusted Norman archdeacons, subdivided further into smaller rural deaneries. Archdeacons toured parishes yearly inspecting altars, books, clerical behaviour, and Church court fines.",
-            "<span class=\"para-ref\">[4.2]</span> At ground level, village <strong>parish priests</strong> worked in the everyday world as <strong>secular clergy</strong>, unlike monks living by abbey vows as <strong>regular clergy</strong>. Appointed by the local manor lord and paid humbly from glebe strips and tithes, most remained native-born Englishmen sharing peasant hardships. Over two thousand village churches gained sturdy stone chancels and carved doorways."
+            "<p><span class=\"para-ref\">[4.1]</span> Running wide English sees called for tighter <strong>diocesan administration</strong> under <strong>Norman rule</strong>. Under Lanfranc’s plan, each bishop split his see into regional archdeaconries watched by loyal archdeacons, split down again into rural deaneries. Archdeacons rode parish rounds yearly to check altars, Latin books, priest conduct, and fines.</p>",
+            "<p><span class=\"para-ref\">[4.2]</span> On manor ground, village <strong>parish priests</strong> lived inside the world as <strong>secular clergy</strong>, unlike monks bound by vows as <strong>regular clergy</strong>. Picked by manor lords and paid modestly from glebe strips and tithes, most stayed native Englishmen sharing peasant life while over two thousand village churches gained stone chancels.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Keeping order across huge English sees required tighter <strong>diocesan administration</strong> under <strong>Norman rule</strong>. Following Lanfranc’s reforms, every bishop split his diocese into regional archdeaconries supervised by trusted Norman archdeacons, subdivided further into smaller rural deaneries. Archdeacons toured parishes yearly inspecting altars, books, clerical behaviour, and Church court fines.</p>\n<p><span class=\"para-ref\">[4.2]</span> At ground level, village <strong>parish priests</strong> worked in the everyday world as <strong>secular clergy</strong>, unlike monks living by abbey vows as <strong>regular clergy</strong>. Appointed by the local manor lord and paid humbly from glebe strips and tithes, most remained native-born Englishmen sharing peasant hardships. Over two thousand village churches gained sturdy stone chancels and carved doorways.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Running wide English sees called for tighter <strong>diocesan administration</strong> under <strong>Norman rule</strong>. Under Lanfranc’s plan, each bishop split his see into regional archdeaconries watched by loyal archdeacons, split down again into rural deaneries. Archdeacons rode parish rounds yearly to check altars, Latin books, priest conduct, and fines.</p><p><span class=\"para-ref\">[4.2]</span> On manor ground, village <strong>parish priests</strong> lived inside the world as <strong>secular clergy</strong>, unlike monks bound by vows as <strong>regular clergy</strong>. Picked by manor lords and paid modestly from glebe strips and tithes, most stayed native Englishmen sharing peasant life while over two thousand village churches gained stone chancels.</p>",
           "concept_widget": {
             "discussion_prompt": "Why did Norman kings leave humble English priests inside stone-rebuilt village churches while replacing almost every bishop?",
             "right_flow": "Tithes & court fines upward",
@@ -12592,9 +12601,9 @@ const unitData = {
             ],
             "title": "How Norman Diocesan Administration Linked Cathedrals to Village Parishes",
             "placement": "stage",
-            "prose_hash": "d36fdacf6e30"
+            "prose_hash": "c4689160bfe7"
           },
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Keeping order across huge English sees required tighter <strong>diocesan administration</strong> under <strong>Norman rule</strong>. Following Lanfranc’s reforms, every bishop split his diocese into regional archdeaconries supervised by trusted Norman archdeacons, subdivided further into smaller rural deaneries. Archdeacons toured parishes yearly inspecting altars, books, clerical behaviour, and Church court fines.</p>\n<p><span class=\"para-ref\">[4.2]</span> At ground level, village <strong>parish priests</strong> worked in the everyday world as <strong>secular clergy</strong>, unlike monks living by abbey vows as <strong>regular clergy</strong>. Appointed by the local manor lord and paid humbly from glebe strips and tithes, most remained native-born Englishmen sharing peasant hardships. Over two thousand village churches gained sturdy stone chancels and carved doorways.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Running wide English sees called for tighter <strong>diocesan administration</strong> under <strong>Norman rule</strong>. Under Lanfranc’s plan, each bishop split his see into regional archdeaconries watched by loyal archdeacons, split down again into rural deaneries. Archdeacons rode parish rounds yearly to check altars, Latin books, priest conduct, and fines.</p><p><span class=\"para-ref\">[4.2]</span> On manor ground, village <strong>parish priests</strong> lived inside the world as <strong>secular clergy</strong>, unlike monks bound by vows as <strong>regular clergy</strong>. Picked by manor lords and paid modestly from glebe strips and tithes, most stayed native Englishmen sharing peasant life while over two thousand village churches gained stone chancels.</p>"
         },
         {
           "block": 5,
@@ -12605,14 +12614,14 @@ const unitData = {
           "date": "1070–c1100",
           "question": "How did education change under Norman rule?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> Sweeping <strong>changes in education</strong> accompanied the cathedral boom. Before 1066, English monasteries had produced fine Old English prose and poetry alongside Latin. Under Norman bishops trained in European hubs like Bec and Paris, Old English teaching faded rapidly in favour of international Latin grammar, rhetoric, and Canon Law.",
-            "<span class=\"para-ref\">[5.2]</span> Gifted continental masters expanded cathedral schools at Canterbury, York, Lincoln, Winchester, and Exeter alongside grammar schools inside booming boroughs. They taught male novices, priests’ sons, and bright town boys while aristocratic girls learned privately in nunneries or castles. These schools supplied literate clerks for royal writs, Domesday audits, and Church courts."
+            "<p><span class=\"para-ref\">[5.1]</span> Sweeping <strong>changes in education</strong> grew beside the cathedral boom. Before 1066, English abbeys wrote fine Old English prose and verse beside Latin. Under Norman bishops trained in French hubs like Bec and Paris, Old English faded fast before international Latin grammar, speech, and Canon Law.</p>",
+            "<p><span class=\"para-ref\">[5.2]</span> Continental masters built cathedral schools at Canterbury, York, Lincoln, Winchester, and Exeter plus town grammar schools. They trained young novices, priests’ sons, and bright town boys while noble girls learned privately in nunneries or castles. Those schools turned out literate clerks for writs, Domesday counts, and courts.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Sweeping <strong>changes in education</strong> accompanied the cathedral boom. Before 1066, English monasteries had produced fine Old English prose and poetry alongside Latin. Under Norman bishops trained in European hubs like Bec and Paris, Old English teaching faded rapidly in favour of international Latin grammar, rhetoric, and Canon Law.</p>\n<p><span class=\"para-ref\">[5.2]</span> Gifted continental masters expanded cathedral schools at Canterbury, York, Lincoln, Winchester, and Exeter alongside grammar schools inside booming boroughs. They taught male novices, priests’ sons, and bright town boys while aristocratic girls learned privately in nunneries or castles. These schools supplied literate clerks for royal writs, Domesday audits, and Church courts.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Sweeping <strong>changes in education</strong> grew beside the cathedral boom. Before 1066, English abbeys wrote fine Old English prose and verse beside Latin. Under Norman bishops trained in French hubs like Bec and Paris, Old English faded fast before international Latin grammar, speech, and Canon Law.</p><p><span class=\"para-ref\">[5.2]</span> Continental masters built cathedral schools at Canterbury, York, Lincoln, Winchester, and Exeter plus town grammar schools. They trained young novices, priests’ sons, and bright town boys while noble girls learned privately in nunneries or castles. Those schools turned out literate clerks for writs, Domesday counts, and courts.</p>",
           "image": "/images/aqa_norman_england/l10_portchester_priory.jpg",
           "image_alt": "Romanesque limestone archways and west doorway of twelfth-century St Mary’s Priory church at Portchester",
           "caption": "St Mary’s Romanesque priory church inside Portchester Castle’s walls, combining carved Norman stonework with monastic prayer and learning (CC BY-SA 3.0).",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Sweeping <strong>changes in education</strong> accompanied the cathedral boom. Before 1066, English monasteries had produced fine Old English prose and poetry alongside Latin. Under Norman bishops trained in European hubs like Bec and Paris, Old English teaching faded rapidly in favour of international Latin grammar, rhetoric, and Canon Law.</p>\n<p><span class=\"para-ref\">[5.2]</span> Gifted continental masters expanded cathedral schools at Canterbury, York, Lincoln, Winchester, and Exeter alongside grammar schools inside booming boroughs. They taught male novices, priests’ sons, and bright town boys while aristocratic girls learned privately in nunneries or castles. These schools supplied literate clerks for royal writs, Domesday audits, and Church courts.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Sweeping <strong>changes in education</strong> grew beside the cathedral boom. Before 1066, English abbeys wrote fine Old English prose and verse beside Latin. Under Norman bishops trained in French hubs like Bec and Paris, Old English faded fast before international Latin grammar, speech, and Canon Law.</p><p><span class=\"para-ref\">[5.2]</span> Continental masters built cathedral schools at Canterbury, York, Lincoln, Winchester, and Exeter plus town grammar schools. They trained young novices, priests’ sons, and bright town boys while noble girls learned privately in nunneries or castles. Those schools turned out literate clerks for writs, Domesday counts, and courts.</p>"
         }
       ],
       "workbook_stages": [
@@ -12630,7 +12639,7 @@ const unitData = {
           "level_4": "Controlling roughly a quarter of all English land in Domesday Book plus parish tithes and pious gifts, Norman bishops played a major political role—supplying royal knights, serving as judges and regents, and guarding frontiers like Durham.",
           "step": 1,
           "heading": "Why did the Church hold such huge wealth and political power under Norman rule?",
-          "prose_hash": "589daa3bc1"
+          "prose_hash": "84174f448e"
         },
         {
           "stage": 2,
@@ -12646,7 +12655,7 @@ const unitData = {
           "level_4": "Norman cathedral-building programmes demolished smaller Saxon churches at Canterbury, Winchester, Ely, Durham, and Peterborough to erect giant stone landmarks celebrating God, intimidating English rebels, and showing off Normandy’s wealth.",
           "step": 2,
           "heading": "Why did Normans launch massive cathedral-building programmes across England?",
-          "prose_hash": "2d39fa2e74"
+          "prose_hash": "26b03f3942"
         },
         {
           "stage": 3,
@@ -12662,7 +12671,7 @@ const unitData = {
           "level_4": "Romanesque architecture combined vast cruciform floorplans with thick rubble-core walls, grand rounded semicircular arches, drum-like cylindrical piers, deep recessed doorways carved with chevron zigzags, and bold stone rib vaults at Durham.",
           "step": 3,
           "heading": "What were the key physical features of Norman Romanesque architecture?",
-          "prose_hash": "7577f9a360"
+          "prose_hash": "0c038e6be0"
         },
         {
           "stage": 4,
@@ -12678,7 +12687,7 @@ const unitData = {
           "level_4": "Under Norman rule, diocesan administration tightened as bishops split dioceses into archdeaconries and rural deaneries to inspect parishes, while local parish priests remained mainly poorly paid English-born clergy serving village landowners.",
           "step": 4,
           "heading": "How did diocesan administration and parish priests operate under Norman rule?",
-          "prose_hash": "d36fdacf6e"
+          "prose_hash": "c4689160bf"
         },
         {
           "stage": 5,
@@ -12694,7 +12703,7 @@ const unitData = {
           "level_4": "Education expanded inside urban cathedral and abbey schools led by continental scholars teaching Latin grammar, theology, and logic to train priests and royal clerks, while ending formal Old English school traditions.",
           "step": 5,
           "heading": "How did education change under Norman rule?",
-          "prose_hash": "eb04732ad7"
+          "prose_hash": "991715433b"
         }
       ],
       "causal_domino_spine": {
@@ -12717,7 +12726,7 @@ const unitData = {
             "connective": "Made cathedrals and abbeys indispensable partners in royal government and military defence.",
             "question": "Why did the Church hold such huge wealth and political power under Norman rule?",
             "step": 1,
-            "prose_hash": "589daa3bc1"
+            "prose_hash": "84174f448e"
           },
           {
             "stage": 2,
@@ -12729,7 +12738,7 @@ const unitData = {
             "connective": "Broadcast to every conquered town that Norman God and Norman kingship stood unshakeable forever.",
             "question": "Why did Normans launch massive cathedral-building programmes across England?",
             "step": 2,
-            "prose_hash": "2d39fa2e74"
+            "prose_hash": "26b03f3942"
           },
           {
             "stage": 3,
@@ -12741,7 +12750,7 @@ const unitData = {
             "connective": "Gave English churches an unmistakable heavy, symmetrical grandeur still towering over cities today.",
             "question": "What were the key physical features of Norman Romanesque architecture?",
             "step": 3,
-            "prose_hash": "7577f9a360"
+            "prose_hash": "0c038e6be0"
           },
           {
             "stage": 4,
@@ -12753,7 +12762,7 @@ const unitData = {
             "connective": "Extended Church oversight straight down from cathedral thrones into every village altar and tithe barn.",
             "question": "How did diocesan administration and parish priests operate under Norman rule?",
             "step": 4,
-            "prose_hash": "d36fdacf6e"
+            "prose_hash": "c4689160bf"
           },
           {
             "stage": 5,
@@ -12765,7 +12774,7 @@ const unitData = {
             "connective": "Replaced native Old English literary culture with continental Latin scholarship and church law.",
             "question": "How did education change under Norman rule?",
             "step": 5,
-            "prose_hash": "eb04732ad7"
+            "prose_hash": "991715433b"
           }
         ]
       },
@@ -12948,7 +12957,7 @@ const unitData = {
             "stage": 3,
             "tier": "schema",
             "question": "How did Lanfranc enforce moral discipline without provoking rebellion among married English parish priests?",
-            "answer": "Assemblies issued binding conduct rules and enforced future clerical celibacy by wise compromise",
+            "answer": "Councils banned abuses while letting married rural priests keep current wives for life",
             "explanation": "By grandfathering existing rural wives while banning new marriages, Lanfranc achieved lasting reform peacefully."
           },
           {
@@ -13032,13 +13041,13 @@ const unitData = {
           "q": "What happened to almost every major Anglo-Saxon cathedral between 1070 and c1100?",
           "question": "What happened to almost every major Anglo-Saxon cathedral between 1070 and c1100?",
           "options": [
-            "Swept away and replaced in stone within one generation",
+            "Normans tore down Saxon minsters and rebuilt almost every cathedral in stone",
             "Turned into wooden barracks",
             "Closed permanently by Lanfranc",
             "Sold to Flemish weavers"
           ],
-          "a": "Swept away and replaced in stone within one generation",
-          "answer": "Swept away and replaced in stone within one generation",
+          "a": "Normans tore down Saxon minsters and rebuilt almost every cathedral in stone",
+          "answer": "Normans tore down Saxon minsters and rebuilt almost every cathedral in stone",
           "explanation": "Canterbury, Winchester, Ely, Lincoln, and Durham rose on colossal Norman scales."
         },
         {
@@ -13047,13 +13056,13 @@ const unitData = {
           "q": "Why did Normans build towering new cathedrals right beside castles in cities like Lincoln and Durham?",
           "question": "Why did Normans build towering new cathedrals right beside castles in cities like Lincoln and Durham?",
           "options": [
-            "To project Norman power alongside God’s glory",
+            "To pair Norman rule with towering church power beside royal castles",
             "To save money on wooden fences",
             "Because rural churches held zero stones",
             "To hide royal silver underground"
           ],
-          "a": "To project Norman power alongside God’s glory",
-          "answer": "To project Norman power alongside God’s glory",
+          "a": "To pair Norman rule with towering church power beside royal castles",
+          "answer": "To pair Norman rule with towering church power beside royal castles",
           "explanation": "Castle and cathedral worked as twin monuments of Norman supremacy."
         },
         {
@@ -13122,13 +13131,13 @@ const unitData = {
           "q": "How thick and sturdy were typical Norman Romanesque cathedral walls?",
           "question": "How thick and sturdy were typical Norman Romanesque cathedral walls?",
           "options": [
-            "Massive rubble-core stone walls with narrow windows",
+            "Thick stone walls lined with heavy rounded arches and slim round windows",
             "Thin fragile glass walls",
             "Wattle and daub frames",
             "Brick curtains"
           ],
-          "a": "Massive rubble-core stone walls with narrow windows",
-          "answer": "Massive rubble-core stone walls with narrow windows",
+          "a": "Thick stone walls lined with heavy rounded arches and slim round windows",
+          "answer": "Thick stone walls lined with heavy rounded arches and slim round windows",
           "explanation": "Heavy stone walls carried immense roof weight before Gothic flying buttresses."
         },
         {
@@ -13800,7 +13809,8 @@ const unitData = {
             "summary": "Moving sees into towns let bishops and archdeacons govern closely."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_11",
@@ -13841,14 +13851,14 @@ const unitData = {
           "date": "1073–1087",
           "question": "How did William I manage the Papacy while guarding royal power?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> Under <strong>William I</strong>, <strong>Relations with the Papacy</strong> remained polite yet fiercely guarded. In 1073 assertive reformer Pope Gregory VII launched the Gregorian Reform—demanding popes outrank kings, ending lay appointment of bishops (lay investiture), and freeing the Church completely from royal taxes. In 1080 Gregory even demanded King William kneel as a feudal vassal of Rome.",
-            "<span class=\"para-ref\">[1.2]</span> William answered firmly without sparking war. He promised to pay England’s traditional tax, Peter’s Pence, yet refused homage flatly because past English kings never bowed to Rome. Furthermore, William enforced strict royal customs: no pope could be recognised, no papal letter read, and no English baron excommunicated without royal permission. Gregory yielded silently because William and Lanfranc delivered real moral reform."
+            "<p><span class=\"para-ref\">[1.1]</span> Under <strong>William I</strong>, <strong>Relations with the Papacy</strong> stayed calm yet firmly guarded. In 1073 assertive Pope Gregory VII pushed his Gregorian Reform: popes outranked kings, rulers lost bishop picks, and churches escaped royal tax. In 1080 Gregory demanded King William kneel as Rome’s feudal vassal.</p>",
+            "<p><span class=\"para-ref\">[1.2]</span> William answered firmly without war. He kept paying England’s Peter’s Pence tax, yet refused homage since earlier English kings never knelt to Rome. He enforced clear customs: no pope named, papal letter read, or baron banned without royal word. Gregory gave way because William and Lanfranc delivered reform.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Under <strong>William I</strong>, <strong>Relations with the Papacy</strong> remained polite yet fiercely guarded. In 1073 assertive reformer Pope Gregory VII launched the Gregorian Reform—demanding popes outrank kings, ending lay appointment of bishops (lay investiture), and freeing the Church completely from royal taxes. In 1080 Gregory even demanded King William kneel as a feudal vassal of Rome.</p>\n<p><span class=\"para-ref\">[1.2]</span> William answered firmly without sparking war. He promised to pay England’s traditional tax, Peter’s Pence, yet refused homage flatly because past English kings never bowed to Rome. Furthermore, William enforced strict royal customs: no pope could be recognised, no papal letter read, and no English baron excommunicated without royal permission. Gregory yielded silently because William and Lanfranc delivered real moral reform.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Under <strong>William I</strong>, <strong>Relations with the Papacy</strong> stayed calm yet firmly guarded. In 1073 assertive Pope Gregory VII pushed his Gregorian Reform: popes outranked kings, rulers lost bishop picks, and churches escaped royal tax. In 1080 Gregory demanded King William kneel as Rome’s feudal vassal.</p><p><span class=\"para-ref\">[1.2]</span> William answered firmly without war. He kept paying England’s Peter’s Pence tax, yet refused homage since earlier English kings never knelt to Rome. He enforced clear customs: no pope named, papal letter read, or baron banned without royal word. Gregory gave way because William and Lanfranc delivered reform.</p>",
           "image": "/images/aqa_norman_england/l04_william_great_seal.jpg",
           "image_alt": "Wax Great Seal of King William I showing him enthroned holding sword and orb",
           "caption": "Great Seal of William I, representing the royal sovereignty William guarded carefully even against reforming Pope Gregory VII (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Under <strong>William I</strong>, <strong>Relations with the Papacy</strong> remained polite yet fiercely guarded. In 1073 assertive reformer Pope Gregory VII launched the Gregorian Reform—demanding popes outrank kings, ending lay appointment of bishops (lay investiture), and freeing the Church completely from royal taxes. In 1080 Gregory even demanded King William kneel as a feudal vassal of Rome.</p>\n<p><span class=\"para-ref\">[1.2]</span> William answered firmly without sparking war. He promised to pay England’s traditional tax, Peter’s Pence, yet refused homage flatly because past English kings never bowed to Rome. Furthermore, William enforced strict royal customs: no pope could be recognised, no papal letter read, and no English baron excommunicated without royal permission. Gregory yielded silently because William and Lanfranc delivered real moral reform.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Under <strong>William I</strong>, <strong>Relations with the Papacy</strong> stayed calm yet firmly guarded. In 1073 assertive Pope Gregory VII pushed his Gregorian Reform: popes outranked kings, rulers lost bishop picks, and churches escaped royal tax. In 1080 Gregory demanded King William kneel as Rome’s feudal vassal.</p><p><span class=\"para-ref\">[1.2]</span> William answered firmly without war. He kept paying England’s Peter’s Pence tax, yet refused homage since earlier English kings never knelt to Rome. He enforced clear customs: no pope named, papal letter read, or baron banned without royal word. Gregory gave way because William and Lanfranc delivered reform.</p>"
         },
         {
           "block": 2,
@@ -13859,14 +13869,14 @@ const unitData = {
           "date": "1087–1093",
           "question": "How did William II Rufus and Ranulf Flambard exploit the English Church?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Harmony shattered after Archbishop Lanfranc died in May 1089. Unlike his pious father, irreverent <strong>William II</strong> (<strong>William Rufus</strong>) cared little for church reform or papal approval. Needing silver urgently for mercenaries and Normandy campaigns, Rufus teamed up with clever, unscrupulous clerk <strong>Ranulf Flambard</strong>—who treated England’s wealthy bishoprics and abbeys as royal milk cows.",
-            "<span class=\"para-ref\">[2.2]</span> Flambard perfected systematic <strong>royal exploitation</strong> of <strong>Church vacancies</strong>. Whenever a bishop or abbot died, Rufus left the post empty for months or years. Even in 1088, Rufus dragged rebel Bishop William of St Calais before a king’s secular court—rejecting clerical immunity long before Anselm arrived. Meanwhile royal bailiffs stripped manor profits into Winchester’s treasury, leaving Canterbury and wealthy houses like Durham exploited for cash."
+            "<p><span class=\"para-ref\">[2.1]</span> Peace broke once Archbishop Lanfranc died in May 1089. Unlike his pious father, rough <strong>William II</strong> (<strong>William Rufus</strong>) cared little for reform or Rome. Needing silver fast for hired armies and French wars, Rufus teamed up with sharp clerk <strong>Ranulf Flambard</strong>, treating rich English abbeys as royal milk cows.</p>",
+            "<p><span class=\"para-ref\">[2.2]</span> Flambard turned <strong>royal exploitation</strong> of <strong>Church vacancies</strong> into system. When a bishop or abbot died, Rufus left the seat empty for months or years. Even in 1088, Rufus hauled rebel Bishop William of St Calais before a king’s court, while royal clerks drained Canterbury and Durham rents straight to Winchester.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Harmony shattered after Archbishop Lanfranc died in May 1089. Unlike his pious father, irreverent <strong>William II</strong> (<strong>William Rufus</strong>) cared little for church reform or papal approval. Needing silver urgently for mercenaries and Normandy campaigns, Rufus teamed up with clever, unscrupulous clerk <strong>Ranulf Flambard</strong>—who treated England’s wealthy bishoprics and abbeys as royal milk cows.</p>\n<p><span class=\"para-ref\">[2.2]</span> Flambard perfected systematic <strong>royal exploitation</strong> of <strong>Church vacancies</strong>. Whenever a bishop or abbot died, Rufus left the post empty for months or years. Even in 1088, Rufus dragged rebel Bishop William of St Calais before a king’s secular court—rejecting clerical immunity long before Anselm arrived. Meanwhile royal bailiffs stripped manor profits into Winchester’s treasury, leaving Canterbury and wealthy houses like Durham exploited for cash.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Peace broke once Archbishop Lanfranc died in May 1089. Unlike his pious father, rough <strong>William II</strong> (<strong>William Rufus</strong>) cared little for reform or Rome. Needing silver fast for hired armies and French wars, Rufus teamed up with sharp clerk <strong>Ranulf Flambard</strong>, treating rich English abbeys as royal milk cows.</p><p><span class=\"para-ref\">[2.2]</span> Flambard turned <strong>royal exploitation</strong> of <strong>Church vacancies</strong> into system. When a bishop or abbot died, Rufus left the seat empty for months or years. Even in 1088, Rufus hauled rebel Bishop William of St Calais before a king’s court, while royal clerks drained Canterbury and Durham rents straight to Winchester.</p>",
           "image": "/images/aqa_norman_england/ki_william_rufus.jpg",
           "image_alt": "Thirteenth-century illuminated manuscript portrait of King William II Rufus holding a model church by Matthew Paris",
           "caption": "King William II Rufus depicted in Matthew Paris’s Historia Anglorum (c1250)—monastic chroniclers bitterly remembered his raids on vacant bishoprics (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Harmony shattered after Archbishop Lanfranc died in May 1089. Unlike his pious father, irreverent <strong>William II</strong> (<strong>William Rufus</strong>) cared little for church reform or papal approval. Needing silver urgently for mercenaries and Normandy campaigns, Rufus teamed up with clever, unscrupulous clerk <strong>Ranulf Flambard</strong>—who treated England’s wealthy bishoprics and abbeys as royal milk cows.</p>\n<p><span class=\"para-ref\">[2.2]</span> Flambard perfected systematic <strong>royal exploitation</strong> of <strong>Church vacancies</strong>. Whenever a bishop or abbot died, Rufus left the post empty for months or years. Even in 1088, Rufus dragged rebel Bishop William of St Calais before a king’s secular court—rejecting clerical immunity long before Anselm arrived. Meanwhile royal bailiffs stripped manor profits into Winchester’s treasury, leaving Canterbury and wealthy houses like Durham exploited for cash.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Peace broke once Archbishop Lanfranc died in May 1089. Unlike his pious father, rough <strong>William II</strong> (<strong>William Rufus</strong>) cared little for reform or Rome. Needing silver fast for hired armies and French wars, Rufus teamed up with sharp clerk <strong>Ranulf Flambard</strong>, treating rich English abbeys as royal milk cows.</p><p><span class=\"para-ref\">[2.2]</span> Flambard turned <strong>royal exploitation</strong> of <strong>Church vacancies</strong> into system. When a bishop or abbot died, Rufus left the seat empty for months or years. Even in 1088, Rufus hauled rebel Bishop William of St Calais before a king’s court, while royal clerks drained Canterbury and Durham rents straight to Winchester.</p>"
         },
         {
           "block": 3,
@@ -13965,7 +13975,7 @@ const unitData = {
           "level_4": "William I kept warm Relations with the Papacy by backing Lanfranc’s moral reforms and paying Peter’s Pence, yet firmly rejected Pope Gregory VII’s demand for feudal homage and barred papal letters or excommunications without royal consent.",
           "step": 1,
           "heading": "How did William I manage the Papacy while guarding royal power?",
-          "prose_hash": "c20702dccc"
+          "prose_hash": "045cc30504"
         },
         {
           "stage": 2,
@@ -13981,7 +13991,7 @@ const unitData = {
           "level_4": "After Lanfranc died in 1089, William II (William Rufus) and minister Ranulf Flambard carried out ruthless royal exploitation of Church vacancies—leaving Canterbury and major abbeys empty for years to seize their rents and sell offices.",
           "step": 2,
           "heading": "How did William II Rufus and Ranulf Flambard exploit the English Church?",
-          "prose_hash": "ef08c407b9"
+          "prose_hash": "d59bf9bd23"
         },
         {
           "stage": 3,
@@ -14052,7 +14062,7 @@ const unitData = {
             "connective": "Established clear royal control over English bishops and papal letters long before Rufus inherited the throne.",
             "question": "How did William I manage the Papacy while guarding royal power?",
             "step": 1,
-            "prose_hash": "c20702dccc"
+            "prose_hash": "045cc30504"
           },
           {
             "stage": 2,
@@ -14064,7 +14074,7 @@ const unitData = {
             "connective": "Turned royal-Church cooperation into angry financial extortion, shocking monks and provoking confrontation with Rome.",
             "question": "How did William II Rufus and Ranulf Flambard exploit the English Church?",
             "step": 2,
-            "prose_hash": "ef08c407b9"
+            "prose_hash": "d59bf9bd23"
           },
           {
             "stage": 3,
@@ -14245,7 +14255,7 @@ const unitData = {
           {
             "stage": 2,
             "question": "What happened to almost every major Anglo-Saxon cathedral between 1070 and c1100?",
-            "answer": "Swept away and replaced in stone within one generation",
+            "answer": "Normans tore down Saxon minsters and rebuilt almost every cathedral in stone",
             "explanation": "Canterbury, Winchester, Ely, Lincoln, and Durham rose on colossal Norman scales."
           },
           {
@@ -14263,7 +14273,7 @@ const unitData = {
           {
             "stage": 2,
             "question": "Why did Normans build towering new cathedrals right beside castles in cities like Lincoln and Durham?",
-            "answer": "To project Norman power alongside God’s glory",
+            "answer": "To pair Norman rule with towering church power beside royal castles",
             "explanation": "Castle and cathedral worked as twin monuments of Norman supremacy."
           },
           {
@@ -14397,13 +14407,13 @@ const unitData = {
           "q": "How did Rufus turn Church vacancies into royal cash?",
           "question": "How did Rufus turn Church vacancies into royal cash?",
           "options": [
-            "Royal bailiffs collected abbey rents and taxed church tenants into Winchester’s treasury",
+            "Royal clerks drained Canterbury and Durham rents straight to Winchester while seats sat empty",
             "Monks minted bronze statues",
             "Peasants bought abbey roofs",
             "Rome paid Rufus gold"
           ],
-          "a": "Royal bailiffs collected abbey rents and taxed church tenants into Winchester’s treasury",
-          "answer": "Royal bailiffs collected abbey rents and taxed church tenants into Winchester’s treasury",
+          "a": "Royal clerks drained Canterbury and Durham rents straight to Winchester while seats sat empty",
+          "answer": "Royal clerks drained Canterbury and Durham rents straight to Winchester while seats sat empty",
           "explanation": "Leaving bishoprics empty functioned like perpetual feudal relief."
         },
         {
@@ -15135,7 +15145,8 @@ const unitData = {
             "summary": "Refused royal compromise on Urban II and knight quotas like Lanfranc gave."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_12",
@@ -15176,14 +15187,14 @@ const unitData = {
           "date": "1066–1086",
           "question": "Why did the reform of English monasteries trigger clashes with Anglo-Saxon monks?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> Before 1066, around sixty English monasteries followed loose Benedictine rules—and many had turned into centres of stubborn patriotism. Abbots fought at Hastings, sheltered Hereward at Ely, and guarded English relics. Determined on the <strong>reform of English monasteries</strong> and tighter royal loyalty, William and Lanfranc carried out a swift <strong>replacement of Anglo-Saxon abbots</strong>; by 1087 only three native abbots survived.",
-            "<span class=\"para-ref\">[1.2]</span> Bringing Norman monks from Caen or Bec into ancient English cloisters often sparked bitter resentment. At Glastonbury Abbey in 1083, fiery Norman Abbot Thurstan ordered English monks to abandon familiar Gregorian chant for harsher continental singing. When monks refused, Thurstan’s soldiers shot arrows from the gallery—killing three monks beside the altar before William banished him."
+            "<p><span class=\"para-ref\">[1.1]</span> Before 1066, about sixty English abbeys kept loose rules and stayed hubs of Saxon pride. Abbots fought at Hastings, hid Hereward at Ely, and kept English relics. Bent on the <strong>reform of English monasteries</strong>, William and Lanfranc drove a fast <strong>replacement of Anglo-Saxon abbots</strong>. By 1087 just three native abbots stayed.</p>",
+            "<p><span class=\"para-ref\">[1.2]</span> Bringing Norman monks from Caen or Bec often sparked bitter rows. At Glastonbury Abbey in 1083, fiery Abbot Thurstan ordered English monks to drop old chants for foreign tunes. When monks refused, Thurstan’s troops shot arrows inside church, killing three beside the altar until William banished him.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Before 1066, around sixty English monasteries followed loose Benedictine rules—and many had turned into centres of stubborn patriotism. Abbots fought at Hastings, sheltered Hereward at Ely, and guarded English relics. Determined on the <strong>reform of English monasteries</strong> and tighter royal loyalty, William and Lanfranc carried out a swift <strong>replacement of Anglo-Saxon abbots</strong>; by 1087 only three native abbots survived.</p>\n<p><span class=\"para-ref\">[1.2]</span> Bringing Norman monks from Caen or Bec into ancient English cloisters often sparked bitter resentment. At Glastonbury Abbey in 1083, fiery Norman Abbot Thurstan ordered English monks to abandon familiar Gregorian chant for harsher continental singing. When monks refused, Thurstan’s soldiers shot arrows from the gallery—killing three monks beside the altar before William banished him.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Before 1066, about sixty English abbeys kept loose rules and stayed hubs of Saxon pride. Abbots fought at Hastings, hid Hereward at Ely, and kept English relics. Bent on the <strong>reform of English monasteries</strong>, William and Lanfranc drove a fast <strong>replacement of Anglo-Saxon abbots</strong>. By 1087 just three native abbots stayed.</p><p><span class=\"para-ref\">[1.2]</span> Bringing Norman monks from Caen or Bec often sparked bitter rows. At Glastonbury Abbey in 1083, fiery Abbot Thurstan ordered English monks to drop old chants for foreign tunes. When monks refused, Thurstan’s troops shot arrows inside church, killing three beside the altar until William banished him.</p>",
           "image": "/images/aqa_norman_england/l04_crowland_abbey.jpg",
           "image_alt": "Weathered medieval limestone arches and nave walls of Crowland Abbey in Lincolnshire",
           "caption": "Crowland Abbey ruins in the Fens—one of many ancient English Benedictine monasteries caught between Saxon resistance and Norman reform (CC BY-SA 4.0).",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Before 1066, around sixty English monasteries followed loose Benedictine rules—and many had turned into centres of stubborn patriotism. Abbots fought at Hastings, sheltered Hereward at Ely, and guarded English relics. Determined on the <strong>reform of English monasteries</strong> and tighter royal loyalty, William and Lanfranc carried out a swift <strong>replacement of Anglo-Saxon abbots</strong>; by 1087 only three native abbots survived.</p>\n<p><span class=\"para-ref\">[1.2]</span> Bringing Norman monks from Caen or Bec into ancient English cloisters often sparked bitter resentment. At Glastonbury Abbey in 1083, fiery Norman Abbot Thurstan ordered English monks to abandon familiar Gregorian chant for harsher continental singing. When monks refused, Thurstan’s soldiers shot arrows from the gallery—killing three monks beside the altar before William banished him.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Before 1066, about sixty English abbeys kept loose rules and stayed hubs of Saxon pride. Abbots fought at Hastings, hid Hereward at Ely, and kept English relics. Bent on the <strong>reform of English monasteries</strong>, William and Lanfranc drove a fast <strong>replacement of Anglo-Saxon abbots</strong>. By 1087 just three native abbots stayed.</p><p><span class=\"para-ref\">[1.2]</span> Bringing Norman monks from Caen or Bec often sparked bitter rows. At Glastonbury Abbey in 1083, fiery Abbot Thurstan ordered English monks to drop old chants for foreign tunes. When monks refused, Thurstan’s troops shot arrows inside church, killing three beside the altar until William banished him.</p>"
         },
         {
           "block": 2,
@@ -15194,14 +15205,14 @@ const unitData = {
           "date": "1077–c1100",
           "question": "Why did Benedictine houses and Cluniac orders expand rapidly after Hastings?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Despite early clashes, Norman conquest triggered an extraordinary monastic revival—expanding England’s roughly sixty monasteries past two hundred and fifty houses. Haunted by guilt over Hastings bloodshed, king and barons sought prayers to save their souls from purgatory. They founded grand new <strong>Benedictine houses</strong> like Battle Abbey and turned cathedrals like Durham into monasteries.",
-            "<span class=\"para-ref\">[2.2]</span> Even more influential were new continental <strong>Cluniac orders</strong>. Inspired by Cluny Abbey in Burgundy—independent of local lords and famed for magnificent sung services—William de Warenne and Gundrada founded England’s first Cluniac priory at Lewes in 1077. Soon daughter houses rose, including Norfolk’s ornate Castle Acre Priory around 1089."
+            "<p><span class=\"para-ref\">[2.1]</span> Despite early rows, conquest lit an amazing abbey boom. England’s sixty houses grew past 250 foundations. Haunted by guilt over Hastings blood, king and barons sought prayers to save souls from purgatory. They built grand <strong>Benedictine houses</strong> like Battle Abbey and turned Durham and Winchester into monk cathedrals.</p>",
+            "<p><span class=\"para-ref\">[2.2]</span> Even tighter were new French <strong>Cluniac orders</strong>. Guided by Cluny Abbey in Burgundy—free of local lords and famed for long sung prayer—William de Warenne and Gundrada built England’s first Cluniac priory at Lewes in 1077. Soon Norfolk’s ornate Castle Acre Priory rose around 1089.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Despite early clashes, Norman conquest triggered an extraordinary monastic revival—expanding England’s roughly sixty monasteries past two hundred and fifty houses. Haunted by guilt over Hastings bloodshed, king and barons sought prayers to save their souls from purgatory. They founded grand new <strong>Benedictine houses</strong> like Battle Abbey and turned cathedrals like Durham into monasteries.</p>\n<p><span class=\"para-ref\">[2.2]</span> Even more influential were new continental <strong>Cluniac orders</strong>. Inspired by Cluny Abbey in Burgundy—independent of local lords and famed for magnificent sung services—William de Warenne and Gundrada founded England’s first Cluniac priory at Lewes in 1077. Soon daughter houses rose, including Norfolk’s ornate Castle Acre Priory around 1089.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Despite early rows, conquest lit an amazing abbey boom. England’s sixty houses grew past 250 foundations. Haunted by guilt over Hastings blood, king and barons sought prayers to save souls from purgatory. They built grand <strong>Benedictine houses</strong> like Battle Abbey and turned Durham and Winchester into monk cathedrals.</p><p><span class=\"para-ref\">[2.2]</span> Even tighter were new French <strong>Cluniac orders</strong>. Guided by Cluny Abbey in Burgundy—free of local lords and famed for long sung prayer—William de Warenne and Gundrada built England’s first Cluniac priory at Lewes in 1077. Soon Norfolk’s ornate Castle Acre Priory rose around 1089.</p>",
           "image": "/images/aqa_norman_england/he_2029_castle_acre_west_front.jpg",
           "image_alt": "Ornate tiered Romanesque blind arcading of Castle Acre Priory’s Barnack limestone West Front in Norfolk",
           "caption": "Ornate Romanesque West Front of Castle Acre Priory, Norfolk (founded c1089 by the Warenne family), exemplifying grand Cluniac architecture in England (CC BY-SA 2.0).",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Despite early clashes, Norman conquest triggered an extraordinary monastic revival—expanding England’s roughly sixty monasteries past two hundred and fifty houses. Haunted by guilt over Hastings bloodshed, king and barons sought prayers to save their souls from purgatory. They founded grand new <strong>Benedictine houses</strong> like Battle Abbey and turned cathedrals like Durham into monasteries.</p>\n<p><span class=\"para-ref\">[2.2]</span> Even more influential were new continental <strong>Cluniac orders</strong>. Inspired by Cluny Abbey in Burgundy—independent of local lords and famed for magnificent sung services—William de Warenne and Gundrada founded England’s first Cluniac priory at Lewes in 1077. Soon daughter houses rose, including Norfolk’s ornate Castle Acre Priory around 1089.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Despite early rows, conquest lit an amazing abbey boom. England’s sixty houses grew past 250 foundations. Haunted by guilt over Hastings blood, king and barons sought prayers to save souls from purgatory. They built grand <strong>Benedictine houses</strong> like Battle Abbey and turned Durham and Winchester into monk cathedrals.</p><p><span class=\"para-ref\">[2.2]</span> Even tighter were new French <strong>Cluniac orders</strong>. Guided by Cluny Abbey in Burgundy—free of local lords and famed for long sung prayer—William de Warenne and Gundrada built England’s first Cluniac priory at Lewes in 1077. Soon Norfolk’s ornate Castle Acre Priory rose around 1089.</p>"
         },
         {
           "block": 3,
@@ -15212,10 +15223,10 @@ const unitData = {
           "date": "1077–c1100",
           "question": "What did Lanfranc’s Monastic Constitutions change inside English abbeys?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> To restore discipline after decades of lax English custom, Archbishop Lanfranc wrote <strong>Lanfranc’s Monastic Constitutions</strong> around 1077 for Christ Church Canterbury, rapidly copied across English abbeys. Blending the Rule of St Benedict with strict Cluniac practice, his handbook demanded total poverty, chastity, cloister silence with hand signs, and unquestioning obedience.",
-            "<span class=\"para-ref\">[3.2]</span> Constitutions stripped away personal comforts Saxon monks once kept, banning private pocket money, hunting dogs, and rich meat feasts outside the sickbay. Even abbots were inspected closely—ending aristocratic abbey picnics while dedicating communities cleanly to liturgical worship and prayer."
+            "<p><span class=\"para-ref\">[3.1]</span> To restore rule after loose old customs, Archbishop Lanfranc issued <strong>Lanfranc’s Monastic Constitutions</strong> around 1077 at Canterbury. Copied swiftly across English houses, his guide mixed St Benedict’s Rule with strict Cluny ways. It required total poverty, chastity, quiet hand signs inside cloisters, and strict obedience.</p>",
+            "<p><span class=\"para-ref\">[3.2]</span> His rules stripped away private comforts Saxon monks once enjoyed. No brother kept personal coins, hunting dogs, or rich meat feasts outside the sick ward. Even abbots faced close checks, ending rich private halls and setting whole cloisters cleanly onto prayer and liturgy.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[3.1]</span> To restore discipline after decades of lax English custom, Archbishop Lanfranc wrote <strong>Lanfranc’s Monastic Constitutions</strong> around 1077 for Christ Church Canterbury, rapidly copied across English abbeys. Blending the Rule of St Benedict with strict Cluniac practice, his handbook demanded total poverty, chastity, cloister silence with hand signs, and unquestioning obedience.</p>\n<p><span class=\"para-ref\">[3.2]</span> Constitutions stripped away personal comforts Saxon monks once kept, banning private pocket money, hunting dogs, and rich meat feasts outside the sickbay. Even abbots were inspected closely—ending aristocratic abbey picnics while dedicating communities cleanly to liturgical worship and prayer.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> To restore rule after loose old customs, Archbishop Lanfranc issued <strong>Lanfranc’s Monastic Constitutions</strong> around 1077 at Canterbury. Copied swiftly across English houses, his guide mixed St Benedict’s Rule with strict Cluny ways. It required total poverty, chastity, quiet hand signs inside cloisters, and strict obedience.</p><p><span class=\"para-ref\">[3.2]</span> His rules stripped away private comforts Saxon monks once enjoyed. No brother kept personal coins, hunting dogs, or rich meat feasts outside the sick ward. Even abbots faced close checks, ending rich private halls and setting whole cloisters cleanly onto prayer and liturgy.</p>",
           "concept_widget": {
             "discussion_prompt": "Why did Lanfranc ban hunting dogs and private money while keeping St Benedict’s Rule at the heart of abbey life?",
             "shift_nodes": [
@@ -15245,9 +15256,9 @@ const unitData = {
             "title": "How Lanfranc’s Constitutions Transformed English Abbeys",
             "placement": "stage",
             "continuity_anchor": "English monks still followed the core Rule of St Benedict, centred on liturgical worship and prayer.",
-            "prose_hash": "7182075209a0"
+            "prose_hash": "2e2cb632288e"
           },
-          "content": "<p><span class=\"para-ref\">[3.1]</span> To restore discipline after decades of lax English custom, Archbishop Lanfranc wrote <strong>Lanfranc’s Monastic Constitutions</strong> around 1077 for Christ Church Canterbury, rapidly copied across English abbeys. Blending the Rule of St Benedict with strict Cluniac practice, his handbook demanded total poverty, chastity, cloister silence with hand signs, and unquestioning obedience.</p>\n<p><span class=\"para-ref\">[3.2]</span> Constitutions stripped away personal comforts Saxon monks once kept, banning private pocket money, hunting dogs, and rich meat feasts outside the sickbay. Even abbots were inspected closely—ending aristocratic abbey picnics while dedicating communities cleanly to liturgical worship and prayer.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> To restore rule after loose old customs, Archbishop Lanfranc issued <strong>Lanfranc’s Monastic Constitutions</strong> around 1077 at Canterbury. Copied swiftly across English houses, his guide mixed St Benedict’s Rule with strict Cluny ways. It required total poverty, chastity, quiet hand signs inside cloisters, and strict obedience.</p><p><span class=\"para-ref\">[3.2]</span> His rules stripped away private comforts Saxon monks once enjoyed. No brother kept personal coins, hunting dogs, or rich meat feasts outside the sick ward. Even abbots faced close checks, ending rich private halls and setting whole cloisters cleanly onto prayer and liturgy.</p>"
         },
         {
           "block": 4,
@@ -15258,14 +15269,14 @@ const unitData = {
           "date": "c1070–c1100",
           "question": "How did monastic daily life serve both spiritual devotion and local communities?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> Rigid clocks governed <strong>monastic daily life</strong>. Awakened around 2 a.m. by abbey bells, hooded monks filed down night stairs for candlelit Matins—completing eight Latin prayer offices before nightfall. Between services, monks spoke via hand signs inside the cloister, ate silent refectory meals of bread, beans, cheese, and fish, and attended daily Chapter meetings where rule-breakers were disciplined.",
-            "<span class=\"para-ref\">[4.2]</span> Yet monasteries never cut themselves off entirely from suffering neighbours. Gatehouse almoners handed surplus bread, ale, and old woollen habits in daily <strong>charity</strong> to hungry villagers and widows. Monastic infirmaries tended sick brothers and travellers using herbal gardens—exemplified at Cluniac Castle Acre Priory—while nuns in reformed houses taught noble girls and aided local women."
+            "<p><span class=\"para-ref\">[4.1]</span> Tight clocks set <strong>monastic daily life</strong>. Woken near 2 a.m. by bells, monks filed down night stairs for candlelit Matins, praying eight Latin offices before dusk. Brothers used hand signs inside quiet cloisters, ate silent meals of bread, beans, cheese, and fish, and faced daily Chapter checks.</p>",
+            "<p><span class=\"para-ref\">[4.2]</span> Still, houses stayed close to hungry neighbours. Gate almoners handed surplus bread, ale, and old habits in daily <strong>charity</strong> to poor villagers and widows. Abbey wards treated sick brothers and travellers from herb gardens, seen at Cluniac Castle Acre Priory, while nunneries taught noble girls.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Rigid clocks governed <strong>monastic daily life</strong>. Awakened around 2 a.m. by abbey bells, hooded monks filed down night stairs for candlelit Matins—completing eight Latin prayer offices before nightfall. Between services, monks spoke via hand signs inside the cloister, ate silent refectory meals of bread, beans, cheese, and fish, and attended daily Chapter meetings where rule-breakers were disciplined.</p>\n<p><span class=\"para-ref\">[4.2]</span> Yet monasteries never cut themselves off entirely from suffering neighbours. Gatehouse almoners handed surplus bread, ale, and old woollen habits in daily <strong>charity</strong> to hungry villagers and widows. Monastic infirmaries tended sick brothers and travellers using herbal gardens—exemplified at Cluniac Castle Acre Priory—while nuns in reformed houses taught noble girls and aided local women.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Tight clocks set <strong>monastic daily life</strong>. Woken near 2 a.m. by bells, monks filed down night stairs for candlelit Matins, praying eight Latin offices before dusk. Brothers used hand signs inside quiet cloisters, ate silent meals of bread, beans, cheese, and fish, and faced daily Chapter checks.</p><p><span class=\"para-ref\">[4.2]</span> Still, houses stayed close to hungry neighbours. Gate almoners handed surplus bread, ale, and old habits in daily <strong>charity</strong> to poor villagers and widows. Abbey wards treated sick brothers and travellers from herb gardens, seen at Cluniac Castle Acre Priory, while nunneries taught noble girls.</p>",
           "image": "/images/aqa_norman_england/l12_medieval_scriptorium_monk.jpg",
           "image_alt": "Illuminated manuscript portrait of Canterbury monk Eadwine the Scribe seated writing with quill and knife",
           "caption": "Christ Church Canterbury monk Eadwine at work in the scriptorium—highlighting quiet scholarly daily life inside reformed Norman abbeys (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Rigid clocks governed <strong>monastic daily life</strong>. Awakened around 2 a.m. by abbey bells, hooded monks filed down night stairs for candlelit Matins—completing eight Latin prayer offices before nightfall. Between services, monks spoke via hand signs inside the cloister, ate silent refectory meals of bread, beans, cheese, and fish, and attended daily Chapter meetings where rule-breakers were disciplined.</p>\n<p><span class=\"para-ref\">[4.2]</span> Yet monasteries never cut themselves off entirely from suffering neighbours. Gatehouse almoners handed surplus bread, ale, and old woollen habits in daily <strong>charity</strong> to hungry villagers and widows. Monastic infirmaries tended sick brothers and travellers using herbal gardens—exemplified at Cluniac Castle Acre Priory—while nuns in reformed houses taught noble girls and aided local women.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Tight clocks set <strong>monastic daily life</strong>. Woken near 2 a.m. by bells, monks filed down night stairs for candlelit Matins, praying eight Latin offices before dusk. Brothers used hand signs inside quiet cloisters, ate silent meals of bread, beans, cheese, and fish, and faced daily Chapter checks.</p><p><span class=\"para-ref\">[4.2]</span> Still, houses stayed close to hungry neighbours. Gate almoners handed surplus bread, ale, and old habits in daily <strong>charity</strong> to poor villagers and widows. Abbey wards treated sick brothers and travellers from herb gardens, seen at Cluniac Castle Acre Priory, while nunneries taught noble girls.</p>"
         },
         {
           "block": 5,
@@ -15276,14 +15287,14 @@ const unitData = {
           "date": "1070–c1100",
           "question": "How did Norman monasticism transform learning, schools, and Latin usage?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> Across scriptoria—warmed writing rooms where patient scribes copied manuscripts on calfskin vellum—Norman abbeys sparked a major burst of <strong>learning</strong>. Abbots imported classical works, Church fathers, and medicine texts straight from France and Italy. Rich libraries at Canterbury, Durham, and St Albans anchored abbey <strong>schools</strong> training oblates and future bishops.",
-            "<span class=\"para-ref\">[5.2]</span> Equally historic was the rapid shift to universal <strong>Latin usage</strong>. Apart from Peterborough Abbey, where English monks kept writing the Anglo-Saxon Chronicle until 1154, Old English monastic literature died back sharply. Instead, a brilliant generation of Anglo-Norman monks—such as Eadmer, Simeon of Durham, and Orderic Vitalis—wrote vivid Latin histories preserving both Norman feats and English memory."
+            "<p><span class=\"para-ref\">[5.1]</span> Inside warmed writing rooms called scriptoria, patient monks copied books on calfskin vellum in a burst of <strong>learning</strong>. Abbots brought classical books, theology, and medicine straight from France and Italy. Rich libraries at Canterbury, Durham, and St Albans fed abbey <strong>schools</strong> training novices and future bishops.</p>",
+            "<p><span class=\"para-ref\">[5.2]</span> Just as huge was the quick turn to <strong>Latin usage</strong>. Save at Peterborough Abbey, where monks kept writing the Anglo-Saxon Chronicle in Old English up to 1154, Saxon writing faded. Brilliant Anglo-Norman monks like Eadmer, Simeon of Durham, and Orderic Vitalis wrote vivid Latin histories preserving English and Norman feats.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Across scriptoria—warmed writing rooms where patient scribes copied manuscripts on calfskin vellum—Norman abbeys sparked a major burst of <strong>learning</strong>. Abbots imported classical works, Church fathers, and medicine texts straight from France and Italy. Rich libraries at Canterbury, Durham, and St Albans anchored abbey <strong>schools</strong> training oblates and future bishops.</p>\n<p><span class=\"para-ref\">[5.2]</span> Equally historic was the rapid shift to universal <strong>Latin usage</strong>. Apart from Peterborough Abbey, where English monks kept writing the Anglo-Saxon Chronicle until 1154, Old English monastic literature died back sharply. Instead, a brilliant generation of Anglo-Norman monks—such as Eadmer, Simeon of Durham, and Orderic Vitalis—wrote vivid Latin histories preserving both Norman feats and English memory.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Inside warmed writing rooms called scriptoria, patient monks copied books on calfskin vellum in a burst of <strong>learning</strong>. Abbots brought classical books, theology, and medicine straight from France and Italy. Rich libraries at Canterbury, Durham, and St Albans fed abbey <strong>schools</strong> training novices and future bishops.</p><p><span class=\"para-ref\">[5.2]</span> Just as huge was the quick turn to <strong>Latin usage</strong>. Save at Peterborough Abbey, where monks kept writing the Anglo-Saxon Chronicle in Old English up to 1154, Saxon writing faded. Brilliant Anglo-Norman monks like Eadmer, Simeon of Durham, and Orderic Vitalis wrote vivid Latin histories preserving English and Norman feats.</p>",
           "image": "/images/aqa_norman_england/l10_portchester_priory.jpg",
           "image_alt": "Romanesque limestone archways and west portal of St Mary’s Norman Priory church at Portchester",
           "caption": "Norman priory church at Portchester, reflecting the spread of Latin monastic prayer, schools, and Romanesque craft across England (CC BY-SA 3.0).",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Across scriptoria—warmed writing rooms where patient scribes copied manuscripts on calfskin vellum—Norman abbeys sparked a major burst of <strong>learning</strong>. Abbots imported classical works, Church fathers, and medicine texts straight from France and Italy. Rich libraries at Canterbury, Durham, and St Albans anchored abbey <strong>schools</strong> training oblates and future bishops.</p>\n<p><span class=\"para-ref\">[5.2]</span> Equally historic was the rapid shift to universal <strong>Latin usage</strong>. Apart from Peterborough Abbey, where English monks kept writing the Anglo-Saxon Chronicle until 1154, Old English monastic literature died back sharply. Instead, a brilliant generation of Anglo-Norman monks—such as Eadmer, Simeon of Durham, and Orderic Vitalis—wrote vivid Latin histories preserving both Norman feats and English memory.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Inside warmed writing rooms called scriptoria, patient monks copied books on calfskin vellum in a burst of <strong>learning</strong>. Abbots brought classical books, theology, and medicine straight from France and Italy. Rich libraries at Canterbury, Durham, and St Albans fed abbey <strong>schools</strong> training novices and future bishops.</p><p><span class=\"para-ref\">[5.2]</span> Just as huge was the quick turn to <strong>Latin usage</strong>. Save at Peterborough Abbey, where monks kept writing the Anglo-Saxon Chronicle in Old English up to 1154, Saxon writing faded. Brilliant Anglo-Norman monks like Eadmer, Simeon of Durham, and Orderic Vitalis wrote vivid Latin histories preserving English and Norman feats.</p>"
         }
       ],
       "workbook_stages": [
@@ -15301,7 +15312,7 @@ const unitData = {
           "level_4": "Norman reform of English monasteries drove a rapid replacement of Anglo-Saxon abbots after abbeys like Ely and Peterborough resisted conquest; clashes flared—notably at Glastonbury in 1083—when French abbots changed chants and strict routines.",
           "step": 1,
           "heading": "Why did the reform of English monasteries trigger clashes with Anglo-Saxon monks?",
-          "prose_hash": "c15ff89974"
+          "prose_hash": "b2971b27b1"
         },
         {
           "stage": 2,
@@ -15317,7 +15328,7 @@ const unitData = {
           "level_4": "Norman barons multiplied Benedictine houses—including Battle Abbey—and introduced strict Cluniac orders at Lewes (1077) and Castle Acre (c1089) to atone for conquest bloodshed, display wealth, and import pure Burgundian worship.",
           "step": 2,
           "heading": "Why did Benedictine houses and Cluniac orders expand rapidly after Hastings?",
-          "prose_hash": "cd7e24ae53"
+          "prose_hash": "54b5e3c632"
         },
         {
           "stage": 3,
@@ -15333,7 +15344,7 @@ const unitData = {
           "level_4": "Issued around 1077 from Canterbury, Lanfranc’s Monastic Constitutions imposed uniform Benedictine discipline—setting strict schedules of eight daily prayer services, vows of poverty, chastity, silence, and obedience to abbots.",
           "step": 3,
           "heading": "What did Lanfranc’s Monastic Constitutions change inside English abbeys?",
-          "prose_hash": "7182075209"
+          "prose_hash": "2e2cb63228"
         },
         {
           "stage": 4,
@@ -15349,7 +15360,7 @@ const unitData = {
           "level_4": "Monastic daily life revolved around eight Latin prayer services from 2 a.m., silent meals, and manual labour—paired with vital community charity distributing gatehouse alms to the poor, nursing sick travellers, and hosting pilgrims.",
           "step": 4,
           "heading": "How did monastic daily life serve both spiritual devotion and local communities?",
-          "prose_hash": "e3a96b94ae"
+          "prose_hash": "aae5d9c8b7"
         },
         {
           "stage": 5,
@@ -15365,7 +15376,7 @@ const unitData = {
           "level_4": "Norman monasteries boosted learning and abbey schools across England by importing fine European libraries and training great chroniclers like Eadmer and William of Malmesbury, while shifting writing decisively into Latin usage over Old English.",
           "step": 5,
           "heading": "How did Norman monasticism transform learning, schools, and Latin usage?",
-          "prose_hash": "37ceac98dc"
+          "prose_hash": "4a803c6fff"
         }
       ],
       "causal_domino_spine": {
@@ -15388,7 +15399,7 @@ const unitData = {
             "connective": "Purged rebel abbey sanctuaries while bringing strict continental discipline and new building waves.",
             "question": "Why did the reform of English monasteries trigger clashes with Anglo-Saxon monks?",
             "step": 1,
-            "prose_hash": "c15ff89974"
+            "prose_hash": "b2971b27b1"
           },
           {
             "stage": 2,
@@ -15400,7 +15411,7 @@ const unitData = {
             "connective": "Multiplied English monastic numbers dramatically while tying English priories straight to French mother abbeys.",
             "question": "Why did Benedictine houses and Cluniac orders expand rapidly after Hastings?",
             "step": 2,
-            "prose_hash": "cd7e24ae53"
+            "prose_hash": "54b5e3c632"
           },
           {
             "stage": 3,
@@ -15412,7 +15423,7 @@ const unitData = {
             "connective": "Standardised Benedictine practice across England so Saxon laxness gave way to disciplined continental devotion.",
             "question": "What did Lanfranc’s Monastic Constitutions change inside English abbeys?",
             "step": 3,
-            "prose_hash": "7182075209"
+            "prose_hash": "2e2cb63228"
           },
           {
             "stage": 4,
@@ -15424,7 +15435,7 @@ const unitData = {
             "connective": "Anchored medieval communities by offering prayers for souls, herbal medicine, and daily food for beggars.",
             "question": "How did monastic daily life serve both spiritual devotion and local communities?",
             "step": 4,
-            "prose_hash": "e3a96b94ae"
+            "prose_hash": "aae5d9c8b7"
           },
           {
             "stage": 5,
@@ -15436,7 +15447,7 @@ const unitData = {
             "connective": "Preserved England’s history in brilliant Latin chronicles while connecting English monasteries to European intellect.",
             "question": "How did Norman monasticism transform learning, schools, and Latin usage?",
             "step": 5,
-            "prose_hash": "37ceac98dc"
+            "prose_hash": "4a803c6fff"
           }
         ]
       },
@@ -15638,13 +15649,13 @@ const unitData = {
           "q": "By 1087, how many native Anglo-Saxon abbots still held office across England’s monasteries?",
           "question": "By 1087, how many native Anglo-Saxon abbots still held office across England’s monasteries?",
           "options": [
-            "Only three",
+            "Saxon abbots had fought at Hastings, hidden Hereward at Ely, and kept English relics",
             "Over sixty",
             "Forty-five",
             "None"
           ],
-          "a": "Only three",
-          "answer": "Only three",
+          "a": "Saxon abbots had fought at Hastings, hidden Hereward at Ely, and kept English relics",
+          "answer": "Saxon abbots had fought at Hastings, hidden Hereward at Ely, and kept English relics",
           "explanation": "Rapid replacement of Saxon abbots put loyal Norman leaders over almost every cloister."
         },
         {
@@ -15653,13 +15664,13 @@ const unitData = {
           "q": "Why did King William and Lanfranc replace most Anglo-Saxon abbots rapidly after 1070?",
           "question": "Why did King William and Lanfranc replace most Anglo-Saxon abbots rapidly after 1070?",
           "options": [
-            "Patriotism at Hastings and Ely plus tighter royal loyalty",
+            "Abbots had fought at Hastings, hidden Hereward at Ely, and backed Saxon pride",
             "Saxon abbots wanted to invade France",
             "Monasteries had zero land",
             "Pope Gregory hated Benedictines"
           ],
-          "a": "Patriotism at Hastings and Ely plus tighter royal loyalty",
-          "answer": "Patriotism at Hastings and Ely plus tighter royal loyalty",
+          "a": "Abbots had fought at Hastings, hidden Hereward at Ely, and backed Saxon pride",
+          "answer": "Abbots had fought at Hastings, hidden Hereward at Ely, and backed Saxon pride",
           "explanation": "Ely and Peterborough resistance convinced William abbeys needed French superiors."
         },
         {
@@ -15668,13 +15679,13 @@ const unitData = {
           "q": "What sparked the deadly 1083 riot at Glastonbury Abbey under Abbot Thurstan?",
           "question": "What sparked the deadly 1083 riot at Glastonbury Abbey under Abbot Thurstan?",
           "options": [
-            "Enforcing harsh new continental singing chants with armed soldiers",
+            "Abbot Thurstan’s troops shot arrows when English monks refused to drop old chants",
             "Closing the abbey watermill",
             "Converting the church into a castle",
             "Burning Domesday scrolls"
           ],
-          "a": "Enforcing harsh new continental singing chants with armed soldiers",
-          "answer": "Enforcing harsh new continental singing chants with armed soldiers",
+          "a": "Abbot Thurstan’s troops shot arrows when English monks refused to drop old chants",
+          "answer": "Abbot Thurstan’s troops shot arrows when English monks refused to drop old chants",
           "explanation": "Thurstan’s soldiers shot arrows from the gallery, killing three Saxon monks."
         },
         {
@@ -15688,13 +15699,13 @@ const unitData = {
           "question": "Why did Norman conquest bring both violent abbey clashes and massive monastic expansion?",
           "q": "Why did Norman conquest bring both violent abbey clashes and massive monastic expansion?",
           "options": [
-            "Replacing patriotic Saxon abbots sparked resentment, yet guilt over bloodshed funded new priories",
+            "Replacing Saxon abbots caused clashes at Glastonbury, yet Hastings guilt funded over 250 foundations",
             "Benedictine monks burned sixty Saxon cloisters so Cluniac builders could raise stone halls",
             "Abbot Thurstan welcomed Gregorian chant while English barons banned gifts to monasteries",
             "King William closed every continental priory and forbade prayers for fallen Hastings knights"
           ],
-          "answer": "Replacing patriotic Saxon abbots sparked resentment, yet guilt over bloodshed funded new priories",
-          "a": "Replacing patriotic Saxon abbots sparked resentment, yet guilt over bloodshed funded new priories",
+          "answer": "Replacing Saxon abbots caused clashes at Glastonbury, yet Hastings guilt funded over 250 foundations",
+          "a": "Replacing Saxon abbots caused clashes at Glastonbury, yet Hastings guilt funded over 250 foundations",
           "explanation": "Imposing Norman leadership caused friction like Glastonbury's riot, while penance for conquest drove huge patronage."
         },
         {
@@ -15703,13 +15714,13 @@ const unitData = {
           "q": "Roughly how many monasteries did England grow to within decades after 1066 compared with sixty before?",
           "question": "Roughly how many monasteries did England grow to within decades after 1066 compared with sixty before?",
           "options": [
-            "Over two hundred and fifty",
+            "England’s sixty houses grew past 250 foundations",
             "Around twenty",
             "Five thousand",
             "Eighty only"
           ],
-          "a": "Over two hundred and fifty",
-          "answer": "Over two hundred and fifty",
+          "a": "England’s sixty houses grew past 250 foundations",
+          "answer": "England’s sixty houses grew past 250 foundations",
           "explanation": "Norman royal and baronial patronage multiplied monastic foundations fourfold."
         },
         {
@@ -16471,7 +16482,8 @@ const unitData = {
             "summary": "Barons founded 200+ new houses like Battle and Castle Acre for salvation."
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     },
     {
       "id": "lesson_13",
@@ -16562,14 +16574,14 @@ const unitData = {
           "date": "2027 Site · Oct 1066",
           "question": "How did terrain features and tactics decide the 2027 Battle of Hastings site?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> For 2027 candidates, the specified site is the battlefield of the <strong>2027 Battle of Hastings</strong> (14 October 1066). After landing unopposed at Pevensey on 28 September and raising a wooden fort at Hastings, Duke William drew exhausted King Harold south from Stamford Bridge. Harold blocked the narrow Weald road atop steep, 750-metre Senlac Ridge guarded by muddy flanks.",
-            "<span class=\"para-ref\">[2.2]</span> All morning, Senlac’s steep slope negated Norman horsemen against Harold’s tight housecarl shieldwall. Yet once Breton panic and deliberate feigned retreats lured part-time fyrdmen downhill toward Telham Hill—paired with plunging archery—knights breached the crest and slew Harold. Years later, William placed Battle Abbey’s high altar squarely over Harold’s death spot as royal penance."
+            "<p><span class=\"para-ref\">[2.1]</span> For 2027 candidates, the specified site is the battlefield of the <strong>2027 Battle of Hastings</strong> (14 October 1066). After landing unopposed at Pevensey on 28 September and raising a wooden fort at Hastings, Duke William drew exhausted King Harold south from Stamford Bridge. Harold blocked the narrow Weald road atop steep, 750-metre Senlac Ridge guarded by muddy flanks.</p>",
+            "<p><span class=\"para-ref\">[2.2]</span> All morning, Senlac’s steep slope negated Norman horsemen against Harold’s tight housecarl shieldwall. Yet once Breton panic and deliberate feigned retreats lured part-time fyrdmen downhill toward Telham Hill while plunging arrows rained down, knights breached the crest and slew Harold. Years later, William placed Battle Abbey’s high altar squarely over Harold’s death spot as royal penance.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[2.1]</span> For 2027 candidates, the specified site is the battlefield of the <strong>2027 Battle of Hastings</strong> (14 October 1066). After landing unopposed at Pevensey on 28 September and raising a wooden fort at Hastings, Duke William drew exhausted King Harold south from Stamford Bridge. Harold blocked the narrow Weald road atop steep, 750-metre Senlac Ridge guarded by muddy flanks.</p>\n<p><span class=\"para-ref\">[2.2]</span> All morning, Senlac’s steep slope negated Norman horsemen against Harold’s tight housecarl shieldwall. Yet once Breton panic and deliberate feigned retreats lured part-time fyrdmen downhill toward Telham Hill—paired with plunging archery—knights breached the crest and slew Harold. Years later, William placed Battle Abbey’s high altar squarely over Harold’s death spot as royal penance.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> For 2027 candidates, the specified site is the battlefield of the <strong>2027 Battle of Hastings</strong> (14 October 1066). After landing unopposed at Pevensey on 28 September and raising a wooden fort at Hastings, Duke William drew exhausted King Harold south from Stamford Bridge. Harold blocked the narrow Weald road atop steep, 750-metre Senlac Ridge guarded by muddy flanks.</p>\n<p><span class=\"para-ref\">[2.2]</span> All morning, Senlac’s steep slope negated Norman horsemen against Harold’s tight housecarl shieldwall. Yet once Breton panic and deliberate feigned retreats lured part-time fyrdmen downhill toward Telham Hill while plunging arrows rained down, knights breached the crest and slew Harold. Years later, William placed Battle Abbey’s high altar squarely over Harold’s death spot as royal penance.</p>",
           "image": "/images/aqa_norman_england/hastings_phase1_landing_march.svg",
           "image_alt": "Natural Earth d3-geo campaign map showing Stamford Bridge, Pevensey landing, and the forced march to Senlac Ridge",
           "caption": "2027 Historic Environment campaign map: Stamford Bridge forced march, unopposed Pevensey landing, and the narrow Weald road to Senlac Ridge (Hub Cartography).",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> For 2027 candidates, the specified site is the battlefield of the <strong>2027 Battle of Hastings</strong> (14 October 1066). After landing unopposed at Pevensey on 28 September and raising a wooden fort at Hastings, Duke William drew exhausted King Harold south from Stamford Bridge. Harold blocked the narrow Weald road atop steep, 750-metre Senlac Ridge guarded by muddy flanks.</p>\n<p><span class=\"para-ref\">[2.2]</span> All morning, Senlac’s steep slope negated Norman horsemen against Harold’s tight housecarl shieldwall. Yet once Breton panic and deliberate feigned retreats lured part-time fyrdmen downhill toward Telham Hill—paired with plunging archery—knights breached the crest and slew Harold. Years later, William placed Battle Abbey’s high altar squarely over Harold’s death spot as royal penance.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> For 2027 candidates, the specified site is the battlefield of the <strong>2027 Battle of Hastings</strong> (14 October 1066). After landing unopposed at Pevensey on 28 September and raising a wooden fort at Hastings, Duke William drew exhausted King Harold south from Stamford Bridge. Harold blocked the narrow Weald road atop steep, 750-metre Senlac Ridge guarded by muddy flanks.</p>\n<p><span class=\"para-ref\">[2.2]</span> All morning, Senlac’s steep slope negated Norman horsemen against Harold’s tight housecarl shieldwall. Yet once Breton panic and deliberate feigned retreats lured part-time fyrdmen downhill toward Telham Hill while plunging arrows rained down, knights breached the crest and slew Harold. Years later, William placed Battle Abbey’s high altar squarely over Harold’s death spot as royal penance.</p>"
         },
         {
           "block": 3,
@@ -16616,14 +16628,14 @@ const unitData = {
           "date": "Exam Mastery",
           "question": "How do you avoid the tour-guide trap on Paper 2B Question 4?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> <strong>Paper 2B Question 4</strong> always gives one comparative challenge: testing how far studying your site supports a stated factor. Merely listing stones, rooms, or battle moves—the \"tour-guide trap\"—caps marks in Level 1 or 2. Always tie <strong>site-specific physical evidence</strong> directly to wider Norman power, society, or faith.",
-            "<span class=\"para-ref\">[5.2]</span> Across these 16-mark <strong>historical statements</strong> (with zero SPaG marks), analyse the stated factor first using sharp site facts. Then compare two alternative factors fairly and end with a reasoned judgement. Launch the <strong>Historic Environment Studio</strong> below for 2027, 2028, and 2029 interactive practice without writing source provenance."
+            "<p><span class=\"para-ref\">[5.1]</span> <strong>Paper 2B Question 4</strong> always gives one comparative challenge: testing how far studying your site supports a stated factor. Listing bare stones, rooms, or castles in a tour-guide trap caps marks in Level 1 or 2. Always tie <strong>site-specific physical evidence</strong> directly to wider Norman power, society, or faith.</p>",
+            "<p><span class=\"para-ref\">[5.2]</span> Across these 16-mark <strong>historical statements</strong> (with zero SPaG marks), analyse the stated factor first using sharp site facts. Then compare two alternative factors fairly and end with a reasoned judgement. Launch the <strong>Historic Environment Studio</strong> below for 2027, 2028, and 2029 interactive practice without writing source provenance.</p>"
           ],
-          "text": "<p><span class=\"para-ref\">[5.1]</span> <strong>Paper 2B Question 4</strong> always gives one comparative challenge: testing how far studying your site supports a stated factor. Merely listing stones, rooms, or battle moves—the \"tour-guide trap\"—caps marks in Level 1 or 2. Always tie <strong>site-specific physical evidence</strong> directly to wider Norman power, society, or faith.</p>\n<p><span class=\"para-ref\">[5.2]</span> Across these 16-mark <strong>historical statements</strong> (with zero SPaG marks), analyse the stated factor first using sharp site facts. Then compare two alternative factors fairly and end with a reasoned judgement. Launch the <strong>Historic Environment Studio</strong> below for 2027, 2028, and 2029 interactive practice without writing source provenance.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> <strong>Paper 2B Question 4</strong> always gives one comparative challenge: testing how far studying your site supports a stated factor. Listing bare stones, rooms, or castles in a tour-guide trap caps marks in Level 1 or 2. Always tie <strong>site-specific physical evidence</strong> directly to wider Norman power, society, or faith.</p>\n<p><span class=\"para-ref\">[5.2]</span> Across these 16-mark <strong>historical statements</strong> (with zero SPaG marks), analyse the stated factor first using sharp site facts. Then compare two alternative factors fairly and end with a reasoned judgement. Launch the <strong>Historic Environment Studio</strong> below for 2027, 2028, and 2029 interactive practice without writing source provenance.</p>",
           "image": "/images/aqa_norman_england/hastings_phase3_feigned_retreat_victory.svg",
           "image_alt": "Natural Earth tactical map tracing Hastings feigned retreats, coastal Dover route, Berkhamsted surrender, and Westminster coronation",
           "caption": "Natural Earth aftermath map from Hastings to Berkhamsted and Westminster—demonstrating how physical site events fed national political outcomes in Q4 essays (Hub Cartography).",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> <strong>Paper 2B Question 4</strong> always gives one comparative challenge: testing how far studying your site supports a stated factor. Merely listing stones, rooms, or battle moves—the \"tour-guide trap\"—caps marks in Level 1 or 2. Always tie <strong>site-specific physical evidence</strong> directly to wider Norman power, society, or faith.</p>\n<p><span class=\"para-ref\">[5.2]</span> Across these 16-mark <strong>historical statements</strong> (with zero SPaG marks), analyse the stated factor first using sharp site facts. Then compare two alternative factors fairly and end with a reasoned judgement. Launch the <strong>Historic Environment Studio</strong> below for 2027, 2028, and 2029 interactive practice without writing source provenance.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> <strong>Paper 2B Question 4</strong> always gives one comparative challenge: testing how far studying your site supports a stated factor. Listing bare stones, rooms, or castles in a tour-guide trap caps marks in Level 1 or 2. Always tie <strong>site-specific physical evidence</strong> directly to wider Norman power, society, or faith.</p>\n<p><span class=\"para-ref\">[5.2]</span> Across these 16-mark <strong>historical statements</strong> (with zero SPaG marks), analyse the stated factor first using sharp site facts. Then compare two alternative factors fairly and end with a reasoned judgement. Launch the <strong>Historic Environment Studio</strong> below for 2027, 2028, and 2029 interactive practice without writing source provenance.</p>"
         }
       ],
       "workbook_stages": [
@@ -16657,7 +16669,7 @@ const unitData = {
           "level_4": "For 2027 Battle of Hastings essays, steep 750-metre Senlac Ridge and marshy flanks let Harold’s shieldwall resist for six hours after Stamford Bridge, before Pevensey’s coastal fort, high-angle archers, and feigned retreats broke the crest—marked later by Battle Abbey.",
           "step": 2,
           "heading": "How did terrain features and tactics decide the 2027 Battle of Hastings site?",
-          "prose_hash": "515a78983e"
+          "prose_hash": "1abc7f8d58"
         },
         {
           "stage": 3,
@@ -16705,7 +16717,7 @@ const unitData = {
           "level_4": "To hit Level 4 on 16-mark Paper 2B Question 4, test the stated factor first using concrete site-specific physical evidence tied to wider Norman context, evaluate two alternative factors equally well, and end with a comparative judgement.",
           "step": 5,
           "heading": "How do you avoid the tour-guide trap on Paper 2B Question 4?",
-          "prose_hash": "3959c4857d"
+          "prose_hash": "6db691156f"
         }
       ],
       "causal_domino_spine": {
@@ -16740,7 +16752,7 @@ const unitData = {
             "connective": "Connects Sussex terrain and combined-arms warfare straight to Norman victory and Battle Abbey’s foundation.",
             "question": "How did terrain features and tactics decide the 2027 Battle of Hastings site?",
             "step": 2,
-            "prose_hash": "515a78983e"
+            "prose_hash": "1abc7f8d58"
           },
           {
             "stage": 3,
@@ -16776,7 +16788,7 @@ const unitData = {
             "connective": "Unlocks full interactive tours, 3-phase battle maps, Feature Linkers, and 16-mark essay sandboxes below.",
             "question": "How do you avoid the tour-guide trap on Paper 2B Question 4?",
             "step": 5,
-            "prose_hash": "3959c4857d"
+            "prose_hash": "6db691156f"
           }
         ]
       },
@@ -16911,13 +16923,13 @@ const unitData = {
           {
             "stage": 1,
             "question": "By 1087, how many native Anglo-Saxon abbots still held office across England’s monasteries?",
-            "answer": "Only three",
+            "answer": "Saxon abbots had fought at Hastings, hidden Hereward at Ely, and kept English relics",
             "explanation": "Rapid replacement of Saxon abbots put loyal Norman leaders over almost every cloister."
           },
           {
             "stage": 2,
             "question": "Roughly how many monasteries did England grow to within decades after 1066 compared with sixty before?",
-            "answer": "Over two hundred and fifty",
+            "answer": "England’s sixty houses grew past 250 foundations",
             "explanation": "Norman royal and baronial patronage multiplied monastic foundations fourfold."
           },
           {
@@ -16939,22 +16951,28 @@ const unitData = {
             "explanation": "Monks surrendered private property, marriage, and personal independence."
           },
           {
+            "stage": 4,
+            "question": "Which monastic official handed daily leftover bread and old clothes to poor villagers at the gate?",
+            "answer": "The almoner",
+            "explanation": "Gatehouse almsgiving provided essential charity for widows and hungry poor."
+          },
+          {
             "stage": 5,
             "question": "What was an abbey scriptorium used for?",
             "answer": "Copied manuscripts on calfskin vellum",
             "explanation": "Monastic scriptoria built brilliant cathedral and abbey libraries."
           },
           {
-            "stage": 1,
-            "question": "Why did King William and Lanfranc replace most Anglo-Saxon abbots rapidly after 1070?",
-            "answer": "Patriotism at Hastings and Ely plus tighter royal loyalty",
-            "explanation": "Ely and Peterborough resistance convinced William abbeys needed French superiors."
+            "stage": 5,
+            "question": "Which major English abbey famously kept writing the Anglo-Saxon Chronicle in Old English up to 1154?",
+            "answer": "Peterborough Abbey",
+            "explanation": "Peterborough preserved native Old English annals long after other cloisters switched to Latin."
           },
           {
             "stage": 1,
             "tier": "schema",
             "question": "Why did Norman conquest bring both violent abbey clashes and massive monastic expansion?",
-            "answer": "Replacing patriotic Saxon abbots sparked resentment, yet guilt over bloodshed funded new priories",
+            "answer": "Replacing Saxon abbots caused clashes at Glastonbury, yet Hastings guilt funded over 250 foundations",
             "explanation": "Imposing Norman leadership caused friction like Glastonbury's riot, while penance for conquest drove huge patronage."
           },
           {
@@ -16963,13 +16981,6 @@ const unitData = {
             "question": "How did Lanfranc's Monastic Constitutions reshape daily life inside English abbey walls?",
             "answer": "Strict cloister silence, eight daily prayer offices, and shared charity replaced private comforts",
             "explanation": "Standardised rules stripped personal luxuries and enforced rigorous worship, obedience, and gatehouse hospitality."
-          },
-          {
-            "stage": 5,
-            "tier": "schema",
-            "question": "How did reformed monasteries serve wider English society beyond silent cloister prayer?",
-            "answer": "Almoners fed villagers, infirmaries healed sick travellers, and Latin scriptoria trained future bishops",
-            "explanation": "Abbeys acted as welfare hubs, hospitals, schools, and centres of historical writing across Norman England."
           }
         ]
       },
@@ -17862,9 +17873,11 @@ const unitData = {
             "shortLabel": "Castle Acre Priory"
           }
         ]
-      }
+      },
+      "narrative_audio_pending": true
     }
-  ]
+  ],
+  "narrative_audio_pending": true
 };
 if (typeof window !== 'undefined') {
   window.UNIT_DATA = unitData;

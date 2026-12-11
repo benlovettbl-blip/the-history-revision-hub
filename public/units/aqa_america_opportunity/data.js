@@ -400,9 +400,9 @@ window.UNIT_DATA = {
       "prefix": "KT 1.1",
       "thematic_strand": "Boom, Consumerism & Economic Divide",
       "title": "KT 1.1: The 1920s Economic ‘Boom’: Mass Production, Republican Policies & Inequality (1920–1929)",
-      "enquiry": "Why did the 1920s economic ‘boom’ enrich millions of Americans while leaving farmers and old industries behind?",
-      "enquiryQuestion": "Why did the 1920s economic ‘boom’ enrich millions of Americans while leaving farmers and old industries behind?",
-      "enquiry_question": "Why did the 1920s economic ‘boom’ enrich millions of Americans while leaving farmers and old industries behind?",
+      "enquiry": "Why did the 1920s boom enrich millions yet leave farmers and old trades behind?",
+      "enquiryQuestion": "Why did the 1920s boom enrich millions yet leave farmers and old trades behind?",
+      "enquiry_question": "Why did the 1920s boom enrich millions yet leave farmers and old trades behind?",
       "specification_anchor": "1.1 The 1920s economic ‘boom’: benefits, advertising, consumerism, hire purchase, and mass production (Henry Ford and the motor industry); Republican policies (tariffs, laissez-faire, tax cuts), stock market boom, and inequalities of wealth; groups left behind: farmers (overproduction and falling prices) and workers in old industries (coal, textiles, and railways).",
       "card_image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
       "card_position": "center center",
@@ -431,11 +431,11 @@ window.UNIT_DATA = {
           "theme_heading": "Henry Ford, Mass Production & the Motor Industry",
           "act_title": "Stage 1: Henry Ford, Mass Production & the Motor Industry — How did Henry Ford and mass production drive the 1920s economic ‘boom’?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> Between 1920 and 1929, the United States experienced a dazzling <strong>economic ‘boom’</strong> that lifted industrial output by half. At the heart of this transformation stood industrialist <strong>Henry Ford</strong>, who revolutionised the <strong>motor industry</strong> inside his vast Detroit factories. By introducing a moving assembly line where each worker fitted one identical part, Ford replaced slow craft workshops with rapid <strong>mass production</strong>.",
-            "<span class=\"para-ref\">[1.2]</span> Speed slashed costs dramatically. By 1925, a black Model T rolled off Ford’s line every ten seconds, dropping its price from $850 to just $295. Nearly twenty-six million cars filled American streets by 1929. Car manufacturing also created four million jobs across rubber, glass, steel, petrol, roadside diners, and concrete highway construction, spreading industrial <strong>benefits</strong> across northern cities."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Between 1920 and 1929, a booming US economy lifted factory output by half. At the heart of this <strong>economic ‘boom’</strong> stood Detroit car maker <strong>Henry Ford</strong>, who reshaped the <strong>motor industry</strong>. On his moving assembly line, each worker fitted one exact part. That <strong>mass production</strong> method replaced slow craft work with high-speed output.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Speed cut costs fast. By 1925, a Model T rolled off Ford’s line every ten seconds, dropping in price from $850 to $295. Nearly twenty-six million cars filled US streets by 1929. Car plants created four million jobs in steel, glass, rubber, petrol, diners, and highways, spreading major <strong>benefits</strong> across northern cities.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Between 1920 and 1929, the United States experienced a dazzling <strong>economic ‘boom’</strong> that lifted industrial output by half. At the heart of this transformation stood industrialist <strong>Henry Ford</strong>, who revolutionised the <strong>motor industry</strong> inside his vast Detroit factories. By introducing a moving assembly line where each worker fitted one identical part, Ford replaced slow craft workshops with rapid <strong>mass production</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Speed slashed costs dramatically. By 1925, a black Model T rolled off Ford’s line every ten seconds, dropping its price from $850 to just $295. Nearly twenty-six million cars filled American streets by 1929. Car manufacturing also created four million jobs across rubber, glass, steel, petrol, roadside diners, and concrete highway construction, spreading industrial <strong>benefits</strong> across northern cities.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Between 1920 and 1929, the United States experienced a dazzling <strong>economic ‘boom’</strong> that lifted industrial output by half. At the heart of this transformation stood industrialist <strong>Henry Ford</strong>, who revolutionised the <strong>motor industry</strong> inside his vast Detroit factories. By introducing a moving assembly line where each worker fitted one identical part, Ford replaced slow craft workshops with rapid <strong>mass production</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Speed slashed costs dramatically. By 1925, a black Model T rolled off Ford’s line every ten seconds, dropping its price from $850 to just $295. Nearly twenty-six million cars filled American streets by 1929. Car manufacturing also created four million jobs across rubber, glass, steel, petrol, roadside diners, and concrete highway construction, spreading industrial <strong>benefits</strong> across northern cities.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Between 1920 and 1929, a booming US economy lifted factory output by half. At the heart of this <strong>economic ‘boom’</strong> stood Detroit car maker <strong>Henry Ford</strong>, who reshaped the <strong>motor industry</strong>. On his moving assembly line, each worker fitted one exact part. That <strong>mass production</strong> method replaced slow craft work with high-speed output.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Speed cut costs fast. By 1925, a Model T rolled off Ford’s line every ten seconds, dropping in price from $850 to $295. Nearly twenty-six million cars filled US streets by 1929. Car plants created four million jobs in steel, glass, rubber, petrol, diners, and highways, spreading major <strong>benefits</strong> across northern cities.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Between 1920 and 1929, a booming US economy lifted factory output by half. At the heart of this <strong>economic ‘boom’</strong> stood Detroit car maker <strong>Henry Ford</strong>, who reshaped the <strong>motor industry</strong>. On his moving assembly line, each worker fitted one exact part. That <strong>mass production</strong> method replaced slow craft work with high-speed output.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Speed cut costs fast. By 1925, a Model T rolled off Ford’s line every ten seconds, dropping in price from $850 to $295. Nearly twenty-six million cars filled US streets by 1929. Car plants created four million jobs in steel, glass, rubber, petrol, diners, and highways, spreading major <strong>benefits</strong> across northern cities.</p>",
           "level_4": "Henry Ford’s moving assembly line used mass production to build a Model T every ten seconds by 1925, cutting prices to $295 and stimulating steel, rubber, glass, petrol, and roadbuilding across the motor industry.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l01_b1_ford_factory_cars.jpg",
@@ -450,11 +450,11 @@ window.UNIT_DATA = {
           "theme_heading": "Consumerism, Advertising & Hire Purchase",
           "act_title": "Stage 2: Consumerism, Advertising & Hire Purchase — Why did advertising and hire purchase transform everyday American consumerism?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Cheap electricity powered a wave of middle-class <strong>consumerism</strong> across urban America. Between 1920 and 1929, the share of wired homes jumped from one-third to nearly seventy per cent. Families rushed to buy electric vacuum cleaners, washing machines, toasters, and refrigerators, freeing hours of exhausting domestic chores and driving factory orders higher every year.",
-            "<span class=\"para-ref\">[2.2]</span> Two clever sales methods turned cautious savers into eager shoppers. First, modern <strong>advertising</strong> filled glossy magazines, highway billboards, and radio broadcasts with colourful slogans promising happiness and status. Second, <strong>hire purchase</strong> plans—known as \"buy now, pay later\"—let buyers take home cars and radios for a tiny deposit and monthly instalments, masking growing household debt."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Cheap power sparked a wave of urban <strong>consumerism</strong>. Between 1920 and 1929, wired homes jumped from one-third to nearly seventy per cent. Families bought electric vacuum cleaners, washers, toasters, and fridges, saving hours of hard chores and keeping factories busy.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Two smart sales methods drove American consumerism among buyers. First, modern <strong>advertising</strong> filled bright magazines, billboards, and radio shows with glossy slogans. Second, <strong>hire purchase</strong> let shoppers buy goods for a small deposit and monthly payments. Millions took home cars and radios on credit while piling up hidden household debt.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Cheap electricity powered a wave of middle-class <strong>consumerism</strong> across urban America. Between 1920 and 1929, the share of wired homes jumped from one-third to nearly seventy per cent. Families rushed to buy electric vacuum cleaners, washing machines, toasters, and refrigerators, freeing hours of exhausting domestic chores and driving factory orders higher every year.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Two clever sales methods turned cautious savers into eager shoppers. First, modern <strong>advertising</strong> filled glossy magazines, highway billboards, and radio broadcasts with colourful slogans promising happiness and status. Second, <strong>hire purchase</strong> plans—known as \"buy now, pay later\"—let buyers take home cars and radios for a tiny deposit and monthly instalments, masking growing household debt.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Cheap electricity powered a wave of middle-class <strong>consumerism</strong> across urban America. Between 1920 and 1929, the share of wired homes jumped from one-third to nearly seventy per cent. Families rushed to buy electric vacuum cleaners, washing machines, toasters, and refrigerators, freeing hours of exhausting domestic chores and driving factory orders higher every year.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Two clever sales methods turned cautious savers into eager shoppers. First, modern <strong>advertising</strong> filled glossy magazines, highway billboards, and radio broadcasts with colourful slogans promising happiness and status. Second, <strong>hire purchase</strong> plans—known as \"buy now, pay later\"—let buyers take home cars and radios for a tiny deposit and monthly instalments, masking growing household debt.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Cheap power sparked a wave of urban <strong>consumerism</strong>. Between 1920 and 1929, wired homes jumped from one-third to nearly seventy per cent. Families bought electric vacuum cleaners, washers, toasters, and fridges, saving hours of hard chores and keeping factories busy.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Two smart sales methods drove American consumerism among buyers. First, modern <strong>advertising</strong> filled bright magazines, billboards, and radio shows with glossy slogans. Second, <strong>hire purchase</strong> let shoppers buy goods for a small deposit and monthly payments. Millions took home cars and radios on credit while piling up hidden household debt.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Cheap power sparked a wave of urban <strong>consumerism</strong>. Between 1920 and 1929, wired homes jumped from one-third to nearly seventy per cent. Families bought electric vacuum cleaners, washers, toasters, and fridges, saving hours of hard chores and keeping factories busy.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Two smart sales methods drove American consumerism among buyers. First, modern <strong>advertising</strong> filled bright magazines, billboards, and radio shows with glossy slogans. Second, <strong>hire purchase</strong> let shoppers buy goods for a small deposit and monthly payments. Millions took home cars and radios on credit while piling up hidden household debt.</p>",
           "level_4": "Radio jingles and slick magazine advertising persuaded families to embrace consumerism, while hire purchase instalment plans let workers buy fridges, vacuum cleaners, and cars without saving the full cash price first.",
           "isReversed": true,
           "concept_widget": {
@@ -488,7 +488,7 @@ window.UNIT_DATA = {
             "eyebrow": "Economic Mechanism",
             "title": "How Mass Production, Electricity & Credit Powered the Boom",
             "placement": "stage",
-            "prose_hash": "c39de39e52ca"
+            "prose_hash": "ea2d14df094b"
           }
         },
         {
@@ -499,11 +499,11 @@ window.UNIT_DATA = {
           "theme_heading": "Republican Policies & the Stock Market Boom",
           "act_title": "Stage 3: Republican Policies & the Stock Market Boom — How did Republican policies encourage industrial growth and the stock market boom?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> Three successive Republican presidents—Warren Harding, Calvin Coolidge, and Herbert Hoover—backed big business wholeheartedly. Under Coolidge’s motto \"the business of America is business\", <strong>Republican policies</strong> rested on three pillars. First, <strong>laissez-faire</strong> kept government rules, trade unions, and workplace inspectors weak so owners kept costs low.",
-            "<span class=\"para-ref\">[3.2]</span> Second, high <strong>tariffs</strong>—especially the 1922 Fordney-McCumber Tariff—taxed foreign imports heavily, protecting American makers from European competition. Third, sharp <strong>tax cuts</strong> under Treasury Secretary Andrew Mellon left wealthy investors with millions to invest. Flush with spare cash, banks and ordinary clerks poured money into Wall Street shares, driving a speculative <strong>stock market boom</strong> where prices climbed far faster than real factory sales."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Three Republican presidents, Warren Harding, Calvin Coolidge, and Herbert Hoover, backed big business closely. Under Coolidge’s rule that \"the business of America is business\", <strong>Republican policies</strong> kept control light. First, <strong>laissez-faire</strong> kept state rules, trade unions, and safety checks weak so firms kept costs down.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Second, high <strong>tariffs</strong> such as the 1922 Fordney-McCumber Tariff taxed foreign imports to protect US makers. Third, Andrew Mellon’s deep <strong>tax cuts</strong> left wealthy investors flush with spare cash. Banks and clerks poured funds into Wall Street shares, driving a risky <strong>stock market boom</strong> built on credit.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Three successive Republican presidents—Warren Harding, Calvin Coolidge, and Herbert Hoover—backed big business wholeheartedly. Under Coolidge’s motto \"the business of America is business\", <strong>Republican policies</strong> rested on three pillars. First, <strong>laissez-faire</strong> kept government rules, trade unions, and workplace inspectors weak so owners kept costs low.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Second, high <strong>tariffs</strong>—especially the 1922 Fordney-McCumber Tariff—taxed foreign imports heavily, protecting American makers from European competition. Third, sharp <strong>tax cuts</strong> under Treasury Secretary Andrew Mellon left wealthy investors with millions to invest. Flush with spare cash, banks and ordinary clerks poured money into Wall Street shares, driving a speculative <strong>stock market boom</strong> where prices climbed far faster than real factory sales.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Three successive Republican presidents—Warren Harding, Calvin Coolidge, and Herbert Hoover—backed big business wholeheartedly. Under Coolidge’s motto \"the business of America is business\", <strong>Republican policies</strong> rested on three pillars. First, <strong>laissez-faire</strong> kept government rules, trade unions, and workplace inspectors weak so owners kept costs low.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Second, high <strong>tariffs</strong>—especially the 1922 Fordney-McCumber Tariff—taxed foreign imports heavily, protecting American makers from European competition. Third, sharp <strong>tax cuts</strong> under Treasury Secretary Andrew Mellon left wealthy investors with millions to invest. Flush with spare cash, banks and ordinary clerks poured money into Wall Street shares, driving a speculative <strong>stock market boom</strong> where prices climbed far faster than real factory sales.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Three Republican presidents, Warren Harding, Calvin Coolidge, and Herbert Hoover, backed big business closely. Under Coolidge’s rule that \"the business of America is business\", <strong>Republican policies</strong> kept control light. First, <strong>laissez-faire</strong> kept state rules, trade unions, and safety checks weak so firms kept costs down.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Second, high <strong>tariffs</strong> such as the 1922 Fordney-McCumber Tariff taxed foreign imports to protect US makers. Third, Andrew Mellon’s deep <strong>tax cuts</strong> left wealthy investors flush with spare cash. Banks and clerks poured funds into Wall Street shares, driving a risky <strong>stock market boom</strong> built on credit.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Three Republican presidents, Warren Harding, Calvin Coolidge, and Herbert Hoover, backed big business closely. Under Coolidge’s rule that \"the business of America is business\", <strong>Republican policies</strong> kept control light. First, <strong>laissez-faire</strong> kept state rules, trade unions, and safety checks weak so firms kept costs down.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Second, high <strong>tariffs</strong> such as the 1922 Fordney-McCumber Tariff taxed foreign imports to protect US makers. Third, Andrew Mellon’s deep <strong>tax cuts</strong> left wealthy investors flush with spare cash. Banks and clerks poured funds into Wall Street shares, driving a risky <strong>stock market boom</strong> built on credit.</p>",
           "level_4": "Republican policies combined protective tariffs (Fordney-McCumber 1922), tax cuts for the rich, and laissez-faire hands-off regulation, boosting corporate profits and tempting millions into a reckless stock market boom.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l01_b3_wall_street_1920s.jpg",
@@ -518,11 +518,11 @@ window.UNIT_DATA = {
           "theme_heading": "Farmers & Old Industries Left Behind",
           "act_title": "Stage 4: Farmers & Old Industries Left Behind — Why did farmers and workers in old industries miss out on 1920s prosperity?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> Beneath the glitter of Detroit and New York, nearly half of all Americans saw no share in the boom. Thirty million <strong>farmers</strong> faced devastating hardship after 1920. During the First World War, high crop prices had tempted farmers to borrow heavily for tractors and land. Once European farms recovered and foreign countries retaliated against US tariffs, American wheat and cotton faced crushing <strong>overproduction</strong>.",
-            "<span class=\"para-ref\">[4.2]</span> Huge surpluses triggered catastrophic <strong>falling prices</strong>, cutting average farm incomes in half and forcing six hundred thousand rural families off foreclosed land. Meanwhile, workers in <strong>old industries</strong> fared little better. Coal mining slumped as homes switched to oil and electricity; New England textiles bled jobs to synthetic rayon and low-wage southern mills; and railways lost freight to highways."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Outside Detroit and New York, huge groups were left behind as nearly half missed the boom. Thirty million <strong>farmers</strong> faced deep pain after 1920. Wartime demand had pushed them to borrow heavily for land and tractors. When European farms recovered and rival states taxed US crops, wheat and cotton suffered sharp agricultural <strong>overproduction</strong>.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Huge surpluses brought steep <strong>falling prices</strong>, halving farm pay and driving six hundred thousand families off foreclosed land. Workers in <strong>old industries</strong> fared little better. Coal mines shrank as homes switched to oil and power. New England textile mills lost sales to southern mills and rayon, while railways lost freight to roads.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Beneath the glitter of Detroit and New York, nearly half of all Americans saw no share in the boom. Thirty million <strong>farmers</strong> faced devastating hardship after 1920. During the First World War, high crop prices had tempted farmers to borrow heavily for tractors and land. Once European farms recovered and foreign countries retaliated against US tariffs, American wheat and cotton faced crushing <strong>overproduction</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Huge surpluses triggered catastrophic <strong>falling prices</strong>, cutting average farm incomes in half and forcing six hundred thousand rural families off foreclosed land. Meanwhile, workers in <strong>old industries</strong> fared little better. Coal mining slumped as homes switched to oil and electricity; New England textiles bled jobs to synthetic rayon and low-wage southern mills; and railways lost freight to highways.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Beneath the glitter of Detroit and New York, nearly half of all Americans saw no share in the boom. Thirty million <strong>farmers</strong> faced devastating hardship after 1920. During the First World War, high crop prices had tempted farmers to borrow heavily for tractors and land. Once European farms recovered and foreign countries retaliated against US tariffs, American wheat and cotton faced crushing <strong>overproduction</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Huge surpluses triggered catastrophic <strong>falling prices</strong>, cutting average farm incomes in half and forcing six hundred thousand rural families off foreclosed land. Meanwhile, workers in <strong>old industries</strong> fared little better. Coal mining slumped as homes switched to oil and electricity; New England textiles bled jobs to synthetic rayon and low-wage southern mills; and railways lost freight to highways.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Outside Detroit and New York, huge groups were left behind as nearly half missed the boom. Thirty million <strong>farmers</strong> faced deep pain after 1920. Wartime demand had pushed them to borrow heavily for land and tractors. When European farms recovered and rival states taxed US crops, wheat and cotton suffered sharp agricultural <strong>overproduction</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Huge surpluses brought steep <strong>falling prices</strong>, halving farm pay and driving six hundred thousand families off foreclosed land. Workers in <strong>old industries</strong> fared little better. Coal mines shrank as homes switched to oil and power. New England textile mills lost sales to southern mills and rayon, while railways lost freight to roads.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Outside Detroit and New York, huge groups were left behind as nearly half missed the boom. Thirty million <strong>farmers</strong> faced deep pain after 1920. Wartime demand had pushed them to borrow heavily for land and tractors. When European farms recovered and rival states taxed US crops, wheat and cotton suffered sharp agricultural <strong>overproduction</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Huge surpluses brought steep <strong>falling prices</strong>, halving farm pay and driving six hundred thousand families off foreclosed land. Workers in <strong>old industries</strong> fared little better. Coal mines shrank as homes switched to oil and power. New England textile mills lost sales to southern mills and rayon, while railways lost freight to roads.</p>",
           "level_4": "When European farms recovered after WWI, American farmers suffered severe overproduction and falling prices, while old industries—coal, textiles, and railways—lost markets to oil, rayon, and motor lorries.",
           "isReversed": true,
           "image": "/images/aqa_america_opportunity/l01_ex_midwest_farm_1920s.jpg",
@@ -537,11 +537,11 @@ window.UNIT_DATA = {
           "theme_heading": "Deepening Inequalities of Wealth Across America",
           "act_title": "Stage 5: Deepening Inequalities of Wealth Across America — How deep were inequalities of wealth across the United States by 1929?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> By 1929, uneven prosperity of the boom and glaring <strong>inequalities of wealth</strong> (alongside agricultural problems) split the United States into two separate nations. While corporate profits jumped over sixty per cent, average industrial wages crept up far more slowly. The richest five per cent of Americans pocketed roughly one-third of all national income, whereas forty-two per cent of households earned under $1,500 a year—too little for basic comfort.",
-            "<span class=\"para-ref\">[5.2]</span> African American sharecroppers in the South, Black newcomers crowded into northern tenements during the Great Migration, and recent immigrants in steel towns earned the lowest pay and faced constant layoffs. By autumn 1929, factories were turning out more cars and radios than cash-strapped workers could ever afford to buy, leaving the glittering boom resting on fragile credit."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By 1929, uneven prosperity and stark <strong>inequalities of wealth</strong> divided the United States in two. While firm profits jumped sixty per cent, average wages rose slowly. The richest five per cent took one-third of all income, while forty-two per cent of homes earned under $1,500 a year, too little for basic comfort.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Black sharecroppers in the South, Black newcomers crowding northern flats during the Great Migration, and recent migrants in steel towns earned the lowest wages and faced quick layoffs. By autumn 1929, factories turned out more cars and radios than cash-strapped workers could ever afford.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By 1929, uneven prosperity of the boom and glaring <strong>inequalities of wealth</strong> (alongside agricultural problems) split the United States into two separate nations. While corporate profits jumped over sixty per cent, average industrial wages crept up far more slowly. The richest five per cent of Americans pocketed roughly one-third of all national income, whereas forty-two per cent of households earned under $1,500 a year—too little for basic comfort.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> African American sharecroppers in the South, Black newcomers crowded into northern tenements during the Great Migration, and recent immigrants in steel towns earned the lowest pay and faced constant layoffs. By autumn 1929, factories were turning out more cars and radios than cash-strapped workers could ever afford to buy, leaving the glittering boom resting on fragile credit.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By 1929, uneven prosperity of the boom and glaring <strong>inequalities of wealth</strong> (alongside agricultural problems) split the United States into two separate nations. While corporate profits jumped over sixty per cent, average industrial wages crept up far more slowly. The richest five per cent of Americans pocketed roughly one-third of all national income, whereas forty-two per cent of households earned under $1,500 a year—too little for basic comfort.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> African American sharecroppers in the South, Black newcomers crowded into northern tenements during the Great Migration, and recent immigrants in steel towns earned the lowest pay and faced constant layoffs. By autumn 1929, factories were turning out more cars and radios than cash-strapped workers could ever afford to buy, leaving the glittering boom resting on fragile credit.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By 1929, uneven prosperity and stark <strong>inequalities of wealth</strong> divided the United States in two. While firm profits jumped sixty per cent, average wages rose slowly. The richest five per cent took one-third of all income, while forty-two per cent of homes earned under $1,500 a year, too little for basic comfort.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Black sharecroppers in the South, Black newcomers crowding northern flats during the Great Migration, and recent migrants in steel towns earned the lowest wages and faced quick layoffs. By autumn 1929, factories turned out more cars and radios than cash-strapped workers could ever afford.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By 1929, uneven prosperity and stark <strong>inequalities of wealth</strong> divided the United States in two. While firm profits jumped sixty per cent, average wages rose slowly. The richest five per cent took one-third of all income, while forty-two per cent of homes earned under $1,500 a year, too little for basic comfort.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Black sharecroppers in the South, Black newcomers crowding northern flats during the Great Migration, and recent migrants in steel towns earned the lowest wages and faced quick layoffs. By autumn 1929, factories turned out more cars and radios than cash-strapped workers could ever afford.</p>",
           "level_4": "Despite rising national income, stark inequalities of wealth left the richest 5% holding a third of all personal income while 42% of American families—especially rural, Black, and old-industry households—lived below the poverty line.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/atlas/aqa_america_era_1_boom_farm_belt_great_migration_1920_1929.svg",
@@ -564,7 +564,7 @@ window.UNIT_DATA = {
           "trigger": "Moving Assembly Line, cutting Model T prices from $850 to $295.",
           "desc": "economic ‘boom’ • mass production • Henry Ford • motor industry",
           "connective": "Lowered prices sharply and drove huge demand for glass, rubber, steel, petrol, and paved roads.",
-          "prose_hash": "6accea89f2"
+          "prose_hash": "cd834b8560"
         },
         {
           "stage": 2,
@@ -580,7 +580,7 @@ window.UNIT_DATA = {
           "trigger": "Hire Purchase Credit, allowing families to buy radios and fridges in instalments.",
           "desc": "consumerism • advertising • hire purchase • electrification",
           "connective": "Enabled ordinary wage earners to afford modern electric appliances through weekly instalment debt.",
-          "prose_hash": "c39de39e52"
+          "prose_hash": "ea2d14df09"
         },
         {
           "stage": 3,
@@ -596,7 +596,7 @@ window.UNIT_DATA = {
           "trigger": "Fordney-McCumber Tariff & Tax Cuts, shielding US firms from foreign rivals.",
           "desc": "Republican policies • tariffs • laissez-faire • tax cuts • stock market boom",
           "connective": "Pumped vast profits into corporate shares while encouraging ordinary citizens to speculate on borrowed credit.",
-          "prose_hash": "ce91d93154"
+          "prose_hash": "733018af3e"
         },
         {
           "stage": 4,
@@ -612,7 +612,7 @@ window.UNIT_DATA = {
           "trigger": "European Farm Recovery & Synthetic Fibres, slashing crop and coal prices.",
           "desc": "farmers • overproduction • falling prices • old industries • coal • textiles • railways",
           "connective": "Locked half of America out of prosperity as farm incomes halved and traditional mining towns sank into poverty.",
-          "prose_hash": "d48f618833"
+          "prose_hash": "736aca90cb"
         },
         {
           "stage": 5,
@@ -628,7 +628,7 @@ window.UNIT_DATA = {
           "trigger": "Corporate profits jumped sixty per cent while industrial wages crept up slowly.",
           "desc": "inequalities of wealth • poverty line • regional divide • Great Migration",
           "connective": "Richest five per cent took one-third of income; forty-two per cent of households earned under $1,500, leaving workers unable to buy factory goods.",
-          "prose_hash": "f3d0bc3ccf"
+          "prose_hash": "bd48d178f2"
         }
       ],
       "causal_domino_spine": {
@@ -647,7 +647,7 @@ window.UNIT_DATA = {
             "connective": "Lowered prices sharply and drove huge demand for glass, rubber, steel, petrol, and paved roads.",
             "questionHeading": "How did Henry Ford and mass production drive the 1920s economic ‘boom’?",
             "question": "How did Henry Ford and mass production drive the 1920s economic ‘boom’?",
-            "prose_hash": "6accea89f2"
+            "prose_hash": "cd834b8560"
           },
           {
             "step": 2,
@@ -661,7 +661,7 @@ window.UNIT_DATA = {
             "connective": "Enabled ordinary wage earners to afford modern electric appliances through weekly instalment debt.",
             "questionHeading": "Why did advertising and hire purchase transform everyday American consumerism?",
             "question": "Why did advertising and hire purchase transform everyday American consumerism?",
-            "prose_hash": "c39de39e52"
+            "prose_hash": "ea2d14df09"
           },
           {
             "step": 3,
@@ -675,7 +675,7 @@ window.UNIT_DATA = {
             "connective": "Pumped vast profits into corporate shares while encouraging ordinary citizens to speculate on borrowed credit.",
             "questionHeading": "How did Republican policies encourage industrial growth and the stock market boom?",
             "question": "How did Republican policies encourage industrial growth and the stock market boom?",
-            "prose_hash": "ce91d93154"
+            "prose_hash": "733018af3e"
           },
           {
             "step": 4,
@@ -689,7 +689,7 @@ window.UNIT_DATA = {
             "connective": "Locked half of America out of prosperity as farm incomes halved and traditional mining towns sank into poverty.",
             "questionHeading": "Why did farmers and workers in old industries miss out on 1920s prosperity?",
             "question": "Why did farmers and workers in old industries miss out on 1920s prosperity?",
-            "prose_hash": "d48f618833"
+            "prose_hash": "736aca90cb"
           },
           {
             "step": 5,
@@ -703,7 +703,7 @@ window.UNIT_DATA = {
             "connective": "Richest five per cent took one-third of income; forty-two per cent of households earned under $1,500, leaving workers unable to buy factory goods.",
             "questionHeading": "How deep were inequalities of wealth across the United States by 1929?",
             "question": "How deep were inequalities of wealth across the United States by 1929?",
-            "prose_hash": "f3d0bc3ccf"
+            "prose_hash": "bd48d178f2"
           }
         ]
       },
@@ -960,15 +960,15 @@ window.UNIT_DATA = {
           "tier": "schema",
           "question": "How did mass production and new sales methods combine to drive 1920s urban consumerism?",
           "options": [
-            "Moving assembly lines slashed prices while electricity, advertising, and instalments boosted household buying",
+            "Ford’s assembly line cut prices while cheap power, advertising, and hire purchase boosted buying",
             "High farm tariffs lowered food costs while federal grants wired rural cottages for free",
             "Trade union campaigns doubled industrial wages while banning credit sales on family radios",
             "European banks lent money directly to Detroit workshops to replace electric home appliances"
           ],
-          "answer": "Moving assembly lines slashed prices while electricity, advertising, and instalments boosted household buying",
+          "answer": "Ford’s assembly line cut prices while cheap power, advertising, and hire purchase boosted buying",
           "explanation": "Ford’s assembly line made cars affordable, while wired homes, glossy adverts, and hire purchase plans fuelled booming consumer demand.",
           "q": "How did mass production and new sales methods combine to drive 1920s urban consumerism?",
-          "a": "Moving assembly lines slashed prices while electricity, advertising, and instalments boosted household buying"
+          "a": "Ford’s assembly line cut prices while cheap power, advertising, and hire purchase boosted buying"
         },
         {
           "id": "aqa_america_opportunity_l1_q5",
@@ -1071,12 +1071,12 @@ window.UNIT_DATA = {
           "question": "Why did Treasury Secretary Andrew Mellon cut federal income taxes on the wealthy?",
           "options": [
             "To force factories to close early",
-            "To encourage rich investors to put spare capital into factories and shares",
+            "So wealthy investors sat flush with spare cash to pour into shares",
             "To pay higher wages to cotton pickers",
             "To abolish the New York Stock Exchange"
           ],
-          "a": "To encourage rich investors to put spare capital into factories and shares",
-          "answer": "To encourage rich investors to put spare capital into factories and shares",
+          "a": "So wealthy investors sat flush with spare cash to pour into shares",
+          "answer": "So wealthy investors sat flush with spare cash to pour into shares",
           "explanation": "Tax cuts left wealthy elites with surplus capital that poured into business and Wall Street."
         },
         {
@@ -1085,13 +1085,13 @@ window.UNIT_DATA = {
           "q": "What danger lay beneath the late-1920s Wall Street stock market boom?",
           "question": "What danger lay beneath the late-1920s Wall Street stock market boom?",
           "options": [
-            "Share prices rose far faster than real factory production and relied on credit",
+            "Banks and clerks poured borrowed credit into Wall Street shares",
             "Only foreign governments could buy shares",
             "Banks refused to lend money to brokers",
             "Share prices never changed between 1925 and 1929"
           ],
-          "a": "Share prices rose far faster than real factory production and relied on credit",
-          "answer": "Share prices rose far faster than real factory production and relied on credit",
+          "a": "Banks and clerks poured borrowed credit into Wall Street shares",
+          "answer": "Banks and clerks poured borrowed credit into Wall Street shares",
           "explanation": "Speculation inflated a brittle bubble that depended on continuous confidence and loans."
         },
         {
@@ -1101,12 +1101,12 @@ window.UNIT_DATA = {
           "question": "Why did American farmers suffer severe overproduction after 1920?",
           "options": [
             "Americans stopped eating bread completely",
-            "European farms recovered after WWI and foreign tariffs blocked US crop exports",
+            "European farms recovered and rival states taxed US crops, causing surpluses",
             "The federal government banned tractors in 1921",
             "Southern farms switched to producing motor cars"
           ],
-          "a": "European farms recovered after WWI and foreign tariffs blocked US crop exports",
-          "answer": "European farms recovered after WWI and foreign tariffs blocked US crop exports",
+          "a": "European farms recovered and rival states taxed US crops, causing surpluses",
+          "answer": "European farms recovered and rival states taxed US crops, causing surpluses",
           "explanation": "Lost export markets left huge grain and cotton surpluses that halved farm prices."
         },
         {
@@ -1145,13 +1145,13 @@ window.UNIT_DATA = {
           "q": "What hurt traditional cotton textile mills in New England during the 1920s?",
           "question": "What hurt traditional cotton textile mills in New England during the 1920s?",
           "options": [
-            "Synthetic rayon and low-wage southern mills",
+            "Southern textile mills and shiny rayon took New England’s sales",
             "A ban on all cotton clothing",
             "Lack of steamships to carry cloth",
             "Free electricity in Massachusetts"
           ],
-          "a": "Synthetic rayon and low-wage southern mills",
-          "answer": "Synthetic rayon and low-wage southern mills",
+          "a": "Southern textile mills and shiny rayon took New England’s sales",
+          "answer": "Southern textile mills and shiny rayon took New England’s sales",
           "explanation": "Fashion shifted toward artificial fabrics while mills moved south for lower wages."
         },
         {
@@ -1178,15 +1178,15 @@ window.UNIT_DATA = {
           "tier": "schema",
           "question": "Why did uneven prosperity across farming and wages threaten to stall the 1920s boom?",
           "options": [
-            "Foreclosed farmers and low-paid households left factories making goods ordinary people could not buy",
+            "Foreclosed farmers and low-wage workers could not afford the cars and radios factories made",
             "Strong southern labour unions forced northern car plants to cut output during summer 1929",
             "European wheat shortages drove American farm prices so high that city workers stopped shopping",
             "Coal mines expanded too rapidly, leaving electrical factories short of steel and skilled workers"
           ],
-          "answer": "Foreclosed farmers and low-paid households left factories making goods ordinary people could not buy",
+          "answer": "Foreclosed farmers and low-wage workers could not afford the cars and radios factories made",
           "explanation": "With farm incomes halved and forty-two per cent of families earning under $1,500, consumer demand dried up beneath overproducing factories.",
           "q": "Why did uneven prosperity across farming and wages threaten to stall the 1920s boom?",
-          "a": "Foreclosed farmers and low-paid households left factories making goods ordinary people could not buy"
+          "a": "Foreclosed farmers and low-wage workers could not afford the cars and radios factories made"
         },
         {
           "id": "aqa_america_opportunity_l1_q19",
@@ -1210,12 +1210,12 @@ window.UNIT_DATA = {
           "question": "Which groups consistently earned the lowest pay and faced the worst insecurity during the 1920s?",
           "options": [
             "Wall Street stockbrokers and car executives",
-            "Sharecroppers, Black industrial newcomers, recent immigrants, and coal miners",
+            "Black sharecroppers, northern Great Migration newcomers, and recent migrants",
             "Advertising executives in New York",
             "Hollywood cinema studio owners"
           ],
-          "a": "Sharecroppers, Black industrial newcomers, recent immigrants, and coal miners",
-          "answer": "Sharecroppers, Black industrial newcomers, recent immigrants, and coal miners",
+          "a": "Black sharecroppers, northern Great Migration newcomers, and recent migrants",
+          "answer": "Black sharecroppers, northern Great Migration newcomers, and recent migrants",
           "explanation": "Prosperity bypassed rural, racial minority, immigrant, and old-industry households."
         }
       ],
@@ -1602,7 +1602,8 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "narrative_audio_pending": true
     },
     {
       "id": "aqa_america_opportunity_l02",
@@ -1647,11 +1648,11 @@ window.UNIT_DATA = {
           "theme_heading": "The Jazz Age, Cinema & ‘Talkies’",
           "act_title": "Stage 1: The Jazz Age, Cinema & ‘Talkies’ — How did jazz and cinema transform popular culture in the 1920s?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> Rising city wages and shorter working hours sparked a vibrant explosion in <strong>popular culture</strong> and commercial <strong>entertainment</strong>. African American musicians migrating north carried <strong>jazz</strong> from New Orleans into Chicago dance halls and New York’s Harlem Renaissance. Trailblazers such as King Oliver, Louis Armstrong, Bessie Smith, and Duke Ellington electrified youth with upbeat rhythms, though segregated clubs often barred Black listeners from white audiences.",
-            "<span class=\"para-ref\">[1.2]</span> Simultaneously, Hollywood became the world’s film capital. Weekly <strong>cinema</strong> attendance doubled from fifty million in 1920 to over one hundred million by 1929. Audiences adored silent stars like Charlie Chaplin and Rudolph Valentino. Then Warner Brothers released <em>The Jazz Singer</em> in 1927, launching synchronised sound <strong>talkies</strong> that set national standards in fashion, slang, and romance."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Higher city wages and shorter shifts sparked lively <strong>popular culture</strong> and commercial <strong>entertainment</strong>. Moving north, Black artists brought <strong>jazz</strong> from New Orleans to Chicago halls and New York’s <strong>Harlem Renaissance</strong>. Stars like King Oliver, Louis Armstrong, Bessie Smith, and Duke Ellington thrilled young fans, though segregated clubs often barred Black guests.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> At the same time, Hollywood boomed. Weekly <strong>cinema</strong> sales doubled from fifty million in 1920 to over one hundred million by 1929. Fans loved Charlie Chaplin and Rudolph Valentino. In 1927, <em>The Jazz Singer</em> launched sound <strong>talkies</strong>, shaping slang, fashion, and romance nationwide.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Rising city wages and shorter working hours sparked a vibrant explosion in <strong>popular culture</strong> and commercial <strong>entertainment</strong>. African American musicians migrating north carried <strong>jazz</strong> from New Orleans into Chicago dance halls and New York’s Harlem Renaissance. Trailblazers such as King Oliver, Louis Armstrong, Bessie Smith, and Duke Ellington electrified youth with upbeat rhythms, though segregated clubs often barred Black listeners from white audiences.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Simultaneously, Hollywood became the world’s film capital. Weekly <strong>cinema</strong> attendance doubled from fifty million in 1920 to over one hundred million by 1929. Audiences adored silent stars like Charlie Chaplin and Rudolph Valentino. Then Warner Brothers released <em>The Jazz Singer</em> in 1927, launching synchronised sound <strong>talkies</strong> that set national standards in fashion, slang, and romance.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Rising city wages and shorter working hours sparked a vibrant explosion in <strong>popular culture</strong> and commercial <strong>entertainment</strong>. African American musicians migrating north carried <strong>jazz</strong> from New Orleans into Chicago dance halls and New York’s Harlem Renaissance. Trailblazers such as King Oliver, Louis Armstrong, Bessie Smith, and Duke Ellington electrified youth with upbeat rhythms, though segregated clubs often barred Black listeners from white audiences.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Simultaneously, Hollywood became the world’s film capital. Weekly <strong>cinema</strong> attendance doubled from fifty million in 1920 to over one hundred million by 1929. Audiences adored silent stars like Charlie Chaplin and Rudolph Valentino. Then Warner Brothers released <em>The Jazz Singer</em> in 1927, launching synchronised sound <strong>talkies</strong> that set national standards in fashion, slang, and romance.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Higher city wages and shorter shifts sparked lively <strong>popular culture</strong> and commercial <strong>entertainment</strong>. Moving north, Black artists brought <strong>jazz</strong> from New Orleans to Chicago halls and New York’s <strong>Harlem Renaissance</strong>. Stars like King Oliver, Louis Armstrong, Bessie Smith, and Duke Ellington thrilled young fans, though segregated clubs often barred Black guests.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> At the same time, Hollywood boomed. Weekly <strong>cinema</strong> sales doubled from fifty million in 1920 to over one hundred million by 1929. Fans loved Charlie Chaplin and Rudolph Valentino. In 1927, <em>The Jazz Singer</em> launched sound <strong>talkies</strong>, shaping slang, fashion, and romance nationwide.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Higher city wages and shorter shifts sparked lively <strong>popular culture</strong> and commercial <strong>entertainment</strong>. Moving north, Black artists brought <strong>jazz</strong> from New Orleans to Chicago halls and New York’s <strong>Harlem Renaissance</strong>. Stars like King Oliver, Louis Armstrong, Bessie Smith, and Duke Ellington thrilled young fans, though segregated clubs often barred Black guests.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> At the same time, Hollywood boomed. Weekly <strong>cinema</strong> sales doubled from fifty million in 1920 to over one hundred million by 1929. Fans loved Charlie Chaplin and Rudolph Valentino. In 1927, <em>The Jazz Singer</em> launched sound <strong>talkies</strong>, shaping slang, fashion, and romance nationwide.</p>",
           "level_4": "Black musicians carried jazz from New Orleans to Chicago and Harlem, while Hollywood’s silent films and 1927 sound talkies drew over 100 million weekly cinema tickets by 1929.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l02_b1_jazz_singer_cinema_1927.jpg",
@@ -1666,11 +1667,11 @@ window.UNIT_DATA = {
           "theme_heading": "Radio, Spectator Sport & the Motor Car",
           "act_title": "Stage 2: Radio, Spectator Sport & the Motor Car — In what ways did radio, sport, and the motor car change leisure habits?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Before 1920, scarcely anyone owned a wireless; by 1929, ten million households gathered nightly around a family <strong>radio</strong>. After Pittsburgh’s KDKA aired the first commercial broadcast in 1920, over six hundred stations sprang up, linking into national networks like NBC. Families heard jazz concerts, election speeches, and soap advertisements simultaneously from Maine to California.",
-            "<span class=\"para-ref\">[2.2]</span> Radio and cheap newspapers turned professional <strong>sport</strong> into a booming national pastime. Baseball slugger Babe Ruth packed Yankee Stadium while boxing’s Jack Dempsey drew million-dollar gates. Meanwhile, the affordable <strong>motor car</strong> transformed leisure completely: millions escaped strict parental supervision on weekend drives to dance halls, roadside cafés, and suburban beaches."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In 1920, few homes owned a set; by 1929, ten million gathered nightly by a family <strong>radio</strong>. After Pittsburgh’s KDKA aired the first paid broadcast in 1920, six hundred stations joined networks like NBC. Homes heard live jazz, election talks, and adverts from coast to coast.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Radio and cheap papers made pro <strong>sport</strong> a national craze. Babe Ruth packed Yankee Stadium while boxer Jack Dempsey drew huge crowds. Meanwhile, the cheap <strong>motor car</strong> gave youth weekend freedom to drive away from parents to dance halls, cafes, and beaches.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Before 1920, scarcely anyone owned a wireless; by 1929, ten million households gathered nightly around a family <strong>radio</strong>. After Pittsburgh’s KDKA aired the first commercial broadcast in 1920, over six hundred stations sprang up, linking into national networks like NBC. Families heard jazz concerts, election speeches, and soap advertisements simultaneously from Maine to California.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Radio and cheap newspapers turned professional <strong>sport</strong> into a booming national pastime. Baseball slugger Babe Ruth packed Yankee Stadium while boxing’s Jack Dempsey drew million-dollar gates. Meanwhile, the affordable <strong>motor car</strong> transformed leisure completely: millions escaped strict parental supervision on weekend drives to dance halls, roadside cafés, and suburban beaches.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Before 1920, scarcely anyone owned a wireless; by 1929, ten million households gathered nightly around a family <strong>radio</strong>. After Pittsburgh’s KDKA aired the first commercial broadcast in 1920, over six hundred stations sprang up, linking into national networks like NBC. Families heard jazz concerts, election speeches, and soap advertisements simultaneously from Maine to California.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Radio and cheap newspapers turned professional <strong>sport</strong> into a booming national pastime. Baseball slugger Babe Ruth packed Yankee Stadium while boxing’s Jack Dempsey drew million-dollar gates. Meanwhile, the affordable <strong>motor car</strong> transformed leisure completely: millions escaped strict parental supervision on weekend drives to dance halls, roadside cafés, and suburban beaches.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In 1920, few homes owned a set; by 1929, ten million gathered nightly by a family <strong>radio</strong>. After Pittsburgh’s KDKA aired the first paid broadcast in 1920, six hundred stations joined networks like NBC. Homes heard live jazz, election talks, and adverts from coast to coast.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Radio and cheap papers made pro <strong>sport</strong> a national craze. Babe Ruth packed Yankee Stadium while boxer Jack Dempsey drew huge crowds. Meanwhile, the cheap <strong>motor car</strong> gave youth weekend freedom to drive away from parents to dance halls, cafes, and beaches.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In 1920, few homes owned a set; by 1929, ten million gathered nightly by a family <strong>radio</strong>. After Pittsburgh’s KDKA aired the first paid broadcast in 1920, six hundred stations joined networks like NBC. Homes heard live jazz, election talks, and adverts from coast to coast.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Radio and cheap papers made pro <strong>sport</strong> a national craze. Babe Ruth packed Yankee Stadium while boxer Jack Dempsey drew huge crowds. Meanwhile, the cheap <strong>motor car</strong> gave youth weekend freedom to drive away from parents to dance halls, cafes, and beaches.</p>",
           "level_4": "Over 600 radio stations broadcast live sport and jazz into 10 million living rooms, turning stars like Babe Ruth into national idols, while the affordable motor car gave teenagers and families unprecedented weekend freedom.",
           "isReversed": true,
           "image": "/images/aqa_america_opportunity/l02_b2_babe_ruth_baseball.jpg",
@@ -1685,11 +1686,11 @@ window.UNIT_DATA = {
           "theme_heading": "The Vote & New Jobs for Urban Women",
           "act_title": "Stage 3: The Vote & New Jobs for Urban Women — What political and employment gains did women make in the 1920s?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> In August 1920, the Nineteenth Amendment finally granted American women the right to vote after decades of suffrage campaigning. Alongside legal citizenship came sweeping shifts in employment. Expanding corporate headquarters, banks, and department stores created millions of <strong>new jobs</strong> for women as typists, stenographers, telephone operators, teachers, and retail clerks.",
-            "<span class=\"para-ref\">[3.2]</span> Between 1920 and 1929, the number of employed women rose by a quarter to 10.6 million. Earning their own wages gave young, unmarried city women real financial independence to rent flats and choose partners freely. Yet sharp limits endured: female staff earned far less than men, rarely reached management, and Southern Jim Crow states still blocked Black women from voting."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In August 1920, the Nineteenth Amendment gave US women the right to vote after decades of hard campaigning. Work also shifted fast. Growing head offices, banks, and shops opened millions of <strong>new jobs</strong> for women as typists, clerks, teachers, secretaries, and phone switchboard staff.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Between 1920 and 1929, paid female workers rose by a quarter to 10.6 million. Earning wages helped young city women rent flats and choose partners freely. Yet sharp bars stayed: women earned far less than men, seldom led firms, and Jim Crow states still blocked Black women from voting.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In August 1920, the Nineteenth Amendment finally granted American women the right to vote after decades of suffrage campaigning. Alongside legal citizenship came sweeping shifts in employment. Expanding corporate headquarters, banks, and department stores created millions of <strong>new jobs</strong> for women as typists, stenographers, telephone operators, teachers, and retail clerks.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Between 1920 and 1929, the number of employed women rose by a quarter to 10.6 million. Earning their own wages gave young, unmarried city women real financial independence to rent flats and choose partners freely. Yet sharp limits endured: female staff earned far less than men, rarely reached management, and Southern Jim Crow states still blocked Black women from voting.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In August 1920, the Nineteenth Amendment finally granted American women the right to vote after decades of suffrage campaigning. Alongside legal citizenship came sweeping shifts in employment. Expanding corporate headquarters, banks, and department stores created millions of <strong>new jobs</strong> for women as typists, stenographers, telephone operators, teachers, and retail clerks.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Between 1920 and 1929, the number of employed women rose by a quarter to 10.6 million. Earning their own wages gave young, unmarried city women real financial independence to rent flats and choose partners freely. Yet sharp limits endured: female staff earned far less than men, rarely reached management, and Southern Jim Crow states still blocked Black women from voting.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In August 1920, the Nineteenth Amendment gave US women the right to vote after decades of hard campaigning. Work also shifted fast. Growing head offices, banks, and shops opened millions of <strong>new jobs</strong> for women as typists, clerks, teachers, secretaries, and phone switchboard staff.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Between 1920 and 1929, paid female workers rose by a quarter to 10.6 million. Earning wages helped young city women rent flats and choose partners freely. Yet sharp bars stayed: women earned far less than men, seldom led firms, and Jim Crow states still blocked Black women from voting.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In August 1920, the Nineteenth Amendment gave US women the right to vote after decades of hard campaigning. Work also shifted fast. Growing head offices, banks, and shops opened millions of <strong>new jobs</strong> for women as typists, clerks, teachers, secretaries, and phone switchboard staff.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Between 1920 and 1929, paid female workers rose by a quarter to 10.6 million. Earning wages helped young city women rent flats and choose partners freely. Yet sharp bars stayed: women earned far less than men, seldom led firms, and Jim Crow states still blocked Black women from voting.</p>",
           "level_4": "The 19th Amendment (1920) granted women the vote nationwide, and new jobs in offices, shops, and telephone exchanges lifted working women by 25% to 10.6 million—though pay stayed lower than men’s.",
           "isReversed": false,
           "concept_widget": {
@@ -1720,7 +1721,7 @@ window.UNIT_DATA = {
             "outcome": "Young city women gained independence, while rural and immigrant mothers stayed in low-paid toil.",
             "title": "1920s Women: Breakthroughs vs Persistent Barriers",
             "placement": "post_stage_5",
-            "prose_hash": "11dd35cd041d"
+            "prose_hash": "b6ef45910c86"
           }
         },
         {
@@ -1731,11 +1732,11 @@ window.UNIT_DATA = {
           "theme_heading": "‘Flappers’ & Urban Social Freedom",
           "act_title": "Stage 4: ‘Flappers’ & Urban Social Freedom — How did ‘flappers’ challenge traditional expectations of women in cities?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> For young, mostly middle-class city women, the 1920s brought dramatic personal liberation. Nicknamed <strong>‘flappers’</strong>, fashionable young women ditched stiff corsets and floor-length skirts for knee-length dresses, bobbed hair, lipstick, and high heels. Inspired by film stars like Clara Bow, flappers danced the Charleston in crowded jazz clubs and drove out alone without family chaperones.",
-            "<span class=\"para-ref\">[4.2]</span> Flappers openly smoked cigarettes, drank illegal cocktails in speakeasies, and discussed romance freely—pushing the national divorce rate to double its 1914 level by 1929. Yet this bold <strong>urban freedom</strong> sparked fierce backlash. Rural Protestant ministers and groups like the Anti-Flirt League condemned short skirts and jazz dancing as reckless immorality destroying American family life."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> For young urban women, the 1920s brought bold social freedom. Called <strong>‘flappers’</strong>, stylish women threw off tight corsets and long skirts for knee-length dresses, short bobbed hair, lipstick, and heels. Copying film star Clara Bow, flappers danced the Charleston in noisy jazz clubs and drove out alone.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Flappers smoked openly, drank illegal cocktails in secret bars, and talked freely of romance, doubling the 1914 divorce rate by 1929. This bold <strong>urban freedom</strong> sparked fierce anger. Rural churchmen and groups like the Anti-Flirt League attacked short skirts and jazz clubs as threats to Christian family life.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> For young, mostly middle-class city women, the 1920s brought dramatic personal liberation. Nicknamed <strong>‘flappers’</strong>, fashionable young women ditched stiff corsets and floor-length skirts for knee-length dresses, bobbed hair, lipstick, and high heels. Inspired by film stars like Clara Bow, flappers danced the Charleston in crowded jazz clubs and drove out alone without family chaperones.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Flappers openly smoked cigarettes, drank illegal cocktails in speakeasies, and discussed romance freely—pushing the national divorce rate to double its 1914 level by 1929. Yet this bold <strong>urban freedom</strong> sparked fierce backlash. Rural Protestant ministers and groups like the Anti-Flirt League condemned short skirts and jazz dancing as reckless immorality destroying American family life.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> For young, mostly middle-class city women, the 1920s brought dramatic personal liberation. Nicknamed <strong>‘flappers’</strong>, fashionable young women ditched stiff corsets and floor-length skirts for knee-length dresses, bobbed hair, lipstick, and high heels. Inspired by film stars like Clara Bow, flappers danced the Charleston in crowded jazz clubs and drove out alone without family chaperones.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Flappers openly smoked cigarettes, drank illegal cocktails in speakeasies, and discussed romance freely—pushing the national divorce rate to double its 1914 level by 1929. Yet this bold <strong>urban freedom</strong> sparked fierce backlash. Rural Protestant ministers and groups like the Anti-Flirt League condemned short skirts and jazz dancing as reckless immorality destroying American family life.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> For young urban women, the 1920s brought bold social freedom. Called <strong>‘flappers’</strong>, stylish women threw off tight corsets and long skirts for knee-length dresses, short bobbed hair, lipstick, and heels. Copying film star Clara Bow, flappers danced the Charleston in noisy jazz clubs and drove out alone.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Flappers smoked openly, drank illegal cocktails in secret bars, and talked freely of romance, doubling the 1914 divorce rate by 1929. This bold <strong>urban freedom</strong> sparked fierce anger. Rural churchmen and groups like the Anti-Flirt League attacked short skirts and jazz clubs as threats to Christian family life.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> For young urban women, the 1920s brought bold social freedom. Called <strong>‘flappers’</strong>, stylish women threw off tight corsets and long skirts for knee-length dresses, short bobbed hair, lipstick, and heels. Copying film star Clara Bow, flappers danced the Charleston in noisy jazz clubs and drove out alone.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Flappers smoked openly, drank illegal cocktails in secret bars, and talked freely of romance, doubling the 1914 divorce rate by 1929. This bold <strong>urban freedom</strong> sparked fierce anger. Rural churchmen and groups like the Anti-Flirt League attacked short skirts and jazz clubs as threats to Christian family life.</p>",
           "level_4": "Wealthier young urban women called ‘flappers’ cut their hair short, wore knee-length dresses, smoked and drank in speakeasies, drove cars unchaperoned, and demanded equal social freedom—doubling divorce rates compared with 1914.",
           "isReversed": true,
           "image": "/images/aqa_america_opportunity/l02_b4_flappers_1920s.jpg",
@@ -1750,11 +1751,11 @@ window.UNIT_DATA = {
           "theme_heading": "Urban Freedom vs Rural & Working-Class Reality",
           "act_title": "Stage 5: Urban Freedom vs Rural & Working-Class Reality — Why did rural and working-class women experience far less freedom than ‘flappers’?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> Looking closely at everyday evidence reveals a sharp <strong>contrast</strong> between glossy magazine <strong>urban freedom</strong> and <strong>rural or working-class reality</strong>. Flapper fashion required spare cash, leisure hours, and city anonymity. Across America’s vast countryside, eighty-five per cent of farmsteads still had no electricity or indoor plumbing in 1929, leaving farm wives hauling well water and scrubbing laundry over wood stoves.",
-            "<span class=\"para-ref\">[5.2]</span> Working-class immigrant mothers in eastern tenements and African American women in both North and South faced equally hard lives. Forced into exhausting textile mills, sweatshops, or white families’ kitchens for low wages, they lacked time or money for jazz clubs. Consequently, most married women remained defined primarily as dutiful homemakers."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Real evidence shows a sharp <strong>contrast</strong> between glossy <strong>urban freedom</strong> and <strong>rural or working-class reality</strong>. Flapper life took spare cash, free time, and city privacy. Out in rural counties, eighty-five per cent of farms still had no electricity or indoor taps in 1929, tying farm wives to well buckets and wood stoves.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Working-class migrant mothers in crowded city blocks and Black women across North and South faced hard days too. Stuck in tough mills, sweatshops, or white kitchens for low pay, they had neither time nor spare coins for jazz clubs. Most married women remained bound to housework.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Looking closely at everyday evidence reveals a sharp <strong>contrast</strong> between glossy magazine <strong>urban freedom</strong> and <strong>rural or working-class reality</strong>. Flapper fashion required spare cash, leisure hours, and city anonymity. Across America’s vast countryside, eighty-five per cent of farmsteads still had no electricity or indoor plumbing in 1929, leaving farm wives hauling well water and scrubbing laundry over wood stoves.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Working-class immigrant mothers in eastern tenements and African American women in both North and South faced equally hard lives. Forced into exhausting textile mills, sweatshops, or white families’ kitchens for low wages, they lacked time or money for jazz clubs. Consequently, most married women remained defined primarily as dutiful homemakers.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Looking closely at everyday evidence reveals a sharp <strong>contrast</strong> between glossy magazine <strong>urban freedom</strong> and <strong>rural or working-class reality</strong>. Flapper fashion required spare cash, leisure hours, and city anonymity. Across America’s vast countryside, eighty-five per cent of farmsteads still had no electricity or indoor plumbing in 1929, leaving farm wives hauling well water and scrubbing laundry over wood stoves.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Working-class immigrant mothers in eastern tenements and African American women in both North and South faced equally hard lives. Forced into exhausting textile mills, sweatshops, or white families’ kitchens for low wages, they lacked time or money for jazz clubs. Consequently, most married women remained defined primarily as dutiful homemakers.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Real evidence shows a sharp <strong>contrast</strong> between glossy <strong>urban freedom</strong> and <strong>rural or working-class reality</strong>. Flapper life took spare cash, free time, and city privacy. Out in rural counties, eighty-five per cent of farms still had no electricity or indoor taps in 1929, tying farm wives to well buckets and wood stoves.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Working-class migrant mothers in crowded city blocks and Black women across North and South faced hard days too. Stuck in tough mills, sweatshops, or white kitchens for low pay, they had neither time nor spare coins for jazz clubs. Most married women remained bound to housework.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Real evidence shows a sharp <strong>contrast</strong> between glossy <strong>urban freedom</strong> and <strong>rural or working-class reality</strong>. Flapper life took spare cash, free time, and city privacy. Out in rural counties, eighty-five per cent of farms still had no electricity or indoor taps in 1929, tying farm wives to well buckets and wood stoves.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Working-class migrant mothers in crowded city blocks and Black women across North and South faced hard days too. Stuck in tough mills, sweatshops, or white kitchens for low pay, they had neither time nor spare coins for jazz clubs. Most married women remained bound to housework.</p>",
           "level_4": "While wealthy urban flappers enjoyed cinema and jazz clubs, rural farm wives lacked electricity and running water, and working-class, immigrant, and Black women endured low-paid mill or domestic drudgery.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l02_ex_charleston_dancers_1920s.jpg",
@@ -1777,7 +1778,7 @@ window.UNIT_DATA = {
           "trigger": "The Jazz Singer (1927), ushering in synchronised sound \"talkies\".",
           "desc": "popular culture • entertainment • jazz • cinema • talkies",
           "connective": "United city crowds around shared Hollywood stars and African American musical rhythms for the first time.",
-          "prose_hash": "eabdb2cbc7"
+          "prose_hash": "e4ca172a0f"
         },
         {
           "stage": 2,
@@ -1793,7 +1794,7 @@ window.UNIT_DATA = {
           "trigger": "600 Radio Stations & 10m Radio Sets, beaming sport and jazz nationwide.",
           "desc": "radio • sport • motor car • national culture",
           "connective": "Connected isolated towns to coast-to-coast broadcasts while giving young people weekend mobility in cars.",
-          "prose_hash": "2a61d9eea9"
+          "prose_hash": "f8dfaffa11"
         },
         {
           "stage": 3,
@@ -1809,7 +1810,7 @@ window.UNIT_DATA = {
           "trigger": "19th Amendment (1920) & Office Expansion, lifting female workers to 10.6 million.",
           "desc": "changing lives of women • 19th Amendment • new jobs • office work",
           "connective": "Gave single urban women independent wages and legal voting rights, though senior leadership remained blocked.",
-          "prose_hash": "72327c3f06"
+          "prose_hash": "0eaf8155cf"
         },
         {
           "stage": 4,
@@ -1825,7 +1826,7 @@ window.UNIT_DATA = {
           "trigger": "Bobbed Hair, Short Skirts & Jazz Clubs, defying pre-war chaperones.",
           "desc": "flappers • urban freedom • divorce rate • traditionalists",
           "connective": "Shattered Victorian dress and courtship rules in big cities while provoking outrage from rural churches.",
-          "prose_hash": "2372d5bbe3"
+          "prose_hash": "d1e0c387ed"
         },
         {
           "stage": 5,
@@ -1841,7 +1842,7 @@ window.UNIT_DATA = {
           "trigger": "Rural Poverty & Unwired Homes, keeping most women tied to heavy labour.",
           "desc": "contrast • urban freedom • rural • working-class reality",
           "connective": "Exposed that flapper glamour touched mainly affluent city youth while most mothers and rural women worked tirelessly.",
-          "prose_hash": "f1fccfd2a4"
+          "prose_hash": "3f610f6e70"
         }
       ],
       "causal_domino_spine": {
@@ -1860,7 +1861,7 @@ window.UNIT_DATA = {
             "connective": "United city crowds around shared Hollywood stars and African American musical rhythms for the first time.",
             "questionHeading": "How did jazz and cinema transform popular culture in the 1920s?",
             "question": "How did jazz and cinema transform popular culture in the 1920s?",
-            "prose_hash": "eabdb2cbc7"
+            "prose_hash": "e4ca172a0f"
           },
           {
             "step": 2,
@@ -1874,7 +1875,7 @@ window.UNIT_DATA = {
             "connective": "Connected isolated towns to coast-to-coast broadcasts while giving young people weekend mobility in cars.",
             "questionHeading": "In what ways did radio, sport, and the motor car change leisure habits?",
             "question": "In what ways did radio, sport, and the motor car change leisure habits?",
-            "prose_hash": "2a61d9eea9"
+            "prose_hash": "f8dfaffa11"
           },
           {
             "step": 3,
@@ -1888,7 +1889,7 @@ window.UNIT_DATA = {
             "connective": "Gave single urban women independent wages and legal voting rights, though senior leadership remained blocked.",
             "questionHeading": "What political and employment gains did women make in the 1920s?",
             "question": "What political and employment gains did women make in the 1920s?",
-            "prose_hash": "72327c3f06"
+            "prose_hash": "0eaf8155cf"
           },
           {
             "step": 4,
@@ -1902,7 +1903,7 @@ window.UNIT_DATA = {
             "connective": "Shattered Victorian dress and courtship rules in big cities while provoking outrage from rural churches.",
             "questionHeading": "How did ‘flappers’ challenge traditional expectations of women in cities?",
             "question": "How did ‘flappers’ challenge traditional expectations of women in cities?",
-            "prose_hash": "2372d5bbe3"
+            "prose_hash": "d1e0c387ed"
           },
           {
             "step": 5,
@@ -1916,7 +1917,7 @@ window.UNIT_DATA = {
             "connective": "Exposed that flapper glamour touched mainly affluent city youth while most mothers and rural women worked tirelessly.",
             "questionHeading": "Why did rural and working-class women experience far less freedom than ‘flappers’?",
             "question": "Why did rural and working-class women experience far less freedom than ‘flappers’?",
-            "prose_hash": "f1fccfd2a4"
+            "prose_hash": "3f610f6e70"
           }
         ]
       },
@@ -2086,14 +2087,14 @@ window.UNIT_DATA = {
           {
             "stage": 4,
             "question": "Why did American farmers suffer severe overproduction after 1920?",
-            "answer": "European farms recovered after WWI and foreign tariffs blocked US crop exports",
+            "answer": "European farms recovered and rival states taxed US crops, causing surpluses",
             "explanation": "Lost export markets left huge grain and cotton surpluses that halved farm prices."
           },
           {
             "stage": 1,
             "tier": "schema",
             "question": "How did mass production and new sales methods combine to drive 1920s urban consumerism?",
-            "answer": "Moving assembly lines slashed prices while electricity, advertising, and instalments boosted household buying",
+            "answer": "Ford’s assembly line cut prices while cheap power, advertising, and hire purchase boosted buying",
             "explanation": "Ford’s assembly line made cars affordable, while wired homes, glossy adverts, and hire purchase plans fuelled booming consumer demand."
           },
           {
@@ -2107,7 +2108,7 @@ window.UNIT_DATA = {
             "stage": 5,
             "tier": "schema",
             "question": "Why did uneven prosperity across farming and wages threaten to stall the 1920s boom?",
-            "answer": "Foreclosed farmers and low-paid households left factories making goods ordinary people could not buy",
+            "answer": "Foreclosed farmers and low-wage workers could not afford the cars and radios factories made",
             "explanation": "With farm incomes halved and forty-two per cent of families earning under $1,500, consumer demand dried up beneath overproducing factories."
           }
         ]
@@ -2229,12 +2230,12 @@ window.UNIT_DATA = {
           "question": "How did the affordable motor car change social life for young Americans in the 1920s?",
           "options": [
             "It stopped teenagers from visiting dance halls",
-            "Escaped strict parental supervision on weekend drives",
+            "Cars gave youth weekend freedom to drive away from parents to dance halls",
             "It closed all cinemas in cities",
             "It ended radio broadcasting"
           ],
-          "a": "Escaped strict parental supervision on weekend drives",
-          "answer": "Escaped strict parental supervision on weekend drives",
+          "a": "Cars gave youth weekend freedom to drive away from parents to dance halls",
+          "answer": "Cars gave youth weekend freedom to drive away from parents to dance halls",
           "explanation": "Cars enabled independent dating, weekend trips, and suburban growth."
         },
         {
@@ -2321,15 +2322,15 @@ window.UNIT_DATA = {
           "tier": "schema",
           "question": "Why did young urban women’s new social freedom spark fierce opposition across traditional America?",
           "options": [
-            "Independent wages, bold clothes, and rising divorce challenged rural religious views of family life",
+            "Young women’s wages, short skirts, clubs, and divorce angered rural churchmen defending family life",
             "Southern state laws barred educated women from teaching or working inside city stores",
             "Women’s voting campaigns demanded closing all jazz clubs and banning cigarette sales nationwide",
             "Factory owners refused to hire unmarried typists once short skirts became fashionable in cities"
           ],
-          "answer": "Independent wages, bold clothes, and rising divorce challenged rural religious views of family life",
+          "answer": "Young women’s wages, short skirts, clubs, and divorce angered rural churchmen defending family life",
           "explanation": "Office pay let flappers reject corsets, chaperones, and traditional expectations, provoking moral outrage from rural ministers and conservative leagues.",
           "q": "Why did young urban women’s new social freedom spark fierce opposition across traditional America?",
-          "a": "Independent wages, bold clothes, and rising divorce challenged rural religious views of family life"
+          "a": "Young women’s wages, short skirts, clubs, and divorce angered rural churchmen defending family life"
         },
         {
           "id": "aqa_america_opportunity_l2_q15",
@@ -2353,12 +2354,12 @@ window.UNIT_DATA = {
           "question": "How did rural traditionalists and church groups react to flapper culture?",
           "options": [
             "They funded free jazz clubs in every village",
-            "They condemned short skirts, speakeasies, and dancing as immoral",
+            "Rural churchmen and the Anti-Flirt League attacked short skirts and jazz clubs",
             "They abolished the 19th Amendment",
             "They banned radio sets across New York"
           ],
-          "a": "They condemned short skirts, speakeasies, and dancing as immoral",
-          "answer": "They condemned short skirts, speakeasies, and dancing as immoral",
+          "a": "Rural churchmen and the Anti-Flirt League attacked short skirts and jazz clubs",
+          "answer": "Rural churchmen and the Anti-Flirt League attacked short skirts and jazz clubs",
           "explanation": "Groups like the Anti-Flirt League fought back against urban youth rebellion."
         },
         {
@@ -2383,12 +2384,12 @@ window.UNIT_DATA = {
           "question": "Why could most rural and working-class women not live like magazine flappers?",
           "options": [
             "Flapper dresses were illegal in small towns",
-            "Lacked spare cash, leisure hours, and city anonymity",
+            "Flapper life took spare cash, free time, and city privacy that farm wives lacked",
             "Women were banned from riding in cars outside New York",
             "Rural churches owned all cinemas"
           ],
-          "a": "Lacked spare cash, leisure hours, and city anonymity",
-          "answer": "Lacked spare cash, leisure hours, and city anonymity",
+          "a": "Flapper life took spare cash, free time, and city privacy that farm wives lacked",
+          "answer": "Flapper life took spare cash, free time, and city privacy that farm wives lacked",
           "explanation": "Low wages and manual housework kept poorer and rural women tied to daily survival."
         },
         {
@@ -2398,12 +2399,12 @@ window.UNIT_DATA = {
           "question": "Where were many working-class immigrant and Black women forced to work in the 1920s?",
           "options": [
             "Wall Street stockbroker offices",
-            "Exhausting textile mills, sweatshops, or white families’ kitchens",
+            "Tough textile mills, sweatshops, or white kitchens for low pay",
             "Hollywood film studios",
             "Automobile assembly lines"
           ],
-          "a": "Exhausting textile mills, sweatshops, or white families’ kitchens",
-          "answer": "Exhausting textile mills, sweatshops, or white families’ kitchens",
+          "a": "Tough textile mills, sweatshops, or white kitchens for low pay",
+          "answer": "Tough textile mills, sweatshops, or white kitchens for low pay",
           "explanation": "Hard manual or domestic labour left little money or time for jazz clubs."
         },
         {
@@ -2941,7 +2942,8 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "narrative_audio_pending": true
     },
     {
       "id": "aqa_america_opportunity_l03",
@@ -2986,11 +2988,11 @@ window.UNIT_DATA = {
           "theme_heading": "The 18th Amendment, Volstead Act & Reasons for Prohibition",
           "act_title": "Stage 1: The 18th Amendment, Volstead Act & Reasons for Prohibition — Why did moral reformers win Prohibition in January 1920?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> In January 1920, the United States launched a sweeping social experiment called <strong>Prohibition</strong>. Under the <strong>18th Amendment</strong> and its enforcement law, the <strong>Volstead Act</strong>, making, selling, or transporting any drink containing over 0.5 per cent alcohol became illegal. Supporters hailed this ban—nicknamed the \"Noble Experiment\"—as a triumph for clean living.",
-            "<span class=\"para-ref\">[1.2]</span> Three powerful motives drove the ban. First, <strong>moral</strong> reformers and women’s temperance groups blamed saloons for domestic violence, missed factory shifts, and wasted family pay. Second, rural <strong>religious</strong> campaigners in the Anti-Saloon League saw drinking as sinful immigrant city vice. Third, <strong>wartime</strong> patriotism during 1917–18 branded German-American brewers like Pabst and Busch unpatriotic while arguing grain was needed for Allied soldiers’ bread."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In January 1920, America began a bold ban on drink called <strong>Prohibition</strong>. Under the <strong>18th Amendment</strong> and the <strong>Volstead Act</strong>, making, selling, or moving any drink above 0.5 per cent alcohol became illegal. Backers called the ban a \"Noble Experiment\" for clean, sober homes.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Three clear motives drove the ban. First, <strong>moral</strong> reformers and women’s groups blamed saloons for wife-beating, missed shifts, and wasted wages. Second, rural <strong>religious</strong> groups like the Anti-Saloon League saw drink as sinful city vice. Third, <strong>wartime</strong> feelings in 1917–18 branded German-born brewers Pabst and Busch traitors while saving grain for Allied bread.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In January 1920, the United States launched a sweeping social experiment called <strong>Prohibition</strong>. Under the <strong>18th Amendment</strong> and its enforcement law, the <strong>Volstead Act</strong>, making, selling, or transporting any drink containing over 0.5 per cent alcohol became illegal. Supporters hailed this ban—nicknamed the \"Noble Experiment\"—as a triumph for clean living.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Three powerful motives drove the ban. First, <strong>moral</strong> reformers and women’s temperance groups blamed saloons for domestic violence, missed factory shifts, and wasted family pay. Second, rural <strong>religious</strong> campaigners in the Anti-Saloon League saw drinking as sinful immigrant city vice. Third, <strong>wartime</strong> patriotism during 1917–18 branded German-American brewers like Pabst and Busch unpatriotic while arguing grain was needed for Allied soldiers’ bread.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In January 1920, the United States launched a sweeping social experiment called <strong>Prohibition</strong>. Under the <strong>18th Amendment</strong> and its enforcement law, the <strong>Volstead Act</strong>, making, selling, or transporting any drink containing over 0.5 per cent alcohol became illegal. Supporters hailed this ban—nicknamed the \"Noble Experiment\"—as a triumph for clean living.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Three powerful motives drove the ban. First, <strong>moral</strong> reformers and women’s temperance groups blamed saloons for domestic violence, missed factory shifts, and wasted family pay. Second, rural <strong>religious</strong> campaigners in the Anti-Saloon League saw drinking as sinful immigrant city vice. Third, <strong>wartime</strong> patriotism during 1917–18 branded German-American brewers like Pabst and Busch unpatriotic while arguing grain was needed for Allied soldiers’ bread.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In January 1920, America began a bold ban on drink called <strong>Prohibition</strong>. Under the <strong>18th Amendment</strong> and the <strong>Volstead Act</strong>, making, selling, or moving any drink above 0.5 per cent alcohol became illegal. Backers called the ban a \"Noble Experiment\" for clean, sober homes.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Three clear motives drove the ban. First, <strong>moral</strong> reformers and women’s groups blamed saloons for wife-beating, missed shifts, and wasted wages. Second, rural <strong>religious</strong> groups like the Anti-Saloon League saw drink as sinful city vice. Third, <strong>wartime</strong> feelings in 1917–18 branded German-born brewers Pabst and Busch traitors while saving grain for Allied bread.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In January 1920, America began a bold ban on drink called <strong>Prohibition</strong>. Under the <strong>18th Amendment</strong> and the <strong>Volstead Act</strong>, making, selling, or moving any drink above 0.5 per cent alcohol became illegal. Backers called the ban a \"Noble Experiment\" for clean, sober homes.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Three clear motives drove the ban. First, <strong>moral</strong> reformers and women’s groups blamed saloons for wife-beating, missed shifts, and wasted wages. Second, rural <strong>religious</strong> groups like the Anti-Saloon League saw drink as sinful city vice. Third, <strong>wartime</strong> feelings in 1917–18 branded German-born brewers Pabst and Busch traitors while saving grain for Allied bread.</p>",
           "level_4": "Moral and religious pressure from rural Protestants, Anti-Saloon League campaigns against crime and family poverty, and wartime anti-German anger at brewers led Congress to ban alcohol via the 18th Amendment and Volstead Act.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l03_b1_dry_agents_barrels.jpg",
@@ -3005,11 +3007,11 @@ window.UNIT_DATA = {
           "theme_heading": "Speakeasies, Bootleggers & Homemade Moonshine",
           "act_title": "Stage 2: Speakeasies, Bootleggers & Homemade Moonshine — How did speakeasies and bootleggers keep illegal alcohol flowing across America?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Far from drying up thirst, Prohibition drove drinking underground. Millions of city dwellers ignored a law they never wanted, slipping into secret bars called <strong>speakeasies</strong> via whispered passwords. New York City alone boasted thirty-two thousand speakeasies—twice as many legal saloons as before 1920—while respectable jazz clubs and politicians drank openly behind locked doors.",
-            "<span class=\"para-ref\">[2.2]</span> Supplying that colossal demand made <strong>bootleggers</strong> fabulously rich. Fast \"rum-runner\" boats dodged Coast Guard patrols from Canada and the Caribbean, while modified cars hauled Canadian whisky down back roads. Poorer drinkers brewed foul homemade \"moonshine\" in bathtubs and woodland stills—poisonous batches containing wood alcohol killed thousands or blinded drinkers nationwide."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Rather than ending thirst, Prohibition pushed drinking out of sight. Millions of city voters ignored a law they hated, slipping past door guards into hidden bars called <strong>speakeasies</strong> with whispers and passwords. New York City alone held thirty-two thousand speakeasies, twice its old legal saloon count, where mayors and clerks drank openly.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Supplying that vast thirst made <strong>bootleggers</strong> huge fortunes. Fast boats dodged Coast Guard crews from Canada and the Caribbean while tuned cars hauled whisky down country lanes. Poorer drinkers mixed rough \"moonshine\" in backyard stills and tubs, where wood alcohol blinded or killed thousands across America.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Far from drying up thirst, Prohibition drove drinking underground. Millions of city dwellers ignored a law they never wanted, slipping into secret bars called <strong>speakeasies</strong> via whispered passwords. New York City alone boasted thirty-two thousand speakeasies—twice as many legal saloons as before 1920—while respectable jazz clubs and politicians drank openly behind locked doors.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Supplying that colossal demand made <strong>bootleggers</strong> fabulously rich. Fast \"rum-runner\" boats dodged Coast Guard patrols from Canada and the Caribbean, while modified cars hauled Canadian whisky down back roads. Poorer drinkers brewed foul homemade \"moonshine\" in bathtubs and woodland stills—poisonous batches containing wood alcohol killed thousands or blinded drinkers nationwide.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Far from drying up thirst, Prohibition drove drinking underground. Millions of city dwellers ignored a law they never wanted, slipping into secret bars called <strong>speakeasies</strong> via whispered passwords. New York City alone boasted thirty-two thousand speakeasies—twice as many legal saloons as before 1920—while respectable jazz clubs and politicians drank openly behind locked doors.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Supplying that colossal demand made <strong>bootleggers</strong> fabulously rich. Fast \"rum-runner\" boats dodged Coast Guard patrols from Canada and the Caribbean, while modified cars hauled Canadian whisky down back roads. Poorer drinkers brewed foul homemade \"moonshine\" in bathtubs and woodland stills—poisonous batches containing wood alcohol killed thousands or blinded drinkers nationwide.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Rather than ending thirst, Prohibition pushed drinking out of sight. Millions of city voters ignored a law they hated, slipping past door guards into hidden bars called <strong>speakeasies</strong> with whispers and passwords. New York City alone held thirty-two thousand speakeasies, twice its old legal saloon count, where mayors and clerks drank openly.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Supplying that vast thirst made <strong>bootleggers</strong> huge fortunes. Fast boats dodged Coast Guard crews from Canada and the Caribbean while tuned cars hauled whisky down country lanes. Poorer drinkers mixed rough \"moonshine\" in backyard stills and tubs, where wood alcohol blinded or killed thousands across America.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Rather than ending thirst, Prohibition pushed drinking out of sight. Millions of city voters ignored a law they hated, slipping past door guards into hidden bars called <strong>speakeasies</strong> with whispers and passwords. New York City alone held thirty-two thousand speakeasies, twice its old legal saloon count, where mayors and clerks drank openly.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Supplying that vast thirst made <strong>bootleggers</strong> huge fortunes. Fast boats dodged Coast Guard crews from Canada and the Caribbean while tuned cars hauled whisky down country lanes. Poorer drinkers mixed rough \"moonshine\" in backyard stills and tubs, where wood alcohol blinded or killed thousands across America.</p>",
           "level_4": "Millions ignored the ban by visiting secret password-protected speakeasies, buying smuggled liquor from rum-running bootleggers across Canadian and coastal borders, or brewing toxic homemade moonshine in backyard stills.",
           "isReversed": true,
           "image": "/images/aqa_america_opportunity/l03_b2_speakeasy_or_rumrunner.jpg",
@@ -3024,11 +3026,11 @@ window.UNIT_DATA = {
           "theme_heading": "Weak Enforcement & Widespread Police Corruption",
           "act_title": "Stage 3: Weak Enforcement & Widespread Police Corruption — Why were federal agents and local police unable to stop illegal alcohol?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> Enforcing Prohibition proved impossible from day one. Congress handed the task to barely fifteen hundred—later three thousand—underpaid federal agents to guard nearly nineteen thousand miles of coastlines and borders. Even honest officers like New York’s famous duo \"Izzy and Moe\" could shut down only a fraction of the illegal breweries operating nightly.",
-            "<span class=\"para-ref\">[3.2]</span> Worse still, staggering liquor profits poisoned law enforcement through deep <strong>corruption</strong>. Bootleggers paid local police captains, judges, and city politicians huge weekly bribes to tip off raids and drop charges. Roughly one in twelve federal agents was dismissed for taking bribes, while Chicago Mayor \"Big Bill\" Thompson openly took gangster money and promised to keep the city \"wide open\"."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Enforcing the ban failed from day one. Congress paid barely fifteen hundred, and later three thousand, federal agents to watch nineteen thousand miles of coasts and borders. Even honest officers like New York’s duo \"Izzy and Moe\" could raid only a tiny fraction of the stills running every night.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Worse, huge drink profits bought deep <strong>corruption</strong> across police and courts. Gangsters paid local police captains, mayors, and judges fat weekly bribes to tip off raids and drop cases. About one in twelve federal agents lost his job for bribes, while Chicago Mayor \"Big Bill\" Thompson took gangster cash and kept his city \"wide open\".</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Enforcing Prohibition proved impossible from day one. Congress handed the task to barely fifteen hundred—later three thousand—underpaid federal agents to guard nearly nineteen thousand miles of coastlines and borders. Even honest officers like New York’s famous duo \"Izzy and Moe\" could shut down only a fraction of the illegal breweries operating nightly.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Worse still, staggering liquor profits poisoned law enforcement through deep <strong>corruption</strong>. Bootleggers paid local police captains, judges, and city politicians huge weekly bribes to tip off raids and drop charges. Roughly one in twelve federal agents was dismissed for taking bribes, while Chicago Mayor \"Big Bill\" Thompson openly took gangster money and promised to keep the city \"wide open\".</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Enforcing Prohibition proved impossible from day one. Congress handed the task to barely fifteen hundred—later three thousand—underpaid federal agents to guard nearly nineteen thousand miles of coastlines and borders. Even honest officers like New York’s famous duo \"Izzy and Moe\" could shut down only a fraction of the illegal breweries operating nightly.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Worse still, staggering liquor profits poisoned law enforcement through deep <strong>corruption</strong>. Bootleggers paid local police captains, judges, and city politicians huge weekly bribes to tip off raids and drop charges. Roughly one in twelve federal agents was dismissed for taking bribes, while Chicago Mayor \"Big Bill\" Thompson openly took gangster money and promised to keep the city \"wide open\".</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Enforcing the ban failed from day one. Congress paid barely fifteen hundred, and later three thousand, federal agents to watch nineteen thousand miles of coasts and borders. Even honest officers like New York’s duo \"Izzy and Moe\" could raid only a tiny fraction of the stills running every night.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Worse, huge drink profits bought deep <strong>corruption</strong> across police and courts. Gangsters paid local police captains, mayors, and judges fat weekly bribes to tip off raids and drop cases. About one in twelve federal agents lost his job for bribes, while Chicago Mayor \"Big Bill\" Thompson took gangster cash and kept his city \"wide open\".</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Enforcing the ban failed from day one. Congress paid barely fifteen hundred, and later three thousand, federal agents to watch nineteen thousand miles of coasts and borders. Even honest officers like New York’s duo \"Izzy and Moe\" could raid only a tiny fraction of the stills running every night.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Worse, huge drink profits bought deep <strong>corruption</strong> across police and courts. Gangsters paid local police captains, mayors, and judges fat weekly bribes to tip off raids and drop cases. About one in twelve federal agents lost his job for bribes, while Chicago Mayor \"Big Bill\" Thompson took gangster cash and kept his city \"wide open\".</p>",
           "level_4": "Only 1,500–3,000 poorly paid federal agents patrolled 18,700 miles of borders, and massive bootlegging profits funded deep corruption among local police, mayors, and judges who turned a blind eye.",
           "isReversed": false,
           "concept_widget": {
@@ -3059,7 +3061,7 @@ window.UNIT_DATA = {
             "eyebrow": "Enforcement Failure",
             "title": "Why the Volstead Act Collapsed on the Streets",
             "placement": "stage",
-            "prose_hash": "b0ae5b4e4e1d"
+            "prose_hash": "378047599a1c"
           }
         },
         {
@@ -3070,11 +3072,11 @@ window.UNIT_DATA = {
           "theme_heading": "Al Capone, Gangsterism & the St Valentine’s Day Massacre",
           "act_title": "Stage 4: Al Capone, Gangsterism & the St Valentine’s Day Massacre — How did Al Capone build his criminal empire and shock America in 1929?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> Organised crime quickly seized control of the illegal alcohol trade, turning gang leaders into wealthy urban celebrities. The most notorious boss was Chicago’s <strong>Al Capone</strong>, whose ruthless gang earned roughly sixty million dollars a year from speakeasies, gambling, and protection rackets. Capone defended his empire with a private army of bodyguards, bribed mayors, and intimidated witnesses.",
-            "<span class=\"para-ref\">[4.2]</span> Rival gangs fought bloody turf wars for bootlegging territory using armoured limousines and submachine guns, killing over four hundred gangsters in Chicago alone. Violence climaxed on 14 February 1929 in the <strong>St Valentine’s Day Massacre</strong>. Disguised partly in police uniforms, Capone’s gunmen lined seven rivals from \"Bugs\" Moran’s gang against a garage wall and shot them dead."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Organised crime soon seized the illegal liquor trade and turned bosses into loud city celebrities. Across America, Chicago boss <strong>Al Capone</strong> ran a ruthless empire earning sixty million dollars a year from speakeasies, betting, and protection rackets. Capone defended his turf with armed guards, bribed officials, and terrified jurors.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Rival gangs fought bloody street wars with armoured cars and submachine guns, killing four hundred men in Chicago alone. Violence peaked on 14 February 1929 in the <strong>St Valentine’s Day Massacre</strong>. Dressed partly as police, Capone’s gunmen lined seven rivals from \"Bugs\" Moran’s gang against a brick garage wall and shot them dead.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Organised crime quickly seized control of the illegal alcohol trade, turning gang leaders into wealthy urban celebrities. The most notorious boss was Chicago’s <strong>Al Capone</strong>, whose ruthless gang earned roughly sixty million dollars a year from speakeasies, gambling, and protection rackets. Capone defended his empire with a private army of bodyguards, bribed mayors, and intimidated witnesses.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Rival gangs fought bloody turf wars for bootlegging territory using armoured limousines and submachine guns, killing over four hundred gangsters in Chicago alone. Violence climaxed on 14 February 1929 in the <strong>St Valentine’s Day Massacre</strong>. Disguised partly in police uniforms, Capone’s gunmen lined seven rivals from \"Bugs\" Moran’s gang against a garage wall and shot them dead.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Organised crime quickly seized control of the illegal alcohol trade, turning gang leaders into wealthy urban celebrities. The most notorious boss was Chicago’s <strong>Al Capone</strong>, whose ruthless gang earned roughly sixty million dollars a year from speakeasies, gambling, and protection rackets. Capone defended his empire with a private army of bodyguards, bribed mayors, and intimidated witnesses.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Rival gangs fought bloody turf wars for bootlegging territory using armoured limousines and submachine guns, killing over four hundred gangsters in Chicago alone. Violence climaxed on 14 February 1929 in the <strong>St Valentine’s Day Massacre</strong>. Disguised partly in police uniforms, Capone’s gunmen lined seven rivals from \"Bugs\" Moran’s gang against a garage wall and shot them dead.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Organised crime soon seized the illegal liquor trade and turned bosses into loud city celebrities. Across America, Chicago boss <strong>Al Capone</strong> ran a ruthless empire earning sixty million dollars a year from speakeasies, betting, and protection rackets. Capone defended his turf with armed guards, bribed officials, and terrified jurors.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Rival gangs fought bloody street wars with armoured cars and submachine guns, killing four hundred men in Chicago alone. Violence peaked on 14 February 1929 in the <strong>St Valentine’s Day Massacre</strong>. Dressed partly as police, Capone’s gunmen lined seven rivals from \"Bugs\" Moran’s gang against a brick garage wall and shot them dead.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Organised crime soon seized the illegal liquor trade and turned bosses into loud city celebrities. Across America, Chicago boss <strong>Al Capone</strong> ran a ruthless empire earning sixty million dollars a year from speakeasies, betting, and protection rackets. Capone defended his turf with armed guards, bribed officials, and terrified jurors.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Rival gangs fought bloody street wars with armoured cars and submachine guns, killing four hundred men in Chicago alone. Violence peaked on 14 February 1929 in the <strong>St Valentine’s Day Massacre</strong>. Dressed partly as police, Capone’s gunmen lined seven rivals from \"Bugs\" Moran’s gang against a brick garage wall and shot them dead.</p>",
           "level_4": "Organised crime boss Al Capone built a $60 million Chicago bootlegging empire using bribes and violence, culminating in the 1929 St Valentine’s Day Massacre where gunmen murdered seven rivals.",
           "isReversed": true,
           "image": "/images/aqa_america_opportunity/l03_b4_st_valentines_day_1929.jpg",
@@ -3089,11 +3091,11 @@ window.UNIT_DATA = {
           "theme_heading": "Why Prohibition Failed & the 21st Amendment (1933)",
           "act_title": "Stage 5: Why Prohibition Failed & the 21st Amendment (1933) — Why did Prohibition fail and get repealed by the 21st Amendment in 1933?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> Shocked by the 1929 massacre, federal investigators finally bypassed bribed Chicago courts by targeting Capone’s unpaid income taxes. In 1931, a clean jury convicted Capone of tax evasion and sentenced him to eleven years in prison. Yet jailing one boss could not rescue a discredited law that millions broke daily.",
-            "<span class=\"para-ref\">[5.2]</span> By 1932, the Great Depression sealed <strong>why Prohibition failed</strong> politically. Legalising alcohol offered a clear double lifeline: reviving thousands of brewery and farming jobs while raising desperately needed federal tax revenues instead of handing fortunes to gangsters. In December 1933, President Franklin Roosevelt’s backing helped ratify the <strong>21st Amendment</strong>, permanently repealing Prohibition."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Shocked by the 1929 killings, federal tax agents dodged Chicago’s bribed courts and proved Capone hid income. In 1931, a clean jury jailed him for tax evasion for eleven years. Yet locking up one boss could not save a hated law that millions broke daily.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By 1932, the Great Depression sealed <strong>why Prohibition failed</strong>. Ending the ban offered two urgent gains: reopening legal brewery and farm jobs while bringing vital federal tax cash back to Washington instead of gangsters. In December 1933, backing from Franklin Roosevelt ratified the <strong>21st Amendment</strong> and ended Prohibition.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Shocked by the 1929 massacre, federal investigators finally bypassed bribed Chicago courts by targeting Capone’s unpaid income taxes. In 1931, a clean jury convicted Capone of tax evasion and sentenced him to eleven years in prison. Yet jailing one boss could not rescue a discredited law that millions broke daily.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By 1932, the Great Depression sealed <strong>why Prohibition failed</strong> politically. Legalising alcohol offered a clear double lifeline: reviving thousands of brewery and farming jobs while raising desperately needed federal tax revenues instead of handing fortunes to gangsters. In December 1933, President Franklin Roosevelt’s backing helped ratify the <strong>21st Amendment</strong>, permanently repealing Prohibition.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Shocked by the 1929 massacre, federal investigators finally bypassed bribed Chicago courts by targeting Capone’s unpaid income taxes. In 1931, a clean jury convicted Capone of tax evasion and sentenced him to eleven years in prison. Yet jailing one boss could not rescue a discredited law that millions broke daily.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By 1932, the Great Depression sealed <strong>why Prohibition failed</strong> politically. Legalising alcohol offered a clear double lifeline: reviving thousands of brewery and farming jobs while raising desperately needed federal tax revenues instead of handing fortunes to gangsters. In December 1933, President Franklin Roosevelt’s backing helped ratify the <strong>21st Amendment</strong>, permanently repealing Prohibition.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Shocked by the 1929 killings, federal tax agents dodged Chicago’s bribed courts and proved Capone hid income. In 1931, a clean jury jailed him for tax evasion for eleven years. Yet locking up one boss could not save a hated law that millions broke daily.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By 1932, the Great Depression sealed <strong>why Prohibition failed</strong>. Ending the ban offered two urgent gains: reopening legal brewery and farm jobs while bringing vital federal tax cash back to Washington instead of gangsters. In December 1933, backing from Franklin Roosevelt ratified the <strong>21st Amendment</strong> and ended Prohibition.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Shocked by the 1929 killings, federal tax agents dodged Chicago’s bribed courts and proved Capone hid income. In 1931, a clean jury jailed him for tax evasion for eleven years. Yet locking up one boss could not save a hated law that millions broke daily.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By 1932, the Great Depression sealed <strong>why Prohibition failed</strong>. Ending the ban offered two urgent gains: reopening legal brewery and farm jobs while bringing vital federal tax cash back to Washington instead of gangsters. In December 1933, backing from Franklin Roosevelt ratified the <strong>21st Amendment</strong> and ended Prohibition.</p>",
           "level_4": "Prohibition failed because millions kept drinking, gang violence shocked citizens, and federal tax prosecutors jailed Capone in 1931; after the Depression struck, FDR backed the 21st Amendment (1933) to restore jobs and tax revenue.",
           "isReversed": false,
           "concept_widget": {
@@ -3119,7 +3121,7 @@ window.UNIT_DATA = {
                 "title": "Jobs, Taxes & the 21st Amendment"
               }
             ],
-            "prose_hash": "99277ba69594"
+            "prose_hash": "c73b7998cc84"
           }
         }
       ],
@@ -3138,7 +3140,7 @@ window.UNIT_DATA = {
           "trigger": "18th Amendment & Volstead Act, outlawing drinks above 0.5% alcohol in January 1920.",
           "desc": "Prohibition • 18th Amendment • Volstead Act • moral • religious • wartime",
           "connective": "Banned the manufacture, sale, and transport of alcohol nationwide while leaving millions of city drinkers angry.",
-          "prose_hash": "839f3dc1e0"
+          "prose_hash": "234f7bccf4"
         },
         {
           "stage": 2,
@@ -3154,7 +3156,7 @@ window.UNIT_DATA = {
           "trigger": "Mass Public Disobedience, supporting 32,000 hidden New York speakeasies.",
           "desc": "speakeasies • bootleggers • moonshine • smuggling",
           "connective": "Turned millions of respectable citizens into regular lawbreakers while flooding gangs with untaxed cash.",
-          "prose_hash": "3e66cfa167"
+          "prose_hash": "b37057f436"
         },
         {
           "stage": 3,
@@ -3170,7 +3172,7 @@ window.UNIT_DATA = {
           "trigger": "1,500 Underpaid Agents, patrolled 18,700 miles of borders on $2,500 pay.",
           "desc": "corruption • underfunded agents • Bribery • Chicago & NYC",
           "connective": "Made honest policing nearly impossible as gangsters outspent the federal government ten to one.",
-          "prose_hash": "b0ae5b4e4e"
+          "prose_hash": "378047599a"
         },
         {
           "stage": 4,
@@ -3186,7 +3188,7 @@ window.UNIT_DATA = {
           "trigger": "St Valentine’s Day Massacre (1929), gunning down seven rival gangsters.",
           "desc": "Al Capone • organised crime • St Valentine’s Day Massacre • intimidation",
           "connective": "Shocked the American public by revealing how bootleg wealth funded ruthless submachine-gun terror.",
-          "prose_hash": "b55bcbb012"
+          "prose_hash": "20fb7076f5"
         },
         {
           "stage": 5,
@@ -3202,7 +3204,7 @@ window.UNIT_DATA = {
           "trigger": "Great Depression & 21st Amendment (1933), legalising alcohol for jobs and taxes.",
           "desc": "why Prohibition failed • tax evasion • Great Depression • 21st Amendment",
           "connective": "Ended the thirteen-year ban so legal breweries could create jobs and tax revenue during the Depression.",
-          "prose_hash": "99277ba695"
+          "prose_hash": "c73b7998cc"
         }
       ],
       "causal_domino_spine": {
@@ -3221,7 +3223,7 @@ window.UNIT_DATA = {
             "connective": "Banned the manufacture, sale, and transport of alcohol nationwide while leaving millions of city drinkers angry.",
             "questionHeading": "Why did moral reformers win Prohibition in January 1920?",
             "question": "Why did moral reformers win Prohibition in January 1920?",
-            "prose_hash": "839f3dc1e0"
+            "prose_hash": "234f7bccf4"
           },
           {
             "step": 2,
@@ -3235,7 +3237,7 @@ window.UNIT_DATA = {
             "connective": "Turned millions of respectable citizens into regular lawbreakers while flooding gangs with untaxed cash.",
             "questionHeading": "How did speakeasies and bootleggers keep illegal alcohol flowing across America?",
             "question": "How did speakeasies and bootleggers keep illegal alcohol flowing across America?",
-            "prose_hash": "3e66cfa167"
+            "prose_hash": "b37057f436"
           },
           {
             "step": 3,
@@ -3249,7 +3251,7 @@ window.UNIT_DATA = {
             "connective": "Made honest policing nearly impossible as gangsters outspent the federal government ten to one.",
             "questionHeading": "Why were federal agents and local police unable to stop illegal alcohol?",
             "question": "Why were federal agents and local police unable to stop illegal alcohol?",
-            "prose_hash": "b0ae5b4e4e"
+            "prose_hash": "378047599a"
           },
           {
             "step": 4,
@@ -3263,7 +3265,7 @@ window.UNIT_DATA = {
             "connective": "Shocked the American public by revealing how bootleg wealth funded ruthless submachine-gun terror.",
             "questionHeading": "How did Al Capone build his criminal empire and shock America in 1929?",
             "question": "How did Al Capone build his criminal empire and shock America in 1929?",
-            "prose_hash": "b55bcbb012"
+            "prose_hash": "20fb7076f5"
           },
           {
             "step": 5,
@@ -3277,7 +3279,7 @@ window.UNIT_DATA = {
             "connective": "Ended the thirteen-year ban so legal breweries could create jobs and tax revenue during the Depression.",
             "questionHeading": "Why did Prohibition fail and get repealed by the 21st Amendment in 1933?",
             "question": "Why did Prohibition fail and get repealed by the 21st Amendment in 1933?",
-            "prose_hash": "99277ba695"
+            "prose_hash": "c73b7998cc"
           }
         ]
       },
@@ -3457,7 +3459,7 @@ window.UNIT_DATA = {
             "stage": 4,
             "tier": "schema",
             "question": "Why did young urban women’s new social freedom spark fierce opposition across traditional America?",
-            "answer": "Independent wages, bold clothes, and rising divorce challenged rural religious views of family life",
+            "answer": "Young women’s wages, short skirts, clubs, and divorce angered rural churchmen defending family life",
             "explanation": "Office pay let flappers reject corsets, chaperones, and traditional expectations, provoking moral outrage from rural ministers and conservative leagues."
           },
           {
@@ -3709,13 +3711,13 @@ window.UNIT_DATA = {
           "q": "How did Al Capone stop local courts and rivals from interfering with his gang?",
           "question": "How did Al Capone stop local courts and rivals from interfering with his gang?",
           "options": [
-            "Used bodyguards, bribed mayors, and intimidated witnesses",
+            "Armed guards, bribed police and judges, and terrified jurors",
             "Murder was legal in Illinois",
             "No witnesses ever lived in Chicago",
             "Capone held diplomatic immunity"
           ],
-          "a": "Used bodyguards, bribed mayors, and intimidated witnesses",
-          "answer": "Used bodyguards, bribed mayors, and intimidated witnesses",
+          "a": "Armed guards, bribed police and judges, and terrified jurors",
+          "answer": "Armed guards, bribed police and judges, and terrified jurors",
           "explanation": "Widespread intimidation and corruption protected Capone’s $60m empire."
         },
         {
@@ -3757,15 +3759,15 @@ window.UNIT_DATA = {
           "tier": "schema",
           "question": "Why did the Great Depression finally persuade politicians to repeal Prohibition in 1933?",
           "options": [
-            "Legalising alcohol promised desperately needed tax revenues and brewery jobs instead of gangster profits",
+            "Repealing Prohibition reopened brewery and farm jobs while bringing vital tax cash to Washington",
             "Federal prisons ran out of room after jailing millions of ordinary speakeasy customers",
             "Convicting Chicago’s top gang boss ended all illegal moonshine brewing across southern states",
             "Coast Guard patrols sank every Canadian rum-runner boat, making enforcement pointless by 1932"
           ],
-          "answer": "Legalising alcohol promised desperately needed tax revenues and brewery jobs instead of gangster profits",
+          "answer": "Repealing Prohibition reopened brewery and farm jobs while bringing vital tax cash to Washington",
           "explanation": "With the law widely discredited and tax receipts collapsing in the Depression, repeal offered jobs, federal revenue, and a blow to organised crime.",
           "q": "Why did the Great Depression finally persuade politicians to repeal Prohibition in 1933?",
-          "a": "Legalising alcohol promised desperately needed tax revenues and brewery jobs instead of gangster profits"
+          "a": "Repealing Prohibition reopened brewery and farm jobs while bringing vital tax cash to Washington"
         },
         {
           "id": "aqa_america_opportunity_l3_q20",
@@ -4166,7 +4168,8 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "narrative_audio_pending": true
     },
     {
       "id": "aqa_america_opportunity_l04",
@@ -4211,11 +4214,11 @@ window.UNIT_DATA = {
           "theme_heading": "The Red Scare & Palmer Raids",
           "act_title": "Stage 1: The Red Scare & Palmer Raids — What sparked the 1919–1920 Red Scare and how did authorities respond?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> Although America boasted of its \"Open Door\" to newcomers, fears of foreign radicals boiled over in 1919 into the <strong>Red Scare</strong>. Following Russia’s 1917 Communist Revolution, four million American workers struck for better postwar pay. Meanwhile, anarchist parcel bombs exploded outside officials’ homes, including the house of Attorney General A. Mitchell Palmer.",
-            "<span class=\"para-ref\">[1.2]</span> Conservative newspapers instantly blamed eastern and southern European immigrants for spreading Bolshevism. Between November 1919 and January 1920, federal agents launched the Palmer Raids across thirty cities, smashing union offices and arresting six thousand suspected communists without search warrants. Over five hundred foreign-born detainees were deported aboard the ship <em>Buford</em>—though most proved innocent of any plot."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Though America boasted of welcoming newcomers, postwar fears of red revolt boiled into the <strong>Red Scare</strong> in 1919. After Russia’s 1917 Communist revolution, four million US workers struck for better wages. At the same time, anarchist parcel bombs hit official homes, including Attorney General A. Mitchell Palmer’s door.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Right-wing papers instantly blamed eastern and southern European migrants for spreading Bolshevism. Between November 1919 and January 1920, federal agents ran the Palmer Raids in thirty cities, smashing union halls and arresting six thousand suspected reds without warrants. Over five hundred foreign detainees sailed out deported on the ship <em>Buford</em>, though most were innocent.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Although America boasted of its \"Open Door\" to newcomers, fears of foreign radicals boiled over in 1919 into the <strong>Red Scare</strong>. Following Russia’s 1917 Communist Revolution, four million American workers struck for better postwar pay. Meanwhile, anarchist parcel bombs exploded outside officials’ homes, including the house of Attorney General A. Mitchell Palmer.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Conservative newspapers instantly blamed eastern and southern European immigrants for spreading Bolshevism. Between November 1919 and January 1920, federal agents launched the Palmer Raids across thirty cities, smashing union offices and arresting six thousand suspected communists without search warrants. Over five hundred foreign-born detainees were deported aboard the ship <em>Buford</em>—though most proved innocent of any plot.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Although America boasted of its \"Open Door\" to newcomers, fears of foreign radicals boiled over in 1919 into the <strong>Red Scare</strong>. Following Russia’s 1917 Communist Revolution, four million American workers struck for better postwar pay. Meanwhile, anarchist parcel bombs exploded outside officials’ homes, including the house of Attorney General A. Mitchell Palmer.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Conservative newspapers instantly blamed eastern and southern European immigrants for spreading Bolshevism. Between November 1919 and January 1920, federal agents launched the Palmer Raids across thirty cities, smashing union offices and arresting six thousand suspected communists without search warrants. Over five hundred foreign-born detainees were deported aboard the ship <em>Buford</em>—though most proved innocent of any plot.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Though America boasted of welcoming newcomers, postwar fears of red revolt boiled into the <strong>Red Scare</strong> in 1919. After Russia’s 1917 Communist revolution, four million US workers struck for better wages. At the same time, anarchist parcel bombs hit official homes, including Attorney General A. Mitchell Palmer’s door.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Right-wing papers instantly blamed eastern and southern European migrants for spreading Bolshevism. Between November 1919 and January 1920, federal agents ran the Palmer Raids in thirty cities, smashing union halls and arresting six thousand suspected reds without warrants. Over five hundred foreign detainees sailed out deported on the ship <em>Buford</em>, though most were innocent.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Though America boasted of welcoming newcomers, postwar fears of red revolt boiled into the <strong>Red Scare</strong> in 1919. After Russia’s 1917 Communist revolution, four million US workers struck for better wages. At the same time, anarchist parcel bombs hit official homes, including Attorney General A. Mitchell Palmer’s door.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Right-wing papers instantly blamed eastern and southern European migrants for spreading Bolshevism. Between November 1919 and January 1920, federal agents ran the Palmer Raids in thirty cities, smashing union halls and arresting six thousand suspected reds without warrants. Over five hundred foreign detainees sailed out deported on the ship <em>Buford</em>, though most were innocent.</p>",
           "level_4": "Fear of the 1917 Russian Revolution, four million striking workers in 1919, and anarchist bombings sparked the Red Scare, prompting Attorney General Palmer’s 1919–20 raids arresting 6,000 suspects and deporting hundreds without trial.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l04_b1_red_scare_cartoon_1919.jpg",
@@ -4230,11 +4233,11 @@ window.UNIT_DATA = {
           "theme_heading": "Closing the Door: 1921 & 1924 Immigration Restrictions",
           "act_title": "Stage 2: Closing the Door: 1921 & 1924 Immigration Restrictions — How did 1921 and 1924 immigration restrictions cut visas for Italy and Poland?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Anti-immigrant hostility quickly hardened into permanent law. Many White Anglo-Saxon Protestant (WASP) Americans feared that millions of Catholic and Jewish newcomers from Italy, Poland, and Russia threatened traditional jobs, wages, and small-town values. Congress responded with tough <strong>immigration restrictions</strong> ending centuries of open entry.",
-            "<span class=\"para-ref\">[2.2]</span> The <strong>Emergency Quota Act 1921</strong> capped total arrivals at 357,000 a year, limiting each nationality to three per cent of its 1910 US population. Three years later, the harsher <strong>National Origins Act 1924</strong> lowered that ceiling to two per cent of the older 1890 census. This deliberately starved Italy, Poland, and Russia of visas while granting Britain and Germany generous quotas and banning Asian entry outright."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Hostility to newcomers soon hardened into strict law. Many white Protestant Americans feared Catholic and Jewish arrivals from Italy, Poland, and Russia threatened US jobs, pay, and small-town ways. Congress answered with tight <strong>immigration restrictions</strong> ending centuries of open doors.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> The 1921 <strong>Emergency Quota Act</strong> capped entries at 357,000 yearly and kept each country to three per cent of its 1910 US stock. Then the 1924 <strong>National Origins Act</strong> cut that limit to two per cent of the older 1890 census. This deliberately choked visas from Italy, Poland, and Russia while favouring Britain and banning Asian arrivals.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Anti-immigrant hostility quickly hardened into permanent law. Many White Anglo-Saxon Protestant (WASP) Americans feared that millions of Catholic and Jewish newcomers from Italy, Poland, and Russia threatened traditional jobs, wages, and small-town values. Congress responded with tough <strong>immigration restrictions</strong> ending centuries of open entry.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> The <strong>Emergency Quota Act 1921</strong> capped total arrivals at 357,000 a year, limiting each nationality to three per cent of its 1910 US population. Three years later, the harsher <strong>National Origins Act 1924</strong> lowered that ceiling to two per cent of the older 1890 census. This deliberately starved Italy, Poland, and Russia of visas while granting Britain and Germany generous quotas and banning Asian entry outright.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Anti-immigrant hostility quickly hardened into permanent law. Many White Anglo-Saxon Protestant (WASP) Americans feared that millions of Catholic and Jewish newcomers from Italy, Poland, and Russia threatened traditional jobs, wages, and small-town values. Congress responded with tough <strong>immigration restrictions</strong> ending centuries of open entry.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> The <strong>Emergency Quota Act 1921</strong> capped total arrivals at 357,000 a year, limiting each nationality to three per cent of its 1910 US population. Three years later, the harsher <strong>National Origins Act 1924</strong> lowered that ceiling to two per cent of the older 1890 census. This deliberately starved Italy, Poland, and Russia of visas while granting Britain and Germany generous quotas and banning Asian entry outright.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Hostility to newcomers soon hardened into strict law. Many white Protestant Americans feared Catholic and Jewish arrivals from Italy, Poland, and Russia threatened US jobs, pay, and small-town ways. Congress answered with tight <strong>immigration restrictions</strong> ending centuries of open doors.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> The 1921 <strong>Emergency Quota Act</strong> capped entries at 357,000 yearly and kept each country to three per cent of its 1910 US stock. Then the 1924 <strong>National Origins Act</strong> cut that limit to two per cent of the older 1890 census. This deliberately choked visas from Italy, Poland, and Russia while favouring Britain and banning Asian arrivals.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Hostility to newcomers soon hardened into strict law. Many white Protestant Americans feared Catholic and Jewish arrivals from Italy, Poland, and Russia threatened US jobs, pay, and small-town ways. Congress answered with tight <strong>immigration restrictions</strong> ending centuries of open doors.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> The 1921 <strong>Emergency Quota Act</strong> capped entries at 357,000 yearly and kept each country to three per cent of its 1910 US stock. Then the 1924 <strong>National Origins Act</strong> cut that limit to two per cent of the older 1890 census. This deliberately choked visas from Italy, Poland, and Russia while favouring Britain and banning Asian arrivals.</p>",
           "level_4": "To preserve White Anglo-Saxon Protestant dominance, the Emergency Quota Act (1921) and National Origins Act (1924) capped total entry at 150,000 yearly using 1890 census numbers—slashing southern and eastern European arrivals and banning Asian migrants.",
           "isReversed": true,
           "concept_widget": {
@@ -4261,7 +4264,7 @@ window.UNIT_DATA = {
             "title": "Closing America’s ‘Open Door’ (1919–1924)",
             "placement": "stage",
             "continuity_anchor": "Throughout 1919–1924, WASP fears over jobs, wages, and Protestant small-town values consistently favoured northern Europeans.",
-            "prose_hash": "55be279be878"
+            "prose_hash": "213e9ee50e58"
           }
         },
         {
@@ -4272,11 +4275,11 @@ window.UNIT_DATA = {
           "theme_heading": "The Trial of Sacco and Vanzetti",
           "act_title": "Stage 3: The Trial of Sacco and Vanzetti — Why did the trial and execution of Sacco and Vanzetti divide public opinion?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> Nothing exposed American intolerance more starkly than the case of <strong>Sacco and Vanzetti</strong>. In April 1920, armed robbers murdered two factory paymasters in South Braintree, Massachusetts. Police soon arrested two Italian-born anarchists—shoemaker Nicola Sacco and fishmonger Bartolomeo Vanzetti—who carried pistols and feared arrest in the Palmer Raids.",
-            "<span class=\"para-ref\">[3.2]</span> At their 1921 trial, the prosecution’s evidence proved shaky: eyewitnesses disagreed and ballistics tests failed to match Sacco’s gun, while Vanzetti produced strong alibis. Yet Judge Webster Thayer openly mocked the defendants’ foreign accents and radical beliefs. Despite global protests and another criminal’s confession, Sacco and Vanzetti were executed in the electric chair in August 1927."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> No trial exposed bias more starkly than <strong>Sacco and Vanzetti</strong>. In April 1920, gunmen murdered two pay guards in South Braintree, Massachusetts. Police soon arrested Italian anarchists Nicola Sacco, a shoemaker, and Bartolomeo Vanzetti, a fishmonger, because both carried pistols and feared deportation.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> At their 1921 trial, the case proved weak: witnesses disagreed, bullet tests failed to match Sacco’s gun, and Vanzetti had firm alibis. Yet Judge Webster Thayer mocked their foreign accents and radical views openly. Even after another killer confessed and global protests erupted, Sacco and Vanzetti died in the electric chair in August 1927.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Nothing exposed American intolerance more starkly than the case of <strong>Sacco and Vanzetti</strong>. In April 1920, armed robbers murdered two factory paymasters in South Braintree, Massachusetts. Police soon arrested two Italian-born anarchists—shoemaker Nicola Sacco and fishmonger Bartolomeo Vanzetti—who carried pistols and feared arrest in the Palmer Raids.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> At their 1921 trial, the prosecution’s evidence proved shaky: eyewitnesses disagreed and ballistics tests failed to match Sacco’s gun, while Vanzetti produced strong alibis. Yet Judge Webster Thayer openly mocked the defendants’ foreign accents and radical beliefs. Despite global protests and another criminal’s confession, Sacco and Vanzetti were executed in the electric chair in August 1927.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Nothing exposed American intolerance more starkly than the case of <strong>Sacco and Vanzetti</strong>. In April 1920, armed robbers murdered two factory paymasters in South Braintree, Massachusetts. Police soon arrested two Italian-born anarchists—shoemaker Nicola Sacco and fishmonger Bartolomeo Vanzetti—who carried pistols and feared arrest in the Palmer Raids.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> At their 1921 trial, the prosecution’s evidence proved shaky: eyewitnesses disagreed and ballistics tests failed to match Sacco’s gun, while Vanzetti produced strong alibis. Yet Judge Webster Thayer openly mocked the defendants’ foreign accents and radical beliefs. Despite global protests and another criminal’s confession, Sacco and Vanzetti were executed in the electric chair in August 1927.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> No trial exposed bias more starkly than <strong>Sacco and Vanzetti</strong>. In April 1920, gunmen murdered two pay guards in South Braintree, Massachusetts. Police soon arrested Italian anarchists Nicola Sacco, a shoemaker, and Bartolomeo Vanzetti, a fishmonger, because both carried pistols and feared deportation.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> At their 1921 trial, the case proved weak: witnesses disagreed, bullet tests failed to match Sacco’s gun, and Vanzetti had firm alibis. Yet Judge Webster Thayer mocked their foreign accents and radical views openly. Even after another killer confessed and global protests erupted, Sacco and Vanzetti died in the electric chair in August 1927.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> No trial exposed bias more starkly than <strong>Sacco and Vanzetti</strong>. In April 1920, gunmen murdered two pay guards in South Braintree, Massachusetts. Police soon arrested Italian anarchists Nicola Sacco, a shoemaker, and Bartolomeo Vanzetti, a fishmonger, because both carried pistols and feared deportation.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> At their 1921 trial, the case proved weak: witnesses disagreed, bullet tests failed to match Sacco’s gun, and Vanzetti had firm alibis. Yet Judge Webster Thayer mocked their foreign accents and radical views openly. Even after another killer confessed and global protests erupted, Sacco and Vanzetti died in the electric chair in August 1927.</p>",
           "level_4": "Italian-born anarchists Nicola Sacco and Bartolomeo Vanzetti were convicted of a 1920 Massachusetts robbery-murder despite 107 alibi witnesses and weak ballistics, and executed in 1927 after Judge Thayer showed open hostility.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l04_b2_sacco_vanzetti_protest.jpg",
@@ -4291,11 +4294,11 @@ window.UNIT_DATA = {
           "theme_heading": "Jim Crow Laws, Segregation, Lynching & Great Migration",
           "act_title": "Stage 4: Jim Crow Laws, Segregation, Lynching & Great Migration — How did Jim Crow laws and racial violence harm African Americans?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> Severe <strong>racial tension</strong> scarred every region of 1920s America. Across southern states, harsh <strong>Jim Crow laws</strong> enforced rigid <strong>segregation</strong> across schools, hospitals, buses, and graveyards, keeping Black facilities chronically underfunded. Poll taxes and rigged literacy tests blocked most African Americans from voting, while all-white juries denied them justice.",
-            "<span class=\"para-ref\">[4.2]</span> Worse still, white supremacist mobs murdered over four hundred Black men and women through public <strong>lynching</strong> during the 1920s, yet Congress blocked federal anti-lynching bills. Seeking safety, fair schools, and industrial wages, more than 1.5 million African Americans moved north between 1916 and 1930 in the <strong>Great Migration</strong>. Over in New York’s Harlem, Black writers and musicians sparked the <strong>Harlem Renaissance</strong>, though Black families still faced cramped segregated housing and 1919 race riots."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Bitter <strong>racial tension</strong> scarred every corner of 1920s America. Across southern states, harsh <strong>Jim Crow laws</strong> enforced strict <strong>segregation</strong> in schools, hospitals, buses, and graveyards, starving Black schools of cash. Poll taxes and rigged literacy tests stopped most African Americans from voting, while all-white juries denied fair trials.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Racist mobs murdered over four hundred Black citizens by <strong>lynching</strong> in the 1920s while Congress blocked federal bans. Seeking safety and factory wages, over 1.5 million Black southerners moved north in the <strong>Great Migration</strong> (1916–1930). In New York, artists sparked the <strong>Harlem Renaissance</strong>, though Black newcomers still met crowded flats and 1919 race riots.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Severe <strong>racial tension</strong> scarred every region of 1920s America. Across southern states, harsh <strong>Jim Crow laws</strong> enforced rigid <strong>segregation</strong> across schools, hospitals, buses, and graveyards, keeping Black facilities chronically underfunded. Poll taxes and rigged literacy tests blocked most African Americans from voting, while all-white juries denied them justice.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Worse still, white supremacist mobs murdered over four hundred Black men and women through public <strong>lynching</strong> during the 1920s, yet Congress blocked federal anti-lynching bills. Seeking safety, fair schools, and industrial wages, more than 1.5 million African Americans moved north between 1916 and 1930 in the <strong>Great Migration</strong>. Over in New York’s Harlem, Black writers and musicians sparked the <strong>Harlem Renaissance</strong>, though Black families still faced cramped segregated housing and 1919 race riots.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Severe <strong>racial tension</strong> scarred every region of 1920s America. Across southern states, harsh <strong>Jim Crow laws</strong> enforced rigid <strong>segregation</strong> across schools, hospitals, buses, and graveyards, keeping Black facilities chronically underfunded. Poll taxes and rigged literacy tests blocked most African Americans from voting, while all-white juries denied them justice.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Worse still, white supremacist mobs murdered over four hundred Black men and women through public <strong>lynching</strong> during the 1920s, yet Congress blocked federal anti-lynching bills. Seeking safety, fair schools, and industrial wages, more than 1.5 million African Americans moved north between 1916 and 1930 in the <strong>Great Migration</strong>. Over in New York’s Harlem, Black writers and musicians sparked the <strong>Harlem Renaissance</strong>, though Black families still faced cramped segregated housing and 1919 race riots.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Bitter <strong>racial tension</strong> scarred every corner of 1920s America. Across southern states, harsh <strong>Jim Crow laws</strong> enforced strict <strong>segregation</strong> in schools, hospitals, buses, and graveyards, starving Black schools of cash. Poll taxes and rigged literacy tests stopped most African Americans from voting, while all-white juries denied fair trials.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Racist mobs murdered over four hundred Black citizens by <strong>lynching</strong> in the 1920s while Congress blocked federal bans. Seeking safety and factory wages, over 1.5 million Black southerners moved north in the <strong>Great Migration</strong> (1916–1930). In New York, artists sparked the <strong>Harlem Renaissance</strong>, though Black newcomers still met crowded flats and 1919 race riots.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Bitter <strong>racial tension</strong> scarred every corner of 1920s America. Across southern states, harsh <strong>Jim Crow laws</strong> enforced strict <strong>segregation</strong> in schools, hospitals, buses, and graveyards, starving Black schools of cash. Poll taxes and rigged literacy tests stopped most African Americans from voting, while all-white juries denied fair trials.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Racist mobs murdered over four hundred Black citizens by <strong>lynching</strong> in the 1920s while Congress blocked federal bans. Seeking safety and factory wages, over 1.5 million Black southerners moved north in the <strong>Great Migration</strong> (1916–1930). In New York, artists sparked the <strong>Harlem Renaissance</strong>, though Black newcomers still met crowded flats and 1919 race riots.</p>",
           "level_4": "Across southern states, Jim Crow laws enforced strict segregation, stripped Black citizens of voting rights, and enabled terrifying mob lynching—pushing over 1.5 million African Americans north in the Great Migration into northern ghettos.",
           "isReversed": true,
           "image": "/images/aqa_america_opportunity/l04_ex_harlem_1920s.jpg",
@@ -4310,11 +4313,11 @@ window.UNIT_DATA = {
           "theme_heading": "Revival of the Ku Klux Klan",
           "act_title": "Stage 5: Revival of the Ku Klux Klan — Why did the Ku Klux Klan grow to millions—and why did it decline?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> Out of rural fear and postwar intolerance came the dramatic revival of the <strong>Ku Klux Klan</strong> (KKK). Reborn in Georgia in 1915 after the racist film <em>The Birth of a Nation</em>, the second Klan exploded after 1920 to nearly five million members. It spread far beyond the South into Indiana, Ohio, and Oregon. Defending \"100% American\" Protestant supremacy, hooded Klansmen terrorised African Americans alongside Catholics, Jews, and recent immigrants.",
-            "<span class=\"para-ref\">[5.2]</span> Klan members burned fiery crosses, boycotted Jewish shops, lynched Black citizens, and helped elect state governors and judges, marching thirty thousand strong through Washington in 1925. Yet greed and hypocrisy soon shattered their support. After Indiana Grand Dragon David Stephenson was convicted of brutally assaulting and murdering a young woman in 1925, millions abandoned the Klan in disgust."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Rural fear and postwar hate fed a massive revival of the <strong>Ku Klux Klan</strong>. Reborn in Georgia in 1915 after the film <em>The Birth of a Nation</em>, the second Klan surged past five million members after 1920. Spreading into Indiana, Ohio, and Oregon, hooded Klansmen attacked Black citizens as well as Catholics, Jews, and migrants to guard white Protestant power.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Klansmen burned crosses, boycotted Jewish shops, lynched Black neighbours, and backed governors and judges, marching thirty thousand strong through Washington in 1925. Yet greed and hypocrisy soon broke them. When Indiana leader D. C. Stephenson was jailed in 1925 for kidnapping and murder, millions quit in disgust.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Out of rural fear and postwar intolerance came the dramatic revival of the <strong>Ku Klux Klan</strong> (KKK). Reborn in Georgia in 1915 after the racist film <em>The Birth of a Nation</em>, the second Klan exploded after 1920 to nearly five million members. It spread far beyond the South into Indiana, Ohio, and Oregon. Defending \"100% American\" Protestant supremacy, hooded Klansmen terrorised African Americans alongside Catholics, Jews, and recent immigrants.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Klan members burned fiery crosses, boycotted Jewish shops, lynched Black citizens, and helped elect state governors and judges, marching thirty thousand strong through Washington in 1925. Yet greed and hypocrisy soon shattered their support. After Indiana Grand Dragon David Stephenson was convicted of brutally assaulting and murdering a young woman in 1925, millions abandoned the Klan in disgust.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Out of rural fear and postwar intolerance came the dramatic revival of the <strong>Ku Klux Klan</strong> (KKK). Reborn in Georgia in 1915 after the racist film <em>The Birth of a Nation</em>, the second Klan exploded after 1920 to nearly five million members. It spread far beyond the South into Indiana, Ohio, and Oregon. Defending \"100% American\" Protestant supremacy, hooded Klansmen terrorised African Americans alongside Catholics, Jews, and recent immigrants.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Klan members burned fiery crosses, boycotted Jewish shops, lynched Black citizens, and helped elect state governors and judges, marching thirty thousand strong through Washington in 1925. Yet greed and hypocrisy soon shattered their support. After Indiana Grand Dragon David Stephenson was convicted of brutally assaulting and murdering a young woman in 1925, millions abandoned the Klan in disgust.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Rural fear and postwar hate fed a massive revival of the <strong>Ku Klux Klan</strong>. Reborn in Georgia in 1915 after the film <em>The Birth of a Nation</em>, the second Klan surged past five million members after 1920. Spreading into Indiana, Ohio, and Oregon, hooded Klansmen attacked Black citizens as well as Catholics, Jews, and migrants to guard white Protestant power.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Klansmen burned crosses, boycotted Jewish shops, lynched Black neighbours, and backed governors and judges, marching thirty thousand strong through Washington in 1925. Yet greed and hypocrisy soon broke them. When Indiana leader D. C. Stephenson was jailed in 1925 for kidnapping and murder, millions quit in disgust.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Rural fear and postwar hate fed a massive revival of the <strong>Ku Klux Klan</strong>. Reborn in Georgia in 1915 after the film <em>The Birth of a Nation</em>, the second Klan surged past five million members after 1920. Spreading into Indiana, Ohio, and Oregon, hooded Klansmen attacked Black citizens as well as Catholics, Jews, and migrants to guard white Protestant power.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Klansmen burned crosses, boycotted Jewish shops, lynched Black neighbours, and backed governors and judges, marching thirty thousand strong through Washington in 1925. Yet greed and hypocrisy soon broke them. When Indiana leader D. C. Stephenson was jailed in 1925 for kidnapping and murder, millions quit in disgust.</p>",
           "level_4": "Inspired by the 1915 film Birth of a Nation, the revived Ku Klux Klan reached 5 million members across northern and midwestern states targeting Black people, Catholics, Jews, and immigrants, before collapsing after leader D.C. Stephenson’s 1925 conviction.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l04_b4_kkk_march_washington_1925.jpg",
@@ -4337,7 +4340,7 @@ window.UNIT_DATA = {
           "trigger": "1917 Russian Revolution & 1919 Strikes, igniting panic over foreign radicals.",
           "desc": "Red Scare • Palmer Raids • deportation • strikes",
           "connective": "Linked foreign immigrants directly to communist subversion and crushed early postwar trade union protests.",
-          "prose_hash": "8a41c20ba4"
+          "prose_hash": "0a8a288426"
         },
         {
           "stage": 2,
@@ -4353,7 +4356,7 @@ window.UNIT_DATA = {
           "trigger": "Emergency Quota Act (1921) & National Origins Act (1924), slashing southern/eastern entry.",
           "desc": "immigration restrictions • Emergency Quota Act 1921 • National Origins Act 1924",
           "connective": "Favoured White Anglo-Saxon Protestants from northern Europe while virtually barring Italians, Poles, Jews, and Asians.",
-          "prose_hash": "55be279be8"
+          "prose_hash": "213e9ee50e"
         },
         {
           "stage": 3,
@@ -4369,7 +4372,7 @@ window.UNIT_DATA = {
           "trigger": "1920 Braintree Robbery Trial, executing two Italian anarchists on shaky evidence.",
           "desc": "Sacco and Vanzetti • anarchists • prejudice • 1927 execution",
           "connective": "Demonstrated worldwide that Red Scare and anti-immigrant prejudice could override fair justice inside US courts.",
-          "prose_hash": "5506113e38"
+          "prose_hash": "2dcabf55ae"
         },
         {
           "stage": 4,
@@ -4385,7 +4388,7 @@ window.UNIT_DATA = {
           "trigger": "Plessy Segregation & Mob Lynching, driving 1.5 million Black citizens north.",
           "desc": "racial tension • Jim Crow laws • segregation • lynching • Great Migration",
           "connective": "Trapped Black southerners in second-class citizenship while northern migration sparked fierce competition for housing and jobs.",
-          "prose_hash": "0b5c29fa3e"
+          "prose_hash": "7c72386793"
         },
         {
           "stage": 5,
@@ -4401,7 +4404,7 @@ window.UNIT_DATA = {
           "trigger": "1915 Film Birth of a Nation & Anti-Immigrant Fear, swelling KKK ranks to 5 million.",
           "desc": "Ku Klux Klan • WASP supremacy • terror • 1925 scandal",
           "connective": "Turned white supremacy into a mainstream national movement targeting Black Americans, Jews, Catholics, and immigrants.",
-          "prose_hash": "3daab882fc"
+          "prose_hash": "ba41bf484f"
         }
       ],
       "causal_domino_spine": {
@@ -4420,7 +4423,7 @@ window.UNIT_DATA = {
             "connective": "Linked foreign immigrants directly to communist subversion and crushed early postwar trade union protests.",
             "questionHeading": "What sparked the 1919–1920 Red Scare and how did authorities respond?",
             "question": "What sparked the 1919–1920 Red Scare and how did authorities respond?",
-            "prose_hash": "8a41c20ba4"
+            "prose_hash": "0a8a288426"
           },
           {
             "step": 2,
@@ -4434,7 +4437,7 @@ window.UNIT_DATA = {
             "connective": "Favoured White Anglo-Saxon Protestants from northern Europe while virtually barring Italians, Poles, Jews, and Asians.",
             "questionHeading": "How did 1921 and 1924 immigration restrictions cut visas for Italy and Poland?",
             "question": "How did 1921 and 1924 immigration restrictions cut visas for Italy and Poland?",
-            "prose_hash": "55be279be8"
+            "prose_hash": "213e9ee50e"
           },
           {
             "step": 3,
@@ -4448,7 +4451,7 @@ window.UNIT_DATA = {
             "connective": "Demonstrated worldwide that Red Scare and anti-immigrant prejudice could override fair justice inside US courts.",
             "questionHeading": "Why did the trial and execution of Sacco and Vanzetti divide public opinion?",
             "question": "Why did the trial and execution of Sacco and Vanzetti divide public opinion?",
-            "prose_hash": "5506113e38"
+            "prose_hash": "2dcabf55ae"
           },
           {
             "step": 4,
@@ -4462,7 +4465,7 @@ window.UNIT_DATA = {
             "connective": "Trapped Black southerners in second-class citizenship while northern migration sparked fierce competition for housing and jobs.",
             "questionHeading": "How did Jim Crow laws and racial violence harm African Americans?",
             "question": "How did Jim Crow laws and racial violence harm African Americans?",
-            "prose_hash": "0b5c29fa3e"
+            "prose_hash": "7c72386793"
           },
           {
             "step": 5,
@@ -4476,7 +4479,7 @@ window.UNIT_DATA = {
             "connective": "Turned white supremacy into a mainstream national movement targeting Black Americans, Jews, Catholics, and immigrants.",
             "questionHeading": "Why did the Ku Klux Klan grow to millions—and why did it decline?",
             "question": "Why did the Ku Klux Klan grow to millions—and why did it decline?",
-            "prose_hash": "3daab882fc"
+            "prose_hash": "ba41bf484f"
           }
         ]
       },
@@ -4665,7 +4668,7 @@ window.UNIT_DATA = {
             "stage": 5,
             "tier": "schema",
             "question": "Why did the Great Depression finally persuade politicians to repeal Prohibition in 1933?",
-            "answer": "Legalising alcohol promised desperately needed tax revenues and brewery jobs instead of gangster profits",
+            "answer": "Repealing Prohibition reopened brewery and farm jobs while bringing vital tax cash to Washington",
             "explanation": "With the law widely discredited and tax receipts collapsing in the Depression, repeal offered jobs, federal revenue, and a blow to organised crime."
           }
         ]
@@ -4834,15 +4837,15 @@ window.UNIT_DATA = {
           "tier": "schema",
           "question": "Why did the 1921 trial and 1927 execution of two Italian anarchists shock global observers?",
           "options": [
-            "Shaky ballistics and alibis were outweighed by a judge mocking their accents and beliefs",
+            "Bullet tests failed and alibis stood firm, yet Judge Thayer mocked their foreign accents",
             "Federal agents planted anarchist parcel bombs inside Massachusetts factories to secure rapid guilty verdicts",
             "State governors pardoned the killers after another criminal confessed during the 1927 appeal",
             "All-immigrant juries convicted the defendants without hearing any eyewitness or ballistic evidence"
           ],
-          "answer": "Shaky ballistics and alibis were outweighed by a judge mocking their accents and beliefs",
+          "answer": "Bullet tests failed and alibis stood firm, yet Judge Thayer mocked their foreign accents",
           "explanation": "Despite weak evidence and strong alibis, Judge Thayer’s prejudice against foreigners and radicals sealed Sacco and Vanzetti’s electric-chair execution.",
           "q": "Why did the 1921 trial and 1927 execution of two Italian anarchists shock global observers?",
-          "a": "Shaky ballistics and alibis were outweighed by a judge mocking their accents and beliefs"
+          "a": "Bullet tests failed and alibis stood firm, yet Judge Thayer mocked their foreign accents"
         },
         {
           "id": "aqa_america_opportunity_l4_q12",
@@ -4943,15 +4946,15 @@ window.UNIT_DATA = {
           "tier": "schema",
           "question": "How did racial hatred differ in scope and collapse during the 1920s Ku Klux Klan revival?",
           "options": [
-            "The Klan spread beyond the South until a murder conviction made millions abandon it",
+            "The Klan surged into Indiana and Oregon until Stephenson’s 1925 murder jailing disgusted millions",
             "Hooded groups stayed confined to southern farms until northern police joined their Washington march",
             "Congress passed tough federal anti-lynching laws that disbanded Indiana branches before 1925",
             "Black northern migration ended racist housing riots and wiped out Klan membership by 1922"
           ],
-          "answer": "The Klan spread beyond the South until a murder conviction made millions abandon it",
+          "answer": "The Klan surged into Indiana and Oregon until Stephenson’s 1925 murder jailing disgusted millions",
           "explanation": "Reborn in 1915, the second Klan reached Indiana and Oregon targeting Black citizens, Catholics, Jews, and immigrants before collapsing after Stephenson’s 1925 conviction.",
           "q": "How did racial hatred differ in scope and collapse during the 1920s Ku Klux Klan revival?",
-          "a": "The Klan spread beyond the South until a murder conviction made millions abandon it"
+          "a": "The Klan surged into Indiana and Oregon until Stephenson’s 1925 murder jailing disgusted millions"
         },
         {
           "id": "aqa_america_opportunity_l4_q19",
@@ -4960,12 +4963,12 @@ window.UNIT_DATA = {
           "question": "Besides African Americans, which other groups did the 1920s Ku Klux Klan target?",
           "options": [
             "White Protestants",
-            "Catholics, Jews, and recent immigrants",
+            "Catholics, Jews, and migrants",
             "Republican presidents",
             "Ford assembly-line engineers"
           ],
-          "a": "Catholics, Jews, and recent immigrants",
-          "answer": "Catholics, Jews, and recent immigrants",
+          "a": "Catholics, Jews, and migrants",
+          "answer": "Catholics, Jews, and migrants",
           "explanation": "The second Klan championed \"100% American\" White Anglo-Saxon Protestant supremacy."
         },
         {
@@ -4975,12 +4978,12 @@ window.UNIT_DATA = {
           "question": "Why did Ku Klux Klan membership collapse rapidly after 1925?",
           "options": [
             "The Supreme Court banned the Klan in 1925",
-            "Grand Dragon D.C. Stephenson’s brutal murder conviction exposed Klan hypocrisy and corruption",
+            "Indiana leader D. C. Stephenson was jailed in 1925 for kidnapping and murder",
             "All Black citizens left Indiana",
             "Prohibition ended in 1925"
           ],
-          "a": "Grand Dragon D.C. Stephenson’s brutal murder conviction exposed Klan hypocrisy and corruption",
-          "answer": "Grand Dragon D.C. Stephenson’s brutal murder conviction exposed Klan hypocrisy and corruption",
+          "a": "Indiana leader D. C. Stephenson was jailed in 1925 for kidnapping and murder",
+          "answer": "Indiana leader D. C. Stephenson was jailed in 1925 for kidnapping and murder",
           "explanation": "Stephenson’s 1925 conviction horrified members who had joined claiming moral values."
         }
       ],
@@ -5499,7 +5502,8 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "narrative_audio_pending": true
     },
     {
       "id": "aqa_america_opportunity_l05",
@@ -5513,9 +5517,9 @@ window.UNIT_DATA = {
       "prefix": "KT 2.1",
       "thematic_strand": "Economic Collapse, Social Crisis & Political Shift",
       "title": "KT 2.1: The Wall Street Crash (1929) & the Great Depression (1929–1932)",
-      "enquiry": "Why did the 1929 Wall Street Crash spiral into the Great Depression and sweep Herbert Hoover from office?",
-      "enquiryQuestion": "Why did the 1929 Wall Street Crash spiral into the Great Depression and sweep Herbert Hoover from office?",
-      "enquiry_question": "Why did the 1929 Wall Street Crash spiral into the Great Depression and sweep Herbert Hoover from office?",
+      "enquiry": "How did the 1929 Wall Street Crash spark the Depression and defeat Herbert Hoover?",
+      "enquiryQuestion": "How did the 1929 Wall Street Crash spark the Depression and defeat Herbert Hoover?",
+      "enquiry_question": "How did the 1929 Wall Street Crash spark the Depression and defeat Herbert Hoover?",
       "specification_anchor": "2.1 The Wall Street Crash and the Great Depression: causes and impact of the Wall Street Crash (1929): speculation, Black Tuesday, bank failures, and mass unemployment; experiences of the Depression: farmers, Dust Bowl, Hoovervilles, breadlines, and the Bonus Army (1932); Herbert Hoover’s response (‘rugged individualism’) and Franklin D. Roosevelt’s victory in the 1932 election.",
       "card_image": "/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg",
       "card_position": "center center",
@@ -5544,11 +5548,11 @@ window.UNIT_DATA = {
           "theme_heading": "Speculation, Margin Debt & Hidden Economic Cracks",
           "act_title": "Stage 1: Speculation, Margin Debt & Hidden Economic Cracks — Why did stock market speculation make the American economy fragile by 1929?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> Beneath the glitter of 1929 lay dangerous financial <strong>speculation</strong>. Over one and a half million Americans chased easy fortunes on New York’s Wall Street stock market, driving share values four times higher between 1924 and 1929. Rather than saving gradually, small investors embraced \"buying on the margin\", paying just ten per cent cash down and borrowing the remaining ninety per cent from brokers.",
-            "<span class=\"para-ref\">[1.2]</span> This credit pyramid rested on fragile foundations. Because forty-two per cent of households lived below the poverty line, families stopped buying new cars and radios once wealthier homes were full. Warehouses overflowed while high US tariffs blocked exports to Europe. Even as industrial production dipped in summer 1929, banks kept lending recklessly for share purchases before the <strong>Wall Street Crash</strong>."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Beneath 1929’s glitter lay reckless market <strong>speculation</strong>. Over 1.5 million Americans chased fast gains on Wall Street, lifting share prices fourfold between 1924 and 1929. Instead of saving cash, eager buyers embraced \"buying on the margin\", putting ten per cent down and borrowing ninety per cent from brokers.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> This debt tower sat on weak ground. Since forty-two per cent of homes lived below the poverty line, consumer sales stalled once richer homes were stocked. High US tariffs blocked exports to Europe, leaving warehouses full. Even as factory output slowed in summer 1929, banks kept lending recklessly for shares before the <strong>Wall Street Crash</strong>.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Beneath the glitter of 1929 lay dangerous financial <strong>speculation</strong>. Over one and a half million Americans chased easy fortunes on New York’s Wall Street stock market, driving share values four times higher between 1924 and 1929. Rather than saving gradually, small investors embraced \"buying on the margin\", paying just ten per cent cash down and borrowing the remaining ninety per cent from brokers.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> This credit pyramid rested on fragile foundations. Because forty-two per cent of households lived below the poverty line, families stopped buying new cars and radios once wealthier homes were full. Warehouses overflowed while high US tariffs blocked exports to Europe. Even as industrial production dipped in summer 1929, banks kept lending recklessly for share purchases before the <strong>Wall Street Crash</strong>.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Beneath the glitter of 1929 lay dangerous financial <strong>speculation</strong>. Over one and a half million Americans chased easy fortunes on New York’s Wall Street stock market, driving share values four times higher between 1924 and 1929. Rather than saving gradually, small investors embraced \"buying on the margin\", paying just ten per cent cash down and borrowing the remaining ninety per cent from brokers.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> This credit pyramid rested on fragile foundations. Because forty-two per cent of households lived below the poverty line, families stopped buying new cars and radios once wealthier homes were full. Warehouses overflowed while high US tariffs blocked exports to Europe. Even as industrial production dipped in summer 1929, banks kept lending recklessly for share purchases before the <strong>Wall Street Crash</strong>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Beneath 1929’s glitter lay reckless market <strong>speculation</strong>. Over 1.5 million Americans chased fast gains on Wall Street, lifting share prices fourfold between 1924 and 1929. Instead of saving cash, eager buyers embraced \"buying on the margin\", putting ten per cent down and borrowing ninety per cent from brokers.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> This debt tower sat on weak ground. Since forty-two per cent of homes lived below the poverty line, consumer sales stalled once richer homes were stocked. High US tariffs blocked exports to Europe, leaving warehouses full. Even as factory output slowed in summer 1929, banks kept lending recklessly for shares before the <strong>Wall Street Crash</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Beneath 1929’s glitter lay reckless market <strong>speculation</strong>. Over 1.5 million Americans chased fast gains on Wall Street, lifting share prices fourfold between 1924 and 1929. Instead of saving cash, eager buyers embraced \"buying on the margin\", putting ten per cent down and borrowing ninety per cent from brokers.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> This debt tower sat on weak ground. Since forty-two per cent of homes lived below the poverty line, consumer sales stalled once richer homes were stocked. High US tariffs blocked exports to Europe, leaving warehouses full. Even as factory output slowed in summer 1929, banks kept lending recklessly for shares before the <strong>Wall Street Crash</strong>.</p>",
           "level_4": "Heavy speculation saw investors buy shares \"on the margin\" using just ten per cent cash and ninety per cent borrowed money, inflating share prices even as unsold goods piled up and rural poverty slowed factory orders.",
           "isReversed": false,
           "concept_widget": {
@@ -5585,7 +5589,7 @@ window.UNIT_DATA = {
             ],
             "title": "Wall Street’s Fragile Credit Pyramid (1924–1929)",
             "placement": "stage",
-            "prose_hash": "ac7d1bc77b4e"
+            "prose_hash": "9cff119b3464"
           }
         },
         {
@@ -5596,11 +5600,11 @@ window.UNIT_DATA = {
           "theme_heading": "Black Tuesday, Bank Failures & Mass Unemployment",
           "act_title": "Stage 2: Black Tuesday, Bank Failures & Mass Unemployment — How did Black Tuesday spark bank failures and mass unemployment?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> In late October 1929, nervous investors began selling, and confidence snapped. On Thursday 24 October, nearly thirteen million shares changed hands as prices plunged. Despite big bankers stepping in briefly, panic climaxed on <strong>Black Tuesday</strong>, 29 October 1929, when sixteen million shares were dumped at rock-bottom prices. Within weeks, thirty billion dollars in paper wealth vanished into thin air.",
-            "<span class=\"para-ref\">[2.2]</span> The crash swiftly wrecked ordinary households who had never owned a single share. Because brokers demanded immediate repayment, ruined investors defaulted, dragging down local banks that had gambled deposits on Wall Street. Over five thousand <strong>bank failures</strong> wiped out nine million savings accounts by 1932. Without credit or buyers, factories closed, driving <strong>mass unemployment</strong> up to thirteen million people, roughly one quarter of the workforce."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In late October 1929, nervous traders sold, and trust snapped overnight. On Thursday 24 October, thirteen million shares changed hands in panic. Big banks steadied prices briefly, yet terror peaked on <strong>Black Tuesday</strong>, 29 October 1929, when sixteen million shares were dumped. Within weeks, thirty billion dollars in paper wealth vanished.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> The crash swiftly crushed families who never owned one share. Brokers called in loans, ruining buyers and dragging down local banks that had gambled savings. Over five thousand <strong>bank failures</strong> wiped out nine million accounts by 1932. As credit dried up and shops shut, <strong>mass unemployment</strong> hit thirteen million workers, a quarter of all staff.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In late October 1929, nervous investors began selling, and confidence snapped. On Thursday 24 October, nearly thirteen million shares changed hands as prices plunged. Despite big bankers stepping in briefly, panic climaxed on <strong>Black Tuesday</strong>, 29 October 1929, when sixteen million shares were dumped at rock-bottom prices. Within weeks, thirty billion dollars in paper wealth vanished into thin air.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> The crash swiftly wrecked ordinary households who had never owned a single share. Because brokers demanded immediate repayment, ruined investors defaulted, dragging down local banks that had gambled deposits on Wall Street. Over five thousand <strong>bank failures</strong> wiped out nine million savings accounts by 1932. Without credit or buyers, factories closed, driving <strong>mass unemployment</strong> up to thirteen million people, roughly one quarter of the workforce.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In late October 1929, nervous investors began selling, and confidence snapped. On Thursday 24 October, nearly thirteen million shares changed hands as prices plunged. Despite big bankers stepping in briefly, panic climaxed on <strong>Black Tuesday</strong>, 29 October 1929, when sixteen million shares were dumped at rock-bottom prices. Within weeks, thirty billion dollars in paper wealth vanished into thin air.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> The crash swiftly wrecked ordinary households who had never owned a single share. Because brokers demanded immediate repayment, ruined investors defaulted, dragging down local banks that had gambled deposits on Wall Street. Over five thousand <strong>bank failures</strong> wiped out nine million savings accounts by 1932. Without credit or buyers, factories closed, driving <strong>mass unemployment</strong> up to thirteen million people, roughly one quarter of the workforce.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In late October 1929, nervous traders sold, and trust snapped overnight. On Thursday 24 October, thirteen million shares changed hands in panic. Big banks steadied prices briefly, yet terror peaked on <strong>Black Tuesday</strong>, 29 October 1929, when sixteen million shares were dumped. Within weeks, thirty billion dollars in paper wealth vanished.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> The crash swiftly crushed families who never owned one share. Brokers called in loans, ruining buyers and dragging down local banks that had gambled savings. Over five thousand <strong>bank failures</strong> wiped out nine million accounts by 1932. As credit dried up and shops shut, <strong>mass unemployment</strong> hit thirteen million workers, a quarter of all staff.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In late October 1929, nervous traders sold, and trust snapped overnight. On Thursday 24 October, thirteen million shares changed hands in panic. Big banks steadied prices briefly, yet terror peaked on <strong>Black Tuesday</strong>, 29 October 1929, when sixteen million shares were dumped. Within weeks, thirty billion dollars in paper wealth vanished.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> The crash swiftly crushed families who never owned one share. Brokers called in loans, ruining buyers and dragging down local banks that had gambled savings. Over five thousand <strong>bank failures</strong> wiped out nine million accounts by 1932. As credit dried up and shops shut, <strong>mass unemployment</strong> hit thirteen million workers, a quarter of all staff.</p>",
           "level_4": "Panic selling culminated on Black Tuesday (29 October 1929) when sixteen million shares were dumped; investors defaulted on margin loans, causing over five thousand bank failures that wiped out family savings and triggered mass unemployment.",
           "isReversed": true,
           "image": "/images/aqa_america_opportunity/l05_b2_bank_run_depression.jpg",
@@ -5615,11 +5619,11 @@ window.UNIT_DATA = {
           "theme_heading": "Breadlines, Hoovervilles & Urban Despair",
           "act_title": "Stage 3: Breadlines, Hoovervilles & Urban Despair — What hardships hit jobless families in breadlines and Hoovervilles?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> With no national unemployment insurance, job losses plunged city families into immediate destitution. Tens of thousands queued daily in freezing <strong>breadlines</strong> outside church halls and charities for watery soup and stale loaves. Proud men stood on city corners hawking five-cent apples or shoe shines, while desperate children scavenged coal along railway tracks to heat dark tenements.",
-            "<span class=\"para-ref\">[3.2]</span> Once savings ran out, landlords evicted families onto the street. Homeless Americans hammered together shelters from packing crates, rusty tin, and flattened cardboard in city parks and dumps, mocking the President by naming these shanty towns <strong>Hoovervilles</strong>. In Chicago and New York, municipal relief funds ran completely dry, leaving two million homeless drifters riding freight trains nationwide in search of seasonal labour."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Without national aid, harsh experiences of the Depression hurled city families into hunger. Tens of thousands waited daily in cold <strong>breadlines</strong> outside churches and soup kitchens for watery broth and stale bread. Proud clerks stood on street corners selling five-cent apples, while ragged children dug spilled coal beside railway tracks.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Once savings ran dry, landlords threw families onto the street. Homeless crowds nailed together huts from crates, tin, and cardboard in parks and rubbish dumps, mocking the President by calling their camps <strong>Hoovervilles</strong>. In Chicago and New York, city relief cash ran dry, sending two million drifters riding freight trains looking for seasonal work.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> With no national unemployment insurance, job losses plunged city families into immediate destitution. Tens of thousands queued daily in freezing <strong>breadlines</strong> outside church halls and charities for watery soup and stale loaves. Proud men stood on city corners hawking five-cent apples or shoe shines, while desperate children scavenged coal along railway tracks to heat dark tenements.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Once savings ran out, landlords evicted families onto the street. Homeless Americans hammered together shelters from packing crates, rusty tin, and flattened cardboard in city parks and dumps, mocking the President by naming these shanty towns <strong>Hoovervilles</strong>. In Chicago and New York, municipal relief funds ran completely dry, leaving two million homeless drifters riding freight trains nationwide in search of seasonal labour.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> With no national unemployment insurance, job losses plunged city families into immediate destitution. Tens of thousands queued daily in freezing <strong>breadlines</strong> outside church halls and charities for watery soup and stale loaves. Proud men stood on city corners hawking five-cent apples or shoe shines, while desperate children scavenged coal along railway tracks to heat dark tenements.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Once savings ran out, landlords evicted families onto the street. Homeless Americans hammered together shelters from packing crates, rusty tin, and flattened cardboard in city parks and dumps, mocking the President by naming these shanty towns <strong>Hoovervilles</strong>. In Chicago and New York, municipal relief funds ran completely dry, leaving two million homeless drifters riding freight trains nationwide in search of seasonal labour.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Without national aid, harsh experiences of the Depression hurled city families into hunger. Tens of thousands waited daily in cold <strong>breadlines</strong> outside churches and soup kitchens for watery broth and stale bread. Proud clerks stood on street corners selling five-cent apples, while ragged children dug spilled coal beside railway tracks.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Once savings ran dry, landlords threw families onto the street. Homeless crowds nailed together huts from crates, tin, and cardboard in parks and rubbish dumps, mocking the President by calling their camps <strong>Hoovervilles</strong>. In Chicago and New York, city relief cash ran dry, sending two million drifters riding freight trains looking for seasonal work.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Without national aid, harsh experiences of the Depression hurled city families into hunger. Tens of thousands waited daily in cold <strong>breadlines</strong> outside churches and soup kitchens for watery broth and stale bread. Proud clerks stood on street corners selling five-cent apples, while ragged children dug spilled coal beside railway tracks.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Once savings ran dry, landlords threw families onto the street. Homeless crowds nailed together huts from crates, tin, and cardboard in parks and rubbish dumps, mocking the President by calling their camps <strong>Hoovervilles</strong>. In Chicago and New York, city relief cash ran dry, sending two million drifters riding freight trains looking for seasonal work.</p>",
           "level_4": "Without federal dole payments, jobless families relied on charity breadlines for soup and bread, sold apples on street corners, and built scrap-wood shanty towns nicknamed Hoovervilles after the President they blamed.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l05_b3_hooverville_1933.jpg",
@@ -5634,11 +5638,11 @@ window.UNIT_DATA = {
           "theme_heading": "Farmers, Foreclosures & the Dust Bowl",
           "act_title": "Stage 4: Farmers, Foreclosures & the Dust Bowl — Why did falling crop prices and the Dust Bowl ruin rural farmers?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> In the countryside, <strong>farmers</strong> faced catastrophe atop their earlier 1920s debts. As hungry city shoppers bought less food, wheat sank to thirty cents a bushel and cotton tumbled below five cents a pound—less than it cost to harvest. Some midwestern dairy growers tipped milk onto roads in despair while armed neighbours stopped bailiffs at farm foreclosure auctions.",
-            "<span class=\"para-ref\">[4.2]</span> From 1931, nature turned merciless across Oklahoma, Kansas, Texas, and Colorado. Years of deep tractor ploughing had stripped away native prairie grass that anchored dry soil. When fierce drought struck, scorching winds whipped topsoil into suffocating \"black blizzards\" across the <strong>Dust Bowl</strong>. Buried beneath sand dunes, roughly 2.5 million ruined rural people—many nicknamed \"Okies\"—packed broken cars and trekked west to California."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Rural <strong>farmers</strong> faced utter ruin from agricultural overproduction and old 1920s debts. As hungry towns bought less food, wheat fell to thirty cents a bushel and cotton under five cents a pound, below harvest cost. Angry midwestern dairy farmers poured milk on roads, while armed neighbours blocked bailiffs at foreclosure auctions.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> From 1931, harsh weather struck Oklahoma, Kansas, Texas, and Colorado. Years of deep tractor ploughing had stripped prairie grass that held dry earth down. Fierce droughts and winds whipped topsoil into blinding black storms across the <strong>Dust Bowl</strong>. Roughly 2.5 million ruined rural migrants, called \"Okies\", packed battered cars and drove west to California.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In the countryside, <strong>farmers</strong> faced catastrophe atop their earlier 1920s debts. As hungry city shoppers bought less food, wheat sank to thirty cents a bushel and cotton tumbled below five cents a pound—less than it cost to harvest. Some midwestern dairy growers tipped milk onto roads in despair while armed neighbours stopped bailiffs at farm foreclosure auctions.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> From 1931, nature turned merciless across Oklahoma, Kansas, Texas, and Colorado. Years of deep tractor ploughing had stripped away native prairie grass that anchored dry soil. When fierce drought struck, scorching winds whipped topsoil into suffocating \"black blizzards\" across the <strong>Dust Bowl</strong>. Buried beneath sand dunes, roughly 2.5 million ruined rural people—many nicknamed \"Okies\"—packed broken cars and trekked west to California.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In the countryside, <strong>farmers</strong> faced catastrophe atop their earlier 1920s debts. As hungry city shoppers bought less food, wheat sank to thirty cents a bushel and cotton tumbled below five cents a pound—less than it cost to harvest. Some midwestern dairy growers tipped milk onto roads in despair while armed neighbours stopped bailiffs at farm foreclosure auctions.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> From 1931, nature turned merciless across Oklahoma, Kansas, Texas, and Colorado. Years of deep tractor ploughing had stripped away native prairie grass that anchored dry soil. When fierce drought struck, scorching winds whipped topsoil into suffocating \"black blizzards\" across the <strong>Dust Bowl</strong>. Buried beneath sand dunes, roughly 2.5 million ruined rural people—many nicknamed \"Okies\"—packed broken cars and trekked west to California.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Rural <strong>farmers</strong> faced utter ruin from agricultural overproduction and old 1920s debts. As hungry towns bought less food, wheat fell to thirty cents a bushel and cotton under five cents a pound, below harvest cost. Angry midwestern dairy farmers poured milk on roads, while armed neighbours blocked bailiffs at foreclosure auctions.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> From 1931, harsh weather struck Oklahoma, Kansas, Texas, and Colorado. Years of deep tractor ploughing had stripped prairie grass that held dry earth down. Fierce droughts and winds whipped topsoil into blinding black storms across the <strong>Dust Bowl</strong>. Roughly 2.5 million ruined rural migrants, called \"Okies\", packed battered cars and drove west to California.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Rural <strong>farmers</strong> faced utter ruin from agricultural overproduction and old 1920s debts. As hungry towns bought less food, wheat fell to thirty cents a bushel and cotton under five cents a pound, below harvest cost. Angry midwestern dairy farmers poured milk on roads, while armed neighbours blocked bailiffs at foreclosure auctions.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> From 1931, harsh weather struck Oklahoma, Kansas, Texas, and Colorado. Years of deep tractor ploughing had stripped prairie grass that held dry earth down. Fierce droughts and winds whipped topsoil into blinding black storms across the <strong>Dust Bowl</strong>. Roughly 2.5 million ruined rural migrants, called \"Okies\", packed battered cars and drove west to California.</p>",
           "level_4": "Already weakened in the 1920s, farmers saw wheat and cotton prices collapse below harvest costs while over-ploughed plains suffered severe drought, creating the Dust Bowl that buried crops and displaced 2.5 million people.",
           "isReversed": true,
           "image": "/images/aqa_america_opportunity/l05_ex_dust_bowl_farm_abandoned.jpg",
@@ -5653,11 +5657,11 @@ window.UNIT_DATA = {
           "theme_heading": "Herbert Hoover, the Bonus Army & the 1932 Election",
           "act_title": "Stage 5: Herbert Hoover, the Bonus Army & the 1932 Election — Why did Hoover and the Bonus Army bring Roosevelt’s 1932 win?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> Republican President <strong>Herbert Hoover</strong> struggled to break free from conservative beliefs. He feared direct federal handouts would sap character and weaken initiative. Therefore he championed <strong>rugged individualism</strong>, urging churches and mayors to manage relief while the late Reconstruction Finance Corporation lent money mainly to banks. Even his 1930 Hawley-Smoot Tariff backfired by choking overseas trade.",
-            "<span class=\"para-ref\">[5.2]</span> Any remaining public sympathy died in July 1932. Twenty thousand First World War veterans—the <strong>Bonus Army</strong>—camped peacefully in Washington demanding early payment of wartime bonuses promised for 1945. When the Senate refused, Hoover sent General MacArthur’s soldiers with bayonets, cavalry, and tear gas to torch their shacks. Four months later, Democrat <strong>Franklin D. Roosevelt</strong> promised a \"New Deal\" and crushed Hoover in the <strong>1932 election</strong>, carrying forty-two states into a bruised and waiting winter."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Republican President <strong>Herbert Hoover</strong> struggled to break old habits. Fearing state handouts would ruin self-reliance, he preached <strong>rugged individualism</strong>. He urged churches and mayors to run charity while setting up late bank loans. Even his 1930 Hawley-Smoot Tariff backfired by choking foreign trade.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Public patience died in July 1932 when twenty thousand First World War veterans, the <strong>Bonus Army</strong>, camped in Washington asking for early bonus pay. After Congress said no, Hoover sent General MacArthur with troops, tanks, tear gas, and fire to clear them. That November, Democrat <strong>Franklin D. Roosevelt</strong> promised a \"New Deal\" and won forty-two states in the <strong>1932 election</strong>.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Republican President <strong>Herbert Hoover</strong> struggled to break free from conservative beliefs. He feared direct federal handouts would sap character and weaken initiative. Therefore he championed <strong>rugged individualism</strong>, urging churches and mayors to manage relief while the late Reconstruction Finance Corporation lent money mainly to banks. Even his 1930 Hawley-Smoot Tariff backfired by choking overseas trade.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Any remaining public sympathy died in July 1932. Twenty thousand First World War veterans—the <strong>Bonus Army</strong>—camped peacefully in Washington demanding early payment of wartime bonuses promised for 1945. When the Senate refused, Hoover sent General MacArthur’s soldiers with bayonets, cavalry, and tear gas to torch their shacks. Four months later, Democrat <strong>Franklin D. Roosevelt</strong> promised a \"New Deal\" and crushed Hoover in the <strong>1932 election</strong>, carrying forty-two states into a bruised and waiting winter.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Republican President <strong>Herbert Hoover</strong> struggled to break free from conservative beliefs. He feared direct federal handouts would sap character and weaken initiative. Therefore he championed <strong>rugged individualism</strong>, urging churches and mayors to manage relief while the late Reconstruction Finance Corporation lent money mainly to banks. Even his 1930 Hawley-Smoot Tariff backfired by choking overseas trade.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Any remaining public sympathy died in July 1932. Twenty thousand First World War veterans—the <strong>Bonus Army</strong>—camped peacefully in Washington demanding early payment of wartime bonuses promised for 1945. When the Senate refused, Hoover sent General MacArthur’s soldiers with bayonets, cavalry, and tear gas to torch their shacks. Four months later, Democrat <strong>Franklin D. Roosevelt</strong> promised a \"New Deal\" and crushed Hoover in the <strong>1932 election</strong>, carrying forty-two states into a bruised and waiting winter.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Republican President <strong>Herbert Hoover</strong> struggled to break old habits. Fearing state handouts would ruin self-reliance, he preached <strong>rugged individualism</strong>. He urged churches and mayors to run charity while setting up late bank loans. Even his 1930 Hawley-Smoot Tariff backfired by choking foreign trade.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Public patience died in July 1932 when twenty thousand First World War veterans, the <strong>Bonus Army</strong>, camped in Washington asking for early bonus pay. After Congress said no, Hoover sent General MacArthur with troops, tanks, tear gas, and fire to clear them. That November, Democrat <strong>Franklin D. Roosevelt</strong> promised a \"New Deal\" and won forty-two states in the <strong>1932 election</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Republican President <strong>Herbert Hoover</strong> struggled to break old habits. Fearing state handouts would ruin self-reliance, he preached <strong>rugged individualism</strong>. He urged churches and mayors to run charity while setting up late bank loans. Even his 1930 Hawley-Smoot Tariff backfired by choking foreign trade.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Public patience died in July 1932 when twenty thousand First World War veterans, the <strong>Bonus Army</strong>, camped in Washington asking for early bonus pay. After Congress said no, Hoover sent General MacArthur with troops, tanks, tear gas, and fire to clear them. That November, Democrat <strong>Franklin D. Roosevelt</strong> promised a \"New Deal\" and won forty-two states in the <strong>1932 election</strong>.</p>",
           "level_4": "Herbert Hoover trusted \"rugged individualism\" and charity over direct relief, then ordered tanks and tear gas to clear twenty thousand peaceful Bonus Army veterans in 1932, handing Franklin D. Roosevelt a sweeping landslide election win.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l05_b4_bonus_army_1932.jpg",
@@ -5680,7 +5684,7 @@ window.UNIT_DATA = {
           "trigger": "Buying on the margin left twenty billion dollars of share value balanced on borrowed credit.",
           "desc": "speculation • buying on the margin • overproduction • Wall Street Crash",
           "connective": "Left stock prices dangerously inflated far above real company profits and factory orders.",
-          "prose_hash": "ac7d1bc77b"
+          "prose_hash": "9cff119b34"
         },
         {
           "stage": 2,
@@ -5696,7 +5700,7 @@ window.UNIT_DATA = {
           "trigger": "Sixteen million shares dumped on Black Tuesday wiped out fortunes and triggered nationwide bank runs.",
           "desc": "Black Tuesday • bank failures • mass unemployment",
           "connective": "Shattered credit across America, starving businesses of loans and throwing millions out of work.",
-          "prose_hash": "d567ebe0f5"
+          "prose_hash": "ac9b4473d1"
         },
         {
           "stage": 3,
@@ -5712,7 +5716,7 @@ window.UNIT_DATA = {
           "trigger": "Zero national unemployment insurance forced sacked workers onto charity breadlines and into shanty towns.",
           "desc": "Hoovervilles • breadlines • mass unemployment • soup kitchens",
           "connective": "Made federal inaction visible in every major American city and bred bitter anger against the President.",
-          "prose_hash": "511f0250b7"
+          "prose_hash": "6102488262"
         },
         {
           "stage": 4,
@@ -5728,7 +5732,7 @@ window.UNIT_DATA = {
           "trigger": "Wheat fell to thirty cents a bushel and cotton tumbled below five cents a pound, while deep ploughing stripped prairie grass.",
           "desc": "farmers • Dust Bowl • foreclosures • Okies",
           "connective": "Severe drought across Oklahoma, Kansas, and Texas created black blizzards across the Dust Bowl, forcing 2.5 million Okies west to California.",
-          "prose_hash": "5a79e73667"
+          "prose_hash": "88ef2109d8"
         },
         {
           "stage": 5,
@@ -5744,7 +5748,7 @@ window.UNIT_DATA = {
           "trigger": "Hoover’s reliance on rugged individualism and the violent eviction of the Bonus Army doomed him in 1932.",
           "desc": "Herbert Hoover • rugged individualism • Bonus Army • Franklin D. Roosevelt • 1932 election",
           "connective": "Persuaded voters across 42 states to reject Republican inaction and elect Franklin D. Roosevelt.",
-          "prose_hash": "bfd8cd7007"
+          "prose_hash": "25ed38aa0c"
         }
       ],
       "causal_domino_spine": {
@@ -5763,7 +5767,7 @@ window.UNIT_DATA = {
             "connective": "Left stock prices dangerously inflated far above real company profits and factory orders.",
             "questionHeading": "Why did stock market speculation make the American economy fragile by 1929?",
             "question": "Why did stock market speculation make the American economy fragile by 1929?",
-            "prose_hash": "ac7d1bc77b"
+            "prose_hash": "9cff119b34"
           },
           {
             "step": 2,
@@ -5777,7 +5781,7 @@ window.UNIT_DATA = {
             "connective": "Shattered credit across America, starving businesses of loans and throwing millions out of work.",
             "questionHeading": "How did Black Tuesday spark bank failures and mass unemployment?",
             "question": "How did Black Tuesday spark bank failures and mass unemployment?",
-            "prose_hash": "d567ebe0f5"
+            "prose_hash": "ac9b4473d1"
           },
           {
             "step": 3,
@@ -5786,12 +5790,12 @@ window.UNIT_DATA = {
             "title": "Breadlines, Hoovervilles & Urban Despair",
             "actor": "Unemployed Industrial Workers, Soup Kitchens & Homeless Families",
             "tag": "🍞 URBAN POVERTY",
-            "trigger": "Zero national unemployment insurance forced sacked workers onto charity breadlines and into shanty towns.",
-            "desc": "Hoovervilles • breadlines • mass unemployment • soup kitchens",
-            "connective": "Made federal inaction visible in every major American city and bred bitter anger against the President.",
+            "trigger": "Harsh experiences of the Depression hurled hungry families onto breadlines and into cardboard Hoovervilles as city relief cash ran dry.",
+            "desc": "Harsh experiences of the Depression hurled hungry families onto breadlines and into cardboard Hoovervilles as city relief cash ran dry.",
+            "connective": "Homeless families sold five-cent apples and rode freight trains nationwide as hunger spread across cities.",
             "questionHeading": "What hardships hit jobless families in breadlines and Hoovervilles?",
             "question": "What hardships hit jobless families in breadlines and Hoovervilles?",
-            "prose_hash": "511f0250b7"
+            "prose_hash": "6102488262"
           },
           {
             "step": 4,
@@ -5805,7 +5809,7 @@ window.UNIT_DATA = {
             "connective": "Severe drought across Oklahoma, Kansas, and Texas created black blizzards across the Dust Bowl, forcing 2.5 million Okies west to California.",
             "questionHeading": "Why did falling crop prices and the Dust Bowl ruin rural farmers?",
             "question": "Why did falling crop prices and the Dust Bowl ruin rural farmers?",
-            "prose_hash": "5a79e73667"
+            "prose_hash": "88ef2109d8"
           },
           {
             "step": 5,
@@ -5819,7 +5823,7 @@ window.UNIT_DATA = {
             "connective": "Persuaded voters across 42 states to reject Republican inaction and elect Franklin D. Roosevelt.",
             "questionHeading": "Why did Hoover and the Bonus Army bring Roosevelt’s 1932 win?",
             "question": "Why did Hoover and the Bonus Army bring Roosevelt’s 1932 win?",
-            "prose_hash": "bfd8cd7007"
+            "prose_hash": "25ed38aa0c"
           }
         ]
       },
@@ -6001,14 +6005,14 @@ window.UNIT_DATA = {
             "stage": 3,
             "tier": "schema",
             "question": "Why did the 1921 trial and 1927 execution of two Italian anarchists shock global observers?",
-            "answer": "Shaky ballistics and alibis were outweighed by a judge mocking their accents and beliefs",
+            "answer": "Bullet tests failed and alibis stood firm, yet Judge Thayer mocked their foreign accents",
             "explanation": "Despite weak evidence and strong alibis, Judge Thayer’s prejudice against foreigners and radicals sealed Sacco and Vanzetti’s electric-chair execution."
           },
           {
             "stage": 5,
             "tier": "schema",
             "question": "How did racial hatred differ in scope and collapse during the 1920s Ku Klux Klan revival?",
-            "answer": "The Klan spread beyond the South until a murder conviction made millions abandon it",
+            "answer": "The Klan surged into Indiana and Oregon until Stephenson’s 1925 murder jailing disgusted millions",
             "explanation": "Reborn in 1915, the second Klan reached Indiana and Oregon targeting Black citizens, Catholics, Jews, and immigrants before collapsing after Stephenson’s 1925 conviction."
           }
         ]
@@ -6145,12 +6149,12 @@ window.UNIT_DATA = {
           "question": "Why were city shanty towns sarcastically nicknamed \"Hoovervilles\"?",
           "options": [
             "Hoover personally designed affordable wood cottages",
-            "Evicted families mocked the President with shanty towns",
+            "Homeless crowds mocked the President by naming rubbish-dump huts after him",
             "They were built inside government parks in Indiana",
             "Hoover lived in one before 1928"
           ],
-          "a": "Evicted families mocked the President with shanty towns",
-          "answer": "Evicted families mocked the President with shanty towns",
+          "a": "Homeless crowds mocked the President by naming rubbish-dump huts after him",
+          "answer": "Homeless crowds mocked the President by naming rubbish-dump huts after him",
           "explanation": "Tin and cardboard shacks reflected bitter anger at Hoover’s perceived coldness."
         },
         {
@@ -6177,15 +6181,15 @@ window.UNIT_DATA = {
           "tier": "schema",
           "question": "Why did job losses after 1929 plunge urban families so swiftly into shantytowns and breadlines?",
           "options": [
-            "Without national unemployment insurance, exhausted savings and dry city funds left evicted families destitute",
+            "Without national aid, exhausted savings and dry city cash drove homeless crowds into shacks",
             "Federal troops demolished tenement blocks across Chicago to build emergency railway camps instead",
             "Charities refused to serve unemployed factory hands unless they moved to midwestern farms",
             "State governments banned apple selling and charity soup kitchens to keep workers seeking jobs"
           ],
-          "answer": "Without national unemployment insurance, exhausted savings and dry city funds left evicted families destitute",
+          "answer": "Without national aid, exhausted savings and dry city cash drove homeless crowds into shacks",
           "explanation": "With zero federal safety net, wiped-out bank accounts and bankrupt city relief budgets forced evicted households into breadlines and Hoovervilles.",
           "q": "Why did job losses after 1929 plunge urban families so swiftly into shantytowns and breadlines?",
-          "a": "Without national unemployment insurance, exhausted savings and dry city funds left evicted families destitute"
+          "a": "Without national aid, exhausted savings and dry city cash drove homeless crowds into shacks"
         },
         {
           "id": "aqa_america_opportunity_l5_q12",
@@ -6193,13 +6197,13 @@ window.UNIT_DATA = {
           "q": "What happened to city relief budgets in places like Chicago and New York by 1932?",
           "question": "What happened to city relief budgets in places like Chicago and New York by 1932?",
           "options": [
-            "Municipal relief funds ran completely dry",
+            "City relief cash ran dry in Chicago and New York",
             "City mayors doubled weekly welfare payouts",
             "Federal troops handed out free groceries daily",
             "Unemployment dropped below three per cent"
           ],
-          "a": "Municipal relief funds ran completely dry",
-          "answer": "Municipal relief funds ran completely dry",
+          "a": "City relief cash ran dry in Chicago and New York",
+          "answer": "City relief cash ran dry in Chicago and New York",
           "explanation": "Local charities and city halls lacked the tax base to cope with national collapse."
         },
         {
@@ -6842,7 +6846,8 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "narrative_audio_pending": true
     },
     {
       "id": "aqa_america_opportunity_l06",
@@ -6856,9 +6861,9 @@ window.UNIT_DATA = {
       "prefix": "KT 2.2",
       "thematic_strand": "Executive Leadership, Relief & Welfare Reform",
       "title": "KT 2.2: Franklin D. Roosevelt, the Hundred Days & the Alphabet Agencies (1933–1938)",
-      "enquiry": "How did Franklin D. Roosevelt’s New Deal transform the role of the US government between 1933 and 1938?",
-      "enquiryQuestion": "How did Franklin D. Roosevelt’s New Deal transform the role of the US government between 1933 and 1938?",
-      "enquiry_question": "How did Franklin D. Roosevelt’s New Deal transform the role of the US government between 1933 and 1938?",
+      "enquiry": "How did Franklin D. Roosevelt’s New Deal reshape the US government from 1933 to 1938?",
+      "enquiryQuestion": "How did Franklin D. Roosevelt’s New Deal reshape the US government from 1933 to 1938?",
+      "enquiry_question": "How did Franklin D. Roosevelt’s New Deal reshape the US government from 1933 to 1938?",
       "specification_anchor": "2.2 Franklin D. Roosevelt and the New Deal: FDR’s Hundred Days, Emergency Banking Act, Fireside Chats, and the Second New Deal (Wagner Act and Social Security Act); Alphabet Agencies: CCC, AAA, NRA, TVA, and WPA.",
       "card_image": "/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg",
       "card_position": "center center",
@@ -6887,11 +6892,11 @@ window.UNIT_DATA = {
           "theme_heading": "The Hundred Days, Banking Reform & Fireside Chats",
           "act_title": "Stage 1: The Hundred Days, Banking Reform & Fireside Chats — How did Roosevelt calm banking panic during the Hundred Days?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> Sworn in on 4 March 1933, <strong>Franklin D. Roosevelt</strong> told anxious Americans that \"the only thing we have to fear is fear itself\". Calling Congress into emergency session, he launched his dramatic <strong>Hundred Days</strong> of rapid lawmaking, pushing through fifteen major recovery bills with help from academic advisers nicknamed the \"Brain Trust\".",
-            "<span class=\"para-ref\">[1.2]</span> His first target was banking collapse. Roosevelt ordered a four-day national bank holiday and passed the <strong>Emergency Banking Act</strong>, allowing only honest, financially sound banks to reopen with government backing. On Sunday 12 March, he delivered the first of his calm radio <strong>Fireside Chats</strong>, explaining in plain language why savings were now safe. Next morning, citizens queued to redeposit over a billion dollars rather than withdraw cash."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Sworn in on 4 March 1933, <strong>Franklin D. Roosevelt</strong> told worried citizens that \"the only thing we have to fear is fear itself\". Calling Congress into swift session, he launched his <strong>Hundred Days</strong> of action, passing fifteen major bills shaped with \"Brain Trust\" college aides.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Banking collapse came first. FDR shut banks for four days and passed the <strong>Emergency Banking Act</strong> so only sound banks reopened with federal backing. On Sunday 12 March, he aired the first of his calm <strong>Fireside Chats</strong> on the radio, telling families why cash was safe. Next morning, savers queued to put back over a billion dollars.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Sworn in on 4 March 1933, <strong>Franklin D. Roosevelt</strong> told anxious Americans that \"the only thing we have to fear is fear itself\". Calling Congress into emergency session, he launched his dramatic <strong>Hundred Days</strong> of rapid lawmaking, pushing through fifteen major recovery bills with help from academic advisers nicknamed the \"Brain Trust\".</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> His first target was banking collapse. Roosevelt ordered a four-day national bank holiday and passed the <strong>Emergency Banking Act</strong>, allowing only honest, financially sound banks to reopen with government backing. On Sunday 12 March, he delivered the first of his calm radio <strong>Fireside Chats</strong>, explaining in plain language why savings were now safe. Next morning, citizens queued to redeposit over a billion dollars rather than withdraw cash.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Sworn in on 4 March 1933, <strong>Franklin D. Roosevelt</strong> told anxious Americans that \"the only thing we have to fear is fear itself\". Calling Congress into emergency session, he launched his dramatic <strong>Hundred Days</strong> of rapid lawmaking, pushing through fifteen major recovery bills with help from academic advisers nicknamed the \"Brain Trust\".</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> His first target was banking collapse. Roosevelt ordered a four-day national bank holiday and passed the <strong>Emergency Banking Act</strong>, allowing only honest, financially sound banks to reopen with government backing. On Sunday 12 March, he delivered the first of his calm radio <strong>Fireside Chats</strong>, explaining in plain language why savings were now safe. Next morning, citizens queued to redeposit over a billion dollars rather than withdraw cash.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Sworn in on 4 March 1933, <strong>Franklin D. Roosevelt</strong> told worried citizens that \"the only thing we have to fear is fear itself\". Calling Congress into swift session, he launched his <strong>Hundred Days</strong> of action, passing fifteen major bills shaped with \"Brain Trust\" college aides.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Banking collapse came first. FDR shut banks for four days and passed the <strong>Emergency Banking Act</strong> so only sound banks reopened with federal backing. On Sunday 12 March, he aired the first of his calm <strong>Fireside Chats</strong> on the radio, telling families why cash was safe. Next morning, savers queued to put back over a billion dollars.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Sworn in on 4 March 1933, <strong>Franklin D. Roosevelt</strong> told worried citizens that \"the only thing we have to fear is fear itself\". Calling Congress into swift session, he launched his <strong>Hundred Days</strong> of action, passing fifteen major bills shaped with \"Brain Trust\" college aides.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Banking collapse came first. FDR shut banks for four days and passed the <strong>Emergency Banking Act</strong> so only sound banks reopened with federal backing. On Sunday 12 March, he aired the first of his calm <strong>Fireside Chats</strong> on the radio, telling families why cash was safe. Next morning, savers queued to put back over a billion dollars.</p>",
           "level_4": "FDR closed banks for inspection under the Emergency Banking Act, insured deposits, and broadcast warm Fireside Chats on radio, persuading savers to redeposit $1 billion and allowing Congress to pass fifteen Hundred Days laws.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l06_b1_fdr_fireside_chat.jpg",
@@ -6906,11 +6911,11 @@ window.UNIT_DATA = {
           "theme_heading": "Immediate Relief: The CCC, FERA & CWA",
           "act_title": "Stage 2: Immediate Relief: The CCC, FERA & CWA — How did Alphabet Agencies like FERA and the CCC aid relief?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Alongside saving banks, Roosevelt created relief bureaus nicknamed <strong>Alphabet Agencies</strong> after their three-letter initials. Harry Hopkins led the Federal Emergency Relief Administration (FERA). It rushed five hundred million dollars straight to states so soup kitchens stayed open and starving households received urgent clothes, blankets, and fuel.",
-            "<span class=\"para-ref\">[2.2]</span> Roosevelt’s favourite agency, the <strong>CCC</strong> (Civilian Conservation Corps), targeted jobless unmarried men aged eighteen to twenty-five. Army officers ran disciplined rural work camps across forests and national parks. Nearly three million recruits planted two billion trees and dug firebreaks. Workers kept five dollars monthly and mailed twenty-five dollars straight home to feed desperate families."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Alongside banks, FDR launched relief bodies nicknamed <strong>Alphabet Agencies</strong> after their three-letter initials. Harry Hopkins ran the Federal Emergency Relief Administration (FERA), rushing five hundred million dollars straight to states so soup kitchens stayed open and poor homes got clothes, blankets, and fuel.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> FDR’s proudest body, the <strong>CCC</strong> (Civilian Conservation Corps), hired jobless single men aged eighteen to twenty-five in army-run forest camps. Nearly three million youths planted two billion trees and cut firebreaks. Workers kept five dollars a month and sent twenty-five dollars straight home to feed hungry families.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Alongside saving banks, Roosevelt created relief bureaus nicknamed <strong>Alphabet Agencies</strong> after their three-letter initials. Harry Hopkins led the Federal Emergency Relief Administration (FERA). It rushed five hundred million dollars straight to states so soup kitchens stayed open and starving households received urgent clothes, blankets, and fuel.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Roosevelt’s favourite agency, the <strong>CCC</strong> (Civilian Conservation Corps), targeted jobless unmarried men aged eighteen to twenty-five. Army officers ran disciplined rural work camps across forests and national parks. Nearly three million recruits planted two billion trees and dug firebreaks. Workers kept five dollars monthly and mailed twenty-five dollars straight home to feed desperate families.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Alongside saving banks, Roosevelt created relief bureaus nicknamed <strong>Alphabet Agencies</strong> after their three-letter initials. Harry Hopkins led the Federal Emergency Relief Administration (FERA). It rushed five hundred million dollars straight to states so soup kitchens stayed open and starving households received urgent clothes, blankets, and fuel.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Roosevelt’s favourite agency, the <strong>CCC</strong> (Civilian Conservation Corps), targeted jobless unmarried men aged eighteen to twenty-five. Army officers ran disciplined rural work camps across forests and national parks. Nearly three million recruits planted two billion trees and dug firebreaks. Workers kept five dollars monthly and mailed twenty-five dollars straight home to feed desperate families.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Alongside banks, FDR launched relief bodies nicknamed <strong>Alphabet Agencies</strong> after their three-letter initials. Harry Hopkins ran the Federal Emergency Relief Administration (FERA), rushing five hundred million dollars straight to states so soup kitchens stayed open and poor homes got clothes, blankets, and fuel.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> FDR’s proudest body, the <strong>CCC</strong> (Civilian Conservation Corps), hired jobless single men aged eighteen to twenty-five in army-run forest camps. Nearly three million youths planted two billion trees and cut firebreaks. Workers kept five dollars a month and sent twenty-five dollars straight home to feed hungry families.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Alongside banks, FDR launched relief bodies nicknamed <strong>Alphabet Agencies</strong> after their three-letter initials. Harry Hopkins ran the Federal Emergency Relief Administration (FERA), rushing five hundred million dollars straight to states so soup kitchens stayed open and poor homes got clothes, blankets, and fuel.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> FDR’s proudest body, the <strong>CCC</strong> (Civilian Conservation Corps), hired jobless single men aged eighteen to twenty-five in army-run forest camps. Nearly three million youths planted two billion trees and cut firebreaks. Workers kept five dollars a month and sent twenty-five dollars straight home to feed hungry families.</p>",
           "level_4": "The Civilian Conservation Corps (CCC) put three million young men into forest and flood-control camps sending wages home, while Harry Hopkins’s FERA gave $500 million to states for urgent soup kitchens and winter relief jobs.",
           "isReversed": true,
           "image": "/images/aqa_america_opportunity/l06_b2_ccc_workers.jpg",
@@ -6925,11 +6930,11 @@ window.UNIT_DATA = {
           "theme_heading": "Recovery for Farms, Factories & Valleys: AAA, NRA & TVA",
           "act_title": "Stage 3: Recovery for Farms, Factories & Valleys: AAA, NRA & TVA — How did the AAA, NRA, and TVA aim to rebuild farms, factories, and poor regions?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> To cure farm overproduction, the Agricultural Adjustment Administration (<strong>AAA</strong>) paid farmers subsidies to plough up cotton and cull six million piglets. Higher prices doubled farm incomes by 1936, though evicted sharecroppers suffered badly. Meanwhile, the National Recovery Administration (<strong>NRA</strong>) used its \"Blue Eagle\" badge to promote minimum wages, shorter hours, and an end to child labour.",
-            "<span class=\"para-ref\">[3.2]</span> Most ambitious of all, the Tennessee Valley Authority (<strong>TVA</strong>) tackled poverty across seven flooded southern states. Constructing twenty-one giant hydroelectric dams stopped destructive floods and reforested eroded hills. Just as important, TVA turbines brought cheap electric light into wooden farmhouses for the very first time."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> To lift farm prices, the Agricultural Adjustment Administration (<strong>AAA</strong>) paid growers cash to plough cotton under and cull six million piglets. Prices rose and farm pay doubled by 1936, though evicted Black sharecroppers suffered badly. Meanwhile, the National Recovery Administration (<strong>NRA</strong>) used its \"Blue Eagle\" sign to push fair wages, shorter shifts, and child-work bans.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Boldest of all, the Tennessee Valley Authority (<strong>TVA</strong>) tackled deep poverty across seven flooded southern states. Building twenty-one huge dams stopped deadly floods and replanted washed-out hills. Just as vital, TVA power stations brought cheap electric light into wooden farmhouses for the very first time.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> To cure farm overproduction, the Agricultural Adjustment Administration (<strong>AAA</strong>) paid farmers subsidies to plough up cotton and cull six million piglets. Higher prices doubled farm incomes by 1936, though evicted sharecroppers suffered badly. Meanwhile, the National Recovery Administration (<strong>NRA</strong>) used its \"Blue Eagle\" badge to promote minimum wages, shorter hours, and an end to child labour.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Most ambitious of all, the Tennessee Valley Authority (<strong>TVA</strong>) tackled poverty across seven flooded southern states. Constructing twenty-one giant hydroelectric dams stopped destructive floods and reforested eroded hills. Just as important, TVA turbines brought cheap electric light into wooden farmhouses for the very first time.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> To cure farm overproduction, the Agricultural Adjustment Administration (<strong>AAA</strong>) paid farmers subsidies to plough up cotton and cull six million piglets. Higher prices doubled farm incomes by 1936, though evicted sharecroppers suffered badly. Meanwhile, the National Recovery Administration (<strong>NRA</strong>) used its \"Blue Eagle\" badge to promote minimum wages, shorter hours, and an end to child labour.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Most ambitious of all, the Tennessee Valley Authority (<strong>TVA</strong>) tackled poverty across seven flooded southern states. Constructing twenty-one giant hydroelectric dams stopped destructive floods and reforested eroded hills. Just as important, TVA turbines brought cheap electric light into wooden farmhouses for the very first time.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> To lift farm prices, the Agricultural Adjustment Administration (<strong>AAA</strong>) paid growers cash to plough cotton under and cull six million piglets. Prices rose and farm pay doubled by 1936, though evicted Black sharecroppers suffered badly. Meanwhile, the National Recovery Administration (<strong>NRA</strong>) used its \"Blue Eagle\" sign to push fair wages, shorter shifts, and child-work bans.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Boldest of all, the Tennessee Valley Authority (<strong>TVA</strong>) tackled deep poverty across seven flooded southern states. Building twenty-one huge dams stopped deadly floods and replanted washed-out hills. Just as vital, TVA power stations brought cheap electric light into wooden farmhouses for the very first time.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> To lift farm prices, the Agricultural Adjustment Administration (<strong>AAA</strong>) paid growers cash to plough cotton under and cull six million piglets. Prices rose and farm pay doubled by 1936, though evicted Black sharecroppers suffered badly. Meanwhile, the National Recovery Administration (<strong>NRA</strong>) used its \"Blue Eagle\" sign to push fair wages, shorter shifts, and child-work bans.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Boldest of all, the Tennessee Valley Authority (<strong>TVA</strong>) tackled deep poverty across seven flooded southern states. Building twenty-one huge dams stopped deadly floods and replanted washed-out hills. Just as vital, TVA power stations brought cheap electric light into wooden farmhouses for the very first time.</p>",
           "level_4": "The AAA paid farmers to cut surplus output so prices doubled, the NRA set minimum wages and shorter hours under its Blue Eagle sign, and the TVA built dams that brought electricity, flood control, and jobs to seven southern states.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/atlas/aqa_america_era_2_depression_dust_bowl_new_deal_1929_1945.svg",
@@ -6944,11 +6949,11 @@ window.UNIT_DATA = {
           "theme_heading": "The Second New Deal: WPA & the Wagner Act",
           "act_title": "Stage 4: The Second New Deal: WPA & the Wagner Act — Why did the 1935 Second New Deal widen federal work and trade union protections?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> By 1935, critics warned that recovery remained too slow, with ten million still unemployed and judges blocking early laws. In response, Roosevelt launched a bolder <strong>Second New Deal</strong> focused on lasting social justice. Its centrepiece jobs programme, the Works Progress Administration (<strong>WPA</strong>), hired over eight million people between 1935 and 1943.",
-            "<span class=\"para-ref\">[4.2]</span> WPA crews built thousands of schools, hospitals, bridges, and airstrips, while federal arts projects employed actors, writers, and photographers like Dorothea Lange to document American life. Equally vital, the 1935 <strong>Wagner Act</strong> guaranteed workers the federal right to join trade unions and bargain collectively, stopping employers from sacking union organisers."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By 1935, critics warned recovery was stalling while ten million stayed jobless and judges struck down early laws. In reply, FDR launched a bolder <strong>Second New Deal</strong> aimed at lasting social fairness. Its flagship jobs body, the Works Progress Administration (<strong>WPA</strong>), hired over eight million people from 1935 to 1943.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> WPA teams built thousands of schools, clinics, bridges, and runways, while arts schemes paid writers, actors, and photographers like Dorothea Lange to record daily life. Equally vital, the 1935 <strong>Wagner Act</strong> protected every worker’s right to join independent trade unions and bargain fairly without dismissal.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By 1935, critics warned that recovery remained too slow, with ten million still unemployed and judges blocking early laws. In response, Roosevelt launched a bolder <strong>Second New Deal</strong> focused on lasting social justice. Its centrepiece jobs programme, the Works Progress Administration (<strong>WPA</strong>), hired over eight million people between 1935 and 1943.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> WPA crews built thousands of schools, hospitals, bridges, and airstrips, while federal arts projects employed actors, writers, and photographers like Dorothea Lange to document American life. Equally vital, the 1935 <strong>Wagner Act</strong> guaranteed workers the federal right to join trade unions and bargain collectively, stopping employers from sacking union organisers.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By 1935, critics warned that recovery remained too slow, with ten million still unemployed and judges blocking early laws. In response, Roosevelt launched a bolder <strong>Second New Deal</strong> focused on lasting social justice. Its centrepiece jobs programme, the Works Progress Administration (<strong>WPA</strong>), hired over eight million people between 1935 and 1943.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> WPA crews built thousands of schools, hospitals, bridges, and airstrips, while federal arts projects employed actors, writers, and photographers like Dorothea Lange to document American life. Equally vital, the 1935 <strong>Wagner Act</strong> guaranteed workers the federal right to join trade unions and bargain collectively, stopping employers from sacking union organisers.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By 1935, critics warned recovery was stalling while ten million stayed jobless and judges struck down early laws. In reply, FDR launched a bolder <strong>Second New Deal</strong> aimed at lasting social fairness. Its flagship jobs body, the Works Progress Administration (<strong>WPA</strong>), hired over eight million people from 1935 to 1943.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> WPA teams built thousands of schools, clinics, bridges, and runways, while arts schemes paid writers, actors, and photographers like Dorothea Lange to record daily life. Equally vital, the 1935 <strong>Wagner Act</strong> protected every worker’s right to join independent trade unions and bargain fairly without dismissal.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By 1935, critics warned recovery was stalling while ten million stayed jobless and judges struck down early laws. In reply, FDR launched a bolder <strong>Second New Deal</strong> aimed at lasting social fairness. Its flagship jobs body, the Works Progress Administration (<strong>WPA</strong>), hired over eight million people from 1935 to 1943.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> WPA teams built thousands of schools, clinics, bridges, and runways, while arts schemes paid writers, actors, and photographers like Dorothea Lange to record daily life. Equally vital, the 1935 <strong>Wagner Act</strong> protected every worker’s right to join independent trade unions and bargain fairly without dismissal.</p>",
           "level_4": "Because millions remained jobless in 1935, FDR launched the Second New Deal: the Works Progress Administration (WPA) hired eight million people to build roads, schools, and murals, while the Wagner Act protected trade unions legally.",
           "isReversed": true,
           "concept_widget": {
@@ -6980,7 +6985,7 @@ window.UNIT_DATA = {
             "title": "First vs Second New Deal (1933–1935)",
             "placement": "post_stage_5",
             "continuity_anchor": "Throughout 1933–1935, federal Washington permanently replaced laissez-faire neglect with active intervention.",
-            "prose_hash": "f43f66dd49a1"
+            "prose_hash": "0aa85e1a3a05"
           }
         },
         {
@@ -6991,11 +6996,11 @@ window.UNIT_DATA = {
           "theme_heading": "The Social Security Act & Long-Term Reform",
           "act_title": "Stage 5: The Social Security Act & Long-Term Reform — How did the 1935 Social Security Act change welfare despite limits?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> Before 1935, the United States had no national pension or unemployment scheme. Guided by Frances Perkins—the first female Cabinet minister in US history—Roosevelt signed the landmark <strong>Social Security Act</strong> in August 1935. Small payroll taxes split between workers and employers funded this new safety net. It guaranteed retirement pensions over sixty-five alongside unemployment insurance and aid for disabled citizens.",
-            "<span class=\"para-ref\">[5.2]</span> Crucial gaps remained to win southern politicians’ votes. Farm labourers and domestic maids—roles held by most Black and many female workers—were excluded from pensions at first. Even so, the <strong>Second New Deal</strong> broke decisively with laissez-faire neglect. Millions of citizens now expected Washington, not charity, to shield them from old age and hardship."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Before 1935, America had no national state pension or jobless benefit. Guided by Labour Minister Frances Perkins, the first female Cabinet member in US history, FDR signed the 1935 <strong>Social Security Act</strong>. Small wage taxes split between staff and bosses funded pensions at sixty-five, jobless insurance, and aid for disabled citizens.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Tough limits stayed to win southern votes: farmhands and maids, mostly Black or female staff, were left out of pensions at first. Even so, the <strong>Second New Deal</strong> broke laissez-faire neglect forever. Citizens now looked to Washington, not charity, for basic safety in hard times.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Before 1935, the United States had no national pension or unemployment scheme. Guided by Frances Perkins—the first female Cabinet minister in US history—Roosevelt signed the landmark <strong>Social Security Act</strong> in August 1935. Small payroll taxes split between workers and employers funded this new safety net. It guaranteed retirement pensions over sixty-five alongside unemployment insurance and aid for disabled citizens.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Crucial gaps remained to win southern politicians’ votes. Farm labourers and domestic maids—roles held by most Black and many female workers—were excluded from pensions at first. Even so, the <strong>Second New Deal</strong> broke decisively with laissez-faire neglect. Millions of citizens now expected Washington, not charity, to shield them from old age and hardship.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Before 1935, the United States had no national pension or unemployment scheme. Guided by Frances Perkins—the first female Cabinet minister in US history—Roosevelt signed the landmark <strong>Social Security Act</strong> in August 1935. Small payroll taxes split between workers and employers funded this new safety net. It guaranteed retirement pensions over sixty-five alongside unemployment insurance and aid for disabled citizens.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Crucial gaps remained to win southern politicians’ votes. Farm labourers and domestic maids—roles held by most Black and many female workers—were excluded from pensions at first. Even so, the <strong>Second New Deal</strong> broke decisively with laissez-faire neglect. Millions of citizens now expected Washington, not charity, to shield them from old age and hardship.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Before 1935, America had no national state pension or jobless benefit. Guided by Labour Minister Frances Perkins, the first female Cabinet member in US history, FDR signed the 1935 <strong>Social Security Act</strong>. Small wage taxes split between staff and bosses funded pensions at sixty-five, jobless insurance, and aid for disabled citizens.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Tough limits stayed to win southern votes: farmhands and maids, mostly Black or female staff, were left out of pensions at first. Even so, the <strong>Second New Deal</strong> broke laissez-faire neglect forever. Citizens now looked to Washington, not charity, for basic safety in hard times.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Before 1935, America had no national state pension or jobless benefit. Guided by Labour Minister Frances Perkins, the first female Cabinet member in US history, FDR signed the 1935 <strong>Social Security Act</strong>. Small wage taxes split between staff and bosses funded pensions at sixty-five, jobless insurance, and aid for disabled citizens.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Tough limits stayed to win southern votes: farmhands and maids, mostly Black or female staff, were left out of pensions at first. Even so, the <strong>Second New Deal</strong> broke laissez-faire neglect forever. Citizens now looked to Washington, not charity, for basic safety in hard times.</p>",
           "level_4": "Championed by Labour Minister Frances Perkins, the 1935 Social Security Act introduced America’s first federal old-age pensions, unemployment insurance, and disability aid—transforming welfare permanently, despite initially excluding agricultural and domestic workers.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l06_ex_wpa_road_workers.jpg",
@@ -7018,7 +7023,7 @@ window.UNIT_DATA = {
           "trigger": "Four-day bank holiday and warm Fireside Chats persuaded savers to put money back into reopened banks.",
           "desc": "Franklin D. Roosevelt • Hundred Days • Emergency Banking Act • Fireside Chats",
           "connective": "Halted banking panic immediately and built broad public trust for fifteen sweeping relief laws.",
-          "prose_hash": "2cc2547063"
+          "prose_hash": "bac5152ad7"
         },
         {
           "stage": 2,
@@ -7034,7 +7039,7 @@ window.UNIT_DATA = {
           "trigger": "Creating direct federal jobs and grants broke sharply with Republican reliance on local charity.",
           "desc": "Alphabet Agencies • CCC • FERA • relief",
           "connective": "Put cash quickly into struggling families’ pockets while planting forests and building rural infrastructure.",
-          "prose_hash": "b11c4478b2"
+          "prose_hash": "28bceaa10c"
         },
         {
           "stage": 3,
@@ -7050,7 +7055,7 @@ window.UNIT_DATA = {
           "trigger": "Federal planning set farm limits, industrial minimum wages, and built hydroelectric dams across seven poor states.",
           "desc": "AAA • NRA • TVA • Dust Bowl • Alphabet Agencies",
           "connective": "Stabilised crop prices and factory pay while bringing cheap electricity to the impoverished rural South.",
-          "prose_hash": "67a4be9d04"
+          "prose_hash": "3faca485a6"
         },
         {
           "stage": 4,
@@ -7066,7 +7071,7 @@ window.UNIT_DATA = {
           "trigger": "Persistent unemployment and Supreme Court rulings pushed FDR into a bolder Second New Deal in 1935.",
           "desc": "Second New Deal • WPA • Wagner Act",
           "connective": "Funded eight million public-works jobs and guaranteed workers the legal right to join independent trade unions.",
-          "prose_hash": "d62652ba41"
+          "prose_hash": "11fc319b34"
         },
         {
           "stage": 5,
@@ -7082,7 +7087,7 @@ window.UNIT_DATA = {
           "trigger": "America passed its first federal system of pensions, unemployment insurance, and child disability aid.",
           "desc": "Social Security Act • Frances Perkins • Second New Deal",
           "connective": "Established a lasting welfare baseline in the United States, even though farm and domestic workers were excluded.",
-          "prose_hash": "a0ab8902d7"
+          "prose_hash": "34e3b60989"
         }
       ],
       "causal_domino_spine": {
@@ -7101,7 +7106,7 @@ window.UNIT_DATA = {
             "connective": "Halted banking panic immediately and built broad public trust for fifteen sweeping relief laws.",
             "questionHeading": "How did Roosevelt calm banking panic during the Hundred Days?",
             "question": "How did Roosevelt calm banking panic during the Hundred Days?",
-            "prose_hash": "2cc2547063"
+            "prose_hash": "bac5152ad7"
           },
           {
             "step": 2,
@@ -7110,12 +7115,12 @@ window.UNIT_DATA = {
             "title": "Immediate Relief: The CCC, FERA & CWA",
             "actor": "Harry Hopkins, Unemployed Young Men & Relief Workers",
             "tag": "🌲 CONSERVATION WORK",
-            "trigger": "Creating direct federal jobs and grants broke sharply with Republican reliance on local charity.",
-            "desc": "Alphabet Agencies • CCC • FERA • relief",
-            "connective": "Put cash quickly into struggling families’ pockets while planting forests and building rural infrastructure.",
+            "trigger": "Alphabet Agencies led by FERA and the Civilian Conservation Corps rushed relief and planted two billion trees.",
+            "desc": "Alphabet Agencies led by FERA and the Civilian Conservation Corps rushed relief and planted two billion trees.",
+            "connective": "Nearly three million CCC youths sent twenty-five dollars home monthly while FERA kept soup kitchens open.",
             "questionHeading": "How did Alphabet Agencies like FERA and the CCC aid relief?",
             "question": "How did Alphabet Agencies like FERA and the CCC aid relief?",
-            "prose_hash": "b11c4478b2"
+            "prose_hash": "28bceaa10c"
           },
           {
             "step": 3,
@@ -7129,7 +7134,7 @@ window.UNIT_DATA = {
             "connective": "Stabilised crop prices and factory pay while bringing cheap electricity to the impoverished rural South.",
             "questionHeading": "How did the AAA, NRA, and TVA aim to rebuild farms, factories, and poor regions?",
             "question": "How did the AAA, NRA, and TVA aim to rebuild farms, factories, and poor regions?",
-            "prose_hash": "67a4be9d04"
+            "prose_hash": "3faca485a6"
           },
           {
             "step": 4,
@@ -7143,7 +7148,7 @@ window.UNIT_DATA = {
             "connective": "Funded eight million public-works jobs and guaranteed workers the legal right to join independent trade unions.",
             "questionHeading": "Why did the 1935 Second New Deal widen federal work and trade union protections?",
             "question": "Why did the 1935 Second New Deal widen federal work and trade union protections?",
-            "prose_hash": "d62652ba41"
+            "prose_hash": "11fc319b34"
           },
           {
             "step": 5,
@@ -7157,7 +7162,7 @@ window.UNIT_DATA = {
             "connective": "Established a lasting welfare baseline in the United States, even though farm and domestic workers were excluded.",
             "questionHeading": "How did the 1935 Social Security Act change welfare despite limits?",
             "question": "How did the 1935 Social Security Act change welfare despite limits?",
-            "prose_hash": "a0ab8902d7"
+            "prose_hash": "34e3b60989"
           }
         ]
       },
@@ -7313,7 +7318,7 @@ window.UNIT_DATA = {
           {
             "stage": 3,
             "question": "Why were city shanty towns sarcastically nicknamed \"Hoovervilles\"?",
-            "answer": "Evicted families mocked the President with shanty towns",
+            "answer": "Homeless crowds mocked the President by naming rubbish-dump huts after him",
             "explanation": "Tin and cardboard shacks reflected bitter anger at Hoover’s perceived coldness."
           },
           {
@@ -7339,7 +7344,7 @@ window.UNIT_DATA = {
             "stage": 3,
             "tier": "schema",
             "question": "Why did job losses after 1929 plunge urban families so swiftly into shantytowns and breadlines?",
-            "answer": "Without national unemployment insurance, exhausted savings and dry city funds left evicted families destitute",
+            "answer": "Without national aid, exhausted savings and dry city cash drove homeless crowds into shacks",
             "explanation": "With zero federal safety net, wiped-out bank accounts and bankrupt city relief budgets forced evicted households into breadlines and Hoovervilles."
           },
           {
@@ -7374,12 +7379,12 @@ window.UNIT_DATA = {
           "question": "What were FDR’s \"Fireside Chats\"?",
           "options": [
             "Secret meetings with Supreme Court judges",
-            "Calm radio talks explaining why savings were safe",
+            "Calm radio talks telling families why bank cash was safe",
             "Weekly rallies led by Huey Long",
             "Newspaper columns written by Herbert Hoover"
           ],
-          "a": "Calm radio talks explaining why savings were safe",
-          "answer": "Calm radio talks explaining why savings were safe",
+          "a": "Calm radio talks telling families why bank cash was safe",
+          "answer": "Calm radio talks telling families why bank cash was safe",
           "explanation": "Warm radio addresses reassured nervous savers across sixty million listeners."
         },
         {
@@ -7390,15 +7395,15 @@ window.UNIT_DATA = {
           "tier": "schema",
           "question": "How did Roosevelt’s banking law and radio talks immediately halt the 1933 financial panic?",
           "options": [
-            "Closing banks to inspect them and calmly explaining safety persuaded citizens to redeposit cash",
+            "Shutting banks to inspect them and his calm radio chat made savers queue back",
             "Printing unlimited paper dollars let troubled local banks double interest rates on family savings",
             "Ordering soldiers to guard bank doors stopped frightened customers from entering Wall Street halls",
             "Replacing private bankers with Brain Trust professors cancelled every household mortgage debt overnight"
           ],
-          "answer": "Closing banks to inspect them and calmly explaining safety persuaded citizens to redeposit cash",
+          "answer": "Shutting banks to inspect them and his calm radio chat made savers queue back",
           "explanation": "The four-day bank holiday reopened only sound banks while FDR’s first Fireside Chat restored confidence, bringing over a billion dollars back.",
           "q": "How did Roosevelt’s banking law and radio talks immediately halt the 1933 financial panic?",
-          "a": "Closing banks to inspect them and calmly explaining safety persuaded citizens to redeposit cash"
+          "a": "Shutting banks to inspect them and his calm radio chat made savers queue back"
         },
         {
           "id": "aqa_america_opportunity_l6_q4",
@@ -7563,13 +7568,13 @@ window.UNIT_DATA = {
           "q": "Apart from manual builders, whom did the WPA employ?",
           "question": "Apart from manual builders, whom did the WPA employ?",
           "options": [
-            "Writers, musicians, actors, teachers, and documentary photographers",
+            "Writers, actors, and photographers such as Dorothea Lange",
             "Wall Street brokers",
             "Foreign ambassadors",
             "Private bank owners"
           ],
-          "a": "Writers, musicians, actors, teachers, and documentary photographers",
-          "answer": "Writers, musicians, actors, teachers, and documentary photographers",
+          "a": "Writers, actors, and photographers such as Dorothea Lange",
+          "answer": "Writers, actors, and photographers such as Dorothea Lange",
           "explanation": "Federal arts, theatre, and writer projects preserved cultural livelihoods."
         },
         {
@@ -7623,13 +7628,13 @@ window.UNIT_DATA = {
           "q": "What two major protections did the 1935 Social Security Act introduce?",
           "question": "What two major protections did the 1935 Social Security Act introduce?",
           "options": [
-            "Old-age retirement pensions and unemployment insurance",
+            "Pensions at sixty-five, jobless insurance, and disabled aid",
             "Free university places and paid cars",
             "Higher farm tariffs and military bonuses",
             "Free housing in Levittown"
           ],
-          "a": "Old-age retirement pensions and unemployment insurance",
-          "answer": "Old-age retirement pensions and unemployment insurance",
+          "a": "Pensions at sixty-five, jobless insurance, and disabled aid",
+          "answer": "Pensions at sixty-five, jobless insurance, and disabled aid",
           "explanation": "Payroll contributions funded America’s first national welfare safety net."
         },
         {
@@ -7638,13 +7643,13 @@ window.UNIT_DATA = {
           "q": "Which huge groups of workers were excluded from the original 1935 Social Security Act?",
           "question": "Which huge groups of workers were excluded from the original 1935 Social Security Act?",
           "options": [
-            "Farm labourers and domestic servants",
+            "Farmhands and maids were left out at first",
             "Steelworkers and motor engineers",
             "Bank managers and judges",
             "New York politicians"
           ],
-          "a": "Farm labourers and domestic servants",
-          "answer": "Farm labourers and domestic servants",
+          "a": "Farmhands and maids were left out at first",
+          "answer": "Farmhands and maids were left out at first",
           "explanation": "Southern lawmakers forced exclusions that left most Black and many female workers uncovered."
         },
         {
@@ -7653,13 +7658,13 @@ window.UNIT_DATA = {
           "q": "How did the New Deal permanently alter Americans’ expectations of government by 1938?",
           "question": "How did the New Deal permanently alter Americans’ expectations of government by 1938?",
           "options": [
-            "Expected Washington to shield citizens from hardship",
+            "Citizens looked to Washington rather than charity for basic safety in hard times",
             "Americans returned completely to Hoover’s laissez-faire system",
             "States abolished federal taxes altogether",
             "Unions became illegal across America"
           ],
-          "a": "Expected Washington to shield citizens from hardship",
-          "answer": "Expected Washington to shield citizens from hardship",
+          "a": "Citizens looked to Washington rather than charity for basic safety in hard times",
+          "answer": "Citizens looked to Washington rather than charity for basic safety in hard times",
           "explanation": "FDR shifted the balance of federal responsibility for old age and poverty."
         }
       ],
@@ -8046,7 +8051,8 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "narrative_audio_pending": true
     },
     {
       "id": "aqa_america_opportunity_l07",
@@ -8091,11 +8097,11 @@ window.UNIT_DATA = {
           "theme_heading": "Industrial Workers, Union Gains & Ongoing Hardship",
           "act_title": "Stage 1: Industrial Workers, Union Gains & Ongoing Hardship — How effective was the New Deal for industrial workers and displaced families?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> For <strong>industrial workers</strong>, the New Deal delivered historic union power alongside stubborn insecurity. Backed by the 1935 Wagner Act, John L. Lewis built the \"Congress of Industrial Organizations\" (CIO) across steel, rubber, and car plants. Total union membership tripled to nine million by 1939. In 1937, General Motors workers staged a forty-four-day sit-down strike in Flint, winning recognition and higher pay.",
-            "<span class=\"para-ref\">[1.2]</span> Yet victory remained bitter and incomplete. Armed company guards still broke picket lines, notably during Chicago’s 1937 Memorial Day Massacre where police shot ten unarmed steel strikers dead. Worse, FDR trimmed relief spending in 1937 to balance the budget. The resulting \"Roosevelt Recession\" left nearly ten million workers still jobless when European war erupted in 1939."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> For <strong>industrial workers</strong>, the New Deal brought strong union rights yet patchy pay. Backed by the 1935 Wagner Act, John L. Lewis formed the Congress of Industrial Organisations (CIO) across steel, rubber, and car plants. Union rolls tripled to nine million by 1939. In 1937, General Motors staff held a forty-four-day sit-down strike in Flint and won higher pay.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Yet gains stayed bitter and uneven. Armed guards still smashed strikes, such as Chicago’s 1937 Memorial Day Massacre where police shot ten unarmed steel strikers dead. Worse, FDR cut relief budgets in 1937 to balance books, sparking the \"Roosevelt Recession\" that left ten million jobless until 1939.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> For <strong>industrial workers</strong>, the New Deal delivered historic union power alongside stubborn insecurity. Backed by the 1935 Wagner Act, John L. Lewis built the \"Congress of Industrial Organizations\" (CIO) across steel, rubber, and car plants. Total union membership tripled to nine million by 1939. In 1937, General Motors workers staged a forty-four-day sit-down strike in Flint, winning recognition and higher pay.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Yet victory remained bitter and incomplete. Armed company guards still broke picket lines, notably during Chicago’s 1937 Memorial Day Massacre where police shot ten unarmed steel strikers dead. Worse, FDR trimmed relief spending in 1937 to balance the budget. The resulting \"Roosevelt Recession\" left nearly ten million workers still jobless when European war erupted in 1939.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> For <strong>industrial workers</strong>, the New Deal delivered historic union power alongside stubborn insecurity. Backed by the 1935 Wagner Act, John L. Lewis built the \"Congress of Industrial Organizations\" (CIO) across steel, rubber, and car plants. Total union membership tripled to nine million by 1939. In 1937, General Motors workers staged a forty-four-day sit-down strike in Flint, winning recognition and higher pay.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Yet victory remained bitter and incomplete. Armed company guards still broke picket lines, notably during Chicago’s 1937 Memorial Day Massacre where police shot ten unarmed steel strikers dead. Worse, FDR trimmed relief spending in 1937 to balance the budget. The resulting \"Roosevelt Recession\" left nearly ten million workers still jobless when European war erupted in 1939.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> For <strong>industrial workers</strong>, the New Deal brought strong union rights yet patchy pay. Backed by the 1935 Wagner Act, John L. Lewis formed the Congress of Industrial Organisations (CIO) across steel, rubber, and car plants. Union rolls tripled to nine million by 1939. In 1937, General Motors staff held a forty-four-day sit-down strike in Flint and won higher pay.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Yet gains stayed bitter and uneven. Armed guards still smashed strikes, such as Chicago’s 1937 Memorial Day Massacre where police shot ten unarmed steel strikers dead. Worse, FDR cut relief budgets in 1937 to balance books, sparking the \"Roosevelt Recession\" that left ten million jobless until 1939.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> For <strong>industrial workers</strong>, the New Deal brought strong union rights yet patchy pay. Backed by the 1935 Wagner Act, John L. Lewis formed the Congress of Industrial Organisations (CIO) across steel, rubber, and car plants. Union rolls tripled to nine million by 1939. In 1937, General Motors staff held a forty-four-day sit-down strike in Flint and won higher pay.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Yet gains stayed bitter and uneven. Armed guards still smashed strikes, such as Chicago’s 1937 Memorial Day Massacre where police shot ten unarmed steel strikers dead. Worse, FDR cut relief budgets in 1937 to balance books, sparking the \"Roosevelt Recession\" that left ten million jobless until 1939.</p>",
           "level_4": "The Wagner Act helped union membership triple to nine million and enabled victories like the 1937 General Motors strike, yet employers still resisted violently—killing ten strikers in Chicago—and unemployment climbed back to 10.5 million in 1937.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l07_ex_okie_migrants_highway.jpg",
@@ -8110,11 +8116,11 @@ window.UNIT_DATA = {
           "theme_heading": "Mixed Results for Women & African Americans",
           "act_title": "Stage 2: Mixed Results for Women & African Americans — Why did the New Deal bring only limited progress for women and African Americans?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> For <strong>women</strong>, the New Deal brought symbolic breakthroughs alongside traditional prejudice. Labour Minister Frances Perkins and First Lady Eleanor Roosevelt fought tirelessly for equal working rules. WPA sewing, teaching, and nursing schemes also hired hundreds of thousands of women. Yet NRA industrial codes still set lower wages for female workers, while councils barred married women to favour male breadwinners.",
-            "<span class=\"para-ref\">[2.2]</span> For <strong>African Americans</strong>, the picture was similarly divided. Educator Mary McLeod Bethune led Roosevelt’s informal \"Black Cabinet\", winning WPA literacy projects and NYA training for over a million Black workers. Most northern Black voters switched to Democratic loyalty. Still, needing southern Democratic votes in Congress, FDR refused an anti-lynching law and left farmhands and maids out of Social Security."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> For <strong>women</strong>, the New Deal delivered landmark roles alongside old barriers. Frances Perkins and First Lady Eleanor Roosevelt fought for fair pay, while WPA sewing, school, and nurse schemes hired hundreds of thousands. Even so, NRA pay rules allowed lower female rates, and local councils fired married women to save jobs for men.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Results for <strong>African Americans</strong> were equally mixed. Teacher Mary McLeod Bethune led FDR’s \"Black Cabinet\", helping over a million Black workers get WPA and youth training, shifting northern Black votes Democratic. Yet needing southern votes in Congress, FDR backed no anti-lynching law and kept maids and farmhands out of pensions.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> For <strong>women</strong>, the New Deal brought symbolic breakthroughs alongside traditional prejudice. Labour Minister Frances Perkins and First Lady Eleanor Roosevelt fought tirelessly for equal working rules. WPA sewing, teaching, and nursing schemes also hired hundreds of thousands of women. Yet NRA industrial codes still set lower wages for female workers, while councils barred married women to favour male breadwinners.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> For <strong>African Americans</strong>, the picture was similarly divided. Educator Mary McLeod Bethune led Roosevelt’s informal \"Black Cabinet\", winning WPA literacy projects and NYA training for over a million Black workers. Most northern Black voters switched to Democratic loyalty. Still, needing southern Democratic votes in Congress, FDR refused an anti-lynching law and left farmhands and maids out of Social Security.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> For <strong>women</strong>, the New Deal brought symbolic breakthroughs alongside traditional prejudice. Labour Minister Frances Perkins and First Lady Eleanor Roosevelt fought tirelessly for equal working rules. WPA sewing, teaching, and nursing schemes also hired hundreds of thousands of women. Yet NRA industrial codes still set lower wages for female workers, while councils barred married women to favour male breadwinners.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> For <strong>African Americans</strong>, the picture was similarly divided. Educator Mary McLeod Bethune led Roosevelt’s informal \"Black Cabinet\", winning WPA literacy projects and NYA training for over a million Black workers. Most northern Black voters switched to Democratic loyalty. Still, needing southern Democratic votes in Congress, FDR refused an anti-lynching law and left farmhands and maids out of Social Security.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> For <strong>women</strong>, the New Deal delivered landmark roles alongside old barriers. Frances Perkins and First Lady Eleanor Roosevelt fought for fair pay, while WPA sewing, school, and nurse schemes hired hundreds of thousands. Even so, NRA pay rules allowed lower female rates, and local councils fired married women to save jobs for men.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Results for <strong>African Americans</strong> were equally mixed. Teacher Mary McLeod Bethune led FDR’s \"Black Cabinet\", helping over a million Black workers get WPA and youth training, shifting northern Black votes Democratic. Yet needing southern votes in Congress, FDR backed no anti-lynching law and kept maids and farmhands out of pensions.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> For <strong>women</strong>, the New Deal delivered landmark roles alongside old barriers. Frances Perkins and First Lady Eleanor Roosevelt fought for fair pay, while WPA sewing, school, and nurse schemes hired hundreds of thousands. Even so, NRA pay rules allowed lower female rates, and local councils fired married women to save jobs for men.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Results for <strong>African Americans</strong> were equally mixed. Teacher Mary McLeod Bethune led FDR’s \"Black Cabinet\", helping over a million Black workers get WPA and youth training, shifting northern Black votes Democratic. Yet needing southern votes in Congress, FDR backed no anti-lynching law and kept maids and farmhands out of pensions.</p>",
           "level_4": "Women gained Cabinet leadership under Frances Perkins and WPA training, while Mary McLeod Bethune helped Black youths win NYA grants; however, NRA codes allowed lower female pay and Social Security excluded most Black farm and domestic workers.",
           "isReversed": true,
           "image": "/images/aqa_america_opportunity/l07_b1_nya_black_youths.jpg",
@@ -8129,11 +8135,11 @@ window.UNIT_DATA = {
           "theme_heading": "Indigenous Americans & the Indian New Deal",
           "act_title": "Stage 3: Indigenous Americans & the Indian New Deal — How did the 1934 \"Indian Reorganization Act\" change life for Indigenous Americans?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> <strong>Indigenous Americans</strong> experienced an important reversal of decades of destructive assimilation policy. Roosevelt’s Indian Affairs Commissioner John Collier backed activists like Dakota writer Zitkala-Ša. He closed distant boarding schools in favour of reservation day schools. Special Indigenous CCC crews also gave seventy-five thousand workers forestry and soil-conservation wages.",
-            "<span class=\"para-ref\">[3.2]</span> Collier’s centrepiece 1934 law, the \"Indian Reorganization Act\", abolished the 1887 Dawes system that had stripped ninety million tribal acres. It returned unclaimed lands to collective ownership, funded loans, and backed tribal constitutions and sacred ceremonies. Even so, over seventy tribes rejected federal rules from Washington, and reservations remained America’s poorest areas."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> <strong>Indigenous Americans</strong> saw a real shift away from forced white schooling. FDR’s Indian Affairs chief John Collier backed activists like Dakota writer Zitkala-Ša, shutting distant boarding schools for local day schools. Native CCC crews also hired seventy-five thousand men for forest and soil work.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Collier’s key 1934 law, the <strong>Indian Reorganization Act</strong>, scrapped the 1887 Dawes Act that had seized ninety million tribal acres. It gave unclaimed lands back to tribes, funded farm loans, and backed tribal councils and sacred rites. Still, over seventy tribes rejected federal control, and reservations stayed deeply poor.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> <strong>Indigenous Americans</strong> experienced an important reversal of decades of destructive assimilation policy. Roosevelt’s Indian Affairs Commissioner John Collier backed activists like Dakota writer Zitkala-Ša. He closed distant boarding schools in favour of reservation day schools. Special Indigenous CCC crews also gave seventy-five thousand workers forestry and soil-conservation wages.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Collier’s centrepiece 1934 law, the \"Indian Reorganization Act\", abolished the 1887 Dawes system that had stripped ninety million tribal acres. It returned unclaimed lands to collective ownership, funded loans, and backed tribal constitutions and sacred ceremonies. Even so, over seventy tribes rejected federal rules from Washington, and reservations remained America’s poorest areas.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> <strong>Indigenous Americans</strong> experienced an important reversal of decades of destructive assimilation policy. Roosevelt’s Indian Affairs Commissioner John Collier backed activists like Dakota writer Zitkala-Ša. He closed distant boarding schools in favour of reservation day schools. Special Indigenous CCC crews also gave seventy-five thousand workers forestry and soil-conservation wages.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Collier’s centrepiece 1934 law, the \"Indian Reorganization Act\", abolished the 1887 Dawes system that had stripped ninety million tribal acres. It returned unclaimed lands to collective ownership, funded loans, and backed tribal constitutions and sacred ceremonies. Even so, over seventy tribes rejected federal rules from Washington, and reservations remained America’s poorest areas.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> <strong>Indigenous Americans</strong> saw a real shift away from forced white schooling. FDR’s Indian Affairs chief John Collier backed activists like Dakota writer Zitkala-Ša, shutting distant boarding schools for local day schools. Native CCC crews also hired seventy-five thousand men for forest and soil work.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Collier’s key 1934 law, the <strong>Indian Reorganization Act</strong>, scrapped the 1887 Dawes Act that had seized ninety million tribal acres. It gave unclaimed lands back to tribes, funded farm loans, and backed tribal councils and sacred rites. Still, over seventy tribes rejected federal control, and reservations stayed deeply poor.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> <strong>Indigenous Americans</strong> saw a real shift away from forced white schooling. FDR’s Indian Affairs chief John Collier backed activists like Dakota writer Zitkala-Ša, shutting distant boarding schools for local day schools. Native CCC crews also hired seventy-five thousand men for forest and soil work.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Collier’s key 1934 law, the <strong>Indian Reorganization Act</strong>, scrapped the 1887 Dawes Act that had seized ninety million tribal acres. It gave unclaimed lands back to tribes, funded farm loans, and backed tribal councils and sacred rites. Still, over seventy tribes rejected federal control, and reservations stayed deeply poor.</p>",
           "level_4": "Led by John Collier, the 1934 \"Indian Reorganization Act\" ended the destructive Dawes land sell-offs, recognised tribal self-government and religious freedom, and brought seventy-five thousand Indigenous CCC jobs, though severe poverty and forced assimilation scars persisted.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l07_b3_indigenous_new_deal.jpg",
@@ -8148,11 +8154,11 @@ window.UNIT_DATA = {
           "theme_heading": "Critics from Left & Right: Long, Coughlin & Business Leaders",
           "act_title": "Stage 4: Critics from Left & Right: Long, Coughlin & Business Leaders — Why did Huey Long, Father Coughlin, and business leaders oppose FDR?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> Roosevelt faced blistering opposition from the left for failing to end inequality. Dynamic Louisiana Senator <strong>Huey Long</strong> launched <strong>Share Our Wealth</strong> in 1934, rallying over four million followers behind a radical tax plan. He proposed capping fortunes above five million dollars to fund a home, car, radio, and income for every poor family. Meanwhile, Detroit radio priest <strong>Father Coughlin</strong> attacked Roosevelt before thirty million listeners as soft on bankers.",
-            "<span class=\"para-ref\">[4.2]</span> From the opposite flank, <strong>Republicans</strong> and wealthy <strong>business leaders</strong> hated the New Deal as wasteful socialism. Giant firms like DuPont and General Motors financed the American Liberty League, attacking the TVA, union laws, and rising national debt. Yet ordinary voters backed FDR overwhelmingly in 1936, handing him forty-six of forty-eight states."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> FDR drew fierce attacks from the left for leaving wealth gaps intact. Loud Louisiana Senator <strong>Huey Long</strong> launched <strong>Share Our Wealth</strong> in 1934, winning four million backers. He wanted heavy taxes on fortunes above five million dollars to buy every poor family a home, car, radio, and steady pay. Radio priest <strong>Father Coughlin</strong> blasted FDR before thirty million listeners.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> From the right, <strong>Republicans</strong> and rich <strong>business leaders</strong> hated New Deal rules as wasteful socialism. Giant firms like DuPont and General Motors backed the American Liberty League against the TVA, unions, and state debt. Still, voters backed FDR hugely in 1936, giving him forty-six states.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Roosevelt faced blistering opposition from the left for failing to end inequality. Dynamic Louisiana Senator <strong>Huey Long</strong> launched <strong>Share Our Wealth</strong> in 1934, rallying over four million followers behind a radical tax plan. He proposed capping fortunes above five million dollars to fund a home, car, radio, and income for every poor family. Meanwhile, Detroit radio priest <strong>Father Coughlin</strong> attacked Roosevelt before thirty million listeners as soft on bankers.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> From the opposite flank, <strong>Republicans</strong> and wealthy <strong>business leaders</strong> hated the New Deal as wasteful socialism. Giant firms like DuPont and General Motors financed the American Liberty League, attacking the TVA, union laws, and rising national debt. Yet ordinary voters backed FDR overwhelmingly in 1936, handing him forty-six of forty-eight states.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Roosevelt faced blistering opposition from the left for failing to end inequality. Dynamic Louisiana Senator <strong>Huey Long</strong> launched <strong>Share Our Wealth</strong> in 1934, rallying over four million followers behind a radical tax plan. He proposed capping fortunes above five million dollars to fund a home, car, radio, and income for every poor family. Meanwhile, Detroit radio priest <strong>Father Coughlin</strong> attacked Roosevelt before thirty million listeners as soft on bankers.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> From the opposite flank, <strong>Republicans</strong> and wealthy <strong>business leaders</strong> hated the New Deal as wasteful socialism. Giant firms like DuPont and General Motors financed the American Liberty League, attacking the TVA, union laws, and rising national debt. Yet ordinary voters backed FDR overwhelmingly in 1936, handing him forty-six of forty-eight states.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> FDR drew fierce attacks from the left for leaving wealth gaps intact. Loud Louisiana Senator <strong>Huey Long</strong> launched <strong>Share Our Wealth</strong> in 1934, winning four million backers. He wanted heavy taxes on fortunes above five million dollars to buy every poor family a home, car, radio, and steady pay. Radio priest <strong>Father Coughlin</strong> blasted FDR before thirty million listeners.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> From the right, <strong>Republicans</strong> and rich <strong>business leaders</strong> hated New Deal rules as wasteful socialism. Giant firms like DuPont and General Motors backed the American Liberty League against the TVA, unions, and state debt. Still, voters backed FDR hugely in 1936, giving him forty-six states.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> FDR drew fierce attacks from the left for leaving wealth gaps intact. Loud Louisiana Senator <strong>Huey Long</strong> launched <strong>Share Our Wealth</strong> in 1934, winning four million backers. He wanted heavy taxes on fortunes above five million dollars to buy every poor family a home, car, radio, and steady pay. Radio priest <strong>Father Coughlin</strong> blasted FDR before thirty million listeners.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> From the right, <strong>Republicans</strong> and rich <strong>business leaders</strong> hated New Deal rules as wasteful socialism. Giant firms like DuPont and General Motors backed the American Liberty League against the TVA, unions, and state debt. Still, voters backed FDR hugely in 1936, giving him forty-six states.</p>",
           "level_4": "Louisiana’s Huey Long argued FDR was too timid and pitched \"Share Our Wealth\" to cap fortunes and fund poor families, while radio priest Father Coughlin urged money nationalisation; conversely, Republicans and business leaders accused FDR of socialism.",
           "isReversed": true,
           "concept_widget": {
@@ -8183,7 +8189,7 @@ window.UNIT_DATA = {
             "outcome": "Voters rejected both flanks in 1936, awarding Roosevelt a landslide across forty-six of forty-eight states.",
             "title": "New Deal Critics: Left-Wing Populists vs Right-Wing Conservatives",
             "placement": "stage",
-            "prose_hash": "b750fec5b66d"
+            "prose_hash": "ab30005587d1"
           }
         },
         {
@@ -8194,11 +8200,11 @@ window.UNIT_DATA = {
           "theme_heading": "The Supreme Court Showdown",
           "act_title": "Stage 5: The Supreme Court Showdown — Why did the Supreme Court clash with FDR between 1935 and 1937?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> Roosevelt’s toughest opponent was not Congress, but the nine elderly judges of the US <strong>Supreme Court</strong>. Conservative Republicans appointed before 1933 dominated the bench and struck down eleven New Deal measures between 1935 and 1936. In 1935 they killed the NRA for seizing state trade powers, and in 1936 annulled the AAA farm tax.",
-            "<span class=\"para-ref\">[5.2]</span> Furious after his 1936 election landslide, Roosevelt tried to outmanoeuvre the \"Nine Old Men\" in February 1937. He asked Congress to add up to six extra, younger justices to his side. Both Republicans and moderate Democrats rejected this \"court-packing\" plan as a threat to constitutional checks. Judges then spared Social Security, though the clash split FDR’s Congress support."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> FDR’s hardest foe sat not in Congress, but on the US <strong>Supreme Court</strong>. Nine older Republican-picked judges struck down eleven New Deal measures in 1935 and 1936. They killed the NRA in 1935 for seizing state trade powers, and scrapped the AAA farm tax in 1936.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Fresh off his 1936 landslide, FDR tried to outvote the \"Nine Old Men\" in February 1937 by asking Congress to add six younger justices. Both Republicans and moderate Democrats blocked his \"court-packing\" plan to protect checks on power. Judges spared Social Security afterward, yet the fight hurt FDR in Congress.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Roosevelt’s toughest opponent was not Congress, but the nine elderly judges of the US <strong>Supreme Court</strong>. Conservative Republicans appointed before 1933 dominated the bench and struck down eleven New Deal measures between 1935 and 1936. In 1935 they killed the NRA for seizing state trade powers, and in 1936 annulled the AAA farm tax.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Furious after his 1936 election landslide, Roosevelt tried to outmanoeuvre the \"Nine Old Men\" in February 1937. He asked Congress to add up to six extra, younger justices to his side. Both Republicans and moderate Democrats rejected this \"court-packing\" plan as a threat to constitutional checks. Judges then spared Social Security, though the clash split FDR’s Congress support.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Roosevelt’s toughest opponent was not Congress, but the nine elderly judges of the US <strong>Supreme Court</strong>. Conservative Republicans appointed before 1933 dominated the bench and struck down eleven New Deal measures between 1935 and 1936. In 1935 they killed the NRA for seizing state trade powers, and in 1936 annulled the AAA farm tax.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Furious after his 1936 election landslide, Roosevelt tried to outmanoeuvre the \"Nine Old Men\" in February 1937. He asked Congress to add up to six extra, younger justices to his side. Both Republicans and moderate Democrats rejected this \"court-packing\" plan as a threat to constitutional checks. Judges then spared Social Security, though the clash split FDR’s Congress support.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> FDR’s hardest foe sat not in Congress, but on the US <strong>Supreme Court</strong>. Nine older Republican-picked judges struck down eleven New Deal measures in 1935 and 1936. They killed the NRA in 1935 for seizing state trade powers, and scrapped the AAA farm tax in 1936.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Fresh off his 1936 landslide, FDR tried to outvote the \"Nine Old Men\" in February 1937 by asking Congress to add six younger justices. Both Republicans and moderate Democrats blocked his \"court-packing\" plan to protect checks on power. Judges spared Social Security afterward, yet the fight hurt FDR in Congress.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> FDR’s hardest foe sat not in Congress, but on the US <strong>Supreme Court</strong>. Nine older Republican-picked judges struck down eleven New Deal measures in 1935 and 1936. They killed the NRA in 1935 for seizing state trade powers, and scrapped the AAA farm tax in 1936.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Fresh off his 1936 landslide, FDR tried to outvote the \"Nine Old Men\" in February 1937 by asking Congress to add six younger justices. Both Republicans and moderate Democrats blocked his \"court-packing\" plan to protect checks on power. Judges spared Social Security afterward, yet the fight hurt FDR in Congress.</p>",
           "level_4": "Conservative Supreme Court justices struck down eleven New Deal laws—including the NRA and AAA—for exceeding federal power; FDR’s 1937 bill to pack the Court with six loyal judges failed in Congress, though justices later upheld Social Security.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l07_b5_supreme_court_1937.jpg",
@@ -8221,7 +8227,7 @@ window.UNIT_DATA = {
           "trigger": "The Wagner Act tripled union membership, though violent clashes and the 1937 \"Roosevelt Recession\" persisted.",
           "desc": "industrial workers • Wagner Act • unions • Roosevelt Recession",
           "connective": "Gave organised factory workers stronger bargaining power, even as millions stayed jobless until wartime.",
-          "prose_hash": "07b97a7d80"
+          "prose_hash": "20618e18ab"
         },
         {
           "stage": 2,
@@ -8237,7 +8243,7 @@ window.UNIT_DATA = {
           "trigger": "Female and Black advisers entered Washington, yet New Deal agencies tolerated lower wages and southern segregation.",
           "desc": "women • African Americans • Mary McLeod Bethune • Frances Perkins",
           "connective": "Opened important federal jobs and political influence while failing to dismantle racial discrimination or gender pay gaps.",
-          "prose_hash": "ee2aa57a61"
+          "prose_hash": "4d32740c8a"
         },
         {
           "stage": 3,
@@ -8253,7 +8259,7 @@ window.UNIT_DATA = {
           "trigger": "Ending forced land allotment allowed tribes to rebuild self-rule and protect remaining reservations.",
           "desc": "Indigenous Americans • \"Indian Reorganization Act\" • John Collier",
           "connective": "Stopped sixty years of reservation land losses while still leaving widespread poverty and federal oversight.",
-          "prose_hash": "59fee7ace1"
+          "prose_hash": "30277e375c"
         },
         {
           "stage": 4,
@@ -8269,7 +8275,7 @@ window.UNIT_DATA = {
           "trigger": "Left-wing populists claimed the New Deal did too little for the poor, while conservatives called it creeping socialism.",
           "desc": "Huey Long • Share Our Wealth • Father Coughlin • Republicans • business leaders",
           "connective": "Squeezed Roosevelt from opposite political wings and forced him to design bolder Second New Deal reforms.",
-          "prose_hash": "b750fec5b6"
+          "prose_hash": "ab30005587"
         },
         {
           "stage": 5,
@@ -8285,7 +8291,7 @@ window.UNIT_DATA = {
           "trigger": "Judges struck down the NRA and AAA as unconstitutional, provoking FDR’s backfired \"court-packing\" plan.",
           "desc": "Supreme Court • NRA • AAA • court-packing",
           "connective": "Capped the expansion of New Deal agencies after Congress defeated FDR’s attempt to add extra judges.",
-          "prose_hash": "ff5d19180f"
+          "prose_hash": "1c5b6e9095"
         }
       ],
       "causal_domino_spine": {
@@ -8304,7 +8310,7 @@ window.UNIT_DATA = {
             "connective": "Gave organised factory workers stronger bargaining power, even as millions stayed jobless until wartime.",
             "questionHeading": "How effective was the New Deal for industrial workers and displaced families?",
             "question": "How effective was the New Deal for industrial workers and displaced families?",
-            "prose_hash": "07b97a7d80"
+            "prose_hash": "20618e18ab"
           },
           {
             "step": 2,
@@ -8318,7 +8324,7 @@ window.UNIT_DATA = {
             "connective": "Opened important federal jobs and political influence while failing to dismantle racial discrimination or gender pay gaps.",
             "questionHeading": "Why did the New Deal bring only limited progress for women and African Americans?",
             "question": "Why did the New Deal bring only limited progress for women and African Americans?",
-            "prose_hash": "ee2aa57a61"
+            "prose_hash": "4d32740c8a"
           },
           {
             "step": 3,
@@ -8332,7 +8338,7 @@ window.UNIT_DATA = {
             "connective": "Stopped sixty years of reservation land losses while still leaving widespread poverty and federal oversight.",
             "questionHeading": "How did the 1934 \"Indian Reorganization Act\" change life for Indigenous Americans?",
             "question": "How did the 1934 \"Indian Reorganization Act\" change life for Indigenous Americans?",
-            "prose_hash": "59fee7ace1"
+            "prose_hash": "30277e375c"
           },
           {
             "step": 4,
@@ -8341,12 +8347,12 @@ window.UNIT_DATA = {
             "title": "Critics from Left & Right: Long, Coughlin & Business Leaders",
             "actor": "Huey Long, Father Charles Coughlin, Republicans & the Liberty League",
             "tag": "🎙️ FIERCE POLITICAL OPPOSITION",
-            "trigger": "Left-wing populists claimed the New Deal did too little for the poor, while conservatives called it creeping socialism.",
-            "desc": "Huey Long • Share Our Wealth • Father Coughlin • Republicans • business leaders",
-            "connective": "Squeezed Roosevelt from opposite political wings and forced him to design bolder Second New Deal reforms.",
+            "trigger": "Senator Huey Long’s Share Our Wealth and Father Coughlin attacked from the left while the American Liberty League attacked from the right.",
+            "desc": "Senator Huey Long’s Share Our Wealth and Father Coughlin attacked from the left while the American Liberty League attacked from the right.",
+            "connective": "Despite fierce critics on both sides, voters backed FDR in 1936 across forty-six states.",
             "questionHeading": "Why did Huey Long, Father Coughlin, and business leaders oppose FDR?",
             "question": "Why did Huey Long, Father Coughlin, and business leaders oppose FDR?",
-            "prose_hash": "b750fec5b6"
+            "prose_hash": "ab30005587"
           },
           {
             "step": 5,
@@ -8360,7 +8366,7 @@ window.UNIT_DATA = {
             "connective": "Capped the expansion of New Deal agencies after Congress defeated FDR’s attempt to add extra judges.",
             "questionHeading": "Why did the Supreme Court clash with FDR between 1935 and 1937?",
             "question": "Why did the Supreme Court clash with FDR between 1935 and 1937?",
-            "prose_hash": "ff5d19180f"
+            "prose_hash": "1c5b6e9095"
           }
         ]
       },
@@ -8496,7 +8502,7 @@ window.UNIT_DATA = {
           {
             "stage": 1,
             "question": "What were FDR’s \"Fireside Chats\"?",
-            "answer": "Calm radio talks explaining why savings were safe",
+            "answer": "Calm radio talks telling families why bank cash was safe",
             "explanation": "Warm radio addresses reassured nervous savers across sixty million listeners."
           },
           {
@@ -8533,7 +8539,7 @@ window.UNIT_DATA = {
             "stage": 1,
             "tier": "schema",
             "question": "How did Roosevelt’s banking law and radio talks immediately halt the 1933 financial panic?",
-            "answer": "Closing banks to inspect them and calmly explaining safety persuaded citizens to redeposit cash",
+            "answer": "Shutting banks to inspect them and his calm radio chat made savers queue back",
             "explanation": "The four-day bank holiday reopened only sound banks while FDR’s first Fireside Chat restored confidence, bringing over a billion dollars back."
           },
           {
@@ -8656,13 +8662,13 @@ window.UNIT_DATA = {
           "q": "How did NRA factory codes treat many female workers?",
           "question": "How did NRA factory codes treat many female workers?",
           "options": [
-            "Often permitted lower minimum wages for women than men doing similar work",
+            "NRA pay rules allowed lower female rates and councils fired wives",
             "Guaranteed equal executive pay across every firm",
             "Banned men from all sewing workshops",
             "Required every factory to hire 70% women"
           ],
-          "a": "Often permitted lower minimum wages for women than men doing similar work",
-          "answer": "Often permitted lower minimum wages for women than men doing similar work",
+          "a": "NRA pay rules allowed lower female rates and councils fired wives",
+          "answer": "NRA pay rules allowed lower female rates and councils fired wives",
           "explanation": "Prevailing assumptions still treated men as primary breadwinners."
         },
         {
@@ -8671,13 +8677,13 @@ window.UNIT_DATA = {
           "q": "How did most northern Black voters react politically to New Deal relief in 1936?",
           "question": "How did most northern Black voters react politically to New Deal relief in 1936?",
           "options": [
-            "Switched to Democratic loyalty",
+            "Northern Black votes shifted toward the Democratic Party",
             "Refused to vote in federal elections",
             "Joined the Liberty League",
             "Backed Herbert Hoover’s return"
           ],
-          "a": "Switched to Democratic loyalty",
-          "answer": "Switched to Democratic loyalty",
+          "a": "Northern Black votes shifted toward the Democratic Party",
+          "answer": "Northern Black votes shifted toward the Democratic Party",
           "explanation": "Despite racial limits, relief jobs and Bethune’s advocacy forged lasting Democratic ties."
         },
         {
@@ -8719,15 +8725,15 @@ window.UNIT_DATA = {
           "tier": "schema",
           "question": "Why did Roosevelt’s 1937 plan to reshape the Supreme Court damage his standing despite his 1936 landslide?",
           "options": [
-            "Both Republicans and moderate Democrats rejected adding extra justices as threatening constitutional checks",
+            "Both Republicans and moderate Democrats blocked court-packing to protect checks on power",
             "Business leaders in the Liberty League bribed elderly judges to strike down Social Security",
             "Huey Long’s Share Our Wealth followers demanded firing all nine judges before the 1936 vote",
             "Father Coughlin’s radio broadcasts persuaded voters to impeach Roosevelt for banning the NRA"
           ],
-          "answer": "Both Republicans and moderate Democrats rejected adding extra justices as threatening constitutional checks",
+          "answer": "Both Republicans and moderate Democrats blocked court-packing to protect checks on power",
           "explanation": "Even after winning 46 states, FDR’s \"court-packing\" plan alarmed Congress allies as meddling with constitutional checks and split his Democratic coalition.",
           "q": "Why did Roosevelt’s 1937 plan to reshape the Supreme Court damage his standing despite his 1936 landslide?",
-          "a": "Both Republicans and moderate Democrats rejected adding extra justices as threatening constitutional checks"
+          "a": "Both Republicans and moderate Democrats blocked court-packing to protect checks on power"
         },
         {
           "id": "aqa_america_opportunity_l7_q12",
@@ -8735,13 +8741,13 @@ window.UNIT_DATA = {
           "q": "Why did some tribes still criticise the 1934 \"Indian Reorganization Act\"?",
           "question": "Why did some tribes still criticise the 1934 \"Indian Reorganization Act\"?",
           "options": [
-            "Over seventy tribes rejected federal rules and poverty remained",
+            "Over seventy tribes rejected federal control and reservations stayed deeply poor",
             "It abolished tribal crafts completely",
             "It doubled income taxes on reservations",
             "It restored General Custer’s army forts"
           ],
-          "a": "Over seventy tribes rejected federal rules and poverty remained",
-          "answer": "Over seventy tribes rejected federal rules and poverty remained",
+          "a": "Over seventy tribes rejected federal control and reservations stayed deeply poor",
+          "answer": "Over seventy tribes rejected federal control and reservations stayed deeply poor",
           "explanation": "Reservations remained America’s poorest communities despite land protections."
         },
         {
@@ -8825,13 +8831,13 @@ window.UNIT_DATA = {
           "q": "How did FDR try to overcome Supreme Court opposition in February 1937?",
           "question": "How did FDR try to overcome Supreme Court opposition in February 1937?",
           "options": [
-            "Proposed adding up to six extra, younger justices to outvote conservative judges",
+            "He asked Congress to add six younger justices to outvote older judges",
             "Abolished the Supreme Court building",
             "Arrested the nine justices under the Volstead Act",
             "Handed judicial power to the WPA"
           ],
-          "a": "Proposed adding up to six extra, younger justices to outvote conservative judges",
-          "answer": "Proposed adding up to six extra, younger justices to outvote conservative judges",
+          "a": "He asked Congress to add six younger justices to outvote older judges",
+          "answer": "He asked Congress to add six younger justices to outvote older judges",
           "explanation": "Critics condemned the \"court-packing\" bill as tampering with constitutional independence."
         },
         {
@@ -8840,13 +8846,13 @@ window.UNIT_DATA = {
           "q": "What happened to FDR’s 1937 \"court-packing\" bill in Congress?",
           "question": "What happened to FDR’s 1937 \"court-packing\" bill in Congress?",
           "options": [
-            "Rejected by Congress after both Republicans and Democrats opposed meddling with the Court",
+            "Republicans and moderate Democrats in Congress blocked his plan",
             "Passed unanimously within three days",
             "Signed by Herbert Hoover",
             "Turned into the 22nd Amendment"
           ],
-          "a": "Rejected by Congress after both Republicans and Democrats opposed meddling with the Court",
-          "answer": "Rejected by Congress after both Republicans and Democrats opposed meddling with the Court",
+          "a": "Republicans and moderate Democrats in Congress blocked his plan",
+          "answer": "Republicans and moderate Democrats in Congress blocked his plan",
           "explanation": "The misstep damaged FDR’s political authority for the rest of his second term."
         },
         {
@@ -9371,7 +9377,8 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "narrative_audio_pending": true
     },
     {
       "id": "aqa_america_opportunity_l08",
@@ -9385,9 +9392,9 @@ window.UNIT_DATA = {
       "prefix": "KT 2.4",
       "thematic_strand": "Cultural Escapism, Wartime Economy & Social Mobilisation",
       "title": "KT 2.4: 1930s Popular Culture & the Impact of the Second World War (1930–1945)",
-      "enquiry": "Why did the Second World War end the Depression and reshape life for women and Black Americans?",
-      "enquiryQuestion": "Why did the Second World War end the Depression and reshape life for women and Black Americans?",
-      "enquiry_question": "Why did the Second World War end the Depression and reshape life for women and Black Americans?",
+      "enquiry": "How did the Second World War end the Depression and reshape US work and rights?",
+      "enquiryQuestion": "How did the Second World War end the Depression and reshape US work and rights?",
+      "enquiry_question": "How did the Second World War end the Depression and reshape US work and rights?",
       "specification_anchor": "2.4 Popular culture in the 1930s and the impact of the Second World War: popular culture and escapism in the 1930s: cinema, comics, jazz and swing music, and radio; impact of the Second World War: Lend-Lease, economic recovery, wartime production, and opportunities and tensions for women and African Americans (‘Double V’).",
       "card_image": "/images/aqa_america_opportunity/l08_banner_rosie_riveter_1942.jpg",
       "card_position": "center center",
@@ -9416,11 +9423,11 @@ window.UNIT_DATA = {
           "theme_heading": "1930s Popular Culture & Escapism: Cinema & Comics",
           "act_title": "Stage 1: 1930s Popular Culture & Escapism: Cinema & Comics — Why did cinema and comics flourish as 1930s escapism during the Great Depression?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> Even in the bleakest Depression winters, 1930s <strong>popular culture</strong> boomed through affordable <strong>escapism</strong>. For twenty-five cents, roughly eighty-five million Americans packed glittering <strong>cinema</strong> halls weekly for two films, cartoons, and air-conditioned comfort. Hollywood fed hunger for bright fantasy through musicals, Disney’s colour feature <em>Snow White</em> (1937), and <em>The Wizard of Oz</em> (1939).",
-            "<span class=\"para-ref\">[1.2]</span> Alongside movies, ten-cent <strong>comics</strong> captured young imaginations across street newsstands. In 1938, two Jewish teenagers in Cleveland created <em>Superman</em> inside <em>Action Comics</em>. Early stories showed the hero fighting crooked landlords and corrupt bosses for ordinary families, followed swiftly by <em>Batman</em> and <em>Captain America</em>."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Even in bleak Depression years, 1930s <strong>popular culture</strong> boomed through cheap <strong>escapism</strong>. For twenty-five cents, eighty-five million Americans crowded cool, dark <strong>cinema</strong> halls each week for twin films and cartoons. Hollywood sold bright fantasy in musicals, Disney’s colour hit <em>Snow White</em> (1937), and <em>The Wizard of Oz</em> (1939).</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Ten-cent <strong>comics</strong> also thrilled young readers at newsstands. In 1938, two Jewish teenagers in Cleveland launched <em>Superman</em> inside <em>Action Comics</em>, fighting greedy bosses and corrupt landlords for ordinary folk. Soon <em>Batman</em> and <em>Captain America</em> joined him.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Even in the bleakest Depression winters, 1930s <strong>popular culture</strong> boomed through affordable <strong>escapism</strong>. For twenty-five cents, roughly eighty-five million Americans packed glittering <strong>cinema</strong> halls weekly for two films, cartoons, and air-conditioned comfort. Hollywood fed hunger for bright fantasy through musicals, Disney’s colour feature <em>Snow White</em> (1937), and <em>The Wizard of Oz</em> (1939).</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Alongside movies, ten-cent <strong>comics</strong> captured young imaginations across street newsstands. In 1938, two Jewish teenagers in Cleveland created <em>Superman</em> inside <em>Action Comics</em>. Early stories showed the hero fighting crooked landlords and corrupt bosses for ordinary families, followed swiftly by <em>Batman</em> and <em>Captain America</em>.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Even in the bleakest Depression winters, 1930s <strong>popular culture</strong> boomed through affordable <strong>escapism</strong>. For twenty-five cents, roughly eighty-five million Americans packed glittering <strong>cinema</strong> halls weekly for two films, cartoons, and air-conditioned comfort. Hollywood fed hunger for bright fantasy through musicals, Disney’s colour feature <em>Snow White</em> (1937), and <em>The Wizard of Oz</em> (1939).</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Alongside movies, ten-cent <strong>comics</strong> captured young imaginations across street newsstands. In 1938, two Jewish teenagers in Cleveland created <em>Superman</em> inside <em>Action Comics</em>. Early stories showed the hero fighting crooked landlords and corrupt bosses for ordinary families, followed swiftly by <em>Batman</em> and <em>Captain America</em>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Even in bleak Depression years, 1930s <strong>popular culture</strong> boomed through cheap <strong>escapism</strong>. For twenty-five cents, eighty-five million Americans crowded cool, dark <strong>cinema</strong> halls each week for twin films and cartoons. Hollywood sold bright fantasy in musicals, Disney’s colour hit <em>Snow White</em> (1937), and <em>The Wizard of Oz</em> (1939).</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Ten-cent <strong>comics</strong> also thrilled young readers at newsstands. In 1938, two Jewish teenagers in Cleveland launched <em>Superman</em> inside <em>Action Comics</em>, fighting greedy bosses and corrupt landlords for ordinary folk. Soon <em>Batman</em> and <em>Captain America</em> joined him.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Even in bleak Depression years, 1930s <strong>popular culture</strong> boomed through cheap <strong>escapism</strong>. For twenty-five cents, eighty-five million Americans crowded cool, dark <strong>cinema</strong> halls each week for twin films and cartoons. Hollywood sold bright fantasy in musicals, Disney’s colour hit <em>Snow White</em> (1937), and <em>The Wizard of Oz</em> (1939).</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Ten-cent <strong>comics</strong> also thrilled young readers at newsstands. In 1938, two Jewish teenagers in Cleveland launched <em>Superman</em> inside <em>Action Comics</em>, fighting greedy bosses and corrupt landlords for ordinary folk. Soon <em>Batman</em> and <em>Captain America</em> joined him.</p>",
           "level_4": "Even at the height of hardship, eighty-five million Americans visited cinema halls weekly for twenty-five cents to forget worries in musicals, gangster tales, and Snow White, while comics introduced Depression-fighting heroes like Superman in 1938.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l08_b1_1930s_swing_or_cinema.jpg",
@@ -9435,11 +9442,11 @@ window.UNIT_DATA = {
           "theme_heading": "Radio, Jazz & Swing Music Across America",
           "act_title": "Stage 2: Radio, Jazz & Swing Music Across America — How did radio, jazz, and swing music shape everyday 1930s life?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> For families unable to spare cinema change, <strong>radio</strong> offered nightly entertainment at zero ongoing cost. By 1939, eighty-two per cent of US households owned a wireless set. Families tuned in for daytime soap operas, live baseball games, and Orson Welles’s 1938 drama <em>The War of the Worlds</em>, which briefly convinced listeners that Martians had invaded New Jersey.",
-            "<span class=\"para-ref\">[2.2]</span> Radio also propelled <strong>jazz</strong> and energetic <strong>swing music</strong> into America’s biggest youth craze. Big bands led by Duke Ellington, Count Basie, Ella Fitzgerald, and Benny Goodman packed dancehalls nationwide. Courageously, Goodman’s quartet put Black and white musicians together onstage, while WPA arts projects funded free public concerts and theatre."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> For homes unable to spare cinema quarters, <strong>radio</strong> gave nightly escape free after buying a set. By 1939, over eighty per cent of US homes owned a radio. Families tuned in for daytime soaps, live baseball, and Orson Welles’s 1938 drama <em>The War of the Worlds</em>, which briefly made panic spread over fake Martian landings in New Jersey.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Wireless broadcasts also made <strong>jazz</strong> and lively <strong>swing music</strong> the biggest youth craze. Big bands under Duke Ellington, Count Basie, Ella Fitzgerald, and Benny Goodman packed dance halls. Boldly, Goodman hired Black and white players together onstage, while WPA projects paid for free local concerts and plays.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> For families unable to spare cinema change, <strong>radio</strong> offered nightly entertainment at zero ongoing cost. By 1939, eighty-two per cent of US households owned a wireless set. Families tuned in for daytime soap operas, live baseball games, and Orson Welles’s 1938 drama <em>The War of the Worlds</em>, which briefly convinced listeners that Martians had invaded New Jersey.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Radio also propelled <strong>jazz</strong> and energetic <strong>swing music</strong> into America’s biggest youth craze. Big bands led by Duke Ellington, Count Basie, Ella Fitzgerald, and Benny Goodman packed dancehalls nationwide. Courageously, Goodman’s quartet put Black and white musicians together onstage, while WPA arts projects funded free public concerts and theatre.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> For families unable to spare cinema change, <strong>radio</strong> offered nightly entertainment at zero ongoing cost. By 1939, eighty-two per cent of US households owned a wireless set. Families tuned in for daytime soap operas, live baseball games, and Orson Welles’s 1938 drama <em>The War of the Worlds</em>, which briefly convinced listeners that Martians had invaded New Jersey.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Radio also propelled <strong>jazz</strong> and energetic <strong>swing music</strong> into America’s biggest youth craze. Big bands led by Duke Ellington, Count Basie, Ella Fitzgerald, and Benny Goodman packed dancehalls nationwide. Courageously, Goodman’s quartet put Black and white musicians together onstage, while WPA arts projects funded free public concerts and theatre.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> For homes unable to spare cinema quarters, <strong>radio</strong> gave nightly escape free after buying a set. By 1939, over eighty per cent of US homes owned a radio. Families tuned in for daytime soaps, live baseball, and Orson Welles’s 1938 drama <em>The War of the Worlds</em>, which briefly made panic spread over fake Martian landings in New Jersey.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Wireless broadcasts also made <strong>jazz</strong> and lively <strong>swing music</strong> the biggest youth craze. Big bands under Duke Ellington, Count Basie, Ella Fitzgerald, and Benny Goodman packed dance halls. Boldly, Goodman hired Black and white players together onstage, while WPA projects paid for free local concerts and plays.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> For homes unable to spare cinema quarters, <strong>radio</strong> gave nightly escape free after buying a set. By 1939, over eighty per cent of US homes owned a radio. Families tuned in for daytime soaps, live baseball, and Orson Welles’s 1938 drama <em>The War of the Worlds</em>, which briefly made panic spread over fake Martian landings in New Jersey.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Wireless broadcasts also made <strong>jazz</strong> and lively <strong>swing music</strong> the biggest youth craze. Big bands under Duke Ellington, Count Basie, Ella Fitzgerald, and Benny Goodman packed dance halls. Boldly, Goodman hired Black and white players together onstage, while WPA projects paid for free local concerts and plays.</p>",
           "level_4": "By 1939, over eighty per cent of families owned a radio for free soap operas, comedies, and FDR’s chats, while energetic jazz and swing music led by Duke Ellington, Count Basie, and Benny Goodman filled dancehalls nationwide.",
           "isReversed": true,
           "concept_widget": {
@@ -9470,7 +9477,7 @@ window.UNIT_DATA = {
             "eyebrow": "1930s Culture",
             "title": "Four Pillars of 1930s Escapism & Federal Arts",
             "placement": "stage",
-            "prose_hash": "fb40edf2ca68"
+            "prose_hash": "8149f41611ce"
           }
         },
         {
@@ -9481,11 +9488,11 @@ window.UNIT_DATA = {
           "theme_heading": "Lend-Lease, Wartime Production & Economic Recovery",
           "act_title": "Stage 3: Lend-Lease, Wartime Production & Economic Recovery — How did Lend-Lease and the Second World War finally deliver economic recovery?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> What the New Deal could only ease, the <strong>Second World War</strong> finally cured. As Nazi Germany conquered Europe, Congress replaced isolationism with the March 1941 <strong>Lend-Lease</strong> Act, turning America into the \"Arsenal of Democracy\". Washington sent fifty billion dollars of tanks, planes, steel, and food to Britain and Russia, flooding depressed US towns with factory orders.",
-            "<span class=\"para-ref\">[3.2]</span> Japan’s December 1941 attack on Pearl Harbor put America into full combat mobilisation. Detroit car plants switched overnight to tanks and B-24 bombers, while Henry Kaiser’s shipyards welded cargo \"Liberty ships\" in days. Colossal <strong>wartime production</strong> created seventeen million civilian jobs and doubled wages. Unemployment plunged from 14.6 per cent in 1940 to 1.2 per cent in 1944, delivering full <strong>economic recovery</strong>."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> What the New Deal only eased, the <strong>Second World War</strong> cured fast. As Nazi forces took Europe, Congress dropped isolationism with the March 1941 <strong>Lend-Lease</strong> Act, making America the \"Arsenal of Democracy\". Washington sent fifty billion dollars of tanks, planes, steel, and food to Britain and Russia, flooding US towns with urgent factory orders.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Japan’s December 1941 attack on Pearl Harbor put US industry on total war footing. Detroit car plants switched to tanks and bombers, while Henry Kaiser’s yards welded cargo \"Liberty ships\" in days. Huge <strong>wartime production</strong> created seventeen million civilian jobs and doubled pay, dropping joblessness from 14.6 per cent in 1940 to 1.2 per cent in 1944, achieving full <strong>economic recovery</strong>.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> What the New Deal could only ease, the <strong>Second World War</strong> finally cured. As Nazi Germany conquered Europe, Congress replaced isolationism with the March 1941 <strong>Lend-Lease</strong> Act, turning America into the \"Arsenal of Democracy\". Washington sent fifty billion dollars of tanks, planes, steel, and food to Britain and Russia, flooding depressed US towns with factory orders.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Japan’s December 1941 attack on Pearl Harbor put America into full combat mobilisation. Detroit car plants switched overnight to tanks and B-24 bombers, while Henry Kaiser’s shipyards welded cargo \"Liberty ships\" in days. Colossal <strong>wartime production</strong> created seventeen million civilian jobs and doubled wages. Unemployment plunged from 14.6 per cent in 1940 to 1.2 per cent in 1944, delivering full <strong>economic recovery</strong>.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> What the New Deal could only ease, the <strong>Second World War</strong> finally cured. As Nazi Germany conquered Europe, Congress replaced isolationism with the March 1941 <strong>Lend-Lease</strong> Act, turning America into the \"Arsenal of Democracy\". Washington sent fifty billion dollars of tanks, planes, steel, and food to Britain and Russia, flooding depressed US towns with factory orders.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Japan’s December 1941 attack on Pearl Harbor put America into full combat mobilisation. Detroit car plants switched overnight to tanks and B-24 bombers, while Henry Kaiser’s shipyards welded cargo \"Liberty ships\" in days. Colossal <strong>wartime production</strong> created seventeen million civilian jobs and doubled wages. Unemployment plunged from 14.6 per cent in 1940 to 1.2 per cent in 1944, delivering full <strong>economic recovery</strong>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> What the New Deal only eased, the <strong>Second World War</strong> cured fast. As Nazi forces took Europe, Congress dropped isolationism with the March 1941 <strong>Lend-Lease</strong> Act, making America the \"Arsenal of Democracy\". Washington sent fifty billion dollars of tanks, planes, steel, and food to Britain and Russia, flooding US towns with urgent factory orders.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Japan’s December 1941 attack on Pearl Harbor put US industry on total war footing. Detroit car plants switched to tanks and bombers, while Henry Kaiser’s yards welded cargo \"Liberty ships\" in days. Huge <strong>wartime production</strong> created seventeen million civilian jobs and doubled pay, dropping joblessness from 14.6 per cent in 1940 to 1.2 per cent in 1944, achieving full <strong>economic recovery</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> What the New Deal only eased, the <strong>Second World War</strong> cured fast. As Nazi forces took Europe, Congress dropped isolationism with the March 1941 <strong>Lend-Lease</strong> Act, making America the \"Arsenal of Democracy\". Washington sent fifty billion dollars of tanks, planes, steel, and food to Britain and Russia, flooding US towns with urgent factory orders.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Japan’s December 1941 attack on Pearl Harbor put US industry on total war footing. Detroit car plants switched to tanks and bombers, while Henry Kaiser’s yards welded cargo \"Liberty ships\" in days. Huge <strong>wartime production</strong> created seventeen million civilian jobs and doubled pay, dropping joblessness from 14.6 per cent in 1940 to 1.2 per cent in 1944, achieving full <strong>economic recovery</strong>.</p>",
           "level_4": "Once war broke out in Europe, the 1941 Lend-Lease Act sent $50 billion in ships, tanks, and food to Britain and Russia; after Pearl Harbor in December 1941, colossal wartime production created seventeen million new jobs and ended unemployment.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l08_b3_willow_run_bombers.jpg",
@@ -9500,11 +9507,11 @@ window.UNIT_DATA = {
           "theme_heading": "Opportunities & Limits for Women on the Home Front",
           "act_title": "Stage 4: Opportunities & Limits for Women on the Home Front — What new wartime jobs and tensions shaped women’s lives?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> With twelve million men called into uniform, wartime factories opened fresh <strong>opportunities</strong> for <strong>women</strong> as never before. Over six million women entered paid work between 1941 and 1945, lifting total female employment to nineteen million. Celebrated in posters as \"Rosie the Riveter\", women welded bomber wings, ran cranes, drove trams, and filled three hundred and fifty thousand non-combat military posts.",
-            "<span class=\"para-ref\">[4.2]</span> Yet wartime gains came wrapped in sharp tensions. Employers paid women roughly sixty per cent of male hourly rates for identical factory tasks, and scarce nurseries left mothers working gruelling double shifts. Once soldiers returned in 1945, plants dismissed female welders first and urged wives back home. Still, three-quarters of female war workers surveyed wished to keep their jobs."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> With twelve million men called to fight, war plants opened vast new <strong>opportunities</strong> for <strong>women</strong>. Over six million females took paid jobs from 1941 to 1945, lifting total female workers to nineteen million. Praised in posters as \"Rosie the Riveter\", women welded bomber wings, ran cranes, drove trams, and filled 350,000 non-combat military posts.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Yet wartime shifts brought sharp tensions for women. Most bosses paid female welders roughly sixty per cent of male hourly wages for identical shifts, and scarce nurseries left mothers exhausted. When soldiers returned in 1945, plants sacked women first to restore male jobs, even though three in four female war workers wanted to stay on.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> With twelve million men called into uniform, wartime factories opened fresh <strong>opportunities</strong> for <strong>women</strong> as never before. Over six million women entered paid work between 1941 and 1945, lifting total female employment to nineteen million. Celebrated in posters as \"Rosie the Riveter\", women welded bomber wings, ran cranes, drove trams, and filled three hundred and fifty thousand non-combat military posts.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Yet wartime gains came wrapped in sharp tensions. Employers paid women roughly sixty per cent of male hourly rates for identical factory tasks, and scarce nurseries left mothers working gruelling double shifts. Once soldiers returned in 1945, plants dismissed female welders first and urged wives back home. Still, three-quarters of female war workers surveyed wished to keep their jobs.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> With twelve million men called into uniform, wartime factories opened fresh <strong>opportunities</strong> for <strong>women</strong> as never before. Over six million women entered paid work between 1941 and 1945, lifting total female employment to nineteen million. Celebrated in posters as \"Rosie the Riveter\", women welded bomber wings, ran cranes, drove trams, and filled three hundred and fifty thousand non-combat military posts.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Yet wartime gains came wrapped in sharp tensions. Employers paid women roughly sixty per cent of male hourly rates for identical factory tasks, and scarce nurseries left mothers working gruelling double shifts. Once soldiers returned in 1945, plants dismissed female welders first and urged wives back home. Still, three-quarters of female war workers surveyed wished to keep their jobs.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> With twelve million men called to fight, war plants opened vast new <strong>opportunities</strong> for <strong>women</strong>. Over six million females took paid jobs from 1941 to 1945, lifting total female workers to nineteen million. Praised in posters as \"Rosie the Riveter\", women welded bomber wings, ran cranes, drove trams, and filled 350,000 non-combat military posts.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Yet wartime shifts brought sharp tensions for women. Most bosses paid female welders roughly sixty per cent of male hourly wages for identical shifts, and scarce nurseries left mothers exhausted. When soldiers returned in 1945, plants sacked women first to restore male jobs, even though three in four female war workers wanted to stay on.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> With twelve million men called to fight, war plants opened vast new <strong>opportunities</strong> for <strong>women</strong>. Over six million females took paid jobs from 1941 to 1945, lifting total female workers to nineteen million. Praised in posters as \"Rosie the Riveter\", women welded bomber wings, ran cranes, drove trams, and filled 350,000 non-combat military posts.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Yet wartime shifts brought sharp tensions for women. Most bosses paid female welders roughly sixty per cent of male hourly wages for identical shifts, and scarce nurseries left mothers exhausted. When soldiers returned in 1945, plants sacked women first to restore male jobs, even though three in four female war workers wanted to stay on.</p>",
           "level_4": "Six million women entered the workforce during the war as \"Rosie the Riveter\" welders, crane operators, and three hundred fifty thousand armed-service auxiliaries, gaining confidence and pay; however, women earned roughly 60% of male wages and millions were dismissed in 1945.",
           "isReversed": true,
           "concept_widget": {
@@ -9543,7 +9550,7 @@ window.UNIT_DATA = {
                 "value_label": "6 million+"
               }
             ],
-            "prose_hash": "beb1f21095ee"
+            "prose_hash": "2fa3b84fd7db"
           }
         },
         {
@@ -9554,11 +9561,11 @@ window.UNIT_DATA = {
           "theme_heading": "African Americans, the ‘Double V’ Campaign & Wartime Tensions",
           "act_title": "Stage 5: African Americans, the ‘Double V’ Campaign & Wartime Tensions — How did the ‘Double V’ campaign expose wartime gains and racism?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> For <strong>African Americans</strong>, fighting Nazi racism exposed bitter hypocrisy at home. In 1941, union leader A. Philip Randolph threatened a hundred-thousand-strong Black march on Washington unless defence plants dropped racial bans. Roosevelt signed Executive Order 8802 barring discrimination in war industries. Over a million Black southerners moved north and west for shipyard jobs, while NAACP membership surged to half a million.",
-            "<span class=\"para-ref\">[5.2]</span> Meanwhile, one million Black men and women served in segregated armed units, including the heroic Tuskegee Airmen fighter pilots. Launching the <strong>Double V</strong> campaign in 1942, the <em>Pittsburgh Courier</em> demanded victory over fascism abroad and racism at home. Tensions boiled over too: housing rivalry sparked deadly 1943 Detroit race riots killing thirty-four people, hardening Black veterans’ resolve against Jim Crow."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> For <strong>African Americans</strong>, fighting Nazi racism exposed bitter injustice at home. In 1941, union leader A. Philip Randolph threatened a hundred-thousand-strong Black march on Washington unless war plants dropped race bans. FDR signed Executive Order 8802 barring defence bias. Over a million Black southerners moved north and west for shipyard pay, while NAACP rolls reached half a million.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> One million Black men and women served in segregated units, including the brave Tuskegee Airmen fighter squadrons. Launching the <strong>Double V</strong> campaign in 1942, the <em>Pittsburgh Courier</em> urged victory over fascism abroad and racism at home. Yet housing rows sparked 1943 Detroit race riots killing thirty-four people, hardening Black veterans against Jim Crow.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> For <strong>African Americans</strong>, fighting Nazi racism exposed bitter hypocrisy at home. In 1941, union leader A. Philip Randolph threatened a hundred-thousand-strong Black march on Washington unless defence plants dropped racial bans. Roosevelt signed Executive Order 8802 barring discrimination in war industries. Over a million Black southerners moved north and west for shipyard jobs, while NAACP membership surged to half a million.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, one million Black men and women served in segregated armed units, including the heroic Tuskegee Airmen fighter pilots. Launching the <strong>Double V</strong> campaign in 1942, the <em>Pittsburgh Courier</em> demanded victory over fascism abroad and racism at home. Tensions boiled over too: housing rivalry sparked deadly 1943 Detroit race riots killing thirty-four people, hardening Black veterans’ resolve against Jim Crow.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> For <strong>African Americans</strong>, fighting Nazi racism exposed bitter hypocrisy at home. In 1941, union leader A. Philip Randolph threatened a hundred-thousand-strong Black march on Washington unless defence plants dropped racial bans. Roosevelt signed Executive Order 8802 barring discrimination in war industries. Over a million Black southerners moved north and west for shipyard jobs, while NAACP membership surged to half a million.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, one million Black men and women served in segregated armed units, including the heroic Tuskegee Airmen fighter pilots. Launching the <strong>Double V</strong> campaign in 1942, the <em>Pittsburgh Courier</em> demanded victory over fascism abroad and racism at home. Tensions boiled over too: housing rivalry sparked deadly 1943 Detroit race riots killing thirty-four people, hardening Black veterans’ resolve against Jim Crow.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> For <strong>African Americans</strong>, fighting Nazi racism exposed bitter injustice at home. In 1941, union leader A. Philip Randolph threatened a hundred-thousand-strong Black march on Washington unless war plants dropped race bans. FDR signed Executive Order 8802 barring defence bias. Over a million Black southerners moved north and west for shipyard pay, while NAACP rolls reached half a million.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> One million Black men and women served in segregated units, including the brave Tuskegee Airmen fighter squadrons. Launching the <strong>Double V</strong> campaign in 1942, the <em>Pittsburgh Courier</em> urged victory over fascism abroad and racism at home. Yet housing rows sparked 1943 Detroit race riots killing thirty-four people, hardening Black veterans against Jim Crow.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> For <strong>African Americans</strong>, fighting Nazi racism exposed bitter injustice at home. In 1941, union leader A. Philip Randolph threatened a hundred-thousand-strong Black march on Washington unless war plants dropped race bans. FDR signed Executive Order 8802 barring defence bias. Over a million Black southerners moved north and west for shipyard pay, while NAACP rolls reached half a million.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> One million Black men and women served in segregated units, including the brave Tuskegee Airmen fighter squadrons. Launching the <strong>Double V</strong> campaign in 1942, the <em>Pittsburgh Courier</em> urged victory over fascism abroad and racism at home. Yet housing rows sparked 1943 Detroit race riots killing thirty-four people, hardening Black veterans against Jim Crow.</p>",
           "level_4": "A. Philip Randolph forced FDR’s 1941 ban on defence-industry discrimination, over a million Black Americans entered war work or forces like the Tuskegee Airmen, yet segregated units and the 1943 Detroit riot sparked the \"Double V\" movement.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l08_b4_tuskegee_airmen.jpg",
@@ -9581,7 +9588,7 @@ window.UNIT_DATA = {
           "trigger": "Cheap twenty-five-cent cinema tickets and ten-cent Superman comics offered colourful escape from Depression gloom.",
           "desc": "popular culture • escapism • cinema • comics",
           "connective": "Lifted spirits across hard-hit towns while giving millions shared heroes, humour, and fantasy worlds.",
-          "prose_hash": "fd3924544d"
+          "prose_hash": "d590fb8bcc"
         },
         {
           "stage": 2,
@@ -9597,7 +9604,7 @@ window.UNIT_DATA = {
           "trigger": "Free evening radio comedy and infectious big-band swing music united households in small towns and cities.",
           "desc": "jazz • swing music • radio • popular culture",
           "connective": "Created shared national entertainment free of charge while giving Black and white bandleaders unprecedented fame.",
-          "prose_hash": "fb40edf2ca"
+          "prose_hash": "8149f41611"
         },
         {
           "stage": 3,
@@ -9613,7 +9620,7 @@ window.UNIT_DATA = {
           "trigger": "Supplying Britain under Lend-Lease and then fighting Axis powers after Pearl Harbor ended unemployment completely.",
           "desc": "Second World War • Lend-Lease • economic recovery • wartime production",
           "connective": "Replaced the lingering 1930s slump with booming full employment, tripled factories, and massive farm exports.",
-          "prose_hash": "1cd973810f"
+          "prose_hash": "2b7ea78b4b"
         },
         {
           "stage": 4,
@@ -9629,7 +9636,7 @@ window.UNIT_DATA = {
           "trigger": "Millions of men marching overseas pulled six million women into shipyards, aircraft plants, and clerical roles.",
           "desc": "women • wartime production • Rosie the Riveter • pay gaps",
           "connective": "Proved women could master heavy industrial work, even though pay lagged behind men and post-war layoffs pushed many back home.",
-          "prose_hash": "beb1f21095"
+          "prose_hash": "2fa3b84fd7"
         },
         {
           "stage": 5,
@@ -9645,7 +9652,7 @@ window.UNIT_DATA = {
           "trigger": "Threatening a mass march forced FDR to ban defence-plant job bias while Black troops fought fascism abroad and Jim Crow at home.",
           "desc": "African Americans • Double V • A. Philip Randolph • Tuskegee Airmen",
           "connective": "Turned wartime hypocrisy over segregation into an organised civil rights campaign ready to challenge post-war America.",
-          "prose_hash": "8f399c2956"
+          "prose_hash": "fa6d9a5c9a"
         }
       ],
       "causal_domino_spine": {
@@ -9664,7 +9671,7 @@ window.UNIT_DATA = {
             "connective": "Lifted spirits across hard-hit towns while giving millions shared heroes, humour, and fantasy worlds.",
             "questionHeading": "Why did cinema and comics flourish as 1930s escapism during the Great Depression?",
             "question": "Why did cinema and comics flourish as 1930s escapism during the Great Depression?",
-            "prose_hash": "fd3924544d"
+            "prose_hash": "d590fb8bcc"
           },
           {
             "step": 2,
@@ -9678,7 +9685,7 @@ window.UNIT_DATA = {
             "connective": "Created shared national entertainment free of charge while giving Black and white bandleaders unprecedented fame.",
             "questionHeading": "How did radio, jazz, and swing music shape everyday 1930s life?",
             "question": "How did radio, jazz, and swing music shape everyday 1930s life?",
-            "prose_hash": "fb40edf2ca"
+            "prose_hash": "8149f41611"
           },
           {
             "step": 3,
@@ -9692,7 +9699,7 @@ window.UNIT_DATA = {
             "connective": "Replaced the lingering 1930s slump with booming full employment, tripled factories, and massive farm exports.",
             "questionHeading": "How did Lend-Lease and the Second World War finally deliver economic recovery?",
             "question": "How did Lend-Lease and the Second World War finally deliver economic recovery?",
-            "prose_hash": "1cd973810f"
+            "prose_hash": "2b7ea78b4b"
           },
           {
             "step": 4,
@@ -9706,7 +9713,7 @@ window.UNIT_DATA = {
             "connective": "Proved women could master heavy industrial work, even though pay lagged behind men and post-war layoffs pushed many back home.",
             "questionHeading": "What new wartime jobs and tensions shaped women’s lives?",
             "question": "What new wartime jobs and tensions shaped women’s lives?",
-            "prose_hash": "beb1f21095"
+            "prose_hash": "2fa3b84fd7"
           },
           {
             "step": 5,
@@ -9720,7 +9727,7 @@ window.UNIT_DATA = {
             "connective": "Turned wartime hypocrisy over segregation into an organised civil rights campaign ready to challenge post-war America.",
             "questionHeading": "How did the ‘Double V’ campaign expose wartime gains and racism?",
             "question": "How did the ‘Double V’ campaign expose wartime gains and racism?",
-            "prose_hash": "8f399c2956"
+            "prose_hash": "fa6d9a5c9a"
           }
         ]
       },
@@ -9909,7 +9916,7 @@ window.UNIT_DATA = {
             "stage": 3,
             "tier": "schema",
             "question": "Why did Roosevelt’s 1937 plan to reshape the Supreme Court damage his standing despite his 1936 landslide?",
-            "answer": "Both Republicans and moderate Democrats rejected adding extra justices as threatening constitutional checks",
+            "answer": "Both Republicans and moderate Democrats blocked court-packing to protect checks on power",
             "explanation": "Even after winning 46 states, FDR’s \"court-packing\" plan alarmed Congress allies as meddling with constitutional checks and split his Democratic coalition."
           }
         ]
@@ -10030,13 +10037,13 @@ window.UNIT_DATA = {
           "q": "How did WPA arts projects support culture during the Great Depression?",
           "question": "How did WPA arts projects support culture during the Great Depression?",
           "options": [
-            "Funded free public concerts and theatre",
+            "WPA projects paid for free local concerts and plays",
             "Shut down Broadway theatres",
             "Taxed every comic book heavily",
             "Bought every Hollywood studio"
           ],
-          "a": "Funded free public concerts and theatre",
-          "answer": "Funded free public concerts and theatre",
+          "a": "WPA projects paid for free local concerts and plays",
+          "answer": "WPA projects paid for free local concerts and plays",
           "explanation": "Federal arts projects kept performers employed and brought free shows to towns."
         },
         {
@@ -10154,13 +10161,13 @@ window.UNIT_DATA = {
           "q": "What happened to many female shipyard and factory workers when soldiers came home in 1945?",
           "question": "What happened to many female shipyard and factory workers when soldiers came home in 1945?",
           "options": [
-            "Employers laid off women first to restore male jobs, though 75% wanted to keep working",
+            "Plants sacked women first to restore male jobs though three in four wanted to stay",
             "Every woman kept her welder post forever",
             "Congress banned women from voting",
             "Equal pay became mandatory nationwide in 1945"
           ],
-          "a": "Employers laid off women first to restore male jobs, though 75% wanted to keep working",
-          "answer": "Employers laid off women first to restore male jobs, though 75% wanted to keep working",
+          "a": "Plants sacked women first to restore male jobs though three in four wanted to stay",
+          "answer": "Plants sacked women first to restore male jobs though three in four wanted to stay",
           "explanation": "Post-war domestic pressure pushed women out of heavy industry, though work expectations shifted permanently."
         },
         {
@@ -10610,7 +10617,8 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "narrative_audio_pending": true
     },
     {
       "id": "aqa_america_opportunity_l09",
@@ -10655,11 +10663,11 @@ window.UNIT_DATA = {
           "theme_heading": "The Post-War Economic Boom & Consumer Society",
           "act_title": "Stage 1: The Post-War Economic Boom & Consumer Society — What fuelled America’s post-war economic boom and new consumer society?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> Unlike war-battered Europe, the United States emerged from 1945 richer than ever. Households held one hundred and forty billion dollars in unspent wartime savings. Congress also passed the 1944 GI Bill, paying college tuition and cheap mortgages for nearly eight million veterans. Together, this spending launched a booming <strong>post-war economic boom</strong> that doubled average incomes by 1960.",
-            "<span class=\"para-ref\">[1.2]</span> Rapidly, America became the world’s premier <strong>consumer society</strong>. Families stocked brightly lit supermarkets for frozen dinners and drove sixty million chrome-trimmed cars along new highways. Nearly ninety per cent of homes owned television sets by 1960. Still, affluence bypassed roughly one in four Americans, heavily concentrated on neglected farms and inner cities."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Unlike war-torn Europe, America left 1945 richer than ever before. Families held $140 billion in unspent war savings. Congress also passed the 1944 GI Bill, paying college fees and cheap home loans for nearly eight million veterans. Together, spending ignited a huge <strong>post-war economic boom</strong> that doubled average incomes by 1960.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> America became the world’s first mass <strong>consumer society</strong>. Families wheeled trolleys down bright food halls for frozen dinners and drove sixty million chrome cars on sleek highways. Nearly ninety per cent of homes had television by 1960. Still, affluence bypassed one in four citizens, mostly on neglected farms and inner-city blocks.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Unlike war-battered Europe, the United States emerged from 1945 richer than ever. Households held one hundred and forty billion dollars in unspent wartime savings. Congress also passed the 1944 GI Bill, paying college tuition and cheap mortgages for nearly eight million veterans. Together, this spending launched a booming <strong>post-war economic boom</strong> that doubled average incomes by 1960.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Rapidly, America became the world’s premier <strong>consumer society</strong>. Families stocked brightly lit supermarkets for frozen dinners and drove sixty million chrome-trimmed cars along new highways. Nearly ninety per cent of homes owned television sets by 1960. Still, affluence bypassed roughly one in four Americans, heavily concentrated on neglected farms and inner cities.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Unlike war-battered Europe, the United States emerged from 1945 richer than ever. Households held one hundred and forty billion dollars in unspent wartime savings. Congress also passed the 1944 GI Bill, paying college tuition and cheap mortgages for nearly eight million veterans. Together, this spending launched a booming <strong>post-war economic boom</strong> that doubled average incomes by 1960.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Rapidly, America became the world’s premier <strong>consumer society</strong>. Families stocked brightly lit supermarkets for frozen dinners and drove sixty million chrome-trimmed cars along new highways. Nearly ninety per cent of homes owned television sets by 1960. Still, affluence bypassed roughly one in four Americans, heavily concentrated on neglected farms and inner cities.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Unlike war-torn Europe, America left 1945 richer than ever before. Families held $140 billion in unspent war savings. Congress also passed the 1944 GI Bill, paying college fees and cheap home loans for nearly eight million veterans. Together, spending ignited a huge <strong>post-war economic boom</strong> that doubled average incomes by 1960.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> America became the world’s first mass <strong>consumer society</strong>. Families wheeled trolleys down bright food halls for frozen dinners and drove sixty million chrome cars on sleek highways. Nearly ninety per cent of homes had television by 1960. Still, affluence bypassed one in four citizens, mostly on neglected farms and inner-city blocks.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Unlike war-torn Europe, America left 1945 richer than ever before. Families held $140 billion in unspent war savings. Congress also passed the 1944 GI Bill, paying college fees and cheap home loans for nearly eight million veterans. Together, spending ignited a huge <strong>post-war economic boom</strong> that doubled average incomes by 1960.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> America became the world’s first mass <strong>consumer society</strong>. Families wheeled trolleys down bright food halls for frozen dinners and drove sixty million chrome cars on sleek highways. Nearly ninety per cent of homes had television by 1960. Still, affluence bypassed one in four citizens, mostly on neglected farms and inner-city blocks.</p>",
           "level_4": "Backed by $140 billion in wartime savings and the 1944 GI Bill’s college and mortgage loans, Americans drove a post-war economic boom and consumer society—buying sixty million cars and putting television sets in nearly ninety per cent of homes by 1960.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l09_b1_1950s_supermarket.jpg",
@@ -10674,11 +10682,11 @@ window.UNIT_DATA = {
           "theme_heading": "Suburbs, Levittown & the ‘American Dream’",
           "act_title": "Stage 2: Suburbs, Levittown & the ‘American Dream’ — How did Levittown suburbs show both prosperity and inequality?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Home ownership moved from luxury to expectation inside booming new <strong>suburbs</strong>. Borrowing Henry Ford’s assembly-line logic, builder William Levitt divided construction on New York’s Long Island into twenty-seven timed steps, finishing thirty houses a day. His flagship estate, <strong>Levittown</strong>, expanded to seventeen thousand four hundred identical Cape Cod homes priced at eight thousand dollars—with washing machines and manicured lawns included.",
-            "<span class=\"para-ref\">[2.2]</span> To white office clerks and factory veterans, this quiet neighbourhood embodied the <strong>American Dream</strong>: family safety, two cars, and good suburban schools. Yet federal mortgage rules reinforced residential segregation. Levittown deeds barred sales to Black families until the late 1960s, leaving millions of African American veterans excluded from suburban wealth and confined to neglected city districts."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Owning a detached house moved from dream to norm inside new <strong>suburbs</strong>. Copying Henry Ford’s assembly lines, builder William Levitt broke home-building on Long Island into twenty-seven timed steps, finishing thirty houses a day. His flagship town, <strong>Levittown</strong>, held 17,400 identical homes sold for eight thousand dollars with washers and neat lawns.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> To white clerks and veterans, this quiet street meant the <strong>American Dream</strong>: safe lawns, two cars, and good schools. Yet federal loan rules locked racial bars in place. Levittown deeds banned Black buyers until the late 1960s, keeping millions of Black veterans shut out of rising suburban home wealth and stuck in poorer urban blocks.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Home ownership moved from luxury to expectation inside booming new <strong>suburbs</strong>. Borrowing Henry Ford’s assembly-line logic, builder William Levitt divided construction on New York’s Long Island into twenty-seven timed steps, finishing thirty houses a day. His flagship estate, <strong>Levittown</strong>, expanded to seventeen thousand four hundred identical Cape Cod homes priced at eight thousand dollars—with washing machines and manicured lawns included.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> To white office clerks and factory veterans, this quiet neighbourhood embodied the <strong>American Dream</strong>: family safety, two cars, and good suburban schools. Yet federal mortgage rules reinforced residential segregation. Levittown deeds barred sales to Black families until the late 1960s, leaving millions of African American veterans excluded from suburban wealth and confined to neglected city districts.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Home ownership moved from luxury to expectation inside booming new <strong>suburbs</strong>. Borrowing Henry Ford’s assembly-line logic, builder William Levitt divided construction on New York’s Long Island into twenty-seven timed steps, finishing thirty houses a day. His flagship estate, <strong>Levittown</strong>, expanded to seventeen thousand four hundred identical Cape Cod homes priced at eight thousand dollars—with washing machines and manicured lawns included.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> To white office clerks and factory veterans, this quiet neighbourhood embodied the <strong>American Dream</strong>: family safety, two cars, and good suburban schools. Yet federal mortgage rules reinforced residential segregation. Levittown deeds barred sales to Black families until the late 1960s, leaving millions of African American veterans excluded from suburban wealth and confined to neglected city districts.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Owning a detached house moved from dream to norm inside new <strong>suburbs</strong>. Copying Henry Ford’s assembly lines, builder William Levitt broke home-building on Long Island into twenty-seven timed steps, finishing thirty houses a day. His flagship town, <strong>Levittown</strong>, held 17,400 identical homes sold for eight thousand dollars with washers and neat lawns.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> To white clerks and veterans, this quiet street meant the <strong>American Dream</strong>: safe lawns, two cars, and good schools. Yet federal loan rules locked racial bars in place. Levittown deeds banned Black buyers until the late 1960s, keeping millions of Black veterans shut out of rising suburban home wealth and stuck in poorer urban blocks.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Owning a detached house moved from dream to norm inside new <strong>suburbs</strong>. Copying Henry Ford’s assembly lines, builder William Levitt broke home-building on Long Island into twenty-seven timed steps, finishing thirty houses a day. His flagship town, <strong>Levittown</strong>, held 17,400 identical homes sold for eight thousand dollars with washers and neat lawns.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> To white clerks and veterans, this quiet street meant the <strong>American Dream</strong>: safe lawns, two cars, and good schools. Yet federal loan rules locked racial bars in place. Levittown deeds banned Black buyers until the late 1960s, keeping millions of Black veterans shut out of rising suburban home wealth and stuck in poorer urban blocks.</p>",
           "level_4": "Builder William Levitt used assembly-line methods to construct seventeen thousand affordable homes in Levittown, embodying the ‘American Dream’ of a house, lawn, and car—yet strict \"whites-only\" covenants excluded Black veterans from buying.",
           "isReversed": true,
           "image": "/images/aqa_america_opportunity/l09_ex_suburban_car_1950s.jpg",
@@ -10693,11 +10701,11 @@ window.UNIT_DATA = {
           "theme_heading": "Teenage Culture, Rock ’n’ Roll & Generational Tension",
           "act_title": "Stage 3: Teenage Culture, Rock ’n’ Roll & Generational Tension — Why did 1950s teenage culture excite youth yet alarm parents?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> Prosperity also invented modern <strong>teenage culture</strong>. Because fewer fifteen-year-olds needed full-time jobs to support parents, more teenagers stayed in high school until eighteen and held around ten billion dollars a year in combined pocket money. Equipped with transistor radios and family cars, youths gathered at milk bars, bowling alleys, and drive-in cinemas away from adult supervision.",
-            "<span class=\"para-ref\">[3.2]</span> Nothing divided generations more sharply than rock ’n’ roll music. Blending Black rhythm and blues with country guitar, African American innovators like Chuck Berry and Little Richard—alongside white superstar Elvis Presley—electrified white and Black teenagers alike. While films like James Dean’s <em>Rebel Without a Cause</em> (1955) mirrored teenage angst, shocked pastors and parents condemned the dancing as immoral and feared rising youth crime."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Wealth also forged modern <strong>teenage culture</strong>. Because teens no longer quit school at fifteen to support parents, more stayed in high school until eighteen and held $10 billion a year in pocket money. With pocket radios and family cars, youths met at milk bars, bowling lanes, and drive-in cinemas away from strict adults.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Nothing split ages sharper than rock ’n’ roll. Blending Black rhythm and blues with country guitar, Black pioneers like Chuck Berry and Little Richard, beside white star Elvis Presley, thrilled mixed youth crowds. While James Dean’s 1955 film <em>Rebel Without a Cause</em> spoke to teen angst, pastors and parents feared loud music bred youth crime.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Prosperity also invented modern <strong>teenage culture</strong>. Because fewer fifteen-year-olds needed full-time jobs to support parents, more teenagers stayed in high school until eighteen and held around ten billion dollars a year in combined pocket money. Equipped with transistor radios and family cars, youths gathered at milk bars, bowling alleys, and drive-in cinemas away from adult supervision.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Nothing divided generations more sharply than rock ’n’ roll music. Blending Black rhythm and blues with country guitar, African American innovators like Chuck Berry and Little Richard—alongside white superstar Elvis Presley—electrified white and Black teenagers alike. While films like James Dean’s <em>Rebel Without a Cause</em> (1955) mirrored teenage angst, shocked pastors and parents condemned the dancing as immoral and feared rising youth crime.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Prosperity also invented modern <strong>teenage culture</strong>. Because fewer fifteen-year-olds needed full-time jobs to support parents, more teenagers stayed in high school until eighteen and held around ten billion dollars a year in combined pocket money. Equipped with transistor radios and family cars, youths gathered at milk bars, bowling alleys, and drive-in cinemas away from adult supervision.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Nothing divided generations more sharply than rock ’n’ roll music. Blending Black rhythm and blues with country guitar, African American innovators like Chuck Berry and Little Richard—alongside white superstar Elvis Presley—electrified white and Black teenagers alike. While films like James Dean’s <em>Rebel Without a Cause</em> (1955) mirrored teenage angst, shocked pastors and parents condemned the dancing as immoral and feared rising youth crime.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Wealth also forged modern <strong>teenage culture</strong>. Because teens no longer quit school at fifteen to support parents, more stayed in high school until eighteen and held $10 billion a year in pocket money. With pocket radios and family cars, youths met at milk bars, bowling lanes, and drive-in cinemas away from strict adults.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Nothing split ages sharper than rock ’n’ roll. Blending Black rhythm and blues with country guitar, Black pioneers like Chuck Berry and Little Richard, beside white star Elvis Presley, thrilled mixed youth crowds. While James Dean’s 1955 film <em>Rebel Without a Cause</em> spoke to teen angst, pastors and parents feared loud music bred youth crime.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Wealth also forged modern <strong>teenage culture</strong>. Because teens no longer quit school at fifteen to support parents, more stayed in high school until eighteen and held $10 billion a year in pocket money. With pocket radios and family cars, youths met at milk bars, bowling lanes, and drive-in cinemas away from strict adults.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Nothing split ages sharper than rock ’n’ roll. Blending Black rhythm and blues with country guitar, Black pioneers like Chuck Berry and Little Richard, beside white star Elvis Presley, thrilled mixed youth crowds. While James Dean’s 1955 film <em>Rebel Without a Cause</em> spoke to teen angst, pastors and parents feared loud music bred youth crime.</p>",
           "level_4": "Longer schooling and $10 billion in annual spending money fuelled a distinct teenage culture of drive-in cinemas, leather jackets, and rock ’n’ roll stars like Little Richard and Elvis Presley, shocking elders who feared youth delinquency.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l09_b3_1950s_teenagers.jpg",
@@ -10712,11 +10720,11 @@ window.UNIT_DATA = {
           "theme_heading": "The Second Red Scare: Communism, HUAC, Hiss & the Rosenbergs",
           "act_title": "Stage 4: The Second Red Scare: Communism, HUAC, Hiss & the Rosenbergs — Why did fear of Communism produce HUAC hunts and high-profile spy trials by 1953?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> Beneath suburban optimism lurked acute fear of <strong>Communism</strong>. Soviet troops held Eastern Europe, Moscow tested an atomic bomb in 1949, and Mao’s Communists won China. Panic swept Washington in a <strong>Second Red Scare</strong>. President Truman ordered strict federal loyalty checks. Meanwhile, Congress’s House Un-American Activities Committee (<strong>HUAC</strong>) jailed the \"Hollywood Ten\" writers and blacklisted hundreds of film artists.",
-            "<span class=\"para-ref\">[4.2]</span> Two sensational spy trials deepened terror. In 1950, State Department official <strong>Alger Hiss</strong> went to prison for perjury after microfilms hid inside a Maryland pumpkin linked him to Soviet agents. Worse still, Jewish couple Julius and Ethel <strong>Rosenberg</strong> were convicted of leaking atomic secrets to Moscow. Their June 1953 execution showed how fiercely Cold War panic shaped justice."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Beneath cheerful suburbs lurked sharp fear of <strong>Communism</strong>. Soviet troops held Eastern Europe, Moscow tested an atom bomb in 1949, and Mao won China. Cold War panic sparked a <strong>Second Red Scare</strong>. President Truman forced strict loyalty checks on federal staff, while Congress’s <strong>HUAC</strong> panel jailed the \"Hollywood Ten\" writers and blacklisted hundreds of film artists.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Two sensational spy trials deepened terror. In 1950, official <strong>Alger Hiss</strong> was jailed for perjury after secret microfilms hid inside a Maryland pumpkin linked him to Soviet spies. Worse, Jewish couple Julius and Ethel <strong>Rosenberg</strong> were convicted of passing atom secrets to Moscow and died in the electric chair in June 1953.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Beneath suburban optimism lurked acute fear of <strong>Communism</strong>. Soviet troops held Eastern Europe, Moscow tested an atomic bomb in 1949, and Mao’s Communists won China. Panic swept Washington in a <strong>Second Red Scare</strong>. President Truman ordered strict federal loyalty checks. Meanwhile, Congress’s House Un-American Activities Committee (<strong>HUAC</strong>) jailed the \"Hollywood Ten\" writers and blacklisted hundreds of film artists.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Two sensational spy trials deepened terror. In 1950, State Department official <strong>Alger Hiss</strong> went to prison for perjury after microfilms hid inside a Maryland pumpkin linked him to Soviet agents. Worse still, Jewish couple Julius and Ethel <strong>Rosenberg</strong> were convicted of leaking atomic secrets to Moscow. Their June 1953 execution showed how fiercely Cold War panic shaped justice.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Beneath suburban optimism lurked acute fear of <strong>Communism</strong>. Soviet troops held Eastern Europe, Moscow tested an atomic bomb in 1949, and Mao’s Communists won China. Panic swept Washington in a <strong>Second Red Scare</strong>. President Truman ordered strict federal loyalty checks. Meanwhile, Congress’s House Un-American Activities Committee (<strong>HUAC</strong>) jailed the \"Hollywood Ten\" writers and blacklisted hundreds of film artists.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Two sensational spy trials deepened terror. In 1950, State Department official <strong>Alger Hiss</strong> went to prison for perjury after microfilms hid inside a Maryland pumpkin linked him to Soviet agents. Worse still, Jewish couple Julius and Ethel <strong>Rosenberg</strong> were convicted of leaking atomic secrets to Moscow. Their June 1953 execution showed how fiercely Cold War panic shaped justice.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Beneath cheerful suburbs lurked sharp fear of <strong>Communism</strong>. Soviet troops held Eastern Europe, Moscow tested an atom bomb in 1949, and Mao won China. Cold War panic sparked a <strong>Second Red Scare</strong>. President Truman forced strict loyalty checks on federal staff, while Congress’s <strong>HUAC</strong> panel jailed the \"Hollywood Ten\" writers and blacklisted hundreds of film artists.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Two sensational spy trials deepened terror. In 1950, official <strong>Alger Hiss</strong> was jailed for perjury after secret microfilms hid inside a Maryland pumpkin linked him to Soviet spies. Worse, Jewish couple Julius and Ethel <strong>Rosenberg</strong> were convicted of passing atom secrets to Moscow and died in the electric chair in June 1953.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Beneath cheerful suburbs lurked sharp fear of <strong>Communism</strong>. Soviet troops held Eastern Europe, Moscow tested an atom bomb in 1949, and Mao won China. Cold War panic sparked a <strong>Second Red Scare</strong>. President Truman forced strict loyalty checks on federal staff, while Congress’s <strong>HUAC</strong> panel jailed the \"Hollywood Ten\" writers and blacklisted hundreds of film artists.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Two sensational spy trials deepened terror. In 1950, official <strong>Alger Hiss</strong> was jailed for perjury after secret microfilms hid inside a Maryland pumpkin linked him to Soviet spies. Worse, Jewish couple Julius and Ethel <strong>Rosenberg</strong> were convicted of passing atom secrets to Moscow and died in the electric chair in June 1953.</p>",
           "level_4": "Soviet expansion, the 1949 atomic bomb, and China’s revolution sparked a Second Red Scare; HUAC jailed ten Hollywood writers and blacklisted hundreds, ex-official Alger Hiss was jailed for perjury, and Julius and Ethel Rosenberg were executed in 1953.",
           "isReversed": true,
           "concept_widget": {
@@ -10750,7 +10758,7 @@ window.UNIT_DATA = {
             "eyebrow": "Second Red Scare",
             "title": "How Cold War Panic Escalated (1949–1953)",
             "placement": "stage",
-            "prose_hash": "0c3c938e38c8"
+            "prose_hash": "c00eab1bf866"
           }
         },
         {
@@ -10761,11 +10769,11 @@ window.UNIT_DATA = {
           "theme_heading": "Senator Joseph McCarthy & the Collapse of McCarthyism",
           "act_title": "Stage 5: Senator Joseph McCarthy & the Collapse of McCarthyism — How did Senator Joseph McCarthy rise—and why fall by 1954?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> Exploiting this fear, Wisconsin Senator <strong>Joseph McCarthy</strong> addressed a women’s club in February 1950. He waved a paper claiming to list two hundred and five secret Communists inside the State Department. Though his figures kept changing without proving a real spy ring, <strong>McCarthyism</strong> silenced terrified politicians. Thousands of teachers, librarians, and diplomats lost careers.",
-            "<span class=\"para-ref\">[5.2]</span> Brave figures like Republican Senator Margaret Chase Smith warned against smear politics as early as 1950. McCarthy finally overreached in spring 1954 by accusing the US Army itself of hiding spies. Twenty million homes watched the live televised hearings and Edward R. Murrow’s sharp broadcasts expose an unshaven bully. Censured by the Senate in December 1954, McCarthy faded in disgrace."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Riding this panic, Senator <strong>Joseph McCarthy</strong> waved a list before a women’s club in February 1950. He claimed 205 secret Communists worked inside the State Department. Even though his numbers shifted daily without exposing a real spy ring, <strong>McCarthyism</strong> cowed Washington leaders, costing thousands of teachers, clerks, and writers their jobs.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Courageous critics like Republican Senator Margaret Chase Smith spoke out early in 1950 against smear hunts. McCarthy finally went too far in spring 1954 by accusing the US Army itself of hiding reds. Twenty million homes watched live TV hearings and reporter Edward R. Murrow expose a cruel bully, leading the Senate to censure him in December 1954.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Exploiting this fear, Wisconsin Senator <strong>Joseph McCarthy</strong> addressed a women’s club in February 1950. He waved a paper claiming to list two hundred and five secret Communists inside the State Department. Though his figures kept changing without proving a real spy ring, <strong>McCarthyism</strong> silenced terrified politicians. Thousands of teachers, librarians, and diplomats lost careers.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Brave figures like Republican Senator Margaret Chase Smith warned against smear politics as early as 1950. McCarthy finally overreached in spring 1954 by accusing the US Army itself of hiding spies. Twenty million homes watched the live televised hearings and Edward R. Murrow’s sharp broadcasts expose an unshaven bully. Censured by the Senate in December 1954, McCarthy faded in disgrace.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Exploiting this fear, Wisconsin Senator <strong>Joseph McCarthy</strong> addressed a women’s club in February 1950. He waved a paper claiming to list two hundred and five secret Communists inside the State Department. Though his figures kept changing without proving a real spy ring, <strong>McCarthyism</strong> silenced terrified politicians. Thousands of teachers, librarians, and diplomats lost careers.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Brave figures like Republican Senator Margaret Chase Smith warned against smear politics as early as 1950. McCarthy finally overreached in spring 1954 by accusing the US Army itself of hiding spies. Twenty million homes watched the live televised hearings and Edward R. Murrow’s sharp broadcasts expose an unshaven bully. Censured by the Senate in December 1954, McCarthy faded in disgrace.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Riding this panic, Senator <strong>Joseph McCarthy</strong> waved a list before a women’s club in February 1950. He claimed 205 secret Communists worked inside the State Department. Even though his numbers shifted daily without exposing a real spy ring, <strong>McCarthyism</strong> cowed Washington leaders, costing thousands of teachers, clerks, and writers their jobs.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Courageous critics like Republican Senator Margaret Chase Smith spoke out early in 1950 against smear hunts. McCarthy finally went too far in spring 1954 by accusing the US Army itself of hiding reds. Twenty million homes watched live TV hearings and reporter Edward R. Murrow expose a cruel bully, leading the Senate to censure him in December 1954.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Riding this panic, Senator <strong>Joseph McCarthy</strong> waved a list before a women’s club in February 1950. He claimed 205 secret Communists worked inside the State Department. Even though his numbers shifted daily without exposing a real spy ring, <strong>McCarthyism</strong> cowed Washington leaders, costing thousands of teachers, clerks, and writers their jobs.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Courageous critics like Republican Senator Margaret Chase Smith spoke out early in 1950 against smear hunts. McCarthy finally went too far in spring 1954 by accusing the US Army itself of hiding reds. Twenty million homes watched live TV hearings and reporter Edward R. Murrow expose a cruel bully, leading the Senate to censure him in December 1954.</p>",
           "level_4": "Wisconsin Senator Joseph McCarthy sparked McCarthyism by waving a claimed list of 205 State Department Communists in 1950, ruining careers without proof until 1954 televised Army hearings and Edward R. Murrow exposed his bullying.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l09_b4_mccarthy_hearings_1954.jpg",
@@ -10788,7 +10796,7 @@ window.UNIT_DATA = {
           "trigger": "Wartime savings, GI Bill education grants, and cheap energy powered fifteen years of soaring consumer spending.",
           "desc": "post-war economic boom • consumer society • television • GI Bill",
           "connective": "Created the world’s largest middle class while widening gaps for excluded rural and minority households.",
-          "prose_hash": "3af84d21eb"
+          "prose_hash": "96aa19bf08"
         },
         {
           "stage": 2,
@@ -10804,7 +10812,7 @@ window.UNIT_DATA = {
           "trigger": "Assembly-line building turned farmland into identical affordable estates while racial covenants kept suburbs white.",
           "desc": "suburbs • Levittown • American Dream • segregation",
           "connective": "Delivered spacious home ownership to white middle-class families while locking Black Americans into underfunded city centres.",
-          "prose_hash": "137fc95277"
+          "prose_hash": "b841571a14"
         },
         {
           "stage": 3,
@@ -10820,7 +10828,7 @@ window.UNIT_DATA = {
           "trigger": "Pocket money, cars, and Rhythm & Blues beats gave young people their own distinct identity for the first time.",
           "desc": "teenage culture • rock ’n’ roll • Elvis Presley • Little Richard",
           "connective": "Challenged cautious parental values while borrowing heavily from African American rhythm and blues traditions.",
-          "prose_hash": "f50bdbbab5"
+          "prose_hash": "253be9629d"
         },
         {
           "stage": 4,
@@ -10836,7 +10844,7 @@ window.UNIT_DATA = {
           "trigger": "Soviet atomic tests, China turning Communist, and dramatic spy trials turned Cold War rivalry into domestic panic.",
           "desc": "Second Red Scare • Communism • HUAC • Alger Hiss • Rosenbergs",
           "connective": "Purged suspected leftists from Hollywood, universities, and federal offices while proving fertile ground for Joseph McCarthy.",
-          "prose_hash": "0c3c938e38"
+          "prose_hash": "c00eab1bf8"
         },
         {
           "stage": 5,
@@ -10852,7 +10860,7 @@ window.UNIT_DATA = {
           "trigger": "McCarthy’s unverified lists terrified politicians until televised 1954 hearings exposed his bullying publicly.",
           "desc": "Joseph McCarthy • McCarthyism • Second Red Scare • Army hearings",
           "connective": "Ended McCarthy’s personal career in disgrace, yet left anti-communist suspicion entrenched across US politics.",
-          "prose_hash": "bac8083069"
+          "prose_hash": "9e764bf66c"
         }
       ],
       "causal_domino_spine": {
@@ -10871,7 +10879,7 @@ window.UNIT_DATA = {
             "connective": "Created the world’s largest middle class while widening gaps for excluded rural and minority households.",
             "questionHeading": "What fuelled America’s post-war economic boom and new consumer society?",
             "question": "What fuelled America’s post-war economic boom and new consumer society?",
-            "prose_hash": "3af84d21eb"
+            "prose_hash": "96aa19bf08"
           },
           {
             "step": 2,
@@ -10885,7 +10893,7 @@ window.UNIT_DATA = {
             "connective": "Delivered spacious home ownership to white middle-class families while locking Black Americans into underfunded city centres.",
             "questionHeading": "How did Levittown suburbs show both prosperity and inequality?",
             "question": "How did Levittown suburbs show both prosperity and inequality?",
-            "prose_hash": "137fc95277"
+            "prose_hash": "b841571a14"
           },
           {
             "step": 3,
@@ -10899,7 +10907,7 @@ window.UNIT_DATA = {
             "connective": "Challenged cautious parental values while borrowing heavily from African American rhythm and blues traditions.",
             "questionHeading": "Why did 1950s teenage culture excite youth yet alarm parents?",
             "question": "Why did 1950s teenage culture excite youth yet alarm parents?",
-            "prose_hash": "f50bdbbab5"
+            "prose_hash": "253be9629d"
           },
           {
             "step": 4,
@@ -10913,7 +10921,7 @@ window.UNIT_DATA = {
             "connective": "Purged suspected leftists from Hollywood, universities, and federal offices while proving fertile ground for Joseph McCarthy.",
             "questionHeading": "Why did fear of Communism produce HUAC hunts and high-profile spy trials by 1953?",
             "question": "Why did fear of Communism produce HUAC hunts and high-profile spy trials by 1953?",
-            "prose_hash": "0c3c938e38"
+            "prose_hash": "c00eab1bf8"
           },
           {
             "step": 5,
@@ -10927,7 +10935,7 @@ window.UNIT_DATA = {
             "connective": "Ended McCarthy’s personal career in disgrace, yet left anti-communist suspicion entrenched across US politics.",
             "questionHeading": "How did Senator Joseph McCarthy rise—and why fall by 1954?",
             "question": "How did Senator Joseph McCarthy rise—and why fall by 1954?",
-            "prose_hash": "bac8083069"
+            "prose_hash": "9e764bf66c"
           }
         ]
       },
@@ -11156,13 +11164,13 @@ window.UNIT_DATA = {
           "q": "What serious inequality lay hidden beneath 1950s consumer affluence?",
           "question": "What serious inequality lay hidden beneath 1950s consumer affluence?",
           "options": [
-            "Roughly one in four Americans remained poor",
+            "Affluence bypassed one in four citizens on farms and city blocks",
             "Cars cost more than houses",
             "Suburban supermarkets banned frozen food",
             "Only generals earned regular wages"
           ],
-          "a": "Roughly one in four Americans remained poor",
-          "answer": "Roughly one in four Americans remained poor",
+          "a": "Affluence bypassed one in four citizens on farms and city blocks",
+          "answer": "Affluence bypassed one in four citizens on farms and city blocks",
           "explanation": "Prosperity bypassed millions on neglected farms and inner cities."
         },
         {
@@ -11174,15 +11182,15 @@ window.UNIT_DATA = {
           "tier": "schema",
           "question": "How did post-war savings, veteran benefits, and assembly-line housing create a racially divided suburbs boom?",
           "options": [
-            "Unspent savings and cheap mortgages built suburbs while rules excluded African American veterans",
+            "Veterans used cheap home loans for Levittown suburbs, yet deeds banned Black buyers",
             "Unspent savings funded inner-city apartments while federal rules banned white clerks from buying homes",
             "Builder William Levitt sold half of Long Island’s Cape Cod homes exclusively to Black veterans",
             "High television prices forced three-quarters of suburban families into neglected rural farmhouses"
           ],
-          "answer": "Unspent savings and cheap mortgages built suburbs while rules excluded African American veterans",
+          "answer": "Veterans used cheap home loans for Levittown suburbs, yet deeds banned Black buyers",
           "explanation": "GI Bill mortgages and Levitt’s fast building delivered suburban wealth to white families while discriminatory deeds excluded African Americans.",
           "q": "How did post-war savings, veteran benefits, and assembly-line housing create a racially divided suburbs boom?",
-          "a": "Unspent savings and cheap mortgages built suburbs while rules excluded African American veterans"
+          "a": "Veterans used cheap home loans for Levittown suburbs, yet deeds banned Black buyers"
         },
         {
           "id": "aqa_america_opportunity_l9_q5",
@@ -11205,13 +11213,13 @@ window.UNIT_DATA = {
           "q": "How did Levittown’s sales deeds enforce racial inequality?",
           "question": "How did Levittown’s sales deeds enforce racial inequality?",
           "options": [
-            "Barred sales to Black families",
+            "Levittown deeds banned Black buyers until the late 1960s",
             "Black buyers received double mortgages",
             "Suburbs banned European immigrants",
             "Only farmers could buy suburban plots"
           ],
-          "a": "Barred sales to Black families",
-          "answer": "Barred sales to Black families",
+          "a": "Levittown deeds banned Black buyers until the late 1960s",
+          "answer": "Levittown deeds banned Black buyers until the late 1960s",
           "explanation": "Whites-only deeds excluded Black veterans from accumulating suburban home wealth."
         },
         {
@@ -11220,13 +11228,13 @@ window.UNIT_DATA = {
           "q": "What did the 1950s ‘American Dream’ promise middle-class families?",
           "question": "What did the 1950s ‘American Dream’ promise middle-class families?",
           "options": [
-            "A modern suburban home, manicured lawn, family car, and modern appliances",
+            "Safe lawns, two cars, washers, and good suburban schools",
             "Joining the Communist Party peacefully",
             "Moving back to Depression wheat farms",
             "Sharing tiny city tenements forever"
           ],
-          "a": "A modern suburban home, manicured lawn, family car, and modern appliances",
-          "answer": "A modern suburban home, manicured lawn, family car, and modern appliances",
+          "a": "Safe lawns, two cars, washers, and good suburban schools",
+          "answer": "Safe lawns, two cars, washers, and good suburban schools",
           "explanation": "Magazine adverts presented nuclear family suburban life as the ideal standard."
         },
         {
@@ -11299,13 +11307,13 @@ window.UNIT_DATA = {
           "q": "Why did shocked pastors and parents condemn 1950s teenage culture?",
           "question": "Why did shocked pastors and parents condemn 1950s teenage culture?",
           "options": [
-            "Condemned dancing as immoral and feared youth crime",
+            "Pastors and parents feared loud rock ’n’ roll bred youth crime",
             "Tickets cost five hundred dollars each",
             "Radios were banned in suburbs",
             "Only older adults liked Little Richard"
           ],
-          "a": "Condemned dancing as immoral and feared youth crime",
-          "answer": "Condemned dancing as immoral and feared youth crime",
+          "a": "Pastors and parents feared loud rock ’n’ roll bred youth crime",
+          "answer": "Pastors and parents feared loud rock ’n’ roll bred youth crime",
           "explanation": "Youth culture challenged traditional authority and suburban conformity."
         },
         {
@@ -11314,13 +11322,13 @@ window.UNIT_DATA = {
           "q": "Which 1949 global shocks suddenly intensified America’s Second Red Scare?",
           "question": "Which 1949 global shocks suddenly intensified America’s Second Red Scare?",
           "options": [
-            "The Soviet atomic bomb test and Mao’s Communist victory in China",
+            "Moscow tested an atom bomb and Mao won China in 1949",
             "The Wall Street Crash and Dust Bowl",
             "Prohibition ending in Texas",
             "The birth of the TVA"
           ],
-          "a": "The Soviet atomic bomb test and Mao’s Communist victory in China",
-          "answer": "The Soviet atomic bomb test and Mao’s Communist victory in China",
+          "a": "Moscow tested an atom bomb and Mao won China in 1949",
+          "answer": "Moscow tested an atom bomb and Mao won China in 1949",
           "explanation": "Losing the nuclear monopoly fed fears of hidden traitors inside Washington."
         },
         {
@@ -11816,7 +11824,8 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "narrative_audio_pending": true
     },
     {
       "id": "aqa_america_opportunity_l10",
@@ -11861,11 +11870,11 @@ window.UNIT_DATA = {
           "theme_heading": "Brown v. Board of Education (1954) & Emmett Till (1955)",
           "act_title": "Stage 1: Brown v. Board of Education (1954) & Emmett Till (1955) — Why were Brown v. Board (1954) and Emmett Till turning points?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> Legal struggle cracked southern Jim Crow first. Argued brilliantly by NAACP lawyer Thurgood Marshall on behalf of Kansas schoolgirl Linda Brown, the Supreme Court’s unanimous May 1954 <strong>Brown v. Board of Education</strong> ruling declared segregated schools unconstitutional. Yet southern politicians vowed \"massive resistance\", white Citizens’ Councils harassed Black parents, and two years later almost no Deep South classrooms had integrated.",
-            "<span class=\"para-ref\">[1.2]</span> Then came unbearable grief in August 1955. Visiting relatives in Money, Mississippi, fourteen-year-old Chicago boy <strong>Emmett Till</strong> was abducted and murdered by two white men for allegedly speaking casually to a white shopkeeper. His mother, Mamie Till-Mobley, insisted on an open-casket funeral in Chicago so the world could witness racism’s brutality. When an all-white Mississippi jury acquitted Till’s confessed killers in sixty-seven minutes, outrage steeled a generation to act."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Early court wins struck southern Jim Crow first. Led by NAACP lawyer Thurgood Marshall for Kansas pupil Linda Brown, the unanimous May 1954 <strong>Brown v. Board of Education</strong> ruling found segregated state schools unlawful and \"inherently unequal\". Yet southern leaders vowed \"massive resistance\", Citizens’ Councils harassed parents, and almost no Deep South classrooms opened.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Then came sharp grief in August 1955. Visiting kin in Money, Mississippi, fourteen-year-old Chicago boy <strong>Emmett Till</strong> was kidnapped and killed by two white men for speaking to a white shopkeeper. His mother, Mamie Till-Mobley, held an open-casket funeral so the world saw racism’s cruelty. When an all-white jury freed his confessed killers in sixty-seven minutes, anger moved millions to act.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Legal struggle cracked southern Jim Crow first. Argued brilliantly by NAACP lawyer Thurgood Marshall on behalf of Kansas schoolgirl Linda Brown, the Supreme Court’s unanimous May 1954 <strong>Brown v. Board of Education</strong> ruling declared segregated schools unconstitutional. Yet southern politicians vowed \"massive resistance\", white Citizens’ Councils harassed Black parents, and two years later almost no Deep South classrooms had integrated.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Then came unbearable grief in August 1955. Visiting relatives in Money, Mississippi, fourteen-year-old Chicago boy <strong>Emmett Till</strong> was abducted and murdered by two white men for allegedly speaking casually to a white shopkeeper. His mother, Mamie Till-Mobley, insisted on an open-casket funeral in Chicago so the world could witness racism’s brutality. When an all-white Mississippi jury acquitted Till’s confessed killers in sixty-seven minutes, outrage steeled a generation to act.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Legal struggle cracked southern Jim Crow first. Argued brilliantly by NAACP lawyer Thurgood Marshall on behalf of Kansas schoolgirl Linda Brown, the Supreme Court’s unanimous May 1954 <strong>Brown v. Board of Education</strong> ruling declared segregated schools unconstitutional. Yet southern politicians vowed \"massive resistance\", white Citizens’ Councils harassed Black parents, and two years later almost no Deep South classrooms had integrated.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Then came unbearable grief in August 1955. Visiting relatives in Money, Mississippi, fourteen-year-old Chicago boy <strong>Emmett Till</strong> was abducted and murdered by two white men for allegedly speaking casually to a white shopkeeper. His mother, Mamie Till-Mobley, insisted on an open-casket funeral in Chicago so the world could witness racism’s brutality. When an all-white Mississippi jury acquitted Till’s confessed killers in sixty-seven minutes, outrage steeled a generation to act.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Early court wins struck southern Jim Crow first. Led by NAACP lawyer Thurgood Marshall for Kansas pupil Linda Brown, the unanimous May 1954 <strong>Brown v. Board of Education</strong> ruling found segregated state schools unlawful and \"inherently unequal\". Yet southern leaders vowed \"massive resistance\", Citizens’ Councils harassed parents, and almost no Deep South classrooms opened.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Then came sharp grief in August 1955. Visiting kin in Money, Mississippi, fourteen-year-old Chicago boy <strong>Emmett Till</strong> was kidnapped and killed by two white men for speaking to a white shopkeeper. His mother, Mamie Till-Mobley, held an open-casket funeral so the world saw racism’s cruelty. When an all-white jury freed his confessed killers in sixty-seven minutes, anger moved millions to act.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Early court wins struck southern Jim Crow first. Led by NAACP lawyer Thurgood Marshall for Kansas pupil Linda Brown, the unanimous May 1954 <strong>Brown v. Board of Education</strong> ruling found segregated state schools unlawful and \"inherently unequal\". Yet southern leaders vowed \"massive resistance\", Citizens’ Councils harassed parents, and almost no Deep South classrooms opened.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Then came sharp grief in August 1955. Visiting kin in Money, Mississippi, fourteen-year-old Chicago boy <strong>Emmett Till</strong> was kidnapped and killed by two white men for speaking to a white shopkeeper. His mother, Mamie Till-Mobley, held an open-casket funeral so the world saw racism’s cruelty. When an all-white jury freed his confessed killers in sixty-seven minutes, anger moved millions to act.</p>",
           "level_4": "Thurgood Marshall’s NAACP victory in Brown v. Board of Education (1954) banned segregated schools, though southern states resisted fiercely; in 1955, an all-white jury’s acquittal of fourteen-year-old Emmett Till’s killers shocked the nation.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l10_b1_brown_v_board_1954.jpg",
@@ -11880,11 +11889,11 @@ window.UNIT_DATA = {
           "theme_heading": "Montgomery Bus Boycott (Rosa Parks) & Little Rock (1957)",
           "act_title": "Stage 2: Montgomery Bus Boycott (Rosa Parks) & Little Rock (1957) — How did the Montgomery Bus Boycott and Little Rock challenge segregation?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Three months after Emmett Till’s trial, NAACP activist <strong>Rosa Parks</strong> refused to yield her Montgomery bus seat on 1 December 1955. Jo Ann Robinson’s Women’s Political Council printed leaflets overnight to rally support. Led by young minister <strong>Martin Luther King Jr.</strong>, forty thousand Black residents ran carpools and walked for 381 days. The <strong>Montgomery Bus Boycott</strong> triumphed when the Supreme Court outlawed bus segregation.",
-            "<span class=\"para-ref\">[2.2]</span> School integration demanded similar bravery in 1957 at <strong>Little Rock</strong>, Arkansas. Nine Black teenagers arrived at Central High School, but Governor Orval Faubus blocked them with state troops while mobs screamed outside. Watching shocking scenes on global television, President Eisenhower sent one thousand 101st Airborne paratroopers to guard the Little Rock Nine into class."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Three months after Emmett Till’s trial, NAACP worker <strong>Rosa Parks</strong> refused to give up her Montgomery bus seat on 1 December 1955. Jo Ann Robinson printed leaflets overnight to rally action. Led by young pastor <strong>Martin Luther King Jr.</strong>, forty thousand Black riders walked and shared cars for 381 days. The <strong>Montgomery Bus Boycott</strong> won when the Supreme Court banned bus segregation.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> School entry took equal courage at <strong>Little Rock</strong>, Arkansas, in 1957. Nine Black students tried entering Central High, yet Governor Orval Faubus blocked the doors with state troops while mobs screamed. Seeing shameful scenes on TV, President Eisenhower sent one thousand 101st Airborne soldiers to escort the Little Rock Nine into class.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Three months after Emmett Till’s trial, NAACP activist <strong>Rosa Parks</strong> refused to yield her Montgomery bus seat on 1 December 1955. Jo Ann Robinson’s Women’s Political Council printed leaflets overnight to rally support. Led by young minister <strong>Martin Luther King Jr.</strong>, forty thousand Black residents ran carpools and walked for 381 days. The <strong>Montgomery Bus Boycott</strong> triumphed when the Supreme Court outlawed bus segregation.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> School integration demanded similar bravery in 1957 at <strong>Little Rock</strong>, Arkansas. Nine Black teenagers arrived at Central High School, but Governor Orval Faubus blocked them with state troops while mobs screamed outside. Watching shocking scenes on global television, President Eisenhower sent one thousand 101st Airborne paratroopers to guard the Little Rock Nine into class.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Three months after Emmett Till’s trial, NAACP activist <strong>Rosa Parks</strong> refused to yield her Montgomery bus seat on 1 December 1955. Jo Ann Robinson’s Women’s Political Council printed leaflets overnight to rally support. Led by young minister <strong>Martin Luther King Jr.</strong>, forty thousand Black residents ran carpools and walked for 381 days. The <strong>Montgomery Bus Boycott</strong> triumphed when the Supreme Court outlawed bus segregation.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> School integration demanded similar bravery in 1957 at <strong>Little Rock</strong>, Arkansas. Nine Black teenagers arrived at Central High School, but Governor Orval Faubus blocked them with state troops while mobs screamed outside. Watching shocking scenes on global television, President Eisenhower sent one thousand 101st Airborne paratroopers to guard the Little Rock Nine into class.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Three months after Emmett Till’s trial, NAACP worker <strong>Rosa Parks</strong> refused to give up her Montgomery bus seat on 1 December 1955. Jo Ann Robinson printed leaflets overnight to rally action. Led by young pastor <strong>Martin Luther King Jr.</strong>, forty thousand Black riders walked and shared cars for 381 days. The <strong>Montgomery Bus Boycott</strong> won when the Supreme Court banned bus segregation.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> School entry took equal courage at <strong>Little Rock</strong>, Arkansas, in 1957. Nine Black students tried entering Central High, yet Governor Orval Faubus blocked the doors with state troops while mobs screamed. Seeing shameful scenes on TV, President Eisenhower sent one thousand 101st Airborne soldiers to escort the Little Rock Nine into class.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Three months after Emmett Till’s trial, NAACP worker <strong>Rosa Parks</strong> refused to give up her Montgomery bus seat on 1 December 1955. Jo Ann Robinson printed leaflets overnight to rally action. Led by young pastor <strong>Martin Luther King Jr.</strong>, forty thousand Black riders walked and shared cars for 381 days. The <strong>Montgomery Bus Boycott</strong> won when the Supreme Court banned bus segregation.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> School entry took equal courage at <strong>Little Rock</strong>, Arkansas, in 1957. Nine Black students tried entering Central High, yet Governor Orval Faubus blocked the doors with state troops while mobs screamed. Seeing shameful scenes on TV, President Eisenhower sent one thousand 101st Airborne soldiers to escort the Little Rock Nine into class.</p>",
           "level_4": "Rosa Parks’s 1955 arrest launched the 381-day Montgomery Bus Boycott led by Martin Luther King Jr. until courts banned bus segregation; in 1957, Governor Faubus blocked nine Black teenagers at Little Rock Central High, forcing Eisenhower to send paratroopers.",
           "isReversed": true,
           "concept_widget": {
@@ -11915,7 +11924,7 @@ window.UNIT_DATA = {
                 "title": "Civil and Voting Rights"
               }
             ],
-            "prose_hash": "bf0a2b5ad90a"
+            "prose_hash": "dfb826034bf7"
           }
         },
         {
@@ -11926,11 +11935,11 @@ window.UNIT_DATA = {
           "theme_heading": "Direct Action Escalates: Sit-Ins & Freedom Rides",
           "act_title": "Stage 3: Direct Action Escalates: Sit-Ins & Freedom Rides — How did Sit-Ins and Freedom Rides put fresh pressure on southern segregation?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> Impatient with slow courtrooms, Black college students seized the initiative in February 1960. In Greensboro, four freshmen sat politely at a whites-only Woolworth lunch counter asking for coffee. White thugs poured ketchup on their heads and stubbed out cigarettes, yet they never hit back. Rapidly, seventy thousand students joined <strong>Sit-Ins</strong> across southern states, integrating counters in over a hundred cities via SNCC.",
-            "<span class=\"para-ref\">[3.2]</span> In May 1961, CORE launched <strong>Freedom Rides</strong>, sending mixed-race volunteers on southern buses to test federal court orders. Near Anniston, Alabama, a Klan mob firebombed a bus, yet student organiser Diane Nash led replacements onward until Robert Kennedy sent federal marshals."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Tired of slow courtrooms, Black college students took direct steps in February 1960. In Greensboro, four freshmen sat calmly at a whites-only Woolworth food counter asking for coffee. White thugs dumped ketchup on them and burned them with cigarettes, yet nobody struck back. Soon seventy thousand students joined peaceful <strong>Sit-Ins</strong> across southern towns, forming the SNCC group and opening counters in over a hundred cities.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In May 1961, CORE launched <strong>Freedom Rides</strong>, sending mixed-race volunteers on southern buses to test federal rulings. Near Anniston, Alabama, a Klan mob firebombed a bus, yet brave student leader <strong>Diane Nash</strong> kept fresh riders going until Robert Kennedy sent federal marshals.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Impatient with slow courtrooms, Black college students seized the initiative in February 1960. In Greensboro, four freshmen sat politely at a whites-only Woolworth lunch counter asking for coffee. White thugs poured ketchup on their heads and stubbed out cigarettes, yet they never hit back. Rapidly, seventy thousand students joined <strong>Sit-Ins</strong> across southern states, integrating counters in over a hundred cities via SNCC.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In May 1961, CORE launched <strong>Freedom Rides</strong>, sending mixed-race volunteers on southern buses to test federal court orders. Near Anniston, Alabama, a Klan mob firebombed a bus, yet student organiser Diane Nash led replacements onward until Robert Kennedy sent federal marshals.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Impatient with slow courtrooms, Black college students seized the initiative in February 1960. In Greensboro, four freshmen sat politely at a whites-only Woolworth lunch counter asking for coffee. White thugs poured ketchup on their heads and stubbed out cigarettes, yet they never hit back. Rapidly, seventy thousand students joined <strong>Sit-Ins</strong> across southern states, integrating counters in over a hundred cities via SNCC.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In May 1961, CORE launched <strong>Freedom Rides</strong>, sending mixed-race volunteers on southern buses to test federal court orders. Near Anniston, Alabama, a Klan mob firebombed a bus, yet student organiser Diane Nash led replacements onward until Robert Kennedy sent federal marshals.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Tired of slow courtrooms, Black college students took direct steps in February 1960. In Greensboro, four freshmen sat calmly at a whites-only Woolworth food counter asking for coffee. White thugs dumped ketchup on them and burned them with cigarettes, yet nobody struck back. Soon seventy thousand students joined peaceful <strong>Sit-Ins</strong> across southern towns, forming the SNCC group and opening counters in over a hundred cities.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In May 1961, CORE launched <strong>Freedom Rides</strong>, sending mixed-race volunteers on southern buses to test federal rulings. Near Anniston, Alabama, a Klan mob firebombed a bus, yet brave student leader <strong>Diane Nash</strong> kept fresh riders going until Robert Kennedy sent federal marshals.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Tired of slow courtrooms, Black college students took direct steps in February 1960. In Greensboro, four freshmen sat calmly at a whites-only Woolworth food counter asking for coffee. White thugs dumped ketchup on them and burned them with cigarettes, yet nobody struck back. Soon seventy thousand students joined peaceful <strong>Sit-Ins</strong> across southern towns, forming the SNCC group and opening counters in over a hundred cities.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In May 1961, CORE launched <strong>Freedom Rides</strong>, sending mixed-race volunteers on southern buses to test federal rulings. Near Anniston, Alabama, a Klan mob firebombed a bus, yet brave student leader <strong>Diane Nash</strong> kept fresh riders going until Robert Kennedy sent federal marshals.</p>",
           "level_4": "Starting in Greensboro in 1960, seventy thousand students joined non-violent Sit-Ins that desegregated lunch counters in over one hundred cities; in 1961, CORE Freedom Riders braved Klan firebombs in Alabama until Washington enforced integrated interstate travel.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l10_b3_sit_in_or_freedom_bus.jpg",
@@ -11945,11 +11954,11 @@ window.UNIT_DATA = {
           "theme_heading": "Birmingham & the March on Washington",
           "act_title": "Stage 4: Birmingham & the March on Washington — Why were Birmingham and the 1963 March on Washington decisive?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> In spring 1963, <strong>Martin Luther King Jr.</strong> targeted heavily segregated Birmingham, Alabama. When police chief Bull Connor jailed adults, over a thousand schoolchildren joined May’s Children’s Crusade. Connor blasted youngsters with water cannons and unleashed police dogs before rolling cameras. Horrified northern viewers backed President Kennedy’s call for a civil rights bill.",
-            "<span class=\"para-ref\">[4.2]</span> To press Congress forward, A. Philip Randolph and Bayard Rustin arranged the August 1963 <strong>March on Washington</strong>. Two hundred and fifty thousand Black and white citizens gathered before the Lincoln Memorial. There, <strong>Martin Luther King Jr.</strong> delivered his immortal \"I Have a Dream\" speech, calling America to honour equal citizenship."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In spring 1963, <strong>Martin Luther King Jr.</strong> challenged strictly segregated Birmingham, Alabama. When police boss Bull Connor jailed adults, over a thousand school pupils joined May’s Children’s Crusade. Connor blasted young marchers with fire hoses and turned snarling dogs on them before TV cameras. Shocked northern viewers pushed President Kennedy to back a bold civil rights bill.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> To press Congress on, A. Philip Randolph and Bayard Rustin led the August 1963 <strong>March on Washington</strong>. Two hundred and fifty thousand Black and white marchers packed the ground before the Lincoln Memorial. There, <strong>Martin Luther King Jr.</strong> gave his immortal \"I Have a Dream\" speech for equal citizenship.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In spring 1963, <strong>Martin Luther King Jr.</strong> targeted heavily segregated Birmingham, Alabama. When police chief Bull Connor jailed adults, over a thousand schoolchildren joined May’s Children’s Crusade. Connor blasted youngsters with water cannons and unleashed police dogs before rolling cameras. Horrified northern viewers backed President Kennedy’s call for a civil rights bill.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> To press Congress forward, A. Philip Randolph and Bayard Rustin arranged the August 1963 <strong>March on Washington</strong>. Two hundred and fifty thousand Black and white citizens gathered before the Lincoln Memorial. There, <strong>Martin Luther King Jr.</strong> delivered his immortal \"I Have a Dream\" speech, calling America to honour equal citizenship.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In spring 1963, <strong>Martin Luther King Jr.</strong> targeted heavily segregated Birmingham, Alabama. When police chief Bull Connor jailed adults, over a thousand schoolchildren joined May’s Children’s Crusade. Connor blasted youngsters with water cannons and unleashed police dogs before rolling cameras. Horrified northern viewers backed President Kennedy’s call for a civil rights bill.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> To press Congress forward, A. Philip Randolph and Bayard Rustin arranged the August 1963 <strong>March on Washington</strong>. Two hundred and fifty thousand Black and white citizens gathered before the Lincoln Memorial. There, <strong>Martin Luther King Jr.</strong> delivered his immortal \"I Have a Dream\" speech, calling America to honour equal citizenship.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In spring 1963, <strong>Martin Luther King Jr.</strong> challenged strictly segregated Birmingham, Alabama. When police boss Bull Connor jailed adults, over a thousand school pupils joined May’s Children’s Crusade. Connor blasted young marchers with fire hoses and turned snarling dogs on them before TV cameras. Shocked northern viewers pushed President Kennedy to back a bold civil rights bill.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> To press Congress on, A. Philip Randolph and Bayard Rustin led the August 1963 <strong>March on Washington</strong>. Two hundred and fifty thousand Black and white marchers packed the ground before the Lincoln Memorial. There, <strong>Martin Luther King Jr.</strong> gave his immortal \"I Have a Dream\" speech for equal citizenship.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In spring 1963, <strong>Martin Luther King Jr.</strong> challenged strictly segregated Birmingham, Alabama. When police boss Bull Connor jailed adults, over a thousand school pupils joined May’s Children’s Crusade. Connor blasted young marchers with fire hoses and turned snarling dogs on them before TV cameras. Shocked northern viewers pushed President Kennedy to back a bold civil rights bill.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> To press Congress on, A. Philip Randolph and Bayard Rustin led the August 1963 <strong>March on Washington</strong>. Two hundred and fifty thousand Black and white marchers packed the ground before the Lincoln Memorial. There, <strong>Martin Luther King Jr.</strong> gave his immortal \"I Have a Dream\" speech for equal citizenship.</p>",
           "level_4": "In spring 1963, Birmingham police chief Bull Connor turned fire hoses and dogs on non-violent child marchers on live TV; that August, 250,000 people joined the March on Washington where Martin Luther King Jr. delivered \"I Have a Dream\".",
           "isReversed": true,
           "image": "/images/aqa_america_opportunity/l10_ex_march_washington_crowd.jpg",
@@ -11964,11 +11973,11 @@ window.UNIT_DATA = {
           "theme_heading": "Selma, the Civil Rights Act (1964) & Voting Rights Act (1965)",
           "act_title": "Stage 5: Selma, the Civil Rights Act (1964) & Voting Rights Act (1965) — What did the 1964 Civil Rights Act and 1965 Voting Rights Act achieve?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> Following Kennedy’s November 1963 assassination, President Lyndon B. Johnson threw his political skill behind passing the landmark <strong>Civil Rights Act</strong> in July 1964. The law outlawed segregation across hotels, restaurants, parks, and schools, banned workplace racial and gender discrimination, and empowered federal courts to strip grants from racist local councils.",
-            "<span class=\"para-ref\">[5.2]</span> Yet across Mississippi and Alabama, terror and crooked \"literacy tests\" still blocked Black citizens—including sharecropper Fannie Lou Hamer, who was beaten savagely for registering—from voting. In March 1965, state troopers clubbed peaceful Selma-to-Montgomery marchers including John Lewis on Edmund Pettus Bridge (\"Bloody Sunday\"). Shamed on national screens, Congress passed the August 1965 <strong>Voting Rights Act</strong>, ending literacy tests and sending federal registrars south. Within three years, Black voter registration in Mississippi leaped from seven to nearly sixty per cent—ending legal Jim Crow, though poverty lingered."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> After Kennedy’s 1963 murder, President Lyndon B. Johnson passed July 1964’s <strong>Civil Rights Act</strong>. It ended segregation in hotels, cafes, parks, and schools while barring work race bias.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Still, terror and \"literacy tests\" kept Black adults like Fannie Lou Hamer off polls. After state troops beat March 1965 Selma marchers, Congress passed August 1965’s <strong>Voting Rights Act</strong> sending federal voting clerks south. Even before the 1968 assassination of Martin Luther King Jr., Mississippi Black voter rolls neared sixty per cent.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Following Kennedy’s November 1963 assassination, President Lyndon B. Johnson threw his political skill behind passing the landmark <strong>Civil Rights Act</strong> in July 1964. The law outlawed segregation across hotels, restaurants, parks, and schools, banned workplace racial and gender discrimination, and empowered federal courts to strip grants from racist local councils.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Yet across Mississippi and Alabama, terror and crooked \"literacy tests\" still blocked Black citizens—including sharecropper Fannie Lou Hamer, who was beaten savagely for registering—from voting. In March 1965, state troopers clubbed peaceful Selma-to-Montgomery marchers including John Lewis on Edmund Pettus Bridge (\"Bloody Sunday\"). Shamed on national screens, Congress passed the August 1965 <strong>Voting Rights Act</strong>, ending literacy tests and sending federal registrars south. Within three years, Black voter registration in Mississippi leaped from seven to nearly sixty per cent—ending legal Jim Crow, though poverty lingered.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Following Kennedy’s November 1963 assassination, President Lyndon B. Johnson threw his political skill behind passing the landmark <strong>Civil Rights Act</strong> in July 1964. The law outlawed segregation across hotels, restaurants, parks, and schools, banned workplace racial and gender discrimination, and empowered federal courts to strip grants from racist local councils.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Yet across Mississippi and Alabama, terror and crooked \"literacy tests\" still blocked Black citizens—including sharecropper Fannie Lou Hamer, who was beaten savagely for registering—from voting. In March 1965, state troopers clubbed peaceful Selma-to-Montgomery marchers including John Lewis on Edmund Pettus Bridge (\"Bloody Sunday\"). Shamed on national screens, Congress passed the August 1965 <strong>Voting Rights Act</strong>, ending literacy tests and sending federal registrars south. Within three years, Black voter registration in Mississippi leaped from seven to nearly sixty per cent—ending legal Jim Crow, though poverty lingered.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> After Kennedy’s 1963 murder, President Lyndon B. Johnson passed July 1964’s <strong>Civil Rights Act</strong>. It ended segregation in hotels, cafes, parks, and schools while barring work race bias.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Still, terror and \"literacy tests\" kept Black adults like Fannie Lou Hamer off polls. After state troops beat March 1965 Selma marchers, Congress passed August 1965’s <strong>Voting Rights Act</strong> sending federal voting clerks south. Even before the 1968 assassination of Martin Luther King Jr., Mississippi Black voter rolls neared sixty per cent.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> After Kennedy’s 1963 murder, President Lyndon B. Johnson passed July 1964’s <strong>Civil Rights Act</strong>. It ended segregation in hotels, cafes, parks, and schools while barring work race bias.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Still, terror and \"literacy tests\" kept Black adults like Fannie Lou Hamer off polls. After state troops beat March 1965 Selma marchers, Congress passed August 1965’s <strong>Voting Rights Act</strong> sending federal voting clerks south. Even before the 1968 assassination of Martin Luther King Jr., Mississippi Black voter rolls neared sixty per cent.</p>",
           "level_4": "Signed by Lyndon B. Johnson in July 1964, the Civil Rights Act banned segregation in public places and workplaces; after violent beatings during 1965 Selma marches, the Voting Rights Act banned literacy tests and tripled Black voter registration in the South.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/atlas/aqa_america_era_3_civil_rights_urban_unrest_1945_1973.svg",
@@ -11991,7 +12000,7 @@ window.UNIT_DATA = {
           "trigger": "Supreme Court victory desegregated schools on paper, while Emmett Till’s brutal lynching shocked millions into action.",
           "desc": "Brown v. Board of Education • Emmett Till • Thurgood Marshall • NAACP",
           "connective": "Shattered the legal myth of \"separate but equal\" and ignited urgent grassroots determination across the South.",
-          "prose_hash": "efae8403a3"
+          "prose_hash": "fa1acf8703"
         },
         {
           "stage": 2,
@@ -12007,7 +12016,7 @@ window.UNIT_DATA = {
           "trigger": "A 381-day bus boycott and nine courageous Arkansas teenagers forced federal courts and President Eisenhower to back desegregation.",
           "desc": "Montgomery Bus Boycott • Rosa Parks • Little Rock • Martin Luther King Jr.",
           "connective": "Proved non-violent mass pressure could beat southern councils and compelled federal troops to enforce court orders.",
-          "prose_hash": "2c4e86e7a1"
+          "prose_hash": "8361df76fd"
         },
         {
           "stage": 3,
@@ -12023,7 +12032,7 @@ window.UNIT_DATA = {
           "trigger": "Youths moved beyond courtroom delays by sitting patiently at segregated counters and riding interstate buses.",
           "desc": "Sit-Ins • Freedom Rides • SNCC • CORE",
           "connective": "Spread non-violent confrontation across dozens of cities and pressured President Kennedy’s administration to act.",
-          "prose_hash": "80ca7896be"
+          "prose_hash": "2dd9593fdc"
         },
         {
           "stage": 4,
@@ -12039,7 +12048,7 @@ window.UNIT_DATA = {
           "trigger": "Police dogs turning on Birmingham pupils shocked TV viewers, building unstoppable support for the March on Washington.",
           "desc": "March on Washington • Martin Luther King Jr. • Birmingham • I Have a Dream",
           "connective": "Turned northern public opinion decisively behind federal civil rights legislation.",
-          "prose_hash": "18d0fd4e40"
+          "prose_hash": "305f97ff23"
         },
         {
           "stage": 5,
@@ -12055,7 +12064,7 @@ window.UNIT_DATA = {
           "trigger": "Johnson’s legislative drive plus Bloody Sunday at Selma crushed legal segregation and southern literacy-test barriers.",
           "desc": "Civil Rights Act • Voting Rights Act • Selma • Fannie Lou Hamer",
           "connective": "Ended formal Jim Crow laws across the South, even as deeper poverty and northern ghetto segregation stayed unresolved.",
-          "prose_hash": "516b11ca66"
+          "prose_hash": "ee057774aa"
         }
       ],
       "causal_domino_spine": {
@@ -12074,7 +12083,7 @@ window.UNIT_DATA = {
             "connective": "Shattered the legal myth of \"separate but equal\" and ignited urgent grassroots determination across the South.",
             "questionHeading": "Why were Brown v. Board (1954) and Emmett Till turning points?",
             "question": "Why were Brown v. Board (1954) and Emmett Till turning points?",
-            "prose_hash": "efae8403a3"
+            "prose_hash": "fa1acf8703"
           },
           {
             "step": 2,
@@ -12088,7 +12097,7 @@ window.UNIT_DATA = {
             "connective": "Proved non-violent mass pressure could beat southern councils and compelled federal troops to enforce court orders.",
             "questionHeading": "How did the Montgomery Bus Boycott and Little Rock challenge segregation?",
             "question": "How did the Montgomery Bus Boycott and Little Rock challenge segregation?",
-            "prose_hash": "2c4e86e7a1"
+            "prose_hash": "8361df76fd"
           },
           {
             "step": 3,
@@ -12102,7 +12111,7 @@ window.UNIT_DATA = {
             "connective": "Spread non-violent confrontation across dozens of cities and pressured President Kennedy’s administration to act.",
             "questionHeading": "How did Sit-Ins and Freedom Rides put fresh pressure on southern segregation?",
             "question": "How did Sit-Ins and Freedom Rides put fresh pressure on southern segregation?",
-            "prose_hash": "80ca7896be"
+            "prose_hash": "2dd9593fdc"
           },
           {
             "step": 4,
@@ -12116,7 +12125,7 @@ window.UNIT_DATA = {
             "connective": "Turned northern public opinion decisively behind federal civil rights legislation.",
             "questionHeading": "Why were Birmingham and the 1963 March on Washington decisive?",
             "question": "Why were Birmingham and the 1963 March on Washington decisive?",
-            "prose_hash": "18d0fd4e40"
+            "prose_hash": "305f97ff23"
           },
           {
             "step": 5,
@@ -12125,12 +12134,12 @@ window.UNIT_DATA = {
             "title": "Selma, the Civil Rights Act (1964) & Voting Rights Act (1965)",
             "actor": "Lyndon B. Johnson, Fannie Lou Hamer, John Lewis & Selma Marchers",
             "tag": "📜 JIM CROW DISMANTLED",
-            "trigger": "Johnson’s legislative drive plus Bloody Sunday at Selma crushed legal segregation and southern literacy-test barriers.",
-            "desc": "Civil Rights Act • Voting Rights Act • Selma • Fannie Lou Hamer",
-            "connective": "Ended formal Jim Crow laws across the South, even as deeper poverty and northern ghetto segregation stayed unresolved.",
+            "trigger": "After 1964’s Civil Rights Act banned segregation, Selma’s 1965 Voting Rights Act ended literacy tests with federal voting clerks.",
+            "desc": "After 1964’s Civil Rights Act banned segregation, Selma’s 1965 Voting Rights Act ended literacy tests with federal voting clerks.",
+            "connective": "Mississippi Black voter rolls jumped near sixty per cent before Martin Luther King Jr.’s 1968 assassination.",
             "questionHeading": "What did the 1964 Civil Rights Act and 1965 Voting Rights Act achieve?",
             "question": "What did the 1964 Civil Rights Act and 1965 Voting Rights Act achieve?",
-            "prose_hash": "516b11ca66"
+            "prose_hash": "ee057774aa"
           }
         ]
       },
@@ -12272,9 +12281,15 @@ window.UNIT_DATA = {
             "explanation": "Rising allowances turned teenagers into a powerful consumer market for records and cars."
           },
           {
+            "stage": 3,
+            "question": "Which musical style electrified 1950s teenage culture by blending Black rhythm and blues with country guitar?",
+            "answer": "Rock ’n’ roll",
+            "explanation": "Stars like Little Richard, Chuck Berry, and Elvis Presley drew fierce adult criticism."
+          },
+          {
             "stage": 4,
             "question": "Which 1949 global shocks suddenly intensified America’s Second Red Scare?",
-            "answer": "The Soviet atomic bomb test and Mao’s Communist victory in China",
+            "answer": "Moscow tested an atom bomb and Mao won China in 1949",
             "explanation": "Losing the nuclear monopoly fed fears of hidden traitors inside Washington."
           },
           {
@@ -12292,7 +12307,7 @@ window.UNIT_DATA = {
           {
             "stage": 2,
             "question": "How did Levittown’s sales deeds enforce racial inequality?",
-            "answer": "Barred sales to Black families",
+            "answer": "Levittown deeds banned Black buyers until the late 1960s",
             "explanation": "Whites-only deeds excluded Black veterans from accumulating suburban home wealth."
           },
           {
@@ -12300,13 +12315,6 @@ window.UNIT_DATA = {
             "question": "How did Senator Joseph McCarthy launch his anti-Communist crusade in February 1950?",
             "answer": "Waved paper claiming he held a list of 205 secret Communists inside the State Department",
             "explanation": "Though his figures constantly changed, dramatic claims kept him in headlines."
-          },
-          {
-            "stage": 1,
-            "tier": "schema",
-            "question": "How did post-war savings, veteran benefits, and assembly-line housing create a racially divided suburbs boom?",
-            "answer": "Unspent savings and cheap mortgages built suburbs while rules excluded African American veterans",
-            "explanation": "GI Bill mortgages and Levitt’s fast building delivered suburban wealth to white families while discriminatory deeds excluded African Americans."
           },
           {
             "stage": 2,
@@ -12361,13 +12369,13 @@ window.UNIT_DATA = {
           "q": "Why did Mamie Till-Mobley insist on an open-casket funeral for her fourteen-year-old son Emmett Till in 1955?",
           "question": "Why did Mamie Till-Mobley insist on an open-casket funeral for her fourteen-year-old son Emmett Till in 1955?",
           "options": [
-            "So the nation could confront the reality of racial violence after Mississippi acquitted his killers",
+            "So the world saw racism’s cruelty after an all-white jury freed his killers",
             "To hide the crime from reporters",
             "Because Chicago law banned closed coffins",
             "To win white Citizens’ Council support"
           ],
-          "a": "So the nation could confront the reality of racial violence after Mississippi acquitted his killers",
-          "answer": "So the nation could confront the reality of racial violence after Mississippi acquitted his killers",
+          "a": "So the world saw racism’s cruelty after an all-white jury freed his killers",
+          "answer": "So the world saw racism’s cruelty after an all-white jury freed his killers",
           "explanation": "Jet magazine photos of Emmett Till shook millions of Black Americans into activism."
         },
         {
@@ -12376,13 +12384,13 @@ window.UNIT_DATA = {
           "q": "How did white southern politicians respond immediately to Brown v. Board?",
           "question": "How did white southern politicians respond immediately to Brown v. Board?",
           "options": [
-            "Vowed \"massive resistance\", firing Black teachers and forming Citizens’ Councils to delay integration",
+            "Southern leaders vowed massive resistance and Citizens’ Councils harassed parents",
             "Integrated every school within six months",
             "Elected Thurgood Marshall governor",
             "Closed private academies permanently"
           ],
-          "a": "Vowed \"massive resistance\", firing Black teachers and forming Citizens’ Councils to delay integration",
-          "answer": "Vowed \"massive resistance\", firing Black teachers and forming Citizens’ Councils to delay integration",
+          "a": "Southern leaders vowed massive resistance and Citizens’ Councils harassed parents",
+          "answer": "Southern leaders vowed massive resistance and Citizens’ Councils harassed parents",
           "explanation": "Almost zero Deep South districts integrated until later grassroots pressure."
         },
         {
@@ -12439,15 +12447,15 @@ window.UNIT_DATA = {
           "tier": "schema",
           "question": "Why did civil rights activists shift from courtroom rulings to mass boycotts and direct defiance by 1957?",
           "options": [
-            "Southern massive resistance stalled school integration, proving boycotts and federal troops were needed",
+            "Massive resistance blocked classrooms, driving the Montgomery Bus Boycott and soldiers at Little Rock",
             "Supreme Court judges reversed Brown v. Board after Mississippi juries acquitted Emmett Till’s killers",
             "Governor Orval Faubus invited nine Black teenagers to integrate Little Rock schools peacefully",
             "Supreme Court rulings automatically integrated every southern bus without any community boycott effort"
           ],
-          "answer": "Southern massive resistance stalled school integration, proving boycotts and federal troops were needed",
+          "answer": "Massive resistance blocked classrooms, driving the Montgomery Bus Boycott and soldiers at Little Rock",
           "explanation": "Because white Citizens’ Councils defied Brown v. Board, activists proved disciplined boycotts (Montgomery) and televised pressure (Little Rock) forced action.",
           "q": "Why did civil rights activists shift from courtroom rulings to mass boycotts and direct defiance by 1957?",
-          "a": "Southern massive resistance stalled school integration, proving boycotts and federal troops were needed"
+          "a": "Massive resistance blocked classrooms, driving the Montgomery Bus Boycott and soldiers at Little Rock"
         },
         {
           "id": "aqa_america_opportunity_l10_q9",
@@ -12579,13 +12587,13 @@ window.UNIT_DATA = {
           "q": "What did President Johnson’s July 1964 Civil Rights Act ban?",
           "question": "What did President Johnson’s July 1964 Civil Rights Act ban?",
           "options": [
-            "Racial segregation in public restaurants, hotels, parks, schools, and workplace discrimination",
+            "Segregation in hotels, cafes, parks, and schools plus work race bias",
             "All trade unions in northern cities",
             "Teenage rock ’n’ roll concerts",
             "State income taxes"
           ],
-          "a": "Racial segregation in public restaurants, hotels, parks, schools, and workplace discrimination",
-          "answer": "Racial segregation in public restaurants, hotels, parks, schools, and workplace discrimination",
+          "a": "Segregation in hotels, cafes, parks, and schools plus work race bias",
+          "answer": "Segregation in hotels, cafes, parks, and schools plus work race bias",
           "explanation": "Title VII of the 1964 Act outlawed both racial and sex discrimination in jobs."
         },
         {
@@ -12594,13 +12602,13 @@ window.UNIT_DATA = {
           "q": "What tragic attack on Edmund Pettus Bridge in March 1965 became known as \"Bloody Sunday\"?",
           "question": "What tragic attack on Edmund Pettus Bridge in March 1965 became known as \"Bloody Sunday\"?",
           "options": [
-            "Alabama state troopers clubbed and tear-gassed peaceful Selma voting marchers on live TV",
+            "State troops beat March 1965 Selma marchers",
             "A bridge collapsed during wartime truck convoys",
             "Ku Klux Klansmen burned Chicago banks",
             "Students set fire to Hoovervilles"
           ],
-          "a": "Alabama state troopers clubbed and tear-gassed peaceful Selma voting marchers on live TV",
-          "answer": "Alabama state troopers clubbed and tear-gassed peaceful Selma voting marchers on live TV",
+          "a": "State troops beat March 1965 Selma marchers",
+          "answer": "State troops beat March 1965 Selma marchers",
           "explanation": "John Lewis suffered a fractured skull; public revulsion sped up the Voting Rights Act."
         },
         {
@@ -12609,13 +12617,13 @@ window.UNIT_DATA = {
           "q": "How did the August 1965 Voting Rights Act break white southern control of elections?",
           "question": "How did the August 1965 Voting Rights Act break white southern control of elections?",
           "options": [
-            "Outlawed rigged literacy tests and sent federal registrars to enrol Black voters",
+            "Ended crooked literacy tests and sent federal voting clerks south",
             "Made voting optional only for homeowners",
             "Cut the voting age to fourteen",
             "Allowed only Democrats to register"
           ],
-          "a": "Outlawed rigged literacy tests and sent federal registrars to enrol Black voters",
-          "answer": "Outlawed rigged literacy tests and sent federal registrars to enrol Black voters",
+          "a": "Ended crooked literacy tests and sent federal voting clerks south",
+          "answer": "Ended crooked literacy tests and sent federal voting clerks south",
           "explanation": "Black voter registration in Mississippi leaped from 7% to nearly 60% by 1968."
         },
         {
@@ -12626,15 +12634,15 @@ window.UNIT_DATA = {
           "tier": "schema",
           "question": "Why was the 1965 Voting Rights Act needed only one year after the 1964 Civil Rights Act?",
           "options": [
-            "Segregation bans left rigged literacy tests blocking Black registration until federal registrars intervened",
+            "Terror and literacy tests kept Black adults off polls, ending with federal voting clerks",
             "Southern hotels ignored the 1964 law until Alabama troopers marched peacefully across Edmund Pettus Bridge",
             "President Johnson vetoed voting protections in 1964 to win Mississippi white citizens’ support",
             "Fair workplace rules automatically lifted Black voter registration in Mississippi to sixty per cent first"
           ],
-          "answer": "Segregation bans left rigged literacy tests blocking Black registration until federal registrars intervened",
+          "answer": "Terror and literacy tests kept Black adults off polls, ending with federal voting clerks",
           "explanation": "The 1964 Act ended public segregation, but it took Selma’s \"Bloody Sunday\" outrage and the 1965 Act to outlaw literacy tests and enrol Black voters.",
           "q": "Why was the 1965 Voting Rights Act needed only one year after the 1964 Civil Rights Act?",
-          "a": "Segregation bans left rigged literacy tests blocking Black registration until federal registrars intervened"
+          "a": "Terror and literacy tests kept Black adults off polls, ending with federal voting clerks"
         }
       ],
       "exam_practice": {
@@ -13152,7 +13160,8 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "narrative_audio_pending": true
     },
     {
       "id": "aqa_america_opportunity_l11",
@@ -13166,9 +13175,9 @@ window.UNIT_DATA = {
       "prefix": "KT 3.3",
       "thematic_strand": "Militant Radicalism, Northern Deprivation & Cultural Pride",
       "title": "KT 3.3: Malcolm X, Black Power & Urban Unrest (1965–1970)",
-      "enquiry": "Why did younger activists embrace Black Power and why did northern cities erupt from 1965 to 1968?",
-      "enquiryQuestion": "Why did younger activists embrace Black Power and why did northern cities erupt from 1965 to 1968?",
-      "enquiry_question": "Why did younger activists embrace Black Power and why did northern cities erupt from 1965 to 1968?",
+      "enquiry": "Why did Malcolm X and Black Power rise as northern cities erupted after 1965?",
+      "enquiryQuestion": "Why did Malcolm X and Black Power rise as northern cities erupted after 1965?",
+      "enquiry_question": "Why did Malcolm X and Black Power rise as northern cities erupted after 1965?",
       "specification_anchor": "3.3 Malcolm X, Black Power, and urban unrest, 1965–1970: Malcolm X, the Nation of Islam (Black Muslims), and criticism of non-violence; Black Power, Stokely Carmichael, the Black Panthers, the 1968 Mexico Olympics, and urban riots (Watts and the Kerner Report).",
       "card_image": "/images/aqa_america_opportunity/l11_banner_mexico_olympics_1968.jpg",
       "card_position": "center center",
@@ -13197,11 +13206,11 @@ window.UNIT_DATA = {
           "theme_heading": "Malcolm X, the Nation of Islam & Criticism of Non-Violence",
           "act_title": "Stage 1: Malcolm X, the Nation of Islam & Criticism of Non-Violence — Why did Malcolm X and the Nation of Islam reject King’s non-violence?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> While Martin Luther King Jr. focused on southern laws, northern ghetto poverty sparked a sharper voice. Born Malcolm Little, <strong>Malcolm X</strong> shed his \"slave name\" in prison and joined the <strong>Nation of Islam</strong>. Known popularly as the <strong>Black Muslims</strong>, Elijah Muhammad’s movement rejected integration, built Black-owned shops, and preached deep pride.",
-            "<span class=\"para-ref\">[1.2]</span> Gifted with fierce oratory, Malcolm X led criticism of <strong>non-violence</strong>. He argued telling beaten protesters to love attackers left families defenceless against Klan bombs and police clubs, urging freedom \"by any means necessary\". After breaking with the Nation of Islam in 1964 to seek wider alliances, he was tragically assassinated in Harlem in February 1965."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> While Martin Luther King Jr. targeted southern laws, northern slum poverty forged a fiercer voice. Born Malcolm Little, <strong>Malcolm X</strong> dropped his \"slave name\" in jail and joined the <strong>Nation of Islam</strong>. Known as the <strong>Black Muslims</strong>, Elijah Muhammad’s group rejected mixing with white society, built Black shops, and preached sharp pride.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> A gripping speaker, Malcolm X led strong criticism of <strong>non-violence</strong>. He argued telling beaten crowds to love attackers left families defenceless against Klan bombs and police clubs, urging freedom \"by any means necessary\". After breaking with the Nation of Islam in 1964 to seek broader allies, he was shot dead in Harlem in February 1965.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> While Martin Luther King Jr. focused on southern laws, northern ghetto poverty sparked a sharper voice. Born Malcolm Little, <strong>Malcolm X</strong> shed his \"slave name\" in prison and joined the <strong>Nation of Islam</strong>. Known popularly as the <strong>Black Muslims</strong>, Elijah Muhammad’s movement rejected integration, built Black-owned shops, and preached deep pride.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Gifted with fierce oratory, Malcolm X led criticism of <strong>non-violence</strong>. He argued telling beaten protesters to love attackers left families defenceless against Klan bombs and police clubs, urging freedom \"by any means necessary\". After breaking with the Nation of Islam in 1964 to seek wider alliances, he was tragically assassinated in Harlem in February 1965.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> While Martin Luther King Jr. focused on southern laws, northern ghetto poverty sparked a sharper voice. Born Malcolm Little, <strong>Malcolm X</strong> shed his \"slave name\" in prison and joined the <strong>Nation of Islam</strong>. Known popularly as the <strong>Black Muslims</strong>, Elijah Muhammad’s movement rejected integration, built Black-owned shops, and preached deep pride.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Gifted with fierce oratory, Malcolm X led criticism of <strong>non-violence</strong>. He argued telling beaten protesters to love attackers left families defenceless against Klan bombs and police clubs, urging freedom \"by any means necessary\". After breaking with the Nation of Islam in 1964 to seek wider alliances, he was tragically assassinated in Harlem in February 1965.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> While Martin Luther King Jr. targeted southern laws, northern slum poverty forged a fiercer voice. Born Malcolm Little, <strong>Malcolm X</strong> dropped his \"slave name\" in jail and joined the <strong>Nation of Islam</strong>. Known as the <strong>Black Muslims</strong>, Elijah Muhammad’s group rejected mixing with white society, built Black shops, and preached sharp pride.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> A gripping speaker, Malcolm X led strong criticism of <strong>non-violence</strong>. He argued telling beaten crowds to love attackers left families defenceless against Klan bombs and police clubs, urging freedom \"by any means necessary\". After breaking with the Nation of Islam in 1964 to seek broader allies, he was shot dead in Harlem in February 1965.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> While Martin Luther King Jr. targeted southern laws, northern slum poverty forged a fiercer voice. Born Malcolm Little, <strong>Malcolm X</strong> dropped his \"slave name\" in jail and joined the <strong>Nation of Islam</strong>. Known as the <strong>Black Muslims</strong>, Elijah Muhammad’s group rejected mixing with white society, built Black shops, and preached sharp pride.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> A gripping speaker, Malcolm X led strong criticism of <strong>non-violence</strong>. He argued telling beaten crowds to love attackers left families defenceless against Klan bombs and police clubs, urging freedom \"by any means necessary\". After breaking with the Nation of Islam in 1964 to seek broader allies, he was shot dead in Harlem in February 1965.</p>",
           "level_4": "Leading spokesperson for the Nation of Islam (Black Muslims), Malcolm X dismissed non-violence as humiliating when police attacked peaceful protesters, urging Black pride, self-reliance, and self-defence \"by any means necessary\" until his 1965 assassination.",
           "isReversed": false,
           "concept_widget": {
@@ -13237,7 +13246,7 @@ window.UNIT_DATA = {
             "outcome": "Malcolm X gave voice to northern frustration beyond southern law reforms.",
             "title": "King versus Malcolm X and the Nation of Islam",
             "placement": "stage",
-            "prose_hash": "873d90c046f6"
+            "prose_hash": "0d423c84da54"
           }
         },
         {
@@ -13248,11 +13257,11 @@ window.UNIT_DATA = {
           "theme_heading": "Urban Riots: Watts (1965), Detroit (1967) & the Kerner Report",
           "act_title": "Stage 2: Urban Riots: Watts (1965), Detroit (1967) & the Kerner Report — What sparked urban riots—and what did the 1968 Kerner Report warn?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Five days after the 1965 Voting Rights Act passed, Los Angeles erupted. Inside the segregated <strong>Watts</strong> district, youth unemployment passed thirty per cent and police tension ran high. An arrest sparked six days of <strong>urban riots</strong>. Fourteen thousand National Guardsmen patrolled burning streets as thirty-four people died.",
-            "<span class=\"para-ref\">[2.2]</span> Over one hundred and fifty cities saw riots between 1965 and 1968, notably Detroit in 1967 where forty-three perished. President Johnson’s 1968 <strong>Kerner Report</strong> issued a blunt verdict. Rejecting claims of outside agitators, it blamed white racism, slum housing, and harsh policing for creating \"two societies, one black, one white—separate and unequal\"."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Just five days after the 1965 Voting Rights Act passed, Los Angeles burned. In the crowded <strong>Watts</strong> district, youth joblessness topped thirty per cent and police tension ran high. An angry arrest sparked six days of <strong>urban riots</strong> as fourteen thousand National Guard troops patrolled streets and thirty-four people died.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Over 150 cities saw unrest from 1965 to 1968, including Detroit in 1967 where forty-three died. Johnson’s 1968 <strong>Kerner Report</strong> rejected claims of outside troublemakers. Instead, it blamed white racism, slum housing, and rough policing for splitting America into \"two societies, one black, one white—separate and unequal\".</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Five days after the 1965 Voting Rights Act passed, Los Angeles erupted. Inside the segregated <strong>Watts</strong> district, youth unemployment passed thirty per cent and police tension ran high. An arrest sparked six days of <strong>urban riots</strong>. Fourteen thousand National Guardsmen patrolled burning streets as thirty-four people died.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Over one hundred and fifty cities saw riots between 1965 and 1968, notably Detroit in 1967 where forty-three perished. President Johnson’s 1968 <strong>Kerner Report</strong> issued a blunt verdict. Rejecting claims of outside agitators, it blamed white racism, slum housing, and harsh policing for creating \"two societies, one black, one white—separate and unequal\".</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Five days after the 1965 Voting Rights Act passed, Los Angeles erupted. Inside the segregated <strong>Watts</strong> district, youth unemployment passed thirty per cent and police tension ran high. An arrest sparked six days of <strong>urban riots</strong>. Fourteen thousand National Guardsmen patrolled burning streets as thirty-four people died.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Over one hundred and fifty cities saw riots between 1965 and 1968, notably Detroit in 1967 where forty-three perished. President Johnson’s 1968 <strong>Kerner Report</strong> issued a blunt verdict. Rejecting claims of outside agitators, it blamed white racism, slum housing, and harsh policing for creating \"two societies, one black, one white—separate and unequal\".</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Just five days after the 1965 Voting Rights Act passed, Los Angeles burned. In the crowded <strong>Watts</strong> district, youth joblessness topped thirty per cent and police tension ran high. An angry arrest sparked six days of <strong>urban riots</strong> as fourteen thousand National Guard troops patrolled streets and thirty-four people died.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Over 150 cities saw unrest from 1965 to 1968, including Detroit in 1967 where forty-three died. Johnson’s 1968 <strong>Kerner Report</strong> rejected claims of outside troublemakers. Instead, it blamed white racism, slum housing, and rough policing for splitting America into \"two societies, one black, one white—separate and unequal\".</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Just five days after the 1965 Voting Rights Act passed, Los Angeles burned. In the crowded <strong>Watts</strong> district, youth joblessness topped thirty per cent and police tension ran high. An angry arrest sparked six days of <strong>urban riots</strong> as fourteen thousand National Guard troops patrolled streets and thirty-four people died.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Over 150 cities saw unrest from 1965 to 1968, including Detroit in 1967 where forty-three died. Johnson’s 1968 <strong>Kerner Report</strong> rejected claims of outside troublemakers. Instead, it blamed white racism, slum housing, and rough policing for splitting America into \"two societies, one black, one white—separate and unequal\".</p>",
           "level_4": "Just days after the 1965 Voting Rights Act, police hostility ignited six days of Watts urban riots in Los Angeles killing thirty-four people; by 1967 Detroit and Newark erupted too, leading the 1968 Kerner Report to blame systemic white racism and poverty.",
           "isReversed": true,
           "image": "/images/aqa_america_opportunity/l11_b3_watts_unrest_1965.jpg",
@@ -13267,11 +13276,11 @@ window.UNIT_DATA = {
           "theme_heading": "Stokely Carmichael & the Rise of ‘Black Power’",
           "act_title": "Stage 3: Stokely Carmichael & the Rise of ‘Black Power’ — How did Stokely Carmichael redefine civil rights through ‘Black Power’ in 1966?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> Frustration boiled over onto national roads in June 1966. Activist James Meredith was shot while walking alone across Mississippi to encourage Black voters, so leaders finished his march. At a rally in Greenwood, young SNCC chairman <strong>Stokely Carmichael</strong> rejected begging for white sympathy and led thunderous chants for <strong>Black Power</strong>.",
-            "<span class=\"para-ref\">[3.2]</span> To Carmichael, <strong>Black Power</strong> meant African Americans controlling their own schools, businesses, and independent politics. Soon SNCC and CORE expelled white leaders. Cultural pride soared behind \"Black is Beautiful\", Afro hairstyles, and Black History courses. Yet alarmed white voters hardened sharply against further civil rights concessions."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Anger boiled onto southern roads in June 1966. After activist James Meredith was shot walking alone across Mississippi to register Black voters, civil rights groups finished his march. In Greenwood, young SNCC chief <strong>Stokely Carmichael</strong> rejected pleading for white mercy and led thunderous chants for <strong>Black Power</strong>.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To Carmichael, <strong>Black Power</strong> meant African Americans running their own schools, firms, and independent politics. Soon SNCC and CORE removed white leaders. Cultural pride surged behind \"Black is Beautiful\", Afro hair, and Black History classes, though alarmed white voters backed away from further reforms.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Frustration boiled over onto national roads in June 1966. Activist James Meredith was shot while walking alone across Mississippi to encourage Black voters, so leaders finished his march. At a rally in Greenwood, young SNCC chairman <strong>Stokely Carmichael</strong> rejected begging for white sympathy and led thunderous chants for <strong>Black Power</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To Carmichael, <strong>Black Power</strong> meant African Americans controlling their own schools, businesses, and independent politics. Soon SNCC and CORE expelled white leaders. Cultural pride soared behind \"Black is Beautiful\", Afro hairstyles, and Black History courses. Yet alarmed white voters hardened sharply against further civil rights concessions.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Frustration boiled over onto national roads in June 1966. Activist James Meredith was shot while walking alone across Mississippi to encourage Black voters, so leaders finished his march. At a rally in Greenwood, young SNCC chairman <strong>Stokely Carmichael</strong> rejected begging for white sympathy and led thunderous chants for <strong>Black Power</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To Carmichael, <strong>Black Power</strong> meant African Americans controlling their own schools, businesses, and independent politics. Soon SNCC and CORE expelled white leaders. Cultural pride soared behind \"Black is Beautiful\", Afro hairstyles, and Black History courses. Yet alarmed white voters hardened sharply against further civil rights concessions.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Anger boiled onto southern roads in June 1966. After activist James Meredith was shot walking alone across Mississippi to register Black voters, civil rights groups finished his march. In Greenwood, young SNCC chief <strong>Stokely Carmichael</strong> rejected pleading for white mercy and led thunderous chants for <strong>Black Power</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To Carmichael, <strong>Black Power</strong> meant African Americans running their own schools, firms, and independent politics. Soon SNCC and CORE removed white leaders. Cultural pride surged behind \"Black is Beautiful\", Afro hair, and Black History classes, though alarmed white voters backed away from further reforms.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Anger boiled onto southern roads in June 1966. After activist James Meredith was shot walking alone across Mississippi to register Black voters, civil rights groups finished his march. In Greenwood, young SNCC chief <strong>Stokely Carmichael</strong> rejected pleading for white mercy and led thunderous chants for <strong>Black Power</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To Carmichael, <strong>Black Power</strong> meant African Americans running their own schools, firms, and independent politics. Soon SNCC and CORE removed white leaders. Cultural pride surged behind \"Black is Beautiful\", Afro hair, and Black History classes, though alarmed white voters backed away from further reforms.</p>",
           "level_4": "During June 1966’s Meredith March, SNCC chair Stokely Carmichael rejected slow integration, rallying crowds behind \"Black Power\"—urging African Americans to control their own schools, politics, and businesses while celebrating \"Black is Beautiful\" pride.",
           "isReversed": false,
           "concept_widget": {
@@ -13302,7 +13311,7 @@ window.UNIT_DATA = {
             "eyebrow": "Stokely Carmichael and Black Power",
             "title": "Four Dimensions of Black Power (June 1966 Onwards)",
             "placement": "stage",
-            "prose_hash": "40fb60ace170"
+            "prose_hash": "1ce48affc548"
           }
         },
         {
@@ -13313,11 +13322,11 @@ window.UNIT_DATA = {
           "theme_heading": "The Black Panthers: Self-Defence & Community Survival",
           "act_title": "Stage 4: The Black Panthers: Self-Defence & Community Survival — Why did Black Panthers win city support yet face police raids?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> In October 1966, Oakland students Huey Newton and Bobby Seale formed the <strong>Black Panthers</strong>. Wearing black berets, Panthers legally carried lawbooks and shotguns to patrol police cars and halt street brutality. Their Ten-Point Programme demanded full employment, decent housing, Black jury trials, and release from military conscription.",
-            "<span class=\"para-ref\">[4.2]</span> Beyond gun-patrol headlines, the <strong>Black Panthers</strong> ran vital neighbourhood \"survival programmes\". They fed free hot breakfasts to twenty thousand schoolchildren daily, ran free health clinics, and tested for sickle-cell anaemia. Alarmed, FBI director Hoover launched covert COINTELPRO spying. Violent police raids—killing Chicago leader Fred Hampton in 1969—shattered the party."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In October 1966, Oakland students Huey Newton and Bobby Seale launched the <strong>Black Panthers</strong>. Wearing black berets, Panthers legally carried lawbooks and shotguns to trail police cars and halt street violence. Their Ten-Point Plan sought full jobs, decent homes, fair Black juries, and exemption from military draft.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Away from gun patrols, the <strong>Black Panthers</strong> ran vital neighbourhood survival schemes. They cooked free hot breakfasts for twenty thousand schoolchildren daily, ran free health clinics, and tested for sickle-cell illness. Alarmed, FBI chief J. Edgar Hoover launched secret COINTELPRO spying and violent police raids, killing Chicago leader Fred Hampton in 1969.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In October 1966, Oakland students Huey Newton and Bobby Seale formed the <strong>Black Panthers</strong>. Wearing black berets, Panthers legally carried lawbooks and shotguns to patrol police cars and halt street brutality. Their Ten-Point Programme demanded full employment, decent housing, Black jury trials, and release from military conscription.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Beyond gun-patrol headlines, the <strong>Black Panthers</strong> ran vital neighbourhood \"survival programmes\". They fed free hot breakfasts to twenty thousand schoolchildren daily, ran free health clinics, and tested for sickle-cell anaemia. Alarmed, FBI director Hoover launched covert COINTELPRO spying. Violent police raids—killing Chicago leader Fred Hampton in 1969—shattered the party.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In October 1966, Oakland students Huey Newton and Bobby Seale formed the <strong>Black Panthers</strong>. Wearing black berets, Panthers legally carried lawbooks and shotguns to patrol police cars and halt street brutality. Their Ten-Point Programme demanded full employment, decent housing, Black jury trials, and release from military conscription.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Beyond gun-patrol headlines, the <strong>Black Panthers</strong> ran vital neighbourhood \"survival programmes\". They fed free hot breakfasts to twenty thousand schoolchildren daily, ran free health clinics, and tested for sickle-cell anaemia. Alarmed, FBI director Hoover launched covert COINTELPRO spying. Violent police raids—killing Chicago leader Fred Hampton in 1969—shattered the party.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In October 1966, Oakland students Huey Newton and Bobby Seale launched the <strong>Black Panthers</strong>. Wearing black berets, Panthers legally carried lawbooks and shotguns to trail police cars and halt street violence. Their Ten-Point Plan sought full jobs, decent homes, fair Black juries, and exemption from military draft.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Away from gun patrols, the <strong>Black Panthers</strong> ran vital neighbourhood survival schemes. They cooked free hot breakfasts for twenty thousand schoolchildren daily, ran free health clinics, and tested for sickle-cell illness. Alarmed, FBI chief J. Edgar Hoover launched secret COINTELPRO spying and violent police raids, killing Chicago leader Fred Hampton in 1969.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In October 1966, Oakland students Huey Newton and Bobby Seale launched the <strong>Black Panthers</strong>. Wearing black berets, Panthers legally carried lawbooks and shotguns to trail police cars and halt street violence. Their Ten-Point Plan sought full jobs, decent homes, fair Black juries, and exemption from military draft.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Away from gun patrols, the <strong>Black Panthers</strong> ran vital neighbourhood survival schemes. They cooked free hot breakfasts for twenty thousand schoolchildren daily, ran free health clinics, and tested for sickle-cell illness. Alarmed, FBI chief J. Edgar Hoover launched secret COINTELPRO spying and violent police raids, killing Chicago leader Fred Hampton in 1969.</p>",
           "level_4": "Founded in Oakland in 1966 by Huey Newton and Bobby Seale, the Black Panthers patrolled police legally with shotguns while feeding twenty thousand children free breakfasts; alarmed authorities and FBI COINTELPRO raids killed leaders like Fred Hampton.",
           "isReversed": true,
           "image": "/images/aqa_america_opportunity/l11_b1_malcolm_x_mlk_1964.jpg",
@@ -13332,11 +13341,11 @@ window.UNIT_DATA = {
           "theme_heading": "The 1968 Mexico Olympics & Shifting Legacy",
           "act_title": "Stage 5: The 1968 Mexico Olympics & Shifting Legacy — Why did the 1968 Mexico Olympics protest echo around the world?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> Tragedy struck in April 1968 when Martin Luther King Jr. was assassinated in Memphis while backing striking dustmen. Riots swept over a hundred cities, yet Congress passed the 1968 Fair Housing Act days later. Meanwhile, King’s allies carried forward his Poor People’s Campaign, even as grieving youths doubted non-violence.",
-            "<span class=\"para-ref\">[5.2]</span> Six months later came an unforgettable image at the <strong>1968 Mexico Olympics</strong>. Sprinters Tommie Smith and John Carlos stood barefoot on the medal podium for Black poverty. Both bowed their heads during the anthem and raised black-gloved fists while silver medallist Peter Norman wore a human-rights badge, beaming Black Power worldwide."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Tragedy hit in April 1968 when <strong>Martin Luther King Jr.</strong> was assassinated in Memphis while supporting striking binmen. Riots swept over one hundred cities, while Congress passed the 1968 Fair Housing Act days later. King’s allies pressed ahead with his Poor People’s Campaign, though grieving youths doubted non-violence.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Six months later came a famous scene at the <strong>1968 Mexico Olympics</strong>. US sprinters Tommie Smith and John Carlos stood barefoot on the winners’ stand for Black poverty. Both bowed their heads during the anthem and raised black-gloved fists while white Australian runner Peter Norman wore a human-rights badge beside them.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Tragedy struck in April 1968 when Martin Luther King Jr. was assassinated in Memphis while backing striking dustmen. Riots swept over a hundred cities, yet Congress passed the 1968 Fair Housing Act days later. Meanwhile, King’s allies carried forward his Poor People’s Campaign, even as grieving youths doubted non-violence.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Six months later came an unforgettable image at the <strong>1968 Mexico Olympics</strong>. Sprinters Tommie Smith and John Carlos stood barefoot on the medal podium for Black poverty. Both bowed their heads during the anthem and raised black-gloved fists while silver medallist Peter Norman wore a human-rights badge, beaming Black Power worldwide.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Tragedy struck in April 1968 when Martin Luther King Jr. was assassinated in Memphis while backing striking dustmen. Riots swept over a hundred cities, yet Congress passed the 1968 Fair Housing Act days later. Meanwhile, King’s allies carried forward his Poor People’s Campaign, even as grieving youths doubted non-violence.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Six months later came an unforgettable image at the <strong>1968 Mexico Olympics</strong>. Sprinters Tommie Smith and John Carlos stood barefoot on the medal podium for Black poverty. Both bowed their heads during the anthem and raised black-gloved fists while silver medallist Peter Norman wore a human-rights badge, beaming Black Power worldwide.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Tragedy hit in April 1968 when <strong>Martin Luther King Jr.</strong> was assassinated in Memphis while supporting striking binmen. Riots swept over one hundred cities, while Congress passed the 1968 Fair Housing Act days later. King’s allies pressed ahead with his Poor People’s Campaign, though grieving youths doubted non-violence.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Six months later came a famous scene at the <strong>1968 Mexico Olympics</strong>. US sprinters Tommie Smith and John Carlos stood barefoot on the winners’ stand for Black poverty. Both bowed their heads during the anthem and raised black-gloved fists while white Australian runner Peter Norman wore a human-rights badge beside them.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Tragedy hit in April 1968 when <strong>Martin Luther King Jr.</strong> was assassinated in Memphis while supporting striking binmen. Riots swept over one hundred cities, while Congress passed the 1968 Fair Housing Act days later. King’s allies pressed ahead with his Poor People’s Campaign, though grieving youths doubted non-violence.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Six months later came a famous scene at the <strong>1968 Mexico Olympics</strong>. US sprinters Tommie Smith and John Carlos stood barefoot on the winners’ stand for Black poverty. Both bowed their heads during the anthem and raised black-gloved fists while white Australian runner Peter Norman wore a human-rights badge beside them.</p>",
           "level_4": "Months after Martin Luther King Jr.’s 1968 assassination sparked riots in over one hundred cities, US sprinters Tommie Smith and John Carlos raised black-gloved fists and wore bare socks at the 1968 Mexico Olympics podium to protest poverty and racism worldwide.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l11_src_d_poor_peoples_campaign_1968.jpg",
@@ -13359,7 +13368,7 @@ window.UNIT_DATA = {
           "trigger": "Malcolm X argued King’s patient non-violence asked brutalised Black citizens to accept humiliation while northern ghettos burned.",
           "desc": "Malcolm X • Nation of Islam • Black Muslims • non-violence",
           "connective": "Gave northern urban African Americans fierce pride and inspired the shift toward Black Power after his 1965 murder.",
-          "prose_hash": "873d90c046"
+          "prose_hash": "0d423c84da"
         },
         {
           "stage": 2,
@@ -13375,7 +13384,7 @@ window.UNIT_DATA = {
           "trigger": "White police confrontations in segregated northern ghettos exploded into four summers of deadly urban rioting.",
           "desc": "urban riots • Watts • Detroit • Kerner Report",
           "connective": "Revealed an economic powder keg outside the South, prompting a landmark federal report blaming white racism.",
-          "prose_hash": "e3330b2a1c"
+          "prose_hash": "ff479ab8fb"
         },
         {
           "stage": 3,
@@ -13391,7 +13400,7 @@ window.UNIT_DATA = {
           "trigger": "After James Meredith was shot on a Mississippi march, SNCC leader Stokely Carmichael urged \"Black Power\" over patience.",
           "desc": "Black Power • Stokely Carmichael • SNCC",
           "connective": "Transformed cultural pride and pushed white allies out of militant civil rights leadership.",
-          "prose_hash": "40fb60ace1"
+          "prose_hash": "1ce48affc5"
         },
         {
           "stage": 4,
@@ -13407,7 +13416,7 @@ window.UNIT_DATA = {
           "trigger": "Oakland youths formed armed street patrols alongside free breakfast kitchens, drawing fierce FBI COINTELPRO raids.",
           "desc": "Black Panthers • Huey Newton • Bobby Seale • Ten-Point Programme",
           "connective": "Combined practical community welfare with armed deterrence until deadly police raids shattered their leadership.",
-          "prose_hash": "8d01b5b38a"
+          "prose_hash": "10c5c7c253"
         },
         {
           "stage": 5,
@@ -13423,7 +13432,7 @@ window.UNIT_DATA = {
           "trigger": "Martin Luther King Jr.’s murder and silent Black Power salutes at the Mexico Games broadcast unresolved inequality globally.",
           "desc": "1968 Mexico Olympics • Tommie Smith • John Carlos • urban riots",
           "connective": "Left civil rights deeply transformed legally by 1970 yet still divided over northern poverty and policing.",
-          "prose_hash": "b7d28f00d1"
+          "prose_hash": "c37325d37a"
         }
       ],
       "causal_domino_spine": {
@@ -13442,7 +13451,7 @@ window.UNIT_DATA = {
             "connective": "Gave northern urban African Americans fierce pride and inspired the shift toward Black Power after his 1965 murder.",
             "questionHeading": "Why did Malcolm X and the Nation of Islam reject King’s non-violence?",
             "question": "Why did Malcolm X and the Nation of Islam reject King’s non-violence?",
-            "prose_hash": "873d90c046"
+            "prose_hash": "0d423c84da"
           },
           {
             "step": 2,
@@ -13456,7 +13465,7 @@ window.UNIT_DATA = {
             "connective": "Revealed an economic powder keg outside the South, prompting a landmark federal report blaming white racism.",
             "questionHeading": "What sparked urban riots—and what did the 1968 Kerner Report warn?",
             "question": "What sparked urban riots—and what did the 1968 Kerner Report warn?",
-            "prose_hash": "e3330b2a1c"
+            "prose_hash": "ff479ab8fb"
           },
           {
             "step": 3,
@@ -13470,7 +13479,7 @@ window.UNIT_DATA = {
             "connective": "Transformed cultural pride and pushed white allies out of militant civil rights leadership.",
             "questionHeading": "How did Stokely Carmichael redefine civil rights through ‘Black Power’ in 1966?",
             "question": "How did Stokely Carmichael redefine civil rights through ‘Black Power’ in 1966?",
-            "prose_hash": "40fb60ace1"
+            "prose_hash": "1ce48affc5"
           },
           {
             "step": 4,
@@ -13484,7 +13493,7 @@ window.UNIT_DATA = {
             "connective": "Combined practical community welfare with armed deterrence until deadly police raids shattered their leadership.",
             "questionHeading": "Why did Black Panthers win city support yet face police raids?",
             "question": "Why did Black Panthers win city support yet face police raids?",
-            "prose_hash": "8d01b5b38a"
+            "prose_hash": "10c5c7c253"
           },
           {
             "step": 5,
@@ -13498,7 +13507,7 @@ window.UNIT_DATA = {
             "connective": "Left civil rights deeply transformed legally by 1970 yet still divided over northern poverty and policing.",
             "questionHeading": "Why did the 1968 Mexico Olympics protest echo around the world?",
             "question": "Why did the 1968 Mexico Olympics protest echo around the world?",
-            "prose_hash": "b7d28f00d1"
+            "prose_hash": "c37325d37a"
           }
         ]
       },
@@ -13648,7 +13657,7 @@ window.UNIT_DATA = {
           {
             "stage": 5,
             "question": "What did President Johnson’s July 1964 Civil Rights Act ban?",
-            "answer": "Racial segregation in public restaurants, hotels, parks, schools, and workplace discrimination",
+            "answer": "Segregation in hotels, cafes, parks, and schools plus work race bias",
             "explanation": "Title VII of the 1964 Act outlawed both racial and sex discrimination in jobs."
           },
           {
@@ -13673,7 +13682,7 @@ window.UNIT_DATA = {
             "stage": 2,
             "tier": "schema",
             "question": "Why did civil rights activists shift from courtroom rulings to mass boycotts and direct defiance by 1957?",
-            "answer": "Southern massive resistance stalled school integration, proving boycotts and federal troops were needed",
+            "answer": "Massive resistance blocked classrooms, driving the Montgomery Bus Boycott and soldiers at Little Rock",
             "explanation": "Because white Citizens’ Councils defied Brown v. Board, activists proved disciplined boycotts (Montgomery) and televised pressure (Little Rock) forced action."
           },
           {
@@ -13687,7 +13696,7 @@ window.UNIT_DATA = {
             "stage": 5,
             "tier": "schema",
             "question": "Why was the 1965 Voting Rights Act needed only one year after the 1964 Civil Rights Act?",
-            "answer": "Segregation bans left rigged literacy tests blocking Black registration until federal registrars intervened",
+            "answer": "Terror and literacy tests kept Black adults off polls, ending with federal voting clerks",
             "explanation": "The 1964 Act ended public segregation, but it took Selma’s \"Bloody Sunday\" outrage and the 1965 Act to outlaw literacy tests and enrol Black voters."
           }
         ]
@@ -13729,13 +13738,13 @@ window.UNIT_DATA = {
           "q": "What did Malcolm X pursue after breaking with the Nation of Islam in 1964?",
           "question": "What did Malcolm X pursue after breaking with the Nation of Islam in 1964?",
           "options": [
-            "Sought wider alliances beyond the Nation of Islam",
+            "He sought broader allies outside the Nation of Islam",
             "Stopped supporting civil rights altogether",
             "Joined the Republican Liberty League",
             "Praised southern Jim Crow governors"
           ],
-          "a": "Sought wider alliances beyond the Nation of Islam",
-          "answer": "Sought wider alliances beyond the Nation of Islam",
+          "a": "He sought broader allies outside the Nation of Islam",
+          "answer": "He sought broader allies outside the Nation of Islam",
           "explanation": "He sought broader human-rights alliances before his tragic 1965 murder."
         },
         {
@@ -14388,7 +14397,8 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "narrative_audio_pending": true
     },
     {
       "id": "aqa_america_opportunity_l12",
@@ -14433,11 +14443,11 @@ window.UNIT_DATA = {
           "theme_heading": "John F. Kennedy’s ‘New Frontier’",
           "act_title": "Stage 1: John F. Kennedy’s ‘New Frontier’ — What did John F. Kennedy’s ‘New Frontier’ achieve—and why were many bills blocked?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> Elected in 1960 as America’s youngest president, <strong>John F. Kennedy</strong> summoned citizens to a bold <strong>New Frontier</strong> tackling poverty and outdated schools. Kennedy raised the federal minimum wage from $1.00 to $1.25 an hour and boosted Social Security. He also funded urban slum clearance and created the 1961 Peace Corps for overseas volunteers.",
-            "<span class=\"para-ref\">[1.2]</span> Yet <strong>John F. Kennedy</strong>’s domestic agenda collided with a conservative Congress. Southern Democrats and Republicans feared federal meddling in segregated schools and state budgets. They blocked his elderly health insurance, school grant, and civil rights bills. When Kennedy was assassinated in Dallas in November 1963, most New Frontier reforms stayed stalled."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Elected in 1960 as America’s youngest president, <strong>John F. Kennedy</strong> called voters toward a bold <strong>New Frontier</strong> fighting hardship and poor schools. Kennedy raised the federal minimum wage from $1.00 to $1.25 an hour and lifted pensions. He also funded city slum clearance and started the 1961 Peace Corps for young overseas helpers.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Still, Kennedy’s home bills hit a stubborn Congress. Conservative Republicans and southern Democrats feared federal meddling in white-only schools and state budgets. They stalled his bills on elderly health care, school grants, and civil rights. When Kennedy was shot dead in Dallas in November 1963, most New Frontier plans stayed stuck.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Elected in 1960 as America’s youngest president, <strong>John F. Kennedy</strong> summoned citizens to a bold <strong>New Frontier</strong> tackling poverty and outdated schools. Kennedy raised the federal minimum wage from $1.00 to $1.25 an hour and boosted Social Security. He also funded urban slum clearance and created the 1961 Peace Corps for overseas volunteers.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Yet <strong>John F. Kennedy</strong>’s domestic agenda collided with a conservative Congress. Southern Democrats and Republicans feared federal meddling in segregated schools and state budgets. They blocked his elderly health insurance, school grant, and civil rights bills. When Kennedy was assassinated in Dallas in November 1963, most New Frontier reforms stayed stalled.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Elected in 1960 as America’s youngest president, <strong>John F. Kennedy</strong> summoned citizens to a bold <strong>New Frontier</strong> tackling poverty and outdated schools. Kennedy raised the federal minimum wage from $1.00 to $1.25 an hour and boosted Social Security. He also funded urban slum clearance and created the 1961 Peace Corps for overseas volunteers.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Yet <strong>John F. Kennedy</strong>’s domestic agenda collided with a conservative Congress. Southern Democrats and Republicans feared federal meddling in segregated schools and state budgets. They blocked his elderly health insurance, school grant, and civil rights bills. When Kennedy was assassinated in Dallas in November 1963, most New Frontier reforms stayed stalled.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Elected in 1960 as America’s youngest president, <strong>John F. Kennedy</strong> called voters toward a bold <strong>New Frontier</strong> fighting hardship and poor schools. Kennedy raised the federal minimum wage from $1.00 to $1.25 an hour and lifted pensions. He also funded city slum clearance and started the 1961 Peace Corps for young overseas helpers.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Still, Kennedy’s home bills hit a stubborn Congress. Conservative Republicans and southern Democrats feared federal meddling in white-only schools and state budgets. They stalled his bills on elderly health care, school grants, and civil rights. When Kennedy was shot dead in Dallas in November 1963, most New Frontier plans stayed stuck.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Elected in 1960 as America’s youngest president, <strong>John F. Kennedy</strong> called voters toward a bold <strong>New Frontier</strong> fighting hardship and poor schools. Kennedy raised the federal minimum wage from $1.00 to $1.25 an hour and lifted pensions. He also funded city slum clearance and started the 1961 Peace Corps for young overseas helpers.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Still, Kennedy’s home bills hit a stubborn Congress. Conservative Republicans and southern Democrats feared federal meddling in white-only schools and state budgets. They stalled his bills on elderly health care, school grants, and civil rights. When Kennedy was shot dead in Dallas in November 1963, most New Frontier plans stayed stuck.</p>",
           "level_4": "John F. Kennedy’s \"New Frontier\" raised the minimum wage, funded slum clearance, created the Peace Corps, and sparked the Apollo space race; however, southern Democrats and Republicans blocked his Medicare and education bills until his 1963 assassination.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l12_ex_jfk_new_frontier_1961.jpg",
@@ -14452,11 +14462,11 @@ window.UNIT_DATA = {
           "theme_heading": "Lyndon B. Johnson’s ‘Great Society’: War on Poverty, Medicare & Medicaid",
           "act_title": "Stage 2: Lyndon B. Johnson’s ‘Great Society’: War on Poverty, Medicare & Medicaid — How did Lyndon Johnson’s ‘Great Society’ and Medicare reshape aid?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Winning a landslide election in 1964, Texan President <strong>Lyndon B. Johnson</strong> vowed to build a <strong>Great Society</strong> free of poverty and racial injustice. Touring poor Appalachian porches like Tom Fletcher’s in Kentucky, Johnson declared a <strong>War on Poverty</strong>. His 1964 Economic Opportunity Act funded Job Corps skills and community action grants.",
-            "<span class=\"para-ref\">[2.2]</span> In July 1965, Johnson secured two landmark healthcare laws. <strong>Medicare</strong> gave hospital insurance to every American aged sixty-five and over, while <strong>Medicaid</strong> funded medical care for the poorest families and disabled citizens. Rescuing millions from medical ruin, the <strong>Great Society</strong> helped cut overall poverty from twenty-two per cent in 1960 to twelve per cent by 1973."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Winning a huge landslide in 1964, Texan President <strong>Lyndon B. Johnson</strong> vowed to build a <strong>Great Society</strong> free of hunger and race bias. Visiting poor Kentucky porches like Tom Fletcher’s, Johnson declared a <strong>War on Poverty</strong>. His 1964 Economic Opportunity Act paid for Job Corps skills and community grants.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In July 1965, Johnson won two giant health laws. <strong>Medicare</strong> gave hospital care to every American aged sixty-five and over, while <strong>Medicaid</strong> funded health help for the poorest homes and disabled people. Saving millions from debt, the <strong>Great Society</strong> helped cut US poverty from twenty-two per cent in 1960 to twelve per cent by 1973.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Winning a landslide election in 1964, Texan President <strong>Lyndon B. Johnson</strong> vowed to build a <strong>Great Society</strong> free of poverty and racial injustice. Touring poor Appalachian porches like Tom Fletcher’s in Kentucky, Johnson declared a <strong>War on Poverty</strong>. His 1964 Economic Opportunity Act funded Job Corps skills and community action grants.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In July 1965, Johnson secured two landmark healthcare laws. <strong>Medicare</strong> gave hospital insurance to every American aged sixty-five and over, while <strong>Medicaid</strong> funded medical care for the poorest families and disabled citizens. Rescuing millions from medical ruin, the <strong>Great Society</strong> helped cut overall poverty from twenty-two per cent in 1960 to twelve per cent by 1973.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Winning a landslide election in 1964, Texan President <strong>Lyndon B. Johnson</strong> vowed to build a <strong>Great Society</strong> free of poverty and racial injustice. Touring poor Appalachian porches like Tom Fletcher’s in Kentucky, Johnson declared a <strong>War on Poverty</strong>. His 1964 Economic Opportunity Act funded Job Corps skills and community action grants.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In July 1965, Johnson secured two landmark healthcare laws. <strong>Medicare</strong> gave hospital insurance to every American aged sixty-five and over, while <strong>Medicaid</strong> funded medical care for the poorest families and disabled citizens. Rescuing millions from medical ruin, the <strong>Great Society</strong> helped cut overall poverty from twenty-two per cent in 1960 to twelve per cent by 1973.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Winning a huge landslide in 1964, Texan President <strong>Lyndon B. Johnson</strong> vowed to build a <strong>Great Society</strong> free of hunger and race bias. Visiting poor Kentucky porches like Tom Fletcher’s, Johnson declared a <strong>War on Poverty</strong>. His 1964 Economic Opportunity Act paid for Job Corps skills and community grants.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In July 1965, Johnson won two giant health laws. <strong>Medicare</strong> gave hospital care to every American aged sixty-five and over, while <strong>Medicaid</strong> funded health help for the poorest homes and disabled people. Saving millions from debt, the <strong>Great Society</strong> helped cut US poverty from twenty-two per cent in 1960 to twelve per cent by 1973.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Winning a huge landslide in 1964, Texan President <strong>Lyndon B. Johnson</strong> vowed to build a <strong>Great Society</strong> free of hunger and race bias. Visiting poor Kentucky porches like Tom Fletcher’s, Johnson declared a <strong>War on Poverty</strong>. His 1964 Economic Opportunity Act paid for Job Corps skills and community grants.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In July 1965, Johnson won two giant health laws. <strong>Medicare</strong> gave hospital care to every American aged sixty-five and over, while <strong>Medicaid</strong> funded health help for the poorest homes and disabled people. Saving millions from debt, the <strong>Great Society</strong> helped cut US poverty from twenty-two per cent in 1960 to twelve per cent by 1973.</p>",
           "level_4": "Winning a huge 1964 landslide, Lyndon B. Johnson launched the Great Society and War on Poverty: 1965 laws created Medicare (health insurance for over-65s) and Medicaid (medical cover for the poor), cutting overall US poverty from 22% to 12%.",
           "isReversed": true,
           "image": "/images/aqa_america_opportunity/l12_b1_lbj_war_on_poverty_1964.jpg",
@@ -14471,11 +14481,11 @@ window.UNIT_DATA = {
           "theme_heading": "Head Start, Education & Limits of the Great Society",
           "act_title": "Stage 3: Head Start, Education & Limits of the Great Society — What did Great Society school reforms win—and why slow after 1966?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> Alongside healthcare, Johnson poured federal money into schooling. The 1965 Education Act sent one billion dollars toward books and teachers in poor districts, stripping funds from schools resisting integration. Meanwhile, Project Head Start gave deprived four-year-olds meals, health checks, and early reading before school.",
-            "<span class=\"para-ref\">[3.2]</span> Yet the <strong>War on Poverty</strong> soon hit sharp financial limits. Rising overseas defence bills after 1966 drained billions away from Job Corps and urban housing schemes. Simultaneously, conservative Republicans claimed expensive Great Society aid bred welfare dependency. Under President Richard Nixon after 1969, anti-poverty ambitions narrowed sharply."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside healthcare, Johnson poured federal funds into schools. The 1965 Education Act sent one billion dollars toward books and teachers in poor districts, stripping funds from councils fighting desegregation. Project Head Start also gave needy four-year-olds hot meals, health checks, and early reading before school.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Still, the <strong>War on Poverty</strong> soon hit sharp cash limits. Rising overseas defence bills after 1966 drained billions away from Job Corps and city housing projects. At the same time, conservative Republicans argued costly Great Society grants bred welfare dependence. Under Richard Nixon after 1969, anti-poverty drives slowed down sharply.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside healthcare, Johnson poured federal money into schooling. The 1965 Education Act sent one billion dollars toward books and teachers in poor districts, stripping funds from schools resisting integration. Meanwhile, Project Head Start gave deprived four-year-olds meals, health checks, and early reading before school.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Yet the <strong>War on Poverty</strong> soon hit sharp financial limits. Rising overseas defence bills after 1966 drained billions away from Job Corps and urban housing schemes. Simultaneously, conservative Republicans claimed expensive Great Society aid bred welfare dependency. Under President Richard Nixon after 1969, anti-poverty ambitions narrowed sharply.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside healthcare, Johnson poured federal money into schooling. The 1965 Education Act sent one billion dollars toward books and teachers in poor districts, stripping funds from schools resisting integration. Meanwhile, Project Head Start gave deprived four-year-olds meals, health checks, and early reading before school.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Yet the <strong>War on Poverty</strong> soon hit sharp financial limits. Rising overseas defence bills after 1966 drained billions away from Job Corps and urban housing schemes. Simultaneously, conservative Republicans claimed expensive Great Society aid bred welfare dependency. Under President Richard Nixon after 1969, anti-poverty ambitions narrowed sharply.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside healthcare, Johnson poured federal funds into schools. The 1965 Education Act sent one billion dollars toward books and teachers in poor districts, stripping funds from councils fighting desegregation. Project Head Start also gave needy four-year-olds hot meals, health checks, and early reading before school.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Still, the <strong>War on Poverty</strong> soon hit sharp cash limits. Rising overseas defence bills after 1966 drained billions away from Job Corps and city housing projects. At the same time, conservative Republicans argued costly Great Society grants bred welfare dependence. Under Richard Nixon after 1969, anti-poverty drives slowed down sharply.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside healthcare, Johnson poured federal funds into schools. The 1965 Education Act sent one billion dollars toward books and teachers in poor districts, stripping funds from councils fighting desegregation. Project Head Start also gave needy four-year-olds hot meals, health checks, and early reading before school.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Still, the <strong>War on Poverty</strong> soon hit sharp cash limits. Rising overseas defence bills after 1966 drained billions away from Job Corps and city housing projects. At the same time, conservative Republicans argued costly Great Society grants bred welfare dependence. Under Richard Nixon after 1969, anti-poverty drives slowed down sharply.</p>",
           "level_4": "Johnson’s 1965 Education Act sent $1 billion to poor schools, Head Start prepared deprived toddlers, and Pell grants widened university entry; however, rising overseas military costs squeezed anti-poverty budgets and conservatives claimed welfare created dependency.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l12_b2_head_start_classroom.jpg",
@@ -14490,11 +14500,11 @@ window.UNIT_DATA = {
           "theme_heading": "Second-Wave Feminism: Betty Friedan, Equal Pay Act & NOW",
           "act_title": "Stage 4: Second-Wave Feminism: Betty Friedan, Equal Pay Act & NOW — How did Betty Friedan, Equal Pay, and NOW launch feminism?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> During the 1950s, working women earned just fifty-nine cents for every male dollar. In 1963, two events ignited <strong>second-wave feminism</strong>. Kennedy signed the <strong>Equal Pay Act</strong> requiring equal pay for identical jobs, though executives remained exempt. Meanwhile, <strong>Betty Friedan</strong>’s book <em>The Feminine Mystique</em> named educated suburban housewives’ quiet unhappiness as \"the problem that has no name\".",
-            "<span class=\"para-ref\">[4.2]</span> Officials soon laughed off enforcing the 1964 Civil Rights Act’s sex-equality rules. Outraged, Friedan and lawyer Pauli Murray co-founded \"National Organization for Women\" (<strong>NOW</strong>) in 1966. Growing past forty thousand members, <strong>NOW</strong> sued discriminatory employers, marched beside younger Women’s Liberation groups, and built a nationwide <strong>women’s movement</strong>."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In the 1950s, working women earned just fifty-nine cents for each male dollar. In 1963, two sparks lit <strong>second-wave feminism</strong>. Kennedy signed the <strong>Equal Pay Act</strong> calling for equal pay in identical jobs, though senior posts stayed exempt. Meanwhile, <strong>Betty Friedan</strong>’s book <em>The Feminine Mystique</em> exposed educated housewives’ quiet pain as \"the problem that has no name\".</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Male officials laughed off the 1964 Civil Rights Act’s sex-equality rules. Angry, Friedan and lawyer Pauli Murray founded the National Organisation for Women (<strong>NOW</strong>) in 1966. Growing past forty thousand members, <strong>NOW</strong> sued unfair bosses, marched beside younger Women’s Liberation groups, and drove a nationwide <strong>women’s movement</strong>.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> During the 1950s, working women earned just fifty-nine cents for every male dollar. In 1963, two events ignited <strong>second-wave feminism</strong>. Kennedy signed the <strong>Equal Pay Act</strong> requiring equal pay for identical jobs, though executives remained exempt. Meanwhile, <strong>Betty Friedan</strong>’s book <em>The Feminine Mystique</em> named educated suburban housewives’ quiet unhappiness as \"the problem that has no name\".</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Officials soon laughed off enforcing the 1964 Civil Rights Act’s sex-equality rules. Outraged, Friedan and lawyer Pauli Murray co-founded \"National Organization for Women\" (<strong>NOW</strong>) in 1966. Growing past forty thousand members, <strong>NOW</strong> sued discriminatory employers, marched beside younger Women’s Liberation groups, and built a nationwide <strong>women’s movement</strong>.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> During the 1950s, working women earned just fifty-nine cents for every male dollar. In 1963, two events ignited <strong>second-wave feminism</strong>. Kennedy signed the <strong>Equal Pay Act</strong> requiring equal pay for identical jobs, though executives remained exempt. Meanwhile, <strong>Betty Friedan</strong>’s book <em>The Feminine Mystique</em> named educated suburban housewives’ quiet unhappiness as \"the problem that has no name\".</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Officials soon laughed off enforcing the 1964 Civil Rights Act’s sex-equality rules. Outraged, Friedan and lawyer Pauli Murray co-founded \"National Organization for Women\" (<strong>NOW</strong>) in 1966. Growing past forty thousand members, <strong>NOW</strong> sued discriminatory employers, marched beside younger Women’s Liberation groups, and built a nationwide <strong>women’s movement</strong>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In the 1950s, working women earned just fifty-nine cents for each male dollar. In 1963, two sparks lit <strong>second-wave feminism</strong>. Kennedy signed the <strong>Equal Pay Act</strong> calling for equal pay in identical jobs, though senior posts stayed exempt. Meanwhile, <strong>Betty Friedan</strong>’s book <em>The Feminine Mystique</em> exposed educated housewives’ quiet pain as \"the problem that has no name\".</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Male officials laughed off the 1964 Civil Rights Act’s sex-equality rules. Angry, Friedan and lawyer Pauli Murray founded the National Organisation for Women (<strong>NOW</strong>) in 1966. Growing past forty thousand members, <strong>NOW</strong> sued unfair bosses, marched beside younger Women’s Liberation groups, and drove a nationwide <strong>women’s movement</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In the 1950s, working women earned just fifty-nine cents for each male dollar. In 1963, two sparks lit <strong>second-wave feminism</strong>. Kennedy signed the <strong>Equal Pay Act</strong> calling for equal pay in identical jobs, though senior posts stayed exempt. Meanwhile, <strong>Betty Friedan</strong>’s book <em>The Feminine Mystique</em> exposed educated housewives’ quiet pain as \"the problem that has no name\".</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Male officials laughed off the 1964 Civil Rights Act’s sex-equality rules. Angry, Friedan and lawyer Pauli Murray founded the National Organisation for Women (<strong>NOW</strong>) in 1966. Growing past forty thousand members, <strong>NOW</strong> sued unfair bosses, marched beside younger Women’s Liberation groups, and drove a nationwide <strong>women’s movement</strong>.</p>",
           "level_4": "In 1963, Congress passed the Equal Pay Act while Betty Friedan’s \"The Feminine Mystique\" exposed suburban boredom as \"the problem that has no name\"; in 1966 she co-founded NOW to fight job discrimination and win childcare and equality.",
           "isReversed": true,
           "concept_widget": {
@@ -14526,7 +14536,7 @@ window.UNIT_DATA = {
             "title": "Legal Breakthroughs and Unfinished Equality for Women",
             "placement": "post_stage_5",
             "continuity_anchor": "Phyllis Schlafly’s STOP ERA campaign left the Equal Rights Amendment three states short, while wage gaps persisted.",
-            "prose_hash": "c2c860e2f4be"
+            "prose_hash": "1392e6cafe7c"
           }
         },
         {
@@ -14537,11 +14547,11 @@ window.UNIT_DATA = {
           "theme_heading": "The Equal Rights Amendment, Roe v. Wade (1973) & Limits",
           "act_title": "Stage 5: The Equal Rights Amendment, Roe v. Wade (1973) & Limits — How far did Title IX, the ERA, and Roe v. Wade widen rights?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> By the early 1970s, the <strong>women’s movement</strong> reshaped law and campuses. Fifty thousand marched down Fifth Avenue in August 1970, and 1972’s Title IX barred sex bias in universities. Congress also passed the <strong>Equal Rights Amendment</strong> (ERA). Yet Phyllis Schlafly’s STOP ERA campaign warned it threatened family protections, leaving it three states short.",
-            "<span class=\"para-ref\">[5.2]</span> Reproductive rights brought an equally decisive battle in January 1973. Ruling seven-to-two in <strong>Roe v. Wade</strong>, the Supreme Court struck down state bans to protect early-pregnancy abortion. Between 1920’s flappers and 1973’s courtrooms, women and minorities expanded legal freedom dramatically, yet wage gaps and fierce debates meant equality stayed unfinished."
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By the early 1970s, the <strong>women’s movement</strong> changed law and college life. Fifty thousand marched on Fifth Avenue in August 1970, and 1972’s <strong>Title IX</strong> banned sex bias across universities. Congress passed the <strong>Equal Rights Amendment</strong>, yet conservative leader <strong>Phyllis Schlafly</strong> ran her STOP ERA campaign warning it threatened family protection, leaving it three states short.</p>",
+            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Birth rights brought another sharp turning point in January 1973. Ruling seven-to-two in <strong>Roe v. Wade</strong>, the Supreme Court struck down state bans to shield early-pregnancy abortion. From 1920s flappers to 1973’s courts, women and minorities won huge legal strides, yet wage gaps and fierce debates meant full equality waited.</p>"
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By the early 1970s, the <strong>women’s movement</strong> reshaped law and campuses. Fifty thousand marched down Fifth Avenue in August 1970, and 1972’s Title IX barred sex bias in universities. Congress also passed the <strong>Equal Rights Amendment</strong> (ERA). Yet Phyllis Schlafly’s STOP ERA campaign warned it threatened family protections, leaving it three states short.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Reproductive rights brought an equally decisive battle in January 1973. Ruling seven-to-two in <strong>Roe v. Wade</strong>, the Supreme Court struck down state bans to protect early-pregnancy abortion. Between 1920’s flappers and 1973’s courtrooms, women and minorities expanded legal freedom dramatically, yet wage gaps and fierce debates meant equality stayed unfinished.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By the early 1970s, the <strong>women’s movement</strong> reshaped law and campuses. Fifty thousand marched down Fifth Avenue in August 1970, and 1972’s Title IX barred sex bias in universities. Congress also passed the <strong>Equal Rights Amendment</strong> (ERA). Yet Phyllis Schlafly’s STOP ERA campaign warned it threatened family protections, leaving it three states short.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Reproductive rights brought an equally decisive battle in January 1973. Ruling seven-to-two in <strong>Roe v. Wade</strong>, the Supreme Court struck down state bans to protect early-pregnancy abortion. Between 1920’s flappers and 1973’s courtrooms, women and minorities expanded legal freedom dramatically, yet wage gaps and fierce debates meant equality stayed unfinished.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By the early 1970s, the <strong>women’s movement</strong> changed law and college life. Fifty thousand marched on Fifth Avenue in August 1970, and 1972’s <strong>Title IX</strong> banned sex bias across universities. Congress passed the <strong>Equal Rights Amendment</strong>, yet conservative leader <strong>Phyllis Schlafly</strong> ran her STOP ERA campaign warning it threatened family protection, leaving it three states short.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Birth rights brought another sharp turning point in January 1973. Ruling seven-to-two in <strong>Roe v. Wade</strong>, the Supreme Court struck down state bans to shield early-pregnancy abortion. From 1920s flappers to 1973’s courts, women and minorities won huge legal strides, yet wage gaps and fierce debates meant full equality waited.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By the early 1970s, the <strong>women’s movement</strong> changed law and college life. Fifty thousand marched on Fifth Avenue in August 1970, and 1972’s <strong>Title IX</strong> banned sex bias across universities. Congress passed the <strong>Equal Rights Amendment</strong>, yet conservative leader <strong>Phyllis Schlafly</strong> ran her STOP ERA campaign warning it threatened family protection, leaving it three states short.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Birth rights brought another sharp turning point in January 1973. Ruling seven-to-two in <strong>Roe v. Wade</strong>, the Supreme Court struck down state bans to shield early-pregnancy abortion. From 1920s flappers to 1973’s courts, women and minorities won huge legal strides, yet wage gaps and fierce debates meant full equality waited.</p>",
           "level_4": "Congress passed the Equal Rights Amendment in 1972 and Title IX barred college sex bias, though Phyllis Schlafly’s STOP ERA campaign stalled ratification; in January 1973, the Supreme Court’s Roe v. Wade ruling legalised first-trimester abortion nationwide.",
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l12_b4_era_feminism_march.jpg",
@@ -14564,7 +14574,7 @@ window.UNIT_DATA = {
           "trigger": "Youthful optimism raised minimum wages and launched the Peace Corps, yet conservative lawmakers blocked health and civil rights bills.",
           "desc": "John F. Kennedy • New Frontier • Peace Corps • minimum wage",
           "connective": "Set an inspiring agenda for overcoming poverty and inequality that only Lyndon Johnson’s legislative mastery later enacted.",
-          "prose_hash": "cfa047ca61"
+          "prose_hash": "aafe7923be"
         },
         {
           "stage": 2,
@@ -14580,7 +14590,7 @@ window.UNIT_DATA = {
           "trigger": "Sweeping 1964 landslide votes allowed LBJ to enact the boldest federal welfare expansion since FDR’s New Deal.",
           "desc": "Lyndon B. Johnson • Great Society • War on Poverty • Medicare • Medicaid",
           "connective": "Lifted millions out of medical ruin and cut American poverty nearly in half within a single decade.",
-          "prose_hash": "a7093f56e9"
+          "prose_hash": "328d4f645c"
         },
         {
           "stage": 3,
@@ -14596,7 +14606,7 @@ window.UNIT_DATA = {
           "trigger": "Major pre-school and university grants expanded opportunity before overseas war costs and conservative critiques slowed funding.",
           "desc": "Great Society • Head Start • War on Poverty • limits",
           "connective": "Showed how domestic social programmes expanded education dramatically while still sparking fierce debates over welfare costs.",
-          "prose_hash": "0522fad7f0"
+          "prose_hash": "d17061f03f"
         },
         {
           "stage": 4,
@@ -14612,7 +14622,7 @@ window.UNIT_DATA = {
           "trigger": "Millions of college-educated suburban wives chafed against kitchen conformity and widespread workplace pay discrimination.",
           "desc": "second-wave feminism • women’s movement • Betty Friedan • NOW • Equal Pay Act",
           "connective": "Turned quiet suburban frustration into a national women’s movement fighting workplace and legal discrimination.",
-          "prose_hash": "14f2c9d2e6"
+          "prose_hash": "5c4975ce12"
         },
         {
           "stage": 5,
@@ -14628,7 +14638,7 @@ window.UNIT_DATA = {
           "trigger": "Sweeping legal triumphs in Congress and the Supreme Court provoked conservative counter-mobilisation over family and morality.",
           "desc": "Equal Rights Amendment • Roe v. Wade • women’s movement • second-wave feminism",
           "connective": "Remade women’s educational, career, and reproductive freedoms by 1973 while opening enduring national debates.",
-          "prose_hash": "bc90d37fee"
+          "prose_hash": "23b12cc664"
         }
       ],
       "causal_domino_spine": {
@@ -14647,7 +14657,7 @@ window.UNIT_DATA = {
             "connective": "Set an inspiring agenda for overcoming poverty and inequality that only Lyndon Johnson’s legislative mastery later enacted.",
             "questionHeading": "What did John F. Kennedy’s ‘New Frontier’ achieve—and why were many bills blocked?",
             "question": "What did John F. Kennedy’s ‘New Frontier’ achieve—and why were many bills blocked?",
-            "prose_hash": "cfa047ca61"
+            "prose_hash": "aafe7923be"
           },
           {
             "step": 2,
@@ -14661,7 +14671,7 @@ window.UNIT_DATA = {
             "connective": "Lifted millions out of medical ruin and cut American poverty nearly in half within a single decade.",
             "questionHeading": "How did Lyndon Johnson’s ‘Great Society’ and Medicare reshape aid?",
             "question": "How did Lyndon Johnson’s ‘Great Society’ and Medicare reshape aid?",
-            "prose_hash": "a7093f56e9"
+            "prose_hash": "328d4f645c"
           },
           {
             "step": 3,
@@ -14675,7 +14685,7 @@ window.UNIT_DATA = {
             "connective": "Showed how domestic social programmes expanded education dramatically while still sparking fierce debates over welfare costs.",
             "questionHeading": "What did Great Society school reforms win—and why slow after 1966?",
             "question": "What did Great Society school reforms win—and why slow after 1966?",
-            "prose_hash": "0522fad7f0"
+            "prose_hash": "d17061f03f"
           },
           {
             "step": 4,
@@ -14689,7 +14699,7 @@ window.UNIT_DATA = {
             "connective": "Turned quiet suburban frustration into a national women’s movement fighting workplace and legal discrimination.",
             "questionHeading": "How did Betty Friedan, Equal Pay, and NOW launch feminism?",
             "question": "How did Betty Friedan, Equal Pay, and NOW launch feminism?",
-            "prose_hash": "14f2c9d2e6"
+            "prose_hash": "5c4975ce12"
           },
           {
             "step": 5,
@@ -14703,7 +14713,7 @@ window.UNIT_DATA = {
             "connective": "Remade women’s educational, career, and reproductive freedoms by 1973 while opening enduring national debates.",
             "questionHeading": "How far did Title IX, the ERA, and Roe v. Wade widen rights?",
             "question": "How far did Title IX, the ERA, and Roe v. Wade widen rights?",
-            "prose_hash": "bc90d37fee"
+            "prose_hash": "23b12cc664"
           }
         ]
       },
@@ -14983,13 +14993,13 @@ window.UNIT_DATA = {
           "q": "Who was helped specifically by Johnson’s 1965 Medicaid programme?",
           "question": "Who was helped specifically by Johnson’s 1965 Medicaid programme?",
           "options": [
-            "Poorest families and disabled citizens",
+            "The poorest homes and disabled people",
             "Only retired senators",
             "Millionaire industrialists",
             "Wall Street bankers"
           ],
-          "a": "Poorest families and disabled citizens",
-          "answer": "Poorest families and disabled citizens",
+          "a": "The poorest homes and disabled people",
+          "answer": "The poorest homes and disabled people",
           "explanation": "Together Medicare and Medicaid filled glaring gaps left since the 1935 New Deal."
         },
         {
@@ -15077,13 +15087,13 @@ window.UNIT_DATA = {
           "q": "Why did conservative Republicans attack LBJ’s Great Society welfare programmes?",
           "question": "Why did conservative Republicans attack LBJ’s Great Society welfare programmes?",
           "options": [
-            "Claimed expensive aid bred welfare dependency",
+            "Republicans argued costly Great Society grants bred welfare dependence",
             "Complained too little tax money was spent",
             "Wanted Medicare extended to Europe",
             "Insisted Head Start cost nothing"
           ],
-          "a": "Claimed expensive aid bred welfare dependency",
-          "answer": "Claimed expensive aid bred welfare dependency",
+          "a": "Republicans argued costly Great Society grants bred welfare dependence",
+          "answer": "Republicans argued costly Great Society grants bred welfare dependence",
           "explanation": "Debates over big government vs individual self-reliance narrowed programmes under Nixon."
         },
         {
@@ -15107,13 +15117,13 @@ window.UNIT_DATA = {
           "q": "What crucial limit weakened the 1963 Equal Pay Act signed by JFK?",
           "question": "What crucial limit weakened the 1963 Equal Pay Act signed by JFK?",
           "options": [
-            "Executives remained exempt from the law",
+            "Senior posts stayed exempt from the equal pay law",
             "It cut male factory pay by half",
             "It applied only to California",
             "It banned women from clerical jobs"
           ],
-          "a": "Executives remained exempt from the law",
-          "answer": "Executives remained exempt from the law",
+          "a": "Senior posts stayed exempt from the equal pay law",
+          "answer": "Senior posts stayed exempt from the equal pay law",
           "explanation": "Exempting managers left overall female wages far behind men."
         },
         {
@@ -15122,13 +15132,13 @@ window.UNIT_DATA = {
           "q": "How did NOW campaign against workplace discrimination after 1966?",
           "question": "How did NOW campaign against workplace discrimination after 1966?",
           "options": [
-            "Sued discriminatory employers and marched",
+            "Sued unfair bosses and marched alongside Women’s Liberation groups",
             "Opposed the Equal Rights Amendment",
             "Backed HUAC Hollywood blacklists",
             "Closed women’s colleges"
           ],
-          "a": "Sued discriminatory employers and marched",
-          "answer": "Sued discriminatory employers and marched",
+          "a": "Sued unfair bosses and marched alongside Women’s Liberation groups",
+          "answer": "Sued unfair bosses and marched alongside Women’s Liberation groups",
           "explanation": "NOW grew past forty thousand members fighting institutional bias."
         },
         {
@@ -15726,7 +15736,9 @@ window.UNIT_DATA = {
           }
         ]
       },
-      "extra_videos": []
+      "extra_videos": [],
+      "narrative_audio_pending": true
     }
-  ]
+  ],
+  "narrative_audio_pending": true
 };

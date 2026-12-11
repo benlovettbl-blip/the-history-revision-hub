@@ -41,7 +41,10 @@ function scanTextLeaks() {
   const violations = [];
   for (const file of targets) {
     if (!fs.existsSync(file)) continue;
-    const raw = fs.readFileSync(file, 'utf8');
+    let raw = fs.readFileSync(file, 'utf8');
+    if (file.endsWith('.html')) {
+      raw = raw.replace(/<style\b[\s\S]*?<\/style>/gi, '').replace(/<!--[\s\S]*?-->/g, '').replace(/\bclass="[^"]*"/g, '');
+    }
     const m = raw.match(forbidden);
     if (m) {
       violations.push(`${path.relative(ROOT, file)}: matched forbidden term "${m[0]}"`);

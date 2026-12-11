@@ -11,15 +11,15 @@
         "passage": [
           {
             "hint": "Troubled early childhood",
-            "bullet": "Henry VIII executed Anne Boleyn and declared Elizabeth illegitimate → taught her to distrust court plots"
+            "bullet": "Before taking the crown in 1558, Elizabeth I endured a perilous background."
           },
           {
             "hint": "Tower prison scare",
-            "bullet": "Mary I locked Elizabeth inside the Tower for eight weeks in 1554 → forced her to stay careful"
+            "bullet": "Her father, King Henry VIII, executed her mother Anne Boleyn when Elizabeth was two."
           },
           {
             "hint": "Sharp humanist schooling",
-            "bullet": "Cambridge scholars taught Elizabeth six languages and sharp debate → made her clever, cautious, and patient"
+            "bullet": "Under her Catholic half-sister Mary I, suspect rebels linked Elizabeth to plots."
           }
         ],
         "context": [
@@ -46,7 +46,7 @@
             "stem": "Taught by Cambridge scholars, Elizabeth spoke six ____________ and stayed famously ____________ over costly wars."
           }
         ],
-        "watch_out": "Elizabeth was not weak when she delayed decisions—her narrow survival taught her to wait until events shifted in her favour."
+        "watch_out": "Elizabeth was not weak when she delayed decisions—her narrow survival."
       },
       {
         "stage": 2,
@@ -56,15 +56,15 @@
         "passage": [
           {
             "hint": "Packed royal court",
-            "bullet": "Up to a thousand nobles and servants crowded Whitehall and Hampton Court → kept power centred on the Queen"
+            "bullet": "Wherever the Queen stayed—at Whitehall, Hampton Court, Greenwich, or Windsor—court life formed England’s true political nerve centre."
           },
           {
             "hint": "Careful royal rewards",
-            "bullet": "Elizabeth controlled patronage like royal jobs, monopolies, and titles → made ambitious families compete for her favour"
+            "bullet": "Up to a thousand nobles, gentry, musicians, and servants crowded the presence chambers."
           },
           {
             "hint": "Summer royal tours",
-            "bullet": "Elizabeth rode on summer royal progresses across southern and Midland counties → won love and drained noble wallets"
+            "bullet": "To rise in wealth or status, ambitious families needed patronage."
           }
         ],
         "context": [
@@ -91,25 +91,25 @@
             "stem": "Every summer, Elizabeth toured southern and Midland counties on ____________, visiting grand homes like ____________ Castle."
           }
         ],
-        "watch_out": "Royal progresses were not just holidays—they showed the Queen to ordinary people while forcing rich nobles to pay huge hosting bills."
+        "watch_out": "Royal progresses were not just holidays—they showed the Queen to ordinary."
       },
       {
         "stage": 3,
-        "prose_hash": "808d21254a",
-        "prose_fp": "914aae66",
+        "prose_hash": "44f000c407",
+        "prose_fp": "16057180",
         "question_hash": "9e43dde18b",
         "passage": [
           {
             "hint": "Picked for brains",
-            "bullet": "Elizabeth chose ministers for brains and loyalty, not old titles → rewarded hardworking men who relied on her"
+            "bullet": "Elizabeth picked her key ministers for brains and loyalty over noble birth."
           },
           {
             "hint": "Careful money manager",
-            "bullet": "William Cecil served forty years as Secretary and Treasurer → audited royal accounts and warned against costly wars"
+            "bullet": "Chief stood William Cecil, made Lord Burghley in 1571."
           },
           {
             "hint": "Voice in Commons",
-            "bullet": "Sir Christopher Hatton rose from graceful dancer to Lord Chancellor → calmed Puritan MPs inside the Commons"
+            "bullet": "First Secretary of State and from 1572 Lord High Treasurer, Burghley worked hard for forty years."
           }
         ],
         "context": [
@@ -136,25 +136,25 @@
             "stem": "Named Lord Chancellor in 1587, Sir ____________ acted as Elizabeth's voice in the House of ____________."
           }
         ],
-        "watch_out": "Do not call Cecil and Hatton mere Yes-men—they disagreed on policy, yet both gave Elizabeth loyal advice and Commons control."
+        "watch_out": "Do not call Cecil and Hatton mere Yes-men—they disagreed on policy."
       },
       {
         "stage": 4,
-        "prose_hash": "99f60645c2",
-        "prose_fp": "c8579901",
+        "prose_hash": "9e59089b36",
+        "prose_fp": "331b9b4c",
         "question_hash": "e5eeda8f29",
         "passage": [
           {
             "hint": "England's first spymaster",
-            "bullet": "Sir Francis Walsingham paid double agents and codebreakers from his own pocket → uncovered Catholic assassination plots"
+            "bullet": "Named Principal Secretary in 1573, devout Puritan Sir Francis Walsingham built England’s first permanent spy ring."
           },
           {
             "hint": "Lifelong court favourite",
-            "bullet": "Robert Dudley became Earl of Leicester and Master of the Horse → stayed Elizabeth's close friend for thirty years"
+            "bullet": "Out of his own pocket, he paid agents, code-breakers, and informers in Rome, Paris, and Madrid."
           },
           {
             "hint": "Pushing foreign action",
-            "bullet": "Both Puritan councillors backed helping foreign Protestants → balanced Cecil's cautious wish to avoid expensive European wars"
+            "bullet": "Walsingham caught coded Catholic plots and exposed murder schemes against his Queen."
           }
         ],
         "context": [
@@ -191,15 +191,15 @@
         "passage": [
           {
             "hint": "Playing rivals off",
-            "bullet": "Elizabeth listened as Burghley, Walsingham, and Leicester argued → stopped any councillor trapping her into rushed choices"
+            "bullet": "Historians once asked whether Burghley or Elizabeth truly ruled England."
           },
           {
             "hint": "Reining in favourites",
-            "bullet": "When Leicester took a Dutch command unasked in 1586 → Elizabeth sent furious letters threatening him with ruin"
+            "bullet": "Careful evidence proves the Queen stayed firmly in command."
           },
           {
             "hint": "Resilient inner circle",
-            "bullet": "This balanced team held firm until 1588–91 → gave England steady government through decades of foreign danger"
+            "bullet": "When Burghley, Walsingham."
           }
         ],
         "context": [
@@ -232,21 +232,21 @@
     "lesson_2": [
       {
         "stage": 1,
-        "prose_hash": "a6ef1b3061",
-        "prose_fp": "e92dc4fe",
+        "prose_hash": "fe915ccdab",
+        "prose_fp": "657198c3",
         "question_hash": "0aa1116444",
         "passage": [
           {
             "hint": "Trimmed loyal council",
-            "bullet": "Elizabeth cut Mary I's huge council to twelve to nineteen trusted men → made daily meetings faster and sharper"
+            "bullet": "While the royal court shone for guests, the smaller Privy Council ran England day to day."
           },
           {
             "hint": "Running daily government",
-            "bullet": "Councillors met almost daily at Whitehall → managed diplomacy, national security, trade rules, poor relief, and church laws"
+            "bullet": "Elizabeth cut Mary I’s huge board down to twelve to nineteen trusted nobles and lawyers."
           },
           {
             "hint": "Guarding royal rights",
-            "bullet": "Elizabeth protected her royal prerogative over marriage, war, and religion → overruled Council pleas when she chose"
+            "bullet": "Meeting almost daily at Whitehall, Privy Councillors watched foreign ties, home safety, poor relief, trade rules."
           }
         ],
         "context": [
@@ -273,7 +273,7 @@
             "stem": "Elizabeth fiercely guarded her ____________, her exclusive right to decide ____________, religion, and war."
           }
         ],
-        "watch_out": "The Privy Council ran daily government, but it was an advisory board—councillors could not overrule Elizabeth on war or marriage."
+        "watch_out": "The Privy Council ran daily government."
       },
       {
         "stage": 2,
@@ -283,15 +283,15 @@
         "passage": [
           {
             "hint": "Rarely called sessions",
-            "bullet": "Elizabeth summoned Parliament just thirteen times in forty-four years → avoided giving MPs regular chances to challenge her"
+            "bullet": "Unlike today’s permanent legislature, Tudor Parliament met only when the Queen called it."
           },
           {
             "hint": "Lords and Commons",
-            "bullet": "Bishops and peers sat in the Lords alongside four hundred Commons MPs → both Houses usually cooperated smoothly"
+            "bullet": "Across forty-four years Elizabeth summoned just thirteen sessions, lasting barely three years altogether."
           },
           {
             "hint": "Wartime tax votes",
-            "bullet": "Ordinary Crown rents paid peacetime costs → Elizabeth called Parliament mainly when wars required extra subsidies"
+            "bullet": "Parliament joined bishops and peers in the House of Lords."
           }
         ],
         "context": [
@@ -318,7 +318,7 @@
             "stem": "Elizabeth called Parliament mainly to vote extraordinary taxation called ____________, while ministers like ____________ steered royal bills."
           }
         ],
-        "watch_out": "Do not treat Tudor Parliament like modern Parliament—it only met when the Queen called it, mostly to vote wartime taxes."
+        "watch_out": "Do not treat Tudor Parliament like modern Parliament—it only met when the Queen called it."
       },
       {
         "stage": 3,
@@ -328,15 +328,15 @@
         "passage": [
           {
             "hint": "Limits on debate",
-            "bullet": "Elizabeth allowed free Commons talk on trade and poor relief → banned debate on marriage, religion, or succession"
+            "bullet": "Friction flared whenever MPs tried to stretch traditional freedom of speech."
           },
           {
             "hint": "MPs push boundaries",
-            "bullet": "MPs urged Elizabeth to marry in 1566 and change the Prayer Book in 1571 → she sharply ordered silence"
+            "bullet": "Elizabeth accepted free debate on trade, roads, and poor relief, yet insisted foreign policy, religion, marriage."
           },
           {
             "hint": "Peter Wentworth jailed",
-            "bullet": "Puritan MP Peter Wentworth defended free speech in 1576 and 1593 → ended up locked in the Tower until death"
+            "bullet": "When MPs pressed her to marry in 1566 or alter the Prayer Book in 1571."
           }
         ],
         "context": [
@@ -373,15 +373,15 @@
         "passage": [
           {
             "hint": "Licences instead of cash",
-            "bullet": "Elizabeth rewarded courtiers with sole rights to sell salt, starch, and glass → patent holders hiked everyday prices"
+            "bullet": "By the late 1590s, grinding war in Ireland and rising inflation strained Crown finances."
           },
           {
             "hint": "Angry 1601 Commons",
-            "bullet": "MPs shouted down monopoly lists in November 1601 → threatened to stall crucial taxes for the Irish war"
+            "bullet": "Unable to afford cash rewards."
           },
           {
             "hint": "Golden Speech charm",
-            "bullet": "Elizabeth cancelled the worst monopolies and gave her Golden Speech → won back MPs' loyalty and her tax bill"
+            "bullet": "Patent holders hiked retail prices sharply, angering ordinary shoppers and county MPs alike."
           }
         ],
         "context": [
@@ -418,15 +418,15 @@
         "passage": [
           {
             "hint": "Unpaid county rule",
-            "bullet": "England had no paid police force → Elizabeth relied on unpaid local landowners to enforce laws in every county"
+            "bullet": "Outside London, local government depended entirely on unpaid county elites rather than salaried police."
           },
           {
             "hint": "Nobles run defence",
-            "bullet": "Each shire had a Lord Lieutenant → trained local militias, checked warning beacons, and guarded gunpowder stores"
+            "bullet": "Each shire was headed by a nobleman named Lord Lieutenant, usually a Privy Councillor."
           },
           {
             "hint": "Gentry judge courts",
-            "bullet": "Justices of the Peace met at Quarter Sessions → fined Catholics, fixed wages, repaired bridges, and checked poor relief"
+            "bullet": "Lords Lieutenant commanded county militias and inspected warning beacons."
           }
         ],
         "context": [
@@ -459,21 +459,21 @@
     "lesson_3": [
       {
         "stage": 1,
-        "prose_hash": "60c471005a",
-        "prose_fp": "f7b5319f",
+        "prose_hash": "7a9e96db04",
+        "prose_fp": "e8c934a3",
         "question_hash": "18c7bf6608",
         "passage": [
           {
             "hint": "Doubts over women",
-            "bullet": "Preachers like John Knox claimed female rule broke nature → courtiers doubted a queen could lead armies"
+            "bullet": "Ruling as an unmarried queen broke every Tudor custom."
           },
           {
             "hint": "Trap of marriage",
-            "bullet": "Tudor law made wives obey husbands → marrying risked handing England to a foreign king or English faction"
+            "bullet": "Preachers like John Knox claimed women could not lead men."
           },
           {
             "hint": "1562 smallpox panic",
-            "bullet": "Smallpox nearly killed Elizabeth in 1562 with no named heir → sparked terror of Catholic Mary, Queen of Scots"
+            "bullet": "Worse, law expected wives to obey husbands."
           }
         ],
         "context": [
@@ -504,21 +504,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "30b7d31cf1",
-        "prose_fp": "123c325d",
+        "prose_hash": "664b4b80c8",
+        "prose_fp": "d3b0df46",
         "question_hash": "9ab7ccbaff",
         "passage": [
           {
             "hint": "Stalling Philip II",
-            "bullet": "Philip II offered marriage in 1559 to keep England Catholic → Elizabeth stalled politely until passing her Church settlement"
+            "bullet": "Months into her reign, Elizabeth met powerful suitors."
           },
           {
             "hint": "Crowds hated Spain",
-            "bullet": "Subjects blamed Spain for losing Calais and Mary I's burnings → meant marrying Philip would spark furious backlash"
+            "bullet": "Her sister’s husband, King Philip II of Spain."
           },
           {
             "hint": "Scandal hits Dudley",
-            "bullet": "Robert Dudley's wife Amy Robsart died mysteriously in 1560 → Cecil warned marrying Dudley would trigger noble rebellion"
+            "bullet": "Most subjects hated Spain after Calais fell and Mary’s burnings."
           }
         ],
         "context": [
@@ -549,21 +549,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "49287323c2",
-        "prose_fp": "7e7e8096",
+        "prose_hash": "1b6bd5afb6",
+        "prose_fp": "570b2de6",
         "question_hash": "546a25e27c",
         "passage": [
           {
             "hint": "Playing the French card",
-            "bullet": "Elizabeth courted Catholic Duke of Anjou in the late 1570s → aimed to pull France against Spanish power"
+            "bullet": "By the late 1570s."
           },
           {
             "hint": "Fierce public protest",
-            "bullet": "Puritan lawyer John Stubbs printed a warning against a French Catholic husband → lost his right hand on the scaffold"
+            "bullet": "Though Anjou was twenty-two years younger and Catholic, Elizabeth called him her \"Frog\", kissed him at Greenwich."
           },
           {
             "hint": "End of marriage talks",
-            "bullet": "Facing weeping court ladies and a split Council → Elizabeth paid Anjou off in 1581 and ended all talks"
+            "bullet": "At home, the Anjou courtship divided England."
           }
         ],
         "context": [
@@ -590,25 +590,25 @@
             "stem": "With her Privy Council split and memories of the 1572 ____________ Massacre raw, Elizabeth paid Anjou off in ____________."
           }
         ],
-        "watch_out": "At forty-five, Elizabeth likely used the Anjou talks mainly for foreign diplomacy—not because she truly wanted a child or husband."
+        "watch_out": "At forty-five."
       },
       {
         "stage": 4,
-        "prose_hash": "b10027d48a",
-        "prose_fp": "f93e2ba0",
+        "prose_hash": "4e147876f7",
+        "prose_fp": "fe37e8ac",
         "question_hash": "766ced3be9",
         "passage": [
           {
             "hint": "Married to England",
-            "bullet": "Elizabeth declared herself married to England as the Virgin Queen → turned singleness into sacred duty"
+            "bullet": "Having turned down every suitor, Elizabeth turned singleness into proud myth."
           },
           {
             "hint": "Yearly crown festivals",
-            "bullet": "Every 17 November brought ringing church bells and noble jousts → turned Accession Day into Protestant pride"
+            "bullet": "She declared herself wed to the Kingdom of England as the radiant Virgin Queen."
           },
           {
             "hint": "Carefully checked portraits",
-            "bullet": "Council agents destroyed poor paintings and issued approved patterns → used globes and ermines to project power"
+            "bullet": "Every 17 November, bells rang and nobles held grand Accession Day jousts marking her crown."
           }
         ],
         "context": [
@@ -645,15 +645,15 @@
         "passage": [
           {
             "hint": "Twenty-three year shield",
-            "bullet": "Keeping Philip II, Archduke Charles, and Anjou guessing from 1559 to 1581 → stopped a joint Catholic crusade"
+            "bullet": "Looking across twenty-three years of courtship from 1559 to 1581."
           },
           {
             "hint": "Zero cost in castles",
-            "bullet": "Dangling marriage kept foreign powers talking for free → bought peace without spending scarce English tax money"
+            "bullet": "She kept Philip II, Archduke Charles of Austria, and the French Anjou match alive whenever danger threatened."
           },
           {
             "hint": "Price of no heir",
-            "bullet": "Refusing to name an heir fuelled Mary Stuart plots until 1587 → yet James I took over calmly in 1603"
+            "bullet": "This stopped France and Spain forming a united Catholic crusade against England without sacrificing castles or coin."
           }
         ],
         "context": [
@@ -692,15 +692,15 @@
         "passage": [
           {
             "hint": "Old guard dies",
-            "bullet": "Dudley, Walsingham, Hatton, and Burghley all died between 1588 and 1598 → left younger courtiers scrambling for jobs"
+            "bullet": "The 1590s tested Queen Elizabeth I as severely as any decade of her reign."
           },
           {
             "hint": "Costly 1590s wars",
-            "bullet": "Long war with Spain and Hugh O'Neill's Irish revolt drained money → forced heavy taxes and hated monopolies"
+            "bullet": "Within ten years, death stripped away her trusted inner circle."
           },
           {
             "hint": "Famine hits families",
-            "bullet": "Four failed harvests in 1594–97 sent bread prices soaring → made glittering royal portraits look distant from suffering"
+            "bullet": "With an ageing, childless queen approaching seventy, hungry younger courtiers fought desperately for offices and access."
           }
         ],
         "context": [
@@ -731,21 +731,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "932aaa2172",
-        "prose_fp": "38d361ec",
+        "prose_hash": "1fbc83bb5b",
+        "prose_fp": "810b5e09",
         "question_hash": "e490817ffb",
         "passage": [
           {
             "hint": "Two bitter rivals",
-            "bullet": "Organised clerk Robert Cecil clashed with dashing war hero Earl of Essex → replaced earlier balanced teamwork with hatred"
+            "bullet": "Unlike Elizabeth’s earlier ministers, the two rivals of the 1590s despised one another."
           },
           {
             "hint": "Fight over patronage",
-            "bullet": "While Essex fought at sea in 1596, Cecil gave top jobs to allies → enraged Essex and his hungry followers"
+            "bullet": "Short, hunchbacked Robert Cecil was Lord Burghley’s brilliantly organised son."
           },
           {
             "hint": "Boxed ears row",
-            "bullet": "In a 1598 Council row over Ireland, Elizabeth boxed Essex's ears → he half-drew his sword and broke trust"
+            "bullet": "Opposite him stood handsome, fiery Robert Devereux, Earl of Essex—Leicester’s stepson and the Queen’s bright new favourite."
           }
         ],
         "context": [
@@ -776,21 +776,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "9d82a4c85f",
-        "prose_fp": "b5f0448a",
+        "prose_hash": "8af16ecb9b",
+        "prose_fp": "e79cbfee",
         "question_hash": "d4e5e97b8a",
         "passage": [
           {
             "hint": "1599 Irish failure",
-            "bullet": "Essex led sixteen thousand troops to Ireland in 1599 → wasted money, made a private truce, and knighted officers"
+            "bullet": "In 1599, Essex marched to Ireland commanding sixteen thousand soldiers to crush Tyrone’s Rebellion—yet accomplished nothing."
           },
           {
             "hint": "Uninvited chamber entry",
-            "bullet": "Essex burst muddy into Elizabeth's unguarded bedroom before she wore her wig → shattered what stayed of royal patience"
+            "bullet": "Ignoring direct royal orders, he agreed a private truce with Irish rebel leader Hugh O’Neill."
           },
           {
             "hint": "Ruined by debt",
-            "bullet": "Elizabeth stripped his posts and ended his sweet wines monopoly in 1600 → pushed desperate bankrupt Essex toward rebellion"
+            "bullet": "Bursting travel-stained into Elizabeth’s unguarded bedchamber before she wore her wig, Essex expected charm to save him."
           }
         ],
         "context": [
@@ -817,25 +817,25 @@
             "stem": "To punish him in autumn ____________, Elizabeth refused to renew Essex's main income monopoly on ____________."
           }
         ],
-        "watch_out": "Essex did not rebel out of high ideals—bankruptcy after losing his sweet wines licence pushed him into a desperate gamble."
+        "watch_out": "Essex did not rebel out of high ideals—bankruptcy after losing."
       },
       {
         "stage": 4,
-        "prose_hash": "8ae676e19d",
-        "prose_fp": "3a0f9bd4",
+        "prose_hash": "75e61b5cee",
+        "prose_fp": "ef91dd8a",
         "question_hash": "5e07dcbe45",
         "passage": [
           {
             "hint": "Locking up councillors",
-            "bullet": "On 8 February 1601, Essex locked four councillors inside his library → marched two hundred armed men into London"
+            "bullet": "By January 1601, Essex House on the Strand filled with debt-hit nobles and Puritans."
           },
           {
             "hint": "London stays shut",
-            "bullet": "Not a single citizen joined Essex → Robert Cecil branded him a traitor and guards barred Ludgate"
+            "bullet": "After paying Shakespeare’s players at the Globe to stage Richard II."
           },
           {
             "hint": "Swift arrest and death",
-            "bullet": "Royal cannon trapped Essex beside the Thames by evening → he surrendered and was beheaded on 25 February 1601"
+            "bullet": "When four royal lords came, he locked them inside and led two hundred armed men toward London."
           }
         ],
         "context": [
@@ -872,15 +872,15 @@
         "passage": [
           {
             "hint": "Charming angry MPs",
-            "bullet": "On 30 November 1601, Elizabeth cancelled hated monopolies → charmed 140 kneeling MPs with her Golden Speech"
+            "bullet": "Later that same year."
           },
           {
             "hint": "Secret Scottish letters",
-            "bullet": "Taxes, hunger, and Cecil's secret letters to King James VI → showed Elizabeth's final years carried real political strain"
+            "bullet": "Addressing 140 kneeling MPs at Whitehall, sixty-eight-year-old Elizabeth promised immediate cancellation of hated patents."
           },
           {
             "hint": "Peaceful 1603 handover",
-            "bullet": "Essex failed completely and MPs cheered her speech → let the crown pass calmly to James I in March 1603"
+            "bullet": "She told them: \"You never had, nor shall have, any that will love you better."
           }
         ],
         "context": [
@@ -907,7 +907,7 @@
             "stem": "When Elizabeth died peacefully in ____________, England passed smoothly to ____________ without rebellion."
           }
         ],
-        "watch_out": "Avoid saying Elizabeth's power totally collapsed—she crushed Essex in hours and won Parliament back, even while facing real 1590s strain."
+        "watch_out": "Avoid saying Elizabeth's power totally collapsed—she crushed Essex in hours and won Parliament back."
       }
     ],
     "lesson_5": [
@@ -919,15 +919,15 @@
         "passage": [
           {
             "hint": "God's fixed ladder",
-            "bullet": "Elizabethans believed God fixed every person inside the Great Chain of Being → saw challenging rank as a sin"
+            "bullet": "Elizabethan people believed God ordered all creation inside a strict ladder called the Great Chain of Being."
           },
           {
             "hint": "Rich noble feasts",
-            "bullet": "About fifty noble families and rich landowners wore velvet → ate venison, swan, roast beef, and sweet marzipan"
+            "bullet": "At the peak sat the Queen and roughly fifty titled noble families."
           },
           {
             "hint": "Poor cottage meals",
-            "bullet": "Farm labourers lived in smoky two-room cottages → ate coarse rye bread and pea pottage with weak ale"
+            "bullet": "Beneath this wealthy elite stood country gentlemen, yeomen farmers, craftsmen."
           }
         ],
         "context": [
@@ -954,25 +954,25 @@
             "stem": "By contrast, farm labourers lived in smoky two-room cottages, eating coarse ____________ bread and pea ____________."
           }
         ],
-        "watch_out": "The Great Chain of Being was not a written law—it was a religious belief used to keep ordinary people obedient in their rank."
+        "watch_out": "The Great Chain of Being was not a written law—it was a."
       },
       {
         "stage": 2,
-        "prose_hash": "0fc91f4f01",
-        "prose_fp": "4a781e20",
+        "prose_hash": "90bd02cda9",
+        "prose_fp": "2454b648",
         "question_hash": "e1e10e6127",
         "passage": [
           {
             "hint": "Gentry buy land",
-            "bullet": "Untitled gentry bought former church estates after abbey closures → turned efficient wool and grain farming into rising rents"
+            "bullet": "Elizabeth’s reign brought sharp growing prosperity for landowners and traders through the rise of the gentry."
           },
           {
             "hint": "New routes to power",
-            "bullet": "Smart gentry sons studied law, sat as MPs, and backed overseas trade → rivalled older barons in local wealth"
+            "bullet": "Unlike older barons, gentry held no noble titles."
           },
           {
             "hint": "Dress laws guard rank",
-            "bullet": "Elites wore starched ruffs and Venetian lace → Elizabeth passed sumptuary laws stopping merchants dressing like noble lords"
+            "bullet": "Selling wool and grain to rising towns raised rents fast."
           }
         ],
         "context": [
@@ -1009,15 +1009,15 @@
         "passage": [
           {
             "hint": "Castles to country homes",
-            "bullet": "Peace let builders swap dark castles for bright symmetrical houses → added tall chimneys, oak panelling, and long galleries"
+            "bullet": "Across peaceful counties, richer landowners launched what historians call the Great Rebuilding."
           },
           {
             "hint": "More glass than wall",
-            "bullet": "Bess of Hardwick and architect Robert Smythson built Hardwick Hall → giant clear-glass windows proclaimed enormous gentry wealth"
+            "bullet": "Medieval barons had built thick defensive castles with narrow arrow slits."
           },
           {
             "hint": "Yeomen upgrade cottages",
-            "bullet": "Below grand mansions, better-off yeomen farmers added glass windows and brick hearths → spread cleaner comfort down one tier"
+            "bullet": "Under Elizabeth, gentry builders replaced cramped dark halls with symmetrical brick and limestone houses."
           }
         ],
         "context": [
@@ -1044,25 +1044,25 @@
             "stem": "Beneath grand mansions, richer ____________ farmers upgraded wooden halls with glass ____________ and brick hearths."
           }
         ],
-        "watch_out": "The Great Rebuilding did not lift everyone—grand mansions and brick chimneys stopped at yeomen farmers, leaving poor labourers in smoky cottages."
+        "watch_out": "The Great Rebuilding did not lift everyone—grand mansions and brick chimneys stopped at yeomen farmers."
       },
       {
         "stage": 4,
-        "prose_hash": "c3a6d8a11c",
-        "prose_fp": "fdd8e24a",
+        "prose_hash": "3fe406d33d",
+        "prose_fp": "35465d15",
         "question_hash": "2dd232d593",
         "passage": [
           {
             "hint": "Seventy grammar schools",
-            "bullet": "Towns and merchants founded over seventy new grammar schools → drilled middling and elite boys in Latin and debate"
+            "bullet": "Finer houses came beside wider formal schooling for middle and elite boys."
           },
           {
             "hint": "Growing Oxford and Cambridge",
-            "bullet": "Oxford and Cambridge doubled student numbers alongside London's Inns of Court → trained future gentry MPs and JPs"
+            "bullet": "Towns and donors opened over seventy new grammar schools teaching Latin, Greek, speech."
           },
           {
             "hint": "Poor children left out",
-            "bullet": "Parish poor children worked fields from age seven → most girls learned only sewing, apart from rich heiresses"
+            "bullet": "Bright yeoman sons won free places beside gentry boys, learning law and estate sums."
           }
         ],
         "context": [
@@ -1089,25 +1089,24 @@
             "stem": "Parish poor children worked fields from age ____________, while most girls learned only needlework and ____________."
           }
         ],
-        "watch_out": "Do not claim everyone went to school—poor boys worked the land from seven, and almost all girls stayed outside grammar schools."
+        "watch_out": "Do not claim everyone went to school—poor boys worked the land from seven."
       },
       {
         "stage": 5,
-        "prose_hash": "3df0b4cdbe",
-        "prose_fp": "801428d1",
+        "prose_hash": "038c3d8208",
         "question_hash": "5f2e2b9f56",
         "passage": [
           {
-            "hint": "Gloriana myth and drama",
-            "bullet": "Poets, portraits, and escaping French religious war → helped later writers paint Elizabeth's reign as a romantic Golden Age"
+            "hint": "The ‘Golden Age’ Debate",
+            "bullet": "Later authors praised Elizabeth’s years as a warm ‘Golden Age’ of peace, verse, and pride."
           },
           {
-            "hint": "Inflation halves wages",
-            "bullet": "Rising population and soaring food inflation halved farm wages' real value → trapped millions of poor families in hardship"
+            "hint": "The ‘Golden Age’ Debate",
+            "bullet": "Court festivals, painted icons, and Edmund Spenser’s verse cast Elizabeth as \"Gloriana\" bringing calm after Mary’s burnings."
           },
           {
-            "hint": "Plague, torture, and famine",
-            "bullet": "Deadly plague waves, religious executions, and 1590s northern famine → proved the Golden Age mostly enriched wealthy elites"
+            "hint": "The ‘Golden Age’ Debate",
+            "bullet": "England escaped France’s bloody religious civil wars while plays, music, and great houses scaled new heights."
           }
         ],
         "context": [
@@ -1122,39 +1121,40 @@
         ],
         "stems": [
           {
-            "badge": "CULTURAL PEAKS",
-            "stem": "Tudor court poets such as ____________ promoted Gloriana while English ____________, music, and drama reached new heights."
+            "badge": "UNDERLYING MOTIVE",
+            "stem": "Seeking to secure ____________ without provoking ____________, ..."
           },
           {
-            "badge": "FALLING WAGES",
-            "stem": "Rising population and sharp food ____________ halved the real spending power of ____________ wages between 1550 and 1600."
+            "badge": "IMMEDIATE TRIGGER",
+            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
           },
           {
-            "badge": "ELITE GOLDEN AGE",
-            "stem": "Repeated outbreaks of deadly ____________, harsh religious executions, and 1590s ____________ meant wealth stayed with elites."
+            "badge": "WIDER CONTEXT",
+            "stem": "Given contemporary fears over ____________, this mattered because..."
           }
         ],
-        "watch_out": "A strong exam verdict accepts cultural growth in buildings and plays, yet proves rising prices and hunger made life harsh for the poor."
+        "watch_out": "Shows the \"Golden Age\" label fit wealthy patrons and playwrights far better than struggling day-labourers.",
+        "prose_fp": "d230e2d5"
       }
     ],
     "lesson_6": [
       {
         "stage": 1,
-        "prose_hash": "a57d96d8a9",
-        "prose_fp": "368201f5",
+        "prose_hash": "94ae119b7a",
+        "prose_fp": "bac54e37",
         "question_hash": "bb21ef8b71",
         "passage": [
           {
             "hint": "Refined noble sports",
-            "bullet": "Nobles and gentry hunted deer, flew falcons, fenced, and played tennis → used expensive hobbies to show high status"
+            "bullet": "Before purpose-built playhouses appeared, leisure in Elizabethan England reflected rank just as sharply as clothes and meals."
           },
           {
             "hint": "Noisy village holidays",
-            "bullet": "Villagers and apprentices played rough field football, danced round maypoles, and heard ballads → enjoyed shared fun on holy days"
+            "bullet": "Nobles and gentry filled private estates with costly deer hunts, falconry, fencing, real tennis."
           },
           {
             "hint": "Southwark blood arenas",
-            "bullet": "Crowds gambled pennies in Southwark arenas watching dogs fight chained bears, bulls, and cocks → mixed thrills with cruelty"
+            "bullet": "Educated courtiers wrote love sonnets and danced energetic galliards at Whitehall festivals."
           }
         ],
         "context": [
@@ -1181,25 +1181,25 @@
             "stem": "Across the Thames in ____________, crowds gambled pennies watching mastiff dogs attack chained ____________ and bulls."
           }
         ],
-        "watch_out": "Notice what overlapped and what split—both rich and poor loved music and cruel animal fights, yet hunting and tennis stayed elite."
+        "watch_out": "Notice what overlapped and what split—both rich and poor loved music and cruel animal fights."
       },
       {
         "stage": 2,
-        "prose_hash": "76d2a4a2ca",
-        "prose_fp": "5a6bc73d",
+        "prose_hash": "40a2c44f36",
+        "prose_fp": "53545502",
         "question_hash": "e78f532de7",
         "passage": [
           {
             "hint": "City bans inn plays",
-            "bullet": "Fearing rowdy crowds and plague, London banned inn-yard plays in 1574 → pushed actors to build outside city walls"
+            "bullet": "Early Tudor players wandered England acting on carts or inside noisy inn yards."
           },
           {
             "hint": "First playhouse 1576",
-            "bullet": "James Burbage leased land north in Shoreditch → opened England's first purpose-built playhouse, The Theatre, in 1576"
+            "bullet": "Fearing wild crowds and plague spread, London’s City Council banned inn-yard plays inside city walls in 1574."
           },
           {
             "hint": "Hauling timber to Southwark",
-            "bullet": "Richard Burbage moved The Theatre's oak frame across the Thames → built the Globe in Southwark in 1599"
+            "bullet": "Clever actor James Burbage leased ground north of walls in Shoreditch and built England’s first permanent playhouse."
           }
         ],
         "context": [
@@ -1230,21 +1230,21 @@
       },
       {
         "stage": 3,
-        "prose_hash": "ba46f6a157",
-        "prose_fp": "1f2d05b2",
+        "prose_hash": "f6a376e784",
+        "prose_fp": "ee61f635",
         "question_hash": "6451b0252c",
         "passage": [
           {
             "hint": "One penny to stand",
-            "bullet": "Servants and workers paid one penny to stand as groundlings → put ordinary crowds right beside the open stage"
+            "bullet": "Stages like the Rose and the Globe drew rich and poor together."
           },
           {
             "hint": "Covered seats for rich",
-            "bullet": "Paying two to sixpence bought covered gallery benches or stage seats → separated wealthy buyers from rain and mud"
+            "bullet": "Dropping a penny in a box let servants, troops."
           },
           {
             "hint": "Afternoon tricks and boys",
-            "bullet": "Afternoon plays used cannon shots, trapdoors, and rich cast-off velvet → teenage boys played female roles like Juliet"
+            "bullet": "Two or three pence bought dry benches in three oak galleries."
           }
         ],
         "context": [
@@ -1271,7 +1271,7 @@
             "stem": "Because women were banned from acting professionally, skilled teenage ____________ played Juliet and ____________."
           }
         ],
-        "watch_out": "Rich and poor watched the exact same play together, yet ticket prices still separated wet standing groundlings from covered seats."
+        "watch_out": "Rich and poor watched the exact same play together."
       },
       {
         "stage": 4,
@@ -1281,15 +1281,15 @@
         "passage": [
           {
             "hint": "Law threatens actors",
-            "bullet": "Under the 1572 Vagabonds Act, unlicensed players faced whipping → forced acting troupes to win noble protectors"
+            "bullet": "Acting could easily cross the law without high-level protection."
           },
           {
             "hint": "Lords badge troupes",
-            "bullet": "Leicester, the Lord Admiral, and even Queen Elizabeth lent their names → gave players legal safety and prestige"
+            "bullet": "Under the 1572 Vagabonds Act, strolling players without a lord’s licence could be whipped as sturdy beggars."
           },
           {
             "hint": "Shakespeare blends humour",
-            "bullet": "William Shakespeare wrote for the Lord Chamberlain's Men → mixed groundling jokes with court poetry and new words"
+            "bullet": "Leading acting companies therefore sought powerful noble patrons for legal safety."
           }
         ],
         "context": [
@@ -1320,21 +1320,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "00bb3f1181",
-        "prose_fp": "fb29e6c5",
+        "prose_hash": "f59bac44ca",
+        "prose_fp": "32cd2376",
         "question_hash": "e237495c84",
         "passage": [
           {
             "hint": "Queen shields plays",
-            "bullet": "Elizabeth loved Christmas plays and appointed the Master of the Revels → checked scripts for loyalty and kept theatres open"
+            "bullet": "Sharply split attitudes to the theatre ran down Tudor life."
           },
           {
             "hint": "Puritans hate sin",
-            "bullet": "Puritan preachers attacked theatres as dens of sin → hated Sabbath-breaking and boys wearing women's clothes"
+            "bullet": "Stages survived solely through strong support from court."
           },
           {
             "hint": "Mayor fears crime",
-            "bullet": "London's Lord Mayor hated apprentices skipping work and pickpocket crowds → yet only severe plague shut stages down"
+            "bullet": "Elizabeth watched plays at Christmas."
           }
         ],
         "context": [
@@ -1361,27 +1361,27 @@
             "stem": "Inside city walls, London's ____________ hated apprentices skipping workshops, yet plays stayed open unless ____________ struck."
           }
         ],
-        "watch_out": "City authorities and Puritans opposed theatres for different reasons—Puritans hated sin and cross-dressing, while mayors feared crime, idleness, and plague."
+        "watch_out": "City authorities and Puritans opposed theatres for different reasons—Puritans hated sin and cross-dressing."
       }
     ],
     "lesson_7": [
       {
         "stage": 1,
-        "prose_hash": "460bc14b78",
-        "prose_fp": "362645b9",
+        "prose_hash": "bc51e1ae7b",
+        "prose_fp": "2ed4f5df",
         "question_hash": "c36808354f",
         "passage": [
           {
             "hint": "Population jumps fast",
-            "bullet": "England's population grew over a third past four million by 1600 → pushed landless younger sons onto roads"
+            "bullet": "The sharp increase in poverty across Elizabeth’s reign began with relentless population growth."
           },
           {
             "hint": "Food costs soar",
-            "bullet": "Coin debasement and silver imports drove wheat prices up fourfold → made real wages buy far less bread"
+            "bullet": "Between 1540 and 1600, England’s population jumped by more than a third, climbing past four million people."
           },
           {
             "hint": "Four failed harvests",
-            "bullet": "Wet cold summers ruined four harvests in 1594–97 → plunged ordinary working families suddenly into begging"
+            "bullet": "Villages could not create enough farm work for younger sons."
           }
         ],
         "context": [
@@ -1412,21 +1412,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "38f9084dca",
-        "prose_fp": "8b7b4f2d",
+        "prose_hash": "04edb58ed7",
+        "prose_fp": "911dc69d",
         "question_hash": "890ecc8233",
         "passage": [
           {
             "hint": "Hedges replace ploughmen",
-            "bullet": "Landlords hedged shared fields for sheep enclosure and raised rents → one shepherd replaced a dozen farm workers"
+            "bullet": "Farm shifts deepened village pain."
           },
           {
             "hint": "Cloth trade collapses",
-            "bullet": "Rows with Spain closed Antwerp cloth markets → cost village spinners vital extra wool earnings"
+            "bullet": "Seeking fast wool cash."
           },
           {
             "hint": "Abbey charity gone",
-            "bullet": "Henry VIII's closure of monasteries removed free bread and sick beds → left towns facing wandering jobless soldiers"
+            "bullet": "One shepherd and dog worked fields that once hired twelve ploughmen."
           }
         ],
         "context": [
@@ -1453,25 +1453,25 @@
             "stem": "After Henry VIII carried out the ____________ of monasteries in the 1530s, towns struggled with homeless travellers and wounded ____________."
           }
         ],
-        "watch_out": "Do not exaggerate enclosure alone—it wrecked local villages, yet happened alongside cloth slumps and the older loss of monastery aid."
+        "watch_out": "Do not exaggerate enclosure alone—it wrecked local villages."
       },
       {
         "stage": 3,
-        "prose_hash": "d122409c71",
-        "prose_fp": "57885308",
+        "prose_hash": "bab68d6725",
+        "prose_fp": "799cdff3",
         "question_hash": "dc6ec8b0de",
         "passage": [
           {
             "hint": "Two clear labels",
-            "bullet": "Elizabethans pitied deserving elderly or disabled neighbours → feared wandering able beggars as lazy threats to order"
+            "bullet": "Shifting attitudes to poverty mixed honest Christian pity with sharp class fear."
           },
           {
             "hint": "Lurid beggar books",
-            "bullet": "Thomas Harman's 1567 book spread panic about fake sores and plague → turned public mood against sturdy beggars"
+            "bullet": "Most folk backed helping weak or deserving poor."
           },
           {
             "hint": "Harsh 1572 punishments",
-            "bullet": "Fear of riots drove Parliament's 1572 Vagabonds Act → ordered caught vagrants whipped, ear-bored, or hanged on repeat"
+            "bullet": "Yet wandering fit beggars without masters, called vagabonds or the idle poor."
           }
         ],
         "context": [
@@ -1498,7 +1498,7 @@
             "stem": "To frighten wandering beggars, Parliament's ____________ Vagabonds Act ordered caught vagrants ____________ and bored with hot iron."
           }
         ],
-        "watch_out": "Elizabethans did not hate all poor people—they helped settled sick neighbours, while punishing wandering strangers out of fear of crime."
+        "watch_out": "Elizabethans did not hate all poor people—they helped settled sick neighbours."
       },
       {
         "stage": 4,
@@ -1508,15 +1508,15 @@
         "passage": [
           {
             "hint": "Norwich checks facts",
-            "bullet": "Norwich's 1570 Census proved two thousand poor were mainly widows and spinners → launched paid wool spinning using local taxes"
+            "bullet": "Before national law caught up, progressive Tudor towns proved punishment alone never fed hungry streets."
           },
           {
             "hint": "Town work schemes",
-            "bullet": "Ipswich opened a youth hospital in 1569 and York set weaving work → tested practical aid before national laws"
+            "bullet": "In 1570, Norwich magistrates carried out a house-by-house Census of the Poor."
           },
           {
             "hint": "Rich men fund homes",
-            "bullet": "Lord Burghley endowed Stamford almshouses in 1597 for twelve old men → showed private Christian duty"
+            "bullet": "Over two thousand townsfolk needed help—mostly poor female spinners and widows, not lazy rogues."
           }
         ],
         "context": [
@@ -1543,7 +1543,7 @@
             "stem": "In 1597, statesman William Cecil endowed ____________ in Stamford to shelter ____________ elderly men."
           }
         ],
-        "watch_out": "Smart poverty reform began in towns like Norwich, Ipswich, and York thirty years before Parliament copied them nationwide in 1601."
+        "watch_out": "Smart poverty reform began in towns like Norwich, Ipswich."
       },
       {
         "stage": 5,
@@ -1553,15 +1553,15 @@
         "passage": [
           {
             "hint": "1590s crisis forces action",
-            "bullet": "Four failed harvests, begging soldiers, and 1596 Oxfordshire riots → forced Parliament to pass the 1601 Poor Law"
+            "bullet": "By the late 1590s, the sheer seriousness of the problem forced bold national government action."
           },
           {
             "hint": "Parish tax and overseers",
-            "bullet": "Every parish appointed unpaid Overseers to collect a mandatory poor rate → funded local aid across all England"
+            "bullet": "Four bad harvests 1594–97 doubled wheat prices, wounded veterans begged along highways."
           },
           {
             "hint": "Three clear outcomes",
-            "bullet": "Sick elders got food and jobless adults spun wool → refusers went to Houses of Correction"
+            "bullet": "Fearing revolt during Spanish war, Parliament codified 1597 measures into the 1601 Elizabethan Poor Law."
           }
         ],
         "context": [
@@ -1588,7 +1588,7 @@
             "stem": "Able jobless adults received parish ____________ or flax to earn pay, while refusers went to ____________."
           }
         ],
-        "watch_out": "The 1601 Poor Law still kept punishments for people who refused work—it combined tough Houses of Correction with parish work and aid."
+        "watch_out": "The 1601 Poor Law still kept punishments for people who refused."
       }
     ],
     "lesson_8": [
@@ -1600,15 +1600,15 @@
         "passage": [
           {
             "hint": "Finding fresh markets",
-            "bullet": "Rows with Spain shut Antwerp cloth trade in the 1560s → pushed London merchants into joint-stock ocean voyages"
+            "bullet": "Before Elizabeth’s reign, most English ships hugged European coasts carrying woollen cloth to Antwerp."
           },
           {
             "hint": "Better charts and tools",
-            "bullet": "Printed Mercator maps and brass astrolabes replaced guesswork → helped captains find latitude across open oceans"
+            "bullet": "When disputes with Catholic Spain disrupted Netherlands ports in the 1560s."
           },
           {
             "hint": "Faster race-built ships",
-            "bullet": "Matthew Baker's nimble race-built galleons carried lower decks and heavy guns → outran and outgunned taller foreign ships"
+            "bullet": "Seeking direct routes to Russia, Africa, and Asia, English gentlemen pooled risks inside joint-stock partnerships."
           }
         ],
         "context": [
@@ -1639,21 +1639,21 @@
       },
       {
         "stage": 2,
-        "prose_hash": "194b686086",
-        "prose_fp": "3ede489f",
+        "prose_hash": "ee6c20648b",
+        "prose_fp": "903317e8",
         "question_hash": "d11de42091",
         "passage": [
           {
             "hint": "Raiding West Africa",
-            "bullet": "From 1562 to 1568, John Hawkins raided Guinea towns → kidnapped over twelve hundred African men, women, and children"
+            "bullet": "Plymouth captain John Hawkins first won court backers by smashing Spain’s closed American trade."
           },
           {
             "hint": "Breaking Spain's monopoly",
-            "bullet": "Hawkins sold enslaved survivors illegally for silver and hides in the Caribbean → launched England into transatlantic slavery"
+            "bullet": "From 1562 to 1568, Hawkins ran three armed raids on West Africa’s Guinea coast."
           },
           {
             "hint": "1568 Mexican ambush",
-            "bullet": "Spanish ships trapped Hawkins at San Juan de Ulúa in 1568 → sank his squad and sparked Drake's hatred"
+            "bullet": "Armed crews burned towns and seized over 1,200 African men, women, and children."
           }
         ],
         "context": [
@@ -1680,25 +1680,25 @@
             "stem": "A Spanish fleet ambushed Hawkins in ____________ at ____________ in Mexico, sparking lifelong hatred in Francis Drake."
           }
         ],
-        "watch_out": "Never soften Hawkins's voyages as harmless trade—he burned West African towns and launched England into the brutal transatlantic slave trade."
+        "watch_out": "Never soften Hawkins's voyages as harmless trade—he burned West African."
       },
       {
         "stage": 3,
-        "prose_hash": "54efbbb98a",
-        "prose_fp": "4d7c265c",
+        "prose_hash": "c543851fc9",
+        "prose_fp": "e61cc222",
         "question_hash": "8b3b515de6",
         "passage": [
           {
             "hint": "Secret royal backing",
-            "bullet": "Elizabeth and Walsingham secretly backed Drake's 1577 privateering voyage → let him raid Spain while claiming innocence"
+            "bullet": "Chasing glory and silver."
           },
           {
             "hint": "Pacific silver raid",
-            "bullet": "Sailing the Golden Hind alone into the Pacific → Drake captured Spain's treasure ship Cacafuego off Peru"
+            "bullet": "Elizabeth and Walsingham secretly backed his anti-Spanish privateering, or state-backed raiding."
           },
           {
             "hint": "4,700 per cent return",
-            "bullet": "Returning round the globe in 1580 with spices and silver → Drake won a knighthood and enraged Philip II"
+            "bullet": "Wild storms off South America cost four of five vessels as."
           }
         ],
         "context": [
@@ -1725,7 +1725,7 @@
             "stem": "Returning home in 1580, Drake earned investors a ____________ per cent profit and Elizabeth ____________ him, infuriating Philip II."
           }
         ],
-        "watch_out": "Drake did not sail just to map new oceans—his real goal was raiding Spanish silver under secret royal privateering orders."
+        "watch_out": "Drake did not sail just to map new oceans—his real."
       },
       {
         "stage": 4,
@@ -1735,15 +1735,15 @@
         "passage": [
           {
             "hint": "Organiser stayed home",
-            "bullet": "Walter Raleigh won a 1584 patent for Virginia and raised funds → Elizabeth kept him at court instead of sailing"
+            "bullet": "While Drake chased silver, flamboyant courtier Sir Walter Raleigh championed permanent English settlement in North America."
           },
           {
             "hint": "Violence ruins trust",
-            "bullet": "Late arrival wrecked harvests at Roanoke Island → English soldiers stole corn and killed Secotan chief Wingina"
+            "bullet": "Elizabeth granted him a 1584 patent to plant a royal colony named \"Virginia\"."
           },
           {
             "hint": "Lost 1587 settlers",
-            "bullet": "The 1588 Armada delayed supply ships for three years → John White returned in 1590 to empty huts marked CROATOAN"
+            "bullet": "Raleigh raised private funds and recruited farmers, artisans, and families."
           }
         ],
         "context": [
@@ -1770,7 +1770,7 @@
             "stem": "Delayed three years by the 1588 Armada, leader ____________ returned in 1590 to empty huts marked ____________."
           }
         ],
-        "watch_out": "Do not write that Walter Raleigh sailed to Roanoke himself—he paid for and planned the voyages while staying in England."
+        "watch_out": "Do not write that Walter Raleigh sailed to Roanoke himself—he."
       },
       {
         "stage": 5,
@@ -1780,15 +1780,15 @@
         "passage": [
           {
             "hint": "Organised trade companies",
-            "bullet": "Joint-stock companies outlasted risky piracy → let London investors pool cash for distant overland and ocean routes"
+            "bullet": "Long-term change came less from risky piracy than from organised voyages and trade."
           },
           {
             "hint": "Ottoman trade treaties",
-            "bullet": "Elizabeth signed treaties with Sultan Murad III → her 1581 Levant Company brought Middle Eastern silk and currants home"
+            "bullet": "Because single voyages risked ruin, London investors formed joint-stock companies sharing costs."
           },
           {
             "hint": "1600 Asian charter",
-            "bullet": "Elizabeth chartered the East India Company in December 1600 → Lancaster's 1601 voyage broke Portuguese Asian spice control"
+            "bullet": "Following the Arctic Muscovy Company 1555, Elizabeth signed treaties with Ottoman Sultan Murad III."
           }
         ],
         "context": [
@@ -1815,7 +1815,7 @@
             "stem": "English merchant James Lancaster led a ____________ expedition to Sumatra that broke ____________ spice monopolies."
           }
         ],
-        "watch_out": "Elizabethan ocean power did not build lasting colonies yet—its real success lay in joint-stock companies like the Levant and East India companies."
+        "watch_out": "Elizabethan ocean power did not build lasting colonies yet—its real success."
       }
     ],
     "lesson_9": [
@@ -1827,15 +1827,15 @@
         "passage": [
           {
             "hint": "Governor not Head",
-            "bullet": "The 1559 Act of Supremacy named Elizabeth Supreme Governor → softened Catholic and Puritan shock at female church rule"
+            "bullet": "Inheriting a realm bruised by rapid religious switches under Edward VI and Catholic Mary I."
           },
           {
             "hint": "One-shilling fines",
-            "bullet": "The Act of Uniformity required English Prayer Book services → set a low one-shilling fine for missing Sunday church"
+            "bullet": "Her 1559 Act of Supremacy named her \"Supreme Governor\" of the Church of England."
           },
           {
             "hint": "Keeping traditional look",
-            "bullet": "Elizabeth's Middle Way kept cathedrals, choirs, bishops, and priest robes → helped most English Catholics conform quietly in the 1560s"
+            "bullet": "Choosing \"Governor\" rather than \"Head\" helped uneasy Catholics and Protestants accept a female church ruler."
           }
         ],
         "context": [
@@ -1862,7 +1862,7 @@
             "stem": "Keeping bishops, choirs, and priest robes let most English ____________ attend parish church quietly during the ____________."
           }
         ],
-        "watch_out": "The Middle Way was still firmly Protestant in belief—it only kept familiar church robes, music, and bishops to win Catholic acceptance."
+        "watch_out": "The Middle Way was still firmly Protestant in belief—it only kept familiar church robes, music."
       },
       {
         "stage": 2,
@@ -1872,15 +1872,15 @@
         "passage": [
           {
             "hint": "Earls lose local power",
-            "bullet": "Northern Catholic earls resented losing border influence and plotted a Norfolk-Mary match → led four thousand horsemen into Durham"
+            "bullet": "Early religious quiet cracked in November 1569 when the Catholic."
           },
           {
             "hint": "Latin Mass returns",
-            "bullet": "Rebels smashed Protestant tables and burned English Bibles in Durham Cathedral → restored forbidden Latin Mass"
+            "bullet": "Angry at losing border influence—and stirred by schemes to wed Mary."
           },
           {
             "hint": "Swift crush and hangings",
-            "bullet": "No Spanish troops came and southern Catholics stayed loyal → earls fled north and roughly 450 villagers were hanged"
+            "bullet": "Rebels tore down Protestant tables, burned English Bibles, and celebrated forbidden Latin Mass."
           }
         ],
         "context": [
@@ -1917,15 +1917,15 @@
         "passage": [
           {
             "hint": "Pope cuts Elizabeth off",
-            "bullet": "Pope Pius V's 1570 Papal Bull excommunicated Elizabeth → told English Catholics to stop obeying her laws"
+            "bullet": "Too late to save the northern earls."
           },
           {
             "hint": "Nailed to London gate",
-            "bullet": "John Felton nailed the decree to the Bishop of London's gate → was executed as Parliament banned papal bulls"
+            "bullet": "His Latin decree Regnans in Excelsis pronounced Elizabeth’s excommunication, calling her a pretended queen."
           },
           {
             "hint": "All Catholics look suspect",
-            "bullet": "Rome's order split loyalty and faith → made Privy Councillors treat peaceful English Catholics as potential traitors"
+            "bullet": "The Papal Bull commanded English Catholics never to obey her laws, threatening her supporters with excommunication too."
           }
         ],
         "context": [
@@ -1952,7 +1952,7 @@
             "stem": "Furious councillors passed new ____________ laws making papal decrees high treason and turning suspicion onto every English ____________."
           }
         ],
-        "watch_out": "The 1570 Papal Bull backfired on English Catholics—it forced them to choose between their Pope and their Queen, ending quiet 1560s peace."
+        "watch_out": "The 1570 Papal Bull backfired on English Catholics—it forced them to choose between their Pope and their Queen."
       },
       {
         "stage": 4,
@@ -1962,15 +1962,15 @@
         "passage": [
           {
             "hint": "Young priests from Douai",
-            "bullet": "William Allen trained priests at Douai from 1568 → disguised young missionaries slipped into England to keep Catholicism alive"
+            "bullet": "Elizabeth’s council hoped aged Catholic priests would die off, letting English Catholicism fade quietly."
           },
           {
             "hint": "Wall hiding places",
-            "bullet": "Gentry families sheltered hunted priests → carpenter Nicholas Owen built clever secret priest holes inside walls"
+            "bullet": "Instead, exiled scholar William Allen opened a seminary at Douai in 1568."
           },
           {
             "hint": "Campion racked and hanged",
-            "bullet": "Jesuit Edmund Campion preached across England in 1580 → was caught, tortured on the rack, and executed in 1581"
+            "bullet": "From 1574, fearless young priests slipped across the Channel disguised as merchants."
           }
         ],
         "context": [
@@ -1997,7 +1997,7 @@
             "stem": "Sneaking into England in ____________, Jesuit leader ____________ was tracked by Walsingham's spies, racked, and executed in 1581."
           }
         ],
-        "watch_out": "Campion insisted he came only for souls, not politics, yet Elizabeth's Council treated Jesuit links to Rome as high treason."
+        "watch_out": "Campion insisted he came only for souls, not politics."
       },
       {
         "stage": 5,
@@ -2007,15 +2007,15 @@
         "passage": [
           {
             "hint": "Crushing twenty-pound fines",
-            "bullet": "In 1581, fines for missing Anglican church jumped to twenty pounds a month → threatened Catholic gentry with ruin"
+            "bullet": "Shocked by plots and Jesuit preaching, Parliament escalated pressure through stricter recusancy laws."
           },
           {
             "hint": "Death for priest helpers",
-            "bullet": "The 1585 Priests Act made overseas priests traitors → York housewife Margaret Clitherow was pressed to death for hiding them"
+            "bullet": "In 1581, fines for missing Anglican church leaped from a shilling weekly to twenty pounds per month."
           },
           {
             "hint": "Loyal in 1588 crisis",
-            "bullet": "By 1600 under two per cent stayed open recusants → most English Catholics backed Elizabeth against Spain's 1588 Armada"
+            "bullet": "The 1585 Priests Act made simply being an overseas priest in England high treason."
           }
         ],
         "context": [
@@ -2048,21 +2048,21 @@
     "lesson_10": [
       {
         "stage": 1,
-        "prose_hash": "59f19a3590",
-        "prose_fp": "c45c4f79",
+        "prose_hash": "476dbd7979",
+        "prose_fp": "be740904",
         "question_hash": "e01ebd6f04",
         "passage": [
           {
             "hint": "Returned Geneva exiles",
-            "bullet": "Exiles returning from John Calvin's Geneva wanted pure scripture worship → hated saints' days, organs, kneeling, and chapel crosses"
+            "bullet": "While Catholics wished Elizabeth’s Church were less Protestant, zealous Puritans insisted it had stopped halfway."
           },
           {
             "hint": "Moderates want mild reform",
-            "bullet": "Most Puritans like Walsingham and Leicester accepted Elizabeth as Governor → only pushed peacefully for simpler church services"
+            "bullet": "Many had fled Mary I’s burnings to Geneva under Swiss reformer John Calvin."
           },
           {
             "hint": "Presbyterians and tiny splitters",
-            "bullet": "Thomas Cartwright's Presbyterians wanted elders instead of bishops → only a tiny Separatist fringe wanted to leave completely"
+            "bullet": "Returning exiles wanted to \"purify\" worship strictly by scripture."
           }
         ],
         "context": [
@@ -2099,15 +2099,15 @@
         "passage": [
           {
             "hint": "Row over white robes",
-            "bullet": "Elizabeth insisted priests wear white surplices and square caps → Puritans saw them as popish and wore black gowns"
+            "bullet": "Early trouble erupted over clerical dress, or vestments."
           },
           {
             "hint": "Parker's 1566 rulebook",
-            "bullet": "Archbishop Matthew Parker issued his 1566 Book of Advertisements → set clear rules on robes and communion order"
+            "bullet": "Elizabeth insisted priests wear clean white surplices and square caps to command parish respect."
           },
           {
             "hint": "Thirty-seven lose parishes",
-            "bullet": "Thirty-seven London clergy refused the model robes and lost jobs → Elizabeth also stopped MPs changing the Prayer Book in 1571"
+            "bullet": "Convinced surplices smelled of Rome, many Puritan clergy preached in plain black gowns instead."
           }
         ],
         "context": [
@@ -2144,15 +2144,15 @@
         "passage": [
           {
             "hint": "Clergy preaching meetings",
-            "bullet": "Prophesyings gathered town clergy to practise sermons and study scripture → helped Archbishop Grindal raise poor village preaching"
+            "bullet": "When Parker died in 1575, Elizabeth chose evangelical Edmund Grindal as Archbishop."
           },
           {
             "hint": "Queen bans meetings",
-            "bullet": "Fearing unlicensed meetings bred criticism of monarchy and bishops → Elizabeth ordered Grindal to ban prophesyings in 1576"
+            "bullet": "Instead, a bitter clash exploded over prophesyings."
           },
           {
             "hint": "Brave bishop suspended",
-            "bullet": "Grindal wrote that God's Word outranked earthly queens → Elizabeth put him under house arrest until 1583"
+            "bullet": "These day-long regional meetings let town clergy practise sermons and discuss Bible verses."
           }
         ],
         "context": [
@@ -2179,25 +2179,25 @@
             "stem": "After writing that God's Word overruled ____________ kings, Grindal was suspended under house arrest until ____________."
           }
         ],
-        "watch_out": "Grindal was not a radical Presbyterian—he was a loyal Archbishop who refused to stop clergy training just because Elizabeth feared dissent."
+        "watch_out": "Grindal was not a radical Presbyterian—he was a loyal Archbishop who."
       },
       {
         "stage": 4,
-        "prose_hash": "a7e7f4acc6",
-        "prose_fp": "b19e3365",
+        "prose_hash": "0911d30080",
+        "prose_fp": "ccca6d02",
         "question_hash": "948aa2a33d",
         "passage": [
           {
             "hint": "Strict Three Articles",
-            "bullet": "Archbishop Whitgift banned unauthorised sermons in 1583 → forced every priest to swear his strict Three Articles"
+            "bullet": "Learning from Grindal’s refusal, Elizabeth picked hardline bishop John Whitgift in 1583."
           },
           {
             "hint": "Hundreds face sack",
-            "bullet": "Three to four hundred clergy initially refused to swear every Prayer Book line → even Burghley thought Whitgift too harsh"
+            "bullet": "Whitgift banned preaching meets at once and issued strict Three Articles."
           },
           {
             "hint": "Court breaks underground",
-            "bullet": "Backed firmly by Elizabeth, Whitgift used the High Commission oath → shattered secret Presbyterian groups across the Midlands"
+            "bullet": "Every priest had to swear backing for the Queen’s Church headship, every Prayer Book word."
           }
         ],
         "context": [
@@ -2234,15 +2234,15 @@
         "passage": [
           {
             "hint": "Vulgar tracts backfire",
-            "bullet": "Crude 1588–89 Martin Marprelate pamphlets mocked bishops → disgusted sober Puritan MPs during wartime danger"
+            "bullet": "By 1590, clear limits confined the Puritan challenge."
           },
           {
             "hint": "Protectors die 1588–90",
-            "bullet": "Dudley and Walsingham died in 1588 and 1590 → left radical Puritans without shields inside Elizabeth's Council"
+            "bullet": "Extreme Separatists—first Robert Browne and later Henry Barrow and John Greenwood—left parishes to build independent congregations."
           },
           {
             "hint": "1593 ban ends threat",
-            "bullet": "The 1593 Act against Seditious Sectaries exiled hundreds and hanged Barrow and Greenwood → ended major Puritan rebellion"
+            "bullet": "Secret 1588–89 \"Martin Marprelate\" tracts mocked Anglican bishops coarsely."
           }
         ],
         "context": [
@@ -2281,15 +2281,15 @@
         "passage": [
           {
             "hint": "Catholic blood heir",
-            "bullet": "Henry VII's great-granddaughter Mary, Queen of Scots escaped Scottish rebels in 1568 → brought a strong rival crown claim"
+            "bullet": "Mary, Queen of Scots carried a dramatic background before crossing into England in May 1568."
           },
           {
             "hint": "No safe choice",
-            "bullet": "Sending Mary home risked French help → keeping her gave English Catholics a focal point inside England"
+            "bullet": "Crowned Scottish queen as a baby, she was also Henry VII’s great-granddaughter."
           },
           {
             "hint": "Nineteen years held",
-            "bullet": "MPs demanded Mary's immediate execution → Elizabeth refused to kill an anointed queen and locked her in Midlands castles"
+            "bullet": "This strong dynastic claim made her Elizabeth’s closest blood heir."
           }
         ],
         "context": [
@@ -2316,7 +2316,7 @@
             "stem": "Refusing MPs' calls to execute an ____________ queen, Elizabeth kept Mary in Midlands castles for ____________ years."
           }
         ],
-        "watch_out": "Elizabeth protected Mary for nineteen years not from affection, but because killing another rightful queen set a dangerous example for rebels."
+        "watch_out": "Elizabeth protected Mary for nineteen years not from affection."
       },
       {
         "stage": 2,
@@ -2326,15 +2326,15 @@
         "passage": [
           {
             "hint": "Invasion and marriage",
-            "bullet": "In 1571, banker Roberto Ridolfi planned six thousand Spanish troops landing in Essex → meant to wed Mary to Norfolk"
+            "bullet": "Just as MPs feared, captive Mary soon became the centre of deadly plots."
           },
           {
             "hint": "Dover spies intercept",
-            "bullet": "Burghley's agents seized coded letters in Dover and questioned Norfolk's aides → broke the entire invasion plot"
+            "bullet": "In 1571 Florentine banker Roberto Ridolfi carried coded plans approved by Mary, Rome, and Madrid."
           },
           {
             "hint": "Norfolk dies, Mary spared",
-            "bullet": "Elizabeth executed the Duke of Norfolk in June 1572 → vetoed Parliament's bill to put Mary to death"
+            "bullet": "Six thousand Spanish troops from the Netherlands would invade Essex and assassinate Elizabeth."
           }
         ],
         "context": [
@@ -2361,25 +2361,25 @@
             "stem": "Elizabeth signed Norfolk's death warrant in June ____________, yet vetoed Parliament's bill against ____________."
           }
         ],
-        "watch_out": "Notice the pattern after Ridolfi—Elizabeth executed her own cousin Norfolk in 1572, yet still refused Parliament's call to kill Mary."
+        "watch_out": "Notice the pattern after Ridolfi—Elizabeth executed her own cousin Norfolk in 1572."
       },
       {
         "stage": 3,
-        "prose_hash": "15e6979d81",
-        "prose_fp": "ef32e8f4",
+        "prose_hash": "72137ee929",
+        "prose_fp": "36d68549",
         "question_hash": "1f45d57ac7",
         "passage": [
           {
             "hint": "French Guise invasion",
-            "bullet": "In 1583, Francis Throckmorton linked Mary to French Guise troops and Ambassador Mendoza → planned a Catholic invasion of Sussex"
+            "bullet": "Danger spiked again in 1583 when Walsingham’s spies watched Catholic gentleman Francis Throckmorton for six months."
           },
           {
             "hint": "Rack breaks courier",
-            "bullet": "Walsingham's spies watched Throckmorton for six months → racked a confession, hanged him, and expelled Spanish Ambassador Mendoza"
+            "bullet": "Tortured on the rack, Throckmorton admitted carrying letters between Mary Stuart, her cousin the Duke of Guise."
           },
           {
             "hint": "1585 Bond law",
-            "bullet": "After William of Orange was shot in 1584 → Parliament's Bond of Association stripped throne rights from plot beneficiaries"
+            "bullet": "Guise planned to land French troops in Sussex to free Mary and oust Elizabeth."
           }
         ],
         "context": [
@@ -2416,15 +2416,15 @@
         "passage": [
           {
             "hint": "Beer barrel mail",
-            "bullet": "Double agent Gilbert Gifford hid Mary's letters in beer barrel corks → decoder Thomas Phelippes copied every secret cipher"
+            "bullet": "Determined to catch Mary beyond doubt."
           },
           {
             "hint": "Approving six killers",
-            "bullet": "Anthony Babington wrote about freeing Mary and killing Elizabeth → on 17 July 1586, Mary coded approval of the six gentlemen"
+            "bullet": "Double agent Gilbert Gifford smuggled Mary’s mail inside hollow corks tucked into weekly beer barrels."
           },
           {
             "hint": "Gallows on paper",
-            "bullet": "Phelippes drew a tiny gallows on Mary's decoded reply → gave Elizabeth undeniable signed proof of high treason"
+            "bullet": "Every barrel stopped at Walsingham’s house where master decoder Thomas Phelippes copied every secret cipher."
           }
         ],
         "context": [
@@ -2451,7 +2451,7 @@
             "stem": "Having cracked the cipher, codebreaker ____________ sketched a tiny ____________ onto the sheet as proof of treason."
           }
         ],
-        "watch_out": "Walsingham did not invent the Babington Plot—he let it run inside his beer-barrel trap until Mary put treason in writing."
+        "watch_out": "Walsingham did not invent the Babington Plot—he let it run."
       },
       {
         "stage": 5,
@@ -2461,15 +2461,15 @@
         "passage": [
           {
             "hint": "Trial and scaffold",
-            "bullet": "Guilty at Fotheringhay in 1586, Mary was beheaded on 8 February 1587 → Elizabeth blamed clerk William Davison"
+            "bullet": "Put on trial at Fotheringhay Castle in October 1586."
           },
           {
             "hint": "Catholic plots collapse",
-            "bullet": "Mary willed her English claim to Philip II → left English Catholics without a native royal leader"
+            "bullet": "Still Elizabeth stalled until signing the warrant on 1 February 1587."
           },
           {
             "hint": "Scotland calm, Spain furious",
-            "bullet": "Mary's Protestant son James VI stayed neutral → yet horrified Philip II ordered his 1588 Armada to sail"
+            "bullet": "On 8 February 1587, Mary stepped onto Fotheringhay’s scaffold in crimson robes and was beheaded."
           }
         ],
         "context": [
@@ -2508,15 +2508,15 @@
         "passage": [
           {
             "hint": "Silver and faith clash",
-            "bullet": "Drake raided American silver and Elizabeth seized Spanish pay-gold in 1568 → while Catholic Philip II hated Protestant England"
+            "bullet": "Long-running conflict with Spain grew from three interlocking rivalries over religion, trade, and European politics."
           },
           {
             "hint": "Antwerp falls in 1585",
-            "bullet": "Spanish commander Parma captured Antwerp in 1585 → terrified London that Spanish troops opposite Kent would invade next"
+            "bullet": "English mariners shattered Spain’s American monopoly and raided silver fleets, while Elizabeth seized Spanish pay-gold in 1568."
           },
           {
             "hint": "1585 Dutch treaty",
-            "bullet": "In August 1585, Elizabeth signed the Treaty of Nonsuch → sent Robert Dudley and seven thousand troops to Holland"
+            "bullet": "Devout King Philip II hated heretic England persecuting priests and backing Dutch rebels."
           }
         ],
         "context": [
@@ -2543,7 +2543,7 @@
             "stem": "Launching open war in August 1585, Elizabeth signed the ____________ and sent Robert ____________ with seven thousand troops."
           }
         ],
-        "watch_out": "The 1587 execution of Mary Stuart did not start conflict with Spain—open war already began with the 1585 Treaty of Nonsuch."
+        "watch_out": "The 1587 execution of Mary Stuart did not start conflict with."
       },
       {
         "stage": 2,
@@ -2553,15 +2553,15 @@
         "passage": [
           {
             "hint": "Fleet meets army",
-            "bullet": "Philip II sent 130 ships to pick up Parma's seventeen thousand troops at Dunkirk → planned a massive Kent landing"
+            "bullet": "Outraged by Mary Stuart’s execution."
           },
           {
             "hint": "Singeing Spain's beard",
-            "bullet": "Drake burned thirty warships at Cadiz in April 1587 → delayed the Armada a full year and ruined barrel wood"
+            "bullet": "Yet in April 1587 Francis Drake’s raids struck Cadiz harbour."
           },
           {
             "hint": "Unwilling Spanish leader",
-            "bullet": "Seasick Duke Medina Sidonia led tall boarding ships → faced fast race-built English galleons armed for distant gun fights"
+            "bullet": "Burning thirty warships \"singed the King of Spain’s beard\" and delayed invasion for a full year."
           }
         ],
         "context": [
@@ -2598,15 +2598,15 @@
         "passage": [
           {
             "hint": "Tight Channel crescent",
-            "bullet": "From 29 July 1588, Spain's strong crescent formation shielded transports → let English ships sink only two stragglers in one week"
+            "bullet": "Sighted off Cornwall on 29 July 1588 while warning beacons flared inland."
           },
           {
             "hint": "Trapped off Calais",
-            "bullet": "Anchoring off Calais on 6 August, Spain lacked deep ports → Dutch gunboats blocked Parma's flat barges inside Dunkirk"
+            "bullet": "Heavy front-line ships shielded transports cleanly along the course up past Plymouth and Portland."
           },
           {
             "hint": "Midnight blazing ships",
-            "bullet": "On 7 August midnight, eight blazing English fireships drifted downwind → panicked Spanish crews into cutting anchors and scattering"
+            "bullet": "For one exhausting week."
           }
         ],
         "context": [
@@ -2633,7 +2633,7 @@
             "stem": "Attacking at midnight on ____________, eight blazing English ____________ forced Spanish captains to hack anchors and scatter."
           }
         ],
-        "watch_out": "Calais fireships barely burned any Spanish ships—their real power was forcing captains to cut anchors and break their crescent formation."
+        "watch_out": "Calais fireships barely burned any Spanish ships—their real power was."
       },
       {
         "stage": 4,
@@ -2643,15 +2643,15 @@
         "passage": [
           {
             "hint": "Faster English cannons",
-            "bullet": "At Gravelines on 8 August, compact four-wheeled English guns reloaded three times faster → battered scattered Spanish hulls"
+            "bullet": "At dawn on 8 August 1588."
           },
           {
             "hint": "Elizabeth at Tilbury",
-            "bullet": "Elizabeth rallied troops at Tilbury declaring she had a king's heart and stomach → fired Protestant fighting spirit"
+            "bullet": "Closing to pistol range without risking boarding."
           },
           {
             "hint": "Wrecks off Ireland",
-            "bullet": "Gales drove anchorless Spanish ships around Scotland and Ireland → smashed dozens on rocks so only sixty-seven returned"
+            "bullet": "Broadsides shattered hulls and drove Spain northeast."
           }
         ],
         "context": [
@@ -2688,15 +2688,15 @@
         "passage": [
           {
             "hint": "Tactics meet Spanish flaws",
-            "bullet": "Fast ships, four-wheeled guns, Cadiz sabotage, and fireships met Philip's portless plan and gales → delivered victory in 1588"
+            "bullet": "English triumph in 1588 united superior tactics and technology with Spanish errors and fierce weather."
           },
           {
             "hint": "God blew his winds",
-            "bullet": "Elizabeth thanked God at St Paul's → boosted Protestant pride and English daring at sea"
+            "bullet": "Baker’s fast warships, compact four-wheeled guns, Cadiz sabotage."
           },
           {
             "hint": "War drags to 1604",
-            "bullet": "Philip rebuilt his fleet quickly → kept expensive English fighting going in Europe and Ireland until 1604"
+            "bullet": "Meanwhile, Philip II’s rigid Dunkirk plan lacked a safe port before northern storms wrecked half his Armada."
           }
         ],
         "context": [
@@ -2723,7 +2723,7 @@
             "stem": "Despite 1588, Philip rebuilt his ____________ and kept costly English warfare going until ____________."
           }
         ],
-        "watch_out": "The 1588 Armada did not end war with Spain—Philip II rebuilt his fleet and fighting continued until James I made peace in 1604."
+        "watch_out": "The 1588 Armada did not end war with Spain—Philip II rebuilt his."
       }
     ],
     "lesson_13": [
@@ -2735,15 +2735,15 @@
         "passage": [
           {
             "hint": "Testing a site factor",
-            "bullet": "Paper 2B Question 4 tests one named historic site for sixteen marks → asks for judgement, not a tourist guide"
+            "bullet": "Part 4 studies the historic environment of Elizabethan England."
           },
           {
             "hint": "Five sharp site lenses",
-            "bullet": "Study location, function, layout, key people, and wider context → unlock how every site reflects Elizabethan life"
+            "bullet": "Rather than writing a tourist guidebook, students evaluate a named site using five clear lenses."
           },
           {
             "hint": "Physical clues show shifts",
-            "bullet": "Buildings and sea corridors reveal politics, wealth, religion, poverty, and war → connect stone and terrain to Tudor change"
+            "bullet": "These examine location, intended function, physical layout, key people connected with the site, and wider context."
           }
         ],
         "context": [
@@ -2770,7 +2770,7 @@
             "stem": "Physical features reflect Elizabethan ____________, values, and ____________ across politics, wealth, religion, poverty, and warfare."
           }
         ],
-        "watch_out": "Never write a flat tourist guide for Question 4—use physical details of the site to judge the exact factor in the question."
+        "watch_out": "Never write a flat tourist guide for Question 4—use physical details."
       },
       {
         "stage": 2,
@@ -2780,15 +2780,15 @@
         "passage": [
           {
             "hint": "2027 sea corridor",
-            "bullet": "The 2027 site covers the English Channel from Plymouth to Gravelines and Irish coasts → shows how marine terrain shaped victory"
+            "bullet": "For pupils sitting exams in 2027."
           },
           {
             "hint": "Shallow Flemish sandbanks",
-            "bullet": "English ports resupplied ships fast while shallow Dunkirk sandbanks trapped Parma's barges → gave English fleets a coastal edge"
+            "bullet": "It stretches from Plymouth past Calais and Gravelines to rocky Scottish and Irish coasts."
           },
           {
             "hint": "Floating forts vs galleons",
-            "bullet": "Tall Spanish ships aimed for close boarding → Baker's fast race-built galleons fired rapid four-wheeled broadsides"
+            "bullet": "Its coastal location and marine terrain proved decisive."
           }
         ],
         "context": [
@@ -2815,7 +2815,7 @@
             "stem": "Unlike tall Spanish boarding forts, Matthew Baker's ____________ galleons mounted rapid ____________ broadsides."
           }
         ],
-        "watch_out": "For the 2027 Armada site, always link sea terrain like Dunkirk sandbanks and ship design to the outcome, not just battle dates."
+        "watch_out": "For the 2027 Armada site."
       },
       {
         "stage": 3,
@@ -2825,15 +2825,15 @@
         "passage": [
           {
             "hint": "Royal gift to Dudley",
-            "bullet": "Elizabeth gave Kenilworth Castle to Robert Dudley in 1563 → master mason William Spicer turned a fortress into a palace"
+            "bullet": "For 2028 students, Kenilworth Castle in Warwickshire captures Tudor patronage and politics in red sandstone."
           },
           {
             "hint": "Giant clear-glass tower",
-            "bullet": "Four-storey Leicester's Building packed huge clear-glass windows → showed off Great Rebuilding fashions and vast wealth"
+            "bullet": "Elizabeth gifted the royal stronghold to favourite Robert Dudley, Earl of Leicester, in 1563."
           },
           {
             "hint": "1575 marriage pageants",
-            "bullet": "During Elizabeth's nineteen-day visit in July 1575 → masques and water shows staged Dudley's last push for royal marriage"
+            "bullet": "Master mason William Spicer transformed its austere Norman keep and broad mere into a Renaissance pleasure complex."
           }
         ],
         "context": [
@@ -2870,15 +2870,15 @@
         "passage": [
           {
             "hint": "1597 limestone refuge",
-            "bullet": "Standing on the Great North Road in Stamford → William Cecil rebuilt a medieval hospice cleanly in 1597"
+            "bullet": "For 2029 candidates, Lord Burghley’s Almshouses in Stamford reveal Tudor responses to poverty and civic duty."
           },
           {
             "hint": "Shelter for twelve elders",
-            "bullet": "The courtyard housed twelve settled local bedesmen in blue livery → gave two shillings and fourpence each week"
+            "bullet": "Sitting beside the River Welland bridge on London’s Great North Road."
           },
           {
             "hint": "Strict moral order",
-            "bullet": "Rules required parish prayers and barred wandering beggars → showed Cecil's care for deserving poor and public piety"
+            "bullet": "In 1597, amid four famine harvests, dying minister William Cecil rebuilt it cleanly in golden Lincolnshire limestone."
           }
         ],
         "context": [
@@ -2909,21 +2909,21 @@
       },
       {
         "stage": 5,
-        "prose_hash": "0cee045c1a",
-        "prose_fp": "c82adc6a",
+        "prose_hash": "3cf23c2eb4",
+        "prose_fp": "2f1abbc9",
         "question_hash": "ce5995a690",
         "passage": [
           {
             "hint": "Test one named factor",
-            "bullet": "Question 4 tests whether one stated factor drove a site's story → demands direct judgement rather than description"
+            "bullet": "Paper 2B Question 4 always uses one crisp comparative form."
           },
           {
             "hint": "Use physical site proof",
-            "bullet": "Prove points with exact physical features like glass windows, limestone rules, or ship hulls → link stone to context"
+            "bullet": "You will never gain high marks by writing a bare tour-guide sketch."
           },
           {
             "hint": "Compare two other factors",
-            "bullet": "Weigh the stated factor first, compare two alternatives, and give a clear verdict → reach top Level 4 marks"
+            "bullet": "Instead, use site-specific physical evidence like window glass."
           }
         ],
         "context": [
@@ -2950,7 +2950,7 @@
             "stem": "Evaluate the stated factor first, compare ____________ clear alternative factors, and finish with an overall ____________."
           }
         ],
-        "watch_out": "Do not waste paragraphs describing the whole building—every physical detail must prove why the named factor mattered more or less."
+        "watch_out": "Do not waste paragraphs describing the whole building—every physical detail."
       }
     ]
   }

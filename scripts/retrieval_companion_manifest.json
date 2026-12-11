@@ -64,9 +64,9 @@
       "lessons": 12,
       "questions": 142,
       "throwbacks": 22,
-      "schemaQuestions": 36,
+      "schemaQuestions": 35,
       "answerBankLessonsPerPage": 2,
-      "minQuestionPt": 9.4,
+      "minQuestionPt": 9.6,
       "minAnswerPt": 9.2
     },
     "aqa_cold_war": {
@@ -152,9 +152,9 @@
       "lessons": 13,
       "questions": 154,
       "throwbacks": 24,
-      "schemaQuestions": 39,
+      "schemaQuestions": 38,
       "answerBankLessonsPerPage": 2,
-      "minQuestionPt": 9.4,
+      "minQuestionPt": 9.6,
       "minAnswerPt": 8.9
     },
     "aqa_germany": {
@@ -218,7 +218,7 @@
       "lessons": 13,
       "questions": 154,
       "throwbacks": 24,
-      "schemaQuestions": 39,
+      "schemaQuestions": 38,
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 10,
       "minAnswerPt": 9.8
@@ -1243,5 +1243,5 @@
       "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-11T02:56:27.955Z"
+  "generatedAt": "2026-12-11T03:15:45.643Z"
 }
